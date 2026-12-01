@@ -10,7 +10,7 @@ class AreaExpUnitCell
 
     private IEnumerator AbsoluteExpCore(Action onFinished)
     {
-        // Generated implementations: 8, 2064 bytes total.
+        // Generated implementations: 8, 2048 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -75,12 +75,12 @@ class AreaExpUnitCell
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -205,7 +205,7 @@ class AreaExpUnitCell
 
     private IEnumerator PlayCore(Action onFinished)
     {
-        // Generated implementations: 7, 1228 bytes total.
+        // Generated implementations: 7, 1216 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -238,66 +238,67 @@ class AreaExpUnitCell
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B33;
-        if (x8 == 0) goto B33;
-        if (x8 == 0) goto B33;
+        if (x8 == 0) goto B41;
+        if (x8 == 0) goto B41;
+        if (x8 == 0) goto B41;
         LevelUtility.GetLvMax(/* … */);
-        if (x8 == 0) goto B33;
-        if (x0 == 0) goto B33;
-        if (x8 == 0) goto B33;
+        if (x8 == 0) goto B41;
+        if (x0 == 0) goto B41;
+        if (x8 == 0) goto B41;
         _ = UnitUpdateExpResult.UnitType;
-        if (x22 == 0) goto B33;
+        if (x22 == 0) goto B41;
         AreaExpUnitInformationSetter.SetupStatus(/* … */);
         AreaExpUnitCell.ClearElements(/* … */);
-        if (x8 == 0) goto B33;
-        if (x9 == 0) goto B29;
+        if (x8 == 0) goto B41;
+        if (x9 == 0) goto B42;
         goto B15;
 
-    B14:
-        if (x8 == 0) goto B33;
+    B35:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B41;
+        AreaExpUnitExpElement.Setup(/* … */);
+        if (x0 != 0) goto B39;
+        goto B41;
 
     B15:
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B41;
         // cmp w22, w8
-        if (ArmCondition.GE) goto B29;
+        if (ArmCondition.GE) goto B42;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B40;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B41;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x24 == 0) goto B33;
+        if (x24 == 0) goto B41;
         _ = UnityEngine.RectTransform.anchoredPosition;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (x8 == 0) goto B33;
-        if (x0 == 0) goto B33;
+        if (x8 == 0) goto B41;
+        if (x0 == 0) goto B41;
         // cmp w22, w8
-        if (ArmCondition.NE) goto B25;
+        if (ArmCondition.NE) goto B35;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B33;
-        goto B34;
-
-    B25:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B33;
-
-    B34:
+        if (x8 == 0) goto B41;
         AreaExpUnitExpElement.Setup(/* … */);
-        if (x0 == 0) goto B33;
-        UnresolvedCall();
-        goto B14;
+        if (x0 == 0) goto B41;
 
-    B29:
-        if (w8 != 0) goto B31;
+    B39:
+        UnresolvedCall();
+
+    B40:
+        if (x8 != 0) goto B15;
+
+    B41:
+        UnresolvedCall();
+
+    B42:
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
     B31:
-        if (x20 == 0) goto B33;
+        if (x20 == 0) goto B41;
         UnityEngine.Transform.set_localScale(/* … */);
         UnresolvedCall();
         return;
-
-    B33:
-        UnresolvedCall();
     }
 
     public AreaExpUnitCell.ViewData get_Data()

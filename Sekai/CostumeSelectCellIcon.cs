@@ -46,8 +46,8 @@ class CostumeSelectCellIcon
 
     public void SetUp(CostumeSelectCellIcon.IconType[] iconType)
     {
-        if (x1 == 0) goto B5;
-        if (w8 == 0) goto B5;
+        if (x1 == 0) goto B9;
+        if (w8 == 0) goto B9;
         CostumeSelectCellIcon.SetIconActive(/* … */);
         if (x0 == 0) goto B7;
         // cmp w8, #1
@@ -56,7 +56,7 @@ class CostumeSelectCellIcon
         if (x0 == 0) goto B7;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B5:
+    B9:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B7;
         TailCall(UnityEngine.GameObject.SetActive);

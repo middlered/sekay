@@ -52,10 +52,10 @@ class MysekaiPresetCell
 
     public string GetLayoutName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -157,10 +157,10 @@ class MysekaiPresetCell
 
     public void SetSelect(bool isSelected)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -205,7 +205,7 @@ class MysekaiPresetCell
 
     public void Setup(UserMysekaiSiteHousingPresetSlot slotData, int slotID, bool isLock, Action<MysekaiPresetCell> clickEvent, Action<int, string> onEndEditName)
     {
-        // Generated implementations: 2, 92 bytes total.
+        // Generated implementations: 2, 84 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -227,30 +227,27 @@ class MysekaiPresetCell
         UnityEngine.MonoBehaviour.StopAllCoroutines(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B24;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        if (w8 == 0) goto B7;
-        if (x0 != 0) goto B8;
-        goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+        goto B28;
 
-    B7:
+    B27:
         // cmp x8, #0
-        if (x0 == 0) goto B24;
 
-    B8:
+    B28:
+        if (x0 == 0) goto B24;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (w8 == 0) goto B11;
-        if (x0 != 0) goto B12;
-        goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        goto B32;
 
-    B11:
+    B31:
         // cmp x8, #0
-        if (x0 == 0) goto B24;
 
-    B12:
+    B32:
+        if (x0 == 0) goto B24;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B24;
         if (x0 == 0) goto B24;

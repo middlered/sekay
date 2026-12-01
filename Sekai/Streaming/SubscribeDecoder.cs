@@ -59,10 +59,10 @@ class SubscribeDecoder
         UnresolvedCall();
         if (x0 == 0) goto B32;
         CallIndirect(x9);
-        if (w8 != 0) goto B33;
+        if (w9 != 0) goto B47;
         UnresolvedCall();
 
-    B33:
+    B47:
         Streaming.Signature.op_Implicit(/* … */);
         if (x20 == 0) goto B32;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
@@ -94,31 +94,31 @@ class SubscribeDecoder
         UnresolvedCall();
         CallConstructor<HCADecoder>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B27;
+        if (w9 == 0) goto B52;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B28;
+        if (w0 != 0) goto B53;
 
-    B24:
-        if (w8 == 0) goto B29;
+    B50:
+        if (w9 == 0) goto B54;
 
-    B25:
+    B51:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B30;
 
     B26:
         return;
 
-    B27:
+    B52:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B24;
+        if (w0 == 0) goto B50;
 
-    B28:
+    B53:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B25;
+        if (w9 != 0) goto B51;
 
-    B29:
+    B54:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B26;
@@ -142,48 +142,57 @@ class SubscribeDecoder
         UnresolvedCall();
 
     B39:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B4:
+    B43:
         Streaming.StreamingCommon.CheckHeader(/* … */);
         if (w0 == 0) goto B42;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         Streaming.SubscribeDecoder.DecodeSplit(/* … */);
-        goto B42;
+
+    B46:
+        return Result();
 
     B7:
-        if (w8 == 0) goto B14;
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B51;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
 
     B9:
         // cmp w22, #1
-        if (ArmCondition.LT) goto B34;
+        if (ArmCondition.LT) goto B42;
         _ = System.Text.Encoding.UTF8;
         if (x0 == 0) goto B36;
         CallIndirect(x9);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B42;
         CP.Base64Utility.Decode(/* … */);
-        if (x0 == 0) goto B34;
-        goto B17;
+        if (x0 == 0) goto B46;
+        // cmp w21, w8
+        if (ArmCondition.LO) goto B18;
 
-    B14:
+    B50:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+
+    B51:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B9;
 
     B15:
         if (x20 == 0) goto B36;
-
-    B17:
         // cmp w21, w8
-        if (ArmCondition.HS) goto B37;
-        if (w8 == 0) goto B41;
+        if (ArmCondition.HS) goto B50;
+
+    B18:
+        if (w8 == 0) goto B54;
         Streaming.Signature.IsValid(/* … */);
         if (w0 == 0) goto B42;
         goto B27;
 
-    B41:
+    B54:
         UnresolvedCall();
         Streaming.Signature.IsValid(/* … */);
         if (w0 == 0) goto B42;
@@ -191,27 +200,22 @@ class SubscribeDecoder
     B27:
         if (x0 == 0) goto B36;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B34;
+        if (w0 == 0) goto B42;
         Streaming.SubscribeDecoder.Deserialize(/* … */);
-        if (w0 == 0) goto B34;
-        if (x1 == 0) goto B36;
+        if (w0 == 0) goto B42;
+        if (x0 == 0) goto B36;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B42;
-        // cmp x1, x8
-        if (ArmCondition.NE) goto B42;
+        if (ArmCondition.NE) goto B46;
+        // cmp x0, x1
+        if (ArmCondition.NE) goto B46;
         Streaming.SubscribeDecoder.DecodeHCA(/* … */);
         // cmp w0, #0
-        goto B42;
-
-    B34:
+        return Result();
 
     B42:
         return Result();
 
     B36:
-        UnresolvedCall();
-
-    B37:
         UnresolvedCall();
     }
 
@@ -238,11 +242,11 @@ class SubscribeDecoder
         _ = Streaming.SoundData.EncodedData;
         if (x21 == 0) goto B14;
         HCADecoder.Decode(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B19;
         if (x8 == 0) goto B14;
         Streaming.SoundData.SetSamplingData(/* … */);
 
-    B13:
+    B19:
         return Result();
 
     B14:
@@ -302,12 +306,12 @@ class SubscribeDecoder
 
     B5:
         CP.Serialize.SerializableBufferCache.GetCacheHolder(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -347,7 +351,6 @@ class SubscribeDecoder
         if (x0 == 0) goto B31;
         UnresolvedCall();
         Streaming.StreamingData.Deserialize(/* … */);
-        // cmp w0, #0
         goto B25;
 
     B24:
@@ -355,8 +358,7 @@ class SubscribeDecoder
     B25:
         CP.CacheHolder<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B26:
-        // cmp w19, #3
+    B54:
         return Result();
 
     B27:
@@ -398,7 +400,10 @@ class SubscribeDecoder
         UnresolvedCall();
         UnresolvedCall();
         CP.CacheHolder<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B26;
+        if (x19 != 0) goto B48;
+        goto B54;
+
+    B48:
         UnresolvedCall();
 
     B49:

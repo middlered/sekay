@@ -10,22 +10,22 @@ class CharacterIconAtlasAssetBundleInfo
 
     B2:
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x20 == 0) goto B4;
         _ = Character2DModel.CharacterIconAssetBundleName;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         AssetBundleNames.GetUIPartsCharacterIconAssetBundleName(/* … */);
         TailCall(Unresolved);
 
-    B6:
+    B4:
         UnresolvedCall();
     }
 
     public static CharacterIconAtlasAssetBundleInfo[] CreateCharacterIconAtlasAssetBundleInfos(MasterVirtualLiveCharacter[] virtualLiveCharacters)
     {
-        // Generated implementations: 5, 340 bytes total.
+        // Generated implementations: 5, 332 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 

@@ -5,7 +5,7 @@ class FinalState
 {
     public FinalState()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.Core.VirtualLive.StateBase..ctor);
     }
 
     public void Execute(long timeMs)
@@ -36,39 +36,39 @@ class FinalState
         if (x0 == 0) goto B29;
         CallIndirect(x9);
         if (x0 == 0) goto B29;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B31;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B31:
         UnresolvedCall();
-        goto B10;
+        goto B32;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B32:
+        CallIndirect(x9);
         if (x0 == 0) goto B29;
         CallIndirect(x9);
         if (x0 == 0) goto B29;
-        if (x9 == 0) goto B16;
+        if (x9 == 0) goto B34;
 
     B14:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B34:
         UnresolvedCall();
-        goto B18;
+        goto B35;
 
     B17:
 
-    B18:
-        CallIndirect(x8);
+    B35:
+        CallIndirect(x9);
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         Core.VirtualLive.AvatarManager.UpdateVirtualLiveGayaNormal(/* … */);
@@ -98,22 +98,24 @@ class FinalState
         if (x0 == 0) goto B13;
         CallIndirect(x9);
         if (x0 == 0) goto B13;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B15;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B15:
         UnresolvedCall();
-        goto B10;
+        CallIndirect(x9);
+        if (x8 != 0) goto B11;
+        goto B13;
 
-    B9:
-
-    B10:
-        CallIndirect(x8);
+    B17:
+        CallIndirect(x9);
         if (x8 == 0) goto B13;
+
+    B11:
         if (x0 == 0) goto B13;
         TailJumpIndirect(x2);
 
@@ -134,21 +136,21 @@ class FinalState
         if (x0 == 0) goto B23;
         CallIndirect(x9);
         if (x0 == 0) goto B13;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B25;
 
     B8:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B11;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B25:
         UnresolvedCall();
-        goto B12;
+        goto B26;
 
     B11:
 
-    B12:
-        CallIndirect(x8);
+    B26:
+        CallIndirect(x9);
 
     B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -177,21 +179,16 @@ class FinalState
 
     public override void PreLoad(int index, LivePerformanceManager manager)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B6:
-        UnresolvedCall();
-        if (x20 == 0) goto B9;
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
+    B12:
+        Core.VirtualLive.StateBase.PreLoad(/* … */);
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B8:
+    B13:
         return;
-
-    B9:
-        UnresolvedCall();
     }
 
     public void Resume(long timeMs)

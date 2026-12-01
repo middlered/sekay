@@ -188,7 +188,7 @@ class CharacterConstraintTrack
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B14;
 
     B3:
         return;
@@ -202,15 +202,15 @@ class CharacterConstraintTrack
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
+    B14:
         Utility.ConstraintUtility.RemoveParentConstraint(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
         if (x20 == 0) goto B13;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:

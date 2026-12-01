@@ -38,14 +38,14 @@ class BotLiveGroup
         UnresolvedCall();
 
     B8:
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B10:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B14;
+        if (x20 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -62,23 +62,23 @@ class BotLiveGroup
 
     B15:
         UnresolvedCall();
-        goto B21;
-        goto B21;
-        goto B21;
-        goto B21;
-        goto B21;
-        goto B21;
+        goto B27;
+        goto B27;
+        goto B27;
+        goto B27;
+        goto B27;
+        goto B27;
 
-    B21:
+    B27:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
 
-    B24:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

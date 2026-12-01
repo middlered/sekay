@@ -11,15 +11,30 @@ class LightColorBehaviour
     private float GetAnimationDuration()
     {
         if (x8 == 0) goto B8;
+        // cmp w9, #1
+        if (ArmCondition.LE) goto B14;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B5;
+        // cmp w9, #3
+        if (ArmCondition.EQ) goto B7;
         // cmp w9, #4
-        if (ArmCondition.HI) goto B3;
-        TailJumpIndirect(x11);
+        if (ArmCondition.NE) goto B3;
+        return Result();
+
+    B14:
+        if (w9 == 0) goto B3;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B3;
+        return Result();
 
     B3:
         return Result();
-        return Result();
+
+    B5:
         if (x8 == 0) goto B8;
         return Result();
+
+    B7:
         Core.Streaming.LightColorBehaviour.GetGroupCurveDuration(/* … */);
         return Result();
 
@@ -146,60 +161,81 @@ class LightColorBehaviour
 
     public Color GetColorValue(int allLightCount, int lightIndex, double clipTime)
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         Core.Streaming.LightColorBehaviour.IsOverrideIndex(/* … */);
         if (w0 == 0) goto B3;
         Core.Streaming.LightColorBehaviour.GetOverrideColorValue(/* … */);
-        goto B10;
+        return Result();
 
     B3:
         if (x8 == 0) goto B22;
-        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B27;
         // cmp w8, w20
-        if (ArmCondition.LE) goto B9;
+        if (ArmCondition.LE) goto B27;
         Core.Streaming.LightColorBehaviour.GetColorR(/* … */);
         Core.Streaming.LightColorBehaviour.GetColorG(/* … */);
         Core.Streaming.LightColorBehaviour.GetColorB(/* … */);
-        // fcmp s11, s0
-        // fcmp s1, s10
-        // fcmp s2, s10
+        // fcmp s10, s0
+        // fcmp s1, s9
+        // fcmp s2, s9
+        // fcmp s11, #0.0
+        if (ArmCondition.NE) goto B28;
+        return Result();
+
+    B27:
+        return Result();
+
+    B28:
+        // fcmp s11, s10
+        // fcmp s11, s9
         // fcmp s9, #0.0
-        if (ArmCondition.EQ) goto B8;
-        // fcmp s9, s11
-        // fcmp s9, s10
-        // fcmp s10, #0.0
-        if (ArmCondition.NE) goto B11;
-
-    B8:
-        goto B10;
-
-    B9:
+        if (ArmCondition.NE) goto B30;
 
     B10:
         return Result();
 
-    B11:
+    B30:
         // fcmp s0, #0.0
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B13:
-        if (w8 != 0) goto B15;
+    B31:
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B15:
+    B32:
         // fcmp s0, s1
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B36;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B39;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B40;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B18;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B43;
         goto B10;
 
-    B18:
+    B36:
+        if (w8 == 0) goto B41;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B43;
+        goto B42;
+
+    B39:
+        return Result();
+
+    B40:
         goto B10;
-        goto B10;
-        goto B10;
-        goto B10;
+
+    B41:
+
+    B42:
+        return Result();
+
+    B43:
+        return Result();
 
     B22:
         UnresolvedCall();
@@ -250,28 +286,49 @@ class LightColorBehaviour
 
     public float GetLoopDuration(double clipTimeScale)
     {
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         if (x8 == 0) goto B14;
+        // cmp w9, #1
+        if (ArmCondition.LE) goto B22;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B7;
+        // cmp w9, #3
+        if (ArmCondition.EQ) goto B29;
         // cmp w9, #4
-        if (ArmCondition.HI) goto B4;
-        TailJumpIndirect(x11);
+        if (ArmCondition.EQ) goto B12;
+        goto B26;
 
-    B4:
-        goto B10;
-
-    B5:
+    B21:
         TailCall(Sekai.Core.Streaming.LightColorBehaviour.GetGroupCurveDuration);
-        goto B10;
-        if (x9 == 0) goto B14;
-        goto B10;
-        Core.Streaming.LightColorBehaviour.GetGroupCurveDuration(/* … */);
-        if (x8 == 0) goto B14;
 
-    B10:
+    B22:
+        if (w9 == 0) goto B26;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B26;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B11;
+        goto B12;
+
+    B26:
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B11;
+        goto B12;
+
+    B7:
+        if (x9 == 0) goto B14;
         // cmp w8, #4
         if (ArmCondition.EQ) goto B12;
+
+    B11:
         // cmp w8, #2
         return Result();
+
+    B29:
+        Core.Streaming.LightColorBehaviour.GetGroupCurveDuration(/* … */);
+        if (x8 == 0) goto B14;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B11;
 
     B12:
         if (x8 == 0) goto B14;
@@ -302,22 +359,22 @@ class LightColorBehaviour
 
     B22:
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B46;
         // cmp w8, #1
         if (ArmCondition.NE) goto B31;
         // cmp w9, #2
         if (ArmCondition.NE) goto B32;
         goto B35;
 
-    B26:
-        if (x11 == 0) goto B20;
-        // cmp w10, #1
+    B46:
+        if (x10 == 0) goto B20;
+        // cmp w11, #1
         if (ArmCondition.LT) goto B31;
 
     B29:
         // cmp w12, w20
         if (ArmCondition.EQ) goto B34;
-        // cmp x10, x9
+        // cmp x11, x9
         if (ArmCondition.NE) goto B29;
 
     B31:
@@ -327,7 +384,7 @@ class LightColorBehaviour
     B32:
         // cmp w9, #1
         if (ArmCondition.NE) goto B42;
-        goto B41;
+        goto B49;
 
     B34:
         // cmp w9, #2
@@ -345,33 +402,46 @@ class LightColorBehaviour
 
     B40:
 
-    B41:
-        UnresolvedCall();
+    B49:
 
     B42:
         if (x8 == 0) goto B20;
+        // cmp w9, #1
+        if (ArmCondition.LE) goto B56;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B14;
+        // cmp w9, #3
+        if (ArmCondition.EQ) goto B60;
         // cmp w9, #4
-        if (ArmCondition.HI) goto B12;
-        TailJumpIndirect(x11);
+        if (ArmCondition.NE) goto B12;
+        if (x0 != 0) goto B59;
+        goto B20;
+
+    B56:
+        if (w9 == 0) goto B12;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B12;
+        goto B58;
 
     B12:
-        goto B16;
-        goto B16;
+        goto B58;
+
+    B14:
         if (x9 == 0) goto B20;
 
-    B16:
-        // fcmp s0, s2
+    B58:
+        if (x0 == 0) goto B20;
 
-    B44:
-        if (x19 == 0) goto B20;
+    B59:
         // cmp w8, #4
-        UnresolvedCall();
-        // cmp w20, #0
+        // cmp w9, #0
         UnityEngine.Gradient.Evaluate(/* … */);
         return Result();
+
+    B60:
         Core.Streaming.LightColorBehaviour.GetGroupCurveDuration(/* … */);
-        // fcmp s0, s2
-        if (x8 != 0) goto B44;
+        if (x8 == 0) goto B20;
+        if (x0 != 0) goto B59;
 
     B20:
         UnresolvedCall();
@@ -386,18 +456,12 @@ class LightColorBehaviour
     B2:
         if (x8 == 0) goto B12;
         if (x8 == 0) goto B12;
-        if (ArmCondition.MI) goto B30;
+        if (ArmCondition.MI) goto B36;
         goto B6;
-
-    B15:
-
-    B16:
-        // cmp x8, x9
-        if (ArmCondition.LT) goto B10;
 
     B17:
         // cmp w21, #0
-        if (ArmCondition.LE) goto B30;
+        if (ArmCondition.LE) goto B36;
 
     B6:
         if (x8 == 0) goto B12;
@@ -405,30 +469,32 @@ class LightColorBehaviour
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B12;
         // cmp w9, #2
-        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.EQ) goto B31;
         // cmp w9, #1
         if (ArmCondition.NE) goto B10;
         // cmp w10, w8
         if (ArmCondition.LE) goto B17;
         goto B10;
 
-    B23:
-        if (x12 == 0) goto B12;
+    B31:
+        if (x11 == 0) goto B12;
         // cmp w9, #1
         if (ArmCondition.LT) goto B17;
         // cmp w8, w19
         if (ArmCondition.EQ) goto B10;
 
-    B27:
-        // cmp x11, x8
-        if (ArmCondition.EQ) goto B15;
-        // cmp w13, w19
-        if (ArmCondition.NE) goto B27;
-        goto B16;
-
-    B30:
+    B33:
+        // cmp x10, x8
+        if (ArmCondition.EQ) goto B17;
+        // cmp w12, w19
+        if (ArmCondition.NE) goto B33;
+        // cmp x8, x9
+        if (ArmCondition.HS) goto B17;
 
     B10:
+        return Result();
+
+    B36:
         return Result();
 
     B12:
@@ -443,37 +509,45 @@ class LightColorBehaviour
     private void HSVToRGB(float h, float s, float v, out float r, out float g, out float b)
     {
         // fcmp s1, #0.0
-        if (ArmCondition.NE) goto B2;
+        if (ArmCondition.NE) goto B19;
         return;
 
-    B2:
-        if (w8 == 0) goto B8;
-        if (w8 != 0) goto B5;
-
-    B4:
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B5:
-        // fcmp s0, s1
+    B21:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        // fcmp s0, s3
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B28;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B31;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B32;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B10;
-        TailJumpIndirect(x10);
-        goto B12;
-
-    B8:
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
-        goto B4;
-
-    B10:
+        if (ArmCondition.NE) goto B34;
         return;
 
-    B12:
+    B28:
+        if (w8 == 0) goto B33;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
         return;
-        return;
-        goto B16;
 
-    B16:
+    B31:
+        return;
+
+    B32:
+        return;
+
+    B33:
+        return;
+
+    B34:
         return;
     }
 
@@ -486,12 +560,6 @@ class LightColorBehaviour
     B2:
         if (x8 == 0) goto B9;
         goto B4;
-
-    B12:
-
-    B13:
-        // cmp x8, x9
-        if (ArmCondition.LT) goto B10;
 
     B14:
         if (x8 == 0) goto B9;
@@ -517,12 +585,13 @@ class LightColorBehaviour
         // cmp w8, w19
         if (ArmCondition.EQ) goto B10;
 
-    B24:
-        // cmp x12, x8
-        if (ArmCondition.EQ) goto B12;
-        // cmp w13, w19
-        if (ArmCondition.NE) goto B24;
-        goto B13;
+    B28:
+        // cmp x10, x8
+        if (ArmCondition.EQ) goto B14;
+        // cmp w12, w19
+        if (ArmCondition.NE) goto B28;
+        // cmp x8, x9
+        if (ArmCondition.HS) goto B14;
 
     B10:
         // cmp w21, w23

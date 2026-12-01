@@ -150,24 +150,45 @@ class MysekaiRenderSettings
 
     public static float get_ScreenRenderScale()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if (w8 == 0) goto B23;
+
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B24;
 
     B2:
-        if (w8 == 0) goto B13;
+        if (w8 == 0) goto B25;
 
-    B3:
-        if (w8 == 0) goto B14;
+    B20:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B5;
 
-    B4:
-        if (w8 == 0) goto B15;
+    B21:
+        return Result();
+
+    B22:
+        UnresolvedCall();
+        if (w8 != 0) goto B19;
+
+    B23:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B24:
+        UnresolvedCall();
+        if (w8 != 0) goto B20;
+
+    B25:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
 
     B5:
         _ = UnityEngine.Screen.dpi;
         // fcmp s0, #0.0
         if (ArmCondition.LE) goto B10;
-        if (w8 == 0) goto B16;
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
 
     B8:
         if (w8 == 0) goto B18;
@@ -180,28 +201,9 @@ class MysekaiRenderSettings
         // fcmp s0, #0.0
         return Result();
 
-    B11:
+    B27:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B12:
-        UnresolvedCall();
-        if (w8 != 0) goto B3;
-
-    B13:
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-
-    B14:
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
-
-    B15:
-        return Result();
-
-    B16:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B17:
         UnresolvedCall();

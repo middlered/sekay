@@ -26,18 +26,15 @@ class PierceDragRaycast
         if (w8 == 0) goto B9;
         if (x21 == 0) goto B10;
 
-    B6:
-        if (w8 != 0) goto B8;
-
-    B7:
-        UnresolvedCall();
+    B14:
+        if (w8 == 0) goto B15;
 
     B8:
         TailCall(UnityEngine.EventSystems.ExecuteEvents.Execute<__Il2CppFullySharedGenericType>);
 
     B9:
         UnresolvedCall();
-        if (x21 != 0) goto B6;
+        if (x21 != 0) goto B14;
 
     B10:
         if (w9 != 0) goto B12;
@@ -48,7 +45,10 @@ class PierceDragRaycast
         CallConstructor<UnityEngine.EventSystems.ExecuteEvents.EventFunction<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B8;
-        goto B7;
+
+    B15:
+        UnresolvedCall();
+        goto B8;
     }
 
     public void OnDrag(PointerEventData pointerData)
@@ -60,11 +60,8 @@ class PierceDragRaycast
     B2:
         if (x21 == 0) goto B8;
 
-    B3:
-        if (w8 != 0) goto B5;
-
-    B4:
-        UnresolvedCall();
+    B12:
+        if (w8 == 0) goto B13;
 
     B5:
         TailCall(UnityEngine.EventSystems.ExecuteEvents.Execute<__Il2CppFullySharedGenericType>);
@@ -79,7 +76,7 @@ class PierceDragRaycast
 
     B7:
         UnresolvedCall();
-        if (x21 != 0) goto B3;
+        if (x21 != 0) goto B12;
 
     B8:
         if (w9 != 0) goto B10;
@@ -90,7 +87,10 @@ class PierceDragRaycast
         CallConstructor<UnityEngine.EventSystems.ExecuteEvents.EventFunction<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B5;
-        goto B4;
+
+    B13:
+        UnresolvedCall();
+        goto B5;
     }
 
     public void OnEndDrag(PointerEventData pointerData)
@@ -102,11 +102,8 @@ class PierceDragRaycast
     B2:
         if (x21 == 0) goto B9;
 
-    B3:
-        if (w8 != 0) goto B5;
-
-    B4:
-        UnresolvedCall();
+    B14:
+        if (w8 == 0) goto B15;
 
     B5:
         UnityEngine.EventSystems.ExecuteEvents.Execute<__Il2CppFullySharedGenericType>(/* … */);
@@ -123,7 +120,7 @@ class PierceDragRaycast
 
     B8:
         UnresolvedCall();
-        if (x21 != 0) goto B3;
+        if (x21 != 0) goto B14;
 
     B9:
         if (w9 != 0) goto B11;
@@ -134,7 +131,10 @@ class PierceDragRaycast
         CallConstructor<UnityEngine.EventSystems.ExecuteEvents.EventFunction<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B5;
-        goto B4;
+
+    B15:
+        UnresolvedCall();
+        goto B5;
 
     B13:
         return;

@@ -5,7 +5,7 @@ class ShadowButtonTapEffect
 {
     public ShadowButtonTapEffect()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.UI.ButtonViewInteractionBase..ctor);
     }
 
     private void Awake()
@@ -21,13 +21,15 @@ class ShadowButtonTapEffect
 
     private void KillPressTween()
     {
-        if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        if (x8 == 0) goto B3;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B3;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B3:
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         TailCall(DG.Tweening.TweenExtensions.Kill);
 
     B6:
@@ -37,12 +39,14 @@ class ShadowButtonTapEffect
     public override void OnPressed()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B3:
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B6:
@@ -58,12 +62,14 @@ class ShadowButtonTapEffect
     public override void OnReleased()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B3:
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B6:

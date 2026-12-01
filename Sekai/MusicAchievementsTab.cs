@@ -19,11 +19,10 @@ class MusicAchievementsTab
         PaletteUtility.GetColor(/* … */);
         if (x20 == 0) goto B6;
         CallIndirect(x9);
-        if (w8 == 0) goto B5;
-        return;
-
-    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         MusicAchievementsTab.Open(/* … */);
+
+    B4:
         return;
 
     B6:

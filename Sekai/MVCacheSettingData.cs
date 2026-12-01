@@ -16,9 +16,9 @@ class MVCacheSettingData
 
     B2:
         // cmp w21, #4
-        if (ArmCondition.EQ) goto B9;
-        // cmp w21, #1
         if (ArmCondition.EQ) goto B13;
+        // cmp w21, #1
+        if (ArmCondition.EQ) goto B9;
         if (w21 != 0) goto B17;
         if (x0 == 0) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
@@ -51,20 +51,20 @@ class MVCacheSettingData
 
     public List<int> GetCacheMVIdsByCategory(MusicCategory category)
     {
+        if (w1 == 0) goto B12;
         // cmp w1, #4
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B11;
         // cmp w1, #1
-        if (ArmCondition.EQ) goto B5;
-        if (w1 != 0) goto B6;
+        if (ArmCondition.NE) goto B13;
         return Result();
 
-    B4:
+    B11:
         return Result();
 
-    B5:
+    B12:
         return Result();
 
-    B6:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -78,20 +78,20 @@ class MVCacheSettingData
 
     public int GetMVCacheSettingToggleIndexByCategory(MusicCategory category)
     {
+        if (w1 == 0) goto B12;
         // cmp w1, #4
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B11;
         // cmp w1, #1
-        if (ArmCondition.EQ) goto B5;
-        if (w1 != 0) goto B6;
+        if (ArmCondition.NE) goto B13;
         return Result();
 
-    B4:
+    B11:
         return Result();
 
-    B5:
+    B12:
         return Result();
 
-    B6:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -105,17 +105,17 @@ class MVCacheSettingData
 
     public void SetCacheMVIds(MusicCategory category, List<int> ids)
     {
+        if (w1 == 0) goto B11;
         // cmp w1, #4
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B10;
         // cmp w1, #1
-        if (ArmCondition.EQ) goto B5;
-        if (w1 != 0) goto B6;
+        if (ArmCondition.NE) goto B6;
         TailCall(Unresolved);
 
-    B4:
+    B10:
         TailCall(Unresolved);
 
-    B5:
+    B11:
         TailCall(Unresolved);
 
     B6:

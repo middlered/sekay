@@ -5,7 +5,7 @@ class CompleteReadExpRewardDialog
 {
     public CompleteReadExpRewardDialog()
     {
-        TailCall(Sekai.Common1ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     protected override void CloseAnimation()
@@ -54,7 +54,7 @@ class CompleteReadExpRewardDialog
 
     private void Finish()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -63,8 +63,10 @@ class CompleteReadExpRewardDialog
 
     protected override void OnClickOK()
     {
-        if (w8 == 0) goto B2;
-        TailCall(Sekai.Common1ButtonDialog.OnClickOK);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
+        CP.SystemUtility.SafeCallback(/* … */);
+        TailJumpIndirect(x2);
 
     B2:
         return;
@@ -74,14 +76,14 @@ class CompleteReadExpRewardDialog
     {
         if (x0 == 0) goto B8;
         CompleteReadExpLayout.IsPlay(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B9;
         if (x0 == 0) goto B8;
         CompleteReadExpLayout.Stop(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.CompleteReadExpLayout.Setup);
 
-    B5:
-        if (w8 == 0) goto B7;
+    B9:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         return;
 
     B7:
@@ -93,7 +95,7 @@ class CompleteReadExpRewardDialog
 
     private void OnFinishedAnimation()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -232,18 +234,18 @@ class CompleteReadExpRewardDialog
 
     public static UniTask ShowCompleteReadExpRewardDialog(int beforeTotalExp, int afterTotalExp)
     {
-        // Async MoveNext: 1256 bytes, 71 blocks, 30 conditional branches.
+        // Async MoveNext: 1212 bytes, 68 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.CompleteReadExpRewardDialog.Setup x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1332 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

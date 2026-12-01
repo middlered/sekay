@@ -74,12 +74,12 @@ class MaterialExchangeGroupingCostData
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -95,12 +95,12 @@ class MaterialExchangeGroupingCostData
         goto B6;
 
     B15:
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B54:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:

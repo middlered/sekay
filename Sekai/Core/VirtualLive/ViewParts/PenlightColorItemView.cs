@@ -34,29 +34,28 @@ class PenlightColorItemView
     B2:
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.transform;
-        if (w8 == 0) goto B9;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
 
-    B5:
-        if (w8 != 0) goto B7;
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B7:
-        if (x21 != 0) goto B13;
-        goto B18;
+    B21:
+        goto B25;
 
-    B9:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
 
-    B10:
-        if (w8 != 0) goto B12;
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B12:
+    B24:
+
+    B25:
         if (x21 == 0) goto B18;
-
-    B13:
         UnityEngine.Transform.set_localScale(/* … */);
         if (w8 != 0) goto B15;
         UnresolvedCall();

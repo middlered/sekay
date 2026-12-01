@@ -59,22 +59,24 @@ class CutInTrack
         Core.Live.CutInMixerBehaviour.Setup(/* … */);
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B60;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B77;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B79;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B77:
         UnresolvedCall();
-        goto B15;
+        CallIndirect(x9);
+        if (x0 != 0) goto B16;
+        goto B55;
 
-    B14:
-
-    B15:
-        CallIndirect(x8);
+    B79:
+        CallIndirect(x9);
         if (x0 == 0) goto B55;
+
+    B16:
         goto B19;
 
     B18:
@@ -119,21 +121,21 @@ class CutInTrack
         if (ArmCondition.HS) goto B38;
 
     B36:
-        if (w8 != 0) goto B74;
+        if (w8 != 0) goto B80;
         goto B39;
 
     B38:
         // cmp x10, x9
-        if (w8 != 0) goto B74;
+        if (w8 != 0) goto B80;
 
     B39:
         UnresolvedCall();
 
-    B74:
+    B80:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
+        if (w0 != 0) goto B18;
         if (x20 == 0) goto B58;
-        Core.Live.CutInClip.Setup(/* … */);
+        _ = UnityEngine.Timeline.TimelineClip.end;
         goto B18;
 
     B43:
@@ -187,24 +189,24 @@ class CutInTrack
 
     B61:
         UnresolvedCall();
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
 
-    B69:
+    B82:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B73;
+        if (ArmCondition.NE) goto B84;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B44;
         goto B51;
 
-    B73:
+    B84:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

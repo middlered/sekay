@@ -5,7 +5,7 @@ class Converter
 {
     static Converter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -16,7 +16,7 @@ class Converter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Text.RegularExpressions.Regex>(/* … */);
         UnresolvedCall();
@@ -130,7 +130,7 @@ class Converter
         if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SUS.EventInfo>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         return;
@@ -155,12 +155,12 @@ class Converter
     B2:
         if (x0 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B36;
+        if (w0 == 0) goto B81;
         if (x0 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B35;
+        if (w0 == 0) goto B81;
         if (x0 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B77;
@@ -198,29 +198,22 @@ class Converter
         if (x0 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B77;
-        if (w8 == 0) goto B59;
+        if (w8 == 0) goto B81;
         if (x0 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B77;
-        // cmp w8, #2
-        if (ArmCondition.LS) goto B37;
-        goto B47;
 
-    B35:
-
-    B36:
+    B81:
         // cmp w8, #2
         if (ArmCondition.HI) goto B47;
-
-    B37:
         if (x0 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x27 == 0) goto B77;
+        if (x25 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
     B41:
@@ -232,8 +225,8 @@ class Converter
         if (x0 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x27 == 0) goto B77;
+        CallConstructor<SUS.NoteInfo>(/* … */);
+        if (x28 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
     B47:
@@ -249,48 +242,8 @@ class Converter
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B77;
-        if (w19 == 0) goto B66;
-        // cmp w19, #1
-        if (ArmCondition.NE) goto B61;
-        // cmp w8, #4
-        if (ArmCondition.NE) goto B61;
-        goto B65;
-
-    B59:
-        // cmp w8, #2
-        if (ArmCondition.LS) goto B37;
-        goto B47;
-
-    B61:
-        // cmp w19, #3
-        if (ArmCondition.NE) goto B64;
-        // cmp w8, #4
-        if (ArmCondition.NE) goto B64;
-        goto B65;
-
-    B64:
-        // cmp w8, #5
-        // ccmp w19, #1, #0, eq
-
-    B65:
-
-    B66:
-        if (w22 == 0) goto B68;
-
-    B68:
-        if (w21 == 0) goto B70;
-
-    B70:
-        if (w28 == 0) goto B72;
-
-    B72:
-        System.Single.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B74;
-
-    B74:
-        // cmn w8, #1
-        if (ArmCondition.EQ) goto B76;
+        if (x0 == 0) goto B77;
+        SUS.NoteInfo.Update(/* … */);
 
     B76:
         return;
@@ -331,53 +284,17 @@ class Converter
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B35;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B35;
-        if (w22 == 0) goto B24;
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B19;
-        // cmp w8, #4
-        if (ArmCondition.NE) goto B19;
-        goto B23;
+        if (x0 == 0) goto B35;
+        SUS.NoteInfo.Update(/* … */);
+        goto B34;
 
     B16:
         if (x0 == 0) goto B35;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        // cmp w22, #0xe
+        CallConstructor<SUS.NoteInfo>(/* … */);
         if (x26 == 0) goto B35;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B34;
-
-    B19:
-        // cmp w22, #3
-        if (ArmCondition.NE) goto B22;
-        // cmp w8, #4
-        if (ArmCondition.NE) goto B22;
-        goto B23;
-
-    B22:
-        // cmp w8, #5
-        // ccmp w22, #1, #0, eq
-
-    B23:
-
-    B24:
-        if (w21 == 0) goto B26;
-
-    B26:
-        if (w20 == 0) goto B28;
-
-    B28:
-        if (w19 == 0) goto B30;
-
-    B30:
-        System.Single.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B32;
-
-    B32:
-        // cmn w28, #1
-        if (ArmCondition.EQ) goto B34;
 
     B34:
         return;
@@ -555,7 +472,7 @@ class Converter
 
     private void ConvertEventList()
     {
-        // Generated implementations: 7, 264 bytes total.
+        // Generated implementations: 7, 248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -617,52 +534,54 @@ class Converter
         if (x0 == 0) goto B20;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Keys;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B16;
-        if (x22 == 0) goto B17;
+        if (w8 == 0) goto B207;
+        if (x1 == 0) goto B208;
 
-    B10:
+    B203:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B20;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B204:
+        if (x9 == 0) goto B205;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B21;
+        if (ArmCondition.EQ) goto B210;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B205:
         UnresolvedCall();
-        goto B22;
+        CallIndirect(x9);
+        if (x0 != 0) goto B211;
+        goto B179;
 
-    B16:
+    B207:
         UnresolvedCall();
-        if (x22 != 0) goto B10;
+        if (x1 != 0) goto B203;
 
-    B17:
-        if (w9 != 0) goto B19;
+    B208:
+        if (w9 != 0) goto B209;
         UnresolvedCall();
 
-    B19:
+    B209:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B204;
 
     B20:
         UnresolvedCall();
 
-    B21:
-
-    B22:
-        CallIndirect(x8);
+    B210:
+        CallIndirect(x9);
         if (x0 == 0) goto B179;
+
+    B211:
         goto B25;
 
-    B24:
-        if (x22 == 0) goto B179;
+    B212:
+        if (x21 == 0) goto B179;
 
     B25:
         if (x9 == 0) goto B29;
@@ -681,7 +600,7 @@ class Converter
     B31:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B160;
-        if (x22 == 0) goto B180;
+        if (x21 == 0) goto B180;
         if (x9 == 0) goto B37;
 
     B35:
@@ -705,40 +624,40 @@ class Converter
     B42:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B92;
-        if ((w9 & (1UL << 0)) != 0) goto B46;
+        if ((w9 & (1UL << 0)) != 0) goto B214;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B47;
-        goto B48;
+        goto B215;
 
-    B46:
-        if ((w9 & (1UL << 0)) != 0) goto B48;
+    B214:
+        if ((w9 & (1UL << 0)) != 0) goto B215;
 
     B47:
         UnresolvedCall();
 
-    B48:
+    B215:
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B98;
+        if (x21 == 0) goto B98;
         if (x0 == 0) goto B99;
         Live.MusicScore.GenerateNoteMusicScoreInfo(/* … */);
-        if (w8 == 0) goto B61;
+        if (w8 == 0) goto B218;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B60;
         // cmp w8, #2
         if (ArmCondition.NE) goto B42;
         if (x8 == 0) goto B42;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B101;
+        CallConstructor<SUS.Converter.<>c__DisplayClass46_0>(/* … */);
+        if (x22 == 0) goto B102;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Live.FeverStartEvent>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B102;
-        if (x9 == 0) goto B103;
-        if (w8 == 0) goto B63;
-        if (x25 != 0) goto B67;
+        if (x8 == 0) goto B103;
+        if (x9 == 0) goto B108;
+        if (w8 == 0) goto B219;
+        if (x24 != 0) goto B67;
         goto B64;
 
     B60:
@@ -747,16 +666,16 @@ class Converter
         UnresolvedCall();
         goto B42;
 
-    B61:
+    B218:
         UnresolvedCall();
         CallConstructor<Live.SkillEvent>(/* … */);
-        if (x22 == 0) goto B100;
+        if (x21 == 0) goto B100;
         UnresolvedCall();
         goto B42;
 
-    B63:
+    B219:
         UnresolvedCall();
-        if (x25 != 0) goto B67;
+        if (x24 != 0) goto B67;
 
     B64:
         if (w9 != 0) goto B66;
@@ -769,13 +688,13 @@ class Converter
 
     B67:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B70;
-        if (x25 != 0) goto B74;
+        if (w8 == 0) goto B221;
+        if (x24 != 0) goto B74;
         goto B71;
 
-    B70:
+    B221:
         UnresolvedCall();
-        if (x25 != 0) goto B74;
+        if (x24 != 0) goto B74;
 
     B71:
         if (w9 != 0) goto B73;
@@ -788,13 +707,13 @@ class Converter
 
     B74:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B77;
-        if (x25 != 0) goto B81;
+        if (w8 == 0) goto B223;
+        if (x24 != 0) goto B81;
         goto B78;
 
-    B77:
+    B223:
         UnresolvedCall();
-        if (x25 != 0) goto B81;
+        if (x24 != 0) goto B81;
 
     B78:
         if (w9 != 0) goto B80;
@@ -812,9 +731,9 @@ class Converter
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B104;
+        if (x0 == 0) goto B101;
         Live.FeverBeginEvent.Setup(/* … */);
-        if (x25 == 0) goto B105;
+        if (x24 == 0) goto B107;
         // cmp w8, #1
         if (ArmCondition.LT) goto B87;
 
@@ -822,7 +741,7 @@ class Converter
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B97;
         CallIndirect(x9);
-        // cmp w26, w8
+        // cmp w25, w8
         if (ArmCondition.LT) goto B85;
 
     B87:
@@ -832,26 +751,26 @@ class Converter
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Take<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B106;
+        if (x8 == 0) goto B109;
         UnresolvedCall();
         CallConstructor<Live.FeverEndEvent>(/* … */);
-        if (x0 == 0) goto B107;
+        if (x0 == 0) goto B106;
         UnresolvedCall();
-        if (x0 == 0) goto B108;
+        if (x0 == 0) goto B104;
         UnresolvedCall();
-        if (x0 == 0) goto B109;
+        if (x0 == 0) goto B105;
         UnresolvedCall();
         UnresolvedCall();
         goto B42;
 
     B92:
 
-    B93:
+    B226:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 != 0) goto B183;
-        // cmp w23, #3
-        if (ArmCondition.EQ) goto B24;
-        if (w23 == 0) goto B24;
+        if (x21 != 0) goto B183;
+        // cmp w22, #3
+        if (ArmCondition.EQ) goto B212;
+        if (w22 == 0) goto B212;
         goto B161;
 
     B97:
@@ -906,32 +825,19 @@ class Converter
         UnresolvedCall();
         goto B184;
         goto B145;
-        goto B145;
-        goto B145;
         goto B155;
+        goto B145;
+        goto B145;
         goto B145;
         goto B156;
         goto B156;
         goto B156;
-        goto B155;
-        goto B155;
-        goto B155;
-        goto B155;
-        goto B145;
-        goto B145;
-        goto B155;
-        goto B155;
-        goto B155;
-        goto B155;
-        goto B155;
-        goto B155;
-        goto B155;
         goto B145;
         goto B145;
         goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
+        goto B155;
+        goto B155;
+        goto B155;
         goto B145;
         goto B155;
         goto B155;
@@ -939,7 +845,20 @@ class Converter
         goto B155;
         goto B155;
         goto B155;
+        goto B155;
+        goto B155;
         goto B145;
+        goto B155;
+        goto B145;
+        goto B145;
+        goto B145;
+        goto B145;
+        goto B155;
+        goto B155;
+        goto B155;
+        goto B145;
+        goto B155;
+        goto B155;
 
     B145:
         goto B157;
@@ -954,18 +873,18 @@ class Converter
         goto B155;
 
     B155:
-        goto B158;
+        goto B229;
 
     B156:
 
     B157:
 
-    B158:
-        // cmp w22, #1
+    B229:
+        // cmp w21, #1
         if (ArmCondition.NE) goto B186;
         UnresolvedCall();
         UnresolvedCall();
-        goto B93;
+        goto B226;
 
     B160:
 
@@ -993,20 +912,20 @@ class Converter
         if (x0 != 0) goto B185;
         // cmp w8, #0x10
         if (ArmCondition.NE) goto B178;
-        if (w8 != 0) goto B173;
+        if (w8 != 0) goto B230;
         UnresolvedCall();
 
-    B173:
-        if (x21 != 0) goto B177;
-        if (w9 != 0) goto B176;
+    B230:
+        if (x1 != 0) goto B232;
+        if (w9 != 0) goto B231;
         UnresolvedCall();
 
-    B176:
+    B231:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B177:
+    B232:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -1040,7 +959,7 @@ class Converter
 
     B186:
         UnresolvedCall();
-        goto B197;
+        goto B233;
         goto B196;
         goto B196;
         goto B196;
@@ -1051,12 +970,12 @@ class Converter
         goto B196;
 
     B195:
-        goto B197;
+        goto B233;
 
     B196:
 
-    B197:
-        // cmp w22, #1
+    B233:
+        // cmp w21, #1
         if (ArmCondition.NE) goto B201;
         UnresolvedCall();
         UnresolvedCall();
@@ -1071,12 +990,12 @@ class Converter
 
     private void ConvertFlickNote(ref int id, ref NoteInfo noteInfo, ref MusicScoreInfo info, ref int laneStart, ref int laneEnd, ref NoteCategory category)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w9 == 0) goto B5;
+    B13:
+        if ((w9 & (1UL << 0)) == 0) goto B5;
         if (x8 == 0) goto B12;
         // cmp w9, #1
         // cmp w9, #2
@@ -1103,12 +1022,12 @@ class Converter
 
     private void ConvertFrictionFlickNote(ref int id, ref NoteInfo noteInfo, ref MusicScoreInfo info, ref int laneStart, ref int laneEnd, ref NoteCategory category)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w9 == 0) goto B5;
+    B13:
+        if ((w9 & (1UL << 0)) == 0) goto B5;
         if (x8 == 0) goto B12;
         // cmp w9, #1
         // cmp w9, #2
@@ -1160,10 +1079,10 @@ class Converter
         if (x8 == 0) goto B20;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B12:
+    B23:
         UnityEngine.Debug.LogError(/* … */);
 
     B13:
@@ -1241,10 +1160,10 @@ class Converter
         if (x8 == 0) goto B20;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B12:
+    B23:
         UnityEngine.Debug.LogError(/* … */);
 
     B13:
@@ -1384,10 +1303,10 @@ class Converter
         if (x8 == 0) goto B20;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B12:
+    B23:
         UnityEngine.Debug.LogError(/* … */);
 
     B13:
@@ -1481,10 +1400,10 @@ class Converter
         if (x8 == 0) goto B20;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B12:
+    B23:
         UnityEngine.Debug.LogError(/* … */);
 
     B13:
@@ -1514,8 +1433,8 @@ class Converter
 
     private void ConvertMusicEventList()
     {
-        // Generated implementations: 10, 332 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 10, 288 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B157;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1580,20 +1499,20 @@ class Converter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B157:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x26 == 0) goto B54;
+        CallConstructor<SUS.Converter.<>c__DisplayClass28_0>(/* … */);
+        if (x25 == 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (w8 == 0) goto B6;
-        if (x23 != 0) goto B10;
+        if (x23 != 0) goto B29;
         goto B7;
 
     B6:
         UnresolvedCall();
-        if (x23 != 0) goto B10;
+        if (x23 != 0) goto B29;
 
     B7:
         if (w9 != 0) goto B9;
@@ -1604,29 +1523,13 @@ class Converter
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B29:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
     B12:
-        if (x23 != 0) goto B16;
-        if (w9 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B16:
-        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        if (x24 != 0) goto B22;
+        if (x23 != 0) goto B159;
         if (w9 != 0) goto B21;
         UnresolvedCall();
 
@@ -1635,43 +1538,59 @@ class Converter
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+    B159:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        if (w8 == 0) goto B25;
-        if (x25 != 0) goto B29;
-        goto B26;
-
-    B25:
-        UnresolvedCall();
-        if (x25 != 0) goto B29;
-
-    B26:
-        if (w9 != 0) goto B28;
+        if (w8 != 0) goto B161;
         UnresolvedCall();
 
-    B28:
+    B161:
+        if (x24 != 0) goto B165;
+        if (w9 != 0) goto B164;
+        UnresolvedCall();
+
+    B164:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B29:
+    B165:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        if (w8 == 0) goto B25;
+        if (x25 != 0) goto B168;
+        goto B26;
+
+    B25:
+        UnresolvedCall();
+        if (x25 != 0) goto B168;
+
+    B26:
+        if (w9 != 0) goto B167;
+        UnresolvedCall();
+
+    B167:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B168:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B31;
         UnresolvedCall();
 
     B31:
-        if (x25 != 0) goto B35;
-        if (w9 != 0) goto B34;
+        if (x25 != 0) goto B171;
+        if (w9 != 0) goto B170;
         UnresolvedCall();
 
-    B34:
+    B170:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B35:
+    B171:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B38;
@@ -1714,7 +1633,7 @@ class Converter
 
     B51:
         // cmp w26, w8
-        if (ArmCondition.GE) goto B55;
+        if (ArmCondition.GE) goto B172;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B54;
         UnresolvedCall();
@@ -1725,37 +1644,37 @@ class Converter
     B54:
         UnresolvedCall();
 
-    B55:
-        if (x0 == 0) goto B54;
+    B172:
+        if (x24 == 0) goto B54;
         if (x21 == 0) goto B66;
         // cmp w8, #1
         if (ArmCondition.LT) goto B73;
 
-    B59:
+    B173:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B54;
         UnresolvedCall();
         CallConstructor<Live.HighSpeedEventData>(/* … */);
         UnresolvedCall();
         // cmp w23, w8
-        if (ArmCondition.LT) goto B59;
+        if (ArmCondition.LT) goto B173;
         if (x25 != 0) goto B74;
         goto B54;
 
     B63:
         // cmp w8, #1
         if (ArmCondition.GE) goto B154;
-        if (x0 == 0) goto B54;
+        if (x24 == 0) goto B54;
 
     B66:
         // cmp w8, #1
-        if (ArmCondition.GE) goto B150;
+        if (ArmCondition.GE) goto B190;
         if (x25 == 0) goto B54;
         // cmp w8, #0
         if (ArmCondition.GT) goto B152;
         if (x26 == 0) goto B54;
         // cmp w8, #0
-        if (ArmCondition.LE) goto B84;
+        if (ArmCondition.LE) goto B177;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B54;
         UnresolvedCall();
@@ -1781,7 +1700,7 @@ class Converter
     B79:
         if (x26 == 0) goto B54;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B84;
+        if (ArmCondition.LT) goto B177;
 
     B82:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -1792,12 +1711,12 @@ class Converter
         // cmp w23, w8
         if (ArmCondition.LT) goto B82;
 
-    B84:
-        if (w8 != 0) goto B86;
+    B177:
+        if (w8 != 0) goto B178;
         UnresolvedCall();
 
-    B86:
-        if (x22 != 0) goto B90;
+    B178:
+        if (x1 != 0) goto B180;
         if (w9 != 0) goto B89;
         UnresolvedCall();
 
@@ -1806,7 +1725,7 @@ class Converter
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B90:
+    B180:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -1817,22 +1736,22 @@ class Converter
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         // cmp w8, #1
         if (ArmCondition.LT) goto B142;
-        goto B95;
+        goto B183;
 
     B93:
 
-    B94:
+    B182:
         CallConstructor<Live.MusicScoreInfo>(/* … */);
         UnresolvedCall();
-        // cmp x27, x8
+        // cmp x26, x8
         if (ArmCondition.GE) goto B143;
 
-    B95:
+    B183:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        // cmp x27, x8
+        CallConstructor<SUS.Converter.<>c__DisplayClass28_1>(/* … */);
+        // cmp x26, x8
         if (ArmCondition.HS) goto B149;
-        if (x25 == 0) goto B54;
+        if (x24 == 0) goto B54;
         UnresolvedCall();
         if (x8 == 0) goto B106;
         // cmp w10, w12
@@ -1872,10 +1791,10 @@ class Converter
 
     B111:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B117;
+        if ((w8 & (1UL << 0)) == 0) goto B186;
 
-    B112:
-        if (x28 != 0) goto B118;
+    B185:
+        if (x19 != 0) goto B118;
         goto B54;
 
     B114:
@@ -1886,11 +1805,11 @@ class Converter
         if (w8 == 0) goto B111;
 
     B116:
-        if ((w8 & (1UL << 0)) != 0) goto B112;
+        if ((w8 & (1UL << 0)) != 0) goto B185;
 
-    B117:
+    B186:
         UnresolvedCall();
-        if (x28 == 0) goto B54;
+        if (x19 == 0) goto B54;
 
     B118:
         CallIndirect(x8);
@@ -1921,7 +1840,7 @@ class Converter
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
 
     B129:
-        if (x8 == 0) goto B94;
+        if (x8 == 0) goto B182;
         // cmp w10, w12
         if (ArmCondition.LO) goto B132;
         // cmp x12, x11
@@ -1941,10 +1860,10 @@ class Converter
 
     B136:
         // cmp w10, w12
-        if (ArmCondition.LO) goto B94;
+        if (ArmCondition.LO) goto B182;
         // cmp x9, x11
-        if (ArmCondition.NE) goto B94;
-        goto B94;
+        if (ArmCondition.NE) goto B182;
+        goto B182;
 
     B139:
         goto B141;
@@ -1952,7 +1871,7 @@ class Converter
     B140:
 
     B141:
-        goto B94;
+        goto B182;
 
     B142:
         if (x20 == 0) goto B54;
@@ -1965,12 +1884,12 @@ class Converter
         // cmp w8, #2
         if (ArmCondition.LT) goto B147;
 
-    B146:
+    B189:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
         // cmp w21, w8
-        if (ArmCondition.LT) goto B146;
+        if (ArmCondition.LT) goto B189;
 
     B147:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
@@ -1981,7 +1900,7 @@ class Converter
     B149:
         UnresolvedCall();
 
-    B150:
+    B190:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B54;
         UnresolvedCall();
@@ -2005,7 +1924,7 @@ class Converter
 
     private void ConvertMusicScoreNoteList()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2105,17 +2024,19 @@ class Converter
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B15;
 
-    B6:
-        if (x9 == 0) goto B10;
+    B113:
+        if (x9 == 0) goto B114;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B116;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B114:
         UnresolvedCall();
-        goto B17;
+        CallIndirect(x9);
+        if (x0 != 0) goto B18;
+        goto B79;
 
     B11:
         UnresolvedCall();
@@ -2130,22 +2051,22 @@ class Converter
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B113;
 
     B15:
         UnresolvedCall();
 
-    B16:
-
-    B17:
-        CallIndirect(x8);
+    B116:
+        CallIndirect(x9);
         if (x0 == 0) goto B79;
-        goto B20;
+
+    B18:
+        goto B117;
 
     B19:
         if (x21 == 0) goto B79;
 
-    B20:
+    B117:
         if (x9 == 0) goto B24;
 
     B22:
@@ -2192,12 +2113,12 @@ class Converter
     B40:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B65;
-        if ((w9 & (1UL << 0)) != 0) goto B44;
+        if ((w9 & (1UL << 0)) != 0) goto B118;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B45;
         goto B46;
 
-    B44:
+    B118:
         if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B45:
@@ -2209,7 +2130,7 @@ class Converter
         if (x21 == 0) goto B70;
         if (x0 == 0) goto B71;
         Live.MusicScore.GenerateNoteMusicScoreInfo(/* … */);
-        if (w10 == 0) goto B51;
+        if ((w10 & (1UL << 0)) == 0) goto B51;
         // cmp w8, #0xd
         if (ArmCondition.LS) goto B52;
         goto B39;
@@ -2247,12 +2168,12 @@ class Converter
 
     B65:
 
-    B66:
+    B120:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 != 0) goto B84;
-        // cmp w28, #3
+        // cmp w23, #3
         if (ArmCondition.EQ) goto B19;
-        if (w28 == 0) goto B19;
+        if (w23 == 0) goto B19;
         goto B101;
 
     B70:
@@ -2273,7 +2194,7 @@ class Converter
         if (ArmCondition.NE) goto B86;
         UnresolvedCall();
         UnresolvedCall();
-        goto B66;
+        goto B120;
 
     B79:
         UnresolvedCall();
@@ -2445,124 +2366,242 @@ class Converter
 
     private void CreateNoteBarData(int bar, int laneType, int lane, string[] values, float[] speedRatios, int longNo = -1)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B62;
+    B9:
+        if (x20 == 0) goto B61;
+        // cmp w9, #0xd
+        if (ArmCondition.NE) goto B75;
+        // cmp w23, #1
+        if (ArmCondition.NE) goto B91;
         // cmp w8, #1
         if (ArmCondition.LT) goto B60;
         goto B8;
 
-    B5:
-
-    B6:
-        SUS.Converter.AddEventInfo(/* … */);
-
-    B7:
-        // cmp x28, x8
+    B67:
+        // cmp x21, x8
         if (ArmCondition.GE) goto B60;
 
     B8:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
-        if (x20 == 0) goto B13;
-        // cmp x28, x8
-        if (ArmCondition.HS) goto B61;
+        if ((w0 & (1UL << 0)) != 0) goto B67;
+        if (x19 == 0) goto B70;
+        // cmp x21, x8
+        if (ArmCondition.HS) goto B101;
+
+    B70:
+        CP.TextUtility.SubstringAtCount(/* … */);
+        if (x0 == 0) goto B61;
+        if (w8 == 0) goto B101;
+        System.Int32.Parse(/* … */);
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B101;
+        SUS.Converter.GetNoteWidth(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.HI) goto B67;
+        SUS.Converter.AddEventInfo(/* … */);
+        goto B67;
+
+    B75:
+        // cmn w25, #1
+        if (ArmCondition.EQ) goto B102;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B60;
+        goto B80;
+
+    B78:
+        SUS.Converter.AddNoteInfo(/* … */);
+
+    B79:
+        // cmp x22, x8
+        if (ArmCondition.GE) goto B60;
+
+    B80:
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B79;
+        if (x19 == 0) goto B13;
+        // cmp x22, x8
+        if (ArmCondition.HS) goto B101;
         CP.TextUtility.SubstringAtCount(/* … */);
         if (x0 != 0) goto B14;
-        goto B62;
+        goto B61;
 
     B13:
         CP.TextUtility.SubstringAtCount(/* … */);
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B61;
 
     B14:
-        if (w8 == 0) goto B61;
+        if (w8 == 0) goto B101;
         System.Int32.Parse(/* … */);
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B61;
+        if (ArmCondition.EQ) goto B101;
         SUS.Converter.GetNoteWidth(/* … */);
-        // cmp w22, #0xd
-        if (ArmCondition.NE) goto B21;
-        // cmp w23, #1
-        if (ArmCondition.NE) goto B7;
-        // cmp w26, #2
-        if (ArmCondition.EQ) goto B5;
-        // cmp w26, #1
-        if (ArmCondition.NE) goto B7;
-        goto B6;
-
-    B21:
-        // cmn w19, #1
-        if (ArmCondition.EQ) goto B27;
         // cmp w23, #9
-        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.EQ) goto B88;
         // cmp w23, #3
-        if (ArmCondition.NE) goto B7;
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x9);
-        goto B54;
-
-    B27:
-        // cmp w23, #5
-        if (ArmCondition.EQ) goto B35;
-        // cmp w23, #1
-        if (ArmCondition.NE) goto B7;
-        // cmp w8, #7
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x9);
-        goto B39;
-
-    B32:
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x9);
-        goto B54;
-
-    B35:
+        if (ArmCondition.NE) goto B79;
         // cmp w8, #5
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x9);
-        goto B57;
+        if (ArmCondition.HS) goto B79;
+        if ((w9 & (1UL << 0)) == 0) goto B79;
+        goto B78;
 
-    B39:
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B57;
-        goto B56;
-        goto B56;
-        goto B59;
-        goto B54;
-        goto B6;
-        goto B54;
-        goto B59;
+    B88:
+        // cmp w8, #5
+        if (ArmCondition.HS) goto B79;
+        if ((w9 & (1UL << 0)) == 0) goto B79;
+        goto B78;
+
+    B91:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B60;
+        goto B95;
+
+    B93:
+        SUS.Converter.GetNoteWidth(/* … */);
+
+    B94:
+        // cmp x22, x8
+        if (ArmCondition.GE) goto B60;
+
+    B95:
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B94;
+        if (x19 == 0) goto B98;
+        // cmp x22, x8
+        if (ArmCondition.HS) goto B101;
+
+    B98:
+        CP.TextUtility.SubstringAtCount(/* … */);
+        if (x0 == 0) goto B61;
+        if (w8 == 0) goto B101;
+        System.Int32.Parse(/* … */);
+        // tst w8, #0xfffffffe
+        if (ArmCondition.NE) goto B93;
+
+    B101:
+        UnresolvedCall();
+
+    B102:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B60;
+        goto B108;
+
+    B103:
 
     B54:
 
-    B55:
+    B104:
 
-    B56:
+    B105:
 
-    B57:
+    B106:
         SUS.Converter.AddNoteInfo(/* … */);
-        goto B7;
 
-    B59:
-        goto B55;
+    B107:
+        // cmp x27, x8
+        if (ArmCondition.GE) goto B60;
+
+    B108:
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B107;
+        if (x19 == 0) goto B113;
+        // cmp x27, x8
+        if (ArmCondition.HS) goto B101;
+        CP.TextUtility.SubstringAtCount(/* … */);
+        if (x0 != 0) goto B114;
+        goto B61;
+
+    B113:
+        CP.TextUtility.SubstringAtCount(/* … */);
+        if (x0 == 0) goto B61;
+
+    B114:
+        if (w8 == 0) goto B101;
+        System.Int32.Parse(/* … */);
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B101;
+        SUS.Converter.GetNoteWidth(/* … */);
+        // cmp w23, #1
+        if (ArmCondition.EQ) goto B123;
+        // cmp w23, #5
+        if (ArmCondition.NE) goto B107;
+        // cmp w25, #3
+        if (ArmCondition.GT) goto B127;
+        // cmp w25, #1
+        if (ArmCondition.EQ) goto B103;
+        // cmp w25, #2
+        if (ArmCondition.EQ) goto B141;
+        // cmp w25, #3
+        if (ArmCondition.NE) goto B107;
+        goto B105;
+
+    B123:
+        // cmp w25, #4
+        if (ArmCondition.GT) goto B129;
+        // cmp w25, #2
+        if (ArmCondition.GT) goto B133;
+        // cmp w25, #1
+        if (ArmCondition.EQ) goto B40;
+        // cmp w25, #2
+        if (ArmCondition.NE) goto B107;
+        goto B31;
+
+    B127:
+        // cmp w8, #2
+        if (ArmCondition.HS) goto B139;
+        goto B106;
+
+    B129:
+        // cmp w25, #6
+        if (ArmCondition.GT) goto B136;
+        // cmp w25, #5
+        if (ArmCondition.EQ) goto B41;
+        // cmp w25, #6
+        if (ArmCondition.NE) goto B107;
+        goto B31;
+
+    B133:
+        // cmp w25, #3
+        if (ArmCondition.EQ) goto B42;
+        // cmp w25, #4
+        if (ArmCondition.NE) goto B107;
+        SUS.Converter.AddEventInfo(/* … */);
+        goto B107;
+
+    B136:
+        // cmp w25, #7
+        if (ArmCondition.EQ) goto B43;
+        // cmp w25, #8
+        if (ArmCondition.NE) goto B107;
+
+    B31:
+        goto B104;
+
+    B139:
+        // cmp w25, #4
+        if (ArmCondition.NE) goto B107;
+        goto B105;
+
+    B141:
+        goto B106;
+
+    B40:
+        goto B54;
+
+    B41:
+        goto B54;
+
+    B42:
+        goto B54;
+
+    B43:
+        goto B54;
 
     B60:
         return;
 
     B61:
-        UnresolvedCall();
-
-    B62:
         UnresolvedCall();
     }
 
@@ -2578,15 +2617,15 @@ class Converter
 
     B2:
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B18;
         UnresolvedCall();
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B15;
         if (x20 == 0) goto B6;
         UnresolvedCall();
         if (x0 == 0) goto B17;
 
     B6:
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B9;
@@ -2595,7 +2634,7 @@ class Converter
 
     B9:
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B16;
         UnresolvedCall();
         if (w8 != 0) goto B12;
         UnresolvedCall();
@@ -2604,11 +2643,11 @@ class Converter
         CP.LogUtility.LogError(/* … */);
         return;
 
-    B13:
+    B18:
         System.Single.Parse(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B16;
+        CallConstructor<SUS.TimeSignatureInfo>(/* … */);
+        if (x20 == 0) goto B15;
         TailCall(Unresolved);
 
     B15:
@@ -2858,9 +2897,9 @@ class Converter
         // cmp w0, w8
         if (ArmCondition.HI) goto B15;
         // cmp w0, w8
-        if (ArmCondition.EQ) goto B33;
+        if (ArmCondition.EQ) goto B37;
         // cmp w0, w8
-        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.EQ) goto B33;
         // cmp w0, w8
         if (ArmCondition.NE) goto B49;
         System.String.op_Equality(/* … */);
@@ -2870,9 +2909,9 @@ class Converter
     B9:
         // cmp w0, w8
         if (ArmCondition.HI) goto B20;
-        if (ArmCondition.EQ) goto B37;
-        // cmp w0, w8
         if (ArmCondition.EQ) goto B39;
+        // cmp w0, w8
+        if (ArmCondition.EQ) goto B35;
         // cmp w0, w8
         if (ArmCondition.NE) goto B49;
         System.String.op_Equality(/* … */);
@@ -3010,7 +3049,7 @@ class Converter
         if (x8 == 0) goto B207;
 
     B17:
-        goto B51;
+        goto B208;
 
     B18:
         UnresolvedCall();
@@ -3018,11 +3057,13 @@ class Converter
     B19:
         CallIndirect(x8);
 
-    B20:
-        if (x8 != 0) goto B51;
-        goto B207;
+    B50:
+        if (x8 == 0) goto B207;
 
-    B22:
+    B208:
+        if (x0 == 0) goto B207;
+        // cmp w25, w8
+        if (ArmCondition.GE) goto B206;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x27 == 0) goto B207;
         if (x9 == 0) goto B27;
@@ -3036,13 +3077,13 @@ class Converter
         UnresolvedCall();
         CallIndirect(x8);
         // cmp w0, w23
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B50;
         goto B30;
 
     B29:
         CallIndirect(x8);
         // cmp w0, w23
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B50;
 
     B30:
         if (x8 == 0) goto B207;
@@ -3060,7 +3101,7 @@ class Converter
         UnresolvedCall();
         CallIndirect(x8);
         // cmp w0, w24
-        if (ArmCondition.NE) goto B40;
+        if (ArmCondition.NE) goto B210;
         goto B206;
 
     B39:
@@ -3068,8 +3109,8 @@ class Converter
         // cmp w0, w24
         if (ArmCondition.EQ) goto B206;
 
-    B40:
-        if ((w28 & (1UL << 0)) == 0) goto B50;
+    B210:
+        if ((w26 & (1UL << 0)) == 0) goto B20;
         if (x8 == 0) goto B207;
         if (x0 == 0) goto B207;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -3084,21 +3125,16 @@ class Converter
     B48:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w0 == 0) goto B20;
+        if (w0 == 0) goto B50;
         goto B55;
 
-    B50:
-        if (x8 == 0) goto B207;
-
-    B51:
-        if (x0 == 0) goto B207;
-        // cmp w25, w8
-        if (ArmCondition.LT) goto B22;
-        goto B206;
+    B20:
+        if (x8 != 0) goto B208;
+        goto B207;
 
     B54:
         CallIndirect(x8);
-        if (w0 == 0) goto B20;
+        if (w0 == 0) goto B50;
 
     B55:
         if (x9 == 0) goto B59;
@@ -3188,10 +3224,10 @@ class Converter
 
     B91:
         CallIndirect(x9);
-        if (w8 != 0) goto B93;
+        if (w8 != 0) goto B212;
         UnresolvedCall();
 
-    B93:
+    B212:
         Live.LiveConfig.GetNoteLineParentProgress(/* … */);
         if (x9 == 0) goto B97;
 
@@ -3324,12 +3360,22 @@ class Converter
         if (x8 == 0) goto B207;
         if (x0 == 0) goto B207;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B152;
-        if (w8 == 0) goto B153;
+        if ((w8 & (1UL << 0)) == 0) goto B216;
+        if (w8 == 0) goto B217;
 
-    B145:
-        // fcmp s0, s1
+    B214:
+        if (x27 != 0) goto B146;
+        goto B207;
+
+    B216:
+        UnresolvedCall();
+        if (w8 != 0) goto B214;
+
+    B217:
+        UnresolvedCall();
         if (x27 == 0) goto B207;
+
+    B146:
         if (x9 == 0) goto B150;
 
     B148:
@@ -3343,14 +3389,6 @@ class Converter
         if (x8 != 0) goto B155;
         goto B207;
 
-    B152:
-        UnresolvedCall();
-        if (w8 != 0) goto B145;
-
-    B153:
-        UnresolvedCall();
-        goto B145;
-
     B154:
         CallIndirect(x8);
         if (x8 == 0) goto B207;
@@ -3358,12 +3396,22 @@ class Converter
     B155:
         if (x0 == 0) goto B207;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B165;
-        if (w8 == 0) goto B166;
+        if ((w8 & (1UL << 0)) == 0) goto B221;
+        if (w8 == 0) goto B222;
 
-    B158:
-        // fcmp s0, s1
+    B219:
+        if (x27 != 0) goto B159;
+        goto B207;
+
+    B221:
+        UnresolvedCall();
+        if (w8 != 0) goto B219;
+
+    B222:
+        UnresolvedCall();
         if (x27 == 0) goto B207;
+
+    B159:
         if (x9 == 0) goto B163;
 
     B161:
@@ -3376,14 +3424,6 @@ class Converter
         CallIndirect(x8);
         if (x8 != 0) goto B168;
         goto B207;
-
-    B165:
-        UnresolvedCall();
-        if (w8 != 0) goto B158;
-
-    B166:
-        UnresolvedCall();
-        goto B158;
 
     B167:
         CallIndirect(x8);
@@ -3424,19 +3464,19 @@ class Converter
     B183:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B186;
+        if (x0 != 0) goto B223;
         goto B207;
 
     B185:
         CallIndirect(x8);
         if (x0 == 0) goto B207;
 
-    B186:
+    B223:
         CallIndirect(x9);
-        if (w8 != 0) goto B188;
+        if (w9 != 0) goto B225;
         UnresolvedCall();
 
-    B188:
+    B225:
         LiveUtility.GetLaneOffset(/* … */);
         if (x8 == 0) goto B207;
         if (x0 == 0) goto B207;
@@ -3690,7 +3730,7 @@ class Converter
 
     B2:
         if (x0 != 0) goto B6;
-        goto B118;
+        goto B130;
 
     B4:
         UnresolvedCall();
@@ -3726,58 +3766,61 @@ class Converter
 
     B5:
         UnresolvedCall();
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
 
     B6:
         System.Text.RegularExpressions.Regex.Match(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         _ = System.Text.RegularExpressions.Group.Success;
         if (w0 == 0) goto B63;
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.GroupCollection.get_Item(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         CallIndirect(x9);
         System.Int32.Parse(/* … */);
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.GroupCollection.get_Item(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         CallIndirect(x9);
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.GroupCollection.get_Item(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.String.Replace(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.String.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B37;
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
     B19:
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.Regex.Matches(/* … */);
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B63;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B63;
         CP.TextUtility.SubstringAtCount(/* … */);
-        if (x0 == 0) goto B118;
-        if (w8 == 0) goto B119;
+        if (x0 == 0) goto B130;
+        if (w8 == 0) goto B118;
         System.Int32.Parse(/* … */);
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B119;
+        if (ArmCondition.EQ) goto B118;
         SUS.Converter.GetNoteLine(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x25 == 0) goto B118;
+        if (x25 == 0) goto B130;
         _ = System.Text.RegularExpressions.MatchCollection.Count;
         // cmp w0, #1
         if (ArmCondition.LT) goto B46;
         goto B29;
+
+    B122:
+        UnresolvedCall();
 
     B28:
         _ = System.Text.RegularExpressions.MatchCollection.Count;
@@ -3786,24 +3829,23 @@ class Converter
 
     B29:
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         _ = System.Text.RegularExpressions.Group.Success;
         if (w0 == 0) goto B28;
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.GroupCollection.get_Item(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         CallIndirect(x9);
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.GroupCollection.get_Item(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         CallIndirect(x9);
         System.Single.Parse(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B118;
-        UnresolvedCall();
-        goto B28;
+        if (x24 != 0) goto B122;
+        goto B130;
 
     B37:
         System.String.Replace(/* … */);
@@ -3821,11 +3863,11 @@ class Converter
 
     B41:
         CP.TextUtility.SubstringAtCount(/* … */);
-        if (x0 == 0) goto B118;
-        if (w8 == 0) goto B119;
+        if (x0 == 0) goto B130;
+        if (w8 == 0) goto B118;
         System.Int32.Parse(/* … */);
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B119;
+        if (ArmCondition.EQ) goto B118;
         SUS.Converter.GetNoteLine(/* … */);
         // cmp w22, #9
         // ccmp w8, #0, #4, ls
@@ -3833,10 +3875,10 @@ class Converter
         goto B62;
 
     B46:
-        if (w8 != 0) goto B48;
+        if (w8 != 0) goto B125;
         UnresolvedCall();
 
-    B48:
+    B125:
         if (x25 != 0) goto B52;
         if (w9 != 0) goto B51;
         UnresolvedCall();
@@ -3865,8 +3907,8 @@ class Converter
     B58:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x26 == 0) goto B118;
-        // cmp w2, #9
+        if (x26 == 0) goto B130;
+        // cmp w19, #9
         if (ArmCondition.HI) goto B63;
         // tst w8, w9
         if (ArmCondition.EQ) goto B63;
@@ -3879,58 +3921,61 @@ class Converter
         UnresolvedCall();
 
     B65:
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.Regex.Match(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         _ = System.Text.RegularExpressions.Group.Success;
         if (w0 == 0) goto B117;
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.GroupCollection.get_Item(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         CallIndirect(x9);
         System.Int32.Parse(/* … */);
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.GroupCollection.get_Item(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         CallIndirect(x9);
         System.Int32.Parse(/* … */);
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.GroupCollection.get_Item(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         CallIndirect(x9);
         SUS.Converter.GetNoteLine(/* … */);
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.GroupCollection.get_Item(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         CallIndirect(x9);
         System.Int32.Parse(/* … */);
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.GroupCollection.get_Item(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.String.Replace(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.String.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B96;
         if (w8 != 0) goto B83;
         UnresolvedCall();
 
     B83:
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.Regex.Matches(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x25 == 0) goto B118;
+        if (x25 == 0) goto B130;
         _ = System.Text.RegularExpressions.MatchCollection.Count;
         // cmp w0, #1
         if (ArmCondition.LT) goto B98;
         goto B88;
+
+    B128:
+        UnresolvedCall();
 
     B87:
         _ = System.Text.RegularExpressions.MatchCollection.Count;
@@ -3939,24 +3984,25 @@ class Converter
 
     B88:
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         _ = System.Text.RegularExpressions.Group.Success;
         if (w0 == 0) goto B87;
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.GroupCollection.get_Item(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         CallIndirect(x9);
         CallIndirect(x9);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         System.Text.RegularExpressions.GroupCollection.get_Item(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         CallIndirect(x9);
         System.Single.Parse(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B118;
+        if (x24 != 0) goto B128;
+
+    B130:
         UnresolvedCall();
-        goto B87;
 
     B96:
         CP.TextUtility.SubstringAtCount(/* … */);
@@ -4006,7 +4052,7 @@ class Converter
     B112:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B130;
         // cmp w21, #9
         if (ArmCondition.HI) goto B117;
         // tst w8, w9
@@ -4019,9 +4065,6 @@ class Converter
         return;
 
     B118:
-        UnresolvedCall();
-
-    B119:
         UnresolvedCall();
     }
 
@@ -4099,7 +4142,7 @@ class Converter
         CallIndirect(x9);
         System.Single.Parse(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SUS.HighSpeedInfo>(/* … */);
         if (x21 == 0) goto B26;
         UnresolvedCall();
         goto B11;
@@ -4185,7 +4228,7 @@ class Converter
         CallIndirect(x9);
         System.Single.Parse(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SUS.VolumeInfo>(/* … */);
         if (x21 == 0) goto B26;
         UnresolvedCall();
         goto B11;
@@ -4256,26 +4299,22 @@ class Converter
         if (x0 == 0) goto B42;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x22 == 0) goto B42;
-        if (w8 == 0) goto B19;
-        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
+        UnresolvedCall();
+
+    B45:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
 
     B14:
         // fcmp s0, s1
         if (x8 == 0) goto B42;
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         if (w8 == 0) goto B22;
 
     B17:
         if (x1 != 0) goto B23;
         goto B42;
-
-    B19:
-        UnresolvedCall();
-        if (w8 != 0) goto B14;
-
-    B20:
-        UnresolvedCall();
-        goto B14;
 
     B21:
         UnresolvedCall();
@@ -4426,15 +4465,16 @@ class Converter
 
     B10:
         if (x8 == 0) goto B20;
-        if (x9 == 0) goto B14;
+        if (x9 == 0) goto B21;
         // cmp w12, w11
         if (ArmCondition.HS) goto B18;
 
     B13:
         goto B19;
 
-    B14:
-        if (w9 == 0) goto B17;
+    B21:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B17;
         Live.NoteBase.SetPairNote(/* … */);
         if (x0 == 0) goto B20;
         Live.NoteBase.SetPairNote(/* … */);
@@ -4510,28 +4550,30 @@ class Converter
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B36;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B28;
+        if (ArmCondition.LT) goto B43;
         goto B22;
 
-    B21:
-        // cmp w23, w8
-        if (ArmCondition.GE) goto B28;
+    B41:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B43;
 
     B22:
         if (x0 == 0) goto B36;
-        if (x22 == 0) goto B21;
+        if (x22 == 0) goto B41;
         // cmp w11, w10
         if (ArmCondition.LO) goto B35;
         // cmp x9, x1
         if (ArmCondition.NE) goto B35;
-        if (w9 == 0) goto B21;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B41;
         Live.NoteBase.SetPairNote(/* … */);
         Live.NoteBase.SetPairNote(/* … */);
-        goto B21;
+        goto B41;
 
-    B28:
+    B43:
         ImprovedLinq.Last<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B34;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
         if (w8 == 0) goto B37;
         if (x0 == 0) goto B36;
         Live.NoteBase.SetPairNote(/* … */);

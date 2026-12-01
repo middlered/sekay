@@ -71,27 +71,28 @@ class ChallengeLiveUtility
         if (ArmCondition.LT) goto B13;
         goto B6;
 
-    B4:
+    B16:
         UnresolvedCall();
-
-    B5:
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w22, w20
         if (ArmCondition.EQ) goto B14;
 
     B6:
         ChallengeLiveUtility.GetMasterChallengeLiveStage(/* … */);
         if (x0 == 0) goto B15;
-        if (x9 == 0) goto B4;
+        if (x9 == 0) goto B16;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B18;
         if (ArmCondition.NE) goto B9;
-        goto B4;
+        goto B16;
 
-    B12:
-        goto B5;
+    B18:
+        CallIndirect(x9);
+        // cmp w22, w20
+        if (ArmCondition.NE) goto B6;
+        goto B14;
 
     B13:
 
@@ -127,7 +128,7 @@ class ChallengeLiveUtility
 
     public static int GetRemainingCount()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -150,31 +151,31 @@ class ChallengeLiveUtility
         if (x0 == 0) goto B14;
         if (x0 == 0) goto B14;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 == 0) goto B10;
-        if (x20 == 0) goto B11;
+        if (w8 == 0) goto B17;
+        if (x1 == 0) goto B18;
 
-    B8:
+    B16:
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
-        if (x22 == 0) goto B14;
+        if (x21 == 0) goto B14;
 
     B9:
         CP.MathUtility.ClampMin(/* … */);
         return Result();
 
-    B10:
+    B17:
         UnresolvedCall();
-        if (x20 != 0) goto B8;
+        if (x1 != 0) goto B16;
 
-    B11:
-        if (w9 != 0) goto B13;
+    B18:
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B13:
+    B19:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
-        if (x22 != 0) goto B9;
+        if (x21 != 0) goto B9;
 
     B14:
         UnresolvedCall();

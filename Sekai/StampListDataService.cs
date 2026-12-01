@@ -10,7 +10,7 @@ class StampListDataService
 
     private IReadOnlyList<UserStamp> CollectCheerfulUserStamp()
     {
-        // Generated implementations: 2, 164 bytes total.
+        // Generated implementations: 2, 160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -35,15 +35,15 @@ class StampListDataService
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         MasterDataManager.GetMasterStampCheerfulCarnival(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B9:
-        if (x21 != 0) goto B13;
-        if (w9 != 0) goto B12;
+    B16:
+        if (x20 != 0) goto B13;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -61,7 +61,7 @@ class StampListDataService
 
     public IReadOnlyList<UserStamp> CollectUserCharacterStamps(MasterStampModel[] stampModels, int[] filteringCharacterIds, bool isOtherChecked, StampUtility.StampSortMode currentSortMode, SortOrderBy currentOrder)
     {
-        // Generated implementations: 3, 764 bytes total.
+        // Generated implementations: 3, 768 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -137,14 +137,14 @@ class StampListDataService
     B10:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B12:
+    B23:
         StampUtility.SortAndOrderStampList(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B22;
+        if (x23 == 0) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindAll(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (w27 == 0) goto B21;
@@ -287,7 +287,7 @@ class StampListDataService
 
     public List<StampCell.ViewData> SortAllStamps(List<StampCell.ViewData> list, StampUtility.StampSortMode currentSortMode, SortOrderBy currentOrder)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -312,10 +312,10 @@ class StampListDataService
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B81:
         UnresolvedCall();
         System.Enum.Equals(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B83;
         UnresolvedCall();
         System.Enum.Equals(/* … */);
         if (w8 == 0) goto B11;
@@ -323,7 +323,7 @@ class StampListDataService
         if (x20 != 0) goto B21;
         goto B18;
 
-    B7:
+    B83:
         UnresolvedCall();
         System.Enum.Equals(/* … */);
         if (w8 == 0) goto B14;
@@ -498,7 +498,7 @@ class StampListDataService
 
     B72:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        goto B79;
+        goto B84;
 
     B73:
         UnresolvedCall();
@@ -518,14 +518,14 @@ class StampListDataService
     B78:
         System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
-    B79:
+    B84:
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
     }
 
     public List<StampSettingCell.ViewData> SortAllStamps(List<StampSettingCell.ViewData> list, StampUtility.StampSortMode currentSortMode, SortOrderBy currentOrder)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -545,10 +545,10 @@ class StampListDataService
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B53:
         UnresolvedCall();
         System.Enum.Equals(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B55;
         UnresolvedCall();
         System.Enum.Equals(/* … */);
         if (w8 == 0) goto B11;
@@ -556,7 +556,7 @@ class StampListDataService
         if (x20 != 0) goto B21;
         goto B18;
 
-    B7:
+    B55:
         UnresolvedCall();
         System.Enum.Equals(/* … */);
         if (w8 == 0) goto B14;
@@ -589,7 +589,7 @@ class StampListDataService
 
     B21:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        goto B51;
+        goto B56;
 
     B22:
         UnresolvedCall();
@@ -625,7 +625,7 @@ class StampListDataService
 
     B33:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        goto B51;
+        goto B56;
 
     B34:
         UnresolvedCall();
@@ -661,7 +661,7 @@ class StampListDataService
 
     B45:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        goto B51;
+        goto B56;
 
     B46:
         UnresolvedCall();
@@ -679,7 +679,7 @@ class StampListDataService
     B50:
         System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
-    B51:
+    B56:
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
     }

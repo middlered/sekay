@@ -278,25 +278,25 @@ class CharacterArchiveUnitTabController
 
     B46:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
 
-    B55:
+    B60:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B31;
         goto B38;
 
-    B59:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -319,7 +319,7 @@ class CharacterArchiveUnitTabController
 
     public void SelectTab(UnitType unitType)
     {
-        // Generated implementations: 1, 224 bytes total.
+        // Generated implementations: 1, 236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -355,12 +355,12 @@ class CharacterArchiveUnitTabController
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -404,24 +404,24 @@ class CharacterArchiveUnitTabController
 
     B22:
         UnresolvedCall();
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
 
-    B29:
+    B34:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B17;
         UnresolvedCall();
 
-    B32:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

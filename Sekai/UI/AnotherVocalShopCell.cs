@@ -25,7 +25,7 @@ class AnotherVocalShopCell
         if (x8 == 0) goto B13;
         UnresolvedCall();
         if (x8 == 0) goto B13;
-        if (x8 == 0) goto B13;
+        if (x23 == 0) goto B13;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Combine(/* … */);
@@ -59,14 +59,14 @@ class AnotherVocalShopCell
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B7;
         TailCall(Sekai.AnotherVocalPurchaseConfirmDialog.Setup);
@@ -113,14 +113,14 @@ class AnotherVocalShopCell
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B7;
         TailCall(Sekai.AnotherVocalPurchaseConfirmDialog.Setup);
@@ -175,15 +175,13 @@ class AnotherVocalShopCell
         UI.MusicShopCellView.Setup(/* … */);
         if (x8 == 0) goto B70;
         if (x9 == 0) goto B70;
-        if (w8 == 0) goto B21;
-        if (x0 != 0) goto B22;
-        goto B70;
+        if ((w8 & (1UL << 0)) == 0) goto B87;
+        goto B88;
 
-    B21:
-        // cmp w8, #0
+    B87:
+
+    B88:
         if (x0 == 0) goto B70;
-
-    B22:
         UnityEngine.Behaviour.set_enabled(/* … */);
         CP.GameObjectUtility.DestroyInTransform(/* … */);
         if (x0 == 0) goto B70;
@@ -193,12 +191,12 @@ class AnotherVocalShopCell
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B67;
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B90;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B90:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -214,12 +212,12 @@ class AnotherVocalShopCell
         UIPartsCharacterIcon.Setup(/* … */);
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 == 0) goto B67;
-        if ((w9 & (1UL << 0)) != 0) goto B37;
+        if ((w9 & (1UL << 0)) != 0) goto B91;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B38;
         goto B39;
 
-    B37:
+    B91:
         if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B38:
@@ -235,12 +233,12 @@ class AnotherVocalShopCell
         UIPartsCharacterIcon.Setup(/* … */);
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 == 0) goto B67;
-        if ((w9 & (1UL << 0)) != 0) goto B45;
+        if ((w9 & (1UL << 0)) != 0) goto B92;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B46;
         goto B47;
 
-    B45:
+    B92:
         if ((w9 & (1UL << 0)) != 0) goto B47;
 
     B46:
@@ -256,12 +254,12 @@ class AnotherVocalShopCell
         UIPartsCharacterIcon.Setup(/* … */);
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 == 0) goto B67;
-        if ((w9 & (1UL << 0)) != 0) goto B53;
+        if ((w9 & (1UL << 0)) != 0) goto B93;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B54;
         goto B55;
 
-    B53:
+    B93:
         if ((w9 & (1UL << 0)) != 0) goto B55;
 
     B54:
@@ -365,11 +363,11 @@ class AnotherVocalShopCell
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B15;
         _ = UnityEngine.Behaviour.enabled;
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B17;
         return;
 
-    B11:
-        if (w8 == 0) goto B13;
+    B17:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         return;
 
     B13:

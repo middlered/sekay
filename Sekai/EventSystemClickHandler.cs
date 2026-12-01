@@ -25,13 +25,13 @@ class EventSystemClickHandler
     B2:
         _ = UnityEngine.Time.realtimeSinceStartup;
         // fcmp s0, s1
-        if (ArmCondition.LS) goto B4;
+        if (ArmCondition.LS) goto B13;
 
     B3:
         return;
 
-    B4:
-        if (w8 == 0) goto B7;
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         if (x0 == 0) goto B12;
 
     B6:

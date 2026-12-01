@@ -24,7 +24,7 @@ class MultiplayCore
     private void Authentication(MultiplayCore.ServerType serverType = (MultiplayCore.ServerType)1)
     {
         // Generated implementations: 1, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33,7 +33,7 @@ class MultiplayCore
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         System.Enum.ToString(/* … */);
         UnresolvedCall();
         CallConstructor<GetUserDiarkisAuth>(/* … */);
@@ -42,7 +42,7 @@ class MultiplayCore
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B4;
+        if (x23 == 0) goto B4;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -143,31 +143,31 @@ class MultiplayCore
 
     protected override void OnInitialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(CP.Realtime.MultiplayCore<object>.OnInitialize);
     }
 
     public UniTask<bool> ReadyConnection()
     {
-        // Async MoveNext: 1084 bytes, 58 blocks, 24 conditional branches.
+        // Async MoveNext: 1048 bytes, 55 blocks, 21 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.get_IsConnected x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Application.get_internetReachability x1
-        // Generated implementations: 3, 1268 bytes total.
+        // Generated implementations: 3, 1236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -178,7 +178,7 @@ class MultiplayCore
 
     protected void SetupProtocol(UserDiarkisAuthResponse info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B108;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -200,8 +200,8 @@ class MultiplayCore
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B30;
+    B108:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         if (x20 == 0) goto B44;
         _ = UserDiarkisAuthResponse.IsValidUDP;
         if ((w0 & (1UL << 0)) == 0) goto B18;

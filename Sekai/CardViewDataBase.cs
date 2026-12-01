@@ -369,59 +369,21 @@ class CardViewDataBase
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B22;
-        if (x9 == 0) goto B22;
-        // cmp w0, #1
-        // cmp w9, #0
-        if (w8 == 0) goto B8;
+        if (x8 == 0) goto B14;
+        if (x9 == 0) goto B14;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B9;
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B10;
+        // cmp w0, #0
+        if (w9 == 0) goto B8;
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B26;
+
+    B26:
+        return Result();
 
     B8:
         return Result();
 
-    B9:
-        return Result();
-
-    B10:
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x8 == 0) goto B18;
-        if ((w8 & (1UL << 0)) == 0) goto B19;
-
-    B12:
-        if (w8 == 0) goto B20;
-
-    B13:
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-
     B14:
-        UnresolvedCall();
-
-    B15:
-        if (w8 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
-
-    B18:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-
-    B19:
-        UnresolvedCall();
-        if (w8 != 0) goto B13;
-
-    B20:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B14;
-        goto B15;
-
-    B22:
         UnresolvedCall();
     }
 
@@ -430,34 +392,21 @@ class CardViewDataBase
         if (x8 == 0) goto B6;
         if (x9 == 0) goto B6;
         // cmp w8, #1
-        // cmp w0, #0
-        // cmp w8, #2
-        if (ArmCondition.HS) goto B4;
-        return Result();
-
-    B4:
-        if (ArmCondition.NE) goto B7;
+        // ccmp w9, #0, #0, eq
         return Result();
 
     B6:
-        UnresolvedCall();
-
-    B7:
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.InvalidOperationException>(/* … */);
-        UnresolvedCall();
         UnresolvedCall();
     }
 
     public void SetEventBonus(bool isLeaderCard, bool eventCardBonusLimit)
     {
-        if (w2 == 0) goto B3;
-        if (w1 == 0) goto B5;
+        if (w2 == 0) goto B8;
+        if ((w1 & (1UL << 0)) == 0) goto B5;
         return;
 
-    B3:
-        if (w1 == 0) goto B6;
+    B8:
+        if ((w1 & (1UL << 0)) == 0) goto B6;
         return;
 
     B5:
@@ -662,12 +611,7 @@ class CardViewDataBase
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         UnresolvedCall();
         if (x19 == 0) goto B79;
-        if (x0 == 0) goto B75;
         UnresolvedCall();
-        if (x0 == 0) goto B81;
-
-    B75:
-        if (w8 == 0) goto B80;
         UnresolvedCall();
         if (w8 != 0) goto B78;
         UnresolvedCall();
@@ -729,7 +673,7 @@ class CardViewDataBase
 
     public void SetupUserCardData(bool updatedUserCard = true)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -745,7 +689,7 @@ class CardViewDataBase
 
     B2:
         if (x8 == 0) goto B17;
-        if (w19 == 0) goto B11;
+        if (w19 == 0) goto B50;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B49;
         if (x8 == 0) goto B49;
@@ -762,13 +706,13 @@ class CardViewDataBase
         if (x8 == 0) goto B32;
         if (x8 == 0) goto B49;
 
-    B11:
+    B50:
         System.String.op_Equality(/* … */);
-        if (x21 == 0) goto B49;
-        if (w8 != 0) goto B14;
+        if (x1 == 0) goto B49;
+        if (w9 != 0) goto B53;
         UnresolvedCall();
 
-    B14:
+    B53:
         CardUtility.GetTotalPower(/* … */);
         CardUtility.GetAreaItemPower(/* … */);
         CardUtility.GetCharacterRankBonusPower(/* … */);
@@ -816,11 +760,11 @@ class CardViewDataBase
         UnresolvedCall();
 
     B29:
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B54;
         UnresolvedCall();
 
-    B31:
-        goto B40;
+    B54:
+        goto B57;
 
     B32:
         if (x8 == 0) goto B45;
@@ -836,12 +780,12 @@ class CardViewDataBase
         UnresolvedCall();
 
     B37:
-        if (w8 != 0) goto B39;
+        if (w8 != 0) goto B56;
         UnresolvedCall();
 
-    B39:
+    B56:
 
-    B40:
+    B57:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -955,7 +899,8 @@ class CardViewDataBase
 
     public bool get_CanSwitchIllust()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (x0 == 0) goto B4;
         _ = MasterCard.IsOnlyAfterTraining;
         return Result();
@@ -974,7 +919,7 @@ class CardViewDataBase
 
     public CardTrainingType get_CardTrainingType()
     {
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (x0 == 0) goto B5;
         _ = MasterCard.IsOnlyAfterTraining;
         if (w0 == 0) goto B4;
@@ -997,10 +942,8 @@ class CardViewDataBase
     {
         if (x0 == 0) goto B5;
         _ = MasterCard.HasSpecialTrainingSkill;
-        if (w0 == 0) goto B3;
-        if (w8 == 0) goto B4;
-
-    B3:
+        if (w0 == 0) goto B4;
+        // cmp w8, #0
         return Result();
 
     B4:
@@ -1084,10 +1027,10 @@ class CardViewDataBase
 
     public bool get_IsOnlyAfterTraining()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MasterCard.get_IsOnlyAfterTraining);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1095,10 +1038,10 @@ class CardViewDataBase
     {
         if (x0 == 0) goto B4;
         _ = MasterCard.HasSpecialTrainingSkill;
-        if (w0 == 0) goto B3;
-        // cmp w8, #0
+        if (w0 == 0) goto B6;
+        return Result();
 
-    B3:
+    B6:
         return Result();
 
     B4:
@@ -1147,14 +1090,15 @@ class CardViewDataBase
 
     public bool get_ShouldShowAfterTrainingView()
     {
-        if (w8 == 0) goto B3;
-        if (x0 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.MasterCard.get_IsOnlyAfterTraining);
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

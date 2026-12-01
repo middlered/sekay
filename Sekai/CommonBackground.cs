@@ -10,7 +10,7 @@ class CommonBackground
 
     private void AlphaTween(bool endActive, Action<CrossFader.FinishedStatus> onFinished)
     {
-        // Generated implementations: 4, 540 bytes total.
+        // Generated implementations: 4, 552 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -48,7 +48,7 @@ class CommonBackground
         if (x22 == 0) goto B27;
         // cmp w8, #1
         if (ArmCondition.LT) goto B12;
-        if (w8 == 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
 
     B12:
         _ = UnityEngine.Object.name;
@@ -81,24 +81,24 @@ class CommonBackground
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         TailCall(DG.Tweening.TweenSettingsExtensions.OnKill<object>);
 
-    B18:
-        if (w8 != 0) goto B24;
+    B29:
+        goto B31;
 
-    B19:
+    B30:
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B12;
+
+    B31:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         if (x21 == 0) goto B27;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B27;
         _ = UnityEngine.GameObject.activeSelf;
-        if (w0 == 0) goto B24;
+        if (w0 == 0) goto B30;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B27;
         UnityEngine.GameObject.SetActive(/* … */);
-
-    B24:
-        // cmp x8, x9
-        if (ArmCondition.GE) goto B12;
-        if (w8 != 0) goto B24;
-        goto B19;
+        goto B30;
 
     B27:
         UnresolvedCall();

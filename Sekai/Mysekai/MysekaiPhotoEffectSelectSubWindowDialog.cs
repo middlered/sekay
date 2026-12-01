@@ -120,53 +120,32 @@ class MysekaiPhotoEffectSelectSubWindowDialog
     public void Setup(int selectedEffectId, Action<int> onSelectedEffect)
     {
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B7;
-        _ = MasterDataManager.MasterMysekaiPhotoEffectAll;
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
+        Mysekai.MysekaiPhotoEffectSelectSubWindowDialog.SetupData(/* … */);
         Mysekai.MysekaiPhotoEffectSelectSubWindowDialog.SetupScroller(/* … */);
-        if (x8 == 0) goto B6;
-        if (x0 == 0) goto B6;
+        if (x8 == 0) goto B18;
+        if (x0 == 0) goto B18;
         TailCall(Sekai.FixedSizeReuseScroller.Refresh);
 
-    B6:
+    B18:
         UnresolvedCall();
-
-    B7:
-        UnresolvedCall();
-        goto B14;
         // cmp w1, #1
         if (ArmCondition.NE) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B12:
+    B19:
         CP.LogUtility.LogException(/* … */);
         TailJumpIndirect(x2);
 
-    B13:
+    B20:
         UnresolvedCall();
         UnresolvedCall();
-
-    B14:
         UnresolvedCall();
 
     B15:

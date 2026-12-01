@@ -10,10 +10,10 @@ class ScreenLayerCrystalShop
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -23,7 +23,7 @@ class ScreenLayerCrystalShop
 
     private UniTaskVoid OnBootAsync(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 2476 bytes, 169 blocks, 78 conditional branches.
+        // Async MoveNext: 2428 bytes, 166 blocks, 75 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.Initialize x1
@@ -38,11 +38,11 @@ class ScreenLayerCrystalShop
         // Async call: Sekai.SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.ChangeToShopHeader x1
         // Async call: System.Action..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 2576 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2528 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -61,10 +61,10 @@ class ScreenLayerCrystalShop
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CrystalShop.CrystalShopContent.OnExited);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -86,7 +86,7 @@ class ScreenLayerCrystalShop
         if (x0 == 0) goto B10;
         // cmp w8, #8
         if (ArmCondition.NE) goto B8;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:

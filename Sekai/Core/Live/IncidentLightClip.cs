@@ -5,24 +5,24 @@ class IncidentLightClip
 {
     public IncidentLightClip()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceEnumParam<__Il2CppFullySharedGenericStructType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceColorBlend>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceVector2Blend>(/* … */);
         UnresolvedCall();

@@ -46,34 +46,34 @@ class ShowStampCardLayerButton
         if (x19 == 0) goto B46;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B46;
+        if (x27 == 0) goto B46;
         if (x0 == 0) goto B41;
         // cmp w8, #1
         if (ArmCondition.LT) goto B6;
-        goto B14;
+        goto B50;
 
     B13:
         // cmp x28, x8
         if (ArmCondition.GE) goto B7;
 
-    B14:
-        if (x22 == 0) goto B13;
+    B50:
+        if (x8 == 0) goto B13;
         MasterDataManager.GetMasterPanelMissionSheetInSession(/* … */);
         if (x0 == 0) goto B46;
-        if (x25 != 0) goto B18;
+        if (x24 != 0) goto B18;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B18:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B21;
-        if (x25 != 0) goto B25;
+        if (w8 == 0) goto B54;
+        if (x24 != 0) goto B25;
         goto B22;
 
-    B21:
+    B54:
         UnresolvedCall();
-        if (x25 != 0) goto B25;
+        if (x24 != 0) goto B25;
 
     B22:
         if (w9 != 0) goto B24;
@@ -92,26 +92,26 @@ class ShowStampCardLayerButton
         if (ArmCondition.LT) goto B34;
         goto B29;
 
-    B28:
-        // cmp w21, w8
+    B55:
+        // cmp w27, w8
         if (ArmCondition.GE) goto B35;
 
     B29:
         if (x8 == 0) goto B46;
         if (x0 == 0) goto B46;
         UserDataManager.GetMissionStatus(/* … */);
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B55;
         _ = UserMissionStatus.MissionStatus;
         if (w0 == 0) goto B40;
         _ = UserMissionStatus.MissionStatus;
         // cmp w0, #1
-        goto B28;
+        goto B55;
 
     B34:
 
     B35:
         if (x8 == 0) goto B46;
-        // cmp w26, w8
+        // cmp w25, w8
         if (ArmCondition.NE) goto B13;
         if (x0 == 0) goto B46;
         UserDataManager.GetMissionStatus(/* … */);
@@ -127,9 +127,9 @@ class ShowStampCardLayerButton
         // cmp w8, #1
         if (ArmCondition.LT) goto B6;
 
-    B43:
-        if (x10 != 0) goto B46;
-        if (ArmCondition.NE) goto B43;
+    B57:
+        if (x9 != 0) goto B46;
+        if (ArmCondition.NE) goto B57;
         goto B6;
 
     B46:
@@ -186,10 +186,10 @@ class ShowStampCardLayerButton
         // Async call: UnityEngine.Debug.LogError x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Generated implementations: 2, 1124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -207,11 +207,8 @@ class ShowStampCardLayerButton
     B2:
         if (x20 == 0) goto B8;
 
-    B3:
-        if (w8 != 0) goto B5;
-
-    B4:
-        UnresolvedCall();
+    B12:
+        if (w8 == 0) goto B13;
 
     B5:
         TailCall(Sekai.UIUtility.ShowDownloadErrorDialog);
@@ -225,7 +222,7 @@ class ShowStampCardLayerButton
 
     B7:
         UnresolvedCall();
-        if (x20 != 0) goto B3;
+        if (x20 != 0) goto B12;
 
     B8:
         if (w9 != 0) goto B10;
@@ -236,12 +233,15 @@ class ShowStampCardLayerButton
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B5;
-        goto B4;
+
+    B13:
+        UnresolvedCall();
+        goto B5;
     }
 
     private void OnDownloadFinished(AssetBundleManager.DownloadInfo info)
     {
-        // Async MoveNext: 1312 bytes, 79 blocks, 30 conditional branches.
+        // Async MoveNext: 1276 bytes, 76 blocks, 27 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AssetBundleNames.GetStampMissionAssetName x1
@@ -252,11 +252,11 @@ class ShowStampCardLayerButton
         // Async call: Sekai.ShowStampCardLayerButton.ShowStampMissionLayer x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 1348 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1312 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -311,14 +311,14 @@ class ShowStampCardLayerButton
         if (x0 == 0) goto B28;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B28;
-        goto B16;
+        goto B30;
 
     B13:
         if (x0 == 0) goto B28;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B28;
 
-    B16:
+    B30:
         TailCall(UnityEngine.GameObject.SetActive);
 
     B17:
@@ -344,10 +344,10 @@ class ShowStampCardLayerButton
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B27:
+    B31:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -417,13 +417,17 @@ class ShowStampCardLayerButton
         if (x8 == 0) goto B13;
         System.Collections.Generic.CollectionExtensions.GetValueOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B13;
-        // cmp w20, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B13;
-        // cmp w20, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (w21 == 0) goto B11;
-        if (w20 == 0) goto B12;
+        if (w20 == 0) goto B9;
+        if (x0 != 0) goto B10;
+
+    B13:
+        UnresolvedCall();
+
+    B9:
         if (x0 == 0) goto B13;
 
     B10:
@@ -431,12 +435,6 @@ class ShowStampCardLayerButton
 
     B11:
         return;
-
-    B12:
-        if (x0 != 0) goto B10;
-
-    B13:
-        UnresolvedCall();
     }
 
     private void ShowStampMissionLayer()
@@ -509,10 +507,10 @@ class ShowStampCardLayerButton
         if (x0 == 0) goto B34;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         Extensions.ApplicationLocalSettingsExtensions.SaveToStorage(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B10:
+    B37:
         AssetBundleNames.GetStampMissionAssetName(/* … */);
         AssetBundleNames.GetStampMissionSoundAssetName(/* … */);
         UnresolvedCall();
@@ -540,7 +538,7 @@ class ShowStampCardLayerButton
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
         UnresolvedCall();
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
-        if (x21 == 0) goto B34;
+        if (x23 == 0) goto B34;
         AssetBundleManager.StartBundleListDownload(/* … */);
         goto B33;
 

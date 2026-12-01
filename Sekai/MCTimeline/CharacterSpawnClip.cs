@@ -5,7 +5,7 @@ class CharacterSpawnClip
 {
     public CharacterSpawnClip()
     {
-        TailCall(UnityEngine.Playables.PlayableAsset..ctor);
+        TailCall(Sekai.MCTimeline.MCTimelineCharacterBaseClip..ctor);
     }
 
     public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)

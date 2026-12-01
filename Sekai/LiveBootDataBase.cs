@@ -69,19 +69,30 @@ class LiveBootDataBase
     public void SetLiveMode(LiveSettingData.LiveModeType liveMode)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
+        // cmp w20, #1
+        if (ArmCondition.LE) goto B24;
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B7;
+        // cmp w20, #3
+        if (ArmCondition.EQ) goto B26;
         // cmp w20, #4
-        if (ArmCondition.HI) goto B18;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B18;
         goto B17;
+
+    B24:
+        if (w20 == 0) goto B27;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B18;
         goto B17;
-        goto B17;
+
+    B7:
         if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
         _ = MasterMusic.Categories;
@@ -102,6 +113,11 @@ class LiveBootDataBase
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w0, #0
         goto B17;
+
+    B26:
+        goto B17;
+
+    B27:
 
     B17:
 

@@ -32,7 +32,7 @@ class PresentViewBase
 
     protected void ResetListViewContentPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -63,10 +63,10 @@ class PresentViewBase
 
     public void SetIndex(int index)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.SetContentFirstIndex);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

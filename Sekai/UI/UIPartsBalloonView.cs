@@ -34,7 +34,7 @@ class UIPartsBalloonView
         if (x0 == 0) goto B21;
         ScreenManager.WorldToScreenPoint(/* … */);
         if (w20 == 0) goto B13;
-        // fcmp s10, #0.0
+        // fcmp s9, #0.0
         if (ArmCondition.LE) goto B13;
         if (x19 == 0) goto B21;
         _ = UnityEngine.RectTransform.anchoredPosition;
@@ -42,11 +42,11 @@ class UIPartsBalloonView
         UnresolvedCall();
 
     B12:
-        goto B19;
+        goto B28;
 
     B13:
         if ((w20 & (1UL << 0)) != 0) goto B20;
-        // fcmp s10, #0.0
+        // fcmp s9, #0.0
         if (ArmCondition.PL) goto B20;
         if (x19 == 0) goto B21;
         _ = UnityEngine.RectTransform.anchoredPosition;
@@ -55,7 +55,7 @@ class UIPartsBalloonView
 
     B18:
 
-    B19:
+    B28:
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
 
     B20:
@@ -76,13 +76,11 @@ class UIPartsBalloonView
 
     private void Close()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B16;
+
+    B14:
         UnityEngine.Object.Destroy(/* … */);
         if (x19 == 0) goto B10;
 
@@ -98,7 +96,13 @@ class UIPartsBalloonView
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B9:
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B14;
+
+    B16:
         UnresolvedCall();
         UnityEngine.Object.Destroy(/* … */);
         if (x19 != 0) goto B4;
@@ -208,10 +212,10 @@ class UIPartsBalloonView
 
     public UniTask Setup<T>(BalloonViewContent<T> contentPrefab, T data, RectTransform areaRect, RectTransform parentRect)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -5,10 +5,10 @@ class ToolScrollView
 {
     public ToolScrollView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(FancyScrollView.FancyScrollView<__Il2CppFullySharedGenericType, object>..ctor);
     }
 
@@ -183,15 +183,19 @@ class ToolScrollView
 
     protected override void UpdatePosition(float position)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         FancyScrollView.FancyScrollView<__Il2CppFullySharedGenericType, object>.UpdatePosition(/* … */);
-        if (w8 == 0) goto B13;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
 
     B4:
         // fcmp s0, s1
@@ -214,14 +218,6 @@ class ToolScrollView
 
     B12:
         return;
-
-    B13:
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-
-    B14:
-        UnresolvedCall();
-        goto B4;
 
     B15:
         CallIndirect(x8);

@@ -10,11 +10,11 @@ class CharacterReflectionOffMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -37,9 +37,9 @@ class CharacterReflectionOffMixerBehaviour
         if (ArmCondition.EQ) goto B18;
 
     B10:
-        if (x8 == 0) goto B22;
+        if (x8 == 0) goto B21;
         // cmp x22, x9
-        if (ArmCondition.HS) goto B21;
+        if (ArmCondition.HS) goto B22;
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
@@ -57,7 +57,7 @@ class CharacterReflectionOffMixerBehaviour
         goto B9;
 
     B18:
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B21;
         Core.CharacterModel.SetReflectionOff(/* … */);
 
     B20:
@@ -72,12 +72,12 @@ class CharacterReflectionOffMixerBehaviour
 
     public void Setup(CharacterModel characterModel, TimelineClip[] clips)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

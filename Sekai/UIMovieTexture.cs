@@ -64,7 +64,7 @@ class UIMovieTexture
 
     public override UniTask Load(string assetBundleName)
     {
-        // Async MoveNext: 1840 bytes, 117 blocks, 44 conditional branches.
+        // Async MoveNext: 1804 bytes, 114 blocks, 41 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.AssetBundleNames.GetMovieAssetBundleName x1
         // Async call: Sekai.Movie.MovieManager.PreLoad x1
@@ -72,11 +72,11 @@ class UIMovieTexture
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1852 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1816 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -87,12 +87,12 @@ class UIMovieTexture
 
     public override UniTask Unload()
     {
-        // Async MoveNext: 496 bytes, 22 blocks, 9 conditional branches.
-        // Generated implementations: 2, 508 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 492 bytes, 22 blocks, 9 conditional branches.
+        // Generated implementations: 2, 504 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -102,19 +102,19 @@ class UIMovieTexture
 
     public override Material get_Material()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public RectTransform get_RectTransform()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Graphic.get_rectTransform);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -125,10 +125,10 @@ class UIMovieTexture
 
     public override Texture get_Texture()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

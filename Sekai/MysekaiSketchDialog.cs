@@ -46,16 +46,13 @@ class MysekaiSketchDialog
         if (w8 == 0) goto B21;
 
     B14:
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
 
     B15:
         UnresolvedCall();
 
-    B16:
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
+    B24:
+        if (w8 == 0) goto B26;
         TailCall(CP.LogUtility.LogError);
 
     B19:
@@ -69,7 +66,11 @@ class MysekaiSketchDialog
     B21:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B15;
-        goto B16;
+        goto B24;
+
+    B26:
+        UnresolvedCall();
+        TailCall(CP.LogUtility.LogError);
 
     B23:
         UnresolvedCall();
@@ -77,7 +78,7 @@ class MysekaiSketchDialog
 
     public UniTask Setup(string description, UserResource userResource)
     {
-        // Async MoveNext: 1240 bytes, 72 blocks, 27 conditional branches.
+        // Async MoveNext: 1228 bytes, 72 blocks, 27 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -89,11 +90,11 @@ class MysekaiSketchDialog
         // Async call: System.String.Concat x1
         // Async call: System.String.op_Inequality x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 3, 1300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1288 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

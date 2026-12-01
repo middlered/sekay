@@ -99,8 +99,8 @@ class LiveOutUIController
         if (x0 == 0) goto B11;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B5:
         if (w8 == 0) goto B10;
@@ -112,9 +112,9 @@ class LiveOutUIController
         ScreenManager.SetBaseCamera(/* … */);
         return;
 
-    B8:
+    B13:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B9:
         UnresolvedCall();
@@ -639,10 +639,10 @@ class LiveOutUIController
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B20:
+    B36:
         CP.LogUtility.LogError(/* … */);
 
     B21:

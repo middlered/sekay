@@ -54,60 +54,54 @@ class ScreenConfig
 
     public static void DownResolution(MVQualityType qualityType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B2:
+    B26:
         // cmp w19, #2
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B31;
         // cmp w19, #1
-        if (ArmCondition.NE) goto B14;
-        if (w8 != 0) goto B6;
+        if (ArmCondition.NE) goto B37;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B6:
+    B28:
         UnityEngine.Screen.SetResolution(/* … */);
-        if (w8 == 0) goto B19;
-        if (w9 != 0) goto B13;
-        goto B24;
-
-    B9:
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B11:
-        UnityEngine.Screen.SetResolution(/* … */);
-        if (w8 == 0) goto B21;
-        if (w9 == 0) goto B24;
+    B30:
+        if (w9 == 0) goto B41;
 
     B13:
         return;
 
-    B14:
-        if (w8 != 0) goto B16;
+    B31:
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B16:
+    B33:
         UnityEngine.Screen.SetResolution(/* … */);
-        if (w8 == 0) goto B23;
-        if (w9 != 0) goto B13;
-        goto B24;
-
-    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
-        if (w9 != 0) goto B13;
-        goto B24;
 
-    B21:
+    B35:
+        if (w9 != 0) goto B13;
+        goto B41;
+
+    B37:
+        if (w8 != 0) goto B39;
         UnresolvedCall();
-        if (w9 != 0) goto B13;
-        goto B24;
 
-    B23:
+    B39:
+        UnityEngine.Screen.SetResolution(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
+
+    B7:
         if (w9 != 0) goto B13;
 
-    B24:
+    B41:
         UnresolvedCall();
         return;
     }
@@ -115,28 +109,28 @@ class ScreenConfig
     public static void DownResolution(ScreenConfig.ResolutionQuality resolutionQuality)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B34;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B33:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 == 0) goto B9;
 
     B4:
         // cmp w9, w19
-        if (ArmCondition.NE) goto B10;
+        if (ArmCondition.NE) goto B35;
 
     B5:
         return;
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B33;
 
-    B7:
+    B34:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -147,53 +141,47 @@ class ScreenConfig
         // cmp w9, w19
         if (ArmCondition.EQ) goto B5;
 
-    B10:
+    B35:
         // cmp w19, #1
-        if (ArmCondition.EQ) goto B17;
-        if (w19 != 0) goto B22;
-        if (w9 != 0) goto B14;
+        if (ArmCondition.EQ) goto B40;
+        if (w19 != 0) goto B46;
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B14:
+    B37:
         UnityEngine.Screen.SetResolution(/* … */);
-        if (w8 == 0) goto B27;
-        if (w9 != 0) goto B21;
-        goto B32;
-
-    B17:
-        if (w9 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B19:
-        UnityEngine.Screen.SetResolution(/* … */);
-        if (w8 == 0) goto B29;
+    B39:
         if (w9 == 0) goto B32;
 
     B21:
         return;
 
-    B22:
-        if (w9 != 0) goto B24;
+    B40:
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B24:
+    B42:
         UnityEngine.Screen.SetResolution(/* … */);
-        if (w8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
         if (w9 != 0) goto B21;
         goto B32;
 
-    B27:
+    B46:
+        if (w9 != 0) goto B48;
         UnresolvedCall();
-        if (w9 != 0) goto B21;
-        goto B32;
 
-    B29:
+    B48:
+        UnityEngine.Screen.SetResolution(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
-        if (w9 != 0) goto B21;
-        goto B32;
 
-    B31:
-        UnresolvedCall();
+    B15:
         if (w9 != 0) goto B21;
 
     B32:
@@ -204,28 +192,28 @@ class ScreenConfig
     public static void DownResolutionStreaming(ScreenConfig.ResolutionQuality resolutionQuality)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B34;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B33:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 == 0) goto B9;
 
     B4:
         // cmp w9, w19
-        if (ArmCondition.NE) goto B10;
+        if (ArmCondition.NE) goto B35;
 
     B5:
         return;
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B33;
 
-    B7:
+    B34:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -236,53 +224,47 @@ class ScreenConfig
         // cmp w9, w19
         if (ArmCondition.EQ) goto B5;
 
-    B10:
+    B35:
         // cmp w19, #1
-        if (ArmCondition.EQ) goto B17;
-        if (w19 != 0) goto B22;
-        if (w9 != 0) goto B14;
+        if (ArmCondition.EQ) goto B40;
+        if (w19 != 0) goto B46;
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B14:
+    B37:
         UnityEngine.Screen.SetResolution(/* … */);
-        if (w8 == 0) goto B27;
-        if (w9 != 0) goto B21;
-        goto B32;
-
-    B17:
-        if (w9 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B19:
-        UnityEngine.Screen.SetResolution(/* … */);
-        if (w8 == 0) goto B29;
+    B39:
         if (w9 == 0) goto B32;
 
     B21:
         return;
 
-    B22:
-        if (w9 != 0) goto B24;
+    B40:
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B24:
+    B42:
         UnityEngine.Screen.SetResolution(/* … */);
-        if (w8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
         if (w9 != 0) goto B21;
         goto B32;
 
-    B27:
+    B46:
+        if (w9 != 0) goto B48;
         UnresolvedCall();
-        if (w9 != 0) goto B21;
-        goto B32;
 
-    B29:
+    B48:
+        UnityEngine.Screen.SetResolution(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
-        if (w9 != 0) goto B21;
-        goto B32;
 
-    B31:
-        UnresolvedCall();
+    B15:
         if (w9 != 0) goto B21;
 
     B32:
@@ -296,24 +278,20 @@ class ScreenConfig
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         UnityEngine.Screen.SetResolution(/* … */);
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
 
     B6:
         return;
-
-    B7:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B8:
-        UnresolvedCall();
-        goto B6;
     }
 
     public static ScreenConfig.ResolutionQuality get_CurrentResolutionQuality()

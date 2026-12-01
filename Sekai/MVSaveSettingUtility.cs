@@ -143,13 +143,13 @@ class MVSaveSettingUtility
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B48;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B107;
+        if ((w9 & (1UL << 0)) != 0) goto B106;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B106:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -177,7 +177,7 @@ class MVSaveSettingUtility
     B18:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x21 == 0) goto B50;
-        if (x0 == 0) goto B51;
+        if (x0 == 0) goto B108;
         MasterDataManager.GetMasterMusicAssetVariant(/* … */);
         if (x21 == 0) goto B28;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -240,7 +240,7 @@ class MVSaveSettingUtility
         UnresolvedCall();
         goto B4;
 
-    B48:
+    B107:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B49:
@@ -252,7 +252,7 @@ class MVSaveSettingUtility
         UnresolvedCall();
         goto B64;
 
-    B51:
+    B108:
         UnresolvedCall();
         goto B64;
 
@@ -307,55 +307,53 @@ class MVSaveSettingUtility
 
     B65:
         UnresolvedCall();
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
         goto B102;
-        goto B101;
-        goto B101;
-
-    B101:
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
 
     B102:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B105;
+        if (ArmCondition.NE) goto B112;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B49;
         UnresolvedCall();
 
-    B105:
+    B112:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -364,7 +362,7 @@ class MVSaveSettingUtility
     private static long GetLocalMVTotalSize(MusicCategory category, MVCacheSettingType type)
     {
         // Generated implementations: 3, 368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -388,11 +386,11 @@ class MVSaveSettingUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         // cmp w20, #4
-        if (ArmCondition.EQ) goto B31;
+        if (ArmCondition.EQ) goto B25;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B34;
         if (x0 != 0) goto B6;
@@ -411,24 +409,24 @@ class MVSaveSettingUtility
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B12;
-        if (x23 != 0) goto B16;
-        goto B13;
+        if (w9 == 0) goto B38;
+        if (x1 != 0) goto B42;
+        goto B39;
 
-    B12:
+    B38:
         UnresolvedCall();
-        if (x23 != 0) goto B16;
+        if (x1 != 0) goto B42;
 
-    B13:
-        if (w9 != 0) goto B15;
+    B39:
+        if (w10 != 0) goto B41;
         UnresolvedCall();
 
-    B15:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B42:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         MVSaveSettingUtility.GetLocalCacheMVIdList(/* … */);
@@ -451,27 +449,27 @@ class MVSaveSettingUtility
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.UnionWith(/* … */);
         // cmp w23, w22
         if (ArmCondition.NE) goto B20;
-        if (w8 == 0) goto B26;
-        if (x19 != 0) goto B30;
+        if (w8 == 0) goto B44;
+        if (x1 != 0) goto B46;
         goto B27;
 
     B25:
         goto B31;
 
-    B26:
+    B44:
         UnresolvedCall();
-        if (x19 != 0) goto B30;
+        if (x1 != 0) goto B46;
 
     B27:
-        if (w9 != 0) goto B29;
+        if (w9 != 0) goto B45;
         UnresolvedCall();
 
-    B29:
+    B45:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B30:
+    B46:
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
 
     B31:
@@ -510,9 +508,9 @@ class MVSaveSettingUtility
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         // cmp w20, #4
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B23;
         // cmp w20, #1
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B20;
         if (w20 != 0) goto B14;
         if (w8 != 0) goto B8;
         UnresolvedCall();
@@ -525,13 +523,13 @@ class MVSaveSettingUtility
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.UnionWith(/* … */);
         goto B14;
 
-    B10:
+    B20:
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B12:
-        AssetBundleNames.Get2DModeOriginalMVAssetBundleName(/* … */);
+    B22:
+        AssetBundleNames.Get2DModeSekaiMVAssetBundleName(/* … */);
         if (x19 == 0) goto B17;
 
     B13:
@@ -540,25 +538,25 @@ class MVSaveSettingUtility
     B14:
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
 
-    B15:
+    B23:
         System.Int32.ToString(/* … */);
-        if (w8 == 0) goto B18;
-        AssetBundleNames.Get2DModeSekaiMVAssetBundleName(/* … */);
+        if (w9 == 0) goto B25;
+        AssetBundleNames.Get2DModeOriginalMVAssetBundleName(/* … */);
         if (x19 != 0) goto B13;
 
     B17:
         UnresolvedCall();
 
-    B18:
+    B25:
         UnresolvedCall();
-        AssetBundleNames.Get2DModeSekaiMVAssetBundleName(/* … */);
+        AssetBundleNames.Get2DModeOriginalMVAssetBundleName(/* … */);
         if (x19 != 0) goto B13;
         goto B17;
     }
 
     public static IEnumerator UpdateMVCache(MusicCategory category, bool initialized = false)
     {
-        // Generated implementations: 12, 3348 bytes total.
+        // Generated implementations: 12, 3456 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

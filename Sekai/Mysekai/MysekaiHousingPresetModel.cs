@@ -32,12 +32,12 @@ class MysekaiHousingPresetModel
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

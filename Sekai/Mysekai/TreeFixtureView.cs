@@ -156,17 +156,17 @@ class TreeFixtureView
 
     B16:
         UnresolvedCall();
-        goto B18;
+        goto B24;
 
     B17:
 
-    B18:
+    B24:
         CallIndirect(x8);
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B20:
-        if (x21 == 0) goto B22;
+    B26:
+        if (x0 == 0) goto B22;
         UnityEngine.Material.SetFloat(/* … */);
         if (x21 != 0) goto B4;
 
@@ -179,19 +179,14 @@ class TreeFixtureView
 
     public void Setup(IReadOnlyList<Material> fixtureMaterials)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B19;
@@ -235,6 +230,8 @@ class TreeFixtureView
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         Mysekai.TreeFixtureDitherManager.Register(/* … */);
+
+    B3:
         return;
 
     B19:

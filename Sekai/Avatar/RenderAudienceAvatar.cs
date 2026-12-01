@@ -97,21 +97,21 @@ class RenderAudienceAvatar
     B30:
         UnresolvedCall();
         if (x0 == 0) goto B38;
-        if (x9 == 0) goto B35;
+        if (x9 == 0) goto B58;
 
     B33:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B36;
         if (ArmCondition.NE) goto B33;
 
-    B35:
+    B58:
         UnresolvedCall();
-        goto B37;
+        goto B59;
 
     B36:
 
-    B37:
-        CallIndirect(x8);
+    B59:
+        CallIndirect(x9);
 
     B38:
         if (x20 != 0) goto B48;
@@ -145,20 +145,20 @@ class RenderAudienceAvatar
 
     B48:
         UnresolvedCall();
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
 
-    B53:
+    B60:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B56;
+        if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         goto B30;
 
-    B56:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -245,21 +245,21 @@ class RenderAudienceAvatar
     B31:
         UnresolvedCall();
         if (x0 == 0) goto B39;
-        if (x9 == 0) goto B36;
+        if (x9 == 0) goto B108;
 
     B34:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B37;
         if (ArmCondition.NE) goto B34;
 
-    B36:
+    B108:
         UnresolvedCall();
-        goto B38;
+        goto B109;
 
     B37:
 
-    B38:
-        CallIndirect(x8);
+    B109:
+        CallIndirect(x9);
 
     B39:
         if (x20 != 0) goto B89;
@@ -334,21 +334,21 @@ class RenderAudienceAvatar
     B69:
         UnresolvedCall();
         if (x0 == 0) goto B77;
-        if (x9 == 0) goto B74;
+        if (x9 == 0) goto B111;
 
     B72:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B75;
         if (ArmCondition.NE) goto B72;
 
-    B74:
+    B111:
         UnresolvedCall();
-        goto B76;
+        goto B112;
 
     B75:
 
-    B76:
-        CallIndirect(x8);
+    B112:
+        CallIndirect(x9);
 
     B77:
         if (x19 != 0) goto B90;
@@ -456,55 +456,55 @@ class RenderAudienceAvatar
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
     B6:
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B28;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B28;
         UnityEngine.Transform.SetParent(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B28;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B11:
-        if (x20 == 0) goto B30;
+    B33:
+        if (x0 == 0) goto B28;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B28;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B15:
-        if (x20 == 0) goto B30;
+    B37:
+        if (x0 == 0) goto B28;
         UnityEngine.Transform.set_localRotation(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B28;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B28;
         UnityEngine.Transform.SetParent(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B28;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
-    B21:
-        if (x20 == 0) goto B30;
+    B41:
+        if (x0 == 0) goto B28;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B28;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B25:
-        if (x20 == 0) goto B30;
+    B45:
+        if (x0 == 0) goto B28;
         UnityEngine.Transform.set_localRotation(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B28;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B29;
+        if (w9 != 0) goto B49;
         UnresolvedCall();
 
-    B29:
+    B49:
         TailCall(UnityEngine.Object.Destroy);
 
-    B30:
+    B28:
         UnresolvedCall();
     }
 
@@ -687,10 +687,10 @@ class RenderAudienceAvatar
 
     public void Setup(Transform parent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B7:
+    B11:
         Avatar.AvatarBase.Setup(/* … */);
         Avatar.AvatarBase.IsDisposed(/* … */);
         if (w0 == 0) goto B5;
@@ -757,10 +757,10 @@ class RenderAudienceAvatar
         if (x0 == 0) goto B16;
         CP.PlayableAnimator.SetLayerWeight(/* … */);
         AssetBundleNames.GetVirtualLiveAvatarMotionBundleName(/* … */);
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B14:
+    B21:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B16;
         CP.PlayableAnimator.SetLayerMask(/* … */);
@@ -857,13 +857,13 @@ class RenderAudienceAvatar
         UnresolvedCall();
         if (x0 == 0) goto B41;
         UnityEngine.Transform.SetParent(/* … */);
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
     B28:
         if (x21 == 0) goto B41;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
     B31:
@@ -899,7 +899,7 @@ class RenderAudienceAvatar
 
     public UniTask UpdateAvatarAsync(AvatarData data, int layer)
     {
-        // Async MoveNext: 5012 bytes, 293 blocks, 99 conditional branches.
+        // Async MoveNext: 4988 bytes, 295 blocks, 101 conditional branches.
         // Async call: CP.GameObjectUtility.ChangeLayer x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.AssetBundleNames.GetVirtualLiveAvatarDecorationBundleName x1
@@ -934,11 +934,11 @@ class RenderAudienceAvatar
         // Async call: UnityEngine.Renderer.SetPropertyBlock x1
         // Async call: UnityEngine.Renderer.get_sharedMaterial x2
         // Async call: UnityEngine.Shader.PropertyToID x3
-        // Generated implementations: 3, 5080 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 5056 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

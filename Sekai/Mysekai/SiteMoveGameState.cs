@@ -10,18 +10,18 @@ class SiteMoveGameState
 
     public void OnEnter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
-        if (x19 == 0) goto B17;
+        if (x20 == 0) goto B17;
         Mysekai.EventDispatcher.Publish(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();

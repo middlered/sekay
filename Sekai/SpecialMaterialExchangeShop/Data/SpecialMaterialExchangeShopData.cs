@@ -90,12 +90,12 @@ class SpecialMaterialExchangeShopData
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -172,37 +172,37 @@ class SpecialMaterialExchangeShopData
 
     B32:
         UnresolvedCall();
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
 
-    B52:
+    B58:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B55;
+        if (ArmCondition.NE) goto B60;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B23;
         UnresolvedCall();
 
-    B55:
+    B60:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

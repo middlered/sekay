@@ -51,10 +51,10 @@ class ScenarioTelopPlayer
 
     public void OnClickTapArea()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -88,10 +88,10 @@ class ScenarioTelopPlayer
         UnresolvedCall();
         if (x0 == 0) goto B14;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B13:
+    B19:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -109,7 +109,7 @@ class ScenarioTelopPlayer
 
     private UniTask PlayCore(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 2436 bytes, 164 blocks, 75 conditional branches.
+        // Async MoveNext: 2320 bytes, 155 blocks, 66 conditional branches.
         // Async call: CP.SystemUtility.SafeCallback x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x2
@@ -119,11 +119,11 @@ class ScenarioTelopPlayer
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 2448 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2332 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -149,11 +149,11 @@ class ScenarioTelopPlayer
 
     public void set_IsSkip(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         TailCall(UnityEngine.Animator.set_speed);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

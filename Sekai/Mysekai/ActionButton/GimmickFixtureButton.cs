@@ -77,12 +77,10 @@ class GimmickFixtureButton
     B2:
         // cmp w8, #0x16
         if (ArmCondition.HS) goto B4;
-        if ((w9 & (1UL << 0)) != 0) goto B5;
-
-    B4:
+        if ((w9 & (1UL << 0)) == 0) goto B4;
         return Result();
 
-    B5:
+    B4:
         return Result();
     }
 
@@ -104,10 +102,10 @@ class GimmickFixtureButton
 
     public void RemoveAllAndAddListener(Action action)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -124,12 +122,12 @@ class GimmickFixtureButton
 
     public void SetupIcon(PlayerActionButtonType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         Mysekai.ActionButton.GimmickFixtureButton.GetIconFileName(/* … */);
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B7;

@@ -5,14 +5,14 @@ class IncidentLight
 {
     public IncidentLight()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.BoolParameter>(/* … */);
         UnresolvedCall();
@@ -22,10 +22,10 @@ class IncidentLight
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.ColorParameter>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.Vector2Parameter>(/* … */);
         UnresolvedCall();

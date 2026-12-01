@@ -10,27 +10,27 @@ class SideStoryCell
 
     public void DesableThumbnailLongTapCallback()
     {
-        if (x8 == 0) goto B3;
-        if (x0 == 0) goto B4;
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.UIPartsCardThumbnail.SetEnableLongPress);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     public void EnableThumbnailLongTapCallback()
     {
-        if (x8 == 0) goto B3;
-        if (x0 == 0) goto B4;
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.UIPartsCardThumbnail.SetEnableLongPress);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -52,7 +52,7 @@ class SideStoryCell
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B5;
+        if (x22 == 0) goto B5;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         return;
@@ -84,7 +84,7 @@ class SideStoryCell
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B6;
+        if (x22 == 0) goto B6;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -134,17 +134,18 @@ class SideStoryCell
 
     private string GetPrefixTitle()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnClickEpisodeReadConfirmDialogPlayExistVoice()
     {
         UnresolvedCall();
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         SideStoryCell.ExecuteEpisodeAPI(/* … */);
 
     B2:
@@ -154,7 +155,8 @@ class SideStoryCell
     private void OnClickEpisodeReadConfirmDialogPlayNoneVoice()
     {
         UnresolvedCall();
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         SideStoryCell.ExecuteEpisodeAPI(/* … */);
 
     B2:
@@ -203,19 +205,19 @@ class SideStoryCell
 
     private void OnErrorEpisodeAPI()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         TailCall(Sekai.HeaderUtility.ShowHeader);
     }
 
     private void OnExitStartScenario()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -226,7 +228,7 @@ class SideStoryCell
 
     private UniTask OnExitStartScenarioCore()
     {
-        // Async MoveNext: 2712 bytes, 179 blocks, 71 conditional branches.
+        // Async MoveNext: 2616 bytes, 171 blocks, 64 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.CardThumbnailViewDataBase..ctor x1
@@ -234,12 +236,12 @@ class SideStoryCell
         // Async call: Sekai.CardUtility.GetEpisodeReadBonus x1
         // Async call: Sekai.CardUtility.GetTotalPower x2
         // Async call: Sekai.HeaderUtility.HideHeader x1
-        // Async call: Sekai.HeaderUtility.ShowHeader x1
         // Async call: Sekai.MasterCardEpisodeModel.get_Power1BonusFixed x1
         // Async call: Sekai.MasterCardEpisodeModel.get_Power2BonusFixed x1
         // Async call: Sekai.MasterCardEpisodeModel.get_Power3BonusFixed x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
+        // Async call: Sekai.SideStoryCell.OnErrorEpisodeAPI x1
         // Async call: Sekai.SideStoryCell.Setup x1
         // Async call: Sekai.SideStoryCell.ShowReadEpisodeRewardDialog x1
         // Async call: Sekai.UI.UIPartsEpisodeButton.SetActiveSkipBalloon x2
@@ -248,11 +250,11 @@ class SideStoryCell
         // Async call: Sekai.UserDataManager.GetCard x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 4, 2900 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2800 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -262,10 +264,10 @@ class SideStoryCell
 
     private void OnExitedScenario()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -283,10 +285,10 @@ class SideStoryCell
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Generated implementations: 2, 728 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -326,20 +328,17 @@ class SideStoryCell
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B3;
         SideStoryCell.Setup(/* … */);
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+
+    B3:
         return;
 
     B7:
@@ -392,7 +391,7 @@ class SideStoryCell
 
     B2:
         UnresolvedCall();
-        if (w23 == 0) goto B15;
+        if (w23 == 0) goto B79;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x19 == 0) goto B33;
         _ = MasterCardEpisodeModel.ReleaseConditionId;
@@ -425,12 +424,12 @@ class SideStoryCell
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         goto B32;
 
-    B15:
-        if (w8 != 0) goto B32;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+    B79:
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
 
-    B18:
+    B80:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -607,10 +606,10 @@ class SideStoryCell
     B5:
         if (x0 == 0) goto B16;
         _ = MasterCardEpisodeModel.ScenarioId;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B8:
+    B19:
         AssetBundleNames.GetCardStoryVoiceBundleName(/* … */);
         goto B11;
 
@@ -645,8 +644,8 @@ class SideStoryCell
 
     public void Setup(MasterCard master, Action onFinishStory, Action onPlayStory)
     {
-        // Generated implementations: 3, 376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 380 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -666,9 +665,9 @@ class SideStoryCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B59:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SideStoryCell.<>c__DisplayClass31_0>(/* … */);
         if (x20 == 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
@@ -759,7 +758,6 @@ class SideStoryCell
         if (x0 == 0) goto B58;
         _ = UserCardEpisodeModel.IsReleased;
         if (x0 == 0) goto B58;
-        // cmp w26, #0
         _ = UserCardEpisodeModel.IsSkipped;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -772,7 +770,6 @@ class SideStoryCell
         if (x0 == 0) goto B58;
         _ = UserCardEpisodeModel.IsReleased;
         if (x0 == 0) goto B58;
-        // cmp w24, #0
         _ = UserCardEpisodeModel.IsSkipped;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -828,10 +825,35 @@ class SideStoryCell
 
     private void ShowEpisodeReadConfirmDialog(bool justUnlock)
     {
-        if (w8 == 0) goto B2;
-        return;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
 
-    B2:
+    B7:
+        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+
+    B8:
+        return;
+    }
+
+    private void ShowEpisodeReadConfirmDialogCore(bool justUnlock)
+    {
+        // Async MoveNext: 1312 bytes, 72 blocks, 23 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.AssetBundleNames.GetCardStoryScenarioBundleName x1
+        // Async call: Sekai.AssetBundleNames.GetCardStoryVoiceBundleName x1
+        // Async call: Sekai.MasterCardEpisodeModel.get_Id x1
+        // Async call: Sekai.MasterCardEpisodeModel.get_ScenarioId x2
+        // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
+        // Async call: Sekai.ScreenManager.get_Instance x1
+        // Async call: Sekai.SideStoryCell.OnClickEpisodeReadConfirmDialogPlayExistVoice x1
+        // Async call: Sekai.SideStoryCell.OnClickEpisodeReadConfirmDialogPlayNoneVoice x1
+        // Async call: Sekai.SoundManager.PlaySEOneShot x1
+        // Async call: Sekai.StoryReadConfirmDialog.SetupAsync x1
+        // Generated implementations: 2, 1324 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -843,35 +865,9 @@ class SideStoryCell
         return;
     }
 
-    private void ShowEpisodeReadConfirmDialogCore(bool justUnlock)
-    {
-        // Async MoveNext: 1376 bytes, 76 blocks, 25 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Sekai.AssetBundleNames.GetCardStoryScenarioBundleName x1
-        // Async call: Sekai.AssetBundleNames.GetCardStoryVoiceBundleName x1
-        // Async call: Sekai.MasterCardEpisodeModel.get_Id x1
-        // Async call: Sekai.MasterCardEpisodeModel.get_ScenarioId x2
-        // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
-        // Async call: Sekai.ScreenManager.get_Instance x1
-        // Async call: Sekai.SideStoryCell.ExecuteEpisodeAPI x2
-        // Async call: Sekai.SideStoryCell.PlayScenario x2
-        // Async call: Sekai.SoundManager.PlaySEOneShot x1
-        // Async call: Sekai.StoryReadConfirmDialog.SetupAsync x1
-        // Generated implementations: 2, 1388 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
-        return;
-    }
-
     private void ShowReadEpisodeRewardDialog()
     {
-        // Generated implementations: 1, 184 bytes total.
+        // Generated implementations: 1, 180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

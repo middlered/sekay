@@ -45,12 +45,12 @@ class VirtualLiveLogManager.Setting
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -61,12 +61,12 @@ class VirtualLiveLogManager.Setting
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UserAvatarMotionUsage>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -76,12 +76,12 @@ class VirtualLiveLogManager.Setting
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -111,24 +111,24 @@ class VirtualLiveLogManager.Setting
 
     B28:
         UnresolvedCall();
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
 
-    B35:
+    B42:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B24;
         UnresolvedCall();
 
-    B38:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -157,12 +157,12 @@ class VirtualLiveLogManager.Setting
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -173,12 +173,12 @@ class VirtualLiveLogManager.Setting
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UserPenlightColorUsage>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -188,12 +188,12 @@ class VirtualLiveLogManager.Setting
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -223,24 +223,24 @@ class VirtualLiveLogManager.Setting
 
     B28:
         UnresolvedCall();
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
 
-    B35:
+    B42:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B24;
         UnresolvedCall();
 
-    B38:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -269,12 +269,12 @@ class VirtualLiveLogManager.Setting
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -285,12 +285,12 @@ class VirtualLiveLogManager.Setting
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UserStampUsage>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -300,12 +300,12 @@ class VirtualLiveLogManager.Setting
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -335,24 +335,24 @@ class VirtualLiveLogManager.Setting
 
     B28:
         UnresolvedCall();
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
 
-    B35:
+    B42:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B24;
         UnresolvedCall();
 
-    B38:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

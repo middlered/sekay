@@ -11,11 +11,11 @@ class TrainingCategorySortData
 
     public void SetSortOrder(SortOrderBy orderBy)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

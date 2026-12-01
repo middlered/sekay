@@ -18,10 +18,10 @@ class NPCBehaviourReferences
 
     public Vector3 get_Position()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.get_position);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

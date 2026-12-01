@@ -51,7 +51,7 @@ class MusicSelect
 
     private void CreateMusicList(MusicViewDataBase[] musics)
     {
-        // Generated implementations: 1, 156 bytes total.
+        // Generated implementations: 1, 160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -209,7 +209,8 @@ class MusicSelect
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B21;
-        if (w9 == 0) goto B11;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B11;
         if (x0 == 0) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
@@ -252,8 +253,8 @@ class MusicSelect
     private void OnSelectCell(MusicViewDataBase data)
     {
         if (x1 == 0) goto B5;
-        if (x8 == 0) goto B3;
-        CallIndirect(x9);
+        if (x9 == 0) goto B3;
+        CallIndirect(x10);
 
     B3:
         if (x8 == 0) goto B6;
@@ -268,10 +269,10 @@ class MusicSelect
 
     public void RefreshJackets()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.MusicSelectGridView.RefreshJackets);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -511,10 +512,10 @@ class MusicSelect
 
     public UniTask Shuffle<T>(T picked, float power, CancellationToken ct)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -572,10 +573,10 @@ class MusicSelect
         MusicSelectListCell.UpdateViewData(/* … */);
         return;
 
-    B9:
+    B10:
         UnresolvedCall();
 
-    B10:
+    B9:
         UnresolvedCall();
     }
 
@@ -602,19 +603,19 @@ class MusicSelect
 
     public void UpdateDifficulty(MusicDifficulty difficulty)
     {
-        if (w8 == 0) goto B4;
+        if (w8 == 0) goto B9;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B5;
-        if (x0 == 0) goto B6;
+        if (ArmCondition.NE) goto B10;
+        if (x0 == 0) goto B11;
         TailCall(Sekai.UI.MusicSelectGridView.UpdateMusicDifficulty);
 
-    B4:
+    B9:
         TailCall(Sekai.MusicSelect.SetupListView);
 
-    B5:
+    B10:
         return;
 
-    B6:
+    B11:
         UnresolvedCall();
     }
 
@@ -649,13 +650,13 @@ class MusicSelect
         if (x3 == 0) goto B3;
         if (x8 == 0) goto B4;
 
-    B2:
+    B6:
         UnresolvedCall();
         MusicSelect.CreateMusicList(/* … */);
         TailCall(Sekai.MusicSelect.UpdateMusicDataList);
 
     B3:
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B6;
 
     B4:
         UnresolvedCall();
@@ -664,15 +665,15 @@ class MusicSelect
     private void UpdateSelectedMusicData(MusicViewDataBase data)
     {
         if (x1 == 0) goto B3;
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
 
-    B2:
+    B6:
         TailCall(Unresolved);
 
     B3:
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B6;
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 
@@ -702,7 +703,7 @@ class MusicSelect
 
     public bool get_ExistsReleasedMusic()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

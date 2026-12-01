@@ -46,7 +46,7 @@ class DrawAboveTarget
 
     B2:
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B13;
 
     B3:
         return;
@@ -61,8 +61,9 @@ class DrawAboveTarget
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B3;
 
-    B6:
-        if (w8 == 0) goto B3;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B3;
         // cmp x9, x8

@@ -37,13 +37,13 @@ class MaterialExchangeHeaderCeilItem
 
     B10:
         if (x8 == 0) goto B47;
-        if (w8 == 0) goto B19;
+        if (w9 == 0) goto B53;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B20;
 
     B13:
         if (x8 == 0) goto B47;
-        if (w8 == 0) goto B21;
+        if (w9 == 0) goto B54;
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
 
@@ -53,7 +53,7 @@ class MaterialExchangeHeaderCeilItem
         _ = UnityEngine.Object.name;
         goto B23;
 
-    B19:
+    B53:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B13;
@@ -61,7 +61,7 @@ class MaterialExchangeHeaderCeilItem
     B20:
         return;
 
-    B21:
+    B54:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
@@ -159,7 +159,7 @@ class MaterialExchangeHeaderCeilItem
 
     public void Setup(MaterialExchangeHeaderCeilItem.ViewData data, bool setNativeSize = false)
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

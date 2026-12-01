@@ -22,7 +22,7 @@ class ArchiveEventStoryCell
 
     private bool CheckUnread()
     {
-        // Generated implementations: 6, 672 bytes total.
+        // Generated implementations: 6, 664 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -90,29 +90,29 @@ class ArchiveEventStoryCell
     B15:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B18;
+        if (x0 != 0) goto B105;
         goto B103;
 
     B17:
         CallIndirect(x8);
         if (x0 == 0) goto B103;
 
-    B18:
-        if (x9 == 0) goto B22;
+    B105:
+        if (x9 == 0) goto B106;
 
     B20:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B38;
+        if (ArmCondition.EQ) goto B109;
         if (ArmCondition.NE) goto B20;
 
-    B22:
+    B106:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w0, #4
-        if (ArmCondition.EQ) goto B39;
+        if (ArmCondition.EQ) goto B110;
 
     B23:
-        if (w0 != 0) goto B31;
+        if (w0 != 0) goto B108;
         if (x21 == 0) goto B103;
         if (x9 == 0) goto B29;
 
@@ -127,33 +127,33 @@ class ArchiveEventStoryCell
         if (x0 != 0) goto B47;
         goto B103;
 
-    B31:
-        if (x19 == 0) goto B103;
+    B108:
+        if (x21 == 0) goto B103;
         if (x9 == 0) goto B36;
 
     B34:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B59;
+        if (ArmCondition.EQ) goto B114;
         if (ArmCondition.NE) goto B34;
 
     B36:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B60;
+        if (x0 != 0) goto B115;
         goto B103;
 
-    B38:
-        CallIndirect(x8);
+    B109:
+        CallIndirect(x9);
         // cmp w0, #4
         if (ArmCondition.NE) goto B23;
 
-    B39:
-        if (x20 == 0) goto B103;
+    B110:
+        if (x21 == 0) goto B103;
         if (x9 == 0) goto B44;
 
     B42:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B65;
+        if (ArmCondition.EQ) goto B59;
         if (ArmCondition.NE) goto B42;
 
     B44:
@@ -208,22 +208,6 @@ class ArchiveEventStoryCell
 
     B59:
         CallIndirect(x8);
-        if (x0 == 0) goto B103;
-
-    B60:
-        if (x9 == 0) goto B64;
-
-    B62:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B83;
-        if (ArmCondition.NE) goto B62;
-
-    B64:
-        UnresolvedCall();
-        goto B84;
-
-    B65:
-        CallIndirect(x8);
         if (x0 == 0) goto B104;
 
     B66:
@@ -249,26 +233,42 @@ class ArchiveEventStoryCell
 
     B75:
         if (x20 == 0) goto B103;
-        if (w8 != 0) goto B78;
+        if (w8 != 0) goto B111;
         UnresolvedCall();
 
-    B78:
-        if (x20 != 0) goto B82;
-        if (w9 != 0) goto B81;
+    B111:
+        if (x1 != 0) goto B113;
+        if (w9 != 0) goto B112;
         UnresolvedCall();
 
-    B81:
+    B112:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B82:
+    B113:
         TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
+
+    B114:
+        CallIndirect(x8);
+        if (x0 == 0) goto B103;
+
+    B115:
+        if (x9 == 0) goto B119;
+
+    B117:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B83;
+        if (ArmCondition.NE) goto B117;
+
+    B119:
+        UnresolvedCall();
+        goto B120;
 
     B83:
 
-    B84:
-        CallIndirect(x8);
+    B120:
+        CallIndirect(x9);
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B92;
@@ -284,10 +284,10 @@ class ArchiveEventStoryCell
         UnresolvedCall();
 
     B89:
-        if (w8 != 0) goto B91;
+        if (w8 != 0) goto B122;
         UnresolvedCall();
 
-    B91:
+    B122:
         CP.LogUtility.LogError(/* … */);
         goto B102;
 
@@ -604,24 +604,24 @@ class ArchiveEventStoryCell
     B7:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B10;
+        if (x0 != 0) goto B51;
         goto B50;
 
     B9:
         CallIndirect(x8);
         if (x0 == 0) goto B50;
 
-    B10:
-        if (x9 == 0) goto B14;
+    B51:
+        if (x9 == 0) goto B52;
 
     B12:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B53;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B52:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w0, #4
         if (ArmCondition.EQ) goto B25;
 
@@ -644,8 +644,8 @@ class ArchiveEventStoryCell
     B23:
         goto B48;
 
-    B24:
-        CallIndirect(x8);
+    B53:
+        CallIndirect(x9);
         // cmp w0, #4
         if (ArmCondition.NE) goto B15;
 
@@ -715,16 +715,16 @@ class ArchiveEventStoryCell
 
     private void SetupInHoldingObj(bool inHolding)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UnFocusCell()
     {
-        // Generated implementations: 1, 48 bytes total.
+        // Generated implementations: 1, 44 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -768,10 +768,10 @@ class ArchiveEventStoryCell
 
     public bool get_EnableButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -782,10 +782,10 @@ class ArchiveEventStoryCell
 
     public void set_EnableButton(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Selectable.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -37,9 +37,9 @@ class ScreenLayerLiveResultBase
         // cmp w0, #0x34
         if (ArmCondition.LE) goto B13;
         // cmp w0, #0x4b
-        if (ArmCondition.EQ) goto B22;
-        // cmp w0, #0x7a
         if (ArmCondition.EQ) goto B25;
+        // cmp w0, #0x7a
+        if (ArmCondition.EQ) goto B22;
         // cmp w0, #0xfb
         if (ArmCondition.NE) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -81,12 +81,13 @@ class ScreenLayerLiveResultBase
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B28:
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B30:
+    B39:
         UnresolvedCall();
-        if (w8 == 0) goto B37;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B37;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (w8 != 0) goto B33;
         UnresolvedCall();
@@ -112,11 +113,12 @@ class ScreenLayerLiveResultBase
 
     protected void CheckFinishedScreenBootDone()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -135,13 +137,13 @@ class ScreenLayerLiveResultBase
 
     protected void ForceTransitionToHome()
     {
-        // Generated implementations: 2, 272 bytes total.
+        // Generated implementations: 2, 268 bytes total.
         ScreenLayer.ScreenBootDone(/* … */);
         ScreenLayer.StartAnimationDone(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -151,37 +153,52 @@ class ScreenLayerLiveResultBase
 
     private LiveMusicData GetBootLiveMusicData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B2:
+    B21:
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B25;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B11;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B14;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B28;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
-        if (x8 != 0) goto B19;
+        if (x8 != 0) goto B27;
         goto B20;
 
-    B7:
-        return Result();
+    B25:
+        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
-        if (x8 != 0) goto B19;
+        if (x8 != 0) goto B27;
         goto B20;
+
+    B11:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
-        if (x8 != 0) goto B19;
+        if (x8 != 0) goto B27;
         goto B20;
+
+    B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
-        if (x8 != 0) goto B19;
+        if (x8 != 0) goto B27;
         goto B20;
+
+    B17:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         if (x8 == 0) goto B20;
 
-    B19:
+    B27:
+
+    B28:
         return Result();
 
     B20:
@@ -190,68 +207,67 @@ class ScreenLayerLiveResultBase
 
     protected UserMusicAchievement[] GetDiffMusicAchievements(UserMusicAchievement[] before, UserMusicAchievement[] after)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B27;
+    B4:
+        if (x21 == 0) goto B27;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         // cmp w8, #1
-        if (ArmCondition.LT) goto B25;
-        if (x21 == 0) goto B27;
-        if (x20 == 0) goto B16;
-        goto B10;
+        if (ArmCondition.LT) goto B2;
+        if (x20 == 0) goto B27;
+        if (x19 == 0) goto B16;
+        goto B32;
 
     B7:
 
     B8:
         UnresolvedCall();
 
-    B9:
-        // cmp x22, w8, sxtw
-        if (ArmCondition.GE) goto B25;
+    B31:
+        // cmp x24, w8, sxtw
+        if (ArmCondition.GE) goto B2;
 
-    B10:
+    B32:
         // cmp w9, #1
         if (ArmCondition.LT) goto B7;
 
-    B11:
-        if (x12 == 0) goto B27;
+    B33:
+        if (x11 == 0) goto B27;
         if (x1 == 0) goto B27;
-        // cmp w12, w13
-        if (ArmCondition.EQ) goto B9;
-        if (ArmCondition.NE) goto B11;
+        // cmp w11, w12
+        if (ArmCondition.EQ) goto B31;
+        if (ArmCondition.NE) goto B33;
         goto B8;
 
     B16:
         // cmp w9, #1
         if (ArmCondition.LT) goto B27;
-        goto B19;
+        goto B36;
 
     B18:
         // cmp w10, w8
-        if (ArmCondition.GE) goto B25;
+        if (ArmCondition.GE) goto B2;
 
-    B19:
+    B36:
 
-    B20:
-        if (x15 == 0) goto B27;
-        if (x16 == 0) goto B27;
-        // cmp w15, w16
+    B37:
+        if (x13 == 0) goto B27;
+        if (x14 == 0) goto B27;
+        // cmp w13, w14
         if (ArmCondition.EQ) goto B18;
-        if (ArmCondition.NE) goto B20;
-        goto B27;
-
-    B25:
-        if (x20 == 0) goto B27;
-        TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray);
+        if (ArmCondition.NE) goto B37;
 
     B27:
         UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B27;
+        TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray);
     }
 
     public void HideResultTitle()
@@ -434,13 +450,13 @@ class ScreenLayerLiveResultBase
         if (x8 == 0) goto B33;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x21 == 0) goto B33;
+        if (x20 == 0) goto B33;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B33;
+        if (x21 == 0) goto B33;
         ScreenShotCameraController.Setup(/* … */);
         if (x0 == 0) goto B33;
         ScreenShotCameraController.SetActive(/* … */);
@@ -460,10 +476,10 @@ class ScreenLayerLiveResultBase
         UnresolvedCall();
         CallConstructor<Service.HonorMissionDataService>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B20:
+    B38:
         if (x0 == 0) goto B33;
         OutGameController.PlayBgm(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -476,11 +492,12 @@ class ScreenLayerLiveResultBase
         ScreenManager.ShowLoadingScreen(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B33;
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B27:
-        if (w8 == 0) goto B32;
+    B39:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B32;
         if (w8 != 0) goto B30;
         UnresolvedCall();
 
@@ -510,7 +527,7 @@ class ScreenLayerLiveResultBase
 
     B2:
         if (x8 == 0) goto B16;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return;
 
     B5:
@@ -657,10 +674,10 @@ class ScreenLayerLiveResultBase
         // Async call: System.Delegate.Remove x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Generated implementations: 2, 1008 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -670,11 +687,12 @@ class ScreenLayerLiveResultBase
 
     protected virtual void OnFinishAllScreen()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         TailCall(Sekai.ScreenLayerLiveResultBase.TransitionEventResult);
 
     B4:
@@ -733,10 +751,10 @@ class ScreenLayerLiveResultBase
 
     B11:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B16;
-        if (w8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if (w9 == 0) goto B23;
 
-    B13:
+    B21:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B18;
 
@@ -744,11 +762,11 @@ class ScreenLayerLiveResultBase
         if (x0 == 0) goto B19;
         TailCall(Sekai.UI.CustomImage.SetActive);
 
-    B16:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B21;
 
-    B17:
+    B23:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
@@ -791,7 +809,7 @@ class ScreenLayerLiveResultBase
 
     protected void OnPushedOpenProfileButton(long userId)
     {
-        // Generated implementations: 4, 1204 bytes total.
+        // Generated implementations: 4, 1208 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
@@ -826,7 +844,7 @@ class ScreenLayerLiveResultBase
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B33;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B37;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
 
@@ -835,10 +853,10 @@ class ScreenLayerLiveResultBase
 
     B11:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B19;
+        if (x0 != 0) goto B38;
         goto B33;
 
-    B13:
+    B37:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
@@ -859,15 +877,15 @@ class ScreenLayerLiveResultBase
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B33;
 
-    B19:
+    B38:
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B22;
+        if (w9 == 0) goto B40;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B23;
         goto B27;
 
-    B22:
+    B40:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B27;
@@ -883,14 +901,14 @@ class ScreenLayerLiveResultBase
     B27:
         if (x0 == 0) goto B33;
         ScreenShotCameraController.SetActive(/* … */);
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B30:
+    B41:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B33;
+        if (x21 == 0) goto B33;
         UnresolvedCall();
         _ = ScreenManager.Instance;
         UnresolvedCall();
@@ -950,7 +968,7 @@ class ScreenLayerLiveResultBase
 
     B13:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B19;
+        if (x0 != 0) goto B26;
         goto B25;
 
     B15:
@@ -968,10 +986,10 @@ class ScreenLayerLiveResultBase
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B25;
 
-    B19:
+    B26:
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B23;
+        if (w9 == 0) goto B28;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B24;
 
@@ -979,7 +997,7 @@ class ScreenLayerLiveResultBase
         if (x0 == 0) goto B25;
         TailCall(Sekai.ScreenLayerStamp.set_VisibleOpenButton);
 
-    B23:
+    B28:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B21;
@@ -998,7 +1016,7 @@ class ScreenLayerLiveResultBase
 
     public void SetActiveMusicAchievementButton(bool isActive)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1008,7 +1026,8 @@ class ScreenLayerLiveResultBase
 
     B2:
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B18;
         TailCall(Sekai.UI.CustomButton.SetActive);
 
@@ -1082,7 +1101,7 @@ class ScreenLayerLiveResultBase
 
     public void SetActiveProgressButton(bool isActive)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1131,10 +1150,10 @@ class ScreenLayerLiveResultBase
 
     public void SetActiveScreenShotButton(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenShotCameraController.SetActiveScreenShotButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1147,24 +1166,25 @@ class ScreenLayerLiveResultBase
         if (x0 == 0) goto B10;
         MasterEvent.IsWorldBloomEvent(/* … */);
         if (w0 == 0) goto B7;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
 
     B7:
         if (x0 == 0) goto B12;
         MasterEvent.IsPlayableEvent(/* … */);
+        goto B9;
+
+    B15:
 
     B9:
 
     B10:
         return;
-
-    B11:
-        goto B9;
 
     B12:
         UnresolvedCall();
@@ -1201,7 +1221,7 @@ class ScreenLayerLiveResultBase
 
     public UniTask ShowBondsRankUpDialog()
     {
-        // Async MoveNext: 3896 bytes, 249 blocks, 95 conditional branches.
+        // Async MoveNext: 3800 bytes, 243 blocks, 89 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
@@ -1220,11 +1240,11 @@ class ScreenLayerLiveResultBase
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.String.Equals x1
-        // Generated implementations: 7, 4076 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 3980 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1280,16 +1300,16 @@ class ScreenLayerLiveResultBase
 
     public UniTask ShowDifficultyUnlockSubWindow()
     {
-        // Async MoveNext: 1124 bytes, 62 blocks, 27 conditional branches.
+        // Async MoveNext: 1080 bytes, 59 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ResultUtility.ShowDifficultyUnlockSubWindow x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1332 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1288 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1298,18 +1318,18 @@ class ScreenLayerLiveResultBase
 
     public UniTask ShowInheritLimitStartDialog()
     {
-        // Async MoveNext: 1300 bytes, 79 blocks, 33 conditional branches.
+        // Async MoveNext: 1264 bytes, 76 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.EventUtility.ShowInheritLimitStartDialog x1
         // Async call: Sekai.InheritLimitData.Remove x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1332 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1296 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1335,14 +1355,14 @@ class ScreenLayerLiveResultBase
         CallConstructor<ScreenLayerLiveResultBase.<>c__DisplayClass87_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B7;
+        if (x21 == 0) goto B7;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         return;
 
@@ -1352,7 +1372,7 @@ class ScreenLayerLiveResultBase
 
     public UniTask ShowMusicAchievementsDialog()
     {
-        // Async MoveNext: 1628 bytes, 99 blocks, 38 conditional branches.
+        // Async MoveNext: 1604 bytes, 97 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.MasterMusicDifficulty.get_MusicDifficulty x1
@@ -1366,11 +1386,11 @@ class ScreenLayerLiveResultBase
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1836 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1812 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1380,7 +1400,7 @@ class ScreenLayerLiveResultBase
 
     public UniTask ShowNewMusicAchievementsDialog()
     {
-        // Async MoveNext: 1412 bytes, 88 blocks, 34 conditional branches.
+        // Async MoveNext: 1400 bytes, 87 blocks, 33 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterMusicDifficulty.get_MusicDifficulty x1
         // Async call: Sekai.ResultUtility.CheckNewUserAchievements x1
@@ -1391,11 +1411,11 @@ class ScreenLayerLiveResultBase
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1424 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1412 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1405,7 +1425,7 @@ class ScreenLayerLiveResultBase
 
     private UniTask ShowPlayerRankUpRewardDialog()
     {
-        // Async MoveNext: 1348 bytes, 72 blocks, 30 conditional branches.
+        // Async MoveNext: 1312 bytes, 69 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
@@ -1413,11 +1433,11 @@ class ScreenLayerLiveResultBase
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1340 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1427,18 +1447,18 @@ class ScreenLayerLiveResultBase
 
     public UniTask ShowRankUpSubWindow()
     {
-        // Async MoveNext: 1924 bytes, 127 blocks, 54 conditional branches.
+        // Async MoveNext: 1856 bytes, 122 blocks, 49 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ResultUtility.ShowRankUpDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowPlayerRankUpRewardDialog x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 2044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1976 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1477,7 +1497,7 @@ class ScreenLayerLiveResultBase
 
     public UniTask ShowRewardDialog()
     {
-        // Async MoveNext: 1336 bytes, 69 blocks, 29 conditional branches.
+        // Async MoveNext: 1292 bytes, 66 blocks, 26 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
@@ -1485,11 +1505,11 @@ class ScreenLayerLiveResultBase
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1324 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1498,17 +1518,17 @@ class ScreenLayerLiveResultBase
 
     public UniTask ShowUnlockChallengeLiveDialog()
     {
-        // Async MoveNext: 1220 bytes, 65 blocks, 28 conditional branches.
+        // Async MoveNext: 1176 bytes, 62 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.UIUtility.ShowNewReleaseConditionDialog x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1252 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1208 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1522,7 +1542,7 @@ class ScreenLayerLiveResultBase
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B9;
         goto B8;
 
     B4:
@@ -1534,7 +1554,7 @@ class ScreenLayerLiveResultBase
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
 
-    B6:
+    B9:
         UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
@@ -1546,10 +1566,10 @@ class ScreenLayerLiveResultBase
 
     public void UpdateProgressButtonText(string wordKey)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetWordingText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1575,10 +1595,10 @@ class ScreenLayerLiveResultBase
 
     public GameObject get_ResultTitle()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Component.get_gameObject);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

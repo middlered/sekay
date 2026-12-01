@@ -209,18 +209,18 @@ class AreaClock
 
     B7:
         // cmp w8, w9
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B22;
         // fcmp s8, s0
-        if (ArmCondition.PL) goto B17;
-        goto B11;
+        if (ArmCondition.PL) goto B22;
+        goto B21;
 
     B10:
         // fcmp s8, s0
         if (ArmCondition.PL) goto B16;
 
-    B11:
-        // fcmp s8, s0
-        // fcmp s1, s0
+    B21:
+        // fcmp s8, s10
+        // fcmp s0, s10
         if (x0 == 0) goto B18;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B10;
@@ -232,7 +232,7 @@ class AreaClock
 
     B16:
 
-    B17:
+    B22:
         return;
 
     B18:

@@ -47,10 +47,10 @@ class ScreenLayerMyList
 
     public void CreateCheckListFromCurrentList()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MusicSelect.CreateCheckListFromCurrentList);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -94,7 +94,7 @@ class ScreenLayerMyList
 
     protected override void CreateTabData()
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -141,10 +141,10 @@ class ScreenLayerMyList
 
     public List<int> GetCheckMusicIds()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -431,11 +431,11 @@ class ScreenLayerMyList
         CallIndirect(x9);
         if (x0 == 0) goto B13;
         TMPro.TMP_InputField.set_text(/* … */);
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B21;
         CallIndirect(x9);
 
-    B19:
-        if (w8 == 0) goto B11;
+    B21:
+        if (w9 == 0) goto B23;
         MusicUtility.GetMyList(/* … */);
         if (x0 == 0) goto B12;
 
@@ -446,7 +446,7 @@ class ScreenLayerMyList
     B20:
         TailCall(Sekai.MyList.MusicMyListInfoContent.SetMusicCount);
 
-    B11:
+    B23:
         UnresolvedCall();
         MusicUtility.GetMyList(/* … */);
         if (x0 != 0) goto B8;
@@ -481,10 +481,10 @@ class ScreenLayerMyList
         ScreenManager.GetNextUIScreenType(/* … */);
         // cmp w0, #0x103
         if (ArmCondition.EQ) goto B11;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
         if (x0 == 0) goto B12;
         OutGameController.PlayBgm(/* … */);
 
@@ -689,10 +689,10 @@ class ScreenLayerMyList
 
     public void UpdateTabText(CategoryTabType tabType, string name)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MusicSelectUnitTabList.UpdateTabText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

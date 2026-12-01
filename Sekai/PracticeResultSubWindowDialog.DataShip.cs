@@ -5,17 +5,16 @@ class PracticeResultSubWindowDialog.DataShip
 {
     public DataShip(int cardId, int expPracticeBefore, int expPracticeAfter)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         CallConstructor<DataShipBase>(/* … */);
         if (x8 == 0) goto B7;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
-        // cmp w21, #0
+    B11:
         CardUtility.GetCardLvMax(/* … */);
         CardUtility.GetCardLvFromExp(/* … */);
         if (x8 == 0) goto B7;
@@ -38,10 +37,10 @@ class PracticeResultSubWindowDialog.DataShip
 
     public bool get_IsTraining()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

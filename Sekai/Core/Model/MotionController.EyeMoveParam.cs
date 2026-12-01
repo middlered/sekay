@@ -11,29 +11,33 @@ class MotionController.EyeMoveParam
 
     public void CalcMoveLimit(in Vector2 src, out Vector2 dest)
     {
-        if (w8 == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if (w8 == 0) goto B13;
 
-    B2:
-        if (w8 != 0) goto B6;
-        goto B7;
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B6;
+        goto B14;
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B11;
 
-    B5:
+    B13:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
 
     B6:
         // fcmp s1, s0
-        if (ArmCondition.PL) goto B8;
+        if (ArmCondition.PL) goto B15;
+
+    B14:
+        goto B7;
+
+    B15:
 
     B7:
-        return;
-
-    B8:
         return;
     }
 
@@ -69,17 +73,17 @@ class MotionController.EyeMoveParam
     public void Update()
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B9;
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.GE) goto B3;
-        goto B4;
+        goto B8;
 
     B3:
 
-    B4:
+    B8:
 
-    B5:
+    B9:
         return;
     }
 

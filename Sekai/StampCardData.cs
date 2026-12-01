@@ -63,7 +63,7 @@ class StampCardData
 
     private void CreateMissionData()
     {
-        // Generated implementations: 3, 144 bytes total.
+        // Generated implementations: 3, 140 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -91,7 +91,7 @@ class StampCardData
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B102;
-        if (x27 == 0) goto B102;
+        if (x20 == 0) goto B102;
         // cmp w8, #1
         if (ArmCondition.LT) goto B90;
 
@@ -120,19 +120,19 @@ class StampCardData
 
     B16:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B19;
-        if (x23 != 0) goto B23;
-        goto B20;
+        if (w8 == 0) goto B109;
+        if (x22 != 0) goto B23;
+        goto B110;
 
-    B19:
+    B109:
         UnresolvedCall();
-        if (x23 != 0) goto B23;
+        if (x22 != 0) goto B23;
 
-    B20:
-        if (w9 != 0) goto B22;
+    B110:
+        if (w9 != 0) goto B111;
         UnresolvedCall();
 
-    B22:
+    B111:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -140,21 +140,21 @@ class StampCardData
     B23:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B102;
-        if (x9 == 0) goto B28;
+        if (x9 == 0) goto B113;
 
     B26:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B29;
         if (ArmCondition.NE) goto B26;
 
-    B28:
+    B113:
         UnresolvedCall();
-        goto B30;
+        goto B114;
 
     B29:
 
-    B30:
-        CallIndirect(x8);
+    B114:
+        CallIndirect(x9);
 
     B31:
 
@@ -229,9 +229,9 @@ class StampCardData
 
     B61:
         if (x23 != 0) goto B103;
-        // cmp w20, #9
+        // cmp w27, #9
         if (ArmCondition.EQ) goto B64;
-        if (w20 != 0) goto B101;
+        if (w27 != 0) goto B101;
 
     B64:
         if (x22 != 0) goto B70;
@@ -256,34 +256,32 @@ class StampCardData
 
     B73:
         UnresolvedCall();
-        goto B104;
+        goto B123;
 
     B74:
         UnresolvedCall();
-        goto B104;
+        goto B123;
 
     B75:
         UnresolvedCall();
-        goto B104;
+        goto B123;
 
     B76:
         UnresolvedCall();
-        goto B104;
+        goto B123;
         goto B87;
         goto B87;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-
-    B86:
+        goto B87;
+        goto B87;
+        goto B87;
+        goto B87;
+        goto B87;
+        goto B87;
+        goto B87;
 
     B87:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B105;
+        if (ArmCondition.NE) goto B124;
         UnresolvedCall();
         UnresolvedCall();
         if (x24 != 0) goto B54;
@@ -292,20 +290,20 @@ class StampCardData
     B90:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B92;
+        if (w8 != 0) goto B120;
         UnresolvedCall();
 
-    B92:
-        if (x23 != 0) goto B96;
-        if (w9 != 0) goto B95;
+    B120:
+        if (x1 != 0) goto B122;
+        if (w9 != 0) goto B121;
         UnresolvedCall();
 
-    B95:
+    B121:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B96:
+    B122:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B102;
@@ -324,9 +322,9 @@ class StampCardData
     B103:
         UnresolvedCall();
 
-    B104:
+    B123:
 
-    B105:
+    B124:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -355,7 +353,7 @@ class StampCardData
         CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B30;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B17;
+        if (ArmCondition.NE) goto B31;
         if (x21 == 0) goto B30;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B22;
@@ -376,13 +374,13 @@ class StampCardData
         if (x8 == 0) goto B24;
         goto B24;
 
-    B17:
+    B31:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B19:
+    B33:
         UnityEngine.Debug.LogError(/* … */);
         if (x21 == 0) goto B30;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -495,8 +493,6 @@ class StampCardData
     public bool get_IsDummy()
     {
         if (x8 == 0) goto B2;
-        // cmp w8, #0
-        return Result();
 
     B2:
         return Result();

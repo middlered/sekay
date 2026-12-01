@@ -18,7 +18,7 @@ class ColorfulPassItemData
 
     public override List<ShopBaseItemData.Setting> Create(UserShopItemResponse response)
     {
-        // Generated implementations: 2, 1020 bytes total.
+        // Generated implementations: 2, 1220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -46,7 +46,7 @@ class ColorfulPassItemData
         UnresolvedCall();
 
     B6:
-        if (x22 != 0) goto B10;
+        if (x22 != 0) goto B13;
         if (w9 != 0) goto B9;
         UnresolvedCall();
 
@@ -55,12 +55,12 @@ class ColorfulPassItemData
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B13:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
         return Result();
 

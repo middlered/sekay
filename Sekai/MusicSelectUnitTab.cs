@@ -16,7 +16,7 @@ class MusicSelectUnitTab
 
     private string GetSpriteName(CategoryTabType tabType, MusicSelectUnitTab.Status status)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -37,26 +37,68 @@ class MusicSelectUnitTab
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B38:
+        // cmp w20, #4
+        if (ArmCondition.GT) goto B45;
+        // cmp w20, #1
+        if (ArmCondition.LE) goto B51;
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B10;
+        // cmp w20, #3
+        if (ArmCondition.EQ) goto B14;
+        // cmp w20, #4
+        if (ArmCondition.NE) goto B20;
+        if (w19 != 0) goto B28;
+        goto B57;
+
+    B45:
+        // cmp w20, #6
+        if (ArmCondition.LE) goto B55;
+        // cmp w20, #7
+        if (ArmCondition.EQ) goto B12;
+        // cmp w20, #8
+        if (ArmCondition.EQ) goto B60;
         // cmp w20, #0x11
-        if (ArmCondition.HI) goto B20;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B20;
         if (w19 != 0) goto B28;
-        goto B32;
+        goto B57;
+
+    B51:
+        if (w20 == 0) goto B6;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B20;
         if (w19 != 0) goto B28;
-        goto B32;
+        goto B57;
+
+    B55:
+        // cmp w20, #5
+        if (ArmCondition.EQ) goto B8;
+        // cmp w20, #6
+        if (ArmCondition.NE) goto B20;
         if (w19 != 0) goto B28;
-        goto B32;
+        goto B57;
+
+    B6:
         if (w19 != 0) goto B28;
-        goto B32;
+        goto B57;
+
+    B8:
         if (w19 != 0) goto B28;
-        goto B32;
+        goto B57;
+
+    B10:
         if (w19 != 0) goto B28;
-        goto B32;
+        goto B57;
+
+    B12:
         if (w19 != 0) goto B28;
-        goto B32;
+        goto B57;
+
+    B14:
         if (w19 != 0) goto B28;
-        goto B32;
+
+    B57:
+        goto B33;
 
     B20:
         UnresolvedCall();
@@ -74,23 +116,21 @@ class MusicSelectUnitTab
         UnresolvedCall();
 
     B25:
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B59;
         UnresolvedCall();
 
-    B27:
+    B59:
         CP.LogUtility.LogError(/* … */);
-        if (w19 == 0) goto B32;
+
+    B60:
+        if (w19 == 0) goto B57;
 
     B28:
         // cmp w19, #1
-        if (ArmCondition.NE) goto B30;
+        if (ArmCondition.NE) goto B61;
         goto B33;
 
-    B30:
-        goto B33;
-        if (w19 != 0) goto B28;
-
-    B32:
+    B61:
 
     B33:
         System.String.Concat(/* … */);
@@ -112,7 +152,7 @@ class MusicSelectUnitTab
 
     private string GetText(CategoryTabType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -124,14 +164,37 @@ class MusicSelectUnitTab
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w19, #0x11
-        if (ArmCondition.HI) goto B9;
-        TailJumpIndirect(x10);
+    B27:
+        if (ArmCondition.LE) goto B30;
+        // cmp w8, #5
+        if (ArmCondition.HS) goto B36;
         if (w8 == 0) goto B7;
         MusicUtility.GetMyList(/* … */);
         if (x0 != 0) goto B8;
         goto B10;
+
+    B30:
+        if (w19 == 0) goto B11;
+        // cmp w19, #7
+        if (ArmCondition.EQ) goto B14;
+        // cmp w19, #8
+        if (ArmCondition.NE) goto B9;
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        goto B26;
+
+    B36:
+        // cmp w19, #0x10
+        if (ArmCondition.EQ) goto B17;
+        // cmp w19, #0x11
+        if (ArmCondition.NE) goto B9;
+        if (w8 != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
+        goto B26;
 
     B7:
         UnresolvedCall();
@@ -148,26 +211,22 @@ class MusicSelectUnitTab
         UnresolvedCall();
         System.String.Format(/* … */);
         return Result();
+
+    B11:
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
     B13:
         goto B26;
+
+    B14:
         if (w8 != 0) goto B16;
         UnresolvedCall();
 
     B16:
         goto B26;
-        if (w8 != 0) goto B19;
-        UnresolvedCall();
 
-    B19:
-        goto B26;
-        if (w8 != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
-        goto B26;
+    B17:
         if (w8 != 0) goto B25;
         UnresolvedCall();
 
@@ -196,19 +255,17 @@ class MusicSelectUnitTab
         if ((w8 & (1UL << 0)) == 0) goto B14;
 
     B7:
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B22;
 
-    B8:
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-
-    B9:
+    B0:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B10:
-        if (w8 != 0) goto B12;
+    B20:
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B12:
+    B21:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -218,12 +275,11 @@ class MusicSelectUnitTab
 
     B14:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B0;
 
-    B15:
+    B22:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B0;
 
     B17:
         UnresolvedCall();
@@ -231,10 +287,10 @@ class MusicSelectUnitTab
 
     private void OnClickTab()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -278,7 +334,7 @@ class MusicSelectUnitTab
         UI.CustomImage.SetActive(/* … */);
         if (x0 == 0) goto B32;
         UI.CustomTextMesh.SetActive(/* … */);
-        if (x0 != 0) goto B14;
+        if (x0 != 0) goto B33;
         goto B32;
 
     B8:
@@ -296,7 +352,7 @@ class MusicSelectUnitTab
         UI.CustomTextMesh.SetActive(/* … */);
         if (x0 == 0) goto B32;
 
-    B14:
+    B33:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -305,43 +361,43 @@ class MusicSelectUnitTab
         if (x0 == 0) goto B32;
         CallIndirect(x9);
         if (x19 == 0) goto B31;
-        if (w8 == 0) goto B19;
-        if (x20 != 0) goto B23;
+        if (w8 == 0) goto B35;
+        if (x1 != 0) goto B37;
         goto B20;
 
-    B19:
+    B35:
         UnresolvedCall();
-        if (x20 != 0) goto B23;
+        if (x1 != 0) goto B37;
 
     B20:
-        if (w9 != 0) goto B22;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B22:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B23:
+    B37:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B26;
-        if (x20 != 0) goto B30;
-        goto B27;
+        if (w8 == 0) goto B39;
+        if (x1 != 0) goto B42;
+        goto B40;
 
-    B26:
+    B39:
         UnresolvedCall();
-        if (x20 != 0) goto B30;
+        if (x1 != 0) goto B42;
 
-    B27:
-        if (w9 != 0) goto B29;
+    B40:
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
-    B29:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B30:
+    B42:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
 
     B31:
@@ -353,7 +409,7 @@ class MusicSelectUnitTab
 
     public void SwitchActive(MusicSelectUnitTab.Status status)
     {
-        // Generated implementations: 2, 132 bytes total.
+        // Generated implementations: 2, 128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -366,13 +422,13 @@ class MusicSelectUnitTab
 
     B2:
         // cmp w8, #5
-        if (ArmCondition.HI) goto B5;
+        if (ArmCondition.HI) goto B31;
         MusicSelectUnitTab.GetSpriteName(/* … */);
         if (x19 == 0) goto B30;
         TailCall(Sekai.AtlasImage.set_SpriteName);
 
-    B5:
-        if (x20 == 0) goto B21;
+    B31:
+        if (x20 == 0) goto B32;
         if (w8 == 0) goto B9;
         if (x21 != 0) goto B13;
         goto B10;
@@ -412,20 +468,10 @@ class MusicSelectUnitTab
     B20:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
 
-    B21:
+    B32:
         // cmp w21, #1
-        if (ArmCondition.NE) goto B25;
-        if (w8 != 0) goto B24;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
-
-    B24:
-        goto B28;
-
-    B25:
-        if (w8 != 0) goto B27;
-        UnresolvedCall();
-
-    B27:
 
     B28:
         if (x19 == 0) goto B30;

@@ -53,12 +53,13 @@ class MultiCutinManager
 
     public void Load()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B8;
         Core.Live.CutinView.Load(/* … */);
 
-    B3:
-        if (w8 == 0) goto B5;
+    B12:
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return;
 
     B5:
@@ -73,7 +74,7 @@ class MultiCutinManager
 
     private UniTaskVoid ObserveOutstandingCutInAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 2744 bytes, 232 blocks, 123 conditional branches.
+        // Async MoveNext: 2648 bytes, 226 blocks, 117 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
         // Async call: Sekai.Core.Live.CollaborationComboVoicePlayer.get_IsPlaying x1
         // Async call: Sekai.Core.Live.CutinView.Execute x1
@@ -83,11 +84,11 @@ class MultiCutinManager
         // Async call: Sekai.Core.Live.PraiseTextViewGroup.Execute x1
         // Async call: System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x3
-        // Generated implementations: 2, 2756 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2660 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -99,19 +100,19 @@ class MultiCutinManager
     {
         if (x8 == 0) goto B12;
         if (x9 == 0) goto B3;
-        if (w9 != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B3:
         if (x9 == 0) goto B5;
-        if (w9 != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B5:
         if (x9 == 0) goto B7;
-        if (w9 != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B7:
         if (x8 == 0) goto B10;
-        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
     B9:
         return;
@@ -150,19 +151,20 @@ class MultiCutinManager
         if ((w0 & (1UL << 0)) != 0) goto B41;
         if (x8 == 0) goto B29;
         if (x9 == 0) goto B35;
-        if (w9 != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
 
     B35:
         if (x9 == 0) goto B37;
-        if (w9 != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
 
     B37:
         if (x9 == 0) goto B39;
-        if (w9 != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
 
     B39:
-        if (x8 == 0) goto B4;
-        if (w8 == 0) goto B4;
+        if (x8 == 0) goto B52;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B52;
 
     B41:
         Core.Live.MultiCutinManager.ReserveOutstandingCutin(/* … */);
@@ -170,8 +172,8 @@ class MultiCutinManager
     B28:
         return;
 
-    B4:
-        if (w8 != 0) goto B46;
+    B52:
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         if (x0 == 0) goto B29;
         Core.Live.PraiseTextViewGroup.Clear(/* … */);
         if (x0 == 0) goto B29;
@@ -179,12 +181,13 @@ class MultiCutinManager
         if (x0 == 0) goto B29;
         Core.Live.PraiseTextViewGroup.Execute(/* … */);
 
-    B46:
-        if (x20 == 0) goto B29;
+    B56:
+        if (x21 == 0) goto B29;
         if (x0 == 0) goto B29;
         CallIndirect(x9);
-        if (w8 == 0) goto B28;
-        if (x21 == 0) goto B29;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
+        if (x20 == 0) goto B29;
         if (x0 == 0) goto B20;
         Core.Live.CutinView.CutinEffect.Clear(/* … */);
 
@@ -211,17 +214,16 @@ class MultiCutinManager
 
     public void PlaySkill(SkillData skillData, LiveScore score, bool isEncore = false)
     {
-        if (w8 == 0) goto B2;
-        return;
-
-    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B1;
         if (x0 == 0) goto B7;
         Core.Live.PraiseTextViewGroup.Clear(/* … */);
         if (x0 == 0) goto B7;
         Core.Live.MultiSkillTextViewGroup.Clear(/* … */);
-        if (x21 == 0) goto B7;
+        if (x20 == 0) goto B7;
         if (x0 == 0) goto B7;
         Core.Live.MultiSkillTextViewGroup.Execute(/* … */);
+
+    B1:
         return;
 
     B7:
@@ -239,7 +241,8 @@ class MultiCutinManager
         if (x20 == 0) goto B15;
         if (x0 == 0) goto B15;
         CallIndirect(x9);
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -248,27 +251,27 @@ class MultiCutinManager
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
         if (w8 == 0) goto B9;
         _ = System.Threading.CancellationToken.IsCancellationRequested;
-        if ((w0 & (1UL << 0)) == 0) goto B10;
-        goto B14;
+        if ((w0 & (1UL << 0)) == 0) goto B21;
+
+    B20:
+        return;
 
     B9:
         UnresolvedCall();
         _ = System.Threading.CancellationToken.IsCancellationRequested;
-        if ((w0 & (1UL << 0)) != 0) goto B14;
+        if ((w0 & (1UL << 0)) != 0) goto B20;
 
-    B10:
-        if (w8 != 0) goto B14;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B13:
+    B22:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
-
-    B14:
         return;
 
     B15:
@@ -277,7 +280,7 @@ class MultiCutinManager
 
     public void Setup(MultiLiveBootData bootData, BaseLiveController baseLiveController)
     {
-        // Generated implementations: 6, 652 bytes total.
+        // Generated implementations: 6, 668 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -316,12 +319,13 @@ class MultiCutinManager
         _ = UnityEngine.Component.gameObject;
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B73;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B78;
         if (x0 == 0) goto B67;
         UnresolvedCall();
 
-    B73:
-        if (w8 == 0) goto B16;
+    B78:
+        if ((w8 & (1UL << 0)) == 0) goto B16;
         if (x0 == 0) goto B67;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B67;
@@ -330,26 +334,25 @@ class MultiCutinManager
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B67;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 != 0) goto B24;
-        goto B67;
+        goto B82;
 
     B16:
         if (x8 == 0) goto B67;
         if (x9 == 0) goto B20;
-        if (x0 != 0) goto B75;
+        if (x0 != 0) goto B80;
         goto B67;
 
     B20:
         if (x0 == 0) goto B67;
 
-    B75:
+    B80:
         Core.Live.MultiSkillTextViewGroup.Setup(/* … */);
         if (x8 == 0) goto B67;
         if (x0 == 0) goto B67;
         Core.Live.PraiseTextViewGroup.Setup(/* … */);
-        if (x8 == 0) goto B67;
 
-    B24:
+    B82:
+        if (x8 == 0) goto B67;
         if (w8 == 0) goto B27;
         if (x22 != 0) goto B31;
         goto B28;
@@ -418,33 +421,33 @@ class MultiCutinManager
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B67;
-        if (w8 == 0) goto B49;
-        if (x21 != 0) goto B53;
+        if (w8 == 0) goto B84;
+        if (x1 != 0) goto B86;
         goto B50;
 
-    B49:
+    B84:
         UnresolvedCall();
-        if (x21 != 0) goto B53;
+        if (x1 != 0) goto B86;
 
     B50:
-        if (w9 != 0) goto B52;
+        if (w9 != 0) goto B85;
         UnresolvedCall();
 
-    B52:
+    B85:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B53:
+    B86:
         System.Linq.Enumerable.ToLookup<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B58;
         if (x21 == 0) goto B59;
 
     B55:
-        if (w8 == 0) goto B62;
+        if (w8 == 0) goto B88;
 
-    B56:
-        if (x22 != 0) goto B66;
+    B87:
+        if (x2 != 0) goto B90;
         goto B63;
 
     B58:
@@ -459,22 +462,22 @@ class MultiCutinManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B56;
+        if (w8 != 0) goto B87;
 
-    B62:
+    B88:
         UnresolvedCall();
-        if (x22 != 0) goto B66;
+        if (x2 != 0) goto B90;
 
     B63:
-        if (w9 != 0) goto B65;
+        if (w9 != 0) goto B89;
         UnresolvedCall();
 
-    B65:
+    B89:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B66:
+    B90:
         System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
 
@@ -484,7 +487,7 @@ class MultiCutinManager
 
     private void ShowPraiseViewGroup(MultiLivePartyMember member)
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -505,7 +508,8 @@ class MultiCutinManager
         Core.Live.MultiSkillTextViewGroup.Dispose(/* … */);
         if (x0 == 0) goto B6;
         Core.Live.PraiseTextViewGroup.Dispose(/* … */);
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x0 == 0) goto B6;
         Core.Live.CutinView.Unload(/* … */);
 

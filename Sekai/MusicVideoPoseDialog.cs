@@ -10,10 +10,10 @@ class MusicVideoPoseDialog
 
     protected override void OnCloseExternal()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailCall(Sekai.CommonMultiButtonDialog.OnCloseExternal);
     }
 
@@ -24,10 +24,10 @@ class MusicVideoPoseDialog
 
     public void SetOnCloseExternal(Action action)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B6;
         // cmp x9, x1

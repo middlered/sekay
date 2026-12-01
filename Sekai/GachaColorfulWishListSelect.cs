@@ -96,7 +96,7 @@ class GachaColorfulWishListSelect
 
     private void CreateFixedCell(List<KeyValuePair<GachaDetailWishType, MasterGachaDetail>> details, int createCount)
     {
-        // Generated implementations: 2, 412 bytes total.
+        // Generated implementations: 2, 404 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -160,7 +160,7 @@ class GachaColorfulWishListSelect
 
     private void CreateNormalCell(List<KeyValuePair<GachaDetailWishType, MasterGachaDetail>> details, int createCount)
     {
-        // Generated implementations: 2, 412 bytes total.
+        // Generated implementations: 2, 404 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -224,7 +224,7 @@ class GachaColorfulWishListSelect
 
     private void CreateSpecialCell(List<KeyValuePair<GachaDetailWishType, MasterGachaDetail>> details, int createCount)
     {
-        // Generated implementations: 2, 412 bytes total.
+        // Generated implementations: 2, 404 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -288,7 +288,7 @@ class GachaColorfulWishListSelect
 
     public List<MasterGachaDetail> GetAllDetailList()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -329,7 +329,7 @@ class GachaColorfulWishListSelect
     B13:
         if (x8 == 0) goto B20;
         UnresolvedCall();
-        // cmp w21, w8
+        // cmp w22, w8
         if (ArmCondition.LT) goto B13;
         goto B18;
 
@@ -349,7 +349,7 @@ class GachaColorfulWishListSelect
 
     public int GetDetailCount()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -383,7 +383,7 @@ class GachaColorfulWishListSelect
 
     public int[] GetDetailIds(GachaDetailWishType selectType)
     {
-        // Generated implementations: 1, 60 bytes total.
+        // Generated implementations: 1, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -422,12 +422,12 @@ class GachaColorfulWishListSelect
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -512,7 +512,7 @@ class GachaColorfulWishListSelect
 
     public List<MasterGachaDetail> GetNoFixedDetailList()
     {
-        // Generated implementations: 2, 84 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -566,7 +566,7 @@ class GachaColorfulWishListSelect
 
     public GachaDetailWishType GetSelectedCardCellType(MasterGachaDetail detail)
     {
-        // Generated implementations: 1, 388 bytes total.
+        // Generated implementations: 1, 384 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -591,12 +591,12 @@ class GachaColorfulWishListSelect
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -605,21 +605,21 @@ class GachaColorfulWishListSelect
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
-        goto B16;
+        goto B40;
 
-    B14:
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+    B39:
+        if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B15:
         UnresolvedCall();
 
-    B16:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 != 0) goto B18;
+        if (x21 != 0) goto B18;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -646,27 +646,27 @@ class GachaColorfulWishListSelect
 
     B25:
         UnresolvedCall();
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
 
-    B32:
+    B42:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B36;
+        if (ArmCondition.NE) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B35;
+        if (x19 != 0) goto B44;
         goto B23;
 
-    B35:
+    B44:
         UnresolvedCall();
 
-    B36:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -833,12 +833,12 @@ class GachaColorfulWishListSelect
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

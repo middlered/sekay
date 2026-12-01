@@ -43,7 +43,7 @@ class FixtureDescriptionPage
 
     public UniTask Show()
     {
-        // Async MoveNext: 1016 bytes, 53 blocks, 20 conditional branches.
+        // Async MoveNext: 1012 bytes, 53 blocks, 20 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -52,11 +52,11 @@ class FixtureDescriptionPage
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
-        // Generated implementations: 3, 1036 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1032 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

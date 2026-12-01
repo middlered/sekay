@@ -10,11 +10,11 @@ class MysekaiMissionCell
 
     public void Setup(MysekaiMissionViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         _ = MissionCellBase.RewardThumbnailRoot;
         if (x0 == 0) goto B12;

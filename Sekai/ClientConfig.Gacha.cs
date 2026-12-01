@@ -6,10 +6,10 @@ class ClientConfig.Gacha
     public static float get_DefaultGachaBonusPointRate()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -27,11 +27,11 @@ class ClientConfig.Gacha
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -56,10 +56,10 @@ class ClientConfig.Gacha
     public static float get_PaidGachaBonusPointRate()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -77,11 +77,11 @@ class ClientConfig.Gacha
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -106,10 +106,10 @@ class ClientConfig.Gacha
     public static bool get_ShowsCustomProfileCollectionAnnotation()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B17;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -120,7 +120,6 @@ class ClientConfig.Gacha
     B5:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B12;
-        // cmp w8, #0
         return Result();
 
     B7:
@@ -128,11 +127,11 @@ class ClientConfig.Gacha
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B17:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -146,10 +145,10 @@ class ClientConfig.Gacha
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B14:
+    B18:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
     }

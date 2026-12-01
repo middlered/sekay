@@ -240,12 +240,12 @@ class UIPartsCardInfoView
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B43;
+        if (x8 == 0) goto B47;
         if (x8 == 0) goto B19;
         if (w21 == 0) goto B11;
         UnresolvedCall();
         CallConstructor<System.Text.StringBuilder>(/* … */);
-        if (x20 == 0) goto B43;
+        if (x20 == 0) goto B47;
         System.Text.StringBuilder.Append(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
@@ -299,35 +299,39 @@ class UIPartsCardInfoView
 
     B24:
         CardUtility.GetActiveRarityIconCount(/* … */);
-        if (x8 == 0) goto B43;
+        if (x8 == 0) goto B47;
         goto B27;
 
+    B45:
+        AtlasImage.set_SpriteName(/* … */);
+
     B26:
-        if (x8 == 0) goto B43;
+        if (x8 == 0) goto B47;
 
     B27:
         // cmp w23, w9
         if (ArmCondition.GE) goto B19;
-        if (x0 == 0) goto B43;
+        if (x0 == 0) goto B47;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B43;
+        if (x0 == 0) goto B47;
         // cmp w23, w21
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B43;
+        if (x8 == 0) goto B47;
         // cmp w23, w9
-        if (ArmCondition.HS) goto B44;
-        if (x0 == 0) goto B43;
+        if (ArmCondition.HS) goto B43;
+        if (x0 == 0) goto B47;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B43;
+        if (x0 == 0) goto B47;
         _ = UnityEngine.GameObject.activeSelf;
         if (w0 == 0) goto B26;
-        if (x8 == 0) goto B43;
+        if (x8 == 0) goto B47;
         // cmp w23, w9
-        if (ArmCondition.HS) goto B44;
+        if (ArmCondition.HS) goto B43;
         CallIndirect(x9);
-        if (x22 == 0) goto B43;
-        AtlasImage.set_SpriteName(/* … */);
-        goto B26;
+        if (x22 != 0) goto B45;
+
+    B47:
+        UnresolvedCall();
 
     B39:
         UnresolvedCall();
@@ -343,9 +347,6 @@ class UIPartsCardInfoView
         goto B16;
 
     B43:
-        UnresolvedCall();
-
-    B44:
         UnresolvedCall();
     }
 
@@ -577,10 +578,10 @@ class UIPartsCardInfoView
 
     public void SetThumbnails(DeckCostumeCell.CellData cellData)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DeckCostumeCell.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

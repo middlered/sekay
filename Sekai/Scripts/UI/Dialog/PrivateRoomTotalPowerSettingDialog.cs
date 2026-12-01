@@ -25,44 +25,44 @@ class PrivateRoomTotalPowerSettingDialog
 
     B2:
         System.Int32.TryParse(/* … */);
-        if (w0 == 0) goto B5;
-        // cmp w8, w10
-        // cmp w8, w9
+        if (w0 == 0) goto B18;
+        // cmp w9, w11
+        // cmp w9, w10
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         System.Int32.ToString(/* … */);
-        if (x19 == 0) goto B16;
+        if (x19 == 0) goto B14;
         goto B12;
 
-    B5:
+    B18:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B19;
 
-    B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B9:
+    B20:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         System.Int32.ToString(/* … */);
-        if (x20 == 0) goto B16;
+        goto B24;
 
-    B11:
+    B13:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        WordingManager.Get(/* … */);
+
+    B24:
+        if (x20 == 0) goto B14;
 
     B12:
         TMPro.TMP_InputField.set_text(/* … */);
         return;
 
-    B13:
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        WordingManager.Get(/* … */);
-        if (x20 != 0) goto B11;
-
-    B16:
+    B14:
         UnresolvedCall();
     }
 
@@ -78,44 +78,44 @@ class PrivateRoomTotalPowerSettingDialog
 
     B2:
         System.Int32.TryParse(/* … */);
-        if (w0 == 0) goto B5;
-        // cmp w8, w10
-        // cmp w8, w9
+        if (w0 == 0) goto B18;
+        // cmp w9, w11
+        // cmp w9, w10
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         System.Int32.ToString(/* … */);
-        if (x19 == 0) goto B16;
+        if (x19 == 0) goto B14;
         goto B12;
 
-    B5:
+    B18:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B19;
 
-    B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B9:
+    B20:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         System.Int32.ToString(/* … */);
-        if (x20 == 0) goto B16;
+        goto B24;
 
-    B11:
+    B13:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        WordingManager.Get(/* … */);
+
+    B24:
+        if (x20 == 0) goto B14;
 
     B12:
         TMPro.TMP_InputField.set_text(/* … */);
         return;
 
-    B13:
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        WordingManager.Get(/* … */);
-        if (x20 != 0) goto B11;
-
-    B16:
+    B14:
         UnresolvedCall();
     }
 
@@ -174,12 +174,13 @@ class PrivateRoomTotalPowerSettingDialog
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B4:
+    B35:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         // cmp w8, w10
         // cmp w8, w9
@@ -190,21 +191,22 @@ class PrivateRoomTotalPowerSettingDialog
         goto B33;
 
     B7:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B9:
+    B36:
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B33;
 
     B10:
         TMPro.TMP_InputField.set_text(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B12:
+    B37:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B38;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         // cmp w8, w10
         // cmp w8, w9
@@ -214,7 +216,7 @@ class PrivateRoomTotalPowerSettingDialog
         if (x20 != 0) goto B18;
         goto B33;
 
-    B15:
+    B38:
         if (w8 != 0) goto B17;
         UnresolvedCall();
 

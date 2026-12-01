@@ -10,8 +10,8 @@ class TutorialUnitQuestionCenter
 
     private Vector3 CalcLerpPoint(Vector3 p0, Vector3 p1, Vector3 p2, float t)
     {
-        // fcmp s17, s18
-        // fcmp s17, #0.0
+        // fcmp s16, s17
+        // fcmp s16, #0.0
         return Result();
     }
 
@@ -46,7 +46,7 @@ class TutorialUnitQuestionCenter
 
     public UniTask FinalAnimation(Action onFinished)
     {
-        // Async MoveNext: 2464 bytes, 145 blocks, 58 conditional branches.
+        // Async MoveNext: 2384 bytes, 139 blocks, 52 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>..ctor x1
@@ -62,11 +62,11 @@ class TutorialUnitQuestionCenter
         // Async call: UnityEngine.Object.Instantiate<object> x1
         // Async call: UnityEngine.Transform.set_localScale x1
         // Async call: UnityEngine.Transform.set_position x1
-        // Generated implementations: 4, 2544 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2464 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -90,11 +90,11 @@ class TutorialUnitQuestionCenter
         UnresolvedCall();
         if (x0 == 0) goto B14;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B6:
-        if (x20 == 0) goto B14;
+    B17:
+        if (x0 == 0) goto B14;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
@@ -140,10 +140,10 @@ class TutorialUnitQuestionCenter
 
     public void OnAnimationFinished2()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

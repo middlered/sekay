@@ -10,7 +10,7 @@ class LiveCategoryVoicePageView
 
     public void Initialize()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -64,7 +64,7 @@ class LiveCategoryVoicePageView
         if (ArmCondition.LT) goto B27;
         goto B7;
 
-    B6:
+    B29:
         CP.LogUtility.LogError(/* … */);
         // cmp w23, w8
         if (ArmCondition.GE) goto B27;
@@ -91,9 +91,9 @@ class LiveCategoryVoicePageView
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
-        goto B6;
+        goto B29;
 
     B19:
         if (x8 == 0) goto B28;
@@ -127,7 +127,7 @@ class LiveCategoryVoicePageView
 
     public override void SetPageInputs()
     {
-        // Generated implementations: 2, 76 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 

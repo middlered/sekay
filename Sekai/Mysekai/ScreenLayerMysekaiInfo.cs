@@ -5,13 +5,13 @@ class ScreenLayerMysekaiInfo
 {
     static ScreenLayerMysekaiInfo()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
@@ -31,18 +31,18 @@ class ScreenLayerMysekaiInfo
 
     private UniTask ChangePage(int index)
     {
-        // Async MoveNext: 2044 bytes, 116 blocks, 52 conditional branches.
+        // Async MoveNext: 2008 bytes, 113 blocks, 49 conditional branches.
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiInfo.RefreshTab x1
         // Async call: Sekai.UI.CustomButton.SetActive x2
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 2, 2056 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2020 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -52,13 +52,13 @@ class ScreenLayerMysekaiInfo
 
     private UniTask FadeInPage(int index, CancellationToken ct)
     {
-        // Async MoveNext: 1060 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1016 bytes, 66 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiInfoPage.FadeInAsync x1
-        // Generated implementations: 2, 1072 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1028 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -69,13 +69,13 @@ class ScreenLayerMysekaiInfo
 
     private UniTask FadeOutPage(int index, CancellationToken ct)
     {
-        // Async MoveNext: 1060 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1016 bytes, 66 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiInfoPage.FadeOutAsync x1
-        // Generated implementations: 2, 1072 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1028 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -108,10 +108,10 @@ class ScreenLayerMysekaiInfo
         // Async MoveNext: 868 bytes, 38 blocks, 14 conditional branches.
         // Async call: Sekai.AssetBundleUtility.LoadOrDownload_Old x1
         // Generated implementations: 2, 880 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -128,14 +128,14 @@ class ScreenLayerMysekaiInfo
     B2:
         if (x8 == 0) goto B9;
         // cmp w9, w8
-        if (ArmCondition.GE) goto B8;
+        if (ArmCondition.GE) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         SoundManager.PlaySEOneShot(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B7:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -143,7 +143,7 @@ class ScreenLayerMysekaiInfo
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
 
-    B8:
+    B12:
         return;
 
     B9:
@@ -152,7 +152,7 @@ class ScreenLayerMysekaiInfo
 
     private UniTask MoveNextPageAsync(int prevIndex, int nextIndex, CancellationToken ct)
     {
-        // Async MoveNext: 1568 bytes, 99 blocks, 40 conditional branches.
+        // Async MoveNext: 1528 bytes, 96 blocks, 37 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x3
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -160,11 +160,11 @@ class ScreenLayerMysekaiInfo
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiInfoPage.FadeOutOnNextAsync x1
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.ParticleSystem.get_duration x1
-        // Generated implementations: 2, 1580 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1540 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -181,14 +181,14 @@ class ScreenLayerMysekaiInfo
 
     B2:
         // cmp w8, #0
-        if (ArmCondition.LE) goto B7;
+        if (ArmCondition.LE) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         SoundManager.PlaySEOneShot(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -196,7 +196,7 @@ class ScreenLayerMysekaiInfo
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
 
-    B7:
+    B11:
         return;
 
     B8:
@@ -205,7 +205,7 @@ class ScreenLayerMysekaiInfo
 
     private UniTask MovePrevPageAsync(int prevIndex, int nextIndex, CancellationToken ct)
     {
-        // Async MoveNext: 1568 bytes, 99 blocks, 40 conditional branches.
+        // Async MoveNext: 1528 bytes, 96 blocks, 37 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x3
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -213,11 +213,11 @@ class ScreenLayerMysekaiInfo
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiInfoPage.FadeOutOnPrevAsync x1
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.ParticleSystem.get_duration x1
-        // Generated implementations: 2, 1580 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1540 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -242,10 +242,10 @@ class ScreenLayerMysekaiInfo
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         UserDataManager.GetMysekaiRoomAcceptUserType(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B8:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -259,13 +259,13 @@ class ScreenLayerMysekaiInfo
 
     private UniTask OnBootAsync(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 1128 bytes, 65 blocks, 29 conditional branches.
+        // Async MoveNext: 1068 bytes, 62 blocks, 26 conditional branches.
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
-        // Generated implementations: 2, 1140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -275,28 +275,28 @@ class ScreenLayerMysekaiInfo
 
     private void OnChangeFpsToggle(int quality)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiQualitySettings.SetFpsQuality);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnChangeImageQualityToggle(int quality)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiQualitySettings.SetImageQuality);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnChangeMysekaiConvertFixtureNotificationTypeToggle(int MysekaiConvertFxitureNotificationType)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -337,10 +337,10 @@ class ScreenLayerMysekaiInfo
     protected override void OnExitStart()
     {
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -407,10 +407,10 @@ class ScreenLayerMysekaiInfo
     B9:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -446,10 +446,10 @@ class ScreenLayerMysekaiInfo
 
     private void OnNoteTabSelectedIndexChanged(int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -464,10 +464,10 @@ class ScreenLayerMysekaiInfo
         // Async call: Cysharp.Threading.Tasks.UniTask<__Il2CppFullySharedGenericType>.SuppressCancellationThrow x1
         // Async call: Sekai.Extensions.UIParticleExtensions.PlayAsync x1
         // Generated implementations: 2, 800 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -482,10 +482,10 @@ class ScreenLayerMysekaiInfo
         // Async call: Cysharp.Threading.Tasks.UniTask<__Il2CppFullySharedGenericType>.SuppressCancellationThrow x1
         // Async call: Sekai.Extensions.UIParticleExtensions.PlayAsync x1
         // Generated implementations: 2, 800 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -687,10 +687,10 @@ class ScreenLayerMysekaiInfo
         if (x20 == 0) goto B11;
         UnresolvedCall();
         CallIndirect(x8);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B5:
+    B14:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x0 == 0) goto B11;
         UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
@@ -782,11 +782,11 @@ class ScreenLayerMysekaiInfo
 
     private bool get_IsAbleToMoveNextPage()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w9, w8
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

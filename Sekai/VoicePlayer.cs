@@ -12,7 +12,7 @@ class VoicePlayer
         System.Type.GetTypeFromHandle(/* … */);
         if (x0 == 0) goto B6;
 
-    B3:
+    B7:
         CallIndirect(x9);
         CallConstructor<CriPlayer>(/* … */);
         TailJumpIndirect(x2);
@@ -25,7 +25,7 @@ class VoicePlayer
     B5:
         UnresolvedCall();
         System.Type.GetTypeFromHandle(/* … */);
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B7;
 
     B6:
         UnresolvedCall();
@@ -180,12 +180,13 @@ class VoicePlayer
 
     public override void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B61:
+        CriPlayer.Initialize(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -313,10 +314,10 @@ class VoicePlayer
 
     public CriAtomExPlayback Play(string cueName, float volume = 1, Action<CriAtomExOutputAnalyzer> onPlay)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         CriPlayer.GetPlaybackIndex(/* … */);
         CallIndirect(x9);
         if (x8 == 0) goto B11;
@@ -344,10 +345,10 @@ class VoicePlayer
 
     public CriAtomExPlayback PlayFixedVolume(string cueName, float volume = 1, Action<CriAtomExOutputAnalyzer> onPlay)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         CriPlayer.GetPlaybackIndex(/* … */);
         CallIndirect(x9);
         if (x8 == 0) goto B11;
@@ -375,10 +376,10 @@ class VoicePlayer
 
     public CriAtomExPlayback PlayForMysekai(string cueName, float volume = 1, float startTime = 0, Action<CriAtomExOutputAnalyzer> onPlay)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         CriPlayer.GetPlaybackIndex(/* … */);
         CallIndirect(x9);
         if (x8 == 0) goto B11;
@@ -406,10 +407,10 @@ class VoicePlayer
 
     public CriAtomExPlayback PlayForVirtualLive(string cueName, float volume = 1, float startTime = 0, Action<CriAtomExOutputAnalyzer> onPlay)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         CriPlayer.GetPlaybackIndex(/* … */);
         VoicePlayer.GetVRPlayerIndex(/* … */);
         if (x8 == 0) goto B11;
@@ -442,11 +443,11 @@ class VoicePlayer
 
     public ValueTuple<CriAtomExPlayback, int> PlayTuple(string cueName, float volume = 1, Action<CriAtomExOutputAnalyzer> onPlay)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         CriPlayer.GetPlaybackIndex(/* … */);
         CallIndirect(x9);
         if (x8 == 0) goto B11;
@@ -496,8 +497,7 @@ class VoicePlayer
         // cmp x21, x9
         if (ArmCondition.HS) goto B14;
         if (x0 == 0) goto B13;
-        if (x0 == 0) goto B13;
-        CP.CRI.PlaybackManager.Stop(/* … */);
+        SoundManager.Stop(/* … */);
         goto B4;
 
     B12:

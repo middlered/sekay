@@ -83,7 +83,7 @@ class MysekaiHousingCompetitionSubmittedInfoDialog
 
     public static UniTask<GetReviewRequestResultType> ShowAsync(int mysekaiHousingCompetitionId)
     {
-        // Async MoveNext: 1844 bytes, 78 blocks, 25 conditional branches.
+        // Async MoveNext: 1840 bytes, 78 blocks, 25 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.CreateSubmittedInfoData x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.GetMysekaiHousingCompetition x1
@@ -94,17 +94,17 @@ class MysekaiHousingCompetitionSubmittedInfoDialog
         // Async call: Sekai.Service.MysekaiHousingCompetitionGetReviewService.ExecuteAsync x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_None x1
-        // Generated implementations: 2, 1936 bytes total.
+        // Generated implementations: 2, 1932 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

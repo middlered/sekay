@@ -32,12 +32,12 @@ class ScreenLayerStampShop
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -78,23 +78,23 @@ class ScreenLayerStampShop
 
     B22:
         UnresolvedCall();
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
 
-    B28:
+    B33:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B16;
         UnresolvedCall();
 
-    B31:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -102,7 +102,7 @@ class ScreenLayerStampShop
 
     private void CreateStampDataList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -113,73 +113,79 @@ class ScreenLayerStampShop
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B33:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B4:
+    B34:
         TimeUtility.GetCurrentTimestamp(/* … */);
-        if (x8 == 0) goto B30;
-        if (x27 == 0) goto B30;
+        if (x8 == 0) goto B48;
+        if (x26 == 0) goto B48;
         // cmp w8, #1
         if (ArmCondition.LT) goto B29;
-        goto B9;
+        goto B39;
 
-    B8:
-        // cmp w28, w8
+    B37:
+        UnresolvedCall();
+
+    B38:
+        // cmp w27, w8
         if (ArmCondition.GE) goto B29;
 
-    B9:
-        if (x21 == 0) goto B30;
+    B39:
+        if (x21 == 0) goto B48;
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B38;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B48;
         MasterDataManager.GetMasterShopItem(/* … */);
-        if (x0 == 0) goto B30;
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
+        if (x0 == 0) goto B48;
+        if (w8 == 0) goto B44;
         TimeUtility.IsWithinTime(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B38;
+        goto B45;
+
+    B44:
+        UnresolvedCall();
+        TimeUtility.IsWithinTime(/* … */);
+        if (w0 == 0) goto B38;
+
+    B45:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B48;
         MasterDataManager.GetMasterResourceBox(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B48;
         MasterResourceBox.IsExistDetails(/* … */);
-        if (w0 == 0) goto B8;
-        if (x8 == 0) goto B30;
-        if (w9 == 0) goto B31;
+        if (w0 == 0) goto B38;
+        if (x8 == 0) goto B48;
+        if (w9 == 0) goto B30;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 == 0) goto B30;
-        if (x0 == 0) goto B30;
+        if (x23 == 0) goto B48;
+        if (x0 == 0) goto B48;
         MasterDataManager.GetMasterStamp(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 == 0) goto B30;
-        if (x0 == 0) goto B30;
+        if (x23 == 0) goto B48;
+        if (x0 == 0) goto B48;
         UserDataManager.GetStamp(/* … */);
-        if (x0 != 0) goto B8;
+        if (x0 != 0) goto B38;
         UnresolvedCall();
         CallConstructor<StampShopCellViewData>(/* … */);
-        if (x24 == 0) goto B30;
+        if (x24 == 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B30;
+        if (x0 != 0) goto B37;
+
+    B48:
         UnresolvedCall();
-        goto B8;
 
     B29:
         return;
 
     B30:
-        UnresolvedCall();
-
-    B31:
         UnresolvedCall();
     }
 
@@ -220,30 +226,30 @@ class ScreenLayerStampShop
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, #7
         if (ArmCondition.EQ) goto B14;
-        if (w8 != 0) goto B8;
-        if (w8 == 0) goto B9;
-        if (x22 != 0) goto B13;
-        goto B10;
+        if (w8 != 0) goto B69;
+        if (w9 == 0) goto B70;
+        if (x20 != 0) goto B74;
+        goto B71;
 
-    B8:
+    B69:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B13;
+        goto B74;
 
-    B9:
+    B70:
         UnresolvedCall();
-        if (x22 != 0) goto B13;
+        if (x20 != 0) goto B74;
 
-    B10:
-        if (w9 != 0) goto B12;
+    B71:
+        if (w10 != 0) goto B73;
         UnresolvedCall();
 
-    B12:
+    B73:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B74:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
 
     B14:
@@ -252,95 +258,95 @@ class ScreenLayerStampShop
         if (w8 != 0) goto B63;
         if (x8 == 0) goto B65;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B42;
+        if (ArmCondition.EQ) goto B94;
         if (w8 != 0) goto B63;
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B77;
         UnresolvedCall();
 
-    B21:
-        if (x21 != 0) goto B25;
-        if (w9 != 0) goto B24;
+    B77:
+        if (x20 != 0) goto B81;
+        if (w10 != 0) goto B80;
         UnresolvedCall();
 
-    B24:
+    B80:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B25:
+    B81:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         goto B62;
 
     B26:
         if (x8 == 0) goto B65;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B49;
+        if (ArmCondition.EQ) goto B101;
         if (w8 != 0) goto B63;
-        if (w8 != 0) goto B31;
+        if (w9 != 0) goto B84;
         UnresolvedCall();
 
-    B31:
-        if (x21 != 0) goto B35;
-        if (w9 != 0) goto B34;
+    B84:
+        if (x1 != 0) goto B88;
+        if (w10 != 0) goto B87;
         UnresolvedCall();
 
-    B34:
+    B87:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B35:
+    B88:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B90;
         UnresolvedCall();
 
-    B37:
-        if (x21 != 0) goto B41;
-        if (w9 != 0) goto B40;
+    B90:
+        if (x1 != 0) goto B93;
+        if (w9 != 0) goto B92;
         UnresolvedCall();
 
-    B40:
+    B92:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B41:
+    B93:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         goto B62;
 
-    B42:
-        if (w8 != 0) goto B44;
+    B94:
+        if (w9 != 0) goto B96;
         UnresolvedCall();
 
-    B44:
-        if (x21 != 0) goto B48;
-        if (w9 != 0) goto B47;
+    B96:
+        if (x1 != 0) goto B100;
+        if (w10 != 0) goto B99;
         UnresolvedCall();
 
-    B47:
+    B99:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B48:
+    B100:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         goto B62;
 
-    B49:
-        if (w8 != 0) goto B51;
+    B101:
+        if (w9 != 0) goto B103;
         UnresolvedCall();
 
-    B51:
-        if (x21 != 0) goto B55;
-        if (w9 != 0) goto B54;
+    B103:
+        if (x20 != 0) goto B107;
+        if (w10 != 0) goto B106;
         UnresolvedCall();
 
-    B54:
+    B106:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B55:
+    B107:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B57;
         UnresolvedCall();
@@ -413,14 +419,14 @@ class ScreenLayerStampShop
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B7;
@@ -508,7 +514,7 @@ class ScreenLayerStampShop
 
     private void OnFinishedResultDialog()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         ScreenLayerStampShop.RefreshViewData(/* … */);
         if (w8 == 0) goto B5;
 
@@ -517,7 +523,7 @@ class ScreenLayerStampShop
         if (x0 != 0) goto B6;
         goto B8;
 
-    B4:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         ScreenLayerStampShop.RefreshViewData(/* … */);
@@ -659,14 +665,14 @@ class ScreenLayerStampShop
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B4:
+    B21:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B20;
+        if (x22 == 0) goto B20;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -763,7 +769,7 @@ class ScreenLayerStampShop
     B6:
         if (x0 == 0) goto B11;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -817,11 +823,11 @@ class ScreenLayerStampShop
 
     private void SaveReadHistory()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         ScreenLayerStampShop.UpdateReadHistory(/* … */);
         TailCall(Sekai.ReadHistoryData.SaveToStorage);
 
-    B2:
+    B5:
         return;
     }
 
@@ -846,12 +852,12 @@ class ScreenLayerStampShop
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -930,12 +936,12 @@ class ScreenLayerStampShop
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -988,26 +994,26 @@ class ScreenLayerStampShop
 
     B27:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
 
-    B36:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
 
-    B39:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1015,16 +1021,16 @@ class ScreenLayerStampShop
 
     private bool get__isFiltering()
     {
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B8;
         // cmp w8, #0x1a
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         // cmp w8, #0
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

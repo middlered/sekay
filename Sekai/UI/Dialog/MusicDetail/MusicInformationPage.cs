@@ -27,8 +27,8 @@ class MusicInformationPage
 
     B5:
         MusicUtility.GetJacketResourceInfo(/* … */);
-        if (w8 == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
 
     B7:
         if (w8 == 0) goto B12;
@@ -37,9 +37,9 @@ class MusicInformationPage
         if (x23 != 0) goto B13;
         goto B25;
 
-    B10:
+    B27:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
 
     B11:
         UnresolvedCall();

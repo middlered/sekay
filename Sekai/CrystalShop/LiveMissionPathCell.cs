@@ -10,7 +10,7 @@ class LiveMissionPathCell
 
     private void CharacterSetup(int characterId, UnitType unitType)
     {
-        // Generated implementations: 1, 52 bytes total.
+        // Generated implementations: 1, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -36,13 +36,13 @@ class LiveMissionPathCell
 
     private void Destroy()
     {
-        // Async MoveNext: 860 bytes, 50 blocks, 22 conditional branches.
+        // Async MoveNext: 824 bytes, 47 blocks, 19 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 872 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 836 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -151,10 +151,10 @@ class LiveMissionPathCell
 
     public void OnDisable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -190,10 +190,10 @@ class LiveMissionPathCell
         // Async call: System.String.Format x2
         // Async call: UnityEngine.UI.Image.set_sprite x1
         // Generated implementations: 4, 3196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

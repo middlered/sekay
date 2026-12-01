@@ -61,14 +61,10 @@ class ExchangeShopExchangeCostParts
         if (x22 == 0) goto B22;
         CallIndirect(x9);
         if (x8 == 0) goto B22;
-        if (w9 == 0) goto B13;
-
-    B12:
-        return;
-
-    B13:
-        if (w9 == 0) goto B17;
-        if (w9 == 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) == 0) goto B17;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B20;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -91,7 +87,9 @@ class ExchangeShopExchangeCostParts
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B22;
         UI.UITextureLoader.Load(/* … */);
-        goto B12;
+
+    B12:
+        return;
 
     B22:
         UnresolvedCall();

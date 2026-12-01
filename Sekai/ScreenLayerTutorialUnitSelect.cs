@@ -94,14 +94,14 @@ class ScreenLayerTutorialUnitSelect
         if (x8 == 0) goto B10;
         // cmp w8, #2
         if (ArmCondition.NE) goto B9;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B10;
+        if (x21 == 0) goto B10;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B10;
         TailCall(Sekai.TutorialUnitConfirmDialog.Setup);
@@ -152,7 +152,7 @@ class ScreenLayerTutorialUnitSelect
 
     private void OnDecideUnit()
     {
-        // Generated implementations: 1, 168 bytes total.
+        // Generated implementations: 1, 164 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -214,17 +214,17 @@ class ScreenLayerTutorialUnitSelect
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.TutorialUnitSelectSekaiInfo.Destroy);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnFinishOpening3()
     {
         // Generated implementations: 1, 148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -232,11 +232,11 @@ class ScreenLayerTutorialUnitSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         // cmp w8, #5
         TutorialManager.PlayScenario(/* … */);
         if (w8 != 0) goto B5;
@@ -266,8 +266,8 @@ class ScreenLayerTutorialUnitSelect
 
     private void OnFinishUnitStory()
     {
-        // Generated implementations: 2, 732 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 712 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -277,24 +277,41 @@ class ScreenLayerTutorialUnitSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
+        // cmp w8, #3
+        if (ArmCondition.LE) goto B24;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B15;
-        TailJumpIndirect(x10);
+        if (ArmCondition.EQ) goto B8;
+        // cmp w8, #6
+        if (ArmCondition.EQ) goto B10;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         goto B14;
+
+    B24:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B12;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         goto B14;
+
+    B8:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         goto B14;
+
+    B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         goto B14;
+
+    B12:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
 
@@ -310,7 +327,7 @@ class ScreenLayerTutorialUnitSelect
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B19;
+        if (x21 == 0) goto B19;
         TutorialManager.ShowDownloadDialog(/* … */);
         return;
 
@@ -407,46 +424,46 @@ class ScreenLayerTutorialUnitSelect
 
     public void OnStartScreenCharacter()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.TutorialUnitSelectSekaiInfo.StartScreenCharacter);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void OnStartScreenFinished()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void OnStartScreenSekaiInfo()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.TutorialUnitSelectSekaiInfo.StartScreenSekaiInfo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void OnStartScreenUnitInfo()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.TutorialUnitSelectSekaiInfo.StartScreenUnitInfo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void OnStartScreenVirtualSinger()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.TutorialUnitSelectSekaiInfo.StartScreenVirtualSinger);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -457,7 +474,7 @@ class ScreenLayerTutorialUnitSelect
 
     private UniTask PlayOpening3()
     {
-        // Async MoveNext: 2040 bytes, 122 blocks, 47 conditional branches.
+        // Async MoveNext: 1984 bytes, 119 blocks, 44 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: CP.SystemUtility.DelayCall x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
@@ -477,11 +494,11 @@ class ScreenLayerTutorialUnitSelect
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.ParticleSystem.Pause x1
         // Async call: UnityEngine.Transform.SetParent x1
-        // Generated implementations: 3, 2232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -497,18 +514,18 @@ class ScreenLayerTutorialUnitSelect
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B6;
+        if (x0 == 0) goto B4;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.IndexOf(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         UnityEngine.Debug.Log(/* … */);
         return;
 
-    B6:
+    B4:
         UnresolvedCall();
     }
 

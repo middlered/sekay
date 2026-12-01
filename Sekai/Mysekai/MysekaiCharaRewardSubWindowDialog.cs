@@ -10,11 +10,11 @@ class MysekaiCharaRewardSubWindowDialog
 
     public void Setup(UserResource[] resources, string itemName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         CommonRewardSubWindowDialog.Setup(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B8;

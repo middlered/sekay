@@ -21,7 +21,7 @@ class BGMMixer
         if (x0 == 0) goto B55;
         _ = UnityEngine.Playables.PlayableDirector.state;
         // cmp w0, #1
-        if (ArmCondition.NE) goto B56;
+        if (ArmCondition.NE) goto B77;
         if (x0 == 0) goto B55;
         _ = UnityEngine.Playables.PlayableDirector.time;
         if (x8 == 0) goto B55;
@@ -35,55 +35,50 @@ class BGMMixer
 
     B9:
         // cmp w22, w9
-        if (ArmCondition.GE) goto B56;
+        if (ArmCondition.GE) goto B77;
         if (x20 == 0) goto B55;
-        if (x10 == 0) goto B13;
-        // cmp w14, w13
-        if (ArmCondition.HS) goto B15;
+        if (x9 == 0) goto B13;
+        // cmp w13, w12
+        if (ArmCondition.HS) goto B62;
 
     B13:
-        if (w22 != 0) goto B16;
-        goto B35;
+        if (w22 != 0) goto B17;
+        goto B72;
 
-    B15:
-        // cmp x12, x11
-        if (w22 == 0) goto B35;
+    B62:
+        // cmp x11, x10
+        if (w22 == 0) goto B72;
 
-    B16:
-        // cmp w27, w9
-        if (ArmCondition.HS) goto B57;
+    B17:
         if (x0 == 0) goto B55;
-        // fcmp s0, #0.0
-        if (ArmCondition.HI) goto B35;
-        // fcmp s11, #0.0
-        if (ArmCondition.HI) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B72;
         _ = UnityEngine.Timeline.TimelineClip.end;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B55;
         _ = SoundManager.IsPlayingBGM;
-        if (w0 == 0) goto B35;
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if (w0 == 0) goto B72;
+        if ((w9 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
-        goto B27;
+        goto B68;
 
-    B25:
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+    B67:
+        if ((w9 & (1UL << 0)) != 0) goto B68;
 
     B26:
         UnresolvedCall();
 
-    B27:
+    B68:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
 
-    B29:
+    B69:
         UnresolvedCall();
-        // cmp w27, w21
-        if (ArmCondition.NE) goto B35;
-        if (w8 == 0) goto B35;
+        // cmp w25, w21
+        if (ArmCondition.NE) goto B72;
+        if ((w8 & (1UL << 0)) == 0) goto B72;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B55;
         SoundManager.StopBGM(/* … */);
@@ -93,8 +88,8 @@ class BGMMixer
         SoundManager.PlayBGM(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
-    B35:
-        // fcmp s11, #0.0
+    B72:
+        // fcmp s3, #0.0
         if (ArmCondition.HI) goto B38;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B55;
@@ -110,10 +105,10 @@ class BGMMixer
         if (x0 == 0) goto B55;
         _ = SoundManager.IsPlayingBGM;
         if (w0 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B48;
+        if ((w9 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B49;
-        goto B50;
+        goto B75;
 
     B45:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -123,13 +118,13 @@ class BGMMixer
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         goto B8;
 
-    B48:
-        if ((w9 & (1UL << 0)) != 0) goto B50;
+    B74:
+        if ((w9 & (1UL << 0)) != 0) goto B75;
 
     B49:
         UnresolvedCall();
 
-    B50:
+    B75:
         UnresolvedCall();
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B52;
@@ -139,18 +134,15 @@ class BGMMixer
         UnresolvedCall();
         // cmp w22, w20
         if (ArmCondition.NE) goto B8;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 != 0) goto B7;
 
     B55:
         UnresolvedCall();
 
-    B56:
+    B77:
         return;
-
-    B57:
-        UnresolvedCall();
     }
 
     public TimelineClip[] get_Clips()

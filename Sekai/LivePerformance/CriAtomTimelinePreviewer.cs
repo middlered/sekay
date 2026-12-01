@@ -63,12 +63,12 @@ class CriAtomTimelinePreviewer
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -102,12 +102,12 @@ class CriAtomTimelinePreviewer
     B20:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -239,29 +239,28 @@ class CriAtomTimelinePreviewer
 
     B2:
         System.String.IsNullOrEmpty(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B85;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
     B5:
         goto B21;
 
-    B6:
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
+    B85:
+        if (w8 == 0) goto B91;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B92;
+
+    B87:
         UnityEngine.Object.FindObjectOfType(/* … */);
         if (x0 == 0) goto B16;
 
     B10:
         // cmp w11, w9
         if (ArmCondition.LO) goto B14;
-        // cmp x11, x1
+        // cmp x10, x1
         if (ArmCondition.NE) goto B14;
-        // cmp w12, w9
+        // cmp w11, w9
         if (ArmCondition.LO) goto B14;
         // cmp x9, x1
         if (ArmCondition.EQ) goto B17;
@@ -269,7 +268,12 @@ class CriAtomTimelinePreviewer
     B14:
         UnresolvedCall();
 
-    B15:
+    B91:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B87;
+
+    B92:
         UnresolvedCall();
         UnityEngine.Object.FindObjectOfType(/* … */);
         if (x0 != 0) goto B10;
@@ -304,10 +308,10 @@ class CriAtomTimelinePreviewer
         CriWare.CriAtomEx.UnregisterAcf(/* … */);
         _ = CriWare.Common.streamingAssetsPath;
         if (x8 == 0) goto B80;
-        if (w8 != 0) goto B31;
+        if (w9 != 0) goto B96;
         UnresolvedCall();
 
-    B31:
+    B96:
         System.IO.Path.Combine(/* … */);
         CriWare.CriAtomEx.RegisterAcf(/* … */);
         if (x8 == 0) goto B80;
@@ -336,10 +340,10 @@ class CriAtomTimelinePreviewer
 
     B43:
         if (x8 == 0) goto B80;
-        if (x22 == 0) goto B80;
+        if (x28 == 0) goto B80;
         // cmp w8, #1
         if (ArmCondition.LT) goto B22;
-        goto B51;
+        goto B98;
 
     B47:
         if (w8 == 0) goto B65;
@@ -349,40 +353,40 @@ class CriAtomTimelinePreviewer
     B49:
         UnityEngine.Debug.LogWarning(/* … */);
 
-    B50:
-        // cmp w23, w8
+    B97:
+        // cmp w22, w8
         if (ArmCondition.GE) goto B23;
 
-    B51:
-        if (x28 == 0) goto B80;
+    B98:
+        if (x27 == 0) goto B80;
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B50;
+        if (w0 == 0) goto B97;
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B57;
+        if ((w0 & (1UL << 0)) == 0) goto B99;
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B60;
+        if ((w0 & (1UL << 0)) == 0) goto B102;
 
     B55:
         CriWare.CriAtomExAcb.LoadAcbFile(/* … */);
         if (x0 != 0) goto B63;
         goto B47;
 
-    B57:
+    B99:
         _ = CriWare.Common.streamingAssetsPath;
-        if (w8 != 0) goto B59;
+        if (w9 != 0) goto B101;
         UnresolvedCall();
 
-    B59:
+    B101:
         System.IO.Path.Combine(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B55;
 
-    B60:
+    B102:
         _ = CriWare.Common.streamingAssetsPath;
-        if (w8 != 0) goto B62;
+        if (w9 != 0) goto B104;
         UnresolvedCall();
 
-    B62:
+    B104:
         System.IO.Path.Combine(/* … */);
         CriWare.CriAtomExAcb.LoadAcbFile(/* … */);
         if (x0 == 0) goto B47;
@@ -390,7 +394,7 @@ class CriAtomTimelinePreviewer
     B63:
         if (x0 == 0) goto B66;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B50;
+        goto B97;
 
     B65:
         UnresolvedCall();
@@ -467,20 +471,20 @@ class CriAtomTimelinePreviewer
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
         _ = CriWare.Common.streamingAssetsPath;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B6:
+    B15:
         System.IO.Path.Combine(/* … */);
 
     B7:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
         _ = CriWare.Common.streamingAssetsPath;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B10:
+    B18:
         System.IO.Path.Combine(/* … */);
 
     B11:
@@ -561,10 +565,10 @@ class CriAtomTimelinePreviewer
 
     B5:
         LivePerformance.CriAtomTimelinePreviewer.Dispose(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B7:
+    B9:
         System.GC.SuppressFinalize(/* … */);
         TailCall(Unresolved);
 
@@ -686,12 +690,12 @@ class CriAtomTimelinePreviewer
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -700,12 +704,12 @@ class CriAtomTimelinePreviewer
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -721,12 +725,12 @@ class CriAtomTimelinePreviewer
     B17:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -735,12 +739,12 @@ class CriAtomTimelinePreviewer
     B23:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -813,7 +817,7 @@ class CriAtomTimelinePreviewer
     public static CriAtomTimelinePreviewer get_Instance()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B5;
 
     B2:
         return Result();
@@ -822,7 +826,7 @@ class CriAtomTimelinePreviewer
         UnresolvedCall();
         if (x8 != 0) goto B2;
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<LivePerformance.CriAtomTimelinePreviewer>(/* … */);
         UnresolvedCall();

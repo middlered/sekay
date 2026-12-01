@@ -71,7 +71,7 @@ class LiveModeButton
 
     private void InitializeLiveMode(MasterMusicAll nextMusicAll, bool isCheckParameter)
     {
-        // Generated implementations: 4, 76 bytes total.
+        // Generated implementations: 4, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -292,7 +292,7 @@ class LiveModeButton
 
     private void InitializeMode(MasterMusicAll musicAll, bool isMvOnly)
     {
-        // Generated implementations: 3, 64 bytes total.
+        // Generated implementations: 3, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -332,8 +332,6 @@ class LiveModeButton
         if (ArmCondition.LT) goto B39;
         goto B15;
 
-    B12:
-
     B13:
         UnresolvedCall();
 
@@ -343,9 +341,9 @@ class LiveModeButton
 
     B15:
         // cmp w8, #4
-        if (ArmCondition.EQ) goto B24;
-        // cmp w8, #1
         if (ArmCondition.EQ) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B24;
         if (w8 != 0) goto B14;
         if (x8 == 0) goto B61;
         if (w8 == 0) goto B32;
@@ -359,8 +357,8 @@ class LiveModeButton
         if (x0 == 0) goto B61;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B14;
-        if (x0 != 0) goto B12;
-        goto B61;
+        if (x0 == 0) goto B61;
+        goto B13;
 
     B28:
         if (x0 == 0) goto B61;
@@ -468,8 +466,10 @@ class LiveModeButton
     B2:
         if (x0 == 0) goto B10;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B9;
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         // cmp w20, #4
         if (ArmCondition.EQ) goto B9;
         AutoLiveUtility.IsCreatedConsecutiveAutoLiveData(/* … */);
@@ -523,10 +523,10 @@ class LiveModeButton
 
     public void SetChangeButtonEnabled(bool enabled)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

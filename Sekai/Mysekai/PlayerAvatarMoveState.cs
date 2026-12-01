@@ -42,8 +42,11 @@ class PlayerAvatarMoveState
 
     B15:
         if (x19 == 0) goto B18;
-        if (x8 == 0) goto B18;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.PlayAnimation);
+        if (x20 == 0) goto B18;
+        if (x0 == 0) goto B18;
+        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
+        if (x0 == 0) goto B18;
+        TailCall(Sekai.Avatar.AvatarBase.ChangeMotion);
 
     B18:
         UnresolvedCall();
@@ -59,7 +62,7 @@ class PlayerAvatarMoveState
         if (x8 == 0) goto B49;
         if (x0 == 0) goto B49;
         _ = UnityEngine.AI.NavMeshAgent.isOnNavMesh;
-        if (w0 == 0) goto B29;
+        if (w0 == 0) goto B56;
         if (x8 == 0) goto B49;
         UnresolvedCall();
         if (x8 == 0) goto B49;
@@ -92,9 +95,14 @@ class PlayerAvatarMoveState
         // fcmp s0, s1
         // fcmp s0, s2
         if (x8 == 0) goto B49;
+        if (x9 == 0) goto B49;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B22;
         if (x0 == 0) goto B49;
-        Mysekai.PlayerAvatarView.UpdateAnimationSpeed(/* … */);
+        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
         if (x8 == 0) goto B49;
+
+    B22:
         if (x0 == 0) goto B49;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B49;
@@ -108,7 +116,7 @@ class PlayerAvatarMoveState
         // cmp w0, #2
         if (ArmCondition.NE) goto B30;
 
-    B29:
+    B56:
         return;
 
     B30:
@@ -120,23 +128,23 @@ class PlayerAvatarMoveState
         if (x8 == 0) goto B49;
         if (x20 == 0) goto B49;
         _ = UnityEngine.AI.NavMeshAgent.steeringTarget;
-        if (w8 != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
 
-    B38:
+    B58:
         if (w8 != 0) goto B40;
         UnresolvedCall();
 
     B40:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B42;
+        if (ArmCondition.LE) goto B59;
         goto B45;
 
-    B42:
-        if (w8 != 0) goto B44;
+    B59:
+        if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
 
-    B44:
+    B60:
 
     B45:
         if (x8 == 0) goto B49;

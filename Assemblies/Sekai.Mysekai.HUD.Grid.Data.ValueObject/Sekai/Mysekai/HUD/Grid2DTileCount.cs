@@ -5,35 +5,36 @@ class Grid2DTileCount
 {
     public Grid2DTileCount(Grid2DPosition min, Grid2DPosition max)
     {
-        if (w8 == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if (w9 == 0) goto B16;
 
-    B2:
+    B13:
         // cmp w24, #0
-        if (w8 != 0) goto B8;
-        goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
-    B4:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        // cmp w24, #0
-        if (w8 == 0) goto B9;
-        if (w8 != 0) goto B8;
-
-    B7:
-        UnresolvedCall();
+    B14:
+        if (w8 == 0) goto B17;
 
     B8:
         // cmp w8, #0
         return Result();
 
+    B15:
+        UnresolvedCall();
+        if (w9 != 0) goto B13;
+
+    B16:
+        UnresolvedCall();
+        // cmp w24, #0
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+
     B9:
         UnresolvedCall();
         if (w8 != 0) goto B8;
-        goto B7;
+
+    B17:
+        UnresolvedCall();
+        goto B8;
     }
 
     public Grid2DTileCount(Vector2Int count)

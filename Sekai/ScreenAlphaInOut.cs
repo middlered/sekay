@@ -10,19 +10,20 @@ class ScreenAlphaInOut
 
     public override void Destory()
     {
-        if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        if (x8 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         TailCall(Unresolved);
 
-    B3:
+    B7:
         return;
     }
 
     public override void Play(Action callback)
     {
-        // Generated implementations: 2, 188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33,7 +34,7 @@ class ScreenAlphaInOut
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
@@ -63,12 +64,12 @@ class ScreenAlphaInOut
 
     public override void Setup(GameObject obj)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
         if (x0 == 0) goto B9;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);

@@ -32,10 +32,10 @@ class StoryReadConfirmDialog
 
     protected override void OnClosed()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsEpisodeCharacterGroup.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -46,11 +46,9 @@ class StoryReadConfirmDialog
 
     private void SetContentSize(bool showsCharacters)
     {
-        // cmp w1, #0
-        if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
-        // cmp w8, #0
-        DialogSizeFitter.Setup(/* … */);
+        // cmp w1, #0
+        DialogSetting.SetSize(/* … */);
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         // cmp w19, #0
@@ -77,7 +75,7 @@ class StoryReadConfirmDialog
 
     public UniTask<StoryReadConfirmDialog.ConfirmResult> SetupAsync(StoryType storyType, int episodeId, string scenarioId, string scenarioBundleName, string voiceBundleName, bool isUseConsecutiveScenario)
     {
-        // Async MoveNext: 2628 bytes, 131 blocks, 37 conditional branches.
+        // Async MoveNext: 2616 bytes, 134 blocks, 41 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
@@ -98,17 +96,17 @@ class StoryReadConfirmDialog
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.RectTransform.get_sizeDelta x1
         // Async call: UnityEngine.RectTransform.set_sizeDelta x1
-        // Generated implementations: 5, 2776 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2760 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

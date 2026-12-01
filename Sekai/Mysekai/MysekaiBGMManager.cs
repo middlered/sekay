@@ -5,10 +5,10 @@ class MysekaiBGMManager
 {
     public MysekaiBGMManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiSingletonMonoBehaviour<object>..ctor);
     }
 
@@ -24,18 +24,18 @@ class MysekaiBGMManager
 
     private UniTask FadeBGM(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1808 bytes, 124 blocks, 52 conditional branches.
+        // Async MoveNext: 1764 bytes, 121 blocks, 49 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.SoundManager.SetBGMVolume x2
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: UnityEngine.Time.get_time x1
-        // Generated implementations: 2, 1820 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1776 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -58,23 +58,21 @@ class MysekaiBGMManager
         if (x0 == 0) goto B13;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B10;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B15;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B15:
         UnresolvedCall();
-        goto B12;
+        TailJumpIndirect(x3);
 
     B10:
         return Result();
 
-    B11:
-
-    B12:
+    B16:
         TailJumpIndirect(x3);
 
     B13:
@@ -88,10 +86,10 @@ class MysekaiBGMManager
 
     public bool IsPlayingBGM(string assetBundleName, string bgmName)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.OutGameBGMController.IsPlayingBGM);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -105,10 +103,10 @@ class MysekaiBGMManager
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -130,10 +128,10 @@ class MysekaiBGMManager
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -159,10 +157,10 @@ class MysekaiBGMManager
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -214,21 +212,21 @@ class MysekaiBGMManager
 
     public void PauseBGM()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.OutGameBGMController.PauseBGM);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask PlayBGMAsync(int mysekaiSiteId, CancellationToken ct)
     {
-        // Async MoveNext: 1308 bytes, 70 blocks, 30 conditional branches.
+        // Async MoveNext: 1256 bytes, 67 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.SiteEnvironmentUtility.GetSiteEnvironmentId x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -244,10 +242,10 @@ class MysekaiBGMManager
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
         // Async call: Sekai.Mysekai.MysekaiBGMManager.LoadAndPlayAsync x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -259,13 +257,13 @@ class MysekaiBGMManager
 
     public UniTask PlayBGMAsync(int mysekaiSiteId, int phenomenaId, CancellationToken ct)
     {
-        // Async MoveNext: 920 bytes, 44 blocks, 16 conditional branches.
+        // Async MoveNext: 948 bytes, 44 blocks, 16 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.MysekaiBGMManager.TryPlayUserSettingBGM x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -278,10 +276,10 @@ class MysekaiBGMManager
     {
         // Async MoveNext: 744 bytes, 35 blocks, 13 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiBGMManager.LoadAndPlayAsync x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -294,7 +292,7 @@ class MysekaiBGMManager
 
     public UniTask PlayDefaultBGMAsync(int mysekaiSiteId, int phenomenaId, CancellationToken ct)
     {
-        // Async MoveNext: 2264 bytes, 158 blocks, 65 conditional branches.
+        // Async MoveNext: 2228 bytes, 155 blocks, 62 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.AssetBundleNames.GetBgmName x3
         // Async call: Sekai.ClientConfig.Mysekai.get_DeliveryPhenomenaId x1
@@ -302,10 +300,10 @@ class MysekaiBGMManager
         // Async call: Sekai.MasterDataManager.GetMysekaiPhenomenaBgm x1
         // Async call: Sekai.MasterDataManager.GetMysekaiSiteBgm x2
         // Async call: Sekai.Mysekai.MysekaiBGMManager.PlayDefaultBGMAsync x3
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -316,19 +314,19 @@ class MysekaiBGMManager
 
     public void ResumeBGM()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.OutGameBGMController.ResumeBGM);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetFadeTime(float fadeTime)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -353,7 +351,7 @@ class MysekaiBGMManager
 
     public UniTask StartFade(float targetVolume)
     {
-        // Async MoveNext: 1876 bytes, 102 blocks, 39 conditional branches.
+        // Async MoveNext: 1844 bytes, 100 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -363,11 +361,11 @@ class MysekaiBGMManager
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Time.get_time x1
-        // Generated implementations: 3, 1904 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1872 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -377,7 +375,7 @@ class MysekaiBGMManager
 
     private UniTask<bool> TryPlayUserSettingBGM(int mysekaiSiteId, CancellationToken ct)
     {
-        // Async MoveNext: 1268 bytes, 77 blocks, 30 conditional branches.
+        // Async MoveNext: 1256 bytes, 76 blocks, 29 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
@@ -385,17 +383,17 @@ class MysekaiBGMManager
         // Async call: Sekai.Mysekai.MysekaiBGMManager.PlayBGMAsync x1
         // Async call: Sekai.Mysekai.MysekaiMusicRecordModel..ctor x1
         // Async call: System.String.op_Equality x2
-        // Generated implementations: 2, 1360 bytes total.
+        // Generated implementations: 2, 1348 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -412,10 +410,10 @@ class MysekaiBGMManager
 
     public bool get_IsPaused()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.OutGameBGMController.get_IsPaused);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -425,12 +423,11 @@ class MysekaiBGMManager
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 

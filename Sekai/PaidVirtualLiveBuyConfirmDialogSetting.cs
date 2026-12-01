@@ -30,21 +30,21 @@ class PaidVirtualLiveBuyConfirmDialogSetting
         if (ArmCondition.EQ) goto B13;
         if (w8 != 0) goto B17;
         if (x8 == 0) goto B43;
-        if (w8 == 0) goto B29;
-        if (x20 != 0) goto B38;
-        goto B30;
+        if (w8 == 0) goto B48;
+        if (x1 != 0) goto B56;
+        goto B49;
 
     B9:
         if (x8 == 0) goto B43;
         if (w8 == 0) goto B25;
-        if (x20 != 0) goto B38;
+        if (x20 != 0) goto B47;
         goto B26;
 
     B13:
         if (x8 == 0) goto B43;
-        if (w8 == 0) goto B33;
-        if (x20 != 0) goto B38;
-        goto B34;
+        if (w8 == 0) goto B52;
+        if (x1 != 0) goto B56;
+        goto B53;
 
     B17:
         UnresolvedCall();
@@ -71,48 +71,19 @@ class PaidVirtualLiveBuyConfirmDialogSetting
 
     B25:
         UnresolvedCall();
-        if (x20 != 0) goto B38;
+        if (x20 != 0) goto B47;
 
     B26:
-        if (w9 != 0) goto B28;
+        if (w9 != 0) goto B46;
         UnresolvedCall();
 
-    B28:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B37;
-
-    B29:
-        UnresolvedCall();
-        if (x20 != 0) goto B38;
-
-    B30:
-        if (w9 != 0) goto B32;
-        UnresolvedCall();
-
-    B32:
+    B46:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B37;
-
-    B33:
-        UnresolvedCall();
-        if (x20 != 0) goto B38;
-
-    B34:
-        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B36:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-
-    B37:
-        UnresolvedCall();
-
-    B38:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        return Result();
+    B47:
+        goto B57;
 
     B39:
         UnresolvedCall();
@@ -126,6 +97,40 @@ class PaidVirtualLiveBuyConfirmDialogSetting
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B21;
         goto B22;
+
+    B48:
+        UnresolvedCall();
+        if (x1 != 0) goto B56;
+
+    B49:
+        if (w9 != 0) goto B51;
+        UnresolvedCall();
+
+    B51:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        goto B55;
+
+    B52:
+        UnresolvedCall();
+        if (x1 != 0) goto B56;
+
+    B53:
+        if (w9 != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+
+    B55:
+        UnresolvedCall();
+
+    B56:
+
+    B57:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
 
     B43:
         UnresolvedCall();

@@ -11,7 +11,7 @@ class AlphaMask
     private Matrix4x4 CalculateMatrix(Camera camera)
     {
         UI.AlphaMask.CalcurateViewportRect(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -19,19 +19,19 @@ class AlphaMask
         _ = UnityEngine.Camera.nearClipPlane;
         _ = UnityEngine.Camera.farClipPlane;
         UnityEngine.Matrix4x4.Ortho(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B5:
-        if (w8 == 0) goto B7;
-        goto B8;
+    B14:
+        if ((w9 & (1UL << 0)) == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        goto B10;
 
-    B7:
+    B17:
         UnresolvedCall();
-        // cmp w8, #0
+        if ((w8 & (1UL << 0)) != 0) goto B10;
 
-    B8:
-        if (w8 == 0) goto B10;
+    B9:
         UnresolvedCall();
 
     B10:
@@ -60,10 +60,10 @@ class AlphaMask
         if (x20 == 0) goto B10;
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B11;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B7:
+    B13:
         UnityEngine.RectTransformUtility.WorldToScreenPoint(/* … */);
         // tst w8, #0xfffffffc
         if (ArmCondition.EQ) goto B11;
@@ -139,11 +139,11 @@ class AlphaMask
 
     private bool IsValid()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
         _ = UI.AlphaMask.RootCanvas;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B17;
 
-    B2:
+    B15:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
 
@@ -152,12 +152,12 @@ class AlphaMask
     B4:
         return Result();
 
-    B5:
+    B16:
         UnresolvedCall();
         _ = UI.AlphaMask.RootCanvas;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B15;
 
-    B6:
+    B17:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
@@ -270,15 +270,15 @@ class AlphaMask
 
     private void UpdateMaskParameter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         _ = UI.AlphaMask.RootCanvas;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B20;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B8;
 
@@ -292,7 +292,7 @@ class AlphaMask
     B6:
         return;
 
-    B7:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B4;
@@ -462,7 +462,7 @@ class AlphaMask
     B10:
         if (x20 == 0) goto B17;
         _ = UnityEngine.Canvas.rootCanvas;
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B20;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B15;
 
@@ -470,7 +470,7 @@ class AlphaMask
         _ = UnityEngine.Canvas.rootCanvas;
         goto B16;
 
-    B14:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B13;

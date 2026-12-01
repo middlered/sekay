@@ -26,8 +26,8 @@ class DebugAddedFixtureListDialog
 
     public void Initialize(Dictionary<string, FixtureController> fixtures, Action<Dictionary<string, FixtureController>> onClickOK)
     {
-        // Generated implementations: 1, 200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 196 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -37,7 +37,7 @@ class DebugAddedFixtureListDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -64,7 +64,7 @@ class DebugAddedFixtureListDialog
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         if (x21 == 0) goto B19;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
@@ -111,7 +111,7 @@ class DebugAddedFixtureListDialog
 
     protected override void OnClickOK()
     {
-        // Generated implementations: 3, 660 bytes total.
+        // Generated implementations: 3, 648 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -258,7 +258,7 @@ class DebugAddedFixtureListDialog
 
     private void SetupFilterContent()
     {
-        // Generated implementations: 3, 1056 bytes total.
+        // Generated implementations: 3, 1048 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

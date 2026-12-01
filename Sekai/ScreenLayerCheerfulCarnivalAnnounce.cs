@@ -59,7 +59,7 @@ class ScreenLayerCheerfulCarnivalAnnounce
 
     private UniTask GetAnnouncesAsync(CancellationToken token)
     {
-        // Async MoveNext: 2896 bytes, 173 blocks, 72 conditional branches.
+        // Async MoveNext: 2792 bytes, 166 blocks, 66 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -75,11 +75,11 @@ class ScreenLayerCheerfulCarnivalAnnounce
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 4, 3032 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2928 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -172,24 +172,25 @@ class ScreenLayerCheerfulCarnivalAnnounce
         // fcmp s0, #0.0
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B46;
-        // cmp w8, #0
         ScreenLayerCheerfulCarnivalAnnounce.UpdateVisible(/* … */);
         if (x0 == 0) goto B46;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (w8 == 0) goto B17;
+        if (w9 == 0) goto B52;
         CP.Realtime.Room.IsValid(/* … */);
         if (w0 != 0) goto B18;
-        goto B45;
 
-    B17:
+    B51:
+        return;
+
+    B52:
         UnresolvedCall();
         CP.Realtime.Room.IsValid(/* … */);
-        if (w0 == 0) goto B45;
+        if (w0 == 0) goto B51;
 
     B18:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B33;
-        if (w8 != 0) goto B45;
+        if (w8 != 0) goto B51;
         if (x20 == 0) goto B46;
         // cmp w11, w10
         if (ArmCondition.LO) goto B46;
@@ -197,16 +198,17 @@ class ScreenLayerCheerfulCarnivalAnnounce
         if (ArmCondition.NE) goto B46;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B46;
-        if (w8 == 0) goto B29;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B29;
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B46;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
 
-    B28:
+    B54:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -220,7 +222,7 @@ class ScreenLayerCheerfulCarnivalAnnounce
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        goto B44;
+        goto B55;
 
     B30:
         UnresolvedCall();
@@ -251,10 +253,10 @@ class ScreenLayerCheerfulCarnivalAnnounce
         UnresolvedCall();
         if (x0 == 0) goto B46;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B42:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -266,10 +268,8 @@ class ScreenLayerCheerfulCarnivalAnnounce
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
 
-    B44:
+    B55:
         UnresolvedCall();
-
-    B45:
         return;
 
     B46:
@@ -279,7 +279,7 @@ class ScreenLayerCheerfulCarnivalAnnounce
     private void OnReceiveAnnounce(CarnivalAnnoucePayload payload)
     {
         UnresolvedCall();
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -300,16 +300,17 @@ class ScreenLayerCheerfulCarnivalAnnounce
         if (ArmCondition.NE) goto B12;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B12;
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B12;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B10:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -317,7 +318,7 @@ class ScreenLayerCheerfulCarnivalAnnounce
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B11:
+    B16:
         return;
 
     B12:
@@ -480,22 +481,24 @@ class ScreenLayerCheerfulCarnivalAnnounce
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B60;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B79;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B81;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B79:
         UnresolvedCall();
-        goto B19;
+        CallIndirect(x9);
+        if (x0 != 0) goto B20;
+        goto B40;
 
-    B18:
-
-    B19:
-        CallIndirect(x8);
+    B81:
+        CallIndirect(x9);
         if (x0 == 0) goto B40;
+
+    B20:
 
     B21:
         if (x9 == 0) goto B25;
@@ -565,7 +568,7 @@ class ScreenLayerCheerfulCarnivalAnnounce
     B49:
         if (x21 != 0) goto B66;
         UnresolvedCall();
-        if (w8 != 0) goto B52;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
     B52:
@@ -644,7 +647,7 @@ class ScreenLayerCheerfulCarnivalAnnounce
 
     public void UpdateVisible(bool isVisible)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

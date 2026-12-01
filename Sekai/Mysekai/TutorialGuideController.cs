@@ -5,7 +5,7 @@ class TutorialGuideController
 {
     public TutorialGuideController(SiteLayoutEditor editor)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15,7 +15,7 @@ class TutorialGuideController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -30,15 +30,16 @@ class TutorialGuideController
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+    B10:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B7:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -51,24 +52,26 @@ class TutorialGuideController
 
     public bool CanFinishSwipeNavigation(GridPosition target)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B44;
+        if ((w8 & (1UL << 0)) == 0) goto B45;
 
-    B2:
-        if (w8 != 0) goto B6;
-        goto B30;
+    B43:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B30;
+        goto B6;
 
-    B4:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
 
-    B5:
+    B45:
         UnresolvedCall();
-        if (w8 == 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B30;
 
     B6:
         if (x8 == 0) goto B30;
@@ -84,12 +87,12 @@ class TutorialGuideController
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -161,24 +164,26 @@ class TutorialGuideController
 
     public bool CanFinishTapNavigation(GridPosition target)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B41;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
 
-    B2:
-        if (w8 != 0) goto B6;
-        goto B27;
+    B40:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
+        goto B6;
 
-    B4:
+    B41:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
 
-    B5:
+    B42:
         UnresolvedCall();
-        if (w8 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
 
     B6:
         if (x8 == 0) goto B27;
@@ -188,12 +193,12 @@ class TutorialGuideController
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -266,32 +271,26 @@ class TutorialGuideController
     public bool CanFinishTutorialGuide(FixtureController target)
     {
         // Generated implementations: 1, 180 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B6;
-        goto B8;
+    B75:
+        if ((w8 & (1UL << 0)) != 0) goto B77;
+        UnresolvedCall();
 
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        if (w8 == 0) goto B8;
-
-    B6:
+    B77:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -311,12 +310,12 @@ class TutorialGuideController
         if ((w0 & (1UL << 0)) == 0) goto B36;
         UnresolvedCall();
         CallConstructor<Mysekai.TutorialGuideController.<>c__DisplayClass33_0>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B78:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -357,17 +356,18 @@ class TutorialGuideController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B36;
-        if (w9 == 0) goto B33;
+        if ((w9 & (1UL << 0)) == 0) goto B80;
 
     B32:
         goto B37;
 
-    B33:
-        if (w8 == 0) goto B36;
+    B80:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B36;
         _ = Mysekai.FixtureController.FixtureDirection;
         if (x0 == 0) goto B44;
         _ = Mysekai.FixtureController.FixtureDirection;
-        // cmp w0, w8
+        // cmp w8, #2
         if (ArmCondition.EQ) goto B32;
 
     B36:
@@ -446,7 +446,7 @@ class TutorialGuideController
 
     private UniTask CreateFixtureCore(TutorialHousingGuideData.GuideData guideData, int fixtureId, int textureId, TutorialHousingGuideData.Position position, Direction rotation)
     {
-        // Async MoveNext: 3228 bytes, 204 blocks, 76 conditional branches.
+        // Async MoveNext: 3148 bytes, 198 blocks, 70 conditional branches.
         // Async call: Sekai.Mysekai.FenceView.SetupTutorialPreview x1
         // Async call: Sekai.Mysekai.FixtureController.DisableGuideCollider x1
         // Async call: Sekai.Mysekai.FixtureController.ForceSetRotate x1
@@ -472,11 +472,11 @@ class TutorialGuideController
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 3240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -525,10 +525,10 @@ class TutorialGuideController
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         // cmp w10, w11
         // cmp w8, w9
         CallConstructor<Mysekai.GridPosition>(/* … */);
@@ -539,7 +539,7 @@ class TutorialGuideController
 
     private UniTask CreateGuideFixture(int fixtureId)
     {
-        // Async MoveNext: 1884 bytes, 121 blocks, 51 conditional branches.
+        // Async MoveNext: 1844 bytes, 118 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -550,11 +550,11 @@ class TutorialGuideController
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 1896 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1856 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -691,21 +691,21 @@ class TutorialGuideController
         if (x0 == 0) goto B48;
         Mysekai.FixtureManager.GetFixtures(/* … */);
         if (x0 == 0) goto B48;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B64;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B64:
         UnresolvedCall();
-        goto B10;
+        goto B65;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B65:
+        CallIndirect(x9);
 
     B11:
         if (x20 == 0) goto B43;
@@ -725,7 +725,7 @@ class TutorialGuideController
     B18:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B33;
-        if (x23 == 0) goto B45;
+        if (x23 == 0) goto B44;
         if (x9 == 0) goto B24;
 
     B22:
@@ -743,7 +743,7 @@ class TutorialGuideController
         CallIndirect(x8);
         if (x19 == 0) goto B46;
         _ = Mysekai.FixtureController.Center;
-        if (x24 == 0) goto B44;
+        if (x24 == 0) goto B45;
         _ = Mysekai.FixtureController.Center;
         if (w8 != 0) goto B30;
         UnresolvedCall();
@@ -800,25 +800,25 @@ class TutorialGuideController
 
     B49:
         UnresolvedCall();
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
 
-    B58:
+    B66:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B62;
+        if (ArmCondition.NE) goto B68;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B34;
         goto B41;
 
-    B62:
+    B68:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -827,8 +827,6 @@ class TutorialGuideController
     public bool IsNotAnimation()
     {
         if (x8 == 0) goto B2;
-        // cmp w8, #0
-        return Result();
 
     B2:
         return Result();
@@ -836,7 +834,7 @@ class TutorialGuideController
 
     public bool IsSaveButtonFocus()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B88;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -851,21 +849,18 @@ class TutorialGuideController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
-        if (w8 != 0) goto B6;
-        goto B10;
-
-    B5:
+    B88:
+        if ((w8 & (1UL << 0)) != 0) goto B90;
         UnresolvedCall();
-        if (w8 == 0) goto B10;
 
-    B6:
+    B90:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B63;
         // cmp w8, #5
         if (ArmCondition.NE) goto B10;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B93;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
 
@@ -874,25 +869,25 @@ class TutorialGuideController
     B11:
         return Result();
 
-    B12:
+    B93:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
 
     B13:
-        if (x8 == 0) goto B62;
-        if (x0 == 0) goto B62;
+        if (x8 == 0) goto B63;
+        if (x0 == 0) goto B63;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B16:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B56;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w0 & (1UL << 0)) == 0) goto B86;
+        if ((w9 & (1UL << 0)) != 0) goto B94;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B94:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -907,9 +902,9 @@ class TutorialGuideController
         // cmp w21, w8
         if (ArmCondition.NE) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B64;
-        Mysekai.FixtureManager.GetFixturesBy(/* … */);
         if (x0 == 0) goto B65;
+        Mysekai.FixtureManager.GetFixturesBy(/* … */);
+        if (x0 == 0) goto B64;
         // cmp w8, #0
         if (ArmCondition.LE) goto B59;
         if (x8 == 0) goto B66;
@@ -923,12 +918,12 @@ class TutorialGuideController
     B32:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B42;
-        if ((w9 & (1UL << 0)) != 0) goto B36;
+        if ((w9 & (1UL << 0)) != 0) goto B95;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B37;
         goto B38;
 
-    B36:
+    B95:
         if ((w9 & (1UL << 0)) != 0) goto B38;
 
     B37:
@@ -953,7 +948,7 @@ class TutorialGuideController
         if (x22 != 0) goto B67;
         // cmp w23, #0xb
         if (ArmCondition.EQ) goto B46;
-        if (w23 != 0) goto B57;
+        if (w23 != 0) goto B86;
 
     B46:
         if ((w21 & (1UL << 0)) != 0) goto B16;
@@ -975,14 +970,6 @@ class TutorialGuideController
         UnresolvedCall();
         goto B43;
 
-    B56:
-
-    B57:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x0 != 0) goto B63;
-        // cmp w23, #8
-        goto B11;
-
     B59:
         goto B57;
 
@@ -993,9 +980,6 @@ class TutorialGuideController
     B61:
         UnresolvedCall();
         goto B68;
-
-    B62:
-        UnresolvedCall();
 
     B63:
         UnresolvedCall();
@@ -1041,7 +1025,16 @@ class TutorialGuideController
         if (ArmCondition.NE) goto B87;
         UnresolvedCall();
         UnresolvedCall();
-        goto B57;
+
+    B86:
+
+    B57:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x0 != 0) goto B98;
+        goto B11;
+
+    B98:
+        UnresolvedCall();
 
     B87:
         UnresolvedCall();
@@ -1051,30 +1044,32 @@ class TutorialGuideController
 
     public bool IsTutorialGuid()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
 
-    B2:
-        if (w8 == 0) goto B7;
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
 
     B3:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B16;
         return Result();
 
-    B5:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
 
-    B6:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B3;
 
-    B7:
+    B15:
         return Result();
 
-    B8:
+    B16:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
     }
@@ -1103,10 +1098,10 @@ class TutorialGuideController
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Generated implementations: 2, 1796 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1128,7 +1123,7 @@ class TutorialGuideController
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B22;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -1138,12 +1133,12 @@ class TutorialGuideController
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -1289,12 +1284,12 @@ class TutorialGuideController
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B54:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1337,12 +1332,12 @@ class TutorialGuideController
     B23:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B36;
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B27:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -1351,12 +1346,12 @@ class TutorialGuideController
     B29:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
         goto B34;
 
-    B32:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B34;
 
     B33:
@@ -1442,12 +1437,12 @@ class TutorialGuideController
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1456,12 +1451,12 @@ class TutorialGuideController
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -1472,12 +1467,12 @@ class TutorialGuideController
         UnresolvedCall();
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -1533,18 +1528,15 @@ class TutorialGuideController
 
     B2:
         if (x8 == 0) goto B4;
-        if (w9 == 0) goto B5;
-
-    B4:
-        return;
-
-    B5:
+        if ((w9 & (1UL << 0)) != 0) goto B4;
         if (x0 == 0) goto B10;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+
+    B4:
         return;
 
     B10:
@@ -1585,30 +1577,24 @@ class TutorialGuideController
 
     public void SetupGuild(int fixtureId, bool ignoreIfExists = false)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B6;
-        goto B39;
+    B64:
+        if ((w8 & (1UL << 0)) != 0) goto B66;
+        UnresolvedCall();
 
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        if (w8 == 0) goto B39;
-
-    B6:
+    B66:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B39;
         Mysekai.TutorialGuideController.RemoveGuideFixture(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
@@ -1633,12 +1619,12 @@ class TutorialGuideController
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B67:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -1764,12 +1750,12 @@ class TutorialGuideController
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -1852,7 +1838,8 @@ class TutorialGuideController
 
     B2:
         if (x8 == 0) goto B30;
-        if (w8 == 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B30;
         if (x8 == 0) goto B34;
         if (x0 == 0) goto B34;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -1862,12 +1849,12 @@ class TutorialGuideController
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -1958,7 +1945,8 @@ class TutorialGuideController
 
     B2:
         if (x8 == 0) goto B26;
-        if (w8 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
         if (x8 == 0) goto B30;
         if (x0 == 0) goto B30;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -1966,12 +1954,12 @@ class TutorialGuideController
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -1988,13 +1976,13 @@ class TutorialGuideController
     B16:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B17:
-        if (x22 == 0) goto B26;
+    B40:
+        if (x21 == 0) goto B26;
         if (x8 == 0) goto B30;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B21:
+    B42:
         CallConstructor<Mysekai.GridPosition>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B30;
@@ -2034,7 +2022,7 @@ class TutorialGuideController
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B17;
+        if (x19 == 0) goto B40;
         UnresolvedCall();
 
     B36:
@@ -2045,17 +2033,17 @@ class TutorialGuideController
 
     public UniTask ShowTutorialGuideFixture(int fixtureId)
     {
-        // Async MoveNext: 1540 bytes, 102 blocks, 45 conditional branches.
+        // Async MoveNext: 1524 bytes, 101 blocks, 44 conditional branches.
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
         // Async call: Sekai.Mysekai.TutorialGuideController.CreateGuideFixture x1
         // Async call: System.Array.Clear x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1552 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1536 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2095,10 +2083,10 @@ class TutorialGuideController
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x21 == 0) goto B14;
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B10:
+    B17:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x22 == 0) goto B14;
@@ -2127,12 +2115,12 @@ class TutorialGuideController
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -2158,22 +2146,22 @@ class TutorialGuideController
 
     B15:
         UnresolvedCall();
-        goto B20;
-        goto B20;
-        goto B20;
-        goto B20;
-        goto B20;
+        goto B25;
+        goto B25;
+        goto B25;
+        goto B25;
+        goto B25;
 
-    B20:
+    B25:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
 
-    B23:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

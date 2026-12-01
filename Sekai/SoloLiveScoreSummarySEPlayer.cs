@@ -10,13 +10,13 @@ class SoloLiveScoreSummarySEPlayer
 
     public void Initialize(bool isLiveClear)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B4;
-        // cmp w20, #0
+    B7:
+        if (x0 == 0) goto B4;
+        // cmp w19, #0
         TailCall(Unresolved);
 
     B4:

@@ -19,10 +19,10 @@ class Grid2DModel
 
     public void ResetFill()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.HUD.Grid2DFillDataTable.ResetFill);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 

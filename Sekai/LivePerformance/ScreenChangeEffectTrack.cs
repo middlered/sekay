@@ -96,16 +96,16 @@ class ScreenChangeEffectTrack
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
-        goto B60;
+        goto B92;
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B60;
+        if (w0 != 0) goto B92;
 
     B9:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B92;
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
@@ -227,14 +227,14 @@ class ScreenChangeEffectTrack
     B57:
         if (x0 != 0) goto B70;
         // cmp w20, #6
-        if (ArmCondition.EQ) goto B60;
+        if (ArmCondition.EQ) goto B92;
         if (w20 != 0) goto B63;
 
-    B60:
-        if (w8 != 0) goto B62;
+    B92:
+        if (w9 != 0) goto B94;
         UnresolvedCall();
 
-    B62:
+    B94:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
 
     B63:
@@ -308,12 +308,12 @@ class ScreenChangeEffectTrack
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -322,12 +322,12 @@ class ScreenChangeEffectTrack
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:

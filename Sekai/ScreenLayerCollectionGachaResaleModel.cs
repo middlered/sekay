@@ -49,9 +49,9 @@ class ScreenLayerCollectionGachaResaleModel
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B19;
-        if (x22 != 0) goto B23;
-        goto B20;
+        if (w9 == 0) goto B45;
+        if (x1 != 0) goto B49;
+        goto B46;
 
     B10:
         if (x8 == 0) goto B41;
@@ -70,46 +70,46 @@ class ScreenLayerCollectionGachaResaleModel
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B18:
+    B44:
         CP.LogUtility.LogError(/* … */);
         goto B36;
 
-    B19:
+    B45:
         UnresolvedCall();
-        if (x22 != 0) goto B23;
+        if (x1 != 0) goto B49;
 
-    B20:
-        if (w9 != 0) goto B22;
+    B46:
+        if (w10 != 0) goto B48;
         UnresolvedCall();
 
-    B22:
+    B48:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B23:
+    B49:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B26;
-        if (x22 != 0) goto B30;
-        goto B27;
+        if (w8 == 0) goto B51;
+        if (x1 != 0) goto B54;
+        goto B52;
 
-    B26:
+    B51:
         UnresolvedCall();
-        if (x22 != 0) goto B30;
+        if (x1 != 0) goto B54;
 
-    B27:
-        if (w9 != 0) goto B29;
+    B52:
+        if (w9 != 0) goto B53;
         UnresolvedCall();
 
-    B29:
+    B53:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B30:
+    B54:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -153,17 +153,17 @@ class ScreenLayerCollectionGachaResaleModel
     public int GetCurrentTabIndex()
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex);
 
     B4:

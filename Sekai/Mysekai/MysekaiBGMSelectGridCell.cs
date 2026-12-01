@@ -5,10 +5,10 @@ class MysekaiBGMSelectGridCell
 {
     public MysekaiBGMSelectGridCell()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiBGMSelectListCellBase<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -48,7 +48,7 @@ class MysekaiBGMSelectGridCell
     protected override void SetupTitleText()
     {
         if (x8 == 0) goto B9;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         if (x0 == 0) goto B9;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x8 == 0) goto B9;

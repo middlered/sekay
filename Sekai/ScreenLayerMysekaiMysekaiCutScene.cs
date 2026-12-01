@@ -10,17 +10,17 @@ class ScreenLayerMysekaiMysekaiCutScene
 
     public UniTask FadeIn(CancellationToken cancellationToken, bool forceFadeFrom0Value = false, float duration = 0.5, Color color)
     {
-        // Async MoveNext: 1032 bytes, 58 blocks, 19 conditional branches.
+        // Async MoveNext: 1040 bytes, 58 blocks, 19 conditional branches.
         // Async call: DG.Tweening.ShortcutExtensions46.DOColor x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
         // Async call: Sekai.TweenAwaiter.GetAwaiter x2
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x2
         // Async call: Sekai.UI.CustomImage.set_Alpha x1
-        // Generated implementations: 2, 1044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1052 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -37,10 +37,10 @@ class ScreenLayerMysekaiMysekaiCutScene
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Async call: Sekai.UI.CustomImage.set_Alpha x1
         // Generated implementations: 2, 856 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -233,15 +233,15 @@ class ScreenLayerMysekaiMysekaiCutScene
 
     private void OnNextButtonAction()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.CutSceneNextSituationEventData>(/* … */);
-        if (x19 == 0) goto B4;
+        if (x20 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B4:
@@ -329,18 +329,18 @@ class ScreenLayerMysekaiMysekaiCutScene
 
     public void SetTalkWindowAlpha(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // fcmp s0, s1
         // fcmp s0, #0.0
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetUIActive(bool active)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -374,7 +374,7 @@ class ScreenLayerMysekaiMysekaiCutScene
 
     public void SetupSkipEvent(Action onSkip)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -396,10 +396,10 @@ class ScreenLayerMysekaiMysekaiCutScene
 
     public void ShowLabel(string label)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.TalkWindow.SetLabel);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -422,14 +422,14 @@ class ScreenLayerMysekaiMysekaiCutScene
         if (x21 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x22 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         TailCall(Unresolved);
 

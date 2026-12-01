@@ -55,26 +55,26 @@ class PQRCodeManager
         System.String.op_Inequality(/* … */);
         if (w0 == 0) goto B8;
         System.Int64.Parse(/* … */);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B5:
+    B13:
         Mysekai.MysekaiUtility.JoinSelectMysekai(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B4;
         UnityEngine.WebCamTexture.Stop(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B16;
         TailCall(UnityEngine.Object.Destroy);
 
     B8:
         return;
 
-    B9:
+    B16:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
-    B10:
+    B4:
         UnresolvedCall();
     }
 

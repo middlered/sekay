@@ -18,10 +18,10 @@ class PlayerAvatarJoinOtherMysekaiState
     public override void Initialize()
     {
         if (x19 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B3:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

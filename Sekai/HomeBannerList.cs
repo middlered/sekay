@@ -10,7 +10,7 @@ class HomeBannerList
 
     private void CreateData(HomeBannerType homeBannerType)
     {
-        // Generated implementations: 2, 88 bytes total.
+        // Generated implementations: 2, 84 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -33,7 +33,7 @@ class HomeBannerList
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B27;
+        if (x21 == 0) goto B40;
         if (x22 == 0) goto B8;
         UnresolvedCall();
         if (w0 == 0) goto B13;
@@ -54,7 +54,7 @@ class HomeBannerList
         if (w22 == 0) goto B14;
 
     B10:
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B40;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
@@ -68,7 +68,7 @@ class HomeBannerList
         if (w22 != 0) goto B10;
 
     B14:
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B40;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B29;
 
@@ -78,28 +78,24 @@ class HomeBannerList
 
     B18:
         TimeUtility.GetCurrentTimestamp(/* … */);
-        if (x21 == 0) goto B27;
+        if (x21 == 0) goto B40;
         // cmp w8, #1
         if (ArmCondition.LT) goto B28;
         goto B23;
-
-    B21:
-        UnresolvedCall();
 
     B22:
         // cmp w25, w8
         if (ArmCondition.GE) goto B28;
 
     B23:
-        if (x23 == 0) goto B27;
+        if (x23 == 0) goto B40;
         _ = UserHomeBanner.IsValid;
         if (w0 == 0) goto B22;
         HomeBannerList.PublishedData(/* … */);
         if (w0 == 0) goto B22;
-        if (x0 != 0) goto B21;
-
-    B27:
+        if (x0 == 0) goto B40;
         UnresolvedCall();
+        goto B22;
 
     B28:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -130,6 +126,9 @@ class HomeBannerList
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
+
+    B40:
+        UnresolvedCall();
     }
 
     private bool IsVisibleUserRank(UserHomeBanner userData)
@@ -175,7 +174,7 @@ class HomeBannerList
 
     public void OnClickCell(UserHomeBanner data)
     {
-        // Async MoveNext: 4480 bytes, 298 blocks, 101 conditional branches.
+        // Async MoveNext: 4444 bytes, 295 blocks, 98 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -203,11 +202,11 @@ class HomeBannerList
         // Async call: System.Action..ctor x3
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 5, 4976 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 4940 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -250,9 +249,8 @@ class HomeBannerList
         if (x19 == 0) goto B6;
         // cmp w11, w10
         if (ArmCondition.LO) goto B6;
-        // cmp x11, x8
-        if (ArmCondition.NE) goto B6;
         // cmp x9, x8
+        if (ArmCondition.NE) goto B6;
         TailCall(Unresolved);
 
     B6:
@@ -261,10 +259,10 @@ class HomeBannerList
 
     public void Pause()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.PageChanger.Pause);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -410,12 +408,12 @@ class HomeBannerList
         UnresolvedCall();
 
     B48:
-        if (w8 != 0) goto B50;
-
-    B49:
+        if (w8 != 0) goto B71;
         UnresolvedCall();
 
-    B50:
+    B71:
+
+    B72:
         CP.LogUtility.LogError(/* … */);
 
     B51:
@@ -426,39 +424,42 @@ class HomeBannerList
         UnresolvedCall();
         System.String.Format(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B50;
-        goto B49;
+        if (w8 != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
+        goto B72;
 
     B55:
-        if (w8 != 0) goto B57;
+        if (w8 != 0) goto B75;
         UnresolvedCall();
 
-    B57:
-        if (x21 != 0) goto B61;
-        if (w9 != 0) goto B60;
+    B75:
+        if (x1 != 0) goto B77;
+        if (w9 != 0) goto B76;
         UnresolvedCall();
 
-    B60:
+    B76:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B61:
+    B77:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B63;
+        if (w8 != 0) goto B78;
         UnresolvedCall();
 
-    B63:
-        if (x21 != 0) goto B67;
-        if (w9 != 0) goto B66;
+    B78:
+        if (x1 != 0) goto B80;
+        if (w9 != 0) goto B79;
         UnresolvedCall();
 
-    B66:
+    B79:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B67:
+    B80:
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
 
     B68:
@@ -471,10 +472,10 @@ class HomeBannerList
 
     public void Resume()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.PageChanger.Resume);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -515,7 +516,7 @@ class HomeBannerList
     public void VisibleCover(bool visible)
     {
         // Generated implementations: 1, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -526,51 +527,51 @@ class HomeBannerList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B65:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B15;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B11;
-        if (x21 == 0) goto B12;
+        if (w8 == 0) goto B69;
+        if (x20 == 0) goto B70;
 
     B5:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B15;
 
-    B6:
-        if (x9 == 0) goto B10;
+    B67:
+        if (x9 == 0) goto B68;
 
     B8:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B68:
         UnresolvedCall();
-        goto B17;
+        goto B72;
 
-    B11:
+    B69:
         UnresolvedCall();
-        if (x21 != 0) goto B5;
+        if (x20 != 0) goto B5;
 
-    B12:
-        if (w9 != 0) goto B14;
+    B70:
+        if (w9 != 0) goto B71;
         UnresolvedCall();
 
-    B14:
+    B71:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B67;
 
     B15:
         UnresolvedCall();
 
     B16:
 
-    B17:
-        CallIndirect(x8);
+    B72:
+        CallIndirect(x9);
 
     B18:
         if (x20 == 0) goto B46;
@@ -655,23 +656,23 @@ class HomeBannerList
 
     B51:
         UnresolvedCall();
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
 
-    B58:
+    B73:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B62;
+        if (ArmCondition.NE) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B37;
         goto B44;
 
-    B62:
+    B75:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

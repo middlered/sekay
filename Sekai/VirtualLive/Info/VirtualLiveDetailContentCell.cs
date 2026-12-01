@@ -72,22 +72,22 @@ class VirtualLiveDetailContentCell
         UnresolvedCall();
         if (x0 == 0) goto B33;
 
-    B26:
-        if (x9 == 0) goto B30;
+    B97:
+        if (x9 == 0) goto B98;
 
     B28:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B31;
         if (ArmCondition.NE) goto B28;
 
-    B30:
+    B98:
         UnresolvedCall();
-        goto B32;
+        goto B99;
 
     B31:
 
-    B32:
-        CallIndirect(x8);
+    B99:
+        CallIndirect(x9);
 
     B33:
         if (x20 != 0) goto B77;
@@ -146,22 +146,22 @@ class VirtualLiveDetailContentCell
         UnresolvedCall();
         if (x0 == 0) goto B65;
 
-    B58:
-        if (x9 == 0) goto B62;
+    B100:
+        if (x9 == 0) goto B101;
 
     B60:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B63;
         if (ArmCondition.NE) goto B60;
 
-    B62:
+    B101:
         UnresolvedCall();
-        goto B64;
+        goto B102;
 
     B63:
 
-    B64:
-        CallIndirect(x8);
+    B102:
+        CallIndirect(x9);
 
     B65:
         if (x19 != 0) goto B78;
@@ -225,7 +225,7 @@ class VirtualLiveDetailContentCell
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B58;
+        if (x0 != 0) goto B100;
         goto B65;
 
     B91:
@@ -238,7 +238,7 @@ class VirtualLiveDetailContentCell
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B26;
+        if (x0 != 0) goto B97;
         goto B33;
 
     B95:
@@ -278,10 +278,10 @@ class VirtualLiveDetailContentCell
     private void SetReward()
     {
         // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
+        if (w9 == 0) goto B26;
 
-    B2:
+    B24:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B9;
 
@@ -292,7 +292,7 @@ class VirtualLiveDetailContentCell
         if (x0 == 0) goto B22;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B7:
+    B25:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -301,9 +301,9 @@ class VirtualLiveDetailContentCell
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B24;
 
-    B8:
+    B26:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B3;
@@ -347,20 +347,20 @@ class VirtualLiveDetailContentCell
 
     public void SetTitle(string title)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(MasterVirtualLive master, IUIPartsCharacterIconConfiguration[] characterIconConfigurations, VirtualLiveDetailContentCell.PerformerShowType type = (VirtualLiveDetailContentCell.PerformerShowType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         VirtualLive.Info.VirtualLiveDetailContentCell.SetReward(/* … */);
         VirtualLive.Info.VirtualLiveDetailContentCell.SetLivePerformerIcon(/* … */);

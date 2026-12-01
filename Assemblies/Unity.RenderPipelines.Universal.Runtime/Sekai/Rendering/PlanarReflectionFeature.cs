@@ -11,7 +11,8 @@ class PlanarReflectionFeature
     public override void AddRenderPasses(ScriptableRenderer renderer, ref RenderingData renderingData)
     {
         if (x8 == 0) goto B5;
-        if (w9 == 0) goto B4;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B4;
         if (x1 == 0) goto B5;
         TailCall(UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass);
 
@@ -64,7 +65,7 @@ class PlanarReflectionFeature
 
     B14:
         if ((w8 & (1UL << 0)) == 0) goto B19;
-        if (x1 == 0) goto B20;
+        if (x1 == 0) goto B25;
 
     B16:
         UnresolvedCall();
@@ -72,13 +73,13 @@ class PlanarReflectionFeature
 
     B17:
         if (x0 != 0) goto B23;
-        goto B22;
+        goto B26;
 
     B19:
         UnresolvedCall();
         if (x1 != 0) goto B16;
 
-    B20:
+    B25:
         UnresolvedCall();
         CallConstructor<Rendering.PlanarReflectionPass>(/* … */);
         UnresolvedCall();
@@ -89,7 +90,7 @@ class PlanarReflectionFeature
         UnresolvedCall();
         if (x0 != 0) goto B23;
 
-    B22:
+    B26:
         UnresolvedCall();
         CallConstructor<Rendering.PlanarReflectionPass>(/* … */);
         UnresolvedCall();
@@ -104,10 +105,10 @@ class PlanarReflectionFeature
 
     protected override void Dispose(bool disposing)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         UnityEngine.Rendering.Universal.ScriptableRendererFeature.Dispose(/* … */);
         if (x20 == 0) goto B10;
         if (x0 == 0) goto B5;

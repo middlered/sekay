@@ -16,11 +16,10 @@ class VirtualLiveStageSettings
 
     B2:
         // fcmp s1, s4
-        if (ArmCondition.LE) goto B4;
+        if (ArmCondition.LE) goto B5;
         return Result();
 
-    B4:
-        // fcmp s2, s3
+    B5:
         // fcmp s2, s0
         return Result();
     }

@@ -41,9 +41,6 @@ class ArchiveAssetbundleFileLoader
         if ((x0 & (1UL << 63)) != 0) goto B32;
         goto B7;
 
-    B5:
-        CallIndirect(x9);
-
     B6:
         CallIndirect(x9);
         if ((x0 & (1UL << 63)) != 0) goto B26;
@@ -61,16 +58,21 @@ class ArchiveAssetbundleFileLoader
         if (x0 == 0) goto B33;
         ReplayFrameData.Read(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if (x8 != 0) goto B5;
+        if (x8 == 0) goto B14;
+        CallIndirect(x9);
+        goto B6;
+
+    B14:
         if ((w8 & (1UL << 0)) == 0) goto B19;
         if (w8 == 0) goto B20;
 
     B16:
-        if ((w8 & (1UL << 0)) == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
 
-    B17:
-        if (w8 != 0) goto B22;
-        goto B6;
+    B36:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        goto B22;
 
     B19:
         UnresolvedCall();
@@ -78,12 +80,13 @@ class ArchiveAssetbundleFileLoader
 
     B20:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
 
-    B21:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
     B22:
         if (w8 != 0) goto B24;
@@ -151,29 +154,27 @@ class ArchiveAssetbundleFileLoader
         if (x0 == 0) goto B26;
         CallIndirect(x9);
         Streaming.ArchiveAssetbundleFileLoader.LoadFrames(/* … */);
-        // cmp w0, #0
         if (x20 == 0) goto B20;
 
     B13:
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B40;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B41;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B40:
         UnresolvedCall();
-        goto B19;
+        goto B42;
 
-    B18:
+    B41:
 
-    B19:
+    B42:
         CallIndirect(x8);
 
     B20:
         if (x19 != 0) goto B24;
-        // cmp w21, #4
         return Result();
 
     B22:
@@ -238,20 +239,23 @@ class ArchiveAssetbundleFileLoader
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         UnityEngine.AssetBundle.LoadAsset<object>(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
+        if (w8 == 0) goto B22;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        goto B14;
+
+    B22:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B14;
+
+    B7:
         if (x19 == 0) goto B11;
         _ = UnityEngine.TextAsset.text;
         System.String.IsNullOrEmpty(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) != 0) goto B14;
         UnityEngine.JsonUtility.FromJson<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B14;
-
-    B10:
         return Result();
 
     B11:
@@ -306,10 +310,10 @@ class ArchiveAssetbundleFileLoader
 
     private void OnDestroy()
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B5;
         AssetBundleResource.Unload(/* … */);
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 
@@ -321,10 +325,10 @@ class ArchiveAssetbundleFileLoader
 
     private void UnloadAssetBundleResource()
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B5;
         AssetBundleResource.Unload(/* … */);
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 

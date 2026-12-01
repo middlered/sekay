@@ -95,7 +95,7 @@ class PageChanger
     B5:
         if (x0 == 0) goto B17;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B23;
         TailCall(UnityEngine.Object.Destroy);
 
     B8:
@@ -110,10 +110,10 @@ class PageChanger
     B10:
         if (x0 == 0) goto B17;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B13:
+    B22:
         UnityEngine.Object.Destroy(/* … */);
         if (w8 != 0) goto B4;
 
@@ -125,7 +125,7 @@ class PageChanger
     B15:
         return;
 
-    B16:
+    B23:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -217,16 +217,17 @@ class PageChanger
 
     public virtual void OnDrag(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B32;
+    B35:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B37;
         if ((w8 & (1UL << 2)) != 0) goto B7;
-        if ((w8 & (1UL << 3)) == 0) goto B32;
+        if ((w8 & (1UL << 3)) == 0) goto B37;
         if (x20 == 0) goto B33;
-        goto B32;
+        goto B37;
 
     B7:
         if (x20 == 0) goto B33;
@@ -239,10 +240,10 @@ class PageChanger
         if (x0 == 0) goto B33;
         // fcmp s10, s11
         if (ArmCondition.LT) goto B20;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B15:
+    B13:
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
@@ -282,7 +283,7 @@ class PageChanger
         if (ArmCondition.NE) goto B33;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
 
-    B32:
+    B37:
         return;
 
     B33:
@@ -291,12 +292,13 @@ class PageChanger
 
     public virtual void OnEndDrag(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B22;
+    B24:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
         if ((w8 & (1UL << 2)) != 0) goto B8;
         if ((w8 & (1UL << 3)) == 0) goto B22;
         if (w8 != 0) goto B7;
@@ -314,33 +316,28 @@ class PageChanger
         // cmp x9, x8
         if (ArmCondition.NE) goto B23;
         _ = UnityEngine.RectTransform.anchoredPosition;
-        if (w8 == 0) goto B16;
-        // fcmp s12, s0
-        if (ArmCondition.GE) goto B17;
+        if (w8 == 0) goto B28;
+        // fcmp s11, s1
+        if (ArmCondition.LT) goto B13;
+        goto B29;
+
+    B28:
+        UnresolvedCall();
+        // fcmp s11, s1
+        if (ArmCondition.GE) goto B29;
 
     B13:
         if ((w8 & (1UL << 3)) == 0) goto B15;
         // fcmp s1, s2
-        if (ArmCondition.GE) goto B19;
+        if (ArmCondition.GE) goto B29;
 
     B15:
         goto B21;
 
-    B16:
-        UnresolvedCall();
-        // fcmp s12, s0
-        if (ArmCondition.LT) goto B13;
-
-    B17:
-        // fcmp s8, #0.0
-        if (ArmCondition.LS) goto B20;
-
-    B18:
-        goto B21;
-
-    B19:
+    B29:
         // fcmp s0, #0.0
-        if (ArmCondition.HI) goto B18;
+        if (ArmCondition.LS) goto B20;
+        goto B21;
 
     B20:
 
@@ -443,19 +440,19 @@ class PageChanger
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B16;
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
 
-    B10:
+    B17:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B19;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
 
     B12:
         return;
 
-    B13:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
@@ -558,7 +555,7 @@ class PageChanger
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (x8 != 0) goto B4;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.GE) goto B5;
@@ -573,7 +570,7 @@ class PageChanger
     private void UpdateAutoInterval()
     {
         if (x8 != 0) goto B3;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.GE) goto B4;
@@ -587,7 +584,7 @@ class PageChanger
 
     protected virtual IEnumerator UpdateCellPosition(int index)
     {
-        // Generated implementations: 6, 724 bytes total.
+        // Generated implementations: 6, 748 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

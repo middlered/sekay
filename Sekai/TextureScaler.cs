@@ -63,48 +63,48 @@ class TextureScaler
         if (ArmCondition.LT) goto B30;
         // cmp w8, #1
         if (ArmCondition.LT) goto B30;
-        goto B18;
+        goto B44;
 
-    B17:
+    B43:
         // cmp w10, w8
         if (ArmCondition.EQ) goto B30;
 
-    B18:
-        // fcmp s1, s0
-        goto B20;
+    B44:
+        // fcmp s1, s10
+        goto B47;
 
-    B19:
+    B45:
+        if (w8 == 0) goto B27;
+
+    B46:
         CallIndirect(x9);
-        // cmp x28, x27
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B43;
 
-    B20:
-        if (w8 == 0) goto B24;
-        if (w8 == 0) goto B25;
+    B47:
+        if ((w8 & (1UL << 0)) == 0) goto B50;
+        if (w9 == 0) goto B51;
 
-    B22:
-        // fcmp s0, s1
-        if (w8 != 0) goto B19;
-        goto B27;
+    B49:
+        // fcmp s0, s10
+        if ((w8 & (1UL << 0)) != 0) goto B45;
+        goto B52;
 
-    B24:
+    B50:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if (w9 != 0) goto B49;
 
-    B25:
+    B51:
         UnresolvedCall();
-        // fcmp s0, s1
-        if (w8 == 0) goto B28;
-        if (w8 != 0) goto B19;
+        // fcmp s0, s10
+        if ((w8 & (1UL << 0)) != 0) goto B45;
+
+    B52:
+        UnresolvedCall();
+        goto B45;
 
     B27:
         UnresolvedCall();
-        goto B19;
-
-    B28:
-        UnresolvedCall();
-        if (w8 != 0) goto B19;
-        goto B27;
+        goto B46;
 
     B30:
         _ = UnityEngine.Texture2D.format;

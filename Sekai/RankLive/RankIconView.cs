@@ -59,15 +59,15 @@ class RankIconView
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         AssetBundleNames.GetRankLiveGradeBackgroundName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B6;
+        if (x22 == 0) goto B6;
         TailCall(Sekai.AssetManager.LoadAssetBundleAsync);
 
     B6:
@@ -101,7 +101,7 @@ class RankIconView
 
     public UniTask PlayAdditiveClassAnimationAsync(MasterRankMatchTier nextTier, CancellationToken ctx)
     {
-        // Async MoveNext: 3504 bytes, 284 blocks, 111 conditional branches.
+        // Async MoveNext: 3428 bytes, 279 blocks, 106 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
@@ -117,11 +117,11 @@ class RankIconView
         // Async call: UnityEngine.Component.get_gameObject x6
         // Async call: UnityEngine.GameObject.SetActive x3
         // Async call: UnityEngine.GameObject.get_activeSelf x3
-        // Generated implementations: 3, 3752 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3672 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -151,11 +151,11 @@ class RankIconView
         // Async call: UnityEngine.Animator.Play x1
         // Async call: UnityEngine.Animator.SetBool x2
         // Async call: UnityEngine.UI.RawImage.set_texture x2
-        // Generated implementations: 5, 3492 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 3480 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -167,7 +167,7 @@ class RankIconView
 
     public UniTask PlayRankUpAnimation(MasterRankMatchTier nextTier, CancellationToken ctx)
     {
-        // Async MoveNext: 2620 bytes, 148 blocks, 46 conditional branches.
+        // Async MoveNext: 2624 bytes, 148 blocks, 46 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x3
@@ -175,18 +175,18 @@ class RankIconView
         // Async call: Sekai.AssetManager.Dispose x1
         // Async call: Sekai.AssetManager.LoadAssetBundle<object> x1
         // Async call: Sekai.RankLive.RankIconView.ResetClassView x1
+        // Async call: Sekai.RankLive.RankIconView.<>c__DisplayClass24_0..ctor x1
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchGrade x1
         // Async call: Sekai.RankMatchUtility.IsBestGrade x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
-        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Animator.Play x1
         // Async call: UnityEngine.Animator.SetBool x2
         // Async call: UnityEngine.UI.RawImage.set_texture x2
-        // Generated implementations: 5, 3268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 3260 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -198,27 +198,27 @@ class RankIconView
 
     public UniTask PlaySubtractionClassAnimation(MasterRankMatchTier nextTier, CancellationToken ctx)
     {
-        // Async MoveNext: 3680 bytes, 310 blocks, 121 conditional branches.
+        // Async MoveNext: 3588 bytes, 304 blocks, 115 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
+        // Async call: Sekai.RankLive.RankIconView.<>c__DisplayClass21_0..ctor x1
         // Async call: Sekai.RankMatchUtility.GetClassCountOf x1
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchGrade x1
         // Async call: Sekai.RankMatchUtility.IsBestGrade x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x3
         // Async call: UnityEngine.Animator.Play x2
         // Async call: UnityEngine.Behaviour.set_enabled x3
         // Async call: UnityEngine.Component.get_gameObject x5
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.GameObject.get_activeSelf x3
-        // Generated implementations: 3, 3928 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3832 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -338,10 +338,10 @@ class RankIconView
 
     public void SetLoopEffect(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

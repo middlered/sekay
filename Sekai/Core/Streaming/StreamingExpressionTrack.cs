@@ -55,12 +55,12 @@ class StreamingExpressionTrack
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
-        goto B78;
+        goto B134;
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B78;
+        if (w0 != 0) goto B134;
 
     B9:
         if (w8 != 0) goto B11;
@@ -75,31 +75,33 @@ class StreamingExpressionTrack
         UnresolvedCall();
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B18;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B130;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.EQ) goto B133;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B130:
         UnresolvedCall();
-        goto B23;
+        CallIndirect(x9);
+        if (x0 != 0) goto B24;
+        goto B108;
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B132;
         UnresolvedCall();
 
-    B20:
+    B132:
         UnityEngine.Debug.LogError(/* … */);
-        if (w8 != 0) goto B80;
-        goto B79;
+        if (w9 != 0) goto B136;
+        goto B135;
 
-    B22:
-
-    B23:
-        CallIndirect(x8);
+    B133:
+        CallIndirect(x9);
         if (x0 == 0) goto B108;
+
+    B24:
         goto B26;
 
     B25:
@@ -212,7 +214,7 @@ class StreamingExpressionTrack
     B71:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B75;
-        goto B78;
+        goto B134;
 
     B73:
         if (w8 != 0) goto B71;
@@ -220,22 +222,22 @@ class StreamingExpressionTrack
     B74:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B78;
+        if ((w0 & (1UL << 0)) != 0) goto B134;
 
     B75:
         if (x22 == 0) goto B113;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B82;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B83;
+        if (w0 == 0) goto B137;
 
-    B78:
-        if (w8 != 0) goto B80;
+    B134:
+        if (w9 != 0) goto B136;
 
-    B79:
+    B135:
         UnresolvedCall();
 
-    B80:
+    B136:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
 
     B81:
@@ -244,13 +246,14 @@ class StreamingExpressionTrack
     B82:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B78;
+        if (w0 != 0) goto B134;
 
-    B83:
-        if (w8 == 0) goto B86;
+    B137:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B86;
         if (x21 == 0) goto B113;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B103;
+        if (ArmCondition.NE) goto B145;
 
     B86:
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -260,46 +263,54 @@ class StreamingExpressionTrack
 
     B88:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B94;
+        if (w0 == 0) goto B138;
         if (w8 != 0) goto B91;
         UnresolvedCall();
 
     B91:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B94;
+        if (w0 == 0) goto B138;
         if (x0 == 0) goto B113;
         CPE.Live.ExpressionLipSyncExcludeShape.CreateInstance(/* … */);
         UnresolvedCall();
 
-    B94:
-        if ((w8 & (1UL << 0)) != 0) goto B96;
-        UnresolvedCall();
+    B138:
+        if ((w8 & (1UL << 0)) == 0) goto B142;
+        if (w8 == 0) goto B143;
 
-    B96:
-        if (w8 != 0) goto B98;
-        UnresolvedCall();
-
-    B98:
+    B140:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B101;
+        if ((w0 & (1UL << 0)) == 0) goto B99;
+        goto B144;
+
+    B142:
+        UnresolvedCall();
+        if (w8 != 0) goto B140;
+
+    B143:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B144;
+
+    B99:
         if (x8 == 0) goto B113;
 
-    B101:
+    B144:
         Core.Streaming.StreamingExpressionMixerBehaviour.Setup(/* … */);
-        if (w8 != 0) goto B80;
-        goto B79;
+        if (w9 != 0) goto B136;
+        goto B135;
 
-    B103:
+    B145:
         System.Int32.ToString(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B105;
+        if (w9 != 0) goto B147;
         UnresolvedCall();
 
-    B105:
+    B147:
         UnityEngine.Debug.LogWarning(/* … */);
-        if (w8 != 0) goto B80;
-        goto B79;
+        if (w9 != 0) goto B136;
+        goto B135;
 
     B107:
         UnresolvedCall();

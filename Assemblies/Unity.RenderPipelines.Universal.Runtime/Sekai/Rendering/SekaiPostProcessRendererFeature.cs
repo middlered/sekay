@@ -18,25 +18,26 @@ class SekaiPostProcessRendererFeature
     B2:
         if (x19 == 0) goto B6;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B18;
         System.Object.GetType(/* … */);
         if (x0 == 0) goto B14;
         CallIndirect(x9);
-        goto B7;
+        goto B15;
 
     B6:
 
-    B7:
+    B15:
         System.String.Concat(/* … */);
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B17;
         TailCall(UnityEngine.Debug.LogWarning);
 
-    B9:
+    B17:
         UnresolvedCall();
         TailCall(UnityEngine.Debug.LogWarning);
 
-    B10:
-        if (w8 == 0) goto B13;
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x1 == 0) goto B13;
         TailCall(UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass);
 
@@ -64,10 +65,10 @@ class SekaiPostProcessRendererFeature
 
     protected override void Dispose(bool disposing)
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B5;
         Rendering.PostPrcessV2.SekaiPostProcessPass.Dispose(/* … */);
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 
@@ -79,13 +80,14 @@ class SekaiPostProcessRendererFeature
     B2:
         if (x20 == 0) goto B4;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B8;
 
     B4:
         return;
 
-    B5:
-        if (w8 == 0) goto B4;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B4;
         Rendering.PostPrcessV2.SekaiPostProcessPass.Setup(/* … */);
         return;

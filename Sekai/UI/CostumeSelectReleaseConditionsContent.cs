@@ -30,19 +30,19 @@ class CostumeSelectReleaseConditionsContent
 
     private void SetConditions(string conditions)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetName(string name)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -199,10 +199,10 @@ class CostumeSelectReleaseConditionsContent
 
     private void SetupButton(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

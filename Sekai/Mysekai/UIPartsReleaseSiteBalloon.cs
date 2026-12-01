@@ -10,11 +10,11 @@ class UIPartsReleaseSiteBalloon
 
     protected override void AdjustSize(RectOffset padding)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         if (x0 == 0) goto B12;
         _ = UnityEngine.RectTransform.rect;
         if (x20 == 0) goto B12;
@@ -29,20 +29,19 @@ class UIPartsReleaseSiteBalloon
         Extensions.RectTransformExtensions.SetAnchor(/* … */);
         _ = UI.UIPartsCommonBalloon.MainTextRt;
         if (x0 == 0) goto B12;
-        // cmp w25, #0
-        goto B11;
+        goto B18;
 
-    B7:
+    B15:
         _ = UI.UIPartsCommonBalloon.MainTextRt;
         Extensions.RectTransformExtensions.SetAnchor(/* … */);
         _ = UI.UIPartsCommonBalloon.MainTextRt;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B9:
-        if (x21 == 0) goto B12;
+    B17:
+        if (x0 == 0) goto B12;
 
-    B11:
+    B18:
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         TailCall(Sekai.UI.UIPartsCommonBalloon.AdjustSize);
 
@@ -52,21 +51,22 @@ class UIPartsReleaseSiteBalloon
 
     private void OnTransition()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     public void Setup(UIPartsReleaseSiteViewData viewData)
     {
         UnresolvedCall();
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         Mysekai.UIPartsReleaseSiteBalloon.SetupTransitionButton(/* … */);
 
     B2:
@@ -82,7 +82,8 @@ class UIPartsReleaseSiteBalloon
     B2:
         if (x0 == 0) goto B6;
         UI.CustomButton.SetActive(/* … */);
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);

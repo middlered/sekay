@@ -21,7 +21,7 @@ class PutUserCharacterCostume3DAPI
 
     public override string Execute(APICore<A, B>.OnAPIEventHandler onCallBackResponse)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,8 +31,8 @@ class PutUserCharacterCostume3DAPI
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
+    B18:
+        if (x1 == 0) goto B20;
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();
@@ -48,12 +48,12 @@ class PutUserCharacterCostume3DAPI
     B8:
         UnresolvedCall();
 
-    B9:
+    B20:
         CP.JsonSerializer.ToJson(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B11:
+    B22:
         UnityEngine.Debug.Log(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;

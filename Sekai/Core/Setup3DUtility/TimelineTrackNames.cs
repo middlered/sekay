@@ -76,19 +76,19 @@ class TimelineTrackNames
 
     public static string GetCharacterTrackNameForMV(GameObject characterObj, bool isInsert)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w20 & (1UL << 0)) == 0) goto B5;
-        if (x19 == 0) goto B8;
-        goto B7;
+    B11:
+        if ((w19 & (1UL << 0)) == 0) goto B13;
+        if (x0 == 0) goto B8;
+        goto B14;
 
-    B5:
-        if (x19 == 0) goto B8;
+    B13:
+        if (x0 == 0) goto B8;
 
-    B7:
+    B14:
         _ = UnityEngine.Object.name;
         TailCall(System.String.Concat);
 

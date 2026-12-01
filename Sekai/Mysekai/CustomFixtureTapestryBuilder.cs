@@ -31,11 +31,11 @@ class CustomFixtureTapestryBuilder
         // Async call: UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Renderer.get_materials x1
         // Async call: UnityEngine.Renderer.set_materials x1
-        // Generated implementations: 3, 1912 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1908 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

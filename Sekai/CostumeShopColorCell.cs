@@ -142,9 +142,9 @@ class CostumeShopColorCell
         if (x1 == 0) goto B19;
         if (x0 == 0) goto B19;
         _ = UserCostume3DShopItem.Status;
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B12;
         // cmp w0, #3
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B7;
         // cmp w0, #2
         if (ArmCondition.NE) goto B17;
         if (x0 == 0) goto B19;
@@ -152,8 +152,6 @@ class CostumeShopColorCell
 
     B7:
         if (x0 == 0) goto B19;
-
-    B9:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B19;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -162,6 +160,8 @@ class CostumeShopColorCell
 
     B12:
         if (x0 == 0) goto B19;
+
+    B9:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B19;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -204,46 +204,46 @@ class CostumeShopColorCell
 
     public bool get_IsLock()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsNew()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsSelected()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsSoldOut()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsUnrelease()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -254,55 +254,55 @@ class CostumeShopColorCell
 
     public void set_IsLock(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsNew(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsSelected(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsSoldOut(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsUnrelease(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsUseButton(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

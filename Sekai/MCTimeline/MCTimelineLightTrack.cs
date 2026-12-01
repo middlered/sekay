@@ -32,21 +32,21 @@ class MCTimelineLightTrack
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B45;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B59;
 
     B5:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B8;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B59:
         UnresolvedCall();
-        goto B9;
+        goto B60;
 
     B8:
 
-    B9:
-        CallIndirect(x8);
+    B60:
+        CallIndirect(x9);
 
     B10:
         if (x24 == 0) goto B41;
@@ -139,23 +139,23 @@ class MCTimelineLightTrack
 
     B46:
         UnresolvedCall();
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B53:
+    B61:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         if (x25 != 0) goto B31;
         goto B38;
 
-    B57:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

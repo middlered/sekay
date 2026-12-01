@@ -5,19 +5,23 @@ class ProFlareElement
 {
     public ProFlareElement()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B4:
-        if (w8 != 0) goto B6;
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B6:
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
         UnresolvedCall();
         CallConstructor<UnityEngine.Keyframe>(/* … */);
         if (x20 == 0) goto B14;
@@ -31,10 +35,10 @@ class ProFlareElement
         UnresolvedCall();
         CallConstructor<UnityEngine.AnimationCurve>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B12:
+    B22:
         CallConstructor<System.Object>(/* … */);
         return Result();
 

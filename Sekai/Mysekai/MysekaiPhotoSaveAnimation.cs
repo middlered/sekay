@@ -11,12 +11,13 @@ class MysekaiPhotoSaveAnimation
     public void Dispose()
     {
         if (x8 == 0) goto B7;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
-        if (w8 == 0) goto B6;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
         AssetManager.Dispose(/* … */);
@@ -30,12 +31,13 @@ class MysekaiPhotoSaveAnimation
 
     private void DisposeAssetBundle()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
         AssetManager.Dispose(/* … */);
@@ -71,10 +73,10 @@ class MysekaiPhotoSaveAnimation
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 932 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -105,10 +107,10 @@ class MysekaiPhotoSaveAnimation
         // Async call: Sekai.AssetBundleUtility.LoadOrDownload_Old x1
         // Async call: System.ArgumentNullException..ctor x1
         // Generated implementations: 2, 980 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -119,12 +121,12 @@ class MysekaiPhotoSaveAnimation
 
     public UniTask PlayAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1144 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1096 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -151,7 +153,7 @@ class MysekaiPhotoSaveAnimation
 
     public UniTask SetupAsync(CancellationToken ct)
     {
-        // Async MoveNext: 3088 bytes, 193 blocks, 87 conditional branches.
+        // Async MoveNext: 2960 bytes, 184 blocks, 78 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.MysekaiPhotoAlbumPageView.Hide x1
@@ -165,11 +167,11 @@ class MysekaiPhotoSaveAnimation
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
-        // Generated implementations: 2, 3100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -202,10 +204,10 @@ class MysekaiPhotoSaveAnimation
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 932 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

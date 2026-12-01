@@ -37,7 +37,7 @@ class SekaiDrawObjectsPass
 
     public SekaiDrawObjectsPass(string profilerTag, ShaderTagId[] shaderTagIds, bool opaque, RenderPassEvent evt, RenderQueueRange renderQueueRange)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -46,14 +46,14 @@ class SekaiDrawObjectsPass
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         CallConstructor<UnityEngine.Rendering.Universal.ScriptableRenderPass>(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.ProfilingSampler>(/* … */);
@@ -63,11 +63,11 @@ class SekaiDrawObjectsPass
         UnresolvedCall();
         if (x22 == 0) goto B6;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        goto B7;
+        goto B10;
 
     B6:
 
-    B7:
+    B10:
         UnresolvedCall();
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<UnityEngine.Rendering.FilteringSettings>(/* … */);
@@ -118,13 +118,13 @@ class SekaiDrawObjectsPass
 
     B9:
         UnityEngine.Rendering.CommandBuffer.SetGlobalVector(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B11:
+    B40:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
         UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
     B13:
@@ -195,17 +195,17 @@ class SekaiDrawObjectsPass
         UnityEngine.Rendering.FilteringSettings.set_layerMask(/* … */);
         UnresolvedCall();
         _ = UnityEngine.Rendering.StencilState.enabled;
-        if (w0 != 0) goto B3;
-        if (w8 == 0) goto B4;
+        if (w0 != 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
 
     B2:
         return;
 
-    B3:
+    B7:
         UnityEngine.Rendering.RenderStateBlock.set_stencilReference(/* … */);
         UnityEngine.Rendering.RenderStateBlock.set_mask(/* … */);
         UnityEngine.Rendering.RenderStateBlock.set_stencilState(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B4:
         UnityEngine.Rendering.Universal.ScriptableRenderPass.ConfigureColorStoreAction(/* … */);

@@ -107,7 +107,7 @@ class MysekaiGateLevelUpConfirmDialog
 
     private void SetupCharacterVisitCountRate(MysekaiGateModel mysekaiGateModel)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -130,12 +130,12 @@ class MysekaiGateLevelUpConfirmDialog
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -146,12 +146,12 @@ class MysekaiGateLevelUpConfirmDialog
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -167,12 +167,12 @@ class MysekaiGateLevelUpConfirmDialog
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
         Mysekai.MysekaiGateUtility.GetCharacterVisitCountRateDictionary(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -208,29 +208,29 @@ class MysekaiGateLevelUpConfirmDialog
 
     B32:
         UnresolvedCall();
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
 
-    B44:
+    B51:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B47;
+        if (ArmCondition.NE) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B27;
         UnresolvedCall();
 
-    B47:
+    B54:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -269,10 +269,10 @@ class MysekaiGateLevelUpConfirmDialog
         System.String.Format(/* … */);
         if (x21 == 0) goto B12;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B10:
+    B14:
         ColorUtility.GetChangedValueTextColor(/* … */);
         if (x20 == 0) goto B12;
         CallIndirect(x9);

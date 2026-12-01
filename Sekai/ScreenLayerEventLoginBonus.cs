@@ -52,7 +52,7 @@ class ScreenLayerEventLoginBonus
 
     protected override void EndScreen()
     {
-        // Generated implementations: 2, 396 bytes total.
+        // Generated implementations: 2, 380 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -62,7 +62,7 @@ class ScreenLayerEventLoginBonus
         // cmp w8, #3
         // ccmp w8, #0, #4, ne
         if (ArmCondition.NE) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B4:
         return;
@@ -90,7 +90,7 @@ class ScreenLayerEventLoginBonus
 
     private UniTask InitializeScreen(UserLoginBonus userLoginBonus)
     {
-        // Async MoveNext: 5660 bytes, 353 blocks, 124 conditional branches.
+        // Async MoveNext: 5616 bytes, 351 blocks, 122 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -131,11 +131,11 @@ class ScreenLayerEventLoginBonus
         // Async call: UnityEngine.GameObject.get_activeSelf x1
         // Async call: UnityEngine.Object.DestroyImmediate x1
         // Async call: UnityEngine.RectTransform.set_anchoredPosition x1
-        // Generated implementations: 13, 7660 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 13, 7604 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -204,7 +204,7 @@ class ScreenLayerEventLoginBonus
 
     public void OnClickSkip()
     {
-        // Generated implementations: 2, 396 bytes total.
+        // Generated implementations: 2, 380 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -270,10 +270,10 @@ class ScreenLayerEventLoginBonus
 
     protected override void OnInitComponent()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.LoginBonusFrontCover.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -303,7 +303,7 @@ class ScreenLayerEventLoginBonus
         if (x19 == 0) goto B20;
         // cmp w8, #1
         if (ArmCondition.LT) goto B19;
-        goto B7;
+        goto B22;
 
     B5:
         if (x21 == 0) goto B20;
@@ -314,7 +314,7 @@ class ScreenLayerEventLoginBonus
         // cmp w23, w8
         if (ArmCondition.GE) goto B19;
 
-    B7:
+    B22:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B20;
@@ -324,10 +324,10 @@ class ScreenLayerEventLoginBonus
         // cmp w8, #1
         if (ArmCondition.LT) goto B15;
 
-    B12:
+    B24:
         UnresolvedCall();
-        // cmp x24, x8
-        if (ArmCondition.LT) goto B12;
+        // cmp x25, x8
+        if (ArmCondition.LT) goto B24;
         goto B15;
 
     B14:
@@ -398,20 +398,20 @@ class ScreenLayerEventLoginBonus
 
     public void Setup(UserLoginBonus[] userLoginBonuses)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B7;
         // cmp w9, w10
         if (ArmCondition.HS) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B6:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -429,17 +429,17 @@ class ScreenLayerEventLoginBonus
 
     private void SetupLayoutBase(int count)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #9
         TailCall(UnityEngine.RectTransform.set_anchoredPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private IEnumerator ShowTextAnimation(string text)
     {
-        // Generated implementations: 6, 576 bytes total.
+        // Generated implementations: 6, 580 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

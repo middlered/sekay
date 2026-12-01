@@ -40,14 +40,15 @@ class SekaiAfterTransparentRenderPass
 
     public override void Execute(ScriptableRenderContext context, ref RenderingData renderingData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B16;
+    B30:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         _ = Rendering.Utility.System.SingletonMonoBehaviour<object>.IsExistInstance;
         if (w0 == 0) goto B16;
         if (w8 != 0) goto B6;

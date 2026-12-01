@@ -14,15 +14,15 @@ class ResultShowAnimationState
 
     private UniTask DisableUnusedShowRoots(int showItemCount)
     {
-        // Async MoveNext: 1332 bytes, 91 blocks, 39 conditional branches.
+        // Async MoveNext: 1284 bytes, 88 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1344 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1296 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -32,7 +32,7 @@ class ResultShowAnimationState
 
     private void LoadItemImage(GameObject target, int resourceId)
     {
-        // Generated implementations: 2, 264 bytes total.
+        // Generated implementations: 2, 260 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -92,10 +92,10 @@ class ResultShowAnimationState
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B18:
+    B25:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -118,10 +118,10 @@ class ResultShowAnimationState
 
     public void OnEnter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -142,7 +142,7 @@ class ResultShowAnimationState
 
     private UniTask ShowResultItemsAsync()
     {
-        // Async MoveNext: 3816 bytes, 243 blocks, 94 conditional branches.
+        // Async MoveNext: 3720 bytes, 237 blocks, 88 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.AssetBundleNames.GetCustomProfileCollectionGachaSpinAnimationName x1
@@ -155,11 +155,11 @@ class ResultShowAnimationState
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.TimeSpan.FromMilliseconds x1
         // Async call: UnityEngine.Object.Instantiate<object> x2
-        // Generated implementations: 2, 3828 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3732 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

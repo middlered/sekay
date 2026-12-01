@@ -147,10 +147,10 @@ class ScreenLayerSerialCodeStampRallyModel
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Object.op_Equality x2
         // Generated implementations: 2, 1932 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -166,10 +166,10 @@ class ScreenLayerSerialCodeStampRallyModel
         // Async call: Sekai.Service.SerialCodeCampaignService.ExecuteReceiveAPI x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Generated implementations: 2, 1084 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -228,8 +228,8 @@ class ScreenLayerSerialCodeStampRallyModel
 
     public bool get_IsPreparedReceiveAnimation()
     {
-        if (w8 == 0) goto B2;
-        // cmp w8, #0
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         return Result();
 
     B2:

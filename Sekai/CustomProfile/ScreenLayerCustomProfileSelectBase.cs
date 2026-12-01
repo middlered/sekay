@@ -29,7 +29,8 @@ class ScreenLayerCustomProfileSelectBase
         if (x20 == 0) goto B12;
         UnityEngine.Transform.set_position(/* … */);
         if (x0 == 0) goto B8;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B8:
@@ -101,7 +102,8 @@ class ScreenLayerCustomProfileSelectBase
         if (x20 == 0) goto B12;
         UnityEngine.Transform.set_position(/* … */);
         if (x0 == 0) goto B8;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B8:

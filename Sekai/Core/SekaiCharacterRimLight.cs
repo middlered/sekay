@@ -5,12 +5,12 @@ class SekaiCharacterRimLight
 {
     static SekaiCharacterRimLight()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -30,44 +30,44 @@ class SekaiCharacterRimLight
 
     private Vector3 GetRimLightDirection(SekaiCharacterRimLight.RimDirectionMode mode)
     {
-        if (w8 == 0) goto B6;
-        // cmp w20, #1
-        if (ArmCondition.EQ) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+        UnresolvedCall();
 
-    B2:
-        if (w20 != 0) goto B29;
+    B32:
+        // cmp w19, #1
+        if (ArmCondition.EQ) goto B36;
+        if (w19 != 0) goto B29;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B28;
         _ = UnityEngine.Transform.forward;
-        if (w8 != 0) goto B18;
-        goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        goto B18;
 
-    B6:
-        UnresolvedCall();
-        // cmp w20, #1
-        if (ArmCondition.NE) goto B2;
-
-    B7:
-        if (x0 == 0) goto B28;
+    B36:
+        if (x8 == 0) goto B28;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B28;
         _ = UnityEngine.Transform.localToWorldMatrix;
         UnityEngine.Matrix4x4.op_Multiply(/* … */);
-        if (w8 == 0) goto B26;
-        if (w8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
 
     B11:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B14;
-        if (w8 != 0) goto B18;
-        goto B17;
+        if (ArmCondition.LE) goto B43;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        goto B18;
 
-    B14:
-        if (w8 != 0) goto B16;
+    B43:
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
-    B16:
-        if (w8 != 0) goto B18;
+    B44:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
 
     B17:
         UnresolvedCall();
@@ -78,25 +78,17 @@ class SekaiCharacterRimLight
 
     B20:
         // fcmp s2, s0
-        if (ArmCondition.LE) goto B22;
-        goto B25;
+        if (ArmCondition.LE) goto B45;
+        goto B46;
 
-    B22:
-        if (w8 != 0) goto B24;
+    B45:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
     B24:
 
-    B25:
+    B46:
         return Result();
-
-    B26:
-        UnresolvedCall();
-        if (w8 != 0) goto B11;
-
-    B27:
-        UnresolvedCall();
-        goto B11;
 
     B28:
         UnresolvedCall();
@@ -119,10 +111,10 @@ class SekaiCharacterRimLight
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B27;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B3:
+    B31:
         UnityEngine.Gizmos.DrawCube(/* … */);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B27;
@@ -207,11 +199,11 @@ class SekaiCharacterRimLight
     public void Reset()
     {
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B4;
+    B7:
+        if (x0 == 0) goto B4;
         TailCall(UnityEngine.Transform.set_localRotation);
 
     B4:
@@ -246,14 +238,14 @@ class SekaiCharacterRimLight
         if (x11 == 0) goto B20;
         // cmp w21, w10
         if (ArmCondition.HS) goto B21;
-        if (w12 == 0) goto B11;
-        if (x11 != 0) goto B12;
-        goto B20;
+        // cmp w12, #1
+        if (ArmCondition.NE) goto B24;
+        goto B25;
 
-    B11:
+    B24:
+
+    B25:
         if (x11 == 0) goto B20;
-
-    B12:
         // cmp w21, w15
         if (ArmCondition.HS) goto B21;
         if (w9 != 0) goto B15;

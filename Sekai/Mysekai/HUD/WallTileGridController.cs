@@ -83,12 +83,12 @@ class WallTileGridController
 
     public void Refresh(Grid2DModel model)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B23:
         UnresolvedCall();
         if (x1 == 0) goto B5;
         if (x2 == 0) goto B17;
@@ -133,15 +133,15 @@ class WallTileGridController
 
     private void RefreshFloatingGrid(Grid2DModel model, TileGridViewModel viewModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B40:
-        if (x28 == 0) goto B32;
+    B53:
+        if (x27 == 0) goto B32;
         _ = Mysekai.HUD.MysekaiGridManager.Settings;
-        if (w20 == 0) goto B21;
+        if ((w20 & (1UL << 0)) == 0) goto B21;
         if (x0 == 0) goto B32;
         if (x8 == 0) goto B32;
         if (x9 == 0) goto B24;
@@ -150,21 +150,21 @@ class WallTileGridController
         // cmp w20, #1
         if (ArmCondition.LT) goto B25;
 
-    B44:
-        if (x27 == 0) goto B32;
+    B55:
+        if (x0 == 0) goto B32;
         // cmp x23, x8
-        if (ArmCondition.LT) goto B13;
+        if (ArmCondition.LT) goto B58;
         _ = UnityEngine.Component.transform;
-        if ((w8 & (1UL << 0)) != 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
 
-    B47:
+    B57:
         Mysekai.HUD.GridFactory.Create<object>(/* … */);
         UnresolvedCall();
-        if (x27 == 0) goto B32;
+        if (x0 == 0) goto B32;
 
-    B13:
+    B58:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B32;
         // cmp x23, x9
@@ -179,7 +179,7 @@ class WallTileGridController
         if (x0 == 0) goto B32;
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp x25, x23
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B55;
         goto B25;
 
     B21:
@@ -275,11 +275,11 @@ class WallTileGridController
     B8:
         if (x0 == 0) goto B31;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B11:
-        if (x22 == 0) goto B31;
+    B40:
+        if (x0 == 0) goto B31;
         UnityEngine.Transform.set_localPosition(/* … */);
 
     B13:

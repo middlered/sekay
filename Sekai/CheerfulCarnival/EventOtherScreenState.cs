@@ -55,9 +55,9 @@ class EventOtherScreenState
 
     B17:
         // cmp w8, #0x3e
-        if (ArmCondition.EQ) goto B27;
+        if (ArmCondition.EQ) goto B52;
         // cmp w8, #0x7b
-        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.EQ) goto B27;
         // cmp w8, #0x65
         if (ArmCondition.NE) goto B38;
         UnresolvedCall();
@@ -74,6 +74,20 @@ class EventOtherScreenState
         TailCall(Sekai.ScreenManager.PushUIScreen);
 
     B27:
+        if (w8 != 0) goto B50;
+        UnresolvedCall();
+
+    B50:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B46;
+        ScreenManager.PushUIScreen(/* … */);
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B46;
+        ScreenManager.GetLayerComponent<object>(/* … */);
+        if (x0 == 0) goto B46;
+        return;
+
+    B52:
         if (w8 != 0) goto B29;
         UnresolvedCall();
 
@@ -86,20 +100,6 @@ class EventOtherScreenState
         if (x0 == 0) goto B46;
         ScreenManager.PushUIScreen(/* … */);
         return;
-
-    B32:
-        if (w8 != 0) goto B34;
-        UnresolvedCall();
-
-    B34:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B46;
-        ScreenManager.PushUIScreen(/* … */);
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B46;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 == 0) goto B46;
-        TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.SetPhoneOpenAnimation);
 
     B38:
         if (w8 != 0) goto B40;
@@ -135,10 +135,10 @@ class EventOtherScreenState
 
     public override void OnExit()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

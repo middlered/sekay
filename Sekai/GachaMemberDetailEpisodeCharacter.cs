@@ -53,15 +53,15 @@ class GachaMemberDetailEpisodeCharacter
 
     B9:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B75;
         UnresolvedCall();
 
-    B11:
-        if (x20 != 0) goto B15;
-        if (w9 != 0) goto B14;
+    B75:
+        if (x19 != 0) goto B15;
+        if (w9 != 0) goto B77;
         UnresolvedCall();
 
-    B14:
+    B77:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -105,7 +105,7 @@ class GachaMemberDetailEpisodeCharacter
     B30:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B42;
-        if (x20 == 0) goto B54;
+        if (x20 == 0) goto B53;
         if (x9 == 0) goto B36;
 
     B34:
@@ -126,7 +126,7 @@ class GachaMemberDetailEpisodeCharacter
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B55;
         _ = CharacterIconAtlasAssetBundleInfo.AtlasFileName;
-        if (x21 == 0) goto B53;
+        if (x21 == 0) goto B54;
         AssetManager.LoadAssetBundle<object>(/* … */);
         if (x19 == 0) goto B56;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
@@ -263,12 +263,12 @@ class GachaMemberDetailEpisodeCharacter
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B65:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -370,36 +370,36 @@ class GachaMemberDetailEpisodeCharacter
 
     B42:
         UnresolvedCall();
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
 
-    B61:
+    B66:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B64;
+        if (ArmCondition.NE) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B29;
         UnresolvedCall();
 
-    B64:
+    B69:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -224,7 +224,7 @@ class UIPartsSpineCharacterViewer
 
     private void OnLoadModelFinished(bool isSucccess)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -258,11 +258,12 @@ class UIPartsSpineCharacterViewer
 
     public void OnPointerClick()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (w8 == 0) goto B6;
         TailCall(UnityEngine.Object.op_Inequality);
 
@@ -300,7 +301,7 @@ class UIPartsSpineCharacterViewer
         TimeUtility.GetCurrentTimestamp(/* … */);
         if (x22 == 0) goto B19;
         MasterDataManager.GetMasterCostume2d(/* … */);
-        if (x0 != 0) goto B14;
+        if (x0 != 0) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (w8 != 0) goto B12;
         UnresolvedCall();
@@ -311,11 +312,11 @@ class UIPartsSpineCharacterViewer
         MasterDataManager.GetMasterCostume2d(/* … */);
         if (x0 == 0) goto B19;
 
-    B14:
-        if (w8 != 0) goto B16;
+    B20:
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B16:
+    B22:
         AssetBundleNames.GetAreaSDName(/* … */);
         goto B18;
 
@@ -390,12 +391,12 @@ class UIPartsSpineCharacterViewer
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -422,21 +423,21 @@ class UIPartsSpineCharacterViewer
 
     B17:
         UnresolvedCall();
-        goto B21;
-        goto B21;
-        goto B21;
-        goto B21;
+        goto B26;
+        goto B26;
+        goto B26;
+        goto B26;
 
-    B21:
+    B26:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();
 
-    B24:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -454,10 +455,10 @@ class UIPartsSpineCharacterViewer
 
     public SpineModelCharacter get_Model()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -87,7 +87,7 @@ class UIPartsCommonBalloon
 
     public void Hide(bool useAnimation = true)
     {
-        // Generated implementations: 1, 180 bytes total.
+        // Generated implementations: 1, 184 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -110,12 +110,13 @@ class UIPartsCommonBalloon
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         if (x0 == 0) goto B13;
         UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
-        if (w8 == 0) goto B12;
+    B14:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         _ = UnityEngine.Component.gameObject;
         Extensions.GameObjectExtensions.RemoveComponentIfExists<object>(/* … */);
         _ = UnityEngine.Component.gameObject;
@@ -130,12 +131,13 @@ class UIPartsCommonBalloon
 
     public void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         _ = UnityEngine.Component.gameObject;
         if (x20 == 0) goto B7;
         TouchController.SetHitTarget(/* … */);
@@ -153,12 +155,13 @@ class UIPartsCommonBalloon
 
     private void RemoveCanvas()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B5:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         _ = UnityEngine.Component.gameObject;
         Extensions.GameObjectExtensions.RemoveComponentIfExists<object>(/* … */);
         _ = UnityEngine.Component.gameObject;
@@ -170,13 +173,14 @@ class UIPartsCommonBalloon
 
     private void SetCanvas()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B8;
         UnityEngine.GameObject.GetComponentInParent<__Il2CppFullySharedGenericType>(/* … */);
@@ -207,13 +211,23 @@ class UIPartsCommonBalloon
     {
         if (x0 == 0) goto B4;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         CallIndirect(x9);
 
     B3:
         TailCall(Sekai.UI.UIPartsCommonBalloon.Show);
 
     B4:
+        UnresolvedCall();
+    }
+
+    public void SetupFontAsset()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.UI.CustomTextMesh.SetDefaultFontDB);
+
+    B2:
         UnresolvedCall();
     }
 
@@ -250,10 +264,10 @@ class UIPartsCommonBalloon
 
     protected RectTransform get_MainTextRt()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(TMPro.TMP_Text.get_rectTransform);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

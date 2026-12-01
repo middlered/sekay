@@ -13,10 +13,10 @@ class NPCAvatarAutoMoveState
 
     private void LookAt()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.NPCAvatarPresenter.LookAtNavMeshCorner);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -43,21 +43,21 @@ class NPCAvatarAutoMoveState
         if (x0 == 0) goto B20;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B20;
-        if (x9 == 0) goto B14;
+        if (x9 == 0) goto B22;
 
     B12:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B22:
         UnresolvedCall();
-        goto B16;
+        goto B23;
 
     B15:
 
-    B16:
-        CallIndirect(x8);
+    B23:
+        CallIndirect(x9);
         System.String.op_Inequality(/* … */);
         if (w0 == 0) goto B19;
         if (x19 == 0) goto B20;
@@ -86,10 +86,10 @@ class NPCAvatarAutoMoveState
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.get_UserId x1
         // Async call: System.String.op_Equality x1
         // Generated implementations: 2, 1284 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -113,8 +113,12 @@ class NPCAvatarAutoMoveState
         _ = Mysekai.NPCAvatarPresenter.NavMeshAgent;
         if (x0 == 0) goto B37;
         _ = UnityEngine.AI.NavMeshAgent.velocity;
-        if (w8 == 0) goto B24;
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
 
     B9:
         // fcmp s0, s1
@@ -132,8 +136,12 @@ class NPCAvatarAutoMoveState
         _ = Mysekai.NPCAvatarPresenter.NavMeshAgent;
         if (x0 == 0) goto B37;
         _ = UnityEngine.AI.NavMeshAgent.velocity;
-        if (w8 == 0) goto B35;
-        if (w8 == 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
 
     B18:
         // fcmp s0, s1
@@ -146,14 +154,6 @@ class NPCAvatarAutoMoveState
         if (x20 == 0) goto B37;
         Mysekai.NPCAvatarPresenter.GetIdleMotionName(/* … */);
         goto B28;
-
-    B24:
-        UnresolvedCall();
-        if (w8 != 0) goto B9;
-
-    B25:
-        UnresolvedCall();
-        goto B9;
 
     B26:
         if (x20 == 0) goto B37;
@@ -175,14 +175,6 @@ class NPCAvatarAutoMoveState
     B34:
         return;
 
-    B35:
-        UnresolvedCall();
-        if (w8 != 0) goto B18;
-
-    B36:
-        UnresolvedCall();
-        goto B18;
-
     B37:
         UnresolvedCall();
     }
@@ -195,7 +187,8 @@ class NPCAvatarAutoMoveState
     B2:
         if (x8 == 0) goto B8;
         if (x8 == 0) goto B8;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B8;
         Mysekai.NPCAvatarPresenter.MoveToTargetAsync(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget<__Il2CppFullySharedGenericType>(/* … */);

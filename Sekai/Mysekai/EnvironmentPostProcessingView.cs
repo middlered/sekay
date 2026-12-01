@@ -10,30 +10,30 @@ class EnvironmentPostProcessingView
 
     public void Clear()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool GetOrAddComponent<T>(out T component)
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B14;
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B14;
         UnresolvedCall();
 
-    B3:
+    B14:
         _ = Mysekai.EnvironmentPostProcessingView.Profile;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B16;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B7;
 
     B5:
         return Result();
 
-    B6:
+    B16:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B5;

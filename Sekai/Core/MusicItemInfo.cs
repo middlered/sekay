@@ -13,4 +13,9 @@ class MusicItemInfo
         return Result();
     }
 
+    public bool get_UseNonDefaultShader()
+    {
+        return Result();
+    }
+
 }

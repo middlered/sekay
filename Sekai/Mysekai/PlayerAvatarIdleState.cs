@@ -22,10 +22,10 @@ class PlayerAvatarIdleState
 
     B2:
         if (x19 == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

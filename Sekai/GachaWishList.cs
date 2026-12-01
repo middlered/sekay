@@ -49,12 +49,12 @@ class GachaWishList
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -66,12 +66,12 @@ class GachaWishList
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x25 == 0) goto B23;
-        if (x0 == 0) goto B24;
+        if (x25 == 0) goto B24;
+        if (x0 == 0) goto B25;
         UserDataManager.GetCard(/* … */);
         if (x24 == 0) goto B22;
         // cmp x0, #0
-        if (x22 == 0) goto B25;
+        if (x22 == 0) goto B23;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B21;
@@ -122,29 +122,29 @@ class GachaWishList
 
     B27:
         UnresolvedCall();
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
 
-    B39:
+    B44:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B42;
+        if (ArmCondition.NE) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 == 0) goto B17;
         UnresolvedCall();
 
-    B42:
+    B47:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -157,7 +157,7 @@ class GachaWishList
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B15;
         goto B10;
 
     B4:
@@ -173,15 +173,15 @@ class GachaWishList
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B10;
 
-    B6:
-        if (w8 != 0) goto B8;
+    B15:
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B8:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x22 == 0) goto B13;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
 
@@ -250,7 +250,7 @@ class GachaWishList
 
     public void Reset()
     {
-        // Generated implementations: 1, 128 bytes total.
+        // Generated implementations: 1, 184 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -267,12 +267,12 @@ class GachaWishList
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -337,7 +337,7 @@ class GachaWishList
 
     public void SetCanSelectStatus(bool canSelect)
     {
-        // Generated implementations: 1, 168 bytes total.
+        // Generated implementations: 1, 164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -361,12 +361,12 @@ class GachaWishList
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -429,12 +429,12 @@ class GachaWishList
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -470,20 +470,20 @@ class GachaWishList
 
     B21:
         UnresolvedCall();
-        goto B24;
-        goto B24;
-        goto B24;
+        goto B29;
+        goto B29;
+        goto B29;
 
-    B24:
+    B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B16;
         UnresolvedCall();
 
-    B27:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -491,15 +491,15 @@ class GachaWishList
 
     public void UpdateListView()
     {
-        // Generated implementations: 2, 160 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        // Generated implementations: 2, 156 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
         if (x20 != 0) goto B6;
         goto B19;
 
-    B4:
+    B21:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -509,7 +509,7 @@ class GachaWishList
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         UnresolvedCall();

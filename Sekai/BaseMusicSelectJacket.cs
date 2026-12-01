@@ -37,8 +37,8 @@ class BaseMusicSelectJacket
 
     B6:
         MusicUtility.GetJacketResourceInfo(/* … */);
-        if (w8 == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B8:
         if (w8 == 0) goto B13;
@@ -47,9 +47,9 @@ class BaseMusicSelectJacket
         if (x23 != 0) goto B14;
         goto B17;
 
-    B11:
+    B19:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B12:
         UnresolvedCall();

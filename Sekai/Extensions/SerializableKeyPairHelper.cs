@@ -154,24 +154,24 @@ class SerializableKeyPairHelper
 
     B61:
         UnresolvedCall();
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
 
-    B69:
+    B76:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B73;
+        if (ArmCondition.NE) goto B78;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B44;
         goto B51;
 
-    B73:
+    B78:
         UnresolvedCall();
         goto B61;
         if (w1 == 0) goto B61;

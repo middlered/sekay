@@ -23,9 +23,9 @@ class ResetButton
 
     B2:
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B9;
-        // cmp w20, #1
         if (ArmCondition.EQ) goto B15;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B9;
         if (w20 != 0) goto B21;
         if (x0 == 0) goto B22;
         UI.CustomImage.set_Alpha(/* … */);
@@ -358,7 +358,7 @@ class ResetButton
 
     public void UpdateCharacterIcon(ResetButton.LockOnInfo info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -377,8 +377,8 @@ class ResetButton
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w21, #7
+    B28:
+        // cmp x21, #7
         if (ArmCondition.NE) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Enum.ToString(/* … */);
@@ -387,12 +387,12 @@ class ResetButton
         if (x0 == 0) goto B21;
         UnresolvedCall();
         CallConstructor<Character2DModel>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x22 == 0) goto B21;
         _ = Character2DModel.CharacterIconAssetBundleName;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B8:
+    B32:
         AssetBundleNames.GetUIPartsCharacterIconAssetBundleName(/* … */);
         if (x0 == 0) goto B21;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
@@ -408,7 +408,7 @@ class ResetButton
     B14:
         if (x0 == 0) goto B21;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B33;
         if (x8 == 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
@@ -439,12 +439,12 @@ class ResetButton
         AtlasImage.set_SpriteName(/* … */);
         return;
 
-    B25:
+    B33:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B27;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B27:
+    B35:
         UnityEngine.Debug.LogError(/* … */);
         return;
     }

@@ -53,7 +53,7 @@ class CharacterRankAndChallengeStageContentView
 
     private void SetUpChallengeStage()
     {
-        // Generated implementations: 4, 136 bytes total.
+        // Generated implementations: 4, 120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -133,9 +133,9 @@ class CharacterRankAndChallengeStageContentView
         // cmp x8, x1
         if (ArmCondition.NE) goto B71;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B76;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B76;
+        if (x20 == 0) goto B77;
         _ = ProfileRankAndStage.CharacterId;
         if (x21 == 0) goto B73;
         if (x8 == 0) goto B33;
@@ -202,18 +202,18 @@ class CharacterRankAndChallengeStageContentView
     B51:
 
     B52:
-        if ((w8 & (1UL << 0)) != 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B116;
         UnresolvedCall();
 
-    B54:
+    B116:
         UnresolvedCall();
-        if (w8 == 0) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B58;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B117;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B59;
         goto B60;
 
-    B58:
+    B117:
         if ((w9 & (1UL << 0)) != 0) goto B60;
 
     B59:
@@ -228,22 +228,22 @@ class CharacterRankAndChallengeStageContentView
         UnresolvedCall();
         if (x0 == 0) goto B69;
 
-    B62:
-        if (x9 == 0) goto B66;
+    B118:
+        if (x9 == 0) goto B119;
 
     B64:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B67;
         if (ArmCondition.NE) goto B64;
 
-    B66:
+    B119:
         UnresolvedCall();
-        goto B68;
+        goto B120;
 
     B67:
 
-    B68:
-        CallIndirect(x8);
+    B120:
+        CallIndirect(x9);
 
     B69:
         if (x19 != 0) goto B81;
@@ -287,47 +287,47 @@ class CharacterRankAndChallengeStageContentView
 
     B81:
         UnresolvedCall();
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
 
-    B111:
+    B121:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B115;
+        if (ArmCondition.NE) goto B123;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B62;
+        if (x0 != 0) goto B118;
         goto B69;
 
-    B115:
+    B123:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -335,7 +335,7 @@ class CharacterRankAndChallengeStageContentView
 
     private void SetUpCharacterRank()
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -387,15 +387,15 @@ class CharacterRankAndChallengeStageContentView
 
     B19:
         UnresolvedCall();
-        goto B21;
+        goto B74;
 
     B20:
 
-    B21:
+    B74:
         CallIndirect(x8);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B50;
+        if (x20 == 0) goto B50;
         // cmp w10, w9
         if (ArmCondition.LO) goto B44;
         // cmp x8, x1
@@ -403,9 +403,9 @@ class CharacterRankAndChallengeStageContentView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B46;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B48;
+        if (x20 == 0) goto B48;
         _ = ProfileRankAndStage.CharacterId;
-        if (x20 == 0) goto B49;
+        if (x21 == 0) goto B49;
         if (x8 == 0) goto B30;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -428,21 +428,21 @@ class CharacterRankAndChallengeStageContentView
     B34:
         UnresolvedCall();
         if (x0 == 0) goto B42;
-        if (x9 == 0) goto B39;
+        if (x9 == 0) goto B78;
 
     B37:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B40;
         if (ArmCondition.NE) goto B37;
 
-    B39:
+    B78:
         UnresolvedCall();
-        goto B41;
+        goto B79;
 
     B40:
 
-    B41:
-        CallIndirect(x8);
+    B79:
+        CallIndirect(x9);
 
     B42:
         if (x19 != 0) goto B53;
@@ -482,32 +482,32 @@ class CharacterRankAndChallengeStageContentView
 
     B53:
         UnresolvedCall();
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
 
-    B70:
+    B80:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B73;
+        if (ArmCondition.NE) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         goto B34;
 
-    B73:
+    B82:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -550,7 +550,7 @@ class CharacterRankAndChallengeStageContentView
         CustomProfile.CharacterRankAndChallengeStageContentView.SetUpCharacterRank(/* … */);
         if (x0 == 0) goto B18;
         UI.UIPartsTabGroup.Setup(/* … */);
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B21;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
 
@@ -558,7 +558,7 @@ class CharacterRankAndChallengeStageContentView
         if (x0 == 0) goto B18;
         TailCall(UnityEngine.UI.ScrollRect.set_verticalNormalizedPosition);
 
-    B16:
+    B21:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
@@ -607,7 +607,7 @@ class CharacterRankAndChallengeStageContentView
         CustomProfile.CharacterRankAndChallengeStageContentView.SetUpCharacterRank(/* … */);
         if (x0 == 0) goto B18;
         UI.UIPartsTabGroup.Setup(/* … */);
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B21;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
 
@@ -615,7 +615,7 @@ class CharacterRankAndChallengeStageContentView
         if (x0 == 0) goto B18;
         TailCall(UnityEngine.UI.ScrollRect.set_verticalNormalizedPosition);
 
-    B16:
+    B21:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
@@ -629,10 +629,10 @@ class CharacterRankAndChallengeStageContentView
 
     public override bool get_Interactable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_blocksRaycasts);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -643,10 +643,10 @@ class CharacterRankAndChallengeStageContentView
 
     public override void set_Interactable(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

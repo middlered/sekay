@@ -89,19 +89,19 @@ class StoryFavoriteListCell
 
     public void SetActiveEmptyText(bool flag)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetAddIcon(bool flag)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -137,10 +137,10 @@ class StoryFavoriteListCell
 
     private void SetComment(bool flag)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -171,19 +171,19 @@ class StoryFavoriteListCell
 
     public void SetSelect(bool flag)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetSetting(bool flag)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -238,7 +238,6 @@ class StoryFavoriteListCell
     B20:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B23;
-        // cmp w8, #0
         if (x0 != 0) goto B24;
         goto B31;
 
@@ -248,7 +247,6 @@ class StoryFavoriteListCell
     B24:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B27;
-        // cmp w8, #0
         if (x0 != 0) goto B28;
         goto B31;
 
@@ -273,10 +271,10 @@ class StoryFavoriteListCell
 
     public bool get_EnableButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -287,10 +285,10 @@ class StoryFavoriteListCell
 
     public void set_EnableButton(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Selectable.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

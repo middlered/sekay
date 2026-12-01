@@ -6,7 +6,7 @@ class MasterBillingShopTabParentsModel
     public MasterBillingShopTabParentsModel(MasterBillingShopTabParents master)
     {
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B2;
+        if (x20 == 0) goto B2;
         TailCall(Unresolved);
 
     B2:
@@ -15,28 +15,28 @@ class MasterBillingShopTabParentsModel
 
     public int get_Id()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_Name()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_Seq()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

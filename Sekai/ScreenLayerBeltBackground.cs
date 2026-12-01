@@ -27,10 +27,10 @@ class ScreenLayerBeltBackground
     B2:
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B5:
+    B19:
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -39,20 +39,20 @@ class ScreenLayerBeltBackground
         if (x0 == 0) goto B16;
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B16;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B21;
 
     B11:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B14;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B21:
         UnresolvedCall();
-        goto B15;
+        goto B22;
 
     B14:
 
-    B15:
+    B22:
         TailJumpIndirect(x3);
 
     B16:
@@ -89,20 +89,20 @@ class ScreenLayerBeltBackground
     B5:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B16;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B18:
+    B22:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B16;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B24;
 
     B11:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B14;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B24:
         UnresolvedCall();
         goto B19;
 

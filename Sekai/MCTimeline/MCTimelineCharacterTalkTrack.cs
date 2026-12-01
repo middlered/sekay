@@ -173,26 +173,26 @@ class MCTimelineCharacterTalkTrack
 
     B57:
         UnresolvedCall();
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
 
-    B67:
+    B72:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B71;
+        if (ArmCondition.NE) goto B74;
         UnresolvedCall();
         UnresolvedCall();
         if (x25 != 0) goto B40;
         goto B49;
 
-    B71:
+    B74:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

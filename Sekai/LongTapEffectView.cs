@@ -26,7 +26,7 @@ class LongTapEffectView
     B2:
         if (x0 == 0) goto B29;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) != 0) goto B32;
         if (x19 == 0) goto B29;
         if (x9 == 0) goto B9;
 
@@ -40,12 +40,12 @@ class LongTapEffectView
         CallIndirect(x8);
         if (x0 == 0) goto B12;
 
-    B10:
+    B32:
         return;
 
     B11:
         CallIndirect(x8);
-        if (x0 != 0) goto B10;
+        if (x0 != 0) goto B32;
 
     B12:
         if (x9 == 0) goto B16;
@@ -66,14 +66,14 @@ class LongTapEffectView
         // cmp w0, #0
         if (x21 == 0) goto B29;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B10;
+        if (ArmCondition.LT) goto B32;
 
     B21:
         if (x2 == 0) goto B29;
-        if (w10 == 0) goto B25;
+        if ((w9 & (1UL << 0)) == 0) goto B25;
         // cmp w8, w22
         if (ArmCondition.NE) goto B21;
-        goto B10;
+        goto B32;
 
     B25:
         if (x0 == 0) goto B29;
@@ -92,7 +92,7 @@ class LongTapEffectView
 
     public void Clear()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -101,7 +101,7 @@ class LongTapEffectView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B54:
         if (x0 == 0) goto B39;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B39;
@@ -110,12 +110,12 @@ class LongTapEffectView
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -125,40 +125,12 @@ class LongTapEffectView
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B5;
-        if (x26 == 0) goto B35;
-        if (x0 == 0) goto B15;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-
-    B15:
-        if (x8 == 0) goto B35;
-
-    B17:
-        // cmp x27, x9
-        if (ArmCondition.GE) goto B21;
-        if (x0 == 0) goto B35;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-        if (x8 != 0) goto B17;
-        goto B35;
-
-    B21:
-        if (x26 == 0) goto B36;
-        if (x0 == 0) goto B24;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-
-    B24:
-        if (x8 == 0) goto B36;
-
-    B26:
-        // cmp x27, x9
-        if (ArmCondition.GE) goto B30;
         if (x0 == 0) goto B36;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-        if (x8 != 0) goto B26;
-        goto B36;
-
-    B30:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        ParticleSystemController.Stop(/* … */);
         if (x0 == 0) goto B37;
+        ParticleSystemController.Stop(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B35;
         SoundManager.StopSE(/* … */);
         goto B5;
 
@@ -185,8 +157,6 @@ class LongTapEffectView
 
     B39:
         UnresolvedCall();
-        goto B49;
-        goto B49;
         goto B49;
         goto B49;
         goto B49;
@@ -232,12 +202,12 @@ class LongTapEffectView
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B131;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B211;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B211:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -246,12 +216,12 @@ class LongTapEffectView
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B212;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B212:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -260,12 +230,12 @@ class LongTapEffectView
     B15:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B213;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B213:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -274,7 +244,7 @@ class LongTapEffectView
     B20:
         UnresolvedCall();
         UnresolvedCall();
-        if (x19 == 0) goto B137;
+        if (x19 == 0) goto B135;
         if (x9 == 0) goto B25;
 
     B23:
@@ -346,16 +316,16 @@ class LongTapEffectView
 
     B49:
         LiveUtility.CalcLaneTransformX(/* … */);
-        if (x27 == 0) goto B138;
+        if (x27 == 0) goto B137;
         if (x0 == 0) goto B139;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B136;
+        UnityEngine.Transform.set_localPosition(/* … */);
+        if (x0 == 0) goto B138;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B140;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (x0 == 0) goto B141;
-        _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B142;
-        UnityEngine.Transform.set_localPosition(/* … */);
-        if (x0 == 0) goto B143;
         _ = UnityEngine.Component.transform;
         if (x9 == 0) goto B59;
 
@@ -387,45 +357,19 @@ class LongTapEffectView
 
     B67:
         CallIndirect(x8);
-        if (x20 == 0) goto B144;
+        if (x20 == 0) goto B143;
         UnityEngine.Transform.set_localScale(/* … */);
-        if (x28 == 0) goto B145;
-        if (x8 == 0) goto B133;
-
-    B71:
-        // cmp x23, x9
-        if (ArmCondition.GE) goto B75;
-        if (x0 == 0) goto B133;
-        _ = UnityEngine.ParticleSystem.particleCount;
-        if (x8 != 0) goto B71;
-        goto B133;
-
-    B75:
-        if (x0 == 0) goto B133;
-        _ = UnityEngine.ParticleSystem.isPlaying;
-        // cmp w20, #0
-        if ((w8 & (1UL << 0)) == 0) goto B86;
-        if (x28 == 0) goto B151;
-        if (x8 == 0) goto B136;
-
-    B80:
-        // cmp x23, x9
-        if (ArmCondition.GE) goto B84;
-        if (x0 == 0) goto B136;
-        _ = UnityEngine.ParticleSystem.particleCount;
-        if (x8 != 0) goto B80;
-        goto B136;
+        if (x0 == 0) goto B141;
+        _ = ParticleSystemController.IsPlaying;
+        if ((w0 & (1UL << 0)) == 0) goto B84;
+        if (x0 == 0) goto B151;
+        _ = ParticleSystemController.IsPlaying;
+        if ((w0 & (1UL << 0)) != 0) goto B103;
 
     B84:
-        if (x0 == 0) goto B136;
-        _ = UnityEngine.ParticleSystem.isPlaying;
-        // cmp w20, #0
-        if ((w8 & (1UL << 0)) != 0) goto B103;
-
-    B86:
-        if (x0 == 0) goto B146;
+        if (x0 == 0) goto B145;
         ParticleSystemController.Play(/* … */);
-        if (x0 == 0) goto B148;
+        if (x0 == 0) goto B144;
         ParticleSystemController.Play(/* … */);
         if (x9 == 0) goto B92;
 
@@ -436,29 +380,29 @@ class LongTapEffectView
 
     B92:
         UnresolvedCall();
-        goto B94;
+        goto B219;
 
     B93:
 
-    B94:
+    B219:
         CallIndirect(x8);
         // cmp w8, #1
         if (ArmCondition.NE) goto B98;
-        if (w9 != 0) goto B97;
+        if (w9 != 0) goto B221;
         UnresolvedCall();
 
-    B97:
-        goto B101;
+    B221:
+        goto B224;
 
     B98:
-        if (w9 != 0) goto B100;
+        if (w9 != 0) goto B223;
         UnresolvedCall();
 
-    B100:
+    B223:
 
-    B101:
+    B224:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B147;
+        if (x0 == 0) goto B146;
         SoundManager.PlayIngameSE(/* … */);
 
     B103:
@@ -479,41 +423,13 @@ class LongTapEffectView
         CallIndirect(x8);
         // cmp w0, #4
         if (ArmCondition.NE) goto B4;
-        if (x27 == 0) goto B149;
-        if (x19 == 0) goto B134;
-        if (x0 == 0) goto B114;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-
-    B114:
-        if (x8 == 0) goto B134;
-
-    B116:
-        // cmp x20, x9
-        if (ArmCondition.GE) goto B120;
-        if (x0 == 0) goto B134;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-        if (x8 != 0) goto B116;
-        goto B134;
-
-    B120:
-        if (x19 == 0) goto B135;
-        if (x0 == 0) goto B123;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-
-    B123:
-        if (x8 == 0) goto B135;
-
-    B125:
-        // cmp x20, x9
-        if (ArmCondition.GE) goto B129;
-        if (x0 == 0) goto B135;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-        if (x8 != 0) goto B125;
-        goto B135;
-
-    B129:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x27 == 0) goto B147;
         if (x0 == 0) goto B150;
+        ParticleSystemController.Stop(/* … */);
+        if (x0 == 0) goto B149;
+        ParticleSystemController.Stop(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B148;
         SoundManager.StopSE(/* … */);
         goto B4;
 
@@ -522,14 +438,6 @@ class LongTapEffectView
 
     B132:
         return;
-
-    B133:
-        UnresolvedCall();
-        goto B152;
-
-    B134:
-        UnresolvedCall();
-        goto B152;
 
     B135:
         UnresolvedCall();
@@ -602,69 +510,63 @@ class LongTapEffectView
 
     B153:
         UnresolvedCall();
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
-        goto B205;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
+        goto B227;
 
-    B205:
+    B227:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B208;
+        if (ArmCondition.NE) goto B230;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B132;
         UnresolvedCall();
 
-    B208:
+    B230:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -687,38 +589,10 @@ class LongTapEffectView
         if (x0 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
         if (x20 == 0) goto B27;
-        if (x19 == 0) goto B28;
-        if (x0 == 0) goto B10;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-
-    B10:
-        if (x8 == 0) goto B28;
-
-    B12:
-        // cmp x21, x9
-        if (ArmCondition.GE) goto B16;
         if (x0 == 0) goto B28;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-        if (x8 != 0) goto B12;
-        goto B28;
-
-    B16:
-        if (x19 == 0) goto B28;
-        if (x0 == 0) goto B19;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-
-    B19:
-        if (x8 == 0) goto B28;
-
-    B21:
-        // cmp x21, x9
-        if (ArmCondition.GE) goto B25;
+        ParticleSystemController.Stop(/* … */);
         if (x0 == 0) goto B28;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-        if (x8 != 0) goto B21;
-        goto B28;
-
-    B25:
+        ParticleSystemController.Stop(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B28;
         SoundManager.StopSE(/* … */);
@@ -732,13 +606,13 @@ class LongTapEffectView
 
     public void Setup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B82:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -748,32 +622,30 @@ class LongTapEffectView
         if (w8 == 0) goto B13;
         if (w8 == 0) goto B14;
 
-    B5:
+    B83:
         _ = UnityEngine.Component.transform;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        LongTapEffectView.EffectPair.LoadTapEffect(/* … */);
-        UnresolvedCall();
-        LongTapEffectView.EffectPair.LoadTapEffect(/* … */);
-        UnresolvedCall();
+        CallConstructor<LongTapEffectView.EffectPair>(/* … */);
         if (x27 == 0) goto B78;
+        if (x23 == 0) goto B7;
         UnresolvedCall();
         if (x0 == 0) goto B80;
+
+    B7:
         // cmp x20, x8
-        if (ArmCondition.HS) goto B81;
+        if (ArmCondition.HS) goto B107;
         UnresolvedCall();
         _ = UnityEngine.Component.transform;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        LongTapEffectView.EffectPair.LoadTapEffect(/* … */);
-        UnresolvedCall();
-        LongTapEffectView.EffectPair.LoadTapEffect(/* … */);
-        UnresolvedCall();
+        CallConstructor<LongTapEffectView.EffectPair>(/* … */);
         if (x27 == 0) goto B78;
+        if (x22 == 0) goto B87;
         UnresolvedCall();
         if (x0 == 0) goto B80;
+
+    B87:
         // cmp x20, x8
-        if (ArmCondition.HS) goto B81;
+        if (ArmCondition.HS) goto B107;
         UnresolvedCall();
         // cmp x19, #0x70
         if (ArmCondition.NE) goto B3;
@@ -781,118 +653,62 @@ class LongTapEffectView
 
     B13:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B83;
 
     B14:
         UnresolvedCall();
-        goto B5;
+        goto B83;
 
     B15:
         if (x8 == 0) goto B78;
-        if (w9 == 0) goto B81;
+        if (w9 == 0) goto B107;
         if (x8 == 0) goto B78;
         if (x0 == 0) goto B78;
         ParticleSystemController.Play(/* … */);
         if (x8 == 0) goto B78;
-        if (w9 == 0) goto B81;
+        if (w9 == 0) goto B107;
         if (x8 == 0) goto B78;
         if (x0 == 0) goto B78;
         ParticleSystemController.Play(/* … */);
         if (x8 == 0) goto B78;
-        if (w9 == 0) goto B81;
+        if (w9 == 0) goto B107;
         if (x8 == 0) goto B78;
-        if (x19 == 0) goto B78;
-        if (x0 == 0) goto B29;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-
-    B29:
-        if (x8 == 0) goto B78;
-
-    B31:
-        // cmp x20, x9
-        if (ArmCondition.GE) goto B35;
         if (x0 == 0) goto B78;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-        if (x8 != 0) goto B31;
-        goto B78;
-
-    B35:
+        ParticleSystemController.Stop(/* … */);
         if (x8 == 0) goto B78;
-        if (w9 == 0) goto B81;
+        if (w9 == 0) goto B107;
         if (x8 == 0) goto B78;
-        if (x19 == 0) goto B78;
-        if (x0 == 0) goto B41;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-
-    B41:
-        if (x8 == 0) goto B78;
-
-    B43:
-        // cmp x20, x9
-        if (ArmCondition.GE) goto B47;
         if (x0 == 0) goto B78;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-        if (x8 != 0) goto B43;
-        goto B78;
-
-    B47:
+        ParticleSystemController.Stop(/* … */);
         if (x8 == 0) goto B78;
-        if (w9 == 0) goto B81;
+        if (w9 == 0) goto B107;
         if (x8 == 0) goto B78;
         if (x0 == 0) goto B78;
         ParticleSystemController.Play(/* … */);
         if (x8 == 0) goto B78;
-        if (w9 == 0) goto B81;
+        if (w9 == 0) goto B107;
         if (x8 == 0) goto B78;
         if (x0 == 0) goto B78;
         ParticleSystemController.Play(/* … */);
         if (x8 == 0) goto B78;
-        if (w9 == 0) goto B81;
+        if (w9 == 0) goto B107;
         if (x8 == 0) goto B78;
-        if (x19 == 0) goto B78;
-        if (x0 == 0) goto B61;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-
-    B61:
-        if (x8 == 0) goto B78;
-
-    B63:
-        // cmp x20, x9
-        if (ArmCondition.GE) goto B67;
         if (x0 == 0) goto B78;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-        if (x8 != 0) goto B63;
-        goto B78;
-
-    B67:
+        ParticleSystemController.Stop(/* … */);
         if (x8 == 0) goto B78;
-        if (w9 == 0) goto B81;
+        if (w9 == 0) goto B107;
         if (x8 == 0) goto B78;
-        if (x19 == 0) goto B78;
-        if (x0 == 0) goto B73;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-
-    B73:
-        if (x8 == 0) goto B78;
-
-    B75:
-        // cmp x20, x9
-        if (ArmCondition.GE) goto B79;
         if (x0 == 0) goto B78;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-        if (x8 != 0) goto B75;
+        TailCall(Sekai.ParticleSystemController.Stop);
 
     B78:
         UnresolvedCall();
 
-    B79:
-        return;
+    B107:
+        UnresolvedCall();
 
     B80:
         UnresolvedCall();
-        UnresolvedCall();
-
-    B81:
         UnresolvedCall();
     }
 

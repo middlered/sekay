@@ -71,20 +71,20 @@ class RoomBase
 
     B2:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B13;
         CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         Utility.AvatarUtility.GetNPCAvatarPath(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B8;
         UnityEngine.GameObject.SetActive(/* … */);
         return Result();
 
-    B7:
+    B13:
         TailCall(UnityEngine.Resources.Load<object>);
 
     B8:
@@ -122,12 +122,12 @@ class RoomBase
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B107;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B107:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -147,7 +147,7 @@ class RoomBase
 
     B17:
         if ((w21 & (1UL << 0)) == 0) goto B20;
-        if (x8 != 0) goto B22;
+        if (x8 != 0) goto B108;
         goto B56;
 
     B20:
@@ -155,9 +155,8 @@ class RoomBase
         // cmp w9, #1
         if (ArmCondition.EQ) goto B5;
 
-    B22:
+    B108:
         if (x20 == 0) goto B53;
-        UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B52;
         if (w9 == 0) goto B29;
@@ -189,12 +188,12 @@ class RoomBase
     B35:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B45;
-        if ((w9 & (1UL << 0)) != 0) goto B39;
+        if ((w9 & (1UL << 0)) != 0) goto B113;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B40;
         goto B41;
 
-    B39:
+    B113:
         if ((w9 & (1UL << 0)) != 0) goto B41;
 
     B40:
@@ -222,124 +221,120 @@ class RoomBase
 
     B48:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B49:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B50:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B51:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B52:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B53:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B54:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B55:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B56:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B57:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B58:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B59:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B60:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B61:
         UnresolvedCall();
 
     B62:
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
     B63:
         UnresolvedCall();
-        goto B85;
-        goto B91;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B91;
-        goto B85;
-        goto B85;
-        goto B91;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B91;
-        goto B85;
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B91;
-        goto B85;
-
-    B85:
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
         goto B92;
-        goto B91;
-        goto B97;
-        goto B97;
-        goto B91;
-        goto B97;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B92;
+        goto B92;
+        goto B115;
+        goto B92;
 
-    B91:
-
-    B92:
+    B115:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B96;
+        if (ArmCondition.NE) goto B118;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B33;
         UnresolvedCall();
-        goto B100;
+        goto B95;
 
-    B96:
+    B118:
         UnresolvedCall();
         goto B104;
 
-    B97:
+    B92:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B101;
+        if (ArmCondition.NE) goto B121;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B46;
         UnresolvedCall();
 
-    B100:
+    B95:
 
-    B101:
+    B121:
         UnresolvedCall();
         goto B104;
         if (w1 == 0) goto B104;
@@ -529,11 +524,11 @@ class RoomBase
     B2:
         if (x0 == 0) goto B19;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B20;
         if (x0 == 0) goto B19;
         UnresolvedCall();
 
-    B6:
+    B20:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -579,10 +574,10 @@ class RoomBase
 
     public override void Join(string roomId, Room.RoomSyncType roomSyncType = (Room.RoomSyncType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B5;
@@ -604,10 +599,10 @@ class RoomBase
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Generated implementations: 2, 1056 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -754,19 +749,19 @@ class RoomBase
 
     protected override void OnNetworkObjectDestroy(NetworkObject nobj)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     protected override void OnNetworkObjectInstantiated(NetworkObject nobj, GameObject go)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -819,11 +814,11 @@ class RoomBase
 
     protected override void OnPush(uint ver, uint cmd, byte[] payload, bool reliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         CP.Realtime.Room.OnPush(/* … */);
         // cmp w21, w8
         if (ArmCondition.EQ) goto B4;
@@ -907,10 +902,10 @@ class RoomBase
 
     protected override void OnResponse(uint ver, uint cmd, uint status, byte[] payload, bool reliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B2:
+    B20:
         CP.Realtime.Room.OnResponse(/* … */);
         // cmp w8, #0xfa0
         if (ArmCondition.HI) goto B6;
@@ -1092,11 +1087,11 @@ class RoomBase
 
     protected override void RequestPlayerInfo(string userId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         CP.BinarySerializer.Serialize<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B10;
@@ -1188,11 +1183,11 @@ class RoomBase
         // cmp w20, #1
         if (ArmCondition.NE) goto B9;
         // cmp w22, w8
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B31;
         // cmp w22, w8
         if (ArmCondition.NE) goto B11;
 
-    B5:
+    B31:
         // cmp w22, w8
         CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         CP.Realtime.Room.SetupBasicData(/* … */);
@@ -1202,7 +1197,7 @@ class RoomBase
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B17;
+        if (x23 == 0) goto B17;
         if (w8 == 0) goto B12;
         if (x24 != 0) goto B16;
         goto B13;
@@ -1213,7 +1208,7 @@ class RoomBase
         TailCall(CP.Realtime.Room.InvokeJoinError);
 
     B11:
-        goto B24;
+        goto B33;
 
     B12:
         UnresolvedCall();
@@ -1231,7 +1226,7 @@ class RoomBase
     B16:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B23;
+        if (x0 != 0) goto B32;
 
     B17:
         if (x8 == 0) goto B26;
@@ -1248,13 +1243,13 @@ class RoomBase
 
     B22:
 
-    B23:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         CP.Realtime.Room.SetupRoomSyncData(/* … */);
         CP.Realtime.Room.set_RoomId(/* … */);
 
-    B24:
+    B33:
         CP.Realtime.Room.CallJoinPatternProcessInternal(/* … */);
         // cmp x9, x8
         if (ArmCondition.NE) goto B30;

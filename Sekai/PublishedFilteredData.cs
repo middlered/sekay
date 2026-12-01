@@ -11,17 +11,17 @@ class PublishedFilteredData
     public int GetPublishedAdIndex()
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         // cmn w0, #1
         return Result();

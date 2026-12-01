@@ -81,19 +81,19 @@ class MusicSelectSortFilterConfigBase
 
     public void SetFilterType(MusicSelectClearFilterType clearFilterType, MusicSelectMusicFilterType musicFilterType, MusicSelectMVFilterType[] unCheckedFilterMVTypes)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetSortType(MusicSelectSortType sortType)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

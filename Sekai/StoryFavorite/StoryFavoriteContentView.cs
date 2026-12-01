@@ -53,10 +53,10 @@ class StoryFavoriteContentView
         // Async call: Sekai.ScreenManager.PushUIScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Generated implementations: 2, 692 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -99,7 +99,7 @@ class StoryFavoriteContentView
         if (ArmCondition.LT) goto B27;
         goto B13;
 
-    B11:
+    B46:
         UnresolvedCall();
 
     B12:
@@ -142,7 +142,7 @@ class StoryFavoriteContentView
         UnresolvedCall();
         if (x0 == 0) goto B37;
         // cmp w8, w9
-        if (ArmCondition.LO) goto B11;
+        if (ArmCondition.LO) goto B46;
 
     B26:
         UnresolvedCall();
@@ -152,11 +152,6 @@ class StoryFavoriteContentView
         if (ArmCondition.LT) goto B38;
         if (x20 == 0) goto B45;
         goto B33;
-
-    B30:
-        // cmp x19, x8
-        if (ArmCondition.HS) goto B26;
-        UnresolvedCall();
 
     B32:
         // cmp x23, x19
@@ -168,13 +163,15 @@ class StoryFavoriteContentView
         if (x8 != 0) goto B32;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B30;
+        if (x21 == 0) goto B49;
         UnresolvedCall();
-        if (x0 != 0) goto B30;
+        if (x0 == 0) goto B37;
 
-    B37:
+    B49:
+        // cmp x19, x8
+        if (ArmCondition.HS) goto B26;
         UnresolvedCall();
-        UnresolvedCall();
+        goto B32;
 
     B38:
         if (x0 == 0) goto B45;
@@ -194,11 +191,15 @@ class StoryFavoriteContentView
 
     B45:
         UnresolvedCall();
+
+    B37:
+        UnresolvedCall();
+        UnresolvedCall();
     }
 
     private void CreateStoryFavoriteIntroductionDialog(StoryFavoriteListCell cell)
     {
-        // Generated implementations: 2, 760 bytes total.
+        // Generated implementations: 2, 740 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -238,11 +239,11 @@ class StoryFavoriteContentView
         CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         if (x8 == 0) goto B26;
         if (x28 == 0) goto B26;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B10:
-        if (w8 == 0) goto B13;
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         if (x8 == 0) goto B14;
 
     B12:
@@ -292,7 +293,7 @@ class StoryFavoriteContentView
 
     private void CreateStoryOutLineDialogDialog(StoryFavoriteListCell cell)
     {
-        // Generated implementations: 1, 192 bytes total.
+        // Generated implementations: 1, 176 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -313,46 +314,58 @@ class StoryFavoriteContentView
         if (x8 == 0) goto B44;
         if (x8 == 0) goto B44;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w23 == 0) goto B13;
+        // cmp w22, #1
+        if (ArmCondition.NE) goto B13;
         if (x8 == 0) goto B44;
-        if (x23 == 0) goto B44;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if (x22 == 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
 
-    B10:
-        if (w8 == 0) goto B20;
+    B47:
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         if (x8 == 0) goto B21;
 
     B12:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        goto B22;
+        goto B50;
 
     B13:
         if (x8 == 0) goto B44;
-        if (x23 == 0) goto B44;
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if (x22 == 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
 
-    B17:
-        if (w8 == 0) goto B30;
-        if (x8 == 0) goto B31;
+    B49:
+        if ((w8 & (1UL << 0)) == 0) goto B51;
+        if (x8 == 0) goto B52;
 
     B19:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        goto B32;
+        goto B53;
 
     B20:
         if (x8 != 0) goto B12;
 
     B21:
 
-    B22:
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+    B50:
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B51:
+        if (x8 != 0) goto B19;
+
+    B52:
+
+    B53:
+        if ((w9 & (1UL << 0)) != 0) goto B57;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B36;
+        goto B37;
+
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -366,18 +379,7 @@ class StoryFavoriteContentView
         if (x0 == 0) goto B44;
         goto B40;
 
-    B30:
-        if (x8 != 0) goto B19;
-
-    B31:
-
-    B32:
-        if ((w9 & (1UL << 0)) != 0) goto B35;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B36;
-        goto B37;
-
-    B35:
+    B57:
         if ((w9 & (1UL << 0)) != 0) goto B37;
 
     B36:
@@ -432,25 +434,27 @@ class StoryFavoriteContentView
 
     private void OnClickCell(StoryFavoriteListCell cell)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B13;
+    B17:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         if (x19 == 0) goto B16;
         if (x8 == 0) goto B16;
-        if (x9 != 0) goto B7;
+        if (x9 != 0) goto B18;
         if (x8 == 0) goto B14;
 
-    B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B9:
+    B19:
         UnresolvedCall();
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (x8 == 0) goto B16;
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
         TailCall(Sekai.StoryFavorite.StoryFavoriteContentView.CreateStoryFavoriteIntroductionDialog);
 
     B13:
@@ -459,7 +463,7 @@ class StoryFavoriteContentView
     B14:
         return;
 
-    B15:
+    B22:
         TailCall(Sekai.StoryFavorite.StoryFavoriteContentView.CreateStoryOutLineDialogDialog);
 
     B16:
@@ -490,16 +494,17 @@ class StoryFavoriteContentView
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x21 == 0) goto B27;
         StoryFavorite.StoryFavoriteListCell.Setup(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         if (x8 == 0) goto B27;
         if (x9 == 0) goto B24;
 
-    B12:
+    B29:
         if (x0 == 0) goto B27;
 
-    B13:
+    B30:
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x8 == 0) goto B27;
         if (x9 != 0) goto B17;
         if (x8 == 0) goto B26;
@@ -525,7 +530,7 @@ class StoryFavoriteContentView
 
     B24:
         // cmp x8, #0
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B30;
         goto B27;
 
     B26:

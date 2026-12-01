@@ -14,22 +14,22 @@ class EventResultRewardPanelViewBase
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B9;
+        if (x19 == 0) goto B7;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B7;
         _ = UnityEngine.RectTransform.rect;
         _ = UnityEngine.RectTransform.rect;
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B7;
         CallIndirect(x9);
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B7;
         CallIndirect(x9);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B8:
+    B13:
         TailCall(Sekai.UIUtility.GetHoldedAspectScaleSize);
 
-    B9:
+    B7:
         UnresolvedCall();
     }
 
@@ -189,10 +189,10 @@ class EventResultRewardPanelViewBase
 
     B26:
         if (x20 == 0) goto B45;
-        if (w8 != 0) goto B29;
+        if (w9 != 0) goto B48;
         UnresolvedCall();
 
-    B29:
+    B48:
         AssetBundleNames.GetEventIconBundleName(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
@@ -209,10 +209,10 @@ class EventResultRewardPanelViewBase
         UnresolvedCall();
 
     B34:
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B36:
+    B50:
         CP.LogUtility.LogError(/* … */);
         return;
 

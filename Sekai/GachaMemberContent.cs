@@ -23,17 +23,17 @@ class GachaMemberContent
 
     protected virtual UniTask CaseColorfulSelectListGacha()
     {
-        // Async MoveNext: 2000 bytes, 102 blocks, 37 conditional branches.
+        // Async MoveNext: 1932 bytes, 99 blocks, 34 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.GachaMemberContent.CreateWordCell x3
         // Async call: Sekai.GachaUtility.TryGetRarityRateOf x3
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x4
-        // Generated implementations: 2, 2012 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1944 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -43,16 +43,16 @@ class GachaMemberContent
 
     protected virtual UniTask CaseNormalGacha()
     {
-        // Async MoveNext: 1700 bytes, 89 blocks, 35 conditional branches.
+        // Async MoveNext: 1652 bytes, 86 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.GachaMemberContent.CreateWordCell x1
         // Async call: Sekai.GachaUtility.TryGetRarityRateOf x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x4
-        // Generated implementations: 2, 1712 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1664 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -62,16 +62,16 @@ class GachaMemberContent
 
     protected virtual UniTask CaseSelectListGacha()
     {
-        // Async MoveNext: 1732 bytes, 89 blocks, 35 conditional branches.
+        // Async MoveNext: 1680 bytes, 86 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.GachaMemberContent.CreateWordCell x2
         // Async call: Sekai.GachaUtility.TryGetRarityRateOf x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x4
-        // Generated implementations: 2, 1744 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1692 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -87,7 +87,7 @@ class GachaMemberContent
 
     protected UniTask Create(CardRarityType rarity, GachaMemberContent.ContentType contentType, float rarityRate)
     {
-        // Async MoveNext: 4552 bytes, 273 blocks, 97 conditional branches.
+        // Async MoveNext: 4516 bytes, 277 blocks, 103 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x2
@@ -110,11 +110,11 @@ class GachaMemberContent
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.set_name x1
-        // Generated implementations: 4, 4652 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 4612 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -124,7 +124,7 @@ class GachaMemberContent
 
     protected virtual List<CardRarityType> CreateTargetRarityList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -136,20 +136,29 @@ class GachaMemberContent
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B58:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+        if (w8 == 0) goto B62;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B63;
 
-    B6:
+    B60:
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B7;
+        goto B47;
+
+    B62:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B60;
+
+    B63:
+        UnresolvedCall();
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B47;
+
+    B7:
         System.Array.GetEnumerator(/* … */);
         if (x0 == 0) goto B41;
         goto B10;
@@ -205,21 +214,21 @@ class GachaMemberContent
     B30:
         UnresolvedCall();
         if (x0 == 0) goto B38;
-        if (x9 == 0) goto B35;
+        if (x9 == 0) goto B65;
 
     B33:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B36;
         if (ArmCondition.NE) goto B33;
 
-    B35:
+    B65:
         UnresolvedCall();
-        goto B37;
+        goto B66;
 
     B36:
 
-    B37:
-        CallIndirect(x8);
+    B66:
+        CallIndirect(x9);
 
     B38:
         if (x20 != 0) goto B48;
@@ -253,21 +262,21 @@ class GachaMemberContent
 
     B48:
         UnresolvedCall();
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
 
-    B54:
+    B67:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         goto B30;
 
-    B57:
+    B69:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -344,12 +353,12 @@ class GachaMemberContent
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B47;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B71:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -361,24 +370,24 @@ class GachaMemberContent
         if (x21 == 0) goto B50;
         // cmp w8, #4
         if (ArmCondition.NE) goto B15;
-        if (x19 == 0) goto B51;
+        if (x19 == 0) goto B52;
         UnresolvedCall();
         goto B5;
 
     B15:
-        if (x20 == 0) goto B52;
+        if (x20 == 0) goto B51;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         if (x19 == 0) goto B26;
 
     B17:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B35;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B72:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -396,12 +405,12 @@ class GachaMemberContent
     B26:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 == 0) goto B35;
-        if ((w9 & (1UL << 0)) != 0) goto B30;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B31;
         goto B32;
 
-    B30:
+    B73:
         if ((w9 & (1UL << 0)) != 0) goto B32;
 
     B31:
@@ -426,16 +435,16 @@ class GachaMemberContent
     B38:
         UnresolvedCall();
         goto B54;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
 
-    B45:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B57;
+    B74:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B76;
         UnresolvedCall();
         UnresolvedCall();
         goto B36;
@@ -444,7 +453,7 @@ class GachaMemberContent
 
     B48:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B56;
+        if (x20 != 0) goto B75;
         return Result();
 
     B50:
@@ -467,31 +476,33 @@ class GachaMemberContent
     B55:
         UnresolvedCall();
 
-    B56:
+    B75:
         UnresolvedCall();
 
-    B57:
+    B76:
         UnresolvedCall();
-        goto B67;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
+        goto B81;
+        goto B80;
+        goto B82;
+        goto B82;
 
-    B66:
+    B80:
 
-    B67:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B70;
+    B81:
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+
+    B82:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B84;
         UnresolvedCall();
         UnresolvedCall();
         goto B48;
 
-    B70:
+    B84:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -539,12 +550,12 @@ class GachaMemberContent
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B44;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B71:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -559,12 +570,12 @@ class GachaMemberContent
     B13:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B72:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -700,40 +711,40 @@ class GachaMemberContent
 
     protected bool IsColorfulSelectGacha()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w8, #0
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected bool IsSelectGacha()
     {
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B8;
         // cmp w9, #0
-        if (ArmCondition.LE) goto B3;
+        if (ArmCondition.LE) goto B7;
         return Result();
 
-    B3:
+    B7:
         // cmp w8, #0
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     public UniTask Setup(MasterGacha master)
     {
-        // Async MoveNext: 2172 bytes, 142 blocks, 65 conditional branches.
+        // Async MoveNext: 2120 bytes, 138 blocks, 61 conditional branches.
         // Async call: Sekai.ClientConfig.Gacha.get_ShowsCustomProfileCollectionAnnotation x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 2184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2132 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

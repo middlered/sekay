@@ -5,59 +5,61 @@ class FixtureFactory
 {
     static FixtureFactory()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
     private static bool CanCreateCraftBox(int fixtureId)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
 
-    B2:
-        if (w8 != 0) goto B6;
-        goto B15;
+    B20:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
+        goto B6;
 
-    B4:
+    B21:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
 
-    B5:
+    B22:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
 
     B6:
         if (w8 == 0) goto B9;
         Mysekai.MysekaiFixtureUtility.IsCraftTool(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B24;
         goto B10;
 
     B9:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsCraftTool(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B24;
 
     B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         // cmn w9, #3
-        if (ArmCondition.HI) goto B16;
+        if (ArmCondition.HI) goto B25;
         // cmp w8, #3
-        if (ArmCondition.NE) goto B15;
+        if (ArmCondition.NE) goto B24;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         // cmp w8, #1
         return Result();
 
-    B15:
+    B24:
         return Result();
 
-    B16:
+    B25:
         return Result();
 
     B17:
@@ -76,14 +78,14 @@ class FixtureFactory
 
     B2:
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B4;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         return Result();
 
-    B4:
-        if (w8 != 0) goto B6;
+    B24:
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B6:
+    B25:
         AssetBundleNames.GetMysekaiCustomFixtureAttachName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
@@ -173,24 +175,24 @@ class FixtureFactory
 
     public static UniTask<FixtureController> CreateCanvasFixtureAsync(int fixtureId, string assetBundleName, int cardId, bool isTraining, CancellationToken token)
     {
-        // Async MoveNext: 1876 bytes, 94 blocks, 36 conditional branches.
+        // Async MoveNext: 1832 bytes, 91 blocks, 33 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.ApiData.MasterMysekaiCustomFixture..ctor x1
         // Async call: Sekai.Mysekai.CustomFixtureCanvasBuilder..ctor x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsyncNoColor x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 2, 1968 bytes total.
+        // Generated implementations: 2, 1924 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -212,10 +214,10 @@ class FixtureFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -226,23 +228,23 @@ class FixtureFactory
 
     public static UniTask<FixtureController> CreateCustomBondsHonorFixtureAsync(int customFixtureId, int bondsHonorMasterId, HonorViewType viewType, int honorLevel, int bondsHonorWordId, MysekaiUniqueID uid, MysekaiLayoutType layoutType, CancellationToken token)
     {
-        // Async MoveNext: 1668 bytes, 84 blocks, 32 conditional branches.
+        // Async MoveNext: 1632 bytes, 81 blocks, 29 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterCustomFixture x1
         // Async call: Sekai.Mysekai.CustomFixtureBondsHonorBuilder..ctor x1
         // Async call: Sekai.Mysekai.FixtureController.SetupCustom x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsyncNoColor x1
-        // Generated implementations: 2, 1760 bytes total.
+        // Generated implementations: 2, 1724 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -254,7 +256,7 @@ class FixtureFactory
 
     public static UniTask<FixtureController> CreateCustomFixtureAsync(int customFixtureId, int resourceId, MysekaiUniqueID uid, MysekaiLayoutType layoutType, int attachFixtureAngle = 0, CancellationToken token)
     {
-        // Async MoveNext: 2412 bytes, 108 blocks, 36 conditional branches.
+        // Async MoveNext: 2428 bytes, 114 blocks, 43 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterCustomFixture x1
         // Async call: Sekai.Mysekai.CustomFixtureAcryicStandBuilder..ctor x1
@@ -268,17 +270,17 @@ class FixtureFactory
         // Async call: Sekai.Mysekai.CustomFixtureTowelBuilder..ctor x1
         // Async call: Sekai.Mysekai.FixtureController.SetupCustom x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsyncNoColor x1
-        // Generated implementations: 2, 2504 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2520 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -290,7 +292,7 @@ class FixtureFactory
 
     public static UniTask<FixtureController> CreateCustomFixtureSampleAsync(int customFixtureId, CancellationToken token)
     {
-        // Async MoveNext: 1900 bytes, 90 blocks, 32 conditional branches.
+        // Async MoveNext: 1880 bytes, 91 blocks, 34 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterCustomFixture x1
         // Async call: Sekai.Mysekai.CustomFixtureCollectionSampleBuilder..ctor x1
@@ -298,17 +300,17 @@ class FixtureFactory
         // Async call: Sekai.Mysekai.CustomFixturePhotoSampleBuilder..ctor x1
         // Async call: Sekai.Mysekai.CustomFixtureRecordJacketSampleBuilder..ctor x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsyncNoColor x1
-        // Generated implementations: 2, 1992 bytes total.
+        // Generated implementations: 2, 1972 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -319,23 +321,23 @@ class FixtureFactory
 
     public static UniTask<FixtureController> CreateCustomHonorFixtureAsync(int customFixtureId, int honorMasterId, int honorLevel, int missionProgress, MysekaiUniqueID uid, MysekaiLayoutType layoutType, CancellationToken token)
     {
-        // Async MoveNext: 1664 bytes, 84 blocks, 32 conditional branches.
+        // Async MoveNext: 1628 bytes, 81 blocks, 29 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterCustomFixture x1
         // Async call: Sekai.Mysekai.CustomFixtureHonorBuilder..ctor x1
         // Async call: Sekai.Mysekai.FixtureController.SetupCustom x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsyncNoColor x1
-        // Generated implementations: 2, 1756 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1720 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -347,23 +349,23 @@ class FixtureFactory
 
     public static UniTask<FixtureController> CreateCustomPhotoFixtureAsync(int customFixtureId, string texturePath, int photoSeq, int photoFilmId, MysekaiUniqueID uid, MysekaiLayoutType layoutType, CancellationToken token)
     {
-        // Async MoveNext: 1708 bytes, 89 blocks, 34 conditional branches.
+        // Async MoveNext: 1672 bytes, 86 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterCustomFixture x1
         // Async call: Sekai.Mysekai.CustomFixturePhotoBuilder..ctor x1
         // Async call: Sekai.Mysekai.FixtureController.SetupCustom x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsyncNoColor x1
-        // Generated implementations: 2, 1800 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1764 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -376,24 +378,24 @@ class FixtureFactory
 
     public static UniTask<FixtureController> CreateCustomRecordJacketFixtureAsync(int customFixtureId, string jacketFileName, int resourceID, MysekaiUniqueID uid, MysekaiLayoutType layoutType, Nullable<int> musicAssetVariantId, CancellationToken token)
     {
-        // Async MoveNext: 1720 bytes, 90 blocks, 34 conditional branches.
+        // Async MoveNext: 1684 bytes, 87 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterCustomFixture x1
         // Async call: Sekai.Mysekai.CustomFixtureRecordJacketBuilder..ctor x1
         // Async call: Sekai.Mysekai.FixtureController.SetMusicAssetVariantId x1
         // Async call: Sekai.Mysekai.FixtureController.SetupCustom x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsyncNoColor x1
-        // Generated implementations: 2, 1812 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1776 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -422,10 +424,10 @@ class FixtureFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -476,10 +478,10 @@ class FixtureFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -492,7 +494,7 @@ class FixtureFactory
 
     public static UniTask<FixtureController> CreateFixtureAsync(int fixtureId, int colorId, CancellationToken cancellationToken, bool isPreviewFixture = false)
     {
-        // Async MoveNext: 760 bytes, 24 blocks, 8 conditional branches.
+        // Async MoveNext: 756 bytes, 24 blocks, 8 conditional branches.
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsync x1
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -500,10 +502,10 @@ class FixtureFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -514,7 +516,7 @@ class FixtureFactory
 
     public static UniTask<FixtureController> CreateFixtureAsync(int fixtureId, int colorId, bool isUseCache, CancellationToken cancellationToken, bool isPreviewFixture = false)
     {
-        // Async MoveNext: 3140 bytes, 177 blocks, 58 conditional branches.
+        // Async MoveNext: 3116 bytes, 175 blocks, 57 conditional branches.
         // Async call: CP.LogUtility.LogError x4
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
@@ -523,13 +525,13 @@ class FixtureFactory
         // Async call: Sekai.MasterDataManager.GetMasterFixture x1
         // Async call: Sekai.Mysekai.FixtureController.ForceSetRotate x1
         // Async call: Sekai.Mysekai.FixtureController.SetColorId x2
+        // Async call: Sekai.Mysekai.FixtureController.SetDither x1
         // Async call: Sekai.Mysekai.FixtureFactory.CanCreateCraftBox x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureGateInSettingAsync x1
         // Async call: Sekai.Mysekai.FixtureFactory.GetCachedFixture x1
         // Async call: Sekai.Mysekai.FixtureFactory.LoadFixture x3
         // Async call: Sekai.Mysekai.FixtureModel.ClearStackFixtureUidList x1
         // Async call: Sekai.Mysekai.FixtureModel.ClearUnderFixtureUid x1
-        // Async call: Sekai.Mysekai.FixtureView.SetDither x1
         // Async call: Sekai.Mysekai.MysekaiFixtureUtility.IsGateFixture x1
         // Async call: System.String.Concat x1
         // Async call: System.String.Format x4
@@ -539,10 +541,10 @@ class FixtureFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -562,10 +564,10 @@ class FixtureFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -585,10 +587,10 @@ class FixtureFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -608,10 +610,10 @@ class FixtureFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -632,10 +634,10 @@ class FixtureFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -647,61 +649,51 @@ class FixtureFactory
     private static FixtureController GetCachedFixture(int fixtureId)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B26;
 
-    B2:
+    B25:
         Mysekai.MysekaiFixtureUtility.IsCustomFixture(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-
-    B3:
-        return Result();
+        goto B37;
 
     B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B25;
 
-    B5:
+    B26:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsCustomFixture(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B37;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B22;
         Mysekai.FixtureManager.GetCachedFixture(/* … */);
         if (x0 == 0) goto B3;
-        if ((w8 & (1UL << 0)) == 0) goto B14;
-        if (w8 == 0) goto B15;
-
-    B10:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B16;
-
-    B11:
-        if (w8 == 0) goto B18;
-
-    B12:
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B3;
-        goto B19;
-
-    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
-        if (w8 != 0) goto B10;
 
-    B15:
+    B29:
+        if (w8 != 0) goto B31;
         UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
 
-    B16:
+    B31:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w8 == 0) goto B33;
         if (x0 == 0) goto B22;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B12;
 
-    B18:
+    B33:
+        if (w9 == 0) goto B35;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B19;
+
+    B3:
+        return Result();
+
+    B35:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B3;
@@ -712,6 +704,8 @@ class FixtureFactory
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         Mysekai.FixtureManager.RemoveCachedFixture(/* … */);
+
+    B37:
         return Result();
 
     B22:
@@ -745,38 +739,33 @@ class FixtureFactory
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B12;
+        if (x19 == 0) goto B67;
         System.String.Concat(/* … */);
         UnresolvedCall();
         CallIndirect(x8);
+        goto B68;
+
+    B67:
+
+    B68:
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if (w0 == 0) goto B13;
-
-    B4:
         System.String.Concat(/* … */);
         if (x8 == 0) goto B24;
         if ((w8 & (1UL << 0)) == 0) goto B25;
 
     B6:
-        if (w8 == 0) goto B26;
+        if (w8 == 0) goto B72;
 
-    B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+    B70:
+        if ((w8 & (1UL << 0)) == 0) goto B73;
 
-    B8:
-        UnresolvedCall();
-
-    B9:
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
+    B71:
+        if (w8 == 0) goto B74;
 
     B11:
         CP.LogUtility.LogError(/* … */);
         TailCall(Sekai.Mysekai.FixtureController.CreateDummy);
-
-    B12:
-        CP.GameObjectUtility.IsNull<object>(/* … */);
-        if (w0 != 0) goto B4;
 
     B13:
         CP.GameObjectUtility.Instantiate(/* … */);
@@ -821,12 +810,19 @@ class FixtureFactory
 
     B25:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B70;
 
-    B26:
+    B72:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B8;
-        goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B71;
+
+    B73:
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B74:
+        UnresolvedCall();
+        goto B11;
 
     B28:
         goto B58;
@@ -851,12 +847,12 @@ class FixtureFactory
 
     B35:
         Mysekai.MysekaiFixtureUtility.IsFence(/* … */);
-        if (w0 != 0) goto B41;
+        if (w0 != 0) goto B77;
 
-    B36:
-        if (w8 == 0) goto B55;
+    B75:
+        if (w9 == 0) goto B80;
 
-    B37:
+    B76:
         Mysekai.MysekaiFixtureUtility.IsRoad(/* … */);
         if (w0 != 0) goto B56;
         goto B58;
@@ -867,19 +863,19 @@ class FixtureFactory
     B40:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsFence(/* … */);
-        if (w0 == 0) goto B36;
+        if (w0 == 0) goto B75;
 
-    B41:
+    B77:
         MysekaiFixtureId.op_Explicit(/* … */);
         AssetBundleLoader.LoadResources<object>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B45;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B46;
+        if (w0 != 0) goto B78;
 
     B43:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B65;
+        if (x0 != 0) goto B79;
         goto B64;
 
     B45:
@@ -887,7 +883,7 @@ class FixtureFactory
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B43;
 
-    B46:
+    B78:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B60;
@@ -911,11 +907,11 @@ class FixtureFactory
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B64;
 
-    B65:
+    B79:
         Mysekai.MysekaiFenceDrawManager.RegisterColorData(/* … */);
-        if (w8 != 0) goto B37;
+        if (w9 != 0) goto B76;
 
-    B55:
+    B80:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsRoad(/* … */);
         if (w0 == 0) goto B58;

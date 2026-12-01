@@ -10,7 +10,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
 
     protected override void ChangeContent(ScreenLayerMultiRoomSelectBase.ContentType type, bool isAnim = true)
     {
-        // Generated implementations: 4, 576 bytes total.
+        // Generated implementations: 4, 564 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -42,14 +42,14 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         // cmp w1, #2
         if (ArmCondition.NE) goto B12;
         ScreenLayerMultiRoomSelectBase.SetContentPanelActive(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B10:
+    B30:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 != 0) goto B26;
+        if (x21 != 0) goto B26;
         goto B29;
 
     B12:
@@ -77,14 +77,14 @@ class ScreenLayerCheerfulCarnivalRoomSelect
     B22:
         ScreenLayerMultiRoomSelectBase.SetContentPanelActive(/* … */);
         if (w8 == 0) goto B27;
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B25:
+    B31:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B29;
+        if (x21 == 0) goto B29;
 
     B26:
         TailCall(Unresolved);
@@ -101,7 +101,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
 
     private void CreatePrivateRoom(MasterMultiLiveLobby lobby, LiveRuleType ruleType = (LiveRuleType)0)
     {
-        // Generated implementations: 3, 1136 bytes total.
+        // Generated implementations: 3, 1148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -172,7 +172,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
 
     private void EnterPrivateRoom()
     {
-        // Generated implementations: 3, 1136 bytes total.
+        // Generated implementations: 3, 1148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -212,6 +212,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         // Async call: Sekai.AssetBundleManager.StartBundleListDownload x1
         // Async call: Sekai.AssetBundleManager.DownloadEventHandler..ctor x3
         // Async call: Sekai.CheerfulCarnival.PartyMatchingOrganizer..ctor x1
+        // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.<>c__DisplayClass27_0..ctor x1
         // Async call: Sekai.EventUtility.GetMasterEventInSession x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
@@ -223,12 +224,11 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         // Async call: Sekai.StorySelectableEventStory..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 6, 2116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -238,7 +238,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
 
     public void OnClickFreeMatch()
     {
-        // Generated implementations: 3, 1308 bytes total.
+        // Generated implementations: 3, 1404 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -286,10 +286,10 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B16:
+    B41:
         CP.LogUtility.WriteLog(/* … */);
         if (x8 == 0) goto B38;
         if (x9 == 0) goto B38;
@@ -363,8 +363,8 @@ class ScreenLayerCheerfulCarnivalRoomSelect
 
     public void OnClickVeteranMatch()
     {
-        // Generated implementations: 3, 1308 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1404 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -378,9 +378,9 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B39:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.<>c__DisplayClass47_0>(/* … */);
         if (x20 == 0) goto B38;
         UnresolvedCall();
         EventUtility.TryGetCheerfulCarnivalOwnTeamInSession(/* … */);
@@ -411,10 +411,10 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B16:
+    B42:
         CP.LogUtility.WriteLog(/* … */);
         if (x8 == 0) goto B38;
         if (x9 == 0) goto B38;
@@ -593,8 +593,8 @@ class ScreenLayerCheerfulCarnivalRoomSelect
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 3, 244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -617,9 +617,10 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B53:
         ScreenLayerMultiRoomSelectBase.OnInitComponent(/* … */);
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B49;
         UnityEngine.Animator.Play(/* … */);
 
@@ -630,39 +631,39 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B49;
         MasterDataManager.GetMasterMultiLiveLobbyMap(/* … */);
-        if (w8 == 0) goto B9;
-        if (x23 != 0) goto B13;
-        goto B10;
+        if (w8 == 0) goto B55;
+        if (x1 != 0) goto B58;
+        goto B56;
 
-    B9:
+    B55:
         UnresolvedCall();
-        if (x23 != 0) goto B13;
+        if (x1 != 0) goto B58;
 
-    B10:
-        if (w9 != 0) goto B12;
+    B56:
+        if (w9 != 0) goto B57;
         UnresolvedCall();
 
-    B12:
+    B57:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B58:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B60;
         UnresolvedCall();
 
-    B15:
-        if (x23 != 0) goto B19;
-        if (w9 != 0) goto B18;
+    B60:
+        if (x1 != 0) goto B63;
+        if (w9 != 0) goto B62;
         UnresolvedCall();
 
-    B18:
+    B62:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
+    B63:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B49;
@@ -764,7 +765,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
 
     protected override void OnJoinRoom()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         ScreenLayerMultiRoomSelectBase.OnJoinRoom(/* … */);
         if (w8 == 0) goto B5;
 
@@ -775,7 +776,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
     B3:
         TailCall(Sekai.ScreenManager.PushUIScreen);
 
-    B4:
+    B9:
         UnresolvedCall();
         ScreenLayerMultiRoomSelectBase.OnJoinRoom(/* … */);
         if (w8 != 0) goto B2;
@@ -885,6 +886,13 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         CallConstructor<System.Action>(/* … */);
         goto B15;
 
+    B14:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+
+    B15:
+        TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.PlayStateAnimation);
+
     B10:
         if (x0 == 0) goto B16;
         UnityEngine.Animator.Play(/* … */);
@@ -893,13 +901,6 @@ class ScreenLayerCheerfulCarnivalRoomSelect
 
     B13:
         TailCall(Sekai.ScreenLayer.StartAnimationDone);
-
-    B14:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-
-    B15:
-        TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.PlayStateAnimation);
 
     B16:
         UnresolvedCall();
@@ -1019,7 +1020,9 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         if (x0 == 0) goto B37;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x8 != 0) goto B20;
-        goto B37;
+
+    B37:
+        UnresolvedCall();
 
     B24:
         if (x0 == 0) goto B37;
@@ -1035,19 +1038,16 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         if (w0 == 0) goto B36;
         if (x8 == 0) goto B37;
         if (x0 == 0) goto B37;
-        goto B35;
+        goto B39;
 
     B33:
         if (x0 == 0) goto B37;
 
-    B35:
+    B39:
         CallIndirect(x9);
 
     B36:
         return;
-
-    B37:
-        UnresolvedCall();
     }
 
     public void SetPhoneOpenAnimation()
@@ -1059,10 +1059,10 @@ class ScreenLayerCheerfulCarnivalRoomSelect
     {
         // Generated implementations: 1, 144 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B10;
 
-    B2:
-        if (x19 == 0) goto B6;
+    B9:
+        if (x20 == 0) goto B11;
 
     B3:
         TailCall(Sekai.EventUtility.ShowNotPlayableEventDialog);
@@ -1071,14 +1071,14 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B9;
 
-    B5:
+    B10:
         UnresolvedCall();
-        if (x19 != 0) goto B3;
+        if (x20 != 0) goto B3;
 
-    B6:
-        if (w9 != 0) goto B8;
+    B11:
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
     B8:

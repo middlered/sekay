@@ -18,7 +18,7 @@ class UIPartsLeftTabListController
 
     private UniTaskVoid CheckTapAsync(CancellationToken token)
     {
-        // Async MoveNext: 2236 bytes, 154 blocks, 61 conditional branches.
+        // Async MoveNext: 2152 bytes, 148 blocks, 55 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
         // Async call: Sekai.SoundManager.PlaySEOneShot x2
@@ -35,11 +35,11 @@ class UIPartsLeftTabListController
         // Async call: UnityEngine.Physics2D.Raycast x1
         // Async call: UnityEngine.RaycastHit2D.get_collider x2
         // Async call: UnityEngine.Touch.get_position x1
-        // Generated implementations: 2, 2248 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -49,7 +49,7 @@ class UIPartsLeftTabListController
 
     private UIPartsLeftTabListCellBase.ViewData GetMainCellViewData(UIPartsLeftTabListCellBase.ViewData viewData)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -62,12 +62,13 @@ class UIPartsLeftTabListController
         if (x21 == 0) goto B7;
         UnresolvedCall();
         if (x0 == 0) goto B7;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
 
-    B6:
+    B10:
         return Result();
 
     B7:
@@ -84,19 +85,14 @@ class UIPartsLeftTabListController
 
     B2:
         if (x19 == 0) goto B4;
-        if (w8 == 0) goto B5;
-
-    B4:
-        return Result();
-
-    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
@@ -107,6 +103,8 @@ class UIPartsLeftTabListController
     B13:
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+
+    B4:
         return Result();
 
     B15:
@@ -115,7 +113,7 @@ class UIPartsLeftTabListController
 
     public void HideSubTabList()
     {
-        // Generated implementations: 3, 168 bytes total.
+        // Generated implementations: 3, 160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -153,35 +151,45 @@ class UIPartsLeftTabListController
         return;
 
     B9:
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B44;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
 
-    B36:
+    B44:
+        if (x8 == 0) goto B35;
+        if (x9 == 0) goto B35;
+        // cmp w10, #1
+        if (ArmCondition.LT) goto B50;
+
+    B48:
+        if (x11 == 0) goto B35;
+        if (ArmCondition.NE) goto B48;
+
+    B50:
         if (x0 == 0) goto B35;
-        UI.UIPartsLeftTabList.SetDisplayingSubTab(/* … */);
-        if (x0 == 0) goto B35;
-        UI.UIPartsLeftTabListBase.Refresh(/* … */);
+        FixedSizeReuseScroller.Refresh(/* … */);
         if (x0 == 0) goto B35;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B40;
+        if (x0 == 0) goto B53;
         // cmp x9, x8
         // cmp x9, x8
         UnresolvedCall();
-        if (x0 != 0) goto B41;
+        if (x8 != 0) goto B54;
         goto B35;
 
-    B40:
+    B53:
         UnresolvedCall();
-        if (x0 == 0) goto B35;
+        if (x8 == 0) goto B35;
 
-    B41:
-        _ = UI.UIPartsLeftTabList.BackPanelSize;
+    B54:
+        if (x0 == 0) goto B35;
+        _ = UnityEngine.RectTransform.rect;
         if (x0 == 0) goto B35;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x22 == 0) goto B35;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
+        if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
-        _ = UI.UIPartsLeftTabList.BackPanelSize;
+        _ = UnityEngine.RectTransform.rect;
         if (x0 == 0) goto B35;
         _ = UnityEngine.RectTransform.rect;
         if (x0 == 0) goto B35;
@@ -241,13 +249,13 @@ class UIPartsLeftTabListController
         if (ArmCondition.NE) goto B21;
         _ = UnityEngine.RectTransform.anchoredPosition;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B21;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B21;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B18;
-        goto B21;
+        goto B26;
 
     B15:
         if (x0 == 0) goto B21;
@@ -257,9 +265,9 @@ class UIPartsLeftTabListController
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        if (x0 == 0) goto B21;
 
-    B18:
+    B26:
+        if (x0 == 0) goto B21;
         UI.CustomButton.SetActive(/* … */);
         if (x0 == 0) goto B21;
         _ = UnityEngine.Component.gameObject;
@@ -294,7 +302,7 @@ class UIPartsLeftTabListController
         if (x22 == 0) goto B12;
         CallIndirect(x9);
         UI.UIPartsLeftTabListController.OnSelect(/* … */);
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B15;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B11;
 
@@ -307,7 +315,7 @@ class UIPartsLeftTabListController
         if (x20 == 0) goto B12;
         TailCall(Unresolved);
 
-    B10:
+    B15:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
@@ -348,7 +356,7 @@ class UIPartsLeftTabListController
 
     B7:
         if (x20 == 0) goto B14;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
@@ -379,16 +387,17 @@ class UIPartsLeftTabListController
         if (w8 == 0) goto B6;
         if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        goto B14;
+        goto B16;
 
     B6:
         if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
-    B14:
+    B16:
         UnresolvedCall();
+        if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
-        UI.UIPartsLeftTabListBase.Refresh(/* … */);
+        FixedSizeReuseScroller.Refresh(/* … */);
         if (x8 == 0) goto B12;
         CallIndirect(x9);
 
@@ -410,10 +419,12 @@ class UIPartsLeftTabListController
 
     public void RefreshAllItem()
     {
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        UI.UIPartsLeftTabListBase.Refresh(/* … */);
+        FixedSizeReuseScroller.Refresh(/* … */);
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.UI.UIPartsLeftTabListBase.Refresh);
+        TailCall(Sekai.FixedSizeReuseScroller.Refresh);
 
     B5:
         UnresolvedCall();
@@ -470,8 +481,8 @@ class UIPartsLeftTabListController
 
     private void SetupSubTabList(UIPartsLeftTabListCellBase.ViewData data, bool showSubTabList = true)
     {
-        // Generated implementations: 4, 364 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B34;
+        // Generated implementations: 4, 360 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -483,39 +494,44 @@ class UIPartsLeftTabListController
         UnresolvedCall();
         UnresolvedCall();
 
-    B34:
+    B39:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B33;
+        if (x22 == 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 == 0) goto B33;
-        if (w8 != 0) goto B9;
+        if (x1 == 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B32;
+        if ((w0 & (1UL << 0)) != 0) goto B55;
 
-    B9:
+    B43:
         UnresolvedCall();
         if (x8 == 0) goto B33;
-        if (w8 == 0) goto B18;
-        if (w8 != 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
+        if (w8 == 0) goto B48;
+        if (x1 != 0) goto B50;
+        goto B14;
+
+    B48:
+        UnresolvedCall();
+        if (x1 != 0) goto B50;
+
+    B14:
+        if (w9 != 0) goto B49;
         UnresolvedCall();
 
-    B13:
-        if (x24 != 0) goto B17;
-        if (w9 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
+    B49:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B50:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -536,13 +552,14 @@ class UIPartsLeftTabListController
         UnresolvedCall();
         if (x8 == 0) goto B33;
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B33;
+        if (x22 == 0) goto B33;
         CallIndirect(x9);
+        if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
-        UI.UIPartsLeftTabListBase.Refresh(/* … */);
-        if (w26 == 0) goto B28;
+        FixedSizeReuseScroller.Refresh(/* … */);
+        if (w20 == 0) goto B28;
         UI.UIPartsLeftTabListController.ShowSubTabList(/* … */);
-        goto B32;
+        goto B55;
 
     B28:
         UI.UIPartsLeftTabListController.OnSelectSub(/* … */);
@@ -553,7 +570,7 @@ class UIPartsLeftTabListController
         if (x0 == 0) goto B33;
         UnityEngine.GameObject.SetActive(/* … */);
 
-    B32:
+    B55:
         return;
 
     B33:
@@ -562,7 +579,7 @@ class UIPartsLeftTabListController
 
     private void ShowSubTabList()
     {
-        // Generated implementations: 4, 252 bytes total.
+        // Generated implementations: 4, 276 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -588,25 +605,26 @@ class UIPartsLeftTabListController
         UnresolvedCall();
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
-        goto B29;
+        if ((w0 & (1UL << 0)) == 0) goto B37;
+        goto B46;
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B29;
+        if ((w0 & (1UL << 0)) != 0) goto B46;
 
-    B7:
-        if (w8 == 0) goto B12;
+    B37:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B30;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B11:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -616,27 +634,29 @@ class UIPartsLeftTabListController
     B12:
         if (x0 == 0) goto B30;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B40;
         // cmp x9, x8
         // cmp x9, x8
         UnresolvedCall();
-        if (x0 != 0) goto B33;
+        if (x8 != 0) goto B41;
         goto B30;
 
-    B32:
+    B40:
         UnresolvedCall();
-        if (x0 == 0) goto B30;
+        if (x8 == 0) goto B30;
 
-    B33:
-        _ = UI.UIPartsLeftTabList.BackPanelSize;
+    B41:
+        if (x0 == 0) goto B30;
+        _ = UnityEngine.RectTransform.rect;
         if (x0 == 0) goto B30;
         _ = UnityEngine.RectTransform.rect;
         if (x0 == 0) goto B30;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x22 == 0) goto B30;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
+        if (x8 == 0) goto B30;
         if (x0 == 0) goto B30;
-        _ = UI.UIPartsLeftTabList.BackPanelSize;
+        _ = UnityEngine.RectTransform.rect;
         if (x0 == 0) goto B30;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B26;
@@ -662,7 +682,7 @@ class UIPartsLeftTabListController
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         UnresolvedCall();
 
-    B29:
+    B46:
         return;
 
     B30:

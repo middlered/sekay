@@ -11,10 +11,10 @@ class LruAssetCache
     public static void InitializeAll()
     {
         if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B20;
 
-    B2:
-        if (w8 == 0) goto B12;
+    B17:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B3:
         if (w8 == 0) goto B13;
@@ -26,13 +26,13 @@ class LruAssetCache
     B6:
         UnresolvedCall();
         CallConstructor<LruAssetCacheDownload<object>>(/* … */);
-        if (w8 == 0) goto B14;
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
 
-    B8:
+    B7:
         if (w8 == 0) goto B16;
 
-    B9:
+    B19:
         TailCall(Unresolved);
 
     B10:
@@ -41,11 +41,11 @@ class LruAssetCache
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B17;
 
-    B11:
+    B20:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B12:
         UnresolvedCall();
@@ -55,17 +55,17 @@ class LruAssetCache
         UnresolvedCall();
         goto B4;
 
-    B14:
+    B21:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
 
     B15:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B19;
 
     B16:
         UnresolvedCall();
-        goto B9;
+        goto B19;
     }
 
     public static LruAssetCacheGeneral<Object> get_MusicJacket()
@@ -91,10 +91,10 @@ class LruAssetCache
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         TailCall(Unresolved);
     }
 

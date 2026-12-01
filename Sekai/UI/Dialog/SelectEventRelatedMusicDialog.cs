@@ -10,7 +10,7 @@ class SelectEventRelatedMusicDialog
 
     private IEnumerator ForBackKey()
     {
-        // Generated implementations: 6, 448 bytes total.
+        // Generated implementations: 6, 452 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -23,10 +23,10 @@ class SelectEventRelatedMusicDialog
 
     private void OnClickCell(int musicId)
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         CallIndirect(x9);
         return;
     }

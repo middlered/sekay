@@ -29,10 +29,10 @@ class CustomFixtureBondsHonorBuilder
         // Async call: UnityEngine.Renderer.get_materials x1
         // Async call: UnityEngine.Renderer.set_materials x1
         // Generated implementations: 2, 2192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -96,16 +96,16 @@ class ScreenLayerMysekaiHomeView
 
     private void OnDisable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B4:
@@ -114,16 +114,16 @@ class ScreenLayerMysekaiHomeView
 
     private void OnEnable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B4:
@@ -141,11 +141,12 @@ class ScreenLayerMysekaiHomeView
         if (ArmCondition.LO) goto B14;
         // cmp x9, x8
         if (ArmCondition.NE) goto B14;
-        if (w8 == 0) goto B9;
-        if (w8 != 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B8:
+    B18:
         UnresolvedCall();
 
     B9:
@@ -182,28 +183,28 @@ class ScreenLayerMysekaiHomeView
 
     public void ReviewStatusChanged()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.HeaderMenu.HeaderMenuView.ReviewStatusChanged);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetOnClickBackButton(Action onClickBackButton)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiMenuUIContent.SetOnClickBackButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetOnClickEndBirthdayPartyButton(Action action)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiCustomButton.RemoveAllAndAddListener);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -318,10 +319,10 @@ class ScreenLayerMysekaiHomeView
 
     public void SetUpEditModeButton(bool isActive, Action onClick)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiHomeSiteEditButton.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -346,15 +347,14 @@ class ScreenLayerMysekaiHomeView
 
     B7:
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B25;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
         _ = Mysekai.MysekaiMultiplayController.SubmitEntryData;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B25;
         goto B12;
 
-    B11:
-        // cmp w8, #0
+    B25:
 
     B12:
         if (x0 == 0) goto B24;
@@ -416,11 +416,12 @@ class ScreenLayerMysekaiHomeView
 
     public void ShowUI(bool isOwner)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
 
-    B2:
-        if (w8 == 0) goto B12;
+    B20:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
 
     B3:
         _ = Mysekai.MysekaiMenuUIContent.TutorialEnableEdit;
@@ -436,13 +437,14 @@ class ScreenLayerMysekaiHomeView
         if (x0 == 0) goto B18;
         TailCall(Sekai.Mysekai.MysekaiCustomButton.SetActive);
 
-    B10:
+    B21:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
 
-    B11:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B3;
 
     B12:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -502,19 +504,19 @@ class ScreenLayerMysekaiHomeView
 
     public MysekaiCustomButton get_EditButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MysekaiCustomButton get_MapButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -171,10 +171,10 @@ class SEBehaviour
     B6:
         if (w8 == 0) goto B16;
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B9:
+    B19:
         TailCall(CP.LogUtility.LogError);
 
     B10:

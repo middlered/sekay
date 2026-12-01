@@ -16,7 +16,7 @@ class MaterialExchangeMeansCostsData
 
     public static MaterialExchangeMeansCostsData[] CreateMeansCostsDataArray(MasterMaterialExchangeSummary exchangeSummary, MasterMaterialExchange materialExchange)
     {
-        // Generated implementations: 3, 392 bytes total.
+        // Generated implementations: 3, 388 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -115,12 +115,12 @@ class MaterialExchangeMeansCostsData
     B23:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B27:
+    B63:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -192,26 +192,26 @@ class MaterialExchangeMeansCostsData
     B50:
         UnresolvedCall();
         UnresolvedCall();
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
 
-    B59:
+    B64:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B62;
+        if (ArmCondition.NE) goto B67;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B39;
         UnresolvedCall();
 
-    B62:
+    B67:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

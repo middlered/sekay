@@ -78,7 +78,7 @@ class MysekaiBGMRecordPlayer
 
     public UniTask PlayRecordAsync(CancellationToken token)
     {
-        // Async MoveNext: 1932 bytes, 112 blocks, 52 conditional branches.
+        // Async MoveNext: 1856 bytes, 109 blocks, 47 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.CrossFadeInFixedTimeAsync x1
         // Async call: System.Enum.ToString x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
@@ -86,11 +86,11 @@ class MysekaiBGMRecordPlayer
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 2, 1944 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1868 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -149,13 +149,13 @@ class MysekaiBGMRecordPlayer
 
     public void Setup(Action onPlayBgm, Action onStopBgm)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -174,18 +174,18 @@ class MysekaiBGMRecordPlayer
 
     public UniTask SlideInAsync()
     {
-        // Async MoveNext: 1204 bytes, 70 blocks, 31 conditional branches.
+        // Async MoveNext: 1160 bytes, 67 blocks, 28 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.CrossFadeInFixedTimeAsync x1
         // Async call: System.Enum.ToString x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1216 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -195,7 +195,7 @@ class MysekaiBGMRecordPlayer
 
     public UniTask SlideOutAsync(CancellationToken token)
     {
-        // Async MoveNext: 1932 bytes, 112 blocks, 52 conditional branches.
+        // Async MoveNext: 1856 bytes, 109 blocks, 47 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.CrossFadeInFixedTimeAsync x1
         // Async call: System.Enum.ToString x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
@@ -203,11 +203,11 @@ class MysekaiBGMRecordPlayer
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 2, 1944 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1868 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -218,7 +218,7 @@ class MysekaiBGMRecordPlayer
 
     public UniTask StopRecordAsync(CancellationToken token)
     {
-        // Async MoveNext: 1932 bytes, 112 blocks, 52 conditional branches.
+        // Async MoveNext: 1856 bytes, 109 blocks, 47 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.CrossFadeInFixedTimeAsync x1
         // Async call: System.Enum.ToString x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
@@ -226,11 +226,11 @@ class MysekaiBGMRecordPlayer
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 2, 1944 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1868 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

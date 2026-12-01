@@ -25,10 +25,10 @@ class StampCell
 
     public void Setup(StampCell.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B18;
@@ -37,10 +37,10 @@ class StampCell
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         _ = MasterStampModel.AssetBundleName;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B9:
+    B24:
         AssetBundleNames.GetStampBundleName(/* … */);
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;

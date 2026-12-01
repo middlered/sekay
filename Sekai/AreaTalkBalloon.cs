@@ -183,10 +183,10 @@ class AreaTalkBalloon
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B15:
+    B24:
         CP.LogUtility.LogError(/* … */);
         if (x19 == 0) goto B22;
         _ = UnityEngine.Transform.localPosition;
@@ -214,17 +214,25 @@ class AreaTalkBalloon
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B14;
 
-    B4:
-        if (x20 == 0) goto B8;
+    B11:
+        if (x0 != 0) goto B15;
+        goto B8;
+
+    B13:
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = UnityEngine.Component.transform;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+
+    B14:
+        UnresolvedCall();
+        if (x21 == 0) goto B8;
+
+    B15:
         UnityEngine.Transform.set_localScale(/* … */);
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
@@ -250,10 +258,10 @@ class AreaTalkBalloon
         TailCall(DG.Tweening.ShortcutExtensions46.DOFade);
 
     B2:
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -264,10 +272,10 @@ class AreaTalkBalloon
         TailCall(DG.Tweening.ShortcutExtensions46.DOFade);
 
     B2:
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -318,10 +326,10 @@ class AreaTalkBalloon
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B15:
+    B23:
         CP.LogUtility.LogError(/* … */);
 
     B16:
@@ -410,7 +418,8 @@ class AreaTalkBalloon
     private void KillTween()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         TailCall(DG.Tweening.TweenExtensions.Kill);
 
     B3:
@@ -419,12 +428,13 @@ class AreaTalkBalloon
 
     private void LateUpdate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B8;
+    B19:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -518,7 +528,7 @@ class AreaTalkBalloon
 
     private IEnumerator PlayCore(string talkText, string voiceId, Action<AreaTalkBalloon> onFinish)
     {
-        // Generated implementations: 6, 968 bytes total.
+        // Generated implementations: 6, 976 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -558,15 +568,44 @@ class AreaTalkBalloon
         System.String.Split(/* … */);
         if (x0 == 0) goto B37;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B42;
         if (w1 == 0) goto B38;
         if (x8 == 0) goto B37;
         // cmp w1, #1
-        if (ArmCondition.LS) goto B38;
+        if (ArmCondition.EQ) goto B38;
         if (x9 == 0) goto B37;
         // cmp w8, w9
-        // cmp w8, #5
-        if (ArmCondition.LS) goto B26;
+        // cmp w8, #2
+        if (ArmCondition.LE) goto B45;
+
+    B41:
+        // cmp w9, #2
+        if (ArmCondition.HS) goto B46;
+        AreaTalkBalloon.SetupCryBalloon(/* … */);
+        goto B31;
+
+    B42:
+        if (w1 == 0) goto B38;
+        if (x8 == 0) goto B37;
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B41;
+
+    B45:
+        // cmp w9, #2
+        if (ArmCondition.HS) goto B48;
+        AreaTalkBalloon.SetupAnnounceBalloon(/* … */);
+        goto B31;
+
+    B46:
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B15;
+        AreaTalkBalloon.SetupThinkingBalloon(/* … */);
+        goto B31;
+
+    B48:
+        if (w8 != 0) goto B15;
+        AreaTalkBalloon.SetupCommonBalloon(/* … */);
+        goto B31;
 
     B15:
         UnresolvedCall();
@@ -584,28 +623,11 @@ class AreaTalkBalloon
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B22:
+    B49:
         CP.LogUtility.LogError(/* … */);
-        goto B31;
-
-    B23:
-        if (w1 == 0) goto B38;
-        if (x8 == 0) goto B37;
-        // cmp w8, #5
-        if (ArmCondition.HI) goto B15;
-
-    B26:
-        TailJumpIndirect(x10);
-        AreaTalkBalloon.SetupAnnounceBalloon(/* … */);
-        goto B31;
-        AreaTalkBalloon.SetupCryBalloon(/* … */);
-        goto B31;
-        AreaTalkBalloon.SetupCommonBalloon(/* … */);
-        goto B31;
-        AreaTalkBalloon.SetupThinkingBalloon(/* … */);
 
     B31:
         AreaTalkBalloon.PlayDependMapClockCore(/* … */);
@@ -636,7 +658,7 @@ class AreaTalkBalloon
 
     private IEnumerator PlayDependMapClockCore(AreaClock areaClock, float durationTick, string talkText, string voiceId, bool cutFadeIn, Action<AreaTalkBalloon> onFinish)
     {
-        // Generated implementations: 6, 964 bytes total.
+        // Generated implementations: 6, 972 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -797,10 +819,10 @@ class AreaTalkBalloon
 
     private void StartShowWords(string talkText)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         if (x0 == 0) goto B7;
         CallIndirect(x9);
@@ -827,11 +849,11 @@ class AreaTalkBalloon
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B6;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B3:
-        if (x20 == 0) goto B6;
+    B9:
+        if (x0 == 0) goto B6;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B6;
@@ -853,7 +875,6 @@ class AreaTalkBalloon
         if (x0 == 0) goto B18;
         // cmp x8, #2
         if (ArmCondition.NE) goto B10;
-        if (w20 == 0) goto B19;
         if (x8 == 0) goto B18;
         // cmp w20, #1
         if (ArmCondition.LS) goto B19;

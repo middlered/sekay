@@ -36,10 +36,10 @@ class CustomProfileShapeCell
 
     public void Setup(CustomProfileShapeCell.ViewData viewData, TweenRotation masterBadgeTween)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Inequality(/* … */);

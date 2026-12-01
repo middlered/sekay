@@ -34,7 +34,7 @@ class TutorialSlideDialog
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B13;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -50,7 +50,7 @@ class TutorialSlideDialog
 
     private IEnumerator Load()
     {
-        // Generated implementations: 6, 1588 bytes total.
+        // Generated implementations: 6, 1580 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -63,10 +63,10 @@ class TutorialSlideDialog
 
     protected override void OnClickCancel()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.PageChanger.Prev);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -236,7 +236,7 @@ class TutorialSlideDialog
 
     public void Setup(string assetBundleName, Action callback)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

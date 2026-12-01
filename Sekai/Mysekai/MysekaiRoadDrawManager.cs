@@ -37,12 +37,12 @@ class MysekaiRoadDrawManager
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -108,12 +108,12 @@ class MysekaiRoadDrawManager
     B6:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -185,12 +185,12 @@ class MysekaiRoadDrawManager
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -396,7 +396,7 @@ class MysekaiRoadDrawManager
 
     private UniTask LoadMaterial(bool useAssetBundle, CancellationToken ct)
     {
-        // Async MoveNext: 2016 bytes, 117 blocks, 43 conditional branches.
+        // Async MoveNext: 2020 bytes, 117 blocks, 43 conditional branches.
         // Async call: Cysharp.Threading.Tasks.TimeoutController..ctor x1
         // Async call: Cysharp.Threading.Tasks.TimeoutController.Timeout x1
         // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsset_Old<object> x1
@@ -409,11 +409,11 @@ class MysekaiRoadDrawManager
         // Async call: UnityEngine.Object.op_Equality x3
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Resources.Load<object> x2
-        // Generated implementations: 2, 2028 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2032 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -448,12 +448,12 @@ class MysekaiRoadDrawManager
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -519,12 +519,12 @@ class MysekaiRoadDrawManager
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -581,12 +581,12 @@ class MysekaiRoadDrawManager
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -656,19 +656,17 @@ class MysekaiRoadDrawManager
         if ((w8 & (1UL << 0)) == 0) goto B19;
 
     B5:
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B29;
 
-    B6:
+    B27:
         if ((w8 & (1UL << 0)) != 0) goto B8;
-
-    B7:
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B10:
+    B28:
         TailCall(CP.LogUtility.LogError);
 
     B11:
@@ -704,12 +702,11 @@ class MysekaiRoadDrawManager
 
     B19:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B27;
 
-    B20:
+    B29:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
+        goto B27;
 
     B22:
         UnresolvedCall();
@@ -761,12 +758,12 @@ class MysekaiRoadDrawManager
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -810,16 +807,16 @@ class MysekaiRoadDrawManager
 
     public UniTask Setup(bool useAssetBundle = true, CancellationToken ct)
     {
-        // Async MoveNext: 1544 bytes, 85 blocks, 37 conditional branches.
+        // Async MoveNext: 1484 bytes, 82 blocks, 34 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Mysekai.MysekaiMaterialBuilder..ctor x1
         // Async call: System.String.Format x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1556 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1496 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -58,12 +58,12 @@ class Api
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B7;
-        goto B12;
+        goto B19;
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B19;
 
     B7:
         UnresolvedCall();
@@ -73,19 +73,19 @@ class Api
         UnresolvedCall();
         if (x0 == 0) goto B14;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B11:
+    B18:
         UnityEngine.Object.DontDestroyOnLoad(/* … */);
 
-    B12:
+    B19:
         UnresolvedCall();
         CallConstructor<GetSystemAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B14;
+        if (x22 == 0) goto B14;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 

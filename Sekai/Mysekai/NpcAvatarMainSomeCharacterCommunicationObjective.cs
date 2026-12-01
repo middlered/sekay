@@ -26,10 +26,10 @@ class NpcAvatarMainSomeCharacterCommunicationObjective
         // Async call: Sekai.Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.ExecuteAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.HasNearCharacter x1
         // Generated implementations: 2, 1208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

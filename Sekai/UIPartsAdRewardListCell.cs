@@ -10,18 +10,18 @@ class UIPartsAdRewardListCell
 
     private void DisplayAd()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x22 == 0) goto B4;
         AdRewardManager.DisplayAd(/* … */);
         return;
 
@@ -46,7 +46,7 @@ class UIPartsAdRewardListCell
 
     protected UniTask<Sprite> LoadAsset(string assetBundleName, string fileName)
     {
-        // Async MoveNext: 1236 bytes, 74 blocks, 22 conditional branches.
+        // Async MoveNext: 1232 bytes, 74 blocks, 22 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
@@ -54,17 +54,17 @@ class UIPartsAdRewardListCell
         // Async call: Sekai.AssetManager.LoadAssetBundle x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1468 bytes total.
+        // Generated implementations: 3, 1464 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -100,14 +100,14 @@ class UIPartsAdRewardListCell
         if (x0 == 0) goto B24;
         // cmp w21, w8
         if (ArmCondition.GE) goto B16;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B9:
+    B25:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B24;
+        if (x21 == 0) goto B24;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B19;
         if ((w8 & (1UL << 0)) == 0) goto B20;
@@ -218,10 +218,10 @@ class UIPartsAdRewardListCell
 
     private void OnFinishedCompletedReward()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -235,7 +235,7 @@ class UIPartsAdRewardListCell
 
     public void RefleshDisplay()
     {
-        // Async MoveNext: 4580 bytes, 294 blocks, 91 conditional branches.
+        // Async MoveNext: 4584 bytes, 294 blocks, 91 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Sekai.AdRewardManager.CheckDailyLimit x1
         // Async call: Sekai.AdRewardManager.GetDailyCount x1
@@ -259,11 +259,11 @@ class UIPartsAdRewardListCell
         // Async call: UnityEngine.Sprite.get_texture x2
         // Async call: UnityEngine.UI.Image.set_sprite x3
         // Async call: UnityEngine.UI.Selectable.set_interactable x2
-        // Generated implementations: 2, 4592 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4596 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -282,10 +282,10 @@ class UIPartsAdRewardListCell
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
         // Generated implementations: 2, 352 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -353,7 +353,7 @@ class UIPartsAdRewardListCell
         System.String.op_Equality(/* … */);
         // cmp w0, #0
         UnresolvedCall();
-        // cmp w19, w8
+        // cmp w24, w8
         if (ArmCondition.LT) goto B14;
         goto B52;
 
@@ -419,7 +419,7 @@ class UIPartsAdRewardListCell
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B36;
         UnresolvedCall();
-        // cmp w19, w8
+        // cmp w24, w8
         if (ArmCondition.LT) goto B42;
         goto B52;
 
@@ -431,7 +431,7 @@ class UIPartsAdRewardListCell
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
-        // cmp w19, w8
+        // cmp w24, w8
         if (ArmCondition.LT) goto B48;
 
     B52:
@@ -462,10 +462,10 @@ class UIPartsAdRewardListCell
         ScreenManager.CreateChainDialogPlayer(/* … */);
         if (w19 != 0) goto B36;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (w8 != 0) goto B66;
+        if (w9 != 0) goto B98;
         UnresolvedCall();
 
-    B66:
+    B98:
         UIUtility.ShowRewardDialog(/* … */);
         if (w24 != 0) goto B36;
         // cmp w8, #1
@@ -485,7 +485,8 @@ class UIPartsAdRewardListCell
         if (x0 == 0) goto B36;
         MasterDataManager.GetMasterAdReward(/* … */);
         if (x0 == 0) goto B36;
-        if (w8 == 0) goto B82;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B82;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
         AdRewardManager.CheckDailyLimit(/* … */);

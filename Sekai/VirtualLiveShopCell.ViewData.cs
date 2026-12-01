@@ -26,7 +26,7 @@ class VirtualLiveShopCell.ViewData
         UnresolvedCall();
         if (x22 == 0) goto B35;
         System.String.op_Equality(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
@@ -64,9 +64,9 @@ class VirtualLiveShopCell.ViewData
         if ((w8 & (1UL << 0)) == 0) goto B27;
 
     B22:
-        if (w8 == 0) goto B28;
+        if (w8 == 0) goto B40;
 
-    B23:
+    B39:
         CP.LogUtility.LogError(/* … */);
 
     B24:
@@ -85,11 +85,11 @@ class VirtualLiveShopCell.ViewData
 
     B27:
         UnresolvedCall();
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B39;
 
-    B28:
+    B40:
         UnresolvedCall();
-        goto B23;
+        goto B39;
 
     B29:
         if (x8 == 0) goto B35;

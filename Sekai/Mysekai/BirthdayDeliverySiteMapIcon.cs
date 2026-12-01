@@ -5,10 +5,14 @@ class BirthdayDeliverySiteMapIcon
 {
     public BirthdayDeliverySiteMapIcon()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -105,10 +109,10 @@ class BirthdayDeliverySiteMapIcon
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Component.get_transform x1
         // Generated implementations: 2, 792 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -130,11 +134,11 @@ class BirthdayDeliverySiteMapIcon
     B4:
         if (x21 == 0) goto B9;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B7:
-        if (x22 == 0) goto B9;
+    B12:
+        if (x0 == 0) goto B9;
         UnityEngine.Transform.set_localPosition(/* … */);
         DG.Tweening.ShortcutExtensions.DOLocalMove(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetLoops<object>(/* … */);
@@ -158,10 +162,10 @@ class BirthdayDeliverySiteMapIcon
     B2:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -203,12 +207,12 @@ class BirthdayDeliverySiteMapIcon
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B18;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B22;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B11;
         goto B14;
 
-    B10:
+    B22:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B14;
@@ -233,10 +237,10 @@ class BirthdayDeliverySiteMapIcon
 
     private void SetHereIcon(bool isHere)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -267,12 +271,12 @@ class BirthdayDeliverySiteMapIcon
         CallIndirect(x8);
         if (x21 == 0) goto B18;
         UnityEngine.UI.Image.set_sprite(/* … */);
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B21;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B11;
         goto B13;
 
-    B10:
+    B21:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
@@ -317,13 +321,17 @@ class BirthdayDeliverySiteMapIcon
         UnresolvedCall();
         UnresolvedCall();
         Extensions.CancellationTokenSourceExtensions.SafeCreate(/* … */);
-        if (w8 == 0) goto B6;
-        if (w8 != 0) goto B11;
-        goto B7;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+
+    B33:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+
+    B34:
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B30;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B7:
         _ = Mysekai.Site.SiteManager.Instance;
@@ -334,12 +342,7 @@ class BirthdayDeliverySiteMapIcon
         if (x0 == 0) goto B30;
         MasterDataManager.GetMasterBirthdayPartiesInSession(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B13;
-
-    B11:
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B30;
-        TailCall(UnityEngine.GameObject.SetActive);
+        if (w0 != 0) goto B34;
 
     B13:
         _ = UnityEngine.Component.gameObject;
@@ -375,14 +378,14 @@ class BirthdayDeliverySiteMapIcon
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        if (w8 == 0) goto B28;
+        if (w9 == 0) goto B38;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B29;
 
     B27:
         TailCall(Sekai.Mysekai.BirthdayDeliverySiteMapIcon.SetupSekaiEffect);
 
-    B28:
+    B38:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B27;

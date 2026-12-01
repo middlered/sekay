@@ -10,16 +10,16 @@ class ChallengeLiveScoreResult
 
     public UniTask PlayColorfulPassAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1148 bytes, 81 blocks, 34 conditional branches.
+        // Async MoveNext: 1112 bytes, 78 blocks, 31 conditional branches.
         // Async call: Sekai.ColorfulPassUtility.HasColorfulPass x1
         // Async call: Sekai.LiveResultChallengePointScreen.Play x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 2, 1160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39,10 +39,10 @@ class ChallengeLiveScoreResult
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.Transform.get_localPosition x1
         // Generated implementations: 3, 856 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -53,17 +53,17 @@ class ChallengeLiveScoreResult
 
     public UniTask PlayGaugeCountUpFirst(CancellationToken token)
     {
-        // Async MoveNext: 1684 bytes, 111 blocks, 49 conditional branches.
+        // Async MoveNext: 1620 bytes, 107 blocks, 45 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ChallengeLiveStageGauge.AddCountUp x1
         // Async call: Sekai.ChallengeLiveStageGauge.Countup x1
         // Async call: Sekai.ColorfulPassUtility.GetCurrentColorfulPass x1
         // Async call: Sekai.ColorfulPassUtility.HasColorfulPass x1
-        // Generated implementations: 2, 1696 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1632 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -74,16 +74,16 @@ class ChallengeLiveScoreResult
 
     public UniTask PlayGaugeCountUpForColorfulPass(CancellationToken token)
     {
-        // Async MoveNext: 1116 bytes, 68 blocks, 31 conditional branches.
+        // Async MoveNext: 1060 bytes, 65 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ChallengeLiveStageGauge.AddCountUp x1
         // Async call: Sekai.ColorfulPassUtility.GetCurrentColorfulPass x1
         // Async call: Sekai.ColorfulPassUtility.HasColorfulPass x1
-        // Generated implementations: 2, 1128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -94,14 +94,14 @@ class ChallengeLiveScoreResult
 
     public UniTask PlayStartAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1032 bytes, 60 blocks, 27 conditional branches.
+        // Async MoveNext: 988 bytes, 57 blocks, 24 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.Result.ResultScreenBase.SetActive x1
-        // Generated implementations: 2, 1044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1000 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -136,12 +136,14 @@ class ChallengeLiveScoreResult
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B25;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
         if (x0 != 0) goto B17;
         goto B25;
 
-    B15:
-        if (w8 == 0) goto B18;
+    B27:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         if (x0 == 0) goto B25;
 
     B17:
@@ -215,7 +217,9 @@ class ChallengeLiveScoreResult
     B8:
         if (w8 == 0) goto B13;
         if (x0 != 0) goto B12;
-        goto B14;
+
+    B14:
+        UnresolvedCall();
 
     B11:
         if (x0 == 0) goto B14;
@@ -226,9 +230,7 @@ class ChallengeLiveScoreResult
 
     B13:
         if (x0 != 0) goto B12;
-
-    B14:
-        UnresolvedCall();
+        goto B14;
     }
 
 }

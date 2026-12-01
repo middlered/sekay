@@ -20,10 +20,10 @@ class PlayerAvatarExitHarvestSiteState
         if (x0 == 0) goto B5;
         Mysekai.PlayerStateActionData.SetInterceptFlag(/* … */);
         if (x19 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -41,7 +41,7 @@ class PlayerAvatarExitHarvestSiteState
         // fcmp s0, s1
         if (ArmCondition.MI) goto B3;
         if (x0 == 0) goto B5;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
 
     B3:
         return;

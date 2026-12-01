@@ -5,11 +5,11 @@ class CutInFlags
 {
     static CutInFlags()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         TailCall(Unresolved);
     }
@@ -63,7 +63,6 @@ class CutInFlags
     B10:
         // cmp w19, w9
         if (ArmCondition.HS) goto B27;
-        // cmp w8, #0
         return Result();
 
     B12:
@@ -137,7 +136,6 @@ class CutInFlags
     B9:
         // cmp w9, w19
         if (ArmCondition.LS) goto B26;
-        // cmp w8, #0
         return Result();
 
     B11:
@@ -160,10 +158,10 @@ class CutInFlags
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B21:
+    B28:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -221,10 +219,7 @@ class CutInFlags
 
     B2:
         if (x19 == 0) goto B6;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+        if (w8 == 0) goto B20;
         TailCall(Unresolved);
 
     B6:
@@ -246,6 +241,10 @@ class CutInFlags
 
     B13:
         TailCall(CP.LogUtility.LogError);
+
+    B20:
+        UnresolvedCall();
+        TailCall(Unresolved);
 
     B14:
         UnresolvedCall();
@@ -288,16 +287,16 @@ class CutInFlags
 
     B9:
         if (x9 == 0) goto B16;
-        // cmp w20, w8
+        // cmp x20, x8
         if (ArmCondition.GE) goto B3;
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
         if (x9 == 0) goto B16;
 
-    B13:
-        // cmp w20, w8
+    B19:
+        // cmp x20, x8
         if (ArmCondition.HS) goto B17;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         return Result();
 
     B16:

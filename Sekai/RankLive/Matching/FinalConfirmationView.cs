@@ -10,8 +10,8 @@ class FinalConfirmationView
 
     public void Hide()
     {
-        if (x8 == 0) goto B3;
-        Multiplay.MultiLiveUtility.RemoveStampScreen(/* … */);
+        if (x0 == 0) goto B3;
+        RankLive.Matching.StampOrganizer.Teardown(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B3;
         TailCall(UnityEngine.GameObject.SetActive);
@@ -84,7 +84,7 @@ class FinalConfirmationView
 
     public UniTask ShowAsync(MasterMusicDifficulty masterMusicDifficulty, MasterMusicAll masterMusicAll, MasterMusicVocal masterMusicVocal, RankLivePlayerInfoPayload myInfo, RankLivePlayerInfoPayload opponentInfo, CancellationToken ctx)
     {
-        // Async MoveNext: 1956 bytes, 114 blocks, 35 conditional branches.
+        // Async MoveNext: 1988 bytes, 114 blocks, 35 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x1
         // Async call: Sekai.ApplicationLocalSettings.get_DefaultMusicType x1
@@ -94,8 +94,8 @@ class FinalConfirmationView
         // Async call: Sekai.OriginalMemberButton.RemoveIcon x1
         // Async call: Sekai.OriginalMemberButton.SetIcon x1
         // Async call: Sekai.RankLive.Matching.FinalConfirmationView.UpdatePlayerStatus x2
+        // Async call: Sekai.RankLive.Matching.StampOrganizer.SetLiveMode x1
         // Async call: Sekai.RankLive.Matching.StampOrganizer.SetStampPointData x1
-        // Async call: Sekai.RankLive.Matching.StampOrganizer.SetupStampScreen x1
         // Async call: Sekai.RankMatchUtility.GetAssetFileName x2
         // Async call: Sekai.RankMatchUtility.GetCardCutOutAssetBundleName x2
         // Async call: Sekai.UI.CustomTextMesh.SetText x2
@@ -104,11 +104,11 @@ class FinalConfirmationView
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x3
-        // Generated implementations: 2, 1968 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2000 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -147,20 +147,19 @@ class FinalConfirmationView
 
     public void UpdatePlayerStatus(bool isMine, bool isReady)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w19 & (1UL << 0)) == 0) goto B11;
-        if (w8 != 0) goto B5;
+    B24:
+        // cmp w19, #0
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B5:
-        if (w21 != 0) goto B14;
-
-    B6:
+    B25:
+        // cmp w19, #0
+        if (w21 == 0) goto B14;
         if (x0 == 0) goto B22;
         CallIndirect(x9);
         if (x0 == 0) goto B22;
@@ -169,13 +168,6 @@ class FinalConfirmationView
         CallIndirect(x9);
         if (x0 != 0) goto B18;
         goto B22;
-
-    B11:
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        if (w21 == 0) goto B6;
 
     B14:
         if (x0 == 0) goto B22;
@@ -188,12 +180,12 @@ class FinalConfirmationView
 
     B18:
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if ((w19 & (1UL << 0)) != 0) goto B21;
+        if ((w19 & (1UL << 0)) != 0) goto B27;
         if (x19 == 0) goto B22;
         CallIndirect(x9);
         TailJumpIndirect(x2);
 
-    B21:
+    B27:
         return;
 
     B22:
@@ -208,9 +200,7 @@ class FinalConfirmationView
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-
-    B3:
-        return;
+        goto B25;
 
     B4:
         UnresolvedCall();
@@ -222,34 +212,27 @@ class FinalConfirmationView
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B25;
 
     B6:
         System.Int32.ToString(/* … */);
         if (x21 == 0) goto B19;
         UI.CustomTextMesh.SetText(/* … */);
-        if ((w20 & (1UL << 0)) == 0) goto B11;
-        if (w8 != 0) goto B10;
+        // cmp w20, #0
+        if (w9 != 0) goto B14;
         UnresolvedCall();
-
-    B10:
-        goto B14;
-
-    B11:
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
 
     B14:
         if (x21 == 0) goto B19;
         CallIndirect(x9);
-        if (w20 == 0) goto B3;
+        if (w20 == 0) goto B25;
         if (x0 == 0) goto B19;
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         SoundManager.PlaySEOneShot(/* … */);
+
+    B25:
         return;
 
     B19:
@@ -258,23 +241,19 @@ class FinalConfirmationView
 
     public void UpdateTimerGauge(float ratio)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Image.set_fillAmount);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_InteractableOpenStampButton()
     {
-        if (x8 == 0) goto B4;
-        if (x0 == 0) goto B3;
-        TailCall(Sekai.ScreenLayerStamp.get_InteractableOpenButton);
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.RankLive.Matching.StampOrganizer.get_InteractableOpenButton);
 
-    B3:
-        return Result();
-
-    B4:
+    B6:
         UnresolvedCall();
     }
 
@@ -312,31 +291,10 @@ class FinalConfirmationView
 
     public void set_InteractableOpenStampButton(bool value)
     {
-        if (x21 == 0) goto B9;
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (x0 == 0) goto B11;
+        TailCall(Sekai.RankLive.Matching.StampOrganizer.set_InteractableOpenButton);
 
-    B3:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
-
-    B4:
-        return;
-
-    B5:
-        UnresolvedCall();
-        if (w8 != 0) goto B3;
-
-    B6:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B4;
-
-    B7:
-        if (x0 == 0) goto B9;
-        TailCall(Sekai.ScreenLayerStamp.set_InteractableOpenButton);
-
-    B9:
+    B11:
         UnresolvedCall();
     }
 

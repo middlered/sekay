@@ -68,7 +68,7 @@ class MysekaiTalkOutGameCharacterList
 
     public UniTask SetAsync(Character2DModel[] character2DModelList, CancellationToken token)
     {
-        // Async MoveNext: 2220 bytes, 138 blocks, 58 conditional branches.
+        // Async MoveNext: 2164 bytes, 132 blocks, 52 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.MysekaiTalkOutGameCharacterList.SetCharacterList x1
         // Async call: Sekai.Mysekai.MysekaiTalkOutGameCharacterList.SetupCancellationToken x1
@@ -76,11 +76,11 @@ class MysekaiTalkOutGameCharacterList
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.Transform.set_localScale x2
-        // Generated implementations: 2, 2232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -101,10 +101,10 @@ class MysekaiTalkOutGameCharacterList
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x3
         // Generated implementations: 2, 1512 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -126,10 +126,10 @@ class MysekaiTalkOutGameCharacterList
         // Async call: System.String.Format x2
         // Async call: UnityEngine.GameObject.SetActive x3
         // Generated implementations: 2, 1664 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -142,14 +142,14 @@ class MysekaiTalkOutGameCharacterList
 
     private UniTask SetCharacterList(Character2DModel[] character2DModelList, CancellationToken token)
     {
-        // Async MoveNext: 1252 bytes, 90 blocks, 39 conditional branches.
+        // Async MoveNext: 1220 bytes, 87 blocks, 36 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiTalkOutGameCharacterList.SetCharacterAsync x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1264 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1232 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

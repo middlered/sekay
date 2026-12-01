@@ -80,48 +80,49 @@ class NPCAvatarAITalkData
     B17:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B27;
-        if (w8 == 0) goto B22;
-        if (x22 != 0) goto B26;
+        if (w8 == 0) goto B41;
+        if (x1 != 0) goto B43;
         goto B23;
 
     B21:
         goto B38;
 
-    B22:
+    B41:
         UnresolvedCall();
-        if (x22 != 0) goto B26;
+        if (x1 != 0) goto B43;
 
     B23:
-        if (w9 != 0) goto B25;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B25:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B26:
+    B43:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
 
     B27:
-        if (w8 == 0) goto B30;
+        if (w8 == 0) goto B44;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B39;
         MasterDataManager.GetMysekaiCharacterTalkSomeCharacterTalk(/* … */);
         UnresolvedCall();
 
-    B30:
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+    B44:
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B32:
+    B45:
         UnresolvedCall();
-        if (w8 == 0) goto B35;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B35;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x22 == 0) goto B39;
+        if (x21 == 0) goto B39;
         MasterDataManager.GetMasterMysekaiCharacterTalkPreAction(/* … */);
         UnresolvedCall();
 
@@ -141,7 +142,7 @@ class NPCAvatarAITalkData
 
     public static NPCAvatarAITalkDataPayload ConvertNPCAvatarAITalkDataToNPCAvatarAITalkDataPayload(NPCAvatarAITalkData data, int tweetId)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -166,15 +167,12 @@ class NPCAvatarAITalkData
     B8:
         if (x0 == 0) goto B14;
         _ = Mysekai.FixtureController.IsDisposed;
-        if ((w0 & (1UL << 0)) != 0) goto B15;
+        if ((w0 & (1UL << 0)) != 0) goto B14;
         if (x0 == 0) goto B14;
         _ = Mysekai.FixtureController.UId;
         if (x0 == 0) goto B37;
         CallIndirect(x9);
         goto B15;
-
-    B13:
-        goto B36;
 
     B14:
 
@@ -184,29 +182,32 @@ class NPCAvatarAITalkData
 
     B17:
         if (x22 == 0) goto B21;
-        if (w8 == 0) goto B23;
-        if (x23 != 0) goto B27;
+        if (w8 == 0) goto B40;
+        if (x1 != 0) goto B42;
         goto B24;
+
+    B13:
+        goto B36;
 
     B21:
         UnresolvedCall();
         if (x8 != 0) goto B28;
         goto B29;
 
-    B23:
+    B40:
         UnresolvedCall();
-        if (x23 != 0) goto B27;
+        if (x1 != 0) goto B42;
 
     B24:
-        if (w9 != 0) goto B26;
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
-    B26:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B27:
+    B42:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -978,9 +979,12 @@ class NPCAvatarAITalkData
     {
         if (x0 == 0) goto B3;
         _ = Mysekai.FixtureController.IsDisposed;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) == 0) goto B5;
 
     B3:
+        return Result();
+
+    B5:
         return Result();
     }
 

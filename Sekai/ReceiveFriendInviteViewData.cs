@@ -32,21 +32,18 @@ class ReceiveFriendInviteViewData
     B6:
         UnresolvedCall();
         _ = UserInvitation.InvitationType;
-        if (x8 == 0) goto B10;
-        if (x21 == 0) goto B12;
+        if (x8 == 0) goto B46;
+        if (x22 == 0) goto B47;
         UnresolvedCall();
         CallConstructor<CardThumbnailViewDataBase>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B13;
         goto B42;
 
-    B10:
-        UnresolvedCall();
-        // cmp w8, #3
-        if (ArmCondition.LS) goto B20;
-        goto B15;
+    B46:
+        goto B51;
 
-    B12:
+    B47:
         UnresolvedCall();
         if (x8 == 0) goto B42;
 
@@ -55,12 +52,7 @@ class ReceiveFriendInviteViewData
         if ((w0 & (1UL << 0)) == 0) goto B16;
         UnresolvedCall();
         CallConstructor<PlayerFrameModel>(/* … */);
-        UnresolvedCall();
-        // cmp w8, #3
-        if (ArmCondition.LS) goto B20;
-
-    B15:
-        return Result();
+        goto B50;
 
     B16:
         if (x8 == 0) goto B42;
@@ -68,62 +60,69 @@ class ReceiveFriendInviteViewData
         if (w9 == 0) goto B43;
         UnresolvedCall();
         CallConstructor<PlayerFrameModel>(/* … */);
+
+    B50:
+
+    B51:
         UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B56;
+        if (w8 == 0) goto B31;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B61;
+        if (w8 != 0) goto B54;
+        UnresolvedCall();
+
+    B54:
+        WordingManager.Get(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B60;
+        goto B59;
+
+    B56:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B36;
         // cmp w8, #3
-        if (ArmCondition.HI) goto B15;
-
-    B20:
-        TailJumpIndirect(x10);
-        if (w8 != 0) goto B23;
+        if (ArmCondition.NE) goto B61;
+        if (w8 != 0) goto B58;
         UnresolvedCall();
 
-    B23:
+    B58:
         WordingManager.Get(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B60;
+
+    B59:
         UnresolvedCall();
 
-    B25:
-        goto B41;
-        if (w8 != 0) goto B28;
-        UnresolvedCall();
+    B60:
 
-    B28:
-        WordingManager.Get(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B30;
-        UnresolvedCall();
-
-    B30:
-        goto B41;
-        if (w8 != 0) goto B33;
-        UnresolvedCall();
-
-    B33:
-        WordingManager.Get(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B35;
-        UnresolvedCall();
-
-    B35:
-        goto B41;
-        if (w8 != 0) goto B38;
-        UnresolvedCall();
-
-    B38:
-        WordingManager.Get(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B40;
-        UnresolvedCall();
-
-    B40:
-
-    B41:
+    B61:
         return Result();
+
+    B31:
+        if (w8 != 0) goto B62;
+        UnresolvedCall();
+
+    B62:
+        WordingManager.Get(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B60;
+        goto B59;
+
+    B36:
+        if (w8 != 0) goto B64;
+        UnresolvedCall();
+
+    B64:
+        WordingManager.Get(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B60;
+        goto B59;
 
     B42:
         UnresolvedCall();

@@ -10,7 +10,7 @@ class ScreenShotUtility
 
     public static UniTask<Texture2D> ConvertToTexture2DFromRenderTexture(RenderTexture source)
     {
-        // Async MoveNext: 1364 bytes, 70 blocks, 22 conditional branches.
+        // Async MoveNext: 1360 bytes, 70 blocks, 22 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: UnityEngine.RenderTexture.set_active x2
         // Async call: UnityEngine.Rendering.AsyncGPUReadback.Request x1
@@ -21,17 +21,17 @@ class ScreenShotUtility
         // Async call: UnityEngine.Texture2D.Apply x1
         // Async call: UnityEngine.Texture2D.LoadRawTextureData<__Il2CppFullySharedGenericStructType> x1
         // Async call: UnityEngine.Texture2D.ReadPixels x1
-        // Generated implementations: 2, 1456 bytes total.
+        // Generated implementations: 2, 1452 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -84,7 +84,7 @@ class ScreenShotUtility
 
     public static UniTask<NativeArray<byte>> EncodeToPNGAsync(NativeArray<byte> bytes, uint width, uint height, bool runOnThreadPool = true)
     {
-        // Async MoveNext: 1444 bytes, 75 blocks, 24 conditional branches.
+        // Async MoveNext: 1464 bytes, 75 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToMainThread x2
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToThreadPool x1
         // Async call: System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture x1
@@ -97,10 +97,10 @@ class ScreenShotUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -110,7 +110,7 @@ class ScreenShotUtility
 
     public static UniTask<byte[]> EncodeToPNGAsync(byte[] bytes, uint width, uint height)
     {
-        // Async MoveNext: 904 bytes, 40 blocks, 12 conditional branches.
+        // Async MoveNext: 900 bytes, 40 blocks, 12 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToMainThread x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToThreadPool x1
         // Async call: UnityEngine.Experimental.Rendering.GraphicsFormatUtility.GetGraphicsFormat x1
@@ -121,10 +121,10 @@ class ScreenShotUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -135,7 +135,7 @@ class ScreenShotUtility
 
     public static UniTask<byte[]> ReadbackFromRenderTextureAsync(RenderTexture renderTexture, CancellationToken ct)
     {
-        // Async MoveNext: 2300 bytes, 131 blocks, 46 conditional branches.
+        // Async MoveNext: 2264 bytes, 128 blocks, 43 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToMainThread x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToThreadPool x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -152,17 +152,17 @@ class ScreenShotUtility
         // Async call: UnityEngine.Texture2D..ctor x1
         // Async call: UnityEngine.Texture2D.GetRawTextureData x1
         // Async call: UnityEngine.Texture2D.ReadPixels x1
-        // Generated implementations: 3, 2404 bytes total.
+        // Generated implementations: 3, 2368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -174,7 +174,7 @@ class ScreenShotUtility
 
     public static UniTask<NativeArray<byte>> ReadbackFromRenderTextureNativeAsync(RenderTexture renderTexture, CancellationToken ct)
     {
-        // Async MoveNext: 2092 bytes, 120 blocks, 40 conditional branches.
+        // Async MoveNext: 2056 bytes, 117 blocks, 37 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToMainThread x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToThreadPool x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -189,17 +189,17 @@ class ScreenShotUtility
         // Async call: UnityEngine.Texture2D..ctor x1
         // Async call: UnityEngine.Texture2D.GetRawTextureData<__Il2CppFullySharedGenericStructType> x1
         // Async call: UnityEngine.Texture2D.ReadPixels x1
-        // Generated implementations: 3, 2196 bytes total.
+        // Generated implementations: 3, 2160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -226,39 +226,39 @@ class ScreenShotUtility
         // cmp w21, #1
         if (ArmCondition.LT) goto B13;
         if (x22 == 0) goto B16;
-        goto B8;
+        goto B18;
 
     B7:
         // cmp w23, w20
         if (ArmCondition.EQ) goto B13;
 
-    B8:
-        // fcmp s0, s1
-        if ((w28 & (1UL << 31)) != 0) goto B11;
+    B18:
+        // fcmp s0, s10
+        if ((w27 & (1UL << 31)) != 0) goto B20;
 
-    B9:
+    B19:
         CallIndirect(x9);
-        // fcmp s0, s1
+        // fcmp s0, s10
         // cmp w8, w9
         // cmp w8, #0
         CallIndirect(x9);
-        // cmp w28, w8
+        // cmp w27, w8
         UnityEngine.Texture2D.GetPixel(/* … */);
         UnityEngine.Texture2D.SetPixel(/* … */);
         // cmp w21, w24
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B19;
         goto B7;
 
-    B11:
+    B20:
         CallIndirect(x9);
-        // fcmp s0, s1
+        // fcmp s0, s10
         // cmp w8, w9
         // cmp w8, #0
         CallIndirect(x9);
         UnityEngine.Texture2D.GetPixel(/* … */);
         UnityEngine.Texture2D.SetPixel(/* … */);
         // cmp w21, w24
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B20;
         goto B7;
 
     B13:
@@ -434,7 +434,7 @@ class ScreenShotUtility
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x21 == 0) goto B8;
         TailCall(Sekai.DialogBase.add_OnClose);
 
     B8:
@@ -470,14 +470,14 @@ class ScreenShotUtility
         CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B7;
+        if (x22 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -504,14 +504,14 @@ class ScreenShotUtility
         CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B7;
+        if (x22 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 

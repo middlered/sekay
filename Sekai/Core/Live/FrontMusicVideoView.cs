@@ -79,7 +79,7 @@ class FrontMusicVideoView
     B2:
         if (x8 == 0) goto B8;
         if (x8 == 0) goto B8;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B8;
@@ -312,30 +312,30 @@ class FrontMusicVideoView
         CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B23;
         UnresolvedCall();
-        if ((w20 & (1UL << 0)) != 0) goto B7;
-        if (w8 != 0) goto B6;
+        if ((w20 & (1UL << 0)) != 0) goto B26;
+        if (w9 != 0) goto B6;
         UnresolvedCall();
 
     B6:
 
-    B7:
-        if (x22 == 0) goto B23;
+    B26:
+        if (x0 == 0) goto B23;
         CallIndirect(x9);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
     B10:
         if ((w20 & (1UL << 0)) == 0) goto B14;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
     B13:
-        goto B15;
+        goto B31;
 
     B14:
 
-    B15:
-        if (x22 == 0) goto B23;
+    B31:
+        if (x0 == 0) goto B23;
         CallIndirect(x9);
         if (x0 == 0) goto B18;
         DG.Tweening.TweenExtensions.Kill(/* … */);
@@ -399,7 +399,7 @@ class FrontMusicVideoView
         _ = UnityEngine.Component.transform;
         _ = UnityEngine.Screen.width;
         _ = UnityEngine.Screen.height;
-        if (x21 == 0) goto B24;
+        if (x22 == 0) goto B24;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B24;
         _ = UnityEngine.Renderer.material;

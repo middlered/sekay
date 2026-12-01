@@ -5,7 +5,7 @@ class CharacterArchiveAchieveCell.ViewData
 {
     public ViewData(int characterId, CharacterMissionType missionType)
     {
-        // Generated implementations: 4, 172 bytes total.
+        // Generated implementations: 4, 164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -42,7 +42,8 @@ class CharacterArchiveAchieveCell.ViewData
         if (x23 == 0) goto B28;
         UserDataManager.GetCharacterMission(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         CharacterArchiveMissionUtility.GetCharacterMissions(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -59,15 +60,19 @@ class CharacterArchiveAchieveCell.ViewData
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 == 0) goto B33;
+        if (x1 != 0) goto B13;
+        goto B34;
+
+    B33:
+        UnresolvedCall();
+        if (x1 != 0) goto B13;
+
+    B34:
+        if (w10 != 0) goto B36;
         UnresolvedCall();
 
-    B9:
-        if (x24 != 0) goto B13;
-        if (w9 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -75,21 +80,21 @@ class CharacterArchiveAchieveCell.ViewData
     B13:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B16;
+        if (x8 == 0) goto B38;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 != 0) goto B17;
         goto B28;
 
-    B16:
+    B38:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B28;
 
     B17:
         if (x0 == 0) goto B28;
         MasterDataManager.GetCharacterMissionV2ParameterGroup(/* … */);
-        if (x8 == 0) goto B24;
+        if (x8 == 0) goto B40;
         CharacterArchive.CharacterArchiveAchieveCell.ViewData.CalcTotalExMissionAdditionPoint(/* … */);
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
 
     B20:
         if (x8 == 0) goto B28;
@@ -103,9 +108,9 @@ class CharacterArchiveAchieveCell.ViewData
     B23:
         goto B27;
 
-    B24:
+    B40:
         CharacterArchive.CharacterArchiveAchieveCell.ViewData.CalcTotalExMissionAdditionPoint(/* … */);
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
 
     B25:
         CharacterArchive.CharacterArchiveAchieveCell.ViewData.GetNormalCurrentParamGroup(/* … */);

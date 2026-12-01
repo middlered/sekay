@@ -10,17 +10,17 @@ class HonorMissionDetailDialog
 
     protected override void OnClickOK()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 
     public void SetTransition()
     {
         // Generated implementations: 2, 320 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,7 +31,7 @@ class HonorMissionDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
         if (x8 == 0) goto B17;
         if (x8 == 0) goto B17;
@@ -41,32 +41,32 @@ class HonorMissionDetailDialog
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
     B6:
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B8:
+    B20:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B17;
+        if (x20 == 0) goto B17;
         UI.CustomTextMesh.SetText(/* … */);
 
-    B10:
+    B21:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Unresolved);
 
     B11:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
-        if (w8 != 0) goto B14;
+        if ((w0 & (1UL << 0)) == 0) goto B23;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B14:
+    B22:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B17;
+        if (x20 == 0) goto B17;
         UI.CustomTextMesh.SetText(/* … */);
-        goto B10;
+        goto B21;
 
-    B16:
+    B23:
         return;
 
     B17:
@@ -183,10 +183,10 @@ class HonorMissionDetailDialog
         UnresolvedCall();
 
     B31:
-        if (w8 != 0) goto B33;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B33:
+    B43:
         CP.LogUtility.LogError(/* … */);
         goto B14;
 

@@ -118,20 +118,20 @@ class MatchingView
 
     B42:
         UnresolvedCall();
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
 
-    B46:
+    B51:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B50;
+        if (ArmCondition.NE) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B29;
         goto B36;
 
-    B50:
+    B53:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -186,10 +186,10 @@ class MatchingView
     public void HideSearchView(CancellationToken ctx)
     {
         if (x20 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -204,17 +204,17 @@ class MatchingView
 
     public UniTask ShowAnnounceMusicViewAsync(AnnounceMusicView.ViewData viewData, Action onFinishedAnimation, CancellationToken ctx)
     {
-        // Async MoveNext: 1736 bytes, 110 blocks, 49 conditional branches.
+        // Async MoveNext: 1656 bytes, 104 blocks, 43 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.RankLive.Matching.AnnounceMusicView.SetupViewAsync x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 3, 1892 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1812 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -260,7 +260,7 @@ class MatchingView
 
     public UniTask ShowFixOpponentViewAsync(FixOpponentView.PlayerViewData myPlayerData, FixOpponentView.PlayerViewData opponentPlayerData, Action onFinishedAnimation, CancellationToken ctx)
     {
-        // Async MoveNext: 1856 bytes, 115 blocks, 52 conditional branches.
+        // Async MoveNext: 1776 bytes, 109 blocks, 46 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ClientConfig.RankLive.get_FinalConfirmationTimer x1
         // Async call: Sekai.RankLive.Matching.FixOpponentView.SetupViewAsync x1
@@ -270,11 +270,11 @@ class MatchingView
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.UI.Image.set_fillAmount x1
-        // Generated implementations: 3, 2012 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1932 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -289,10 +289,10 @@ class MatchingView
     public void ShowSearchView(CancellationToken ctx)
     {
         if (x21 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -308,10 +308,10 @@ class MatchingView
 
     public UniTask StepFindOpponentViewAnimation()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.RankLive.Matching.FindOpponentView.ChangeToNextAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -337,16 +337,16 @@ class MatchingView
 
     public void UpdateSearchTime(float deltaTime)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.RankLive.Matching.SearchOpponentView.UpdateView);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private IEnumerable<GameObject> get_AllView()
     {
-        // Generated implementations: 8, 664 bytes total.
+        // Generated implementations: 8, 596 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

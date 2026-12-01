@@ -5,35 +5,46 @@ class FieldCameraStateMachine
 {
     public FieldCameraStateMachine(FieldCamera camera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if (w8 == 0) goto B14;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B11:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B15;
 
-    B6:
+    B12:
         System.Enum.GetValues(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B3;
+
+    B7:
         _ = System.Array.Length;
         CallConstructor<FSM.StateMachine<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Sekai.Mysekai.FieldCameraStateMachine.SetUp);
 
-    B8:
+    B13:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B14:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B12;
+
+    B15:
+        UnresolvedCall();
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B7;
+
+    B3:
         UnresolvedCall();
     }
 
     private void SetUp(FieldCamera camera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -57,7 +68,7 @@ class FieldCameraStateMachine
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -83,7 +94,10 @@ class FieldCameraStateMachine
         CallConstructor<Mysekai.LockAtPlayerCameraState>(/* … */);
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<Mysekai.SiteMoveActionCameraState>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        _ = ClientConfig.Mysekai.FieldCameraConfigAddDistanceRatio;
+        _ = ClientConfig.Mysekai.FieldCameraConfigMoveLookAtRatio;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.HouseEntryCameraState>(/* … */);

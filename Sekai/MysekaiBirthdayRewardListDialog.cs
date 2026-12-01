@@ -37,12 +37,12 @@ class MysekaiBirthdayRewardListDialog
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -108,23 +108,23 @@ class MysekaiBirthdayRewardListDialog
 
     private void SetFocusCell()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
+        if (w9 == 0) goto B38;
 
-    B2:
+    B36:
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         if (x0 != 0) goto B6;
         goto B26;
 
-    B4:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B36;
 
-    B5:
+    B38:
         UnresolvedCall();
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         if (x0 == 0) goto B26;
@@ -135,12 +135,12 @@ class MysekaiBirthdayRewardListDialog
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -224,7 +224,7 @@ class MysekaiBirthdayRewardListDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B26;
         UserDataManager.GetUserBirthdayParty(/* … */);
-        if (x24 == 0) goto B26;
+        if (x28 == 0) goto B26;
         // cmp w8, #1
         if (ArmCondition.LT) goto B25;
 
@@ -232,7 +232,7 @@ class MysekaiBirthdayRewardListDialog
         if (x0 == 0) goto B26;
         _ = UnityEngine.Component.gameObject;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x27 == 0) goto B26;
+        if (x23 == 0) goto B26;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x22 == 0) goto B12;
@@ -242,12 +242,12 @@ class MysekaiBirthdayRewardListDialog
     B12:
 
     B13:
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -256,13 +256,12 @@ class MysekaiBirthdayRewardListDialog
     B18:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B20:
+    B30:
         UnresolvedCall();
         // cmp w20, w26
-        // ccmp w8, #0, #4, le
         if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
@@ -271,7 +270,7 @@ class MysekaiBirthdayRewardListDialog
         UIPartsRewardListCell.CreateCell(/* … */);
         if (x0 == 0) goto B26;
         UnresolvedCall();
-        // cmp w28, w8
+        // cmp w27, w8
         if (ArmCondition.LT) goto B8;
 
     B25:
@@ -284,11 +283,11 @@ class MysekaiBirthdayRewardListDialog
 
     private void SetupRewardResources(UIPartsRewardListCell rankObj, int resourceBoxId, string title, bool isShowGetIcon)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B4;
+    B7:
+        if (x19 == 0) goto B4;
         TailCall(Sekai.UIPartsRewardListCell.CreateCell);
 
     B4:

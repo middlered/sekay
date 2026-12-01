@@ -10,10 +10,10 @@ class LobbyLiveStatusView
 
     private void Awake()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.ParticleSystem.set_playOnAwake);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -80,14 +80,22 @@ class LobbyLiveStatusView
 
     private void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
+        // cmp w8, w0
+        if (ArmCondition.NE) goto B5;
+        goto B6;
+
+    B7:
+        if (w8 == 0) goto B10;
+        StreamingLive.Utility.StreamingLiveUtility.IsActiveLobbyEntranceView(/* … */);
         // cmp w8, w0
         if (ArmCondition.EQ) goto B6;
 
@@ -96,13 +104,6 @@ class LobbyLiveStatusView
 
     B6:
         return;
-
-    B7:
-        if (w8 == 0) goto B10;
-        StreamingLive.Utility.StreamingLiveUtility.IsActiveLobbyEntranceView(/* … */);
-        // cmp w8, w0
-        if (ArmCondition.NE) goto B5;
-        goto B6;
 
     B10:
         UnresolvedCall();
@@ -118,11 +119,11 @@ class LobbyLiveStatusView
     private void UpdateContent()
     {
         if (x0 == 0) goto B11;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B11;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B11;

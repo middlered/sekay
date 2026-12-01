@@ -26,7 +26,7 @@ class HeightFogController
 
     private void LateUpdate()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -78,10 +78,10 @@ class HeightFogController
 
     private void OnDisable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B5;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -112,7 +112,7 @@ class HeightFogController
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B19;
         _ = UnityEngine.MeshFilter.sharedMesh;
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B22;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B10;
 
@@ -124,7 +124,7 @@ class HeightFogController
         if (w0 != 0) goto B12;
         goto B14;
 
-    B9:
+    B22:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B6;
@@ -171,7 +171,7 @@ class HeightFogController
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B13;
         goto B12;
 
     B4:
@@ -186,11 +186,11 @@ class HeightFogController
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B12;
 
-    B6:
-        if (w8 != 0) goto B8;
+    B13:
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B8:
+    B14:
         UnityEngine.Object.FindObjectOfType<object>(/* … */);
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
@@ -207,10 +207,10 @@ class HeightFogController
 
     public void Setup(Camera camera, Transform dirLightTrans)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
@@ -434,7 +434,8 @@ class HeightFogController
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
         UnityEngine.Material.SetFloat(/* … */);
-        if (w9 == 0) goto B10;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B10;
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
         TailCall(UnityEngine.Material.EnableKeyword);
@@ -450,20 +451,21 @@ class HeightFogController
 
     private void UpdateRenderQueue(int queue)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Material.set_renderQueue);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void UpdateShaderParams()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B13;
+    B20:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
         UnityEngine.Material.SetFloat(/* … */);

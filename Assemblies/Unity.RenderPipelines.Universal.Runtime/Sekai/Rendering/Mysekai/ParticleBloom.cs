@@ -106,19 +106,19 @@ class ParticleBloom
 
     public void Cleanup()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        if (w9 == 0) goto B24;
 
-    B2:
+    B22:
         UnityEngine.Rendering.CoreUtils.Destroy(/* … */);
         if (x9 != 0) goto B6;
         goto B19;
 
-    B4:
+    B23:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B22;
 
-    B5:
+    B24:
         UnresolvedCall();
         UnityEngine.Rendering.CoreUtils.Destroy(/* … */);
         if (x9 == 0) goto B19;
@@ -234,15 +234,23 @@ class ParticleBloom
         if (x0 == 0) goto B139;
         CallIndirect(x9);
         // fcmp s0, s1
-        if (w8 == 0) goto B99;
-        if (w8 == 0) goto B100;
+        if ((w8 & (1UL << 0)) != 0) goto B143;
+        UnresolvedCall();
 
-    B6:
+    B143:
+        if (w8 != 0) goto B145;
+        UnresolvedCall();
+
+    B145:
         System.Math.Log(/* … */);
-        if (w8 == 0) goto B101;
-        if (w8 == 0) goto B102;
+        if ((w8 & (1UL << 0)) != 0) goto B147;
+        UnresolvedCall();
 
-    B8:
+    B147:
+        if (w8 != 0) goto B149;
+        UnresolvedCall();
+
+    B149:
         // fcmp s0, s1
         if (x24 == 0) goto B139;
         UnityEngine.Material.set_shaderKeywords(/* … */);
@@ -262,7 +270,7 @@ class ParticleBloom
         if (x8 == 0) goto B139;
         if (x0 == 0) goto B139;
         CallIndirect(x9);
-        // fcmp s0, s3
+        // fcmp s0, s1
         // fcmp s0, #0.0
         if (w8 != 0) goto B20;
         UnresolvedCall();
@@ -291,8 +299,8 @@ class ParticleBloom
         if (x8 == 0) goto B139;
         if (x8 == 0) goto B139;
         if (w9 == 0) goto B140;
-        if (x9 == 0) goto B139;
         if (x8 == 0) goto B139;
+        if (x9 == 0) goto B139;
         if (w10 == 0) goto B140;
         UnityEngine.Rendering.RenderTargetBinding.set_colorRenderTargets(/* … */);
         if (x8 == 0) goto B139;
@@ -304,10 +312,10 @@ class ParticleBloom
         UnityEngine.Rendering.CommandBuffer.SetRenderTarget(/* … */);
         if (x25 == 0) goto B139;
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
-        if (w8 != 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B159;
         UnresolvedCall();
 
-    B47:
+    B159:
         if (w8 != 0) goto B49;
         UnresolvedCall();
 
@@ -315,9 +323,9 @@ class ParticleBloom
         UnityEngine.Rendering.Blitter.BlitTexture(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalInt(/* … */);
         if (x8 == 0) goto B139;
-        // cmp w8, w10
+        // cmp w8, w22
         // cmp w8, #6
-        // cmp w10, #1
+        // cmp w22, #1
         if (x8 == 0) goto B139;
         if (x8 == 0) goto B139;
         if (w9 == 0) goto B140;
@@ -327,60 +335,60 @@ class ParticleBloom
     B55:
         if (x8 == 0) goto B139;
         if (x26 == 0) goto B139;
-        // cmp x19, x9
+        // cmp x28, x9
         if (ArmCondition.HS) goto B140;
-        if (x28 == 0) goto B139;
+        if (x21 == 0) goto B139;
         if (x8 == 0) goto B139;
-        // cmp x19, x9
+        // cmp x28, x9
         if (ArmCondition.HS) goto B140;
-        if (w8 != 0) goto B63;
+        if (w8 != 0) goto B167;
         UnresolvedCall();
 
-    B63:
+    B167:
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
         if (x8 == 0) goto B139;
-        // cmp x19, x9
+        // cmp x28, x9
         if (ArmCondition.HS) goto B140;
-        // cmp x19, x9
+        // cmp x28, x9
         if (ArmCondition.HS) goto B140;
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
         Rendering.Mysekai.MysekaiBlitter.Blit(/* … */);
-        // cmp x22, x19
+        // cmp x22, x28
         if (ArmCondition.NE) goto B55;
 
     B67:
-        if (ArmCondition.MI) goto B89;
+        if (ArmCondition.MI) goto B180;
         if (x10 == 0) goto B139;
         if (x8 == 0) goto B139;
-        // cmp w9, w11
+        // cmp x9, x11
         if (ArmCondition.HS) goto B140;
         if (x11 == 0) goto B139;
-        // cmp x12, x19
+        // cmp x12, x22
         if (ArmCondition.LS) goto B140;
         if (x10 == 0) goto B139;
-        // cmp x12, x19
+        // cmp x12, x22
         if (ArmCondition.LS) goto B140;
-        if (w8 != 0) goto B77;
+        if (w8 != 0) goto B176;
         UnresolvedCall();
 
-    B77:
+    B176:
         UnityEngine.Rendering.RTHandle.op_Implicit(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
         Rendering.Mysekai.MysekaiBlitter.Blit(/* … */);
-        if (w19 == 0) goto B89;
+        if (w22 == 0) goto B180;
         goto B80;
 
-    B79:
+    B177:
         UnityEngine.Rendering.RTHandle.op_Implicit(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
         Rendering.Mysekai.MysekaiBlitter.Blit(/* … */);
-        // cmp x21, #1
-        if (ArmCondition.LE) goto B89;
+        // cmp x22, #3
+        if (ArmCondition.EQ) goto B180;
 
     B80:
         if (x9 == 0) goto B139;
         if (x8 == 0) goto B139;
-        // cmp w21, w10
+        // cmp x10, x11
         if (ArmCondition.HS) goto B140;
         if (x10 == 0) goto B139;
         // cmp x11, x12
@@ -388,11 +396,11 @@ class ParticleBloom
         if (x9 == 0) goto B139;
         // cmp x11, x12
         if (ArmCondition.HS) goto B140;
-        if (w8 != 0) goto B79;
+        if (w8 != 0) goto B177;
         UnresolvedCall();
-        goto B79;
+        goto B177;
 
-    B89:
+    B180:
         if (x8 == 0) goto B139;
         if (x0 == 0) goto B139;
         CallIndirect(x9);
@@ -414,41 +422,25 @@ class ParticleBloom
         // fcmp s0, #0.0
         if (ArmCondition.LE) goto B104;
 
-    B98:
-        goto B105;
-
-    B99:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B100:
-        UnresolvedCall();
-        goto B6;
-
-    B101:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B102:
-        UnresolvedCall();
-        goto B8;
+    B182:
+        goto B183;
 
     B103:
         UnresolvedCall();
         UnityEngine.Rendering.ColorUtils.Luminance(/* … */);
         // fcmp s0, #0.0
-        if (ArmCondition.GT) goto B98;
+        if (ArmCondition.GT) goto B182;
 
     B104:
 
-    B105:
+    B183:
         if (x8 == 0) goto B139;
         if (x0 == 0) goto B139;
         CallIndirect(x9);
-        if (w8 != 0) goto B109;
+        if (w8 != 0) goto B186;
         UnresolvedCall();
 
-    B109:
+    B186:
         UnityEngine.Material.SetVector(/* … */);
         if (x8 == 0) goto B139;
         if (x8 == 0) goto B139;
@@ -460,15 +452,15 @@ class ParticleBloom
         if (x8 == 0) goto B139;
         if (x0 == 0) goto B139;
         CallIndirect(x9);
-        if (w8 != 0) goto B117;
+        if (w8 != 0) goto B189;
         UnresolvedCall();
 
-    B117:
+    B189:
         UnityEngine.Material.SetFloat(/* … */);
         if (x8 == 0) goto B139;
         if (x0 == 0) goto B139;
         CallIndirect(x9);
-        if (w8 == 0) goto B122;
+        if (w9 == 0) goto B192;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B123;
 
@@ -476,7 +468,7 @@ class ParticleBloom
         _ = UnityEngine.Texture2D.blackTexture;
         goto B126;
 
-    B122:
+    B192:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B121;
@@ -500,11 +492,11 @@ class ParticleBloom
 
     B132:
         // fcmp s12, s11
-        if (ArmCondition.LE) goto B135;
+        if (ArmCondition.LE) goto B196;
         if (w8 != 0) goto B137;
         goto B136;
 
-    B135:
+    B196:
         if (w8 != 0) goto B137;
 
     B136:

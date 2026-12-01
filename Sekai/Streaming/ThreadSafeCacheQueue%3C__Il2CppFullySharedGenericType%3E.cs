@@ -22,7 +22,8 @@ class ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>
         if (x0 == 0) goto B7;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
 
     B2:
         System.Threading.Monitor.Exit(/* … */);
@@ -55,7 +56,8 @@ class ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>
         if (ArmCondition.NE) goto B16;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B2;
         goto B3;
 
     B16:
@@ -71,11 +73,12 @@ class ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>
         // cmp w24, #0
         UnresolvedCall();
         if (x23 == 0) goto B9;
-        if ((w24 & (1UL << 31)) != 0) goto B3;
+        if ((w24 & (1UL << 31)) != 0) goto B21;
 
-    B3:
+    B21:
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
 
     B4:
         System.Threading.Monitor.Exit(/* … */);
@@ -107,7 +110,8 @@ class ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>
         if (ArmCondition.NE) goto B18;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B4;
         goto B5;
 
     B18:
@@ -124,7 +128,8 @@ class ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>
         if (x0 == 0) goto B7;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Peek(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
 
     B2:
         System.Threading.Monitor.Exit(/* … */);
@@ -157,7 +162,8 @@ class ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>
         if (ArmCondition.NE) goto B16;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B2;
         goto B3;
 
     B16:
@@ -183,15 +189,16 @@ class ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>
     B4:
         if (x0 == 0) goto B13;
         // cmp w8, #0
-        if (ArmCondition.LE) goto B8;
+        if (ArmCondition.LE) goto B26;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
         UnresolvedCall();
         if ((w9 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         goto B3;
 
-    B8:
-        if (w8 == 0) goto B10;
+    B26:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
 
     B9:
         System.Threading.Monitor.Exit(/* … */);
@@ -224,7 +231,8 @@ class ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>
         if (ArmCondition.NE) goto B23;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B9;
         goto B10;
 
     B23:
@@ -238,7 +246,8 @@ class ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>
     {
         System.Threading.Monitor.Enter(/* … */);
         if (x8 == 0) goto B6;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
 
     B2:
         System.Threading.Monitor.Exit(/* … */);
@@ -259,7 +268,8 @@ class ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>
         if (ArmCondition.NE) goto B11;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B2;
         goto B3;
 
     B11:

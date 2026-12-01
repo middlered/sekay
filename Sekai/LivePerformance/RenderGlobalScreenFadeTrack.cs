@@ -41,20 +41,20 @@ class RenderGlobalScreenFadeTrack
 
     B4:
         UnityEngine.Playables.ScriptPlayable<object>.Create(/* … */);
-        if (x20 == 0) goto B33;
+        if (x20 == 0) goto B29;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B33;
+        if (x21 == 0) goto B29;
         UnresolvedCall();
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B29;
         UnresolvedCall();
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B29;
         UnresolvedCall();
-        if (x20 == 0) goto B33;
+        if (x20 == 0) goto B29;
         UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
         if (x0 == 0) goto B11;
         // cmp w11, w10
@@ -95,9 +95,9 @@ class RenderGlobalScreenFadeTrack
 
     B22:
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B29;
         UnresolvedCall();
-        goto B32;
+        goto B37;
 
     B24:
         UnresolvedCall();
@@ -113,19 +113,19 @@ class RenderGlobalScreenFadeTrack
         UnresolvedCall();
 
     B28:
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B30:
+    B35:
         CP.LogUtility.LogError(/* … */);
-        if (w8 != 0) goto B32;
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B32:
+    B37:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
 
-    B33:
+    B29:
         UnresolvedCall();
     }
 

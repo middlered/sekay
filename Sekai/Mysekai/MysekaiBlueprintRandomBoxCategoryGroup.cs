@@ -10,7 +10,7 @@ class MysekaiBlueprintRandomBoxCategoryGroup
 
     private IEnumerable<MasterMysekaiConvertItemObtainMysekaiBlueprintChoice> GetSurplusBlueprintChoices(int choiceId = 0)
     {
-        // Generated implementations: 2, 68 bytes total.
+        // Generated implementations: 2, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

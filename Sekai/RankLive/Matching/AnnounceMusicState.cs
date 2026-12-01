@@ -81,17 +81,26 @@ class AnnounceMusicState
         CallConstructor<MasterMusicAllModel>(/* … */);
         if (x21 == 0) goto B40;
         _ = MasterMusicAllModel.Id;
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
+        if (w9 == 0) goto B48;
         MusicUtility.GetMasterMusicVocal(/* … */);
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
+        if (w8 == 0) goto B49;
 
-    B16:
+    B46:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B17;
+        goto B40;
+
+    B48:
+        UnresolvedCall();
+        MusicUtility.GetMasterMusicVocal(/* … */);
+        if (w8 != 0) goto B46;
+
+    B49:
+        UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B40;
+
+    B17:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 == 0) goto B40;
         ScreenLayerHeader.HideBackUIScreen(/* … */);
@@ -102,25 +111,13 @@ class AnnounceMusicState
         ScreenLayerRankLiveCellPhone.SetUpFinalConfirm(/* … */);
         if (x8 == 0) goto B40;
         if (x9 == 0) goto B40;
-        if (x9 == 0) goto B40;
         if (x0 == 0) goto B40;
-        RankLive.Matching.FinalConfirmationView.ShowAsync(/* … */);
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        RankLive.Matching.MatchingView.ShowFinalConfirmationView(/* … */);
         if (x8 == 0) goto B40;
         if (x8 == 0) goto B40;
         if (x8 == 0) goto B40;
-        if (x8 == 0) goto B40;
-        if (x22 == 0) goto B40;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B35;
-
-    B33:
         if (x0 == 0) goto B40;
-        UnityEngine.GameObject.SetActive(/* … */);
-        // cmp x23, x8
-        if (ArmCondition.LT) goto B33;
-
-    B35:
+        RankLive.Matching.FinalConfirmationView.SetInteractiveUiActive(/* … */);
         MusicUtility.SafeAddScreenLayerMusicSelectBackground(/* … */);
         if (x8 == 0) goto B40;
         if (x8 == 0) goto B40;
@@ -142,11 +139,8 @@ class AnnounceMusicState
         RankLive.Matching.FinalConfirmationView.set_InteractableOpenStampButton(/* … */);
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B10;
-        if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B10;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.RankLive.Matching.MatchingView.HideAnnounceMusicView);
 
     B10:
         UnresolvedCall();
@@ -156,8 +150,8 @@ class AnnounceMusicState
     {
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B4;
-        if (x8 == 0) goto B4;
-        return;
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.RankLive.Matching.MatchingView.UpdateAnnounceMusicView);
 
     B4:
         UnresolvedCall();

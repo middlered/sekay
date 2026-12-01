@@ -51,7 +51,7 @@ class MultiCostExchangeConfirmData
 
     public bool get_CanExchange()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -96,7 +96,8 @@ class MultiCostExchangeConfirmData
     public int get_EnableMaxExchangeCount()
     {
         _ = MultiCostExchangeConfirmData.MaxExchangeCount;
-        if (w20 == 0) goto B2;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B2;
         // cmp w0, w8
 
     B2:
@@ -115,7 +116,7 @@ class MultiCostExchangeConfirmData
 
     private int get_MaxExchangeCount()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 

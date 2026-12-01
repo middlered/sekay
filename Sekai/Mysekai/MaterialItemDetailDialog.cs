@@ -10,18 +10,18 @@ class MaterialItemDetailDialog
 
     private UniTask OnChangeSite()
     {
-        // Async MoveNext: 1924 bytes, 115 blocks, 50 conditional branches.
+        // Async MoveNext: 1844 bytes, 109 blocks, 44 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.ScreenManager.CloseDialogs x1
         // Async call: Sekai.ScreenManager.HideBackground x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 5, 1976 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 1896 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

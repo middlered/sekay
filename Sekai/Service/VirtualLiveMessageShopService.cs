@@ -5,14 +5,14 @@ class VirtualLiveMessageShopService
 {
     public VirtualLiveMessageShopService()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        CallConstructor<System.Object>(/* … */);
+    B6:
+        CallConstructor<Service.ServiceBase>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;
         MasterDataManager.GetMasterResourceBoxes(/* … */);
@@ -27,7 +27,7 @@ class VirtualLiveMessageShopService
 
     public UniTask<bool> ExecuteAsyncIfNeeded(int virtualLiveId)
     {
-        // Async MoveNext: 1968 bytes, 126 blocks, 48 conditional branches.
+        // Async MoveNext: 1960 bytes, 125 blocks, 47 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -42,17 +42,17 @@ class VirtualLiveMessageShopService
         // Async call: Sekai.UserDataManager.HasUserPaidVirtualLive x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2080 bytes total.
+        // Generated implementations: 3, 2072 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -63,27 +63,27 @@ class VirtualLiveMessageShopService
 
     private MasterResourceBox GetMasterResourceBox(int paidVirtualLiveId)
     {
-        if (x8 == 0) goto B14;
-        // cmp w9, #1
+        if (x10 == 0) goto B14;
+        // cmp w8, #1
         if (ArmCondition.LT) goto B12;
-        goto B4;
+        goto B19;
 
-    B3:
-        // cmp x10, x9
+    B18:
+        // cmp x9, x8
         if (ArmCondition.EQ) goto B12;
 
-    B4:
+    B19:
         if (x0 == 0) goto B14;
         if (x12 == 0) goto B14;
         // cmp w11, #1
-        if (ArmCondition.LT) goto B3;
+        if (ArmCondition.LT) goto B18;
 
     B8:
         if (x13 == 0) goto B14;
         // cmp w13, w1
         if (ArmCondition.EQ) goto B13;
         if (ArmCondition.NE) goto B8;
-        goto B3;
+        goto B18;
 
     B12:
 

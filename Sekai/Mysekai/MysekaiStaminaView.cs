@@ -10,16 +10,16 @@ class MysekaiStaminaView
 
     public UniTask DecreaseStaminaView(float preStaminaRate, float currentStaminaRate, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1056 bytes, 65 blocks, 28 conditional branches.
+        // Async MoveNext: 1012 bytes, 62 blocks, 25 conditional branches.
         // Async call: DG.Tweening.ShortcutExtensions46.DOFillAmount x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToUniTask x1
         // Async call: UnityEngine.UI.Image.set_fillAmount x1
-        // Generated implementations: 2, 1068 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1024 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -59,7 +59,7 @@ class MysekaiStaminaView
 
     public UniTask RefreshStaminaViewAsync(float prevNormal, float toNormal, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 2532 bytes, 160 blocks, 70 conditional branches.
+        // Async MoveNext: 2412 bytes, 151 blocks, 61 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: DG.Tweening.ShortcutExtensions46.DOFillAmount x1
@@ -72,11 +72,11 @@ class MysekaiStaminaView
         // Async call: Sekai.TweenAwaiterExtention.ToUniTask x1
         // Async call: System.TimeSpan.FromSeconds x2
         // Async call: UnityEngine.UI.Image.set_fillAmount x2
-        // Generated implementations: 2, 2544 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2424 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -159,16 +159,16 @@ class MysekaiStaminaView
 
     public UniTask StaminaGageChangeAnimation(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1148 bytes, 69 blocks, 29 conditional branches.
+        // Async MoveNext: 1104 bytes, 66 blocks, 26 conditional branches.
         // Async call: DG.Tweening.ShortcutExtensions.DOPunchScale x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToUniTask x1
         // Async call: UnityEngine.Component.get_transform x1
-        // Generated implementations: 2, 1160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1116 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -179,19 +179,19 @@ class MysekaiStaminaView
 
     public void UpdateStaminaDecreaseGage(float staminaRate)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Image.set_fillAmount);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UpdateStaminaGage(float staminaRate)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Image.set_fillAmount);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -225,15 +225,15 @@ class MysekaiStaminaView
 
     public UniTask UpdateStaminaView(float preStaminaRate, float currentStaminaRate, CancellationToken cancellationToken, float duration = 0.5)
     {
-        // Async MoveNext: 1052 bytes, 65 blocks, 28 conditional branches.
+        // Async MoveNext: 1008 bytes, 62 blocks, 25 conditional branches.
         // Async call: DG.Tweening.ShortcutExtensions46.DOFillAmount x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToUniTask x1
         // Async call: UnityEngine.UI.Image.set_fillAmount x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -244,11 +244,11 @@ class MysekaiStaminaView
 
     public void UpdateStaminaView(StaminaData staminaData, int boostStaminaStockCount, bool isForceBoostView = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         Mysekai.MysekaiStaminaView.SetStaminaGaugeColor(/* … */);
         // cmp w20, #1
         if (ArmCondition.LT) goto B8;
@@ -307,10 +307,10 @@ class MysekaiStaminaView
 
     public float get_CurrentGaugeRate()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

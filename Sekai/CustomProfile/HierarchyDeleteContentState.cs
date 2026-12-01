@@ -23,7 +23,7 @@ class HierarchyDeleteContentState
 
     public void OnEnter()
     {
-        // Generated implementations: 3, 876 bytes total.
+        // Generated implementations: 3, 868 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -39,7 +39,7 @@ class HierarchyDeleteContentState
         _ = CustomProfile.SwitchButton.OnSelected;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B22;
+        if (x21 == 0) goto B22;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x0 == 0) goto B22;
 
@@ -66,7 +66,9 @@ class HierarchyDeleteContentState
         if (x0 == 0) goto B22;
         CustomProfile.ContentHierarchyElementView.Deselect(/* … */);
         if (x8 != 0) goto B14;
-        goto B22;
+
+    B22:
+        UnresolvedCall();
 
     B19:
         if (x8 == 0) goto B22;
@@ -75,9 +77,6 @@ class HierarchyDeleteContentState
         if (x20 == 0) goto B22;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
         return;
-
-    B22:
-        UnresolvedCall();
     }
 
     public void OnExit()
@@ -127,7 +126,8 @@ class HierarchyDeleteContentState
         if (ArmCondition.GE) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B15;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B15;
         UnresolvedCall();
         goto B6;

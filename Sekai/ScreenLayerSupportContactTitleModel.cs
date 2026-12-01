@@ -23,10 +23,10 @@ class ScreenLayerSupportContactTitleModel
 
     private string GetDestinationAddress()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ClientConfigContactModel.GetContactFormDestinationAddress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

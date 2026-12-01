@@ -34,7 +34,7 @@ class VirtualLiveLobbyEnterArea
 
     B10:
         CP.LogUtility.LogError(/* … */);
-        goto B20;
+        goto B32;
 
     B11:
         UnresolvedCall();
@@ -54,18 +54,21 @@ class VirtualLiveLobbyEnterArea
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B26;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B24;
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        if (w8 != 0) goto B17;
+        UnresolvedCall();
 
     B17:
         // fcmp s0, s1
-        if (ArmCondition.LS) goto B19;
-        goto B20;
+        if (ArmCondition.LS) goto B31;
+        goto B32;
 
-    B19:
-        // cmp w8, #0
+    B31:
 
-    B20:
+    B32:
         return Result();
 
     B21:
@@ -79,14 +82,6 @@ class VirtualLiveLobbyEnterArea
     B23:
         UnresolvedCall();
         goto B6;
-
-    B24:
-        UnresolvedCall();
-        if (w8 != 0) goto B17;
-
-    B25:
-        UnresolvedCall();
-        goto B17;
 
     B26:
         UnresolvedCall();

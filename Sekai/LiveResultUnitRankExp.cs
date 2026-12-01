@@ -67,7 +67,7 @@ class LiveResultUnitRankExp
         LevelUtility.GetLvFromExp(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B16;
+        if (x22 == 0) goto B17;
         if (x0 == 0) goto B5;
         UnresolvedCall();
         if (x0 == 0) goto B15;
@@ -93,7 +93,7 @@ class LiveResultUnitRankExp
         // cmp w8, #2
         if (ArmCondition.LS) goto B14;
         UnresolvedCall();
-        if (x21 == 0) goto B16;
+        if (x21 == 0) goto B17;
         UI.CustomText.SetWordingText(/* … */);
         LevelUtility.GetNeedsLvUpExp(/* … */);
         // cmp w10, w9
@@ -105,11 +105,11 @@ class LiveResultUnitRankExp
     B14:
         UnresolvedCall();
 
-    B15:
-        UnresolvedCall();
+    B17:
         UnresolvedCall();
 
-    B16:
+    B15:
+        UnresolvedCall();
         UnresolvedCall();
     }
 

@@ -5,33 +5,33 @@ class GridColorProfileLoader
 {
     public static GridColorProfile LoadColorProfile(IGridColorData data)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+        if (w9 == 0) goto B29;
 
-    B2:
+    B25:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B8;
 
-    B3:
-        if (w8 == 0) goto B13;
+    B26:
+        if (w9 == 0) goto B31;
 
-    B4:
+    B27:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
 
     B5:
         return Result();
 
-    B6:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B25;
 
-    B7:
+    B29:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B3;
+        if (w0 == 0) goto B26;
 
     B8:
         if ((w8 & (1UL << 0)) != 0) goto B10;
@@ -41,16 +41,16 @@ class GridColorProfileLoader
 
     B10:
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B12:
+    B30:
         UnityEngine.Object.op_Equality(/* … */);
         // cmp w0, #0
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B27;
 
-    B13:
+    B31:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;

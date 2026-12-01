@@ -172,34 +172,34 @@ class ScreenLayer
 
     B7:
         UnresolvedCall();
-        goto B10;
+        goto B18;
 
     B8:
         return;
 
     B9:
 
-    B10:
+    B18:
         CallIndirect(x8);
-        if (w8 == 0) goto B13;
-        if (x20 != 0) goto B14;
-        goto B16;
+        if (w9 == 0) goto B20;
+        if (x0 != 0) goto B14;
+        goto B21;
 
-    B13:
+    B20:
         UnresolvedCall();
-        if (x20 == 0) goto B16;
+        if (x20 == 0) goto B21;
 
     B14:
         // cmp w10, w9
-        if (ArmCondition.LO) goto B17;
+        if (ArmCondition.LO) goto B22;
         // cmp x8, x1
-        if (ArmCondition.NE) goto B17;
+        if (ArmCondition.NE) goto B22;
 
-    B16:
+    B21:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
-    B17:
+    B22:
         UnresolvedCall();
     }
 
@@ -276,14 +276,7 @@ class ScreenLayer
 
     B2:
         if (x8 == 0) goto B11;
-        if (w8 == 0) goto B6;
-        ScreenLayer.DestroyScreenAnimation(/* … */);
-        if (w8 == 0) goto B10;
-
-    B5:
-        return;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -291,10 +284,12 @@ class ScreenLayer
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B11;
         ScreenManager.EnableTapScreen(/* … */);
-        ScreenLayer.DestroyScreenAnimation(/* … */);
-        if (w8 != 0) goto B5;
 
-    B10:
+    B14:
+        ScreenLayer.DestroyScreenAnimation(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+
+    B5:
         return;
 
     B11:
@@ -310,7 +305,7 @@ class ScreenLayer
         ScreenLayer.DestroyScreenAnimation(/* … */);
         CallIndirect(x9);
         if (x8 == 0) goto B9;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return;
 
     B5:
@@ -338,7 +333,7 @@ class ScreenLayer
 
     public IEnumerator OnScreenLayerBoot(ScreenLayerData screenData, ScreenLayer.BootArgBase bootArg)
     {
-        // Generated implementations: 6, 532 bytes total.
+        // Generated implementations: 6, 540 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -358,7 +353,7 @@ class ScreenLayer
 
     public IEnumerator OnScreenLayerExitStart()
     {
-        // Generated implementations: 6, 400 bytes total.
+        // Generated implementations: 6, 404 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -398,21 +393,34 @@ class ScreenLayer
 
     protected virtual void PlayExitAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B86;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B86:
         ScreenLayer.DestroyScreenAnimation(/* … */);
+        // cmp w8, #3
+        if (ArmCondition.LE) goto B91;
+        // cmp w8, #5
+        if (ArmCondition.LE) goto B106;
+        // cmp w8, #6
+        if (ArmCondition.EQ) goto B28;
+        // cmp w8, #7
+        if (ArmCondition.EQ) goto B118;
         // cmp w8, #8
-        if (ArmCondition.HI) goto B62;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B62;
         UnresolvedCall();
-        if (w8 != 0) goto B62;
         if (x20 != 0) goto B63;
         goto B75;
+
+    B91:
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B94;
+        if (w8 == 0) goto B110;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B62;
         if (x0 == 0) goto B83;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B83;
@@ -431,6 +439,49 @@ class ScreenLayer
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B83;
         goto B27;
+
+    B94:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B17;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B62;
+        if (x0 == 0) goto B83;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B83;
+        _ = UnityEngine.Transform.localPosition;
+        if (w8 != 0) goto B100;
+        UnresolvedCall();
+
+    B100:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B83;
+        if ((w8 & (1UL << 0)) != 0) goto B103;
+        UnresolvedCall();
+
+    B103:
+        if (x0 == 0) goto B83;
+        UnityEngine.GameObject.AddComponent<object>(/* … */);
+        if (x0 == 0) goto B83;
+        goto B116;
+
+    B106:
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B38;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B62;
+        if (x8 == 0) goto B83;
+        ScreenLayer.CreateAlphaAnimation(/* … */);
+        UnresolvedCall();
+        if (x20 != 0) goto B63;
+        goto B75;
+
+    B110:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B62;
+        if (x20 != 0) goto B63;
+        goto B75;
+
+    B17:
         if (x0 == 0) goto B83;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B83;
@@ -451,17 +502,17 @@ class ScreenLayer
 
     B27:
         CallIndirect(x9);
-        goto B60;
+        goto B117;
+
+    B28:
         if (x0 == 0) goto B83;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B83;
-        _ = UnityEngine.Transform.localPosition;
-        if (w8 != 0) goto B32;
+        _ = UnityEngine.Transform.localScale;
+        if ((w8 & (1UL << 0)) != 0) goto B114;
         UnresolvedCall();
 
-    B32:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B83;
+    B114:
         if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
@@ -469,7 +520,10 @@ class ScreenLayer
         if (x0 == 0) goto B83;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B83;
-        goto B48;
+        CallIndirect(x9);
+        goto B117;
+
+    B38:
         if (x0 == 0) goto B83;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B83;
@@ -488,33 +542,11 @@ class ScreenLayer
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B83;
 
-    B48:
-        CallIndirect(x9);
-        goto B60;
-        if (x8 == 0) goto B83;
-        ScreenLayer.CreateAlphaAnimation(/* … */);
-        goto B61;
-        if (x0 == 0) goto B83;
-        _ = UnityEngine.GameObject.transform;
-        if (x0 == 0) goto B83;
-        _ = UnityEngine.Transform.localScale;
-        if (w8 != 0) goto B55;
-        UnresolvedCall();
-
-    B55:
-        if ((w8 & (1UL << 0)) != 0) goto B57;
-        UnresolvedCall();
-
-    B57:
-        if (x0 == 0) goto B83;
-        UnityEngine.GameObject.AddComponent<object>(/* … */);
-        if (x0 == 0) goto B83;
+    B116:
         CallIndirect(x9);
 
-    B60:
+    B117:
         CallIndirect(x9);
-
-    B61:
         UnresolvedCall();
 
     B62:
@@ -538,15 +570,14 @@ class ScreenLayer
 
     B69:
         TailJumpIndirect(x3);
-        if (w9 == 0) goto B76;
-        if (x8 == 0) goto B83;
-        if (w9 == 0) goto B77;
-        goto B78;
-        UnresolvedCall();
-        if (x20 != 0) goto B63;
 
-    B75:
-        TailCall(Sekai.ScreenLayer.OnFinishExitAnim);
+    B118:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B76;
+        if (x8 == 0) goto B83;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B77;
+        goto B78;
 
     B76:
         if (x8 == 0) goto B83;
@@ -563,7 +594,11 @@ class ScreenLayer
         if (x0 == 0) goto B83;
         ScreenMaskInOut.Setup(/* … */);
         CallIndirect(x9);
-        goto B61;
+        UnresolvedCall();
+        if (x20 != 0) goto B63;
+
+    B75:
+        TailCall(Sekai.ScreenLayer.OnFinishExitAnim);
 
     B83:
         UnresolvedCall();
@@ -571,25 +606,39 @@ class ScreenLayer
 
     protected virtual void PlayStartAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B85:
         ScreenLayer.DestroyScreenAnimation(/* … */);
+        // cmp w8, #3
+        if (ArmCondition.LE) goto B91;
+        // cmp w8, #5
+        if (ArmCondition.LE) goto B104;
+        // cmp w8, #6
+        if (ArmCondition.EQ) goto B111;
+        // cmp w8, #7
+        if (ArmCondition.EQ) goto B116;
         // cmp w8, #8
-        if (ArmCondition.HI) goto B66;
-        TailJumpIndirect(x10);
-        goto B65;
+        if (ArmCondition.EQ) goto B106;
+        goto B66;
+
+    B91:
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B95;
+        if (w8 == 0) goto B106;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B66;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
     B7:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B82;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -601,13 +650,51 @@ class ScreenLayer
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B82;
         goto B25;
+
+    B95:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B107;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B66;
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B82;
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B99;
+        UnresolvedCall();
+
+    B99:
+        if ((w8 & (1UL << 0)) != 0) goto B101;
+        UnresolvedCall();
+
+    B101:
+        if (x0 == 0) goto B82;
+        UnityEngine.GameObject.AddComponent<object>(/* … */);
+        if (x0 == 0) goto B82;
+        goto B46;
+
+    B104:
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B26;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B66;
+        if (x8 == 0) goto B82;
+        ScreenLayer.CreateAlphaAnimation(/* … */);
+        goto B65;
+
+    B106:
+        goto B65;
+
+    B107:
+        if (w8 != 0) goto B109;
+        UnresolvedCall();
+
+    B109:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B82;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
     B20:
@@ -622,31 +709,27 @@ class ScreenLayer
     B25:
         CallIndirect(x9);
         goto B47;
+
+    B111:
+        if ((w8 & (1UL << 0)) != 0) goto B113;
+        UnresolvedCall();
+
+    B113:
+        if ((w9 & (1UL << 0)) == 0) goto B60;
+        if ((w8 & (1UL << 0)) == 0) goto B61;
+
+    B54:
+        if (x0 != 0) goto B62;
+        goto B82;
+
+    B26:
         if (w8 != 0) goto B28;
         UnresolvedCall();
 
     B28:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B82;
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        if ((w8 & (1UL << 0)) != 0) goto B33;
-        UnresolvedCall();
-
-    B33:
-        if (x0 == 0) goto B82;
-        UnityEngine.GameObject.AddComponent<object>(/* … */);
-        if (x0 == 0) goto B82;
-        goto B46;
-        if (w8 != 0) goto B38;
-        UnresolvedCall();
-
-    B38:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B82;
-        if (w8 != 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
     B41:
@@ -663,22 +746,13 @@ class ScreenLayer
 
     B47:
         goto B64;
-        if (x8 == 0) goto B82;
-        ScreenLayer.CreateAlphaAnimation(/* … */);
-        goto B65;
-        if (w8 != 0) goto B52;
-        UnresolvedCall();
 
-    B52:
-        if (w9 == 0) goto B60;
-        if ((w8 & (1UL << 0)) == 0) goto B61;
-
-    B54:
-        if (x0 != 0) goto B62;
-        goto B82;
-        if (w9 == 0) goto B75;
+    B116:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B75;
         if (x8 == 0) goto B82;
-        if (w9 == 0) goto B76;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B76;
         goto B77;
 
     B60:

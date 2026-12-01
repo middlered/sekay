@@ -18,13 +18,13 @@ class VirtualLiveStampSelector
     protected virtual void ButtonViewUpdate()
     {
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B4;
-        if (w8 != 0) goto B9;
+        if (ArmCondition.EQ) goto B16;
+        if (w8 != 0) goto B17;
         if (x0 == 0) goto B13;
         UIPartsFilterButton.Show(/* … */);
         goto B6;
 
-    B4:
+    B16:
         if (x0 == 0) goto B13;
         UIPartsFilterButton.Hide(/* … */);
 
@@ -34,7 +34,7 @@ class VirtualLiveStampSelector
         if (x0 == 0) goto B13;
         TailCall(Sekai.StampSettingSortDropdown.Show);
 
-    B9:
+    B17:
         if (x0 == 0) goto B13;
         UIPartsFilterButton.Hide(/* … */);
         if (x0 == 0) goto B13;
@@ -81,7 +81,7 @@ class VirtualLiveStampSelector
 
     protected override void CreateCellList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B105;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -94,27 +94,53 @@ class VirtualLiveStampSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B105:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        // cmp w8, #5
-        if (ArmCondition.HI) goto B55;
-        TailJumpIndirect(x10);
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B111;
+        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B8;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B55;
         if (x0 == 0) goto B62;
-        StampListDataService.CollectUserCharacterStamps(/* … */);
-        goto B14;
-        if (x0 == 0) goto B63;
         StampListDataService.CollectValidUserFavoriteStamps(/* … */);
         goto B14;
+
+    B111:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B6;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B10;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B55;
+        goto B15;
+
+    B4:
+        if (x0 == 0) goto B63;
+        StampListDataService.CollectUserCharacterStamps(/* … */);
+        goto B14;
+
+    B6:
         if (x0 == 0) goto B64;
         StampListDataService.CollectValidUserFavoriteStamps(/* … */);
         goto B14;
+
+    B55:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        goto B15;
+
+    B8:
         if (x0 == 0) goto B65;
-        StampListDataService.CollectValidUserFavoriteStamps(/* … */);
-        goto B14;
-        if (x0 == 0) goto B66;
         StampListDataService.CollectUserTextStamps(/* … */);
+        goto B14;
+
+    B10:
+        if (x0 == 0) goto B66;
+        StampListDataService.CollectValidUserFavoriteStamps(/* … */);
 
     B14:
 
@@ -154,7 +180,7 @@ class VirtualLiveStampSelector
     B30:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B44;
-        if (x20 == 0) goto B58;
+        if (x20 == 0) goto B57;
         if (x9 == 0) goto B36;
 
     B34:
@@ -183,7 +209,7 @@ class VirtualLiveStampSelector
         if (x22 == 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B57;
+        if (x0 == 0) goto B58;
         UnresolvedCall();
         goto B23;
 
@@ -212,12 +238,6 @@ class VirtualLiveStampSelector
 
     B53:
         return;
-        goto B15;
-
-    B55:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        goto B15;
 
     B56:
         UnresolvedCall();
@@ -430,14 +450,14 @@ class VirtualLiveStampSelector
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B7;
@@ -668,10 +688,10 @@ class VirtualLiveStampSelector
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B17;
 
-    B5:
-        if (w8 == 0) goto B19;
+    B35:
+        if (w9 == 0) goto B38;
 
-    B6:
+    B36:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B20;
         goto B22;
@@ -715,16 +735,16 @@ class VirtualLiveStampSelector
     B16:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B35;
 
     B17:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B34;
         StampSettingSortDropdown.Setup(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B36;
 
-    B19:
+    B38:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B22;
@@ -741,7 +761,7 @@ class VirtualLiveStampSelector
         if (x20 == 0) goto B34;
         UnresolvedCall();
         if (x0 == 0) goto B34;
-        CallIndirect(x9);
+        CallIndirect(x10);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x0 == 0) goto B34;
@@ -797,10 +817,10 @@ class VirtualLiveStampSelector
 
     private void ToggleSortBy(StampUtility.StampSortMode sortKey)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.VirtualLiveStampSelector.SortAllStamps);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -838,10 +858,10 @@ class VirtualLiveStampSelector
         // cmp w8, #1
         UnityEngine.GameObject.SetActive(/* … */);
         CallIndirect(x9);
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B15:
+    B28:
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B25;
         TailJumpIndirect(x3);
@@ -883,16 +903,16 @@ class VirtualLiveStampSelector
 
     private bool get__isFiltering()
     {
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B8;
         // cmp w8, #0x1a
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         // cmp w8, #0
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

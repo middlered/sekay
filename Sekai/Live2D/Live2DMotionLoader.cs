@@ -211,7 +211,7 @@ class Live2DMotionLoader
 
     public IEnumerator LoadAssetBundleAsync(string assetBundleName)
     {
-        // Generated implementations: 6, 1764 bytes total.
+        // Generated implementations: 6, 1776 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -401,7 +401,7 @@ class Live2DMotionLoader
 
     public IEnumerator LoadResourceAsync(string resourcePath)
     {
-        // Generated implementations: 6, 728 bytes total.
+        // Generated implementations: 6, 732 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 

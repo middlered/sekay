@@ -10,16 +10,16 @@ class EventItemHeaderExtension
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.UserDataManager.add_OnUpdateEventItem);
 
     B4:
@@ -54,7 +54,7 @@ class EventItemHeaderExtension
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         TailCall(Sekai.UserDataManager.remove_OnUpdateEventItem);
 
     B5:

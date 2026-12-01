@@ -28,12 +28,12 @@ class FriendInviteList
     B6:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -42,12 +42,12 @@ class FriendInviteList
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -95,7 +95,7 @@ class FriendInviteList
 
     public FriendInviteListItem GetItem(int dataIndex)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -136,14 +136,14 @@ class FriendInviteList
     public void Initialize(Action<FriendInviteViewData, int> onInvite)
     {
         // Generated implementations: 1, 464 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         FriendInviteList.Hide(/* … */);
         if (x8 == 0) goto B8;
@@ -165,17 +165,21 @@ class FriendInviteList
 
     public void InviteFailed(int dataIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         FriendInviteList.GetItem(/* … */);
         if (w8 == 0) goto B5;
+
+    B3:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B4:
         return;
+
+    B11:
+        UnresolvedCall();
+        FriendInviteList.GetItem(/* … */);
+        if (w8 != 0) goto B3;
 
     B5:
         UnresolvedCall();
@@ -192,17 +196,21 @@ class FriendInviteList
 
     public void InviteSuccess(int dataIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         FriendInviteList.GetItem(/* … */);
         if (w8 == 0) goto B5;
+
+    B3:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B4:
         return;
+
+    B11:
+        UnresolvedCall();
+        FriendInviteList.GetItem(/* … */);
+        if (w8 != 0) goto B3;
 
     B5:
         UnresolvedCall();
@@ -258,14 +266,14 @@ class FriendInviteList
     B6:
         if (x0 == 0) goto B19;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B22;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
     B9:
         return;
 
-    B10:
+    B22:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;

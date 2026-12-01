@@ -22,6 +22,9 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         if (ArmCondition.LT) goto B10;
         goto B6;
 
+    B20:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+
     B5:
         // cmp w22, w8
         if (ArmCondition.GE) goto B10;
@@ -31,15 +34,17 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         if (x0 == 0) goto B19;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
-        if (x0 == 0) goto B19;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B5;
+        if (x0 != 0) goto B20;
+        goto B19;
 
     B10:
         if (x19 == 0) goto B19;
         // cmp w8, #1
         if (ArmCondition.LT) goto B18;
         goto B14;
+
+    B23:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
     B13:
         // cmp w21, w8
@@ -50,15 +55,13 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         if (x0 == 0) goto B19;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
-        if (x0 == 0) goto B19;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B13;
-
-    B18:
-        return;
+        if (x0 != 0) goto B23;
 
     B19:
         UnresolvedCall();
+
+    B18:
+        return;
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
@@ -88,12 +91,17 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         UnityEngine.GameObject.SetActive(/* … */);
         _ = CheerfulCarnival.MatchingController.Exists;
         if (w0 == 0) goto B27;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
 
-    B7:
+    B49:
         if (x0 == 0) goto B47;
-        if (x8 == 0) goto B27;
+        if (x9 == 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        if (x0 == 0) goto B47;
+
+    B9:
         _ = CheerfulCarnival.MultiplayControllerBase<object>.InRoom;
         if ((w0 & (1UL << 0)) == 0) goto B27;
         if (w8 != 0) goto B12;
@@ -104,7 +112,7 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         if (x0 == 0) goto B47;
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
     B15:
@@ -129,16 +137,14 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         CallConstructor<System.Action>(/* … */);
         if (x22 == 0) goto B47;
         UnresolvedCall();
-        if (w8 == 0) goto B38;
+        if (w9 == 0) goto B59;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B39;
 
     B24:
         if (x8 == 0) goto B47;
         UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B47;
-        goto B42;
+        goto B61;
 
     B27:
         ScreenLayer.ScreenBootDone(/* … */);
@@ -153,10 +159,10 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         UnresolvedCall();
 
     B32:
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B58;
         UnresolvedCall();
 
-    B34:
+    B58:
         TailCall(CP.LogUtility.LogError);
 
     B35:
@@ -171,7 +177,7 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         UnresolvedCall();
         goto B30;
 
-    B38:
+    B59:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B24;
@@ -179,10 +185,10 @@ class ScreenLayerCheerfulCarnivalLiveLoading
     B39:
         if (x8 == 0) goto B47;
         UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B47;
 
-    B42:
+    B61:
+        CallConstructor<System.Action>(/* … */);
+        if (x22 == 0) goto B47;
         UnresolvedCall();
         EventUtility.TryGetCheerfulCarnivalOwnTeamInSession(/* … */);
         if (w0 == 0) goto B46;
@@ -326,10 +332,10 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         if (x20 == 0) goto B16;
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B17;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B6:
+    B20:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -373,7 +379,8 @@ class ScreenLayerCheerfulCarnivalLiveLoading
 
     protected override void OnFinishStartAnimation()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveLoading.OnErrorDisconnect);
 
     B2:
@@ -382,14 +389,14 @@ class ScreenLayerCheerfulCarnivalLiveLoading
 
     private void OnFinishTransitionFadeOut()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
         TailCall(Sekai.SceneManager.RequestScene);
@@ -429,7 +436,8 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B18;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B18;
@@ -456,7 +464,7 @@ class ScreenLayerCheerfulCarnivalLiveLoading
 
     private void OnLoadCompleteAll()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -464,21 +472,8 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B4:
-        if (x8 == 0) goto B23;
-        if (x0 == 0) goto B23;
-        CallIndirect(x9);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B23;
-        if (x8 == 0) goto B23;
-        if (x8 == 0) goto B23;
-        System.Int64.ToString(/* … */);
-        CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveLoading.UpdateProgress(/* … */);
+    B65:
+        CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveLoading.UpdateProgressSelf(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
         if (x8 == 0) goto B25;
@@ -606,23 +601,23 @@ class ScreenLayerCheerfulCarnivalLiveLoading
     {
         // fcmp s0, s1
         // ccmp x1, #0, #0, ls
-        if (ArmCondition.EQ) goto B2;
+        if (ArmCondition.EQ) goto B5;
         TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveLoading.UpdateProgressSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnMainDownloadProgress(AssetBundleManager.DownloadInfo info)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B7;
         // fcmp s1, s0
-        if (ArmCondition.HI) goto B3;
+        if (ArmCondition.HI) goto B6;
 
-    B3:
+    B6:
         return;
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 
@@ -752,10 +747,10 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         MVSaveSettingUtility.AddMVCache(/* … */);
         _ = UnityEngine.Component.gameObject;
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B9:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -769,7 +764,7 @@ class ScreenLayerCheerfulCarnivalLiveLoading
 
     private UniTaskVoid StartDownloadAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2656 bytes, 144 blocks, 54 conditional branches.
+        // Async MoveNext: 2564 bytes, 138 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.AssetBundleManager.StartBundleListDownload x2
@@ -783,11 +778,11 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
-        // Generated implementations: 6, 2708 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 2616 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -821,7 +816,7 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
         UnresolvedCall();
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
-        if (x21 == 0) goto B11;
+        if (x24 == 0) goto B11;
         AssetBundleManager.StartBundleListDownload(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B8;
 
@@ -844,18 +839,18 @@ class ScreenLayerCheerfulCarnivalLiveLoading
 
     private void TransitionLive()
     {
-        // Async MoveNext: 1184 bytes, 74 blocks, 30 conditional branches.
+        // Async MoveNext: 1104 bytes, 70 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Multiplay.MultiLiveUtility.SaveConsumedBoostCount x1
         // Async call: Sekai.ScreenLayerLiveLoadingBase.StartTransition x1
         // Async call: System.Action..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1116 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -952,7 +947,7 @@ class ScreenLayerCheerfulCarnivalLiveLoading
 
     private IEnumerator UpdateProgressCoroutine()
     {
-        // Generated implementations: 6, 344 bytes total.
+        // Generated implementations: 6, 348 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

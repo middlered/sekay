@@ -66,12 +66,12 @@ class NoticeGroup
 
     public void Create()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         CP.BinarySerializer.Serialize<__Il2CppFullySharedGenericType>(/* … */);
@@ -119,7 +119,7 @@ class NoticeGroup
 
     private NoticeGroup.StageState GetLastOpenState(NoticeGroup.StageState notFoundState)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -156,21 +156,21 @@ class NoticeGroup
     B12:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B60;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B75;
 
     B15:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B18;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B75:
         UnresolvedCall();
-        goto B19;
+        goto B76;
 
     B18:
 
-    B19:
-        CallIndirect(x8);
+    B76:
+        CallIndirect(x9);
 
     B20:
         if (x20 == 0) goto B54;
@@ -344,11 +344,11 @@ class NoticeGroup
     private void InvokeAdmissionLimit(uint no, NoticeGroup.AdmissionType type)
     {
         // cmp w8, w2
-        if (ArmCondition.EQ) goto B3;
-        if (x8 == 0) goto B3;
+        if (ArmCondition.EQ) goto B6;
+        if (x8 == 0) goto B6;
         CallIndirect(x9);
 
-    B3:
+    B6:
         return;
     }
 
@@ -464,11 +464,11 @@ class NoticeGroup
     private void InvokeEmergency(uint no, NoticeGroup.EmergencyType type)
     {
         // cmp w8, w2
-        if (ArmCondition.EQ) goto B3;
-        if (x8 == 0) goto B3;
+        if (ArmCondition.EQ) goto B6;
+        if (x8 == 0) goto B6;
         CallIndirect(x9);
 
-    B3:
+    B6:
         return;
     }
 
@@ -477,9 +477,9 @@ class NoticeGroup
         // cmp w9, w8
         if (ArmCondition.EQ) goto B5;
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B10;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B6;
         // cmp w8, #1
         if (ArmCondition.NE) goto B5;
         if (x8 != 0) goto B9;
@@ -489,13 +489,13 @@ class NoticeGroup
 
     B6:
         if (x8 == 0) goto B5;
+
+    B9:
         CallIndirect(x9);
         return;
 
-    B8:
+    B10:
         if (x8 == 0) goto B5;
-
-    B9:
         CallIndirect(x9);
         return;
     }
@@ -523,8 +523,8 @@ class NoticeGroup
 
     B2:
         if (x8 == 0) goto B102;
-        if (x20 == 0) goto B122;
-        if (x8 == 0) goto B123;
+        if (x20 == 0) goto B125;
+        if (x8 == 0) goto B126;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
         // cmp w8, #1
@@ -602,7 +602,7 @@ class NoticeGroup
         CallIndirect(x9);
 
     B41:
-        if (x8 == 0) goto B124;
+        if (x8 == 0) goto B127;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B46;
         if (w8 == 0) goto B50;
@@ -648,7 +648,7 @@ class NoticeGroup
     B61:
 
     B62:
-        if (x8 == 0) goto B128;
+        if (x8 == 0) goto B131;
         if (x8 == 0) goto B102;
         if (x1 == 0) goto B102;
         UnresolvedCall();
@@ -656,19 +656,19 @@ class NoticeGroup
         if (x8 == 0) goto B77;
 
     B67:
-        if (x9 == 0) goto B113;
-        // cmp w23, w10
+        if (x9 == 0) goto B116;
+        // cmp w21, w10
         if (ArmCondition.GE) goto B78;
-        if (x8 == 0) goto B116;
+        if (x8 == 0) goto B121;
         UnresolvedCall();
-        if (x8 == 0) goto B115;
+        if (x8 == 0) goto B118;
+        if (x8 == 0) goto B123;
+        // cmp w21, w9
+        if (ArmCondition.HS) goto B117;
         if (x8 == 0) goto B119;
-        // cmp w23, w9
-        if (ArmCondition.HS) goto B114;
-        if (x8 == 0) goto B117;
-        if (x25 == 0) goto B118;
-        // cmp w9, w8
-        if (ArmCondition.HS) goto B120;
+        if (x25 == 0) goto B120;
+        // cmp w21, w8
+        if (ArmCondition.HS) goto B122;
         UnresolvedCall();
         if (x8 != 0) goto B67;
 
@@ -682,43 +682,38 @@ class NoticeGroup
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B132;
-        if (x23 == 0) goto B133;
+        if (x22 == 0) goto B133;
         // cmp w8, #1
         if (ArmCondition.LT) goto B101;
-        goto B85;
+        goto B200;
 
-    B84:
-        // cmp w24, w8
+    B199:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B101;
 
-    B85:
-        if (x27 == 0) goto B121;
-        if (x8 == 0) goto B84;
-        if (x1 == 0) goto B84;
-        if (x8 == 0) goto B127;
+    B200:
+        if (x28 == 0) goto B124;
+        if (x8 == 0) goto B199;
+        if (x1 == 0) goto B199;
+        if (x8 == 0) goto B128;
         UnresolvedCall();
         UnresolvedCall();
-        if (x12 == 0) goto B126;
-        if (x9 == 0) goto B97;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B98;
+        if (x10 == 0) goto B112;
 
-    B93:
-        if (x13 == 0) goto B130;
-        // cmp w10, w14
-        if (ArmCondition.HS) goto B112;
-        // cmp w8, w10
-        if (ArmCondition.NE) goto B93;
-        goto B98;
-
-    B97:
-        // cmp w8, #1
-        if (ArmCondition.GE) goto B129;
+    B203:
+        // cmp w8, w11
+        if (ArmCondition.GE) goto B98;
+        if (x11 == 0) goto B114;
+        if (x10 == 0) goto B115;
+        // cmp w8, w12
+        if (ArmCondition.HS) goto B113;
+        if (x10 != 0) goto B203;
+        goto B112;
 
     B98:
-        if (x21 == 0) goto B125;
+        if (x21 == 0) goto B130;
         UnresolvedCall();
-        goto B84;
+        goto B199;
 
     B100:
 
@@ -817,9 +812,6 @@ class NoticeGroup
     B128:
         UnresolvedCall();
         goto B189;
-
-    B129:
-        if (x8 != 0) goto B131;
 
     B130:
         UnresolvedCall();
@@ -920,11 +912,11 @@ class NoticeGroup
     private void InvokeStageState(uint no, NoticeGroup.StageState state)
     {
         // cmp w8, w2
-        if (ArmCondition.EQ) goto B3;
-        if (x8 == 0) goto B3;
+        if (ArmCondition.EQ) goto B6;
+        if (x8 == 0) goto B6;
         CallIndirect(x9);
 
-    B3:
+    B6:
         return;
     }
 
@@ -942,7 +934,7 @@ class NoticeGroup
     B2:
         if (x20 == 0) goto B7;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -951,7 +943,7 @@ class NoticeGroup
         _ = UnityEngine.Time.realtimeSinceStartup;
         return;
 
-    B6:
+    B9:
         return;
 
     B7:
@@ -1067,9 +1059,9 @@ class NoticeGroup
         // cmp w9, w10
         if (ArmCondition.EQ) goto B7;
         // cmp w10, #3
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B12;
         // cmp w10, #2
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B8;
         // cmp w10, #1
         if (ArmCondition.NE) goto B7;
         if (x10 != 0) goto B11;
@@ -1079,23 +1071,23 @@ class NoticeGroup
 
     B8:
         if (x10 == 0) goto B7;
+
+    B11:
         CallIndirect(x8);
         return;
 
-    B10:
+    B12:
         if (x10 == 0) goto B7;
-
-    B11:
         CallIndirect(x8);
         return;
     }
 
     protected override void OnResponse(uint ver, uint cmd, uint status, byte[] payload, bool reliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         CP.Realtime.Group.OnResponse(/* … */);
         // cmp w23, #2
         if (ArmCondition.NE) goto B7;
@@ -1196,10 +1188,10 @@ class NoticeGroup
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.Realtime.Group.PrimaryGroupId;
@@ -1295,13 +1287,12 @@ class NoticeGroup
         // fcmp s0, s2
         if (ArmCondition.LE) goto B3;
         _ = UnityEngine.Time.realtimeSinceStartup;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        StreamingLive.NoticeGroup.RequestSync(/* … */);
 
     B3:
         _ = CP.Realtime.Group.IsJoined;
         if ((w0 & (1UL << 0)) != 0) goto B11;
-
-    B4:
         if (w9 == 0) goto B10;
         // cmp w9, #4
         if (ArmCondition.EQ) goto B10;
@@ -1317,12 +1308,6 @@ class NoticeGroup
 
     B11:
         return;
-
-    B12:
-        StreamingLive.NoticeGroup.RequestSync(/* … */);
-        _ = CP.Realtime.Group.IsJoined;
-        if ((w0 & (1UL << 0)) == 0) goto B4;
-        goto B11;
 
     B14:
         UnresolvedCall();
@@ -1385,25 +1370,20 @@ class NoticeGroup
 
     public bool get_IsEntranceLimitOfTicket()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B4;
-        goto B6;
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
+
+    B13:
         // cmp w8, #1
         if (ArmCondition.NE) goto B6;
-
-    B4:
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B15;
         StreamingLive.Utility.StreamingLiveUtility.HasLiveTicket(/* … */);
         if (w0 == 0) goto B8;
 
     B6:
         return Result();
 
-    B10:
+    B15:
         UnresolvedCall();
         StreamingLive.Utility.StreamingLiveUtility.HasLiveTicket(/* … */);
         if (w0 != 0) goto B6;
@@ -1420,7 +1400,7 @@ class NoticeGroup
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B4:
         return Result();

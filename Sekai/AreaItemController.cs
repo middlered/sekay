@@ -53,12 +53,12 @@ class AreaItemController
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -69,8 +69,7 @@ class AreaItemController
         UnresolvedCall();
         if (x8 == 0) goto B27;
         if (x20 == 0) goto B6;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
+        // cmp w8, #1
         if (ArmCondition.LT) goto B6;
         goto B17;
 
@@ -79,8 +78,8 @@ class AreaItemController
         if (ArmCondition.GE) goto B6;
 
     B17:
-        if (x28 == 0) goto B25;
-        if (x0 == 0) goto B24;
+        if (x28 == 0) goto B24;
+        if (x0 == 0) goto B25;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
         if (x0 == 0) goto B26;
@@ -112,24 +111,24 @@ class AreaItemController
 
     B29:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
 
-    B36:
+    B42:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B23;
         UnresolvedCall();
 
-    B39:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -156,12 +155,12 @@ class AreaItemController
     B5:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -220,10 +219,10 @@ class AreaItemController
 
     public AreaItemCacheData GetCacheData(int areaItemId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         AreaController.GetResourceCache<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
     }
@@ -277,18 +276,18 @@ class AreaItemController
         // cmp w8, #1
         if (ArmCondition.LT) goto B29;
         if (x19 == 0) goto B30;
-        goto B12;
+        goto B38;
 
     B10:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
-    B11:
-        // cmp w25, w8
+    B37:
+        // cmp w26, w8
         if (ArmCondition.GE) goto B29;
 
-    B12:
+    B38:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        // cmp w25, w8
+        // cmp w26, w8
         if (ArmCondition.HS) goto B31;
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
@@ -297,16 +296,16 @@ class AreaItemController
         AreaDataController.GetAreaItemSpawnObject(/* … */);
         if (w8 == 0) goto B19;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
-        goto B20;
+        if ((w0 & (1UL << 0)) != 0) goto B37;
+        goto B40;
 
     B19:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B37;
 
-    B20:
-        // cmp w25, w8
+    B40:
+        // cmp w26, w8
         if (ArmCondition.HS) goto B31;
         if (x8 == 0) goto B28;
         if ((w8 & (1UL << 0)) != 0) goto B24;
@@ -316,7 +315,7 @@ class AreaItemController
         AreaController.GetResourceCache<__Il2CppFullySharedGenericType>(/* … */);
         if (x22 == 0) goto B28;
         AreaObjectAreaItem.InstantiateObject(/* … */);
-        // cmp w25, w8
+        // cmp w26, w8
         if (ArmCondition.HS) goto B31;
         if (x8 == 0) goto B28;
         if (x0 != 0) goto B10;
@@ -357,7 +356,7 @@ class AreaItemController
 
     public IEnumerator LoadAreaItemOneAsync(int areaId, Action onError)
     {
-        // Generated implementations: 8, 772 bytes total.
+        // Generated implementations: 8, 764 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -371,7 +370,7 @@ class AreaItemController
 
     public IEnumerator PlaySpawnAnimation(AreaObjectAreaItem areaItem, int areaItemId, Action onFinished)
     {
-        // Generated implementations: 6, 816 bytes total.
+        // Generated implementations: 6, 824 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -403,12 +402,12 @@ class AreaItemController
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:

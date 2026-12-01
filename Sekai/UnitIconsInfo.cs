@@ -36,12 +36,12 @@ class UnitIconsInfo
 
     public void SetSprite(UnitType unitType, CustomImage customImage)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        if (x9 == 0) goto B11;
-        // cmp w8, #1
+    B12:
+        if (x8 == 0) goto B11;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B8;
 
     B5:

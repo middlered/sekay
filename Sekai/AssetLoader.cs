@@ -47,7 +47,7 @@ class AssetLoader
 
     public virtual IEnumerator WaitForLoadedResource()
     {
-        // Generated implementations: 6, 240 bytes total.
+        // Generated implementations: 6, 236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

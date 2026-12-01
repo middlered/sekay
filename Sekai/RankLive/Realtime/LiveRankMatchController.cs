@@ -105,7 +105,7 @@ class LiveRankMatchController
 
     B19:
         UnresolvedCall();
-        goto B23;
+        goto B26;
 
     B20:
         CallIndirect(x8);
@@ -116,17 +116,17 @@ class LiveRankMatchController
 
     B22:
 
-    B23:
+    B26:
         CallIndirect(x8);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B25;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B25:
+    B28:
         TailCall(UnityEngine.Object.Destroy);
     }
 

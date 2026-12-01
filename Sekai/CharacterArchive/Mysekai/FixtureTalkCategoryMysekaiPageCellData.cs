@@ -39,20 +39,20 @@ class FixtureTalkCategoryMysekaiPageCellData
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B16;
-        if (x9 == 0) goto B16;
+        if (x8 == 0) goto B26;
+        if (x9 == 0) goto B26;
         if (w9 == 0) goto B24;
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B26;
         _ = ApiData.MasterMysekaiCharacterTalk.AppearanceCharacterUnitIds;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B26;
         if (x8 != 0) goto B17;
         goto B21;
 
-    B16:
+    B26:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B21;
@@ -63,12 +63,12 @@ class FixtureTalkCategoryMysekaiPageCellData
         CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageCellData.GetSubCharacter2DModels(/* … */);
         if (x20 == 0) goto B23;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-        goto B22;
+        goto B27;
 
     B21:
         if (x20 == 0) goto B23;
 
-    B22:
+    B27:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         TailCall(Unresolved);
 
@@ -81,7 +81,7 @@ class FixtureTalkCategoryMysekaiPageCellData
 
     private MasterMysekaiFixture[] GetRelationFixtures(CharacterArchiveMysekaiCharacterTalkData talkData)
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -188,12 +188,12 @@ class FixtureTalkCategoryMysekaiPageCellData
         if ((w0 & (1UL << 0)) == 0) goto B31;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -263,28 +263,28 @@ class FixtureTalkCategoryMysekaiPageCellData
 
     B37:
         UnresolvedCall();
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
 
-    B48:
+    B53:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B32;
         UnresolvedCall();
 
-    B51:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -302,10 +302,10 @@ class FixtureTalkCategoryMysekaiPageCellData
 
     public int get_DisplaySeq()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MasterCharacterArchiveMysekaiCharacterTalkGroupModel.get_Seq);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -345,7 +345,7 @@ class FixtureTalkCategoryMysekaiPageCellData
 
     public bool get_IsAlreadyRead()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -379,14 +379,14 @@ class FixtureTalkCategoryMysekaiPageCellData
 
     public MasterMysekaiFixture get_MainFixture()
     {
-        if (x8 == 0) goto B3;
-        if (w9 == 0) goto B4;
+        if (x8 == 0) goto B7;
+        if (w9 == 0) goto B8;
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

@@ -25,7 +25,7 @@ class VirtualLiveShopExchangeConfirmCell
         if (x0 == 0) goto B21;
         if (x0 == 0) goto B21;
         UnityEngine.GameObject.SetActive(/* … */);
-        goto B17;
+        goto B22;
 
     B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -42,15 +42,15 @@ class VirtualLiveShopExchangeConfirmCell
         System.Int32.ToString(/* … */);
         if (x22 == 0) goto B21;
         CallIndirect(x9);
-        goto B17;
+        goto B22;
 
     B16:
 
-    B17:
-        if (w8 != 0) goto B19;
+    B22:
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B19:
+    B24:
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B21;
         TailCall(Sekai.UIPartsShopExchangeConfirmCell.SetUp);
@@ -66,10 +66,10 @@ class VirtualLiveShopExchangeConfirmCell
 
     public bool get_IsEnough()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

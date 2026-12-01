@@ -14,12 +14,12 @@ class PathUtility
         if (x19 == 0) goto B7;
         System.String.IndexOf(/* … */);
         // cmn w0, #1
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B10;
         System.String.IndexOf(/* … */);
         // cmn w0, #1
         if (ArmCondition.EQ) goto B6;
 
-    B5:
+    B10:
         TailCall(System.String.Substring);
 
     B6:
@@ -84,7 +84,7 @@ class PathUtility
         System.String.Split(/* … */);
         if (x0 == 0) goto B13;
         // cmp w8, #2
-        if (ArmCondition.LE) goto B9;
+        if (ArmCondition.LE) goto B14;
 
     B6:
         // cmp x21, w8, uxtw
@@ -94,12 +94,12 @@ class PathUtility
         if (ArmCondition.LT) goto B6;
         TailCall(System.String.Concat);
 
-    B9:
+    B14:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
@@ -112,38 +112,38 @@ class PathUtility
 
     public static string GetTextureDirectory(string fbxPath)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B15;
+    B17:
+        if (x19 == 0) goto B15;
         System.String.Split(/* … */);
         if (x0 == 0) goto B15;
         // cmp w8, #3
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B23;
 
-    B6:
-        // cmp x20, w8, uxtw
+    B18:
+        // cmp x19, w8, uxtw
         if (ArmCondition.HS) goto B14;
         System.String.Concat(/* … */);
-        // cmp x20, w9, sxtw
-        if (ArmCondition.LT) goto B6;
-        if (w8 != 0) goto B10;
+        // cmp x19, w9, sxtw
+        if (ArmCondition.LT) goto B18;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B10:
+    B22:
         TailCall(System.String.Concat);
 
-    B11:
+    B23:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B13:
+    B25:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
@@ -156,12 +156,12 @@ class PathUtility
 
     public static string ReplaceDelimiter(string targetPath)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B4;
+    B7:
+        if (x0 == 0) goto B4;
         TailCall(System.String.Replace);
 
     B4:

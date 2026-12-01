@@ -25,7 +25,7 @@ class CharacterProfileContent
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B5;
+        if (x22 == 0) goto B5;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         return;
@@ -52,10 +52,10 @@ class CharacterProfileContent
 
     public void OnClickStoryButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -132,10 +132,10 @@ class CharacterProfileContent
 
     private void OnExitedScenario()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -153,10 +153,10 @@ class CharacterProfileContent
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Generated implementations: 2, 728 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -175,7 +175,7 @@ class CharacterProfileContent
 
     private void PlayScenario(bool existsVoice)
     {
-        // Generated implementations: 2, 280 bytes total.
+        // Generated implementations: 2, 284 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -280,10 +280,10 @@ class CharacterProfileContent
 
     B34:
         if (x8 == 0) goto B44;
-        if (w8 != 0) goto B37;
+        if (w9 != 0) goto B47;
         UnresolvedCall();
 
-    B37:
+    B47:
         AssetBundleNames.GetProfileStoryVoiceBundleName(/* … */);
         goto B40;
 
@@ -339,15 +339,15 @@ class CharacterProfileContent
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x0 == 0) goto B34;
         if (x0 == 0) goto B34;
-        // cmp w23, #1
+        // cmp w22, #1
         UnityEngine.GameObject.SetActive(/* … */);
-        // cmp w23, #1
+        // cmp w22, #1
         if (ArmCondition.NE) goto B10;
         if (x0 == 0) goto B34;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B34;
         UnityEngine.Transform.set_localPosition(/* … */);
-        goto B21;
+        goto B37;
 
     B10:
         if (x0 == 0) goto B34;
@@ -372,41 +372,41 @@ class CharacterProfileContent
         CallIndirect(x9);
         System.Enum.ToString(/* … */);
 
-    B21:
-        // cmp w23, #1
+    B37:
+        // cmp w22, #1
         CharacterProfileContent.SetupCharacterBaseView(/* … */);
         if (x0 == 0) goto B34;
         CharacterProfileUnitBaseView.Setup(/* … */);
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B24:
+    B39:
         AssetBundleNames.GetCharacterTrimAssetBundlelName(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B34;
+        if (x22 == 0) goto B34;
         UI.UITextureLoader.LoadSync(/* … */);
         AssetBundleNames.GetCharacterLabelVerticalAssetBundlelName(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B34;
+        if (x22 == 0) goto B34;
         UI.UITextureLoader.LoadSync(/* … */);
         AssetBundleNames.GetCharacterFullNameLineAssetBundleName(/* … */);
         AssetBundleNames.GetCharacterFullNameLineFileName(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B34;
+        if (x22 == 0) goto B34;
         UI.UITextureLoader.LoadSync(/* … */);
         if (x0 == 0) goto B34;
         CallIndirect(x9);
         if (x0 == 0) goto B34;
         CallIndirect(x9);
         CP.Extensions.StringExtensions.ChangeNonBreakingSpace(/* … */);
-        if (x23 == 0) goto B34;
+        if (x22 == 0) goto B34;
         CallIndirect(x9);
         if (x0 == 0) goto B34;
         UIPartsLogoThumbnail.Setup(/* … */);
@@ -457,10 +457,10 @@ class CharacterProfileContent
         // Async call: Sekai.UserDataManager.GetCharacterProfileEpisodeStatus x1
         // Async call: Sekai.UserEpisodeStatus.get_StoryType x1
         // Generated implementations: 2, 1160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

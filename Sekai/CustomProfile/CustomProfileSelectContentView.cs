@@ -34,10 +34,10 @@ class CustomProfileSelectContentView
     B6:
         if (x0 == 0) goto B20;
         _ = UnityEngine.GameObject.gameObject;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B9:
+    B23:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
 
@@ -63,11 +63,11 @@ class CustomProfileSelectContentView
         if (x0 == 0) goto B20;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B18:
-        if (x19 == 0) goto B20;
+    B26:
+        if (x0 == 0) goto B20;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         return;
 

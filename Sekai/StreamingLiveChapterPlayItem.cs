@@ -47,20 +47,20 @@ class StreamingLiveChapterPlayItem
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B31;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B10:
-        if (x23 != 0) goto B14;
-        if (w9 != 0) goto B13;
+    B32:
+        if (x1 != 0) goto B34;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B13:
+    B33:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B34:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B16;
         UnresolvedCall();
@@ -72,10 +72,10 @@ class StreamingLiveChapterPlayItem
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B31;
         _ = TMPro.TMP_Text.rectTransform;
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B20:
+    B37:
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         if (x0 == 0) goto B31;
         UI.UIPartsMarquee.set_EnableMarquee(/* … */);

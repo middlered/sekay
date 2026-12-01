@@ -177,12 +177,12 @@ class FixtureColorDataCollectionFactory
     B23:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B52;
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B27:
+    B81:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -277,33 +277,33 @@ class FixtureColorDataCollectionFactory
 
     B61:
         UnresolvedCall();
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
 
-    B77:
+    B82:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B80;
+        if (ArmCondition.NE) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B53;
         UnresolvedCall();
 
-    B80:
+    B85:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

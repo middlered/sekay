@@ -5,25 +5,25 @@ class NPCAvatarCommunicationWhileDoingWaitController
 {
     private static void ApplyCharacterTalkData(List<NPCAvatarPresenter> npcAvatarPresenters, NPCAvatarAITalkData aiModelAITalkData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B18;
+    B28:
+        if (x0 == 0) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -34,7 +34,8 @@ class NPCAvatarCommunicationWhileDoingWaitController
         UnresolvedCall();
         if (x20 == 0) goto B17;
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
         Mysekai.NPCAvatarAIModel.ForceUpdateCommunicationWhileDoingWaitObjective(/* … */);
@@ -51,20 +52,20 @@ class NPCAvatarCommunicationWhileDoingWaitController
 
     B18:
         UnresolvedCall();
-        goto B21;
-        goto B21;
-        goto B21;
+        goto B32;
+        goto B32;
+        goto B32;
 
-    B21:
+    B32:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B16;
         UnresolvedCall();
 
-    B24:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -138,18 +139,18 @@ class NPCAvatarCommunicationWhileDoingWaitController
         Mysekai.MysekaiTalkUtility.GetCenterPosition(/* … */);
         if (x19 == 0) goto B22;
 
-    B3:
+    B33:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -158,16 +159,16 @@ class NPCAvatarCommunicationWhileDoingWaitController
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B12:
+    B35:
         Mysekai.MysekaiUtility.GetRotateTime(/* … */);
-        if (x22 == 0) goto B23;
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if (x20 == 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B15:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -178,7 +179,7 @@ class NPCAvatarCommunicationWhileDoingWaitController
     B16:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B17:
+    B37:
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
@@ -198,30 +199,30 @@ class NPCAvatarCommunicationWhileDoingWaitController
     B21:
         UnresolvedCall();
         Mysekai.MysekaiTalkUtility.GetCenterPosition(/* … */);
-        if (x19 != 0) goto B3;
+        if (x19 != 0) goto B33;
 
     B22:
         UnresolvedCall();
 
     B23:
         UnresolvedCall();
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
 
-    B29:
+    B38:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B17;
+        if (x19 == 0) goto B37;
         UnresolvedCall();
 
-    B32:
+    B41:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -242,10 +243,10 @@ class NPCAvatarCommunicationWhileDoingWaitController
         if (x19 == 0) goto B20;
         if (x8 == 0) goto B20;
         if (x8 == 0) goto B20;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B7:
+    B23:
         Mysekai.MysekaiTalkUtility.GetCenterPosition(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B20;
@@ -297,12 +298,12 @@ class NPCAvatarCommunicationWhileDoingWaitController
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B24;
 
-    B9:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B10:
@@ -313,9 +314,10 @@ class NPCAvatarCommunicationWhileDoingWaitController
         UnresolvedCall();
         if (x19 == 0) goto B15;
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x8 == 0) goto B15;
-        if (w9 != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
         if (x0 == 0) goto B15;
         Mysekai.NPCAvatarAIModel.ForceUpdateObjective(/* … */);
         goto B5;
@@ -351,13 +353,13 @@ class NPCAvatarCommunicationWhileDoingWaitController
 
     private static UniTask<bool> WaitAndRotateCharacter(NPCAvatarModel model, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 2748 bytes, 190 blocks, 70 conditional branches.
+        // Async MoveNext: 2704 bytes, 184 blocks, 64 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.FixtureController.get_ActionPoints x1
-        // Async call: Sekai.Mysekai.FixtureController.get_IsDisposed x2
         // Async call: Sekai.Mysekai.FixtureController.get_LocatedSiteType x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SitePosition x1
+        // Async call: Sekai.Mysekai.NPCAvatarAITalkData.get_TargetFixture x2
         // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.IsWhileDoingWaitTalkType x1
         // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.RotateCenterAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.UpdateIKState x1
@@ -376,17 +378,17 @@ class NPCAvatarCommunicationWhileDoingWaitController
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 3, 2880 bytes total.
+        // Generated implementations: 3, 2832 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -398,30 +400,29 @@ class NPCAvatarCommunicationWhileDoingWaitController
 
     public static UniTask WaitWhileCommunicationAsync(NPCBehaviourReferences references, CancellationToken objectiveCancellationToken)
     {
-        // Async MoveNext: 3980 bytes, 278 blocks, 106 conditional branches.
+        // Async MoveNext: 3804 bytes, 273 blocks, 103 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
         // Async call: Sekai.ClientConfig.Mysekai.get_CommunicationWhileDoingWaitTime x1
-        // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
-        // Async call: Sekai.Mysekai.NPCAvatarAIController.TryCancel x1
         // Async call: Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarAIModel.UpdateCommunicationWhileDoingWaitType x2
         // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.HideTweet x2
         // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.ShowTweet x1
         // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.WaitAndRotateCharacter x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 3, 4040 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3864 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

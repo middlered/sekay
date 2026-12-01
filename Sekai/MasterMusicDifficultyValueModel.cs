@@ -38,16 +38,21 @@ class MasterMusicDifficultyValueModel
 
     B2:
         if (x20 == 0) goto B4;
-        // cmp x9, x8
-        if (ArmCondition.EQ) goto B5;
+        // cmp x8, x1
+        if (ArmCondition.EQ) goto B7;
 
     B4:
         return Result();
 
-    B5:
+    B7:
+        // cmp x8, x9
+        if (ArmCondition.NE) goto B9;
         UnresolvedCall();
         // cmp w9, w8
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public override int GetHashCode()

@@ -5,10 +5,10 @@ class MysekaiGateSkinDetailInfoView
 {
     public MysekaiGateSkinDetailInfoView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiGateDetailInfoViewBase<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -27,10 +27,10 @@ class MysekaiGateSkinDetailInfoView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -42,10 +42,10 @@ class MysekaiGateSkinDetailInfoView
 
     public override void Release()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.Object3DPreview.Release);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -55,10 +55,10 @@ class MysekaiGateSkinDetailInfoView
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         UI.CustomTextMesh.SetText(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B5:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -76,10 +76,10 @@ class MysekaiGateSkinDetailInfoView
 
     public override void Setup(MysekaiGateSkinDetailInfoViewDataModel viewDataModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         TailCall(Sekai.Mysekai.MysekaiGateSkinDetailInfoView.Setup);
     }
@@ -92,10 +92,10 @@ class MysekaiGateSkinDetailInfoView
         // Async call: Sekai.Mysekai.MysekaiGateSkinDetailInfoView.CreateFixtureGateAsync x1
         // Async call: Sekai.Mysekai.Object3DPreview.Setup x1
         // Generated implementations: 2, 928 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -159,8 +159,10 @@ class MysekaiGateSkinDetailInfoView
         if (x0 == 0) goto B12;
         UI.CustomButton.SetActive(/* … */);
         if (x8 == 0) goto B12;
-        if (w9 == 0) goto B9;
-        if (w8 == 0) goto B10;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x0 == 0) goto B12;
         UnityEngine.Behaviour.set_enabled(/* … */);
         UnresolvedCall();
@@ -187,14 +189,14 @@ class MysekaiGateSkinDetailInfoView
     B2:
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
-        // cmp w8, #0
         UI.CustomButton.SetActive(/* … */);
         if (x8 == 0) goto B12;
-        if (w9 == 0) goto B7;
+        if ((w9 & (1UL << 0)) == 0) goto B15;
         return;
 
-    B7:
-        if (w8 == 0) goto B10;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x0 == 0) goto B12;
         UnityEngine.Behaviour.set_enabled(/* … */);
         UnresolvedCall();
@@ -219,7 +221,8 @@ class MysekaiGateSkinDetailInfoView
 
     B2:
         if (x8 == 0) goto B15;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B15;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B15;

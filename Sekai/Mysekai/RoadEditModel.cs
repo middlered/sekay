@@ -32,10 +32,10 @@ class RoadEditModel
 
     public void AddJointData(int fixtureId, MysekaiUniqueID uId, FixtureLayoutData layoutData)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.GridData.AddJointData);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -112,10 +112,10 @@ class RoadEditModel
 
     public void ClearPlanningGridData()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.GridData.RemoveAllTileData);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -152,17 +152,16 @@ class RoadEditModel
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B6;
         UnresolvedCall();
 
-    B4:
-        Mysekai.FieldUtility.CreateGridBound(/* … */);
-        return Result();
+    B6:
+        TailCall(Sekai.Mysekai.FieldUtility.CreateGridBound);
     }
 
     public Vector3 GetSelectedFixtureCenterPosition()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -170,14 +169,14 @@ class RoadEditModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B34:
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B4:
+    B35:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B8;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -190,12 +189,12 @@ class RoadEditModel
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -271,10 +270,10 @@ class RoadEditModel
 
     public void RemovePreviewJointData(GridPosition min, Vector3Int size, MysekaiUniqueID uid)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.GridData.RemoveJointData);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

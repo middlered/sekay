@@ -5,12 +5,12 @@ class AnotherVocalState
 {
     public AnotherVocalState(ScreenLayerCharacterArchive owner, CharacterArchivePageBase targetPage, Action<bool> setActiveInfoButton)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -23,10 +23,10 @@ class AnotherVocalState
 
     B5:
         // cmp x9, x8
-        goto B9;
+        goto B13;
 
     B6:
-        goto B9;
+        goto B13;
 
     B7:
         // cmp x10, x8
@@ -35,7 +35,7 @@ class AnotherVocalState
 
     B8:
 
-    B9:
+    B13:
         UnresolvedCall();
         CallConstructor<CharacterArchive.SortFilterDisplayStatus>(/* … */);
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
@@ -100,30 +100,30 @@ class AnotherVocalState
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B30;
-        if (w9 == 0) goto B15;
-        if (w8 == 0) goto B18;
-        if (x20 != 0) goto B22;
-        goto B19;
+        if (w10 == 0) goto B40;
+        if (w9 == 0) goto B42;
+        if (x19 != 0) goto B46;
+        goto B43;
 
-    B15:
-        if (w8 == 0) goto B31;
-        if (x20 != 0) goto B35;
-        goto B32;
+    B40:
+        if (w9 == 0) goto B47;
+        if (x19 != 0) goto B51;
+        goto B48;
 
-    B18:
+    B42:
         UnresolvedCall();
-        if (x20 != 0) goto B22;
+        if (x19 != 0) goto B46;
 
-    B19:
-        if (w9 != 0) goto B21;
+    B43:
+        if (w10 != 0) goto B45;
         UnresolvedCall();
 
-    B21:
+    B45:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
+    B46:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B24;
@@ -152,20 +152,20 @@ class AnotherVocalState
     B30:
         UnresolvedCall();
 
-    B31:
+    B47:
         UnresolvedCall();
-        if (x20 != 0) goto B35;
+        if (x19 != 0) goto B51;
 
-    B32:
-        if (w9 != 0) goto B34;
+    B48:
+        if (w10 != 0) goto B50;
         UnresolvedCall();
 
-    B34:
+    B50:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B35:
+    B51:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B24;
@@ -189,7 +189,7 @@ class AnotherVocalState
 
     private List<CharacterArchiveAnotherVocalCell.ViewData> CreateViewData()
     {
-        // Generated implementations: 2, 440 bytes total.
+        // Generated implementations: 2, 436 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -214,21 +214,21 @@ class AnotherVocalState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B44;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B57;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B57:
         UnresolvedCall();
-        goto B10;
+        goto B58;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B58:
+        CallIndirect(x9);
 
     B11:
         if (x20 == 0) goto B39;
@@ -248,7 +248,7 @@ class AnotherVocalState
     B18:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if (x20 == 0) goto B41;
+        if (x20 == 0) goto B40;
         if (x9 == 0) goto B24;
 
     B22:
@@ -267,7 +267,7 @@ class AnotherVocalState
         if (x0 == 0) goto B42;
         UnresolvedCall();
         CallConstructor<CharacterArchive.CharacterArchiveAnotherVocalCell.ViewData>(/* … */);
-        if (x19 == 0) goto B40;
+        if (x19 == 0) goto B41;
         UnresolvedCall();
         goto B11;
 
@@ -317,22 +317,22 @@ class AnotherVocalState
 
     B45:
         UnresolvedCall();
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
 
-    B51:
+    B59:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B55;
+        if (ArmCondition.NE) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B30;
         goto B37;
 
-    B55:
+    B61:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -340,34 +340,34 @@ class AnotherVocalState
 
     public override void Dispose()
     {
-        if (x8 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if (x8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B3:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B4:
+    B8:
         return;
     }
 
     private UniTask DisposeAsync()
     {
-        // Async MoveNext: 944 bytes, 56 blocks, 21 conditional branches.
+        // Async MoveNext: 920 bytes, 54 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.CharacterArchive.State.BaseCharacterArchivePageState.DisposeAsset x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 956 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 932 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -377,11 +377,11 @@ class AnotherVocalState
 
     private bool IsEnabledFilter(CharacterArchiveSortFilterData sortFilterData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         // cmp w8, #0
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -438,10 +438,10 @@ class AnotherVocalState
         // Async call: Sekai.CharacterArchive.State.AnotherVocalState.ShowAnotherVocalArchiveWindowDialog x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Generated implementations: 2, 400 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -469,7 +469,7 @@ class AnotherVocalState
 
     public override void OpenFilerDialog(Action<SortFilterDisplayStatus> onUpdateSortFilter)
     {
-        // Generated implementations: 1, 192 bytes total.
+        // Generated implementations: 1, 188 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -485,14 +485,14 @@ class AnotherVocalState
         UnresolvedCall();
         UnresolvedCall();
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B9;
+        if (x23 == 0) goto B9;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B9;
@@ -506,14 +506,14 @@ class AnotherVocalState
 
     private void RefreshAllPage()
     {
-        // Generated implementations: 1, 416 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 412 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
         CharacterArchive.State.AnotherVocalState.CreateShowViewData(/* … */);
         UnresolvedCall();
@@ -522,14 +522,14 @@ class AnotherVocalState
         // cmp w8, #0
         CharacterArchive.ScreenLayerCharacterArchive.SetActiveNoContentsMessage(/* … */);
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
         if (w8 == 0) goto B10;
 
     B7:
         if (x20 != 0) goto B11;
         goto B18;
 
-    B9:
+    B22:
         UnresolvedCall();
         if (w8 != 0) goto B7;
 

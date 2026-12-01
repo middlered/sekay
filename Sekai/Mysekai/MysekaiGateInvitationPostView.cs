@@ -30,7 +30,7 @@ class MysekaiGateInvitationPostView
 
     private Color GetIdleParticleColor(UnitType unitType)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -157,7 +157,8 @@ class MysekaiGateInvitationPostView
 
     public void RefreshAnimation()
     {
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -234,20 +235,20 @@ class MysekaiGateInvitationPostView
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B12:
+    B38:
         CP.LogUtility.LogError(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B36;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B16:
+    B40:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x0 == 0) goto B36;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
@@ -255,9 +256,15 @@ class MysekaiGateInvitationPostView
         // cmp w8, #1
         if (ArmCondition.LT) goto B31;
 
-    B20:
-        if (x24 == 0) goto B36;
+    B42:
+        if (x21 == 0) goto B36;
         _ = UnityEngine.Object.name;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B44;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        goto B29;
+
+    B44:
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -271,21 +278,15 @@ class MysekaiGateInvitationPostView
 
     B25:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B27;
-        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        goto B29;
-
-    B27:
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B30;
+        if ((w0 & (1UL << 0)) == 0) goto B46;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
 
     B29:
         UnresolvedCall();
 
-    B30:
-        // cmp w26, w8
-        if (ArmCondition.LT) goto B20;
+    B46:
+        // cmp w23, w8
+        if (ArmCondition.LT) goto B42;
 
     B31:
         return;
@@ -335,12 +336,12 @@ class MysekaiGateInvitationPostView
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -367,23 +368,23 @@ class MysekaiGateInvitationPostView
 
     B16:
         UnresolvedCall();
-        goto B22;
-        goto B22;
-        goto B22;
-        goto B22;
-        goto B22;
-        goto B22;
+        goto B27;
+        goto B27;
+        goto B27;
+        goto B27;
+        goto B27;
+        goto B27;
 
-    B22:
+    B27:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B25;
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B25:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

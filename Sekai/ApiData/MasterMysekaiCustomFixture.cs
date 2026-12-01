@@ -23,15 +23,15 @@ class MasterMysekaiCustomFixture
     B2:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B5:
+    B37:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B39;
         UnresolvedCall();
 
-    B7:
+    B39:
         System.Enum.Parse(/* … */);
         if (x0 == 0) goto B35;
         // cmp x8, x9
@@ -41,15 +41,15 @@ class MasterMysekaiCustomFixture
     B10:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B18;
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B13:
+    B40:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B15:
+    B42:
         System.Enum.Parse(/* … */);
         if (x0 == 0) goto B35;
         // cmp x8, x9
@@ -59,17 +59,26 @@ class MasterMysekaiCustomFixture
     B18:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B26;
-        if (w8 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
+        if (w9 == 0) goto B47;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B23;
-        UnresolvedCall();
+        if (w9 == 0) goto B48;
 
-    B23:
+    B45:
+        System.Enum.Parse(/* … */);
+        if (x0 != 0) goto B24;
+        goto B35;
+
+    B47:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B45;
+
+    B48:
+        UnresolvedCall();
         System.Enum.Parse(/* … */);
         if (x0 == 0) goto B35;
+
+    B24:
         // cmp x8, x9
         if (ArmCondition.NE) goto B36;
         UnresolvedCall();
@@ -77,23 +86,31 @@ class MasterMysekaiCustomFixture
     B26:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B34;
-        if (w8 != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
+        if (w9 == 0) goto B52;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
+        if (w9 == 0) goto B53;
 
-    B31:
+    B51:
         System.Enum.Parse(/* … */);
         if (x0 == 0) goto B35;
+
+    B32:
         // cmp x8, x9
         if (ArmCondition.NE) goto B36;
         UnresolvedCall();
 
     B34:
         return;
+
+    B52:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B51;
+
+    B53:
+        UnresolvedCall();
+        System.Enum.Parse(/* … */);
+        if (x0 != 0) goto B32;
 
     B35:
         UnresolvedCall();

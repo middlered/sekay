@@ -53,15 +53,15 @@ class FillNumber
 
     public void UpdateNumber()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if (w9 == 0) goto B34;
 
-    B2:
+    B32:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B6;
         goto B10;
 
-    B4:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,9 +72,9 @@ class FillNumber
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B32;
 
-    B5:
+    B34:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B10;
@@ -95,14 +95,14 @@ class FillNumber
     B10:
         System.Int32.ToString(/* … */);
         if (x0 == 0) goto B30;
-        // cmp w24, #1
-        if (ArmCondition.LT) goto B14;
+        // cmp w23, #1
+        if (ArmCondition.LT) goto B37;
 
-    B13:
+    B36:
         System.String.Concat(/* … */);
-        if (ArmCondition.NE) goto B13;
+        if (ArmCondition.NE) goto B36;
 
-    B14:
+    B37:
         UnresolvedCall();
         if (x0 == 0) goto B30;
         if (w8 == 0) goto B29;

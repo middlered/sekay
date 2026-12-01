@@ -36,20 +36,16 @@ class PlayerAvatarLockOnState
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B15;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B13;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
 
     B12:
         // fcmp s0, s1
         return Result();
-
-    B13:
-        UnresolvedCall();
-        if (w8 != 0) goto B12;
-
-    B14:
-        UnresolvedCall();
-        goto B12;
 
     B15:
         UnresolvedCall();
@@ -69,8 +65,11 @@ class PlayerAvatarLockOnState
 
     B5:
         if (x19 == 0) goto B8;
-        if (x8 == 0) goto B8;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.PlayAnimation);
+        if (x20 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.Avatar.AvatarBase.ChangeMotion);
 
     B8:
         UnresolvedCall();

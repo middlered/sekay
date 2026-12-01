@@ -124,7 +124,7 @@ class MusicShopVocalFilterContent
 
     public void Setup(VocalTypeFilteredData filteredData)
     {
-        // Generated implementations: 3, 108 bytes total.
+        // Generated implementations: 3, 100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

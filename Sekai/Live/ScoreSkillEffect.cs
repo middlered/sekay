@@ -11,6 +11,8 @@ class ScoreSkillEffect
         if (x8 == 0) goto B34;
         goto B6;
 
+    B36:
+
     B4:
 
     B5:
@@ -29,8 +31,8 @@ class ScoreSkillEffect
         if (x8 == 0) goto B34;
         // cmp w22, w9
         if (ArmCondition.HS) goto B35;
-        if (x8 == 0) goto B34;
-        goto B4;
+        if (x8 != 0) goto B36;
+        goto B34;
 
     B15:
         if (x8 == 0) goto B34;

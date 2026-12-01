@@ -97,7 +97,7 @@ class GachaCategoryVoicePageView
 
     public override void SetPageInputs()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

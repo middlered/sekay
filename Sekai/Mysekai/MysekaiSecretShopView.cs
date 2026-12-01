@@ -5,7 +5,7 @@ class MysekaiSecretShopView
 {
     static MysekaiSecretShopView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13,7 +13,7 @@ class MysekaiSecretShopView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -28,10 +28,10 @@ class MysekaiSecretShopView
 
     private void DisableSkipAnimationButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -67,10 +67,10 @@ class MysekaiSecretShopView
 
     private void EnableSkipAnimationButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -90,12 +90,12 @@ class MysekaiSecretShopView
 
     public UniTask HideItemDetailViewAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1144 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1096 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -120,12 +120,12 @@ class MysekaiSecretShopView
 
     public UniTask HideListViewAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1144 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1096 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -141,17 +141,17 @@ class MysekaiSecretShopView
 
     public UniTask PlayCloseAnimationAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1256 bytes, 79 blocks, 33 conditional branches.
+        // Async MoveNext: 1196 bytes, 76 blocks, 30 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.Mysekai.MysekaiUtility.HasMysekaiColorfulPass x1
         // Async call: Sekai.SoundManager.PlaySE x1
         // Async call: Sekai.SoundManager.StopSE x1
-        // Generated implementations: 2, 1268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1208 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -162,7 +162,7 @@ class MysekaiSecretShopView
 
     public UniTask PlayConnectingAnimationAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1552 bytes, 104 blocks, 40 conditional branches.
+        // Async MoveNext: 1512 bytes, 101 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -175,11 +175,11 @@ class MysekaiSecretShopView
         // Async call: Sekai.UI.CustomButton.SetActive x2
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 2, 1564 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1524 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -190,7 +190,7 @@ class MysekaiSecretShopView
 
     public UniTask PlayResultAnimationAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1608 bytes, 104 blocks, 41 conditional branches.
+        // Async MoveNext: 1560 bytes, 101 blocks, 38 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -203,11 +203,11 @@ class MysekaiSecretShopView
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 3, 1748 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1700 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -234,7 +234,7 @@ class MysekaiSecretShopView
 
     public UniTask PlayStartUpAnimationAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1552 bytes, 104 blocks, 40 conditional branches.
+        // Async MoveNext: 1512 bytes, 101 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -247,11 +247,11 @@ class MysekaiSecretShopView
         // Async call: Sekai.UI.CustomButton.SetActive x2
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 2, 1564 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1524 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -262,19 +262,19 @@ class MysekaiSecretShopView
 
     public void RefreshItemDetailView(SecretShopItemDetailViewModel viewModel)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.SecretShopItemDetailView.Refresh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void RefreshListView(SecretShopListViewModel listViewModel)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.SecretShopListView.Refresh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -360,12 +360,12 @@ class MysekaiSecretShopView
 
     public UniTask ShowItemDetailViewAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1144 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1096 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -390,12 +390,12 @@ class MysekaiSecretShopView
 
     public UniTask ShowListViewAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1144 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1096 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -23,10 +23,10 @@ class UIPartsSelectCost
         if (x8 == 0) goto B4;
         // cmp w1, w10
         // cmp w9, w1
-        if (x8 == 0) goto B3;
-        CallIndirect(x9);
+        if (x9 == 0) goto B7;
+        CallIndirect(x10);
 
-    B3:
+    B7:
         UI.UIPartsSelectCost.UpdateItemSelectNumDisplay(/* … */);
         return;
 
@@ -36,21 +36,21 @@ class UIPartsSelectCost
 
     public void DisableSliderSE()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private int GetSelectedNum(int num)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w1, w8
         // cmp w9, w1
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -79,10 +79,10 @@ class UIPartsSelectCost
         if (x8 == 0) goto B4;
         // cmp w9, w11
         // cmp w10, w9
-        if (x8 == 0) goto B3;
-        CallIndirect(x9);
+        if (x9 == 0) goto B7;
+        CallIndirect(x10);
 
-    B3:
+    B7:
         UI.UIPartsSelectCost.UpdateItemSelectNumDisplay(/* … */);
         return;
 
@@ -95,10 +95,10 @@ class UIPartsSelectCost
         if (x8 == 0) goto B4;
         // cmp w11, w12
         // cmp w10, w11
-        if (x8 == 0) goto B3;
-        CallIndirect(x9);
+        if (x9 == 0) goto B7;
+        CallIndirect(x10);
 
-    B3:
+    B7:
         UI.UIPartsSelectCost.UpdateItemSelectNumDisplay(/* … */);
         return;
 
@@ -122,20 +122,24 @@ class UIPartsSelectCost
         // cmp w8, #8
         if (ArmCondition.LT) goto B16;
         if (x8 == 0) goto B19;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B9:
+    B21:
         // fcmp s9, s0
         // fcmp s0, s1
         // fcmp s1, s0
-        if (ArmCondition.PL) goto B12;
+        if (ArmCondition.PL) goto B22;
         if (x8 == 0) goto B19;
         goto B15;
 
-    B12:
-        if (w8 == 0) goto B17;
-        if (w8 == 0) goto B18;
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
 
     B14:
         // fcmp s0, s1
@@ -145,14 +149,6 @@ class UIPartsSelectCost
 
     B16:
         return;
-
-    B17:
-        UnresolvedCall();
-        if (w8 != 0) goto B14;
-
-    B18:
-        UnresolvedCall();
-        goto B14;
 
     B19:
         UnresolvedCall();
@@ -171,26 +167,22 @@ class UIPartsSelectCost
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         _ = InputManager.ControledSelectable;
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B13;
 
     B6:
         return;
 
-    B7:
-        if (w8 == 0) goto B10;
-        if (w8 == 0) goto B11;
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
 
     B9:
         // fcmp s0, s1
         TailCall(Sekai.UI.UIPartsSelectCost.UpdateSelectedNum);
-
-    B10:
-        UnresolvedCall();
-        if (w8 != 0) goto B9;
-
-    B11:
-        UnresolvedCall();
-        goto B9;
 
     B12:
         UnresolvedCall();
@@ -199,10 +191,10 @@ class UIPartsSelectCost
     public void Refresh(int selectedNum)
     {
         if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
-        CallIndirect(x9);
+        if (x9 == 0) goto B7;
+        CallIndirect(x10);
 
-    B3:
+    B7:
         UI.UIPartsSelectCost.UpdateItemSelectNumDisplay(/* … */);
         return;
 
@@ -239,10 +231,10 @@ class UIPartsSelectCost
 
     public void SetEnabledIncrementButton(bool isEnabled)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -286,10 +278,10 @@ class UIPartsSelectCost
 
     public void SetSliderPositionOneValueMax()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomSlider.SetSliderPositionOneValueMax);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -312,7 +304,7 @@ class UIPartsSelectCost
 
     B4:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B41;
         goto B20;
 
     B6:
@@ -324,8 +316,9 @@ class UIPartsSelectCost
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B20;
 
-    B8:
-        if (w8 == 0) goto B20;
+    B41:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         if ((w8 & (1UL << 0)) == 0) goto B13;
         if (w8 == 0) goto B14;
 
@@ -333,8 +326,7 @@ class UIPartsSelectCost
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B15;
 
-    B12:
-        // cmp w8, #0
+    B42:
         goto B16;
 
     B13:
@@ -344,7 +336,7 @@ class UIPartsSelectCost
     B14:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B12;
+        if (w0 != 0) goto B42;
 
     B15:
 
@@ -357,50 +349,50 @@ class UIPartsSelectCost
         UnityEngine.GameObject.SetActive(/* … */);
 
     B20:
-        if ((w8 & (1UL << 0)) == 0) goto B24;
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B46;
+        if (w9 == 0) goto B47;
 
-    B22:
+    B44:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B26;
 
-    B23:
-        // cmp w8, #0
+    B45:
         goto B27;
 
-    B24:
+    B46:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if (w9 != 0) goto B44;
 
-    B25:
+    B47:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B23;
+        if (w0 != 0) goto B45;
 
     B26:
 
     B27:
         if (x21 == 0) goto B40;
         UI.CustomTextMesh.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B32;
-        if (w8 == 0) goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B51;
+        if (w9 == 0) goto B52;
 
-    B30:
+    B50:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B34;
+        if (w0 != 0) goto B53;
         goto B39;
 
-    B32:
+    B51:
         UnresolvedCall();
-        if (w8 != 0) goto B30;
+        if (w9 != 0) goto B50;
 
-    B33:
+    B52:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B39;
 
-    B34:
-        if (w8 == 0) goto B39;
+    B53:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B39;
         if (x20 == 0) goto B40;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -427,11 +419,12 @@ class UIPartsSelectCost
 
     private void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x20 == 0) goto B8;
         if (w8 == 0) goto B11;
 
@@ -479,10 +472,10 @@ class UIPartsSelectCost
     private void UpdateItemSelectNum(int num)
     {
         if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
-        CallIndirect(x9);
+        if (x9 == 0) goto B7;
+        CallIndirect(x10);
 
-    B3:
+    B7:
         UI.UIPartsSelectCost.UpdateItemSelectNumDisplay(/* … */);
         return;
 
@@ -504,7 +497,7 @@ class UIPartsSelectCost
 
     B6:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B18;
         goto B14;
 
     B8:
@@ -516,8 +509,9 @@ class UIPartsSelectCost
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B14;
 
-    B10:
-        if (w8 == 0) goto B14;
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (x8 == 0) goto B17;
         if (x20 == 0) goto B17;
         // cmp w21, w9
@@ -560,10 +554,10 @@ class UIPartsSelectCost
         // cmp w8, #8
         if (ArmCondition.LT) goto B13;
         if (x8 == 0) goto B36;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B12:
+    B38:
         // fcmp s9, s0
         // fcmp s0, s1
         // fcmp s1, s0
@@ -573,39 +567,41 @@ class UIPartsSelectCost
         _ = UnityEngine.Behaviour.enabled;
         if (w0 == 0) goto B23;
         if (x8 == 0) goto B36;
-        if (w8 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         if (x8 == 0) goto B36;
         // cmp w21, w8
         if (ArmCondition.EQ) goto B23;
-        if (w8 != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B43;
         UnresolvedCall();
 
-    B21:
-        if (x20 == 0) goto B36;
+    B43:
+        if (x0 == 0) goto B36;
         SoundManager.PlaySEOneShot(/* … */);
 
     B23:
-        if ((w8 & (1UL << 0)) == 0) goto B27;
-        if (w8 == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B47;
+        if (w9 == 0) goto B48;
 
-    B25:
+    B46:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B29;
+        if (w0 != 0) goto B49;
         goto B32;
 
-    B27:
+    B47:
         UnresolvedCall();
-        if (w8 != 0) goto B25;
+        if (w9 != 0) goto B46;
 
-    B28:
+    B48:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B32;
 
-    B29:
-        if (w8 == 0) goto B32;
+    B49:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B32;
         if (x20 == 0) goto B36;
         // cmp w21, w9
         // cmp w8, w21
@@ -627,21 +623,21 @@ class UIPartsSelectCost
 
     public int get_SliderMaxValue()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // fcmp s0, s1
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_SliderMinValue()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // fcmp s0, s1
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -659,26 +655,25 @@ class UIPartsSelectCost
     private bool get_isEnabledInputField()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B9;
 
-    B2:
+    B7:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 == 0) goto B10;
 
-    B3:
+    B8:
         return Result();
 
     B4:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B7;
 
-    B5:
+    B9:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B3;
+        if (w0 != 0) goto B8;
 
-    B6:
-        // cmp w8, #0
+    B10:
         return Result();
     }
 

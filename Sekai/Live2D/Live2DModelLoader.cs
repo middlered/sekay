@@ -74,7 +74,7 @@ class Live2DModelLoader
 
     public void LoadAssetBundle(AssetBundleLoader loader, Live2DBuildModelData buildData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -86,7 +86,7 @@ class Live2DModelLoader
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B78:
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B73;
@@ -155,12 +155,12 @@ class Live2DModelLoader
         if (x8 == 0) goto B73;
         // cmp x28, x9
         if (ArmCondition.HS) goto B74;
-        if (w8 == 0) goto B32;
+        if (w9 == 0) goto B81;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B19;
         goto B33;
 
-    B32:
+    B81:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B19;
@@ -183,10 +183,10 @@ class Live2DModelLoader
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B55;
         if (x8 == 0) goto B73;
-        if (w8 != 0) goto B43;
+        if (w9 != 0) goto B84;
         UnresolvedCall();
 
-    B43:
+    B84:
         System.IO.Path.GetFileName(/* … */);
         if (x25 == 0) goto B73;
         UnresolvedCall();
@@ -223,21 +223,21 @@ class Live2DModelLoader
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B72;
         if (x8 == 0) goto B73;
-        if (w8 != 0) goto B60;
+        if (w9 != 0) goto B87;
         UnresolvedCall();
 
-    B60:
+    B87:
         System.IO.Path.GetFileName(/* … */);
         if (x20 == 0) goto B73;
         UnresolvedCall();
         CallIndirect(x8);
         UnresolvedCall();
-        if (w8 == 0) goto B64;
+        if (w9 == 0) goto B90;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B65;
         goto B72;
 
-    B64:
+    B90:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B72;
@@ -274,7 +274,7 @@ class Live2DModelLoader
 
     public void LoadAssetBundle(string assetBundleName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -284,8 +284,8 @@ class Live2DModelLoader
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
@@ -356,16 +356,20 @@ class Live2DModelLoader
 
     public IEnumerator LoadAssetBundleAsync(string assetBundleName)
     {
-        // Generated implementations: 9, 3616 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 9, 3640 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Live2D.Live2DModelLoader.<LoadAssetBundleAsync>d__25>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void LoadResource(string resourcePath)
@@ -554,167 +558,167 @@ class Live2DModelLoader
 
     B72:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B73:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B74:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B75:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B76:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B77:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B78:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B79:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B80:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B81:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B82:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B83:
         UnresolvedCall();
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B84:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B85:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B86:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B87:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B88:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B89:
         UnresolvedCall();
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B90:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B91:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B92:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B93:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B94:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B95:
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B96:
         UnresolvedCall();
         UnresolvedCall();
-        goto B156;
+        goto B161;
 
     B97:
         UnresolvedCall();
         UnresolvedCall();
-        goto B156;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
-        goto B150;
+        goto B161;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B158;
 
-    B150:
+    B158:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B157;
+        if (ArmCondition.NE) goto B160;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -727,30 +731,35 @@ class Live2DModelLoader
     B154:
         TailCall(CP.LogUtility.LogException);
 
+    B160:
+        UnresolvedCall();
+
     B155:
         UnresolvedCall();
         UnresolvedCall();
 
-    B156:
+    B161:
         UnresolvedCall();
-
-    B157:
         UnresolvedCall();
         UnresolvedCall();
     }
 
     public IEnumerator LoadResourceAsync(string resourcePath)
     {
-        // Generated implementations: 6, 2856 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 2876 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Live2D.Live2DModelLoader.<LoadResourceAsync>d__22>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public Live2DBuildModelData get_BuildData()

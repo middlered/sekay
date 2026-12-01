@@ -22,19 +22,19 @@ class TouchEffect
 
     public void EndFollowEffect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.TouchFollowEffect.EndEffect);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void EndLongTapEffect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.TouchLongTapEffect.EndEffect);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

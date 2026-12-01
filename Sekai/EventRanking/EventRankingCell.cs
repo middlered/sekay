@@ -193,7 +193,7 @@ class EventRankingCell
 
     private void SetHonors(UserProfileHonor[] profileHonors, UserHonorMission[] userHonorMissions)
     {
-        // Generated implementations: 1, 412 bytes total.
+        // Generated implementations: 1, 408 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -333,15 +333,15 @@ class EventRankingCell
         // cmp x9, #0xc34
         if (ArmCondition.LS) goto B28;
         // cmp x8, x9
-        if (ArmCondition.LS) goto B33;
+        if (ArmCondition.LS) goto B51;
         if (x0 == 0) goto B40;
         _ = TMPro.TMP_Text.transform;
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
 
-    B14:
-        if (x19 == 0) goto B40;
-        goto B38;
+    B43:
+        if (x0 == 0) goto B40;
+        goto B37;
 
     B16:
         if (x0 == 0) goto B40;
@@ -363,35 +363,35 @@ class EventRankingCell
     B23:
         if (x0 == 0) goto B40;
         _ = TMPro.TMP_Text.transform;
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
 
-    B26:
-        if (x19 == 0) goto B40;
-        goto B39;
+    B47:
+        if (x0 == 0) goto B40;
+        goto B56;
 
     B28:
         if (x0 == 0) goto B40;
         _ = TMPro.TMP_Text.transform;
-        if (w8 != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
-
-    B31:
-        if (x19 == 0) goto B40;
-        goto B38;
 
     B33:
         if (x0 == 0) goto B40;
+        goto B37;
+
+    B51:
+        if (x0 == 0) goto B40;
         _ = TMPro.TMP_Text.transform;
-        if (w8 != 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
 
-    B36:
-        if (x19 == 0) goto B40;
+    B54:
+        if (x0 == 0) goto B40;
 
-    B38:
+    B37:
 
-    B39:
+    B56:
         UnityEngine.Transform.set_localScale(/* … */);
         return;
 
@@ -462,7 +462,7 @@ class EventRankingCell
 
     B8:
         EventRanking.EventRankingCell.SetDefaultHonors(/* … */);
-        if (w21 != 0) goto B20;
+        if (w21 != 0) goto B90;
         goto B29;
 
     B10:
@@ -479,10 +479,10 @@ class EventRankingCell
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B89;
         UnresolvedCall();
 
-    B17:
+    B89:
         CP.LogUtility.LogError(/* … */);
         EventRanking.EventRankingCell.DestroyHonors(/* … */);
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
@@ -493,8 +493,7 @@ class EventRankingCell
         EventRanking.EventRankingCell.SetHonors(/* … */);
         if (w21 == 0) goto B29;
 
-    B20:
-        // cmp w8, #0
+    B90:
         goto B30;
 
     B21:
@@ -511,12 +510,12 @@ class EventRankingCell
         UnresolvedCall();
 
     B26:
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B92;
         UnresolvedCall();
 
-    B28:
+    B92:
         CP.LogUtility.LogError(/* … */);
-        if (w21 != 0) goto B20;
+        if (w21 != 0) goto B90;
 
     B29:
 
@@ -691,10 +690,10 @@ class EventRankingCell
 
     public void SetupTween()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardThumbnail.SetupTween);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

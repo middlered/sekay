@@ -18,24 +18,21 @@ class CostumeWearableInfo
 
     B2:
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B23;
         // cmp w20, #1
         if (ArmCondition.NE) goto B12;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B21;
+
+    B20:
         UnresolvedCall();
 
-    B6:
-        goto B10;
-
-    B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-
-    B10:
+    B21:
         if (x0 != 0) goto B13;
         goto B17;
+
+    B23:
+        if (w8 != 0) goto B21;
+        goto B20;
 
     B12:
         if (x0 == 0) goto B17;

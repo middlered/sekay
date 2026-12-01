@@ -18,16 +18,16 @@ class SiteManager
 
     public UniTask AddSite(MysekaiSiteType siteType)
     {
-        // Async MoveNext: 1344 bytes, 77 blocks, 33 conditional branches.
+        // Async MoveNext: 1316 bytes, 75 blocks, 31 conditional branches.
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.Site.SiteManager.AddSiteController x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1572 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1544 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -58,11 +58,28 @@ class SiteManager
         _ = UnityEngine.Component.transform;
         if (x22 == 0) goto B23;
         UnityEngine.Transform.SetParent(/* … */);
+        // cmp w19, #3
+        if (ArmCondition.LE) goto B26;
+        // cmp w8, #4
+        if (ArmCondition.HS) goto B29;
+        goto B18;
+
+    B26:
+        // cmp w8, #3
+        if (ArmCondition.HS) goto B27;
+        goto B18;
+
+    B27:
+        if (w19 != 0) goto B8;
+        goto B18;
+
+    B29:
         // cmp w19, #8
-        if (ArmCondition.HI) goto B8;
-        TailJumpIndirect(x10);
-        goto B18;
-        goto B18;
+        if (ArmCondition.NE) goto B8;
+
+    B18:
+        UnityEngine.GameObject.AddComponent<object>(/* … */);
+        return Result();
 
     B8:
         UnresolvedCall();
@@ -80,16 +97,11 @@ class SiteManager
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B15:
+    B31:
         CP.LogUtility.LogError(/* … */);
-        return Result();
-        goto B18;
-
-    B18:
-        UnityEngine.GameObject.AddComponent<object>(/* … */);
         return Result();
 
     B19:
@@ -146,24 +158,24 @@ class SiteManager
 
     public UniTask<ISiteController> ChangeSite(MysekaiSiteType nextType)
     {
-        // Async MoveNext: 4012 bytes, 250 blocks, 110 conditional branches.
+        // Async MoveNext: 3896 bytes, 243 blocks, 104 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x2
         // Async call: Sekai.Mysekai.Site.SiteManager.OnCompleteChangedSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
-        // Generated implementations: 2, 4104 bytes total.
+        // Generated implementations: 2, 3988 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -179,22 +191,22 @@ class SiteManager
 
     public int GetCurrentSiteId()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
+    B14:
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B9;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B16;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B16:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B11;
 
     B8:
@@ -203,8 +215,8 @@ class SiteManager
     B9:
         return Result();
 
-    B10:
-        CallIndirect(x8);
+    B17:
+        CallIndirect(x9);
         if (x0 != 0) goto B8;
 
     B11:
@@ -213,48 +225,48 @@ class SiteManager
 
     public GridData[] GetGridDataAll(int siteId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B8;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B14;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B14:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
     B8:
         return Result();
 
-    B9:
+    B15:
         TailJumpIndirect(x2);
     }
 
     public IReadOnlyList<Camera> GetMysekaiHousingCompetitionCamera(MysekaiSiteType siteType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
+    B14:
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B9;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B16;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B16:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B11;
 
     B8:
@@ -262,8 +274,8 @@ class SiteManager
     B9:
         return Result();
 
-    B10:
-        CallIndirect(x8);
+    B17:
+        CallIndirect(x9);
         if (x0 != 0) goto B8;
 
     B11:
@@ -274,11 +286,16 @@ class SiteManager
     {
         // cmp w1, #8
         if (ArmCondition.HI) goto B3;
-        TailJumpIndirect(x10);
+        // tst w8, w9
+        if (ArmCondition.EQ) goto B6;
+        return Result();
+
+    B6:
+        // tst w8, #0xc
+        if (ArmCondition.EQ) goto B3;
         return Result();
 
     B3:
-        return Result();
         return Result();
     }
 
@@ -298,12 +315,12 @@ class SiteManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -393,12 +410,12 @@ class SiteManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -500,12 +517,12 @@ class SiteManager
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B42:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -562,23 +579,23 @@ class SiteManager
 
     B32:
         UnresolvedCall();
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
 
-    B38:
+    B43:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B41;
+        if (ArmCondition.NE) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B28;
         UnresolvedCall();
 
-    B41:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -586,17 +603,17 @@ class SiteManager
 
     public UniTask Initialize(Func<UniTask> onLoadEnvironment)
     {
-        // Async MoveNext: 2000 bytes, 120 blocks, 54 conditional branches.
+        // Async MoveNext: 1912 bytes, 114 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.SetupEnvironment x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
-        // Generated implementations: 2, 2012 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1924 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -625,7 +642,7 @@ class SiteManager
 
     private UniTask LoadHousingSits()
     {
-        // Async MoveNext: 2208 bytes, 140 blocks, 56 conditional branches.
+        // Async MoveNext: 2128 bytes, 137 blocks, 53 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -638,11 +655,11 @@ class SiteManager
         // Async call: Sekai.Mysekai.SiteEnvironmentManager.CreateEnvironmentAsync x1
         // Async call: Sekai.Mysekai.SiteEnvironmentUtility.GetSiteEnvironment x1
         // Async call: System.String.Format x1
-        // Generated implementations: 2, 2220 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2140 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -669,17 +686,17 @@ class SiteManager
 
     public UniTask RemoveSite(MysekaiSiteType siteType)
     {
-        // Async MoveNext: 1668 bytes, 104 blocks, 44 conditional branches.
+        // Async MoveNext: 1632 bytes, 101 blocks, 41 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove x1
         // Async call: System.String.Format x1
         // Async call: System.Threading.CancellationToken.get_None x1
-        // Generated implementations: 2, 1680 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1644 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -695,7 +712,7 @@ class SiteManager
     B2:
         if (x19 == 0) goto B11;
         _ = Mysekai.MysekaiSiteModel.SiteId;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B22;
         Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
         if (x0 == 0) goto B12;
 
@@ -704,7 +721,7 @@ class SiteManager
         if (x0 == 0) goto B15;
         TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceFloorId);
 
-    B7:
+    B22:
         UnresolvedCall();
         Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
         if (x0 != 0) goto B5;
@@ -765,7 +782,7 @@ class SiteManager
     B2:
         if (x19 == 0) goto B11;
         _ = Mysekai.MysekaiSiteModel.SiteId;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B22;
         Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
         if (x0 == 0) goto B12;
 
@@ -774,7 +791,7 @@ class SiteManager
         if (x0 == 0) goto B15;
         TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceWallId);
 
-    B7:
+    B22:
         UnresolvedCall();
         Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
         if (x0 != 0) goto B5;
@@ -809,7 +826,7 @@ class SiteManager
 
     private void SetupEnvironment()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -819,7 +836,7 @@ class SiteManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         UnityEngine.Component.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Equality(/* … */);
@@ -877,11 +894,11 @@ class SiteManager
 
     public static UniTask SetupRoom(ISiteController nextSite)
     {
-        // Async MoveNext: 1356 bytes, 79 blocks, 35 conditional branches.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1308 bytes, 76 blocks, 32 conditional branches.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -891,7 +908,7 @@ class SiteManager
 
     public static UniTask SetupRoom(MysekaiSiteView nextSiteView, MysekaiSiteModel nextSiteModel)
     {
-        // Async MoveNext: 1444 bytes, 106 blocks, 41 conditional branches.
+        // Async MoveNext: 1400 bytes, 103 blocks, 38 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiSiteModel.ResetSurfaceAppearanceFloorData x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.ResetSurfaceAppearanceWallData x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x1
@@ -903,10 +920,10 @@ class SiteManager
         // Async call: Sekai.Mysekai.MysekaiUtility.GetMysekaiSiteUnlockedLevel x1
         // Async call: Sekai.Mysekai.Site.SiteManager.SetCurrentFloorAppearanceId x1
         // Async call: Sekai.Mysekai.Site.SiteManager.SetCurrentWallAppearanceId x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -917,12 +934,12 @@ class SiteManager
 
     private UniTask UpdateLoadedFloor(MysekaiSiteType newSiteType)
     {
-        // Async MoveNext: 1280 bytes, 74 blocks, 37 conditional branches.
-        // Generated implementations: 2, 1292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1212 bytes, 72 blocks, 33 conditional branches.
+        // Generated implementations: 2, 1224 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

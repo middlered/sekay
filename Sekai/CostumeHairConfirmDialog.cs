@@ -5,12 +5,12 @@ class CostumeHairConfirmDialog
 {
     public CostumeHairConfirmDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public void Setup(int costumeId, bool isHairChange, UnitType selectUnitType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -20,7 +20,7 @@ class CostumeHairConfirmDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);

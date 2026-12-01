@@ -41,7 +41,7 @@ class LiveResultLiveMission
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         SoundManager.PlaySE(/* … */);
-        // cmp w8, #0
+        // tst w8, #1
 
     B7:
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
@@ -56,6 +56,46 @@ class LiveResultLiveMission
     {
         if (x8 == 0) goto B13;
         if (x20 == 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
+        UnresolvedCall();
+
+    B39:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        if (x8 == 0) goto B36;
+        if (x21 == 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+        UnresolvedCall();
+
+    B43:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        if (x8 == 0) goto B36;
+        if (x21 == 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        if (x0 != 0) goto B27;
+        goto B36;
+
+    B13:
+        if (x8 == 0) goto B36;
+        if (x20 == 0) goto B36;
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -68,10 +108,10 @@ class LiveResultLiveMission
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x8 == 0) goto B36;
         if (x21 == 0) goto B36;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
 
-    B8:
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -80,55 +120,19 @@ class LiveResultLiveMission
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x8 == 0) goto B36;
         if (x21 == 0) goto B36;
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
 
-    B12:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        goto B26;
-
-    B13:
-        if (x8 == 0) goto B36;
-        if (x20 == 0) goto B36;
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        if (x8 == 0) goto B36;
-        if (x21 == 0) goto B36;
-        if ((w8 & (1UL << 0)) != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        if (x8 == 0) goto B36;
-        if (x21 == 0) goto B36;
-        if ((w8 & (1UL << 0)) != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B26:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x0 == 0) goto B36;
+
+    B27:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B36;
         _ = UnityEngine.Component.transform;
@@ -169,10 +173,7 @@ class LiveResultLiveMission
         _ = MasterLiveMissionModel.Requirement;
         if (x8 == 0) goto B8;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<LiveResultLiveMission.GaugeAnimationData>(/* … */);
         return Result();
 
     B8:
@@ -193,10 +194,7 @@ class LiveResultLiveMission
         _ = MasterLiveMissionModel.Requirement;
         if (x8 == 0) goto B8;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<LiveResultLiveMission.GaugeAnimationData>(/* … */);
         return Result();
 
     B8:
@@ -252,17 +250,16 @@ class LiveResultLiveMission
         if (x0 == 0) goto B50;
         if (x21 == 0) goto B27;
         // cmp w9, w8
-        if (ArmCondition.LE) goto B23;
+        if (ArmCondition.LE) goto B52;
 
     B22:
         // cmp w9, w12
 
-    B23:
+    B52:
         // cmp w9, w8
-        // cmp w8, w9
         LiveResultLiveMission.SetComplete(/* … */);
         LiveResultLiveMission.UpdateMissionProgress(/* … */);
-        if (w8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B54;
         if (w8 == 0) goto B30;
 
     B25:
@@ -270,12 +267,7 @@ class LiveResultLiveMission
         if (x21 != 0) goto B31;
         goto B50;
 
-    B27:
-        // cmp w9, w8
-        if (ArmCondition.GT) goto B22;
-        goto B23;
-
-    B29:
+    B54:
         UnresolvedCall();
         if (w8 != 0) goto B25;
 
@@ -322,23 +314,30 @@ class LiveResultLiveMission
     B49:
         return;
 
+    B27:
+        // cmp w9, w8
+        if (ArmCondition.GT) goto B22;
+        goto B52;
+
     B50:
         UnresolvedCall();
     }
 
     public UniTask LiveMissionPointAnimationProcess(float animationSec, CancellationToken token)
     {
-        // Async MoveNext: 1724 bytes, 93 blocks, 30 conditional branches.
+        // Async MoveNext: 1584 bytes, 93 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
+        // Async call: Sekai.LiveResultLiveMission.CalcBonusProgress x1
+        // Async call: Sekai.LiveResultLiveMission.CalcNormalProgress x1
+        // Async call: Sekai.LiveResultLiveMission.SetEnableBalloon x1
         // Async call: Sekai.LiveResultLiveMission.UpdateMissionProgress x5
-        // Async call: Sekai.UIPartsBalloon.Fade x1
         // Async call: UnityEngine.Time.get_deltaTime x2
-        // Generated implementations: 2, 1736 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1596 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -461,11 +460,11 @@ class LiveResultLiveMission
 
     private void SetEnableBalloon(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         TailCall(Sekai.UIPartsBalloon.Fade);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -484,8 +483,12 @@ class LiveResultLiveMission
 
     private void SetLivePointText(float progress)
     {
-        if (w8 == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (w8 != 0) goto B2;
+        UnresolvedCall();
 
     B2:
         // fcmp s0, s1
@@ -493,14 +496,6 @@ class LiveResultLiveMission
         if (x19 == 0) goto B6;
         CallIndirect(x9);
         return;
-
-    B4:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        goto B2;
 
     B6:
         UnresolvedCall();
@@ -519,13 +514,15 @@ class LiveResultLiveMission
 
     private void UpdateBonusGauge()
     {
-        if (x8 == 0) goto B3;
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B9;
+        _ = LiveResultLiveMission.GaugeAnimationData.Progress;
+        if (x19 == 0) goto B5;
+
+    B8:
         TailCall(UnityEngine.UI.Image.set_fillAmount);
 
-    B3:
-        if (x0 == 0) goto B5;
-        TailCall(UnityEngine.UI.Image.set_fillAmount);
+    B9:
+        if (x19 != 0) goto B8;
 
     B5:
         UnresolvedCall();
@@ -535,8 +532,12 @@ class LiveResultLiveMission
     {
         // fcmp s0, s2
         // fcmp s0, #0.0
-        if (w8 == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (w8 != 0) goto B2;
+        UnresolvedCall();
 
     B2:
         // fcmp s0, s1
@@ -545,46 +546,35 @@ class LiveResultLiveMission
         CallIndirect(x9);
         return;
 
-    B4:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        goto B2;
-
     B6:
         UnresolvedCall();
     }
 
     private void UpdateMissionProgress(float progress, bool isBonus, bool shouldExcecuteAnimation = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         // fcmp s0, s8
         LiveResultLiveMission.ChangeCompleteAnimation(/* … */);
-        if (w8 != 0) goto B30;
-        if (x22 == 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if (x0 == 0) goto B31;
         // fcmp s8, s0
-        LiveResultLiveMissionData.CreateNextLiveMissionModel(/* … */);
-        UnresolvedCall();
-        LiveResultLiveMissionData.CreateNextLiveMissionModel(/* … */);
-        UnresolvedCall();
+        LiveResultLiveMissionData.UpdatePaidMissionMaster(/* … */);
         if (w20 == 0) goto B7;
         if (x0 == 0) goto B31;
         LiveResultLiveMissionData.UpdateBonusMissionMaster(/* … */);
         LiveResultLiveMission.GenerateBonusGaugeAnimationData(/* … */);
-        goto B9;
+        goto B34;
 
     B7:
         if (x0 == 0) goto B31;
         LiveResultLiveMissionData.UpdateCurrentMissionMaster(/* … */);
         LiveResultLiveMission.GenerateNormalGaugeAnimationData(/* … */);
 
-    B9:
+    B34:
         UnresolvedCall();
         if (x8 == 0) goto B31;
         if (x23 == 0) goto B31;
@@ -603,22 +593,23 @@ class LiveResultLiveMission
         // cmp w24, #1
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B20;
+        if (ArmCondition.NE) goto B35;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B31;
         SoundManager.PlaySE(/* … */);
         LiveResultLiveMission.ChangeRewardItemAnimation(/* … */);
 
-    B20:
+    B35:
         LiveResultLiveMission.UpdateNormalGauge(/* … */);
-        if (x8 == 0) goto B23;
-        if (x0 == 0) goto B31;
-        goto B24;
+        if (x0 == 0) goto B38;
+        _ = LiveResultLiveMission.GaugeAnimationData.Progress;
+        if (x21 != 0) goto B39;
+        goto B31;
 
-    B23:
-        if (x0 == 0) goto B31;
+    B38:
+        if (x21 == 0) goto B31;
 
-    B24:
+    B39:
         UnityEngine.UI.Image.set_fillAmount(/* … */);
         if ((w20 & (1UL << 0)) == 0) goto B27;
         if (x8 != 0) goto B28;
@@ -643,16 +634,17 @@ class LiveResultLiveMission
     private void UpdateNormalGauge()
     {
         if (x8 == 0) goto B3;
-        if (x9 == 0) goto B5;
+        if (x9 == 0) goto B10;
         // cmp x10, x9
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B10;
 
     B3:
         if (x0 == 0) goto B7;
         TailCall(UnityEngine.UI.Image.set_fillAmount);
 
-    B5:
-        if (x0 == 0) goto B7;
+    B10:
+        _ = LiveResultLiveMission.GaugeAnimationData.Progress;
+        if (x19 == 0) goto B7;
         TailCall(UnityEngine.UI.Image.set_fillAmount);
 
     B7:

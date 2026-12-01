@@ -37,10 +37,10 @@ class MysekaiPhotoFrameSelectState
 
     public void Dispose()
     {
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.Mysekai.MysekaiSelectFrameView.Dispose);
 
-    B3:
+    B8:
         UnresolvedCall();
     }
 
@@ -72,10 +72,10 @@ class MysekaiPhotoFrameSelectState
 
     public void OnExit()
     {
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B10;
         TailCall(Sekai.Mysekai.MysekaiSelectFrameView.Hide);
 
-    B5:
+    B10:
         UnresolvedCall();
     }
 
@@ -86,10 +86,10 @@ class MysekaiPhotoFrameSelectState
 
     public void SetPhotoTexture(Texture2D photoTexture)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

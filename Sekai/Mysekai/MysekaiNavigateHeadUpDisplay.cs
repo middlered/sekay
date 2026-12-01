@@ -5,10 +5,14 @@ class MysekaiNavigateHeadUpDisplay
 {
     public MysekaiNavigateHeadUpDisplay()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -29,7 +33,7 @@ class MysekaiNavigateHeadUpDisplay
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B10;
         _ = UnityEngine.Transform.position;
-        // fcmp s0, s3
+        // fcmp s0, s1
         // fcmp s0, s3
         if (x0 == 0) goto B10;
         _ = UnityEngine.GameObject.transform;
@@ -165,15 +169,19 @@ class MysekaiNavigateHeadUpDisplay
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B9;
+
+    B7:
         TailCall(UnityEngine.Object.Destroy);
 
-    B4:
+    B8:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B7;
+
+    B9:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
@@ -253,7 +261,7 @@ class MysekaiNavigateHeadUpDisplay
         if (ArmCondition.GT) goto B14;
         if (x0 == 0) goto B15;
         _ = UnityEngine.Transform.localPosition;
-        // fcmp s1, s9
+        // fcmp s1, s8
         if (ArmCondition.GT) goto B14;
         if (x0 == 0) goto B15;
         _ = UnityEngine.Transform.localPosition;
@@ -298,13 +306,13 @@ class MysekaiNavigateHeadUpDisplay
 
     B7:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B27;
         if (w8 != 0) goto B16;
         if (x0 == 0) goto B26;
         goto B15;
 
-    B11:
-        if (w8 != 0) goto B13;
+    B27:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
@@ -314,19 +322,19 @@ class MysekaiNavigateHeadUpDisplay
         UnityEngine.Transform.set_localScale(/* … */);
 
     B16:
-        if ((w8 & (1UL << 0)) == 0) goto B20;
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
+        if (w9 == 0) goto B31;
 
-    B18:
+    B29:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
         goto B24;
 
-    B20:
+    B30:
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B29;
 
-    B21:
+    B31:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B24;

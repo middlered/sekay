@@ -165,7 +165,7 @@ class UIPartsMysekaiRankGauge
 
     public UniTask SetupAsync(int startTotalExp, int afterTotalExp, CancellationToken token)
     {
-        // Async MoveNext: 1468 bytes, 74 blocks, 29 conditional branches.
+        // Async MoveNext: 1424 bytes, 71 blocks, 26 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiUtility.GetMaxMysekaiRank x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetMysekaiRank x2
         // Async call: Sekai.UIPartsGaugeExp.SetupAsync x1
@@ -173,11 +173,11 @@ class UIPartsMysekaiRankGauge
         // Async call: Sekai.UIPartsGaugeExp.SetupData..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 2, 1480 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1436 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

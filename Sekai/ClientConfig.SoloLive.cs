@@ -6,10 +6,10 @@ class ClientConfig.SoloLive
     public static float get_ShuffleSpeed()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -27,11 +27,11 @@ class ClientConfig.SoloLive
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -56,10 +56,10 @@ class ClientConfig.SoloLive
     public static float get_ShuffleStopSpeed()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -77,11 +77,11 @@ class ClientConfig.SoloLive
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -106,10 +106,10 @@ class ClientConfig.SoloLive
     public static float get_ShuffleTimeout()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -127,11 +127,11 @@ class ClientConfig.SoloLive
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();

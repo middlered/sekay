@@ -5,10 +5,10 @@ class RoomLinkVirtualItem
 {
     public RoomLinkVirtualItem(LiveMultiplayControllerBase controller, LiveRoomBase room, LiveGroupBase group)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         CallConstructor<SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -19,12 +19,12 @@ class RoomLinkVirtualItem
 
     protected override void OnReceiveFromGroup(string channelName, ref GroupMessagePacketData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         CP.Realtime.GroupMessagePacketData.GetObject<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.ValidateBroadcastToRoom(/* … */);
@@ -139,10 +139,10 @@ class RoomLinkVirtualItem
 
     public void Setup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.RegisterReceiver);
     }
 

@@ -67,22 +67,22 @@ class ScreenLayerLiveCellPhoneBase
         UnresolvedCall();
         if (x0 == 0) goto B32;
 
-    B25:
-        if (x9 == 0) goto B29;
+    B52:
+        if (x9 == 0) goto B53;
 
     B27:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B30;
         if (ArmCondition.NE) goto B27;
 
-    B29:
+    B53:
         UnresolvedCall();
-        goto B31;
+        goto B54;
 
     B30:
 
-    B31:
-        CallIndirect(x8);
+    B54:
+        CallIndirect(x9);
 
     B32:
         if (x19 != 0) goto B41;
@@ -114,23 +114,23 @@ class ScreenLayerLiveCellPhoneBase
 
     B41:
         UnresolvedCall();
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
 
-    B47:
+    B55:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B25;
+        if (x0 != 0) goto B52;
         goto B32;
 
-    B51:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

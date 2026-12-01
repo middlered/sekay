@@ -474,10 +474,10 @@ class MovieMaterialManager
         if (x0 == 0) goto B26;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B25;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B15;
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B19;
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B30;
+        // cmp w9, #2
+        if (ArmCondition.NE) goto B31;
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -486,7 +486,7 @@ class MovieMaterialManager
         if (x0 != 0) goto B22;
         goto B26;
 
-    B15:
+    B30:
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
@@ -495,7 +495,7 @@ class MovieMaterialManager
         if (x0 != 0) goto B22;
         goto B26;
 
-    B19:
+    B31:
         if (w8 != 0) goto B21;
         UnresolvedCall();
 
@@ -587,12 +587,12 @@ class MovieMaterialManager
         // cmp w24, w19
         if (ArmCondition.GE) goto B10;
 
-    B5:
+    B30:
         UnresolvedCall();
         System.String.Format(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
-        if (x22 == 0) goto B29;
+        if (x23 == 0) goto B29;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B29;
         _ = UnityEngine.Component.transform;
@@ -602,7 +602,7 @@ class MovieMaterialManager
         if (x0 == 0) goto B29;
         UnresolvedCall();
         // cmp w19, w24
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B30;
 
     B10:
         // cmp w19, #1
@@ -635,10 +635,10 @@ class MovieMaterialManager
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B29;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B26;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B26:
+    B35:
         UnityEngine.Object.Destroy(/* … */);
         if (x0 == 0) goto B29;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);

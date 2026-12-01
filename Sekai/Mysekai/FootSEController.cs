@@ -33,7 +33,7 @@ class FootSEController
         if (ArmCondition.HS) goto B19;
         if (x0 == 0) goto B15;
         UnityEngine.Transform.TransformPoint(/* … */);
-        if (x26 == 0) goto B15;
+        if (x27 == 0) goto B15;
         // cmp x24, x8
         if (ArmCondition.HS) goto B19;
         if (x8 != 0) goto B9;
@@ -60,8 +60,8 @@ class FootSEController
 
     public int GetGroundFixture(Vector3 position)
     {
-        // Generated implementations: 3, 108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 96 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B236;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -78,20 +78,20 @@ class FootSEController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B236:
         CallConstructor<Mysekai.FieldPosition>(/* … */);
         Mysekai.FieldPosition.ToGridPosition(/* … */);
-        if (w8 == 0) goto B6;
-        if (x22 == 0) goto B7;
+        if (w8 == 0) goto B239;
+        if (x1 == 0) goto B7;
 
-    B4:
+    B238:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B10;
+        if (x0 != 0) goto B240;
         goto B177;
 
-    B6:
+    B239:
         UnresolvedCall();
-        if (x22 != 0) goto B4;
+        if (x1 != 0) goto B238;
 
     B7:
         if (w9 != 0) goto B9;
@@ -104,22 +104,22 @@ class FootSEController
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B177;
 
-    B10:
-        if (x9 == 0) goto B14;
+    B240:
+        if (x9 == 0) goto B241;
 
     B12:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B241:
         UnresolvedCall();
-        goto B16;
+        goto B242;
 
     B15:
 
-    B16:
-        CallIndirect(x8);
+    B242:
+        CallIndirect(x9);
         if (x0 == 0) goto B167;
         goto B19;
 
@@ -215,42 +215,48 @@ class FootSEController
         if (w24 != 0) goto B166;
 
     B58:
-        if (w8 == 0) goto B61;
-        if (x23 != 0) goto B65;
-        goto B62;
+        if (w8 == 0) goto B245;
+        if (x1 == 0) goto B62;
 
-    B61:
+    B244:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B247;
+        goto B177;
+
+    B245:
         UnresolvedCall();
-        if (x23 != 0) goto B65;
+        if (x1 != 0) goto B244;
 
     B62:
-        if (w9 != 0) goto B64;
+        if (w9 != 0) goto B246;
         UnresolvedCall();
 
-    B64:
+    B246:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B65:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B177;
-        if (x9 == 0) goto B70;
+
+    B247:
+        if (x9 == 0) goto B248;
 
     B68:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B71;
+        if (ArmCondition.EQ) goto B250;
         if (ArmCondition.NE) goto B68;
 
-    B70:
+    B248:
         UnresolvedCall();
-        goto B72;
+        CallIndirect(x9);
+        if (x0 != 0) goto B73;
+        goto B170;
 
-    B71:
-
-    B72:
-        CallIndirect(x8);
+    B250:
+        CallIndirect(x9);
         if (x0 == 0) goto B170;
+
+    B73:
         goto B75;
 
     B74:
@@ -291,13 +297,13 @@ class FootSEController
         CallIndirect(x8);
         if (x0 == 0) goto B172;
         Mysekai.GridData.GetTileData(/* … */);
-        if (w9 == 0) goto B93;
-        if (w8 != 0) goto B94;
-        goto B74;
+        if (w9 == 0) goto B252;
+        if ((w0 & (1UL << 0)) == 0) goto B74;
+        goto B94;
 
-    B93:
+    B252:
         UnresolvedCall();
-        if (w8 == 0) goto B74;
+        if ((w8 & (1UL << 0)) == 0) goto B74;
 
     B94:
         if (w8 != 0) goto B96;
@@ -363,22 +369,24 @@ class FootSEController
     B120:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B177;
-        if (x9 == 0) goto B125;
+        if (x9 == 0) goto B254;
 
     B123:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B126;
+        if (ArmCondition.EQ) goto B256;
         if (ArmCondition.NE) goto B123;
 
-    B125:
+    B254:
         UnresolvedCall();
-        goto B127;
+        CallIndirect(x9);
+        if (x0 != 0) goto B128;
+        goto B173;
 
-    B126:
-
-    B127:
-        CallIndirect(x8);
+    B256:
+        CallIndirect(x9);
         if (x0 == 0) goto B173;
+
+    B128:
         goto B130;
 
     B129:
@@ -536,14 +544,14 @@ class FootSEController
         goto B206;
         goto B206;
         goto B206;
-        goto B218;
         goto B229;
-        goto B206;
+        goto B218;
         goto B206;
         goto B206;
         goto B206;
         goto B206;
         goto B218;
+        goto B206;
         goto B229;
         goto B206;
 
@@ -558,11 +566,11 @@ class FootSEController
     B210:
         UnresolvedCall();
         goto B233;
-        goto B218;
-        goto B218;
-        goto B218;
-        goto B218;
         goto B229;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
         goto B229;
         goto B218;
 
@@ -605,6 +613,8 @@ class FootSEController
         if (x8 == 0) goto B15;
         goto B3;
 
+    B17:
+
     B2:
         if (x8 == 0) goto B15;
 
@@ -613,33 +623,28 @@ class FootSEController
         if (ArmCondition.GE) goto B14;
         if (x8 == 0) goto B15;
         // cmp x23, x9
-        if (ArmCondition.HS) goto B16;
-        if (w8 == 0) goto B12;
-        if (w8 == 0) goto B13;
+        if (ArmCondition.HS) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
 
     B8:
         // fcmp s0, s15
         if (ArmCondition.PL) goto B2;
         if (x8 == 0) goto B15;
         // cmp x23, x9
-        if (ArmCondition.HS) goto B16;
-        goto B2;
+        if (ArmCondition.LO) goto B17;
 
-    B12:
+    B23:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B13:
-        UnresolvedCall();
-        goto B8;
 
     B14:
         return Result();
 
     B15:
-        UnresolvedCall();
-
-    B16:
         UnresolvedCall();
     }
 

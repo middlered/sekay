@@ -108,24 +108,24 @@ class UIPartsThumbnailRewardListCell
 
     B28:
 
-    B29:
+    B262:
         UnresolvedCall();
         if (x0 == 0) goto B37;
-        if (x9 == 0) goto B34;
+        if (x9 == 0) goto B263;
 
     B32:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B35;
         if (ArmCondition.NE) goto B32;
 
-    B34:
+    B263:
         UnresolvedCall();
-        goto B36;
+        goto B264;
 
     B35:
 
-    B36:
-        CallIndirect(x8);
+    B264:
+        CallIndirect(x9);
 
     B37:
         if (x21 != 0) goto B131;
@@ -596,7 +596,7 @@ class UIPartsThumbnailRewardListCell
         if (ArmCondition.NE) goto B251;
         UnresolvedCall();
         UnresolvedCall();
-        goto B29;
+        goto B262;
 
     B251:
         UnresolvedCall();

@@ -37,7 +37,7 @@ class ShoutEffect
 
     public void Play()
     {
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         if (x19 == 0) goto B7;
         // cmp w8, #1
         if (ArmCondition.LT) goto B6;
@@ -92,16 +92,17 @@ class ShoutEffect
 
     private void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B11;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (x8 == 0) goto B11;
 
     B5:
         // cmp w21, w9
-        if (ArmCondition.GE) goto B12;
+        if (ArmCondition.GE) goto B16;
         if (x20 == 0) goto B10;
         _ = UnityEngine.ParticleSystem.isPlaying;
         if ((w0 & (1UL << 0)) != 0) goto B11;
@@ -116,12 +117,12 @@ class ShoutEffect
     B11:
         return;
 
-    B12:
+    B16:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B18;
         TailCall(UnityEngine.Object.Destroy);
 
-    B14:
+    B18:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }

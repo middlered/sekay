@@ -5,10 +5,10 @@ class SiteWipeController
 {
     public SiteWipeController()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -150,8 +150,8 @@ class SiteWipeController
 
     public void SetPosition(Vector2 position)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
 
     B2:
         if (w8 == 0) goto B7;
@@ -160,9 +160,9 @@ class SiteWipeController
         if (x20 != 0) goto B8;
         goto B10;
 
-    B5:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B6:
         UnresolvedCall();

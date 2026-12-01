@@ -84,7 +84,7 @@ class NoteShowRateSettingPreview
         _ = UnityEngine.RectTransform.sizeDelta;
         if (x20 == 0) goto B26;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 == 0) goto B19;
+        if (w9 == 0) goto B29;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B20;
 
@@ -92,7 +92,7 @@ class NoteShowRateSettingPreview
         if (x0 != 0) goto B21;
         goto B26;
 
-    B19:
+    B29:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B17;

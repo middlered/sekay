@@ -183,8 +183,8 @@ class HonorSettingEntrance
 
     public void Setup(List<UserProfileHonor> profileHonors, UserHonorMission[] userHonorMissions)
     {
-        // Generated implementations: 3, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B189;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -214,14 +214,14 @@ class HonorSettingEntrance
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B189:
         if (x0 == 0) goto B15;
 
-    B4:
-        // cmp w23, w8
+    B190:
+        // cmp w20, w8
         if (ArmCondition.GE) goto B14;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x24 == 0) goto B85;
+        if (x22 == 0) goto B85;
         if (x9 == 0) goto B10;
 
     B8:
@@ -237,9 +237,9 @@ class HonorSettingEntrance
 
     B12:
         CallIndirect(x8);
-        if (x0 != 0) goto B4;
+        if (x0 != 0) goto B190;
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B14:
         UnresolvedCall();
@@ -247,7 +247,7 @@ class HonorSettingEntrance
     B15:
         if (x0 == 0) goto B90;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x26 == 0) goto B91;
+        if (x24 == 0) goto B91;
         if (x0 == 0) goto B92;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
         UnresolvedCall();
@@ -256,7 +256,7 @@ class HonorSettingEntrance
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x0 == 0) goto B94;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x27 == 0) goto B95;
+        if (x25 == 0) goto B95;
         if (x0 == 0) goto B96;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
         UnresolvedCall();
@@ -265,20 +265,20 @@ class HonorSettingEntrance
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x0 == 0) goto B98;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x28 == 0) goto B99;
+        if (x27 == 0) goto B99;
         if (x0 == 0) goto B100;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         if (x20 == 0) goto B101;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (w8 == 0) goto B30;
-        if (x23 != 0) goto B34;
+        if (w8 == 0) goto B198;
+        if (x20 != 0) goto B199;
         goto B31;
 
-    B30:
+    B198:
         UnresolvedCall();
-        if (x23 != 0) goto B34;
+        if (x20 != 0) goto B199;
 
     B31:
         if (w9 != 0) goto B33;
@@ -289,7 +289,7 @@ class HonorSettingEntrance
         CallConstructor<System.Comparison<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B34:
+    B199:
         if (x19 == 0) goto B102;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
         UnresolvedCall();
@@ -332,45 +332,45 @@ class HonorSettingEntrance
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.LT) goto B65;
+        if (ArmCondition.LT) goto B218;
 
-    B52:
+    B209:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x27 == 0) goto B77;
+        if (x22 == 0) goto B78;
         UnresolvedCall();
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B78;
+        if (x8 == 0) goto B79;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B56;
+        if (w8 != 0) goto B211;
         UnresolvedCall();
 
-    B56:
+    B211:
         HonorUtility.TryFindUserHonorMissionProgress(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // cmp w21, w8
+        // cmp w23, w8
         if (ArmCondition.HS) goto B76;
         HonorUtility.Instantiate(/* … */);
         UnresolvedCall();
-        // cmp w21, w8
+        // cmp w23, w8
         if (ArmCondition.HS) goto B75;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B79;
+        if (x26 == 0) goto B77;
         UnresolvedCall();
-        // cmp w21, w8
+        // cmp w23, w8
         if (ArmCondition.HS) goto B81;
         if (x8 == 0) goto B82;
-        // cmp w21, w8
+        // cmp w23, w8
         if (ArmCondition.HS) goto B80;
         if (x0 == 0) goto B84;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B83;
         UnresolvedCall();
-        // cmp w26, w8
-        if (ArmCondition.LT) goto B52;
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B209;
 
-    B65:
+    B218:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B118;
@@ -378,7 +378,7 @@ class HonorSettingEntrance
         if (ArmCondition.LT) goto B185;
         goto B69;
 
-    B68:
+    B221:
         // cmp w8, w9
         if (ArmCondition.GE) goto B185;
 
@@ -386,7 +386,7 @@ class HonorSettingEntrance
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
-        if (x8 != 0) goto B68;
+        if (x8 != 0) goto B221;
         // cmp w8, w9
         if (ArmCondition.HS) goto B89;
         if (x0 == 0) goto B87;
@@ -395,251 +395,251 @@ class HonorSettingEntrance
         if (ArmCondition.HS) goto B88;
         if (x8 == 0) goto B86;
         UnresolvedCall();
-        goto B68;
+        goto B221;
 
     B75:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B76:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B77:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B78:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B79:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B80:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B81:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B82:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B83:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B84:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B85:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B86:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B87:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B88:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B89:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B90:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B91:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B92:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B93:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B94:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B95:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B96:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B97:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B98:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B99:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B100:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B101:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B102:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B103:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B104:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B105:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B106:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B107:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B108:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B109:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B110:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B111:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B112:
         UnresolvedCall();
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B113:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B114:
         UnresolvedCall();
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B115:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B116:
         UnresolvedCall();
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B117:
         UnresolvedCall();
-        goto B187;
+        goto B226;
 
     B118:
         UnresolvedCall();
-        goto B187;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
+        goto B226;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
 
-    B180:
+    B223:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B188;
+        if (ArmCondition.NE) goto B225;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -655,14 +655,15 @@ class HonorSettingEntrance
     B185:
         return;
 
+    B225:
+        UnresolvedCall();
+
     B186:
         UnresolvedCall();
         UnresolvedCall();
 
-    B187:
+    B226:
         UnresolvedCall();
-
-    B188:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -701,40 +702,42 @@ class HonorSettingEntrance
 
     public void Unload()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B19;
-        goto B13;
+    B20:
+        if (x0 == 0) goto B19;
+        goto B22;
 
-    B4:
+    B21:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x21 != 0) goto B13;
-        goto B19;
+        if (x0 == 0) goto B19;
 
-    B6:
+    B22:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B25;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x21 == 0) goto B19;
-        if (x9 == 0) goto B4;
+        if (x9 == 0) goto B21;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B24;
         if (ArmCondition.NE) goto B9;
-        goto B4;
+        goto B21;
 
-    B12:
+    B24:
         CallIndirect(x8);
-        if (x21 == 0) goto B19;
+        if (x0 != 0) goto B22;
 
-    B13:
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B6;
+    B19:
+        UnresolvedCall();
+
+    B25:
         UnresolvedCall();
         if (w0 == 0) goto B18;
         // cmp w2, #1
@@ -746,9 +749,6 @@ class HonorSettingEntrance
 
     B18:
         return;
-
-    B19:
-        UnresolvedCall();
     }
 
     public Action<HonorSlot> get_OnClickHonor()

@@ -19,7 +19,7 @@ class CharacterRankScoreUpSkillEffect
 
     public void AddCondition(MasterSkillEffect skillEffect, int level)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -39,29 +39,45 @@ class CharacterRankScoreUpSkillEffect
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B19;
         if (x20 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B26;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B30;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B14;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B18;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B18;
         // cmp w8, w9
-        if (ArmCondition.GE) goto B17;
+        if (ArmCondition.EQ) goto B17;
         goto B18;
+
+    B26:
+        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         // cmp w8, w9
         if (ArmCondition.GT) goto B17;
         goto B18;
+
+    B30:
         // cmp w8, w9
-        if (ArmCondition.LE) goto B17;
-        goto B18;
-        // cmp w8, w9
-        if (ArmCondition.LT) goto B17;
-        goto B18;
-        // cmp w8, w9
-        if (ArmCondition.NE) goto B18;
+        if (ArmCondition.GT) goto B18;
 
     B17:
         Live.CharacterRankScoreUpSkillEffect.UpdateSkillConditions(/* … */);
 
     B18:
         return;
+
+    B14:
+        // cmp w8, w9
+        if (ArmCondition.LT) goto B17;
+        goto B18;
+
+    B8:
+        // cmp w8, w9
+        if (ArmCondition.GE) goto B17;
+        goto B18;
 
     B19:
         UnresolvedCall();

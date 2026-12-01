@@ -32,8 +32,9 @@ class MysekaiBlueprintPreview
 
     public void Dispose()
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.MysekaiBlueprint3DPreview.Dispose);
+        TailCall(Sekai.Mysekai.Object3DPreview.Release);
 
     B2:
         UnresolvedCall();
@@ -75,30 +76,30 @@ class MysekaiBlueprintPreview
         if (x21 == 0) goto B24;
         // cmp w8, #2
         if (ArmCondition.LT) goto B20;
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
         if (x21 == 0) goto B24;
 
-    B12:
+    B25:
         System.Linq.Enumerable.Repeat<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B15;
-        if (x23 != 0) goto B19;
-        goto B16;
+        if (w9 == 0) goto B27;
+        if (x1 != 0) goto B31;
+        goto B28;
 
-    B15:
+    B27:
         UnresolvedCall();
-        if (x23 != 0) goto B19;
+        if (x1 != 0) goto B31;
 
-    B16:
-        if (w9 != 0) goto B18;
+    B28:
+        if (w10 != 0) goto B30;
         UnresolvedCall();
 
-    B18:
+    B30:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
+    B31:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Concat<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
@@ -120,17 +121,18 @@ class MysekaiBlueprintPreview
 
     public string GetNameText()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Texture GetPreviewTexture()
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.MysekaiBlueprint3DPreview.GetPreviewTexture);
+        TailCall(Sekai.Mysekai.Object3DPreview.GetTexture);
 
     B2:
         UnresolvedCall();
@@ -270,7 +272,7 @@ class MysekaiBlueprintPreview
     private void OpenToolDescriptionDialog(MasterMysekaiBlueprint blueprint)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -282,9 +284,9 @@ class MysekaiBlueprintPreview
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiBlueprintPreview.<>c__DisplayClass21_0>(/* … */);
         if (x20 == 0) goto B17;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -327,8 +329,9 @@ class MysekaiBlueprintPreview
 
     public void ResetRotation()
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.MysekaiBlueprint3DPreview.ResetRotation);
+        TailCall(Sekai.Mysekai.Object3DPreview.ResetRotation);
 
     B2:
         UnresolvedCall();
@@ -368,15 +371,23 @@ class MysekaiBlueprintPreview
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
         MasterDataManager.GetMasterFixture(/* … */);
-        if (x0 == 0) goto B20;
-        Mysekai.SystemFixtureIcon.Setup(/* … */);
+        if (x21 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B27;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
         goto B11;
 
-    B8:
+    B27:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B11;
@@ -399,11 +410,14 @@ class MysekaiBlueprintPreview
         if (w0 == 0) goto B18;
         Mysekai.MysekaiBlueprintPreview.GenerateCells(/* … */);
         if (x0 == 0) goto B20;
-        TailCall(UnityEngine.GameObject.SetActive);
+        goto B30;
 
     B18:
         if (x0 == 0) goto B20;
-        TailCall(UnityEngine.GameObject.SetActive);
+
+    B30:
+        UnityEngine.GameObject.SetActive(/* … */);
+        return;
 
     B20:
         UnresolvedCall();
@@ -438,7 +452,9 @@ class MysekaiBlueprintPreview
         if (x0 == 0) goto B15;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B15;
-        Mysekai.SystemFixtureIcon.SetActive(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B15;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x20 == 0) goto B15;
         if (x0 == 0) goto B15;
         TailJumpIndirect(x3);
@@ -449,17 +465,17 @@ class MysekaiBlueprintPreview
 
     public UniTask SetupAsync(MasterMysekaiBlueprint masterMysekaiBlueprint)
     {
-        // Async MoveNext: 1156 bytes, 80 blocks, 34 conditional branches.
+        // Async MoveNext: 1108 bytes, 77 blocks, 31 conditional branches.
         // Async call: Sekai.ApiData.MasterMysekaiBlueprint.get_MysekaiCraftType x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprintPreview.SetFixture x1
         // Async call: Sekai.Mysekai.MysekaiBlueprintPreview.SetTool x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1120 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

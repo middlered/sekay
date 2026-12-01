@@ -41,13 +41,13 @@ class MysekaiHousingCompetitionSiteSelectionForSubmissionDialog
 
     protected override void OnClickCancel()
     {
-        if (x21 == 0) goto B3;
+        if (x21 == 0) goto B7;
         if (x22 == 0) goto B4;
         Mysekai.MysekaiHousingCompetition.SiteSelectionForSubmissionModel.ConvertToSubmissionScope(/* … */);
         Mysekai.MysekaiHousingCompetition.SiteSelectionForSubmissionModel.ConvertToSiteType(/* … */);
         CallIndirect(x8);
 
-    B3:
+    B7:
         Common2ButtonDialog.OnClickCancel(/* … */);
         return;
 
@@ -57,13 +57,13 @@ class MysekaiHousingCompetitionSiteSelectionForSubmissionDialog
 
     protected override void OnClickOK()
     {
-        if (x21 == 0) goto B3;
+        if (x21 == 0) goto B7;
         if (x22 == 0) goto B4;
         Mysekai.MysekaiHousingCompetition.SiteSelectionForSubmissionModel.ConvertToSubmissionScope(/* … */);
         Mysekai.MysekaiHousingCompetition.SiteSelectionForSubmissionModel.ConvertToSiteType(/* … */);
         CallIndirect(x8);
 
-    B3:
+    B7:
         Common2ButtonDialog.OnClickOK(/* … */);
         return;
 
@@ -125,21 +125,21 @@ class MysekaiHousingCompetitionSiteSelectionForSubmissionDialog
     private void RefreshSiteToggle(CustomToggle target, int index)
     {
         if (x8 == 0) goto B12;
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         Mysekai.MysekaiHousingCompetition.SiteSelectionForSubmissionModel.ConvertToSiteType(/* … */);
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B16;
 
-    B3:
+    B14:
         Mysekai.MysekaiUtility.IsReleasedSiteType(/* … */);
         if (x19 != 0) goto B7;
         goto B12;
 
-    B5:
+    B15:
         UnresolvedCall();
         Mysekai.MysekaiHousingCompetition.SiteSelectionForSubmissionModel.ConvertToSiteType(/* … */);
-        if (w8 != 0) goto B3;
+        if (w9 != 0) goto B14;
 
-    B6:
+    B16:
         UnresolvedCall();
         Mysekai.MysekaiUtility.IsReleasedSiteType(/* … */);
         if (x19 == 0) goto B12;
@@ -195,10 +195,10 @@ class MysekaiHousingCompetitionSiteSelectionForSubmissionDialog
 
     B4:
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B6:
+    B17:
         Mysekai.MysekaiUtility.IsReleasedSiteType(/* … */);
         Mysekai.MysekaiHousingCompetition.SiteSelectionForSubmissionModel.GetRestrictSubmissionScopeTitle(/* … */);
         UnresolvedCall();

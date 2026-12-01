@@ -40,22 +40,24 @@ class MCTimelineCheerTrack
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B59;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B74;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B76;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B74:
         UnresolvedCall();
-        goto B9;
+        CallIndirect(x9);
+        if (x0 != 0) goto B10;
+        goto B55;
 
-    B8:
-
-    B9:
-        CallIndirect(x8);
+    B76:
+        CallIndirect(x9);
         if (x0 == 0) goto B55;
+
+    B10:
         goto B13;
 
     B11:
@@ -183,24 +185,24 @@ class MCTimelineCheerTrack
 
     B60:
         UnresolvedCall();
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
 
-    B68:
+    B77:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B72;
+        if (ArmCondition.NE) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         if (x25 != 0) goto B38;
         goto B45;
 
-    B72:
+    B79:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

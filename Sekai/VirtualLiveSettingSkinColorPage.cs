@@ -18,7 +18,7 @@ class VirtualLiveSettingSkinColorPage
 
     private void CreateData()
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -60,12 +60,12 @@ class VirtualLiveSettingSkinColorPage
         UnresolvedCall();
         CallConstructor<AvatarSkinColorCell.ViewData>(/* … */);
         if (x21 == 0) goto B40;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -74,27 +74,26 @@ class VirtualLiveSettingSkinColorPage
     B19:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
-    B21:
+    B44:
         UnresolvedCall();
         // cmp w28, w22
-        // ccmp w8, #0, #4, eq
         if (x0 == 0) goto B40;
         UnresolvedCall();
-        // cmp x25, x8
+        // cmp x26, x8
         if (ArmCondition.LT) goto B13;
         goto B25;
 
     B24:
-        if (ArmCondition.GE) goto B39;
+        if (ArmCondition.GE) goto B49;
 
     B25:
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B27:
+    B46:
         if (x22 != 0) goto B31;
         if (w9 != 0) goto B30;
         UnresolvedCall();
@@ -108,11 +107,11 @@ class VirtualLiveSettingSkinColorPage
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B34;
+        if (w8 == 0) goto B48;
         if (x21 != 0) goto B38;
         goto B35;
 
-    B34:
+    B48:
         UnresolvedCall();
         if (x21 != 0) goto B38;
 
@@ -130,7 +129,7 @@ class VirtualLiveSettingSkinColorPage
         UnresolvedCall();
         return;
 
-    B39:
+    B49:
         UnresolvedCall();
         CallConstructor<AvatarSkinColorCell.ViewData>(/* … */);
 
@@ -172,7 +171,7 @@ class VirtualLiveSettingSkinColorPage
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x22 == 0) goto B11;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -207,7 +206,8 @@ class VirtualLiveSettingSkinColorPage
 
     public override void InitializeData()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.VirtualLiveSettingSkinColorPage.CreateData);
 
     B2:
@@ -235,7 +235,7 @@ class VirtualLiveSettingSkinColorPage
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -382,7 +382,7 @@ class VirtualLiveSettingSkinColorPage
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B8;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:

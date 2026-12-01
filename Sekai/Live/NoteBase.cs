@@ -531,9 +531,9 @@ class NoteBase
 
     protected virtual void set_State(NoteState value)
     {
-        // cmp w1, #6
-        if (ArmCondition.EQ) goto B3;
         // cmp w1, #1
+        if (ArmCondition.EQ) goto B3;
+        // cmp w1, #6
         if (ArmCondition.NE) goto B4;
         TailJumpIndirect(x2);
 

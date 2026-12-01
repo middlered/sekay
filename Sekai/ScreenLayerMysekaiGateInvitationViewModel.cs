@@ -95,10 +95,10 @@ class ScreenLayerMysekaiGateInvitationViewModel
 
     public void InvokeOnSelectCharacter(int gameCharacterUnitId)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -131,10 +131,10 @@ class ScreenLayerMysekaiGateInvitationViewModel
     public bool get_IsAllowedToReserve()
     {
         // cmp w8, #0
-        if (ArmCondition.LE) goto B2;
+        if (ArmCondition.LE) goto B11;
         return Result();
 
-    B2:
+    B11:
         if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
 
@@ -162,10 +162,10 @@ class ScreenLayerMysekaiGateInvitationViewModel
     public bool get_IsSelectable()
     {
         // cmp w8, #0
-        if (ArmCondition.LE) goto B2;
+        if (ArmCondition.LE) goto B9;
         return Result();
 
-    B2:
+    B9:
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -210,10 +210,10 @@ class ScreenLayerMysekaiGateInvitationViewModel
     public bool get_ShowsInvitationMessage()
     {
         // cmp w8, #0
-        if (ArmCondition.LE) goto B2;
+        if (ArmCondition.LE) goto B9;
         return Result();
 
-    B2:
+    B9:
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

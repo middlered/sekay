@@ -10,7 +10,7 @@ class ExMissionAdditionPointDialog
 
     private List<MasterCharacterMissionV2ParameterGroup> CreateGaugeParameterGroups(List<MasterCharacterMissionV2ParameterGroup> exMissionParameterGroups, int exMissionCount, int maxAfterAdditionValue)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -29,19 +29,19 @@ class ExMissionAdditionPointDialog
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B28;
+        if (x21 == 0) goto B45;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B28;
+        if (x20 == 0) goto B45;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindLastIndex(/* … */);
         // cmn w0, #1
         if (ArmCondition.NE) goto B8;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B40;
         UnresolvedCall();
 
-    B7:
+    B40:
         UnityEngine.Debug.LogError(/* … */);
 
     B8:
@@ -58,14 +58,14 @@ class ExMissionAdditionPointDialog
 
     B12:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B45;
         goto B15;
 
     B14:
 
     B15:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B45;
         // cmp w28, w8
         if (ArmCondition.GE) goto B11;
         // cmp w28, w8
@@ -73,7 +73,7 @@ class ExMissionAdditionPointDialog
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B45;
         // cmp w25, w19
         if (ArmCondition.LE) goto B14;
         goto B35;
@@ -87,20 +87,16 @@ class ExMissionAdditionPointDialog
 
     B23:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B28;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B45;
 
-    B25:
+    B42:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B45;
         // cmp w26, w8
         if (ArmCondition.GE) goto B22;
         // cmp w26, w8
-        if (ArmCondition.GE) goto B36;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 != 0) goto B25;
-
-    B28:
-        UnresolvedCall();
+        if (ArmCondition.GE) goto B46;
+        goto B42;
 
     B29:
 
@@ -108,7 +104,7 @@ class ExMissionAdditionPointDialog
         ImprovedLinq.Last<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w25, w19
         if (ArmCondition.GT) goto B35;
-        if (x22 == 0) goto B28;
+        if (x22 == 0) goto B45;
         if (x20 == 0) goto B37;
 
     B34:
@@ -119,7 +115,10 @@ class ExMissionAdditionPointDialog
     B35:
         return Result();
 
-    B36:
+    B45:
+        UnresolvedCall();
+
+    B46:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
 
@@ -162,19 +161,19 @@ class ExMissionAdditionPointDialog
 
     private void OnClickDecrementButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.SliderWithInterlockingGauge.Decrement);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnClickIncrementButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.SliderWithInterlockingGauge.Increment);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -195,7 +194,7 @@ class ExMissionAdditionPointDialog
 
     public void Setup(CharacterArchiveAchieveCell.ViewData viewData, Action<int, CharacterMissionType, int> onClickAddProgressButton)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -243,7 +242,7 @@ class ExMissionAdditionPointDialog
         System.Math.Max(/* … */);
         System.Math.Min(/* … */);
         if (x8 == 0) goto B20;
-        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B39;
 
     B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -254,17 +253,17 @@ class ExMissionAdditionPointDialog
         if (x8 == 0) goto B35;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B19:
+    B38:
         UnityEngine.Debug.LogError(/* … */);
         goto B34;
 
     B20:
         if (x8 != 0) goto B14;
 
-    B21:
+    B39:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B35;
 
@@ -273,20 +272,20 @@ class ExMissionAdditionPointDialog
         MasterDataManager.GetCharacterMissionV2ParameterGroup(/* … */);
         ExMissionAdditionPointDialog.CreateGaugeParameterGroups(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B25:
-        if (x22 != 0) goto B29;
-        if (w9 != 0) goto B28;
+    B41:
+        if (x1 != 0) goto B43;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B28:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B29:
+    B43:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         ExMissionAdditionPointDialog.SetupSliderValueText(/* … */);

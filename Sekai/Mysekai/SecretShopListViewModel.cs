@@ -23,7 +23,7 @@ class SecretShopListViewModel
 
     private IEnumerable<MysekaiBlueprintShopItemModel> CreateBlueprintShopItemModels()
     {
-        // Generated implementations: 3, 92 bytes total.
+        // Generated implementations: 3, 80 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

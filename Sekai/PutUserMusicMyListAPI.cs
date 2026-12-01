@@ -21,7 +21,7 @@ class PutUserMusicMyListAPI
 
     public override string Execute(APICore<A, B>.OnAPIEventHandler onCallBackResponse)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -30,8 +30,8 @@ class PutUserMusicMyListAPI
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
+    B17:
+        if (x1 == 0) goto B19;
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();
@@ -47,9 +47,9 @@ class PutUserMusicMyListAPI
     B8:
         UnresolvedCall();
 
-    B9:
+    B19:
         UnresolvedCall();
-        CallConstructor<PutUserMusicMyListRequest>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();

@@ -10,7 +10,7 @@ class ValueShopCell
 
     public void Setup(ShopBaseItemData.Setting data, Action<ShopBaseItemData.Setting> onClickAction)
     {
-        // Async MoveNext: 3396 bytes, 246 blocks, 92 conditional branches.
+        // Async MoveNext: 3396 bytes, 248 blocks, 96 conditional branches.
         // Async call: CP.Extensions.StringExtensions.IsNullOrEmpty x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.CrystalShop.ShopBaseCell.LoadAsset x1
@@ -25,10 +25,10 @@ class ValueShopCell
         // Async call: UnityEngine.GameObject.SetActive x8
         // Async call: UnityEngine.UI.Image.set_sprite x1
         // Generated implementations: 2, 3408 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

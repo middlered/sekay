@@ -5,7 +5,7 @@ class PlayListWorldCell.Data
 {
     public Data(int index, MasterAreaPlaylist masterPlayList, MasterAreaModel masterAreaModel, UserArea userArea, MasterReleaseCondition masterReleaseConditionData, AreaTimeType areaTimeType)
     {
-        // Generated implementations: 2, 88 bytes total.
+        // Generated implementations: 2, 84 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -45,12 +45,12 @@ class PlayListWorldCell.Data
         _ = MasterAreaModel.ShouldShowLimitedView;
         if (w0 == 0) goto B25;
         _ = MasterAreaModel.IsCollaborationRealityWorld;
-        if (w0 == 0) goto B26;
+        if (w0 == 0) goto B76;
         _ = MasterAreaModel.EndAt;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B75;
         UnresolvedCall();
 
-    B7:
+    B75:
         TimeUtility.TimestampToDateTime(/* … */);
         if (w8 != 0) goto B9;
         UnresolvedCall();
@@ -106,12 +106,12 @@ class PlayListWorldCell.Data
     B25:
         goto B50;
 
-    B26:
+    B76:
         _ = MasterAreaModel.StartAt;
-        if (w8 != 0) goto B28;
+        if (w9 != 0) goto B78;
         UnresolvedCall();
 
-    B28:
+    B78:
         TimeUtility.TimestampToDateTime(/* … */);
         _ = MasterAreaModel.EndAt;
         TimeUtility.TimestampToDateTime(/* … */);
@@ -189,15 +189,15 @@ class PlayListWorldCell.Data
     B52:
         if (x9 == 0) goto B55;
         if (x9 == 0) goto B55;
-        goto B56;
+        goto B79;
 
     B55:
 
-    B56:
+    B79:
         System.String.op_Equality(/* … */);
         _ = MasterAreaModel.Id;
         System.Int32.ToString(/* … */);
-        if (w22 == 0) goto B58;
+        if (w21 == 0) goto B58;
         System.String.Format(/* … */);
         UnresolvedCall();
         _ = MasterAreaModel.Id;
@@ -220,20 +220,20 @@ class PlayListWorldCell.Data
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B63;
+        if (w8 != 0) goto B81;
         UnresolvedCall();
 
-    B63:
-        if (x21 != 0) goto B67;
-        if (w9 != 0) goto B66;
+    B81:
+        if (x1 != 0) goto B84;
+        if (w9 != 0) goto B83;
         UnresolvedCall();
 
-    B66:
+    B83:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B67:
+    B84:
         CP.IEnumerableExtensions.Distinct<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         goto B69;
@@ -356,6 +356,9 @@ class PlayListWorldCell.Data
         if (ArmCondition.LT) goto B39;
         goto B26;
 
+    B48:
+        UnresolvedCall();
+
     B25:
         // cmp w24, w8
         if (ArmCondition.GE) goto B39;
@@ -384,9 +387,8 @@ class PlayListWorldCell.Data
         if (w0 == 0) goto B25;
         System.String.op_Equality(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B47;
-        UnresolvedCall();
-        goto B25;
+        if (x22 != 0) goto B48;
+        goto B47;
 
     B39:
         if ((w8 & (1UL << 0)) != 0) goto B41;
@@ -504,37 +506,37 @@ class PlayListWorldCell.Data
 
     public bool get_IsCenterOfRing()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MasterAreaModel.get_IsCenterOfRing);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsCollaborationRealityWorld()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MasterAreaModel.get_IsCollaborationRealityWorld);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsOnRing()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MasterAreaModel.get_IsOnRing);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsOutOfRing()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MasterAreaModel.get_IsOutOfRing);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

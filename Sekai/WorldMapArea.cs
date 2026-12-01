@@ -5,10 +5,10 @@ class WorldMapArea
 {
     public WorldMapArea()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -303,7 +303,7 @@ class WorldMapArea
 
     private void SetUpShopIcons()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -344,17 +344,17 @@ class WorldMapArea
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B16;
 
-    B7:
-        if (x9 == 0) goto B11;
+    B108:
+        if (x9 == 0) goto B109;
 
     B9:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B109:
         UnresolvedCall();
-        goto B18;
+        goto B110;
 
     B12:
         UnresolvedCall();
@@ -369,15 +369,15 @@ class WorldMapArea
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B7;
+        if (x0 != 0) goto B108;
 
     B16:
         UnresolvedCall();
 
     B17:
 
-    B18:
-        CallIndirect(x8);
+    B110:
+        CallIndirect(x9);
 
     B19:
         if (x22 == 0) goto B61;
@@ -531,43 +531,43 @@ class WorldMapArea
         UnresolvedCall();
 
     B76:
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
+        goto B112;
 
-    B103:
+    B112:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B107;
+        if (ArmCondition.NE) goto B114;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B52;
         goto B59;
 
-    B107:
+    B114:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -693,7 +693,6 @@ class WorldMapArea
         UnresolvedCall();
         if (x23 == 0) goto B19;
         if (x25 == 0) goto B19;
-        if (x8 == 0) goto B19;
         // cmp w8, #1
         if (ArmCondition.LT) goto B19;
         goto B9;
@@ -725,7 +724,7 @@ class WorldMapArea
 
     B19:
         if (x9 == 0) goto B48;
-        if (ArmCondition.LT) goto B25;
+        if (ArmCondition.LT) goto B50;
         // cmp w10, w9
         // cmp w10, #0
         if (w8 == 0) goto B28;
@@ -736,8 +735,8 @@ class WorldMapArea
         if (x0 != 0) goto B30;
         goto B48;
 
-    B25:
-        if (w8 == 0) goto B43;
+    B50:
+        if (w9 == 0) goto B53;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B44;
         goto B47;
@@ -765,10 +764,10 @@ class WorldMapArea
         if (x22 == 0) goto B48;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x23 == 0) goto B48;
-        if ((w8 & (1UL << 0)) != 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B39:
+    B52:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -782,7 +781,7 @@ class WorldMapArea
         WorldMapBalloon.SetupRealityCollaboWorldView(/* … */);
         goto B47;
 
-    B43:
+    B53:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B47;
@@ -888,8 +887,7 @@ class WorldMapArea
         if (x8 == 0) goto B11;
         if (x22 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B11;
-        // cmp w8, #0
+        if (x19 == 0) goto B11;
         WorldMapBalloon.ChangeTo(/* … */);
 
     B10:

@@ -51,6 +51,16 @@ class UserWorldBloomSupportDeckExtensions
         if (ArmCondition.LS) goto B25;
         // cmp w8, #0x13
         if (ArmCondition.EQ) goto B25;
+        // cmp w8, #0x14
+        if (ArmCondition.LS) goto B25;
+        // cmp w8, #0x15
+        if (ArmCondition.EQ) goto B25;
+        // cmp w8, #0x16
+        if (ArmCondition.LS) goto B25;
+        // cmp w8, #0x17
+        if (ArmCondition.EQ) goto B25;
+        // cmp w8, #0x18
+        if (ArmCondition.LS) goto B25;
         return Result();
 
     B25:

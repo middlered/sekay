@@ -45,7 +45,7 @@ class SupportContactItemParts
 
     public string GetContents()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -56,10 +56,68 @@ class SupportContactItemParts
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B49:
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B65;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B69;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B70;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B6;
+        if (x0 == 0) goto B47;
+        _ = UIPartsDateTimeDropDown.YearString;
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B29;
+        if (x0 == 0) goto B47;
+        _ = UIPartsDateTimeDropDown.MonthString;
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B29;
+        if (x0 == 0) goto B47;
+        _ = UIPartsDateTimeDropDown.DayString;
+        System.String.IsNullOrEmpty(/* … */);
+        if (w0 != 0) goto B29;
+        UnresolvedCall();
+        if (x0 == 0) goto B47;
+        _ = UIPartsDateTimeDropDown.YearString;
+        if (x20 == 0) goto B47;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B47;
+        _ = UIPartsDateTimeDropDown.MonthString;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B47;
+        _ = UIPartsDateTimeDropDown.DayString;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B47;
+        _ = UIPartsDateTimeDropDown.DateTime;
+        UnresolvedCall();
+        TailCall(System.String.Concat);
+
+    B65:
+        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        if (x0 != 0) goto B17;
+        goto B47;
+
+    B69:
+        if (x0 == 0) goto B47;
+
+    B17:
+        TailCall(Sekai.ScrollableInputField.GetText);
+
+    B70:
+        if (x0 == 0) goto B47;
+        _ = UnityEngine.Behaviour.isActiveAndEnabled;
+        if ((w0 & (1UL << 0)) == 0) goto B20;
+
+    B29:
+        return Result();
+
+    B4:
         if (x0 != 0) goto B22;
         goto B47;
 
@@ -85,35 +143,13 @@ class SupportContactItemParts
     B13:
         CP.LogUtility.LogError(/* … */);
         return Result();
-        if (x0 != 0) goto B17;
-        goto B47;
-        if (x0 == 0) goto B47;
 
-    B17:
-        TailCall(Sekai.ScrollableInputField.GetText);
-        if (x0 == 0) goto B47;
-        _ = UnityEngine.Behaviour.isActiveAndEnabled;
-        if ((w0 & (1UL << 0)) != 0) goto B29;
+    B20:
         if (x8 == 0) goto B47;
         if (x0 == 0) goto B47;
 
     B22:
         TailJumpIndirect(x2);
-        if (x0 == 0) goto B47;
-        _ = UIPartsDateTimeDropDown.YearString;
-        System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B29;
-        if (x0 == 0) goto B47;
-        _ = UIPartsDateTimeDropDown.MonthString;
-        System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B29;
-        if (x0 == 0) goto B47;
-        _ = UIPartsDateTimeDropDown.DayString;
-        System.String.IsNullOrEmpty(/* … */);
-        if (w0 == 0) goto B34;
-
-    B29:
-        return Result();
 
     B30:
         UnresolvedCall();
@@ -128,43 +164,7 @@ class SupportContactItemParts
         if ((w8 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B34:
-        UnresolvedCall();
-        if (x0 == 0) goto B47;
-        _ = UIPartsDateTimeDropDown.YearString;
-        if (x20 == 0) goto B47;
-        if (w8 == 0) goto B48;
-        UnresolvedCall();
-        // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B48;
-        UnresolvedCall();
-        if (x0 == 0) goto B47;
-        _ = UIPartsDateTimeDropDown.MonthString;
-        // cmp w8, #2
-        if (ArmCondition.LS) goto B48;
-        UnresolvedCall();
-        // tst w8, #0xfffffffc
-        if (ArmCondition.EQ) goto B48;
-        UnresolvedCall();
-        if (x0 == 0) goto B47;
-        _ = UIPartsDateTimeDropDown.DayString;
-        // cmp w8, #4
-        if (ArmCondition.LS) goto B48;
-        UnresolvedCall();
-        // cmp w8, #5
-        if (ArmCondition.LS) goto B48;
-        UnresolvedCall();
-        if (x0 == 0) goto B47;
-        _ = UIPartsDateTimeDropDown.DateTime;
-        // cmp w8, #6
-        if (ArmCondition.LS) goto B48;
-        UnresolvedCall();
-        TailCall(System.String.Concat);
-
     B47:
-        UnresolvedCall();
-
-    B48:
         UnresolvedCall();
     }
 
@@ -189,9 +189,77 @@ class SupportContactItemParts
         if (x0 == 0) goto B56;
         UnityEngine.GameObject.SetActive(/* … */);
         SupportContactItemParts.DisableParts(/* … */);
+        // cmp w22, #1
+        if (ArmCondition.LE) goto B68;
+        // cmp w22, #2
+        if (ArmCondition.EQ) goto B29;
+        // cmp w22, #3
+        if (ArmCondition.EQ) goto B33;
         // cmp w22, #4
-        if (ArmCondition.HI) goto B15;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B15;
+        if (w8 != 0) goto B46;
+        UnresolvedCall();
+
+    B46:
+        _ = System.DateTime.Now;
+        if (x0 == 0) goto B56;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B56;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B56;
+        UIPartsDateTimeDropDown.Setup(/* … */);
+        if (x8 == 0) goto B56;
+        if (x0 == 0) goto B56;
+        TailCall(UnityEngine.RectOffset.set_top);
+
+    B68:
+        if (w22 == 0) goto B70;
+        // cmp w22, #1
+        if (ArmCondition.NE) goto B15;
+        if (x0 == 0) goto B56;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B56;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B56;
+        CallIndirect(x9);
+        if (x0 != 0) goto B42;
+        goto B56;
+
+    B29:
+        if (x0 == 0) goto B56;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B56;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B56;
+        goto B43;
+
+    B33:
+        if (x0 == 0) goto B56;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B56;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B56;
+        TMPro.TMP_Dropdown.ClearOptions(/* … */);
+        if (x0 == 0) goto B56;
+        TMPro.TMP_Dropdown.AddOptions(/* … */);
+        if (x0 == 0) goto B56;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B56;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x22 == 0) goto B56;
+        UnresolvedCall();
+        if (x0 == 0) goto B56;
+        CallIndirect(x9);
+        if (x0 == 0) goto B56;
+
+    B42:
+
+    B43:
+        TailJumpIndirect(x2);
+
+    B70:
         if (x0 == 0) goto B56;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B56;
@@ -221,7 +289,7 @@ class SupportContactItemParts
     B18:
         if ((w8 & (1UL << 0)) != 0) goto B20;
 
-    B19:
+    B45:
         UnresolvedCall();
 
     B20:
@@ -233,58 +301,6 @@ class SupportContactItemParts
 
     B23:
         return;
-        if (x0 == 0) goto B56;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B56;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B56;
-        CallIndirect(x9);
-        if (x0 != 0) goto B42;
-        goto B56;
-        if (x0 == 0) goto B56;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B56;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B56;
-        goto B43;
-        if (x0 == 0) goto B56;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B56;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B56;
-        TMPro.TMP_Dropdown.ClearOptions(/* … */);
-        if (x0 == 0) goto B56;
-        TMPro.TMP_Dropdown.AddOptions(/* … */);
-        if (x0 == 0) goto B56;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B56;
-        UnityEngine.GameObject.SetActive(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B56;
-        UnresolvedCall();
-        if (x0 == 0) goto B56;
-        CallIndirect(x9);
-        if (x0 == 0) goto B56;
-
-    B42:
-
-    B43:
-        TailJumpIndirect(x2);
-        if (w8 != 0) goto B46;
-        UnresolvedCall();
-
-    B46:
-        _ = System.DateTime.Now;
-        if (x0 == 0) goto B56;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B56;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B56;
-        UIPartsDateTimeDropDown.Setup(/* … */);
-        if (x8 == 0) goto B56;
-        if (x0 == 0) goto B56;
-        TailCall(UnityEngine.RectOffset.set_top);
 
     B52:
         UnresolvedCall();
@@ -296,7 +312,7 @@ class SupportContactItemParts
 
     B54:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B45;
         goto B20;
 
     B56:

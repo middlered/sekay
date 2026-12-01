@@ -11,7 +11,7 @@ class MysekaiHousingCompetitionGetReviewService
 
     public UniTask<ValueTuple<GetReviewRequestResultType, int>> ExecuteAsync()
     {
-        // Async MoveNext: 1932 bytes, 89 blocks, 32 conditional branches.
+        // Async MoveNext: 1876 bytes, 86 blocks, 29 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
@@ -26,17 +26,17 @@ class MysekaiHousingCompetitionGetReviewService
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.op_Equality x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x3
-        // Generated implementations: 3, 2044 bytes total.
+        // Generated implementations: 3, 1988 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -83,20 +83,18 @@ class MysekaiHousingCompetitionGetReviewService
 
     B2:
         if (x20 == 0) goto B7;
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B10;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if (w0 == 0) goto B7;
 
-    B6:
+    B10:
         UnresolvedCall();
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
-
-    B7:
         return Result();
 
-    B8:
+    B7:
         return Result();
     }
 

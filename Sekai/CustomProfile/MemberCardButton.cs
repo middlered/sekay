@@ -28,10 +28,10 @@ class MemberCardButton
 
     public void Refresh(UserCard card, bool afterSpecialTraining, bool enable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
         if (x0 == 0) goto B9;
         UnityEngine.Behaviour.set_enabled(/* … */);

@@ -15,14 +15,15 @@ class AvatarCameraRoot
 
     private void CalcTransform()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
         if (x0 == 0) goto B11;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B7;
-        if (w8 != 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         if (x0 == 0) goto B11;
         _ = UnityEngine.Transform.position;
 
@@ -87,10 +88,10 @@ class AvatarCameraRoot
 
     public void set_HeightRoot(Transform value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         if (w8 != 0) goto B4;
         UnresolvedCall();

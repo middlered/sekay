@@ -267,10 +267,10 @@ class FenceController
 
     public void UpdateConnectData()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.FenceConnectData.Update);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 

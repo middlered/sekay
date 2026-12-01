@@ -16,30 +16,37 @@ class EffectBehaviour
         UnresolvedCall();
 
     B2:
-        if ((w19 & (1UL << 31)) != 0) goto B13;
+        if ((w19 & (1UL << 31)) != 0) goto B21;
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         UnityEngine.GameObject.Find(/* … */);
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+        if (w8 == 0) goto B18;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B21;
+
+    B18:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B21;
+
+    B6:
         if (x19 == 0) goto B14;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
+        if (w8 == 0) goto B22;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        if (x19 == 0) goto B14;
+        if ((w0 & (1UL << 0)) == 0) goto B10;
 
-    B12:
+    B21:
         return Result();
 
-    B13:
+    B22:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B21;
+
+    B10:
+        if (x19 == 0) goto B14;
         return Result();
 
     B14:
@@ -48,21 +55,21 @@ class EffectBehaviour
 
     public override void OnBehaviourPause(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPause(/* … */);
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B30;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B4:
         return;
 
-    B5:
+    B30:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
@@ -88,8 +95,15 @@ class EffectBehaviour
     B14:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B4;
-        if (w8 == 0) goto B25;
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B33;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B33;
+        if (x0 == 0) goto B27;
+        UnityEngine.ParticleSystem.Stop(/* … */);
+        return;
+
+    B33:
         if (x0 == 0) goto B27;
         UnityEngine.ParticleSystem.Stop(/* … */);
         return;
@@ -103,12 +117,6 @@ class EffectBehaviour
         if (x0 == 0) goto B27;
         UnityEngine.Renderer.set_enabled(/* … */);
         if (x8 != 0) goto B21;
-        goto B27;
-
-    B25:
-        if (x0 == 0) goto B27;
-        UnityEngine.ParticleSystem.Stop(/* … */);
-        return;
 
     B27:
         UnresolvedCall();
@@ -136,12 +144,26 @@ class EffectBehaviour
 
     B6:
         UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (x8 == 0) goto B8;
-        if (w8 == 0) goto B25;
+        if (x8 == 0) goto B57;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B57;
+        UnityEngine.Playables.PlayableExtensions.GetDuration<__Il2CppFullySharedGenericStructType>(/* … */);
+        if (x8 == 0) goto B51;
 
-    B8:
-        if (w8 == 0) goto B13;
-        if (w8 != 0) goto B13;
+    B54:
+        // cmp w20, w9
+        if (ArmCondition.GE) goto B57;
+        if (x0 == 0) goto B51;
+        _ = UnityEngine.ParticleSystem.main;
+        UnityEngine.ParticleSystem.MainModule.set_duration(/* … */);
+        if (x8 != 0) goto B54;
+        goto B51;
+
+    B57:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         if (x0 == 0) goto B51;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B51;
@@ -154,11 +176,11 @@ class EffectBehaviour
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B51;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
 
-    B18:
-        if (x20 == 0) goto B51;
+    B61:
+        if (x0 == 0) goto B51;
         UnityEngine.Transform.set_localRotation(/* … */);
         if (x8 == 0) goto B22;
         if (w8 == 0) goto B32;
@@ -172,20 +194,6 @@ class EffectBehaviour
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B41;
         goto B50;
-
-    B25:
-        if (w8 == 0) goto B8;
-        UnityEngine.Playables.PlayableExtensions.GetDuration<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (x8 == 0) goto B51;
-
-    B28:
-        // cmp w20, w9
-        if (ArmCondition.GE) goto B8;
-        if (x0 == 0) goto B51;
-        _ = UnityEngine.ParticleSystem.main;
-        UnityEngine.ParticleSystem.MainModule.set_duration(/* … */);
-        if (x8 != 0) goto B28;
-        goto B51;
 
     B32:
         UnresolvedCall();
@@ -201,7 +209,9 @@ class EffectBehaviour
         if (x0 == 0) goto B51;
         UnityEngine.Renderer.set_enabled(/* … */);
         if (x8 != 0) goto B35;
-        goto B51;
+
+    B51:
+        UnresolvedCall();
 
     B39:
         if (w8 != 0) goto B23;
@@ -234,19 +244,16 @@ class EffectBehaviour
 
     B50:
         return;
-
-    B51:
-        UnresolvedCall();
     }
 
     public override void OnGraphStart(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnityEngine.Playables.PlayableBehaviour.OnGraphStart(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -313,10 +320,10 @@ class EffectBehaviour
 
     public override void OnPlayableDestroy(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B2:
+    B16:
         UnityEngine.Playables.PlayableBehaviour.OnPlayableDestroy(/* … */);
         if (x8 == 0) goto B4;
         CallIndirect(x9);
@@ -359,7 +366,7 @@ class EffectBehaviour
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
-        goto B8;
+        goto B36;
 
     B4:
         UnresolvedCall();
@@ -370,18 +377,20 @@ class EffectBehaviour
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B36;
 
     B6:
         if (w8 == 0) goto B26;
         _ = UnityEngine.Application.isPlaying;
         if ((w0 & (1UL << 0)) == 0) goto B27;
 
-    B8:
-        if (w8 == 0) goto B25;
+    B36:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
 
-    B9:
-        if (w8 == 0) goto B25;
+    B37:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if (x0 == 0) goto B35;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B35;
@@ -390,23 +399,46 @@ class EffectBehaviour
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B35;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B16:
+    B39:
         if (w8 != 0) goto B18;
         UnresolvedCall();
 
     B18:
         // fcmp s2, s0
-        if (ArmCondition.LE) goto B20;
+        if (ArmCondition.LE) goto B44;
         goto B23;
 
-    B20:
-        if (w8 != 0) goto B22;
+    B26:
+        UnresolvedCall();
+        _ = UnityEngine.Application.isPlaying;
+        if ((w0 & (1UL << 0)) != 0) goto B36;
+
+    B27:
+        UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);
+        // fcmp s0, #0.0
+        if (ArmCondition.LE) goto B41;
+        // fcmp s0, #0.0
+        if (ArmCondition.LE) goto B41;
+        if (x0 == 0) goto B35;
+        goto B43;
+
+    B41:
+        if (x0 == 0) goto B35;
+
+    B43:
+        UnityEngine.ParticleSystem.Simulate(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B37;
+        goto B25;
+
+    B44:
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
 
-    B22:
+    B46:
 
     B23:
         if (x24 == 0) goto B35;
@@ -416,49 +448,27 @@ class EffectBehaviour
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         return;
 
-    B26:
-        UnresolvedCall();
-        _ = UnityEngine.Application.isPlaying;
-        if ((w0 & (1UL << 0)) != 0) goto B8;
-
-    B27:
-        UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);
-        // fcmp s0, #0.0
-        if (ArmCondition.LE) goto B32;
-        // fcmp s0, #0.0
-        if (ArmCondition.LE) goto B32;
-        if (x0 == 0) goto B35;
-        UnityEngine.ParticleSystem.Simulate(/* … */);
-        if (w8 != 0) goto B9;
-        goto B25;
-
-    B32:
-        if (x0 == 0) goto B35;
-        UnityEngine.ParticleSystem.Simulate(/* … */);
-        if (w8 != 0) goto B9;
-        goto B25;
-
     B35:
         UnresolvedCall();
     }
 
     public void SetEffectInstance(GameObject instance)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B37:
         UnresolvedCall();
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B39;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
 
     B4:
         return;
 
-    B5:
+    B39:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B4;
@@ -473,19 +483,19 @@ class EffectBehaviour
         if (x8 == 0) goto B4;
         // cmp w9, #1
         if (ArmCondition.LT) goto B32;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         if (x22 == 0) goto B34;
         _ = UnityEngine.ParticleSystem.isPlaying;
         if ((w0 & (1UL << 0)) == 0) goto B14;
         UnityEngine.ParticleSystem.Stop(/* … */);
         UnityEngine.ParticleSystem.set_randomSeed(/* … */);
         UnityEngine.ParticleSystem.Play(/* … */);
-        goto B15;
+        goto B41;
 
     B14:
         UnityEngine.ParticleSystem.set_randomSeed(/* … */);
 
-    B15:
+    B41:
         UnresolvedCall();
         if (x0 == 0) goto B34;
         UnityEngine.ParticleSystem.Stop(/* … */);
@@ -504,7 +514,7 @@ class EffectBehaviour
     B22:
         // cmp w9, w10
         if (ArmCondition.GE) goto B32;
-        if (w8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
         if (x22 != 0) goto B30;
         goto B34;
 

@@ -5,10 +5,10 @@ class LightOverlayMixerBehaviour
 {
     public LightOverlayMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.PostEffectMixerBehaviourBase<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericStructType>..ctor);
     }
 
@@ -66,8 +66,8 @@ class LightOverlayMixerBehaviour
 
     protected override void OnSetupClip(TimelineClip[] clips)
     {
-        // Generated implementations: 5, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 120 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -87,8 +87,8 @@ class LightOverlayMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x27 == 0) goto B19;
+    B39:
+        if (x19 == 0) goto B19;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -151,7 +151,7 @@ class LightOverlayMixerBehaviour
         UnresolvedCall();
 
     B26:
-        if (x24 != 0) goto B30;
+        if (x24 != 0) goto B40;
         if (w9 != 0) goto B29;
         UnresolvedCall();
 
@@ -160,21 +160,18 @@ class LightOverlayMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B30:
+    B40:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B32;
-        goto B33;
-
-    B32:
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B33:
+    B42:
         if (x24 != 0) goto B37;
-        if (w9 != 0) goto B36;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B36:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -202,9 +199,30 @@ class LightOverlayMixerBehaviour
         if (x8 == 0) goto B49;
         // cmp w9, w21
         if (ArmCondition.LS) goto B50;
+        // cmp w20, #1
+        if (ArmCondition.GT) goto B61;
+        if (w20 == 0) goto B14;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B48;
+        if (x8 == 0) goto B49;
+        if (x0 == 0) goto B49;
+        Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
+        if (x19 == 0) goto B49;
+        if (x9 == 0) goto B60;
+
+    B58:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.NE) goto B58;
+
+    B60:
+        goto B22;
+
+    B61:
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B23;
         // cmp w20, #3
-        if (ArmCondition.HI) goto B48;
-        TailJumpIndirect(x11);
+        if (ArmCondition.NE) goto B48;
         if (x8 == 0) goto B49;
         if (x0 == 0) goto B49;
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
@@ -213,11 +231,13 @@ class LightOverlayMixerBehaviour
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.EQ) goto B69;
         if (ArmCondition.NE) goto B11;
 
     B13:
-        goto B22;
+        goto B39;
+
+    B14:
         if (x8 == 0) goto B49;
         if (x0 == 0) goto B49;
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
@@ -234,19 +254,8 @@ class LightOverlayMixerBehaviour
     B22:
         UnresolvedCall();
         goto B43;
-        if (x8 == 0) goto B49;
-        if (x0 == 0) goto B49;
-        Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
-        if (x19 == 0) goto B49;
-        if (x9 == 0) goto B30;
 
-    B28:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B44;
-        if (ArmCondition.NE) goto B28;
-
-    B30:
-        goto B39;
+    B23:
         if (x8 == 0) goto B49;
         if (x0 == 0) goto B49;
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
@@ -267,6 +276,9 @@ class LightOverlayMixerBehaviour
     B40:
         goto B42;
 
+    B69:
+        goto B46;
+
     B41:
 
     B42:
@@ -274,9 +286,6 @@ class LightOverlayMixerBehaviour
     B43:
         CallIndirect(x8);
         goto B48;
-
-    B44:
-        goto B46;
 
     B45:
 

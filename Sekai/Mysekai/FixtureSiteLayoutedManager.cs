@@ -109,20 +109,20 @@ class FixtureSiteLayoutedManager
 
     private void AddCustomPhotoSiteLayoutedData(int photoSeq)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         Mysekai.FixtureSiteLayoutedManager.GetCustomPhotoSiteLayoutedData(/* … */);
-        if (x0 != 0) goto B5;
+        if (x0 != 0) goto B9;
         UnresolvedCall();
         CallConstructor<Mysekai.CustomPhotoSiteLayoutedData>(/* … */);
         if (x0 == 0) goto B6;
         UnresolvedCall();
         if (x21 == 0) goto B6;
 
-    B5:
+    B9:
         TailJumpIndirect(x2);
 
     B6:
@@ -323,10 +323,10 @@ class FixtureSiteLayoutedManager
 
     public int GetCanvasPlaceableCount(int fixtureId, int cardId, bool isSpecialTraining)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         Mysekai.FixtureSiteLayoutedManager.GetCanvasSiteLayoutedData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
@@ -354,7 +354,7 @@ class FixtureSiteLayoutedManager
 
     private CanvasSiteLayoutedData GetCanvasSiteLayoutedData(int fixtureId, int cardId, bool isSpecialTraining)
     {
-        // Generated implementations: 1, 84 bytes total.
+        // Generated implementations: 1, 76 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -376,7 +376,7 @@ class FixtureSiteLayoutedManager
 
     private CustomPhotoSiteLayoutedData GetCustomPhotoSiteLayoutedData(int photoSeq)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -398,7 +398,7 @@ class FixtureSiteLayoutedManager
 
     public int GetCustomProfileCollectionResourcePlaceableCount(int resourceId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -443,7 +443,7 @@ class FixtureSiteLayoutedManager
 
     private CustomProfileCollectionResourceSiteLayoutedData GetCustomProfileCollectionResourceSiteLayoutedData(int resourceId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -465,10 +465,10 @@ class FixtureSiteLayoutedManager
 
     public int GetFixturePlaceableCount(int fixtureId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         Mysekai.FixtureSiteLayoutedManager.GetFixtureSiteLayoutedData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
@@ -487,10 +487,10 @@ class FixtureSiteLayoutedManager
 
     public int GetFixturePlaceableCount(int fixtureId, int fixtureColorId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         Mysekai.FixtureSiteLayoutedManager.GetFixtureSiteLayoutedData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
@@ -560,7 +560,7 @@ class FixtureSiteLayoutedManager
 
     public int GetLayoutedCount()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -813,12 +813,12 @@ class FixtureSiteLayoutedManager
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B345;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B434;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B434:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -838,12 +838,12 @@ class FixtureSiteLayoutedManager
     B19:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B42;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B435;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B435:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -909,12 +909,12 @@ class FixtureSiteLayoutedManager
     B46:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B61;
-        if ((w9 & (1UL << 0)) != 0) goto B50;
+        if ((w9 & (1UL << 0)) != 0) goto B436;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B51;
         goto B52;
 
-    B50:
+    B436:
         if ((w9 & (1UL << 0)) != 0) goto B52;
 
     B51:
@@ -954,9 +954,9 @@ class FixtureSiteLayoutedManager
     B62:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 != 0) goto B351;
-        // cmp w24, #0xb
+        // cmp w25, #0xb
         if (ArmCondition.EQ) goto B65;
-        if (w24 != 0) goto B346;
+        if (w25 != 0) goto B458;
 
     B65:
         if (x0 == 0) goto B355;
@@ -969,12 +969,12 @@ class FixtureSiteLayoutedManager
     B68:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B98;
-        if ((w9 & (1UL << 0)) != 0) goto B72;
+        if ((w9 & (1UL << 0)) != 0) goto B439;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B73;
         goto B74;
 
-    B72:
+    B439:
         if ((w9 & (1UL << 0)) != 0) goto B74;
 
     B73:
@@ -1054,9 +1054,9 @@ class FixtureSiteLayoutedManager
     B99:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 != 0) goto B356;
-        // cmp w24, #0xe
+        // cmp w25, #0xe
         if (ArmCondition.EQ) goto B102;
-        if (w24 != 0) goto B346;
+        if (w25 != 0) goto B458;
 
     B102:
         if (x0 == 0) goto B357;
@@ -1069,12 +1069,12 @@ class FixtureSiteLayoutedManager
     B105:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B126;
-        if ((w9 & (1UL << 0)) != 0) goto B109;
+        if ((w9 & (1UL << 0)) != 0) goto B442;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B110;
         goto B111;
 
-    B109:
+    B442:
         if ((w9 & (1UL << 0)) != 0) goto B111;
 
     B110:
@@ -1126,9 +1126,9 @@ class FixtureSiteLayoutedManager
     B127:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 != 0) goto B358;
-        // cmp w24, #0x11
+        // cmp w25, #0x11
         if (ArmCondition.EQ) goto B130;
-        if (w24 != 0) goto B346;
+        if (w25 != 0) goto B458;
 
     B130:
         if (x0 == 0) goto B359;
@@ -1141,12 +1141,12 @@ class FixtureSiteLayoutedManager
     B133:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B154;
-        if ((w9 & (1UL << 0)) != 0) goto B137;
+        if ((w9 & (1UL << 0)) != 0) goto B445;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B138;
         goto B139;
 
-    B137:
+    B445:
         if ((w9 & (1UL << 0)) != 0) goto B139;
 
     B138:
@@ -1198,9 +1198,9 @@ class FixtureSiteLayoutedManager
     B155:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 != 0) goto B360;
-        // cmp w24, #0x14
+        // cmp w25, #0x14
         if (ArmCondition.EQ) goto B158;
-        if (w24 != 0) goto B346;
+        if (w25 != 0) goto B458;
 
     B158:
         if (x0 == 0) goto B362;
@@ -1213,12 +1213,12 @@ class FixtureSiteLayoutedManager
     B161:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B182;
-        if ((w9 & (1UL << 0)) != 0) goto B165;
+        if ((w9 & (1UL << 0)) != 0) goto B448;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B166;
         goto B167;
 
-    B165:
+    B448:
         if ((w9 & (1UL << 0)) != 0) goto B167;
 
     B166:
@@ -1270,9 +1270,9 @@ class FixtureSiteLayoutedManager
     B183:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 != 0) goto B361;
-        // cmp w24, #0x17
+        // cmp w25, #0x17
         if (ArmCondition.EQ) goto B186;
-        if (w24 != 0) goto B346;
+        if (w25 != 0) goto B458;
 
     B186:
         if (x0 == 0) goto B364;
@@ -1285,12 +1285,12 @@ class FixtureSiteLayoutedManager
     B189:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B210;
-        if ((w9 & (1UL << 0)) != 0) goto B193;
+        if ((w9 & (1UL << 0)) != 0) goto B451;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B194;
         goto B195;
 
-    B193:
+    B451:
         if ((w9 & (1UL << 0)) != 0) goto B195;
 
     B194:
@@ -1342,9 +1342,9 @@ class FixtureSiteLayoutedManager
     B211:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 != 0) goto B363;
-        // cmp w24, #0x1a
+        // cmp w25, #0x1a
         if (ArmCondition.EQ) goto B214;
-        if (w24 != 0) goto B346;
+        if (w25 != 0) goto B458;
 
     B214:
         if (x0 == 0) goto B365;
@@ -1357,12 +1357,12 @@ class FixtureSiteLayoutedManager
     B217:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B236;
-        if ((w9 & (1UL << 0)) != 0) goto B221;
+        if ((w9 & (1UL << 0)) != 0) goto B454;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B222;
         goto B223;
 
-    B221:
+    B454:
         if ((w9 & (1UL << 0)) != 0) goto B223;
 
     B222:
@@ -1410,9 +1410,9 @@ class FixtureSiteLayoutedManager
     B237:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 != 0) goto B366;
-        // cmp w24, #0x1d
+        // cmp w25, #0x1d
         if (ArmCondition.EQ) goto B240;
-        if (w24 != 0) goto B346;
+        if (w25 != 0) goto B458;
 
     B240:
         if (x0 == 0) goto B367;
@@ -1425,12 +1425,12 @@ class FixtureSiteLayoutedManager
     B243:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B339;
-        if ((w9 & (1UL << 0)) != 0) goto B247;
+        if ((w9 & (1UL << 0)) != 0) goto B457;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B248;
         goto B249;
 
-    B247:
+    B457:
         if ((w9 & (1UL << 0)) != 0) goto B249;
 
     B248:
@@ -1614,28 +1614,28 @@ class FixtureSiteLayoutedManager
 
     B326:
         // cmp w22, #1
-        if (ArmCondition.NE) goto B378;
+        if (ArmCondition.NE) goto B372;
         UnresolvedCall();
         UnresolvedCall();
         goto B211;
 
     B328:
         // cmp w22, #1
-        if (ArmCondition.NE) goto B376;
+        if (ArmCondition.NE) goto B374;
         UnresolvedCall();
         UnresolvedCall();
         goto B183;
 
     B330:
         // cmp w22, #1
-        if (ArmCondition.NE) goto B374;
+        if (ArmCondition.NE) goto B376;
         UnresolvedCall();
         UnresolvedCall();
         goto B155;
 
     B332:
         // cmp w22, #1
-        if (ArmCondition.NE) goto B372;
+        if (ArmCondition.NE) goto B378;
         UnresolvedCall();
         UnresolvedCall();
         goto B127;
@@ -1675,9 +1675,9 @@ class FixtureSiteLayoutedManager
 
     B345:
 
-    B346:
+    B458:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x26 != 0) goto B428;
+        if (x24 != 0) goto B428;
 
     B347:
         // cmp w8, #0x20
@@ -1844,7 +1844,7 @@ class FixtureSiteLayoutedManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x26 == 0) goto B347;
+        if (x24 == 0) goto B347;
 
     B428:
         UnresolvedCall();

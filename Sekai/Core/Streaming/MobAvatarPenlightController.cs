@@ -21,17 +21,16 @@ class MobAvatarPenlightController
 
     private UniTaskVoid ApplyMcPenlightAsync(Color color, int applyMobCount, float applyInterval, CancellationToken ct)
     {
-        // Async MoveNext: 1620 bytes, 107 blocks, 45 conditional branches.
-        // Async call: Cysharp.Threading.Tasks.PlayerLoopHelper.AddContinuation x1
+        // Async MoveNext: 1384 bytes, 93 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.Core.Streaming.MobAvatar.ChangeMcPenlightColor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_realtimeSinceStartup x2
-        // Generated implementations: 2, 1632 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1396 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -41,18 +40,17 @@ class MobAvatarPenlightController
 
     private UniTaskVoid ApplyPenlightTalkAggregationResultAsync(List<MobAvatarPenlightController.WeightPenlightColorData> colorMaps, float colorMapSum, int applyMobCount, float applyInterval, CancellationToken ct)
     {
-        // Async MoveNext: 1656 bytes, 108 blocks, 45 conditional branches.
-        // Async call: Cysharp.Threading.Tasks.PlayerLoopHelper.AddContinuation x1
+        // Async MoveNext: 1412 bytes, 94 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.ClientConfig.StreamingLive.get_PenlightTalkStampViewRate x1
         // Async call: Sekai.Core.Streaming.MobAvatarPenlightController.ApplyPenlightTalkAggregationResultForMob x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_realtimeSinceStartup x2
-        // Generated implementations: 2, 1668 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1424 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -63,11 +61,11 @@ class MobAvatarPenlightController
 
     private void ApplyPenlightTalkAggregationResultForMob(List<MobAvatarPenlightController.WeightPenlightColorData> colorMaps, float colorMapSum, int showStampRate, float showStampMaxRadius, MobAvatar avatar)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
-        // fcmp s9, #0.0
+    B15:
+        // fcmp s0, #0.0
         if (ArmCondition.LS) goto B11;
         if (x19 == 0) goto B12;
         Core.Streaming.MobAvatarPenlightController.CalcPenlightColorIndex(/* … */);
@@ -99,7 +97,7 @@ class MobAvatarPenlightController
         if (x23 == 0) goto B8;
         _ = ClientConfig.StreamingLive.PenlightTalkStampViewRate;
         // cmp w19, #1
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B12;
 
     B4:
         // cmp w8, w9
@@ -107,7 +105,7 @@ class MobAvatarPenlightController
         Core.Streaming.MobAvatarPenlightController.ApplyPenlightTalkAggregationResultForMob(/* … */);
         if (ArmCondition.NE) goto B4;
 
-    B6:
+    B12:
         return;
 
     B7:
@@ -151,12 +149,12 @@ class MobAvatarPenlightController
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -217,18 +215,18 @@ class MobAvatarPenlightController
 
     private UniTaskVoid ApplyPenlightTalkResetting(float firstWaitDuration, float applyInterval, CancellationToken ct)
     {
-        // Async MoveNext: 2064 bytes, 142 blocks, 60 conditional branches.
+        // Async MoveNext: 1992 bytes, 137 blocks, 55 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.Core.Streaming.MobAvatar.ResetToMcPenlightColor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.Time.get_realtimeSinceStartup x2
-        // Generated implementations: 2, 2076 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2004 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -280,10 +278,10 @@ class MobAvatarPenlightController
         // cmp w8, #1
         if (ArmCondition.LT) goto B9;
 
-    B7:
+    B11:
         // fcmp s0, #0.0
-        // ccmp x10, x8, #0, hi
-        if (ArmCondition.LT) goto B7;
+        // ccmp x10, x8, #2, hi
+        if (ArmCondition.LO) goto B11;
 
     B9:
         return Result();
@@ -366,12 +364,12 @@ class MobAvatarPenlightController
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -391,11 +389,10 @@ class MobAvatarPenlightController
         // cmp w8, #1
         if (ArmCondition.LT) goto B10;
 
-    B23:
+    B46:
         // fcmp s0, #0.0
-        // ccmp x10, x9, #0, hi
-        if (ArmCondition.LT) goto B23;
-        if ((w9 & (1UL << 31)) != 0) goto B10;
+        // ccmp x10, x9, #2, hi
+        if (ArmCondition.LO) goto B46;
         // cmp w9, w10
         if (ArmCondition.HS) goto B33;
         Core.Streaming.MobAvatar.ChangePenlightColor(/* … */);
@@ -464,12 +461,12 @@ class MobAvatarPenlightController
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -546,12 +543,12 @@ class MobAvatarPenlightController
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -571,11 +568,10 @@ class MobAvatarPenlightController
         // cmp w8, #1
         if (ArmCondition.LT) goto B10;
 
-    B23:
+    B44:
         // fcmp s0, #0.0
-        // ccmp x10, x9, #0, hi
-        if (ArmCondition.LT) goto B23;
-        if ((w9 & (1UL << 31)) != 0) goto B10;
+        // ccmp x10, x9, #2, hi
+        if (ArmCondition.LO) goto B44;
         // cmp w9, w10
         if (ArmCondition.HS) goto B31;
         Core.Streaming.MobAvatar.ChangeMcPenlightColor(/* … */);
@@ -748,15 +744,16 @@ class MobAvatarPenlightController
 
     public void ResetLivePenlightColor()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B28:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
@@ -777,12 +774,12 @@ class MobAvatarPenlightController
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -828,14 +825,12 @@ class MobAvatarPenlightController
 
     public void ResumeLivePenlightColor()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        if (x1 == 0) goto B1;
+        TailCall(Sekai.Core.Streaming.MobAvatarPenlightController.ChangeLivePenlightColorByMap);
 
     B1:
         return;
-
-    B2:
-        if (x1 == 0) goto B1;
-        TailCall(Sekai.Core.Streaming.MobAvatarPenlightController.ChangeLivePenlightColorByMap);
     }
 
     public void StartApplyingMcPenlightColor(Color color, int groupShareUserCount)
@@ -846,7 +841,7 @@ class MobAvatarPenlightController
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B13;
+        goto B18;
 
     B4:
         UnresolvedCall();
@@ -855,30 +850,30 @@ class MobAvatarPenlightController
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B18;
 
     B6:
         if (x8 == 0) goto B14;
-        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B18;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B13;
+        if (ArmCondition.LT) goto B18;
         // cmp w20, #1
-        // cmp w10, w11
-        // cmp w9, w8
+        // cmp w9, w10
+        // cmp w8, w20
         Core.Streaming.MobAvatarPenlightController.RebuildMcPenlightCts(/* … */);
         if (x0 == 0) goto B14;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B12:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
 
-    B13:
+    B18:
         return;
 
     B14:
@@ -893,7 +888,7 @@ class MobAvatarPenlightController
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B17;
+        goto B22;
 
     B4:
         UnresolvedCall();
@@ -903,13 +898,13 @@ class MobAvatarPenlightController
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
+        if ((w0 & (1UL << 0)) != 0) goto B22;
 
     B6:
         if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
         // cmp w22, #1
-        if (ArmCondition.LT) goto B17;
+        if (ArmCondition.LT) goto B22;
         _ = ClientConfig.StreamingLive.PenlightTalkResultAggregationInterval;
         if (w8 != 0) goto B11;
         UnresolvedCall();
@@ -928,10 +923,10 @@ class MobAvatarPenlightController
         Core.Streaming.MobAvatarPenlightController.RebuildPenlightTalkCts(/* … */);
         if (x0 == 0) goto B18;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B16:
+    B21:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -939,7 +934,7 @@ class MobAvatarPenlightController
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
 
-    B17:
+    B22:
         return;
 
     B18:
@@ -991,7 +986,9 @@ class MobAvatarPenlightController
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B13;
+
+    B16:
+        return;
 
     B4:
         UnresolvedCall();
@@ -1000,29 +997,27 @@ class MobAvatarPenlightController
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B16;
 
     B6:
         if (x8 == 0) goto B14;
         if (x8 == 0) goto B14;
         // cmp w21, #1
-        if (ArmCondition.LT) goto B13;
+        if (ArmCondition.LT) goto B16;
         _ = ClientConfig.StreamingLive.PenlightTalkStopWaitDuration;
         _ = ClientConfig.StreamingLive.PenlightTalkStopResetDuration;
         Core.Streaming.MobAvatarPenlightController.RebuildPenlightTalkCts(/* … */);
         if (x0 == 0) goto B14;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B12:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
-
-    B13:
         return;
 
     B14:

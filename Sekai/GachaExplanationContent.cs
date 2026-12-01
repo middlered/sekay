@@ -10,13 +10,13 @@ class GachaExplanationContent
 
     public override UniTask Setup(MasterGacha master)
     {
-        // Async MoveNext: 1284 bytes, 83 blocks, 37 conditional branches.
+        // Async MoveNext: 1260 bytes, 81 blocks, 35 conditional branches.
         // Async call: UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate x1
-        // Generated implementations: 2, 1296 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1272 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

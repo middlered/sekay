@@ -5,10 +5,8 @@ class WorldBloomChapterUtility
 {
     public static List<UIPartsCharacterSelectorCell.ViewData> CollectCharacterTabCellViewData(bool showsTotalCell, Nullable<int> eventId, string bannerName)
     {
-        // Generated implementations: 1, 360 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        // Generated implementations: 1, 364 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -25,23 +23,23 @@ class WorldBloomChapterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass19_0>(/* … */);
         if (x19 == 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B5:
+    B27:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         WorldBloomChapterUtility.CollectWorldBloomMaster(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w21 != 0) goto B9;
+        if (w21 != 0) goto B28;
         goto B21;
 
     B8:
@@ -49,40 +47,22 @@ class WorldBloomChapterUtility
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w21 == 0) goto B21;
 
-    B9:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B12;
-        if (x0 != 0) goto B13;
-        goto B23;
-
-    B12:
-        if (x0 == 0) goto B23;
-
-    B13:
-        MasterDataManager.GetMasterGameCharacter(/* … */);
+    B28:
+        WorldBloomChapterUtility.GetWorldBloomUnitType(/* … */);
         UnresolvedCall();
         CallConstructor<UIPartsCharacterSelectorCell.ViewData>(/* … */);
         if (x21 == 0) goto B23;
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B16:
+    B29:
         WordingManager.Get(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B19;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        WorldBloomChapterUtility.GetChapterCellBackgroundColor(/* … */);
-        if (x20 != 0) goto B20;
-        goto B23;
-
-    B19:
         WorldBloomChapterUtility.GetChapterCellBackgroundColor(/* … */);
         if (x20 == 0) goto B23;
-
-    B20:
         UnresolvedCall();
 
     B21:
@@ -140,7 +120,7 @@ class WorldBloomChapterUtility
     public static MasterWorldBloom[] CollectExtraChapterWorldBloomMasters(int eventId)
     {
         // Generated implementations: 1, 128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -149,9 +129,9 @@ class WorldBloomChapterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass22_0>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B4;
@@ -246,8 +226,8 @@ class WorldBloomChapterUtility
 
     public static IEnumerable<MasterWorldBloom> CollectWorldBloomMaster(int eventId)
     {
-        // Generated implementations: 4, 256 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 264 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -264,9 +244,9 @@ class WorldBloomChapterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass1_0>(/* … */);
         if (x19 == 0) goto B30;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
@@ -355,7 +335,7 @@ class WorldBloomChapterUtility
     public static SupportDeckData[] CreateSupportDeckDataArray(int eventId, int mainDeckLeaderCardId)
     {
         // Generated implementations: 2, 496 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -366,9 +346,9 @@ class WorldBloomChapterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass23_0>(/* … */);
         if (x19 == 0) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
@@ -423,10 +403,10 @@ class WorldBloomChapterUtility
         // cmp w8, #1
         if (ArmCondition.LT) goto B32;
 
-    B10:
+    B39:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        // cmp x27, x8
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass27_0>(/* … */);
+        // cmp x28, x8
         if (ArmCondition.HS) goto B36;
         if (x23 == 0) goto B35;
         UnresolvedCall();
@@ -469,8 +449,8 @@ class WorldBloomChapterUtility
 
     B30:
         if (x8 == 0) goto B35;
-        // cmp x27, x8
-        if (ArmCondition.LT) goto B10;
+        // cmp x28, x8
+        if (ArmCondition.LT) goto B39;
 
     B32:
         if (x20 == 0) goto B35;
@@ -488,8 +468,8 @@ class WorldBloomChapterUtility
 
     public static int[] CreateValidSupportDeckCharacterIdArray(int gameCharacterId)
     {
-        // Generated implementations: 2, 80 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 76 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -501,9 +481,9 @@ class WorldBloomChapterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass26_0>(/* … */);
         CharacterUtility.GetMasterGameCharacter(/* … */);
         if (x20 == 0) goto B11;
         UnresolvedCall();
@@ -536,7 +516,7 @@ class WorldBloomChapterUtility
 
     public static MasterWorldBloom GetChapterByEventIdAndGameCharacterId(int eventId, int gameCharacterId)
     {
-        // Generated implementations: 6, 796 bytes total.
+        // Generated implementations: 6, 780 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -644,29 +624,67 @@ class WorldBloomChapterUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B4:
+    B19:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B7:
+    B20:
         ColorUtility.GetCharacterColor(/* … */);
         return Result();
 
     B8:
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
         UnresolvedCall();
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B29;
+        goto B30;
+
+    B25:
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        return Result();
+
+    B28:
+        if ((w9 & (1UL << 0)) != 0) goto B30;
+
+    B29:
+        UnresolvedCall();
+
+    B30:
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
+        UnresolvedCall();
+        if (w19 != 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if (w8 != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        return Result();
+
+    B11:
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (w8 != 0) goto B13;
         UnresolvedCall();
@@ -674,34 +692,56 @@ class WorldBloomChapterUtility
     B13:
         UnitUtility.GetUnitColor(/* … */);
         return Result();
-
-    B14:
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        return Result();
     }
 
-    public static int GetChapterCountByEventId(int eventId)
+    private static int GetChapterCharacterId(MasterWorldBloom masterWorldBloom)
     {
-        // Generated implementations: 2, 68 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
+        if (x19 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        if (w8 != 0) goto B6;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+
+    B6:
+        DeckUtility.GetMainDeck(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x19 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        MasterDataManager.GetMasterCard(/* … */);
+        if (x0 == 0) goto B11;
+        return Result();
+
+    B10:
+        return Result();
+
+    B11:
+        UnresolvedCall();
+    }
+
+    public static int GetChapterCountByEventId(int eventId)
+    {
+        // Generated implementations: 2, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass8_0>(/* … */);
         if (x20 == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
@@ -751,15 +791,16 @@ class WorldBloomChapterUtility
 
     B6:
         if (x19 == 0) goto B12;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         TailCall(Sekai.WorldBloomChapterUtility.GetCharacterChapterEpisodeTitle);
 
-    B11:
+    B16:
         TailCall(Sekai.WorldBloomChapterUtility.GetNonCharacterChapterEpisodeTitle);
 
     B12:
@@ -768,8 +809,18 @@ class WorldBloomChapterUtility
 
     private static string GetCharacterChapterEpisodeTitle(EventStoryEpisode episodeMaster)
     {
-        // Generated implementations: 2, 556 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 528 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -785,41 +836,110 @@ class WorldBloomChapterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B30:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B25;
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass16_0>(/* … */);
+        if (x21 == 0) goto B25;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
         MasterDataManager.GetMasterEventStoryEpisodesByEventStoryId(/* … */);
-        if (w8 != 0) goto B7;
+        if (x0 == 0) goto B33;
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B34;
+
+    B33:
+        UnresolvedCall();
+        if (x0 == 0) goto B25;
+
+    B34:
+        if (x8 == 0) goto B40;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B25;
+        if (x8 == 0) goto B52;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B56;
+        if (x8 == 0) goto B25;
+        TailCall(Sekai.WorldBloomChapterUtility.GetEpisodeCharacterFullName);
+
+    B40:
+        if (x8 == 0) goto B25;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 != 0) goto B42;
+
+    B9:
         UnresolvedCall();
 
-    B7:
-        if (x22 != 0) goto B11;
-        if (w9 != 0) goto B10;
+    B42:
+        if ((w8 & (1UL << 0)) == 0) goto B49;
+        if (w8 == 0) goto B50;
+
+    B44:
+        if ((w8 & (1UL << 0)) != 0) goto B46;
+
+    B45:
         UnresolvedCall();
 
-    B10:
+    B46:
+        if (w8 != 0) goto B48;
+        UnresolvedCall();
+
+    B48:
+        CP.LogUtility.LogError(/* … */);
+        goto B68;
+
+    B49:
+        UnresolvedCall();
+        if (w8 != 0) goto B44;
+
+    B50:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B45;
+        goto B46;
+
+    B52:
+        if (x8 == 0) goto B25;
+        UnresolvedCall();
+        if (x8 == 0) goto B25;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 != 0) goto B42;
+        goto B9;
+
+    B56:
+        if (w9 == 0) goto B59;
+        if (x1 != 0) goto B63;
+        goto B60;
+
+    B59:
+        UnresolvedCall();
+        if (x1 != 0) goto B63;
+
+    B60:
+        if (w10 != 0) goto B62;
+        UnresolvedCall();
+
+    B62:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B63:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B25;
         if (x9 == 0) goto B25;
         WorldBloomChapterUtility.GetEpisodeCharacterFullName(/* … */);
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B65;
         UnresolvedCall();
 
-    B15:
-        // cmp w25, w19
+    B65:
+        // cmp w20, w19
         WordingManager.Get(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B25;
@@ -838,11 +958,13 @@ class WorldBloomChapterUtility
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B26;
         UnresolvedCall();
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B67;
         UnresolvedCall();
 
-    B24:
+    B67:
         WordingManager.GetFormat(/* … */);
+
+    B68:
         return Result();
 
     B25:
@@ -872,22 +994,39 @@ class WorldBloomChapterUtility
 
     public static int GetDifferentTypeBonusRateByTypeCount(int typeCount)
     {
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B3;
-        TailJumpIndirect(x10);
+        // cmp w0, #2
+        if (ArmCondition.LE) goto B12;
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B5;
+        // cmp w0, #4
+        if (ArmCondition.EQ) goto B6;
+        // cmp w0, #5
+        if (ArmCondition.NE) goto B3;
+        TailCall(Sekai.ClientConfig.Live.get_DifferentTypeBonusCount5Rate);
+
+    B12:
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B2;
+        // cmp w0, #2
+        if (ArmCondition.NE) goto B3;
+        TailCall(Sekai.ClientConfig.Live.get_DifferentTypeBonusCount2Rate);
+
+    B5:
+        TailCall(Sekai.ClientConfig.Live.get_DifferentTypeBonusCount3Rate);
+
+    B6:
+        TailCall(Sekai.ClientConfig.Live.get_DifferentTypeBonusCount4Rate);
+
+    B2:
         TailCall(Sekai.ClientConfig.Live.get_DifferentTypeBonusCount1Rate);
 
     B3:
         return Result();
-        TailCall(Sekai.ClientConfig.Live.get_DifferentTypeBonusCount2Rate);
-        TailCall(Sekai.ClientConfig.Live.get_DifferentTypeBonusCount3Rate);
-        TailCall(Sekai.ClientConfig.Live.get_DifferentTypeBonusCount4Rate);
-        TailCall(Sekai.ClientConfig.Live.get_DifferentTypeBonusCount5Rate);
     }
 
     private static IEnumerable<int> GetDisplayableWorldBloomMastersCharacterIds()
     {
-        // Generated implementations: 2, 172 bytes total.
+        // Generated implementations: 2, 168 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         WorldBloomChapterUtility.CollectDisplayableWorldBloomMasters(/* … */);
         if (w8 == 0) goto B5;
@@ -952,12 +1091,12 @@ class WorldBloomChapterUtility
         if (x0 == 0) goto B15;
         MasterDataManager.GetMasterEventStoryEpisode(/* … */);
         if (x0 == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B16:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -984,16 +1123,16 @@ class WorldBloomChapterUtility
 
     public static int GetGameCharacterId(MasterEvent masterEvent, int chapterNo)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass6_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x19 == 0) goto B7;
         WorldBloomChapterUtility.CollectWorldBloomMaster(/* … */);
@@ -1012,23 +1151,23 @@ class WorldBloomChapterUtility
 
     public static UniTask<Nullable<long>> GetMyTotalRankingPlace()
     {
-        // Async MoveNext: 964 bytes, 44 blocks, 14 conditional branches.
+        // Async MoveNext: 968 bytes, 44 blocks, 14 conditional branches.
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Service.EventRankingDataService..ctor x1
         // Async call: Sekai.Service.EventRankingDataService.Connect x1
         // Async call: Sekai.WorldBloomChapterUtility.GetOpenedWorldBloomEventMaster x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
-        // Generated implementations: 2, 1056 bytes total.
+        // Generated implementations: 2, 1060 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1038,8 +1177,8 @@ class WorldBloomChapterUtility
 
     private static string GetNonCharacterChapterEpisodeTitle(EventStoryEpisode episodeMaster)
     {
-        // Generated implementations: 5, 180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1072,9 +1211,9 @@ class WorldBloomChapterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B75:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass17_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x19 == 0) goto B72;
         if (x0 == 0) goto B72;
@@ -1136,24 +1275,24 @@ class WorldBloomChapterUtility
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B72;
         UnresolvedCall();
-        if (w8 == 0) goto B29;
-        if (x22 != 0) goto B33;
+        if (w8 == 0) goto B77;
+        if (x1 != 0) goto B79;
         goto B30;
 
-    B29:
+    B77:
         UnresolvedCall();
-        if (x22 != 0) goto B33;
+        if (x1 != 0) goto B79;
 
     B30:
-        if (w9 != 0) goto B32;
+        if (w9 != 0) goto B78;
         UnresolvedCall();
 
-    B32:
+    B78:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B33:
+    B79:
         ImprovedLinq.Last<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x9 == 0) goto B72;
@@ -1228,10 +1367,10 @@ class WorldBloomChapterUtility
         UnresolvedCall();
 
     B60:
-        if (w8 != 0) goto B62;
+        if (w8 != 0) goto B81;
         UnresolvedCall();
 
-    B62:
+    B81:
         CP.LogUtility.LogError(/* … */);
 
     B63:
@@ -1333,7 +1472,7 @@ class WorldBloomChapterUtility
     public static MasterEvent GetOpenedWorldBloomEventMaster(DateTime dateTime)
     {
         // Generated implementations: 1, 132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1341,9 +1480,9 @@ class WorldBloomChapterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass7_0>(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -1382,25 +1521,25 @@ class WorldBloomChapterUtility
 
     public static UniTask<Nullable<long>> GetRankingPlaceByCharacterId(int eventId, int gameCharacterId, EventRankingAPIType rankingAPIType = (EventRankingAPIType)0)
     {
-        // Async MoveNext: 1220 bytes, 49 blocks, 15 conditional branches.
+        // Async MoveNext: 1216 bytes, 49 blocks, 15 conditional branches.
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Service.EventRankingDataService..ctor x1
         // Async call: Sekai.Service.EventRankingDataService.Connect x1
+        // Async call: Sekai.WorldBloomChapterUtility.<>c__DisplayClass14_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1352 bytes total.
+        // Generated implementations: 3, 1344 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1422,21 +1561,21 @@ class WorldBloomChapterUtility
 
     public static ValueTuple<decimal, decimal> GetSupportDeckBonus(int gameCharacterId, UserCard userCard)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         WorldBloomChapterUtility.GetTotalSupportDeckBonus(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
         MasterDataManager.GetMasterConfigToFloat(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B5:
+    B14:
         System.Decimal.op_Explicit(/* … */);
         System.Decimal.op_Multiply(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -1454,15 +1593,15 @@ class WorldBloomChapterUtility
     public static float GetSupportDeckCharacterBonus(int gameCharacterId, MasterCard masterCard, MasterWorldBloomSupportDeckCharacterBonus[] masterWorldBloomSupportDeckCharacterBonusArray)
     {
         // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass31_0>(/* … */);
         if (x22 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -1506,15 +1645,15 @@ class WorldBloomChapterUtility
     public static float GetSupportDeckMasterRankBonus(UserCard userCard, MasterWorldBloomSupportDeckMasterRankBonus[] masterWorldBloomSupportDeckMasterRankBonusArray)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass33_0>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -1532,8 +1671,8 @@ class WorldBloomChapterUtility
 
     public static List<UserCard> GetSupportDeckMemberBonusHighOrder(int gameCharacterId)
     {
-        // Generated implementations: 2, 200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 204 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1544,9 +1683,9 @@ class WorldBloomChapterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass28_0>(/* … */);
         if (x19 == 0) goto B6;
         CharacterUtility.GetMasterGameCharacter(/* … */);
         UnresolvedCall();
@@ -1568,15 +1707,15 @@ class WorldBloomChapterUtility
     public static float GetSupportDeckSkillLevelBonus(UserCard userCard, MasterWorldBloomSupportDeckSkillLevelBonus[] masterWorldBloomSupportDeckSkillLevelBonusArray)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass32_0>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -1633,10 +1772,10 @@ class WorldBloomChapterUtility
         MasterDataManager.GetMasterWorldBloomSupportDeckUnitEventLimitedBonus(/* … */);
         if (x23 == 0) goto B22;
         WorldBloomChapterUtility.GetSupportDeckCharacterBonus(/* … */);
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B16:
+    B25:
         System.Decimal.op_Explicit(/* … */);
         System.Decimal.op_Addition(/* … */);
         WorldBloomChapterUtility.GetSupportDeckSkillLevelBonus(/* … */);
@@ -1646,26 +1785,113 @@ class WorldBloomChapterUtility
         System.Decimal.op_Explicit(/* … */);
         System.Decimal.op_Addition(/* … */);
         if (x24 == 0) goto B20;
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B27;
 
-    B18:
+    B26:
         UnresolvedCall();
 
-    B19:
+    B27:
         System.Decimal.op_Explicit(/* … */);
         TailCall(System.Decimal.op_Addition);
 
     B20:
-        if (w8 != 0) goto B19;
-        goto B18;
+        if (w8 != 0) goto B27;
+        goto B26;
 
     B22:
         UnresolvedCall();
     }
 
+    public static UnitType GetWorldBloomUnitType(MasterWorldBloom[] displayableWorldBloomMasters)
+    {
+        // Generated implementations: 2, 124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B17;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B6;
+        if (x21 != 0) goto B10;
+        goto B7;
+
+    B6:
+        UnresolvedCall();
+        if (x21 != 0) goto B10;
+
+    B7:
+        if (w9 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B10:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        if (x21 != 0) goto B16;
+        if (w9 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B16:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B18;
+
+    B17:
+        UnresolvedCall();
+        if (x0 == 0) goto B24;
+
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B22;
+        ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
+        WorldBloomChapterUtility.GetChapterCharacterId(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B24;
+        MasterDataManager.GetMasterGameCharacter(/* … */);
+        if (x0 == 0) goto B23;
+        goto B23;
+
+    B22:
+
+    B23:
+        return Result();
+
+    B24:
+        UnresolvedCall();
+    }
+
     public static bool IsFinalChapterEvent(MasterEvent masterEvent)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1708,8 +1934,8 @@ class WorldBloomChapterUtility
 
     public static SupportDeckData[] ResetSupportDeckDataArray(int eventId, int mainDeckLeaderCardId)
     {
-        // Generated implementations: 1, 212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 204 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1719,9 +1945,9 @@ class WorldBloomChapterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<WorldBloomChapterUtility.<>c__DisplayClass24_0>(/* … */);
         if (x21 == 0) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;

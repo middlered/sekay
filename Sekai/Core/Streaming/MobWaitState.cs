@@ -29,10 +29,10 @@ class MobWaitState
         // cmp w8, #1
         if (ArmCondition.EQ) goto B9;
         UnityEngine.Random.Range(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B12;
         TailCall(Sekai.Core.Streaming.MobAvatar.Play);
 
-    B7:
+    B12:
         Core.Streaming.MobAvatar.Play(/* … */);
         if (x8 == 0) goto B10;
         UnityEngine.Random.Range(/* … */);
@@ -53,50 +53,35 @@ class MobWaitState
 
     B2:
         if (x19 == 0) goto B61;
-        if (w8 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        if (x9 == 0) goto B61;
-        if (x10 == 0) goto B11;
-        System.String.op_Equality(/* … */);
-        if (w0 != 0) goto B12;
-        goto B56;
-
-    B10:
-        TailCall(Sekai.Core.Streaming.MobAvatar.ChangeState);
-
-    B11:
+        if ((w8 & (1UL << 0)) == 0) goto B75;
+        _ = Core.Streaming.MobAvatar.CurrentClipName;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B56;
-
-    B12:
         if (x8 == 0) goto B61;
         // cmp w9, w10
         if (ArmCondition.HS) goto B62;
         if (x0 == 0) goto B61;
         _ = UnityEngine.Transform.localPosition;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
 
-    B17:
-        if (w9 != 0) goto B19;
+    B66:
+        if ((w9 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
     B19:
         if (x0 == 0) goto B61;
         _ = UnityEngine.Transform.forward;
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
 
-    B22:
-        if (w8 != 0) goto B24;
+    B69:
+        if (w8 != 0) goto B71;
         UnresolvedCall();
 
-    B24:
-        // fcmp s0, s1
-        if (ArmCondition.MI) goto B39;
+    B71:
+        // fcmp s0, s2
+        if (ArmCondition.MI) goto B76;
         // fcmp s0, s11
         // fcmp s0, s2
         if (w8 != 0) goto B27;
@@ -105,8 +90,8 @@ class MobWaitState
     B27:
         UnresolvedCall();
         // fcmp s0, s11
-        if (ArmCondition.LE) goto B39;
-        if (x20 == 0) goto B61;
+        if (ArmCondition.LE) goto B76;
+        if (x21 == 0) goto B61;
         _ = UnityEngine.Transform.forward;
         UnityEngine.Quaternion.LookRotation(/* … */);
         UnityEngine.Quaternion.LookRotation(/* … */);
@@ -127,36 +112,43 @@ class MobWaitState
         UnityEngine.Transform.set_rotation(/* … */);
         if (x0 == 0) goto B61;
         _ = UnityEngine.Transform.localEulerAngles;
-        if (w8 != 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
     B37:
         if (x19 == 0) goto B61;
         TailCall(UnityEngine.Transform.set_localEulerAngles);
 
-    B39:
-        if (w8 == 0) goto B57;
-        if (w8 == 0) goto B58;
+    B75:
+        TailCall(Sekai.Core.Streaming.MobAvatar.ChangeState);
+
+    B76:
+        if ((w8 & (1UL << 0)) != 0) goto B78;
+        UnresolvedCall();
+
+    B78:
+        if (w8 != 0) goto B41;
+        UnresolvedCall();
 
     B41:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B44;
-        if (w8 != 0) goto B48;
+        if (ArmCondition.LE) goto B80;
+        if (w8 != 0) goto B81;
         goto B47;
 
-    B44:
-        if (w8 != 0) goto B46;
+    B80:
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
 
     B46:
-        if (w8 != 0) goto B48;
+        if (w8 != 0) goto B81;
 
     B47:
         UnresolvedCall();
 
-    B48:
+    B81:
         _ = UnityEngine.Time.deltaTime;
-        if (x21 == 0) goto B61;
+        if (x20 == 0) goto B61;
         // fcmp s9, s2
         _ = UnityEngine.Transform.localPosition;
         UnityEngine.Transform.set_localPosition(/* … */);
@@ -165,8 +157,12 @@ class MobWaitState
         if (ArmCondition.HS) goto B62;
         if (x0 == 0) goto B61;
         _ = UnityEngine.Transform.localPosition;
-        if (w8 == 0) goto B59;
-        if (w8 == 0) goto B60;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
+        if (w8 != 0) goto B54;
+        UnresolvedCall();
 
     B54:
         // fcmp s0, s1
@@ -175,22 +171,6 @@ class MobWaitState
 
     B56:
         return;
-
-    B57:
-        UnresolvedCall();
-        if (w8 != 0) goto B41;
-
-    B58:
-        UnresolvedCall();
-        goto B41;
-
-    B59:
-        UnresolvedCall();
-        if (w8 != 0) goto B54;
-
-    B60:
-        UnresolvedCall();
-        goto B54;
 
     B61:
         UnresolvedCall();
@@ -201,7 +181,7 @@ class MobWaitState
 
     public void Init(MobAvatar mobAvatar)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -221,10 +201,10 @@ class MobWaitState
         if (x0 == 0) goto B14;
         _ = UnityEngine.Transform.localEulerAngles;
         if (x8 == 0) goto B14;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         UnityEngine.Random.Range(/* … */);
         if (x21 == 0) goto B14;
         UnityEngine.Transform.set_localEulerAngles(/* … */);

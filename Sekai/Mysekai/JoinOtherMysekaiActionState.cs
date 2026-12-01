@@ -30,21 +30,21 @@ class JoinOtherMysekaiActionState
         if (x0 == 0) goto B16;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B16;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B19;
 
     B10:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B13;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B19:
         UnresolvedCall();
-        goto B14;
+        goto B20;
 
     B13:
 
-    B14:
-        CallIndirect(x8);
+    B20:
+        CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         return;
@@ -99,7 +99,7 @@ class JoinOtherMysekaiActionState
 
     public UniTask JoinMysekaiEndAction(CancellationToken token)
     {
-        // Async MoveNext: 1404 bytes, 79 blocks, 34 conditional branches.
+        // Async MoveNext: 1348 bytes, 76 blocks, 31 conditional branches.
         // Async call: CP.SystemUtility.DelayCall x1
         // Async call: Sekai.Mysekai.MysekaiMissionUtility.SetNoticeWait x1
         // Async call: Sekai.Mysekai.MysekaiUtility.EnableGestureLayer x1
@@ -110,11 +110,11 @@ class JoinOtherMysekaiActionState
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
-        // Generated implementations: 2, 1416 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1360 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -167,10 +167,10 @@ class JoinOtherMysekaiActionState
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
         // Generated implementations: 2, 1676 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -181,17 +181,17 @@ class JoinOtherMysekaiActionState
 
     public UniTask OnJoinMysekaiPreAction(CancellationToken token)
     {
-        // Async MoveNext: 1336 bytes, 81 blocks, 36 conditional branches.
+        // Async MoveNext: 1292 bytes, 78 blocks, 33 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiUtility.EnableGestureLayer x1
         // Async call: Sekai.Mysekai.MysekaiUtility.EnableJoyStick x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
-        // Generated implementations: 2, 1348 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1304 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -213,10 +213,10 @@ class JoinOtherMysekaiActionState
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -285,10 +285,10 @@ class JoinOtherMysekaiActionState
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

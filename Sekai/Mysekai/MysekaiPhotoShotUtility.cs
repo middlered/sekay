@@ -5,10 +5,10 @@ class MysekaiPhotoShotUtility
 {
     static MysekaiPhotoShotUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         return Result();
     }
 
@@ -25,10 +25,10 @@ class MysekaiPhotoShotUtility
         if (x0 == 0) goto B10;
         MasterDataManager.GetMasterMysekaiPhotoFilm(/* … */);
         if (x0 == 0) goto B11;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B7:
+    B16:
         AssetBundleNames.GetMysekaiPhotoFrameThumbnail(/* … */);
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if (w0 != 0) goto B12;
@@ -117,22 +117,22 @@ class MysekaiPhotoShotUtility
 
     public static UniTask<bool> ExecuteMysekaiPhotoAPIAsync(int photoFilmId, string encodePhotoTexture)
     {
-        // Async MoveNext: 1316 bytes, 76 blocks, 36 conditional branches.
+        // Async MoveNext: 1164 bytes, 64 blocks, 23 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Mysekai.MysekaiPhotoShotUtility.GetPhotoAPIRequestSeq x1
         // Async call: Sekai.Mysekai.Service.MysekaiPhotoAPIService..ctor x1
         // Async call: Sekai.Mysekai.Service.MysekaiPhotoAPIService.ExecuteAsync x1
-        // Generated implementations: 2, 1408 bytes total.
+        // Generated implementations: 2, 1256 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -143,7 +143,7 @@ class MysekaiPhotoShotUtility
 
     public static UserMysekaiPhotoDecoration[] GetMysekaiPhotoDecorationsInPossession()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -215,7 +215,7 @@ class MysekaiPhotoShotUtility
 
     public static int GetPhotoAPIRequestSeq()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -512,7 +512,7 @@ class MysekaiPhotoShotUtility
 
     public static void ResetCameraCaptureFilter()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

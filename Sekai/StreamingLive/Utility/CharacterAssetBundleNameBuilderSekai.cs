@@ -37,28 +37,28 @@ class CharacterAssetBundleNameBuilderSekai
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B11:
+    B38:
         AssetBundleNames.GetLiveCharacterColorTextureName(/* … */);
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
 
     B12:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B19;
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
-    B15:
+    B41:
         AssetBundleNames.GetLiveHeadOptionalModelName(/* … */);
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B19;
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B18:
+    B44:
         AssetBundleNames.GetLiveHeadOptionalColorTextureName(/* … */);
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
 
@@ -67,10 +67,10 @@ class CharacterAssetBundleNameBuilderSekai
         if (ArmCondition.LT) goto B31;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B22;
+        if (w9 != 0) goto B47;
         UnresolvedCall();
 
-    B22:
+    B47:
         AssetBundleNames.GetLiveMusicItemModelName(/* … */);
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         goto B31;

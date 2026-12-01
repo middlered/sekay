@@ -5,11 +5,11 @@ class DirectionalBlurClip
 {
     public DirectionalBlurClip()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceFloatBlend>(/* … */);
         UnresolvedCall();
@@ -19,10 +19,10 @@ class DirectionalBlurClip
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceFloatBlend>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceVector2Blend>(/* … */);
         UnresolvedCall();

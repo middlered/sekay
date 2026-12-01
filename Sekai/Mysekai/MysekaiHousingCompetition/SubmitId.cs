@@ -26,8 +26,10 @@ class SubmitId
 
     B2:
         if (x20 == 0) goto B6;
-        // cmp x9, x8
+        // cmp x8, x1
         if (ArmCondition.NE) goto B6;
+        // cmp x8, x9
+        if (ArmCondition.NE) goto B10;
         UnresolvedCall();
         // cmp w9, w8
         if (ArmCondition.NE) goto B6;
@@ -36,6 +38,9 @@ class SubmitId
 
     B6:
         return Result();
+
+    B10:
+        UnresolvedCall();
     }
 
     public override int GetHashCode()

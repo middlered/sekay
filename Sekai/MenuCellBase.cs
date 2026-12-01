@@ -25,22 +25,22 @@ class MenuCellBase
     B2:
         UnresolvedCall();
         UnresolvedCall();
-        if (x19 == 0) goto B10;
-        if (x0 == 0) goto B10;
+        if (x19 == 0) goto B6;
+        if (x0 == 0) goto B6;
         AtlasImage.set_SpriteName(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B6;
         CallIndirect(x9);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B10;
+        if (x21 == 0) goto B6;
         CallIndirect(x9);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B6;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B10:
+    B6:
         UnresolvedCall();
     }
 

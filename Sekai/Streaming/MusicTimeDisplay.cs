@@ -40,10 +40,10 @@ class MusicTimeDisplay
 
     private void OnDestroy()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         TailCall(Unresolved);
     }
 
@@ -54,8 +54,8 @@ class MusicTimeDisplay
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B6;
-        goto B10;
+        if (w0 != 0) goto B38;
+        goto B39;
 
     B4:
         UnresolvedCall();
@@ -66,59 +66,34 @@ class MusicTimeDisplay
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B39;
 
-    B6:
-        if (w8 != 0) goto B8;
+    B38:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
-        if (w8 == 0) goto B25;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B26;
-
-    B10:
-        if (w8 == 0) goto B36;
-
-    B11:
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B15;
+        if (w0 != 0) goto B40;
+
+    B39:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B36;
+
+    B11:
+        if (w8 == 0) goto B42;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B43;
         goto B36;
 
     B14:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B36;
+        if (w0 == 0) goto B39;
 
-    B15:
-        if (w8 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        if (x0 == 0) goto B37;
-        _ = UnityEngine.Playables.PlayableDirector.time;
-        if (w8 == 0) goto B32;
-        if (w8 == 0) goto B33;
-
-    B20:
-        // fcmp s0, s1
-        // cmp w8, #0
-        if (ArmCondition.LE) goto B34;
-        // fcmp s0, s8
-        if (ArmCondition.EQ) goto B35;
-        if (w8 != 0) goto B35;
-        if (x0 == 0) goto B37;
-        UnityEngine.AudioSource.Play(/* … */);
-        goto B35;
-
-    B25:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
-
-    B26:
-        if (w8 != 0) goto B28;
+    B40:
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
     B28:
@@ -128,20 +103,40 @@ class MusicTimeDisplay
         System.String.Format(/* … */);
         if (x20 == 0) goto B37;
         CallIndirect(x9);
-        if (w8 != 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B11;
         goto B36;
 
-    B32:
+    B42:
         UnresolvedCall();
-        if (w8 != 0) goto B20;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B36;
 
-    B33:
+    B43:
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
-        goto B20;
 
-    B34:
+    B45:
+        if (x0 == 0) goto B37;
+        _ = UnityEngine.Playables.PlayableDirector.time;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
+        UnresolvedCall();
 
-    B35:
+    B48:
+        if (w8 != 0) goto B50;
+        UnresolvedCall();
+
+    B50:
+        // fcmp s0, s1
+        // cmp w20, #1
+        if (ArmCondition.LT) goto B54;
+        // fcmp s0, s1
+        if (ArmCondition.EQ) goto B54;
+        if (w8 != 0) goto B54;
+        if (x0 == 0) goto B37;
+        UnityEngine.AudioSource.Play(/* … */);
+
+    B54:
 
     B36:
         return;
@@ -161,10 +156,10 @@ class MusicTimeDisplay
 
     public static void set_PlayableDirector(PlayableDirector value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 

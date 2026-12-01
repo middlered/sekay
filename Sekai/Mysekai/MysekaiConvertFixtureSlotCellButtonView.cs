@@ -59,16 +59,16 @@ class MysekaiConvertFixtureSlotCellButtonView
 
     public void Refresh(MysekaiConvertFurnitureSlotModel slotModel)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B8;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         // cmp w8, #0
         TailCall(Sekai.Mysekai.MysekaiConvertFixtureSlotCellButtonView.RefreshInProcessing);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -98,19 +98,31 @@ class MysekaiConvertFixtureSlotCellButtonView
     B2:
         Mysekai.MysekaiConvertFixtureSlotCellButtonView.SetupImage(/* … */);
         if (x21 == 0) goto B11;
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B10;
-        TailJumpIndirect(x10);
-        Mysekai.MysekaiConvertFixtureSlotCellButtonView.SetupInLocked(/* … */);
-        goto B10;
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B15;
+        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         Mysekai.MysekaiConvertFixtureSlotCellButtonView.SetupInReady(/* … */);
         goto B10;
+
+    B15:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B7;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B10;
+        Mysekai.MysekaiConvertFixtureSlotCellButtonView.SetupInComplete(/* … */);
+        goto B10;
+
+    B5:
+        Mysekai.MysekaiConvertFixtureSlotCellButtonView.SetupInLocked(/* … */);
+        goto B10;
+
+    B7:
         if (x0 == 0) goto B11;
         // cmp w8, #0
         UnityEngine.Behaviour.set_enabled(/* … */);
         Mysekai.MysekaiConvertFixtureSlotCellButtonView.RefreshInProcessing(/* … */);
-        goto B10;
-        Mysekai.MysekaiConvertFixtureSlotCellButtonView.SetupInComplete(/* … */);
 
     B10:
         UnresolvedCall();

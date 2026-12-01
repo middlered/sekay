@@ -26,24 +26,24 @@ class SecretShopStartUpView
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x0 == 0) goto B14;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (w8 == 0) goto B9;
-        if (x20 != 0) goto B13;
+        if (w8 == 0) goto B16;
+        if (x1 != 0) goto B18;
         goto B10;
 
-    B9:
+    B16:
         UnresolvedCall();
-        if (x20 != 0) goto B13;
+        if (x1 != 0) goto B18;
 
     B10:
-        if (w9 != 0) goto B12;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B12:
+    B17:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B18:
         TailCall(Sekai.Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>);
 
     B14:

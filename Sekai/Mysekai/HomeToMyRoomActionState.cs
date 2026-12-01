@@ -56,7 +56,7 @@ class HomeToMyRoomActionState
         UnresolvedCall();
 
     B18:
-        goto B27;
+        goto B39;
 
     B19:
         if (x8 == 0) goto B32;
@@ -77,7 +77,7 @@ class HomeToMyRoomActionState
 
     B26:
 
-    B27:
+    B39:
         TailCall(CP.LogUtility.LogError);
 
     B28:
@@ -112,7 +112,7 @@ class HomeToMyRoomActionState
 
     private UniTask MoveMyRoom(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 4628 bytes, 328 blocks, 126 conditional branches.
+        // Async MoveNext: 4492 bytes, 321 blocks, 119 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: CP.SystemUtility.DelayCall x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
@@ -145,11 +145,11 @@ class HomeToMyRoomActionState
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_rotation x1
-        // Generated implementations: 4, 4772 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 4636 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -161,18 +161,18 @@ class HomeToMyRoomActionState
 
     private UniTask MoveToEntrance(PlayerAvatarPresenter player, Vector3 position, CancellationToken token)
     {
-        // Async MoveNext: 1272 bytes, 74 blocks, 31 conditional branches.
+        // Async MoveNext: 1228 bytes, 71 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeStateAutoMove x1
         // Async call: Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
-        // Generated implementations: 3, 1328 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1284 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -183,7 +183,7 @@ class HomeToMyRoomActionState
 
     public UniTask OnMoveActionCore(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 6056 bytes, 370 blocks, 150 conditional branches.
+        // Async MoveNext: 5832 bytes, 361 blocks, 142 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.FixtureManager.GetHouseView x1
@@ -205,11 +205,11 @@ class HomeToMyRoomActionState
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 4, 6088 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 5864 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -221,17 +221,17 @@ class HomeToMyRoomActionState
 
     public UniTask OnSiteMoveEndAction(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 1456 bytes, 100 blocks, 41 conditional branches.
+        // Async MoveNext: 1412 bytes, 97 blocks, 38 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FieldCamera.ChangeState x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x2
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x3
-        // Generated implementations: 2, 1468 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1424 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -242,15 +242,15 @@ class HomeToMyRoomActionState
 
     public UniTask OnSiteMovePreAction(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 1180 bytes, 73 blocks, 32 conditional branches.
+        // Async MoveNext: 1136 bytes, 70 blocks, 29 conditional branches.
         // Async call: Sekai.Mysekai.Site.SiteManager.GetCurrentSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
-        // Generated implementations: 2, 1192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1148 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -260,7 +260,7 @@ class HomeToMyRoomActionState
 
     private UniTask PlayEnterMyRoomAction(ChangeSiteEventData eventData, PlayerAvatarPresenter player, Vector3 dir, CancellationToken token)
     {
-        // Async MoveNext: 1748 bytes, 112 blocks, 45 conditional branches.
+        // Async MoveNext: 1676 bytes, 108 blocks, 41 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Mysekai.FixtureController.get_UId x1
@@ -276,11 +276,11 @@ class HomeToMyRoomActionState
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Quaternion.LookRotation x1
         // Async call: UnityEngine.Transform.set_rotation x1
-        // Generated implementations: 2, 1760 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1688 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

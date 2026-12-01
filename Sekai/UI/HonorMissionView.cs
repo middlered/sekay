@@ -10,7 +10,7 @@ class HonorMissionView
 
     public void CreateMissionList()
     {
-        // Generated implementations: 4, 204 bytes total.
+        // Generated implementations: 4, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -61,12 +61,12 @@ class HonorMissionView
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B247;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B247:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -77,16 +77,16 @@ class HonorMissionView
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<HonorMissionCell.ViewData>(/* … */);
-        if (x21 == 0) goto B140;
+        if (x21 == 0) goto B141;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 == 0) goto B141;
-        if (x0 == 0) goto B142;
+        if (x23 == 0) goto B142;
+        if (x0 == 0) goto B143;
         UserDataManager.GetHonorMission(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B143;
-        if (x0 == 0) goto B144;
+        if (x8 == 0) goto B144;
+        if (x0 == 0) goto B140;
         UserDataManager.GetMissionStatus(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B145;
@@ -103,12 +103,12 @@ class HonorMissionView
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (w8 == 0) goto B25;
-        if (x23 != 0) goto B29;
+        if (x23 != 0) goto B248;
         goto B26;
 
     B25:
         UnresolvedCall();
-        if (x23 != 0) goto B29;
+        if (x23 != 0) goto B248;
 
     B26:
         if (w9 != 0) goto B28;
@@ -119,24 +119,24 @@ class HonorMissionView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B29:
+    B248:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B151;
-        if (x9 == 0) goto B34;
+        if (x9 == 0) goto B249;
 
     B32:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B35;
         if (ArmCondition.NE) goto B32;
 
-    B34:
+    B249:
         UnresolvedCall();
-        goto B36;
+        goto B250;
 
     B35:
 
-    B36:
-        CallIndirect(x8);
+    B250:
+        CallIndirect(x9);
         if (x0 == 0) goto B128;
         goto B39;
 
@@ -159,7 +159,7 @@ class HonorMissionView
 
     B45:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B63;
+        if ((w0 & (1UL << 0)) == 0) goto B251;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B130;
@@ -184,8 +184,8 @@ class HonorMissionView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x22 == 0) goto B61;
-        if (x8 == 0) goto B134;
         if (x8 == 0) goto B135;
+        if (x8 == 0) goto B134;
         if (x9 == 0) goto B136;
         // cmp w8, w9
         if (ArmCondition.GT) goto B38;
@@ -200,7 +200,7 @@ class HonorMissionView
         UnresolvedCall();
         goto B38;
 
-    B63:
+    B251:
         if (x23 == 0) goto B71;
 
     B64:
@@ -223,17 +223,17 @@ class HonorMissionView
     B71:
         if (x22 != 0) goto B152;
         // cmp w19, #9
-        if (ArmCondition.EQ) goto B74;
+        if (ArmCondition.EQ) goto B252;
         if (w19 != 0) goto B127;
 
-    B74:
+    B252:
         if (w8 == 0) goto B77;
-        if (x23 != 0) goto B81;
+        if (x23 != 0) goto B253;
         goto B78;
 
     B77:
         UnresolvedCall();
-        if (x23 != 0) goto B81;
+        if (x23 != 0) goto B253;
 
     B78:
         if (w9 != 0) goto B80;
@@ -244,24 +244,24 @@ class HonorMissionView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B81:
+    B253:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B153;
-        if (x9 == 0) goto B86;
+        if (x9 == 0) goto B254;
 
     B84:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B87;
         if (ArmCondition.NE) goto B84;
 
-    B86:
+    B254:
         UnresolvedCall();
-        goto B88;
+        goto B255;
 
     B87:
 
-    B88:
-        CallIndirect(x8);
+    B255:
+        CallIndirect(x9);
         if (x0 == 0) goto B131;
         goto B91;
 
@@ -501,12 +501,12 @@ class HonorMissionView
         goto B227;
         goto B227;
         goto B227;
-        goto B234;
-        goto B234;
-        goto B234;
-        goto B234;
-        goto B234;
-        goto B234;
+        goto B256;
+        goto B256;
+        goto B256;
+        goto B256;
+        goto B256;
+        goto B256;
         goto B215;
         goto B215;
         goto B215;
@@ -523,9 +523,9 @@ class HonorMissionView
         goto B227;
         goto B227;
         goto B227;
-        goto B234;
-        goto B234;
-        goto B234;
+        goto B256;
+        goto B256;
+        goto B256;
         goto B227;
         goto B227;
         goto B227;
@@ -543,14 +543,14 @@ class HonorMissionView
     B218:
         UnresolvedCall();
         goto B239;
-        goto B234;
-        goto B234;
-        goto B234;
-        goto B234;
+        goto B256;
+        goto B256;
+        goto B256;
+        goto B256;
         goto B227;
         goto B227;
         goto B227;
-        goto B234;
+        goto B256;
 
     B227:
         // cmp w22, #1
@@ -563,10 +563,10 @@ class HonorMissionView
     B231:
         UnresolvedCall();
         goto B239;
-        goto B234;
-        goto B234;
+        goto B256;
+        goto B256;
 
-    B234:
+    B256:
         // cmp w22, #1
         if (ArmCondition.NE) goto B238;
         UnresolvedCall();
@@ -621,7 +621,7 @@ class HonorMissionView
         UnresolvedCall();
 
     B2:
-        if (x23 == 0) goto B40;
+        if (x23 == 0) goto B60;
         UnresolvedCall();
         if (w0 == 0) goto B6;
         // cmp w2, #1
@@ -634,18 +634,18 @@ class HonorMissionView
     B7:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x0 == 0) goto B40;
+        if (x0 == 0) goto B60;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -718,37 +718,33 @@ class HonorMissionView
 
     B39:
 
-    B40:
+    B60:
         UnresolvedCall();
-        goto B51;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B51;
-        goto B51;
-
-    B51:
         goto B55;
-        goto B54;
-        goto B54;
-
-    B54:
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
 
     B55:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B58;
+        if (ArmCondition.NE) goto B66;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B30;
         UnresolvedCall();
 
-    B58:
+    B66:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -756,12 +752,12 @@ class HonorMissionView
 
     public void Initialize(Action<HonorMissionCell.ViewData, bool> onClickCell)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
@@ -833,7 +829,7 @@ class HonorMissionView
 
     private void SortHonorMission()
     {
-        // Generated implementations: 2, 204 bytes total.
+        // Generated implementations: 2, 196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

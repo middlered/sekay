@@ -14,12 +14,15 @@ class SomeCharacterTalkCameraState
 
     public SomeCharacterTalkCameraState(FieldCamera camera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        CallConstructor<Mysekai.FieldCameraStateBase>(/* … */);
+    B9:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        _ = ClientConfig.Mysekai.FieldCameraConfigAddDistanceRatio;
+        _ = ClientConfig.Mysekai.FieldCameraConfigMoveLookAtRatio;
         if (x20 == 0) goto B8;
         UnresolvedCall();
         CallConstructor<Mysekai.FieldCameraModel>(/* … */);
@@ -38,7 +41,7 @@ class SomeCharacterTalkCameraState
 
     private Vector3 CalcCenterPos(Transform[] targets)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -85,16 +88,16 @@ class SomeCharacterTalkCameraState
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B29;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B13:
-        if (w8 != 0) goto B15;
+    B31:
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B15:
+    B32:
         // fcmp s0, s2
-        if (ArmCondition.MI) goto B19;
+        if (ArmCondition.MI) goto B33;
         // fcmp s0, s1
         // fcmp s0, s2
         if (w8 != 0) goto B18;
@@ -103,8 +106,8 @@ class SomeCharacterTalkCameraState
     B18:
         UnresolvedCall();
 
-    B19:
-        // fcmp s11, #0.0
+    B33:
+        // fcmp s9, s11
         if (x8 == 0) goto B29;
         if (x8 == 0) goto B29;
         // fcmp s8, #0.0
@@ -130,11 +133,16 @@ class SomeCharacterTalkCameraState
 
     public override void OnDrag(Vector2 pos, Vector2 delta)
     {
-        if (w8 == 0) goto B3;
-        if (x0 == 0) goto B4;
-        TailCall(Sekai.Mysekai.FieldCamera.UpdateAngle);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
+        if (x8 == 0) goto B4;
+        if (x19 == 0) goto B4;
+        UnresolvedCall();
+        // fcmp s12, s10
+        // fcmp s1, s3
+        // fcmp s1, s2
 
-    B3:
+    B9:
         return;
 
     B4:
@@ -160,7 +168,7 @@ class SomeCharacterTalkCameraState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B7:
@@ -186,7 +194,7 @@ class SomeCharacterTalkCameraState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B9:
@@ -195,21 +203,23 @@ class SomeCharacterTalkCameraState
 
     public override void OnPinch(float distance)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B15;
-        Mysekai.FieldCameraStateBase.AddDistance(/* … */);
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         if (x8 == 0) goto B16;
         if (x8 == 0) goto B16;
+        // fcmp s0, s2
+        // fcmp s0, s1
         // fcmp s1, s2
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B22;
         // fcmp s1, s2
         // fcmp s1, #0.0
 
-    B7:
-        // fcmp s3, #0.0
+    B22:
+        // fcmp s4, #0.0
         if (x20 == 0) goto B16;
         // fcmp s8, s2
         if (w8 == 0) goto B11;
@@ -228,7 +238,7 @@ class SomeCharacterTalkCameraState
 
     B14:
 
-    B15:
+    B23:
         return;
 
     B16:
@@ -237,8 +247,8 @@ class SomeCharacterTalkCameraState
 
     private void OnShowTalkCamera(MysekaiEventDataBase mysekaiEventDataBase)
     {
-        // Generated implementations: 2, 160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 156 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -251,9 +261,9 @@ class SomeCharacterTalkCameraState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.SomeCharacterTalkCameraState.<>c__DisplayClass13_0>(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
         if (x21 == 0) goto B8;
@@ -290,7 +300,21 @@ class SomeCharacterTalkCameraState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        Mysekai.SomeCharacterTalkCameraState.CalcCenterPos(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        if (x22 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B32;
+
+    B30:
+        if (x0 == 0) goto B23;
+        _ = UnityEngine.Transform.position;
+        // cmp x23, w8, sxtw
+        if (ArmCondition.LT) goto B30;
+
+    B32:
         if (x8 == 0) goto B23;
         if (x0 == 0) goto B23;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -318,16 +342,16 @@ class SomeCharacterTalkCameraState
 
     public void OnUpdate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B4:
+    B18:
         // fcmp s0, s1
-        if (ArmCondition.MI) goto B14;
+        if (ArmCondition.MI) goto B22;
         if (x0 == 0) goto B15;
         Mysekai.FieldCamera.UpdatePosition(/* … */);
         if (x8 == 0) goto B15;
@@ -339,10 +363,10 @@ class SomeCharacterTalkCameraState
         UnityEngine.Transform.LookAt(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
-        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B22;
         TailCall(Sekai.Mysekai.SomeCharacterTalkCameraState.SetPlayerDitherValue);
 
-    B14:
+    B22:
         return;
 
     B15:
@@ -417,12 +441,16 @@ class SomeCharacterTalkCameraState
         if (ArmCondition.HS) goto B47;
         if (x0 == 0) goto B46;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B33;
-        if (w8 == 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
+        UnresolvedCall();
+
+    B52:
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
 
     B26:
         // fcmp s0, s1
-        if (ArmCondition.MI) goto B30;
+        if (ArmCondition.MI) goto B54;
         // fcmp s0, s1
         // fcmp s0, s2
         if (w8 != 0) goto B29;
@@ -431,21 +459,13 @@ class SomeCharacterTalkCameraState
     B29:
         UnresolvedCall();
 
-    B30:
-        // fcmp s0, #0.0
+    B54:
+        // fcmp s0, s1
         // fcmp s1, s2
         if (ArmCondition.MI) goto B14;
         // fcmp s1, s2
         if (ArmCondition.GT) goto B14;
         goto B16;
-
-    B33:
-        UnresolvedCall();
-        if (w8 != 0) goto B26;
-
-    B34:
-        UnresolvedCall();
-        goto B26;
 
     B35:
         UnresolvedCall();

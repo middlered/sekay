@@ -58,10 +58,10 @@ class SekaiAfterPostProcessRenderPass
 
     public override void Configure(CommandBuffer cmd, RenderTextureDescriptor cameraTextureDescriptor)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         // cmp w8, #0
         if (w8 == 0) goto B8;
         if (x8 == 0) goto B10;
@@ -69,11 +69,11 @@ class SekaiAfterPostProcessRenderPass
         if (x9 == 0) goto B11;
         // tst x9, #0xfffffffe
         if (ArmCondition.EQ) goto B11;
-        goto B9;
+        goto B14;
 
     B8:
 
-    B9:
+    B14:
         UnityEngine.Rendering.Universal.ScriptableRenderPass.ConfigureTarget(/* … */);
         TailCall(UnityEngine.Rendering.Universal.ScriptableRenderPass.ConfigureClear);
 
@@ -106,18 +106,18 @@ class SekaiAfterPostProcessRenderPass
 
     B7:
         UnityEngine.Rendering.CommandBuffer.SetGlobalVector(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B9:
+    B18:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
         UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
-        if ((w21 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        if (w21 == 0) goto B11;
+        goto B19;
 
     B11:
 
-    B12:
+    B19:
         UnityEngine.Rendering.Universal.ScriptableRenderPass.CreateDrawingSettings(/* … */);
         if (w8 != 0) goto B14;
         UnresolvedCall();

@@ -55,11 +55,11 @@ class FastDofVolume
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B10;
+        if (x20 == 0) goto B8;
         CallIndirect(x9);
         if (w8 == 0) goto B6;
         // fcmp s0, s1
-        if (ArmCondition.GT) goto B7;
+        if (ArmCondition.GT) goto B11;
 
     B5:
         return;
@@ -69,19 +69,19 @@ class FastDofVolume
         // fcmp s0, s1
         if (ArmCondition.LE) goto B5;
 
-    B7:
+    B11:
         CallIndirect(x9);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         System.Math.Min(/* … */);
         System.Math.Max(/* … */);
         CallIndirect(x9);
         CallIndirect(x9);
         return;
 
-    B10:
+    B8:
         UnresolvedCall();
     }
 
@@ -177,37 +177,37 @@ class FastDofVolume
 
     public float get_FarBokehEndDistance()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public float get_FarBokehStartDistance()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public float get_NearBokehEndDistance()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public float get_NearBokehStatDistance()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

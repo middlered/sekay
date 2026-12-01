@@ -61,8 +61,8 @@ class MultiLivePartyInfo
         Multiplay.MultiLivePartyMember.Setup(/* … */);
         // cmp x21, x8
         if (ArmCondition.LT) goto B5;
-        // cmp w21, #4
-        if (ArmCondition.LE) goto B13;
+        // cmp x8, #3
+        if (ArmCondition.LS) goto B13;
 
     B11:
         return Result();

@@ -43,10 +43,10 @@ class UIWaveGaugeAnimation
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
         // Generated implementations: 2, 644 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -56,10 +56,10 @@ class UIWaveGaugeAnimation
 
     public override Material GetModifiedMaterial(Material baseMaterial)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
         UnityEngine.UI.MaskableGraphic.GetModifiedMaterial(/* … */);
         if (x0 != 0) goto B6;
         UnresolvedCall();

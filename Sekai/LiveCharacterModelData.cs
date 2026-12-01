@@ -5,12 +5,12 @@ class LiveCharacterModelData
 {
     static LiveCharacterModelData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         TailCall(Unresolved);
     }
@@ -179,10 +179,10 @@ class LiveCharacterModelData
         UnresolvedCall();
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B8:
+    B28:
         AssetBundleNames.GetLiveCharacterColorTextureName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
@@ -433,10 +433,10 @@ class LiveCharacterModelData
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B17;
         if (x8 == 0) goto B62;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B65;
         UnresolvedCall();
 
-    B10:
+    B65:
         AssetBundleNames.GetLiveHeadOptionalModelName(/* … */);
         if (x20 == 0) goto B62;
         UnresolvedCall();
@@ -478,8 +478,8 @@ class LiveCharacterModelData
         if (ArmCondition.LT) goto B52;
         goto B32;
 
-    B31:
-        // cmp w26, w8
+    B68:
+        // cmp w27, w8
         if (ArmCondition.GE) goto B51;
 
     B32:
@@ -489,20 +489,20 @@ class LiveCharacterModelData
     B34:
         if (x23 == 0) goto B62;
         System.String.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B31;
+        if ((w0 & (1UL << 0)) != 0) goto B68;
         if (w8 == 0) goto B39;
         System.String.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B31;
+        if ((w0 & (1UL << 0)) != 0) goto B68;
         goto B40;
 
     B39:
         UnresolvedCall();
         System.String.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B31;
+        if ((w0 & (1UL << 0)) != 0) goto B68;
 
     B40:
         UnresolvedCall();
-        goto B31;
+        goto B68;
 
     B41:
         if (ArmCondition.LT) goto B62;
@@ -512,8 +512,8 @@ class LiveCharacterModelData
         System.String.Equals(/* … */);
         if (w0 == 0) goto B62;
 
-    B44:
-        // cmp w26, w8
+    B70:
+        // cmp w27, w8
         if (ArmCondition.GE) goto B51;
 
     B45:
@@ -523,7 +523,7 @@ class LiveCharacterModelData
     B47:
         if (x23 == 0) goto B62;
         System.String.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B44;
+        if ((w0 & (1UL << 0)) != 0) goto B70;
         if (w8 != 0) goto B43;
         UnresolvedCall();
         goto B43;

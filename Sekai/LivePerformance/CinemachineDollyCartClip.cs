@@ -12,7 +12,7 @@ class CinemachineDollyCartClip
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
         // cmp w9, #3
-        if (ArmCondition.LS) goto B5;
+        if (ArmCondition.LS) goto B7;
 
     B2:
         if (w8 == 0) goto B6;
@@ -25,7 +25,7 @@ class CinemachineDollyCartClip
         // cmp w9, #3
         if (ArmCondition.HI) goto B2;
 
-    B5:
+    B7:
         if (w8 != 0) goto B3;
 
     B6:
@@ -35,16 +35,16 @@ class CinemachineDollyCartClip
 
     public CinemachineSmoothPath GetSmoothPathFromExposedReference()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         UnityEngine.Playables.PlayableGraph.IsValid(/* … */);
-        if (w0 == 0) goto B4;
+        if (w0 == 0) goto B8;
         UnityEngine.Playables.PlayableGraph.GetResolver(/* … */);
         TailCall(UnityEngine.ExposedReference<object>.Resolve);
 
-    B4:
+    B8:
         return Result();
     }
 
@@ -52,17 +52,17 @@ class CinemachineDollyCartClip
     {
         if ((w8 & (1UL << 0)) == 0) goto B8;
         // cmp w8, #3
-        if (ArmCondition.LS) goto B9;
+        if (ArmCondition.LS) goto B17;
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
 
     B3:
         UnresolvedCall();
 
-    B4:
+    B16:
         UnityEngine.Playables.PlayableGraph.IsValid(/* … */);
-        if (w0 != 0) goto B11;
+        if (w0 != 0) goto B18;
         if (w8 == 0) goto B12;
 
     B6:
@@ -77,11 +77,11 @@ class CinemachineDollyCartClip
         // cmp w8, #3
         if (ArmCondition.HI) goto B2;
 
-    B9:
+    B17:
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        goto B4;
+        goto B16;
 
-    B11:
+    B18:
         UnityEngine.Playables.PlayableGraph.GetResolver(/* … */);
         UnityEngine.ExposedReference<object>.Resolve(/* … */);
         if (w8 != 0) goto B6;

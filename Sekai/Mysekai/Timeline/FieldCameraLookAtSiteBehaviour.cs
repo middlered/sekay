@@ -10,13 +10,13 @@ class FieldCameraLookAtSiteBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B6;
@@ -48,21 +48,21 @@ class FieldCameraLookAtSiteBehaviour
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x21 == 0) goto B25;
         if (x0 == 0) goto B25;
-        if (x9 == 0) goto B20;
+        if (x9 == 0) goto B30;
 
     B18:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.EQ) goto B31;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B30:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B23;
         goto B25;
 
-    B22:
-        CallIndirect(x8);
+    B31:
+        CallIndirect(x9);
         if (x0 == 0) goto B25;
 
     B23:
@@ -77,14 +77,14 @@ class FieldCameraLookAtSiteBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B15;

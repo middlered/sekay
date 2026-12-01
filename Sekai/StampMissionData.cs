@@ -132,7 +132,7 @@ class StampMissionData
         if (x0 == 0) goto B19;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B19;
-        if (x26 == 0) goto B20;
+        if (x25 == 0) goto B20;
         // cmp w8, #1
         if (ArmCondition.LT) goto B6;
 
@@ -144,7 +144,7 @@ class StampMissionData
         UnresolvedCall();
         if (x0 == 0) goto B20;
         UnresolvedCall();
-        // cmp w24, w8
+        // cmp w26, w8
         if (ArmCondition.LT) goto B14;
         goto B6;
 

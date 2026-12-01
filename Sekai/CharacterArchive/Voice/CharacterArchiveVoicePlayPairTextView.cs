@@ -10,12 +10,10 @@ class CharacterArchiveVoicePlayPairTextView
 
     private float GetContentsWidth(RectTransform marqueeTarget)
     {
-        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        CallIndirect(x9);
-        if (x8 == 0) goto B5;
+        _ = CharacterArchive.Voice.VoicePlayWindowCharacterIconText.ContentsWidth;
         if (x0 == 0) goto B5;
-        CallIndirect(x9);
+        _ = CharacterArchive.Voice.VoicePlayWindowCharacterIconText.ContentsWidth;
         return Result();
 
     B5:
@@ -52,10 +50,10 @@ class CharacterArchiveVoicePlayPairTextView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B10;
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -69,7 +67,7 @@ class CharacterArchiveVoicePlayPairTextView
 
     private UniTask InitializeTextPosition()
     {
-        // Async MoveNext: 1664 bytes, 113 blocks, 43 conditional branches.
+        // Async MoveNext: 1628 bytes, 110 blocks, 40 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.UI.UIPartsMarquee.Disable x1
@@ -79,11 +77,11 @@ class CharacterArchiveVoicePlayPairTextView
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.RectTransform.get_rect x2
         // Async call: UnityEngine.RectTransform.set_anchoredPosition x2
-        // Generated implementations: 3, 1744 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1712 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

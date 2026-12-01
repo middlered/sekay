@@ -133,7 +133,7 @@ class FortunePage
         _ = UI.UIPartsUseResourceCostButton.OnClick;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x19 == 0) goto B49;
+        if (x24 == 0) goto B49;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         // cmp w22, w23
         if (ArmCondition.LT) goto B27;
@@ -194,10 +194,10 @@ class FortunePage
 
     public Button.ButtonClickedEvent get_OnClickDetail()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -10,10 +10,10 @@ class RecycleView
 
     protected virtual int OnGetItemSelectNumMax(UIPartsSelectNumberItemCell.ViewData data)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -144,11 +144,11 @@ class RecycleView
 
     B2:
         UnresolvedCall();
-        if (x0 == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        if (w8 == 0) goto B7;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B8;
-        if (x21 == 0) goto B7;
+        if (ArmCondition.EQ) goto B7;
+        if (x21 == 0) goto B8;
         UIPartsNumericInputSelector.Setup(/* … */);
         return;
 

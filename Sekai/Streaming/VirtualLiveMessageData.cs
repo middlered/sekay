@@ -18,10 +18,10 @@ class VirtualLiveMessageData
 
     B5:
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B7:
+    B11:
         Streaming.Signature.AddSignature(/* … */);
         TailCall(Unresolved);
 
@@ -91,10 +91,10 @@ class VirtualLiveMessageData
 
     public VirtualLiveMessageData CopyFrom(byte[] data)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.Streaming.VirtualLiveMessageData.CopyFrom);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

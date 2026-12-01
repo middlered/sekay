@@ -5,18 +5,18 @@ class SiteActionExecutor
 {
     public static UniTask FadeInMyRoomAsync(CancellationToken token, float fadeTime = 0.75)
     {
-        // Async MoveNext: 1256 bytes, 68 blocks, 29 conditional branches.
+        // Async MoveNext: 1212 bytes, 65 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ScreenManager.FadeIn x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -26,18 +26,18 @@ class SiteActionExecutor
 
     public static UniTask FadeOutMyRoomAsync(CancellationToken token, float fadeTime = 0.25)
     {
-        // Async MoveNext: 1272 bytes, 68 blocks, 29 conditional branches.
+        // Async MoveNext: 1228 bytes, 65 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ScreenManager.FadeOut x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1304 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1260 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -59,22 +59,24 @@ class SiteActionExecutor
         if (x0 == 0) goto B44;
         MasterDataManager.GetMasterMysekaiSites(/* … */);
         if (x0 == 0) goto B44;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B55;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B57;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B55:
         UnresolvedCall();
-        goto B10;
+        CallIndirect(x9);
+        if (x0 != 0) goto B11;
+        goto B41;
 
-    B9:
-
-    B10:
-        CallIndirect(x8);
+    B57:
+        CallIndirect(x9);
         if (x0 == 0) goto B41;
+
+    B11:
         goto B13;
 
     B12:
@@ -208,7 +210,7 @@ class SiteActionExecutor
 
     public static UniTask<bool> PlaySiteExpansionCutSceneIfNeeded(int siteId)
     {
-        // Async MoveNext: 3052 bytes, 179 blocks, 75 conditional branches.
+        // Async MoveNext: 2928 bytes, 170 blocks, 66 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -220,17 +222,17 @@ class SiteActionExecutor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 3, 3276 bytes total.
+        // Generated implementations: 3, 3152 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -240,18 +242,18 @@ class SiteActionExecutor
 
     public static UniTask RankUpMyRoomAction(int siteId, int level, CancellationToken token)
     {
-        // Async MoveNext: 2816 bytes, 167 blocks, 74 conditional branches.
+        // Async MoveNext: 2716 bytes, 160 blocks, 67 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.GameStateManager.ChangeState x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: Sekai.Mysekai.SiteLayoutLoader.ReloadPlayerLayoutDataAsync x1
         // Async call: UnityEngine.Object.op_Equality x2
-        // Generated implementations: 2, 2828 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2728 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -261,7 +263,7 @@ class SiteActionExecutor
 
     private static UniTask UpdateRoomView(MyRoomSiteController siteController, int level)
     {
-        // Async MoveNext: 1312 bytes, 92 blocks, 37 conditional branches.
+        // Async MoveNext: 1280 bytes, 89 blocks, 34 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FieldCamera.UpdatePosition x1
         // Async call: Sekai.Mysekai.MyRoomSiteController.UpdateRoomView x1
@@ -269,11 +271,11 @@ class SiteActionExecutor
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Transform.LookAt x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 1324 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1292 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

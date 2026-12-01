@@ -137,25 +137,25 @@ class LockOnObject
 
     private void OnDisable()
     {
-        if (w8 == 0) goto B3;
-        if (x0 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        if (x8 == 0) goto B7;
         Core.VirtualLive.GyroCamera.EndLockOn(/* … */);
 
-    B3:
+    B7:
         return;
     }
 
     private void OnEnable()
     {
-        if (w8 == 0) goto B2;
-
-    B1:
-        return;
-
-    B2:
-        if (x20 == 0) goto B1;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if (x19 == 0) goto B7;
         _ = UnityEngine.Component.transform;
         Core.VirtualLive.GyroCamera.StartLockOn(/* … */);
+
+    B7:
+
+    B8:
         return;
     }
 

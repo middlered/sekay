@@ -10,7 +10,7 @@ class ScreenLayerCharacterRankMission
 
     private ValueTuple<int, int>[] CollectReceivableItemCount(int characterId, HashSet<CharacterMissionType> missionTypes)
     {
-        // Generated implementations: 3, 128 bytes total.
+        // Generated implementations: 3, 120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -53,22 +53,24 @@ class ScreenLayerCharacterRankMission
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B67;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B101;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B103;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B101:
         UnresolvedCall();
-        goto B11;
+        CallIndirect(x9);
+        if (x0 != 0) goto B12;
+        goto B59;
 
-    B10:
-
-    B11:
-        CallIndirect(x8);
+    B103:
+        CallIndirect(x9);
         if (x0 == 0) goto B59;
+
+    B12:
         goto B14;
 
     B13:
@@ -93,7 +95,7 @@ class ScreenLayerCharacterRankMission
         if ((w0 & (1UL << 0)) == 0) goto B45;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B63;
+        if (x22 == 0) goto B62;
         if (x9 == 0) goto B26;
 
     B24:
@@ -112,26 +114,27 @@ class ScreenLayerCharacterRankMission
         if (x21 == 0) goto B61;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B62;
+        if (x8 == 0) goto B63;
         if (x0 == 0) goto B60;
         MasterDataManager.GetCharacterMissionV2(/* … */);
         if (x0 == 0) goto B13;
         if (x20 == 0) goto B64;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if (w8 == 0) goto B39;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B39;
         if (x8 == 0) goto B65;
         CharacterArchiveMissionUtility.GetNearestParameterGroupIfExMission(/* … */);
         if (x0 == 0) goto B13;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B66;
+        if (x19 == 0) goto B69;
         UnresolvedCall();
         goto B13;
 
     B39:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B68;
-        if (x0 == 0) goto B69;
+        if (x8 == 0) goto B105;
+        if (x0 == 0) goto B66;
         MasterDataManager.GetCharacterMissionV2ParameterGroup(/* … */);
         if (x0 == 0) goto B13;
         UnresolvedCall();
@@ -208,12 +211,12 @@ class ScreenLayerCharacterRankMission
         UnresolvedCall();
         goto B71;
 
-    B67:
-        UnresolvedCall();
-
-    B68:
+    B105:
         UnresolvedCall();
         goto B71;
+
+    B67:
+        UnresolvedCall();
 
     B69:
         UnresolvedCall();
@@ -226,39 +229,39 @@ class ScreenLayerCharacterRankMission
 
     B72:
         UnresolvedCall();
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
 
-    B95:
+    B106:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B99;
+        if (ArmCondition.NE) goto B108;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B46;
         goto B53;
 
-    B99:
+    B108:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -287,21 +290,21 @@ class ScreenLayerCharacterRankMission
         CallConstructor<CharacterMissionCell.ViewData>(/* … */);
         CharacterArchiveMissionUtility.GetCharacterMissionsEnumerable(/* … */);
         if (x0 == 0) goto B66;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B92;
 
     B5:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B8;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B92:
         UnresolvedCall();
-        goto B9;
+        goto B93;
 
     B8:
 
-    B9:
-        CallIndirect(x8);
+    B93:
+        CallIndirect(x9);
 
     B10:
         if (x20 == 0) goto B59;
@@ -338,13 +341,13 @@ class ScreenLayerCharacterRankMission
     B25:
         CallIndirect(x8);
         if (x0 == 0) goto B61;
-        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B63;
+        if (x21 == 0) goto B62;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         ScreenLayerCharacterRankMission.CollectReceivableItemCount(/* … */);
-        if (x19 == 0) goto B62;
+        if (x19 == 0) goto B63;
         if (w8 == 0) goto B32;
         if (x21 != 0) goto B36;
         goto B33;
@@ -448,35 +451,35 @@ class ScreenLayerCharacterRankMission
 
     B67:
         UnresolvedCall();
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
+        goto B95;
 
-    B86:
+    B95:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B90;
+        if (ArmCondition.NE) goto B97;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B46;
         goto B53;
 
-    B90:
+    B97:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -484,7 +487,7 @@ class ScreenLayerCharacterRankMission
 
     private CharacterMissionCell.ViewData CreateCellData(MasterCharacterMissionV2 master)
     {
-        // Generated implementations: 3, 44 bytes total.
+        // Generated implementations: 3, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -571,17 +574,19 @@ class ScreenLayerCharacterRankMission
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B35;
 
-    B26:
-        if (x9 == 0) goto B30;
+    B125:
+        if (x9 == 0) goto B126;
 
     B28:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B36;
+        if (ArmCondition.EQ) goto B128;
         if (ArmCondition.NE) goto B28;
 
-    B30:
+    B126:
         UnresolvedCall();
-        goto B37;
+        CallIndirect(x9);
+        if (x0 != 0) goto B38;
+        goto B82;
 
     B31:
         UnresolvedCall();
@@ -596,16 +601,16 @@ class ScreenLayerCharacterRankMission
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B26;
+        if (x0 != 0) goto B125;
 
     B35:
         UnresolvedCall();
 
-    B36:
-
-    B37:
-        CallIndirect(x8);
+    B128:
+        CallIndirect(x9);
         if (x0 == 0) goto B82;
+
+    B38:
         goto B40;
 
     B39:
@@ -628,7 +633,7 @@ class ScreenLayerCharacterRankMission
     B46:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B72;
-        if (x23 == 0) goto B85;
+        if (x23 == 0) goto B83;
         if (x9 == 0) goto B52;
 
     B50:
@@ -645,8 +650,8 @@ class ScreenLayerCharacterRankMission
     B54:
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x24 == 0) goto B83;
-        if (x0 == 0) goto B84;
+        if (x24 == 0) goto B84;
+        if (x0 == 0) goto B85;
         UserDataManager.GetCharacterMissionStatus(/* … */);
         if (x0 == 0) goto B66;
         if (x22 == 0) goto B86;
@@ -817,15 +822,20 @@ class ScreenLayerCharacterRankMission
     B2:
         // cmp w20, #9
         if (ArmCondition.LE) goto B6;
-        // cmp w8, #9
-        if (ArmCondition.HI) goto B18;
-        TailJumpIndirect(x10);
+        // cmp w20, #0x12
+        if (ArmCondition.GT) goto B37;
+        // cmp w20, #0xd
+        if (ArmCondition.EQ) goto B8;
+        // cmp w20, #0x12
+        if (ArmCondition.NE) goto B18;
         TailCall(Sekai.ScreenLayerCharacterRankMission.CreateAchieveCellData);
 
     B6:
         if (ArmCondition.HI) goto B18;
         // tst w8, w9
         if (ArmCondition.EQ) goto B18;
+
+    B8:
         CharacterArchiveMissionUtility.GetCharacterMission(/* … */);
         if (x0 == 0) goto B10;
         TailCall(Sekai.ScreenLayerCharacterRankMission.CreateCellData);
@@ -853,6 +863,12 @@ class ScreenLayerCharacterRankMission
     B17:
         CP.LogUtility.LogError(/* … */);
         return Result();
+
+    B37:
+        // cmp w20, #0x16
+        if (ArmCondition.EQ) goto B8;
+        // cmp w20, #0x13
+        if (ArmCondition.EQ) goto B8;
 
     B18:
         UnresolvedCall();
@@ -907,18 +923,18 @@ class ScreenLayerCharacterRankMission
 
     private UniTask CreateViewDataList(bool isAsync = true)
     {
-        // Async MoveNext: 1180 bytes, 71 blocks, 27 conditional branches.
+        // Async MoveNext: 1172 bytes, 71 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.CharacterMissionCell.Setup x1
         // Async call: Sekai.ScreenLayerCharacterRankMission.CreateCellViewData x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.Debug.LogError x1
-        // Generated implementations: 2, 1192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -929,7 +945,7 @@ class ScreenLayerCharacterRankMission
     private void ExecuteApi(Nullable<CharacterMissionType> missionType)
     {
         // Generated implementations: 2, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -945,39 +961,35 @@ class ScreenLayerCharacterRankMission
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-        return;
-
-    B4:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B6:
+    B21:
         UnresolvedCall();
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         UnresolvedCall();
         CallConstructor<PutUserCharacterMissionReceiveAPI>(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B10;
-        goto B19;
+        goto B24;
 
-    B9:
+    B23:
         UnresolvedCall();
         CallConstructor<PutUserCharacterMissionReceiveAPI>(/* … */);
+
+    B24:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
-
-    B10:
         UserDataManager.GetCharacterMissionStatusAllEnumerable(/* … */);
         if (w8 == 0) goto B13;
-        if (x22 != 0) goto B17;
+        if (x22 != 0) goto B25;
         goto B14;
 
     B13:
         UnresolvedCall();
-        if (x22 != 0) goto B17;
+        if (x22 != 0) goto B25;
 
     B14:
         if (w9 != 0) goto B16;
@@ -988,7 +1000,7 @@ class ScreenLayerCharacterRankMission
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B25:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -997,8 +1009,10 @@ class ScreenLayerCharacterRankMission
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B19;
+        if (x23 == 0) goto B19;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+
+    B3:
         return;
 
     B19:
@@ -1016,7 +1030,8 @@ class ScreenLayerCharacterRankMission
     B2:
         // cmp w8, #0x13
         if (ArmCondition.HS) goto B4;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) == 0) goto B4;
+        return Result();
 
     B4:
         UnresolvedCall();
@@ -1050,9 +1065,6 @@ class ScreenLayerCharacterRankMission
     B14:
         UnresolvedCall();
         goto B7;
-
-    B15:
-        return Result();
     }
 
     private void InitCharacterInfo()
@@ -1086,10 +1098,10 @@ class ScreenLayerCharacterRankMission
 
     private void InitList(bool isAsync)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1267,10 +1279,10 @@ class ScreenLayerCharacterRankMission
         if (ArmCondition.NE) goto B13;
         UnresolvedCall();
         ScreenLayerCharacterRankMission.UpdateCachedCharacterData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1284,10 +1296,10 @@ class ScreenLayerCharacterRankMission
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B14;
         ScreenManager.DisableTapScreen(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B12:
+    B16:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1315,10 +1327,10 @@ class ScreenLayerCharacterRankMission
     B2:
         if (x0 == 0) goto B27;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B5:
+    B29:
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -1327,26 +1339,26 @@ class ScreenLayerCharacterRankMission
         if (x0 == 0) goto B27;
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B27;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B31;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B31:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B16;
+        CallIndirect(x9);
+        if (x0 != 0) goto B33;
         goto B27;
 
-    B15:
-        CallIndirect(x8);
+    B32:
+        CallIndirect(x9);
         if (x0 == 0) goto B27;
 
-    B16:
+    B33:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
     B18:
@@ -1354,20 +1366,20 @@ class ScreenLayerCharacterRankMission
         if (x0 == 0) goto B27;
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B27;
-        if (x9 == 0) goto B24;
+        if (x9 == 0) goto B35;
 
     B22:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B25;
         if (ArmCondition.NE) goto B22;
 
-    B24:
+    B35:
         UnresolvedCall();
-        goto B26;
+        goto B36;
 
     B25:
 
-    B26:
+    B36:
         TailJumpIndirect(x3);
 
     B27:
@@ -1399,53 +1411,53 @@ class ScreenLayerCharacterRankMission
     B5:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B27;
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B8:
+    B29:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B27;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B31;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B31:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B16;
         goto B27;
 
-    B15:
-        CallIndirect(x8);
+    B32:
+        CallIndirect(x9);
         if (x0 == 0) goto B27;
 
     B16:
         _ = UnityEngine.Component.gameObject;
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B27;
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
     B19:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B27;
-        if (x9 == 0) goto B24;
+        if (x9 == 0) goto B35;
 
     B22:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B25;
         if (ArmCondition.NE) goto B22;
 
-    B24:
+    B35:
         UnresolvedCall();
-        goto B26;
+        goto B36;
 
     B25:
 
-    B26:
+    B36:
         TailJumpIndirect(x3);
 
     B27:
@@ -1466,10 +1478,10 @@ class ScreenLayerCharacterRankMission
     B2:
         ScreenLayerCharacterRankMission.UpdateCachedCharacterData(/* … */);
         ScreenLayerCharacterRankMission.InitCharacterInfo(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B4:
+    B18:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1523,7 +1535,7 @@ class ScreenLayerCharacterRankMission
 
     private UniTask ReceivedProcess()
     {
-        // Async MoveNext: 2924 bytes, 203 blocks, 89 conditional branches.
+        // Async MoveNext: 2824 bytes, 194 blocks, 81 conditional branches.
         // Async call: CP.SystemUtility.WaitForSeconds x1
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.CharacterRankExpRewardDialog.ShowCharacterRankExpRewardDialog x1
@@ -1532,11 +1544,11 @@ class ScreenLayerCharacterRankMission
         // Async call: Sekai.ScreenLayerCharacterRankMission.RefreshScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 2936 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2836 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1551,10 +1563,10 @@ class ScreenLayerCharacterRankMission
 
     private void RefreshList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1567,10 +1579,10 @@ class ScreenLayerCharacterRankMission
     {
         ScreenLayerCharacterRankMission.UpdateCachedCharacterData(/* … */);
         ScreenLayerCharacterRankMission.InitCharacterInfo(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1581,7 +1593,7 @@ class ScreenLayerCharacterRankMission
 
     private IEnumerator SetupLive2DAsync()
     {
-        // Generated implementations: 7, 848 bytes total.
+        // Generated implementations: 7, 844 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1644,11 +1656,11 @@ class ScreenLayerCharacterRankMission
 
     private void UpdateReceiveAllButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #0
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

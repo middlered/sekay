@@ -35,10 +35,10 @@ class TotalPowerInfoView
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B18;
 
-    B9:
-        if (w8 == 0) goto B22;
+    B28:
+        if (w9 == 0) goto B31;
 
-    B10:
+    B29:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B23;
 
@@ -66,7 +66,7 @@ class TotalPowerInfoView
     B17:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B28;
 
     B18:
         if (w8 != 0) goto B20;
@@ -79,9 +79,9 @@ class TotalPowerInfoView
         if (x22 == 0) goto B27;
         // cmp x0, #0
         CallIndirect(x9);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B29;
 
-    B22:
+    B31:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B11;

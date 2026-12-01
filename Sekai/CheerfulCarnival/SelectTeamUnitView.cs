@@ -42,37 +42,37 @@ class SelectTeamUnitView
 
     public void UpdateAlpha(float alpha)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UpdateSelectStatus(bool select)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_OnSelected()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public RectTransform get_RectTransform()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B4;
         // cmp x9, x8

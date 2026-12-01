@@ -47,7 +47,7 @@ class AreaExpUnitExpElement
         if (ArmCondition.LT) goto B14;
         AreaExpElementBase.SetupExp(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B7;
+        if (x0 != 0) goto B18;
         goto B12;
 
     B14:
@@ -55,11 +55,11 @@ class AreaExpUnitExpElement
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;
 
-    B7:
+    B18:
         UnityEngine.GameObject.SetActive(/* … */);
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:

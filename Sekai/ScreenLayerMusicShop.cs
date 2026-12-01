@@ -5,10 +5,10 @@ class ScreenLayerMusicShop
 {
     public ScreenLayerMusicShop()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -68,19 +68,28 @@ class ScreenLayerMusicShop
 
     private void OnFinishedResultDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>.RefreshViewData(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w8 == 0) goto B13;
 
-    B4:
+    B10:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B5;
+        goto B7;
+
+    B12:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>.RefreshViewData(/* … */);
+        if (w8 != 0) goto B10;
+
+    B13:
+        UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B7;
+
+    B5:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 == 0) goto B7;
         TailCall(Sekai.ScreenLayerInsertNoti.Execute);
@@ -91,11 +100,11 @@ class ScreenLayerMusicShop
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>.OnInitComponent(/* … */);
         TailCall(Sekai.TutorialUtility.ShowTutorialSlideByType);
     }
@@ -117,14 +126,14 @@ class ScreenLayerMusicShop
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B4:
+    B19:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B17;
+        if (x23 == 0) goto B17;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (x19 == 0) goto B17;
         if (x8 == 0) goto B17;

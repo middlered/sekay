@@ -5,10 +5,10 @@ class MemberContentList
 {
     public MemberContentList()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.ContentList.ContentListBase..ctor);
     }
 
@@ -122,61 +122,66 @@ class MemberContentList
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
         if (x8 == 0) goto B29;
-        if (w8 == 0) goto B9;
-        if (x22 != 0) goto B13;
+        if (w8 == 0) goto B31;
+        if (x1 != 0) goto B33;
         goto B10;
 
-    B9:
+    B31:
         UnresolvedCall();
-        if (x22 != 0) goto B13;
+        if (x1 != 0) goto B33;
 
     B10:
-        if (w9 != 0) goto B12;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B12:
+    B32:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B33:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B16;
-        if (x22 != 0) goto B20;
-        goto B17;
+        if (w8 == 0) goto B36;
+        if (x1 == 0) goto B37;
 
-    B16:
+    B35:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+        if (x20 != 0) goto B21;
+        goto B29;
+
+    B36:
         UnresolvedCall();
-        if (x22 != 0) goto B20;
+        if (x1 != 0) goto B35;
 
-    B17:
-        if (w9 != 0) goto B19;
+    B37:
+        if (w9 != 0) goto B39;
         UnresolvedCall();
 
-    B19:
+    B39:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B20:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B29;
+
+    B21:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B23:
-        if (x21 != 0) goto B27;
-        if (w9 != 0) goto B26;
+    B40:
+        if (x1 != 0) goto B42;
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
-    B26:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B27:
+    B42:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B29;
@@ -280,14 +285,14 @@ class MemberContentList
 
     private int GetSortTypeCountOrderValue(CardList.CellData cellData)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w8, #0xd
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B6;
 
-    B2:
+    B5:
         return Result();
 
-    B3:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
@@ -445,7 +450,7 @@ class MemberContentList
 
     private void InitListView()
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -483,7 +488,7 @@ class MemberContentList
         CallConstructor<System.Action>(/* … */);
         if (x21 == 0) goto B22;
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
     B14:
@@ -497,7 +502,7 @@ class MemberContentList
     B17:
         if (x0 == 0) goto B22;
         UI.ListView.SetContentPosition(/* … */);
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
     B20:
@@ -803,14 +808,14 @@ class MemberContentList
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B4:
+    B30:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B21;
+        if (x21 == 0) goto B21;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x22 == 0) goto B9;
         if (x4 == 0) goto B15;
@@ -903,9 +908,9 @@ class MemberContentList
         if (x19 == 0) goto B10;
         // cmp w10, w8
         if (ArmCondition.LO) goto B36;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B36;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B36;
         // cmp x8, x1
         if (ArmCondition.NE) goto B36;
@@ -935,10 +940,10 @@ class MemberContentList
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B35;
         if (x8 == 0) goto B35;
-        if (w8 != 0) goto B22;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B22:
+    B42:
         MysekaiCanvasUtility.IsEnoughMaterial(/* … */);
         UI.CardListCell.SetCover(/* … */);
         if (x8 == 0) goto B35;
@@ -1057,7 +1062,7 @@ class MemberContentList
         if (x8 == 0) goto B47;
         if (x0 == 0) goto B47;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
     B38:
@@ -1092,43 +1097,40 @@ class MemberContentList
 
     protected virtual void OnSelectCellTabList(UIPartsLeftTabListCellBase.ViewData data)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
-        if (x21 != 0) goto B6;
+        if (x21 != 0) goto B24;
         goto B20;
 
-    B4:
+    B23:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         UnresolvedCall();
         if (x21 == 0) goto B20;
 
-    B6:
+    B24:
         UI.ListView.SetContentPosition(/* … */);
-        if (w8 == 0) goto B14;
-        if (x20 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
 
-    B8:
+    B7:
+        if (x20 == 0) goto B15;
         // cmp w10, w8
         if (ArmCondition.LO) goto B21;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B21;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B21;
         // cmp x8, x1
         if (ArmCondition.NE) goto B21;
         UnresolvedCall();
         if (x0 != 0) goto B16;
         goto B20;
-
-    B14:
-        UnresolvedCall();
-        if (x20 != 0) goto B8;
 
     B15:
         UnresolvedCall();
@@ -1152,16 +1154,16 @@ class MemberContentList
 
     private void ResetBackupScrollPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return;
     }
 
     private void ResetListViewContentPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -1223,7 +1225,7 @@ class MemberContentList
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        goto B6;
+        goto B25;
 
     B5:
         UnresolvedCall();
@@ -1233,18 +1235,18 @@ class MemberContentList
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
-    B6:
+    B25:
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (w19 == 0) goto B10;
+        if (w19 == 0) goto B27;
         System.Linq.Enumerable.Reverse<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B13;
         if (x20 != 0) goto B17;
         goto B14;
 
-    B10:
-        if (w8 == 0) goto B18;
-        if (x19 != 0) goto B22;
-        goto B19;
+    B27:
+        if (w9 == 0) goto B28;
+        if (x19 != 0) goto B32;
+        goto B29;
 
     B13:
         UnresolvedCall();
@@ -1262,20 +1264,20 @@ class MemberContentList
     B17:
         goto B23;
 
-    B18:
+    B28:
         UnresolvedCall();
-        if (x19 != 0) goto B22;
+        if (x19 != 0) goto B32;
 
-    B19:
-        if (w9 != 0) goto B21;
+    B29:
+        if (w10 != 0) goto B31;
         UnresolvedCall();
 
-    B21:
+    B31:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
+    B32:
 
     B23:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
@@ -1347,7 +1349,7 @@ class MemberContentList
         if (x8 == 0) goto B34;
         if (x0 == 0) goto B34;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
     B19:
@@ -1355,10 +1357,10 @@ class MemberContentList
         UI.ListView.SetContentPosition(/* … */);
         Mysekai.ContentList.MemberContentList.SetNothingMessage(/* … */);
         if (x8 == 0) goto B34;
-        if (w8 == 0) goto B26;
-        if (x21 == 0) goto B27;
+        if (w8 == 0) goto B38;
+        if (x1 == 0) goto B27;
 
-    B23:
+    B37:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B30;
 
@@ -1366,9 +1368,9 @@ class MemberContentList
         if (x8 == 0) goto B33;
         goto B32;
 
-    B26:
+    B38:
         UnresolvedCall();
-        if (x21 != 0) goto B23;
+        if (x1 != 0) goto B37;
 
     B27:
         if (w9 != 0) goto B29;

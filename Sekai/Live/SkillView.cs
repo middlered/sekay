@@ -30,9 +30,21 @@ class SkillView
     B2:
         if (x19 == 0) goto B11;
         CallIndirect(x9);
-        // cmp w0, #4
+        // cmp w0, #2
+        if (ArmCondition.GT) goto B17;
+        if (w0 == 0) goto B8;
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B5;
+        // cmp w0, #2
+        if (ArmCondition.NE) goto B7;
+        if (x0 != 0) goto B6;
+        goto B11;
+
+    B17:
+        // cmp w8, #1
         if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+
+    B5:
         if (x0 == 0) goto B11;
 
     B6:
@@ -40,8 +52,8 @@ class SkillView
 
     B7:
         return;
-        if (x0 != 0) goto B6;
-        goto B11;
+
+    B8:
         if (x0 != 0) goto B6;
 
     B11:
@@ -186,9 +198,6 @@ class SkillView
         if (x0 == 0) goto B41;
         goto B20;
 
-    B18:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
-
     B19:
         if (x0 == 0) goto B41;
 
@@ -198,8 +207,9 @@ class SkillView
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         // fcmp s0, s8
         if (ArmCondition.HI) goto B19;
-        if (x0 != 0) goto B18;
-        goto B41;
+        if (x0 == 0) goto B41;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
+        goto B19;
 
     B24:
         if (x8 == 0) goto B41;
@@ -248,25 +258,25 @@ class SkillView
 
     public void Unload()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B11;
 
-    B2:
-        if (x19 == 0) goto B6;
+    B8:
+        if (x0 == 0) goto B6;
 
-    B3:
+    B9:
         TailCall(Sekai.AssetManager.Dispose);
 
-    B4:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B8;
 
-    B5:
+    B11:
         UnresolvedCall();
-        if (x19 != 0) goto B3;
+        if (x20 != 0) goto B9;
 
     B6:
         UnresolvedCall();

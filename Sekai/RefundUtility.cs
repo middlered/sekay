@@ -19,7 +19,7 @@ class RefundUtility
         if (x19 == 0) goto B9;
         if (x8 == 0) goto B9;
         // cmp w8, #0x199
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B10;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -29,7 +29,7 @@ class RefundUtility
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
         return Result();
 
-    B8:
+    B10:
         return Result();
 
     B9:

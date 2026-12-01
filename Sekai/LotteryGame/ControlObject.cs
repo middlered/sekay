@@ -21,11 +21,12 @@ class ControlObject
 
     public void OnBeginDrag(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x19 == 0) goto B8;
         // cmp w8, w9
         if (ArmCondition.NE) goto B7;
@@ -41,11 +42,12 @@ class ControlObject
 
     public void OnDrag(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x19 == 0) goto B8;
         // cmp w8, w9
         if (ArmCondition.NE) goto B7;
@@ -61,11 +63,12 @@ class ControlObject
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x19 == 0) goto B8;
         // cmp w8, w9
         if (ArmCondition.NE) goto B7;
@@ -81,23 +84,21 @@ class ControlObject
 
     public void OnPointerDown(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-        if (w8 == 0) goto B5;
-
-    B4:
-        return;
-
-    B5:
-        if (w8 != 0) goto B4;
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         if (x19 == 0) goto B10;
         // cmp w9, #1
         if (ArmCondition.HI) goto B4;
         if (x0 == 0) goto B10;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Invoke(/* … */);
+
+    B4:
         return;
 
     B10:
@@ -106,11 +107,12 @@ class ControlObject
 
     public void OnPointerUp(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x19 == 0) goto B8;
         // cmp w8, w9
         if (ArmCondition.NE) goto B7;

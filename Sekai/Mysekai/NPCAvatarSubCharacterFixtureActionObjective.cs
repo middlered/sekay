@@ -18,23 +18,23 @@ class NPCAvatarSubCharacterFixtureActionObjective
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B17;
-        if (w8 == 0) goto B17;
-        if (w8 != 0) goto B6;
+        if (x20 == 0) goto B39;
+        if (w8 == 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B6:
+    B37:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -50,8 +50,8 @@ class NPCAvatarSubCharacterFixtureActionObjective
         _ = UnityEngine.Transform.position;
         goto B7;
 
-    B17:
-        if (w8 != 0) goto B19;
+    B39:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
     B19:
@@ -101,16 +101,14 @@ class NPCAvatarSubCharacterFixtureActionObjective
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 2820 bytes, 196 blocks, 67 conditional branches.
+        // Async MoveNext: 2744 bytes, 194 blocks, 65 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.TimeoutWithoutException x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
-        // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
-        // Async call: Sekai.Mysekai.NPCAvatarAIModel.ResetAITalkData x1
-        // Async call: Sekai.Mysekai.NPCAvatarAIModel.UpdateObjective x1
+        // Async call: Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarAITalkData.get_TargetFixture x1
         // Async call: Sekai.Mysekai.NPCAvatarModel.ForceUpdateObjective x2
         // Async call: Sekai.Mysekai.NPCAvatarMoveExecutor.MoveAsync x1
@@ -120,11 +118,11 @@ class NPCAvatarSubCharacterFixtureActionObjective
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 4, 3612 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3532 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -151,6 +149,11 @@ class NPCAvatarSubCharacterFixtureActionObjective
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B10;
 
+    B42:
+
+    B43:
+        if (w8 == 0) goto B23;
+
     B9:
         // fcmp s0, s1
         if (ArmCondition.MI) goto B24;
@@ -158,12 +161,12 @@ class NPCAvatarSubCharacterFixtureActionObjective
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -178,13 +181,9 @@ class NPCAvatarSubCharacterFixtureActionObjective
         _ = Mysekai.NPCAvatarPresenter.TalkData;
         if (x0 == 0) goto B29;
         _ = Mysekai.NPCAvatarPresenter.Position;
-        if (w8 == 0) goto B22;
-        if (w8 != 0) goto B9;
-        goto B23;
-
-    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        goto B42;
 
     B23:
         UnresolvedCall();
@@ -238,7 +237,7 @@ class NPCAvatarSubCharacterFixtureActionObjective
 
     private UniTask LookAtActionPointCenterAsync()
     {
-        // Async MoveNext: 2228 bytes, 157 blocks, 60 conditional branches.
+        // Async MoveNext: 2204 bytes, 156 blocks, 59 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
         // Async call: Sekai.Mysekai.FixtureController.get_ActionPoints x1
@@ -250,11 +249,11 @@ class NPCAvatarSubCharacterFixtureActionObjective
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2216 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

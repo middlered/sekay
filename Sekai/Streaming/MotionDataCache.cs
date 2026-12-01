@@ -5,12 +5,12 @@ class MotionDataCache
 {
     static MotionDataCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<CP.ExpandableCache<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -106,7 +106,8 @@ class MotionDataCache
 
     B2:
         if (x19 == 0) goto B9;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -150,10 +151,10 @@ class MotionDataCache
 
     public static MotionData op_Implicit(MotionDataCache cache)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

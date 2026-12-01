@@ -22,12 +22,12 @@ class MysekaiAfterEditNPCUtility
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -75,29 +75,28 @@ class MysekaiAfterEditNPCUtility
 
     private static bool CanUpdateObjectiveInTutorial(NPCAvatarPresenter npc)
     {
-        if (w8 == 0) goto B3;
-        if (w8 != 0) goto B4;
-        goto B9;
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
-        if (w8 == 0) goto B9;
 
-    B4:
+    B20:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B22;
         if (x19 == 0) goto B17;
         _ = Mysekai.NPCAvatarPresenter.TalkData;
         if (x0 == 0) goto B17;
         // cmp w8, #0xa
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B21;
         return Result();
 
-    B8:
-        if (w8 == 0) goto B15;
+    B21:
 
-    B9:
-        if (w8 == 0) goto B16;
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
 
-    B10:
+    B24:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (x19 == 0) goto B17;
         _ = Mysekai.NPCAvatarPresenter.TalkData;
         if (x0 == 0) goto B16;
@@ -106,10 +105,6 @@ class MysekaiAfterEditNPCUtility
         // cmp w8, #0xa
         if (ArmCondition.NE) goto B16;
         return Result();
-
-    B15:
-        UnresolvedCall();
-        if (w8 != 0) goto B10;
 
     B16:
         return Result();
@@ -120,23 +115,23 @@ class MysekaiAfterEditNPCUtility
 
     private static UniTask ExecuteAfterEditLayout(List<NPCAvatarPresenter> afterEditCharacters, CancellationToken ct)
     {
-        // Async MoveNext: 1924 bytes, 114 blocks, 52 conditional branches.
+        // Async MoveNext: 1668 bytes, 93 blocks, 38 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Sekai.Mysekai.MysekaiAfterEditNPCUtility.CanUpdateObjectiveInTutorial x1
         // Async call: Sekai.Mysekai.NPCAvatarAITalkDataFactory.CreateAfterEditTalkData x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceSetAITalkData x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_Position x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TalkData x3
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: UnityEngine.Random.Range x1
-        // Generated implementations: 2, 1936 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1680 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -147,7 +142,7 @@ class MysekaiAfterEditNPCUtility
 
     private static UniTask<List<NPCAvatarPresenter>> ExecuteAfterEditNPCAction(FixtureController[] updateFixtures, MysekaiSiteType editedSiteType, CancellationToken ct)
     {
-        // Async MoveNext: 2452 bytes, 132 blocks, 52 conditional branches.
+        // Async MoveNext: 2420 bytes, 130 blocks, 50 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x2
         // Async call: Sekai.ApiData.MasterMysekaiCharacterTalk.GetMysekaiGameCharacterUnitGroup x1
@@ -159,17 +154,17 @@ class MysekaiAfterEditNPCUtility
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x2
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 5, 2644 bytes total.
+        // Generated implementations: 5, 2612 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -198,11 +193,11 @@ class MysekaiAfterEditNPCUtility
         // Async call: System.Linq.Enumerable.First<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1372 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1368 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -214,12 +209,12 @@ class MysekaiAfterEditNPCUtility
 
     private static Vector3 GetCenterPosition(FixtureController[] fixtures)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
@@ -246,7 +241,7 @@ class MysekaiAfterEditNPCUtility
 
     private static MysekaiTalkData[] GetMatchConditionTalkDataList(FixtureController[] updateFixtures)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -284,11 +279,11 @@ class MysekaiAfterEditNPCUtility
 
     B10:
         CallIndirect(x8);
-        if (x0 == 0) goto B52;
+        if (x0 == 0) goto B53;
         goto B13;
 
     B12:
-        if (x21 == 0) goto B52;
+        if (x21 == 0) goto B53;
 
     B13:
         if (x9 == 0) goto B17;
@@ -324,42 +319,43 @@ class MysekaiAfterEditNPCUtility
     B27:
         CallIndirect(x8);
         if (x0 == 0) goto B55;
-        if (w8 != 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B12;
         _ = Mysekai.MysekaiTalkData.MasterMysekaiCharacterTalk;
         if (x0 == 0) goto B56;
         ApiData.MasterMysekaiCharacterTalk.GetMysekaiCharacterTalkConditions(/* … */);
         if (x0 == 0) goto B12;
-        if (w8 == 0) goto B34;
-        if (x23 != 0) goto B38;
+        if (w8 == 0) goto B96;
+        if (x23 != 0) goto B99;
         goto B35;
 
-    B34:
+    B96:
         UnresolvedCall();
-        if (x23 != 0) goto B38;
+        if (x23 != 0) goto B99;
 
     B35:
-        if (w9 != 0) goto B37;
+        if (w9 != 0) goto B98;
         UnresolvedCall();
 
-    B37:
+    B98:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B38:
+    B99:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x24 == 0) goto B51;
+        if (x24 == 0) goto B12;
         if (x20 == 0) goto B57;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B51;
+        if (ArmCondition.LT) goto B12;
         goto B43;
 
     B42:
         // cmp w27, w8
-        if (ArmCondition.GE) goto B51;
+        if (ArmCondition.GE) goto B12;
 
     B43:
-        if (x22 == 0) goto B53;
+        if (x22 == 0) goto B52;
         _ = Mysekai.FixtureController.FixtureId;
         // cmp w0, w8
         if (ArmCondition.NE) goto B42;
@@ -373,9 +369,7 @@ class MysekaiAfterEditNPCUtility
         if ((w0 & (1UL << 0)) == 0) goto B42;
         if (x0 == 0) goto B59;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-
-    B51:
-        if (x21 != 0) goto B13;
+        goto B12;
 
     B52:
         UnresolvedCall();
@@ -408,30 +402,30 @@ class MysekaiAfterEditNPCUtility
         UnresolvedCall();
 
     B60:
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
 
-    B80:
+    B102:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B93;
+        if (ArmCondition.NE) goto B105;
         UnresolvedCall();
         UnresolvedCall();
 
@@ -454,14 +448,14 @@ class MysekaiAfterEditNPCUtility
         CallIndirect(x8);
 
     B90:
-        if (x0 != 0) goto B92;
+        if (x0 != 0) goto B104;
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
 
-    B92:
+    B104:
         UnresolvedCall();
 
-    B93:
+    B105:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -517,7 +511,7 @@ class MysekaiAfterEditNPCUtility
 
     private static IEnumerable<NPCAvatarPresenter> LotteryAfterEditReactionCharacters(MysekaiSiteType siteType)
     {
-        // Generated implementations: 2, 264 bytes total.
+        // Generated implementations: 2, 240 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -554,8 +548,12 @@ class MysekaiAfterEditNPCUtility
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B23;
-        if (w8 == 0) goto B21;
-        if (w8 == 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
 
     B10:
         // fcmp s0, s1
@@ -591,21 +589,13 @@ class MysekaiAfterEditNPCUtility
         if ((w8 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B21:
-        UnresolvedCall();
-        if (w8 != 0) goto B10;
-
-    B22:
-        UnresolvedCall();
-        goto B10;
-
     B23:
         UnresolvedCall();
     }
 
     private static MasterMysekaiCharacterTalk LotteryHighPriorityReactionTalk(FixtureController[] updateFixtures)
     {
-        // Generated implementations: 2, 248 bytes total.
+        // Generated implementations: 2, 220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -634,22 +624,24 @@ class MysekaiAfterEditNPCUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B49;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B69;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B71;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B69:
         UnresolvedCall();
-        goto B11;
+        CallIndirect(x9);
+        if (x0 != 0) goto B12;
+        goto B46;
 
-    B10:
-
-    B11:
-        CallIndirect(x8);
+    B71:
+        CallIndirect(x9);
         if (x0 == 0) goto B46;
+
+    B12:
         goto B14;
 
     B13:
@@ -753,27 +745,27 @@ class MysekaiAfterEditNPCUtility
         UnresolvedCall();
 
     B52:
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
 
-    B63:
+    B72:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B67;
+        if (ArmCondition.NE) goto B74;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B37;
         goto B44;
 
-    B67:
+    B74:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -781,21 +773,21 @@ class MysekaiAfterEditNPCUtility
 
     public static UniTask OnEdit(UserMysekaiHousingEditLayoutResponse response, FixtureController[] updateFixtures, MysekaiSiteType editedSiteType, CancellationToken ct)
     {
-        // Async MoveNext: 2256 bytes, 143 blocks, 61 conditional branches.
+        // Async MoveNext: 2080 bytes, 125 blocks, 49 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
+        // Async call: Sekai.Mysekai.MysekaiAfterEditNPCUtility.CanUpdateObjectiveInTutorial x1
         // Async call: Sekai.Mysekai.MysekaiAfterEditNPCUtility.ExecuteAfterEditNPCAction x1
         // Async call: Sekai.Mysekai.MysekaiTalkDataStore.UpdateForTutorialTalkList x1
         // Async call: Sekai.Mysekai.MysekaiTalkDataStore.UpdateTalkList x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateObjective x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TalkData x3
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 2376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2200 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

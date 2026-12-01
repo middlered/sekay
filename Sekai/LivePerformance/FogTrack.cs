@@ -22,7 +22,7 @@ class FogTrack
 
     public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -36,24 +36,24 @@ class FogTrack
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B63:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B51;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B65;
 
     B5:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B8;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B65:
         UnresolvedCall();
-        goto B9;
+        goto B66;
 
     B8:
 
-    B9:
-        CallIndirect(x8);
+    B66:
+        CallIndirect(x9);
 
     B10:
         if (x22 == 0) goto B48;
@@ -129,23 +129,23 @@ class FogTrack
         if ((w0 & (1UL << 0)) == 0) goto B43;
         if (x19 == 0) goto B51;
         UnresolvedCall();
-        if (w8 != 0) goto B46;
+        if (w9 != 0) goto B46;
 
-    B42:
+    B68:
         UnresolvedCall();
-        goto B47;
+        goto B70;
 
     B43:
-        if (w8 != 0) goto B45;
+        if (w8 != 0) goto B69;
         UnresolvedCall();
 
-    B45:
+    B69:
         UnityEngine.Debug.LogError(/* … */);
-        if (w8 == 0) goto B42;
+        if (w9 == 0) goto B68;
 
     B46:
 
-    B47:
+    B70:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
 
@@ -163,20 +163,20 @@ class FogTrack
 
     B52:
         UnresolvedCall();
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
 
-    B56:
+    B71:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B60;
+        if (ArmCondition.NE) goto B73;
         UnresolvedCall();
         UnresolvedCall();
         if (x23 != 0) goto B27;
         goto B34;
 
-    B60:
+    B73:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

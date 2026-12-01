@@ -226,7 +226,7 @@ class ScenarioPostProcessRenderPass
 
     B2:
         if (x22 != 0) goto B6;
-        goto B11;
+        goto B9;
 
     B4:
         UnresolvedCall();
@@ -237,25 +237,25 @@ class ScenarioPostProcessRenderPass
 
     B5:
         UnresolvedCall();
-        if (x22 == 0) goto B11;
+        if (x22 == 0) goto B9;
 
     B6:
         UnityEngine.Material.SetVector(/* … */);
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         UnityEngine.Material.SetVector(/* … */);
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         UnityEngine.Material.SetFloat(/* … */);
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         Rendering.ScenarioPostProcessRenderPass.AllocTempHandleIfNeeded(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B10:
+    B13:
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
         return;
 
-    B11:
+    B9:
         UnresolvedCall();
     }
 

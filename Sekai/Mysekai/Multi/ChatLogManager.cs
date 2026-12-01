@@ -133,14 +133,12 @@ class ChatLogManager
         if (x8 == 0) goto B17;
         if (x21 == 0) goto B17;
         UnresolvedCall();
-        // cmp w22, w19
         if (ArmCondition.LE) goto B16;
 
-    B15:
+    B20:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
-        // cmp w19, w22
-        if (ArmCondition.NE) goto B15;
+        if (ArmCondition.NE) goto B20;
 
     B16:
         return Result();

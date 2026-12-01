@@ -141,7 +141,7 @@ class CharacterInformationExMissionRewardPage
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B16;
+        if (x8 == 0) goto B27;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B21;
@@ -152,20 +152,20 @@ class CharacterInformationExMissionRewardPage
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B9:
-        if (x24 != 0) goto B13;
-        if (w9 != 0) goto B12;
+    B23:
+        if (x1 != 0) goto B26;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B12:
+    B25:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B26:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B20;
@@ -175,14 +175,14 @@ class CharacterInformationExMissionRewardPage
         CharacterInformationExMissionRewardPage.CreateRewardCells(/* … */);
         goto B19;
 
-    B16:
+    B27:
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B18:
+    B29:
         UnityEngine.Debug.LogError(/* … */);
 
     B19:
@@ -220,7 +220,7 @@ class CharacterInformationExMissionRewardPage
         UnresolvedCall();
         if (w8 == 0) goto B8;
         System.Enum.IsDefined(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B17;
 
     B6:
         if (x0 != 0) goto B12;
@@ -231,13 +231,13 @@ class CharacterInformationExMissionRewardPage
         System.Enum.IsDefined(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
 
-    B9:
+    B17:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B11:
+    B19:
         UnityEngine.Debug.LogError(/* … */);
         if (x0 == 0) goto B16;
 
@@ -284,8 +284,8 @@ class CharacterInformationExMissionRewardPage
         // cmp w20, #1
         if (ArmCondition.LT) goto B11;
         if (x21 == 0) goto B22;
-        // cmp w20, #2
-        if (ArmCondition.HS) goto B12;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B12;
         goto B15;
 
     B11:

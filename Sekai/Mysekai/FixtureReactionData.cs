@@ -64,12 +64,12 @@ class FixtureReactionData
         if ((w0 & (1UL << 0)) == 0) goto B24;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -90,7 +90,7 @@ class FixtureReactionData
         if (x8 == 0) goto B27;
         // cmp w9, w8
         if (ArmCondition.GE) goto B5;
-        if (x23 != 0) goto B21;
+        if (x22 != 0) goto B21;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();

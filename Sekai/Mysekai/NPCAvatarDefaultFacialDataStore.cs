@@ -5,12 +5,12 @@ class NPCAvatarDefaultFacialDataStore
 {
     static NPCAvatarDefaultFacialDataStore()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         TailCall(Unresolved);
     }
@@ -33,28 +33,27 @@ class NPCAvatarDefaultFacialDataStore
         if (x21 == 0) goto B12;
         if (w8 == 0) goto B8;
         Mysekai.NPCAvatarDefaultFacialDataStore.GetAll(/* … */);
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B15;
 
-    B5:
+    B13:
         // cmp w9, w8
-        if (ArmCondition.LT) goto B10;
-        if ((w8 & (1UL << 31)) != 0) goto B10;
+        if (ArmCondition.LT) goto B16;
+        if ((w8 & (1UL << 31)) != 0) goto B16;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        return Result();
+        TailCall(ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>);
 
     B8:
         UnresolvedCall();
         Mysekai.NPCAvatarDefaultFacialDataStore.GetAll(/* … */);
-        if (x0 != 0) goto B5;
+        if (x0 != 0) goto B13;
 
-    B9:
-        goto B11;
+    B15:
+        goto B17;
 
-    B10:
+    B16:
 
-    B11:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         return Result();
@@ -106,8 +105,7 @@ class NPCAvatarDefaultFacialDataStore
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B26;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
-        goto B21;
+        TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find);
 
     B13:
         UnresolvedCall();
@@ -125,13 +123,11 @@ class NPCAvatarDefaultFacialDataStore
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B20:
+    B28:
         CP.LogUtility.LogError(/* … */);
-
-    B21:
         return Result();
 
     B22:

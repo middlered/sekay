@@ -15,7 +15,7 @@ class CharacterSpawnBehaviour
 
     public void SpawnCharacter()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -56,7 +56,8 @@ class CharacterSpawnBehaviour
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B25;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
         // fcmp s8, #0.0
         if (ArmCondition.LE) goto B22;
         UnresolvedCall();

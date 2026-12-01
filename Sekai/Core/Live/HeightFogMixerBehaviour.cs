@@ -35,7 +35,7 @@ class HeightFogMixerBehaviour
 
     public void Initialize(HeightFogTrack track, IHeightFogController heightFogControllerController, TimelineClip[] clips, PlayableDirector director)
     {
-        // Generated implementations: 13, 364 bytes total.
+        // Generated implementations: 13, 312 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -95,7 +95,7 @@ class HeightFogMixerBehaviour
         UnresolvedCall();
 
     B12:
-        if (x23 != 0) goto B16;
+        if (x23 != 0) goto B91;
         if (w9 != 0) goto B15;
         UnresolvedCall();
 
@@ -104,7 +104,7 @@ class HeightFogMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B91:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B18;
@@ -143,7 +143,7 @@ class HeightFogMixerBehaviour
         UnresolvedCall();
 
     B30:
-        if (x23 != 0) goto B34;
+        if (x23 != 0) goto B92;
         if (w9 != 0) goto B33;
         UnresolvedCall();
 
@@ -152,16 +152,16 @@ class HeightFogMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B34:
+    B92:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B37;
-        if (x23 != 0) goto B41;
+        if (x23 != 0) goto B93;
         goto B38;
 
     B37:
         UnresolvedCall();
-        if (x23 != 0) goto B41;
+        if (x23 != 0) goto B93;
 
     B38:
         if (w9 != 0) goto B40;
@@ -172,14 +172,14 @@ class HeightFogMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B41:
+    B93:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B43;
         UnresolvedCall();
 
     B43:
-        if (x23 != 0) goto B47;
+        if (x23 != 0) goto B94;
         if (w9 != 0) goto B46;
         UnresolvedCall();
 
@@ -188,16 +188,16 @@ class HeightFogMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B47:
+    B94:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B50;
-        if (x23 != 0) goto B54;
+        if (x23 != 0) goto B95;
         goto B51;
 
     B50:
         UnresolvedCall();
-        if (x23 != 0) goto B54;
+        if (x23 != 0) goto B95;
 
     B51:
         if (w9 != 0) goto B53;
@@ -208,16 +208,16 @@ class HeightFogMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B54:
+    B95:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B57;
-        if (x23 != 0) goto B61;
+        if (x23 != 0) goto B96;
         goto B58;
 
     B57:
         UnresolvedCall();
-        if (x23 != 0) goto B61;
+        if (x23 != 0) goto B96;
 
     B58:
         if (w9 != 0) goto B60;
@@ -228,16 +228,16 @@ class HeightFogMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B61:
+    B96:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B64;
-        if (x25 != 0) goto B68;
+        if (x25 != 0) goto B97;
         goto B65;
 
     B64:
         UnresolvedCall();
-        if (x25 != 0) goto B68;
+        if (x25 != 0) goto B97;
 
     B65:
         if (w9 != 0) goto B67;
@@ -248,16 +248,16 @@ class HeightFogMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B68:
+    B97:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B71;
-        if (x26 != 0) goto B75;
+        if (x26 != 0) goto B98;
         goto B72;
 
     B71:
         UnresolvedCall();
-        if (x26 != 0) goto B75;
+        if (x26 != 0) goto B98;
 
     B72:
         if (w9 != 0) goto B74;
@@ -268,7 +268,7 @@ class HeightFogMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B75:
+    B98:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B78;

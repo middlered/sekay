@@ -123,7 +123,7 @@ class SetupCameraUtility
 
     public static void SetupCameraOffset(MusicVideoCameraModel cameraModel, MusicVideoCharacterModel characterModel)
     {
-        // Generated implementations: 3, 64 bytes total.
+        // Generated implementations: 3, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -138,11 +138,35 @@ class SetupCameraUtility
     B2:
         if (x19 == 0) goto B41;
         if (x21 == 0) goto B41;
-        if (w8 != 0) goto B6;
+        if (w8 == 0) goto B46;
+        if (x22 != 0) goto B50;
+        goto B47;
+
+    B46:
+        UnresolvedCall();
+        if (x22 != 0) goto B50;
+
+    B47:
+        if (w9 != 0) goto B49;
         UnresolvedCall();
 
-    B6:
-        if (x22 != 0) goto B10;
+    B49:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B50:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B53;
+        if (x23 != 0) goto B10;
+        goto B7;
+
+    B53:
+        UnresolvedCall();
+        if (x23 != 0) goto B10;
+
+    B7:
         if (w9 != 0) goto B9;
         UnresolvedCall();
 
@@ -155,12 +179,12 @@ class SetupCameraUtility
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B13;
-        if (x23 != 0) goto B17;
+        if (x23 != 0) goto B54;
         goto B14;
 
     B13:
         UnresolvedCall();
-        if (x23 != 0) goto B17;
+        if (x23 != 0) goto B54;
 
     B14:
         if (w9 != 0) goto B16;
@@ -171,27 +195,7 @@ class SetupCameraUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B20;
-        if (x23 != 0) goto B24;
-        goto B21;
-
-    B20:
-        UnresolvedCall();
-        if (x23 != 0) goto B24;
-
-    B21:
-        if (w9 != 0) goto B23;
-        UnresolvedCall();
-
-    B23:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B24:
+    B54:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B42;
@@ -321,10 +325,10 @@ class SetupCameraUtility
         LayerID.GetMVMainCameraLayerMask(/* … */);
         if (x20 == 0) goto B32;
         UnityEngine.Camera.set_cullingMask(/* … */);
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B27:
+    B36:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();

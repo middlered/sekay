@@ -5,12 +5,12 @@ class NPCAvatarEyeDataStore
 {
     static NPCAvatarEyeDataStore()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         TailCall(Unresolved);
     }
@@ -28,8 +28,7 @@ class NPCAvatarEyeDataStore
         // cmp w8, w20
         if (ArmCondition.LT) goto B9;
         if ((w20 & (1UL << 31)) != 0) goto B9;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        return Result();
+        TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item);
 
     B6:
         UnresolvedCall();
@@ -95,7 +94,7 @@ class NPCAvatarEyeDataStore
 
     B10:
         System.String.op_Equality(/* … */);
-        if (w0 != 0) goto B22;
+        if (w0 != 0) goto B31;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
@@ -103,8 +102,7 @@ class NPCAvatarEyeDataStore
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B28;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
-        goto B23;
+        TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find);
 
     B14:
         System.String.Concat(/* … */);
@@ -127,9 +125,7 @@ class NPCAvatarEyeDataStore
     B21:
         CP.LogUtility.LogError(/* … */);
 
-    B22:
-
-    B23:
+    B31:
         return Result();
 
     B24:
@@ -300,22 +296,18 @@ class NPCAvatarEyeDataStore
 
     public static UniTask<NPCAvatarEyeData> get_DefaultPattern()
     {
-        // Generated implementations: 1, 256 bytes total.
+        // Generated implementations: 1, 232 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
 
     B2:
         if (x20 == 0) goto B8;
 
-    B3:
-        if (w8 != 0) goto B5;
+    B13:
+        if (w8 == 0) goto B15;
 
-    B4:
-        UnresolvedCall();
-
-    B5:
-        Cysharp.Threading.Tasks.UniTask.Create<__Il2CppFullySharedGenericType>(/* … */);
-        return Result();
+    B14:
+        TailCall(Cysharp.Threading.Tasks.UniTask.Create<__Il2CppFullySharedGenericType>);
 
     B6:
         UnresolvedCall();
@@ -327,7 +319,7 @@ class NPCAvatarEyeDataStore
 
     B7:
         UnresolvedCall();
-        if (x20 != 0) goto B3;
+        if (x20 != 0) goto B13;
 
     B8:
         if (w9 != 0) goto B10;
@@ -337,8 +329,11 @@ class NPCAvatarEyeDataStore
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B5;
-        goto B4;
+        if (w8 != 0) goto B14;
+
+    B15:
+        UnresolvedCall();
+        goto B14;
     }
 
     // Generated implementations without a unique parent method: 4.

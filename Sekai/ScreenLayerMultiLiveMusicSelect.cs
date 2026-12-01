@@ -173,7 +173,7 @@ class ScreenLayerMultiLiveMusicSelect
 
     private int[] GetReleasedMusicIds()
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -288,12 +288,12 @@ class ScreenLayerMultiLiveMusicSelect
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -317,20 +317,20 @@ class ScreenLayerMultiLiveMusicSelect
 
     B17:
         UnresolvedCall();
-        goto B20;
-        goto B20;
-        goto B20;
+        goto B25;
+        goto B25;
+        goto B25;
 
-    B20:
+    B25:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();
 
-    B23:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -539,24 +539,24 @@ class ScreenLayerMultiLiveMusicSelect
         ScreenManager.GetNextUIScreenType(/* … */);
         CallIndirect(x9);
         // cmp w20, w0
-        if (ArmCondition.NE) goto B13;
-        if (x8 == 0) goto B13;
-        if (x9 == 0) goto B13;
+        if (ArmCondition.NE) goto B21;
+        if (x8 == 0) goto B21;
+        if (x9 == 0) goto B21;
         if (x0 == 0) goto B17;
         _ = MasterMusicVocalModel.AssetBundleName;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B11:
+    B20:
         AssetBundleNames.GetMusicShortName(/* … */);
         if (x19 == 0) goto B17;
         TailCall(Sekai.OutGameBGMController.UnloadAll);
 
-    B13:
-        if (w8 != 0) goto B15;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B15:
+    B22:
         if (x0 == 0) goto B17;
         TailCall(Sekai.OutGameController.PlayBgm);
 
@@ -1064,14 +1064,14 @@ class ScreenLayerMultiLiveMusicSelect
     private void SetupMatchingController()
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B17;
 
-    B2:
+    B16:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B7;
 
     B3:
-        if (x0 != 0) goto B8;
+        if (x0 != 0) goto B18;
         goto B15;
 
     B5:
@@ -1084,9 +1084,9 @@ class ScreenLayerMultiLiveMusicSelect
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B16;
 
-    B6:
+    B17:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B3;
@@ -1096,15 +1096,15 @@ class ScreenLayerMultiLiveMusicSelect
         UnresolvedCall();
         if (x0 == 0) goto B15;
 
-    B8:
+    B18:
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B15;
+        if (x20 == 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B15;
+        if (x20 == 0) goto B15;
         UnresolvedCall();
         if (x0 == 0) goto B15;
         _ = MultiLive.MultiLiveRoomMatchingController.RoomAdapter;
@@ -1303,7 +1303,7 @@ class ScreenLayerMultiLiveMusicSelect
     protected override void UpdateMusicDisplayCellData(CategoryTabType categoryTabType, MusicSelectSortFilterData sortFilterData)
     {
         // Generated implementations: 1, 172 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1311,12 +1311,12 @@ class ScreenLayerMultiLiveMusicSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         ScreenLayerMusicSelectBase.UpdateMusicDisplayCellData(/* … */);
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         _ = MultiLive.MultiLiveRoomBase.IsCustomRoom;
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B15;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B10;
@@ -1330,7 +1330,7 @@ class ScreenLayerMultiLiveMusicSelect
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
 
-    B9:
+    B15:
         return;
 
     B10:

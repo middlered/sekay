@@ -18,7 +18,7 @@ class CraftContentListSelector
 
     protected override void PreInitializeContentList(ContentListBase contentList)
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -113,7 +113,7 @@ class CraftContentListSelector
 
     public override void Setup(ContentListType[] tabGroupTypes, Action<ContentListBase, object, int> selectContent, bool isCalcColumnCount = true, Action onSelectNull, Action onSelectGenreTab)
     {
-        // Generated implementations: 1, 196 bytes total.
+        // Generated implementations: 1, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -145,17 +145,16 @@ class CraftContentListSelector
         if (x0 == 0) goto B41;
         MasterDataManager.GetMysekaiBlueprintsTermInSession(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
-        goto B14;
+        if ((w0 & (1UL << 0)) == 0) goto B43;
+        goto B45;
 
-    B11:
-        if (w8 != 0) goto B13;
+    B43:
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
-    B13:
-        // cmp w8, #0
+    B44:
 
-    B14:
+    B45:
         Extensions.IReadOnlyListExtensions.IndexOf<__Il2CppFullySharedGenericType>(/* … */);
         // cmn w0, #1
         if (ArmCondition.EQ) goto B40;
@@ -166,27 +165,25 @@ class CraftContentListSelector
         if (x0 == 0) goto B41;
         UI.UIPartsSelectorCellBase<object>.SetActive(/* … */);
         Mysekai.ContentList.CraftContentListSelector.ShowLimitedCraftBadgeIfNeeded(/* … */);
-        if (w8 == 0) goto B25;
-
-    B20:
-
-    B21:
-        if (ArmCondition.LT) goto B40;
-        if (w11 == 0) goto B30;
-        if (x9 == 0) goto B41;
-        // cmp w11, w10
-        // ccmp w11, w8, #4, ne
-        goto B31;
-
-    B25:
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         if (x0 == 0) goto B41;
         // cmp w8, w10
         if (ArmCondition.NE) goto B21;
         UI.UIPartsTabGroup.SetSelectedIndex(/* … */);
         if (x8 == 0) goto B41;
-        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B48;
         CallIndirect(x9);
-        goto B20;
+
+    B48:
+
+    B21:
+        if (ArmCondition.LT) goto B40;
+        // cmp w11, #1
+        if (ArmCondition.NE) goto B30;
+        if (x9 == 0) goto B41;
+        // cmp w11, w10
+        // ccmp w11, w8, #4, ne
+        goto B31;
 
     B30:
         if (x9 == 0) goto B41;

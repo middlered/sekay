@@ -65,25 +65,25 @@ class ScreenLayerMultiLiveFinalConfirmation
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B11;
-        if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
+        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         MasterDataManager.GetMasterMusicAll(/* … */);
         UnresolvedCall();
         CallConstructor<MasterMusicAllModel>(/* … */);
-        if (x8 == 0) goto B11;
-        if (x21 == 0) goto B11;
-        if (w8 != 0) goto B10;
+        if (x8 == 0) goto B9;
+        if (x19 == 0) goto B9;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B10:
+    B14:
         MusicUtility.GetMultiLiveAvailableDifficulty(/* … */);
         return;
 
-    B11:
+    B9:
         UnresolvedCall();
     }
 
@@ -240,12 +240,12 @@ class ScreenLayerMultiLiveFinalConfirmation
 
     B20:
         SpecialSeasonUtility.GetAprilFoolVocalId(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B98;
         UnresolvedCall();
 
-    B22:
+    B98:
         UnresolvedCall();
-        if (w8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
         if (w8 != 0) goto B25;
         UnresolvedCall();
 
@@ -258,18 +258,18 @@ class ScreenLayerMultiLiveFinalConfirmation
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B34;
         UnresolvedCall();
-        if (w8 != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
     B29:
         if (x8 == 0) goto B53;
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B100;
         UnresolvedCall();
 
-    B32:
+    B100:
         AssetBundleNames.GetMusicShortName(/* … */);
         AssetBundleNames.GetMusicShortFileName(/* … */);
-        if (x24 == 0) goto B54;
+        if (x23 == 0) goto B54;
         OutGameBGMController.LoadAndPlayAsync(/* … */);
 
     B34:
@@ -439,14 +439,14 @@ class ScreenLayerMultiLiveFinalConfirmation
         if (x0 == 0) goto B12;
         MasterDataManager.GetMasterMusicAll(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B12;
@@ -481,8 +481,7 @@ class ScreenLayerMultiLiveFinalConfirmation
 
     B6:
         if (x8 == 0) goto B23;
-        if (w8 == 0) goto B9;
-        return;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B9:
         if (x8 == 0) goto B23;
@@ -497,7 +496,7 @@ class ScreenLayerMultiLiveFinalConfirmation
         _ = MultiLive.MultiLiveRoomMatchingController.MyPlayerStatusHandler;
         if (x0 == 0) goto B23;
         MultiLive.MyPlayerStatusHandler.SetPlayerStatusToSelectDifficulty(/* … */);
-        goto B22;
+        goto B25;
 
     B17:
         if (x0 == 0) goto B23;
@@ -507,8 +506,10 @@ class ScreenLayerMultiLiveFinalConfirmation
         if (x0 == 0) goto B23;
         MultiLive.MyPlayerStatusHandler.SetPlayerStatusToReadyToLive(/* … */);
 
-    B22:
+    B25:
         ScreenLayerMultiLiveFinalConfirmation.UpdatePrepareDisplay(/* … */);
+
+    B8:
         return;
 
     B23:
@@ -626,7 +627,7 @@ class ScreenLayerMultiLiveFinalConfirmation
 
     protected override void OnExited()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
         ScreenLayerMultiLiveFinalConfirmation.SaveSelectedConfig(/* … */);
         if (w8 == 0) goto B10;
 
@@ -638,7 +639,7 @@ class ScreenLayerMultiLiveFinalConfirmation
         ScreenManager.GetNextUIScreenType(/* … */);
         // cmp w0, #0x30
         if (ArmCondition.EQ) goto B8;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -648,7 +649,7 @@ class ScreenLayerMultiLiveFinalConfirmation
     B8:
         return;
 
-    B9:
+    B24:
         UnresolvedCall();
         ScreenLayerMultiLiveFinalConfirmation.SaveSelectedConfig(/* … */);
         if (w8 != 0) goto B2;
@@ -866,6 +867,25 @@ class ScreenLayerMultiLiveFinalConfirmation
         if (x21 == 0) goto B24;
         goto B10;
 
+    B28:
+        if (x8 == 0) goto B26;
+        // cmp w21, w9
+        if (ArmCondition.HS) goto B27;
+        if (x8 == 0) goto B26;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B26;
+        if (x8 == 0) goto B26;
+
+    B24:
+        // cmp w21, w8
+        if (ArmCondition.LT) goto B28;
+
+    B25:
+        return;
+
+    B31:
+        MultiLiveFinalConfirmationPlayerCell.Setup(/* … */);
+
     B9:
         if (x8 == 0) goto B26;
 
@@ -883,25 +903,7 @@ class ScreenLayerMultiLiveFinalConfirmation
         if (x8 == 0) goto B26;
         // cmp w24, w9
         if (ArmCondition.HS) goto B27;
-        if (x0 == 0) goto B26;
-        MultiLiveFinalConfirmationPlayerCell.Setup(/* … */);
-        goto B9;
-
-    B19:
-        if (x8 == 0) goto B26;
-        // cmp w21, w9
-        if (ArmCondition.HS) goto B27;
-        if (x8 == 0) goto B26;
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B26;
-        if (x8 == 0) goto B26;
-
-    B24:
-        // cmp w21, w8
-        if (ArmCondition.LT) goto B19;
-
-    B25:
-        return;
+        if (x0 != 0) goto B31;
 
     B26:
         UnresolvedCall();
@@ -989,10 +991,10 @@ class ScreenLayerMultiLiveFinalConfirmation
         UnresolvedCall();
 
     B25:
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B27:
+    B34:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -1058,7 +1060,7 @@ class ScreenLayerMultiLiveFinalConfirmation
 
     private void OnReadyFinalAll()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1067,13 +1069,8 @@ class ScreenLayerMultiLiveFinalConfirmation
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B16:
-        return;
-
-    B4:
+    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         ScreenLayerMultiLiveFinalConfirmation.CloseDialog(/* … */);
         if (x0 == 0) goto B27;
         UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
@@ -1095,10 +1092,15 @@ class ScreenLayerMultiLiveFinalConfirmation
         if ((w0 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B23;
-        UnresolvedCall();
+        if (w8 == 0) goto B31;
+        MusicUtility.CheckLimitedTimeMusicExpiredAndShowDialog(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B24;
 
-    B23:
+    B16:
+        return;
+
+    B31:
+        UnresolvedCall();
         MusicUtility.CheckLimitedTimeMusicExpiredAndShowDialog(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
 
@@ -1397,19 +1399,19 @@ class ScreenLayerMultiLiveFinalConfirmation
         _ = MultiLive.MultiLiveRoomMatchingController.RoomAdapter;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x22 == 0) goto B21;
         UnresolvedCall();
         if (x0 == 0) goto B21;
         _ = MultiLive.MultiLiveRoomMatchingController.RoomAdapter;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x22 == 0) goto B21;
         UnresolvedCall();
         if (x0 == 0) goto B21;
         _ = MultiLive.MultiLiveRoomMatchingController.RoomAdapter;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B21;
+        if (x21 == 0) goto B21;
         TailCall(Unresolved);
 
     B21:
@@ -1480,34 +1482,36 @@ class ScreenLayerMultiLiveFinalConfirmation
         if ((w0 & (1UL << 0)) != 0) goto B19;
 
     B6:
-        if (x8 == 0) goto B77;
+        if (x8 == 0) goto B78;
         if (x8 == 0) goto B19;
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         MasterDataManager.GetMasterMusicAll(/* … */);
         UnresolvedCall();
         CallConstructor<MasterMusicAllModel>(/* … */);
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
-        if (x8 == 0) goto B77;
-        if (x0 == 0) goto B77;
+        if (x8 == 0) goto B78;
+        if (x0 == 0) goto B78;
         MultiLive.MultiLiveRoomBase.GetPartyMembers(/* … */);
         ScreenLayerMultiLiveFinalConfirmation.SetPartyInfo(/* … */);
         ScreenLayerMultiLiveFinalConfirmation.UpdateStampPoint(/* … */);
-        if (x8 == 0) goto B77;
+        if (x8 == 0) goto B78;
 
     B15:
         // cmp w21, w9
         if (ArmCondition.GE) goto B21;
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         MultiLiveFinalConfirmationPlayerCell.SetPreparingReferenceTween(/* … */);
         if (x8 != 0) goto B15;
-        goto B77;
+
+    B78:
+        UnresolvedCall();
 
     B19:
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1517,64 +1521,64 @@ class ScreenLayerMultiLiveFinalConfirmation
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         MusicSettingDataList.LoadFromStorage(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B77;
-        if (x0 == 0) goto B77;
+        if (x8 == 0) goto B78;
+        if (x0 == 0) goto B78;
         _ = MultiLive.MultiLiveRoomBase.IsPrivateRoom;
-        if (x21 == 0) goto B77;
+        if (x21 == 0) goto B78;
         // cmp w0, #0
         _ = ApplicationLocalSettings.DefaultMusicType;
         UnresolvedCall();
         CallConstructor<MusicViewDataBase>(/* … */);
         UnresolvedCall();
         ScreenLayerMultiLiveFinalConfirmation.FirstSelectFromSaveDataDifficulty(/* … */);
-        if (x8 == 0) goto B77;
-        if (x0 == 0) goto B77;
+        if (x8 == 0) goto B78;
+        if (x0 == 0) goto B78;
         _ = MultiLive.MultiLiveRoomBase.IsCustomRoom;
         if (w0 == 0) goto B44;
-        if (x8 == 0) goto B77;
-        if (x0 == 0) goto B77;
+        if (x8 == 0) goto B78;
+        if (x0 == 0) goto B78;
         _ = MultiLive.MultiLiveRoomBase.MusicDifficultyTypes;
-        if (x8 == 0) goto B77;
-        if (x8 == 0) goto B77;
+        if (x8 == 0) goto B78;
+        if (x8 == 0) goto B78;
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B35;
-        if (x8 == 0) goto B77;
-        if (x9 == 0) goto B77;
+        if (x8 == 0) goto B78;
+        if (x9 == 0) goto B78;
         goto B39;
 
     B35:
-        if (x8 == 0) goto B77;
-        if (x0 == 0) goto B77;
+        if (x8 == 0) goto B78;
+        if (x0 == 0) goto B78;
         _ = MultiLive.MultiLiveRoomBase.MusicDifficultyTypes;
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B77;
+        if (x8 == 0) goto B78;
 
     B39:
-        if (x8 == 0) goto B77;
-        if (x8 == 0) goto B77;
-        if (x0 == 0) goto B77;
+        if (x8 == 0) goto B78;
+        if (x8 == 0) goto B78;
+        if (x0 == 0) goto B78;
         _ = MultiLive.MultiLiveRoomBase.MusicDifficultyTypes;
-        if (x22 == 0) goto B77;
+        if (x21 == 0) goto B78;
         UnresolvedCall();
 
     B44:
-        if (x20 == 0) goto B77;
+        if (x20 == 0) goto B78;
         _ = MasterMusicAllModel.Id;
-        if (x8 == 0) goto B77;
-        if (x0 == 0) goto B77;
+        if (x8 == 0) goto B78;
+        if (x0 == 0) goto B78;
         _ = MasterMusicVocalModel.Id;
-        if (x8 == 0) goto B77;
-        if (x8 == 0) goto B77;
-        if (x22 == 0) goto B77;
+        if (x8 == 0) goto B78;
+        if (x8 == 0) goto B78;
+        if (x21 == 0) goto B78;
         ScreenLayerMultiLiveCellPhone.SetupFinalConfirm(/* … */);
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         OriginalMemberButton.RemoveIcon(/* … */);
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         UnityEngine.GameObject.SetActive(/* … */);
         ApplicationLocalSettings.LoadFromStorage(/* … */);
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         _ = ApplicationLocalSettings.DefaultMusicType;
         if (w8 != 0) goto B56;
         UnresolvedCall();
@@ -1582,29 +1586,29 @@ class ScreenLayerMultiLiveFinalConfirmation
     B56:
         MusicUtility.TryGetMusicVideoCharactersFrom(/* … */);
         if (w8 == 0) goto B59;
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         OriginalMemberButton.SetIcon(/* … */);
         goto B62;
 
     B59:
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         UnityEngine.GameObject.SetActive(/* … */);
 
     B62:
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         _ = UnityEngine.GameObject.activeSelf;
         if (w0 == 0) goto B67;
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         OriginalMemberButton.set_IsCheckOn(/* … */);
 
     B67:
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         LiveModeButton.SetupLiveMode(/* … */);
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         _ = CheerfulCarnival.MultiplayControllerBase<object>.InRoom;
         if (w0 == 0) goto B71;
         Multiplay.MultiLiveUtility.GetCurrentMusicBundleName(/* … */);
@@ -1612,21 +1616,18 @@ class ScreenLayerMultiLiveFinalConfirmation
 
     B71:
         ScreenLayerMultiLiveFinalConfirmation.UpdatePrepareDisplay(/* … */);
-        if (x19 == 0) goto B77;
+        if (x19 == 0) goto B78;
         // cmp w8, #1
         if (ArmCondition.LT) goto B76;
 
     B74:
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         // cmp w20, w8
         if (ArmCondition.LT) goto B74;
 
     B76:
         return;
-
-    B77:
-        UnresolvedCall();
     }
 
     private void ShowChangeVocalDialog()
@@ -1645,14 +1646,14 @@ class ScreenLayerMultiLiveFinalConfirmation
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B7:
+    B13:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B12;
@@ -1696,7 +1697,7 @@ class ScreenLayerMultiLiveFinalConfirmation
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B13;
@@ -1714,7 +1715,7 @@ class ScreenLayerMultiLiveFinalConfirmation
 
     private void TransitionLoading()
     {
-        // Async MoveNext: 2616 bytes, 201 blocks, 67 conditional branches.
+        // Async MoveNext: 2568 bytes, 198 blocks, 64 conditional branches.
         // Async call: CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: CP.SystemUtility.DelayCall x1
@@ -1747,11 +1748,11 @@ class ScreenLayerMultiLiveFinalConfirmation
         // Async call: System.Enum.ToString x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.get_activeSelf x1
-        // Generated implementations: 2, 2628 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2580 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1810,12 +1811,12 @@ class ScreenLayerMultiLiveFinalConfirmation
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1854,22 +1855,22 @@ class ScreenLayerMultiLiveFinalConfirmation
 
     B22:
         UnresolvedCall();
-        goto B27;
-        goto B27;
-        goto B27;
-        goto B27;
-        goto B27;
+        goto B32;
+        goto B32;
+        goto B32;
+        goto B32;
+        goto B32;
 
-    B27:
+    B32:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B30;
+        if (ArmCondition.NE) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B17;
         UnresolvedCall();
 
-    B30:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

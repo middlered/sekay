@@ -12,7 +12,7 @@ class CharaTicketExchangeConfirmDialog
     {
         if (x0 == 0) goto B2;
         CharaTicketExchangeBonusDetailPage.OnClose(/* … */);
-        TailCall(Sekai.DialogBase.Close);
+        TailJumpIndirect(x2);
 
     B2:
         UnresolvedCall();
@@ -73,9 +73,9 @@ class CharaTicketExchangeConfirmDialog
     private void ResizeWindowByNumOfPages(TicketExchangeCell.ViewData data)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B17;
 
-    B2:
+    B16:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B6;
         goto B8;
@@ -83,9 +83,9 @@ class CharaTicketExchangeConfirmDialog
     B4:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B16;
 
-    B5:
+    B17:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B8;
@@ -98,9 +98,10 @@ class CharaTicketExchangeConfirmDialog
     B8:
         if (x0 == 0) goto B15;
         _ = UnityEngine.RectTransform.sizeDelta;
-        if (w8 != 0) goto B12;
-        if (x19 == 0) goto B15;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if (x20 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
 
     B12:
         if (x0 == 0) goto B15;
@@ -118,7 +119,7 @@ class CharaTicketExchangeConfirmDialog
 
     public UniTask Setup(TicketExchangeCell.ViewData data, string iconName)
     {
-        // Async MoveNext: 1980 bytes, 153 blocks, 56 conditional branches.
+        // Async MoveNext: 1924 bytes, 150 blocks, 53 conditional branches.
         // Async call: Sekai.CharaTicketExchangeBonusDetailPage.Setup x1
         // Async call: Sekai.CharaTicketExchangeBonusDetailPage.SetupConfirmTextSize x1
         // Async call: Sekai.CharaTicketExchangeConfirmDialog.ResizeWindowByNumOfPages x1
@@ -137,11 +138,11 @@ class CharaTicketExchangeConfirmDialog
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.UI.Selectable.set_interactable x1
-        // Generated implementations: 2, 1992 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1936 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -210,7 +211,8 @@ class CharaTicketExchangeConfirmDialog
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B10;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B10;

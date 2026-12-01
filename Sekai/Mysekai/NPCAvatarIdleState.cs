@@ -19,7 +19,8 @@ class NPCAvatarIdleState
     protected override void OnEnter()
     {
         if (x8 == 0) goto B10;
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B10;
         Mysekai.NPCAvatarPresenter.Stop(/* … */);
         if (x0 == 0) goto B10;

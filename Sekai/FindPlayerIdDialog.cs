@@ -15,11 +15,12 @@ class FindPlayerIdDialog
 
     B2:
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B4;
+        if ((w0 & (1UL << 0)) == 0) goto B11;
         return Result();
 
-    B4:
-        if (w8 == 0) goto B9;
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
         if (x0 == 0) goto B10;
@@ -43,10 +44,10 @@ class FindPlayerIdDialog
         // Async call: Sekai.FriendUtility.FindIdAsync x1
         // Async call: Sekai.FriendUtility.ShowSimpleDialog x2
         // Generated implementations: 2, 1040 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -56,29 +57,26 @@ class FindPlayerIdDialog
 
     protected override void OnClickOK()
     {
-        if (w8 == 0) goto B2;
-
-    B1:
-        return;
-
-    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         if (x8 == 0) goto B10;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B1;
+        if ((w0 & (1UL << 0)) != 0) goto B13;
         if (x8 == 0) goto B10;
         System.Int64.TryParse(/* … */);
-        if (w0 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if (w0 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B8:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+
+    B13:
         return;
 
-    B9:
+    B14:
         FriendUtility.ShowSimpleDialog(/* … */);
         return;
 

@@ -33,14 +33,14 @@ class UserCardEpisode
         UnresolvedCall();
         if (x8 == 0) goto B13;
 
-    B9:
-        // cmp x9, x10
+    B16:
+        // cmp x22, x9
         if (ArmCondition.GE) goto B14;
-        if (x10 == 0) goto B13;
-        // cmp x9, x11
+        if (x9 == 0) goto B13;
+        // cmp x22, x10
         if (ArmCondition.HS) goto B15;
         UnresolvedCall();
-        if (x8 != 0) goto B9;
+        if (x8 != 0) goto B16;
 
     B13:
         UnresolvedCall();

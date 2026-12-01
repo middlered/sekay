@@ -17,41 +17,59 @@ class AvatarInfoData
     B2:
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B21;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B5:
+    B23:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        goto B7;
+
+    B25:
 
     B7:
         if (x19 == 0) goto B22;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B10:
+    B28:
         UnresolvedCall();
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        goto B31;
 
     B12:
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+
+    B13:
         UnresolvedCall();
 
-    B14:
+    B31:
         UnresolvedCall();
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        goto B34;
 
     B16:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+
+    B17:
         UnresolvedCall();
 
-    B18:
+    B34:
         UnresolvedCall();
-        if (w8 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B36;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        goto B20;
+
+    B36:
 
     B20:
 

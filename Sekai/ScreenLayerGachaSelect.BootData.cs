@@ -16,7 +16,7 @@ class ScreenLayerGachaSelect.BootData
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B17;
 
     B5:
         if (w8 != 0) goto B7;
@@ -31,8 +31,9 @@ class ScreenLayerGachaSelect.BootData
     B9:
         return Result();
 
-    B10:
-        if (w8 == 0) goto B13;
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x19 == 0) goto B16;
         goto B15;
 

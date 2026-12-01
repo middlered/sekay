@@ -5,10 +5,10 @@ class StorySelectableEventStory
 {
     private StorySelectableEventStory()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.StorySelectableBase<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -100,7 +100,7 @@ class StorySelectableEventStory
 
     public override List<StorySelectCell.ViewData> CreateStoryList()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -122,12 +122,12 @@ class StorySelectableEventStory
         if (x8 == 0) goto B65;
         if (x21 == 0) goto B58;
         if (w8 == 0) goto B7;
-        if (x22 != 0) goto B11;
+        if (x22 != 0) goto B105;
         goto B8;
 
     B7:
         UnresolvedCall();
-        if (x22 != 0) goto B11;
+        if (x22 != 0) goto B105;
 
     B8:
         if (w9 != 0) goto B10;
@@ -138,24 +138,24 @@ class StorySelectableEventStory
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B105:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B66;
-        if (x9 == 0) goto B16;
+        if (x9 == 0) goto B106;
 
     B14:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B106:
         UnresolvedCall();
-        goto B18;
+        goto B107;
 
     B17:
 
-    B18:
-        CallIndirect(x8);
+    B107:
+        CallIndirect(x9);
         if (x0 == 0) goto B59;
         goto B21;
 
@@ -195,7 +195,7 @@ class StorySelectableEventStory
 
     B35:
         CallIndirect(x8);
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B61;
         if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
@@ -203,12 +203,12 @@ class StorySelectableEventStory
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         // cmp w24, #1
         if (ArmCondition.NE) goto B41;
-        if (x0 == 0) goto B61;
+        if (x0 == 0) goto B62;
         UserDataManager.GetArchiveEventEpisodeStatusByEpisodeId(/* … */);
         goto B43;
 
     B41:
-        if (x0 == 0) goto B61;
+        if (x0 == 0) goto B62;
         UserDataManager.GetUserEventEpisodeStatus(/* … */);
 
     B43:

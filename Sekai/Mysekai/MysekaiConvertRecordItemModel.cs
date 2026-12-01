@@ -5,7 +5,7 @@ class MysekaiConvertRecordItemModel
 {
     public MysekaiConvertRecordItemModel(MasterMysekaiConvertItem masterMysekaiConvertItem, MasterMysekaiConvertItemObtainMysekaiMusicRecord masterMysekaiConvertItemObtainMysekaiMusicRecord, int choiceId = 0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15,14 +15,18 @@ class MysekaiConvertRecordItemModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         CallConstructor<Mysekai.MysekaiConvertItemModelBase>(/* … */);
         if (x21 == 0) goto B15;
         UnresolvedCall();
         if (x8 == 0) goto B16;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B6;
         if (w8 != 0) goto B17;
+        if (w8 != 0) goto B8;
+        goto B7;
+
+    B6:
         if (w8 != 0) goto B8;
 
     B7:
@@ -37,10 +41,6 @@ class MysekaiConvertRecordItemModel
         if (ArmCondition.EQ) goto B13;
         if (w8 != 0) goto B17;
         goto B14;
-
-    B11:
-        if (w8 != 0) goto B8;
-        goto B7;
 
     B13:
         UnresolvedCall();
@@ -78,7 +78,7 @@ class MysekaiConvertRecordItemModel
 
     protected override string GetObtainedItemDescription()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -183,7 +183,8 @@ class MysekaiConvertRecordItemModel
         Mysekai.MysekaiConvertItemModelBase.GetOnceConvertMinutes(/* … */);
         Mysekai.MysekaiConvertItemModelBase.GetConsumedResourceList(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         // cmp w8, #1
         if (ArmCondition.LT) goto B4;
         _ = Mysekai.MysekaiConvertItemModelBase.EnoughConsumedResources;

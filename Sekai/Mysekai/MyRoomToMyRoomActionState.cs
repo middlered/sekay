@@ -10,7 +10,7 @@ class MyRoomToMyRoomActionState
 
     private UniTask AutoMoveEntrance(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 2904 bytes, 209 blocks, 80 conditional branches.
+        // Async MoveNext: 2836 bytes, 204 blocks, 75 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -31,11 +31,11 @@ class MyRoomToMyRoomActionState
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_rotation x1
-        // Generated implementations: 3, 2960 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2892 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -45,7 +45,7 @@ class MyRoomToMyRoomActionState
 
     private UniTask MoveMyRoom(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 5628 bytes, 373 blocks, 140 conditional branches.
+        // Async MoveNext: 5472 bytes, 368 blocks, 136 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x3
@@ -73,11 +73,11 @@ class MyRoomToMyRoomActionState
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_rotation x1
-        // Generated implementations: 3, 5644 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 5488 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -88,13 +88,13 @@ class MyRoomToMyRoomActionState
 
     public UniTask OnMoveActionCore(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 1180 bytes, 65 blocks, 29 conditional branches.
+        // Async MoveNext: 1132 bytes, 62 blocks, 26 conditional branches.
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
-        // Generated implementations: 2, 1192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1144 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -106,14 +106,14 @@ class MyRoomToMyRoomActionState
 
     public UniTask OnSiteMoveEndAction(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 1156 bytes, 74 blocks, 32 conditional branches.
+        // Async MoveNext: 1112 bytes, 71 blocks, 29 conditional branches.
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
-        // Generated implementations: 2, 1168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -124,7 +124,7 @@ class MyRoomToMyRoomActionState
 
     public UniTask OnSiteMovePreAction(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 4232 bytes, 274 blocks, 118 conditional branches.
+        // Async MoveNext: 4024 bytes, 264 blocks, 109 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -136,11 +136,11 @@ class MyRoomToMyRoomActionState
         // Async call: Sekai.Scripts.Mysekai.Site.DoorTransitionerManager.Init x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 4244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4036 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -153,34 +153,41 @@ class MyRoomToMyRoomActionState
     private void ShowFadeOutAnimation()
     {
         // Generated implementations: 1, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B21:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         if (w8 == 0) goto B7;
+
+    B5:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B22;
 
     B6:
         return;
+
+    B14:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
 
-    B8:
-        if (w8 == 0) goto B14;
-        if (w8 == 0) goto B15;
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
 
-    B10:
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
         if (w8 == 0) goto B16;
         if (x20 == 0) goto B17;
 
@@ -189,14 +196,6 @@ class MyRoomToMyRoomActionState
 
     B13:
         TailCall(Sekai.Scripts.Mysekai.Site.DoorTransitioner.FadeOut);
-
-    B14:
-        UnresolvedCall();
-        if (w8 != 0) goto B10;
-
-    B15:
-        UnresolvedCall();
-        goto B10;
 
     B16:
         UnresolvedCall();

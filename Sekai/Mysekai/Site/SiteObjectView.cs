@@ -92,8 +92,8 @@ class SiteObjectView
     B9:
         if (x8 == 0) goto B17;
 
-    B11:
-        // cmp x25, x9
+    B30:
+        // cmp x21, x9
         if (ArmCondition.GE) goto B18;
         if (w8 != 0) goto B14;
         UnresolvedCall();
@@ -101,10 +101,10 @@ class SiteObjectView
     B14:
         UnityEngine.Object.Destroy(/* … */);
         if (x8 == 0) goto B17;
-        // cmp x25, x9
+        // cmp x21, x9
         if (ArmCondition.HS) goto B28;
         UnresolvedCall();
-        if (x8 != 0) goto B11;
+        if (x8 != 0) goto B30;
 
     B17:
         UnresolvedCall();
@@ -117,12 +117,12 @@ class SiteObjectView
         if (w8 == 0) goto B26;
 
     B21:
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
 
     B22:
         UnresolvedCall();
 
-    B23:
+    B33:
         TailCall(Unresolved);
 
     B24:
@@ -136,7 +136,7 @@ class SiteObjectView
     B26:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B22;
-        goto B23;
+        goto B33;
 
     B28:
         UnresolvedCall();
@@ -245,10 +245,10 @@ class SiteObjectView
 
     B2:
         if ((w20 & (1UL << 0)) != 0) goto B6;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B5:
+    B16:
         // fcmp s0, s1
         // fcmp s0, s1
         // fcmp s1, s0
@@ -289,58 +289,55 @@ class SiteObjectView
         if (ArmCondition.LT) goto B24;
         goto B8;
 
-    B6:
-        UnityEngine.Material.DisableKeyword(/* … */);
-
-    B7:
-        // cmp x21, x8
+    B27:
+        // cmp x22, x8
         if (ArmCondition.GE) goto B24;
 
     B8:
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
-        goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B27;
+        goto B28;
 
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B27;
 
-    B12:
-        if (x19 != 0) goto B6;
-        goto B23;
+    B28:
+        if (x19 == 0) goto B23;
+        UnityEngine.Material.DisableKeyword(/* … */);
+        goto B27;
 
     B14:
         if (ArmCondition.LT) goto B24;
         goto B18;
 
-    B16:
-        UnityEngine.Material.EnableKeyword(/* … */);
-
-    B17:
-        // cmp x21, x8
+    B31:
+        // cmp x22, x8
         if (ArmCondition.GE) goto B24;
 
     B18:
         if (w8 == 0) goto B21;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
-        goto B22;
+        if ((w0 & (1UL << 0)) != 0) goto B31;
+        goto B32;
 
     B21:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
+        if ((w0 & (1UL << 0)) != 0) goto B31;
 
-    B22:
-        if (x19 != 0) goto B16;
-
-    B23:
-        UnresolvedCall();
+    B32:
+        if (x19 == 0) goto B23;
+        UnityEngine.Material.EnableKeyword(/* … */);
+        goto B31;
 
     B24:
         return;
+
+    B23:
+        UnresolvedCall();
     }
 
     public void SetRendererActive(bool active, bool force = false)
@@ -464,11 +461,11 @@ class SiteObjectView
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
-    B29:
-        if (w8 != 0) goto B35;
+    B41:
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         if (x20 == 0) goto B40;
         // cmp w8, #1
         if (ArmCondition.LT) goto B35;

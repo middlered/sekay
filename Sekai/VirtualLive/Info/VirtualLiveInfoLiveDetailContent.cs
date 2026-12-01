@@ -72,22 +72,22 @@ class VirtualLiveInfoLiveDetailContent
         UnresolvedCall();
         if (x0 == 0) goto B33;
 
-    B26:
-        if (x9 == 0) goto B30;
+    B51:
+        if (x9 == 0) goto B52;
 
     B28:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B31;
         if (ArmCondition.NE) goto B28;
 
-    B30:
+    B52:
         UnresolvedCall();
-        goto B32;
+        goto B53;
 
     B31:
 
-    B32:
-        CallIndirect(x8);
+    B53:
+        CallIndirect(x9);
 
     B33:
         if (x20 != 0) goto B41;
@@ -115,22 +115,22 @@ class VirtualLiveInfoLiveDetailContent
 
     B41:
         UnresolvedCall();
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
 
-    B46:
+    B54:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B50;
+        if (ArmCondition.NE) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B26;
+        if (x0 != 0) goto B51;
         goto B33;
 
-    B50:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -152,10 +152,10 @@ class VirtualLiveInfoLiveDetailContent
         // Async call: Sekai.WordingManager.Get x2
         // Async call: UnityEngine.UI.LayoutRebuilder.MarkLayoutForRebuild x1
         // Generated implementations: 2, 1096 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

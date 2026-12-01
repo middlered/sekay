@@ -10,17 +10,25 @@ class TreeTalkBalloon
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B14;
 
-    B4:
-        if (x20 == 0) goto B8;
+    B11:
+        if (x0 != 0) goto B15;
+        goto B8;
+
+    B13:
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = UnityEngine.Component.transform;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+
+    B14:
+        UnresolvedCall();
+        if (x21 == 0) goto B8;
+
+    B15:
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B8;
@@ -83,10 +91,10 @@ class TreeTalkBalloon
     B2:
         // fcmp s8, #0.0
         if (ArmCondition.LS) goto B6;
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B11;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B5:
+    B11:
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
@@ -103,12 +111,13 @@ class TreeTalkBalloon
 
     private void LateUpdate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B11;
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -168,10 +177,10 @@ class TreeTalkBalloon
 
     public string get_TextBody()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.get_Text);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

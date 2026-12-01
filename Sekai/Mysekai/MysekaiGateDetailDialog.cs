@@ -45,7 +45,7 @@ class MysekaiGateDetailDialog
 
     public void Setup(MysekaiGateDetailDialogViewDataModel viewDataModel)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -87,12 +87,12 @@ class MysekaiGateDetailDialog
     B13:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -103,12 +103,12 @@ class MysekaiGateDetailDialog
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -122,12 +122,12 @@ class MysekaiGateDetailDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -159,24 +159,24 @@ class MysekaiGateDetailDialog
 
     B38:
         UnresolvedCall();
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
 
-    B45:
+    B52:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B48;
+        if (ArmCondition.NE) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B33;
         UnresolvedCall();
 
-    B48:
+    B55:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -190,23 +190,24 @@ class MysekaiGateDetailDialog
 
     B2:
         if (x20 == 0) goto B9;
-        if (w8 == 0) goto B8;
-        if (w8 != 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B6:
+    B12:
         WordingManager.Get(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Format(/* … */);
-        if (x0 == 0) goto B9;
+        goto B14;
 
-    B7:
+    B13:
+        System.Int32.ToString(/* … */);
+
+    B14:
+        if (x0 == 0) goto B9;
         UI.CustomTextMesh.SetText(/* … */);
         return;
-
-    B8:
-        System.Int32.ToString(/* … */);
-        if (x0 != 0) goto B7;
 
     B9:
         UnresolvedCall();

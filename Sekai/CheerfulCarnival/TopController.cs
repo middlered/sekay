@@ -15,16 +15,16 @@ class TopController
 
     public void DisableResultSchedule()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void EnableResultSchedule()
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -100,7 +100,7 @@ class TopController
 
     private void OnEnable()
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -135,14 +135,14 @@ class TopController
 
     public UniTask RefreshAsync(MasterEvent eventData, string rankingText)
     {
-        // Async MoveNext: 1572 bytes, 101 blocks, 46 conditional branches.
+        // Async MoveNext: 1492 bytes, 95 blocks, 40 conditional branches.
         // Async call: Sekai.CheerfulCarnival.TopController.RefreshAsyncInternal x1
         // Async call: Sekai.CheerfulCarnival.TopController.RefreshScheduleAsync x1
-        // Generated implementations: 2, 1584 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1504 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -154,7 +154,7 @@ class TopController
 
     private UniTask RefreshAsyncInternal(MasterEvent eventData, string rankingText)
     {
-        // Async MoveNext: 3412 bytes, 226 blocks, 70 conditional branches.
+        // Async MoveNext: 3408 bytes, 226 blocks, 70 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
@@ -191,11 +191,11 @@ class TopController
         // Async call: UnityEngine.Transform.set_localScale x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
         // Async call: UnityEngine.UI.RawImage.set_texture x2
-        // Generated implementations: 4, 3628 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3620 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -207,7 +207,7 @@ class TopController
 
     public UniTask RefreshScheduleAsync(MasterEvent eventData, GetUserTeamPointResponce.Data[] data)
     {
-        // Async MoveNext: 1964 bytes, 137 blocks, 50 conditional branches.
+        // Async MoveNext: 2000 bytes, 137 blocks, 50 conditional branches.
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.CheerfulCarnival.ResultScheduleUnit.RefreshAggregate x1
         // Async call: Sekai.CheerfulCarnival.ResultScheduleUnit.RefreshForNotYetAnnounced x1
@@ -221,11 +221,11 @@ class TopController
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x3
-        // Generated implementations: 4, 2080 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2116 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -270,10 +270,10 @@ class TopController
 
     public void SetActiveBonusMissionBadge(bool isShow)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -290,37 +290,37 @@ class TopController
 
     public void SetActiveNewStoryBadge(bool isShow)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveStoryButton(bool isShow)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetEnabledGroupAreaButton(bool isEnable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetLiveButtonEnable(bool isEnable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -337,12 +337,9 @@ class TopController
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B10;
         if (x20 == 0) goto B10;
-        // cmp w8, w9
         if (x19 == 0) goto B10;
-        if (x0 == 0) goto B10;
-        UnityEngine.UI.RawImage.set_texture(/* … */);
-        CheerfulCarnival.ResultScheduleUnit.SetResult(/* … */);
-        CheerfulCarnival.ResultScheduleUnit.ShowResult(/* … */);
+        // cmp w8, w9
+        CheerfulCarnival.ResultScheduleUnit.RefreshForAnnounced(/* … */);
 
     B9:
         return;
@@ -368,64 +365,64 @@ class TopController
 
     public Button.ButtonClickedEvent get_OnSelectedBonusMissionButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_OnSelectedEventStoryButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_OnSelectedExchangeShop()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_OnSelectedGroupArea()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_OnSelectedInfoButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_OnSelectedLive()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_OnSelectedRanking()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

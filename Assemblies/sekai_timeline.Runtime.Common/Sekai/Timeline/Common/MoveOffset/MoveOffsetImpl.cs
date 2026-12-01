@@ -20,14 +20,14 @@ class MoveOffsetImpl
     B7:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B10;
+        if (x0 != 0) goto B33;
         goto B16;
 
     B9:
         CallIndirect(x8);
         if (x0 == 0) goto B16;
 
-    B10:
+    B33:
         if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
@@ -69,16 +69,15 @@ class MoveOffsetImpl
 
     B28:
         UnresolvedCall();
-        goto B30;
+        goto B35;
 
     B29:
 
-    B30:
-        UnresolvedCall();
+    B35:
         UnresolvedCall();
         CallIndirect(x8);
-        // fcmp s8, s9
-        // fcmp s8, #0.0
+        // fcmp s2, s8
+        // fcmp s2, #0.0
         return Result();
 
     B31:
@@ -115,8 +114,8 @@ class MoveOffsetImpl
     B12:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B17;
-        goto B24;
+        if (x0 != 0) goto B32;
+        goto B34;
 
     B14:
         CallIndirect(x8);
@@ -127,24 +126,23 @@ class MoveOffsetImpl
 
     B16:
         CallIndirect(x8);
-        if (x0 == 0) goto B24;
+        if (x0 == 0) goto B34;
 
-    B17:
+    B32:
         if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
     B19:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B23;
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B34;
         // fcmp s1, s2
-        if (ArmCondition.LS) goto B24;
-        goto B24;
+        if (ArmCondition.LS) goto B34;
+        goto B34;
 
     B23:
 
-    B24:
-        UnresolvedCall();
+    B34:
         UnresolvedCall();
         if (x9 == 0) goto B28;
 
@@ -158,12 +156,12 @@ class MoveOffsetImpl
         CallIndirect(x8);
         if (x0 == 0) goto B31;
 
-    B29:
+    B35:
         TailCall(UnityEngine.AnimationCurve.Evaluate);
 
     B30:
         CallIndirect(x8);
-        if (x0 != 0) goto B29;
+        if (x0 != 0) goto B35;
 
     B31:
         UnresolvedCall();
@@ -186,29 +184,28 @@ class MoveOffsetImpl
     B7:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B10;
-        goto B17;
+        if (x0 != 0) goto B28;
+        goto B30;
 
     B9:
         CallIndirect(x8);
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B30;
 
-    B10:
+    B28:
         if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B16;
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B30;
         // fcmp s1, s2
-        if (ArmCondition.LS) goto B17;
-        goto B17;
+        if (ArmCondition.LS) goto B30;
+        goto B30;
 
     B16:
 
-    B17:
-        UnresolvedCall();
+    B30:
         UnresolvedCall();
         if (x9 == 0) goto B21;
 
@@ -221,18 +218,18 @@ class MoveOffsetImpl
         UnresolvedCall();
         CallIndirect(x8);
         // cmp w0, #2
-        if (ArmCondition.LT) goto B23;
+        if (ArmCondition.LT) goto B32;
 
-    B22:
-
-    B23:
+    B31:
         return Result();
 
     B24:
         CallIndirect(x8);
         // cmp w0, #2
-        if (ArmCondition.GE) goto B22;
-        goto B23;
+        if (ArmCondition.GE) goto B31;
+
+    B32:
+        return Result();
 
     B26:
         UnresolvedCall();
@@ -241,7 +238,7 @@ class MoveOffsetImpl
     private static float CalcLoopedTimeOffsetParam(float offsetCycleDuration, float loopedTime)
     {
         UnresolvedCall();
-        TailCall(Unresolved);
+        return Result();
     }
 
     public static float CalcOffset(IMoveOffset moveOffset, float loopedTime)
@@ -277,14 +274,14 @@ class MoveOffsetImpl
     B13:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B16;
+        if (x0 != 0) goto B38;
         goto B23;
 
     B15:
         CallIndirect(x8);
         if (x0 == 0) goto B23;
 
-    B16:
+    B38:
         if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 

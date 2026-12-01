@@ -5,10 +5,10 @@ class VirtualLiveJoystick
 {
     public VirtualLiveJoystick()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Joystick..ctor);
     }
 
@@ -25,25 +25,27 @@ class VirtualLiveJoystick
 
     public override void OnDrag(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B17;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+    B19:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B5:
+    B21:
         UnresolvedCall();
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x19 == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -59,7 +61,7 @@ class VirtualLiveJoystick
         UnresolvedCall();
         // cmp w21, w23
         if (ArmCondition.NE) goto B17;
-        if (w8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         Joystick.OnDrag(/* … */);
 
     B17:
@@ -76,25 +78,27 @@ class VirtualLiveJoystick
 
     public override void OnPointerUp(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B21;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B5:
+    B25:
         UnresolvedCall();
-        if (w8 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         if (x19 == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -110,7 +114,7 @@ class VirtualLiveJoystick
         UnresolvedCall();
         // cmp w21, w23
         if (ArmCondition.NE) goto B21;
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         if (x0 == 0) goto B22;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         if (x0 == 0) goto B22;
@@ -130,14 +134,14 @@ class VirtualLiveJoystick
 
     public void SetWorkWithoutDisplay(bool enable)
     {
-        if (w1 == 0) goto B3;
-        if (x0 == 0) goto B4;
+        if (w1 == 0) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -162,26 +166,22 @@ class VirtualLiveJoystick
 
     public void StartDrag(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+    B16:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B5:
+    B18:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
-
-    B6:
-        return;
-
-    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         if (x20 == 0) goto B15;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         if (x0 == 0) goto B15;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
 
@@ -193,6 +193,8 @@ class VirtualLiveJoystick
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B15;
         UnityEngine.GameObject.SetActive(/* … */);
+
+    B6:
         return;
 
     B15:
@@ -201,19 +203,22 @@ class VirtualLiveJoystick
 
     private void Update()
     {
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         _ = Joystick.Direction;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B3:
+    B9:
         // fcmp s0, s1
-        if (ArmCondition.MI) goto B6;
-        if (x20 == 0) goto B6;
+        if (ArmCondition.MI) goto B10;
+        if (x20 == 0) goto B10;
         _ = Joystick.Direction;
         CallIndirect(x8);
 
-    B6:
+    B10:
+
+    B11:
         return;
     }
 

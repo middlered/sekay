@@ -10,15 +10,15 @@ class VirtualLiveTutorialView
 
     private int GetStartPageIndex(MasterTopic topic)
     {
-        if (x10 == 0) goto B10;
+        if (x9 == 0) goto B10;
         if (x1 == 0) goto B7;
         // cmp w8, #1
         if (ArmCondition.LT) goto B8;
 
-    B4:
-        // cmp w9, w11
+    B12:
+        // cmp w10, w11
         if (ArmCondition.EQ) goto B9;
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B12;
         goto B8;
 
     B7:
@@ -37,17 +37,16 @@ class VirtualLiveTutorialView
 
     private UniTask PlayPages(CancellationToken token, int startIndex = 0)
     {
-        // Async MoveNext: 1308 bytes, 82 blocks, 33 conditional branches.
+        // Async MoveNext: 1404 bytes, 81 blocks, 31 conditional branches.
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x2
         // Async call: DG.Tweening.TweenCallback..ctor x1
         // Async call: DG.Tweening.TweenSettingsExtensions.OnComplete<object> x1
-        // Async call: Sekai.Core.VirtualLive.Tutorial.VirtualLiveTutorialPageView.PlayPage x1
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
-        // Generated implementations: 3, 1356 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1448 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -58,19 +57,17 @@ class VirtualLiveTutorialView
 
     public UniTask PlayTutorial(CancellationToken token)
     {
-        // Async MoveNext: 1324 bytes, 80 blocks, 33 conditional branches.
+        // Async MoveNext: 1488 bytes, 87 blocks, 36 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
-        // Async call: Sekai.Core.VirtualLive.Tutorial.VirtualLiveTutorialView.GetStartPageIndex x1
-        // Async call: Sekai.Core.VirtualLive.Tutorial.VirtualLiveTutorialView.PlayPages x1
         // Async call: Sekai.UserDataManager.ExecuteTopicAPIOfAllUnreadVirtualLiveTutorial x1
         // Async call: Sekai.UserDataManager.GetUnreadVirtualLiveTutorialTopic x1
         // Async call: Sekai.UserInformationUtility.UpdateLoginStatus x1
-        // Generated implementations: 2, 1336 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1500 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

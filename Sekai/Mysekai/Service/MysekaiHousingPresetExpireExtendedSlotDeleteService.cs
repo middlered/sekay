@@ -10,7 +10,7 @@ class MysekaiHousingPresetExpireExtendedSlotDeleteService
 
     public UniTask ExecuteAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1392 bytes, 77 blocks, 31 conditional branches.
+        // Async MoveNext: 1336 bytes, 74 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -20,11 +20,11 @@ class MysekaiHousingPresetExpireExtendedSlotDeleteService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: Sekai.UserInformationModel.get_UserId x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1424 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1368 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

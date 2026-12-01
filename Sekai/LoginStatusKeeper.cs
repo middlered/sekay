@@ -66,17 +66,17 @@ class LoginStatusKeeper
 
     private UniTask PollingInviteRequestAsync()
     {
-        // Async MoveNext: 1216 bytes, 80 blocks, 32 conditional branches.
+        // Async MoveNext: 1180 bytes, 77 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.LoginStatusKeeper.GetPollingSec x1
         // Async call: Sekai.UserInformationUtility.UpdateLoginStatus x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 2, 1228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -97,10 +97,10 @@ class LoginStatusKeeper
         UserInformationUtility.UpdateLoginStatus(/* … */);
 
     B4:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -111,10 +111,10 @@ class LoginStatusKeeper
 
     public void Stop()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -125,16 +125,16 @@ class LoginStatusKeeper
 
     private UniTask StopAsync()
     {
-        // Async MoveNext: 1124 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1068 bytes, 66 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
-        // Generated implementations: 3, 1432 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1376 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

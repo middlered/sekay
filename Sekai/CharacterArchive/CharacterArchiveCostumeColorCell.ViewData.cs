@@ -36,11 +36,11 @@ class CharacterArchiveCostumeColorCell.ViewData
     B10:
         _ = MasterCostume3DDataModel.ArchiveDisplayType;
         // cmp w0, #2
-        if (ArmCondition.NE) goto B12;
+        if (ArmCondition.NE) goto B17;
         return Result();
 
-    B12:
-        if (w8 == 0) goto B14;
+    B17:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         return Result();
 
     B14:

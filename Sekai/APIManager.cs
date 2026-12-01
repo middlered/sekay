@@ -5,13 +5,13 @@ class APIManager
 {
     static APIManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         UnresolvedCall();
@@ -22,10 +22,10 @@ class APIManager
 
     public APIManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(CP.SingletonMonoBehaviour<object>..ctor);
     }
 
@@ -254,26 +254,9 @@ class APIManager
     B3:
         if (x19 == 0) goto B18;
         APICore<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ResetStatus(/* … */);
-        if (x8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        _ = APICoreParam.IsRequireTokenAPI;
-        APICore<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.SendRequest(/* … */);
-        UnresolvedCall();
-        if ((w22 & (1UL << 0)) == 0) goto B9;
-        APIManager.EnqueueSerialExecuteAPIFirst(/* … */);
-        // cmp w8, #2
-        if (ArmCondition.HS) goto B11;
-        goto B17;
-
-    B9:
-        if (x20 == 0) goto B18;
-        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+        APIManager.RegisterExecuteAPIFirst<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, #2
         if (ArmCondition.LO) goto B17;
-
-    B11:
         if (x0 == 0) goto B19;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B15;
@@ -666,12 +649,12 @@ class APIManager
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -848,10 +831,10 @@ class APIManager
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Count x1
         // Async call: UnityEngine.Time.get_deltaTime x1
         // Generated implementations: 2, 764 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

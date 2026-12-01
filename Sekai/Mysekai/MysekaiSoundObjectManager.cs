@@ -36,12 +36,12 @@ class MysekaiSoundObjectManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -135,10 +135,10 @@ class MysekaiSoundObjectManager
     B13:
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B20;
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B16:
+    B25:
         // fcmp s0, s1
         // fcmp s0, s1
         // fcmp s1, s0
@@ -221,12 +221,13 @@ class MysekaiSoundObjectManager
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         SoundManager.GetPlayback(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x19 == 0) goto B9;

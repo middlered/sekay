@@ -20,23 +20,22 @@ class ChatButtonList
 
     public void SetButtonListX()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         _ = UnityEngine.Screen.width;
-        // cmp w0, #0
         _ = UnityEngine.Camera.main;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B11;
         _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B11;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B6:
+    B15:
         UnityEngine.RectTransformUtility.WorldToScreenPoint(/* … */);
         if (x0 == 0) goto B11;
         // fcmp s0, s9
@@ -122,43 +121,38 @@ class ChatButtonList
         CommunityReportUtility.CanReportUserId(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B8;
         if (w9 == 0) goto B11;
-        if (x20 != 0) goto B20;
-        goto B12;
+        if (x20 != 0) goto B27;
+        goto B22;
 
     B8:
-        if (w9 == 0) goto B15;
-        if (x20 != 0) goto B20;
-        goto B16;
+        if (w9 == 0) goto B24;
+        if (x20 != 0) goto B27;
+        goto B25;
 
     B11:
         UnresolvedCall();
-        if (x20 != 0) goto B20;
+        if (x20 != 0) goto B27;
 
-    B12:
-        if (w9 != 0) goto B14;
+    B22:
+        if (w9 != 0) goto B26;
+        goto B13;
+
+    B24:
+        UnresolvedCall();
+        if (x20 != 0) goto B27;
+
+    B25:
+        if (w9 != 0) goto B26;
+
+    B13:
         UnresolvedCall();
 
-    B14:
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        goto B19;
-
-    B15:
-        UnresolvedCall();
-        if (x20 != 0) goto B20;
-
-    B16:
-        if (w9 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
+    B26:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-
-    B19:
         UnresolvedCall();
 
-    B20:
+    B27:
         TailCall(Sekai.Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>);
     }
 

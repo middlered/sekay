@@ -36,14 +36,12 @@ class SiteEnvironmentColorMixer
         _ = UnityEngine.Playables.PlayableDirector.time;
         if (x21 == 0) goto B38;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B19;
+        if (ArmCondition.LT) goto B42;
         goto B12;
-
-    B10:
 
     B11:
         // cmp x23, w8, sxtw
-        if (ArmCondition.GE) goto B19;
+        if (ArmCondition.GE) goto B42;
 
     B12:
         if (x20 == 0) goto B38;
@@ -51,26 +49,16 @@ class SiteEnvironmentColorMixer
         if (ArmCondition.GT) goto B11;
         _ = UnityEngine.Timeline.TimelineClip.end;
         // fcmp d0, d8
-        if (ArmCondition.MI) goto B10;
-        if (x8 == 0) goto B17;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B22;
+        if (ArmCondition.PL) goto B15;
+        goto B11;
 
-    B17:
-        if (w8 != 0) goto B20;
-        goto B23;
+    B42:
 
-    B19:
+    B43:
         if (w8 == 0) goto B23;
-
-    B20:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
         goto B37;
-
-    B22:
-        // cmp x10, x9
-        if (w8 != 0) goto B20;
 
     B23:
         UnresolvedCall();
@@ -93,18 +81,30 @@ class SiteEnvironmentColorMixer
         // cmp w8, #1
         if (ArmCondition.NE) goto B39;
         if (w8 != 0) goto B36;
-        goto B35;
+        goto B46;
+
+    B15:
+        if (x8 == 0) goto B45;
+        // cmp w12, w11
+        if (ArmCondition.HS) goto B47;
+
+    B45:
+        goto B43;
 
     B34:
         if (w8 != 0) goto B36;
 
-    B35:
+    B46:
         UnresolvedCall();
 
     B36:
 
     B37:
         return;
+
+    B47:
+        // cmp x10, x9
+        goto B43;
 
     B38:
         UnresolvedCall();
@@ -121,12 +121,14 @@ class SiteEnvironmentColorMixer
     {
         if (x20 == 0) goto B10;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B12;
         goto B4;
+
+    B8:
 
     B3:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B8;
+        if (ArmCondition.GE) goto B12;
 
     B4:
         if (x19 == 0) goto B10;
@@ -134,12 +136,10 @@ class SiteEnvironmentColorMixer
         if (ArmCondition.GT) goto B3;
         _ = UnityEngine.Timeline.TimelineClip.end;
         // fcmp d0, d8
-        if (ArmCondition.PL) goto B9;
-        goto B3;
+        if (ArmCondition.MI) goto B8;
+        return Result();
 
-    B8:
-
-    B9:
+    B12:
         return Result();
 
     B10:

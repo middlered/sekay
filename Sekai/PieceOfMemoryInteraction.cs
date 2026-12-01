@@ -15,10 +15,10 @@ class PieceOfMemoryInteraction
 
     public override void OnPressed()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

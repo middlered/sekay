@@ -10,10 +10,10 @@ class SubWindowDialog
 
     public override void Close()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailCall(Sekai.DialogBase.Close);
     }
 
@@ -21,10 +21,10 @@ class SubWindowDialog
     {
         _ = UnityEngine.Component.gameObject;
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -36,14 +36,14 @@ class SubWindowDialog
 
     private UniTask CloseAnimationAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1076 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 1020 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.DialogBase.Destroy x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
-        // Generated implementations: 2, 1088 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1032 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -65,13 +65,13 @@ class SubWindowDialog
 
     public virtual UniTask HideAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1104 bytes, 68 blocks, 30 conditional branches.
+        // Async MoveNext: 1068 bytes, 65 blocks, 27 conditional branches.
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -211,10 +211,10 @@ class SubWindowDialog
 
     protected override void OpenAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -225,12 +225,12 @@ class SubWindowDialog
 
     private UniTask OpenAnimationAsync()
     {
-        // Async MoveNext: 1028 bytes, 63 blocks, 28 conditional branches.
-        // Generated implementations: 2, 1040 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 972 bytes, 60 blocks, 25 conditional branches.
+        // Generated implementations: 2, 984 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -296,13 +296,13 @@ class SubWindowDialog
 
     public virtual UniTask ShowAsync()
     {
-        // Async MoveNext: 1108 bytes, 68 blocks, 30 conditional branches.
+        // Async MoveNext: 1072 bytes, 65 blocks, 27 conditional branches.
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1084 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

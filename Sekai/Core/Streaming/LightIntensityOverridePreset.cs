@@ -46,12 +46,12 @@ class LightIntensityOverridePreset
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B34;
 
-    B14:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B34;
 
     B15:
@@ -85,22 +85,22 @@ class LightIntensityOverridePreset
 
     B23:
         UnresolvedCall();
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
 
-    B28:
+    B38:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
 
-    B31:
+    B41:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -10,7 +10,7 @@ class ShopCell
 
     public void Setup(ShopBaseItemData.Setting data, Action<ShopBaseItemData.Setting> onClickAction)
     {
-        // Async MoveNext: 3736 bytes, 269 blocks, 99 conditional branches.
+        // Async MoveNext: 3736 bytes, 271 blocks, 103 conditional branches.
         // Async call: CP.Extensions.StringExtensions.IsNullOrEmpty x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
@@ -28,11 +28,11 @@ class ShopCell
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.GameObject.SetActive x5
         // Async call: UnityEngine.UI.Image.set_sprite x1
-        // Generated implementations: 3, 3776 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3772 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -55,10 +55,10 @@ class ShopCell
         // Async call: UnityEngine.GameObject.SetActive x6
         // Async call: UnityEngine.UI.Image.set_sprite x1
         // Generated implementations: 2, 1644 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

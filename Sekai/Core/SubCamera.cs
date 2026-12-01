@@ -5,20 +5,20 @@ class SubCamera
 {
     public SubCamera()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Core.SubCamera.StateCache>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Core.SubCamera.StateCache>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
@@ -51,10 +51,10 @@ class SubCamera
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B41;
+        if (w0 != 0) goto B47;
 
-    B40:
-        if (x0 != 0) goto B42;
+    B46:
+        if (x9 != 0) goto B48;
         goto B39;
 
     B5:
@@ -66,19 +66,21 @@ class SubCamera
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B40;
+        if (w0 == 0) goto B46;
 
-    B41:
+    B47:
         UnityEngine.Resources.Load<object>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B39;
+        if (x9 == 0) goto B39;
 
-    B42:
-        Core.SubCamera.StateCache.HasSameValue(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B15;
+    B48:
+        if (x9 == 0) goto B39;
+        // cmp w8, w9
+        if (ArmCondition.EQ) goto B51;
         _ = Core.SubCamera.CurrentCamera;
         UnityEngine.Rendering.Universal.CameraExtensions.GetUniversalAdditionalCameraData(/* … */);
-        if (w21 == 0) goto B13;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B13;
         if (x0 == 0) goto B39;
         goto B14;
 
@@ -87,58 +89,78 @@ class SubCamera
 
     B14:
 
-    B15:
+    B51:
         _ = Core.SubCamera.CurrentCamera;
-        if (w8 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         if (x0 == 0) goto B39;
-        goto B20;
+        goto B52;
 
     B18:
         if (x0 == 0) goto B39;
 
-    B20:
+    B52:
         UnityEngine.Camera.set_backgroundColor(/* … */);
         _ = Core.SubCamera.CurrentCamera;
         Core.SubCamera.UpdateProjectionMatrix(/* … */);
-        if (w8 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
         Core.SubCamera.SetObjectPosition(/* … */);
 
-    B22:
-        Core.SubCamera.UpdateFrustumCulling(/* … */);
-        if (w8 == 0) goto B28;
+    B28:
+        if (w8 == 0) goto B59;
+        _ = Core.SubCamera.CurrentCamera;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B56;
+        _ = UnityEngine.Matrix4x4.zero;
+        if (x20 == 0) goto B39;
+        UnityEngine.Camera.set_cullingMatrix(/* … */);
+        goto B58;
+
+    B56:
+        if (x0 == 0) goto B39;
+        UnityEngine.Camera.ResetCullingMatrix(/* … */);
+
+    B58:
+
+    B59:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B64;
         _ = Core.SubCamera.CurrentCamera;
         if (x0 == 0) goto B39;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
 
-    B26:
-        if (x20 == 0) goto B39;
+    B62:
+        if (x0 == 0) goto B39;
         UnityEngine.Transform.LookAt(/* … */);
 
-    B28:
-        if (w8 == 0) goto B32;
+    B64:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B65;
         if (x0 == 0) goto B39;
         _ = UnityEngine.Transform.localPosition;
         _ = Core.SubCamera.CurrentCamera;
         if (x0 == 0) goto B39;
         UnityEngine.Camera.set_fieldOfView(/* … */);
 
-    B32:
+    B65:
         _ = Core.SubCamera.CurrentCamera;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B34;
-        goto B35;
+        if (ArmCondition.NE) goto B66;
+        goto B67;
 
-    B34:
+    B66:
         _ = UnityEngine.Time.frameCount;
         // cmp w8, #1
 
-    B35:
-        if (x20 == 0) goto B39;
-        UnityEngine.Behaviour.set_enabled(/* … */);
+    B67:
         if (x0 == 0) goto B39;
-        TailCall(Sekai.Core.SubCamera.StateCache.Copy);
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x8 == 0) goto B39;
+        if (x9 == 0) goto B39;
+        return;
 
     B39:
         UnresolvedCall();
@@ -169,10 +191,10 @@ class SubCamera
     B2:
         _ = Live.Model.MusicVideoModel.IsExistInstance;
         if (w0 == 0) goto B39;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
 
-    B5:
+    B46:
         if (x8 == 0) goto B43;
         if (x20 == 0) goto B39;
         _ = Live.Model.MusicVideoCharacterModel.CharacterCount;
@@ -180,8 +202,8 @@ class SubCamera
         if (ArmCondition.LT) goto B40;
         goto B11;
 
-    B10:
-        // cmp x26, x21
+    B47:
+        // cmp x26, x25
         if (ArmCondition.EQ) goto B40;
 
     B11:
@@ -210,16 +232,17 @@ class SubCamera
         if (ArmCondition.HS) goto B44;
         if (w8 == 0) goto B25;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B26;
-        goto B34;
+        if (w0 != 0) goto B48;
+        goto B52;
 
     B25:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B34;
+        if (w0 == 0) goto B52;
 
-    B26:
-        if (w8 == 0) goto B34;
+    B48:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B52;
         if (x0 == 0) goto B43;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B43;
@@ -228,23 +251,21 @@ class SubCamera
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B43;
         _ = UnityEngine.Transform.position;
-        if (x9 == 0) goto B43;
+        if (x23 == 0) goto B43;
         // cmp x21, x8
-        if (ArmCondition.HS) goto B44;
-        goto B10;
+        if (ArmCondition.LO) goto B47;
+        goto B44;
 
-    B34:
-        if (w8 != 0) goto B36;
+    B52:
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
     B36:
         if (x23 == 0) goto B43;
         // cmp x21, x8
         if (ArmCondition.HS) goto B44;
-        goto B10;
-
-    B39:
-        return;
+        // cmp x26, x25
+        if (ArmCondition.NE) goto B11;
 
     B40:
         if (w8 != 0) goto B42;
@@ -253,6 +274,9 @@ class SubCamera
     B42:
         UnityEngine.Shader.SetGlobalVectorArray(/* … */);
         TailCall(UnityEngine.Shader.SetGlobalVectorArray);
+
+    B39:
+        return;
 
     B43:
         UnresolvedCall();
@@ -270,7 +294,8 @@ class SubCamera
         if (x8 == 0) goto B10;
         _ = Core.SubCamera.CurrentCamera;
         UnityEngine.Rendering.Universal.CameraExtensions.GetUniversalAdditionalCameraData(/* … */);
-        if (w20 == 0) goto B8;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B10;
         _ = Core.SubCamera.CurrentCamera;
         if (x0 == 0) goto B10;
@@ -319,21 +344,22 @@ class SubCamera
 
     private void UpdateFrustumCulling(ref bool needCalculate)
     {
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B14;
         _ = Core.SubCamera.CurrentCamera;
-        if (w21 == 0) goto B4;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B12;
         _ = UnityEngine.Matrix4x4.zero;
         if (x20 == 0) goto B8;
         UnityEngine.Camera.set_cullingMatrix(/* … */);
         goto B6;
 
-    B4:
-        if (x20 == 0) goto B8;
+    B12:
+        if (x0 == 0) goto B8;
         UnityEngine.Camera.ResetCullingMatrix(/* … */);
 
     B6:
 
-    B7:
+    B14:
         return;
 
     B8:
@@ -351,10 +377,10 @@ class SubCamera
         if ((w21 & (1UL << 0)) == 0) goto B13;
         _ = Live.Model.MusicVideoModel.IsExistInstance;
         if (w0 == 0) goto B12;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B6:
+    B24:
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B15;
         _ = Live.Model.MusicVideoCharacterModel.CharacterCount;

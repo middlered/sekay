@@ -89,7 +89,9 @@ class EasyColorMixer
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B56;
         if (x8 != 0) goto B17;
-        goto B56;
+
+    B56:
+        UnresolvedCall();
 
     B48:
         if (x8 == 0) goto B56;
@@ -100,9 +102,6 @@ class EasyColorMixer
         if (x8 == 0) goto B56;
         if (x9 == 0) goto B56;
         return;
-
-    B56:
-        UnresolvedCall();
     }
 
     private void ApplyCharacterAmbientLightData(EasyColorData easyColorData)
@@ -141,48 +140,48 @@ class EasyColorMixer
 
     private void ApplyColorData(EasyColorData firstClipData)
     {
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
         Core.Streaming.EasyColorMixer.ApplyGlobalSettings(/* … */);
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
 
-    B2:
+    B15:
         Core.Streaming.EasyColorMixer.ApplyStageAmbientLightData(/* … */);
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
-    B3:
+    B16:
         Core.Streaming.EasyColorMixer.ApplyStagePointLightData(/* … */);
-        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
 
-    B4:
+    B17:
         Core.Streaming.EasyColorMixer.ApplyFlareLightData(/* … */);
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
 
-    B5:
+    B18:
         Core.Streaming.EasyColorMixer.ApplyCharacterAmbientLightData(/* … */);
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B6:
         TailCall(Sekai.Core.Streaming.EasyColorMixer.ApplyCharacterRimLightData);
 
-    B7:
+    B19:
         Core.Streaming.EasyColorMixer.ApplyGlobalSettings(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
 
-    B8:
+    B20:
         Core.Streaming.EasyColorMixer.ApplyStageAmbientLightData(/* … */);
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
 
-    B9:
+    B21:
         Core.Streaming.EasyColorMixer.ApplyStagePointLightData(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
 
-    B10:
+    B22:
         Core.Streaming.EasyColorMixer.ApplyFlareLightData(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
 
-    B11:
+    B23:
         Core.Streaming.EasyColorMixer.ApplyCharacterAmbientLightData(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
 
     B12:
         TailCall(Sekai.Core.Streaming.EasyColorMixer.ApplyCharacterRimLightData);
@@ -263,41 +262,34 @@ class EasyColorMixer
     B2:
         if (x19 == 0) goto B43;
         if (x8 == 0) goto B43;
-        goto B41;
+        goto B47;
 
-    B5:
+    B44:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 == 0) goto B8;
-
-    B6:
+        if (w9 == 0) goto B46;
         UnityEngine.Debug.LogError(/* … */);
-        if (x8 != 0) goto B41;
+        if (x8 != 0) goto B47;
         goto B43;
 
-    B8:
+    B46:
         UnresolvedCall();
-        goto B6;
+        UnityEngine.Debug.LogError(/* … */);
+        if (x8 == 0) goto B43;
 
-    B9:
+    B47:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B42;
         if (x8 == 0) goto B43;
         if (x8 == 0) goto B43;
         if (x0 == 0) goto B43;
         // cmp w21, w8
-        if (ArmCondition.GE) goto B5;
+        if (ArmCondition.GE) goto B44;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B43;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B43;
-        if (x22 == 0) goto B43;
-        if (x8 == 0) goto B43;
-        if (x8 == 0) goto B43;
-        if (x0 == 0) goto B43;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B43;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B43;
-        if (x22 == 0) goto B43;
+        if (x26 == 0) goto B43;
         if (x8 == 0) goto B43;
         if (x8 == 0) goto B43;
         if (x0 == 0) goto B43;
@@ -305,7 +297,7 @@ class EasyColorMixer
         if (x0 == 0) goto B43;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B43;
-        if (x22 == 0) goto B43;
+        if (x26 == 0) goto B43;
         if (x8 == 0) goto B43;
         if (x8 == 0) goto B43;
         if (x0 == 0) goto B43;
@@ -313,7 +305,7 @@ class EasyColorMixer
         if (x0 == 0) goto B43;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B43;
-        if (x22 == 0) goto B43;
+        if (x26 == 0) goto B43;
         if (x8 == 0) goto B43;
         if (x8 == 0) goto B43;
         if (x0 == 0) goto B43;
@@ -321,16 +313,22 @@ class EasyColorMixer
         if (x0 == 0) goto B43;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B43;
-        if (x22 == 0) goto B43;
+        if (x26 == 0) goto B43;
         if (x8 == 0) goto B43;
-
-    B41:
-        // cmp w21, w8
-        if (ArmCondition.LT) goto B9;
-        return;
+        if (x8 == 0) goto B43;
+        if (x0 == 0) goto B43;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B43;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B43;
+        if (x26 == 0) goto B43;
+        if (x8 != 0) goto B47;
 
     B43:
         UnresolvedCall();
+
+    B42:
+        return;
     }
 
     private void ClearColorData()
@@ -344,27 +342,29 @@ class EasyColorMixer
     B2:
         if (x8 == 0) goto B29;
         if (x21 == 0) goto B29;
-        if (w9 != 0) goto B6;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B6:
+    B37:
         if (x8 == 0) goto B29;
         if (x9 == 0) goto B29;
         if (x0 == 0) goto B29;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B11;
 
+    B38:
+
     B10:
 
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -374,9 +374,9 @@ class EasyColorMixer
         UnresolvedCall();
         UnresolvedCall();
         if (x21 == 0) goto B28;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
-        goto B10;
+        goto B38;
 
     B20:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -386,7 +386,7 @@ class EasyColorMixer
         if (x9 == 0) goto B29;
         if (x9 == 0) goto B29;
         if (x19 == 0) goto B29;
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
     B27:
@@ -424,63 +424,76 @@ class EasyColorMixer
         // fcmp s0, s2
         // fcmp s5, s2
         // fcmp s1, #0.0
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B28;
         goto B6;
 
-    B4:
+    B28:
         // fcmp s1, s3
         // fcmp s1, s2
-        // fcmp s10, #0.0
+        // fcmp s9, #0.0
         if (ArmCondition.PL) goto B6;
 
     B6:
         if (x2 == 0) goto B27;
         // fcmp s1, #0.0
-        if (ArmCondition.PL) goto B9;
-        goto B12;
+        if (ArmCondition.PL) goto B29;
+        goto B30;
 
-    B9:
-        // fcmp s1, s9
+    B29:
+        // fcmp s1, s8
         if (ArmCondition.LE) goto B11;
-        goto B12;
+        goto B30;
 
     B11:
 
-    B12:
+    B30:
         // fcmp s0, s1
         // fcmp s0, #0.0
-        // fcmp s11, #0.0
-        if (ArmCondition.NE) goto B16;
-
-    B14:
+        // fcmp s10, #0.0
+        if (ArmCondition.NE) goto B31;
 
     B15:
         return Result();
 
-    B16:
-        if (w8 == 0) goto B21;
-        if (w8 == 0) goto B22;
+    B31:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
 
-    B18:
+    B33:
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
         // fcmp s0, s1
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B39;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B41;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B26;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B23;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B44;
         goto B15;
 
-    B21:
-        UnresolvedCall();
-        if (w8 != 0) goto B18;
+    B39:
+        if (w8 == 0) goto B42;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B44;
+        goto B43;
 
-    B22:
-        UnresolvedCall();
-        goto B18;
+    B41:
+        return Result();
 
-    B23:
+    B26:
         goto B15;
-        goto B15;
-        goto B14;
-        goto B14;
+
+    B42:
+
+    B43:
+        return Result();
+
+    B44:
+        return Result();
 
     B27:
         UnresolvedCall();
@@ -494,63 +507,76 @@ class EasyColorMixer
         // fcmp s0, s2
         // fcmp s5, s2
         // fcmp s1, #0.0
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B28;
         goto B6;
 
-    B4:
+    B28:
         // fcmp s1, s3
         // fcmp s1, s2
-        // fcmp s10, #0.0
+        // fcmp s9, #0.0
         if (ArmCondition.PL) goto B6;
 
     B6:
         if (x2 == 0) goto B27;
         // fcmp s1, #0.0
-        if (ArmCondition.PL) goto B9;
-        goto B12;
+        if (ArmCondition.PL) goto B29;
+        goto B30;
 
-    B9:
-        // fcmp s1, s9
+    B29:
+        // fcmp s1, s8
         if (ArmCondition.LE) goto B11;
-        goto B12;
+        goto B30;
 
     B11:
 
-    B12:
+    B30:
         // fcmp s0, s1
         // fcmp s0, #0.0
-        // fcmp s11, #0.0
-        if (ArmCondition.NE) goto B16;
-
-    B14:
+        // fcmp s10, #0.0
+        if (ArmCondition.NE) goto B31;
 
     B15:
         return Result();
 
-    B16:
-        if (w8 == 0) goto B21;
-        if (w8 == 0) goto B22;
+    B31:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
 
-    B18:
+    B33:
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
         // fcmp s0, s1
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B39;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B41;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B26;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B23;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B44;
         goto B15;
 
-    B21:
-        UnresolvedCall();
-        if (w8 != 0) goto B18;
+    B39:
+        if (w8 == 0) goto B42;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B44;
+        goto B43;
 
-    B22:
-        UnresolvedCall();
-        goto B18;
+    B41:
+        return Result();
 
-    B23:
+    B26:
         goto B15;
-        goto B15;
-        goto B14;
-        goto B14;
+
+    B42:
+
+    B43:
+        return Result();
+
+    B44:
+        return Result();
 
     B27:
         UnresolvedCall();
@@ -559,51 +585,59 @@ class EasyColorMixer
     private void HSVToRGB(float h, float s, float v, out float r, out float g, out float b)
     {
         // fcmp s1, #0.0
-        if (ArmCondition.NE) goto B2;
+        if (ArmCondition.NE) goto B19;
         return;
 
-    B2:
-        if (w8 == 0) goto B8;
-        if (w8 != 0) goto B5;
-
-    B4:
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B5:
-        // fcmp s0, s1
+    B21:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        // fcmp s0, s3
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B28;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B31;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B32;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B10;
-        TailJumpIndirect(x10);
-        goto B12;
-
-    B8:
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
-        goto B4;
-
-    B10:
+        if (ArmCondition.NE) goto B34;
         return;
 
-    B12:
+    B28:
+        if (w8 == 0) goto B33;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
         return;
-        return;
-        goto B16;
 
-    B16:
+    B31:
+        return;
+
+    B32:
+        return;
+
+    B33:
+        return;
+
+    B34:
         return;
     }
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if (w9 == 0) goto B34;
 
-    B2:
+    B32:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B27;
 
-    B4:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -612,9 +646,9 @@ class EasyColorMixer
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B32;
 
-    B5:
+    B34:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B27;
@@ -634,7 +668,7 @@ class EasyColorMixer
         Core.Streaming.EasyColorMixer.ClearColorData(/* … */);
         if (x8 == 0) goto B29;
 
-    B14:
+    B35:
         goto B16;
 
     B15:
@@ -642,12 +676,12 @@ class EasyColorMixer
 
     B16:
         // cmp w23, w8
-        if (ArmCondition.GE) goto B22;
+        if (ArmCondition.GE) goto B38;
         UnityEngine.Playables.PlayableExtensions.GetInputWeight<__Il2CppFullySharedGenericStructType>(/* … */);
         // fcmp s0, #0.0
         if (ArmCondition.LS) goto B15;
         UnityEngine.Playables.PlayableExtensions.GetInput<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
     B20:
@@ -658,8 +692,8 @@ class EasyColorMixer
         Core.Streaming.EasyColorMixer.AddColorData(/* … */);
         goto B15;
 
-    B22:
-        if (w26 == 0) goto B25;
+    B38:
+        if (w25 == 0) goto B25;
         if (x8 == 0) goto B29;
         Core.Streaming.EasyColorMixer.ApplyColorData(/* … */);
         goto B27;
@@ -672,7 +706,7 @@ class EasyColorMixer
 
     B28:
         Core.Streaming.EasyColorMixer.ClearColorData(/* … */);
-        if (x8 != 0) goto B14;
+        if (x8 != 0) goto B35;
 
     B29:
         UnresolvedCall();

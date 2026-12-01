@@ -86,19 +86,19 @@ class ScreenLayerStampMissionSelect
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x0 == 0) goto B19;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B13:
-        if (x20 == 0) goto B19;
+    B22:
+        if (x0 == 0) goto B19;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B19;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B17:
-        if (x19 == 0) goto B19;
+    B26:
+        if (x0 == 0) goto B19;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B19:
@@ -260,19 +260,19 @@ class ScreenLayerStampMissionSelect
 
     private void OnClickLeftButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.PageChanger.Prev);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnClickRightButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.PageChanger.Next);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -336,14 +336,14 @@ class ScreenLayerStampMissionSelect
     B6:
         ScreenManager.GetNextUIScreenType(/* … */);
         // cmp w0, #0x100
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B13;
         return;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B10:
+    B14:
         if (x0 == 0) goto B12;
         TailCall(Sekai.OutGameController.PlayBgm);
 
@@ -358,7 +358,7 @@ class ScreenLayerStampMissionSelect
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 2828 bytes, 169 blocks, 58 conditional branches.
+        // Async MoveNext: 2784 bytes, 166 blocks, 55 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AssetBundleLoader.GetFullAssetName x1
@@ -384,11 +384,11 @@ class ScreenLayerStampMissionSelect
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x2
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 6, 3080 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 3032 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -403,7 +403,7 @@ class ScreenLayerStampMissionSelect
 
     private void OnSelectCellTabList(UIPartsLeftTabListCellBase.ViewData data)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -486,16 +486,16 @@ class ScreenLayerStampMissionSelect
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B13:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x22 == 0) goto B15;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -531,15 +531,15 @@ class ScreenLayerStampMissionSelect
         return;
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B10:
+    B15:
         AssetBundleNames.GetStampMissionSoundAssetName(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B12:
+    B16:
         if (x0 == 0) goto B14;
         TailCall(Sekai.OutGameController.PlayMenuBGM);
 
@@ -556,10 +556,10 @@ class ScreenLayerStampMissionSelect
 
     private void SetupEndAtTimeNode()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.StampMissionEndAtNode.UpdateView);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

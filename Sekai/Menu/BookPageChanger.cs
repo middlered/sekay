@@ -18,7 +18,7 @@ class BookPageChanger
 
     private Vector2 CalcMoveValue(PointerEventData eventData, bool isInputEnd)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -27,19 +27,19 @@ class BookPageChanger
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x23 == 0) goto B12;
+    B31:
+        if (x0 == 0) goto B12;
 
     B4:
         // cmp w22, w8
         if (ArmCondition.GE) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -50,31 +50,31 @@ class BookPageChanger
         UnresolvedCall();
         // cmp x8, x19
         if (ArmCondition.EQ) goto B19;
-        if (x23 != 0) goto B4;
+        if (x0 != 0) goto B4;
 
     B12:
         UnresolvedCall();
 
     B13:
-        if ((w20 & (1UL << 0)) != 0) goto B16;
+        if ((w20 & (1UL << 0)) != 0) goto B36;
         if (x19 == 0) goto B12;
         CallConstructor<System.Collections.Generic.KeyValuePair<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
-        if (w8 != 0) goto B18;
+    B36:
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B18:
+    B37:
         goto B30;
 
     B19:
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -151,12 +151,13 @@ class BookPageChanger
 
     public virtual void OnBeginDrag(PointerEventData eventData)
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         return;
 
-    B2:
+    B7:
         Menu.BookPageChanger.CalcMoveValue(/* … */);
-        if (w20 == 0) goto B4;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B4;
         _ = UnityEngine.Screen.dpi;
 
     B4:
@@ -165,12 +166,13 @@ class BookPageChanger
 
     public virtual void OnDrag(PointerEventData eventData)
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         return;
 
-    B2:
+    B7:
         Menu.BookPageChanger.CalcMoveValue(/* … */);
-        if (w20 == 0) goto B4;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B4;
         _ = UnityEngine.Screen.dpi;
 
     B4:
@@ -182,7 +184,8 @@ class BookPageChanger
         Menu.BookPageChanger.CalcMoveValue(/* … */);
         // cmp w20, #0
         _ = UnityEngine.Screen.width;
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         _ = UnityEngine.Screen.dpi;
 
     B2:
@@ -230,7 +233,8 @@ class BookPageChanger
     private void OnInputAction(PointerEventData eventData, bool isInputEnd)
     {
         Menu.BookPageChanger.CalcMoveValue(/* … */);
-        if (w20 == 0) goto B2;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B2;
         _ = UnityEngine.Screen.dpi;
 
     B2:
@@ -239,16 +243,24 @@ class BookPageChanger
 
     private void OnMove(Vector2 move)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B45;
+        if ((w8 & (1UL << 0)) == 0) goto B46;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B43:
+        // fcmp s8, s0
+        if (ArmCondition.EQ) goto B5;
+        goto B6;
 
-    B4:
+    B45:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+
+    B46:
+        UnresolvedCall();
         // fcmp s8, s0
         if (ArmCondition.NE) goto B6;
+
+    B5:
         // fcmp s9, s0
         if (ArmCondition.EQ) goto B37;
 
@@ -276,7 +288,7 @@ class BookPageChanger
         _ = UnityEngine.Transform.localScale;
         // fcmp s8, #0.0
         if (ArmCondition.PL) goto B21;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
     B18:
@@ -336,13 +348,13 @@ class BookPageChanger
     {
         if (x1 == 0) goto B12;
         // fcmp s0, #0.0
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B14;
 
     B2:
         return;
 
-    B3:
-        if (x21 == 0) goto B12;
+    B14:
+        if (x20 == 0) goto B12;
         _ = UnityEngine.Transform.localScale;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = ClientConfig.Inventory.PamphletPinchOutMinScale;
@@ -379,11 +391,10 @@ class BookPageChanger
 
     B2:
         if (x20 == 0) goto B14;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         if (w8 == 0) goto B12;
+
+    B6:
         if (w8 == 0) goto B13;
 
     B7:
@@ -398,6 +409,10 @@ class BookPageChanger
 
     B11:
         return;
+
+    B17:
+        UnresolvedCall();
+        if (w8 != 0) goto B6;
 
     B12:
         UnresolvedCall();
@@ -453,10 +468,10 @@ class BookPageChanger
 
     public void Release()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.Book.BookView.Release);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -486,10 +501,10 @@ class BookPageChanger
 
     public void SetPageAnim(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.Book.BookView.SetPageAnim);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -535,10 +550,10 @@ class BookPageChanger
 
     public void Setup(PamphletBuildData buildData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.Menu.BookPageChanger.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -549,8 +564,8 @@ class BookPageChanger
 
     B2:
         if (x8 == 0) goto B10;
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B5:
         if (w8 == 0) goto B9;
@@ -560,9 +575,9 @@ class BookPageChanger
         // fcmp d0, d1
         return Result();
 
-    B7:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B8:
         UnresolvedCall();
@@ -578,10 +593,10 @@ class BookPageChanger
 
     public float get_CurrentPosition()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.Book.BookView.get_CurrentPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -602,10 +617,10 @@ class BookPageChanger
 
     public int get_ViewCount()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.Book.BookView.get_ViewCount);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

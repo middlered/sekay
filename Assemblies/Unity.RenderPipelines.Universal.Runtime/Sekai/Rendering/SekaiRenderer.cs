@@ -103,18 +103,16 @@ class SekaiRenderer
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
         UnresolvedCall();
         CallConstructor<Rendering.SekaiBuffer>(/* … */);
-        goto B22;
-
-    B21:
 
     B22:
         UnresolvedCall();
         if (w8 == 0) goto B25;
         _ = UnityEngine.Rendering.Universal.UniversalRenderPipeline.asset;
-        if (x0 != 0) goto B26;
+        if (x0 != 0) goto B74;
         goto B36;
 
     B25:
@@ -122,8 +120,9 @@ class SekaiRenderer
         _ = UnityEngine.Rendering.Universal.UniversalRenderPipeline.asset;
         if (x0 == 0) goto B36;
 
-    B26:
-        if (w8 == 0) goto B36;
+    B74:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B36;
         UnityEngine.Rendering.Universal.LightCookieManager.Settings.Create(/* … */);
         if (w8 == 0) goto B31;
         _ = UnityEngine.Rendering.Universal.UniversalRenderPipeline.asset;
@@ -155,18 +154,22 @@ class SekaiRenderer
         UnresolvedCall();
 
     B36:
-        if (w8 != 0) goto B38;
+        if (w8 != 0) goto B75;
         UnresolvedCall();
 
-    B38:
+    B75:
         UnresolvedCall();
         // cmp w8, #2
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.Universal.Internal.ForwardLights>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B40;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         _ = UnityEngine.SystemInfo.graphicsDeviceType;
         // cmp w0, #8
+        goto B40;
+
+    B21:
 
     B40:
         UnresolvedCall();
@@ -244,11 +247,10 @@ class SekaiRenderer
 
     B55:
         if (x21 == 0) goto B71;
-        if (w8 != 0) goto B58;
+        if (w9 != 0) goto B79;
         UnresolvedCall();
 
-    B58:
-        // cmp w22, #0
+    B79:
         UnityEngine.Rendering.Universal.UniversalRenderPipeline.MakeRenderTextureGraphicsFormat(/* … */);
 
     B59:
@@ -320,7 +322,7 @@ class SekaiRenderer
     B5:
         _ = UnityEngine.SystemInfo.graphicsDeviceType;
         // cmp w0, #0xb
-        goto B9;
+        goto B10;
 
     B6:
         UnresolvedCall();
@@ -337,9 +339,9 @@ class SekaiRenderer
 
     B8:
 
-    B9:
-        // cmp w19, #0
+    B10:
         // cmp w21, #2
+        // cmp w19, #0
         // cmp w22, #0
         // cmp w9, #0
         return Result();
@@ -396,23 +398,22 @@ class SekaiRenderer
         if (w0 == 0) goto B29;
         Rendering.SekaiRenderer.CanCopyDepth(/* … */);
         if (w0 == 0) goto B23;
-        // cmp w8, #0
-        // ccmp w8, #1, #0, ne
-        // ccmp w8, #2, #4, ne
-        if (w10 == 0) goto B20;
+        // cmp w9, #1
+        // cmp w9, #2
+        if (w9 == 0) goto B101;
         // cmp w10, #0
-        // cmp w9, #0
-        if ((w8 & (1UL << 0)) == 0) goto B21;
+        // cmp w11, #0x10
+        if (ArmCondition.NE) goto B102;
         goto B23;
 
-    B20:
-        // cmp w9, #0
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+    B101:
+        // cmp w10, #0
+        // cmp w11, #0x10
+        if (ArmCondition.EQ) goto B23;
 
-    B21:
-        if (w10 == 0) goto B23;
-        // cmp w8, #0x10
-        if (ArmCondition.NE) goto B27;
+    B102:
+        if (w8 == 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B23:
         if (w8 != 0) goto B25;
@@ -645,10 +646,10 @@ class SekaiRenderer
 
     internal override void EnableSwapBufferMSAA(bool enable)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.Rendering.SekaiRenderTargetBufferSystem.EnableMSAA);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -694,7 +695,7 @@ class SekaiRenderer
         if (x0 == 0) goto B15;
         goto B5;
 
-    B4:
+    B16:
         // cmp w8, w19
         // cmp w11, #0
         // cmp w8, w9
@@ -709,22 +710,22 @@ class SekaiRenderer
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B15;
         // cmp w12, w11
-        if (ArmCondition.LO) goto B4;
+        if (ArmCondition.LO) goto B16;
         // cmp x10, x9
-        if (ArmCondition.NE) goto B4;
-        goto B4;
+        if (ArmCondition.NE) goto B16;
+        goto B16;
 
     B10:
         UnityEngine.Rendering.Universal.CameraData.IsTemporalAAEnabled(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B18;
         goto B13;
 
-    B12:
-        if ((w27 & (1UL << 0)) == 0) goto B14;
+    B18:
+        if ((w28 & (1UL << 0)) == 0) goto B19;
 
     B13:
 
-    B14:
+    B19:
         return Result();
 
     B15:
@@ -735,18 +736,16 @@ class SekaiRenderer
     {
         Rendering.SekaiRenderer.CanCopyDepth(/* … */);
         if (w0 == 0) goto B5;
-        // cmp w8, #0
-        // ccmp w8, #1, #0, ne
-        // ccmp w8, #2, #4, ne
+        // cmp w9, #1
+        // cmp w9, #2
         if (w10 == 0) goto B3;
-        // cmp w10, #0
-        goto B4;
+        goto B8;
 
     B3:
 
-    B4:
+    B8:
         // cmp w9, #0
-        // cmp w9, #0x10
+        // cmp w11, #0x10
 
     B5:
         return Result();
@@ -791,17 +790,12 @@ class SekaiRenderer
 
     private bool PlatformRequiresExplicitMsaaResolve()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        _ = UnityEngine.SystemInfo.supportsMultisampleAutoResolve;
-        if (w0 != 0) goto B4;
-        goto B8;
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
+
+    B11:
         _ = UnityEngine.SystemInfo.supportsMultisampleAutoResolve;
         if (w0 == 0) goto B8;
-
-    B4:
         if (w8 == 0) goto B7;
         _ = UnityEngine.Application.isMobilePlatform;
         if ((w0 & (1UL << 0)) == 0) goto B8;
@@ -869,7 +863,8 @@ class SekaiRenderer
 
     B2:
         if (w8 != 0) goto B4;
-        if (w8 == 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B30;
 
     B4:
         // cmp w8, #1
@@ -885,7 +880,7 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B13;
         if (x8 == 0) goto B43;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B30;
 
@@ -906,32 +901,31 @@ class SekaiRenderer
         UnityEngine.Object.op_Inequality(/* … */);
         if (x0 == 0) goto B43;
         _ = UnityEngine.Experimental.Rendering.XRPass.enabled;
-        if (w0 == 0) goto B20;
+        if (w0 == 0) goto B46;
         if (x8 == 0) goto B43;
         // cmp w8, w25
 
-    B20:
-        if (w8 == 0) goto B25;
+    B46:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         _ = UnityEngine.Rendering.Universal.PostProcessPasses.isCreated;
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B48;
 
-    B23:
+    B47:
         // cmp w8, #0
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         goto B31;
 
     B25:
-        if (w8 == 0) goto B23;
+        if (w8 == 0) goto B47;
 
-    B26:
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B31;
+    B48:
+        if ((w8 & (1UL << 0)) == 0) goto B31;
 
     B27:
         if ((w8 & (1UL << 0)) != 0) goto B29;
-        if (w8 == 0) goto B38;
+        if ((w8 & (1UL << 0)) == 0) goto B38;
 
     B29:
         // cmp x26, #0
@@ -978,8 +972,8 @@ class SekaiRenderer
 
     public override void Setup(ScriptableRenderContext context, ref RenderingData renderingData)
     {
-        // Generated implementations: 2, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 84 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B518;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1009,7 +1003,7 @@ class SekaiRenderer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B518:
         if (x0 == 0) goto B505;
         UnityEngine.Rendering.Universal.Internal.ForwardLights.PreSetup(/* … */);
         if (x0 == 0) goto B22;
@@ -1025,10 +1019,10 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.DebugHandler.ConfigureColorDescriptorForDebugScreen(/* … */);
         if (x0 == 0) goto B505;
         _ = UnityEngine.Rendering.Universal.DebugHandler.DebugScreenColorHandle;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B523;
         UnresolvedCall();
 
-    B12:
+    B523:
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
         UnityEngine.Rendering.Universal.DebugHandler.ConfigureDepthDescriptorForDebugScreen(/* … */);
         if (x0 == 0) goto B505;
@@ -1049,16 +1043,15 @@ class SekaiRenderer
 
     B22:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B524;
 
-    B24:
+    B524:
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
         _ = UnityEngine.Rendering.Universal.CameraData.isPreviewCamera;
         if (x8 == 0) goto B505;
         if (w8 == 0) goto B27;
         // cmp w8, #1
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B30;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
 
     B27:
         if (w8 == 0) goto B31;
@@ -1066,10 +1059,10 @@ class SekaiRenderer
         if (w0 == 0) goto B32;
 
     B29:
-        goto B33;
+        goto B527;
 
     B30:
-        goto B33;
+        goto B527;
 
     B31:
         UnresolvedCall();
@@ -1078,7 +1071,7 @@ class SekaiRenderer
 
     B32:
 
-    B33:
+    B527:
         Rendering.SekaiRenderer.GetRenderPassInputs(/* … */);
         UnityEngine.Rendering.Universal.RenderingLayerUtils.RequireRenderingLayers(/* … */);
         _ = UnityEngine.SystemInfo.graphicsDeviceType;
@@ -1104,31 +1097,32 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B99;
         if (x8 == 0) goto B505;
-        if (w8 != 0) goto B99;
+        if ((w8 & (1UL << 0)) != 0) goto B99;
         // cmp w8, #1
         if (ArmCondition.NE) goto B99;
-        goto B47;
+        goto B530;
 
     B46:
 
-    B47:
-        if (x0 == 0) goto B64;
+    B530:
+        if (x0 == 0) goto B534;
         UnityEngine.Rendering.Universal.Internal.DeferredLights.ResolveMixedLightingMode(/* … */);
         if (x8 == 0) goto B505;
         // cmp w9, #1
-        if (w8 == 0) goto B64;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B534;
         if (x0 == 0) goto B505;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B52:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B62;
-        if ((w9 & (1UL << 0)) != 0) goto B56;
+        if ((w9 & (1UL << 0)) != 0) goto B533;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B57;
         goto B58;
 
-    B56:
+    B533:
         if ((w9 & (1UL << 0)) != 0) goto B58;
 
     B57:
@@ -1146,132 +1140,142 @@ class SekaiRenderer
     B62:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B63:
-
-    B64:
-        if (w8 == 0) goto B72;
+    B534:
+        if ((w8 & (1UL << 0)) == 0) goto B541;
         _ = UnityEngine.Rendering.Universal.PostProcessPasses.isCreated;
-        if (w8 == 0) goto B73;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B542;
 
-    B66:
+    B536:
+        if ((w25 & (1UL << 0)) != 0) goto B543;
+
+    B537:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B68;
+
+    B75:
+        _ = UnityEngine.Rendering.Universal.CameraData.isSceneViewCamera;
+        if ((w0 & (1UL << 0)) != 0) goto B544;
+
+    B538:
+        _ = UnityEngine.Rendering.Universal.CameraData.isPreviewCamera;
+        Rendering.SekaiRenderer.CanCopyDepth(/* … */);
+        if (w0 != 0) goto B545;
+
+    B539:
+        if ((w8 & (1UL << 0)) != 0) goto B549;
+        goto B548;
+
+    B541:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B536;
+
+    B542:
         _ = UnityEngine.Rendering.Universal.PostProcessPasses.isCreated;
-        if (w25 == 0) goto B74;
+        if ((w25 & (1UL << 0)) == 0) goto B537;
 
-    B67:
-        if (w8 == 0) goto B75;
+    B543:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B75;
 
     B68:
         _ = UnityEngine.Rendering.Universal.PostProcessPasses.isCreated;
         _ = UnityEngine.Rendering.Universal.CameraData.isSceneViewCamera;
-        if ((w0 & (1UL << 0)) == 0) goto B76;
+        if ((w0 & (1UL << 0)) == 0) goto B538;
 
-    B69:
+    B544:
         Rendering.SekaiRenderer.CanCopyDepth(/* … */);
-        if (w0 != 0) goto B77;
+        if (w0 == 0) goto B539;
 
-    B70:
-        if (w8 == 0) goto B81;
-        goto B83;
-
-    B72:
-        if (w8 != 0) goto B66;
-
-    B73:
-        if (w25 != 0) goto B67;
-
-    B74:
-        if (w8 != 0) goto B68;
-
-    B75:
-        _ = UnityEngine.Rendering.Universal.CameraData.isSceneViewCamera;
-        if ((w0 & (1UL << 0)) != 0) goto B69;
-
-    B76:
-        _ = UnityEngine.Rendering.Universal.CameraData.isPreviewCamera;
-        Rendering.SekaiRenderer.CanCopyDepth(/* … */);
-        if (w0 == 0) goto B70;
-
-    B77:
-        // cmp w8, #0
-        // ccmp w8, #1, #0, ne
-        // ccmp w8, #2, #4, ne
+    B545:
+        // cmp w9, #1
+        // cmp w9, #2
         if (w10 == 0) goto B79;
-        // cmp w10, #0
-        goto B80;
+        goto B547;
 
     B79:
 
-    B80:
+    B547:
         // cmp w9, #0
-        // cmp w9, #0x10
-        if (w8 != 0) goto B83;
+        // cmp w11, #0x10
+        if ((w8 & (1UL << 0)) != 0) goto B549;
 
-    B81:
-        if ((w28 & (1UL << 0)) != 0) goto B83;
-        // cmp w8, #2
+    B548:
+        if ((w8 & (1UL << 0)) == 0) goto B551;
 
-    B83:
+    B549:
         if (w8 == 0) goto B85;
+
+    B550:
         Rendering.SekaiRenderer.CanCopyDepth(/* … */);
-        // cmp w20, #2
-        goto B86;
+        // cmp w23, #2
+        // cmp w22, #0
+        goto B552;
+
+    B551:
+        // cmp w8, #2
+        if (w8 != 0) goto B550;
 
     B85:
 
-    B86:
-        if (w8 == 0) goto B96;
+    B552:
+        if (w23 == 0) goto B556;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B95;
+        if (ArmCondition.NE) goto B554;
         _ = UnityEngine.GL.wireframe;
-        if ((w0 & (1UL << 0)) != 0) goto B95;
+        if ((w0 & (1UL << 0)) != 0) goto B554;
         if (x0 == 0) goto B91;
         _ = UnityEngine.Rendering.Universal.DebugHandler.IsActiveModeUnsupportedForDeferred;
-        if ((w0 & (1UL << 0)) != 0) goto B95;
+        if ((w0 & (1UL << 0)) != 0) goto B554;
 
     B91:
-        if (x0 == 0) goto B95;
+        if (x0 == 0) goto B554;
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
-        if (w0 == 0) goto B95;
+        if (w0 == 0) goto B554;
         if (x8 == 0) goto B505;
-        if (w8 == 0) goto B103;
+        if ((w8 & (1UL << 0)) == 0) goto B561;
 
-    B95:
+    B554:
+        if ((w22 & (1UL << 0)) == 0) goto B562;
+        goto B557;
 
-    B96:
-        // cmp w9, #0
-        if (w21 == 0) goto B104;
+    B556:
+        if ((w22 & (1UL << 0)) == 0) goto B562;
 
-    B97:
-        if (x8 == 0) goto B505;
-        // cmp w9, #1
-        // cmp w11, #0x1f4
-        // tst x28, #1
-        goto B107;
+    B557:
+        if (w10 == 0) goto B560;
+        if (x10 == 0) goto B505;
+        goto B564;
+
+    B560:
+        goto B565;
 
     B99:
         if (w8 == 0) goto B102;
         // cmp w8, #1
         if (ArmCondition.NE) goto B510;
-        goto B47;
+        goto B530;
 
     B102:
-        goto B47;
+        goto B530;
 
-    B103:
+    B561:
+        // cmp w26, #0
         // cmp w8, #1
-        // cmp w9, #0
-        if (w21 != 0) goto B97;
+        if ((w22 & (1UL << 0)) != 0) goto B557;
 
-    B104:
-        if (w8 == 0) goto B168;
-        if (x8 == 0) goto B505;
+    B562:
+        if (x10 == 0) goto B505;
+        // cmp w11, #0x1f4
+        // cmp w13, #1
+        // tst w13, #1
 
-    B107:
+    B564:
 
-    B108:
+    B565:
         Rendering.SekaiRenderer.RequiresIntermediateColorTexture(/* … */);
         // cmp w8, #0
-        // cmp w9, #0
+        // cmp w8, #0
         // cmp w8, #1
         if (ArmCondition.NE) goto B118;
         _ = UnityEngine.GL.wireframe;
@@ -1285,22 +1289,20 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B118;
         if (x8 == 0) goto B505;
-        if (w8 != 0) goto B118;
+        if ((w8 & (1UL << 0)) != 0) goto B118;
         // cmp w8, #1
         if (ArmCondition.NE) goto B118;
-        // cmp w8, #0
-        goto B119;
+        goto B568;
 
     B118:
 
-    B119:
+    B568:
         if (x0 == 0) goto B505;
         _ = UnityEngine.Experimental.Rendering.XRPass.enabled;
-        // cmp w0, #0
-        if (w8 != 0) goto B122;
+        if (w8 != 0) goto B570;
         UnresolvedCall();
 
-    B122:
+    B570:
         _ = UnityEngine.Rendering.RTHandles.rtHandleProperties;
         // fcmp s0, s1
         if (ArmCondition.NE) goto B126;
@@ -1310,56 +1312,53 @@ class SekaiRenderer
     B125:
         _ = UnityEngine.Rendering.RTHandles.rtHandleProperties;
         // fcmp s0, s1
-        if (ArmCondition.EQ) goto B127;
+        if (ArmCondition.EQ) goto B572;
 
     B126:
 
-    B127:
-        // cmp w20, #0
+    B572:
         if (w8 != 0) goto B129;
         UnresolvedCall();
 
     B129:
         _ = UnityEngine.Rendering.RTHandles.rtHandleProperties;
         // fcmp s0, s1
-        if (ArmCondition.NE) goto B135;
+        if (ArmCondition.NE) goto B574;
         if (w8 != 0) goto B132;
         UnresolvedCall();
 
     B132:
         _ = UnityEngine.Rendering.RTHandles.rtHandleProperties;
         // fcmp s0, s1
-        if (ArmCondition.NE) goto B135;
-        if (w8 != 0) goto B137;
-        goto B136;
+        if (ArmCondition.NE) goto B574;
+        if ((w8 & (1UL << 0)) == 0) goto B575;
+        goto B576;
 
-    B135:
-        // cmp w20, #0
-        // cmp w8, #0
-        if (w8 != 0) goto B137;
+    B574:
+        if ((w8 & (1UL << 0)) != 0) goto B576;
 
-    B136:
-        if (w8 == 0) goto B138;
+    B575:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B577;
 
-    B137:
-        // cmp w8, #0
+    B576:
 
-    B138:
+    B577:
         UnityEngine.RenderTextureDescriptor.set_useMipMap(/* … */);
         UnityEngine.RenderTextureDescriptor.set_autoGenerateMips(/* … */);
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
-        if (x20 == 0) goto B505;
-        if ((w8 & (1UL << 0)) != 0) goto B141;
+        if (x28 == 0) goto B505;
+        if ((w8 & (1UL << 0)) != 0) goto B579;
         UnresolvedCall();
 
-    B141:
+    B579:
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         // cmp w8, #2
-        if (ArmCondition.LT) goto B143;
+        if (ArmCondition.LT) goto B580;
         Rendering.SekaiRenderTargetBufferSystem.EnableMSAA(/* … */);
 
-    B143:
-        if (w8 == 0) goto B156;
+    B580:
+        if (w8 == 0) goto B583;
         if (x0 == 0) goto B505;
         UnityEngine.Component.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B505;
@@ -1381,51 +1380,47 @@ class SekaiRenderer
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w21, #0
         if (x8 != 0) goto B176;
         goto B505;
 
-    B156:
-        if (x25 == 0) goto B505;
+    B583:
+        if (x0 == 0) goto B505;
         _ = UnityEngine.Camera.sceneViewFilterMode;
         // cmp w21, #0
-        // cmp w0, #1
+        // ccmp w0, #1, #4, ne
         UnityEngine.Rendering.RenderTargetIdentifier.op_Implicit(/* … */);
         if (x0 == 0) goto B505;
         _ = UnityEngine.Experimental.Rendering.XRPass.enabled;
-        if (w0 == 0) goto B161;
+        if (w0 == 0) goto B159;
         if (x8 == 0) goto B505;
 
-    B161:
+    B159:
         if (x8 == 0) goto B169;
         UnityEngine.Rendering.RenderTargetIdentifier.op_Inequality(/* … */);
-        if (w0 == 0) goto B165;
+        if (w0 == 0) goto B588;
         UnityEngine.Rendering.RTHandleStaticHelpers.SetRTHandleUserManagedWrapper(/* … */);
-        if (w28 == 0) goto B172;
-        goto B166;
+        if ((w22 & (1UL << 0)) != 0) goto B589;
+        goto B591;
 
-    B165:
-        if (w28 == 0) goto B172;
+    B588:
+        if ((w22 & (1UL << 0)) == 0) goto B591;
 
-    B166:
-        Rendering.SekaiRenderer.CreateCameraRenderTarget(/* … */);
-        if (w26 == 0) goto B175;
-        goto B173;
-
-    B168:
-        goto B108;
+    B589:
+        if (w23 != 0) goto B173;
+        goto B175;
 
     B169:
-        if (w8 != 0) goto B171;
+        if (w8 != 0) goto B590;
         UnresolvedCall();
 
-    B171:
+    B590:
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
         UnresolvedCall();
-        if (w28 != 0) goto B166;
+        if ((w22 & (1UL << 0)) != 0) goto B589;
 
-    B172:
-        if (w26 == 0) goto B175;
+    B591:
+        Rendering.SekaiRenderer.CreateCameraRenderTarget(/* … */);
+        if (w23 == 0) goto B175;
 
     B173:
         if (x8 == 0) goto B505;
@@ -1444,33 +1439,42 @@ class SekaiRenderer
 
     B179:
         UnityEngine.Rendering.Universal.ScriptableRenderer.ConfigureCameraTarget(/* … */);
-        if (w8 == 0) goto B183;
-        if (x27 == 0) goto B184;
+        if (w8 == 0) goto B593;
+        if (x26 == 0) goto B184;
 
     B181:
-        if (x24 != 0) goto B187;
+        if (x24 != 0) goto B595;
         goto B505;
 
-    B183:
+    B593:
         UnresolvedCall();
-        if (x27 != 0) goto B181;
+        if (x26 != 0) goto B181;
 
     B184:
-        if (w9 != 0) goto B186;
+        if (w9 != 0) goto B417;
         UnresolvedCall();
 
-    B186:
+    B417:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x24 == 0) goto B505;
 
-    B187:
+    B595:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
-        if ((w23 & (1UL << 0)) == 0) goto B197;
-        if (x0 == 0) goto B198;
+        if (w22 == 0) goto B598;
+        if (x0 != 0) goto B602;
+        goto B199;
 
-    B189:
+    B598:
+        if (w8 == 0) goto B601;
+        if (x0 != 0) goto B602;
+        goto B199;
+
+    B601:
+        if (x0 == 0) goto B199;
+
+    B602:
         UnityEngine.Rendering.Universal.DebugHandler.IsActiveForCamera(/* … */);
         if (w0 == 0) goto B199;
         if (x0 == 0) goto B505;
@@ -1478,19 +1482,18 @@ class SekaiRenderer
         if (x0 == 0) goto B505;
         // cmp w8, #1
         _ = UnityEngine.Rendering.Universal.DebugHandler.IsLightingActive;
-        if ((w8 & (1UL << 0)) != 0) goto B194;
-
-    B194:
-        if (w8 == 0) goto B199;
-        if (x0 == 0) goto B505;
-        _ = UnityEngine.Rendering.Universal.DebugHandler.IsRenderPassSupported;
+        if ((w8 & (1UL << 0)) == 0) goto B389;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B195;
         goto B199;
 
-    B197:
-        // cmp w8, #0
-        if (x0 != 0) goto B189;
+    B389:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B199;
 
-    B198:
+    B195:
+        if (x0 == 0) goto B505;
+        _ = UnityEngine.Rendering.Universal.DebugHandler.IsRenderPassSupported;
 
     B199:
         if (x8 == 0) goto B505;
@@ -1507,17 +1510,16 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B210;
         if (x8 == 0) goto B505;
-        if (w8 != 0) goto B210;
+        if ((w8 & (1UL << 0)) != 0) goto B210;
         // cmp w8, #1
         if (ArmCondition.NE) goto B210;
-        // cmp w8, #0
-        goto B211;
+        goto B143;
 
     B210:
 
-    B211:
+    B143:
         if (w8 == 0) goto B234;
-        if (w27 == 0) goto B222;
+        if ((w22 & (1UL << 0)) == 0) goto B222;
         // cmp w8, #1
         if (ArmCondition.NE) goto B226;
         _ = UnityEngine.GL.wireframe;
@@ -1531,7 +1533,7 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B226;
         if (x8 == 0) goto B505;
-        if (w8 != 0) goto B226;
+        if ((w8 & (1UL << 0)) != 0) goto B226;
         // cmp w8, #1
         if (ArmCondition.NE) goto B226;
 
@@ -1559,7 +1561,7 @@ class SekaiRenderer
     B229:
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
         if (x8 == 0) goto B505;
-        if (x20 == 0) goto B505;
+        if (x23 == 0) goto B505;
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
         if (w8 != 0) goto B233;
         UnresolvedCall();
@@ -1573,31 +1575,31 @@ class SekaiRenderer
 
     B235:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B250;
+        if (ArmCondition.NE) goto B615;
         _ = UnityEngine.GL.wireframe;
-        if ((w0 & (1UL << 0)) != 0) goto B250;
+        if ((w0 & (1UL << 0)) != 0) goto B615;
         if (x0 == 0) goto B239;
         _ = UnityEngine.Rendering.Universal.DebugHandler.IsActiveModeUnsupportedForDeferred;
-        if ((w0 & (1UL << 0)) != 0) goto B250;
+        if ((w0 & (1UL << 0)) != 0) goto B615;
 
     B239:
-        if (x0 == 0) goto B250;
+        if (x0 == 0) goto B615;
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
-        if (w0 == 0) goto B250;
+        if (w0 == 0) goto B615;
         if (x0 == 0) goto B505;
-        if (w8 != 0) goto B250;
+        if ((w8 & (1UL << 0)) != 0) goto B615;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B250;
+        if (ArmCondition.NE) goto B615;
         _ = UnityEngine.Rendering.Universal.Internal.DeferredLights.UseRenderingLayers;
-        if (w0 == 0) goto B250;
+        if (w0 == 0) goto B615;
         if (x0 == 0) goto B505;
         _ = UnityEngine.Rendering.Universal.Internal.DeferredLights.GBufferRenderingLayers;
-        if (x20 == 0) goto B505;
+        if (x22 == 0) goto B505;
         // cmp w0, w8
         if (ArmCondition.HS) goto B511;
         if (x8 == 0) goto B505;
 
-    B250:
+    B615:
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B252;
 
@@ -1615,7 +1617,7 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B275;
         if (x0 == 0) goto B505;
-        if (w8 != 0) goto B275;
+        if ((w8 & (1UL << 0)) != 0) goto B275;
         // cmp w8, #1
         if (ArmCondition.NE) goto B275;
         _ = UnityEngine.Rendering.Universal.Internal.DeferredLights.UseRenderingLayers;
@@ -1627,23 +1629,23 @@ class SekaiRenderer
 
     B264:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B307;
+        if (ArmCondition.NE) goto B623;
         _ = UnityEngine.GL.wireframe;
-        if ((w0 & (1UL << 0)) != 0) goto B307;
+        if ((w0 & (1UL << 0)) != 0) goto B623;
         if (x0 == 0) goto B268;
         _ = UnityEngine.Rendering.Universal.DebugHandler.IsActiveModeUnsupportedForDeferred;
-        if ((w0 & (1UL << 0)) != 0) goto B307;
+        if ((w0 & (1UL << 0)) != 0) goto B623;
 
     B268:
-        if (x0 == 0) goto B307;
+        if (x0 == 0) goto B623;
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
-        if (w0 == 0) goto B307;
+        if (w0 == 0) goto B623;
         if (x0 == 0) goto B505;
-        if (w8 != 0) goto B307;
+        if ((w8 & (1UL << 0)) != 0) goto B623;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B307;
+        if (ArmCondition.NE) goto B623;
         _ = UnityEngine.Rendering.Universal.Internal.DeferredLights.UseRenderingLayers;
-        if (w0 == 0) goto B307;
+        if (w0 == 0) goto B623;
         goto B235;
 
     B275:
@@ -1664,7 +1666,7 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B288;
         if (x0 == 0) goto B505;
-        if (w8 != 0) goto B288;
+        if ((w8 & (1UL << 0)) != 0) goto B288;
         // cmp w8, #1
         if (ArmCondition.NE) goto B288;
         _ = UnityEngine.Rendering.Universal.Internal.DeferredLights.UseRenderingLayers;
@@ -1683,29 +1685,29 @@ class SekaiRenderer
 
     B291:
         if (x8 == 0) goto B505;
-        if (x20 == 0) goto B505;
+        if (x23 == 0) goto B505;
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
         UnityEngine.Rendering.Universal.RenderingLayerUtils.SetupProperties(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B304;
+        if (ArmCondition.NE) goto B622;
         _ = UnityEngine.GL.wireframe;
-        if ((w0 & (1UL << 0)) != 0) goto B304;
+        if ((w0 & (1UL << 0)) != 0) goto B622;
         if (x0 == 0) goto B297;
         _ = UnityEngine.Rendering.Universal.DebugHandler.IsActiveModeUnsupportedForDeferred;
-        if ((w0 & (1UL << 0)) != 0) goto B304;
+        if ((w0 & (1UL << 0)) != 0) goto B622;
 
     B297:
-        if (x0 == 0) goto B304;
+        if (x0 == 0) goto B622;
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
-        if (w0 == 0) goto B304;
+        if (w0 == 0) goto B622;
         if (x8 == 0) goto B505;
-        if (w8 != 0) goto B304;
+        if ((w8 & (1UL << 0)) != 0) goto B622;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B304;
+        if (ArmCondition.NE) goto B622;
         if (x8 == 0) goto B505;
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
 
-    B304:
+    B622:
         if (w8 != 0) goto B306;
         UnresolvedCall();
 
@@ -1713,32 +1715,31 @@ class SekaiRenderer
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
         UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
 
-    B307:
+    B623:
+        if ((w8 & (1UL << 0)) == 0) goto B363;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B363;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B321;
+        if (ArmCondition.NE) goto B627;
         _ = UnityEngine.GL.wireframe;
-        if ((w0 & (1UL << 0)) != 0) goto B321;
+        if ((w0 & (1UL << 0)) != 0) goto B627;
         if (x0 == 0) goto B312;
         _ = UnityEngine.Rendering.Universal.DebugHandler.IsActiveModeUnsupportedForDeferred;
-        if ((w0 & (1UL << 0)) != 0) goto B321;
+        if ((w0 & (1UL << 0)) != 0) goto B627;
 
     B312:
-        if (x0 == 0) goto B321;
+        if (x0 == 0) goto B627;
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
-        if (w0 == 0) goto B321;
+        if (w0 == 0) goto B627;
         if (x0 == 0) goto B505;
-        if (w8 != 0) goto B321;
+        if ((w8 & (1UL << 0)) != 0) goto B627;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B321;
+        if (ArmCondition.NE) goto B627;
         _ = UnityEngine.Rendering.Universal.Internal.DeferredLights.GBufferNormalSmoothnessIndex;
-        if (x20 == 0) goto B505;
+        if (x22 == 0) goto B505;
         // cmp w0, w8
         if (ArmCondition.HS) goto B511;
         if (x8 == 0) goto B505;
 
-    B321:
+    B627:
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         // cmp w8, #0
         // cmp w8, #1
@@ -1753,8 +1754,8 @@ class SekaiRenderer
         if (x0 == 0) goto B331;
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B331;
-        if (x21 == 0) goto B505;
-        if (w8 != 0) goto B331;
+        if (x24 == 0) goto B505;
+        if ((w8 & (1UL << 0)) != 0) goto B331;
         // cmp w8, #1
         if (ArmCondition.NE) goto B331;
         _ = UnityEngine.Rendering.Universal.Internal.DeferredLights.GBufferNormalSmoothnessIndex;
@@ -1782,8 +1783,8 @@ class SekaiRenderer
         if (x0 == 0) goto B344;
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B344;
-        if (x21 == 0) goto B505;
-        if (w8 != 0) goto B344;
+        if (x24 == 0) goto B505;
+        if ((w8 & (1UL << 0)) != 0) goto B344;
         // cmp w8, #1
         if (ArmCondition.NE) goto B344;
         _ = UnityEngine.Rendering.Universal.Internal.DeferredLights.GBufferNormalSmoothnessIndex;
@@ -1799,7 +1800,7 @@ class SekaiRenderer
 
     B347:
         if (x8 == 0) goto B505;
-        if (x20 == 0) goto B505;
+        if (x23 == 0) goto B505;
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
         // cmp w8, #1
         if (ArmCondition.NE) goto B360;
@@ -1814,22 +1815,22 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B360;
         if (x8 == 0) goto B505;
-        if (w8 != 0) goto B360;
+        if ((w8 & (1UL << 0)) != 0) goto B360;
         // cmp w8, #1
         if (ArmCondition.NE) goto B360;
         if (x8 == 0) goto B505;
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
 
     B360:
-        if (w8 != 0) goto B362;
+        if (w8 != 0) goto B636;
         UnresolvedCall();
 
-    B362:
+    B636:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
         UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
 
     B363:
-        if ((w8 & (1UL << 0)) != 0) goto B375;
+        if ((w8 & (1UL << 0)) != 0) goto B638;
         // cmp w8, #1
         if (ArmCondition.NE) goto B373;
         _ = UnityEngine.GL.wireframe;
@@ -1843,17 +1844,18 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B373;
         if (x8 == 0) goto B505;
-        if (w8 != 0) goto B373;
+        if ((w8 & (1UL << 0)) != 0) goto B373;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B375;
+        if (ArmCondition.EQ) goto B638;
 
     B373:
         if (x0 == 0) goto B505;
         UnityEngine.Rendering.Universal.Internal.DepthOnlyPass.Setup(/* … */);
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
 
-    B375:
-        if (w8 == 0) goto B378;
+    B638:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B378;
         if (x0 == 0) goto B505;
         UnityEngine.Rendering.Universal.Internal.CopyDepthPass.Setup(/* … */);
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
@@ -1862,10 +1864,10 @@ class SekaiRenderer
         if (w8 == 0) goto B384;
         if (x0 == 0) goto B505;
         UnityEngine.Rendering.Universal.Internal.ColorGradingLutPass.ConfigureDescriptor(/* … */);
-        if (w8 != 0) goto B382;
+        if (w8 != 0) goto B641;
         UnresolvedCall();
 
-    B382:
+    B641:
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
         if (x0 == 0) goto B505;
         UnityEngine.Rendering.Universal.Internal.ColorGradingLutPass.Setup(/* … */);
@@ -1878,10 +1880,10 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
 
     B387:
-        if (x0 == 0) goto B389;
+        if (x0 == 0) goto B642;
         Rendering.SekaiBuffer.Setup(/* … */);
 
-    B389:
+    B642:
         // cmp w8, #1
         if (ArmCondition.NE) goto B398;
         _ = UnityEngine.GL.wireframe;
@@ -1895,17 +1897,17 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B398;
         if (x8 == 0) goto B505;
-        if (w8 != 0) goto B398;
+        if ((w8 & (1UL << 0)) != 0) goto B398;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B419;
+        if (ArmCondition.EQ) goto B648;
 
     B398:
         if (x0 == 0) goto B505;
         _ = UnityEngine.Experimental.Rendering.XRPass.enabled;
-        if (w0 == 0) goto B401;
+        if (w0 == 0) goto B26;
         if (x8 == 0) goto B505;
 
-    B401:
+    B26:
         // cmp w8, #1
         // cmp w8, #1
         if (ArmCondition.NE) goto B407;
@@ -1928,65 +1930,65 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DrawObjectsWithRenderingLayersPass.Setup(/* … */);
 
     B410:
-        if (w8 == 0) goto B414;
-        if (x21 == 0) goto B415;
+        if (w8 == 0) goto B646;
+        if (x24 == 0) goto B415;
 
-    B412:
-        if (x24 != 0) goto B418;
+    B645:
+        if (x23 != 0) goto B418;
         goto B505;
 
-    B414:
+    B646:
         UnresolvedCall();
-        if (x21 != 0) goto B412;
+        if (x24 != 0) goto B645;
 
     B415:
-        if (w9 != 0) goto B417;
+        if (w9 != 0) goto B647;
         UnresolvedCall();
 
-    B417:
+    B647:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x24 == 0) goto B505;
+        if (x23 == 0) goto B505;
 
     B418:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
 
-    B419:
-        if (x0 == 0) goto B505;
+    B648:
+        if (x23 == 0) goto B505;
         _ = UnityEngine.Camera.clearFlags;
         // cmp w0, #1
-        if (ArmCondition.NE) goto B432;
+        if (ArmCondition.NE) goto B656;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B432;
+        if (ArmCondition.EQ) goto B656;
         _ = UnityEngine.RenderSettings.skybox;
-        if (w8 == 0) goto B425;
+        if (w9 == 0) goto B652;
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B426;
         goto B431;
 
-    B425:
+    B652:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B431;
 
     B426:
         UnityEngine.Component.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B432;
+        if (w0 == 0) goto B656;
         if (x0 == 0) goto B505;
         _ = UnityEngine.Skybox.material;
-        if (w8 != 0) goto B430;
+        if (w9 != 0) goto B655;
         UnresolvedCall();
 
-    B430:
+    B655:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B432;
+        if (w0 == 0) goto B656;
 
     B431:
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
 
-    B432:
-        if (w28 == 0) goto B446;
+    B656:
+        if ((w26 & (1UL << 0)) == 0) goto B659;
         // cmp w8, #1
         if (ArmCondition.NE) goto B444;
         _ = UnityEngine.GL.wireframe;
@@ -2000,21 +2002,22 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B444;
         if (x8 == 0) goto B505;
-        if (w8 != 0) goto B444;
+        if ((w8 & (1UL << 0)) != 0) goto B444;
         // cmp w8, #1
         if (ArmCondition.NE) goto B444;
-        if (w8 == 0) goto B444;
-        if ((w8 & (1UL << 0)) == 0) goto B451;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B444;
+        if ((w8 & (1UL << 0)) == 0) goto B660;
 
     B444:
         if (x0 == 0) goto B505;
         UnityEngine.Rendering.Universal.Internal.CopyDepthPass.Setup(/* … */);
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
-        goto B451;
+        goto B660;
 
-    B446:
+    B659:
         // cmp w8, #0
-        if ((w8 & (1UL << 0)) != 0) goto B451;
+        if ((w8 & (1UL << 0)) != 0) goto B660;
         _ = UnityEngine.SystemInfo.usesReversedZBuffer;
         if ((w0 & (1UL << 0)) == 0) goto B449;
         _ = UnityEngine.Texture2D.blackTexture;
@@ -2026,78 +2029,77 @@ class SekaiRenderer
     B450:
         UnityEngine.Shader.SetGlobalTexture(/* … */);
 
-    B451:
+    B660:
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
         _ = UnityEngine.Rendering.Universal.CameraData.rendersOverlayUI;
         _ = UnityEngine.Rendering.Universal.CameraData.isHDROutputActive;
-        if (w20 == 0) goto B455;
-        if (w21 == 0) goto B455;
+        if (w21 == 0) goto B662;
+        if (w22 == 0) goto B662;
         if (x0 == 0) goto B505;
         UnityEngine.Rendering.Universal.DrawScreenSpaceUIPass.Setup(/* … */);
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
 
-    B455:
-        // cmp w8, #0
-        // cmp x9, #0
-        // cmp w10, #1
-        if (ArmCondition.NE) goto B468;
+    B662:
+        // cmp x8, #0
+        // tst w8, w9
+        if (ArmCondition.EQ) goto B669;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B459;
+        if (ArmCondition.EQ) goto B663;
         // cmp w8, #1
         if (ArmCondition.NE) goto B461;
         if (w8 == 0) goto B461;
 
-    B459:
-        if ((w27 & (1UL << 0)) == 0) goto B463;
-        goto B469;
+    B663:
+        if ((w26 & (1UL << 0)) != 0) goto B670;
+
+    B664:
+        // cmp x8, #0
+        if (x0 == 0) goto B671;
+
+    B665:
+        UnityEngine.Rendering.Universal.DebugHandler.HDRDebugViewIsActive(/* … */);
+        if ((w25 & (1UL << 0)) == 0) goto B672;
+
+    B666:
+        if ((w8 & (1UL << 0)) == 0) goto B504;
+        Rendering.SekaiRenderer.SetupFinalPassDebug(/* … */);
+        if (w23 != 0) goto B478;
+        goto B480;
 
     B461:
         UnityEngine.Rendering.Universal.CameraData.IsTemporalAAEnabled(/* … */);
-        if (w0 == 0) goto B468;
+        if (w0 == 0) goto B669;
         // fcmp s0, #0.0
-        if ((w27 & (1UL << 0)) != 0) goto B469;
+        if ((w26 & (1UL << 0)) != 0) goto B670;
+        goto B664;
 
-    B463:
-        // cmp x8, #0
-        if (x0 != 0) goto B470;
+    B669:
+        if ((w26 & (1UL << 0)) == 0) goto B664;
 
-    B464:
-        if (w8 != 0) goto B471;
+    B670:
+        if (x0 != 0) goto B665;
 
-    B465:
-        if (w8 == 0) goto B504;
-        Rendering.SekaiRenderer.SetupFinalPassDebug(/* … */);
-        if (w25 == 0) goto B480;
-        goto B478;
+    B671:
+        if ((w25 & (1UL << 0)) != 0) goto B666;
 
-    B468:
-        if ((w27 & (1UL << 0)) == 0) goto B463;
-
-    B469:
-        if (x0 == 0) goto B464;
-
-    B470:
-        UnityEngine.Rendering.Universal.DebugHandler.HDRDebugViewIsActive(/* … */);
-        if (w8 == 0) goto B465;
-
-    B471:
+    B672:
         _ = UnityEngine.RenderTextureDescriptor.graphicsFormat;
-        if (w8 != 0) goto B473;
+        if (w8 != 0) goto B673;
         UnresolvedCall();
 
-    B473:
+    B673:
         UnityEngine.Rendering.Universal.PostProcessPass.GetCompatibleDescriptor(/* … */);
-        if (w8 != 0) goto B475;
+        if (w8 != 0) goto B674;
         UnresolvedCall();
 
-    B475:
+    B674:
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
-        if (w8 == 0) goto B501;
+        if ((w8 & (1UL << 0)) == 0) goto B501;
         Rendering.SekaiRenderer.SetupFinalPassDebug(/* … */);
         if (x0 == 0) goto B505;
         UnityEngine.Rendering.Universal.PostProcessPass.Setup(/* … */);
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
-        if (w25 == 0) goto B480;
+        if (w23 == 0) goto B480;
 
     B478:
         if (x0 == 0) goto B505;
@@ -2105,24 +2107,22 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
 
     B480:
-        if (x8 == 0) goto B482;
+        if (x8 == 0) goto B677;
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
 
-    B482:
-        if ((w25 & (1UL << 0)) != 0) goto B489;
-        // cmp w8, #0
-        // ccmp x8, #0, #0, ne
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B489;
+    B677:
+        if ((w23 & (1UL << 0)) != 0) goto B679;
+        // cmp x8, #0
+        if ((w8 & (1UL << 0)) == 0) goto B679;
         if (x8 == 0) goto B505;
         if (x9 == 0) goto B505;
         UnityEngine.Rendering.RenderTargetIdentifier.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B489;
+        if ((w0 & (1UL << 0)) != 0) goto B679;
         if (x0 == 0) goto B505;
         UnityEngine.Rendering.Universal.Internal.FinalBlitPass.Setup(/* … */);
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
 
-    B489:
+    B679:
         if ((w8 & (1UL << 0)) != 0) goto B491;
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
 
@@ -2135,7 +2135,8 @@ class SekaiRenderer
         UnityEngine.Rendering.RenderTargetIdentifier.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B504;
         if (x8 == 0) goto B505;
-        if (w8 == 0) goto B504;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B504;
         if (x0 == 0) goto B505;
         UnityEngine.Rendering.Universal.Internal.CopyDepthPass.Setup(/* … */);
         if (x1 == 0) goto B505;
@@ -2185,7 +2186,7 @@ class SekaiRenderer
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B63;
+        if (x24 == 0) goto B534;
         UnresolvedCall();
 
     B517:
@@ -2214,7 +2215,7 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B15;
         if (x8 == 0) goto B70;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
 
     B11:
         // cmp w8, #2
@@ -2233,15 +2234,14 @@ class SekaiRenderer
     B17:
         _ = UnityEngine.Rendering.Universal.UniversalRenderPipeline.asset;
         if (x0 == 0) goto B70;
-        if (w8 == 0) goto B42;
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B74;
 
     B20:
         UnresolvedCall();
 
-    B21:
-        // fcmp s8, #0.0
-        // fcmp s0, s1
+    B74:
+        // fcmp s0, s2
         // fcmp s1, s0
         if (w8 == 0) goto B25;
         if (w8 != 0) goto B24;
@@ -2265,7 +2265,7 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B33;
         if (x8 == 0) goto B70;
-        if (w8 == 0) goto B47;
+        if ((w8 & (1UL << 0)) == 0) goto B47;
 
     B33:
         // cmp w8, #1
@@ -2281,7 +2281,7 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B56;
         if (x8 == 0) goto B70;
-        if (w8 != 0) goto B56;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         goto B51;
 
     B42:
@@ -2291,9 +2291,8 @@ class SekaiRenderer
     B44:
         _ = UnityEngine.Rendering.Universal.UniversalRenderPipeline.asset;
         if (x0 == 0) goto B70;
-        // cmp w8, #0
-        if (w8 != 0) goto B21;
-        goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        goto B74;
 
     B47:
         // cmp w8, #1
@@ -2376,7 +2375,8 @@ class SekaiRenderer
         if (w0 == 0) goto B18;
         // cmp w8, #4
         if (ArmCondition.NE) goto B6;
-        if (w8 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
 
     B6:
         if (x20 == 0) goto B24;
@@ -2442,7 +2442,7 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B11;
         if (x0 == 0) goto B12;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         // cmp w8, #1
         if (ArmCondition.NE) goto B11;
         TailCall(UnityEngine.Rendering.Universal.Internal.DeferredLights.SetupLights);
@@ -2563,8 +2563,6 @@ class SekaiRenderer
     internal bool get_accurateGbufferNormals()
     {
         if (x8 == 0) goto B2;
-        // cmp w8, #0
-        return Result();
 
     B2:
         return Result();
@@ -2621,7 +2619,7 @@ class SekaiRenderer
         UnityEngine.Rendering.Universal.Internal.DeferredLights.IsRuntimeSupportedThisFrame(/* … */);
         if (w0 == 0) goto B3;
         if (x8 == 0) goto B13;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         return Result();
 
     B12:

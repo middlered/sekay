@@ -27,9 +27,9 @@ class CharacterConstraintMixerBehaviour
 
     B4:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B17;
 
-    B5:
+    B16:
         return;
 
     B6:
@@ -38,20 +38,20 @@ class CharacterConstraintMixerBehaviour
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B16;
 
-    B8:
+    B17:
         Utility.ConstraintUtility.RemoveParentConstraint(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
         if (x19 == 0) goto B14;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B13:
+    B19:
         TailCall(UnityEngine.Transform.set_localRotation);
 
     B14:

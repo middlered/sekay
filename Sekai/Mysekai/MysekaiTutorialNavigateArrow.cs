@@ -5,10 +5,10 @@ class MysekaiTutorialNavigateArrow
 {
     public MysekaiTutorialNavigateArrow()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -19,15 +19,19 @@ class MysekaiTutorialNavigateArrow
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B9;
+
+    B7:
         TailCall(UnityEngine.Object.Destroy);
 
-    B4:
+    B8:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B7;
+
+    B9:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
@@ -46,11 +50,12 @@ class MysekaiTutorialNavigateArrow
 
     private void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
 

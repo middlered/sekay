@@ -45,8 +45,8 @@ class SpecialMaterialExchangeHeaderExtension
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
         MasterDataManager.GetMasterMaterial(/* … */);
-        if (x0 == 0) goto B26;
-        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B32;
         return Result();
 
     B15:
@@ -61,10 +61,10 @@ class SpecialMaterialExchangeHeaderExtension
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B22:
+    B31:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -80,7 +80,7 @@ class SpecialMaterialExchangeHeaderExtension
         UnresolvedCall();
         goto B18;
 
-    B26:
+    B32:
         return Result();
 
     B27:
@@ -108,20 +108,20 @@ class SpecialMaterialExchangeHeaderExtension
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B8:
-        if (x21 != 0) goto B12;
-        if (w9 != 0) goto B11;
+    B26:
+        if (x1 != 0) goto B28;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B11:
+    B27:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B28:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Sekai.SpecialMaterialExchangeHeaderExtension.UpdateExchangeCeilItem);
@@ -185,12 +185,12 @@ class SpecialMaterialExchangeHeaderExtension
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B42:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -217,10 +217,10 @@ class SpecialMaterialExchangeHeaderExtension
         if (x0 == 0) goto B30;
         // cmp x21, x8
         if (ArmCondition.LT) goto B23;
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B45;
         UnresolvedCall();
 
-    B21:
+    B45:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x0 == 0) goto B30;
         UnresolvedCall();
@@ -258,21 +258,21 @@ class SpecialMaterialExchangeHeaderExtension
 
     B34:
         UnresolvedCall();
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
 
-    B38:
+    B46:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B41;
+        if (ArmCondition.NE) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B14;
         UnresolvedCall();
 
-    B41:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -18,38 +18,40 @@ class StageModelData
     B2:
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B21;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B5:
+    B23:
         UnresolvedCall();
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B30;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x20 == 0) goto B21;
+        if (x21 == 0) goto B21;
         MasterDataManager.GetMasterMusicVocal(/* … */);
         if (x0 == 0) goto B21;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B10:
+    B27:
         AssetBundleNames.GetMusicVideoDataBundleName(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B12:
+    B29:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B21;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        goto B20;
+        goto B34;
 
-    B14:
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+    B30:
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B16:
+    B32:
         UnresolvedCall();
-        if (w8 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         goto B19;
 
@@ -58,7 +60,7 @@ class StageModelData
     B19:
         CallConstructor<Core.StageInfo>(/* … */);
 
-    B20:
+    B34:
         UnresolvedCall();
         return Result();
 

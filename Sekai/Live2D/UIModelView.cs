@@ -5,19 +5,19 @@ class UIModelView
 {
     public UIModelView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Live2D.Live2DModelView<object>..ctor);
     }
 
     public override void Destroy(bool isUnloadAB, bool immediate = false, bool destroyGameObject = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Live2D.Live2DModelView<object>.Destroy);
     }
 
@@ -76,24 +76,24 @@ class UIModelView
 
     protected override void Start()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         Live2D.Live2DModelView<object>.Start(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         return;
     }
 
     private void UpdateLocalPosition()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.set_anchoredPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

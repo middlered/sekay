@@ -8,6 +8,33 @@ class GachaColorfulWishListCell
         TailCall(Sekai.UI.ListViewItem..ctor);
     }
 
+    public void DisableButton()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.Behaviour.set_enabled);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void DisableThumbnailButton()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.GachaSelectCellThumbnail.DisableThumbnailButton);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void EnableButton()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.Behaviour.set_enabled);
+
+    B2:
+        UnresolvedCall();
+    }
+
     private void OnClickCell()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -62,11 +89,9 @@ class GachaColorfulWishListCell
         if (ArmCondition.LO) goto B25;
         // cmp x8, x1
         if (ArmCondition.NE) goto B25;
-        // cmp w21, #0
         UIPartsCardThumbnail.set_IsCheck(/* … */);
-        if (x9 == 0) goto B24;
+        if (x8 == 0) goto B24;
         if (x0 == 0) goto B24;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B24;
         if (x0 == 0) goto B24;
@@ -157,22 +182,22 @@ class GachaColorfulWishListCell
 
     public void set_IsSelected(bool value)
     {
-        if (x20 == 0) goto B7;
+        if (x19 == 0) goto B7;
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
     B3:
         if (x0 == 0) goto B7;
-        // cmp w10, w9
-        if (ArmCondition.LO) goto B8;
-        // cmp x8, x1
-        if (ArmCondition.NE) goto B8;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B15;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B15;
         TailCall(Sekai.UIPartsCardThumbnail.set_IsCheck);
 
     B7:
         UnresolvedCall();
 
-    B8:
+    B15:
         UnresolvedCall();
     }
 

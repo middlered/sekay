@@ -5,10 +5,10 @@ class ScreenDistortionMixerBehaviour
 {
     public ScreenDistortionMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.PostEffectMixerBehaviourBase<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericStructType>..ctor);
     }
 
@@ -54,8 +54,8 @@ class ScreenDistortionMixerBehaviour
 
     protected override void OnSetupClip(TimelineClip[] clips)
     {
-        // Generated implementations: 6, 168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 144 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -76,8 +76,8 @@ class ScreenDistortionMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x26 == 0) goto B19;
+    B46:
+        if (x19 == 0) goto B19;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -137,12 +137,12 @@ class ScreenDistortionMixerBehaviour
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B27;
-        if (x24 != 0) goto B31;
+        if (x24 != 0) goto B48;
         goto B28;
 
     B27:
         UnresolvedCall();
-        if (x24 != 0) goto B31;
+        if (x24 != 0) goto B48;
 
     B28:
         if (w9 != 0) goto B30;
@@ -153,14 +153,14 @@ class ScreenDistortionMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B31:
+    B48:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B33;
         UnresolvedCall();
 
     B33:
-        if (x25 != 0) goto B37;
+        if (x25 != 0) goto B49;
         if (w9 != 0) goto B36;
         UnresolvedCall();
 
@@ -169,13 +169,10 @@ class ScreenDistortionMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B37:
+    B49:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B39;
-        goto B40;
-
-    B39:
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
     B40:
@@ -213,9 +210,47 @@ class ScreenDistortionMixerBehaviour
         if (x8 == 0) goto B72;
         // cmp w9, w21
         if (ArmCondition.LS) goto B73;
+        // cmp w20, #1
+        if (ArmCondition.GT) goto B85;
+        if (w20 == 0) goto B6;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B71;
+        if (x22 == 0) goto B72;
+        if (x0 == 0) goto B72;
+        Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
+        if (x19 == 0) goto B72;
+        if (x9 == 0) goto B84;
+
+    B82:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.NE) goto B82;
+
+    B84:
+        goto B67;
+
+    B85:
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B14;
         // cmp w20, #3
-        if (ArmCondition.HI) goto B71;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B71;
+        if (x22 == 0) goto B72;
+        if (x0 == 0) goto B72;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B72;
+        if (x9 == 0) goto B93;
+
+    B91:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B41;
+        if (ArmCondition.NE) goto B91;
+
+    B93:
+        UnresolvedCall();
+        goto B94;
+
+    B6:
         if (x22 == 0) goto B72;
         if (x0 == 0) goto B72;
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
@@ -224,11 +259,13 @@ class ScreenDistortionMixerBehaviour
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B38;
+        if (ArmCondition.EQ) goto B95;
         if (ArmCondition.NE) goto B11;
 
     B13:
         goto B67;
+
+    B14:
         if (x22 == 0) goto B72;
         if (x0 == 0) goto B72;
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
@@ -237,53 +274,18 @@ class ScreenDistortionMixerBehaviour
 
     B19:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B39;
+        if (ArmCondition.EQ) goto B96;
         if (ArmCondition.NE) goto B19;
 
     B21:
         goto B67;
-        if (x22 == 0) goto B72;
-        if (x0 == 0) goto B72;
-        Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
-        if (x19 == 0) goto B72;
-        if (x9 == 0) goto B29;
-
-    B27:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B40;
-        if (ArmCondition.NE) goto B27;
-
-    B29:
-        goto B67;
-        if (x22 == 0) goto B72;
-        if (x0 == 0) goto B72;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x19 == 0) goto B72;
-        if (x9 == 0) goto B37;
-
-    B35:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B41;
-        if (ArmCondition.NE) goto B35;
-
-    B37:
-        UnresolvedCall();
-        goto B42;
-
-    B38:
-        goto B69;
-
-    B39:
-        goto B69;
 
     B40:
         goto B69;
 
     B41:
 
-    B42:
-        // cmp w20, #0
+    B94:
         CallIndirect(x8);
         if (x9 == 0) goto B46;
 
@@ -314,6 +316,12 @@ class ScreenDistortionMixerBehaviour
     B53:
         UnresolvedCall();
         goto B55;
+
+    B95:
+        goto B69;
+
+    B96:
+        goto B69;
 
     B54:
 

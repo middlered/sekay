@@ -15,24 +15,24 @@ class UserMysekaiGrowingPlantLayout
 
     B2:
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x20 == 0) goto B5;
         Mysekai.FixtureController.GetGridPosition(/* … */);
         Mysekai.ValueObjectConvertExtensions.ToUserMysekaiFixturePosition(/* … */);
         UnresolvedCall();
         _ = Mysekai.FixtureController.UId;
-        if (x0 == 0) goto B7;
+        if (x0 == 0) goto B5;
         CallIndirect(x9);
         UnresolvedCall();
         _ = Mysekai.FixtureController.FixtureDirection;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         Mysekai.MysekaiFixtureUtility.DirectionToRotation(/* … */);
         _ = Mysekai.FixtureController.FixtureId;
         return Result();
 
-    B7:
+    B5:
         UnresolvedCall();
     }
 

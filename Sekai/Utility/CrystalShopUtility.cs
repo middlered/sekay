@@ -26,25 +26,50 @@ class CrystalShopUtility
 
     B4:
         TimeUtility.GetCurrentTime(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B6:
+    B43:
         System.DateTime.op_Subtraction(/* … */);
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B52;
         Extensions.TimeSpanExtensions.ToDisplayTypeInt(/* … */);
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B11;
+        // cmp w0, #2
+        if (ArmCondition.GT) goto B53;
 
-    B8:
-        TailJumpIndirect(x10);
-        TailCall(Sekai.Utility.CrystalShopUtility.GetExpiredDayText);
+    B45:
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B9;
+        // cmp w0, #2
+        if (ArmCondition.NE) goto B11;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B40;
+        if (x0 == 0) goto B49;
+        UnresolvedCall();
+        if (x0 == 0) goto B42;
 
-    B10:
+    B49:
+        if (w8 == 0) goto B41;
+        UnresolvedCall();
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        goto B35;
+
+    B52:
         UnresolvedCall();
         Extensions.TimeSpanExtensions.ToDisplayTypeInt(/* … */);
-        // cmp w8, #3
-        if (ArmCondition.LS) goto B8;
+        // cmp w0, #2
+        if (ArmCondition.LE) goto B45;
+
+    B53:
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B56;
+        // cmp w0, #4
+        if (ArmCondition.NE) goto B11;
+        UnresolvedCall();
+        goto B28;
 
     B11:
         UnresolvedCall();
@@ -68,23 +93,11 @@ class CrystalShopUtility
     B18:
         CP.LogUtility.LogError(/* … */);
         return Result();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x19 == 0) goto B40;
-        if (x0 == 0) goto B22;
-        UnresolvedCall();
-        if (x0 == 0) goto B42;
 
-    B22:
-        if (w8 == 0) goto B41;
-        UnresolvedCall();
-        if (w8 != 0) goto B25;
-        UnresolvedCall();
+    B9:
+        TailCall(Sekai.Utility.CrystalShopUtility.GetExpiredDayText);
 
-    B25:
-        goto B35;
-        UnresolvedCall();
-        goto B28;
+    B56:
         UnresolvedCall();
 
     B28:
@@ -187,22 +200,22 @@ class CrystalShopUtility
         if (ArmCondition.LT) goto B20;
         if (x19 == 0) goto B26;
 
-    B7:
+    B33:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        // cmp x23, x8
+        // cmp x24, x8
         if (ArmCondition.HS) goto B27;
         if (x0 == 0) goto B29;
         MasterDataManager.GetMasterBillingShopItem(/* … */);
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B34;
         UnresolvedCall();
         if (x0 == 0) goto B25;
 
-    B11:
-        // cmp x23, x8
+    B34:
+        // cmp x24, x8
         if (ArmCondition.HS) goto B27;
         UnresolvedCall();
-        // cmp x23, x8
-        if (ArmCondition.LT) goto B7;
+        // cmp x24, x8
+        if (ArmCondition.LT) goto B33;
         goto B20;
 
     B14:
@@ -359,12 +372,12 @@ class CrystalShopUtility
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B57:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:

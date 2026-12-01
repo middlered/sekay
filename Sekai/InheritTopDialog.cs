@@ -24,23 +24,23 @@ class InheritTopDialog
 
     private UniTask<bool> ConfirmStoreAccountLinkageAsync(bool isLinkedStoreAccount, StoreAccountLinkagePlatformType platformType)
     {
-        // Async MoveNext: 1280 bytes, 60 blocks, 24 conditional branches.
+        // Async MoveNext: 1224 bytes, 57 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.InheritTopDialog.ShowLinkageConfirmDialog x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 1404 bytes total.
+        // Generated implementations: 5, 1348 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -51,7 +51,7 @@ class InheritTopDialog
 
     private UniTask<bool> ConfirmStoreLinkageInherit(PostStoreAccountInheritAPIResponse response)
     {
-        // Async MoveNext: 1408 bytes, 71 blocks, 27 conditional branches.
+        // Async MoveNext: 1356 bytes, 68 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.InheritConfirmDialog.InheritPlatformSetup x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
@@ -59,17 +59,17 @@ class InheritTopDialog
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 1532 bytes total.
+        // Generated implementations: 5, 1480 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -160,7 +160,7 @@ class InheritTopDialog
         if (x19 == 0) goto B9;
         if (x8 == 0) goto B9;
         // cmp w8, #0x194
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B10;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -170,7 +170,7 @@ class InheritTopDialog
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
         return Result();
 
-    B8:
+    B10:
         return Result();
 
     B9:
@@ -197,14 +197,14 @@ class InheritTopDialog
         if (ArmCondition.EQ) goto B11;
         // cmp w8, #0x194
         if (ArmCondition.NE) goto B15;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B8:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B16;
+        if (x21 == 0) goto B16;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B16;
         InheritConfirmDialog.RegisterSetup(/* … */);
@@ -232,7 +232,7 @@ class InheritTopDialog
 
     private UniTask<bool> ExecuteAccountLinkageAPI(IAPICaller<AccountLinkageAPIRequest, AccountLinkageAPIResponse> apiCaller)
     {
-        // Async MoveNext: 1336 bytes, 62 blocks, 24 conditional branches.
+        // Async MoveNext: 1288 bytes, 59 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -240,17 +240,17 @@ class InheritTopDialog
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 1500 bytes total.
+        // Generated implementations: 5, 1452 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -261,16 +261,16 @@ class InheritTopDialog
 
     private void ExecuteAccountUnlinkAPI(APICaller<EmptyRequest, AccountUnLinkAPIResponse> api)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B4;
+        if (x22 == 0) goto B4;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -280,7 +280,7 @@ class InheritTopDialog
 
     private UniTask<GetStoreAccountInheritAPIResult> ExecuteGetPlatformInheritAPI(GetStoreAccountInheritAPI api)
     {
-        // Async MoveNext: 1492 bytes, 67 blocks, 25 conditional branches.
+        // Async MoveNext: 1444 bytes, 64 blocks, 22 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APICoreParam.set_ErrorHandlingMessageChange x1
@@ -291,17 +291,17 @@ class InheritTopDialog
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 6, 2940 bytes total.
+        // Generated implementations: 6, 2888 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -312,19 +312,19 @@ class InheritTopDialog
 
     private void ExecuteLinkRelease()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<DeleteUserPlatformInheritAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B4;
+        if (x22 == 0) goto B4;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -346,15 +346,15 @@ class InheritTopDialog
 
     B2:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B20;
         if (w8 != 0) goto B7;
         TailCall(Sekai.InheritTopDialog.ExecutePlatformInherit);
 
-    B5:
+    B20:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B19;
+        if (x21 == 0) goto B19;
         TailCall(Sekai.SocialManager.GetSignature);
 
     B7:
@@ -442,7 +442,7 @@ class InheritTopDialog
 
     private UniTask ExecutePlatformLinkageInheritAsync(string idToken, StoreAccountLinkagePlatformType platformType)
     {
-        // Async MoveNext: 1860 bytes, 94 blocks, 32 conditional branches.
+        // Async MoveNext: 1844 bytes, 94 blocks, 32 conditional branches.
         // Async call: AppLovinManager.InheritSuccessProgress x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.InheritLimitData.Delete x1
@@ -452,11 +452,11 @@ class InheritTopDialog
         // Async call: Sekai.MVOnlyDeckCacheData.InitMVOnlyDeckCache x1
         // Async call: System.Action..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1916 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1896 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -467,7 +467,7 @@ class InheritTopDialog
 
     private UniTask ExecutePlatformLinkageProcessAsync(StoreAccountLinkagePlatformType platformType, string idToken)
     {
-        // Async MoveNext: 1824 bytes, 87 blocks, 29 conditional branches.
+        // Async MoveNext: 1800 bytes, 87 blocks, 29 conditional branches.
         // Async call: Sekai.GetStoreAccountInheritAPI..ctor x1
         // Async call: Sekai.GetStoreAccountInheritAPIResult.get_ExistsLinkedGameData x1
         // Async call: Sekai.InheritTopDialog.ConfirmStoreAccountLinkageAsync x1
@@ -478,11 +478,11 @@ class InheritTopDialog
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x1
-        // Generated implementations: 2, 1836 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1812 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -493,29 +493,29 @@ class InheritTopDialog
 
     private UniTask<PostStoreAccountInheritAPIResult> ExecuteStoreAccountInherit(string idToken, UserRestrictInfo userRestrictInfo, StoreAccountLinkagePlatformType platformType)
     {
-        // Async MoveNext: 1600 bytes, 75 blocks, 27 conditional branches.
+        // Async MoveNext: 1604 bytes, 74 blocks, 25 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APICoreParam.ApiErrorHandlingMessageChangeHandler..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
-        // Async call: Sekai.InheritTopDialog.CreatePostStoreAccountInheritAPI x1
+        // Async call: Sekai.PostStoreAccountInheritAPI..ctor x1
         // Async call: Sekai.PostStoreAccountInheritAPIResult..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 6, 2884 bytes total.
+        // Generated implementations: 6, 2852 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -621,7 +621,7 @@ class InheritTopDialog
     private void GetRestrictInfo(Action onFinished)
     {
         // Generated implementations: 1, 236 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -629,25 +629,25 @@ class InheritTopDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B7;
+        if (x20 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 != 0) goto B5;
+        if (x8 != 0) goto B10;
         UnresolvedCall();
         CallConstructor<UserRestrictInfo>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B7;
 
-    B5:
+    B10:
         UnresolvedCall();
         CallConstructor<GetRestrictInfoAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B7;
+        if (x22 == 0) goto B7;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -714,14 +714,14 @@ class InheritTopDialog
 
     private UniTask<PostStoreAccountInheritAPIResult> GetStoreLinkageAccount(string idToken, StoreAccountLinkagePlatformType platformType)
     {
-        // Async MoveNext: 1536 bytes, 69 blocks, 25 conditional branches.
+        // Async MoveNext: 1540 bytes, 68 blocks, 23 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APICoreParam.ApiErrorHandlingMessageChangeHandler..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
-        // Async call: Sekai.InheritTopDialog.CreatePostStoreAccountInheritAPI x1
+        // Async call: Sekai.PostStoreAccountInheritAPI..ctor x1
         // Async call: Sekai.PostStoreAccountInheritAPIResult..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
@@ -733,10 +733,10 @@ class InheritTopDialog
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -805,7 +805,7 @@ class InheritTopDialog
 
     private void InheritPlatform()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -813,13 +813,13 @@ class InheritTopDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<PostPlatformInheritAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B4;
+        if (x22 == 0) goto B4;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -850,16 +850,16 @@ class InheritTopDialog
 
     private bool IsLinkedStoreAccount(UserPlatformAccountLinkageModel.ProviderType providerType)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<InheritTopDialog.<>c__DisplayClass70_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -894,28 +894,28 @@ class InheritTopDialog
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B11;
         UnresolvedCall();
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B13;
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B6:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B11;
+        if (x22 == 0) goto B11;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B11;
         TailCall(Sekai.InheritConfirmDialog.UnregisterSetup);
 
-    B9:
+    B13:
         UnresolvedCall();
         CallConstructor<GetPlatformGamedataAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B11;
+        if (x22 == 0) goto B11;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -935,11 +935,11 @@ class InheritTopDialog
 
     B2:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B21;
         if (w8 != 0) goto B6;
         TailCall(Sekai.InheritTopDialog.ShowPlatformLoginAnnounce);
 
-    B5:
+    B21:
         TailCall(Sekai.InheritTopDialog.LoginPlatformAccountAndroid);
 
     B6:
@@ -1010,7 +1010,7 @@ class InheritTopDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         TailCall(Sekai.SocialManager.Login);
 
     B9:
@@ -1074,7 +1074,7 @@ class InheritTopDialog
 
     private void OnClickInheritStoreApple()
     {
-        // Generated implementations: 1, 236 bytes total.
+        // Generated implementations: 1, 220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1200,16 +1200,16 @@ class InheritTopDialog
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         _ = ScreenManager.Instance;
         InheritTopDialog.GetSignInCancelMessageKey(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B8;
         TailCall(Sekai.ScreenManager.ShowSubWindowDialog<object>);
@@ -1262,8 +1262,8 @@ class InheritTopDialog
 
     B2:
         WordingManager.Get(/* … */);
-        if (x19 != 0) goto B6;
-        goto B14;
+        if (x19 != 0) goto B15;
+        goto B11;
 
     B4:
         UnresolvedCall();
@@ -1275,30 +1275,38 @@ class InheritTopDialog
     B5:
         UnresolvedCall();
         WordingManager.Get(/* … */);
-        if (x19 == 0) goto B14;
+        if (x19 == 0) goto B11;
 
-    B6:
-        if (w8 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B9:
-        System.String.Concat(/* … */);
-        InheritConfirmDialog.GetWarningAppendString(/* … */);
-        System.String.Concat(/* … */);
-
-    B10:
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B7;
+        if (w8 == 0) goto B18;
 
     B12:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B11;
+
+    B13:
         TailCall(Sekai.ScreenManager.ShowSubWindowDialog<object>);
 
-    B14:
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B17:
+        System.String.Concat(/* … */);
+        InheritConfirmDialog.GetWarningAppendString(/* … */);
+        System.String.Concat(/* … */);
+        if (w8 != 0) goto B12;
+
+    B18:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B13;
+
+    B11:
         UnresolvedCall();
     }
 
@@ -1317,14 +1325,14 @@ class InheritTopDialog
         if (x8 == 0) goto B10;
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B9;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B7:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B10;
+        if (x21 == 0) goto B10;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
 
     B9:
@@ -1348,14 +1356,14 @@ class InheritTopDialog
         if (x8 == 0) goto B13;
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B12;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x22 == 0) goto B13;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1389,14 +1397,14 @@ class InheritTopDialog
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B10;
         // cmp w8, #0
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B11;
+        if (x22 == 0) goto B11;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B11;
         TailCall(Sekai.InheritConfirmDialog.RegisterSetup);
@@ -1439,7 +1447,7 @@ class InheritTopDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         TailCall(Sekai.SocialManager.Logout);
 
     B9:
@@ -1501,20 +1509,20 @@ class InheritTopDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
         if (x20 == 0) goto B20;
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B15:
-        if (x21 != 0) goto B19;
-        if (w9 != 0) goto B18;
+    B38:
+        if (x1 != 0) goto B40;
+        if (w9 != 0) goto B39;
         UnresolvedCall();
 
-    B18:
+    B39:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
+    B40:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 != 0) goto B21;
@@ -1591,8 +1599,8 @@ class InheritTopDialog
         // cmp w8, #1
         if (ArmCondition.EQ) goto B6;
         if (w8 != 0) goto B7;
-        if (x8 == 0) goto B15;
-        if (x8 == 0) goto B16;
+        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B22;
 
     B6:
         return;
@@ -1620,7 +1628,7 @@ class InheritTopDialog
         CP.LogUtility.LogError(/* … */);
         return;
 
-    B15:
+    B21:
         UnresolvedCall();
         CallConstructor<PlatformAuth.IOSAppleAccountAuthenticator>(/* … */);
         UnresolvedCall();
@@ -1628,7 +1636,7 @@ class InheritTopDialog
         UnresolvedCall();
         if (x8 != 0) goto B6;
 
-    B16:
+    B22:
         UnresolvedCall();
         CallConstructor<PlatformAuth.IOSGoogleAccountAuthenticator>(/* … */);
         UnresolvedCall();
@@ -1796,29 +1804,29 @@ class InheritTopDialog
 
     private void ShowConfirmUnlinkStoreAccountDialog(APICaller<EmptyRequest, AccountUnLinkAPIResponse> api)
     {
-        // Generated implementations: 1, 196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<InheritTopDialog.<>c__DisplayClass67_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x22 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B8;
@@ -1831,7 +1839,7 @@ class InheritTopDialog
     private void ShowLinkageConfirmDialog(bool isLinkedStoreAccount, StoreAccountLinkagePlatformType platformType, Action onClickOK, Action onClickCancel)
     {
         // Generated implementations: 4, 112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1842,39 +1850,39 @@ class InheritTopDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
-        CallConstructor<InheritTopDialog.<>c__DisplayClass62_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         if ((w22 & (1UL << 0)) == 0) goto B9;
         InheritTopDialog.GetStoreLinkageOverwriteMessageKey(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B6:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B14;
+        if (x24 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B14;
         TailCall(Sekai.InheritConfirmDialog.RegisterSetup);
 
     B9:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B11:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B14;
+        if (x23 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B14;
         TailCall(Sekai.InheritConfirmDialog.RegisterSetup);
@@ -1931,7 +1939,7 @@ class InheritTopDialog
 
     private void SignInGoogleAccount()
     {
-        // Generated implementations: 1, 236 bytes total.
+        // Generated implementations: 1, 220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1952,17 +1960,17 @@ class InheritTopDialog
 
     private UniTask SignInPlatformAccount(AccountAuthenticator accountAuthenticator, Action<string> onSucceeded, Action onFailed)
     {
-        // Async MoveNext: 1328 bytes, 73 blocks, 30 conditional branches.
-        // Async call: Sekai.InheritTopDialog.<>c__DisplayClass48_0..ctor x1
+        // Async MoveNext: 1284 bytes, 70 blocks, 27 conditional branches.
         // Async call: Sekai.PlatformAuth.AccountAuthenticator.SignInAccountAsync x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: System.Object..ctor x1
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2025,10 +2033,10 @@ class InheritTopDialog
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B14:
+    B21:
         CP.LogUtility.LogError(/* … */);
         return;
 

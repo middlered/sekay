@@ -26,10 +26,10 @@ class StampCard
         if ((w0 & (1UL << 0)) != 0) goto B7;
         if (x0 == 0) goto B26;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B6:
+    B29:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
 
@@ -53,10 +53,10 @@ class StampCard
         if (x0 == 0) goto B26;
         MasterDataManager.GetMasterPanelMission(/* … */);
         if (x0 == 0) goto B26;
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B18:
+    B32:
         TimeUtility.IsWithinCurrentTime(/* … */);
         if (x0 == 0) goto B26;
         UnityEngine.Behaviour.set_enabled(/* … */);

@@ -23,20 +23,10 @@ class MaterialExchangeMeansSelectDialogViewData
         if (x8 == 0) goto B41;
         if (w9 == 0) goto B42;
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B25;
-        if (x23 == 0) goto B41;
+        if ((w0 & (1UL << 0)) == 0) goto B47;
+        if (x24 == 0) goto B41;
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
-        UnresolvedCall();
-        if (w8 == 0) goto B26;
-
-    B10:
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        AssetBundleNames.GetMaterialExchangeThumbnailName(/* … */);
-        UnresolvedCall();
-        goto B28;
+        goto B48;
 
     B13:
         if (x8 == 0) goto B21;
@@ -52,12 +42,12 @@ class MaterialExchangeMeansSelectDialogViewData
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B46;
 
-    B19:
+    B45:
         UnresolvedCall();
 
-    B20:
+    B46:
         TailCall(CP.LogUtility.LogError);
 
     B21:
@@ -73,16 +63,26 @@ class MaterialExchangeMeansSelectDialogViewData
         if ((w8 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B25:
-        UnresolvedCall();
-        if (w8 != 0) goto B10;
+    B47:
 
-    B26:
-        if (x23 == 0) goto B41;
+    B48:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B51;
+        if (w8 != 0) goto B50;
+        UnresolvedCall();
+
+    B50:
+        AssetBundleNames.GetMaterialExchangeThumbnailName(/* … */);
+        UnresolvedCall();
+        goto B53;
+
+    B51:
+        if (x24 == 0) goto B41;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
 
-    B28:
+    B53:
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B30;
@@ -102,8 +102,8 @@ class MaterialExchangeMeansSelectDialogViewData
         UnresolvedCall();
 
     B35:
-        if (w8 != 0) goto B20;
-        goto B19;
+        if (w8 != 0) goto B46;
+        goto B45;
 
     B37:
         UnresolvedCall();

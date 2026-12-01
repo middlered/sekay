@@ -89,17 +89,17 @@ class CinemachineDollyCartTrack
         UnresolvedCall();
         if (x0 == 0) goto B42;
         UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
-        if (x0 == 0) goto B29;
+        if (x0 == 0) goto B45;
         // cmp w11, w9
         if (ArmCondition.HS) goto B39;
         // cmp w11, w9
-        if (ArmCondition.LO) goto B40;
+        if (ArmCondition.LO) goto B52;
 
-    B23:
+    B44:
         // cmp x9, x8
         UnresolvedCall();
-        if (w8 != 0) goto B31;
-        goto B30;
+        if (w9 != 0) goto B47;
+        goto B46;
 
     B25:
         if (w8 != 0) goto B27;
@@ -110,45 +110,45 @@ class CinemachineDollyCartTrack
         if (w8 != 0) goto B13;
         goto B12;
 
-    B29:
+    B45:
         UnresolvedCall();
-        if (w8 != 0) goto B31;
+        if (w9 != 0) goto B47;
 
-    B30:
+    B46:
         UnresolvedCall();
 
-    B31:
+    B47:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B35;
-        if (w8 == 0) goto B38;
+        if (w9 == 0) goto B51;
 
-    B33:
+    B49:
 
     B34:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
 
     B35:
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B37:
+    B50:
         UnityEngine.Debug.Log(/* … */);
-        if (w8 != 0) goto B33;
+        if (w9 != 0) goto B49;
 
-    B38:
+    B51:
         UnresolvedCall();
-        goto B33;
+        goto B49;
 
     B39:
         // cmp x10, x8
         // cmp w11, w9
-        if (ArmCondition.HS) goto B23;
+        if (ArmCondition.HS) goto B44;
 
-    B40:
+    B52:
         UnresolvedCall();
-        if (w8 != 0) goto B31;
-        goto B30;
+        if (w9 != 0) goto B47;
+        goto B46;
 
     B42:
         UnresolvedCall();
@@ -156,10 +156,10 @@ class CinemachineDollyCartTrack
 
     public void SetDollyCart(CinemachineDollyCart cinemachineDollyCart)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);

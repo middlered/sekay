@@ -5,10 +5,10 @@ class SpringBoneControlMixerBehaviour
 {
     public SpringBoneControlMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.CharacterMixerBehaviour<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -20,9 +20,10 @@ class SpringBoneControlMixerBehaviour
 
     B2:
         if (x20 == 0) goto B41;
-        if (w8 != 0) goto B6;
-        if (w8 != 0) goto B6;
-        if (w8 == 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B40;
 
     B6:
         if (x0 == 0) goto B41;
@@ -48,48 +49,63 @@ class SpringBoneControlMixerBehaviour
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
         if (x22 == 0) goto B41;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B34;
+        if (ArmCondition.LT) goto B48;
         goto B21;
 
     B20:
         // cmp x23, x8
-        if (ArmCondition.GE) goto B34;
+        if (ArmCondition.GE) goto B48;
 
     B21:
         if (w8 == 0) goto B24;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B20;
-        goto B25;
+        goto B45;
 
     B24:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B20;
 
-    B25:
-        if (w8 == 0) goto B28;
+    B45:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B46;
         if (x21 == 0) goto B41;
 
-    B28:
-        if (w8 == 0) goto B31;
+    B46:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B47;
         if (x21 == 0) goto B41;
 
-    B31:
-        if (w8 == 0) goto B20;
+    B47:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         if (x21 == 0) goto B41;
         goto B20;
 
-    B34:
-        if (w8 == 0) goto B36;
+    B48:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B51;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B52;
 
-    B36:
-        if (w8 == 0) goto B38;
+    B50:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B40;
 
-    B38:
-        if (w8 == 0) goto B40;
+    B39:
 
     B40:
         return;
+
+    B51:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B50;
+
+    B52:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B39;
+        goto B40;
 
     B41:
         UnresolvedCall();
@@ -97,19 +113,19 @@ class SpringBoneControlMixerBehaviour
 
     public override void DisableProcess()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
+        if (w9 == 0) goto B26;
 
-    B2:
+    B24:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B10;
 
-    B4:
+    B25:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B24;
 
-    B5:
+    B26:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
@@ -210,8 +226,8 @@ class SpringBoneControlMixerBehaviour
 
     public void Initialize(CharacterTrackAsset<TClip>.State state, OriginalSpringParams[] originalSpringParams, SpringManager springManager, TimelineClip[] clips, PlayableDirector director)
     {
-        // Generated implementations: 4, 112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 96 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -228,7 +244,7 @@ class SpringBoneControlMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B52:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -253,21 +269,21 @@ class SpringBoneControlMixerBehaviour
         // cmp x9, x1
         if (ArmCondition.NE) goto B10;
         // cmp x9, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B53;
 
     B10:
         UnresolvedCall();
 
     B11:
 
-    B12:
+    B53:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B55;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
         goto B48;
 
-    B15:
+    B55:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B48;
@@ -275,10 +291,10 @@ class SpringBoneControlMixerBehaviour
     B16:
         if (x8 == 0) goto B49;
         if (x8 == 0) goto B48;
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B58;
         UnresolvedCall();
 
-    B20:
+    B58:
         UnityEngine.Object.op_Equality(/* … */);
         if (x20 == 0) goto B48;
         if ((w0 & (1UL << 0)) != 0) goto B48;

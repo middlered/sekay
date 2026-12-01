@@ -44,22 +44,30 @@ class HiddenConnectionNote
         // cmp w0, #5
         if (ArmCondition.NE) goto B5;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B14;
+        goto B18;
 
     B5:
         CallIndirect(x9);
-        if (w0 != 0) goto B13;
+        if (w0 != 0) goto B15;
         CallIndirect(x9);
 
-    B13:
-        Live.NoteBase.CalcProgress(/* … */);
+    B15:
+        System.Single.Equals(/* … */);
+        if (w0 == 0) goto B17;
+        // fcmp s0, s1
+        if (ArmCondition.LS) goto B11;
+
+    B9:
+        return;
+
+    B17:
         // fcmp s0, s1
         if (ArmCondition.HI) goto B9;
 
-    B14:
-        CallIndirect(x9);
+    B11:
 
-    B9:
+    B18:
+        CallIndirect(x9);
         return;
     }
 

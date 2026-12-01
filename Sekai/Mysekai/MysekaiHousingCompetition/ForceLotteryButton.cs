@@ -5,11 +5,11 @@ class ForceLotteryButton
 {
     static ForceLotteryButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -50,19 +50,19 @@ class ForceLotteryButton
 
     public void SetDisabled()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetEnabled()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

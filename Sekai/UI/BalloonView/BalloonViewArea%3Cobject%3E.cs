@@ -76,7 +76,7 @@ class BalloonViewArea<object>
         if (x0 == 0) goto B13;
         ScreenManager.WorldToScreenPoint(/* … */);
         _ = UnityEngine.RectTransform.sizeDelta;
-        // fcmp s0, #0.0
+        // fcmp s8, s0
         return Result();
 
     B13:
@@ -129,10 +129,10 @@ class BalloonViewArea<object>
         System.Text.StringBuilder.Append(/* … */);
         CallIndirect(x9);
         UnityEngine.Resources.Load(/* … */);
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B15:
+    B26:
         UnityEngine.Object.Instantiate(/* … */);
         if (x0 == 0) goto B22;
         // cmp x8, x1

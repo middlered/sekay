@@ -81,10 +81,8 @@ class FogBehaviour
 
     B5:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
-
-    B6:
-        goto B20;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
+        goto B27;
 
     B7:
         // fcmp s0, s1
@@ -95,9 +93,7 @@ class FogBehaviour
     B9:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-
-    B10:
-        goto B20;
+        goto B27;
 
     B11:
         UnresolvedCall();
@@ -106,11 +102,11 @@ class FogBehaviour
     B12:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B27;
 
-    B13:
+    B24:
         if (x8 == 0) goto B21;
-        goto B19;
+        goto B27;
 
     B15:
         UnresolvedCall();
@@ -119,14 +115,12 @@ class FogBehaviour
     B16:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) != 0) goto B27;
 
     B17:
         if (x8 == 0) goto B21;
 
-    B19:
-
-    B20:
+    B27:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         return;
 

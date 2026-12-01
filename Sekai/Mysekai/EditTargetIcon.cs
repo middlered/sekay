@@ -49,10 +49,10 @@ class EditTargetIcon
 
     public void UpdatePlanningQuantity(int remainingQuantity)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.UIPartsFixtureThumbnail.UpdateQuantity);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -5,10 +5,10 @@ class UnitIconFancyScroll
 {
     public UnitIconFancyScroll()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.FancyScrollView.CustomFancyScrollView<__Il2CppFullySharedGenericType, object>..ctor);
     }
 
@@ -240,10 +240,10 @@ class UnitIconFancyScroll
         UnresolvedCall();
 
     B26:
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B57;
         UnresolvedCall();
 
-    B28:
+    B57:
         CP.LogUtility.LogError(/* … */);
         goto B50;
 
@@ -374,12 +374,12 @@ class UnitIconFancyScroll
     public void Setup(VirtualLivePenlightSelector parentSelector, VirtualLivePenlightSelector.DisplayType displayType)
     {
         // Generated implementations: 1, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -410,8 +410,12 @@ class UnitIconFancyScroll
         FancyScrollView.FancyScrollView<__Il2CppFullySharedGenericType, object>.UpdatePosition(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B52;
-        if (w8 == 0) goto B13;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
+        UnresolvedCall();
+
+    B59:
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
 
     B5:
         // fcmp s0, s1
@@ -431,14 +435,6 @@ class UnitIconFancyScroll
     B11:
         if (x21 != 0) goto B24;
         goto B55;
-
-    B13:
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
-
-    B14:
-        UnresolvedCall();
-        goto B5;
 
     B15:
         CallIndirect(x8);

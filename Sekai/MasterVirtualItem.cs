@@ -34,14 +34,14 @@ class MasterVirtualItem
 
     public bool get_IsCharacterUniqueItem()
     {
-        if (w8 == 0) goto B2;
+        if (w8 == 0) goto B9;
         return Result();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B9:
+        if (w8 == 0) goto B11;
         return Result();
 
-    B4:
+    B11:
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
@@ -53,14 +53,14 @@ class MasterVirtualItem
 
     public bool get_IsOtherItem()
     {
-        if (w8 == 0) goto B2;
+        if (w8 == 0) goto B9;
         return Result();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B9:
+        if (w8 == 0) goto B11;
         return Result();
 
-    B4:
+    B11:
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 

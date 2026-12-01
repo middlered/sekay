@@ -31,12 +31,12 @@ class CostumeShopSelectView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -77,23 +77,23 @@ class CostumeShopSelectView
 
     B22:
         UnresolvedCall();
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
 
-    B28:
+    B33:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B16;
         UnresolvedCall();
 
-    B31:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -101,7 +101,7 @@ class CostumeShopSelectView
 
     public void CreateItemListAll()
     {
-        // Generated implementations: 5, 888 bytes total.
+        // Generated implementations: 5, 864 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -180,9 +180,9 @@ class CostumeShopSelectView
         System.Enum.ToString(/* … */);
         if (x0 == 0) goto B38;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 == 0) goto B22;
-        if (x22 != 0) goto B26;
-        goto B23;
+        if (w8 == 0) goto B142;
+        if (x21 != 0) goto B26;
+        goto B143;
 
     B17:
         UnresolvedCall();
@@ -202,63 +202,65 @@ class CostumeShopSelectView
         UnresolvedCall();
         goto B9;
 
-    B22:
+    B142:
         UnresolvedCall();
-        if (x22 != 0) goto B26;
+        if (x21 != 0) goto B26;
 
-    B23:
-        if (w9 != 0) goto B25;
+    B143:
+        if (w9 != 0) goto B144;
         UnresolvedCall();
 
-    B25:
+    B144:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B26:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B34;
-        if (x22 == 0) goto B35;
+        if (w8 == 0) goto B149;
+        if (x21 == 0) goto B150;
 
     B28:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B38;
 
-    B29:
-        if (x9 == 0) goto B33;
+    B146:
+        if (x9 == 0) goto B147;
 
     B31:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B39;
+        if (ArmCondition.EQ) goto B152;
         if (ArmCondition.NE) goto B31;
 
-    B33:
+    B147:
         UnresolvedCall();
-        goto B40;
+        CallIndirect(x9);
+        if (x0 != 0) goto B41;
+        goto B89;
 
-    B34:
+    B149:
         UnresolvedCall();
-        if (x22 != 0) goto B28;
+        if (x21 != 0) goto B28;
 
-    B35:
-        if (w9 != 0) goto B37;
+    B150:
+        if (w9 != 0) goto B151;
         UnresolvedCall();
 
-    B37:
+    B151:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B29;
+        if (x0 != 0) goto B146;
 
     B38:
         UnresolvedCall();
 
-    B39:
-
-    B40:
-        CallIndirect(x8);
+    B152:
+        CallIndirect(x9);
         if (x0 == 0) goto B89;
+
+    B41:
         goto B43;
 
     B42:
@@ -302,8 +304,8 @@ class CostumeShopSelectView
 
     B59:
         CostumeUtility.GetCostumeShopMainItem(/* … */);
-        if (x0 == 0) goto B91;
-        if (x8 == 0) goto B92;
+        if (x0 == 0) goto B92;
+        if (x8 == 0) goto B91;
         // cmp w9, w8
         if (ArmCondition.NE) goto B42;
         if (x21 == 0) goto B93;
@@ -316,10 +318,10 @@ class CostumeShopSelectView
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
     B67:
-        if (x0 == 0) goto B97;
+        if (x0 == 0) goto B96;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B96;
+        if (x0 == 0) goto B97;
         UserDataManager.GetCostume3DShopItem(/* … */);
         UnresolvedCall();
         CallConstructor<MasterCostume3DDataModel>(/* … */);
@@ -430,50 +432,50 @@ class CostumeShopSelectView
 
     B102:
         UnresolvedCall();
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
-        goto B136;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
 
-    B136:
+    B153:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B140;
+        if (ArmCondition.NE) goto B155;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B80;
         goto B87;
 
-    B140:
+    B155:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -481,10 +483,10 @@ class CostumeShopSelectView
 
     public void CreateViewItem(TweenRotation newIconTween, ScreenLayerCostumeShop.ShopMode mode)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
@@ -519,12 +521,12 @@ class CostumeShopSelectView
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -603,11 +605,11 @@ class CostumeShopSelectView
         if (x8 == 0) goto B6;
 
     B6:
-        if (w8 == 0) goto B12;
-        if (x24 == 0) goto B13;
+        if (w8 == 0) goto B20;
+        if (x23 == 0) goto B13;
 
-    B8:
-        if (x23 == 0) goto B16;
+    B19:
+        if (x22 == 0) goto B16;
 
     B9:
         UI.ListView.OnExcuteAllCell(/* … */);
@@ -619,19 +621,19 @@ class CostumeShopSelectView
     B11:
         return;
 
-    B12:
+    B20:
         UnresolvedCall();
-        if (x24 != 0) goto B8;
+        if (x23 != 0) goto B19;
 
     B13:
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B15:
+    B21:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x23 != 0) goto B9;
+        if (x22 != 0) goto B9;
 
     B16:
         UnresolvedCall();
@@ -644,14 +646,14 @@ class CostumeShopSelectView
 
     public override void OnInit(MasterGameCharacter masterCharacter, UnitType selectUnitType, CostumeSelectSortDropdown.CostumeSortKey sortKey, SortOrderBy sortOrderBy, ScreenLayerCostumeShop.FilterType filterType, Action<int> onFinishCreateViewList)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B8;
@@ -767,11 +769,11 @@ class CostumeShopSelectView
 
     public void SaveReadHistory()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         UI.CostumeShopSelectView.UpdateReadHistory(/* … */);
         TailCall(Sekai.ReadHistoryData.SaveToStorage);
 
-    B2:
+    B5:
         return;
     }
 
@@ -794,7 +796,9 @@ class CostumeShopSelectView
         if (x8 == 0) goto B14;
         // cmp w21, #0
         if (x0 != 0) goto B5;
-        goto B14;
+
+    B14:
+        UnresolvedCall();
 
     B9:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -806,17 +810,14 @@ class CostumeShopSelectView
 
     B13:
         return;
-
-    B14:
-        UnresolvedCall();
     }
 
     public void SetContentPosition(Vector2 pos)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.SetContentPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -892,12 +893,12 @@ class CostumeShopSelectView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -950,26 +951,26 @@ class CostumeShopSelectView
 
     B27:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
 
-    B36:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
 
-    B39:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -988,10 +989,10 @@ class CostumeShopSelectView
 
     public void UpdateSelectedCostumeInfo(string info)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

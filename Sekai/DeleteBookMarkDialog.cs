@@ -5,7 +5,7 @@ class DeleteBookMarkDialog
 {
     public DeleteBookMarkDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public void Setup(UserStoryEpisodeBookmark userStoryEpisodeBookmark)

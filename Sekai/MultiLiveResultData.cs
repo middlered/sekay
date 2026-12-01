@@ -12,10 +12,10 @@ class MultiLiveResultData
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
@@ -25,16 +25,16 @@ class MultiLiveResultData
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x25 == 0) goto B11;
+        if (x25 == 0) goto B16;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B16;
 
-    B7:
+    B14:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B9:
+    B15:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
@@ -42,9 +42,9 @@ class MultiLiveResultData
         if (x0 == 0) goto B12;
         UnresolvedCall();
         // cmp x23, x8
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B14;
 
-    B11:
+    B16:
         return Result();
 
     B12:
@@ -99,17 +99,19 @@ class MultiLiveResultData
         if ((w8 & (1UL << 0)) == 0) goto B25;
 
     B18:
-        if (w8 == 0) goto B26;
+        if (w8 == 0) goto B32;
 
-    B19:
+    B30:
         if ((w8 & (1UL << 0)) != 0) goto B21;
+
+    B20:
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B23:
+    B31:
         TailCall(CP.LogUtility.LogError);
 
     B24:
@@ -118,11 +120,12 @@ class MultiLiveResultData
 
     B25:
         UnresolvedCall();
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B30;
 
-    B26:
+    B32:
         UnresolvedCall();
-        goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        goto B21;
 
     B27:
         if (ArmCondition.GE) goto B29;

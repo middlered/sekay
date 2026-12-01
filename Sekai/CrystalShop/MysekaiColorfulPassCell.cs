@@ -30,11 +30,11 @@ class MysekaiColorfulPassCell
         // Async call: System.DateTime.op_GreaterThanOrEqual x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.UI.Image.set_sprite x1
-        // Generated implementations: 3, 1732 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1728 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

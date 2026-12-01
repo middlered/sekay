@@ -61,7 +61,7 @@ class AvatarBase
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B11;
+        goto B18;
 
     B4:
         UnresolvedCall();
@@ -70,7 +70,7 @@ class AvatarBase
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B18;
 
     B6:
         if (x0 == 0) goto B19;
@@ -82,13 +82,13 @@ class AvatarBase
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
 
-    B11:
-        goto B18;
+    B18:
+        return Result();
 
     B12:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B18;
 
     B13:
         if (x0 == 0) goto B19;
@@ -100,8 +100,6 @@ class AvatarBase
         CP.PlayableAnimator.SetSpeed(/* … */);
         if (x0 == 0) goto B19;
         CP.PlayableAnimator.ChangeAnimation(/* … */);
-
-    B18:
         return Result();
 
     B19:
@@ -158,10 +156,10 @@ class AvatarBase
         UnresolvedCall();
         if (x0 == 0) goto B24;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B23:
+    B25:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -176,18 +174,18 @@ class AvatarBase
 
     private UniTask GestureWeightTask(CancellationToken token)
     {
-        // Async MoveNext: 1536 bytes, 98 blocks, 38 conditional branches.
+        // Async MoveNext: 1500 bytes, 95 blocks, 35 conditional branches.
         // Async call: CP.PlayableAnimator.SetLayerWeight x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_realtimeSinceStartup x2
-        // Generated implementations: 3, 1600 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1564 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -256,26 +254,26 @@ class AvatarBase
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
-        goto B10;
+        goto B16;
 
     B9:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
 
-    B10:
+    B16:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B15:
+    B21:
         UnityEngine.Object.Destroy(/* … */);
         return Result();
     }
@@ -331,10 +329,10 @@ class AvatarBase
 
     public void SetAnimatorCullingMode(AnimatorCullingMode cullingMode)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Animator.set_cullingMode);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -344,16 +342,16 @@ class AvatarBase
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B7;
+        if (x0 == 0) goto B4;
         _ = UnityEngine.Renderer.sharedMaterial;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
-        if (x19 == 0) goto B7;
+    B10:
+        if (x0 == 0) goto B4;
         TailCall(UnityEngine.Material.SetFloat);
 
-    B7:
+    B4:
         UnresolvedCall();
     }
 
@@ -375,7 +373,7 @@ class AvatarBase
         if (w8 == 0) goto B8;
 
     B5:
-        if (x21 != 0) goto B9;
+        if (x21 != 0) goto B28;
         goto B27;
 
     B7:
@@ -386,8 +384,7 @@ class AvatarBase
         UnresolvedCall();
         if (x21 == 0) goto B27;
 
-    B9:
-        // cmp w8, #0
+    B28:
         UnityEngine.Material.SetInt(/* … */);
         if (x0 == 0) goto B27;
         _ = UnityEngine.Renderer.sharedMaterial;
@@ -434,10 +431,10 @@ class AvatarBase
 
     public void SetPlayableUpdateMode(PlayableUpdateMode updateMode)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.SetUpdateMode);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -454,7 +451,7 @@ class AvatarBase
         if (w8 == 0) goto B8;
 
     B5:
-        if (x21 != 0) goto B9;
+        if (x21 != 0) goto B28;
         goto B27;
 
     B7:
@@ -465,8 +462,7 @@ class AvatarBase
         UnresolvedCall();
         if (x21 == 0) goto B27;
 
-    B9:
-        // cmp w8, #0
+    B28:
         UnityEngine.Material.SetInt(/* … */);
         if (x0 == 0) goto B27;
         _ = UnityEngine.Renderer.sharedMaterial;
@@ -518,17 +514,17 @@ class AvatarBase
         return;
 
     B2:
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         TailCall(UnityEngine.Renderer.set_enabled);
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     public virtual void Setup(Transform parent)
     {
         // Generated implementations: 1, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -539,7 +535,7 @@ class AvatarBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
         Avatar.AvatarBase.IsDisposed(/* … */);
         if (w0 == 0) goto B18;
@@ -547,11 +543,11 @@ class AvatarBase
         UnresolvedCall();
         if (x0 == 0) goto B8;
         _ = UnityEngine.Renderer.sharedMaterial;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B6:
-        if (x22 == 0) goto B19;
+    B25:
+        if (x0 == 0) goto B19;
         UnityEngine.Material.SetTexture(/* … */);
 
     B8:
@@ -564,24 +560,24 @@ class AvatarBase
         if (x0 == 0) goto B19;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B13;
-        if (x21 != 0) goto B17;
+        if (w8 == 0) goto B28;
+        if (x1 != 0) goto B30;
         goto B14;
 
-    B13:
+    B28:
         UnresolvedCall();
-        if (x21 != 0) goto B17;
+        if (x1 != 0) goto B30;
 
     B14:
-        if (w9 != 0) goto B16;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B16:
+    B29:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B30:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
 

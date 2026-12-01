@@ -10,32 +10,27 @@ class LoopParticleControlBehaviour
 
     private void InitializeParticleSystems()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if (w9 == 0) goto B34;
 
-    B2:
+    B32:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B35;
         goto B7;
 
-    B4:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B32;
 
-    B5:
+    B34:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
 
-    B6:
-        if (w8 == 0) goto B8;
-
-    B7:
-        return;
-
-    B8:
+    B35:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         if (x0 == 0) goto B29;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -45,11 +40,11 @@ class LoopParticleControlBehaviour
         UnresolvedCall();
         if (x8 == 0) goto B29;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B28;
+        if (ArmCondition.LT) goto B38;
         if (x22 == 0) goto B29;
         _ = UnityEngine.ParticleSystem.main;
         _ = UnityEngine.ParticleSystem.MainModule.duration;
-        if (x24 == 0) goto B29;
+        if (x23 == 0) goto B29;
         if (w8 == 0) goto B30;
         UnresolvedCall();
         if (x0 == 0) goto B29;
@@ -67,7 +62,7 @@ class LoopParticleControlBehaviour
 
     B22:
         // cmp w24, w9
-        if (ArmCondition.GE) goto B28;
+        if (ArmCondition.GE) goto B38;
         if (x22 == 0) goto B29;
         _ = UnityEngine.ParticleSystem.main;
         _ = UnityEngine.ParticleSystem.MainModule.duration;
@@ -79,8 +74,10 @@ class LoopParticleControlBehaviour
         if (w0 == 0) goto B21;
         goto B21;
 
-    B28:
-        goto B7;
+    B38:
+
+    B7:
+        return;
 
     B29:
         UnresolvedCall();
@@ -135,20 +132,20 @@ class LoopParticleControlBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B45:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B47;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B43;
 
-    B5:
+    B47:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B43;
@@ -166,7 +163,7 @@ class LoopParticleControlBehaviour
     B12:
         UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);
         if (x8 == 0) goto B14;
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
     B14:
         if (w8 == 0) goto B17;
@@ -182,7 +179,7 @@ class LoopParticleControlBehaviour
     B18:
         if (w8 == 0) goto B27;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B28;
+        if (w0 != 0) goto B49;
         goto B42;
 
     B21:
@@ -205,17 +202,18 @@ class LoopParticleControlBehaviour
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B42;
 
-    B28:
-        if (w8 == 0) goto B34;
-        if (x8 == 0) goto B34;
-        if (x9 == 0) goto B34;
+    B49:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B50;
+        if (x8 == 0) goto B50;
+        if (x9 == 0) goto B50;
         if (w9 == 0) goto B44;
         // fcmp s1, #0.0
-        if (ArmCondition.LE) goto B34;
+        if (ArmCondition.LE) goto B50;
         UnresolvedCall();
 
-    B34:
-        if (w8 == 0) goto B40;
+    B50:
+        if ((w8 & (1UL << 0)) == 0) goto B40;
         // fcmp s0, s1
         if (ArmCondition.LE) goto B38;
         if (x0 == 0) goto B26;
@@ -299,7 +297,8 @@ class LoopParticleControlBehaviour
         UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);
         // fcmp s0, #0.0
         if (ArmCondition.NE) goto B18;
-        if (w8 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         if (x0 == 0) goto B25;
         UnityEngine.ParticleSystem.Simulate(/* … */);
         goto B24;

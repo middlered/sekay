@@ -20,15 +20,15 @@ class SerialCodeStampRallyStampAnimation
 
     private UniTask PlayAsync(string stateName)
     {
-        // Async MoveNext: 1036 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 992 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1048 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1004 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39,12 +39,12 @@ class SerialCodeStampRallyStampAnimation
 
     public UniTask PlayPressAnimation()
     {
-        // Async MoveNext: 1144 bytes, 62 blocks, 28 conditional branches.
-        // Generated implementations: 2, 1156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1096 bytes, 59 blocks, 25 conditional branches.
+        // Generated implementations: 2, 1108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -54,12 +54,12 @@ class SerialCodeStampRallyStampAnimation
 
     public UniTask PlayReceivedAnimation()
     {
-        // Async MoveNext: 1144 bytes, 62 blocks, 28 conditional branches.
-        // Generated implementations: 2, 1156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1096 bytes, 59 blocks, 25 conditional branches.
+        // Generated implementations: 2, 1108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

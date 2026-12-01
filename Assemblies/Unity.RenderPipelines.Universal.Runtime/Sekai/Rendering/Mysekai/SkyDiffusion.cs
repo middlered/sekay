@@ -6,7 +6,7 @@ class SkyDiffusion
     public SkyDiffusion(int maxPyramidSize)
     {
         // Generated implementations: 2, 208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -20,16 +20,16 @@ class SkyDiffusion
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnityEngine.Shader.Find(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B4:
+    B23:
         UnityEngine.Rendering.CoreUtils.CreateEngineMaterial(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -88,19 +88,19 @@ class SkyDiffusion
 
     public void Cleanup()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        if (w9 == 0) goto B24;
 
-    B2:
+    B22:
         UnityEngine.Rendering.CoreUtils.Destroy(/* … */);
         if (x9 != 0) goto B6;
         goto B19;
 
-    B4:
+    B23:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B22;
 
-    B5:
+    B24:
         UnresolvedCall();
         UnityEngine.Rendering.CoreUtils.Destroy(/* … */);
         if (x9 == 0) goto B19;
@@ -223,13 +223,21 @@ class SkyDiffusion
         CallIndirect(x9);
         // fcmp s0, s1
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
-        if (w8 == 0) goto B74;
-        if (w8 == 0) goto B75;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
+        UnresolvedCall();
 
-    B6:
+    B82:
+        if (w8 != 0) goto B84;
+        UnresolvedCall();
+
+    B84:
         System.Math.Log(/* … */);
-        if (w8 == 0) goto B76;
-        if (w8 == 0) goto B77;
+        if ((w8 & (1UL << 0)) != 0) goto B86;
+        UnresolvedCall();
+
+    B86:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
 
     B8:
         // fcmp s0, s1
@@ -241,7 +249,7 @@ class SkyDiffusion
         if (x8 == 0) goto B78;
         if (x0 == 0) goto B78;
         CallIndirect(x9);
-        // fcmp s0, s3
+        // fcmp s0, s1
         // fcmp s0, #0.0
         if (w8 != 0) goto B14;
         UnresolvedCall();
@@ -307,13 +315,13 @@ class SkyDiffusion
         if (ArmCondition.MI) goto B73;
         if (x10 == 0) goto B78;
         if (x8 == 0) goto B78;
-        // cmp w9, w11
+        // cmp x9, x11
         if (ArmCondition.HS) goto B79;
         if (x11 == 0) goto B78;
-        // cmp x12, x26
+        // cmp x12, x27
         if (ArmCondition.LS) goto B79;
         if (x10 == 0) goto B78;
-        // cmp x12, x26
+        // cmp x12, x27
         if (ArmCondition.LS) goto B79;
         if (w8 != 0) goto B59;
         UnresolvedCall();
@@ -323,12 +331,12 @@ class SkyDiffusion
         if (x19 == 0) goto B78;
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
         Rendering.Mysekai.MysekaiBlitter.Blit(/* … */);
-        if (w26 == 0) goto B73;
+        if (w27 == 0) goto B73;
 
     B62:
         if (x9 == 0) goto B78;
         if (x8 == 0) goto B78;
-        // cmp w27, w10
+        // cmp x10, x11
         if (ArmCondition.HS) goto B79;
         if (x10 == 0) goto B78;
         // cmp x11, x12
@@ -344,27 +352,11 @@ class SkyDiffusion
         if (x19 == 0) goto B78;
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
         Rendering.Mysekai.MysekaiBlitter.Blit(/* … */);
-        // cmp x27, #1
-        if (ArmCondition.GT) goto B62;
+        // cmp x27, #3
+        if (ArmCondition.NE) goto B62;
 
     B73:
         return;
-
-    B74:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B75:
-        UnresolvedCall();
-        goto B6;
-
-    B76:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B77:
-        UnresolvedCall();
-        goto B8;
 
     B78:
         UnresolvedCall();

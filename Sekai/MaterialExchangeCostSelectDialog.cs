@@ -131,35 +131,35 @@ class MaterialExchangeCostSelectDialog
     private void OnSelectCell(int itemIndex, int dataIndex)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (x22 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if (x21 == 0) goto B7;
 
     B2:
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B21;
 
-    B3:
-        if (x23 == 0) goto B9;
+    B19:
+        if (x22 == 0) goto B9;
 
     B4:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 != 0) goto B12;
         goto B16;
 
-    B6:
+    B20:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 != 0) goto B2;
+        if (x21 != 0) goto B2;
 
     B7:
         MaterialExchangeCostSelectDialog.GetCellReference(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if (w8 != 0) goto B19;
 
-    B8:
+    B21:
         UnresolvedCall();
-        if (x23 != 0) goto B4;
+        if (x22 != 0) goto B4;
 
     B9:
         if (w9 != 0) goto B11;
@@ -190,10 +190,10 @@ class MaterialExchangeCostSelectDialog
 
     public void SetScrollPosition(Vector2 scrollPosition)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.FixedSizeReuseScroller.SetScrollPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -260,17 +260,17 @@ class MaterialExchangeCostSelectDialog
 
     private void UpdateDecideButtonState()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmn w8, #1
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void UpdateItem(int dataIndex, int itemIndex, GameObject cellObject)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

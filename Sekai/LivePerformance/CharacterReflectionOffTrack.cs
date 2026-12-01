@@ -67,19 +67,26 @@ class CharacterReflectionOffTrack
 
     protected override void OnBeforeTrackSerialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         UnityEngine.Timeline.TrackAsset.OnBeforeTrackSerialize(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B8;
+
+    B4:
+        return;
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnityEngine.Timeline.TrackAsset.OnBeforeTrackSerialize(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+
+    B8:
         Timeline.Common.TrackAssetExtensions.FindIndex(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
         UnityEngine.Object.set_name(/* … */);
-
-    B4:
         return;
     }
 

@@ -97,7 +97,7 @@ class MenuSettingData
 
     public Dictionary<MenuSettingData.MenuTransitionType, MenuSettingData.Setting> Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B120;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -112,18 +112,16 @@ class MenuSettingData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B120:
+        if (w9 == 0) goto B126;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B127;
 
-    B6:
+    B122:
         System.Enum.GetValues(/* … */);
-        if (x0 == 0) goto B85;
+        if (x0 == 0) goto B128;
+
+    B7:
         System.Array.GetEnumerator(/* … */);
         if (x0 == 0) goto B68;
         goto B10;
@@ -215,11 +213,11 @@ class MenuSettingData
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x22 == 0) goto B72;
         UnresolvedCall();
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B79;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B78;
+        if (x22 == 0) goto B77;
         UnresolvedCall();
         goto B9;
 
@@ -241,12 +239,12 @@ class MenuSettingData
         // cmp w20, #5
         if (ArmCondition.NE) goto B37;
         ImprovedLinq.Last<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B53;
+        if ((w9 & (1UL << 0)) != 0) goto B123;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B54;
         goto B55;
 
-    B53:
+    B123:
         if ((w9 & (1UL << 0)) != 0) goto B55;
 
     B54:
@@ -264,21 +262,34 @@ class MenuSettingData
     B58:
         UnresolvedCall();
         if (x0 == 0) goto B66;
-        if (x9 == 0) goto B63;
+        if (x9 == 0) goto B125;
 
     B61:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B64;
         if (ArmCondition.NE) goto B61;
 
-    B63:
+    B125:
         UnresolvedCall();
-        goto B65;
+        goto B129;
+
+    B126:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B122;
+
+    B127:
+        UnresolvedCall();
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B7;
+
+    B128:
+        UnresolvedCall();
 
     B64:
 
-    B65:
-        CallIndirect(x8);
+    B129:
+        CallIndirect(x9);
 
     B66:
         if (x20 != 0) goto B86;
@@ -349,50 +360,47 @@ class MenuSettingData
 
     B84:
 
-    B85:
-        UnresolvedCall();
-
     B86:
         UnresolvedCall();
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
 
-    B116:
+    B130:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B119;
+        if (ArmCondition.NE) goto B132;
         UnresolvedCall();
         UnresolvedCall();
         goto B58;
 
-    B119:
+    B132:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

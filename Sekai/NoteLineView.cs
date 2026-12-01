@@ -63,30 +63,30 @@ class NoteLineView
 
     private void CalculateTrapezoidVertex(NoteLineView.Setting startSetting, NoteLineView.Setting endSetting)
     {
-        if (x8 == 0) goto B20;
-        if (w9 == 0) goto B21;
-        if (x8 == 0) goto B20;
-        if (w9 == 0) goto B21;
-        if (x8 == 0) goto B20;
-        if (w9 == 0) goto B21;
-        if (x8 == 0) goto B20;
-        if (w9 == 0) goto B21;
-        if (x8 == 0) goto B20;
-        if (w9 == 0) goto B21;
+        if (x8 == 0) goto B21;
+        if (w9 == 0) goto B20;
+        if (x8 == 0) goto B21;
+        if (w9 == 0) goto B20;
+        if (x8 == 0) goto B21;
+        if (w9 == 0) goto B20;
+        if (x8 == 0) goto B21;
+        if (w9 == 0) goto B20;
+        if (x8 == 0) goto B21;
+        if (w9 == 0) goto B20;
         // cmp w9, #1
-        if (ArmCondition.EQ) goto B21;
-        if (x8 == 0) goto B20;
+        if (ArmCondition.EQ) goto B20;
+        if (x8 == 0) goto B21;
         // tst w9, #0xfffffffe
-        if (ArmCondition.EQ) goto B21;
-        if (x8 == 0) goto B20;
+        if (ArmCondition.EQ) goto B20;
+        if (x8 == 0) goto B21;
         // tst w9, #0xfffffffe
-        if (ArmCondition.EQ) goto B21;
-        if (x8 == 0) goto B20;
+        if (ArmCondition.EQ) goto B20;
+        if (x8 == 0) goto B21;
         // tst w9, #0xfffffffe
-        if (ArmCondition.EQ) goto B21;
-        if (x8 == 0) goto B20;
+        if (ArmCondition.EQ) goto B20;
+        if (x8 == 0) goto B21;
         // tst w9, #0xfffffffe
-        if (ArmCondition.EQ) goto B21;
+        if (ArmCondition.EQ) goto B20;
         return;
 
     B20:
@@ -251,38 +251,38 @@ class NoteLineView
     B7:
         if (ArmCondition.LE) goto B21;
         if ((w8 & (1UL << 0)) == 0) goto B12;
-        if (w8 == 0) goto B13;
+        if (w8 == 0) goto B32;
 
-    B10:
-        // cmp w10, #1
+    B31:
+        // cmp w9, #1
         if (ArmCondition.GE) goto B14;
         goto B21;
 
     B12:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B31;
 
-    B13:
+    B32:
         UnresolvedCall();
-        // cmp w10, #1
+        // cmp w9, #1
         if (ArmCondition.LT) goto B21;
 
     B14:
         if (x11 == 0) goto B6;
         // cmp x14, x13
         // cmp x13, #8
-        // ccmp w14, w9, #8, hs
-        if (ArmCondition.LT) goto B18;
+        // ccmp w14, w10, #8, hs
+        if (ArmCondition.LT) goto B34;
 
     B17:
         if (ArmCondition.NE) goto B17;
 
-    B18:
-        // cmp x9, x11
+    B34:
+        // cmp x10, x11
 
-    B19:
-        if (x9 == 0) goto B30;
-        if (ArmCondition.NE) goto B19;
+    B35:
+        if (x10 == 0) goto B30;
+        if (ArmCondition.NE) goto B35;
 
     B21:
         if (x0 == 0) goto B6;
@@ -382,11 +382,11 @@ class NoteLineView
 
     B31:
         UnresolvedCall();
-        goto B33;
+        goto B142;
 
     B32:
 
-    B33:
+    B142:
         CallIndirect(x9);
         // fcmp s2, s3
         // fcmp s2, #0.0
@@ -516,42 +516,54 @@ class NoteLineView
         // fcmp s0, #0.0
         // fcmp s2, s1
         // fcmp s2, #0.0
-        if (w8 != 0) goto B83;
+        if (w8 != 0) goto B143;
         UnresolvedCall();
 
-    B83:
-        if (w8 == 0) goto B138;
-        if (w8 == 0) goto B139;
+    B143:
+        if ((w8 & (1UL << 0)) != 0) goto B145;
+        UnresolvedCall();
+
+    B145:
+        if (w8 != 0) goto B85;
+        UnresolvedCall();
 
     B85:
         // fcmp s0, s1
         if ((w25 & (1UL << 31)) != 0) goto B137;
         goto B88;
 
-    B87:
-        // fcmp s0, s1
+    B148:
+        // fcmp s0, s14
         // cmp w27, w25
         if (ArmCondition.GT) goto B137;
 
     B88:
-        if (w8 != 0) goto B90;
+        if (w8 != 0) goto B149;
         UnresolvedCall();
 
-    B90:
+    B149:
         Live.LiveConfig.GetNoteLineCenterProgress(/* … */);
         Live.LiveConfig.GetNoteViewProgress(/* … */);
-        // fcmp s0, s10
-        if (w8 == 0) goto B106;
-        if (w8 == 0) goto B107;
-
-    B92:
         // fcmp s0, s1
-        if (w8 == 0) goto B108;
-        if (w8 == 0) goto B109;
+        if ((w8 & (1UL << 0)) != 0) goto B151;
+        UnresolvedCall();
 
-    B94:
+    B151:
+        if (w8 != 0) goto B153;
+        UnresolvedCall();
+
+    B153:
         // fcmp s0, s1
-        // fcmp s0, s10
+        if ((w8 & (1UL << 0)) != 0) goto B155;
+        UnresolvedCall();
+
+    B155:
+        if (w8 != 0) goto B157;
+        UnresolvedCall();
+
+    B157:
+        // fcmp s0, s1
+        // fcmp s0, s1
         if (w8 != 0) goto B96;
         UnresolvedCall();
 
@@ -559,12 +571,12 @@ class NoteLineView
         if (x8 == 0) goto B140;
         // cmp w22, w9
         if (ArmCondition.HS) goto B141;
-        // cmp w24, w9
+        // cmp w23, w9
         if (ArmCondition.HS) goto B141;
-        if (w8 != 0) goto B101;
+        if (w8 != 0) goto B161;
         UnresolvedCall();
 
-    B101:
+    B161:
         LiveUtility.EarlyVec2Lerp(/* … */);
         LiveUtility.EarlyVec2Lerp(/* … */);
         if (x9 == 0) goto B105;
@@ -577,22 +589,6 @@ class NoteLineView
     B105:
         UnresolvedCall();
         goto B111;
-
-    B106:
-        UnresolvedCall();
-        if (w8 != 0) goto B92;
-
-    B107:
-        UnresolvedCall();
-        goto B92;
-
-    B108:
-        UnresolvedCall();
-        if (w8 != 0) goto B94;
-
-    B109:
-        UnresolvedCall();
-        goto B94;
 
     B110:
 
@@ -609,18 +605,18 @@ class NoteLineView
     B116:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B124;
+        if (x0 != 0) goto B163;
         goto B140;
 
     B118:
-        if (w9 == 0) goto B122;
+        if (w9 == 0) goto B162;
 
     B120:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B130;
         if (ArmCondition.NE) goto B120;
 
-    B122:
+    B162:
         UnresolvedCall();
         goto B131;
 
@@ -628,45 +624,37 @@ class NoteLineView
         CallIndirect(x8);
         if (x0 == 0) goto B140;
 
-    B124:
-        if (x9 == 0) goto B128;
+    B163:
+        if (x9 == 0) goto B164;
 
     B126:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B129;
         if (ArmCondition.NE) goto B126;
 
-    B128:
+    B164:
         UnresolvedCall();
-        goto B132;
+        goto B165;
 
     B129:
-        goto B132;
+        goto B165;
 
     B130:
 
     B131:
 
-    B132:
-        CallIndirect(x8);
+    B165:
+        CallIndirect(x9);
         if (x0 == 0) goto B140;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.IndexOf(/* … */);
         if (x8 == 0) goto B140;
         // cmp w27, w10
-        if (ArmCondition.GE) goto B87;
+        if (ArmCondition.GE) goto B148;
         if (ArmCondition.HS) goto B141;
-        goto B87;
+        goto B148;
 
     B137:
         return Result();
-
-    B138:
-        UnresolvedCall();
-        if (w8 != 0) goto B85;
-
-    B139:
-        UnresolvedCall();
-        goto B85;
 
     B140:
         UnresolvedCall();
@@ -677,11 +665,11 @@ class NoteLineView
 
     private void MeshCreate(ref int meshCount, float time, INote baseNote, int meshDataCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         NoteLineView.SetStatusValue(/* … */);
         if (x22 == 0) goto B29;
         if (x9 == 0) goto B7;
@@ -693,27 +681,17 @@ class NoteLineView
 
     B7:
         UnresolvedCall();
-        goto B9;
+        goto B33;
 
     B8:
 
-    B9:
+    B33:
         CallIndirect(x8);
         // cmp w8, #4
-        if (ArmCondition.NE) goto B13;
-        if (w9 != 0) goto B12;
+        if (w10 != 0) goto B34;
         UnresolvedCall();
 
-    B12:
-        goto B16;
-
-    B13:
-        if (w9 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-
-    B16:
+    B34:
         if (w8 == 0) goto B19;
         // cmp w22, #1
         if (ArmCondition.GE) goto B20;
@@ -937,7 +915,7 @@ class NoteLineView
         CallIndirect(x8);
         // cmp w0, #2
         // cmp w0, #3
-        if (ArmCondition.LT) goto B15;
+        if (ArmCondition.LT) goto B26;
         if (x9 == 0) goto B14;
 
     B12:
@@ -949,7 +927,7 @@ class NoteLineView
         UnresolvedCall();
         goto B18;
 
-    B15:
+    B26:
         if (x9 != 0) goto B19;
         goto B22;
 
@@ -984,7 +962,7 @@ class NoteLineView
 
     public void Setup(LiveBundleBuildData bundleBuildData, string textureName, float alpha)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -999,7 +977,7 @@ class NoteLineView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B21;
@@ -1017,14 +995,14 @@ class NoteLineView
         if (x0 == 0) goto B21;
         _ = UnityEngine.Renderer.material;
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B8:
-        if (w8 != 0) goto B10;
+    B25:
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B10:
+    B27:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B21;
         UnityEngine.Material.set_mainTexture(/* … */);
@@ -1168,18 +1146,18 @@ class NoteLineView
     B36:
         // cmp x26, x8
         if (ArmCondition.GE) goto B19;
-        if (x8 == 0) goto B48;
-        // cmp w10, w9
+        if (x9 == 0) goto B48;
+        // cmp w10, w8
         if (ArmCondition.HS) goto B47;
-        // cmp w10, w9
+        // cmp w10, w8
         if (ArmCondition.HS) goto B47;
-        // cmp w12, w9
+        // cmp w12, w8
         if (ArmCondition.HS) goto B47;
-        // cmp w12, w9
+        // cmp w12, w8
         if (ArmCondition.HS) goto B47;
-        // cmp w11, w9
+        // cmp w11, w8
         if (ArmCondition.HS) goto B47;
-        // cmp w27, w9
+        // cmp w27, w8
         if (ArmCondition.HS) goto B47;
         if (w8 != 0) goto B36;
         goto B35;
@@ -1239,11 +1217,11 @@ class NoteLineView
         if (x8 == 0) goto B44;
         // cmp x22, x10
         if (ArmCondition.HS) goto B43;
-        // cmp w12, w10
+        // cmp w11, w10
         if (ArmCondition.HS) goto B43;
-        // cmp w12, w10
+        // cmp w11, w10
         if (ArmCondition.HS) goto B43;
-        // cmp w12, w10
+        // cmp w11, w10
         if (ArmCondition.HS) goto B43;
         // cmp w19, w10
         if (ArmCondition.HS) goto B43;
@@ -1266,32 +1244,32 @@ class NoteLineView
         // cmp w19, w8
         if (ArmCondition.HS) goto B43;
         if (x23 == 0) goto B44;
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B23:
-        if (x13 == 0) goto B44;
+    B49:
+        if (x12 == 0) goto B44;
         // cmp x22, x8
         if (ArmCondition.HS) goto B43;
         // cmp w25, w8
         if (ArmCondition.HS) goto B43;
         if (x8 == 0) goto B44;
-        // cmp w26, w12
+        // cmp w26, w13
         if (ArmCondition.HS) goto B43;
-        // cmp w27, w12
+        // cmp w27, w13
         if (ArmCondition.HS) goto B43;
-        // cmp w19, w12
+        // cmp w19, w13
         if (ArmCondition.HS) goto B43;
         if (x14 == 0) goto B44;
-        // cmp w25, w0
+        // cmp w25, w16
         if (ArmCondition.HS) goto B43;
-        // cmp w26, w0
+        // cmp w26, w16
         if (ArmCondition.HS) goto B43;
-        // cmp w27, w0
+        // cmp w27, w16
         if (ArmCondition.HS) goto B43;
-        // cmp w19, w0
+        // cmp w19, w16
         if (ArmCondition.HS) goto B43;
-        // cmp w25, w12
+        // cmp w25, w13
         if (ArmCondition.HS) goto B43;
         if (x8 == 0) goto B44;
         // cmp w25, w9

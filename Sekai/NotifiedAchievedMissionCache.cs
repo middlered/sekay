@@ -11,18 +11,18 @@ class NotifiedAchievedMissionCache
 
     public bool IsSameMission(NotifiedAchievedMissionCache notifiedAchievedMissionCache)
     {
-        if (x1 == 0) goto B5;
+        if (x1 == 0) goto B9;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B8;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B8;
         // cmp w8, w9
         return Result();
 
-    B4:
+    B8:
         return Result();
 
-    B5:
+    B9:
         UnresolvedCall();
     }
 

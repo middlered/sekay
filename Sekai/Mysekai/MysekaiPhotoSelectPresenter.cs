@@ -20,10 +20,10 @@ class MysekaiPhotoSelectPresenter
 
     private void OnClickReleaseButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,10 +34,10 @@ class MysekaiPhotoSelectPresenter
 
     private void OnClickSettingButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -82,10 +82,10 @@ class MysekaiPhotoSelectPresenter
         // Async call: Sekai.WordingManager.Get x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Generated implementations: 2, 1080 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -95,12 +95,12 @@ class MysekaiPhotoSelectPresenter
 
     public UniTask PlayAnimationAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1144 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1096 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -150,20 +150,20 @@ class MysekaiPhotoSelectPresenter
 
     private void RefreshSelectedPhoto()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiPhotoAlbumView.RefreshSelectedPhoto);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void RefreshSettingButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, w9
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -188,10 +188,10 @@ class MysekaiPhotoSelectPresenter
         // Async call: Sekai.WordingManager.Get x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Generated implementations: 2, 1060 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -201,7 +201,7 @@ class MysekaiPhotoSelectPresenter
 
     public UniTask SetupAsync()
     {
-        // Async MoveNext: 1568 bytes, 94 blocks, 39 conditional branches.
+        // Async MoveNext: 1508 bytes, 91 blocks, 36 conditional branches.
         // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x2
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Mysekai.MysekaiInfoUtility.GetSettingPhotoSeq x1
@@ -213,11 +213,11 @@ class MysekaiPhotoSelectPresenter
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
-        // Generated implementations: 2, 1580 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1520 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

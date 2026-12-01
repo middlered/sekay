@@ -10,10 +10,10 @@ class FixOpponentSoundController
 
     public void ChangeBgm()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         if (x0 == 0) goto B4;
         TailCall(Sekai.OutGameController.PlayBgm);
 

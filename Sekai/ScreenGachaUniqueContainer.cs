@@ -23,12 +23,12 @@ class ScreenGachaUniqueContainer
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -147,12 +147,12 @@ class ScreenGachaUniqueContainer
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -234,12 +234,12 @@ class ScreenGachaUniqueContainer
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -266,21 +266,21 @@ class ScreenGachaUniqueContainer
 
     B23:
         UnresolvedCall();
-        goto B27;
-        goto B27;
-        goto B27;
-        goto B27;
+        goto B32;
+        goto B32;
+        goto B32;
+        goto B32;
 
-    B27:
+    B32:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B30;
+        if (ArmCondition.NE) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B21;
         UnresolvedCall();
 
-    B30:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -322,12 +322,12 @@ class ScreenGachaUniqueContainer
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -368,10 +368,10 @@ class ScreenGachaUniqueContainer
 
     public float get_Alpha()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -382,10 +382,10 @@ class ScreenGachaUniqueContainer
 
     public void set_Alpha(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

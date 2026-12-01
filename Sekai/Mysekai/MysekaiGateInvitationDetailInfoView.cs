@@ -5,10 +5,10 @@ class MysekaiGateInvitationDetailInfoView
 {
     public MysekaiGateInvitationDetailInfoView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiGateDetailInfoViewBase<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -31,10 +31,10 @@ class MysekaiGateInvitationDetailInfoView
 
     public override void Setup(MysekaiGateInvitationDetailInfoViewDataModel viewDataModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         Mysekai.MysekaiGateInvitationDetailInfoView.SetupContent(/* … */);
         Mysekai.MysekaiGateInvitationDetailInfoView.SetupDecideButton(/* … */);
@@ -49,7 +49,7 @@ class MysekaiGateInvitationDetailInfoView
     private void SetupContent()
     {
         if (x8 == 0) goto B10;
-        if (w9 == 0) goto B4;
+        if ((w9 & (1UL << 0)) == 0) goto B4;
         if (x0 == 0) goto B10;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
@@ -75,7 +75,8 @@ class MysekaiGateInvitationDetailInfoView
 
     B2:
         if (x21 == 0) goto B8;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);

@@ -32,7 +32,7 @@ class MysekaiTutorialManager
 
     public UserMysekaiResponse CreateTutorialMysekaiResponse()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -76,26 +76,30 @@ class MysekaiTutorialManager
         if (x8 == 0) goto B22;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
-        if (w8 == 0) goto B14;
-        if (x22 != 0) goto B18;
-        goto B15;
+        if (w8 == 0) goto B26;
+        if (x1 == 0) goto B15;
 
-    B14:
+    B25:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B19;
+        goto B22;
+
+    B26:
         UnresolvedCall();
-        if (x22 != 0) goto B18;
+        if (x1 != 0) goto B25;
 
     B15:
-        if (w9 != 0) goto B17;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B17:
+    B27:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B18:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B22;
+
+    B19:
         if (x9 == 0) goto B23;
         if (x9 == 0) goto B23;
 
@@ -109,14 +113,14 @@ class MysekaiTutorialManager
 
     public UniTask ExecuteProcess(int sectionId, int seq, Object argObject)
     {
-        // Async MoveNext: 1056 bytes, 67 blocks, 29 conditional branches.
+        // Async MoveNext: 1012 bytes, 64 blocks, 26 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.Execute x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1068 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1024 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -164,11 +168,11 @@ class MysekaiTutorialManager
 
     B2:
         // cmp w21, #1
-        if (ArmCondition.LT) goto B10;
-        if (w8 != 0) goto B5;
+        if (ArmCondition.LT) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B5:
+    B15:
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if ((w0 & (1UL << 0)) != 0) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -180,8 +184,8 @@ class MysekaiTutorialManager
         if (x0 == 0) goto B13;
         TailCall(Sekai.Mysekai.MysekaiTutorialManager.InitializeManager);
 
-    B10:
-        if (w8 != 0) goto B12;
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
@@ -276,12 +280,12 @@ class MysekaiTutorialManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -367,7 +371,7 @@ class MysekaiTutorialManager
 
     public UniTask SectionNext()
     {
-        // Async MoveNext: 5716 bytes, 393 blocks, 159 conditional branches.
+        // Async MoveNext: 5552 bytes, 385 blocks, 152 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.HarvestSiteController.RespawnFixtures x1
@@ -393,11 +397,11 @@ class MysekaiTutorialManager
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 5728 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 5564 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -431,10 +435,10 @@ class MysekaiTutorialManager
         if (ArmCondition.NE) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B9:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

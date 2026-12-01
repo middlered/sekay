@@ -406,12 +406,12 @@ class MysekaiTutorialProcessor
     B18:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B71:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -588,7 +588,7 @@ class MysekaiTutorialProcessor
         UnresolvedCall();
 
     B18:
-        goto B27;
+        goto B39;
 
     B19:
         if (x8 == 0) goto B32;
@@ -609,7 +609,7 @@ class MysekaiTutorialProcessor
 
     B26:
 
-    B27:
+    B39:
         TailCall(CP.LogUtility.LogError);
 
     B28:
@@ -644,18 +644,18 @@ class MysekaiTutorialProcessor
 
     private void ChangeSiteEnvironment(int phenomenaId, bool isForceBgm = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.Event.ChangeSiteEnvironmentEventData>(/* … */);
-        if (x21 == 0) goto B10;
+        if (x22 == 0) goto B10;
         Mysekai.EventDispatcher.Publish(/* … */);
         if (w20 == 0) goto B6;
         Mysekai.MysekaiTutorialProcessor.ForcePlayBGM(/* … */);
@@ -692,24 +692,24 @@ class MysekaiTutorialProcessor
 
     private UniTask<bool> ConfirmUnitFinish(CancellationToken ct)
     {
-        // Async MoveNext: 1436 bytes, 65 blocks, 25 conditional branches.
+        // Async MoveNext: 1388 bytes, 62 blocks, 22 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 1560 bytes total.
+        // Generated implementations: 5, 1512 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -758,21 +758,21 @@ class MysekaiTutorialProcessor
     B13:
         CallIndirect(x8);
         if (x0 == 0) goto B48;
-        if (x9 == 0) goto B18;
+        if (x9 == 0) goto B71;
 
     B16:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B16;
 
-    B18:
+    B71:
         UnresolvedCall();
-        goto B20;
+        goto B72;
 
     B19:
 
-    B20:
-        CallIndirect(x8);
+    B72:
+        CallIndirect(x9);
         if ((w0 & (1UL << 0)) == 0) goto B27;
         if (x21 == 0) goto B50;
         if (x9 == 0) goto B26;
@@ -967,21 +967,21 @@ class MysekaiTutorialProcessor
         if (x0 == 0) goto B17;
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B17;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B19;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B20;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B19:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B11;
         goto B17;
 
-    B10:
-        CallIndirect(x8);
+    B20:
+        CallIndirect(x9);
         if (x0 == 0) goto B17;
 
     B11:
@@ -995,7 +995,7 @@ class MysekaiTutorialProcessor
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiUniqueID>(/* … */);
-        if (x20 == 0) goto B17;
+        if (x21 == 0) goto B17;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHUD.CreateTutorialNavigateIcon);
 
     B17:
@@ -1139,7 +1139,7 @@ class MysekaiTutorialProcessor
 
     public UniTask Execute(int sectionId, int seq, object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 1628 bytes, 93 blocks, 38 conditional branches.
+        // Async MoveNext: 1592 bytes, 90 blocks, 35 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x1
@@ -1148,11 +1148,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Collections.Generic.KeyValuePair<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Format x1
-        // Generated implementations: 2, 1640 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1604 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1164,7 +1164,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute10_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 5228 bytes, 321 blocks, 119 conditional branches.
+        // Async MoveNext: 5076 bytes, 312 blocks, 111 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.AttachExternalCancellation x1
@@ -1188,11 +1188,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Object..ctor x1
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 9, 5796 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 9, 5616 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1203,7 +1203,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute10_2(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 12528 bytes, 842 blocks, 343 conditional branches.
+        // Async MoveNext: 12024 bytes, 804 blocks, 305 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
@@ -1244,11 +1244,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Quaternion.Internal_FromEulerRad x1
         // Async call: UnityEngine.Transform.get_forward x1
-        // Generated implementations: 7, 13096 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 12580 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1259,7 +1259,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute11_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 5012 bytes, 288 blocks, 99 conditional branches.
+        // Async MoveNext: 4984 bytes, 291 blocks, 103 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -1278,11 +1278,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 5204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 5172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1293,7 +1293,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute11_2(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 2164 bytes, 122 blocks, 50 conditional branches.
+        // Async MoveNext: 2084 bytes, 116 blocks, 44 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.CutSceneExecutor.PlayTutorialCutSceneAsync x1
@@ -1304,11 +1304,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
-        // Generated implementations: 4, 2512 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2424 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1319,7 +1319,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute12_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 3580 bytes, 172 blocks, 52 conditional branches.
+        // Async MoveNext: 3556 bytes, 174 blocks, 55 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x5
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SeqNext x1
@@ -1329,11 +1329,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.FindOrCreateNPC x5
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitToWaitingTalk x5
-        // Generated implementations: 2, 3592 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3568 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1352,10 +1352,10 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ConfirmUnitFinish x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.DestroyNavigateIcon x1
         // Generated implementations: 2, 904 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1366,7 +1366,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute12_3(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 4812 bytes, 289 blocks, 118 conditional branches.
+        // Async MoveNext: 4632 bytes, 279 blocks, 109 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -1387,11 +1387,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 4, 5124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 4936 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1402,17 +1402,17 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute13_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 1676 bytes, 106 blocks, 47 conditional branches.
+        // Async MoveNext: 1596 bytes, 100 blocks, 41 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.ExecuteProcess x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SectionNext x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
-        // Generated implementations: 2, 1688 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1608 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1423,7 +1423,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute14_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 7164 bytes, 457 blocks, 173 conditional branches.
+        // Async MoveNext: 6944 bytes, 444 blocks, 161 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x8
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.AttachExternalCancellation x1
@@ -1447,11 +1447,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Object..ctor x1
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x2
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 12, 8076 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 12, 7816 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1462,7 +1462,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute15_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 4552 bytes, 232 blocks, 73 conditional branches.
+        // Async MoveNext: 4552 bytes, 237 blocks, 79 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x7
         // Async call: Sekai.Mysekai.MysekaiMissionUtility.IsChildMissionAllAchieved x1
@@ -1475,10 +1475,10 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitToWaitingTalk x6
         // Generated implementations: 2, 4564 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1489,7 +1489,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute15_2(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 1700 bytes, 107 blocks, 45 conditional branches.
+        // Async MoveNext: 1656 bytes, 104 blocks, 42 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -1502,11 +1502,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1712 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1668 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1517,7 +1517,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute15_3(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 3820 bytes, 238 blocks, 105 conditional branches.
+        // Async MoveNext: 3632 bytes, 227 blocks, 95 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -1530,11 +1530,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
         // Async call: Sekai.Mysekai.TutorialSetupHomeButtonEventData..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 3876 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3688 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1545,7 +1545,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute15_4(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 4824 bytes, 243 blocks, 81 conditional branches.
+        // Async MoveNext: 4804 bytes, 247 blocks, 86 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -1557,11 +1557,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateFreeWalkTutorialObjective x6
         // Async call: Sekai.Mysekai.TutorialSetupHomeButtonEventData..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 4836 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4816 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1572,7 +1572,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute16_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 3796 bytes, 192 blocks, 60 conditional branches.
+        // Async MoveNext: 3820 bytes, 198 blocks, 67 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SeqNext x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.get_IsRecoveryPoint x1
@@ -1581,11 +1581,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.FindOrCreateNPC x6
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateFreeWalkTutorialObjective x6
-        // Generated implementations: 2, 3808 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3832 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1604,10 +1604,10 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ConfirmUnitFinish x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.DestroyNavigateIcon x1
         // Generated implementations: 2, 904 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1618,7 +1618,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute16_3(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 4812 bytes, 289 blocks, 118 conditional branches.
+        // Async MoveNext: 4632 bytes, 279 blocks, 109 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -1639,11 +1639,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 4, 5124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 4936 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1654,16 +1654,16 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute17_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 1064 bytes, 65 blocks, 28 conditional branches.
+        // Async MoveNext: 1008 bytes, 62 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.ExecuteProcess x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SectionNext x1
-        // Generated implementations: 2, 1076 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1020 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1672,7 +1672,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute18_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 7856 bytes, 510 blocks, 192 conditional branches.
+        // Async MoveNext: 7640 bytes, 498 blocks, 181 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x8
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.AttachExternalCancellation x1
@@ -1697,11 +1697,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x2
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 12, 8676 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 12, 8420 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1712,7 +1712,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute19_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 8432 bytes, 450 blocks, 159 conditional branches.
+        // Async MoveNext: 8192 bytes, 432 blocks, 141 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x9
@@ -1734,11 +1734,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
-        // Generated implementations: 4, 8772 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 8524 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1749,7 +1749,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute1_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 5232 bytes, 324 blocks, 130 conditional branches.
+        // Async MoveNext: 5048 bytes, 314 blocks, 121 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.CutSceneExecutor.PlayTutorialCutSceneAsync x1
@@ -1773,11 +1773,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: UnityEngine.Quaternion.Internal_FromEulerRad x2
-        // Generated implementations: 4, 5544 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 5352 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1788,7 +1788,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute1_2(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 1276 bytes, 76 blocks, 31 conditional branches.
+        // Async MoveNext: 1232 bytes, 73 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
@@ -1798,11 +1798,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ChangeSiteNPC x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.Show x1
-        // Generated implementations: 2, 1288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1813,18 +1813,18 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute1_3(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 1220 bytes, 76 blocks, 31 conditional branches.
+        // Async MoveNext: 1164 bytes, 73 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.ExecuteProcess x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SeqNext x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitToWaitingTalkAndShowNavigation x1
-        // Generated implementations: 2, 1232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1835,7 +1835,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute1_4(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 4508 bytes, 296 blocks, 127 conditional branches.
+        // Async MoveNext: 4288 bytes, 283 blocks, 115 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
@@ -1851,11 +1851,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Generated implementations: 2, 4520 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4300 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1866,18 +1866,18 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute1_5(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 1220 bytes, 70 blocks, 30 conditional branches.
+        // Async MoveNext: 1160 bytes, 67 blocks, 27 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.ForceSetSeq x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.CreateMyRoomDoorNavigateIcon x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.DestroyNavigateIcon x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
         // Async call: Sekai.Mysekai.ObjectCollisionManager.ForceUpdate x1
-        // Generated implementations: 2, 1232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1888,7 +1888,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute20_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 4328 bytes, 217 blocks, 67 conditional branches.
+        // Async MoveNext: 4344 bytes, 223 blocks, 74 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SeqNext x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.get_IsRecoveryPoint x1
@@ -1897,11 +1897,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.FindOrCreateNPC x7
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateFreeWalkTutorialObjective x7
-        // Generated implementations: 2, 4340 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4356 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1920,10 +1920,10 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ConfirmUnitFinish x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.DestroyNavigateIcon x1
         // Generated implementations: 2, 904 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1934,7 +1934,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute20_3(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 4800 bytes, 288 blocks, 118 conditional branches.
+        // Async MoveNext: 4620 bytes, 278 blocks, 109 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -1955,11 +1955,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 4, 5112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 4924 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1970,7 +1970,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute21_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 2892 bytes, 178 blocks, 74 conditional branches.
+        // Async MoveNext: 2772 bytes, 169 blocks, 65 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.CutSceneExecutor.PlayTutorialCutSceneAsync x1
@@ -1984,11 +1984,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 4, 3240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1999,7 +1999,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute22_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 8068 bytes, 475 blocks, 166 conditional branches.
+        // Async MoveNext: 7972 bytes, 474 blocks, 166 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.AttachExternalCancellation x1
@@ -2022,11 +2022,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Action..ctor x6
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
-        // Generated implementations: 9, 8508 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 9, 8384 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2037,7 +2037,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute23_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 7396 bytes, 392 blocks, 137 conditional branches.
+        // Async MoveNext: 7308 bytes, 392 blocks, 138 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x7
@@ -2059,11 +2059,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.TutorialSetupHomeButtonEventData..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
-        // Generated implementations: 4, 7736 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 7640 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2074,7 +2074,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute24_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 3932 bytes, 188 blocks, 54 conditional branches.
+        // Async MoveNext: 3956 bytes, 194 blocks, 61 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x6
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SeqNext x1
@@ -2084,11 +2084,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.FindOrCreateNPC x6
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitToWaitingTalk x6
-        // Generated implementations: 2, 3944 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3968 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2099,7 +2099,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute24_2(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 2272 bytes, 133 blocks, 49 conditional branches.
+        // Async MoveNext: 2236 bytes, 130 blocks, 46 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.CutSceneExecutor.PlayTutorialCutSceneAsync x1
@@ -2114,11 +2114,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 4, 2592 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2548 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2138,10 +2138,10 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass63_0..ctor x1
         // Async call: System.Action..ctor x1
         // Generated implementations: 3, 1384 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2152,7 +2152,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute24_4(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 2656 bytes, 157 blocks, 65 conditional branches.
+        // Async MoveNext: 2576 bytes, 151 blocks, 59 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.CutSceneExecutor.PlayTutorialCutSceneAsync x1
@@ -2163,11 +2163,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.UserInformationModel.get_UserId x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 5, 3160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 3072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2178,16 +2178,16 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute2_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 1652 bytes, 104 blocks, 47 conditional branches.
+        // Async MoveNext: 1572 bytes, 98 blocks, 41 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SeqNext x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ShowMapButtonNavigate x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
-        // Generated implementations: 2, 1664 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1584 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2198,7 +2198,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute2_2(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 2268 bytes, 143 blocks, 63 conditional branches.
+        // Async MoveNext: 2188 bytes, 137 blocks, 57 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SeqNext x1
@@ -2210,11 +2210,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 2280 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2200 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2225,7 +2225,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute2_3(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 1752 bytes, 114 blocks, 49 conditional branches.
+        // Async MoveNext: 1672 bytes, 108 blocks, 43 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Mysekai.AvatarDataStore.DisposeNPCAll x1
@@ -2233,11 +2233,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SectionNext x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ShowTutorialSlide x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.Wait x1
-        // Generated implementations: 2, 1764 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1684 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2248,7 +2248,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute3_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 5992 bytes, 387 blocks, 160 conditional branches.
+        // Async MoveNext: 5844 bytes, 381 blocks, 155 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -2272,11 +2272,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 6004 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 5856 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2287,7 +2287,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute4_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 4904 bytes, 301 blocks, 126 conditional branches.
+        // Async MoveNext: 4728 bytes, 292 blocks, 118 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x1
@@ -2305,11 +2305,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceSetPosition x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.Show x1
         // Async call: Sekai.Mysekai.TutorialSetupHomeButtonEventData..ctor x1
-        // Generated implementations: 2, 4916 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4740 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2320,7 +2320,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute4_2(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 2796 bytes, 181 blocks, 76 conditional branches.
+        // Async MoveNext: 2676 bytes, 172 blocks, 67 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.AttachExternalCancellation x1
@@ -2335,11 +2335,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitSiteExpansion x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
-        // Generated implementations: 2, 2808 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2688 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2350,7 +2350,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute5_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 3608 bytes, 212 blocks, 88 conditional branches.
+        // Async MoveNext: 3456 bytes, 204 blocks, 81 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.ForcePlayTutorialTalk x1
@@ -2363,11 +2363,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitToWaitingTalk x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceSetPosition x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.Show x1
-        // Generated implementations: 2, 3620 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3468 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2378,7 +2378,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute5_2(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 2676 bytes, 167 blocks, 70 conditional branches.
+        // Async MoveNext: 2556 bytes, 158 blocks, 61 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
@@ -2396,11 +2396,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_Position x1
         // Async call: Sekai.Mysekai.TutorialSetupHomeButtonEventData..ctor x1
         // Async call: UnityEngine.Quaternion.Internal_FromEulerRad x1
-        // Generated implementations: 2, 2688 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2568 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2411,7 +2411,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute5_3(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 1536 bytes, 85 blocks, 34 conditional branches.
+        // Async MoveNext: 1500 bytes, 82 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -2419,11 +2419,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SeqNext x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ReceiveMission x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1548 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1512 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2434,7 +2434,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute5_4(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 4260 bytes, 279 blocks, 116 conditional branches.
+        // Async MoveNext: 4072 bytes, 268 blocks, 106 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x10
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
@@ -2456,11 +2456,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.ScreenManager.EnableTapScreen x2
         // Async call: Sekai.ScreenManager.get_Instance x4
         // Async call: UnityEngine.Quaternion.Internal_FromEulerRad x1
-        // Generated implementations: 2, 4272 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4084 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2471,7 +2471,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute6_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 5040 bytes, 320 blocks, 121 conditional branches.
+        // Async MoveNext: 4892 bytes, 312 blocks, 114 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x8
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.CutSceneExecutor.PlayTutorialCutSceneAsync x1
@@ -2500,11 +2500,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Quaternion.Internal_FromEulerRad x1
-        // Generated implementations: 5, 5432 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 5272 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2515,7 +2515,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute6_2(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 7284 bytes, 416 blocks, 143 conditional branches.
+        // Async MoveNext: 7192 bytes, 415 blocks, 143 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.AttachExternalCancellation x1
@@ -2535,11 +2535,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Action..ctor x6
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
-        // Generated implementations: 9, 7724 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 9, 7604 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2550,7 +2550,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute7_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 5648 bytes, 289 blocks, 95 conditional branches.
+        // Async MoveNext: 5624 bytes, 293 blocks, 100 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x7
@@ -2565,11 +2565,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitToWaitingTalk x6
         // Async call: Sekai.Mysekai.TutorialSetupHomeButtonEventData..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 5660 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 5636 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2580,7 +2580,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute8_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 3960 bytes, 206 blocks, 64 conditional branches.
+        // Async MoveNext: 3984 bytes, 212 blocks, 71 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SeqNext x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.get_IsRecoveryPoint x1
@@ -2590,11 +2590,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateFreeWalkTutorialObjective x6
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetTutorialForceOccurRandomMove x6
-        // Generated implementations: 2, 3972 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3996 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2613,10 +2613,10 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ConfirmUnitFinish x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.DestroyNavigateIcon x1
         // Generated implementations: 2, 904 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2627,7 +2627,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute8_3(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 4880 bytes, 293 blocks, 122 conditional branches.
+        // Async MoveNext: 4700 bytes, 283 blocks, 113 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -2647,59 +2647,7 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 4, 5164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        return Result();
-    }
-
-    private UniTask Execute9_1(object argObject, CancellationToken ct)
-    {
-        // Async MoveNext: 1676 bytes, 106 blocks, 47 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
-        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
-        // Async call: Sekai.Mysekai.MysekaiTutorialManager.ExecuteProcess x1
-        // Async call: Sekai.Mysekai.MysekaiTutorialManager.SectionNext x1
-        // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
-        // Generated implementations: 2, 1688 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        return Result();
-    }
-
-    private UniTask<NPCAvatarPresenter> FindOrCreateNPC(int gameCharacterUnitId, CancellationToken ct)
-    {
-        // Async MoveNext: 1252 bytes, 71 blocks, 26 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_ExistsInstance x1
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
-        // Async call: Sekai.Mysekai.AvatarFactory.CreateNPCAvatarForMulti x1
-        // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass94_0..ctor x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.Show x1
-        // Async call: Sekai.Utility.AvatarUtility.CreateAndSetupNPCAvatarView x1
-        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1388 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        // Generated implementations: 4, 4976 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2712,9 +2660,61 @@ class MysekaiTutorialProcessor
         return Result();
     }
 
+    private UniTask Execute9_1(object argObject, CancellationToken ct)
+    {
+        // Async MoveNext: 1596 bytes, 100 blocks, 41 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async call: Sekai.Mysekai.MysekaiTutorialManager.ExecuteProcess x1
+        // Async call: Sekai.Mysekai.MysekaiTutorialManager.SectionNext x1
+        // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
+        // Generated implementations: 2, 1608 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTask<NPCAvatarPresenter> FindOrCreateNPC(int gameCharacterUnitId, CancellationToken ct)
+    {
+        // Async MoveNext: 1240 bytes, 70 blocks, 25 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_ExistsInstance x1
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
+        // Async call: Sekai.Mysekai.AvatarFactory.CreateNPCAvatarForMulti x1
+        // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass94_0..ctor x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.Show x1
+        // Async call: Sekai.Utility.AvatarUtility.CreateAndSetupNPCAvatarView x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Generated implementations: 3, 1376 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     private UniTask ForceMyRoomToHome(CancellationToken ct)
     {
-        // Async MoveNext: 3840 bytes, 237 blocks, 97 conditional branches.
+        // Async MoveNext: 3724 bytes, 231 blocks, 92 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.Event.ChangeSiteEventData..ctor x1
         // Async call: Sekai.Mysekai.FieldCamera.ResetCameraSetting x1
@@ -2731,11 +2731,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x2
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Quaternion.Internal_FromEulerRad x1
-        // Generated implementations: 2, 3852 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3736 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2794,10 +2794,10 @@ class MysekaiTutorialProcessor
         CallConstructor<Mysekai.JoyStickEventData>(/* … */);
         if (x19 == 0) goto B7;
         Mysekai.JoyStickEventData.ChangeState(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
@@ -2834,7 +2834,7 @@ class MysekaiTutorialProcessor
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 == 0) goto B20;
         ScreenLayerMysekaiHome.GetButtonView(/* … */);
-        if (w8 == 0) goto B18;
+        if (w9 == 0) goto B25;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B19;
 
@@ -2853,15 +2853,15 @@ class MysekaiTutorialProcessor
         CallConstructor<Mysekai.JoyStickEventData>(/* … */);
         if (x19 == 0) goto B20;
         Mysekai.JoyStickEventData.ChangeState(/* … */);
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B16:
+    B24:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
-    B18:
+    B25:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
@@ -2892,16 +2892,16 @@ class MysekaiTutorialProcessor
         if (x0 == 0) goto B36;
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B36;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B38;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.EQ) goto B41;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B38:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B33;
         goto B36;
 
@@ -2931,10 +2931,10 @@ class MysekaiTutorialProcessor
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B23:
+    B40:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -2958,8 +2958,8 @@ class MysekaiTutorialProcessor
         if ((w8 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B32:
-        CallIndirect(x8);
+    B41:
+        CallIndirect(x9);
         if (x0 == 0) goto B36;
 
     B33:
@@ -2976,7 +2976,7 @@ class MysekaiTutorialProcessor
 
     private UniTask HideNPC(NPCAvatarPresenter npc, int delayMs)
     {
-        // Async MoveNext: 1856 bytes, 120 blocks, 51 conditional branches.
+        // Async MoveNext: 1776 bytes, 114 blocks, 45 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Sekai.Mysekai.EffectManager.Emit x1
@@ -2985,11 +2985,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.Hide x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 1868 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1788 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3017,12 +3017,12 @@ class MysekaiTutorialProcessor
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -3082,11 +3082,11 @@ class MysekaiTutorialProcessor
 
     private MysekaiTutorialCharacterPlacementData LoadCharacterPlacement(string name)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         System.String.Format(/* … */);
         TailCall(UnityEngine.Resources.Load<object>);
     }
@@ -3146,7 +3146,7 @@ class MysekaiTutorialProcessor
 
     private UniTask LockInputToTalk(float timeout, CancellationToken ct)
     {
-        // Async MoveNext: 1420 bytes, 90 blocks, 38 conditional branches.
+        // Async MoveNext: 1384 bytes, 87 blocks, 35 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.EnableJoyStick x1
@@ -3156,11 +3156,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.ScreenManager.get_Instance x3
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1432 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1396 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3197,15 +3197,15 @@ class MysekaiTutorialProcessor
 
     private UniTask PlayKnockDoorSE(CancellationToken ct)
     {
-        // Async MoveNext: 1052 bytes, 61 blocks, 27 conditional branches.
+        // Async MoveNext: 1008 bytes, 58 blocks, 24 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.SoundManager.PlayIngameSE x1
-        // Generated implementations: 2, 1064 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1020 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3215,18 +3215,18 @@ class MysekaiTutorialProcessor
 
     private UniTask PutFixture(MysekaiSiteType siteType, int fixtureId, GridPosition position, Direction dir, MysekaiLayoutType layoutType, CancellationToken ct)
     {
-        // Async MoveNext: 2236 bytes, 144 blocks, 65 conditional branches.
+        // Async MoveNext: 2212 bytes, 142 blocks, 63 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: Sekai.Mysekai.HomeSiteController.TutorialDeployFixture x1
         // Async call: Sekai.Mysekai.MyRoomSiteController.TutorialDeployFixture x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: UnityEngine.Object.op_Equality x2
-        // Generated implementations: 2, 2248 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2224 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3236,7 +3236,7 @@ class MysekaiTutorialProcessor
 
     private UniTask<bool> ReceiveMission()
     {
-        // Async MoveNext: 2884 bytes, 177 blocks, 73 conditional branches.
+        // Async MoveNext: 2804 bytes, 171 blocks, 67 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Common1ButtonDialog.SetMessageBodyText x1
@@ -3253,17 +3253,17 @@ class MysekaiTutorialProcessor
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 5, 3256 bytes total.
+        // Generated implementations: 5, 3180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3274,7 +3274,7 @@ class MysekaiTutorialProcessor
 
     private UniTask RecommendVoiceDownload(CancellationToken ct)
     {
-        // Async MoveNext: 2200 bytes, 108 blocks, 39 conditional branches.
+        // Async MoveNext: 2156 bytes, 105 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AssetBundleManager.InitCategoryDownloadInfo x1
@@ -3293,11 +3293,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Math.Round x1
         // Async call: System.String.Format x1
-        // Generated implementations: 6, 2824 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 2780 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3391,9 +3391,9 @@ class MysekaiTutorialProcessor
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 == 0) goto B16;
         ScreenLayerMysekaiHome.GetButtonView(/* … */);
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B21;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B22;
 
     B9:
         if (w8 != 0) goto B11;
@@ -3407,12 +3407,12 @@ class MysekaiTutorialProcessor
         Mysekai.ScreenLayerMysekaiCommon.EnableGestureLayer(/* … */);
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiCommon.EnableJoyStick);
 
-    B14:
+    B21:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
 
-    B15:
+    B22:
         return;
 
     B16:
@@ -3538,7 +3538,7 @@ class MysekaiTutorialProcessor
 
     private UniTask ShowEditButtonNavigate(CancellationToken ct)
     {
-        // Async MoveNext: 1864 bytes, 125 blocks, 49 conditional branches.
+        // Async MoveNext: 1784 bytes, 122 blocks, 46 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteType x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ShowUITapNavigate x1
@@ -3551,11 +3551,11 @@ class MysekaiTutorialProcessor
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.RectTransform.get_sizeDelta x2
-        // Generated implementations: 2, 1876 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1796 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3604,7 +3604,7 @@ class MysekaiTutorialProcessor
 
     private UniTask ShowMapButtonNavigate(CancellationToken ct)
     {
-        // Async MoveNext: 2448 bytes, 159 blocks, 62 conditional branches.
+        // Async MoveNext: 2396 bytes, 155 blocks, 58 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ShowUITapNavigate x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass105_0..ctor x1
@@ -3617,11 +3617,11 @@ class MysekaiTutorialProcessor
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.RectTransform.get_sizeDelta x1
-        // Generated implementations: 3, 2500 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2444 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3632,7 +3632,7 @@ class MysekaiTutorialProcessor
 
     private UniTask ShowMissionButtonNavigate(CancellationToken ct)
     {
-        // Async MoveNext: 1380 bytes, 84 blocks, 34 conditional branches.
+        // Async MoveNext: 1324 bytes, 81 blocks, 31 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ShowUITapNavigate x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass106_0..ctor x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiMyRoom.get_MissionPanel x1
@@ -3642,11 +3642,11 @@ class MysekaiTutorialProcessor
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.get_gameObject x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 3, 1440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1384 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3657,7 +3657,7 @@ class MysekaiTutorialProcessor
 
     public UniTask ShowRewardPopup(UserResource[] userResources)
     {
-        // Async MoveNext: 1344 bytes, 72 blocks, 30 conditional branches.
+        // Async MoveNext: 1288 bytes, 69 blocks, 27 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass115_0..ctor x1
@@ -3667,11 +3667,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.UserDataManager.GetUnreadTopics x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 1376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1320 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3681,18 +3681,18 @@ class MysekaiTutorialProcessor
 
     private UniTask ShowTutorialSlide(string tutorialSlideName, CancellationToken ct)
     {
-        // Async MoveNext: 1236 bytes, 64 blocks, 27 conditional branches.
+        // Async MoveNext: 1192 bytes, 61 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass104_0..ctor x1
         // Async call: Sekai.TutorialUtility.ShowTutorialSlide x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 4, 1268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1224 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3703,7 +3703,7 @@ class MysekaiTutorialProcessor
 
     private UniTask ShowUITapNavigate(GameObject targetObj, Vector2 positionOffset, CustomButton targetButton, UIPartsTutorialCursor.CursorType cursorType = (UIPartsTutorialCursor.CursorType)2, CancellationToken ct, Action onFinish)
     {
-        // Async MoveNext: 1748 bytes, 104 blocks, 42 conditional branches.
+        // Async MoveNext: 1712 bytes, 101 blocks, 39 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass76_0..ctor x1
@@ -3716,11 +3716,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Resources.Load x1
-        // Generated implementations: 4, 1872 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 4, 1836 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B3:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3733,7 +3733,7 @@ class MysekaiTutorialProcessor
 
     private UniTask SpawinToHomesite(int validateSectionId, CancellationToken ct)
     {
-        // Async MoveNext: 1676 bytes, 94 blocks, 36 conditional branches.
+        // Async MoveNext: 1640 bytes, 91 blocks, 33 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.FindOrCreateNPC x1
@@ -3744,11 +3744,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetLocalRotation x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.Show x1
         // Async call: UnityEngine.Quaternion.Internal_FromEulerRad x1
-        // Generated implementations: 2, 1688 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1652 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3759,7 +3759,7 @@ class MysekaiTutorialProcessor
 
     private UniTask StopMusicPlayBGM(CancellationToken ct)
     {
-        // Async MoveNext: 2152 bytes, 140 blocks, 59 conditional branches.
+        // Async MoveNext: 2112 bytes, 137 blocks, 56 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FixtureController.get_ColorId x1
         // Async call: Sekai.Mysekai.FixtureController.get_FixtureId x1
@@ -3770,11 +3770,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.RefreshBGM x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
-        // Generated implementations: 2, 2164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3784,15 +3784,15 @@ class MysekaiTutorialProcessor
 
     private UniTask TestMoveFixture(CancellationToken ct)
     {
-        // Async MoveNext: 7488 bytes, 480 blocks, 217 conditional branches.
+        // Async MoveNext: 7120 bytes, 459 blocks, 197 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x6
         // Async call: Sekai.Mysekai.MysekaiGateUtility.TutorialExecutePostUserMysekaiGateChangeApi x6
         // Async call: System.TimeSpan.FromSeconds x6
-        // Generated implementations: 2, 7500 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 7132 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3802,7 +3802,7 @@ class MysekaiTutorialProcessor
 
     private UniTask TestPutFixture(CancellationToken ct)
     {
-        // Async MoveNext: 1544 bytes, 94 blocks, 42 conditional branches.
+        // Async MoveNext: 1508 bytes, 91 blocks, 39 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterFixture x1
@@ -3811,11 +3811,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1556 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1520 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3825,16 +3825,16 @@ class MysekaiTutorialProcessor
 
     private UniTask TestSetupEditButton(CancellationToken ct)
     {
-        // Async MoveNext: 1132 bytes, 65 blocks, 28 conditional branches.
+        // Async MoveNext: 1088 bytes, 62 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
         // Async call: Sekai.Mysekai.TutorialSetupEditSelectorEventData..ctor x1
-        // Generated implementations: 2, 1144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1100 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3845,14 +3845,14 @@ class MysekaiTutorialProcessor
 
     private UniTask UpdateTalkList()
     {
-        // Async MoveNext: 444 bytes, 20 blocks, 10 conditional branches.
+        // Async MoveNext: 436 bytes, 20 blocks, 9 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.MysekaiTalkDataStore.UpdateForTutorialTalkList x1
-        // Generated implementations: 2, 456 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 448 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3875,12 +3875,12 @@ class MysekaiTutorialProcessor
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -3913,23 +3913,23 @@ class MysekaiTutorialProcessor
 
     B19:
         UnresolvedCall();
-        goto B25;
-        goto B25;
-        goto B25;
-        goto B25;
-        goto B25;
-        goto B25;
+        goto B30;
+        goto B30;
+        goto B30;
+        goto B30;
+        goto B30;
+        goto B30;
 
-    B25:
+    B30:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B17;
         UnresolvedCall();
 
-    B28:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3937,17 +3937,17 @@ class MysekaiTutorialProcessor
 
     private UniTask Wait(int ms, CancellationToken ct)
     {
-        // Async MoveNext: 1148 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1104 bytes, 66 blocks, 27 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Generated implementations: 2, 1160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1116 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3957,15 +3957,15 @@ class MysekaiTutorialProcessor
 
     private UniTask WaitCreateFixture(int fixtureId, CancellationToken ct)
     {
-        // Async MoveNext: 1108 bytes, 62 blocks, 27 conditional branches.
+        // Async MoveNext: 1064 bytes, 59 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass97_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1256 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1212 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3975,7 +3975,7 @@ class MysekaiTutorialProcessor
 
     private UniTask WaitHomeEntryNavigate(CancellationToken ct)
     {
-        // Async MoveNext: 2316 bytes, 147 blocks, 59 conditional branches.
+        // Async MoveNext: 2248 bytes, 142 blocks, 54 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.EnableVirtualPad x2
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ForceStopPlayer x1
@@ -3987,11 +3987,11 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 2372 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2304 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4002,10 +4002,10 @@ class MysekaiTutorialProcessor
 
     private UniTask WaitReadyScreenLayer<T>(MenuScreenType screenType, CancellationToken ct)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4015,15 +4015,15 @@ class MysekaiTutorialProcessor
 
     private UniTask WaitReadySite(MysekaiSiteType siteType, CancellationToken ct)
     {
-        // Async MoveNext: 1108 bytes, 62 blocks, 27 conditional branches.
+        // Async MoveNext: 1064 bytes, 59 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass96_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1408 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1364 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4033,15 +4033,15 @@ class MysekaiTutorialProcessor
 
     private UniTask WaitSiteExpansion(int siteId, CancellationToken ct)
     {
-        // Async MoveNext: 1108 bytes, 62 blocks, 27 conditional branches.
+        // Async MoveNext: 1064 bytes, 59 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass98_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1224 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4051,14 +4051,14 @@ class MysekaiTutorialProcessor
 
     private UniTask WaitToWaitingOverwriteTalk(NPCAvatarPresenter npc, int tutorialTalkId, Action onOverwiteTalk, CancellationToken ct)
     {
-        // Async MoveNext: 468 bytes, 24 blocks, 11 conditional branches.
+        // Async MoveNext: 460 bytes, 24 blocks, 10 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateWaitingTutorialObjective x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 2, 480 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 472 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4070,7 +4070,7 @@ class MysekaiTutorialProcessor
 
     private UniTask WaitToWaitingTalk(NPCAvatarPresenter npc, int tutorialTalkId, CancellationToken ct, Action onTalk, float limitTime = 0, int materialId = 0)
     {
-        // Async MoveNext: 3240 bytes, 207 blocks, 79 conditional branches.
+        // Async MoveNext: 3184 bytes, 203 blocks, 75 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
@@ -4084,11 +4084,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TalkData x3
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x4
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 6, 3428 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 3372 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4100,7 +4100,7 @@ class MysekaiTutorialProcessor
 
     private UniTask WaitToWaitingTalkAndShowNavigation(NPCAvatarPresenter npc, int tutorialTalkId, bool isNavi, Vector3 offset, CancellationToken ct, Action onTalk, bool restoreRotate = true)
     {
-        // Async MoveNext: 2204 bytes, 152 blocks, 63 conditional branches.
+        // Async MoveNext: 2120 bytes, 146 blocks, 57 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass89_0..ctor x1
@@ -4109,11 +4109,11 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TalkData x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 4, 2304 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2220 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

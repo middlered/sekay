@@ -27,11 +27,10 @@ class LiveResultDeckCardExp
         if (x0 == 0) goto B12;
         CallIndirect(x9);
         if (x8 == 0) goto B12;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B8:
-        // cmp w22, #0
+    B15:
         CardUtility.GetCardLvMax(/* … */);
         if (x20 == 0) goto B12;
         if (x8 == 0) goto B12;

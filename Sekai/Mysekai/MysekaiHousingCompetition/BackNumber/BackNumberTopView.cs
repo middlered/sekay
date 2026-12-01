@@ -70,15 +70,15 @@ class BackNumberTopView
 
     public override UniTask PlayListInAnimationAsync()
     {
-        // Async MoveNext: 1092 bytes, 61 blocks, 27 conditional branches.
+        // Async MoveNext: 1048 bytes, 58 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumerableAsyncExtensions.Select<__Il2CppFullySharedGenericType> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1312 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1264 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -88,15 +88,15 @@ class BackNumberTopView
 
     public override UniTask PlayListOutAnimationAsync()
     {
-        // Async MoveNext: 1092 bytes, 61 blocks, 27 conditional branches.
+        // Async MoveNext: 1048 bytes, 58 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumerableAsyncExtensions.Select<__Il2CppFullySharedGenericType> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1312 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1264 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

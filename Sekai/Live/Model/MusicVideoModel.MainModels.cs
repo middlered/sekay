@@ -6,37 +6,37 @@ class MusicVideoModel.MainModels
     public MainModels()
     {
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        if (x8 == 0) goto B19;
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
         if (x8 == 0) goto B19;
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
         if (x8 == 0) goto B19;
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
         if (x8 == 0) goto B19;
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
     B14:
         if (x8 == 0) goto B19;
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        if (x8 == 0) goto B19;
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:

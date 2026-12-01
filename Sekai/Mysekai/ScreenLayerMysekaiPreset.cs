@@ -18,7 +18,7 @@ class ScreenLayerMysekaiPreset
 
     private UniTask ApplyPresetProcessAsync()
     {
-        // Async MoveNext: 3460 bytes, 225 blocks, 82 conditional branches.
+        // Async MoveNext: 3444 bytes, 224 blocks, 81 conditional branches.
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.MysekaiPresetCell.GetLayoutName x1
@@ -49,11 +49,11 @@ class ScreenLayerMysekaiPreset
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 8, 3864 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 3832 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -115,16 +115,16 @@ class ScreenLayerMysekaiPreset
 
     private UniTask ExecutePostUserMysekaiPresetApplyApiAsync(List<UserMysekaiSiteHousingLayoutData> mysekaiSiteHousingLayouts, List<MysekaiFixtureSurfaceAppearanceData> mysekaiFixtureSurfaceAppearances)
     {
-        // Async MoveNext: 1656 bytes, 89 blocks, 36 conditional branches.
+        // Async MoveNext: 1620 bytes, 86 blocks, 33 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiPresetUtility.ExecutePostUserMysekaiPresetApplyApi x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiPreset.CreatePresetApplyRequestData x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiPreset.RefreshLayoutAsync x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1668 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1632 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -151,10 +151,10 @@ class ScreenLayerMysekaiPreset
         // Async call: Sekai.Mysekai.MysekaiPresetUtility.ClearChangedHousingEditLayoutRequestList x1
         // Async call: Sekai.Mysekai.MysekaiPresetUtility.SortMysekaiSiteHousingLayouts x1
         // Generated implementations: 2, 1168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -165,8 +165,8 @@ class ScreenLayerMysekaiPreset
 
     private static List<FixtureShortageDialogCell.FixtureShortageDialogCellData> GetNeedCountBlockList(int currentSiteId, List<UserMysekaiSiteHousingLayoutData> presetData, UserMysekaiSiteHousingLayout[] cloneUserData)
     {
-        // Generated implementations: 3, 144 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        // Generated implementations: 3, 1524 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B48;
         if (w8 == 0) goto B6;
 
     B2:
@@ -174,15 +174,10 @@ class ScreenLayerMysekaiPreset
 
     B3:
         ImprovedLinq.All<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
-        goto B45;
+        if ((w0 & (1UL << 0)) == 0) goto B49;
+        goto B62;
 
-    B5:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -212,106 +207,89 @@ class ScreenLayerMysekaiPreset
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         ImprovedLinq.All<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B45;
+        if ((w0 & (1UL << 0)) != 0) goto B62;
 
-    B10:
+    B49:
+        Mysekai.ScreenLayerMysekaiPreset.<GetNeedCountBlockList>g__ExtractUniqueFixtures|32_1(/* … */);
+        if (x0 == 0) goto B66;
+        if (w8 == 0) goto B62;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 == 0) goto B13;
-        if (x23 != 0) goto B17;
-        goto B14;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
-    B13:
+    B52:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B63;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
-        if (x23 != 0) goto B17;
+        if ((w9 & (1UL << 0)) == 0) goto B56;
+        goto B57;
 
-    B14:
-        if (w9 != 0) goto B16;
-        UnresolvedCall();
+    B55:
+        if ((w9 & (1UL << 0)) != 0) goto B57;
 
-    B16:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B17:
-        System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B20;
-        if (x24 != 0) goto B24;
-        goto B21;
-
-    B20:
-        UnresolvedCall();
-        if (x24 != 0) goto B24;
-
-    B21:
-        if (w9 != 0) goto B23;
+    B56:
         UnresolvedCall();
 
-    B23:
+    B57:
         UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B24:
-        CP.IEnumerableExtensions.Distinct<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B45;
-        if (x23 == 0) goto B47;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B46;
-        goto B30;
-
-    B28:
+        if (x23 == 0) goto B64;
+        if (w8 != 0) goto B58;
         UnresolvedCall();
 
-    B29:
-        // cmp w27, w8
-        if (ArmCondition.GE) goto B46;
-
-    B30:
-        if (x24 == 0) goto B47;
-        if (w8 == 0) goto B34;
+    B58:
         Mysekai.MysekaiFixtureUtility.IsBlock(/* … */);
-        if (w0 == 0) goto B29;
-        goto B35;
-
-    B34:
-        UnresolvedCall();
-        Mysekai.MysekaiFixtureUtility.IsBlock(/* … */);
-        if (w0 == 0) goto B29;
-
-    B35:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B47;
-        UserDataManager.GetUserMysekaiFixture(/* … */);
-        if (x0 == 0) goto B43;
-        if (w8 != 0) goto B39;
-
-    B38:
-        UnresolvedCall();
-
-    B39:
-        Mysekai.MysekaiPresetUtility.GetNormalFixturePresetModel(/* … */);
-        if (x0 == 0) goto B47;
-        // cmp w25, #1
-        if (ArmCondition.LT) goto B29;
+        if ((w0 & (1UL << 0)) == 0) goto B52;
+        Mysekai.ScreenLayerMysekaiPreset.<GetNeedCountBlockList>g__CalculateShortageQuantity|32_2(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B52;
         UnresolvedCall();
         CallConstructor<FixtureShortageDialogCell.FixtureShortageDialogCellData>(/* … */);
-        if (x22 != 0) goto B28;
-        goto B47;
+        if (x22 == 0) goto B65;
+        UnresolvedCall();
+        goto B52;
 
-    B43:
-        if (w8 != 0) goto B39;
-        goto B38;
+    B62:
+        goto B46;
 
-    B45:
+    B63:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B46:
         return Result();
 
-    B47:
+    B64:
+        UnresolvedCall();
+        goto B45;
+
+    B65:
+        UnresolvedCall();
+
+    B45:
+
+    B66:
+        UnresolvedCall();
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+
+    B71:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B74;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B46;
+        UnresolvedCall();
+
+    B74:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -368,7 +346,7 @@ class ScreenLayerMysekaiPreset
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B45;
-        goto B11;
+        goto B48;
 
     B10:
         UnresolvedCall();
@@ -379,22 +357,22 @@ class ScreenLayerMysekaiPreset
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x8 == 0) goto B45;
 
-    B11:
-        // cmp x25, x9
-        if (ArmCondition.GE) goto B14;
+    B48:
+        // cmp x22, x9
+        if (ArmCondition.GE) goto B49;
         if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         goto B10;
 
-    B14:
-        if (w8 == 0) goto B35;
+    B49:
+        if (w9 == 0) goto B55;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B51;
 
     B16:
         Mysekai.ScreenLayerMysekaiPreset.RefreshButtonState(/* … */);
 
-    B17:
+    B51:
         return;
 
     B18:
@@ -415,7 +393,7 @@ class ScreenLayerMysekaiPreset
         UnresolvedCall();
 
     B25:
-        goto B34;
+        goto B54;
 
     B26:
         if (x8 == 0) goto B41;
@@ -436,14 +414,14 @@ class ScreenLayerMysekaiPreset
 
     B33:
 
-    B34:
+    B54:
         TailCall(CP.LogUtility.LogError);
 
-    B35:
+    B55:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B16;
-        goto B17;
+        goto B51;
 
     B37:
         UnresolvedCall();
@@ -505,13 +483,13 @@ class ScreenLayerMysekaiPreset
         return Result();
 
     B4:
-        if (w8 == 0) goto B7;
-        if (x20 != 0) goto B11;
+        if (w8 == 0) goto B15;
+        if (x20 != 0) goto B16;
         goto B8;
 
-    B7:
+    B15:
         UnresolvedCall();
-        if (x20 != 0) goto B11;
+        if (x20 != 0) goto B16;
 
     B8:
         if (w9 != 0) goto B10;
@@ -522,13 +500,13 @@ class ScreenLayerMysekaiPreset
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B16:
         TailCall(ImprovedLinq.All<__Il2CppFullySharedGenericType>);
     }
 
     private UniTask<bool> IsAllHaveFixture(List<UserMysekaiSiteHousingLayoutData> layouts)
     {
-        // Async MoveNext: 1072 bytes, 52 blocks, 13 conditional branches.
+        // Async MoveNext: 1092 bytes, 53 blocks, 13 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToMainThread x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToThreadPool x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
@@ -541,17 +519,18 @@ class ScreenLayerMysekaiPreset
         // Async call: Sekai.Mysekai.MysekaiPresetUtility.HasPenlightFixture x1
         // Async call: Sekai.Mysekai.MysekaiPresetUtility.HasPhotoFixture x1
         // Async call: Sekai.Mysekai.MysekaiPresetUtility.HasRecordJacketFixture x1
-        // Generated implementations: 2, 1164 bytes total.
+        // Async call: Sekai.Mysekai.MysekaiPresetUtility.RemoveExcessCustomFixturesByBase x1
+        // Generated implementations: 2, 1184 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -658,7 +637,7 @@ class ScreenLayerMysekaiPreset
 
     private void OnChangeSlotNameFinish(int slotID, string changedName)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -760,10 +739,10 @@ class ScreenLayerMysekaiPreset
 
     private void OnClickApplyPreset()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -805,14 +784,14 @@ class ScreenLayerMysekaiPreset
         if (w0 != 0) goto B5;
 
     B9:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B11:
+    B25:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B22;
+        if (x21 == 0) goto B22;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B22;
         Mysekai.MysekaiPresetCell.GetTexture(/* … */);
@@ -904,17 +883,17 @@ class ScreenLayerMysekaiPreset
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if ((w0 & (1UL << 0)) == 0) goto B30;
         if (x0 == 0) goto B43;
-        if (w8 != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         Mysekai.MysekaiPresetCell.HasData(/* … */);
         if (w0 == 0) goto B38;
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B47;
         UnresolvedCall();
 
-    B19:
+    B47:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B43;
+        if (x21 == 0) goto B43;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B43;
         Mysekai.MysekaiPresetCell.GetTexture(/* … */);
@@ -992,7 +971,8 @@ class ScreenLayerMysekaiPreset
 
     B2:
         if (x20 == 0) goto B19;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         Mysekai.ScreenLayerMysekaiPreset.RefreshButtonState(/* … */);
         if (x0 == 0) goto B19;
         TailCall(UnityEngine.GameObject.SetActive);
@@ -1125,10 +1105,10 @@ class ScreenLayerMysekaiPreset
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B32;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B11:
+    B35:
         Mysekai.MysekaiPresetUtility.DeletePresetThumbnailCache(/* … */);
         if (x8 == 0) goto B32;
         if (x0 == 0) goto B32;
@@ -1173,10 +1153,10 @@ class ScreenLayerMysekaiPreset
         UnresolvedCall();
 
     B25:
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B27:
+    B37:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -1241,7 +1221,9 @@ class ScreenLayerMysekaiPreset
         if (ArmCondition.GE) goto B16;
         Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
         if (x8 != 0) goto B13;
-        goto B20;
+
+    B20:
+        UnresolvedCall();
 
     B16:
         if ((w8 & (1UL << 0)) != 0) goto B18;
@@ -1252,9 +1234,6 @@ class ScreenLayerMysekaiPreset
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         TailCall(Sekai.AssetManager.DisposeImmediate);
-
-    B20:
-        UnresolvedCall();
     }
 
     protected override void OnFinishStartAnimation()
@@ -1264,15 +1243,15 @@ class ScreenLayerMysekaiPreset
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B24;
 
-    B2:
-        if (x20 != 0) goto B6;
+    B22:
+        if (x0 != 0) goto B25;
         goto B20;
 
-    B4:
+    B23:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1284,13 +1263,13 @@ class ScreenLayerMysekaiPreset
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B22;
 
-    B5:
+    B24:
         UnresolvedCall();
-        if (x20 == 0) goto B20;
+        if (x21 == 0) goto B20;
 
-    B6:
+    B25:
         Mysekai.EventDispatcher.Publish(/* … */);
         if (x8 == 0) goto B20;
         UnresolvedCall();
@@ -1391,10 +1370,10 @@ class ScreenLayerMysekaiPreset
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B21:
+    B36:
         TailCall(CP.LogUtility.LogError);
 
     B22:
@@ -1464,10 +1443,10 @@ class ScreenLayerMysekaiPreset
         if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B28;
         _ = Mysekai.MysekaiPresetCell.ThumbnailPath;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B31;
         UnresolvedCall();
 
-    B8:
+    B31:
         Mysekai.MysekaiPresetUtility.DeletePresetThumbnailCache(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
@@ -1479,10 +1458,10 @@ class ScreenLayerMysekaiPreset
         if (x20 == 0) goto B28;
         Mysekai.MysekaiHousingPresetModel.GetPresetSlotDataList(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B12:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1515,10 +1494,10 @@ class ScreenLayerMysekaiPreset
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B23:
+    B34:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -1608,7 +1587,7 @@ class ScreenLayerMysekaiPreset
     private void RefreshButtonState(MysekaiPresetCell cell)
     {
         if (x1 == 0) goto B10;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         if (x21 == 0) goto B10;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B10;
@@ -1632,7 +1611,7 @@ class ScreenLayerMysekaiPreset
 
     private UniTask RefreshLayoutAsync(UserMysekaiHousingEditLayoutRequest request, UserMysekaiHousingEditLayoutResponse response)
     {
-        // Async MoveNext: 2240 bytes, 139 blocks, 59 conditional branches.
+        // Async MoveNext: 2160 bytes, 133 blocks, 53 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.Mysekai.Event.ChangeSiteEnvironmentEventData..ctor x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x2
@@ -1643,11 +1622,11 @@ class ScreenLayerMysekaiPreset
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiPreset.OpenSubWindowsDialog x1
         // Async call: Sekai.Mysekai.SiteLayoutLoader.ReloadPlayerLayoutDataAsyncAll x1
         // Async call: Sekai.WordingManager.Get x1
-        // Generated implementations: 2, 2252 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1720,34 +1699,38 @@ class ScreenLayerMysekaiPreset
         MasterDataManager.GetMasterMysekaiSiteHousingPreset(/* … */);
         if (x0 == 0) goto B34;
         System.Linq.Enumerable.Skip<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B15;
-        if (x22 != 0) goto B19;
-        goto B16;
+        if (w9 == 0) goto B38;
+        if (x1 == 0) goto B39;
 
-    B15:
+    B37:
+        System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 != 0) goto B20;
+        goto B33;
+
+    B38:
         UnresolvedCall();
-        if (x22 != 0) goto B19;
+        if (x1 != 0) goto B37;
 
-    B16:
-        if (w9 != 0) goto B18;
+    B39:
+        if (w10 != 0) goto B41;
         UnresolvedCall();
 
-    B18:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B19:
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B33;
+
+    B20:
         if (x0 == 0) goto B34;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B34;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B24;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B24:
+    B44:
         TimeUtility.TimestampToDateTime(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B34;
@@ -1792,11 +1775,11 @@ class ScreenLayerMysekaiPreset
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 4, 2020 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2012 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2012,7 +1995,7 @@ class ScreenLayerMysekaiPreset
 
     private UniTask UpdateCell()
     {
-        // Async MoveNext: 1716 bytes, 91 blocks, 30 conditional branches.
+        // Async MoveNext: 1708 bytes, 89 blocks, 30 conditional branches.
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x2
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Mysekai.MysekaiPresetCell.SetLoading x1
@@ -2024,11 +2007,11 @@ class ScreenLayerMysekaiPreset
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 4, 1832 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1824 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

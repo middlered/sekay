@@ -18,7 +18,7 @@ class AreaBackgroundLoader
 
     private ValueTuple<bool, GameObject> InstantiateArea(int areaId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -26,7 +26,7 @@ class AreaBackgroundLoader
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         AreaController.GetResourceCache<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B22;
         if (w8 == 0) goto B13;
@@ -101,10 +101,10 @@ class AreaBackgroundLoader
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -115,7 +115,7 @@ class AreaBackgroundLoader
 
     private UniTask<bool> LoadResourceFromAreaCacheData(int areaId)
     {
-        // Async MoveNext: 2304 bytes, 130 blocks, 57 conditional branches.
+        // Async MoveNext: 2208 bytes, 124 blocks, 51 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x2
         // Async call: Sekai.AreaCacheData.LoadBundleAsync x1
@@ -123,17 +123,17 @@ class AreaBackgroundLoader
         // Async call: Sekai.AreaController.GetResourceCache<__Il2CppFullySharedGenericType> x1
         // Async call: System.Action..ctor x2
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2420 bytes total.
+        // Generated implementations: 4, 2324 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -152,18 +152,18 @@ class AreaBackgroundLoader
 
     B2:
         AreaController.GetResourceCache<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B5;
+        if (x21 == 0) goto B20;
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
 
-    B5:
-        if (w8 != 0) goto B7;
+    B20:
+        if (w9 != 0) goto B22;
 
-    B6:
+    B21:
         UnresolvedCall();
 
-    B7:
+    B22:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
         return;
@@ -171,7 +171,7 @@ class AreaBackgroundLoader
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B20;
 
     B9:
         if (x0 == 0) goto B19;
@@ -194,8 +194,8 @@ class AreaBackgroundLoader
         AreaCacheData.Destroy(/* … */);
         if (x0 == 0) goto B19;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
-        if (w8 != 0) goto B7;
-        goto B6;
+        if (w9 != 0) goto B22;
+        goto B21;
 
     B19:
         UnresolvedCall();

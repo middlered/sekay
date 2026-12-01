@@ -47,21 +47,19 @@ class MysekaiMissionService
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B6:
+    B19:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w21 == 0) goto B11;
+        if ((w21 & (1UL << 0)) == 0) goto B11;
         if (x0 == 0) goto B15;
         if (x8 == 0) goto B15;
         UnresolvedCall();
         CallConstructor<Api.PostUserMysekaiTutorialNormalMissionRewardApi>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
-        CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 != 0) goto B14;
-        goto B15;
+        goto B22;
 
     B11:
         if (x0 == 0) goto B15;
@@ -70,10 +68,10 @@ class MysekaiMissionService
         CallConstructor<Api.PostUserMysekaiNormalMissionRewardApi>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
-        CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B15;
 
-    B14:
+    B22:
+        CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B15;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -110,7 +108,7 @@ class MysekaiMissionService
 
     public bool get_IsCompleteSheet()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();

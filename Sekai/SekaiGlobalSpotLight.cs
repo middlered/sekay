@@ -30,11 +30,11 @@ class SekaiGlobalSpotLight
     public void Reset()
     {
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B4;
+    B7:
+        if (x0 == 0) goto B4;
         TailCall(UnityEngine.Transform.set_position);
 
     B4:
@@ -43,10 +43,10 @@ class SekaiGlobalSpotLight
 
     public void SetEnabled(bool isEnable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B6;
         UnityEngine.GameObject.SetActive(/* … */);

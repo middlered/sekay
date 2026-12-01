@@ -24,12 +24,12 @@ class ScreenLayerBondsCharacterSelect
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -171,12 +171,12 @@ class ScreenLayerBondsCharacterSelect
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B70:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -186,7 +186,8 @@ class ScreenLayerBondsCharacterSelect
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B48;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
 
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -241,12 +242,12 @@ class ScreenLayerBondsCharacterSelect
     B34:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B38;
+        if ((w9 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B39;
         goto B40;
 
-    B38:
+    B72:
         if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B39:
@@ -436,7 +437,7 @@ class ScreenLayerBondsCharacterSelect
 
     private IEnumerator OnWaitAnimtionCoroutine()
     {
-        // Generated implementations: 6, 928 bytes total.
+        // Generated implementations: 6, 908 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -481,7 +482,7 @@ class ScreenLayerBondsCharacterSelect
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B9;
         goto B8;
 
     B4:
@@ -496,12 +497,12 @@ class ScreenLayerBondsCharacterSelect
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
 
-    B6:
+    B9:
         ScreenManager.GetLayerComponent<object>(/* … */);
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x21 == 0) goto B8;
         TailCall(Unresolved);
 
     B8:
@@ -572,12 +573,12 @@ class ScreenLayerBondsCharacterSelect
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -645,26 +646,26 @@ class ScreenLayerBondsCharacterSelect
 
     B31:
         UnresolvedCall();
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
 
-    B40:
+    B45:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
 
-    B43:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

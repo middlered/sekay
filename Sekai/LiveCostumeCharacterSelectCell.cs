@@ -62,10 +62,10 @@ class LiveCostumeCharacterSelectCell
         UnityEngine.GameObject.SetActive(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x21 == 0) goto B22;
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B19:
+    B26:
         Utility.ResourceBoxUtility.CreateCostumeThumbnail(/* … */);
         Utility.ResourceBoxUtility.CreateCostumeThumbnail(/* … */);
         Utility.ResourceBoxUtility.CreateCostumeThumbnail(/* … */);
@@ -82,12 +82,12 @@ class LiveCostumeCharacterSelectCell
 
     public void SetupSubUnit(MasterGameCharacter master, UnitType unit, int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         CharacterSelectCellBase.SetupCharacterInfo(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B13;
@@ -103,10 +103,10 @@ class LiveCostumeCharacterSelectCell
         UnityEngine.GameObject.SetActive(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x20 == 0) goto B13;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B11:
+    B20:
         Utility.ResourceBoxUtility.CreateCostumeThumbnail(/* … */);
         Utility.ResourceBoxUtility.CreateCostumeThumbnail(/* … */);
         Utility.ResourceBoxUtility.CreateCostumeThumbnail(/* … */);

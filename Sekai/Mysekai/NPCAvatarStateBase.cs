@@ -45,10 +45,10 @@ class NPCAvatarStateBase
     public void UpdateState()
     {
         // fcmp s8, s0
-        if (ArmCondition.PL) goto B2;
+        if (ArmCondition.PL) goto B5;
         _ = UnityEngine.Time.deltaTime;
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 

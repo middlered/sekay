@@ -11,9 +11,10 @@ class FieldCamera
     private void CancelShake()
     {
         if (x0 == 0) goto B4;
-        if (w8 == 0) goto B4;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B4;
         DG.Tweening.TweenExtensions.Kill(/* … */);
-        if (x8 == 0) goto B5;
+        if (x9 == 0) goto B5;
         TailCall(Unresolved);
 
     B4:
@@ -224,19 +225,19 @@ class FieldCamera
 
     public void ResetFarClipPlane()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Camera.set_farClipPlane);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void ResetNearClipPlane()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Camera.set_nearClipPlane);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -244,11 +245,11 @@ class FieldCamera
     {
         if (x0 == 0) goto B5;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B3:
-        if (x19 == 0) goto B5;
+    B8:
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_rotation);
 
     B5:
@@ -257,10 +258,10 @@ class FieldCamera
 
     public void SetFarClipPlane(float farClipPlane)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Camera.set_farClipPlane);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -271,10 +272,10 @@ class FieldCamera
 
     public void SetNearClipPlane(float nearClipPlane)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Camera.set_nearClipPlane);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -317,7 +318,7 @@ class FieldCamera
 
     public void ShakeCamera(float shakeRange, float duration, int vibrato, bool fadeOut = false)
     {
-        // Generated implementations: 3, 84 bytes total.
+        // Generated implementations: 3, 76 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -330,7 +331,8 @@ class FieldCamera
 
     B2:
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         if (x8 == 0) goto B10;
         UnresolvedCall();
@@ -479,10 +481,10 @@ class FieldCamera
 
     public Vector3 get_LockAt()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -493,10 +495,10 @@ class FieldCamera
 
     public float get_Pitch()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -513,10 +515,10 @@ class FieldCamera
 
     public CameraStateType get_PrevState()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -543,10 +545,10 @@ class FieldCamera
 
     public float get_Yaw()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

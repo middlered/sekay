@@ -15,17 +15,17 @@ class NPCAvatarBirthdayPartyWaitObjective
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 1180 bytes, 74 blocks, 31 conditional branches.
+        // Async MoveNext: 1136 bytes, 71 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeState x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1156 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

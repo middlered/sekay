@@ -20,20 +20,20 @@ class StageFactory
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B4:
+    B15:
         AssetBundleNames.GetStreamingLiveStageModelName(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B6:
+    B17:
         AssetBundleUtility.LoadGameObject(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B8:
+    B19:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (w8 != 0) goto B10;
         UnresolvedCall();
@@ -64,28 +64,28 @@ class StageFactory
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B4:
+    B14:
         AssetBundleNames.GetStreamingLiveStagePropModelName(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B6:
+    B16:
         AssetBundleUtility.LoadGameObject(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B8:
+    B18:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x0 == 0) goto B12;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnityEngine.Object.op_Implicit(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B19;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
 
-    B11:
+    B19:
         return Result();
 
     B12:

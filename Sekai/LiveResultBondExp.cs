@@ -131,14 +131,14 @@ class LiveResultBondExp
 
     public void UpdateExpNormalize(float normalize)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CP.MathUtility.ClampMin(/* … */);
         // fcmp s8, s2
         // fcmp s8, #0.0
         // fcmp s0, s1
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         return;
     }
 

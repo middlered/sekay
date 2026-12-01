@@ -112,7 +112,7 @@ class MusicSaveNumSettingDialog
 
     private void InitializeToggle(MusicCacheNumType cacheNumType, IReadOnlyDictionary<MusicCacheNumType, string> toggleCaptions)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -122,9 +122,9 @@ class MusicSaveNumSettingDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B76:
         MusicSaveNumSettingDialog.ConvertCacheNumTypeToToggleIndex(/* … */);
-        if (x22 == 0) goto B16;
+        if (x21 == 0) goto B16;
         UI.CustomIndexToggleGroup.set_SelectedIndex(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -143,29 +143,29 @@ class MusicSaveNumSettingDialog
         CallIndirect(x8);
         if (x0 == 0) goto B16;
 
-    B10:
-        if (x9 == 0) goto B14;
+    B77:
+        if (x9 == 0) goto B78;
 
     B12:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B78:
         UnresolvedCall();
-        goto B18;
+        goto B79;
 
     B15:
         CallIndirect(x8);
-        if (x0 != 0) goto B10;
+        if (x0 != 0) goto B77;
 
     B16:
         UnresolvedCall();
 
     B17:
 
-    B18:
-        CallIndirect(x8);
+    B79:
+        CallIndirect(x9);
 
     B19:
         if (x21 == 0) goto B54;
@@ -271,25 +271,25 @@ class MusicSaveNumSettingDialog
 
     B60:
         UnresolvedCall();
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
 
-    B69:
+    B80:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B73;
+        if (ArmCondition.NE) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B45;
         goto B52;
 
-    B73:
+    B82:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

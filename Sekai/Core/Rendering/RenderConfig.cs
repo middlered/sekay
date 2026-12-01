@@ -62,19 +62,20 @@ class RenderConfig
         UnresolvedCall();
 
     B4:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
-        if (w8 == 0) goto B12;
+    B19:
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
         _ = UnityEngine.Rendering.Universal.UniversalRenderPipeline.asset;
-        if (x0 == 0) goto B18;
-
-    B8:
+        if (x0 == 0) goto B21;
         UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset.DestroySekaiRenderers(/* … */);
 
-    B18:
+    B21:
         Core.Rendering.Loader.MysekaiRenderPipelineAssetLoader.Load(/* … */);
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Equality(/* … */);
@@ -82,12 +83,6 @@ class RenderConfig
 
     B11:
         return;
-
-    B12:
-        UnresolvedCall();
-        _ = UnityEngine.Rendering.Universal.UniversalRenderPipeline.asset;
-        if (x0 != 0) goto B8;
-        goto B18;
 
     B14:
         UnresolvedCall();
@@ -120,16 +115,17 @@ class RenderConfig
         UnresolvedCall();
 
     B4:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
-        if (w8 == 0) goto B17;
+    B35:
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
         _ = UnityEngine.Rendering.Universal.UniversalRenderPipeline.asset;
         if (x0 == 0) goto B9;
-
-    B8:
         UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset.DestroySekaiRenderers(/* … */);
 
     B9:
@@ -156,12 +152,6 @@ class RenderConfig
     B16:
         UnresolvedCall();
         goto B29;
-
-    B17:
-        UnresolvedCall();
-        _ = UnityEngine.Rendering.Universal.UniversalRenderPipeline.asset;
-        if (x0 != 0) goto B8;
-        goto B9;
 
     B19:
         // cmp x9, x8
@@ -262,40 +252,38 @@ class RenderConfig
     private static void BeginCameraRenderingInRP(ScriptableRenderContext context, Camera camera)
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w10 == 0) goto B9;
+    B14:
+        if ((w10 & (1UL << 0)) == 0) goto B17;
 
     B3:
-        if (w9 != 0) goto B5;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B5:
-        if (x19 == 0) goto B11;
-
-    B6:
-        TailCall(UnityEngine.Material.set_shader);
+    B15:
+        goto B20;
 
     B7:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B14;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w10 != 0) goto B3;
+        if ((w10 & (1UL << 0)) != 0) goto B3;
 
-    B9:
-        if (w9 == 0) goto B12;
-        if (x19 != 0) goto B6;
+    B17:
+        if (w9 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+
+    B20:
+        if (x19 == 0) goto B11;
+        TailCall(UnityEngine.Material.set_shader);
 
     B11:
         UnresolvedCall();
-
-    B12:
-        UnresolvedCall();
-        if (x19 != 0) goto B6;
-        goto B11;
     }
 
     public static void DestroySekaiRenderers(bool requireDisposeUIBlurTexHandle)
@@ -383,17 +371,17 @@ class RenderConfig
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B19;
 
-    B9:
-        if (x9 == 0) goto B13;
+    B63:
+        if (x9 == 0) goto B64;
 
     B11:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B20;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B64:
         UnresolvedCall();
-        goto B21;
+        goto B65;
 
     B14:
         UnresolvedCall();
@@ -413,15 +401,15 @@ class RenderConfig
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B9;
+        if (x0 != 0) goto B63;
 
     B19:
         UnresolvedCall();
 
     B20:
 
-    B21:
-        CallIndirect(x8);
+    B65:
+        CallIndirect(x9);
 
     B22:
         if (x19 == 0) goto B49;
@@ -501,21 +489,21 @@ class RenderConfig
 
     B53:
         UnresolvedCall();
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
 
-    B58:
+    B66:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B62;
+        if (ArmCondition.NE) goto B68;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B40;
         goto B47;
 
-    B62:
+    B68:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

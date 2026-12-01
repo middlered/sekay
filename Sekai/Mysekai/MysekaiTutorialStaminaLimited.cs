@@ -18,13 +18,13 @@ class MysekaiTutorialStaminaLimited
 
     public void AddLocalUsedStamina(int mysekaiSiteHarvestFixtureId, int stamina)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         Mysekai.MysekaiTutorialStaminaLimited.GetStaminaLimitId(/* … */);
         if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
@@ -64,26 +64,26 @@ class MysekaiTutorialStaminaLimited
         Mysekai.MysekaiTutorialStaminaLimited.GetStaminaLimitId(/* … */);
         Mysekai.MysekaiTutorialStaminaLimited.GetUserdStamina(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B8;
         MasterDataManager.GetMasterMysekaiTutorialMysekaiStaminaLimit(/* … */);
-        if (x0 == 0) goto B7;
+        if (x0 == 0) goto B11;
         // cmp w9, w8
         return Result();
 
     B6:
         return Result();
 
-    B7:
+    B11:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
-    B10:
+    B8:
         UnresolvedCall();
     }
 
@@ -120,36 +120,36 @@ class MysekaiTutorialStaminaLimited
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B59;
 
-    B8:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+    B58:
+        if ((w9 & (1UL << 0)) != 0) goto B59;
 
     B9:
         UnresolvedCall();
 
-    B10:
+    B59:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x24 == 0) goto B37;
-        if (x0 == 0) goto B38;
+        if (x25 == 0) goto B38;
+        if (x0 == 0) goto B37;
         MasterDataManager.GetMysekaiTutorialMysekaiSiteHarvestFixtureGroups(/* … */);
         if (x0 == 0) goto B39;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w0 & (1UL << 0)) == 0) goto B62;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -163,13 +163,13 @@ class MysekaiTutorialStaminaLimited
         if (ArmCondition.NE) goto B14;
         goto B24;
 
-    B23:
+    B62:
 
     B24:
 
-    B25:
+    B63:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B36;
+        if (x21 != 0) goto B36;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B4;
         goto B34;
@@ -185,7 +185,7 @@ class MysekaiTutorialStaminaLimited
         if (ArmCondition.NE) goto B42;
         UnresolvedCall();
         UnresolvedCall();
-        goto B25;
+        goto B63;
 
     B33:
 
@@ -193,8 +193,7 @@ class MysekaiTutorialStaminaLimited
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 != 0) goto B55;
 
-    B35:
-        // cmp w24, #6
+    B65:
         return Result();
 
     B36:
@@ -226,11 +225,11 @@ class MysekaiTutorialStaminaLimited
         goto B53;
         goto B53;
         goto B49;
+        goto B53;
 
     B49:
 
     B50:
-        goto B53;
         goto B53;
         goto B53;
 
@@ -240,7 +239,7 @@ class MysekaiTutorialStaminaLimited
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B35;
+        if (x19 == 0) goto B65;
 
     B55:
         UnresolvedCall();
@@ -253,7 +252,7 @@ class MysekaiTutorialStaminaLimited
 
     public int GetUserdStamina(int mysekaiSiteHarvestFixtureId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -368,22 +367,24 @@ class MysekaiTutorialStaminaLimited
         if (x0 == 0) goto B51;
         MasterDataManager.GetMasterMysekaiTutorialMysekaiStaminaLimits(/* … */);
         if (x0 == 0) goto B45;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B64;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B66;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B64:
         UnresolvedCall();
-        goto B15;
+        CallIndirect(x9);
+        if (x0 != 0) goto B16;
+        goto B46;
 
-    B14:
-
-    B15:
-        CallIndirect(x8);
+    B66:
+        CallIndirect(x9);
         if (x0 == 0) goto B46;
+
+    B16:
         goto B18;
 
     B17:
@@ -477,22 +478,22 @@ class MysekaiTutorialStaminaLimited
 
     B52:
         UnresolvedCall();
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
 
-    B58:
+    B67:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B62;
+        if (ArmCondition.NE) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B37;
         goto B44;
 
-    B62:
+    B69:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -528,12 +529,12 @@ class MysekaiTutorialStaminaLimited
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:

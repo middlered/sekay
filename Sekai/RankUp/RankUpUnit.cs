@@ -45,18 +45,18 @@ class RankUpUnit
 
     public UniTask Setup(UnitType unitType, int beforeRank, int afterRank)
     {
-        // Async MoveNext: 1244 bytes, 80 blocks, 35 conditional branches.
+        // Async MoveNext: 1188 bytes, 77 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.UI.CustomTextMesh.SetText x2
         // Async call: Sekai.UnitLogoLoader.Load x1
         // Async call: System.Int32.ToString x2
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1256 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1200 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

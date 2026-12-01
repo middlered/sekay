@@ -36,10 +36,10 @@ class SiteMapBirthdayPlantIconCell
         if (x0 == 0) goto B19;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x0 == 0) goto B18;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B9:
+    B22:
         ColorUtility.GetCharacterColor(/* … */);
         if (x23 == 0) goto B19;
         CallIndirect(x9);
@@ -53,10 +53,10 @@ class SiteMapBirthdayPlantIconCell
     B13:
         if (x0 == 0) goto B19;
         UIPartsCircleCharacterSDIcon.Setup(/* … */);
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B16:
+    B25:
         AssetBundleNames.GetMysekaiBirthdayPartyAssetBundleName(/* … */);
         if (x0 == 0) goto B19;
         TailCall(Sekai.UI.UITextureLoader.Load);

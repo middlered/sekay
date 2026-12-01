@@ -5,7 +5,7 @@ class LensFlareManager
 {
     static LensFlareManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15,7 +15,7 @@ class LensFlareManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
@@ -42,7 +42,7 @@ class LensFlareManager
 
     public void AddFlare(LensFlareSettings flare, int layer)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -51,20 +51,21 @@ class LensFlareManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         Rendering.LensFlareManager.searchFlare(/* … */);
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B21;
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
 
-    B5:
+    B20:
         return;
 
-    B6:
+    B21:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B20;
 
     B7:
         if (x0 == 0) goto B15;
@@ -91,14 +92,15 @@ class LensFlareManager
 
     public void ComputeFlareOcclusion(CommandBuffer cmd, CameraData cameraData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B20;
+    B22:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         if (x2 == 0) goto B21;
         // cmp w8, #1
         if (ArmCondition.LT) goto B20;
@@ -121,16 +123,16 @@ class LensFlareManager
         _ = UnityEngine.SystemInfo.usesReversedZBuffer;
         if (w0 == 0) goto B14;
         _ = UnityEngine.Time.deltaTime;
-        if (w8 != 0) goto B16;
-        goto B15;
+        if (w8 != 0) goto B24;
+        goto B23;
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B24;
 
-    B15:
+    B23:
         UnresolvedCall();
 
-    B16:
+    B24:
         UnityEngine.Rendering.CommandBuffer.SetComputeVectorParam(/* … */);
         if (x8 == 0) goto B21;
         if (w8 != 0) goto B19;
@@ -149,13 +151,14 @@ class LensFlareManager
 
     public void DrawFlares(CommandBuffer cmd, CameraData cameraData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B17;
+    B19:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x19 == 0) goto B18;
         UnityEngine.Rendering.CommandBuffer.SetBufferData<__Il2CppFullySharedGenericStructType>(/* … */);
         if (w8 != 0) goto B6;
@@ -176,10 +179,10 @@ class LensFlareManager
         if (x0 == 0) goto B18;
         UnityEngine.Material.SetBuffer(/* … */);
         if (x8 == 0) goto B18;
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B16:
+    B21:
         UnityEngine.Rendering.CommandBuffer.DrawProcedural(/* … */);
 
     B17:
@@ -201,12 +204,20 @@ class LensFlareManager
 
     protected override void OnFinalize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B3;
 
-    B2:
-        if (w8 == 0) goto B18;
+    B18:
+        return;
+
+    B21:
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
+
+    B3:
         Rendering.LensFlareManager.releaseBuffers(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -214,12 +225,14 @@ class LensFlareManager
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
-        goto B17;
+
+    B22:
+        return;
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B22;
 
     B7:
         if (w8 != 0) goto B9;
@@ -233,7 +246,7 @@ class LensFlareManager
 
     B12:
         UnityEngine.Object.Destroy(/* … */);
-        goto B16;
+        goto B23;
 
     B13:
         if (w9 != 0) goto B15;
@@ -242,24 +255,21 @@ class LensFlareManager
     B15:
         UnityEngine.Object.DestroyImmediate(/* … */);
 
-    B16:
+    B23:
         UnresolvedCall();
-
-    B17:
-
-    B18:
         return;
     }
 
     public void RemoveFlare(LensFlareSettings flare, int layer)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         Rendering.LensFlareManager.searchFlare(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
@@ -296,7 +306,7 @@ class LensFlareManager
 
     B2:
         _ = UnityEngine.SystemInfo.supportsComputeShaders;
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B45;
 
     B3:
         return;
@@ -321,8 +331,9 @@ class LensFlareManager
         _ = UnityEngine.SystemInfo.supportsComputeShaders;
         if (w0 == 0) goto B3;
 
-    B6:
-        if (w8 == 0) goto B10;
+    B45:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B10;
         if (x8 != 0) goto B3;
@@ -439,13 +450,14 @@ class LensFlareManager
 
     public void UpdateFlareElements(CameraData cameraData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B17;
+    B19:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x21 == 0) goto B18;
         UnresolvedCall();
         if (w0 == 0) goto B7;
@@ -574,15 +586,15 @@ class LensFlareManager
         if (x8 != 0) goto B8;
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B15:
+    B32:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B17:
+    B34:
         System.Runtime.InteropServices.Marshal.SizeOf(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.ComputeBuffer>(/* … */);
@@ -593,15 +605,15 @@ class LensFlareManager
         if (x8 != 0) goto B9;
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B21:
+    B35:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B23;
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B23:
+    B37:
         System.Runtime.InteropServices.Marshal.SizeOf(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.ComputeBuffer>(/* … */);
@@ -612,15 +624,15 @@ class LensFlareManager
         if (x8 != 0) goto B10;
 
     B25:
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B27:
+    B38:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B29;
+        if (w9 != 0) goto B40;
         UnresolvedCall();
 
-    B29:
+    B40:
         System.Runtime.InteropServices.Marshal.SizeOf(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.ComputeBuffer>(/* … */);
@@ -742,12 +754,12 @@ class LensFlareManager
     B9:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B41;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B57:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -756,12 +768,12 @@ class LensFlareManager
     B15:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B58:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -771,12 +783,12 @@ class LensFlareManager
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B9;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -788,12 +800,12 @@ class LensFlareManager
         if (x8 == 0) goto B43;
         // cmp w8, #1
         if (ArmCondition.LT) goto B9;
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B32;
         goto B33;
 
-    B31:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B33;
 
     B32:
@@ -804,12 +816,12 @@ class LensFlareManager
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.LT) goto B9;
-        if ((w9 & (1UL << 0)) != 0) goto B37;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B38;
         goto B39;
 
-    B37:
+    B61:
         if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B38:
@@ -839,24 +851,24 @@ class LensFlareManager
 
     B46:
         UnresolvedCall();
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
 
-    B53:
+    B62:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B56;
+        if (ArmCondition.NE) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B42;
         UnresolvedCall();
 
-    B56:
+    B65:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -892,9 +904,6 @@ class LensFlareManager
     B9:
         goto B12;
 
-    B10:
-        Rendering.LensFlareSettings.CreateRenderingData(/* … */);
-
     B11:
         // cmp w21, w22
         if (ArmCondition.EQ) goto B19;
@@ -905,21 +914,23 @@ class LensFlareManager
         if (w8 == 0) goto B16;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
-        goto B17;
+        goto B20;
 
     B16:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
 
-    B17:
-        if (x23 != 0) goto B10;
-
-    B18:
-        UnresolvedCall();
+    B20:
+        if (x23 == 0) goto B18;
+        Rendering.LensFlareSettings.CreateRenderingData(/* … */);
+        goto B11;
 
     B19:
         return;
+
+    B18:
+        UnresolvedCall();
     }
 
 }

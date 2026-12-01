@@ -45,12 +45,12 @@ class FixtureSelectCell
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -108,10 +108,10 @@ class FixtureSelectCell
 
     public void SetSelected(bool isSelected)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -156,7 +156,7 @@ class FixtureSelectCell
 
     B8:
         if (x21 == 0) goto B22;
-        goto B15;
+        goto B29;
 
     B10:
         if (x0 == 0) goto B22;
@@ -167,24 +167,20 @@ class FixtureSelectCell
     B13:
         if (x21 == 0) goto B22;
 
-    B15:
+    B29:
         Mysekai.UIPartsFixtureThumbnail.SetInnerTextColor(/* … */);
-        if (w8 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
         if (x0 == 0) goto B22;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B22;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B21;
-        goto B22;
+        UI.UIPartsIconInfoView.Show(/* … */);
+        goto B32;
 
     B19:
         if (x0 == 0) goto B22;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B22;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B22;
+        UI.UIPartsIconInfoView.Hide(/* … */);
 
-    B21:
+    B32:
+        if (x0 == 0) goto B22;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B22:
@@ -219,22 +215,18 @@ class FixtureSelectCell
         if (x0 == 0) goto B11;
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
         if (x19 == 0) goto B11;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B11;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B11;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B10;
-        goto B11;
+        UI.UIPartsIconInfoView.Show(/* … */);
+        goto B19;
 
     B8:
         if (x0 == 0) goto B11;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B11;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B11;
+        UI.UIPartsIconInfoView.Hide(/* … */);
 
-    B10:
+    B19:
+        if (x0 == 0) goto B11;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B11:

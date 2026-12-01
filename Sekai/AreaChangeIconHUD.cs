@@ -35,7 +35,7 @@ class AreaChangeIconHUD
 
     public void FadeIn(float duration)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -57,7 +57,7 @@ class AreaChangeIconHUD
 
     public void FadeOut(float duration)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -88,7 +88,7 @@ class AreaChangeIconHUD
 
     public void Open()
     {
-        // Generated implementations: 7, 220 bytes total.
+        // Generated implementations: 7, 212 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -171,16 +171,16 @@ class AreaChangeIconHUD
         if (w8 == 0) goto B36;
 
     B28:
-        if (x21 != 0) goto B32;
-        if (w9 != 0) goto B31;
+        if (x21 != 0) goto B39;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B31:
+    B38:
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         UnresolvedCall();
 
-    B32:
+    B39:
         DG.Tweening.TweenSettingsExtensions.OnStart<object>(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
@@ -219,14 +219,14 @@ class AreaChangeIconHUD
 
     public void Setup(int areaId)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
         if (x21 != 0) goto B6;
         goto B24;
 
-    B4:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -235,7 +235,7 @@ class AreaChangeIconHUD
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         UnresolvedCall();

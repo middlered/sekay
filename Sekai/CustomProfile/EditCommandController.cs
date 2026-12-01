@@ -41,36 +41,36 @@ class EditCommandController
 
     public void Clear()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B7;
+    B14:
+        if (x0 == 0) goto B7;
 
-    B4:
-        // cmp w21, w8
-        if (ArmCondition.GE) goto B8;
+    B15:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B7;
         CallIndirect(x9);
-        if (x20 != 0) goto B4;
+        if (x0 != 0) goto B15;
 
     B7:
         UnresolvedCall();
 
-    B8:
+    B18:
         UnresolvedCall();
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B11;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B19;
         System.Array.Clear(/* … */);
 
-    B11:
+    B19:
         return;
 
-    B12:
+    B11:
         return;
     }
 
@@ -94,7 +94,9 @@ class EditCommandController
         if (x0 == 0) goto B13;
         CallIndirect(x9);
         if (x0 != 0) goto B5;
-        goto B13;
+
+    B13:
+        UnresolvedCall();
 
     B9:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveRange(/* … */);
@@ -107,9 +109,6 @@ class EditCommandController
         if (x0 == 0) goto B13;
         CallIndirect(x9);
         return;
-
-    B13:
-        UnresolvedCall();
     }
 
     public void Redo()

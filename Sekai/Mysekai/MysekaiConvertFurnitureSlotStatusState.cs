@@ -54,7 +54,7 @@ class MysekaiConvertFurnitureSlotStatusState
 
     public void OnEnter()
     {
-        // Generated implementations: 2, 36 bytes total.
+        // Generated implementations: 2, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -82,10 +82,10 @@ class MysekaiConvertFurnitureSlotStatusState
         if (x22 == 0) goto B14;
 
     B10:
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B35;
 
-    B11:
-        if (x23 != 0) goto B21;
+    B34:
+        if (x2 != 0) goto B37;
         goto B18;
 
     B13:
@@ -100,22 +100,22 @@ class MysekaiConvertFurnitureSlotStatusState
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B34;
 
-    B17:
+    B35:
         UnresolvedCall();
-        if (x23 != 0) goto B21;
+        if (x2 != 0) goto B37;
 
     B18:
-        if (w9 != 0) goto B20;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B20:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B37:
         System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         _ = Mysekai.MysekaiConvertFurnitureSlotStatusState.IsProcessing;
@@ -142,10 +142,10 @@ class MysekaiConvertFurnitureSlotStatusState
 
     public void OnExit()
     {
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B10;
         TailCall(Sekai.Mysekai.MysekaiConvertFurnitureSlotView.Hide);
 
-    B5:
+    B10:
         UnresolvedCall();
     }
 
@@ -174,13 +174,13 @@ class MysekaiConvertFurnitureSlotStatusState
 
     public UniTask PlayConvertStartAsync(int slotId)
     {
-        // Async MoveNext: 1004 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 960 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiConvertFurnitureSlotView.PlayConvertStartAsync x1
-        // Generated implementations: 2, 1016 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -190,13 +190,13 @@ class MysekaiConvertFurnitureSlotStatusState
 
     public UniTask PlayShortenAsync(int slotId, float currentProgress)
     {
-        // Async MoveNext: 1008 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 964 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiConvertFurnitureSlotView.PlayShortenAsync x1
-        // Generated implementations: 2, 1020 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 976 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -206,13 +206,13 @@ class MysekaiConvertFurnitureSlotStatusState
 
     public UniTask PlaySlotReceiveAsync(int slotId, float fromProgress, float toProgress)
     {
-        // Async MoveNext: 1008 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 964 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiConvertFurnitureSlotView.PlaySlotReceiveAsync x1
-        // Generated implementations: 2, 1020 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 976 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -236,10 +236,10 @@ class MysekaiConvertFurnitureSlotStatusState
 
     public void SetupAnimation()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.MysekaiConvertFurnitureSlotView.SetupAnimation);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
@@ -280,7 +280,7 @@ class MysekaiConvertFurnitureSlotStatusState
     B2:
         if (x22 == 0) goto B26;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B12;
+        if (ArmCondition.LT) goto B31;
         goto B7;
 
     B27:
@@ -288,7 +288,7 @@ class MysekaiConvertFurnitureSlotStatusState
 
     B6:
         // cmp w23, w8
-        if (ArmCondition.GE) goto B12;
+        if (ArmCondition.GE) goto B31;
 
     B7:
         if (x20 == 0) goto B26;
@@ -299,12 +299,14 @@ class MysekaiConvertFurnitureSlotStatusState
         if (ArmCondition.EQ) goto B6;
         Mysekai.MysekaiConvertFurnitureSlotModel.UpdateSlot(/* … */);
         if (x0 != 0) goto B27;
-        goto B26;
 
-    B12:
+    B26:
+        UnresolvedCall();
+
+    B31:
         _ = Mysekai.MysekaiConvertFurnitureSlotStatusState.IsProcessing;
-        if (w21 != 0) goto B19;
-        if (w0 == 0) goto B19;
+        if ((w21 & (1UL << 0)) != 0) goto B32;
+        if (w0 == 0) goto B32;
         if (x0 == 0) goto B26;
         Mysekai.MysekaiConvertFurnitureSlotView.PlayAnimation(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B17;
@@ -317,9 +319,9 @@ class MysekaiConvertFurnitureSlotStatusState
         SoundManager.PlayEnvironmentSE(/* … */);
         goto B25;
 
-    B19:
-        // cmp w21, #0
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+    B32:
+        if (w21 == 0) goto B25;
+        if (w8 == 0) goto B25;
         if (x0 == 0) goto B26;
         Mysekai.MysekaiConvertFurnitureSlotView.PauseAnimation(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B23;
@@ -332,9 +334,6 @@ class MysekaiConvertFurnitureSlotStatusState
 
     B25:
         return;
-
-    B26:
-        UnresolvedCall();
     }
 
     private bool get_IsProcessing()

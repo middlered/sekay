@@ -33,7 +33,7 @@ class ColorfulPassCellProductContentView
 
     public void SetOnClickBuyButton(Action<IColorfulPassCellContent> action)
     {
-        // Generated implementations: 1, 60 bytes total.
+        // Generated implementations: 1, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -56,7 +56,7 @@ class ColorfulPassCellProductContentView
 
     public void SetOnClickDetailButton(Action<ColorfulPassTier> action)
     {
-        // Generated implementations: 1, 264 bytes total.
+        // Generated implementations: 1, 260 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -130,7 +130,7 @@ class ColorfulPassCellProductContentView
 
     public override UniTask SetupAsync(IColorfulPassCellContent content)
     {
-        // Async MoveNext: 3044 bytes, 259 blocks, 113 conditional branches.
+        // Async MoveNext: 3036 bytes, 259 blocks, 112 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.ColorfulPassCellContinuousBonusView.Setup x2
         // Async call: Sekai.ColorfulPassCellContinuousBonusViewModel..ctor x1
@@ -147,11 +147,11 @@ class ColorfulPassCellProductContentView
         // Async call: UnityEngine.Component.get_gameObject x9
         // Async call: UnityEngine.GameObject.SetActive x18
         // Async call: UnityEngine.Object.op_Inequality x3
-        // Generated implementations: 2, 3056 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3048 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

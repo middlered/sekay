@@ -82,8 +82,7 @@ class MeshFlareParaController
 
     private Matrix4x4 ProjectionMatrix(float fov, float width, float height, float nearClipPlane, float farClipPlane)
     {
-        UnityEngine.Matrix4x4.Perspective(/* … */);
-        return Result();
+        TailCall(UnityEngine.Matrix4x4.Perspective);
     }
 
     public void ResetPositionAndScale(int order)
@@ -111,10 +110,10 @@ class MeshFlareParaController
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B21;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B11:
+    B23:
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -125,11 +124,11 @@ class MeshFlareParaController
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B21;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B18:
-        if (x19 == 0) goto B21;
+    B26:
+        if (x0 == 0) goto B21;
         UnityEngine.Transform.set_localScale(/* … */);
 
     B20:
@@ -144,19 +143,19 @@ class MeshFlareParaController
         UnityEngine.Matrix4x4.TRS(/* … */);
         UnityEngine.Matrix4x4.Perspective(/* … */);
         _ = UnityEngine.Matrix4x4.inverse;
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         _ = UnityEngine.Matrix4x4.inverse;
         UnityEngine.Matrix4x4.op_Multiply(/* … */);
         UnityEngine.Matrix4x4.op_Multiply(/* … */);
         // fcmp s1, #0.0
         if (ArmCondition.NE) goto B6;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         goto B7;
 
     B6:
@@ -209,7 +208,7 @@ class MeshFlareParaController
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B19;
         goto B17;
 
     B6:
@@ -217,8 +216,8 @@ class MeshFlareParaController
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B17;
 
-    B7:
-        // cmp w21, #5
+    B19:
+        // cmp w22, #5
         if (ArmCondition.HI) goto B9;
         goto B10;
 
@@ -373,10 +372,10 @@ class MeshFlareParaController
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B14;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         UnityEngine.Quaternion.AngleAxis(/* … */);
         if (x19 == 0) goto B14;
         UnityEngine.Transform.set_localRotation(/* … */);
@@ -505,7 +504,7 @@ class MeshFlareParaController
         if (ArmCondition.HS) goto B27;
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B28;
         goto B13;
 
     B9:
@@ -513,13 +512,13 @@ class MeshFlareParaController
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B13;
 
-    B10:
+    B28:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B12:
+    B30:
         UnityEngine.Debug.LogError(/* … */);
 
     B13:
@@ -578,10 +577,10 @@ class MeshFlareParaController
         _ = UnityEngine.Camera.fieldOfView;
         UnresolvedCall();
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B7:
+    B16:
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -607,25 +606,25 @@ class MeshFlareParaController
         if (x20 == 0) goto B12;
         UnityEngine.Transform.SetParent(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B4:
-        if (x20 == 0) goto B12;
+    B15:
+        if (x0 == 0) goto B12;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B7:
-        if (x20 == 0) goto B12;
+    B18:
+        if (x0 == 0) goto B12;
         UnityEngine.Transform.set_localEulerAngles(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B10:
-        if (x19 == 0) goto B12;
+    B21:
+        if (x0 == 0) goto B12;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B12:
@@ -702,81 +701,79 @@ class MeshFlareParaController
     B2:
         if (x0 == 0) goto B47;
         _ = UnityEngine.Camera.fieldOfView;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B5:
+    B49:
         UnresolvedCall();
         _ = UnityEngine.Screen.width;
         _ = UnityEngine.Screen.height;
-        if (w8 == 0) goto B8;
-        // cmp w9, #1
-        if (ArmCondition.GE) goto B9;
-        goto B46;
-
-    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
-        // cmp w9, #1
+
+    B51:
+        // cmp w8, #1
         if (ArmCondition.LT) goto B46;
+        goto B55;
 
-    B9:
-        goto B11;
+    B53:
 
-    B10:
-        // cmp x20, w9, sxtw
+    B54:
+        // cmp x20, w8, sxtw
         if (ArmCondition.GE) goto B46;
 
-    B11:
-        if (x8 == 0) goto B47;
-        // cmp x20, x10
-        if (ArmCondition.HS) goto B48;
-        if (w10 == 0) goto B10;
-        if (x8 == 0) goto B47;
-        // cmp x20, x9
-        if (ArmCondition.HS) goto B48;
-        if (w9 == 0) goto B21;
+    B55:
         if (x9 == 0) goto B47;
         // cmp x20, x10
-        if (ArmCondition.HS) goto B48;
+        if (ArmCondition.HS) goto B63;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B54;
+        if (x8 == 0) goto B47;
+        // cmp x20, x9
+        if (ArmCondition.HS) goto B63;
+        if ((w9 & (1UL << 0)) == 0) goto B21;
+        if (x9 == 0) goto B47;
         // cmp x20, x10
-        if (ArmCondition.LO) goto B26;
-        goto B48;
+        if (ArmCondition.HS) goto B63;
+        // cmp x20, x10
+        if (ArmCondition.LO) goto B58;
+        goto B63;
 
     B21:
         if (w9 == 0) goto B24;
         // cmp x20, x10
-        if (ArmCondition.LO) goto B26;
-        goto B48;
+        if (ArmCondition.LO) goto B58;
+        goto B63;
 
     B24:
         UnresolvedCall();
         if (x8 == 0) goto B47;
         // cmp x20, x10
-        if (ArmCondition.HS) goto B48;
+        if (ArmCondition.HS) goto B63;
 
-    B26:
-        if (w8 == 0) goto B31;
+    B58:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B31;
         if (x8 == 0) goto B47;
         // cmp x20, x9
-        if (ArmCondition.HS) goto B48;
-        if (x0 != 0) goto B36;
-        goto B47;
+        if (ArmCondition.HS) goto B63;
+        goto B60;
 
     B31:
         if (x22 == 0) goto B47;
         _ = UnityEngine.Component.transform;
         if (x8 == 0) goto B47;
         // cmp x20, x9
-        if (ArmCondition.HS) goto B48;
+        if (ArmCondition.HS) goto B63;
         _ = UnityEngine.Camera.nearClipPlane;
         _ = UnityEngine.Camera.farClipPlane;
         if (x21 == 0) goto B47;
         _ = UnityEngine.Transform.position;
         _ = UnityEngine.Transform.rotation;
         Core.MeshFlareParaController.ScreenToWorldPoint(/* … */);
-        if (x0 == 0) goto B47;
 
-    B36:
+    B60:
+        if (x0 == 0) goto B47;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B47;
         _ = UnityEngine.GameObject.transform;
@@ -788,30 +785,29 @@ class MeshFlareParaController
         _ = UnityEngine.GameObject.transform;
         if (x8 == 0) goto B47;
         // cmp x20, x9
-        if (ArmCondition.HS) goto B48;
+        if (ArmCondition.HS) goto B63;
         if (x0 == 0) goto B47;
         UnityEngine.Transform.set_localScale(/* … */);
-        if (x8 == 0) goto B47;
-        // cmp x20, x9
-        if (ArmCondition.HS) goto B48;
-        goto B10;
+        if (x9 == 0) goto B47;
+        // cmp x20, x8
+        if (ArmCondition.LO) goto B53;
+
+    B63:
+        UnresolvedCall();
 
     B46:
         return;
 
     B47:
         UnresolvedCall();
-
-    B48:
-        UnresolvedCall();
     }
 
     private Matrix4x4 ViewportMatrix(float width, float height, float nearClipPlane, float farClipPlane)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         return Result();
     }
 

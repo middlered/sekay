@@ -45,10 +45,10 @@ class DeckEditCardSelectViewModelBase
 
     public bool get_ExistsCard()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CardViewDataBase.ExistsCard);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -99,10 +99,10 @@ class DeckEditCardSelectViewModelBase
 
     public SortFilterSettingData get_SettingDataConfig()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

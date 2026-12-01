@@ -37,10 +37,10 @@ class SelectedToolView
 
     public void SetInteractable(bool interactable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Selectable.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

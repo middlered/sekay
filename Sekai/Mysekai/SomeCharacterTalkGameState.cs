@@ -10,16 +10,16 @@ class SomeCharacterTalkGameState
 
     public void OnEnter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
-        if (x19 == 0) goto B6;
+        if (x20 == 0) goto B6;
         Mysekai.EventDispatcher.Publish(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;

@@ -20,16 +20,17 @@ class ChangeLiveCostumeColorCell
 
     B2:
         if (x8 == 0) goto B19;
-        if (w9 == 0) goto B14;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B14;
         if (x0 == 0) goto B19;
         _ = MasterCostume3DDataModel.HowToObtain;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
         if (x8 == 0) goto B19;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B9:
+    B23:
         CostumeUtility.GetReleaseConditionText(/* … */);
         if (w8 != 0) goto B11;
 
@@ -77,10 +78,10 @@ class ChangeLiveCostumeColorCell
     B6:
         if (x0 == 0) goto B30;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B9:
+    B33:
         CostumeUtility.GetReleaseConditionText(/* … */);
         if (x23 == 0) goto B30;
         CallIndirect(x9);
@@ -143,28 +144,28 @@ class ChangeLiveCostumeColorCell
 
     public bool get_IsOn()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsSelected()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsUnrelease()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -180,28 +181,28 @@ class ChangeLiveCostumeColorCell
 
     public void set_IsOn(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Toggle.set_isOn);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsSelected(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsUnrelease(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

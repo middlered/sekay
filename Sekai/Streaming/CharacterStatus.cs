@@ -5,7 +5,7 @@ class CharacterStatus
 {
     public CharacterStatus()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.Streaming.ISerializableArrayElement..ctor);
     }
 
     public void AddTime(long ticks)
@@ -15,12 +15,12 @@ class CharacterStatus
 
     public object Clone()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.ISerializableArrayElement>(/* … */);
         if (x20 == 0) goto B5;
         if (x19 == 0) goto B5;
         return Result();
@@ -31,42 +31,42 @@ class CharacterStatus
 
     public CharacterStatus Copy(CharacterStatus src)
     {
-        if (x1 == 0) goto B2;
-        return Result();
-
-    B2:
-        UnresolvedCall();
-    }
-
-    public bool IsEqualsExcluseTime(CharacterStatus data)
-    {
         if (x1 == 0) goto B5;
-        // cmp w8, w9
-        if (ArmCondition.NE) goto B4;
-        // cmp w8, w9
-        if (ArmCondition.NE) goto B4;
-        // cmp w8, w9
-        return Result();
-
-    B4:
         return Result();
 
     B5:
         UnresolvedCall();
     }
 
+    public bool IsEqualsExcluseTime(CharacterStatus data)
+    {
+        if (x1 == 0) goto B9;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B8;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B8;
+        // cmp w8, w9
+        return Result();
+
+    B8:
+        return Result();
+
+    B9:
+        UnresolvedCall();
+    }
+
     public bool IsEqualsExcluseTimeAndFx(CharacterStatus data)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B8;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         // cmp w8, w9
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -104,10 +104,21 @@ class CharacterStatus
         // cmp w0, w8
         if (ArmCondition.NE) goto B29;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B26;
+        if ((w0 & (1UL << 0)) != 0) goto B37;
         goto B29;
 
     B13:
+        // cmp w0, w8
+        if (ArmCondition.EQ) goto B36;
+        // cmp w0, w8
+        if (ArmCondition.NE) goto B29;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B37;
+        goto B29;
+
+    B17:
+        // cmp w0, w8
+        if (ArmCondition.EQ) goto B27;
         // cmp w0, w8
         if (ArmCondition.EQ) goto B25;
         // cmp w0, w8
@@ -116,24 +127,21 @@ class CharacterStatus
         if ((w0 & (1UL << 0)) != 0) goto B26;
         goto B29;
 
-    B17:
-        // cmp w0, w8
-        if (ArmCondition.EQ) goto B27;
-        // cmp w0, w8
-        if (ArmCondition.EQ) goto B32;
-        // cmp w0, w8
-        if (ArmCondition.NE) goto B29;
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B29;
-        goto B33;
-
     B22:
         goto B28;
 
     B23:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B26;
+        if ((w0 & (1UL << 0)) != 0) goto B37;
         goto B29;
+
+    B36:
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B29;
+
+    B37:
+        CP.Serialize.SerializableValueSet.ReadInt(/* … */);
+        goto B30;
 
     B25:
         System.String.op_Equality(/* … */);
@@ -141,7 +149,7 @@ class CharacterStatus
 
     B26:
         CP.Serialize.SerializableValueSet.ReadInt(/* … */);
-        goto B30;
+        goto B31;
 
     B27:
 
@@ -158,14 +166,6 @@ class CharacterStatus
     B31:
         CP.Serialize.SerializableValueSet.ReadLong(/* … */);
         return Result();
-
-    B32:
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B29;
-
-    B33:
-        CP.Serialize.SerializableValueSet.ReadInt(/* … */);
-        goto B31;
 
     B34:
         UnresolvedCall();
@@ -241,10 +241,21 @@ class CharacterStatus
         // cmp w0, w8
         if (ArmCondition.NE) goto B29;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B26;
+        if ((w0 & (1UL << 0)) != 0) goto B37;
         goto B29;
 
     B13:
+        // cmp w0, w8
+        if (ArmCondition.EQ) goto B36;
+        // cmp w0, w8
+        if (ArmCondition.NE) goto B29;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B37;
+        goto B29;
+
+    B17:
+        // cmp w0, w8
+        if (ArmCondition.EQ) goto B27;
         // cmp w0, w8
         if (ArmCondition.EQ) goto B25;
         // cmp w0, w8
@@ -253,24 +264,21 @@ class CharacterStatus
         if ((w0 & (1UL << 0)) != 0) goto B26;
         goto B29;
 
-    B17:
-        // cmp w0, w8
-        if (ArmCondition.EQ) goto B27;
-        // cmp w0, w8
-        if (ArmCondition.EQ) goto B32;
-        // cmp w0, w8
-        if (ArmCondition.NE) goto B29;
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B29;
-        goto B33;
-
     B22:
         goto B28;
 
     B23:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B26;
+        if ((w0 & (1UL << 0)) != 0) goto B37;
         goto B29;
+
+    B36:
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B29;
+
+    B37:
+        CP.Serialize.SerializableValueSet.WriteInt(/* … */);
+        goto B30;
 
     B25:
         System.String.op_Equality(/* … */);
@@ -278,7 +286,7 @@ class CharacterStatus
 
     B26:
         CP.Serialize.SerializableValueSet.WriteInt(/* … */);
-        goto B30;
+        goto B31;
 
     B27:
 
@@ -295,14 +303,6 @@ class CharacterStatus
     B31:
         CP.Serialize.SerializableValueSet.WriteLong(/* … */);
         return Result();
-
-    B32:
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B29;
-
-    B33:
-        CP.Serialize.SerializableValueSet.WriteInt(/* … */);
-        goto B31;
 
     B34:
         UnresolvedCall();

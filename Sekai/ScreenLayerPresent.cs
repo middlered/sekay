@@ -10,10 +10,10 @@ class ScreenLayerPresent
 
     private void OnBlockCallBack(bool ret)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -65,15 +65,15 @@ class ScreenLayerPresent
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 1204 bytes, 68 blocks, 27 conditional branches.
+        // Async MoveNext: 1168 bytes, 65 blocks, 24 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.PresentContent.Initialize x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1216 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1180 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

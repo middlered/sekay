@@ -28,7 +28,7 @@ class UIPartsRankLiveHonorImage
 
     private IEnumerator LoadAsync(MasterRankMatchTier masterTier, HonorSlot slotType)
     {
-        // Generated implementations: 6, 1308 bytes total.
+        // Generated implementations: 6, 1320 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -132,7 +132,7 @@ class UIPartsRankLiveHonorImage
 
     B2:
         if (x8 != 0) goto B6;
-        goto B8;
+        goto B12;
 
     B4:
         UnresolvedCall();
@@ -140,20 +140,20 @@ class UIPartsRankLiveHonorImage
 
     B5:
         UnresolvedCall();
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B12;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
-    B8:
+    B12:
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B14;
         TailCall(UnityEngine.Object.Destroy);
 
-    B10:
+    B14:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -181,15 +181,15 @@ class UIPartsRankLiveHonorImage
 
     public void SetScale(UIPartsHonorImage.Size size)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -264,10 +264,10 @@ class UIPartsRankLiveHonorImage
 
     public Vector2 get_SizeDelta()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B5;
         // cmp x9, x8
@@ -290,7 +290,7 @@ class UIPartsRankLiveHonorImage
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B23;
 
     B3:
         return;
@@ -306,8 +306,9 @@ class UIPartsRankLiveHonorImage
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
-        if (w8 == 0) goto B14;
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -319,7 +320,7 @@ class UIPartsRankLiveHonorImage
         if (x0 == 0) goto B22;
         CallIndirect(x9);
         if (x0 == 0) goto B22;
-        goto B21;
+        goto B25;
 
     B14:
         if (w8 != 0) goto B16;
@@ -334,7 +335,7 @@ class UIPartsRankLiveHonorImage
         CallIndirect(x9);
         if (x0 == 0) goto B22;
 
-    B21:
+    B25:
         TailJumpIndirect(x2);
 
     B22:

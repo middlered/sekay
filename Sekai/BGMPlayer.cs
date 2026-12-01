@@ -33,7 +33,7 @@ class BGMPlayer
 
     private IEnumerator BpmEventCoroutine(int channnelIndex)
     {
-        // Generated implementations: 6, 736 bytes total.
+        // Generated implementations: 6, 724 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -162,19 +162,19 @@ class BGMPlayer
 
     public float GetRmslevel(int channnel = 0)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExOutputAnalyzer.GetRms);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void GetSpectrumLevels(ref float[] buffers)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExOutputAnalyzer.GetSpectrumLevels);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -191,92 +191,91 @@ class BGMPlayer
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B51;
+        if (x8 == 0) goto B53;
         // cmp w9, #2
-        if (ArmCondition.LS) goto B52;
+        if (ArmCondition.LS) goto B51;
         UnresolvedCall();
-        if (x0 == 0) goto B51;
+        if (x0 == 0) goto B53;
         CriWare.CriAtomExPlayer.AttachFader(/* … */);
-        if (x0 == 0) goto B51;
+        if (x0 == 0) goto B53;
         CriWare.CriAtomExPlayer.SetSoundRendererType(/* … */);
-        if (x8 == 0) goto B51;
+        if (x8 == 0) goto B53;
         // tst w9, #0xfffffffc
-        if (ArmCondition.EQ) goto B52;
+        if (ArmCondition.EQ) goto B51;
         UnresolvedCall();
-        if (x0 == 0) goto B51;
+        if (x0 == 0) goto B53;
         CriWare.CriAtomExPlayer.AttachFader(/* … */);
-        if (x0 == 0) goto B51;
+        if (x0 == 0) goto B53;
         CriWare.CriAtomExPlayer.SetSoundRendererType(/* … */);
-        if (x8 == 0) goto B51;
+        if (x8 == 0) goto B53;
         // cmp w9, #4
-        if (ArmCondition.LS) goto B52;
+        if (ArmCondition.LS) goto B51;
         UnresolvedCall();
-        if (x0 == 0) goto B51;
+        if (x0 == 0) goto B53;
         CriWare.CriAtomExPlayer.SetSoundRendererType(/* … */);
-        if (x8 == 0) goto B51;
-        if (w9 == 0) goto B52;
-        if (x21 == 0) goto B51;
+        if (x8 == 0) goto B53;
+        if (w9 == 0) goto B51;
+        if (x21 == 0) goto B53;
         UnresolvedCall();
-        if (w8 == 0) goto B52;
+        if (w8 == 0) goto B51;
         UnresolvedCall();
-        if (x10 == 0) goto B51;
+        if (x10 == 0) goto B53;
 
     B19:
-        if (w11 == 0) goto B52;
-        if (x10 == 0) goto B51;
+        if (w11 == 0) goto B51;
+        if (x10 == 0) goto B53;
         // cmp x8, x11
         if (ArmCondition.GE) goto B24;
         if (x10 != 0) goto B19;
-        goto B51;
+        goto B53;
 
     B24:
-        if (x8 == 0) goto B51;
-        if (w9 == 0) goto B52;
-        if (x0 == 0) goto B51;
+        if (x8 == 0) goto B53;
+        if (w9 == 0) goto B51;
+        if (x0 == 0) goto B53;
         CriWare.CriAtomExPlayer.SetSoundRendererType(/* … */);
-        if (x8 == 0) goto B51;
-        if (w9 == 0) goto B52;
-        if (x0 == 0) goto B51;
+        if (x8 == 0) goto B53;
+        if (w9 == 0) goto B51;
+        if (x0 == 0) goto B53;
         CriWare.CriAtomExPlayer.AttachFader(/* … */);
-        if (x8 == 0) goto B51;
+        if (x8 == 0) goto B53;
         // tst w9, #0xfffffffe
-        if (ArmCondition.EQ) goto B52;
-        if (x21 == 0) goto B51;
+        if (ArmCondition.EQ) goto B51;
+        if (x21 == 0) goto B53;
         UnresolvedCall();
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B52;
+        if (ArmCondition.EQ) goto B51;
         UnresolvedCall();
-        if (x10 == 0) goto B51;
+        if (x10 == 0) goto B53;
 
     B36:
         // tst w11, #0xfffffffe
-        if (ArmCondition.EQ) goto B52;
-        if (x10 == 0) goto B51;
+        if (ArmCondition.EQ) goto B51;
+        if (x10 == 0) goto B53;
         // cmp x8, x11
         if (ArmCondition.GE) goto B41;
         if (x10 != 0) goto B36;
-        goto B51;
+
+    B53:
+        UnresolvedCall();
 
     B41:
-        if (x8 == 0) goto B51;
+        if (x8 == 0) goto B53;
         // tst w9, #0xfffffffe
-        if (ArmCondition.EQ) goto B52;
-        if (x0 == 0) goto B51;
+        if (ArmCondition.EQ) goto B51;
+        if (x0 == 0) goto B53;
         CriWare.CriAtomExPlayer.SetSoundRendererType(/* … */);
-        if (x8 == 0) goto B51;
+        if (x8 == 0) goto B53;
         // tst w9, #0xfffffffe
-        if (ArmCondition.EQ) goto B52;
-        if (x0 == 0) goto B51;
+        if (ArmCondition.EQ) goto B51;
+        if (x0 == 0) goto B53;
         CriWare.CriAtomExPlayer.AttachFader(/* … */);
-        if (x8 == 0) goto B51;
-        if (w9 == 0) goto B52;
-        if (x0 == 0) goto B51;
+        if (x8 == 0) goto B53;
+        if (w9 == 0) goto B51;
+        if (x0 == 0) goto B53;
         TailCall(CriWare.CriAtomExOutputAnalyzer.AttachExPlayer);
 
     B51:
-        UnresolvedCall();
-
-    B52:
         UnresolvedCall();
     }
 
@@ -312,10 +311,10 @@ class BGMPlayer
 
     public void PauseVirtualLive()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExPlayer.Pause);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -482,14 +481,14 @@ class BGMPlayer
         if (ArmCondition.LS) goto B80;
         if (x10 == 0) goto B79;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B21;
+        if (ArmCondition.LT) goto B82;
 
     B19:
         // cmp w12, w11
-        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.EQ) goto B85;
         if (ArmCondition.NE) goto B19;
 
-    B21:
+    B82:
         if (x8 == 0) goto B79;
         // cmp w23, w9
         if (ArmCondition.LO) goto B35;
@@ -509,13 +508,13 @@ class BGMPlayer
         UnresolvedCall();
 
     B29:
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B84;
         UnresolvedCall();
 
-    B31:
+    B84:
         goto B65;
 
-    B32:
+    B85:
         if (x8 == 0) goto B79;
         // cmp w23, w9
         if (ArmCondition.HS) goto B80;
@@ -575,10 +574,10 @@ class BGMPlayer
         UnresolvedCall();
 
     B62:
-        if (w8 != 0) goto B64;
+        if (w8 != 0) goto B87;
         UnresolvedCall();
 
-    B64:
+    B87:
 
     B65:
         CP.LogUtility.LogError(/* … */);
@@ -845,29 +844,29 @@ class BGMPlayer
 
     public void ResumePreparedPlaybackIngame()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExPlayer.Resume);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void ResumeVirtualLive()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExPlayer.Resume);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetAisacVolume(float value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(CriWare.CriAtomExCategory.SetAisacControl);
     }
 
@@ -945,7 +944,7 @@ class BGMPlayer
 
     private IEnumerator StartFadeLoopCore(int channelIndex, float fadeTime)
     {
-        // Generated implementations: 6, 876 bytes total.
+        // Generated implementations: 6, 848 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1272,11 +1271,11 @@ class BGMPlayer
 
     public void set_AisacVolume(float value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(CriWare.CriAtomExCategory.SetAisacControl);
     }
 

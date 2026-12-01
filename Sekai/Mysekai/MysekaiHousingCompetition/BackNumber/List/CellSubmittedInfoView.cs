@@ -21,7 +21,7 @@ class CellSubmittedInfoView
         if (x0 == 0) goto B8;
         // cmp w20, #0
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w20 == 0) goto B7;
+        if ((w20 & (1UL << 0)) == 0) goto B7;
         return;
 
     B7:
@@ -86,7 +86,7 @@ class CellSubmittedInfoView
 
     public void Setup(CellSubmittedInfoViewData viewData, Action<long> onProfileButtonClicked, Action<SubmitId> onEntryButtonClicked)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -95,7 +95,7 @@ class CellSubmittedInfoView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

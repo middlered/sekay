@@ -37,7 +37,7 @@ class VirtualLivePerformerBundleBuildData
 
     public void Initialize()
     {
-        // Generated implementations: 2, 60 bytes total.
+        // Generated implementations: 2, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

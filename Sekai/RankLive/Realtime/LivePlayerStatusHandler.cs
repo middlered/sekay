@@ -18,7 +18,7 @@ class LivePlayerStatusHandler
     public void Send(Request<LivePlayerStatusDefine.MessageId> request, bool isReliable = false)
     {
         // Generated implementations: 1, 388 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,21 +31,21 @@ class LivePlayerStatusHandler
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B38;
+        if (x22 == 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B38;
+        if (x1 == 0) goto B38;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B43;
         // cmp w8, #1
         if (ArmCondition.NE) goto B14;
         // cmp w11, w10
         if (ArmCondition.LO) goto B8;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B44;
 
     B8:
         UnresolvedCall();
@@ -60,7 +60,7 @@ class LivePlayerStatusHandler
     B12:
         return;
 
-    B13:
+    B43:
         TailCall(Sekai.RankLive.Realtime.LivePlayerStatusHandler.SendMyScore);
 
     B14:
@@ -99,10 +99,10 @@ class LivePlayerStatusHandler
         if ((w8 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B26:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B38;
+        if (x20 == 0) goto B38;
         if (x9 == 0) goto B31;
 
     B29:

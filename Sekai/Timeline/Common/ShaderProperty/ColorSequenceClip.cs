@@ -19,21 +19,21 @@ class ColorSequenceClip
 
     public double GetLoopedTime(double timeFromClipStart)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Timeline.Common.ControlGroupProcessorImpl.GetLoopedTime<__Il2CppFullySharedGenericType>);
     }
 
     public void GetSequenceAndLoopedTimeFromSequenceStart(double loopedTime, out IControlGroupProcessor<Color> processor, out double loopedTimeFromSequenceStart)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         Timeline.Common.ControlGroupProcessorImpl.GetSequenceIndexAndTime(/* … */);
         if ((w1 & (1UL << 31)) != 0) goto B7;
         if (x0 == 0) goto B9;

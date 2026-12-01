@@ -38,29 +38,29 @@ class StampShopCell
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B12;
+        if (x21 == 0) goto B12;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
         if (x8 == 0) goto B12;
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B18;
         // cmp x10, x9
-        if (x20 == 0) goto B12;
+        if (x0 == 0) goto B12;
 
-    B10:
+    B17:
         TailCall(Sekai.StampShopDetailDialog.Setup);
 
-    B11:
-        if (x20 != 0) goto B10;
+    B18:
+        if (x0 != 0) goto B17;
 
     B12:
         UnresolvedCall();
@@ -77,11 +77,11 @@ class StampShopCell
 
     public void Setup(StampShopCellViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);

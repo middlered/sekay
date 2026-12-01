@@ -17,12 +17,12 @@ class InventoryStreamingLiveItemView
 
     private void CreateData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Menu.Data.InventoryStreamingLiveItemData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B4;
         CallIndirect(x9);
@@ -34,7 +34,7 @@ class InventoryStreamingLiveItemView
 
     private void ExecuteInitialBehaviour(ScreenLayerInventory.BootArg.InitialBehaviour initialBehaviour)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -59,11 +59,11 @@ class InventoryStreamingLiveItemView
     B7:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B26;
-        if ((w8 & (1UL << 0)) == 0) goto B27;
+        if (x8 == 0) goto B39;
+        if ((w8 & (1UL << 0)) == 0) goto B40;
 
     B9:
-        if (w8 == 0) goto B28;
+        if (w8 == 0) goto B41;
 
     B10:
         if ((w8 & (1UL << 0)) != 0) goto B12;
@@ -107,25 +107,12 @@ class InventoryStreamingLiveItemView
     B25:
         return;
 
-    B26:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-
-    B27:
-        UnresolvedCall();
-        if (w8 != 0) goto B10;
-
-    B28:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B11;
-        goto B12;
-
     B30:
-        if (x8 == 0) goto B39;
-        if ((w8 & (1UL << 0)) == 0) goto B40;
+        if (x8 == 0) goto B44;
+        if ((w8 & (1UL << 0)) == 0) goto B45;
 
     B32:
-        if (w8 == 0) goto B41;
+        if (w8 == 0) goto B46;
 
     B33:
         if ((w8 & (1UL << 0)) != 0) goto B35;
@@ -145,13 +132,26 @@ class InventoryStreamingLiveItemView
 
     B39:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
 
     B40:
         UnresolvedCall();
-        if (w8 != 0) goto B33;
+        if (w8 != 0) goto B10;
 
     B41:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        goto B12;
+
+    B44:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+
+    B45:
+        UnresolvedCall();
+        if (w8 != 0) goto B33;
+
+    B46:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B34;
         goto B35;
@@ -267,7 +267,7 @@ class InventoryStreamingLiveItemView
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:

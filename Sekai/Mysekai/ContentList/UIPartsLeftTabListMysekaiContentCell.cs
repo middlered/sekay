@@ -15,28 +15,19 @@ class UIPartsLeftTabListMysekaiContentCell
 
     B2:
         if (x8 == 0) goto B15;
-        if (w9 == 0) goto B7;
-        if (w8 != 0) goto B6;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B20;
+        if (w8 != 0) goto B22;
+        goto B21;
+
+    B20:
+        // cmp w8, #0
+        if (w9 != 0) goto B22;
+
+    B21:
         UnresolvedCall();
 
-    B6:
-        goto B14;
-
-    B7:
-        if (w9 == 0) goto B11;
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        goto B14;
-
-    B11:
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-
-    B14:
+    B22:
         return Result();
 
     B15:
@@ -45,14 +36,15 @@ class UIPartsLeftTabListMysekaiContentCell
 
     protected override void OnClick()
     {
-        if (x8 == 0) goto B4;
-        if (w8 == 0) goto B3;
+        if (x8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         TailCall(Sekai.Mysekai.ContentList.UIPartsLeftTabListMysekaiContentCell.ShowsLockedBalloon);
 
-    B3:
+    B8:
         TailCall(Sekai.UI.UIPartsLeftTabListCellBase.OnClick);
 
-    B4:
+    B9:
         UnresolvedCall();
     }
 
@@ -70,21 +62,17 @@ class UIPartsLeftTabListMysekaiContentCell
         if (x0 == 0) goto B14;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x20 == 0) goto B14;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B7:
+    B17:
         AssetBundleNames.GetMysekaiCategoryIconName(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x23 == 0) goto B14;
         UI.UITextureLoader.Load(/* … */);
         CallIndirect(x9);
-        if (x0 == 0) goto B14;
-        UI.CustomTextMesh.SetText(/* … */);
-        Mysekai.ContentList.UIPartsLeftTabListMysekaiContentCell.GetNameTextColor(/* … */);
-        if (x21 == 0) goto B14;
-        CallIndirect(x9);
+        Mysekai.ContentList.UIPartsLeftTabListMysekaiContentCell.RefreshNameText(/* … */);
         if (x0 == 0) goto B14;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B14;
@@ -100,8 +88,25 @@ class UIPartsLeftTabListMysekaiContentCell
         if (x1 == 0) goto B4;
         if (x0 == 0) goto B4;
         UI.CustomTextMesh.SetText(/* … */);
-        Mysekai.ContentList.UIPartsLeftTabListMysekaiContentCell.GetNameTextColor(/* … */);
-        if (x20 == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        if (x8 == 0) goto B4;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B12;
+        if (w8 != 0) goto B14;
+        goto B13;
+
+    B12:
+        // cmp w8, #0
+        if (w9 != 0) goto B14;
+
+    B13:
+        UnresolvedCall();
+
+    B14:
+        if (x19 == 0) goto B4;
         TailJumpIndirect(x2);
 
     B4:
@@ -124,18 +129,9 @@ class UIPartsLeftTabListMysekaiContentCell
     B5:
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B18;
-        if ((w19 & (1UL << 0)) == 0) goto B10;
-        if (w8 != 0) goto B9;
+        // cmp w19, #0
+        if (w9 != 0) goto B13;
         UnresolvedCall();
-
-    B9:
-        goto B13;
-
-    B10:
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
 
     B13:
         if (x21 == 0) goto B37;
@@ -149,38 +145,20 @@ class UIPartsLeftTabListMysekaiContentCell
 
     B18:
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B20;
+        if ((w0 & (1UL << 0)) == 0) goto B42;
         return;
 
-    B20:
-        if ((w19 & (1UL << 0)) == 0) goto B24;
-        if (w8 != 0) goto B23;
+    B42:
+        // cmp w19, #0
+        if (w9 != 0) goto B43;
         UnresolvedCall();
 
-    B23:
-        goto B27;
-
-    B24:
-        if (w8 != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-
-    B27:
+    B43:
         if (x21 == 0) goto B37;
         UI.GraphicButtonTapEffect.SetDefaultColor(/* … */);
-        if ((w19 & (1UL << 0)) == 0) goto B32;
-        if (w8 != 0) goto B31;
+        // cmp w19, #0
+        if (w9 != 0) goto B35;
         UnresolvedCall();
-
-    B31:
-        goto B35;
-
-    B32:
-        if (w8 != 0) goto B34;
-        UnresolvedCall();
-
-    B34:
 
     B35:
         if (x20 == 0) goto B37;
@@ -309,7 +287,7 @@ class UIPartsLeftTabListMysekaiContentCell
 
     B6:
         if (x8 == 0) goto B12;
-        if (w9 == 0) goto B10;
+        if ((w9 & (1UL << 0)) == 0) goto B10;
         if (x0 == 0) goto B12;
         TailCall(Sekai.UI.UIPartsCommonBalloon.Setup);
 

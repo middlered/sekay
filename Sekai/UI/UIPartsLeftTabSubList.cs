@@ -5,7 +5,7 @@ class UIPartsLeftTabSubList
 {
     public UIPartsLeftTabSubList()
     {
-        TailCall(Sekai.UI.UIPartsLeftTabListBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     protected override bool AllowsPublishSelectEvent(UIPartsLeftTabListCellBase.ViewData beforeSelectedData, UIPartsLeftTabListCellBase.ViewData viewData)

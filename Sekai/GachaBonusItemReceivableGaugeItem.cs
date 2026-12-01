@@ -19,21 +19,37 @@ class GachaBonusItemReceivableGaugeItem
     B2:
         if (x19 == 0) goto B12;
         _ = ApiData.MasterGachaBonusItemReceivableRewardGroup.GachaBonusRewardType;
+        // cmp w0, #1
+        if (ArmCondition.LE) goto B17;
+        // cmp w0, #2
+        if (ArmCondition.EQ) goto B6;
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B10;
         // cmp w0, #4
-        if (ArmCondition.HI) goto B8;
-        TailJumpIndirect(x10);
-        TailCall(Sekai.GachaBonusItemReceivableGaugeItem.GetItemBonusResourceName);
-        TailCall(Sekai.GachaBonusItemReceivableGaugeItem.GetSelectedCardBonusResourceName);
+        if (ArmCondition.NE) goto B8;
         UnresolvedCall();
         goto B11;
 
-    B8:
-        return Result();
+    B17:
+        if (w0 == 0) goto B5;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B8;
         TailCall(Sekai.GachaBonusItemReceivableGaugeItem.GetRandomCardBonusResourceName);
+
+    B6:
+        TailCall(Sekai.GachaBonusItemReceivableGaugeItem.GetSelectedCardBonusResourceName);
+
+    B10:
         UnresolvedCall();
 
     B11:
         System.String.Format(/* … */);
+        return Result();
+
+    B5:
+        TailCall(Sekai.GachaBonusItemReceivableGaugeItem.GetItemBonusResourceName);
+
+    B8:
         return Result();
 
     B12:
@@ -271,19 +287,28 @@ class GachaBonusItemReceivableGaugeItem
     public void Setup(MasterGachaBonusItemReceivableRewardGroup master, bool isSmallImage = false)
     {
         // Generated implementations: 1, 4 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         GachaBonusItemReceivableGaugeItem.GetItemBalloonSpriteName(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w8 == 0) goto B14;
 
-    B4:
+    B11:
+        AssetBundleNames.GetGachaGaugeResourceName(/* … */);
+        if (x0 != 0) goto B5;
+        goto B8;
+
+    B13:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        GachaBonusItemReceivableGaugeItem.GetItemBalloonSpriteName(/* … */);
+        if (w8 != 0) goto B11;
+
+    B14:
+        UnresolvedCall();
         AssetBundleNames.GetGachaGaugeResourceName(/* … */);
         if (x0 == 0) goto B8;
+
+    B5:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B8;
         UnityEngine.GameObject.SetActive(/* … */);

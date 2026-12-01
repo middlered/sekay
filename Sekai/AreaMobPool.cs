@@ -5,10 +5,10 @@ class AreaMobPool
 {
     public AreaMobPool()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.ResourcePool<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -33,12 +33,12 @@ class AreaMobPool
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:

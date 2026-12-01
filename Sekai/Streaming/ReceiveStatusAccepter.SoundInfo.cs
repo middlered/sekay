@@ -39,10 +39,10 @@ class ReceiveStatusAccepter.SoundInfo
 
     public ReceiveStatusAccepter.SoundInfo Copy(ReceiveStatusAccepter.SoundInfo info)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -92,7 +92,7 @@ class ReceiveStatusAccepter.SoundInfo
         if (x19 == 0) goto B7;
         // cmp w8, w9
         if (ArmCondition.NE) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
@@ -102,7 +102,7 @@ class ReceiveStatusAccepter.SoundInfo
     B8:
         return Result();
 
-    B9:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -111,12 +111,12 @@ class ReceiveStatusAccepter.SoundInfo
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -130,16 +130,15 @@ class ReceiveStatusAccepter.SoundInfo
 
     B18:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B20:
-        // cmp w24, #0
+    B27:
         UnresolvedCall();
-        // cmp w8, #0
         // cmp w22, w21
         if (ArmCondition.NE) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        // cmp w23, w8
+        if (ArmCondition.NE) goto B8;
         // cmp x8, x9
         if (ArmCondition.NE) goto B24;
         // fcmp s0, s1
@@ -157,12 +156,12 @@ class ReceiveStatusAccepter.SoundInfo
     B2:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B7;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         // cmp x21, x19
         return Result();
 

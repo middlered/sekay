@@ -5,10 +5,10 @@ class HeadUpDisplayBase
 {
     public HeadUpDisplayBase()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -124,19 +124,19 @@ class HeadUpDisplayBase
         _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B14;
         UnityEngine.Camera.WorldToScreenPoint(/* … */);
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B17;
         if (x20 != 0) goto B10;
-        goto B11;
+        goto B18;
 
-    B9:
+    B17:
         UnresolvedCall();
-        if (x20 == 0) goto B11;
+        if (x20 == 0) goto B18;
 
     B10:
         // cmp x8, x1
         if (ArmCondition.NE) goto B15;
 
-    B11:
+    B18:
         UnityEngine.RectTransformUtility.ScreenPointToLocalPointInRectangle(/* … */);
         if (x0 == 0) goto B14;
         UnityEngine.Transform.set_localPosition(/* … */);

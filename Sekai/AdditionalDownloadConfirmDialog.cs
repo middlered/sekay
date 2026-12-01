@@ -10,14 +10,15 @@ class AdditionalDownloadConfirmDialog
 
     protected override void OnClickCancel()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         Common2ButtonDialog.OnClickCancel(/* … */);
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -50,14 +51,15 @@ class AdditionalDownloadConfirmDialog
 
     protected override void OnClickOK()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         Common2ButtonDialog.OnClickOK(/* … */);
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 

@@ -189,17 +189,17 @@ class BoostRecoveryDialog
     private void DisplayAd()
     {
         // Generated implementations: 1, 308 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.AdRewardManager.DisplayAd);
 
     B4:
@@ -230,16 +230,16 @@ class BoostRecoveryDialog
         if (x0 == 0) goto B24;
         // cmp w20, w8
         if (ArmCondition.GE) goto B17;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B8:
+    B25:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B24;
+        if (x22 == 0) goto B24;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B18;
         if ((w8 & (1UL << 0)) == 0) goto B19;
@@ -322,12 +322,12 @@ class BoostRecoveryDialog
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -361,7 +361,7 @@ class BoostRecoveryDialog
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B27;
+        if (x22 == 0) goto B27;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B22:
@@ -429,7 +429,7 @@ class BoostRecoveryDialog
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B7;
+        if (x22 == 0) goto B7;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -470,20 +470,20 @@ class BoostRecoveryDialog
         if (x0 == 0) goto B37;
         LiveBoostRecover.BoostRecoveryMethodItemContent.GetSelectingItemSendDataList(/* … */);
         if (x0 == 0) goto B16;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B56;
         UnresolvedCall();
 
-    B11:
-        if (x21 != 0) goto B15;
-        if (w9 != 0) goto B14;
+    B56:
+        if (x20 != 0) goto B60;
+        if (w10 != 0) goto B59;
         UnresolvedCall();
 
-    B14:
+    B59:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B15:
+    B60:
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
 
     B16:
@@ -504,7 +504,7 @@ class BoostRecoveryDialog
     B21:
         _ = ScreenManager.Instance;
         UnresolvedCall();
-        goto B47;
+        goto B61;
 
     B22:
         if (x0 == 0) goto B37;
@@ -535,11 +535,11 @@ class BoostRecoveryDialog
         _ = ScreenManager.Instance;
         UnresolvedCall();
 
-    B47:
+    B61:
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B37;
+        if (x22 == 0) goto B37;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B37;
         TailCall(Sekai.UI.BreakRecommendedLiveBoostRecoverConfirmDialog.Initialize);
@@ -554,7 +554,7 @@ class BoostRecoveryDialog
     B52:
         _ = ScreenManager.Instance;
         UnresolvedCall();
-        goto B33;
+        goto B62;
 
     B53:
         if (w8 != 0) goto B32;
@@ -564,11 +564,11 @@ class BoostRecoveryDialog
         _ = ScreenManager.Instance;
         UnresolvedCall();
 
-    B33:
+    B62:
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B37;
+        if (x22 == 0) goto B37;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B37;
         TailCall(Sekai.LiveBoostRecoverConfirmDialog.Initialize);
@@ -643,7 +643,7 @@ class BoostRecoveryDialog
 
     private void OnExecutedJewelBehaviorAPICallBackResponce(APICore<EmptyRequest, SuiteUserCommonResponse> param)
     {
-        // Async MoveNext: 1176 bytes, 75 blocks, 32 conditional branches.
+        // Async MoveNext: 1148 bytes, 73 blocks, 30 conditional branches.
         // Async call: CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Purchase.PurchaseManager.Refund x1
@@ -651,11 +651,11 @@ class BoostRecoveryDialog
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.UI.BoostRecoveryDialog.OnCompleteRecoverBoost x1
-        // Generated implementations: 2, 1188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -779,7 +779,7 @@ class BoostRecoveryDialog
 
     private void SetEnabledPositiveButton(BoostRecoveryDialog.recoverContentSelectTabType tabType)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -793,9 +793,9 @@ class BoostRecoveryDialog
         if (x0 == 0) goto B20;
         LiveBoostRecover.BoostRecoveryMethodItemContent.GetSelectingItemSendDataList(/* … */);
         if (x0 == 0) goto B12;
-        if (w8 == 0) goto B13;
-        if (x21 != 0) goto B17;
-        goto B14;
+        if (w9 == 0) goto B24;
+        if (x20 != 0) goto B28;
+        goto B25;
 
     B9:
         if (x0 == 0) goto B20;
@@ -807,20 +807,20 @@ class BoostRecoveryDialog
     B12:
         goto B18;
 
-    B13:
+    B24:
         UnresolvedCall();
-        if (x21 != 0) goto B17;
+        if (x20 != 0) goto B28;
 
-    B14:
-        if (w9 != 0) goto B16;
+    B25:
+        if (w10 != 0) goto B27;
         UnresolvedCall();
 
-    B16:
+    B27:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B28:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
 
     B18:
@@ -846,7 +846,7 @@ class BoostRecoveryDialog
 
     private void SetUpBoostRecoveryContents()
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -902,10 +902,10 @@ class BoostRecoveryDialog
 
     private void SetUpLiveBoostConsumptionNumberSettingContent()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.LiveBoostRecover.LiveBoostConsumptionNumberSettingContent.Initialize);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

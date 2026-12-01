@@ -110,21 +110,21 @@ class MysekaiPlayerTalkAction
 
     B42:
         UnresolvedCall();
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
 
-    B47:
+    B52:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B28;
         goto B35;
 
-    B51:
+    B54:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -198,7 +198,7 @@ class MysekaiPlayerTalkAction
 
     private static bool ExistsCharacters(int masterTalkMysekaiCharacterTalkTermId)
     {
-        // Generated implementations: 2, 292 bytes total.
+        // Generated implementations: 2, 288 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -235,17 +235,17 @@ class MysekaiPlayerTalkAction
 
     public static UniTask ForceBirthdayPartyTalk(MasterBirthdayParty masterBirthdayParty, int seq)
     {
-        // Async MoveNext: 1508 bytes, 96 blocks, 41 conditional branches.
+        // Async MoveNext: 1472 bytes, 93 blocks, 38 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.MasterDataManager.GetMasterBirthdayScenario x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.PlayAsync x1
-        // Generated implementations: 2, 1520 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1484 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -255,7 +255,7 @@ class MysekaiPlayerTalkAction
 
     public static UniTask ForcePlayTutorialTalk(NPCAvatarPresenter presenter, int tutorialTalkId)
     {
-        // Async MoveNext: 1868 bytes, 115 blocks, 47 conditional branches.
+        // Async MoveNext: 1832 bytes, 112 blocks, 44 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiTutorialCharacterTalk x1
         // Async call: Sekai.Mysekai.Event.ChangeTalkCameraPositionEventData..ctor x1
@@ -267,11 +267,11 @@ class MysekaiPlayerTalkAction
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_HipTransform x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.GetViewTransform x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1880 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1844 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -324,7 +324,7 @@ class MysekaiPlayerTalkAction
 
     private static bool IsCommunicationWhileDoingWait(NPCAvatarPresenter presenter)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -362,12 +362,12 @@ class MysekaiPlayerTalkAction
         if ((w0 & (1UL << 0)) == 0) goto B38;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B77:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -389,35 +389,31 @@ class MysekaiPlayerTalkAction
         if (x0 == 0) goto B46;
         _ = Mysekai.FixtureController.ActionPoints;
         if (x0 == 0) goto B44;
-        if (x9 == 0) goto B24;
+        if (x9 == 0) goto B79;
 
     B22:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B25;
         if (ArmCondition.NE) goto B22;
 
-    B24:
+    B79:
         UnresolvedCall();
-        goto B26;
+        goto B80;
 
     B25:
 
-    B26:
-        CallIndirect(x8);
+    B80:
+        CallIndirect(x9);
         if (x0 == 0) goto B48;
         _ = Mysekai.NPCAvatarPresenter.Position;
         if (x0 == 0) goto B49;
         _ = Mysekai.NPCAvatarPresenter.TalkData;
         if (x0 == 0) goto B47;
-        if (w8 == 0) goto B32;
-        if (w8 != 0) goto B34;
-        goto B33;
-
-    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
-        if (w8 != 0) goto B34;
 
-    B33:
+    B30:
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
     B34:
@@ -476,38 +472,38 @@ class MysekaiPlayerTalkAction
         UnresolvedCall();
 
     B52:
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
 
-    B73:
+    B83:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B76;
+        if (ArmCondition.NE) goto B86;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B39;
         UnresolvedCall();
 
-    B76:
+    B86:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -638,14 +634,14 @@ class MysekaiPlayerTalkAction
     {
         if (x0 == 0) goto B6;
         _ = Mysekai.NPCAvatarPresenter.TalkData;
-        if (x0 == 0) goto B5;
-        if (w8 != 0) goto B4;
+        if (x0 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
-        // cmp w8, #0
+    B8:
+        return Result();
 
-    B5:
+    B9:
         return Result();
 
     B6:
@@ -677,7 +673,7 @@ class MysekaiPlayerTalkAction
 
     public static UniTask OnClickPlayerTalkAction(NPCAvatarPresenter presenter)
     {
-        // Async MoveNext: 6044 bytes, 389 blocks, 149 conditional branches.
+        // Async MoveNext: 6040 bytes, 389 blocks, 149 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_ExistsInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
@@ -702,11 +698,11 @@ class MysekaiPlayerTalkAction
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.SendRoomAfterTalk x2
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_BirthDayLua x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TalkData x3
-        // Generated implementations: 2, 6056 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 6052 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -716,15 +712,15 @@ class MysekaiPlayerTalkAction
 
     private static UniTask PlayAsync(MasterMysekaiCharacterTalk masterMySekaiTalk, FixtureController targetFixture, NPCAvatarPresenter[] characterArray)
     {
-        // Async MoveNext: 4388 bytes, 276 blocks, 118 conditional branches.
+        // Async MoveNext: 4232 bytes, 266 blocks, 110 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x3
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiFixtureCharacter2ds x1
         // Async call: Sekai.Mysekai.FixtureController.get_FixtureId x1
         // Async call: Sekai.Mysekai.FixtureController.get_ViewObject x1
-        // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.<>c__DisplayClass24_0..ctor x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetIKTarget x1
+        // Async call: Sekai.Mysekai.PlayerAvatarPresenter.GetViewTransform x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiTalk.ResetTexts x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine..ctor x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.InitializeInMysekaiAsync x1
@@ -733,12 +729,12 @@ class MysekaiPlayerTalkAction
         // Async call: Sekai.ScreenManager.PushUIScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x3
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
-        // Async call: UnityEngine.Component.get_transform x1
+        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -750,7 +746,7 @@ class MysekaiPlayerTalkAction
 
     private static UniTask PlayAsync(string assetBundleName, string lua, NPCAvatarPresenter[] characterArray)
     {
-        // Async MoveNext: 4112 bytes, 244 blocks, 102 conditional branches.
+        // Async MoveNext: 3980 bytes, 234 blocks, 93 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -759,9 +755,9 @@ class MysekaiPlayerTalkAction
         // Async call: Sekai.Mysekai.GameStateManager.ChangeState x2
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.ChangeAvatarsStatusToTalk x1
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.ChangeIdleState x1
-        // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.<>c__DisplayClass25_0..ctor x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.HideEmoticonAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ResetFacial x1
+        // Async call: Sekai.Mysekai.PlayerAvatarPresenter.GetViewTransform x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiTalk.ResetTexts x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine..ctor x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.InitializeAsync x1
@@ -775,11 +771,11 @@ class MysekaiPlayerTalkAction
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
-        // Async call: UnityEngine.Component.get_transform x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: System.Object..ctor x1
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -791,7 +787,7 @@ class MysekaiPlayerTalkAction
 
     private static UniTask PlayGeneralTalk(NPCAvatarPresenter presenter)
     {
-        // Async MoveNext: 2180 bytes, 151 blocks, 54 conditional branches.
+        // Async MoveNext: 2224 bytes, 150 blocks, 52 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiCharacterTalk x1
@@ -802,8 +798,6 @@ class MysekaiPlayerTalkAction
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.GetAppearCharacters x1
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.PlayAsync x1
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.PublishShowTalkCameraPosition x1
-        // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.SendAlreadyReadTalkAsync x1
-        // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.<>c__DisplayClass19_0..ctor x1
         // Async call: Sekai.Mysekai.MysekaiTalkUtility.IsGeneralTalk x1
         // Async call: Sekai.Mysekai.MysekaiTalkUtility.LotteryGeneralTalkId x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TalkData x4
@@ -811,13 +805,14 @@ class MysekaiPlayerTalkAction
         // Async call: System.Int32.ToString x1
         // Async call: System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
+        // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x1
         // Async call: UnityEngine.Debug.LogError x1
-        // Generated implementations: 3, 2268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2312 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -827,7 +822,7 @@ class MysekaiPlayerTalkAction
 
     private static UniTask PlayPlayingFixtureTalk(NPCAvatarPresenter presenter)
     {
-        // Async MoveNext: 2016 bytes, 147 blocks, 54 conditional branches.
+        // Async MoveNext: 2056 bytes, 145 blocks, 51 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiCharacterTalk x1
@@ -837,23 +832,22 @@ class MysekaiPlayerTalkAction
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.GetAppearCharacters x1
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.PlayAsync x1
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.PublishShowTalkCameraPosition x1
-        // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.SendAlreadyReadTalkAsync x1
         // Async call: Sekai.Mysekai.MysekaiTalkUtility.LotteryGeneralTalkId x1
         // Async call: Sekai.Mysekai.NPCAvatarAITalkData.get_TargetFixture x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeState x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetIKEnabled x2
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetIKTarget x2
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TalkData x1
+        // Async call: Sekai.Mysekai.PlayerAvatarPresenter.GetViewTransform x1
         // Async call: System.Int32.ToString x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.String.Concat x1
-        // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Debug.LogError x1
-        // Generated implementations: 2, 2028 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2068 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -863,7 +857,7 @@ class MysekaiPlayerTalkAction
 
     private static UniTask PlaySetTalk(NPCAvatarPresenter presenter, bool sendReadTalkApi = true)
     {
-        // Async MoveNext: 2272 bytes, 149 blocks, 60 conditional branches.
+        // Async MoveNext: 2292 bytes, 146 blocks, 56 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiCharacterTalk x1
@@ -874,17 +868,16 @@ class MysekaiPlayerTalkAction
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.GetAppearCharacters x1
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.PlayAsync x1
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.PublishShowTalkCameraPosition x1
-        // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.SendAlreadyReadTalkAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarAITalkData.get_TargetFixture x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TalkData x2
         // Async call: System.Int32.ToString x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 2, 2284 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2304 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -894,7 +887,7 @@ class MysekaiPlayerTalkAction
 
     private static UniTask PlaySomeCharacterTalkFixture(NPCAvatarPresenter presenter)
     {
-        // Async MoveNext: 2436 bytes, 157 blocks, 55 conditional branches.
+        // Async MoveNext: 2480 bytes, 155 blocks, 54 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -907,12 +900,12 @@ class MysekaiPlayerTalkAction
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.GetAppearCharacters x1
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.PlayAsync x1
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.PublishShowTalkCameraPosition x1
-        // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.SendAlreadyReadTalkAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarAITalkData.get_TargetFixture x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetIKTarget x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_CurrentSiteType x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_CurrentStateType x3
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TalkData x2
+        // Async call: Sekai.Mysekai.PlayerAvatarPresenter.GetViewTransform x1
         // Async call: Sekai.Mysekai.Timeline.FixtureTimelineDataStore.TryGetNPCFixtureTimelineData x1
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.ChangeLoopFlag x1
         // Async call: Sekai.Mysekai.TweetHUDEvent..ctor x1
@@ -920,13 +913,12 @@ class MysekaiPlayerTalkAction
         // Async call: System.Int32.ToString x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.String.Concat x1
-        // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Debug.LogError x1
-        // Generated implementations: 3, 2492 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2536 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -936,7 +928,7 @@ class MysekaiPlayerTalkAction
 
     private static UniTask PlayTutorialDefaultTalk(NPCAvatarPresenter presenter, bool sendReadTalkApi)
     {
-        // Async MoveNext: 2976 bytes, 207 blocks, 81 conditional branches.
+        // Async MoveNext: 2976 bytes, 201 blocks, 75 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiTutorialCharacterTalk x1
@@ -945,7 +937,6 @@ class MysekaiPlayerTalkAction
         // Async call: Sekai.Mysekai.GameStateManager.ChangeState x2
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.ChangeAvatarsStatusToTalk x1
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.PlayAsync x1
-        // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.SendAlreadyReadTalkAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeState x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.DOLocalRotateAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.GetAIModelForCreateTalk x1
@@ -954,16 +945,16 @@ class MysekaiPlayerTalkAction
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ResetFacial x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_HipTransform x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TalkData x3
+        // Async call: Sekai.Mysekai.PlayerAvatarPresenter.GetViewTransform x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Quaternion.Internal_MakePositive x1
         // Async call: UnityEngine.Quaternion.Internal_ToEulerRad x1
         // Async call: UnityEngine.Transform.get_rotation x1
         // Generated implementations: 2, 2988 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -985,18 +976,18 @@ class MysekaiPlayerTalkAction
         if (x8 == 0) goto B13;
         _ = Mysekai.NPCAvatarPresenter.CurrentState;
         if (x0 == 0) goto B19;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B21;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B21:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w0, #0xa
-        if (ArmCondition.LO) goto B16;
+        if (ArmCondition.LO) goto B23;
         goto B17;
 
     B13:
@@ -1004,20 +995,18 @@ class MysekaiPlayerTalkAction
     B14:
         return Result();
 
-    B15:
-        CallIndirect(x8);
+    B22:
+        CallIndirect(x9);
         // cmp w0, #0xa
         if (ArmCondition.HS) goto B17;
 
-    B16:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+    B23:
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        return Result();
 
     B17:
         // cmp w0, #7
         // ccmp w0, #0x14, #4, ne
-        return Result();
-
-    B18:
         return Result();
 
     B19:
@@ -1068,9 +1057,9 @@ class MysekaiPlayerTalkAction
         UnresolvedCall();
         if (x19 == 0) goto B23;
         _ = Mysekai.NPCAvatarPresenter.TalkData;
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B27;
         _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B27;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = Mysekai.FixtureController.FixtureId;
         if (x23 == 0) goto B23;
@@ -1078,28 +1067,27 @@ class MysekaiPlayerTalkAction
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
         // cmp w0, #0xc
-        if (ArmCondition.NE) goto B18;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B19;
-        goto B21;
+        if (ArmCondition.NE) goto B25;
+        if (w23 != 0) goto B26;
+        goto B27;
 
-    B18:
+    B25:
         _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
         // cmp w0, #0xb
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B21;
+        if (w23 == 0) goto B27;
 
-    B19:
+    B26:
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         _ = Mysekai.FixtureController.ViewObject;
         if (x0 == 0) goto B23;
         _ = UnityEngine.GameObject.transform;
         UnresolvedCall();
 
-    B21:
+    B27:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.Event.ChangeTalkCameraPositionEventData>(/* … */);
-        if (x19 == 0) goto B23;
+        if (x22 == 0) goto B23;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B23:
@@ -1108,7 +1096,7 @@ class MysekaiPlayerTalkAction
 
     private static UniTask SendAlreadyReadTalkAsync(int masterMySekaiTalkId)
     {
-        // Async MoveNext: 1844 bytes, 101 blocks, 41 conditional branches.
+        // Async MoveNext: 1828 bytes, 100 blocks, 41 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.API.NPCTalkFinishReadService..ctor x1
@@ -1120,11 +1108,11 @@ class MysekaiPlayerTalkAction
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Int32.ToString x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 2, 1856 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1840 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1133,48 +1121,51 @@ class MysekaiPlayerTalkAction
 
     private static void SendRoomAfterTalk(NPCAvatarPresenter presenter)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
 
-    B2:
-        if (w8 == 0) goto B6;
+    B29:
+        if ((w8 & (1UL << 0)) == 0) goto B6;
 
     B3:
         return;
 
-    B4:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
 
-    B5:
+    B31:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B27;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B33;
 
     B10:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B35;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B33:
         UnresolvedCall();
-        goto B14;
+        CallIndirect(x9);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B15;
+        goto B27;
 
-    B13:
-
-    B14:
-        CallIndirect(x8);
+    B35:
+        CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
+
+    B15:
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;

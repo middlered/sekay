@@ -5,12 +5,12 @@ class MysekaiSingletonDictionary
 {
     static MysekaiSingletonDictionary()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -19,10 +19,10 @@ class MysekaiSingletonDictionary
     public static void Clear()
     {
         if ((w8 & (1UL << 0)) == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B10;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
     B3:
         if (w8 == 0) goto B11;
@@ -40,11 +40,11 @@ class MysekaiSingletonDictionary
     B8:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B9:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B10:
         UnresolvedCall();

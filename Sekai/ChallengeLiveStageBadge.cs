@@ -25,10 +25,10 @@ class ChallengeLiveStageBadge
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B11;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
         ColorUtility.GetChallengeStageColor(/* … */);
         if (x20 == 0) goto B11;
         CallIndirect(x9);

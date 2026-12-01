@@ -35,12 +35,12 @@ class MatchingRoomHandler
         // cmp w8, #3
         if (ArmCondition.NE) goto B70;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B25;
-        if (x8 == 0) goto B39;
-        if ((w8 & (1UL << 0)) == 0) goto B40;
+        if (ArmCondition.EQ) goto B32;
+        if (x8 == 0) goto B43;
+        if ((w8 & (1UL << 0)) == 0) goto B44;
 
     B8:
-        if (w8 == 0) goto B41;
+        if (w8 == 0) goto B45;
 
     B9:
         if ((w8 & (1UL << 0)) != 0) goto B11;
@@ -57,12 +57,12 @@ class MatchingRoomHandler
 
     B14:
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B32;
-        if (x8 == 0) goto B43;
-        if ((w8 & (1UL << 0)) == 0) goto B44;
+        if (ArmCondition.EQ) goto B25;
+        if (x8 == 0) goto B39;
+        if ((w8 & (1UL << 0)) == 0) goto B40;
 
     B17:
-        if (w8 == 0) goto B45;
+        if (w8 == 0) goto B41;
 
     B18:
         if ((w8 & (1UL << 0)) != 0) goto B20;
@@ -85,29 +85,29 @@ class MatchingRoomHandler
         goto B59;
 
     B25:
-        if (x8 == 0) goto B47;
+        if (x8 == 0) goto B56;
         CallIndirect(x9);
-        if (x19 == 0) goto B47;
+        if (x22 == 0) goto B56;
         if (x9 == 0) goto B31;
 
     B29:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B65;
+        if (ArmCondition.EQ) goto B67;
         if (ArmCondition.NE) goto B29;
 
     B31:
         UnresolvedCall();
-        goto B66;
+        goto B74;
 
     B32:
-        if (x8 == 0) goto B56;
+        if (x8 == 0) goto B47;
         CallIndirect(x9);
-        if (x22 == 0) goto B56;
+        if (x19 == 0) goto B47;
         if (x9 == 0) goto B38;
 
     B36:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B67;
+        if (ArmCondition.EQ) goto B65;
         if (ArmCondition.NE) goto B36;
 
     B38:
@@ -116,29 +116,46 @@ class MatchingRoomHandler
 
     B39:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
 
     B40:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B18;
 
     B41:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+        goto B20;
+
+    B43:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+
+    B44:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B45:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B43:
+    B56:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B44:
-        UnresolvedCall();
-        if (w8 != 0) goto B18;
+    B58:
 
-    B45:
+    B59:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B19;
-        goto B20;
+        if (x8 == 0) goto B55;
+        CallIndirect(x9);
+
+    B55:
+        return;
 
     B47:
         if (x8 == 0) goto B61;
@@ -154,28 +171,11 @@ class MatchingRoomHandler
         UnresolvedCall();
 
     B52:
-        if (w8 != 0) goto B54;
+        if (w8 != 0) goto B73;
         UnresolvedCall();
 
-    B54:
+    B73:
         CP.LogUtility.LogError(/* … */);
-
-    B55:
-        return;
-
-    B56:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B58;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B58:
-
-    B59:
-        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
-        UnresolvedCall();
-        if (x8 == 0) goto B55;
-        CallIndirect(x9);
         return;
 
     B61:
@@ -191,13 +191,13 @@ class MatchingRoomHandler
         if ((w8 & (1UL << 0)) == 0) goto B51;
         goto B52;
 
-    B65:
+    B67:
 
-    B66:
+    B74:
         CallIndirect(x8);
         return;
 
-    B67:
+    B65:
 
     B68:
         CallIndirect(x8);

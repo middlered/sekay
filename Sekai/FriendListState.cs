@@ -64,15 +64,14 @@ class FriendListState
 
     private void OnOpenProfileAsync(int dataIndex)
     {
-        // Async MoveNext: 476 bytes, 29 blocks, 10 conditional branches.
-        // Async call: Sekai.FriendViewData.get_UserId x2
+        // Async MoveNext: 484 bytes, 31 blocks, 13 conditional branches.
         // Async call: Sekai.ScreenLayerFriend.OpenProfileOf x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x2
-        // Generated implementations: 2, 488 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 496 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -112,14 +111,14 @@ class FriendListState
         // cmp w8, #1
         if (ArmCondition.LT) goto B7;
 
-    B10:
+    B11:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<FriendViewData>(/* … */);
         if (x22 == 0) goto B9;
         UnresolvedCall();
         // cmp w21, w8
-        if (ArmCondition.LT) goto B10;
+        if (ArmCondition.LT) goto B11;
 
     B7:
         return;
@@ -183,8 +182,9 @@ class FriendListState
         if (x0 == 0) goto B30;
         UnityEngine.GameObject.SetActive(/* … */);
         FriendListState.RefreshAllData(/* … */);
-        if (x0 == 0) goto B30;
-        _ = FriendList.OnChangeSortType;
+        if (x8 == 0) goto B30;
+        if (x8 == 0) goto B30;
+        if (x8 == 0) goto B30;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         if (x20 == 0) goto B30;
@@ -282,9 +282,6 @@ class FriendListState
         if (x0 == 0) goto B15;
         goto B6;
 
-    B4:
-        // cmp w8, w21
-
     B5:
         if (x0 == 0) goto B15;
 
@@ -301,10 +298,9 @@ class FriendListState
         if (x0 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B15;
-        if (x8 != 0) goto B4;
-
-    B15:
-        UnresolvedCall();
+        if (x8 == 0) goto B15;
+        // cmp w8, w21
+        goto B5;
 
     B16:
         if ((w8 & (1UL << 0)) == 0) goto B33;
@@ -314,31 +310,16 @@ class FriendListState
         if (x20 == 0) goto B31;
         goto B21;
 
-    B20:
-        if (x0 == 0) goto B15;
-
-    B21:
-        // cmp w21, w8
-        if (ArmCondition.GE) goto B32;
+    B67:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B15;
-        if (w8 == 0) goto B20;
-        if (x0 == 0) goto B15;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B15;
-        if (x8 == 0) goto B15;
-        UnresolvedCall();
-        goto B20;
-
-    B28:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B15;
-        if (w8 != 0) goto B56;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B82;
         if (x0 == 0) goto B15;
 
     B31:
         // cmp w21, w8
-        if (ArmCondition.LT) goto B28;
+        if (ArmCondition.LT) goto B67;
 
     B32:
         FriendUtility.FavoriteAsync(/* … */);
@@ -357,6 +338,25 @@ class FriendListState
         if (x20 != 0) goto B40;
         goto B15;
 
+    B69:
+        UnresolvedCall();
+
+    B70:
+        if (x0 == 0) goto B15;
+
+    B21:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B32;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B70;
+        if (x0 == 0) goto B15;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B15;
+        if (x8 != 0) goto B69;
+        goto B15;
+
     B39:
         UnresolvedCall();
         if (x20 == 0) goto B15;
@@ -365,21 +365,22 @@ class FriendListState
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B77;
         UnresolvedCall();
         if (x0 == 0) goto B59;
         UnresolvedCall();
         if (x0 == 0) goto B59;
         UnresolvedCall();
-        if (x0 != 0) goto B63;
+        if (x8 != 0) goto B78;
         goto B15;
 
-    B62:
+    B77:
         UnresolvedCall();
-        if (x0 == 0) goto B15;
+        if (x8 == 0) goto B15;
 
-    B63:
-        _ = FriendList.OnChangeSortType;
+    B78:
+        if (x8 == 0) goto B15;
+        if (x8 == 0) goto B15;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         if (x20 == 0) goto B15;
@@ -390,7 +391,7 @@ class FriendListState
         System.Delegate.Remove(/* … */);
         if (x0 == 0) goto B52;
         // cmp x9, x1
-        if (ArmCondition.NE) goto B60;
+        if (ArmCondition.NE) goto B84;
 
     B52:
         UnresolvedCall();
@@ -402,16 +403,21 @@ class FriendListState
         UnityEngine.GameObject.SetActive(/* … */);
         return;
 
-    B56:
+    B82:
         if (x0 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B15;
+        if (x8 != 0) goto B60;
+
+    B15:
         UnresolvedCall();
 
     B59:
         UnresolvedCall();
 
     B60:
+        UnresolvedCall();
+
+    B84:
         UnresolvedCall();
     }
 
@@ -422,7 +428,7 @@ class FriendListState
 
     private static List<FriendViewData> Sort(List<FriendViewData> data, FriendListState.SortType sortType, SortOrderBy orderType)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

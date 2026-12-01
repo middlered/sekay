@@ -23,10 +23,10 @@ class PlayerFixtureTimelineView
 
     private void Awake()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -89,43 +89,43 @@ class PlayerFixtureTimelineView
         // cmp x8, x1
         if (ArmCondition.NE) goto B186;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
-        if (w8 == 0) goto B9;
-        if (x21 != 0) goto B13;
-        goto B10;
+        if (w8 == 0) goto B224;
+        if (x1 != 0) goto B227;
+        goto B225;
 
-    B9:
+    B224:
         UnresolvedCall();
-        if (x21 != 0) goto B13;
+        if (x1 != 0) goto B227;
 
-    B10:
-        if (w9 != 0) goto B12;
+    B225:
+        if (w9 != 0) goto B226;
         UnresolvedCall();
 
-    B12:
+    B226:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B227:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B16;
-        if (x21 != 0) goto B20;
-        goto B17;
+        if (w8 == 0) goto B229;
+        if (x1 != 0) goto B232;
+        goto B230;
 
-    B16:
+    B229:
         UnresolvedCall();
-        if (x21 != 0) goto B20;
+        if (x1 != 0) goto B232;
 
-    B17:
-        if (w9 != 0) goto B19;
+    B230:
+        if (w9 != 0) goto B231;
         UnresolvedCall();
 
-    B19:
+    B231:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B20:
+    B232:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B150;
@@ -258,17 +258,19 @@ class PlayerFixtureTimelineView
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B150;
 
-    B141:
-        if (x9 == 0) goto B145;
+    B233:
+        if (x9 == 0) goto B234;
 
     B143:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B28;
+        if (ArmCondition.EQ) goto B236;
         if (ArmCondition.NE) goto B143;
 
-    B145:
+    B234:
         UnresolvedCall();
-        goto B29;
+        CallIndirect(x9);
+        if (x0 != 0) goto B30;
+        goto B175;
 
     B146:
         UnresolvedCall();
@@ -283,16 +285,16 @@ class PlayerFixtureTimelineView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B141;
+        if (x0 != 0) goto B233;
 
     B150:
         UnresolvedCall();
 
-    B28:
-
-    B29:
-        CallIndirect(x8);
+    B236:
+        CallIndirect(x9);
         if (x0 == 0) goto B175;
+
+    B30:
         goto B32;
 
     B31:
@@ -495,73 +497,73 @@ class PlayerFixtureTimelineView
 
     B74:
         UnresolvedCall();
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B217;
-        goto B91;
-        goto B91;
-        goto B217;
-        goto B217;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B217;
-        goto B217;
-        goto B217;
-        goto B217;
-        goto B217;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B217;
-        goto B217;
-        goto B217;
-        goto B217;
-        goto B91;
-        goto B217;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B217;
-        goto B91;
-        goto B91;
-        goto B91;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B240;
+        goto B237;
+        goto B237;
+        goto B240;
+        goto B240;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B240;
+        goto B240;
+        goto B240;
+        goto B240;
+        goto B240;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B240;
+        goto B240;
+        goto B240;
+        goto B240;
+        goto B237;
+        goto B240;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B237;
+        goto B240;
+        goto B237;
+        goto B237;
+        goto B237;
 
-    B91:
+    B237:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B213;
+        if (ArmCondition.NE) goto B239;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B56;
         goto B63;
 
-    B213:
+    B239:
         UnresolvedCall();
         goto B222;
-        goto B217;
-        goto B217;
-        goto B217;
+        goto B240;
+        goto B240;
+        goto B240;
 
-    B217:
+    B240:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B221;
+        if (ArmCondition.NE) goto B242;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B125;
         goto B132;
 
-    B221:
+    B242:
         UnresolvedCall();
 
     B222:
@@ -615,24 +617,24 @@ class PlayerFixtureTimelineView
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
         if (x0 == 0) goto B32;
         CallIndirect(x9);
-        if (w8 == 0) goto B17;
-        if (x22 != 0) goto B21;
-        goto B18;
+        if (w9 == 0) goto B35;
+        if (x21 != 0) goto B39;
+        goto B36;
 
-    B17:
+    B35:
         UnresolvedCall();
-        if (x22 != 0) goto B21;
+        if (x21 != 0) goto B39;
 
-    B18:
-        if (w9 != 0) goto B20;
+    B36:
+        if (w10 != 0) goto B38;
         UnresolvedCall();
 
-    B20:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B39:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B23;
         UnresolvedCall();
@@ -719,24 +721,24 @@ class PlayerFixtureTimelineView
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
         if (x0 == 0) goto B93;
         CallIndirect(x9);
-        if (w8 == 0) goto B17;
-        if (x22 != 0) goto B35;
-        goto B18;
+        if (w9 == 0) goto B107;
+        if (x21 != 0) goto B111;
+        goto B108;
 
-    B17:
+    B107:
         UnresolvedCall();
-        if (x22 != 0) goto B35;
+        if (x21 != 0) goto B111;
 
-    B18:
-        if (w9 != 0) goto B20;
+    B108:
+        if (w10 != 0) goto B110;
         UnresolvedCall();
 
-    B20:
+    B110:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B35:
+    B111:
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B23;
         UnresolvedCall();
@@ -793,21 +795,21 @@ class PlayerFixtureTimelineView
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B93;
-        if (x9 == 0) goto B53;
+        if (x9 == 0) goto B113;
 
     B51:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B54;
         if (ArmCondition.NE) goto B51;
 
-    B53:
+    B113:
         UnresolvedCall();
-        goto B55;
+        goto B114;
 
     B54:
 
-    B55:
-        CallIndirect(x8);
+    B114:
+        CallIndirect(x9);
 
     B56:
         if (x21 == 0) goto B89;
@@ -827,7 +829,7 @@ class PlayerFixtureTimelineView
     B63:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B80;
-        if (x21 == 0) goto B91;
+        if (x21 == 0) goto B90;
         if (x9 == 0) goto B69;
 
     B67:
@@ -859,7 +861,7 @@ class PlayerFixtureTimelineView
 
     B78:
         CallIndirect(x8);
-        if (x22 == 0) goto B90;
+        if (x22 == 0) goto B91;
         UnityEngine.Playables.PlayableDirector.SetGenericBinding(/* … */);
         goto B56;
 
@@ -911,22 +913,22 @@ class PlayerFixtureTimelineView
 
     B94:
         UnresolvedCall();
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
 
-    B100:
+    B115:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B104;
+        if (ArmCondition.NE) goto B117;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B81;
         goto B88;
 
-    B104:
+    B117:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1058,20 +1060,20 @@ class PlayerFixtureTimelineView
     B21:
         if (x20 == 0) goto B44;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B61;
         UnresolvedCall();
 
-    B23:
-        if (x21 != 0) goto B29;
-        if (w9 != 0) goto B28;
+    B61:
+        if (x1 != 0) goto B63;
+        if (w9 != 0) goto B62;
         UnresolvedCall();
 
-    B28:
+    B62:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B29:
+    B63:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B35;
         if (x20 == 0) goto B42;
@@ -1181,16 +1183,18 @@ class PlayerFixtureTimelineView
         if (x20 == 0) goto B118;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (x0 == 0) goto B118;
-        if (x9 == 0) goto B20;
+        if (x9 == 0) goto B146;
 
     B18:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B28;
+        if (ArmCondition.EQ) goto B148;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B146:
         UnresolvedCall();
-        goto B29;
+        CallIndirect(x9);
+        if (x0 != 0) goto B30;
+        goto B112;
 
     B21:
         UnresolvedCall();
@@ -1213,11 +1217,11 @@ class PlayerFixtureTimelineView
         CP.LogUtility.LogError(/* … */);
         goto B142;
 
-    B28:
-
-    B29:
-        CallIndirect(x8);
+    B148:
+        CallIndirect(x9);
         if (x0 == 0) goto B112;
+
+    B30:
         goto B32;
 
     B31:
@@ -1259,21 +1263,21 @@ class PlayerFixtureTimelineView
         if (x0 == 0) goto B114;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B115;
-        if (x9 == 0) goto B52;
+        if (x9 == 0) goto B150;
 
     B50:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B53;
         if (ArmCondition.NE) goto B50;
 
-    B52:
+    B150:
         UnresolvedCall();
-        goto B54;
+        goto B151;
 
     B53:
 
-    B54:
-        CallIndirect(x8);
+    B151:
+        CallIndirect(x9);
         if (x0 != 0) goto B57;
 
     B55:
@@ -1300,7 +1304,7 @@ class PlayerFixtureTimelineView
     B63:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B83;
-        if (x20 == 0) goto B95;
+        if (x20 == 0) goto B96;
         if (x9 == 0) goto B69;
 
     B67:
@@ -1316,7 +1320,7 @@ class PlayerFixtureTimelineView
 
     B71:
         CallIndirect(x8);
-        if (x0 == 0) goto B96;
+        if (x0 == 0) goto B95;
         if (x8 == 0) goto B74;
         // cmp w12, w11
         if (ArmCondition.HS) goto B76;
@@ -1508,17 +1512,17 @@ class PlayerFixtureTimelineView
     B6:
         _ = UnityEngine.Component.gameObject;
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B11;
 
     B7:
         return;
 
-    B8:
+    B11:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B13;
         TailCall(UnityEngine.Object.Destroy);
 
-    B10:
+    B13:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
@@ -1613,20 +1617,20 @@ class PlayerFixtureTimelineView
     B16:
         if (x20 == 0) goto B33;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B54;
         UnresolvedCall();
 
-    B18:
-        if (x21 != 0) goto B24;
-        if (w9 != 0) goto B23;
+    B54:
+        if (x1 != 0) goto B56;
+        if (w9 != 0) goto B55;
         UnresolvedCall();
 
-    B23:
+    B55:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B24:
+    B56:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B32;
         _ = UnityEngine.Component.gameObject;
@@ -1702,22 +1706,24 @@ class PlayerFixtureTimelineView
         if (x20 == 0) goto B60;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B60;
-        if (x9 == 0) goto B22;
+        if (x9 == 0) goto B76;
 
     B20:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.EQ) goto B78;
         if (ArmCondition.NE) goto B20;
 
-    B22:
+    B76:
         UnresolvedCall();
-        goto B24;
+        CallIndirect(x9);
+        if (x0 != 0) goto B25;
+        goto B57;
 
-    B23:
-
-    B24:
-        CallIndirect(x8);
+    B78:
+        CallIndirect(x9);
         if (x0 == 0) goto B57;
+
+    B25:
         goto B27;
 
     B26:
@@ -1938,7 +1944,7 @@ class PlayerFixtureTimelineView
 
     public UniTask<bool> WaitPlayEndForPlayer(CancellationToken ct)
     {
-        // Async MoveNext: 1424 bytes, 81 blocks, 33 conditional branches.
+        // Async MoveNext: 1368 bytes, 78 blocks, 30 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Exception..ctor x1
@@ -1946,17 +1952,17 @@ class PlayerFixtureTimelineView
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Playables.PlayableDirector.Pause x1
-        // Generated implementations: 3, 1804 bytes total.
+        // Generated implementations: 3, 1748 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

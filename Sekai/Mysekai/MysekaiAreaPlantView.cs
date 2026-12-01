@@ -15,15 +15,15 @@ class MysekaiAreaPlantView
 
     public override UniTask ChangeAfterObject()
     {
-        // Async MoveNext: 616 bytes, 41 blocks, 17 conditional branches.
+        // Async MoveNext: 608 bytes, 41 blocks, 16 conditional branches.
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Inequality x2
         // Async call: UnityEngine.ParticleSystem.Stop x2
-        // Generated implementations: 2, 628 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 620 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -157,11 +157,11 @@ class MysekaiAreaPlantView
 
     public override void Setup(MysekaiUniqueID uid, bool isRareFixture, Action<ICollisionObject> onPlayerCollisionEnterFunction, Action<ICollisionObject> onPlayerCollisionExitFunction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B24:
         Mysekai.HarvestBaseView.Setup(/* … */);
         if (x0 == 0) goto B20;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -181,16 +181,16 @@ class MysekaiAreaPlantView
         if (x21 == 0) goto B20;
         _ = UnityEngine.Renderer.material;
         UnresolvedCall();
-        if (w20 == 0) goto B11;
+        if (w20 == 0) goto B25;
         Mysekai.MysekaiMaterialExtension.SetRareType(/* … */);
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B15;
 
-    B11:
-        if (w8 == 0) goto B17;
+    B25:
+        if (w9 == 0) goto B28;
 
-    B12:
+    B26:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B5;
         goto B18;
@@ -198,14 +198,14 @@ class MysekaiAreaPlantView
     B14:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B25;
 
     B15:
         if (x0 == 0) goto B20;
         UnityEngine.ParticleSystem.Play(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B26;
 
-    B17:
+    B28:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B5;

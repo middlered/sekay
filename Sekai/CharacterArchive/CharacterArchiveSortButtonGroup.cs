@@ -75,19 +75,19 @@ class CharacterArchiveSortButtonGroup
 
     private void OnClickOrder(SortOrderBy sortOrderBy)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     private void OnCloseSortDropdown(int selectedIndex)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -108,12 +108,34 @@ class CharacterArchiveSortButtonGroup
 
     public void UpdateDisplay(SortFilterDisplayStatus displayStatus)
     {
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
         if (x0 == 0) goto B21;
         UIPartsFilterButton.SetDisplayEnableFilter(/* … */);
         if (x0 == 0) goto B21;
         UIPartsFilterButton.Show(/* … */);
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B4;
+
+    B24:
+        if (x21 == 0) goto B21;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B21;
+        UnityEngine.GameObject.SetActive(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
+
+    B26:
+        if (x0 == 0) goto B21;
+        UIPartsSortOrder.SetSortOrder(/* … */);
+        if (x0 == 0) goto B21;
+        TailCall(Sekai.UIPartsSortOrder.Show);
+
+    B27:
+        if (x0 == 0) goto B21;
+        UIPartsFilterButton.Hide(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
 
     B4:
         if (x21 == 0) goto B21;
@@ -127,25 +149,8 @@ class CharacterArchiveSortButtonGroup
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B21;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B19;
-
-    B11:
-        if (x0 == 0) goto B21;
-        UIPartsSortOrder.SetSortOrder(/* … */);
-        if (x0 == 0) goto B21;
-        TailCall(Sekai.UIPartsSortOrder.Show);
-
-    B14:
-        if (x0 == 0) goto B21;
-        UIPartsFilterButton.Hide(/* … */);
-        if (w8 != 0) goto B4;
-
-    B16:
-        if (x21 == 0) goto B21;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B21;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B26;
 
     B19:
         if (x0 == 0) goto B21;

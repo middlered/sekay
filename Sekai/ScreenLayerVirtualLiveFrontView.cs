@@ -18,8 +18,8 @@ class ScreenLayerVirtualLiveFrontView
 
     protected void AddEventTrigger(UIBehaviour ui, EventTriggerType triggerType, Action<BaseEventData> action)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -30,9 +30,9 @@ class ScreenLayerVirtualLiveFrontView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<ScreenLayerVirtualLiveFrontView.<>c__DisplayClass98_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B15;
         UnresolvedCall();
         if (x20 == 0) goto B15;
@@ -72,8 +72,8 @@ class ScreenLayerVirtualLiveFrontView
 
     private void Close()
     {
-        // Generated implementations: 3, 296 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 336 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -85,17 +85,17 @@ class ScreenLayerVirtualLiveFrontView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        CallConstructor<ScreenLayerVirtualLiveFrontView.<>c__DisplayClass110_0>(/* … */);
-        if (x19 == 0) goto B9;
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B9;
         UnresolvedCall();
         if (x8 == 0) goto B9;
         UnresolvedCall();
-        if (x0 == 0) goto B6;
+        if (x0 == 0) goto B11;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B6:
+    B11:
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -125,7 +125,7 @@ class ScreenLayerVirtualLiveFrontView
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B6;
-        goto B8;
+        goto B69;
 
     B4:
         UnresolvedCall();
@@ -144,13 +144,13 @@ class ScreenLayerVirtualLiveFrontView
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B69;
 
     B6:
         if (x8 == 0) goto B62;
         if (w8 == 0) goto B39;
 
-    B8:
+    B69:
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
@@ -172,12 +172,12 @@ class ScreenLayerVirtualLiveFrontView
     B16:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B70:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -212,15 +212,15 @@ class ScreenLayerVirtualLiveFrontView
 
     B32:
         if (x0 == 0) goto B62;
-        if (w8 != 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         VirtualLivePenlightSelector.SetVisible(/* … */);
 
     B35:
         if (x0 == 0) goto B62;
-        if (w8 != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B73;
         VirtualLivePenlightSelector.SetVisible(/* … */);
 
-    B38:
+    B73:
         return;
 
     B39:
@@ -243,39 +243,39 @@ class ScreenLayerVirtualLiveFrontView
         if (x0 == 0) goto B62;
         CallIndirect(x9);
         if (x0 == 0) goto B62;
-        if (x9 == 0) goto B51;
+        if (x9 == 0) goto B75;
 
     B49:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B53;
+        if (ArmCondition.EQ) goto B76;
         if (ArmCondition.NE) goto B49;
 
-    B51:
+    B75:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B54;
+        CallIndirect(x9);
+        if (x0 != 0) goto B77;
         goto B32;
 
-    B53:
-        CallIndirect(x8);
+    B76:
+        CallIndirect(x9);
         if (x0 == 0) goto B32;
 
-    B54:
-        if (x9 == 0) goto B58;
+    B77:
+        if (x9 == 0) goto B78;
 
     B56:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B59;
         if (ArmCondition.NE) goto B56;
 
-    B58:
+    B78:
         UnresolvedCall();
-        goto B60;
+        goto B79;
 
     B59:
 
-    B60:
-        CallIndirect(x8);
+    B79:
+        CallIndirect(x9);
         goto B32;
 
     B61:
@@ -292,7 +292,7 @@ class ScreenLayerVirtualLiveFrontView
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B25;
+        if (x20 == 0) goto B25;
         UnresolvedCall();
 
     B67:
@@ -388,24 +388,24 @@ class ScreenLayerVirtualLiveFrontView
 
     private VirtualLiveAvatarMotionDialCell GetTouchAvatarMotionCell(Vector2 pointerPos)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B50;
+        if (w9 == 0) goto B51;
 
-    B2:
+    B49:
         UIUtility.GetBelongedCanvas(/* … */);
         if (x0 != 0) goto B6;
         goto B47;
 
-    B4:
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B49;
 
-    B5:
+    B51:
         UnresolvedCall();
         UIUtility.GetBelongedCanvas(/* … */);
         if (x0 == 0) goto B47;
@@ -435,14 +435,14 @@ class ScreenLayerVirtualLiveFrontView
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B47;
         UnityEngine.Transform.InverseTransformPoint(/* … */);
-        if (w8 == 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B54;
         if (w8 == 0) goto B19;
 
     B16:
-        if (x20 != 0) goto B20;
+        if (x20 != 0) goto B55;
         goto B47;
 
-    B18:
+    B54:
         UnresolvedCall();
         if (w8 != 0) goto B16;
 
@@ -450,14 +450,16 @@ class ScreenLayerVirtualLiveFrontView
         UnresolvedCall();
         if (x20 == 0) goto B47;
 
-    B20:
+    B55:
         VirtualLiveAvatarMotionLiveSelector.IsInDragArea(/* … */);
-        if (w8 == 0) goto B45;
-        if (w8 != 0) goto B23;
-        UnresolvedCall();
+        if (w0 == 0) goto B44;
+        if ((w8 & (1UL << 0)) == 0) goto B61;
+        if ((w8 & (1UL << 0)) == 0) goto B62;
 
-    B23:
-        if (w8 != 0) goto B25;
+    B58:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+
+    B24:
         UnresolvedCall();
 
     B25:
@@ -466,7 +468,7 @@ class ScreenLayerVirtualLiveFrontView
 
     B27:
         // fcmp s1, s2
-        if (ArmCondition.MI) goto B31;
+        if (ArmCondition.MI) goto B59;
         // fcmp s0, s1
         // fcmp s0, s2
         if (w8 != 0) goto B30;
@@ -475,8 +477,8 @@ class ScreenLayerVirtualLiveFrontView
     B30:
         UnresolvedCall();
 
-    B31:
-        // fcmp s11, #0.0
+    B59:
+        // fcmp s13, #0.0
         if (x0 == 0) goto B47;
         _ = VirtualLiveAvatarMotionLiveSelector.ListViewItems;
         if (x0 == 0) goto B47;
@@ -496,6 +498,15 @@ class ScreenLayerVirtualLiveFrontView
         // fcmp s0, s9
         if (ArmCondition.MI) goto B35;
         goto B44;
+
+    B61:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B58;
+
+    B62:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        goto B25;
 
     B40:
         if (x0 == 0) goto B47;
@@ -521,22 +532,22 @@ class ScreenLayerVirtualLiveFrontView
 
     private VirtualLivePenlightColorDialCell GetTouchPenlightCell(Vector2 pointerPos, bool isLeft)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #0
+    B35:
+        // cmp w1, #0
         ScreenLayerVirtualLiveFrontView.GetDragVectorPenlight(/* … */);
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
         if (w8 == 0) goto B7;
 
     B4:
-        if (x19 != 0) goto B8;
+        if (x19 != 0) goto B38;
         goto B32;
 
-    B6:
+    B37:
         UnresolvedCall();
         if (w8 != 0) goto B4;
 
@@ -544,14 +555,16 @@ class ScreenLayerVirtualLiveFrontView
         UnresolvedCall();
         if (x19 == 0) goto B32;
 
-    B8:
+    B38:
         VirtualLivePenlightSelector.IsInDragArea(/* … */);
-        if (w8 == 0) goto B30;
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
+        if (w0 == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B43;
+        if ((w8 & (1UL << 0)) == 0) goto B44;
 
-    B11:
-        if (w8 != 0) goto B13;
+    B41:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B12:
         UnresolvedCall();
 
     B13:
@@ -560,7 +573,7 @@ class ScreenLayerVirtualLiveFrontView
 
     B15:
         // fcmp s1, s2
-        if (ArmCondition.MI) goto B19;
+        if (ArmCondition.MI) goto B42;
         // fcmp s0, s1
         // fcmp s0, s2
         if (w8 != 0) goto B18;
@@ -569,8 +582,8 @@ class ScreenLayerVirtualLiveFrontView
     B18:
         UnresolvedCall();
 
-    B19:
-        // fcmp s11, #0.0
+    B42:
+        // fcmp s13, #0.0
         _ = VirtualLivePenlightSelector.ListViewItems;
         if (x0 == 0) goto B32;
         // cmp w8, #1
@@ -605,6 +618,15 @@ class ScreenLayerVirtualLiveFrontView
     B30:
         return Result();
 
+    B43:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+
+    B44:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        goto B13;
+
     B31:
         // cmp x9, x8
         goto B30;
@@ -615,8 +637,8 @@ class ScreenLayerVirtualLiveFrontView
 
     private void InitPenlightSelector(bool isLeft)
     {
-        // Generated implementations: 21, 4468 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 21, 3988 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -645,17 +667,17 @@ class ScreenLayerVirtualLiveFrontView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B45:
         UnresolvedCall();
-        CallConstructor<ScreenLayerVirtualLiveFrontView.<>c__DisplayClass97_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B43;
         UnresolvedCall();
-        // cmp w21, #0
+        // cmp w20, #0
         UnresolvedCall();
         if (x8 == 0) goto B43;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x21 == 0) goto B43;
+        if (x20 == 0) goto B43;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
@@ -671,36 +693,25 @@ class ScreenLayerVirtualLiveFrontView
 
     B11:
         // cmp w11, w12
-        if (ArmCondition.LO) goto B15;
+        if (ArmCondition.LO) goto B49;
 
     B12:
         // cmp x9, x10
-        if (ArmCondition.NE) goto B15;
-        goto B15;
+        if (ArmCondition.NE) goto B49;
+        goto B49;
 
     B14:
 
-    B15:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
-        if (w23 == 0) goto B17;
+        // cmp w26, #0
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         ScreenLayerVirtualLiveFrontView.AddEventTrigger(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         ScreenLayerVirtualLiveFrontView.AddEventTrigger(/* … */);
         UnresolvedCall();
-        goto B18;
-
-    B17:
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        ScreenLayerVirtualLiveFrontView.AddEventTrigger(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        ScreenLayerVirtualLiveFrontView.AddEventTrigger(/* … */);
-        UnresolvedCall();
-
-    B18:
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         ScreenLayerVirtualLiveFrontView.AddEventTrigger(/* … */);
         // cmp w8, #0
@@ -782,7 +793,7 @@ class ScreenLayerVirtualLiveFrontView
 
     B41:
         // cmp w11, w12
-        if (ArmCondition.LO) goto B15;
+        if (ArmCondition.LO) goto B49;
         goto B12;
 
     B43:
@@ -871,16 +882,15 @@ class ScreenLayerVirtualLiveFrontView
         CallIndirect(x9);
         if (x0 == 0) goto B24;
         UnresolvedCall();
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (x20 == 0) goto B24;
         CallIndirect(x9);
         if (x0 == 0) goto B24;
         UI.CustomButton.SetActive(/* … */);
         if (x0 == 0) goto B24;
         UnresolvedCall();
-        _ = UnityEngine.Component.transform;
-        if (x0 != 0) goto B18;
-        goto B24;
+        goto B28;
 
     B14:
         if (x20 == 0) goto B24;
@@ -890,10 +900,10 @@ class ScreenLayerVirtualLiveFrontView
         // cmp w22, #0
         if (x0 == 0) goto B24;
         UI.CustomButton.SetActive(/* … */);
+
+    B28:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B24;
-
-    B18:
         UnityEngine.Transform.GetSiblingIndex(/* … */);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B24;
@@ -903,8 +913,8 @@ class ScreenLayerVirtualLiveFrontView
         if (x21 == 0) goto B24;
         CallIndirect(x8);
         ScreenLayerVirtualLiveFrontView.Close(/* … */);
-        if (w8 != 0) goto B22;
-        if (w8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
 
     B22:
         return;
@@ -973,8 +983,8 @@ class ScreenLayerVirtualLiveFrontView
 
     private void OnDestroy()
     {
-        // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 56 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -988,9 +998,9 @@ class ScreenLayerVirtualLiveFrontView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B33:
         UnresolvedCall();
-        CallConstructor<ScreenLayerVirtualLiveFrontView.<>c__DisplayClass133_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B32;
         if (x8 == 0) goto B32;
         if (x8 == 0) goto B13;
@@ -1023,12 +1033,12 @@ class ScreenLayerVirtualLiveFrontView
     B16:
 
     B17:
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -1075,7 +1085,8 @@ class ScreenLayerVirtualLiveFrontView
 
     B2:
         if (x8 == 0) goto B42;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         ScreenLayerVirtualLiveFrontView.GetTouchAvatarMotionCell(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
@@ -1221,11 +1232,11 @@ class ScreenLayerVirtualLiveFrontView
     B10:
         if (x0 == 0) goto B17;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B13:
-        if (x20 == 0) goto B17;
+    B20:
+        if (x0 == 0) goto B17;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B17;
         UI.CustomButton.ResetScale(/* … */);
@@ -1253,9 +1264,10 @@ class ScreenLayerVirtualLiveFrontView
         if (x22 == 0) goto B69;
         _ = VirtualLivePenlightSelector.CurrentUnitSelector;
         if (x0 == 0) goto B69;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         VirtualLivePenlightSelector.IsInDragAreaUnitListButton(/* … */);
         if (w0 == 0) goto B9;
+        // cmp w23, #0
         if (x0 == 0) goto B69;
         VirtualLivePenlightSelector.OpenUnitSelector(/* … */);
         CP.NativePlugin.Haptic.Light(/* … */);
@@ -1264,14 +1276,7 @@ class ScreenLayerVirtualLiveFrontView
     B9:
         _ = VirtualLivePenlightSelector.CurrentUnitSelector;
         if (x0 == 0) goto B69;
-        if (w8 == 0) goto B13;
-
-    B11:
-
-    B12:
-        return Result();
-
-    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B79;
         ScreenLayerVirtualLiveFrontView.GetTouchPenlightCell(/* … */);
         VirtualLivePenlightSelector.IsInDragAreaOffButton(/* … */);
         // cmn w25, #1
@@ -1301,10 +1306,10 @@ class ScreenLayerVirtualLiveFrontView
 
     B23:
         if (w24 == 0) goto B28;
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B73;
         UnresolvedCall();
 
-    B26:
+    B73:
         VirtualLivePenlightSelector.SetColor(/* … */);
         if (x0 == 0) goto B69;
         UI.CustomButton.ScalePointerDown(/* … */);
@@ -1313,18 +1318,18 @@ class ScreenLayerVirtualLiveFrontView
     B28:
         if (x0 == 0) goto B69;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
 
-    B31:
-        if (x24 == 0) goto B69;
+    B76:
+        if (x0 == 0) goto B69;
         UnityEngine.Transform.set_localScale(/* … */);
         if (w8 != 0) goto B40;
 
     B33:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B79;
         goto B41;
 
     B35:
@@ -1346,12 +1351,17 @@ class ScreenLayerVirtualLiveFrontView
 
     B40:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B79;
 
     B41:
         if (x20 == 0) goto B69;
         // cmp w8, w9
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.NE) goto B43;
+
+    B79:
+        goto B12;
+
+    B43:
         // cmp w23, #0
         _ = VirtualLivePenlightColorDialCell.Color;
         if (x24 == 0) goto B69;
@@ -1385,7 +1395,7 @@ class ScreenLayerVirtualLiveFrontView
         if (x0 == 0) goto B69;
         UI.CustomButton.ScalePointerDown(/* … */);
         CallIndirect(x9);
-        if (w8 != 0) goto B67;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         _ = VirtualLivePenlightColorDialCell.Color;
         if (x25 == 0) goto B69;
         CallIndirect(x9);
@@ -1415,7 +1425,9 @@ class ScreenLayerVirtualLiveFrontView
         if (x0 == 0) goto B69;
         SoundManager.PlaySEOneShot(/* … */);
         CP.NativePlugin.Haptic.Light(/* … */);
-        goto B12;
+
+    B12:
+        return Result();
 
     B69:
         UnresolvedCall();
@@ -1437,7 +1449,7 @@ class ScreenLayerVirtualLiveFrontView
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 14, 2080 bytes total.
+        // Generated implementations: 14, 2088 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1491,16 +1503,16 @@ class ScreenLayerVirtualLiveFrontView
     B9:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B24;
-        goto B12;
+        goto B48;
 
     B11:
         // cmp x9, x8
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B24;
 
-    B12:
+    B48:
         UnresolvedCall();
-        CallConstructor<ScreenLayerVirtualLiveFrontView.<>c__DisplayClass95_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
@@ -1637,14 +1649,14 @@ class ScreenLayerVirtualLiveFrontView
 
     public void OnPointerDownAction()
     {
-        if (x8 == 0) goto B4;
-        if (w8 == 0) goto B3;
+        if (x8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         return;
 
-    B3:
+    B8:
         TailCall(Sekai.ScreenLayerVirtualLiveFrontView.OnClickAction);
 
-    B4:
+    B9:
         UnresolvedCall();
     }
 
@@ -1660,7 +1672,8 @@ class ScreenLayerVirtualLiveFrontView
         if (x20 == 0) goto B18;
         _ = VirtualLivePenlightSelector.CurrentUnitSelector;
         if (x0 == 0) goto B18;
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         // cmp w22, #0
         if (w8 != 0) goto B7;
         UnresolvedCall();
@@ -1701,17 +1714,17 @@ class ScreenLayerVirtualLiveFrontView
 
     public void OnRejectedItem()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.VirtualLiveItemSelector.OnRejectedItem);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void Open()
     {
-        // Generated implementations: 3, 168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1723,19 +1736,19 @@ class ScreenLayerVirtualLiveFrontView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScreenLayerVirtualLiveFrontView.<>c__DisplayClass109_0>(/* … */);
-        if (x19 == 0) goto B10;
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B10;
         UnresolvedCall();
         if (x8 == 0) goto B10;
         CallIndirect(x9);
         if (x8 == 0) goto B10;
         UnresolvedCall();
-        if (x0 == 0) goto B7;
+        if (x0 == 0) goto B12;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B7:
+    B12:
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -1789,10 +1802,10 @@ class ScreenLayerVirtualLiveFrontView
     private void PenlightSelectorOpenUnitSelector(PointerEventData eventData, bool isLeft)
     {
         // cmp w2, #0
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.VirtualLivePenlightSelector.OpenUnitSelector);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1819,7 +1832,8 @@ class ScreenLayerVirtualLiveFrontView
         UnityEngine.Behaviour.set_enabled(/* … */);
         if ((w20 & (1UL << 0)) != 0) goto B5;
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         TailJumpIndirect(x2);
 
     B5:
@@ -1835,7 +1849,8 @@ class ScreenLayerVirtualLiveFrontView
         UnityEngine.Behaviour.set_enabled(/* … */);
         if ((w20 & (1UL << 0)) != 0) goto B5;
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         TailJumpIndirect(x2);
 
     B5:
@@ -1851,7 +1866,8 @@ class ScreenLayerVirtualLiveFrontView
         UnityEngine.Behaviour.set_enabled(/* … */);
         if ((w20 & (1UL << 0)) != 0) goto B5;
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         TailJumpIndirect(x2);
 
     B5:
@@ -1863,8 +1879,8 @@ class ScreenLayerVirtualLiveFrontView
 
     public void SetActiveTimeEventButton(bool isActive, TimeEventType timeEventType, string textAssetName = "", bool withoutActionButton = false)
     {
-        // Generated implementations: 2, 80 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 76 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1874,9 +1890,9 @@ class ScreenLayerVirtualLiveFrontView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnresolvedCall();
-        CallConstructor<ScreenLayerVirtualLiveFrontView.<>c__DisplayClass129_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B31;
         UnresolvedCall();
         if ((w22 & (1UL << 0)) != 0) goto B6;
@@ -1950,8 +1966,8 @@ class ScreenLayerVirtualLiveFrontView
 
     private void SetMultiPenlightMode(bool isMulti, bool isLeft)
     {
-        // Generated implementations: 2, 228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 224 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1963,9 +1979,9 @@ class ScreenLayerVirtualLiveFrontView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B64:
         UnresolvedCall();
-        CallConstructor<ScreenLayerVirtualLiveFrontView.<>c__DisplayClass99_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x25 == 0) goto B63;
         UnresolvedCall();
         // cmp w22, #0
@@ -1975,32 +1991,17 @@ class ScreenLayerVirtualLiveFrontView
         VirtualLivePenlightSelector.SetMultiMode(/* … */);
         if (x0 == 0) goto B63;
         VirtualLivePenlightSelector.SetMultiMode(/* … */);
-        if (w23 == 0) goto B11;
+        if (w23 == 0) goto B67;
         if (x0 == 0) goto B63;
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         VirtualLivePenlightSelector.Close(/* … */);
         // cmp w22, #0
         if (x0 == 0) goto B63;
         UI.CustomButton.SetActive(/* … */);
-        if (x0 != 0) goto B18;
-        goto B63;
 
-    B11:
-        UnresolvedCall();
-        CallConstructor<ScreenLayerVirtualLiveFrontView.<>c__DisplayClass99_1>(/* … */);
-        if (x23 == 0) goto B63;
-        UnresolvedCall();
-        if (x8 == 0) goto B63;
+    B13:
         if (x0 == 0) goto B63;
-        _ = VirtualLivePenlightSelector.CurrentCharacterColorData;
-        if (w8 == 0) goto B22;
-        if (w25 != 0) goto B23;
-        goto B29;
-
-    B17:
-        if (x0 == 0) goto B63;
-
-    B18:
         UI.CustomButton.SetActive(/* … */);
         if (x0 == 0) goto B63;
         UI.CustomButton.SetActive(/* … */);
@@ -2017,42 +2018,62 @@ class ScreenLayerVirtualLiveFrontView
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         goto B48;
 
-    B22:
+    B67:
         UnresolvedCall();
-        if (w25 == 0) goto B29;
+        CallConstructor<System.Object>(/* … */);
+        if (x23 == 0) goto B63;
+        UnresolvedCall();
+        if (x8 == 0) goto B63;
+        if (x0 == 0) goto B63;
+        _ = VirtualLivePenlightSelector.CurrentCharacterColorData;
+        if (w8 == 0) goto B71;
+        if ((w25 & (1UL << 0)) != 0) goto B23;
+        goto B29;
+
+    B71:
+        UnresolvedCall();
+        if ((w25 & (1UL << 0)) == 0) goto B29;
 
     B23:
         if (x8 == 0) goto B63;
         if (x0 == 0) goto B63;
         _ = VirtualLivePenlightSelector.CurrentCharacterColorData;
-        if (w8 == 0) goto B28;
-        if (w25 != 0) goto B38;
-        goto B29;
+        if (w8 == 0) goto B73;
+        if ((w25 & (1UL << 0)) == 0) goto B29;
+        goto B38;
 
-    B28:
+    B73:
         UnresolvedCall();
-        if (w25 != 0) goto B38;
+        if ((w25 & (1UL << 0)) != 0) goto B38;
 
     B29:
         if (x8 == 0) goto B63;
         if (x0 == 0) goto B63;
         _ = VirtualLivePenlightSelector.CurrentCharacterColorData;
-        if (w8 == 0) goto B59;
-        if (w25 == 0) goto B60;
+        if (w8 == 0) goto B77;
+        if ((w25 & (1UL << 0)) == 0) goto B78;
 
     B33:
         if (x8 == 0) goto B63;
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B75;
         UnresolvedCall();
 
-    B36:
+    B75:
         if (x25 == 0) goto B63;
         VirtualLivePenlightSelector.SetColor(/* … */);
+        goto B38;
+
+    B77:
+        UnresolvedCall();
+        if ((w25 & (1UL << 0)) != 0) goto B33;
+
+    B78:
+        if (x8 == 0) goto B63;
+        if (x0 == 0) goto B63;
+        VirtualLivePenlightSelector.SyncColorData(/* … */);
 
     B38:
         if (x8 == 0) goto B63;
-
-    B39:
         if (x0 == 0) goto B63;
         VirtualLivePenlightSelector.Close(/* … */);
         // cmp w22, #0
@@ -2079,7 +2100,8 @@ class ScreenLayerVirtualLiveFrontView
     B48:
         DG.Tweening.TweenSettingsExtensions.SetDelay<object>(/* … */);
         if (x22 == 0) goto B63;
-        if (w8 == 0) goto B58;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B58;
         if (x0 == 0) goto B63;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B63;
@@ -2099,16 +2121,6 @@ class ScreenLayerVirtualLiveFrontView
 
     B58:
         return;
-
-    B59:
-        UnresolvedCall();
-        if (w25 != 0) goto B33;
-
-    B60:
-        if (x8 == 0) goto B63;
-        if (x0 == 0) goto B63;
-        VirtualLivePenlightSelector.SyncColorData(/* … */);
-        if (x8 != 0) goto B39;
 
     B63:
         UnresolvedCall();
@@ -2203,8 +2215,8 @@ class ScreenLayerVirtualLiveFrontView
 
     public virtual void SetupGestureManager(GestureManager gestureManager, Action resetParentGestureMgr)
     {
-        // Generated implementations: 3, 164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 148 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2215,9 +2227,9 @@ class ScreenLayerVirtualLiveFrontView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<ScreenLayerVirtualLiveFrontView.<>c__DisplayClass101_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
@@ -2462,7 +2474,7 @@ class ScreenLayerVirtualLiveFrontView
 
     B6:
         // cmp x21, x8
-        if (ArmCondition.GE) goto B14;
+        if (ArmCondition.GE) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.transform;
@@ -2483,7 +2495,7 @@ class ScreenLayerVirtualLiveFrontView
         // cmp w8, #1
         if (ArmCondition.GE) goto B17;
 
-    B14:
+    B20:
         return Result();
 
     B15:

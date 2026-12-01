@@ -5,16 +5,16 @@ class PartyMatchingOrganizer
 {
     public PartyMatchingOrganizer()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.MultiLive.Base.BaseMatchingOrganizer<object, object>..ctor);
     }
 
     private void CreatePrivateRoom(int eventId, Nullable<int> totalPowerUpperLimit, Nullable<int> totalPowerLowerLimit, LiveRuleType liveRuleType, int roomNumber, int teamId, int multiLiveLobbyId, Action onJoinComplete, Action<ErrorReason> onMatchingFailed)
     {
-        // Generated implementations: 2, 780 bytes total.
+        // Generated implementations: 2, 772 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -58,7 +58,7 @@ class PartyMatchingOrganizer
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x23 == 0) goto B7;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -98,7 +98,7 @@ class PartyMatchingOrganizer
 
     private void JoinPrivateRoom(int roomNumber, int eventId, int teamId, Action onJoinComplete, Action<ErrorReason> onMatchingFailed, Action<PrivateRoomNumberPayload> onJoinCustomRoom)
     {
-        // Generated implementations: 2, 1576 bytes total.
+        // Generated implementations: 2, 1572 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -128,7 +128,7 @@ class PartyMatchingOrganizer
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B5;
+        if (x23 == 0) goto B5;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -177,7 +177,7 @@ class PartyMatchingOrganizer
 
     protected override UniTask PublishReserveRoomRequest(IPrivateRoomCreateRequest request, IReserveRoomHandler resultHandler)
     {
-        // Async MoveNext: 1588 bytes, 94 blocks, 40 conditional branches.
+        // Async MoveNext: 1576 bytes, 93 blocks, 39 conditional branches.
         // Async call: Sekai.CheerfulCarnival.MatchingController.ReserveRoom x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
@@ -185,11 +185,11 @@ class PartyMatchingOrganizer
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1600 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1588 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -28,7 +28,7 @@ class MysekaiLightPass
 
     B2:
         UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B72;
 
     B3:
         UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
@@ -37,10 +37,10 @@ class MysekaiLightPass
         UnresolvedCall();
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B66;
         UnresolvedCall();
 
-    B7:
+    B66:
         Mysekai.Rendering.MysekaiCommandBufferExtension.SetGlobalVectorSafe(/* … */);
         Mysekai.Rendering.MysekaiCommandBufferExtension.SetGlobalColorSafe(/* … */);
         Mysekai.Rendering.MysekaiCommandBufferExtension.SetGlobalColorSafe(/* … */);
@@ -50,57 +50,29 @@ class MysekaiLightPass
         Mysekai.Rendering.MysekaiCommandBufferExtension.SetGlobalColorSafe(/* … */);
         Mysekai.Rendering.MysekaiCommandBufferExtension.SetGlobalColorSafe(/* … */);
         Mysekai.Rendering.MysekaiCommandBufferExtension.SetGlobalFloatSafe(/* … */);
-        if (w8 == 0) goto B13;
-        if (w8 != 0) goto B15;
-        goto B14;
-
-    B10:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B11:
-        UnresolvedCall();
-        UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
-        if (x0 != 0) goto B3;
-
-    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B13:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
-
-    B14:
+    B8:
+        if (w8 != 0) goto B68;
         UnresolvedCall();
 
-    B15:
+    B68:
         Mysekai.Rendering.MysekaiCommandBufferExtension.SetGlobalColorSafe(/* … */);
-        if (w8 == 0) goto B18;
-        if (w8 != 0) goto B20;
-        goto B19;
-
-    B18:
-        UnresolvedCall();
-        if (w8 != 0) goto B20;
-
-    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B20:
+    B16:
+        if (w8 != 0) goto B70;
+        UnresolvedCall();
+
+    B70:
         Mysekai.Rendering.MysekaiCommandBufferExtension.SetGlobalColorSafe(/* … */);
-        if (w8 == 0) goto B23;
-        if (w8 != 0) goto B25;
-        goto B24;
-
-    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
-        if (w8 != 0) goto B25;
 
-    B24:
+    B21:
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
     B25:
@@ -135,6 +107,22 @@ class MysekaiLightPass
     B32:
         UnityEngine.Rendering.CommandBufferPool.Release(/* … */);
         return;
+
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
+        if (x0 != 0) goto B3;
+
+    B72:
+        UnresolvedCall();
         goto B62;
         goto B62;
         goto B62;

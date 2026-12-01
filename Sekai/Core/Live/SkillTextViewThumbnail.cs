@@ -106,7 +106,7 @@ class SkillTextViewThumbnail
     {
         if (x0 == 0) goto B11;
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
     B3:
@@ -119,7 +119,7 @@ class SkillTextViewThumbnail
         if (ArmCondition.HS) goto B12;
         if (x0 == 0) goto B11;
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -154,10 +154,10 @@ class SkillTextViewThumbnail
 
     public void SetFrameColor(Color color)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.SpriteRenderer.set_color);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

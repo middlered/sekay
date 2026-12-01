@@ -71,12 +71,12 @@ class VocalCardExchangeCell
 
     public void Setup(VocalCardExchangeCell.ViewData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B11;
@@ -181,14 +181,15 @@ class VocalCardExchangeCell
         // cmp w8, #1
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B23;
-        goto B19;
+        goto B35;
 
-    B8:
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 != 0) goto B19;
-        goto B23;
+    B18:
+        ExchangeShopExchangeCostParts.Setup(/* … */);
+        if (x8 == 0) goto B23;
 
-    B10:
+    B35:
+        // cmp x21, x9
+        if (ArmCondition.GE) goto B24;
         // cmp x21, x9
         if (ArmCondition.GE) goto B21;
         if (x0 == 0) goto B23;
@@ -205,19 +206,15 @@ class VocalCardExchangeCell
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<ExchangeShopExchangeCostParts.ViewData>(/* … */);
-        if (x22 == 0) goto B23;
-        ExchangeShopExchangeCostParts.Setup(/* … */);
-        if (x8 == 0) goto B23;
-
-    B19:
-        // cmp x21, x9
-        if (ArmCondition.LT) goto B10;
-        goto B24;
+        if (x22 != 0) goto B18;
+        goto B23;
 
     B21:
         if (x0 == 0) goto B23;
         _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B8;
+        if (x0 == 0) goto B23;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 != 0) goto B35;
 
     B23:
         UnresolvedCall();
@@ -267,10 +264,10 @@ class VocalCardExchangeCell
     B6:
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B9:
+    B15:
         UnityEngine.Object.Destroy(/* … */);
 
     B10:

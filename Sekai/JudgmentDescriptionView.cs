@@ -10,61 +10,60 @@ class JudgmentDescriptionView
 
     public void Excute(ValueTuple<NoteResult, NoteResultDescription> judgeInfo)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #0
-        // ccmp w20, #3, #8, ne
-        // ccmp w20, #6, #0, ge
-        if (ArmCondition.GT) goto B28;
+    B30:
+        // cmp w8, #1
+        // ccmp w9, #3, #2, eq
+        if (ArmCondition.HI) goto B28;
         if (x0 == 0) goto B29;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B35;
         if (x0 == 0) goto B29;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x20 == 0) goto B29;
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
         if (x0 == 0) goto B29;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B10:
-        if (x20 == 0) goto B29;
+    B33:
+        if (x0 == 0) goto B29;
         UnityEngine.Transform.set_localScale(/* … */);
 
-    B12:
+    B35:
         // cmp w23, #4
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B40;
         // cmp w23, #2
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B38;
         // cmp w23, #1
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B42;
         if (x0 == 0) goto B29;
         goto B23;
 
-    B17:
+    B38:
         if (x0 == 0) goto B29;
         goto B23;
 
-    B19:
+    B40:
         if (x0 == 0) goto B29;
         goto B23;
 
-    B21:
+    B42:
         if (x0 == 0) goto B29;
 
     B23:
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
         if (x0 == 0) goto B29;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B26:
-        if (x19 == 0) goto B29;
+    B45:
+        if (x0 == 0) goto B29;
         UnityEngine.Transform.set_localScale(/* … */);
 
     B28:
@@ -102,26 +101,26 @@ class JudgmentDescriptionView
     private void Update()
     {
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B6;
+        if (ArmCondition.LE) goto B16;
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B4:
-        if (x19 == 0) goto B11;
+    B14:
+        if (x0 == 0) goto B11;
         TailCall(UnityEngine.Transform.set_localScale);
 
-    B6:
+    B16:
         // fcmp s0, s8
         // fcmp s0, #0.0
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B9:
-        if (x20 == 0) goto B11;
+    B19:
+        if (x0 == 0) goto B11;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.Time.deltaTime;
         return;

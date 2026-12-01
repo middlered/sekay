@@ -123,21 +123,17 @@ class GachaBonusItemReceivableDoubleGauge
 
     private int GetTargetGaugeIndex(float value)
     {
-        if (w8 == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        if (w8 != 0) goto B2;
+        UnresolvedCall();
 
     B2:
         // cmp w8, #0
         // fcmp s1, s0
         return Result();
-
-    B3:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B4:
-        UnresolvedCall();
-        goto B2;
     }
 
     private Tween GetUpdateGaugeValueTween(float startValue, float endValue, float duration)
@@ -205,7 +201,7 @@ class GachaBonusItemReceivableDoubleGauge
 
     private void OnClickSwitch()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -227,7 +223,7 @@ class GachaBonusItemReceivableDoubleGauge
 
     public void Setup(int gachaId, bool isSimplified = false)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -258,20 +254,20 @@ class GachaBonusItemReceivableDoubleGauge
 
     B7:
         MasterDataManager.GetMasterGachaBonusItemReceivableRewardGroups(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B9:
-        if (x23 != 0) goto B13;
-        if (w9 != 0) goto B12;
+    B48:
+        if (x1 != 0) goto B51;
+        if (w9 != 0) goto B50;
         UnresolvedCall();
 
-    B12:
+    B50:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B51:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -292,19 +288,27 @@ class GachaBonusItemReceivableDoubleGauge
         if (ArmCondition.NE) goto B46;
         _ = UnityEngine.RectTransform.rect;
         if (x8 == 0) goto B44;
-        if (w8 == 0) goto B40;
-        if (w8 == 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
+        UnresolvedCall();
 
-    B26:
+    B54:
+        if (w8 != 0) goto B56;
+        UnresolvedCall();
+
+    B56:
         // cmp w8, #0
         // fcmp s0, s1
-        if (w8 == 0) goto B42;
-        if (w8 == 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
+        UnresolvedCall();
+
+    B58:
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
 
     B28:
         // fcmp s0, s1
         // cmp w8, #2
-        if (ArmCondition.NE) goto B36;
+        if (ArmCondition.NE) goto B60;
         GachaBonusItemReceivableDoubleGauge.SetupInnerGauge(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -325,34 +329,18 @@ class GachaBonusItemReceivableDoubleGauge
         if (ArmCondition.LT) goto B33;
         goto B39;
 
-    B36:
+    B60:
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B38;
+        if (w9 != 0) goto B62;
         UnresolvedCall();
 
-    B38:
+    B62:
         UnityEngine.Debug.LogError(/* … */);
 
     B39:
         return;
-
-    B40:
-        UnresolvedCall();
-        if (w8 != 0) goto B26;
-
-    B41:
-        UnresolvedCall();
-        goto B26;
-
-    B42:
-        UnresolvedCall();
-        if (w8 != 0) goto B28;
-
-    B43:
-        UnresolvedCall();
-        goto B28;
 
     B44:
         UnresolvedCall();
@@ -366,7 +354,7 @@ class GachaBonusItemReceivableDoubleGauge
 
     public void SetupAnimation(int gachaId, int spinCount, float delay, bool isOnce)
     {
-        // Generated implementations: 2, 352 bytes total.
+        // Generated implementations: 2, 360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -391,7 +379,8 @@ class GachaBonusItemReceivableDoubleGauge
         if (x21 == 0) goto B50;
         UnresolvedCall();
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B6:
@@ -402,11 +391,11 @@ class GachaBonusItemReceivableDoubleGauge
         UnresolvedCall();
         if (x8 == 0) goto B21;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B55;
         UnresolvedCall();
 
-    B10:
-        if (x23 == 0) goto B50;
+    B55:
+        if (x0 == 0) goto B50;
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B27;
         UnresolvedCall();
@@ -420,17 +409,37 @@ class GachaBonusItemReceivableDoubleGauge
         if (x19 == 0) goto B50;
         UnresolvedCall();
         GachaBonusItemReceivableDoubleGauge.UpdateGaugeView(/* … */);
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B57;
         UnresolvedCall();
 
-    B18:
+    B57:
         DG.Tweening.DOTween.Sequence(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B29;
-        if (w8 == 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
+        UnresolvedCall();
 
-    B20:
-        goto B31;
+    B59:
+        if (w9 != 0) goto B61;
+        UnresolvedCall();
+
+    B61:
+        // cmp w9, #0
+        // fcmp s1, s0
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        // cmp w8, #0
+        // fcmp s1, s0
+        // cmp w24, w25
+        if (ArmCondition.NE) goto B37;
+        GachaBonusItemReceivableDoubleGauge.GetUpdateGaugeValueTween(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        goto B44;
 
     B21:
         if (x19 == 0) goto B50;
@@ -449,33 +458,6 @@ class GachaBonusItemReceivableDoubleGauge
         UnresolvedCall();
         GachaBonusItemReceivableDoubleGauge.UpdateGaugeView(/* … */);
         goto B49;
-
-    B29:
-        UnresolvedCall();
-        if (w8 != 0) goto B20;
-
-    B30:
-        UnresolvedCall();
-        // cmp w8, #0
-
-    B31:
-        // cmp w9, #0
-        // fcmp s1, s0
-        if (w8 == 0) goto B33;
-        UnresolvedCall();
-
-    B33:
-        if (w8 != 0) goto B35;
-        UnresolvedCall();
-
-    B35:
-        // cmp w8, #0
-        // fcmp s1, s0
-        // cmp w24, w25
-        if (ArmCondition.NE) goto B37;
-        GachaBonusItemReceivableDoubleGauge.GetUpdateGaugeValueTween(/* … */);
-        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
-        goto B44;
 
     B37:
         if (x8 == 0) goto B50;
@@ -566,7 +548,7 @@ class GachaBonusItemReceivableDoubleGauge
 
     private void SetupInnerGauge(bool isSimplified)
     {
-        // Generated implementations: 1, 68 bytes total.
+        // Generated implementations: 1, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -591,12 +573,12 @@ class GachaBonusItemReceivableDoubleGauge
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -667,20 +649,20 @@ class GachaBonusItemReceivableDoubleGauge
 
     B33:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B41;
+        goto B41;
+        goto B41;
 
-    B36:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B15;
         UnresolvedCall();
 
-    B39:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -688,11 +670,12 @@ class GachaBonusItemReceivableDoubleGauge
 
     public void StopAnimation(bool complete = false)
     {
-        if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        if (x8 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B3:
+    B7:
         TailCall(Unresolved);
     }
 
@@ -749,7 +732,8 @@ class GachaBonusItemReceivableDoubleGauge
 
     B25:
         if (x0 == 0) goto B28;
-        if (w8 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B28:
@@ -813,7 +797,7 @@ class GachaBonusItemReceivableDoubleGauge
 
     private void UpdateGaugeView(float value)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -824,8 +808,12 @@ class GachaBonusItemReceivableDoubleGauge
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();
-        if (w8 == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
 
     B5:
         // cmp w8, #0
@@ -840,14 +828,6 @@ class GachaBonusItemReceivableDoubleGauge
         // cmp x23, x8
         if (ArmCondition.LT) goto B8;
         goto B14;
-
-    B11:
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
-
-    B12:
-        UnresolvedCall();
-        goto B5;
 
     B13:
 

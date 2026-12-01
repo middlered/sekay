@@ -31,10 +31,10 @@ class ScreenLayerMysekaiSiteMap
         if (x0 == 0) goto B31;
         MasterDataManager.GetMysekaiPhenomenaBackgroundColor(/* … */);
         if (x0 == 0) goto B18;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B9:
+    B34:
         ColorUtility.ColorCodeToColor(/* … */);
         if (x21 == 0) goto B31;
         CallIndirect(x9);
@@ -78,10 +78,10 @@ class ScreenLayerMysekaiSiteMap
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B26:
+    B36:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -104,7 +104,7 @@ class ScreenLayerMysekaiSiteMap
 
     public void Dispose()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -198,12 +198,12 @@ class ScreenLayerMysekaiSiteMap
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -341,10 +341,10 @@ class ScreenLayerMysekaiSiteMap
         UnresolvedCall();
 
     B28:
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B58;
         UnresolvedCall();
 
-    B30:
+    B58:
         CP.LogUtility.LogError(/* … */);
         if (x0 == 0) goto B44;
 
@@ -381,10 +381,10 @@ class ScreenLayerMysekaiSiteMap
         UnresolvedCall();
 
     B41:
-        if (w8 != 0) goto B43;
+        if (w8 != 0) goto B60;
         UnresolvedCall();
 
-    B43:
+    B60:
         CP.LogUtility.LogError(/* … */);
         if (x0 != 0) goto B34;
 
@@ -499,24 +499,21 @@ class ScreenLayerMysekaiSiteMap
         Mysekai.SiteMapPhenomenaView.Setup(/* … */);
         ScreenLayerMysekaiSiteMap.LoadSprite(/* … */);
         ScreenLayerMysekaiSiteMap.ResetSiteIcon(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B5:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        if (w8 == 0) goto B8;
-        if (w8 != 0) goto B9;
-        goto B14;
-
-    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
-        if (w8 == 0) goto B14;
 
-    B9:
+    B19:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         Mysekai.MysekaiTutorialManager.TryExecuteProcess(/* … */);
@@ -599,15 +596,15 @@ class ScreenLayerMysekaiSiteMap
 
     private UniTask PlaySiteOpenDirection(int currentSiteLv)
     {
-        // Async MoveNext: 1208 bytes, 72 blocks, 31 conditional branches.
+        // Async MoveNext: 1168 bytes, 69 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSiteLevel x1
         // Async call: Sekai.Mysekai.SiteMapUtility.GetReleasedHarvestSite x1
-        // Generated implementations: 2, 1220 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1180 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -617,7 +614,7 @@ class ScreenLayerMysekaiSiteMap
 
     private UniTask PlaySiteUnlockAnimation(int siteId)
     {
-        // Async MoveNext: 2976 bytes, 204 blocks, 77 conditional branches.
+        // Async MoveNext: 2896 bytes, 198 blocks, 71 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
@@ -636,11 +633,11 @@ class ScreenLayerMysekaiSiteMap
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Transform.SetAsLastSibling x2
-        // Generated implementations: 3, 3028 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2944 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -663,12 +660,12 @@ class ScreenLayerMysekaiSiteMap
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -735,12 +732,12 @@ class ScreenLayerMysekaiSiteMap
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B17;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -782,25 +779,25 @@ class ScreenLayerMysekaiSiteMap
 
     B20:
         UnresolvedCall();
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
 
-    B28:
+    B33:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();
 
-    B31:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -808,7 +805,7 @@ class ScreenLayerMysekaiSiteMap
 
     private UniTask SetupAsync()
     {
-        // Async MoveNext: 2032 bytes, 127 blocks, 50 conditional branches.
+        // Async MoveNext: 1988 bytes, 124 blocks, 47 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -818,11 +815,11 @@ class ScreenLayerMysekaiSiteMap
         // Async call: Sekai.ScreenLayerMysekaiSiteMap.ChangeSiteMapColor x1
         // Async call: System.String.Format x1
         // Async call: UnityEngine.Behaviour.set_enabled x3
-        // Generated implementations: 2, 2044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2000 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -832,7 +829,7 @@ class ScreenLayerMysekaiSiteMap
 
     private UniTask SiteMapInAnimation(bool hasTopic, int currentSiteLv)
     {
-        // Async MoveNext: 3880 bytes, 215 blocks, 79 conditional branches.
+        // Async MoveNext: 3772 bytes, 212 blocks, 76 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.MasterDataManager.get_MasterMysekaiRankReleases x1
@@ -855,11 +852,11 @@ class ScreenLayerMysekaiSiteMap
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.Transform.get_position x3
-        // Generated implementations: 6, 4116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 3996 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -871,10 +868,10 @@ class ScreenLayerMysekaiSiteMap
     {
         UnityEngine.Input.GetKeyDown(/* … */);
         if (w0 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B3:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

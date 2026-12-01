@@ -5,7 +5,7 @@ class CostumeShopResultDialog
 {
     public CostumeShopResultDialog()
     {
-        TailCall(Sekai.Common1ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public void Setup(MasterCostume3DShopItem shopItem, MasterCostume3D costume3D)

@@ -16,30 +16,37 @@ class UberObjectBehaviour
         UnresolvedCall();
 
     B2:
-        if ((w19 & (1UL << 31)) != 0) goto B13;
+        if ((w19 & (1UL << 31)) != 0) goto B21;
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         UnityEngine.GameObject.Find(/* … */);
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+        if (w8 == 0) goto B18;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B21;
+
+    B18:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B21;
+
+    B6:
         if (x19 == 0) goto B14;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
+        if (w8 == 0) goto B22;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        if (x19 == 0) goto B14;
+        if ((w0 & (1UL << 0)) == 0) goto B10;
 
-    B12:
+    B21:
         return Result();
 
-    B13:
+    B22:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B21;
+
+    B10:
+        if (x19 == 0) goto B14;
         return Result();
 
     B14:
@@ -82,21 +89,22 @@ class UberObjectBehaviour
         _ = UnityEngine.Application.isPlaying;
         if ((w0 & (1UL << 0)) == 0) goto B12;
 
-    B9:
-        if (w8 != 0) goto B21;
+    B53:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B55;
         goto B25;
 
     B11:
         UnresolvedCall();
         _ = UnityEngine.Application.isPlaying;
-        if ((w0 & (1UL << 0)) != 0) goto B9;
+        if ((w0 & (1UL << 0)) != 0) goto B53;
 
     B12:
         if (w8 == 0) goto B16;
         if (x21 == 0) goto B17;
 
     B14:
-        if (x20 != 0) goto B20;
+        if (x20 != 0) goto B54;
         goto B52;
 
     B16:
@@ -113,12 +121,14 @@ class UberObjectBehaviour
         UnresolvedCall();
         if (x20 == 0) goto B52;
 
-    B20:
+    B54:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
 
-    B21:
-        if (w8 == 0) goto B25;
+    B55:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if (w8 == 0) goto B33;
         if (x21 != 0) goto B34;
         goto B49;
@@ -156,7 +166,7 @@ class UberObjectBehaviour
         if (x21 == 0) goto B40;
 
     B37:
-        if (x20 != 0) goto B43;
+        if (x20 != 0) goto B56;
         goto B52;
 
     B39:
@@ -173,9 +183,9 @@ class UberObjectBehaviour
         UnresolvedCall();
         if (x20 == 0) goto B52;
 
-    B43:
+    B56:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
-        if (w8 == 0) goto B47;
+        if (w9 == 0) goto B58;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B48;
 
@@ -184,7 +194,7 @@ class UberObjectBehaviour
         UnityEngine.Behaviour.set_enabled(/* … */);
         return;
 
-    B47:
+    B58:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B45;
@@ -208,7 +218,7 @@ class UberObjectBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        // Generated implementations: 4, 136 bytes total.
+        // Generated implementations: 4, 132 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -242,10 +252,26 @@ class UberObjectBehaviour
     B6:
         UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);
         if (x20 == 0) goto B65;
-        if (w8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B68;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B68;
+        UnityEngine.Playables.PlayableExtensions.GetDuration<__Il2CppFullySharedGenericStructType>(/* … */);
+        if (x8 == 0) goto B65;
 
-    B8:
-        if (w8 == 0) goto B12;
+    B30:
+        // cmp w21, w9
+        if (ArmCondition.GE) goto B68;
+        if (x0 == 0) goto B65;
+        _ = UnityEngine.ParticleSystem.main;
+        UnityEngine.ParticleSystem.MainModule.set_duration(/* … */);
+        if (x8 != 0) goto B30;
+
+    B65:
+        UnresolvedCall();
+
+    B68:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B65;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B65;
@@ -258,11 +284,11 @@ class UberObjectBehaviour
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B65;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
 
-    B17:
-        if (x21 == 0) goto B65;
+    B71:
+        if (x0 == 0) goto B65;
         UnityEngine.Transform.set_localRotation(/* … */);
         if (w8 == 0) goto B34;
         _ = UnityEngine.Application.isPlaying;
@@ -277,25 +303,11 @@ class UberObjectBehaviour
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
 
     B23:
-        if (w8 == 0) goto B39;
-        if (x22 == 0) goto B40;
+        if (w8 == 0) goto B44;
+        if (x22 == 0) goto B45;
 
     B25:
-        if (x21 != 0) goto B43;
-        goto B65;
-
-    B27:
-        if (w8 == 0) goto B8;
-        UnityEngine.Playables.PlayableExtensions.GetDuration<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (x8 == 0) goto B65;
-
-    B30:
-        // cmp w21, w9
-        if (ArmCondition.GE) goto B8;
-        if (x0 == 0) goto B65;
-        _ = UnityEngine.ParticleSystem.main;
-        UnityEngine.ParticleSystem.MainModule.set_duration(/* … */);
-        if (x8 != 0) goto B30;
+        if (x21 != 0) goto B48;
         goto B65;
 
     B34:
@@ -304,16 +316,16 @@ class UberObjectBehaviour
         if ((w0 & (1UL << 0)) != 0) goto B20;
 
     B35:
-        if (w8 == 0) goto B44;
-        if (x22 == 0) goto B45;
+        if (w8 == 0) goto B39;
+        if (x22 == 0) goto B40;
 
     B37:
-        if (x21 != 0) goto B48;
+        if (x21 != 0) goto B43;
         goto B65;
 
     B39:
         UnresolvedCall();
-        if (x22 != 0) goto B25;
+        if (x22 != 0) goto B37;
 
     B40:
         if (w9 != 0) goto B42;
@@ -330,7 +342,7 @@ class UberObjectBehaviour
 
     B44:
         UnresolvedCall();
-        if (x22 != 0) goto B37;
+        if (x22 != 0) goto B25;
 
     B45:
         if (w9 != 0) goto B47;
@@ -387,17 +399,14 @@ class UberObjectBehaviour
 
     B64:
         return;
-
-    B65:
-        UnresolvedCall();
     }
 
     public override void OnGraphStart(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
+    B15:
         UnityEngine.Playables.PlayableBehaviour.OnGraphStart(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -437,11 +446,11 @@ class UberObjectBehaviour
 
     public override void OnPlayableDestroy(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         UnityEngine.Playables.PlayableBehaviour.OnPlayableDestroy(/* … */);
         if (x8 == 0) goto B4;
         CallIndirect(x9);
@@ -459,23 +468,19 @@ class UberObjectBehaviour
 
     B9:
         UnresolvedCall();
-        if (x22 == 0) goto B13;
+        if (x22 == 0) goto B26;
         UnresolvedCall();
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B25;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B13;
+        if (ArmCondition.LT) goto B26;
         System.Array.Clear(/* … */);
+        goto B26;
 
-    B13:
-        UnresolvedCall();
-        if (x20 != 0) goto B16;
-        goto B20;
+    B25:
 
-    B15:
+    B26:
         UnresolvedCall();
         if (x20 == 0) goto B20;
-
-    B16:
         UnresolvedCall();
         if (w0 == 0) goto B19;
         // cmp w2, #1
@@ -491,7 +496,7 @@ class UberObjectBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        // Generated implementations: 2, 88 bytes total.
+        // Generated implementations: 2, 80 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -507,14 +512,12 @@ class UberObjectBehaviour
         if (w8 == 0) goto B5;
         _ = UnityEngine.Application.isPlaying;
         if (w0 == 0) goto B6;
-
-    B4:
-        goto B18;
+        goto B22;
 
     B5:
         UnresolvedCall();
         _ = UnityEngine.Application.isPlaying;
-        if (w0 != 0) goto B4;
+        if (w0 != 0) goto B22;
 
     B6:
         UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);
@@ -527,23 +530,23 @@ class UberObjectBehaviour
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x25 == 0) goto B19;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B21;
         goto B16;
 
     B12:
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x25 == 0) goto B19;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B21;
         UnityEngine.Animator.PlayInFixedTime(/* … */);
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B21;
 
     B16:
         UnityEngine.Animator.Update(/* … */);
 
-    B17:
+    B21:
 
-    B18:
+    B22:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         return;
 
@@ -579,7 +582,7 @@ class UberObjectBehaviour
 
     public void SetUberObjectInstance(GameObject instance)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -592,14 +595,14 @@ class UberObjectBehaviour
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B52:
         UnresolvedCall();
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B54;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B48;
 
-    B5:
+    B54:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B48;
@@ -613,12 +616,12 @@ class UberObjectBehaviour
         UnresolvedCall();
         if (x24 == 0) goto B49;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B26;
+        if (ArmCondition.LT) goto B59;
         goto B11;
 
-    B10:
-        // cmp w25, w8
-        if (ArmCondition.GE) goto B26;
+    B55:
+        // cmp w26, w8
+        if (ArmCondition.GE) goto B59;
 
     B11:
         if (x22 == 0) goto B49;
@@ -639,16 +642,16 @@ class UberObjectBehaviour
     B17:
         if (x23 == 0) goto B49;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B22;
+        if (w9 == 0) goto B58;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B23;
 
     B20:
         _ = UnityEngine.ParticleSystem.loop;
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B55;
         goto B25;
 
-    B22:
+    B58:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B20;
@@ -658,12 +661,12 @@ class UberObjectBehaviour
         UnresolvedCall();
         UnityEngine.ParticleSystem.Stop(/* … */);
         _ = UnityEngine.ParticleSystem.loop;
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B55;
 
     B25:
-        goto B10;
+        goto B55;
 
-    B26:
+    B59:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -688,30 +691,32 @@ class UberObjectBehaviour
     B32:
         if (x24 == 0) goto B49;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B36;
+        if (w9 == 0) goto B62;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B30;
         goto B37;
 
-    B36:
+    B62:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B30;
 
     B37:
         if (x0 != 0) goto B31;
-        goto B49;
+
+    B49:
+        UnresolvedCall();
 
     B39:
         if (x0 == 0) goto B49;
         UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B43;
+        if (w9 == 0) goto B65;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B44;
         goto B46;
 
-    B43:
+    B65:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B46;
@@ -726,9 +731,6 @@ class UberObjectBehaviour
 
     B48:
         return;
-
-    B49:
-        UnresolvedCall();
     }
 
     public Action get_OnDestroy()

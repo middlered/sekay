@@ -369,7 +369,7 @@ class TimeUtility
     B5:
         if (w8 == 0) goto B12;
 
-    B6:
+    B13:
         return Result();
 
     B7:
@@ -390,11 +390,11 @@ class TimeUtility
 
     B11:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B13;
 
     B12:
         UnresolvedCall();
-        goto B6;
+        goto B13;
     }
 
     public static long ExtractTimestampMinute(long timestamp)
@@ -640,15 +640,15 @@ class TimeUtility
         goto B3;
 
     B9:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B11:
+    B17:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B13:
+    B19:
         System.Enum.GetNames(/* … */);
         if (x0 == 0) goto B16;
         if (w8 != 0) goto B5;
@@ -910,22 +910,20 @@ class TimeUtility
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B4:
+    B19:
         TimeUtility.GetCurrentTime(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
+        if (w8 == 0) goto B22;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
+        if (w9 == 0) goto B23;
 
-    B8:
+    B21:
         System.Enum.GetNames(/* … */);
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B24;
+
+    B9:
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
@@ -940,6 +938,19 @@ class TimeUtility
         System.DateTime.AddHours(/* … */);
         return Result();
 
+    B22:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B21;
+
+    B23:
+        UnresolvedCall();
+        System.Enum.GetNames(/* … */);
+        if (x0 != 0) goto B9;
+
+    B24:
+        UnresolvedCall();
+
     B14:
         if (w8 != 0) goto B16;
         UnresolvedCall();
@@ -952,9 +963,6 @@ class TimeUtility
     B17:
         UnresolvedCall();
         goto B13;
-
-    B18:
-        UnresolvedCall();
     }
 
     public static bool HasCrossedMonthlyRefresh(long targetAt, int refreshHour)
@@ -1021,27 +1029,25 @@ class TimeUtility
 
     B4:
         TimeUtility.UnixTimeToDateTime(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B6:
+    B17:
         _ = System.DateTime.Year;
         _ = System.DateTime.Month;
         _ = System.DateTime.Day;
         CallConstructor<System.DateTime>(/* … */);
         _ = System.DateTime.DayOfWeek;
         System.DateTime.AddDays(/* … */);
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
+        if (w8 == 0) goto B20;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
+        if (w9 == 0) goto B21;
 
-    B10:
+    B19:
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B16;
+
+    B11:
         _ = System.Array.Length;
         System.DateTime.AddDays(/* … */);
         TimeUtility.GetCurrentTime(/* … */);
@@ -1067,6 +1073,16 @@ class TimeUtility
     B15:
         UnresolvedCall();
         goto B4;
+
+    B20:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B19;
+
+    B21:
+        UnresolvedCall();
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B11;
 
     B16:
         UnresolvedCall();
@@ -1482,12 +1498,12 @@ class TimeUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B4:
+    B17:
         UnresolvedCall();
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (w8 == 0) goto B12;
         System.Int64.Equals(/* … */);
@@ -1682,16 +1698,12 @@ class TimeUtility
         TimeUtility.UnixTimeToDateTime(/* … */);
         if (w19 == 0) goto B10;
 
-    B3:
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+    B12:
+        if (w8 == 0) goto B15;
         _ = System.DateTime.DayOfWeek;
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
+        if (w9 == 0) goto B16;
 
-    B7:
+    B14:
         TimeUtility.GetDayOfWeekString(/* … */);
         goto B11;
 
@@ -1704,7 +1716,7 @@ class TimeUtility
     B9:
         UnresolvedCall();
         TimeUtility.UnixTimeToDateTime(/* … */);
-        if (w19 != 0) goto B3;
+        if (w19 != 0) goto B12;
 
     B10:
 
@@ -1712,6 +1724,15 @@ class TimeUtility
         Extensions.DateTimeExtenstions.ToMonthAndDayString(/* … */);
         System.String.Concat(/* … */);
         return Result();
+
+    B15:
+        UnresolvedCall();
+        _ = System.DateTime.DayOfWeek;
+        if (w9 != 0) goto B14;
+
+    B16:
+        UnresolvedCall();
+        goto B14;
     }
 
     public static DateTime TimestampToDateTime(long timestamp)
@@ -1889,19 +1910,19 @@ class TimeUtility
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B5:
+    B18:
         UnresolvedCall();
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B9:
+    B20:
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
@@ -1909,22 +1930,18 @@ class TimeUtility
         System.DateTime.AddSeconds(/* … */);
         return Result();
 
-    B12:
-        if (w8 == 0) goto B15;
-        if (w8 == 0) goto B16;
+    B21:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
 
     B14:
         System.DateTime.AddSeconds(/* … */);
         System.DateTime.ToLocalTime(/* … */);
         return Result();
-
-    B15:
-        UnresolvedCall();
-        if (w8 != 0) goto B14;
-
-    B16:
-        UnresolvedCall();
-        goto B14;
 
     B17:
         UnresolvedCall();

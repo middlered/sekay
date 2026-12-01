@@ -42,19 +42,16 @@ class MasterBillingShopTabChildrenModel
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B7;
-        // cmp w8, #7
-        // cmp w8, #4
-        // ccmp w8, #9, #4, ne
         if (x20 == 0) goto B5;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        goto B6;
+        goto B9;
 
     B5:
 
-    B6:
-        // cmp w23, #0
+    B9:
+        // cmp w23, #9
         return Result();
 
     B7:
@@ -63,28 +60,28 @@ class MasterBillingShopTabChildrenModel
 
     private string get_BillingShopItemType()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_BillingShopTabParentId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_Id()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -95,19 +92,19 @@ class MasterBillingShopTabChildrenModel
 
     public string get_Name()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_Seq()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

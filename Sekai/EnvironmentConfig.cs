@@ -5,11 +5,11 @@ class EnvironmentConfig
 {
     static EnvironmentConfig()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -101,14 +101,14 @@ class EnvironmentConfig
 
     public static string GetPlayerSettingsAssetPath(string buildTarget)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B23;
+    B26:
+        if (x0 == 0) goto B23;
         System.String.ToLower(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -354,18 +354,22 @@ class EnvironmentConfig
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B4:
+    B27:
         EnvironmentConfig.GetPlayerSettingsPath(/* … */);
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 == 0) goto B18;
-        if (w8 == 0) goto B19;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
-        if (w8 == 0) goto B20;
+
+    B29:
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         if (w8 == 0) goto B21;
 
     B8:
@@ -393,14 +397,6 @@ class EnvironmentConfig
 
     B17:
         TailCall(CP.LogUtility.LogError);
-
-    B18:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B19:
-        UnresolvedCall();
-        goto B6;
 
     B20:
         UnresolvedCall();
@@ -442,18 +438,22 @@ class EnvironmentConfig
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B4:
+    B27:
         EnvironmentConfig.GetPlayerSettingsPath(/* … */);
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 == 0) goto B18;
-        if (w8 == 0) goto B19;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
-        if (w8 == 0) goto B20;
+
+    B29:
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         if (w8 == 0) goto B21;
 
     B8:
@@ -481,14 +481,6 @@ class EnvironmentConfig
 
     B17:
         TailCall(CP.LogUtility.LogError);
-
-    B18:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B19:
-        UnresolvedCall();
-        goto B6;
 
     B20:
         UnresolvedCall();
@@ -526,10 +518,10 @@ class EnvironmentConfig
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
@@ -544,10 +536,10 @@ class EnvironmentConfig
 
     B2:
         System.String.Format(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         System.String.Format(/* … */);
         TailCall(Unresolved);
@@ -556,10 +548,10 @@ class EnvironmentConfig
     public static void SetupLogFliter()
     {
         if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B22;
 
-    B2:
-        if (w8 == 0) goto B12;
+    B21:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B3:
         if (w8 == 0) goto B13;
@@ -585,11 +577,11 @@ class EnvironmentConfig
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B21;
 
-    B11:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B12:
         UnresolvedCall();
@@ -745,8 +737,8 @@ class EnvironmentConfig
         return Result();
 
     B11:
-        if (w8 == 0) goto B17;
-        if (w8 == 0) goto B18;
+        if (w8 == 0) goto B67;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B13:
         if (w8 == 0) goto B19;
@@ -757,9 +749,9 @@ class EnvironmentConfig
         if (w0 != 0) goto B21;
         goto B24;
 
-    B17:
+    B67:
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
     B18:
         UnresolvedCall();
@@ -783,8 +775,8 @@ class EnvironmentConfig
 
     B24:
         UnresolvedCall();
-        if (w8 == 0) goto B29;
-        if (w8 == 0) goto B30;
+        if (w8 == 0) goto B69;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
 
     B26:
         if (w8 == 0) goto B31;
@@ -793,9 +785,9 @@ class EnvironmentConfig
         if (x8 != 0) goto B32;
         goto B63;
 
-    B29:
+    B69:
         UnresolvedCall();
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
 
     B30:
         UnresolvedCall();
@@ -814,7 +806,7 @@ class EnvironmentConfig
     B35:
         if (w8 == 0) goto B64;
         UnresolvedCall();
-        if (w8 == 0) goto B40;
+        if ((w8 & (1UL << 0)) == 0) goto B40;
         if (w8 == 0) goto B41;
 
     B38:
@@ -838,7 +830,7 @@ class EnvironmentConfig
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B64;
         UnresolvedCall();
-        if (w8 == 0) goto B49;
+        if ((w8 & (1UL << 0)) == 0) goto B49;
         if (w8 == 0) goto B50;
 
     B47:
@@ -862,7 +854,7 @@ class EnvironmentConfig
         // cmp w8, #2
         if (ArmCondition.LS) goto B64;
         UnresolvedCall();
-        if (w8 == 0) goto B61;
+        if ((w8 & (1UL << 0)) == 0) goto B61;
         if (w8 == 0) goto B62;
 
     B56:
@@ -1161,10 +1153,10 @@ class EnvironmentConfig
     public static string get_ClientAppHash()
     {
         if ((w8 & (1UL << 0)) == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B26;
 
-    B2:
-        if (w8 == 0) goto B13;
+    B24:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
     B3:
         if (w8 == 0) goto B14;
@@ -1177,10 +1169,10 @@ class EnvironmentConfig
         if (w0 != 0) goto B16;
 
     B6:
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B27;
 
-    B7:
-        if (w8 == 0) goto B21;
+    B25:
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
     B8:
         if (w8 == 0) goto B22;
@@ -1194,11 +1186,11 @@ class EnvironmentConfig
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B24;
 
-    B12:
+    B26:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B13:
         UnresolvedCall();
@@ -1216,17 +1208,17 @@ class EnvironmentConfig
     B16:
         if (w8 == 0) goto B19;
         EnvironmentConfig.LoadPlayerSettingConfig(/* … */);
-        if (w8 != 0) goto B7;
-        goto B20;
+        if (w8 != 0) goto B25;
+        goto B27;
 
     B19:
         UnresolvedCall();
         EnvironmentConfig.LoadPlayerSettingConfig(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B25;
 
-    B20:
+    B27:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B21:
         UnresolvedCall();
@@ -1243,10 +1235,10 @@ class EnvironmentConfig
     public static string get_ClientVersion()
     {
         if ((w8 & (1UL << 0)) == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B89;
 
-    B2:
-        if (w8 == 0) goto B13;
+    B87:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
     B3:
         if (w8 == 0) goto B14;
@@ -1259,10 +1251,10 @@ class EnvironmentConfig
         if (w0 != 0) goto B16;
 
     B6:
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B90;
 
-    B7:
-        if (w8 == 0) goto B21;
+    B88:
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
     B8:
         if (w8 == 0) goto B22;
@@ -1277,11 +1269,11 @@ class EnvironmentConfig
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B87;
 
-    B12:
+    B89:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B13:
         UnresolvedCall();
@@ -1299,17 +1291,17 @@ class EnvironmentConfig
     B16:
         if (w8 == 0) goto B19;
         EnvironmentConfig.LoadPlayerSettingConfig(/* … */);
-        if (w8 != 0) goto B7;
-        goto B20;
+        if (w8 != 0) goto B88;
+        goto B90;
 
     B19:
         UnresolvedCall();
         EnvironmentConfig.LoadPlayerSettingConfig(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B88;
 
-    B20:
+    B90:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B21:
         UnresolvedCall();
@@ -1322,20 +1314,20 @@ class EnvironmentConfig
     B23:
         System.String.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B29;
-        if (w8 == 0) goto B34;
-        if (w8 == 0) goto B35;
+        if (w8 == 0) goto B93;
+        if ((w8 & (1UL << 0)) == 0) goto B35;
 
     B26:
         if (w8 == 0) goto B36;
 
     B27:
-        if (x8 != 0) goto B37;
+        if (x8 != 0) goto B94;
         goto B84;
 
     B29:
         UnresolvedCall();
-        if (w8 == 0) goto B41;
-        if (w8 == 0) goto B42;
+        if (w8 == 0) goto B103;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
 
     B31:
         if (w8 == 0) goto B43;
@@ -1344,9 +1336,9 @@ class EnvironmentConfig
         if (x8 != 0) goto B44;
         goto B84;
 
-    B34:
+    B93:
         UnresolvedCall();
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
 
     B35:
         UnresolvedCall();
@@ -1356,17 +1348,44 @@ class EnvironmentConfig
         UnresolvedCall();
         if (x8 == 0) goto B84;
 
-    B37:
-        if (w8 == 0) goto B52;
-        if (w8 == 0) goto B53;
+    B94:
+        if ((w8 & (1UL << 0)) == 0) goto B95;
+        if (w8 == 0) goto B96;
 
     B39:
-        if (x8 != 0) goto B54;
+        if (x8 != 0) goto B97;
         goto B84;
 
-    B41:
+    B95:
         UnresolvedCall();
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B39;
+
+    B96:
+        UnresolvedCall();
+        if (x8 == 0) goto B84;
+
+    B97:
+        if ((w8 & (1UL << 0)) == 0) goto B101;
+        if (w8 == 0) goto B102;
+
+    B99:
+        if (x8 != 0) goto B60;
+        goto B84;
+
+    B101:
+        UnresolvedCall();
+        if (w8 != 0) goto B99;
+
+    B102:
+        UnresolvedCall();
+        if (x8 == 0) goto B84;
+
+    B60:
+        TailCall(System.String.Format);
+
+    B103:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B31;
 
     B42:
         UnresolvedCall();
@@ -1385,39 +1404,12 @@ class EnvironmentConfig
     B47:
         if (w8 == 0) goto B85;
         UnresolvedCall();
-        if (w8 == 0) goto B61;
+        if ((w8 & (1UL << 0)) == 0) goto B61;
         if (w8 == 0) goto B62;
 
     B50:
         if (x8 != 0) goto B63;
         goto B84;
-
-    B52:
-        UnresolvedCall();
-        if (w8 != 0) goto B39;
-
-    B53:
-        UnresolvedCall();
-        if (x8 == 0) goto B84;
-
-    B54:
-        if (w8 == 0) goto B58;
-        if (w8 == 0) goto B59;
-
-    B56:
-        if (x8 != 0) goto B60;
-        goto B84;
-
-    B58:
-        UnresolvedCall();
-        if (w8 != 0) goto B56;
-
-    B59:
-        UnresolvedCall();
-        if (x8 == 0) goto B84;
-
-    B60:
-        TailCall(System.String.Format);
 
     B61:
         UnresolvedCall();
@@ -1436,7 +1428,7 @@ class EnvironmentConfig
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B85;
         UnresolvedCall();
-        if (w8 == 0) goto B70;
+        if ((w8 & (1UL << 0)) == 0) goto B70;
         if (w8 == 0) goto B71;
 
     B68:
@@ -1460,7 +1452,7 @@ class EnvironmentConfig
         // cmp w8, #2
         if (ArmCondition.LS) goto B85;
         UnresolvedCall();
-        if (w8 == 0) goto B82;
+        if ((w8 & (1UL << 0)) == 0) goto B82;
         if (w8 == 0) goto B83;
 
     B77:
@@ -1499,10 +1491,10 @@ class EnvironmentConfig
     public static string get_ClientVersionAPI()
     {
         if ((w8 & (1UL << 0)) == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B38;
 
-    B2:
-        if (w8 == 0) goto B13;
+    B36:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
     B3:
         if (w8 == 0) goto B14;
@@ -1515,27 +1507,27 @@ class EnvironmentConfig
         if (w0 != 0) goto B16;
 
     B6:
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B39;
 
-    B7:
-        if (w8 == 0) goto B21;
+    B37:
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
     B8:
         if (w8 == 0) goto B22;
 
     B9:
-        if (x8 != 0) goto B23;
+        if (x8 != 0) goto B40;
         goto B35;
 
     B11:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B36;
 
-    B12:
+    B38:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B13:
         UnresolvedCall();
@@ -1553,17 +1545,17 @@ class EnvironmentConfig
     B16:
         if (w8 == 0) goto B19;
         EnvironmentConfig.LoadPlayerSettingConfig(/* … */);
-        if (w8 != 0) goto B7;
-        goto B20;
+        if (w8 != 0) goto B37;
+        goto B39;
 
     B19:
         UnresolvedCall();
         EnvironmentConfig.LoadPlayerSettingConfig(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B37;
 
-    B20:
+    B39:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B21:
         UnresolvedCall();
@@ -1573,12 +1565,12 @@ class EnvironmentConfig
         UnresolvedCall();
         if (x8 == 0) goto B35;
 
-    B23:
-        if (w8 == 0) goto B27;
+    B40:
+        if ((w8 & (1UL << 0)) == 0) goto B27;
         if (w8 == 0) goto B28;
 
     B25:
-        if (x8 != 0) goto B29;
+        if (x8 != 0) goto B41;
         goto B35;
 
     B27:
@@ -1589,8 +1581,8 @@ class EnvironmentConfig
         UnresolvedCall();
         if (x8 == 0) goto B35;
 
-    B29:
-        if (w8 == 0) goto B33;
+    B41:
+        if ((w8 & (1UL << 0)) == 0) goto B33;
         if (w8 == 0) goto B34;
 
     B31:
@@ -1614,10 +1606,10 @@ class EnvironmentConfig
     public static string get_ClientVersionForTitle()
     {
         if ((w8 & (1UL << 0)) == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B26;
 
-    B2:
-        if (w8 == 0) goto B13;
+    B24:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
     B3:
         if (w8 == 0) goto B14;
@@ -1630,11 +1622,11 @@ class EnvironmentConfig
         if (w0 != 0) goto B16;
 
     B6:
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B27;
 
-    B7:
+    B25:
         _ = EnvironmentConfig.ClientVersion;
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
     B8:
         if (w8 == 0) goto B22;
@@ -1649,11 +1641,11 @@ class EnvironmentConfig
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B24;
 
-    B12:
+    B26:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B13:
         UnresolvedCall();
@@ -1671,18 +1663,18 @@ class EnvironmentConfig
     B16:
         if (w8 == 0) goto B19;
         EnvironmentConfig.LoadPlayerSettingConfig(/* … */);
-        if (w8 != 0) goto B7;
-        goto B20;
+        if (w8 != 0) goto B25;
+        goto B27;
 
     B19:
         UnresolvedCall();
         EnvironmentConfig.LoadPlayerSettingConfig(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B25;
 
-    B20:
+    B27:
         UnresolvedCall();
         _ = EnvironmentConfig.ClientVersion;
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B21:
         UnresolvedCall();

@@ -56,11 +56,12 @@ class ScreenLayerCheerfulCarnivalTop
 
     public void BackScreen()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -134,18 +135,18 @@ class ScreenLayerCheerfulCarnivalTop
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 1172 bytes, 67 blocks, 27 conditional branches.
+        // Async MoveNext: 1124 bytes, 64 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.EventUtility.GetMasterEventInSession x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
         // Async call: Sekai.Service.EventBreakTimeDataService..ctor x1
         // Async call: Sekai.Service.EventBreakTimeDataService.LoadEventBreakTimeData x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 2, 1184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 2, 1136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -171,10 +172,10 @@ class ScreenLayerCheerfulCarnivalTop
     {
         EventUtility.CheckNeedsToRevertMenuBgm(/* … */);
         if (w0 == 0) goto B5;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B3:
+    B8:
         if (x0 == 0) goto B6;
         TailCall(Sekai.OutGameController.PlayBgm);
 
@@ -187,11 +188,11 @@ class ScreenLayerCheerfulCarnivalTop
 
     protected override void OnExited()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return;
 
     B4:
@@ -205,7 +206,7 @@ class ScreenLayerCheerfulCarnivalTop
     protected override void OnFinishStartAnimation()
     {
         // Generated implementations: 1, 128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -215,8 +216,9 @@ class ScreenLayerCheerfulCarnivalTop
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -383,47 +385,52 @@ class ScreenLayerCheerfulCarnivalTop
         if (x8 == 0) goto B28;
         // cmp w9, w8
         if (ArmCondition.NE) goto B13;
-        if (w8 == 0) goto B15;
-        if (x21 != 0) goto B19;
+        if (w8 == 0) goto B30;
+        if (x1 != 0) goto B32;
         goto B16;
 
     B13:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B33;
         goto B20;
 
-    B15:
+    B30:
         UnresolvedCall();
-        if (x21 != 0) goto B19;
+        if (x1 != 0) goto B32;
 
     B16:
-        if (w9 != 0) goto B18;
+        if (w9 != 0) goto B31;
         UnresolvedCall();
 
-    B18:
+    B31:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
+    B32:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B33;
 
     B20:
         UnresolvedCall();
 
-    B21:
-        if (x22 != 0) goto B25;
-        if (w9 != 0) goto B24;
+    B33:
+        if (x1 == 0) goto B22;
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B26;
+        goto B28;
+
+    B22:
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B24:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B25:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B28;
+
+    B26:
         CheerfulCarnival.TopController.SetActiveBonusMissionButton(/* … */);
         if (x0 == 0) goto B28;
         TailCall(Sekai.CheerfulCarnival.TopController.SetActiveBonusMissionBadge);

@@ -5,12 +5,12 @@ class GyroLoader
 {
     static GyroLoader()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -39,11 +39,11 @@ class GyroLoader
 
     private static void CardboardUnity_initializeAndroid(IntPtr context)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x8);
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
         CallIndirect(x8);
         return;
@@ -83,13 +83,20 @@ class GyroLoader
     B4:
         _ = UnityEngine.Screen.width;
         _ = UnityEngine.Screen.height;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B6:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        UnityEngine.XR.Management.XRLoaderHelper.CreateSubsystem<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+
+    B7:
         return Result();
 
     B8:
@@ -102,22 +109,14 @@ class GyroLoader
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B3;
         goto B4;
-
-    B11:
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        UnityEngine.XR.Management.XRLoaderHelper.CreateSubsystem<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        return Result();
     }
 
     public override bool Start()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnityEngine.XR.Management.XRLoaderHelper.StartSubsystem<object>(/* … */);
         _ = UnityEngine.Screen.orientation;
         // cmp w0, #3
@@ -128,14 +127,13 @@ class GyroLoader
 
     public override bool Stop()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnityEngine.XR.Management.XRLoaderHelper.StopSubsystem<object>(/* … */);
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B4;
-        // cmp w8, #0
         UnityEngine.Screen.set_autorotateToLandscapeLeft(/* … */);
         UnityEngine.Screen.set_autorotateToLandscapeRight(/* … */);
         return Result();

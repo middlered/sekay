@@ -20,11 +20,11 @@ class MusicDialogUtility
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
-        // Generated implementations: 4, 2248 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,7 +34,7 @@ class MusicDialogUtility
 
     public static void ShowLinkOriginDialog(int musicId, Action onClickCancel)
     {
-        // Generated implementations: 1, 184 bytes total.
+        // Generated implementations: 1, 180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -50,14 +50,14 @@ class MusicDialogUtility
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x22 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 

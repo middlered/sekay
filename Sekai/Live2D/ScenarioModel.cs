@@ -11,10 +11,10 @@ class ScenarioModel
     public override void ChangeFacial(string motionName)
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B2;
+        if (ArmCondition.NE) goto B7;
         Live2D.Live2DModel.RegisterMotion(/* … */);
 
-    B2:
+    B7:
         Live2D.Live2DModel.GetBlendInTime(/* … */);
         if (x20 == 0) goto B4;
         TailCall(CP.PlayableAnimator.ChangeAnimation);
@@ -26,12 +26,12 @@ class ScenarioModel
     public override void ChangeFacial(string motionName, PlayableAnimatorLoopType loopType)
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B2;
+        if (ArmCondition.NE) goto B7;
         Live2D.Live2DModel.RegisterMotion(/* … */);
 
-    B2:
+    B7:
         Live2D.Live2DModel.GetBlendInTime(/* … */);
-        if (x22 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(CP.PlayableAnimator.ChangeAnimation);
 
     B4:
@@ -354,10 +354,10 @@ class ScenarioModel
 
     public static string GetMotionSyncFacialMotion(string motionName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(System.String.Concat);
     }
 
@@ -452,10 +452,10 @@ class ScenarioModel
 
     public void SetAnimationNormalizeTime(int layerIndex, float time)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.SetAnimationNormalizeTime);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -576,12 +576,12 @@ class ScenarioModel
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B68:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -596,7 +596,7 @@ class ScenarioModel
         if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x0 == 0) goto B35;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B37;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B27;
         if (x0 == 0) goto B39;
@@ -610,7 +610,7 @@ class ScenarioModel
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x23 == 0) goto B34;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (x0 == 0) goto B37;
+        if (x0 == 0) goto B36;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B9;
 
@@ -670,38 +670,38 @@ class ScenarioModel
 
     B43:
         UnresolvedCall();
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
 
-    B64:
+    B69:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B67;
+        if (ArmCondition.NE) goto B72;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B31;
         UnresolvedCall();
 
-    B67:
+    B72:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

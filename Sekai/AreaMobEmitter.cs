@@ -29,12 +29,12 @@ class AreaMobEmitter
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -81,25 +81,25 @@ class AreaMobEmitter
 
     B26:
         UnresolvedCall();
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
 
-    B34:
+    B40:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.NE) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
 
-    B37:
+    B43:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -126,12 +126,12 @@ class AreaMobEmitter
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -178,25 +178,25 @@ class AreaMobEmitter
 
     B26:
         UnresolvedCall();
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
 
-    B34:
+    B40:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.NE) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
 
-    B37:
+    B43:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -227,11 +227,11 @@ class AreaMobEmitter
         MasterDataManager.GetMasterCharacter2D(/* … */);
         if (x0 == 0) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B10:
-        if (x22 == 0) goto B15;
+    B18:
+        if (x0 == 0) goto B15;
         MasterDataManager.GetMasterCostume2d(/* … */);
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
@@ -274,55 +274,36 @@ class AreaMobEmitter
 
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B46;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B42;
 
-    B10:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+    B41:
+        if ((w9 & (1UL << 0)) != 0) goto B42;
 
     B11:
         UnresolvedCall();
 
-    B12:
+    B42:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B29;
-        goto B15;
+        if (x20 == 0) goto B29;
 
-    B14:
-
-    B15:
+    B43:
         _ = ResourcePool<__Il2CppFullySharedGenericType>.Count;
-        // cmp w22, w0
+        // cmp w21, w0
         if (ArmCondition.GE) goto B6;
         ResourcePool<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B28;
-        if ((w8 & (1UL << 0)) != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B28;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B22;
-        UnresolvedCall();
+        AreaObjectCharacter.set_Enabled(/* … */);
+        goto B43;
 
-    B22:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B14;
-        if (x0 == 0) goto B28;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B28;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B14;
-
-    B26:
+    B46:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B27:
+    B47:
         return;
 
     B28:
@@ -336,22 +317,22 @@ class AreaMobEmitter
 
     B31:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
 
-    B36:
+    B48:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B27;
+        if (x20 == 0) goto B47;
         UnresolvedCall();
 
-    B39:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -384,29 +365,29 @@ class AreaMobEmitter
 
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B51;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B47;
 
-    B10:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+    B46:
+        if ((w9 & (1UL << 0)) != 0) goto B47;
 
     B11:
         UnresolvedCall();
 
-    B12:
+    B47:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B32;
-        goto B15;
+        if (x20 == 0) goto B32;
+        goto B48;
 
     B14:
 
-    B15:
+    B48:
         _ = ResourcePool<__Il2CppFullySharedGenericType>.Count;
-        // cmp w22, w0
+        // cmp w21, w0
         if (ArmCondition.GE) goto B6;
         ResourcePool<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (w8 != 0) goto B18;
@@ -416,30 +397,14 @@ class AreaMobEmitter
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
         ResourcePool<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B31;
-        if ((w8 & (1UL << 0)) != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
-        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B31;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B14;
-        if (x0 == 0) goto B31;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B31;
-        UnityEngine.GameObject.SetActive(/* … */);
+        AreaObjectCharacter.set_Enabled(/* … */);
         goto B14;
 
-    B29:
+    B51:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B30:
+    B52:
         return;
 
     B31:
@@ -453,24 +418,24 @@ class AreaMobEmitter
 
     B34:
         UnresolvedCall();
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
 
-    B41:
+    B53:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B30;
+        if (x20 == 0) goto B52;
         UnresolvedCall();
 
-    B44:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -498,17 +463,17 @@ class AreaMobEmitter
     B6:
         if (x19 == 0) goto B12;
         _ = UnityEngine.Component.transform;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B16;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B11;
 
-    B9:
+    B15:
         TailCall(Sekai.AreaObjectCharacter.StopMob);
 
-    B10:
+    B16:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B9;
+        if (w0 != 0) goto B15;
 
     B11:
         return;
@@ -538,12 +503,12 @@ class AreaMobEmitter
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -601,28 +566,28 @@ class AreaMobEmitter
 
     B30:
         UnresolvedCall();
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
 
-    B41:
+    B46:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B24;
         UnresolvedCall();
 
-    B44:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -648,13 +613,13 @@ class AreaMobEmitter
 
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B43;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -664,34 +629,20 @@ class AreaMobEmitter
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B26;
-        goto B15;
-
-    B14:
 
     B15:
         _ = ResourcePool<__Il2CppFullySharedGenericType>.Count;
         // cmp w21, w0
         if (ArmCondition.GE) goto B6;
         ResourcePool<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B25;
-        if (x8 == 0) goto B14;
-        _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B25;
-        UnityEngine.Transform.set_parent(/* … */);
-        if (x0 == 0) goto B25;
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B25;
-        UnityEngine.Transform.set_parent(/* … */);
-        if (x0 == 0) goto B25;
-        UnresolvedCall();
-        UnresolvedCall();
-        AreaObjectCharacter.set_Enabled(/* … */);
-        goto B14;
+        AreaObjectCharacter.StopMob(/* … */);
+        goto B15;
 
-    B23:
+    B43:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B24:
+    B44:
         return;
 
     B25:
@@ -705,23 +656,23 @@ class AreaMobEmitter
 
     B28:
         UnresolvedCall();
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
 
-    B34:
+    B45:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.NE) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B24;
+        if (x19 == 0) goto B44;
         UnresolvedCall();
 
-    B37:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -748,12 +699,12 @@ class AreaMobEmitter
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -811,28 +762,28 @@ class AreaMobEmitter
 
     B30:
         UnresolvedCall();
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
 
-    B41:
+    B46:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B24;
         UnresolvedCall();
 
-    B44:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -841,7 +792,7 @@ class AreaMobEmitter
     public void Setup(List<PanoramaAreaWalkPathData> pathList, Transform dynamicObjParent, Transform viewObjParent, Transform backyardParent, AreaClock areaClock, AreaDataController areaDataController)
     {
         // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B130;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -869,7 +820,7 @@ class AreaMobEmitter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B130:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -880,31 +831,31 @@ class AreaMobEmitter
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x21 == 0) goto B70;
+        if (x25 == 0) goto B70;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B132;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B133;
 
-    B8:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+    B132:
+        if ((w9 & (1UL << 0)) != 0) goto B133;
 
     B9:
         UnresolvedCall();
 
-    B10:
+    B133:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B65;
+        if (x25 == 0) goto B65;
         UnityEngine.Random.Range(/* … */);
-        if (x21 == 0) goto B66;
+        if (x19 == 0) goto B66;
         UnresolvedCall();
         if (x0 == 0) goto B67;
         UnresolvedCall();
@@ -913,8 +864,8 @@ class AreaMobEmitter
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B15:
-        if (w8 == 0) goto B57;
+    B135:
+        if ((w8 & (1UL << 0)) == 0) goto B57;
         if (x24 == 0) goto B70;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -925,12 +876,12 @@ class AreaMobEmitter
     B20:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B56;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B137;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B137:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -942,14 +893,14 @@ class AreaMobEmitter
         UnresolvedCall();
         if (w0 == 0) goto B29;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B30;
+        if (ArmCondition.LT) goto B138;
         System.Array.Clear(/* … */);
-        goto B30;
+        goto B138;
 
     B29:
 
-    B30:
-        if (x27 == 0) goto B68;
+    B138:
+        if (x26 == 0) goto B68;
         if (x8 == 0) goto B69;
         UnityEngine.Random.Range(/* … */);
         // cmp w0, #1
@@ -961,24 +912,24 @@ class AreaMobEmitter
         if (x0 == 0) goto B59;
         UnityEngine.Random.Range(/* … */);
         UnityEngine.Random.Range(/* … */);
-        if (x22 != 0) goto B38;
+        if (x19 != 0) goto B140;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B38:
+    B140:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         // fcmp s0, #0.0
         if (ArmCondition.EQ) goto B42;
         if (ArmCondition.NE) goto B34;
-        // cmp w28, w0
+        // cmp w23, w0
         if (ArmCondition.NE) goto B54;
         goto B20;
 
     B42:
         UnresolvedCall();
-        if (x0 == 0) goto B63;
+        if (x0 == 0) goto B60;
         PanoramaAreaWalkPathData.GetEmitMob(/* … */);
         AreaMobEmitter.GetSkin(/* … */);
         if (x0 == 0) goto B61;
@@ -990,12 +941,8 @@ class AreaMobEmitter
     B47:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B52;
-        if (x22 == 0) goto B60;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x8 == 0) goto B60;
-        UnresolvedCall();
-        if (x8 == 0) goto B60;
+        if (x19 == 0) goto B64;
+        AreaObjectCharacter.UpdateAreaData(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1003,9 +950,9 @@ class AreaMobEmitter
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
 
     B52:
-        if (x8 == 0) goto B64;
+        if (x8 == 0) goto B63;
         UnityEngine.Random.Range(/* … */);
-        // cmp w28, w0
+        // cmp w23, w0
         if (ArmCondition.EQ) goto B20;
 
     B54:
@@ -1084,71 +1031,73 @@ class AreaMobEmitter
         UnresolvedCall();
         UnresolvedCall();
         goto B129;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B96;
-        goto B96;
-        goto B96;
-        goto B96;
-        goto B96;
-        goto B96;
-        goto B96;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B96;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B147;
 
-    B96:
+    B147:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B99;
+        if (ArmCondition.NE) goto B150;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B15;
-        UnresolvedCall();
+        if (x19 == 0) goto B135;
+        goto B123;
 
-    B99:
+    B150:
         UnresolvedCall();
         goto B127;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
-        goto B121;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
+        goto B151;
 
-    B121:
+    B151:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B124;
+        if (ArmCondition.NE) goto B153;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B57;
+
+    B123:
         UnresolvedCall();
 
-    B124:
+    B153:
         goto B126;
 
     B126:
@@ -1167,7 +1116,7 @@ class AreaMobEmitter
 
     public void UpdateParam()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1177,20 +1126,21 @@ class AreaMobEmitter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B26;
+    B57:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
         if (x0 == 0) goto B26;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1199,15 +1149,15 @@ class AreaMobEmitter
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B27;
+        if (x20 == 0) goto B28;
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, #0.0
         if (ArmCondition.HI) goto B5;
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B31;
         PanoramaAreaWalkPathData.GetEmitMob(/* … */);
         AreaMobEmitter.GetSkin(/* … */);
-        if (x0 == 0) goto B31;
-        if (x8 == 0) goto B28;
+        if (x0 == 0) goto B32;
+        if (x8 == 0) goto B29;
         AreaMobResourceContainer.GetResource(/* … */);
         if (w8 != 0) goto B18;
         UnresolvedCall();
@@ -1219,16 +1169,12 @@ class AreaMobEmitter
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B33;
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x22 == 0) goto B29;
-        UnresolvedCall();
-        if (x8 == 0) goto B29;
+        AreaObjectCharacter.UpdateAreaData(/* … */);
         AreaObjectCharacter.PlayMob(/* … */);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
 
     B23:
-        if (x8 == 0) goto B32;
+        if (x8 == 0) goto B30;
         UnityEngine.Random.Range(/* … */);
         goto B5;
 
@@ -1237,10 +1183,6 @@ class AreaMobEmitter
 
     B26:
         return;
-
-    B27:
-        UnresolvedCall();
-        goto B34;
 
     B28:
         UnresolvedCall();
@@ -1266,7 +1208,6 @@ class AreaMobEmitter
         UnresolvedCall();
 
     B34:
-        goto B53;
         goto B53;
         goto B53;
         goto B53;

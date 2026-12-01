@@ -10,12 +10,12 @@ class MobAvatarStampMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         if (x8 == 0) goto B28;
         goto B7;
@@ -25,14 +25,14 @@ class MobAvatarStampMixerBehaviour
 
     B5:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B14;
+        if ((w0 & (1UL << 0)) != 0) goto B32;
 
     B6:
         if (x8 == 0) goto B28;
 
     B7:
         // cmp x23, x9
-        if (ArmCondition.GE) goto B14;
+        if (ArmCondition.GE) goto B32;
         UnityEngine.Playables.PlayableExtensions.GetInputWeight<__Il2CppFullySharedGenericStructType>(/* … */);
         // fcmp s0, #0.0
         if (ArmCondition.LE) goto B6;
@@ -48,13 +48,13 @@ class MobAvatarStampMixerBehaviour
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
-    B14:
-        if (w8 == 0) goto B17;
+    B32:
+        if (w9 == 0) goto B34;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
         goto B27;
 
-    B17:
+    B34:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B27;

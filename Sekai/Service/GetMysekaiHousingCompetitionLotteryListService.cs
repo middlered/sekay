@@ -5,13 +5,13 @@ class GetMysekaiHousingCompetitionLotteryListService
 {
     public GetMysekaiHousingCompetitionLotteryListService(int mysekaiHousingCompetitionId, bool isLottery)
     {
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Service.ServiceBase>(/* … */);
         return Result();
     }
 
     public UniTask<LotteryResultRequestResultData> ExecuteAsync()
     {
-        // Async MoveNext: 1868 bytes, 91 blocks, 33 conditional branches.
+        // Async MoveNext: 1808 bytes, 88 blocks, 30 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
@@ -26,17 +26,17 @@ class GetMysekaiHousingCompetitionLotteryListService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1980 bytes total.
+        // Generated implementations: 3, 1920 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -93,11 +93,11 @@ class GetMysekaiHousingCompetitionLotteryListService
         if (x20 == 0) goto B7;
         if (x8 == 0) goto B7;
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B6;
+        if (w8 == 0) goto B10;
         UnresolvedCall();
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
 
-    B6:
+    B10:
         return Result();
 
     B7:

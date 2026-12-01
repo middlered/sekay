@@ -42,7 +42,7 @@ class CostumeSelectColorContent
 
     private void OnClickCell(CostumeSelectColorCell.ViewData viewData)
     {
-        // Generated implementations: 2, 76 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

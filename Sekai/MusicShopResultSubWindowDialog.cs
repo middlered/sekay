@@ -20,14 +20,14 @@ class MusicShopResultSubWindowDialog
 
     public void Setup(string musicTitle, Texture2D image)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         if (x0 == 0) goto B7;
         UI.UIPartsCommonBalloon.Initialize(/* … */);

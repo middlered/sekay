@@ -88,23 +88,23 @@ class CharacterArchiveVoicePageTrainingCell
 
     B9:
         CallIndirect(x8);
-        if (w8 == 0) goto B13;
-        if (x21 == 0) goto B14;
+        if (w8 == 0) goto B65;
+        if (x1 == 0) goto B66;
 
-    B11:
+    B64:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 != 0) goto B17;
         goto B62;
 
-    B13:
+    B65:
         UnresolvedCall();
-        if (x21 != 0) goto B11;
+        if (x1 != 0) goto B64;
 
-    B14:
-        if (w9 != 0) goto B16;
+    B66:
+        if (w9 != 0) goto B67;
         UnresolvedCall();
 
-    B16:
+    B67:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();

@@ -79,29 +79,20 @@ class ScreenShotCameraController
         ScreenShotUtility.CheckPermission(/* … */);
         if (w0 == 0) goto B8;
         // cmp w0, #2
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B27;
         // cmp w0, #1
         if (ArmCondition.NE) goto B14;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B7:
+    B26:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         return;
 
-    B8:
-        if (x8 == 0) goto B10;
-        CallIndirect(x9);
-
-    B10:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        TailCall(Sekai.ScreenShotUtility.ShowPermissionDeniedDialog);
-
-    B11:
+    B27:
         if (x8 == 0) goto B13;
         CallIndirect(x9);
 
@@ -111,6 +102,15 @@ class ScreenShotCameraController
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.ScreenShotUtility.ShowPermissionAskDialog);
+
+    B8:
+        if (x8 == 0) goto B10;
+        CallIndirect(x9);
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        TailCall(Sekai.ScreenShotUtility.ShowPermissionDeniedDialog);
 
     B14:
         if (x8 == 0) goto B22;
@@ -248,20 +248,19 @@ class ScreenShotCameraController
 
     private UniTask SaveProcess(byte[] encodeBytes, Action onFinished, CancellationToken ct)
     {
-        // Async MoveNext: 2316 bytes, 129 blocks, 55 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async MoveNext: 2168 bytes, 117 blocks, 46 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
+        // Async call: Sekai.ScreenShotCameraController.UpdateBGMVolume x1
         // Async call: Sekai.ScreenShotUtility.SaveToNativeGallery x1
-        // Async call: Sekai.SoundManager.SetAisacVolumeBGM x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.UI.Selectable.set_interactable x1
-        // Generated implementations: 6, 2384 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 2232 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -495,7 +494,7 @@ class ScreenShotCameraController
 
     public void SetupStreamingLive(Transform orbitCamTr, Camera orbitCamera, ScreenShotUxGenerator screenShotUx)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -503,7 +502,7 @@ class ScreenShotCameraController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
         if (x0 == 0) goto B16;
         UnityEngine.Behaviour.set_enabled(/* … */);
@@ -512,10 +511,10 @@ class ScreenShotCameraController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B6:
+    B21:
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -548,7 +547,7 @@ class ScreenShotCameraController
 
     public void SetupVirtualLive(Transform orbitCamTr, Camera orbitCamera, ScreenShotUxGenerator screenShotUx)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -556,7 +555,7 @@ class ScreenShotCameraController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         UnresolvedCall();
         if (x0 == 0) goto B20;
         UnityEngine.Behaviour.set_enabled(/* … */);
@@ -611,25 +610,25 @@ class ScreenShotCameraController
 
     private void TakeScreenShot()
     {
-        // Async MoveNext: 1844 bytes, 91 blocks, 30 conditional branches.
+        // Async MoveNext: 1780 bytes, 90 blocks, 32 conditional branches.
         // Async call: CP.LogUtility.LogError x1
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x4
         // Async call: Sekai.ScreenShotCameraController.TakeScreenShotOutGame x1
+        // Async call: Sekai.ScreenShotCameraController.UpdateBGMVolume x1
         // Async call: Sekai.ScreenShotUxGenerator.PlayUx x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
-        // Async call: Sekai.SoundManager.SetAisacVolumeBGM x1
         // Async call: System.Action..ctor x1
         // Async call: System.String.Format x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.UI.Selectable.set_interactable x1
-        // Generated implementations: 3, 1864 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1800 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -639,7 +638,7 @@ class ScreenShotCameraController
 
     private UniTaskVoid TakeScreenShotAsyncLobby()
     {
-        // Async MoveNext: 2204 bytes, 123 blocks, 38 conditional branches.
+        // Async MoveNext: 2224 bytes, 123 blocks, 38 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.ScreenShotCameraController.SaveProcess x1
         // Async call: Sekai.ScreenShotCameraController.WaitEndFrameRendering x1
@@ -657,11 +656,11 @@ class ScreenShotCameraController
         // Async call: UnityEngine.RenderTexture.ReleaseTemporary x1
         // Async call: UnityEngine.Screen.get_height x1
         // Async call: UnityEngine.Screen.get_width x1
-        // Generated implementations: 3, 2328 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2348 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -694,10 +693,10 @@ class ScreenShotCameraController
         // Async call: UnityEngine.Transform.set_position x1
         // Async call: UnityEngine.Transform.set_rotation x1
         // Generated implementations: 2, 2324 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -706,7 +705,7 @@ class ScreenShotCameraController
 
     private UniTaskVoid TakeScreenShotAsyncStreamingLive()
     {
-        // Async MoveNext: 2764 bytes, 155 blocks, 57 conditional branches.
+        // Async MoveNext: 2728 bytes, 154 blocks, 54 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -721,11 +720,11 @@ class ScreenShotCameraController
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.RenderTexture.Release x1
-        // Generated implementations: 3, 2896 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2860 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -734,7 +733,7 @@ class ScreenShotCameraController
 
     private UniTaskVoid TakeScreenShotAsyncVirtualLive()
     {
-        // Async MoveNext: 2128 bytes, 125 blocks, 38 conditional branches.
+        // Async MoveNext: 2124 bytes, 125 blocks, 38 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.ScreenShotCameraController.SaveProcess x1
@@ -755,11 +754,11 @@ class ScreenShotCameraController
         // Async call: UnityEngine.Transform.set_localScale x1
         // Async call: UnityEngine.Transform.set_position x1
         // Async call: UnityEngine.Transform.set_rotation x1
-        // Generated implementations: 3, 2240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -794,16 +793,23 @@ class ScreenShotCameraController
 
     private void UpdateBGMVolume(float volume)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
-        TailCall(Sekai.SoundManager.SetAisacVolumeBGM);
+        if (x19 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B5:
+    B12:
+        TailCall(CriWare.CriAtomExCategory.SetAisacControl);
+
+    B13:
         return;
 
     B6:
@@ -812,24 +818,24 @@ class ScreenShotCameraController
 
     private UniTask<bool> WaitEndFrameRendering(CancellationToken ct)
     {
-        // Async MoveNext: 1380 bytes, 73 blocks, 22 conditional branches.
+        // Async MoveNext: 1376 bytes, 73 blocks, 22 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToMainThread x2
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToThreadPool x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Rendering.RenderPipelineManager.add_endFrameRendering x1
         // Async call: UnityEngine.Rendering.RenderPipelineManager.remove_endFrameRendering x2
-        // Generated implementations: 2, 1472 bytes total.
+        // Generated implementations: 2, 1468 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -841,10 +847,10 @@ class ScreenShotCameraController
 
     public bool get_EnableScreenShot()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -868,10 +874,10 @@ class ScreenShotCameraController
 
     public void set_EnableScreenShot(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

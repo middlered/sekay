@@ -10,7 +10,7 @@ class NormalMissionView
 
     public void CreateMissionList()
     {
-        // Generated implementations: 6, 276 bytes total.
+        // Generated implementations: 6, 272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -63,12 +63,12 @@ class NormalMissionView
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B264;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B264:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -79,16 +79,16 @@ class NormalMissionView
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<NormalMissionCell.ViewData>(/* … */);
-        if (x21 == 0) goto B155;
+        if (x21 == 0) goto B153;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 == 0) goto B156;
-        if (x0 == 0) goto B152;
+        if (x23 == 0) goto B154;
+        if (x0 == 0) goto B155;
         UserDataManager.GetNormalMission(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B153;
-        if (x0 == 0) goto B154;
+        if (x8 == 0) goto B156;
+        if (x0 == 0) goto B152;
         UserDataManager.GetMissionStatus(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B157;
@@ -124,12 +124,12 @@ class NormalMissionView
     B29:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B32;
-        if (x22 != 0) goto B36;
+        if (x22 != 0) goto B265;
         goto B33;
 
     B32:
         UnresolvedCall();
-        if (x22 != 0) goto B36;
+        if (x22 != 0) goto B265;
 
     B33:
         if (w9 != 0) goto B35;
@@ -140,24 +140,24 @@ class NormalMissionView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B36:
+    B265:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B163;
-        if (x9 == 0) goto B41;
+        if (x9 == 0) goto B266;
 
     B39:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B42;
         if (ArmCondition.NE) goto B39;
 
-    B41:
+    B266:
         UnresolvedCall();
-        goto B43;
+        goto B267;
 
     B42:
 
-    B43:
-        CallIndirect(x8);
+    B267:
+        CallIndirect(x9);
         if (x0 == 0) goto B140;
         goto B46;
 
@@ -180,7 +180,7 @@ class NormalMissionView
 
     B52:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B70;
+        if ((w0 & (1UL << 0)) == 0) goto B268;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B142;
@@ -205,8 +205,8 @@ class NormalMissionView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x1 == 0) goto B68;
-        if (x8 == 0) goto B147;
         if (x8 == 0) goto B146;
+        if (x8 == 0) goto B147;
         if (x9 == 0) goto B148;
         // cmp w8, w9
         if (ArmCondition.GT) goto B45;
@@ -220,7 +220,7 @@ class NormalMissionView
         UnresolvedCall();
         goto B45;
 
-    B70:
+    B268:
         if (x22 == 0) goto B78;
 
     B71:
@@ -243,10 +243,10 @@ class NormalMissionView
     B78:
         if (x21 != 0) goto B164;
         // cmp w19, #0xa
-        if (ArmCondition.EQ) goto B81;
+        if (ArmCondition.EQ) goto B269;
         if (w19 != 0) goto B139;
 
-    B81:
+    B269:
         if (w8 == 0) goto B84;
         if (x22 != 0) goto B88;
         goto B85;
@@ -267,12 +267,12 @@ class NormalMissionView
     B88:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B91;
-        if (x22 != 0) goto B95;
+        if (x22 != 0) goto B270;
         goto B92;
 
     B91:
         UnresolvedCall();
-        if (x22 != 0) goto B95;
+        if (x22 != 0) goto B270;
 
     B92:
         if (w9 != 0) goto B94;
@@ -283,24 +283,24 @@ class NormalMissionView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B95:
+    B270:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B165;
-        if (x9 == 0) goto B100;
+        if (x9 == 0) goto B272;
 
     B98:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B101;
         if (ArmCondition.NE) goto B98;
 
-    B100:
+    B272:
         UnresolvedCall();
-        goto B102;
+        goto B273;
 
     B101:
 
-    B102:
-        CallIndirect(x8);
+    B273:
+        CallIndirect(x9);
         if (x0 == 0) goto B143;
         goto B105;
 
@@ -540,11 +540,11 @@ class NormalMissionView
         goto B244;
         goto B244;
         goto B244;
-        goto B251;
-        goto B251;
-        goto B251;
-        goto B251;
-        goto B251;
+        goto B274;
+        goto B274;
+        goto B274;
+        goto B274;
+        goto B274;
         goto B232;
         goto B232;
         goto B232;
@@ -561,9 +561,9 @@ class NormalMissionView
         goto B244;
         goto B244;
         goto B244;
-        goto B251;
-        goto B251;
-        goto B251;
+        goto B274;
+        goto B274;
+        goto B274;
         goto B244;
         goto B244;
         goto B244;
@@ -581,14 +581,14 @@ class NormalMissionView
     B235:
         UnresolvedCall();
         goto B256;
-        goto B251;
-        goto B251;
-        goto B251;
-        goto B251;
+        goto B274;
+        goto B274;
+        goto B274;
+        goto B274;
         goto B244;
         goto B244;
         goto B244;
-        goto B251;
+        goto B274;
 
     B244:
         // cmp w21, #1
@@ -601,10 +601,10 @@ class NormalMissionView
     B248:
         UnresolvedCall();
         goto B256;
-        goto B251;
-        goto B251;
+        goto B274;
+        goto B274;
 
-    B251:
+    B274:
         // cmp w21, #1
         if (ArmCondition.NE) goto B255;
         UnresolvedCall();
@@ -659,7 +659,7 @@ class NormalMissionView
         UnresolvedCall();
 
     B2:
-        if (x23 == 0) goto B40;
+        if (x23 == 0) goto B60;
         UnresolvedCall();
         if (w0 == 0) goto B6;
         // cmp w2, #1
@@ -672,18 +672,18 @@ class NormalMissionView
     B7:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x0 == 0) goto B40;
+        if (x0 == 0) goto B60;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -756,37 +756,33 @@ class NormalMissionView
 
     B39:
 
-    B40:
+    B60:
         UnresolvedCall();
-        goto B51;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B51;
-        goto B51;
-
-    B51:
         goto B55;
-        goto B54;
-        goto B54;
-
-    B54:
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
 
     B55:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B58;
+        if (ArmCondition.NE) goto B66;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B30;
         UnresolvedCall();
 
-    B58:
+    B66:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -794,12 +790,12 @@ class NormalMissionView
 
     public void Initialize(Action<NormalMissionCell.ViewData, bool> onClickCell)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;

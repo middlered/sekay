@@ -11,7 +11,7 @@ class SaveCardState
 
     private void OnCreatedTexture(Texture2D texture)
     {
-        // Async MoveNext: 2048 bytes, 128 blocks, 47 conditional branches.
+        // Async MoveNext: 2024 bytes, 126 blocks, 45 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.DeleteThumbnailCache x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.EncodeCardTexture x1
@@ -24,11 +24,11 @@ class SaveCardState
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 2240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2216 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

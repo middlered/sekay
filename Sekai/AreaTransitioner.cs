@@ -51,37 +51,50 @@ class AreaTransitioner
         UnityEngine.Transform.SetAsLastSibling(/* … */);
         UnresolvedCall();
         AreaTransitioner.InitComponent(/* … */);
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B22;
+        // cmp w9, #2
+        if (ArmCondition.HS) goto B24;
         if (x0 == 0) goto B19;
         TailCall(Sekai.SekaiTransitionController.FadeIn);
 
-    B7:
-        return;
+    B22:
+        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        if (x0 == 0) goto B19;
+        TailCall(Sekai.AreaTransitionTextureZoomFader.FadeIn);
+
+    B24:
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B7;
+        if (x20 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        if (w8 == 0) goto B27;
+
+    B25:
+        if (x20 != 0) goto B16;
+        goto B19;
+
+    B8:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x19 == 0) goto B19;
         TailCall(Sekai.TextureWipeController.FadeIn);
-        if (x0 == 0) goto B19;
-        TailCall(Sekai.AreaTransitionTextureZoomFader.FadeIn);
-        if (x20 == 0) goto B19;
-        if ((w8 & (1UL << 0)) == 0) goto B17;
-        if (w8 == 0) goto B18;
 
-    B15:
+    B7:
+        return;
+
+    B17:
+        UnresolvedCall();
+        if (w8 != 0) goto B25;
+
+    B27:
+        UnresolvedCall();
         if (x20 == 0) goto B19;
 
     B16:
         TailCall(Sekai.ColorFader.Play);
-
-    B17:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
-
-    B18:
-        UnresolvedCall();
-        if (x20 != 0) goto B16;
 
     B19:
         UnresolvedCall();
@@ -99,26 +112,46 @@ class AreaTransitioner
         UnityEngine.Transform.SetAsLastSibling(/* … */);
         UnresolvedCall();
         AreaTransitioner.InitComponent(/* … */);
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B25;
+        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B29;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B17;
+        if (x0 == 0) goto B18;
+        TailCall(Sekai.SekaiTransitionController.FadeOut);
+
+    B25:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B7;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B9;
         // cmp w8, #5
-        if (ArmCondition.HI) goto B17;
-        TailJumpIndirect(x10);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B18;
-        TailCall(Sekai.TextureWipeController.FadeOut);
-        if (x0 == 0) goto B18;
-        TailCall(Sekai.AreaTransitionTextureZoomFader.FadeOut);
-        if (x0 == 0) goto B18;
-        TailCall(Sekai.SekaiTransitionController.FadeOut);
-        if (x0 == 0) goto B18;
-        TailCall(Sekai.SekaiTransitionController.FadeOut);
-        if (x0 == 0) goto B18;
-        TailCall(Sekai.SekaiTransitionController.FadeOutSimple);
+        if (ArmCondition.NE) goto B17;
         if (x8 == 0) goto B17;
         TailJumpIndirect(x2);
 
     B17:
         return;
+
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x19 == 0) goto B18;
+        TailCall(Sekai.TextureWipeController.FadeOut);
+
+    B7:
+        if (x0 == 0) goto B18;
+        TailCall(Sekai.SekaiTransitionController.FadeOut);
+
+    B29:
+        if (x0 == 0) goto B18;
+        TailCall(Sekai.AreaTransitionTextureZoomFader.FadeOut);
+
+    B9:
+        if (x0 == 0) goto B18;
+        TailCall(Sekai.SekaiTransitionController.FadeOutSimple);
 
     B18:
         UnresolvedCall();

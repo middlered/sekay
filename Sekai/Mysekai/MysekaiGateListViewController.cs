@@ -10,12 +10,12 @@ class MysekaiGateListViewController
 
     public UniTask PlaySkinReleaseEffectAsync(int mysekaiGateSkinId, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1148 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1100 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -98,11 +98,11 @@ class MysekaiGateListViewController
         CallIndirect(x8);
         goto B13;
 
-    B11:
+    B68:
         UnresolvedCall();
 
-    B12:
-        CallIndirect(x8);
+    B69:
+        CallIndirect(x9);
 
     B13:
         if (x21 == 0) goto B53;
@@ -132,23 +132,23 @@ class MysekaiGateListViewController
 
     B26:
         UnresolvedCall();
-        goto B28;
+        goto B70;
 
     B27:
 
-    B28:
+    B70:
         CallIndirect(x8);
         if (x0 == 0) goto B55;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B68;
 
     B31:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B34;
         if (ArmCondition.NE) goto B31;
-        goto B11;
+        goto B68;
 
     B34:
-        goto B12;
+        goto B69;
 
     B35:
         if (x22 == 0) goto B43;
@@ -217,20 +217,20 @@ class MysekaiGateListViewController
 
     B59:
         UnresolvedCall();
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
 
-    B63:
+    B71:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B67;
+        if (ArmCondition.NE) goto B73;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B36;
         goto B43;
 
-    B67:
+    B73:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -238,7 +238,7 @@ class MysekaiGateListViewController
 
     private IEnumerable<IMysekaiGateListView> get_GateListViews()
     {
-        // Generated implementations: 8, 512 bytes total.
+        // Generated implementations: 8, 504 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

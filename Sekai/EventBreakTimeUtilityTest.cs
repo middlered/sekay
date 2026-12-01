@@ -24,8 +24,12 @@ class EventBreakTimeUtilityTest
         if (ArmCondition.LT) goto B5;
         // cmp w2, #1
         if (ArmCondition.LT) goto B5;
-        if (w8 == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
 
     B4:
         // fcmp s1, #0.0
@@ -34,14 +38,6 @@ class EventBreakTimeUtilityTest
 
     B5:
         return Result();
-
-    B6:
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-
-    B7:
-        UnresolvedCall();
-        goto B4;
     }
 
     private float CalculateTimeUntilNextRecoveryManual(long lastDecreaseAt, long playTimeUsedMillis, long currentTimeMillis, int decreaseMinutes)
@@ -120,10 +116,10 @@ class EventBreakTimeUtilityTest
 
     B4:
         UnityEngine.Debug.Log(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B6:
+    B31:
         _ = System.DateTimeOffset.Now;
         System.DateTimeOffset.ToUnixTimeMilliseconds(/* … */);
         UnresolvedCall();
@@ -136,21 +132,21 @@ class EventBreakTimeUtilityTest
         UnresolvedCall();
         System.String.Format(/* … */);
         UnityEngine.Debug.Log(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B8:
-        if (w8 != 0) goto B10;
+    B32:
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B10:
+    B33:
         UnresolvedCall();
         System.String.Format(/* … */);
         UnityEngine.Debug.Log(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
         UnityEngine.Debug.Log(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
@@ -240,10 +236,10 @@ class EventBreakTimeUtilityTest
 
     B4:
         UnityEngine.Debug.Log(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B6:
+    B31:
         _ = System.DateTimeOffset.Now;
         System.DateTimeOffset.ToUnixTimeMilliseconds(/* … */);
         UnresolvedCall();
@@ -262,21 +258,21 @@ class EventBreakTimeUtilityTest
         UnresolvedCall();
         System.String.Format(/* … */);
         UnityEngine.Debug.Log(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B8:
-        if (w8 != 0) goto B10;
+    B32:
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B10:
+    B33:
         UnresolvedCall();
         System.String.Format(/* … */);
         UnityEngine.Debug.Log(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
         UnityEngine.Debug.Log(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
@@ -341,7 +337,8 @@ class EventBreakTimeUtilityTest
 
     private void Start()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.EventBreakTimeUtilityTest.RunSimulation);
 
     B2:

@@ -68,16 +68,16 @@ class ChangeLipSyncPresetBehaviour
         if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B2:
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B27;
 
-    B3:
+    B22:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if (x0 == 0) goto B21;
+        Mysekai.Timeline.ChangeLipSyncPresetTrack.GetBindingCharacter(/* … */);
 
-    B4:
-        if (w8 == 0) goto B12;
-
-    B5:
+    B25:
+        if (w9 == 0) goto B28;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
         goto B16;
@@ -88,19 +88,13 @@ class ChangeLipSyncPresetBehaviour
 
     B8:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if (w8 != 0) goto B22;
 
-    B9:
+    B27:
         UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B4;
+        goto B22;
 
-    B10:
-        if (x0 == 0) goto B21;
-        Mysekai.Timeline.ChangeLipSyncPresetTrack.GetBindingCharacter(/* … */);
-        if (w8 != 0) goto B5;
-
-    B12:
+    B28:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;

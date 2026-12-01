@@ -33,10 +33,10 @@ class PlayerAvatarHarvestView
         if (x8 == 0) goto B24;
         System.String.Concat(/* … */);
         if (x8 == 0) goto B24;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B7:
+    B27:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (w8 == 0) goto B18;
         UnityEngine.Object.op_Equality(/* … */);
@@ -58,10 +58,10 @@ class PlayerAvatarHarvestView
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B17:
+    B29:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -108,12 +108,12 @@ class PlayerAvatarHarvestView
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -176,12 +176,12 @@ class PlayerAvatarHarvestView
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -263,12 +263,12 @@ class PlayerAvatarHarvestView
         CallIndirect(x8);
         // cmp w0, #1
         if (ArmCondition.EQ) goto B10;
-        goto B24;
+        goto B41;
 
     B9:
         CallIndirect(x8);
         // cmp w0, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B41;
 
     B10:
         // cmp w11, w10
@@ -279,32 +279,33 @@ class PlayerAvatarHarvestView
     B12:
         UnresolvedCall();
         if (x0 == 0) goto B18;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B37;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.EQ) goto B43;
         if (ArmCondition.NE) goto B15;
 
-    B17:
-        UnresolvedCall();
-        TailJumpIndirect(x2);
+    B37:
+        goto B40;
 
     B18:
         UnresolvedCall();
-        if (x0 == 0) goto B24;
-        if (x9 == 0) goto B23;
+        if (x0 == 0) goto B41;
+        if (x9 == 0) goto B39;
 
     B21:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B33;
+        if (ArmCondition.EQ) goto B44;
         if (ArmCondition.NE) goto B21;
 
-    B23:
+    B39:
+
+    B40:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B24:
+    B41:
         return;
 
     B25:
@@ -323,10 +324,10 @@ class PlayerAvatarHarvestView
         if (x0 == 0) goto B34;
         TailCall(Sekai.Mysekai.MysekaiDropItemManager.AddDropItem);
 
-    B32:
+    B43:
         TailJumpIndirect(x2);
 
-    B33:
+    B44:
         TailJumpIndirect(x2);
 
     B34:
@@ -350,35 +351,36 @@ class PlayerAvatarHarvestView
     B5:
         UnresolvedCall();
         if (x0 == 0) goto B11;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B25;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B29;
         if (ArmCondition.NE) goto B8;
 
-    B10:
-        UnresolvedCall();
-        TailJumpIndirect(x2);
+    B25:
+        goto B28;
 
     B11:
         UnresolvedCall();
-        if (x0 == 0) goto B18;
-        if (x9 == 0) goto B16;
+        if (x0 == 0) goto B30;
+        if (x9 == 0) goto B27;
 
     B14:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B21;
+        if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B27:
+
+    B28:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B17:
+    B29:
         TailJumpIndirect(x2);
 
-    B18:
+    B30:
         return;
 
     B19:
@@ -386,7 +388,7 @@ class PlayerAvatarHarvestView
         if (x0 == 0) goto B22;
         TailCall(Sekai.Mysekai.MysekaiDropItemManager.RemoveDropItem);
 
-    B21:
+    B32:
         TailJumpIndirect(x2);
 
     B22:
@@ -395,7 +397,7 @@ class PlayerAvatarHarvestView
 
     public UniTask PlayAnimation(HarvestObjectPresenter targetObject, ToolDataModel selectTool, HarvestToolState harvestToolState = (HarvestToolState)3, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1488 bytes, 96 blocks, 40 conditional branches.
+        // Async MoveNext: 1440 bytes, 93 blocks, 37 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.HarvestObjectPresenter.get_MysekaiSiteHarvestFixtureType x2
         // Async call: Sekai.Mysekai.HarvestObjectPresenter.get_Position x1
@@ -405,11 +407,11 @@ class PlayerAvatarHarvestView
         // Async call: Sekai.Mysekai.PlayerAvatarView.PlayAnimation x1
         // Async call: System.ArgumentOutOfRangeException..ctor x1
         // Async call: System.String.IsNullOrEmpty x1
-        // Generated implementations: 2, 1500 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1452 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -444,9 +446,8 @@ class PlayerAvatarHarvestView
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
-        if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
-        _ = UnityEngine.Component.transform;
+        Mysekai.PlayerAvatarPresenter.GetViewTransform(/* … */);
         if (x0 == 0) goto B18;
         _ = UnityEngine.Transform.eulerAngles;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -458,17 +459,15 @@ class PlayerAvatarHarvestView
         _ = UnityEngine.Transform.position;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
-        if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
-        _ = UnityEngine.Component.transform;
+        Mysekai.PlayerAvatarPresenter.GetViewTransform(/* … */);
         if (x0 == 0) goto B18;
         _ = UnityEngine.Transform.position;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
-        if (x8 == 0) goto B18;
         if (x20 == 0) goto B18;
         UnresolvedCall();
-        _ = UnityEngine.Component.transform;
+        Mysekai.PlayerAvatarPresenter.GetViewTransform(/* … */);
         DG.Tweening.ShortcutExtensions.DORotate(/* … */);
         TailCall(Sekai.TweenAwaiterExtention.ToAwaiter);
 
@@ -489,10 +488,10 @@ class PlayerAvatarHarvestView
         // Async call: UnityEngine.Quaternion.LookRotation x1
         // Async call: UnityEngine.Transform.get_position x2
         // Generated implementations: 2, 928 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -503,7 +502,7 @@ class PlayerAvatarHarvestView
 
     public UniTask RotateTargetObject(Vector3 targetObjectPosition, CancellationToken token)
     {
-        // Async MoveNext: 1976 bytes, 110 blocks, 45 conditional branches.
+        // Async MoveNext: 1900 bytes, 106 blocks, 41 conditional branches.
         // Async call: DG.Tweening.ShortcutExtensions.DORotateQuaternion x1
         // Async call: DG.Tweening.TweenSettingsExtensions.SetEase<object> x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
@@ -513,11 +512,11 @@ class PlayerAvatarHarvestView
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.get_rotation x1
-        // Generated implementations: 2, 1988 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1912 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -528,29 +527,29 @@ class PlayerAvatarHarvestView
 
     public void SetAnimationSpeed(float animationSpeed)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlayerAvatarView.UpdateAnimationSpeed);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void ShowToolModel(ToolDataModel toolDataModel, MysekaiSiteHarvestFixtureType mysekaiSiteHarvestFixtureType)
     {
-        if (x1 == 0) goto B4;
-        if (w8 == 0) goto B4;
+        if (x1 == 0) goto B8;
+        if (w8 == 0) goto B8;
         // cmp w2, #2
-        if (ArmCondition.LO) goto B5;
+        if (ArmCondition.LO) goto B9;
         // cmn w8, #8
-        if (ArmCondition.LO) goto B6;
+        if (ArmCondition.LO) goto B10;
 
-    B4:
+    B8:
         return;
 
-    B5:
+    B9:
         TailCall(Sekai.Mysekai.PlayerAvatarHarvestView.LoadOrCreateToolModel);
 
-    B6:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -563,15 +562,15 @@ class PlayerAvatarHarvestView
 
     private UniTask WaitAnimationEnd(ToolDataModel toolDataModel, MysekaiSiteHarvestFixtureType fixtureType, CancellationToken cancellationToken, HarvestToolState harvestToolState = (HarvestToolState)3)
     {
-        // Async MoveNext: 1040 bytes, 60 blocks, 27 conditional branches.
+        // Async MoveNext: 996 bytes, 57 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Mysekai.HarvestUtility.GetHarvestActionTime x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1052 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1008 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

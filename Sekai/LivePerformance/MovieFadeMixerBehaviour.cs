@@ -10,18 +10,18 @@ class MovieFadeMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B29;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B22;
 
-    B5:
+    B29:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B22;
@@ -32,14 +32,16 @@ class MovieFadeMixerBehaviour
         if (ArmCondition.LT) goto B22;
         goto B10;
 
+    B30:
+
     B9:
         // cmp x25, x22
         if (ArmCondition.EQ) goto B20;
 
     B10:
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B32;
         // cmp x22, x9
-        if (ArmCondition.HS) goto B24;
+        if (ArmCondition.HS) goto B23;
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
@@ -52,32 +54,31 @@ class MovieFadeMixerBehaviour
 
     B16:
         UnityEngine.Playables.PlayableExtensions.GetInputWeight<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (x23 == 0) goto B23;
-        if (x8 == 0) goto B23;
-        if (x8 == 0) goto B23;
-        goto B9;
+        if (x23 == 0) goto B32;
+        if (x8 == 0) goto B32;
+        if (x8 != 0) goto B30;
+
+    B32:
+        UnresolvedCall();
 
     B20:
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B32;
 
     B22:
         return;
 
     B23:
         UnresolvedCall();
-
-    B24:
-        UnresolvedCall();
     }
 
     public void Setup(MovieMaterialPlayer movieMaterialPlayer, PlayableDirector director, TimelineClip[] clips)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

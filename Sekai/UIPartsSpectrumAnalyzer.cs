@@ -5,10 +5,10 @@ class UIPartsSpectrumAnalyzer
 {
     public UIPartsSpectrumAnalyzer()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -67,12 +67,12 @@ class UIPartsSpectrumAnalyzer
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -167,34 +167,34 @@ class UIPartsSpectrumAnalyzer
         if (x0 == 0) goto B40;
         BGMPlayer.GetSpectrumLevels(/* … */);
         if (x0 == 0) goto B28;
-        goto B13;
+        goto B68;
 
     B12:
         if (x0 == 0) goto B28;
 
-    B13:
-        // cmp w21, w8
+    B68:
+        // cmp w20, w8
         if (ArmCondition.GE) goto B63;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B30;
-        if (x22 == 0) goto B32;
+        if (x21 == 0) goto B32;
         // cmp w8, w9
         if (ArmCondition.HS) goto B31;
         if (x0 == 0) goto B33;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B29;
         // fcmp s8, #0.0
-        if (ArmCondition.NE) goto B23;
-        if (x22 == 0) goto B35;
+        if (ArmCondition.NE) goto B71;
+        if (x21 == 0) goto B35;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B34;
         UnityEngine.Transform.set_localScale(/* … */);
         goto B12;
 
-    B23:
+    B71:
         UnresolvedCall();
         // fcmp s0, s10
-        if (x22 == 0) goto B37;
+        if (x21 == 0) goto B37;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B36;
         UnityEngine.Transform.set_localScale(/* … */);

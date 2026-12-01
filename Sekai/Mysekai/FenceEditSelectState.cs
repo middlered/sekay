@@ -14,7 +14,7 @@ class FenceEditSelectState
 
     private void CreatePlannedLayoutDataList()
     {
-        // Generated implementations: 1, 140 bytes total.
+        // Generated implementations: 1, 168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -42,27 +42,27 @@ class FenceEditSelectState
         if (ArmCondition.LT) goto B90;
         // cmp w8, #1
         if (ArmCondition.LT) goto B90;
-        goto B21;
+        goto B115;
 
-    B98:
+    B114:
         // cmp w9, w8
         if (ArmCondition.EQ) goto B90;
 
-    B21:
+    B115:
         goto B15;
 
     B22:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B99:
-        // cmp w27, w8
-        if (ArmCondition.EQ) goto B98;
+    B116:
+        // cmp w28, w8
+        if (ArmCondition.EQ) goto B114;
 
     B15:
-        if (w8 != 0) goto B100;
+        if (w8 != 0) goto B117;
         UnresolvedCall();
 
-    B100:
+    B117:
         CallConstructor<Mysekai.GridPosition>(/* … */);
         if (x8 == 0) goto B91;
         if (x8 == 0) goto B91;
@@ -70,24 +70,24 @@ class FenceEditSelectState
         Mysekai.MysekaiSiteModel.GetTileData(/* … */);
         if (w8 == 0) goto B30;
         _ = Mysekai.TileData.IsNull;
-        if ((w0 & (1UL << 0)) != 0) goto B99;
+        if ((w0 & (1UL << 0)) != 0) goto B116;
         goto B31;
 
     B30:
         UnresolvedCall();
         _ = Mysekai.TileData.IsNull;
-        if ((w0 & (1UL << 0)) != 0) goto B99;
+        if ((w0 & (1UL << 0)) != 0) goto B116;
 
     B31:
         if (w8 == 0) goto B34;
         _ = Mysekai.TileData.IsJointExists;
-        if (w0 == 0) goto B99;
+        if (w0 == 0) goto B116;
         goto B35;
 
     B34:
         UnresolvedCall();
         _ = Mysekai.TileData.IsJointExists;
-        if (w0 == 0) goto B99;
+        if (w0 == 0) goto B116;
 
     B35:
         if (w8 != 0) goto B37;
@@ -103,24 +103,24 @@ class FenceEditSelectState
         if ((w0 & (1UL << 0)) == 0) goto B22;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B43;
+        if ((w9 & (1UL << 0)) != 0) goto B118;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B44;
-        goto B105;
+        goto B119;
 
-    B43:
-        if ((w9 & (1UL << 0)) != 0) goto B105;
+    B118:
+        if ((w9 & (1UL << 0)) != 0) goto B119;
 
     B44:
         UnresolvedCall();
 
-    B105:
+    B119:
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B61;
+        if (x21 == 0) goto B62;
         UnresolvedCall();
-        if (x8 == 0) goto B62;
-        if (x0 == 0) goto B63;
+        if (x8 == 0) goto B63;
+        if (x0 == 0) goto B61;
         _ = Mysekai.FenceEditModel.PlanningDataList;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -131,7 +131,7 @@ class FenceEditSelectState
         Mysekai.FixtureManager.GetFixture(/* … */);
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B39;
-        if (x22 == 0) goto B65;
+        if (x21 == 0) goto B65;
         _ = Mysekai.FixtureController.FixtureId;
         if (w8 != 0) goto B54;
         UnresolvedCall();
@@ -201,7 +201,7 @@ class FenceEditSelectState
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 == 0) goto B99;
+        if (x21 == 0) goto B116;
         UnresolvedCall();
 
     B90:
@@ -246,23 +246,24 @@ class FenceEditSelectState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B22;
         if (x8 == 0) goto B22;
-        if (w8 == 0) goto B21;
-        if (w8 != 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B31;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B7:
+    B28:
         Mysekai.SiteLayoutUtility.GetTouchedTile(/* … */);
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
     B9:
         Mysekai.GridPosition.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B21;
+        if ((w0 & (1UL << 0)) != 0) goto B31;
         if (x8 == 0) goto B22;
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B23:
+    B30:
         Mysekai.GridPosition.op_Addition(/* … */);
         if (x21 == 0) goto B22;
         Mysekai.FenceEditModel.SetDragEnd(/* … */);
@@ -278,7 +279,7 @@ class FenceEditSelectState
         if (x0 == 0) goto B22;
         Mysekai.ScreenLayerSiteEditMode.DrawMultiSelectArea(/* … */);
 
-    B21:
+    B31:
         return;
 
     B22:
@@ -296,7 +297,8 @@ class FenceEditSelectState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         if (x8 == 0) goto B12;
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (x8 == 0) goto B12;
         if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
@@ -571,23 +573,23 @@ class FenceEditSelectState
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B23;
+        if (x19 == 0) goto B21;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B26;
         if (w8 != 0) goto B11;
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B21;
         CallIndirect(x9);
-        if (x8 == 0) goto B23;
-        if (x8 == 0) goto B19;
-        // cmp x21, #0
-        // ccmp x8, x21, #4, ne
-        if (ArmCondition.NE) goto B20;
+        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B30;
+        // cmp x0, #0
+        // ccmp x8, x0, #4, ne
+        if (ArmCondition.NE) goto B31;
 
     B11:
         return;
 
     B26:
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B21;
         if (x8 == 0) goto B17;
         if (w8 != 0) goto B16;
 
@@ -601,18 +603,18 @@ class FenceEditSelectState
         if (w8 != 0) goto B16;
         goto B15;
 
-    B19:
-        if (x21 == 0) goto B11;
+    B30:
+        if (x0 == 0) goto B11;
 
-    B20:
-        if (w8 != 0) goto B22;
+    B31:
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B22:
+    B33:
         Mysekai.SiteLayoutUtility.ShowLongTouchGauge(/* … */);
         return;
 
-    B23:
+    B21:
         UnresolvedCall();
     }
 
@@ -700,7 +702,7 @@ class FenceEditSelectState
 
     private void SetFocusMultiTarget()
     {
-        // Generated implementations: 1, 80 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -760,23 +762,24 @@ class FenceEditSelectState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
         if (x8 == 0) goto B24;
-        if (w8 == 0) goto B23;
-        if (w8 != 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B7:
+    B31:
         Mysekai.SiteLayoutUtility.GetTouchedTile(/* … */);
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
     B9:
         Mysekai.GridPosition.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B23;
+        if ((w0 & (1UL << 0)) != 0) goto B34;
         if (x8 == 0) goto B24;
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B25:
+    B33:
         Mysekai.GridPosition.op_Addition(/* … */);
         if (x21 == 0) goto B24;
         Mysekai.FenceEditModel.SetDragStart(/* … */);
@@ -798,7 +801,7 @@ class FenceEditSelectState
         if (x8 == 0) goto B24;
         Mysekai.ScreenLayerSiteEditMode.DrawMultiSelectArea(/* … */);
 
-    B23:
+    B34:
         return;
 
     B24:

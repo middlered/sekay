@@ -13,23 +13,23 @@ class SpineUtility
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B7;
         MasterDataManager.GetMasterCostume2d(/* … */);
-        if (x0 == 0) goto B6;
-        if (x0 == 0) goto B6;
+        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B10;
         TailCall(Sekai.SpineUtility.IsV2SpineModel);
 
-    B6:
+    B10:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B8:
+    B12:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
-    B9:
+    B7:
         UnresolvedCall();
     }
 
@@ -43,10 +43,10 @@ class SpineUtility
     B2:
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B6;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 

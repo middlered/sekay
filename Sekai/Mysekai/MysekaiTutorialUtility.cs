@@ -5,20 +5,22 @@ class MysekaiTutorialUtility
 {
     public static bool CanUseTutorialMissionPanel()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B41;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
 
-    B2:
-        if (w8 != 0) goto B6;
+    B40:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B6;
         goto B37;
 
-    B4:
+    B41:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
 
-    B5:
+    B42:
         UnresolvedCall();
-        if (w8 == 0) goto B37;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B37;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -34,16 +36,16 @@ class MysekaiTutorialUtility
         // cmn w8, #4
         if (ArmCondition.LS) goto B37;
         return Result();
-        // cmn w8, #3
-        if (ArmCondition.LO) goto B37;
-        return Result();
         // cmp w8, #1
         if (ArmCondition.NE) goto B37;
         return Result();
         // tst w8, #0xfffffffd
         return Result();
-        // cmn w8, #2
-        if (ArmCondition.LO) goto B37;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B37;
+        return Result();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B37;
         return Result();
         // cmn w8, #3
         if (ArmCondition.LO) goto B37;
@@ -57,11 +59,11 @@ class MysekaiTutorialUtility
         // cmn w8, #3
         if (ArmCondition.LO) goto B37;
         return Result();
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B37;
+        // cmn w8, #2
+        if (ArmCondition.LO) goto B37;
         return Result();
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B37;
+        // cmn w8, #3
+        if (ArmCondition.LO) goto B37;
         return Result();
         // cmp w8, #1
         if (ArmCondition.NE) goto B37;
@@ -79,20 +81,12 @@ class MysekaiTutorialUtility
 
     public static bool CanUseTutorialSiteEditButton()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
 
-    B2:
-        if (w8 != 0) goto B6;
-        goto B18;
-
-    B4:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        if (w8 == 0) goto B18;
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -107,8 +101,20 @@ class MysekaiTutorialUtility
         if (ArmCondition.EQ) goto B17;
         // cmp w19, #0x17
         // ccmp w8, #1, #0, eq
-        if (ArmCondition.NE) goto B16;
-        goto B18;
+        if (ArmCondition.NE) goto B29;
+        return Result();
+
+    B25:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+
+    B26:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B6;
+
+    B27:
+        return Result();
 
     B13:
         // cmp w19, #5
@@ -117,14 +123,12 @@ class MysekaiTutorialUtility
         if (ArmCondition.EQ) goto B17;
         // cmp w19, #0xb
         // ccmp w8, #1, #0, eq
-        if (ArmCondition.EQ) goto B18;
-
-    B16:
+        if (ArmCondition.NE) goto B29;
         return Result();
 
     B17:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B16;
+        if (ArmCondition.NE) goto B29;
 
     B18:
         return Result();
@@ -132,7 +136,9 @@ class MysekaiTutorialUtility
     B19:
         // cmn w8, #3
         if (ArmCondition.HS) goto B18;
-        goto B16;
+
+    B29:
+        return Result();
 
     B21:
         UnresolvedCall();
@@ -140,11 +146,22 @@ class MysekaiTutorialUtility
 
     public static bool CanUseTutorialSiteMapButton()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
 
-    B2:
-        if (w8 == 0) goto B12;
+    B28:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
+        goto B3;
+
+    B30:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B31:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
 
     B3:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -154,57 +171,42 @@ class MysekaiTutorialUtility
         // cmp w19, #0xb
         if (ArmCondition.LE) goto B13;
         // cmp w19, #0xf
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B34;
         // cmp w19, #0x13
         if (ArmCondition.EQ) goto B19;
         // cmp w19, #0x17
         // ccmp w8, #1, #0, eq
-        if (ArmCondition.NE) goto B25;
-        return Result();
-
-    B10:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B11:
-        UnresolvedCall();
-        if (w8 != 0) goto B3;
-
-    B12:
-        return Result();
+        if (ArmCondition.NE) goto B18;
+        goto B20;
 
     B13:
         // cmp w19, #2
-        if (ArmCondition.EQ) goto B21;
+        if (ArmCondition.EQ) goto B36;
         // cmp w19, #3
-        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.EQ) goto B19;
         // cmp w19, #0xb
         // ccmp w8, #1, #0, eq
-        if (ArmCondition.NE) goto B25;
-        return Result();
+        if (ArmCondition.EQ) goto B20;
 
-    B17:
-        // cmn w8, #4
-        if (ArmCondition.LO) goto B25;
+    B18:
         return Result();
 
     B19:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B25;
+        if (ArmCondition.NE) goto B18;
+
+    B20:
         return Result();
 
-    B21:
+    B34:
+        // cmn w8, #4
+        if (ArmCondition.HS) goto B20;
+        goto B18;
+
+    B36:
         // cmn w8, #2
-        if (ArmCondition.LO) goto B25;
-        return Result();
-
-    B23:
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B25;
-        return Result();
-
-    B25:
-        return Result();
+        if (ArmCondition.HS) goto B20;
+        goto B18;
 
     B26:
         UnresolvedCall();
@@ -444,18 +446,18 @@ class MysekaiTutorialUtility
 
     public static UniTask SetupTutorialEditActionSelector()
     {
-        // Async MoveNext: 1468 bytes, 82 blocks, 34 conditional branches.
+        // Async MoveNext: 1432 bytes, 79 blocks, 31 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x1
         // Async call: Sekai.Mysekai.TutorialSetupEditSelectorEventData..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1704 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1668 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -509,21 +511,21 @@ class MysekaiTutorialUtility
         if (x0 == 0) goto B25;
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B25;
-        if (x9 == 0) goto B18;
+        if (x9 == 0) goto B27;
 
     B16:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B28;
         if (ArmCondition.NE) goto B16;
 
-    B18:
+    B27:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B21;
         goto B25;
 
-    B20:
-        CallIndirect(x8);
+    B28:
+        CallIndirect(x9);
         if (x0 == 0) goto B25;
 
     B21:
@@ -585,21 +587,21 @@ class MysekaiTutorialUtility
         if (x0 == 0) goto B24;
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B24;
-        if (x9 == 0) goto B18;
+        if (x9 == 0) goto B26;
 
     B16:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B27;
         if (ArmCondition.NE) goto B16;
 
-    B18:
+    B26:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B21;
         goto B24;
 
-    B20:
-        CallIndirect(x8);
+    B27:
+        CallIndirect(x9);
         if (x0 == 0) goto B24;
 
     B21:

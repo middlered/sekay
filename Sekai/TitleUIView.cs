@@ -107,7 +107,7 @@ class TitleUIView
 
     public void HideCover()
     {
-        // Generated implementations: 3, 144 bytes total.
+        // Generated implementations: 3, 136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -397,7 +397,7 @@ class TitleUIView
 
     public void StartUILayerAnimation()
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -427,10 +427,10 @@ class TitleUIView
 
     public bool get_EnableTapStart()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

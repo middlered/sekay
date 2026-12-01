@@ -37,15 +37,15 @@ class MasterPenlightColorModel
 
     public static MasterPenlightColorModel CreateDummyModel(int id, string colorCode, UnitType unitType = (UnitType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<MasterPenlightColor>(/* … */);
-        if (x21 == 0) goto B4;
+        if (x20 == 0) goto B4;
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
@@ -87,14 +87,35 @@ class MasterPenlightColorModel
     B7:
         if (x0 == 0) goto B16;
         _ = MasterPenlightColor.UnitType;
-        // cmp w8, #5
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x10);
+        // cmp w0, #3
+        if (ArmCondition.GT) goto B21;
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B12;
+        // cmp w0, #2
+        if (ArmCondition.EQ) goto B14;
+        // cmp w0, #3
+        if (ArmCondition.NE) goto B6;
         return Result();
+
+    B21:
+        // cmp w0, #4
+        if (ArmCondition.EQ) goto B13;
+        // cmp w0, #5
+        if (ArmCondition.EQ) goto B15;
+        // cmp w0, #6
+        if (ArmCondition.NE) goto B6;
         return Result();
+
+    B12:
         return Result();
+
+    B13:
         return Result();
+
+    B14:
         return Result();
+
+    B15:
         return Result();
 
     B16:
@@ -122,19 +143,36 @@ class MasterPenlightColorModel
 
     B5:
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B15;
 
     B6:
         return Result();
 
-    B7:
+    B15:
+        // cmp w8, #3
+        if (ArmCondition.LE) goto B19;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x10);
+        if (ArmCondition.EQ) goto B11;
+        // cmp w8, #6
+        if (ArmCondition.EQ) goto B12;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B6;
         return Result();
+
+    B19:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B13;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B6;
         return Result();
+
+    B11:
         return Result();
+
+    B12:
         return Result();
+
+    B13:
         return Result();
 
     B14:
@@ -143,19 +181,19 @@ class MasterPenlightColorModel
 
     public string get_AssetbundleName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_CharacterId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -166,19 +204,19 @@ class MasterPenlightColorModel
 
     public string get_Description()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_Id()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -190,20 +228,20 @@ class MasterPenlightColorModel
 
     public bool get_IsOff()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmn w8, #1
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_Name()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -214,10 +252,10 @@ class MasterPenlightColorModel
 
     public int get_Seq()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -228,10 +266,10 @@ class MasterPenlightColorModel
 
     public string get_Unit()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -242,10 +280,10 @@ class MasterPenlightColorModel
 
     private string get_colorCode()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -5,10 +5,10 @@ class SlideNoticeDriver<__Il2CppFullySharedGenericType, object>
 {
     public SlideNoticeDriver(int index, int maxQueueCount, T cell, RectTransform rectTransform, SlideNoticeDefine.ActionType actionType)
     {
-        if (w9 != 0) goto B2;
+        if ((w9 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -30,25 +30,23 @@ class SlideNoticeDriver<__Il2CppFullySharedGenericType, object>
         if (ArmCondition.EQ) goto B6;
         if (w23 != 0) goto B9;
         if (x22 == 0) goto B14;
-        _ = UnityEngine.RectTransform.anchoredPosition;
-        _ = UnityEngine.RectTransform.anchoredPosition;
-        goto B8;
+        goto B19;
 
     B6:
         if (x22 == 0) goto B14;
-        _ = UnityEngine.RectTransform.anchoredPosition;
-        _ = UnityEngine.RectTransform.anchoredPosition;
 
-    B8:
+    B19:
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        _ = UnityEngine.RectTransform.anchoredPosition;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B9:
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B11:
+    B20:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -86,20 +84,16 @@ class SlideNoticeDriver<__Il2CppFullySharedGenericType, object>
         UnresolvedCall();
         if (x0 == 0) goto B18;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B5:
+    B20:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if (x23 != 0) goto B9;
-        goto B14;
-
-    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
-        if (x23 == 0) goto B14;
 
-    B9:
+    B22:
+        if (x23 == 0) goto B23;
         if (x9 == 0) goto B13;
 
     B11:
@@ -110,9 +104,9 @@ class SlideNoticeDriver<__Il2CppFullySharedGenericType, object>
     B13:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B24;
 
-    B14:
+    B23:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -123,13 +117,13 @@ class SlideNoticeDriver<__Il2CppFullySharedGenericType, object>
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B24:
         return;
 
     B16:
         CallIndirect(x8);
-        if (w0 != 0) goto B14;
-        goto B15;
+        if (w0 != 0) goto B23;
+        goto B24;
 
     B18:
         UnresolvedCall();
@@ -202,15 +196,16 @@ class SlideNoticeDriver<__Il2CppFullySharedGenericType, object>
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B4:
+    B15:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
         if (x19 == 0) goto B12;
-
-    B6:
         if (x9 == 0) goto B10;
 
     B8:
@@ -221,10 +216,6 @@ class SlideNoticeDriver<__Il2CppFullySharedGenericType, object>
     B10:
         UnresolvedCall();
         goto B14;
-
-    B11:
-        UnresolvedCall();
-        if (x19 != 0) goto B6;
 
     B12:
         return Result();

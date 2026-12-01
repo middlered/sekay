@@ -10,10 +10,10 @@ class IDCopyCompleteSubWindowDialog
 
     public void Setup(string id)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -10,7 +10,7 @@ class ScreenLayerCharacterRankCharacterSelect
 
     private bool CheckCharacterReadHistory(int characterId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -33,21 +33,21 @@ class ScreenLayerCharacterRankCharacterSelect
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B45;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B57;
 
     B7:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B10;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B57:
         UnresolvedCall();
-        goto B11;
+        goto B58;
 
     B10:
 
-    B11:
-        CallIndirect(x8);
+    B58:
+        CallIndirect(x9);
 
     B12:
         if (x19 == 0) goto B41;
@@ -160,24 +160,24 @@ class ScreenLayerCharacterRankCharacterSelect
 
     private UniTask<bool> ExecuteAPI(UserCharacter beforeCharacter, int characterId)
     {
-        // Async MoveNext: 1280 bytes, 61 blocks, 24 conditional branches.
+        // Async MoveNext: 1232 bytes, 58 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: Sekai.PutUserCharacterMissionReceiveAPI..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1388 bytes total.
+        // Generated implementations: 3, 1340 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -188,11 +188,13 @@ class ScreenLayerCharacterRankCharacterSelect
 
     private UniTask ExecutePutUserCharacterMissionReceiveAPI()
     {
-        // Async MoveNext: 3272 bytes, 174 blocks, 67 conditional branches.
+        // Async MoveNext: 2892 bytes, 166 blocks, 61 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.CharacterSelectCellBase.StartAnimation x1
         // Async call: Sekai.HeaderUtility.SetEnableHeader x2
         // Async call: Sekai.MasterDataManager.GetMasterGameCharacter x1
+        // Async call: Sekai.ScreenLayerCharacterRankCharacterSelect.ExecuteAPI x1
+        // Async call: Sekai.ScreenLayerCharacterRankCharacterSelect.ReceivedProcess x1
         // Async call: Sekai.ScreenLayerCharacterRankCharacterSelect.UpdateCharacterReadHistory x1
         // Async call: Sekai.ScreenLayerCharacterRankCharacterSelect.UpdateTabReadHistory x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
@@ -206,11 +208,11 @@ class ScreenLayerCharacterRankCharacterSelect
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 3, 3328 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2948 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -247,12 +249,12 @@ class ScreenLayerCharacterRankCharacterSelect
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -287,10 +289,10 @@ class ScreenLayerCharacterRankCharacterSelect
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B26;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 != 0) goto B24;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B24:
+    B38:
         UnityEngine.Object.op_Inequality(/* … */);
         return;
 
@@ -464,7 +466,7 @@ class ScreenLayerCharacterRankCharacterSelect
 
     private UniTask ReceivedProcess(UserCharacter beforeCharacter, int characterId, UserCharacterMissionV2Status[] _prevStatusMissions)
     {
-        // Async MoveNext: 2952 bytes, 196 blocks, 86 conditional branches.
+        // Async MoveNext: 2852 bytes, 187 blocks, 78 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: CP.SystemUtility.WaitForSeconds x1
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
@@ -474,11 +476,11 @@ class ScreenLayerCharacterRankCharacterSelect
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.UserDataManager.GetCharacter x1
-        // Generated implementations: 2, 2964 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2864 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -490,7 +492,7 @@ class ScreenLayerCharacterRankCharacterSelect
 
     private void SetupBulkReceiveButton()
     {
-        // Generated implementations: 1, 184 bytes total.
+        // Generated implementations: 1, 180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -544,12 +546,12 @@ class ScreenLayerCharacterRankCharacterSelect
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -603,7 +605,7 @@ class ScreenLayerCharacterRankCharacterSelect
 
     private void UpdateTabReadHistory()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -626,45 +628,45 @@ class ScreenLayerCharacterRankCharacterSelect
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B84;
         MasterDataManager.GetMasterGameCharacterList(/* … */);
-        if (w8 == 0) goto B7;
-        if (x22 == 0) goto B8;
+        if (w8 == 0) goto B77;
+        if (x21 == 0) goto B78;
 
     B5:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 != 0) goto B11;
-        goto B65;
+        goto B84;
 
-    B7:
+    B77:
         UnresolvedCall();
-        if (x22 != 0) goto B5;
+        if (x21 != 0) goto B5;
 
-    B8:
-        if (w9 != 0) goto B10;
+    B78:
+        if (w9 != 0) goto B79;
         UnresolvedCall();
 
-    B10:
+    B79:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B65;
+        if (x20 == 0) goto B84;
 
     B11:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B84;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B13:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B54;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B80:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -679,12 +681,12 @@ class ScreenLayerCharacterRankCharacterSelect
     B20:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B81:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -742,16 +744,16 @@ class ScreenLayerCharacterRankCharacterSelect
     B45:
         UnresolvedCall();
         goto B64;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
 
-    B52:
+    B82:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B60;
+        if (ArmCondition.NE) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         goto B33;
@@ -760,22 +762,16 @@ class ScreenLayerCharacterRankCharacterSelect
 
     B55:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B74;
+        if (x20 != 0) goto B89;
 
     B56:
         // cmp w8, #8
         if (ArmCondition.NE) goto B59;
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B84;
         UI.UIPartsLeftTabListBase.Refresh(/* … */);
 
     B59:
         return;
-
-    B60:
-
-    B61:
-        UnresolvedCall();
-        goto B72;
 
     B62:
         UnresolvedCall();
@@ -786,31 +782,34 @@ class ScreenLayerCharacterRankCharacterSelect
 
     B64:
 
-    B65:
+    B84:
         UnresolvedCall();
-        goto B61;
-        goto B71;
-        goto B68;
 
-    B68:
-        goto B71;
-        goto B71;
-        goto B71;
+    B85:
+        UnresolvedCall();
+        goto B87;
+        goto B72;
+        goto B86;
 
-    B71:
+    B86:
+
+    B87:
+        goto B72;
+        goto B72;
+        goto B72;
 
     B72:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B75;
+        if (ArmCondition.NE) goto B90;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B56;
 
-    B74:
+    B89:
         UnresolvedCall();
 
-    B75:
+    B90:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

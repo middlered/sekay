@@ -5,10 +5,10 @@ class AdRewardManager
 {
     public AdRewardManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(CP.SingletonMonoBehaviour<object>..ctor);
     }
 
@@ -107,37 +107,51 @@ class AdRewardManager
         // cmp w20, #1
         if (ArmCondition.EQ) goto B19;
         if (w20 != 0) goto B27;
-        if ((w8 & (1UL << 0)) == 0) goto B38;
-        if (w8 == 0) goto B39;
+        if ((w8 & (1UL << 0)) == 0) goto B43;
+        if (w8 == 0) goto B44;
 
     B7:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B40;
+        if (w0 != 0) goto B45;
 
     B8:
-        if (w8 == 0) goto B42;
+        if (w8 == 0) goto B47;
 
-    B9:
+    B57:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B56;
+        if (x21 == 0) goto B56;
         goto B25;
+
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B38;
+        if (w8 == 0) goto B39;
+
+    B21:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B40;
+
+    B22:
+        if (w8 == 0) goto B42;
+
+    B58:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x21 == 0) goto B56;
+
+    B25:
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+
+    B26:
+        return;
 
     B11:
         // cmn w21, #1
         if (ArmCondition.EQ) goto B26;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B14:
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        CallConstructor<PutUserAdRewardAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -145,33 +159,10 @@ class AdRewardManager
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B56;
+        if (x24 == 0) goto B56;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B56;
         TailCall(Sekai.APICoreParam.set_ModuleMaintenanceType);
-
-    B19:
-        if ((w8 & (1UL << 0)) == 0) goto B43;
-        if (w8 == 0) goto B44;
-
-    B21:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B45;
-
-    B22:
-        if (w8 == 0) goto B47;
-
-    B23:
-        _ = ScreenManager.Instance;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B56;
-
-    B25:
-        ScreenManager.Show1ButtonDialog<object>(/* … */);
-
-    B26:
-        return;
 
     B27:
         UnresolvedCall();
@@ -204,39 +195,39 @@ class AdRewardManager
 
     B38:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B21;
 
     B39:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B22;
 
     B40:
         if (x0 == 0) goto B56;
         AdLoadingIndicator.Hide(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B58;
 
     B42:
         UnresolvedCall();
-        goto B9;
+        goto B58;
 
     B43:
         UnresolvedCall();
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B7;
 
     B44:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B22;
+        if (w0 == 0) goto B8;
 
     B45:
         if (x0 == 0) goto B56;
         AdLoadingIndicator.Hide(/* … */);
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B57;
 
     B47:
         UnresolvedCall();
-        goto B23;
+        goto B57;
 
     B48:
         UnresolvedCall();
@@ -324,7 +315,7 @@ class AdRewardManager
 
     public void DisplayAd(string adRewardPlayType, Action<AdRewardManager.AdRewardState, UserResource[]> callback, Nullable<int> gameCharacterId, int shopItemId = -1)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -337,8 +328,8 @@ class AdRewardManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B14:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return;
 
     B4:
@@ -351,16 +342,16 @@ class AdRewardManager
         if (x20 == 0) goto B13;
         System.String.Equals(/* … */);
         // cmp w0, #0
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B9:
+    B15:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B13;
+        if (x24 == 0) goto B13;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B13;
         TailCall(Sekai.Dialog.AdRewardConfirmDialog.Setup);
@@ -497,10 +488,10 @@ class AdRewardManager
 
     private static bool IsEnableEventCheck(string rewardType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B4;
         EventUtility.GetMasterEventInSession(/* … */);
@@ -543,7 +534,8 @@ class AdRewardManager
         if (x0 == 0) goto B21;
         MasterDataManager.GetMasterAdReward(/* … */);
         if (x0 == 0) goto B8;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
         AdRewardManager.CheckDailyLimit(/* … */);
@@ -572,20 +564,20 @@ class AdRewardManager
 
     private void LoadRewardedAd()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         AdRewardManager.DisableUIOperation(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x22 == 0) goto B4;
         TailCall(AppLovinManager.LoadAd);
 
     B4:
@@ -594,7 +586,7 @@ class AdRewardManager
 
     private void OnClickDisplayAd()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -605,7 +597,7 @@ class AdRewardManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         AdRewardManager.DisableUIOperation(/* … */);
         UnresolvedCall();
         CallConstructor<PostUserAdRewardAPI>(/* … */);
@@ -616,7 +608,7 @@ class AdRewardManager
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B5;
+        if (x24 == 0) goto B5;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -667,16 +659,16 @@ class AdRewardManager
         AdLoadingIndicator.Hide(/* … */);
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B12:
+    B15:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x22 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -701,7 +693,7 @@ class AdRewardManager
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x22 == 0) goto B14;
         TailCall(AppLovinManager.LoadAd);
 
     B6:
@@ -843,16 +835,16 @@ class AdRewardManager
 
     private void OnSucceededAdLoad()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(AppLovinManager.ShowRewardedAd);
 
     B4:
@@ -883,58 +875,41 @@ class AdRewardManager
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B25;
-        if (x8 == 0) goto B25;
+        if (x20 == 0) goto B14;
+        if (x8 == 0) goto B14;
         // cmp w8, #0x190
-        if (ArmCondition.NE) goto B11;
-        if (x19 == 0) goto B25;
-        if (x8 == 0) goto B25;
+        if (ArmCondition.NE) goto B28;
+        if (x19 == 0) goto B14;
+        if (x8 == 0) goto B14;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B27;
+
+    B9:
         UnresolvedCall();
 
-    B10:
-        goto B20;
+    B27:
+        WordingManager.Get(/* … */);
+        UnresolvedCall();
+        CallConstructor<APIErrorHandleActionAssign>(/* … */);
+        return Result();
 
-    B11:
+    B28:
         return Result();
 
     B12:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
+        if ((w0 & (1UL << 0)) == 0) goto B31;
+        if (w8 != 0) goto B27;
+        goto B9;
 
-    B15:
-        goto B20;
-
-    B16:
+    B31:
         System.String.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B22;
-        if (w9 != 0) goto B19;
-        UnresolvedCall();
+        // cmp w8, #0
+        if (w9 != 0) goto B27;
+        goto B9;
 
-    B19:
-
-    B20:
-        WordingManager.Get(/* … */);
-        UnresolvedCall();
-
-    B21:
-        CallConstructor<APIErrorHandleActionAssign>(/* … */);
-        return Result();
-
-    B22:
-        if (w9 != 0) goto B24;
-        UnresolvedCall();
-
-    B24:
-        WordingManager.Get(/* … */);
-        UnresolvedCall();
-        goto B21;
-
-    B25:
+    B14:
         UnresolvedCall();
     }
 

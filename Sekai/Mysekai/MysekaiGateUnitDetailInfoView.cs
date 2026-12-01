@@ -5,21 +5,21 @@ class MysekaiGateUnitDetailInfoView
 {
     public MysekaiGateUnitDetailInfoView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiGateDetailInfoViewBase<__Il2CppFullySharedGenericType>..ctor);
     }
 
     public UniTask PlayLevelUpEffectAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1140 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1092 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -77,10 +77,10 @@ class MysekaiGateUnitDetailInfoView
         Mysekai.MysekaiGateUnitDetailLevelUpView.Setup(/* … */);
         if (x8 == 0) goto B18;
         if (x21 == 0) goto B18;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B11:
+    B19:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -112,10 +112,10 @@ class MysekaiGateUnitDetailInfoView
 
     public override void Setup(MysekaiGateUnitDetailInfoViewDataModel viewDataModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         TailCall(Sekai.Mysekai.MysekaiGateUnitDetailInfoView.Setup);
     }
@@ -134,7 +134,8 @@ class MysekaiGateUnitDetailInfoView
     private void SetupLevelUpMaterialView()
     {
         if (x8 == 0) goto B10;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B10;
@@ -161,7 +162,8 @@ class MysekaiGateUnitDetailInfoView
 
     B2:
         if (x8 == 0) goto B8;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B8;
         UnityEngine.Behaviour.set_enabled(/* … */);
         UnresolvedCall();

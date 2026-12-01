@@ -5,7 +5,7 @@ class ReviewButton
 {
     static ReviewButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13,7 +13,7 @@ class ReviewButton
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -61,7 +61,7 @@ class ReviewButton
 
     private UniTask PlayActivatingAsync()
     {
-        // Async MoveNext: 1996 bytes, 112 blocks, 49 conditional branches.
+        // Async MoveNext: 1956 bytes, 109 blocks, 46 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
@@ -69,11 +69,11 @@ class ReviewButton
         // Async call: Sekai.Extensions.TransformExtensions.DestroyAllChildren x1
         // Async call: System.String.Concat x1
         // Async call: UnityEngine.Object.Instantiate<object> x1
-        // Generated implementations: 2, 2008 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1968 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -83,17 +83,17 @@ class ReviewButton
 
     private UniTask PlayAsync(string stateName)
     {
-        // Async MoveNext: 1148 bytes, 75 blocks, 31 conditional branches.
+        // Async MoveNext: 1092 bytes, 72 blocks, 28 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.UI.Selectable.set_interactable x2
-        // Generated implementations: 2, 1160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -120,19 +120,17 @@ class ReviewButton
         // cmp w8, #2
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x8 == 0) goto B17;
-        // cmp w9, #2
-        if (ArmCondition.NE) goto B13;
-        if (w8 != 0) goto B12;
+        // cmp w10, #2
+        if (ArmCondition.NE) goto B22;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B12:
-        goto B16;
+    B21:
+        TailCall(Sekai.Extensions.AnimatorExtensions.PlaySkip);
 
-    B13:
-        if (w8 != 0) goto B15;
+    B22:
+        if (w9 != 0) goto B16;
         UnresolvedCall();
-
-    B15:
 
     B16:
         TailCall(Sekai.Extensions.AnimatorExtensions.PlaySkip);
@@ -161,26 +159,26 @@ class ReviewButton
         UnresolvedCall();
 
     B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B9:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        goto B13;
+        goto B30;
 
     B10:
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B12:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B30:
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
@@ -201,10 +199,10 @@ class ReviewButton
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B21:
+    B32:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -230,7 +228,8 @@ class ReviewButton
         UnresolvedCall();
         if (x8 == 0) goto B6;
         _ = UnityEngine.Component.gameObject;
-        if (w21 == 0) goto B4;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B6;
         UnityEngine.GameObject.SetActive(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);

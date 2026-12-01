@@ -5,7 +5,7 @@ class MysekaiRankUtility
 {
     public static Dictionary<int, MysekaiReleaseConditionType[]> CreateMysekaiRankReleaseDataList()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -124,7 +124,7 @@ class MysekaiRankUtility
 
     public static string GetMysekaiRankReleaseMessage(MysekaiReleaseConditionType conditionType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -133,43 +133,59 @@ class MysekaiRankUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
+        // cmp w19, #1
+        if (ArmCondition.LE) goto B24;
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B11;
+        // cmp w19, #3
+        if (ArmCondition.EQ) goto B14;
         // cmp w19, #4
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B7;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
         TailCall(Sekai.WordingManager.Get);
 
-    B7:
-        return Result();
+    B24:
+        if (w19 == 0) goto B17;
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B7;
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
     B10:
         TailCall(Sekai.WordingManager.Get);
+
+    B11:
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
     B13:
         TailCall(Sekai.WordingManager.Get);
+
+    B14:
         if (w8 != 0) goto B16;
         UnresolvedCall();
 
     B16:
         TailCall(Sekai.WordingManager.Get);
+
+    B17:
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
     B19:
         TailCall(Sekai.WordingManager.Get);
+
+    B7:
+        return Result();
     }
 
     public static string GetMysekaiRankReleaseWord(MysekaiReleaseConditionType conditionType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -177,20 +193,36 @@ class MysekaiRankUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
+        // cmp w19, #1
+        if (ArmCondition.LE) goto B21;
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B4;
+        // cmp w19, #3
+        if (ArmCondition.EQ) goto B6;
         // cmp w19, #4
-        if (ArmCondition.HI) goto B14;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B14;
+        if (w8 != 0) goto B5;
+        goto B13;
+
+    B21:
+        if (w19 == 0) goto B8;
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B14;
+        if (w8 != 0) goto B5;
+        goto B13;
+
+    B4:
         if (w8 == 0) goto B13;
 
     B5:
         TailCall(Sekai.WordingManager.Get);
+
+    B6:
         if (w8 != 0) goto B5;
         goto B13;
-        if (w8 != 0) goto B5;
-        goto B13;
-        if (w8 != 0) goto B5;
-        goto B13;
+
+    B8:
         if (w8 != 0) goto B5;
 
     B13:
@@ -216,7 +248,7 @@ class MysekaiRankUtility
     B2:
         if (x19 == 0) goto B14;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B24;
         if (w8 != 0) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
@@ -226,15 +258,24 @@ class MysekaiRankUtility
         if (x0 == 0) goto B14;
         MasterDataManager.GetMasterMysekaiSite(/* … */);
         if (x0 == 0) goto B14;
-        // cmp w9, #3
-        if (ArmCondition.HI) goto B16;
-        TailJumpIndirect(x11);
-        return Result();
-
-    B12:
-        return Result();
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B25;
+        if (w8 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B30;
         Mysekai.MysekaiRankUtility.IsReleaseSite(/* … */);
         // cmp w0, #0
+        return Result();
+
+    B24:
+        return Result();
+
+    B25:
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B28;
+        return Result();
+
+    B27:
         return Result();
 
     B14:
@@ -248,16 +289,20 @@ class MysekaiRankUtility
         UnresolvedCall();
         goto B19;
 
-    B16:
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B18;
+    B28:
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         CP.LogUtility.LogError(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B18;
+
+    B30:
         UnresolvedCall();
         UnresolvedCall();
 
@@ -480,7 +525,7 @@ class MysekaiRankUtility
 
     public static MasterMysekaiRankRelease GetUnlockedMasterMysekaiRankRelease(int currentMysekaiRank, int siteId)
     {
-        // Generated implementations: 4, 236 bytes total.
+        // Generated implementations: 4, 224 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -507,45 +552,24 @@ class MysekaiRankUtility
         MasterDataManager.GetMasterMysekaiRankReleases(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) != 0) goto B27;
         if (w8 == 0) goto B19;
         if (x21 == 0) goto B20;
 
     B7:
         if (x20 == 0) goto B23;
 
-    B8:
+    B25:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAll(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
-
-    B10:
-        return Result();
-
-    B11:
+        if ((w0 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAll(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
+        if ((w0 & (1UL << 0)) == 0) goto B12;
 
-    B14:
-        if (x21 != 0) goto B18;
-        if (w9 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B18:
-        System.Linq.Enumerable.Max<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+    B27:
         return Result();
 
     B19:
@@ -560,15 +584,36 @@ class MysekaiRankUtility
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x20 != 0) goto B8;
+        if (x20 != 0) goto B25;
 
     B23:
         UnresolvedCall();
+
+    B12:
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        if (x1 != 0) goto B32;
+        if (w9 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B32:
+        System.Linq.Enumerable.Max<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
     }
 
     public static bool IsReleaseSite(int mysekaiSiteLevelId)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -612,7 +657,7 @@ class MysekaiRankUtility
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B13:
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
@@ -640,7 +685,7 @@ class MysekaiRankUtility
         CP.LogUtility.LogError(/* … */);
         goto B29;
 
-    B24:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -649,13 +694,12 @@ class MysekaiRankUtility
     B26:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B28:
+    B36:
         UnresolvedCall();
         // cmp w20, w19
-        // ccmp w8, #0, #4, eq
 
     B29:
         return Result();
@@ -679,13 +723,13 @@ class MysekaiRankUtility
 
     public static UniTask OpenCurrentMysekaiSiteLevelReleaseDialogAsync(int siteId, int currentRank, CancellationToken ct)
     {
-        // Async MoveNext: 1108 bytes, 60 blocks, 28 conditional branches.
+        // Async MoveNext: 1068 bytes, 57 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiRankUtility.GetUnlockedMasterMysekaiRankRelease x1
-        // Generated implementations: 2, 1120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -695,7 +739,7 @@ class MysekaiRankUtility
 
     private static UniTask OpenMysekaiFixturePutLimitReleaseDialogAsync(MasterMysekaiRankRelease rankRelease, CancellationToken ct)
     {
-        // Async MoveNext: 1908 bytes, 117 blocks, 47 conditional branches.
+        // Async MoveNext: 1872 bytes, 114 blocks, 44 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiFixturePutLimitLevel x1
@@ -704,11 +748,11 @@ class MysekaiRankUtility
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Int32.ToString x2
         // Async call: System.String.Format x2
-        // Generated implementations: 2, 1920 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1884 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -735,10 +779,10 @@ class MysekaiRankUtility
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x2
         // Generated implementations: 4, 1900 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -748,13 +792,13 @@ class MysekaiRankUtility
 
     public static UniTask OpenMysekaiRankDialogIfNeededAsync(int beforeTotalExp, int afterTotalExp, CancellationToken ct)
     {
-        // Async MoveNext: 1908 bytes, 107 blocks, 48 conditional branches.
+        // Async MoveNext: 1824 bytes, 102 blocks, 43 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiRankModel..ctor x2
-        // Generated implementations: 2, 1920 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1836 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -764,11 +808,11 @@ class MysekaiRankUtility
 
     private static UniTask OpenMysekaiRankReleaseDialogAsync(MasterMysekaiRankRelease masterMysekaiRankRelease, CancellationToken ct)
     {
-        // Async MoveNext: 1752 bytes, 98 blocks, 45 conditional branches.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1708 bytes, 96 blocks, 43 conditional branches.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -779,15 +823,15 @@ class MysekaiRankUtility
 
     private static UniTask OpenMysekaiRankReleaseDialogAsync(MasterMysekaiSiteLevel masterMysekaiSiteLevel, MysekaiReleaseConditionType releaseConditionType, CancellationToken ct)
     {
-        // Async MoveNext: 1116 bytes, 72 blocks, 30 conditional branches.
+        // Async MoveNext: 1072 bytes, 69 blocks, 27 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetPrevMasterMysekaiSiteLevel x1
         // Async call: Sekai.Mysekai.MysekaiRankUtility.GetSiteLayoutSizeFormat x2
         // Async call: Sekai.Mysekai.MysekaiRankUtility.OpenMysekaiRankReleaseDialogAsync x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -798,13 +842,13 @@ class MysekaiRankUtility
 
     private static UniTask OpenMysekaiRankReleaseDialogAsync(int rank, CancellationToken ct)
     {
-        // Async MoveNext: 1316 bytes, 79 blocks, 34 conditional branches.
+        // Async MoveNext: 1276 bytes, 76 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiRankReleases x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -814,15 +858,15 @@ class MysekaiRankUtility
 
     public static UniTask OpenMysekaiRankReleaseDialogAsync(MysekaiReleaseConditionType conditionType, string before, string after, CancellationToken ct)
     {
-        // Async MoveNext: 1056 bytes, 64 blocks, 28 conditional branches.
+        // Async MoveNext: 1020 bytes, 61 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiReleaseConditionIcon x1
         // Async call: Sekai.Mysekai.MysekaiRankUtility.GetMysekaiRankReleaseMessage x1
         // Async call: Sekai.Mysekai.MysekaiRankUtility.OpenMysekaiRankReleaseDialogAsync x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -834,11 +878,11 @@ class MysekaiRankUtility
 
     public static UniTask OpenMysekaiRankReleaseDialogAsync(int beforeRank, int afterRank, CancellationToken ct)
     {
-        // Async MoveNext: 1864 bytes, 104 blocks, 49 conditional branches.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1748 bytes, 98 blocks, 43 conditional branches.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -859,10 +903,10 @@ class MysekaiRankUtility
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -887,10 +931,10 @@ class MysekaiRankUtility
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -900,7 +944,7 @@ class MysekaiRankUtility
 
     private static UniTask OpenMysekaiSiteLevelReleaseDialogAsync(int mysekaiSiteLevelId, CancellationToken ct)
     {
-        // Async MoveNext: 2092 bytes, 129 blocks, 53 conditional branches.
+        // Async MoveNext: 2056 bytes, 126 blocks, 50 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
@@ -908,11 +952,11 @@ class MysekaiRankUtility
         // Async call: Sekai.Mysekai.MysekaiRankUtility.IsReleaseSite x1
         // Async call: Sekai.Mysekai.MysekaiRankUtility.OpenMysekaiRankReleaseDialogAsync x3
         // Async call: System.String.Format x2
-        // Generated implementations: 2, 2104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2068 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

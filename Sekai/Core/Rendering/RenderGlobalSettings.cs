@@ -18,7 +18,6 @@ class RenderGlobalSettings
         // fcmp s0, #0.0
         if (ArmCondition.LS) goto B2;
         // fcmp s0, s1
-        // fcmp s0, #0.0
 
     B2:
         return;
@@ -31,16 +30,16 @@ class RenderGlobalSettings
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B19;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B3:
+    B22:
         UnityEngine.Gizmos.DrawCube(/* … */);
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B5:
+    B24:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B19;
@@ -112,10 +111,10 @@ class RenderGlobalSettings
     private void Update()
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B19;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B18:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 == 0) goto B9;
@@ -129,11 +128,11 @@ class RenderGlobalSettings
     B6:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B18;
 
-    B7:
+    B19:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -148,13 +147,13 @@ class RenderGlobalSettings
         if (ArmCondition.LO) goto B5;
         // cmp x10, x9
         if (ArmCondition.NE) goto B5;
-        if (w9 != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
         if (x20 == 0) goto B17;
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B16:
+    B23:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         return;
 

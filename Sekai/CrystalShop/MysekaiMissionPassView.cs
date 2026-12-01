@@ -10,13 +10,13 @@ class MysekaiMissionPassView
 
     public override UniTask Cache()
     {
-        // Async MoveNext: 480 bytes, 23 blocks, 11 conditional branches.
+        // Async MoveNext: 472 bytes, 23 blocks, 10 conditional branches.
         // Async call: Sekai.Service.UserDataService..ctor x1
-        // Generated implementations: 2, 492 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 484 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -32,20 +32,12 @@ class MysekaiMissionPassView
 
     public void CreateData(UserShopItemResponse response)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.MysekaiMissionPassItemData>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B6;
         CallIndirect(x9);
@@ -65,12 +57,30 @@ class MysekaiMissionPassView
 
     B2:
         if (x21 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B27;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B6;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B17;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B8;
-        TailJumpIndirect(x10);
-        TailCall(Sekai.CrystalShop.MysekaiMissionPassView.ShowPurchaseConfirmDialog);
-        TailCall(Sekai.CrystalShop.MysekaiMissionPassView.ShowAnotherMissionPassPaymentPurchaseLockDialog);
+        if (ArmCondition.NE) goto B8;
         TailCall(Sekai.CrystalShop.MysekaiMissionPassView.ShowAnotherMissionPassPaymentReflectionAwaitingDialog);
+
+    B27:
+        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        TailCall(Sekai.CrystalShop.ShopBaseView.ShowWebPaymentPurchaseLockDialog);
+
+    B6:
+        TailCall(Sekai.CrystalShop.MysekaiMissionPassView.ShowAnotherMissionPassPaymentPurchaseLockDialog);
+
+    B17:
+        TailCall(Sekai.CrystalShop.ShopBaseView.ShowWebPaymentReflectionAwaitingDialog);
+
+    B5:
+        TailCall(Sekai.CrystalShop.MysekaiMissionPassView.ShowPurchaseConfirmDialog);
 
     B8:
         UnresolvedCall();
@@ -94,8 +104,6 @@ class MysekaiMissionPassView
     B15:
         CP.LogUtility.LogError(/* … */);
         return;
-        TailCall(Sekai.CrystalShop.ShopBaseView.ShowWebPaymentPurchaseLockDialog);
-        TailCall(Sekai.CrystalShop.ShopBaseView.ShowWebPaymentReflectionAwaitingDialog);
 
     B18:
         UnresolvedCall();
@@ -200,18 +208,18 @@ class MysekaiMissionPassView
 
     public override UniTask PreLoad(UserShopItemResponse response)
     {
-        // Async MoveNext: 1740 bytes, 103 blocks, 44 conditional branches.
+        // Async MoveNext: 1700 bytes, 100 blocks, 41 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MasterDataManager.GetMasterLiveMissionPeriodNow x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiMissionPass x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1788 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1744 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -242,7 +250,7 @@ class MysekaiMissionPassView
         UnresolvedCall();
         if (x0 == 0) goto B11;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -255,10 +263,10 @@ class MysekaiMissionPassView
 
     public override void Show(UserShopItemResponse response, bool isForce = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         CrystalShop.MysekaiMissionPassView.CreateData(/* … */);
         CrystalShop.MysekaiMissionPassView.SetCellData(/* … */);
         if (x0 == 0) goto B7;

@@ -206,25 +206,25 @@ class InventoryStreamingLiveItemData
 
     B47:
         UnresolvedCall();
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B56:
+    B61:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B60;
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B32;
         goto B39;
 
-    B60:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -440,25 +440,25 @@ class InventoryStreamingLiveItemData
 
     B47:
         UnresolvedCall();
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B56:
+    B61:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B60;
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B32;
         goto B39;
 
-    B60:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

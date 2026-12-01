@@ -10,7 +10,7 @@ class ScreenLayerStoryTop
 
     private void CreateUnitStoryList()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -111,21 +111,21 @@ class ScreenLayerStoryTop
     B29:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B19;
-        if (x9 == 0) goto B34;
+        if (x9 == 0) goto B152;
 
     B32:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B35;
         if (ArmCondition.NE) goto B32;
 
-    B34:
+    B152:
         UnresolvedCall();
-        goto B36;
+        goto B153;
 
     B35:
 
-    B36:
-        CallIndirect(x8);
+    B153:
+        CallIndirect(x9);
 
     B37:
         if (x22 == 0) goto B91;
@@ -145,7 +145,7 @@ class ScreenLayerStoryTop
     B44:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B59;
-        if (x22 == 0) goto B92;
+        if (x22 == 0) goto B93;
         if (x9 == 0) goto B50;
 
     B48:
@@ -165,7 +165,7 @@ class ScreenLayerStoryTop
         CallConstructor<UnitStoryCell.ViewData>(/* … */);
         if (x22 == 0) goto B94;
         UnresolvedCall();
-        if (x23 == 0) goto B93;
+        if (x23 == 0) goto B92;
         if (x8 == 0) goto B57;
         if (w9 == 0) goto B104;
         UnresolvedCall();
@@ -203,12 +203,12 @@ class ScreenLayerStoryTop
     B70:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B89;
-        if ((w9 & (1UL << 0)) != 0) goto B74;
+        if ((w9 & (1UL << 0)) != 0) goto B154;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B75;
         goto B76;
 
-    B74:
+    B154:
         if ((w9 & (1UL << 0)) != 0) goto B76;
 
     B75:
@@ -217,13 +217,13 @@ class ScreenLayerStoryTop
     B76:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B97;
-        if (x0 == 0) goto B98;
+        if (x23 == 0) goto B99;
+        if (x0 == 0) goto B100;
         MasterUnitStory.GetUnitStoryEpisodeGroupId(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B99;
+        if (x0 == 0) goto B97;
         MasterDataManager.GetMasterUnitStoryEpisodeGroup(/* … */);
-        if (x0 == 0) goto B100;
+        if (x0 == 0) goto B98;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x0 == 0) goto B96;
         UnitStoryCell.Setup(/* … */);
@@ -386,10 +386,10 @@ class ScreenLayerStoryTop
         // Async MoveNext: 216 bytes, 9 blocks, 3 conditional branches.
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
         // Generated implementations: 2, 228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -424,10 +424,10 @@ class ScreenLayerStoryTop
 
     protected override void OnExitStart()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -447,12 +447,12 @@ class ScreenLayerStoryTop
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

@@ -16,11 +16,11 @@ class CharacterAdjuster
         if (ArmCondition.GE) goto B8;
         if (x8 == 0) goto B8;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B6:
-        if (x19 == 0) goto B9;
+    B12:
+        if (x0 == 0) goto B9;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B8:
@@ -38,7 +38,7 @@ class CharacterAdjuster
     B2:
         if (x19 == 0) goto B10;
         if (x8 == 0) goto B10;
-        if (x21 == 0) goto B11;
+        if (x0 == 0) goto B11;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B10;
         // cmp w8, #1

@@ -10,10 +10,10 @@ class ProfileTabListCell
 
     public override void Setup(UIPartsTabListCellBase.ViewData data, Action<UIPartsTabListCellBase.ViewData> onSelect)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         UIPartsTabListTextCell.Setup(/* … */);
         if (x19 == 0) goto B7;
         // cmp w11, w10

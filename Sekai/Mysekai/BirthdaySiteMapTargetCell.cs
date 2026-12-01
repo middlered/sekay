@@ -18,15 +18,15 @@ class BirthdaySiteMapTargetCell
 
     B2:
         if (x20 == 0) goto B9;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         AssetBundleNames.GetMysekaiBirthdayPartyAssetBundleName(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x19 == 0) goto B9;
         TailCall(UnityEngine.UI.Image.set_sprite);

@@ -195,17 +195,17 @@ class GachaDisplayState
 
     public void Exit(ScreenLayerGachaAnimation controller)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B41;
+        if (w9 == 0) goto B42;
 
-    B2:
+    B40:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
 
     B3:
         return;
 
-    B4:
+    B41:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -214,9 +214,9 @@ class GachaDisplayState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B40;
 
-    B5:
+    B42:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
@@ -260,12 +260,12 @@ class GachaDisplayState
     B20:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -333,39 +333,22 @@ class GachaDisplayState
         UnresolvedCall();
         if (x0 == 0) goto B60;
         // cmp w8, #3
-        if (ArmCondition.HI) goto B56;
-        TailJumpIndirect(x10);
-        if (x20 == 0) goto B60;
-        if (x0 == 0) goto B60;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B60;
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        AssetBundleNames.GetMemberGachaCardAssetBundleName(/* … */);
-        if (x20 == 0) goto B60;
-        AssetManager.LoadAssetBundle(/* … */);
-        if (x0 == 0) goto B60;
-        AssetBundleLoader.LoadResourceMultipleSprite(/* … */);
-        GachaDisplayState.SetupBackground(/* … */);
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        goto B55;
+        if (ArmCondition.GT) goto B64;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B70;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B56;
         _ = MasterCard.IsOnlyAfterTraining;
         if ((w0 & (1UL << 0)) == 0) goto B30;
         if (x20 == 0) goto B60;
         if (x0 == 0) goto B60;
         goto B33;
-        _ = MasterCard.IsOnlyAfterTraining;
-        if ((w0 & (1UL << 0)) == 0) goto B42;
-        if (x20 == 0) goto B60;
-        if (x0 == 0) goto B60;
-        goto B45;
+
+    B64:
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B78;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B56;
         if (x20 == 0) goto B60;
         if (x0 == 0) goto B60;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -378,7 +361,49 @@ class GachaDisplayState
     B28:
         AssetBundleNames.GetMemberStillName(/* … */);
         if (x20 == 0) goto B60;
-        goto B51;
+        AssetManager.LoadAssetBundle<object>(/* … */);
+        if (x0 == 0) goto B60;
+        CallIndirect(x9);
+        CallIndirect(x9);
+        UnityEngine.Sprite.Create(/* … */);
+        GachaDisplayState.SetupVoice(/* … */);
+        if (w8 != 0) goto B69;
+        UnresolvedCall();
+
+    B69:
+        goto B77;
+
+    B70:
+        if (x20 == 0) goto B60;
+        if (x0 == 0) goto B60;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B60;
+        if (w9 != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
+        AssetBundleNames.GetMemberGachaCardAssetBundleName(/* … */);
+        if (x20 == 0) goto B60;
+        AssetManager.LoadAssetBundle(/* … */);
+        if (x0 == 0) goto B60;
+        AssetBundleLoader.LoadResourceMultipleSprite(/* … */);
+        GachaDisplayState.SetupBackground(/* … */);
+        if (w8 != 0) goto B76;
+        UnresolvedCall();
+
+    B76:
+
+    B77:
+        goto B84;
+
+    B78:
+        _ = MasterCard.IsOnlyAfterTraining;
+        if ((w0 & (1UL << 0)) == 0) goto B42;
+        if (x20 == 0) goto B60;
+        if (x0 == 0) goto B60;
+        goto B45;
 
     B30:
         if (x20 == 0) goto B60;
@@ -408,7 +433,7 @@ class GachaDisplayState
         UnresolvedCall();
 
     B41:
-        goto B55;
+        goto B83;
 
     B42:
         if (x20 == 0) goto B60;
@@ -428,8 +453,6 @@ class GachaDisplayState
     B49:
         AssetBundleNames.GetMemberStillName(/* … */);
         if (x21 == 0) goto B60;
-
-    B51:
         AssetManager.LoadAssetBundle<object>(/* … */);
         if (x0 == 0) goto B60;
         CallIndirect(x9);
@@ -441,7 +464,9 @@ class GachaDisplayState
 
     B54:
 
-    B55:
+    B83:
+
+    B84:
         GachaDisplayState.SetupCharacter(/* … */);
 
     B56:
@@ -540,8 +565,8 @@ class GachaDisplayState
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B14;
 
-    B11:
-        if (x24 == 0) goto B59;
+    B60:
+        if (x25 == 0) goto B59;
         _ = UnityEngine.SpriteRenderer.size;
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
         UnityEngine.SpriteRenderer.set_size(/* … */);
@@ -550,7 +575,7 @@ class GachaDisplayState
     B13:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B11;
+        if (w0 != 0) goto B60;
 
     B14:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -587,8 +612,8 @@ class GachaDisplayState
     B28:
         UnityEngine.SpriteRenderer.set_color(/* … */);
 
-    B29:
-        // cmp x24, x8
+    B61:
+        // cmp x23, x8
         if (ArmCondition.GE) goto B46;
 
     B30:
@@ -599,22 +624,22 @@ class GachaDisplayState
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B35;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B29;
+        if ((w0 & (1UL << 0)) != 0) goto B61;
         goto B36;
 
     B35:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B29;
+        if ((w0 & (1UL << 0)) != 0) goto B61;
 
     B36:
         if (x22 == 0) goto B59;
         _ = UnityEngine.SpriteRenderer.color;
         if (x8 == 0) goto B59;
-        if (w8 != 0) goto B40;
+        if (w9 != 0) goto B64;
         UnresolvedCall();
 
-    B40:
+    B64:
         ColorUtility.GetCharacterColor(/* … */);
         _ = UnityEngine.Renderer.sharedMaterial;
         if (x0 == 0) goto B59;
@@ -629,7 +654,7 @@ class GachaDisplayState
         _ = UnityEngine.Renderer.sharedMaterial;
         if (x0 == 0) goto B59;
         UnityEngine.Material.SetColor(/* … */);
-        goto B29;
+        goto B61;
 
     B46:
         _ = UnityEngine.GameObject.transform;
@@ -737,7 +762,7 @@ class GachaDisplayState
         // cmp w8, #3
         if (ArmCondition.NE) goto B7;
         if (x8 == 0) goto B8;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         return Result();
 
     B7:

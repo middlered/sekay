@@ -65,8 +65,6 @@ class BlurBlendPass
         if (x8 == 0) goto B34;
         // cmp w9, #8
         if (ArmCondition.LS) goto B35;
-        // cmp w23, #0
-        // cmp w22, #0
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -151,10 +149,10 @@ class BlurBlendPass
         // cmp w9, #8
         if (ArmCondition.LS) goto B15;
         UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B13:
+    B19:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
         return;
 

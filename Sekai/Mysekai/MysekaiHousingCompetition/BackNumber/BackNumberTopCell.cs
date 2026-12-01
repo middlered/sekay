@@ -57,13 +57,13 @@ class BackNumberTopCell
 
     public UniTask PlayInAnimationAsync(float delay)
     {
-        // Async MoveNext: 1004 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 960 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CellFadeAnimation.PlayInAsync x1
-        // Generated implementations: 2, 1016 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -73,13 +73,13 @@ class BackNumberTopCell
 
     public UniTask PlayOutAnimationAsync(float delay)
     {
-        // Async MoveNext: 1004 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 960 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CellFadeAnimation.PlayOutAsync x1
-        // Generated implementations: 2, 1016 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -134,10 +134,10 @@ class BackNumberTopCell
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B17:
+    B27:
         CP.LogUtility.LogError(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B25;
@@ -217,10 +217,10 @@ class BackNumberTopCell
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         if (x0 == 0) goto B11;
         Mysekai.MysekaiHousingCompetition.SubmissionThumbnailView.Show(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B10:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -235,7 +235,8 @@ class BackNumberTopCell
     private void SetupNewArrival()
     {
         if (x8 == 0) goto B10;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B10;
@@ -256,13 +257,13 @@ class BackNumberTopCell
 
     private UniTask SetupThumbnailAsync()
     {
-        // Async MoveNext: 1024 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 980 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmissionThumbnailView.SetupAsync x1
-        // Generated implementations: 2, 1036 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 992 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

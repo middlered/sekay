@@ -77,12 +77,12 @@ class MysekaiBGMSelectListViewController
         Mysekai.MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>.Show(/* … */);
         if (x0 == 0) goto B8;
         Mysekai.MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>.UpdateData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B8;
+        if (x8 == 0) goto B8;
         TailCall(Sekai.UI.CustomTextMesh.SetActive);
 
     B8:
@@ -100,12 +100,12 @@ class MysekaiBGMSelectListViewController
         Mysekai.MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>.Show(/* … */);
         if (x0 == 0) goto B8;
         Mysekai.MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>.UpdateData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B8;
+        if (x8 == 0) goto B8;
         TailCall(Sekai.UI.CustomTextMesh.SetActive);
 
     B8:
@@ -114,12 +114,12 @@ class MysekaiBGMSelectListViewController
 
     private void SetupEmptyText(IEnumerable<IMysekaiBGMSelectListFancyCellData> cellDataList)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B4;
+        if (x8 == 0) goto B4;
         TailCall(Sekai.UI.CustomTextMesh.SetActive);
 
     B4:

@@ -10,10 +10,10 @@ class BaseController
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B4;
@@ -30,12 +30,12 @@ class BaseController
 
     private void Destroy()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         return;
 
-    B2:
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+    B10:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B4:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -44,11 +44,11 @@ class BaseController
     B5:
         TailCall(Sekai.ApplicationLogger.SetLogWritingType);
 
-    B6:
+    B11:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
 
-    B7:
+    B12:
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 != 0) goto B5;
@@ -59,8 +59,8 @@ class BaseController
 
     public void Exit()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -69,11 +69,11 @@ class BaseController
     B3:
         TailCall(Sekai.ApplicationLogger.SetLogWritingType);
 
-    B4:
+    B9:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
-    B5:
+    B10:
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 != 0) goto B3;

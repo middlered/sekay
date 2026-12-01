@@ -21,16 +21,29 @@ class VirtualLiveLobbyFieldViewBase
 
     public virtual void UpdateStatus(LiveScheduleStatus status)
     {
+        // cmp w1, #1
+        if (ArmCondition.LE) goto B13;
+        // cmp w1, #2
+        if (ArmCondition.EQ) goto B4;
+        // cmp w1, #3
+        if (ArmCondition.EQ) goto B4;
         // cmp w1, #4
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
-        if (x8 == 0) goto B8;
-        goto B6;
-        if (x8 == 0) goto B8;
-
-    B6:
+        if (ArmCondition.EQ) goto B2;
 
     B7:
+        return;
+
+    B13:
+        if (w1 == 0) goto B2;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B7;
+
+    B2:
+        if (x8 == 0) goto B8;
+        return;
+
+    B4:
+        if (x8 == 0) goto B8;
         return;
 
     B8:

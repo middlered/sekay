@@ -35,26 +35,70 @@ class GachaSelectCellThumbnail
         if (w0 == 0) goto B3;
 
     B7:
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B13;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B13;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B13;
         UnityEngine.GameObject.SetActive(/* … */);
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
 
     B11:
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B13;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B14:
+    B18:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
-    B15:
+    B13:
+        UnresolvedCall();
+    }
+
+    public void DisableThumbnailButton()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B9;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+
+    B6:
+        if (x0 == 0) goto B9;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B9;
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B10;
+
+    B9:
+        return;
+
+    B10:
+        TailCall(Sekai.UIPartsCardThumbnail.DisableButton);
+    }
+
+    public void Hide()
+    {
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B2:
         UnresolvedCall();
     }
 
@@ -76,16 +120,22 @@ class GachaSelectCellThumbnail
         if (x0 == 0) goto B16;
         _ = ApiData.MasterCardSupply.CardSupplyType;
         // cmp w0, #2
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B20;
         _ = ApiData.MasterCardSupply.CardSupplyType;
         // cmp w0, #3
+        if (ArmCondition.EQ) goto B20;
+        _ = ApiData.MasterCardSupply.CardSupplyType;
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B20;
+        _ = ApiData.MasterCardSupply.CardSupplyType;
+        // cmp w0, #4
         if (ArmCondition.NE) goto B12;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B20:
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
         CardUtility.GetOrDefaultCardSupplyLabelResource(/* … */);
         if (w8 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
@@ -110,10 +160,10 @@ class GachaSelectCellThumbnail
 
     public void SetObtainedSymbol(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -123,26 +173,26 @@ class GachaSelectCellThumbnail
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B7;
-        // cmp w10, w9
-        if (ArmCondition.LO) goto B6;
-        // cmp x8, x1
-        if (ArmCondition.NE) goto B6;
+        if (x0 == 0) goto B6;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B13;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B13;
         TailCall(Sekai.UIPartsCardThumbnail.set_IsCheck);
 
-    B6:
+    B13:
         UnresolvedCall();
 
-    B7:
+    B6:
         UnresolvedCall();
     }
 
     public void SetThumbnailCover(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -157,11 +207,10 @@ class GachaSelectCellThumbnail
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.gameObject;
         // cmp w19, #4
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B12;
         goto B7;
 
-    B6:
-        // cmp w8, #0
+    B12:
 
     B7:
         if (x0 == 0) goto B11;
@@ -208,6 +257,16 @@ class GachaSelectCellThumbnail
         return;
 
     B9:
+        UnresolvedCall();
+    }
+
+    public void Show()
+    {
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B2:
         UnresolvedCall();
     }
 

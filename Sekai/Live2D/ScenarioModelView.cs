@@ -5,15 +5,19 @@ class ScenarioModelView
 {
     public ScenarioModelView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B7:
+        if ((w9 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
-        if (w9 != 0) goto B6;
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        if ((w9 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -40,9 +44,9 @@ class ScenarioModelView
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_Live2D_ScenarioModelView__AttachEffect_object_ (Sekai_Live2D_ScenarioModelView_o* __this, int32_t effectType, const MethodInfo_1CCE7D4* method) // Native signature
+    Il2CppObject* Sekai_Live2D_ScenarioModelView__AttachEffect_object_ (Sekai_Live2D_ScenarioModelView_o* __this, int32_t effectType, const MethodInfo_43D450C* method) // Native signature
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -50,45 +54,49 @@ class ScenarioModelView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B40;
         UnresolvedCall();
 
-    B3:
+    B40:
         Live2D.ScenarioModelView.DetachEffect(/* … */);
-        // cmp w8, #6
-        if (ArmCondition.HI) goto B36;
-        TailJumpIndirect(x10);
+        // cmp w21, #3
+        if (ArmCondition.GT) goto B47;
+        // cmp w21, #1
+        if (ArmCondition.EQ) goto B11;
+        // cmp w21, #2
+        if (ArmCondition.EQ) goto B25;
+        // cmp w21, #3
+        if (ArmCondition.NE) goto B35;
         if (x0 == 0) goto B37;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B37;
         goto B28;
+
+    B47:
+        // cmp w8, #2
+        if (ArmCondition.LO) goto B8;
+        // cmp w21, #4
+        if (ArmCondition.EQ) goto B50;
+        // cmp w21, #7
+        if (ArmCondition.NE) goto B35;
         if (x0 == 0) goto B37;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B37;
         goto B28;
+
+    B8:
         if (x0 == 0) goto B37;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B37;
         goto B28;
+
+    B11:
         if (x0 == 0) goto B37;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B37;
         goto B28;
-        if (x0 == 0) goto B37;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B37;
-        UnityEngine.GameObject.AddComponent<object>(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B37;
-        CallIndirect(x9);
-        if (x0 == 0) goto B37;
-        // cmp w10, w9
-        if (ArmCondition.LO) goto B39;
-        // cmp x8, x1
-        if (ArmCondition.NE) goto B39;
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B30;
-        goto B31;
+
+    B25:
         if (x0 == 0) goto B37;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B37;
@@ -112,10 +120,29 @@ class ScenarioModelView
         if (x20 == 0) goto B36;
         UnresolvedCall();
         if (x0 == 0) goto B38;
+
+    B35:
         return Result();
 
     B36:
         return Result();
+
+    B50:
+        if (x0 == 0) goto B37;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B37;
+        UnityEngine.GameObject.AddComponent<object>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B37;
+        CallIndirect(x9);
+        if (x0 == 0) goto B37;
+        // cmp w10, w9
+        if (ArmCondition.LO) goto B39;
+        // cmp x8, x1
+        if (ArmCondition.NE) goto B39;
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B30;
+        goto B31;
 
     B37:
         UnresolvedCall();
@@ -187,28 +214,28 @@ class ScenarioModelView
 
     public override void Destroy(bool isUnloadAB, bool immediate = false, bool isDestroyGameObject = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Live2D.Live2DModelView<object>.Destroy);
     }
 
     public void DetachEffect()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B11;
 
-    B2:
+    B10:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
         goto B8;
 
     B4:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B10;
 
-    B5:
+    B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B8;
@@ -277,8 +304,8 @@ class ScenarioModelView
 
     public void MoveToSideHorizontal(float targetX, float duration, Action onFinished)
     {
-        // Generated implementations: 3, 112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -290,10 +317,10 @@ class ScenarioModelView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B13;
+        if (x20 == 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B5;
@@ -301,13 +328,13 @@ class ScenarioModelView
 
     B5:
         // fcmp s9, #0.0
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B13;
         UnityEngine.RectTransform.set_anchoredPosition3D(/* … */);
         if (x8 == 0) goto B12;
         TailJumpIndirect(x2);
 
-    B9:
+    B15:
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -332,8 +359,8 @@ class ScenarioModelView
 
     public void MoveToSideVertical(float targetY, float duration, Action onFinished)
     {
-        // Generated implementations: 3, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -345,10 +372,10 @@ class ScenarioModelView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B13;
+        if (x20 == 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B5;
@@ -356,13 +383,13 @@ class ScenarioModelView
 
     B5:
         // fcmp s9, #0.0
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B13;
         UnityEngine.RectTransform.set_anchoredPosition3D(/* … */);
         if (x8 == 0) goto B12;
         TailJumpIndirect(x2);
 
-    B9:
+    B15:
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -387,32 +414,21 @@ class ScenarioModelView
 
     public void RestorePosition()
     {
-        if (x8 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.set_anchoredPosition3D);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetAmbientColor(ScenarioModelView.AmbientColorType colorType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #2
-        if (ArmCondition.EQ) goto B6;
-        // cmp w20, #1
-        if (ArmCondition.EQ) goto B7;
-        if (w20 != 0) goto B9;
-        goto B8;
-
-    B6:
-        goto B8;
-
-    B7:
-
-    B8:
+    B12:
+        // cmp w19, #2
+        if (ArmCondition.HI) goto B9;
         TailCall(Sekai.Live2D.Live2DModelView<object>.SetColor);
 
     B9:
@@ -421,28 +437,28 @@ class ScenarioModelView
 
     public void SetPositionX(float x)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.set_anchoredPosition3D);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetPositionY(float y)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.set_anchoredPosition3D);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetPositionZ(float z)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.set_anchoredPosition3D);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -453,10 +469,10 @@ class ScenarioModelView
 
     public void SetSibling(int order)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.SetSiblingIndex);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -528,10 +544,10 @@ class ScenarioModelView
 
     protected override void Start()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Live2D.Live2DModelView<object>.Start);
     }
 
@@ -563,28 +579,28 @@ class ScenarioModelView
 
     private void UpdateLocalPosition()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.set_anchoredPosition3D);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void UpdatePositionX(float positionX)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.set_anchoredPosition3D);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void UpdatePositionY(float positionY)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.set_anchoredPosition3D);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -606,12 +622,12 @@ class ScenarioModelView
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -643,22 +659,22 @@ class ScenarioModelView
 
     B19:
         UnresolvedCall();
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
 
-    B24:
+    B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();
 
-    B27:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -696,10 +712,10 @@ class ScenarioModelView
 
     public Texture get_ModelTexture()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -784,10 +800,10 @@ class ScenarioModelView
 
     public void set_ShakePosition(Vector3 value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.set_anchoredPosition3D);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

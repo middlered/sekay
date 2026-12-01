@@ -5,7 +5,7 @@ class CharacterCostumeFilterDialog
 {
     public CharacterCostumeFilterDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     public CharacterCostumeFilterSettingData GetCharacterCostumeFilterConfig()
@@ -24,7 +24,7 @@ class CharacterCostumeFilterDialog
         if (x20 == 0) goto B9;
         CharacterFilterContent.Setup(/* … */);
         if (x8 == 0) goto B9;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -50,8 +50,7 @@ class CharacterCostumeFilterDialog
         if (x0 == 0) goto B6;
         UnresolvedCall();
         ApplicationLocalSettings.SaveToStorage(/* … */);
-        CP.SystemUtility.SafeCallback(/* … */);
-        TailJumpIndirect(x2);
+        TailCall(Sekai.Common2ButtonDialog.OnClickOK);
 
     B6:
         UnresolvedCall();
@@ -65,10 +64,10 @@ class CharacterCostumeFilterDialog
         // Async call: Sekai.CharacterCostumeFilterDialog.InitializeComponent x1
         // Async call: Sekai.CharacterCostumeFilterSettingData..ctor x1
         // Generated implementations: 2, 620 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

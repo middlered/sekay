@@ -19,10 +19,10 @@ class MasterGachaCeilItem
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         MasterDataManager.GetMasterConfigToString(/* … */);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         TimeUtility.ConvertYYYYMMDDHHmmssToDateTime(/* … */);
         TimeUtility.ConvertDateTimeToToUnixTimeSeconds(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;

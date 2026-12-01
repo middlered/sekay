@@ -13,17 +13,17 @@ class NPCAvatarPhotoShotState
 
     private UniTask CallCharacterEventExecuteAsync()
     {
-        // Async MoveNext: 3292 bytes, 205 blocks, 91 conditional branches.
+        // Async MoveNext: 3152 bytes, 196 blocks, 81 conditional branches.
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.HideEmoticonAsync x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
-        // Generated implementations: 2, 3304 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33,21 +33,21 @@ class NPCAvatarPhotoShotState
 
     protected override void OnEnd()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         Mysekai.EventDispatcher.Remove(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -61,14 +61,14 @@ class NPCAvatarPhotoShotState
 
     public UniTask OnEndAsync()
     {
-        // Async MoveNext: 428 bytes, 24 blocks, 11 conditional branches.
+        // Async MoveNext: 420 bytes, 24 blocks, 10 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ResetFacial x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.Stop x1
-        // Generated implementations: 2, 440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 432 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -78,8 +78,8 @@ class NPCAvatarPhotoShotState
 
     protected override void OnEnter()
     {
-        // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 24 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -89,39 +89,39 @@ class NPCAvatarPhotoShotState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         MasterDataManager.GetMasterMysekaiPhotoGameCharacterUnitCall(/* … */);
-        if (w8 == 0) goto B8;
-        if (x21 != 0) goto B12;
-        goto B9;
+        if (w8 == 0) goto B18;
+        if (x1 != 0) goto B21;
+        goto B19;
 
-    B8:
+    B18:
         UnresolvedCall();
-        if (x21 != 0) goto B12;
+        if (x1 != 0) goto B21;
 
-    B9:
-        if (w9 != 0) goto B11;
+    B19:
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B11:
+    B20:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B21:
         System.Linq.Enumerable.Max<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B14:
+    B22:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -152,10 +152,10 @@ class NPCAvatarPhotoShotState
         if (x8 == 0) goto B11;
         // cmp w9, w8
         if (ArmCondition.NE) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B10:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -174,7 +174,7 @@ class NPCAvatarPhotoShotState
 
     private UniTask PlayAnimationBySequenceNumber(CancellationToken ct)
     {
-        // Async MoveNext: 2188 bytes, 135 blocks, 56 conditional branches.
+        // Async MoveNext: 2116 bytes, 130 blocks, 51 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -184,11 +184,11 @@ class NPCAvatarPhotoShotState
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeLipSyncPattern x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.HideEmoticonAsync x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -199,13 +199,13 @@ class NPCAvatarPhotoShotState
 
     public UniTask PlayEmoticon(MasterMysekaiPhotoGameCharacterUnitCall animationData, CancellationToken ct)
     {
-        // Async MoveNext: 1048 bytes, 67 blocks, 30 conditional branches.
+        // Async MoveNext: 1012 bytes, 64 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ShowEmoticonAsync x1
-        // Generated implementations: 2, 1060 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1024 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -216,7 +216,7 @@ class NPCAvatarPhotoShotState
 
     private UniTask ReactionCharacterAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1928 bytes, 128 blocks, 48 conditional branches.
+        // Async MoveNext: 1892 bytes, 125 blocks, 45 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.MysekaiUtility.GetRotateTime x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.DoLookAtAsync x1
@@ -226,11 +226,11 @@ class NPCAvatarPhotoShotState
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.Stop x2
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.Transform.get_position x2
-        // Generated implementations: 2, 1940 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1904 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

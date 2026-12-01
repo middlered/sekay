@@ -5,18 +5,18 @@ class ProfileContentViewBase
 {
     protected ProfileContentViewBase()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
-        if (w8 != 0) goto B6;
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -86,7 +86,7 @@ class ProfileContentViewBase
 
     public bool get_IsSelectable()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return Result();
 
     B2:
@@ -95,12 +95,11 @@ class ProfileContentViewBase
 
     public bool get_IsValid()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B13;
+
+    B11:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
@@ -109,7 +108,12 @@ class ProfileContentViewBase
         if (x0 == 0) goto B8;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B6:
+    B12:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B11;
+
+    B13:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B4;
@@ -216,11 +220,11 @@ class ProfileContentViewBase
 
     public void set_Visible(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -52,7 +52,7 @@ class ScreenLayerMasterLessonMaterialExchange
 
     private void CreateItemList(ScreenLayerMasterLessonMaterialExchange.PageType type)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -167,8 +167,8 @@ class ScreenLayerMasterLessonMaterialExchange
     B39:
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B71;
-        if (x0 == 0) goto B70;
+        if (x22 == 0) goto B70;
+        if (x0 == 0) goto B71;
         UserDataManager.GetMaterialExchange(/* … */);
         MaterialExchangeMeansCostsData.CreateMeansCostsDataArray(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -274,40 +274,40 @@ class ScreenLayerMasterLessonMaterialExchange
 
     B76:
         UnresolvedCall();
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
-        goto B100;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
 
-    B100:
+    B105:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B104;
+        if (ArmCondition.NE) goto B107;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B55;
         goto B62;
 
-    B104:
+    B107:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -440,12 +440,12 @@ class ScreenLayerMasterLessonMaterialExchange
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -497,14 +497,14 @@ class ScreenLayerMasterLessonMaterialExchange
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B9;
 
-    B3:
-        if (x20 == 0) goto B10;
+    B25:
+        if (x0 == 0) goto B27;
         // cmp w10, w9
-        if (ArmCondition.LO) goto B23;
+        if (ArmCondition.LO) goto B28;
         // cmp x8, x1
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B28;
 
-    B6:
+    B26:
         return Result();
 
     B7:
@@ -518,13 +518,13 @@ class ScreenLayerMasterLessonMaterialExchange
     B8:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B25;
 
     B9:
         UnresolvedCall();
 
-    B10:
-        if (x20 != 0) goto B6;
+    B27:
+        if (x0 != 0) goto B26;
         if (x8 == 0) goto B19;
         if ((w8 & (1UL << 0)) == 0) goto B20;
 
@@ -560,7 +560,7 @@ class ScreenLayerMasterLessonMaterialExchange
         if ((w8 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B23:
+    B28:
         UnresolvedCall();
     }
 
@@ -724,10 +724,10 @@ class ScreenLayerMasterLessonMaterialExchange
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B14:
+    B21:
         CP.LogUtility.LogError(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -752,19 +752,15 @@ class ScreenLayerMasterLessonMaterialExchange
 
     private MasterMaterialExchangeSummary.Category GetMasterMaterialExchangeCategory(ScreenLayerMasterLessonMaterialExchange.PageType type)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         // cmp w19, #3
         if (ArmCondition.HS) goto B4;
-
-    B2:
         return Result();
-
-    B3:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        // cmp w19, #3
-        if (ArmCondition.LO) goto B2;
 
     B4:
         if (x8 == 0) goto B12;
@@ -943,7 +939,7 @@ class ScreenLayerMasterLessonMaterialExchange
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x22 == 0) goto B8;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -978,7 +974,7 @@ class ScreenLayerMasterLessonMaterialExchange
 
     private void OnDecideExchangeCost(MasterMaterialExchange exchange, MasterMaterialExchangeCost cost, Vector2 scrollPosition)
     {
-        // Generated implementations: 2, 112 bytes total.
+        // Generated implementations: 2, 108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
@@ -996,19 +992,19 @@ class ScreenLayerMasterLessonMaterialExchange
         UnresolvedCall();
         if (x0 == 0) goto B15;
         MaterialExchangeSelectedMaterialData.SelectExchangeCost(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B6:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B15;
+        if (x25 == 0) goto B15;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B20;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B14;
 
@@ -1021,7 +1017,7 @@ class ScreenLayerMasterLessonMaterialExchange
         if (x19 == 0) goto B15;
         TailCall(Sekai.MultipleExchangeDialog.SetSelectedNum);
 
-    B13:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
@@ -1092,10 +1088,10 @@ class ScreenLayerMasterLessonMaterialExchange
         if (x8 == 0) goto B15;
         if (x8 == 0) goto B15;
         if (x9 == 0) goto B15;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         UIUtility.ShowRewardDialog(/* … */);
         ScreenLayerMasterLessonMaterialExchange.InitializeScreenView(/* … */);
 
@@ -1136,10 +1132,10 @@ class ScreenLayerMasterLessonMaterialExchange
 
     protected override void OnSelectTabCell(MasterLessonMaterialExchangeTabCellData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         ScreenLayerExchangeBase<object>.OnSelectTabCell(/* … */);
         if (x0 == 0) goto B5;
         MaterialExchangeSelectedMaterialData.Clear(/* … */);
@@ -1222,14 +1218,14 @@ class ScreenLayerMasterLessonMaterialExchange
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B9;
         if (x9 == 0) goto B9;
@@ -1244,7 +1240,7 @@ class ScreenLayerMasterLessonMaterialExchange
 
     private void ShowMaterialExchangeCostSelectDialog()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1255,14 +1251,14 @@ class ScreenLayerMasterLessonMaterialExchange
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B10;
+        if (x21 == 0) goto B10;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B10;
         if (x9 == 0) goto B10;
@@ -1298,16 +1294,16 @@ class ScreenLayerMasterLessonMaterialExchange
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B5:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B14;
+        if (x24 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B9;

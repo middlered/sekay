@@ -5,11 +5,11 @@ class ComponentUtility
 {
     public static T AddComponentCopyFrom<T>(GameObject self, T other)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B4;
+    B7:
+        if (x0 == 0) goto B4;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         TailCall(Sekai.Utility.ComponentUtility.CopyFrom<object>);
 
@@ -19,18 +19,18 @@ class ComponentUtility
 
     public static T CopyFrom<T>(T self, T other)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B22;
+        if (x8 == 0) goto B28;
 
-    B2:
-        if (w8 != 0) goto B4;
+    B25:
+        if (w9 != 0) goto B27;
 
-    B3:
+    B26:
         UnresolvedCall();
 
-    B4:
+    B27:
         System.Type.GetTypeFromHandle(/* … */);
         if (x0 == 0) goto B24;
         System.Type.GetFields(/* … */);
@@ -78,10 +78,10 @@ class ComponentUtility
     B21:
         return Result();
 
-    B22:
+    B28:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
-        goto B3;
+        if (w9 != 0) goto B27;
+        goto B26;
 
     B24:
         UnresolvedCall();

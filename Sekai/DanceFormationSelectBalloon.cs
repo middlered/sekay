@@ -83,7 +83,7 @@ class DanceFormationSelectBalloon
     B18:
         if (x0 == 0) goto B31;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
@@ -99,39 +99,39 @@ class DanceFormationSelectBalloon
 
     B25:
         UnresolvedCall();
-        goto B70;
+        goto B79;
 
     B26:
         UnresolvedCall();
-        goto B70;
+        goto B79;
 
     B27:
         UnresolvedCall();
-        goto B70;
+        goto B79;
 
     B28:
         UnresolvedCall();
-        goto B70;
+        goto B79;
 
     B29:
         UnresolvedCall();
-        goto B70;
+        goto B79;
 
     B30:
         UnresolvedCall();
-        goto B70;
+        goto B79;
 
     B31:
         UnresolvedCall();
-        goto B70;
+        goto B79;
 
     B32:
         UnresolvedCall();
-        goto B70;
+        goto B79;
 
     B33:
         UnresolvedCall();
-        goto B70;
+        goto B79;
 
     B34:
         System.Int32.ToString(/* … */);
@@ -141,43 +141,43 @@ class DanceFormationSelectBalloon
 
     B35:
         UnresolvedCall();
-        goto B70;
+        goto B79;
 
     B36:
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        goto B70;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
+        goto B79;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
 
-    B64:
+    B76:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B71;
+        if (ArmCondition.NE) goto B78;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -191,14 +191,15 @@ class DanceFormationSelectBalloon
         CP.LogUtility.LogException(/* … */);
         goto B24;
 
+    B78:
+        UnresolvedCall();
+
     B69:
         UnresolvedCall();
         UnresolvedCall();
 
-    B70:
+    B79:
         UnresolvedCall();
-
-    B71:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -242,11 +243,11 @@ class DanceFormationSelectBalloon
     B2:
         if (x0 == 0) goto B33;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
-    B5:
-        if (x22 == 0) goto B33;
+    B41:
+        if (x0 == 0) goto B33;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B33;
@@ -272,12 +273,12 @@ class DanceFormationSelectBalloon
     B16:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -311,19 +312,19 @@ class DanceFormationSelectBalloon
 
     B33:
         UnresolvedCall();
-        goto B35;
-        goto B35;
+        goto B44;
+        goto B44;
 
-    B35:
+    B44:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B27;
         UnresolvedCall();
 
-    B38:
+    B47:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

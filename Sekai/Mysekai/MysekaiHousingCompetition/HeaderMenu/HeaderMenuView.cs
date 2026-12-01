@@ -30,10 +30,10 @@ class HeaderMenuView
 
     public void ReviewStatusChanged()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.HeaderMenu.ReviewButton.ReviewStatusChanged);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

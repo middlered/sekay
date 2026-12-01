@@ -30,7 +30,7 @@ class ItemBall
 
     private IEnumerator Simulate(Vector3 startPosition, Vector3 endPosition, float angle, bool applyDuration = false, float duration = 0)
     {
-        // Generated implementations: 6, 868 bytes total.
+        // Generated implementations: 6, 880 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -43,7 +43,7 @@ class ItemBall
 
     private IEnumerator SimulateItem(Vector3 startPosition, Vector3 endPosition, float angle, bool isMine, bool applyDuration = false, float duration = 0)
     {
-        // Generated implementations: 6, 560 bytes total.
+        // Generated implementations: 6, 576 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -56,7 +56,7 @@ class ItemBall
 
     private IEnumerator SimulateMessage(Vector3 startPosition, Vector3 endPosition, float angle, bool applyDuration = false, float duration = 0)
     {
-        // Generated implementations: 6, 516 bytes total.
+        // Generated implementations: 6, 540 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -38,27 +38,26 @@ class MasterMysekaiGateCharacterVisitCountRate
     B2:
         UnresolvedCall();
         if (x0 == 0) goto B15;
-        if (w8 == 0) goto B14;
-        // cmp w8, #1
+        if (w0 == 0) goto B14;
+        // cmp w0, #1
         if (ArmCondition.EQ) goto B14;
-        // cmp w8, #2
+        // cmp w0, #2
         if (ArmCondition.LS) goto B14;
-        // cmp w8, #3
+        // cmp w0, #3
         if (ArmCondition.EQ) goto B14;
-        // cmp w8, #4
+        // cmp w0, #4
         if (ArmCondition.LS) goto B14;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B13;
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B24;
 
     B10:
         // fcmp s0, #0.0
-        if (ArmCondition.GT) goto B12;
-        if (ArmCondition.NE) goto B10;
+        if (ArmCondition.GT) goto B25;
+        if (x8 != 0) goto B10;
 
-    B12:
-        return Result();
+    B24:
 
-    B13:
+    B25:
         return Result();
 
     B14:

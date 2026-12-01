@@ -52,10 +52,10 @@ class VirtualLiveScheduleCell
         if (x21 == 0) goto B30;
         UI.CustomTextMesh.SetWordingText(/* … */);
         if (x8 == 0) goto B21;
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B20:
+    B35:
         TimeUtility.TimestampToDateTime(/* … */);
         goto B23;
 

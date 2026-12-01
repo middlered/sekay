@@ -5,15 +5,15 @@ class ConsecutiveAutoLiveSettingDialog
 {
     public ConsecutiveAutoLiveSettingDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     protected override void OnClickOK()
@@ -44,12 +44,12 @@ class ConsecutiveAutoLiveSettingDialog
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -87,13 +87,14 @@ class ConsecutiveAutoLiveSettingDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B31;
         // cmp w21, w8
-        if ((w21 & (1UL << 31)) != 0) goto B27;
+        if ((w21 & (1UL << 31)) != 0) goto B40;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B27;
+        if (ArmCondition.LT) goto B40;
         AutoLiveUtility.SaveConsecutiveAutoLiveData(/* … */);
 
-    B27:
-        Common2ButtonDialog.OnClickOK(/* … */);
+    B40:
+        CP.SystemUtility.SafeCallback(/* … */);
+        CallIndirect(x9);
         return;
 
     B28:
@@ -107,21 +108,21 @@ class ConsecutiveAutoLiveSettingDialog
 
     B31:
         UnresolvedCall();
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
 
-    B35:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B16;
         UnresolvedCall();
 
-    B38:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -168,7 +169,8 @@ class ConsecutiveAutoLiveSettingDialog
         _ = UI.AutoLiveItemCell.IsCheck;
         UI.AutoLiveItemCell.set_IsCheck(/* … */);
         _ = UI.AutoLiveItemCell.IsCheck;
-        if (w21 == 0) goto B6;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B6;
 
     B5:
         return;
@@ -217,15 +219,15 @@ class ConsecutiveAutoLiveSettingDialog
         if (x0 == 0) goto B27;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
-        if (x24 == 0) goto B27;
+        if (x23 == 0) goto B27;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x25 == 0) goto B27;
+        if (x24 == 0) goto B27;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B27;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B27;
+        if (x23 == 0) goto B27;
         UnresolvedCall();
         if (x0 == 0) goto B27;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -272,7 +274,7 @@ class ConsecutiveAutoLiveSettingDialog
 
     public void Setup()
     {
-        // Generated implementations: 6, 468 bytes total.
+        // Generated implementations: 6, 456 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -327,13 +329,13 @@ class ConsecutiveAutoLiveSettingDialog
 
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B75;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B73:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -345,19 +347,19 @@ class ConsecutiveAutoLiveSettingDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B60;
         MasterDataManager.GetMasterBoostItem(/* … */);
-        if (x23 == 0) goto B61;
+        if (x22 == 0) goto B61;
         UnresolvedCall();
         goto B6;
 
-    B15:
+    B75:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B76;
         UnresolvedCall();
 
-    B18:
-        if (x24 != 0) goto B22;
+    B76:
+        if (x23 != 0) goto B22;
         if (w9 != 0) goto B21;
         UnresolvedCall();
 
@@ -417,37 +419,37 @@ class ConsecutiveAutoLiveSettingDialog
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B40;
-        if (x21 != 0) goto B44;
-        goto B41;
+        if (w8 == 0) goto B78;
+        if (x20 != 0) goto B44;
+        goto B79;
 
     B39:
         goto B51;
 
-    B40:
+    B78:
         UnresolvedCall();
-        if (x21 != 0) goto B44;
+        if (x20 != 0) goto B44;
 
-    B41:
-        if (w9 != 0) goto B43;
+    B79:
+        if (w9 != 0) goto B80;
         UnresolvedCall();
 
-    B43:
+    B80:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B44:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B46;
+        if (w8 != 0) goto B82;
         UnresolvedCall();
 
-    B46:
-        if (x21 != 0) goto B50;
-        if (w9 != 0) goto B49;
+    B82:
+        if (x20 != 0) goto B50;
+        if (w9 != 0) goto B84;
         UnresolvedCall();
 
-    B49:
+    B84:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -490,22 +492,22 @@ class ConsecutiveAutoLiveSettingDialog
         UnresolvedCall();
 
     B62:
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
 
-    B67:
+    B85:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B70;
+        if (ArmCondition.NE) goto B88;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x23 == 0) goto B16;
+        if (x22 == 0) goto B16;
         UnresolvedCall();
 
-    B70:
+    B88:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

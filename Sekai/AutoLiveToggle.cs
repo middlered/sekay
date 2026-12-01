@@ -249,13 +249,11 @@ class AutoLiveToggle
 
     B2:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B19;
         if (w8 != 0) goto B6;
-        // cmp w8, #0
         return Result();
 
-    B5:
-        // cmp w8, #0
+    B19:
         return Result();
 
     B6:
@@ -272,10 +270,10 @@ class AutoLiveToggle
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B13:
+    B20:
         CP.LogUtility.LogError(/* … */);
         return Result();
 

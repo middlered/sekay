@@ -10,7 +10,7 @@ class ArchivePremiumPassClothShopCell
 
     public void Setup(ShopBaseItemData.Setting data, Action<ShopBaseItemData.Setting> onClickAction)
     {
-        // Async MoveNext: 3204 bytes, 246 blocks, 96 conditional branches.
+        // Async MoveNext: 3208 bytes, 249 blocks, 100 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: ImprovedLinq.First<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.CrystalShop.ShopBaseCell.LoadAsset x1
@@ -26,11 +26,11 @@ class ArchivePremiumPassClothShopCell
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.GameObject.SetActive x7
         // Async call: UnityEngine.UI.Image.set_sprite x1
-        // Generated implementations: 2, 3216 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3220 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

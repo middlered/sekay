@@ -5,7 +5,7 @@ class CharacterDrawCameraSelectClip
 {
     public CharacterDrawCameraSelectClip()
     {
-        TailCall(Sekai.Core.Live.CharacterClip..ctor);
+        TailCall(UnityEngine.Playables.PlayableAsset..ctor);
     }
 
     public DisplayCameraLayerKinds get_DisplayCameraLayerKind()

@@ -35,21 +35,21 @@ class FieldCameraStateBase
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B18;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B18:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x8 != 0) goto B12;
         goto B16;
 
-    B11:
-        CallIndirect(x8);
+    B19:
+        CallIndirect(x9);
         if (x8 == 0) goto B16;
 
     B12:
@@ -179,20 +179,16 @@ class FieldCameraStateBase
         if (x8 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
-        // fcmp s11, s13
-        // fcmp s1, s14
-        // fcmp s0, s13
-        // fcmp s0, s14
         UnresolvedCall();
         UnresolvedCall();
-        // fcmp s11, s13
-        // fcmp s1, s14
-        // fcmp s0, s13
-        // fcmp s0, s14
-        if (w8 != 0) goto B14;
+        // fcmp s15, s3
+        // fcmp s2, s5
+        // fcmp s0, s3
+        // fcmp s0, s5
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B14:
+    B21:
         DG.Tweening.DOTween.Sequence(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
@@ -281,14 +277,10 @@ class FieldCameraStateBase
         if (x8 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
-        // fcmp s9, s3
-        // fcmp s2, s5
-        // fcmp s0, s3
-        // fcmp s0, s5
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B14:
+    B23:
         DG.Tweening.DOTween.Sequence(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
@@ -353,36 +345,34 @@ class FieldCameraStateBase
 
     B6:
         if (x8 == 0) goto B12;
-        if (x19 == 0) goto B12;
-        if (x21 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        if (x20 == 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
-        // fcmp s13, s3
-        // fcmp s2, s5
-        // fcmp s0, s3
-        // fcmp s0, s5
+        UnresolvedCall();
+        UnresolvedCall();
+        // fcmp s10, s14
+        // fcmp s1, s15
+        // fcmp s0, s14
+        // fcmp s0, s15
+        UnresolvedCall();
+        UnresolvedCall();
+        // fcmp s10, s14
+        // fcmp s1, s15
+        // fcmp s0, s14
+        // fcmp s0, s15
+        if (x8 == 0) goto B12;
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOSetter<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B11:
-        UnresolvedCall();
-        // fcmp s0, s15
-        // fcmp s0, s8
-        UnresolvedCall();
-        // fcmp s0, s15
-        // fcmp s0, s8
-        UnresolvedCall();
-        // fcmp s0, s15
-        // fcmp s0, s8
-        UnresolvedCall();
-        // fcmp s0, s15
-        // fcmp s0, s8
+    B17:
         DG.Tweening.DOTween.To(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
+        if (x21 == 0) goto B12;
         TailCall(Unresolved);
 
     B12:
@@ -404,8 +394,9 @@ class FieldCameraStateBase
     {
         if (x8 == 0) goto B8;
         if (x8 == 0) goto B8;
-        if (x0 == 0) goto B7;
-        if (w8 == 0) goto B7;
+        if (x8 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
@@ -444,19 +435,23 @@ class FieldCameraStateBase
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B17;
         _ = UnityEngine.Transform.forward;
-        if (w8 == 0) goto B15;
-        if (w8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
 
     B5:
         // fcmp s2, s1
-        if (ArmCondition.LE) goto B7;
+        if (ArmCondition.LE) goto B22;
         goto B10;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B9:
+    B23:
 
     B10:
         _ = UnityEngine.Component.transform;
@@ -466,14 +461,6 @@ class FieldCameraStateBase
         if (x8 == 0) goto B17;
         if (x9 == 0) goto B17;
         return;
-
-    B15:
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
-
-    B16:
-        UnresolvedCall();
-        goto B5;
 
     B17:
         UnresolvedCall();
@@ -522,36 +509,40 @@ class FieldCameraStateBase
         if (x8 == 0) goto B36;
         if (x8 == 0) goto B36;
         UnityEngine.Quaternion.op_Multiply(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B8:
-        if (w8 != 0) goto B10;
+    B39:
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B10:
-        if (w8 == 0) goto B31;
-        if (w8 == 0) goto B32;
+    B40:
+        if ((w8 & (1UL << 0)) != 0) goto B42;
+        UnresolvedCall();
 
-    B12:
+    B42:
+        if (w8 != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
         // fcmp s11, s0
-        if (ArmCondition.LE) goto B14;
+        if (ArmCondition.LE) goto B45;
         goto B17;
 
-    B14:
-        if (w8 != 0) goto B16;
+    B45:
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
 
-    B16:
+    B46:
 
     B17:
         UnityEngine.LayerMask.NameToLayer(/* … */);
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B19:
+    B48:
         UnityEngine.Physics.Raycast(/* … */);
-        if (w0 == 0) goto B30;
+        if (w0 == 0) goto B49;
         _ = UnityEngine.RaycastHit.transform;
         if (x0 == 0) goto B36;
         _ = UnityEngine.Component.gameObject;
@@ -559,7 +550,7 @@ class FieldCameraStateBase
         _ = UnityEngine.GameObject.layer;
         UnityEngine.LayerMask.NameToLayer(/* … */);
         // cmp w20, w0
-        if (ArmCondition.NE) goto B33;
+        if (ArmCondition.NE) goto B50;
         _ = UnityEngine.RaycastHit.distance;
         // fcmp s0, s1
         UnityEngine.Quaternion.op_Multiply(/* … */);
@@ -575,25 +566,17 @@ class FieldCameraStateBase
         // fcmp s6, s7
         // fcmp s6, #0.0
         UnityEngine.Transform.set_position(/* … */);
-        goto B35;
+        goto B52;
 
-    B30:
-        goto B34;
+    B49:
+        goto B51;
 
-    B31:
-        UnresolvedCall();
-        if (w8 != 0) goto B12;
+    B50:
 
-    B32:
-        UnresolvedCall();
-        goto B12;
-
-    B33:
-
-    B34:
+    B51:
         Mysekai.FieldCameraStateBase.MoveCameraToDesiredPosition(/* … */);
 
-    B35:
+    B52:
         return;
 
     B36:

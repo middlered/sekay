@@ -24,10 +24,10 @@ class PlayerPrefsUtility
         CallConstructor<System.IO.MemoryStream>(/* … */);
         if (x24 == 0) goto B10;
         System.Runtime.Serialization.Formatters.Binary.BinaryFormatter.Deserialize(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B8:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
         // cmp x9, x8
@@ -47,7 +47,7 @@ class PlayerPrefsUtility
         UnityEngine.PlayerPrefs.HasKey(/* … */);
         if (w0 == 0) goto B4;
 
-    B2:
+    B7:
         UnityEngine.PlayerPrefs.GetString(/* … */);
         PlayerPrefsUtility.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
@@ -55,7 +55,7 @@ class PlayerPrefsUtility
     B3:
         UnresolvedCall();
         UnityEngine.PlayerPrefs.HasKey(/* … */);
-        if (w0 != 0) goto B2;
+        if (w0 != 0) goto B7;
 
     B4:
         if ((w8 & (1UL << 0)) != 0) goto B6;
@@ -73,7 +73,7 @@ class PlayerPrefsUtility
         UnityEngine.PlayerPrefs.HasKey(/* … */);
         if (w0 == 0) goto B4;
 
-    B2:
+    B7:
         UnityEngine.PlayerPrefs.GetString(/* … */);
         PlayerPrefsUtility.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
@@ -81,7 +81,7 @@ class PlayerPrefsUtility
     B3:
         UnresolvedCall();
         UnityEngine.PlayerPrefs.HasKey(/* … */);
-        if (w0 != 0) goto B2;
+        if (w0 != 0) goto B7;
 
     B4:
         if ((w8 & (1UL << 0)) != 0) goto B6;
@@ -115,14 +115,14 @@ class PlayerPrefsUtility
 
     private static string Serialize<T>(T obj)
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B11;
         UnresolvedCall();
 
-    B3:
+    B11:
         UnresolvedCall();
         CallConstructor<System.Runtime.Serialization.Formatters.Binary.BinaryFormatter>(/* … */);
         UnresolvedCall();
@@ -130,14 +130,14 @@ class PlayerPrefsUtility
         // cmp w8, #0
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B9;
+        if (x24 == 0) goto B9;
         System.Runtime.Serialization.Formatters.Binary.BinaryFormatter.Serialize(/* … */);
         if (x21 == 0) goto B9;
         CallIndirect(x9);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         System.Convert.ToBase64String(/* … */);
         // cmp x9, x8
         if (ArmCondition.NE) goto B10;

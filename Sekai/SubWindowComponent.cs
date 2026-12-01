@@ -15,7 +15,7 @@ class SubWindowComponent
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B32;
         goto B31;
 
     B4:
@@ -28,14 +28,14 @@ class SubWindowComponent
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B31;
 
-    B6:
+    B32:
         ScreenManager.GetUICamera(/* … */);
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B34;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
         goto B23;
 
-    B9:
+    B34:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B23;
@@ -60,14 +60,14 @@ class SubWindowComponent
         if (x0 == 0) goto B31;
         _ = UnityEngine.RectTransform.rect;
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B24;
-        // cmp w8, #2
         if (ArmCondition.EQ) goto B26;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B24;
         // cmp w8, #1
         if (ArmCondition.NE) goto B23;
         if (x0 == 0) goto B31;
         _ = UnityEngine.RectTransform.sizeDelta;
-        goto B28;
+        goto B29;
 
     B23:
         return;
@@ -80,8 +80,6 @@ class SubWindowComponent
     B26:
         if (x0 == 0) goto B31;
         _ = UnityEngine.RectTransform.sizeDelta;
-
-    B28:
 
     B29:
         if (x0 == 0) goto B31;
@@ -104,24 +102,24 @@ class SubWindowComponent
         CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B10;
         UnresolvedCall();
-        if (x23 == 0) goto B10;
+        if (x22 == 0) goto B10;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B9;
-        goto B7;
+        if (ArmCondition.LT) goto B16;
+        goto B15;
 
-    B6:
+    B14:
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        // cmp x24, x8
-        if (ArmCondition.GE) goto B9;
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B16;
 
-    B7:
-        if (x22 != 0) goto B6;
+    B15:
+        if (x21 != 0) goto B14;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        goto B6;
+        goto B14;
 
-    B9:
+    B16:
         return;
 
     B10:
@@ -136,10 +134,10 @@ class SubWindowComponent
 
     public Vector2 get_ContentSize()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.get_sizeDelta);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -150,10 +148,10 @@ class SubWindowComponent
 
     public Vector2 get_WindowSize()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.get_sizeDelta);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

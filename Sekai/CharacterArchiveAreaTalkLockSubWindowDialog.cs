@@ -15,7 +15,7 @@ class CharacterArchiveAreaTalkLockSubWindowDialog
 
     B2:
         WordingManager.Get(/* … */);
-        if (x20 != 0) goto B6;
+        if (x20 != 0) goto B30;
         goto B27;
 
     B4:
@@ -34,15 +34,15 @@ class CharacterArchiveAreaTalkLockSubWindowDialog
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B27;
 
-    B6:
-        if (x23 == 0) goto B9;
+    B30:
+        if (x22 == 0) goto B32;
         _ = System.Environment.NewLine;
         System.String.Replace(/* … */);
         System.String.Format(/* … */);
         if (x21 != 0) goto B10;
         goto B27;
 
-    B9:
+    B32:
         System.String.Format(/* … */);
         if (x21 == 0) goto B27;
 

@@ -46,11 +46,11 @@ class CheerfulResultTopState
 
     public override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         CallIndirect(x9);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         UnresolvedCall();
@@ -75,10 +75,10 @@ class CheerfulResultTopState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -93,10 +93,10 @@ class CheerfulResultTopState
 
     protected override void OnNextProgress()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.ChangeStateTo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -107,17 +107,17 @@ class CheerfulResultTopState
 
     protected override UniTaskVoid PlayStartAnimationAsync(CancellationToken token)
     {
-        // Async MoveNext: 1940 bytes, 121 blocks, 53 conditional branches.
+        // Async MoveNext: 1856 bytes, 115 blocks, 47 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.Result.CheerfulResultTop.PlayResultAnimation x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1952 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1868 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -127,15 +127,15 @@ class CheerfulResultTopState
 
     private UniTask WaitForEnableTap()
     {
-        // Async MoveNext: 1080 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 1024 bytes, 63 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1092 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1036 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

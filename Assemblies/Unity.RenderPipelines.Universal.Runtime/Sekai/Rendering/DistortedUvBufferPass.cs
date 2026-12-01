@@ -34,12 +34,12 @@ class DistortedUvBufferPass
 
     public override void Execute(ScriptableRenderContext context, ref RenderingData renderingData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -48,17 +48,17 @@ class DistortedUvBufferPass
         if (x0 == 0) goto B16;
         UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
         CallConstructor<UnityEngine.Rendering.ProfilingScope>(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B7:
+    B30:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
         UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
         UnityEngine.Rendering.Universal.ScriptableRenderPass.CreateDrawingSettings(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B9:
+    B31:
         CallConstructor<UnityEngine.Rendering.RendererListParams>(/* … */);
         UnityEngine.Rendering.ScriptableRenderContext.CreateRendererList(/* … */);
         UnityEngine.Rendering.CommandBuffer.DrawRendererList(/* … */);
@@ -111,7 +111,7 @@ class DistortedUvBufferPass
 
     public override void OnCameraSetup(CommandBuffer cmd, ref RenderingData renderingData)
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B2;
         _ = UnityEngine.Rendering.Universal.ScriptableRenderer.cameraDepthTargetHandle;
         UnityEngine.Rendering.Universal.ScriptableRenderPass.ConfigureTarget(/* … */);
         TailCall(UnityEngine.Rendering.Universal.ScriptableRenderPass.ConfigureClear);

@@ -72,19 +72,17 @@ class MotionController
     private void ChangeBlinkDisableFlagImpl(MotionController.BLINK_DISABLE_BIT_FLAG type, bool flag)
     {
         // cmp w2, #0
-        if (w10 == 0) goto B2;
-
-    B1:
-        return;
-
-    B2:
-        // cmp w10, #0
-        // ccmp w8, #0, #4, ne
+        if (w10 != 0) goto B6;
+        // cmp w10, #1
+        // ccmp w8, #0, #4, eq
         // ccmp w9, #0, #0, ne
-        if (ArmCondition.NE) goto B1;
-        _ = UnityEngine.Time.realtimeSinceStartup;
-        UnityEngine.Random.Range(/* … */);
+        if (ArmCondition.EQ) goto B7;
+
+    B6:
         return;
+
+    B7:
+        TailCall(Sekai.Core.Model.MotionController.SetupAutoBlinkInterval);
     }
 
     public MotionController.ChangeMotionResult ChangeMotion(MotionController.PLAYABLE_LAYER layer, string bundleName, string motionName, float fadeTime = 0, float startTime = 0)
@@ -147,7 +145,8 @@ class MotionController
         if (x0 == 0) goto B26;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if (w10 != 0) goto B26;
-        if (w10 == 0) goto B26;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B26;
         if (w9 == 0) goto B26;
         if (w8 != 0) goto B26;
         _ = UnityEngine.Time.realtimeSinceStartup;
@@ -199,15 +198,14 @@ class MotionController
     public void ClearBlinkDisableFaceList()
     {
         UnresolvedCall();
-        if (w10 == 0) goto B2;
+        if (w9 == 0) goto B5;
 
     B1:
         return;
 
-    B2:
-        // cmp w10, #0
-        // ccmp w8, #0, #4, ne
-        // ccmp w9, #0, #0, ne
+    B5:
+        // cmp w9, #1
+        // ccmp w8, #1, #0, eq
         if (ArmCondition.NE) goto B1;
         _ = UnityEngine.Time.realtimeSinceStartup;
         UnityEngine.Random.Range(/* … */);
@@ -216,15 +214,16 @@ class MotionController
 
     private void CleareMoveEye()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B12;
+    B14:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B13;
@@ -308,27 +307,29 @@ class MotionController
 
     public string GetCurrentMotionName(MotionController.PLAYABLE_LAYER layer)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.GetCurrentAnimationName);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public float GetLayerWeight(MotionController.PLAYABLE_LAYER layer)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.GetLayerWeight);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void LateUpdate()
     {
         Core.Model.MotionController.UpdateLipSync(/* … */);
-        if (w8 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (w8 == 0) goto B4;
 
     B3:
@@ -347,7 +348,8 @@ class MotionController
 
     public void MoveEye(Vector2 late)
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
 
     B2:
         return;
@@ -364,7 +366,7 @@ class MotionController
         if (x0 == 0) goto B21;
         CP.PlayableAnimator.ChangeAnimationOff(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B12;
+        if (ArmCondition.NE) goto B23;
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
@@ -383,33 +385,35 @@ class MotionController
 
     B11:
 
-    B12:
-        if (w8 == 0) goto B14;
-        if (w8 == 0) goto B19;
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
+        if (w8 == 0) goto B27;
 
-    B14:
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
 
     B15:
         UnresolvedCall();
 
-    B16:
+    B25:
         UnresolvedCall();
-        if (w8 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         Core.Model.MotionController.ChangeMotion(/* … */);
 
-    B18:
+    B26:
         return;
 
-    B19:
+    B27:
         _ = UnityEngine.Time.realtimeSinceStartup;
         UnityEngine.Random.Range(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B15;
-        goto B16;
+        goto B25;
 
     B21:
         UnresolvedCall();
@@ -494,7 +498,8 @@ class MotionController
 
     public void PlayBlink()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (w8 != 0) goto B3;
         if (w8 == 0) goto B4;
 
@@ -553,32 +558,39 @@ class MotionController
 
     public void SetBlinkDisableFaceList(List<string> list)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B7;
+    B16:
+        if (x1 == 0) goto B18;
         UnresolvedCall();
         if (x0 == 0) goto B13;
         CP.PlayableAnimator.GetCurrentAnimationName(/* … */);
         if (x20 == 0) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w10 != 0) goto B12;
-        goto B8;
-
-    B7:
-        UnresolvedCall();
-        if (w10 != 0) goto B12;
-
-    B8:
-        if (w10 == 0) goto B12;
-        if (w9 == 0) goto B12;
-        if (w8 != 0) goto B12;
-        _ = UnityEngine.Time.realtimeSinceStartup;
-        UnityEngine.Random.Range(/* … */);
-        return;
+        if (w10 == 0) goto B21;
 
     B12:
+        return;
+
+    B18:
+        UnresolvedCall();
+        if (w9 != 0) goto B12;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B11;
+        goto B12;
+
+    B21:
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B12;
+        if (w9 == 0) goto B12;
+        if (w8 != 0) goto B12;
+
+    B11:
+        _ = UnityEngine.Time.realtimeSinceStartup;
+        UnityEngine.Random.Range(/* … */);
         return;
 
     B13:
@@ -587,19 +599,19 @@ class MotionController
 
     public void SetLayerMask(MotionController.PLAYABLE_LAYER layer, AvatarMask mask)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.SetLayerMask);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetLayerWeight(MotionController.PLAYABLE_LAYER layer, float weight)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.SetLayerWeight);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -656,10 +668,10 @@ class MotionController
 
     public void SetSpeed(MotionController.PLAYABLE_LAYER layer, float speed)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.SetSpeed);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -696,15 +708,15 @@ class MotionController
         if (x0 == 0) goto B35;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B8:
+    B36:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B10:
+    B38:
         System.Enum.GetNames(/* … */);
         if (x0 == 0) goto B35;
         if (x23 == 0) goto B35;
@@ -721,16 +733,17 @@ class MotionController
         CP.PlayableAnimator.RegisterAnimationFinishCallBack(/* … */);
         Core.Model.MotionController.SetupBreath(/* … */);
         Core.Model.MotionController.SetupLipSync(/* … */);
-        if (w8 != 0) goto B17;
-        if (w8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B42;
 
-    B17:
+    B41:
         Core.Model.MotionController.SetupFaceSkinnedMeshRenderer(/* … */);
-        if (w8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
         Core.Model.MotionController.SetupBlink(/* … */);
 
-    B19:
-        if (w8 != 0) goto B34;
+    B42:
+        if ((w8 & (1UL << 0)) != 0) goto B34;
 
     B20:
         return;
@@ -743,28 +756,30 @@ class MotionController
     B22:
         if (x0 == 0) goto B35;
         CP.PlayableAnimator.FinalizeSetup(/* … */);
-        if (w8 != 0) goto B25;
-        if (w8 == 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B50;
 
-    B25:
+    B45:
         Core.Model.MotionController.SetupFaceSkinnedMeshRenderer(/* … */);
-        if (w8 == 0) goto B32;
-        if (w9 == 0) goto B31;
-        // cmp w9, w8
-        if (ArmCondition.EQ) goto B32;
-        if (w8 == 0) goto B32;
-        if (w8 != 0) goto B32;
+        if ((w8 & (1UL << 0)) == 0) goto B50;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B49;
+        // cmp w8, w1
+        if (ArmCondition.EQ) goto B50;
+        if (w1 == 0) goto B50;
+        if (w8 != 0) goto B50;
         _ = UnityEngine.Time.realtimeSinceStartup;
         UnityEngine.Random.Range(/* … */);
-        goto B32;
+        goto B50;
 
-    B31:
-        // cmp w8, #0
+    B49:
         Core.Model.MotionController.SetupBlink(/* … */);
 
-    B32:
-        if (w8 == 0) goto B20;
-        if (w8 != 0) goto B20;
+    B50:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
 
     B34:
         Core.Model.MotionController.SetupEyeMove(/* … */);
@@ -802,15 +817,15 @@ class MotionController
         UnresolvedCall();
         CallConstructor<UnityEngine.AnimationClip>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B5:
+    B15:
         AssetBundleNames.GetModel3DCommonMotionBundleName(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B7:
+    B17:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         UnresolvedCall();
         if (x21 == 0) goto B14;
@@ -844,15 +859,15 @@ class MotionController
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         AssetBundleNames.GetModel3DCommonMotionBundleName(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B6:
+    B14:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B11;
         _ = UnityEngine.Object.name;
@@ -1107,15 +1122,15 @@ class MotionController
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B4:
+    B34:
         AssetBundleNames.GetModel3DCommonMotionBundleName(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B6:
+    B36:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x20 == 0) goto B32;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
@@ -1183,8 +1198,10 @@ class MotionController
 
     private void UpdateAutoBlink()
     {
-        if (w8 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (w8 != 0) goto B6;
         if (w8 != 0) goto B6;
         _ = UnityEngine.Time.realtimeSinceStartup;
@@ -1200,13 +1217,13 @@ class MotionController
     {
         // Generated implementations: 1, 324 bytes total.
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B3;
+        if (ArmCondition.EQ) goto B8;
         // cmp w8, #1
         if (ArmCondition.NE) goto B4;
         _ = UnityEngine.Time.deltaTime;
         TailCall(Sekai.Core.Model.MotionController.<UpdateBlink>g__UpdateFacialControll|89_0);
 
-    B3:
+    B8:
         _ = UnityEngine.Time.deltaTime;
         Core.Model.MotionController.<UpdateBlink>g__UpdateFacialControll|89_0(/* … */);
         _ = UnityEngine.Time.deltaTime;
@@ -1230,13 +1247,14 @@ class MotionController
         if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B5;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w10 == 0) goto B6;
+        if (w10 == 0) goto B10;
 
     B5:
         return;
 
-    B6:
-        if (w10 == 0) goto B5;
+    B10:
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B5;
         if (w9 == 0) goto B5;
         if (w8 != 0) goto B5;
         _ = UnityEngine.Time.realtimeSinceStartup;
@@ -1286,7 +1304,7 @@ class MotionController
         if (x0 == 0) goto B6;
         CriWare.CriAtomExOutputAnalyzer.GetRms(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B58;
 
     B4:
         UnresolvedCall();
@@ -1296,7 +1314,7 @@ class MotionController
     B6:
         if ((w9 & (1UL << 0)) == 0) goto B4;
 
-    B7:
+    B58:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -1312,17 +1330,17 @@ class MotionController
         UnresolvedCall();
         // fcmp s8, s0
         if (ArmCondition.LE) goto B15;
-        if (w8 == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         if (x0 == 0) goto B57;
         goto B51;
 
     B15:
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -1338,17 +1356,17 @@ class MotionController
         UnresolvedCall();
         // fcmp s8, s0
         if (ArmCondition.LE) goto B26;
-        if (w8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
         if (x0 == 0) goto B57;
         goto B50;
 
     B26:
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B62:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -1364,17 +1382,17 @@ class MotionController
         UnresolvedCall();
         // fcmp s8, s0
         if (ArmCondition.LE) goto B37;
-        if (w8 == 0) goto B37;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
         if (x0 == 0) goto B57;
         goto B50;
 
     B37:
-        if ((w9 & (1UL << 0)) != 0) goto B40;
+        if ((w9 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B41;
         goto B42;
 
-    B40:
+    B64:
         if ((w9 & (1UL << 0)) != 0) goto B42;
 
     B41:
@@ -1390,7 +1408,7 @@ class MotionController
         UnresolvedCall();
         // fcmp s8, s0
         if (ArmCondition.LE) goto B48;
-        if (w8 == 0) goto B48;
+        if ((w8 & (1UL << 0)) == 0) goto B48;
         if (x0 == 0) goto B57;
         goto B50;
 
@@ -1419,57 +1437,58 @@ class MotionController
 
     private void UpdateMoveEye()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B41;
+    B43:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B41;
         if (x20 == 0) goto B42;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B8;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B6:
-        if (x20 != 0) goto B13;
+        if (x20 != 0) goto B47;
         goto B42;
 
     B8:
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
-        if (ArmCondition.GE) goto B11;
-        if (w8 != 0) goto B6;
+        if (ArmCondition.GE) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         goto B12;
 
-    B11:
-        if (w8 != 0) goto B6;
+    B46:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
 
     B12:
         UnresolvedCall();
         if (x20 == 0) goto B42;
 
-    B13:
-        if (w8 == 0) goto B18;
-        if (w8 == 0) goto B19;
+    B47:
+        if ((w8 & (1UL << 0)) == 0) goto B49;
+        if (w8 == 0) goto B50;
 
-    B15:
-        if (w8 == 0) goto B20;
+    B48:
+        if ((w8 & (1UL << 0)) == 0) goto B20;
 
     B16:
         // fcmp s1, s0
         if (ArmCondition.MI) goto B21;
         goto B21;
 
-    B18:
+    B49:
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B48;
 
-    B19:
+    B50:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
 
     B20:
 
@@ -1482,7 +1501,8 @@ class MotionController
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B42;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B41;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B41;
         // fcmp s8, #0.0
         if (ArmCondition.LE) goto B30;
         if (x0 == 0) goto B42;
@@ -1558,19 +1578,19 @@ class MotionController
 
     public void set_AutoBlinkEnabled(bool value)
     {
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         // cmp w8, w1
-        if (ArmCondition.EQ) goto B4;
-        if (w1 == 0) goto B4;
-        if (w8 == 0) goto B6;
+        if (ArmCondition.EQ) goto B8;
+        if (w1 == 0) goto B8;
+        if (w8 == 0) goto B10;
 
-    B4:
+    B8:
         return;
 
-    B5:
+    B9:
         return;
 
-    B6:
+    B10:
         _ = UnityEngine.Time.realtimeSinceStartup;
         UnityEngine.Random.Range(/* … */);
         return;

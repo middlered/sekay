@@ -5,7 +5,7 @@ class CostumeShopFilterDialog
 {
     public CostumeShopFilterDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public void Initialize(int currentIndex, Action<int> onClickOK)
@@ -20,12 +20,12 @@ class CostumeShopFilterDialog
 
     protected override void OnClickOK()
     {
-        if (x20 == 0) goto B3;
+        if (x20 == 0) goto B8;
         if (x0 == 0) goto B4;
         _ = UI.CustomIndexToggleGroup.SelectedIndex;
         CallIndirect(x8);
 
-    B3:
+    B8:
         CallIndirect(x9);
         return;
 

@@ -13,7 +13,7 @@ class CardList.CellData
         if (x20 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
-        CallConstructor<CardThumbnailViewDataBase>(/* … */);
+        CallConstructor<CardViewDataBase>(/* … */);
         UnresolvedCall();
         return Result();
 
@@ -31,7 +31,7 @@ class CardList.CellData
 
     public CellData(UserCard userCard)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -44,29 +44,23 @@ class CardList.CellData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B78:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        CallConstructor<CardThumbnailViewDataBase>(/* … */);
+        CallConstructor<CardViewDataBase>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B75;
         if (x9 == 0) goto B15;
         if (x8 == 0) goto B23;
         if (x19 == 0) goto B75;
-        if (x9 == 0) goto B31;
-        // cmp x11, #2
+        if (x9 == 0) goto B49;
+        // cmp w10, #2
         if (ArmCondition.NE) goto B36;
-        if (w11 == 0) goto B76;
         if (x10 == 0) goto B75;
-        // cmp w11, #1
-        if (ArmCondition.LS) goto B76;
         if (x9 == 0) goto B75;
-        // cmp w11, #3
         // cmp w12, #3
-        if (w10 != 0) goto B48;
-        // cmp w12, #3
-        if (ArmCondition.NE) goto B48;
-        goto B49;
+        // cmp w10, #3
+        goto B50;
 
     B15:
         if (x8 == 0) goto B32;
@@ -106,56 +100,6 @@ class CardList.CellData
     B30:
         goto B47;
 
-    B31:
-        goto B50;
-
-    B32:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-
-    B33:
-        UnresolvedCall();
-        if (w8 != 0) goto B18;
-
-    B34:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B19;
-        goto B20;
-
-    B36:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x20 == 0) goto B75;
-        if (x0 == 0) goto B39;
-        UnresolvedCall();
-        if (x0 == 0) goto B77;
-
-    B39:
-        if (w8 == 0) goto B76;
-        UnresolvedCall();
-        if (x8 == 0) goto B75;
-        UnresolvedCall();
-        if (x0 == 0) goto B43;
-        UnresolvedCall();
-        if (x0 == 0) goto B77;
-
-    B43:
-        // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B76;
-        UnresolvedCall();
-        if (w8 != 0) goto B46;
-        UnresolvedCall();
-
-    B46:
-
-    B47:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
-
-    B48:
-        // cmp w9, #0
-        // ccmp w11, #3, #0, eq
-
     B49:
 
     B50:
@@ -178,12 +122,23 @@ class CardList.CellData
         if (x0 == 0) goto B75;
         if (x8 == 0) goto B75;
         UnresolvedCall();
-        if (w22 == 0) goto B70;
+        if ((w22 & (1UL << 0)) == 0) goto B70;
         if (x1 == 0) goto B75;
         if (w8 == 0) goto B76;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B73;
-        goto B76;
+        goto B90;
+
+    B32:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B33:
+        UnresolvedCall();
+        if (w8 != 0) goto B18;
+
+    B34:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+        goto B20;
 
     B67:
         UnresolvedCall();
@@ -191,13 +146,43 @@ class CardList.CellData
         if (w8 == 0) goto B76;
         goto B74;
 
+    B36:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B75;
+        if (x0 == 0) goto B85;
+        UnresolvedCall();
+        if (x0 == 0) goto B77;
+
+    B85:
+        if (w8 == 0) goto B76;
+        UnresolvedCall();
+        if (x8 == 0) goto B75;
+        UnresolvedCall();
+        if (x0 == 0) goto B43;
+        UnresolvedCall();
+        if (x0 == 0) goto B77;
+
+    B43:
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B76;
+        UnresolvedCall();
+        if (w8 != 0) goto B46;
+        UnresolvedCall();
+
+    B46:
+
+    B47:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
     B70:
         if (x1 == 0) goto B75;
         if (w8 == 0) goto B76;
+
+    B90:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B76;
-
-    B73:
 
     B74:
         UnresolvedCall();
@@ -340,10 +325,10 @@ class CardList.CellData
         if (x0 == 0) goto B8;
         MasterDataManager.GetMasterCard(/* … */);
         if (x0 == 0) goto B8;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B11;
         TailCall(Sekai.CardUtility.ConvertUnitByte);
 
-    B7:
+    B11:
         UnresolvedCall();
         TailCall(Sekai.CardUtility.ConvertUnitByte);
 
@@ -375,10 +360,10 @@ class CardList.CellData
         if (x0 == 0) goto B12;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x0 == 0) goto B12;
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B15;
         TailCall(Sekai.CardUtility.ConvertUnitByte);
 
-    B11:
+    B15:
         UnresolvedCall();
         TailCall(Sekai.CardUtility.ConvertUnitByte);
 

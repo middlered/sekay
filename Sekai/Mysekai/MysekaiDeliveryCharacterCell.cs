@@ -30,10 +30,10 @@ class MysekaiDeliveryCharacterCell
 
     public void SetEnabled(bool isEnabled)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -72,7 +72,7 @@ class MysekaiDeliveryCharacterCell
 
     B13:
         if (x20 == 0) goto B20;
-        goto B19;
+        goto B25;
 
     B15:
         if (w8 != 0) goto B17;
@@ -81,7 +81,7 @@ class MysekaiDeliveryCharacterCell
     B17:
         if (x20 == 0) goto B20;
 
-    B19:
+    B25:
         CallIndirect(x9);
         return;
 
@@ -146,10 +146,10 @@ class MysekaiDeliveryCharacterCell
 
     public int get_MaterialId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

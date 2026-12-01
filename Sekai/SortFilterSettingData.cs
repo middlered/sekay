@@ -55,7 +55,6 @@ class SortFilterSettingData
 
     public SortOrderBy get_SortOrderBy()
     {
-        // cmp w8, #0
         return Result();
     }
 

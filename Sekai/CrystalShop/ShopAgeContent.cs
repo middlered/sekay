@@ -249,20 +249,22 @@ class ShopAgeContent
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B7;
         _ = TMPro.TMP_Dropdown.options;
-        if (x8 == 0) goto B9;
-        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B7;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B9;
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
+        if (x8 == 0) goto B7;
+        if (w9 == 0) goto B12;
         System.Convert.ToInt32(/* … */);
         return Result();
 
-    B9:
+    B12:
+        UnresolvedCall();
+        System.Convert.ToInt32(/* … */);
+        return Result();
+
+    B7:
         UnresolvedCall();
     }
 
@@ -273,20 +275,22 @@ class ShopAgeContent
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B7;
         _ = TMPro.TMP_Dropdown.options;
-        if (x8 == 0) goto B9;
-        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B7;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B9;
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
+        if (x8 == 0) goto B7;
+        if (w9 == 0) goto B12;
         System.Convert.ToInt32(/* … */);
         return Result();
 
-    B9:
+    B12:
+        UnresolvedCall();
+        System.Convert.ToInt32(/* … */);
+        return Result();
+
+    B7:
         UnresolvedCall();
     }
 
@@ -297,20 +301,22 @@ class ShopAgeContent
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B7;
         _ = TMPro.TMP_Dropdown.options;
-        if (x8 == 0) goto B9;
-        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B7;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B9;
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
+        if (x8 == 0) goto B7;
+        if (w9 == 0) goto B12;
         System.Convert.ToInt32(/* … */);
         return Result();
 
-    B9:
+    B12:
+        UnresolvedCall();
+        System.Convert.ToInt32(/* … */);
+        return Result();
+
+    B7:
         UnresolvedCall();
     }
 

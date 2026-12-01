@@ -82,10 +82,10 @@ class MotionStreamingCharacterCollaboE
 
     public override int GetBlendShapeIndex(string name)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Streaming.BlendShapeController.GetBlendShapeIndex);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -169,7 +169,8 @@ class MotionStreamingCharacterCollaboE
 
     private void OnEnable()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.Streaming.MotionStreamingCharacterCollaboE.InitializeRenderers);
 
     B2:
@@ -178,20 +179,21 @@ class MotionStreamingCharacterCollaboE
 
     public override void SetBlendShapeWeight(int index, float weight)
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (x19 == 0) goto B12;
         TailCall(Sekai.Streaming.BlendShapeController.SetOverrideBlendShapeWeight);
 
     B3:
         if (x19 == 0) goto B12;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
-        if ((w20 & (1UL << 31)) != 0) goto B11;
+    B16:
+        if ((w1 & (1UL << 31)) != 0) goto B11;
         if (x0 == 0) goto B12;
-        // cmp w8, w20
+        // cmp w8, w1
         if (ArmCondition.LE) goto B11;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B12;
@@ -205,20 +207,15 @@ class MotionStreamingCharacterCollaboE
 
     public override void SetPose(PoseData sample, PoseData nextSample, float progress)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B107;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+    B107:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (x21 == 0) goto B79;
         if (x8 == 0) goto B79;
         if (x9 == 0) goto B79;
@@ -265,7 +262,7 @@ class MotionStreamingCharacterCollaboE
         // cmp w8, w23
         if (ArmCondition.NE) goto B15;
         _ = UnityEngine.Transform.lossyScale;
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         goto B14;
 
@@ -273,50 +270,50 @@ class MotionStreamingCharacterCollaboE
         if (x22 == 0) goto B79;
         _ = Streaming.PoseData.BoneCount;
         // cmp w8, w0
-        // cmp w27, #1
+        // cmp w26, #1
         if (ArmCondition.LT) goto B80;
         if (x8 == 0) goto B72;
         goto B33;
 
-    B32:
-        // cmp x27, x22
+    B111:
+        if (x0 == 0) goto B79;
+        UnityEngine.Transform.set_position(/* … */);
+        _ = UnityEngine.Transform.lossyScale;
+        UnityEngine.Transform.set_position(/* … */);
+        UnityEngine.Transform.set_rotation(/* … */);
+
+    B113:
+        // cmp x26, x22
         if (ArmCondition.EQ) goto B80;
 
     B33:
         if (x8 == 0) goto B79;
         // cmp x22, x9
         if (ArmCondition.HS) goto B105;
-        if ((w23 & (1UL << 31)) != 0) goto B32;
+        if ((w23 & (1UL << 31)) != 0) goto B113;
         if (x8 == 0) goto B79;
         // cmp w23, w9
-        if (ArmCondition.GE) goto B32;
+        if (ArmCondition.GE) goto B113;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B79;
         if (x25 == 0) goto B79;
         UnityEngine.Transform.set_localRotation(/* … */);
         // cmp w8, w23
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B113;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B111;
         UnresolvedCall();
-
-    B43:
-        if (x26 == 0) goto B79;
-        UnityEngine.Transform.set_position(/* … */);
-        _ = UnityEngine.Transform.lossyScale;
-        UnityEngine.Transform.set_position(/* … */);
-        UnityEngine.Transform.set_rotation(/* … */);
-        goto B32;
+        goto B111;
 
     B45:
         if (x9 == 0) goto B79;
-        goto B48;
+        goto B116;
 
     B47:
         if (x27 == 0) goto B53;
 
-    B48:
-        if (x8 == 0) goto B105;
+    B116:
+        if (x9 == 0) goto B105;
         if ((w10 & (1UL << 31)) != 0) goto B47;
         if (x11 == 0) goto B79;
         // cmp w10, w11
@@ -369,17 +366,17 @@ class MotionStreamingCharacterCollaboE
 
     B72:
         if (x9 == 0) goto B79;
-        goto B75;
+        goto B118;
 
-    B74:
-        if (x27 == 0) goto B80;
+    B117:
+        if (x26 == 0) goto B80;
 
-    B75:
-        if (x8 == 0) goto B105;
-        if ((w10 & (1UL << 31)) != 0) goto B74;
+    B118:
+        if (x9 == 0) goto B105;
+        if ((w10 & (1UL << 31)) != 0) goto B117;
         if (x11 == 0) goto B79;
         // cmp w10, w11
-        if (ArmCondition.GE) goto B74;
+        if (ArmCondition.GE) goto B117;
 
     B79:
         UnresolvedCall();
@@ -388,10 +385,10 @@ class MotionStreamingCharacterCollaboE
         if (x22 == 0) goto B79;
         _ = Streaming.PoseData.ShapeCount;
         // cmp w8, w0
-        if (w8 != 0) goto B83;
+        if (w9 != 0) goto B121;
         UnresolvedCall();
 
-    B83:
+    B121:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B97;
         // cmp w24, #1
@@ -423,11 +420,13 @@ class MotionStreamingCharacterCollaboE
 
     B97:
         // cmp w9, w8
-        if (ArmCondition.EQ) goto B99;
+        if (ArmCondition.EQ) goto B122;
         _ = UnityEngine.Time.realtimeSinceStartup;
 
-    B99:
-        goto B3;
+    B122:
+
+    B3:
+        return;
 
     B100:
         if (x8 == 0) goto B79;
@@ -449,7 +448,7 @@ class MotionStreamingCharacterCollaboE
     public override void Setup(bool combined, int id = 0, UnitType unitType = (UnitType)0, StreamingLiveData.CharacterHairSpringBoneGravityData characterHairSpringBoneGravityData)
     {
         // Generated implementations: 4, 344 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B136;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -482,19 +481,28 @@ class MotionStreamingCharacterCollaboE
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B136:
         Streaming.MotionStreamingCharacterBase.Setup(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+        if (w9 == 0) goto B140;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B141;
 
-    B6:
+    B138:
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B142;
+        goto B111;
+
+    B140:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B138;
+
+    B141:
+        UnresolvedCall();
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B111;
+
+    B142:
         System.Array.GetEnumerator(/* … */);
         if (x0 == 0) goto B27;
 
@@ -548,24 +556,24 @@ class MotionStreamingCharacterCollaboE
     B29:
         UnresolvedCall();
         if (x0 == 0) goto B37;
-        if (x9 == 0) goto B34;
+        if (x9 == 0) goto B144;
 
     B32:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B35;
         if (ArmCondition.NE) goto B32;
 
-    B34:
+    B144:
         UnresolvedCall();
-        goto B36;
+        goto B145;
 
     B35:
 
-    B36:
-        CallIndirect(x8);
+    B145:
+        CallIndirect(x9);
 
     B37:
-        if (x20 != 0) goto B125;
+        if (x20 != 0) goto B172;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -576,14 +584,14 @@ class MotionStreamingCharacterCollaboE
         if (x0 == 0) goto B111;
         // cmp w8, #1
         if (x20 == 0) goto B53;
-        if (ArmCondition.LT) goto B66;
-        goto B43;
+        if (ArmCondition.LT) goto B152;
+        goto B147;
 
     B42:
         // cmp w19, w8
-        if (ArmCondition.GE) goto B65;
+        if (ArmCondition.GE) goto B151;
 
-    B43:
+    B147:
         if (x0 == 0) goto B111;
         _ = UnityEngine.SkinnedMeshRenderer.bones;
         if (x0 == 0) goto B111;
@@ -591,34 +599,34 @@ class MotionStreamingCharacterCollaboE
         if (ArmCondition.LT) goto B42;
         goto B48;
 
-    B47:
-        // cmp x26, x8
+    B148:
+        // cmp x27, x8
         if (ArmCondition.GE) goto B42;
 
     B48:
         if (w8 == 0) goto B51;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B47;
+        if ((w0 & (1UL << 0)) != 0) goto B148;
         goto B52;
 
     B51:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B47;
+        if ((w0 & (1UL << 0)) != 0) goto B148;
 
     B52:
         UnresolvedCall();
-        goto B47;
+        goto B148;
 
     B53:
         if (ArmCondition.LT) goto B111;
-        goto B56;
+        goto B149;
 
     B55:
         // cmp w19, w8
-        if (ArmCondition.GE) goto B65;
+        if (ArmCondition.GE) goto B151;
 
-    B56:
+    B149:
         if (x0 == 0) goto B111;
         _ = UnityEngine.SkinnedMeshRenderer.bones;
         if (x0 == 0) goto B111;
@@ -632,70 +640,70 @@ class MotionStreamingCharacterCollaboE
     B62:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B111;
-        // cmp x24, x8
+        // cmp x26, x8
         if (ArmCondition.LT) goto B60;
         goto B55;
 
-    B65:
+    B151:
         if (x20 == 0) goto B111;
 
-    B66:
+    B152:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B69;
-        if (x22 != 0) goto B73;
+        if (w8 == 0) goto B154;
+        if (x1 != 0) goto B156;
         goto B70;
 
-    B69:
+    B154:
         UnresolvedCall();
-        if (x22 != 0) goto B73;
+        if (x1 != 0) goto B156;
 
     B70:
-        if (w9 != 0) goto B72;
+        if (w9 != 0) goto B155;
         UnresolvedCall();
 
-    B72:
+    B155:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B73:
+    B156:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B76;
-        if (x22 != 0) goto B80;
+        if (w8 == 0) goto B158;
+        if (x1 != 0) goto B160;
         goto B77;
 
-    B76:
+    B158:
         UnresolvedCall();
-        if (x22 != 0) goto B80;
+        if (x1 != 0) goto B160;
 
     B77:
-        if (w9 != 0) goto B79;
+        if (w9 != 0) goto B159;
         UnresolvedCall();
 
-    B79:
+    B159:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B80:
+    B160:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B82;
+        if (w8 != 0) goto B161;
         UnresolvedCall();
 
-    B82:
-        if (x22 != 0) goto B86;
-        if (w9 != 0) goto B85;
+    B161:
+        if (x1 != 0) goto B163;
+        if (w9 != 0) goto B162;
         UnresolvedCall();
 
-    B85:
+    B162:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B86:
+    B163:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         UnityEngine.Resources.Load<object>(/* … */);
@@ -706,6 +714,8 @@ class MotionStreamingCharacterCollaboE
         if (x8 == 0) goto B111;
         goto B91;
 
+    B165:
+
     B90:
         if (x8 == 0) goto B111;
 
@@ -713,10 +723,10 @@ class MotionStreamingCharacterCollaboE
         // cmp x26, x8
         if (ArmCondition.GE) goto B103;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.MotionStreamingCharacterCollaboE.<>c__DisplayClass15_0>(/* … */);
         if (x8 == 0) goto B111;
         // cmp x26, x9
-        if (ArmCondition.HS) goto B120;
+        if (ArmCondition.HS) goto B168;
         if (x23 == 0) goto B111;
         UnresolvedCall();
         UnresolvedCall();
@@ -724,16 +734,18 @@ class MotionStreamingCharacterCollaboE
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         if (x8 == 0) goto B111;
         // cmp x26, x9
-        if (ArmCondition.HS) goto B120;
+        if (ArmCondition.HS) goto B168;
         if (x8 == 0) goto B111;
         // cmp x26, x9
-        if (ArmCondition.HS) goto B120;
+        if (ArmCondition.HS) goto B168;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B90;
         if (x8 == 0) goto B111;
         // cmp x26, x9
-        if (ArmCondition.HS) goto B120;
-        goto B90;
+        if (ArmCondition.LO) goto B165;
+
+    B168:
+        UnresolvedCall();
 
     B103:
         if (x8 == 0) goto B111;
@@ -746,10 +758,10 @@ class MotionStreamingCharacterCollaboE
         if (ArmCondition.GE) goto B112;
         if (x8 == 0) goto B111;
         // cmp x22, x9
-        if (ArmCondition.HS) goto B120;
+        if (ArmCondition.HS) goto B168;
         CallIndirect(x9);
         // cmp x22, x8
-        if (ArmCondition.HS) goto B120;
+        if (ArmCondition.HS) goto B168;
         if (x19 != 0) goto B106;
 
     B111:
@@ -761,12 +773,12 @@ class MotionStreamingCharacterCollaboE
         if (x20 == 0) goto B111;
         _ = UnityEngine.GameObject.transform;
         UnresolvedCall();
-        if (w8 == 0) goto B116;
+        if (w9 == 0) goto B171;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B117;
         goto B119;
 
-    B116:
+    B171:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B119;
@@ -779,9 +791,6 @@ class MotionStreamingCharacterCollaboE
     B119:
         Streaming.MotionStreamingCharacterCollaboE.InitializeRenderers(/* … */);
         return;
-
-    B120:
-        UnresolvedCall();
 
     B121:
         UnresolvedCall();
@@ -796,22 +805,22 @@ class MotionStreamingCharacterCollaboE
 
     B124:
 
-    B125:
+    B172:
         UnresolvedCall();
-        goto B130;
-        goto B130;
-        goto B130;
-        goto B130;
-        goto B130;
+        goto B175;
+        goto B175;
+        goto B175;
+        goto B175;
+        goto B175;
 
-    B130:
+    B175:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B133;
+        if (ArmCondition.NE) goto B177;
         UnresolvedCall();
         UnresolvedCall();
         goto B29;
 
-    B133:
+    B177:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -878,7 +887,7 @@ class MotionStreamingCharacterCollaboE
     B6:
         if (x0 == 0) goto B11;
         UnityEngine.AnimationCurve.Evaluate(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         if (x0 == 0) goto B11;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         // cmp w0, #1

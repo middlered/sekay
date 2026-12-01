@@ -55,10 +55,10 @@ class LiveCategoryGroupedCellViewData
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B20:
+    B32:
         TailCall(CP.LogUtility.LogError);
 
     B21:

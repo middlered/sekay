@@ -19,7 +19,7 @@ class SpecialStoryCell
 
     public void Setup(SpecialStoryCell.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -32,7 +32,7 @@ class SpecialStoryCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B80:
         UnresolvedCall();
         if (x21 == 0) goto B42;
         if (x8 == 0) goto B42;
@@ -72,12 +72,12 @@ class SpecialStoryCell
     B20:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B35;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B81:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -151,7 +151,7 @@ class SpecialStoryCell
     B48:
         UnresolvedCall();
         goto B76;
-        goto B66;
+        goto B82;
         goto B57;
         goto B57;
         goto B57;
@@ -161,28 +161,28 @@ class SpecialStoryCell
         goto B57;
 
     B57:
-        goto B70;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
+        goto B86;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
 
-    B66:
-        // cmp w20, #1
-        if (ArmCondition.NE) goto B69;
+    B82:
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         goto B36;
 
-    B69:
+    B85:
         UnresolvedCall();
 
-    B70:
-        // cmp w20, #1
+    B86:
+        // cmp w19, #1
         if (ArmCondition.NE) goto B77;
         UnresolvedCall();
         UnresolvedCall();
@@ -216,19 +216,19 @@ class SpecialStoryCell
 
     public bool get_IsLock()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsNew()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -250,10 +250,10 @@ class SpecialStoryCell
 
     public void set_IsNew(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

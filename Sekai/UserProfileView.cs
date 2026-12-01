@@ -31,269 +31,301 @@ class UserProfileView
 
     public void SetChangedPlayerNameAction(Action<string> action)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
-    public void Setup(GetAnotherProfileResponse profileResponse)
+    public void Setup(GetAnotherProfileResponse profileResponse, TotalPowerDataModel totalPowerData)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B46;
-        if (x0 == 0) goto B46;
+        if (x8 == 0) goto B52;
+        if (x0 == 0) goto B52;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B46;
-        if (x0 == 0) goto B46;
+        if (x8 == 0) goto B52;
+        if (x0 == 0) goto B52;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B46;
+        if (x8 == 0) goto B52;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x21 == 0) goto B46;
+        if (x22 == 0) goto B52;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (x8 == 0) goto B46;
+        if (x8 == 0) goto B52;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x21 == 0) goto B46;
+        if (x22 == 0) goto B52;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B46;
-        if (x22 == 0) goto B13;
-        UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (w8 == 0) goto B13;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B14;
+        goto B16;
 
     B13:
-        if (w8 == 0) goto B48;
         UnresolvedCall();
-        if (x22 == 0) goto B16;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B16;
+
+    B14:
+        if (x0 == 0) goto B52;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
 
     B16:
-        // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B48;
         UnresolvedCall();
+        if (x0 == 0) goto B52;
         if (x22 == 0) goto B19;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B19:
-        // cmp w8, #2
-        if (ArmCondition.LS) goto B48;
+        if (w8 == 0) goto B54;
         UnresolvedCall();
         if (x22 == 0) goto B22;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B22:
-        // tst w8, #0xfffffffc
-        if (ArmCondition.EQ) goto B48;
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B54;
         UnresolvedCall();
         if (x22 == 0) goto B25;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B25:
-        // cmp w8, #4
-        if (ArmCondition.LS) goto B48;
+        // cmp w8, #2
+        if (ArmCondition.LS) goto B54;
         UnresolvedCall();
         if (x22 == 0) goto B28;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B28:
-        // cmp w8, #5
-        if (ArmCondition.LS) goto B48;
+        // tst w8, #0xfffffffc
+        if (ArmCondition.EQ) goto B54;
         UnresolvedCall();
         if (x22 == 0) goto B31;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B31:
-        // cmp w8, #6
-        if (ArmCondition.LS) goto B48;
+        // cmp w8, #4
+        if (ArmCondition.LS) goto B54;
         UnresolvedCall();
         if (x22 == 0) goto B34;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B34:
-        // tst w8, #0xfffffff8
-        if (ArmCondition.EQ) goto B48;
+        // cmp w8, #5
+        if (ArmCondition.LS) goto B54;
         UnresolvedCall();
         if (x22 == 0) goto B37;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B37:
-        // cmp w8, #8
-        if (ArmCondition.LS) goto B48;
+        // cmp w8, #6
+        if (ArmCondition.LS) goto B54;
         UnresolvedCall();
         if (x22 == 0) goto B40;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B40:
-        // cmp w8, #9
-        if (ArmCondition.LS) goto B48;
+        // tst w8, #0xfffffff8
+        if (ArmCondition.EQ) goto B54;
         UnresolvedCall();
+        if (x22 == 0) goto B43;
         UnresolvedCall();
-        if (x8 == 0) goto B46;
+        if (x0 == 0) goto B55;
 
     B43:
-        // cmp w21, w9
-        if (ArmCondition.GE) goto B47;
-        if (x0 == 0) goto B46;
-        CallIndirect(x9);
-        if (x8 != 0) goto B43;
+        // cmp w8, #8
+        if (ArmCondition.LS) goto B54;
+        UnresolvedCall();
+        if (x22 == 0) goto B46;
+        UnresolvedCall();
+        if (x0 == 0) goto B55;
 
     B46:
+        // cmp w8, #9
+        if (ArmCondition.LS) goto B54;
         UnresolvedCall();
-
-    B47:
-        TailCall(Sekai.UserProfileView.UpdatePageView);
-
-    B48:
         UnresolvedCall();
+        if (x8 == 0) goto B52;
 
     B49:
+        // cmp w21, w9
+        if (ArmCondition.GE) goto B53;
+        if (x0 == 0) goto B52;
+        CallIndirect(x9);
+        if (x8 != 0) goto B49;
+
+    B52:
+        UnresolvedCall();
+
+    B53:
+        TailCall(Sekai.UserProfileView.UpdatePageView);
+
+    B54:
+        UnresolvedCall();
+
+    B55:
         UnresolvedCall();
         UnresolvedCall();
     }
 
-    public void Setup(GetUserProfileResponse profileResponse, UserProfileView.Page selectPage = (UserProfileView.Page)0)
+    public void Setup(GetUserProfileResponse profileResponse, TotalPowerDataModel totalPowerData, UserProfileView.Page selectPage = (UserProfileView.Page)0)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B46;
-        if (x0 == 0) goto B46;
+        if (x8 == 0) goto B52;
+        if (x0 == 0) goto B52;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B46;
-        if (x0 == 0) goto B46;
+        if (x8 == 0) goto B52;
+        if (x0 == 0) goto B52;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B46;
+        if (x8 == 0) goto B52;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x22 == 0) goto B46;
+        if (x23 == 0) goto B52;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (x8 == 0) goto B46;
+        if (x8 == 0) goto B52;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x22 == 0) goto B46;
+        if (x23 == 0) goto B52;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B46;
-        if (x23 == 0) goto B13;
-        UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (w8 == 0) goto B13;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B14;
+        goto B16;
 
     B13:
-        if (w8 == 0) goto B48;
         UnresolvedCall();
-        if (x23 == 0) goto B16;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B16;
+
+    B14:
+        if (x0 == 0) goto B52;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
 
     B16:
-        // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B48;
         UnresolvedCall();
+        if (x0 == 0) goto B52;
         if (x23 == 0) goto B19;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B19:
-        // cmp w8, #2
-        if (ArmCondition.LS) goto B48;
+        if (w8 == 0) goto B54;
         UnresolvedCall();
         if (x23 == 0) goto B22;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B22:
-        // tst w8, #0xfffffffc
-        if (ArmCondition.EQ) goto B48;
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B54;
         UnresolvedCall();
         if (x23 == 0) goto B25;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B25:
-        // cmp w8, #4
-        if (ArmCondition.LS) goto B48;
+        // cmp w8, #2
+        if (ArmCondition.LS) goto B54;
         UnresolvedCall();
         if (x23 == 0) goto B28;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B28:
-        // cmp w8, #5
-        if (ArmCondition.LS) goto B48;
+        // tst w8, #0xfffffffc
+        if (ArmCondition.EQ) goto B54;
         UnresolvedCall();
         if (x23 == 0) goto B31;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B31:
-        // cmp w8, #6
-        if (ArmCondition.LS) goto B48;
+        // cmp w8, #4
+        if (ArmCondition.LS) goto B54;
         UnresolvedCall();
         if (x23 == 0) goto B34;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B34:
-        // tst w8, #0xfffffff8
-        if (ArmCondition.EQ) goto B48;
+        // cmp w8, #5
+        if (ArmCondition.LS) goto B54;
         UnresolvedCall();
         if (x23 == 0) goto B37;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B37:
-        // cmp w8, #8
-        if (ArmCondition.LS) goto B48;
+        // cmp w8, #6
+        if (ArmCondition.LS) goto B54;
         UnresolvedCall();
         if (x23 == 0) goto B40;
         UnresolvedCall();
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B55;
 
     B40:
-        // cmp w8, #9
-        if (ArmCondition.LS) goto B48;
+        // tst w8, #0xfffffff8
+        if (ArmCondition.EQ) goto B54;
         UnresolvedCall();
+        if (x23 == 0) goto B43;
         UnresolvedCall();
-        if (x8 == 0) goto B46;
+        if (x0 == 0) goto B55;
 
     B43:
-        // cmp w22, w9
-        if (ArmCondition.GE) goto B47;
-        if (x0 == 0) goto B46;
-        CallIndirect(x9);
-        if (x8 != 0) goto B43;
+        // cmp w8, #8
+        if (ArmCondition.LS) goto B54;
+        UnresolvedCall();
+        if (x23 == 0) goto B46;
+        UnresolvedCall();
+        if (x0 == 0) goto B55;
 
     B46:
+        // cmp w8, #9
+        if (ArmCondition.LS) goto B54;
         UnresolvedCall();
-
-    B47:
-        TailCall(Sekai.UserProfileView.UpdatePageView);
-
-    B48:
         UnresolvedCall();
+        if (x8 == 0) goto B52;
 
     B49:
+        // cmp w22, w9
+        if (ArmCondition.GE) goto B53;
+        if (x0 == 0) goto B52;
+        CallIndirect(x9);
+        if (x8 != 0) goto B49;
+
+    B52:
+        UnresolvedCall();
+
+    B53:
+        TailCall(Sekai.UserProfileView.UpdatePageView);
+
+    B54:
+        UnresolvedCall();
+
+    B55:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -365,10 +397,10 @@ class UserProfileView
 
     public string get_Comment()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.CommentContentView.get_Value);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -384,10 +416,10 @@ class UserProfileView
 
     public string get_Twitterid()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.TwitterContentView.get_Value);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

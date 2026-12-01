@@ -48,7 +48,7 @@ class BaseLiveController
 
     protected IEnumerator LiveStart(float waitTime)
     {
-        // Generated implementations: 6, 648 bytes total.
+        // Generated implementations: 6, 664 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -102,6 +102,11 @@ class BaseLiveController
         if (x8 == 0) goto B57;
         goto B15;
 
+    B64:
+        AssetBundleNames.GetLiveCutinVoiceAssetBundleName(/* … */);
+        if (x20 == 0) goto B57;
+        SoundManager.LoadSoundBundle(/* … */);
+
     B14:
         if (x8 == 0) goto B57;
 
@@ -111,12 +116,12 @@ class BaseLiveController
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B18:
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B66:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -132,7 +137,7 @@ class BaseLiveController
         UnresolvedCall();
         // cmp w28, w20
         if (ArmCondition.GE) goto B52;
-        if (w8 == 0) goto B52;
+        if ((w8 & (1UL << 0)) == 0) goto B52;
         if (x8 == 0) goto B57;
         if (x8 == 0) goto B57;
         if (x8 == 0) goto B57;
@@ -172,14 +177,9 @@ class BaseLiveController
         if ((w0 & (1UL << 0)) != 0) goto B14;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B57;
-        if (w8 != 0) goto B50;
+        if (w9 != 0) goto B64;
         UnresolvedCall();
-
-    B50:
-        AssetBundleNames.GetLiveCutinVoiceAssetBundleName(/* … */);
-        if (x20 == 0) goto B57;
-        SoundManager.LoadSoundBundle(/* … */);
-        goto B14;
+        goto B64;
 
     B52:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -203,7 +203,7 @@ class BaseLiveController
 
     protected IEnumerator MultiLivePrepareToStart(Action OnStart)
     {
-        // Generated implementations: 6, 760 bytes total.
+        // Generated implementations: 6, 656 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -217,7 +217,7 @@ class BaseLiveController
 
     protected virtual IEnumerator MusicReady()
     {
-        // Generated implementations: 6, 908 bytes total.
+        // Generated implementations: 6, 892 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -244,18 +244,22 @@ class BaseLiveController
 
     B4:
         UnityEngine.Application.set_backgroundLoadingPriority(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B6:
+    B21:
         UnityEngine.Resources.Load<object>(/* … */);
         UnresolvedCall();
         LiveSettingData.LoadFromStorage(/* … */);
         UnresolvedCall();
         Live.LiveConfig.LoadMasterConfig(/* … */);
         Live.LiveConfig.LoadOptionData(/* … */);
-        if (w8 == 0) goto B16;
-        if (w8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
 
     B8:
         if (w8 != 0) goto B10;
@@ -268,10 +272,10 @@ class BaseLiveController
         UnresolvedCall();
         _ = CP.NativePlugin.CallTelephoneNotifier.Instance;
         if (x0 == 0) goto B20;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B13:
+    B26:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         System.Delegate.Combine(/* … */);
@@ -279,14 +283,6 @@ class BaseLiveController
         UnresolvedCall();
         if (x0 != 0) goto B19;
         UnresolvedCall();
-
-    B16:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B17:
-        UnresolvedCall();
-        goto B8;
 
     B18:
 
@@ -299,9 +295,9 @@ class BaseLiveController
 
     protected virtual void OnBackKey()
     {
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B3;
         // cmp w8, #1
+        if (ArmCondition.EQ) goto B3;
+        // cmp w8, #2
         if (ArmCondition.NE) goto B4;
         TailJumpIndirect(x2);
 
@@ -330,10 +326,10 @@ class BaseLiveController
         UnityEngine.Scripting.GarbageCollector.set_GCMode(/* … */);
         _ = CP.NativePlugin.CallTelephoneNotifier.Instance;
         if (x0 == 0) goto B18;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B7:
+    B20:
         UnresolvedCall();
         if (x19 == 0) goto B18;
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);

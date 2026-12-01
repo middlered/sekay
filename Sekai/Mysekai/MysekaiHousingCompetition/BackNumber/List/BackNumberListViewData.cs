@@ -180,48 +180,50 @@ class BackNumberListViewData
         UnresolvedCall();
         if (x0 == 0) goto B22;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 == 0) goto B18;
-        if (x21 == 0) goto B19;
+        if (w8 == 0) goto B80;
+        if (x20 == 0) goto B81;
 
     B12:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B22;
 
-    B13:
-        if (x9 == 0) goto B17;
+    B77:
+        if (x9 == 0) goto B78;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.EQ) goto B83;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B78:
         UnresolvedCall();
-        goto B24;
+        CallIndirect(x9);
+        if (x0 != 0) goto B25;
+        goto B59;
 
-    B18:
+    B80:
         UnresolvedCall();
-        if (x21 != 0) goto B12;
+        if (x20 != 0) goto B12;
 
-    B19:
-        if (w9 != 0) goto B21;
+    B81:
+        if (w9 != 0) goto B82;
         UnresolvedCall();
 
-    B21:
+    B82:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B77;
 
     B22:
         UnresolvedCall();
 
-    B23:
-
-    B24:
-        CallIndirect(x8);
+    B83:
+        CallIndirect(x9);
         if (x0 == 0) goto B59;
+
+    B25:
         goto B27;
 
     B26:
@@ -322,21 +324,21 @@ class BackNumberListViewData
     B65:
         UnresolvedCall();
         UnresolvedCall();
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
+        goto B84;
+        goto B84;
+        goto B84;
+        goto B84;
+        goto B84;
 
-    B70:
+    B84:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B74;
+        if (ArmCondition.NE) goto B86;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B47;
         goto B54;
 
-    B74:
+    B86:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

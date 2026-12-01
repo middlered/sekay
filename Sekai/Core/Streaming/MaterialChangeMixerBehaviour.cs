@@ -10,19 +10,19 @@ class MaterialChangeMixerBehaviour
 
     private void ChangeMaterial(int materialIndex)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        if (w9 == 0) goto B24;
 
-    B2:
+    B22:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B20;
 
-    B4:
+    B23:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B22;
 
-    B5:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B20;
@@ -235,7 +235,8 @@ class MaterialChangeMixerBehaviour
 
     B45:
         if (x8 == 0) goto B52;
-        if (w8 == 0) goto B51;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B51;
         Core.Streaming.MaterialChangeMixerBehaviour.ResetMaterial(/* … */);
         goto B51;
 
@@ -258,21 +259,21 @@ class MaterialChangeMixerBehaviour
 
     private void ResetMaterial()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if (w9 == 0) goto B21;
 
-    B2:
+    B19:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B3:
         return;
 
-    B4:
+    B20:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B19;
 
-    B5:
+    B21:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;

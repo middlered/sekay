@@ -10,7 +10,7 @@ class ScreenLayerMultiLiveLoading
 
     private UniTask ExecuteMemberMultiLiveStartAPI()
     {
-        // Async MoveNext: 1716 bytes, 93 blocks, 36 conditional branches.
+        // Async MoveNext: 1676 bytes, 90 blocks, 33 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
@@ -23,11 +23,11 @@ class ScreenLayerMultiLiveLoading
         // Async call: Sekai.PostUserMultiLiveAPI..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1828 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1788 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -97,7 +97,7 @@ class ScreenLayerMultiLiveLoading
 
     private void OnAllPlayerInGameReady()
     {
-        // Async MoveNext: 1756 bytes, 111 blocks, 42 conditional branches.
+        // Async MoveNext: 1696 bytes, 108 blocks, 39 conditional branches.
         // Async call: AdjustManager.TrackEvent x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Sekai.Multiplay.MultiLiveUtility.SaveConsumedBoostCount x1
@@ -105,11 +105,11 @@ class ScreenLayerMultiLiveLoading
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add x3
         // Async call: System.Int32.ToString x2
-        // Generated implementations: 2, 1768 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1708 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -170,7 +170,7 @@ class ScreenLayerMultiLiveLoading
 
     private IEnumerator OnDownloadRetry(AssetBundleManager.DownloadInfo info)
     {
-        // Generated implementations: 6, 308 bytes total.
+        // Generated implementations: 6, 312 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -199,13 +199,13 @@ class ScreenLayerMultiLiveLoading
 
     protected override void OnExited()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B11;
-        if (w8 != 0) goto B5;
+    B26:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -334,14 +334,14 @@ class ScreenLayerMultiLiveLoading
 
     private void OnFinishTransitionFadeOut()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
         TailCall(Sekai.SceneManager.RequestScene);
@@ -435,12 +435,12 @@ class ScreenLayerMultiLiveLoading
         if (x0 == 0) goto B16;
         SoloLiveTransitionEffectContent.Setup(/* … */);
         ScreenLayerLiveLoadingBase.OnInitComponent(/* … */);
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B19;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
         goto B15;
 
-    B11:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B15;
@@ -521,7 +521,7 @@ class ScreenLayerMultiLiveLoading
         MultiLive.MatchingRoom.GetLiveId(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B18;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
         UnresolvedCall();
@@ -590,23 +590,23 @@ class ScreenLayerMultiLiveLoading
     {
         // fcmp s0, s1
         // ccmp x1, #0, #0, ls
-        if (ArmCondition.EQ) goto B2;
+        if (ArmCondition.EQ) goto B5;
         TailCall(Sekai.ScreenLayerMultiLiveLoading.UpdateProgressSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnMainDownloadProgress(AssetBundleManager.DownloadInfo info)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B7;
         // fcmp s1, s0
-        if (ArmCondition.HI) goto B3;
+        if (ArmCondition.HI) goto B6;
 
-    B3:
+    B6:
         return;
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 
@@ -630,10 +630,10 @@ class ScreenLayerMultiLiveLoading
         if (x0 == 0) goto B9;
         _ = MultiLive.MultiLiveRoomBase.IsMasterClient;
         if ((w0 & (1UL << 0)) != 0) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -701,17 +701,17 @@ class ScreenLayerMultiLiveLoading
 
     private UniTask PlayTransitionEffect()
     {
-        // Async MoveNext: 1308 bytes, 81 blocks, 34 conditional branches.
+        // Async MoveNext: 1260 bytes, 78 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.ScreenLayerLiveLoadingBase.StartDummyTransitioner x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Generated implementations: 2, 1320 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1272 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -726,24 +726,24 @@ class ScreenLayerMultiLiveLoading
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B21;
+        if (x19 == 0) goto B23;
         // cmp w8, #1
         if (ArmCondition.LT) goto B11;
 
     B5:
-        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B23;
         // cmp w21, w9
-        if (ArmCondition.HS) goto B22;
+        if (ArmCondition.HS) goto B21;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B21;
+        if (x22 == 0) goto B23;
         MultiLiveLoadingPlayerCell.Setup(/* … */);
         // cmp w21, w8
         if (ArmCondition.LT) goto B5;
         if (x8 != 0) goto B12;
-        goto B21;
+        goto B23;
 
     B11:
-        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B23;
 
     B12:
 
@@ -751,23 +751,22 @@ class ScreenLayerMultiLiveLoading
         // cmp w21, w9
         if (ArmCondition.GE) goto B18;
         // cmp w21, w9
-        if (ArmCondition.HS) goto B22;
-        if (x0 == 0) goto B21;
+        if (ArmCondition.HS) goto B21;
+        if (x0 == 0) goto B23;
         MultiLiveLoadingPlayerCell.Empty(/* … */);
         if (x8 != 0) goto B13;
-        goto B21;
+
+    B23:
+        UnresolvedCall();
 
     B18:
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B23;
         ScreenLayerMultiLiveCellPhone.SetupLoadingContent(/* … */);
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B23;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         return;
 
     B21:
-        UnresolvedCall();
-
-    B22:
         UnresolvedCall();
     }
 
@@ -844,19 +843,19 @@ class ScreenLayerMultiLiveLoading
         _ = MultiLive.MultiLiveRoomMatchingController.RoomAdapter;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B26;
+        if (x22 == 0) goto B26;
+        UnresolvedCall();
+        if (x0 == 0) goto B26;
+        _ = MultiLive.MultiLiveRoomMatchingController.RoomAdapter;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x22 == 0) goto B26;
         UnresolvedCall();
         if (x0 == 0) goto B26;
         _ = MultiLive.MultiLiveRoomMatchingController.RoomAdapter;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x21 == 0) goto B26;
-        UnresolvedCall();
-        if (x0 == 0) goto B26;
-        _ = MultiLive.MultiLiveRoomMatchingController.RoomAdapter;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B26;
         TailCall(Unresolved);
 
     B25:
@@ -923,10 +922,10 @@ class ScreenLayerMultiLiveLoading
         MVSaveSettingUtility.AddMVCache(/* … */);
         _ = UnityEngine.Component.gameObject;
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B9:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -940,7 +939,7 @@ class ScreenLayerMultiLiveLoading
 
     private UniTaskVoid StartDownloadAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2756 bytes, 146 blocks, 54 conditional branches.
+        // Async MoveNext: 2668 bytes, 140 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.AssetBundleManager.StartBundleListDownload x2
@@ -954,11 +953,11 @@ class ScreenLayerMultiLiveLoading
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
-        // Generated implementations: 6, 2808 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 2720 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -992,7 +991,7 @@ class ScreenLayerMultiLiveLoading
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
         UnresolvedCall();
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
-        if (x21 == 0) goto B11;
+        if (x24 == 0) goto B11;
         AssetBundleManager.StartBundleListDownload(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B8;
 
@@ -1040,25 +1039,25 @@ class ScreenLayerMultiLiveLoading
 
     B11:
         UnresolvedCall();
-        goto B26;
+        goto B31;
 
     B12:
         UnresolvedCall();
-        goto B26;
+        goto B31;
 
     B13:
         UnresolvedCall();
-        goto B26;
-        goto B20;
-        goto B20;
-        goto B20;
-        goto B20;
-        goto B20;
-        goto B20;
+        goto B31;
+        goto B28;
+        goto B28;
+        goto B28;
+        goto B28;
+        goto B28;
+        goto B28;
 
-    B20:
+    B28:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1071,21 +1070,22 @@ class ScreenLayerMultiLiveLoading
     B24:
         TailCall(CP.LogUtility.LogException);
 
+    B30:
+        UnresolvedCall();
+
     B25:
         UnresolvedCall();
         UnresolvedCall();
 
-    B26:
+    B31:
         UnresolvedCall();
-
-    B27:
         UnresolvedCall();
         UnresolvedCall();
     }
 
     private IEnumerator UpdateProgressCoroutine()
     {
-        // Generated implementations: 6, 364 bytes total.
+        // Generated implementations: 6, 368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

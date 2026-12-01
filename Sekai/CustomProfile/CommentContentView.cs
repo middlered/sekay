@@ -136,11 +136,11 @@ class CommentContentView
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B8;
 
-    B2:
+    B7:
         UnresolvedCall();
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
 
     B3:
         TailCall(TMPro.TMP_InputField.set_text);
@@ -148,11 +148,11 @@ class CommentContentView
     B4:
         UnresolvedCall();
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if (w0 == 0) goto B2;
+        if (w0 == 0) goto B7;
 
-    B5:
+    B8:
         UnresolvedCall();
-        if (x20 != 0) goto B3;
+        if (x21 != 0) goto B3;
 
     B6:
         UnresolvedCall();
@@ -160,19 +160,19 @@ class CommentContentView
 
     public string get_Value()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_Value(string value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(TMPro.TMP_InputField.set_text);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

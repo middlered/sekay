@@ -25,23 +25,22 @@ class CharacterAccessoryTransformData
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B14;
         if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B14;
         if (x0 == 0) goto B12;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        return Result();
+        TailCall(System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item);
 
-    B7:
-        if (w8 != 0) goto B9;
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B9:
-        if (w9 != 0) goto B11;
+    B15:
+        if ((w9 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         return Result();
 
     B12:

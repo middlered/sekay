@@ -127,12 +127,12 @@ class FenceView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -156,12 +156,12 @@ class FenceView
     B16:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -270,10 +270,10 @@ class FenceView
     B7:
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiMaterialBuilder>(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B95;
         UnresolvedCall();
 
-    B9:
+    B95:
         UnresolvedCall();
         if (x0 == 0) goto B63;
 
@@ -283,12 +283,12 @@ class FenceView
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B96;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B96:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -336,12 +336,12 @@ class FenceView
     B33:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B52;
-        if ((w9 & (1UL << 0)) != 0) goto B37;
+        if ((w9 & (1UL << 0)) != 0) goto B97;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B38;
         goto B39;
 
-    B37:
+    B97:
         if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B38:
@@ -517,10 +517,25 @@ class FenceView
     public void SetupTutorialPreview(FenceView.TutorialPreviewSet previewSet)
     {
         Mysekai.FenceView.HideAll(/* … */);
+        // cmp w20, #1
+        if (ArmCondition.LE) goto B15;
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B3;
+        // cmp w20, #3
+        if (ArmCondition.EQ) goto B3;
         // cmp w20, #4
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x10);
+        if (ArmCondition.EQ) goto B2;
+        goto B6;
+
+    B15:
+        if (w20 == 0) goto B8;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B6;
+
+    B2:
         goto B4;
+
+    B3:
 
     B4:
         Mysekai.FenceView.SwitchWing(/* … */);
@@ -532,6 +547,8 @@ class FenceView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B9;
         TailCall(UnityEngine.GameObject.SetActive);
+
+    B8:
         Mysekai.FenceView.SwitchWing(/* … */);
         Mysekai.FenceView.SwitchPole(/* … */);
         goto B5;
@@ -555,12 +572,12 @@ class FenceView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -626,12 +643,12 @@ class FenceView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

@@ -69,17 +69,17 @@ class EnvironmentSkyView
         UnityEngine.Transform.set_position(/* … */);
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B21:
+    B27:
         UnityEngine.Mathf.GammaToLinearSpace(/* … */);
         UnityEngine.Mathf.GammaToLinearSpace(/* … */);
         UnityEngine.Mathf.GammaToLinearSpace(/* … */);
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B23:
+    B29:
         UnityEngine.Mathf.LinearToGammaSpace(/* … */);
         UnityEngine.Mathf.LinearToGammaSpace(/* … */);
         UnityEngine.Mathf.LinearToGammaSpace(/* … */);

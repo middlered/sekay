@@ -17,10 +17,10 @@ class StampMissionSelectCardLocalCacheData
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         PersistentDataUtility.Delete<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }
@@ -43,22 +43,22 @@ class StampMissionSelectCardLocalCacheData
         // cmp x9, #0
         // cmp x8, #0
         // ccmp x20, #0, #4, ne
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B33;
         // cmp w8, w9
         if (ArmCondition.NE) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B14;
+        if ((w0 & (1UL << 0)) == 0) goto B31;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -75,13 +75,15 @@ class StampMissionSelectCardLocalCacheData
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
         if (x8 != 0) goto B5;
 
-    B14:
+    B31:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        goto B16;
+
+    B32:
+        goto B33;
 
     B15:
 
-    B16:
+    B33:
         return Result();
 
     B17:
@@ -106,7 +108,7 @@ class StampMissionSelectCardLocalCacheData
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 != 0) goto B28;
-        goto B16;
+        goto B32;
 
     B28:
         UnresolvedCall();
@@ -137,12 +139,12 @@ class StampMissionSelectCardLocalCacheData
 
     B6:
         PersistentDataUtility.Load<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B8;
+        if (x19 != 0) goto B9;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
         return Result();
     }
@@ -155,10 +157,10 @@ class StampMissionSelectCardLocalCacheData
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }

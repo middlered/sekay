@@ -35,10 +35,10 @@ class UIPartsHashTagFilteredBalloon
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x2
         // Async call: UnityEngine.CanvasGroup.set_interactable x2
         // Generated implementations: 2, 1804 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

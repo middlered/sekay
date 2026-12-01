@@ -10,10 +10,10 @@ class MenuDialog.CellInfo
 
     public void Setup(MenuSettingData.Setting setting, Action<MenuSettingData.Setting> onMenuTransition)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MenuDialogCell.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

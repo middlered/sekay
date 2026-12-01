@@ -5,7 +5,7 @@ class MultiLivePartyScoreDetail
 {
     public MultiLivePartyScoreDetail()
     {
-        TailCall(Sekai.Result.ResultScreenBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private List<MultiLiveUtility.MemberRankRow> BuildRankingRows(MultiLivePartyScoreDetail.Data data)
@@ -25,6 +25,14 @@ class MultiLivePartyScoreDetail
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x19 == 0) goto B22;
         goto B5;
+
+    B18:
+
+    B19:
+        Result.MultiLivePartyScoreDetail.GetRemainingLife(/* … */);
+        System.Int64.Parse(/* … */);
+        if (x20 == 0) goto B23;
+        UnresolvedCall();
 
     B4:
         // cmp x21, #5
@@ -57,15 +65,6 @@ class MultiLivePartyScoreDetail
         if (ArmCondition.GE) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         goto B19;
-
-    B18:
-
-    B19:
-        Result.MultiLivePartyScoreDetail.GetRemainingLife(/* … */);
-        System.Int64.Parse(/* … */);
-        if (x20 == 0) goto B23;
-        UnresolvedCall();
-        goto B4;
 
     B21:
         return Result();
@@ -183,17 +182,18 @@ class MultiLivePartyScoreDetail
 
     public UniTaskVoid PlayEndAnimationAsync(CancellationToken token)
     {
-        // Async MoveNext: 1188 bytes, 68 blocks, 27 conditional branches.
+        // Async MoveNext: 1148 bytes, 67 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
-        // Generated implementations: 2, 1200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 2, 1160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -209,10 +209,10 @@ class MultiLivePartyScoreDetail
         // Async call: Sekai.MultiLiveResultMemberScoreDetailPlayerCell.PlayHighlight x1
         // Async call: Sekai.MultiLiveResultMemberScoreDetailPlayerCell.ShowEffect x1
         // Generated implementations: 2, 1084 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -223,16 +223,17 @@ class MultiLivePartyScoreDetail
 
     public UniTask PlayStartAnimation(CancellationToken token)
     {
-        // Async MoveNext: 2092 bytes, 133 blocks, 57 conditional branches.
+        // Async MoveNext: 2008 bytes, 128 blocks, 52 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.Result.MultiLivePartyScoreDetail.ShowEffectAll x1
-        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
-        // Generated implementations: 2, 2104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 2, 2020 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -250,10 +251,10 @@ class MultiLivePartyScoreDetail
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Async call: UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType> x1
         // Generated implementations: 2, 728 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -264,10 +265,10 @@ class MultiLivePartyScoreDetail
 
     private void SetActivePlayerDetailClickable(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -288,8 +289,9 @@ class MultiLivePartyScoreDetail
 
     B2:
         UnresolvedCall();
-        if (x21 == 0) goto B39;
-        if (w8 == 0) goto B5;
+        if (x21 == 0) goto B41;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         Result.MultiLivePartyScoreDetail.BuildRankingRows(/* … */);
         Multiplay.MultiLiveUtility.RankRowsByCompetition(/* … */);
         goto B6;
@@ -299,33 +301,33 @@ class MultiLivePartyScoreDetail
     B6:
         goto B8;
 
-    B7:
-        MultiLiveResultMemberScoreDetailPlayerCell.Setup(/* … */);
+    B43:
+        MultiLiveResultMemberScoreDetailPlayerCell.SetupEmpty(/* … */);
         // cmp x23, #5
         if (ArmCondition.EQ) goto B40;
 
     B8:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x8 == 0) goto B39;
-        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B41;
+        if (x8 == 0) goto B41;
         // cmp x23, x9
-        if (ArmCondition.HS) goto B41;
-        if (x24 == 0) goto B39;
+        if (ArmCondition.HS) goto B45;
+        if (x24 == 0) goto B41;
         UnresolvedCall();
-        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B41;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x26 == 0) goto B39;
+        if (x26 == 0) goto B41;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
         if (x26 == 0) goto B23;
-        if (x8 == 0) goto B39;
-        if (x28 == 0) goto B39;
+        if (x8 == 0) goto B41;
+        if (x28 == 0) goto B41;
         UnresolvedCall();
         CallConstructor<MultiLiveResultMemberScoreDetailPlayerCell.ViewData>(/* … */);
         // cmp x23, x8
         if (ArmCondition.GE) goto B23;
-        if (x24 == 0) goto B39;
+        if (x24 == 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         if (w8 == 0) goto B28;
@@ -336,20 +338,17 @@ class MultiLivePartyScoreDetail
         goto B29;
 
     B23:
-        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B41;
         // cmp x23, x9
-        if (ArmCondition.HS) goto B41;
-        if (x0 == 0) goto B39;
-        MultiLiveResultMemberScoreDetailPlayerCell.SetupEmpty(/* … */);
-        // cmp x23, #5
-        if (ArmCondition.NE) goto B8;
-        goto B40;
+        if (ArmCondition.HS) goto B45;
+        if (x0 != 0) goto B43;
+        goto B41;
 
     B28:
 
     B29:
-        if (x9 == 0) goto B39;
-        if (x8 == 0) goto B39;
+        if (x9 == 0) goto B41;
+        if (x8 == 0) goto B41;
         if (x22 == 0) goto B33;
         System.Int64.Parse(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
@@ -366,13 +365,13 @@ class MultiLivePartyScoreDetail
         // cmp w0, #2
 
     B36:
-        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B41;
         // cmp x23, x9
-        if (ArmCondition.HS) goto B41;
-        if (x0 != 0) goto B7;
-
-    B39:
-        UnresolvedCall();
+        if (ArmCondition.HS) goto B45;
+        if (x0 == 0) goto B41;
+        MultiLiveResultMemberScoreDetailPlayerCell.Setup(/* … */);
+        // cmp x23, #5
+        if (ArmCondition.NE) goto B8;
 
     B40:
         UnresolvedCall();
@@ -381,6 +380,9 @@ class MultiLivePartyScoreDetail
         return;
 
     B41:
+        UnresolvedCall();
+
+    B45:
         UnresolvedCall();
     }
 

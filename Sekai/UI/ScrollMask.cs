@@ -10,27 +10,27 @@ class ScrollMask
 
     public void ResetMaskPadding(bool isVertical)
     {
-        if (w1 == 0) goto B4;
-        if (w8 != 0) goto B3;
+        if (w1 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
     B3:
         TailCall(Sekai.UI.ScrollMask.SetMaskVertical);
 
-    B4:
-        if (w8 != 0) goto B6;
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         TailCall(Sekai.UI.ScrollMask.SetMaskHorizontal);
     }
 
     public void SetMaskEnabled(bool maskEnabled)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -76,10 +76,10 @@ class ScrollMask
 
     public Vector2 get_MaskSoftness()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

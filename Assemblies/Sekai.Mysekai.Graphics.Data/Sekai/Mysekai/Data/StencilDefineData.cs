@@ -11,10 +11,10 @@ class StencilDefineData
     public static int GetStencilId(StencilIdReference reference)
     {
         // cmp w0, #6
-        if (ArmCondition.HS) goto B2;
+        if (ArmCondition.HS) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

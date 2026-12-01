@@ -49,15 +49,15 @@ class MysekaiObjectShaderKeyword
 
     B2:
         if (x0 != 0) goto B43;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B62;
         UnresolvedCall();
 
-    B5:
+    B62:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B64;
         UnresolvedCall();
 
-    B7:
+    B64:
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B51;
         _ = System.Array.Length;
@@ -99,7 +99,7 @@ class MysekaiObjectShaderKeyword
 
     B24:
         CallIndirect(x8);
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B47;
         // cmp x8, x9
         if (ArmCondition.NE) goto B49;
         UnresolvedCall();
@@ -113,8 +113,8 @@ class MysekaiObjectShaderKeyword
         System.String.ToUpper(/* … */);
         System.String.Concat(/* … */);
         if (x21 == 0) goto B44;
-        // cmp w24, w8
-        if (ArmCondition.HS) goto B47;
+        // cmp w23, w8
+        if (ArmCondition.HS) goto B48;
         UnresolvedCall();
         goto B9;
 
@@ -123,21 +123,21 @@ class MysekaiObjectShaderKeyword
     B33:
         UnresolvedCall();
         if (x0 == 0) goto B41;
-        if (x9 == 0) goto B38;
+        if (x9 == 0) goto B68;
 
     B36:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B39;
         if (ArmCondition.NE) goto B36;
 
-    B38:
+    B68:
         UnresolvedCall();
-        goto B40;
+        goto B69;
 
     B39:
 
-    B40:
-        CallIndirect(x8);
+    B69:
+        CallIndirect(x9);
 
     B41:
         if (x19 != 0) goto B52;
@@ -175,21 +175,21 @@ class MysekaiObjectShaderKeyword
 
     B52:
         UnresolvedCall();
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
 
-    B58:
+    B70:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B61;
+        if (ArmCondition.NE) goto B72;
         UnresolvedCall();
         UnresolvedCall();
         goto B33;
 
-    B61:
+    B72:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

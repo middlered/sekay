@@ -20,7 +20,8 @@ class PlayerAvatarStateMachine
         // cmp w8, w19
         if (ArmCondition.EQ) goto B40;
         if (x9 == 0) goto B41;
-        if (w9 == 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B5:
         // cmp w9, #2
@@ -38,16 +39,12 @@ class PlayerAvatarStateMachine
         if (x0 == 0) goto B41;
         Mysekai.PlayerStateActionData.SetTargetPos(/* … */);
         if (x8 == 0) goto B41;
-        if (w8 == 0) goto B19;
+        if (w9 == 0) goto B46;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B20;
         goto B23;
 
-    B17:
-        if (w9 != 0) goto B40;
-        goto B5;
-
-    B19:
+    B46:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B23;
@@ -68,7 +65,8 @@ class PlayerAvatarStateMachine
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B41;
         CallIndirect(x9);
-        if (w8 == 0) goto B40;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B40;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B41;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
@@ -78,21 +76,21 @@ class PlayerAvatarStateMachine
         if (x0 == 0) goto B41;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B41;
-        if (x9 == 0) goto B37;
+        if (x9 == 0) goto B49;
 
     B35:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B38;
         if (ArmCondition.NE) goto B35;
 
-    B37:
+    B49:
         UnresolvedCall();
-        goto B39;
+        goto B50;
 
     B38:
 
-    B39:
-        CallIndirect(x8);
+    B50:
+        CallIndirect(x9);
 
     B40:
         return;
@@ -110,7 +108,8 @@ class PlayerAvatarStateMachine
     B2:
         // cmp w8, w19
         if (ArmCondition.EQ) goto B13;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
@@ -119,23 +118,21 @@ class PlayerAvatarStateMachine
         if (x0 == 0) goto B16;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B16;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B19;
 
     B10:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B20;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B19:
         UnresolvedCall();
-        goto B15;
+        TailJumpIndirect(x3);
 
     B13:
         return;
 
-    B14:
-
-    B15:
+    B20:
         TailJumpIndirect(x3);
 
     B16:
@@ -254,7 +251,7 @@ class PlayerAvatarStateMachine
 
     public void Setup(PlayerAvatarPresenter presenter, PlayerAvatarView view, PlayerStateActionData data, bool isMine)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -291,7 +288,7 @@ class PlayerAvatarStateMachine
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B41:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -414,7 +411,11 @@ class PlayerAvatarStateMachine
         Mysekai.PlayerStateActionData.SetInterceptFlag(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnresolvedCall();
-        CallConstructor<Mysekai.PlayerAvatarVisitOtherMysekaiState>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+        Mysekai.PlayerStateActionData.SetInterceptFlag(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);

@@ -13,7 +13,7 @@ class MysekaiHousingCompetitionReviewService
 
     public UniTask<ReviewRequestResultType> ExecuteAsync()
     {
-        // Async MoveNext: 1820 bytes, 94 blocks, 35 conditional branches.
+        // Async MoveNext: 1772 bytes, 91 blocks, 32 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
@@ -27,17 +27,17 @@ class MysekaiHousingCompetitionReviewService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1932 bytes total.
+        // Generated implementations: 3, 1884 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

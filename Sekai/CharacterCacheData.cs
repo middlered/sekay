@@ -62,17 +62,17 @@ class CharacterCacheData
 
     public void Init(int id)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         System.Int32.ToString(/* … */);
         UnresolvedCall();
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         AssetBundleNames.GetAreaSDName(/* … */);
         UnresolvedCall();
         return;
@@ -221,7 +221,7 @@ class CharacterCacheData
         UnresolvedCall();
         CallIndirect(x8);
         UnresolvedCall();
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B92;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B17;
 
@@ -239,7 +239,7 @@ class CharacterCacheData
         if ((w8 & (1UL << 0)) == 0) goto B37;
         goto B38;
 
-    B16:
+    B92:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B11;
@@ -253,7 +253,7 @@ class CharacterCacheData
         UnresolvedCall();
         CallIndirect(x8);
         UnresolvedCall();
-        if (w8 == 0) goto B43;
+        if (w9 == 0) goto B96;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B44;
 
@@ -296,10 +296,8 @@ class CharacterCacheData
         UnresolvedCall();
 
     B38:
-        if (w8 != 0) goto B40;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
-
-    B40:
 
     B41:
 
@@ -307,7 +305,7 @@ class CharacterCacheData
         CP.LogUtility.LogError(/* … */);
         goto B72;
 
-    B43:
+    B96:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B23;
@@ -390,11 +388,11 @@ class CharacterCacheData
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B88;
         UnresolvedCall();
-        if (w8 != 0) goto B82;
+        if (w8 != 0) goto B97;
         UnresolvedCall();
 
-    B82:
-        goto B41;
+    B97:
+        goto B99;
 
     B83:
         UnresolvedCall();
@@ -403,11 +401,13 @@ class CharacterCacheData
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B86;
+        if (w8 != 0) goto B98;
         UnresolvedCall();
 
-    B86:
-        goto B41;
+    B98:
+
+    B99:
+        goto B42;
 
     B87:
         UnresolvedCall();
@@ -422,7 +422,7 @@ class CharacterCacheData
 
     public IEnumerator LoadResourceAsync(MonoBehaviour executor, Action onError)
     {
-        // Generated implementations: 6, 3156 bytes total.
+        // Generated implementations: 6, 3200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -451,12 +451,12 @@ class CharacterCacheData
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -547,12 +547,12 @@ class CharacterCacheData
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -617,25 +617,25 @@ class CharacterCacheData
 
     B33:
         UnresolvedCall();
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
 
-    B41:
+    B46:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B22;
         UnresolvedCall();
 
-    B44:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

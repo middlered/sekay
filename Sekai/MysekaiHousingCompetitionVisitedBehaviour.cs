@@ -20,10 +20,10 @@ class MysekaiHousingCompetitionVisitedBehaviour
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>.get_Value x1
         // Async call: System.String.Format x1
         // Generated implementations: 2, 1464 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

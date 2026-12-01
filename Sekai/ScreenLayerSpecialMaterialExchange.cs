@@ -59,10 +59,10 @@ class ScreenLayerSpecialMaterialExchange
 
     protected override void OnExited()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -73,13 +73,13 @@ class ScreenLayerSpecialMaterialExchange
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 1, 248 bytes total.
+        // Generated implementations: 1, 244 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B10;
         goto B9;
 
     B4:
@@ -94,11 +94,11 @@ class ScreenLayerSpecialMaterialExchange
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B9;
 
-    B6:
+    B10:
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         ScreenLayerHeader.UpdateExtensionHeader(/* … */);
         if (x0 == 0) goto B9;
         TailCall(Sekai.ScreenLayerSpecialMaterialExchangePresenter.OnInitComponent);

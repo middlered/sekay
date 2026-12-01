@@ -10,10 +10,10 @@ class RankLiveLocalCache
 
     public static void DeleteCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -34,10 +34,10 @@ class RankLiveLocalCache
         UnresolvedCall();
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         return;
@@ -82,11 +82,11 @@ class RankLiveLocalCache
 
     B6:
         PersistentDataUtility.Load<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B8;
+        if (x19 != 0) goto B9;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
 
-    B8:
+    B9:
         UnresolvedCall();
         return Result();
     }
@@ -99,10 +99,10 @@ class RankLiveLocalCache
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }
@@ -113,18 +113,18 @@ class RankLiveLocalCache
         UnresolvedCall();
 
     B2:
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B6;
-        goto B7;
+        goto B9;
 
-    B5:
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B6:
         UnresolvedCall();
 
-    B7:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #0
@@ -142,18 +142,18 @@ class RankLiveLocalCache
         UnresolvedCall();
 
     B2:
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B6;
-        goto B7;
+        goto B9;
 
-    B5:
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B6:
         UnresolvedCall();
 
-    B7:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #0
@@ -171,18 +171,18 @@ class RankLiveLocalCache
         UnresolvedCall();
 
     B2:
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B6;
-        goto B7;
+        goto B9;
 
-    B5:
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B6:
         UnresolvedCall();
 
-    B7:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         return Result();

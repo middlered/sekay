@@ -34,12 +34,12 @@ class PraiseTextViewGroup
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -115,27 +115,27 @@ class PraiseTextViewGroup
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
-        if (x0 == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
         Core.Live.SkillTextViewAnimation.Execute(/* … */);
         return;
 
-    B8:
+    B12:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B10:
+    B14:
         UnityEngine.Debug.LogError(/* … */);
         return;
 
-    B11:
+    B9:
         UnresolvedCall();
     }
 
@@ -163,12 +163,12 @@ class PraiseTextViewGroup
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -207,9 +207,8 @@ class PraiseTextViewGroup
         ColorUtility.GetMultiLivePlayerColor(/* … */);
         if (x0 == 0) goto B29;
         Core.Live.SkillTextViewThumbnail.Initialize(/* … */);
-        if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
-        UnityEngine.SpriteRenderer.set_color(/* … */);
+        Core.Live.SkillTextViewThumbnail.SetFrameColor(/* … */);
         goto B5;
 
     B26:
@@ -245,38 +244,38 @@ class PraiseTextViewGroup
 
     B35:
         UnresolvedCall();
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
 
-    B56:
+    B63:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B66;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B27;
         UnresolvedCall();
 
-    B59:
+    B66:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

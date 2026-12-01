@@ -21,7 +21,7 @@ class BlendShapeController
 
     public int GetBlendShapeIndex(string blendShapeName)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -65,27 +65,28 @@ class BlendShapeController
 
     private void LateUpdate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B99;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B23;
+    B99:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         if (x0 == 0) goto B63;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B101;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B101:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -94,7 +95,7 @@ class BlendShapeController
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if (x26 == 0) goto B53;
+        if (x26 == 0) goto B54;
         if (w8 != 0) goto B14;
         UnresolvedCall();
 
@@ -124,12 +125,12 @@ class BlendShapeController
     B25:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B51;
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B102;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B102:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -138,7 +139,7 @@ class BlendShapeController
     B31:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B54;
+        if (x8 == 0) goto B53;
         // fcmp s0, s8
         if (ArmCondition.LE) goto B25;
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -148,21 +149,21 @@ class BlendShapeController
     B35:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B51;
-        if ((w9 & (1UL << 0)) != 0) goto B39;
+        if ((w9 & (1UL << 0)) != 0) goto B104;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B40;
-        goto B41;
+        goto B105;
 
-    B39:
-        if ((w9 & (1UL << 0)) != 0) goto B41;
+    B104:
+        if ((w9 & (1UL << 0)) != 0) goto B105;
 
     B40:
         UnresolvedCall();
 
-    B41:
+    B105:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B55;
+        if (x24 == 0) goto B55;
         if (w8 != 0) goto B44;
         UnresolvedCall();
 
@@ -227,26 +228,26 @@ class BlendShapeController
         UnresolvedCall();
         goto B85;
         goto B85;
-        goto B94;
-        goto B94;
+        goto B89;
+        goto B89;
         goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B94;
-        goto B94;
-        goto B94;
-        goto B94;
-        goto B94;
         goto B85;
         goto B85;
         goto B85;
         goto B89;
         goto B89;
-        goto B94;
-        goto B94;
-        goto B94;
+        goto B89;
+        goto B89;
+        goto B85;
+        goto B89;
+        goto B85;
+        goto B85;
+        goto B89;
+        goto B89;
+        goto B85;
+        goto B108;
+        goto B89;
+        goto B108;
 
     B85:
         // cmp w1, #1
@@ -261,26 +262,26 @@ class BlendShapeController
 
     B89:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B93;
+        if (ArmCondition.NE) goto B107;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B22;
+        UnresolvedCall();
+
+    B107:
+        UnresolvedCall();
+        goto B98;
+
+    B108:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B97;
         UnresolvedCall();
         UnresolvedCall();
 
     B91:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B52;
-        UnresolvedCall();
-
-    B93:
-        UnresolvedCall();
-        goto B98;
-
-    B94:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B97;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B22;
         UnresolvedCall();
 
     B97:
@@ -306,12 +307,12 @@ class BlendShapeController
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -390,7 +391,9 @@ class BlendShapeController
         // cmp w8, w20
         if (ArmCondition.EQ) goto B9;
         if (x0 != 0) goto B4;
-        goto B13;
+
+    B13:
+        UnresolvedCall();
 
     B9:
         if (x0 == 0) goto B13;
@@ -399,9 +402,6 @@ class BlendShapeController
 
     B12:
         return;
-
-    B13:
-        UnresolvedCall();
     }
 
     public void Setup(bool isSort, int[] lipSyncIndexes, Func<string, bool> ignoreBlendShape)
@@ -434,12 +434,12 @@ class BlendShapeController
     B6:
         if (x24 == 0) goto B48;
         _ = UnityEngine.SkinnedMeshRenderer.sharedMesh;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B53;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
         goto B11;
 
-    B10:
+    B53:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
@@ -476,8 +476,8 @@ class BlendShapeController
         UnresolvedCall();
         if (x22 == 0) goto B14;
         CallIndirect(x8);
-        if (w8 != 0) goto B16;
-        goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        goto B16;
 
     B23:
         if (w8 == 0) goto B49;

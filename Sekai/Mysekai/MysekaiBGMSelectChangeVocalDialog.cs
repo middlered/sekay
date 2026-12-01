@@ -10,10 +10,10 @@ class MysekaiBGMSelectChangeVocalDialog
 
     public void Setup(IList<MysekaiBGMSelectChangeVocalListCellData> cellDataList)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiBGMSelectChangeVocalListView.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

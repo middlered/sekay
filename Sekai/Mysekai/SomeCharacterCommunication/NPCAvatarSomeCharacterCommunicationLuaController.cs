@@ -59,34 +59,34 @@ class NPCAvatarSomeCharacterCommunicationLuaController
     public static void ChangeAnimation(long characterUnitId, string animName, float animationSpeed, bool playEndMotion, float animationBlendTime)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B22;
+
+    B20:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B2:
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B23;
 
-    B3:
-        if (w8 == 0) goto B9;
-
-    B4:
-        if (w9 != 0) goto B18;
-        goto B10;
+    B21:
+        if ((w9 & (1UL << 0)) == 0) goto B10;
+        goto B18;
 
     B6:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B20;
 
-    B7:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B8:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B21;
 
-    B9:
+    B23:
         UnresolvedCall();
-        if (w9 != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B10:
         if (w9 != 0) goto B12;
@@ -144,16 +144,16 @@ class NPCAvatarSomeCharacterCommunicationLuaController
     public static void ChangeNPCEye(long characterUnitId, string name)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B21;
+
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B2:
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B22;
 
-    B3:
-        if (w8 == 0) goto B9;
-
-    B4:
-        if (w9 == 0) goto B10;
+    B20:
+        if ((w9 & (1UL << 0)) == 0) goto B10;
 
     B5:
         return;
@@ -161,19 +161,19 @@ class NPCAvatarSomeCharacterCommunicationLuaController
     B6:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B19;
 
-    B7:
+    B21:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B8:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B20;
 
-    B9:
+    B22:
         UnresolvedCall();
-        if (w9 != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
 
     B10:
         if (w9 != 0) goto B12;
@@ -199,16 +199,16 @@ class NPCAvatarSomeCharacterCommunicationLuaController
     public static void ChangeNPCMouth(long characterUnitId, string name)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B21;
+
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B2:
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B22;
 
-    B3:
-        if (w8 == 0) goto B9;
-
-    B4:
-        if (w9 == 0) goto B10;
+    B20:
+        if ((w9 & (1UL << 0)) == 0) goto B10;
 
     B5:
         return;
@@ -216,19 +216,19 @@ class NPCAvatarSomeCharacterCommunicationLuaController
     B6:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B19;
 
-    B7:
+    B21:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B8:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B20;
 
-    B9:
+    B22:
         UnresolvedCall();
-        if (w9 != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
 
     B10:
         if (w9 != 0) goto B12;
@@ -254,16 +254,16 @@ class NPCAvatarSomeCharacterCommunicationLuaController
     public void Dispose()
     {
         if ((w8 & (1UL << 0)) == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B46;
+
+    B44:
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
     B2:
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B47;
 
-    B3:
-        if (w8 == 0) goto B11;
-
-    B4:
-        if (w8 == 0) goto B12;
+    B45:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B5:
         if (w8 == 0) goto B13;
@@ -278,19 +278,19 @@ class NPCAvatarSomeCharacterCommunicationLuaController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B44;
 
-    B9:
+    B46:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B10:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B45;
 
-    B11:
+    B47:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B12:
         UnresolvedCall();
@@ -312,8 +312,8 @@ class NPCAvatarSomeCharacterCommunicationLuaController
 
     B19:
         Mysekai.SomeCharacterCommunication.NPCAvatarSomeCharacterCommunicationLuaController.HideCharacterEmoticons(/* … */);
-        if (w8 == 0) goto B25;
-        if (w8 == 0) goto B26;
+        if (w8 == 0) goto B49;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
 
     B21:
         if (w8 == 0) goto B27;
@@ -326,9 +326,9 @@ class NPCAvatarSomeCharacterCommunicationLuaController
         if (x0 != 0) goto B36;
         goto B40;
 
-    B25:
+    B49:
         UnresolvedCall();
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
 
     B26:
         UnresolvedCall();
@@ -340,8 +340,8 @@ class NPCAvatarSomeCharacterCommunicationLuaController
         if (ArmCondition.GT) goto B23;
 
     B28:
-        if (w8 == 0) goto B33;
-        if (w8 == 0) goto B34;
+        if (w8 == 0) goto B51;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
 
     B30:
         if (w8 == 0) goto B35;
@@ -350,9 +350,9 @@ class NPCAvatarSomeCharacterCommunicationLuaController
         if (x0 != 0) goto B36;
         goto B40;
 
-    B33:
+    B51:
         UnresolvedCall();
-        if (w8 != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
 
     B34:
         UnresolvedCall();
@@ -374,10 +374,10 @@ class NPCAvatarSomeCharacterCommunicationLuaController
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B42:
+    B52:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -401,10 +401,10 @@ class NPCAvatarSomeCharacterCommunicationLuaController
         XLua.LuaEnv.Dispose(/* … */);
 
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
@@ -421,7 +421,7 @@ class NPCAvatarSomeCharacterCommunicationLuaController
 
     private static NPCAvatarPresenter FindNPCCharacter(long characterUnitId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -446,10 +446,10 @@ class NPCAvatarSomeCharacterCommunicationLuaController
         if (x19 != 0) goto B9;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B8:
+    B13:
         UnityEngine.Debug.LogError(/* … */);
 
     B9:
@@ -461,18 +461,19 @@ class NPCAvatarSomeCharacterCommunicationLuaController
 
     public static LuaTable GetCharacterUnitIds()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B9;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B39;
+
+    B36:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
 
     B2:
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B40;
 
-    B3:
-        if (w8 == 0) goto B12;
-
-    B4:
-        if (w10 == 0) goto B13;
+    B37:
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B41;
 
     B5:
         if (w9 != 0) goto B7;
@@ -490,37 +491,27 @@ class NPCAvatarSomeCharacterCommunicationLuaController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B36;
 
-    B10:
+    B39:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B11:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B37;
 
-    B12:
+    B40:
         UnresolvedCall();
-        if (w10 != 0) goto B5;
+        // cmp w10, #1
+        if (ArmCondition.EQ) goto B5;
 
-    B13:
-        if (w9 == 0) goto B17;
-        if (w8 == 0) goto B18;
+    B41:
+        if (w9 == 0) goto B45;
+        if (w8 == 0) goto B46;
 
-    B15:
-        if (x20 != 0) goto B22;
-        goto B19;
-
-    B17:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
-
-    B18:
-        UnresolvedCall();
-        if (x20 != 0) goto B22;
-
-    B19:
+    B43:
+        if (x20 != 0) goto B44;
         if (w9 != 0) goto B21;
         UnresolvedCall();
 
@@ -529,7 +520,7 @@ class NPCAvatarSomeCharacterCommunicationLuaController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
+    B44:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B24;
@@ -541,19 +532,27 @@ class NPCAvatarSomeCharacterCommunicationLuaController
         if (x19 == 0) goto B34;
         if (x0 == 0) goto B31;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B33;
+        if (ArmCondition.LT) goto B47;
 
     B29:
         XLua.LuaTable.Set<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         // cmp x21, x8
         if (ArmCondition.LT) goto B29;
-        goto B33;
+        goto B47;
+
+    B45:
+        UnresolvedCall();
+        if (w8 != 0) goto B43;
+
+    B46:
+        UnresolvedCall();
+        goto B43;
 
     B31:
         // cmp w8, #0
         if (ArmCondition.GT) goto B34;
 
-    B33:
+    B47:
         return Result();
 
     B34:
@@ -715,22 +714,22 @@ class NPCAvatarSomeCharacterCommunicationLuaController
 
     B44:
         UnresolvedCall();
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
 
-    B50:
+    B55:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B54;
+        if (ArmCondition.NE) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B31;
         goto B38;
 
-    B54:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -739,16 +738,16 @@ class NPCAvatarSomeCharacterCommunicationLuaController
     public static void HideEmoticon(long characterUnitId)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B21;
+
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B2:
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B22;
 
-    B3:
-        if (w8 == 0) goto B9;
-
-    B4:
-        if (w9 == 0) goto B10;
+    B20:
+        if ((w9 & (1UL << 0)) == 0) goto B10;
 
     B5:
         return;
@@ -756,19 +755,19 @@ class NPCAvatarSomeCharacterCommunicationLuaController
     B6:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B19;
 
-    B7:
+    B21:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B8:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B20;
 
-    B9:
+    B22:
         UnresolvedCall();
-        if (w9 != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
 
     B10:
         if (w9 != 0) goto B12;
@@ -803,10 +802,10 @@ class NPCAvatarSomeCharacterCommunicationLuaController
     B2:
         UnresolvedCall();
         CallConstructor<XLua.LuaEnv>(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
@@ -832,18 +831,18 @@ class NPCAvatarSomeCharacterCommunicationLuaController
 
     private UniTask Play(int id)
     {
-        // Async MoveNext: 1648 bytes, 80 blocks, 31 conditional branches.
+        // Async MoveNext: 1636 bytes, 80 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAny x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Format x1
         // Async call: XLua.LuaTable.Get<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 3, 1676 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1664 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -853,7 +852,7 @@ class NPCAvatarSomeCharacterCommunicationLuaController
 
     public UniTask SetUpAndPlayAsync(int characterUnitId, CancellationToken ct, Action onCompleted)
     {
-        // Async MoveNext: 2184 bytes, 136 blocks, 55 conditional branches.
+        // Async MoveNext: 2136 bytes, 133 blocks, 52 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiCharacterTalkTogetherCommunication x1
@@ -864,11 +863,11 @@ class NPCAvatarSomeCharacterCommunicationLuaController
         // Async call: System.String.Format x1
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
-        // Generated implementations: 2, 2196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2148 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -921,16 +920,16 @@ class NPCAvatarSomeCharacterCommunicationLuaController
     public static void ShowEmoticon(long characterUnitId, string name)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B21;
+
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B2:
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B22;
 
-    B3:
-        if (w8 == 0) goto B9;
-
-    B4:
-        if (w9 == 0) goto B10;
+    B20:
+        if ((w9 & (1UL << 0)) == 0) goto B10;
 
     B5:
         return;
@@ -938,19 +937,19 @@ class NPCAvatarSomeCharacterCommunicationLuaController
     B6:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B19;
 
-    B7:
+    B21:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B8:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B20;
 
-    B9:
+    B22:
         UnresolvedCall();
-        if (w9 != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
 
     B10:
         if (w9 != 0) goto B12;
@@ -976,14 +975,14 @@ class NPCAvatarSomeCharacterCommunicationLuaController
 
     private UniTask WaitForEndLua(Action onEnd)
     {
-        // Async MoveNext: 1176 bytes, 67 blocks, 31 conditional branches.
+        // Async MoveNext: 1132 bytes, 64 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1324 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -993,7 +992,7 @@ class NPCAvatarSomeCharacterCommunicationLuaController
 
     public static IEnumerator WaitTime(float time)
     {
-        // Generated implementations: 6, 464 bytes total.
+        // Generated implementations: 6, 472 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

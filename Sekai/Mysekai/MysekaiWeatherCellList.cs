@@ -15,14 +15,14 @@ class MysekaiWeatherCellList
 
     public void InitWeatherCell(List<MysekaiPhenomenaSchedule> weatherList)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

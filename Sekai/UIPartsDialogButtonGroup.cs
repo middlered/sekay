@@ -58,7 +58,7 @@ class UIPartsDialogButtonGroup
         if (ArmCondition.MI) goto B10;
         goto B6;
 
-    B5:
+    B48:
         UnityEngine.Object.DestroyImmediate(/* … */);
         // cmp w20, #0
         if (ArmCondition.LE) goto B10;
@@ -69,9 +69,9 @@ class UIPartsDialogButtonGroup
         UnityEngine.Transform.GetChild(/* … */);
         if (x0 == 0) goto B44;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B48;
         UnresolvedCall();
-        goto B5;
+        goto B48;
 
     B10:
         // cmp w19, #1
@@ -137,12 +137,12 @@ class UIPartsDialogButtonGroup
 
     B33:
         if (w8 == 0) goto B36;
-        if (x21 != 0) goto B40;
+        if (x21 != 0) goto B51;
         goto B37;
 
     B36:
         UnresolvedCall();
-        if (x21 != 0) goto B40;
+        if (x21 != 0) goto B51;
 
     B37:
         if (w9 != 0) goto B39;
@@ -153,10 +153,10 @@ class UIPartsDialogButtonGroup
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B40:
+    B51:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
-        // cmp w19, #2
-        if (ArmCondition.LT) goto B43;
+        // cmp w19, #1
+        if (ArmCondition.EQ) goto B43;
 
     B41:
         ImprovedLinq.Last<__Il2CppFullySharedGenericType>(/* … */);

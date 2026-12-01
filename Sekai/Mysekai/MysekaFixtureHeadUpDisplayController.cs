@@ -39,14 +39,14 @@ class MysekaFixtureHeadUpDisplayController
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B14;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B10:
+    B17:
         UnityEngine.Object.Destroy(/* … */);
         if (x0 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
-        // cmp x23, x8
+        // cmp x22, x8
         if (ArmCondition.LT) goto B6;
 
     B12:
@@ -81,12 +81,12 @@ class MysekaFixtureHeadUpDisplayController
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -191,25 +191,27 @@ class MysekaFixtureHeadUpDisplayController
         if (x0 == 0) goto B81;
         Mysekai.FixtureManager.GetSystemFixtureList(/* … */);
         if (x0 == 0) goto B81;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B117;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B119;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B117:
         UnresolvedCall();
-        goto B13;
+        CallIndirect(x9);
+        if (x0 != 0) goto B14;
+        goto B77;
 
     B11:
         TailCall(Sekai.Mysekai.MysekaFixtureHeadUpDisplayController.ClearConvertFixtureList);
 
-    B12:
-
-    B13:
-        CallIndirect(x8);
+    B119:
+        CallIndirect(x9);
         if (x0 == 0) goto B77;
+
+    B14:
         goto B16;
 
     B15:
@@ -299,12 +301,12 @@ class MysekaFixtureHeadUpDisplayController
     B50:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B63;
-        if ((w9 & (1UL << 0)) != 0) goto B54;
+        if ((w9 & (1UL << 0)) != 0) goto B120;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B55;
         goto B56;
 
-    B54:
+    B120:
         if ((w9 & (1UL << 0)) != 0) goto B56;
 
     B55:
@@ -339,25 +341,25 @@ class MysekaFixtureHeadUpDisplayController
         if (ArmCondition.LT) goto B76;
         goto B71;
 
-    B68:
+    B121:
         UnityEngine.Object.Destroy(/* … */);
         if (x0 == 0) goto B81;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
 
-    B70:
-        // cmp x24, x8
+    B122:
+        // cmp x23, x8
         if (ArmCondition.GE) goto B76;
 
     B71:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B70;
+        if ((w0 & (1UL << 0)) != 0) goto B122;
         if (x0 == 0) goto B81;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B81;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B68;
+        if (w9 != 0) goto B121;
         UnresolvedCall();
-        goto B68;
+        goto B121;
 
     B76:
         return;
@@ -487,12 +489,12 @@ class MysekaFixtureHeadUpDisplayController
     B10:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:

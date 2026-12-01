@@ -89,13 +89,14 @@ class MultipleExchangeDialog
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B4:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
 
-    B6:
+    B49:
         UnresolvedCall();
-        if (w8 == 0) goto B10;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
@@ -103,11 +104,11 @@ class MultipleExchangeDialog
     B10:
         if ((w9 & (1UL << 0)) == 0) goto B16;
 
-    B11:
+    B50:
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B13:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -117,7 +118,7 @@ class MultipleExchangeDialog
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
 
     B16:
         UnresolvedCall();
@@ -203,16 +204,16 @@ class MultipleExchangeDialog
 
     public void SetSelectedNum(int selectedNum)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsSelectCost.UpdateSelectedNum);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(MultipleExchangeDialog.InjectData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -230,24 +231,24 @@ class MultipleExchangeDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x28 == 0) goto B28;
+    B7:
+        if (x26 == 0) goto B28;
         UnresolvedCall();
         if (x8 == 0) goto B138;
-        if (x22 == 0) goto B138;
+        if (x21 == 0) goto B138;
         MasterResourceBox.IsExistDetails(/* … */);
         if (w0 == 0) goto B134;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B36;
-        if (x26 == 0) goto B138;
+        if (x24 == 0) goto B138;
         // cmp w8, #1
         if (ArmCondition.LT) goto B46;
         goto B11;
 
-    B10:
+    B145:
         CallIndirect(x9);
-        // cmp w27, w8
-        if (ArmCondition.GE) goto B45;
+        // cmp w25, w8
+        if (ArmCondition.GE) goto B154;
 
     B11:
         UnresolvedCall();
@@ -255,46 +256,51 @@ class MultipleExchangeDialog
         if (x0 == 0) goto B138;
         _ = UnityEngine.GameObject.transform;
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B148;
         // cmp w11, w9
         if (ArmCondition.HS) goto B19;
         // cmp w11, w9
-        if (ArmCondition.LO) goto B20;
+        if (ArmCondition.LO) goto B149;
 
-    B15:
+    B147:
         // cmp x9, x8
         UnresolvedCall();
-        if (x24 != 0) goto B21;
+        if (x22 != 0) goto B21;
         goto B138;
 
-    B17:
+    B148:
         UnresolvedCall();
-        if (x24 != 0) goto B21;
+        if (x22 != 0) goto B21;
         goto B138;
 
     B19:
         // cmp x10, x8
         // cmp w11, w9
-        if (ArmCondition.HS) goto B15;
+        if (ArmCondition.HS) goto B147;
 
-    B20:
+    B149:
         UnresolvedCall();
-        if (x24 == 0) goto B138;
+        if (x22 == 0) goto B138;
 
     B21:
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B26;
+        if (w0 == 0) goto B152;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B138;
         MasterDataManager.GetMasterMaterial(/* … */);
         if (x0 == 0) goto B138;
-        if (x0 == 0) goto B138;
-        goto B10;
+        if (x0 != 0) goto B145;
+        goto B138;
 
-    B26:
+    B152:
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
-        if (x24 == 0) goto B138;
-        goto B10;
+        if (x22 == 0) goto B138;
+        CallIndirect(x9);
+        // cmp w25, w8
+        if (ArmCondition.LT) goto B11;
+
+    B154:
+        goto B52;
 
     B28:
         if (x8 == 0) goto B41;
@@ -310,10 +316,10 @@ class MultipleExchangeDialog
         UnresolvedCall();
 
     B33:
-        if (w8 != 0) goto B35;
+        if (w8 != 0) goto B156;
         UnresolvedCall();
 
-    B35:
+    B156:
         TailCall(CP.LogUtility.LogError);
 
     B36:
@@ -342,9 +348,6 @@ class MultipleExchangeDialog
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B32;
         goto B33;
-
-    B45:
-        goto B52;
 
     B46:
         goto B52;
@@ -378,25 +381,23 @@ class MultipleExchangeDialog
         if (w8 == 0) goto B72;
         if (x0 == 0) goto B138;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B63;
+        if ((w8 & (1UL << 0)) != 0) goto B158;
         UnresolvedCall();
 
-    B63:
+    B158:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B138;
         System.Int32.ToString(/* … */);
-        if (x22 == 0) goto B138;
+        if (x21 == 0) goto B138;
         CallIndirect(x9);
-        if (w8 != 0) goto B67;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
 
     B67:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B138;
         _ = UserDataManager.CurrentTotalJewel;
-        System.Int32.ToString(/* … */);
-        if (x22 == 0) goto B138;
-        goto B78;
+        goto B163;
 
     B70:
         if (x0 == 0) goto B138;
@@ -410,21 +411,21 @@ class MultipleExchangeDialog
         if (w9 == 0) goto B139;
         if (x8 == 0) goto B138;
         Utility.UserDataUtility.GetHaveQuantity(/* … */);
-        System.Int32.ToString(/* … */);
-        if (x22 == 0) goto B138;
 
-    B78:
+    B163:
+        System.Int32.ToString(/* … */);
+        if (x21 == 0) goto B138;
         CallIndirect(x9);
 
     B79:
         if (x0 == 0) goto B138;
         UI.CustomTextMesh.SetWordingText(/* … */);
-        if (w8 == 0) goto B83;
+        if (w9 == 0) goto B167;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B84;
         goto B87;
 
-    B83:
+    B167:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B87;
@@ -440,7 +441,7 @@ class MultipleExchangeDialog
         UnresolvedCall();
         if (x8 == 0) goto B138;
         if (x0 == 0) goto B138;
-        if (x25 == 0) goto B92;
+        if (x24 == 0) goto B92;
         UnresolvedCall();
         if (x0 == 0) goto B140;
 
@@ -457,37 +458,37 @@ class MultipleExchangeDialog
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B139;
         UnresolvedCall();
-        if (x22 == 0) goto B138;
+        if (x21 == 0) goto B138;
         UI.CustomTextMesh.SetWordingText(/* … */);
-        if (x8 == 0) goto B101;
+        if (x8 == 0) goto B171;
         System.Int32.ToString(/* … */);
-        if (x22 != 0) goto B102;
+        if (x21 != 0) goto B102;
         goto B138;
 
-    B101:
-        if (x22 == 0) goto B138;
+    B171:
+        if (x21 == 0) goto B138;
 
     B102:
         CallIndirect(x9);
-        if (x8 == 0) goto B105;
+        if (x8 == 0) goto B173;
         System.Int32.ToString(/* … */);
-        if (x22 != 0) goto B106;
+        if (x21 != 0) goto B106;
         goto B138;
 
-    B105:
-        if (x22 == 0) goto B138;
+    B173:
+        if (x21 == 0) goto B138;
 
     B106:
         CallIndirect(x9);
         if (x8 == 0) goto B113;
-        if (w8 != 0) goto B109;
+        if (w8 != 0) goto B174;
 
     B108:
         UnresolvedCall();
 
-    B109:
+    B174:
         ColorUtility.GetExchangeTextColor(/* … */);
-        if (x22 == 0) goto B138;
+        if (x21 == 0) goto B138;
         CallIndirect(x9);
         if (x8 == 0) goto B115;
         // cmp w9, w8
@@ -495,7 +496,7 @@ class MultipleExchangeDialog
         goto B138;
 
     B113:
-        if (w8 != 0) goto B109;
+        if (w8 != 0) goto B174;
         goto B108;
 
     B115:
@@ -504,20 +505,23 @@ class MultipleExchangeDialog
     B116:
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x8 == 0) goto B138;
-        if (w10 == 0) goto B120;
+        if ((w10 & (1UL << 0)) == 0) goto B120;
         if (w9 == 0) goto B122;
         // cmp w9, #1
-        goto B123;
+        goto B176;
 
     B120:
-        if (w9 == 0) goto B137;
+        if (w9 == 0) goto B177;
         // cmp w8, #1
         goto B124;
 
     B122:
 
-    B123:
+    B176:
         // cmp w9, w8
+        goto B124;
+
+    B177:
 
     B124:
         UnresolvedCall();
@@ -530,8 +534,12 @@ class MultipleExchangeDialog
         UI.UIPartsSelectCost.SetSliderPositionOneValueMax(/* … */);
         if (x0 == 0) goto B138;
         UI.UIPartsSelectCost.DisableSliderSE(/* … */);
-        if (w8 == 0) goto B135;
-        if (w8 == 0) goto B136;
+        if ((w8 & (1UL << 0)) != 0) goto B180;
+        UnresolvedCall();
+
+    B180:
+        if (w8 != 0) goto B129;
+        UnresolvedCall();
 
     B129:
         MultipleExchangeDialog.OnSliderValueChange(/* … */);
@@ -546,17 +554,6 @@ class MultipleExchangeDialog
 
     B134:
         return;
-
-    B135:
-        UnresolvedCall();
-        if (w8 != 0) goto B129;
-
-    B136:
-        UnresolvedCall();
-        goto B129;
-
-    B137:
-        goto B124;
 
     B138:
         UnresolvedCall();

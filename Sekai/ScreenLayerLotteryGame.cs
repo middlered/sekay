@@ -38,7 +38,7 @@ class ScreenLayerLotteryGame
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 3820 bytes, 277 blocks, 98 conditional branches.
+        // Async MoveNext: 3772 bytes, 274 blocks, 95 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AssetBundleLoader.GetFullAssetName x1
@@ -66,11 +66,11 @@ class ScreenLayerLotteryGame
         // Async call: UnityEngine.Object.Instantiate<object> x1
         // Async call: UnityEngine.Object.op_Inequality x4
         // Async call: UnityEngine.UI.Image.set_sprite x3
-        // Generated implementations: 4, 3856 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3808 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -105,30 +105,30 @@ class ScreenLayerLotteryGame
         if (x0 == 0) goto B26;
         SoundManager.UnloadSoundBundle(/* … */);
         if (x8 == 0) goto B26;
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B31;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
 
-    B8:
-        if (w8 == 0) goto B15;
+    B29:
+        if (w9 == 0) goto B33;
 
-    B9:
+    B30:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B16;
         goto B20;
 
-    B11:
+    B31:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B29;
 
     B12:
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
         LotteryGame.LotteryResultView.Teardown(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B30;
 
-    B15:
+    B33:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B20;
@@ -136,10 +136,10 @@ class ScreenLayerLotteryGame
     B16:
         if (x0 == 0) goto B26;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B19:
+    B36:
         UnityEngine.Object.Destroy(/* … */);
 
     B20:
@@ -266,10 +266,10 @@ class ScreenLayerLotteryGame
 
     public ControlObject get_BoxController()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -285,10 +285,10 @@ class ScreenLayerLotteryGame
 
     public ControlObject get_DrawController()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -299,19 +299,19 @@ class ScreenLayerLotteryGame
 
     public Animator get_PerformanceAnimator()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public LotteryResultView get_ResultView()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -335,9 +335,9 @@ class ScreenLayerLotteryGame
     B8:
         if (x0 == 0) goto B17;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B19;
         // cmp x9, x8
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
 
     B11:
         UnresolvedCall();
@@ -349,9 +349,9 @@ class ScreenLayerLotteryGame
         _ = UnityEngine.RectTransform.sizeDelta;
         return Result();
 
-    B15:
-        if (w8 != 0) goto B12;
-        goto B11;
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        goto B12;
 
     B17:
         UnresolvedCall();

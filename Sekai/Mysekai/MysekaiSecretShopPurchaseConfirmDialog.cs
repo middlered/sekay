@@ -10,10 +10,10 @@ class MysekaiSecretShopPurchaseConfirmDialog
 
     public override void Close()
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B5;
         Mysekai.SecretShopPurchaseConfirmViewModel.Dispose(/* … */);
 
-    B2:
+    B5:
         TailCall(Sekai.DialogBase.Close);
     }
 
@@ -49,22 +49,12 @@ class MysekaiSecretShopPurchaseConfirmDialog
         if (x20 == 0) goto B26;
         UI.CustomTextMesh.SetText(/* … */);
         if (x8 == 0) goto B26;
-        if (w9 == 0) goto B16;
-        if (w8 != 0) goto B14;
+        // cmp w8, #0
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B14:
-        if (x20 != 0) goto B19;
-        goto B26;
-
-    B16:
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
+    B29:
         if (x20 == 0) goto B26;
-
-    B19:
         CallIndirect(x9);
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
@@ -85,12 +75,12 @@ class MysekaiSecretShopPurchaseConfirmDialog
 
     public void Setup(SecretShopPurchaseConfirmViewModel viewModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);

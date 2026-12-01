@@ -10,16 +10,16 @@ class GatherService
 
     public UniTask Execute(PostUserMysekaiGatherApi gatherAPI, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1276 bytes, 69 blocks, 29 conditional branches.
+        // Async MoveNext: 1220 bytes, 66 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,16 +31,16 @@ class GatherService
 
     public UniTask Execute(PostUserMysekaiTutorialGatherApi gatherAPI, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1276 bytes, 69 blocks, 29 conditional branches.
+        // Async MoveNext: 1220 bytes, 66 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -73,7 +73,7 @@ class GatherService
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateHarvestUserEventData>(/* … */);
-        if (x19 == 0) goto B11;
+        if (x20 == 0) goto B11;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B9:

@@ -97,12 +97,12 @@ class UIPartsTabList
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B25;
         UnresolvedCall();
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B28;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B17;
         goto B22;
 
-    B16:
+    B28:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B22;
@@ -175,15 +175,16 @@ class UIPartsTabList
         if (x20 == 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B7;
-        if (w8 == 0) goto B7;
+        if (x0 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
 
-    B7:
+    B28:
         return Result();
 
     B8:
@@ -218,7 +219,7 @@ class UIPartsTabList
 
     private void HideSubTabList()
     {
-        // Generated implementations: 3, 280 bytes total.
+        // Generated implementations: 3, 276 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -321,7 +322,7 @@ class UIPartsTabList
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x0 == 0) goto B25;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B29;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B17;
 
@@ -335,7 +336,7 @@ class UIPartsTabList
         if (x19 != 0) goto B24;
         goto B25;
 
-    B16:
+    B29:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
@@ -399,26 +400,30 @@ class UIPartsTabList
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B18;
         UnresolvedCall();
-        if (w8 == 0) goto B11;
-        if (x21 != 0) goto B15;
-        goto B12;
+        if (w8 == 0) goto B21;
+        if (x1 == 0) goto B12;
 
-    B11:
+    B20:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B16;
+        goto B18;
+
+    B21:
         UnresolvedCall();
-        if (x21 != 0) goto B15;
+        if (x1 != 0) goto B20;
 
     B12:
-        if (w9 != 0) goto B14;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B14:
+    B22:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B15:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B18;
+
+    B16:
         if (x0 == 0) goto B18;
         UI.ListView.CreateViewItem(/* … */);
         TailCall(Sekai.UIPartsTabList.InitSubTab);
@@ -463,10 +468,10 @@ class UIPartsTabList
 
     public void OnExcuteAllCell(Action<ListViewItem, int> onExcuteAllCell)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.OnExcuteAllCell);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -486,7 +491,8 @@ class UIPartsTabList
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B11;
         UI.ListView.OnExcuteAllCell(/* … */);
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x1 == 0) goto B11;
         // cmp w8, w9
         if (ArmCondition.EQ) goto B8;
@@ -528,7 +534,8 @@ class UIPartsTabList
         if (x21 == 0) goto B49;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
@@ -579,7 +586,7 @@ class UIPartsTabList
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B49;
+        if (x23 == 0) goto B49;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         if (x8 == 0) goto B49;
         if (x22 == 0) goto B49;
@@ -639,13 +646,13 @@ class UIPartsTabList
         if (ArmCondition.HS) goto B13;
         UIPartsTabList.GetSelectTabViewData(/* … */);
         // cmp x0, x8
-        if (ArmCondition.EQ) goto B9;
-        goto B10;
+        if (ArmCondition.EQ) goto B15;
+        goto B16;
 
-    B9:
+    B15:
         UnresolvedCall();
 
-    B10:
+    B16:
         TailJumpIndirect(x2);
 
     B11:
@@ -750,7 +757,7 @@ class UIPartsTabList
 
     private void ShowSubTabList()
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -769,13 +776,13 @@ class UIPartsTabList
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
-    B4:
+    B26:
         return;
 
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B4;
+        if ((w0 & (1UL << 0)) != 0) goto B26;
 
     B6:
         if (x0 == 0) goto B24;
@@ -786,7 +793,7 @@ class UIPartsTabList
         // cmp x9, x8
         UnresolvedCall();
         UIPartsTabList.SetSubTabListArrowRotationAll(/* … */);
-        if (x0 != 0) goto B12;
+        if (x0 != 0) goto B27;
         goto B24;
 
     B11:
@@ -794,14 +801,14 @@ class UIPartsTabList
         UIPartsTabList.SetSubTabListArrowRotationAll(/* … */);
         if (x0 == 0) goto B24;
 
-    B12:
+    B27:
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B29;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B16;
         goto B19;
 
-    B15:
+    B29:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B19;
@@ -822,10 +829,10 @@ class UIPartsTabList
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOSetter<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B23:
+    B30:
         DG.Tweening.DOTween.To(/* … */);
         TailCall(DG.Tweening.TweenSettingsExtensions.SetEase<object>);
 

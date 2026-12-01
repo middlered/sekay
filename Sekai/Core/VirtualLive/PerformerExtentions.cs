@@ -5,12 +5,12 @@ class PerformerExtentions
 {
     static PerformerExtentions()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -24,9 +24,8 @@ class PerformerExtentions
     B2:
         if (x0 == 0) goto B6;
 
-    B3:
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        return Result();
+    B8:
+        TailCall(System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item);
 
     B4:
         UnresolvedCall();
@@ -35,7 +34,7 @@ class PerformerExtentions
 
     B5:
         UnresolvedCall();
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B8;
 
     B6:
         UnresolvedCall();
@@ -135,12 +134,12 @@ class PerformerExtentions
     B6:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -149,12 +148,12 @@ class PerformerExtentions
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:

@@ -19,20 +19,20 @@ class RoadCell.NeighbourData
         UnresolvedCall();
 
     B6:
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B8:
+    B33:
         CallConstructor<Mysekai.GridPosition>(/* … */);
         Mysekai.TileNeighbourData.CanConnect(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B12:
+    B34:
         CallConstructor<Mysekai.GridPosition>(/* … */);
         Mysekai.TileNeighbourData.CanConnect(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B14;

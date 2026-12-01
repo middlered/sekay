@@ -111,26 +111,30 @@ class ClearContentView
         if (x21 == 0) goto B76;
         CallIndirect(x9);
         if (x22 == 0) goto B37;
-        if (w8 == 0) goto B31;
-        if (x23 != 0) goto B35;
-        goto B32;
+        if (w8 == 0) goto B79;
+        if (x1 == 0) goto B32;
 
-    B31:
+    B78:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B36;
+        goto B37;
+
+    B79:
         UnresolvedCall();
-        if (x23 != 0) goto B35;
+        if (x1 != 0) goto B78;
 
     B32:
-        if (w9 != 0) goto B34;
+        if (w9 != 0) goto B80;
         UnresolvedCall();
 
-    B34:
+    B80:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B35:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B37;
+
+    B36:
         System.Int32.ToString(/* … */);
         if (x0 != 0) goto B38;
 
@@ -140,26 +144,30 @@ class ClearContentView
         if (x21 == 0) goto B76;
         CallIndirect(x9);
         if (x22 == 0) goto B49;
-        if (w8 == 0) goto B43;
-        if (x23 != 0) goto B47;
-        goto B44;
+        if (w8 == 0) goto B83;
+        if (x1 == 0) goto B44;
 
-    B43:
+    B82:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B48;
+        goto B49;
+
+    B83:
         UnresolvedCall();
-        if (x23 != 0) goto B47;
+        if (x1 != 0) goto B82;
 
     B44:
-        if (w9 != 0) goto B46;
+        if (w9 != 0) goto B84;
         UnresolvedCall();
 
-    B46:
+    B84:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B47:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B49;
+
+    B48:
         System.Int32.ToString(/* … */);
         if (x0 != 0) goto B50;
 
@@ -169,26 +177,30 @@ class ClearContentView
         if (x21 == 0) goto B76;
         CallIndirect(x9);
         if (x22 == 0) goto B61;
-        if (w8 == 0) goto B55;
-        if (x23 != 0) goto B59;
-        goto B56;
+        if (w8 == 0) goto B87;
+        if (x1 == 0) goto B56;
 
-    B55:
+    B86:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B60;
+        goto B61;
+
+    B87:
         UnresolvedCall();
-        if (x23 != 0) goto B59;
+        if (x1 != 0) goto B86;
 
     B56:
-        if (w9 != 0) goto B58;
+        if (w9 != 0) goto B88;
         UnresolvedCall();
 
-    B58:
+    B88:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B59:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B61;
+
+    B60:
         System.Int32.ToString(/* … */);
         if (x0 != 0) goto B62;
 
@@ -198,26 +210,30 @@ class ClearContentView
         if (x21 == 0) goto B76;
         CallIndirect(x9);
         if (x20 == 0) goto B73;
-        if (w8 == 0) goto B67;
-        if (x22 != 0) goto B71;
-        goto B68;
+        if (w8 == 0) goto B91;
+        if (x1 == 0) goto B68;
 
-    B67:
+    B90:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B72;
+        goto B73;
+
+    B91:
         UnresolvedCall();
-        if (x22 != 0) goto B71;
+        if (x1 != 0) goto B90;
 
     B68:
-        if (w9 != 0) goto B70;
+        if (w9 != 0) goto B92;
         UnresolvedCall();
 
-    B70:
+    B92:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B71:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B73;
+
+    B72:
         System.Int32.ToString(/* … */);
         if (x0 != 0) goto B74;
 

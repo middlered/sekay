@@ -6,16 +6,7 @@ class MusicVideoModel.CutInModels
     public CutInModels(int cutInOrder)
     {
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        if (x8 == 0) goto B31;
-        if (x8 == 0) goto B31;
-        // cmp w9, w20
-        if (ArmCondition.LS) goto B32;
-        UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -24,7 +15,7 @@ class MusicVideoModel.CutInModels
         // cmp w9, w20
         if (ArmCondition.LS) goto B32;
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
@@ -33,7 +24,7 @@ class MusicVideoModel.CutInModels
         // cmp w9, w20
         if (ArmCondition.LS) goto B32;
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
@@ -42,7 +33,7 @@ class MusicVideoModel.CutInModels
         // cmp w9, w20
         if (ArmCondition.LS) goto B32;
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
     B22:
@@ -51,7 +42,16 @@ class MusicVideoModel.CutInModels
         // cmp w9, w20
         if (ArmCondition.LS) goto B32;
         UnresolvedCall();
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
+        UnresolvedCall();
+
+    B39:
+        if (x8 == 0) goto B31;
+        if (x8 == 0) goto B31;
+        // cmp w9, w20
+        if (ArmCondition.LS) goto B32;
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
     B27:

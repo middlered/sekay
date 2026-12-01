@@ -10,7 +10,7 @@ class MasterEventStory
 
     public EventStoryEpisode GetEpisode(int episodeId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -34,7 +34,7 @@ class MasterEventStory
 
     public EventStoryEpisode GetEpisodeFromEpisodeNo(int episodeNo)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

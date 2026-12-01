@@ -5,33 +5,30 @@ class TimeEventButton
 {
     public TimeEventButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        CallConstructor<UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>>(/* … */);
+        CallConstructor<UI.OnClickTimeEventButton>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.UI.Button..ctor);
     }
 
     public void CloseButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B13;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x0 == 0) goto B5;
         DG.Tweening.TweenExtensions.Pause<object>(/* … */);
 
@@ -102,13 +99,15 @@ class TimeEventButton
 
     public override void OnPointerDown(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
+    B15:
         UnityEngine.UI.Selectable.OnPointerDown(/* … */);
-        if (w8 == 0) goto B10;
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (x0 == 0) goto B12;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.Invoke(/* … */);
         CP.NativePlugin.Haptic.Light(/* … */);
@@ -165,16 +164,16 @@ class TimeEventButton
         // cmp w21, #3
         if (ArmCondition.EQ) goto B16;
         // cmp w21, #4
-        if (ArmCondition.NE) goto B19;
-        if (w8 != 0) goto B9;
+        if (ArmCondition.NE) goto B36;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B9:
+    B33:
         AssetBundleNames.GetStampBundleName(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B11:
+    B35:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         UnresolvedCall();
         System.String.op_Equality(/* … */);
@@ -200,11 +199,12 @@ class TimeEventButton
     B18:
         UnityEngine.Behaviour.set_enabled(/* … */);
 
-    B19:
-        if (w8 == 0) goto B26;
+    B36:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
         if (x0 == 0) goto B32;
         _ = UnityEngine.RectTransform.anchoredPosition;
-        if (x21 == 0) goto B32;
+        if (x20 == 0) goto B32;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x0 == 0) goto B32;
         UnityEngine.Transform.set_localScale(/* … */);
@@ -218,7 +218,7 @@ class TimeEventButton
     B26:
         if (x0 == 0) goto B32;
         _ = UnityEngine.RectTransform.anchoredPosition;
-        if (x21 == 0) goto B32;
+        if (x20 == 0) goto B32;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x0 == 0) goto B32;
         UnityEngine.Transform.set_localScale(/* … */);
@@ -235,12 +235,13 @@ class TimeEventButton
 
     private void ReleaseButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         _ = UnityEngine.Time.realtimeSinceStartup;
         if (x0 == 0) goto B6;
         // fcmp s0, s2
@@ -279,7 +280,7 @@ class TimeEventButton
         UnresolvedCall();
         if (x0 == 0) goto B20;
         _ = UnityEngine.RectTransform.anchoredPosition;
-        if (x21 == 0) goto B20;
+        if (x20 == 0) goto B20;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x0 == 0) goto B20;
         _ = UnityEngine.Transform.localScale;
@@ -295,11 +296,11 @@ class TimeEventButton
         CallIndirect(x9);
         if (x0 == 0) goto B20;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B15:
-        if (x20 == 0) goto B20;
+    B25:
+        if (x0 == 0) goto B20;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B20;
         CallIndirect(x9);
@@ -320,7 +321,7 @@ class TimeEventButton
 
     private void SetupTweens()
     {
-        // Generated implementations: 3, 88 bytes total.
+        // Generated implementations: 3, 76 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -440,15 +441,15 @@ class TimeEventButton
         DG.Tweening.TweenSettingsExtensions.Append(/* … */);
         if (x0 == 0) goto B29;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B19:
+    B35:
         DG.Tweening.ShortcutExtensions.DOPunchScale(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetLoops<object>(/* … */);
         if (x0 == 0) goto B29;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
     B22:
@@ -473,7 +474,8 @@ class TimeEventButton
 
     private void Update()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         _ = UnityEngine.Time.realtimeSinceStartup;
         // fcmp s0, s2
         if (ArmCondition.GE) goto B3;

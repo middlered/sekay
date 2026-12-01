@@ -16,7 +16,7 @@ class MasterMusicVocalCharacterModel
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
-        if (x8 == 0) goto B15;
+        if (x8 == 0) goto B13;
         if (w8 == 0) goto B10;
         System.Enum.TryParse<__Il2CppFullySharedGenericStructType>(/* … */);
         if (w0 == 0) goto B11;
@@ -37,16 +37,16 @@ class MasterMusicVocalCharacterModel
         if (w0 != 0) goto B6;
 
     B11:
-        if (x8 == 0) goto B15;
+        if (x8 == 0) goto B13;
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B14:
+    B18:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
-    B15:
+    B13:
         UnresolvedCall();
     }
 
@@ -75,10 +75,10 @@ class MasterMusicVocalCharacterModel
 
     public int get_CharacterId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -89,37 +89,37 @@ class MasterMusicVocalCharacterModel
 
     public int get_Id()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_MusicId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_MusicVocalId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_Seq()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

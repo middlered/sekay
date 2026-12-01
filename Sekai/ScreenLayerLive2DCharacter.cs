@@ -31,12 +31,12 @@ class ScreenLayerLive2DCharacter
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -225,12 +225,12 @@ class ScreenLayerLive2DCharacter
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -407,12 +407,12 @@ class ScreenLayerLive2DCharacter
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -467,21 +467,21 @@ class ScreenLayerLive2DCharacter
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B17;
 
-    B4:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         UnresolvedCall();
@@ -496,12 +496,12 @@ class ScreenLayerLive2DCharacter
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -622,12 +622,12 @@ class ScreenLayerLive2DCharacter
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -651,20 +651,20 @@ class ScreenLayerLive2DCharacter
 
     B15:
         UnresolvedCall();
-        goto B18;
-        goto B18;
-        goto B18;
+        goto B23;
+        goto B23;
+        goto B23;
 
-    B18:
+    B23:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
 
-    B21:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -733,12 +733,12 @@ class ScreenLayerLive2DCharacter
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -793,12 +793,12 @@ class ScreenLayerLive2DCharacter
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -858,12 +858,12 @@ class ScreenLayerLive2DCharacter
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -887,20 +887,20 @@ class ScreenLayerLive2DCharacter
 
     B15:
         UnresolvedCall();
-        goto B18;
-        goto B18;
-        goto B18;
+        goto B23;
+        goto B23;
+        goto B23;
 
-    B18:
+    B23:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
 
-    B21:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -921,12 +921,12 @@ class ScreenLayerLive2DCharacter
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1058,7 +1058,7 @@ class ScreenLayerLive2DCharacter
         if (x8 == 0) goto B52;
 
     B5:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
@@ -1068,7 +1068,7 @@ class ScreenLayerLive2DCharacter
         if (w0 != 0) goto B17;
         goto B19;
 
-    B10:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1084,7 +1084,7 @@ class ScreenLayerLive2DCharacter
         UnresolvedCall();
         // cmp w20, w21
         if (ArmCondition.NE) goto B16;
-        if (w8 != 0) goto B51;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
 
     B16:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -1149,7 +1149,7 @@ class ScreenLayerLive2DCharacter
         if (x0 == 0) goto B52;
         goto B44;
 
-    B43:
+    B55:
         UnityEngine.Object.Destroy(/* … */);
         if (x0 == 0) goto B52;
 
@@ -1163,9 +1163,9 @@ class ScreenLayerLive2DCharacter
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B52;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B43;
+        if (w9 != 0) goto B55;
         UnresolvedCall();
-        goto B43;
+        goto B55;
 
     B50:
         UnresolvedCall();
@@ -1255,12 +1255,12 @@ class ScreenLayerLive2DCharacter
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

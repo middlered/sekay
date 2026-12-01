@@ -85,8 +85,8 @@ class HonorRaritySelectDialog
 
     public void Setup(HonorUtility.HonorGroupData data)
     {
-        // Generated implementations: 3, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 96 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B124;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -111,58 +111,19 @@ class HonorRaritySelectDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B124:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B66;
-        if (w8 == 0) goto B6;
-        if (x23 != 0) goto B10;
-        goto B7;
-
-    B6:
-        UnresolvedCall();
-        if (x23 != 0) goto B10;
-
-    B7:
-        if (w9 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B10:
-        System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B13;
-        if (x23 != 0) goto B17;
-        goto B14;
-
-    B13:
-        UnresolvedCall();
-        if (x23 != 0) goto B17;
-
-    B14:
-        if (w9 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B17:
-        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+        if (x25 == 0) goto B66;
         if (w8 == 0) goto B20;
-        if (x22 != 0) goto B24;
+        if (x22 != 0) goto B10;
         goto B21;
 
     B20:
         UnresolvedCall();
-        if (x22 != 0) goto B24;
+        if (x22 != 0) goto B10;
 
     B21:
         if (w9 != 0) goto B23;
@@ -173,33 +134,72 @@ class HonorRaritySelectDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B24:
+    B10:
+        System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B127;
+        if (x22 != 0) goto B17;
+        goto B128;
+
+    B127:
+        UnresolvedCall();
+        if (x22 != 0) goto B17;
+
+    B128:
+        if (w9 != 0) goto B130;
+        UnresolvedCall();
+
+    B130:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B17:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B133;
+        if (x21 != 0) goto B137;
+        goto B134;
+
+    B133:
+        UnresolvedCall();
+        if (x21 != 0) goto B137;
+
+    B134:
+        if (w9 != 0) goto B136;
+        UnresolvedCall();
+
+    B136:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B137:
         ImprovedLinq.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x22 != 0) goto B26;
+        if (x21 != 0) goto B41;
         _ = HonorUtility.HonorGroupData.MainViewData;
 
-    B26:
-        if (x23 == 0) goto B67;
+    B41:
+        if (x22 == 0) goto B67;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B28:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B47;
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B139;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
-        goto B34;
+        goto B140;
 
-    B32:
-        if ((w9 & (1UL << 0)) != 0) goto B34;
+    B139:
+        if ((w9 & (1UL << 0)) != 0) goto B140;
 
     B33:
         UnresolvedCall();
 
-    B34:
+    B140:
         UnresolvedCall();
         UnresolvedCall();
-        if (x25 == 0) goto B60;
+        if (x23 == 0) goto B60;
         if (x8 == 0) goto B61;
         System.Int32.ToString(/* … */);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
@@ -214,14 +214,14 @@ class HonorRaritySelectDialog
     B39:
         if (x8 == 0) goto B59;
         if (x8 == 0) goto B57;
-        if (x22 == 0) goto B62;
+        if (x21 == 0) goto B62;
         if (x9 == 0) goto B63;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B45;
+        if (ArmCondition.NE) goto B142;
         HonorSettingCell.set_IsSelected(/* … */);
         UnresolvedCall();
 
-    B45:
+    B142:
         if (x0 == 0) goto B64;
         UnresolvedCall();
         goto B28;
@@ -232,12 +232,12 @@ class HonorRaritySelectDialog
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 != 0) goto B68;
         // cmp w20, #0xa
-        if (ArmCondition.EQ) goto B51;
+        if (ArmCondition.EQ) goto B143;
         if (w20 != 0) goto B56;
 
-    B51:
+    B143:
         if (x8 == 0) goto B69;
-        // cmp w20, #0
+        // tst w8, #1
         if (x0 == 0) goto B70;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B65;

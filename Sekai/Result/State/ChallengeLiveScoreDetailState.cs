@@ -23,11 +23,11 @@ class ChallengeLiveScoreDetailState
 
     public override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
@@ -46,7 +46,7 @@ class ChallengeLiveScoreDetailState
 
     private UniTask OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 5548 bytes, 383 blocks, 165 conditional branches.
+        // Async MoveNext: 5296 bytes, 370 blocks, 153 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.Result.ScreenLayerChallengeLiveResult.CheckChallengeLivePlayDayReward x1
         // Async call: Sekai.Result.ScreenLayerChallengeLiveResult.ShowChallengeStampDialog x1
@@ -61,11 +61,11 @@ class ChallengeLiveScoreDetailState
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowNewMusicAchievementsDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowUnlockChallengeLiveDialog x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
-        // Generated implementations: 2, 5560 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 5308 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -75,10 +75,10 @@ class ChallengeLiveScoreDetailState
 
     protected override void OnNextProgress()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Result.ScreenLayerChallengeLiveResult.ChangeStateTo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -89,7 +89,7 @@ class ChallengeLiveScoreDetailState
 
     protected override UniTask PlayStartAnimationAsync(CancellationToken token)
     {
-        // Async MoveNext: 3588 bytes, 238 blocks, 77 conditional branches.
+        // Async MoveNext: 3536 bytes, 239 blocks, 79 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x4
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.Result.ChallengeLiveScoreResult.PlayColorfulPassAnimation x1
@@ -105,11 +105,11 @@ class ChallengeLiveScoreDetailState
         // Async call: System.Threading.CancellationTokenSource..ctor x3
         // Async call: System.Threading.CancellationTokenSource.get_Token x4
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 3600 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3548 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

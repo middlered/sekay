@@ -29,10 +29,10 @@ class BGMFilterDialog
 
     private void OnMusicFilterSelectedIndexChanged(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -72,9 +72,8 @@ class BGMFilterDialog
         CharacterUtility.UncheckedCharacterIdsToCheckedCharacterIds(/* … */);
         if (x8 == 0) goto B22;
 
-    B14:
-        // cmp w8, #0
-        if (x21 != 0) goto B23;
+    B30:
+        if (x21 != 0) goto B31;
         goto B29;
 
     B16:
@@ -92,12 +91,12 @@ class BGMFilterDialog
 
     B21:
         CharacterUtility.UncheckedCharacterIdsToCheckedCharacterIds(/* … */);
-        if (x8 != 0) goto B14;
+        if (x8 != 0) goto B30;
 
     B22:
         if (x21 == 0) goto B29;
 
-    B23:
+    B31:
         Mysekai.BGMVocalCharacterContent.Setup(/* … */);
         if (x0 == 0) goto B29;
         TailCall(Sekai.Mysekai.BGMVocalCharacterContent.SetCheckValueByToggleEnabled);

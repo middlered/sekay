@@ -24,7 +24,6 @@ class RenderStagePointLight
         // fcmp s0, #0.0
         if (ArmCondition.LS) goto B4;
         // fcmp s0, s1
-        // fcmp s0, #0.0
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B5;
         _ = UnityEngine.Transform.position;
@@ -82,10 +81,10 @@ class RenderStagePointLight
     private void Update()
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B26;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B25:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 == 0) goto B9;
@@ -99,11 +98,11 @@ class RenderStagePointLight
     B6:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B25;
 
-    B7:
+    B26:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -118,7 +117,7 @@ class RenderStagePointLight
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
         if (ArmCondition.NE) goto B5;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         if (x8 == 0) goto B23;
         if (x9 == 0) goto B23;
         // cmp w21, w10

@@ -137,21 +137,21 @@ class UIPartsWorldBloomTypeBonusTargetGroup
     B36:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B86;
-        if (x9 == 0) goto B41;
+        if (x9 == 0) goto B102;
 
     B39:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B42;
         if (ArmCondition.NE) goto B39;
 
-    B41:
+    B102:
         UnresolvedCall();
-        goto B43;
+        goto B103;
 
     B42:
 
-    B43:
-        CallIndirect(x8);
+    B103:
+        CallIndirect(x9);
 
     B44:
         if (x20 == 0) goto B79;
@@ -262,25 +262,25 @@ class UIPartsWorldBloomTypeBonusTargetGroup
 
     B87:
         UnresolvedCall();
-        goto B96;
-        goto B96;
-        goto B96;
-        goto B96;
-        goto B96;
-        goto B96;
-        goto B96;
-        goto B96;
-        goto B96;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
 
-    B96:
+    B104:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B100;
+        if (ArmCondition.NE) goto B106;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B65;
         goto B72;
 
-    B100:
+    B106:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

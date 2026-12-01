@@ -28,14 +28,14 @@ class StoryFavoriteCommentListDialogCellViewModel
     public string GetCommentByHorizontalWrapMode(HorizontalWrapMode horizontalWrapMode)
     {
         // cmp w1, #1
-        if (ArmCondition.EQ) goto B3;
-        if (w1 != 0) goto B4;
+        if (ArmCondition.EQ) goto B7;
+        if (w1 != 0) goto B8;
         return Result();
 
-    B3:
+    B7:
         TailCall(CP.Extensions.StringExtensions.RemoveNewlineCharacter);
 
-    B4:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -68,7 +68,7 @@ class StoryFavoriteCommentListDialogCellViewModel
 
     public bool IsBlocked()
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 2, 68 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

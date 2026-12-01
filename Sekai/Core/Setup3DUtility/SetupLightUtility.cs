@@ -58,10 +58,10 @@ class SetupLightUtility
         if (x20 == 0) goto B12;
         _ = UnityEngine.Object.name;
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B10:
+    B15:
         UnityEngine.Debug.LogError(/* … */);
         if (w8 != 0) goto B4;
 
@@ -140,10 +140,10 @@ class SetupLightUtility
         if (x20 == 0) goto B12;
         UnityEngine.Object.set_name(/* … */);
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         if (x8 == 0) goto B12;
         if (x8 == 0) goto B12;
         if (x8 == 0) goto B12;
@@ -326,7 +326,7 @@ class SetupLightUtility
 
     public static void SetupAndBindLights(SetupType.Setup3DType setupType, MusicVideoData mvData, RuntimeMusicVideoData runtimeMusicVideoData, Dictionary<string, Object> timelineBindingObj, SetupLightUtility.LightCategory[] lightCategories, Transform root, int characterLength = 0, int maxPointLight = 0, int baseStageId = 1)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B150;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -347,33 +347,33 @@ class SetupLightUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B150:
         // cmp w22, #0xc
         if (x20 == 0) goto B130;
         // cmp w10, #1
         // cmp w10, #2
-        // cmp w11, #1
         // cmp w8, #1
         if (ArmCondition.LT) goto B112;
-        goto B11;
+        goto B152;
 
     B134:
         // cmp x19, x8
         if (ArmCondition.GE) goto B112;
 
-    B11:
-        // cmp w8, #9
-        if (ArmCondition.HI) goto B104;
-        TailJumpIndirect(x9);
-        Core.Setup3DUtility.SetupLightUtility.LoadSekaiGlobalSettingsModel(/* … */);
-        if (x0 == 0) goto B130;
-        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B130;
-        if (x24 == 0) goto B130;
-        goto B142;
+    B152:
+        // cmp w8, #4
+        if (ArmCondition.GT) goto B163;
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B177;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B20;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B23;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B199;
         UnresolvedCall();
         // cmp w22, #1
-        if (ArmCondition.LT) goto B104;
+        if (ArmCondition.LT) goto B199;
         if (x0 == 0) goto B118;
 
     B28:
@@ -384,9 +384,9 @@ class SetupLightUtility
     B30:
         if (x28 == 0) goto B130;
         if (x8 == 0) goto B130;
-        // cmp x23, x9
+        // cmp x25, x9
         if (ArmCondition.HS) goto B124;
-        // cmp w8, #0
+        // cmp w28, #0
         goto B36;
 
     B34:
@@ -400,38 +400,107 @@ class SetupLightUtility
         Core.Setup3DUtility.SetupLightUtility.LoadSekaiCharacterRimLight(/* … */);
         if (x0 == 0) goto B130;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x26 == 0) goto B39;
+        if (x23 == 0) goto B160;
         UnresolvedCall();
         if (x0 == 0) goto B113;
 
-    B39:
-        // cmp x23, x8
+    B160:
+        // cmp x25, x8
         if (ArmCondition.HS) goto B124;
         UnresolvedCall();
         _ = UnityEngine.Object.name;
         if (x24 == 0) goto B130;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        // cmp x8, x23
+        // cmp x8, x25
         if (ArmCondition.NE) goto B28;
-        goto B104;
+        goto B199;
+
+    B163:
+        // cmp w8, #6
+        if (ArmCondition.LE) goto B180;
+        // cmp w8, #7
+        if (ArmCondition.EQ) goto B72;
+        // cmp w8, #8
+        if (ArmCondition.EQ) goto B194;
+        // cmp w8, #9
+        if (ArmCondition.NE) goto B199;
+        UnresolvedCall();
+        // cmp w20, #1
+        if (ArmCondition.LT) goto B97;
+        if (x24 == 0) goto B114;
+
+    B168:
+        if ((w8 & (1UL << 0)) == 0) goto B172;
+        if (w8 == 0) goto B173;
+
+    B170:
+        Core.GraphicsUtility.CreateStagePointLight(/* … */);
+        if (x0 != 0) goto B174;
+        goto B130;
+
+    B172:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B170;
+
+    B173:
+        UnresolvedCall();
+        Core.GraphicsUtility.CreateStagePointLight(/* … */);
+        if (x0 == 0) goto B130;
+
+    B174:
+        _ = UnityEngine.Component.gameObject;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x23 == 0) goto B130;
+        UnityEngine.Object.set_name(/* … */);
+        _ = UnityEngine.Object.name;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        if (x27 == 0) goto B130;
+        UnresolvedCall();
+        if (x0 == 0) goto B113;
+        // cmp x20, x8
+        if (ArmCondition.HS) goto B124;
+        UnresolvedCall();
+        // cmp x8, x20
+        if (ArmCondition.NE) goto B168;
+
+    B97:
+        goto B199;
+
+    B177:
+        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B199;
         Core.Setup3DUtility.SetupLightUtility.LoadSekaiAmbientLight(/* … */);
         if (x0 == 0) goto B130;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x24 == 0) goto B130;
-        goto B142;
-        Core.Setup3DUtility.SetupLightUtility.LoadSekaiDirectionalLight(/* … */);
+        goto B191;
+
+    B180:
+        // cmp w8, #5
+        if (ArmCondition.EQ) goto B43;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B199;
+        Core.Setup3DUtility.SetupLightUtility.LoadSekaiGlobalCharacterShadowLight(/* … */);
         if (x0 == 0) goto B130;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x24 == 0) goto B130;
-        goto B142;
-        Core.Setup3DUtility.SetupLightUtility.LoadSekaiGlobalSpotLight(/* … */);
+        goto B101;
+
+    B13:
+        Core.Setup3DUtility.SetupLightUtility.LoadSekaiGlobalSettingsModel(/* … */);
         if (x0 == 0) goto B130;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x21 == 0) goto B130;
         if (x24 == 0) goto B130;
-        goto B143;
+        goto B198;
+
+    B43:
         UnresolvedCall();
         // cmp w22, #1
-        if (ArmCondition.LT) goto B104;
+        if (ArmCondition.LT) goto B199;
 
     B45:
         if (w8 == 0) goto B52;
@@ -443,7 +512,7 @@ class SetupLightUtility
         if (x8 == 0) goto B130;
         // cmp x25, x9
         if (ArmCondition.HS) goto B124;
-        // cmp w8, #0
+        // cmp w21, #0
         if ((w8 & (1UL << 0)) == 0) goto B54;
         goto B55;
 
@@ -488,7 +557,7 @@ class SetupLightUtility
         if (x0 == 0) goto B130;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B130;
-        if (x26 == 0) goto B68;
+        if (x23 == 0) goto B68;
         UnresolvedCall();
         if (x0 == 0) goto B113;
 
@@ -501,83 +570,55 @@ class SetupLightUtility
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         // cmp x8, x25
         if (ArmCondition.NE) goto B45;
-        goto B104;
-        Core.Setup3DUtility.SetupLightUtility.LoadSekaiGlobalCharacterShadowLight(/* … */);
+        goto B199;
+
+    B20:
+        Core.Setup3DUtility.SetupLightUtility.LoadSekaiDirectionalLight(/* … */);
         if (x0 == 0) goto B130;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        goto B101;
+        if (x24 == 0) goto B130;
+
+    B191:
+        goto B143;
+
+    B72:
         Core.Setup3DUtility.SetupLightUtility.LoadSekaiGlobalCharacterShadowLight(/* … */);
         if (x0 == 0) goto B130;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         _ = UnityEngine.Object.name;
         System.String.Concat(/* … */);
-        if (x24 != 0) goto B102;
-        goto B130;
+        if (x24 == 0) goto B130;
+        goto B198;
+
+    B23:
+        Core.Setup3DUtility.SetupLightUtility.LoadSekaiGlobalSpotLight(/* … */);
+        if (x0 == 0) goto B130;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x24 == 0) goto B130;
+        goto B143;
+
+    B194:
         Core.Setup3DUtility.SetupLightUtility.LoadSekaiFlareLight(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B99;
+        if (ArmCondition.NE) goto B196;
         if (w8 == 0) goto B98;
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 == 0) goto B99;
+        if (w0 == 0) goto B196;
 
-    B80:
-        if (x23 == 0) goto B130;
+    B195:
+        if (x25 == 0) goto B130;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B130;
         UnityEngine.Transform.set_localPosition(/* … */);
         goto B100;
-        UnresolvedCall();
-        // cmp w20, #1
-        if (ArmCondition.LT) goto B97;
-        if (x24 == 0) goto B114;
-
-    B86:
-        if ((w8 & (1UL << 0)) == 0) goto B90;
-        if (w8 == 0) goto B91;
-
-    B88:
-        Core.GraphicsUtility.CreateStagePointLight(/* … */);
-        if (x0 != 0) goto B92;
-        goto B130;
-
-    B90:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B88;
-
-    B91:
-        UnresolvedCall();
-        Core.GraphicsUtility.CreateStagePointLight(/* … */);
-        if (x0 == 0) goto B130;
-
-    B92:
-        _ = UnityEngine.Component.gameObject;
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x26 == 0) goto B130;
-        UnityEngine.Object.set_name(/* … */);
-        _ = UnityEngine.Object.name;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (x27 == 0) goto B130;
-        UnresolvedCall();
-        if (x0 == 0) goto B113;
-        // cmp x20, x8
-        if (ArmCondition.HS) goto B124;
-        UnresolvedCall();
-        // cmp x8, x20
-        if (ArmCondition.NE) goto B86;
-
-    B97:
-        goto B104;
 
     B98:
         UnresolvedCall();
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 != 0) goto B80;
+        if (w0 != 0) goto B195;
 
-    B99:
-        if (x23 == 0) goto B130;
+    B196:
+        if (x25 == 0) goto B130;
 
     B100:
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -586,38 +627,36 @@ class SetupLightUtility
         _ = UnityEngine.Object.name;
         if (x24 == 0) goto B130;
 
-    B102:
-
-    B142:
+    B198:
 
     B143:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
-    B104:
+    B199:
         UnresolvedCall();
         CallConstructor<Live.Model.MusicVideoLightModel>(/* … */);
-        if (w8 != 0) goto B106;
+        if ((w8 & (1UL << 0)) != 0) goto B106;
         UnresolvedCall();
 
     B106:
         if (x0 == 0) goto B130;
         Live.Model.MusicVideoModel.RegisterMainLightModel(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B146;
-        if (w8 != 0) goto B110;
+        if ((w9 & (1UL << 0)) == 0) goto B204;
+        if ((w8 & (1UL << 0)) != 0) goto B203;
+        UnresolvedCall();
+
+    B203:
+        if (x0 == 0) goto B130;
+        Live.Model.MusicVideoModel.RegisterCutInLightModel(/* … */);
+        goto B134;
+
+    B204:
+        if ((w8 & (1UL << 0)) != 0) goto B110;
         UnresolvedCall();
 
     B110:
         if (x0 == 0) goto B130;
         Live.Model.MusicVideoModel.RegisterMainLightModel(/* … */);
-        goto B134;
-
-    B146:
-        if (w8 != 0) goto B148;
-        UnresolvedCall();
-
-    B148:
-        if (x0 == 0) goto B130;
-        Live.Model.MusicVideoModel.RegisterCutInLightModel(/* … */);
         goto B134;
 
     B112:
@@ -642,10 +681,10 @@ class SetupLightUtility
 
     B120:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B129;
+        if (w0 == 0) goto B205;
         if (x8 == 0) goto B130;
         if (x8 == 0) goto B130;
-        if (w9 != 0) goto B131;
+        if (w9 != 0) goto B206;
 
     B124:
         UnresolvedCall();
@@ -670,15 +709,14 @@ class SetupLightUtility
         _ = UnityEngine.Object.name;
         UnresolvedCall();
 
-    B129:
+    B205:
         Core.Setup3DUtility.SetupLightUtility.LoadSekaiCharacterRimLight(/* … */);
         if (x0 != 0) goto B132;
 
     B130:
         UnresolvedCall();
 
-    B131:
-        // cmp w8, #0
+    B206:
         Core.Setup3DUtility.SetupLightUtility.LoadSekaiCharacterRimLight(/* … */);
         if (x0 == 0) goto B130;
 

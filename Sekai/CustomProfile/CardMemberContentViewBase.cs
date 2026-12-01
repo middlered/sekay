@@ -10,19 +10,19 @@ class CardMemberContentViewBase
 
     public void Refresh(UserCard userCard, CardMemberType type, bool useAfterSpecialTraining, bool showDetail)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailJumpIndirect(x6);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override float get_Alpha()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -38,10 +38,10 @@ class CardMemberContentViewBase
 
     public override bool get_Editable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_blocksRaycasts);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -62,10 +62,10 @@ class CardMemberContentViewBase
 
     public override void set_Alpha(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -81,10 +81,10 @@ class CardMemberContentViewBase
 
     public override void set_Editable(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

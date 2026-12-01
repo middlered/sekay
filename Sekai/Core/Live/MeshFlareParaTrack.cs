@@ -33,21 +33,21 @@ class MeshFlareParaTrack
 
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B4:
+    B16:
         UnityEngine.Playables.ScriptPlayable<object>.Create(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B18;
         // cmp w11, w10
-        if (ArmCondition.HS) goto B13;
+        if (ArmCondition.HS) goto B19;
 
-    B8:
-        if (x21 == 0) goto B14;
+    B18:
+        if (x20 == 0) goto B14;
 
     B9:
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
@@ -62,9 +62,9 @@ class MeshFlareParaTrack
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
 
-    B13:
+    B19:
         // cmp x9, x8
-        if (x21 != 0) goto B9;
+        if (x20 != 0) goto B9;
 
     B14:
         UnresolvedCall();
@@ -80,16 +80,23 @@ class MeshFlareParaTrack
 
     protected override void OnBeforeTrackSerialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         UnityEngine.Timeline.TrackAsset.OnBeforeTrackSerialize(/* … */);
-        if (w8 == 0) goto B4;
-        Timeline.Common.TrackAssetExtensions.FindIndex(/* … */);
-        UnityEngine.Object.set_name(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B8;
 
     B4:
+        return;
+
+    B7:
+        UnresolvedCall();
+        UnityEngine.Timeline.TrackAsset.OnBeforeTrackSerialize(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+
+    B8:
+        Timeline.Common.TrackAssetExtensions.FindIndex(/* … */);
+        UnityEngine.Object.set_name(/* … */);
         return;
     }
 

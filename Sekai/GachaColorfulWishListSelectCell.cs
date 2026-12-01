@@ -38,13 +38,13 @@ class GachaColorfulWishListSelectCell
 
     public void Setup(MasterGachaDetail gachaDetail, GachaDetailWishType flameType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         if (x1 == 0) goto B5;
         if (x0 == 0) goto B12;

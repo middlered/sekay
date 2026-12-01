@@ -15,7 +15,7 @@ class CutSceneGameState
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B17;
         goto B16;
 
     B4:
@@ -30,12 +30,12 @@ class CutSceneGameState
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B16;
 
-    B6:
+    B17:
         ScreenManager.GetCurrentUIScreenType(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
-        if (x19 == 0) goto B16;
+        if (x20 == 0) goto B16;
         Mysekai.EventDispatcher.Publish(/* … */);
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B16;

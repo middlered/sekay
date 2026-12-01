@@ -36,7 +36,7 @@ class CommonBackgroundDot
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         CallIndirect(x9);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -47,7 +47,7 @@ class CommonBackgroundDot
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         CallIndirect(x9);
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
     B14:

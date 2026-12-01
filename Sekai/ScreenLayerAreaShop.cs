@@ -35,7 +35,7 @@ class ScreenLayerAreaShop
     private void CreateItemList()
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -50,91 +50,97 @@ class ScreenLayerAreaShop
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B40:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B4:
+    B41:
         TimeUtility.GetCurrentTimestamp(/* … */);
-        if (x8 == 0) goto B37;
-        if (x19 == 0) goto B37;
+        if (x8 == 0) goto B52;
+        if (x21 == 0) goto B52;
         // cmp w8, #1
         if (ArmCondition.LT) goto B30;
-        goto B9;
+        goto B46;
 
-    B8:
-        // cmp w28, w8
+    B44:
+        UnresolvedCall();
+
+    B45:
+        // cmp w27, w8
         if (ArmCondition.GE) goto B30;
 
-    B9:
+    B46:
         UnresolvedCall();
         CallConstructor<AreaShopCell.ViewData>(/* … */);
-        if (x22 == 0) goto B37;
+        if (x22 == 0) goto B52;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x24 == 0) goto B37;
-        if (x0 == 0) goto B37;
+        if (x24 == 0) goto B52;
+        if (x0 == 0) goto B52;
         MasterDataManager.GetMasterShopItem(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B37;
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
+        if (x8 == 0) goto B52;
+        if (w8 == 0) goto B50;
         TimeUtility.IsWithinTime(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B45;
+        goto B16;
+
+    B50:
+        UnresolvedCall();
+        TimeUtility.IsWithinTime(/* … */);
+        if (w0 == 0) goto B45;
+
+    B16:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B37;
-        if (x0 == 0) goto B37;
+        if (x8 == 0) goto B52;
+        if (x0 == 0) goto B52;
         MasterDataManager.GetMasterResourceBox(/* … */);
-        if (x0 == 0) goto B37;
+        if (x0 == 0) goto B52;
         MasterResourceBox.IsExistDetails(/* … */);
-        if (w0 == 0) goto B8;
-        if (x8 == 0) goto B37;
-        if (w9 == 0) goto B38;
-        if (x24 == 0) goto B37;
+        if (w0 == 0) goto B45;
+        if (x8 == 0) goto B52;
+        if (w9 == 0) goto B37;
+        if (x24 == 0) goto B52;
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
+        if ((w0 & (1UL << 0)) != 0) goto B45;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B37;
+        if (x0 == 0) goto B52;
         MasterDataManager.GetMasterAreaItem(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B37;
-        if (x9 == 0) goto B37;
-        if (x0 == 0) goto B37;
+        if (x8 == 0) goto B52;
+        if (x9 == 0) goto B52;
+        if (x0 == 0) goto B52;
         MasterDataManager.GetMasterAreaItemLevel(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B37;
+        if (x0 != 0) goto B44;
+
+    B52:
         UnresolvedCall();
-        goto B8;
 
     B30:
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B53;
         UnresolvedCall();
 
-    B32:
-        if (x21 != 0) goto B36;
-        if (w9 != 0) goto B35;
+    B53:
+        if (x1 != 0) goto B55;
+        if (w9 != 0) goto B54;
         UnresolvedCall();
 
-    B35:
+    B54:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B36:
+    B55:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
 
     B37:
-        UnresolvedCall();
-
-    B38:
         UnresolvedCall();
     }
 
@@ -142,11 +148,11 @@ class ScreenLayerAreaShop
     {
         if (x0 == 0) goto B5;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B3:
-        if (x20 == 0) goto B5;
+    B9:
+        if (x0 == 0) goto B5;
         UnityEngine.Transform.set_position(/* … */);
         return;
 
@@ -171,7 +177,7 @@ class ScreenLayerAreaShop
 
     public void OnFinishPutAnimation()
     {
-        // Generated implementations: 2, 460 bytes total.
+        // Generated implementations: 2, 456 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -253,7 +259,7 @@ class ScreenLayerAreaShop
 
     B2:
         ScreenLayerAreaShopBase.OnInitComponent(/* … */);
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B19;
         ScreenLayerAreaShop.CreateItemList(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -274,13 +280,10 @@ class ScreenLayerAreaShop
         if ((w0 & (1UL << 0)) == 0) goto B14;
         goto B16;
 
-    B11:
+    B19:
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
+        if (w9 == 0) goto B21;
         TailCall(UnityEngine.Debug.LogError);
 
     B14:
@@ -292,6 +295,10 @@ class ScreenLayerAreaShop
 
     B17:
         return;
+
+    B21:
+        UnresolvedCall();
+        TailCall(UnityEngine.Debug.LogError);
 
     B18:
         UnresolvedCall();
@@ -395,7 +402,7 @@ class ScreenLayerAreaShop
 
     private void OnUpgradeItem(AreaShopCell cell)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -411,16 +418,16 @@ class ScreenLayerAreaShop
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B4:
+    B23:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B19;
+        if (x23 == 0) goto B19;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);

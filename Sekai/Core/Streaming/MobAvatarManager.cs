@@ -92,7 +92,7 @@ class MobAvatarManager
 
     public void ChangeState(MobStateType nextStateType)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -172,12 +172,12 @@ class MobAvatarManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -200,12 +200,12 @@ class MobAvatarManager
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -347,7 +347,7 @@ class MobAvatarManager
 
     public MobAvatar GetRandomNonStampMobAvatar()
     {
-        // Generated implementations: 2, 160 bytes total.
+        // Generated implementations: 2, 164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -442,20 +442,20 @@ class MobAvatarManager
 
     B7:
         // fcmp s0, s1
-        if (ArmCondition.MI) goto B16;
-        // cmp x9, x8
+        if (ArmCondition.MI) goto B22;
+        // cmp x10, x8
         if (ArmCondition.NE) goto B7;
-        goto B11;
+        goto B20;
 
     B10:
 
-    B11:
-        if (w8 != 0) goto B13;
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
 
     B12:
         UnresolvedCall();
 
-    B13:
+    B21:
         if (w8 != 0) goto B15;
         UnresolvedCall();
 
@@ -465,9 +465,9 @@ class MobAvatarManager
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         return Result();
 
-    B16:
-        if (w8 != 0) goto B13;
-        goto B12;
+    B22:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        goto B21;
 
     B18:
         UnresolvedCall();
@@ -550,60 +550,62 @@ class MobAvatarManager
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x22 == 0) goto B27;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B28;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B30;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B28:
         UnresolvedCall();
-        goto B11;
-
-    B10:
-
-    B11:
         CallIndirect(x8);
-        // fcmp s0, s1
-        // fcmp s0, s2
+        if (x21 != 0) goto B31;
+        goto B27;
+
+    B30:
+        CallIndirect(x8);
         if (x21 == 0) goto B27;
+
+    B31:
+        // fcmp s0, s2
+        // fcmp s0, s3
+        UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.LT) goto B26;
 
-    B14:
-        UnresolvedCall();
+    B32:
         UnityEngine.Random.Range(/* … */);
         UnresolvedCall();
-        if (x24 == 0) goto B27;
-        if (x9 == 0) goto B19;
+        if (x23 == 0) goto B27;
+        if (x9 == 0) goto B33;
 
     B17:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B37;
         if (ArmCondition.NE) goto B17;
 
-    B19:
+    B33:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x24 != 0) goto B21;
+        if (x23 != 0) goto B35;
 
-    B20:
+    B34:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
-        if (x23 == 0) goto B27;
+    B35:
+        if (x22 == 0) goto B27;
         Core.Streaming.MobAvatar.SetStampSpawnCallback(/* … */);
-        // cmp w26, w8
-        if (ArmCondition.LT) goto B14;
+        // cmp w25, w8
+        if (ArmCondition.LT) goto B32;
         goto B26;
 
-    B24:
+    B37:
         CallIndirect(x8);
-        if (x24 != 0) goto B21;
-        goto B20;
+        if (x23 != 0) goto B35;
+        goto B34;
 
     B26:
         return;
@@ -615,10 +617,10 @@ class MobAvatarManager
     public void OnUpdate(float zoomRate)
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B87;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B86:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -641,11 +643,11 @@ class MobAvatarManager
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B86;
 
-    B8:
+    B87:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -661,8 +663,8 @@ class MobAvatarManager
         if ((w0 & (1UL << 0)) != 0) goto B85;
 
     B12:
-        if (w8 == 0) goto B19;
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B89;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
 
     B14:
         if (w8 == 0) goto B21;
@@ -678,9 +680,9 @@ class MobAvatarManager
         if ((w0 & (1UL << 0)) == 0) goto B24;
         goto B85;
 
-    B19:
+    B89:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
 
     B20:
         UnresolvedCall();
@@ -705,8 +707,8 @@ class MobAvatarManager
 
     B26:
         UnityEngine.Shader.SetGlobalFloat(/* … */);
-        if (w8 == 0) goto B31;
-        if (w8 == 0) goto B32;
+        if (w8 == 0) goto B91;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
 
     B28:
         if (w8 == 0) goto B33;
@@ -715,9 +717,9 @@ class MobAvatarManager
         if (x8 != 0) goto B34;
         goto B80;
 
-    B31:
+    B91:
         UnresolvedCall();
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
 
     B32:
         UnresolvedCall();
@@ -752,7 +754,7 @@ class MobAvatarManager
 
     B44:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B68;
+        if (ArmCondition.GE) goto B97;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B80;
 
@@ -769,7 +771,7 @@ class MobAvatarManager
         _ = UnityEngine.Time.frameCount;
         if (w8 == 0) goto B43;
         if (x21 == 0) goto B80;
-        if (w8 != 0) goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         if (w8 == 0) goto B43;
 
     B55:
@@ -781,7 +783,7 @@ class MobAvatarManager
         if (ArmCondition.GE) goto B60;
         // fcmp s2, s3
         if (ArmCondition.LS) goto B41;
-        // fcmp s0, s2
+        // fcmp s0, s13
         // fcmp s0, #0.0
         goto B42;
 
@@ -805,12 +807,12 @@ class MobAvatarManager
     B67:
         goto B42;
 
-    B68:
-        if (x23 == 0) goto B80;
+    B97:
+        if (x0 == 0) goto B80;
 
     B70:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B81;
+        if (ArmCondition.GE) goto B100;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (w8 == 0) goto B76;
         if ((w8 & (1UL << 0)) == 0) goto B77;
@@ -819,7 +821,7 @@ class MobAvatarManager
         if (w8 == 0) goto B78;
 
     B74:
-        if (x0 != 0) goto B79;
+        if (x0 != 0) goto B99;
         goto B80;
 
     B76:
@@ -835,14 +837,14 @@ class MobAvatarManager
         UnresolvedCall();
         if (x0 == 0) goto B80;
 
-    B79:
+    B99:
         UnresolvedCall();
-        if (x23 != 0) goto B70;
+        if (x0 != 0) goto B70;
 
     B80:
         UnresolvedCall();
 
-    B81:
+    B100:
         UnresolvedCall();
         if (w0 == 0) goto B84;
         // cmp w2, #1
@@ -873,7 +875,7 @@ class MobAvatarManager
 
     public void SetDirection(Vector3 targetPosition)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -953,10 +955,10 @@ class MobAvatarManager
         if (x10 == 0) goto B27;
         // cmp w11, w20
         if (ArmCondition.LS) goto B28;
-        if ((w1 & (1UL << 31)) != 0) goto B13;
+        if ((w1 & (1UL << 31)) != 0) goto B30;
         // cmp w1, w9
-        if (ArmCondition.GE) goto B13;
-        if (x20 == 0) goto B14;
+        if (ArmCondition.GE) goto B30;
+        if (x20 == 0) goto B42;
         if (x0 == 0) goto B27;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x19 == 0) goto B27;
@@ -965,14 +967,43 @@ class MobAvatarManager
     B12:
         return;
 
-    B13:
+    B30:
         UnresolvedCall();
-        goto B15;
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B38;
+        if ((w8 & (1UL << 0)) == 0) goto B39;
 
-    B14:
+    B32:
+        if (w8 == 0) goto B40;
+
+    B33:
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+
+    B34:
         UnresolvedCall();
 
-    B15:
+    B35:
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
+        goto B44;
+
+    B38:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+
+    B39:
+        UnresolvedCall();
+        if (w8 != 0) goto B33;
+
+    B40:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+        goto B35;
+
+    B42:
+        UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B23;
         if ((w8 & (1UL << 0)) == 0) goto B24;
@@ -987,10 +1018,12 @@ class MobAvatarManager
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B22:
+    B43:
+
+    B44:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -1040,7 +1073,7 @@ class MobAvatarManager
 
     public void Setup(string streamingDataId, StreamingLiveData data, bool isAfterEvent)
     {
-        // Generated implementations: 4, 92 bytes total.
+        // Generated implementations: 4, 84 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1071,13 +1104,13 @@ class MobAvatarManager
         UnresolvedCall();
         if (w0 == 0) goto B6;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B41;
         System.Array.Clear(/* … */);
-        goto B7;
+        goto B41;
 
     B6:
 
-    B7:
+    B41:
         UnresolvedCall();
         CallConstructor<Core.Streaming.MobAvatarPenlightController>(/* … */);
         UnresolvedCall();
@@ -1108,7 +1141,7 @@ class MobAvatarManager
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x24 == 0) goto B40;
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
     B16:
@@ -1121,7 +1154,7 @@ class MobAvatarManager
         // cmp w8, #1
         if (ArmCondition.LT) goto B28;
 
-    B20:
+    B45:
         if (x9 == 0) goto B40;
         // cmp w8, #1
         if (ArmCondition.LT) goto B26;
@@ -1137,7 +1170,7 @@ class MobAvatarManager
     B27:
         UnresolvedCall();
         // cmp w21, w8
-        if (ArmCondition.LT) goto B20;
+        if (ArmCondition.LT) goto B45;
 
     B28:
         if (x0 == 0) goto B40;
@@ -1186,7 +1219,7 @@ class MobAvatarManager
 
     private void SetupMobAvatar(string streamingDataId, StreamingLiveData data, bool isAfterEvent)
     {
-        // Generated implementations: 1, 452 bytes total.
+        // Generated implementations: 1, 428 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1216,16 +1249,16 @@ class MobAvatarManager
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Stack<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B58;
-        if (w8 == 0) goto B59;
+        if (x0 == 0) goto B71;
+        if (w8 == 0) goto B58;
         UnresolvedCall();
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B59;
+        if (ArmCondition.EQ) goto B58;
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.LT) goto B23;
-        if (x22 == 0) goto B17;
-        if ((w8 & (1UL << 0)) == 0) goto B51;
+        if (x22 == 0) goto B62;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
         goto B10;
 
     B9:
@@ -1239,19 +1272,19 @@ class MobAvatarManager
     B12:
         AssetBundleNames.GetVirtualLiveAvatarMapName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B71;
         AssetBundleManager.ExistsBundleFile(/* … */);
         if (w0 == 0) goto B9;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Collections.Generic.Stack<__Il2CppFullySharedGenericType>.Push(/* … */);
-        if (x23 == 0) goto B58;
+        if (x23 == 0) goto B71;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Collections.Generic.Stack<__Il2CppFullySharedGenericType>.Push(/* … */);
         goto B9;
 
-    B17:
+    B62:
 
     B18:
         if (w8 != 0) goto B20;
@@ -1260,7 +1293,7 @@ class MobAvatarManager
     B20:
         AssetBundleNames.GetVirtualLiveAvatarMapName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B71;
         AssetBundleManager.ExistsBundleFile(/* … */);
         if (w0 != 0) goto B60;
         // cmp x19, x8
@@ -1269,74 +1302,78 @@ class MobAvatarManager
     B23:
         Core.Streaming.MobAvatarManager.LoadAvatarMap(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B58;
+        if (x22 == 0) goto B71;
         System.Collections.Generic.Stack<__Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x8 == 0) goto B58;
-        if (x21 == 0) goto B58;
+        if (x8 == 0) goto B71;
+        if (x21 == 0) goto B71;
         UnresolvedCall();
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B71;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<Core.Streaming.MobAvatar.ResourceGroup>(/* … */);
-        if (x24 == 0) goto B58;
+        if (x24 == 0) goto B71;
         Core.Streaming.MobAvatar.ResourceGroup.Setup(/* … */);
-        if (x9 == 0) goto B58;
-        goto B31;
+        if (x8 == 0) goto B71;
+        goto B66;
 
-    B30:
-        if (x9 == 0) goto B58;
+    B64:
+        UnresolvedCall();
 
-    B31:
-        // cmp w8, w9
+    B65:
+        if (x8 == 0) goto B71;
+
+    B66:
+        // cmp w9, w8
         if (ArmCondition.GE) goto B50;
         UnresolvedCall();
         CallConstructor<Core.Streaming.MobAvatar>(/* … */);
-        if (w8 == 0) goto B40;
+        if (w8 == 0) goto B67;
         UnresolvedCall();
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B71;
         // cmp w9, w10
-        if (ArmCondition.HS) goto B59;
-        if (x0 == 0) goto B58;
-        if (w10 == 0) goto B59;
+        if (ArmCondition.HS) goto B58;
+        if (x0 == 0) goto B71;
+        if (w10 == 0) goto B58;
         _ = UnityEngine.Component.transform;
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B71;
         // cmp w9, w10
-        if (ArmCondition.LO) goto B45;
-        goto B59;
+        if (ArmCondition.LO) goto B68;
+        goto B58;
 
-    B40:
-        if (x27 != 0) goto B42;
+    B67:
+        if (x26 != 0) goto B42;
         UnresolvedCall();
         CallConstructor<System.Comparison<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B42:
-        if (x23 == 0) goto B58;
+        if (x23 == 0) goto B71;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
         System.Linq.Enumerable.Take<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         _ = UnityEngine.Component.transform;
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B71;
         // cmp w9, w10
-        if (ArmCondition.HS) goto B59;
+        if (ArmCondition.HS) goto B58;
 
-    B45:
-        if (x26 == 0) goto B58;
+    B68:
+        if (x25 == 0) goto B71;
         Core.Streaming.MobAvatar.Setup(/* … */);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B71;
         UnresolvedCall();
         UnityEngine.Random.Range(/* … */);
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B30;
-        if (x0 == 0) goto B58;
+        if (ArmCondition.LE) goto B65;
+        if (x0 != 0) goto B64;
+
+    B71:
         UnresolvedCall();
-        goto B30;
 
     B50:
         return;
 
-    B51:
+    B29:
         goto B53;
 
     B52:
@@ -1350,7 +1387,7 @@ class MobAvatarManager
     B55:
         AssetBundleNames.GetVirtualLiveAvatarMapName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B71;
         AssetBundleManager.ExistsBundleFile(/* … */);
         if (w0 == 0) goto B52;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -1360,9 +1397,6 @@ class MobAvatarManager
     B58:
         UnresolvedCall();
 
-    B59:
-        UnresolvedCall();
-
     B60:
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1370,7 +1404,7 @@ class MobAvatarManager
 
     private void SetupRegionAvatarGroupList()
     {
-        // Generated implementations: 3, 128 bytes total.
+        // Generated implementations: 3, 124 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1410,12 +1444,12 @@ class MobAvatarManager
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -1477,15 +1511,15 @@ class MobAvatarManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B34:
-        if (x21 != 0) goto B38;
-        if (w9 != 0) goto B37;
+    B48:
+        if (x19 != 0) goto B38;
+        if (w9 != 0) goto B50;
         UnresolvedCall();
 
-    B37:
+    B50:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1564,7 +1598,7 @@ class MobAvatarManager
 
     private void SpawnMobAvatarStamp(MobAvatar avatar, string stampName, int balloonId)
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1601,14 +1635,14 @@ class MobAvatarManager
         if (x8 == 0) goto B24;
         if (x0 == 0) goto B24;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
         if (x25 == 0) goto B24;
         UnityEngine.Transform.set_position(/* … */);
         Core.Live.LiveAssetBundleUtility.GetStampBalloonNameFromCache(/* … */);
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
     B20:
@@ -1629,7 +1663,7 @@ class MobAvatarManager
 
     public void SpawnPenlightTalkStamp(MobAvatar avatar, int colorID)
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1666,13 +1700,13 @@ class MobAvatarManager
         if (x8 == 0) goto B24;
         if (x0 == 0) goto B24;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
         if (x24 == 0) goto B24;
         UnityEngine.Transform.set_position(/* … */);
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
     B20:
@@ -1693,7 +1727,7 @@ class MobAvatarManager
 
     public void StartTimelineControl(float time, float fade, MobAvatarMotionBehaviour.EventData eventData)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -1731,18 +1765,17 @@ class MobAvatarManager
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
         if (x21 == 0) goto B17;
         if (x20 == 0) goto B23;
-        Core.Streaming.MobMotion.GetMotion(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
-        _ = Timeline.Streaming.MobAvatarMotionBehaviour.EventData.duration;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
-        if (x0 == 0) goto B23;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
-        if (x0 != 0) goto B22;
-        goto B23;
+    B26:
+        // cmp w22, #4
+        if (ArmCondition.HI) goto B32;
+        goto B33;
 
     B17:
         if (w8 != 0) goto B19;
@@ -1752,14 +1785,42 @@ class MobAvatarManager
         Core.Streaming.MobAvatarManager.MobAvatarStateChange.GetMobAvatarStateChange(/* … */);
         if (x0 == 0) goto B23;
         if (x20 == 0) goto B23;
-        Core.Streaming.MobMotion.GetMotion(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B30:
+        // cmp w22, #4
+        if (ArmCondition.HI) goto B35;
+        goto B36;
+
+    B32:
+
+    B33:
         UnresolvedCall();
         _ = Timeline.Streaming.MobAvatarMotionBehaviour.EventData.duration;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B14:
+        if (x0 == 0) goto B23;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
         if (x0 == 0) goto B23;
 
     B22:
         UnresolvedCall();
         return;
+
+    B35:
+
+    B36:
+        UnresolvedCall();
+        _ = Timeline.Streaming.MobAvatarMotionBehaviour.EventData.duration;
+        if (x0 != 0) goto B22;
 
     B23:
         UnresolvedCall();
@@ -1767,7 +1828,7 @@ class MobAvatarManager
 
     public void StopTimelineControl()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -1833,7 +1894,7 @@ class MobAvatarManager
 
     public void UpdateCheerVolume(float volume)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -1899,7 +1960,7 @@ class MobAvatarManager
 
     public void UpdateGayaVolume(float volume)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -1992,12 +2053,12 @@ class MobAvatarManager
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B66;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B80:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -2030,12 +2091,12 @@ class MobAvatarManager
     B22:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B81:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -2057,12 +2118,12 @@ class MobAvatarManager
     B33:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B66;
-        if ((w9 & (1UL << 0)) != 0) goto B37;
+        if ((w9 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B38;
         goto B39;
 
-    B37:
+    B82:
         if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B38:
@@ -2118,12 +2179,12 @@ class MobAvatarManager
     B58:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B66;
-        if ((w9 & (1UL << 0)) != 0) goto B62;
+        if ((w9 & (1UL << 0)) != 0) goto B83;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B63;
         goto B64;
 
-    B62:
+    B83:
         if ((w9 & (1UL << 0)) != 0) goto B64;
 
     B63:

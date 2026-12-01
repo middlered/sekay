@@ -10,18 +10,18 @@ class RankLiveResultTop
 
     public UniTask PlayEndAnimation(CancellationToken token)
     {
-        // Async MoveNext: 608 bytes, 27 blocks, 11 conditional branches.
+        // Async MoveNext: 600 bytes, 27 blocks, 10 conditional branches.
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
         // Async call: DG.Tweening.TweenCallback..ctor x1
         // Async call: DG.Tweening.TweenSettingsExtensions.OnComplete<object> x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 3, 660 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 652 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -32,15 +32,15 @@ class RankLiveResultTop
 
     public UniTask PlayStartAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1044 bytes, 61 blocks, 28 conditional branches.
+        // Async MoveNext: 1000 bytes, 58 blocks, 25 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1056 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1012 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

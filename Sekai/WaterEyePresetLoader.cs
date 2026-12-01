@@ -5,7 +5,7 @@ class WaterEyePresetLoader
 {
     public static void LoadPresetTable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15,45 +15,46 @@ class WaterEyePresetLoader
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B29:
+        if ((w8 & (1UL << 0)) == 0) goto B35;
         if (w8 == 0) goto B13;
+
+    B5:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B36;
 
-    B6:
-        if (w8 != 0) goto B8;
+    B31:
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B8:
+    B32:
         AssetBundleNames.GetLiveCharacterWaterEyePresetTableName(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B10:
+    B33:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B16;
+        goto B38;
 
-    B12:
-        TailCall(Sekai.Core.Live.WaterEyePresetSettings.Setup);
+    B35:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
 
     B13:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B31;
 
-    B14:
+    B36:
         return;
 
     B15:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B38;
 
     B16:
         System.String.Concat(/* … */);
@@ -70,11 +71,13 @@ class WaterEyePresetLoader
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B23:
+    B37:
         CP.LogUtility.LogError(/* … */);
+
+    B38:
         TailCall(Sekai.Core.Live.WaterEyePresetSettings.Setup);
 
     B24:

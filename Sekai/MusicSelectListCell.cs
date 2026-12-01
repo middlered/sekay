@@ -179,11 +179,11 @@ class MusicSelectListCell
 
     public virtual void Setup(MusicViewDataBase data, MusicDifficulty difficulty, MusicSelect.CellViewMode cellViewMode = (MusicSelect.CellViewMode)0, bool isCheck = false, bool isOpenTournament = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnresolvedCall();
         if (x0 == 0) goto B9;
         UnresolvedCall();
@@ -285,10 +285,10 @@ class MusicSelectListCell
 
     public bool get_EnableSelfButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -314,10 +314,10 @@ class MusicSelectListCell
 
     public bool get_VisibleUnderLine()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

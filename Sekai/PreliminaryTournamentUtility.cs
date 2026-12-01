@@ -45,26 +45,26 @@ class PreliminaryTournamentUtility
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x19 == 0) goto B9;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B14;
 
-    B5:
-        if (x20 == 0) goto B9;
+    B11:
+        if (x0 == 0) goto B9;
 
-    B6:
+    B12:
         UserDataManager.AddTemporaryCache(/* … */);
         return Result();
 
-    B7:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B11;
 
-    B8:
+    B14:
         UnresolvedCall();
-        if (x20 != 0) goto B6;
+        if (x21 != 0) goto B12;
 
     B9:
         UnresolvedCall();
@@ -72,7 +72,7 @@ class PreliminaryTournamentUtility
 
     public static UserPreliminaryTournamentLiveResult GetCurrentPreliminaryTournamentResult(int musicId)
     {
-        // Generated implementations: 2, 88 bytes total.
+        // Generated implementations: 2, 84 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -156,15 +156,15 @@ class PreliminaryTournamentUtility
 
     B2:
         PreliminaryTournamentUtility.LoadPreliminaryTournamentTemporaryData(/* … */);
-        if (x0 == 0) goto B7;
+        if (x0 == 0) goto B10;
         if (x0 == 0) goto B8;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B10;
         if (x0 == 0) goto B8;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // cmp w8, #0
+        return Result();
 
-    B7:
+    B10:
         return Result();
 
     B8:
@@ -173,7 +173,7 @@ class PreliminaryTournamentUtility
 
     public static UserPreliminaryTournamentLiveResult GetPreliminaryTournamentResult(int preleminaryTournamentId, int musicId)
     {
-        // Generated implementations: 4, 176 bytes total.
+        // Generated implementations: 4, 168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -313,12 +313,12 @@ class PreliminaryTournamentUtility
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B63:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -344,12 +344,12 @@ class PreliminaryTournamentUtility
     B18:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B64:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -515,46 +515,53 @@ class PreliminaryTournamentUtility
 
     public static PreliminaryTournamentData LoadPreliminaryTournamentTemporaryData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w9 == 0) goto B12;
 
-    B4:
-        if (x19 == 0) goto B6;
+    B9:
+        if (x0 == 0) goto B3;
+
+    B10:
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
 
-    B6:
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B9;
+
+    B12:
+        UnresolvedCall();
+        if (x20 != 0) goto B10;
+
+    B3:
         UnresolvedCall();
     }
 
     public static void SavePreliminaryTournamentTemporaryData(PreliminaryTournamentData data)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B11;
 
-    B2:
-        if (x20 == 0) goto B6;
+    B8:
+        if (x0 == 0) goto B6;
 
-    B3:
+    B9:
         TailCall(Sekai.UserDataManager.AddTemporaryCache);
 
-    B4:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B8;
 
-    B5:
+    B11:
         UnresolvedCall();
-        if (x20 != 0) goto B3;
+        if (x21 != 0) goto B9;
 
     B6:
         UnresolvedCall();
@@ -562,13 +569,13 @@ class PreliminaryTournamentUtility
 
     public static void SetCurrentTournamentModeEnable(int musicId, bool enable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         PreliminaryTournamentUtility.LoadPreliminaryTournamentTemporaryData(/* … */);
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B17;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         MasterDataManager.GetActivePreliminaryTournament(/* … */);
@@ -576,31 +583,31 @@ class PreliminaryTournamentUtility
         PreliminaryTournamentUtility.CreateData(/* … */);
         if (x0 == 0) goto B14;
 
-    B6:
+    B17:
         if (x0 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B22;
 
-    B9:
-        if (x20 == 0) goto B14;
+    B19:
+        if (x0 == 0) goto B14;
 
-    B10:
+    B20:
         UserDataManager.AddTemporaryCache(/* … */);
 
     B11:
         return;
 
-    B12:
+    B21:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B19;
 
-    B13:
+    B22:
         UnresolvedCall();
-        if (x20 != 0) goto B10;
+        if (x21 != 0) goto B20;
 
     B14:
         UnresolvedCall();
@@ -624,7 +631,7 @@ class PreliminaryTournamentUtility
 
     private static List<int> get_SpecifiedMusicDifficultyIds()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -642,7 +649,7 @@ class PreliminaryTournamentUtility
         UnresolvedCall();
 
     B5:
-        if (x20 != 0) goto B9;
+        if (x20 != 0) goto B11;
         if (w9 != 0) goto B8;
         UnresolvedCall();
 
@@ -651,7 +658,7 @@ class PreliminaryTournamentUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B9:
+    B11:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();

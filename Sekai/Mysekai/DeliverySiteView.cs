@@ -85,7 +85,7 @@ class DeliverySiteView
 
     public void Initialize()
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -166,13 +166,11 @@ class DeliverySiteView
 
     public void RemoveDropItemView(MysekaiUniqueID uniqueId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B16;
         Mysekai.DeliverySiteView.GetDropItemView(/* … */);
         if (w8 == 0) goto B8;
+
+    B3:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B9;
 
@@ -181,8 +179,14 @@ class DeliverySiteView
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
         if (x20 == 0) goto B11;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B17;
         TailCall(UnityEngine.Object.Destroy);
+
+    B16:
+        UnresolvedCall();
+        UnresolvedCall();
+        Mysekai.DeliverySiteView.GetDropItemView(/* … */);
+        if (w8 != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -192,7 +196,7 @@ class DeliverySiteView
     B9:
         return;
 
-    B10:
+    B17:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 

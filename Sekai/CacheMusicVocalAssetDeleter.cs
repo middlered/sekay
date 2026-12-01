@@ -21,7 +21,7 @@ class CacheMusicVocalAssetDeleter
 
     private IReadOnlyDictionary<int, string> CreateAllMusicVocalAssetBundleNames()
     {
-        // Generated implementations: 2, 152 bytes total.
+        // Generated implementations: 2, 148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -44,9 +44,15 @@ class CacheMusicVocalAssetDeleter
     B6:
         if (w8 == 0) goto B13;
 
-    B7:
-        if (x21 != 0) goto B17;
-        goto B14;
+    B21:
+        if (x21 == 0) goto B14;
+
+    B22:
+        System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B19;
+
+    B23:
+        return Result();
 
     B9:
         UnresolvedCall();
@@ -60,25 +66,22 @@ class CacheMusicVocalAssetDeleter
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B21;
 
     B13:
         UnresolvedCall();
-        if (x21 != 0) goto B17;
+        if (x21 != 0) goto B22;
 
     B14:
-        if (w9 != 0) goto B16;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B16:
+    B24:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B17:
         System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B19;
-        return Result();
+        if (x0 != 0) goto B23;
 
     B19:
         UnresolvedCall();
@@ -91,7 +94,7 @@ class CacheMusicVocalAssetDeleter
 
     private int[] CreateCacheTargetMusicVocalIds()
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -130,20 +133,20 @@ class CacheMusicVocalAssetDeleter
         TailCall(Unresolved);
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B15:
-        if (x20 != 0) goto B19;
-        if (w9 != 0) goto B18;
+    B43:
+        if (x1 != 0) goto B45;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B18:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
+    B45:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         goto B37;
 
@@ -163,10 +166,10 @@ class CacheMusicVocalAssetDeleter
         UnresolvedCall();
 
     B25:
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B47;
         UnresolvedCall();
 
-    B27:
+    B47:
         CP.LogUtility.LogError(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
@@ -175,24 +178,24 @@ class CacheMusicVocalAssetDeleter
 
     B29:
         CallIndirect(x8);
-        if (w8 == 0) goto B32;
-        if (x21 != 0) goto B36;
+        if (w8 == 0) goto B49;
+        if (x1 != 0) goto B51;
         goto B33;
 
-    B32:
+    B49:
         UnresolvedCall();
-        if (x21 != 0) goto B36;
+        if (x1 != 0) goto B51;
 
     B33:
-        if (w9 != 0) goto B35;
+        if (w9 != 0) goto B50;
         UnresolvedCall();
 
-    B35:
+    B50:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B36:
+    B51:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Take<__Il2CppFullySharedGenericType>(/* … */);
 
@@ -236,14 +239,14 @@ class CacheMusicVocalAssetDeleter
         // cmp w8, #1
         if (x19 == 0) goto B27;
         if (ArmCondition.LT) goto B28;
-        goto B7;
+        goto B32;
 
     B6:
         CP.LogUtility.LogError(/* … */);
         // cmp x24, x8
         if (ArmCondition.GE) goto B28;
 
-    B7:
+    B32:
         if (x9 == 0) goto B11;
 
     B9:
@@ -254,20 +257,20 @@ class CacheMusicVocalAssetDeleter
     B11:
         UnresolvedCall();
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
+        if ((w0 & (1UL << 0)) == 0) goto B33;
 
     B12:
         if (x20 == 0) goto B30;
         UnresolvedCall();
         // cmp x24, x8
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B32;
         goto B28;
 
     B15:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) != 0) goto B12;
 
-    B16:
+    B33:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B22;
@@ -374,10 +377,10 @@ class CacheMusicVocalAssetDeleter
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B22:
+    B30:
         CP.LogUtility.LogError(/* … */);
         UnresolvedCall();
         return Result();
@@ -405,7 +408,7 @@ class CacheMusicVocalAssetDeleter
 
     private MasterMusicVocal[] CreateSortedCachedMusicVocals(Dictionary<int, MasterMusicVocal> assetBundleExistsMusicVocals)
     {
-        // Generated implementations: 3, 688 bytes total.
+        // Generated implementations: 3, 676 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -466,17 +469,17 @@ class CacheMusicVocalAssetDeleter
 
     public UniTask DeleteExtraMusicVocalAssetBundle(CancellationToken cancellationToken, Action<int> onProgressedAssetBundleDelete)
     {
-        // Async MoveNext: 1296 bytes, 88 blocks, 37 conditional branches.
+        // Async MoveNext: 1276 bytes, 86 blocks, 35 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.AssetBundleManager.DeleteBundle x1
         // Async call: Sekai.AssetBundleManager.ExistsBundleFile x1
         // Async call: Sekai.AssetBundleNames.GetLiveMusicName x1
-        // Generated implementations: 2, 1308 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1288 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -544,7 +547,7 @@ class CacheMusicVocalAssetDeleter
 
     public void UpdateCachedMusicVocalAssets()
     {
-        // Generated implementations: 3, 448 bytes total.
+        // Generated implementations: 3, 444 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

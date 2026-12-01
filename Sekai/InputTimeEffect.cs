@@ -60,28 +60,23 @@ class InputTimeEffect
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B33;
         UnityEngine.Transform.SetAsLastSibling(/* … */);
-        if (w8 == 0) goto B20;
+        if (w8 != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
         Live.LiveConfig.GetPreviewJudgeResult(/* … */);
         // cmp w8, #1
         if (ArmCondition.HI) goto B21;
-
-    B16:
         if (w8 != 0) goto B18;
         UnresolvedCall();
 
     B18:
         if (x21 == 0) goto B33;
-        goto B31;
-
-    B20:
-        UnresolvedCall();
-        Live.LiveConfig.GetPreviewJudgeResult(/* … */);
-        // cmp w8, #1
-        if (ArmCondition.LS) goto B16;
+        goto B43;
 
     B21:
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B27;
+        if (ArmCondition.EQ) goto B41;
         // cmp w8, #1
         if (ArmCondition.NE) goto B32;
         if (w8 != 0) goto B25;
@@ -89,16 +84,16 @@ class InputTimeEffect
 
     B25:
         if (x21 == 0) goto B33;
-        goto B31;
+        goto B43;
 
-    B27:
+    B41:
         if (w8 != 0) goto B29;
         UnresolvedCall();
 
     B29:
         if (x21 == 0) goto B33;
 
-    B31:
+    B43:
         CallIndirect(x9);
 
     B32:

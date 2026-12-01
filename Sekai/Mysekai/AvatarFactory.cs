@@ -21,14 +21,14 @@ class AvatarFactory
 
     public static UniTask CreatePlayerAvatar(bool isSolo, MysekaiAudienceAvatarInfo audienceAvatarInfo, Transform parent, PlayerAvatarView playerView, CancellationToken ct)
     {
-        // Async MoveNext: 1032 bytes, 61 blocks, 27 conditional branches.
+        // Async MoveNext: 988 bytes, 58 blocks, 24 conditional branches.
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter..ctor x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.SetUp x1
-        // Generated implementations: 2, 1044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1000 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -34,18 +34,18 @@ class ScreenLayerMultiRoomSelectBase
 
     B6:
         UnresolvedCall();
-        if (w20 == 0) goto B11;
-        if (w8 != 0) goto B9;
+        if (w20 == 0) goto B16;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B12;
+        if (x21 == 0) goto B12;
         TailCall(Unresolved);
 
-    B11:
+    B16:
         return;
 
     B12:
@@ -83,11 +83,19 @@ class ScreenLayerMultiRoomSelectBase
 
     protected void CreateCustomRoom()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         Multiplay.MultiLiveUtility.IsPenalty(/* … */);
         if (w0 == 0) goto B11;
-
-    B2:
         if (x8 == 0) goto B12;
         if ((w8 & (1UL << 0)) == 0) goto B13;
 
@@ -104,18 +112,6 @@ class ScreenLayerMultiRoomSelectBase
 
     B9:
         TailCall(CP.LogUtility.LogError);
-
-    B10:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Multiplay.MultiLiveUtility.IsPenalty(/* … */);
-        if (w0 != 0) goto B2;
 
     B11:
         UnresolvedCall();
@@ -175,7 +171,7 @@ class ScreenLayerMultiRoomSelectBase
 
     protected void CreatePrivateRoom(MasterMultiLiveLobby lobby, LiveRuleType liveRuleType, Action onClickCreateCallback, Action onJoinRoomCallback, Action<ErrorReason> onFailCreateCallback)
     {
-        // Generated implementations: 4, 564 bytes total.
+        // Generated implementations: 4, 556 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -447,7 +443,7 @@ class ScreenLayerMultiRoomSelectBase
         if (x0 == 0) goto B11;
         // cmp w19, #2
         RoomIdJoinContent.SetActive(/* … */);
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B14;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
 
@@ -456,7 +452,7 @@ class ScreenLayerMultiRoomSelectBase
         // cmp w19, #3
         TailCall(Sekai.CustomRoomCreateContent.SetActive);
 
-    B9:
+    B14:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
@@ -500,27 +496,31 @@ class ScreenLayerMultiRoomSelectBase
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
 
-    B7:
+    B17:
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B14;
-        if (w8 != 0) goto B10;
+        if (w0 == 0) goto B21;
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B10:
+    B19:
         DeckUtility.GetMainDeckTotalPower(/* … */);
+        if (x20 == 0) goto B16;
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
+        _ = TotalPowerDataModel.TotalPower;
         if (x19 == 0) goto B16;
         TailCall(Sekai.ConnectingSubWindowDialog.Setup);
 
     B12:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B7;
+        if (w0 != 0) goto B17;
 
     B13:
         return;
 
-    B14:
-        if (x19 == 0) goto B16;
+    B21:
+        if (x0 == 0) goto B16;
         TailCall(Sekai.ConnectingSubWindowDialog.Setup);
 
     B16:

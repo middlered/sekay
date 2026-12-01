@@ -5,10 +5,10 @@ class LiveMultiLiveController
 {
     public LiveMultiLiveController()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.CheerfulCarnival.MultiplayControllerBase<object>..ctor);
     }
 
@@ -36,7 +36,7 @@ class LiveMultiLiveController
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B6;
 
-    B3:
+    B14:
         TailCall(Unresolved);
 
     B4:
@@ -47,27 +47,28 @@ class LiveMultiLiveController
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B14;
 
     B6:
-        if (x19 == 0) goto B9;
-        // cmp w11, w10
-        if (ArmCondition.HS) goto B10;
-        goto B11;
-
-    B9:
-        TailCall(Unresolved);
-
-    B10:
-        // cmp x9, x8
-
-    B11:
-        // cmp w11, w10
-        if (ArmCondition.HS) goto B13;
-        TailCall(Unresolved);
+        if (x19 == 0) goto B17;
+        // cmp w11, w9
+        if (ArmCondition.HS) goto B18;
+        // cmp w11, w9
+        if (ArmCondition.LO) goto B12;
 
     B13:
         // cmp x9, x8
+        TailCall(Unresolved);
+
+    B17:
+        TailCall(Unresolved);
+
+    B18:
+        // cmp x10, x8
+        // cmp w11, w9
+        if (ArmCondition.HS) goto B13;
+
+    B12:
         TailCall(Unresolved);
     }
 
@@ -113,7 +114,14 @@ class LiveMultiLiveController
         if (x20 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoom>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<MultiLive.MultiLiveInGameAdapter>(/* … */);
+        UnresolvedCall();
+        CallConstructor<MultiLive.MultiLiveRoomBase>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B11;
         TailCall(CP.Realtime.MultiplayCore<object>.TakeOverRoomModule);

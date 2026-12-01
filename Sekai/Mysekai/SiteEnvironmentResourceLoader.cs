@@ -70,7 +70,7 @@ class SiteEnvironmentResourceLoader
         if (x24 == 0) goto B83;
         RampTextureGenerator.RampTexture.GetSkyBottomColor(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B23;
-        goto B24;
+        goto B84;
 
     B21:
         UnresolvedCall();
@@ -78,12 +78,12 @@ class SiteEnvironmentResourceLoader
         if (w0 != 0) goto B18;
 
     B22:
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B84;
 
     B23:
         UnresolvedCall();
 
-    B24:
+    B84:
         if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
@@ -101,33 +101,40 @@ class SiteEnvironmentResourceLoader
         if ((w8 & (1UL << 0)) == 0) goto B54;
 
     B29:
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B85;
 
     B30:
         UnresolvedCall();
         UnresolvedCall();
 
-    B31:
+    B85:
         System.String.Concat(/* … */);
         System.String.Concat(/* … */);
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 != 0) goto B33;
+        if (w8 != 0) goto B86;
         UnresolvedCall();
 
-    B33:
+    B86:
         UnityEngine.Object.op_Equality(/* … */);
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B45;
-        if ((w8 & (1UL << 0)) == 0) goto B48;
+        if (w0 == 0) goto B89;
+        UnityEngine.Resources.Load<object>(/* … */);
+        if (w8 != 0) goto B88;
+        UnresolvedCall();
 
-    B35:
-        if ((w8 & (1UL << 0)) != 0) goto B37;
+    B88:
+        UnityEngine.Object.op_Equality(/* … */);
 
-    B36:
+    B89:
+        if ((w8 & (1UL << 0)) != 0) goto B91;
+        UnresolvedCall();
+
+    B91:
+        if ((w8 & (1UL << 0)) != 0) goto B92;
         UnresolvedCall();
         UnresolvedCall();
 
-    B37:
+    B92:
         System.String.Concat(/* … */);
         System.String.Concat(/* … */);
         Mysekai.SiteEnvironmentResourceLoader.ResourcePath.GetEnvironmentSkyEffectPath(/* … */);
@@ -156,20 +163,6 @@ class SiteEnvironmentResourceLoader
         if (w0 != 0) goto B63;
         goto B66;
 
-    B45:
-        UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 != 0) goto B47;
-        UnresolvedCall();
-
-    B47:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B35;
-
-    B48:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B36;
-        goto B37;
-
     B50:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
@@ -187,7 +180,7 @@ class SiteEnvironmentResourceLoader
     B54:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B30;
-        goto B31;
+        goto B85;
 
     B56:
         UnresolvedCall();
@@ -224,10 +217,10 @@ class SiteEnvironmentResourceLoader
     B66:
         Mysekai.SiteEnvironmentResourceLoader.ResourcePath.GetEnvironmentUniqueEffectPath(/* … */);
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 != 0) goto B68;
+        if (w8 != 0) goto B93;
         UnresolvedCall();
 
-    B68:
+    B93:
         UnityEngine.Object.op_Equality(/* … */);
         UnresolvedCall();
         UnresolvedCall();

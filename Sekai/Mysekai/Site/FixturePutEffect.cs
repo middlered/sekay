@@ -124,11 +124,11 @@ class FixturePutEffect
         if (x0 == 0) goto B9;
         UnityEngine.Transform.set_position(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B6:
-        if (x22 == 0) goto B9;
+    B12:
+        if (x0 == 0) goto B9;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B9;
@@ -141,7 +141,7 @@ class FixturePutEffect
 
     private UniTask SetupPutEffect()
     {
-        // Async MoveNext: 2252 bytes, 121 blocks, 45 conditional branches.
+        // Async MoveNext: 2244 bytes, 120 blocks, 44 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AssetBundleNames.GetMysekaiPutFixtureEffect x1
         // Async call: Sekai.AssetBundleUtility.LoadOrDownload_Old x1
@@ -154,11 +154,11 @@ class FixturePutEffect
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.Instantiate<object> x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 2372 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2364 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -168,17 +168,17 @@ class FixturePutEffect
 
     public UniTask ShowFieldPutEffect(Vector3Int gridSize, Vector3 position, int putSoundId, bool clone = false)
     {
-        // Async MoveNext: 1544 bytes, 88 blocks, 37 conditional branches.
+        // Async MoveNext: 1504 bytes, 85 blocks, 34 conditional branches.
         // Async call: Sekai.Mysekai.Site.FixturePutEffect.PlayPutSound x1
         // Async call: Sekai.Mysekai.Site.FixturePutEffect.SetEffect x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.Destroy x1
         // Async call: UnityEngine.Object.Instantiate<object> x1
-        // Generated implementations: 2, 1556 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1516 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -188,15 +188,15 @@ class FixturePutEffect
 
     public UniTask ShowWallPutEffect(Vector3Int gridSize, Vector3 position, Direction direction, int putSoundId)
     {
-        // Async MoveNext: 1536 bytes, 85 blocks, 32 conditional branches.
+        // Async MoveNext: 1500 bytes, 85 blocks, 33 conditional branches.
         // Async call: Sekai.Mysekai.Site.FixturePutEffect.PlayPutSound x1
         // Async call: Sekai.Mysekai.Site.FixturePutEffect.SetEffect x1
         // Async call: UnityEngine.Quaternion.Internal_FromEulerRad x4
-        // Generated implementations: 2, 1548 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1512 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

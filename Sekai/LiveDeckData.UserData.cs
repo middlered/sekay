@@ -12,58 +12,85 @@ class LiveDeckData.UserData
     B2:
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B28;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B5:
+    B30:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-
-    B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        UnresolvedCall();
-        if (w8 == 0) goto B11;
-        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        goto B33;
 
     B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+
+    B12:
         UnresolvedCall();
 
-    B13:
+    B33:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        goto B36;
 
     B15:
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+
+    B16:
         UnresolvedCall();
 
-    B17:
+    B36:
         UnresolvedCall();
-        if (w8 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        goto B39;
 
     B19:
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
+
+    B20:
         UnresolvedCall();
 
-    B21:
+    B39:
         UnresolvedCall();
-        if (w8 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        goto B42;
 
     B23:
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
+
+    B24:
         UnresolvedCall();
 
-    B25:
+    B42:
         UnresolvedCall();
-        if (w8 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B45;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if ((w8 & (1UL << 0)) == 0) goto B46;
+        goto B47;
+
+    B45:
+        if ((w8 & (1UL << 0)) != 0) goto B47;
+
+    B46:
+        UnresolvedCall();
+
+    B47:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        return Result();
 
     B27:
         return Result();

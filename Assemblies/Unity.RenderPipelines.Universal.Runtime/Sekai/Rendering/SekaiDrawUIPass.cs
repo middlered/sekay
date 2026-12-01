@@ -64,46 +64,36 @@ class SekaiDrawUIPass
     B4:
         UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
         CallConstructor<UnityEngine.Rendering.ProfilingScope>(/* … */);
-        if (w8 == 0) goto B12;
-        if (w8 == 0) goto B13;
+        if (w8 == 0) goto B54;
+        if ((w8 & (1UL << 0)) == 0) goto B55;
+        goto B6;
+
+    B54:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+
+    B55:
+        UnresolvedCall();
 
     B6:
-        if (x21 == 0) goto B14;
-
-    B7:
+        if (x21 == 0) goto B58;
         UnityEngine.Rendering.CommandBuffer.SetGlobalVector(/* … */);
         UnityEngine.Rendering.Universal.CameraData.IsCameraProjectionMatrixFlipped(/* … */);
         // cmp w0, #0
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B56;
         UnresolvedCall();
 
-    B9:
+    B56:
         UnityEngine.Rendering.CommandBuffer.SetGlobalVector(/* … */);
-        if (w8 == 0) goto B15;
-        if (w8 != 0) goto B20;
-        goto B19;
-
-    B12:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B13:
-        UnresolvedCall();
-        if (x21 != 0) goto B7;
-
-    B14:
-        UnresolvedCall();
-        goto B47;
-
-    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
         if (x8 == 0) goto B34;
-        if (w8 != 0) goto B20;
 
-    B19:
+    B10:
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
     B20:
@@ -139,6 +129,10 @@ class SekaiDrawUIPass
         // cmp x9, x8
         if (ArmCondition.NE) goto B33;
         return;
+
+    B58:
+        UnresolvedCall();
+        goto B47;
 
     B32:
         UnresolvedCall();

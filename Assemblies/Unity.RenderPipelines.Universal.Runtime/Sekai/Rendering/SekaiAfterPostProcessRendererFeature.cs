@@ -75,10 +75,10 @@ class SekaiAfterPostProcessRendererFeature
 
     private void EnqueuePasses<T>(T renderer)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -90,14 +90,14 @@ class SekaiAfterPostProcessRendererFeature
     B2:
         if (x19 == 0) goto B4;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B10;
 
     B4:
         return;
 
-    B5:
+    B10:
         _ = UnityEngine.Rendering.Universal.ScriptableRenderer.cameraDepthTargetHandle;
-        if (x22 == 0) goto B4;
+        if (x21 == 0) goto B4;
         if (x0 == 0) goto B4;
         if (x20 == 0) goto B9;
         UnresolvedCall();

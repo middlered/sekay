@@ -20,10 +20,10 @@ class AutoLiveItemCell
     B3:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
@@ -45,10 +45,10 @@ class AutoLiveItemCell
 
     public void OnClickCell()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -149,10 +149,10 @@ class AutoLiveItemCell
 
     public bool get_IsCheck()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -168,10 +168,10 @@ class AutoLiveItemCell
 
     public void set_IsCheck(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCheckBox.set_Check);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

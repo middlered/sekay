@@ -41,12 +41,12 @@ class PresentView
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B9;
+        if (x20 == 0) goto B18;
         // cmp w10, w9
         if (ArmCondition.LO) goto B14;
         // cmp x8, x1
         if (ArmCondition.NE) goto B14;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         if (w19 == 0) goto B11;
 
     B7:
@@ -55,8 +55,8 @@ class PresentView
         UI.PresentCell.Setup(/* … */);
         return;
 
-    B9:
-        if (w8 == 0) goto B13;
+    B18:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         if (w19 != 0) goto B13;
 
     B11:
@@ -171,7 +171,7 @@ class PresentView
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -184,7 +184,7 @@ class PresentView
 
     public override void Show(UserPresent userPresent, Action<string, int> onClickReceive)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -228,7 +228,8 @@ class PresentView
         if (x0 == 0) goto B33;
         MasterDataManager.GetMasterAdReward(/* … */);
         UnresolvedCall();
-        if (w25 == 0) goto B12;
+        // cmp w25, #1
+        if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B33;
         UnresolvedCall();
 
@@ -283,8 +284,7 @@ class PresentView
         // cmp w20, #0
         PresentView.SetAllReceiveButton(/* … */);
         if (x0 == 0) goto B33;
-        // cmp w25, #0
-        // ccmp w20, #1, #0, eq
+        // cmp w20, #1
         UI.CustomTextMesh.SetActive(/* … */);
         return;
 

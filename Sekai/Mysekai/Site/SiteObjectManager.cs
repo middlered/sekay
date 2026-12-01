@@ -5,10 +5,10 @@ class SiteObjectManager
 {
     public SiteObjectManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiSingletonMonoBehaviour<object>..ctor);
     }
 
@@ -19,18 +19,20 @@ class SiteObjectManager
 
     B2:
         if (x19 == 0) goto B39;
-        if (w8 == 0) goto B27;
-        if (w8 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
         if (x8 == 0) goto B39;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         // fcmp s0, s1
         if (ArmCondition.MI) goto B10;
 
     B8:
         _ = Mysekai.Site.SiteManager.Instance;
         if (x0 == 0) goto B39;
-        // cmp w21, #0
-        // ccmp w8, #0, #4, eq
+        // cmp w8, #0
         // fcmp s9, s10
         // ccmp w8, #0, #4, mi
         if (ArmCondition.NE) goto B19;
@@ -40,17 +42,17 @@ class SiteObjectManager
         UnresolvedCall();
 
     B12:
-        if (w8 == 0) goto B38;
+        if (w8 == 0) goto B48;
         if (x20 == 0) goto B39;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B38;
+        if (ArmCondition.LT) goto B48;
 
     B16:
         if (x0 == 0) goto B39;
         UnityEngine.Material.EnableKeyword(/* … */);
         // cmp x21, x8
         if (ArmCondition.LT) goto B16;
-        goto B38;
+        goto B48;
 
     B19:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -77,14 +79,14 @@ class SiteObjectManager
         if (x8 == 0) goto B39;
         // fcmp s0, s1
         // fcmp s0, #0.0
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B32:
-        if (w8 != 0) goto B38;
+    B45:
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         if (x20 == 0) goto B39;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B38;
+        if (ArmCondition.LT) goto B48;
 
     B36:
         if (x0 == 0) goto B39;
@@ -92,7 +94,7 @@ class SiteObjectManager
         // cmp x21, x8
         if (ArmCondition.LT) goto B36;
 
-    B38:
+    B48:
         TailCall(Sekai.Mysekai.Site.SiteObjectView.SetDitherAlpha);
 
     B39:
@@ -106,7 +108,8 @@ class SiteObjectManager
 
     private bool IsDitherActive(SiteObjectView siteObjectView, float siteObjectDepth, float avatarDepth, bool isIntersect)
     {
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x1 == 0) goto B7;
         // fcmp s0, s1
         if (ArmCondition.PL) goto B4;
@@ -188,14 +191,14 @@ class SiteObjectManager
 
     public void SetIsNeedLowHeightDither(MasterMysekaiCutScene masterCutScene)
     {
-        if (x1 == 0) goto B3;
-        if (x0 == 0) goto B4;
+        if (x1 == 0) goto B6;
+        if (x0 == 0) goto B7;
         // tst w8, #0xfffffffd
 
-    B3:
+    B6:
         return;
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 
@@ -211,22 +214,23 @@ class SiteObjectManager
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B10;
-        if (x0 == 0) goto B10;
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B8;
         UnresolvedCall();
         Mysekai.MysekaiGraphicsConfigLoader.LoadFromResource(/* … */);
-        if (x20 == 0) goto B10;
+        if (x20 == 0) goto B8;
         UnresolvedCall();
-        if (x8 == 0) goto B10;
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
+        if (x8 == 0) goto B8;
+        if (w9 == 0) goto B13;
         TailCall(UnityEngine.Object.op_Inequality);
 
-    B10:
+    B13:
+        UnresolvedCall();
+        TailCall(UnityEngine.Object.op_Inequality);
+
+    B8:
         UnresolvedCall();
     }
 
@@ -246,12 +250,12 @@ class SiteObjectManager
     B5:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -261,7 +265,7 @@ class SiteObjectManager
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B21;
-        if (w9 != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
         if (x19 == 0) goto B21;
         // cmp w8, #1
         if (ArmCondition.LT) goto B5;
@@ -319,7 +323,7 @@ class SiteObjectManager
 
     private void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B176;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -330,14 +334,14 @@ class SiteObjectManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B8;
+    B176:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B153;
-        if (x9 == 0) goto B33;
-        if (w8 == 0) goto B34;
+        if (x8 == 0) goto B182;
+        if (w9 == 0) goto B183;
 
-    B6:
+    B179:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B35;
         goto B110;
@@ -350,12 +354,12 @@ class SiteObjectManager
     B11:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B109;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B180;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B180:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -364,14 +368,14 @@ class SiteObjectManager
     B17:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B58;
-        if (w8 != 0) goto B24;
-        if (x25 == 0) goto B58;
+        if (x20 == 0) goto B214;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if (x25 == 0) goto B214;
         // cmp w8, #1
         if (ArmCondition.LT) goto B24;
 
     B22:
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B214;
         UnityEngine.Renderer.set_enabled(/* … */);
         // cmp x26, x8
         if (ArmCondition.LT) goto B22;
@@ -382,21 +386,21 @@ class SiteObjectManager
 
     B26:
         if (w8 == 0) goto B11;
-        if (x20 == 0) goto B58;
+        if (x20 == 0) goto B214;
         // cmp w8, #1
         if (ArmCondition.LT) goto B11;
 
     B30:
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B214;
         UnityEngine.Material.EnableKeyword(/* … */);
         // cmp x25, x8
         if (ArmCondition.LT) goto B30;
         goto B11;
 
-    B33:
-        if (w8 != 0) goto B6;
+    B182:
+        if (w9 != 0) goto B179;
 
-    B34:
+    B183:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B110;
@@ -407,105 +411,13 @@ class SiteObjectManager
         if (x8 == 0) goto B110;
         if (x0 == 0) goto B153;
         Mysekai.Site.SiteObjectDitherCalculation.OnUpdate(/* … */);
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B165;
-        TailJumpIndirect(x10);
-        if (x8 == 0) goto B153;
-        if (x0 == 0) goto B153;
-        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B44;
-
-    B43:
-        Mysekai.Site.SiteObjectManager.ApplyMaterialDither(/* … */);
-
-    B44:
-        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B109;
-        if ((w9 & (1UL << 0)) != 0) goto B48;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B49;
-        goto B50;
-
-    B48:
-        if ((w9 & (1UL << 0)) != 0) goto B50;
-
-    B49:
-        UnresolvedCall();
-
-    B50:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x20 == 0) goto B59;
-        if (w8 != 0) goto B43;
-        if (x24 == 0) goto B59;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B43;
+        if (ArmCondition.GT) goto B188;
+        if (w8 == 0) goto B198;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B165;
 
-    B55:
-        if (x0 == 0) goto B59;
-        UnityEngine.Renderer.set_enabled(/* … */);
-        // cmp x25, x8
-        if (ArmCondition.LT) goto B55;
-        goto B43;
-
-    B58:
-        UnresolvedCall();
-        goto B155;
-
-    B59:
-        UnresolvedCall();
-        goto B155;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B171;
-        goto B66;
-        goto B171;
-
-    B66:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B79;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B166;
-        if (x8 == 0) goto B153;
-        if (x0 == 0) goto B153;
-        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-
-    B71:
-        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B109;
-        if ((w9 & (1UL << 0)) != 0) goto B75;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B76;
-        goto B77;
-
-    B75:
-        if ((w9 & (1UL << 0)) != 0) goto B77;
-
-    B76:
-        UnresolvedCall();
-
-    B77:
-        UnresolvedCall();
-        UnresolvedCall();
-        Mysekai.Site.SiteObjectManager.ApplyMaterialDither(/* … */);
-        goto B71;
-
-    B79:
-        UnresolvedCall();
-        goto B168;
-        goto B82;
-        goto B82;
-
-    B82:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B121;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B166;
+    B84:
         _ = ClientConfig.Mysekai.PhotoShotHideAreaTileCount;
         if (x8 == 0) goto B153;
         if (x0 == 0) goto B153;
@@ -531,12 +443,12 @@ class SiteObjectManager
     B94:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B109;
-        if ((w9 & (1UL << 0)) != 0) goto B98;
+        if ((w9 & (1UL << 0)) != 0) goto B187;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B99;
         goto B100;
 
-    B98:
+    B187:
         if ((w9 & (1UL << 0)) != 0) goto B100;
 
     B99:
@@ -560,6 +472,76 @@ class SiteObjectManager
         if (ArmCondition.LT) goto B105;
         goto B93;
 
+    B188:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B133;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B165;
+
+    B190:
+        if (x8 == 0) goto B153;
+        if (x0 == 0) goto B153;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B192:
+        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B109;
+        if ((w9 & (1UL << 0)) != 0) goto B196;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B197;
+        goto B77;
+
+    B196:
+        if ((w9 & (1UL << 0)) != 0) goto B77;
+
+    B197:
+        UnresolvedCall();
+
+    B77:
+        UnresolvedCall();
+        UnresolvedCall();
+        Mysekai.Site.SiteObjectManager.ApplyMaterialDither(/* … */);
+        goto B192;
+
+    B198:
+        if (x8 == 0) goto B153;
+        if (x0 == 0) goto B153;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B202;
+
+    B201:
+        Mysekai.Site.SiteObjectManager.ApplyMaterialDither(/* … */);
+
+    B202:
+        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B109;
+        if ((w9 & (1UL << 0)) != 0) goto B206;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B207;
+        goto B208;
+
+    B206:
+        if ((w9 & (1UL << 0)) != 0) goto B208;
+
+    B207:
+        UnresolvedCall();
+
+    B208:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B215;
+        if ((w8 & (1UL << 0)) != 0) goto B201;
+        if (x24 == 0) goto B215;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B201;
+
+    B212:
+        if (x0 == 0) goto B215;
+        UnityEngine.Renderer.set_enabled(/* … */);
+        // cmp x25, x8
+        if (ArmCondition.LT) goto B212;
+        goto B201;
+
     B108:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 != 0) goto B112;
@@ -569,6 +551,14 @@ class SiteObjectManager
 
     B110:
         return;
+
+    B214:
+        UnresolvedCall();
+        goto B155;
+
+    B215:
+        UnresolvedCall();
+        goto B155;
 
     B111:
         UnresolvedCall();
@@ -597,19 +587,34 @@ class SiteObjectManager
     B119:
         UnresolvedCall();
         goto B155;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B162;
+        goto B222;
+        goto B162;
+        goto B222;
+        goto B131;
+        goto B162;
 
-    B121:
+    B222:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B226;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B84;
+        goto B166;
+
+    B226:
         UnresolvedCall();
         goto B168;
         goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
+        goto B171;
 
     B131:
         // cmp w1, #1
@@ -618,6 +623,8 @@ class SiteObjectManager
         UnresolvedCall();
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 != 0) goto B166;
+
+    B133:
         if (x8 == 0) goto B153;
         if (x9 == 0) goto B153;
         if (x0 == 0) goto B153;
@@ -630,12 +637,12 @@ class SiteObjectManager
     B138:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B109;
-        if ((w9 & (1UL << 0)) != 0) goto B142;
+        if ((w9 & (1UL << 0)) != 0) goto B227;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B143;
         goto B144;
 
-    B142:
+    B227:
         if ((w9 & (1UL << 0)) != 0) goto B144;
 
     B143:
@@ -675,13 +682,27 @@ class SiteObjectManager
     B156:
         UnresolvedCall();
         goto B168;
-        goto B162;
-        goto B162;
-        goto B162;
-        goto B162;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
         goto B162;
 
     B162:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B231;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B190;
+        goto B166;
+
+    B231:
+        UnresolvedCall();
+        goto B168;
+        goto B233;
+
+    B233:
         // cmp w1, #1
         if (ArmCondition.NE) goto B167;
         UnresolvedCall();
@@ -707,6 +728,7 @@ class SiteObjectManager
 
     B168:
         UnresolvedCall();
+        goto B171;
         goto B171;
         goto B171;
         goto B171;
@@ -743,28 +765,28 @@ class SiteObjectManager
 
     private FieldCamera get__fieldCamera()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private MysekaiGraphicsConfig get__graphicsConfig()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private HashSet<SiteObjectView> get__siteObjectViewList()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

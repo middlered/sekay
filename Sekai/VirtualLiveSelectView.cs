@@ -10,26 +10,26 @@ class VirtualLiveSelectView
 
     public ListViewItem GetFirstItem()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.GetFirstItem);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask Initialize(PhotonCCUStatus ccuStatus, Action<VirtualLiveSelectData.Setting> clickAction, Action<VirtualLiveSelectData.Setting> infoAction, Action<VirtualLiveSelectData.Setting> createAction)
     {
-        // Async MoveNext: 1360 bytes, 76 blocks, 31 conditional branches.
+        // Async MoveNext: 1312 bytes, 73 blocks, 28 conditional branches.
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.VirtualLive.LiveSelect.Data.VirtualLiveSelectData..ctor x1
         // Async call: Sekai.VirtualLive.LiveSelect.Data.VirtualLiveSelectData.Create x1
         // Async call: Sekai.VirtualLiveSelectView.SetCellData x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 2, 1372 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1324 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -42,7 +42,7 @@ class VirtualLiveSelectView
 
     private UniTask LoadResource()
     {
-        // Async MoveNext: 3096 bytes, 160 blocks, 59 conditional branches.
+        // Async MoveNext: 3052 bytes, 157 blocks, 56 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
@@ -56,11 +56,11 @@ class VirtualLiveSelectView
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 6, 3520 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 3476 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -85,10 +85,10 @@ class VirtualLiveSelectView
         CallIndirect(x9);
         return;
 
-    B7:
+    B8:
         UnresolvedCall();
 
-    B8:
+    B7:
         UnresolvedCall();
     }
 
@@ -114,7 +114,7 @@ class VirtualLiveSelectView
 
     private void ResetListViewContentPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -127,19 +127,19 @@ class VirtualLiveSelectView
 
     private void SetCellData()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
         if (x20 != 0) goto B6;
         goto B13;
 
-    B4:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         UnresolvedCall();

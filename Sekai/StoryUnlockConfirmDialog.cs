@@ -22,14 +22,13 @@ class StoryUnlockConfirmDialog
 
     private bool CreateItems(Transform parent, UserResource resource)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B2:
+    B16:
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x0 == 0) goto B4;
         UserResourcePriceCell.Setup(/* … */);
-        // cmp w8, #0
         return Result();
 
     B4:
@@ -46,10 +45,10 @@ class StoryUnlockConfirmDialog
         if (w0 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B10:
+    B18:
         CP.LogUtility.LogException(/* … */);
         return Result();
 
@@ -134,7 +133,6 @@ class StoryUnlockConfirmDialog
         if (x0 == 0) goto B7;
         _ = UnityEngine.Component.transform;
         StoryUnlockConfirmDialog.CreateItems(/* … */);
-        // tst w24, #0xff
         // cmp x22, x8
         if (ArmCondition.LT) goto B3;
 
@@ -151,20 +149,20 @@ class StoryUnlockConfirmDialog
 
     protected override void OnClickOK()
     {
-        if (x20 == 0) goto B2;
+        if (x20 == 0) goto B5;
         StoryUnlockConfirmDialog.GetReleaseType(/* … */);
         CallIndirect(x8);
 
-    B2:
+    B5:
         TailCall(Sekai.Common2ButtonDialog.OnClickOK);
     }
 
     protected override void OnClosed()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsEpisodeCharacterGroup.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -299,7 +297,7 @@ class StoryUnlockConfirmDialog
 
     private void Setup(UserResource[] resources, MasterReleaseCondition masterReleaseCondition, EpisodeStatusReason[] episodeStatusReasons, EpisodeStatus episodeStatus)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -312,25 +310,9 @@ class StoryUnlockConfirmDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B69:
         StoryUnlockConfirmDialog.SetupPartsCell(/* … */);
-        if (x23 == 0) goto B38;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B7;
-
-    B5:
-        if (x0 == 0) goto B38;
-        _ = UnityEngine.Component.transform;
-        StoryUnlockConfirmDialog.CreateItems(/* … */);
-        // tst w27, #0xff
-        // cmp x25, x8
-        if (ArmCondition.LT) goto B5;
-
-    B7:
-        if (x0 == 0) goto B38;
-        _ = UnityEngine.Component.transform;
-        Utility.UserResourceUtility.CreateSideStoryReleaseTicketUserResource(/* … */);
-        StoryUnlockConfirmDialog.CreateItems(/* … */);
+        StoryUnlockConfirmDialog.LoadItems(/* … */);
         if (x22 == 0) goto B17;
         if (w8 == 0) goto B12;
         if (x23 != 0) goto B16;
@@ -481,7 +463,7 @@ class StoryUnlockConfirmDialog
 
     public UniTask Setup(StoryType storyType, int episodeId, string scenarioId, string scenarioBundleName, UserResource[] resources, MasterReleaseCondition masterReleaseCondition, EpisodeStatusReason[] episodeStatusReasons, EpisodeStatus episodeStatus, Action<string> onClickDecide)
     {
-        // Async MoveNext: 1036 bytes, 50 blocks, 17 conditional branches.
+        // Async MoveNext: 1016 bytes, 50 blocks, 17 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Common2ButtonDialog.Open x1
         // Async call: Sekai.ScenarioUtility.GetScenarioCharacters x1
@@ -490,10 +472,10 @@ class StoryUnlockConfirmDialog
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

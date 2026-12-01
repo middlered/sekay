@@ -10,10 +10,10 @@ class EventBreakTimeNotificationManager
 
     public static void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -23,10 +23,10 @@ class EventBreakTimeNotificationManager
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B5;
         return;
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
@@ -34,22 +34,22 @@ class EventBreakTimeNotificationManager
 
     public void ShowBorderNotification()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
 
-    B2:
-        if (w8 != 0) goto B14;
-        goto B6;
+    B17:
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+        goto B14;
 
-    B4:
+    B18:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
 
-    B5:
+    B19:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
 
     B6:
         if (w8 != 0) goto B8;
@@ -81,29 +81,28 @@ class EventBreakTimeNotificationManager
 
     public void ShowBreakTimeNotification()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-        return;
-
-    B4:
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
         _ = ScreenManager.Instance;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B8:
+    B13:
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B10;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
+
+    B3:
         return;
 
     B10:
@@ -112,29 +111,28 @@ class EventBreakTimeNotificationManager
 
     public void ShowNoPointNotificationIfNeeded()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-        return;
-
-    B4:
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
         _ = ScreenManager.Instance;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B8:
+    B13:
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B10;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
+
+    B3:
         return;
 
     B10:

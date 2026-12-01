@@ -51,16 +51,16 @@ class ShopRewardCell
         CallIndirect(x9);
         if (x8 == 0) goto B26;
 
-    B11:
+    B38:
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B20;
+        if (w0 == 0) goto B40;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
         MasterDataManager.GetGachaTicket(/* … */);
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B40;
         _ = MasterGachaTicket.IsAllowedConsumedInsteadOfFreeCrystal;
-        if (w0 == 0) goto B20;
+        if (w0 == 0) goto B40;
         if (x21 == 0) goto B26;
         CallIndirect(x9);
         if (w8 != 0) goto B19;
@@ -71,19 +71,20 @@ class ShopRewardCell
         System.String.Concat(/* … */);
         CallIndirect(x9);
 
-    B20:
-        if (w8 == 0) goto B25;
-        if (w8 != 0) goto B23;
+    B40:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B42;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B23:
+    B41:
         WordingManager.Get(/* … */);
         if (x19 == 0) goto B26;
         CallIndirect(x9);
         System.String.Concat(/* … */);
         CallIndirect(x9);
 
-    B25:
+    B42:
         return;
 
     B35:
@@ -91,7 +92,7 @@ class ShopRewardCell
         System.String.Format(/* … */);
         if (x21 == 0) goto B26;
         CallIndirect(x9);
-        if (x8 != 0) goto B11;
+        if (x8 != 0) goto B38;
 
     B26:
         UnresolvedCall();

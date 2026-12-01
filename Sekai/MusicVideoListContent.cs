@@ -29,21 +29,21 @@ class MusicVideoListContent
 
     protected override Dictionary<int, MusicViewDataBase> CreateAllMusicViewDataBases()
     {
-        if (w8 != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
-        MusicViewDataCache.WaitForCacheComplete(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
+        MusicViewDataCache.WaitForCacheComplete(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        if (x8 == 0) goto B13;
+        if (x0 == 0) goto B13;
         MusicViewDataCache.UpdateTypes(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -57,15 +57,15 @@ class MusicVideoListContent
 
     protected override void CreateItemDataList(CategoryTabType tabType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         _ = BaseMusicSelectContent._allMusicViewDataBases;
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         MusicUtility.CreateMusicVideoItemDataList(/* … */);
         TailCall(Unresolved);
     }
@@ -175,10 +175,10 @@ class MusicVideoListContent
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
         if (x1 != 0) goto B16;
         _ = BaseMusicSelectContent._allMusicViewDataBases;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B7:
+    B23:
         MusicUtility.CreateMusicVideoItemDataList(/* … */);
         MusicUtility.SortMusicItemDataList(/* … */);
         UnresolvedCall();

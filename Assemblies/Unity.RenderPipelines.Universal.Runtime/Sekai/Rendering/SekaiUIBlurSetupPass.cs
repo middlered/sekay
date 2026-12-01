@@ -22,10 +22,10 @@ class SekaiUIBlurSetupPass
 
     public void Dispose()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         Rendering.SekaiUIBuffer.Dispose(/* … */);
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 

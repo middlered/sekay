@@ -76,7 +76,7 @@ class BackNumberListModel
         if (x20 == 0) goto B7;
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiHousingCompetition.BackNumber.EntryRequestData>(/* … */);
-        goto B16;
+        return Result();
 
     B7:
         UnresolvedCall();
@@ -96,13 +96,11 @@ class BackNumberListModel
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B15:
+    B23:
         CP.LogUtility.LogError(/* … */);
-
-    B16:
         return Result();
 
     B17:
@@ -162,24 +160,24 @@ class BackNumberListModel
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B66;
         UnresolvedCall();
 
-    B4:
-        if (x21 != 0) goto B8;
-        if (w9 != 0) goto B7;
+    B66:
+        if (x1 != 0) goto B68;
+        if (w9 != 0) goto B67;
         UnresolvedCall();
 
-    B7:
+    B67:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B8:
+    B68:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B24;
+        if ((w0 & (1UL << 0)) == 0) goto B74;
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.GetMysekaiHousingCompetition(/* … */);
         if (x0 == 0) goto B16;
         UnresolvedCall();
@@ -189,11 +187,11 @@ class BackNumberListModel
         if (x20 == 0) goto B25;
         if (ArmCondition.LT) goto B26;
 
-    B14:
+    B71:
         Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListModel.CreateCellData(/* … */);
         UnresolvedCall();
-        // cmp x23, x8
-        if (ArmCondition.LT) goto B14;
+        // cmp x24, x8
+        if (ArmCondition.LT) goto B71;
         goto B26;
 
     B16:
@@ -212,16 +210,16 @@ class BackNumberListModel
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B73;
         UnresolvedCall();
 
-    B23:
+    B73:
         CP.LogUtility.LogError(/* … */);
 
-    B24:
+    B74:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B57;
+        goto B76;
 
     B25:
         if (ArmCondition.GE) goto B63;
@@ -286,7 +284,7 @@ class BackNumberListModel
         if (w8 == 0) goto B52;
 
     B46:
-        if (x21 != 0) goto B56;
+        if (x21 != 0) goto B75;
         goto B53;
 
     B48:
@@ -305,7 +303,7 @@ class BackNumberListModel
 
     B52:
         UnresolvedCall();
-        if (x21 != 0) goto B56;
+        if (x21 != 0) goto B75;
 
     B53:
         if (w9 != 0) goto B55;
@@ -316,10 +314,10 @@ class BackNumberListModel
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B56:
+    B75:
         System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
-    B57:
+    B76:
         return Result();
 
     B58:
@@ -355,11 +353,11 @@ class BackNumberListModel
 
     private static bool IsSelf(long ownerUserId)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B23;
 
-    B2:
+    B21:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B13;
 
@@ -382,16 +380,16 @@ class BackNumberListModel
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B11:
+    B22:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B21;
 
-    B12:
+    B23:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B3;
@@ -427,10 +425,10 @@ class BackNumberListModel
         // Async call: Sekai.Mysekai.Service.MysekaiHousingCompetition.BackNumberListService..ctor x1
         // Async call: Sekai.Mysekai.Service.MysekaiHousingCompetition.BackNumberListService.ExecuteAsync x1
         // Generated implementations: 2, 940 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

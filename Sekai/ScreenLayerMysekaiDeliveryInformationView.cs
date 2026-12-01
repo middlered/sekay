@@ -76,22 +76,22 @@ class ScreenLayerMysekaiDeliveryInformationView
         UnresolvedCall();
         if (x0 == 0) goto B34;
 
-    B27:
-        if (x9 == 0) goto B31;
+    B55:
+        if (x9 == 0) goto B56;
 
     B29:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B29;
 
-    B31:
+    B56:
         UnresolvedCall();
-        goto B33;
+        goto B57;
 
     B32:
 
-    B33:
-        CallIndirect(x8);
+    B57:
+        CallIndirect(x9);
 
     B34:
         if (x19 != 0) goto B43;
@@ -123,24 +123,24 @@ class ScreenLayerMysekaiDeliveryInformationView
 
     B43:
         UnresolvedCall();
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
 
-    B50:
+    B58:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B54;
+        if (ArmCondition.NE) goto B60;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B27;
+        if (x0 != 0) goto B55;
         goto B34;
 
-    B54:
+    B60:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -394,7 +394,7 @@ class ScreenLayerMysekaiDeliveryInformationView
 
     private void UpdateCraftFixtures(MasterBirthdayPartyMysekaiFixture[] fixtures)
     {
-        // Generated implementations: 1, 52 bytes total.
+        // Generated implementations: 1, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -503,10 +503,10 @@ class ScreenLayerMysekaiDeliveryInformationView
         // Async call: UnityEngine.Object.op_Inequality x2
         // Async call: UnityEngine.UI.Image.set_sprite x6
         // Generated implementations: 2, 1952 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -657,16 +657,16 @@ class ScreenLayerMysekaiDeliveryInformationView
 
     public void UpdateView(MasterBirthdayParty masterBirthdayPartyList, MasterBirthdayPartyMysekaiFixture[] fixtures, MasterBirthdayPartyDeliveryTotalReward[] rewards)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         ScreenLayerMysekaiDeliveryInformationView.UpdateTimeDisplay(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

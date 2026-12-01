@@ -74,7 +74,9 @@ class CommonTicketExchangeTabPage
 
     B20:
         if (x21 != 0) goto B8;
-        goto B25;
+
+    B25:
+        UnresolvedCall();
 
     B22:
         if (x0 == 0) goto B25;
@@ -82,9 +84,6 @@ class CommonTicketExchangeTabPage
 
     B24:
         return;
-
-    B25:
-        UnresolvedCall();
     }
 
     protected override void CreateItemList()
@@ -139,13 +138,7 @@ class CommonTicketExchangeTabPage
         if (w9 == 0) goto B16;
         if (x8 == 0) goto B15;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<TicketExchangeCell.ViewData>(/* … */);
         return Result();
 
     B15:
@@ -157,16 +150,16 @@ class CommonTicketExchangeTabPage
 
     private UniTask ExecuteExchange(int id, int costGroupId)
     {
-        // Async MoveNext: 1260 bytes, 77 blocks, 32 conditional branches.
+        // Async MoveNext: 1212 bytes, 74 blocks, 29 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.CommonTicketExchangeTabPage.GetExchangeCount x1
         // Async call: Sekai.CommonTicketExchangeTabPage.OnExchangeSucceed x1
         // Async call: Sekai.Service.MaterialExchangeDataService.Exchange x1
-        // Generated implementations: 2, 1272 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1224 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -176,16 +169,16 @@ class CommonTicketExchangeTabPage
 
     private void ExecuteExchangeAsync()
     {
-        // Async MoveNext: 1228 bytes, 78 blocks, 31 conditional branches.
+        // Async MoveNext: 1180 bytes, 75 blocks, 28 conditional branches.
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
-        // Generated implementations: 2, 1240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -253,7 +246,7 @@ class CommonTicketExchangeTabPage
 
     private MasterMaterialExchange[] GetMaterialExchangeList()
     {
-        // Generated implementations: 2, 68 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -363,10 +356,10 @@ class CommonTicketExchangeTabPage
         if (w0 != 0) goto B7;
 
     B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B13:
+    B15:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -451,7 +444,7 @@ class CommonTicketExchangeTabPage
 
     public void OnInitializedExchangeHeader(HeaderExtensionBase extension)
     {
-        // Generated implementations: 1, 92 bytes total.
+        // Generated implementations: 1, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -487,19 +480,17 @@ class CommonTicketExchangeTabPage
         if ((w8 & (1UL << 0)) == 0) goto B23;
 
     B11:
-        if (w8 == 0) goto B24;
+        if (w8 == 0) goto B29;
 
-    B12:
+    B27:
         if ((w8 & (1UL << 0)) != 0) goto B14;
-
-    B13:
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B16:
+    B28:
         TailCall(CP.LogUtility.LogError);
 
     B17:
@@ -529,12 +520,11 @@ class CommonTicketExchangeTabPage
 
     B23:
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B27;
 
-    B24:
+    B29:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B13;
-        goto B14;
+        goto B27;
 
     B26:
         UnresolvedCall();
@@ -634,7 +624,7 @@ class CommonTicketExchangeTabPage
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -664,14 +654,14 @@ class CommonTicketExchangeTabPage
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B4:
+    B14:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x22 == 0) goto B13;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -711,14 +701,14 @@ class CommonTicketExchangeTabPage
     B4:
         AssetBundleNames.GetMaterialExchangeThumbnailName(/* … */);
         ExchangeShopUtility.BuildMultiExchangeData(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B9;
+        if (x22 == 0) goto B9;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B9;
@@ -746,14 +736,14 @@ class CommonTicketExchangeTabPage
         if (ArmCondition.EQ) goto B9;
         // cmp w8, #0x24
         if (ArmCondition.NE) goto B15;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B6:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B16;
+        if (x23 == 0) goto B16;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
@@ -765,10 +755,10 @@ class CommonTicketExchangeTabPage
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x8 == 0) goto B16;
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B14:
+    B19:
         TailCall(Sekai.UIUtility.ShowRewardDialog);
 
     B15:

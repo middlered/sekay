@@ -625,6 +625,8 @@ class ReceiveStatusAccepter
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B6;
 
+    B116:
+
     B4:
         if (w8 == 0) goto B10;
 
@@ -638,7 +640,7 @@ class ReceiveStatusAccepter
         if (x21 == 0) goto B72;
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
-        goto B4;
+        goto B116;
 
     B10:
         UnresolvedCall();
@@ -654,6 +656,8 @@ class ReceiveStatusAccepter
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B17;
 
+    B118:
+
     B15:
         if (w8 == 0) goto B21;
 
@@ -667,7 +671,7 @@ class ReceiveStatusAccepter
         if (x21 == 0) goto B73;
         if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
-        goto B15;
+        goto B118;
 
     B21:
         UnresolvedCall();
@@ -774,6 +778,8 @@ class ReceiveStatusAccepter
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B63;
 
+    B120:
+
     B61:
         if (w8 == 0) goto B67;
 
@@ -787,7 +793,7 @@ class ReceiveStatusAccepter
         if (x21 == 0) goto B77;
         if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
-        goto B61;
+        goto B120;
 
     B67:
         UnresolvedCall();
@@ -1164,10 +1170,10 @@ class ReceiveStatusAccepter
         if (x0 == 0) goto B64;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x22 == 0) goto B64;
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B67;
         UnresolvedCall();
 
-    B17:
+    B67:
         Streaming.ReceiveUtility.UpdateTimeStamp(/* … */);
         if (w8 != 0) goto B19;
         UnresolvedCall();
@@ -1183,12 +1189,13 @@ class ReceiveStatusAccepter
         Streaming.ReceiveStatusAccepter.SoundInfoCache.GetCache(/* … */);
         if (x23 == 0) goto B64;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
 
-    B25:
+    B68:
         UnresolvedCall();
-        if (w8 == 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B30;
         if (w8 != 0) goto B28;
         UnresolvedCall();
 
@@ -1198,12 +1205,13 @@ class ReceiveStatusAccepter
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
 
     B30:
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
 
-    B32:
+    B69:
         UnresolvedCall();
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x8 == 0) goto B12;
         CallIndirect(x9);
         goto B12;
@@ -1254,16 +1262,16 @@ class ReceiveStatusAccepter
         if (ArmCondition.LT) goto B59;
         goto B56;
 
-    B55:
+    B70:
         Streaming.ReceiveUtility.UpdateTimeStamp(/* … */);
-        // cmp w28, w8
+        // cmp w23, w8
         if (ArmCondition.GE) goto B59;
 
     B56:
         if (x8 == 0) goto B64;
-        if (w8 != 0) goto B55;
+        if (w9 != 0) goto B70;
         UnresolvedCall();
-        goto B55;
+        goto B70;
 
     B59:
         if (w8 != 0) goto B61;
@@ -1285,10 +1293,10 @@ class ReceiveStatusAccepter
 
     private void SetChangeStageStatusAfterCacheClear(bool isChangeAfterCacheClear)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -1303,21 +1311,8 @@ class ReceiveStatusAccepter
         UnresolvedCall();
 
     B2:
-        if ((w20 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B9;
-
-    B4:
-        return;
-
-    B5:
-        if (x8 == 0) goto B7;
-        CallIndirect(x9);
-
-    B7:
-        if (x8 == 0) goto B4;
-        TailJumpIndirect(x2);
-
-    B9:
+        if ((w20 & (1UL << 0)) == 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         if (x20 == 0) goto B22;
         if (w8 != 0) goto B36;
         UnresolvedCall();
@@ -1329,6 +1324,14 @@ class ReceiveStatusAccepter
         if (w8 != 0) goto B22;
         Streaming.ReceiveStatusAccepter.PlayMusic(/* … */);
         goto B22;
+
+    B39:
+        if (x8 == 0) goto B40;
+        CallIndirect(x9);
+
+    B40:
+        if (x8 == 0) goto B4;
+        TailJumpIndirect(x2);
 
     B15:
         if ((w8 & (1UL << 0)) != 0) goto B17;
@@ -1355,6 +1358,8 @@ class ReceiveStatusAccepter
         if (ArmCondition.EQ) goto B28;
         if (w8 != 0) goto B4;
         Streaming.ReceiveStatusAccepter.PlayMusic(/* … */);
+
+    B4:
         return;
 
     B28:
@@ -1489,18 +1494,13 @@ class ReceiveStatusAccepter
 
     private void UpdateCharacterStatus(CharacterStatus[] data, long ticks)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+    B53:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (x8 == 0) goto B15;
         if (x19 == 0) goto B52;
         // cmp w8, w9
@@ -1526,7 +1526,7 @@ class ReceiveStatusAccepter
         if (w8 == 0) goto B19;
         System.Math.Min(/* … */);
         // cmp w0, #1
-        if (ArmCondition.GE) goto B20;
+        if (ArmCondition.GE) goto B54;
         goto B30;
 
     B19:
@@ -1535,23 +1535,23 @@ class ReceiveStatusAccepter
         // cmp w0, #1
         if (ArmCondition.LT) goto B30;
 
-    B20:
-        if (x9 == 0) goto B49;
+    B54:
+        if (x10 == 0) goto B61;
 
-    B22:
-        // cmp w8, w10
+    B56:
+        // cmp w9, w11
         if (ArmCondition.EQ) goto B50;
         if (x14 == 0) goto B52;
-        // cmp w10, w15
+        // cmp w11, w15
         if (ArmCondition.HS) goto B50;
         if (x15 == 0) goto B52;
-        // cmp w10, w16
+        // cmp w11, w16
         if (ArmCondition.HS) goto B50;
         if (x15 == 0) goto B52;
-        // cmp w10, w16
+        // cmp w11, w16
         if (ArmCondition.HS) goto B50;
-        // cmp w13, w10
-        if (ArmCondition.NE) goto B22;
+        // cmp w13, w11
+        if (ArmCondition.NE) goto B56;
 
     B30:
         if (x8 == 0) goto B32;
@@ -1595,14 +1595,16 @@ class ReceiveStatusAccepter
         Streaming.CharacterStatus.Copy(/* … */);
         // cmp w9, w8
         if (ArmCondition.LT) goto B43;
-        goto B3;
+
+    B3:
+        return;
 
     B48:
         UnresolvedCall();
         UnresolvedCall();
 
-    B49:
-        if (w8 != 0) goto B51;
+    B61:
+        if (w9 != 0) goto B51;
 
     B50:
         UnresolvedCall();
@@ -1683,7 +1685,7 @@ class ReceiveStatusAccepter
         if (w8 == 0) goto B6;
         System.Math.Min(/* … */);
         // cmp w0, #1
-        if (ArmCondition.GE) goto B7;
+        if (ArmCondition.GE) goto B20;
         goto B13;
 
     B6:
@@ -1692,17 +1694,17 @@ class ReceiveStatusAccepter
         // cmp w0, #1
         if (ArmCondition.LT) goto B13;
 
-    B7:
-        if (x9 == 0) goto B16;
+    B20:
+        if (x10 == 0) goto B25;
 
-    B9:
-        // cmp w8, w10
+    B22:
+        // cmp w9, w11
         if (ArmCondition.EQ) goto B17;
         if (x14 == 0) goto B19;
-        // cmp w10, w15
+        // cmp w11, w15
         if (ArmCondition.HS) goto B17;
-        // cmp w13, w10
-        if (ArmCondition.NE) goto B9;
+        // cmp w13, w11
+        if (ArmCondition.NE) goto B22;
 
     B13:
         if (x8 == 0) goto B15;
@@ -1711,8 +1713,8 @@ class ReceiveStatusAccepter
     B15:
         return;
 
-    B16:
-        if (w8 != 0) goto B18;
+    B25:
+        if (w9 != 0) goto B18;
 
     B17:
         UnresolvedCall();
@@ -1770,12 +1772,12 @@ class ReceiveStatusAccepter
         goto B29;
 
     B18:
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B20:
+    B33:
         UnresolvedCall();
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
         // cmp x27, x8
         if (ArmCondition.LE) goto B26;
         goto B29;
@@ -1808,16 +1810,11 @@ class ReceiveStatusAccepter
 
     private void UpdateSound(ReceiveStatusAccepter.SoundInfo info, long ticks, ref ReceiveStatusAccepter.SoundInfo latestInfo)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (x19 == 0) goto B19;
         Streaming.ReceiveStatusAccepter.SoundInfo.Equals(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
@@ -1843,6 +1840,8 @@ class ReceiveStatusAccepter
 
     B16:
         if (x8 == 0) goto B18;
+
+    B3:
         return;
 
     B18:
@@ -1909,14 +1908,14 @@ class ReceiveStatusAccepter
 
     private void UpdateStageStatus(StageStatus data, long ticks)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B188;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B186;
+    B188:
+        if ((w8 & (1UL << 0)) != 0) goto B186;
         if (x22 == 0) goto B7;
         if (x19 == 0) goto B187;
         // cmp w8, w9
@@ -1934,12 +1933,12 @@ class ReceiveStatusAccepter
 
     B13:
         if (x8 == 0) goto B187;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B189;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B189:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -1948,12 +1947,12 @@ class ReceiveStatusAccepter
     B19:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B190;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B190:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -1967,16 +1966,15 @@ class ReceiveStatusAccepter
 
     B26:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B191;
         UnresolvedCall();
 
-    B28:
-        // cmp w26, #0
+    B191:
         UnresolvedCall();
-        // cmp w8, #0
         // cmp w24, w22
         if (ArmCondition.NE) goto B33;
-        if (w8 != 0) goto B33;
+        // cmp w26, w8
+        if (ArmCondition.NE) goto B33;
         if (x8 != 0) goto B39;
         goto B187;
 
@@ -2108,7 +2106,7 @@ class ReceiveStatusAccepter
         if (x8 == 0) goto B187;
 
     B88:
-        if ((w9 & (1UL << 0)) != 0) goto B92;
+        if ((w9 & (1UL << 0)) != 0) goto B193;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B93;
         goto B94;
@@ -2116,7 +2114,7 @@ class ReceiveStatusAccepter
     B91:
         goto B105;
 
-    B92:
+    B193:
         if ((w9 & (1UL << 0)) != 0) goto B94;
 
     B93:
@@ -2125,12 +2123,12 @@ class ReceiveStatusAccepter
     B94:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B97;
+        if ((w9 & (1UL << 0)) != 0) goto B194;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B98;
         goto B99;
 
-    B97:
+    B194:
         if ((w9 & (1UL << 0)) != 0) goto B99;
 
     B98:
@@ -2144,16 +2142,15 @@ class ReceiveStatusAccepter
 
     B101:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B103;
+        if ((w8 & (1UL << 0)) != 0) goto B195;
         UnresolvedCall();
 
-    B103:
-        // cmp w26, #0
+    B195:
         UnresolvedCall();
-        // cmp w8, #0
         // cmp w24, w22
         if (ArmCondition.NE) goto B105;
-        if (w8 == 0) goto B109;
+        // cmp w26, w8
+        if (ArmCondition.EQ) goto B109;
 
     B105:
         if (x8 == 0) goto B107;
@@ -2230,7 +2227,7 @@ class ReceiveStatusAccepter
 
     B146:
         // fcmp s0, s1
-        if (ArmCondition.MI) goto B153;
+        if (ArmCondition.MI) goto B197;
 
     B148:
         if (x8 == 0) goto B150;
@@ -2240,8 +2237,8 @@ class ReceiveStatusAccepter
         if (w22 == 0) goto B161;
         if (x8 == 0) goto B187;
 
-    B153:
-        if (w8 != 0) goto B155;
+    B197:
+        if ((w8 & (1UL << 0)) != 0) goto B155;
         UnresolvedCall();
 
     B155:
@@ -2249,11 +2246,16 @@ class ReceiveStatusAccepter
         // fcmp s2, s0
         // fcmp s2, s1
         if (ArmCondition.PL) goto B160;
-        if (x8 == 0) goto B187;
-        // fcmp s3, s4
-        // fcmp s3, s0
-        // fcmp s1, s3
+        if (x9 == 0) goto B187;
+        if ((w8 & (1UL << 0)) != 0) goto B201;
+        UnresolvedCall();
+
+    B201:
+        // fcmp s1, s2
+        // fcmp s1, s0
+        // fcmp s2, s1
         if (ArmCondition.PL) goto B160;
+        if (x8 == 0) goto B187;
         // fcmp s3, s4
         // fcmp s3, s0
         // fcmp s1, s3
@@ -2276,17 +2278,21 @@ class ReceiveStatusAccepter
         if (x8 == 0) goto B187;
         // cmp w9, w10
         if (ArmCondition.NE) goto B172;
-        if (w8 != 0) goto B169;
+        if ((w8 & (1UL << 0)) != 0) goto B203;
         UnresolvedCall();
 
-    B169:
+    B203:
         // fcmp s0, s1
         // fcmp s2, s0
         // fcmp s2, s1
         if (ArmCondition.PL) goto B172;
-        if (x8 == 0) goto B187;
-        // fcmp s3, s4
-        // fcmp s3, s0
+        if (x9 == 0) goto B187;
+        if ((w8 & (1UL << 0)) != 0) goto B207;
+        UnresolvedCall();
+
+    B207:
+        // fcmp s1, s2
+        // fcmp s1, s0
         // fcmp s1, s0
         if (ArmCondition.MI) goto B177;
 
@@ -2303,21 +2309,21 @@ class ReceiveStatusAccepter
         if (x8 == 0) goto B187;
         // cmp w9, w8
         if (ArmCondition.NE) goto B181;
-        if (w23 != 0) goto B183;
+        if (w23 != 0) goto B208;
         goto B186;
 
     B181:
-        if (x8 == 0) goto B183;
+        if (x8 == 0) goto B208;
         CallIndirect(x9);
 
-    B183:
-        if (x21 != 0) goto B185;
+    B208:
+        if (x0 != 0) goto B210;
         UnresolvedCall();
         CallConstructor<Streaming.StageStatus>(/* … */);
         UnresolvedCall();
         if (x21 == 0) goto B187;
 
-    B185:
+    B210:
         Streaming.StageStatus.Copy(/* … */);
 
     B186:

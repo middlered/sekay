@@ -5,7 +5,7 @@ class LiveMusicData
 {
     public LiveMusicData(int musicId, string difficulty, int vocalId, string liveType, LiveMusicData.CollaborationModeState collaboModeState)
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
@@ -133,25 +133,26 @@ class LiveMusicData
 
     B2:
         if (x19 == 0) goto B13;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
         MasterDataManager.GetMasterLimitedTimeMusic(/* … */);
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B18;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B12;
+        if (ArmCondition.LT) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;
         MasterDataManager.GetMasterCollaborationMode(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B18;
         UnresolvedCall();
         CallConstructor<MasterCollaborationModeModel>(/* … */);
 
-    B11:
+    B18:
         return Result();
 
-    B12:
+    B11:
         return Result();
 
     B13:

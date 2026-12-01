@@ -27,10 +27,10 @@ class ScreenLayerRankLiveRanking
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -46,16 +46,16 @@ class ScreenLayerRankLiveRanking
 
     private void OnClickReward(EventRankingContent.PageType pageType, bool existsScore, int rank)
     {
-        // Async MoveNext: 1072 bytes, 63 blocks, 26 conditional branches.
+        // Async MoveNext: 1028 bytes, 60 blocks, 23 conditional branches.
         // Async call: Sekai.RankLiveRewardDialog.SetContentIndex x1
         // Async call: Sekai.RankLiveRewardDialog.Setup x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 1084 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1040 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -85,7 +85,7 @@ class ScreenLayerRankLiveRanking
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 1224 bytes, 68 blocks, 27 conditional branches.
+        // Async MoveNext: 1200 bytes, 66 blocks, 25 conditional branches.
         // Async call: Sekai.EventRanking.EventRankingContent.Initialize x1
         // Async call: Sekai.EventRanking.EventRankingContent.Refresh x1
         // Async call: Sekai.OutGameController.PlayBgm x1
@@ -93,11 +93,11 @@ class ScreenLayerRankLiveRanking
         // Async call: Sekai.RankMatchUtility.GetUserRankMatchSeasonLast x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1236 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1212 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -142,10 +142,10 @@ class ScreenLayerRankLiveRanking
         ScreenManager.GetNextUIScreenType(/* … */);
         // cmp w0, #0xfd
         if (ArmCondition.EQ) goto B15;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         if (x0 == 0) goto B16;
         OutGameController.PlayBgm(/* … */);
 

@@ -5,10 +5,10 @@ class MobileNotificationManager
 {
     public MobileNotificationManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(CP.SingletonMonoBehaviour<object>..ctor);
     }
 
@@ -60,10 +60,10 @@ class MobileNotificationManager
         // Async call: Unity.Notifications.iOS.iOSNotificationCenter.RemoveAllScheduledNotifications x1
         // Async call: Unity.Notifications.iOS.iOSNotificationCenter.set_ApplicationBadge x1
         // Generated implementations: 2, 304 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -205,7 +205,8 @@ class MobileNotificationManager
         if (w0 == 0) goto B23;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B24;
-        if (w8 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
         UserDataManager.GetBoostAutoRecoverMax(/* … */);

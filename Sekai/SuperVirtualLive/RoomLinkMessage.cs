@@ -5,10 +5,10 @@ class RoomLinkMessage
 {
     public RoomLinkMessage(LiveMultiplayControllerBase controller, LiveRoomBase room, LiveGroupBase group)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         CallConstructor<SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -19,12 +19,12 @@ class RoomLinkMessage
 
     protected override void OnReceiveFromGroup(string channelName, ref GroupMessagePacketData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         CP.Realtime.GroupMessagePacketData.GetObject<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.ValidateBroadcastToRoom(/* … */);
@@ -123,23 +123,23 @@ class RoomLinkMessage
         MasterDataManager.GetMasterConfigToInt(/* … */);
         if (x20 == 0) goto B24;
         // cmp w0, w8
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B8:
-        if (x21 != 0) goto B12;
-        if (w9 != 0) goto B11;
+    B27:
+        if (x1 != 0) goto B29;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B11:
+    B28:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B29:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        // cmp w22, #1
+        // cmp w25, #1
         if (ArmCondition.LT) goto B25;
         goto B16;
 
@@ -164,11 +164,11 @@ class RoomLinkMessage
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B24;
-        // cmp w24, #0x3e7
+        // cmp w27, #0x3e7
         CP.Realtime.Group.SendMessage<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B24;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
-        if (x21 != 0) goto B14;
+        if (x22 != 0) goto B14;
 
     B24:
         UnresolvedCall();
@@ -182,10 +182,10 @@ class RoomLinkMessage
 
     public void Setup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.RegisterReceiver);
     }
 

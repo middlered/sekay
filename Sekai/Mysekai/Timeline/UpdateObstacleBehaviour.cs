@@ -10,11 +10,11 @@ class UpdateObstacleBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B22:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
         _ = Mysekai.Site.SiteManager.Instance;
         if (w8 == 0) goto B5;

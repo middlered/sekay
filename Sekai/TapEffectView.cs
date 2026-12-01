@@ -72,17 +72,14 @@ class TapEffectView
     B2:
         if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B9;
-        if (x10 == 0) goto B9;
-        // cmp w9, w11
-        if (ArmCondition.HS) goto B14;
-        // cmp w10, w11
-        if (x20 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        EffectPool.Spawn(/* … */);
+        if (x0 == 0) goto B9;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B7:
+    B17:
         LiveUtility.CalcLaneTransformX(/* … */);
         if (x21 == 0) goto B9;
         UnityEngine.Transform.set_localPosition(/* … */);
@@ -90,9 +87,6 @@ class TapEffectView
         return;
 
     B9:
-        UnresolvedCall();
-
-    B14:
         UnresolvedCall();
     }
 
@@ -133,8 +127,8 @@ class TapEffectView
         _ = UnityEngine.Component.transform;
         if (x23 == 0) goto B17;
         UnityEngine.Transform.SetParent(/* … */);
-        if (w8 == 0) goto B15;
-        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B22;
+        if (w9 == 0) goto B23;
 
     B20:
         AssetBundleUtility.LoadGameObject(/* … */);
@@ -143,11 +137,11 @@ class TapEffectView
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         return;
 
-    B15:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B20;
 
-    B16:
+    B23:
         UnresolvedCall();
         goto B20;
 
@@ -200,10 +194,10 @@ class TapEffectView
         _ = UnityEngine.Component.transform;
         if (x26 == 0) goto B25;
         UnityEngine.Transform.SetParent(/* … */);
-        if (w8 == 0) goto B23;
-        if (w8 == 0) goto B24;
+        if (w8 == 0) goto B36;
+        if (w9 == 0) goto B37;
 
-    B28:
+    B32:
         AssetBundleUtility.LoadGameObject(/* … */);
         EffectPool.Setup(/* … */);
         if (x0 == 0) goto B25;
@@ -233,13 +227,13 @@ class TapEffectView
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         return;
 
-    B23:
+    B36:
         UnresolvedCall();
-        if (w8 != 0) goto B28;
+        if (w9 != 0) goto B32;
 
-    B24:
+    B37:
         UnresolvedCall();
-        goto B28;
+        goto B32;
 
     B25:
         UnresolvedCall();
@@ -381,18 +375,20 @@ class TapEffectView
 
     B50:
         UnresolvedCall();
-        goto B52;
+        goto B70;
 
     B51:
 
-    B52:
+    B70:
         CallIndirect(x8);
-        // cmp w8, #0xb
-        if (ArmCondition.HI) goto B60;
-        TailJumpIndirect(x10);
-
-    B54:
-        return;
+        // cmp w8, #0xd
+        if (ArmCondition.HI) goto B74;
+        // tst w9, w10
+        if (ArmCondition.NE) goto B54;
+        // tst w9, w10
+        if (ArmCondition.NE) goto B58;
+        // tst w9, w10
+        if (ArmCondition.EQ) goto B74;
         // cmp w21, w8
         if (ArmCondition.GT) goto B57;
 
@@ -406,8 +402,14 @@ class TapEffectView
         TapEffectView.TapGen(/* … */);
         TapEffectView.FlickSlash(/* … */);
         goto B67;
+
+    B58:
         TapEffectView.Friction(/* … */);
         goto B67;
+
+    B74:
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B60;
         TapEffectView.Connection(/* … */);
         goto B67;
 
@@ -431,8 +433,10 @@ class TapEffectView
     B69:
         if (x20 == 0) goto B66;
         CallIndirect(x8);
-        if (w8 != 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         TapEffectView.PlayHaptic(/* … */);
+
+    B54:
         return;
 
     B66:
@@ -448,17 +452,14 @@ class TapEffectView
     B2:
         if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B9;
-        if (x10 == 0) goto B9;
-        // cmp w9, w11
-        if (ArmCondition.HS) goto B14;
-        // cmp w10, w11
-        if (x20 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        EffectPool.Spawn(/* … */);
+        if (x0 == 0) goto B9;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B7:
+    B17:
         LiveUtility.CalcLaneTransformX(/* … */);
         if (x21 == 0) goto B9;
         // cmp w22, #2
@@ -471,9 +472,6 @@ class TapEffectView
 
     B9:
         UnresolvedCall();
-
-    B14:
-        UnresolvedCall();
     }
 
     private void Friction()
@@ -485,17 +483,14 @@ class TapEffectView
     B2:
         if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B9;
-        if (x10 == 0) goto B9;
-        // cmp w9, w11
-        if (ArmCondition.HS) goto B14;
-        // cmp w10, w11
-        if (x20 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        EffectPool.Spawn(/* … */);
+        if (x0 == 0) goto B9;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B7:
+    B17:
         LiveUtility.CalcLaneTransformX(/* … */);
         if (x21 == 0) goto B9;
         UnityEngine.Transform.set_localPosition(/* … */);
@@ -503,9 +498,6 @@ class TapEffectView
         return;
 
     B9:
-        UnresolvedCall();
-
-    B14:
         UnresolvedCall();
     }
 
@@ -519,27 +511,25 @@ class TapEffectView
     B2:
         // cmp w8, #0xd
         if (ArmCondition.HS) goto B4;
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) == 0) goto B4;
+        return Result();
 
     B4:
         // cmp w10, #0
-        return Result();
-
-    B5:
         return Result();
     }
 
     private bool IsCollaborationMode(LiveBootDataBase bootData)
     {
-        if (x1 == 0) goto B3;
-        if (x8 == 0) goto B4;
+        if (x1 == 0) goto B7;
+        if (x8 == 0) goto B8;
         // cmp w8, #1
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -594,46 +584,53 @@ class TapEffectView
     B6:
         // cmp w8, #0xd
         if (ArmCondition.HS) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) == 0) goto B8;
+        if (w8 != 0) goto B12;
+        goto B11;
 
     B8:
         // cmp w20, #0
         if (w8 != 0) goto B12;
-        goto B11;
-
-    B10:
-        if (w8 != 0) goto B12;
 
     B11:
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B31;
 
     B12:
 
-    B13:
+    B30:
         TapEffectView.PlaySE(/* … */);
 
     B14:
         return;
 
-    B15:
+    B31:
+        // cmp w8, #6
+        if (ArmCondition.GT) goto B37;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B14;
-        TailJumpIndirect(x10);
+        if (ArmCondition.EQ) goto B38;
+        // cmp w8, #5
+        if (ArmCondition.EQ) goto B40;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B14;
         if (w8 != 0) goto B19;
+        goto B39;
+
+    B37:
+        // cmp w8, #1
+        if (ArmCondition.HI) goto B14;
+
+    B38:
+        if (w8 != 0) goto B19;
+
+    B39:
         UnresolvedCall();
 
     B19:
-        goto B13;
-        if (w8 != 0) goto B22;
-        UnresolvedCall();
+        goto B30;
 
-    B22:
-        goto B13;
-        if (w8 != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
-        goto B13;
+    B40:
+        if (w8 != 0) goto B19;
+        goto B39;
 
     B26:
         UnresolvedCall();
@@ -641,7 +638,8 @@ class TapEffectView
 
     private void PlayHaptic()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         // cmp w8, #4
         if (ArmCondition.NE) goto B3;
 
@@ -820,7 +818,7 @@ class TapEffectView
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B8;
         if (w8 != 0) goto B6;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B23;
 
     B6:
 
@@ -830,20 +828,26 @@ class TapEffectView
     B8:
         return;
 
-    B9:
+    B23:
+        // cmp w8, #6
+        if (ArmCondition.GT) goto B27;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B8;
-        TailJumpIndirect(x10);
+        if (ArmCondition.EQ) goto B17;
+        // cmp w8, #5
+        if (ArmCondition.EQ) goto B28;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B8;
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
     B13:
         goto B20;
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
 
-    B16:
-        goto B21;
+    B27:
+        // cmp w8, #1
+        if (ArmCondition.HI) goto B8;
+
+    B17:
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
@@ -853,6 +857,13 @@ class TapEffectView
 
     B21:
         goto B7;
+
+    B28:
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        goto B21;
 
     B22:
         UnresolvedCall();
@@ -880,11 +891,11 @@ class TapEffectView
         UnityEngine.Transform.set_localPosition(/* … */);
         ParticleSystemController.Play(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
-        if (x19 == 0) goto B12;
+    B16:
+        if (x0 == 0) goto B12;
         TailCall(Sekai.SoundManager.PlayIngameSEOneShot);
 
     B12:
@@ -1031,10 +1042,10 @@ class TapEffectView
         UnresolvedCall();
 
     B43:
-        if (w8 != 0) goto B112;
+        if (w8 != 0) goto B116;
         UnresolvedCall();
 
-    B112:
+    B116:
         AssetBundleUtility.LoadGameObject(/* … */);
         EffectPool.Setup(/* … */);
         if (x0 == 0) goto B71;
@@ -1180,18 +1191,9 @@ class TapEffectView
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (x0 == 0) goto B20;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if ((w20 & (1UL << 0)) == 0) goto B31;
-        if (w8 != 0) goto B30;
+        // cmp w20, #0
+        if (w8 != 0) goto B34;
         UnresolvedCall();
-
-    B30:
-        goto B34;
-
-    B31:
-        if (w8 != 0) goto B33;
-        UnresolvedCall();
-
-    B33:
 
     B34:
         if (x21 == 0) goto B20;
@@ -1240,13 +1242,10 @@ class TapEffectView
         // cmp w20, w8
         if (ArmCondition.GT) goto B14;
 
-    B16:
-        if (x8 == 0) goto B15;
-        if (x10 == 0) goto B15;
-        // cmp w9, w11
-        if (ArmCondition.HS) goto B20;
-        // cmp w10, w11
-        if (x21 == 0) goto B15;
+    B21:
+        if (x0 == 0) goto B15;
+        EffectPool.Spawn(/* … */);
+        if (x0 == 0) goto B15;
         _ = UnityEngine.Component.transform;
         if (w8 != 0) goto B12;
         UnresolvedCall();
@@ -1257,15 +1256,12 @@ class TapEffectView
         UnityEngine.Transform.set_localPosition(/* … */);
         ParticleSystemController.Play(/* … */);
         // cmp w20, w8
-        if (ArmCondition.LE) goto B16;
+        if (ArmCondition.LE) goto B21;
 
     B14:
         return;
 
     B15:
-        UnresolvedCall();
-
-    B20:
         UnresolvedCall();
     }
 
@@ -1278,23 +1274,20 @@ class TapEffectView
     B2:
         if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B14;
+        if ((w0 & (1UL << 0)) != 0) goto B19;
         if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B12;
 
-    B14:
-        if (x8 == 0) goto B13;
-        if (x10 == 0) goto B13;
-        // cmp w9, w11
-        if (ArmCondition.HS) goto B18;
-        // cmp w10, w11
-        if (x20 == 0) goto B13;
+    B19:
+        if (x0 == 0) goto B13;
+        EffectPool.Spawn(/* … */);
+        if (x0 == 0) goto B13;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
         LiveUtility.CalcLaneTransformX(/* … */);
         if (x21 == 0) goto B13;
         UnityEngine.Transform.set_localPosition(/* … */);
@@ -1304,9 +1297,6 @@ class TapEffectView
         return;
 
     B13:
-        UnresolvedCall();
-
-    B18:
         UnresolvedCall();
     }
 
@@ -1318,19 +1308,19 @@ class TapEffectView
     B2:
         // cmp w8, #8
         // ccmp w8, #3, #4, ne
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B20;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B7;
         if (x8 != 0) goto B12;
         goto B18;
 
-    B6:
+    B7:
+        if (x8 != 0) goto B12;
+        goto B18;
+
+    B20:
         // cmp w8, #1
         if (ArmCondition.NE) goto B11;
-        if (x8 != 0) goto B12;
-        goto B18;
-
-    B9:
         if (x8 != 0) goto B12;
         goto B18;
 

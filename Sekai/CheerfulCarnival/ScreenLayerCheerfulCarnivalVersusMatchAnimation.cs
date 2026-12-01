@@ -25,10 +25,10 @@ class ScreenLayerCheerfulCarnivalVersusMatchAnimation
         if (x0 == 0) goto B14;
         MasterDataManager.GetMasterCard(/* … */);
         if (x0 == 0) goto B14;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B7:
+    B17:
         AssetBundleNames.GetMemberCutOutName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
@@ -36,10 +36,10 @@ class ScreenLayerCheerfulCarnivalVersusMatchAnimation
         if (x8 == 0) goto B14;
         System.String.op_Equality(/* … */);
         // cmp w0, #0
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B11:
+    B20:
         AssetBundleNames.GetMemberCutoutFileName(/* … */);
         if (x22 == 0) goto B14;
         AssetBundleLoader.LoadResourceMultipleSprite(/* … */);
@@ -100,12 +100,12 @@ class ScreenLayerCheerfulCarnivalVersusMatchAnimation
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -186,125 +186,127 @@ class ScreenLayerCheerfulCarnivalVersusMatchAnimation
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B88;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B88;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B88;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B88;
         UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B88;
 
     B8:
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B88;
         // cmp w20, w9
         if (ArmCondition.GE) goto B18;
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B88;
         // cmp w20, w9
-        if (ArmCondition.HS) goto B87;
+        if (ArmCondition.HS) goto B86;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         CheerfulCarnival.ScreenLayerCheerfulCarnivalVersusMatchAnimation.LoadCardImage(/* … */);
-        if (x21 == 0) goto B86;
+        if (x21 == 0) goto B88;
         UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B88;
         // cmp w20, w9
-        if (ArmCondition.HS) goto B87;
-        if (x0 == 0) goto B86;
+        if (ArmCondition.HS) goto B86;
+        if (x0 == 0) goto B88;
         UI.CustomImage.SnapSize(/* … */);
         if (x8 != 0) goto B8;
-        goto B86;
+        goto B88;
 
     B18:
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B88;
 
     B19:
         // cmp w9, w10
         if (ArmCondition.GE) goto B24;
         // cmp w9, w10
-        if (ArmCondition.HS) goto B87;
-        if (x0 == 0) goto B86;
+        if (ArmCondition.HS) goto B86;
+        if (x0 == 0) goto B88;
         UnityEngine.UI.Image.set_sprite(/* … */);
         if (x8 != 0) goto B19;
-        goto B86;
+        goto B88;
 
     B24:
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B88;
 
     B26:
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B88;
         // cmp w20, w9
         if (ArmCondition.GE) goto B36;
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B88;
         // cmp w20, w9
-        if (ArmCondition.HS) goto B87;
+        if (ArmCondition.HS) goto B86;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         CheerfulCarnival.ScreenLayerCheerfulCarnivalVersusMatchAnimation.LoadCardImage(/* … */);
-        if (x21 == 0) goto B86;
+        if (x21 == 0) goto B88;
         UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B88;
         // cmp w20, w9
-        if (ArmCondition.HS) goto B87;
-        if (x0 == 0) goto B86;
+        if (ArmCondition.HS) goto B86;
+        if (x0 == 0) goto B88;
         UI.CustomImage.SnapSize(/* … */);
         if (x8 != 0) goto B26;
-        goto B86;
+        goto B88;
 
     B36:
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B88;
 
     B37:
         // cmp w9, w10
         if (ArmCondition.GE) goto B42;
         // cmp w9, w10
-        if (ArmCondition.HS) goto B87;
-        if (x0 == 0) goto B86;
+        if (ArmCondition.HS) goto B86;
+        if (x0 == 0) goto B88;
         UnityEngine.UI.Image.set_sprite(/* … */);
         if (x8 != 0) goto B37;
-        goto B86;
+
+    B88:
+        UnresolvedCall();
 
     B42:
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B88;
+        if (x0 == 0) goto B88;
         CallIndirect(x9);
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B88;
+        if (x0 == 0) goto B88;
         CallIndirect(x9);
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B88;
         if (x8 == 0) goto B61;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B86;
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B88;
+        if (x8 == 0) goto B88;
         if (w8 != 0) goto B52;
         UnresolvedCall();
 
     B52:
         AssetBundleNames.GetCheerfulEventTeamImageBundleName(/* … */);
-        if (x20 == 0) goto B86;
+        if (x20 == 0) goto B88;
         AssetManager.LoadAssetBundle(/* … */);
         if (x0 == 0) goto B61;
-        if (x8 == 0) goto B86;
-        if (x9 == 0) goto B86;
+        if (x8 == 0) goto B88;
+        if (x9 == 0) goto B88;
         EventUtility.GetTeamFlagTextureName(/* … */);
         UnresolvedCall();
         CallIndirect(x8);
-        if (x21 == 0) goto B86;
+        if (x21 == 0) goto B88;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x8 == 0) goto B86;
-        if (x9 == 0) goto B86;
+        if (x8 == 0) goto B88;
+        if (x9 == 0) goto B88;
         EventUtility.GetTeamFlagTextureName(/* … */);
         UnresolvedCall();
         CallIndirect(x8);
-        if (x21 == 0) goto B86;
+        if (x21 == 0) goto B88;
         UnityEngine.UI.RawImage.set_texture(/* … */);
 
     B61:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B88;
+        if (x0 == 0) goto B88;
         MasterDataManager.GetMasterMusicAll(/* … */);
         UnresolvedCall();
         CallConstructor<MasterMusicAllModel>(/* … */);
@@ -316,17 +318,17 @@ class ScreenLayerCheerfulCarnivalVersusMatchAnimation
     B66:
         MusicUtility.GetJacketResourceInfo(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B88;
         AssetManager.LoadAssetBundle(/* … */);
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B88;
         UnresolvedCall();
         CallIndirect(x8);
-        if (x21 == 0) goto B86;
+        if (x21 == 0) goto B88;
         // cmp w8, #1
         if (ArmCondition.LT) goto B73;
 
     B71:
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B88;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         // cmp w22, w8
         if (ArmCondition.LT) goto B71;
@@ -337,44 +339,41 @@ class ScreenLayerCheerfulCarnivalVersusMatchAnimation
 
     B75:
         WordingManager.Get(/* … */);
-        if (x20 == 0) goto B86;
+        if (x20 == 0) goto B88;
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B88;
+        if (x0 == 0) goto B88;
         MasterDataManager.GetMasterCheerfulCarnivalLiveTeamPointBonus(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B86;
+        if (x20 == 0) goto B88;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B86;
+        if (x20 == 0) goto B88;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B86;
+        if (x20 == 0) goto B88;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B86;
+        if (x20 == 0) goto B88;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B86;
+        if (x20 == 0) goto B88;
         UnresolvedCall();
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B88;
         UnityEngine.GameObject.SetActive(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B88;
         SoundManager.PlaySEOneShot(/* … */);
         return;
 
     B86:
-        UnresolvedCall();
-
-    B87:
         UnresolvedCall();
     }
 
@@ -434,16 +433,16 @@ class ScreenLayerCheerfulCarnivalVersusMatchAnimation
         if (x0 == 0) goto B46;
         _ = MasterMusicAllModel.MusicVocals;
         if (x0 == 0) goto B46;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B50;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B36;
+        if (ArmCondition.EQ) goto B55;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B50:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (w0 == 0) goto B37;
 
     B14:
@@ -458,10 +457,10 @@ class ScreenLayerCheerfulCarnivalVersusMatchAnimation
         if (x21 == 0) goto B46;
         if (x0 == 0) goto B46;
         _ = MasterMusicVocalModel.AssetBundleName;
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B19:
+    B52:
         if (x8 == 0) goto B46;
         if (w8 != 0) goto B22;
         UnresolvedCall();
@@ -486,10 +485,10 @@ class ScreenLayerCheerfulCarnivalVersusMatchAnimation
         UnresolvedCall();
 
     B29:
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B54;
         UnresolvedCall();
 
-    B31:
+    B54:
         TailCall(CP.LogUtility.LogError);
 
     B32:
@@ -505,8 +504,8 @@ class ScreenLayerCheerfulCarnivalVersusMatchAnimation
         if ((w8 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B36:
-        CallIndirect(x8);
+    B55:
+        CallIndirect(x9);
         if (w0 != 0) goto B14;
 
     B37:
@@ -551,31 +550,28 @@ class ScreenLayerCheerfulCarnivalVersusMatchAnimation
 
     B2:
         if (x8 == 0) goto B23;
-        if (w8 == 0) goto B5;
-
-    B4:
-        return;
-
-    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         if (x8 == 0) goto B4;
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B23;
         // cmp w8, #0x64
-        if (ArmCondition.EQ) goto B14;
-        // cmp w8, #0x32
         if (ArmCondition.EQ) goto B18;
+        // cmp w8, #0x32
+        if (ArmCondition.EQ) goto B14;
         // cmp w8, #0xa
-        if (ArmCondition.NE) goto B22;
+        if (ArmCondition.NE) goto B25;
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B20;
+        if (x0 != 0) goto B16;
         goto B23;
 
     B14:
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B23;
+
+    B16:
         UnityEngine.GameObject.SetActive(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
@@ -585,14 +581,14 @@ class ScreenLayerCheerfulCarnivalVersusMatchAnimation
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B23;
-
-    B20:
         UnityEngine.GameObject.SetActive(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
         TailCall(Sekai.SoundManager.PlaySEOneShot);
 
-    B22:
+    B25:
+
+    B4:
         return;
 
     B23:

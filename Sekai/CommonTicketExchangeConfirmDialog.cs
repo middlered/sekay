@@ -5,7 +5,7 @@ class CommonTicketExchangeConfirmDialog
 {
     public CommonTicketExchangeConfirmDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     protected virtual void OnCreateCell(ListViewItem item, int listIndex)

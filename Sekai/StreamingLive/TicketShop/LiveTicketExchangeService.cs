@@ -12,7 +12,7 @@ class LiveTicketExchangeService
 
     public void ExecuteTicketExchangeAPI(int virtualShopId, int virtualShopItemId, ResourceType costResourceType)
     {
-        // Generated implementations: 2, 256 bytes total.
+        // Generated implementations: 2, 248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -34,7 +34,7 @@ class LiveTicketExchangeService
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B5;
+        if (x21 == 0) goto B5;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 

@@ -61,10 +61,10 @@ class FriendProfileState
 
     private void Sekai.FSM.IState.OnExit()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

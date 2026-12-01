@@ -7,10 +7,10 @@ class MusicCollaborationUtility
     {
         // Generated implementations: 1, 140 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B10;
 
-    B2:
-        if (x19 == 0) goto B6;
+    B9:
+        if (x20 == 0) goto B11;
 
     B3:
         return Result();
@@ -19,14 +19,14 @@ class MusicCollaborationUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B9;
 
-    B5:
+    B10:
         UnresolvedCall();
-        if (x19 != 0) goto B3;
+        if (x20 != 0) goto B3;
 
-    B6:
-        if (w9 != 0) goto B8;
+    B11:
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -56,7 +56,7 @@ class MusicCollaborationUtility
 
     public static void DownloadCollaborationToggleAssetBundleAsync(AssetBundleManager.DownloadEventHandler onFinished, AssetBundleManager.DownloadEventHandler onError)
     {
-        // Generated implementations: 9, 496 bytes total.
+        // Generated implementations: 9, 492 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

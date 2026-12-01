@@ -98,10 +98,10 @@ class PostEffectMixerBehaviourBase<__Il2CppFullySharedGenericType, __Il2CppFully
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B2:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         goto B5;

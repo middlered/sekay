@@ -5,13 +5,13 @@ class AssetBundleUtility
 {
     static AssetBundleUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Threading.SemaphoreSlim>(/* … */);
         UnresolvedCall();
@@ -64,7 +64,7 @@ class AssetBundleUtility
         if (x0 == 0) goto B8;
         AssetBundleManager.InitBundleListDownloadInfo(/* … */);
         // cmp w0, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
@@ -72,10 +72,10 @@ class AssetBundleUtility
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
         UnresolvedCall();
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x23 == 0) goto B8;
         TailCall(Sekai.AssetBundleManager.StartBundleListDownload);
 
-    B7:
+    B12:
         TailCall(CP.SystemUtility.SafeCallback);
 
     B8:
@@ -84,7 +84,7 @@ class AssetBundleUtility
 
     private static UniTask DownloadAssetBundleAsync(string bundleName, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 3148 bytes, 177 blocks, 74 conditional branches.
+        // Async MoveNext: 3076 bytes, 172 blocks, 69 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
@@ -98,11 +98,11 @@ class AssetBundleUtility
         // Async call: System.Object..ctor x1
         // Async call: System.OperationCanceledException..ctor x1
         // Async call: System.String.Concat x2
-        // Generated implementations: 3, 3200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -161,31 +161,31 @@ class AssetBundleUtility
         // cmp w8, #1
         if (ArmCondition.LT) goto B26;
 
-    B16:
+    B30:
         if (x0 == 0) goto B27;
         _ = UnityEngine.Renderer.sharedMaterials;
         if (x0 == 0) goto B27;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B23;
+        if (ArmCondition.LT) goto B31;
         goto B21;
 
     B20:
         UnityEngine.Object.op_Inequality(/* … */);
         // cmp x25, x8
-        if (ArmCondition.GE) goto B23;
+        if (ArmCondition.GE) goto B31;
 
     B21:
         if (w8 != 0) goto B20;
         UnresolvedCall();
         goto B20;
 
-    B23:
-        // cmp w23, w8
+    B31:
+        // cmp w21, w8
         if (ArmCondition.HS) goto B28;
         if (x0 == 0) goto B27;
         UnityEngine.Renderer.set_sharedMaterials(/* … */);
-        // cmp w23, w8
-        if (ArmCondition.LT) goto B16;
+        // cmp w24, w8
+        if (ArmCondition.LT) goto B30;
 
     B26:
         return;
@@ -229,66 +229,66 @@ class AssetBundleUtility
 
     B2:
         if (x19 == 0) goto B22;
-        if (w8 == 0) goto B6;
-        if (x20 != 0) goto B10;
+        if (w8 == 0) goto B64;
+        if (x1 != 0) goto B66;
         goto B7;
 
-    B6:
+    B64:
         UnresolvedCall();
-        if (x20 != 0) goto B10;
+        if (x1 != 0) goto B66;
 
     B7:
-        if (w9 != 0) goto B9;
+        if (w9 != 0) goto B65;
         UnresolvedCall();
 
-    B9:
+    B65:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B66:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B18;
-        if (x20 == 0) goto B19;
+        if (w8 == 0) goto B71;
+        if (x1 == 0) goto B72;
 
-    B12:
+    B68:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B22;
 
-    B13:
-        if (x9 == 0) goto B17;
+    B69:
+        if (x9 == 0) goto B70;
 
     B15:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B70:
         UnresolvedCall();
-        goto B24;
+        goto B74;
 
-    B18:
+    B71:
         UnresolvedCall();
-        if (x20 != 0) goto B12;
+        if (x1 != 0) goto B68;
 
-    B19:
-        if (w9 != 0) goto B21;
+    B72:
+        if (w9 != 0) goto B73;
         UnresolvedCall();
 
-    B21:
+    B73:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B69;
 
     B22:
         UnresolvedCall();
 
     B23:
 
-    B24:
-        CallIndirect(x8);
+    B74:
+        CallIndirect(x9);
         goto B27;
 
     B25:
@@ -362,19 +362,19 @@ class AssetBundleUtility
 
     B55:
         UnresolvedCall();
-        goto B58;
-        goto B58;
-        goto B58;
+        goto B75;
+        goto B75;
+        goto B75;
 
-    B58:
+    B75:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B62;
+        if (ArmCondition.NE) goto B77;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B43;
         goto B50;
 
-    B62:
+    B77:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -408,29 +408,29 @@ class AssetBundleUtility
         if (ArmCondition.LT) goto B19;
         goto B11;
 
-    B10:
-        // cmp w22, w8
+    B22:
+        // cmp w21, w8
         if (ArmCondition.GE) goto B19;
 
     B11:
         if (x0 == 0) goto B20;
         CallIndirect(x9);
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B25;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
-        goto B16;
+        if (w0 == 0) goto B22;
+        goto B26;
 
-    B15:
+    B25:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B22;
 
-    B16:
-        // cmp w22, w8
+    B26:
+        // cmp w21, w8
         if (ArmCondition.HS) goto B21;
         if (x0 == 0) goto B20;
         CallIndirect(x9);
-        goto B10;
+        goto B22;
 
     B19:
         return;
@@ -474,7 +474,7 @@ class AssetBundleUtility
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_o* resourceName, bool disposeAssetBundle, const MethodInfo_1C457DC* method) // Native signature
+    Il2CppObject* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_o* resourceName, bool disposeAssetBundle, const MethodInfo_434ABE8* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -500,7 +500,7 @@ class AssetBundleUtility
         UnresolvedCall();
     }
 
-    System_Object_array* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_array* resourceNames, const MethodInfo_1C45660* method) // Native signature
+    System_Object_array* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_array* resourceNames, const MethodInfo_434AA6C* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -525,10 +525,10 @@ class AssetBundleUtility
     B11:
         UnresolvedCall();
         CallIndirect(x8);
-        // cmp x25, x8
+        // cmp x26, x8
         if (ArmCondition.HS) goto B14;
         UnresolvedCall();
-        // cmp x25, x8
+        // cmp x26, x8
         if (ArmCondition.LT) goto B11;
 
     B13:
@@ -625,7 +625,7 @@ class AssetBundleUtility
         if (x0 == 0) goto B15;
         AssetManager.LoadAssetBundle(/* … */);
         if (x0 == 0) goto B15;
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B19;
         // cmp w8, #2
         if (ArmCondition.NE) goto B12;
 
@@ -633,20 +633,20 @@ class AssetBundleUtility
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         UnityEngine.AssetBundle.LoadAllAssets<object>(/* … */);
-        if (w20 != 0) goto B13;
+        if (w20 != 0) goto B20;
 
-    B10:
+    B18:
         return Result();
 
-    B11:
+    B19:
         UnresolvedCall();
         // cmp w8, #2
         if (ArmCondition.EQ) goto B7;
 
     B12:
-        if (w20 == 0) goto B10;
+        if (w20 == 0) goto B18;
 
-    B13:
+    B20:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         AssetManager.DisposeImmediate(/* … */);
@@ -669,12 +669,12 @@ class AssetBundleUtility
         if (x0 == 0) goto B8;
         UnresolvedCall();
         CallIndirect(x8);
-        if (w20 == 0) goto B7;
+        if (w20 == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         AssetManager.ForceDispose(/* … */);
 
-    B7:
+    B11:
         return Result();
 
     B8:
@@ -696,12 +696,12 @@ class AssetBundleUtility
         UnresolvedCall();
         // cmp w24, #0
         CallIndirect(x8);
-        if (w20 == 0) goto B7;
+        if (w20 == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         AssetManager.ForceDispose(/* … */);
 
-    B7:
+    B12:
         return Result();
 
     B8:
@@ -719,12 +719,12 @@ class AssetBundleUtility
         AssetManager.LoadAssetBundle(/* … */);
         if (x0 == 0) goto B8;
         AssetBundleLoader.LoadResourceMultipleSprite(/* … */);
-        if (w20 == 0) goto B7;
+        if (w20 == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         AssetManager.DisposeImmediate(/* … */);
 
-    B7:
+    B12:
         return Result();
 
     B8:
@@ -737,10 +737,10 @@ class AssetBundleUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -757,10 +757,10 @@ class AssetBundleUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -773,22 +773,22 @@ class AssetBundleUtility
 
     public static UniTask<AssetBundleLoader> LoadOrDownloadAsync(string bundleName, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1812 bytes, 105 blocks, 41 conditional branches.
+        // Async MoveNext: 1760 bytes, 102 blocks, 38 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.AssetBundleUtility.LoadAssetBundle x1
         // Async call: System.Threading.SemaphoreSlim.Release x1
         // Async call: System.Threading.SemaphoreSlim.WaitAsync x1
-        // Generated implementations: 2, 1904 bytes total.
+        // Generated implementations: 2, 1852 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -800,20 +800,20 @@ class AssetBundleUtility
 
     public static UniTask<GameObject> LoadOrDownloadGameObjectAsync(string bundleName, string assetName, bool disposeAssetBundle = false, CancellationToken ct)
     {
-        // Async MoveNext: 976 bytes, 36 blocks, 11 conditional branches.
+        // Async MoveNext: 972 bytes, 36 blocks, 11 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAssetAsync<object> x1
-        // Generated implementations: 2, 1068 bytes total.
+        // Generated implementations: 2, 1064 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -826,19 +826,19 @@ class AssetBundleUtility
 
     public static UniTask<GameObject> LoadOrDownloadGameObject_Old(string bundleName, string resourceName, bool disposeAssetBundle = false)
     {
-        // Async MoveNext: 760 bytes, 24 blocks, 8 conditional branches.
+        // Async MoveNext: 756 bytes, 24 blocks, 8 conditional branches.
         // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsset_Old<object> x1
-        // Generated implementations: 2, 852 bytes total.
+        // Generated implementations: 2, 848 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -850,7 +850,7 @@ class AssetBundleUtility
 
     public static UniTask<AssetBundleLoader> LoadOrDownload_Old(string bundleName, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 4532 bytes, 298 blocks, 115 conditional branches.
+        // Async MoveNext: 4448 bytes, 292 blocks, 109 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
@@ -867,17 +867,17 @@ class AssetBundleUtility
         // Async call: System.OperationCanceledException..ctor x3
         // Async call: System.String.Concat x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 5, 5040 bytes total.
+        // Generated implementations: 5, 4952 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -912,16 +912,18 @@ class AssetBundleUtility
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B6;
+        if (x19 == 0) goto B4;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+        if (w9 == 0) goto B9;
         UnityEngine.Debug.Log(/* … */);
         return;
 
-    B6:
+    B9:
+        UnresolvedCall();
+        UnityEngine.Debug.Log(/* … */);
+        return;
+
+    B4:
         UnresolvedCall();
     }
 
@@ -977,18 +979,18 @@ class AssetBundleUtility
 
     private static UniTask WaitForDownloadCompletionAsync(string bundleName, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1664 bytes, 88 blocks, 35 conditional branches.
+        // Async MoveNext: 1604 bytes, 82 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Exception..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.OperationCanceledException..ctor x1
         // Async call: System.String.Concat x2
-        // Generated implementations: 3, 1848 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1788 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

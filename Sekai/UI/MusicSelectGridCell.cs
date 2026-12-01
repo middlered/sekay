@@ -10,7 +10,7 @@ class MusicSelectGridCell
 
     private void EnableView(bool enable, bool skipAnim = false)
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -41,7 +41,7 @@ class MusicSelectGridCell
 
     public UniTask LoadJacket(Action<Texture2D> onFinish)
     {
-        // Async MoveNext: 1584 bytes, 93 blocks, 35 conditional branches.
+        // Async MoveNext: 1568 bytes, 93 blocks, 33 conditional branches.
         // Async call: Sekai.LruAssetCache<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetHandle x2
         // Async call: Sekai.LruAssetCacheHandle<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: Sekai.LruAssetCacheHandle<__Il2CppFullySharedGenericType>.GetResultAsync x1
@@ -49,10 +49,10 @@ class MusicSelectGridCell
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.UI.RawImage.set_texture x2
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -70,10 +70,10 @@ class MusicSelectGridCell
     B2:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -86,18 +86,14 @@ class MusicSelectGridCell
     protected override void OnClick()
     {
         if (x8 == 0) goto B7;
-        if (w8 == 0) goto B3;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UI.MusicSelectGridCell.ShowReleaseConditionsBalloon(/* … */);
 
     B3:
         if (x8 == 0) goto B6;
-
-    B4:
         TailJumpIndirect(x3);
-
-    B5:
-        UI.MusicSelectGridCell.ShowReleaseConditionsBalloon(/* … */);
-        if (x8 != 0) goto B4;
 
     B6:
         return;
@@ -231,7 +227,7 @@ class MusicSelectGridCell
         if (x8 == 0) goto B23;
         if (x20 == 0) goto B13;
         // cmp x10, x9
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B24;
 
     B13:
         if (x0 == 0) goto B23;
@@ -241,8 +237,9 @@ class MusicSelectGridCell
     B15:
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B16:
-        if (w8 == 0) goto B20;
+    B24:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B15;
@@ -277,7 +274,8 @@ class MusicSelectGridCell
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B60;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         UI.MusicSelectGridCell.LoadJacket(/* … */);
 
     B8:
@@ -359,7 +357,6 @@ class MusicSelectGridCell
         if (x0 == 0) goto B60;
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B60;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B60;
         UI.UIPartsCommonBalloon.Initialize(/* … */);
@@ -374,7 +371,6 @@ class MusicSelectGridCell
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x8 == 0) goto B60;
         if (x0 == 0) goto B60;
-        // cmp w21, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B59;
 
@@ -388,52 +384,30 @@ class MusicSelectGridCell
 
     private void SetupCellViewMode(MusicSelect.CellViewMode cellViewMode, bool enableCheck)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B39:
+        // cmp w21, #1
+        if (ArmCondition.GT) goto B47;
+        if (w21 == 0) goto B4;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B36;
+        if (x0 == 0) goto B38;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B38;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B38;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B38;
+        goto B57;
+
+    B47:
+        // cmp w21, #2
+        if (ArmCondition.EQ) goto B11;
         // cmp w21, #3
-        if (ArmCondition.HI) goto B36;
-        TailJumpIndirect(x10);
-        if (x0 == 0) goto B38;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B38;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B38;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B38;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B38;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B38;
-        UnityEngine.GameObject.SetActive(/* … */);
-        UI.MusicSelectGridCell.SetupPreliminaryTournamentBadgeObj(/* … */);
-        goto B36;
-        if (x0 == 0) goto B38;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B38;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B38;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B38;
-        goto B21;
-        if (x0 == 0) goto B38;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B38;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B38;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B38;
-
-    B21:
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B38;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B38;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B35;
-        goto B38;
+        if (ArmCondition.NE) goto B36;
         if (x0 == 0) goto B38;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B38;
@@ -452,10 +426,42 @@ class MusicSelectGridCell
         if (x0 == 0) goto B38;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B38;
+        goto B21;
+
+    B4:
+        if (x0 == 0) goto B38;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B38;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B38;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B38;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B38;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B38;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UI.MusicSelectGridCell.SetupPreliminaryTournamentBadgeObj(/* … */);
+        goto B36;
 
-    B35:
+    B11:
+        if (x0 == 0) goto B38;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B38;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B38;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B38;
+
+    B57:
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B38;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B38;
+
+    B21:
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B38;
         UnityEngine.GameObject.SetActive(/* … */);
 
     B36:
@@ -484,22 +490,23 @@ class MusicSelectGridCell
     private void SetupPreliminaryTournamentBadgeObj()
     {
         if (x9 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        if (w10 == 0) goto B12;
         if (x0 == 0) goto B9;
-        if (w10 == 0) goto B5;
-        if (x19 == 0) goto B9;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B5:
-        if (w8 == 0) goto B8;
+    B12:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B14;
         _ = MusicViewDataBase.MusicId;
         PreliminaryTournamentUtility.IsSpecifiedMusic(/* … */);
-        if (x19 == 0) goto B9;
+        goto B15;
 
-    B7:
+    B14:
+
+    B15:
+        if (x0 == 0) goto B9;
         TailCall(UnityEngine.GameObject.SetActive);
-
-    B8:
-        if (x19 != 0) goto B7;
 
     B9:
         UnresolvedCall();
@@ -516,26 +523,26 @@ class MusicSelectGridCell
         if (x0 == 0) goto B14;
         MusicViewDataBase.GetMasterReleaseCondition(/* … */);
         if (x0 == 0) goto B10;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         MasterDataManager.GetMasterReleaseCondition(/* … */);
         if (x0 == 0) goto B14;
         UnresolvedCall();
         CallConstructor<UI.UIPartsReleaseConditionsBalloon.ViewData>(/* … */);
-        if (x0 != 0) goto B13;
-        goto B14;
+        goto B19;
 
     B10:
         if (x0 == 0) goto B14;
         TailCall(Sekai.UI.UIPartsCommonBalloon.Hide);
 
-    B12:
+    B18:
         UnresolvedCall();
         CallConstructor<UI.UIPartsReleaseConditionsBalloon.ViewData>(/* … */);
-        if (x0 == 0) goto B14;
 
-    B13:
+    B19:
+        if (x0 == 0) goto B14;
         TailCall(Sekai.UI.UIPartsReleaseConditionsBalloon.Setup);
 
     B14:
@@ -667,17 +674,18 @@ class MusicSelectGridCell
     public void UpdateTournamentBadgeActive()
     {
         if (x8 == 0) goto B6;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B6;
         _ = MusicViewDataBase.MusicId;
         PreliminaryTournamentUtility.IsSpecifiedMusic(/* … */);
+        goto B10;
+
+    B9:
+
+    B10:
         if (x19 == 0) goto B6;
-
-    B4:
         TailCall(UnityEngine.GameObject.SetActive);
-
-    B5:
-        if (x19 != 0) goto B4;
 
     B6:
         UnresolvedCall();
@@ -696,8 +704,6 @@ class MusicSelectGridCell
     public bool get_Select()
     {
         if (x8 == 0) goto B2;
-        // cmp w8, #0
-        return Result();
 
     B2:
         return Result();

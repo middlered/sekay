@@ -34,38 +34,38 @@ class CutinData
         // cmp w0, #0
         UnresolvedCall();
         if (x23 == 0) goto B22;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B10:
+    B27:
         AssetBundleNames.GetMemberCutOutName(/* … */);
         UnresolvedCall();
         System.Array.IndexOf<__Il2CppFullySharedGenericType>(/* … */);
         // cmn w0, #1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B31;
         if (x8 == 0) goto B22;
         // cmp w0, w9
         if (ArmCondition.HS) goto B23;
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B15:
+    B30:
         AssetBundleNames.GetMemberCardDefaultImageName(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B22;
         // cmp w21, w9
         if (ArmCondition.HS) goto B23;
-        goto B21;
+        goto B34;
 
-    B18:
-        if (w8 != 0) goto B20;
+    B31:
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B20:
+    B33:
         AssetBundleNames.GetMemberCardDefaultImageName(/* … */);
         UnresolvedCall();
 
-    B21:
+    B34:
         return Result();
 
     B22:
@@ -118,10 +118,10 @@ class CutinData
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x24 == 0) goto B48;
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B51;
         UnresolvedCall();
 
-    B16:
+    B51:
         AssetBundleNames.GetMemberCutOutName(/* … */);
         if (x25 == 0) goto B48;
         UnresolvedCall();
@@ -132,21 +132,21 @@ class CutinData
         _ = MasterInGameCutInCharactersModel.AssetBundleName1;
         if (x25 == 0) goto B48;
         System.String.Contains(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B23;
+        if ((w0 & (1UL << 0)) == 0) goto B53;
         if (x0 == 0) goto B48;
         _ = MasterInGameCutInCharactersModel.AssetBundleName1;
         goto B24;
 
-    B23:
+    B53:
 
     B24:
         if (x24 == 0) goto B48;
         UnresolvedCall();
         if (x22 == 0) goto B48;
-        if (w8 != 0) goto B28;
+        if (w9 != 0) goto B56;
         UnresolvedCall();
 
-    B28:
+    B56:
         AssetBundleNames.GetMemberCardDefaultImageName(/* … */);
         if (x24 == 0) goto B48;
         UnresolvedCall();
@@ -199,7 +199,7 @@ class CutinData
     public static CutinData CreateOutstandingCutinData(int index, MultiIngameCutin multiCutin, MultiLivePartyMember[] multiMembers)
     {
         // Generated implementations: 2, 128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -209,9 +209,9 @@ class CutinData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CutinData.<>c__DisplayClass36_0>(/* … */);
         if (x21 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
@@ -274,10 +274,10 @@ class CutinData
         if (x20 == 0) goto B10;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         if (x8 == 0) goto B10;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B7:
+    B13:
         AssetBundleNames.GetLiveCutinVoiceAssetBundleName(/* … */);
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         if (x8 == 0) goto B10;

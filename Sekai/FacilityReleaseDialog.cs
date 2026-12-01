@@ -10,10 +10,10 @@ class FacilityReleaseDialog
 
     protected override void OnClickOK()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 
@@ -48,9 +48,9 @@ class FacilityReleaseDialog
         UnresolvedCall();
         UnresolvedCall();
         // cmp w23, #2
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B37;
         // cmp w23, #1
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B8;
         if (w23 != 0) goto B31;
         if (x0 == 0) goto B36;
         UI.CustomTextMesh.SetWordingText(/* … */);
@@ -60,25 +60,34 @@ class FacilityReleaseDialog
     B8:
         if (x0 == 0) goto B36;
         UI.CustomTextMesh.SetWordingText(/* … */);
+        UnresolvedCall();
+
+    B21:
+        CallConstructor<System.Action>(/* … */);
+        TailCall(Unresolved);
+
+    B37:
+        if (x0 == 0) goto B36;
+        UI.CustomTextMesh.SetWordingText(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
         MasterDataManager.GetMasterShopMap(/* … */);
         if (x0 == 0) goto B22;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B13:
-        if (x23 != 0) goto B17;
-        if (w9 != 0) goto B16;
+    B38:
+        if (x1 != 0) goto B40;
+        if (w9 != 0) goto B39;
         UnresolvedCall();
 
-    B16:
+    B39:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B40:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -89,15 +98,6 @@ class FacilityReleaseDialog
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         goto B31;
-
-    B19:
-        if (x0 == 0) goto B36;
-        UI.CustomTextMesh.SetWordingText(/* … */);
-        UnresolvedCall();
-
-    B21:
-        CallConstructor<System.Action>(/* … */);
-        TailCall(Unresolved);
 
     B22:
         UnresolvedCall();
@@ -224,30 +224,32 @@ class FacilityReleaseDialog
         // cmp w20, #2
         if (ArmCondition.EQ) goto B6;
         // cmp w20, #1
-        if (ArmCondition.EQ) goto B9;
-        if (w20 != 0) goto B10;
+        if (ArmCondition.EQ) goto B27;
+        if (w20 != 0) goto B9;
+        goto B14;
+
+    B27:
         goto B14;
 
     B6:
         if (w8 == 0) goto B11;
         SpecialSeasonUtility.IsAprilFool(/* … */);
         if (w0 != 0) goto B12;
-        goto B14;
+        goto B28;
 
     B9:
-        goto B14;
-
-    B10:
         goto B14;
 
     B11:
         UnresolvedCall();
         SpecialSeasonUtility.IsAprilFool(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B28;
 
     B12:
         if (x0 == 0) goto B26;
         UnityEngine.Behaviour.set_enabled(/* … */);
+
+    B28:
 
     B14:
         if (x0 == 0) goto B26;

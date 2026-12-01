@@ -45,10 +45,10 @@ class GachaPrizeRewardSubWindowDialog
 
     private void DisableText()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -87,12 +87,12 @@ class GachaPrizeRewardSubWindowDialog
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -116,19 +116,19 @@ class GachaPrizeRewardSubWindowDialog
 
     B18:
         UnresolvedCall();
-        goto B20;
-        goto B20;
+        goto B25;
+        goto B25;
 
-    B20:
+    B25:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B16;
         UnresolvedCall();
 
-    B23:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -136,15 +136,15 @@ class GachaPrizeRewardSubWindowDialog
 
     private void OnStartAnimation()
     {
-        // Async MoveNext: 960 bytes, 49 blocks, 16 conditional branches.
+        // Async MoveNext: 956 bytes, 49 blocks, 16 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Sekai.UI.CustomButton.SetActive x4
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
-        // Generated implementations: 2, 972 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 968 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -175,12 +175,12 @@ class GachaPrizeRewardSubWindowDialog
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -204,19 +204,19 @@ class GachaPrizeRewardSubWindowDialog
 
     B19:
         UnresolvedCall();
-        goto B21;
-        goto B21;
+        goto B26;
+        goto B26;
 
-    B21:
+    B26:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B17;
         UnresolvedCall();
 
-    B24:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -284,7 +284,7 @@ class GachaPrizeRewardSubWindowDialog
 
     private UniTask StartAnimation()
     {
-        // Async MoveNext: 2344 bytes, 137 blocks, 47 conditional branches.
+        // Async MoveNext: 2336 bytes, 137 blocks, 47 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x3
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x3
         // Async call: Sekai.GachaRewardBox.Play x1
@@ -293,11 +293,11 @@ class GachaPrizeRewardSubWindowDialog
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
         // Async call: System.TimeSpan.FromSeconds x3
-        // Generated implementations: 2, 2356 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2348 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

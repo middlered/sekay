@@ -35,12 +35,12 @@ class ProfileClearContentView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -196,7 +196,7 @@ class ProfileClearContentView
         goto B9;
 
     B7:
-        goto B14;
+        goto B208;
 
     B8:
         UnresolvedCall();
@@ -214,6 +214,178 @@ class ProfileClearContentView
     B12:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B206;
+
+    B208:
+        if (x22 == 0) goto B206;
+        if (x8 == 0) goto B205;
+        if (x20 == 0) goto B215;
+        if (w8 == 0) goto B220;
+        if (x1 == 0) goto B221;
+
+    B213:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B224;
+        goto B206;
+
+    B215:
+        // tst x8, #0xfffffffe
+        if (ArmCondition.EQ) goto B205;
+        // cmp w8, #2
+        if (ArmCondition.LS) goto B205;
+        // tst x8, #0xfffffffc
+        if (ArmCondition.EQ) goto B205;
+        // cmp w8, #4
+        if (ArmCondition.LS) goto B205;
+        goto B261;
+
+    B220:
+        UnresolvedCall();
+        if (x1 != 0) goto B213;
+
+    B221:
+        if (w9 != 0) goto B223;
+        UnresolvedCall();
+
+    B223:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B206;
+
+    B224:
+        // tst w9, #0xfffffffe
+        if (ArmCondition.EQ) goto B205;
+        if (w8 == 0) goto B229;
+        if (x1 == 0) goto B230;
+
+    B227:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B233;
+        goto B206;
+
+    B229:
+        UnresolvedCall();
+        if (x1 != 0) goto B227;
+
+    B230:
+        if (w9 != 0) goto B232;
+        UnresolvedCall();
+
+    B232:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B206;
+
+    B233:
+        // cmp w9, #2
+        if (ArmCondition.LS) goto B205;
+        if (w8 == 0) goto B238;
+        if (x1 == 0) goto B239;
+
+    B236:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B242;
+        goto B206;
+
+    B238:
+        UnresolvedCall();
+        if (x1 != 0) goto B236;
+
+    B239:
+        if (w9 != 0) goto B241;
+        UnresolvedCall();
+
+    B241:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B206;
+
+    B242:
+        // tst w9, #0xfffffffc
+        if (ArmCondition.EQ) goto B205;
+        if (w8 == 0) goto B246;
+        if (x23 != 0) goto B250;
+        goto B247;
+
+    B246:
+        UnresolvedCall();
+        if (x23 != 0) goto B250;
+
+    B247:
+        if (w9 != 0) goto B249;
+        UnresolvedCall();
+
+    B249:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B250:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B206;
+        // cmp w9, #5
+        if (ArmCondition.LO) goto B205;
+        if (w8 == 0) goto B255;
+        if (x23 != 0) goto B259;
+        goto B256;
+
+    B255:
+        UnresolvedCall();
+        if (x23 != 0) goto B259;
+
+    B256:
+        if (w9 != 0) goto B258;
+        UnresolvedCall();
+
+    B258:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B259:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B206;
+
+    B261:
+        // cmp w8, #5
+        if (ArmCondition.LS) goto B205;
+        if (x21 == 0) goto B206;
+        if (w8 == 0) goto B205;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B268;
+        if (w8 == 0) goto B269;
+        if (x1 == 0) goto B270;
+
+    B266:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B13;
+        goto B206;
+
+    B268:
+        goto B14;
+
+    B269:
+        UnresolvedCall();
+        if (x1 != 0) goto B266;
+
+    B270:
+        if (w9 != 0) goto B272;
+        UnresolvedCall();
+
+    B272:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B206;
+
+    B13:
 
     B14:
         if (x22 == 0) goto B206;
@@ -296,54 +468,63 @@ class ProfileClearContentView
         if (x8 == 0) goto B206;
         // tst w9, #0xfffffffc
         if (ArmCondition.EQ) goto B205;
-        if (w8 == 0) goto B52;
-        if (x23 != 0) goto B56;
-        goto B53;
+        if (w8 == 0) goto B275;
+        if (x1 == 0) goto B53;
 
-    B52:
+    B274:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B57;
+        goto B206;
+
+    B275:
         UnresolvedCall();
-        if (x23 != 0) goto B56;
+        if (x1 != 0) goto B274;
 
     B53:
-        if (w9 != 0) goto B55;
+        if (w9 != 0) goto B276;
         UnresolvedCall();
 
-    B55:
+    B276:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B56:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B206;
+
+    B57:
         // cmp w9, #5
         if (ArmCondition.LO) goto B205;
-        if (w8 == 0) goto B61;
-        if (x23 != 0) goto B65;
-        goto B62;
+        if (w8 == 0) goto B279;
+        if (x1 == 0) goto B62;
 
-    B61:
+    B278:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B66;
+        goto B206;
+
+    B279:
         UnresolvedCall();
-        if (x23 != 0) goto B65;
+        if (x1 != 0) goto B278;
 
     B62:
-        if (w9 != 0) goto B64;
+        if (w9 != 0) goto B280;
         UnresolvedCall();
 
-    B64:
+    B280:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B65:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B206;
+
+    B66:
 
     B67:
         // cmp w8, #5
         if (ArmCondition.LS) goto B205;
         if (x21 == 0) goto B206;
-        if (w8 == 0) goto B205;
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B205;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B74;
@@ -375,9 +556,13 @@ class ProfileClearContentView
         if (x22 == 0) goto B206;
         if (x8 == 0) goto B205;
         if (x20 == 0) goto B87;
-        if (w8 == 0) goto B92;
-        if (x23 != 0) goto B96;
-        goto B93;
+        if (w8 == 0) goto B283;
+        if (x1 == 0) goto B93;
+
+    B282:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B97;
+        goto B206;
 
     B87:
         // tst x8, #0xfffffffe
@@ -388,24 +573,24 @@ class ProfileClearContentView
         if (ArmCondition.EQ) goto B205;
         // cmp w8, #4
         if (ArmCondition.LS) goto B205;
-        goto B134;
+        goto B201;
 
-    B92:
+    B283:
         UnresolvedCall();
-        if (x23 != 0) goto B96;
+        if (x1 != 0) goto B282;
 
     B93:
-        if (w9 != 0) goto B95;
+        if (w9 != 0) goto B284;
         UnresolvedCall();
 
-    B95:
+    B284:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B96:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B206;
+
+    B97:
         // tst w9, #0xfffffffe
         if (ArmCondition.EQ) goto B205;
         if (w8 == 0) goto B101;
@@ -452,183 +637,30 @@ class ProfileClearContentView
         if (x8 == 0) goto B206;
         // tst w9, #0xfffffffc
         if (ArmCondition.EQ) goto B205;
-        if (w8 == 0) goto B119;
-        if (x23 != 0) goto B123;
-        goto B120;
+        if (w8 == 0) goto B287;
+        if (x1 == 0) goto B120;
 
-    B119:
+    B286:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B191;
+        goto B206;
+
+    B287:
         UnresolvedCall();
-        if (x23 != 0) goto B123;
+        if (x1 != 0) goto B286;
 
     B120:
-        if (w9 != 0) goto B122;
+        if (w9 != 0) goto B288;
         UnresolvedCall();
 
-    B122:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B123:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B206;
-        // cmp w9, #5
-        if (ArmCondition.LO) goto B205;
-        if (w8 == 0) goto B128;
-        if (x23 != 0) goto B132;
-        goto B129;
-
-    B128:
-        UnresolvedCall();
-        if (x23 != 0) goto B132;
-
-    B129:
-        if (w9 != 0) goto B131;
-        UnresolvedCall();
-
-    B131:
+    B288:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B132:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B206;
 
-    B134:
-        // cmp w8, #5
-        if (ArmCondition.LS) goto B205;
-        if (x21 == 0) goto B206;
-        // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B205;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x20 == 0) goto B141;
-        if (w8 == 0) goto B142;
-        if (x23 != 0) goto B146;
-        goto B143;
-
-    B141:
-        goto B148;
-
-    B142:
-        UnresolvedCall();
-        if (x23 != 0) goto B146;
-
-    B143:
-        if (w9 != 0) goto B145;
-        UnresolvedCall();
-
-    B145:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B146:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B206;
-
-    B148:
-        if (x22 == 0) goto B206;
-        if (x8 == 0) goto B205;
-        if (x20 == 0) goto B154;
-        if (w8 == 0) goto B159;
-        if (x23 != 0) goto B163;
-        goto B160;
-
-    B154:
-        // tst x8, #0xfffffffe
-        if (ArmCondition.EQ) goto B205;
-        // cmp w8, #2
-        if (ArmCondition.LS) goto B205;
-        // tst x8, #0xfffffffc
-        if (ArmCondition.EQ) goto B205;
-        // cmp w8, #4
-        if (ArmCondition.LS) goto B205;
-        goto B201;
-
-    B159:
-        UnresolvedCall();
-        if (x23 != 0) goto B163;
-
-    B160:
-        if (w9 != 0) goto B162;
-        UnresolvedCall();
-
-    B162:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B163:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B206;
-        // tst w9, #0xfffffffe
-        if (ArmCondition.EQ) goto B205;
-        if (w8 == 0) goto B168;
-        if (x23 != 0) goto B172;
-        goto B169;
-
-    B168:
-        UnresolvedCall();
-        if (x23 != 0) goto B172;
-
-    B169:
-        if (w9 != 0) goto B171;
-        UnresolvedCall();
-
-    B171:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B172:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B206;
-        // cmp w9, #2
-        if (ArmCondition.LS) goto B205;
-        if (w8 == 0) goto B177;
-        if (x23 != 0) goto B181;
-        goto B178;
-
-    B177:
-        UnresolvedCall();
-        if (x23 != 0) goto B181;
-
-    B178:
-        if (w9 != 0) goto B180;
-        UnresolvedCall();
-
-    B180:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B181:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B206;
-        // tst w9, #0xfffffffc
-        if (ArmCondition.EQ) goto B205;
-        if (w8 == 0) goto B186;
-        if (x23 != 0) goto B190;
-        goto B187;
-
-    B186:
-        UnresolvedCall();
-        if (x23 != 0) goto B190;
-
-    B187:
-        if (w9 != 0) goto B189;
-        UnresolvedCall();
-
-    B189:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B190:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B206;
+    B191:
         // cmp w9, #5
         if (ArmCondition.LO) goto B205;
         if (w8 == 0) goto B195;

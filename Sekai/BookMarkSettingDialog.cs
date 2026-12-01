@@ -5,7 +5,7 @@ class BookMarkSettingDialog
 {
     public BookMarkSettingDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     public void Setup(Action<string, BookmarkNameEditStatusType> onTapCreateBookMark, Action onTapBookMarkListButton, string scenarioText, bool enabledCreateBookMark)

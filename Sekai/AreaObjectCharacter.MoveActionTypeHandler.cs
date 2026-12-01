@@ -9,39 +9,42 @@ class AreaObjectCharacter.MoveActionTypeHandler
         UnresolvedCall();
         if (w0 == 0) goto B3;
         // cmp w22, #2
-        if (ArmCondition.NE) goto B9;
-        goto B10;
+        if (ArmCondition.NE) goto B20;
+        goto B22;
 
     B3:
         // cmp w22, #1
         if (ArmCondition.NE) goto B8;
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         if (w21 == 0) goto B12;
-        if (w0 == 0) goto B14;
-        goto B10;
+        if (w0 == 0) goto B24;
+        goto B22;
 
     B8:
         if (x21 == 0) goto B16;
 
-    B9:
+    B20:
+        goto B10;
+
+    B21:
+
+    B22:
 
     B10:
         return Result();
 
-    B11:
-        goto B10;
-
     B12:
-        if (w0 == 0) goto B15;
-        goto B10;
+        if (w0 == 0) goto B25;
+        goto B22;
 
-    B14:
-        goto B10;
+    B24:
+        goto B22;
 
-    B15:
-        goto B10;
+    B25:
+        goto B22;
 
     B16:
         UnresolvedCall();

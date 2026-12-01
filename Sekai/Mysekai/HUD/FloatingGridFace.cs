@@ -89,21 +89,17 @@ class FloatingGridFace
         Mysekai.ValueObjectConvertExtensions.GetLocation(/* … */);
         // cmp w27, #1
         if ((w25 & (1UL << 0)) != 0) goto B21;
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B20:
-        // cmp w8, #0
-        // cmp w25, #0
+    B49:
         goto B24;
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B23:
-        // cmp w9, #0
-        // cmp w25, #0
+    B50:
 
     B24:
         Mysekai.WallMathUtility.GetWallAxisXYZ(/* … */);

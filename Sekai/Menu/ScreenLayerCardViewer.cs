@@ -18,7 +18,7 @@ class ScreenLayerCardViewer
 
     private void AlphaCanvasGroup(CanvasGroup canvasGroup, float endValue, TweenCallback onComplete)
     {
-        // Generated implementations: 2, 44 bytes total.
+        // Generated implementations: 2, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -96,7 +96,7 @@ class ScreenLayerCardViewer
 
     private Vector2 CalcMoveValue(PointerEventData eventData, bool isInputEnd)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -105,19 +105,19 @@ class ScreenLayerCardViewer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x23 == 0) goto B12;
+    B31:
+        if (x0 == 0) goto B12;
 
     B4:
         // cmp w22, w8
         if (ArmCondition.GE) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -128,31 +128,31 @@ class ScreenLayerCardViewer
         UnresolvedCall();
         // cmp x8, x19
         if (ArmCondition.EQ) goto B19;
-        if (x23 != 0) goto B4;
+        if (x0 != 0) goto B4;
 
     B12:
         UnresolvedCall();
 
     B13:
-        if ((w20 & (1UL << 0)) != 0) goto B16;
+        if ((w20 & (1UL << 0)) != 0) goto B36;
         if (x19 == 0) goto B12;
         CallConstructor<System.Collections.Generic.KeyValuePair<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
-        if (w8 != 0) goto B18;
+    B36:
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B18:
+    B37:
         goto B30;
 
     B19:
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -310,7 +310,7 @@ class ScreenLayerCardViewer
 
     private IEnumerator Initialize(string assetBundleName, string fileName, string displayText)
     {
-        // Generated implementations: 6, 1680 bytes total.
+        // Generated implementations: 6, 1688 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -326,21 +326,22 @@ class ScreenLayerCardViewer
 
     private void KillAlphaCanvasGroupAnimation(CanvasGroup canvasGroup, bool callCompleteCallback)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         _ = UnityEngine.Object.name;
-        if (x20 == 0) goto B6;
+        if (x20 == 0) goto B4;
         _ = UnityEngine.Object.name;
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+        if (w9 == 0) goto B12;
         TailCall(DG.Tweening.DOTween.Kill);
 
-    B6:
+    B12:
+        UnresolvedCall();
+        TailCall(DG.Tweening.DOTween.Kill);
+
+    B4:
         UnresolvedCall();
     }
 
@@ -378,9 +379,9 @@ class ScreenLayerCardViewer
         if (x1 == 0) goto B12;
         // cmp w11, w9
         if (ArmCondition.LO) goto B13;
-        // cmp x11, x8
+        // cmp x10, x8
         if (ArmCondition.NE) goto B13;
-        // cmp w12, w9
+        // cmp w11, w9
         if (ArmCondition.LO) goto B13;
         // cmp x9, x8
         if (ArmCondition.NE) goto B13;
@@ -484,16 +485,14 @@ class ScreenLayerCardViewer
 
     private void OnMove(Vector2 move)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B18:
         // fcmp s9, s0
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B22;
+
+    B5:
         if (x0 == 0) goto B15;
         _ = UnityEngine.UI.Graphic.rectTransform;
         if (x0 == 0) goto B15;
@@ -502,7 +501,7 @@ class ScreenLayerCardViewer
         if (ArmCondition.PL) goto B10;
         if (x8 == 0) goto B15;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B19;
 
     B10:
         if (x0 == 0) goto B15;
@@ -511,10 +510,19 @@ class ScreenLayerCardViewer
         _ = UnityEngine.RectTransform.anchoredPosition;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
 
-    B13:
+    B19:
         TailCall(Sekai.Menu.ScreenLayerCardViewer.ClampCardPosition);
 
-    B14:
+    B20:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+
+    B21:
+        UnresolvedCall();
+        // fcmp s9, s0
+        if (ArmCondition.NE) goto B5;
+
+    B22:
         return;
 
     B15:
@@ -584,7 +592,7 @@ class ScreenLayerCardViewer
         if (x0 == 0) goto B23;
         _ = UnityEngine.UI.Graphic.rectTransform;
         if (x0 == 0) goto B23;
-        goto B21;
+        goto B28;
 
     B15:
         if (x0 == 0) goto B23;
@@ -600,7 +608,7 @@ class ScreenLayerCardViewer
         _ = ClientConfig.Archive.CardViewPinchOutMaxScale;
         if (x20 == 0) goto B23;
 
-    B21:
+    B28:
         UnityEngine.Transform.set_localScale(/* … */);
 
     B22:
@@ -613,7 +621,8 @@ class ScreenLayerCardViewer
 
     protected virtual void OnPointerClick()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.Menu.ScreenLayerCardViewer.UIFadeOut);
 
     B2:
@@ -649,13 +658,13 @@ class ScreenLayerCardViewer
     {
         _ = UnityEngine.Input.touchCount;
         // cmp w0, #1
-        if (ArmCondition.GT) goto B4;
-        if (w8 != 0) goto B3;
+        if (ArmCondition.GT) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B3:
+    B7:
 
-    B4:
+    B8:
         return;
     }
 
@@ -690,7 +699,7 @@ class ScreenLayerCardViewer
 
     private void ShowUI(bool isAnim = true)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -710,10 +719,10 @@ class ScreenLayerCardViewer
 
     public void TweenKill()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B2:
+    B5:
         TailCall(Sekai.HeaderUtility.ShowBackUIScreen);
     }
 

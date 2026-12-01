@@ -145,7 +145,7 @@ class CharacterLoaderSekai
 
     public override CharacterModel CreateCharacterModel(int formationId, CharacterModelPartsGroup partsGroup, StreamingLiveData.CharacterCostumeData costumeData, Transform parent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B143;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -165,9 +165,9 @@ class CharacterLoaderSekai
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B143:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B131;
+        if (x21 == 0) goto B131;
         if (x0 == 0) goto B131;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -175,12 +175,12 @@ class CharacterLoaderSekai
         if (x0 == 0) goto B131;
         MasterDataManager.GetMasterGameCharacterUnit(/* … */);
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B9;
+        if ((w0 & (1UL << 0)) != 0) goto B145;
         if (x0 == 0) goto B131;
         System.String.Substring(/* … */);
 
-    B9:
-        if (x28 == 0) goto B131;
+    B145:
+        if (x19 == 0) goto B131;
         if (x8 == 0) goto B131;
         CP.GameObjectUtility.Instantiate(/* … */);
         if (x8 == 0) goto B131;
@@ -219,24 +219,23 @@ class CharacterLoaderSekai
 
     B25:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B45;
+        if ((w0 & (1UL << 0)) == 0) goto B156;
         if (w8 != 0) goto B28;
         UnresolvedCall();
 
     B28:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B45;
-        if (w8 != 0) goto B31;
+        if ((w0 & (1UL << 0)) == 0) goto B156;
+        if ((w8 & (1UL << 0)) != 0) goto B150;
         UnresolvedCall();
 
-    B31:
-        // fcmp s9, #0.0
-        // fcmp s0, s1
+    B150:
+        // fcmp s0, s2
         // fcmp s1, s0
-        if (ArmCondition.MI) goto B45;
+        if (ArmCondition.MI) goto B156;
         // fcmp s9, s0
-        if (ArmCondition.PL) goto B45;
-        if (w8 != 0) goto B35;
+        if (ArmCondition.PL) goto B156;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
     B35:
@@ -247,12 +246,12 @@ class CharacterLoaderSekai
 
     B38:
         Core.Streaming.CharacterLoaderSekai.GetAdjustParameter(/* … */);
-        if (x0 == 0) goto B41;
-        if (w8 != 0) goto B43;
-        goto B42;
+        if (x0 == 0) goto B155;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
+        goto B43;
 
-    B41:
-        if (w8 != 0) goto B43;
+    B155:
+        if ((w8 & (1UL << 0)) != 0) goto B43;
 
     B42:
         UnresolvedCall();
@@ -261,21 +260,21 @@ class CharacterLoaderSekai
         if (x26 == 0) goto B93;
         UnityEngine.Transform.set_localScale(/* … */);
 
-    B45:
+    B156:
         if (x0 == 0) goto B131;
 
-    B46:
+    B157:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B47:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B55;
-        if ((w9 & (1UL << 0)) != 0) goto B51;
+        if ((w0 & (1UL << 0)) == 0) goto B159;
+        if ((w9 & (1UL << 0)) != 0) goto B158;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B52;
         goto B53;
 
-    B51:
+    B158:
         if ((w9 & (1UL << 0)) != 0) goto B53;
 
     B52:
@@ -289,7 +288,7 @@ class CharacterLoaderSekai
         AssetManager.DisposeImmediate(/* … */);
         goto B47;
 
-    B55:
+    B159:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B56:
@@ -297,19 +296,19 @@ class CharacterLoaderSekai
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B131;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B70;
-        goto B61;
+        if (ArmCondition.LT) goto B165;
+        goto B163;
 
-    B60:
+    B162:
         // cmp w27, w8
-        if (ArmCondition.GE) goto B70;
+        if (ArmCondition.GE) goto B165;
 
-    B61:
+    B163:
         if (x0 == 0) goto B131;
         _ = UnityEngine.Renderer.materials;
         if (x0 == 0) goto B131;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B60;
+        if (ArmCondition.LT) goto B162;
 
     B65:
         if (w8 != 0) goto B67;
@@ -318,17 +317,17 @@ class CharacterLoaderSekai
     B67:
         if (x26 == 0) goto B131;
         UnityEngine.Material.SetInt(/* … */);
-        // cmp w28, w8
+        // cmp w21, w8
         if (ArmCondition.LT) goto B65;
-        goto B60;
+        goto B162;
 
-    B70:
+    B165:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B72;
+        if ((w8 & (1UL << 0)) != 0) goto B167;
         UnresolvedCall();
 
-    B72:
-        if (x22 == 0) goto B131;
+    B167:
+        if (x0 == 0) goto B131;
         UnityEngine.Transform.set_localPosition(/* … */);
         UnresolvedCall();
         Core.VirtualLive.LockOnHitCollision.Setup(/* … */);
@@ -342,12 +341,12 @@ class CharacterLoaderSekai
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         // fcmp s0, s1
         if (ArmCondition.PL) goto B83;
-        if (w8 == 0) goto B80;
+        if (w9 == 0) goto B171;
         Core.Streaming.CharacterLoaderSekai.GetAdjustParameter(/* … */);
         if (x0 != 0) goto B81;
         goto B83;
 
-    B80:
+    B171:
         UnresolvedCall();
         Core.Streaming.CharacterLoaderSekai.GetAdjustParameter(/* … */);
         if (x0 == 0) goto B83;
@@ -456,7 +455,7 @@ class CharacterLoaderSekai
     B130:
         UnityEngine.Object.Destroy(/* … */);
         UnityEngine.Object.Destroy(/* … */);
-        if (x0 != 0) goto B46;
+        if (x0 != 0) goto B157;
 
     B131:
         UnresolvedCall();
@@ -549,15 +548,15 @@ class CharacterLoaderSekai
         UnresolvedCall();
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B23;
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B15:
+    B30:
         AssetBundleNames.GetLiveHeadOptionalColorTextureName(/* … */);
         if (w8 == 0) goto B24;
-        if (w8 == 0) goto B25;
+        if (w8 == 0) goto B32;
 
-    B17:
+    B31:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B26;
         if (w8 == 0) goto B27;
@@ -576,11 +575,11 @@ class CharacterLoaderSekai
 
     B24:
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B31;
 
-    B25:
+    B32:
         UnresolvedCall();
-        goto B17;
+        goto B31;
 
     B26:
         UnresolvedCall();
@@ -635,15 +634,15 @@ class CharacterLoaderSekai
         UnresolvedCall();
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B24;
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B16:
+    B30:
         AssetBundleNames.GetLiveCharacterColorTextureName(/* … */);
         if (w8 == 0) goto B25;
-        if (w8 == 0) goto B26;
+        if (w8 == 0) goto B32;
 
-    B18:
+    B31:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B27;
         if (w8 == 0) goto B28;
@@ -662,11 +661,11 @@ class CharacterLoaderSekai
 
     B25:
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B31;
 
-    B26:
+    B32:
         UnresolvedCall();
-        goto B18;
+        goto B31;
 
     B27:
         UnresolvedCall();

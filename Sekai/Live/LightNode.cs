@@ -5,12 +5,12 @@ class LightNode
 {
     static LightNode()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         TailCall(Unresolved);
@@ -41,7 +41,6 @@ class LightNode
         if (x8 == 0) goto B7;
         Core.Setup3DUtility.SetupLightUtility.SetupAndBindLights(/* … */);
         CallIndirect(x9);
-        // cmp w8, #0
         Scripts.Core.Common.Setup3D.SetupFlipBookProjectorUtility.SetupFlipBook(/* … */);
         return;
 

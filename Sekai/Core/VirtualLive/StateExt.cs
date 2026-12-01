@@ -11,8 +11,8 @@ class StateExt
     B2:
         if (x19 == 0) goto B23;
         // cmp w20, #1
-        if (ArmCondition.LT) goto B22;
-        goto B7;
+        if (ArmCondition.LT) goto B27;
+        goto B26;
 
     B5:
         UnresolvedCall();
@@ -22,9 +22,9 @@ class StateExt
         // cmp w20, w8
         if (ArmCondition.GE) goto B21;
 
-    B7:
+    B26:
         // cmp w20, #0
-        // fcmp d0, d1
+        // fcmp d0, d10
         if (x21 == 0) goto B23;
         if (x9 == 0) goto B12;
 
@@ -38,12 +38,12 @@ class StateExt
         CallIndirect(x8);
         // cmp x0, x22
         if (ArmCondition.LE) goto B15;
-        goto B22;
+        goto B27;
 
     B14:
         CallIndirect(x8);
         // cmp x0, x22
-        if (ArmCondition.GT) goto B22;
+        if (ArmCondition.GT) goto B27;
 
     B15:
         if (x9 == 0) goto B5;
@@ -59,7 +59,7 @@ class StateExt
 
     B21:
 
-    B22:
+    B27:
         return Result();
 
     B23:
@@ -74,8 +74,8 @@ class StateExt
     B2:
         if (x20 == 0) goto B22;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B21;
-        goto B7;
+        if (ArmCondition.LT) goto B26;
+        goto B25;
 
     B5:
         UnresolvedCall();
@@ -83,11 +83,11 @@ class StateExt
     B6:
         CallIndirect(x8);
         // cmp w22, w8
-        if (ArmCondition.GE) goto B21;
+        if (ArmCondition.GE) goto B26;
 
-    B7:
+    B25:
         // cmp w22, #0
-        // fcmp d0, d1
+        // fcmp d0, d10
         if (x21 == 0) goto B22;
         if (x9 == 0) goto B12;
 
@@ -101,12 +101,12 @@ class StateExt
         CallIndirect(x8);
         // cmp x0, x19
         if (ArmCondition.LE) goto B15;
-        goto B21;
+        goto B26;
 
     B14:
         CallIndirect(x8);
         // cmp x0, x19
-        if (ArmCondition.GT) goto B21;
+        if (ArmCondition.GT) goto B26;
 
     B15:
         if (x9 == 0) goto B5;
@@ -120,7 +120,7 @@ class StateExt
     B20:
         goto B6;
 
-    B21:
+    B26:
         return Result();
 
     B22:
@@ -136,7 +136,7 @@ class StateExt
         if (x19 == 0) goto B16;
         // cmp w8, #1
         if (ArmCondition.LT) goto B14;
-        goto B7;
+        goto B19;
 
     B5:
         UnresolvedCall();
@@ -144,11 +144,11 @@ class StateExt
     B6:
         CallIndirect(x8);
         // cmp w22, w8
-        if (ArmCondition.GE) goto B15;
+        if (ArmCondition.GE) goto B20;
 
-    B7:
+    B19:
         // cmp x22, #0
-        // fcmp d0, d1
+        // fcmp d0, d10
         if (x21 == 0) goto B16;
         if (x9 == 0) goto B5;
 
@@ -163,7 +163,7 @@ class StateExt
 
     B14:
 
-    B15:
+    B20:
         return Result();
 
     B16:

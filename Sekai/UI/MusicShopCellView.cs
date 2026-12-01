@@ -38,10 +38,10 @@ class MusicShopCellView
 
     private void OnDisable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UITextureLoader.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -52,8 +52,8 @@ class MusicShopCellView
 
     B2:
         if (x8 == 0) goto B8;
-        if (w8 == 0) goto B9;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
     B5:
         if (w8 == 0) goto B11;
@@ -67,9 +67,9 @@ class MusicShopCellView
     B8:
         return;
 
-    B9:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B10:
         UnresolvedCall();
@@ -108,35 +108,30 @@ class MusicShopCellView
 
     B2:
         if (x20 == 0) goto B14;
-        if (w8 == 0) goto B15;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
-    B15:
+    B25:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (w8 == 0) goto B8;
-        if (x21 != 0) goto B16;
-        goto B14;
+        CallConstructor<UI.UIPartsIconInfoView.ViewData>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
+        goto B28;
 
-    B8:
+    B27:
+
+    B28:
         if (x21 == 0) goto B14;
-
-    B16:
         UnresolvedCall();
-        if (x20 == 0) goto B14;
-        UI.UIPartsIconInfoView.SetInfoText(/* … */);
         if (x0 == 0) goto B14;
-        UnityEngine.GameObject.SetActive(/* … */);
+        UI.UIPartsIconInfoView.Setup(/* … */);
         if (x0 == 0) goto B14;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B14;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.UI.UIPartsIconInfoView.Show);
 
     B12:
         if (x0 == 0) goto B14;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B14;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.UI.UIPartsIconInfoView.Hide);
 
     B14:
         UnresolvedCall();
@@ -163,8 +158,8 @@ class MusicShopCellView
 
     B6:
         if (x20 == 0) goto B35;
-        if (w8 == 0) goto B19;
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B37;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
 
     B9:
         if (w8 == 0) goto B21;
@@ -193,9 +188,9 @@ class MusicShopCellView
         if (x20 != 0) goto B23;
         goto B35;
 
-    B19:
+    B37:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
 
     B20:
         UnresolvedCall();

@@ -177,29 +177,29 @@ class UserLiveCharacterArchiveVoiceModel
 
     B58:
         UnresolvedCall();
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
 
-    B71:
+    B76:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B75;
+        if (ArmCondition.NE) goto B78;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B38;
         goto B45;
 
-    B75:
+    B78:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -207,14 +207,14 @@ class UserLiveCharacterArchiveVoiceModel
 
     public bool IsAlreadyRead(MasterCharacterArchiveVoiceModel characterArchiveVoice)
     {
-        if (x1 == 0) goto B3;
-        if (x8 == 0) goto B4;
+        if (x1 == 0) goto B7;
+        if (x8 == 0) goto B8;
         TailCall(Sekai.UserLiveCharacterArchiveVoiceModel.IsAlreadyRead);
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -232,7 +232,7 @@ class UserLiveCharacterArchiveVoiceModel
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B5:
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B6:
         UnresolvedCall();
@@ -242,7 +242,7 @@ class UserLiveCharacterArchiveVoiceModel
     B8:
         if ((w9 & (1UL << 0)) == 0) goto B6;
 
-    B9:
+    B12:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:

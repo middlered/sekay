@@ -26,7 +26,7 @@ class CharacterSelectCellBase
 
     public void EndAnimation()
     {
-        // Generated implementations: 3, 96 bytes total.
+        // Generated implementations: 3, 84 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -110,7 +110,7 @@ class CharacterSelectCellBase
 
     protected void SetupCharacterInfo(MasterGameCharacter masterCharacter, CharacterSelectCellBase.ImageSize imageSize = (CharacterSelectCellBase.ImageSize)1, bool showsLogo = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -119,7 +119,7 @@ class CharacterSelectCellBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
         if (x8 == 0) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -139,7 +139,7 @@ class CharacterSelectCellBase
         if (x23 == 0) goto B17;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (w20 == 0) goto B16;
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B23;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B16;
 
@@ -148,7 +148,7 @@ class CharacterSelectCellBase
         if (x0 == 0) goto B17;
         TailCall(Sekai.UnitLogoPlateLoader.Load);
 
-    B15:
+    B23:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
@@ -162,7 +162,7 @@ class CharacterSelectCellBase
 
     protected void SetupCharacterInfo(MasterGameCharacter masterCharacter, UnitType unit, CharacterSelectCellBase.ImageSize imageSize = (CharacterSelectCellBase.ImageSize)1, bool showsLogo = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -171,7 +171,7 @@ class CharacterSelectCellBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
         if (x8 == 0) goto B17;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -191,12 +191,12 @@ class CharacterSelectCellBase
         if (x23 == 0) goto B18;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (w20 == 0) goto B17;
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B24;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
         goto B17;
 
-    B13:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
@@ -215,7 +215,7 @@ class CharacterSelectCellBase
 
     public void StartAnimation(bool isImmediate = false)
     {
-        // Generated implementations: 5, 176 bytes total.
+        // Generated implementations: 5, 164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -282,10 +282,10 @@ class CharacterSelectCellBase
 
     public virtual bool get_Enabled()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -296,10 +296,10 @@ class CharacterSelectCellBase
 
     public virtual bool get_IsNew()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -315,10 +315,10 @@ class CharacterSelectCellBase
 
     public virtual void set_Enabled(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -329,10 +329,10 @@ class CharacterSelectCellBase
 
     public virtual void set_IsNew(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

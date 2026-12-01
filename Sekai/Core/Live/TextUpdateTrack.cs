@@ -76,7 +76,8 @@ class TextUpdateTrack
     protected override void OnBeforeTrackSerialize()
     {
         UnityEngine.Timeline.TrackAsset.OnBeforeTrackSerialize(/* … */);
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
 
     B2:
         return;

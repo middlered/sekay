@@ -31,23 +31,23 @@ class MysekaiCharacterIK
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B11;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
         // fcmp s2, s0
-        if (ArmCondition.LE) goto B8;
+        if (ArmCondition.LE) goto B14;
         return Result();
 
-    B8:
-        if (w8 != 0) goto B10;
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B10:
+    B15:
         return Result();
 
     B11:
@@ -63,12 +63,6 @@ class MysekaiCharacterIK
         if (x0 == 0) goto B5;
         UnityEngine.Animator.GetBoneTransform(/* … */);
         if (x0 == 0) goto B5;
-        // fcmp s9, s2
-        // cmp w8, w9
-        // cmp w8, w9
-        // fcmp s8, s2
-        // cmp w8, w9
-        // cmp w8, w9
         TailCall(UnityEngine.Transform.set_localEulerAngles);
 
     B5:
@@ -77,10 +71,10 @@ class MysekaiCharacterIK
 
     private void CullDeadZone(Vector3 characterForward, Vector3 toCurrentLookAt)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B2:
+    B21:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -98,32 +92,28 @@ class MysekaiCharacterIK
     B8:
         // fcmp s1, s0
         if (ArmCondition.LE) goto B16;
-        // fcmp s0, #0.0
-        if (w8 != 0) goto B11;
+        // fcmp s0, s1
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B11:
+    B23:
         UnityEngine.Quaternion.AngleAxis(/* … */);
         UnityEngine.Quaternion.op_Multiply(/* … */);
         if (x0 == 0) goto B19;
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B19;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B17;
-        if (w8 == 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
 
-    B15:
+    B26:
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
 
     B16:
         return;
-
-    B17:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
-
-    B18:
-        UnresolvedCall();
-        goto B15;
 
     B19:
         UnresolvedCall();
@@ -136,7 +126,7 @@ class MysekaiCharacterIK
 
     private float EaseOutCubic(float t)
     {
-        // fcmp s0, s3
+        // fcmp s0, s1
         // fcmp s0, #0.0
         return Result();
     }
@@ -168,13 +158,13 @@ class MysekaiCharacterIK
         UnresolvedCall();
         UnresolvedCall();
         // fcmp s0, s1
-        if (ArmCondition.GE) goto B7;
+        if (ArmCondition.GE) goto B34;
         if (x21 == 0) goto B27;
         UnresolvedCall();
         goto B24;
 
-    B7:
-        if (w8 == 0) goto B25;
+    B34:
+        if ((w8 & (1UL << 0)) == 0) goto B40;
         if (w8 == 0) goto B26;
 
     B9:
@@ -190,31 +180,36 @@ class MysekaiCharacterIK
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B12;
 
+    B35:
+
+    B36:
+        if (w8 == 0) goto B21;
+
     B11:
         Mysekai.MysekaiUtility.DrawRay(/* … */);
 
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
-        goto B18;
+        goto B38;
 
-    B16:
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+    B37:
+        if ((w9 & (1UL << 0)) != 0) goto B38;
 
     B17:
         UnresolvedCall();
 
-    B18:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
+        goto B35;
 
-    B20:
-        if (w8 != 0) goto B11;
+    B21:
         UnresolvedCall();
         goto B11;
 
@@ -226,7 +221,7 @@ class MysekaiCharacterIK
     B24:
         return Result();
 
-    B25:
+    B40:
         UnresolvedCall();
         if (w8 != 0) goto B9;
 
@@ -276,7 +271,7 @@ class MysekaiCharacterIK
 
     private void LookForward()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -304,7 +299,7 @@ class MysekaiCharacterIK
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B22;
 
     B3:
         return;
@@ -319,24 +314,26 @@ class MysekaiCharacterIK
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
-        if (w8 == 0) goto B9;
+    B22:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         if (x0 == 0) goto B21;
         UnityEngine.Animator.SetLookAtPosition(/* … */);
 
-    B9:
-        if (w8 != 0) goto B11;
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B11:
-        if (w8 != 0) goto B13;
+    B24:
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B13:
+    B25:
         Mysekai.MysekaiUtility.DrawRay(/* … */);
         // fcmp s0, s8
         // fcmp s0, #0.0
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (w8 == 0) goto B18;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B19;
@@ -399,7 +396,7 @@ class MysekaiCharacterIK
 
     public UniTask<bool> SetIKTargetAsync(Transform target, CancellationToken ct)
     {
-        // Async MoveNext: 3104 bytes, 199 blocks, 92 conditional branches.
+        // Async MoveNext: 3012 bytes, 193 blocks, 86 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Timeout x1
@@ -410,17 +407,17 @@ class MysekaiCharacterIK
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 3, 3380 bytes total.
+        // Generated implementations: 3, 3264 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -433,7 +430,7 @@ class MysekaiCharacterIK
 
     private void SetLookAtPosition(Vector3 targetPos)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B106;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -445,15 +442,19 @@ class MysekaiCharacterIK
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B100;
+    B106:
+        if ((w8 & (1UL << 0)) != 0) goto B100;
         if (x0 == 0) goto B103;
         // cmp w8, #1
         if (ArmCondition.LT) goto B30;
         System.Linq.Enumerable.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         Mysekai.MysekaiCharacterIK.GenerateComplementPositions(/* … */);
-        if (w8 == 0) goto B22;
-        if (w8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B109;
+        UnresolvedCall();
+
+    B109:
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
 
     B7:
         // fcmp s0, s1
@@ -470,12 +471,12 @@ class MysekaiCharacterIK
     B13:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B111;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B111:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -491,14 +492,6 @@ class MysekaiCharacterIK
     B21:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         goto B31;
-
-    B22:
-        UnresolvedCall();
-        if (w8 != 0) goto B7;
-
-    B23:
-        UnresolvedCall();
-        goto B7;
 
     B24:
         UnresolvedCall();
@@ -527,8 +520,12 @@ class MysekaiCharacterIK
     B34:
         if (x0 == 0) goto B103;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B40;
-        if (w8 == 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B114;
+        UnresolvedCall();
+
+    B114:
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
 
     B37:
         // fcmp s0, s1
@@ -540,18 +537,10 @@ class MysekaiCharacterIK
         System.Linq.Enumerable.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         goto B55;
 
-    B40:
-        UnresolvedCall();
-        if (w8 != 0) goto B37;
-
-    B41:
-        UnresolvedCall();
-        goto B37;
-
     B42:
         if (x0 == 0) goto B103;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
     B45:
@@ -560,14 +549,14 @@ class MysekaiCharacterIK
 
     B47:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B49;
+        if (ArmCondition.LE) goto B117;
         goto B52;
 
-    B49:
-        if (w8 != 0) goto B51;
+    B117:
+        if ((w8 & (1UL << 0)) != 0) goto B118;
         UnresolvedCall();
 
-    B51:
+    B118:
 
     B52:
         if (x0 == 0) goto B103;
@@ -579,17 +568,17 @@ class MysekaiCharacterIK
 
     B55:
         _ = UnityEngine.Time.deltaTime;
-        if (w8 != 0) goto B57;
+        if (w8 != 0) goto B119;
         UnresolvedCall();
 
-    B57:
-        // fcmp s0, s3
+    B119:
+        // fcmp s0, s1
         // fcmp s0, #0.0
-        // fcmp s0, s3
+        // fcmp s0, s1
         // fcmp s0, #0.0
         if (x0 == 0) goto B103;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B62;
+        if ((w8 & (1UL << 0)) == 0) goto B62;
         if (w8 == 0) goto B63;
 
     B60:
@@ -608,16 +597,20 @@ class MysekaiCharacterIK
         _ = UnityEngine.Transform.forward;
         if (x0 == 0) goto B103;
         _ = UnityEngine.Transform.forward;
-        if (w8 == 0) goto B90;
-        if (w8 == 0) goto B91;
+        if ((w8 & (1UL << 0)) != 0) goto B123;
+        UnresolvedCall();
+
+    B123:
+        if (w8 != 0) goto B67;
+        UnresolvedCall();
 
     B67:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B69;
+        if (ArmCondition.LE) goto B125;
         goto B72;
 
-    B69:
-        if (w8 != 0) goto B71;
+    B125:
+        if ((w8 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
 
     B71:
@@ -625,7 +618,7 @@ class MysekaiCharacterIK
     B72:
         if (x0 == 0) goto B103;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B75;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
 
     B75:
@@ -634,45 +627,40 @@ class MysekaiCharacterIK
 
     B77:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B79;
-        goto B82;
+        if (ArmCondition.LE) goto B127;
+        goto B128;
 
-    B79:
-        if (w8 != 0) goto B81;
+    B127:
+        if ((w8 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
 
     B81:
 
-    B82:
+    B128:
         Mysekai.MysekaiCharacterIK.CullDeadZone(/* … */);
-        if (w8 != 0) goto B84;
+        if ((w8 & (1UL << 0)) != 0) goto B129;
         UnresolvedCall();
 
-    B84:
-        // fcmp s0, s4
-        // fcmp s0, s1
+    B129:
+        // fcmp s0, s2
         // fcmp s1, s0
         if (ArmCondition.MI) goto B97;
         if (x0 == 0) goto B103;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B101;
-        if (w8 == 0) goto B102;
+        if ((w8 & (1UL << 0)) != 0) goto B132;
+        UnresolvedCall();
+
+    B132:
+        if (w8 != 0) goto B88;
+        UnresolvedCall();
 
     B88:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B92;
+        if (ArmCondition.LE) goto B134;
         goto B95;
 
-    B90:
-        UnresolvedCall();
-        if (w8 != 0) goto B67;
-
-    B91:
-        UnresolvedCall();
-        goto B67;
-
-    B92:
-        if (w8 != 0) goto B94;
+    B134:
+        if ((w8 & (1UL << 0)) != 0) goto B94;
         UnresolvedCall();
 
     B94:
@@ -689,14 +677,6 @@ class MysekaiCharacterIK
 
     B100:
         return;
-
-    B101:
-        UnresolvedCall();
-        if (w8 != 0) goto B88;
-
-    B102:
-        UnresolvedCall();
-        goto B88;
 
     B103:
         UnresolvedCall();

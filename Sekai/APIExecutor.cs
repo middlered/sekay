@@ -34,7 +34,7 @@ class APIExecutor
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         TailCall(Sekai.UserAccountManager.Authentication);
 
     B9:
@@ -221,11 +221,11 @@ class APIExecutor
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B56;
         APIManager.GetExecutingAPI(/* … */);
-        if (x0 != 0) goto B55;
+        if (x0 != 0) goto B59;
         UnresolvedCall();
         CallConstructor<APICoreParam>(/* … */);
 
-    B55:
+    B59:
         return Result();
 
     B56:
@@ -357,11 +357,11 @@ class APIExecutor
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B51;
         APIManager.GetExecutingAPI(/* … */);
-        if (x0 != 0) goto B50;
+        if (x0 != 0) goto B54;
         UnresolvedCall();
         CallConstructor<APICoreParam>(/* … */);
 
-    B50:
+    B54:
         return Result();
 
     B51:
@@ -465,7 +465,7 @@ class APIExecutor
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B352;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -477,7 +477,7 @@ class APIExecutor
 
     B12:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B360;
+        if (x0 == 0) goto B366;
         ScreenManager.ReleaseNetworkIndicatorScreen(/* … */);
 
     B14:
@@ -485,56 +485,63 @@ class APIExecutor
         if (x8 == 0) goto B353;
         // cmp w8, #0x12
         if (ArmCondition.EQ) goto B61;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B537;
         UnresolvedCall();
 
-    B18:
+    B537:
         UnresolvedCall();
         CallConstructor<APIExecutor.<>c__DisplayClass8_1<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B354;
+        if (x21 == 0) goto B354;
         UnresolvedCall();
         if (x8 == 0) goto B355;
         if (x8 == 0) goto B356;
         if (x8 == 0) goto B357;
         // cmp w8, #4
         if (ArmCondition.LE) goto B28;
-        // cmp w8, #0x10
-        if (ArmCondition.HI) goto B35;
-        TailJumpIndirect(x10);
+        // cmp w8, #0xb
+        if (ArmCondition.LE) goto B541;
+        // cmp w9, #2
+        if (ArmCondition.LO) goto B544;
+        // cmp w8, #0x1a
+        if (ArmCondition.NE) goto B38;
         if (w8 != 0) goto B27;
         UnresolvedCall();
 
     B27:
         WordingManager.Get(/* … */);
         System.String.Concat(/* … */);
-        goto B47;
+        goto B543;
 
     B28:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B38;
+        if (ArmCondition.EQ) goto B41;
         // cmp w8, #4
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B38;
         if (w8 != 0) goto B32;
         UnresolvedCall();
 
     B32:
         WordingManager.Get(/* … */);
         System.String.Concat(/* … */);
-        goto B47;
+        goto B543;
 
     B33:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B3;
         goto B4;
 
-    B35:
+    B541:
+        // cmp w8, #0xa
+        if (ArmCondition.EQ) goto B44;
+        // cmp w8, #0xb
+        if (ArmCondition.NE) goto B38;
         if (w8 != 0) goto B37;
         UnresolvedCall();
 
     B37:
         WordingManager.Get(/* … */);
         System.String.Concat(/* … */);
-        goto B47;
+        goto B543;
 
     B38:
         if (w8 != 0) goto B40;
@@ -543,14 +550,18 @@ class APIExecutor
     B40:
         WordingManager.Get(/* … */);
         System.String.Concat(/* … */);
-        goto B47;
+        goto B543;
+
+    B41:
         if (w8 != 0) goto B43;
         UnresolvedCall();
 
     B43:
         WordingManager.Get(/* … */);
         System.String.Concat(/* … */);
-        goto B47;
+        goto B543;
+
+    B44:
         if (w8 != 0) goto B46;
         UnresolvedCall();
 
@@ -558,18 +569,20 @@ class APIExecutor
         WordingManager.Get(/* … */);
         System.String.Concat(/* … */);
 
-    B47:
+    B543:
+
+    B544:
         if (x8 == 0) goto B358;
         if (x0 == 0) goto B359;
         _ = APICoreParam.ErrorHandlingMessageChange;
         if (x0 == 0) goto B60;
-        if (x8 == 0) goto B361;
-        if (x0 == 0) goto B362;
+        if (x8 == 0) goto B360;
+        if (x0 == 0) goto B361;
         _ = APICoreParam.ErrorHandlingMessageChange;
+        if (x8 == 0) goto B362;
         if (x8 == 0) goto B363;
-        if (x8 == 0) goto B364;
-        if (x9 == 0) goto B365;
-        if (x0 == 0) goto B366;
+        if (x9 == 0) goto B364;
+        if (x0 == 0) goto B365;
         CallIndirect(x9);
         if (x0 == 0) goto B60;
         System.String.IsNullOrEmpty(/* … */);
@@ -588,9 +601,184 @@ class APIExecutor
         if (x23 == 0) goto B367;
         if (x0 == 0) goto B368;
         if (x8 == 0) goto B369;
-        // cmp w8, #0x12
-        if (ArmCondition.HI) goto B284;
-        TailJumpIndirect(x10);
+        // cmp w8, #0x16
+        if (ArmCondition.GT) goto B572;
+        // cmp w8, #0x13
+        if (ArmCondition.GT) goto B598;
+        // cmp w8, #0xc
+        if (ArmCondition.EQ) goto B67;
+        // cmp w8, #0xd
+        if (ArmCondition.EQ) goto B162;
+        // cmp w8, #0x13
+        if (ArmCondition.NE) goto B284;
+        if (w8 != 0) goto B552;
+        UnresolvedCall();
+
+    B552:
+        _ = ScreenManager.Instance;
+        if ((w8 & (1UL << 0)) != 0) goto B554;
+        UnresolvedCall();
+
+    B554:
+        if (w8 != 0) goto B556;
+        UnresolvedCall();
+
+    B556:
+        if ((w8 & (1UL << 0)) != 0) goto B558;
+        UnresolvedCall();
+
+    B558:
+        if (x23 != 0) goto B570;
+        if ((w8 & (1UL << 0)) != 0) goto B561;
+        UnresolvedCall();
+
+    B561:
+        if (w8 != 0) goto B563;
+        UnresolvedCall();
+
+    B563:
+        if ((w8 & (1UL << 0)) != 0) goto B565;
+        UnresolvedCall();
+
+    B565:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B567;
+        UnresolvedCall();
+
+    B567:
+        if ((w8 & (1UL << 0)) != 0) goto B569;
+        UnresolvedCall();
+
+    B569:
+        UnresolvedCall();
+
+    B570:
+        if (x20 == 0) goto B370;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+        goto B61;
+
+    B572:
+        // cmp w8, #0x1b
+        if (ArmCondition.GT) goto B623;
+        // cmp w8, #0x17
+        if (ArmCondition.EQ) goto B626;
+        // cmp w8, #0x18
+        if (ArmCondition.EQ) goto B117;
+        // cmp w8, #0x1b
+        if (ArmCondition.NE) goto B284;
+        if (w8 != 0) goto B578;
+        UnresolvedCall();
+
+    B578:
+        _ = ScreenManager.Instance;
+        if ((w8 & (1UL << 0)) != 0) goto B580;
+        UnresolvedCall();
+
+    B580:
+        if (w8 != 0) goto B582;
+        UnresolvedCall();
+
+    B582:
+        if ((w8 & (1UL << 0)) != 0) goto B584;
+        UnresolvedCall();
+
+    B584:
+        if (x24 != 0) goto B596;
+        if ((w8 & (1UL << 0)) != 0) goto B587;
+        UnresolvedCall();
+
+    B587:
+        if (w8 != 0) goto B589;
+        UnresolvedCall();
+
+    B589:
+        if ((w8 & (1UL << 0)) != 0) goto B591;
+        UnresolvedCall();
+
+    B591:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B593;
+        UnresolvedCall();
+
+    B593:
+        if ((w8 & (1UL << 0)) != 0) goto B595;
+        UnresolvedCall();
+
+    B595:
+        UnresolvedCall();
+
+    B596:
+        if (x20 == 0) goto B370;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+        goto B61;
+
+    B598:
+        // cmp w8, #0x14
+        if (ArmCondition.EQ) goto B648;
+        // cmp w8, #0x15
+        if (ArmCondition.EQ) goto B139;
+        // cmp w8, #0x16
+        if (ArmCondition.NE) goto B284;
+        if (w8 != 0) goto B603;
+        UnresolvedCall();
+
+    B603:
+        _ = ScreenManager.Instance;
+        if ((w8 & (1UL << 0)) != 0) goto B605;
+        UnresolvedCall();
+
+    B605:
+        if (w8 != 0) goto B607;
+        UnresolvedCall();
+
+    B607:
+        if ((w8 & (1UL << 0)) != 0) goto B609;
+        UnresolvedCall();
+
+    B609:
+        if (x23 != 0) goto B621;
+        if ((w8 & (1UL << 0)) != 0) goto B612;
+        UnresolvedCall();
+
+    B612:
+        if (w8 != 0) goto B614;
+        UnresolvedCall();
+
+    B614:
+        if ((w8 & (1UL << 0)) != 0) goto B616;
+        UnresolvedCall();
+
+    B616:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B618;
+        UnresolvedCall();
+
+    B618:
+        if ((w8 & (1UL << 0)) != 0) goto B620;
+        UnresolvedCall();
+
+    B620:
+        UnresolvedCall();
+
+    B621:
+        if (x20 == 0) goto B370;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+        goto B61;
+
+    B623:
+        // cmp w8, #0x1c
+        if (ArmCondition.EQ) goto B649;
+        // cmp w8, #0x1d
+        if (ArmCondition.EQ) goto B656;
+        // cmp w8, #0x1e
+        if (ArmCondition.NE) goto B284;
+        FriendUtility.ShowSimpleDialog(/* … */);
+        goto B61;
+
+    B67:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B372;
         if (w9 == 0) goto B289;
@@ -640,13 +828,56 @@ class APIExecutor
         if (x20 == 0) goto B370;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         goto B61;
-        if (x0 == 0) goto B371;
-        System.String.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B61;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B378;
-        if (w8 == 0) goto B61;
-        Multiplay.MultiLiveUtility.DisconnectMultiLive(/* … */);
+
+    B626:
+        if (w8 != 0) goto B628;
+        UnresolvedCall();
+
+    B628:
+        _ = ScreenManager.Instance;
+        if ((w8 & (1UL << 0)) != 0) goto B630;
+        UnresolvedCall();
+
+    B630:
+        if (w8 != 0) goto B632;
+        UnresolvedCall();
+
+    B632:
+        if ((w8 & (1UL << 0)) != 0) goto B634;
+        UnresolvedCall();
+
+    B634:
+        if (x23 != 0) goto B646;
+        if ((w8 & (1UL << 0)) != 0) goto B637;
+        UnresolvedCall();
+
+    B637:
+        if (w8 != 0) goto B639;
+        UnresolvedCall();
+
+    B639:
+        if ((w8 & (1UL << 0)) != 0) goto B641;
+        UnresolvedCall();
+
+    B641:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B643;
+        UnresolvedCall();
+
+    B643:
+        if ((w8 & (1UL << 0)) != 0) goto B645;
+        UnresolvedCall();
+
+    B645:
+        UnresolvedCall();
+
+    B646:
+        if (x20 == 0) goto B370;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+        goto B61;
+
+    B648:
         if (w8 != 0) goto B97;
         UnresolvedCall();
 
@@ -693,6 +924,37 @@ class APIExecutor
         if (x20 == 0) goto B370;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         goto B61;
+
+    B649:
+        if (w8 != 0) goto B651;
+        UnresolvedCall();
+
+    B651:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B375;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+        goto B61;
+
+    B162:
+        UnresolvedCall();
+        if (x8 == 0) goto B373;
+        if (x8 == 0) goto B374;
+        if (x8 == 0) goto B654;
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B311;
+
+    B654:
+        if (w8 != 0) goto B168;
+        UnresolvedCall();
+
+    B168:
+        WordingManager.Get(/* … */);
+        if (x8 == 0) goto B377;
+        goto B315;
+
+    B117:
         if (w8 != 0) goto B119;
         UnresolvedCall();
 
@@ -739,6 +1001,8 @@ class APIExecutor
         if (x20 == 0) goto B370;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         goto B61;
+
+    B139:
         if (w8 != 0) goto B141;
         UnresolvedCall();
 
@@ -785,217 +1049,15 @@ class APIExecutor
         if (x20 == 0) goto B370;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         goto B61;
-        FriendUtility.ShowSimpleDialog(/* … */);
-        goto B61;
-        UnresolvedCall();
-        if (x8 == 0) goto B373;
-        if (x8 == 0) goto B374;
-        if (x8 == 0) goto B166;
-        System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B311;
 
-    B166:
-        if (w8 != 0) goto B168;
-        UnresolvedCall();
-
-    B168:
-        WordingManager.Get(/* … */);
-        if (x8 == 0) goto B377;
-        goto B315;
-        if (w8 != 0) goto B172;
-        UnresolvedCall();
-
-    B172:
-        _ = ScreenManager.Instance;
-        if ((w8 & (1UL << 0)) != 0) goto B174;
-        UnresolvedCall();
-
-    B174:
-        if (w8 != 0) goto B176;
-        UnresolvedCall();
-
-    B176:
-        if ((w8 & (1UL << 0)) != 0) goto B178;
-        UnresolvedCall();
-
-    B178:
-        if (x23 != 0) goto B190;
-        if ((w8 & (1UL << 0)) != 0) goto B181;
-        UnresolvedCall();
-
-    B181:
-        if (w8 != 0) goto B183;
-        UnresolvedCall();
-
-    B183:
-        if ((w8 & (1UL << 0)) != 0) goto B185;
-        UnresolvedCall();
-
-    B185:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B187;
-        UnresolvedCall();
-
-    B187:
-        if ((w8 & (1UL << 0)) != 0) goto B189;
-        UnresolvedCall();
-
-    B189:
-        UnresolvedCall();
-
-    B190:
-        if (x20 == 0) goto B370;
-        ScreenManager.Show1ButtonDialog<object>(/* … */);
-        goto B61;
-        if (w8 != 0) goto B194;
-        UnresolvedCall();
-
-    B194:
-        _ = ScreenManager.Instance;
-        if ((w8 & (1UL << 0)) != 0) goto B196;
-        UnresolvedCall();
-
-    B196:
-        if (w8 != 0) goto B198;
-        UnresolvedCall();
-
-    B198:
-        if ((w8 & (1UL << 0)) != 0) goto B200;
-        UnresolvedCall();
-
-    B200:
-        if (x23 != 0) goto B212;
-        if ((w8 & (1UL << 0)) != 0) goto B203;
-        UnresolvedCall();
-
-    B203:
-        if (w8 != 0) goto B205;
-        UnresolvedCall();
-
-    B205:
-        if ((w8 & (1UL << 0)) != 0) goto B207;
-        UnresolvedCall();
-
-    B207:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B209;
-        UnresolvedCall();
-
-    B209:
-        if ((w8 & (1UL << 0)) != 0) goto B211;
-        UnresolvedCall();
-
-    B211:
-        UnresolvedCall();
-
-    B212:
-        if (x20 == 0) goto B370;
-        ScreenManager.Show1ButtonDialog<object>(/* … */);
-        goto B61;
-        if (w8 != 0) goto B216;
-        UnresolvedCall();
-
-    B216:
-        _ = ScreenManager.Instance;
-        if ((w8 & (1UL << 0)) != 0) goto B218;
-        UnresolvedCall();
-
-    B218:
-        if (w8 != 0) goto B220;
-        UnresolvedCall();
-
-    B220:
-        if ((w8 & (1UL << 0)) != 0) goto B222;
-        UnresolvedCall();
-
-    B222:
-        if (x24 != 0) goto B234;
-        if ((w8 & (1UL << 0)) != 0) goto B225;
-        UnresolvedCall();
-
-    B225:
-        if (w8 != 0) goto B227;
-        UnresolvedCall();
-
-    B227:
-        if ((w8 & (1UL << 0)) != 0) goto B229;
-        UnresolvedCall();
-
-    B229:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B231;
-        UnresolvedCall();
-
-    B231:
-        if ((w8 & (1UL << 0)) != 0) goto B233;
-        UnresolvedCall();
-
-    B233:
-        UnresolvedCall();
-
-    B234:
-        if (x20 == 0) goto B370;
-        ScreenManager.Show1ButtonDialog<object>(/* … */);
-        goto B61;
-        if (w8 != 0) goto B238;
-        UnresolvedCall();
-
-    B238:
-        _ = ScreenManager.Instance;
-        if ((w8 & (1UL << 0)) != 0) goto B240;
-        UnresolvedCall();
-
-    B240:
-        if (w8 != 0) goto B242;
-        UnresolvedCall();
-
-    B242:
-        if ((w8 & (1UL << 0)) != 0) goto B244;
-        UnresolvedCall();
-
-    B244:
-        if (x23 != 0) goto B256;
-        if ((w8 & (1UL << 0)) != 0) goto B247;
-        UnresolvedCall();
-
-    B247:
-        if (w8 != 0) goto B249;
-        UnresolvedCall();
-
-    B249:
-        if ((w8 & (1UL << 0)) != 0) goto B251;
-        UnresolvedCall();
-
-    B251:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B253;
-        UnresolvedCall();
-
-    B253:
-        if ((w8 & (1UL << 0)) != 0) goto B255;
-        UnresolvedCall();
-
-    B255:
-        UnresolvedCall();
-
-    B256:
-        if (x20 == 0) goto B370;
-        ScreenManager.Show1ButtonDialog<object>(/* … */);
-        goto B61;
-        if (w8 != 0) goto B260;
-        UnresolvedCall();
-
-    B260:
-        _ = ScreenManager.Instance;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B375;
-        ScreenManager.Show1ButtonDialog<object>(/* … */);
-        goto B61;
+    B656:
+        if (x0 == 0) goto B371;
+        System.String.Contains(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B61;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B378;
+        if (w8 == 0) goto B61;
+        Multiplay.MultiLiveUtility.DisconnectMultiLive(/* … */);
         if (w8 != 0) goto B264;
         UnresolvedCall();
 
@@ -1114,14 +1176,14 @@ class APIExecutor
         if (w8 == 0) goto B322;
         // cmp w8, #1
         if (ArmCondition.NE) goto B61;
-        if (w8 != 0) goto B320;
+        if (w8 != 0) goto B260;
         UnresolvedCall();
 
-    B320:
+    B260:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B379;
+        if (x21 == 0) goto B379;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         goto B61;
 
@@ -1143,7 +1205,7 @@ class APIExecutor
         UnresolvedCall();
 
     B330:
-        if (x25 != 0) goto B342;
+        if (x25 != 0) goto B659;
         if ((w8 & (1UL << 0)) != 0) goto B333;
         UnresolvedCall();
 
@@ -1168,8 +1230,8 @@ class APIExecutor
     B341:
         UnresolvedCall();
 
-    B342:
-        if (x20 == 0) goto B370;
+    B659:
+        if (x21 == 0) goto B370;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B380;
         Common1ButtonDialog.SetMessageBodyText(/* … */);
@@ -1186,14 +1248,14 @@ class APIExecutor
         goto B61;
 
     B347:
-        if (w8 != 0) goto B349;
+        if (w8 != 0) goto B660;
         UnresolvedCall();
 
-    B349:
+    B660:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B385;
+        if (x22 == 0) goto B385;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         goto B61;
 
@@ -1594,10 +1656,10 @@ class APIExecutor
 
     public void SetupInstance(APIExecutor apiexec)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 

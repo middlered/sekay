@@ -78,6 +78,9 @@ class LotteryGameUtility
         if (x20 == 0) goto B19;
         goto B8;
 
+    B35:
+        UnresolvedCall();
+
     B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B33;
@@ -90,7 +93,7 @@ class LotteryGameUtility
         if (x0 == 0) goto B33;
         if (x8 == 0) goto B33;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B34;
+        if (ArmCondition.HS) goto B37;
         if (x8 == 0) goto B33;
         // cmp w8, w19
         if (ArmCondition.NE) goto B7;
@@ -98,9 +101,10 @@ class LotteryGameUtility
         if (x0 == 0) goto B33;
         if (x8 == 0) goto B33;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B34;
+        if (ArmCondition.LO) goto B35;
+
+    B37:
         UnresolvedCall();
-        goto B7;
 
     B19:
 
@@ -112,7 +116,7 @@ class LotteryGameUtility
         if (x0 == 0) goto B33;
         if (x8 == 0) goto B33;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B34;
+        if (ArmCondition.HS) goto B37;
         if (x8 == 0) goto B33;
         // cmp w8, w19
         if (ArmCondition.EQ) goto B30;
@@ -128,18 +132,15 @@ class LotteryGameUtility
         if (x0 == 0) goto B33;
         if (x8 == 0) goto B33;
         // cmp w22, w8
-        if (ArmCondition.HS) goto B34;
+        if (ArmCondition.HS) goto B37;
 
     B33:
-        UnresolvedCall();
-
-    B34:
         UnresolvedCall();
     }
 
     public static UniTask RunGameAsync(MasterOmikujiGroup omikujiGroup, MasterOmikujiCost cost)
     {
-        // Async MoveNext: 3260 bytes, 197 blocks, 79 conditional branches.
+        // Async MoveNext: 3180 bytes, 191 blocks, 73 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
@@ -156,11 +157,11 @@ class LotteryGameUtility
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 6, 3428 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 3348 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

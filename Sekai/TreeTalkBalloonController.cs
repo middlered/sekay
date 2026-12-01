@@ -26,11 +26,11 @@ class TreeTalkBalloonController
 
     public void Init(MonoBehaviour executor, AreaObjectWorldTree refSpawnTree, Camera areaCamera, Camera uiCamera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -82,11 +82,11 @@ class TreeTalkBalloonController
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B15;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B13:
-        if (x20 == 0) goto B15;
+    B18:
+        if (x0 == 0) goto B15;
         UnityEngine.Transform.set_localScale(/* … */);
         return Result();
 

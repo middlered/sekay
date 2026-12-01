@@ -90,14 +90,14 @@ class Object3DTargetRotator
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
 
-    B3:
-        if (w8 != 0) goto B5;
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
         if (x20 == 0) goto B13;
         UnityEngine.Transform.set_rotation(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -111,7 +111,7 @@ class Object3DTargetRotator
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B14;
 
     B12:
         return;
@@ -132,12 +132,13 @@ class Object3DTargetRotator
     B3:
         UnityEngine.Input.GetMouseButton(/* … */);
         if (w0 == 0) goto B11;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         _ = UnityEngine.Input.mousePosition;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B7:
+    B17:
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -148,9 +149,9 @@ class Object3DTargetRotator
 
     B11:
         UnityEngine.Input.GetMouseButtonUp(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B18;
 
-    B13:
+    B18:
         return;
     }
 

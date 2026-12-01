@@ -34,7 +34,8 @@ class UIPartsTabImage
 
     B7:
         if (x8 == 0) goto B11;
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         UIPartsTabImage.On(/* … */);
         return;
 
@@ -58,7 +59,8 @@ class UIPartsTabImage
     private void KillPressTween()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         TailCall(DG.Tweening.TweenExtensions.Kill);
 
     B3:
@@ -120,7 +122,8 @@ class UIPartsTabImage
         // cmp w8, #1
         if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B5;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B5:
@@ -142,7 +145,8 @@ class UIPartsTabImage
         // cmp w8, #1
         if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B5;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B5:
@@ -160,26 +164,28 @@ class UIPartsTabImage
     public void OnPointerDown(PointerEventData pointerEventData)
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B5;
-        if (x0 == 0) goto B4;
-        if (w8 == 0) goto B4;
+        if (ArmCondition.NE) goto B10;
+        if (x0 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B4:
+    B9:
         _ = UnityEngine.Component.transform;
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
         TailCall(Unresolved);
 
-    B5:
+    B10:
         return;
     }
 
     public void OnPointerUp(PointerEventData pointerEventData)
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B4;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B4:
@@ -187,14 +193,15 @@ class UIPartsTabImage
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
         TailCall(Unresolved);
 
-    B5:
+    B9:
         return;
     }
 
     private void ResetScale()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B3:
@@ -208,11 +215,12 @@ class UIPartsTabImage
 
     private void ScalePointerDown()
     {
-        if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        if (x0 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B3:
+    B5:
         _ = UnityEngine.Component.transform;
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
         TailCall(Unresolved);
@@ -221,7 +229,8 @@ class UIPartsTabImage
     private void ScalePointerUp()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B3:

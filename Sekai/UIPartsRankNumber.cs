@@ -20,7 +20,6 @@ class UIPartsRankNumber
     {
         if (w1 == 0) goto B2;
         UnresolvedCall();
-        // fcmp s0, s1
         return Result();
 
     B2:
@@ -106,12 +105,12 @@ class UIPartsRankNumber
     B17:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -143,21 +142,21 @@ class UIPartsRankNumber
 
     B31:
         UnresolvedCall();
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
 
-    B35:
+    B40:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B27;
         UnresolvedCall();
 
-    B38:
+    B43:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -220,7 +219,7 @@ class UIPartsRankNumber
 
     B22:
         if (x21 == 0) goto B35;
-        goto B29;
+        goto B39;
 
     B24:
         if (x0 == 0) goto B35;
@@ -231,7 +230,7 @@ class UIPartsRankNumber
     B27:
         if (x21 == 0) goto B35;
 
-    B29:
+    B39:
         CallIndirect(x9);
 
     B30:
@@ -259,7 +258,6 @@ class UIPartsRankNumber
         UIPartsRankNumber.Initialize(/* … */);
         if (w22 == 0) goto B2;
         UnresolvedCall();
-        // fcmp s0, s1
         goto B3;
 
     B2:
@@ -274,7 +272,6 @@ class UIPartsRankNumber
         UIPartsRankNumber.Initialize(/* … */);
         if (w22 == 0) goto B2;
         UnresolvedCall();
-        // fcmp s0, s1
         goto B3;
 
     B2:

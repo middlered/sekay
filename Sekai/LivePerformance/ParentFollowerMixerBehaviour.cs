@@ -83,27 +83,27 @@ class ParentFollowerMixerBehaviour
         if (x0 == 0) goto B63;
         UnityEngine.GameObject.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B22;
-        if (w8 != 0) goto B24;
+        if (w9 == 0) goto B70;
 
-    B20:
-        UnresolvedCall();
+    B68:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B57;
-        goto B25;
+        if ((w0 & (1UL << 0)) == 0) goto B25;
+        goto B57;
 
     B22:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B63;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
-        if (w8 == 0) goto B20;
+        if (w9 != 0) goto B68;
 
-    B24:
+    B70:
+        UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B57;
 
     B25:
-        if (x8 == 0) goto B50;
-        if (x8 == 0) goto B50;
+        if (x8 == 0) goto B71;
+        if (x8 == 0) goto B71;
         if (x23 == 0) goto B63;
         UnresolvedCall();
         if (w0 == 0) goto B31;
@@ -111,6 +111,19 @@ class ParentFollowerMixerBehaviour
         if (ArmCondition.LT) goto B32;
         System.Array.Clear(/* … */);
         goto B32;
+
+    B71:
+        if (x8 == 0) goto B63;
+        if ((w8 & (1UL << 0)) != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
+        UnityEngine.Transform.set_position(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B76;
+        UnresolvedCall();
+
+    B76:
+        goto B83;
 
     B31:
 
@@ -137,7 +150,7 @@ class ParentFollowerMixerBehaviour
 
     B42:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B50;
+        if (w0 != 0) goto B77;
         UnresolvedCall();
         CallConstructor<StreamingLive.ParentFollowInfo>(/* … */);
         if (x24 == 0) goto B63;
@@ -153,24 +166,6 @@ class ParentFollowerMixerBehaviour
         if (w8 != 0) goto B42;
         goto B41;
 
-    B50:
-        if (x8 == 0) goto B63;
-        if (w8 != 0) goto B53;
-        UnresolvedCall();
-
-    B53:
-        UnityEngine.Transform.set_position(/* … */);
-        if (w8 != 0) goto B55;
-        UnresolvedCall();
-
-    B55:
-
-    B56:
-        UnityEngine.Transform.set_rotation(/* … */);
-
-    B57:
-        return;
-
     B58:
         if (x0 == 0) goto B63;
         StreamingLive.ParentFollower.SetFollowInfos(/* … */);
@@ -178,6 +173,26 @@ class ParentFollowerMixerBehaviour
         // fcmp s9, #0.0
         if (ArmCondition.LE) goto B62;
         goto B57;
+
+    B77:
+        if (x8 == 0) goto B63;
+        if ((w8 & (1UL << 0)) != 0) goto B80;
+        UnresolvedCall();
+
+    B80:
+        UnityEngine.Transform.set_position(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B82;
+        UnresolvedCall();
+
+    B82:
+
+    B83:
+
+    B56:
+        UnityEngine.Transform.set_rotation(/* … */);
+
+    B57:
+        return;
 
     B62:
         UnresolvedCall();
@@ -215,23 +230,23 @@ class ParentFollowerMixerBehaviour
     B7:
         if (x19 == 0) goto B17;
         UnityEngine.Component.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B18;
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
     B11:
         UnityEngine.Object.Destroy(/* … */);
 
-    B12:
-        if (w8 != 0) goto B14;
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B14:
+    B19:
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B16:
+    B20:
         UnityEngine.Transform.set_localRotation(/* … */);
         return;
 

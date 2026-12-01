@@ -139,24 +139,24 @@ class MultiLiveContentView
         if (x21 == 0) goto B38;
         UI.CustomTextMesh.SetText(/* … */);
         if (x20 == 0) goto B29;
-        if (w8 == 0) goto B24;
-        if (x21 != 0) goto B28;
+        if (w8 == 0) goto B42;
+        if (x1 != 0) goto B44;
         goto B25;
 
-    B24:
+    B42:
         UnresolvedCall();
-        if (x21 != 0) goto B28;
+        if (x1 != 0) goto B44;
 
     B25:
-        if (w9 != 0) goto B27;
+        if (w9 != 0) goto B43;
         UnresolvedCall();
 
-    B27:
+    B43:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B28:
+    B44:
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
         System.Int32.ToString(/* … */);
         if (x0 != 0) goto B30;

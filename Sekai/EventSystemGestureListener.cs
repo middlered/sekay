@@ -23,7 +23,7 @@ class EventSystemGestureListener
 
     public void AddGestureHandler(EventSystemGestureHandler handler)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -86,12 +86,12 @@ class EventSystemGestureListener
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B19:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -199,12 +199,12 @@ class EventSystemGestureListener
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -478,7 +478,7 @@ class EventSystemGestureListener
 
     public void RemoveGestureHandler(EventSystemGestureHandler handler)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -531,55 +531,57 @@ class EventSystemGestureListener
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B54;
-        if (x9 == 0) goto B54;
+        if (x8 == 0) goto B56;
+        if (x9 == 0) goto B56;
         // cmp w9, #2
-        if (x8 == 0) goto B54;
+        if (x8 == 0) goto B56;
 
     B6:
         // cmp x20, x9
         if (ArmCondition.GE) goto B18;
-        if (x0 == 0) goto B54;
+        if (x0 == 0) goto B56;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B54;
-        if (x22 == 0) goto B54;
+        if (x8 == 0) goto B56;
+        if (x22 == 0) goto B56;
         // cmp x20, x9
-        if (ArmCondition.HS) goto B55;
-        if (x8 == 0) goto B54;
-        if (x0 == 0) goto B54;
+        if (ArmCondition.HS) goto B54;
+        if (x8 == 0) goto B56;
+        if (x0 == 0) goto B56;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B54;
-        if (x22 == 0) goto B54;
+        if (x8 == 0) goto B56;
+        if (x22 == 0) goto B56;
         // cmp x20, x9
-        if (ArmCondition.HS) goto B55;
+        if (ArmCondition.HS) goto B54;
         if (x8 != 0) goto B6;
-        goto B54;
+
+    B56:
+        UnresolvedCall();
 
     B18:
-        if (x0 == 0) goto B54;
+        if (x0 == 0) goto B56;
         // cmp w9, #1
         if (ArmCondition.LT) goto B27;
         if (ArmCondition.NE) goto B28;
-        if (x8 == 0) goto B47;
+        if (x8 == 0) goto B64;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B54;
-        if (w8 == 0) goto B37;
+        if (x8 == 0) goto B56;
+        if ((w8 & (1UL << 0)) == 0) goto B59;
         if (w8 == 0) goto B38;
 
     B25:
         if (x0 != 0) goto B39;
-        goto B54;
+        goto B56;
 
     B27:
-        goto B47;
+        goto B64;
 
     B28:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B54;
-        if (x0 == 0) goto B54;
+        if (x8 == 0) goto B56;
+        if (x0 == 0) goto B56;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B54;
-        if (x1 == 0) goto B54;
+        if (x8 == 0) goto B56;
+        if (x1 == 0) goto B56;
         // cmp w8, #2
         if (ArmCondition.LT) goto B34;
         goto B35;
@@ -587,55 +589,49 @@ class EventSystemGestureListener
     B34:
 
     B35:
-        if (x0 == 0) goto B47;
+        if (x0 == 0) goto B64;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.Invoke(/* … */);
-        goto B47;
+        goto B64;
 
-    B37:
+    B59:
         UnresolvedCall();
         if (w8 != 0) goto B25;
 
     B38:
         UnresolvedCall();
-        if (x0 == 0) goto B54;
+        if (x0 == 0) goto B56;
 
     B39:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B54;
-        if (w8 == 0) goto B52;
-        if (w8 == 0) goto B53;
+        if (x8 == 0) goto B56;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
+        UnresolvedCall();
+
+    B62:
+        if (w8 != 0) goto B42;
+        UnresolvedCall();
 
     B42:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B47;
-        if (x0 == 0) goto B54;
+        if (ArmCondition.LE) goto B64;
+        if (x0 == 0) goto B56;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B54;
+        if (x20 == 0) goto B56;
         UnresolvedCall();
-        if (x0 == 0) goto B54;
+        if (x0 == 0) goto B56;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.Invoke(/* … */);
 
-    B47:
-        if (w8 == 0) goto B51;
-        if (w8 != 0) goto B51;
+    B64:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B51;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
         if (x0 == 0) goto B51;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.Invoke(/* … */);
 
     B51:
         return;
 
-    B52:
-        UnresolvedCall();
-        if (w8 != 0) goto B42;
-
-    B53:
-        UnresolvedCall();
-        goto B42;
-
     B54:
-        UnresolvedCall();
-
-    B55:
         UnresolvedCall();
     }
 

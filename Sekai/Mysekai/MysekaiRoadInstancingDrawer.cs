@@ -59,7 +59,7 @@ class MysekaiRoadInstancingDrawer
         // cmp x22, x9
         if (ArmCondition.HS) goto B37;
         if (x0 == 0) goto B14;
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
         if (w8 == 0) goto B5;
         if (x8 == 0) goto B38;
         // cmp x22, x9
@@ -204,7 +204,8 @@ class MysekaiRoadInstancingDrawer
         if (x8 == 0) goto B15;
         if (w9 == 0) goto B87;
         if (x20 == 0) goto B86;
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B8;
         UnityEngine.GraphicsBuffer.Dispose(/* … */);
 
@@ -233,7 +234,8 @@ class MysekaiRoadInstancingDrawer
         // tst w9, #0xfffffffe
         if (ArmCondition.EQ) goto B87;
         if (x20 == 0) goto B86;
-        if (w8 == 0) goto B32;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B32;
         if (x0 == 0) goto B25;
         UnityEngine.GraphicsBuffer.Dispose(/* … */);
 
@@ -263,7 +265,8 @@ class MysekaiRoadInstancingDrawer
         // cmp x9, #3
         if (ArmCondition.LO) goto B87;
         if (x20 == 0) goto B86;
-        if (w8 == 0) goto B49;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B49;
         if (x0 == 0) goto B42;
         UnityEngine.GraphicsBuffer.Dispose(/* … */);
 
@@ -293,7 +296,8 @@ class MysekaiRoadInstancingDrawer
         // tst w9, #0xfffffffc
         if (ArmCondition.EQ) goto B87;
         if (x20 == 0) goto B86;
-        if (w8 == 0) goto B66;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B66;
         if (x0 == 0) goto B59;
         UnityEngine.GraphicsBuffer.Dispose(/* … */);
 
@@ -365,7 +369,7 @@ class MysekaiRoadInstancingDrawer
 
     public void OnUpdate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B115;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -377,15 +381,17 @@ class MysekaiRoadInstancingDrawer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B110;
-        if (w8 == 0) goto B110;
-        if (w8 == 0) goto B7;
+    B115:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B110;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B110;
+        if (w9 == 0) goto B119;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
         goto B110;
 
-    B7:
+    B119:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B110;
@@ -394,7 +400,8 @@ class MysekaiRoadInstancingDrawer
         if (x8 == 0) goto B113;
         // cmp w25, #1
         if (ArmCondition.LT) goto B110;
-        if (w8 == 0) goto B58;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B58;
 
     B12:
         if (x0 == 0) goto B113;
@@ -666,12 +673,12 @@ class MysekaiRoadInstancingDrawer
     B17:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B131;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B131:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -711,12 +718,12 @@ class MysekaiRoadInstancingDrawer
     B36:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B46;
-        if ((w9 & (1UL << 0)) != 0) goto B40;
+        if ((w9 & (1UL << 0)) != 0) goto B132;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B41;
         goto B42;
 
-    B40:
+    B132:
         if ((w9 & (1UL << 0)) != 0) goto B42;
 
     B41:
@@ -900,44 +907,44 @@ class MysekaiRoadInstancingDrawer
     B108:
         UnresolvedCall();
         UnresolvedCall();
-        goto B126;
-        goto B126;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B126;
-        goto B126;
-        goto B126;
-        goto B126;
-        goto B122;
-        goto B126;
+        goto B137;
+        goto B137;
+        goto B133;
+        goto B133;
+        goto B133;
+        goto B133;
+        goto B133;
+        goto B133;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B133;
+        goto B137;
 
-    B122:
+    B133:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B125;
+        if (ArmCondition.NE) goto B136;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B47;
         UnresolvedCall();
 
-    B125:
+    B136:
         UnresolvedCall();
         goto B130;
 
-    B126:
+    B137:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B129;
+        if (ArmCondition.NE) goto B124;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B29;
         UnresolvedCall();
 
-    B129:
+    B124:
         UnresolvedCall();
 
     B130:
@@ -1016,12 +1023,12 @@ class MysekaiRoadInstancingDrawer
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -1035,14 +1042,14 @@ class MysekaiRoadInstancingDrawer
 
     B17:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B21;
-        if (x28 == 0) goto B33;
+        if ((w0 & (1UL << 0)) == 0) goto B52;
+        if (x27 == 0) goto B33;
         if (x8 == 0) goto B34;
         UnresolvedCall();
         goto B22;
 
-    B21:
-        if (x28 == 0) goto B31;
+    B52:
+        if (x27 == 0) goto B31;
 
     B22:
         if ((w8 & (1UL << 0)) != 0) goto B24;
@@ -1085,26 +1092,26 @@ class MysekaiRoadInstancingDrawer
 
     B36:
         UnresolvedCall();
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
 
-    B45:
+    B53:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B48;
+        if (ArmCondition.NE) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B30;
         UnresolvedCall();
 
-    B48:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1112,14 +1119,15 @@ class MysekaiRoadInstancingDrawer
 
     public void Setup(MysekaiFixtureId fixtureId, MysekaiFixtureColorId colorId, Texture2D texture2D, Material material, Mesh mesh)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B47:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
         if (x8 == 0) goto B45;
         if (w9 == 0) goto B46;
         if (w8 != 0) goto B7;
@@ -1159,11 +1167,11 @@ class MysekaiRoadInstancingDrawer
     B24:
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B26:
-        if (x23 == 0) goto B45;
+    B48:
+        if (x22 == 0) goto B45;
         UnityEngine.MaterialPropertyBlock.SetTexture(/* … */);
         CallConstructor<UnityEngine.RenderParams>(/* … */);
         UnresolvedCall();
@@ -1173,11 +1181,11 @@ class MysekaiRoadInstancingDrawer
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B31:
-        if (x23 == 0) goto B45;
+    B50:
+        if (x22 == 0) goto B45;
         UnityEngine.MaterialPropertyBlock.SetTexture(/* … */);
         CallConstructor<UnityEngine.RenderParams>(/* … */);
         UnresolvedCall();
@@ -1188,11 +1196,11 @@ class MysekaiRoadInstancingDrawer
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B51;
         UnresolvedCall();
 
-    B36:
-        if (x23 == 0) goto B45;
+    B51:
+        if (x22 == 0) goto B45;
         UnityEngine.MaterialPropertyBlock.SetTexture(/* … */);
         CallConstructor<UnityEngine.RenderParams>(/* … */);
         UnresolvedCall();
@@ -1203,11 +1211,11 @@ class MysekaiRoadInstancingDrawer
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
-        if (w8 != 0) goto B41;
+        if (w8 != 0) goto B52;
         UnresolvedCall();
 
-    B41:
-        if (x23 == 0) goto B45;
+    B52:
+        if (x22 == 0) goto B45;
         UnityEngine.MaterialPropertyBlock.SetTexture(/* … */);
         CallConstructor<UnityEngine.RenderParams>(/* … */);
         UnresolvedCall();

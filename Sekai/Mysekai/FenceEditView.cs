@@ -21,7 +21,7 @@ class FenceEditView
 
     public void ClearPlannedFixtureList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,21 +31,21 @@ class FenceEditView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B23;
+        if (x21 == 0) goto B23;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -125,12 +125,12 @@ class FenceEditView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -211,10 +211,10 @@ class FenceEditView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -244,10 +244,10 @@ class FenceEditView
         // Async call: System.Linq.Enumerable.ElementAt<__Il2CppFullySharedGenericType> x3
         // Async call: UnityEngine.GameObject.SetActive x2
         // Generated implementations: 4, 2380 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

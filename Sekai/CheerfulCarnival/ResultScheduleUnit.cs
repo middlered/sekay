@@ -93,21 +93,21 @@ class ResultScheduleUnit
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B46;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B46;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B46;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B46;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B46;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B46;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B46;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B46;
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp w21, #1
         if (ArmCondition.EQ) goto B19;
@@ -125,10 +125,10 @@ class ResultScheduleUnit
         System.DateTime.AddMinutes(/* … */);
         _ = System.DateTime.Second;
         System.DateTime.AddSeconds(/* … */);
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B17:
+    B44:
         WordingManager.Get(/* … */);
         _ = System.DateTime.Month;
         UnresolvedCall();
@@ -137,10 +137,13 @@ class ResultScheduleUnit
         _ = System.DateTime.Hour;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x19 != 0) goto B42;
+        if (x19 == 0) goto B46;
 
-    B18:
-        UnresolvedCall();
+    B42:
+        CallIndirect(x9);
+
+    B43:
+        return;
 
     B19:
         if (w8 != 0) goto B21;
@@ -170,7 +173,7 @@ class ResultScheduleUnit
 
     B30:
         _ = System.TimeSpan.Days;
-        goto B41;
+        goto B45;
 
     B31:
         UnresolvedCall();
@@ -202,16 +205,13 @@ class ResultScheduleUnit
     B40:
         _ = System.TimeSpan.Hours;
 
-    B41:
+    B45:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x19 == 0) goto B18;
+        if (x19 != 0) goto B42;
 
-    B42:
-        CallIndirect(x9);
-
-    B43:
-        return;
+    B46:
+        UnresolvedCall();
     }
 
     private void SetResult(ResultScheduleUnit.ResultType resultType)
@@ -223,9 +223,9 @@ class ResultScheduleUnit
 
     B2:
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B7;
-        // cmp w20, #1
         if (ArmCondition.EQ) goto B9;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B7;
         if (w20 != 0) goto B12;
         if (x0 == 0) goto B14;
         goto B11;
@@ -272,11 +272,11 @@ class ResultScheduleUnit
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B13:
-        if (x20 == 0) goto B16;
+    B19:
+        if (x0 == 0) goto B16;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.transform;

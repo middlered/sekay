@@ -143,19 +143,19 @@ class UserMvDeckData
 
     B4:
         PersistentDataUtility.Delete<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         TailCall(Unresolved);
     }
 
     public static void DeleteCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -182,7 +182,7 @@ class UserMvDeckData
         if (x19 == 0) goto B9;
         if (x8 == 0) goto B10;
 
-    B8:
+    B11:
         UnresolvedCall();
         return Result();
 
@@ -191,12 +191,12 @@ class UserMvDeckData
         CallConstructor<System.Object>(/* … */);
         UserMvDeckData.CreateUserMvDeck(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B8;
+        if (x8 != 0) goto B11;
 
     B10:
         UserMvDeckData.CreateUserMvDeck(/* … */);
         UnresolvedCall();
-        goto B8;
+        goto B11;
     }
 
     public static void SaveToStorage(UserMvDeckData data)
@@ -207,20 +207,20 @@ class UserMvDeckData
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }
 
     private void SetDefaultValueIfNeeded()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UserMvDeckData.CreateUserMvDeck(/* … */);
         TailCall(Unresolved);
     }

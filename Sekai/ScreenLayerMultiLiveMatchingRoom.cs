@@ -17,7 +17,7 @@ class ScreenLayerMultiLiveMatchingRoom
 
     private IEnumerator AnnounceDecidedMember()
     {
-        // Generated implementations: 6, 680 bytes total.
+        // Generated implementations: 6, 656 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -37,7 +37,7 @@ class ScreenLayerMultiLiveMatchingRoom
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
-    B3:
+    B9:
         if (x0 == 0) goto B8;
         CallIndirect(x9);
         TailCall(Unresolved);
@@ -49,7 +49,7 @@ class ScreenLayerMultiLiveMatchingRoom
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B9;
 
     B7:
         return;
@@ -112,7 +112,7 @@ class ScreenLayerMultiLiveMatchingRoom
 
     private MusicViewDataBase GetRandomReleasedMusic(IEnumerable<MusicDifficulty> musicDifficultyTypes)
     {
-        // Generated implementations: 3, 1256 bytes total.
+        // Generated implementations: 3, 1240 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -133,42 +133,34 @@ class ScreenLayerMultiLiveMatchingRoom
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
-        if (w8 == 0) goto B24;
-        TimeUtility.GetCurrentTimestamp(/* … */);
-        if (w8 == 0) goto B25;
-
-    B22:
-        if (x8 != 0) goto B6;
-        goto B18;
-
-    B24:
+        if (w8 != 0) goto B28;
         UnresolvedCall();
-        TimeUtility.GetCurrentTimestamp(/* … */);
-        if (w8 != 0) goto B22;
 
-    B25:
+    B28:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
+
+    B30:
         if (x8 == 0) goto B18;
-
-    B6:
         if (x8 == 0) goto B18;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B9:
-        if (x20 != 0) goto B13;
-        if (w9 != 0) goto B12;
+    B32:
+        if (x1 != 0) goto B35;
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B12:
+    B34:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B35:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
@@ -203,7 +195,7 @@ class ScreenLayerMultiLiveMatchingRoom
 
     private IEnumerator HandleMusicSelection()
     {
-        // Generated implementations: 6, 948 bytes total.
+        // Generated implementations: 6, 952 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -308,7 +300,7 @@ class ScreenLayerMultiLiveMatchingRoom
 
     B8:
         // cmp x20, x9
-        if (ArmCondition.GE) goto B12;
+        if (ArmCondition.GE) goto B78;
         if (x0 == 0) goto B11;
         MultiLiveMatchingRoomPlayerCell.Empty(/* … */);
         if (x8 != 0) goto B8;
@@ -316,14 +308,14 @@ class ScreenLayerMultiLiveMatchingRoom
     B11:
         UnresolvedCall();
 
-    B12:
+    B78:
         ScreenLayerMultiLiveMatchingRoom.SetupMatchingController(/* … */);
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B80;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
         goto B37;
 
-    B15:
+    B80:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B37;
@@ -333,14 +325,14 @@ class ScreenLayerMultiLiveMatchingRoom
         _ = CheerfulCarnival.MultiplayControllerBase<object>.InRoom;
         if ((w0 & (1UL << 0)) == 0) goto B37;
         ScreenLayerMultiLiveMatchingRoom.SetupStampScreen(/* … */);
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B81;
         UnresolvedCall();
 
-    B20:
+    B81:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         UnresolvedCall();
         if (w8 != 0) goto B23;
         UnresolvedCall();
@@ -508,7 +500,7 @@ class ScreenLayerMultiLiveMatchingRoom
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
-    B3:
+    B9:
         if (x0 == 0) goto B8;
         CallIndirect(x9);
         TailCall(Unresolved);
@@ -520,7 +512,7 @@ class ScreenLayerMultiLiveMatchingRoom
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B9;
 
     B7:
         return;
@@ -557,16 +549,16 @@ class ScreenLayerMultiLiveMatchingRoom
         TailCall(Sekai.ScreenLayerMultiLiveMatchingRoom.OnClickOKDecideCurrentMemeberConfirmDialog);
 
     B7:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B9:
+    B19:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B16;
+        if (x23 == 0) goto B16;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -754,26 +746,26 @@ class ScreenLayerMultiLiveMatchingRoom
         // cmp w8, #2
         if (ArmCondition.LT) goto B13;
         ScreenLayerMultiLiveMatchingRoom.OnFixedParty(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if (w9 == 0) goto B19;
 
-    B8:
+    B16:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
 
-    B9:
+    B17:
         if (x0 == 0) goto B14;
         CallIndirect(x9);
         TailCall(Unresolved);
 
-    B11:
+    B18:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B16;
 
-    B12:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B9;
+        if (w0 != 0) goto B17;
 
     B13:
         return;
@@ -784,7 +776,7 @@ class ScreenLayerMultiLiveMatchingRoom
 
     public void OnClickPublishRoom()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -802,14 +794,14 @@ class ScreenLayerMultiLiveMatchingRoom
         UnresolvedCall();
         if (x8 == 0) goto B10;
         Multiplay.MultiLiveUtility.DeterminePublishLobbyForNormal(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B10;
+        if (x23 == 0) goto B10;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
@@ -837,12 +829,12 @@ class ScreenLayerMultiLiveMatchingRoom
         UnresolvedCall();
 
     B5:
-        if ((w8 & (1UL << 0)) == 0) goto B16;
-        if (w8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+        if (w9 == 0) goto B27;
 
-    B7:
+    B25:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B18;
+        if (w0 != 0) goto B28;
         goto B20;
 
     B9:
@@ -868,16 +860,16 @@ class ScreenLayerMultiLiveMatchingRoom
         if (x1 != 0) goto B4;
         goto B5;
 
-    B16:
+    B26:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B25;
 
-    B17:
+    B27:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B20;
 
-    B18:
+    B28:
         if (x0 == 0) goto B23;
         CallIndirect(x9);
         UnresolvedCall();
@@ -922,7 +914,7 @@ class ScreenLayerMultiLiveMatchingRoom
 
     B8:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B12;
+        if (w0 != 0) goto B21;
         goto B14;
 
     B10:
@@ -934,7 +926,7 @@ class ScreenLayerMultiLiveMatchingRoom
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B14;
 
-    B12:
+    B21:
         if (x0 == 0) goto B20;
         CallIndirect(x9);
         UnresolvedCall();
@@ -987,14 +979,14 @@ class ScreenLayerMultiLiveMatchingRoom
         if (w0 != 0) goto B13;
 
     B8:
-        if ((w8 & (1UL << 0)) == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
 
-    B9:
-        if (w8 == 0) goto B18;
+    B25:
+        if (w9 == 0) goto B28;
 
-    B10:
+    B26:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B19;
+        if (w0 != 0) goto B29;
         goto B21;
 
     B12:
@@ -1009,18 +1001,18 @@ class ScreenLayerMultiLiveMatchingRoom
         CallIndirect(x9);
         if (x0 == 0) goto B24;
         CheerfulCarnival.MultiplayControllerBase<object>.Destroy(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
 
-    B17:
+    B27:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B26;
 
-    B18:
+    B28:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B21;
 
-    B19:
+    B29:
         if (x0 == 0) goto B24;
         CallIndirect(x9);
         UnresolvedCall();
@@ -1072,7 +1064,7 @@ class ScreenLayerMultiLiveMatchingRoom
     B6:
         ScreenManager.GetNextUIScreenType(/* … */);
         // cmp w0, #0x27
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B30;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -1084,8 +1076,8 @@ class ScreenLayerMultiLiveMatchingRoom
         if (x0 == 0) goto B29;
         ScreenLayerHeader.set_EnableButton(/* … */);
 
-    B12:
-        if (w8 == 0) goto B17;
+    B30:
+        if (w9 == 0) goto B32;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B18;
 
@@ -1097,7 +1089,7 @@ class ScreenLayerMultiLiveMatchingRoom
         if (x0 != 0) goto B21;
         goto B29;
 
-    B17:
+    B32:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B14;
@@ -1185,10 +1177,10 @@ class ScreenLayerMultiLiveMatchingRoom
         ScreenManager.GetNextUIScreenType(/* … */);
         // cmp w0, #0x2a
         if (ArmCondition.EQ) goto B23;
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B21:
+    B26:
         if (x0 == 0) goto B24;
         OutGameController.PlayBgm(/* … */);
 
@@ -1295,7 +1287,7 @@ class ScreenLayerMultiLiveMatchingRoom
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B57;
         goto B55;
 
     B4:
@@ -1315,7 +1307,7 @@ class ScreenLayerMultiLiveMatchingRoom
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B55;
 
-    B6:
+    B57:
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B55;
@@ -1461,12 +1453,12 @@ class ScreenLayerMultiLiveMatchingRoom
         UnresolvedCall();
 
     B8:
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B30;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B12;
         goto B16;
 
-    B11:
+    B30:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B16;
@@ -1489,7 +1481,7 @@ class ScreenLayerMultiLiveMatchingRoom
 
     B19:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B25;
+        if (w0 != 0) goto B31;
 
     B20:
         if ((w8 & (1UL << 0)) != 0) goto B22;
@@ -1513,7 +1505,7 @@ class ScreenLayerMultiLiveMatchingRoom
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B20;
 
-    B25:
+    B31:
         if (x0 == 0) goto B28;
         CallIndirect(x9);
         UnresolvedCall();
@@ -1890,13 +1882,13 @@ class ScreenLayerMultiLiveMatchingRoom
         _ = MultiLive.MultiLiveRoomMatchingController.RoomAdapter;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B22;
+        if (x22 == 0) goto B22;
         UnresolvedCall();
         if (x0 == 0) goto B22;
         _ = MultiLive.MultiLiveRoomMatchingController.RoomAdapter;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B22;
+        if (x22 == 0) goto B22;
         UnresolvedCall();
         if (x8 == 0) goto B22;
         UnresolvedCall();
@@ -1907,7 +1899,7 @@ class ScreenLayerMultiLiveMatchingRoom
         _ = MultiLive.MultiLiveRoomMatchingController.RoomAdapter;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B22;
+        if (x22 == 0) goto B22;
         UnresolvedCall();
         if (x8 == 0) goto B22;
         UnresolvedCall();
@@ -2007,10 +1999,10 @@ class ScreenLayerMultiLiveMatchingRoom
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B16;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B13:
+    B19:
         if (x8 == 0) goto B16;
         UnresolvedCall();
         if (x19 == 0) goto B16;
@@ -2080,10 +2072,10 @@ class ScreenLayerMultiLiveMatchingRoom
         if (x0 == 0) goto B16;
         _ = MultiLive.MultiLiveRoomBase.IsCustomRoom;
         // cmp w0, #0
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B11:
+    B19:
         WordingManager.Get(/* … */);
         if (x0 == 0) goto B16;
         UI.UIPartsCommonButton.SetText(/* … */);
@@ -2244,20 +2236,20 @@ class ScreenLayerMultiLiveMatchingRoom
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
         MultiLive.MatchingRoom.CheckAllPlayerMatchingState(/* … */);
+        // cmp w20, #1
         // cmp w21, #4
-        // ccmp w20, #1, #0, lo
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if ((w20 & (1UL << 0)) != 0) goto B25;
-        if ((w8 & (1UL << 0)) == 0) goto B23;
-        if (w8 == 0) goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        if (w9 == 0) goto B32;
 
-    B17:
+    B29:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B25;
 
-    B18:
+    B30:
         if (x0 == 0) goto B26;
         CallIndirect(x9);
         TailCall(Unresolved);
@@ -2268,14 +2260,14 @@ class ScreenLayerMultiLiveMatchingRoom
         if (x0 == 0) goto B26;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B23:
+    B31:
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B29;
 
-    B24:
+    B32:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B18;
+        if (w0 != 0) goto B30;
 
     B25:
         return;
@@ -2349,7 +2341,7 @@ class ScreenLayerMultiLiveMatchingRoom
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         _ = MultiLive.MultiLiveRoomBase.IsMasterClient;
-        if (x0 == 0) goto B10;
+        if (x8 == 0) goto B10;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
     B10:
@@ -2371,12 +2363,12 @@ class ScreenLayerMultiLiveMatchingRoom
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -2415,22 +2407,22 @@ class ScreenLayerMultiLiveMatchingRoom
 
     B21:
         UnresolvedCall();
-        goto B26;
-        goto B26;
-        goto B26;
-        goto B26;
-        goto B26;
+        goto B31;
+        goto B31;
+        goto B31;
+        goto B31;
+        goto B31;
 
-    B26:
+    B31:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B29;
+        if (ArmCondition.NE) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B16;
         UnresolvedCall();
 
-    B29:
+    B34:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

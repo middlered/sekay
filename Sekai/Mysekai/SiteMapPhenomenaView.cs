@@ -182,10 +182,10 @@ class SiteMapPhenomenaView
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B27;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B22;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B22:
+    B30:
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         return;
 
@@ -208,28 +208,28 @@ class SiteMapPhenomenaView
 
     private void UpdatePhenomenaENName(string phenomenaENName)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void UpdatePhenomenaIcon(Sprite phenomenaIcon)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Image.set_sprite);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void UpdatePhenomenaJPName(string phenomenaJPName)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

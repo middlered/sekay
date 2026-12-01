@@ -10,7 +10,7 @@ class MysekaiConvertBlueprintLotterySubWindowDialog
 
     protected override void SetupImages(IEnumerable<CustomRawImage> rawImages)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -20,7 +20,7 @@ class MysekaiConvertBlueprintLotterySubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B75:
         if (x20 == 0) goto B54;
         if (x9 == 0) goto B7;
 
@@ -89,7 +89,7 @@ class MysekaiConvertBlueprintLotterySubWindowDialog
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
         // cmp w8, #0
-        CallIndirect(x10);
+        CallIndirect(x8);
         Mysekai.MysekaiConvertLotterySubWindowDialogBase.SetupRawImage(/* … */);
         goto B13;
 
@@ -105,7 +105,7 @@ class MysekaiConvertBlueprintLotterySubWindowDialog
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B37;
         // cmp w8, #0
-        CallIndirect(x10);
+        CallIndirect(x8);
         Mysekai.MysekaiConvertLotterySubWindowDialogBase.SetupRawImage(/* … */);
         goto B13;
 
@@ -113,7 +113,7 @@ class MysekaiConvertBlueprintLotterySubWindowDialog
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
         // cmp w8, #0
-        CallIndirect(x10);
+        CallIndirect(x8);
         Mysekai.MysekaiConvertLotterySubWindowDialogBase.SetupRawImage(/* … */);
         goto B13;
 
@@ -163,31 +163,31 @@ class MysekaiConvertBlueprintLotterySubWindowDialog
 
     B55:
         UnresolvedCall();
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
 
-    B70:
+    B79:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B74;
+        if (ArmCondition.NE) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B40;
         goto B47;
 
-    B74:
+    B81:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -195,11 +195,11 @@ class MysekaiConvertBlueprintLotterySubWindowDialog
 
     private void SetupRibbon(CustomRawImage image)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         // cmp w8, #0
         TailCall(Sekai.Mysekai.MysekaiConvertLotterySubWindowDialogBase.SetupRawImage);
     }

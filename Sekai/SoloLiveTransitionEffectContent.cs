@@ -54,17 +54,17 @@ class SoloLiveTransitionEffectContent
 
     public UniTask PlayStartEffect(CancellationToken ct)
     {
-        // Async MoveNext: 1192 bytes, 78 blocks, 33 conditional branches.
+        // Async MoveNext: 1148 bytes, 75 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.Animator.Play x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 2, 1204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -97,45 +97,45 @@ class SoloLiveTransitionEffectContent
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B4:
+    B19:
         AssetBundleNames.GetSoloTransitionEffectBundleName(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B6:
+    B21:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x20 == 0) goto B18;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x21 == 0) goto B18;
+        if (x20 == 0) goto B18;
         // cmp w8, #1
         if (ArmCondition.LT) goto B17;
 
     B10:
-        if (w8 == 0) goto B14;
+        if (w8 == 0) goto B25;
         AssetBundleNames.GetSoloTransitionEffectBundleName(/* … */);
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B26;
 
-    B12:
+    B24:
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x19 != 0) goto B16;
+        if (x19 != 0) goto B27;
         goto B18;
 
-    B14:
+    B25:
         UnresolvedCall();
         AssetBundleNames.GetSoloTransitionEffectBundleName(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B24;
 
-    B15:
+    B26:
         UnresolvedCall();
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x19 == 0) goto B18;
 
-    B16:
+    B27:
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        // cmp w25, w8
+        // cmp w24, w8
         if (ArmCondition.LT) goto B10;
 
     B17:

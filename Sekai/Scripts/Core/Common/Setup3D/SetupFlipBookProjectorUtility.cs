@@ -62,10 +62,13 @@ class SetupFlipBookProjectorUtility
         if (x22 == 0) goto B20;
         _ = UnityEngine.Object.name;
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
+        if (w9 == 0) goto B24;
+        UnityEngine.Debug.LogError(/* … */);
+        if (w8 != 0) goto B14;
+        goto B13;
 
-    B18:
+    B24:
+        UnresolvedCall();
         UnityEngine.Debug.LogError(/* … */);
         if (w8 != 0) goto B14;
         goto B13;
@@ -76,18 +79,21 @@ class SetupFlipBookProjectorUtility
 
     public static void ResetFlipBookProjector()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B8:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if (w8 == 0) goto B12;
 
-    B4:
-        if (w8 == 0) goto B6;
+    B10:
         TailCall(Sekai.Core.SekaiGlobalFlipBookProjector.SetFlipBookActive);
 
-    B6:
+    B11:
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+
+    B12:
         UnresolvedCall();
         TailCall(Sekai.Core.SekaiGlobalFlipBookProjector.SetFlipBookActive);
     }
@@ -100,34 +106,29 @@ class SetupFlipBookProjectorUtility
         UnresolvedCall();
 
     B2:
-        if (w21 == 0) goto B10;
+        if (w21 == 0) goto B20;
         Scripts.Core.Common.Setup3D.SetupFlipBookProjectorUtility.LoadWaterCausticsProjector(/* … */);
         if (x0 == 0) goto B17;
         _ = UnityEngine.Component.gameObject;
         if (x19 == 0) goto B17;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        // cmp w19, #0
+        if (w8 == 0) goto B23;
         Core.SekaiGlobalFlipBookProjector.SetFlipBookActive(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+
+    B8:
         UnresolvedCall();
 
     B9:
         return;
 
-    B10:
-        if (w8 == 0) goto B13;
-        if (w8 == 0) goto B14;
-
-    B12:
-        return;
-
-    B13:
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+
+    B22:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        return;
 
     B14:
         if (w8 != 0) goto B16;
@@ -135,6 +136,12 @@ class SetupFlipBookProjectorUtility
 
     B16:
         TailCall(Sekai.Core.SekaiGlobalFlipBookProjector.SetFlipBookActive);
+
+    B23:
+        UnresolvedCall();
+        Core.SekaiGlobalFlipBookProjector.SetFlipBookActive(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        goto B9;
 
     B17:
         UnresolvedCall();

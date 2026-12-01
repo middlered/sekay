@@ -97,12 +97,12 @@ class LiveMatchMaker
         if (x0 == 0) goto B47;
 
     B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
 
-    B8:
+    B48:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B22;
+        if (w9 == 0) goto B50;
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
 
@@ -132,7 +132,7 @@ class LiveMatchMaker
         if (x20 != 0) goto B34;
         goto B28;
 
-    B22:
+    B50:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
@@ -181,12 +181,12 @@ class LiveMatchMaker
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B39:
-        if ((w9 & (1UL << 0)) != 0) goto B42;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B43;
         goto B44;
 
-    B42:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B44;
 
     B43:
@@ -399,10 +399,10 @@ class LiveMatchMaker
 
     private void OnException(bool isForceShutDown)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         RankLive.Realtime.LiveMatchMaker.Disconnect(/* … */);
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -446,15 +446,15 @@ class LiveMatchMaker
         // cmp w8, #1
         if (ArmCondition.NE) goto B11;
         // cmp x9, x8
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B7:
+    B45:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B20;
+        if (w9 == 0) goto B49;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        goto B28;
+        goto B51;
 
     B10:
         TailCall(Sekai.RankLive.Realtime.LiveMatchMaker.HandleHealthCheckRequest);
@@ -475,19 +475,19 @@ class LiveMatchMaker
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B18:
+    B48:
         CP.LogUtility.LogError(/* … */);
 
     B19:
         return;
 
-    B20:
+    B49:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B28;
+        if ((w0 & (1UL << 0)) != 0) goto B51;
 
     B21:
         if ((w8 & (1UL << 0)) != 0) goto B23;
@@ -497,13 +497,13 @@ class LiveMatchMaker
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B44;
         _ = CP.Realtime.MultiplayCore<object>.IsConnected;
-        if ((w0 & (1UL << 0)) == 0) goto B28;
-        if (x24 == 0) goto B39;
+        if ((w0 & (1UL << 0)) == 0) goto B51;
+        if (x23 == 0) goto B39;
         if (x19 != 0) goto B40;
         goto B44;
 
-    B28:
-        if (x24 == 0) goto B34;
+    B51:
+        if (x23 == 0) goto B34;
         goto B35;
 
     B30:

@@ -10,10 +10,10 @@ class GachaOmakeIcon
 
     public void SetImage(Sprite sprite)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Image.set_sprite);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

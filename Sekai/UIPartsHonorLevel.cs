@@ -47,6 +47,9 @@ class UIPartsHonorLevel
         if (x0 == 0) goto B28;
         goto B19;
 
+    B29:
+        UnityEngine.GameObject.SetActive(/* … */);
+
     B18:
         if (x0 == 0) goto B28;
 
@@ -63,15 +66,13 @@ class UIPartsHonorLevel
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B28;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B28;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B18;
-
-    B27:
-        return;
+        if (x0 != 0) goto B29;
 
     B28:
         UnresolvedCall();
+
+    B27:
+        return;
     }
 
     public bool get_Active()
@@ -131,12 +132,12 @@ class UIPartsHonorLevel
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

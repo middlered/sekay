@@ -5,7 +5,7 @@ class CharacterModel.BlendShapeIndexTable
 {
     public BlendShapeIndexTable(CharacterSettings settings, Mesh mesh)
     {
-        // Generated implementations: 4, 240 bytes total.
+        // Generated implementations: 4, 232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -69,24 +69,24 @@ class CharacterModel.BlendShapeIndexTable
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B25;
         UnresolvedCall();
-        if (w8 == 0) goto B19;
-        if (x22 != 0) goto B23;
+        if (w8 == 0) goto B27;
+        if (x1 != 0) goto B29;
         goto B20;
 
-    B19:
+    B27:
         UnresolvedCall();
-        if (x22 != 0) goto B23;
+        if (x1 != 0) goto B29;
 
     B20:
-        if (w9 != 0) goto B22;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B22:
+    B28:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B23:
+    B29:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);

@@ -30,7 +30,7 @@ class MusicVideoFilterDialog
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
         if (x9 == 0) goto B17;
-        if (w9 != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         goto B5;
 
@@ -40,7 +40,7 @@ class MusicVideoFilterDialog
 
     B12:
         if (x11 == 0) goto B17;
-        if (w11 == 0) goto B17;
+        if ((w11 & (1UL << 0)) == 0) goto B17;
         // cmp w10, w9
         if (ArmCondition.LT) goto B12;
 

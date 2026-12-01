@@ -57,12 +57,12 @@ class StreamingDataCoupler.SplitData
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -71,12 +71,12 @@ class StreamingDataCoupler.SplitData
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -141,7 +141,7 @@ class StreamingDataCoupler.SplitData
         if (x19 == 0) goto B16;
         CP.TExpandableBuffer<__Il2CppFullySharedGenericType>.Rewind(/* … */);
         CP.TExpandableBuffer<__Il2CppFullySharedGenericType>.Append(/* … */);
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B18;
 
     B8:
         if (x0 == 0) goto B16;
@@ -152,11 +152,11 @@ class StreamingDataCoupler.SplitData
         // cmp w21, w8
         if (ArmCondition.LO) goto B8;
 
-    B12:
-        if (w8 != 0) goto B17;
+    B18:
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B17:
+    B20:
         Streaming.StreamingCommon.SetSplit(/* … */);
         Streaming.StreamingCommon.SetEncodedLength(/* … */);
         return Result();
@@ -225,11 +225,11 @@ class StreamingDataCoupler.SplitData
         if (x23 == 0) goto B24;
         if (x0 == 0) goto B24;
         CP.TExpandableBuffer<__Il2CppFullySharedGenericType>.Rewind(/* … */);
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B21:
-        if (x21 == 0) goto B24;
+    B27:
+        if (x0 == 0) goto B24;
         CP.TExpandableBuffer<__Il2CppFullySharedGenericType>.CopyFrom(/* … */);
 
     B23:

@@ -5,11 +5,11 @@ class MyArm
 {
     static MyArm()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -34,12 +34,11 @@ class MyArm
     B2:
         if (x0 == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
-        if (x21 == 0) goto B8;
-        // cmp w8, #0
+    B11:
+        if (x0 == 0) goto B8;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B8;
         Core.VirtualLive.Penlight.ChangeColor(/* … */);
@@ -102,8 +101,8 @@ class MyArm
         if (x0 == 0) goto B14;
         CP.PlayableAnimator.GetCurrentAnimationName(/* … */);
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
-        goto B13;
+        if (w0 == 0) goto B9;
+        goto B18;
 
     B9:
         if ((w8 & (1UL << 0)) != 0) goto B11;
@@ -113,7 +112,7 @@ class MyArm
         if (x0 == 0) goto B14;
         CP.PlayableAnimator.SetSpeed(/* … */);
 
-    B13:
+    B18:
         TailCall(Sekai.Core.VirtualLive.MyArm.ChangeMotion);
 
     B14:
@@ -172,7 +171,7 @@ class MyArm
 
     public UniTask Setup()
     {
-        // Async MoveNext: 2136 bytes, 118 blocks, 45 conditional branches.
+        // Async MoveNext: 2060 bytes, 115 blocks, 42 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.AssetBundleNames.GetVirtualLivePenlightBundleName x1
@@ -184,11 +183,11 @@ class MyArm
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Object.Instantiate<object> x1
         // Async call: UnityEngine.Resources.Load<object> x1
-        // Generated implementations: 3, 2176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2096 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

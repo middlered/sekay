@@ -27,7 +27,7 @@ class ChallengeLiveController
         // cmp w8, #3
         if (ArmCondition.EQ) goto B6;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B19;
         return Result();
 
     B6:
@@ -36,13 +36,13 @@ class ChallengeLiveController
         if ((w0 & (1UL << 0)) == 0) goto B13;
         return Result();
 
-    B9:
+    B19:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B11:
+    B21:
         UnityEngine.Debug.LogError(/* … */);
 
     B12:
@@ -96,17 +96,7 @@ class ChallengeLiveController
         _ = UnityEngine.Component.transform;
         Live.LiveViewFactory.Create(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B19;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B19;
-
-    B17:
-        if (x0 == 0) goto B13;
-        CallIndirect(x9);
-        // cmp x23, x8
-        if (ArmCondition.LT) goto B17;
-
-    B19:
+        Core.Live.LiveViewExt.Setup(/* … */);
         UnresolvedCall();
         CallConstructor<Core.Live.LiveLogic>(/* … */);
         UnresolvedCall();
@@ -131,17 +121,7 @@ class ChallengeLiveController
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
         LiveOutUIController.Initialize(/* … */);
-        if (x20 == 0) goto B25;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B25;
-
-    B23:
-        if (x0 == 0) goto B13;
-        CallIndirect(x9);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B23;
-
-    B25:
+        Core.Live.LiveViewExt.OnLoad(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
@@ -178,46 +158,22 @@ class ChallengeLiveController
 
     private void OnDestroy()
     {
-        if (x19 == 0) goto B6;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B6;
-
-    B4:
-        if (x0 == 0) goto B7;
-        CallIndirect(x9);
-        // cmp x20, x8
-        if (ArmCondition.LT) goto B4;
-
-    B6:
-        return;
-
-    B7:
-        UnresolvedCall();
+        TailCall(Sekai.Core.Live.LiveViewExt.OnUnload);
     }
 
     protected override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B36:
         Core.Live.BaseLiveController.OnExit(/* … */);
-        if (x20 == 0) goto B35;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B35;
-
-    B33:
-        if (x0 == 0) goto B29;
-        CallIndirect(x9);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B33;
-
-    B35:
+        Core.Live.LiveViewExt.Finish3D(/* … */);
         // cmp w8, #3
         if (ArmCondition.GE) goto B8;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -260,10 +216,10 @@ class ChallengeLiveController
         CallConstructor<ChallengeLiveResultData>(/* … */);
         if (x28 == 0) goto B29;
         UnresolvedCall();
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B26:
+    B40:
         if (x8 == 0) goto B29;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
@@ -299,18 +255,7 @@ class ChallengeLiveController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B4;
         SoundManager.ResumePreparedPlaybackIngame(/* … */);
-        if (x20 == 0) goto B4;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B11;
-
-    B9:
-        if (x0 == 0) goto B4;
-        CallIndirect(x9);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B9;
-
-    B11:
-        return;
+        TailCall(Sekai.Core.Live.LiveViewExt.MusicStart);
 
     B4:
         UnresolvedCall();
@@ -326,7 +271,7 @@ class ChallengeLiveController
 
     B2:
         // cmp w8, #3
-        if (ArmCondition.NE) goto B19;
+        if (ArmCondition.NE) goto B23;
         if (x1 == 0) goto B5;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
@@ -337,17 +282,7 @@ class ChallengeLiveController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
         SoundManager.PauseIngame(/* … */);
-        if (x20 == 0) goto B17;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B17;
-
-    B15:
-        if (x0 == 0) goto B10;
-        CallIndirect(x9);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B15;
-
-    B17:
+        Core.Live.LiveViewExt.Pause(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
@@ -357,7 +292,7 @@ class ChallengeLiveController
         if (x20 == 0) goto B10;
         TailCall(Sekai.LiveOutUIController.ShowPauseDialog);
 
-    B19:
+    B23:
         return;
 
     B10:
@@ -368,17 +303,7 @@ class ChallengeLiveController
     {
         if (x0 == 0) goto B4;
         LiveOutUIController.Destroy(/* … */);
-        if (x20 == 0) goto B10;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B10;
-
-    B8:
-        if (x0 == 0) goto B4;
-        CallIndirect(x9);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B8;
-
-    B10:
+        Core.Live.LiveViewExt.Countdown(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -434,7 +359,7 @@ class ChallengeLiveController
 
     protected override void OnRetry()
     {
-        // Generated implementations: 1, 208 bytes total.
+        // Generated implementations: 1, 148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -502,7 +427,7 @@ class ChallengeLiveController
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B22;
+        if (x22 == 0) goto B22;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -530,17 +455,7 @@ class ChallengeLiveController
 
     protected override void OnRhythmGameStart()
     {
-        if (x20 == 0) goto B2;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B8;
-
-    B6:
-        if (x0 == 0) goto B2;
-        CallIndirect(x9);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B6;
-
-    B8:
+        Core.Live.LiveViewExt.RhythmGameStart(/* … */);
         if (x0 == 0) goto B2;
         TailCall(Sekai.Core.Live.LiveLogic.RefreshInput);
 
@@ -562,11 +477,11 @@ class ChallengeLiveController
         _ = UnityEngine.Time.realtimeSinceStartupAsDouble;
         Core.BaseController.OnUpdate(/* … */);
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B27;
+        if (ArmCondition.EQ) goto B31;
         Core.Live.BaseLiveController.ApplyShaderPerformanceTime(/* … */);
         _ = UnityEngine.Time.unscaledDeltaTime;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B31;
         CallIndirect(x9);
         if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
@@ -582,29 +497,21 @@ class ChallengeLiveController
 
     B10:
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B18;
         Core.Live.LiveLogic.OnAutoInput(/* … */);
-        if (x20 != 0) goto B23;
-        goto B27;
+        goto B33;
+
+    B31:
+        return;
 
     B15:
         if (x0 == 0) goto B18;
         Core.Live.LiveLogic.OnInput(/* … */);
-        if (x20 == 0) goto B27;
 
-    B23:
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B27;
-
-    B25:
-        if (x0 == 0) goto B18;
-        CallIndirect(x9);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B25;
-
-    B27:
-        return;
+    B33:
+        TailCall(Sekai.Core.Live.LiveViewExt.OnUpdate);
 
     B18:
         UnresolvedCall();
@@ -653,7 +560,7 @@ class ChallengeLiveController
 
     private IEnumerator ResultAnim(float waitTime = 4)
     {
-        // Generated implementations: 6, 608 bytes total.
+        // Generated implementations: 6, 464 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -666,7 +573,7 @@ class ChallengeLiveController
 
     private IEnumerator ResumeCoroutine()
     {
-        // Generated implementations: 6, 528 bytes total.
+        // Generated implementations: 6, 472 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

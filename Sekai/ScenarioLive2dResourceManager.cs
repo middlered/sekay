@@ -63,7 +63,7 @@ class ScenarioLive2dResourceManager
 
     public ScenarioModelView[] GetAllCharacters()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -95,7 +95,7 @@ class ScenarioLive2dResourceManager
         if ((w8 & (1UL << 0)) == 0) goto B3;
         _ = ClientConfig.Scenario.LoadCharacterPoolSize;
         // cmp w0, #0
-        if (ArmCondition.LE) goto B4;
+        if (ArmCondition.LE) goto B7;
 
     B2:
         return;
@@ -108,13 +108,15 @@ class ScenarioLive2dResourceManager
         // cmp w0, #0
         if (ArmCondition.GT) goto B2;
 
-    B4:
+    B7:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B9;
+        UnityEngine.Debug.LogError(/* … */);
+        return;
 
-    B6:
+    B9:
+        UnresolvedCall();
         UnityEngine.Debug.LogError(/* … */);
         return;
     }
@@ -141,12 +143,12 @@ class ScenarioLive2dResourceManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -208,7 +210,7 @@ class ScenarioLive2dResourceManager
 
     public bool IsLoadedAndInstantiateCharacter(int characterId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -243,7 +245,7 @@ class ScenarioLive2dResourceManager
 
     public ScenarioModelView LoadCharacter(int characterId)
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -284,24 +286,24 @@ class ScenarioLive2dResourceManager
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B35;
         MasterDataManager.GetMasterCharacter2D(/* … */);
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        if (x0 == 0) goto B35;
-        Live2D.Live2DManager.GetModelLoader(/* … */);
-        ScenarioLive2dResourceManager.LoadModelFromAB(/* … */);
-        if (x22 == 0) goto B35;
-        System.Int32.ToString(/* … */);
-        System.String.Concat(/* … */);
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
     B14:
         if (x0 == 0) goto B35;
+        Live2D.Live2DManager.GetModelLoader(/* … */);
+        ScenarioLive2dResourceManager.LoadModelFromAB(/* … */);
+        if (x21 == 0) goto B35;
+        System.Int32.ToString(/* … */);
+        System.String.Concat(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
+        if (x0 == 0) goto B35;
         Live2D.Live2DManager.GetMotionLoader(/* … */);
         ScenarioLive2dResourceManager.LoadMotionModelFromAB(/* … */);
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
@@ -315,7 +317,7 @@ class ScenarioLive2dResourceManager
         if (w0 == 0) goto B27;
         if (x0 == 0) goto B35;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B35;
+        if (x26 == 0) goto B35;
         Live2D.ScenarioModel.ChangeMotionForce(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B25;
@@ -334,16 +336,16 @@ class ScenarioLive2dResourceManager
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         ScenarioLive2dResourceManager.SetUpScenarioModelView(/* … */);
         ScenarioLive2dResourceManager.RestoreModelEffects(/* … */);
-        if (x21 == 0) goto B35;
+        if (x22 == 0) goto B35;
         // cmp w8, w9
-        if (ArmCondition.LE) goto B32;
+        if (ArmCondition.LE) goto B45;
         ScenarioLive2dResourceManager.RemoveOldOnceFromPool(/* … */);
 
-    B32:
+    B45:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        if (x21 == 0) goto B35;
+        if (x22 == 0) goto B35;
         UnresolvedCall();
 
     B34:
@@ -381,7 +383,7 @@ class ScenarioLive2dResourceManager
 
     private string LoadModelBundleName(int characterId, string resourceKey)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -402,13 +404,13 @@ class ScenarioLive2dResourceManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x22 == 0) goto B17;
+        if (x21 == 0) goto B17;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B9:
-        if (x21 == 0) goto B24;
+    B28:
+        if (x0 == 0) goto B24;
         MasterDataManager.GetMasterCostume2d(/* … */);
         if (x0 == 0) goto B24;
         System.String.IsNullOrEmpty(/* … */);
@@ -448,12 +450,12 @@ class ScenarioLive2dResourceManager
 
     private void LoadModelFromAB(Live2DModelLoader modelLoader, int characterId, string resourceKey)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         ScenarioLive2dResourceManager.LoadModelBundleName(/* … */);
         if (x20 == 0) goto B12;
         Live2D.Live2DModelLoader.LoadAssetBundle(/* … */);
@@ -490,19 +492,19 @@ class ScenarioLive2dResourceManager
 
     private void LoadMotionModelFromAB(Live2DMotionLoader motionLoader, string motionAssetName, string motionKey)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         System.String.Format(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B4:
+    B19:
         AssetBundleNames.GetLive2DMotionName(/* … */);
         if (x20 == 0) goto B14;
         Live2D.Live2DMotionLoader.LoadAssetBundleSimple(/* … */);
@@ -550,20 +552,20 @@ class ScenarioLive2dResourceManager
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B17;
-        if (x22 == 0) goto B17;
+        if (x20 == 0) goto B17;
         // cmp w8, #1
         if (ArmCondition.LT) goto B16;
         goto B7;
 
-    B6:
-        // cmp x23, x8
+    B20:
+        // cmp x21, x8
         if (ArmCondition.GE) goto B16;
 
     B7:
         if (x0 == 0) goto B17;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
-        if (w28 == 0) goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B20;
+        if (w27 == 0) goto B13;
         System.String.IsNullOrEmpty(/* … */);
         if (w0 != 0) goto B14;
 
@@ -582,7 +584,7 @@ class ScenarioLive2dResourceManager
 
     B15:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B6;
+        goto B20;
 
     B16:
         return;
@@ -700,12 +702,12 @@ class ScenarioLive2dResourceManager
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -808,12 +810,12 @@ class ScenarioLive2dResourceManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -846,21 +848,21 @@ class ScenarioLive2dResourceManager
 
     B19:
         UnresolvedCall();
-        goto B23;
-        goto B23;
-        goto B23;
-        goto B23;
+        goto B28;
+        goto B28;
+        goto B28;
+        goto B28;
 
-    B23:
+    B28:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B26;
+        if (ArmCondition.NE) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();
 
-    B26:
+    B31:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -899,7 +901,7 @@ class ScenarioLive2dResourceManager
 
     public void Unload(int characterId)
     {
-        // Generated implementations: 2, 176 bytes total.
+        // Generated implementations: 2, 172 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -980,12 +982,12 @@ class ScenarioLive2dResourceManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

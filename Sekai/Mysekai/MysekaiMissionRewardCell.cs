@@ -26,8 +26,14 @@ class MysekaiMissionRewardCell
         _ = UnityEngine.Component.transform;
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
-        if (x20 != 0) goto B12;
+        if (x20 != 0) goto B25;
         goto B23;
+
+    B13:
+        Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
+        if (x8 == 0) goto B23;
+        if (x0 == 0) goto B23;
+        goto B16;
 
     B9:
         if (x0 == 0) goto B23;
@@ -37,13 +43,7 @@ class MysekaiMissionRewardCell
         Mysekai.MysekaiResourceUtility.GetPlayerStatusWord(/* … */);
         if (x20 == 0) goto B23;
 
-    B12:
-        goto B16;
-
-    B13:
-        Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
-        if (x8 == 0) goto B23;
-        if (x0 == 0) goto B23;
+    B25:
 
     B16:
         UI.CustomTextMesh.SetText(/* … */);

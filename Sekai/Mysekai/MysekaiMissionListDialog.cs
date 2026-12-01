@@ -52,12 +52,12 @@ class MysekaiMissionListDialog
 
     public void Setup(List<MysekaiMissionListViewData> missionViewList)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -97,7 +97,9 @@ class MysekaiMissionListDialog
         // cmp w22, w0
         if (ArmCondition.EQ) goto B14;
         if (x0 != 0) goto B7;
-        goto B16;
+
+    B16:
+        UnresolvedCall();
 
     B13:
 
@@ -105,9 +107,6 @@ class MysekaiMissionListDialog
         if (x0 == 0) goto B16;
         UI.ListView.SetContentFirstIndex(/* … */);
         return;
-
-    B16:
-        UnresolvedCall();
     }
 
 }

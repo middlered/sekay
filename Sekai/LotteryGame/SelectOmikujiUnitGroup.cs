@@ -5,21 +5,17 @@ class SelectOmikujiUnitGroup
 {
     public SelectOmikujiUnitGroup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        CallConstructor<UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>>(/* … */);
+        CallConstructor<LotteryGame.SelectOmikujiRarityButton.ClickEvent>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
@@ -49,23 +45,23 @@ class SelectOmikujiUnitGroup
         // cmp w8, #1
         if (ArmCondition.LT) goto B26;
 
-    B8:
-        if (x22 == 0) goto B34;
+    B39:
+        if (x0 == 0) goto B34;
         // cmp w8, w21
-        if (ArmCondition.GT) goto B15;
+        if (ArmCondition.GT) goto B42;
         if (x23 == 0) goto B34;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B34;
         _ = UnityEngine.Transform.parent;
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B14:
+    B41:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B34;
+        if (x0 == 0) goto B34;
 
-    B15:
+    B42:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B34;
         _ = UnityEngine.Component.gameObject;
@@ -89,7 +85,7 @@ class SelectOmikujiUnitGroup
         if (x22 == 0) goto B34;
         LotteryGame.SelectOmikujiRarityButton.Refresh(/* … */);
         // cmp w21, w8
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B39;
 
     B26:
         if (x0 == 0) goto B34;

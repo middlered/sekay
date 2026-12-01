@@ -53,7 +53,8 @@ class FreeGachaConfirmDialog
 
     B16:
         if (x8 == 0) goto B28;
-        if (w8 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
         if (x0 == 0) goto B28;
         UIPartsBalloon.set_Enable(/* … */);
         if (w8 != 0) goto B21;
@@ -109,30 +110,32 @@ class FreeGachaConfirmDialog
         GachaUtility.ShouldShowRemainSpinCountView(/* … */);
         if (w0 == 0) goto B11;
         GachaUtility.ExistExecuteLimit(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B31;
         UnityEngine.GameObject.SetActive(/* … */);
         if ((w20 & (1UL << 0)) != 0) goto B17;
         GachaUtility.GetLowerCostThen(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B31;
 
     B7:
-        if (x20 == 0) goto B30;
+        if (x20 == 0) goto B31;
         // cmp w8, w9
         if (ArmCondition.EQ) goto B13;
         GachaUtility.GetLowerCostThen(/* … */);
         if (x0 != 0) goto B7;
-        goto B30;
+
+    B31:
+        UnresolvedCall();
 
     B11:
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B31;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B13:
         GachaUtility.TryGetSpinLimitText(/* … */);
         if (w0 == 0) goto B18;
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B31;
         CallIndirect(x9);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B31;
         // cmp w9, w8
         UnityEngine.GameObject.SetActive(/* … */);
 
@@ -172,9 +175,6 @@ class FreeGachaConfirmDialog
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B22;
         goto B23;
-
-    B30:
-        UnresolvedCall();
     }
 
     private void SetupText()

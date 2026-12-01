@@ -94,7 +94,7 @@ class ScreenLayerSupportContactPresenter
 
     private void OnErrorLaunchMailer()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
         ScreenLayerSupportContactPresenter.EnableOperation(/* … */);
         if (x8 == 0) goto B13;
 
@@ -123,7 +123,7 @@ class ScreenLayerSupportContactPresenter
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         return;
 
-    B12:
+    B19:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

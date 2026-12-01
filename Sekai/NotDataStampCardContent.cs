@@ -26,10 +26,10 @@ class NotDataStampCardContent
         if (x0 == 0) goto B10;
         MasterDataManager.GetMasterPanelMission(/* … */);
         if (x0 == 0) goto B10;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B7:
+    B13:
         TimeUtility.IsWithinCurrentTime(/* … */);
         if (x0 == 0) goto B10;
         _ = UnityEngine.GameObject.gameObject;

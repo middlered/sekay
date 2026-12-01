@@ -20,38 +20,40 @@ class MysekaiCommonSetupFeature
         // cmp w8, #1
         if (ArmCondition.EQ) goto B10;
         if (w8 != 0) goto B31;
-        if (w8 == 0) goto B27;
-        if (w8 == 0) goto B28;
+        if (w8 == 0) goto B41;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
 
-    B7:
+    B6:
         if (w8 == 0) goto B29;
 
-    B8:
-        _ = UnityEngine.Screen.width;
-        if (w8 != 0) goto B14;
-        goto B13;
+    B33:
+        goto B35;
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B12:
+    B34:
         _ = Rendering.Mysekai.MysekaiRenderSettings.ScreenRenderScale;
+
+    B35:
         _ = UnityEngine.Screen.width;
-        if (w8 != 0) goto B14;
-
-    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B14:
-        if (w8 != 0) goto B16;
+    B36:
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B16:
+    B37:
         // fcmp s0, s1
         _ = UnityEngine.Screen.height;
-        if (w8 == 0) goto B25;
-        if (w8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
+        UnresolvedCall();
+
+    B39:
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
 
     B18:
         // fcmp s0, s1
@@ -71,25 +73,17 @@ class MysekaiCommonSetupFeature
         if (x19 == 0) goto B30;
         TailCall(UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass);
 
-    B25:
+    B41:
         UnresolvedCall();
-        if (w8 != 0) goto B18;
-
-    B26:
-        UnresolvedCall();
-        goto B18;
-
-    B27:
-        UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
 
     B28:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B33;
 
     B29:
         UnresolvedCall();
-        goto B8;
+        goto B33;
 
     B30:
         UnresolvedCall();

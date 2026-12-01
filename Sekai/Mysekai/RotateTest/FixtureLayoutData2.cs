@@ -141,9 +141,9 @@ class FixtureLayoutData2
     B7:
         // cmp w10, #1
         if (ArmCondition.LT) goto B20;
-        // cmp w11, #0
-        // cmp w12, #0
         goto B10;
+
+    B36:
 
     B9:
         // cmp w13, w10
@@ -174,42 +174,42 @@ class FixtureLayoutData2
         UnresolvedCall();
         // cmp w23, w9
         if (ArmCondition.LT) goto B12;
-        goto B9;
+        goto B36;
 
     B20:
-        if (w8 == 0) goto B23;
-        if (x21 != 0) goto B27;
+        if (w8 == 0) goto B40;
+        if (x1 != 0) goto B42;
         goto B24;
 
-    B23:
+    B40:
         UnresolvedCall();
-        if (x21 != 0) goto B27;
+        if (x1 != 0) goto B42;
 
     B24:
-        if (w9 != 0) goto B26;
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
-    B26:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B27:
+    B42:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B29:
-        if (x21 != 0) goto B33;
-        if (w9 != 0) goto B32;
+    B44:
+        if (x1 != 0) goto B47;
+        if (w9 != 0) goto B46;
         UnresolvedCall();
 
-    B32:
+    B46:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B33:
+    B47:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -227,7 +227,7 @@ class FixtureLayoutData2
     B2:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 != 0) goto B6;
-        goto B42;
+        goto B50;
 
     B4:
         UnresolvedCall();
@@ -236,7 +236,7 @@ class FixtureLayoutData2
     B5:
         UnresolvedCall();
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B42;
+        if (x8 == 0) goto B50;
 
     B6:
         if (w8 == 0) goto B9;
@@ -256,7 +256,7 @@ class FixtureLayoutData2
     B12:
         ImprovedLinq.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 != 0) goto B16;
-        goto B42;
+        goto B50;
 
     B14:
         UnresolvedCall();
@@ -265,7 +265,7 @@ class FixtureLayoutData2
     B15:
         UnresolvedCall();
         ImprovedLinq.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B42;
+        if (x8 == 0) goto B50;
 
     B16:
         // cmp w8, w26, sxtb
@@ -275,45 +275,30 @@ class FixtureLayoutData2
 
     B19:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B42;
-        if (w8 == 0) goto B23;
-        // cmp w8, w26, sxtb
+        if (x8 == 0) goto B50;
+        if (w8 == 0) goto B44;
+        // cmp w8, w22, sxtb
         if (ArmCondition.GT) goto B37;
         goto B24;
 
-    B23:
+    B44:
         UnresolvedCall();
-        // cmp w8, w26, sxtb
+        // cmp w8, w22, sxtb
         if (ArmCondition.GT) goto B37;
 
     B24:
         if (w8 == 0) goto B28;
-        if ((w8 & (1UL << 0)) == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B49;
 
-    B26:
+    B45:
         ImprovedLinq.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 != 0) goto B30;
-        goto B42;
+        if (x8 == 0) goto B50;
 
-    B28:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B26;
-
-    B29:
-        UnresolvedCall();
-        ImprovedLinq.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B42;
-
-    B30:
-        // cmp w8, w26, sxtb
+    B46:
+        // cmp w8, w22, sxtb
         if (ArmCondition.LT) goto B37;
-        if ((w8 & (1UL << 0)) != 0) goto B33;
-        UnresolvedCall();
-
-    B33:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B42;
-        if (w8 != 0) goto B36;
+        _ = Mysekai.RotateTest.FixtureLayoutData2.Min;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
     B36:
@@ -325,6 +310,18 @@ class FixtureLayoutData2
     B38:
         return Result();
 
+    B28:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B45;
+
+    B49:
+        UnresolvedCall();
+        ImprovedLinq.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B46;
+
+    B50:
+        UnresolvedCall();
+
     B39:
         if (w8 != 0) goto B41;
         UnresolvedCall();
@@ -333,15 +330,12 @@ class FixtureLayoutData2
         _ = Mysekai.RotateTest.FixtureLayoutData2.Max;
         // cmp w20, w0, asr #24
         goto B38;
-
-    B42:
-        UnresolvedCall();
     }
 
     public void RotationToRight()
     {
         // Generated implementations: 2, 232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -356,53 +350,62 @@ class FixtureLayoutData2
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B41:
+        if (w8 == 0) goto B45;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B46;
 
-    B6:
+    B43:
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B47;
+        goto B25;
+
+    B45:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B43;
+
+    B46:
+        UnresolvedCall();
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B25;
+
+    B47:
         _ = System.Array.Length;
-        if (x23 == 0) goto B25;
+        if (x0 == 0) goto B25;
 
     B9:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B26;
+        if (ArmCondition.GE) goto B57;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x27 == 0) goto B25;
-        if (w8 == 0) goto B18;
-        if (w8 == 0) goto B19;
+        if (x24 == 0) goto B25;
+        if (w8 == 0) goto B52;
+        if ((w8 & (1UL << 0)) == 0) goto B53;
 
-    B13:
-        if (w8 == 0) goto B20;
+    B50:
+        if (w9 == 0) goto B54;
 
-    B14:
-        if (w8 == 0) goto B21;
+    B51:
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
     B15:
         if (w8 == 0) goto B22;
 
     B16:
-        if (x0 != 0) goto B23;
+        if (x0 != 0) goto B55;
         goto B25;
 
-    B18:
+    B52:
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
 
-    B19:
+    B53:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B51;
 
-    B20:
+    B54:
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
 
     B21:
         UnresolvedCall();
@@ -412,53 +415,53 @@ class FixtureLayoutData2
         UnresolvedCall();
         if (x0 == 0) goto B25;
 
-    B23:
+    B55:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         CallConstructor<Mysekai.GridPosition>(/* … */);
-        if (x23 == 0) goto B25;
-        if (x23 != 0) goto B9;
+        if (x24 == 0) goto B25;
+        if (x0 != 0) goto B9;
 
     B25:
         UnresolvedCall();
 
-    B26:
-        if (w8 == 0) goto B29;
-        if (x20 != 0) goto B33;
-        goto B30;
-
-    B29:
-        UnresolvedCall();
-        if (x20 != 0) goto B33;
-
-    B30:
-        if (w9 != 0) goto B32;
+    B57:
+        if (w9 != 0) goto B59;
         UnresolvedCall();
 
-    B32:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B33:
+    B59:
+        if (x1 == 0) goto B62;
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B36;
-        if (x21 != 0) goto B40;
-        goto B37;
+        if (w8 == 0) goto B65;
 
-    B36:
-        UnresolvedCall();
-        if (x21 != 0) goto B40;
+    B61:
+        if (x1 != 0) goto B68;
+        goto B66;
 
-    B37:
-        if (w9 != 0) goto B39;
+    B62:
+        if (w10 != 0) goto B64;
         UnresolvedCall();
 
-    B39:
+    B64:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B61;
+
+    B65:
+        UnresolvedCall();
+        if (x1 != 0) goto B68;
+
+    B66:
+        if (w9 != 0) goto B67;
+        UnresolvedCall();
+
+    B67:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B40:
+    B68:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -498,11 +501,11 @@ class FixtureLayoutData2
     B4:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B14;
-        if (x22 == 0) goto B14;
+        if (x0 == 0) goto B14;
 
-    B7:
-        // cmp w23, w8
-        if (ArmCondition.GE) goto B15;
+    B31:
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B34;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B14;
         if (w8 != 0) goto B11;
@@ -514,49 +517,49 @@ class FixtureLayoutData2
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Mysekai.SiteLayoutUtility.AdjustRotatePosition(/* … */);
         if (x19 == 0) goto B14;
-        if (x22 != 0) goto B7;
+        if (x0 != 0) goto B31;
 
     B14:
         UnresolvedCall();
 
-    B15:
-        if (w8 == 0) goto B18;
-        if (x20 != 0) goto B22;
-        goto B19;
-
-    B18:
-        UnresolvedCall();
-        if (x20 != 0) goto B22;
-
-    B19:
-        if (w9 != 0) goto B21;
+    B34:
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B21:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B22:
+    B36:
+        if (x1 == 0) goto B39;
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B25;
-        if (x21 != 0) goto B29;
-        goto B26;
+        if (w8 == 0) goto B42;
 
-    B25:
-        UnresolvedCall();
-        if (x21 != 0) goto B29;
+    B38:
+        if (x1 != 0) goto B45;
+        goto B43;
 
-    B26:
-        if (w9 != 0) goto B28;
+    B39:
+        if (w10 != 0) goto B41;
         UnresolvedCall();
 
-    B28:
+    B41:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B38;
+
+    B42:
+        UnresolvedCall();
+        if (x1 != 0) goto B45;
+
+    B43:
+        if (w9 != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B29:
+    B45:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();

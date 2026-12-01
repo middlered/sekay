@@ -35,15 +35,15 @@ class ScreenLayerMysekaiCanvas
 
     private UniTask ExecuteHarvestLogData()
     {
-        // Async MoveNext: 1032 bytes, 65 blocks, 29 conditional branches.
+        // Async MoveNext: 996 bytes, 62 blocks, 26 conditional branches.
         // Async call: Sekai.Mysekai.HarvestUserDataManager.WaitHarvestSync x1
         // Async call: Sekai.Mysekai.HarvestUserDataManager.get_Instance x2
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
-        // Generated implementations: 2, 1044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1008 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -61,26 +61,20 @@ class ScreenLayerMysekaiCanvas
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B8;
-
-    B5:
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-
-    B6:
+        if (ArmCondition.NE) goto B5;
         UnresolvedCall();
 
-    B7:
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
-
-    B8:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-        goto B7;
     }
 
     protected override void OnExitScene()
@@ -95,10 +89,10 @@ class ScreenLayerMysekaiCanvas
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.Inventory.CanvasPreview.Release);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -157,7 +151,7 @@ class ScreenLayerMysekaiCanvas
         _ = Mysekai.ContentList.ContentListSelector.SelectList;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B17;
+        if (x21 == 0) goto B17;
         TailCall(Unresolved);
 
     B17:
@@ -208,7 +202,7 @@ class ScreenLayerMysekaiCanvas
         _ = Mysekai.ContentList.ContentListSelector.SelectList;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B11;
+        if (x20 == 0) goto B11;
         TailJumpIndirect(x4);
 
     B11:
@@ -217,16 +211,16 @@ class ScreenLayerMysekaiCanvas
 
     private void SelectedCanvasTab(bool isSelect)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.Inventory.CanvasPreview.OnCanvasTabSelected);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetupContentList()
     {
-        // Generated implementations: 1, 272 bytes total.
+        // Generated implementations: 1, 260 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if ((w8 & (1UL << 0)) == 0) goto B5;
 
@@ -286,12 +280,12 @@ class ScreenLayerMysekaiCanvas
         // cmp w11, w10
         if (ArmCondition.LO) goto B7;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B14;
 
     B7:
         return;
 
-    B8:
+    B14:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);

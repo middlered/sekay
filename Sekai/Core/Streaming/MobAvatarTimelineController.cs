@@ -19,28 +19,28 @@ class MobAvatarTimelineController
 
     public void OnPauseMotion(float time, MobAvatarMotionBehaviour.EventData eventData)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void OnStartColor(StreamingLiveData.PenlightColorMap[] colorMaps, float rateSum)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void OnStartMotion(float time, float fade, MobAvatarMotionBehaviour.EventData eventData)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -55,10 +55,10 @@ class MobAvatarTimelineController
 
     public void OnUpdateMotion(float time, MobAvatarMotionBehaviour.EventData eventData)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 

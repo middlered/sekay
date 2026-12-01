@@ -48,7 +48,6 @@ class FriendInviteNoticeMonitor
 
     private bool CheckTimerEnable()
     {
-        // cmp w8, #0
         return Result();
     }
 
@@ -104,12 +103,12 @@ class FriendInviteNoticeMonitor
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B72:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -236,27 +235,27 @@ class FriendInviteNoticeMonitor
 
     B58:
         UnresolvedCall();
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
 
-    B68:
+    B73:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B71;
+        if (ArmCondition.NE) goto B76;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B21;
         UnresolvedCall();
 
-    B71:
+    B76:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -269,7 +268,7 @@ class FriendInviteNoticeMonitor
 
     private UniTask PollingInviteRequestAsync()
     {
-        // Async MoveNext: 2128 bytes, 147 blocks, 63 conditional branches.
+        // Async MoveNext: 2056 bytes, 142 blocks, 58 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -281,11 +280,11 @@ class FriendInviteNoticeMonitor
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 2140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2068 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -319,10 +318,10 @@ class FriendInviteNoticeMonitor
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -333,10 +332,10 @@ class FriendInviteNoticeMonitor
 
     public void Stop()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -347,16 +346,16 @@ class FriendInviteNoticeMonitor
 
     private UniTask StopAsync()
     {
-        // Async MoveNext: 1124 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1068 bytes, 66 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
-        // Generated implementations: 3, 1432 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1376 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

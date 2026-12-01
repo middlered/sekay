@@ -10,10 +10,10 @@ class ScreenLayerRecollectionWishListView
 
     public void SetEnabledConfirmButton(bool enableConfirm)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -46,28 +46,28 @@ class ScreenLayerRecollectionWishListView
 
     public void UpdateFiltered(bool isFiltered)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsFilterButton.set_Filter);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UpdateListView(IEnumerable<RecollectionGachaWishListViewData> cards)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.RecollectionGachaWishList.UpdateListView);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UpdateSelecting(int detailId)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.RecollectionGachaWishList.UpdateSelecting);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

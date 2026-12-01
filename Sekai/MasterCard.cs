@@ -10,8 +10,8 @@ class MasterCard
 
     private void MessagePack.IMessagePackSerializationCallbackReceiver.OnAfterDeserialize()
     {
-        // Generated implementations: 3, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 72 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B111;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33,41 +33,43 @@ class MasterCard
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B111:
         CP.TextUtility.Intern(/* … */);
         CP.TextUtility.Intern(/* … */);
         CP.TextUtility.Intern(/* … */);
         CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
+        // cmp w8, #2
+        if (ArmCondition.LE) goto B116;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B119;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B5;
-        TailJumpIndirect(x10);
-        goto B14;
+        if (ArmCondition.EQ) goto B4;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B5;
+        goto B22;
+
+    B116:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B120;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B5;
+        goto B22;
+
+    B119:
+        goto B22;
+
+    B4:
+        goto B22;
+
+    B120:
+        goto B22;
 
     B5:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B16;
-
-    B7:
-        UnresolvedCall();
-        if (w8 != 0) goto B17;
-
-    B8:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B18;
-        goto B19;
-        goto B14;
-        goto B14;
-        goto B22;
-
-    B14:
-        goto B22;
-
-    B15:
-        UnresolvedCall();
+        if (x8 == 0) goto B145;
         if ((w8 & (1UL << 0)) == 0) goto B7;
 
     B16:
@@ -100,36 +102,10 @@ class MasterCard
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B67;
+        if (x25 == 0) goto B67;
         // cmp w8, #1
-        if (x20 == 0) goto B81;
-        if (x21 == 0) goto B89;
-        if (x22 == 0) goto B97;
-        if (ArmCondition.LT) goto B106;
-        goto B76;
-
-    B74:
-        UnresolvedCall();
-
-    B75:
-        // cmp w25, w8
-        if (ArmCondition.GE) goto B106;
-
-    B76:
-        if (x23 == 0) goto B67;
-        _ = MasterCardParameter.CardParameterType;
-        if (w8 == 0) goto B74;
-        _ = MasterCardParameter.CardParameterType;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B74;
-        _ = MasterCardParameter.CardParameterType;
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B74;
-        goto B75;
-
-    B81:
-        if (ArmCondition.LT) goto B106;
-        goto B84;
+        if (ArmCondition.LT) goto B137;
+        goto B126;
 
     B26:
         if (x22 == 0) goto B67;
@@ -137,85 +113,49 @@ class MasterCard
     B27:
         UnresolvedCall();
 
-    B83:
-        // cmp w25, w8
-        if (ArmCondition.GE) goto B106;
+    B125:
+        // cmp w26, w8
+        if (ArmCondition.GE) goto B137;
 
-    B84:
-        if (x23 == 0) goto B67;
-        _ = MasterCardParameter.CardParameterType;
-        if (w0 == 0) goto B26;
-        _ = MasterCardParameter.CardParameterType;
-        // cmp w0, #1
-        if (ArmCondition.NE) goto B87;
+    B126:
+        if (x24 == 0) goto B67;
+        if ((w8 & (1UL << 0)) != 0) goto B129;
+        UnresolvedCall();
+
+    B129:
+        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
+        if (w8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B132;
+        UnresolvedCall();
+
+    B132:
+        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B133;
         if (x21 != 0) goto B27;
         goto B67;
 
-    B87:
-        _ = MasterCardParameter.CardParameterType;
-        // cmp w0, #2
-        if (ArmCondition.NE) goto B83;
+    B133:
+        if ((w8 & (1UL << 0)) != 0) goto B135;
+        UnresolvedCall();
+
+    B135:
+        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B125;
+        if (x8 != 0) goto B27;
         goto B67;
 
-    B89:
-        if (ArmCondition.LT) goto B106;
-        goto B93;
-
-    B91:
-        if (x22 == 0) goto B67;
-
-    B39:
+    B137:
+        if (w8 != 0) goto B138;
         UnresolvedCall();
 
-    B92:
-        // cmp w25, w8
-        if (ArmCondition.GE) goto B106;
-
-    B93:
-        if (x23 == 0) goto B67;
-        _ = MasterCardParameter.CardParameterType;
-        if (w0 == 0) goto B91;
-        _ = MasterCardParameter.CardParameterType;
-        // cmp w0, #1
-        if (ArmCondition.EQ) goto B67;
-        _ = MasterCardParameter.CardParameterType;
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B39;
-        goto B92;
-
-    B97:
-        if (ArmCondition.LT) goto B106;
-        goto B101;
-
-    B99:
-        UnresolvedCall();
-
-    B100:
-        // cmp w25, w8
-        if (ArmCondition.GE) goto B106;
-
-    B101:
-        if (x23 == 0) goto B67;
-        _ = MasterCardParameter.CardParameterType;
-        if (w0 == 0) goto B67;
-        _ = MasterCardParameter.CardParameterType;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B99;
-        _ = MasterCardParameter.CardParameterType;
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B99;
-        goto B100;
-
-    B106:
-        if (w8 != 0) goto B107;
-        UnresolvedCall();
-
-    B107:
+    B138:
         if (x24 != 0) goto B49;
-        if (w9 != 0) goto B108;
+        if (w9 != 0) goto B139;
         UnresolvedCall();
 
-    B108:
+    B139:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -225,27 +165,32 @@ class MasterCard
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x23 == 0) goto B67;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (w8 == 0) goto B53;
-        if (x23 != 0) goto B57;
-        goto B54;
+        if (w8 == 0) goto B143;
+        if (x1 == 0) goto B54;
 
-    B53:
+    B142:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x22 != 0) goto B58;
+        goto B67;
+
+    B143:
         UnresolvedCall();
-        if (x23 != 0) goto B57;
+        if (x1 != 0) goto B142;
 
     B54:
-        if (w9 != 0) goto B110;
+        if (w9 != 0) goto B144;
         UnresolvedCall();
 
-    B110:
+    B144:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B57:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x22 == 0) goto B67;
+
+    B58:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (w8 == 0) goto B61;
         if (x21 != 0) goto B65;
@@ -270,6 +215,19 @@ class MasterCard
         if (x19 == 0) goto B67;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         return;
+
+    B145:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+
+    B7:
+        UnresolvedCall();
+        if (w8 != 0) goto B17;
+
+    B8:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        goto B19;
 
     B67:
         UnresolvedCall();
@@ -306,10 +264,10 @@ class MasterCard
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         return Result();
     }

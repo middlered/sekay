@@ -47,10 +47,10 @@ class LruAssetCacheHandle<__Il2CppFullySharedGenericType>
 
     private void AssertValid()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w9 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         LruAssetCacheHandle<__Il2CppFullySharedGenericType>.IsValid(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B4;
         return;
@@ -135,31 +135,32 @@ class LruAssetCacheHandle<__Il2CppFullySharedGenericType>
     B5:
         UnresolvedCall();
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
 
     B6:
         UnresolvedCall();
 
-    B7:
+    B24:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B11:
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-        goto B7;
-
-    B13:
+    B25:
         if ((w9 & (1UL << 0)) == 0) goto B19;
 
-    B14:
+    B26:
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B16:
+    B11:
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+        goto B24;
+
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -169,7 +170,7 @@ class LruAssetCacheHandle<__Il2CppFullySharedGenericType>
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B19:
         UnresolvedCall();
@@ -181,13 +182,12 @@ class LruAssetCacheHandle<__Il2CppFullySharedGenericType>
     B21:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B23:
+    B29:
         UnresolvedCall();
         // cmp w19, w21
-        // ccmp w8, #0, #4, eq
         return Result();
     }
 

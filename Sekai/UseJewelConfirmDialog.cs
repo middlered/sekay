@@ -5,10 +5,10 @@ class UseJewelConfirmDialog
 {
     static UseJewelConfirmDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         return Result();
     }
 
@@ -34,17 +34,17 @@ class UseJewelConfirmDialog
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B16;
         if ((w20 & (1UL << 0)) == 0) goto B10;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B9:
+    B17:
         goto B13;
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
 
     B13:
         if (x19 == 0) goto B15;

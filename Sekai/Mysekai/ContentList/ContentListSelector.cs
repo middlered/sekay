@@ -168,8 +168,8 @@ class ContentListSelector
 
     protected void Initialize(ContentListType[] tabGroupTypes)
     {
-        // Generated implementations: 2, 80 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 72 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B87;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -190,8 +190,9 @@ class ContentListSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B9;
+    B87:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x19 == 0) goto B84;
         // cmp w8, #1
         if (ArmCondition.LT) goto B83;
@@ -343,36 +344,36 @@ class ContentListSelector
 
     B66:
         if (x8 == 0) goto B84;
-        if (x20 == 0) goto B70;
+        if (x0 == 0) goto B70;
         // cmp w9, w8
-        if (ArmCondition.GE) goto B71;
-        goto B73;
+        if (ArmCondition.GE) goto B94;
+        goto B96;
 
     B70:
         // cmp w9, w8
-        if (ArmCondition.LT) goto B73;
+        if (ArmCondition.LT) goto B96;
 
-    B71:
-        if (w8 == 0) goto B76;
+    B94:
+        if (w9 == 0) goto B97;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B77;
+        if (w8 != 0) goto B98;
 
-    B73:
-        if (x20 == 0) goto B79;
+    B96:
+        if (x0 == 0) goto B79;
 
     B74:
         if (x8 != 0) goto B80;
         goto B84;
 
-    B76:
+    B97:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B73;
+        if (w8 == 0) goto B96;
 
-    B77:
-        if (x20 == 0) goto B84;
+    B98:
+        if (x0 == 0) goto B84;
         UI.UIPartsTabGroup.SetSelectedIndexWithoutCallback(/* … */);
-        if (x20 != 0) goto B74;
+        if (x0 != 0) goto B74;
 
     B79:
         if (x8 == 0) goto B84;
@@ -416,8 +417,8 @@ class ContentListSelector
         if (x8 == 0) goto B26;
         goto B5;
 
-    B4:
-        CallIndirect(x9);
+    B28:
+        CallIndirect(x8);
         if (x8 == 0) goto B26;
 
     B5:
@@ -426,11 +427,11 @@ class ContentListSelector
         // cmp x23, x22
         if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B26;
-        goto B4;
+        goto B28;
 
     B9:
         if (x0 == 0) goto B26;
-        goto B4;
+        goto B28;
 
     B11:
         if (x9 == 0) goto B13;
@@ -611,18 +612,18 @@ class ContentListSelector
 
     public ContentListBase get_SelectList()
     {
-        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B8;
         if (x9 == 0) goto B3;
 
     B3:
         // cmp w9, w10
-        if (ArmCondition.HS) goto B6;
+        if (ArmCondition.HS) goto B9;
         return Result();
 
-    B5:
+    B8:
         return Result();
 
-    B6:
+    B9:
         UnresolvedCall();
     }
 

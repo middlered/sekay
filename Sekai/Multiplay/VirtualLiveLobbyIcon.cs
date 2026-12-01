@@ -10,13 +10,14 @@ class VirtualLiveLobbyIcon
 
     private void OnClickIcon()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B18;
+    B20:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;

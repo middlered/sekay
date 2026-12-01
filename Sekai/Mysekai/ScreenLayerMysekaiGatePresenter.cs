@@ -24,28 +24,29 @@ class ScreenLayerMysekaiGatePresenter
         Mysekai.MysekaiGateUtility.CreateUnitListCellViewDataArrayForTutorial(/* … */);
         if (x0 == 0) goto B18;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B9;
+        if (ArmCondition.LT) goto B21;
 
-    B6:
-        if (x21 == 0) goto B18;
-        if (w10 != 0) goto B10;
-        if (ArmCondition.NE) goto B6;
+    B19:
+        if (x20 == 0) goto B18;
+        // cmp w10, #1
+        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.NE) goto B19;
 
-    B9:
+    B21:
         return Result();
 
-    B10:
+    B22:
         Mysekai.MysekaiGateUtility.CreateMysekaiGateModelArray(/* … */);
         if (x0 == 0) goto B18;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B9;
+        // cmp w9, #1
+        if (ArmCondition.LT) goto B21;
 
     B13:
         if (x1 == 0) goto B18;
         // cmp w10, w11
         if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B13;
-        goto B9;
+        goto B21;
 
     B17:
         UnresolvedCall();
@@ -57,15 +58,15 @@ class ScreenLayerMysekaiGatePresenter
 
     private UniTask ExecuteChangeGateProcessAsync(MysekaiGateModel mysekaiGateModel)
     {
-        // Async MoveNext: 1612 bytes, 89 blocks, 38 conditional branches.
+        // Async MoveNext: 1576 bytes, 86 blocks, 35 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiGateUtility.ExecuteChangeGateProcessAsync x1
         // Async call: Sekai.Mysekai.MysekaiGateUtility.ExecutePostUserMysekaiGateChangeApi x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 2, 1624 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1588 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -76,7 +77,7 @@ class ScreenLayerMysekaiGatePresenter
 
     private UniTask ExecuteChangeGateSkinProcessAsync(MysekaiGateSkinModel mysekaiGateSkinModel)
     {
-        // Async MoveNext: 2148 bytes, 136 blocks, 62 conditional branches.
+        // Async MoveNext: 2060 bytes, 130 blocks, 56 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiGateUtility.ChangeGateAction x1
         // Async call: Sekai.Mysekai.MysekaiGateUtility.ExecutePutUserMysekaiGateSkinChangeApi x1
         // Async call: Sekai.Mysekai.MysekaiGateUtility.FadeInLayer x1
@@ -84,11 +85,11 @@ class ScreenLayerMysekaiGatePresenter
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 2160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -98,15 +99,15 @@ class ScreenLayerMysekaiGatePresenter
 
     private UniTask ExecuteCreateGateSkinProcessAsync(MysekaiGateSkinModel mysekaiGateSkinModel)
     {
-        // Async MoveNext: 1048 bytes, 67 blocks, 30 conditional branches.
+        // Async MoveNext: 992 bytes, 64 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiGateModel.SetupUserData x1
         // Async call: Sekai.Mysekai.MysekaiGateSkinModel.SetupUserData x1
         // Async call: Sekai.Mysekai.MysekaiGateUtility.ExecutePostUserMysekaiGateSkinCreateApi x1
-        // Generated implementations: 2, 1060 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1004 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -122,10 +123,10 @@ class ScreenLayerMysekaiGatePresenter
         // Async call: Sekai.Mysekai.MysekaiGateSkinModel.SetupUserData x1
         // Async call: Sekai.Mysekai.MysekaiGateUtility.ExecutePostUserMysekaiGateLevelUpApi x1
         // Generated implementations: 2, 812 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -136,10 +137,10 @@ class ScreenLayerMysekaiGatePresenter
 
     private void OnChangeGateSkin(MysekaiGateSkinModel mysekaiGateSkinModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -166,7 +167,7 @@ class ScreenLayerMysekaiGatePresenter
 
     private void OnLevelUpGate(MysekaiGateModel mysekaiGateModel)
     {
-        // Generated implementations: 1, 220 bytes total.
+        // Generated implementations: 1, 204 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -180,14 +181,14 @@ class ScreenLayerMysekaiGatePresenter
         if (x21 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x22 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.Mysekai.MysekaiGateLevelUpConfirmDialog.Setup);
@@ -198,7 +199,7 @@ class ScreenLayerMysekaiGatePresenter
 
     private void OnReleaseGateSkin(MysekaiGateSkinModel mysekaiGateSkinModel)
     {
-        // Generated implementations: 1, 220 bytes total.
+        // Generated implementations: 1, 204 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -217,14 +218,14 @@ class ScreenLayerMysekaiGatePresenter
         if (x21 == 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B5:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B13;
+        if (x23 == 0) goto B13;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B13;
@@ -267,17 +268,15 @@ class ScreenLayerMysekaiGatePresenter
 
     private void OnSetupGate(MysekaiGateModel mysekaiGateModel)
     {
-        if (w8 == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
 
-    B2:
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiGatePresenter.ShowChangeGateConfirmDialogTutorial);
 
-    B3:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B4:
+    B9:
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiGatePresenter.ShowChangeGateConfirmDialog);
     }
 
@@ -340,12 +339,12 @@ class ScreenLayerMysekaiGatePresenter
 
     public UniTask PlayLevelUpEffectAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1144 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1096 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -356,12 +355,12 @@ class ScreenLayerMysekaiGatePresenter
 
     public UniTask PlaySkinReleaseEffectAsync(int mysekaiGateSkinId, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1148 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1100 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -390,10 +389,10 @@ class ScreenLayerMysekaiGatePresenter
 
     private void ReleaseDetailInfoViewController()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiGateDetailInfoViewController.Release);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -431,10 +430,10 @@ class ScreenLayerMysekaiGatePresenter
 
     private void SetupDetailInfoView()
     {
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiGatePresenter.SetupUnitDetailInfoView);
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -447,10 +446,10 @@ class ScreenLayerMysekaiGatePresenter
 
     private void SetupListView()
     {
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiGatePresenter.SetupUnitListView);
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -559,34 +558,35 @@ class ScreenLayerMysekaiGatePresenter
 
     private void SetupUnitListView()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
 
-    B2:
-        if (w8 == 0) goto B7;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
 
-    B3:
+    B16:
         Mysekai.ScreenLayerMysekaiGatePresenter.CreateTutorialUnitList(/* … */);
-        if (x19 != 0) goto B9;
-        goto B13;
+        goto B20;
 
-    B5:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
 
-    B6:
+    B18:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B16;
 
     B7:
         if (x8 == 0) goto B13;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         Mysekai.MysekaiGateUtility.CreateUnitListCellViewDataArray(/* … */);
-        if (x19 == 0) goto B13;
 
-    B9:
+    B20:
+        if (x19 == 0) goto B13;
         if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
@@ -607,7 +607,7 @@ class ScreenLayerMysekaiGatePresenter
 
     private void ShowChangeGateConfirmDialog(MysekaiGateModel mysekaiGateModel)
     {
-        // Generated implementations: 1, 224 bytes total.
+        // Generated implementations: 1, 208 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -626,14 +626,14 @@ class ScreenLayerMysekaiGatePresenter
         if (x21 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B11;
+        if (x22 == 0) goto B11;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (w8 != 0) goto B8;
         UnresolvedCall();
@@ -654,7 +654,7 @@ class ScreenLayerMysekaiGatePresenter
 
     private void ShowChangeGateConfirmDialogTutorial(MysekaiGateModel mysekaiGateModel)
     {
-        // Generated implementations: 1, 224 bytes total.
+        // Generated implementations: 1, 208 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -672,14 +672,14 @@ class ScreenLayerMysekaiGatePresenter
         if (x21 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x22 == 0) goto B11;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (w8 != 0) goto B8;
         UnresolvedCall();

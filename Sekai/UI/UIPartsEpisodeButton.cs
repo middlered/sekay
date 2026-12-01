@@ -31,16 +31,16 @@ class UIPartsEpisodeButton
 
     public void SetActiveSkipBalloon(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(UIPartsEpisodeButton.ViewData viewData)
     {
-        // Generated implementations: 1, 56 bytes total.
+        // Generated implementations: 1, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -52,7 +52,7 @@ class UIPartsEpisodeButton
         if (x20 == 0) goto B24;
         UnresolvedCall();
         if (x0 == 0) goto B24;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         if (x8 == 0) goto B24;
         UI.CustomTextMesh.SetText(/* … */);
 
@@ -60,33 +60,27 @@ class UIPartsEpisodeButton
         if (x0 == 0) goto B24;
         _ = UnityEngine.GameObject.activeSelf;
         if (x8 == 0) goto B24;
-        // cmp w8, #0
-        // cmp w0, w9
+        // cmp w0, w1
         if (ArmCondition.EQ) goto B12;
         if (x0 == 0) goto B24;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
 
     B12:
         if (x0 == 0) goto B24;
         _ = UnityEngine.GameObject.activeSelf;
         if (x8 == 0) goto B24;
-        // cmp w8, #0
-        // cmp w0, w9
+        // cmp w0, w1
         if (ArmCondition.EQ) goto B17;
         if (x0 == 0) goto B24;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
 
     B17:
         if (x0 == 0) goto B24;
         _ = UnityEngine.GameObject.activeSelf;
         if (x8 == 0) goto B24;
-        // cmp w9, #0
-        // cmp w0, w10
+        // cmp w0, w1
         if (ArmCondition.EQ) goto B22;
         if (x0 == 0) goto B24;
-        // cmp w9, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B24;
 

@@ -110,27 +110,15 @@ class PaidVirtualLiveBuyConfirmDialog
         CrystalShop.ShopConfirmDialogPriceParts.Setup(/* … */);
         if (x0 == 0) goto B67;
         UIPartsCheckBox.set_Check(/* … */);
-        if (w8 == 0) goto B10;
-
-    B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B22;
+        if (x21 == 0) goto B67;
+        if ((w8 & (1UL << 0)) != 0) goto B116;
         UnresolvedCall();
 
-    B24:
-        WordingManager.Get(/* … */);
-        if (x8 == 0) goto B67;
-        System.String.Format(/* … */);
-        if (x21 != 0) goto B111;
-        goto B67;
-
-    B10:
-        if (x8 == 0) goto B67;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+    B116:
         UnresolvedCall();
-
-    B13:
-        UnresolvedCall();
-        if (w8 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B67;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -144,6 +132,17 @@ class PaidVirtualLiveBuyConfirmDialog
         if (x22 == 0) goto B67;
         if (x8 == 0) goto B67;
         System.String.Format(/* … */);
+        if (x21 != 0) goto B111;
+        goto B67;
+
+    B22:
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        WordingManager.Get(/* … */);
+        if (x8 == 0) goto B67;
+        System.String.Format(/* … */);
         if (x21 == 0) goto B67;
 
     B111:
@@ -152,6 +151,40 @@ class PaidVirtualLiveBuyConfirmDialog
         if (x0 == 0) goto B67;
         _ = CrystalShop.ShopConfirmDialogPriceParts.IsPaidJewel;
         if ((w0 & (1UL << 0)) == 0) goto B44;
+        if (x0 == 0) goto B67;
+        UnityEngine.GameObject.SetActive(/* … */);
+        // cmp w8, w9
+        if (ArmCondition.GE) goto B33;
+
+    B50:
+        PaletteUtility.GetColorCode(/* … */);
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x21 == 0) goto B67;
+        CrystalShop.ShopConfirmDialogPriceParts.Setup(/* … */);
+        if (x0 == 0) goto B67;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B67;
+        if (x0 == 0) goto B67;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B67;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B67;
+        if (x0 == 0) goto B67;
+        UI.CustomTextMesh.SetWordingText(/* … */);
+        if (x0 == 0) goto B67;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B67;
+        goto B130;
+
+    B44:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B67;
+        if (x8 == 0) goto B67;
+        if (x8 == 0) goto B67;
+        System.Int32.ToString(/* … */);
+        if (x21 == 0) goto B67;
+        CallIndirect(x9);
         if (x0 == 0) goto B67;
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp w8, w9
@@ -178,47 +211,13 @@ class PaidVirtualLiveBuyConfirmDialog
         if (x21 == 0) goto B67;
         UnresolvedCall();
         if (x0 == 0) goto B67;
-        goto B60;
 
-    B44:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B67;
-        if (x8 == 0) goto B67;
-        if (x8 == 0) goto B67;
-        System.Int32.ToString(/* … */);
-        if (x21 == 0) goto B67;
-        CallIndirect(x9);
-        if (x0 == 0) goto B67;
+    B130:
         UnityEngine.GameObject.SetActive(/* … */);
-        // cmp w8, w9
-        if (ArmCondition.GE) goto B33;
-
-    B50:
-        PaletteUtility.GetColorCode(/* … */);
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x21 == 0) goto B67;
-        CrystalShop.ShopConfirmDialogPriceParts.Setup(/* … */);
-        if (x0 == 0) goto B67;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B67;
-        if (x0 == 0) goto B67;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B67;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B67;
-        if (x0 == 0) goto B67;
-        UI.CustomTextMesh.SetWordingText(/* … */);
-        if (x0 == 0) goto B67;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B67;
 
-    B60:
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x9 == 0) goto B67;
-
-    B62:
-        // cmp w8, w9
+    B131:
+        // cmp w9, w8
         if (ArmCondition.GE) goto B112;
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
@@ -228,7 +227,7 @@ class PaidVirtualLiveBuyConfirmDialog
         if (ArmCondition.HS) goto B104;
         if (x0 == 0) goto B67;
         UIPartsCharacterIcon.Setup(/* … */);
-        if (x9 != 0) goto B62;
+        if (x8 != 0) goto B131;
 
     B67:
         UnresolvedCall();
@@ -279,8 +278,7 @@ class PaidVirtualLiveBuyConfirmDialog
 
     B17:
 
-    B18:
-        // cmp w8, #0
+    B30:
         PaidVirtualLiveBuyRewardCellItem.SetGetIconActive(/* … */);
         // cmp x24, x8
         if (ArmCondition.GE) goto B27;
@@ -298,7 +296,7 @@ class PaidVirtualLiveBuyConfirmDialog
         if (x0 == 0) goto B29;
         UserDataManager.GetVirtualLiveReward(/* … */);
         if (x0 != 0) goto B17;
-        goto B18;
+        goto B30;
 
     B26:
         return;

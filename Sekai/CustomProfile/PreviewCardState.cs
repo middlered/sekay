@@ -11,7 +11,7 @@ class PreviewCardState
 
     public void OnEnter()
     {
-        // Async MoveNext: 1216 bytes, 92 blocks, 29 conditional branches.
+        // Async MoveNext: 1212 bytes, 92 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.CustomProfile.PreviewScreen.Show x1
         // Async call: Sekai.CustomProfile.ProfileCardView.GetContentOf x1
@@ -26,11 +26,11 @@ class PreviewCardState
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.RectTransform.set_anchoredPosition x1
         // Async call: UnityEngine.Transform.set_localScale x1
-        // Generated implementations: 3, 1264 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1256 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -44,19 +44,19 @@ class PreviewCardState
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B8;
-        if (x0 == 0) goto B8;
+        if (x8 == 0) goto B6;
+        if (x0 == 0) goto B6;
         CustomProfile.PreviewScreen.Hide(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B6;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
-    B8:
+    B6:
         UnresolvedCall();
     }
 

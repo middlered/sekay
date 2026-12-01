@@ -5,7 +5,7 @@ class CommonVerticalTextListDialog
 {
     public CommonVerticalTextListDialog()
     {
-        TailCall(Sekai.Common1ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public void Setup(CommonTextListCellViewData[] viewDataList)

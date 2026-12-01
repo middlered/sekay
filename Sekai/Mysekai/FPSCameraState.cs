@@ -51,16 +51,15 @@ class FPSCameraState
     public override void OnDrag(Vector2 pos, Vector2 delta)
     {
         if (x8 == 0) goto B6;
-        if (w9 == 0) goto B3;
-        return;
-
-    B3:
+        if ((w9 & (1UL << 0)) != 0) goto B2;
         if (x9 == 0) goto B6;
         // fcmp s0, s2
         // fcmp s0, #0.0
         // fcmp s1, s2
         // fcmp s1, s4
         if (x8 == 0) goto B6;
+
+    B2:
         return;
 
     B6:
@@ -166,14 +165,14 @@ class FPSCameraState
     public override void OnPinch(float distance)
     {
         // fcmp s0, #0.0
-        if (ArmCondition.LE) goto B3;
-        if (x0 == 0) goto B4;
+        if (ArmCondition.LE) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.Mysekai.FieldCamera.ChangeState);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -215,16 +214,13 @@ class FPSCameraState
 
     private void SetActiveUI(bool active)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if ((w19 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
 
-    B2:
+    B1:
+        if ((w19 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B7;
         TailCall(Sekai.Mysekai.MysekaiUtility.ResetScreenShotMode);
-
-    B4:
-        UnresolvedCall();
-        if ((w19 & (1UL << 0)) != 0) goto B2;
 
     B5:
         if (w8 == 0) goto B8;

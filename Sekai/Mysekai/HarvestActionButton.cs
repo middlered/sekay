@@ -41,10 +41,10 @@ class HarvestActionButton
 
     public void SetActionButtonEnable(bool isEnable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Selectable.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -85,10 +85,10 @@ class HarvestActionButton
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.UI.RawImage.set_texture x2
         // Generated implementations: 2, 1632 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -104,10 +104,10 @@ class HarvestActionButton
 
     public bool get_IsLongTap()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

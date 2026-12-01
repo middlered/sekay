@@ -38,11 +38,11 @@ class GachaAppealContentSeqItem
 
     public virtual void ForceFinish()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B11;
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         if (x20 == 0) goto B8;
         // cmp w8, #1
         if (ArmCondition.LT) goto B8;
@@ -93,6 +93,10 @@ class GachaAppealContentSeqItem
         if (ArmCondition.LT) goto B13;
         goto B8;
 
+    B15:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+
     B7:
         UnresolvedCall();
         // cmp w24, w8
@@ -102,17 +106,13 @@ class GachaAppealContentSeqItem
         if (x20 == 0) goto B14;
         UIPartsGachaMovieContent.Initialize(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B16;
         UIPartsGachaMovieContent.Load(/* … */);
 
-    B11:
+    B16:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B7;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        // cmp w24, w8
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.EQ) goto B15;
+        goto B7;
 
     B13:
         return;

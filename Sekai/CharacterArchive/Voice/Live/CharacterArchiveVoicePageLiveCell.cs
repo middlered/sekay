@@ -51,35 +51,15 @@ class CharacterArchiveVoicePageLiveCell
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         CharacterArchive.Voice.VoicePageCellTagView.SetTag(/* … */);
-        if (x22 == 0) goto B16;
+        if (x21 == 0) goto B16;
         if (x0 == 0) goto B16;
         _ = MasterCharacterArchiveVoiceModel.GameCharacterId;
-        if (x21 == 0) goto B16;
-        if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (w8 == 0) goto B11;
-
-    B8:
-        ColorUtility.GetCharacterColor(/* … */);
-        if (x23 != 0) goto B12;
-        goto B16;
-
-    B10:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B11:
-        UnresolvedCall();
-        ColorUtility.GetCharacterColor(/* … */);
-        if (x23 == 0) goto B16;
-
-    B12:
-        CallIndirect(x9);
-        CharacterArchive.Voice.CharacterArchiveVoiceCellCommonBackground.InitializeUnitIcon(/* … */);
+        if (x22 == 0) goto B16;
+        CharacterArchive.Voice.CharacterArchiveVoiceCellCommonBackground.Initialize(/* … */);
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.gameObject;
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
         TailCall(Sekai.CharacterArchive.Voice.Live.CharacterArchiveVoicePageLiveCell.SetupView);
 
@@ -119,23 +99,23 @@ class CharacterArchiveVoicePageLiveCell
 
     B9:
         CallIndirect(x8);
-        if (w8 == 0) goto B13;
-        if (x21 == 0) goto B14;
+        if (w8 == 0) goto B65;
+        if (x1 == 0) goto B66;
 
-    B11:
+    B64:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 != 0) goto B17;
         goto B62;
 
-    B13:
+    B65:
         UnresolvedCall();
-        if (x21 != 0) goto B11;
+        if (x1 != 0) goto B64;
 
-    B14:
-        if (w9 != 0) goto B16;
+    B66:
+        if (w9 != 0) goto B67;
         UnresolvedCall();
 
-    B16:
+    B67:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();

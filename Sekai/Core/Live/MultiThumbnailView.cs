@@ -73,40 +73,40 @@ class MultiThumbnailView
         if (x0 == 0) goto B20;
         _ = UnityEngine.GameObject.transform;
         // fcmp s8, #0.0
-        if (ArmCondition.HI) goto B5;
-        if (w8 != 0) goto B4;
+        if (ArmCondition.HI) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
-        goto B8;
+        goto B27;
 
-    B5:
-        if (w8 != 0) goto B7;
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B7:
+    B26:
 
-    B8:
-        if (x20 == 0) goto B20;
+    B27:
+        if (x0 == 0) goto B20;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B20;
         _ = UnityEngine.Component.transform;
         // fcmp s8, #0.0
-        if (ArmCondition.HI) goto B14;
-        if (w8 != 0) goto B13;
+        if (ArmCondition.HI) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
-        goto B17;
+        goto B34;
 
-    B14:
-        if (w8 != 0) goto B16;
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
     B16:
 
-    B17:
-        if (x20 == 0) goto B20;
+    B34:
+        if (x0 == 0) goto B20;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B20;
         TailCall(UnityEngine.Transform.set_localScale);
@@ -160,7 +160,7 @@ class MultiThumbnailView
 
     public void Setup(string targetUserId, int cardId, Color frameColor, bool isSpecialTraining, bool viewSubInfo = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -172,7 +172,7 @@ class MultiThumbnailView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B44:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
@@ -199,11 +199,11 @@ class MultiThumbnailView
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B37;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
 
-    B16:
-        if (x22 == 0) goto B37;
+    B47:
+        if (x0 == 0) goto B37;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B37;
         UnityEngine.SpriteRenderer.set_color(/* … */);
@@ -247,16 +247,13 @@ class MultiThumbnailView
         if (w8 == 0) goto B40;
 
     B32:
-        if ((w8 & (1UL << 0)) != 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
 
     B33:
         UnresolvedCall();
 
-    B34:
-        if (w8 != 0) goto B36;
-        UnresolvedCall();
-
-    B36:
+    B49:
+        if (w8 == 0) goto B51;
         CP.LogUtility.LogError(/* … */);
         if (x0 != 0) goto B28;
 
@@ -274,7 +271,13 @@ class MultiThumbnailView
     B40:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B33;
-        goto B34;
+        goto B49;
+
+    B51:
+        UnresolvedCall();
+        CP.LogUtility.LogError(/* … */);
+        if (x0 != 0) goto B28;
+        goto B37;
     }
 
     public void StartMultiLiveFeverTime()
@@ -306,40 +309,40 @@ class MultiThumbnailView
         if (x0 == 0) goto B20;
         _ = UnityEngine.GameObject.transform;
         // fcmp s8, #0.0
-        if (ArmCondition.HI) goto B5;
-        if (w8 != 0) goto B4;
+        if (ArmCondition.HI) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
-        goto B8;
+        goto B27;
 
-    B5:
-        if (w8 != 0) goto B7;
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B7:
+    B26:
 
-    B8:
-        if (x20 == 0) goto B20;
+    B27:
+        if (x0 == 0) goto B20;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B20;
         _ = UnityEngine.Component.transform;
         // fcmp s8, #0.0
-        if (ArmCondition.HI) goto B14;
-        if (w8 != 0) goto B13;
+        if (ArmCondition.HI) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
-        goto B17;
+        goto B34;
 
-    B14:
-        if (w8 != 0) goto B16;
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
     B16:
 
-    B17:
-        if (x20 == 0) goto B20;
+    B34:
+        if (x0 == 0) goto B20;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B20;
         TailCall(UnityEngine.Transform.set_localScale);
@@ -352,19 +355,19 @@ class MultiThumbnailView
     {
         if (x0 == 0) goto B10;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B3:
-        if (x20 == 0) goto B10;
+    B13:
+        if (x0 == 0) goto B10;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B7:
-        if (x20 == 0) goto B10;
+    B17:
+        if (x0 == 0) goto B10;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B10;
         TailCall(UnityEngine.Transform.set_localScale);
@@ -414,7 +417,7 @@ class MultiThumbnailView
 
     public void UpdateRankLiveScore(in RankLiveScoreInfo score)
     {
-        // Generated implementations: 1, 116 bytes total.
+        // Generated implementations: 1, 120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -593,14 +596,14 @@ class MultiThumbnailView
 
     B44:
         // cmp w8, w9
-        if (ArmCondition.GE) goto B46;
+        if (ArmCondition.GE) goto B49;
         DG.Tweening.ShortcutExtensions.DOKill(/* … */);
         DG.Tweening.ShortcutExtensions.DOShakePosition(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
 
-    B46:
+    B49:
         return;
 
     B47:

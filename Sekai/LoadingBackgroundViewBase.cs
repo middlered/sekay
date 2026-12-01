@@ -31,10 +31,10 @@ class LoadingBackgroundViewBase
 
     protected virtual void SetImage()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.RawImage.set_texture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

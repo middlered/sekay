@@ -73,11 +73,11 @@ class PenlightTalkButton
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B15:
-        if (x20 == 0) goto B18;
+    B21:
+        if (x0 == 0) goto B18;
         UnityEngine.Transform.set_localScale(/* … */);
         UI.PenlightTalkButton.SetupCloseButtonSeq(/* … */);
         if (x0 == 0) goto B18;
@@ -93,11 +93,11 @@ class PenlightTalkButton
     public void HideButton()
     {
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B4;
+    B7:
+        if (x0 == 0) goto B4;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B4:
@@ -202,7 +202,8 @@ class PenlightTalkButton
         if (x0 == 0) goto B6;
         _ = UnityEngine.CanvasGroup.interactable;
         if (w0 == 0) goto B5;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         _ = UnityEngine.Time.realtimeSinceStartup;
         // fcmp s0, s1
         if (ArmCondition.MI) goto B5;
@@ -225,11 +226,12 @@ class PenlightTalkButton
         _ = UnityEngine.CanvasGroup.interactable;
         if (w0 == 0) goto B6;
         UnityEngine.UI.Selectable.OnPointerExit(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B6;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         CP.NativePlugin.Haptic.Light(/* … */);
         DG.Tweening.TweenExtensions.Pause<object>(/* … */);
         TailCall(DG.Tweening.TweenExtensions.Restart);
@@ -247,8 +249,10 @@ class PenlightTalkButton
         _ = UnityEngine.CanvasGroup.interactable;
         if (w0 == 0) goto B14;
         UnityEngine.UI.Selectable.OnPointerUp(/* … */);
-        if (w8 == 0) goto B10;
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
@@ -262,13 +266,14 @@ class PenlightTalkButton
         UnityEngine.ParticleSystem.Stop(/* … */);
 
     B10:
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
 
     B11:
         UnresolvedCall();
 
-    B12:
-        if (w8 == 0) goto B14;
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         CP.NativePlugin.Haptic.Light(/* … */);
         DG.Tweening.TweenExtensions.Pause<object>(/* … */);
         DG.Tweening.TweenExtensions.Restart(/* … */);
@@ -286,7 +291,7 @@ class PenlightTalkButton
         UnityEngine.ParticleSystem.Play(/* … */);
         _ = UnityEngine.Time.realtimeSinceStartup;
         if ((w8 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B23;
 
     B20:
         UnresolvedCall();
@@ -443,11 +448,12 @@ class PenlightTalkButton
 
     private void ReleaseButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B5:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         CP.NativePlugin.Haptic.Light(/* … */);
         DG.Tweening.TweenExtensions.Pause<object>(/* … */);
         TailCall(DG.Tweening.TweenExtensions.Restart);
@@ -493,11 +499,11 @@ class PenlightTalkButton
         CallIndirect(x9);
         if (x0 == 0) goto B21;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B16:
-        if (x20 == 0) goto B21;
+    B24:
+        if (x0 == 0) goto B21;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B21;
         CallIndirect(x9);
@@ -515,22 +521,22 @@ class PenlightTalkButton
     private void SetupCloseButtonSeq()
     {
         // Generated implementations: 1, 8 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         if (x0 == 0) goto B4;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         DG.Tweening.DOTween.Sequence(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetAutoKill<object>(/* … */);
         UnresolvedCall();
@@ -550,14 +556,14 @@ class PenlightTalkButton
 
     private void SetupOpenButtonSeq()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         if (x0 == 0) goto B4;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
@@ -671,10 +677,10 @@ class PenlightTalkButton
         DG.Tweening.TweenSettingsExtensions.Append(/* … */);
         if (x0 == 0) goto B19;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B15:
+    B24:
         DG.Tweening.ShortcutExtensions.DOPunchScale(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetLoops<object>(/* … */);
         UnresolvedCall();
@@ -692,15 +698,17 @@ class PenlightTalkButton
 
     private void Update()
     {
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         _ = UnityEngine.Time.realtimeSinceStartup;
         // fcmp s0, s2
         if (ArmCondition.LT) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B6;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         CP.NativePlugin.Haptic.Light(/* … */);
         DG.Tweening.TweenExtensions.Pause<object>(/* … */);
         TailCall(DG.Tweening.TweenExtensions.Restart);

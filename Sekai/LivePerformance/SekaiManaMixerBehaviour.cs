@@ -143,12 +143,14 @@ class SekaiManaMixerBehaviour
     {
         if (x20 == 0) goto B10;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B12;
         goto B4;
+
+    B8:
 
     B3:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B8;
+        if (ArmCondition.GE) goto B12;
 
     B4:
         if (x19 == 0) goto B10;
@@ -156,12 +158,10 @@ class SekaiManaMixerBehaviour
         if (ArmCondition.PL) goto B3;
         _ = UnityEngine.Timeline.TimelineClip.end;
         // fcmp d0, d8
-        if (ArmCondition.GT) goto B9;
-        goto B3;
+        if (ArmCondition.LE) goto B8;
+        return Result();
 
-    B8:
-
-    B9:
+    B12:
         return Result();
 
     B10:
@@ -276,14 +276,14 @@ class SekaiManaMixerBehaviour
     private bool IsDifferentAssetName(SekaiManaClip clipAsset)
     {
         // Generated implementations: 1, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.SekaiManaMixerBehaviour.<>c__DisplayClass33_0>(/* … */);
         if (x19 == 0) goto B6;
         LivePerformance.SekaiManaMixerBehaviour.GetMovieAssetNames(/* … */);
         UnresolvedCall();
@@ -341,13 +341,13 @@ class SekaiManaMixerBehaviour
     public override void OnBehaviourPause(Playable playable, FrameData info)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPause(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -394,13 +394,13 @@ class SekaiManaMixerBehaviour
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -447,33 +447,33 @@ class SekaiManaMixerBehaviour
     public override void OnGraphStart(Playable playable)
     {
         // Generated implementations: 1, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.Playables.PlayableBehaviour.OnGraphStart);
     }
 
     public override void OnGraphStop(Playable playable)
     {
         // Generated implementations: 2, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.Playables.PlayableBehaviour.OnGraphStop);
     }
 
     public override void OnPlayableCreate(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -481,7 +481,7 @@ class SekaiManaMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnityEngine.Playables.PlayableBehaviour.OnPlayableCreate(/* … */);
         return;
     }
@@ -514,15 +514,26 @@ class SekaiManaMixerBehaviour
     B8:
         if (x21 == 0) goto B34;
         if (x20 == 0) goto B34;
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B12:
-        if (w21 == 0) goto B28;
-        // fcmp d8, d1
-        if (ArmCondition.LT) goto B31;
+    B35:
+        if ((w21 & (1UL << 0)) == 0) goto B28;
+        // fcmp d0, d1
+        if (ArmCondition.LT) goto B40;
         UnresolvedCall();
-        goto B31;
+        goto B40;
+
+    B28:
+        if (w8 != 0) goto B39;
+        UnresolvedCall();
+
+    B39:
+        System.Math.Min(/* … */);
+
+    B40:
+        // fcmp d0, d1
+        TailCall(Sekai.LivePerformance.SekaiManaMixerBehaviour.PlayMovie);
 
     B15:
         UnresolvedCall();
@@ -556,17 +567,6 @@ class SekaiManaMixerBehaviour
     B27:
         UnresolvedCall();
         goto B33;
-
-    B28:
-        if (w8 != 0) goto B30;
-        UnresolvedCall();
-
-    B30:
-        System.Math.Min(/* … */);
-
-    B31:
-        // fcmp d8, d0
-        TailCall(Sekai.LivePerformance.SekaiManaMixerBehaviour.PlayMovie);
 
     B32:
 
@@ -672,8 +672,8 @@ class SekaiManaMixerBehaviour
 
     private bool PlayMovie(SekaiManaClip clipAsset, int startFrame)
     {
-        // Generated implementations: 3, 208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 212 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -684,9 +684,9 @@ class SekaiManaMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B61:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.SekaiManaMixerBehaviour.<>c__DisplayClass16_0>(/* … */);
         if (x23 == 0) goto B60;
         UnresolvedCall();
         UnresolvedCall();
@@ -709,14 +709,14 @@ class SekaiManaMixerBehaviour
         if (x0 == 0) goto B60;
         _ = Core.Streaming.MovieMaterialPlayer.MovieMaterialContainer.CanPlay;
         if (w0 == 0) goto B6;
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B64;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
 
     B13:
         return Result();
 
-    B14:
+    B64:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
@@ -724,12 +724,13 @@ class SekaiManaMixerBehaviour
     B15:
         LivePerformance.SekaiManaMixerBehaviour.PauseMovieIfNotPaused(/* … */);
         if (x8 == 0) goto B60;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
 
-    B18:
+    B65:
         UnresolvedCall();
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         goto B22;
@@ -744,13 +745,14 @@ class SekaiManaMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
         System.Guid.op_Inequality(/* … */);
-        if (w0 == 0) goto B26;
+        if (w0 == 0) goto B66;
 
     B25:
         LivePerformance.SekaiManaMixerBehaviour.ChangeClipAssetOnPlayMovie(/* … */);
 
-    B26:
-        if (w9 == 0) goto B32;
+    B66:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B32;
         if (x8 == 0) goto B60;
         if (w8 == 0) goto B37;
         if (x22 == 0) goto B38;
@@ -765,7 +767,7 @@ class SekaiManaMixerBehaviour
         if (x20 == 0) goto B55;
 
     B35:
-        if (x19 != 0) goto B58;
+        if (x19 != 0) goto B67;
         goto B60;
 
     B37:
@@ -800,17 +802,8 @@ class SekaiManaMixerBehaviour
     B49:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x8 != 0) goto B52;
+        if (x8 != 0) goto B68;
         goto B60;
-
-    B51:
-        CallIndirect(x8);
-        if (x8 == 0) goto B60;
-
-    B52:
-        if (x0 == 0) goto B60;
-        Core.Streaming.MovieMaterialPlayer.MovieMaterialContainer.Reset(/* … */);
-        goto B59;
 
     B54:
         UnresolvedCall();
@@ -826,8 +819,17 @@ class SekaiManaMixerBehaviour
         UnresolvedCall();
         if (x19 == 0) goto B60;
 
-    B58:
+    B67:
         Core.Streaming.MovieMaterialPlayer.MovieMaterialContainer.Process(/* … */);
+        goto B59;
+
+    B51:
+        CallIndirect(x8);
+        if (x8 == 0) goto B60;
+
+    B68:
+        if (x0 == 0) goto B60;
+        Core.Streaming.MovieMaterialPlayer.MovieMaterialContainer.Reset(/* … */);
 
     B59:
         return Result();
@@ -838,16 +840,16 @@ class SekaiManaMixerBehaviour
 
     private void PlayMovieInPreparingClip(TimelineClip activeClip)
     {
-        // Generated implementations: 1, 132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.SekaiManaMixerBehaviour.<>c__DisplayClass29_0>(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();
         if (x21 == 0) goto B15;
@@ -891,7 +893,7 @@ class SekaiManaMixerBehaviour
     private void PreloadNextClipMovie(double frameTime)
     {
         // Generated implementations: 1, 300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -900,9 +902,9 @@ class SekaiManaMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.SekaiManaMixerBehaviour.<>c__DisplayClass25_0>(/* … */);
         if (x20 == 0) goto B31;
         UnresolvedCall();
         LivePerformance.SekaiManaMixerBehaviour.GetNextClip(/* … */);
@@ -942,18 +944,20 @@ class SekaiManaMixerBehaviour
         _ = Core.Streaming.MovieMaterialPlayer.MovieMaterialContainer.IsStop;
         if (w0 == 0) goto B30;
         if (x8 == 0) goto B31;
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B21:
+    B33:
         UnresolvedCall();
-        if (w8 == 0) goto B26;
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
 
-    B24:
+    B34:
         UnresolvedCall();
-        if (w8 == 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         System.Guid.op_Inequality(/* … */);
         if (w0 == 0) goto B30;
@@ -981,14 +985,14 @@ class SekaiManaMixerBehaviour
     private void PrepareClip(SekaiManaClip clipAsset, int startFrame)
     {
         // Generated implementations: 1, 268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.SekaiManaMixerBehaviour.<>c__DisplayClass19_0>(/* … */);
         if (x20 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -1009,24 +1013,24 @@ class SekaiManaMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B64;
+        if (w9 == 0) goto B65;
 
-    B2:
+    B63:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B19;
 
-    B4:
+    B64:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B63;
 
-    B5:
+    B65:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B19;
@@ -1092,7 +1096,7 @@ class SekaiManaMixerBehaviour
 
     B32:
         LivePerformance.SekaiManaMixerBehaviour.GetClipState(/* … */);
-        if (w0 == 0) goto B37;
+        if (w0 == 0) goto B67;
         if (x20 == 0) goto B42;
         if (x8 == 0) goto B36;
         // cmp w12, w11
@@ -1101,8 +1105,27 @@ class SekaiManaMixerBehaviour
     B36:
         goto B39;
 
-    B37:
-        goto B53;
+    B67:
+
+    B53:
+        if (w8 == 0) goto B69;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B68;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B70;
+        LivePerformance.SekaiManaMixerBehaviour.StateProcessStopped(/* … */);
+        goto B70;
+
+    B68:
+        LivePerformance.SekaiManaMixerBehaviour.StateProcessSeeking(/* … */);
+        goto B70;
+
+    B69:
+        LivePerformance.SekaiManaMixerBehaviour.StateProcessPlaying(/* … */);
+
+    B70:
+        LivePerformance.SekaiManaMixerBehaviour.UpdateMovieMaterialInEditorMode(/* … */);
+        goto B19;
 
     B38:
         // cmp x10, x9
@@ -1113,7 +1136,7 @@ class SekaiManaMixerBehaviour
 
     B41:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B45;
+        if (w0 == 0) goto B71;
 
     B42:
         if (w8 != 0) goto B44;
@@ -1123,62 +1146,37 @@ class SekaiManaMixerBehaviour
         UnityEngine.Debug.LogWarning(/* … */);
         goto B19;
 
-    B45:
+    B71:
         LivePerformance.SekaiManaMixerBehaviour.IsEmptyMovieClip(/* … */);
-        if (w0 == 0) goto B49;
-        if (w8 != 0) goto B50;
+        if ((w0 & (1UL << 0)) == 0) goto B73;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         if (x22 == 0) goto B15;
         LivePerformance.SekaiManaClip.ReleaseMovieMaterial(/* … */);
         goto B19;
 
-    B49:
-        if (w8 == 0) goto B51;
+    B73:
+        if ((w8 & (1UL << 0)) == 0) goto B74;
 
     B50:
 
-    B51:
-        if (w8 == 0) goto B53;
-        LivePerformance.SekaiManaMixerBehaviour.PreloadNextClipMovie(/* … */);
-
-    B53:
-        if (w8 == 0) goto B57;
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B58;
+    B74:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B59;
-        LivePerformance.SekaiManaMixerBehaviour.StateProcessStopped(/* … */);
-        goto B59;
-
-    B57:
-        LivePerformance.SekaiManaMixerBehaviour.StateProcessPlaying(/* … */);
-        goto B59;
-
-    B58:
-        LivePerformance.SekaiManaMixerBehaviour.StateProcessSeeking(/* … */);
-
-    B59:
-        if ((w8 & (1UL << 0)) != 0) goto B61;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B61:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        goto B19;
+        if (ArmCondition.NE) goto B53;
+        LivePerformance.SekaiManaMixerBehaviour.PreloadNextClipMovie(/* … */);
+        goto B53;
     }
 
     private void ReplaceFirstMovieInfo(SekaiManaClip clipAsset)
     {
-        // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 88 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.SekaiManaMixerBehaviour.<>c__DisplayClass34_0>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         if (x8 == 0) goto B6;
@@ -1193,15 +1191,15 @@ class SekaiManaMixerBehaviour
 
     private void SeekStartFrame(SekaiManaClip clipAsset, int startFrame)
     {
-        // Generated implementations: 1, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 96 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.SekaiManaMixerBehaviour.<>c__DisplayClass20_0>(/* … */);
         if (x22 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -1217,17 +1215,17 @@ class SekaiManaMixerBehaviour
 
     public void SetUpManaMaterial(TimelineClip clip)
     {
-        // Generated implementations: 1, 112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 116 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.SekaiManaMixerBehaviour.<>c__DisplayClass30_0>(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
         if (x21 == 0) goto B18;
@@ -1289,13 +1287,14 @@ class SekaiManaMixerBehaviour
         // cmp w22, #1
         if (ArmCondition.NE) goto B10;
         if (x19 == 0) goto B28;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B6:
+    B29:
         UnresolvedCall();
-        if (w8 == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
@@ -1303,7 +1302,7 @@ class SekaiManaMixerBehaviour
     B10:
         TailCall(Sekai.LivePerformance.SekaiManaMixerBehaviour.PauseMovie);
 
-    B11:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -1326,24 +1325,32 @@ class SekaiManaMixerBehaviour
         if (x0 == 0) goto B28;
         _ = Core.Streaming.MovieMaterialPlayer.MovieMaterialContainer.IsReady;
         if (w0 == 0) goto B27;
-        if (w8 == 0) goto B21;
-        LivePerformance.SekaiManaMixerBehaviour.PlayMovieInPreparingClip(/* … */);
-
-    B21:
-        if ((w8 & (1UL << 0)) != 0) goto B23;
-        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B34;
+        if ((w8 & (1UL << 0)) == 0) goto B35;
 
     B23:
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+
+    B24:
         UnresolvedCall();
 
-    B25:
+    B33:
         UnresolvedCall();
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         LivePerformance.SekaiManaMixerBehaviour.ReplaceFirstMovieInfo(/* … */);
 
     B27:
         return;
+
+    B34:
+        LivePerformance.SekaiManaMixerBehaviour.PlayMovieInPreparingClip(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+
+    B35:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        goto B33;
 
     B28:
         UnresolvedCall();
@@ -1361,13 +1368,14 @@ class SekaiManaMixerBehaviour
         // cmp w21, #2
         if (ArmCondition.NE) goto B33;
         if (x19 == 0) goto B35;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B7:
+    B37:
         UnresolvedCall();
-        if (w8 == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B33;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
@@ -1377,7 +1385,7 @@ class SekaiManaMixerBehaviour
     B12:
         return;
 
-    B13:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -1461,7 +1469,7 @@ class SekaiManaMixerBehaviour
         LivePerformance.SekaiManaMixerBehaviour.SwapMovieMaterial(/* … */);
         if (w0 == 0) goto B17;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.SekaiManaMixerBehaviour.<>c__DisplayClass27_0>(/* … */);
         LivePerformance.SekaiManaMixerBehaviour.GetMovieAssetNames(/* … */);
         if (x23 == 0) goto B32;
         UnresolvedCall();
@@ -1480,25 +1488,25 @@ class SekaiManaMixerBehaviour
 
     B20:
         if (x22 == 0) goto B32;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
 
-    B23:
-        if (w22 == 0) goto B26;
-        // fcmp d8, d1
-        if (ArmCondition.LT) goto B29;
+    B34:
+        if ((w22 & (1UL << 0)) == 0) goto B26;
+        // fcmp d0, d1
+        if (ArmCondition.LT) goto B39;
         UnresolvedCall();
-        goto B29;
+        goto B39;
 
     B26:
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B28:
+    B38:
         System.Math.Min(/* … */);
 
-    B29:
-        // fcmp d8, d0
+    B39:
+        // fcmp d0, d1
         LivePerformance.SekaiManaMixerBehaviour.PlayMovie(/* … */);
         if (w0 == 0) goto B31;
         // cmp w20, #1
@@ -1549,14 +1557,14 @@ class SekaiManaMixerBehaviour
     private void UpdateMovieMaterialInEditorMode()
     {
         // Generated implementations: 1, 260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.LivePerformance.SekaiManaMixerBehaviour.<>c__DisplayClass26_0..ctor);
     }
 
     private static bool get_IsEditMode()
@@ -1566,15 +1574,19 @@ class SekaiManaMixerBehaviour
 
     private IEnumerator seekPlaybackEnumerator()
     {
-        // Generated implementations: 7, 692 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 696 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.SekaiManaMixerBehaviour.<seekPlaybackEnumerator>d__42>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
 }

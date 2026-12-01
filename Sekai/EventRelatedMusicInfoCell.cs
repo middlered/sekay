@@ -38,8 +38,8 @@ class EventRelatedMusicInfoCell
         _ = MasterMusicModel.Title;
         if (x23 == 0) goto B26;
         CallIndirect(x9);
-        if (w8 == 0) goto B23;
-        if (w8 == 0) goto B24;
+        if (w8 == 0) goto B32;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
 
     B11:
         if (w8 == 0) goto B25;
@@ -75,9 +75,9 @@ class EventRelatedMusicInfoCell
     B22:
         return;
 
-    B23:
+    B32:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
 
     B24:
         UnresolvedCall();
@@ -106,19 +106,19 @@ class EventRelatedMusicInfoCell
 
     private void OnClickCell()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     private void OnDisable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UITextureLoader.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

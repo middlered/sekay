@@ -15,10 +15,10 @@ class SupportDeckEditView.ViewData
 
     public void OnChangedDeck(int deckIndex)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -29,17 +29,17 @@ class SupportDeckEditView.ViewData
 
     public SupportDeckData get_CurrentSupportDeckData()
     {
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
         // cmp w9, w10
-        if (ArmCondition.GE) goto B4;
+        if (ArmCondition.GE) goto B7;
         // cmp w9, w10
-        if (ArmCondition.HS) goto B5;
+        if (ArmCondition.HS) goto B8;
         return Result();
 
-    B4:
+    B7:
         return Result();
 
-    B5:
+    B8:
         UnresolvedCall();
     }
 

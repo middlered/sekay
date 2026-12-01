@@ -48,23 +48,19 @@ class UIPartsSelectNumberItemCell
 
     protected virtual int GetValueChangeNum(float num)
     {
-        if (w8 == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
 
-    B2:
+    B7:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
         // fcmp s0, s1
         CallIndirect(x9);
         // cmp w20, w0
         // cmp w20, #0
         return Result();
-
-    B3:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B4:
-        UnresolvedCall();
-        goto B2;
     }
 
     protected virtual void IncrementSelectNum()
@@ -125,26 +121,22 @@ class UIPartsSelectNumberItemCell
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         _ = InputManager.ControledSelectable;
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B13;
 
     B6:
         return;
 
-    B7:
-        if (w8 == 0) goto B10;
-        if (w8 == 0) goto B11;
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
 
     B9:
         // fcmp s0, s1
         TailCall(Sekai.UIPartsSelectNumberItemCell.UpdateSelectedNum);
-
-    B10:
-        UnresolvedCall();
-        if (w8 != 0) goto B9;
-
-    B11:
-        UnresolvedCall();
-        goto B9;
 
     B12:
         UnresolvedCall();
@@ -218,11 +210,12 @@ class UIPartsSelectNumberItemCell
 
     private void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x20 == 0) goto B8;
         if (w8 == 0) goto B11;
 
@@ -282,10 +275,10 @@ class UIPartsSelectNumberItemCell
 
     private void UpdateSelectedNum(int num)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B15;
-        if (w8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
 
-    B2:
+    B20:
         if (w8 == 0) goto B17;
 
     B3:
@@ -293,17 +286,18 @@ class UIPartsSelectNumberItemCell
         _ = UnityEngine.Behaviour.enabled;
         if (w0 == 0) goto B13;
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x8 == 0) goto B18;
         // cmp w20, w8
         if (ArmCondition.EQ) goto B13;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B11:
-        if (x21 == 0) goto B18;
+    B25:
+        if (x0 == 0) goto B18;
         SoundManager.PlaySEOneShot(/* … */);
 
     B13:
@@ -311,12 +305,12 @@ class UIPartsSelectNumberItemCell
         CP.SystemUtility.SafeCallback(/* … */);
         TailCall(Sekai.UIPartsSelectNumberItemCell.UpdateItemSelectNumDisplay);
 
-    B15:
+    B27:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
 
-    B16:
+    B28:
         UnresolvedCall();
         if (w8 != 0) goto B3;
 

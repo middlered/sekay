@@ -19,8 +19,8 @@ class EditTargetUtilityButtonGroup
     B2:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B5;
-        // cmp x10, x9
-        // cmp x10, x9
+        // cmp x9, x8
+        // cmp x9, x8
         UnresolvedCall();
         if (x8 != 0) goto B6;
         goto B15;
@@ -113,7 +113,7 @@ class EditTargetUtilityButtonGroup
 
     private IEnumerator OnHideCoroutine()
     {
-        // Generated implementations: 6, 360 bytes total.
+        // Generated implementations: 6, 364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -126,7 +126,7 @@ class EditTargetUtilityButtonGroup
 
     private IEnumerator OnShowCoroutine()
     {
-        // Generated implementations: 6, 384 bytes total.
+        // Generated implementations: 6, 388 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -178,37 +178,37 @@ class EditTargetUtilityButtonGroup
 
     public Button.ButtonClickedEvent get_OnSelectedLayerBack()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_OnSelectedLayerDown()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_OnSelectedLayerFront()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_OnSelectedLayerUp()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

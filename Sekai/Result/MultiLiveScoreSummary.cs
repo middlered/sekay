@@ -5,13 +5,13 @@ class MultiLiveScoreSummary
 {
     public MultiLiveScoreSummary()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
-        TailCall(Sekai.Result.ResultScreenBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void EndGaugeAnimation()
@@ -26,7 +26,7 @@ class MultiLiveScoreSummary
 
     public void PlayEndAnimation()
     {
-        // Generated implementations: 1, 12 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -47,11 +47,11 @@ class MultiLiveScoreSummary
         // Async call: DG.Tweening.TweenSettingsExtensions.SetEase<object> x1
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
-        // Generated implementations: 3, 760 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 756 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -62,14 +62,15 @@ class MultiLiveScoreSummary
 
     public UniTask PlayResultSummaryAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1032 bytes, 60 blocks, 27 conditional branches.
+        // Async MoveNext: 1000 bytes, 58 blocks, 25 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
-        // Generated implementations: 2, 1044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 2, 1012 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -85,11 +86,11 @@ class MultiLiveScoreSummary
         // Async call: DG.Tweening.TweenCallback<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
-        // Generated implementations: 3, 764 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 760 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -185,11 +186,33 @@ class MultiLiveScoreSummary
 
     B33:
         if (x8 == 0) goto B54;
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B57;
         UnresolvedCall();
 
-    B36:
-        if (x22 != 0) goto B40;
+    B57:
+        if (x1 != 0) goto B61;
+        if (w9 != 0) goto B60;
+        UnresolvedCall();
+
+    B60:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B61:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        Result.MultiLiveScoreSummary.SetupScoreGauge(/* … */);
+        if (w8 == 0) goto B64;
+        if (x1 != 0) goto B65;
+        goto B37;
+
+    B64:
+        UnresolvedCall();
+        if (x1 != 0) goto B65;
+
+    B37:
         if (w9 != 0) goto B39;
         UnresolvedCall();
 
@@ -198,29 +221,7 @@ class MultiLiveScoreSummary
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B40:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        Result.MultiLiveScoreSummary.SetupScoreGauge(/* … */);
-        if (w8 == 0) goto B43;
-        if (x21 != 0) goto B47;
-        goto B44;
-
-    B43:
-        UnresolvedCall();
-        if (x21 != 0) goto B47;
-
-    B44:
-        if (w9 != 0) goto B46;
-        UnresolvedCall();
-
-    B46:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B47:
+    B65:
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B54;
         FillNumber.SetNumber(/* … */);

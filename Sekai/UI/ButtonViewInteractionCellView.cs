@@ -15,10 +15,10 @@ class ButtonViewInteractionCellView
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -41,10 +41,10 @@ class ButtonViewInteractionCellView
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B8;
 
-    B3:
-        if (w8 == 0) goto B18;
+    B29:
+        if (w9 == 0) goto B32;
 
-    B4:
+    B30:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B19;
         goto B27;
@@ -58,7 +58,7 @@ class ButtonViewInteractionCellView
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B3;
+        if (w0 == 0) goto B29;
 
     B8:
         if (x0 == 0) goto B28;
@@ -83,9 +83,9 @@ class ButtonViewInteractionCellView
         CallIndirect(x9);
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B30;
 
-    B18:
+    B32:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B27;
@@ -120,25 +120,31 @@ class ButtonViewInteractionCellView
     public override void OnReleased()
     {
         // Generated implementations: 2, 96 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
+    B17:
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B10;
-
-    B3:
+        if (w0 != 0) goto B22;
         if (w8 == 0) goto B13;
 
     B4:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B24;
 
-    B5:
-        if (x0 == 0) goto B7;
+    B20:
+        if (x0 == 0) goto B21;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B7:
+    B21:
         CallIndirect(x9);
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         UnresolvedCall();
@@ -146,24 +152,11 @@ class ButtonViewInteractionCellView
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         TailCall(Unresolved);
 
-    B8:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B9:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B3;
-
-    B10:
-        if (x0 == 0) goto B12;
+    B22:
+        if (x0 == 0) goto B23;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B12:
+    B23:
         CallIndirect(x9);
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         UnresolvedCall();
@@ -175,9 +168,9 @@ class ButtonViewInteractionCellView
     B13:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B20;
 
-    B14:
+    B24:
         return;
     }
 

@@ -32,22 +32,24 @@ class MCTimelineGlobalSpotLightTrack
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B45;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B58;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B60;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B58:
         UnresolvedCall();
-        goto B9;
+        CallIndirect(x9);
+        if (x0 != 0) goto B10;
+        goto B30;
 
-    B8:
-
-    B9:
-        CallIndirect(x8);
+    B60:
+        CallIndirect(x9);
         if (x0 == 0) goto B30;
+
+    B10:
 
     B11:
         if (x9 == 0) goto B15;
@@ -138,22 +140,22 @@ class MCTimelineGlobalSpotLightTrack
 
     B46:
         UnresolvedCall();
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B52:
+    B61:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B56;
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         if (x25 != 0) goto B32;
         goto B39;
 
-    B56:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

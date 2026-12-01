@@ -34,12 +34,12 @@ class ReferenceControlGroupProcessor<__Il2CppFullySharedGenericType, __Il2CppFul
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B5:
+    B33:
         UnresolvedCall();
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B34;
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
@@ -61,14 +61,14 @@ class ReferenceControlGroupProcessor<__Il2CppFullySharedGenericType, __Il2CppFul
         CallIndirect(x8);
         UnresolvedCall();
 
-    B15:
+    B34:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B17:
+    B36:
         UnresolvedCall();
         if (x0 == 0) goto B27;
         if ((w8 & (1UL << 0)) != 0) goto B20;

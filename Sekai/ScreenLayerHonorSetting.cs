@@ -84,12 +84,12 @@ class ScreenLayerHonorSetting
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B208;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B208:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -129,86 +129,13 @@ class ScreenLayerHonorSetting
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B172;
-        TailJumpIndirect(x10);
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B137;
-        if (w8 != 0) goto B172;
-        if (w8 != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
-        if (x22 != 0) goto B33;
-        if (w9 != 0) goto B32;
-        UnresolvedCall();
-
-    B32:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B33:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B35;
-        UnresolvedCall();
-
-    B35:
-        if (x22 != 0) goto B169;
-        if (w9 != 0) goto B38;
-        UnresolvedCall();
-
-    B38:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B168;
+        if (ArmCondition.GT) goto B212;
+        if (w8 == 0) goto B216;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B99;
-        if (w8 != 0) goto B172;
-        if (w8 != 0) goto B43;
-        UnresolvedCall();
-
-    B43:
-        if (x22 != 0) goto B47;
-        if (w9 != 0) goto B46;
-        UnresolvedCall();
-
-    B46:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B47:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B49;
-        UnresolvedCall();
-
-    B49:
-        if (x22 != 0) goto B53;
-        if (w9 != 0) goto B52;
-        UnresolvedCall();
-
-    B52:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B53:
-        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B55;
-        UnresolvedCall();
-
-    B55:
-        if (x22 != 0) goto B169;
-        if (w9 != 0) goto B58;
-        UnresolvedCall();
-
-    B58:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B168;
+        if (ArmCondition.NE) goto B172;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B117;
+        if (ArmCondition.EQ) goto B239;
         if (w8 != 0) goto B172;
         if (w8 != 0) goto B63;
         UnresolvedCall();
@@ -244,16 +171,22 @@ class ScreenLayerHonorSetting
         UnresolvedCall();
 
     B75:
-        if (x22 != 0) goto B136;
+        if (x22 != 0) goto B169;
         if (w9 != 0) goto B78;
         UnresolvedCall();
 
     B78:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B135;
+        goto B168;
+
+    B212:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B223;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B172;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B150;
+        if (ArmCondition.EQ) goto B255;
         if (w8 != 0) goto B172;
         if (w8 != 0) goto B83;
         UnresolvedCall();
@@ -289,65 +222,74 @@ class ScreenLayerHonorSetting
         UnresolvedCall();
 
     B95:
-        if (x22 != 0) goto B169;
-        if (w9 != 0) goto B98;
+        if (x22 != 0) goto B215;
+        if (w9 != 0) goto B214;
         UnresolvedCall();
 
-    B98:
+    B214:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B168;
+        UnresolvedCall();
 
-    B99:
+    B215:
+        goto B271;
+
+    B216:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B137;
+        if (w8 != 0) goto B172;
         if (w8 != 0) goto B101;
         UnresolvedCall();
 
     B101:
         if (x22 != 0) goto B105;
-        if (w9 != 0) goto B104;
+        if (w9 != 0) goto B218;
         UnresolvedCall();
 
-    B104:
+    B218:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B105:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B107;
+        if (w8 != 0) goto B220;
         UnresolvedCall();
 
-    B107:
-        if (x22 != 0) goto B111;
-        if (w9 != 0) goto B110;
+    B220:
+        if (x21 != 0) goto B238;
+        if (w9 != 0) goto B222;
         UnresolvedCall();
 
-    B110:
+    B222:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
+        goto B237;
 
-    B111:
-        System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B113;
-        UnresolvedCall();
-
-    B113:
-        if (x22 != 0) goto B169;
-        if (w9 != 0) goto B116;
-        UnresolvedCall();
-
-    B116:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B168;
-
-    B117:
+    B223:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B150;
+        if (w8 != 0) goto B172;
         if (w8 != 0) goto B119;
         UnresolvedCall();
 
     B119:
-        if (x22 != 0) goto B123;
+        if (x22 != 0) goto B226;
+        if (w9 != 0) goto B225;
+        UnresolvedCall();
+
+    B225:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B226:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B228;
+        UnresolvedCall();
+
+    B228:
+        if (x21 != 0) goto B231;
         if (w9 != 0) goto B122;
         UnresolvedCall();
 
@@ -356,40 +298,121 @@ class ScreenLayerHonorSetting
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B123:
+    B231:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B233;
+        UnresolvedCall();
+
+    B233:
+        if (x21 != 0) goto B238;
+        if (w9 != 0) goto B236;
+        UnresolvedCall();
+
+    B236:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+
+    B237:
+        UnresolvedCall();
+
+    B238:
+        goto B272;
+
+    B239:
+        if (w8 != 0) goto B240;
+        UnresolvedCall();
+
+    B240:
+        if (x1 != 0) goto B242;
+        if (w9 != 0) goto B241;
+        UnresolvedCall();
+
+    B241:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B242:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B125;
+        if (w8 != 0) goto B244;
         UnresolvedCall();
 
-    B125:
-        if (x22 != 0) goto B129;
-        if (w9 != 0) goto B128;
+    B244:
+        if (x1 != 0) goto B248;
+        if (w9 != 0) goto B247;
         UnresolvedCall();
 
-    B128:
+    B247:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B129:
+    B248:
         System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B131;
+        if (w8 != 0) goto B250;
         UnresolvedCall();
 
-    B131:
-        if (x22 != 0) goto B136;
-        if (w9 != 0) goto B134;
+    B250:
+        if (x1 != 0) goto B254;
+        if (w9 != 0) goto B253;
         UnresolvedCall();
 
-    B134:
+    B253:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-
-    B135:
         UnresolvedCall();
+
+    B254:
+        goto B136;
+
+    B255:
+        if (w8 != 0) goto B256;
+        UnresolvedCall();
+
+    B256:
+        if (x1 != 0) goto B258;
+        if (w9 != 0) goto B257;
+        UnresolvedCall();
+
+    B257:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B258:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B260;
+        UnresolvedCall();
+
+    B260:
+        if (x1 != 0) goto B264;
+        if (w9 != 0) goto B263;
+        UnresolvedCall();
+
+    B263:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B264:
+        System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B266;
+        UnresolvedCall();
+
+    B266:
+        if (x1 != 0) goto B270;
+        if (w9 != 0) goto B269;
+        UnresolvedCall();
+
+    B269:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B270:
 
     B136:
-        goto B170;
+        goto B272;
 
     B137:
         if (w8 != 0) goto B139;
@@ -472,7 +495,9 @@ class ScreenLayerHonorSetting
 
     B169:
 
-    B170:
+    B271:
+
+    B272:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B171:
@@ -491,7 +516,7 @@ class ScreenLayerHonorSetting
         if (x20 == 0) goto B189;
         HonorUtility.HonorGroupData.AddHonor(/* … */);
         ScreenLayerHonorSetting.Unload(/* … */);
-        if (w8 != 0) goto B178;
+        if ((w8 & (1UL << 0)) != 0) goto B178;
         UnresolvedCall();
 
     B178:
@@ -593,7 +618,7 @@ class ScreenLayerHonorSetting
 
     private void CreateNormalHonorListViewItem()
     {
-        // Generated implementations: 26, 1320 bytes total.
+        // Generated implementations: 26, 1304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -673,12 +698,12 @@ class ScreenLayerHonorSetting
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B283;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B283:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -756,9 +781,9 @@ class ScreenLayerHonorSetting
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w9 == 0) goto B43;
+        if ((w9 & (1UL << 0)) == 0) goto B43;
         if (w8 == 0) goto B47;
-        goto B65;
+        goto B325;
 
     B43:
         if (w8 == 0) goto B50;
@@ -774,13 +799,104 @@ class ScreenLayerHonorSetting
     B50:
         if (x21 == 0) goto B230;
         UnresolvedCall();
-        if (w0 == 0) goto B143;
+        if (w0 == 0) goto B286;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B66;
+        if (ArmCondition.LT) goto B287;
         System.Array.Clear(/* … */);
-        // cmp w8, #3
-        if (ArmCondition.LS) goto B67;
-        goto B216;
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B288;
+        goto B326;
+
+    B286:
+
+    B287:
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B326;
+
+    B288:
+        if (w8 == 0) goto B311;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B216;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B70;
+        if (w8 != 0) goto B216;
+        if (w8 != 0) goto B294;
+        UnresolvedCall();
+
+    B294:
+        if (x1 != 0) goto B298;
+        if (w9 != 0) goto B297;
+        UnresolvedCall();
+
+    B297:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B298:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B300;
+        UnresolvedCall();
+
+    B300:
+        if (x1 != 0) goto B304;
+        if (w9 != 0) goto B303;
+        UnresolvedCall();
+
+    B303:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B304:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B306;
+        UnresolvedCall();
+
+    B306:
+        if (x1 != 0) goto B310;
+        if (w9 != 0) goto B309;
+        UnresolvedCall();
+
+    B309:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B310:
+        goto B387;
+
+    B311:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B181;
+        if (w8 != 0) goto B216;
+        if (w8 != 0) goto B315;
+        UnresolvedCall();
+
+    B315:
+        if (x1 != 0) goto B319;
+        if (w9 != 0) goto B318;
+        UnresolvedCall();
+
+    B318:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B319:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B321;
+        UnresolvedCall();
+
+    B321:
+        if (x1 != 0) goto B367;
+        if (w9 != 0) goto B324;
+        UnresolvedCall();
+
+    B324:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        goto B366;
 
     B55:
         UnresolvedCall();
@@ -813,19 +929,116 @@ class ScreenLayerHonorSetting
     B64:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
 
-    B65:
+    B325:
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-
-    B66:
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B216;
-
-    B67:
-        TailJumpIndirect(x10);
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B181;
+        if (ArmCondition.LE) goto B288;
+
+    B326:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B346;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B216;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B163;
         if (w8 != 0) goto B216;
+        if (w8 != 0) goto B330;
+        UnresolvedCall();
+
+    B330:
+        if (x1 != 0) goto B334;
+        if (w9 != 0) goto B333;
+        UnresolvedCall();
+
+    B333:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B334:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B336;
+        UnresolvedCall();
+
+    B336:
+        if (x1 != 0) goto B340;
+        if (w9 != 0) goto B339;
+        UnresolvedCall();
+
+    B339:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B340:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B342;
+        UnresolvedCall();
+
+    B342:
+        if (x1 != 0) goto B367;
+        if (w9 != 0) goto B345;
+        UnresolvedCall();
+
+    B345:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        goto B366;
+
+    B346:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B194;
+        if (w8 != 0) goto B216;
+        if (w8 != 0) goto B350;
+        UnresolvedCall();
+
+    B350:
+        if (x1 != 0) goto B354;
+        if (w9 != 0) goto B353;
+        UnresolvedCall();
+
+    B353:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B354:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B356;
+        UnresolvedCall();
+
+    B356:
+        if (x1 != 0) goto B360;
+        if (w9 != 0) goto B359;
+        UnresolvedCall();
+
+    B359:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B360:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B362;
+        UnresolvedCall();
+
+    B362:
+        if (x1 != 0) goto B367;
+        if (w9 != 0) goto B365;
+        UnresolvedCall();
+
+    B365:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+
+    B366:
+        UnresolvedCall();
+
+    B367:
+        goto B387;
+
+    B70:
         if (w8 != 0) goto B72;
         UnresolvedCall();
 
@@ -841,205 +1054,33 @@ class ScreenLayerHonorSetting
 
     B76:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B78;
+        if (w8 != 0) goto B369;
         UnresolvedCall();
 
-    B78:
-        if (x22 != 0) goto B213;
-        if (w9 != 0) goto B81;
+    B369:
+        if (x21 != 0) goto B157;
+        if (w9 != 0) goto B371;
         UnresolvedCall();
 
-    B81:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B212;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B145;
-        if (w8 != 0) goto B216;
-        if (w8 != 0) goto B86;
-        UnresolvedCall();
-
-    B86:
-        if (x22 != 0) goto B90;
-        if (w9 != 0) goto B89;
-        UnresolvedCall();
-
-    B89:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B90:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B92;
-        UnresolvedCall();
-
-    B92:
-        if (x22 != 0) goto B96;
-        if (w9 != 0) goto B95;
-        UnresolvedCall();
-
-    B95:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B96:
-        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B98;
-        UnresolvedCall();
-
-    B98:
-        if (x22 != 0) goto B213;
-        if (w9 != 0) goto B101;
-        UnresolvedCall();
-
-    B101:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B212;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B163;
-        if (w8 != 0) goto B216;
-        if (w8 != 0) goto B106;
-        UnresolvedCall();
-
-    B106:
-        if (x22 != 0) goto B110;
-        if (w9 != 0) goto B109;
-        UnresolvedCall();
-
-    B109:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B110:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B112;
-        UnresolvedCall();
-
-    B112:
-        if (x22 != 0) goto B116;
-        if (w9 != 0) goto B115;
-        UnresolvedCall();
-
-    B115:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B116:
-        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B118;
-        UnresolvedCall();
-
-    B118:
-        if (x22 != 0) goto B213;
-        if (w9 != 0) goto B121;
-        UnresolvedCall();
-
-    B121:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B212;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B194;
-        if (w8 != 0) goto B216;
-        if (w8 != 0) goto B126;
-        UnresolvedCall();
-
-    B126:
-        if (x22 != 0) goto B130;
-        if (w9 != 0) goto B129;
-        UnresolvedCall();
-
-    B129:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B130:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B132;
-        UnresolvedCall();
-
-    B132:
-        if (x22 != 0) goto B136;
-        if (w9 != 0) goto B135;
-        UnresolvedCall();
-
-    B135:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B136:
-        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B138;
-        UnresolvedCall();
-
-    B138:
-        if (x22 != 0) goto B142;
-        if (w9 != 0) goto B141;
-        UnresolvedCall();
-
-    B141:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B142:
-        goto B214;
-
-    B143:
-        // cmp w8, #3
-        if (ArmCondition.LS) goto B67;
-        goto B216;
-
-    B145:
-        if (w8 != 0) goto B147;
-        UnresolvedCall();
-
-    B147:
-        if (x22 != 0) goto B151;
-        if (w9 != 0) goto B150;
-        UnresolvedCall();
-
-    B150:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B151:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B153;
-        UnresolvedCall();
-
-    B153:
-        if (x22 != 0) goto B157;
-        if (w9 != 0) goto B156;
-        UnresolvedCall();
-
-    B156:
+    B371:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B157:
         System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B159;
+        if (w8 != 0) goto B373;
         UnresolvedCall();
 
-    B159:
-        if (x22 != 0) goto B213;
+    B373:
+        if (x21 != 0) goto B384;
         if (w9 != 0) goto B162;
         UnresolvedCall();
 
     B162:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B212;
+        goto B383;
 
     B163:
         if (w8 != 0) goto B165;
@@ -1057,33 +1098,38 @@ class ScreenLayerHonorSetting
 
     B169:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B171;
+        if (w8 != 0) goto B376;
         UnresolvedCall();
 
-    B171:
-        if (x22 != 0) goto B175;
-        if (w9 != 0) goto B174;
+    B376:
+        if (x21 != 0) goto B175;
+        if (w9 != 0) goto B378;
         UnresolvedCall();
 
-    B174:
+    B378:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B175:
         System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B177;
+        if (w8 != 0) goto B380;
         UnresolvedCall();
 
-    B177:
-        if (x22 != 0) goto B213;
-        if (w9 != 0) goto B180;
+    B380:
+        if (x21 != 0) goto B384;
+        if (w9 != 0) goto B382;
         UnresolvedCall();
 
-    B180:
+    B382:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B212;
+
+    B383:
+        UnresolvedCall();
+
+    B384:
+        goto B387;
 
     B181:
         if (w8 != 0) goto B183;
@@ -1153,20 +1199,18 @@ class ScreenLayerHonorSetting
         UnresolvedCall();
 
     B208:
-        if (x22 != 0) goto B213;
-        if (w9 != 0) goto B211;
+        if (x22 != 0) goto B386;
+        if (w9 != 0) goto B385;
         UnresolvedCall();
 
-    B211:
+    B385:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-
-    B212:
         UnresolvedCall();
 
-    B213:
+    B386:
 
-    B214:
+    B387:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B215:
@@ -1185,7 +1229,7 @@ class ScreenLayerHonorSetting
         if (x20 == 0) goto B230;
         HonorUtility.HonorGroupData.AddHonor(/* … */);
         ScreenLayerHonorSetting.Unload(/* … */);
-        if (w8 != 0) goto B222;
+        if ((w8 & (1UL << 0)) != 0) goto B222;
         UnresolvedCall();
 
     B222:
@@ -1274,48 +1318,48 @@ class ScreenLayerHonorSetting
         UnresolvedCall();
 
     B248:
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
-        goto B279;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
+        goto B389;
 
-    B279:
+    B389:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B282;
+        if (ArmCondition.NE) goto B392;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B39;
         UnresolvedCall();
 
-    B282:
+    B392:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1323,7 +1367,7 @@ class ScreenLayerHonorSetting
 
     private bool ExecuteHonorAPI()
     {
-        // Generated implementations: 2, 76 bytes total.
+        // Generated implementations: 2, 68 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
         UnresolvedCall();
@@ -1498,27 +1542,27 @@ class ScreenLayerHonorSetting
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
 
     B64:
-        if (w8 != 0) goto B66;
+        if (w8 != 0) goto B76;
         UnresolvedCall();
 
-    B66:
-        if (x21 != 0) goto B70;
-        if (w9 != 0) goto B69;
+    B76:
+        if (x1 != 0) goto B78;
+        if (w9 != 0) goto B77;
         UnresolvedCall();
 
-    B69:
+    B77:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B70:
+    B78:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAll(/* … */);
         UnresolvedCall();
         CallConstructor<PutUserProfileHonorAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B73;
+        if (x22 == 0) goto B73;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B72:
@@ -1609,24 +1653,23 @@ class ScreenLayerHonorSetting
 
     private void OnChangeTab(int tabIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         // cmp w20, #3
-        if (ArmCondition.HI) goto B9;
-        TailJumpIndirect(x10);
-        goto B8;
-        goto B8;
-        goto B8;
-
-    B8:
-        UnresolvedCall();
+        if (ArmCondition.LS) goto B13;
 
     B9:
+        TailCall(Sekai.ScreenLayerHonorSetting.CreateListViewItems);
+
+    B12:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp w20, #3
+        if (ArmCondition.HI) goto B9;
+
+    B13:
+        UnresolvedCall();
         TailCall(Sekai.ScreenLayerHonorSetting.CreateListViewItems);
     }
 
@@ -1646,14 +1689,14 @@ class ScreenLayerHonorSetting
         if (x21 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B8;
+        if (x23 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B8;
@@ -1665,10 +1708,10 @@ class ScreenLayerHonorSetting
 
     private void OnClickSortOrder(SortOrderBy order)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.ScreenLayerHonorSetting.CreateListViewItems);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1742,7 +1785,7 @@ class ScreenLayerHonorSetting
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1854,12 +1897,12 @@ class ScreenLayerHonorSetting
     B21:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B163;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B163:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -1890,12 +1933,12 @@ class ScreenLayerHonorSetting
     B35:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if ((w9 & (1UL << 0)) != 0) goto B39;
+        if ((w9 & (1UL << 0)) != 0) goto B164;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B40;
         goto B41;
 
-    B39:
+    B164:
         if ((w9 & (1UL << 0)) != 0) goto B41;
 
     B40:
@@ -2235,7 +2278,7 @@ class ScreenLayerHonorSetting
 
     private void OnSelectHonor(HonorSettingCell cell)
     {
-        // Generated implementations: 6, 1128 bytes total.
+        // Generated implementations: 6, 1112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
         UnresolvedCall();
@@ -2341,14 +2384,14 @@ class ScreenLayerHonorSetting
         TailCall(Unresolved);
 
     B42:
-        if (w8 != 0) goto B44;
+        if (w8 != 0) goto B70;
         UnresolvedCall();
 
-    B44:
+    B70:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B67;
+        if (x23 == 0) goto B67;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B67;
@@ -2358,11 +2401,22 @@ class ScreenLayerHonorSetting
     B48:
         if (x19 == 0) goto B67;
         if (x8 == 0) goto B67;
-        if (w9 == 0) goto B63;
+        if ((w9 & (1UL << 0)) == 0) goto B72;
         if (x8 == 0) goto B65;
 
     B52:
         goto B66;
+
+    B72:
+        if (x9 == 0) goto B67;
+        if (x8 != 0) goto B52;
+
+    B65:
+
+    B66:
+        UnresolvedCall();
+        CallConstructor<UserProfileHonor>(/* … */);
+        TailCall(Sekai.ScreenLayerHonorSetting.SelectHonor);
 
     B53:
         if (x8 == 0) goto B67;
@@ -2382,17 +2436,6 @@ class ScreenLayerHonorSetting
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         return;
-
-    B63:
-        if (x9 == 0) goto B67;
-        if (x8 != 0) goto B52;
-
-    B65:
-
-    B66:
-        UnresolvedCall();
-        CallConstructor<UserProfileHonor>(/* … */);
-        TailCall(Sekai.ScreenLayerHonorSetting.SelectHonor);
 
     B67:
         UnresolvedCall();
@@ -2464,7 +2507,7 @@ class ScreenLayerHonorSetting
 
     private void OnSetupHonorCell(ListViewItem item, int index)
     {
-        // Generated implementations: 3, 100 bytes total.
+        // Generated implementations: 3, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2498,62 +2541,62 @@ class ScreenLayerHonorSetting
         if (x0 == 0) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B46;
-        if (w8 == 0) goto B12;
-        if (x24 != 0) goto B16;
+        if (w8 == 0) goto B48;
+        if (x1 != 0) goto B50;
         goto B13;
 
-    B12:
+    B48:
         UnresolvedCall();
-        if (x24 != 0) goto B16;
+        if (x1 != 0) goto B50;
 
     B13:
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B49;
         UnresolvedCall();
 
-    B15:
+    B49:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B50:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B19;
-        if (x24 != 0) goto B23;
-        goto B20;
+        if (w8 == 0) goto B52;
+        if (x1 != 0) goto B55;
+        goto B53;
 
-    B19:
+    B52:
         UnresolvedCall();
-        if (x24 != 0) goto B23;
+        if (x1 != 0) goto B55;
 
-    B20:
-        if (w9 != 0) goto B22;
+    B53:
+        if (w9 != 0) goto B54;
         UnresolvedCall();
 
-    B22:
+    B54:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B23:
+    B55:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B26;
-        if (x24 != 0) goto B30;
-        goto B27;
+        if (w8 == 0) goto B57;
+        if (x1 != 0) goto B60;
+        goto B58;
 
-    B26:
+    B57:
         UnresolvedCall();
-        if (x24 != 0) goto B30;
+        if (x1 != 0) goto B60;
 
-    B27:
-        if (w9 != 0) goto B29;
+    B58:
+        if (w9 != 0) goto B59;
         UnresolvedCall();
 
-    B29:
+    B59:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B30:
+    B60:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         // cmp x8, #0
@@ -2575,10 +2618,10 @@ class ScreenLayerHonorSetting
         HonorSettingCell.Setup(/* … */);
         if (x8 == 0) goto B46;
         if (x8 == 0) goto B44;
-        if (w8 != 0) goto B42;
+        if (w9 != 0) goto B63;
         UnresolvedCall();
 
-    B42:
+    B63:
         AssetBundleNames.GetHonorBundleName(/* … */);
         if (x0 == 0) goto B46;
         UnresolvedCall();
@@ -2762,12 +2805,12 @@ class ScreenLayerHonorSetting
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -2847,10 +2890,10 @@ class ScreenLayerHonorSetting
     B12:
         _ = UserProfileHonor.IsEmpty;
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B15:
+    B24:
         HonorUtility.InstantiateEmpty(/* … */);
         goto B21;
 

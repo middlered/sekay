@@ -10,11 +10,11 @@ class VirtualLiveMatchingSubWindowDialog
 
     protected override void CloseProcess()
     {
-        if (x0 == 0) goto B4;
+        if (x8 == 0) goto B7;
         VirtualLive.MatchingOrganizer.CancelMatching(/* … */);
-        if (w0 == 0) goto B3;
+        if (w8 == 0) goto B3;
 
-    B4:
+    B7:
         TailJumpIndirect(x2);
 
     B3:
@@ -49,27 +49,30 @@ class VirtualLiveMatchingSubWindowDialog
 
     private void OnCreatePrivateRoomError()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B14:
+        if ((w8 & (1UL << 0)) == 0) goto B16;
         if (w8 == 0) goto B7;
+
+    B5:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B17;
         goto B12;
+
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -85,27 +88,30 @@ class VirtualLiveMatchingSubWindowDialog
 
     private void OnJoinPrivateRoomError()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B14:
+        if ((w8 & (1UL << 0)) == 0) goto B16;
         if (w8 == 0) goto B7;
+
+    B5:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B17;
         goto B12;
+
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -121,37 +127,40 @@ class VirtualLiveMatchingSubWindowDialog
 
     private void OnJoinRoom(Nullable<int> virtualLiveId)
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         CallIndirect(x9);
         return;
     }
 
     private void OnMatchingError()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B14:
+        if ((w8 & (1UL << 0)) == 0) goto B16;
         if (w8 == 0) goto B7;
+
+    B5:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B17;
         goto B12;
+
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -259,7 +268,7 @@ class VirtualLiveMatchingSubWindowDialog
     private void ShowError(string messageKey)
     {
         // Generated implementations: 1, 8 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -267,33 +276,32 @@ class VirtualLiveMatchingSubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-        return;
-
-    B4:
-        if (w8 != 0) goto B6;
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B6:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x22 == 0) goto B5;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         CallIndirect(x9);
+
+    B3:
         return;
 
-    B8:
+    B5:
         UnresolvedCall();
     }
 
     private void ShowLoadingContainer()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

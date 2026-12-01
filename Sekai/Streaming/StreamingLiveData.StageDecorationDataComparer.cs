@@ -15,10 +15,10 @@ class StreamingLiveData.StageDecorationDataComparer
 
     public int GetHashCode(StreamingLiveData.StageDecorationData data)
     {
-        if (x2 == 0) goto B2;
+        if (x2 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

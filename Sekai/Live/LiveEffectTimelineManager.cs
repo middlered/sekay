@@ -21,12 +21,9 @@ class LiveEffectTimelineManager
     public void SetTimelineActive(bool active)
     {
         if (w1 == 0) goto B2;
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B2:
-        return;
-
-    B3:
         return;
     }
 

@@ -44,10 +44,10 @@ class BondsHonorRaityAndSizeSelectDialog
 
     public void ChangeDecideButtonSE(string seName)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.ChangeOtherSE);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -110,12 +110,13 @@ class BondsHonorRaityAndSizeSelectDialog
         if (x0 == 0) goto B30;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B30;
-        if (w8 == 0) goto B31;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B36;
         if (x0 == 0) goto B30;
 
     B26:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B31;
+        if (ArmCondition.GE) goto B36;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x22 == 0) goto B30;
         _ = UIPartsHonorSettingWord.IsSelected;
@@ -129,7 +130,7 @@ class BondsHonorRaityAndSizeSelectDialog
     B30:
         UnresolvedCall();
 
-    B31:
+    B36:
         return;
     }
 
@@ -205,12 +206,12 @@ class BondsHonorRaityAndSizeSelectDialog
     B22:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -365,9 +366,9 @@ class BondsHonorRaityAndSizeSelectDialog
         if (x25 == 0) goto B34;
         if (x9 == 0) goto B34;
         if (x8 == 0) goto B33;
+        // cmp w13, #2
         // cmp w24, #4
         // ccmp w24, #2, #4, ne
-        // cmp w14, #2
         CallIndirect(x9);
 
     B33:
@@ -465,18 +466,18 @@ class BondsHonorRaityAndSizeSelectDialog
 
     private void OnToggleValueChanged(CustomToggle toggle, bool value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B16;
+    B17:
+        if (x21 == 0) goto B16;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
 
-    B5:
-        if (x23 == 0) goto B16;
+    B2:
+        if (x22 == 0) goto B16;
         UnityEngine.UI.Toggle.set_isOn(/* … */);
         if (x0 != 0) goto B13;
         goto B16;
@@ -484,7 +485,7 @@ class BondsHonorRaityAndSizeSelectDialog
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B2;
 
     B9:
         if (w8 == 0) goto B14;
@@ -513,7 +514,7 @@ class BondsHonorRaityAndSizeSelectDialog
 
     public void Setup(int bondsGroupId, bool useSizeSelector, HonorViewType selectedHonorViewType = (HonorViewType)0, MasterBondsHonor selectedHonor, MasterBondsHonorWord selectedHonorWord)
     {
-        // Generated implementations: 4, 1040 bytes total.
+        // Generated implementations: 4, 1028 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -559,7 +560,7 @@ class BondsHonorRaityAndSizeSelectDialog
         if (x0 == 0) goto B139;
         UnityEngine.GameObject.SetActive(/* … */);
         BondsUtility.FindMasterBondsHonors(/* … */);
-        if (x25 == 0) goto B140;
+        if (x23 == 0) goto B140;
         UnresolvedCall();
         if (x0 == 0) goto B68;
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
@@ -578,7 +579,7 @@ class BondsHonorRaityAndSizeSelectDialog
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w24 != 0) goto B13;
+        if (w8 != 0) goto B13;
         if (x8 == 0) goto B148;
         if (w9 == 0) goto B149;
         if (x8 == 0) goto B150;
@@ -588,7 +589,7 @@ class BondsHonorRaityAndSizeSelectDialog
         if (x8 == 0) goto B141;
         if (w9 == 0) goto B142;
         if (x8 == 0) goto B143;
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
@@ -602,10 +603,10 @@ class BondsHonorRaityAndSizeSelectDialog
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         // cmp w8, w9
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B242;
         UIPartsBondsHonorSettingCharacter.set_IsSelected(/* … */);
 
-    B23:
+    B242:
         if (x0 == 0) goto B138;
         UnresolvedCall();
 
@@ -613,7 +614,8 @@ class BondsHonorRaityAndSizeSelectDialog
         if (x8 == 0) goto B141;
         if (w9 == 0) goto B142;
         if (x8 == 0) goto B143;
-        if (w8 == 0) goto B37;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B37;
         if (w8 != 0) goto B31;
         UnresolvedCall();
 
@@ -627,10 +629,10 @@ class BondsHonorRaityAndSizeSelectDialog
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         // cmp w8, w9
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B244;
         UIPartsBondsHonorSettingCharacter.set_IsSelected(/* … */);
 
-    B35:
+    B244:
         if (x0 == 0) goto B138;
         UnresolvedCall();
 
@@ -648,10 +650,10 @@ class BondsHonorRaityAndSizeSelectDialog
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         // cmp w8, w9
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B245;
         UIPartsBondsHonorSettingCharacter.set_IsSelected(/* … */);
 
-    B43:
+    B245:
         if (x0 == 0) goto B138;
         UnresolvedCall();
         if (w8 != 0) goto B46;
@@ -667,10 +669,10 @@ class BondsHonorRaityAndSizeSelectDialog
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         // cmp w8, w9
-        if (ArmCondition.NE) goto B50;
+        if (ArmCondition.NE) goto B246;
         UIPartsBondsHonorSettingCharacter.set_IsSelected(/* … */);
 
-    B50:
+    B246:
         if (x0 == 0) goto B138;
         UnresolvedCall();
         if (x8 != 0) goto B84;
@@ -678,16 +680,13 @@ class BondsHonorRaityAndSizeSelectDialog
         if (ArmCondition.MI) goto B127;
         goto B57;
 
-    B55:
-        ImprovedLinq.Last<__Il2CppFullySharedGenericType>(/* … */);
-
     B56:
         if (ArmCondition.MI) goto B83;
 
     B57:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B136;
-        if (x28 != 0) goto B60;
+        if (x26 != 0) goto B60;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -695,23 +694,26 @@ class BondsHonorRaityAndSizeSelectDialog
     B60:
         ImprovedLinq.All<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B56;
-        if (w8 == 0) goto B64;
-        if (x20 != 0) goto B55;
+        if (w8 == 0) goto B250;
+        if (x25 != 0) goto B252;
         goto B65;
 
-    B64:
+    B250:
         UnresolvedCall();
-        if (x20 != 0) goto B55;
+        if (x25 != 0) goto B252;
 
     B65:
-        if (w9 != 0) goto B67;
+        if (w9 != 0) goto B251;
         UnresolvedCall();
 
-    B67:
+    B251:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        goto B55;
+
+    B252:
+        ImprovedLinq.Last<__Il2CppFullySharedGenericType>(/* … */);
+        goto B56;
 
     B68:
         UnresolvedCall();
@@ -760,12 +762,12 @@ class BondsHonorRaityAndSizeSelectDialog
 
     B86:
 
-    B87:
+    B253:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        // cmp x22, x8
+        // cmp x20, x8
         if (ArmCondition.HS) goto B129;
-        if (x20 == 0) goto B131;
+        if (x24 == 0) goto B131;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B132;
@@ -785,27 +787,27 @@ class BondsHonorRaityAndSizeSelectDialog
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         // cmp x8, x9
-        if (ArmCondition.NE) goto B96;
+        if (ArmCondition.NE) goto B255;
         UIPartsHonorSettingFrame.set_IsSelected(/* … */);
 
-    B96:
+    B255:
         if (x0 == 0) goto B133;
         UnresolvedCall();
-        // cmp x22, x8
-        if (ArmCondition.LT) goto B87;
+        // cmp x20, x8
+        if (ArmCondition.LT) goto B253;
 
     B98:
-        if (x8 != 0) goto B100;
+        if (x8 != 0) goto B257;
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
 
-    B100:
-        if (x8 == 0) goto B146;
+    B257:
+        if (x21 == 0) goto B146;
         if (x9 == 0) goto B114;
         // cmp w8, #1
         if (ArmCondition.LT) goto B126;
 
-    B104:
-        if (x20 == 0) goto B116;
+    B260:
+        if (x24 == 0) goto B116;
         BondsUtility.HasHonorWord(/* … */);
         if (w8 != 0) goto B107;
         UnresolvedCall();
@@ -815,7 +817,7 @@ class BondsHonorRaityAndSizeSelectDialog
         if (x8 == 0) goto B155;
         // cmp w8, #0
         _ = MasterBondsHonor.Rarity;
-        if (x24 == 0) goto B134;
+        if (x23 == 0) goto B134;
         UIPartsHonorSettingWord.Setup(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -828,7 +830,7 @@ class BondsHonorRaityAndSizeSelectDialog
         if (x0 == 0) goto B135;
         UnresolvedCall();
         // cmp w21, w8
-        if (ArmCondition.LT) goto B104;
+        if (ArmCondition.LT) goto B260;
         goto B126;
 
     B114:
@@ -838,7 +840,7 @@ class BondsHonorRaityAndSizeSelectDialog
 
     B116:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B117:
         UnresolvedCall();
@@ -872,95 +874,95 @@ class BondsHonorRaityAndSizeSelectDialog
 
     B129:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B130:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B131:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B132:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B133:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B134:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B135:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B136:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B137:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B138:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B139:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B140:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B141:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B142:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B143:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B144:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B145:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B146:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B147:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B148:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B149:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B150:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B151:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B152:
         BondsUtility.HasHonorWord(/* … */);
@@ -973,87 +975,87 @@ class BondsHonorRaityAndSizeSelectDialog
 
     B155:
         UnresolvedCall();
-        goto B235;
+        goto B267;
 
     B156:
         UnresolvedCall();
-        goto B235;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
-        goto B229;
+        goto B267;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
+        goto B264;
 
-    B229:
+    B264:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B236;
+        if (ArmCondition.NE) goto B266;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1067,14 +1069,15 @@ class BondsHonorRaityAndSizeSelectDialog
         CP.LogUtility.LogException(/* … */);
         goto B126;
 
+    B266:
+        UnresolvedCall();
+
     B234:
         UnresolvedCall();
         UnresolvedCall();
 
-    B235:
+    B267:
         UnresolvedCall();
-
-    B236:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -1086,11 +1089,11 @@ class BondsHonorRaityAndSizeSelectDialog
 
     public HonorSlot get_SelectSlotType()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w8, #0
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

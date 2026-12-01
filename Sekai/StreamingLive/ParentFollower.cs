@@ -44,12 +44,12 @@ class ParentFollower
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -73,20 +73,20 @@ class ParentFollower
 
     B20:
         UnresolvedCall();
-        goto B23;
-        goto B23;
-        goto B23;
+        goto B28;
+        goto B28;
+        goto B28;
 
-    B23:
+    B28:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B26;
+        if (ArmCondition.NE) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B18;
         UnresolvedCall();
 
-    B26:
+    B31:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -94,22 +94,23 @@ class ParentFollower
 
     private void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B34;
+    B44:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
         if (x8 == 0) goto B36;
         if (w8 == 0) goto B34;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
 
-    B7:
-        if (w8 != 0) goto B9;
+    B46:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -119,12 +120,12 @@ class ParentFollower
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -144,28 +145,28 @@ class ParentFollower
     B20:
         // fcmp s0, #0.0
         if (ArmCondition.LE) goto B30;
-        if (w8 != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
 
-    B23:
+    B49:
         UnityEngine.Quaternion.Slerp(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
 
-    B25:
-        if (x20 == 0) goto B36;
+    B51:
+        if (x0 == 0) goto B36;
         // fcmp s3, s4
         // fcmp s3, #0.0
         UnityEngine.Transform.set_position(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
 
-    B28:
+    B53:
         UnityEngine.Quaternion.Slerp(/* … */);
-        if (x20 != 0) goto B33;
-        goto B36;
+        if (x20 == 0) goto B36;
+        goto B56;
 
     B30:
         _ = UnityEngine.Component.transform;
@@ -174,7 +175,7 @@ class ParentFollower
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B36;
 
-    B33:
+    B56:
         UnityEngine.Transform.set_rotation(/* … */);
 
     B34:

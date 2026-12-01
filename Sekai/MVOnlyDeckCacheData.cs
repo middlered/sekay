@@ -21,19 +21,19 @@ class MVOnlyDeckCacheData
 
     public static void DeleteCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
     public static void DeleteSettings()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -41,10 +41,10 @@ class MVOnlyDeckCacheData
         UnresolvedCall();
 
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B6:
+    B8:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }
@@ -130,10 +130,10 @@ class MVOnlyDeckCacheData
         UnresolvedCall();
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B7:
+    B9:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
 
@@ -158,12 +158,12 @@ class MVOnlyDeckCacheData
 
     B6:
         PersistentDataUtility.Load<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B8;
+        if (x19 != 0) goto B10;
         UnresolvedCall();
         CallConstructor<MVOnlyDeckCacheData>(/* … */);
         if (x19 == 0) goto B9;
 
-    B8:
+    B10:
         MVOnlyDeckCacheData.SetDefaultValueIfNeeded(/* … */);
         UnresolvedCall();
         return Result();
@@ -200,10 +200,10 @@ class MVOnlyDeckCacheData
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B13:
+    B22:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
 
@@ -240,26 +240,26 @@ class MVOnlyDeckCacheData
 
     B2:
         MVOnlyDeckCacheData.LoadFromStorage(/* … */);
-        if (x0 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if (x0 == 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         UnresolvedCall();
         MVOnlyDeckCacheData.LoadFromStorage(/* … */);
-        if (x0 == 0) goto B10;
-        if (w8 != 0) goto B8;
+        if (x0 == 0) goto B7;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B8:
+    B14:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         MVOnlyDeckCacheData.LoadFromStorage(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
 
-    B10:
+    B7:
         UnresolvedCall();
     }
 
@@ -272,10 +272,10 @@ class MVOnlyDeckCacheData
     B2:
         MVOnlyDeckCacheData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         UnresolvedCall();
         MVOnlyDeckCacheData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B10;
@@ -303,10 +303,10 @@ class MVOnlyDeckCacheData
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }

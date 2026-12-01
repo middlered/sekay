@@ -15,11 +15,11 @@ class MasterIngameCutinCharacters
 
     public void OnAfterDeserialize()
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B5;
         System.String.Intern(/* … */);
         TailCall(Unresolved);
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 

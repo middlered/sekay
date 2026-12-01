@@ -5,7 +5,7 @@ class GuideEndNote
 {
     public GuideEndNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, LiveBundleBuildData bundleBuildData, NoteType type, float speedRatio, NoteLineType lineType = (NoteLineType)0)
     {
-        CallConstructor<Live.NoteBase>(/* … */);
+        CallConstructor<Live.FrictionHideNote>(/* … */);
         return Result();
     }
 

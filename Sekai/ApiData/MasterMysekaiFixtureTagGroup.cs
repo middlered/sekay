@@ -84,30 +84,30 @@ class MasterMysekaiFixtureTagGroup
         if (x20 == 0) goto B17;
         goto B12;
 
-    B11:
-        // cmp x22, x8
+    B27:
+        // cmp x23, x8
         if (ArmCondition.GE) goto B21;
 
     B12:
-        if (w21 == 0) goto B11;
+        if (w21 == 0) goto B27;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
         MasterDataManager.GetMysekaiFixtureTag(/* … */);
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B27;
         UnresolvedCall();
-        goto B11;
+        goto B27;
 
-    B16:
-        // cmp x22, w8, sxtw
+    B28:
+        // cmp x23, w8, sxtw
         if (ArmCondition.GE) goto B21;
 
     B17:
-        if (w21 == 0) goto B16;
+        if (w21 == 0) goto B28;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
         MasterDataManager.GetMysekaiFixtureTag(/* … */);
         if (x0 != 0) goto B23;
-        goto B16;
+        goto B28;
 
     B21:
         if (x20 == 0) goto B23;

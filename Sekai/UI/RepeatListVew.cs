@@ -5,10 +5,10 @@ class RepeatListVew
 {
     public RepeatListVew()
     {
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -31,11 +31,34 @@ class RepeatListVew
 
     B31:
         if (x8 == 0) goto B36;
-        if (w9 == 0) goto B34;
-        if (w8 == 0) goto B15;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if (w8 == 0) goto B27;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B36;
+        if (x0 == 0) goto B43;
+        UnresolvedCall();
+        if (x0 == 0) goto B29;
 
-    B27:
-        return;
+    B43:
+        if (w8 == 0) goto B28;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B46;
+        UnresolvedCall();
+        if (x0 == 0) goto B29;
+
+    B46:
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B28;
+        UnresolvedCall();
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        goto B49;
 
     B34:
         if (w8 == 0) goto B27;
@@ -59,40 +82,15 @@ class RepeatListVew
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B28;
         UnresolvedCall();
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        goto B35;
-
-    B15:
-        if (w8 == 0) goto B27;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x20 == 0) goto B36;
-        if (x0 == 0) goto B19;
-        UnresolvedCall();
-        if (x0 == 0) goto B29;
-
-    B19:
-        if (w8 == 0) goto B28;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x0 == 0) goto B22;
-        UnresolvedCall();
-        if (x0 == 0) goto B29;
-
-    B22:
-        // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B28;
-        UnresolvedCall();
         if (w8 != 0) goto B25;
         UnresolvedCall();
 
     B25:
 
-    B35:
+    B49:
         CP.LogUtility.LogError(/* … */);
+
+    B27:
         return;
 
     B36:
@@ -108,14 +106,14 @@ class RepeatListVew
 
     public virtual UniTask ExecuteShuffleAsync(float power = 100000, CancellationToken ct)
     {
-        // Async MoveNext: 1484 bytes, 106 blocks, 34 conditional branches.
+        // Async MoveNext: 1484 bytes, 108 blocks, 38 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x4
         // Async call: Sekai.UI.ListView.StartSnap x2
-        // Generated implementations: 5, 2540 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2528 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -123,12 +121,12 @@ class RepeatListVew
         return Result();
     }
 
-    Cysharp_Threading_Tasks_UniTask_o Sekai_UI_RepeatListVew__ExecuteShuffleAsync___Il2CppFullySharedGenericType_ (Sekai_UI_RepeatListVew_o* __this, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o listViewItem, float power, System_Threading_CancellationToken_o ct, const MethodInfo_1CCC048* method) // Native signature
+    Cysharp_Threading_Tasks_UniTask_o Sekai_UI_RepeatListVew__ExecuteShuffleAsync___Il2CppFullySharedGenericType_ (Sekai_UI_RepeatListVew_o* __this, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o listViewItem, float power, System_Threading_CancellationToken_o ct, const MethodInfo_43D1D48* method) // Native signature
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -148,8 +146,9 @@ class RepeatListVew
 
     B3:
         if (x8 == 0) goto B18;
-        if (w10 == 0) goto B21;
-        if (w9 != 0) goto B23;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         if (x0 == 0) goto B18;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B18;
@@ -185,13 +184,14 @@ class RepeatListVew
     public override int GetContentFirstIndex()
     {
         if (x8 == 0) goto B12;
-        if (w10 == 0) goto B16;
-        if (w9 != 0) goto B17;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B17;
         if (x0 == 0) goto B12;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B12;
         _ = UnityEngine.RectOffset.left;
-        goto B10;
+        goto B22;
 
     B16:
         if (w9 == 0) goto B17;
@@ -200,8 +200,8 @@ class RepeatListVew
         if (x0 == 0) goto B12;
         _ = UnityEngine.RectOffset.top;
 
-    B10:
-        // fcmp s0, s1
+    B22:
+        // fcmp s1, s0
         TailCall(CP.MathUtility.Wrap);
 
     B17:
@@ -214,30 +214,29 @@ class RepeatListVew
     public override Vector2 GetContentPosition(int firstIndex, float offsetPos = 0)
     {
         if (x8 == 0) goto B14;
-        if (w10 == 0) goto B18;
-        if (w9 != 0) goto B10;
-        if (x0 == 0) goto B14;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if (x8 == 0) goto B14;
         _ = UnityEngine.RectOffset.left;
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         _ = UnityEngine.RectTransform.anchoredPosition;
-        goto B13;
+        return Result();
 
     B18:
-        if (w9 == 0) goto B10;
+        if (w9 == 0) goto B26;
         if (x0 == 0) goto B14;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B14;
         _ = UnityEngine.RectOffset.top;
-        goto B13;
+        return Result();
 
-    B10:
-        if (w8 != 0) goto B12;
+    B26:
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B12:
-
-    B13:
+    B27:
         return Result();
 
     B14:
@@ -247,24 +246,22 @@ class RepeatListVew
     protected override int GetFirstIndex()
     {
         if (x8 == 0) goto B10;
-        if (w10 == 0) goto B15;
-        if (w9 == 0) goto B6;
-
-    B14:
-        return Result();
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if (x0 == 0) goto B10;
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        goto B24;
 
     B15:
         if (w9 == 0) goto B14;
         if (x0 == 0) goto B10;
         _ = UnityEngine.RectTransform.anchoredPosition;
-        goto B18;
 
-    B6:
-        if (x0 == 0) goto B10;
-        _ = UnityEngine.RectTransform.anchoredPosition;
-
-    B18:
+    B24:
         // fcmp s1, s0
+
+    B14:
         return Result();
 
     B10:
@@ -339,14 +336,9 @@ class RepeatListVew
         if (x0 == 0) goto B27;
         _ = UnityEngine.RectOffset.top;
         if (x0 == 0) goto B27;
-        if (w9 == 0) goto B33;
-        if (w8 == 0) goto B13;
-
-    B11:
-        return;
-
-    B33:
-        if (w8 == 0) goto B11;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         if (w8 == 0) goto B11;
         // cmp w8, #1
         if (ArmCondition.NE) goto B37;
@@ -355,9 +347,12 @@ class RepeatListVew
         // cmp x9, x8
         if (ArmCondition.NE) goto B27;
         _ = UnityEngine.RectTransform.rect;
+
+    B11:
         return;
 
-    B13:
+    B43:
+        if (w8 == 0) goto B11;
         if (w8 == 0) goto B11;
         // cmp w8, #1
         if (ArmCondition.NE) goto B38;
@@ -411,11 +406,30 @@ class RepeatListVew
     protected void RepeatPosition()
     {
         if (x8 == 0) goto B30;
-        if (w10 == 0) goto B34;
-        if (w9 == 0) goto B2;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B34;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if (x0 == 0) goto B30;
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        // fcmp s0, #0.0
+        if (ArmCondition.MI) goto B50;
+        if (x8 == 0) goto B30;
+        if (x0 == 0) goto B30;
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        if (x8 == 0) goto B30;
+        if (x0 == 0) goto B30;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        // fcmp s8, s0
+        if (ArmCondition.LE) goto B29;
 
-    B29:
-        return;
+    B50:
+        if (x8 == 0) goto B30;
+        if (x0 == 0) goto B30;
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        CP.MathUtility.Wrap(/* … */);
+        if (x8 == 0) goto B30;
+        if (x0 == 0) goto B30;
+        goto B54;
 
     B34:
         if (w9 == 0) goto B29;
@@ -439,33 +453,12 @@ class RepeatListVew
         CP.MathUtility.Wrap(/* … */);
         if (x8 == 0) goto B30;
         if (x0 == 0) goto B30;
-        goto B42;
 
-    B2:
-        if (x0 == 0) goto B30;
-        _ = UnityEngine.RectTransform.anchoredPosition;
-        // fcmp s0, #0.0
-        if (ArmCondition.MI) goto B9;
-        if (x8 == 0) goto B30;
-        if (x0 == 0) goto B30;
-        _ = UnityEngine.RectTransform.anchoredPosition;
-        if (x8 == 0) goto B30;
-        if (x0 == 0) goto B30;
-        _ = UnityEngine.RectTransform.sizeDelta;
-        // fcmp s8, s0
-        if (ArmCondition.LE) goto B29;
-
-    B9:
-        if (x8 == 0) goto B30;
-        if (x0 == 0) goto B30;
-        _ = UnityEngine.RectTransform.anchoredPosition;
-        CP.MathUtility.Wrap(/* … */);
-        if (x8 == 0) goto B30;
-        if (x0 == 0) goto B30;
-
-    B42:
+    B54:
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         UI.ListView.RefreshListViewItemAll(/* … */);
+
+    B29:
         return;
 
     B30:

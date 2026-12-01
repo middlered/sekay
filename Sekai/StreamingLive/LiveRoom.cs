@@ -171,10 +171,10 @@ class LiveRoom
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -356,11 +356,11 @@ class LiveRoom
 
     protected override void OnPush(uint ver, uint cmd, byte[] payload, bool reliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         SuperVirtualLive.RoomBase.OnPush(/* … */);
         // cmp w21, w8
         if (ArmCondition.NE) goto B8;
@@ -445,12 +445,12 @@ class LiveRoom
 
     protected override void OnResponse(uint ver, uint cmd, uint status, byte[] payload, bool reliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         SuperVirtualLive.RoomBase.OnResponse(/* … */);
         // cmp w22, w8
         if (ArmCondition.NE) goto B4;
@@ -608,23 +608,24 @@ class LiveRoom
     protected override void ResponseJoinPostProcess(uint cmd, uint status, byte[] payload)
     {
         // cmp w8, #0xdb6
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B13;
         // cmp w2, #1
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B14;
         CP.Realtime.Room.StopSync(/* … */);
-        if (x8 == 0) goto B8;
-        goto B7;
+        if (x8 == 0) goto B17;
+        CallIndirect(x9);
+        goto B16;
 
-    B4:
+    B13:
         TailCall(Sekai.SuperVirtualLive.RoomBase.ResponseJoinPostProcess);
 
-    B5:
-        if (x8 == 0) goto B8;
+    B14:
+        if (x9 == 0) goto B17;
+        CallIndirect(x10);
 
-    B7:
-        CallIndirect(x9);
+    B16:
 
-    B8:
+    B17:
         // cmp w20, w8
         CP.Realtime.Room.CallJoinPatternProcessInternal(/* … */);
         return;
@@ -715,24 +716,25 @@ class LiveRoom
         if (x0 == 0) goto B10;
         _ = UserVirtualLiveScheduleStatus.LiveScheduleStatus;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
 
     B5:
         UnresolvedCall();
 
-    B6:
+    B21:
         UnresolvedCall();
-        if (w8 == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
     B10:
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        goto B6;
+        goto B21;
 
-    B12:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -747,7 +749,7 @@ class LiveRoom
     B16:
         UnresolvedCall();
         if (w20 != 0) goto B19;
-        if (w8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
         SuperVirtualLive.RoomBase.UpdatePlayerFlag(/* … */);
         return Result();
 

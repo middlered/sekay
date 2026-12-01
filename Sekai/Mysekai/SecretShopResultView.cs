@@ -36,17 +36,17 @@ class SecretShopResultView
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x0 == 0) goto B29;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (w8 == 0) goto B14;
-        if (x21 == 0) goto B15;
+        if (w8 == 0) goto B32;
+        if (x1 == 0) goto B15;
 
-    B12:
+    B31:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 != 0) goto B18;
         goto B29;
 
-    B14:
+    B32:
         UnresolvedCall();
-        if (x21 != 0) goto B12;
+        if (x1 != 0) goto B31;
 
     B15:
         if (w9 != 0) goto B17;
@@ -67,24 +67,24 @@ class SecretShopResultView
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x0 == 0) goto B29;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (w8 == 0) goto B24;
-        if (x20 != 0) goto B28;
+        if (w8 == 0) goto B34;
+        if (x1 != 0) goto B36;
         goto B25;
 
-    B24:
+    B34:
         UnresolvedCall();
-        if (x20 != 0) goto B28;
+        if (x1 != 0) goto B36;
 
     B25:
-        if (w9 != 0) goto B27;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B27:
+    B35:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B28:
+    B36:
         TailCall(Sekai.Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>);
 
     B29:
@@ -93,14 +93,14 @@ class SecretShopResultView
 
     public void Refresh(SecretShopResultViewModel viewModel)
     {
-        if (x1 == 0) goto B3;
-        if (x0 == 0) goto B4;
+        if (x1 == 0) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -128,25 +128,25 @@ class SecretShopResultView
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B45;
+        if (x0 == 0) goto B46;
         Mysekai.SecretShopHeaderView.Setup(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
     B5:
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x20 == 0) goto B45;
+        if (x20 == 0) goto B46;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x20 == 0) goto B45;
+        if (x20 == 0) goto B46;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x20 == 0) goto B45;
+        if (x20 == 0) goto B46;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x20 == 0) goto B45;
+        if (x20 == 0) goto B46;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x19 == 0) goto B45;
+        if (x19 == 0) goto B46;
         // cmp w8, #1
         if (ArmCondition.LT) goto B16;
 
@@ -156,7 +156,7 @@ class SecretShopResultView
 
     B14:
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x20 == 0) goto B45;
+        if (x20 == 0) goto B46;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         // cmp w24, w8
         if (ArmCondition.LT) goto B12;
@@ -167,18 +167,18 @@ class SecretShopResultView
 
     B18:
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x20 == 0) goto B45;
+        if (x20 == 0) goto B46;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x20 == 0) goto B45;
+        if (x20 == 0) goto B46;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x20 == 0) goto B45;
+        if (x20 == 0) goto B46;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x20 == 0) goto B45;
+        if (x20 == 0) goto B46;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x8 == 0) goto B45;
+        if (x8 == 0) goto B46;
 
     B24:
         // cmp w27, w9
@@ -190,13 +190,15 @@ class SecretShopResultView
 
     B27:
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x20 == 0) goto B45;
+        if (x20 == 0) goto B46;
         UnityEngine.UI.Image.set_sprite(/* … */);
         if (x8 != 0) goto B24;
-        goto B45;
+
+    B46:
+        UnresolvedCall();
 
     B30:
-        if (x19 == 0) goto B45;
+        if (x19 == 0) goto B46;
         // cmp w8, #1
         if (ArmCondition.LT) goto B37;
 
@@ -206,13 +208,13 @@ class SecretShopResultView
 
     B35:
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x20 == 0) goto B45;
+        if (x20 == 0) goto B46;
         UnityEngine.Renderer.set_material(/* … */);
         // cmp w21, w8
         if (ArmCondition.LT) goto B33;
 
     B37:
-        if (x20 == 0) goto B45;
+        if (x20 == 0) goto B46;
         // cmp w8, #1
         if (ArmCondition.LT) goto B44;
 
@@ -222,16 +224,13 @@ class SecretShopResultView
 
     B42:
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x19 == 0) goto B45;
+        if (x19 == 0) goto B46;
         UnityEngine.Renderer.set_material(/* … */);
         // cmp w21, w8
         if (ArmCondition.LT) goto B40;
 
     B44:
         return;
-
-    B45:
-        UnresolvedCall();
     }
 
 }

@@ -56,10 +56,10 @@ class CharacterArchiveStampCell
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         if (x0 == 0) goto B18;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B16:
+    B22:
         UnityEngine.Object.op_Inequality(/* … */);
         if (x20 == 0) goto B18;
         TailCall(UnityEngine.Behaviour.set_enabled);
@@ -93,7 +93,7 @@ class CharacterArchiveStampCell
     B7:
         if (x21 == 0) goto B17;
         CallIndirect(x9);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -105,11 +105,10 @@ class CharacterArchiveStampCell
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B17;
+        if (x24 == 0) goto B17;
         AssetManager.LoadAssetBundleAndDownload(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B17;
-        // cmp w8, #0
         TailCall(UnityEngine.GameObject.SetActive);
 
     B16:

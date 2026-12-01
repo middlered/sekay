@@ -33,16 +33,17 @@ class SekaiUIBuffer
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w9 == 0) goto B14;
-        if (x0 == 0) goto B5;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
+        if (x8 == 0) goto B18;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
 
-    B5:
+    B18:
         UnresolvedCall();
         if (x8 == 0) goto B7;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
@@ -149,16 +150,16 @@ class SekaiUIBuffer
 
     public void TryGetRTHandle(RenderTextureDescriptor cameraColorDesc, RenderTextureDescriptor cameraDepthDesc)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         Rendering.SekaiUIBuffer.GetUIBlurTexDescriptor(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         Rendering.SekaiUIBuffer.AllocRTHandle(/* … */);
         Rendering.SekaiUIBuffer.GetCaptureTexDescriptor(/* … */);
         Rendering.SekaiUIBuffer.AllocRTHandle(/* … */);

@@ -10,15 +10,12 @@ class MasterBillingShopItem
 
     public bool IsWithinTime(long currentTime)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (x8 != 0) goto B4;
-
-    B2:
-        return Result();
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B1;
         UnresolvedCall();
-        if (x8 == 0) goto B2;
+
+    B1:
+        if (x8 != 0) goto B4;
+        return Result();
 
     B4:
         if (w8 != 0) goto B6;

@@ -53,16 +53,16 @@ class MysekaiSiteView
         // Async MoveNext: 792 bytes, 31 blocks, 10 conditional branches.
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.AddFixture x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -73,7 +73,7 @@ class MysekaiSiteView
 
     public UniTask<FixtureController> CreateCanvasFixture(int fixtureId, int colorId, string assetBundleName, int cardId, bool isTraining, MysekaiLayoutType layoutType, CancellationToken token)
     {
-        // Async MoveNext: 792 bytes, 30 blocks, 9 conditional branches.
+        // Async MoveNext: 788 bytes, 30 blocks, 9 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FixtureManager.CreateUniqueId x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.CreateCanvasFixture x1
@@ -83,10 +83,10 @@ class MysekaiSiteView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -99,7 +99,7 @@ class MysekaiSiteView
 
     public UniTask<FixtureController> CreateCanvasFixture(int fixtureId, int colorId, string assetBundleName, int cardId, bool isTraining, MysekaiLayoutType layoutType, MysekaiUniqueID uid, CancellationToken token)
     {
-        // Async MoveNext: 1020 bytes, 47 blocks, 14 conditional branches.
+        // Async MoveNext: 1016 bytes, 47 blocks, 14 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FixtureController.ForceSetRotate x1
         // Async call: Sekai.Mysekai.FixtureController.SetParent x1
@@ -113,10 +113,10 @@ class MysekaiSiteView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -140,10 +140,10 @@ class MysekaiSiteView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -169,10 +169,10 @@ class MysekaiSiteView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -193,16 +193,16 @@ class MysekaiSiteView
         // Async call: Sekai.Mysekai.FixtureFactory.CreateCustomFixtureAsync x1
         // Async call: Sekai.Mysekai.FixtureManager.AddFixture x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -219,16 +219,16 @@ class MysekaiSiteView
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FixtureManager.CreateUniqueId x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.CreateCustomizedFixture x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -250,10 +250,10 @@ class MysekaiSiteView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -279,10 +279,10 @@ class MysekaiSiteView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -310,16 +310,16 @@ class MysekaiSiteView
         // Async call: Sekai.Mysekai.FixtureManager.CreateUniqueId x1
         // Async call: UnityEngine.GameObject.get_transform x1
         // Generated implementations: 2, 1448 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -341,10 +341,10 @@ class MysekaiSiteView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -371,10 +371,10 @@ class MysekaiSiteView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -400,10 +400,10 @@ class MysekaiSiteView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -424,10 +424,10 @@ class MysekaiSiteView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -444,16 +444,16 @@ class MysekaiSiteView
         // Async call: Sekai.Mysekai.FixtureController.Setup x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsync x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -466,7 +466,7 @@ class MysekaiSiteView
 
     public IEnumerable<FixtureController> GetFixturesWithoutByType(MysekaiFixtureHandleType type)
     {
-        // Generated implementations: 9, 1352 bytes total.
+        // Generated implementations: 9, 1340 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
@@ -480,10 +480,10 @@ class MysekaiSiteView
 
     public Wall GetWall(MysekaiLayoutType layoutType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B7;
         TailCall(Sekai.Mysekai.RoomController.GetWall);
 
-    B2:
+    B7:
         UnresolvedCall();
     }
 
@@ -502,12 +502,12 @@ class MysekaiSiteView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -673,7 +673,7 @@ class MysekaiSiteView
 
     public void RemoveFixtureAll()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -681,21 +681,21 @@ class MysekaiSiteView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -720,20 +720,20 @@ class MysekaiSiteView
 
     B15:
         UnresolvedCall();
-        goto B18;
-        goto B18;
-        goto B18;
+        goto B24;
+        goto B24;
+        goto B24;
 
-    B18:
+    B24:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
 
-    B21:
+    B27:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -774,12 +774,12 @@ class MysekaiSiteView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -841,12 +841,12 @@ class MysekaiSiteView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -868,38 +868,36 @@ class MysekaiSiteView
 
     B15:
         UnresolvedCall();
-        goto B34;
+        goto B42;
 
     B16:
         UnresolvedCall();
-        goto B34;
+        goto B42;
 
     B17:
         UnresolvedCall();
-        goto B34;
+        goto B42;
         goto B20;
         goto B20;
 
     B20:
-        goto B28;
-        goto B24;
-        goto B24;
-        goto B24;
+        goto B41;
+        goto B38;
+        goto B38;
+        goto B38;
 
-    B24:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B26;
+    B38:
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         goto B13;
 
-    B26:
-
-    B27:
+    B40:
         UnresolvedCall();
 
-    B28:
-        // cmp w8, #1
+    B41:
+        // cmp w19, #1
         if (ArmCondition.NE) goto B36;
         UnresolvedCall();
         UnresolvedCall();
@@ -918,8 +916,7 @@ class MysekaiSiteView
         UnresolvedCall();
         UnresolvedCall();
 
-    B34:
-        goto B27;
+    B42:
         UnresolvedCall();
 
     B36:
@@ -942,12 +939,12 @@ class MysekaiSiteView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -974,21 +971,21 @@ class MysekaiSiteView
 
     B16:
         UnresolvedCall();
-        goto B20;
-        goto B20;
-        goto B20;
-        goto B20;
+        goto B25;
+        goto B25;
+        goto B25;
+        goto B25;
 
-    B20:
+    B25:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B23:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -996,12 +993,12 @@ class MysekaiSiteView
 
     public UniTask SetupRoom(int level, int floorId, int wallId, int floorColorId, int wallColorId)
     {
-        // Async MoveNext: 1012 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 968 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.RoomController.SetupRoom x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1027,10 +1024,10 @@ class MysekaiSiteView
 
     public void ShowDoor()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B7;
         TailCall(Sekai.Mysekai.RoomController.ShowDoor);
 
-    B2:
+    B7:
         UnresolvedCall();
     }
 
@@ -1049,12 +1046,12 @@ class MysekaiSiteView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1135,16 +1132,16 @@ class MysekaiSiteView
         // Async call: Sekai.Mysekai.MysekaiSiteView.AddFixture x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.RemoveFixture x1
         // Generated implementations: 2, 1096 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -10,7 +10,7 @@ class StageObjDrawCameraSelectMixerBehaviour
 
     public void Initialize(StageObjDrawCameraSelectController stageObjDrawCameraSelectController, TimelineClip[] clips)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -116,18 +116,12 @@ class StageObjDrawCameraSelectMixerBehaviour
     {
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         Timeline.Common.PlayableUtil.GetCurrentClipIndex(/* … */);
-        if ((w8 & (1UL << 31)) != 0) goto B6;
-        if (x9 == 0) goto B12;
-        // cmp w8, w10
-        if (ArmCondition.HS) goto B13;
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
-        _ = UnityEngine.Component.gameObject;
-        Core.Live.ObjectDisplayCameraLayerUtility.SetLayer(/* … */);
+        if ((w0 & (1UL << 31)) != 0) goto B16;
+        Core.Live.StageObjDrawCameraSelectMixerBehaviour.ProcessStageObjHidden(/* … */);
         return;
 
-    B6:
-        if (x0 == 0) goto B12;
+    B16:
+        if (x2 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
         if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
@@ -142,9 +136,6 @@ class StageObjDrawCameraSelectMixerBehaviour
 
     B12:
         UnresolvedCall();
-
-    B13:
-        UnresolvedCall();
     }
 
     private void ProcessStageObjHidden(int currentClipIndex, StageObjDrawCameraSelectController controller)
@@ -155,7 +146,33 @@ class StageObjDrawCameraSelectMixerBehaviour
         if (x8 == 0) goto B5;
         if (x2 == 0) goto B5;
         _ = UnityEngine.Component.gameObject;
-        TailCall(Sekai.Core.Live.ObjectDisplayCameraLayerUtility.SetLayer);
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B18;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B15;
+        if (w20 != 0) goto B20;
+        if (w8 != 0) goto B17;
+        goto B16;
+
+    B15:
+        if (w8 != 0) goto B17;
+
+    B16:
+        UnresolvedCall();
+
+    B17:
+        TailCall(CP.GameObjectUtility.ChangeLayer);
+
+    B18:
+        if (w8 != 0) goto B17;
+        goto B16;
+
+    B20:
+        return;
 
     B5:
         UnresolvedCall();

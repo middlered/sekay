@@ -82,7 +82,7 @@ class MysekaiDashActionButton
 
     B13:
         if (x0 == 0) goto B18;
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         DG.Tweening.TweenExtensions.Restart(/* … */);
 
     B16:
@@ -113,7 +113,7 @@ class MysekaiDashActionButton
 
     private void EffectDeactivate(bool immediately = false)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -204,7 +204,8 @@ class MysekaiDashActionButton
 
     B2:
         if (x0 == 0) goto B5;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B5:
@@ -252,12 +253,12 @@ class MysekaiDashActionButton
         UnresolvedCall();
 
     B2:
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B6;
         goto B7;
 
-    B5:
+    B13:
         if ((w9 & (1UL << 0)) != 0) goto B7;
 
     B6:
@@ -273,7 +274,7 @@ class MysekaiDashActionButton
         UnresolvedCall();
         // cmp w20, #1
         if (ArmCondition.NE) goto B12;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         return;
 
     B12:
@@ -288,12 +289,12 @@ class MysekaiDashActionButton
         UnresolvedCall();
 
     B2:
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B6;
         goto B7;
 
-    B5:
+    B13:
         if ((w9 & (1UL << 0)) != 0) goto B7;
 
     B6:
@@ -309,7 +310,7 @@ class MysekaiDashActionButton
         UnresolvedCall();
         // cmp w20, #1
         if (ArmCondition.NE) goto B12;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         return;
 
     B12:
@@ -336,12 +337,12 @@ class MysekaiDashActionButton
         UnresolvedCall();
 
     B2:
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B6;
         goto B7;
 
-    B5:
+    B16:
         if ((w9 & (1UL << 0)) != 0) goto B7;
 
     B6:
@@ -357,7 +358,7 @@ class MysekaiDashActionButton
         UnresolvedCall();
         // cmp w22, w20
         if (ArmCondition.NE) goto B12;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         return;
 
     B12:
@@ -476,27 +477,29 @@ class MysekaiDashActionButton
 
     B2:
         if (x0 == 0) goto B5;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         if (x8 == 0) goto B11;
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         Mysekai.ActionButton.MysekaiDashActionButton.EffectActivate(/* … */);
-        if (x0 == 0) goto B11;
+        goto B16;
 
-    B9:
+    B15:
+        Mysekai.ActionButton.MysekaiDashActionButton.EffectDeactivate(/* … */);
+
+    B16:
+        if (x0 == 0) goto B11;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         CallIndirect(x9);
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         TailCall(Unresolved);
-
-    B10:
-        Mysekai.ActionButton.MysekaiDashActionButton.EffectDeactivate(/* … */);
-        if (x0 != 0) goto B9;
 
     B11:
         UnresolvedCall();

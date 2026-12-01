@@ -33,18 +33,18 @@ class ScreenLayerMysekaiAvatarCostumeSetting
         if (x0 == 0) goto B10;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B10;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B12;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B13;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B12:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B9:
+    B13:
         TailJumpIndirect(x2);
 
     B10:
@@ -73,10 +73,10 @@ class ScreenLayerMysekaiAvatarCostumeSetting
 
     protected override void OnFinishStartAnimation()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.AvatarSettingView.SetupAvatar);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

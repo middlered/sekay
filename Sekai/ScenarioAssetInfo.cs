@@ -134,8 +134,8 @@ class ScenarioAssetInfo
 
     private void CreateCharacterDownloadInfo(ScenarioSceneData scenarioData, ScreenLayerScenario.PlayScenarioType scenarioType)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -148,23 +148,23 @@ class ScenarioAssetInfo
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B39;
-        if (x26 == 0) goto B39;
+    B41:
+        if (x20 == 0) goto B39;
+        if (x8 == 0) goto B39;
         // cmp w8, #1
         if (ArmCondition.LT) goto B38;
-        goto B40;
+        goto B47;
 
-    B6:
+    B45:
         UnresolvedCall();
 
-    B7:
-        // cmp x28, x8
+    B46:
+        // cmp x27, x8
         if (ArmCondition.GE) goto B38;
 
-    B40:
+    B47:
         UnresolvedCall();
-        CallConstructor<ScenarioAssetInfo.<>c__DisplayClass28_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B39;
         // cmp w24, #1
         // cmp w8, #1
@@ -175,27 +175,18 @@ class ScenarioAssetInfo
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x26 == 0) goto B36;
+        if (x25 == 0) goto B54;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
 
-    B15:
-        if (x24 == 0) goto B39;
-        MasterDataManager.GetMasterCostume2d(/* … */);
-        if (x0 != 0) goto B21;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        if (x24 == 0) goto B39;
-        MasterDataManager.GetMasterCostume2d(/* … */);
+    B51:
         if (x0 == 0) goto B39;
+        MasterDataManager.GetMasterCostume2d(/* … */);
+        if (x0 == 0) goto B59;
+        goto B63;
 
-    B21:
-        System.String.IsNullOrEmpty(/* … */);
-        // cmp w0, #0
+    B54:
 
     B22:
         if (w8 != 0) goto B24;
@@ -217,18 +208,30 @@ class ScenarioAssetInfo
         MasterDataManager.GetMasterCharacter2D(/* … */);
         if (x0 == 0) goto B39;
         System.String.Format(/* … */);
-        if (w8 != 0) goto B32;
+        if (w9 != 0) goto B58;
         UnresolvedCall();
 
-    B32:
+    B58:
         AssetBundleNames.GetLive2DMotionName(/* … */);
         if (x0 == 0) goto B39;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
-        if (x0 != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B46;
+        if (x0 != 0) goto B45;
         goto B39;
 
-    B36:
+    B59:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
+        UnresolvedCall();
+
+    B61:
+        if (x0 == 0) goto B39;
+        MasterDataManager.GetMasterCostume2d(/* … */);
+        if (x0 == 0) goto B39;
+
+    B63:
+        System.String.IsNullOrEmpty(/* … */);
+        // cmp w0, #0
         if (w8 != 0) goto B24;
         goto B23;
 
@@ -241,7 +244,7 @@ class ScenarioAssetInfo
 
     private string[] CreateCharacterIconAssetBundleNames(ScenarioSnippetTalk[] scenarioSnippetTalks)
     {
-        // Generated implementations: 6, 340 bytes total.
+        // Generated implementations: 6, 328 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -443,6 +446,10 @@ class ScenarioAssetInfo
         if (x21 == 0) goto B118;
         goto B8;
 
+    B128:
+        UnresolvedCall();
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+
     B7:
         // cmp x23, x8
         if (ArmCondition.GE) goto B11;
@@ -450,55 +457,55 @@ class ScenarioAssetInfo
     B8:
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
-        if (x0 == 0) goto B118;
-        UnresolvedCall();
-        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B7;
+        if (x0 != 0) goto B128;
+        goto B118;
 
     B11:
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
-        if (w8 != 0) goto B14;
+        if ((w0 & (1UL << 0)) != 0) goto B134;
+        if (w9 != 0) goto B133;
         UnresolvedCall();
 
-    B14:
+    B133:
         AssetBundleNames.GetScenarioBackgroundName(/* … */);
         if (x0 == 0) goto B118;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
+        if ((w0 & (1UL << 0)) != 0) goto B134;
         if (x0 == 0) goto B118;
         UnresolvedCall();
 
-    B18:
-        if (x20 == 0) goto B32;
+    B134:
+        if (x22 == 0) goto B32;
         // cmp w8, #1
         if (ArmCondition.LT) goto B32;
-        if (x21 == 0) goto B28;
+        if (x21 == 0) goto B140;
         goto B23;
 
-    B22:
-        // cmp w22, w8
+    B137:
+        UnresolvedCall();
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+
+    B55:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B32;
 
     B23:
         if (x24 == 0) goto B118;
         // cmp w8, #7
-        if (ArmCondition.NE) goto B22;
+        if (ArmCondition.NE) goto B55;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B22;
-        if (x0 == 0) goto B118;
-        UnresolvedCall();
-        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B22;
+        if ((w0 & (1UL << 0)) != 0) goto B55;
+        if (x0 != 0) goto B137;
+        goto B118;
 
-    B28:
+    B140:
 
-    B29:
-        if (x11 == 0) goto B118;
-        // cmp w11, #7
+    B141:
+        if (x10 == 0) goto B118;
+        // cmp w10, #7
         if (ArmCondition.EQ) goto B118;
         // cmp w9, w8
-        if (ArmCondition.LT) goto B29;
+        if (ArmCondition.LT) goto B141;
 
     B32:
         if (x21 == 0) goto B118;
@@ -528,10 +535,10 @@ class ScenarioAssetInfo
         if ((w0 & (1UL << 0)) != 0) goto B47;
         if (x0 == 0) goto B118;
         System.String.ToLower(/* … */);
-        if (w8 != 0) goto B45;
+        if (w9 != 0) goto B145;
         UnresolvedCall();
 
-    B45:
+    B145:
         AssetBundleNames.GetScenarioBgmName(/* … */);
         if (x0 == 0) goto B118;
         UnresolvedCall();
@@ -553,28 +560,28 @@ class ScenarioAssetInfo
         if (x20 == 0) goto B68;
         // cmp w8, #1
         if (ArmCondition.LT) goto B68;
-        goto B56;
+        goto B147;
 
-    B54:
+    B146:
         UnresolvedCall();
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
 
-    B55:
-        // cmp w23, w8
+    B22:
+        // cmp w22, w8
         if (ArmCondition.GE) goto B68;
 
-    B56:
-        if (x25 == 0) goto B118;
+    B147:
+        if (x24 == 0) goto B118;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B64;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B64;
         if (x0 == 0) goto B118;
         System.String.ToLower(/* … */);
-        if (w8 != 0) goto B62;
+        if (w9 != 0) goto B150;
         UnresolvedCall();
 
-    B62:
+    B150:
         AssetBundleNames.GetScenarioBgmName(/* … */);
         if (x0 == 0) goto B118;
         UnresolvedCall();
@@ -582,10 +589,10 @@ class ScenarioAssetInfo
 
     B64:
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B55;
+        if ((w0 & (1UL << 0)) != 0) goto B22;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B55;
-        if (x0 != 0) goto B54;
+        if ((w0 & (1UL << 0)) != 0) goto B22;
+        if (x0 != 0) goto B146;
         goto B118;
 
     B68:
@@ -616,26 +623,26 @@ class ScenarioAssetInfo
         // cmp w8, #1
         if (ArmCondition.NE) goto B72;
         System.String.Format(/* … */);
-        if (w8 != 0) goto B81;
+        if (w9 != 0) goto B154;
         UnresolvedCall();
 
-    B81:
+    B154:
         AssetBundleNames.GetScenarioPartVoiceBundleName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B118;
         AssetBundleManager.ExistsBundleFile(/* … */);
-        if (w0 == 0) goto B86;
+        if (w0 == 0) goto B155;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B86;
+        if ((w0 & (1UL << 0)) != 0) goto B155;
         if (x0 == 0) goto B118;
         UnresolvedCall();
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
 
-    B86:
-        if (w8 != 0) goto B88;
+    B155:
+        if (w9 != 0) goto B157;
         UnresolvedCall();
 
-    B88:
+    B157:
         AssetBundleNames.GetPartVoiceAssetName(/* … */);
         goto B93;
 
@@ -681,12 +688,12 @@ class ScenarioAssetInfo
     B105:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B114;
-        if ((w9 & (1UL << 0)) != 0) goto B109;
+        if ((w9 & (1UL << 0)) != 0) goto B158;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B110;
         goto B111;
 
-    B109:
+    B158:
         if ((w9 & (1UL << 0)) != 0) goto B111;
 
     B110:
@@ -756,12 +763,12 @@ class ScenarioAssetInfo
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B62:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -784,12 +791,12 @@ class ScenarioAssetInfo
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B63:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -812,12 +819,12 @@ class ScenarioAssetInfo
     B26:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if ((w9 & (1UL << 0)) != 0) goto B30;
+        if ((w9 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B31;
         goto B32;
 
-    B30:
+    B64:
         if ((w9 & (1UL << 0)) != 0) goto B32;
 
     B31:

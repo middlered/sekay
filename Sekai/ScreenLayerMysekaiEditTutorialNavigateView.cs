@@ -63,8 +63,12 @@ class ScreenLayerMysekaiEditTutorialNavigateView
         if (x0 == 0) goto B17;
         UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B15;
-        if (w8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
 
     B10:
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
@@ -86,14 +90,6 @@ class ScreenLayerMysekaiEditTutorialNavigateView
         DG.Tweening.TweenSettingsExtensions.AppendInterval(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetLoops<object>(/* … */);
         TailCall(Unresolved);
-
-    B15:
-        UnresolvedCall();
-        if (w8 != 0) goto B10;
-
-    B16:
-        UnresolvedCall();
-        goto B10;
 
     B17:
         UnresolvedCall();

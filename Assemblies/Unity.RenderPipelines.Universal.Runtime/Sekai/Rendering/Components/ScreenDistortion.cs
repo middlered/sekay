@@ -5,12 +5,12 @@ class ScreenDistortion
 {
     public ScreenDistortion()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.FloatParameter>(/* … */);
         UnresolvedCall();
@@ -23,14 +23,14 @@ class ScreenDistortion
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.BoolParameter>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.Vector2Parameter>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -56,19 +56,19 @@ class ScreenDistortion
 
     private void Reset()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 
     private void ResetName()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 

@@ -19,10 +19,10 @@ class ScreenLayerMysekaiPhotoAlbum
 
     B4:
         Mysekai.MysekaiUtility.HideMysekaiMultiplayUI(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33,14 +33,14 @@ class ScreenLayerMysekaiPhotoAlbum
 
     private UniTask OnBootAsync(ScreenLayer.BootArgBase _)
     {
-        // Async MoveNext: 1028 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 972 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiPhotoAlbumPresenter.SetupAsync x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
-        // Generated implementations: 2, 1040 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 984 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -60,10 +60,10 @@ class ScreenLayerMysekaiPhotoAlbum
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiPhotoAlbumPresenter.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

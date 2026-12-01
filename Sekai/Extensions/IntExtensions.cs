@@ -95,22 +95,18 @@ class IntExtensions
         System.Enum.IsDefined(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
 
-    B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
+    B21:
+        if (w8 == 0) goto B27;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
+        if (w9 == 0) goto B28;
 
-    B11:
+    B23:
         System.Enum.ToObject(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B13:
-        if (x22 == 0) goto B19;
+    B25:
+        if (x0 == 0) goto B19;
         // cmp x8, x9
         if (ArmCondition.NE) goto B20;
         UnresolvedCall();
@@ -120,13 +116,22 @@ class IntExtensions
     B16:
         UnresolvedCall();
         System.Enum.IsDefined(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B21;
 
     B17:
         UnresolvedCall();
 
     B18:
         return Result();
+
+    B27:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B23;
+
+    B28:
+        UnresolvedCall();
+        goto B23;
 
     B19:
         UnresolvedCall();

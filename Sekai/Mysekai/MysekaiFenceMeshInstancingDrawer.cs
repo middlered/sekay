@@ -31,34 +31,35 @@ class MysekaiFenceMeshInstancingDrawer
 
     public void Render()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B25;
-        if (w8 == 0) goto B6;
+    B28:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
+        if (w9 == 0) goto B31;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
         goto B25;
 
-    B6:
+    B31:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B25;
 
     B7:
         if (x8 == 0) goto B25;
-        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B26;
         // cmp w26, #1
         if (ArmCondition.LT) goto B25;
         goto B14;
 
     B11:
-        if (w8 == 0) goto B26;
+        if (w8 == 0) goto B27;
         UnityEngine.Graphics.RenderMeshInstanced<__Il2CppFullySharedGenericStructType>(/* … */);
 
     B13:
@@ -66,8 +67,8 @@ class MysekaiFenceMeshInstancingDrawer
         if (ArmCondition.GE) goto B25;
 
     B14:
-        if (x8 == 0) goto B27;
-        if (w9 == 0) goto B26;
+        if (x8 == 0) goto B26;
+        if (w9 == 0) goto B27;
         if (w8 == 0) goto B19;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
@@ -79,7 +80,7 @@ class MysekaiFenceMeshInstancingDrawer
         if ((w0 & (1UL << 0)) != 0) goto B13;
 
     B20:
-        if (x28 == 0) goto B27;
+        if (x28 == 0) goto B26;
         if (w8 != 0) goto B23;
         UnresolvedCall();
 
@@ -166,27 +167,27 @@ class MysekaiFenceMeshInstancingDrawer
     B10:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
-        goto B16;
+        goto B40;
 
-    B14:
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+    B39:
+        if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B15:
         UnresolvedCall();
 
-    B16:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B23;
+        if (x21 == 0) goto B23;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B24;
         _ = UnityEngine.GameObject.activeInHierarchy;
         if ((w0 & (1UL << 0)) == 0) goto B10;
         _ = UnityEngine.Transform.localToWorldMatrix;
-        if (x21 == 0) goto B25;
+        if (x20 == 0) goto B25;
         UnresolvedCall();
         goto B10;
 
@@ -211,25 +212,25 @@ class MysekaiFenceMeshInstancingDrawer
 
     B27:
         UnresolvedCall();
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
 
-    B35:
+    B42:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B22;
         UnresolvedCall();
 
-    B38:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -87,21 +87,21 @@ class UberObjectTrack
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B48;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B61;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B61:
         UnresolvedCall();
-        goto B10;
+        goto B62;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B62:
+        CallIndirect(x9);
         goto B13;
 
     B11:
@@ -199,22 +199,22 @@ class UberObjectTrack
 
     B49:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
 
-    B55:
+    B63:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         if (x23 != 0) goto B33;
         goto B40;
 
-    B59:
+    B65:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -237,7 +237,7 @@ class UberObjectTrack
         // cmp x10, x9
         if (ArmCondition.NE) goto B16;
         if (x21 == 0) goto B13;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B19;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
 
@@ -250,7 +250,7 @@ class UberObjectTrack
         UnresolvedCall();
         return;
 
-    B12:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;

@@ -5,12 +5,12 @@ class ScreenLayerTouchEffect
 {
     static ScreenLayerTouchEffect()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         TailCall(Unresolved);
     }
@@ -354,10 +354,10 @@ class ScreenLayerTouchEffect
 
     public void SetDefaultLayer()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = UnityEngine.Component.gameObject;
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -369,10 +369,10 @@ class ScreenLayerTouchEffect
 
     public void SetEffectLayer()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = UnityEngine.Component.gameObject;
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -439,68 +439,66 @@ class ScreenLayerTouchEffect
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B19;
+        goto B30;
 
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B19;
+        if ((w0 & (1UL << 0)) != 0) goto B30;
 
     B6:
         _ = UnityEngine.Input.touchCount;
         if (x8 == 0) goto B20;
         // cmp w0, w8
-        // cmp w22, #1
-        if (ArmCondition.LT) goto B19;
-        goto B10;
+        // cmp w23, #1
+        if (ArmCondition.LT) goto B30;
+        goto B24;
 
-    B9:
+    B23:
         _ = UnityEngine.Touch.fingerId;
         ScreenLayerTouchEffect.EndLongTapEffect(/* … */);
-        // cmp w22, w20
-        if (ArmCondition.EQ) goto B19;
+        // cmp w23, w20
+        if (ArmCondition.EQ) goto B30;
 
-    B10:
+    B24:
         UnityEngine.Input.GetTouch(/* … */);
         _ = UnityEngine.Touch.phase;
-        // cmp w0, #1
-        if (ArmCondition.EQ) goto B14;
-        if (w0 != 0) goto B16;
         _ = UnityEngine.Touch.fingerId;
+        // cmp w22, #1
+        if (ArmCondition.EQ) goto B27;
+        if (w22 != 0) goto B28;
         _ = UnityEngine.Touch.position;
         ScreenLayerTouchEffect.PlayTapEffect(/* … */);
         _ = UnityEngine.Touch.phase;
         // cmp w0, #2
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B23;
         goto B17;
 
-    B14:
-        _ = UnityEngine.Touch.fingerId;
+    B27:
         _ = UnityEngine.Touch.position;
         ScreenLayerTouchEffect.StartFollowEffect(/* … */);
         _ = UnityEngine.Touch.phase;
         // cmp w0, #2
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B23;
         goto B17;
 
-    B16:
-        _ = UnityEngine.Touch.fingerId;
+    B28:
         ScreenLayerTouchEffect.EndFollowEffect(/* … */);
         _ = UnityEngine.Touch.phase;
         // cmp w0, #2
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B23;
 
     B17:
         _ = UnityEngine.Touch.fingerId;
         ScreenLayerTouchEffect.CountLongTap(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B23;
         _ = UnityEngine.Touch.fingerId;
         _ = UnityEngine.Touch.position;
         ScreenLayerTouchEffect.StartLongTapEffect(/* … */);
-        // cmp w22, w20
-        if (ArmCondition.NE) goto B10;
+        // cmp w23, w20
+        if (ArmCondition.NE) goto B24;
 
-    B19:
+    B30:
         return;
 
     B20:

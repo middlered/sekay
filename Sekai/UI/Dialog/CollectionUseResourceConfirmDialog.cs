@@ -245,10 +245,10 @@ class CollectionUseResourceConfirmDialog
         // cmp x9, x8
         if (ArmCondition.NE) goto B39;
         _ = UnityEngine.RectTransform.sizeDelta;
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B25:
+    B42:
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x21 == 0) goto B39;
         _ = UnityEngine.RectTransform.anchoredPosition;
@@ -266,10 +266,10 @@ class CollectionUseResourceConfirmDialog
         // cmp x9, x8
         if (ArmCondition.NE) goto B39;
         _ = UnityEngine.RectTransform.sizeDelta;
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B45;
         UnresolvedCall();
 
-    B34:
+    B45:
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x0 == 0) goto B39;
 

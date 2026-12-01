@@ -19,18 +19,19 @@ class CostumeSelectColorCell
 
     B2:
         if (x1 == 0) goto B11;
-        if (w8 == 0) goto B10;
-        if (w8 != 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         CostumeUtility.GetReleaseCondition(/* … */);
         // cmp w0, #2
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B14;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
 
-    B8:
+    B14:
         UnresolvedCall();
         CallConstructor<UI.UIPartsReleaseConditionsBalloon.ViewData>(/* … */);
         if (x0 == 0) goto B11;

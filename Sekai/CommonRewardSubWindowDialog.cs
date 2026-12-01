@@ -27,7 +27,7 @@ class CommonRewardSubWindowDialog
         UnresolvedCall();
 
     B2:
-        if (x21 == 0) goto B33;
+        if (x21 == 0) goto B32;
         // cmp w9, w10
         // cmp w9, #0
         if (w8 != 0) goto B5;
@@ -35,39 +35,41 @@ class CommonRewardSubWindowDialog
 
     B5:
         WordingManager.Get(/* … */);
-        if (x23 == 0) goto B33;
+        if (x23 == 0) goto B32;
         CallIndirect(x9);
         // cmp w24, w8
-        if (ArmCondition.GE) goto B29;
+        if (ArmCondition.GE) goto B37;
         goto B10;
+
+    B34:
+        UI.UIPartsThumbnailWithBalloon.Setup(/* … */);
 
     B8:
         UI.UIPartsThumbnailWithBalloon.SetSizeDelta(/* … */);
 
     B9:
         // cmp w24, w8
-        if (ArmCondition.GE) goto B29;
+        if (ArmCondition.GE) goto B37;
 
     B10:
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         // cmp w24, w8
-        if (ArmCondition.HS) goto B32;
-        if (x0 == 0) goto B33;
+        if (ArmCondition.HS) goto B33;
+        if (x0 == 0) goto B32;
         _ = UserResource.ResourceType;
         // cmp w0, #3
         if (ArmCondition.NE) goto B16;
         // cmp w24, w8
-        if (ArmCondition.HS) goto B32;
-        if (x22 == 0) goto B33;
-        UI.UIPartsThumbnailWithBalloon.Setup(/* … */);
-        goto B8;
+        if (ArmCondition.HS) goto B33;
+        if (x22 != 0) goto B34;
+        goto B32;
 
     B16:
         // cmp w8, #4
         if (ArmCondition.NE) goto B20;
         // cmp w24, w8
-        if (ArmCondition.HS) goto B32;
-        if (x22 == 0) goto B33;
+        if (ArmCondition.HS) goto B33;
+        if (x22 == 0) goto B32;
         UI.UIPartsThumbnailWithBalloon.Setup(/* … */);
         goto B8;
 
@@ -75,25 +77,25 @@ class CommonRewardSubWindowDialog
         // cmp w0, #0x3ea
         if (ArmCondition.NE) goto B26;
         // cmp w24, w8
-        if (ArmCondition.HS) goto B32;
+        if (ArmCondition.HS) goto B33;
         if (w8 != 0) goto B24;
         UnresolvedCall();
 
     B24:
         AssetBundleNames.GetCommonMaterialThumbnailName(/* … */);
-        if (x22 == 0) goto B33;
+        if (x22 == 0) goto B32;
         UI.UIPartsThumbnailWithBalloon.Setup(/* … */);
         goto B9;
 
     B26:
         // cmp w24, w8
-        if (ArmCondition.HS) goto B32;
-        if (x22 == 0) goto B33;
+        if (ArmCondition.HS) goto B33;
+        if (x22 == 0) goto B32;
         UI.UIPartsThumbnailWithBalloon.Setup(/* … */);
         goto B9;
 
-    B29:
-        if (w8 == 0) goto B31;
+    B37:
+        if ((w8 & (1UL << 0)) == 0) goto B31;
         return;
 
     B31:
@@ -116,7 +118,7 @@ class CommonRewardSubWindowDialog
         if (x8 == 0) goto B3;
         SubWindowDialog.SetMessageBodyText(/* … */);
         _ = SubWindowDialog.IsMessageEmpty;
-        if (x20 == 0) goto B3;
+        if (x19 == 0) goto B3;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B3:

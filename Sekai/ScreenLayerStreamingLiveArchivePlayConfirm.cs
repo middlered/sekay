@@ -225,7 +225,7 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 2, 76 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -295,20 +295,20 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
         if (x8 == 0) goto B40;
         if (x0 == 0) goto B40;
         MasterDataManager.GetMasterPaidVirtualLivesByVirtualLiveId(/* … */);
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B22:
-        if (x21 != 0) goto B26;
-        if (w9 != 0) goto B25;
+    B43:
+        if (x1 != 0) goto B46;
+        if (w9 != 0) goto B45;
         UnresolvedCall();
 
-    B25:
+    B45:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B26:
+    B46:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B40;
@@ -326,7 +326,7 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B40;
+        if (x22 == 0) goto B40;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         // cmp w0, w8
         if (ArmCondition.HS) goto B41;
@@ -334,10 +334,10 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
         ScreenLayerStreamingLiveArchivePlayConfirm.SetupBg(/* … */);
         ScreenLayerStreamingLiveArchivePlayConfirm.SetupPartSelectTab(/* … */);
         ScreenLayerStreamingLiveArchivePlayConfirm.UpdateView(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
 
-    B39:
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -367,7 +367,7 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
 
     private void PlayStreamingLive(int chapterId, MasterStreamingLiveArchive masterStreamingLiveArchive, float archiveStartSeconds = 0)
     {
-        // Generated implementations: 4, 2004 bytes total.
+        // Generated implementations: 4, 2064 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -409,7 +409,7 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
         // cmp x9, x1
         if (ArmCondition.NE) goto B21;
         // cmp x9, x1
-        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.EQ) goto B33;
         goto B21;
 
     B14:
@@ -436,12 +436,12 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
 
     B22:
 
-    B23:
+    B33:
         UnresolvedCall();
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B32;
+        if (x22 == 0) goto B32;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (w8 != 0) goto B26;
         UnresolvedCall();
@@ -478,10 +478,10 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
         // Async call: Sekai.VirtualLiveBootData..ctor x1
         // Async call: Sekai.VirtualLiveBootData.Setup x1
         // Generated implementations: 2, 972 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -497,7 +497,7 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
 
     B2:
         AssetBundleNames.GetPaidVirtualLiveBackground(/* … */);
-        if (x21 != 0) goto B6;
+        if (x21 != 0) goto B20;
         goto B19;
 
     B4:
@@ -510,9 +510,9 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
         AssetBundleNames.GetPaidVirtualLiveBackground(/* … */);
         if (x21 == 0) goto B19;
 
-    B6:
+    B20:
         UI.UITextureLoader.LoadSync(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -601,19 +601,19 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
         // cmp x9, x1
         if (ArmCondition.NE) goto B9;
         // cmp x9, x1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B15;
 
     B9:
         UnresolvedCall();
 
     B10:
 
-    B11:
+    B15:
         UnresolvedCall();
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B14;
+        if (x24 == 0) goto B14;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B14;
         PaidStreamingLivePlayConfirmDialog.Setup(/* … */);
@@ -662,7 +662,7 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
 
     private void UpdateAllTabCell(int selectedIndex)
     {
-        // Generated implementations: 1, 80 bytes total.
+        // Generated implementations: 1, 76 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -683,7 +683,7 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
 
     private void UpdateView(int paidVirtualLiveId, int virtualLivePart)
     {
-        // Generated implementations: 4, 636 bytes total.
+        // Generated implementations: 4, 624 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -712,7 +712,8 @@ class ScreenLayerStreamingLiveArchivePlayConfirm
         UnresolvedCall();
         if (x8 == 0) goto B25;
         PaidLiveSuspendedCacheData.GetData(/* … */);
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (x0 == 0) goto B13;
         if (x8 != 0) goto B14;
         goto B25;

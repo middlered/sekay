@@ -48,8 +48,8 @@ class GachaBonusProvisionRateGroupContent
 
     private void Initialize(MasterGacha master)
     {
-        // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 24 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -74,7 +74,7 @@ class GachaBonusProvisionRateGroupContent
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B48:
         UnresolvedCall();
         if (x8 == 0) goto B43;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -83,20 +83,20 @@ class GachaBonusProvisionRateGroupContent
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B6:
-        if (x21 != 0) goto B10;
-        if (w9 != 0) goto B9;
+    B50:
+        if (x1 != 0) goto B53;
+        if (w9 != 0) goto B52;
         UnresolvedCall();
 
-    B9:
+    B52:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B53:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         GachaBonusProvisionRateGroupContent.GetInitialTabIndex(/* … */);
@@ -207,7 +207,7 @@ class GachaBonusProvisionRateGroupContent
     B2:
         // cmp w8, w20
         if (ArmCondition.EQ) goto B15;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -225,7 +225,9 @@ class GachaBonusProvisionRateGroupContent
         // cmp w20, w21
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B8;
-        goto B16;
+
+    B16:
+        UnresolvedCall();
 
     B13:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -235,9 +237,6 @@ class GachaBonusProvisionRateGroupContent
 
     B15:
         return;
-
-    B16:
-        UnresolvedCall();
     }
 
     private void SetCanvasGroupAlpha(float alpha)
@@ -271,16 +270,16 @@ class GachaBonusProvisionRateGroupContent
 
     public override UniTask Setup(MasterGacha master)
     {
-        // Async MoveNext: 1356 bytes, 92 blocks, 40 conditional branches.
+        // Async MoveNext: 1332 bytes, 90 blocks, 38 conditional branches.
         // Async call: Sekai.GachaBonusProvisionRateGroupContent.Initialize x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: UnityEngine.CanvasGroup.set_alpha x2
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 2, 1368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1344 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

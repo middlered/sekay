@@ -11,30 +11,19 @@ class GestureManager
     private bool CheackClearLockOnCharacter()
     {
         // fcmp s0, #0.0
-        if (ArmCondition.GT) goto B4;
+        if (ArmCondition.GT) goto B18;
         if (x8 == 0) goto B13;
-        if (x20 == 0) goto B13;
-        if (w8 == 0) goto B5;
+        if (x0 == 0) goto B13;
+        _ = Core.VirtualLive.LockOnModule.IsLockOnDisableFlag;
+        if ((w0 & (1UL << 0)) == 0) goto B1;
 
-    B4:
+    B18:
         return Result();
 
-    B5:
-        if (w8 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        if (x8 == 0) goto B10;
-        CallIndirect(x9);
-
-    B10:
-        UnresolvedCall();
-        if (x8 == 0) goto B12;
-        CallIndirect(x9);
-
-    B12:
-        return Result();
+    B1:
+        if (x8 == 0) goto B13;
+        if (x0 == 0) goto B13;
+        TailCall(Sekai.Core.VirtualLive.LockOnModule.ClearTarget);
 
     B13:
         UnresolvedCall();
@@ -52,36 +41,39 @@ class GestureManager
 
     B2:
         // fcmp s0, #0.0
-        if (ArmCondition.GT) goto B6;
+        if (ArmCondition.GT) goto B128;
         if (x8 == 0) goto B117;
-        if (x9 == 0) goto B117;
-        if (w9 == 0) goto B8;
+        if (x0 == 0) goto B117;
+        _ = Core.VirtualLive.LockOnModule.IsLockOnDisableFlag;
+        if ((w0 & (1UL << 0)) != 0) goto B128;
+        if (x8 == 0) goto B117;
+        if (x8 == 0) goto B117;
+        if (x0 == 0) goto B7;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B128;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B128;
+        _ = Core.VirtualLive.GyroCamera.IsEnableEyeGuidance;
+        if ((w0 & (1UL << 0)) == 0) goto B18;
 
-    B6:
+    B128:
 
     B7:
         return Result();
 
-    B8:
-        if (x8 == 0) goto B117;
-        if (x0 == 0) goto B7;
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B6;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B6;
-        _ = Core.VirtualLive.GyroCamera.IsEnableEyeGuidance;
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+    B18:
         if (x8 == 0) goto B117;
         if (x8 == 0) goto B117;
         _ = UnityEngine.Screen.width;
         _ = UnityEngine.Screen.height;
         if (x20 == 0) goto B117;
         UnityEngine.Camera.ViewportPointToRay(/* … */);
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B129;
         UnresolvedCall();
 
-    B23:
-        if (w8 == 0) goto B85;
+    B129:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B85;
         if (w8 != 0) goto B26;
         UnresolvedCall();
 
@@ -117,45 +109,47 @@ class GestureManager
         if (x0 == 0) goto B117;
         CallIndirect(x9);
         if (x0 == 0) goto B117;
-        if (x9 == 0) goto B45;
+        if (x9 == 0) goto B133;
 
     B43:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B46;
+        if (ArmCondition.EQ) goto B138;
         if (ArmCondition.NE) goto B43;
 
-    B45:
+    B133:
         UnresolvedCall();
-        goto B47;
+        CallIndirect(x9);
+        if (w9 != 0) goto B135;
 
-    B46:
-
-    B47:
-        CallIndirect(x8);
-        if (w8 != 0) goto B49;
+    B134:
         UnresolvedCall();
 
-    B49:
+    B135:
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B63;
         if (x0 == 0) goto B117;
         CallIndirect(x9);
         if (x0 == 0) goto B117;
-        if (x9 == 0) goto B56;
+        if (x9 == 0) goto B137;
 
     B54:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B57;
         if (ArmCondition.NE) goto B54;
 
-    B56:
+    B137:
         UnresolvedCall();
-        goto B58;
+        goto B140;
+
+    B138:
+        CallIndirect(x9);
+        if (w9 != 0) goto B135;
+        goto B134;
 
     B57:
 
-    B58:
-        CallIndirect(x8);
+    B140:
+        CallIndirect(x9);
         if (x24 == 0) goto B117;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B117;
@@ -175,22 +169,38 @@ class GestureManager
         _ = UnityEngine.SphereCollider.center;
         if (x26 == 0) goto B117;
         UnityEngine.Transform.TransformPoint(/* … */);
-        if (w8 == 0) goto B81;
-        if (w8 == 0) goto B82;
+        if ((w8 & (1UL << 0)) == 0) goto B143;
+        if (w8 == 0) goto B144;
 
-    B69:
-        if (w8 == 0) goto B83;
+    B142:
+        if ((w8 & (1UL << 0)) == 0) goto B145;
 
     B70:
         if (w8 == 0) goto B84;
 
     B71:
         // fcmp s8, s3
-        if (ArmCondition.LE) goto B73;
+        if (ArmCondition.LE) goto B146;
         goto B76;
 
-    B73:
-        if (w8 != 0) goto B75;
+    B143:
+        UnresolvedCall();
+        if (w8 != 0) goto B142;
+
+    B144:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B70;
+
+    B145:
+        UnresolvedCall();
+        if (w8 != 0) goto B71;
+
+    B84:
+        UnresolvedCall();
+        goto B71;
+
+    B146:
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
 
     B75:
@@ -205,22 +215,6 @@ class GestureManager
         // fcmp s8, s9
         if (ArmCondition.MI) goto B29;
         goto B121;
-
-    B81:
-        UnresolvedCall();
-        if (w8 != 0) goto B69;
-
-    B82:
-        UnresolvedCall();
-        if (w8 != 0) goto B70;
-
-    B83:
-        UnresolvedCall();
-        if (w8 != 0) goto B71;
-
-    B84:
-        UnresolvedCall();
-        goto B71;
 
     B85:
         if (w8 != 0) goto B87;
@@ -245,10 +239,10 @@ class GestureManager
         CallIndirect(x9);
         if (x0 == 0) goto B117;
         UnresolvedCall();
-        if (w8 != 0) goto B98;
+        if (w9 != 0) goto B149;
         UnresolvedCall();
 
-    B98:
+    B149:
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B106;
         if (x0 == 0) goto B117;
@@ -269,7 +263,7 @@ class GestureManager
         UnresolvedCall();
         if (x8 == 0) goto B117;
         if (x0 == 0) goto B117;
-        goto B116;
+        goto B150;
 
     B109:
 
@@ -284,7 +278,7 @@ class GestureManager
         if (x8 == 0) goto B117;
         if (x0 == 0) goto B117;
 
-    B116:
+    B150:
         Core.VirtualLive.LockOnModule.SetTarget(/* … */);
         goto B7;
 
@@ -300,7 +294,7 @@ class GestureManager
     private void OnBeginDragCamera(PointerEventData data)
     {
         // fcmp s0, #0.0
-        if (ArmCondition.GE) goto B9;
+        if (ArmCondition.GE) goto B14;
         if (x0 == 0) goto B3;
         Core.VirtualLive.VirtualLiveCameraRotater.StartDrag(/* … */);
 
@@ -317,8 +311,8 @@ class GestureManager
     B8:
         return;
 
-    B9:
-        if (w8 != 0) goto B8;
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         if (x8 == 0) goto B12;
         CallIndirect(x9);
 
@@ -329,7 +323,7 @@ class GestureManager
     private void OnBeginDragMove(PointerEventData data)
     {
         // fcmp s0, #0.0
-        if (ArmCondition.GE) goto B8;
+        if (ArmCondition.GE) goto B13;
         if (x0 == 0) goto B12;
         Core.VirtualLive.VirtualLiveJoystick.StartDrag(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -344,8 +338,8 @@ class GestureManager
     B7:
         return;
 
-    B8:
-        if (w8 != 0) goto B7;
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         if (x8 == 0) goto B11;
         CallIndirect(x9);
 
@@ -359,7 +353,7 @@ class GestureManager
     private void OnDragCamera(PointerEventData data)
     {
         // fcmp s0, #0.0
-        if (ArmCondition.GE) goto B8;
+        if (ArmCondition.GE) goto B13;
         if (x0 == 0) goto B3;
         Core.VirtualLive.VirtualLiveCameraRotater.OnDrag(/* … */);
 
@@ -368,12 +362,12 @@ class GestureManager
         UnresolvedCall();
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
 
-    B8:
+    B13:
         return;
     }
 
@@ -457,38 +451,38 @@ class GestureManager
         if (x0 == 0) goto B17;
         CallIndirect(x9);
         if (x0 == 0) goto B17;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B19;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B19:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B15;
 
-    B9:
-        if (x9 == 0) goto B13;
+    B20:
+        if (x9 == 0) goto B21;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B21:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B14:
-        CallIndirect(x8);
-        if (x0 != 0) goto B9;
+    B22:
+        CallIndirect(x9);
+        if (x0 != 0) goto B20;
 
     B15:
         return;
 
-    B16:
+    B23:
         TailJumpIndirect(x2);
 
     B17:
@@ -497,31 +491,31 @@ class GestureManager
 
     private void OnMoveMyPlayer(Vector2 direction)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
+        if ((w8 & (1UL << 0)) == 0) goto B38;
 
-    B2:
+    B1:
         if (w8 == 0) goto B10;
 
     B3:
         // fcmp s10, s0
         if (ArmCondition.LE) goto B18;
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         if (w8 == 0) goto B12;
 
     B6:
         // fcmp s10, s0
-        if (ArmCondition.LE) goto B13;
+        if (ArmCondition.LE) goto B39;
 
     B7:
         goto B16;
 
-    B8:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
 
-    B9:
+    B38:
         UnresolvedCall();
         if (w8 != 0) goto B3;
 
@@ -538,11 +532,11 @@ class GestureManager
         // fcmp s10, s0
         if (ArmCondition.GT) goto B7;
 
-    B13:
-        if (w8 != 0) goto B15;
+    B39:
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B15:
+    B40:
 
     B16:
         if (x8 == 0) goto B34;
@@ -553,40 +547,40 @@ class GestureManager
         if (x0 == 0) goto B34;
         CallIndirect(x9);
         if (x0 == 0) goto B34;
-        if (x9 == 0) goto B24;
+        if (x9 == 0) goto B42;
 
     B22:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B30;
+        if (ArmCondition.EQ) goto B45;
         if (ArmCondition.NE) goto B22;
 
-    B24:
+    B42:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B31;
 
-    B25:
-        if (x9 == 0) goto B29;
+    B43:
+        if (x9 == 0) goto B44;
 
     B27:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B27;
 
-    B29:
+    B44:
         UnresolvedCall();
-        goto B33;
+        goto B46;
 
-    B30:
-        CallIndirect(x8);
-        if (x0 != 0) goto B25;
+    B45:
+        CallIndirect(x9);
+        if (x0 != 0) goto B43;
 
     B31:
         return;
 
     B32:
 
-    B33:
+    B46:
         TailJumpIndirect(x2);
 
     B34:
@@ -735,7 +729,7 @@ class GestureManager
 
     B13:
         // cmp x9, x8
-        goto B16;
+        goto B25;
 
     B14:
         UnresolvedCall();
@@ -743,10 +737,14 @@ class GestureManager
 
     B15:
 
-    B16:
+    B25:
         UnityEngine.RectTransformUtility.ScreenPointToLocalPointInRectangle(/* … */);
-        if (w8 == 0) goto B22;
-        if (w8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
 
     B18:
         // fcmp s0, s1
@@ -757,31 +755,23 @@ class GestureManager
     B21:
         return;
 
-    B22:
-        UnresolvedCall();
-        if (w8 != 0) goto B18;
-
-    B23:
-        UnresolvedCall();
-        goto B18;
-
     B24:
         UnresolvedCall();
     }
 
     public void SetHideJoyStick(bool isHide)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.VirtualLive.VirtualLiveJoystick.SetWorkWithoutDisplay);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(VirtualLiveController controller, VirtualLiveJoystick joystick)
     {
         // Generated implementations: 4, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -800,10 +790,9 @@ class GestureManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<Core.VirtualLive.VirtualLiveCameraRotater>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -863,17 +852,17 @@ class GestureManager
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B25;
         // cmp x9, x1
         if (ArmCondition.NE) goto B23;
 
-    B19:
+    B25:
         UnresolvedCall();
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B21:
+    B27:
         UIUtility.GetBelongedCanvas(/* … */);
         UnresolvedCall();
         return;
@@ -924,8 +913,9 @@ class GestureManager
     B2:
         // cmp w8, #2
         if (ArmCondition.NE) goto B5;
-        if (w8 != 0) goto B5;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
 
     B5:
 
@@ -947,41 +937,43 @@ class GestureManager
     B12:
         _ = NativeInput.Touches;
         if (x0 == 0) goto B34;
-        if (w8 == 0) goto B35;
+        if (w9 == 0) goto B35;
         UnresolvedCall();
         _ = NativeInput.Touches;
         if (x0 == 0) goto B34;
-        // tst w8, #0xfffffffe
+        // tst w9, #0xfffffffe
         if (ArmCondition.EQ) goto B35;
         UnresolvedCall();
         _ = UnityEngine.Touch.phase;
-        if (w0 == 0) goto B19;
-        goto B24;
+        if (w0 == 0) goto B42;
+        // fcmp s0, #0.0
+        if (ArmCondition.LT) goto B6;
+        goto B44;
 
     B18:
         goto B6;
 
-    B19:
+    B42:
         _ = UnityEngine.Touch.position;
         _ = UnityEngine.Touch.position;
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B23:
-
-    B24:
+    B43:
         // fcmp s0, #0.0
         if (ArmCondition.LT) goto B6;
+
+    B44:
         _ = UnityEngine.Touch.position;
         _ = UnityEngine.Touch.position;
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B27:
+    B45:
         if (w8 != 0) goto B29;
         UnresolvedCall();
 
@@ -1036,20 +1028,19 @@ class GestureManager
 
     public bool get_EnablePlayerMove()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private bool get_IsBeganDrag()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return Result();
 
-    B2:
-        // cmp w8, #0
+    B5:
         return Result();
     }
 
@@ -1073,9 +1064,8 @@ class GestureManager
 
     B2:
         if (x8 == 0) goto B5;
-        if (x8 == 0) goto B5;
-        // cmp w8, #0
-        return Result();
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.Core.VirtualLive.LockOnModule.get_IsLockOnDisableFlag);
 
     B5:
         UnresolvedCall();
@@ -1098,10 +1088,10 @@ class GestureManager
 
     public void set_EnablePlayerMove(bool value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

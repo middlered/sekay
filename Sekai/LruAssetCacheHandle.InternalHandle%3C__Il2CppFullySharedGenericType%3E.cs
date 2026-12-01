@@ -58,11 +58,11 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
 
     public InternalHandle()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -132,13 +132,14 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
-    Sekai_LruAssetCacheHandle_Result_TAsset__o Sekai_LruAssetCacheHandle_InternalHandle___Il2CppFullySharedGenericType___Cysharp_Threading_Tasks_IUniTaskSource_Sekai_LruAssetCacheHandle_TAsset__Result__GetResult (Sekai_LruAssetCacheHandle_InternalHandle_TAsset__o* __this, int16_t token, const MethodInfo_1EE48B8* method) // Native signature
+    Sekai_LruAssetCacheHandle_Result_TAsset__o Sekai_LruAssetCacheHandle_InternalHandle___Il2CppFullySharedGenericType___Cysharp_Threading_Tasks_IUniTaskSource_Sekai_LruAssetCacheHandle_TAsset__Result__GetResult (Sekai_LruAssetCacheHandle_InternalHandle_TAsset__o* __this, int16_t token, const MethodInfo_45F93AC* method) // Native signature
     {
         UnresolvedCall();
         // cmp w8, w28, uxth
         if (ArmCondition.NE) goto B9;
         UnresolvedCall();
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         if ((w8 & (1UL << 31)) != 0) goto B5;
@@ -174,19 +175,20 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
 
-    B2:
+    B43:
         UnresolvedCall();
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
 
-    B4:
+    B45:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -194,7 +196,7 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
 
     B6:
         UnresolvedCall();
-        if (x22 == 0) goto B16;
+        if (x22 == 0) goto B47;
         if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
@@ -215,9 +217,10 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
     B15:
         CallIndirect(x8);
 
-    B16:
+    B47:
         UnresolvedCall();
-        if (w8 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 == 0) goto B42;
@@ -234,17 +237,17 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
 
     B24:
         UnresolvedCall();
-        goto B26;
+        goto B48;
 
     B25:
 
-    B26:
+    B48:
         CallIndirect(x8);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -264,13 +267,13 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
         UnresolvedCall();
         if (w0 == 0) goto B31;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B32;
+        if (ArmCondition.LT) goto B50;
         System.Array.Clear(/* … */);
-        goto B32;
+        goto B50;
 
     B31:
 
-    B32:
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -413,10 +416,10 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
 
     B35:
         if (x21 == 0) goto B42;
-        if ((w8 & (1UL << 0)) != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
 
-    B38:
+    B43:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -463,10 +466,10 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
         // cmp w28, #2
         if (ArmCondition.NE) goto B18;
         if (x20 == 0) goto B55;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
 
-    B13:
+    B58:
         if (x9 == 0) goto B17;
 
     B15:
@@ -480,10 +483,10 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
 
     B18:
         if (x20 == 0) goto B55;
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
 
-    B21:
+    B59:
         if (x9 == 0) goto B25;
 
     B23:
@@ -495,12 +498,12 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
         UnresolvedCall();
         CallIndirect(x8);
         // cmp w0, #4
-        if (ArmCondition.NE) goto B34;
+        if (ArmCondition.NE) goto B61;
 
     B26:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 31)) != 0) goto B47;
+        if ((w9 & (1UL << 31)) != 0) goto B31;
         goto B48;
 
     B28:
@@ -508,36 +511,36 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
     B29:
         CallIndirect(x8);
         UnresolvedCall();
-        if ((w9 & (1UL << 31)) != 0) goto B31;
+        if ((w9 & (1UL << 31)) != 0) goto B60;
         goto B32;
 
-    B31:
+    B60:
         UnresolvedCall();
 
     B32:
-        goto B49;
+        goto B64;
 
     B33:
         CallIndirect(x8);
         // cmp w0, #4
         if (ArmCondition.EQ) goto B26;
 
-    B34:
+    B61:
         UnresolvedCall();
-        if (x8 != 0) goto B38;
-        if ((w8 & (1UL << 0)) != 0) goto B37;
+        if (x8 != 0) goto B63;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
 
-    B37:
+    B62:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B38:
+    B63:
         UnresolvedCall();
-        if (w8 != 0) goto B52;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         if (x19 == 0) goto B55;
@@ -554,14 +557,14 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
 
     B46:
         UnresolvedCall();
-        goto B51;
+        goto B65;
 
-    B47:
+    B31:
         UnresolvedCall();
 
     B48:
 
-    B49:
+    B64:
         CallConstructor<LruAssetCacheHandle.Result<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -570,7 +573,7 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
 
     B50:
 
-    B51:
+    B65:
         CallIndirect(x8);
         UnresolvedCall();
         UnresolvedCall();
@@ -600,12 +603,12 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
         // cmp w8, w22, uxth
         if (ArmCondition.NE) goto B6;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B3:
+    B9:
         UnresolvedCall();
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return Result();
 
     B5:
@@ -622,21 +625,16 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
 
     private void InvokeContinuation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B45:
         UnresolvedCall();
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -650,12 +648,12 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -673,35 +671,38 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 != 0) goto B30;
-        if ((w20 & (1UL << 0)) == 0) goto B18;
+        if ((w21 & (1UL << 0)) == 0) goto B49;
 
     B17:
 
-    B18:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         if (x0 != 0) goto B28;
-        // cmp w21, #5
+        // cmp w20, #5
         if (ArmCondition.EQ) goto B21;
-        if (w21 != 0) goto B3;
+        if (w20 != 0) goto B54;
 
     B21:
         UnresolvedCall();
-        if (x19 == 0) goto B26;
+        if (x19 == 0) goto B52;
         UnresolvedCall();
         if (w0 == 0) goto B25;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B26;
+        if (ArmCondition.LT) goto B52;
         System.Array.Clear(/* … */);
-        goto B26;
+        goto B52;
 
     B25:
 
-    B26:
+    B52:
         UnresolvedCall();
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B54;
         LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B54:
         return;
 
     B28:
@@ -783,26 +784,26 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
         UnresolvedCall();
         UnresolvedCall();
         if ((w19 & (1UL << 31)) != 0) goto B6;
-        goto B7;
+        goto B14;
 
     B4:
         UnresolvedCall();
         UnresolvedCall();
         if ((w8 & (1UL << 31)) != 0) goto B8;
-        goto B9;
+        goto B15;
 
     B6:
         UnresolvedCall();
 
-    B7:
-        goto B10;
+    B14:
+        goto B16;
 
     B8:
         UnresolvedCall();
 
-    B9:
+    B15:
 
-    B10:
+    B16:
         CallConstructor<LruAssetCacheHandle.Result<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -822,10 +823,10 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
     public UniTaskStatus UnsafeGetStatus()
     {
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         return Result();
     }

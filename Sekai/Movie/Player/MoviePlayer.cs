@@ -37,7 +37,7 @@ class MoviePlayer
 
     B8:
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        goto B11;
+        goto B24;
 
     B9:
         UnresolvedCall();
@@ -47,7 +47,7 @@ class MoviePlayer
     B10:
         UnityEngine.GameObject.AddComponent<object>(/* … */);
 
-    B11:
+    B24:
         UnresolvedCall();
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -158,13 +158,13 @@ class MoviePlayer
 
     public UniTask Prepare()
     {
-        // Async MoveNext: 1156 bytes, 68 blocks, 30 conditional branches.
+        // Async MoveNext: 1108 bytes, 65 blocks, 27 conditional branches.
         // Async call: CriWare.CriMana.Player.Prepare x1
-        // Generated implementations: 2, 1168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1120 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -174,13 +174,13 @@ class MoviePlayer
 
     public UniTask PrepareForRendering()
     {
-        // Async MoveNext: 1156 bytes, 68 blocks, 30 conditional branches.
+        // Async MoveNext: 1108 bytes, 65 blocks, 27 conditional branches.
         // Async call: CriWare.CriMana.Player.PrepareForRendering x1
-        // Generated implementations: 2, 1168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1120 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -216,14 +216,14 @@ class MoviePlayer
 
     public UniTask Stop()
     {
-        // Async MoveNext: 1200 bytes, 70 blocks, 31 conditional branches.
+        // Async MoveNext: 1160 bytes, 67 blocks, 28 conditional branches.
         // Async call: CriWare.CriManaMovieMaterialBase.Stop x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -233,12 +233,12 @@ class MoviePlayer
 
     public UniTask WaitEnd()
     {
-        // Async MoveNext: 1108 bytes, 62 blocks, 28 conditional branches.
-        // Generated implementations: 2, 1120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1060 bytes, 59 blocks, 25 conditional branches.
+        // Generated implementations: 2, 1072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

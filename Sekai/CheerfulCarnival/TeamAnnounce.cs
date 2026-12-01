@@ -90,7 +90,7 @@ class TeamAnnounce
 
     private UniTask GetAnnouncesAsync(CancellationToken token)
     {
-        // Async MoveNext: 2976 bytes, 177 blocks, 74 conditional branches.
+        // Async MoveNext: 2908 bytes, 170 blocks, 68 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -106,11 +106,11 @@ class TeamAnnounce
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 4, 3112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3044 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -198,11 +198,10 @@ class TeamAnnounce
         // fcmp s0, #0.0
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B50;
-        // cmp w8, #0
         CheerfulCarnival.TeamAnnounce.UpdateVisible(/* … */);
         if (x0 == 0) goto B50;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (w8 == 0) goto B28;
+        if (w9 == 0) goto B56;
         CP.Realtime.Room.IsValid(/* … */);
         if (w0 == 0) goto B29;
 
@@ -217,16 +216,17 @@ class TeamAnnounce
         if (ArmCondition.NE) goto B50;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B50;
-        if (w8 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B50;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
 
-    B26:
+    B55:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -242,7 +242,7 @@ class TeamAnnounce
         CallConstructor<System.Action>(/* … */);
         goto B49;
 
-    B28:
+    B56:
         UnresolvedCall();
         CP.Realtime.Room.IsValid(/* … */);
         if (w0 != 0) goto B16;
@@ -255,10 +255,10 @@ class TeamAnnounce
         UnresolvedCall();
         if (x0 == 0) goto B50;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
 
-    B33:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -298,10 +298,10 @@ class TeamAnnounce
         UnresolvedCall();
         if (x0 == 0) goto B50;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
 
-    B47:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -324,7 +324,7 @@ class TeamAnnounce
     private void OnReceiveAnnounce(CarnivalAnnoucePayload payload)
     {
         UnresolvedCall();
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -345,16 +345,17 @@ class TeamAnnounce
         if (ArmCondition.NE) goto B12;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B12;
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B12;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B10:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -362,7 +363,7 @@ class TeamAnnounce
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B11:
+    B16:
         return;
 
     B12:
@@ -497,22 +498,24 @@ class TeamAnnounce
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B60;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B79;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B81;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B79:
         UnresolvedCall();
-        goto B19;
+        CallIndirect(x9);
+        if (x0 != 0) goto B20;
+        goto B40;
 
-    B18:
-
-    B19:
-        CallIndirect(x8);
+    B81:
+        CallIndirect(x9);
         if (x0 == 0) goto B40;
+
+    B20:
 
     B21:
         if (x9 == 0) goto B25;
@@ -582,7 +585,7 @@ class TeamAnnounce
     B49:
         if (x21 != 0) goto B66;
         UnresolvedCall();
-        if (w8 != 0) goto B52;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
     B52:
@@ -661,7 +664,7 @@ class TeamAnnounce
 
     public void UpdateVisible(bool isVisible)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

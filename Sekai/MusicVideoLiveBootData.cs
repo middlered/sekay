@@ -5,7 +5,7 @@ class MusicVideoLiveBootData
 {
     public MusicVideoLiveBootData(int musicId, int vocalId, MasterEpisodeMusicVideoCostume episodeMaster, MusicVideoFromEnter fromEnter)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15,7 +15,7 @@ class MusicVideoLiveBootData
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B16:
         CallConstructor<LiveBootDataBase>(/* … */);
         LiveSettingData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B12;
@@ -24,18 +24,18 @@ class MusicVideoLiveBootData
         MasterDataManager.GetEpisodeMusicVideoCostumeCharacter3DIdList(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x20 == 0) goto B12;
         // cmp w8, #1
         if (x22 == 0) goto B10;
         if (ArmCondition.LT) goto B9;
 
-    B8:
+    B20:
         MasterDataManager.GetCharacter3D(/* … */);
         UnresolvedCall();
         CallConstructor<LiveCharacterModelData>(/* … */);
         UnresolvedCall();
-        // cmp x28, x8
-        if (ArmCondition.LT) goto B8;
+        // cmp x27, x8
+        if (ArmCondition.LT) goto B20;
 
     B9:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
@@ -55,7 +55,7 @@ class MusicVideoLiveBootData
 
     public MusicVideoLiveBootData(int musicId, int vocalId, int[] characterIds, MusicVideoFromEnter fromEnter)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -65,7 +65,7 @@ class MusicVideoLiveBootData
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
+    B19:
         CallConstructor<LiveBootDataBase>(/* … */);
         LiveSettingData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B15;
@@ -78,13 +78,13 @@ class MusicVideoLiveBootData
         if (x21 == 0) goto B13;
         if (ArmCondition.LT) goto B12;
 
-    B8:
+    B22:
         MasterDataManager.GetCharacter3D(/* … */);
         UnresolvedCall();
         CallConstructor<LiveCharacterModelData>(/* … */);
         UnresolvedCall();
-        // cmp x25, x8
-        if (ArmCondition.LT) goto B8;
+        // cmp x26, x8
+        if (ArmCondition.LT) goto B22;
         goto B11;
 
     B10:
@@ -112,7 +112,7 @@ class MusicVideoLiveBootData
 
     public MusicVideoLiveBootData(int musicId, string difficulty, int vocalId, bool isOriginalMember = false, bool is6MemberMv = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B58;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -126,138 +126,197 @@ class MusicVideoLiveBootData
         UnresolvedCall();
         UnresolvedCall();
 
-    B58:
+    B61:
         CallConstructor<LiveBootDataBase>(/* … */);
         LiveSettingData.LoadFromStorage(/* … */);
-        if (x0 == 0) goto B56;
+        if (x0 == 0) goto B106;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         MVOnlyDeckCacheData.LoadFromStorage(/* … */);
-        if (x0 == 0) goto B56;
-        if (x22 == 0) goto B23;
+        if (x0 == 0) goto B106;
+        if (x23 == 0) goto B72;
+        if ((w24 & (1UL << 0)) == 0) goto B92;
+        goto B66;
+
+    B65:
+        // cmp w19, #6
+        if (ArmCondition.EQ) goto B55;
+
+    B66:
+        // cmp w19, #5
+        if (ArmCondition.NE) goto B6;
+        if (w28 == 0) goto B55;
 
     B6:
-        if (x8 == 0) goto B56;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B57;
-        if (x9 == 0) goto B56;
-        // cmp w25, w10
-        if (ArmCondition.HS) goto B57;
-        if (x22 == 0) goto B56;
-        if (w8 == 0) goto B20;
+        if (x8 == 0) goto B106;
+        // cmp w19, w9
+        if (ArmCondition.HS) goto B56;
+        if (x9 == 0) goto B106;
+        // cmp w19, w9
+        if (ArmCondition.HS) goto B56;
+        if (x8 == 0) goto B106;
+        if (w8 == 0) goto B65;
         UnresolvedCall();
-        if ((w28 & (1UL << 0)) == 0) goto B14;
         UnresolvedCall();
         CallConstructor<LiveModelData>(/* … */);
-        goto B19;
-
-    B14:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B56;
-        MasterDataManager.GetMasterGameCharacter(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B56;
-        MasterDataManager.GetMasterCard(/* … */);
-        MVOnlyDeckCacheData.GetMVOnlyDeckFixCostumeUnitType(/* … */);
-        if (x19 == 0) goto B56;
         UnresolvedCall();
-        CallConstructor<LiveCharacterModelData>(/* … */);
-        if (x19 == 0) goto B56;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
+        UnresolvedCall();
+        CallConstructor<LiveDeckData>(/* … */);
+        UnresolvedCall();
+        goto B65;
+
+    B72:
+        if ((w28 & (1UL << 0)) == 0) goto B107;
+        if (x8 == 0) goto B106;
+        if (w9 == 0) goto B56;
+        if (x10 == 0) goto B106;
+        if (w10 == 0) goto B56;
+        if (x11 == 0) goto B106;
+        if (w11 != 0) goto B106;
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B56;
+        // cmp w10, #1
+        if (ArmCondition.EQ) goto B56;
+        if (x11 == 0) goto B106;
+        if (w11 != 0) goto B106;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B56;
+        // cmp w10, #3
+        if (ArmCondition.LO) goto B56;
+        if (x11 == 0) goto B106;
+        if (w11 != 0) goto B106;
+        // cmp w9, #3
+        if (ArmCondition.EQ) goto B56;
+        // cmp w10, #3
+        if (ArmCondition.EQ) goto B56;
+        if (x11 == 0) goto B106;
+        if (w11 != 0) goto B106;
+        // cmp w9, #4
+        if (ArmCondition.EQ) goto B56;
+        // cmp w10, #5
+        if (ArmCondition.LO) goto B56;
+        if (x11 == 0) goto B106;
+        if (w11 != 0) goto B106;
+        // cmp w9, #5
+        if (ArmCondition.EQ) goto B56;
+        // cmp w10, #5
+        if (ArmCondition.EQ) goto B56;
+        if (x8 != 0) goto B54;
+        goto B106;
+
+    B92:
+        goto B95;
+
+    B93:
         UnresolvedCall();
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
         CallConstructor<LiveModelData>(/* … */);
-
-    B19:
         UnresolvedCall();
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
         CallConstructor<LiveDeckData>(/* … */);
         UnresolvedCall();
 
-    B20:
-        // cmp w25, #4
-        if (ArmCondition.HI) goto B55;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        goto B55;
+    B94:
+        // cmp w23, #0xa
+        if (ArmCondition.EQ) goto B55;
 
-    B23:
-        if (x8 == 0) goto B56;
-        if (w9 == 0) goto B57;
-        if (x10 == 0) goto B56;
-        if (w10 == 0) goto B57;
-        if (x10 == 0) goto B56;
-        if (w10 != 0) goto B56;
+    B95:
+        // cmp w23, #9
+        if (ArmCondition.NE) goto B97;
+        if (w28 == 0) goto B55;
+
+    B97:
+        if (x8 == 0) goto B106;
+        // cmp w10, w9
+        if (ArmCondition.HS) goto B56;
+        if (x9 == 0) goto B106;
+        // cmp w10, w11
+        if (ArmCondition.HS) goto B56;
+        if (x21 == 0) goto B106;
+        if (w8 == 0) goto B94;
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B106;
+        MasterDataManager.GetMasterGameCharacter(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B106;
+        MasterDataManager.GetMasterCard(/* … */);
+        MVOnlyDeckCacheData.GetMVOnlyDeckFixCostumeUnitType(/* … */);
+        if (x19 == 0) goto B106;
+        UnresolvedCall();
+        CallConstructor<LiveCharacterModelData>(/* … */);
+        if (x26 != 0) goto B93;
+
+    B106:
+        UnresolvedCall();
+
+    B107:
+        if (x8 == 0) goto B106;
+        if (w9 == 0) goto B56;
+        if (x10 == 0) goto B106;
+        if (w10 == 0) goto B56;
+        if (x11 == 0) goto B106;
+        if (w11 != 0) goto B106;
         // cmp w9, #1
-        if (ArmCondition.EQ) goto B57;
-        if (x10 == 0) goto B56;
-        // tst w10, #0xfffffffe
-        if (ArmCondition.EQ) goto B57;
-        if (x10 == 0) goto B56;
-        if (w10 != 0) goto B56;
-        // cmp w9, #2
-        if (ArmCondition.EQ) goto B57;
-        if (x10 == 0) goto B56;
-        // cmp w10, #3
-        if (ArmCondition.LO) goto B57;
-        if (x10 == 0) goto B56;
-        if (w10 != 0) goto B56;
+        if (ArmCondition.EQ) goto B56;
+        // cmp w10, #1
+        if (ArmCondition.EQ) goto B56;
+        if (x11 == 0) goto B106;
+        if (w11 != 0) goto B106;
         // cmp w9, #3
-        if (ArmCondition.EQ) goto B57;
-        if (x10 == 0) goto B56;
-        // tst w10, #0xfffffffc
-        if (ArmCondition.EQ) goto B57;
-        if (x10 == 0) goto B56;
-        if (w10 != 0) goto B56;
-        // cmp w9, #4
-        if (ArmCondition.EQ) goto B57;
-        if (x10 == 0) goto B56;
-        // cmp w10, #5
-        if (ArmCondition.LO) goto B57;
-        if (x10 == 0) goto B56;
-        if (w10 != 0) goto B56;
-        if (w27 == 0) goto B55;
+        if (ArmCondition.LO) goto B56;
+        // cmp w10, #3
+        if (ArmCondition.LO) goto B56;
+        if (x11 == 0) goto B106;
+        if (w11 != 0) goto B106;
+        // cmp w9, #3
+        if (ArmCondition.EQ) goto B56;
+        // cmp w10, #3
+        if (ArmCondition.EQ) goto B56;
+        if (x11 == 0) goto B106;
+        if (w11 != 0) goto B106;
         // cmp w9, #5
-        if (ArmCondition.EQ) goto B57;
-        if (x9 == 0) goto B56;
-        // cmp w9, #6
-        if (ArmCondition.LO) goto B57;
-        if (x8 == 0) goto B56;
-        if (w8 != 0) goto B56;
+        if (ArmCondition.LO) goto B56;
+        // cmp w10, #5
+        if (ArmCondition.LO) goto B56;
+        if (x8 == 0) goto B106;
+
+    B54:
+        if (w8 != 0) goto B106;
 
     B55:
         return Result();
 
     B56:
         UnresolvedCall();
-
-    B57:
-        UnresolvedCall();
     }
 
     public MusicVideoLiveBootData(int musicId, string difficulty, int vocalId, int deckId, int[] formationIndexes, MusicVideoFromEnter fromEnter, bool isOriginalMember = false, bool is6MemberMv = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B10:
+    B14:
         CallConstructor<LiveBootDataBase>(/* … */);
         LiveSettingData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B8;
         if (x0 == 0) goto B8;
         LiveDeckData.AttachFormationInfo(/* … */);
-        if (w20 == 0) goto B6;
+        if (w20 == 0) goto B16;
         UnresolvedCall();
         CallConstructor<LiveModelData>(/* … */);
-        goto B11;
+        goto B17;
 
-    B6:
+    B16:
         UnresolvedCall();
         CallConstructor<LiveModelData>(/* … */);
 
-    B11:
+    B17:
         TailCall(Unresolved);
 
     B8:

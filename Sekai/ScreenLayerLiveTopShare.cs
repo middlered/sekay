@@ -112,10 +112,10 @@ class ScreenLayerLiveTopShare
 
     protected override void OnScreenStart()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -130,7 +130,7 @@ class ScreenLayerLiveTopShare
 
     private UniTask SlideIn()
     {
-        // Async MoveNext: 1248 bytes, 78 blocks, 32 conditional branches.
+        // Async MoveNext: 1192 bytes, 75 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOAnchorPosX x1
         // Async call: DG.Tweening.TweenSettingsExtensions.SetEase<object> x1
@@ -138,11 +138,11 @@ class ScreenLayerLiveTopShare
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.GameObject.get_activeSelf x1
-        // Generated implementations: 3, 1268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1212 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

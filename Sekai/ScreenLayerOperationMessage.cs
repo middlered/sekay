@@ -28,28 +28,28 @@ class ScreenLayerOperationMessage
 
     private void LoadCache()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B14;
 
-    B2:
-        if (x20 != 0) goto B6;
+    B12:
+        if (x0 != 0) goto B15;
         goto B10;
 
-    B4:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B12;
 
-    B5:
+    B14:
         UnresolvedCall();
-        if (x20 == 0) goto B10;
+        if (x21 == 0) goto B10;
 
-    B6:
+    B15:
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
         return;
@@ -114,25 +114,25 @@ class ScreenLayerOperationMessage
 
     private void SaveCache()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B11;
 
-    B2:
-        if (x20 == 0) goto B6;
+    B8:
+        if (x0 == 0) goto B6;
 
-    B3:
+    B9:
         TailCall(Sekai.UserDataManager.AddTemporaryCache);
 
-    B4:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B8;
 
-    B5:
+    B11:
         UnresolvedCall();
-        if (x20 != 0) goto B3;
+        if (x21 != 0) goto B9;
 
     B6:
         UnresolvedCall();
@@ -151,11 +151,13 @@ class ScreenLayerOperationMessage
         if (ArmCondition.LE) goto B6;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
-        TailCall(Unresolved);
+        if (x20 != 0) goto B7;
+        goto B8;
 
     B6:
         if (x20 == 0) goto B8;
+
+    B7:
         TailCall(Unresolved);
 
     B8:
@@ -249,7 +251,7 @@ class ScreenLayerOperationMessage
 
     private IEnumerator ShowTimer(float time)
     {
-        // Generated implementations: 6, 316 bytes total.
+        // Generated implementations: 6, 304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -262,19 +264,19 @@ class ScreenLayerOperationMessage
 
     public bool get_IsActive()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_Message()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

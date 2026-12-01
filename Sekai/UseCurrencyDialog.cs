@@ -32,31 +32,32 @@ class UseCurrencyDialog
 
     protected override void OnClickOK()
     {
-        if (w8 == 0) goto B12;
-        if (x8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
+        if (x8 == 0) goto B20;
         if (x9 == 0) goto B13;
         // cmp w10, w9
-        if (ArmCondition.EQ) goto B11;
-        if (x21 != 0) goto B6;
+        if (ArmCondition.EQ) goto B19;
+        if (x19 != 0) goto B6;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B13;
 
     B6:
         if (x9 == 0) goto B13;
-        if (x21 == 0) goto B13;
+        if (x19 == 0) goto B13;
         ApplicationLocalSettings.SetPriorityPaidJewelGacha(/* … */);
-        if (x21 != 0) goto B10;
+        if (x0 != 0) goto B10;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         UnresolvedCall();
 
     B10:
         ApplicationLocalSettings.SaveToStorage(/* … */);
 
-    B11:
+    B19:
         TailCall(Sekai.Common2ButtonDialog.OnClickOK);
 
-    B12:
+    B20:
         TailCall(Sekai.Common2ButtonDialog.OnClickOK);
 
     B13:
@@ -117,29 +118,30 @@ class UseCurrencyDialog
 
     B6:
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
         if (x0 == 0) goto B18;
         UIPartsBalloon.set_Enable(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B11:
+    B22:
         WordingManager.Get(/* … */);
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
     B13:
         TimeUtility.TimestampToDateTime(/* … */);
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B15:
+    B23:
         System.DateTime.ToString(/* … */);
         System.String.Format(/* … */);
         if (x19 == 0) goto B18;
         UIPartsBalloon.set_MessageText(/* … */);
 
-    B17:
+    B24:
         return;
 
     B18:
@@ -148,7 +150,7 @@ class UseCurrencyDialog
 
     public void Setup(MasterGacha masterGacha, MasterGachaBehavior masterBehavior)
     {
-        // Generated implementations: 3, 120 bytes total.
+        // Generated implementations: 3, 116 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -181,20 +183,20 @@ class UseCurrencyDialog
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B92;
         UnresolvedCall();
 
-    B6:
-        if (x23 != 0) goto B10;
-        if (w9 != 0) goto B9;
+    B92:
+        if (x1 != 0) goto B94;
+        if (w9 != 0) goto B93;
         UnresolvedCall();
 
-    B9:
+    B93:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B94:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -207,24 +209,24 @@ class UseCurrencyDialog
         if (x0 == 0) goto B91;
         _ = ChargedCurrency.Total;
         UnresolvedCall();
-        if (w8 == 0) goto B19;
-        if (x25 != 0) goto B23;
-        goto B20;
+        if (w8 == 0) goto B97;
+        if (x24 != 0) goto B100;
+        goto B98;
 
-    B19:
+    B97:
         UnresolvedCall();
-        if (x25 != 0) goto B23;
+        if (x24 != 0) goto B100;
 
-    B20:
-        if (w9 != 0) goto B22;
+    B98:
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B22:
+    B9:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B23:
+    B100:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B91;
@@ -232,25 +234,27 @@ class UseCurrencyDialog
         if (w0 == 0) goto B33;
         _ = MasterGacha.ExistAnyGachaBonus;
         if (w0 == 0) goto B33;
-        if (x8 == 0) goto B34;
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if (x8 == 0) goto B104;
+        if ((w8 & (1UL << 0)) != 0) goto B102;
         UnresolvedCall();
 
-    B29:
+    B102:
         UnresolvedCall();
-        if (w8 == 0) goto B62;
-        if ((w9 & (1UL << 0)) != 0) goto B63;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B62;
+        if ((w9 & (1UL << 0)) != 0) goto B107;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B64;
-        goto B65;
+        goto B108;
 
     B33:
 
-    B34:
+    B104:
         UseCurrencyDialog.SetupPaidOption(/* … */);
-        if (w8 == 0) goto B38;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B38;
         if (x8 == 0) goto B91;
-        if (w8 == 0) goto B38;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B38;
         if (x1 != 0) goto B39;
 
     B38:
@@ -261,7 +265,8 @@ class UseCurrencyDialog
         if (w0 == 0) goto B48;
         GachaUtility.ExistExecuteLimit(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B48;
-        if (w8 == 0) goto B48;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B48;
         GachaUtility.GetLowerCostThen(/* … */);
         if (x0 == 0) goto B91;
 
@@ -298,6 +303,9 @@ class UseCurrencyDialog
         if (x8 != 0) goto B50;
         goto B91;
 
+    B62:
+        goto B66;
+
     B57:
         if (x8 == 0) goto B84;
         if ((w8 & (1UL << 0)) != 0) goto B85;
@@ -311,13 +319,10 @@ class UseCurrencyDialog
         if ((w8 & (1UL << 0)) == 0) goto B87;
         goto B88;
 
-    B62:
-        goto B66;
+    B107:
 
-    B63:
+    B108:
         if ((w9 & (1UL << 0)) != 0) goto B65;
-
-    B64:
         UnresolvedCall();
 
     B65:
@@ -326,12 +331,12 @@ class UseCurrencyDialog
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B66:
-        if ((w9 & (1UL << 0)) != 0) goto B69;
+        if ((w9 & (1UL << 0)) != 0) goto B109;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B70;
         goto B71;
 
-    B69:
+    B109:
         if ((w9 & (1UL << 0)) != 0) goto B71;
 
     B70:
@@ -340,14 +345,14 @@ class UseCurrencyDialog
     B71:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B73;
+        if ((w8 & (1UL << 0)) != 0) goto B110;
         UnresolvedCall();
 
-    B73:
+    B110:
         UnresolvedCall();
-        // cmp w23, w25
-        if (ArmCondition.LT) goto B34;
-        if (w9 == 0) goto B34;
+        // cmp w26, w22
+        if (ArmCondition.LT) goto B104;
+        if ((w9 & (1UL << 0)) == 0) goto B104;
         if (x8 == 0) goto B91;
         if ((w9 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
@@ -362,14 +367,13 @@ class UseCurrencyDialog
     B81:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B83;
+        if ((w8 & (1UL << 0)) != 0) goto B112;
         UnresolvedCall();
 
-    B83:
+    B112:
         UnresolvedCall();
-        // cmp w28, w23
-        // ccmp w8, #0, #4, ge
-        goto B34;
+        // cmp w28, w22
+        goto B104;
 
     B84:
         UnresolvedCall();
@@ -417,9 +421,8 @@ class UseCurrencyDialog
         if (x0 == 0) goto B23;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B23;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         // cmp w20, #0xf
         if (ArmCondition.NE) goto B16;
         if (x0 == 0) goto B23;
@@ -466,13 +469,14 @@ class UseCurrencyDialog
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B15;
         UnresolvedCall();
-        if (w8 == 0) goto B12;
-        if (x22 != 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
+        if (x0 != 0) goto B20;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         UnresolvedCall();
         if (x22 == 0) goto B15;
 
-    B7:
+    B20:
         ApplicationLocalSettings.IsPriorityPaidJewelGacha(/* … */);
         if (x21 == 0) goto B15;
         UIPartsCheckBox.set_Check(/* … */);
@@ -498,12 +502,12 @@ class UseCurrencyDialog
 
     B2:
         if (x19 == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B6;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B7;
         goto B8;
 
-    B6:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B8;
 
     B7:
@@ -536,19 +540,19 @@ class UseCurrencyDialog
 
     B17:
         // cmp w8, w9
-        if (ArmCondition.NE) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if (ArmCondition.NE) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B21:
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+    B41:
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B24:
+    B42:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -560,7 +564,7 @@ class UseCurrencyDialog
         // cmp w8, #1
         goto B30;
 
-    B27:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -579,22 +583,22 @@ class UseCurrencyDialog
         GachaUtility.GetResourceIconName(/* … */);
         _ = MasterGachaBehavior.CostResourceType;
         // cmp w0, #6
-        if (ArmCondition.EQ) goto B36;
+        if (ArmCondition.EQ) goto B46;
         // cmp w0, #0xf
-        if (ArmCondition.EQ) goto B37;
+        if (ArmCondition.EQ) goto B45;
         // cmp w0, #7
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B44;
         UseCurrencyDialog.SetupTextCasePaidJewel(/* … */);
 
-    B35:
+    B44:
         return;
 
-    B36:
-        UseCurrencyDialog.SetupTextCaseJewel(/* … */);
-        return;
-
-    B37:
+    B45:
         UseCurrencyDialog.SetupTextCaseTicket(/* … */);
+        return;
+
+    B46:
+        UseCurrencyDialog.SetupTextCaseJewel(/* … */);
         return;
     }
 
@@ -620,29 +624,27 @@ class UseCurrencyDialog
 
     B4:
         WordingManager.Get(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B6:
+    B36:
         UnresolvedCall();
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         if (x22 == 0) goto B33;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B10:
+    B37:
         System.Math.Min(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B14;
-        goto B33;
+        goto B39;
 
     B12:
         if (x22 == 0) goto B33;
+
+    B39:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B33;
-
-    B14:
         if (x8 == 0) goto B33;
         if (x8 == 0) goto B33;
         UnresolvedCall();
@@ -725,29 +727,27 @@ class UseCurrencyDialog
 
     B4:
         WordingManager.Get(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B6:
+    B36:
         UnresolvedCall();
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         if (x22 == 0) goto B33;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B10:
+    B37:
         System.Math.Min(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B14;
-        goto B33;
+        goto B39;
 
     B12:
         if (x22 == 0) goto B33;
+
+    B39:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B33;
-
-    B14:
         if (x8 == 0) goto B33;
         if (x8 == 0) goto B33;
         UnresolvedCall();
@@ -890,15 +890,16 @@ class UseCurrencyDialog
 
     public MasterGachaBehavior get_CurrentGachaBehavor()
     {
-        if (x0 == 0) goto B4;
-        if (x9 == 0) goto B5;
-        if (w9 == 0) goto B4;
+        if (x0 == 0) goto B8;
+        if (x9 == 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
+
+    B8:
+
+    B9:
         return Result();
 
-    B4:
-        return Result();
-
-    B5:
+    B10:
         UnresolvedCall();
     }
 
@@ -919,10 +920,10 @@ class UseCurrencyDialog
 
     protected ApplicationLocalSettings get_LocalSettings()
     {
-        if (x19 == 0) goto B2;
+        if (x0 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         UnresolvedCall();
         return Result();

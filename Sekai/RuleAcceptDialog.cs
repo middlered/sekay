@@ -25,18 +25,18 @@ class RuleAcceptDialog
         return Result();
 
     B6:
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B14;
         if (w19 != 0) goto B12;
         return Result();
 
     B9:
         return Result();
 
+    B14:
+        return Result();
+
     B10:
         goto B13;
-
-    B11:
-        return Result();
 
     B12:
 

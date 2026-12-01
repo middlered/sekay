@@ -79,7 +79,7 @@ class EasyColorController
     B14:
         if (w8 == 0) goto B19;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B20;
+        if (w0 == 0) goto B104;
 
     B16:
         if (w8 != 0) goto B18;
@@ -93,29 +93,32 @@ class EasyColorController
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B16;
 
-    B20:
-        if (w8 == 0) goto B25;
+    B104:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B105;
         if (x8 == 0) goto B62;
         if (x8 == 0) goto B62;
         if (x9 == 0) goto B62;
 
-    B25:
-        if (w8 == 0) goto B30;
+    B105:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B106;
         if (x8 == 0) goto B62;
         if (x8 == 0) goto B62;
         if (x9 == 0) goto B62;
 
-    B30:
-        if (w8 == 0) goto B63;
+    B106:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B107;
         if (x8 == 0) goto B62;
 
     B33:
         if (x8 == 0) goto B62;
         // cmp w20, w8
-        if (ArmCondition.GE) goto B63;
+        if (ArmCondition.GE) goto B107;
         if (x0 == 0) goto B62;
         // cmp w8, w20
-        if (ArmCondition.LE) goto B63;
+        if (ArmCondition.LE) goto B107;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B62;
         if (x0 == 0) goto B62;
@@ -156,26 +159,28 @@ class EasyColorController
     B62:
         UnresolvedCall();
 
-    B63:
-        if (w8 == 0) goto B68;
+    B107:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B108;
         if (x8 == 0) goto B62;
         if (x8 == 0) goto B62;
         if (x9 == 0) goto B62;
 
-    B68:
-        if (w8 == 0) goto B85;
+    B108:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B110;
         if (x0 == 0) goto B62;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B71:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B84;
-        if ((w9 & (1UL << 0)) != 0) goto B75;
+        if ((w9 & (1UL << 0)) != 0) goto B109;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B76;
         goto B77;
 
-    B75:
+    B109:
         if ((w9 & (1UL << 0)) != 0) goto B77;
 
     B76:
@@ -198,8 +203,8 @@ class EasyColorController
     B84:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B85:
-        if (w8 == 0) goto B90;
+    B110:
+        if ((w8 & (1UL << 0)) == 0) goto B90;
         if (x8 == 0) goto B62;
         if (x8 == 0) goto B62;
         if (x0 == 0) goto B62;
@@ -233,7 +238,7 @@ class EasyColorController
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B85;
+        if (x20 == 0) goto B110;
         UnresolvedCall();
 
     B103:
@@ -275,8 +280,8 @@ class EasyColorController
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B142;
-        if (x20 == 0) goto B142;
+        if (x8 == 0) goto B193;
+        if (x20 == 0) goto B193;
         UnresolvedCall();
         if (w0 == 0) goto B9;
         // cmp w2, #1
@@ -286,54 +291,54 @@ class EasyColorController
     B7:
         // cmp w8, #1
         if (ArmCondition.GE) goto B10;
-        goto B14;
+        goto B169;
 
     B9:
         // cmp w8, #1
-        if (ArmCondition.LT) goto B14;
+        if (ArmCondition.LT) goto B169;
 
     B10:
 
     B11:
-        if (x8 == 0) goto B142;
+        if (x8 == 0) goto B193;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B142;
+        if (x20 == 0) goto B193;
         UnresolvedCall();
         // cmp w22, w8
         if (ArmCondition.LT) goto B11;
 
-    B14:
-        if (w8 == 0) goto B20;
+    B169:
+        if (w9 == 0) goto B173;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B21;
 
-    B16:
-        if (w8 == 0) goto B24;
+    B171:
+        if (w9 == 0) goto B175;
 
-    B17:
+    B172:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B25;
 
     B18:
         if (x20 != 0) goto B28;
-        goto B142;
+        goto B193;
 
-    B20:
+    B173:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B171;
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B174;
         UnresolvedCall();
 
-    B23:
+    B174:
         UnityEngine.Object.FindObjectOfType<object>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B172;
 
-    B24:
+    B175:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B18;
@@ -345,7 +350,7 @@ class EasyColorController
     B27:
         UnityEngine.Object.FindObjectOfType<object>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B142;
+        if (x20 == 0) goto B193;
 
     B28:
         UnresolvedCall();
@@ -367,8 +372,8 @@ class EasyColorController
 
     B35:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B42;
-        goto B142;
+        if (x0 != 0) goto B176;
+        goto B193;
 
     B37:
         UnresolvedCall();
@@ -388,24 +393,24 @@ class EasyColorController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B142;
+        if (x0 == 0) goto B193;
 
-    B42:
-        if (x9 == 0) goto B46;
+    B176:
+        if (x9 == 0) goto B177;
 
     B44:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B47;
         if (ArmCondition.NE) goto B44;
 
-    B46:
+    B177:
         UnresolvedCall();
-        goto B48;
+        goto B178;
 
     B47:
 
-    B48:
-        CallIndirect(x8);
+    B178:
+        CallIndirect(x9);
 
     B49:
         if (x20 == 0) goto B143;
@@ -467,9 +472,9 @@ class EasyColorController
 
     B74:
         if (x20 != 0) goto B150;
-        // cmp w22, #9
+        // cmp w28, #9
         if (ArmCondition.EQ) goto B77;
-        if (w22 != 0) goto B141;
+        if (w28 != 0) goto B141;
 
     B77:
         if (w8 == 0) goto B81;
@@ -478,7 +483,7 @@ class EasyColorController
 
     B79:
         if (x20 != 0) goto B85;
-        goto B142;
+        goto B193;
 
     B81:
         UnresolvedCall();
@@ -492,62 +497,71 @@ class EasyColorController
     B84:
         UnityEngine.Object.FindObjectOfType<object>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B142;
+        if (x20 == 0) goto B193;
 
     B85:
         UnresolvedCall();
-        if (w0 == 0) goto B92;
+        if (w0 == 0) goto B187;
         // cmp w2, #1
         if (ArmCondition.LT) goto B88;
         System.Array.Clear(/* … */);
 
     B88:
-        if (w8 == 0) goto B93;
+        if (w8 == 0) goto B188;
 
-    B89:
+    B182:
         UnityEngine.Object.FindObjectsOfType<object>(/* … */);
-        if (w8 == 0) goto B94;
-        if (x21 != 0) goto B98;
-        goto B95;
+        if (w8 == 0) goto B189;
 
-    B92:
-        if (w8 != 0) goto B89;
+    B183:
+        if (x1 == 0) goto B190;
 
-    B93:
-        UnresolvedCall();
-        goto B89;
-
-    B94:
-        UnresolvedCall();
-        if (x21 != 0) goto B98;
-
-    B95:
-        if (w9 != 0) goto B97;
-        UnresolvedCall();
-
-    B97:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B98:
+    B184:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B142;
-        if (x9 == 0) goto B103;
+        if (x0 == 0) goto B193;
+
+    B185:
+        if (x9 == 0) goto B186;
 
     B101:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B104;
         if (ArmCondition.NE) goto B101;
 
-    B103:
+    B186:
         UnresolvedCall();
-        goto B105;
+        goto B194;
+
+    B187:
+        if (w8 != 0) goto B182;
+
+    B188:
+        UnresolvedCall();
+        UnityEngine.Object.FindObjectsOfType<object>(/* … */);
+        if (w8 != 0) goto B183;
+
+    B189:
+        UnresolvedCall();
+        if (x1 != 0) goto B184;
+
+    B190:
+        if (w9 != 0) goto B192;
+        UnresolvedCall();
+
+    B192:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B185;
+
+    B193:
+        UnresolvedCall();
 
     B104:
 
-    B105:
-        CallIndirect(x8);
+    B194:
+        CallIndirect(x9);
 
     B106:
         if (x20 == 0) goto B146;
@@ -635,9 +649,6 @@ class EasyColorController
     B141:
         return;
 
-    B142:
-        UnresolvedCall();
-
     B143:
         UnresolvedCall();
         goto B149;
@@ -711,14 +722,13 @@ class EasyColorController
 
     private void Update()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B1;
+        TailCall(Sekai.Core.Streaming.EasyColorController.ApplyColorData);
 
     B1:
         return;
-
-    B2:
-        if (w8 == 0) goto B1;
-        TailCall(Sekai.Core.Streaming.EasyColorController.ApplyColorData);
     }
 
 }

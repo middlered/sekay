@@ -63,7 +63,7 @@ class MoveSiteUseCannonActionState
         UnresolvedCall();
 
     B22:
-        goto B31;
+        goto B45;
 
     B23:
         if (x8 == 0) goto B36;
@@ -84,7 +84,7 @@ class MoveSiteUseCannonActionState
 
     B30:
 
-    B31:
+    B45:
         TailCall(CP.LogUtility.LogError);
 
     B32:
@@ -119,7 +119,7 @@ class MoveSiteUseCannonActionState
 
     private UniTask<SiteMoveCannon> CreateCannon(Transform transform, CancellationToken token)
     {
-        // Async MoveNext: 1760 bytes, 94 blocks, 34 conditional branches.
+        // Async MoveNext: 1700 bytes, 91 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AssetBundleNames.GetMysekaiSiteMoveObjectAssetBundleName x1
@@ -132,17 +132,17 @@ class MoveSiteUseCannonActionState
         // Async call: UnityEngine.Transform.set_localPosition x1
         // Async call: UnityEngine.Transform.set_localRotation x1
         // Async call: UnityEngine.Transform.set_parent x1
-        // Generated implementations: 3, 1868 bytes total.
+        // Generated implementations: 3, 1808 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -161,14 +161,14 @@ class MoveSiteUseCannonActionState
     B2:
         if (x20 == 0) goto B10;
         _ = UnityEngine.Transform.parent;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
 
     B5:
         return Result();
 
-    B6:
+    B13:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
@@ -193,7 +193,7 @@ class MoveSiteUseCannonActionState
 
     private Vector3 GetArrivePosition(MysekaiSiteModel nextSiteModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -202,8 +202,8 @@ class MoveSiteUseCannonActionState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B53;
+    B54:
+        if (x19 == 0) goto B53;
         if (x8 == 0) goto B53;
         if (x8 == 0) goto B53;
         if (w8 == 0) goto B10;
@@ -215,8 +215,8 @@ class MoveSiteUseCannonActionState
         if (x8 == 0) goto B53;
         if (x8 == 0) goto B53;
         // cmp w9, #3
-        if (ArmCondition.NE) goto B14;
-        if (x19 == 0) goto B49;
+        if (ArmCondition.NE) goto B58;
+        if (x0 == 0) goto B49;
         // cmp w11, w10
         if (ArmCondition.LO) goto B16;
         // cmp x10, x9
@@ -233,20 +233,20 @@ class MoveSiteUseCannonActionState
         _ = UnityEngine.Transform.position;
         return Result();
 
-    B14:
-        if (x19 == 0) goto B49;
+    B58:
+        if (x0 == 0) goto B49;
 
     B16:
-        if (x9 == 0) goto B47;
+        if (x9 == 0) goto B59;
 
     B18:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B50;
+        if (ArmCondition.EQ) goto B62;
         if (ArmCondition.NE) goto B18;
 
-    B47:
+    B59:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B51;
         goto B53;
 
@@ -266,19 +266,19 @@ class MoveSiteUseCannonActionState
         UnresolvedCall();
 
     B27:
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B60;
         UnresolvedCall();
 
-    B29:
+    B60:
         CP.LogUtility.LogError(/* … */);
-        if (w8 != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
 
-    B31:
+    B61:
         return Result();
 
-    B50:
-        CallIndirect(x8);
+    B62:
+        CallIndirect(x9);
         if (x0 == 0) goto B53;
 
     B51:
@@ -372,15 +372,13 @@ class MoveSiteUseCannonActionState
 
     private void HideTutorialNavigateIcon()
     {
-        if (w8 == 0) goto B3;
-        if (w8 == 0) goto B4;
-
-    B2:
-        TailCall(Sekai.Mysekai.MysekaiTutorialUtility.HideNavigationIcon);
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+        TailCall(Sekai.Mysekai.MysekaiTutorialUtility.HideNavigationIcon);
 
     B4:
         return;
@@ -388,7 +386,7 @@ class MoveSiteUseCannonActionState
 
     public UniTask OnMoveActionCore(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 7612 bytes, 507 blocks, 152 conditional branches.
+        // Async MoveNext: 7636 bytes, 515 blocks, 161 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x13
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x7
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x7
@@ -429,11 +427,11 @@ class MoveSiteUseCannonActionState
         // Async call: UnityEngine.Random.Range x1
         // Async call: UnityEngine.Transform.get_position x5
         // Async call: UnityEngine.Transform.set_position x1
-        // Generated implementations: 3, 7704 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 7728 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -445,7 +443,7 @@ class MoveSiteUseCannonActionState
 
     public UniTask OnSiteMoveEndAction(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 4192 bytes, 281 blocks, 117 conditional branches.
+        // Async MoveNext: 4044 bytes, 273 blocks, 110 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Sekai.Mysekai.HarvestUtility.ShowHarvestPointSummary x1
@@ -457,11 +455,11 @@ class MoveSiteUseCannonActionState
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x6
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 4204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4056 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -472,7 +470,7 @@ class MoveSiteUseCannonActionState
 
     public UniTask OnSiteMovePreAction(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 3292 bytes, 239 blocks, 103 conditional branches.
+        // Async MoveNext: 3144 bytes, 229 blocks, 93 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.EffectManager.Stop x1
@@ -486,11 +484,11 @@ class MoveSiteUseCannonActionState
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x3
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
-        // Generated implementations: 2, 3304 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3156 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -572,17 +570,15 @@ class MoveSiteUseCannonActionState
 
     private void ShowTutorialNavigateIcon(MysekaiSiteType siteType)
     {
-        if (w8 == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
 
-    B2:
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         TailCall(Sekai.Mysekai.MysekaiTutorialUtility.FileterNavigateIcon);
 
-    B3:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B4:
+    B9:
         return;
     }
 

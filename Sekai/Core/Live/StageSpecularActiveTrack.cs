@@ -43,12 +43,12 @@ class StageSpecularActiveTrack
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
-        goto B13;
+        goto B22;
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B22;
 
     B9:
         if (x20 == 0) goto B21;
@@ -61,13 +61,13 @@ class StageSpecularActiveTrack
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B18;
 
-    B13:
-        if (w8 != 0) goto B15;
+    B22:
+        if (w9 != 0) goto B24;
 
-    B14:
+    B23:
         UnresolvedCall();
 
-    B15:
+    B24:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
 
@@ -77,13 +77,13 @@ class StageSpecularActiveTrack
     B17:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B22;
 
     B18:
         if (x21 == 0) goto B21;
         Core.Live.StageSpecularActiveMixerBehaviour.Initialize(/* … */);
-        if (w8 != 0) goto B15;
-        goto B14;
+        if (w9 != 0) goto B24;
+        goto B23;
 
     B21:
         UnresolvedCall();

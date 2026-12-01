@@ -105,7 +105,7 @@ class MysekaiMaterialWarmupDrawer
 
     public UniTask ExecuteWarmup(Camera cam, CancellationToken ct)
     {
-        // Async MoveNext: 2452 bytes, 135 blocks, 52 conditional branches.
+        // Async MoveNext: 2444 bytes, 136 blocks, 52 conditional branches.
         // Async call: CP.LogUtility.LogError x3
         // Async call: CP.SingletonMonoBehaviour<object>.get_ExistsInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
@@ -117,11 +117,11 @@ class MysekaiMaterialWarmupDrawer
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.OperationCanceledException..ctor x1
         // Async call: UnityEngine.Object.op_Equality x2
-        // Generated implementations: 3, 2472 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2464 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -153,11 +153,12 @@ class MysekaiMaterialWarmupDrawer
 
     private void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B18;
+    B21:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         if (x8 == 0) goto B19;
         // cmp w9, w8
         if (ArmCondition.GE) goto B17;
@@ -171,17 +172,17 @@ class MysekaiMaterialWarmupDrawer
         _ = UnityEngine.Transform.forward;
         if (x0 == 0) goto B19;
         _ = UnityEngine.Camera.nearClipPlane;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
         if (x8 == 0) goto B19;
         // cmp w9, w10
         if (ArmCondition.HS) goto B20;
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B16:
+    B24:
         UnityEngine.Graphics.DrawMesh(/* … */);
         goto B18;
 

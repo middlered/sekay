@@ -63,12 +63,12 @@ class CustomProfileEditParameterSubWindow
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B69:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -146,12 +146,12 @@ class CustomProfileEditParameterSubWindow
     B39:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B52;
-        if ((w9 & (1UL << 0)) != 0) goto B43;
+        if ((w9 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B44;
         goto B45;
 
-    B43:
+    B70:
         if ((w9 & (1UL << 0)) != 0) goto B45;
 
     B44:
@@ -314,12 +314,12 @@ class CustomProfileEditParameterSubWindow
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -351,20 +351,20 @@ class CustomProfileEditParameterSubWindow
 
     B22:
         UnresolvedCall();
-        goto B25;
-        goto B25;
-        goto B25;
+        goto B30;
+        goto B30;
+        goto B30;
 
-    B25:
+    B30:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
 
-    B28:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

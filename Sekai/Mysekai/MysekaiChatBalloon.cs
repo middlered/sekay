@@ -14,15 +14,15 @@ class MysekaiChatBalloon
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
         CallIndirect(x9);
 
-    B4:
+    B7:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B9;
         TailCall(UnityEngine.Object.Destroy);
 
-    B6:
+    B9:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
@@ -61,15 +61,15 @@ class MysekaiChatBalloon
         UnresolvedCall();
 
     B10:
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B36;
         CallIndirect(x9);
 
-    B12:
+    B36:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B14:
+    B38:
         TailCall(UnityEngine.Object.Destroy);
 
     B15:
@@ -100,19 +100,19 @@ class MysekaiChatBalloon
         // fcmp s0, s1
         if (ArmCondition.LE) goto B25;
         if (x0 == 0) goto B35;
-        goto B27;
+        goto B39;
 
     B25:
         if (x0 == 0) goto B35;
 
-    B27:
+    B39:
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
-    B29:
-        if (x20 == 0) goto B35;
+    B41:
+        if (x0 == 0) goto B35;
         UnityEngine.Transform.set_localScale(/* … */);
         Mysekai.MysekaiChatBalloon.UpdatePosition(/* … */);
         if (x0 == 0) goto B35;
@@ -164,15 +164,16 @@ class MysekaiChatBalloon
         UnresolvedCall();
 
     B10:
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B20;
         CallIndirect(x9);
 
-    B12:
+    B20:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
+        if (w9 == 0) goto B22;
+        TailCall(UnityEngine.Object.Destroy);
 
-    B14:
+    B22:
+        UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
     B15:
@@ -201,7 +202,7 @@ class MysekaiChatBalloon
 
     private void UpdatePosition()
     {
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
         if (x0 != 0) goto B4;
         goto B6;
 

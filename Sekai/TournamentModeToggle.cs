@@ -5,12 +5,12 @@ class TournamentModeToggle
 {
     static TournamentModeToggle()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -93,16 +93,16 @@ class TournamentModeToggle
 
     B6:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B14;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
     B9:
         if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // cmp w8, #0
+        return Result();
 
-    B11:
+    B14:
         return Result();
 
     B12:

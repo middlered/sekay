@@ -27,12 +27,12 @@ class SubmitInfoView
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x0 == 0) goto B13;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B16;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
         goto B11;
 
-    B8:
+    B16:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B11;

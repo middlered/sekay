@@ -104,9 +104,15 @@ class EventRankingPageViewModel
     B5:
         if (w8 == 0) goto B12;
 
-    B6:
-        if (x21 != 0) goto B16;
-        goto B13;
+    B19:
+        if (x21 == 0) goto B13;
+
+    B20:
+        System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B18;
+
+    B21:
+        return Result();
 
     B8:
         UnresolvedCall();
@@ -120,25 +126,22 @@ class EventRankingPageViewModel
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B19;
 
     B12:
         UnresolvedCall();
-        if (x21 != 0) goto B16;
+        if (x21 != 0) goto B20;
 
     B13:
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B15:
+    B22:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B16:
         System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B18;
-        return Result();
+        if (x0 != 0) goto B21;
 
     B18:
         UnresolvedCall();
@@ -166,9 +169,15 @@ class EventRankingPageViewModel
     B5:
         if (w8 == 0) goto B12;
 
-    B6:
-        if (x21 != 0) goto B16;
-        goto B13;
+    B19:
+        if (x21 == 0) goto B13;
+
+    B20:
+        System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B18;
+
+    B21:
+        return Result();
 
     B8:
         UnresolvedCall();
@@ -182,25 +191,22 @@ class EventRankingPageViewModel
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B19;
 
     B12:
         UnresolvedCall();
-        if (x21 != 0) goto B16;
+        if (x21 != 0) goto B20;
 
     B13:
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B15:
+    B22:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B16:
         System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B18;
-        return Result();
+        if (x0 != 0) goto B21;
 
     B18:
         UnresolvedCall();
@@ -287,18 +293,16 @@ class EventRankingPageViewModel
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         EventRankingPageViewModel.GetWorldBloomRankingByCharacterId(/* … */);
         if (x0 == 0) goto B9;
-        goto B8;
-
-    B7:
 
     B8:
 
@@ -381,7 +385,6 @@ class EventRankingPageViewModel
         if (x0 == 0) goto B18;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B18;
-        // cmp w8, #0
         return Result();
 
     B7:
@@ -398,10 +401,10 @@ class EventRankingPageViewModel
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B14:
+    B20:
         CP.LogUtility.LogError(/* … */);
         return Result();
 

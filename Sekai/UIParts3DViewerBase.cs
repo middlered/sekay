@@ -45,10 +45,10 @@ class UIParts3DViewerBase
 
     public void HideModelTexture()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -131,7 +131,7 @@ class UIParts3DViewerBase
 
     private void OnDownloadFailed(AssetManager.BundleElement element)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -177,14 +177,14 @@ class UIParts3DViewerBase
         if (w0 != 0) goto B9;
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B13:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B15;
+        if (x21 == 0) goto B15;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -217,12 +217,14 @@ class UIParts3DViewerBase
         if (ArmCondition.GT) goto B16;
         if (x8 == 0) goto B17;
         if (w9 == 0) goto B18;
-        if (w9 == 0) goto B13;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B20;
         if (x0 == 0) goto B17;
         ModelRenderStudioBase.Rotate(/* … */);
 
-    B13:
-        if (w8 == 0) goto B16;
+    B20:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (x0 == 0) goto B17;
         TailCall(Sekai.ModelRenderStudioBase.MoveVertical);
 
@@ -281,11 +283,12 @@ class UIParts3DViewerBase
 
     public void OnPinchScale(PointerGestureData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B10;
+    B12:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
@@ -316,11 +319,12 @@ class UIParts3DViewerBase
 
     public void OnPointerClick()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B8;
+    B10:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B8;
@@ -357,9 +361,9 @@ class UIParts3DViewerBase
         UnityEngine.Transform.SetParent(/* … */);
         if (x0 == 0) goto B19;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B21;
         // cmp x9, x8
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
 
     B8:
         UnresolvedCall();
@@ -389,9 +393,9 @@ class UIParts3DViewerBase
     B16:
         return;
 
-    B17:
-        if (w8 != 0) goto B9;
-        goto B8;
+    B21:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        goto B9;
 
     B19:
         UnresolvedCall();
@@ -415,9 +419,9 @@ class UIParts3DViewerBase
         UnityEngine.Transform.SetParent(/* … */);
         if (x0 == 0) goto B19;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B21;
         // cmp x9, x8
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
 
     B9:
         UnresolvedCall();
@@ -444,9 +448,9 @@ class UIParts3DViewerBase
     B16:
         return;
 
-    B17:
-        if (w8 != 0) goto B10;
-        goto B9;
+    B21:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        goto B10;
 
     B19:
         UnresolvedCall();
@@ -454,10 +458,10 @@ class UIParts3DViewerBase
 
     public void RotateX(float x)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ModelRenderStudioBase.Rotate);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -497,10 +501,10 @@ class UIParts3DViewerBase
 
     public void ShowModelTexture()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -526,12 +530,12 @@ class UIParts3DViewerBase
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -558,21 +562,21 @@ class UIParts3DViewerBase
 
     B16:
         UnresolvedCall();
-        goto B20;
-        goto B20;
-        goto B20;
-        goto B20;
+        goto B25;
+        goto B25;
+        goto B25;
+        goto B25;
 
-    B20:
+    B25:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B23:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -593,18 +597,20 @@ class UIParts3DViewerBase
         // cmp w9, #1
         if (ArmCondition.EQ) goto B23;
         if (w9 == 0) goto B23;
-        goto B13;
+        goto B24;
 
     B9:
         // fcmp s8, #0.0
-        if (ArmCondition.LE) goto B13;
+        if (ArmCondition.LE) goto B24;
         if (x8 == 0) goto B22;
         // fcmp s0, s1
-        if (ArmCondition.PL) goto B13;
+        if (ArmCondition.PL) goto B24;
 
-    B13:
-        if (w8 == 0) goto B15;
-        if (w8 == 0) goto B17;
+    B24:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
 
     B15:
         if (x0 == 0) goto B22;
@@ -739,10 +745,10 @@ class UIParts3DViewerBase
 
     public void set_ShadowColor(Color value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

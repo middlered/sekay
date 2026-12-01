@@ -82,12 +82,12 @@ class FixtureTimelineDataStore
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -169,7 +169,7 @@ class FixtureTimelineDataStore
 
     public bool TryGetNPCFixtureTimelineData(int characterUnitId, out FixtureTimelineData data)
     {
-        // Generated implementations: 2, 248 bytes total.
+        // Generated implementations: 2, 244 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

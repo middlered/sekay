@@ -66,16 +66,15 @@ class ChangeVocalSubWindowDialog
         if (x23 == 0) goto B16;
         UnityEngine.Random.Range(/* … */);
         UnresolvedCall();
-        // cmp w22, w25
         if (ArmCondition.NE) goto B5;
 
     B9:
         if (x21 == 0) goto B16;
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B12:
+    B21:
         UnityEngine.Debug.Log(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         return Result();
@@ -182,7 +181,7 @@ class ChangeVocalSubWindowDialog
     {
         DialogBase.OnFinishOpenAnimation(/* … */);
         CP.SystemUtility.StopCoroutine(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -230,7 +229,7 @@ class ChangeVocalSubWindowDialog
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
     B12:
         return;
@@ -266,7 +265,7 @@ class ChangeVocalSubWindowDialog
 
     public void Setup(int musicId, int vocalId, bool isSelectOnly = false, Action onApplyVocal)
     {
-        // Generated implementations: 3, 116 bytes total.
+        // Generated implementations: 3, 108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -343,7 +342,7 @@ class ChangeVocalSubWindowDialog
 
     B15:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B21;
+        if (x0 != 0) goto B133;
         goto B95;
 
     B17:
@@ -361,23 +360,25 @@ class ChangeVocalSubWindowDialog
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B95;
 
-    B21:
-        if (x9 == 0) goto B25;
+    B133:
+        if (x9 == 0) goto B134;
 
     B23:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B136;
         if (ArmCondition.NE) goto B23;
 
-    B25:
+    B134:
         UnresolvedCall();
-        goto B27;
+        CallIndirect(x9);
+        if (x0 != 0) goto B28;
+        goto B96;
 
-    B26:
-
-    B27:
-        CallIndirect(x8);
+    B136:
+        CallIndirect(x9);
         if (x0 == 0) goto B96;
+
+    B28:
         goto B30;
 
     B29:
@@ -444,24 +445,24 @@ class ChangeVocalSubWindowDialog
         if (x8 == 0) goto B101;
         // cmp w8, #1
         if (ArmCondition.LT) goto B60;
-        if ((w8 & (1UL << 0)) != 0) goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B137;
         UnresolvedCall();
 
-    B55:
+    B137:
         UnresolvedCall();
-        if (w8 == 0) goto B29;
-        if (x8 == 0) goto B102;
-        if ((w9 & (1UL << 0)) != 0) goto B62;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
+        if (x8 == 0) goto B103;
+        if ((w9 & (1UL << 0)) != 0) goto B138;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B63;
         goto B64;
 
     B60:
-        if (x0 == 0) goto B103;
+        if (x0 == 0) goto B102;
         UnresolvedCall();
         goto B29;
 
-    B62:
+    B138:
         if ((w9 & (1UL << 0)) != 0) goto B64;
 
     B63:
@@ -477,7 +478,7 @@ class ChangeVocalSubWindowDialog
         UnresolvedCall();
         // cmp w23, w24
         if (ArmCondition.NE) goto B29;
-        if (w8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
         if (x0 == 0) goto B104;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Insert(/* … */);
         goto B29;
@@ -584,38 +585,38 @@ class ChangeVocalSubWindowDialog
 
     B106:
         UnresolvedCall();
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
-        goto B128;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
 
-    B128:
+    B140:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B132;
+        if (ArmCondition.NE) goto B142;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B71;
         goto B78;
 
-    B132:
+    B142:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

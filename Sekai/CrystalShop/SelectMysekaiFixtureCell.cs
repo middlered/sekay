@@ -166,16 +166,16 @@ class SelectMysekaiFixtureCell
 
     public void SetToggleIsOn(bool isOn)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Toggle.set_isOn);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(ShopBaseItemData.Setting data, int index, bool isSelected, Action onPointerClickAction)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -260,20 +260,22 @@ class SelectMysekaiFixtureCell
         // cmp w21, #1
         UnityEngine.GameObject.SetActive(/* … */);
         if (x19 == 0) goto B24;
-        if (x23 == 0) goto B22;
+        // cmp w21, #1
+        if (x23 == 0) goto B35;
         // cmp w8, #1
+        if (x26 == 0) goto B36;
         if (ArmCondition.LT) goto B23;
-        goto B11;
+        goto B31;
 
     B9:
         UnityEngine.GameObject.SetActive(/* … */);
 
-    B10:
-        // cmp w24, w8
+    B30:
+        // cmp w27, w8
         if (ArmCondition.GE) goto B23;
 
-    B11:
-        // cmp w24, w8
+    B31:
+        // cmp w27, w8
         if (ArmCondition.GE) goto B23;
         if (x20 == 0) goto B24;
         _ = UnityEngine.Component.gameObject;
@@ -286,21 +288,42 @@ class SelectMysekaiFixtureCell
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B24;
         _ = UnityEngine.GameObject.activeSelf;
-        if (w0 == 0) goto B10;
-        if (x25 == 0) goto B24;
-        // cmp w24, w8
-        if (ArmCondition.GE) goto B10;
-        // cmp w24, w8
-        if (ArmCondition.GE) goto B10;
+        if (w0 == 0) goto B30;
+        // cmp w27, w8
+        if (ArmCondition.GE) goto B30;
+        // cmp w27, w8
+        if (ArmCondition.GE) goto B30;
         if (x0 != 0) goto B9;
         goto B24;
 
-    B22:
+    B35:
         // cmp w8, #0
         if (ArmCondition.GT) goto B24;
 
     B23:
         return;
+
+    B36:
+        if (ArmCondition.LT) goto B23;
+
+    B38:
+        // cmp w26, w8
+        if (ArmCondition.GE) goto B23;
+        if (x20 == 0) goto B24;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B24;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x21 == 0) goto B24;
+        UnresolvedCall();
+        CallConstructor<UserResource>(/* … */);
+        UIPartsIcon.Setup(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B24;
+        _ = UnityEngine.GameObject.activeSelf;
+        if ((w0 & (1UL << 0)) != 0) goto B24;
+        // cmp w26, w8
+        if (ArmCondition.LT) goto B38;
+        goto B23;
 
     B24:
         UnresolvedCall();

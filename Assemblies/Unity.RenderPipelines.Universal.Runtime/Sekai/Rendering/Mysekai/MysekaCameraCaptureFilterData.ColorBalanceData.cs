@@ -10,30 +10,26 @@ class MysekaCameraCaptureFilterData.ColorBalanceData
 
     public Vector3 ToVector()
     {
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (w8 != 0) goto B2;
+        UnresolvedCall();
 
     B2:
         // fcmp s2, s0
-        if (ArmCondition.LE) goto B4;
-        goto B7;
+        if (ArmCondition.LE) goto B13;
+        goto B15;
 
-    B4:
-        if (w8 != 0) goto B6;
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B6:
+    B14:
 
-    B7:
+    B15:
         return Result();
-
-    B8:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B9:
-        UnresolvedCall();
-        goto B2;
     }
 
 }

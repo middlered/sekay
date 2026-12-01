@@ -5,23 +5,15 @@ class AreaTalkPage
 {
     public AreaTalkPage()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.CharacterArchive.CharacterArchivePageBase..ctor);
     }
 
     private void Awake()
@@ -83,7 +75,7 @@ class AreaTalkPage
 
     public IEnumerator Refresh(List<CharacterArchiveAreaTalkCell.ViewData> viewData, int index, Action<int, int> pageAction)
     {
-        // Generated implementations: 6, 916 bytes total.
+        // Generated implementations: 6, 920 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -98,10 +90,10 @@ class AreaTalkPage
 
     public void SetActiveLoading(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -160,7 +152,7 @@ class AreaTalkPage
 
     public override void SetPageInputs()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -184,24 +176,24 @@ class AreaTalkPage
         UnresolvedCall();
 
     B9:
-        if (w8 == 0) goto B12;
-        if (x21 != 0) goto B16;
+        if (w8 == 0) goto B18;
+        if (x1 != 0) goto B20;
         goto B13;
 
-    B12:
+    B18:
         UnresolvedCall();
-        if (x21 != 0) goto B16;
+        if (x1 != 0) goto B20;
 
     B13:
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B15:
+    B19:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B20:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);

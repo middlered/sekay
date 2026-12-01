@@ -10,13 +10,13 @@ class SubWindowSlideAnimation
 
     public override UniTask CloseAnimation(CancellationToken ct)
     {
-        // Async MoveNext: 1124 bytes, 70 blocks, 30 conditional branches.
+        // Async MoveNext: 1080 bytes, 67 blocks, 27 conditional branches.
         // Async call: Sekai.SubWindowSlideAnimation.GetCloseTarget x1
-        // Generated implementations: 2, 1136 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1092 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -94,25 +94,25 @@ class SubWindowSlideAnimation
 
     private Vector2 GetCloseTarget()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B10;
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B14;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B13;
         // cmp w8, #1
         if (ArmCondition.NE) goto B9;
         _ = SubWindowSlideAnimation.SlideSize;
         return Result();
 
-    B7:
+    B13:
         _ = SubWindowSlideAnimation.SlideSize;
         return Result();
 
-    B8:
+    B14:
         _ = SubWindowSlideAnimation.SlideSize;
         return Result();
 
@@ -145,13 +145,13 @@ class SubWindowSlideAnimation
 
     public override UniTask OpenAnimation(CancellationToken ct)
     {
-        // Async MoveNext: 1224 bytes, 82 blocks, 34 conditional branches.
+        // Async MoveNext: 1188 bytes, 79 blocks, 31 conditional branches.
         // Async call: Sekai.SubWindowSlideAnimation.get_SlideSize x3
-        // Generated implementations: 2, 1236 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1200 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -162,22 +162,27 @@ class SubWindowSlideAnimation
     private Vector2 get_SlideSize()
     {
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B13;
-        if (w8 != 0) goto B8;
-        if (x0 == 0) goto B11;
-        _ = SubWindowComponent.WindowSize;
-        return Result();
+        if (ArmCondition.EQ) goto B19;
+        if (w8 != 0) goto B21;
+        if (x8 == 0) goto B11;
+        if (x0 != 0) goto B20;
+        goto B11;
 
-    B13:
+    B19:
+        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        _ = SubWindowComponent.ContentSize;
-        return Result();
 
-    B8:
-        if (w8 != 0) goto B10;
+    B20:
+        _ = UnityEngine.RectTransform.sizeDelta;
+        goto B23;
+
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B10:
+    B22:
+
+    B23:
         return Result();
 
     B11:

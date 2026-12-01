@@ -26,10 +26,10 @@ class MysekaiConvertFurnitureSlotCellView
 
     public void Hide()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -58,14 +58,14 @@ class MysekaiConvertFurnitureSlotCellView
 
     public UniTask PlayConvertStartAsync()
     {
-        // Async MoveNext: 1192 bytes, 71 blocks, 31 conditional branches.
+        // Async MoveNext: 1144 bytes, 68 blocks, 28 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiConvertFixtureSlotCellButtonView.PlayConvertStart x1
         // Async call: Sekai.Mysekai.MysekaiConvertFixtureSlotCellTimerView.PlayConvertStart x1
-        // Generated implementations: 2, 1204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1156 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -75,12 +75,12 @@ class MysekaiConvertFurnitureSlotCellView
 
     public UniTask PlayReceiveAsync(float fromProgress, float toProgress)
     {
-        // Async MoveNext: 1116 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1068 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -90,12 +90,12 @@ class MysekaiConvertFurnitureSlotCellView
 
     public UniTask PlayShortenAsync(float currentProgress)
     {
-        // Async MoveNext: 1116 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1068 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -153,10 +153,10 @@ class MysekaiConvertFurnitureSlotCellView
 
     public void SetupEffect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiConvertFixtureSlotCellGaugeView.SetupEffect);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -187,10 +187,10 @@ class MysekaiConvertFurnitureSlotCellView
 
     public void Show()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -216,10 +216,10 @@ class MysekaiConvertFurnitureSlotCellView
 
     public int get_SlotId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

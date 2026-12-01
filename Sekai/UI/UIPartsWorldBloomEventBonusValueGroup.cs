@@ -124,18 +124,18 @@ class UIPartsWorldBloomEventBonusValueGroup
     B12:
         if (x0 == 0) goto B55;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B59;
         if (x0 == 0) goto B55;
         AtlasImage.set_SpriteName(/* … */);
         goto B19;
 
-    B16:
+    B59:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B61;
         UnresolvedCall();
 
-    B18:
+    B61:
         UnityEngine.Debug.LogError(/* … */);
 
     B19:
@@ -143,12 +143,12 @@ class UIPartsWorldBloomEventBonusValueGroup
         UnityEngine.UI.Image.set_sprite(/* … */);
         if (x0 == 0) goto B55;
         UnityEngine.UI.Image.set_sprite(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B62:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -157,8 +157,8 @@ class UIPartsWorldBloomEventBonusValueGroup
     B26:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B52;
-        if (w8 == 0) goto B53;
+        if (w8 == 0) goto B68;
+        if ((w8 & (1UL << 0)) == 0) goto B53;
 
     B28:
         if (w8 == 0) goto B54;
@@ -185,21 +185,21 @@ class UIPartsWorldBloomEventBonusValueGroup
         if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B40;
-        goto B41;
+        goto B66;
 
     B39:
-        if ((w9 & (1UL << 0)) != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B66;
 
     B40:
         UnresolvedCall();
 
-    B41:
+    B66:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
 
-    B43:
+    B67:
         if (w8 != 0) goto B45;
         UnresolvedCall();
 
@@ -224,9 +224,9 @@ class UIPartsWorldBloomEventBonusValueGroup
         if (ArmCondition.NE) goto B58;
         return;
 
-    B52:
+    B68:
         UnresolvedCall();
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
 
     B53:
         UnresolvedCall();
@@ -282,9 +282,10 @@ class UIPartsWorldBloomEventBonusValueGroup
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        if (x0 == 0) goto B7;
         // cmp w20, #0
-        UI.UIPartsCommonButton.SetWordingKey(/* … */);
+        if (x9 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        UI.CustomTextMesh.SetWordingText(/* … */);
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
         TailCall(Sekai.UI.CustomButton.SetActive);

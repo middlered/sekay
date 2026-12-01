@@ -35,37 +35,37 @@ class MysekaiOtherPlayerRoomEntryModel
         if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B9:
-        if (x21 != 0) goto B13;
-        if (w9 != 0) goto B12;
+    B21:
+        if (x1 != 0) goto B23;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B12:
+    B22:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B23:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B15:
-        if (x21 != 0) goto B19;
-        if (w9 != 0) goto B18;
+    B24:
+        if (x1 != 0) goto B26;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B18:
+    B25:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
+    B26:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
@@ -161,7 +161,7 @@ class MysekaiOtherPlayerRoomEntryModel
 
     public UserBondsHonor GetUserBondsHonor(int honorId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -183,7 +183,7 @@ class MysekaiOtherPlayerRoomEntryModel
 
     public UserHonor GetUserHonor(int honorId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

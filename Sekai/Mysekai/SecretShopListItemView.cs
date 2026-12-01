@@ -10,19 +10,19 @@ class SecretShopListItemView
 
     public void Dispose()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiBlueprint3DPreview.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnDestroy()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiBlueprint3DPreview.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -47,10 +47,10 @@ class SecretShopListItemView
 
     B2:
         if (x19 == 0) goto B40;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
-    B5:
+    B41:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -96,10 +96,6 @@ class SecretShopListItemView
 
     B21:
         if (w8 != 0) goto B25;
-        goto B24;
-
-    B23:
-        if (w8 != 0) goto B25;
 
     B24:
         UnresolvedCall();
@@ -141,6 +137,10 @@ class SecretShopListItemView
         UnityEngine.UI.RawImage.set_texture(/* … */);
         return;
 
+    B23:
+        if (w8 != 0) goto B25;
+        goto B24;
+
     B40:
         UnresolvedCall();
     }
@@ -153,10 +153,10 @@ class SecretShopListItemView
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.UI.RawImage.set_texture x1
         // Generated implementations: 2, 1012 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -173,7 +173,8 @@ class SecretShopListItemView
 
     B2:
         if (x19 == 0) goto B8;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B8;
         UnityEngine.Behaviour.set_enabled(/* … */);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllListeners);

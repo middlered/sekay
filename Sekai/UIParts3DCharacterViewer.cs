@@ -5,7 +5,7 @@ class UIParts3DCharacterViewer
 {
     public UIParts3DCharacterViewer()
     {
-        TailCall(Sekai.UIParts3DViewerBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void ChangeCostumeParts(UnitType unitType, MasterCostume3DDataModel costume3D)
@@ -152,7 +152,7 @@ class UIParts3DCharacterViewer
 
     B2:
         // cmp w9, #2
-        if (ArmCondition.LO) goto B8;
+        if (ArmCondition.LO) goto B12;
         // cmp w8, #2
         // ccmp w8, #4, #4, ne
         if (ArmCondition.NE) goto B9;
@@ -163,7 +163,7 @@ class UIParts3DCharacterViewer
         UnresolvedCall();
         goto B9;
 
-    B8:
+    B12:
         UIParts3DViewerBase.StartDownload(/* … */);
 
     B9:
@@ -177,10 +177,10 @@ class UIParts3DCharacterViewer
 
     protected override List<string> GetDownloadBundles()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.LiveCharacterModelData.GetAssetBundleNames);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -191,7 +191,7 @@ class UIParts3DCharacterViewer
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B46;
         goto B7;
 
     B4:
@@ -212,8 +212,8 @@ class UIParts3DCharacterViewer
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
 
-    B6:
-        if (w8 == 0) goto B8;
+    B46:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B7:
         return Result();
@@ -303,7 +303,8 @@ class UIParts3DCharacterViewer
         if (ArmCondition.LO) goto B45;
         // cmp x9, x8
         if (ArmCondition.NE) goto B45;
-        if (w8 == 0) goto B40;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B40;
         UIParts3DCharacterViewer.SetTextureSizeRefToParent(/* … */);
         if (x0 == 0) goto B45;
 
@@ -341,7 +342,7 @@ class UIParts3DCharacterViewer
     B2:
         if (x0 == 0) goto B26;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B28;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B26;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
@@ -350,20 +351,20 @@ class UIParts3DCharacterViewer
         if (x9 == 0) goto B26;
         if (x9 == 0) goto B26;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B28;
         UnresolvedCall();
         UIParts3DViewerBase.StartDownload(/* … */);
         return;
 
-    B11:
-        if (w8 == 0) goto B14;
+    B28:
+        if (w9 == 0) goto B30;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
 
     B13:
         return;
 
-    B14:
+    B30:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
@@ -373,12 +374,12 @@ class UIParts3DCharacterViewer
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B26;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (w8 == 0) goto B20;
+        if (w9 == 0) goto B33;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
         goto B21;
 
-    B20:
+    B33:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
@@ -429,7 +430,7 @@ class UIParts3DCharacterViewer
     B6:
         if (x0 == 0) goto B16;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B15;
+        if (ArmCondition.LT) goto B17;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
@@ -438,10 +439,10 @@ class UIParts3DCharacterViewer
         if (x9 == 0) goto B16;
         if (x9 == 0) goto B16;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B15;
+        if (ArmCondition.NE) goto B17;
         UnresolvedCall();
 
-    B15:
+    B17:
         UIParts3DViewerBase.StartDownload(/* … */);
         return;
 
@@ -463,7 +464,7 @@ class UIParts3DCharacterViewer
     B2:
         if (x0 == 0) goto B20;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B12;
+        if (ArmCondition.LT) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
@@ -472,21 +473,21 @@ class UIParts3DCharacterViewer
         if (x9 == 0) goto B20;
         if (x9 == 0) goto B20;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B12;
+        if (ArmCondition.NE) goto B22;
         UnresolvedCall();
         UIParts3DViewerBase.StartDownload(/* … */);
 
     B11:
         return;
 
-    B12:
+    B22:
         CallIndirect(x9);
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B24;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B11;
         goto B16;
 
-    B15:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B11;
@@ -566,7 +567,7 @@ class UIParts3DCharacterViewer
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B20;
 
     B3:
         return;
@@ -581,14 +582,14 @@ class UIParts3DCharacterViewer
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
+    B20:
         _ = UnityEngine.Component.transform;
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B22;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
         goto B10;
 
-    B9:
+    B22:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
@@ -647,7 +648,7 @@ class UIParts3DCharacterViewer
 
     B7:
         // cmp w8, #2
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B15;
 
     B8:
         if (x0 == 0) goto B14;
@@ -655,7 +656,7 @@ class UIParts3DCharacterViewer
         if ((w0 & (1UL << 0)) == 0) goto B12;
         return;
 
-    B11:
+    B15:
         TailCall(Sekai.UIParts3DViewerBase.StartDownload);
 
     B12:

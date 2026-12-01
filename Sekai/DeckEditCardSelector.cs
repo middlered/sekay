@@ -47,10 +47,10 @@ class DeckEditCardSelector
 
     public void Close()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -67,7 +67,7 @@ class DeckEditCardSelector
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B5;
+        if (x21 == 0) goto B5;
         TailCall(Sekai.UserDataManager.remove_OnUpdateUserCard);
 
     B5:
@@ -81,16 +81,16 @@ class DeckEditCardSelector
 
     private void OnCloseSelectDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.UserDataManager.remove_OnUpdateUserCard);
 
     B4:
@@ -234,88 +234,88 @@ class DeckEditCardSelector
 
     B62:
         UnresolvedCall();
-        goto B105;
+        goto B110;
 
     B63:
         UnresolvedCall();
-        goto B105;
+        goto B110;
 
     B64:
         UnresolvedCall();
-        goto B105;
+        goto B110;
 
     B65:
         UnresolvedCall();
-        goto B105;
+        goto B110;
 
     B66:
         UnresolvedCall();
-        goto B105;
+        goto B110;
 
     B67:
         UnresolvedCall();
-        goto B105;
+        goto B110;
 
     B68:
         UnresolvedCall();
 
     B69:
         UnresolvedCall();
-        goto B105;
+        goto B110;
 
     B70:
         UnresolvedCall();
-        goto B105;
+        goto B110;
 
     B71:
         UnresolvedCall();
-        goto B105;
+        goto B110;
 
     B72:
         UnresolvedCall();
-        goto B105;
+        goto B110;
 
     B73:
         UnresolvedCall();
-        goto B105;
+        goto B110;
 
     B74:
         UnresolvedCall();
-        goto B105;
+        goto B110;
 
     B75:
         UnresolvedCall();
-        goto B105;
+        goto B110;
 
     B76:
         UnresolvedCall();
-        goto B105;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
-        goto B99;
+        goto B110;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
+        goto B107;
 
-    B99:
+    B107:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B106;
+        if (ArmCondition.NE) goto B109;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -328,28 +328,29 @@ class DeckEditCardSelector
     B103:
         TailCall(CP.LogUtility.LogException);
 
+    B109:
+        UnresolvedCall();
+
     B104:
         UnresolvedCall();
         UnresolvedCall();
 
-    B105:
+    B110:
         UnresolvedCall();
-
-    B106:
         UnresolvedCall();
         UnresolvedCall();
     }
 
     public void Open(IDeckEditCardSelectViewModel data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         if (x0 == 0) goto B12;
         DialogBase.Wakeup(/* … */);
@@ -364,9 +365,10 @@ class DeckEditCardSelector
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B12;
+        if (x21 == 0) goto B12;
         UserDataManager.add_OnUpdateUserCard(/* … */);
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x0 == 0) goto B12;
         DeckEditCardSelectDialog.Setup(/* … */);
         return;

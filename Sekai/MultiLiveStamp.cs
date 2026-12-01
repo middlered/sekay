@@ -86,21 +86,33 @@ class MultiLiveStamp
     B2:
         if (x0 == 0) goto B19;
         UnityEngine.GameObject.SetActive(/* … */);
+        // cmp w19, #1
+        if (ArmCondition.GT) goto B23;
+        if (w19 == 0) goto B11;
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B18;
+        if (x0 == 0) goto B19;
+        _ = UnityEngine.UI.Graphic.rectTransform;
+        if (x0 == 0) goto B19;
+        goto B17;
+
+    B23:
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B14;
         // cmp w19, #3
-        if (ArmCondition.HI) goto B18;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B18;
         if (x0 == 0) goto B19;
         _ = UnityEngine.UI.Graphic.rectTransform;
         if (x0 == 0) goto B19;
         goto B17;
+
+    B11:
         if (x0 == 0) goto B19;
         _ = UnityEngine.UI.Graphic.rectTransform;
         if (x0 == 0) goto B19;
         goto B17;
-        if (x0 == 0) goto B19;
-        _ = UnityEngine.UI.Graphic.rectTransform;
-        if (x0 == 0) goto B19;
-        goto B17;
+
+    B14:
         if (x0 == 0) goto B19;
         _ = UnityEngine.UI.Graphic.rectTransform;
         if (x0 == 0) goto B19;
@@ -139,10 +151,10 @@ class MultiLiveStamp
         MasterDataManager.GetMasterStamp(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B15;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B11:
+    B18:
         AssetBundleNames.GetStampBundleName(/* … */);
         if (x8 == 0) goto B15;
         UnresolvedCall();
@@ -158,10 +170,10 @@ class MultiLiveStamp
 
     public void Setup(int stampId, int index, string name)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
+    B17:
         MultiLiveStamp.Setup(/* … */);
         if (x0 == 0) goto B14;
         _ = UnityEngine.Component.gameObject;
@@ -193,10 +205,10 @@ class MultiLiveStamp
 
     private void Start()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

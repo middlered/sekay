@@ -16,9 +16,9 @@ class MobWatchState
 
     B2:
         if (x19 == 0) goto B16;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
         Core.Streaming.MobWatchState.RotateMobAvatar(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         _ = UnityEngine.Time.deltaTime;
         // fcmp s1, s0
         if (ArmCondition.LS) goto B8;
@@ -26,7 +26,7 @@ class MobWatchState
     B6:
         return;
 
-    B7:
+    B19:
         TailCall(Sekai.Core.Streaming.MobAvatar.ChangeState);
 
     B8:
@@ -44,11 +44,11 @@ class MobWatchState
         if (w0 == 0) goto B14;
 
     B13:
-        goto B15;
+        goto B20;
 
     B14:
 
-    B15:
+    B20:
         TailCall(Sekai.Core.Streaming.MobAvatar.Play);
 
     B16:
@@ -79,7 +79,7 @@ class MobWatchState
 
     public void Init(MobAvatar mobAvatar)
     {
-        // Generated implementations: 2, 368 bytes total.
+        // Generated implementations: 2, 376 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -92,17 +92,17 @@ class MobWatchState
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B13;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B5:
+    B14:
         DG.Tweening.DOTween.Sequence(/* … */);
         UnityEngine.Random.Range(/* … */);
         DG.Tweening.TweenSettingsExtensions.AppendInterval(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.AppendCallback(/* … */);
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -112,10 +112,10 @@ class MobWatchState
         UnityEngine.Quaternion.LookRotation(/* … */);
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         UnityEngine.Random.Range(/* … */);
         if (x8 == 0) goto B13;
         UnityEngine.Random.Range(/* … */);
@@ -140,16 +140,16 @@ class MobWatchState
         if (x0 == 0) goto B8;
         _ = UnityEngine.Transform.eulerAngles;
         // fcmp s0, s8
-        if (ArmCondition.LE) goto B7;
-        if (w8 != 0) goto B6;
+        if (ArmCondition.LE) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         UnityEngine.Random.Range(/* … */);
         UnityEngine.Random.Range(/* … */);
         TailCall(DG.Tweening.ShortcutExtensions.DORotate);
 
-    B7:
+    B12:
         return;
 
     B8:

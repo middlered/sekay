@@ -43,9 +43,9 @@ class SelectCostumeColorDialog
         if (x19 == 0) goto B10;
         // cmp w10, w8
         if (ArmCondition.LO) goto B16;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B16;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B16;
         // cmp x8, x1
         if (ArmCondition.NE) goto B16;
@@ -90,16 +90,16 @@ class SelectCostumeColorDialog
         if (x0 == 0) goto B7;
         TailCall(Unresolved);
 
-    B7:
+    B8:
         UnresolvedCall();
 
-    B8:
+    B7:
         UnresolvedCall();
     }
 
     private void ResetListViewContentPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -138,7 +138,7 @@ class SelectCostumeColorDialog
         if (x8 == 0) goto B32;
         if (x0 == 0) goto B32;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
@@ -152,12 +152,12 @@ class SelectCostumeColorDialog
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B42:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -217,12 +217,12 @@ class SelectCostumeColorDialog
 
     public override void Setup(ShopBaseItemData.Setting setting)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B14;
+    B15:
+        if (x20 == 0) goto B14;
         if (x0 == 0) goto B14;
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
@@ -263,12 +263,12 @@ class SelectCostumeColorDialog
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -300,21 +300,21 @@ class SelectCostumeColorDialog
 
     B18:
         UnresolvedCall();
-        goto B22;
-        goto B22;
-        goto B22;
-        goto B22;
+        goto B27;
+        goto B27;
+        goto B27;
+        goto B27;
 
-    B22:
+    B27:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B25;
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B25:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

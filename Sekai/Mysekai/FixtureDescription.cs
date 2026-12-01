@@ -5,16 +5,15 @@ class FixtureDescription
 {
     public FixtureDescription()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.Mysekai.FixtureDescriptionPage..ctor);
     }
 
     private void OnDestroy()
     {
         if (x0 == 0) goto B4;
         UI.UITextureLoader.Unload(/* … */);
-        if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        TailCall(Sekai.Mysekai.Object3DPreview.Release);
+        TailCall(Sekai.Mysekai.MysekaiBlueprint3DPreview.Dispose);
 
     B4:
         UnresolvedCall();
@@ -50,23 +49,30 @@ class FixtureDescription
     B8:
         ScreenManager.GetCurrentUIScreenType(/* … */);
         // cmp w0, #0x25d
-        if (ArmCondition.EQ) goto B12;
-        // cmp w0, #0x267
         if (ArmCondition.EQ) goto B13;
+        // cmp w0, #0x267
+        if (ArmCondition.EQ) goto B12;
         // cmp w0, #0x25f
         if (ArmCondition.NE) goto B19;
-        goto B14;
+        goto B21;
 
     B12:
-        goto B14;
+        goto B21;
 
     B13:
 
-    B14:
+    B21:
         Mysekai.MysekaiFixtureFilteredData.LoadFromStorage(/* … */);
         if (x20 == 0) goto B20;
         if (x0 == 0) goto B20;
-        Mysekai.MysekaiFixtureFilteredData.SetData(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        UnresolvedCall();
+        if (x0 == 0) goto B20;
+        if (w8 == 0) goto B28;
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Mysekai.FixtureFilterSettingChangedEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -79,6 +85,9 @@ class FixtureDescription
         return;
 
     B20:
+        UnresolvedCall();
+
+    B28:
         UnresolvedCall();
     }
 
@@ -95,7 +104,7 @@ class FixtureDescription
 
     private UniTask SetFixture()
     {
-        // Async MoveNext: 2248 bytes, 153 blocks, 56 conditional branches.
+        // Async MoveNext: 2072 bytes, 148 blocks, 52 conditional branches.
         // Async call: CP.Extensions.StringExtensions.IsNullOrEmpty x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
@@ -106,17 +115,18 @@ class FixtureDescription
         // Async call: Sekai.Mysekai.Inventory.RecycleLabel.Setup x1
         // Async call: Sekai.Mysekai.MysekaiFixtureTagUtility.CreateHashTagViewModels x1
         // Async call: Sekai.Mysekai.MysekaiFixtureUtility.GetGridSizeText x1
+        // Async call: Sekai.Mysekai.SystemFixtureIcon.Setup x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: TMPro.TMP_Text.get_transform x2
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.GameObject.get_activeSelf x2
         // Async call: UnityEngine.Transform.get_parent x2
-        // Generated implementations: 2, 2260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2084 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -126,18 +136,19 @@ class FixtureDescription
 
     private UniTask SetFixturePreview(MasterMysekaiFixture master)
     {
-        // Async MoveNext: 2480 bytes, 155 blocks, 66 conditional branches.
+        // Async MoveNext: 2156 bytes, 148 blocks, 61 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMysekaiBlueprint x1
-        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupAsync x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupAsync x2
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupCanvasAsync x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 2, 2492 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -148,10 +159,10 @@ class FixtureDescription
 
     public void SetHashTagSE(SeType seType)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -174,10 +185,10 @@ class FixtureDescription
         if (x20 == 0) goto B11;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B8:
+    B14:
         AssetBundleNames.GetMysekaiFixturePlantPreviewImage(/* … */);
         if (x0 == 0) goto B11;
         UI.UITextureLoader.Unload(/* … */);
@@ -193,12 +204,13 @@ class FixtureDescription
 
     public UniTask Setup(int fixtureId, int cardId, bool isSpecialTraining, MasterMysekaiFixtureGameCharacterGroupPerformanceBonusModel masterFixtureBonus, Action onClose)
     {
-        // Async MoveNext: 1156 bytes, 64 blocks, 28 conditional branches.
+        // Async MoveNext: 1000 bytes, 59 blocks, 24 conditional branches.
+        // Async call: Sekai.Mysekai.FixtureDescription.SetFixture x1
         // Async call: Sekai.Mysekai.FixtureDescription.SetupFixtureBonus x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -210,12 +222,13 @@ class FixtureDescription
 
     public UniTask Setup(int fixtureId, int textureId, MasterMysekaiFixtureGameCharacterGroupPerformanceBonusModel masterFixtureBonus, Action onClose)
     {
-        // Async MoveNext: 1140 bytes, 64 blocks, 28 conditional branches.
+        // Async MoveNext: 988 bytes, 59 blocks, 24 conditional branches.
+        // Async call: Sekai.Mysekai.FixtureDescription.SetFixture x1
         // Async call: Sekai.Mysekai.FixtureDescription.SetupFixtureBonus x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -227,14 +240,15 @@ class FixtureDescription
 
     public UniTask SetupCanvas(int fixtureId, int cardId, int textureId, string characterName, bool isSpecialTraining, int canvasBonusValue, string cardName, Action onClose)
     {
-        // Async MoveNext: 1624 bytes, 91 blocks, 40 conditional branches.
+        // Async MoveNext: 1456 bytes, 86 blocks, 36 conditional branches.
         // Async call: CP.TextUtility.FormatText x1
+        // Async call: Sekai.Mysekai.FixtureDescription.SetFixture x1
         // Async call: Sekai.WordingManager.Get x1
-        // Generated implementations: 2, 1636 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1468 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -316,10 +330,10 @@ class FixtureDescription
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B26:
+    B40:
         CP.LogUtility.LogError(/* … */);
         if (x0 == 0) goto B36;
         _ = UnityEngine.Component.gameObject;

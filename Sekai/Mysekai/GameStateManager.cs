@@ -102,9 +102,9 @@ class GameStateManager
 
     B2:
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B9;
-        // cmp w20, #1
         if (ArmCondition.EQ) goto B11;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B9;
         if (w20 != 0) goto B16;
         UnresolvedCall();
         if (x19 == 0) goto B8;

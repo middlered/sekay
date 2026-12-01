@@ -75,14 +75,14 @@ class UIPartsPhotoThumbnail
 
     public UniTask ReloadPhotoAsync()
     {
-        // Async MoveNext: 1368 bytes, 80 blocks, 36 conditional branches.
+        // Async MoveNext: 1328 bytes, 77 blocks, 33 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.UIPartsPhotoThumbnail.ReleasePhotoTextureIfNeeded x1
-        // Generated implementations: 2, 1380 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1340 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -92,16 +92,16 @@ class UIPartsPhotoThumbnail
 
     public void SetSeName(string seName)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.ChangeOtherSE);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask SetupAsync(UIPartsPhotoThumbnail.ViewData viewData, Action<UIPartsPhotoThumbnail.ViewData> onClick)
     {
-        // Async MoveNext: 1728 bytes, 94 blocks, 37 conditional branches.
+        // Async MoveNext: 1676 bytes, 91 blocks, 34 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x1
@@ -109,11 +109,11 @@ class UIPartsPhotoThumbnail
         // Async call: Sekai.UIPartsPhotoThumbnail.SetupFrameAsync x1
         // Async call: System.Action..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1800 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1740 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -125,7 +125,7 @@ class UIPartsPhotoThumbnail
 
     private UniTask SetupFrameAsync(string frameAssetBundleName, string frameAssetBundleFileName)
     {
-        // Async MoveNext: 1776 bytes, 110 blocks, 44 conditional branches.
+        // Async MoveNext: 1748 bytes, 107 blocks, 42 conditional branches.
         // Async call: CP.Extensions.StringExtensions.IsNullOrEmpty x2
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.LogUtility.LogException x1
@@ -133,11 +133,11 @@ class UIPartsPhotoThumbnail
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
         // Async call: Sekai.UI.UITextureLoader.LoadAsync x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1788 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1760 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -149,7 +149,7 @@ class UIPartsPhotoThumbnail
 
     private UniTask SetupPhotoAsync(string photoThumbnailImagePath)
     {
-        // Async MoveNext: 1760 bytes, 105 blocks, 38 conditional branches.
+        // Async MoveNext: 1736 bytes, 102 blocks, 37 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -160,11 +160,11 @@ class UIPartsPhotoThumbnail
         // Async call: UnityEngine.RectTransform.get_rect x2
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x2
         // Async call: UnityEngine.UI.RawImage.set_texture x2
-        // Generated implementations: 2, 1772 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1748 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -13,19 +13,19 @@ class MysekaiHousingCompetitionSubmittedInfoDialog.ViewData
 
     public void Dispose()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.SubmitInfoData.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_SubmitId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

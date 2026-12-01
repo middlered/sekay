@@ -12,35 +12,35 @@ class UIPartsFillCover
     {
         if (x0 == 0) goto B17;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B3:
-        if (x20 == 0) goto B17;
+    B20:
+        if (x0 == 0) goto B17;
         UnityEngine.RectTransform.set_anchorMin(/* … */);
         if (x0 == 0) goto B17;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B7:
-        if (x20 == 0) goto B17;
+    B24:
+        if (x0 == 0) goto B17;
         UnityEngine.RectTransform.set_anchorMax(/* … */);
         if (x0 == 0) goto B17;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B11:
-        if (x20 == 0) goto B17;
+    B28:
+        if (x0 == 0) goto B17;
         UnityEngine.RectTransform.set_offsetMin(/* … */);
         if (x0 == 0) goto B17;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B15:
-        if (x19 == 0) goto B17;
+    B32:
+        if (x0 == 0) goto B17;
         TailCall(UnityEngine.RectTransform.set_offsetMax);
 
     B17:
@@ -54,10 +54,10 @@ class UIPartsFillCover
 
     public bool get_EnableClick()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -68,28 +68,28 @@ class UIPartsFillCover
 
     public Color get_FillColor()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ColorFader.get_CurrentColor);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_EnableClick(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_FillColor(Color value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ColorFader.Set);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

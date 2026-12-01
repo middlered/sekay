@@ -29,12 +29,12 @@ class StampShopDetailDialog
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -92,7 +92,7 @@ class StampShopDetailDialog
 
     private void LoadItems()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -104,7 +104,7 @@ class StampShopDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B68:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -112,9 +112,9 @@ class StampShopDetailDialog
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B26;
         if (x8 == 0) goto B27;
-        if (x22 == 0) goto B28;
+        if (x21 == 0) goto B28;
         // cmp w8, #1
-        if (x21 == 0) goto B29;
+        if (x20 == 0) goto B29;
         if (ArmCondition.LT) goto B10;
 
     B8:
@@ -126,11 +126,11 @@ class StampShopDetailDialog
     B10:
         if (x0 == 0) goto B32;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x22 == 0) goto B33;
+        if (x21 == 0) goto B33;
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        // cmp w24, #1
-        if (ArmCondition.LT) goto B21;
+        // cmp w23, #1
+        if (ArmCondition.LT) goto B77;
 
     B14:
         if (x0 == 0) goto B22;
@@ -139,46 +139,46 @@ class StampShopDetailDialog
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B24;
+        if (x22 == 0) goto B24;
         UserResourcePriceCell.Setup(/* … */);
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
 
     B19:
         if (x0 == 0) goto B25;
         UnresolvedCall();
-        // cmp w24, w22
+        // cmp w23, w21
         if (ArmCondition.NE) goto B14;
 
-    B21:
+    B77:
         return;
 
     B22:
         UnresolvedCall();
-        goto B65;
+        goto B81;
 
     B23:
         UnresolvedCall();
-        goto B65;
+        goto B81;
 
     B24:
         UnresolvedCall();
-        goto B65;
+        goto B81;
 
     B25:
         UnresolvedCall();
-        goto B65;
+        goto B81;
 
     B26:
         UnresolvedCall();
-        goto B65;
+        goto B81;
 
     B27:
         UnresolvedCall();
-        goto B65;
+        goto B81;
 
     B28:
         UnresolvedCall();
-        goto B65;
+        goto B81;
 
     B29:
         if (ArmCondition.LT) goto B34;
@@ -186,50 +186,50 @@ class StampShopDetailDialog
 
     B31:
         UnresolvedCall();
-        goto B65;
+        goto B81;
 
     B32:
         UnresolvedCall();
-        goto B65;
+        goto B81;
 
     B33:
         UnresolvedCall();
-        goto B65;
+        goto B81;
 
     B34:
         UnresolvedCall();
-        goto B65;
+        goto B81;
 
     B35:
         UnresolvedCall();
-        goto B65;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
+        goto B81;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
 
-    B59:
+    B78:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B66;
+        if (ArmCondition.NE) goto B80;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -241,16 +241,17 @@ class StampShopDetailDialog
 
     B63:
         CP.LogUtility.LogException(/* … */);
-        goto B21;
+        goto B77;
+
+    B80:
+        UnresolvedCall();
 
     B64:
         UnresolvedCall();
         UnresolvedCall();
 
-    B65:
+    B81:
         UnresolvedCall();
-
-    B66:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -274,7 +275,7 @@ class StampShopDetailDialog
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B6;
+        if (x22 == 0) goto B6;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -284,15 +285,15 @@ class StampShopDetailDialog
 
     private void OnFinishedPostUserShopAPI(APICore<UserShopRequest, UserShopResponse> apiCore)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B8;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         TailCall(Sekai.Common2ButtonDialog.OnClickOK);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

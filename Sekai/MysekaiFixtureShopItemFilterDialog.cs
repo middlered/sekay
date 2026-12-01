@@ -24,7 +24,7 @@ class MysekaiFixtureShopItemFilterDialog
         if (x20 == 0) goto B9;
         CharacterFilterContent.Setup(/* … */);
         if (x8 == 0) goto B9;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -64,10 +64,10 @@ class MysekaiFixtureShopItemFilterDialog
         // Async call: Sekai.MysekaiFixtureShopFilterSettingData..ctor x1
         // Async call: Sekai.MysekaiFixtureShopItemFilterDialog.InitializeComponent x1
         // Generated implementations: 2, 620 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

@@ -5,10 +5,10 @@ class MysekaiBGMSelectListFancyCell
 {
     public MysekaiBGMSelectListFancyCell()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(FancyScrollView.FancyCell<__Il2CppFullySharedGenericType, object>..ctor);
     }
 

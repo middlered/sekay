@@ -36,7 +36,7 @@ class SiteMoveCannon
 
     public void PlayAnimation(SiteMoveCannon.CannonAnimation animation)
     {
-        // Generated implementations: 1, 140 bytes total.
+        // Generated implementations: 1, 164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -56,11 +56,11 @@ class SiteMoveCannon
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B20;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B10:
-        if (x21 == 0) goto B20;
+    B23:
+        if (x0 == 0) goto B20;
         UnityEngine.Transform.set_localScale(/* … */);
         // cmp w20, #1
         if (ArmCondition.EQ) goto B15;
@@ -71,10 +71,10 @@ class SiteMoveCannon
     B15:
         if (x0 == 0) goto B20;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B18:
+    B27:
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         UnresolvedCall();
@@ -90,10 +90,10 @@ class SiteMoveCannon
 
     public void PlayEffect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.ParticleSystem.Play);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -114,38 +114,38 @@ class DeckEditCardSelectDialog
     B26:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 == 0) goto B87;
+        if (x0 == 0) goto B92;
 
-    B27:
+    B91:
         DeckView.DeckData.GetConvertedUserDeck(/* … */);
-        if (w8 != 0) goto B29;
 
-    B28:
+    B92:
+        if (w9 != 0) goto B94;
         UnresolvedCall();
 
-    B29:
+    B94:
         DeckUtility.GetMasterCardsFromUserDeckAllowNull(/* … */);
         if (x20 == 0) goto B84;
         UnresolvedCall();
         UnresolvedCall();
-        if (x28 == 0) goto B84;
+        if (x21 == 0) goto B84;
 
-    B32:
-        // cmp w22, w8
+    B97:
+        // cmp w28, w8
         if (ArmCondition.GE) goto B85;
-        // cmp w22, w8
+        // cmp w28, w8
         if (ArmCondition.HS) goto B89;
         UnresolvedCall();
         CallConstructor<CardList.CellData>(/* … */);
-        if (x25 == 0) goto B36;
+        if (x24 == 0) goto B100;
         UnresolvedCall();
         if (x0 == 0) goto B90;
 
-    B36:
-        // cmp w22, w8
+    B100:
+        // cmp w28, w8
         if (ArmCondition.HS) goto B89;
         UnresolvedCall();
-        if (x25 == 0) goto B84;
+        if (x24 == 0) goto B84;
         if (x9 == 0) goto B42;
 
     B40:
@@ -156,15 +156,15 @@ class DeckEditCardSelectDialog
     B42:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B45;
-        goto B60;
+        if (x0 != 0) goto B103;
+        goto B105;
 
     B44:
         CallIndirect(x8);
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B105;
 
-    B45:
-        if (x25 == 0) goto B84;
+    B103:
+        if (x24 == 0) goto B84;
         if (x9 == 0) goto B50;
 
     B48:
@@ -184,17 +184,17 @@ class DeckEditCardSelectDialog
 
     B53:
         _ = CardDeckCutOutViewDataBase.IsNot6thMember;
-        if (w0 == 0) goto B60;
+        if (w0 == 0) goto B105;
         if (x8 == 0) goto B84;
-        // cmp w22, w9
+        // cmp w28, w9
         if (ArmCondition.HS) goto B89;
         if (x8 == 0) goto B84;
         if (x8 == 0) goto B84;
         if (x23 == 0) goto B84;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
 
-    B60:
-        if (x25 == 0) goto B84;
+    B105:
+        if (x24 == 0) goto B84;
         if (x9 == 0) goto B65;
 
     B63:
@@ -205,29 +205,29 @@ class DeckEditCardSelectDialog
     B65:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 == 0) goto B69;
+        if (x0 == 0) goto B107;
 
-    B66:
-        // cmp w22, w8
+    B106:
+        // cmp w28, w8
         if (ArmCondition.LO) goto B70;
         goto B89;
 
     B68:
         CallIndirect(x8);
-        if (x0 != 0) goto B66;
+        if (x0 != 0) goto B106;
 
-    B69:
-        // cmp w22, w8
+    B107:
+        // cmp w28, w8
         if (ArmCondition.HS) goto B89;
 
     B70:
         if (x8 == 0) goto B84;
         EventUtility.IsDeckEventBonusOverMemberCountLimit(/* … */);
         if (x8 == 0) goto B84;
-        // cmp w22, w9
+        // cmp w28, w9
         if (ArmCondition.HS) goto B89;
         if (x8 == 0) goto B84;
-        if (x27 == 0) goto B84;
+        if (x26 == 0) goto B84;
         if (x9 == 0) goto B79;
 
     B77:
@@ -238,18 +238,18 @@ class DeckEditCardSelectDialog
     B79:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B82;
+        if (x0 != 0) goto B110;
         goto B84;
 
     B81:
         CallIndirect(x8);
         if (x0 == 0) goto B84;
 
-    B82:
-        if (x26 == 0) goto B84;
+    B110:
+        if (x25 == 0) goto B84;
         // cmp w8, #0
         CardViewDataBase.SetEventBonus(/* … */);
-        if (x28 != 0) goto B32;
+        if (x21 != 0) goto B97;
 
     B84:
         UnresolvedCall();
@@ -259,11 +259,8 @@ class DeckEditCardSelectDialog
 
     B86:
         CallIndirect(x8);
-        if (x0 != 0) goto B27;
-
-    B87:
-        if (w8 != 0) goto B29;
-        goto B28;
+        if (x0 != 0) goto B91;
+        goto B92;
 
     B89:
         UnresolvedCall();
@@ -465,20 +462,20 @@ class DeckEditCardSelectDialog
 
     B58:
         if (x20 == 0) goto B91;
-        if (x9 == 0) goto B63;
+        if (x9 == 0) goto B92;
 
     B61:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B65;
+        if (ArmCondition.EQ) goto B93;
         if (ArmCondition.NE) goto B61;
 
-    B63:
+    B92:
         UnresolvedCall();
         CallIndirect(x8);
         if (x0 != 0) goto B66;
         goto B91;
 
-    B65:
+    B93:
         CallIndirect(x8);
         if (x0 == 0) goto B91;
 
@@ -547,16 +544,15 @@ class DeckEditCardSelectDialog
         UnresolvedCall();
     }
 
-    private void InitializeData()
+    private void InitializeData(MasterEvent masterEvent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        EventUtility.GetDisplayableMasterEvent(/* … */);
+    B80:
         if (x21 == 0) goto B72;
         if (x9 == 0) goto B7;
 
@@ -587,33 +583,33 @@ class DeckEditCardSelectDialog
     B15:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 == 0) goto B75;
+        if (x0 == 0) goto B82;
 
-    B16:
+    B81:
         DeckView.DeckData.GetConvertedUserDeck(/* … */);
-        if (w8 != 0) goto B18;
 
-    B17:
+    B82:
+        if (w9 != 0) goto B84;
         UnresolvedCall();
 
-    B18:
+    B84:
         DeckUtility.GetMasterCardsFromUserDeckAllowNull(/* … */);
         if (x8 == 0) goto B72;
 
-    B20:
-        // cmp w20, w9
+    B86:
+        // cmp w27, w9
         if (ArmCondition.GE) goto B73;
         if (x21 == 0) goto B72;
         DeckEditCardSelectDialog.GetCellData(/* … */);
         UnresolvedCall();
         CallConstructor<CardList.CellData>(/* … */);
-        if (x19 == 0) goto B72;
-        if (x23 == 0) goto B25;
+        if (x20 == 0) goto B72;
+        if (x23 == 0) goto B88;
         UnresolvedCall();
         if (x0 == 0) goto B78;
 
-    B25:
-        // cmp w20, w8
+    B88:
+        // cmp w27, w8
         if (ArmCondition.HS) goto B77;
         UnresolvedCall();
         if (x23 == 0) goto B72;
@@ -657,7 +653,7 @@ class DeckEditCardSelectDialog
         _ = CardDeckCutOutViewDataBase.IsNot6thMember;
         if (w0 == 0) goto B49;
         if (x8 == 0) goto B72;
-        // cmp w20, w9
+        // cmp w27, w9
         if (ArmCondition.HS) goto B77;
         if (x8 == 0) goto B72;
         if (x8 == 0) goto B72;
@@ -692,7 +688,7 @@ class DeckEditCardSelectDialog
     B59:
         EventUtility.IsDeckEventBonusOverMemberCountLimit(/* … */);
         if (x8 == 0) goto B72;
-        // cmp w20, w9
+        // cmp w27, w9
         if (ArmCondition.HS) goto B77;
         if (x8 == 0) goto B72;
         if (x25 == 0) goto B72;
@@ -717,7 +713,7 @@ class DeckEditCardSelectDialog
         if (x24 == 0) goto B72;
         // cmp w8, #0
         CardViewDataBase.SetEventBonus(/* … */);
-        if (x8 != 0) goto B20;
+        if (x8 != 0) goto B86;
 
     B72:
         UnresolvedCall();
@@ -727,11 +723,8 @@ class DeckEditCardSelectDialog
 
     B74:
         CallIndirect(x8);
-        if (x0 != 0) goto B16;
-
-    B75:
-        if (w8 != 0) goto B18;
-        goto B17;
+        if (x0 != 0) goto B81;
+        goto B82;
 
     B77:
         UnresolvedCall();
@@ -784,10 +777,10 @@ class DeckEditCardSelectDialog
 
     B2:
         if (x20 == 0) goto B5;
-        // cmp w12, w9
+        // cmp w11, w9
         if (ArmCondition.LO) goto B5;
-        // cmp x13, x8
-        if (ArmCondition.EQ) goto B25;
+        // cmp x12, x8
+        if (ArmCondition.EQ) goto B41;
 
     B5:
         if (x8 == 0) goto B20;
@@ -801,15 +794,15 @@ class DeckEditCardSelectDialog
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B12:
+    B39:
         CP.LogUtility.LogError(/* … */);
         if (x20 == 0) goto B35;
         if (x8 == 0) goto B35;
 
-    B14:
+    B40:
         UnresolvedCall();
         CallConstructor<CardDeckCutOutViewDataBase>(/* … */);
         UnresolvedCall();
@@ -846,23 +839,23 @@ class DeckEditCardSelectDialog
         DeckEditCardSelectDialog.UpdateDeckTotalChanged(/* … */);
         TailCall(Sekai.DeckEditCardSelectDialog.UpdateButton);
 
-    B25:
-        if (x13 == 0) goto B27;
+    B41:
+        if (x12 == 0) goto B42;
 
-    B27:
-        // cmp w12, w9
-        if (ArmCondition.HS) goto B30;
-        // cmp w12, w9
+    B42:
+        // cmp w11, w9
+        if (ArmCondition.HS) goto B45;
+        // cmp w11, w9
         if (ArmCondition.LO) goto B31;
 
-    B29:
+    B44:
         // cmp x9, x8
         goto B32;
 
-    B30:
-        // cmp x11, x8
-        // cmp w12, w9
-        if (ArmCondition.HS) goto B29;
+    B45:
+        // cmp x10, x8
+        // cmp w11, w9
+        if (ArmCondition.HS) goto B44;
 
     B31:
 
@@ -871,7 +864,7 @@ class DeckEditCardSelectDialog
         if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
         CardList.UpdateListView(/* … */);
-        if (x8 != 0) goto B14;
+        if (x8 != 0) goto B40;
 
     B35:
         UnresolvedCall();
@@ -1040,14 +1033,14 @@ class DeckEditCardSelectDialog
     B45:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B48;
+        if (x0 != 0) goto B176;
         goto B175;
 
     B47:
         CallIndirect(x8);
         if (x0 == 0) goto B175;
 
-    B48:
+    B176:
         DeckView.DeckData.GetGateBonusPower(/* … */);
         UnresolvedCall();
         CallConstructor<TotalPowerChangeDetailDialog.TotalPowerData>(/* … */);
@@ -1160,7 +1153,8 @@ class DeckEditCardSelectDialog
         if (x0 == 0) goto B175;
         CardViewDataBase.ExistsCard(/* … */);
         UnresolvedCall();
-        goto B171;
+        CallConstructor<TotalPowerChangeDetailDialog.TotalPowerData>(/* … */);
+        goto B172;
 
     B96:
 
@@ -1287,7 +1281,7 @@ class DeckEditCardSelectDialog
         _ = DeckEditCardSelectDialog._isChangeFromMvDeck;
         if ((w0 & (1UL << 0)) != 0) goto B150;
         _ = DeckEditCardSelectDialog._isChangeToMvDeck;
-        if (w0 == 0) goto B163;
+        if (w0 == 0) goto B180;
 
     B150:
         if (x27 == 0) goto B175;
@@ -1318,7 +1312,7 @@ class DeckEditCardSelectDialog
         if (x27 == 0) goto B175;
         DeckView.DeckData.GetGateBonusPower(/* … */);
 
-    B163:
+    B180:
         UnresolvedCall();
         CallConstructor<TotalPowerChangeDetailDialog.TotalPowerData>(/* … */);
         goto B172;
@@ -1340,8 +1334,6 @@ class DeckEditCardSelectDialog
         if (x0 == 0) goto B175;
         DeckView.DeckData.GetGateBonusPower(/* … */);
         UnresolvedCall();
-
-    B171:
         CallConstructor<TotalPowerChangeDetailDialog.TotalPowerData>(/* … */);
 
     B172:
@@ -1576,10 +1568,10 @@ class DeckEditCardSelectDialog
 
     private void OnLongPressCell(CardThumbnailViewDataBase data)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CardList.BackupScrollPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1589,10 +1581,19 @@ class DeckEditCardSelectDialog
         DeckEditCardSelectDialog.SetAfterData(/* … */);
         DeckEditCardSelectDialog.UpdateDeckTotalChanged(/* … */);
         DeckEditCardSelectDialog.UpdateButton(/* … */);
+        DeckEditCardSelectDialog.SetupTotalPowerDataModels(/* … */);
+        if (x0 == 0) goto B4;
+        TotalPowerDataModel.CreateTotalPowerViewData(/* … */);
+        if (x20 == 0) goto B4;
+        DeckTotalPowerView.Setup(/* … */);
         DeckEditCardSelectDialog.CreateCellData(/* … */);
+        EventUtility.GetDisplayableMasterEvent(/* … */);
         DeckEditCardSelectDialog.InitializeData(/* … */);
         DeckEditCardSelectDialog.RestoreSelectedCardView(/* … */);
         TailCall(Sekai.DeckEditCardSelectDialog.InitializeCardList);
+
+    B4:
+        UnresolvedCall();
     }
 
     private void Reset()
@@ -1631,7 +1632,7 @@ class DeckEditCardSelectDialog
 
     B2:
         if (x8 == 0) goto B14;
-        if (x11 == 0) goto B15;
+        if (x10 == 0) goto B15;
         // cmp w9, #1
         if (ArmCondition.LT) goto B14;
         goto B7;
@@ -1644,7 +1645,7 @@ class DeckEditCardSelectDialog
         if (x20 == 0) goto B6;
         // cmp w14, w13
         if (ArmCondition.LO) goto B6;
-        // cmp x12, x10
+        // cmp x12, x11
         if (ArmCondition.NE) goto B6;
         // cmp w12, w13
         if (ArmCondition.NE) goto B6;
@@ -1752,11 +1753,11 @@ class DeckEditCardSelectDialog
 
     B7:
         UnresolvedCall();
-        goto B9;
+        goto B48;
 
     B8:
 
-    B9:
+    B48:
         CallIndirect(x8);
         UnresolvedCall();
         if (x8 == 0) goto B46;
@@ -1767,7 +1768,7 @@ class DeckEditCardSelectDialog
         if (x0 == 0) goto B46;
         // cmp w8, #1
         if (ArmCondition.NE) goto B44;
-        if (x22 == 0) goto B46;
+        if (x21 == 0) goto B46;
         if (x9 == 0) goto B18;
 
     B16:
@@ -1781,8 +1782,8 @@ class DeckEditCardSelectDialog
         // cmp w0, #0
         if (w0 == 0) goto B27;
 
-    B19:
-        if (x22 == 0) goto B46;
+    B50:
+        if (x21 == 0) goto B46;
         if (x9 == 0) goto B24;
 
     B22:
@@ -1799,10 +1800,10 @@ class DeckEditCardSelectDialog
     B26:
         CallIndirect(x8);
         // cmp w0, #0
-        if (w0 != 0) goto B19;
+        if (w0 != 0) goto B50;
 
     B27:
-        goto B42;
+        goto B52;
 
     B28:
         CallIndirect(x8);
@@ -1812,7 +1813,7 @@ class DeckEditCardSelectDialog
         _ = DeckView.DeckData.IsExistMv6thMember;
         // cmp w0, #0
         if (w0 == 0) goto B37;
-        if (x22 == 0) goto B46;
+        if (x21 == 0) goto B46;
         if (x9 == 0) goto B35;
 
     B33:
@@ -1827,7 +1828,7 @@ class DeckEditCardSelectDialog
         goto B46;
 
     B37:
-        goto B42;
+        goto B52;
 
     B38:
         CallIndirect(x8);
@@ -1839,8 +1840,8 @@ class DeckEditCardSelectDialog
         if (x8 == 0) goto B46;
         // cmp w0, w8
 
-    B42:
-        if (x24 == 0) goto B46;
+    B52:
+        if (x23 == 0) goto B46;
 
     B44:
         UnresolvedCall();
@@ -1879,7 +1880,7 @@ class DeckEditCardSelectDialog
 
     public void Setup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1888,14 +1889,20 @@ class DeckEditCardSelectDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         DeckEditCardSelectDialog.SetCallback(/* … */);
+        DeckEditCardSelectDialog.SetupTotalPowerDataModels(/* … */);
+        if (x0 == 0) goto B7;
+        TotalPowerDataModel.CreateTotalPowerViewData(/* … */);
+        if (x20 == 0) goto B7;
+        DeckTotalPowerView.Setup(/* … */);
         DeckEditCardSelectDialog.SetBeforeData(/* … */);
         DeckEditCardSelectDialog.SetAfterData(/* … */);
         DeckEditCardSelectDialog.UpdateDeckTotalChanged(/* … */);
         DeckEditCardSelectDialog.UpdateButton(/* … */);
         DeckEditCardSelectDialog.CreateCellData(/* … */);
+        EventUtility.GetDisplayableMasterEvent(/* … */);
         DeckEditCardSelectDialog.InitializeData(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1921,20 +1928,25 @@ class DeckEditCardSelectDialog
 
     public void SetupContinue()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B92;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        EventUtility.GetDisplayableMasterEvent(/* … */);
+    B92:
         UnresolvedCall();
         DeckEditCardSelectDialog.SetCallback(/* … */);
+        DeckEditCardSelectDialog.SetupTotalPowerDataModels(/* … */);
+        if (x0 == 0) goto B84;
+        TotalPowerDataModel.CreateTotalPowerViewData(/* … */);
+        if (x20 == 0) goto B84;
+        DeckTotalPowerView.Setup(/* … */);
         DeckEditCardSelectDialog.SetBeforeData(/* … */);
         DeckEditCardSelectDialog.SetAfterData(/* … */);
         DeckEditCardSelectDialog.UpdateDeckTotalChanged(/* … */);
         DeckEditCardSelectDialog.UpdateButton(/* … */);
+        EventUtility.GetDisplayableMasterEvent(/* … */);
         if (x21 == 0) goto B84;
         if (x9 == 0) goto B7;
 
@@ -1965,16 +1977,16 @@ class DeckEditCardSelectDialog
     B15:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 == 0) goto B89;
+        if (x0 == 0) goto B97;
 
-    B16:
+    B96:
         DeckView.DeckData.GetConvertedUserDeck(/* … */);
-        if (w8 != 0) goto B18;
 
-    B17:
+    B97:
+        if (w9 != 0) goto B99;
         UnresolvedCall();
 
-    B18:
+    B99:
         DeckUtility.GetMasterCardsFromUserDeckAllowNull(/* … */);
         if (x8 == 0) goto B84;
 
@@ -2134,13 +2146,114 @@ class DeckEditCardSelectDialog
 
     B88:
         CallIndirect(x8);
-        if (x0 != 0) goto B16;
-
-    B89:
-        if (w8 != 0) goto B18;
-        goto B17;
+        if (x0 != 0) goto B96;
+        goto B97;
 
     B91:
+        UnresolvedCall();
+    }
+
+    private void SetupTotalPowerDataModels()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        EventUtility.GetMasterEventInSession(/* … */);
+        EventUtility.IsPlayableEvent(/* … */);
+        if (w0 == 0) goto B5;
+        if (x20 == 0) goto B22;
+        goto B6;
+
+    B5:
+
+    B6:
+        UnresolvedCall();
+        CallConstructor<TotalPowerDataModel>(/* … */);
+        UnresolvedCall();
+        if (x22 == 0) goto B22;
+        if (x9 == 0) goto B11;
+
+    B9:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.NE) goto B9;
+
+    B11:
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x21 != 0) goto B14;
+        goto B22;
+
+    B13:
+        CallIndirect(x8);
+        if (x21 == 0) goto B22;
+
+    B14:
+        TotalPowerDataModel.UpdateDeckData(/* … */);
+        UnresolvedCall();
+        CallConstructor<TotalPowerDataModel>(/* … */);
+        UnresolvedCall();
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        UnresolvedCall();
+        if (x21 == 0) goto B22;
+        if (x9 == 0) goto B19;
+
+    B17:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B21;
+        if (ArmCondition.NE) goto B17;
+
+    B19:
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x20 == 0) goto B22;
+
+    B20:
+        TotalPowerDataModel.UpdateDeckData(/* … */);
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        TailCall(Unresolved);
+
+    B21:
+        CallIndirect(x8);
+        if (x20 != 0) goto B20;
+
+    B22:
+        UnresolvedCall();
+    }
+
+    private void UpdateAfterTotalPower(int afterTotalPower)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B12;
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
+        if (x0 == 0) goto B12;
+        CardViewDataBase.ExistsCard(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if (x0 == 0) goto B12;
+        TotalPowerDataModel.CreateTotalPowerViewData(/* … */);
+        goto B10;
+
+    B7:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        WordingManager.Get(/* … */);
+        UnresolvedCall();
+        CallConstructor<DeckTotalPowerView.ViewData>(/* … */);
+
+    B10:
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.DeckTotalPowerView.Setup);
+
+    B12:
         UnresolvedCall();
     }
 
@@ -2355,16 +2468,16 @@ class DeckEditCardSelectDialog
 
     B15:
         UnresolvedCall();
-        goto B17;
+        goto B96;
 
     B16:
 
-    B17:
+    B96:
         CallIndirect(x8);
         UnresolvedCall();
         CallConstructor<DeckView.DeckData>(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B95;
+        if (x21 == 0) goto B95;
         if (x9 == 0) goto B22;
 
     B20:
@@ -2385,11 +2498,11 @@ class DeckEditCardSelectDialog
     B25:
         if (x0 == 0) goto B95;
         DeckView.DeckData.ContainsCard(/* … */);
-        if (w0 == 0) goto B35;
+        if (w0 == 0) goto B97;
         _ = DeckEditCardSelectDialog._isChangeFromMvDeck;
         if ((w0 & (1UL << 0)) != 0) goto B29;
         _ = DeckEditCardSelectDialog._isChangeToMvDeck;
-        if (w0 == 0) goto B57;
+        if (w0 == 0) goto B99;
 
     B29:
         if (x21 == 0) goto B95;
@@ -2404,8 +2517,8 @@ class DeckEditCardSelectDialog
         UnresolvedCall();
         goto B51;
 
-    B35:
-        if (x22 == 0) goto B95;
+    B97:
+        if (x21 == 0) goto B95;
         if (x9 == 0) goto B40;
 
     B38:
@@ -2416,15 +2529,15 @@ class DeckEditCardSelectDialog
     B40:
         UnresolvedCall();
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B43;
-        goto B70;
+        if ((w0 & (1UL << 0)) == 0) goto B98;
+        goto B101;
 
     B42:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) != 0) goto B70;
+        if ((w0 & (1UL << 0)) != 0) goto B101;
 
-    B43:
-        if (x22 == 0) goto B95;
+    B98:
+        if (x21 == 0) goto B95;
         if (x9 == 0) goto B48;
 
     B46:
@@ -2454,7 +2567,8 @@ class DeckEditCardSelectDialog
         if (x21 == 0) goto B95;
         DeckView.DeckData.GetTotalPowerIncludeBuff(/* … */);
 
-    B57:
+    B99:
+        DeckEditCardSelectDialog.UpdateAfterTotalPower(/* … */);
         if (x0 == 0) goto B95;
         TailCall(Sekai.UIPartsNumberChanger.SetUpChangeAfterColorFormat);
 
@@ -2464,7 +2578,7 @@ class DeckEditCardSelectDialog
 
     B60:
         DeckView.DeckData.GetSameCharacterMember(/* … */);
-        if (x0 == 0) goto B70;
+        if (x0 == 0) goto B101;
         if (x0 == 0) goto B95;
         DeckView.DeckData.RemoveCharacter(/* … */);
         if (x0 == 0) goto B95;
@@ -2484,8 +2598,8 @@ class DeckEditCardSelectDialog
         if (x8 != 0) goto B89;
         goto B95;
 
-    B70:
-        if (x22 == 0) goto B95;
+    B101:
+        if (x21 == 0) goto B95;
         if (x9 == 0) goto B75;
 
     B73:
@@ -2518,9 +2632,10 @@ class DeckEditCardSelectDialog
         DeckView.DeckData.RefreshMemberInfo(/* … */);
         if (x0 == 0) goto B95;
         DeckView.DeckData.GetTotalPowerIncludeBuff(/* … */);
+        DeckEditCardSelectDialog.UpdateAfterTotalPower(/* … */);
         if (x0 == 0) goto B95;
         CardViewDataBase.ExistsCard(/* … */);
-        if (x21 == 0) goto B95;
+        if (x22 == 0) goto B95;
         UIPartsNumberChanger.SetUpChangeAfterColorFormat(/* … */);
         if (x0 != 0) goto B92;
         goto B95;
@@ -2531,8 +2646,9 @@ class DeckEditCardSelectDialog
     B89:
         if (x0 == 0) goto B95;
 
-    B90:
+    B104:
         DeckView.DeckData.GetTotalPowerIncludeBuff(/* … */);
+        DeckEditCardSelectDialog.UpdateAfterTotalPower(/* … */);
         if (x0 == 0) goto B95;
         UIPartsNumberChanger.SetUpChangeAfterColorFormat(/* … */);
         if (x0 == 0) goto B95;
@@ -2543,7 +2659,7 @@ class DeckEditCardSelectDialog
         TailCall(Unresolved);
 
     B94:
-        if (x0 != 0) goto B90;
+        if (x0 != 0) goto B104;
 
     B95:
         UnresolvedCall();

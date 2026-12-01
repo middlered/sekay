@@ -25,10 +25,10 @@ class PresentHistoryView
         UI.PresentHistoryCell.Setup(/* … */);
         return;
 
-    B7:
+    B8:
         UnresolvedCall();
 
-    B8:
+    B7:
         UnresolvedCall();
     }
 
@@ -84,16 +84,16 @@ class PresentHistoryView
     B12:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x20 != 0) goto B15;
+        if (x20 != 0) goto B20;
         goto B19;
 
     B14:
         CallIndirect(x8);
         if (x20 == 0) goto B19;
 
-    B15:
+    B20:
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
@@ -106,7 +106,7 @@ class PresentHistoryView
 
     public override void Show(UserPresent userPresent, Action<string, int> onClickReceive)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -127,20 +127,20 @@ class PresentHistoryView
     B6:
         UnresolvedCall();
         if (x20 == 0) goto B24;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B9:
-        if (x22 != 0) goto B13;
-        if (w9 != 0) goto B12;
+    B25:
+        if (x1 != 0) goto B27;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B12:
+    B26:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B27:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();

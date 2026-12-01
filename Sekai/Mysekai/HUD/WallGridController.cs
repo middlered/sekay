@@ -5,12 +5,12 @@ class WallGridController
 {
     static WallGridController()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         TailCall(Unresolved);
@@ -81,11 +81,12 @@ class WallGridController
 
     public void RefreshLineView(GridBound bound)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B10:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
@@ -109,43 +110,40 @@ class WallGridController
 
     public void RefreshTileView(WallGridModel wallModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B20;
+    B22:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         if (x21 == 0) goto B20;
         // cmp w8, #1
         if (ArmCondition.LT) goto B20;
-        if (x19 == 0) goto B15;
+        if (x19 == 0) goto B28;
         goto B9;
 
-    B21:
-        Mysekai.HUD.WallGridModel.GetModel(/* … */);
-        Mysekai.HUD.WallTileGridController.Refresh(/* … */);
-
-    B8:
-        // cmp x22, x8
+    B25:
+        // cmp x23, x8
         if (ArmCondition.GE) goto B20;
 
     B9:
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
-        goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B25;
+        goto B26;
 
     B12:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
+        if ((w0 & (1UL << 0)) != 0) goto B25;
 
-    B13:
-        if (x20 != 0) goto B21;
+    B26:
+        if (x20 == 0) goto B29;
+        Mysekai.HUD.WallGridModel.GetModel(/* … */);
+        Mysekai.HUD.WallTileGridController.Refresh(/* … */);
+        goto B25;
 
-    B14:
-        UnresolvedCall();
-
-    B15:
+    B28:
 
     B16:
         if (w8 != 0) goto B18;
@@ -153,21 +151,25 @@ class WallGridController
 
     B18:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B14;
+        if ((w0 & (1UL << 0)) == 0) goto B29;
         // cmp x20, x8
         if (ArmCondition.LT) goto B16;
 
     B20:
         return;
+
+    B29:
+        UnresolvedCall();
     }
 
     public void SetHide()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B22;
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B8;
@@ -225,11 +227,12 @@ class WallGridController
 
     public void SetShow()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B22;
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B8;

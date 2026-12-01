@@ -54,12 +54,12 @@ class MusicViewDataCache
     B7:
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -175,7 +175,7 @@ class MusicViewDataCache
 
     public UniTask CreateCacheAsync()
     {
-        // Async MoveNext: 3452 bytes, 202 blocks, 79 conditional branches.
+        // Async MoveNext: 3424 bytes, 200 blocks, 78 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
@@ -199,11 +199,11 @@ class MusicViewDataCache
         // Async call: System.Threading.CancellationTokenSource.Cancel x2
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 3464 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3436 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -260,12 +260,12 @@ class MusicViewDataCache
     B11:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B36;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -302,12 +302,12 @@ class MusicViewDataCache
     B28:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B36;
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
         goto B34;
 
-    B32:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B34;
 
     B33:
@@ -401,10 +401,10 @@ class MusicViewDataCache
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

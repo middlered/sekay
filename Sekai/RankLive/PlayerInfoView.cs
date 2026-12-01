@@ -12,7 +12,7 @@ class PlayerInfoView
     {
         if (x0 == 0) goto B5;
         UI.CustomTextMesh.SetText(/* … */);
-        // cmp w8, #0x3e7
+        // cmp w21, #0x3e7
         if (x0 == 0) goto B5;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B5;
@@ -101,10 +101,10 @@ class PlayerInfoView
 
     public float get_Alpha()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

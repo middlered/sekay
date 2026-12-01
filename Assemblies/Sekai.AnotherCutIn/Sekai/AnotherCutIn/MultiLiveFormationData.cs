@@ -27,7 +27,7 @@ class MultiLiveFormationData
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B16;
         UnresolvedCall();
-        if (x21 == 0) goto B11;
+        if (x22 == 0) goto B11;
         UnresolvedCall();
         if (x0 == 0) goto B17;
 

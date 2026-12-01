@@ -5,14 +5,18 @@ class InverseCommand
 {
     public InverseCommand(IContentAccesable accesable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B33:
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
 
-    B4:
+    B34:
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B32;
@@ -117,29 +121,29 @@ class InverseCommand
         CallIndirect(x8);
         if (x0 == 0) goto B14;
 
-    B8:
+    B17:
         _ = UnityEngine.Transform.localScale;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B18;
 
     B10:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B18:
         UnresolvedCall();
-        goto B16;
+        goto B19;
 
     B13:
         CallIndirect(x8);
-        if (x0 != 0) goto B8;
+        if (x0 != 0) goto B17;
 
     B14:
         UnresolvedCall();
 
     B15:
 
-    B16:
+    B19:
         TailJumpIndirect(x2);
     }
 

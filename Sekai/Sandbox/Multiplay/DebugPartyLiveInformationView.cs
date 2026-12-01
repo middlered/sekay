@@ -10,12 +10,12 @@ class DebugPartyLiveInformationView
 
     public void SetTitleText(string content)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         System.String.Concat(/* … */);
-        if (x20 == 0) goto B4;
+        if (x19 == 0) goto B4;
         TailJumpIndirect(x3);
 
     B4:

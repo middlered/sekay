@@ -5,7 +5,7 @@ class CharacterRotateClip
 {
     public CharacterRotateClip()
     {
-        TailCall(UnityEngine.Playables.PlayableAsset..ctor);
+        TailCall(Sekai.MCTimeline.MCTimelineBaseClip..ctor);
     }
 
     public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)
@@ -55,10 +55,10 @@ class CharacterRotateClip
 
     public double get_Duration()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -84,10 +84,10 @@ class CharacterRotateClip
 
     public void set_Duration(double value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Timeline.TimelineClip.set_duration);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

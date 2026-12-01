@@ -12,7 +12,7 @@ class CustomFixturePhotoBuilder
 
     public override UniTask Build(CancellationToken token)
     {
-        // Async MoveNext: 2092 bytes, 107 blocks, 34 conditional branches.
+        // Async MoveNext: 2084 bytes, 107 blocks, 34 conditional branches.
         // Async call: Sekai.AssetBundleNames.GetMysekaiCustomFixtureAttachName x1
         // Async call: Sekai.Mysekai.CustomFixtureBuilderBase.InstantiateAttachModel x1
         // Async call: Sekai.Mysekai.CustomFixtureBuilderBase.ReplaceTexture x1
@@ -31,11 +31,11 @@ class CustomFixturePhotoBuilder
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Renderer.get_materials x1
         // Async call: UnityEngine.Renderer.set_materials x1
-        // Generated implementations: 2, 2104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2096 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

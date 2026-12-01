@@ -5,7 +5,7 @@ class BookMarkRenameDialog
 {
     public BookMarkRenameDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     public void Setup(string scenarioText, Action<string, BookmarkNameEditStatusType> onClickOk)

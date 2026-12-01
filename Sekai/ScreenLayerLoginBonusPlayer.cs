@@ -10,7 +10,7 @@ class ScreenLayerLoginBonusPlayer
 
     private void ChainLoginBonus(List<UserLoginBonus> bonuses)
     {
-        // Generated implementations: 4, 268 bytes total.
+        // Generated implementations: 4, 256 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -119,20 +119,20 @@ class ScreenLayerLoginBonusPlayer
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B50;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B51;
         UnresolvedCall();
 
-    B37:
-        if (x23 != 0) goto B41;
-        if (w9 != 0) goto B40;
+    B51:
+        if (x1 != 0) goto B53;
+        if (w9 != 0) goto B52;
         UnresolvedCall();
 
-    B40:
+    B52:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B41:
+    B53:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B50;
@@ -192,10 +192,10 @@ class ScreenLayerLoginBonusPlayer
 
     protected override void OnInitComponent()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         if (x0 == 0) goto B4;
         TailCall(Sekai.OutGameController.PlayBgm);
 

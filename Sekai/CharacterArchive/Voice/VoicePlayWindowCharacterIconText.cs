@@ -11,21 +11,21 @@ class VoicePlayWindowCharacterIconText
     public void Initialize(CharacterArchiveVoicePlayDialogVoiceConfiguration configuration)
     {
         if (x1 == 0) goto B15;
-        if (x0 == 0) goto B6;
+        _ = CharacterArchive.Voice.CharacterArchiveVoicePlayDialogVoiceConfiguration.ShouldShowCharacterIcon;
+        if (w0 == 0) goto B6;
         UIPartsSmallCharacterIconConfigurationFactory.Create(/* … */);
         if (x0 == 0) goto B15;
         UIPartsCharacterSmallIcon.Setup(/* … */);
         if (x0 == 0) goto B15;
         UIPartsCharacterSmallIcon.Show(/* … */);
-        if (x0 != 0) goto B8;
-        goto B15;
+        goto B20;
 
     B6:
         if (x0 == 0) goto B15;
         UIPartsCharacterSmallIcon.Hide(/* … */);
-        if (x0 == 0) goto B15;
 
-    B8:
+    B20:
+        if (x0 == 0) goto B15;
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B15;
         _ = TMPro.TMP_Text.rectTransform;
@@ -35,10 +35,10 @@ class VoicePlayWindowCharacterIconText
         CallIndirect(x9);
         if (x20 == 0) goto B15;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B14:
+    B21:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -57,10 +57,10 @@ class VoicePlayWindowCharacterIconText
         // Async call: UnityEngine.RectTransform.get_rect x1
         // Async call: UnityEngine.RectTransform.set_sizeDelta x1
         // Generated implementations: 2, 756 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -70,10 +70,10 @@ class VoicePlayWindowCharacterIconText
 
     public float get_ContentsWidth()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

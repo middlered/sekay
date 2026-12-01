@@ -23,7 +23,7 @@ class LayoutEditorStateBase
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B5:
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B6:
         UnresolvedCall();
@@ -33,7 +33,7 @@ class LayoutEditorStateBase
     B8:
         if ((w9 & (1UL << 0)) == 0) goto B6;
 
-    B9:
+    B15:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -84,10 +84,10 @@ class LayoutEditorStateBase
 
     public void FillHidedFixtureGrid(MysekaiLayoutType layoutType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.SiteLayoutEditor.FillHidedFixtureGrid);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -119,7 +119,7 @@ class LayoutEditorStateBase
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B5:
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B6:
         UnresolvedCall();
@@ -129,7 +129,7 @@ class LayoutEditorStateBase
     B8:
         if ((w9 & (1UL << 0)) == 0) goto B6;
 
-    B9:
+    B12:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -154,7 +154,7 @@ class LayoutEditorStateBase
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B5:
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B6:
         UnresolvedCall();
@@ -164,7 +164,7 @@ class LayoutEditorStateBase
     B8:
         if ((w9 & (1UL << 0)) == 0) goto B6;
 
-    B9:
+    B12:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -208,19 +208,19 @@ class LayoutEditorStateBase
         // cmp w8, #2
         if (ArmCondition.EQ) goto B9;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B14;
         if (w8 != 0) goto B11;
-        goto B10;
+        goto B15;
 
-    B9:
-
-    B10:
+    B14:
         CallIndirect(x9);
 
     B11:
         return;
 
-    B12:
+    B9:
+
+    B15:
         CallIndirect(x9);
         return;
 
@@ -240,42 +240,42 @@ class LayoutEditorStateBase
 
     public void OnReceiveGesture(GestureEventData data)
     {
-        if (x1 == 0) goto B15;
+        if (x1 == 0) goto B24;
         // cmp w8, #0x10
         if (ArmCondition.LE) goto B6;
         // cmp w8, #0x20
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B22;
         // cmp w8, #0x40
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B20;
         // cmp w8, #0x80
-        if (ArmCondition.NE) goto B10;
+        if (ArmCondition.NE) goto B19;
         TailCall(Sekai.Mysekai.LayoutEditorStateBase.OnReceiveLongTapEventData);
 
     B6:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B23;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B21;
         // cmp w8, #0x10
-        if (ArmCondition.NE) goto B10;
+        if (ArmCondition.NE) goto B19;
         TailCall(Sekai.Mysekai.LayoutEditorStateBase.OnReceiveDragEventData);
 
-    B10:
+    B19:
         return;
 
-    B11:
+    B20:
         TailJumpIndirect(x3);
 
-    B12:
+    B21:
         TailJumpIndirect(x3);
 
-    B13:
+    B22:
         TailJumpIndirect(x3);
 
-    B14:
+    B23:
         TailCall(Sekai.Mysekai.LayoutEditorStateBase.OnReceiveTapEventData);
 
-    B15:
+    B24:
         UnresolvedCall();
     }
 
@@ -446,10 +446,10 @@ class LayoutEditorStateBase
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if (w0 == 0) goto B7;
         Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -507,10 +507,10 @@ class LayoutEditorStateBase
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B11;
         _ = Mysekai.FixtureController.FixtureId;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B6:
+    B14:
         Mysekai.MysekaiFixtureUtility.GetPutLayoutType(/* … */);
         Mysekai.LayoutEditorStateBase.RemoveFixtureIfNeeded(/* … */);
         UnresolvedCall();

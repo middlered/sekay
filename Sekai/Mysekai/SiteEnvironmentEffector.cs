@@ -10,20 +10,19 @@ class SiteEnvironmentEffector
 
     private UniTask DestroyOnTime()
     {
-        // Async MoveNext: 1628 bytes, 107 blocks, 46 conditional branches.
+        // Async MoveNext: 1428 bytes, 92 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
+        // Async call: Sekai.Mysekai.SiteEnvironmentEffector.IsActiveParticle x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.Object.Destroy x1
         // Async call: UnityEngine.Object.op_Equality x2
-        // Async call: UnityEngine.Object.op_Inequality x1
-        // Async call: UnityEngine.ParticleSystem.get_isPlaying x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1640 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1440 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -103,7 +102,7 @@ class SiteEnvironmentEffector
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B10;
         _ = UnityEngine.Transform.parent;
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B7;
 
@@ -112,7 +111,7 @@ class SiteEnvironmentEffector
     B7:
         return;
 
-    B8:
+    B13:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B6;
@@ -136,7 +135,7 @@ class SiteEnvironmentEffector
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B10;
         _ = UnityEngine.Transform.parent;
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B7;
 
@@ -145,7 +144,7 @@ class SiteEnvironmentEffector
     B7:
         return;
 
-    B8:
+    B13:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B6;
@@ -174,17 +173,17 @@ class SiteEnvironmentEffector
     B7:
         if (w20 == 0) goto B11;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B10:
+    B18:
         TailCall(UnityEngine.Object.Destroy);
 
     B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B13:
+    B19:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

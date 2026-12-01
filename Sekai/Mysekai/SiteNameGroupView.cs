@@ -51,7 +51,7 @@ class SiteNameGroupView
     public void Setup(int resourceId, string resourceType, List<int> mysekaiSiteIds, Func<UniTask> onChangeSite)
     {
         // Generated implementations: 2, 156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -66,10 +66,10 @@ class SiteNameGroupView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B58:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B57;
+        if (x27 == 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -104,14 +104,15 @@ class SiteNameGroupView
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B57;
         if (x0 == 0) goto B51;
-        goto B49;
+        goto B60;
 
-    B18:
+    B46:
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 != 0) goto B49;
-        goto B57;
+        if (x8 == 0) goto B57;
 
-    B20:
+    B60:
+        // cmp x24, x9
+        if (ArmCondition.GE) goto B52;
         if (x9 == 0) goto B57;
         // cmp x24, x10
         if (ArmCondition.HS) goto B56;
@@ -126,7 +127,7 @@ class SiteNameGroupView
         UnresolvedCall();
         if (x8 == 0) goto B57;
         Mysekai.SiteMapUtility.IsReleasedMysekaiSite(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B33;
+        if ((w0 & (1UL << 0)) == 0) goto B63;
         if (x25 == 0) goto B57;
         UI.UIPartsCommonBalloon.Hide(/* … */);
         if (x22 != 0) goto B43;
@@ -135,10 +136,10 @@ class SiteNameGroupView
     B30:
         if (x22 == 0) goto B57;
         _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B18;
-        goto B57;
+        if (x0 == 0) goto B57;
+        goto B46;
 
-    B33:
+    B63:
         if (x8 == 0) goto B57;
         Mysekai.SiteMapUtility.GetMysekaiSiteReleaseRank(/* … */);
         UnresolvedCall();
@@ -175,13 +176,7 @@ class SiteNameGroupView
         UI.UIPartsCommonButton.RemoveAllAndAddListener(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B57;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B57;
-
-    B49:
-        // cmp x24, x9
-        if (ArmCondition.LT) goto B20;
-        goto B52;
+        goto B46;
 
     B51:
         // cmp w8, #1
@@ -208,15 +203,12 @@ class SiteNameGroupView
 
     private void SetupTutorialButtonEnable()
     {
-        if (w8 == 0) goto B3;
-        if (w8 != 0) goto B4;
-        goto B5;
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
-        if (w8 == 0) goto B5;
 
-    B4:
+    B25:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         _ = Mysekai.MysekaiMenuUIContent.TutorialEnableMap;
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
@@ -226,6 +218,10 @@ class SiteNameGroupView
     B6:
         if (x8 == 0) goto B22;
         goto B9;
+
+    B26:
+        _ = UnityEngine.Component.transform;
+        CP.GameObjectUtility.DestroyInTransform(/* … */);
 
     B8:
         if (x8 == 0) goto B22;
@@ -249,10 +245,7 @@ class SiteNameGroupView
         if (x0 == 0) goto B22;
         UI.CustomButton.ShowCover(/* … */);
         if (x8 == 0) goto B22;
-        if (x0 == 0) goto B22;
-        _ = UnityEngine.Component.transform;
-        CP.GameObjectUtility.DestroyInTransform(/* … */);
-        goto B8;
+        if (x0 != 0) goto B26;
 
     B22:
         UnresolvedCall();
@@ -261,35 +254,34 @@ class SiteNameGroupView
     private void ShowLockedInfoBalloon(int index)
     {
         if (x8 == 0) goto B12;
-        goto B10;
+        goto B14;
 
     B2:
         if (x20 == 0) goto B12;
 
-    B3:
+    B13:
         UI.UIPartsCommonBalloon.Hide(/* … */);
-        if (x8 != 0) goto B10;
-        goto B12;
+        if (x8 == 0) goto B12;
 
-    B5:
+    B14:
+        // cmp x21, x9
+        if (ArmCondition.GE) goto B11;
         // cmp x22, x21
         if (ArmCondition.NE) goto B2;
         if (x20 == 0) goto B12;
         _ = UI.UIPartsCommonBalloon.IsHide;
-        if (w0 == 0) goto B3;
+        if (w0 == 0) goto B13;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;
         UnityEngine.GameObject.SetActive(/* … */);
         UI.UIPartsCommonBalloon.Show(/* … */);
-        if (x8 == 0) goto B12;
-
-    B10:
-        // cmp x21, x9
-        if (ArmCondition.LT) goto B5;
-        return;
+        if (x8 != 0) goto B14;
 
     B12:
         UnresolvedCall();
+
+    B11:
+        return;
     }
 
     private void ShowSiteChangeDialog(int resourceId, string resourceType, MasterMysekaiSite site, Func<UniTask> onChangeSite)
@@ -319,14 +311,14 @@ class SiteNameGroupView
 
     B5:
         Mysekai.MysekaiUtility.IsDropMaterialSite(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B7:
+    B18:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x22 == 0) goto B15;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B15;

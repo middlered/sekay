@@ -36,10 +36,10 @@ class PurchaseInformationDialog
 
     public void Execute()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -120,12 +120,12 @@ class PurchaseInformationDialog
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -134,12 +134,12 @@ class PurchaseInformationDialog
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -148,12 +148,12 @@ class PurchaseInformationDialog
     B16:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B42:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -186,24 +186,24 @@ class PurchaseInformationDialog
 
     B29:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
 
-    B36:
+    B43:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B25;
         UnresolvedCall();
 
-    B39:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

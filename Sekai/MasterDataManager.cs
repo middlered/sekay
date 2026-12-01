@@ -5,13 +5,13 @@ class MasterDataManager
 {
     static MasterDataManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         UnresolvedCall();
@@ -41,7 +41,7 @@ class MasterDataManager
 
     public bool AnyMasterCostume3dModelAvailablePatterns(int hairId, int accessoryId, UnitType selectUnitType)
     {
-        // Generated implementations: 1, 84 bytes total.
+        // Generated implementations: 1, 76 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -73,16 +73,16 @@ class MasterDataManager
     public bool CheckExistMasterMusicAssetVariant(MasterMusicAll musicAll, MusicAssetType type)
     {
         // Generated implementations: 1, 108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass495_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass499_0>(/* … */);
         if (x20 == 0) goto B17;
         if (x8 == 0) goto B17;
         if (x8 == 0) goto B15;
@@ -91,9 +91,9 @@ class MasterDataManager
         // cmp w8, #1
         if (ArmCondition.LT) goto B15;
 
-    B9:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass495_1>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass499_1>(/* … */);
         if (x21 == 0) goto B17;
         UnresolvedCall();
         // cmp x25, x8
@@ -105,7 +105,7 @@ class MasterDataManager
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
         // cmp x25, x8
-        if (ArmCondition.LT) goto B9;
+        if (ArmCondition.LT) goto B20;
         goto B16;
 
     B15:
@@ -181,23 +181,23 @@ class MasterDataManager
         if (ArmCondition.LT) goto B24;
         goto B11;
 
-    B10:
-        // cmp w24, w8
+    B37:
+        // cmp w25, w8
         if (ArmCondition.GE) goto B24;
 
     B11:
         if (x21 == 0) goto B34;
         System.Enum.ToString(/* … */);
         System.String.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B37;
         System.Enum.ToString(/* … */);
         System.String.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B37;
         System.Enum.ToString(/* … */);
         System.String.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B37;
         UnresolvedCall();
-        goto B10;
+        goto B37;
 
     B16:
         if (ArmCondition.LT) goto B34;
@@ -333,12 +333,12 @@ class MasterDataManager
     B13:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B252;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B252:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -347,12 +347,12 @@ class MasterDataManager
     B19:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B253;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B253:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -386,12 +386,12 @@ class MasterDataManager
     B34:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B107;
-        if ((w9 & (1UL << 0)) != 0) goto B38;
+        if ((w9 & (1UL << 0)) != 0) goto B254;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B39;
         goto B40;
 
-    B38:
+    B254:
         if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B39:
@@ -400,12 +400,12 @@ class MasterDataManager
     B40:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B43;
+        if ((w9 & (1UL << 0)) != 0) goto B255;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B44;
         goto B45;
 
-    B43:
+    B255:
         if ((w9 & (1UL << 0)) != 0) goto B45;
 
     B44:
@@ -414,12 +414,12 @@ class MasterDataManager
     B45:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B48;
+        if ((w9 & (1UL << 0)) != 0) goto B256;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B49;
         goto B50;
 
-    B48:
+    B256:
         if ((w9 & (1UL << 0)) != 0) goto B50;
 
     B49:
@@ -430,12 +430,12 @@ class MasterDataManager
         UnresolvedCall();
         if (x0 == 0) goto B156;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        if ((w9 & (1UL << 0)) != 0) goto B54;
+        if ((w9 & (1UL << 0)) != 0) goto B257;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B55;
         goto B56;
 
-    B54:
+    B257:
         if ((w9 & (1UL << 0)) != 0) goto B56;
 
     B55:
@@ -565,12 +565,12 @@ class MasterDataManager
         if ((w0 & (1UL << 0)) == 0) goto B34;
         if (x0 == 0) goto B161;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B103;
+        if ((w9 & (1UL << 0)) != 0) goto B258;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B104;
         goto B105;
 
-    B103:
+    B258:
         if ((w9 & (1UL << 0)) != 0) goto B105;
 
     B104:
@@ -616,12 +616,12 @@ class MasterDataManager
     B118:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B135;
-        if ((w9 & (1UL << 0)) != 0) goto B122;
+        if ((w9 & (1UL << 0)) != 0) goto B259;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B123;
         goto B124;
 
-    B122:
+    B259:
         if ((w9 & (1UL << 0)) != 0) goto B124;
 
     B123:
@@ -699,10 +699,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B152:
-        if (w8 != 0) goto B154;
+        if (w8 != 0) goto B261;
         UnresolvedCall();
 
-    B154:
+    B261:
         TailCall(CP.LogUtility.LogError);
 
     B155:
@@ -934,7 +934,7 @@ class MasterDataManager
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x22 == 0) goto B8;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -961,8 +961,8 @@ class MasterDataManager
 
     public bool ExistsMasterEventStoryFromEventId(int eventId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -970,9 +970,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass438_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass441_0>(/* … */);
         if (x20 == 0) goto B10;
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B9;
@@ -994,17 +994,17 @@ class MasterDataManager
 
     public bool ExistsMasterGachaTabChild(int id)
     {
-        // Generated implementations: 1, 268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 264 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass498_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass502_0>(/* … */);
         if (x20 == 0) goto B10;
         if (x0 == 0) goto B10;
         _ = CachedMaserDataAll.GachaData;
@@ -1027,16 +1027,16 @@ class MasterDataManager
 
     public bool ExistsSubGameCharacter(int subGameCharacterId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass537_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass541_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x8 == 0) goto B7;
         if (x19 == 0) goto B6;
@@ -1053,17 +1053,17 @@ class MasterDataManager
 
     public bool ExistsVirtualItemRelation(int virtualLiveItemId, MasterVirtualItemRelation[] virtualItemRelations)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass530_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass534_0>(/* … */);
         if (x21 == 0) goto B6;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
@@ -1080,17 +1080,17 @@ class MasterDataManager
 
     public bool ExistsVirtualLiveCheerMessageRelation(int virtualLiveCheerMessageId, MasterVirtualLiveCheerMessageRelation[] virtualLiveCheerMessageRelations)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass529_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass533_0>(/* … */);
         if (x21 == 0) goto B6;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
@@ -1107,16 +1107,16 @@ class MasterDataManager
 
     public bool ExistsVirtualLiveCheerMessageRelationByVirtualLiveCheerMessageId(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass528_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass532_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x8 == 0) goto B7;
         if (x19 == 0) goto B6;
@@ -1635,16 +1635,16 @@ class MasterDataManager
 
     public MasterLimitedTimeMusic[] GetAllMasterLimitedTimeMusics()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public IEnumerable<MasterMysekaiCharacterTalk> GetAllMasterMysekaiCharacterTalk()
     {
-        // Generated implementations: 1, 204 bytes total.
+        // Generated implementations: 1, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1679,7 +1679,7 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkTweetHousingRoomSiteEntry[] GetAllMasterMysekaiCharacterTalkTweetHousingRoomSiteEntry()
     {
-        // Generated implementations: 1, 204 bytes total.
+        // Generated implementations: 1, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1712,7 +1712,7 @@ class MasterDataManager
 
     public IEnumerable<MasterMysekaiCharacterTalkTweetGreeting> GetAllMysekaiGreeting()
     {
-        // Generated implementations: 1, 204 bytes total.
+        // Generated implementations: 1, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1747,7 +1747,7 @@ class MasterDataManager
 
     public IEnumerable<MasterMysekaiCharacterTalkSomeCharacterTalk> GetAllMysekaiTalkSomeCharacterTimeline()
     {
-        // Generated implementations: 1, 204 bytes total.
+        // Generated implementations: 1, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1782,7 +1782,7 @@ class MasterDataManager
 
     public Dictionary<int, MasterSystemLive2D> GetAllSystemLive2Ds()
     {
-        // Generated implementations: 5, 904 bytes total.
+        // Generated implementations: 5, 892 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1909,9 +1909,9 @@ class MasterDataManager
 
     B2:
         if (x8 == 0) goto B24;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B33;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B9;
+        if (ArmCondition.LT) goto B25;
 
     B6:
         if (x0 == 0) goto B24;
@@ -1919,19 +1919,36 @@ class MasterDataManager
         if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B6;
 
-    B9:
-        goto B11;
-
-    B10:
-
-    B11:
+    B25:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B20;
         if ((w8 & (1UL << 0)) == 0) goto B21;
 
-    B13:
+    B27:
         if (w8 == 0) goto B22;
+
+    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+
+    B29:
+        UnresolvedCall();
+
+    B30:
+        if (w8 != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
+        goto B35;
+
+    B33:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B36;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
+
+    B13:
+        if (w8 == 0) goto B38;
 
     B14:
         if ((w8 & (1UL << 0)) != 0) goto B16;
@@ -1940,10 +1957,12 @@ class MasterDataManager
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B18:
+    B34:
+
+    B35:
         CP.LogUtility.LogError(/* … */);
 
     B19:
@@ -1951,13 +1970,26 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
 
     B21:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B28;
 
     B22:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B29;
+        goto B30;
+
+    B36:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B37:
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
+
+    B38:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B15;
         goto B16;
@@ -2036,16 +2068,16 @@ class MasterDataManager
 
     public IEnumerable<MasterAnother3dmvCutIn> GetAnother3DMVCutInsByCardId(int cardId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass533_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass537_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x8 == 0) goto B6;
         if (x19 == 0) goto B6;
@@ -2083,30 +2115,30 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B58;
 
-    B10:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+    B57:
+        if ((w9 & (1UL << 0)) != 0) goto B58;
 
     B11:
         UnresolvedCall();
 
-    B12:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B38;
+        if (x20 == 0) goto B38;
         // cmp w8, #6
         if (ArmCondition.NE) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
 
-    B16:
+    B59:
         UnresolvedCall();
-        if (w8 == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
@@ -2115,7 +2147,7 @@ class MasterDataManager
         if (w8 != 0) goto B26;
         goto B25;
 
-    B22:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -2139,13 +2171,13 @@ class MasterDataManager
         // cmp w8, w19
         if (ArmCondition.NE) goto B6;
         // cmp w8, #7
-        if (ArmCondition.EQ) goto B33;
+        if (ArmCondition.EQ) goto B61;
         // cmp w8, #6
         if (ArmCondition.NE) goto B6;
         UnresolvedCall();
         goto B6;
 
-    B33:
+    B61:
         UnresolvedCall();
         goto B6;
 
@@ -2171,28 +2203,28 @@ class MasterDataManager
 
     B41:
         UnresolvedCall();
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
 
-    B52:
+    B62:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B55;
+        if (ArmCondition.NE) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B35;
         UnresolvedCall();
 
-    B55:
+    B65:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2200,8 +2232,8 @@ class MasterDataManager
 
     public MasterBeginnerLoginBonus GetBeginnerLoginBonusFromDay(int loginBonusId, int day)
     {
-        // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2212,9 +2244,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass370_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass373_0>(/* … */);
         if (x22 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B6;
@@ -2366,16 +2398,16 @@ class MasterDataManager
 
     public MasterCardExtra GetCardExtra(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass540_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass544_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x8 == 0) goto B7;
         if (x19 == 0) goto B6;
@@ -2393,8 +2425,8 @@ class MasterDataManager
 
     public MasterCardExtra GetCardExtraByCardId(int cardId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2402,9 +2434,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass539_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass543_0>(/* … */);
         if (x21 == 0) goto B9;
         if (x8 == 0) goto B9;
         if (x19 == 0) goto B8;
@@ -2788,7 +2820,7 @@ class MasterDataManager
     public MasterBirthdayParty[] GetCurrentMasterBirthdayPartyByMysekaiLoginTime()
     {
         // Generated implementations: 1, 132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2797,9 +2829,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass582_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass587_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         if (x20 == 0) goto B17;
@@ -2845,8 +2877,8 @@ class MasterDataManager
 
     public MasterChallengeLivePlayDayRewardPeriod GetCurrentMasterChallengeLivePlayDayRewardPeriod(long current = 0)
     {
-        // Generated implementations: 2, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 80 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2862,9 +2894,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B30:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass330_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass333_0>(/* … */);
         if (x21 == 0) goto B29;
         if (x8 == 0) goto B29;
         if (x9 == 0) goto B17;
@@ -2882,20 +2914,20 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B12:
-        if (x20 != 0) goto B16;
-        if (w9 != 0) goto B15;
+    B32:
+        if (x1 != 0) goto B35;
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B15:
+    B34:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B35:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
@@ -2957,12 +2989,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -3129,7 +3161,7 @@ class MasterDataManager
     public int[] GetEpisodeMusicVideoCostumeCharacter3DIdList(MasterEpisodeMusicVideoCostume episodeMaster)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3137,9 +3169,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        if (x20 == 0) goto B18;
+        if (x19 == 0) goto B18;
         if (x0 == 0) goto B18;
         if (w8 == 0) goto B17;
         // cmp w8, #1
@@ -3152,20 +3184,20 @@ class MasterDataManager
         if (ArmCondition.LS) goto B17;
         // cmp w8, #5
         if (ArmCondition.EQ) goto B17;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B12:
-        if (x20 != 0) goto B16;
-        if (w9 != 0) goto B15;
+    B23:
+        if (x1 != 0) goto B27;
+        if (w10 != 0) goto B26;
         UnresolvedCall();
 
-    B15:
+    B26:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B27:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
 
@@ -3193,7 +3225,7 @@ class MasterDataManager
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B31;
+        if (w0 == 0) goto B42;
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -3203,12 +3235,12 @@ class MasterDataManager
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -3234,12 +3266,14 @@ class MasterDataManager
         UnresolvedCall();
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B25:
+    B41:
         CP.LogUtility.LogError(/* … */);
-        goto B31;
+
+    B42:
+        return Result();
 
     B26:
         UnresolvedCall();
@@ -3350,7 +3384,7 @@ class MasterDataManager
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B31;
+        if (w0 == 0) goto B42;
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -3360,12 +3394,12 @@ class MasterDataManager
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -3391,12 +3425,14 @@ class MasterDataManager
         UnresolvedCall();
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B25:
+    B41:
         CP.LogUtility.LogError(/* … */);
-        goto B31;
+
+    B42:
+        return Result();
 
     B26:
         UnresolvedCall();
@@ -3484,9 +3520,9 @@ class MasterDataManager
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 == 0) goto B21;
-        if (x20 != 0) goto B25;
-        goto B22;
+        if (w9 == 0) goto B29;
+        if (x1 != 0) goto B33;
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -3501,20 +3537,20 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B21:
+    B29:
         UnresolvedCall();
-        if (x20 != 0) goto B25;
+        if (x1 != 0) goto B33;
 
-    B22:
-        if (w9 != 0) goto B24;
+    B30:
+        if (w10 != 0) goto B32;
         UnresolvedCall();
 
-    B24:
+    B32:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B25:
+    B33:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
 
@@ -3545,9 +3581,9 @@ class MasterDataManager
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 == 0) goto B21;
-        if (x20 != 0) goto B25;
-        goto B22;
+        if (w9 == 0) goto B29;
+        if (x1 != 0) goto B33;
+        goto B30;
 
     B10:
         if (x8 == 0) goto B18;
@@ -3580,20 +3616,20 @@ class MasterDataManager
         UnresolvedCall();
         goto B13;
 
-    B21:
+    B29:
         UnresolvedCall();
-        if (x20 != 0) goto B25;
+        if (x1 != 0) goto B33;
 
-    B22:
-        if (w9 != 0) goto B24;
+    B30:
+        if (w10 != 0) goto B32;
         UnresolvedCall();
 
-    B24:
+    B32:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B25:
+    B33:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
 
@@ -3656,7 +3692,7 @@ class MasterDataManager
 
     B21:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B34;
+        if ((w0 & (1UL << 0)) == 0) goto B60;
         if (x20 == 0) goto B45;
         if (x9 == 0) goto B27;
 
@@ -3678,27 +3714,27 @@ class MasterDataManager
         if (x0 == 0) goto B14;
         // cmp w8, #2
         if (ArmCondition.NE) goto B14;
-        if (x21 != 0) goto B35;
+        if (x20 != 0) goto B35;
         goto B42;
 
-    B34:
-        if (x21 == 0) goto B42;
+    B60:
+        if (x20 == 0) goto B42;
 
     B35:
-        if (x9 == 0) goto B39;
+        if (x9 == 0) goto B61;
 
     B37:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.EQ) goto B62;
         if (ArmCondition.NE) goto B37;
 
-    B39:
+    B61:
         UnresolvedCall();
-        goto B41;
+        goto B63;
 
-    B40:
+    B62:
 
-    B41:
+    B63:
         CallIndirect(x8);
 
     B42:
@@ -3734,7 +3770,7 @@ class MasterDataManager
         if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 != 0) goto B35;
+        if (x20 != 0) goto B35;
         goto B42;
 
     B58:
@@ -3822,21 +3858,25 @@ class MasterDataManager
     public List<MasterCharacter2D> GetGameCharacters2dInSpecifiedEpisode(StoryType storyType, int episodeId)
     {
         // Generated implementations: 2, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B18;
         MasterDataManager.GetMasterEpisodeCharacters(/* … */);
         if (w8 == 0) goto B5;
+
+    B3:
         if (x20 != 0) goto B9;
         goto B6;
+
+    B18:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        MasterDataManager.GetMasterEpisodeCharacters(/* … */);
+        if (w8 != 0) goto B3;
 
     B5:
         UnresolvedCall();
@@ -3933,8 +3973,8 @@ class MasterDataManager
 
     public MasterLimitedLoginBonus[] GetLimitedLoginBonusInSession()
     {
-        // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 56 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3946,9 +3986,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass372_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass375_0>(/* … */);
         if (x8 == 0) goto B24;
         if (x8 == 0) goto B12;
         if (w8 != 0) goto B6;
@@ -3982,10 +4022,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B19:
+    B27:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -4239,7 +4279,7 @@ class MasterDataManager
     public List<MasterLoginBonusLive2D> GetLoginBonusSystemLive2Ds(int characterId, UnitType unitType)
     {
         // Generated implementations: 1, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4252,9 +4292,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass376_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass379_0>(/* … */);
         if (x22 == 0) goto B22;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B8;
@@ -4265,7 +4305,7 @@ class MasterDataManager
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B7;
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
 
     B7:
         goto B9;
@@ -4294,7 +4334,7 @@ class MasterDataManager
     B16:
         CP.LogUtility.LogError(/* … */);
 
-    B17:
+    B25:
         return Result();
 
     B18:
@@ -4424,16 +4464,16 @@ class MasterDataManager
     public MasterAdReward GetMasterAdReward(string type)
     {
         // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass551_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass555_0>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         if (x8 == 0) goto B9;
@@ -4871,8 +4911,8 @@ class MasterDataManager
 
     public MasterAreaPlaylist GetMasterAreaPlaylistByAreaId(int areaId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4883,9 +4923,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass296_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass299_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B6;
@@ -4990,16 +5030,16 @@ class MasterDataManager
 
     public MasterAreaSpiritWorldTree GetMasterAreaSpiritWorldTree(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass549_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass553_0>(/* … */);
         if (x21 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -5013,17 +5053,17 @@ class MasterDataManager
 
     public MasterAreaSpiritWorldTree[] GetMasterAreaSpiritWorldTrees()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterAreaSpiritWorldTree[] GetMasterAreaSpiritWorldTreesInArea(int areaId)
     {
-        // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 2, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5034,9 +5074,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass548_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass552_0>(/* … */);
         if (x21 == 0) goto B11;
         if (x8 == 0) goto B11;
         UnresolvedCall();
@@ -5047,10 +5087,10 @@ class MasterDataManager
 
     B6:
         if (x20 != 0) goto B10;
-        if (w9 != 0) goto B9;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -5897,22 +5937,22 @@ class MasterDataManager
 
     public MasterBiilingProduct GetMasterBillingProduct(int groupId, BillingPlatformType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass388_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass391_0>(/* … */);
         if (x22 == 0) goto B11;
         if (x8 == 0) goto B7;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
@@ -5920,7 +5960,7 @@ class MasterDataManager
     B7:
         return Result();
 
-    B8:
+    B13:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -5996,7 +6036,7 @@ class MasterDataManager
 
     public MasterBiilingProduct GetMasterBillingProduct(string productId, BillingPlatformType platformType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6011,9 +6051,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B37:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass387_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass390_0>(/* … */);
         if (x20 == 0) goto B36;
         UnresolvedCall();
         if (x8 == 0) goto B11;
@@ -6080,9 +6120,9 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B34;
 
     B27:
-        if (w8 == 0) goto B35;
+        if (w8 == 0) goto B39;
 
-    B28:
+    B38:
 
     B29:
         CP.LogUtility.LogError(/* … */);
@@ -6104,11 +6144,11 @@ class MasterDataManager
 
     B34:
         UnresolvedCall();
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B38;
 
-    B35:
+    B39:
         UnresolvedCall();
-        goto B28;
+        goto B38;
 
     B36:
         UnresolvedCall();
@@ -6116,8 +6156,8 @@ class MasterDataManager
 
     public List<string> GetMasterBillingProductList()
     {
-        // Generated implementations: 2, 456 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 448 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6128,9 +6168,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass389_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass392_0>(/* … */);
         if (x20 == 0) goto B12;
         if (x8 == 0) goto B11;
         UnresolvedCall();
@@ -6277,8 +6317,8 @@ class MasterDataManager
 
     public MasterBillingShopItem[] GetMasterBillingShopItemsByProductGroupId(int productGroupId)
     {
-        // Generated implementations: 2, 80 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 72 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6295,9 +6335,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass383_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass386_0>(/* … */);
         if (x20 == 0) goto B31;
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B26;
@@ -6308,29 +6348,31 @@ class MasterDataManager
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
 
     B7:
         UnresolvedCall();
 
-    B8:
+    B33:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
-        goto B14;
+        goto B35;
 
-    B12:
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+    B34:
+        if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B13:
         UnresolvedCall();
 
-    B14:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
 
     B15:
         UnresolvedCall();
@@ -6365,10 +6407,6 @@ class MasterDataManager
         UnresolvedCall();
         goto B18;
 
-    B26:
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
-
     B28:
         if (x8 == 0) goto B31;
         if (x0 == 0) goto B31;
@@ -6379,6 +6417,10 @@ class MasterDataManager
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
 
+    B26:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        goto B33;
+
     B31:
         UnresolvedCall();
     }
@@ -6386,7 +6428,7 @@ class MasterDataManager
     public MasterBillingShopItem[] GetMasterBillingShopItemsByType(BillingShopItemType billingShopItemType)
     {
         // Generated implementations: 1, 148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6394,9 +6436,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass382_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass385_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B7;
@@ -6579,8 +6621,8 @@ class MasterDataManager
 
     public MasterBirthdayParty GetMasterBirthdayParty(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6591,9 +6633,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B33:
+    B34:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass578_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass583_0>(/* … */);
         if (x21 == 0) goto B31;
         if (x8 == 0) goto B7;
         if (x19 == 0) goto B7;
@@ -6683,8 +6725,8 @@ class MasterDataManager
 
     public MasterBirthdayPartyDeliveryPointBonus[] GetMasterBirthdayPartyDeliveryPointBonusesByPartyId(int birthdayPartyId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6694,9 +6736,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass586_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass591_0>(/* … */);
         if (x21 == 0) goto B17;
         if (x8 == 0) goto B6;
         if (x19 == 0) goto B6;
@@ -6786,8 +6828,8 @@ class MasterDataManager
 
     public MasterBirthdayPartyDeliveryReward[] GetMasterBirthdayPartyDeliveryRewardsByPartyId(int birthdayPartyId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6797,9 +6839,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass584_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass589_0>(/* … */);
         if (x21 == 0) goto B17;
         if (x8 == 0) goto B6;
         if (x19 == 0) goto B6;
@@ -6845,8 +6887,8 @@ class MasterDataManager
 
     public MasterBirthdayPartyDeliveryTotalReward[] GetMasterBirthdayPartyDeliveryTotalRewardsByPartyId(int birthdayPartyId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6856,9 +6898,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass585_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass590_0>(/* … */);
         if (x21 == 0) goto B17;
         if (x8 == 0) goto B6;
         if (x19 == 0) goto B6;
@@ -6904,8 +6946,8 @@ class MasterDataManager
 
     public MasterBirthdayPartyMysekaiFixture GetMasterBirthdayPartyMysekaiFixtureByFixtureId(int fixtureId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6914,9 +6956,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass588_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass593_0>(/* … */);
         if (x21 == 0) goto B17;
         if (x8 == 0) goto B6;
         if (x19 == 0) goto B6;
@@ -6962,8 +7004,8 @@ class MasterDataManager
 
     public MasterBirthdayPartyMysekaiFixture[] GetMasterBirthdayPartyMysekaiFixturesByPartyId(int birthdayPartyId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6973,9 +7015,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass587_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass592_0>(/* … */);
         if (x21 == 0) goto B17;
         if (x8 == 0) goto B6;
         if (x19 == 0) goto B6;
@@ -7021,8 +7063,8 @@ class MasterDataManager
 
     public MasterBirthdayPartyScenario[] GetMasterBirthdayPartyScenariosByPartyId(int birthdayPartyId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -7032,9 +7074,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass589_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass594_0>(/* … */);
         if (x21 == 0) goto B17;
         if (x8 == 0) goto B6;
         if (x19 == 0) goto B6;
@@ -7081,7 +7123,7 @@ class MasterDataManager
     public MasterBirthdayParty[] GetMasterBirthdayPartyWithinTime(long targetTime)
     {
         // Generated implementations: 1, 132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -7091,9 +7133,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass581_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass586_0>(/* … */);
         if (x21 == 0) goto B17;
         if (x8 == 0) goto B6;
         if (x19 == 0) goto B6;
@@ -7139,16 +7181,16 @@ class MasterDataManager
 
     public MasterBirthdayPartyScenario GetMasterBirthdayScenario(int masterBirthdayPartyId, int seq)
     {
-        // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 1, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass577_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass582_0>(/* … */);
         if (x22 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -7340,10 +7382,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B17:
+    B24:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -7832,9 +7874,9 @@ class MasterDataManager
 
     B2:
         if (x8 == 0) goto B24;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B33;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B9;
+        if (ArmCondition.LT) goto B25;
 
     B6:
         if (x0 == 0) goto B24;
@@ -7842,19 +7884,36 @@ class MasterDataManager
         if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B6;
 
-    B9:
-        goto B11;
-
-    B10:
-
-    B11:
+    B25:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B20;
         if ((w8 & (1UL << 0)) == 0) goto B21;
 
-    B13:
+    B27:
         if (w8 == 0) goto B22;
+
+    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+
+    B29:
+        UnresolvedCall();
+
+    B30:
+        if (w8 != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
+        goto B35;
+
+    B33:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B36;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
+
+    B13:
+        if (w8 == 0) goto B38;
 
     B14:
         if ((w8 & (1UL << 0)) != 0) goto B16;
@@ -7863,10 +7922,12 @@ class MasterDataManager
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B18:
+    B34:
+
+    B35:
         CP.LogUtility.LogError(/* … */);
 
     B19:
@@ -7874,13 +7935,26 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
 
     B21:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B28;
 
     B22:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B29;
+        goto B30;
+
+    B36:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B37:
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
+
+    B38:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B15;
         goto B16;
@@ -7958,7 +8032,7 @@ class MasterDataManager
         MasterDataManager.GetMasterCardCostume3DList(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B5;
+        if (x20 == 0) goto B5;
         TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindAll);
 
     B5:
@@ -7984,7 +8058,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -8005,9 +8079,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -8023,11 +8096,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -8035,7 +8149,7 @@ class MasterDataManager
 
     public List<MasterCardEpisode> GetMasterCardEpisodeByCardId(int cardId)
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -8548,7 +8662,7 @@ class MasterDataManager
 
     public List<MasterCardSupplyGroup> GetMasterCardSupplyGroupByGroupId(int groupId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -9022,7 +9136,7 @@ class MasterDataManager
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B18;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B18;
+        if ((w0 & (1UL << 0)) == 0) goto B55;
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -9035,12 +9149,12 @@ class MasterDataManager
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -9056,11 +9170,11 @@ class MasterDataManager
     B18:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B26;
-        if ((w8 & (1UL << 0)) == 0) goto B27;
+        if (x8 == 0) goto B63;
+        if ((w8 & (1UL << 0)) == 0) goto B64;
 
     B20:
-        if (w8 == 0) goto B28;
+        if (w8 == 0) goto B65;
 
     B21:
         if ((w8 & (1UL << 0)) != 0) goto B23;
@@ -9069,25 +9183,62 @@ class MasterDataManager
         UnresolvedCall();
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B54;
         UnresolvedCall();
 
-    B25:
+    B54:
+        goto B62;
+
+    B55:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+
+    B57:
+        if (w8 == 0) goto B28;
+
+    B58:
+        if ((w8 & (1UL << 0)) != 0) goto B59;
+
+    B24:
+        UnresolvedCall();
+
+    B59:
+        if (w8 != 0) goto B61;
+        UnresolvedCall();
+
+    B61:
+
+    B62:
         CP.LogUtility.LogError(/* … */);
         goto B32;
 
-    B26:
+    B63:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B20;
 
-    B27:
+    B64:
         UnresolvedCall();
         if (w8 != 0) goto B21;
 
-    B28:
+    B65:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B22;
         goto B23;
+
+    B26:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B57;
+
+    B27:
+        UnresolvedCall();
+        if (w8 != 0) goto B58;
+
+    B28:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        goto B59;
 
     B30:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -9232,12 +9383,12 @@ class MasterDataManager
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B58:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -9360,8 +9511,8 @@ class MasterDataManager
 
     public MasterChallengeLiveStage GetMasterChallengeLiveStage(int characterId, int rank)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -9374,9 +9525,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass323_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass326_0>(/* … */);
         if (x22 == 0) goto B21;
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B9;
@@ -9433,8 +9584,8 @@ class MasterDataManager
 
     public MasterChallengeLiveStageEx GetMasterChallengeLiveStageEx(int characterId, int rank)
     {
-        // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 56 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -9447,9 +9598,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass325_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass328_0>(/* … */);
         if (x22 == 0) goto B21;
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B9;
@@ -9820,8 +9971,8 @@ class MasterDataManager
 
     public MasterCharacterArchiveMysekaiCharacterTalkGroupTag GetMasterCharacterArchiveMysekaiCharacterTalkGroupTag(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -9830,9 +9981,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass563_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass567_0>(/* … */);
         if (x21 == 0) goto B17;
         if (x8 == 0) goto B6;
         if (x19 == 0) goto B6;
@@ -10022,7 +10173,7 @@ class MasterDataManager
     public MasterCharacterArchiveVoice GetMasterCharacterArchiveVoiceByExternalId(int externalId, CharacterArchiveVoiceType characterArchiveVoiceType)
     {
         // Generated implementations: 1, 168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -10034,9 +10185,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B32:
+    B33:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass543_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass547_0>(/* … */);
         if (x22 == 0) goto B31;
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
@@ -10273,7 +10424,7 @@ class MasterDataManager
 
     public CharacterMissionTypeOrder[] GetMasterCharacterMissionOrderAll()
     {
-        // Generated implementations: 1, 204 bytes total.
+        // Generated implementations: 1, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -10507,7 +10658,7 @@ class MasterDataManager
 
     public MasterCharacterRank GetMasterCharacterRank(int charaId, int rank)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -10519,9 +10670,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass257_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass260_0>(/* … */);
         if (x19 == 0) goto B33;
         if (x8 == 0) goto B33;
         if (x9 == 0) goto B17;
@@ -10543,10 +10694,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B14:
+    B36:
         CP.LogUtility.LogError(/* … */);
 
     B15:
@@ -10752,7 +10903,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -10773,9 +10924,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -10791,11 +10941,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -10820,7 +11011,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -10841,9 +11032,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -10859,11 +11049,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -10939,7 +11170,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -10960,9 +11191,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -10978,11 +11208,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -11060,9 +11331,9 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B33;
 
     B27:
-        if (w8 == 0) goto B34;
+        if (w8 == 0) goto B37;
 
-    B28:
+    B36:
 
     B29:
         CP.LogUtility.LogError(/* … */);
@@ -11082,11 +11353,11 @@ class MasterDataManager
 
     B33:
         UnresolvedCall();
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B36;
 
-    B34:
+    B37:
         UnresolvedCall();
-        goto B28;
+        goto B36;
 
     B35:
         UnresolvedCall();
@@ -11203,24 +11474,23 @@ class MasterDataManager
 
     B2:
         if (x8 == 0) goto B14;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B18;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B18;
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B14;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B10:
+    B17:
         System.Boolean.TryParse(/* … */);
-        // cmp w8, #0
         return Result();
 
-    B11:
+    B18:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
     B13:
@@ -11240,27 +11510,27 @@ class MasterDataManager
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B10;
         System.Double.TryParse(/* … */);
         return Result();
 
-    B9:
+    B13:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B11:
+    B15:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
-    B12:
+    B10:
         UnresolvedCall();
     }
 
@@ -11273,27 +11543,27 @@ class MasterDataManager
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B10;
         System.Single.TryParse(/* … */);
         return Result();
 
-    B9:
+    B13:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B11:
+    B15:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
-    B12:
+    B10:
         UnresolvedCall();
     }
 
@@ -11307,9 +11577,9 @@ class MasterDataManager
 
     B2:
         if (x8 == 0) goto B13;
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B14;
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -11318,12 +11588,12 @@ class MasterDataManager
         // cmp w0, #0
         goto B12;
 
-    B9:
+    B14:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         UnityEngine.Debug.LogError(/* … */);
 
     B12:
@@ -11342,27 +11612,27 @@ class MasterDataManager
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B10;
         System.Int32.TryParse(/* … */);
         return Result();
 
-    B9:
+    B13:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B11:
+    B15:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
-    B12:
+    B10:
         UnresolvedCall();
     }
 
@@ -11375,27 +11645,27 @@ class MasterDataManager
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B10;
         System.Int32.TryParse(/* … */);
         return Result();
 
-    B9:
+    B13:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B11:
+    B15:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
-    B12:
+    B10:
         UnresolvedCall();
     }
 
@@ -11409,26 +11679,26 @@ class MasterDataManager
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B10;
         return Result();
 
-    B9:
+    B13:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B11:
+    B15:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
-    B12:
+    B10:
         UnresolvedCall();
     }
 
@@ -11441,28 +11711,28 @@ class MasterDataManager
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B10;
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B14;
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
         System.String.Split(/* … */);
         return Result();
 
-    B10:
+    B14:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B12:
+    B16:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
-    B13:
+    B11:
         UnresolvedCall();
     }
 
@@ -11495,10 +11765,6 @@ class MasterDataManager
         if (ArmCondition.LT) goto B27;
         goto B15;
 
-    B12:
-        TimeUtility.IsWithinTime(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B28;
-
     B14:
         // cmp w26, w8
         if (ArmCondition.GE) goto B27;
@@ -11509,7 +11775,11 @@ class MasterDataManager
         if (ArmCondition.NE) goto B14;
         if (w8 != 0) goto B12;
         UnresolvedCall();
-        goto B12;
+
+    B12:
+        TimeUtility.IsWithinTime(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B28;
+        goto B14;
 
     B19:
         UnresolvedCall();
@@ -11525,10 +11795,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B26:
+    B36:
         CP.LogUtility.LogError(/* … */);
 
     B27:
@@ -11669,10 +11939,10 @@ class MasterDataManager
 
     public Dictionary<int, MasterCostume3D> GetMasterCostume3DDictionary()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -11763,16 +12033,16 @@ class MasterDataManager
 
     public Dictionary<int, MasterCostume3D> GetMasterCostume3DMap()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterCostume3DModel GetMasterCostume3DModel(int costume3dId, UnitType unit)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -11937,10 +12207,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B20:
+    B26:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -11973,7 +12243,7 @@ class MasterDataManager
 
     public MasterCostume3dModelDefaultHair GetMasterCostume3dModelDefaultHair(int accessoryId, UnitType selectUnitType)
     {
-        // Generated implementations: 1, 68 bytes total.
+        // Generated implementations: 1, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -12012,10 +12282,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B15:
+    B21:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -12092,16 +12362,16 @@ class MasterDataManager
 
     public MasterCostume3dModelNotAvailablePattern[] GetMasterCostume3dModelNotAvailablePatterns()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public List<MasterCostume3dModelNotAvailablePattern> GetMasterCostume3dModelNotAvailablePatternsByHairId(int hairId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -12146,12 +12416,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -12222,12 +12492,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -12332,12 +12602,12 @@ class MasterDataManager
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -12353,12 +12623,12 @@ class MasterDataManager
         goto B7;
 
     B16:
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -12394,23 +12664,23 @@ class MasterDataManager
 
     B30:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
 
-    B36:
+    B42:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B25;
         UnresolvedCall();
 
-    B39:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -12630,12 +12900,12 @@ class MasterDataManager
     B8:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -12868,18 +13138,14 @@ class MasterDataManager
 
     public MasterEpisodeMusicVideoCostume GetMasterEpisodeMusicVideoCostume(string id)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         System.Int32.TryParse(/* … */);
         if (w0 == 0) goto B4;
-
-    B2:
         goto B7;
-
-    B3:
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Int32.TryParse(/* … */);
-        if (w0 != 0) goto B2;
 
     B4:
         if (w8 != 0) goto B6;
@@ -12912,7 +13178,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -12933,9 +13199,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -12951,11 +13216,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -13089,10 +13395,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B15:
+    B23:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -13183,8 +13489,8 @@ class MasterDataManager
 
     public MasterEventCardBonusLimit GetMasterEventCardBonusLimit(int eventId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13193,9 +13499,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass570_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass574_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B6;
@@ -13261,7 +13567,7 @@ class MasterDataManager
         if (x8 == 0) goto B24;
         if (x0 == 0) goto B24;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B30;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -13272,21 +13578,61 @@ class MasterDataManager
     B12:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if (x8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
 
     B14:
         UnresolvedCall();
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B28;
 
     B15:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
 
     B16:
         if (w8 == 0) goto B23;
 
-    B17:
+    B25:
+        goto B36;
+
+    B26:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+
+    B27:
+        if (w8 == 0) goto B15;
+
+    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+
+    B29:
+        UnresolvedCall();
+        if (w8 != 0) goto B25;
+
+    B23:
+        UnresolvedCall();
+        goto B25;
+
+    B30:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B21;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+
+    B34:
+        if (w8 == 0) goto B37;
+
+    B35:
+
+    B36:
         CP.LogUtility.LogError(/* … */);
 
     B18:
@@ -13294,21 +13640,21 @@ class MasterDataManager
 
     B19:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
 
     B20:
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B33;
 
     B21:
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
 
     B22:
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B35;
 
-    B23:
+    B37:
         UnresolvedCall();
-        goto B17;
+        goto B35;
 
     B24:
         UnresolvedCall();
@@ -13316,8 +13662,8 @@ class MasterDataManager
 
     public CardAttributeType GetMasterEventDeckBonusAttributeType(int eventId, bool isNarrowDown = true)
     {
-        // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 24 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13325,17 +13671,17 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         MasterDataManager.GetMasterEventDeckBonusList(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
     B4:
         if (x20 != 0) goto B8;
-        if (w9 != 0) goto B7;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -13349,7 +13695,7 @@ class MasterDataManager
 
     public List<MasterEventDeckBonus> GetMasterEventDeckBonusList(int eventId, bool isNarrowDown = true)
     {
-        // Generated implementations: 1, 60 bytes total.
+        // Generated implementations: 1, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -13388,12 +13734,12 @@ class MasterDataManager
         CP.LogUtility.LogError(/* … */);
 
     B12:
-        if (w19 == 0) goto B24;
-        if (w8 == 0) goto B35;
-        if (x19 == 0) goto B36;
+        if (w19 == 0) goto B43;
+        if (w9 == 0) goto B44;
+        if (x19 == 0) goto B45;
 
-    B15:
-        if (x20 != 0) goto B39;
+    B42:
+        if (x0 != 0) goto B48;
         goto B40;
 
     B17:
@@ -13418,7 +13764,7 @@ class MasterDataManager
     B23:
         CP.LogUtility.LogError(/* … */);
 
-    B24:
+    B43:
         return Result();
 
     B25:
@@ -13461,23 +13807,23 @@ class MasterDataManager
         UnresolvedCall();
         goto B11;
 
-    B35:
+    B44:
         UnresolvedCall();
-        if (x19 != 0) goto B15;
+        if (x19 != 0) goto B42;
 
-    B36:
-        if (w9 != 0) goto B38;
+    B45:
+        if (w10 != 0) goto B47;
         UnresolvedCall();
 
-    B38:
+    B47:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B40;
+        if (x22 == 0) goto B40;
 
-    B39:
+    B48:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindAll(/* … */);
-        goto B24;
+        return Result();
 
     B40:
         UnresolvedCall();
@@ -13485,10 +13831,10 @@ class MasterDataManager
 
     public MasterEventDeckBonus[] GetMasterEventDeckBonuses(int eventId, bool isNarrowDown = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         MasterDataManager.GetMasterEventDeckBonusList(/* … */);
         if (x0 == 0) goto B4;
         TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray);
@@ -13516,7 +13862,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -13537,9 +13883,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -13555,11 +13900,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -13567,8 +13953,8 @@ class MasterDataManager
 
     public MasterEventExchangeSummary GetMasterEventExchangeSummaryFromEventId(int eventId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13580,9 +13966,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass427_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass430_0>(/* … */);
         if (x21 == 0) goto B21;
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B10;
@@ -13688,8 +14074,8 @@ class MasterDataManager
 
     public MasterEventHonorBonus GetMasterEventHonorBonus(int eventId, int honorId, int leaderGameCharacterId)
     {
-        // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // Generated implementations: 1, 76 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13698,9 +14084,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass571_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass576_0>(/* … */);
         if (x23 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B6;
@@ -13749,8 +14135,8 @@ class MasterDataManager
 
     public MasterEventItem GetMasterEventItem(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13762,9 +14148,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass428_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass431_0>(/* … */);
         if (x21 == 0) goto B20;
         if (x8 == 0) goto B20;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -13835,8 +14221,8 @@ class MasterDataManager
 
     public MasterEventItem GetMasterEventItemByEventIdAndCharacterId(int eventId, Nullable<int> characterId)
     {
-        // Generated implementations: 2, 556 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 528 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13850,9 +14236,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass429_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass432_0>(/* … */);
         if (x22 == 0) goto B20;
         if (x8 == 0) goto B20;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -13910,8 +14296,8 @@ class MasterDataManager
 
     public MasterEventItem GetMasterEventItemFromEventId(int eventId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13923,9 +14309,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass431_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass434_0>(/* … */);
         if (x21 == 0) goto B21;
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B10;
@@ -14092,8 +14478,8 @@ class MasterDataManager
 
     public MasterEventMissionSelectableReward[] GetMasterEventMissionSelectableRewards(int groupId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -14104,9 +14490,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass273_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass276_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B6;
@@ -14209,8 +14595,8 @@ class MasterDataManager
 
     public MasterEventMission[] GetMasterEventMissionsByEventId(int eventId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -14222,9 +14608,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass270_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass273_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B6;
@@ -14323,8 +14709,8 @@ class MasterDataManager
 
     public MasterEventMysekaiFixtureGameCharacterPerformanceBonusLimit GetMasterEventMysekaiFixtureGameCharacterPerformanceBonusLimit(int eventId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -14333,9 +14719,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass590_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass595_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B6;
@@ -14531,8 +14917,8 @@ class MasterDataManager
 
     public MasterEventSkillScoreUpLimit GetMasterEventSkillScoreUpLimit(int eventId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -14541,9 +14927,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass569_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass573_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B6;
@@ -14664,7 +15050,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -14685,9 +15071,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -14703,11 +15088,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -14715,7 +15141,7 @@ class MasterDataManager
 
     public EventStoryEpisode GetMasterEventStoryEpisode(int episodeNo, int eventStoryId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -14727,9 +15153,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass436_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass439_0>(/* … */);
         if (x22 == 0) goto B21;
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B10;
@@ -14801,7 +15227,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -14822,9 +15248,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -14840,11 +15265,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -14852,17 +15318,17 @@ class MasterDataManager
 
     public IEnumerable<EventStoryEpisode> GetMasterEventStoryEpisodesByEventStoryId(int eventStoryId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass437_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass440_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B6;
@@ -14880,8 +15346,8 @@ class MasterDataManager
 
     public MasterEventStory GetMasterEventStoryFromEventId(int eventId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -14893,9 +15359,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass434_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass437_0>(/* … */);
         if (x21 == 0) goto B21;
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B10;
@@ -14980,27 +15446,27 @@ class MasterDataManager
     B9:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B50;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B90;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+        goto B91;
 
-    B13:
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+    B90:
+        if ((w9 & (1UL << 0)) != 0) goto B91;
 
     B14:
         UnresolvedCall();
 
-    B15:
+    B91:
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 == 0) goto B52;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if (x28 == 0) goto B52;
+        if ((w8 & (1UL << 0)) != 0) goto B92;
         UnresolvedCall();
 
-    B18:
+    B92:
         UnresolvedCall();
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         MasterDataManager.GetMasterGameCharacterUnit(/* … */);
         if (x0 == 0) goto B53;
@@ -15013,12 +15479,12 @@ class MasterDataManager
         if (ArmCondition.NE) goto B9;
 
     B23:
-        if (x19 == 0) goto B54;
+        if (x19 == 0) goto B55;
         UnresolvedCall();
         goto B9;
 
     B25:
-        if (x19 == 0) goto B55;
+        if (x19 == 0) goto B54;
         UnresolvedCall();
         goto B9;
 
@@ -15049,12 +15515,12 @@ class MasterDataManager
     B37:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 == 0) goto B50;
-        if ((w9 & (1UL << 0)) != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B93;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B42;
         goto B43;
 
-    B41:
+    B93:
         if ((w9 & (1UL << 0)) != 0) goto B43;
 
     B42:
@@ -15137,46 +15603,51 @@ class MasterDataManager
         UnresolvedCall();
 
     B66:
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
 
-    B86:
+    B94:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B89;
+        if (ArmCondition.NE) goto B97;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B51;
         UnresolvedCall();
 
-    B89:
+    B97:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
     }
 
-    public List<MasterEventStoryUnit> GetMasterEventStoryUnitByStoryId(int eventStoryId)
+    public List<int> GetMasterEventStoryIdsByUnitRelation(UnitType unit, EventStoryUnitRelation eventStoryUnitRelation)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 2, 120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15189,7 +15660,87 @@ class MasterDataManager
 
     B2:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass444_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass448_0>(/* … */);
+        if (x22 == 0) goto B24;
+        if (x8 == 0) goto B24;
+        if (x19 == 0) goto B12;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        if (x20 != 0) goto B11;
+        if (w9 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B11:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
+
+    B12:
+        if (x8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+
+    B14:
+        if (w8 == 0) goto B22;
+
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B16:
+        UnresolvedCall();
+
+    B17:
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        CP.LogUtility.LogError(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        return Result();
+
+    B20:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+
+    B21:
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
+
+    B22:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        goto B17;
+
+    B24:
+        UnresolvedCall();
+    }
+
+    public List<MasterEventStoryUnit> GetMasterEventStoryUnitByStoryId(int eventStoryId)
+    {
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        CallConstructor<MasterDataManager.<>c__DisplayClass447_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x20 == 0) goto B6;
@@ -15285,6 +15836,97 @@ class MasterDataManager
         goto B10;
 
     B17:
+        UnresolvedCall();
+    }
+
+    public MasterEventTotalPowerLimit GetMasterEventTotalPowerLimit(int eventId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B30;
+        if (x0 == 0) goto B6;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B14;
+        return Result();
+
+    B6:
+        if (x8 == 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+
+    B8:
+        if (w8 == 0) goto B24;
+
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B14:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+
+    B16:
+        if (w8 == 0) goto B28;
+
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+
+    B18:
+        UnresolvedCall();
+
+    B19:
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        CP.LogUtility.WriteLog(/* … */);
+        return Result();
+
+    B22:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+
+    B23:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B24:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+        goto B11;
+
+    B26:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+
+    B27:
+        UnresolvedCall();
+        if (w8 != 0) goto B17;
+
+    B28:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        goto B19;
+
+    B30:
         UnresolvedCall();
     }
 
@@ -15403,8 +16045,8 @@ class MasterDataManager
 
     public MasterFacility GetMasterFacilityByType(string type)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15414,9 +16056,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass399_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass402_0>(/* … */);
         if (x21 == 0) goto B19;
         UnresolvedCall();
         if (x8 == 0) goto B19;
@@ -15525,13 +16167,13 @@ class MasterDataManager
 
     public MasterMysekaiFixtureAnotherColor GetMasterFixtureAnotherColor(int fixtureId, int textureId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         MasterDataManager.GetMasterFixture(/* … */);
         if (x0 == 0) goto B21;
         if (x0 == 0) goto B17;
@@ -15540,12 +16182,12 @@ class MasterDataManager
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -15643,10 +16285,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B9:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B65;
         UnresolvedCall();
 
-    B11:
+    B65:
         CP.LogUtility.LogError(/* … */);
         goto B48;
 
@@ -15658,12 +16300,12 @@ class MasterDataManager
     B15:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B39;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B66:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -15672,12 +16314,12 @@ class MasterDataManager
     B21:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B67:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -15687,12 +16329,12 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B49;
-        if ((w9 & (1UL << 0)) != 0) goto B30;
+        if ((w9 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B31;
         goto B32;
 
-    B30:
+    B68:
         if ((w9 & (1UL << 0)) != 0) goto B32;
 
     B31:
@@ -15708,7 +16350,7 @@ class MasterDataManager
     B35:
         TimeUtility.IsWithinCurrentTime(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B44;
+        if ((w9 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B45;
         goto B46;
@@ -15729,7 +16371,7 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B44:
+    B69:
         if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B45:
@@ -15782,7 +16424,7 @@ class MasterDataManager
 
     public List<MasterFriendInvitationCampaignMission> GetMasterFriendInvitationCampaignMissionListInSession(FriendInvitationType invitationType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15790,7 +16432,7 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
         MasterDataManager.GetMasterFriendInvitationCampaignInSession(/* … */);
         if (x0 == 0) goto B11;
         UnresolvedCall();
@@ -15801,17 +16443,17 @@ class MasterDataManager
         if (ArmCondition.LT) goto B30;
         goto B8;
 
-    B7:
-        // cmp w23, w8
+    B37:
+        // cmp w24, w8
         if (ArmCondition.GE) goto B30;
 
     B8:
         if (x21 == 0) goto B31;
         _ = MasterFriendInvitationCampaignMission.InvitationType;
         // cmp w0, w19
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B37;
         UnresolvedCall();
-        goto B7;
+        goto B37;
 
     B11:
         if (x8 == 0) goto B22;
@@ -15852,10 +16494,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B26:
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B28:
+    B39:
         CP.LogUtility.LogError(/* … */);
 
     B29:
@@ -15972,9 +16614,9 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B26;
 
     B21:
-        if (w8 == 0) goto B27;
+        if (w8 == 0) goto B30;
 
-    B22:
+    B29:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -15992,11 +16634,11 @@ class MasterDataManager
 
     B26:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B29;
 
-    B27:
+    B30:
         UnresolvedCall();
-        goto B22;
+        goto B29;
 
     B28:
         UnresolvedCall();
@@ -16051,10 +16693,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B24:
+    B30:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -16110,10 +16752,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B19:
+    B27:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -16135,7 +16777,7 @@ class MasterDataManager
 
     public MasterGachaBonusItemReceivableRewardGroup[] GetMasterGachaBonusItemReceivableRewardGroups(int groupId)
     {
-        // Generated implementations: 2, 444 bytes total.
+        // Generated implementations: 2, 436 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -16171,9 +16813,9 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B26;
-        if (x20 != 0) goto B30;
-        goto B27;
+        if (w9 == 0) goto B35;
+        if (x1 != 0) goto B39;
+        goto B36;
 
     B15:
         if (x8 == 0) goto B23;
@@ -16187,10 +16829,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B22:
+    B34:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -16206,20 +16848,20 @@ class MasterDataManager
         UnresolvedCall();
         goto B18;
 
-    B26:
+    B35:
         UnresolvedCall();
-        if (x20 != 0) goto B30;
+        if (x1 != 0) goto B39;
 
-    B27:
-        if (w9 != 0) goto B29;
+    B36:
+        if (w10 != 0) goto B38;
         UnresolvedCall();
 
-    B29:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B30:
+    B39:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
 
@@ -16229,7 +16871,7 @@ class MasterDataManager
 
     public List<MasterGachaBonusItemReceivableRewardGroup> GetMasterGachaBonusItemReceivableRewardGroupsByGroupId(int groupId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -16277,10 +16919,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B21:
+    B27:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -16349,10 +16991,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B24:
+    B30:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -16421,10 +17063,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B24:
+    B30:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -16446,8 +17088,8 @@ class MasterDataManager
 
     public MasterGachaBonusRewardItemGroup[] GetMasterGachaBonusRewardItemGroupsByGroupId(int groupId)
     {
-        // Generated implementations: 2, 444 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 436 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -16462,9 +17104,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass210_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass211_0>(/* … */);
         if (x20 == 0) goto B31;
         if (x0 == 0) goto B31;
         _ = CachedMaserDataAll.GachaData;
@@ -16482,9 +17124,9 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B26;
-        if (x20 != 0) goto B30;
-        goto B27;
+        if (w9 == 0) goto B36;
+        if (x1 != 0) goto B40;
+        goto B37;
 
     B15:
         if (x8 == 0) goto B23;
@@ -16498,10 +17140,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B22:
+    B35:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -16517,20 +17159,20 @@ class MasterDataManager
         UnresolvedCall();
         goto B18;
 
-    B26:
+    B36:
         UnresolvedCall();
-        if (x20 != 0) goto B30;
+        if (x1 != 0) goto B40;
 
-    B27:
-        if (w9 != 0) goto B29;
+    B37:
+        if (w10 != 0) goto B39;
         UnresolvedCall();
 
-    B29:
+    B39:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B30:
+    B40:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
 
@@ -16597,8 +17239,8 @@ class MasterDataManager
 
     public MasterGachaCeilExchangeSummary GetMasterGachaCeilExchangeSummaryByGachaCeilExchangeId(int gachaCeilItemId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -16609,9 +17251,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass304_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass307_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B6;
@@ -16790,6 +17432,180 @@ class MasterDataManager
         return Result();
     }
 
+    public MasterGachaCharacterBonus GetMasterGachaCharacterBonus(int groupId, int gameCharacterId, int rarity, GachaCharacterBonusEmissionType emissionType)
+    {
+        // Generated implementations: 1, 124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<MasterDataManager.<>c__DisplayClass215_0>(/* … */);
+        if (x20 == 0) goto B26;
+        if (x0 == 0) goto B26;
+        _ = CachedMaserDataAll.GachaData;
+        if (x0 == 0) goto B26;
+        if (x8 == 0) goto B14;
+        if (x0 == 0) goto B26;
+        _ = CachedMaserDataAll.GachaData;
+        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B26;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B26;
+        _ = CachedMaserDataAll.GachaData;
+        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B26;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        goto B22;
+
+    B14:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+
+    B16:
+        if (w8 == 0) goto B25;
+
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        CP.LogUtility.LogError(/* … */);
+
+    B22:
+        return Result();
+
+    B23:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+
+    B24:
+        UnresolvedCall();
+        if (w8 != 0) goto B17;
+
+    B25:
+        UnresolvedCall();
+        goto B17;
+
+    B26:
+        UnresolvedCall();
+    }
+
+    public MasterGachaCharacterBonus[] GetMasterGachaCharacterBonusesByGroupId(int groupId)
+    {
+        // Generated implementations: 2, 436 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<MasterDataManager.<>c__DisplayClass214_0>(/* … */);
+        if (x20 == 0) goto B31;
+        if (x0 == 0) goto B31;
+        _ = CachedMaserDataAll.GachaData;
+        if (x0 == 0) goto B31;
+        if (x8 == 0) goto B15;
+        if (x0 == 0) goto B31;
+        _ = CachedMaserDataAll.GachaData;
+        if (x0 == 0) goto B31;
+        if (x0 == 0) goto B31;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B31;
+        _ = CachedMaserDataAll.GachaData;
+        if (x0 == 0) goto B31;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w9 == 0) goto B26;
+        if (x1 != 0) goto B30;
+        goto B27;
+
+    B15:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+
+    B17:
+        if (w8 == 0) goto B25;
+
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B23:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B24:
+        UnresolvedCall();
+        if (w8 != 0) goto B18;
+
+    B25:
+        UnresolvedCall();
+        goto B18;
+
+    B26:
+        UnresolvedCall();
+        if (x1 != 0) goto B30;
+
+    B27:
+        if (w10 != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B30:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
+
+    B31:
+        UnresolvedCall();
+    }
+
     public MasterGachaExtra GetMasterGachaExtra(int id)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -16839,10 +17655,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B24:
+    B30:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -16864,8 +17680,8 @@ class MasterDataManager
 
     public MasterGachaFreebieGroup[] GetMasterGachaFreebieGroups(int groupId)
     {
-        // Generated implementations: 3, 684 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 672 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -16883,9 +17699,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B45:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass209_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass210_0>(/* … */);
         if (x20 == 0) goto B44;
         if (x0 == 0) goto B44;
         _ = CachedMaserDataAll.GachaData;
@@ -16904,9 +17720,9 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B35;
-        if (x20 != 0) goto B39;
-        goto B36;
+        if (w9 == 0) goto B52;
+        if (x1 != 0) goto B56;
+        goto B53;
 
     B14:
         if (x8 == 0) goto B31;
@@ -16922,10 +17738,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B21:
+    B49:
         goto B30;
 
     B22:
@@ -16944,10 +17760,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B27:
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B51;
         UnresolvedCall();
 
-    B29:
+    B51:
 
     B30:
         CP.LogUtility.LogError(/* … */);
@@ -16966,23 +17782,6 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B35:
-        UnresolvedCall();
-        if (x20 != 0) goto B39;
-
-    B36:
-        if (w9 != 0) goto B38;
-        UnresolvedCall();
-
-    B38:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B39:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
-
     B40:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B24;
@@ -16995,6 +17794,23 @@ class MasterDataManager
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B26;
         goto B27;
+
+    B52:
+        UnresolvedCall();
+        if (x1 != 0) goto B56;
+
+    B53:
+        if (w10 != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B56:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
 
     B44:
         UnresolvedCall();
@@ -17133,7 +17949,7 @@ class MasterDataManager
     public List<MasterGameCharacter> GetMasterGameCharacterList()
     {
         // Generated implementations: 1, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -17141,7 +17957,7 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         MasterDataManager.GetMasterGameCharacterMap(/* … */);
         if (x0 == 0) goto B10;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
@@ -17191,20 +18007,22 @@ class MasterDataManager
         if (ArmCondition.LT) goto B36;
         goto B10;
 
-    B9:
-        // cmp x22, x8
+    B43:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnresolvedCall();
+
+    B44:
+        // cmp x23, x8
         if (ArmCondition.GE) goto B36;
 
     B10:
         if (x8 == 0) goto B39;
         if (x0 == 0) goto B39;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B44;
         if (x8 == 0) goto B39;
-        if (x0 == 0) goto B39;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UnresolvedCall();
-        goto B9;
+        if (x0 != 0) goto B43;
+        goto B39;
 
     B16:
         if (x8 == 0) goto B28;
@@ -17245,10 +18063,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B32:
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B34:
+    B49:
         CP.LogUtility.LogError(/* … */);
 
     B35:
@@ -17484,9 +18302,9 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B26;
 
     B21:
-        if (w8 == 0) goto B27;
+        if (w8 == 0) goto B30;
 
-    B22:
+    B29:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -17504,11 +18322,11 @@ class MasterDataManager
 
     B26:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B29;
 
-    B27:
+    B30:
         UnresolvedCall();
-        goto B22;
+        goto B29;
 
     B28:
         UnresolvedCall();
@@ -17516,8 +18334,8 @@ class MasterDataManager
 
     public List<MasterGiftGachaExchange> GetMasterGiftGachaExchangesByGachaId(int gachaId)
     {
-        // Generated implementations: 1, 408 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 400 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -17530,9 +18348,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass213_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass216_0>(/* … */);
         if (x20 == 0) goto B21;
         if (x0 == 0) goto B21;
         _ = CachedMaserDataAll.GachaData;
@@ -17565,10 +18383,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B17:
+    B24:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -17748,10 +18566,10 @@ class MasterDataManager
 
     public Dictionary<int, MasterHonorGroup> GetMasterHonorGroupAll()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -18072,10 +18890,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B25:
+    B29:
         CP.LogUtility.LogError(/* … */);
 
     B26:
@@ -18142,7 +18960,7 @@ class MasterDataManager
 
     public MasterIngameJudgeFrame GetMasterIngameJudgeFrame(JudgeFrameType judgeFrameType)
     {
-        // Generated implementations: 1, 240 bytes total.
+        // Generated implementations: 1, 236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -18159,7 +18977,7 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
@@ -18167,7 +18985,7 @@ class MasterDataManager
     B8:
         return Result();
 
-    B9:
+    B13:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -18391,7 +19209,7 @@ class MasterDataManager
 
     public MasterJewelBehavior GetMasterJewelBehavior(string type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -18401,9 +19219,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass250_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass253_0>(/* … */);
         if (x21 == 0) goto B23;
         UnresolvedCall();
         if (x8 == 0) goto B23;
@@ -18411,7 +19229,7 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
@@ -18437,7 +19255,7 @@ class MasterDataManager
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B16:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -18485,7 +19303,7 @@ class MasterDataManager
         if (x8 == 0) goto B23;
         if (x0 == 0) goto B23;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B25;
         if (x8 == 0) goto B23;
         if (x0 == 0) goto B23;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -18507,9 +19325,8 @@ class MasterDataManager
     B16:
         if (w8 == 0) goto B22;
 
-    B17:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B24:
+        goto B31;
 
     B18:
         UnresolvedCall();
@@ -18525,11 +19342,50 @@ class MasterDataManager
 
     B21:
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B24;
 
     B22:
         UnresolvedCall();
-        goto B17;
+        goto B24;
+
+    B25:
+        if (x8 == 0) goto B32;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+
+    B27:
+        if (w8 == 0) goto B34;
+
+    B28:
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+
+    B29:
+        if (w8 == 0) goto B36;
+
+    B30:
+
+    B31:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B32:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if (w8 != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        if (w8 != 0) goto B30;
+
+    B36:
+        UnresolvedCall();
+        goto B30;
 
     B23:
         UnresolvedCall();
@@ -18555,13 +19411,13 @@ class MasterDataManager
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B30;
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
+        if ((w0 & (1UL << 0)) == 0) goto B30;
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -18582,7 +19438,25 @@ class MasterDataManager
     B20:
         if (w8 == 0) goto B27;
 
-    B21:
+    B29:
+        goto B36;
+
+    B30:
+        if (x8 == 0) goto B37;
+        if ((w8 & (1UL << 0)) == 0) goto B38;
+
+    B32:
+        if (w8 == 0) goto B39;
+
+    B33:
+        if ((w8 & (1UL << 0)) == 0) goto B40;
+
+    B34:
+        if (w8 == 0) goto B41;
+
+    B35:
+
+    B36:
         CP.LogUtility.LogError(/* … */);
 
     B22:
@@ -18602,11 +19476,31 @@ class MasterDataManager
 
     B26:
         UnresolvedCall();
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B29;
 
     B27:
         UnresolvedCall();
-        goto B21;
+        goto B29;
+
+    B37:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+
+    B38:
+        UnresolvedCall();
+        if (w8 != 0) goto B33;
+
+    B39:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+
+    B40:
+        UnresolvedCall();
+        if (w8 != 0) goto B35;
+
+    B41:
+        UnresolvedCall();
+        goto B35;
 
     B28:
         UnresolvedCall();
@@ -18664,8 +19558,8 @@ class MasterDataManager
 
     public MasterLimitedTimeMusic GetMasterLimitedTimeMusic(int musicId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -18676,9 +19570,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B33:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass520_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass524_0>(/* … */);
         if (x21 == 0) goto B32;
         if (x8 == 0) goto B32;
         if (x19 == 0) goto B8;
@@ -18770,10 +19664,10 @@ class MasterDataManager
 
     public MasterLimitedTitleScreen[] GetMasterLimitedTitles()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -18878,7 +19772,7 @@ class MasterDataManager
 
     public MasterLiveClearVoice[] GetMasterLiveClearVoice(int gameCharacterUnitId, LiveClearVoiceType liveClearVoiceType, bool isNextGrade)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -18889,9 +19783,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass546_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass550_0>(/* … */);
         if (x23 == 0) goto B17;
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
@@ -18942,22 +19836,22 @@ class MasterDataManager
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B7;
-        if (x0 == 0) goto B7;
+        if (x8 == 0) goto B6;
+        if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x19 == 0) goto B6;
         MasterLiveMissionPath.ExtensionSetup(/* … */);
 
-    B6:
+    B9:
         return Result();
 
-    B7:
+    B6:
         return Result();
     }
 
     public MasterLiveMissionPath GetMasterLiveMissionPath(long pointAt)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -18969,9 +19863,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass391_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass394_0>(/* … */);
         MasterDataManager.GetMasterLiveMissionPeriod(/* … */);
         if (x21 == 0) goto B34;
         UnresolvedCall();
@@ -19002,12 +19896,12 @@ class MasterDataManager
     B13:
 
     B14:
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -19020,14 +19914,14 @@ class MasterDataManager
         UnresolvedCall();
 
     B21:
-        if (x8 == 0) goto B25;
-        if (x0 == 0) goto B25;
+        if (x8 == 0) goto B33;
+        if (x0 == 0) goto B37;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x19 == 0) goto B33;
         MasterLiveMissionPath.ExtensionSetup(/* … */);
         return Result();
 
-    B25:
+    B33:
         return Result();
 
     B26:
@@ -19050,7 +19944,7 @@ class MasterDataManager
     B32:
         CP.LogUtility.LogError(/* … */);
 
-    B33:
+    B37:
         return Result();
 
     B34:
@@ -19079,12 +19973,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -19120,10 +20014,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B25:
+    B41:
         CP.LogUtility.LogError(/* … */);
 
     B26:
@@ -19240,8 +20134,8 @@ class MasterDataManager
 
     public MasterLiveMission[] GetMasterLiveMissionsFromPeriodId(int periodId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -19253,9 +20147,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass274_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass277_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B6;
@@ -19687,17 +20581,17 @@ class MasterDataManager
 
     public MasterMaterialExchange GetMasterMaterialExchange(int materialExchangeCostResourceId)
     {
-        // Generated implementations: 2, 248 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass242_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass245_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
@@ -19816,7 +20710,7 @@ class MasterDataManager
 
     public MasterMaterialExchangeSummary[] GetMasterMaterialExchangeSummaries(MasterMaterialExchangeSummary.Category category)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -19826,9 +20720,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass244_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass247_0>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -19853,16 +20747,16 @@ class MasterDataManager
 
     public MasterMaterialExchangeSummary[] GetMasterMaterialExchangeSummaries(MasterMaterialExchangeSummary.Category[] categories)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass245_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass248_0>(/* … */);
         if (x21 == 0) goto B8;
         UnresolvedCall();
         if (x8 == 0) goto B8;
@@ -19899,7 +20793,7 @@ class MasterDataManager
     B6:
         if (x2 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w21, w8
+        // cmp w22, w8
         if (ArmCondition.LT) goto B6;
         goto B10;
 
@@ -19935,22 +20829,22 @@ class MasterDataManager
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B35;
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B34:
+        if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B27;
-        // cmp w8, w19
+        if (x8 == 0) goto B27;
+        // cmp w9, w19
         if (ArmCondition.NE) goto B5;
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         return Result();
@@ -19974,10 +20868,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B22:
+    B39:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -20028,7 +20922,7 @@ class MasterDataManager
 
     public MasterMaterial[] GetMasterMaterialFromType(string matType)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -20220,7 +21114,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -20241,9 +21135,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -20259,11 +21152,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -20372,23 +21306,24 @@ class MasterDataManager
 
     public MasterMusicAssetVariant GetMasterMusicAssetVariant(Nullable<int> musicAssetVariantId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass494_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass498_0>(/* … */);
         if (x20 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x8 == 0) goto B10;
         if (x19 == 0) goto B9;
         UnresolvedCall();
@@ -20405,15 +21340,15 @@ class MasterDataManager
 
     public MasterMusicAssetVariant GetMasterMusicAssetVariant(int vocalId, MusicAssetType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass493_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass497_0>(/* … */);
         if (x22 == 0) goto B7;
         if (x8 == 0) goto B7;
         if (x19 == 0) goto B6;
@@ -20453,7 +21388,7 @@ class MasterDataManager
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
+        if ((w0 & (1UL << 0)) == 0) goto B29;
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -20478,6 +21413,8 @@ class MasterDataManager
 
     B21:
         if (w8 != 0) goto B23;
+
+    B22:
         UnresolvedCall();
 
     B23:
@@ -20496,6 +21433,13 @@ class MasterDataManager
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B20;
         goto B21;
+
+    B29:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
+        goto B22;
 
     B28:
         UnresolvedCall();
@@ -20520,7 +21464,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -20541,9 +21485,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -20559,11 +21502,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -20635,18 +21619,18 @@ class MasterDataManager
 
     B2:
         if (x8 == 0) goto B48;
-        if (x0 == 0) goto B29;
+        if (x0 == 0) goto B64;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -20655,12 +21639,12 @@ class MasterDataManager
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -20672,12 +21656,12 @@ class MasterDataManager
         if (x8 == 0) goto B45;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B61:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -20689,10 +21673,10 @@ class MasterDataManager
         if (x8 == 0) goto B46;
         // cmp w8, w19
         if (ArmCondition.NE) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B42;
-        goto B43;
+        goto B77;
 
     B28:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -20713,12 +21697,36 @@ class MasterDataManager
         UnresolvedCall();
 
     B34:
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B63;
         UnresolvedCall();
 
-    B36:
+    B63:
+        goto B71;
+
+    B64:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B72;
+        if ((w8 & (1UL << 0)) == 0) goto B73;
+
+    B66:
+        if (w8 == 0) goto B74;
+
+    B67:
+        if ((w8 & (1UL << 0)) != 0) goto B68;
+
+    B35:
+        UnresolvedCall();
+
+    B68:
+        if (w8 != 0) goto B70;
+        UnresolvedCall();
+
+    B70:
+
+    B71:
         CP.LogUtility.LogError(/* … */);
-        goto B44;
+        return Result();
 
     B37:
         UnresolvedCall();
@@ -20733,18 +21741,29 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B33;
         goto B34;
 
-    B41:
-        if ((w9 & (1UL << 0)) != 0) goto B43;
+    B72:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B66;
+
+    B73:
+        UnresolvedCall();
+        if (w8 != 0) goto B67;
+
+    B74:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+        goto B68;
+
+    B76:
+        if ((w9 & (1UL << 0)) != 0) goto B77;
 
     B42:
         UnresolvedCall();
 
-    B43:
+    B77:
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-
-    B44:
         return Result();
 
     B45:
@@ -20783,7 +21802,7 @@ class MasterDataManager
 
     public MasterMusicOriginal GetMasterMusicOriginalByMusicId(int musicId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -20810,7 +21829,7 @@ class MasterDataManager
 
     public int GetMasterMusicShopId()
     {
-        // Generated implementations: 1, 252 bytes total.
+        // Generated implementations: 1, 248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -20838,7 +21857,7 @@ class MasterDataManager
 
     B10:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
@@ -20851,7 +21870,7 @@ class MasterDataManager
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
-    B16:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -20869,7 +21888,7 @@ class MasterDataManager
 
     public int[] GetMasterMusicShopIds()
     {
-        // Generated implementations: 2, 172 bytes total.
+        // Generated implementations: 2, 168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -20964,8 +21983,8 @@ class MasterDataManager
 
     public MasterMusicSoundTrack GetMasterMusicSoundTrack(int musicSoundTrackId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -20975,9 +21994,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass523_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass527_0>(/* … */);
         if (x21 == 0) goto B19;
         if (x8 == 0) goto B19;
         if (x20 == 0) goto B8;
@@ -21028,16 +22047,16 @@ class MasterDataManager
 
     public MasterMusicSoundTrackCategory GetMasterMusicSoundTrackCategory(int categoryId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass526_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass530_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x8 == 0) goto B7;
         if (x19 == 0) goto B6;
@@ -21071,7 +22090,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -21090,9 +22109,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -21108,11 +22126,50 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -21243,8 +22300,8 @@ class MasterDataManager
 
     public MasterMysekaiCutScene GetMasterMysekaiBirthdayCutSceneByExternalId(int externalId)
     {
-        // Generated implementations: 1, 448 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        // Generated implementations: 1, 440 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -21255,20 +22312,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass636_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass641_0>(/* … */);
         if (x19 == 0) goto B23;
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -21367,10 +22424,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B14:
+    B23:
         CP.LogUtility.LogError(/* … */);
 
     B15:
@@ -21398,8 +22455,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkFixtureTogetherCommunication GetMasterMysekaiCharacterTalkFixtureTogetherCommunication(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -21410,9 +22467,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B22:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass712_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass717_0>(/* … */);
         if (x21 == 0) goto B19;
         if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
@@ -21420,7 +22477,10 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B14;
+        if (x0 == 0) goto B25;
+        return Result();
+
+    B25:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B15;
@@ -21436,13 +22496,11 @@ class MasterDataManager
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B13:
+    B27:
         CP.LogUtility.LogError(/* … */);
-
-    B14:
         return Result();
 
     B15:
@@ -21464,8 +22522,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkMotion GetMasterMysekaiCharacterTalkMotion(int characterId)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -21476,20 +22534,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass642_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass647_0>(/* … */);
         if (x19 == 0) goto B23;
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -21542,8 +22600,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkPreAction GetMasterMysekaiCharacterTalkPreAction(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -21553,9 +22611,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass710_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass715_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B6;
@@ -21605,8 +22663,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkPreAction GetMasterMysekaiCharacterTalkPreActionByTalkId(int talkId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -21617,9 +22675,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B22:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass711_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass716_0>(/* … */);
         if (x21 == 0) goto B19;
         if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
@@ -21627,7 +22685,10 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B14;
+        if (x0 == 0) goto B25;
+        return Result();
+
+    B25:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B15;
@@ -21643,13 +22704,11 @@ class MasterDataManager
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B13:
+    B27:
         CP.LogUtility.LogError(/* … */);
-
-    B14:
         return Result();
 
     B15:
@@ -21728,8 +22787,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkTogetherCommunication GetMasterMysekaiCharacterTalkTogetherCommunication(int characterUnitId)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -21740,20 +22799,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass641_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass646_0>(/* … */);
         if (x19 == 0) goto B23;
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -21806,8 +22865,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkTweet GetMasterMysekaiCharacterTalkTweet(int id)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -21818,20 +22877,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass646_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass651_0>(/* … */);
         if (x19 == 0) goto B23;
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -21884,8 +22943,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkTweetWithoutRelatedTalk GetMasterMysekaiCharacterTalkTweetWithoutRelatedTalk(int id)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -21896,20 +22955,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass650_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass655_0>(/* … */);
         if (x19 == 0) goto B28;
         if (x8 == 0) goto B28;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -21919,7 +22978,7 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
@@ -21947,7 +23006,7 @@ class MasterDataManager
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B21:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -21977,8 +23036,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkTweetWithoutRelatedTalk[] GetMasterMysekaiCharacterTalkTweetWithoutRelatedTalkByCharacterUnitId(int characterUnitId)
     {
-        // Generated implementations: 2, 444 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        // Generated implementations: 2, 436 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -21994,9 +23053,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B26:
+    B27:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass649_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass654_0>(/* … */);
         if (x19 == 0) goto B24;
         if (x8 == 0) goto B24;
         UnresolvedCall();
@@ -22063,8 +23122,8 @@ class MasterDataManager
 
     public IEnumerable<MasterMysekaiCharacterTalkTweet> GetMasterMysekaiCharacterTalkTweets(IEnumerable<int> ids)
     {
-        // Generated implementations: 2, 476 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        // Generated implementations: 2, 468 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -22074,9 +23133,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass647_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass652_0>(/* … */);
         if (x21 == 0) goto B12;
         UnresolvedCall();
         if (x8 == 0) goto B12;
@@ -22109,8 +23168,8 @@ class MasterDataManager
 
     public IEnumerable<MasterMysekaiCharacterTalk> GetMasterMysekaiCharacterTalks(ICollection<UserMysekaiCharacterTalkWithReadHistory> talkDataList)
     {
-        // Generated implementations: 3, 704 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        // Generated implementations: 3, 692 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -22126,9 +23185,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B26:
+    B27:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass634_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass639_0>(/* … */);
         if (x22 == 0) goto B24;
         UnresolvedCall();
         if (x8 == 0) goto B24;
@@ -22239,16 +23298,16 @@ class MasterDataManager
 
     public MasterMysekaiConvertItemObtainMysekaiBlueprint GetMasterMysekaiConvertItemObtainMysekaiBlueprint(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass752_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass757_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x8 == 0) goto B7;
         if (x19 == 0) goto B6;
@@ -22266,16 +23325,16 @@ class MasterDataManager
 
     public MasterMysekaiConvertItemObtainMysekaiMusicRecord GetMasterMysekaiConvertItemObtainMysekaiMusicRecord(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass755_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass760_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x8 == 0) goto B7;
         if (x19 == 0) goto B6;
@@ -22293,7 +23352,7 @@ class MasterDataManager
 
     public MasterMysekaiCutScene GetMasterMysekaiCutScene(int externalId, MysekaiCutSceneConditionType conditionType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -22305,20 +23364,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass637_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass642_0>(/* … */);
         if (x19 == 0) goto B23;
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -22372,7 +23431,7 @@ class MasterDataManager
 
     public MasterMysekaiCutScene GetMasterMysekaiCutScene(int id)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -22383,20 +23442,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass635_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass640_0>(/* … */);
         if (x19 == 0) goto B23;
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -22449,8 +23508,8 @@ class MasterDataManager
 
     public List<MasterMysekaiFixtureCharacter2d> GetMasterMysekaiFixtureCharacter2ds(int fixtureId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -22460,9 +23519,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass843_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass848_0>(/* … */);
         if (x21 == 0) goto B8;
         if (x8 == 0) goto B8;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -22484,16 +23543,16 @@ class MasterDataManager
 
     public MasterMysekaiFixtureFootstep GetMasterMysekaiFixtureFootStep(int fixtureId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass640_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass645_0>(/* … */);
         if (x21 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -22519,22 +23578,22 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B21;
-        if (x21 == 0) goto B21;
+        if (x22 == 0) goto B21;
         // cmp w8, #1
         if (x20 == 0) goto B14;
         if (ArmCondition.LT) goto B20;
         goto B10;
 
-    B9:
-        // cmp w22, w8
+    B25:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B19;
 
     B10:
         if (x1 == 0) goto B21;
         // cmp w9, w19
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B25;
         UnresolvedCall();
-        goto B9;
+        goto B25;
 
     B13:
         return Result();
@@ -22542,11 +23601,11 @@ class MasterDataManager
     B14:
         if (ArmCondition.LT) goto B21;
 
-    B16:
-        if (x10 == 0) goto B21;
-        // cmp w10, w19
+    B26:
+        if (x9 == 0) goto B21;
+        // cmp w9, w19
         if (ArmCondition.EQ) goto B21;
-        if (ArmCondition.NE) goto B16;
+        if (ArmCondition.NE) goto B26;
 
     B19:
         if (x20 == 0) goto B21;
@@ -22560,8 +23619,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkFixtureTimeline[] GetMasterMysekaiFixtureNPCTimelines(int groupId)
     {
-        // Generated implementations: 2, 444 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        // Generated implementations: 2, 436 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -22572,9 +23631,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass814_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass819_0>(/* … */);
         if (x21 == 0) goto B11;
         if (x8 == 0) goto B11;
         UnresolvedCall();
@@ -22644,8 +23703,8 @@ class MasterDataManager
 
     public List<MasterMysekaiFixturePlayerTimeline> GetMasterMysekaiFixturePlayerTimelines(int fixtureId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -22653,9 +23712,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass816_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass821_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B6;
@@ -22704,29 +23763,29 @@ class MasterDataManager
 
     B2:
         if (x8 == 0) goto B46;
-        if (x9 == 0) goto B44;
-        if (x8 == 0) goto B44;
+        if (x9 == 0) goto B60;
+        if (x8 == 0) goto B60;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x9 == 0) goto B46;
-        if (x23 == 0) goto B46;
+        if (x24 == 0) goto B46;
         // cmp w8, #1
-        if (x20 == 0) goto B20;
+        if (x20 == 0) goto B51;
         if (ArmCondition.LT) goto B27;
         goto B11;
 
-    B10:
-        // cmp w24, w8
+    B50:
+        // cmp w25, w8
         if (ArmCondition.GE) goto B15;
 
     B11:
         if (x9 == 0) goto B46;
         // cmp w10, #1
-        if (ArmCondition.NE) goto B10;
+        if (ArmCondition.NE) goto B50;
         // cmp w10, w21
-        if (ArmCondition.GT) goto B10;
+        if (ArmCondition.GT) goto B50;
         UnresolvedCall();
-        goto B10;
+        goto B50;
 
     B15:
 
@@ -22734,30 +23793,48 @@ class MasterDataManager
         if (x9 == 0) goto B46;
         if (x22 == 0) goto B46;
         if (x20 != 0) goto B28;
-        goto B39;
+        goto B53;
 
-    B20:
-        if (ArmCondition.LT) goto B38;
-        goto B23;
+    B51:
+        if (ArmCondition.GE) goto B57;
+        if (x22 == 0) goto B46;
+
+    B53:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B60;
+
+    B55:
+        if (x10 == 0) goto B46;
+        // cmp w10, w19
+        if (ArmCondition.EQ) goto B46;
+        if (ArmCondition.NE) goto B55;
+        goto B60;
 
     B22:
         if (ArmCondition.EQ) goto B16;
 
-    B23:
-        if (x11 == 0) goto B46;
-        // cmp w12, #1
+    B57:
+        if (x10 == 0) goto B46;
+        // cmp w11, #1
         if (ArmCondition.NE) goto B22;
-        // cmp w11, w21
+        // cmp w10, w21
         if (ArmCondition.GT) goto B22;
-        goto B46;
+
+    B46:
+        UnresolvedCall();
 
     B27:
         if (x22 == 0) goto B46;
 
     B28:
         // cmp w8, #1
-        if (ArmCondition.LT) goto B44;
+        if (ArmCondition.LT) goto B60;
         goto B32;
+
+    B60:
+
+    B45:
+        return Result();
 
     B30:
 
@@ -22775,27 +23852,6 @@ class MasterDataManager
         // cmp w8, w9
         if (ArmCondition.LT) goto B30;
         goto B31;
-
-    B38:
-        if (x22 == 0) goto B46;
-
-    B39:
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B44;
-
-    B41:
-        if (x10 == 0) goto B46;
-        // cmp w10, w19
-        if (ArmCondition.EQ) goto B46;
-        if (ArmCondition.NE) goto B41;
-
-    B44:
-
-    B45:
-        return Result();
-
-    B46:
-        UnresolvedCall();
     }
 
     public MasterMysekaiGateCharacterLottery[] GetMasterMysekaiGateCharacterLotteries()
@@ -22819,17 +23875,17 @@ class MasterDataManager
 
     public MasterMysekaiGateCharacterLottery[] GetMasterMysekaiGateCharacterLottery(int mysekaiGateId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass726_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass731_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -22855,16 +23911,16 @@ class MasterDataManager
 
     public MasterMysekaiGateCharacterVisitCountRate GetMasterMysekaiGateCharacterVisitCountRate(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass724_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass729_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -22908,16 +23964,16 @@ class MasterDataManager
 
     public MasterMysekaiGateMaterialGroup GetMasterMysekaiGateMaterialGroup(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass722_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass727_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -22961,16 +24017,16 @@ class MasterDataManager
 
     public MasterMysekaiGateMaterialGroup[] GetMasterMysekaiGateMaterialGroups(int groupId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass721_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass726_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -23013,8 +24069,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkTweetGreetingCondition GetMasterMysekaiGreetingConditon(int id)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23025,20 +24081,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass654_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass659_0>(/* … */);
         if (x19 == 0) goto B28;
         if (x8 == 0) goto B28;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -23048,7 +24104,7 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
@@ -23076,7 +24132,7 @@ class MasterDataManager
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B21:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -23139,8 +24195,8 @@ class MasterDataManager
 
     public List<MasterMysekaiLiveMissionRewardGameCharacter> GetMasterMysekaiLiveMissionRewardGameCharacter(int groupId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23150,9 +24206,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass823_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass828_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B6;
@@ -23201,8 +24257,8 @@ class MasterDataManager
 
     public List<MasterMysekaiLiveMissionRewardMysekaiFixture> GetMasterMysekaiLiveMissionRewardMysekaiFixture(int groupId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23212,9 +24268,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass824_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass829_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B6;
@@ -23355,16 +24411,16 @@ class MasterDataManager
 
     public MasterMysekaiMaterialGameCharacterRelation GetMasterMysekaiMaterialGameCharacterRelationByMaterialId(int charaID)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass770_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass775_0>(/* … */);
         if (x19 == 0) goto B8;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -23430,8 +24486,8 @@ class MasterDataManager
 
     public MasterMysekaiMissionPass GetMasterMysekaiMissionPass(int periodId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23440,9 +24496,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass822_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass827_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B6;
@@ -23491,15 +24547,15 @@ class MasterDataManager
 
     public MasterMysekaiMusicRecord GetMasterMysekaiMusicRecord(int externalId, MysekaiMusicTrackType trackType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass744_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass749_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -23524,7 +24580,7 @@ class MasterDataManager
 
     public MasterMysekaiMusicRecord GetMasterMysekaiMusicRecord(int mysekaiMusicRecordId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23534,9 +24590,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
+    B24:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass743_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass748_0>(/* … */);
         if (x19 == 0) goto B21;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -23593,8 +24649,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkSoloAction GetMasterMysekaiNPCAloneAction(int characterUnitId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23604,9 +24660,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass821_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass826_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         UnresolvedCall();
@@ -23773,7 +24829,7 @@ class MasterDataManager
 
     public MasterMysekaiNormalMission GetMasterMysekaiNormalMissions(int missionSheetId, int normalMissionId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23781,9 +24837,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass780_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass785_0>(/* … */);
         if (x21 == 0) goto B11;
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B9;
@@ -23808,28 +24864,28 @@ class MasterDataManager
 
     public MasterMysekaiPhenomenaTimePeriodTypeIntValue GetMasterMysekaiPhenomenaTimePeriodTypeIntValue(int id)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass655_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass660_0>(/* … */);
         if (x21 == 0) goto B10;
         if (x8 == 0) goto B10;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B14:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -23892,8 +24948,8 @@ class MasterDataManager
 
     public List<MasterMysekaiPhotoGameCharacterUnitCall> GetMasterMysekaiPhotoGameCharacterUnitCall(int characterUnitId)
     {
-        // Generated implementations: 2, 444 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        // Generated implementations: 2, 436 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23908,9 +24964,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B26:
+    B27:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass686_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass691_0>(/* … */);
         if (x21 == 0) goto B24;
         if (x8 == 0) goto B24;
         if (x20 == 0) goto B12;
@@ -23976,16 +25032,16 @@ class MasterDataManager
 
     public MasterMysekaiRank GetMasterMysekaiRank(int mysekaiRank)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass738_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass743_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -24010,24 +25066,24 @@ class MasterDataManager
 
     public MasterMysekaiRankObtainedExp GetMasterMysekaiRankObtainedExp(MysekaiRankObtainedExpType type)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass830_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass835_0>(/* … */);
         if (x21 == 0) goto B12;
         if (x8 == 0) goto B12;
         if (x19 == 0) goto B8;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
@@ -24035,7 +25091,7 @@ class MasterDataManager
     B8:
         return Result();
 
-    B9:
+    B16:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -24052,16 +25108,16 @@ class MasterDataManager
 
     public MasterMysekaiRankRelease GetMasterMysekaiRankRelease(int mysekaiRank)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass618_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass623_0>(/* … */);
         if (x21 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -24075,8 +25131,8 @@ class MasterDataManager
 
     public MasterMysekaiRankRelease GetMasterMysekaiRankReleaseByMysekaiLvId(int mysekaiLvId)
     {
-        // Generated implementations: 2, 76 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        // Generated implementations: 2, 68 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24085,9 +25141,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass619_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass624_0>(/* … */);
         if (x19 == 0) goto B11;
         if (x8 == 0) goto B11;
         if (w8 != 0) goto B6;
@@ -24116,25 +25172,25 @@ class MasterDataManager
 
     public MasterMysekaiRankRelease[] GetMasterMysekaiRankReleases()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiRankRelease[] GetMasterMysekaiRankReleases(int fromMysekaiRank, int toMysekaiRank)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass622_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass627_0>(/* … */);
         if (x22 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -24148,16 +25204,16 @@ class MasterDataManager
 
     public MasterMysekaiRankRelease[] GetMasterMysekaiRankReleases(int mysekaiRank)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass621_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass626_0>(/* … */);
         if (x21 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -24188,12 +25244,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -24262,25 +25318,25 @@ class MasterDataManager
 
     public MasterMysekaiRefreshTimePeriod[] GetMasterMysekaiRefreshTimePeriods()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiReleaseConditionIcon GetMasterMysekaiReleaseConditionIcon(MysekaiReleaseConditionType conditionType)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass617_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass622_0>(/* … */);
         if (x21 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -24294,16 +25350,16 @@ class MasterDataManager
 
     public MasterMysekaiReleaseElement[] GetMasterMysekaiReleaseElements()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiSite GetMasterMysekaiSite(MysekaiSiteType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24315,9 +25371,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B37:
+    B38:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass613_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass618_0>(/* … */);
         if (x19 == 0) goto B35;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -24350,10 +25406,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B17:
+    B40:
         goto B26;
 
     B18:
@@ -24372,10 +25428,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B25:
+    B42:
 
     B26:
         CP.LogUtility.LogError(/* … */);
@@ -24413,7 +25469,7 @@ class MasterDataManager
 
     public MasterMysekaiSite GetMasterMysekaiSite(int id, bool outputErrorLog = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24423,9 +25479,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B28:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass616_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass621_0>(/* … */);
         if (x20 == 0) goto B25;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -24493,7 +25549,7 @@ class MasterDataManager
 
     public MasterMysekaiSite GetMasterMysekaiSite(int siteId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24505,9 +25561,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B37:
+    B38:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass615_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass620_0>(/* … */);
         if (x19 == 0) goto B35;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -24533,10 +25589,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B15:
+    B40:
         goto B30;
 
     B16:
@@ -24575,10 +25631,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B27:
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B29:
+    B42:
 
     B30:
         CP.LogUtility.LogError(/* … */);
@@ -24603,16 +25659,16 @@ class MasterDataManager
 
     public MasterMysekaiSiteFootstep GetMasterMysekaiSiteFootStep(int r, int g, int b)
     {
-        // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 1, 76 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass638_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass643_0>(/* … */);
         if (x23 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -24626,26 +25682,26 @@ class MasterDataManager
 
     public MasterMysekaiSiteFootstep[] GetMasterMysekaiSiteFootSteps()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiSiteGroup[] GetMasterMysekaiSiteGroup(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass604_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass609_0>(/* … */);
         if (x21 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -24659,8 +25715,8 @@ class MasterDataManager
 
     public MasterMysekaiSiteHarvestFixture GetMasterMysekaiSiteHarvestFixture(int fixtureId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24669,9 +25725,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass668_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass673_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B6;
@@ -24720,10 +25776,10 @@ class MasterDataManager
 
     public MasterMysekaiSiteHarvestFixture[] GetMasterMysekaiSiteHarvestFixtures()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -24747,31 +25803,31 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B21;
-        if (x21 == 0) goto B21;
+        if (x22 == 0) goto B21;
         // cmp w8, #1
         if (x20 == 0) goto B15;
         if (ArmCondition.LT) goto B5;
         goto B12;
 
-    B11:
-        // cmp w22, w8
+    B25:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B5;
 
     B12:
         if (x1 == 0) goto B21;
         // cmp w9, w19
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B25;
         UnresolvedCall();
-        goto B11;
+        goto B25;
 
     B15:
         if (ArmCondition.LT) goto B20;
 
-    B17:
-        if (x10 == 0) goto B21;
-        // cmp w10, w19
+    B26:
+        if (x9 == 0) goto B21;
+        // cmp w9, w19
         if (ArmCondition.EQ) goto B21;
-        if (ArmCondition.NE) goto B17;
+        if (ArmCondition.NE) goto B26;
 
     B20:
         return Result();
@@ -24782,10 +25838,10 @@ class MasterDataManager
 
     public MasterMysekaiSiteHousingPreset GetMasterMysekaiSiteHousingPreset()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -24843,17 +25899,17 @@ class MasterDataManager
 
     public MasterMysekaiSiteLayout[] GetMasterMysekaiSiteLayouts(int siteLevelId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass605_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass610_0>(/* … */);
         if (x21 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -24929,12 +25985,12 @@ class MasterDataManager
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -24989,21 +26045,21 @@ class MasterDataManager
 
     B39:
         UnresolvedCall();
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
 
-    B43:
+    B48:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B46;
+        if (ArmCondition.NE) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B25;
         UnresolvedCall();
 
-    B46:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -25011,15 +26067,15 @@ class MasterDataManager
 
     public IEnumerable<MasterMysekaiSite> GetMasterMysekaiSites(MysekaiSiteCategory siteCategory)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass614_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass619_0>(/* … */);
         if (x19 == 0) goto B8;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -25056,19 +26112,19 @@ class MasterDataManager
 
     public MasterMysekaiStaminaRecovery GetMasterMysekaiStaminaRecovery()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiStamina[] GetMasterMysekaiStaminas()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -25102,10 +26158,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B13:
+    B21:
         CP.LogUtility.LogError(/* … */);
 
     B14:
@@ -25186,7 +26242,7 @@ class MasterDataManager
 
     public IEnumerable<MasterMysekaiTutorialMysekaiCharacterTalkFixtureUnique> GetMasterMysekaiTutorialFixtureCharacterTalks()
     {
-        // Generated implementations: 1, 204 bytes total.
+        // Generated implementations: 1, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -25329,8 +26385,8 @@ class MasterDataManager
 
     public List<MasterMysekaiTutorialUseResource> GetMasterMysekaiTutorialUseResource(ResourceType type)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -25338,9 +26394,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass819_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass824_0>(/* … */);
         if (x21 == 0) goto B8;
         if (x8 == 0) goto B8;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -25370,12 +26426,13 @@ class MasterDataManager
     B2:
         if (x8 == 0) goto B20;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        return Result();
+
+    B4:
         MasterDataManager.GetMasterMysekaiTutorialUseResource(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-
-    B5:
         return Result();
 
     B6:
@@ -25385,29 +26442,31 @@ class MasterDataManager
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
-        goto B14;
+        goto B30;
 
-    B12:
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+    B29:
+        if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B13:
         UnresolvedCall();
 
-    B14:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B19;
-        // cmp w8, w19
+        if (x8 == 0) goto B19;
+        // cmp w9, w19
         if (ArmCondition.NE) goto B8;
-        goto B18;
+        goto B32;
 
     B17:
 
-    B18:
+    B32:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B33:
         return Result();
 
     B19:
@@ -25424,7 +26483,7 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B5;
+        if (x19 == 0) goto B33;
         UnresolvedCall();
 
     B25:
@@ -25769,7 +26828,7 @@ class MasterDataManager
 
     public MasterOneTimeBehavior GetMasterOneTimeBehavior(OneTimeBehaviorType oneTimeBehaviorType)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -25953,37 +27012,14 @@ class MasterDataManager
 
     public MasterPaidVirtualLiveShopItem GetMasterPaidVirtualLiveShopItem(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass506_0>(/* … */);
-        if (x21 == 0) goto B5;
-        if (x8 == 0) goto B5;
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        return Result();
-
-    B5:
-        UnresolvedCall();
-    }
-
-    public MasterPaidVirtualLiveShopItemGroup GetMasterPaidVirtualLiveShopItemGroup(int id)
-    {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+    B6:
         UnresolvedCall();
         CallConstructor<MasterDataManager.<>c__DisplayClass510_0>(/* … */);
         if (x21 == 0) goto B5;
@@ -25997,21 +27033,44 @@ class MasterDataManager
         UnresolvedCall();
     }
 
-    public MasterPaidVirtualLiveShopItemGroup[] GetMasterPaidVirtualLiveShopItemGroups()
+    public MasterPaidVirtualLiveShopItemGroup GetMasterPaidVirtualLiveShopItemGroup(int id)
     {
-        if (x8 == 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        CallConstructor<MasterDataManager.<>c__DisplayClass514_0>(/* … */);
+        if (x21 == 0) goto B5;
+        if (x8 == 0) goto B5;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
 
-    B2:
+    B5:
+        UnresolvedCall();
+    }
+
+    public MasterPaidVirtualLiveShopItemGroup[] GetMasterPaidVirtualLiveShopItemGroups()
+    {
+        if (x8 == 0) goto B5;
+        return Result();
+
+    B5:
         UnresolvedCall();
     }
 
     public MasterPaidVirtualLiveShopItem[] GetMasterPaidVirtualLiveShopItems()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -26070,8 +27129,8 @@ class MasterDataManager
 
     public MasterPaidVirtualLive[] GetMasterPaidVirtualLivesByVirtualLiveId(int virtualLiveId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -26083,9 +27142,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass501_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass505_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B6;
@@ -26212,12 +27271,12 @@ class MasterDataManager
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B37;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B62:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -26226,12 +27285,12 @@ class MasterDataManager
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B63:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -26241,12 +27300,12 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B47;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B64:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -26262,7 +27321,7 @@ class MasterDataManager
     B25:
         TimeUtility.IsWithinCurrentTime(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B38;
+        if ((w9 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B39;
         goto B40;
@@ -26281,17 +27340,17 @@ class MasterDataManager
         UnresolvedCall();
 
     B34:
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B66;
         UnresolvedCall();
 
-    B36:
+    B66:
         CP.LogUtility.LogError(/* … */);
         goto B42;
 
     B37:
         goto B41;
 
-    B38:
+    B67:
         if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B39:
@@ -26357,50 +27416,67 @@ class MasterDataManager
 
     public MasterPanelMissionSheet GetMasterPanelMissionSheet(int campaignId, int panelMissionSheetId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B33:
         MasterDataManager.GetMasterPanelMission(/* … */);
-        if (x0 == 0) goto B15;
-        if (x8 == 0) goto B30;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B16;
-        goto B7;
+        if (x0 == 0) goto B39;
+        if (x10 == 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B47;
+        goto B38;
 
-    B6:
-        // cmp x10, x9
-        if (ArmCondition.EQ) goto B16;
+    B37:
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B47;
 
-    B7:
+    B38:
         if (x11 == 0) goto B30;
         if (x12 == 0) goto B30;
         // cmp w11, #1
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B37;
 
     B11:
         if (x0 == 0) goto B30;
         // cmp w13, w20
         if (ArmCondition.EQ) goto B25;
         if (ArmCondition.NE) goto B11;
-        goto B6;
+        goto B37;
 
-    B15:
-        goto B17;
-
-    B16:
-
-    B17:
+    B39:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B26;
         if ((w8 & (1UL << 0)) == 0) goto B27;
 
-    B19:
+    B41:
         if (w8 == 0) goto B28;
+
+    B42:
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+
+    B43:
+        UnresolvedCall();
+
+    B44:
+        if (w8 != 0) goto B46;
+        UnresolvedCall();
+
+    B46:
+        goto B49;
+
+    B47:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B50;
+        if ((w8 & (1UL << 0)) == 0) goto B51;
+
+    B19:
+        if (w8 == 0) goto B52;
 
     B20:
         if ((w8 & (1UL << 0)) != 0) goto B22;
@@ -26409,10 +27485,12 @@ class MasterDataManager
         UnresolvedCall();
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B24:
+    B48:
+
+    B49:
         CP.LogUtility.LogError(/* … */);
 
     B25:
@@ -26420,13 +27498,26 @@ class MasterDataManager
 
     B26:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
 
     B27:
         UnresolvedCall();
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B42;
 
     B28:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B43;
+        goto B44;
+
+    B50:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+
+    B51:
+        UnresolvedCall();
+        if (w8 != 0) goto B20;
+
+    B52:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B21;
         goto B22;
@@ -26437,18 +27528,18 @@ class MasterDataManager
 
     public MasterPanelMissionSheetGroup GetMasterPanelMissionSheetGroup(int campaignId, int panelMissionSheetGroupId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         MasterDataManager.GetMasterPanelMission(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B36;
         if (x9 == 0) goto B24;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B9;
+        if (ArmCondition.LT) goto B28;
 
     B6:
         if (x0 == 0) goto B24;
@@ -26456,19 +27547,36 @@ class MasterDataManager
         if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B6;
 
-    B9:
-        goto B11;
-
-    B10:
-
-    B11:
+    B28:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B20;
         if ((w8 & (1UL << 0)) == 0) goto B21;
 
-    B13:
+    B30:
         if (w8 == 0) goto B22;
+
+    B31:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+
+    B32:
+        UnresolvedCall();
+
+    B33:
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        goto B38;
+
+    B36:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B39;
+        if ((w8 & (1UL << 0)) == 0) goto B40;
+
+    B13:
+        if (w8 == 0) goto B41;
 
     B14:
         if ((w8 & (1UL << 0)) != 0) goto B16;
@@ -26477,10 +27585,12 @@ class MasterDataManager
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B18:
+    B37:
+
+    B38:
         CP.LogUtility.LogError(/* … */);
 
     B19:
@@ -26488,13 +27598,26 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
 
     B21:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B31;
 
     B22:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+        goto B33;
+
+    B39:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B40:
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
+
+    B41:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B15;
         goto B16;
@@ -26505,50 +27628,67 @@ class MasterDataManager
 
     public MasterPanelMissionSheet GetMasterPanelMissionSheetInSession(int panelMissionSheetId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B33:
         MasterDataManager.GetMasterPanelMissionInSession(/* … */);
-        if (x0 == 0) goto B15;
-        if (x8 == 0) goto B30;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B16;
-        goto B7;
+        if (x0 == 0) goto B39;
+        if (x10 == 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B47;
+        goto B38;
 
-    B6:
-        // cmp x10, x9
-        if (ArmCondition.EQ) goto B16;
+    B37:
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B47;
 
-    B7:
+    B38:
         if (x11 == 0) goto B30;
         if (x12 == 0) goto B30;
         // cmp w11, #1
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B37;
 
     B11:
         if (x0 == 0) goto B30;
         // cmp w13, w19
         if (ArmCondition.EQ) goto B25;
         if (ArmCondition.NE) goto B11;
-        goto B6;
+        goto B37;
 
-    B15:
-        goto B17;
-
-    B16:
-
-    B17:
+    B39:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B26;
         if ((w8 & (1UL << 0)) == 0) goto B27;
 
-    B19:
+    B41:
         if (w8 == 0) goto B28;
+
+    B42:
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+
+    B43:
+        UnresolvedCall();
+
+    B44:
+        if (w8 != 0) goto B46;
+        UnresolvedCall();
+
+    B46:
+        goto B49;
+
+    B47:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B50;
+        if ((w8 & (1UL << 0)) == 0) goto B51;
+
+    B19:
+        if (w8 == 0) goto B52;
 
     B20:
         if ((w8 & (1UL << 0)) != 0) goto B22;
@@ -26557,10 +27697,12 @@ class MasterDataManager
         UnresolvedCall();
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B24:
+    B48:
+
+    B49:
         CP.LogUtility.LogError(/* … */);
 
     B25:
@@ -26568,13 +27710,26 @@ class MasterDataManager
 
     B26:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
 
     B27:
         UnresolvedCall();
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B42;
 
     B28:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B43;
+        goto B44;
+
+    B50:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+
+    B51:
+        UnresolvedCall();
+        if (w8 != 0) goto B20;
+
+    B52:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B21;
         goto B22;
@@ -26602,7 +27757,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -26623,9 +27778,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -26641,11 +27795,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -26670,7 +27865,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -26691,9 +27886,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -26709,11 +27903,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -26842,7 +28077,7 @@ class MasterDataManager
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
+        if ((w0 & (1UL << 0)) == 0) goto B35;
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -26872,14 +28107,13 @@ class MasterDataManager
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B34;
 
     B22:
         UnresolvedCall();
 
-    B23:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B34:
+        goto B41;
 
     B24:
         UnresolvedCall();
@@ -26894,6 +28128,45 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
+    B35:
+        if (x8 == 0) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B43;
+
+    B37:
+        if (w8 == 0) goto B44;
+
+    B38:
+        if ((w8 & (1UL << 0)) == 0) goto B45;
+
+    B39:
+        if (w8 == 0) goto B46;
+
+    B40:
+
+    B41:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B42:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B37;
+
+    B43:
+        UnresolvedCall();
+        if (w8 != 0) goto B38;
+
+    B44:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B39;
+
+    B45:
+        UnresolvedCall();
+        if (w8 != 0) goto B40;
+
+    B46:
+        UnresolvedCall();
+        goto B40;
+
     B28:
 
     B29:
@@ -26907,7 +28180,7 @@ class MasterDataManager
 
     B31:
         UnresolvedCall();
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B34;
         goto B22;
 
     B33:
@@ -26966,8 +28239,8 @@ class MasterDataManager
 
     public MasterPlayerFrame GetMasterPlayerFrame(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -26976,9 +28249,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass564_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass568_0>(/* … */);
         if (x21 == 0) goto B17;
         if (x8 == 0) goto B6;
         if (x19 == 0) goto B6;
@@ -27024,8 +28297,8 @@ class MasterDataManager
 
     public MasterPlayerFrameGroup GetMasterPlayerFrameGroup(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -27034,9 +28307,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass567_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass571_0>(/* … */);
         if (x21 == 0) goto B17;
         if (x8 == 0) goto B6;
         if (x19 == 0) goto B6;
@@ -27206,7 +28479,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -27227,9 +28500,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -27245,11 +28517,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -27307,10 +28620,10 @@ class MasterDataManager
 
     public MasterPreliminaryTournament[] GetMasterPreliminaryTournaments()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -27684,27 +28997,27 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B38;
 
-    B10:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+    B37:
+        if ((w9 & (1UL << 0)) != 0) goto B38;
 
     B11:
         UnresolvedCall();
 
-    B12:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B30;
-        // cmp w8, w19
+        if (x8 == 0) goto B30;
+        // cmp w9, w19
         if (ArmCondition.NE) goto B6;
-        // cmp w8, w20
+        // cmp w9, w20
         if (ArmCondition.NE) goto B6;
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        goto B25;
+        return Result();
 
     B16:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -27725,13 +29038,11 @@ class MasterDataManager
         UnresolvedCall();
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B24:
+    B43:
         CP.LogUtility.LogError(/* … */);
-
-    B25:
         return Result();
 
     B26:
@@ -27849,22 +29160,22 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B36;
 
-    B10:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+    B35:
+        if ((w9 & (1UL << 0)) != 0) goto B36;
 
     B11:
         UnresolvedCall();
 
-    B12:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B28;
-        // cmp w8, w19
+        if (x8 == 0) goto B28;
+        // cmp w9, w19
         if (ArmCondition.NE) goto B6;
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         return Result();
@@ -27886,10 +29197,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B23:
+    B40:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -27931,8 +29242,8 @@ class MasterDataManager
 
     public MasterRankMatchTier[] GetMasterRankMatchTiersByGradeId(int gradeId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -27944,9 +29255,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass482_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass486_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B6;
@@ -27996,6 +29307,102 @@ class MasterDataManager
         UnresolvedCall();
     }
 
+    public MasterRateChoiceGachaWish[] GetMasterRateChoiceGachaWishesByGroupId(int groupId)
+    {
+        // Generated implementations: 2, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<MasterDataManager.<>c__DisplayClass209_0>(/* … */);
+        if (x20 == 0) goto B32;
+        if (x0 == 0) goto B32;
+        _ = CachedMaserDataAll.GachaData;
+        if (x0 == 0) goto B32;
+        if (x8 == 0) goto B16;
+        if (x0 == 0) goto B32;
+        _ = CachedMaserDataAll.GachaData;
+        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B32;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B32;
+        _ = CachedMaserDataAll.GachaData;
+        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B32;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w9 == 0) goto B27;
+        if (x1 != 0) goto B31;
+        goto B28;
+
+    B16:
+        if (x8 == 0) goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
+
+    B18:
+        if (w8 == 0) goto B26;
+
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B24:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+
+    B25:
+        UnresolvedCall();
+        if (w8 != 0) goto B19;
+
+    B26:
+        UnresolvedCall();
+        goto B19;
+
+    B27:
+        UnresolvedCall();
+        if (x1 != 0) goto B31;
+
+    B28:
+        if (w10 != 0) goto B30;
+        UnresolvedCall();
+
+    B30:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B31:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
+
+    B32:
+        UnresolvedCall();
+    }
+
     public MasterReleaseCondition GetMasterReleaseCondition(int id)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -28009,40 +29416,27 @@ class MasterDataManager
 
     B2:
         if (w19 == 0) goto B24;
-        if (x8 == 0) goto B25;
+        if (x8 == 0) goto B44;
         if (x0 == 0) goto B12;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B12;
-        if (x8 == 0) goto B25;
-        if (x0 == 0) goto B25;
+        if (x8 == 0) goto B44;
+        if (x0 == 0) goto B44;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
-        if (x8 == 0) goto B25;
-        if (x0 == 0) goto B25;
+        if ((w0 & (1UL << 0)) == 0) goto B32;
+        if (x8 == 0) goto B44;
+        if (x0 == 0) goto B44;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         return Result();
 
     B12:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B17;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
-
-    B14:
-        UnresolvedCall();
-        if (w8 != 0) goto B19;
-
-    B15:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B20;
-        goto B21;
-
-    B17:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if (x8 == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
 
     B18:
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B30;
 
     B19:
         if ((w8 & (1UL << 0)) != 0) goto B21;
@@ -28051,16 +29445,67 @@ class MasterDataManager
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B23:
-        CP.LogUtility.LogError(/* … */);
+    B27:
+        goto B39;
 
     B24:
         return Result();
 
+    B28:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+
+    B29:
+        UnresolvedCall();
+        if (w8 != 0) goto B19;
+
+    B30:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        goto B21;
+
+    B32:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B40;
+        if ((w8 & (1UL << 0)) == 0) goto B41;
+
+    B34:
+        if (w8 == 0) goto B42;
+
+    B35:
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+
     B25:
+        UnresolvedCall();
+
+    B36:
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+
+    B39:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B40:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+
+    B41:
+        UnresolvedCall();
+        if (w8 != 0) goto B35;
+
+    B42:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B25;
+        goto B36;
+
+    B44:
         UnresolvedCall();
     }
 
@@ -28156,11 +29601,11 @@ class MasterDataManager
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
         // cmp w8, #8
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B43;
         if (x19 == 0) goto B37;
         if (x20 == 0) goto B37;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B24;
+        if (ArmCondition.LT) goto B44;
 
     B22:
         if (x0 == 0) goto B37;
@@ -28168,7 +29613,9 @@ class MasterDataManager
         // cmp w21, w8
         if (ArmCondition.LT) goto B22;
 
-    B24:
+    B43:
+
+    B44:
         return Result();
 
     B25:
@@ -28187,10 +29634,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B30:
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B32:
+    B46:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -28230,7 +29677,7 @@ class MasterDataManager
         if (x0 == 0) goto B25;
         if (x0 == 0) goto B25;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B27;
         if (x0 == 0) goto B25;
         _ = CachedMaserDataAll.ResourceBoxData;
         if (x0 == 0) goto B25;
@@ -28240,11 +29687,11 @@ class MasterDataManager
 
     B13:
         System.String.Concat(/* … */);
-        if (x8 == 0) goto B21;
-        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if (x8 == 0) goto B36;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
 
     B15:
-        if (w8 == 0) goto B23;
+        if (w8 == 0) goto B38;
 
     B16:
         if ((w8 & (1UL << 0)) != 0) goto B18;
@@ -28253,25 +29700,61 @@ class MasterDataManager
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B20:
+    B26:
+        goto B35;
+
+    B27:
+        System.String.Concat(/* … */);
+        if (x8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+
+    B29:
+        if (w8 == 0) goto B23;
+
+    B30:
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+
+    B31:
+        UnresolvedCall();
+
+    B32:
+        if (w8 != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
+
+    B35:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B21:
+    B36:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B15;
 
-    B22:
+    B37:
         UnresolvedCall();
         if (w8 != 0) goto B16;
 
-    B23:
+    B38:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B17;
         goto B18;
+
+    B21:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+
+    B22:
+        UnresolvedCall();
+        if (w8 != 0) goto B30;
+
+    B23:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        goto B32;
 
     B25:
         UnresolvedCall();
@@ -28336,8 +29819,8 @@ class MasterDataManager
 
     public MasterRuleSlide GetMasterRuleSlideByType(string type)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -28347,9 +29830,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass232_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass235_0>(/* … */);
         if (x21 == 0) goto B18;
         UnresolvedCall();
         if (x8 == 0) goto B18;
@@ -28586,12 +30069,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -28745,10 +30228,10 @@ class MasterDataManager
 
     public Dictionary<int, MasterShop> GetMasterShopMap()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -28771,7 +30254,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -28792,9 +30275,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -28810,11 +30292,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -28889,7 +30412,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -28910,9 +30433,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -28928,11 +30450,52 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -28990,16 +30553,16 @@ class MasterDataManager
 
     public MasterSpecialSeason GetMasterSpecialSeason(int specialSeasonId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass315_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass318_0>(/* … */);
         if (x21 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -29013,8 +30576,8 @@ class MasterDataManager
 
     public MasterSpecialSeasonArea GetMasterSpecialSeasonArea(int areaId, int specialSeasonId, SpecialSeasonAreaUseType type)
     {
-        // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -29026,9 +30589,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass316_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass319_0>(/* … */);
         if (x23 == 0) goto B21;
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B21;
@@ -29058,10 +30621,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B16:
+    B24:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -29084,10 +30647,10 @@ class MasterDataManager
 
     public MasterSpecialSeason[] GetMasterSpecialSeasons()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -29119,12 +30682,12 @@ class MasterDataManager
     B9:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B41;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B66:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -29133,12 +30696,12 @@ class MasterDataManager
     B15:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B67:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -29148,12 +30711,12 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B51;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B68:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -29169,7 +30732,7 @@ class MasterDataManager
     B29:
         TimeUtility.IsWithinTime(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
-        if ((w9 & (1UL << 0)) != 0) goto B42;
+        if ((w9 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B43;
         goto B44;
@@ -29198,7 +30761,7 @@ class MasterDataManager
     B41:
         goto B45;
 
-    B42:
+    B69:
         if ((w9 & (1UL << 0)) != 0) goto B44;
 
     B43:
@@ -29285,12 +30848,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -29414,12 +30977,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -29592,8 +31155,8 @@ class MasterDataManager
 
     public List<MasterStamp> GetMasterStampCheerfulCarnival()
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -29605,9 +31168,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass255_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass258_0>(/* … */);
         if (x8 == 0) goto B20;
         if (x8 == 0) goto B8;
         System.Enum.ToString(/* … */);
@@ -29712,17 +31275,17 @@ class MasterDataManager
 
     public MasterStoryMission[] GetMasterStoryMissions()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterStreamingLiveArchive GetMasterStreamingLiveArchive(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -29733,9 +31296,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass505_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass509_0>(/* … */);
         if (x21 == 0) goto B19;
         if (x8 == 0) goto B19;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -29788,8 +31351,8 @@ class MasterDataManager
 
     public MasterStreamingLiveArchive GetMasterStreamingLiveArchiveByVirtualLiveIdAndPart(int virtualLiveId, int virtualLivePart)
     {
-        // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -29800,9 +31363,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass504_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass508_0>(/* … */);
         if (x22 == 0) goto B19;
         if (x8 == 0) goto B19;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -29855,10 +31418,10 @@ class MasterDataManager
 
     public MasterStreamingLiveArchive[] GetMasterStreamingLiveArchives()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -29924,16 +31487,16 @@ class MasterDataManager
 
     public MasterStreamingLiveCategory GetMasterStreamingLiveCategory(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass508_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass512_0>(/* … */);
         if (x21 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -29947,16 +31510,16 @@ class MasterDataManager
 
     public MasterSubGameCharacter GetMasterSubGameCharacter(int subGameCharacterId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass536_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass540_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x8 == 0) goto B7;
         if (x19 == 0) goto B6;
@@ -30042,12 +31605,12 @@ class MasterDataManager
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -30179,12 +31742,12 @@ class MasterDataManager
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -30281,12 +31844,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -30506,7 +32069,7 @@ class MasterDataManager
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -30525,9 +32088,8 @@ class MasterDataManager
     B15:
         if (w8 == 0) goto B21;
 
-    B16:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B23:
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -30543,11 +32105,50 @@ class MasterDataManager
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
 
     B21:
         UnresolvedCall();
-        goto B16;
+        goto B23;
+
+    B24:
+        if (x8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+
+    B26:
+        if (w8 == 0) goto B33;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B28:
+        if (w8 == 0) goto B35;
+
+    B29:
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B35:
+        UnresolvedCall();
+        goto B29;
 
     B22:
         UnresolvedCall();
@@ -30672,7 +32273,7 @@ class MasterDataManager
 
     B2:
         if (x8 == 0) goto B44;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B58;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B44;
         System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -30680,12 +32281,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -30695,31 +32296,71 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B42;
-        if (x8 == 0) goto B6;
-        // cmp w9, #1
+        if (x10 == 0) goto B6;
+        // cmp w8, #1
         if (ArmCondition.LT) goto B6;
-        goto B17;
+        goto B57;
 
-    B16:
-        // cmp x10, x9
+    B56:
+        // cmp x9, x8
         if (ArmCondition.EQ) goto B6;
 
-    B17:
+    B57:
         if (x11 == 0) goto B41;
-        if (x12 == 0) goto B16;
+        if (x12 == 0) goto B56;
         // cmp w11, #1
-        if (ArmCondition.LT) goto B16;
+        if (ArmCondition.LT) goto B56;
 
     B21:
         if (x20 == 0) goto B40;
         // cmp w13, w19
         if (ArmCondition.EQ) goto B25;
         if (ArmCondition.NE) goto B21;
-        goto B16;
+        goto B56;
 
     B25:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         goto B35;
+
+    B58:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B67;
+        if ((w8 & (1UL << 0)) == 0) goto B68;
+
+    B60:
+        if (w8 == 0) goto B69;
+
+    B61:
+        if ((w8 & (1UL << 0)) != 0) goto B63;
+
+    B62:
+        UnresolvedCall();
+
+    B63:
+        if (w8 != 0) goto B65;
+        UnresolvedCall();
+
+    B65:
+
+    B66:
+        CP.LogUtility.LogError(/* … */);
+
+    B35:
+        return Result();
+
+    B67:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B60;
+
+    B68:
+        UnresolvedCall();
+        if (w8 != 0) goto B61;
+
+    B69:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B62;
+        goto B63;
 
     B26:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -30740,14 +32381,11 @@ class MasterDataManager
         UnresolvedCall();
 
     B32:
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B72;
         UnresolvedCall();
 
-    B34:
-        CP.LogUtility.LogError(/* … */);
-
-    B35:
-        return Result();
+    B72:
+        goto B66;
 
     B36:
         UnresolvedCall();
@@ -30816,15 +32454,15 @@ class MasterDataManager
         if (x0 == 0) goto B52;
         System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
-    B6:
+    B71:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B46;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B84;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B73:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -30834,50 +32472,45 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
         if (x23 == 0) goto B50;
-        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B71;
         MasterUnitStory.GetUnitStoryEpisodeGroupId(/* … */);
         MasterDataManager.GetMasterUnitStoryEpisodeGroup(/* … */);
         if (x0 == 0) goto B51;
         _ = MasterUnitStoryEpisodeGroup.UnitType;
-        // cmp w0, w20
-        if (ArmCondition.NE) goto B6;
+        // cmp w0, w25
+        if (ArmCondition.NE) goto B71;
         if (x27 == 0) goto B53;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B6;
-        goto B21;
+        if (ArmCondition.LT) goto B71;
+        goto B77;
 
-    B19:
+    B76:
 
     B20:
         // cmp w28, w8
-        if (ArmCondition.GE) goto B6;
+        if (ArmCondition.GE) goto B71;
 
-    B21:
+    B77:
         if (x9 == 0) goto B49;
-        if (x24 == 0) goto B20;
+        if (x26 == 0) goto B20;
         // cmp w9, #1
         if (ArmCondition.LT) goto B20;
         goto B27;
 
-    B25:
-
-    B26:
-        // cmp w26, w9
-        if (ArmCondition.GE) goto B19;
+    B80:
+        // cmp w25, w9
+        if (ArmCondition.GE) goto B76;
 
     B27:
         if (x23 == 0) goto B47;
         // cmp w8, w21
-        if (ArmCondition.NE) goto B26;
+        if (ArmCondition.NE) goto B80;
         MasterDataManager.GetMasterUnitStoryEpisodeGroup(/* … */);
         if (x0 == 0) goto B48;
         _ = MasterUnitStoryEpisodeGroup.UnitEpisodeCategoryType;
         // cmp w0, w19
-        if (ArmCondition.NE) goto B25;
-
-    B31:
-        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        goto B41;
+        if (ArmCondition.EQ) goto B85;
+        goto B80;
 
     B32:
         if (x8 == 0) goto B42;
@@ -30899,10 +32532,8 @@ class MasterDataManager
     B39:
         CP.LogUtility.LogError(/* … */);
 
-    B40:
-
-    B41:
-        return Result();
+    B83:
+        goto B41;
 
     B42:
         UnresolvedCall();
@@ -30917,8 +32548,13 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B36;
         goto B37;
 
-    B46:
-        goto B31;
+    B84:
+
+    B85:
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B41:
+        return Result();
 
     B47:
         UnresolvedCall();
@@ -30966,7 +32602,7 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B40;
+        if (x19 == 0) goto B83;
         UnresolvedCall();
 
     B69:
@@ -30977,7 +32613,7 @@ class MasterDataManager
 
     public MasterUnitStoryChapter[] GetMasterUnitStoryEpisodeAll()
     {
-        // Generated implementations: 1, 216 bytes total.
+        // Generated implementations: 1, 212 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -31149,12 +32785,12 @@ class MasterDataManager
     B8:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -31236,26 +32872,26 @@ class MasterDataManager
 
     B40:
         UnresolvedCall();
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
 
-    B49:
+    B54:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B52;
+        if (ArmCondition.NE) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B31;
         UnresolvedCall();
 
-    B52:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31472,9 +33108,9 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B26;
 
     B21:
-        if (w8 == 0) goto B27;
+        if (w8 == 0) goto B30;
 
-    B22:
+    B29:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -31492,11 +33128,11 @@ class MasterDataManager
 
     B26:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B29;
 
-    B27:
+    B30:
         UnresolvedCall();
-        goto B22;
+        goto B29;
 
     B28:
         UnresolvedCall();
@@ -31504,7 +33140,7 @@ class MasterDataManager
 
     public MasterVirtualLiveBackgroundMusic GetMasterVirtualLiveBackgroundMusic(int virtualLiveId)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -31537,17 +33173,17 @@ class MasterDataManager
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B28;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B77:
+        if (x9 == 0) goto B78;
 
     B13:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B29;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B78:
         UnresolvedCall();
-        goto B30;
+        goto B81;
 
     B16:
         UnresolvedCall();
@@ -31565,12 +33201,12 @@ class MasterDataManager
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B80;
         UnresolvedCall();
 
-    B23:
+    B80:
         CP.LogUtility.LogError(/* … */);
-        goto B63;
+        return Result();
 
     B24:
         UnresolvedCall();
@@ -31585,15 +33221,15 @@ class MasterDataManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B77;
 
     B28:
         UnresolvedCall();
 
     B29:
 
-    B30:
-        CallIndirect(x8);
+    B81:
+        CallIndirect(x9);
 
     B31:
         if (x20 == 0) goto B64;
@@ -31612,7 +33248,7 @@ class MasterDataManager
 
     B38:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B50;
+        if ((w0 & (1UL << 0)) == 0) goto B84;
         if (x20 == 0) goto B65;
         if (x9 == 0) goto B44;
 
@@ -31623,32 +33259,32 @@ class MasterDataManager
 
     B44:
         UnresolvedCall();
-        goto B46;
+        goto B82;
 
     B45:
 
-    B46:
+    B82:
         CallIndirect(x8);
         if (x0 == 0) goto B66;
         // cmp w8, w19
         if (ArmCondition.NE) goto B31;
-        if (x21 != 0) goto B51;
+        if (x20 != 0) goto B51;
         goto B62;
 
-    B50:
-        if (x21 == 0) goto B62;
+    B84:
+        if (x20 == 0) goto B62;
 
     B51:
-        if (x9 == 0) goto B55;
+        if (x9 == 0) goto B85;
 
     B53:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B60;
+        if (ArmCondition.EQ) goto B86;
         if (ArmCondition.NE) goto B53;
 
-    B55:
+    B85:
         UnresolvedCall();
-        goto B61;
+        goto B87;
 
     B56:
         UnresolvedCall();
@@ -31663,15 +33299,13 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B60:
+    B86:
 
-    B61:
+    B87:
         CallIndirect(x8);
 
     B62:
         if (x19 != 0) goto B68;
-
-    B63:
         return Result();
 
     B64:
@@ -31699,7 +33333,7 @@ class MasterDataManager
         if (ArmCondition.NE) goto B76;
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 != 0) goto B51;
+        if (x20 != 0) goto B51;
         goto B62;
 
     B76:
@@ -31756,9 +33390,9 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B26;
 
     B21:
-        if (w8 == 0) goto B27;
+        if (w8 == 0) goto B30;
 
-    B22:
+    B29:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -31776,11 +33410,11 @@ class MasterDataManager
 
     B26:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B29;
 
-    B27:
+    B30:
         UnresolvedCall();
-        goto B22;
+        goto B29;
 
     B28:
         UnresolvedCall();
@@ -31788,8 +33422,8 @@ class MasterDataManager
 
     public MasterVirtualLive GetMasterVirtualLiveByBeginnerScheduleId(int beginnerScheduleId)
     {
-        // Generated implementations: 2, 248 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31800,9 +33434,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass333_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass336_0>(/* … */);
         if (x20 == 0) goto B25;
         if (x0 == 0) goto B25;
         _ = CachedMaserDataAll.VirtualLiveData;
@@ -31838,10 +33472,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B21:
+    B28:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -31863,8 +33497,8 @@ class MasterDataManager
 
     public MasterVirtualLive GetMasterVirtualLiveByScheduleId(int scheduleId)
     {
-        // Generated implementations: 2, 248 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31875,9 +33509,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass332_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass335_0>(/* … */);
         if (x20 == 0) goto B25;
         if (x0 == 0) goto B25;
         _ = CachedMaserDataAll.VirtualLiveData;
@@ -31913,10 +33547,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B21:
+    B28:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -32047,8 +33681,8 @@ class MasterDataManager
 
     public MasterVirtualLiveCheerMessage[] GetMasterVirtualLiveCheerMessageFromType(VirtualLiveType virtualLiveType)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -32059,9 +33693,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass339_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass342_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B6;
@@ -32415,9 +34049,9 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B26;
 
     B21:
-        if (w8 == 0) goto B27;
+        if (w8 == 0) goto B30;
 
-    B22:
+    B29:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -32435,11 +34069,11 @@ class MasterDataManager
 
     B26:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B29;
 
-    B27:
+    B30:
         UnresolvedCall();
-        goto B22;
+        goto B29;
 
     B28:
         UnresolvedCall();
@@ -32447,8 +34081,8 @@ class MasterDataManager
 
     public IEnumerable<MasterVirtualLiveSchedule> GetMasterVirtualLiveSchedules(int virtualLiveId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -32459,9 +34093,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass335_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass338_0>(/* … */);
         if (x20 == 0) goto B25;
         if (x0 == 0) goto B25;
         _ = CachedMaserDataAll.VirtualLiveData;
@@ -32496,10 +34130,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B21:
+    B28:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -32680,7 +34314,7 @@ class MasterDataManager
 
     B2:
         if (x8 == 0) goto B31;
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B41;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B31;
         System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -32688,12 +34322,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -32717,11 +34351,11 @@ class MasterDataManager
     B17:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B26;
-        if ((w8 & (1UL << 0)) == 0) goto B27;
+        if (x8 == 0) goto B49;
+        if ((w8 & (1UL << 0)) == 0) goto B50;
 
     B19:
-        if (w8 == 0) goto B28;
+        if (w8 == 0) goto B51;
 
     B20:
         if ((w8 & (1UL << 0)) != 0) goto B22;
@@ -32730,27 +34364,64 @@ class MasterDataManager
         UnresolvedCall();
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B24:
+    B40:
+        goto B48;
+
+    B41:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+
+    B43:
+        if (w8 == 0) goto B28;
+
+    B44:
+        if ((w8 & (1UL << 0)) != 0) goto B45;
+
+    B23:
+        UnresolvedCall();
+
+    B45:
+        if (w8 != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
+
+    B48:
         CP.LogUtility.LogError(/* … */);
 
     B25:
         return Result();
 
-    B26:
+    B49:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B19;
 
-    B27:
+    B50:
         UnresolvedCall();
         if (w8 != 0) goto B20;
 
-    B28:
+    B51:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B21;
         goto B22;
+
+    B26:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+
+    B27:
+        UnresolvedCall();
+        if (w8 != 0) goto B44;
+
+    B28:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        goto B45;
 
     B30:
         UnresolvedCall();
@@ -32927,12 +34598,12 @@ class MasterDataManager
     B9:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -32948,12 +34619,12 @@ class MasterDataManager
         goto B9;
 
     B18:
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B54:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -32990,10 +34661,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B32:
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B56;
         UnresolvedCall();
 
-    B34:
+    B56:
         CP.LogUtility.LogError(/* … */);
 
     B35:
@@ -33100,16 +34771,16 @@ class MasterDataManager
 
     public MasterWorldBloom GetMasterWorldBloom(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass512_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass516_0>(/* … */);
         if (x21 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -33123,25 +34794,25 @@ class MasterDataManager
 
     public MasterWorldBloom[] GetMasterWorldBloomAll()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterWorldBloom GetMasterWorldBloomByEventIdAndChapterNo(int eventId, int chapterNo)
     {
-        // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass514_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass518_0>(/* … */);
         if (x22 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -33155,16 +34826,16 @@ class MasterDataManager
 
     public MasterWorldBloom GetMasterWorldBloomByEventIdAndCharacterId(int eventId, int gameCharacterId)
     {
-        // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass513_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass517_0>(/* … */);
         if (x22 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -33178,7 +34849,7 @@ class MasterDataManager
 
     public MasterWorldBloomCostume2d GetMasterWorldBloomCostume2D(int eventId, int gameCharacterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33187,9 +34858,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass568_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass572_0>(/* … */);
         if (x22 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B6;
@@ -33238,7 +34909,7 @@ class MasterDataManager
 
     public MasterWorldBloomCostume2d GetMasterWorldBloomCostume2D(int gameCharacterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33247,9 +34918,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass575_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass580_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B6;
@@ -33298,16 +34969,16 @@ class MasterDataManager
 
     public MasterWorldBloomSupportDeckBonus GetMasterWorldBloomSupportDeckBonus(CardRarityType cardRarityType)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass517_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass521_0>(/* … */);
         if (x21 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -33321,25 +34992,25 @@ class MasterDataManager
 
     public MasterWorldBloomSupportDeckBonus[] GetMasterWorldBloomSupportDeckBonusAll()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterWorldBloomSupportDeckUnitEventLimitedBonus GetMasterWorldBloomSupportDeckUnitEventLimitedBonus(int eventId, int gameCharacterId, int cardId)
     {
-        // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 76 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass518_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass522_0>(/* … */);
         if (x23 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -33403,7 +35074,7 @@ class MasterDataManager
 
     public MasterTip[] GetMaterTips(MasterTip.ViewType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33413,9 +35084,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass299_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass302_0>(/* … */);
         if (x21 == 0) goto B20;
         if (x8 == 0) goto B20;
         if (x19 == 0) goto B7;
@@ -33467,7 +35138,7 @@ class MasterDataManager
 
     public MasterTip[] GetMaterTips(MasterTip.ViewType type, int currentRank)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33477,9 +35148,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass300_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass303_0>(/* … */);
         if (x22 == 0) goto B20;
         if (x8 == 0) goto B20;
         if (x19 == 0) goto B7;
@@ -33548,12 +35219,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -33634,24 +35305,24 @@ class MasterDataManager
 
     public MasterMysekaiBlueprint GetMysekaiBlueprintByFixtureId(int fixtureId)
     {
-        // Generated implementations: 1, 404 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        // Generated implementations: 1, 396 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass688_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass693_0>(/* … */);
         if (x21 == 0) goto B12;
         if (x8 == 0) goto B12;
         if (x19 == 0) goto B8;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
@@ -33659,7 +35330,7 @@ class MasterDataManager
     B8:
         return Result();
 
-    B9:
+    B16:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -33756,8 +35427,8 @@ class MasterDataManager
 
     public MasterMysekaiBlueprintTerm GetMysekaiBlueprintTermByBlueprintId(int blueprintId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33767,9 +35438,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass692_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass697_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B6;
@@ -33838,7 +35509,7 @@ class MasterDataManager
 
     public MasterMysekaiBlueprintTerm[] GetMysekaiBlueprintsTermInSession()
     {
-        // Generated implementations: 2, 608 bytes total.
+        // Generated implementations: 2, 596 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -33931,8 +35602,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkActionPoint GetMysekaiCharacterTalkActionPoint(int id)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33943,20 +35614,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass644_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass649_0>(/* … */);
         if (x19 == 0) goto B23;
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -34095,12 +35766,12 @@ class MasterDataManager
     B8:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B36;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -34109,12 +35780,12 @@ class MasterDataManager
     B14:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B54:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -34126,12 +35797,12 @@ class MasterDataManager
         if (x8 == 0) goto B41;
         // cmp w8, w20
         if (ArmCondition.NE) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -34274,7 +35945,7 @@ class MasterDataManager
 
     public IEnumerable<MasterMysekaiCharacterTalkFixtureCommon> GetMysekaiCharacterTalkFixtureCommonByCharacterUnitId(int characterUnitId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34287,9 +35958,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B28:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass684_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass689_0>(/* … */);
         if (x21 == 0) goto B25;
         if (x8 == 0) goto B25;
         if (x19 == 0) goto B8;
@@ -34375,12 +36046,12 @@ class MasterDataManager
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -34389,12 +36060,12 @@ class MasterDataManager
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -34406,12 +36077,12 @@ class MasterDataManager
         if (x8 == 0) goto B39;
         // cmp w8, w19
         if (ArmCondition.NE) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B54:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -34474,23 +36145,23 @@ class MasterDataManager
 
     B42:
         UnresolvedCall();
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
 
-    B48:
+    B55:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B26;
         UnresolvedCall();
 
-    B51:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34498,7 +36169,7 @@ class MasterDataManager
 
     public IEnumerable<MasterMysekaiCharacterTalkFixtureCommonMysekaiFixtureGroup> GetMysekaiCharacterTalkFixtureCommonMysekaiFixtureGroup(int groupId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34511,9 +36182,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B28:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass680_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass685_0>(/* … */);
         if (x21 == 0) goto B25;
         if (x8 == 0) goto B25;
         if (x19 == 0) goto B8;
@@ -34599,12 +36270,12 @@ class MasterDataManager
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -34613,12 +36284,12 @@ class MasterDataManager
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -34630,12 +36301,12 @@ class MasterDataManager
         if (x8 == 0) goto B39;
         // cmp w8, w19
         if (ArmCondition.NE) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B54:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -34698,23 +36369,23 @@ class MasterDataManager
 
     B42:
         UnresolvedCall();
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
 
-    B48:
+    B55:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B26;
         UnresolvedCall();
 
-    B51:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34722,8 +36393,8 @@ class MasterDataManager
 
     public IEnumerable<MasterMysekaiCharacterTalkFixtureCommonTweetGroup> GetMysekaiCharacterTalkFixtureCommonTweetGroup(int groupId)
     {
-        // Generated implementations: 3, 684 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        // Generated implementations: 3, 672 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34739,9 +36410,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B29:
+    B30:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass679_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass684_0>(/* … */);
         if (x21 == 0) goto B27;
         if (x8 == 0) goto B27;
         if (x22 == 0) goto B11;
@@ -34753,8 +36424,8 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B22;
-        if (x20 != 0) goto B26;
+        if (w8 == 0) goto B32;
+        if (x1 != 0) goto B34;
         goto B23;
 
     B10:
@@ -34792,20 +36463,20 @@ class MasterDataManager
         UnresolvedCall();
         goto B14;
 
-    B22:
+    B32:
         UnresolvedCall();
-        if (x20 != 0) goto B26;
+        if (x1 != 0) goto B34;
 
     B23:
-        if (w9 != 0) goto B25;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B25:
+    B33:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B26:
+    B34:
         TailCall(System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>);
 
     B27:
@@ -34814,8 +36485,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkNoTalkMysekaiFixtureAction GetMysekaiCharacterTalkNoTalkMysekaiFixtureAction(int talkMotionWithoutRelatedTalkId)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34826,20 +36497,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass645_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass650_0>(/* … */);
         if (x19 == 0) goto B23;
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -34892,7 +36563,7 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkNoTalkMysekaiFixtureAction[] GetMysekaiCharacterTalkNoTalkMysekaiFixtureActions()
     {
-        // Generated implementations: 1, 204 bytes total.
+        // Generated implementations: 1, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -34925,8 +36596,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkSomeCharacterTalk GetMysekaiCharacterTalkSomeCharacterTalk(int id)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34937,20 +36608,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass657_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass662_0>(/* … */);
         if (x19 == 0) goto B28;
         if (x8 == 0) goto B28;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -34960,7 +36631,7 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
@@ -34988,7 +36659,7 @@ class MasterDataManager
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B21:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -35018,10 +36689,10 @@ class MasterDataManager
 
     public MasterMysekaiColorfulPass GetMysekaiColorfulPass()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -35100,8 +36771,8 @@ class MasterDataManager
 
     public MasterMysekaiFixtureGameCharacterGroupPerformanceBonus GetMysekaiFixtureGameCharacterGroupPerformanceBonusByFixtureId(int fixtureId)
     {
-        // Generated implementations: 2, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B40;
+        // Generated implementations: 2, 84 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35115,9 +36786,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B40:
+    B41:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass831_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass836_0>(/* … */);
         if (x20 == 0) goto B38;
         if (x8 == 0) goto B38;
         if (x9 == 0) goto B18;
@@ -35275,8 +36946,8 @@ class MasterDataManager
 
     public MasterMysekaiFixtureGameCharacterGroup[] GetMysekaiFixtureGameCharacterGroupsById(int groupId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35286,9 +36957,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass833_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass838_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B6;
@@ -35337,10 +37008,10 @@ class MasterDataManager
 
     public MasterMysekaiFixtureGameCharacterPerformanceBonusLimit GetMysekaiFixtureGameCharacterPerformanceBonusLimit()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -35384,12 +37055,12 @@ class MasterDataManager
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -35405,12 +37076,12 @@ class MasterDataManager
         goto B7;
 
     B16:
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -35444,23 +37115,23 @@ class MasterDataManager
 
     B29:
         UnresolvedCall();
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
 
-    B35:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B25;
         UnresolvedCall();
 
-    B38:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35635,12 +37306,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -35708,12 +37379,12 @@ class MasterDataManager
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -35722,12 +37393,12 @@ class MasterDataManager
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -35738,7 +37409,7 @@ class MasterDataManager
         UnresolvedCall();
         // cmp w8, w19
         if (ArmCondition.NE) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
@@ -35746,7 +37417,7 @@ class MasterDataManager
     B20:
         goto B24;
 
-    B21:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -35785,8 +37456,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkFixtureTimeline GetMysekaiFixtureTimeline(int id)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35797,20 +37468,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass656_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass661_0>(/* … */);
         if (x19 == 0) goto B28;
         if (x8 == 0) goto B28;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -35820,7 +37491,7 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
@@ -35848,7 +37519,7 @@ class MasterDataManager
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B21:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -35929,8 +37600,8 @@ class MasterDataManager
 
     public IEnumerable<MasterMysekaiCharacterTalkFixtureTimeline> GetMysekaiFixtureTimelinesByGroupId(int groupId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35942,9 +37613,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B22:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass793_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass798_0>(/* … */);
         if (x21 == 0) goto B19;
         if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
@@ -35969,10 +37640,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B13:
+    B24:
         CP.LogUtility.LogError(/* … */);
 
     B14:
@@ -36041,7 +37712,7 @@ class MasterDataManager
 
     public IEnumerable<MasterMysekaiGameCharacterUnitGroup> GetMysekaiGameCharacterUnitGroups()
     {
-        // Generated implementations: 1, 204 bytes total.
+        // Generated implementations: 1, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -36076,16 +37747,16 @@ class MasterDataManager
 
     public MasterMysekaiGate GetMysekaiGateById(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass714_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass719_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -36110,16 +37781,16 @@ class MasterDataManager
 
     public MasterMysekaiGate GetMysekaiGateByUnitType(UnitType unitType)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass715_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass720_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -36144,16 +37815,16 @@ class MasterDataManager
 
     public MasterMysekaiGateCommonSkin GetMysekaiGateCommonSkin(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass730_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass735_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -36197,15 +37868,15 @@ class MasterDataManager
 
     public MasterMysekaiGateLevel GetMysekaiGateLevel(int mysekaiGateId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass719_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass724_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -36230,15 +37901,15 @@ class MasterDataManager
 
     public MasterMysekaiGateLevel GetMysekaiGateLevel(int mysekaiGateId, int gateLevel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass718_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass723_0>(/* … */);
         if (x22 == 0) goto B6;
         MasterDataManager.GetMysekaiGateLevels(/* … */);
         if (x0 == 0) goto B5;
@@ -36274,16 +37945,16 @@ class MasterDataManager
 
     public MasterMysekaiGateLevel[] GetMysekaiGateLevels(int mysekaiGateId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass717_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass722_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -36309,16 +37980,16 @@ class MasterDataManager
 
     public MasterMysekaiGateSkin GetMysekaiGateSkin(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass728_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass733_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -36362,16 +38033,16 @@ class MasterDataManager
 
     public MasterMysekaiGateUnitSkin GetMysekaiGateUnitSkin(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass733_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass738_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -36434,33 +38105,33 @@ class MasterDataManager
 
     public MasterMysekaiHousingCompetition[] GetMysekaiHousingCompetitionList()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiHousingCompetitionLotteryHour[] GetMysekaiHousingCompetitionLotteryHourList()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiItem GetMysekaiItem(MysekaiItemType itemType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass707_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass712_0>(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -36895,50 +38566,49 @@ class MasterDataManager
 
     B2:
         if (x8 == 0) goto B18;
-        if (x22 == 0) goto B18;
+        if (x23 == 0) goto B18;
         // cmp w8, #1
-        if (x21 == 0) goto B12;
+        if (x21 == 0) goto B24;
         if (ArmCondition.LT) goto B19;
         goto B8;
 
-    B7:
-        // cmp w23, w8
+    B23:
+        // cmp w24, w8
         if (ArmCondition.GE) goto B19;
 
     B8:
         if (x9 == 0) goto B18;
         // cmp w10, w19
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B23;
         // cmp w10, w20
-        if (ArmCondition.GT) goto B7;
+        if (ArmCondition.GT) goto B23;
         UnresolvedCall();
-        goto B7;
+        goto B23;
 
-    B12:
-        if (ArmCondition.LT) goto B19;
-        goto B15;
+    B24:
+        if (ArmCondition.GE) goto B25;
+
+    B19:
+        return;
 
     B14:
         if (ArmCondition.EQ) goto B19;
 
-    B15:
-        if (x10 == 0) goto B18;
-        // cmp w11, w19
+    B25:
+        if (x9 == 0) goto B18;
+        // cmp w10, w19
         if (ArmCondition.NE) goto B14;
-        // cmp w10, w20
+        // cmp w9, w20
         if (ArmCondition.GT) goto B14;
 
     B18:
         UnresolvedCall();
-
-    B19:
-        return;
     }
 
     public MasterMysekaiSiteBgm GetMysekaiSiteBgm(int siteId, MysekaiPhenomenaBrightnessType phenomenaBgmType)
     {
-        // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B34;
+        // Generated implementations: 1, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -36950,9 +38620,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B34:
+    B35:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass709_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass714_0>(/* … */);
         if (x22 == 0) goto B32;
         if (x8 == 0) goto B32;
         if (x19 == 0) goto B7;
@@ -37050,31 +38720,31 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B18;
-        if (x21 == 0) goto B18;
+        if (x22 == 0) goto B18;
         // cmp w8, #1
         if (x20 == 0) goto B11;
         if (ArmCondition.LT) goto B17;
         goto B8;
 
-    B7:
-        // cmp w22, w8
+    B22:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B16;
 
     B8:
         if (x1 == 0) goto B18;
         // cmp w9, w19
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B22;
         UnresolvedCall();
-        goto B7;
+        goto B22;
 
     B11:
         if (ArmCondition.LT) goto B18;
 
-    B13:
-        if (x10 == 0) goto B18;
-        // cmp w10, w19
+    B23:
+        if (x9 == 0) goto B18;
+        // cmp w9, w19
         if (ArmCondition.EQ) goto B18;
-        if (ArmCondition.NE) goto B13;
+        if (ArmCondition.NE) goto B23;
 
     B16:
         if (x20 == 0) goto B18;
@@ -37093,31 +38763,31 @@ class MasterDataManager
 
     B2:
         if (x8 == 0) goto B17;
-        if (x21 == 0) goto B17;
+        if (x22 == 0) goto B17;
         // cmp w8, #1
         if (x20 == 0) goto B11;
         if (ArmCondition.LT) goto B16;
         goto B8;
 
-    B7:
-        // cmp w22, w8
+    B21:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B16;
 
     B8:
         if (x1 == 0) goto B17;
         // cmp w9, w19
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B21;
         UnresolvedCall();
-        goto B7;
+        goto B21;
 
     B11:
         if (ArmCondition.LT) goto B16;
 
-    B13:
-        if (x10 == 0) goto B17;
-        // cmp w10, w19
+    B22:
+        if (x9 == 0) goto B17;
+        // cmp w9, w19
         if (ArmCondition.EQ) goto B17;
-        if (ArmCondition.NE) goto B13;
+        if (ArmCondition.NE) goto B22;
 
     B16:
         return;
@@ -37128,17 +38798,17 @@ class MasterDataManager
 
     public List<MasterMysekaiSiteMysekaiPhenomenaSound> GetMysekaiSiteMysekaiPhenomenaSound(int siteId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass815_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass820_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x8 == 0) goto B7;
         if (x19 == 0) goto B6;
@@ -37156,8 +38826,8 @@ class MasterDataManager
 
     public MasterMysekaiFixture GetMysekaiTalkFixtureByFixtureTimelineName(string timelineAssetbundleName)
     {
-        // Generated implementations: 10, 584 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B53;
+        // Generated implementations: 10, 564 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -37194,9 +38864,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B53:
+    B54:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass675_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass680_0>(/* … */);
         if (x20 == 0) goto B51;
         UnresolvedCall();
         UnresolvedCall();
@@ -37206,24 +38876,24 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B8;
-        if (x22 != 0) goto B12;
-        goto B9;
+        if (w8 == 0) goto B56;
+        if (x1 != 0) goto B59;
+        goto B57;
 
-    B8:
+    B56:
         UnresolvedCall();
-        if (x22 != 0) goto B12;
+        if (x1 != 0) goto B59;
 
-    B9:
-        if (w9 != 0) goto B11;
+    B57:
+        if (w9 != 0) goto B58;
         UnresolvedCall();
 
-    B11:
+    B58:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B59:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B51;
@@ -37232,15 +38902,15 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B61;
         UnresolvedCall();
 
-    B16:
-        if (x22 != 0) goto B20;
-        if (w9 != 0) goto B19;
+    B61:
+        if (x21 != 0) goto B20;
+        if (w9 != 0) goto B63;
         UnresolvedCall();
 
-    B19:
+    B63:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -37250,81 +38920,81 @@ class MasterDataManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B23;
-        if (x22 != 0) goto B27;
-        goto B24;
+        if (w8 == 0) goto B65;
+        if (x1 != 0) goto B68;
+        goto B66;
 
-    B23:
+    B65:
         UnresolvedCall();
-        if (x22 != 0) goto B27;
+        if (x1 != 0) goto B68;
 
-    B24:
-        if (w9 != 0) goto B26;
+    B66:
+        if (w9 != 0) goto B67;
         UnresolvedCall();
 
-    B26:
+    B67:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B27:
+    B68:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B30;
-        if (x22 != 0) goto B34;
-        goto B31;
+        if (w8 == 0) goto B70;
+        if (x1 != 0) goto B73;
+        goto B71;
 
-    B30:
+    B70:
         UnresolvedCall();
-        if (x22 != 0) goto B34;
+        if (x1 != 0) goto B73;
 
-    B31:
-        if (w9 != 0) goto B33;
+    B71:
+        if (w9 != 0) goto B72;
         UnresolvedCall();
 
-    B33:
+    B72:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B34:
+    B73:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B37;
-        if (x22 != 0) goto B41;
-        goto B38;
+        if (w8 == 0) goto B75;
+        if (x1 != 0) goto B78;
+        goto B76;
 
-    B37:
+    B75:
         UnresolvedCall();
-        if (x22 != 0) goto B41;
+        if (x1 != 0) goto B78;
 
-    B38:
-        if (w9 != 0) goto B40;
+    B76:
+        if (w9 != 0) goto B77;
         UnresolvedCall();
 
-    B40:
+    B77:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B41:
+    B78:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B44;
-        if (x22 != 0) goto B48;
-        goto B45;
+        if (w8 == 0) goto B80;
+        if (x1 != 0) goto B83;
+        goto B81;
 
-    B44:
+    B80:
         UnresolvedCall();
-        if (x22 != 0) goto B48;
+        if (x1 != 0) goto B83;
 
-    B45:
-        if (w9 != 0) goto B47;
+    B81:
+        if (w9 != 0) goto B82;
         UnresolvedCall();
 
-    B47:
+    B82:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B48:
+    B83:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B51;
@@ -37341,8 +39011,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkFixtureTimeline[] GetMysekaiTalkFixtureTimelineByFixtureCondition(int fixtureId)
     {
-        // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B119;
+        // Generated implementations: 1, 56 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B120;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -37371,9 +39041,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B119:
+    B120:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass674_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass679_0>(/* … */);
         if (x22 == 0) goto B76;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -37388,29 +39058,29 @@ class MasterDataManager
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B122;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
-        goto B13;
+        goto B123;
 
-    B11:
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+    B122:
+        if ((w9 & (1UL << 0)) != 0) goto B123;
 
     B12:
         UnresolvedCall();
 
-    B13:
+    B123:
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 == 0) goto B70;
+        if (x23 == 0) goto B70;
         ApiData.MasterMysekaiCharacterTalk.GetMysekaiCharacterTalkConditions(/* … */);
         if (x0 == 0) goto B7;
-        if (x26 != 0) goto B17;
+        if (x24 != 0) goto B126;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B126:
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
         if (x21 == 0) goto B71;
@@ -37431,12 +39101,12 @@ class MasterDataManager
     B26:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B60;
-        if ((w9 & (1UL << 0)) != 0) goto B30;
+        if ((w9 & (1UL << 0)) != 0) goto B127;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B31;
         goto B32;
 
-    B30:
+    B127:
         if ((w9 & (1UL << 0)) != 0) goto B32;
 
     B31:
@@ -37457,12 +39127,12 @@ class MasterDataManager
     B38:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B48;
-        if ((w9 & (1UL << 0)) != 0) goto B42;
+        if ((w9 & (1UL << 0)) != 0) goto B128;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B43;
         goto B44;
 
-    B42:
+    B128:
         if ((w9 & (1UL << 0)) != 0) goto B44;
 
     B43:
@@ -37474,7 +39144,7 @@ class MasterDataManager
         if (x1 == 0) goto B53;
         // cmp w8, w9
         if (ArmCondition.NE) goto B38;
-        if (x28 == 0) goto B54;
+        if (x26 == 0) goto B54;
         UnresolvedCall();
 
     B48:
@@ -37482,25 +39152,25 @@ class MasterDataManager
     B49:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 != 0) goto B75;
-        // cmp w28, #6
+        // cmp w26, #6
         if (ArmCondition.EQ) goto B26;
-        if (w28 == 0) goto B26;
+        if (w26 == 0) goto B26;
         goto B61;
 
     B53:
         UnresolvedCall();
-        goto B85;
+        goto B136;
 
     B54:
         UnresolvedCall();
-        goto B85;
-        goto B58;
-        goto B58;
-        goto B58;
+        goto B136;
+        goto B132;
+        goto B132;
+        goto B132;
 
-    B58:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B86;
+    B132:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B137;
         UnresolvedCall();
         UnresolvedCall();
         goto B49;
@@ -37509,19 +39179,19 @@ class MasterDataManager
 
     B61:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B65;
-        goto B110;
+        if (x20 == 0) goto B134;
+        goto B147;
 
     B63:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 != 0) goto B77;
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B110;
+        if (x20 != 0) goto B147;
 
-    B65:
-        // cmp w28, #0xa
+    B134:
+        // cmp w26, #0xa
         if (ArmCondition.EQ) goto B67;
-        if (w28 != 0) goto B69;
+        if (w26 != 0) goto B69;
 
     B67:
         if (x0 == 0) goto B76;
@@ -37532,27 +39202,27 @@ class MasterDataManager
 
     B70:
         UnresolvedCall();
-        goto B85;
+        goto B136;
 
     B71:
         UnresolvedCall();
-        goto B85;
+        goto B136;
 
     B72:
         UnresolvedCall();
-        goto B85;
+        goto B136;
 
     B73:
         UnresolvedCall();
-        goto B85;
+        goto B136;
 
     B74:
         UnresolvedCall();
-        goto B85;
+        goto B136;
 
     B75:
         UnresolvedCall();
-        goto B85;
+        goto B136;
 
     B76:
         UnresolvedCall();
@@ -37575,65 +39245,67 @@ class MasterDataManager
 
     B83:
         UnresolvedCall();
-        goto B85;
+        goto B136;
 
     B84:
         UnresolvedCall();
 
-    B85:
+    B136:
 
-    B86:
+    B137:
         UnresolvedCall();
-        goto B108;
+        goto B144;
+        goto B145;
+        goto B145;
+        goto B145;
+        goto B149;
         goto B107;
-        goto B107;
-        goto B107;
-        goto B113;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B113;
-        goto B113;
-        goto B113;
+        goto B145;
 
     B107:
 
-    B108:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B111;
+    B144:
+        goto B145;
+        goto B145;
+        goto B145;
+        goto B145;
+        goto B145;
+        goto B149;
+        goto B149;
+        goto B149;
+        goto B145;
+        goto B145;
+        goto B145;
+        goto B149;
+        goto B149;
+        goto B149;
+
+    B145:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B148;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B65;
+        if (x20 == 0) goto B134;
 
-    B110:
+    B147:
         UnresolvedCall();
 
-    B111:
+    B148:
         UnresolvedCall();
         goto B117;
-        goto B113;
+        goto B149;
 
-    B113:
+    B149:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B116;
+        if (ArmCondition.NE) goto B110;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 == 0) goto B21;
         UnresolvedCall();
 
-    B116:
+    B110:
         UnresolvedCall();
 
     B117:
@@ -37668,8 +39340,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkSomeCharacterTalk GetMysekaiTalkSomeCharacterTimelineByTalkId(int talkId)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -37680,20 +39352,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass658_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass663_0>(/* … */);
         if (x19 == 0) goto B28;
         if (x8 == 0) goto B28;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -37703,7 +39375,7 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
@@ -37731,7 +39403,7 @@ class MasterDataManager
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B21:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -37761,8 +39433,8 @@ class MasterDataManager
 
     public MasterMysekaiCharacterTalkTweetGreeting GetMysekaiTalkTweetGreeting(int id)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -37773,20 +39445,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass648_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass653_0>(/* … */);
         if (x19 == 0) goto B23;
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -38000,17 +39672,17 @@ class MasterDataManager
 
     public string[] GetNGWordsArray()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterLiveMission GetNextLiveMission(int periodId, int progress, MasterLiveMissionModel.LiveMissionType targetType)
     {
-        // Generated implementations: 3, 232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 224 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -38024,9 +39696,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass278_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass281_0>(/* … */);
         if (x19 == 0) goto B10;
         MasterDataManager.GetMasterLiveMissionsFromPeriodId(/* … */);
         System.Enum.ToString(/* … */);
@@ -38079,12 +39751,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -38135,7 +39807,7 @@ class MasterDataManager
     public MasterLiveMissionPath GetPeriodToMasterLiveMissionPath(MasterLiveMissionPeriod period)
     {
         // Generated implementations: 2, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -38149,9 +39821,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B38:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass392_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass395_0>(/* … */);
         if (x20 == 0) goto B37;
         UnresolvedCall();
         if (x8 == 0) goto B23;
@@ -38164,26 +39836,27 @@ class MasterDataManager
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B7:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B8:
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
-        goto B13;
+        goto B40;
 
     B10:
         if ((w9 & (1UL << 0)) == 0) goto B8;
 
-    B11:
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+    B39:
+        if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B12:
         UnresolvedCall();
 
-    B13:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         if (x8 == 0) goto B37;
         if (x0 == 0) goto B37;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
@@ -38195,12 +39868,14 @@ class MasterDataManager
         UnresolvedCall();
 
     B19:
-        if (x8 == 0) goto B31;
-        if (x0 == 0) goto B31;
+        if (x8 == 0) goto B32;
+        if (x0 == 0) goto B42;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x19 == 0) goto B32;
         MasterLiveMissionPath.ExtensionSetup(/* … */);
-        goto B32;
+
+    B42:
+        return Result();
 
     B23:
         if (x8 == 0) goto B33;
@@ -38221,8 +39896,6 @@ class MasterDataManager
 
     B30:
         CP.LogUtility.LogError(/* … */);
-
-    B31:
 
     B32:
         return Result();
@@ -38246,8 +39919,8 @@ class MasterDataManager
 
     public MasterLiveMission GetPrevLiveMission(int periodId, int progress, MasterLiveMissionModel.LiveMissionType missionType)
     {
-        // Generated implementations: 3, 232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 224 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -38263,9 +39936,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass279_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass282_0>(/* … */);
         if (x19 == 0) goto B14;
         MasterDataManager.GetMasterLiveMissionsFromPeriodId(/* … */);
         System.Enum.ToString(/* … */);
@@ -38311,8 +39984,8 @@ class MasterDataManager
     public MasterMysekaiSiteLevel GetPrevMasterMysekaiSiteLevel(int siteLevelId)
     {
         if (x8 == 0) goto B16;
-        if (x9 == 0) goto B16;
-        // cmp w8, #1
+        if (x8 == 0) goto B16;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B14;
 
     B4:
@@ -38417,7 +40090,7 @@ class MasterDataManager
 
     public MasterSpecialStoryEpisode GetPublishingMasterSpecialStoryEpisode(int specialStoryId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -38536,31 +40209,26 @@ class MasterDataManager
         CallConstructor<MasterDataManager.<>c__DisplayClass105_0>(/* … */);
         if (x22 == 0) goto B23;
         if (x8 == 0) goto B23;
-        if (x20 == 0) goto B9;
+        if (x20 == 0) goto B25;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B23;
-        if (x1 == 0) goto B10;
+        if (x1 == 0) goto B27;
         UnityEngine.Random.Range(/* … */);
         // cmp w0, w8
         if (ArmCondition.HS) goto B24;
         return Result();
 
-    B9:
-        goto B11;
-
-    B10:
-
-    B11:
+    B25:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B19;
-        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if (x8 == 0) goto B36;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
 
     B13:
-        if (w8 == 0) goto B21;
+        if (w8 == 0) goto B38;
 
     B14:
         if ((w8 & (1UL << 0)) != 0) goto B16;
@@ -38569,25 +40237,62 @@ class MasterDataManager
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B18:
+    B26:
+        goto B35;
+
+    B27:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+
+    B29:
+        if (w8 == 0) goto B21;
+
+    B30:
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+
+    B31:
+        UnresolvedCall();
+
+    B32:
+        if (w8 != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
+
+    B35:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B19:
+    B36:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B13;
 
-    B20:
+    B37:
         UnresolvedCall();
         if (w8 != 0) goto B14;
 
-    B21:
+    B38:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B15;
         goto B16;
+
+    B19:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+
+    B20:
+        UnresolvedCall();
+        if (w8 != 0) goto B30;
+
+    B21:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        goto B32;
 
     B23:
         UnresolvedCall();
@@ -38599,7 +40304,7 @@ class MasterDataManager
     public MasterPenlightColor GetRandomMasterPenlightColor(UnitType unitType = (UnitType)7)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -38612,20 +40317,20 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass287_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass290_0>(/* … */);
         if (x21 == 0) goto B23;
         if (x8 == 0) goto B23;
         if (x0 == 0) goto B10;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         // cmp w19, #7
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B27;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
 
-    B7:
+    B27:
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B23;
         if (w1 == 0) goto B22;
@@ -38687,13 +40392,8 @@ class MasterDataManager
         MasterDataManager.GetMasterSpecialStoryEpisodeBySpecialStory(/* … */);
         if (x0 == 0) goto B7;
         ReleaseConditionUtility.IsClear(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B16;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x8 != 0) goto B9;
-        goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B26;
+        return Result();
 
     B7:
         UnresolvedCall();
@@ -38714,13 +40414,11 @@ class MasterDataManager
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B15:
+    B25:
         CP.LogUtility.LogError(/* … */);
-
-    B16:
         return Result();
 
     B17:
@@ -38732,14 +40430,22 @@ class MasterDataManager
         if ((w8 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
+    B26:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 != 0) goto B9;
+        goto B8;
+
     B20:
         UnresolvedCall();
     }
 
     public MasterSerialCodeCampaign GetSerialCodeCampaign(int serialCodeCampaignId)
     {
-        // Generated implementations: 2, 80 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B35;
+        // Generated implementations: 2, 72 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -38752,9 +40458,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B35:
+    B36:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass554_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass558_0>(/* … */);
         if (x21 == 0) goto B34;
         if (x8 == 0) goto B34;
         if (x20 == 0) goto B14;
@@ -38847,8 +40553,8 @@ class MasterDataManager
 
     public MasterSerialCodeItem GetSerialCodeItem(int serialCodeItemId)
     {
-        // Generated implementations: 2, 80 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B35;
+        // Generated implementations: 2, 72 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -38861,9 +40567,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B35:
+    B36:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass556_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass560_0>(/* … */);
         if (x21 == 0) goto B34;
         if (x8 == 0) goto B34;
         if (x20 == 0) goto B14;
@@ -39036,7 +40742,7 @@ class MasterDataManager
     public IReadOnlyList<MasterMusicVocal> GetSpecialSeasonMusicVocals(MasterSpecialSeason specialSeason)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39046,9 +40752,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass290_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass293_0>(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
         if (x8 == 0) goto B12;
@@ -39163,12 +40869,12 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -39178,12 +40884,12 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B50;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -39199,7 +40905,7 @@ class MasterDataManager
         UnresolvedCall();
         // cmp w21, w19
         if (ArmCondition.NE) goto B6;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         goto B41;
 
@@ -39217,10 +40923,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B28:
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B63;
         UnresolvedCall();
 
-    B30:
+    B63:
         goto B40;
 
     B31:
@@ -39327,22 +41033,22 @@ class MasterDataManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B36;
 
-    B10:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+    B35:
+        if ((w9 & (1UL << 0)) != 0) goto B36;
 
     B11:
         UnresolvedCall();
 
-    B12:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B28;
-        // cmp w8, w19
+        if (x8 == 0) goto B28;
+        // cmp w9, w19
         if (ArmCondition.NE) goto B6;
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         return Result();
@@ -39366,10 +41072,10 @@ class MasterDataManager
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B23:
+    B40:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -39411,8 +41117,8 @@ class MasterDataManager
 
     public MasterSubGameCharacterPenlightColor GetSubGameCharacterPenlightColor(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39421,9 +41127,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass283_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass286_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B6;
@@ -39641,8 +41347,8 @@ class MasterDataManager
 
     public MasterVirtualItemRelation[] GetVirtualItemRelationsByGroupId(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39653,9 +41359,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass531_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass535_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x20 == 0) goto B6;
@@ -39706,8 +41412,8 @@ class MasterDataManager
 
     public MasterVirtualLiveCheerMessageRelation[] GetVirtualLiveCheerMessageRelationByGroupId(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39718,9 +41424,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass527_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass531_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x20 == 0) goto B6;
@@ -39771,8 +41477,8 @@ class MasterDataManager
 
     public MasterVirtualShopItemFirstPurchaseBonus GetVirtualShopItemFirstPurchaseBonus(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39782,9 +41488,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass557_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass561_0>(/* … */);
         if (x21 == 0) goto B19;
         if (x8 == 0) goto B19;
         if (x20 == 0) goto B8;
@@ -39885,8 +41591,8 @@ class MasterDataManager
 
     public MasterWorldBloomRankingRewardRange[] GetWorldBloomChapterRankingRewardRangesByGameCharacterIdAndEventId(int eventId, int gameCharacterId)
     {
-        // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // Generated implementations: 1, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39897,9 +41603,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass535_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass539_0>(/* … */);
         if (x22 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x20 == 0) goto B6;
@@ -39950,8 +41656,8 @@ class MasterDataManager
 
     public bool HasMysekaiBlueprintTerm(int blueprintId)
     {
-        // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39960,9 +41666,9 @@ class MasterDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<MasterDataManager.<>c__DisplayClass693_0>(/* … */);
+        CallConstructor<MasterDataManager.<>c__DisplayClass698_0>(/* … */);
         if (x21 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B6;
@@ -40054,10 +41760,10 @@ class MasterDataManager
 
     public bool IsFriendInvitationCampaignProgressInSession()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         MasterDataManager.GetMasterFriendInvitationCampaignInSession(/* … */);
         if (x0 == 0) goto B5;
         if (w8 == 0) goto B6;
@@ -40073,10 +41779,10 @@ class MasterDataManager
 
     public bool IsStampMissionProgressInSession()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         MasterDataManager.GetMasterPanelMissionInSession(/* … */);
         if (x0 == 0) goto B5;
         if (w8 == 0) goto B6;
@@ -40197,21 +41903,21 @@ class MasterDataManager
     public void LoadMasterDevelopTool(Action<bool> onFinished)
     {
         // Generated implementations: 1, 304 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<GetSuiteMasterAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B4;
+        if (x22 == 0) goto B4;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -40523,10 +42229,10 @@ class MasterDataManager
 
     public void SaveLoginDate(SystemResponse systemResponse)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -40719,55 +42425,55 @@ class MasterDataManager
 
     public Dictionary<int, MasterBondsHonorWord> get_BondsHonorWords()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Dictionary<int, MasterCustomProfileCollectionGacha> get_CustomProfileCollectionGacha()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Dictionary<int, MasterFont> get_CustomProfileFont()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public List<MasterResourceExcludeCard> get_CustomProfileMemberResourceExcludeCards()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Dictionary<ResourceType, List<MasterResource>> get_CustomProfileResourcesTable()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Dictionary<int, MasterTextColor> get_CustomProfileTextColors()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -40778,82 +42484,82 @@ class MasterDataManager
 
     public Dictionary<int, Dictionary<int, MasterBond>> get_GetMasterBondAll()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Dictionary<int, MasterBondsReward> get_GetMasterBondRewardAll()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Dictionary<int, MasterRankMatchBonusPointCondition> get_GetMasterRankMatchBonusPointConditionAll()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Dictionary<int, MasterRankMatchClass> get_GetMasterRankMatchClassAll()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Dictionary<int, MasterRankMatchGrade> get_GetMasterRankMatchGradeAll()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Dictionary<int, MasterRankMatchPenalty> get_GetMasterRankMatchPenaltyAll()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Dictionary<int, MasterRankMatchPlacement> get_GetMasterRankMatchPlacementAll()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Dictionary<int, MasterRankMatchSeason> get_GetMasterRankMatchSeasonAll()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Dictionary<int, MasterRankMatchTier> get_GetMasterRankMatchTierAll()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -40899,109 +42605,109 @@ class MasterDataManager
 
     public MasterMusicSoundTrackCategory[] get_MasterMusicSoundTrackCategories()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMusicSoundTrack[] get_MasterMusicSoundTracks()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiConvertFixtureLevelRelease[] get_MasterMysekaiConvertFixtureLevelReleases()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiConvertFixtureSlot get_MasterMysekaiConvertFixtureSlot()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiConvertItemObtainMysekaiBlueprintChoice[] get_MasterMysekaiConvertItemObtainMysekaiBlueprintChoices()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiConvertItemObtainMysekaiBlueprint[] get_MasterMysekaiConvertItemObtainMysekaiBlueprints()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiConvertItemObtainMysekaiMusicRecord[] get_MasterMysekaiConvertItemObtainMysekaiMusicRecords()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiConvertItemTab[] get_MasterMysekaiConvertItemTabs()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiConvertItem[] get_MasterMysekaiConvertItems()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiFixturePossession[] get_MasterMysekaiFixturePossessions()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiMaterialPossession[] get_MasterMysekaiMaterialPossessions()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiMusicRecordCategory[] get_MasterMysekaiMusicRecordCategories()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -41058,10 +42764,10 @@ class MasterDataManager
 
     public MasterMysekaiRankRelease[] get_MasterMysekaiRankReleases()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -41086,10 +42792,10 @@ class MasterDataManager
 
     public Dictionary<int, MasterRankMatchTierBonusPoint> get_MasterRankMatchTierBonusPoints()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -41104,19 +42810,19 @@ class MasterDataManager
 
     public Dictionary<int, List<MasterVirtualBoothShop>> get_VirtualBoothShops()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Dictionary<int, MasterBondsHonor> get_bondsHonors()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

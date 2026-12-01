@@ -24,39 +24,39 @@ class WaterEyePresetSettings
     B4:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B12;
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B14;
         Core.Live.PresetMapper.GetIndex(/* … */);
-        if (x8 == 0) goto B16;
-        if ((w0 & (1UL << 31)) != 0) goto B13;
-        if (x8 == 0) goto B16;
+        if (x8 == 0) goto B14;
+        if ((w0 & (1UL << 31)) != 0) goto B17;
+        if (x8 == 0) goto B14;
         // cmp w0, w9
-        if (ArmCondition.GE) goto B13;
-        if (x8 == 0) goto B13;
+        if (ArmCondition.GE) goto B17;
+        if (x8 == 0) goto B17;
 
     B12:
         return Result();
 
-    B13:
+    B17:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B15:
+    B19:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
-    B16:
+    B14:
         UnresolvedCall();
     }
 
     public static void Setup(WaterEyePresetTable presetTable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Core.Live.PresetMapper>(/* … */);

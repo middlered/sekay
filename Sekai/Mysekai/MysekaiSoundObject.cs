@@ -30,25 +30,21 @@ class MysekaiSoundObject
     public float CalculateSoundVolume(Vector3 playerPosition)
     {
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B6;
+        if (x0 == 0) goto B12;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
 
-    B3:
+    B10:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
         // fcmp s0, s1
         // fcmp s0, #0.0
         return Result();
 
-    B4:
-        UnresolvedCall();
-        if (w8 != 0) goto B3;
-
-    B5:
-        UnresolvedCall();
-        goto B3;
-
-    B6:
+    B12:
         UnresolvedCall();
     }
 

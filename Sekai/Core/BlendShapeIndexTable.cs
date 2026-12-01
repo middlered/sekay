@@ -5,7 +5,7 @@ class BlendShapeIndexTable
 {
     public BlendShapeIndexTable(CharacterSettings settings, Mesh mesh)
     {
-        // Generated implementations: 4, 240 bytes total.
+        // Generated implementations: 4, 232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -33,16 +33,16 @@ class BlendShapeIndexTable
         UnresolvedCall();
 
     B7:
-        if (x23 != 0) goto B11;
-        if (w9 != 0) goto B10;
+        if (x23 != 0) goto B24;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B10:
+    B23:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B24:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -50,11 +50,15 @@ class BlendShapeIndexTable
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
+        if (w8 == 0) goto B28;
+        if (x1 != 0) goto B18;
+        goto B15;
 
-    B14:
-        if (x22 != 0) goto B18;
+    B28:
+        UnresolvedCall();
+        if (x1 != 0) goto B18;
+
+    B15:
         if (w9 != 0) goto B17;
         UnresolvedCall();
 

@@ -228,10 +228,10 @@ class MasterMysekaiCharacterTalk
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B93;
         UnresolvedCall();
 
-    B19:
+    B93:
         CP.LogUtility.LogError(/* … */);
         goto B68;
 
@@ -268,7 +268,7 @@ class MasterMysekaiCharacterTalk
     B32:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B55;
-        if (x20 == 0) goto B72;
+        if (x20 == 0) goto B71;
         if (x9 == 0) goto B38;
 
     B36:
@@ -286,7 +286,7 @@ class MasterMysekaiCharacterTalk
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B70;
-        if (x0 == 0) goto B71;
+        if (x0 == 0) goto B72;
         MasterDataManager.GetMysekaiCharacterTalkCondition(/* … */);
         if (x1 == 0) goto B45;
         if (x19 == 0) goto B73;
@@ -382,28 +382,28 @@ class MasterMysekaiCharacterTalk
 
     B75:
         UnresolvedCall();
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
 
-    B87:
+    B94:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B91;
+        if (ArmCondition.NE) goto B96;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B56;
         goto B67;
 
-    B91:
+    B96:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -425,8 +425,8 @@ class MasterMysekaiCharacterTalk
 
     public MasterMysekaiFixture[] GetReactiveFixtureList()
     {
-        // Generated implementations: 2, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -437,27 +437,27 @@ class MasterMysekaiCharacterTalk
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         ApiData.MasterMysekaiCharacterTalk.GetMysekaiCharacterTalkConditions(/* … */);
         if (x0 == 0) goto B18;
-        if (w8 == 0) goto B6;
-        if (x20 != 0) goto B10;
-        goto B7;
+        if (w9 == 0) goto B24;
+        if (x19 != 0) goto B28;
+        goto B25;
 
-    B6:
+    B24:
         UnresolvedCall();
-        if (x20 != 0) goto B10;
+        if (x19 != 0) goto B28;
 
-    B7:
-        if (w9 != 0) goto B9;
+    B25:
+        if (w10 != 0) goto B27;
         UnresolvedCall();
 
-    B9:
+    B27:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B28:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B12;
         UnresolvedCall();
@@ -494,7 +494,7 @@ class MasterMysekaiCharacterTalk
 
     public int[] get_AppearanceCharacterUnitIds()
     {
-        if (x20 == 0) goto B2;
+        if (x21 == 0) goto B2;
         return Result();
 
     B2:
@@ -633,11 +633,11 @@ class MasterMysekaiCharacterTalk
 
     public bool get_IsFixtureActionTalk()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         ApiData.MasterMysekaiCharacterTalk.GetMysekaiCharacterTalkConditions(/* … */);
         if (x0 == 0) goto B9;
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
@@ -664,7 +664,7 @@ class MasterMysekaiCharacterTalk
 
     public string get_TargetFixtureName()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

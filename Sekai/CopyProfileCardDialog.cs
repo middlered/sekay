@@ -5,7 +5,7 @@ class CopyProfileCardDialog
 {
     public CopyProfileCardDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     protected override void OnFinishCloseAnimationCallback()
@@ -20,10 +20,10 @@ class CopyProfileCardDialog
 
     public void Setup(Texture texture)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.RawImage.set_texture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

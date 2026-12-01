@@ -11,10 +11,10 @@ class MysekaiPathDefine
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         _ = UnityEngine.Application.temporaryCachePath;
         System.String.Concat(/* … */);
         TailCall(Unresolved);

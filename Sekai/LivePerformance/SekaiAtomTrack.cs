@@ -132,7 +132,7 @@ class SekaiAtomTrack
 
     public void SetResolver(IAtomResolver resolver)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -140,25 +140,27 @@ class SekaiAtomTrack
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B65:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B41;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B67;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B69;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B67:
         UnresolvedCall();
-        goto B9;
+        CallIndirect(x9);
+        if (x0 != 0) goto B10;
+        goto B36;
 
-    B8:
-
-    B9:
-        CallIndirect(x8);
+    B69:
+        CallIndirect(x9);
         if (x0 == 0) goto B36;
+
+    B10:
         goto B12;
 
     B11:
@@ -239,18 +241,18 @@ class SekaiAtomTrack
 
     B41:
         UnresolvedCall();
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
 
-    B49:
+    B70:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B62;
+        if (ArmCondition.NE) goto B73;
         UnresolvedCall();
         UnresolvedCall();
 
@@ -273,13 +275,13 @@ class SekaiAtomTrack
         CallIndirect(x8);
 
     B59:
-        if (x0 != 0) goto B61;
+        if (x0 != 0) goto B72;
         return;
 
-    B61:
+    B72:
         UnresolvedCall();
 
-    B62:
+    B73:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

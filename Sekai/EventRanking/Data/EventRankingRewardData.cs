@@ -45,12 +45,13 @@ class EventRankingRewardData
         if (x0 == 0) goto B27;
         MasterEvent.IsWorldBloomEvent(/* … */);
         if (w0 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B7:
+    B28:
         UnresolvedCall();
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
@@ -70,28 +71,28 @@ class EventRankingRewardData
         // cmp w8, #1
         if (ArmCondition.LT) goto B10;
 
-    B15:
-        if (x25 == 0) goto B27;
+    B30:
+        if (x23 == 0) goto B27;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B27;
+        if (x22 == 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         EventRanking.Data.EventRankingRewardData.CreateResource(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B20;
-        if (x25 != 0) goto B24;
-        goto B21;
+        if (w8 == 0) goto B33;
+        if (x23 != 0) goto B24;
+        goto B34;
 
-    B20:
+    B33:
         UnresolvedCall();
-        if (x25 != 0) goto B24;
+        if (x23 != 0) goto B24;
 
-    B21:
-        if (w9 != 0) goto B23;
+    B34:
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B23:
+    B35:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -102,8 +103,8 @@ class EventRankingRewardData
         // cmp w9, w8
         if (x0 == 0) goto B27;
         UnresolvedCall();
-        // cmp w27, w8
-        if (ArmCondition.LT) goto B15;
+        // cmp w25, w8
+        if (ArmCondition.LT) goto B30;
         goto B10;
 
     B27:
@@ -138,12 +139,12 @@ class EventRankingRewardData
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -159,7 +160,7 @@ class EventRankingRewardData
         if (x0 == 0) goto B5;
         MasterResourceBox.IsExistDetails(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
-        if (x20 == 0) goto B24;
+        if (x27 == 0) goto B24;
         // cmp w8, #1
         if (x19 == 0) goto B4;
         if (ArmCondition.LT) goto B5;
@@ -171,7 +172,7 @@ class EventRankingRewardData
         CallConstructor<UserResource>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w28, w8
+        // cmp w26, w8
         if (ArmCondition.LT) goto B18;
         goto B5;
 
@@ -207,30 +208,30 @@ class EventRankingRewardData
 
     B29:
         UnresolvedCall();
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
 
-    B42:
+    B52:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B45;
+        if (ArmCondition.NE) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B22;
         UnresolvedCall();
 
-    B45:
+    B55:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -239,14 +240,14 @@ class EventRankingRewardData
     private EventRankingRewardData.Setting CreateSetting(EventRankingRewardRange range, int rank)
     {
         // Generated implementations: 1, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         EventRanking.Data.EventRankingRewardData.GetRewards(/* … */);
         EventRanking.Data.EventRankingRewardData.CreateResource(/* … */);
         if (x20 == 0) goto B10;
@@ -277,7 +278,7 @@ class EventRankingRewardData
 
     private List<EventRankingRewardData.Setting> GetRankingRewardSettingData(int rank)
     {
-        // Generated implementations: 1, 84 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -309,10 +310,10 @@ class EventRankingRewardData
         // Async MoveNext: 844 bytes, 41 blocks, 15 conditional branches.
         // Async call: Sekai.Service.EventRankingRewardConditionService.Execute x1
         // Generated implementations: 2, 856 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -323,7 +324,7 @@ class EventRankingRewardData
 
     private List<EventRankingRewardData.Setting.RankingReward> GetRewards(EventRankingRewardRange range)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

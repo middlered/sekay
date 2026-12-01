@@ -13,13 +13,13 @@ class NPCAvatarRotateState
 
     private UniTask LookAt()
     {
-        // Async MoveNext: 1048 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 992 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.DoLookAtAsync x1
-        // Generated implementations: 2, 1060 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1004 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -41,10 +41,10 @@ class NPCAvatarRotateState
         if (x0 == 0) goto B8;
         _ = UnityEngine.AI.NavMeshAgent.isOnNavMesh;
         if (w0 == 0) goto B7;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

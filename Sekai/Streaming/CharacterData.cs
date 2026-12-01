@@ -31,13 +31,37 @@ class CharacterData
 
     public override bool WriteValues(SerializableValueSet valueSet)
     {
-        if (x1 == 0) goto B3;
+        if (x1 == 0) goto B16;
         CP.Serialize.SerializableValueSet.WriteInt(/* … */);
         CP.Serialize.SerializableValueSet.WriteLong(/* … */);
-        if (x1 == 0) goto B3;
-        TailCall(Sekai.Streaming.StreamingData.WriteArray);
+        if (x21 == 0) goto B16;
+        if (w20 == 0) goto B13;
+        CP.Serialize.SerializableValueSet.WriteInt(/* … */);
+        // cmp w20, #1
+        if (ArmCondition.LT) goto B14;
+
+    B9:
+        // cmp x22, x8
+        if (ArmCondition.HS) goto B3;
+        // cmp x8, #0
+        if (x8 == 0) goto B15;
+        CallIndirect(x10);
+        // cmp x20, x22
+        if (ArmCondition.NE) goto B9;
+        goto B14;
+
+    B13:
+        CP.Serialize.SerializableValueSet.WriteInt(/* … */);
+
+    B14:
+
+    B15:
+        return Result();
 
     B3:
+        UnresolvedCall();
+
+    B16:
         UnresolvedCall();
     }
 

@@ -264,12 +264,12 @@ class EventMissionView
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (w8 == 0) goto B51;
-        if (x26 != 0) goto B55;
+        if (x26 != 0) goto B281;
         goto B52;
 
     B51:
         UnresolvedCall();
-        if (x26 != 0) goto B55;
+        if (x26 != 0) goto B281;
 
     B52:
         if (w9 != 0) goto B54;
@@ -280,24 +280,24 @@ class EventMissionView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B55:
+    B281:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B160;
-        if (x9 == 0) goto B60;
+        if (x9 == 0) goto B282;
 
     B58:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B61;
         if (ArmCondition.NE) goto B58;
 
-    B60:
+    B282:
         UnresolvedCall();
-        goto B62;
+        goto B283;
 
     B61:
 
-    B62:
-        CallIndirect(x8);
+    B283:
+        CallIndirect(x9);
 
     B63:
         if (x25 == 0) goto B141;
@@ -370,12 +370,12 @@ class EventMissionView
     B93:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B109;
-        if ((w9 & (1UL << 0)) != 0) goto B97;
+        if ((w9 & (1UL << 0)) != 0) goto B284;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B98;
         goto B99;
 
-    B97:
+    B284:
         if ((w9 & (1UL << 0)) != 0) goto B99;
 
     B98:
@@ -816,12 +816,12 @@ class EventMissionView
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B81:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -972,13 +972,13 @@ class EventMissionView
 
     public void Initialize(Action<EventMissionCellViewData, bool> onClickCell)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -995,11 +995,11 @@ class EventMissionView
 
     private void OnClickCell(MissionCellBase cellBase)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UI.EventMissionView.CastCell<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -1030,13 +1030,13 @@ class EventMissionView
 
     private void OnInstantiateCell(ListViewItem item)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UI.EventMissionView.CastCell<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -1062,12 +1062,12 @@ class EventMissionView
 
     private void OnSetupCell(ListViewItem item, int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UI.EventMissionView.CastCell<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -1101,7 +1101,7 @@ class EventMissionView
         if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -1161,7 +1161,7 @@ class EventMissionView
         if ((w0 & (1UL << 0)) == 0) goto B12;
 
     B11:
-        goto B22;
+        goto B28;
 
     B12:
         if (w8 != 0) goto B14;
@@ -1183,15 +1183,15 @@ class EventMissionView
         if (x20 == 0) goto B27;
         if (x0 == 0) goto B27;
         UserDataManager.GetMissionStatus(/* … */);
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B28;
         _ = UserMissionStatus.MissionStatus;
         // cmp w0, #1
 
-    B22:
-        if (w8 != 0) goto B24;
+    B28:
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B24:
+    B30:
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B27;
         CallIndirect(x9);
@@ -1263,10 +1263,10 @@ class EventMissionView
         if (x19 == 0) goto B16;
         MasterDataManager.GetMasterEvent(/* … */);
         if (x0 == 0) goto B16;
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B14:
+    B20:
         TimeUtility.IsWithinCurrentTime(/* … */);
 
     B15:

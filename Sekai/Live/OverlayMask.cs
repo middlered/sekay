@@ -67,22 +67,22 @@ class OverlayMask
         UnresolvedCall();
         if (x0 == 0) goto B31;
 
-    B24:
-        if (x9 == 0) goto B28;
+    B50:
+        if (x9 == 0) goto B51;
 
     B26:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B29;
         if (ArmCondition.NE) goto B26;
 
-    B28:
+    B51:
         UnresolvedCall();
-        goto B30;
+        goto B52;
 
     B29:
 
-    B30:
-        CallIndirect(x8);
+    B52:
+        CallIndirect(x9);
 
     B31:
         if (x19 != 0) goto B39;
@@ -110,23 +110,23 @@ class OverlayMask
 
     B39:
         UnresolvedCall();
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
 
-    B45:
+    B53:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B49;
+        if (ArmCondition.NE) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B24;
+        if (x0 != 0) goto B50;
         goto B31;
 
-    B49:
+    B55:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -149,18 +149,14 @@ class OverlayMask
 
     public bool MaskEnabled()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+
+    B1:
         CallIndirect(x9);
         if (w0 == 0) goto B5;
-
-    B2:
         if (w8 == 0) goto B6;
         TailCall(UnityEngine.Object.op_Inequality);
-
-    B4:
-        UnresolvedCall();
-        CallIndirect(x9);
-        if (w0 != 0) goto B2;
 
     B5:
         return Result();
@@ -264,12 +260,12 @@ class OverlayMask
 
     public void ResetAllChildren()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B52:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B38;
         UnityEngine.Transform.GetEnumerator(/* … */);
@@ -321,22 +317,22 @@ class OverlayMask
         UnresolvedCall();
         if (x0 == 0) goto B31;
 
-    B24:
-        if (x9 == 0) goto B28;
+    B53:
+        if (x9 == 0) goto B54;
 
     B26:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B29;
         if (ArmCondition.NE) goto B26;
 
-    B28:
+    B54:
         UnresolvedCall();
-        goto B30;
+        goto B55;
 
     B29:
 
-    B30:
-        CallIndirect(x8);
+    B55:
+        CallIndirect(x9);
 
     B31:
         if (x19 != 0) goto B39;
@@ -364,23 +360,23 @@ class OverlayMask
 
     B39:
         UnresolvedCall();
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
 
-    B45:
+    B56:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B49;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B24;
+        if (x0 != 0) goto B53;
         goto B31;
 
-    B49:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -461,24 +457,24 @@ class OverlayMask
 
     private void UpdateAlphaTexture()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         _ = Live.OverlayMask.maskedMaterial;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B11;
 
-    B2:
-        if (x20 == 0) goto B6;
+    B8:
+        if (x0 == 0) goto B6;
 
-    B3:
+    B9:
         TailCall(UnityEngine.Material.SetTexture);
 
-    B4:
+    B10:
         UnresolvedCall();
         _ = Live.OverlayMask.maskedMaterial;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B8;
 
-    B5:
+    B11:
         UnresolvedCall();
-        if (x20 != 0) goto B3;
+        if (x21 != 0) goto B9;
 
     B6:
         UnresolvedCall();
@@ -547,25 +543,25 @@ class OverlayMask
         UnresolvedCall();
         CallConstructor<UnityEngine.Material>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
         _ = Live.OverlayMask.maskedMaterial;
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B17;
 
-    B8:
-        if (x21 == 0) goto B12;
+    B14:
+        if (x0 == 0) goto B12;
 
-    B9:
+    B15:
         UnityEngine.Material.SetTexture(/* … */);
         return Result();
 
-    B10:
+    B16:
         UnresolvedCall();
         _ = Live.OverlayMask.maskedMaterial;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B14;
 
-    B11:
+    B17:
         UnresolvedCall();
-        if (x21 != 0) goto B9;
+        if (x22 != 0) goto B15;
 
     B12:
         UnresolvedCall();
@@ -591,27 +587,27 @@ class OverlayMask
 
     private Vector4 get_softMaskRect()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (x21 != 0) goto B4;
+    B10:
+        if (x0 != 0) goto B12;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x21 == 0) goto B9;
 
-    B4:
+    B12:
         _ = UnityEngine.RectTransform.rect;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B6:
-        if (x21 != 0) goto B8;
+    B13:
+        if (x0 != 0) goto B15;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x21 == 0) goto B9;
 
-    B8:
+    B15:
         _ = UnityEngine.RectTransform.pivot;
         return Result();
 

@@ -28,7 +28,7 @@ class MysekaiDitherPass
 
     B2:
         UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B54;
 
     B3:
         UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
@@ -37,73 +37,42 @@ class MysekaiDitherPass
         UnresolvedCall();
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B7:
-        if (w8 == 0) goto B13;
-        if (w8 != 0) goto B15;
-        goto B14;
-
-    B10:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B11:
-        UnresolvedCall();
-        UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
-        if (x0 != 0) goto B3;
-
-    B12:
+    B46:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B13:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
-
-    B14:
+    B8:
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B15:
+    B48:
         Mysekai.Rendering.MysekaiCommandBufferExtension.SetGlobalFloatSafe(/* … */);
-        if (w8 == 0) goto B18;
-        if (w8 != 0) goto B20;
-        goto B19;
-
-    B18:
-        UnresolvedCall();
-        if (w8 != 0) goto B20;
-
-    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B20:
+    B16:
+        if (w8 != 0) goto B50;
+        UnresolvedCall();
+
+    B50:
         Mysekai.Rendering.MysekaiCommandBufferExtension.SetGlobalFloatSafe(/* … */);
-        if (w8 == 0) goto B23;
-        if (w8 != 0) goto B25;
-        goto B24;
-
-    B23:
-        UnresolvedCall();
-        if (w8 != 0) goto B25;
-
-    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B25:
+    B21:
+        if (w8 != 0) goto B52;
+        UnresolvedCall();
+
+    B52:
         Mysekai.Rendering.MysekaiCommandBufferExtension.SetGlobalVectorSafe(/* … */);
-        if (w8 == 0) goto B28;
-        if (w8 != 0) goto B30;
-        goto B29;
-
-    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
-        if (w8 != 0) goto B30;
 
-    B29:
+    B26:
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
     B30:
@@ -122,6 +91,21 @@ class MysekaiDitherPass
     B35:
         UnityEngine.Rendering.CommandBufferPool.Release(/* … */);
         return;
+
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
+        if (x0 != 0) goto B3;
+
+    B54:
+        UnresolvedCall();
         goto B42;
         goto B42;
         goto B42;

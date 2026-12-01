@@ -26,20 +26,20 @@ class ApprovalPendingFriendList.ViewData
     B6:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B10;
-        if (x21 == 0) goto B11;
+        if (x8 == 0) goto B39;
+        if (x22 == 0) goto B40;
         UnresolvedCall();
         CallConstructor<CardThumbnailViewDataBase>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B12;
         goto B25;
 
-    B10:
+    B39:
         UnresolvedCall();
         UnresolvedCall();
-        goto B35;
+        goto B49;
 
-    B11:
+    B40:
         UnresolvedCall();
         if (x8 == 0) goto B25;
 
@@ -52,22 +52,22 @@ class ApprovalPendingFriendList.ViewData
 
     B16:
         if (x9 == 0) goto B25;
-        // cmp x19, x10
+        // cmp x25, x10
         if (ArmCondition.GE) goto B26;
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B20:
+    B44:
         HonorUtility.TryFindUserHonorMission(/* … */);
         UnresolvedCall();
         CallConstructor<Honor.HonorInfo>(/* … */);
-        if (x27 == 0) goto B25;
-        if (x22 == 0) goto B23;
+        if (x19 == 0) goto B25;
+        if (x22 == 0) goto B45;
         UnresolvedCall();
         if (x0 == 0) goto B37;
 
-    B23:
-        // cmp x19, x8
+    B45:
+        // cmp x25, x8
         if (ArmCondition.HS) goto B36;
         UnresolvedCall();
         if (x8 != 0) goto B16;
@@ -87,8 +87,7 @@ class ApprovalPendingFriendList.ViewData
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
         UnresolvedCall();
-        CallConstructor<PlayerFrameModel>(/* … */);
-        goto B35;
+        goto B48;
 
     B30:
         if (x8 == 0) goto B25;
@@ -96,9 +95,11 @@ class ApprovalPendingFriendList.ViewData
         if (w9 == 0) goto B36;
         if (x8 == 0) goto B25;
         UnresolvedCall();
+
+    B48:
         CallConstructor<PlayerFrameModel>(/* … */);
 
-    B35:
+    B49:
         TailCall(Unresolved);
 
     B36:

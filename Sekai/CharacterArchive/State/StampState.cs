@@ -5,10 +5,10 @@ class StampState
 {
     public StampState(ScreenLayerCharacterArchive owner, CharacterArchivePageBase targetPage, Action<bool> setActiveInfoButton)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B12:
+    B16:
         CallConstructor<CharacterArchive.State.BaseCharacterArchivePageState>(/* … */);
         if (x20 == 0) goto B6;
         // cmp w11, w9
@@ -75,30 +75,30 @@ class StampState
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B23;
-        if (w9 == 0) goto B8;
-        if (w8 == 0) goto B11;
-        if (x20 != 0) goto B15;
-        goto B12;
+        if (w10 == 0) goto B33;
+        if (w9 == 0) goto B35;
+        if (x19 != 0) goto B39;
+        goto B36;
 
-    B8:
-        if (w8 == 0) goto B24;
-        if (x20 != 0) goto B28;
-        goto B25;
+    B33:
+        if (w9 == 0) goto B40;
+        if (x19 != 0) goto B44;
+        goto B41;
 
-    B11:
+    B35:
         UnresolvedCall();
-        if (x20 != 0) goto B15;
+        if (x19 != 0) goto B39;
 
-    B12:
-        if (w9 != 0) goto B14;
+    B36:
+        if (w10 != 0) goto B38;
         UnresolvedCall();
 
-    B14:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B15:
+    B39:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B17;
@@ -127,20 +127,20 @@ class StampState
     B23:
         UnresolvedCall();
 
-    B24:
+    B40:
         UnresolvedCall();
-        if (x20 != 0) goto B28;
+        if (x19 != 0) goto B44;
 
-    B25:
-        if (w9 != 0) goto B27;
+    B41:
+        if (w10 != 0) goto B43;
         UnresolvedCall();
 
-    B27:
+    B43:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B28:
+    B44:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B17;
@@ -164,7 +164,7 @@ class StampState
 
     private List<CharacterArchiveStampCell.ViewData> CreateViewData()
     {
-        // Generated implementations: 1, 292 bytes total.
+        // Generated implementations: 1, 288 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -190,21 +190,21 @@ class StampState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B49;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B63;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B63:
         UnresolvedCall();
-        goto B10;
+        goto B64;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B64:
+        CallIndirect(x9);
 
     B11:
         if (x20 == 0) goto B44;
@@ -224,7 +224,7 @@ class StampState
     B18:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if (x20 == 0) goto B46;
+        if (x20 == 0) goto B45;
         if (x9 == 0) goto B24;
 
     B22:
@@ -240,12 +240,12 @@ class StampState
 
     B26:
         CallIndirect(x8);
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B65:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -257,7 +257,7 @@ class StampState
         if (x8 == 0) goto B47;
         UnresolvedCall();
         CallConstructor<CharacterArchive.CharacterArchiveStampCell.ViewData>(/* … */);
-        if (x19 == 0) goto B45;
+        if (x19 == 0) goto B46;
         UnresolvedCall();
         goto B11;
 
@@ -307,23 +307,23 @@ class StampState
 
     B50:
         UnresolvedCall();
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
 
-    B57:
+    B66:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B61;
+        if (ArmCondition.NE) goto B68;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B35;
         goto B42;
 
-    B61:
+    B68:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -331,36 +331,34 @@ class StampState
 
     public override void Dispose()
     {
-        if (x8 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if (x8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B3:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B4:
+    B8:
         return;
     }
 
     private UniTask DisposeAsync()
     {
-        // Async MoveNext: 1036 bytes, 63 blocks, 25 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async MoveNext: 920 bytes, 54 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
-        // Async call: Sekai.AssetManager.Dispose x1
-        // Async call: Sekai.AssetManager.Exists x1
+        // Async call: Sekai.CharacterArchive.State.BaseCharacterArchivePageState.DisposeAsset x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 1048 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 932 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -370,11 +368,11 @@ class StampState
 
     private bool IsEnabledFilter(CharacterArchiveSortFilterData sortFilterData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         // cmp w8, #0
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -467,7 +465,7 @@ class StampState
 
     private void OnSelectedItem(int pageIndex, int dataIndex)
     {
-        // Async MoveNext: 1272 bytes, 76 blocks, 25 conditional branches.
+        // Async MoveNext: 1268 bytes, 76 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.CharacterArchiveStampLockSubWindowDialog.Setup x1
         // Async call: Sekai.Menu.ScreenLayerStampViewer.ViewData..ctor x1
@@ -479,11 +477,11 @@ class StampState
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
-        // Generated implementations: 4, 1668 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1664 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -527,14 +525,14 @@ class StampState
         UnresolvedCall();
         UnresolvedCall();
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B9;
+        if (x23 == 0) goto B9;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B9;
@@ -563,14 +561,14 @@ class StampState
         // cmp w8, #0
         CharacterArchive.ScreenLayerCharacterArchive.SetActiveNoContentsMessage(/* … */);
         if (x8 == 0) goto B13;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         if (w8 == 0) goto B10;
 
     B7:
         if (x8 != 0) goto B11;
         goto B13;
 
-    B9:
+    B17:
         UnresolvedCall();
         if (w8 != 0) goto B7;
 

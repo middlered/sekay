@@ -10,18 +10,18 @@ class NPCAvatarImmediatelyFixtureTimelineObjective
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 1588 bytes, 103 blocks, 44 conditional branches.
+        // Async MoveNext: 1548 bytes, 100 blocks, 41 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.Mysekai.FixtureManager.ReleaseUsingFixture x1
         // Async call: Sekai.Mysekai.NPCAvatarAITalkData.get_TargetFixture x1
         // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1652 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1612 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

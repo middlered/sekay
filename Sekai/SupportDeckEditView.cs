@@ -125,14 +125,11 @@ class SupportDeckEditView
         if (w8 == 0) goto B24;
 
     B17:
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B19:
-        if (w8 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
+    B28:
+        if (w8 == 0) goto B30;
         TailCall(CP.LogUtility.LogError);
 
     B22:
@@ -146,6 +143,10 @@ class SupportDeckEditView
     B24:
         UnresolvedCall();
         goto B17;
+
+    B30:
+        UnresolvedCall();
+        TailCall(CP.LogUtility.LogError);
 
     B25:
         UnresolvedCall();
@@ -163,8 +164,8 @@ class SupportDeckEditView
 
     B2:
         // cmp x21, w8, sxtw
-        if (ArmCondition.GE) goto B8;
-        if (w9 != 0) goto B5;
+        if (ArmCondition.GE) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -175,8 +176,8 @@ class SupportDeckEditView
     B7:
         UnresolvedCall();
 
-    B8:
-        if (w8 != 0) goto B10;
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -277,12 +278,12 @@ class SupportDeckEditView
     B2:
         if (x0 == 0) goto B28;
         UI.UIPartsCharacterTabGroup.GetCurrentCharacterId(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B5:
+    B31:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         if (x8 == 0) goto B28;
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
         if (w0 == 0) goto B26;

@@ -10,7 +10,8 @@ class CharacterRankExtentions
         if (x8 == 0) goto B6;
         // cmp w9, w0
         if (ArmCondition.LT) goto B4;
-        if (w10 == 0) goto B5;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B5;
 
     B4:
         // cmp w9, w0
@@ -25,7 +26,7 @@ class CharacterRankExtentions
 
     public static int CharacterRankBadgeSum(CharacterRankMixin self)
     {
-        // Generated implementations: 3, 1708 bytes total.
+        // Generated implementations: 3, 1724 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -80,7 +81,7 @@ class CharacterRankExtentions
 
     public static UniTask<int> CharacterRankBadgeSumAsync(CharacterRankMixin self, CancellationToken ct)
     {
-        // Async MoveNext: 3904 bytes, 252 blocks, 102 conditional branches.
+        // Async MoveNext: 3868 bytes, 250 blocks, 100 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
@@ -92,17 +93,17 @@ class CharacterRankExtentions
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x2
         // Async call: System.Object..ctor x1
         // Async call: System.String.op_Equality x1
-        // Generated implementations: 4, 4080 bytes total.
+        // Generated implementations: 4, 4040 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -113,22 +114,20 @@ class CharacterRankExtentions
 
     public static bool CheckHistory(CharacterRankMixin self, ReadHistoryData historyData, CharacterRankExtentions.Setting setting)
     {
-        // tst x2, #0xff00000000
-        if (ArmCondition.EQ) goto B5;
-        if (x1 == 0) goto B9;
-        if (x8 == 0) goto B9;
-        // cmp w9, w2
-        if (ArmCondition.GE) goto B8;
-        return Result();
-
-    B5:
+        if ((x2 & (1UL << 32)) != 0) goto B1;
         if (x1 == 0) goto B9;
         if (x8 == 0) goto B9;
         // cmp w8, w2
         return Result();
 
-    B8:
-        // cmp w8, #0
+    B1:
+        if (x1 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        // cmp w9, w2
+        if (ArmCondition.GE) goto B15;
+        return Result();
+
+    B15:
         return Result();
 
     B9:

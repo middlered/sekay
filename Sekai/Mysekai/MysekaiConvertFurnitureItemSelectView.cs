@@ -195,24 +195,24 @@ class MysekaiConvertFurnitureItemSelectView
 
     B66:
         UnresolvedCall();
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
 
-    B74:
+    B79:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B78;
+        if (ArmCondition.NE) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B44;
         goto B51;
 
-    B78:
+    B81:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -233,10 +233,10 @@ class MysekaiConvertFurnitureItemSelectView
 
     private void OnSelectTab(UIPartsLeftTabListCellBase.ViewData viewData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiConvertFurnitureItemSelectView.Refresh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -250,11 +250,11 @@ class MysekaiConvertFurnitureItemSelectView
 
     private void OnStartConvert()
     {
-        if (x2 == 0) goto B3;
-        if (x8 == 0) goto B3;
+        if (x2 == 0) goto B6;
+        if (x8 == 0) goto B6;
         CallIndirect(x9);
 
-    B3:
+    B6:
         return;
     }
 

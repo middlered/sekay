@@ -72,21 +72,21 @@ class ScreenLayerMysekaiSecretShop
         if (x0 == 0) goto B13;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B13;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B15;
 
     B8:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B11;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B15:
         UnresolvedCall();
-        goto B12;
+        goto B16;
 
     B11:
 
-    B12:
-        CallIndirect(x8);
+    B16:
+        CallIndirect(x9);
         TailCall(Sekai.ScreenLayerMysekaiSecretShop.BootProcess);
 
     B13:

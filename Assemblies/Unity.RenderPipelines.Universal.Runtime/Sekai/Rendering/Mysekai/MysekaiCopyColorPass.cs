@@ -38,7 +38,6 @@ class MysekaiCopyColorPass
     B2:
         // cmp w8, #1
         if (ArmCondition.NE) goto B8;
-        // cmp w8, #0
 
     B4:
 
@@ -121,10 +120,10 @@ class MysekaiCopyColorPass
 
     public override void OnCameraCleanup(CommandBuffer cmd)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT);
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

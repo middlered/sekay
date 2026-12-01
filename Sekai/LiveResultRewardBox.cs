@@ -10,10 +10,10 @@ class LiveResultRewardBox
 
     public void Play(bool skip)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsRewardBox.Play);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

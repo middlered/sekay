@@ -5,20 +5,12 @@ class ChallengeLiveRewardConfirmDialog
 {
     public ChallengeLiveRewardConfirmDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.CommonPhaseRewardDetailDialog..ctor);
     }
 
     private void CreateListReachedBonus(bool isForce)
     {
-        // Generated implementations: 2, 76 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -74,12 +66,12 @@ class ChallengeLiveRewardConfirmDialog
         WordingManager.Get(/* … */);
         System.String.Concat(/* … */);
         if (w8 == 0) goto B17;
-        if (x23 != 0) goto B21;
+        if (x23 != 0) goto B133;
         goto B18;
 
     B17:
         UnresolvedCall();
-        if (x23 != 0) goto B21;
+        if (x23 != 0) goto B133;
 
     B18:
         if (w9 != 0) goto B20;
@@ -90,24 +82,24 @@ class ChallengeLiveRewardConfirmDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B133:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B79;
-        if (x9 == 0) goto B26;
+        if (x9 == 0) goto B134;
 
     B24:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B27;
         if (ArmCondition.NE) goto B24;
 
-    B26:
+    B134:
         UnresolvedCall();
-        goto B28;
+        goto B135;
 
     B27:
 
-    B28:
-        CallIndirect(x8);
+    B135:
+        CallIndirect(x9);
 
     B29:
         if (x22 == 0) goto B67;
@@ -192,10 +184,10 @@ class ChallengeLiveRewardConfirmDialog
     B62:
         if (x20 != 0) goto B80;
         // cmp w22, #0xb
-        if (ArmCondition.EQ) goto B65;
+        if (ArmCondition.EQ) goto B136;
         if (w22 != 0) goto B66;
 
-    B65:
+    B136:
         CommonPhaseRewardDetailDialog.SetFocusCell(/* … */);
 
     B66:
@@ -285,13 +277,13 @@ class ChallengeLiveRewardConfirmDialog
         goto B116;
         goto B116;
         goto B119;
-        goto B119;
         goto B116;
         goto B119;
         goto B119;
-        goto B116;
+        goto B119;
         goto B116;
         goto B119;
+        goto B116;
         goto B116;
         goto B116;
         goto B116;

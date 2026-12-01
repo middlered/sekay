@@ -33,12 +33,13 @@ class RenderLightingInterface
     {
         if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
-        if (x8 == 0) goto B18;
+        if (x0 == 0) goto B18;
+        Core.Rendering.RenderCharacterRimLight.Reset(/* … */);
         if (x8 == 0) goto B18;
 
     B22:
         // cmp w21, w9
-        if (ArmCondition.GE) goto B9;
+        if (ArmCondition.GE) goto B29;
         if (x20 == 0) goto B18;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B18;
@@ -46,24 +47,24 @@ class RenderLightingInterface
         if (x8 != 0) goto B22;
         goto B18;
 
-    B9:
-        if (x9 == 0) goto B18;
+    B29:
+        if (x8 == 0) goto B18;
 
-    B11:
-        // cmp w8, w10
+    B30:
+        // cmp w20, w9
         if (ArmCondition.GE) goto B15;
-        if (x9 == 0) goto B18;
-        if (x9 != 0) goto B11;
-        goto B18;
+        if (x0 == 0) goto B18;
+        Core.Rendering.RenderCharacterAmbientLight.Reset(/* … */);
+        if (x8 != 0) goto B30;
+
+    B18:
+        UnresolvedCall();
 
     B15:
         if (x8 == 0) goto B18;
         if (x19 == 0) goto B18;
         UnresolvedCall();
         return;
-
-    B18:
-        UnresolvedCall();
     }
 
     public void ResetRate(float rate)
@@ -73,7 +74,8 @@ class RenderLightingInterface
         if (x8 == 0) goto B18;
         // fcmp s8, s0
         // fcmp s8, #0.0
-        if (x8 == 0) goto B18;
+        if (x0 == 0) goto B18;
+        Core.Rendering.RenderCharacterRimLight.ResetRate(/* … */);
         if (x8 == 0) goto B18;
 
     B5:
@@ -86,26 +88,20 @@ class RenderLightingInterface
 
     B9:
         if (x8 == 0) goto B18;
-        // cmp w10, #1
-        if (ArmCondition.LT) goto B16;
-        goto B13;
 
-    B12:
-        // cmp w10, w9
-        if (ArmCondition.EQ) goto B16;
+    B30:
+        // cmp w20, w9
+        if (ArmCondition.GE) goto B16;
+        if (x0 == 0) goto B18;
+        Core.Rendering.RenderCharacterAmbientLight.ResetRate(/* … */);
+        if (x8 != 0) goto B30;
 
-    B13:
-        if (x11 == 0) goto B18;
-        // fcmp s8, #0.0
-        if (ArmCondition.HI) goto B12;
-        goto B12;
+    B18:
+        UnresolvedCall();
 
     B16:
         if (x8 == 0) goto B18;
         return;
-
-    B18:
-        UnresolvedCall();
     }
 
     public void SetFlareLightPosition(Vector3 position)
@@ -123,35 +119,36 @@ class RenderLightingInterface
     {
         if (x9 == 0) goto B17;
         if (x9 == 0) goto B17;
-        if (x8 == 0) goto B17;
+        if (x0 == 0) goto B17;
+        Core.Rendering.RenderCharacterRimLight.SetSwitchPreParameter(/* … */);
         if (x8 == 0) goto B17;
 
-    B21:
-        // cmp w22, w9
-        if (ArmCondition.GE) goto B9;
+    B28:
+        // cmp w21, w9
+        if (ArmCondition.GE) goto B29;
         if (x20 == 0) goto B17;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B17;
         _ = UnityEngine.Transform.position;
-        if (x8 != 0) goto B21;
+        if (x8 != 0) goto B28;
         goto B17;
 
-    B9:
-        if (x10 == 0) goto B17;
+    B29:
+        if (x8 == 0) goto B17;
 
-    B11:
-        // cmp w8, w11
+    B30:
+        // cmp w20, w9
         if (ArmCondition.GE) goto B15;
-        if (x10 == 0) goto B17;
-        if (x10 != 0) goto B11;
-        goto B17;
+        if (x0 == 0) goto B17;
+        Core.Rendering.RenderCharacterAmbientLight.SetSwitchPreParameter(/* … */);
+        if (x8 != 0) goto B30;
+
+    B17:
+        UnresolvedCall();
 
     B15:
         if (x8 == 0) goto B17;
         return;
-
-    B17:
-        UnresolvedCall();
     }
 
     public void SetSwitchRate(float rate)

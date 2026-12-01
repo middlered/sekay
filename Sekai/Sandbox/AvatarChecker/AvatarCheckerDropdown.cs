@@ -22,10 +22,10 @@ class AvatarCheckerDropdown
 
     public override void OnPointerClick(PointerEventData eventData)
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailCall(UnityEngine.UI.Dropdown.OnPointerClick);
     }
 
@@ -36,10 +36,10 @@ class AvatarCheckerDropdown
 
     public void SnapToOption(int optionID)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B9;

@@ -41,61 +41,96 @@ class InventoryPreview
         if (x19 == 0) goto B25;
         if (x0 == 0) goto B25;
         MasterDataManager.GetMasterMysekaiRecycleResource(/* … */);
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B30;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
         MasterDataManager.GetMasterResourceBox(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B28;
         MasterResourceBox.IsExistDetails(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B28;
         if (x8 == 0) goto B25;
         if (w9 == 0) goto B26;
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B28;
         return Result();
 
-    B12:
+    B28:
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (x8 != 0) goto B14;
+        if (x8 == 0) goto B37;
+        if ((w8 & (1UL << 0)) == 0) goto B38;
 
-    B13:
-        UnresolvedCall();
-
-    B14:
-        if ((w8 & (1UL << 0)) == 0) goto B19;
-        if (w8 == 0) goto B20;
+    B15:
+        if (w8 == 0) goto B39;
 
     B16:
-        if ((w8 & (1UL << 0)) == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B40;
 
     B17:
+        if (w8 == 0) goto B41;
+
+    B29:
+        goto B36;
+
+    B30:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+
+    B32:
+        if (w8 == 0) goto B20;
+
+    B33:
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+
+    B34:
         if (w8 == 0) goto B22;
 
-    B18:
+    B35:
+
+    B36:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B19:
+    B37:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+
+    B38:
         UnresolvedCall();
         if (w8 != 0) goto B16;
 
-    B20:
+    B39:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B17;
 
+    B40:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B41:
+        UnresolvedCall();
+        goto B29;
+
+    B42:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+
+    B19:
+        UnresolvedCall();
+        if (w8 != 0) goto B33;
+
+    B20:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+
     B21:
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B35;
 
     B22:
         UnresolvedCall();
-        goto B18;
-
-    B23:
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x8 != 0) goto B14;
-        goto B13;
+        goto B35;
 
     B25:
         UnresolvedCall();
@@ -106,10 +141,10 @@ class InventoryPreview
 
     private void ItemPreviewTextureLoadOnSuccess(AssetManager.BundleElement onSuccess)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -149,13 +184,13 @@ class InventoryPreview
 
     public UniTask OpenDisassembleDialog()
     {
-        // Async MoveNext: 2000 bytes, 111 blocks, 51 conditional branches.
+        // Async MoveNext: 1968 bytes, 109 blocks, 49 conditional branches.
         // Async call: CP.LogUtility.LogException x1
-        // Generated implementations: 2, 2012 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1980 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -165,7 +200,7 @@ class InventoryPreview
 
     private UniTask OpenFixtureDisassembleDialog()
     {
-        // Async MoveNext: 1664 bytes, 90 blocks, 37 conditional branches.
+        // Async MoveNext: 1628 bytes, 87 blocks, 34 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiInventoryUtility.GetViewData x1
         // Async call: Sekai.MysekaiInventoryScrapFixtureDialog.Setup x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
@@ -175,11 +210,11 @@ class InventoryPreview
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x2
         // Async call: UnityEngine.UI.Selectable.set_interactable x1
-        // Generated implementations: 2, 1676 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1640 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -189,7 +224,7 @@ class InventoryPreview
 
     private UniTask OpenOtherDisassembleDialog()
     {
-        // Async MoveNext: 1952 bytes, 103 blocks, 40 conditional branches.
+        // Async MoveNext: 1924 bytes, 100 blocks, 37 conditional branches.
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.GetResourceBoxDetail x1
         // Async call: Sekai.Mysekai.MysekaiInventoryUtility.GetViewData x1
         // Async call: Sekai.MysekaiInventoryScrapFixtureDialog.Setup x1
@@ -201,11 +236,11 @@ class InventoryPreview
         // Async call: Sekai.WordingManager.Get x6
         // Async call: System.Action..ctor x2
         // Async call: UnityEngine.UI.Selectable.set_interactable x1
-        // Generated implementations: 2, 1964 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1936 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -256,7 +291,8 @@ class InventoryPreview
         UI.UIPartsMarquee.NeedsMarqueeMoveWidth(/* … */);
         UI.UIPartsMarquee.set_EnableMarquee(/* … */);
         if (x0 == 0) goto B8;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         TailCall(Sekai.UI.UIPartsMarquee.Init);
 
     B7:
@@ -284,16 +320,16 @@ class InventoryPreview
 
     private void SetEnableRecycleButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Selectable.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private UniTask SetFixture()
     {
-        // Async MoveNext: 3664 bytes, 256 blocks, 101 conditional branches.
+        // Async MoveNext: 3584 bytes, 253 blocks, 96 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
@@ -314,11 +350,11 @@ class InventoryPreview
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x6
         // Async call: UnityEngine.Transform.get_parent x1
-        // Generated implementations: 2, 3676 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3596 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -559,11 +595,12 @@ class InventoryPreview
 
     public void SetRecycleButtonEnable(bool state)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B10:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B8;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
@@ -579,21 +616,16 @@ class InventoryPreview
 
     private bool SetRecycleButtonEnabledInTutorial()
     {
-        if (w8 == 0) goto B3;
-        if (w20 != 0) goto B4;
-
-    B2:
-        // cmp w20, #0
-        return Result();
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
-        if (w20 == 0) goto B2;
 
-    B4:
+    B9:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B11;
         if (x0 == 0) goto B6;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        // cmp w20, #0
+
+    B11:
         return Result();
 
     B6:
@@ -624,7 +656,7 @@ class InventoryPreview
 
     private UniTask SetTool()
     {
-        // Async MoveNext: 1648 bytes, 119 blocks, 46 conditional branches.
+        // Async MoveNext: 1604 bytes, 116 blocks, 43 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.MasterDataManager.GetMysekaiBlueprint x1
         // Async call: Sekai.MasterDataManager.GetMysekaiTool x1
@@ -635,11 +667,11 @@ class InventoryPreview
         // Async call: Sekai.UI.UITextureLoader.Unload x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x5
-        // Generated implementations: 2, 1660 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1616 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -656,10 +688,10 @@ class InventoryPreview
     public void Setup()
     {
         if (x8 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B3:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -681,24 +713,24 @@ class InventoryPreview
 
     public void Setup(object obj, ContentListType contentListType, Action<SuiteUser> onDisassemble)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B6;
+        if (x0 == 0) goto B12;
         UnresolvedCall();
         if (x0 == 0) goto B8;
         UnresolvedCall();
         if (x0 == 0) goto B9;
         goto B7;
 
-    B6:
+    B12:
 
     B7:
         UnresolvedCall();
@@ -714,18 +746,18 @@ class InventoryPreview
 
     private UniTask SetupPreviewAsync()
     {
-        // Async MoveNext: 1596 bytes, 103 blocks, 43 conditional branches.
+        // Async MoveNext: 1576 bytes, 104 blocks, 45 conditional branches.
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.SetFixture x1
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.SetItem x1
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.SetMaterial x1
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.SetTool x1
-        // Generated implementations: 2, 1608 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1588 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

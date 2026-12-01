@@ -10,23 +10,23 @@ class WebFileDownloader
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         _ = UnityEngine.Application.persistentDataPath;
         TailCall(Unresolved);
     }
 
     public WebFileDownloader(string remoteAddress, string filePath, bool enableCache = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -38,7 +38,8 @@ class WebFileDownloader
         UnresolvedCall();
         System.String.Concat(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -80,16 +81,20 @@ class WebFileDownloader
 
     private IEnumerator Download(string url)
     {
-        // Generated implementations: 7, 1768 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 1780 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.WebFileDownloader.<Download>d__48>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public bool IsCacheFileExists()
@@ -104,42 +109,42 @@ class WebFileDownloader
 
     private static bool IsDiskFull(Exception ex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B7;
+    B19:
+        if (x0 == 0) goto B7;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B5;
-        // cmp x10, x9
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.LO) goto B21;
+        // cmp x10, x8
+        if (ArmCondition.EQ) goto B23;
 
-    B5:
-        CallIndirect(x9);
+    B21:
+        CallIndirect(x8);
         if (x0 == 0) goto B16;
         TailCall(System.String.Contains);
 
     B7:
 
-    B8:
+    B22:
         return Result();
 
-    B9:
-        // cmp w9, w10
-        if (ArmCondition.HI) goto B13;
-        // cmp w9, w10
-        if (ArmCondition.EQ) goto B8;
-        // cmp w9, w10
-        if (ArmCondition.EQ) goto B8;
-        goto B5;
+    B23:
+        // cmp w10, w8
+        if (ArmCondition.HI) goto B26;
+        // cmp w10, w11
+        if (ArmCondition.EQ) goto B22;
+        // cmp w10, w11
+        if (ArmCondition.EQ) goto B22;
+        goto B21;
 
-    B13:
-        // cmp w9, w10
-        if (ArmCondition.EQ) goto B8;
-        // cmp w9, w10
-        if (ArmCondition.EQ) goto B8;
-        goto B5;
+    B26:
+        // cmp w10, w11
+        if (ArmCondition.EQ) goto B22;
+        // cmp w10, w11
+        if (ArmCondition.EQ) goto B22;
+        goto B21;
 
     B16:
         UnresolvedCall();
@@ -147,11 +152,12 @@ class WebFileDownloader
 
     public bool LoadFromCache(string path)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B29:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         _ = System.Text.Encoding.UTF8;
         System.IO.File.ReadAllText(/* … */);
         UnresolvedCall();
@@ -159,38 +165,36 @@ class WebFileDownloader
 
     B4:
         System.IO.File.OpenRead(/* … */);
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B31;
         if (x8 == 0) goto B20;
         CallIndirect(x9);
         if (x19 == 0) goto B21;
         CP.ExpandableByteBuffer.Read(/* … */);
-        // cmp w0, #0
         if (x20 != 0) goto B10;
         goto B17;
 
-    B9:
+    B31:
         if (x20 == 0) goto B17;
 
     B10:
-        if (x9 == 0) goto B14;
+        if (x9 == 0) goto B32;
 
     B12:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B33;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B32:
         UnresolvedCall();
-        goto B16;
+        goto B34;
 
-    B15:
+    B33:
 
-    B16:
+    B34:
         CallIndirect(x8);
 
     B17:
         if (x19 != 0) goto B19;
-        // cmp w21, #5
         return Result();
 
     B19:
@@ -223,44 +227,56 @@ class WebFileDownloader
 
     private IEnumerator StartDownload(Action<WebFileDownloader.ResultStatus> callback)
     {
-        // Generated implementations: 6, 616 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 508 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.WebFileDownloader.<StartDownload>d__45>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public IEnumerator StartDownloadBinary(Action<WebFileDownloader.ResultStatus> callback)
     {
-        // Generated implementations: 6, 352 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 248 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.WebFileDownloader.<StartDownloadBinary>d__44>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public IEnumerator StartDownloadText(Action<WebFileDownloader.ResultStatus> callback)
     {
-        // Generated implementations: 6, 360 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 256 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.WebFileDownloader.<StartDownloadText>d__43>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void WriteCache(string path)
@@ -284,17 +300,17 @@ class WebFileDownloader
         _ = System.IO.FileInfo.Directory;
         if (x0 == 0) goto B46;
         CallIndirect(x9);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B108;
         _ = System.IO.FileInfo.Directory;
-        if (x0 == 0) goto B59;
+        if (x0 == 0) goto B57;
         CallIndirect(x9);
         System.IO.Directory.CreateDirectory(/* … */);
 
-    B7:
-        if (w8 == 0) goto B19;
+    B108:
+        if ((w8 & (1UL << 0)) == 0) goto B19;
         UnresolvedCall();
         CallConstructor<System.IO.StreamWriter>(/* … */);
-        if (x21 == 0) goto B57;
+        if (x21 == 0) goto B110;
         CallIndirect(x9);
         if (x22 == 0) goto B17;
 
@@ -325,12 +341,12 @@ class WebFileDownloader
 
     B21:
         CP.Serialize.ExpandableByteBufferCache.GetCacheHolder(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B109;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B109:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -432,11 +448,11 @@ class WebFileDownloader
         UnresolvedCall();
         goto B105;
 
-    B58:
+    B110:
         UnresolvedCall();
         goto B105;
 
-    B59:
+    B58:
         UnresolvedCall();
         goto B105;
         goto B91;
@@ -451,9 +467,6 @@ class WebFileDownloader
         goto B92;
         goto B92;
         goto B92;
-        goto B91;
-        goto B91;
-        goto B91;
         goto B91;
         // cmp w22, #1
         if (ArmCondition.NE) goto B80;
@@ -465,6 +478,9 @@ class WebFileDownloader
     B80:
         UnresolvedCall();
         goto B97;
+        goto B91;
+        goto B91;
+        goto B91;
         goto B91;
         goto B91;
         // cmp w22, #1

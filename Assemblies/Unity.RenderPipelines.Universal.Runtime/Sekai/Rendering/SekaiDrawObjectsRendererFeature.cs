@@ -63,37 +63,38 @@ class SekaiDrawObjectsRendererFeature
         if (ArmCondition.LE) goto B11;
         _ = UnityEngine.Object.name;
         if (x8 == 0) goto B32;
-        if (w9 == 0) goto B12;
-        if (w8 != 0) goto B9;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B12;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B9:
+    B36:
         CallConstructor<UnityEngine.Rendering.RenderQueueRange>(/* … */);
-        if (x8 != 0) goto B20;
-        goto B32;
+        goto B40;
 
     B11:
         TailCall(Unresolved);
 
     B12:
         if (w25 == 0) goto B17;
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B15:
+    B37:
         _ = UnityEngine.Rendering.RenderQueueRange.transparent;
-        if (x8 != 0) goto B20;
-        goto B32;
+        goto B39;
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B19:
+    B38:
         _ = UnityEngine.Rendering.RenderQueueRange.opaque;
-        if (x8 == 0) goto B32;
 
-    B20:
+    B39:
+
+    B40:
+        if (x8 == 0) goto B32;
         if (x8 == 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
@@ -182,16 +183,16 @@ class SekaiDrawObjectsRendererFeature
         System.Object.GetType(/* … */);
         if (x0 == 0) goto B27;
         CallIndirect(x9);
-        goto B9;
+        goto B28;
 
     B8:
 
-    B9:
+    B28:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B11:
+    B30:
         TailCall(UnityEngine.Debug.LogWarning);
 
     B12:

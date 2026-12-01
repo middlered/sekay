@@ -5,12 +5,12 @@ class MysekaiLightManager
 {
     static MysekaiLightManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -140,12 +140,12 @@ class MysekaiLightManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -171,7 +171,7 @@ class MysekaiLightManager
         if (ArmCondition.LO) goto B4;
         // cmp x9, x8
         if (ArmCondition.NE) goto B4;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         goto B22;
 
     B21:
@@ -207,25 +207,25 @@ class MysekaiLightManager
         UnresolvedCall();
 
     B29:
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
 
-    B37:
+    B43:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B40;
+        if (ArmCondition.NE) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B23;
         UnresolvedCall();
 
-    B40:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

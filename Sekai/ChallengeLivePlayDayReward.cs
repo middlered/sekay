@@ -37,7 +37,7 @@ class ChallengeLivePlayDayReward
 
     public void Setup()
     {
-        // Generated implementations: 2, 68 bytes total.
+        // Generated implementations: 2, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -55,11 +55,11 @@ class ChallengeLivePlayDayReward
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B43;
         UserDataManager.GetChallengeLivePlayDay(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B43;
         MasterDataManager.GetCurrentMasterChallengeLivePlayDayRewardPeriod(/* … */);
         if (x0 == 0) goto B14;
         UnresolvedCall();
@@ -82,60 +82,59 @@ class ChallengeLivePlayDayReward
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B16;
         if (x8 != 0) goto B17;
-        goto B39;
+        goto B43;
 
     B14:
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B43;
         UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
         TailCall(Unresolved);
 
     B16:
-        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B43;
 
     B17:
         if (x21 == 0) goto B34;
-        goto B32;
+        goto B41;
 
-    B19:
+    B40:
         // cmp w9, w8
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         ChallengeLivePlayDayRewardCell.Setup(/* … */);
-        if (x8 != 0) goto B32;
-        goto B39;
+        if (x8 == 0) goto B43;
 
-    B21:
+    B41:
+        // cmp x28, x8
+        if (ArmCondition.GE) goto B35;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B43;
         // cmp x28, x9
         if (ArmCondition.HS) goto B38;
         // cmp x28, x8
         if (ArmCondition.GE) goto B29;
-        if (x22 == 0) goto B39;
+        if (x22 == 0) goto B43;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B43;
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp x28, x8
         if (ArmCondition.HS) goto B38;
-        if (x23 != 0) goto B19;
-        goto B39;
+        if (x23 != 0) goto B40;
+        goto B43;
 
     B29:
-        if (x22 == 0) goto B39;
+        if (x22 == 0) goto B43;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B43;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B39;
+        if (x8 != 0) goto B41;
 
-    B32:
-        // cmp x28, x8
-        if (ArmCondition.LT) goto B21;
-        goto B35;
+    B43:
+        UnresolvedCall();
 
     B34:
         // cmp w8, #1
@@ -147,13 +146,10 @@ class ChallengeLivePlayDayReward
     B36:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x8 == 0) goto B39;
-        if (w8 != 0) goto B39;
+        if (x8 == 0) goto B43;
+        if (w8 != 0) goto B43;
 
     B38:
-        UnresolvedCall();
-
-    B39:
         UnresolvedCall();
     }
 

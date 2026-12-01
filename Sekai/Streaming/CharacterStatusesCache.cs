@@ -5,12 +5,12 @@ class CharacterStatusesCache
 {
     static CharacterStatusesCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<CP.ExpandableCache<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -111,7 +111,7 @@ class CharacterStatusesCache
 
     B2:
         if (x0 != 0) goto B6;
-        goto B18;
+        goto B17;
 
     B4:
         UnresolvedCall();
@@ -120,27 +120,27 @@ class CharacterStatusesCache
 
     B5:
         UnresolvedCall();
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B17;
 
     B6:
         CP.ExpandableCache<__Il2CppFullySharedGenericType>.GetCache(/* … */);
-        if (x20 == 0) goto B18;
-        if (x19 == 0) goto B18;
-        if (x9 == 0) goto B18;
+        if (x20 == 0) goto B17;
+        if (x19 == 0) goto B17;
+        if (x9 == 0) goto B17;
         // cmp w8, w9
         // cmp w10, #1
         if (ArmCondition.LT) goto B16;
         // cmp x9, x8
 
     B11:
-        if (x8 == 0) goto B18;
+        if (x8 == 0) goto B17;
         // cmp w21, w9
-        if (ArmCondition.HS) goto B17;
+        if (ArmCondition.HS) goto B18;
         // cmp w21, w9
-        if (ArmCondition.HS) goto B17;
-        if (x0 == 0) goto B18;
+        if (ArmCondition.HS) goto B18;
+        if (x0 == 0) goto B17;
         Streaming.CharacterStatus.Copy(/* … */);
-        // cmp w22, w21
+        // cmp w23, w21
         if (ArmCondition.NE) goto B11;
 
     B16:
@@ -177,7 +177,8 @@ class CharacterStatusesCache
 
     B2:
         if (x19 == 0) goto B9;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -221,10 +222,10 @@ class CharacterStatusesCache
 
     public static CharacterStatus[] op_Implicit(CharacterStatusesCache cache)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

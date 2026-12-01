@@ -38,7 +38,7 @@ class LiveMissionView
 
     public void CreateMissionList()
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 2, 68 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -125,12 +125,12 @@ class LiveMissionView
     B19:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B83;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B140;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B140:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -176,7 +176,7 @@ class LiveMissionView
     B39:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B52;
-        if (x23 == 0) goto B65;
+        if (x23 == 0) goto B67;
         if (x9 == 0) goto B45;
 
     B43:
@@ -196,11 +196,11 @@ class LiveMissionView
         CallConstructor<MasterLiveMissionModel>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x24 == 0) goto B66;
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B68;
         UserDataManager.GetMissionStatus(/* … */);
         UnresolvedCall();
         CallConstructor<LiveMissionViewData>(/* … */);
-        if (x22 == 0) goto B68;
+        if (x22 == 0) goto B65;
         UnresolvedCall();
         if (x23 != 0) goto B33;
 
@@ -294,12 +294,12 @@ class LiveMissionView
     B89:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B97;
-        if ((w9 & (1UL << 0)) != 0) goto B93;
+        if ((w9 & (1UL << 0)) != 0) goto B141;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B94;
         goto B95;
 
-    B93:
+    B141:
         if ((w9 & (1UL << 0)) != 0) goto B95;
 
     B94:
@@ -529,12 +529,12 @@ class LiveMissionView
     B22:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B70;
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B94;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B94:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -551,38 +551,38 @@ class LiveMissionView
     B31:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B50;
-        if ((w9 & (1UL << 0)) != 0) goto B35;
+        if ((w9 & (1UL << 0)) != 0) goto B95;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B36;
-        goto B37;
+        goto B96;
 
-    B35:
-        if ((w9 & (1UL << 0)) != 0) goto B37;
+    B95:
+        if ((w9 & (1UL << 0)) != 0) goto B96;
 
     B36:
         UnresolvedCall();
 
-    B37:
+    B96:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B55;
+        if (x21 == 0) goto B55;
         _ = LiveMissionViewData.CanReceiveReward;
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if (w8 != 0) goto B42;
+        if (w8 != 0) goto B97;
         UI.LiveMissionView.CreateMissionRewardList(/* … */);
         if (x20 == 0) goto B56;
         UnresolvedCall();
 
-    B42:
-        if (w21 == 0) goto B46;
+    B97:
+        if ((w24 & (1UL << 0)) != 0) goto B98;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B46;
+        if (ArmCondition.NE) goto B98;
         UI.LiveMissionView.CreateMissionRewardList(/* … */);
         if (x20 == 0) goto B57;
         UnresolvedCall();
 
-    B46:
-        if (w22 == 0) goto B31;
+    B98:
+        if ((w25 & (1UL << 0)) != 0) goto B31;
         // cmp w8, #2
         if (ArmCondition.NE) goto B31;
         UI.LiveMissionView.CreateMissionRewardList(/* … */);
@@ -592,9 +592,9 @@ class LiveMissionView
 
     B50:
 
-    B51:
+    B99:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x23 != 0) goto B75;
+        if (x21 != 0) goto B75;
         // cmp w26, #6
         if (ArmCondition.EQ) goto B22;
         if (w26 == 0) goto B22;
@@ -615,22 +615,22 @@ class LiveMissionView
     B58:
         UnresolvedCall();
         goto B78;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
+        goto B100;
+        goto B100;
+        goto B100;
+        goto B100;
+        goto B100;
+        goto B100;
+        goto B100;
+        goto B100;
+        goto B100;
 
-    B68:
-        // cmp w23, #1
+    B100:
+        // cmp w21, #1
         if (ArmCondition.NE) goto B81;
         UnresolvedCall();
         UnresolvedCall();
-        goto B51;
+        goto B99;
 
     B70:
 
@@ -664,7 +664,7 @@ class LiveMissionView
 
     B81:
         UnresolvedCall();
-        goto B90;
+        goto B101;
         goto B89;
         goto B89;
         goto B89;
@@ -675,8 +675,8 @@ class LiveMissionView
 
     B89:
 
-    B90:
-        // cmp w23, #1
+    B101:
+        // cmp w21, #1
         if (ArmCondition.NE) goto B93;
         UnresolvedCall();
         UnresolvedCall();
@@ -691,7 +691,7 @@ class LiveMissionView
     public void Initialize(Action<LiveMissionViewData> onClickCell, UnityAction onClickLiveMissionPass, UnityAction onClickColorfulPass, UnityAction onClickAdReward)
     {
         // Generated implementations: 2, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -700,9 +700,9 @@ class LiveMissionView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.LiveMissionView.<>c__DisplayClass20_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -757,7 +757,6 @@ class LiveMissionView
         if (ArmCondition.LO) goto B7;
         // cmp x9, x8
         if (ArmCondition.NE) goto B7;
-        // cmp w8, #0
         LiveMissionCell.Setup(/* … */);
         return;
 
@@ -962,51 +961,51 @@ class LiveMissionView
         if (ArmCondition.LT) goto B17;
         goto B13;
 
-    B12:
-        // cmp w24, w8
+    B109:
+        // cmp w25, w8
         if (ArmCondition.GE) goto B17;
 
     B13:
         if (x28 == 0) goto B99;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B109;
         UnresolvedCall();
-        goto B12;
+        goto B109;
 
     B16:
         if (ArmCondition.GE) goto B98;
 
     B17:
-        if (w8 == 0) goto B20;
-        if (x23 != 0) goto B24;
+        if (w8 == 0) goto B111;
+        if (x1 != 0) goto B113;
         goto B21;
 
-    B20:
+    B111:
         UnresolvedCall();
-        if (x23 != 0) goto B24;
+        if (x1 != 0) goto B113;
 
     B21:
-        if (w9 != 0) goto B23;
+        if (w9 != 0) goto B112;
         UnresolvedCall();
 
-    B23:
+    B112:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B24:
+    B113:
         System.Linq.Enumerable.Max<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B28;
-        if (x23 == 0) goto B29;
+        if (w8 == 0) goto B116;
+        if (x1 == 0) goto B29;
 
-    B26:
+    B115:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B32;
+        if (x0 != 0) goto B117;
         goto B99;
 
-    B28:
+    B116:
         UnresolvedCall();
-        if (x23 != 0) goto B26;
+        if (x1 != 0) goto B115;
 
     B29:
         if (w9 != 0) goto B31;
@@ -1019,22 +1018,22 @@ class LiveMissionView
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B99;
 
-    B32:
-        if (x9 == 0) goto B36;
+    B117:
+        if (x9 == 0) goto B118;
 
     B34:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B37;
         if (ArmCondition.NE) goto B34;
 
-    B36:
+    B118:
         UnresolvedCall();
-        goto B38;
+        goto B119;
 
     B37:
 
-    B38:
-        CallIndirect(x8);
+    B119:
+        CallIndirect(x9);
 
     B39:
         if (x22 == 0) goto B92;
@@ -1236,23 +1235,23 @@ class LiveMissionView
     B2:
         if (x20 == 0) goto B48;
         _ = UserLiveMissionModel.IsPurchasedPremiumPass;
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B52;
         if (x0 == 0) goto B48;
         UI.UIPartsCommonBalloon.Hide(/* … */);
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         goto B36;
 
-    B7:
+    B52:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B48;
         MasterDataManager.GetMasterBillingShopItemsByType(/* … */);
         if (w8 == 0) goto B11;
-        if (x22 != 0) goto B15;
+        if (x22 != 0) goto B54;
         goto B12;
 
     B11:
         UnresolvedCall();
-        if (x22 != 0) goto B15;
+        if (x22 != 0) goto B54;
 
     B12:
         if (w9 != 0) goto B14;
@@ -1263,7 +1262,7 @@ class LiveMissionView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B15:
+    B54:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B17;
         UnresolvedCall();
@@ -1293,29 +1292,29 @@ class LiveMissionView
         CallConstructor<UI.UIPartsReleaseConditionsBalloon.ViewData>(/* … */);
         if (x0 == 0) goto B48;
         UI.UIPartsReleaseConditionsBalloon.Setup(/* … */);
-        if (w8 == 0) goto B36;
+        if ((w8 & (1UL << 0)) == 0) goto B36;
 
-    B26:
+    B56:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B48;
         MasterDataManager.GetMasterBillingShopItemsByType(/* … */);
-        if (w8 == 0) goto B31;
-        if (x22 == 0) goto B32;
+        if (w9 == 0) goto B59;
+        if (x1 == 0) goto B60;
 
     B29:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 != 0) goto B35;
         goto B36;
 
-    B31:
+    B59:
         UnresolvedCall();
-        if (x22 != 0) goto B29;
+        if (x1 != 0) goto B29;
 
-    B32:
-        if (w9 != 0) goto B34;
+    B60:
+        if (w10 != 0) goto B62;
         UnresolvedCall();
 
-    B34:
+    B62:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();

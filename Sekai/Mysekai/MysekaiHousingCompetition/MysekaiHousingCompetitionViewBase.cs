@@ -10,14 +10,14 @@ class MysekaiHousingCompetitionViewBase
 
     public virtual void Dispose()
     {
-        if (x8 == 0) goto B4;
-        if (x0 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B7;
         TailCall(DG.Tweening.TweenExtensions.Kill);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -49,12 +49,12 @@ class MysekaiHousingCompetitionViewBase
 
     public virtual UniTask PlayInAnimationAsync()
     {
-        // Async MoveNext: 1584 bytes, 101 blocks, 46 conditional branches.
-        // Generated implementations: 2, 1596 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1504 bytes, 95 blocks, 40 conditional branches.
+        // Generated implementations: 2, 1516 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -64,13 +64,13 @@ class MysekaiHousingCompetitionViewBase
 
     public virtual UniTask PlayOutAnimationAsync()
     {
-        // Async MoveNext: 1028 bytes, 62 blocks, 27 conditional branches.
+        // Async MoveNext: 984 bytes, 59 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
-        // Generated implementations: 2, 1040 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 996 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -80,12 +80,12 @@ class MysekaiHousingCompetitionViewBase
 
     public virtual UniTask PlayPageInAnimationAsync()
     {
-        // Async MoveNext: 1116 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1068 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -95,12 +95,12 @@ class MysekaiHousingCompetitionViewBase
 
     public virtual UniTask PlayPageOutAnimationAsync()
     {
-        // Async MoveNext: 1116 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1068 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -110,19 +110,19 @@ class MysekaiHousingCompetitionViewBase
 
     public void PlaySkipPageInAnimation()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(DG.Tweening.ShortcutExtensions.DOScaleX);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void PlaySkipPageOutAnimation()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(DG.Tweening.ShortcutExtensions.DOScaleX);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

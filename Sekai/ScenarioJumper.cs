@@ -113,7 +113,7 @@ class ScenarioJumper
 
     private ScenarioCueElementCharacterModel GetCurrentCharacterLayoutModel(int character2dId)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -144,27 +144,27 @@ class ScenarioJumper
         if (x8 == 0) goto B23;
         if (x0 == 0) goto B23;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 == 0) goto B18;
-        if (x20 != 0) goto B22;
-        goto B19;
+        if (w9 == 0) goto B26;
+        if (x1 != 0) goto B30;
+        goto B27;
 
     B17:
         return Result();
 
-    B18:
+    B26:
         UnresolvedCall();
-        if (x20 != 0) goto B22;
+        if (x1 != 0) goto B30;
 
-    B19:
-        if (w9 != 0) goto B21;
+    B27:
+        if (w10 != 0) goto B29;
         UnresolvedCall();
 
-    B21:
+    B29:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
+    B30:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
@@ -263,19 +263,13 @@ class ScenarioJumper
 
     B2:
         if (x19 == 0) goto B66;
-        // cmp w8, #6
-        if (ArmCondition.HI) goto B38;
-        TailJumpIndirect(x10);
-        if (x8 == 0) goto B66;
-        if (x0 == 0) goto B66;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B38;
-        if (x8 == 0) goto B66;
-        UnresolvedCall();
-        CallConstructor<ScenarioCueElementCharacter>(/* … */);
-        if (x22 == 0) goto B66;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B38;
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B73;
+        if (w8 == 0) goto B62;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B24;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B30;
         if (x8 == 0) goto B66;
         if (x0 == 0) goto B66;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
@@ -295,7 +289,24 @@ class ScenarioJumper
         if (x0 == 0) goto B66;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B66;
-        goto B38;
+        if (x8 != 0) goto B31;
+        goto B66;
+
+    B73:
+        // cmp w9, #2
+        if (ArmCondition.LO) goto B24;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B88;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B30;
+        if (x8 == 0) goto B66;
+        if (x0 == 0) goto B66;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B66;
+        if (x8 != 0) goto B31;
+        goto B66;
+
+    B24:
         if (x8 == 0) goto B66;
         if (x0 == 0) goto B66;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
@@ -308,17 +319,8 @@ class ScenarioJumper
 
     B30:
         if (x8 == 0) goto B66;
-        if (x0 == 0) goto B66;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B66;
-        goto B38;
-        if (x8 == 0) goto B66;
-        if (x0 == 0) goto B66;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B66;
 
-    B38:
-        if (x8 == 0) goto B66;
+    B31:
         if (x0 == 0) goto B66;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x25 == 0) goto B66;
@@ -327,9 +329,9 @@ class ScenarioJumper
         if ((w8 & (1UL << 0)) == 0) goto B46;
         if (x0 == 0) goto B66;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 == 0) goto B50;
-        if (x22 != 0) goto B54;
-        goto B51;
+        if (w9 == 0) goto B83;
+        if (x1 != 0) goto B87;
+        goto B84;
 
     B46:
         if (x0 == 0) goto B66;
@@ -341,20 +343,20 @@ class ScenarioJumper
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B56;
 
-    B50:
+    B83:
         UnresolvedCall();
-        if (x22 != 0) goto B54;
+        if (x1 != 0) goto B87;
 
-    B51:
-        if (w9 != 0) goto B53;
+    B84:
+        if (w10 != 0) goto B86;
         UnresolvedCall();
 
-    B53:
+    B86:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B54:
+    B87:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B62;
@@ -389,6 +391,24 @@ class ScenarioJumper
         if ((w0 & (1UL << 0)) == 0) goto B61;
         goto B62;
 
+    B88:
+        if (x8 == 0) goto B66;
+        if (x0 == 0) goto B66;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B94;
+        if (x8 == 0) goto B66;
+        UnresolvedCall();
+        CallConstructor<ScenarioCueElementCharacter>(/* … */);
+        if (x22 == 0) goto B66;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+
+    B94:
+        if (x8 == 0) goto B66;
+        if (x0 == 0) goto B66;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B66;
+        if (x8 != 0) goto B31;
+
     B66:
         UnresolvedCall();
     }
@@ -402,7 +422,7 @@ class ScenarioJumper
 
     B2:
         if (x8 == 0) goto B12;
-        if (x19 == 0) goto B13;
+        if (x20 == 0) goto B13;
 
     B5:
         if (x8 == 0) goto B12;
@@ -413,7 +433,7 @@ class ScenarioJumper
         if (x8 == 0) goto B12;
         if (x8 == 0) goto B12;
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B17;
+        if ((w0 & (1UL << 0)) == 0) goto B26;
         if (x8 != 0) goto B5;
 
     B12:
@@ -428,7 +448,7 @@ class ScenarioJumper
     B16:
         return;
 
-    B17:
+    B26:
         if (x8 == 0) goto B12;
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
@@ -584,24 +604,43 @@ class ScenarioJumper
         // cmp w9, w10
         if (ArmCondition.HS) goto B41;
         if (x20 == 0) goto B40;
+        // cmp w8, #3
+        if (ArmCondition.LE) goto B47;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B18;
-        TailJumpIndirect(x10);
-        System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
-        if (x8 == 0) goto B40;
-        if (x0 == 0) goto B40;
-        UnresolvedCall();
-        if (x8 == 0) goto B40;
-        if (x0 == 0) goto B40;
-        UnresolvedCall();
+        if (ArmCondition.EQ) goto B31;
+        // cmp w8, #5
+        if (ArmCondition.EQ) goto B34;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B55;
         if (x8 == 0) goto B40;
         if (x8 == 0) goto B40;
 
     B17:
         return;
 
-    B18:
+    B47:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B49;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B55;
+        if (x8 == 0) goto B40;
+        if (x0 == 0) goto B40;
+        UnresolvedCall();
+        if (x8 == 0) goto B40;
+        if (x0 == 0) goto B40;
+        TailCall(Unresolved);
+
+    B31:
+        if (x8 == 0) goto B40;
+        if (x8 == 0) goto B40;
+        return;
+
+    B34:
+        if (x8 == 0) goto B40;
+        if (x8 == 0) goto B40;
+        return;
+
+    B49:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B17;
         if (x8 == 0) goto B40;
@@ -613,18 +652,16 @@ class ScenarioJumper
         if (x8 == 0) goto B40;
         if (x8 == 0) goto B40;
         return;
+
+    B55:
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B17;
         if (x8 == 0) goto B40;
         if (x0 == 0) goto B40;
         UnresolvedCall();
         if (x8 == 0) goto B40;
         if (x0 == 0) goto B40;
-        TailCall(Unresolved);
-        if (x8 == 0) goto B40;
-        if (x8 == 0) goto B40;
-        return;
-        if (x8 == 0) goto B40;
-        if (x8 == 0) goto B40;
-        return;
+        UnresolvedCall();
         if (x8 == 0) goto B40;
         if (x8 == 0) goto B40;
         return;
@@ -652,11 +689,11 @@ class ScenarioJumper
 
     B2:
         if (x8 == 0) goto B93;
-        if (x20 == 0) goto B93;
+        if (x21 == 0) goto B93;
         if (x8 == 0) goto B93;
         // cmp w9, w10
         if (ArmCondition.HS) goto B94;
-        if (x20 == 0) goto B93;
+        if (x1 == 0) goto B93;
         // cmp w8, #0x2b
         if (ArmCondition.HI) goto B34;
         TailJumpIndirect(x10);
@@ -667,64 +704,30 @@ class ScenarioJumper
         TailCall(Unresolved);
         if (x8 == 0) goto B93;
         if (x0 == 0) goto B93;
-
-    B14:
         TailCall(Unresolved);
         if (x8 == 0) goto B93;
         if (x0 == 0) goto B93;
-        TailCall(Unresolved);
-        // fcmp s0, s1
-        if (ArmCondition.LT) goto B34;
-        if (x8 == 0) goto B93;
-        if (x0 == 0) goto B93;
-        TailCall(Unresolved);
-        // fcmp s0, s1
-        if (ArmCondition.LT) goto B34;
-        if (x8 == 0) goto B93;
-        if (x0 == 0) goto B93;
-        TailCall(Unresolved);
-        if (x0 == 0) goto B93;
-        UnresolvedCall();
-        if (x8 == 0) goto B93;
-        UnresolvedCall();
-        CallConstructor<ScenarioSnippetSpecialEffect>(/* … */);
-        if (x20 == 0) goto B93;
-        if (x19 == 0) goto B93;
         TailCall(Unresolved);
         if (x8 == 0) goto B93;
         if (x8 == 0) goto B93;
 
     B34:
         return;
-        if (x8 == 0) goto B93;
-        if (x8 == 0) goto B93;
-        return;
-        TailCall(Sekai.ScenarioJumper.AddScenarioEffect);
-        TailCall(Sekai.ScenarioJumper.RemoveScenarioEffect);
         ScenarioJumper.GetCurrentCharacterLayoutModel(/* … */);
         if (x0 == 0) goto B34;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B44;
+        if ((w0 & (1UL << 0)) != 0) goto B47;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B44;
+        if ((w0 & (1UL << 0)) != 0) goto B47;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B91;
 
-    B44:
-        if (x0 != 0) goto B14;
-        goto B93;
-        if (x8 == 0) goto B93;
+    B47:
         if (x0 == 0) goto B93;
         TailCall(Unresolved);
         if (x8 == 0) goto B93;
         if (x0 == 0) goto B93;
         TailCall(Unresolved);
-        if (x8 == 0) goto B93;
-        if (x8 == 0) goto B93;
-        return;
-        if (x8 == 0) goto B93;
-        if (x8 == 0) goto B93;
-        return;
         if (x0 == 0) goto B93;
         System.String.Split(/* … */);
         if (x0 == 0) goto B93;
@@ -747,8 +750,6 @@ class ScenarioJumper
         if (x8 == 0) goto B93;
         if (x8 == 0) goto B93;
         return;
-        System.Single.TryParse(/* … */);
-        if (w0 == 0) goto B84;
         if (x8 == 0) goto B93;
         if (x8 == 0) goto B93;
         return;
@@ -757,10 +758,44 @@ class ScenarioJumper
 
     B77:
         System.Boolean.TryParse(/* … */);
+        if (w0 == 0) goto B84;
+        if (x8 == 0) goto B93;
+        if (x8 == 0) goto B93;
+        return;
+        // fcmp s0, s1
+        if (ArmCondition.LT) goto B34;
+        if (x8 == 0) goto B93;
+        if (x0 == 0) goto B93;
+        TailCall(Unresolved);
+        if (x8 == 0) goto B93;
+        if (x8 == 0) goto B93;
+        return;
+        if (x0 == 0) goto B93;
+        UnresolvedCall();
+        if (x8 == 0) goto B93;
+        UnresolvedCall();
+        CallConstructor<ScenarioSnippetSpecialEffect>(/* … */);
+        if (x20 == 0) goto B93;
+        if (x19 == 0) goto B93;
+        TailCall(Unresolved);
+        // fcmp s0, s1
+        if (ArmCondition.LT) goto B34;
+        if (x8 == 0) goto B93;
+        if (x0 == 0) goto B93;
+        TailCall(Unresolved);
+        System.Single.TryParse(/* … */);
         if (w0 == 0) goto B87;
         if (x8 == 0) goto B93;
         if (x8 == 0) goto B93;
         return;
+        if (x8 == 0) goto B93;
+        if (x8 == 0) goto B93;
+        return;
+        TailCall(Sekai.ScenarioJumper.AddScenarioEffect);
+        TailCall(Sekai.ScenarioJumper.RemoveScenarioEffect);
+        if (x8 == 0) goto B93;
+        if (x0 == 0) goto B93;
+        TailCall(Unresolved);
 
     B81:
         if (w8 != 0) goto B83;
@@ -818,28 +853,14 @@ class ScenarioJumper
         if (x22 == 0) goto B25;
         UnresolvedCall();
         if (x21 == 0) goto B25;
-        if (x23 == 0) goto B11;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
-        if (ArmCondition.GE) goto B17;
-
-    B11:
-        if (w8 == 0) goto B16;
-        if (x8 == 0) goto B25;
-        if (x8 == 0) goto B25;
-        // cmp w9, w10
-        if (ArmCondition.HS) goto B26;
-        TailCall(Sekai.ScenarioJumper.AddScenarioEffect);
-
-    B16:
-        return;
-
-    B17:
+        if (x23 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B28;
         goto B19;
 
     B18:
         // cmp w24, w8
-        if (ArmCondition.GE) goto B11;
+        if (ArmCondition.GE) goto B28;
 
     B19:
         if (x26 == 0) goto B25;
@@ -854,6 +875,18 @@ class ScenarioJumper
         if ((w0 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         goto B18;
+
+    B28:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
+        if (x8 == 0) goto B25;
+        if (x8 == 0) goto B25;
+        // cmp w9, w10
+        if (ArmCondition.HS) goto B26;
+        TailCall(Sekai.ScenarioJumper.AddScenarioEffect);
+
+    B16:
+        return;
 
     B25:
         UnresolvedCall();

@@ -37,34 +37,34 @@ class NormalGameState
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;
-        goto B12;
+        goto B21;
 
     B9:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B21;
 
     B10:
         if (x19 == 0) goto B19;
         Mysekai.ScreenLayerMysekaiCommon.SetClickDetectorActive(/* … */);
 
-    B12:
+    B21:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
-        if (x19 == 0) goto B19;
+        if (x20 == 0) goto B19;
         Mysekai.EventDispatcher.Publish(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         if (x19 == 0) goto B19;
         _ = Mysekai.FieldCamera.PrevState;
         // cmp w0, #9
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B23;
         _ = Mysekai.FieldCamera.PrevState;
-        if (w0 == 0) goto B18;
+        if (w0 == 0) goto B23;
         TailCall(Sekai.Mysekai.FieldCamera.ChangeState);
 
-    B18:
+    B23:
         TailCall(Sekai.Mysekai.FieldCamera.ForceChangeState);
 
     B19:
@@ -74,13 +74,13 @@ class NormalGameState
     public void OnExit()
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B20;
 
-    B2:
+    B18:
         _ = ScreenManager.Instance;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B21;
 
-    B3:
+    B19:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
         goto B16;
@@ -89,14 +89,14 @@ class NormalGameState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B18;
 
-    B6:
+    B20:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (w8 != 0) goto B3;
+        if (w9 != 0) goto B19;
 
-    B7:
+    B21:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;

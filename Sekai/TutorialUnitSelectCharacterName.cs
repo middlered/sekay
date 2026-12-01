@@ -35,18 +35,18 @@ class TutorialUnitSelectCharacterName
 
     public void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B6;

@@ -64,7 +64,7 @@ class PieceOfMemoryButton
     B2:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B6;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B11;
         if (x8 != 0) goto B7;
 
     B5:
@@ -76,13 +76,15 @@ class PieceOfMemoryButton
     B7:
         TailJumpIndirect(x2);
 
-    B8:
+    B11:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
+        if (w9 == 0) goto B13;
+        UnityEngine.Debug.LogError(/* … */);
+        return;
 
-    B10:
+    B13:
+        UnresolvedCall();
         UnityEngine.Debug.LogError(/* … */);
         return;
     }
@@ -111,25 +113,27 @@ class PieceOfMemoryButton
     B2:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B6;
-        if (w8 != 0) goto B8;
-        if (x0 == 0) goto B11;
+        if (w8 != 0) goto B12;
+        if (x0 == 0) goto B9;
         TailCall(UnityEngine.Animator.Play);
 
     B6:
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         TailCall(UnityEngine.Animator.Play);
 
-    B8:
+    B12:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
+        if (w9 == 0) goto B14;
         UnityEngine.Debug.LogError(/* … */);
         return;
 
-    B11:
+    B14:
+        UnresolvedCall();
+        UnityEngine.Debug.LogError(/* … */);
+        return;
+
+    B9:
         UnresolvedCall();
     }
 
@@ -143,39 +147,39 @@ class PieceOfMemoryButton
     B2:
         // cmp w20, #1
         if (ArmCondition.EQ) goto B6;
-        if (w20 != 0) goto B8;
-        if (x0 == 0) goto B11;
+        if (w20 != 0) goto B12;
+        if (x0 == 0) goto B9;
         TailCall(UnityEngine.Animator.Play);
 
     B6:
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         TailCall(UnityEngine.Animator.Play);
 
-    B8:
+    B12:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B10:
+    B14:
         UnityEngine.Debug.LogError(/* … */);
         return;
 
-    B11:
+    B9:
         UnresolvedCall();
     }
 
     private UniTask StartToCurrentTimeAnimation(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1092 bytes, 64 blocks, 28 conditional branches.
+        // Async MoveNext: 1048 bytes, 61 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Animator.Play x1
-        // Generated implementations: 3, 1212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -186,15 +190,15 @@ class PieceOfMemoryButton
 
     private UniTask StartToMemoryAnimation(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1092 bytes, 64 blocks, 28 conditional branches.
+        // Async MoveNext: 1048 bytes, 61 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Animator.Play x1
-        // Generated implementations: 3, 1212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -205,14 +209,14 @@ class PieceOfMemoryButton
 
     public UniTask StartTouchAnimation(AreaTimeType targetAreaTimeType, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1904 bytes, 103 blocks, 46 conditional branches.
+        // Async MoveNext: 1860 bytes, 101 blocks, 44 conditional branches.
         // Async call: System.String.Format x1
         // Async call: UnityEngine.Debug.LogError x1
-        // Generated implementations: 2, 1916 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1872 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -223,10 +227,10 @@ class PieceOfMemoryButton
 
     public void UpdateCollaboBalloonActive(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsBalloon.set_Enable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -240,25 +244,27 @@ class PieceOfMemoryButton
     B2:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B6;
-        if (w8 != 0) goto B8;
-        if (x0 == 0) goto B11;
+        if (w8 != 0) goto B12;
+        if (x0 == 0) goto B9;
         TailCall(UnityEngine.Animator.Play);
 
     B6:
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         TailCall(UnityEngine.Animator.Play);
 
-    B8:
+    B12:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
+        if (w9 == 0) goto B14;
         UnityEngine.Debug.LogError(/* … */);
         return;
 
-    B11:
+    B14:
+        UnresolvedCall();
+        UnityEngine.Debug.LogError(/* … */);
+        return;
+
+    B9:
         UnresolvedCall();
     }
 

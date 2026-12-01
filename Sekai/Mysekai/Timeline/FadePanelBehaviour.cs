@@ -16,7 +16,7 @@ class FadePanelBehaviour
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
         // Generated implementations: 2, 152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -27,7 +27,7 @@ class FadePanelBehaviour
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);

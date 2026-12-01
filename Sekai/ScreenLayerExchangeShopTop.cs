@@ -254,7 +254,7 @@ class ScreenLayerExchangeShopTop
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 3, 536 bytes total.
+        // Generated implementations: 3, 528 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -314,24 +314,24 @@ class ScreenLayerExchangeShopTop
         if (x0 == 0) goto B25;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B25;
-        if (w8 == 0) goto B18;
-        if (x21 != 0) goto B22;
-        goto B19;
+        if (w9 == 0) goto B48;
+        if (x1 != 0) goto B52;
+        goto B49;
 
-    B18:
+    B48:
         UnresolvedCall();
-        if (x21 != 0) goto B22;
+        if (x1 != 0) goto B52;
 
-    B19:
-        if (w9 != 0) goto B21;
+    B49:
+        if (w10 != 0) goto B51;
         UnresolvedCall();
 
-    B21:
+    B51:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
+    B52:
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B45;
         _ = UnityEngine.Component.gameObject;

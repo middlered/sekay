@@ -5,7 +5,7 @@ class CostumeShopWearDialog
 {
     public CostumeShopWearDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     protected override void OnClickOK()
@@ -43,7 +43,7 @@ class CostumeShopWearDialog
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B25;
+        if (x22 == 0) goto B25;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -61,10 +61,10 @@ class CostumeShopWearDialog
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B19:
+    B28:
         CP.LogUtility.LogError(/* … */);
         if (x8 == 0) goto B25;
         TailJumpIndirect(x2);
@@ -90,10 +90,11 @@ class CostumeShopWearDialog
     {
         if (x1 == 0) goto B4;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B3;
-        TailCall(Sekai.Common2ButtonDialog.OnClickOK);
+        if (ArmCondition.NE) goto B7;
+        CP.SystemUtility.SafeCallback(/* … */);
+        TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
     B4:

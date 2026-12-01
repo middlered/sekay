@@ -32,10 +32,10 @@ class FenceEditModel
 
     public void AddJointData(int fixtureId, MysekaiUniqueID uId, FixtureLayoutData layoutData)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.GridData.AddJointData);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -112,10 +112,10 @@ class FenceEditModel
 
     public void ClearPlanningGridData()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.GridData.RemoveAllTileData);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -152,17 +152,16 @@ class FenceEditModel
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B6;
         UnresolvedCall();
 
-    B4:
-        Mysekai.FieldUtility.CreateGridBound(/* … */);
-        return Result();
+    B6:
+        TailCall(Sekai.Mysekai.FieldUtility.CreateGridBound);
     }
 
     public Vector3 GetSelectedFixtureCenterPosition()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -170,14 +169,14 @@ class FenceEditModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B71:
+        if ((w8 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
 
-    B4:
+    B72:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B8;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -219,7 +218,7 @@ class FenceEditModel
     B23:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B35;
-        if (x20 == 0) goto B57;
+        if (x20 == 0) goto B56;
         if (x9 == 0) goto B29;
 
     B27:
@@ -236,7 +235,7 @@ class FenceEditModel
     B31:
         CallIndirect(x8);
         if (x0 == 0) goto B55;
-        if (x0 == 0) goto B56;
+        if (x0 == 0) goto B57;
         _ = Mysekai.FixtureController.GlobalPosition;
         if (x20 != 0) goto B17;
 
@@ -309,22 +308,22 @@ class FenceEditModel
 
     B60:
         UnresolvedCall();
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
 
-    B66:
+    B74:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B70;
+        if (ArmCondition.NE) goto B76;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B36;
         goto B43;
 
-    B70:
+    B76:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -352,10 +351,10 @@ class FenceEditModel
 
     public void RemovePreviewJointData(GridPosition min, Vector3Int size, MysekaiUniqueID uid)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.GridData.RemoveJointData);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

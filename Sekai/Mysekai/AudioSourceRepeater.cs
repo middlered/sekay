@@ -10,20 +10,20 @@ class AudioSourceRepeater
 
     public void Initialize(string seName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.InvokeRepeating);
     }
 
     private void OnDestroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour.CancelInvoke);
     }
 

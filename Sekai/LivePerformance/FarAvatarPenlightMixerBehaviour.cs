@@ -23,12 +23,12 @@ class FarAvatarPenlightMixerBehaviour
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -85,12 +85,12 @@ class FarAvatarPenlightMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B33:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         if (x8 == 0) goto B6;
         if (w8 == 0) goto B7;
@@ -119,7 +119,7 @@ class FarAvatarPenlightMixerBehaviour
         if (ArmCondition.LO) goto B5;
         // cmp x10, x9
         if (ArmCondition.NE) goto B5;
-        // cmp x9, x21
+        // cmp x9, x0
         if (ArmCondition.EQ) goto B5;
         if (x8 == 0) goto B30;
         if (x8 == 0) goto B30;
@@ -130,7 +130,6 @@ class FarAvatarPenlightMixerBehaviour
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B20;
         if (x20 == 0) goto B30;
-        // cmp w22, #0
         Core.VirtualLive.FarAvatarGroup.SetPenlightVisible(/* … */);
 
     B20:

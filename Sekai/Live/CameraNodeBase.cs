@@ -100,28 +100,28 @@ class CameraNodeBase
     B2:
         if (x21 == 0) goto B14;
         CallIndirect(x9);
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
         CallIndirect(x9);
 
-    B5:
+    B16:
         UnresolvedCall();
         CallConstructor<Live.Model.MusicVideoCameraModel>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B10;
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        if (x0 == 0) goto B14;
-        Live.Model.MusicVideoModel.RegisterMainCameraModel(/* … */);
-        return;
-
-    B10:
-        if (w8 != 0) goto B12;
+        if ((w9 & (1UL << 0)) == 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
         if (x0 == 0) goto B14;
         Live.Model.MusicVideoModel.RegisterCutInCameraModel(/* … */);
+        return;
+
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        if (x0 == 0) goto B14;
+        Live.Model.MusicVideoModel.RegisterMainCameraModel(/* … */);
         return;
 
     B14:
@@ -137,7 +137,8 @@ class CameraNodeBase
         _ = Rendering.Utility.System.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         Core.LiveMonitorManager.IsRequestSubCameraRendering(/* … */);
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if ((w0 & (1UL << 0)) == 0) goto B7;
         TailCall(Sekai.Live.CameraNodeBase.UpdateSubCameraActive);
 
@@ -147,7 +148,6 @@ class CameraNodeBase
     B7:
         _ = Rendering.Utility.System.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
-        // cmp w8, #0
         TailCall(Sekai.Live.CameraNodeBase.UpdateSubCameraActive);
 
     B9:
@@ -156,8 +156,8 @@ class CameraNodeBase
 
     protected virtual void SetupMainCameraObject(RuntimeMusicVideoData runtimeMvData, MusicVideoData mvData, int rendererType)
     {
-        // Generated implementations: 1, 148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B119;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -177,39 +177,38 @@ class CameraNodeBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B96;
-        if (w8 == 0) goto B5;
-        goto B6;
+    B119:
+        if (x20 == 0) goto B96;
+        if ((w8 & (1UL << 0)) == 0) goto B121;
+        goto B122;
 
-    B5:
-        // cmp w8, #0
+    B121:
 
-    B6:
+    B122:
         Core.Setup3DUtility.SetupCameraUtility.SetupMainCameraObject(/* … */);
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B123;
         Core.Setup3DUtility.CameraFactory.SetupMeshFlarePara(/* … */);
         UnresolvedCall();
 
-    B8:
-        if (w8 == 0) goto B14;
+    B123:
+        if ((w8 & (1UL << 0)) == 0) goto B127;
         Core.Setup3DUtility.CameraFactory.SetupCameraDecoration(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B14;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B127;
+        if (w8 != 0) goto B126;
         UnresolvedCall();
 
-    B12:
+    B126:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B128;
 
     B13:
         goto B18;
 
-    B14:
-        if (w8 == 0) goto B13;
+    B127:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
-    B15:
+    B128:
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
@@ -220,7 +219,7 @@ class CameraNodeBase
         CallIndirect(x9);
         if (x0 == 0) goto B96;
         _ = UnityEngine.Object.name;
-        if (x23 == 0) goto B96;
+        if (x20 == 0) goto B96;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (w8 != 0) goto B28;
         goto B27;
@@ -233,7 +232,7 @@ class CameraNodeBase
     B24:
         if (x0 == 0) goto B96;
         System.Collections.ObjectModel.ReadOnlyCollection<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x24 == 0) goto B96;
+        if (x21 == 0) goto B96;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (w8 != 0) goto B28;
 
@@ -243,29 +242,29 @@ class CameraNodeBase
     B28:
         if (x0 == 0) goto B96;
         _ = System.Collections.ObjectModel.ReadOnlyCollection<__Il2CppFullySharedGenericType>.Count;
-        // cmp w23, w0
+        // cmp w20, w0
         if (ArmCondition.LT) goto B22;
-        if (w22 == 0) goto B33;
+        if ((w27 & (1UL << 0)) != 0) goto B134;
         CallIndirect(x9);
         if (x0 == 0) goto B96;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
-    B33:
-        if (w21 == 0) goto B82;
+    B134:
+        if ((w23 & (1UL << 0)) != 0) goto B150;
         CallIndirect(x9);
         if (x0 == 0) goto B96;
         _ = UnityEngine.Object.name;
-        if (x23 == 0) goto B96;
+        if (x20 == 0) goto B96;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (x0 == 0) goto B96;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B40;
-        if (x24 != 0) goto B44;
+        if (w8 == 0) goto B138;
+        if (x21 != 0) goto B44;
         goto B41;
 
-    B40:
+    B138:
         UnresolvedCall();
-        if (x24 != 0) goto B44;
+        if (x21 != 0) goto B44;
 
     B41:
         if (w9 != 0) goto B43;
@@ -279,24 +278,24 @@ class CameraNodeBase
     B44:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B96;
-        if (x9 == 0) goto B49;
+        if (x9 == 0) goto B140;
 
     B47:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B50;
         if (ArmCondition.NE) goto B47;
 
-    B49:
+    B140:
         UnresolvedCall();
-        goto B51;
+        goto B141;
 
     B50:
 
-    B51:
-        CallIndirect(x8);
+    B141:
+        CallIndirect(x9);
 
-    B52:
-        if (x23 == 0) goto B97;
+    B142:
+        if (x20 == 0) goto B97;
         if (x9 == 0) goto B57;
 
     B55:
@@ -312,8 +311,8 @@ class CameraNodeBase
 
     B59:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B71;
-        if (x23 == 0) goto B99;
+        if ((w0 & (1UL << 0)) == 0) goto B146;
+        if (x20 == 0) goto B99;
         if (x9 == 0) goto B65;
 
     B63:
@@ -323,23 +322,23 @@ class CameraNodeBase
 
     B65:
         UnresolvedCall();
-        goto B67;
+        goto B144;
 
     B66:
 
-    B67:
+    B144:
         CallIndirect(x8);
         CallIndirect(x9);
-        if (x23 == 0) goto B100;
+        if (x20 == 0) goto B100;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B98;
         _ = UnityEngine.Object.name;
-        if (x24 == 0) goto B101;
+        if (x21 == 0) goto B101;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        goto B52;
+        goto B142;
 
-    B71:
-        if (x24 == 0) goto B79;
+    B146:
+        if (x21 == 0) goto B147;
 
     B72:
         if (x9 == 0) goto B76;
@@ -358,36 +357,36 @@ class CameraNodeBase
     B78:
         CallIndirect(x8);
 
-    B79:
-        if (x23 != 0) goto B103;
-        // cmp w20, #0xd
-        if (ArmCondition.EQ) goto B82;
-        if (w20 != 0) goto B95;
+    B147:
+        if (x20 != 0) goto B103;
+        // cmp w22, #0xd
+        if (ArmCondition.EQ) goto B150;
+        if (w22 != 0) goto B95;
 
-    B82:
-        if (w8 != 0) goto B84;
+    B150:
+        if (w8 != 0) goto B151;
         UnresolvedCall();
 
-    B84:
+    B151:
         CP.GameObjectUtility.ChangeLayer(/* … */);
-        if (w22 == 0) goto B89;
+        if ((w27 & (1UL << 0)) != 0) goto B155;
         if (x0 == 0) goto B96;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B88;
+        if (w9 != 0) goto B154;
         UnresolvedCall();
 
-    B88:
+    B154:
         CP.GameObjectUtility.ChangeLayer(/* … */);
 
-    B89:
-        if (w21 == 0) goto B93;
+    B155:
+        if ((w23 & (1UL << 0)) != 0) goto B156;
         if (w8 != 0) goto B92;
         UnresolvedCall();
 
     B92:
         CP.GameObjectUtility.ChangeLayer(/* … */);
 
-    B93:
+    B156:
         if (x0 == 0) goto B96;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -423,30 +422,26 @@ class CameraNodeBase
 
     B103:
         UnresolvedCall();
-        goto B111;
-        goto B111;
-        goto B113;
-        goto B113;
-        goto B111;
-        goto B113;
-        goto B113;
-        goto B111;
-
-    B111:
         goto B114;
-        goto B113;
-
-    B113:
+        goto B114;
+        goto B114;
+        goto B114;
+        goto B114;
+        goto B114;
+        goto B114;
+        goto B114;
+        goto B114;
+        goto B114;
 
     B114:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B118;
+        if (ArmCondition.NE) goto B159;
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 != 0) goto B72;
-        goto B79;
+        if (x21 != 0) goto B72;
+        goto B147;
 
-    B118:
+    B159:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -454,25 +449,25 @@ class CameraNodeBase
 
     protected virtual void SetupSubCameraObject()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         Core.Setup3DUtility.SetupCameraUtility.SetupSubCameraObject(/* … */);
         CallIndirect(x9);
         if (x0 == 0) goto B9;
         _ = UnityEngine.Object.name;
-        if (x21 == 0) goto B9;
+        if (x20 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (x0 == 0) goto B9;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         CP.GameObjectUtility.ChangeLayer(/* … */);
         if (x0 == 0) goto B9;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -508,10 +503,10 @@ class CameraNodeBase
         Core.MeshFlareParaController.Unload(/* … */);
         if (x0 == 0) goto B13;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         UnityEngine.Rendering.CoreUtils.Destroy(/* … */);
         TailCall(Unresolved);
 

@@ -5,24 +5,24 @@ class ContentHierarchyElementView
 {
     public ContentHierarchyElementView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void ActivatePreviewText()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -68,13 +68,13 @@ class ContentHierarchyElementView
         _ = CustomProfile.SwitchButton.OnSelected;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x0 == 0) goto B7;
         _ = CustomProfile.SwitchButton.OnSelected;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         TailCall(UnityEngine.Events.UnityEvent.AddListener);
 
     B7:
@@ -83,7 +83,7 @@ class ContentHierarchyElementView
 
     public UniTaskVoid Refresh(string contentName, bool visible, bool isLock)
     {
-        // Async MoveNext: 1096 bytes, 72 blocks, 29 conditional branches.
+        // Async MoveNext: 1040 bytes, 69 blocks, 26 conditional branches.
         // Async call: CP.TextUtility.ConvertBreakLineToSpace x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.CustomProfile.SwitchButton.Refresh x2
@@ -91,11 +91,11 @@ class ContentHierarchyElementView
         // Async call: Sekai.UI.UIPartsMarquee.Init x1
         // Async call: Sekai.UI.UIPartsMarquee.set_EnableMarquee x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1052 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -138,19 +138,19 @@ class ContentHierarchyElementView
 
     public void SetActiveLoadPreviewIcon(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetLockStatus(bool isLock)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.SwitchButton.Refresh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -167,7 +167,7 @@ class ContentHierarchyElementView
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
         if (x0 == 0) goto B22;
         _ = UnityEngine.RectTransform.rect;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -178,27 +178,27 @@ class ContentHierarchyElementView
         UnityEngine.Transform.set_parent(/* … */);
         if (x0 == 0) goto B22;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B12:
-        if (x20 == 0) goto B22;
+    B26:
+        if (x0 == 0) goto B22;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x0 == 0) goto B22;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B16:
-        if (x20 == 0) goto B22;
+    B30:
+        if (x0 == 0) goto B22;
         UnityEngine.Transform.set_rotation(/* … */);
         if (x0 == 0) goto B22;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
 
-    B20:
-        if (x19 == 0) goto B22;
+    B34:
+        if (x0 == 0) goto B22;
         // fcmp s1, s2
         TailCall(UnityEngine.Transform.set_localScale);
 
@@ -208,18 +208,18 @@ class ContentHierarchyElementView
 
     public UniTaskVoid SetText(string text)
     {
-        // Async MoveNext: 1240 bytes, 79 blocks, 32 conditional branches.
+        // Async MoveNext: 1184 bytes, 76 blocks, 29 conditional branches.
         // Async call: CP.TextUtility.ConvertBreakLineToSpace x2
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.UI.CustomTextMesh.SetText x1
         // Async call: Sekai.UI.UIPartsMarquee.Init x1
         // Async call: Sekai.UI.UIPartsMarquee.set_EnableMarquee x1
         // Async call: Sekai.WordingManager.GetFormat x1
-        // Generated implementations: 2, 1252 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1196 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -229,10 +229,10 @@ class ContentHierarchyElementView
 
     public void SetVisibleStatus(bool visible)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.SwitchButton.Refresh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -253,10 +253,10 @@ class ContentHierarchyElementView
 
     public bool get_Lock()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.SwitchButton.get_IsShowEnableImage);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -272,10 +272,10 @@ class ContentHierarchyElementView
 
     public bool get_Visible()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.SwitchButton.get_IsShowEnableImage);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

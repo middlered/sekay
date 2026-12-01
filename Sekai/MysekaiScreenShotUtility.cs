@@ -23,13 +23,13 @@ class MysekaiScreenShotUtility
         if (ArmCondition.NE) goto B10;
         TailCall(Sekai.MysekaiScreenShotUtility.TakeMysekaiScreenShotAsync);
 
-    B6:
-        TailCall(Sekai.ScreenShotUtility.ShowPermissionDeniedDialog);
-
     B7:
         if (w8 == 0) goto B18;
         if (x19 != 0) goto B22;
         goto B19;
+
+    B6:
+        TailCall(Sekai.ScreenShotUtility.ShowPermissionDeniedDialog);
 
     B10:
         if (x8 == 0) goto B23;

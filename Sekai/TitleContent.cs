@@ -10,7 +10,7 @@ class TitleContent
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,12 +24,12 @@ class TitleContent
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B15;
+    B53:
+        if (x0 == 0) goto B57;
 
     B4:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B11;
+        if (ArmCondition.GE) goto B56;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
@@ -38,35 +38,35 @@ class TitleContent
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B20;
         CallIndirect(x9);
-        if (x22 != 0) goto B4;
+        if (x0 != 0) goto B4;
         goto B20;
 
-    B11:
+    B56:
         UnresolvedCall();
         if (w0 == 0) goto B14;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B15;
+        if (ArmCondition.LT) goto B57;
         System.Array.Clear(/* … */);
-        goto B15;
+        goto B57;
 
     B14:
 
-    B15:
+    B57:
         UnresolvedCall();
-        if (x21 == 0) goto B24;
+        if (x0 == 0) goto B24;
 
-    B17:
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B21;
+    B58:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B61;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B20;
         Live2D.Live2DModelLoader.Destroy(/* … */);
-        if (x21 != 0) goto B17;
+        if (x0 != 0) goto B58;
 
     B20:
         UnresolvedCall();
 
-    B21:
+    B61:
         UnresolvedCall();
         if (w0 == 0) goto B26;
         // cmp w2, #1
@@ -92,12 +92,12 @@ class TitleContent
     B29:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B39;
-        if ((w9 & (1UL << 0)) != 0) goto B33;
+        if ((w9 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B34;
         goto B35;
 
-    B33:
+    B62:
         if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B34:
@@ -169,12 +169,12 @@ class TitleContent
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -259,47 +259,47 @@ class TitleContent
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B35;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B83;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B84;
 
-    B10:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+    B83:
+        if ((w9 & (1UL << 0)) != 0) goto B84;
 
     B11:
         UnresolvedCall();
 
-    B12:
+    B84:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B86;
         UnresolvedCall();
 
-    B14:
-        if (x28 == 0) goto B41;
+    B86:
+        if (x27 == 0) goto B41;
         if (x0 == 0) goto B42;
         Live2D.Live2DManager.GetModelLoader(/* … */);
         if (w8 == 0) goto B20;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B22;
-        if (x23 == 0) goto B49;
+        if (ArmCondition.NE) goto B87;
+        if (x23 == 0) goto B50;
         Live2D.Live2DModelLoader.LoadAssetBundle(/* … */);
-        goto B22;
+        goto B87;
 
     B20:
-        if (x23 == 0) goto B50;
+        if (x23 == 0) goto B49;
         Live2D.Live2DModelLoader.LoadResource(/* … */);
 
-    B22:
-        if (w8 != 0) goto B24;
+    B87:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
     B24:
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B40;
         Live2D.Live2DManager.InstantiateModel<object>(/* … */);
         if (x1 == 0) goto B43;
-        if (x0 == 0) goto B40;
+        if (x0 == 0) goto B39;
         Live2D.Live2DModelView<object>.BindModel(/* … */);
         if (x8 == 0) goto B38;
         if (x0 == 0) goto B37;
@@ -379,43 +379,43 @@ class TitleContent
 
     B52:
         UnresolvedCall();
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
+        goto B90;
 
-    B78:
+    B90:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B81;
+        if (ArmCondition.NE) goto B93;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B36;
         UnresolvedCall();
 
-    B81:
+    B93:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -423,18 +423,18 @@ class TitleContent
 
     private UniTask LoadMovie()
     {
-        // Async MoveNext: 2564 bytes, 168 blocks, 72 conditional branches.
+        // Async MoveNext: 2476 bytes, 162 blocks, 66 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 2624 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2536 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -444,16 +444,16 @@ class TitleContent
 
     private UniTask OnFinishMovie(TitleContent.MovieElement element)
     {
-        // Async MoveNext: 1488 bytes, 99 blocks, 39 conditional branches.
+        // Async MoveNext: 1460 bytes, 97 blocks, 37 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: System.Action..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 3, 1708 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1664 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -464,7 +464,7 @@ class TitleContent
 
     private UniTask PlayMovie()
     {
-        // Async MoveNext: 1192 bytes, 68 blocks, 25 conditional branches.
+        // Async MoveNext: 1180 bytes, 68 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: System.Action..ctor x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
@@ -472,11 +472,11 @@ class TitleContent
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.UI.RawImage.set_texture x1
-        // Generated implementations: 3, 1412 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1384 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -486,16 +486,16 @@ class TitleContent
 
     public UniTask Setup()
     {
-        // Async MoveNext: 1504 bytes, 83 blocks, 34 conditional branches.
+        // Async MoveNext: 1448 bytes, 80 blocks, 31 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.TitleContent.LoadLive2D x1
         // Async call: Sekai.TitleContent.SetupBackground x1
-        // Generated implementations: 2, 1516 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1460 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

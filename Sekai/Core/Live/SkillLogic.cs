@@ -58,29 +58,21 @@ class SkillLogic
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
         if (x22 == 0) goto B29;
         if (x8 == 0) goto B28;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B30;
 
     B7:
         if (x19 != 0) goto B24;
         goto B28;
 
-    B9:
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
+    B30:
+        if (w8 == 0) goto B33;
+        if (x1 == 0) goto B12;
 
-    B11:
-        if (x24 != 0) goto B15;
-        if (w9 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B15:
+    B32:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B22;
+
+    B16:
         if (x9 == 0) goto B28;
         // cmp w8, #1
         if (ArmCondition.LT) goto B7;
@@ -89,6 +81,21 @@ class SkillLogic
         if (x10 == 0) goto B28;
         if (ArmCondition.NE) goto B19;
         goto B23;
+
+    B33:
+        UnresolvedCall();
+        if (x1 != 0) goto B32;
+
+    B12:
+        if (w9 != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 != 0) goto B16;
 
     B22:
 

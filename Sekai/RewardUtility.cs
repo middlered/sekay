@@ -50,7 +50,7 @@ class RewardUtility
         // cmp w0, w8
         if (ArmCondition.EQ) goto B31;
         // cmp w0, w8
-        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.EQ) goto B58;
         // cmp w0, w26
         if (ArmCondition.NE) goto B47;
         System.String.op_Equality(/* … */);
@@ -95,6 +95,11 @@ class RewardUtility
         if ((w0 & (1UL << 0)) != 0) goto B5;
         goto B47;
 
+    B58:
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        goto B47;
+
     B31:
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B47;
@@ -104,11 +109,6 @@ class RewardUtility
     B34:
         WordingManager.Get(/* … */);
         goto B6;
-
-    B35:
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
-        goto B47;
 
     B37:
         System.String.op_Equality(/* … */);

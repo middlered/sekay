@@ -20,26 +20,14 @@ class DepthOfFieldController
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B7;
-        if (x8 == 0) goto B7;
-        if (w9 == 0) goto B10;
-        // cmp w8, #1
-        if (ArmCondition.GE) goto B11;
-        goto B21;
-
-    B7:
-        if (w8 != 0) goto B9;
+        if (x19 == 0) goto B31;
+        if (x8 == 0) goto B31;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B9:
-        goto B24;
-
-    B10:
-        UnresolvedCall();
+    B30:
         // cmp w8, #1
-        if (ArmCondition.LT) goto B21;
-
-    B11:
+        if (ArmCondition.LT) goto B33;
         goto B13;
 
     B12:
@@ -62,12 +50,19 @@ class DepthOfFieldController
         _ = UnityEngine.Transform.position;
         goto B12;
 
+    B31:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        goto B24;
+
     B19:
-        if (w23 == 0) goto B21;
+        if (w23 == 0) goto B33;
         goto B25;
 
-    B21:
-        if (w8 != 0) goto B23;
+    B33:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
     B23:
@@ -83,11 +78,12 @@ class DepthOfFieldController
 
     public void OnUpdate(float deltaTime, FieldCamera fieldCamera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
@@ -141,14 +137,14 @@ class DepthOfFieldController
 
     public void Setup(EnvironmentPostProcessingView view)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B9:
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         return;
 
-    B4:
+    B10:
         UnresolvedCall();
         if (w8 != 0) goto B6;
         UnresolvedCall();
@@ -246,8 +242,8 @@ class DepthOfFieldController
         Mysekai.EnvironmentPostProcessingView.GetOrAddComponent<object>(/* … */);
         if (w0 == 0) goto B18;
         if (x8 == 0) goto B21;
-        if (w8 == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
 
     B7:
         if (w8 == 0) goto B12;
@@ -256,9 +252,9 @@ class DepthOfFieldController
         if (x19 != 0) goto B13;
         goto B21;
 
-    B10:
+    B23:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
 
     B11:
         UnresolvedCall();
@@ -271,7 +267,7 @@ class DepthOfFieldController
     B13:
         UnityEngine.Rendering.VolumeParameter<__Il2CppFullySharedGenericType>.Override(/* … */);
         if (x8 == 0) goto B21;
-        if (w8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
         if (w8 == 0) goto B20;
 
     B16:

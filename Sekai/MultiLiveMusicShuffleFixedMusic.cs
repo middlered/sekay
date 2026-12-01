@@ -44,8 +44,8 @@ class MultiLiveMusicShuffleFixedMusic
 
     B11:
         MusicUtility.GetJacketResourceInfo(/* … */);
-        if (w8 == 0) goto B24;
-        if (w8 == 0) goto B25;
+        if (w8 == 0) goto B32;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
 
     B13:
         if (w8 == 0) goto B26;
@@ -74,9 +74,9 @@ class MultiLiveMusicShuffleFixedMusic
     B23:
         return;
 
-    B24:
+    B32:
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
     B25:
         UnresolvedCall();

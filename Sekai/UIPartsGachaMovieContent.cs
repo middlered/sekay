@@ -20,10 +20,10 @@ class UIPartsGachaMovieContent
     B3:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
@@ -65,7 +65,8 @@ class UIPartsGachaMovieContent
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B6:
@@ -178,10 +179,10 @@ class UIPartsGachaMovieContent
         if (x8 == 0) goto B24;
         // cmp w8, #1
         if (ArmCondition.HI) goto B23;
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B22:
+    B25:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -196,12 +197,12 @@ class UIPartsGachaMovieContent
 
     public UniTask Load()
     {
-        // Async MoveNext: 1008 bytes, 63 blocks, 28 conditional branches.
-        // Generated implementations: 2, 1020 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 964 bytes, 60 blocks, 25 conditional branches.
+        // Generated implementations: 2, 976 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -234,18 +235,18 @@ class UIPartsGachaMovieContent
 
     public UniTask Play()
     {
-        // Async MoveNext: 4168 bytes, 272 blocks, 118 conditional branches.
+        // Async MoveNext: 4000 bytes, 263 blocks, 110 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.UIMovieTextureBase.IsMoviePreloaded x1
         // Async call: Sekai.UIPartsGachaMovieContent.FadeMovie x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: UnityEngine.UI.RawImage.set_texture x1
-        // Generated implementations: 4, 4260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 4084 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -255,13 +256,13 @@ class UIPartsGachaMovieContent
 
     public UniTask Stop()
     {
-        // Async MoveNext: 1672 bytes, 111 blocks, 49 conditional branches.
+        // Async MoveNext: 1616 bytes, 107 blocks, 45 conditional branches.
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1684 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1628 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

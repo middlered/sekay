@@ -5,16 +5,16 @@ class PurchaseManager
 {
     public PurchaseManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(CP.SingletonMonoBehaviour<object>..ctor);
     }
 
     public UniTask<Purchaser.BuyProductResult> BuyProduct(ShopBaseItemData.Setting setting)
     {
-        // Async MoveNext: 3520 bytes, 201 blocks, 73 conditional branches.
+        // Async MoveNext: 3524 bytes, 204 blocks, 77 conditional branches.
         // Async call: AdjustManager.TrackPurchase x1
         // Async call: CP.LogUtility.WriteLog x6
         // Async call: CP.Purchase.Purchaser.BuyProduct x1
@@ -28,17 +28,17 @@ class PurchaseManager
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove x1
         // Async call: System.Int32.ToString x1
         // Async call: System.String.Concat x4
-        // Generated implementations: 2, 3612 bytes total.
+        // Generated implementations: 2, 3616 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -50,7 +50,7 @@ class PurchaseManager
 
     private void CreatePenaltyDialog(string message, BillingPenaltyCode code, bool isAction)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -66,14 +66,14 @@ class PurchaseManager
         CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B8;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x22 == 0) goto B8;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.Common1ButtonDialog.SetMessageBodyText);
@@ -93,10 +93,10 @@ class PurchaseManager
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -107,7 +107,7 @@ class PurchaseManager
 
     private IEnumerator DelayInitialize()
     {
-        // Generated implementations: 6, 228 bytes total.
+        // Generated implementations: 6, 236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -177,15 +177,15 @@ class PurchaseManager
         UnresolvedCall();
 
     B9:
-        if (x8 == 0) goto B11;
-        if (x19 != 0) goto B12;
+        if (x8 == 0) goto B16;
+        if (x0 != 0) goto B17;
 
-    B11:
+    B16:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x19 == 0) goto B14;
 
-    B12:
+    B17:
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         // cmp w0, #0
         return Result();
@@ -203,10 +203,10 @@ class PurchaseManager
         // Async call: CP.Purchase.ReceiptParser.ParseAppleReceipt x1
         // Async call: Sekai.Service.BillingDataService.InfoBilling x1
         // Generated implementations: 2, 864 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -222,7 +222,7 @@ class PurchaseManager
 
     public UniTask Initialize()
     {
-        // Async MoveNext: 2128 bytes, 122 blocks, 56 conditional branches.
+        // Async MoveNext: 2028 bytes, 119 blocks, 49 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.Purchase.Purchaser..ctor x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
@@ -230,11 +230,11 @@ class PurchaseManager
         // Async call: Sekai.Purchase.PurchaseManager.InitializeIos x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2732 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2632 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -244,7 +244,7 @@ class PurchaseManager
 
     private void InitializeIos(List<string> productIds)
     {
-        // Generated implementations: 1, 80 bytes total.
+        // Generated implementations: 1, 76 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -254,7 +254,7 @@ class PurchaseManager
         CP.Purchase.Purchaser.InitializeIos(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B5;
+        if (x21 == 0) goto B5;
         TailCall(System.Threading.Tasks.Task.ContinueWith);
 
     B5:
@@ -297,14 +297,14 @@ class PurchaseManager
 
     private UniTask OnAgeRegistCallBack()
     {
-        // Async MoveNext: 1356 bytes, 89 blocks, 37 conditional branches.
+        // Async MoveNext: 1308 bytes, 86 blocks, 34 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Service.UserDataService.UpdateAge x1
-        // Generated implementations: 2, 1368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1320 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -321,11 +321,11 @@ class PurchaseManager
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.Service.UserDataService.CheckAge x1
         // Async call: System.Action..ctor x2
-        // Generated implementations: 4, 1496 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1492 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -341,10 +341,10 @@ class PurchaseManager
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
         // Generated implementations: 2, 472 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -442,26 +442,13 @@ class PurchaseManager
 
     B2:
         // cmp w21, #2
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B36;
         // cmp w21, #1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B6;
         if (w21 != 0) goto B19;
         return;
 
     B6:
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        WordingManager.Get(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B35;
-        if (x8 == 0) goto B35;
-        Extensions.DateTimeExtenstions.ToDisplayString(/* … */);
-        System.String.Format(/* … */);
-        TailCall(Sekai.Purchase.PurchaseManager.CreatePenaltyDialog);
-
-    B11:
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -480,6 +467,19 @@ class PurchaseManager
         UnresolvedCall();
 
     B18:
+        System.String.Format(/* … */);
+        TailCall(Sekai.Purchase.PurchaseManager.CreatePenaltyDialog);
+
+    B36:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        WordingManager.Get(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B35;
+        if (x8 == 0) goto B35;
+        Extensions.DateTimeExtenstions.ToDisplayString(/* … */);
         System.String.Format(/* … */);
         TailCall(Sekai.Purchase.PurchaseManager.CreatePenaltyDialog);
 
@@ -537,22 +537,22 @@ class PurchaseManager
 
     private UniTask<string> PurchaseReceipt(string iapReceipt, ShopBaseItemData.Setting setting)
     {
-        // Async MoveNext: 1256 bytes, 58 blocks, 21 conditional branches.
+        // Async MoveNext: 1252 bytes, 58 blocks, 21 conditional branches.
         // Async call: CP.LogUtility.WriteLogFile x2
         // Async call: CP.Purchase.ReceiptParser.ParseAppleReceipt x1
         // Async call: Sekai.Service.BillingDataService.Billing x1
         // Async call: System.String.Concat x2
-        // Generated implementations: 2, 1348 bytes total.
+        // Generated implementations: 2, 1344 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -592,9 +592,10 @@ class PurchaseManager
 
     public UniTask ReReflectProduct()
     {
-        // Async MoveNext: 4092 bytes, 218 blocks, 91 conditional branches.
+        // Async MoveNext: 3768 bytes, 208 blocks, 83 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: Sekai.CrystalShop.Data.ReReflectItemData..ctor x1
+        // Async call: Sekai.Purchase.PurchaseManager.PurchaseReceipt x1
         // Async call: Sekai.Purchase.PurchaseManager.ReReflectProductFinish x2
         // Async call: Sekai.Service.ServiceException..ctor x1
         // Async call: System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose x1
@@ -605,11 +606,11 @@ class PurchaseManager
         // Async call: System.Enum.ToString x3
         // Async call: System.Int32.ToString x1
         // Async call: System.String.Concat x3
-        // Generated implementations: 2, 4104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3780 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -633,10 +634,10 @@ class PurchaseManager
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove x1
         // Generated implementations: 2, 2448 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -648,7 +649,7 @@ class PurchaseManager
 
     public UniTask Refund()
     {
-        // Async MoveNext: 1516 bytes, 78 blocks, 28 conditional branches.
+        // Async MoveNext: 1508 bytes, 78 blocks, 27 conditional branches.
         // Async call: Sekai.Common1ButtonDialog.SetMessageBodyText x1
         // Async call: Sekai.Purchase.PurchaseManager.PenaltyDialog x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
@@ -656,11 +657,11 @@ class PurchaseManager
         // Async call: Sekai.Service.BillingDataService.Refund x1
         // Async call: Sekai.WordingManager.Get x2
         // Async call: System.String.Format x2
-        // Generated implementations: 2, 1528 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1520 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -769,16 +770,16 @@ class PurchaseManager
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B7;
+        if (x21 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -818,26 +819,26 @@ class PurchaseManager
 
     public void ShowDialog(Action<bool> onCheck)
     {
-        // Generated implementations: 2, 236 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 232 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x22 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B7;
@@ -866,6 +867,17 @@ class PurchaseManager
         if (x23 == 0) goto B13;
         UnresolvedCall();
         if (w21 == 0) goto B8;
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x22 == 0) goto B13;
+        goto B12;
+
+    B8:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -874,17 +886,6 @@ class PurchaseManager
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x21 == 0) goto B13;
-        goto B12;
-
-    B8:
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        _ = ScreenManager.Instance;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B13;
 
     B12:
         ScreenManager.Show1ButtonDialog<object>(/* … */);
@@ -915,16 +916,16 @@ class PurchaseManager
         if (x21 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B7;
+        if (x22 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -1028,14 +1029,14 @@ class PurchaseManager
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B11;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B11;
+        if (x22 == 0) goto B11;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
@@ -1126,9 +1127,30 @@ class PurchaseManager
 
     B2:
         if (x20 == 0) goto B48;
+        // cmp w8, #5
+        if (ArmCondition.GT) goto B62;
+        // cmp w8, #3
+        if (ArmCondition.LO) goto B5;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B22;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B12;
+        if (x8 == 0) goto B48;
+        if (x8 == 0) goto B48;
+        if (w8 != 0) goto B36;
+        goto B35;
+
+    B62:
+        // cmp w8, #7
+        if (ArmCondition.LE) goto B66;
+        // cmp w8, #8
+        if (ArmCondition.EQ) goto B30;
+        // cmp w8, #9
+        if (ArmCondition.EQ) goto B22;
         // cmp w8, #0xa
-        if (ArmCondition.HI) goto B12;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B12;
+
+    B5:
         if (w8 != 0) goto B50;
         UnresolvedCall();
 
@@ -1139,43 +1161,28 @@ class PurchaseManager
     B51:
         if (w8 != 0) goto B38;
         goto B37;
+
+    B66:
+        // cmp w8, #6
+        if (ArmCondition.EQ) goto B26;
+        // cmp w8, #7
+        if (ArmCondition.NE) goto B12;
+
+    B22:
         if (x8 == 0) goto B48;
         if (x8 == 0) goto B48;
         if (w8 != 0) goto B36;
         goto B35;
 
-    B12:
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x8 == 0) goto B42;
-        if ((w8 & (1UL << 0)) == 0) goto B43;
-
-    B14:
-        if (w8 == 0) goto B44;
-
-    B15:
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-
-    B16:
-        UnresolvedCall();
-
-    B17:
-        if (w8 != 0) goto B53;
-        UnresolvedCall();
-
-    B53:
-        CP.LogUtility.LogError(/* … */);
-        goto B51;
-        if (x8 == 0) goto B48;
-        if (x8 == 0) goto B48;
-        if (w8 != 0) goto B36;
-        goto B35;
+    B26:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B48;
         _ = UserDataManager.UserColorfulPassV2;
         if (x0 == 0) goto B48;
         if (w8 != 0) goto B36;
         goto B35;
+
+    B30:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B48;
         UserDataManager.GetUserMysekaiColorfulPass(/* … */);
@@ -1211,6 +1218,29 @@ class PurchaseManager
         SoundManager.PlaySEOneShot(/* … */);
         return;
 
+    B12:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B43;
+
+    B14:
+        if (w8 == 0) goto B44;
+
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B68:
+        UnresolvedCall();
+
+    B17:
+        if (w8 != 0) goto B53;
+        UnresolvedCall();
+
+    B53:
+        CP.LogUtility.LogError(/* … */);
+        goto B51;
+
     B42:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B14;
@@ -1221,7 +1251,7 @@ class PurchaseManager
 
     B44:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B68;
         goto B17;
 
     B46:
@@ -1268,8 +1298,8 @@ class PurchaseManager
         if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
-        if (x8 != 0) goto B6;
-        goto B7;
+        if (x8 != 0) goto B76;
+        goto B77;
 
     B4:
         UnresolvedCall();
@@ -1290,41 +1320,41 @@ class PurchaseManager
     B5:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B77;
 
-    B6:
-        if (x20 != 0) goto B8;
+    B76:
+        if (x0 != 0) goto B78;
 
-    B7:
+    B77:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B63;
 
-    B8:
+    B78:
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         if (w0 == 0) goto B57;
 
-    B9:
+    B79:
         UnresolvedCall();
         CallConstructor<UserDeferredSyncAPIRequest>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B63;
+        if (x27 == 0) goto B63;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
     B12:
-        if (x8 == 0) goto B14;
-        if (x22 != 0) goto B15;
+        if (x8 == 0) goto B81;
+        if (x0 != 0) goto B82;
 
-    B14:
+    B81:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B63;
 
-    B15:
+    B82:
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         // cmp w0, #1
         if (ArmCondition.LT) goto B54;
@@ -1333,15 +1363,15 @@ class PurchaseManager
         UnresolvedCall();
 
     B18:
-        if (x8 == 0) goto B20;
-        if (x22 != 0) goto B21;
+        if (x8 == 0) goto B84;
+        if (x0 != 0) goto B85;
 
-    B20:
+    B84:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B63;
 
-    B21:
+    B85:
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B63;
         System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -1349,12 +1379,12 @@ class PurchaseManager
     B23:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B52;
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B86;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B27:
+    B86:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -1446,7 +1476,7 @@ class PurchaseManager
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B63;
         if (x8 == 0) goto B63;
-        if (x8 != 0) goto B9;
+        if (x8 != 0) goto B79;
         goto B56;
 
     B63:
@@ -1462,11 +1492,11 @@ class PurchaseManager
     B66:
         goto B69;
         goto B71;
-        goto B71;
 
     B69:
         UnresolvedCall();
         goto B72;
+        goto B71;
         goto B71;
 
     B71:
@@ -1486,10 +1516,10 @@ class PurchaseManager
 
     public bool get_CanMakePayments()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.Purchase.Purchaser.get_CanMakePayments);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1500,10 +1530,10 @@ class PurchaseManager
 
     public bool get_IsInitializeTimeOut()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1534,10 +1564,10 @@ class PurchaseManager
 
     public bool get_IsStoreProductExists()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.Purchase.Purchaser.get_IsStoreProductExists);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

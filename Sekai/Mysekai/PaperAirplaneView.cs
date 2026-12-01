@@ -29,10 +29,10 @@ class PaperAirplaneView
         // Async call: UnityEngine.Transform.set_localRotation x1
         // Async call: UnityEngine.Transform.set_position x1
         // Generated implementations: 2, 1824 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -67,10 +67,10 @@ class PaperAirplaneView
 
     private void HideShadow()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.SiteEnvironmentViewManager.SetTreasureShadowIntensity);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -105,10 +105,10 @@ class PaperAirplaneView
 
     public void Setup(MysekaiUniqueID uid)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
@@ -122,17 +122,18 @@ class PaperAirplaneView
 
     private void Update()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         Mysekai.PaperAirplaneView.UpdatePaperAirplaneShadow(/* … */);
         TailCall(Sekai.Mysekai.PaperAirplaneView.RotateToMoveDirection);
 
-    B2:
+    B5:
         return;
     }
 
     private void UpdatePaperAirplaneShadow()
     {
-        if (x0 == 0) goto B4;
+        if (x8 == 0) goto B4;
         Mysekai.SiteEnvironmentViewManager.SetTreasureShadowIntensity(/* … */);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B4;

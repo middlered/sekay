@@ -131,7 +131,7 @@ class CameraFactory
     B12:
         CP.LogUtility.LogError(/* … */);
 
-    B13:
+    B48:
         return Result();
 
     B14:
@@ -216,7 +216,7 @@ class CameraFactory
     B40:
         if (x21 == 0) goto B47;
         Core.MeshFlareParaController.Setup(/* … */);
-        goto B13;
+        goto B48;
 
     B42:
         UnresolvedCall();

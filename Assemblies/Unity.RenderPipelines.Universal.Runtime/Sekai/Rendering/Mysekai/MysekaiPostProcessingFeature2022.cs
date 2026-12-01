@@ -47,7 +47,8 @@ class MysekaiPostProcessingFeature2022
         if (ArmCondition.EQ) goto B13;
         // cmp w8, #2
         if (ArmCondition.NE) goto B16;
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
 
     B13:
         if (x1 == 0) goto B17;
@@ -107,7 +108,8 @@ class MysekaiPostProcessingFeature2022
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if (x21 == 0) goto B23;
         UnityEngine.Rendering.VolumeStack.GetComponent<object>(/* … */);
-        if (w8 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
         if (x0 == 0) goto B23;
         if (x0 == 0) goto B23;
         CallIndirect(x9);
@@ -133,7 +135,8 @@ class MysekaiPostProcessingFeature2022
         if (ArmCondition.EQ) goto B13;
         _ = UnityEngine.Rendering.Universal.CameraData.isPreviewCamera;
         if ((w0 & (1UL << 0)) != 0) goto B13;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -229,10 +232,10 @@ class MysekaiPostProcessingFeature2022
 
     protected override void Dispose(bool disposing)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B2:
+    B21:
         UnityEngine.Rendering.Universal.ScriptableRendererFeature.Dispose(/* … */);
         if (x0 == 0) goto B17;
         Rendering.Mysekai.UberMaterialLibrary.Unload(/* … */);
@@ -278,19 +281,19 @@ class MysekaiPostProcessingFeature2022
 
     private void DisposeMaterials()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Rendering.Mysekai.UberMaterialLibrary.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetupMaterials()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Rendering.Mysekai.UberMaterialLibrary.Load);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -315,15 +318,16 @@ class MysekaiPostProcessingFeature2022
 
     public override void SetupRenderPasses(ScriptableRenderer renderer, in RenderingData renderingData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         UnityEngine.Rendering.Universal.ScriptableRendererFeature.SetupRenderPasses(/* … */);
         UnresolvedCall();
         _ = UnityEngine.Rendering.Universal.CameraData.isPreviewCamera;
         if ((w0 & (1UL << 0)) != 0) goto B7;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 

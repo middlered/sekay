@@ -95,8 +95,8 @@ class TicketExchangeHeaderExtension
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
         MasterDataManager.GetMasterMaterial(/* … */);
-        if (x0 == 0) goto B26;
-        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B32;
         return Result();
 
     B15:
@@ -111,10 +111,10 @@ class TicketExchangeHeaderExtension
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B22:
+    B31:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -130,7 +130,7 @@ class TicketExchangeHeaderExtension
         UnresolvedCall();
         goto B18;
 
-    B26:
+    B32:
         return Result();
 
     B27:
@@ -139,10 +139,10 @@ class TicketExchangeHeaderExtension
 
     private string get_iconName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -10,7 +10,7 @@ class HomeAreaInfo
 
     public void FadeIn()
     {
-        // Generated implementations: 2, 36 bytes total.
+        // Generated implementations: 2, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -51,7 +51,7 @@ class HomeAreaInfo
 
     public void FadeInAndOut()
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -85,7 +85,7 @@ class HomeAreaInfo
 
     public void FadeOut()
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -126,39 +126,37 @@ class HomeAreaInfo
         // fcmp s1, s0
         if (x0 == 0) goto B20;
         _ = TMPro.TMP_Text.transform;
-        if (w8 == 0) goto B5;
-        if (x20 != 0) goto B8;
-        goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        goto B26;
 
-    B5:
-        if (w8 != 0) goto B7;
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B7:
-        if (x20 == 0) goto B20;
+    B25:
 
-    B8:
+    B26:
+        if (x0 == 0) goto B20;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B20;
         _ = TMPro.TMP_Text.transform;
         if (x0 == 0) goto B20;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B20;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B20;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B18;
-        goto B20;
+        goto B31;
 
     B15:
         if (x0 == 0) goto B20;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B20;
+
+    B31:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B20;
-
-    B18:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B20;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -311,11 +309,11 @@ class HomeAreaInfo
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B4:
-        if (x0 == 0) goto B6;
+        if (x0 == 0) goto B31;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B6:
-        if (w8 == 0) goto B19;
+    B31:
+        if ((w8 & (1UL << 0)) == 0) goto B19;
         if (x0 == 0) goto B30;
         _ = UnityEngine.RectTransform.sizeDelta;
         if (x0 == 0) goto B30;
@@ -344,11 +342,11 @@ class HomeAreaInfo
     B19:
         if (x0 == 0) goto B30;
         _ = TMPro.TMP_Text.transform;
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
 
-    B22:
-        if (x20 == 0) goto B30;
+    B34:
+        if (x0 == 0) goto B30;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B30;
         _ = UnityEngine.Component.gameObject;
@@ -356,11 +354,11 @@ class HomeAreaInfo
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B30;
         _ = TMPro.TMP_Text.transform;
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B28:
-        if (x19 == 0) goto B30;
+    B38:
+        if (x0 == 0) goto B30;
         TailCall(UnityEngine.Transform.set_localPosition);
 
     B30:
@@ -379,10 +377,10 @@ class HomeAreaInfo
 
     public void VisibleCover(bool visible)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

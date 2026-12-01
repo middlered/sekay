@@ -42,13 +42,13 @@ class FadeCharacterBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         UnityEngine.Playables.PlayableExtensions.GetGraph<__Il2CppFullySharedGenericStructType>(/* … */);
         UnityEngine.Playables.PlayableGraph.GetRootPlayable(/* … */);

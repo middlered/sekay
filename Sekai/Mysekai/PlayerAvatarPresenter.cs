@@ -5,15 +5,15 @@ class PlayerAvatarPresenter
 {
     public PlayerAvatarPresenter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -25,8 +25,11 @@ class PlayerAvatarPresenter
 
     public void ChangeAnimation(MasterAvatarMotion motion)
     {
+        if (x20 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.PlayAnimation);
+        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Avatar.AvatarBase.ChangeMotion);
 
     B2:
         UnresolvedCall();
@@ -34,8 +37,11 @@ class PlayerAvatarPresenter
 
     public void ChangeAnimation(MasterAvatarMotion motion, float fadeTime = 0.25)
     {
+        if (x20 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.PlayAnimation);
+        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Avatar.AvatarBase.ChangeMotion);
 
     B2:
         UnresolvedCall();
@@ -43,8 +49,11 @@ class PlayerAvatarPresenter
 
     public void ChangeAnimation(string animationName, float fadeTime = 0.25, float animationSpeed = 1)
     {
+        if (x20 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.PlayAnimation);
+        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Avatar.AvatarBase.ChangeMotion);
 
     B2:
         UnresolvedCall();
@@ -52,10 +61,10 @@ class PlayerAvatarPresenter
 
     public void ChangeState(PlayerActionState state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlayerAvatarStateMachine.ChangeStatus);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -89,10 +98,10 @@ class PlayerAvatarPresenter
 
     public void ChangeStateUseTimelineFixture()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlayerAvatarStateMachine.ChangeStatus);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -136,10 +145,10 @@ class PlayerAvatarPresenter
         if (ArmCondition.LO) goto B9;
         // cmp x9, x8
         if (ArmCondition.NE) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B8:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -161,17 +170,24 @@ class PlayerAvatarPresenter
 
     public void ChangeSubState(PlayerActionState state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlayerAvatarStateMachine.ChangeSubStatus);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void ClearAvatarItem()
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.ClearAvatarItem);
+        if (x19 == 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
+        Mysekai.PlayerAvatarView.UpdateAvatarItem(/* … */);
+        TailCall(Sekai.Mysekai.PlayerAvatarView.UpdateAvatarItem);
 
     B2:
         UnresolvedCall();
@@ -194,8 +210,7 @@ class PlayerAvatarPresenter
 
     private UniTask<PlayerAvatarView> DebugCreateViewObject(string path, Transform parent, CancellationToken ct)
     {
-        Utility.AvatarUtility.DebugCreateAndSetupPlayerAvatarView(/* … */);
-        return Result();
+        TailCall(Sekai.Utility.AvatarUtility.DebugCreateAndSetupPlayerAvatarView);
     }
 
     public UniTask DebugSetupAsync(string path, MysekaiAudienceAvatarInfo audienceAvatarInfo, Transform parent, CancellationToken ct)
@@ -209,10 +224,10 @@ class PlayerAvatarPresenter
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: UnityEngine.AI.NavMeshAgent.set_obstacleAvoidanceType x1
         // Generated implementations: 2, 1420 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -226,13 +241,12 @@ class PlayerAvatarPresenter
 
     public UniTask DisplaySiteWarpEffectIfRequired(bool showsAvatar)
     {
-        // Async MoveNext: 1004 bytes, 63 blocks, 28 conditional branches.
-        // Async call: Sekai.Mysekai.PlayerAvatarView.DisplaySiteWarpEffectIfRequired x1
-        // Generated implementations: 2, 1016 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1080 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1092 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -253,26 +267,27 @@ class PlayerAvatarPresenter
 
     B2:
         if (x8 == 0) goto B24;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
         Mysekai.ObjectCollisionManager.UnregisterCollisionOwner(/* … */);
 
-    B6:
+    B26:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B24;
+        if (x21 == 0) goto B24;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B24;
+        if (x21 == 0) goto B24;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B24;
+        if (x21 == 0) goto B24;
         Mysekai.EventDispatcher.Remove(/* … */);
         if (x0 == 0) goto B24;
         UnresolvedCall();
@@ -282,11 +297,11 @@ class PlayerAvatarPresenter
         Mysekai.HarvestPlayerPresenter.Dispose(/* … */);
 
     B13:
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B29;
         Mysekai.PlayerAvatarStateMachine.Dispose(/* … */);
 
-    B15:
-        if (w8 == 0) goto B20;
+    B29:
+        if (w9 == 0) goto B31;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B21;
 
@@ -299,7 +314,7 @@ class PlayerAvatarPresenter
         System.Threading.CancellationTokenSource.Dispose(/* … */);
         TailCall(Unresolved);
 
-    B20:
+    B31:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
@@ -347,8 +362,9 @@ class PlayerAvatarPresenter
 
     public float GetAnimationTime(string animationName)
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.GetAnimationTime);
+        TailCall(Sekai.Avatar.AvatarBase.GetAnimationTime);
 
     B2:
         UnresolvedCall();
@@ -356,8 +372,9 @@ class PlayerAvatarPresenter
 
     public string GetCurrentAnimationName()
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.GetCurrentAnimationName);
+        TailCall(Sekai.Avatar.AvatarBase.get_CurrentAnimationName);
 
     B2:
         UnresolvedCall();
@@ -374,16 +391,16 @@ class PlayerAvatarPresenter
         if (x0 == 0) goto B17;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B10;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B19;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B20;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B19:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B14;
         goto B17;
 
@@ -394,8 +411,8 @@ class PlayerAvatarPresenter
     B12:
         return Result();
 
-    B13:
-        CallIndirect(x8);
+    B20:
+        CallIndirect(x9);
         if (x0 == 0) goto B17;
 
     B14:
@@ -412,8 +429,9 @@ class PlayerAvatarPresenter
 
     public float GetDitherValue()
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.GetDitherValue);
+        TailCall(Sekai.Mysekai.PlayerAvatar.GetDitherValue);
 
     B2:
         UnresolvedCall();
@@ -455,19 +473,23 @@ class PlayerAvatarPresenter
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B16;
         _ = UnityEngine.Transform.forward;
-        if (w8 == 0) goto B14;
-        if (w8 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
 
     B7:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B9;
+        if (ArmCondition.LE) goto B21;
         goto B12;
 
-    B9:
-        if (w8 != 0) goto B11;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B11:
+    B22:
 
     B12:
         _ = UnityEngine.Component.transform;
@@ -475,53 +497,46 @@ class PlayerAvatarPresenter
         _ = UnityEngine.Transform.right;
         return Result();
 
-    B14:
-        UnresolvedCall();
-        if (w8 != 0) goto B7;
-
-    B15:
-        UnresolvedCall();
-        goto B7;
-
     B16:
         UnresolvedCall();
     }
 
     private Vector3 GetMoveDirection(out bool isInput)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
-        if (w8 == 0) goto B5;
+    B10:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
 
-    B5:
+    B13:
         return Result();
 
-    B6:
-        if (w8 != 0) goto B8;
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B8:
+    B15:
         return Result();
     }
 
     public PlayerAvatarStateBase GetStateBehaviour(PlayerActionState nextStatus)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlayerAvatarStateMachine.GetStateBehaviour);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Transform GetViewTransform()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Component.get_transform);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -535,21 +550,22 @@ class PlayerAvatarPresenter
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
-        goto B10;
+        goto B13;
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B13;
 
     B7:
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         UnityEngine.Behaviour.set_enabled(/* … */);
 
-    B10:
+    B13:
+        if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.SetVisible);
+        TailCall(Sekai.Avatar.AvatarBase.SetVisible);
 
     B12:
         UnresolvedCall();
@@ -557,13 +573,12 @@ class PlayerAvatarPresenter
 
     public UniTask HideEmoticonAsync()
     {
-        // Async MoveNext: 1000 bytes, 63 blocks, 28 conditional branches.
-        // Async call: Sekai.Mysekai.PlayerAvatarView.DeleteEmoticon x1
-        // Generated implementations: 2, 1012 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1064 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1076 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -599,8 +614,9 @@ class PlayerAvatarPresenter
 
     public void OnAvatarItemUseEvent(AvatarItemUseAnimationEventData data)
     {
+        if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
-        _ = Mysekai.PlayerAvatarView.Animator;
+        _ = Mysekai.PlayerAvatar.Animator;
         if (x0 == 0) goto B9;
         UnityEngine.Animator.IsInTransition(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B4;
@@ -622,14 +638,14 @@ class PlayerAvatarPresenter
 
     public UniTask OnClickFixtureTimelineButtonAsync(MysekaiUniqueID uniqueID)
     {
-        // Async MoveNext: 1196 bytes, 69 blocks, 31 conditional branches.
+        // Async MoveNext: 1168 bytes, 67 blocks, 29 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeStateUseTimelineFixtureEnd x1
-        // Generated implementations: 2, 1208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1180 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -725,7 +741,7 @@ class PlayerAvatarPresenter
 
     public void OnFootSEAnimationEvent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B91;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -733,12 +749,15 @@ class PlayerAvatarPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B90;
-        _ = Mysekai.PlayerAvatarView.IsVisible;
-        if (w0 == 0) goto B89;
+    B91:
         if (x8 == 0) goto B90;
-        if (w9 != 0) goto B12;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B89;
+        if (x8 == 0) goto B90;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B89;
+        if (x8 == 0) goto B90;
+        if ((w9 & (1UL << 0)) != 0) goto B12;
         if (x0 == 0) goto B90;
         UnresolvedCall();
         UnresolvedCall();
@@ -804,45 +823,41 @@ class PlayerAvatarPresenter
         if (x0 == 0) goto B90;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B90;
-        if (x9 == 0) goto B38;
+        if (x9 == 0) goto B97;
 
     B36:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.EQ) goto B98;
         if (ArmCondition.NE) goto B36;
 
-    B38:
+    B97:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B41;
-        goto B90;
+        goto B99;
 
-    B40:
-        CallIndirect(x8);
+    B98:
+
+    B99:
+        CallIndirect(x9);
         if (x0 == 0) goto B90;
-
-    B41:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B90;
         _ = UnityEngine.Transform.position;
-        if (x9 == 0) goto B46;
+        if (x9 == 0) goto B100;
 
     B44:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B48;
+        if (ArmCondition.EQ) goto B101;
         if (ArmCondition.NE) goto B44;
 
-    B46:
+    B100:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B49;
-        goto B90;
+        goto B102;
 
-    B48:
+    B101:
+
+    B102:
         CallIndirect(x8);
         if (x0 == 0) goto B90;
-
-    B49:
         Mysekai.FootSEController.GetGroundFixture(/* … */);
         // cmn w0, #1
         if (ArmCondition.EQ) goto B51;
@@ -864,21 +879,21 @@ class PlayerAvatarPresenter
         if (x0 == 0) goto B90;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B90;
-        if (x9 == 0) goto B61;
+        if (x9 == 0) goto B104;
 
     B59:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B63;
+        if (ArmCondition.EQ) goto B105;
         if (ArmCondition.NE) goto B59;
 
-    B61:
+    B104:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B64;
         goto B90;
 
-    B63:
-        CallIndirect(x8);
+    B105:
+        CallIndirect(x9);
         if (x0 == 0) goto B90;
 
     B64:
@@ -894,18 +909,18 @@ class PlayerAvatarPresenter
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B90;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B72;
+        if ((w8 & (1UL << 0)) != 0) goto B107;
         UnresolvedCall();
 
-    B72:
-        if (w9 != 0) goto B74;
+    B107:
+        if ((w9 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
 
     B74:
-        if (w8 != 0) goto B76;
+        if (w8 != 0) goto B109;
         UnresolvedCall();
 
-    B76:
+    B109:
         UnityEngine.Physics.Raycast(/* … */);
         if (w0 == 0) goto B89;
         if (x0 == 0) goto B90;
@@ -925,7 +940,7 @@ class PlayerAvatarPresenter
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B90;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B86;
+        if ((w8 & (1UL << 0)) != 0) goto B86;
         UnresolvedCall();
 
     B86:
@@ -943,10 +958,10 @@ class PlayerAvatarPresenter
 
     public void OnMoveFinish()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlayerAvatarStateMachine.ChangeStatus);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1012,10 +1027,10 @@ class PlayerAvatarPresenter
 
     private void OnReceiveSaveLayoutEvent(MysekaiEventDataBase _)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1031,11 +1046,12 @@ class PlayerAvatarPresenter
 
     private void OnTouchJoyStick(JoyStickEventData JoyStickEventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B16;
+    B21:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B32;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         _ = Mysekai.FieldCameraManager.View;
@@ -1043,19 +1059,23 @@ class PlayerAvatarPresenter
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B19;
         _ = UnityEngine.Transform.forward;
-        if (w8 == 0) goto B17;
-        if (w8 == 0) goto B18;
-
-    B8:
-        // fcmp s0, s1
-        if (ArmCondition.LE) goto B10;
-        goto B13;
-
-    B10:
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B12:
+    B24:
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        // fcmp s2, s1
+        if (ArmCondition.LE) goto B28;
+        goto B13;
+
+    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
 
     B13:
         if (x20 == 0) goto B19;
@@ -1063,16 +1083,8 @@ class PlayerAvatarPresenter
         if (x0 == 0) goto B19;
         _ = UnityEngine.Transform.right;
 
-    B16:
+    B32:
         return;
-
-    B17:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B18:
-        UnresolvedCall();
-        goto B8;
 
     B19:
         UnresolvedCall();
@@ -1090,15 +1102,16 @@ class PlayerAvatarPresenter
 
     public UniTask PlayAnimation(string animationName, float animationSpeed = 1)
     {
-        // Async MoveNext: 1096 bytes, 64 blocks, 28 conditional branches.
+        // Async MoveNext: 1096 bytes, 63 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
-        // Async call: Sekai.Mysekai.PlayerAvatarView.PlayAnimation x1
+        // Async call: Sekai.Avatar.AvatarBase.ChangeMotion x1
+        // Async call: Sekai.Avatar.AvatarBase.set_AnimationSpeed x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1120,10 +1133,10 @@ class PlayerAvatarPresenter
         // Async call: System.Threading.CancellationTokenSource.Dispose x2
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Generated implementations: 2, 1720 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1271,10 +1284,10 @@ class PlayerAvatarPresenter
         if (ArmCondition.LO) goto B9;
         // cmp x9, x8
         if (ArmCondition.NE) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B8:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1296,8 +1309,9 @@ class PlayerAvatarPresenter
 
     public void SetDitherValue(float value)
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.UpdateDitherValue);
+        TailCall(Sekai.Mysekai.PlayerAvatar.UpdateDitherValue);
 
     B2:
         UnresolvedCall();
@@ -1305,6 +1319,25 @@ class PlayerAvatarPresenter
 
     public void SetEnableObstacleAvoidance(bool enable)
     {
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if (w8 == 0) goto B13;
+
+    B10:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B14;
+        goto B3;
+
+    B12:
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+
+    B13:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B14:
+        if (x20 == 0) goto B8;
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -1326,7 +1359,8 @@ class PlayerAvatarPresenter
 
     B6:
         if (x0 == 0) goto B8;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.SetEnableObstacleAvoidance);
+        // cmp w8, #0
+        TailCall(UnityEngine.AI.NavMeshAgent.set_obstacleAvoidanceType);
 
     B8:
         UnresolvedCall();
@@ -1349,10 +1383,10 @@ class PlayerAvatarPresenter
 
     public void SetNavMeshAgentActive(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlayerAvatarView.SetNavMeshAgentActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1369,8 +1403,13 @@ class PlayerAvatarPresenter
 
     public void SetParent(Transform parent, bool worldPositionStays, Vector3 localPosition)
     {
+        if (x19 == 0) goto B2;
+        _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.SetParent);
+        UnityEngine.Transform.SetParent(/* … */);
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.Transform.set_localPosition);
 
     B2:
         UnresolvedCall();
@@ -1378,7 +1417,7 @@ class PlayerAvatarPresenter
 
     public UniTask SetUp(MysekaiAudienceAvatarInfo audienceAvatarInfo, PlayerAvatarView playerView, Transform parent, CancellationToken ct)
     {
-        // Async MoveNext: 2012 bytes, 122 blocks, 46 conditional branches.
+        // Async MoveNext: 1976 bytes, 119 blocks, 43 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Sekai.Mysekai.AvatarDataStore.AddPlayer x1
         // Async call: Sekai.Mysekai.AvatarDataStore.SetPlayer x1
@@ -1389,11 +1428,11 @@ class PlayerAvatarPresenter
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x5
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.AI.NavMeshAgent.set_obstacleAvoidanceType x1
-        // Generated implementations: 2, 2024 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1988 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1406,8 +1445,9 @@ class PlayerAvatarPresenter
 
     public void SetVisible(bool isVisible)
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.SetVisible);
+        TailCall(Sekai.Avatar.AvatarBase.SetVisible);
 
     B2:
         UnresolvedCall();
@@ -1429,21 +1469,22 @@ class PlayerAvatarPresenter
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
-        goto B10;
+        goto B13;
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B13;
 
     B7:
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         UnityEngine.Behaviour.set_enabled(/* … */);
 
-    B10:
+    B13:
+        if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.SetVisible);
+        TailCall(Sekai.Avatar.AvatarBase.SetVisible);
 
     B12:
         UnresolvedCall();
@@ -1451,17 +1492,17 @@ class PlayerAvatarPresenter
 
     public UniTask ShowEmoticonAsync(string label, bool isPlaySE = true)
     {
-        // Async MoveNext: 1372 bytes, 73 blocks, 29 conditional branches.
+        // Async MoveNext: 1360 bytes, 73 blocks, 29 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.EmoticonFactory.CreateEmoticonAsync x1
         // Async call: Sekai.Mysekai.PlayerAvatarView.ShowEmoticon x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 2, 1384 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1372 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1472,13 +1513,12 @@ class PlayerAvatarPresenter
 
     public UniTask ShowWarpEffect(bool showsAvatar)
     {
-        // Async MoveNext: 1004 bytes, 63 blocks, 28 conditional branches.
-        // Async call: Sekai.Mysekai.PlayerAvatarView.ShowWarpEffect x1
-        // Generated implementations: 2, 1016 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1080 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1092 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1499,11 +1539,11 @@ class PlayerAvatarPresenter
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.transform;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B6:
-        if (x20 == 0) goto B11;
+    B14:
+        if (x0 == 0) goto B11;
         Mysekai.EffectManager.EmitFollowTargetTransForm(/* … */);
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.transform;
@@ -1531,10 +1571,10 @@ class PlayerAvatarPresenter
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Transform.get_position x1
         // Generated implementations: 2, 996 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1565,21 +1605,21 @@ class PlayerAvatarPresenter
         if (x0 == 0) goto B34;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B34;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B36;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B37;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B36:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B11;
         goto B34;
 
-    B10:
-        CallIndirect(x8);
+    B37:
+        CallIndirect(x9);
         if (x0 == 0) goto B34;
 
     B11:
@@ -1607,7 +1647,7 @@ class PlayerAvatarPresenter
         // cmp w8, #1
         if (ArmCondition.LT) goto B33;
 
-    B20:
+    B38:
         Mysekai.ValueObjectConvertExtensions.ToFieldPosition(/* … */);
         Mysekai.FieldPosition.ToVector3(/* … */);
         if (w8 != 0) goto B22;
@@ -1617,7 +1657,7 @@ class PlayerAvatarPresenter
         UnityEngine.AI.NavMesh.SamplePosition(/* … */);
         if (w0 != 0) goto B25;
         // cmp x22, x8
-        if (ArmCondition.LT) goto B20;
+        if (ArmCondition.LT) goto B38;
         goto B33;
 
     B25:
@@ -1647,8 +1687,14 @@ class PlayerAvatarPresenter
 
     public void UpdateAnimationSpeed(float animationSpeed)
     {
+        if (x8 == 0) goto B2;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.UpdateAnimationSpeed);
+        TailCall(Sekai.Avatar.AvatarBase.set_AnimationSpeed);
+
+    B7:
+        return;
 
     B2:
         UnresolvedCall();
@@ -1669,36 +1715,34 @@ class PlayerAvatarPresenter
     B4:
         if (x0 == 0) goto B14;
         Mysekai.PlayerAvatarStateMachine.OnUpdate(/* … */);
-        if (w8 == 0) goto B12;
-        if (w9 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B19;
+        UnresolvedCall();
 
-    B7:
-        // cmp w9, #0
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        // cmp w8, #1
+        goto B22;
+
+    B21:
+
+    B22:
         if (x0 == 0) goto B14;
-
-    B8:
-        // cmp w8, #0x17
-        if (ArmCondition.HI) goto B15;
-        // tst w8, w10
-        if (ArmCondition.EQ) goto B15;
-        if ((w9 & (1UL << 0)) == 0) goto B16;
+        // cmp w9, #0x17
+        if (ArmCondition.HI) goto B26;
+        // tst w9, w10
+        if (ArmCondition.EQ) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         TailCall(Sekai.Mysekai.PlayerAvatarStateMachine.ChangeStatus);
 
-    B12:
-        UnresolvedCall();
-        if (w9 != 0) goto B7;
-
-    B13:
-        if (x0 != 0) goto B8;
-
-    B14:
-        UnresolvedCall();
-
-    B15:
-        if ((w9 & (1UL << 0)) != 0) goto B3;
+    B26:
+        if (w8 == 0) goto B3;
 
     B16:
         TailCall(Sekai.Mysekai.PlayerAvatarStateMachine.MoveTo);
+
+    B14:
+        UnresolvedCall();
     }
 
     public void UpdatePlayerNameText()
@@ -1720,8 +1764,9 @@ class PlayerAvatarPresenter
 
     public Animator get_Animator()
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.get_Animator);
+        TailCall(Sekai.Mysekai.PlayerAvatar.get_Animator);
 
     B2:
         UnresolvedCall();
@@ -1734,28 +1779,28 @@ class PlayerAvatarPresenter
 
     public PlayerActionState get_CurrentState()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public PlayerActionState get_CurrentSubState()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public float get_DefaultMoveSpeed()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1777,10 +1822,10 @@ class PlayerAvatarPresenter
 
     public bool get_IsAnimation()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1791,17 +1836,23 @@ class PlayerAvatarPresenter
 
     public bool get_IsMine()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsVisible()
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.get_IsVisible);
+        if (x8 == 0) goto B2;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B7:
+        return Result();
 
     B2:
         UnresolvedCall();
@@ -1809,10 +1860,10 @@ class PlayerAvatarPresenter
 
     public NavMeshAgent get_NavMeshAgent()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1861,10 +1912,10 @@ class PlayerAvatarPresenter
 
     public string get_UserId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

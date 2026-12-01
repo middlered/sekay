@@ -22,8 +22,9 @@ class InheritInputPasswardDialog
 
     B2:
         if (x19 == 0) goto B23;
-        if (w8 == 0) goto B15;
-        // cmp w10, #1
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B16;
         // cmp w8, #0
         UnresolvedCall();
@@ -128,14 +129,14 @@ class InheritInputPasswardDialog
         return;
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B18:
+    B21:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B20;
+        if (x22 == 0) goto B20;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -217,7 +218,7 @@ class InheritInputPasswardDialog
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B5;
+        if (x22 == 0) goto B5;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 

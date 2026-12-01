@@ -10,17 +10,24 @@ class MysekaiConvertFixtureItemSelectTab
 
     private void Refresh()
     {
-        Mysekai.MysekaiConvertFixtureItemSelectTab.RefreshBaseImage(/* … */);
+        if (x8 == 0) goto B6;
+        if (x0 == 0) goto B6;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x8 == 0) goto B6;
+        if (x0 == 0) goto B6;
+        UnityEngine.Behaviour.set_enabled(/* … */);
         Mysekai.MysekaiConvertFixtureItemSelectTab.RefreshIcon(/* … */);
         Mysekai.MysekaiConvertFixtureItemSelectTab.RefreshName(/* … */);
         TailCall(Sekai.Mysekai.MysekaiConvertFixtureItemSelectTab.RefreshTapEffect);
+
+    B6:
+        UnresolvedCall();
     }
 
     private void RefreshBaseImage()
     {
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        // cmp w8, #0
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
@@ -38,38 +45,38 @@ class MysekaiConvertFixtureItemSelectTab
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B19;
         // cmp x10, x9
-        if (ArmCondition.NE) goto B20;
+        if (ArmCondition.NE) goto B19;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
         AssetBundleNames.GetMysekaiCategoryIconName(/* … */);
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B20;
         UI.UITextureLoader.Load(/* … */);
-        if (x8 == 0) goto B22;
-        if (x9 == 0) goto B23;
-        if (w9 == 0) goto B16;
-        if (w8 != 0) goto B12;
+        if (x8 == 0) goto B21;
+        if (x9 == 0) goto B22;
+        if ((w9 & (1UL << 0)) == 0) goto B47;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B12:
-        if (x20 == 0) goto B19;
+    B46:
+        goto B50;
 
-    B13:
+    B47:
+        if (w8 != 0) goto B49;
+        UnresolvedCall();
+
+    B49:
+
+    B50:
+        if (x20 == 0) goto B23;
         CallIndirect(x9);
         if (x8 == 0) goto B24;
         if (x0 == 0) goto B25;
         UnityEngine.Behaviour.set_enabled(/* … */);
         return;
-
-    B16:
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        if (x20 != 0) goto B13;
 
     B19:
         UnresolvedCall();
@@ -147,31 +154,31 @@ class MysekaiConvertFixtureItemSelectTab
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B16;
+        if (x8 == 0) goto B15;
         // cmp x10, x9
-        if (ArmCondition.NE) goto B16;
-        if (x0 == 0) goto B17;
+        if (ArmCondition.NE) goto B15;
+        if (x0 == 0) goto B16;
         UI.CustomTextMesh.SetText(/* … */);
-        if (x8 == 0) goto B18;
-        if (w9 == 0) goto B12;
-        if (w8 != 0) goto B9;
+        if (x8 == 0) goto B17;
+        if ((w9 & (1UL << 0)) == 0) goto B12;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B9:
-        if (x19 == 0) goto B15;
+    B36:
+        goto B38;
 
-    B10:
+    B12:
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
+
+    B38:
+        if (x19 == 0) goto B18;
         CallIndirect(x9);
         if (x0 == 0) goto B19;
         UI.CustomTextMesh.SetActive(/* … */);
         return;
-
-    B12:
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (x19 != 0) goto B10;
 
     B15:
         UnresolvedCall();
@@ -248,22 +255,12 @@ class MysekaiConvertFixtureItemSelectTab
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B19;
         if (x8 == 0) goto B39;
-        if (w9 == 0) goto B12;
-        if (w8 != 0) goto B10;
+        // cmp w8, #0
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B10:
-        if (x20 != 0) goto B15;
-        goto B39;
-
-    B12:
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
+    B42:
         if (x20 == 0) goto B39;
-
-    B15:
         UI.GraphicButtonTapEffect.SetDefaultColor(/* … */);
         if (w8 != 0) goto B17;
         UnresolvedCall();
@@ -279,40 +276,21 @@ class MysekaiConvertFixtureItemSelectTab
 
     B21:
         if (x8 == 0) goto B39;
-        if (w9 == 0) goto B27;
-        if (w8 != 0) goto B25;
+        // cmp w8, #0
+        if (w9 != 0) goto B46;
         UnresolvedCall();
 
-    B25:
-        if (x20 != 0) goto B30;
-        goto B39;
-
-    B27:
-        if (w8 != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
+    B46:
         if (x20 == 0) goto B39;
-
-    B30:
         UI.GraphicButtonTapEffect.SetDefaultColor(/* … */);
         if (x8 == 0) goto B39;
-        if (w9 == 0) goto B36;
-        if (w8 != 0) goto B34;
+        // cmp w8, #0
+        if (w9 != 0) goto B49;
         UnresolvedCall();
 
-    B34:
+    B49:
         if (x19 == 0) goto B39;
-
-    B35:
         TailCall(Sekai.UI.GraphicButtonTapEffect.SetEffectColor);
-
-    B36:
-        if (w8 != 0) goto B38;
-        UnresolvedCall();
-
-    B38:
-        if (x19 != 0) goto B35;
 
     B39:
         UnresolvedCall();
@@ -320,10 +298,7 @@ class MysekaiConvertFixtureItemSelectTab
 
     protected override void SetView()
     {
-        Mysekai.MysekaiConvertFixtureItemSelectTab.RefreshBaseImage(/* … */);
-        Mysekai.MysekaiConvertFixtureItemSelectTab.RefreshIcon(/* … */);
-        Mysekai.MysekaiConvertFixtureItemSelectTab.RefreshName(/* … */);
-        TailCall(Sekai.Mysekai.MysekaiConvertFixtureItemSelectTab.RefreshTapEffect);
+        TailCall(Sekai.Mysekai.MysekaiConvertFixtureItemSelectTab.Refresh);
     }
 
 }

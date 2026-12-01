@@ -120,10 +120,10 @@ class UnitStorySelectCellData
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -144,16 +144,23 @@ class UnitStorySelectCellData
 
     public override bool IsFiltered(UnitType unitType)
     {
-        if (w1 == 0) goto B5;
+        if (w1 == 0) goto B10;
         // cmp w1, #7
-        if (ArmCondition.EQ) goto B5;
-        // cmp w9, w19
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.NE) goto B11;
+        return Result();
+
+    B10:
+        return Result();
+
+    B11:
+        // cmp w8, w1
+        if (ArmCondition.NE) goto B3;
+        return Result();
+
+    B3:
         if (x0 == 0) goto B6;
         _ = MasterUnitStoryEpisodeGroup.EpisodeCategoryToUnitType;
         // cmp w0, w19
-
-    B5:
         return Result();
 
     B6:
@@ -310,19 +317,19 @@ class UnitStorySelectCellData
 
     public override int get_StoryId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override string get_Summary()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(CP.Extensions.StringExtensions.ChangeNonBreakingSpace);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

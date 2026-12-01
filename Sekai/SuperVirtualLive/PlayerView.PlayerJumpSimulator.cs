@@ -25,23 +25,23 @@ class PlayerView.PlayerJumpSimulator
 
     private float GetJumpPower(float power)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+    B11:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if ((w9 & (1UL << 0)) == 0) goto B4;
+        goto B14;
+
+    B13:
+        if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B4:
         UnresolvedCall();
 
-    B5:
-        if (w8 == 0) goto B9;
+    B14:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         goto B10;
-
-    B7:
-        if ((w9 & (1UL << 0)) == 0) goto B4;
-        goto B5;
 
     B9:
 
@@ -58,34 +58,34 @@ class PlayerView.PlayerJumpSimulator
 
     public bool Jump(float power, bool isForce = false)
     {
-        if (w8 == 0) goto B10;
-        if (w8 == 0) goto B9;
-
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        if (w8 == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B7;
-
-    B6:
-        UnresolvedCall();
-
-    B7:
-        if (w8 == 0) goto B13;
-        goto B14;
-
-    B9:
+        if (w8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         // fcmp s0, #0.0
         if (ArmCondition.EQ) goto B2;
-
-    B10:
         return Result();
 
-    B11:
-        if ((w9 & (1UL << 0)) == 0) goto B6;
-        goto B7;
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
+        if ((w9 & (1UL << 0)) == 0) goto B21;
+        goto B23;
+
+    B19:
+        return Result();
+
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B21:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+
+    B23:
+        goto B14;
 
     B13:
 
@@ -103,11 +103,11 @@ class PlayerView.PlayerJumpSimulator
     public float UpdateJump()
     {
         _ = UnityEngine.Time.deltaTime;
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B24:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         goto B5;
 
     B4:
@@ -115,26 +115,33 @@ class PlayerView.PlayerJumpSimulator
     B5:
         // fcmp s8, #0.0
         if (ArmCondition.LS) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B8:
-        if (w8 == 0) goto B22;
+    B25:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         // fcmp s8, s0
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.GE) goto B10;
+        goto B29;
+
+    B12:
+        if ((w9 & (1UL << 0)) != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+
+    B15:
+        goto B17;
+
+    B9:
+        // fcmp s8, s0
+        if (ArmCondition.LT) goto B29;
 
     B10:
 
-    B11:
-        goto B14;
-
-    B12:
-        if ((w9 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (w8 == 0) goto B16;
-        goto B17;
+    B29:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
 
     B16:
 
@@ -151,20 +158,15 @@ class PlayerView.PlayerJumpSimulator
 
     B21:
         return Result();
-
-    B22:
-        // fcmp s8, s0
-        if (ArmCondition.GE) goto B10;
-        goto B11;
     }
 
     private float get_Gravity()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return Result();
 
     B4:
@@ -184,11 +186,11 @@ class PlayerView.PlayerJumpSimulator
 
     private float get_MaxHeight()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return Result();
 
     B4:
@@ -197,11 +199,11 @@ class PlayerView.PlayerJumpSimulator
 
     private float get_PowerMax()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return Result();
 
     B4:
@@ -210,11 +212,11 @@ class PlayerView.PlayerJumpSimulator
 
     private float get_PowerMin()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return Result();
 
     B4:

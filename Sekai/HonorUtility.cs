@@ -5,10 +5,10 @@ class HonorUtility
 {
     static HonorUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         return Result();
     }
 
@@ -79,14 +79,14 @@ class HonorUtility
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B79;
         MasterDataManager.GetMasterBondsHonor(/* … */);
-        if (x22 == 0) goto B18;
+        if (x22 == 0) goto B79;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B79;
         _ = MasterDataManager.bondsHonors;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B79;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -98,43 +98,22 @@ class HonorUtility
 
     B8:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B79;
 
-    B9:
-        if (x9 == 0) goto B13;
+    B77:
+        if (x9 == 0) goto B78;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B80;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B78:
         UnresolvedCall();
-        goto B20;
-
-    B14:
-        UnresolvedCall();
-        if (x22 != 0) goto B8;
-
-    B15:
-        if (w9 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B9;
-
-    B18:
-        UnresolvedCall();
-
-    B19:
-
-    B20:
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B60;
+
+    B21:
 
     B22:
         if (x9 == 0) goto B26;
@@ -191,6 +170,24 @@ class HonorUtility
         if (x19 != 0) goto B46;
         goto B53;
 
+    B14:
+        UnresolvedCall();
+        if (x22 != 0) goto B8;
+
+    B15:
+        if (w9 != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B77;
+
+    B79:
+        UnresolvedCall();
+
     B45:
         if (x19 == 0) goto B53;
 
@@ -205,6 +202,13 @@ class HonorUtility
     B50:
         UnresolvedCall();
         goto B52;
+
+    B80:
+        CallIndirect(x9);
+        if (x0 != 0) goto B21;
+
+    B60:
+        goto B42;
 
     B51:
 
@@ -232,32 +236,29 @@ class HonorUtility
 
     B59:
 
-    B60:
-        goto B42;
-
     B61:
         UnresolvedCall();
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
 
-    B72:
+    B81:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B76;
+        if (ArmCondition.NE) goto B83;
         UnresolvedCall();
         UnresolvedCall();
         if (x19 != 0) goto B46;
         goto B53;
 
-    B76:
+    B83:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -301,7 +302,7 @@ class HonorUtility
 
     public static Nullable<int> GetFirstHonorMissionRequirement(MasterHonor masterHonor)
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 76 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -324,15 +325,10 @@ class HonorUtility
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
         UserDataManager.GetHonor(/* … */);
-        if (x8 == 0) goto B7;
-
-    B6:
-        return Result();
-
-    B7:
+        if (x0 != 0) goto B25;
         if (x0 == 0) goto B20;
         MasterHonor.IsLiveMasterHonor(/* … */);
-        if (w8 == 0) goto B6;
+        if (w0 == 0) goto B25;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         MasterDataManager.GetMasterHonorMissions(/* … */);
@@ -341,24 +337,27 @@ class HonorUtility
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B14;
-        if (x20 != 0) goto B18;
-        goto B15;
+        if (w9 == 0) goto B26;
+        if (x1 != 0) goto B30;
+        goto B27;
 
-    B14:
+    B25:
+        return Result();
+
+    B26:
         UnresolvedCall();
-        if (x20 != 0) goto B18;
+        if (x1 != 0) goto B30;
 
-    B15:
-        if (w9 != 0) goto B17;
+    B27:
+        if (w10 != 0) goto B29;
         UnresolvedCall();
 
-    B17:
+    B29:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B18:
+    B30:
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B20;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
@@ -370,7 +369,7 @@ class HonorUtility
 
     public static string GetFrameSpriteName(HonorRarity rarity, HonorSlot slotType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -379,13 +378,25 @@ class HonorUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
+        // cmp w20, #1
+        if (ArmCondition.GT) goto B15;
+        if (w20 == 0) goto B6;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B9;
+        goto B8;
+
+    B15:
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B7;
         // cmp w20, #3
-        if (ArmCondition.HI) goto B9;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B9;
         goto B8;
+
+    B6:
         goto B8;
-        goto B8;
+
+    B7:
 
     B8:
 
@@ -400,7 +411,7 @@ class HonorUtility
 
     public static int GetHonorLevel(int id, int level)
     {
-        // Generated implementations: 2, 276 bytes total.
+        // Generated implementations: 2, 272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -424,18 +435,18 @@ class HonorUtility
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B68;
+        if (x0 == 0) goto B96;
         MasterDataManager.GetMasterHonor(/* … */);
-        if (x20 == 0) goto B68;
+        if (x20 == 0) goto B96;
         UnresolvedCall();
-        if (x0 == 0) goto B68;
+        if (x0 == 0) goto B96;
         _ = MasterHonor.Rarity;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B86;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B86:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -444,57 +455,63 @@ class HonorUtility
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B68;
+        if (x0 == 0) goto B96;
         _ = MasterHonor.ExistsLevels;
         if (w0 == 0) goto B17;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B68;
+        if (x0 == 0) goto B96;
         MasterDataManager.GetMasterHonorMap(/* … */);
-        if (x0 == 0) goto B68;
+        if (x0 == 0) goto B96;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B18;
-        if (x21 != 0) goto B22;
-        goto B19;
+        if (w9 == 0) goto B92;
+        if (x1 == 0) goto B93;
 
-    B17:
-        goto B66;
-
-    B18:
-        UnresolvedCall();
-        if (x21 != 0) goto B22;
-
-    B19:
-        if (w9 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B22:
+    B89:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B68;
-        if (x9 == 0) goto B27;
+        if (x0 == 0) goto B96;
+
+    B90:
+        if (x9 == 0) goto B91;
 
     B25:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B28;
         if (ArmCondition.NE) goto B25;
 
-    B27:
+    B91:
         UnresolvedCall();
-        goto B29;
+        goto B97;
+
+    B17:
+        goto B66;
+
+    B92:
+        UnresolvedCall();
+        if (x1 != 0) goto B89;
+
+    B93:
+        if (w10 != 0) goto B95;
+        UnresolvedCall();
+
+    B95:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B90;
+
+    B96:
+        UnresolvedCall();
 
     B28:
 
-    B29:
-        CallIndirect(x8);
+    B97:
+        CallIndirect(x9);
 
     B30:
         if (x21 == 0) goto B67;
@@ -532,12 +549,12 @@ class HonorUtility
         CallIndirect(x8);
         if (x0 == 0) goto B70;
         _ = MasterHonor.Rarity;
-        if ((w9 & (1UL << 0)) != 0) goto B49;
+        if ((w9 & (1UL << 0)) != 0) goto B98;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B50;
         goto B51;
 
-    B49:
+    B98:
         if ((w9 & (1UL << 0)) != 0) goto B51;
 
     B50:
@@ -589,9 +606,6 @@ class HonorUtility
     B67:
         UnresolvedCall();
         goto B71;
-
-    B68:
-        UnresolvedCall();
 
     B69:
         UnresolvedCall();
@@ -690,12 +704,12 @@ class HonorUtility
         if (x0 == 0) goto B21;
         MasterHonor.IsLiveMasterHonor(/* … */);
         if (w0 == 0) goto B13;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B10:
+    B24:
         HonorUtility.GetFirstHonorMissionRequirement(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
@@ -715,7 +729,7 @@ class HonorUtility
     B17:
         return Result();
 
-    B18:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -781,15 +795,15 @@ class HonorUtility
 
     public static Vector2 GetSlotSize(HonorSlot slotType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         // cmp w19, #1
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B13;
         goto B8;
 
-    B4:
+    B13:
         // cmp w9, #2
         if (ArmCondition.NE) goto B8;
         if (w8 != 0) goto B7;
@@ -829,12 +843,12 @@ class HonorUtility
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1207,10 +1221,10 @@ class HonorUtility
         if (x0 == 0) goto B20;
         MasterDataManager.GetMasterHonor(/* … */);
         if (x0 == 0) goto B17;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B10:
+    B23:
         TailCall(Sekai.HonorUtility.Instantiate);
 
     B11:
@@ -1255,13 +1269,13 @@ class HonorUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
         MasterDataManager.GetMasterHonor(/* … */);
-        if (x23 == 0) goto B8;
+        if (x23 == 0) goto B20;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B20:
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B10:
+    B22:
         TailCall(Sekai.HonorUtility.Instantiate);
 
     B11:
@@ -1402,7 +1416,7 @@ class HonorUtility
     public static UserHonorMission TryFindUserHonorMission(UserProfileHonor userProfileHonor, UserHonorMission[] userHonorMissions)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1410,15 +1424,20 @@ class HonorUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w0 & (1UL << 0)) != 0) goto B12;
         if (x20 == 0) goto B9;
         _ = UserProfileHonor.Type;
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B8;
+        // cmp w0, #2
+        if (ArmCondition.NE) goto B5;
+
+    B12:
+        return Result();
+
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         MasterDataManager.GetMasterHonor(/* … */);
@@ -1427,8 +1446,6 @@ class HonorUtility
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-
-    B8:
         return Result();
 
     B9:
@@ -1517,12 +1534,11 @@ class HonorUtility
         _ = UnityEngine.UI.Graphic.rectTransform;
         if (x0 == 0) goto B35;
         _ = UnityEngine.RectTransform.rect;
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B14:
-        // fcmp s0, s3
-        // fcmp s0, s1
+    B37:
+        // fcmp s0, s2
         // fcmp s1, s0
         if (x0 == 0) goto B35;
         _ = UnityEngine.UI.Graphic.rectTransform;
@@ -1541,12 +1557,11 @@ class HonorUtility
         _ = UnityEngine.UI.Graphic.rectTransform;
         if (x0 == 0) goto B35;
         _ = UnityEngine.RectTransform.rect;
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B24:
-        // fcmp s0, s3
-        // fcmp s0, s1
+    B39:
+        // fcmp s0, s2
         // fcmp s1, s0
         if (x0 == 0) goto B35;
         _ = UnityEngine.UI.Graphic.rectTransform;

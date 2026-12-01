@@ -31,10 +31,10 @@ class CommonButtonContent
 
     private void SetEnableChangeVocalButton(bool enableChangeVocal)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

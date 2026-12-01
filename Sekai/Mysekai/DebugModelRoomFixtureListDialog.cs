@@ -26,14 +26,14 @@ class DebugModelRoomFixtureListDialog
 
     public void Initialize(List<MasterMysekaiFixture> fixtures, Action<MasterMysekaiFixture> onClickOK)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -46,7 +46,7 @@ class DebugModelRoomFixtureListDialog
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -71,7 +71,7 @@ class DebugModelRoomFixtureListDialog
 
     private void OnClickCell(string fixtureId)
     {
-        // Generated implementations: 2, 96 bytes total.
+        // Generated implementations: 2, 92 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -93,7 +93,7 @@ class DebugModelRoomFixtureListDialog
         if (w0 == 0) goto B8;
 
     B5:
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B16;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;
         goto B13;
@@ -102,7 +102,7 @@ class DebugModelRoomFixtureListDialog
         UnresolvedCall();
         TailCall(Unresolved);
 
-    B9:
+    B16:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;

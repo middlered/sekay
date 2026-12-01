@@ -21,12 +21,12 @@ class AvatarEmoticonSpriteView
 
     public UniTask DestroyGameObject(CancellationToken ct)
     {
-        // Async MoveNext: 1116 bytes, 66 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1088 bytes, 64 blocks, 27 conditional branches.
+        // Generated implementations: 2, 1100 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -38,10 +38,10 @@ class AvatarEmoticonSpriteView
     public void Dispose()
     {
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -53,12 +53,12 @@ class AvatarEmoticonSpriteView
 
     public UniTask DisposeAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1124 bytes, 62 blocks, 28 conditional branches.
-        // Generated implementations: 2, 1136 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1076 bytes, 59 blocks, 25 conditional branches.
+        // Generated implementations: 2, 1088 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -69,44 +69,42 @@ class AvatarEmoticonSpriteView
 
     public void DisposeImmediate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         _ = UnityEngine.Component.gameObject;
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B7:
-        if (w8 == 0) goto B11;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
     B10:
         SoundUtility.StopSe(/* … */);
 
-    B11:
+    B16:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         UnityEngine.Object.Destroy(/* … */);
+
+    B3:
         return;
     }
 
     private UniTask EndAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1932 bytes, 127 blocks, 53 conditional branches.
+        // Async MoveNext: 1908 bytes, 125 blocks, 51 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: UnityEngine.Animator.GetCurrentAnimatorStateInfo x1
@@ -114,11 +112,11 @@ class AvatarEmoticonSpriteView
         // Async call: UnityEngine.AnimatorStateInfo.get_length x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Object.op_Equality x3
-        // Generated implementations: 2, 1944 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1920 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -135,7 +133,8 @@ class AvatarEmoticonSpriteView
     B2:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (w8 == 0) goto B7;
         TailCall(Sekai.SoundUtility.FadePlaySe);
 
@@ -149,11 +148,12 @@ class AvatarEmoticonSpriteView
 
     public void FadeSeVolume(string input)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (w8 == 0) goto B6;
         TailCall(Sekai.SoundUtility.FadeSeVolume);
 
@@ -167,11 +167,12 @@ class AvatarEmoticonSpriteView
 
     public void FadeStopSe(string input)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (w8 == 0) goto B6;
         TailCall(Sekai.SoundUtility.FadeStopSe);
 
@@ -208,14 +209,15 @@ class AvatarEmoticonSpriteView
     B2:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B9;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B7:
+    B13:
         SoundUtility.PlayRandomSe3d(/* … */);
 
     B8:
@@ -233,7 +235,8 @@ class AvatarEmoticonSpriteView
     B2:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -262,11 +265,11 @@ class AvatarEmoticonSpriteView
         if (x23 == 0) goto B17;
         UnityEngine.Transform.SetParent(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B6:
-        if (x22 == 0) goto B17;
+    B20:
+        if (x0 == 0) goto B17;
         UnityEngine.Transform.set_localPosition(/* … */);
         Mysekai.AvatarEmoticonSpriteView.SetupPlayLabel(/* … */);
         Mysekai.AvatarEmoticonSpriteView.SetupAnimationClipSoundEvent(/* … */);
@@ -353,46 +356,70 @@ class AvatarEmoticonSpriteView
 
     private void SetupPlayLabel()
     {
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B37;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B41;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B15;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B25;
-        TailJumpIndirect(x10);
-        TailCall(Sekai.Mysekai.AvatarEmoticonSpriteView.PlaySe);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if (ArmCondition.NE) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B5:
-        if (w8 == 0) goto B25;
+    B35:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
+        if (w8 == 0) goto B26;
+        TailCall(Sekai.SoundUtility.FadeStopSe);
+
+    B37:
+        if (w8 == 0) goto B45;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if (w8 == 0) goto B27;
         TailCall(Sekai.SoundUtility.StopSe);
+
+    B41:
         if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B25;
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if (w8 != 0) goto B14;
         UnresolvedCall();
 
     B14:
         TailCall(Sekai.SoundUtility.FadePlaySe);
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
-    B17:
-        if (w8 == 0) goto B25;
+    B44:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if (w8 == 0) goto B28;
         TailCall(Sekai.SoundUtility.FadeSeVolume);
-        if ((w8 & (1UL << 0)) != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
-        if (w8 == 0) goto B25;
-        if (w8 == 0) goto B26;
-        TailCall(Sekai.SoundUtility.FadeStopSe);
 
     B25:
         return;
+
+    B45:
+        TailCall(Sekai.Mysekai.AvatarEmoticonSpriteView.PlaySe);
+
+    B28:
+        UnresolvedCall();
+        TailCall(Sekai.SoundUtility.FadeSeVolume);
 
     B26:
         UnresolvedCall();
@@ -401,19 +428,16 @@ class AvatarEmoticonSpriteView
     B27:
         UnresolvedCall();
         TailCall(Sekai.SoundUtility.StopSe);
-
-    B28:
-        UnresolvedCall();
-        TailCall(Sekai.SoundUtility.FadeSeVolume);
     }
 
     public void StopSe()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (w8 == 0) goto B6;
         TailCall(Sekai.SoundUtility.StopSe);
 
@@ -446,17 +470,17 @@ class AvatarEmoticonSpriteView
 
     private UniTask WaitAndDelete(CancellationToken ct)
     {
-        // Async MoveNext: 1340 bytes, 79 blocks, 33 conditional branches.
+        // Async MoveNext: 1328 bytes, 78 blocks, 32 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.SoundUtility.StopSe x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.Object.Destroy x1
-        // Generated implementations: 2, 1352 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1340 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

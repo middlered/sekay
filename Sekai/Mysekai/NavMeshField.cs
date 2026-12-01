@@ -5,10 +5,10 @@ class NavMeshField
 {
     public NavMeshField()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -51,28 +51,16 @@ class NavMeshField
     B15:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B18;
-        goto B22;
 
-    B17:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B22;
-
-    B18:
-        if (x0 == 0) goto B33;
-        UnityEngine.AI.NavMeshSurface.RemoveData(/* … */);
-        if (x0 == 0) goto B33;
-        UnresolvedCall();
-        if (x0 == 0) goto B33;
-        UnityEngine.AI.NavMeshSurface.AddData(/* … */);
-
-    B22:
+    B35:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
+
+    B36:
         UnresolvedCall();
 
-    B24:
-        if (x22 == 0) goto B33;
+    B37:
+        if (x0 == 0) goto B33;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x22 == 0) goto B33;
         if (w8 != 0) goto B28;
@@ -89,6 +77,22 @@ class NavMeshField
         if (x23 == 0) goto B33;
         if (x8 == 0) goto B33;
         TailCall(Sekai.Mysekai.NavMeshField.SetUp);
+
+    B17:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B35;
+
+    B18:
+        if (x0 == 0) goto B33;
+        UnityEngine.AI.NavMeshSurface.RemoveData(/* … */);
+        if (x0 == 0) goto B33;
+        UnresolvedCall();
+        if (x0 == 0) goto B33;
+        UnityEngine.AI.NavMeshSurface.AddData(/* … */);
+        _ = UnityEngine.Component.transform;
+        if ((w8 & (1UL << 0)) == 0) goto B36;
+        goto B37;
 
     B33:
         UnresolvedCall();
@@ -110,20 +114,20 @@ class NavMeshField
 
     B2:
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B26;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B24;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnresolvedCall();
 
-    B5:
+    B26:
         Mysekai.NavMeshField.InitializeNavMesh(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B7:
-        if (x22 == 0) goto B24;
+    B28:
+        if (x0 == 0) goto B24;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x22 == 0) goto B24;
         if (w8 != 0) goto B11;
@@ -143,7 +147,7 @@ class NavMeshField
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
         MasterDataManager.GetMasterMysekaiSiteLayout(/* … */);
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B32;
         if (w8 != 0) goto B19;
 
     B18:
@@ -152,11 +156,11 @@ class NavMeshField
     B19:
         TailCall(Sekai.Mysekai.NavMeshField.SetUp);
 
-    B20:
-        if (w8 != 0) goto B22;
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B22:
+    B33:
         if (w8 != 0) goto B19;
         goto B18;
 
@@ -169,7 +173,7 @@ class NavMeshField
 
     public UniTask InitializeAsync(int siteId)
     {
-        // Async MoveNext: 1620 bytes, 98 blocks, 38 conditional branches.
+        // Async MoveNext: 1572 bytes, 95 blocks, 35 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetMysekaiAgentTypeId x1
         // Async call: Sekai.Mysekai.NavMeshField.InitializeNavMesh x1
@@ -179,11 +183,11 @@ class NavMeshField
         // Async call: UnityEngine.LayerMask.GetMask x1
         // Async call: UnityEngine.LayerMask.op_Implicit x1
         // Async call: UnityEngine.Transform.set_localPosition x1
-        // Generated implementations: 2, 1632 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1584 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -241,24 +245,24 @@ class NavMeshField
 
     public UniTask<bool> RebuildNavMesh(CancellationToken token)
     {
-        // Async MoveNext: 1356 bytes, 83 blocks, 31 conditional branches.
+        // Async MoveNext: 1316 bytes, 80 blocks, 28 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Cysharp.Threading.Tasks.UnityAsyncExtensions.ToUniTask x1
         // Async call: System.String.Concat x1
         // Async call: UnityEngine.AI.NavMeshSurface.BuildNavMesh x1
         // Async call: UnityEngine.AI.NavMeshSurface.UpdateNavMesh x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1448 bytes total.
+        // Generated implementations: 2, 1408 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -288,7 +292,7 @@ class NavMeshField
 
     public void SetUp(float x, float y, float z, Action onCompleted)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -315,7 +319,7 @@ class NavMeshField
 
     public UniTask SetUpAsync(int siteId)
     {
-        // Async MoveNext: 1492 bytes, 81 blocks, 26 conditional branches.
+        // Async MoveNext: 1500 bytes, 81 blocks, 26 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSiteLayout x1
@@ -324,11 +328,11 @@ class NavMeshField
         // Async call: UnityEngine.AI.NavMeshBuildSettings.get_agentRadius x1
         // Async call: UnityEngine.AI.NavMeshData.get_sourceBounds x1
         // Async call: UnityEngine.AI.NavMeshSurface.GetBuildSettings x1
-        // Generated implementations: 2, 1504 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1512 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -338,7 +342,7 @@ class NavMeshField
 
     public UniTask SetUpMyRoomField(int siteId, CancellationToken token)
     {
-        // Async MoveNext: 1304 bytes, 70 blocks, 23 conditional branches.
+        // Async MoveNext: 1312 bytes, 70 blocks, 23 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSiteLayout x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetMysekaiRank x1
@@ -346,11 +350,11 @@ class NavMeshField
         // Async call: UnityEngine.AI.NavMeshBuildSettings.get_agentRadius x1
         // Async call: UnityEngine.AI.NavMeshData.get_sourceBounds x1
         // Async call: UnityEngine.AI.NavMeshSurface.GetBuildSettings x1
-        // Generated implementations: 2, 1316 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1324 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

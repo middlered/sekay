@@ -11,9 +11,10 @@ class UIPartsLeftTabListCellBase
     protected virtual void OnClick()
     {
         if (x1 == 0) goto B9;
-        if (w8 == 0) goto B6;
-        if (x8 == 0) goto B4;
-        CallIndirect(x9);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        if (x9 == 0) goto B4;
+        CallIndirect(x10);
         if (x1 == 0) goto B9;
 
     B4:
@@ -46,7 +47,6 @@ class UIPartsLeftTabListCellBase
         if (x8 == 0) goto B4;
         if (x9 == 0) goto B4;
         if (x0 == 0) goto B4;
-        // cmp w8, #0
         TailCall(UnityEngine.GameObject.SetActive);
 
     B4:
@@ -86,19 +86,19 @@ class UIPartsLeftTabListCellBase
 
     protected void SetLocked(bool isLocked)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsLeftTabListCellView.SetLocked);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected virtual void SetSelected(bool isSelected)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -141,7 +141,6 @@ class UIPartsLeftTabListCellBase
         if (x8 == 0) goto B11;
         if (x9 == 0) goto B11;
         if (x0 == 0) goto B11;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;

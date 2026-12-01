@@ -59,11 +59,11 @@ class CharacterShadowBase
 
     public void ReSetup(Transform targetTransform, CharacterModel characterModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
@@ -89,20 +89,20 @@ class CharacterShadowBase
 
     public void SetDrawEnable(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Renderer.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(Transform targetTransform, CharacterModel characterModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;

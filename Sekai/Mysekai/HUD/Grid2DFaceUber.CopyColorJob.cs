@@ -11,17 +11,17 @@ class Grid2DFaceUber.CopyColorJob
     B2:
         // cmp w8, #1
         if (ArmCondition.LT) goto B7;
-        goto B5;
+        goto B9;
 
-    B4:
+    B8:
         Mysekai.HUD.Grid2DFaceUber.PackGridFillState(/* … */);
-        // cmp w21, w8
+        // cmp w21, w9
         if (ArmCondition.GE) goto B7;
 
-    B5:
-        if (w8 != 0) goto B4;
+    B9:
+        if (w8 != 0) goto B8;
         UnresolvedCall();
-        goto B4;
+        goto B8;
 
     B7:
         return;

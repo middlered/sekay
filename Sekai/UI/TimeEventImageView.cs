@@ -66,29 +66,29 @@ class TimeEventImageView
         if (x0 == 0) goto B18;
         UnityEngine.Behaviour.set_enabled(/* … */);
         // cmp w20, #3
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B22;
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B21;
         // cmp w20, #1
-        if (ArmCondition.NE) goto B13;
+        if (ArmCondition.NE) goto B23;
         if (x0 == 0) goto B18;
         UnityEngine.UI.Image.set_sprite(/* … */);
         if (x0 != 0) goto B15;
         goto B18;
 
-    B7:
+    B21:
         if (x0 == 0) goto B18;
         UnityEngine.UI.Image.set_sprite(/* … */);
         if (x0 != 0) goto B15;
         goto B18;
 
-    B10:
+    B22:
         if (x0 == 0) goto B18;
         UnityEngine.UI.Image.set_sprite(/* … */);
         if (x0 != 0) goto B15;
         goto B18;
 
-    B13:
+    B23:
         if (x0 == 0) goto B18;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B18;

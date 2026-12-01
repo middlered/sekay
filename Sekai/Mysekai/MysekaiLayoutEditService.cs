@@ -70,7 +70,7 @@ class MysekaiLayoutEditService
 
     public UniTask<UserMysekaiHousingEditLayoutResponse> PostUserMysekaiSaveLayout(int siteId, MysekaiSiteModel model, Nullable<int> phenomenaId)
     {
-        // Async MoveNext: 2420 bytes, 148 blocks, 52 conditional branches.
+        // Async MoveNext: 2372 bytes, 145 blocks, 49 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
@@ -87,17 +87,17 @@ class MysekaiLayoutEditService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2532 bytes total.
+        // Generated implementations: 3, 2484 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

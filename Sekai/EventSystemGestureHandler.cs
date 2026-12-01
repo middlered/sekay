@@ -122,10 +122,15 @@ class EventSystemGestureHandler
     B2:
         _ = UnityEngine.Time.realtimeSinceStartup;
         if (x19 == 0) goto B16;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         // fcmp s0, s1
-        if (ArmCondition.HI) goto B13;
-        if (w8 == 0) goto B10;
+        if (ArmCondition.LS) goto B19;
+
+    B13:
+        return;
+
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         if (x0 == 0) goto B8;
 
     B7:
@@ -142,12 +147,7 @@ class EventSystemGestureHandler
         if (x0 == 0) goto B16;
         _ = UnityEngine.Time.realtimeSinceStartup;
         // fcmp s0, s1
-        if (ArmCondition.PL) goto B14;
-
-    B13:
-        return;
-
-    B14:
+        if (ArmCondition.MI) goto B13;
         _ = UnityEngine.Time.realtimeSinceStartup;
         if (x0 != 0) goto B7;
         goto B8;

@@ -59,7 +59,7 @@ class ScreenLayerMysekaiMultiplayUI
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B15;
         goto B14;
 
     B4:
@@ -71,7 +71,7 @@ class ScreenLayerMysekaiMultiplayUI
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B14;
 
-    B6:
+    B15:
         UnresolvedCall();
         if (x0 == 0) goto B14;
         CallIndirect(x9);
@@ -106,7 +106,7 @@ class ScreenLayerMysekaiMultiplayUI
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B17;
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.IsVisiting(/* … */);
         if (w0 == 0) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -116,24 +116,21 @@ class ScreenLayerMysekaiMultiplayUI
         UnresolvedCall();
         return Result();
 
-    B7:
-
-    B8:
-        return Result();
-
     B9:
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B16;
         Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
-        if (w8 == 0) goto B8;
-        goto B13;
-
-    B12:
-        UnresolvedCall();
-        Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
-        if (w8 == 0) goto B8;
+        if (w0 == 0) goto B17;
 
     B13:
         UnresolvedCall();
+        return Result();
+
+    B16:
+        UnresolvedCall();
+        Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
+        if (w0 != 0) goto B13;
+
+    B17:
         return Result();
 
     B14:
@@ -202,7 +199,7 @@ class ScreenLayerMysekaiMultiplayUI
 
     private void OnClickMotion()
     {
-        // Generated implementations: 1, 276 bytes total.
+        // Generated implementations: 1, 272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -270,21 +267,21 @@ class ScreenLayerMysekaiMultiplayUI
     B6:
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B29;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B31;
 
     B9:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B12;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B31:
         UnresolvedCall();
-        goto B13;
+        goto B32;
 
     B12:
 
-    B13:
-        CallIndirect(x8);
+    B32:
+        CallIndirect(x9);
         System.Int64.Parse(/* … */);
         ScreenLayerMysekaiMultiplayUI.GetMysekaiReportCategoryData(/* … */);
         UnresolvedCall();
@@ -340,7 +337,7 @@ class ScreenLayerMysekaiMultiplayUI
 
     private void OnClickStamp()
     {
-        // Generated implementations: 1, 276 bytes total.
+        // Generated implementations: 1, 272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -379,7 +376,7 @@ class ScreenLayerMysekaiMultiplayUI
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B13;
         goto B12;
 
     B4:
@@ -391,7 +388,7 @@ class ScreenLayerMysekaiMultiplayUI
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B12;
 
-    B6:
+    B13:
         UnresolvedCall();
         ScreenLayerMysekaiMultiplayUI.ShowsFooterButton(/* … */);
         if (w0 == 0) goto B11;
@@ -431,16 +428,16 @@ class ScreenLayerMysekaiMultiplayUI
         if (x0 == 0) goto B20;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B20;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B24;
 
     B10:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B25;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B24:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x19 == 0) goto B20;
 
     B13:
@@ -458,8 +455,8 @@ class ScreenLayerMysekaiMultiplayUI
     B18:
         return;
 
-    B19:
-        CallIndirect(x8);
+    B25:
+        CallIndirect(x9);
         if (x19 != 0) goto B13;
 
     B20:
@@ -511,7 +508,7 @@ class ScreenLayerMysekaiMultiplayUI
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B12;
+        if (x21 == 0) goto B12;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B12:
@@ -589,16 +586,16 @@ class ScreenLayerMysekaiMultiplayUI
 
     public override void OnWillExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         Mysekai.EventDispatcher.Remove(/* … */);
         TailCall(Sekai.ScreenLayer.OnWillExit);
 
@@ -795,7 +792,7 @@ class ScreenLayerMysekaiMultiplayUI
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B31;
         Mysekai.GameStateManager.HasContext(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B28;
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.IsCapturing(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B28;
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.IsVisiting(/* … */);
@@ -826,16 +823,16 @@ class ScreenLayerMysekaiMultiplayUI
 
     private bool ShowsProfileButton()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+        if ((w8 & (1UL << 0)) == 0) goto B35;
 
-    B2:
-        if (w8 == 0) goto B6;
+    B33:
+        if ((w8 & (1UL << 0)) == 0) goto B6;
 
     B3:
         goto B17;
 
-    B4:
+    B34:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -845,11 +842,11 @@ class ScreenLayerMysekaiMultiplayUI
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
 
-    B5:
+    B35:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
@@ -933,26 +930,24 @@ class ScreenLayerMysekaiMultiplayUI
     B2:
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B7;
-        if (w8 == 0) goto B6;
-        if (w8 == 0) goto B7;
-
-    B5:
-        return;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B7:
         ScreenLayerMysekaiMultiplayUI.ShowsFooterButton(/* … */);
         if (w0 == 0) goto B10;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         ScreenLayerMysekaiMultiplayUI.Show(/* … */);
         TailCall(Sekai.ScreenLayerMysekaiMultiplayUI.HideOwnerProfileButton);
 
     B10:
         if (w8 == 0) goto B5;
         ScreenLayerMysekaiMultiplayUI.Hide(/* … */);
+
+    B5:
         return;
     }
 

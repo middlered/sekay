@@ -17,7 +17,7 @@ class ScreenLayerStampSetting
 
     private UserStampFavoriteRequest CreateRequest()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -102,77 +102,76 @@ class ScreenLayerStampSetting
         UnresolvedCall();
         if (x0 == 0) goto B81;
 
-    B35:
+    B83:
         UnresolvedCall();
         CallConstructor<UserStampFavorite>(/* … */);
-        if (x24 == 0) goto B37;
+        if (x23 == 0) goto B84;
         UnresolvedCall();
         if (x0 == 0) goto B80;
 
-    B37:
-        // cmp x22, x8
+    B84:
+        // cmp x19, x8
         if (ArmCondition.HS) goto B79;
         UnresolvedCall();
-        // cmp x22, x8
+        // cmp x19, x8
         if (ArmCondition.HS) goto B79;
         if (x0 == 0) goto B78;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B78;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x19 == 0) goto B78;
-        // cmp x22, x8
+        if (x26 == 0) goto B78;
+        // cmp x19, x8
         if (ArmCondition.HS) goto B79;
         if (x8 == 0) goto B78;
-        // cmp x22, #0x14
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.LO) goto B83;
 
-    B46:
+    B89:
         UnresolvedCall();
         CallConstructor<UserStampFavorite>(/* … */);
-        if (x24 == 0) goto B48;
+        if (x23 == 0) goto B90;
         UnresolvedCall();
         if (x0 == 0) goto B80;
 
-    B48:
-        // cmp x28, x8
+    B90:
+        // cmp x25, x8
         if (ArmCondition.HS) goto B79;
         UnresolvedCall();
-        // cmp x28, x8
+        // cmp x25, x8
         if (ArmCondition.HS) goto B79;
         if (x0 == 0) goto B78;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B78;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x24 == 0) goto B78;
-        // cmp x28, x8
+        if (x26 == 0) goto B78;
+        // cmp x25, x8
         if (ArmCondition.HS) goto B79;
         if (x8 == 0) goto B78;
-        // cmp x22, #0x14
-        if (ArmCondition.NE) goto B46;
+        // cmp x25, #0x28
+        if (ArmCondition.NE) goto B89;
 
-    B57:
+    B96:
         UnresolvedCall();
         CallConstructor<UserStampFavorite>(/* … */);
-        if (x24 == 0) goto B59;
+        if (x23 == 0) goto B97;
         UnresolvedCall();
         if (x0 == 0) goto B80;
 
-    B59:
-        // cmp x28, x8
+    B97:
+        // cmp x25, x8
         if (ArmCondition.HS) goto B79;
         UnresolvedCall();
-        // cmp x28, x8
+        // cmp x25, x8
         if (ArmCondition.HS) goto B79;
         if (x0 == 0) goto B78;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B78;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x24 == 0) goto B78;
-        // cmp x28, x8
+        if (x26 == 0) goto B78;
+        // cmp x25, x8
         if (ArmCondition.HS) goto B79;
         if (x8 == 0) goto B78;
-        // cmp x22, #0x14
-        if (ArmCondition.NE) goto B57;
+        // cmp x25, #0x3c
+        if (ArmCondition.NE) goto B96;
         if (w8 == 0) goto B70;
         if (x20 != 0) goto B74;
         goto B71;
@@ -352,16 +351,16 @@ class ScreenLayerStampSetting
     private bool IsContainsFavoriteStamp(int currentTabIndex, int stampId)
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerStampSetting.<>c__DisplayClass66_0>(/* … */);
         if (x22 == 0) goto B5;
         if (x0 == 0) goto B5;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -401,14 +400,14 @@ class ScreenLayerStampSetting
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B7;
@@ -421,7 +420,7 @@ class ScreenLayerStampSetting
     private void OnClickItem(StampSettingCell.ViewData data)
     {
         // Generated implementations: 3, 472 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -437,9 +436,9 @@ class ScreenLayerStampSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerStampSetting.<>c__DisplayClass52_0>(/* … */);
         if (x21 == 0) goto B31;
         UnresolvedCall();
         if (x8 == 0) goto B31;
@@ -669,7 +668,7 @@ class ScreenLayerStampSetting
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         ScreenLayerStampSetting.Setup(/* … */);
         if (w8 == 0) goto B5;
 
@@ -680,7 +679,7 @@ class ScreenLayerStampSetting
     B3:
         TailCall(Sekai.ScreenManager.ShowBackground);
 
-    B4:
+    B9:
         UnresolvedCall();
         ScreenLayerStampSetting.Setup(/* … */);
         if (w8 != 0) goto B2;
@@ -721,25 +720,36 @@ class ScreenLayerStampSetting
 
     private void OnTabFavoriteSelectIndexChanged(int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
+        goto B3;
+
+    B22:
+        if (x0 == 0) goto B20;
+
+    B23:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B20;
+        FavoriteStampCell.Clear(/* … */);
+        // cmp w20, #0x14
+        if (ArmCondition.EQ) goto B19;
 
     B3:
         if (x0 == 0) goto B20;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B20;
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B22;
         if (x0 == 0) goto B20;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         // cmp w21, #0
-        if (ArmCondition.LE) goto B16;
+        if (ArmCondition.LE) goto B25;
         if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B20;
@@ -751,23 +761,16 @@ class ScreenLayerStampSetting
         if (ArmCondition.NE) goto B3;
         goto B19;
 
-    B15:
+    B25:
+        if (x0 != 0) goto B23;
 
-    B16:
-        if (x0 == 0) goto B20;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B20;
-        FavoriteStampCell.Clear(/* … */);
-        // cmp w20, #0x14
-        if (ArmCondition.NE) goto B3;
+    B20:
+        UnresolvedCall();
 
     B19:
         ScreenLayerStampSetting.UpdateMarks(/* … */);
         ScreenLayerStampSetting.UpdateNameEditInputFieldText(/* … */);
         return;
-
-    B20:
-        UnresolvedCall();
     }
 
     private void OnTabSelectIndexChanged(int index)
@@ -775,7 +778,7 @@ class ScreenLayerStampSetting
         ScreenLayerStampSetting.UpdateViewStamp(/* … */);
         ScreenLayerStampSetting.UpdateEmptyText(/* … */);
         ScreenLayerStampSetting.SortAllStamps(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -811,12 +814,12 @@ class ScreenLayerStampSetting
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1010,7 +1013,7 @@ class ScreenLayerStampSetting
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerStampSetting.<>c__DisplayClass47_0>(/* … */);
         if (x22 == 0) goto B12;
 
     B5:
@@ -1019,7 +1022,7 @@ class ScreenLayerStampSetting
         if (x23 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerStampSetting.<>c__DisplayClass47_1>(/* … */);
         if (x23 == 0) goto B12;
         UnresolvedCall();
 
@@ -1218,20 +1221,20 @@ class ScreenLayerStampSetting
 
     private void UpdateData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         ScreenLayerStampSetting.CreateRequest(/* … */);
         UnresolvedCall();
         CallConstructor<PatchUserStampFavoriteAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B4;
+        if (x22 == 0) goto B4;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -1323,12 +1326,12 @@ class ScreenLayerStampSetting
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1541,25 +1544,25 @@ class ScreenLayerStampSetting
 
     B53:
         UnresolvedCall();
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
 
-    B62:
+    B67:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B66;
+        if (ArmCondition.NE) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B37;
         goto B44;
 
-    B66:
+    B69:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1581,16 +1584,16 @@ class ScreenLayerStampSetting
 
     private bool get__isFiltering()
     {
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B8;
         // cmp w8, #0x1a
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         // cmp w8, #0
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

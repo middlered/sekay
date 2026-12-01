@@ -34,22 +34,20 @@ class FixtureLayoutData
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B4:
+    B29:
         Mysekai.GridSize.op_Implicit(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B31;
         UnresolvedCall();
 
-    B6:
+    B31:
         Mysekai.FieldUtility.ConvertGridSize(/* … */);
-        // cmp w20, #0
-        // cmp w21, #0
         // cmp w8, #0x20
-        if (ArmCondition.HI) goto B12;
+        if (ArmCondition.HI) goto B33;
         // cmp w8, #0x10
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B34;
         // cmp w8, #0x20
         if (ArmCondition.NE) goto B24;
         if (w9 != 0) goto B11;
@@ -59,9 +57,9 @@ class FixtureLayoutData
         CallConstructor<Mysekai.GridPosition>(/* … */);
         goto B23;
 
-    B12:
+    B33:
         // cmp w8, #0x40
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B35;
         // cmp w8, #0x80
         if (ArmCondition.NE) goto B24;
         if (w9 != 0) goto B16;
@@ -71,7 +69,7 @@ class FixtureLayoutData
         CallConstructor<Mysekai.GridPosition>(/* … */);
         goto B23;
 
-    B17:
+    B34:
         if (w9 != 0) goto B19;
         UnresolvedCall();
 
@@ -79,7 +77,7 @@ class FixtureLayoutData
         CallConstructor<Mysekai.GridPosition>(/* … */);
         goto B23;
 
-    B20:
+    B35:
         if (w9 != 0) goto B22;
         UnresolvedCall();
 
@@ -114,15 +112,15 @@ class FixtureLayoutData
 
     public Vector3Int GetCurrentGridSize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         Mysekai.GridSize.op_Implicit(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         Mysekai.FieldUtility.ConvertGridSize(/* … */);
         return Result();
     }
@@ -168,15 +166,15 @@ class FixtureLayoutData
 
     private Vector3 GetOffsetPosition()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         Mysekai.GridSize.op_Implicit(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         Mysekai.FieldUtility.ConvertGridSize(/* … */);
         return Result();
     }
@@ -291,23 +289,21 @@ class FixtureLayoutData
 
     public void RotationSquareToRight()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B13:
+        if (w8 == 0) goto B16;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B17;
 
-    B6:
+    B15:
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B12;
+
+    B7:
         _ = System.Array.Length;
         if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
@@ -323,13 +319,23 @@ class FixtureLayoutData
         Mysekai.FixtureLayoutData.RotationTile(/* … */);
         return;
 
+    B16:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B15;
+
+    B17:
+        UnresolvedCall();
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B7;
+
     B12:
         UnresolvedCall();
     }
 
     private void RotationTile()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -337,14 +343,14 @@ class FixtureLayoutData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         Mysekai.FixtureLayoutData.GetSquareMin(/* … */);
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         if ((w8 & (1UL << 0)) == 0) goto B13;
 
     B4:
         UnresolvedCall();
-        if (w0 != 0) goto B14;
+        if (w0 != 0) goto B24;
 
     B5:
         if (w8 == 0) goto B19;
@@ -383,11 +389,11 @@ class FixtureLayoutData
         UnresolvedCall();
         if (w0 == 0) goto B5;
 
-    B14:
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B16:
+    B25:
         if (w8 != 0) goto B18;
         UnresolvedCall();
 

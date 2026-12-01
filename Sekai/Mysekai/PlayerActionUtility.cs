@@ -50,12 +50,12 @@ class PlayerActionUtility
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -156,7 +156,7 @@ class PlayerActionUtility
 
     public static ICollisionObject[] GetNearCollisionObjects()
     {
-        // Generated implementations: 1, 340 bytes total.
+        // Generated implementations: 1, 316 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

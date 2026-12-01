@@ -54,15 +54,9 @@ class OneWordCategoryVoicePageController
         if (x0 == 0) goto B6;
         System.String.Replace(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.Voice.CharacterArchiveVoicePlayDialogVoiceConfiguration>(/* … */);
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B6;
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.Voice.CharacterArchiveVoicePlayDialogViewData>(/* … */);
         return Result();
 
     B6:
@@ -71,7 +65,7 @@ class OneWordCategoryVoicePageController
 
     private void DownloadVoiceAssetBundle(VoicePageOneWordCellViewData viewData)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -241,10 +235,7 @@ class OneWordCategoryVoicePageController
         if (x0 == 0) goto B15;
         _ = MasterCharacterArchiveVoiceModel.IsNextGrade;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.ScreenLayerCharacterArchiveLive2DVoicePlayer.Configuration>(/* … */);
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B15;
         ScreenManager.FadeOutLayer(/* … */);
@@ -254,15 +245,12 @@ class OneWordCategoryVoicePageController
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B15;
+        if (x23 == 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B15;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x0 == 0) goto B15;
-        TailCall(Sekai.TalkWindow.Init);
+        TailCall(Sekai.CharacterArchive.ScreenLayerCharacterArchiveLive2DVoicePlayer.Initialize);
 
     B15:
         UnresolvedCall();
@@ -271,7 +259,7 @@ class OneWordCategoryVoicePageController
     private void PlayTextOnlyVoice(VoicePageOneWordCellViewData viewData)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -279,21 +267,21 @@ class OneWordCategoryVoicePageController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.CreateVoicePlayDialogViewData(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B10;
 
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B6:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B12;
+        if (x23 == 0) goto B12;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B12;
@@ -508,19 +496,19 @@ class OneWordCategoryVoicePageController
 
     private bool Sekai.CharacterArchive.Voice.IVoicePageController.get_IsEnabledUnitFilter()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private int Sekai.CharacterArchive.Voice.IVoicePageController.get_PageCount()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -531,10 +519,10 @@ class OneWordCategoryVoicePageController
 
     private SortFilterDisplayStatus Sekai.CharacterArchive.Voice.IVoicePageController.get_SortFilterDisplayStatus()
     {
-        if (x9 == 0) goto B2;
+        if (x9 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

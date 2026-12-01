@@ -30,12 +30,12 @@ class SiteEnvironmentEditState
 
     public override UniTask OnClickFixtureSelectCell(FixtureSelectorEventData eventData, CancellationToken ct)
     {
-        // Async MoveNext: 208 bytes, 10 blocks, 6 conditional branches.
-        // Generated implementations: 2, 220 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 200 bytes, 10 blocks, 5 conditional branches.
+        // Generated implementations: 2, 212 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

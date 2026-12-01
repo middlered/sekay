@@ -10,8 +10,8 @@ class FloorView
 
     public void ChangeFloorAppearance(Texture2D texture, string assetBundleName)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
 
     B2:
         if (w8 == 0) goto B7;
@@ -23,13 +23,13 @@ class FloorView
     B4:
         return;
 
-    B5:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B6:
         Mysekai.FloorView.Setup(/* … */);
@@ -115,10 +115,10 @@ class FloorView
     B2:
         if (x21 == 0) goto B14;
         _ = UnityEngine.Object.name;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B5:
+    B17:
         System.Text.RegularExpressions.Regex.Match(/* … */);
         if (x0 == 0) goto B14;
         CallIndirect(x9);

@@ -5,7 +5,7 @@ class StaticUserMysekaiCharacterTalkWithReadHistory
 {
     public static ICollection<MysekaiTalkData> ToMysekaiTalkData(ICollection<UserMysekaiCharacterTalkWithReadHistory> data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13,7 +13,7 @@ class StaticUserMysekaiCharacterTalkWithReadHistory
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B65:
         if (x20 == 0) goto B54;
         if (x9 == 0) goto B7;
 
@@ -149,21 +149,21 @@ class StaticUserMysekaiCharacterTalkWithReadHistory
 
     B55:
         UnresolvedCall();
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
 
-    B60:
+    B67:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B64;
+        if (ArmCondition.NE) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B40;
         goto B47;
 
-    B64:
+    B69:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

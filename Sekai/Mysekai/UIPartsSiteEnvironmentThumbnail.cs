@@ -20,52 +20,53 @@ class UIPartsSiteEnvironmentThumbnail
 
     B2:
         UnresolvedCall();
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B7;
         UnityEngine.UI.Selectable.set_interactable(/* … */);
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B7;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x9 == 0) goto B16;
-        if (w9 == 0) goto B9;
-        if (w8 != 0) goto B8;
+        if (x8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B8:
+    B21:
         AssetBundleNames.GetMysekaiPhenomenaThumbnail(/* … */);
-        goto B15;
+        goto B26;
 
     B9:
-        if (x23 == 0) goto B16;
-        if (x9 == 0) goto B16;
-        if (w8 != 0) goto B13;
+        if (x23 == 0) goto B7;
+        if (x8 == 0) goto B7;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B13:
+    B25:
         AssetBundleNames.GetMysekaiPhenomenaThumbnail(/* … */);
-        if (x8 == 0) goto B16;
+        if (x8 == 0) goto B7;
 
-    B15:
+    B26:
         CallIndirect(x9);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
 
-    B16:
+    B7:
         UnresolvedCall();
     }
 
     public bool get_Interactable()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MasterMysekaiPhenomena get_MasterPhenomena()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

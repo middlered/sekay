@@ -5,10 +5,10 @@ class FieldCameraManager
 {
     public FieldCameraManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiSingletonMonoBehaviour<object>..ctor);
     }
 
@@ -21,12 +21,26 @@ class FieldCameraManager
     {
         if (x1 == 0) goto B5;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B4;
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.FieldCamera.OnDrag);
+        if (ArmCondition.NE) goto B13;
+        if (x19 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B4:
+    B2:
+        if (x0 == 0) goto B5;
+        UnresolvedCall();
+        if (x0 == 0) goto B13;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B13;
+        // cmp x10, x9
+        if (ArmCondition.EQ) goto B14;
+
+    B13:
         return;
+
+    B14:
+        TailJumpIndirect(x2);
 
     B5:
         UnresolvedCall();
@@ -36,12 +50,26 @@ class FieldCameraManager
     {
         if (x1 == 0) goto B5;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B4;
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.FieldCamera.OnDuoDrag);
+        if (ArmCondition.NE) goto B13;
+        if (x19 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B4:
+    B2:
+        if (x0 == 0) goto B5;
+        UnresolvedCall();
+        if (x0 == 0) goto B13;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B13;
+        // cmp x10, x9
+        if (ArmCondition.EQ) goto B14;
+
+    B13:
         return;
+
+    B14:
+        TailJumpIndirect(x2);
 
     B5:
         UnresolvedCall();
@@ -49,37 +77,28 @@ class FieldCameraManager
 
     private void OnReceiveGesture(MysekaiEventDataBase data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B18;
+    B21:
+        if (x1 == 0) goto B18;
         // cmp w11, w10
         if (ArmCondition.LO) goto B18;
         // cmp x9, x8
         if (ArmCondition.NE) goto B18;
         // cmp w8, #0x40
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B24;
         // cmp w8, #0x20
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B23;
         // cmp w8, #0x10
         if (ArmCondition.NE) goto B17;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B17;
-        if (x0 == 0) goto B18;
-        TailCall(Sekai.Mysekai.FieldCamera.OnDrag);
+        TailCall(Sekai.Mysekai.FieldCameraManager.OnReceiveDragGesture);
 
-    B11:
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B17;
-        if (x0 == 0) goto B18;
-        TailCall(Sekai.Mysekai.FieldCamera.OnPinch);
+    B23:
+        TailCall(Sekai.Mysekai.FieldCameraManager.OnReceiveDuoDragGesture);
 
-    B14:
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B17;
-        if (x0 == 0) goto B18;
-        TailCall(Sekai.Mysekai.FieldCamera.OnDuoDrag);
+    B24:
+        TailCall(Sekai.Mysekai.FieldCameraManager.OnReceivePinchGesture);
 
     B17:
         return;
@@ -92,12 +111,26 @@ class FieldCameraManager
     {
         if (x1 == 0) goto B5;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B4;
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.FieldCamera.OnPinch);
+        if (ArmCondition.NE) goto B13;
+        if (x19 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B4:
+    B2:
+        if (x0 == 0) goto B5;
+        UnresolvedCall();
+        if (x0 == 0) goto B13;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B13;
+        // cmp x10, x9
+        if (ArmCondition.EQ) goto B14;
+
+    B13:
         return;
+
+    B14:
+        TailJumpIndirect(x2);
 
     B5:
         UnresolvedCall();
@@ -225,10 +258,10 @@ class FieldCameraManager
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -254,10 +287,10 @@ class FieldCameraManager
 
     public Camera get_View()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

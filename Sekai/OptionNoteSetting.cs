@@ -18,10 +18,10 @@ class OptionNoteSetting
         // Async call: Sekai.SoundManager.Stop x1
         // Async call: System.TimeSpan.FromSeconds x1
         // Generated implementations: 2, 948 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,10 +31,10 @@ class OptionNoteSetting
 
     private void OnClickNotesKindDown()
     {
-        if (ArmCondition.MI) goto B2;
+        if (ArmCondition.MI) goto B5;
         TailCall(Sekai.OptionNoteSetting.UpdateSkinSetting);
 
-    B2:
+    B5:
         _ = ClientConfig.Live.CustomNoteSkinCount;
         TailCall(Sekai.OptionNoteSetting.UpdateSkinSetting);
     }
@@ -51,10 +51,10 @@ class OptionNoteSetting
 
     private void OnClickTapSeDown()
     {
-        if (ArmCondition.MI) goto B2;
+        if (ArmCondition.MI) goto B5;
         TailCall(Sekai.OptionNoteSetting.UpdateTapSeSetting);
 
-    B2:
+    B5:
         _ = ClientConfig.Live.CustomNoteSeCount;
         TailCall(Sekai.OptionNoteSetting.UpdateTapSeSetting);
     }
@@ -82,10 +82,10 @@ class OptionNoteSetting
         if (x0 == 0) goto B9;
         SoundManager.PlaySE(/* … */);
         if (w20 == 0) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -189,17 +189,17 @@ class OptionNoteSetting
     B2:
         if (x0 == 0) goto B9;
         LiveSettingData.GetGuideAlpha(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B5:
-        if (w8 != 0) goto B7;
+    B11:
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         // fcmp s0, s2
         TailCall(Sekai.UIPartsNumericSelector.Setup);
 
@@ -218,17 +218,17 @@ class OptionNoteSetting
     B2:
         if (x0 == 0) goto B9;
         LiveSettingData.GetNoteAlpha(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B5:
-        if (w8 != 0) goto B7;
+    B11:
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         // fcmp s0, s2
         TailCall(Sekai.UIPartsNumericSelector.Setup);
 
@@ -253,10 +253,10 @@ class OptionNoteSetting
         if (x20 == 0) goto B8;
         if (x0 == 0) goto B8;
         LiveSettingData.GetGuideAlpha(/* … */);
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B10;
         return;
 
-    B7:
+    B10:
         UnresolvedCall();
         return;
 
@@ -330,10 +330,10 @@ class OptionNoteSetting
         if (x20 == 0) goto B8;
         if (x0 == 0) goto B8;
         LiveSettingData.GetNoteAlpha(/* … */);
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B10;
         return;
 
-    B7:
+    B10:
         UnresolvedCall();
         return;
 
@@ -355,20 +355,20 @@ class OptionNoteSetting
 
     B2:
         if (x8 == 0) goto B9;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         Live.LiveConfig.SetNoteSkinAssetBundleName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x22 == 0) goto B9;
         AssetManager.LoadAssetBundleAsync(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x21 == 0) goto B9;
+        if (x22 == 0) goto B9;
         AssetManager.LoadAssetBundle<object>(/* … */);
         if (x20 == 0) goto B9;
         UnityEngine.UI.RawImage.set_texture(/* … */);

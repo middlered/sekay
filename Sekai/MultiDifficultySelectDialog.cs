@@ -28,12 +28,12 @@ class MultiDifficultySelectDialog
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -57,20 +57,20 @@ class MultiDifficultySelectDialog
 
     B15:
         UnresolvedCall();
-        goto B18;
-        goto B18;
-        goto B18;
+        goto B23;
+        goto B23;
+        goto B23;
 
-    B18:
+    B23:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
 
-    B21:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -92,12 +92,12 @@ class MultiDifficultySelectDialog
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -121,20 +121,20 @@ class MultiDifficultySelectDialog
 
     B15:
         UnresolvedCall();
-        goto B18;
-        goto B18;
-        goto B18;
+        goto B23;
+        goto B23;
+        goto B23;
 
-    B18:
+    B23:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
 
-    B21:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -149,7 +149,7 @@ class MultiDifficultySelectDialog
     B2:
         UnityEngine.Input.GetMouseButtonDown(/* … */);
         if (w0 == 0) goto B18;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnityEngine.Input.GetTouch(/* … */);
         _ = UnityEngine.Touch.position;
         _ = UnityEngine.Camera.main;
@@ -163,12 +163,12 @@ class MultiDifficultySelectDialog
         UnityEngine.RaycastHit2D.op_Implicit(/* … */);
         if (w0 == 0) goto B17;
         _ = UnityEngine.RaycastHit2D.collider;
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B23;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
         goto B17;
 
-    B11:
+    B23:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;

@@ -10,7 +10,7 @@ class RewardSelectDialog
 
     protected override void OnHardwareBackKeyProcess()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:

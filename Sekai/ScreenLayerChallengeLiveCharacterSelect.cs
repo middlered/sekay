@@ -10,14 +10,14 @@ class ScreenLayerChallengeLiveCharacterSelect
 
     protected override void CreateScreen(UIPartsLeftTabListCellBase.ViewData tab, Action<CharacterSelectCellBase> onClickCell)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B52:
         ScreenLayerCharacterSelectBase.CreateScreen(/* … */);
         ChallengeLiveUtility.GetRemainingCount(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -35,12 +35,12 @@ class ScreenLayerChallengeLiveCharacterSelect
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -54,7 +54,8 @@ class ScreenLayerChallengeLiveCharacterSelect
         if (ArmCondition.LO) goto B7;
         // cmp x9, x8
         if (ArmCondition.NE) goto B7;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         ChallengeLiveCharacterSelectCell.SetLockIcon(/* … */);
         goto B7;
 
@@ -71,12 +72,12 @@ class ScreenLayerChallengeLiveCharacterSelect
     B23:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B27:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -164,7 +165,7 @@ class ScreenLayerChallengeLiveCharacterSelect
 
     private void OnClickCharacterCell(CharacterSelectCellBase clickCell)
     {
-        // Generated implementations: 2, 236 bytes total.
+        // Generated implementations: 2, 232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -191,12 +192,12 @@ class ScreenLayerChallengeLiveCharacterSelect
     B6:
         // cmp x10, x9
         UnresolvedCall();
-        if (x8 != 0) goto B12;
+        if (x8 != 0) goto B41;
         goto B40;
 
     B8:
         UnresolvedCall();
-        if (x8 != 0) goto B12;
+        if (x8 != 0) goto B41;
         goto B40;
 
     B10:
@@ -208,12 +209,13 @@ class ScreenLayerChallengeLiveCharacterSelect
         UnresolvedCall();
         if (x8 == 0) goto B40;
 
-    B12:
-        if (w8 == 0) goto B32;
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+    B41:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
 
-    B15:
+    B43:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B40;
         UserDataManager.GetUserOneTimeBehavior(/* … */);
@@ -248,14 +250,14 @@ class ScreenLayerChallengeLiveCharacterSelect
         TailCall(Sekai.ScreenLayerChallengeLiveCharacterSelect.TransitionMusicSelect);
 
     B33:
-        if (w8 != 0) goto B35;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B35:
+    B44:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B40;
+        if (x22 == 0) goto B40;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B40;
         if (x8 == 0) goto B40;
@@ -383,12 +385,12 @@ class ScreenLayerChallengeLiveCharacterSelect
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:

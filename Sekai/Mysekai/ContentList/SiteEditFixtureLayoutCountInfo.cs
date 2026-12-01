@@ -10,11 +10,11 @@ class SiteEditFixtureLayoutCountInfo
 
     public void ChangeJointEditModeView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B9;
         _ = UnityEngine.GameObject.transform;
@@ -39,11 +39,11 @@ class SiteEditFixtureLayoutCountInfo
 
     public void ChangeNormalEditModeView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B9;
         _ = UnityEngine.GameObject.transform;

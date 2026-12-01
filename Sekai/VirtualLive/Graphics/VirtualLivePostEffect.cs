@@ -26,23 +26,27 @@ class VirtualLivePostEffect
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B27;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B23;
-        if (w8 == 0) goto B24;
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
 
-    B6:
+    B31:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
     B8:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B10;
+        if (ArmCondition.LE) goto B34;
         goto B13;
 
-    B10:
-        if (w8 != 0) goto B12;
+    B34:
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B12:
+    B35:
 
     B13:
         _ = UnityEngine.Component.transform;
@@ -51,42 +55,30 @@ class VirtualLivePostEffect
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B27;
         UnityEngine.Transform.InverseTransformPoint(/* … */);
-        if (w8 == 0) goto B25;
-        if (w8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+        if (w8 != 0) goto B17;
+        UnresolvedCall();
 
     B17:
         // fcmp s2, s3
-        if (ArmCondition.LE) goto B19;
-        goto B22;
+        if (ArmCondition.LE) goto B40;
+        goto B41;
 
-    B19:
-        if (w8 != 0) goto B21;
+    B40:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
 
-    B22:
+    B41:
         // fcmp s0, s9
         // fcmp s0, #0.0
         UnresolvedCall();
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         return Result();
-
-    B23:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B24:
-        UnresolvedCall();
-        goto B6;
-
-    B25:
-        UnresolvedCall();
-        if (w8 != 0) goto B17;
-
-    B26:
-        UnresolvedCall();
-        goto B17;
 
     B27:
         UnresolvedCall();
@@ -199,10 +191,10 @@ class VirtualLivePostEffect
 
     public void Setup(Camera cam, RenderTexture destination)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         VirtualLive.Graphics.VirtualLivePostEffect.SetupTempTextures(/* … */);
@@ -216,10 +208,10 @@ class VirtualLivePostEffect
 
     public void Setup(Camera camera, VLQuality quality, RenderTexture destination)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         VirtualLive.Graphics.VirtualLivePostEffect.SetupTempTextures(/* … */);
@@ -318,11 +310,11 @@ class VirtualLivePostEffect
         _ = UnityEngine.Screen.height;
         if (w8 == 0) goto B7;
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B23;
 
     B4:
         if (w20 != 0) goto B10;
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B24;
         goto B12;
 
     B7:
@@ -330,14 +322,19 @@ class VirtualLivePostEffect
         // cmp w20, #2
         if (ArmCondition.NE) goto B4;
 
-    B8:
-        if (w8 == 0) goto B11;
+    B23:
+        if (w9 == 0) goto B25;
         goto B12;
 
     B10:
         goto B12;
 
-    B11:
+    B24:
+        goto B26;
+
+    B25:
+
+    B26:
         UnresolvedCall();
 
     B12:

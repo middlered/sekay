@@ -10,7 +10,7 @@ class ScreenLayerCardDetail
 
     private void CheckAndExecuteDefaultImageAPI(Action onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -19,12 +19,14 @@ class ScreenLayerCardDetail
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         if (x8 == 0) goto B10;
-        // cmp w9, #0
-        // cmp w8, #0
-        if ((w8 & (1UL << 0)) == 0) goto B9;
+        // cmp w9, w8
+        if (ArmCondition.NE) goto B4;
+        TailCall(CP.SystemUtility.SafeCallback);
+
+    B4:
         UnresolvedCall();
         CallConstructor<UserCardDefaultImageRequest>(/* … */);
         if (x8 == 0) goto B10;
@@ -37,12 +39,9 @@ class ScreenLayerCardDetail
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B10;
+        if (x22 == 0) goto B10;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
-
-    B9:
-        TailCall(CP.SystemUtility.SafeCallback);
 
     B10:
         UnresolvedCall();
@@ -94,7 +93,7 @@ class ScreenLayerCardDetail
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B5;
+        if (x22 == 0) goto B5;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         return;
@@ -126,7 +125,7 @@ class ScreenLayerCardDetail
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B6;
+        if (x22 == 0) goto B6;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -218,11 +217,13 @@ class ScreenLayerCardDetail
         if (x9 == 0) goto B10;
         if (x9 == 0) goto B18;
         if (x9 == 0) goto B31;
-        if (w8 == 0) goto B46;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B101;
         ScreenLayerCardDetail.LoadIllustNormalSmall(/* … */);
         ScreenLayerCardDetail.LoadIllustNormal(/* … */);
         if (x8 == 0) goto B95;
-        if (w8 == 0) goto B49;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B49;
         ScreenLayerCardDetail.LoadIllustAfterTrainingSmall(/* … */);
         ScreenLayerCardDetail.LoadIllustAfterTraining(/* … */);
         goto B49;
@@ -308,7 +309,7 @@ class ScreenLayerCardDetail
     B45:
         return;
 
-    B46:
+    B101:
         ScreenLayerCardDetail.LoadIllustAfterTrainingSmall(/* … */);
         ScreenLayerCardDetail.LoadIllustAfterTraining(/* … */);
         if (x0 == 0) goto B95;
@@ -385,37 +386,33 @@ class ScreenLayerCardDetail
         ScreenLayerCardDetail.SetSkillInfo(/* … */);
         ScreenLayerCardDetail.SetMasterLv(/* … */);
         if (x8 == 0) goto B95;
-        if (w8 == 0) goto B83;
-        if (x9 == 0) goto B95;
-        // cmp w9, #0
-        if (x0 != 0) goto B84;
-        goto B95;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B105;
+        if (x8 == 0) goto B95;
+        goto B106;
 
-    B83:
+    B105:
+
+    B106:
         if (x0 == 0) goto B95;
-
-    B84:
-        // cmp w8, #0
         UI.UIPartsEpisodeButton.SetActive(/* … */);
         if (x8 == 0) goto B95;
-        if (w8 == 0) goto B89;
-        if (x9 == 0) goto B95;
-        // cmp w9, #0
-        if (x0 != 0) goto B90;
-        goto B95;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B111;
+        if (x8 == 0) goto B95;
+        goto B112;
 
-    B89:
+    B111:
+
+    B112:
         if (x0 == 0) goto B95;
-
-    B90:
-        // cmp w8, #0
         UI.UIPartsEpisodeButton.SetActive(/* … */);
         if (x8 == 0) goto B95;
         if (x0 == 0) goto B95;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B95;
-        if (w8 == 0) goto B45;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B45;
         ScreenLayerCardDetail.UpdateEpisodeButton(/* … */);
         return;
 
@@ -540,20 +537,20 @@ class ScreenLayerCardDetail
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
+    B13:
+        if (x19 == 0) goto B14;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B9;
+        if (ArmCondition.LO) goto B14;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B15;
 
-    B9:
+    B14:
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
-    B10:
+    B15:
         UnresolvedCall();
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
     }
@@ -640,32 +637,33 @@ class ScreenLayerCardDetail
 
     private void OnClickEpisodeFirst()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.ScreenLayerCardDetail.PlayEpisodeCheck);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnClickEpisodeLast()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.ScreenLayerCardDetail.PlayEpisodeCheck);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnClickEpisodeReadConfirmDialogPlayExistVoice()
     {
         // Generated implementations: 1, 8 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         ScreenLayerCardDetail.ExecuteEpisodeAPI(/* … */);
 
     B4:
@@ -677,13 +675,14 @@ class ScreenLayerCardDetail
     private void OnClickEpisodeReadConfirmDialogPlayNoneVoice()
     {
         // Generated implementations: 1, 8 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         ScreenLayerCardDetail.ExecuteEpisodeAPI(/* … */);
 
     B4:
@@ -815,7 +814,7 @@ class ScreenLayerCardDetail
 
     private void OnClickOKEpisodeUnlockConfirmDialog(string releaseType)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -867,14 +866,14 @@ class ScreenLayerCardDetail
         return;
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B13:
+    B27:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B24;
+        if (x21 == 0) goto B24;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B24;
@@ -945,24 +944,24 @@ class ScreenLayerCardDetail
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B12;
-        if (x8 == 0) goto B12;
-        if (w8 == 0) goto B11;
+        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        if (w8 == 0) goto B17;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B12;
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
+        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
         MasterDataManager.GetMasterResourceBox(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         TailCall(Sekai.UIUtility.ShowRewardDialog);
 
-    B11:
+    B17:
         return;
 
-    B12:
+    B9:
         UnresolvedCall();
     }
 
@@ -1015,10 +1014,10 @@ class ScreenLayerCardDetail
 
     private void OnExitStartScenario()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -1028,7 +1027,7 @@ class ScreenLayerCardDetail
 
     private UniTaskVoid OnExitStartScenarioCore()
     {
-        // Async MoveNext: 2492 bytes, 165 blocks, 64 conditional branches.
+        // Async MoveNext: 2424 bytes, 160 blocks, 59 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.CardThumbnailViewDataBase..ctor x1
@@ -1051,11 +1050,11 @@ class ScreenLayerCardDetail
         // Async call: Sekai.ScreenManager.get_Instance x4
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 4, 2644 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2572 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -1074,10 +1073,10 @@ class ScreenLayerCardDetail
 
     private void OnExitedScenario()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1096,10 +1095,10 @@ class ScreenLayerCardDetail
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.Service.StoryDataService.get_IsFinishedAPI x1
         // Generated implementations: 2, 772 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1119,7 +1118,7 @@ class ScreenLayerCardDetail
         AssetManager.BundleElement.GetLoadedResource<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B11;
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         if (x0 == 0) goto B11;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x0 == 0) goto B11;
@@ -1148,7 +1147,7 @@ class ScreenLayerCardDetail
         AssetManager.BundleElement.GetLoadedResource<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B11;
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         if (x0 == 0) goto B11;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x0 == 0) goto B11;
@@ -1177,7 +1176,8 @@ class ScreenLayerCardDetail
         AssetManager.BundleElement.GetLoadedResource<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B11;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B11;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x0 == 0) goto B11;
@@ -1206,7 +1206,8 @@ class ScreenLayerCardDetail
         AssetManager.BundleElement.GetLoadedResource<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B11;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B11;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x0 == 0) goto B11;
@@ -1235,13 +1236,14 @@ class ScreenLayerCardDetail
         // cmp w9, #0x12
         if (ArmCondition.NE) goto B7;
         if (x8 == 0) goto B14;
-        goto B8;
+        goto B15;
 
     B7:
         if (x8 == 0) goto B14;
 
-    B8:
-        if (w9 == 0) goto B11;
+    B15:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B11;
         if (x0 == 0) goto B14;
         goto B13;
 
@@ -1281,14 +1283,14 @@ class ScreenLayerCardDetail
         if (x8 == 0) goto B16;
         UnresolvedCall();
         CallConstructor<SpecialTrainingResultSubWindowDialog.DataShip>(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B11:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B16;
+        if (x22 == 0) goto B16;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (x0 == 0) goto B16;
         PracticeResultDialogBase<object>.Setup(/* … */);
@@ -1341,20 +1343,17 @@ class ScreenLayerCardDetail
         if (x0 == 0) goto B8;
         CardViewDataBase.SetupUserCardData(/* … */);
         ScreenLayerCardDetail.InitializeDisplay(/* … */);
-        if (w8 == 0) goto B5;
-
-    B4:
-        return;
-
-    B5:
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+
+    B4:
         return;
 
     B8:
@@ -1413,9 +1412,9 @@ class ScreenLayerCardDetail
         if (x1 == 0) goto B23;
         // cmp w11, w9
         if (ArmCondition.LO) goto B30;
-        // cmp x11, x8
+        // cmp x10, x8
         if (ArmCondition.NE) goto B30;
-        // cmp w12, w9
+        // cmp w11, w9
         if (ArmCondition.LO) goto B30;
         // cmp x9, x8
         if (ArmCondition.NE) goto B30;
@@ -1514,7 +1513,7 @@ class ScreenLayerCardDetail
 
     B2:
         UnresolvedCall();
-        if (w23 == 0) goto B16;
+        if (w23 == 0) goto B82;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x19 == 0) goto B34;
         _ = MasterCardEpisodeModel.ReleaseConditionId;
@@ -1548,12 +1547,12 @@ class ScreenLayerCardDetail
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         goto B33;
 
-    B16:
-        if (w8 != 0) goto B33;
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+    B82:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B83;
         UnresolvedCall();
 
-    B19:
+    B83:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1818,10 +1817,10 @@ class ScreenLayerCardDetail
     B32:
         if (x0 == 0) goto B42;
         _ = MasterCardEpisodeModel.ScenarioId;
-        if (w8 != 0) goto B35;
+        if (w9 != 0) goto B45;
         UnresolvedCall();
 
-    B35:
+    B45:
         AssetBundleNames.GetCardStoryVoiceBundleName(/* … */);
         goto B38;
 
@@ -1929,26 +1928,27 @@ class ScreenLayerCardDetail
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B12;
-        if (x8 == 0) goto B12;
+        if (x0 == 0) goto B8;
+        if (x8 == 0) goto B8;
         UIPartsMasterLevel.Setup(/* … */);
-        if (x8 == 0) goto B12;
-        if (w8 == 0) goto B11;
-        if (x8 == 0) goto B12;
-        if (w8 != 0) goto B9;
+        if (x8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
+        if (x8 == 0) goto B8;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B9:
+    B16:
         CardUtility.IsMasterLvMax(/* … */);
-        if (x19 == 0) goto B12;
+        goto B18;
 
-    B10:
+    B17:
+
+    B18:
+        if (x19 == 0) goto B8;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B11:
-        if (x19 != 0) goto B10;
-
-    B12:
+    B8:
         UnresolvedCall();
     }
 
@@ -1988,7 +1988,8 @@ class ScreenLayerCardDetail
         UnityEngine.GameObject.SetActive(/* … */);
         if ((w21 & (1UL << 0)) != 0) goto B19;
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
         if (x8 == 0) goto B18;
         // cmp w8, w20
         if (x0 != 0) goto B20;
@@ -2016,11 +2017,10 @@ class ScreenLayerCardDetail
 
     B2:
         if (x8 == 0) goto B40;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B5:
-        // cmp w21, #0
+    B44:
         CardUtility.GetCardLvMax(/* … */);
         if (x8 == 0) goto B40;
         if (x0 == 0) goto B40;
@@ -2032,13 +2032,12 @@ class ScreenLayerCardDetail
         if (x9 == 0) goto B40;
         // cmp w20, w8
         if (ArmCondition.NE) goto B13;
-        if (w9 == 0) goto B34;
+        if ((w9 & (1UL << 0)) == 0) goto B34;
 
     B13:
         if (x9 == 0) goto B40;
         if (x0 == 0) goto B40;
-        // cmp w9, #0
-        // ccmp w8, w20, #0, ne
+        // cmp w8, w20
         UnityEngine.Behaviour.set_enabled(/* … */);
         // cmp w8, #1
         if (ArmCondition.NE) goto B22;
@@ -2046,12 +2045,16 @@ class ScreenLayerCardDetail
 
     B17:
         if (x8 == 0) goto B40;
-        if (w8 == 0) goto B32;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B49;
         if (x8 == 0) goto B40;
         // cmp w8, w20
-        if (x0 == 0) goto B40;
+        goto B50;
 
-    B21:
+    B49:
+
+    B50:
+        if (x0 == 0) goto B40;
         UnityEngine.Behaviour.set_enabled(/* … */);
         // cmp w8, #1
         if (ArmCondition.EQ) goto B37;
@@ -2078,10 +2081,6 @@ class ScreenLayerCardDetail
     B31:
         CP.LogUtility.LogError(/* … */);
         return;
-
-    B32:
-        if (x0 != 0) goto B21;
-        goto B40;
 
     B34:
         if (x8 == 0) goto B40;
@@ -2140,18 +2139,17 @@ class ScreenLayerCardDetail
 
     private void ShowEpisodeReadConfirmDialog(bool justUnlock)
     {
-        if (w8 == 0) goto B2;
-        return;
-
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+
+    B8:
         return;
     }
 
@@ -2170,10 +2168,10 @@ class ScreenLayerCardDetail
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: Sekai.StoryReadConfirmDialog.SetupAsync x1
         // Generated implementations: 2, 1336 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -2183,7 +2181,7 @@ class ScreenLayerCardDetail
 
     private void ShowReadEpisodeRewardDialog()
     {
-        // Generated implementations: 1, 184 bytes total.
+        // Generated implementations: 1, 180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2209,15 +2207,15 @@ class ScreenLayerCardDetail
 
     private void StoryEndLogCallBack(UserStoryLogSetting setting)
     {
-        // Async MoveNext: 1032 bytes, 55 blocks, 23 conditional branches.
+        // Async MoveNext: 976 bytes, 52 blocks, 20 conditional branches.
         // Async call: Sekai.Service.StoryDataService.SendLog x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1224 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -2282,11 +2280,11 @@ class ScreenLayerCardDetail
         if (x22 == 0) goto B24;
         CallIndirect(x9);
         CallIndirect(x9);
-        goto B15;
+        goto B28;
 
     B14:
 
-    B15:
+    B28:
         DG.Tweening.ShortcutExtensions46.DOSizeDelta(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         if (x0 == 0) goto B17;
@@ -2346,10 +2344,10 @@ class ScreenLayerCardDetail
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B19;
         if (x8 == 0) goto B19;
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B14:
+    B22:
         AssetBundleNames.GetMemberStillName(/* … */);
         if (x20 == 0) goto B19;
         AssetManager.DisposeImmediate(/* … */);
@@ -2483,7 +2481,8 @@ class ScreenLayerCardDetail
 
     B2:
         if (x8 == 0) goto B16;
-        if (w9 == 0) goto B11;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B11;
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         _ = UserCardEpisodeModel.IsSkipped;
@@ -2499,9 +2498,7 @@ class ScreenLayerCardDetail
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        CallConstructor<UI.UIPartsEpisodeButton.ViewData>(/* … */);
-        if (x0 != 0) goto B15;
-        goto B16;
+        goto B22;
 
     B11:
         if (x8 == 0) goto B16;
@@ -2515,10 +2512,10 @@ class ScreenLayerCardDetail
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
+
+    B22:
         CallConstructor<UI.UIPartsEpisodeButton.ViewData>(/* … */);
         if (x0 == 0) goto B16;
-
-    B15:
         TailCall(Sekai.UI.UIPartsEpisodeButton.Setup);
 
     B16:

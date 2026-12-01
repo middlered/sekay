@@ -105,29 +105,29 @@ class LiveLogic
         if (x0 == 0) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
-        if (x25 == 0) goto B46;
+        if (x0 == 0) goto B46;
         // cmp w11, w10
         if (ArmCondition.LO) goto B27;
         // cmp x9, x8
         if (ArmCondition.NE) goto B27;
-        if (x8 == 0) goto B46;
+        if (x25 == 0) goto B46;
         Core.Live.LiveLogic.ConvertLaneBy(/* … */);
         CallIndirect(x9);
         if (w0 != 0) goto B44;
-        if (x25 == 0) goto B46;
+        if (x0 == 0) goto B46;
 
     B27:
         // cmp w11, w10
-        if (ArmCondition.LO) goto B32;
+        if (ArmCondition.LO) goto B52;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B32;
-        if (x8 == 0) goto B46;
+        if (ArmCondition.NE) goto B52;
+        if (x25 == 0) goto B46;
         Core.Live.LiveLogic.ConvertLaneBy(/* … */);
         CallIndirect(x9);
         if (w0 != 0) goto B44;
-        if (x25 == 0) goto B46;
+        if (x0 == 0) goto B46;
 
-    B32:
+    B52:
         _ = Live.NoteBase.Result;
         if (w0 != 0) goto B39;
         if (x26 == 0) goto B46;
@@ -179,7 +179,7 @@ class LiveLogic
         if (ArmCondition.LO) goto B7;
         // cmp x9, x8
         if (ArmCondition.NE) goto B7;
-        if (x8 == 0) goto B30;
+        if (x27 == 0) goto B30;
         Core.Live.LiveLogic.ConvertLaneBy(/* … */);
         CallIndirect(x9);
         if (w0 != 0) goto B17;
@@ -189,21 +189,21 @@ class LiveLogic
         // cmp w11, w10
         if (ArmCondition.LO) goto B10;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B35;
 
     B10:
         // cmp w11, w10
         if (ArmCondition.LO) goto B19;
         // cmp x9, x8
         if (ArmCondition.NE) goto B19;
-        if (x8 == 0) goto B30;
+        if (x27 == 0) goto B30;
         Core.Live.LiveLogic.ConvertLaneBy(/* … */);
         CallIndirect(x9);
         if (w0 != 0) goto B17;
         goto B19;
 
-    B15:
-        if (x8 == 0) goto B30;
+    B35:
+        if (x27 == 0) goto B30;
         Core.Live.LiveLogic.ConvertLaneBy(/* … */);
         CallIndirect(x9);
         if (w0 == 0) goto B18;
@@ -253,9 +253,6 @@ class LiveLogic
     B2:
         if (x0 == 0) goto B61;
         goto B6;
-
-    B4:
-        UnresolvedCall();
 
     B5:
         if (x0 == 0) goto B61;
@@ -418,13 +415,15 @@ class LiveLogic
     B59:
         // tst w9, w8
         if (ArmCondition.EQ) goto B5;
-        if (x0 != 0) goto B4;
-
-    B61:
+        if (x0 == 0) goto B61;
         UnresolvedCall();
+        goto B5;
 
     B62:
         return;
+
+    B61:
+        UnresolvedCall();
     }
 
     private float CalcNoteSpeedRatio(float currentProgress, float noteProgress)
@@ -432,23 +431,23 @@ class LiveLogic
         // fcmp s1, s0
         if (ArmCondition.LS) goto B15;
         if (x8 == 0) goto B23;
-        if (x8 == 0) goto B23;
-        if (w9 == 0) goto B24;
-        if ((w9 & (1UL << 31)) != 0) goto B21;
+        if (x10 == 0) goto B23;
+        if (w8 == 0) goto B24;
+        if ((w8 & (1UL << 31)) != 0) goto B21;
         // fcmp s4, s0
-        goto B8;
+        goto B31;
 
     B6:
 
-    B7:
-        // cmp w10, w9
+    B30:
+        // cmp w10, w8
         if (ArmCondition.GT) goto B19;
 
-    B8:
-        // cmp w9, w10
+    B31:
+        // cmp w8, w10
         if (ArmCondition.EQ) goto B17;
         // fcmp s4, s0
-        if (ArmCondition.MI) goto B7;
+        if (ArmCondition.MI) goto B30;
         // fcmp s4, s1
         if ((w12 & (1UL << 0)) == 0) goto B13;
         if (ArmCondition.GT) goto B18;
@@ -467,14 +466,15 @@ class LiveLogic
         if ((w12 & (1UL << 0)) == 0) goto B16;
 
     B18:
-        goto B20;
+        goto B32;
 
     B19:
         if ((w12 & (1UL << 0)) == 0) goto B21;
 
-    B20:
+    B32:
         System.Single.Equals(/* … */);
         if (w0 == 0) goto B22;
+        return Result();
 
     B21:
         return Result();
@@ -596,10 +596,10 @@ class LiveLogic
 
     B14:
         if (x8 == 0) goto B46;
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B17:
+    B48:
         goto B40;
 
     B18:
@@ -701,38 +701,32 @@ class LiveLogic
         UnresolvedCall();
         if (w0 == 0) goto B6;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B81;
         System.Array.Clear(/* … */);
-        goto B7;
+        goto B81;
 
     B6:
 
-    B7:
-        if (x22 == 0) goto B73;
-        goto B13;
-
-    B9:
-
-    B10:
+    B81:
         if (x0 == 0) goto B73;
-        UnresolvedCall();
+        goto B84;
 
-    B12:
-        if (x22 == 0) goto B73;
+    B83:
+        if (x0 == 0) goto B73;
 
-    B13:
+    B84:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B39;
+        if (ArmCondition.GE) goto B8;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x24 == 0) goto B73;
-        if (x23 == 0) goto B73;
-        if (w8 == 0) goto B12;
+        if (x25 == 0) goto B73;
+        if (x0 == 0) goto B73;
+        if (w8 == 0) goto B83;
 
-    B18:
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B36;
+    B87:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B91;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B73;
+        if (x22 == 0) goto B73;
         CallIndirect(x9);
         // cmp w0, #3
         if (ArmCondition.EQ) goto B22;
@@ -773,29 +767,36 @@ class LiveLogic
     B33:
         if (x0 == 0) goto B73;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
-        if (x23 != 0) goto B18;
+        if (x0 != 0) goto B87;
         goto B73;
 
-    B36:
+    B91:
         UnresolvedCall();
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B92;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B10;
+        if (ArmCondition.LT) goto B93;
         System.Array.Clear(/* … */);
-        goto B10;
+        goto B93;
 
-    B39:
+    B92:
+
+    B93:
+        if (x0 == 0) goto B73;
+        UnresolvedCall();
+        goto B83;
+
+    B8:
         goto B41;
 
-    B75:
+    B95:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
 
-    B40:
-        if (x22 == 0) goto B73;
+    B96:
+        if (x0 == 0) goto B73;
 
     B41:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B68;
+        if (ArmCondition.GE) goto B107;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B73;
         if (ArmCondition.MI) goto B78;
@@ -807,7 +808,7 @@ class LiveLogic
         // cmp w8, w9
         // cmp w22, #0
         if (ArmCondition.GT) goto B46;
-        if ((w24 & (1UL << 0)) != 0) goto B51;
+        if ((w27 & (1UL << 0)) != 0) goto B51;
         goto B65;
 
     B78:
@@ -816,17 +817,19 @@ class LiveLogic
     B51:
         // fcmp s8, #0.0
         if (ArmCondition.LT) goto B65;
-        if (w8 == 0) goto B56;
+        if ((w8 & (1UL << 0)) == 0) goto B56;
         if (w8 == 0) goto B57;
 
     B54:
         UnresolvedCall();
         // fcmp d0, d9
-        if (ArmCondition.NE) goto B58;
+        if (ArmCondition.NE) goto B102;
 
-    B55:
+    B100:
         // tst x8, #1
-        goto B79;
+        // fcmp d0, d1
+        if (x27 != 0) goto B103;
+        goto B65;
 
     B56:
         UnresolvedCall();
@@ -836,23 +839,32 @@ class LiveLogic
         UnresolvedCall();
         UnresolvedCall();
         // fcmp d0, d9
-        if (ArmCondition.EQ) goto B55;
+        if (ArmCondition.EQ) goto B100;
 
-    B58:
-
-    B79:
+    B102:
         // fcmp d0, d1
-        Core.Live.LiveViewExt.Unpicked(/* … */);
+        if (x27 == 0) goto B65;
+
+    B103:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B65;
+
+    B104:
+        if (x0 == 0) goto B73;
+        CallIndirect(x9);
+        // cmp x26, x8
+        if (ArmCondition.LT) goto B104;
+        if (x28 == 0) goto B73;
 
     B65:
         UnityEngine.InputSystem.InputExtensions.IsEndedOrCanceled(/* … */);
-        if (w0 == 0) goto B40;
-        if (x0 != 0) goto B75;
+        if (w0 == 0) goto B96;
+        if (x0 != 0) goto B95;
 
     B73:
         UnresolvedCall();
 
-    B68:
+    B107:
         UnresolvedCall();
         if (w0 == 0) goto B71;
         // cmp w2, #1
@@ -897,8 +909,8 @@ class LiveLogic
         if (x8 == 0) goto B38;
         if (w9 == 0) goto B39;
         if (w19 == 0) goto B9;
-        // fcmp s11, s0
-        if (ArmCondition.MI) goto B37;
+        // fcmp s11, s1
+        if (ArmCondition.MI) goto B45;
 
     B9:
         if (w9 != 0) goto B11;
@@ -907,16 +919,16 @@ class LiveLogic
 
     B11:
         if (w9 == 0) goto B39;
-        // fcmp s10, s0
-        if (ArmCondition.MI) goto B37;
+        // fcmp s10, s1
+        if (ArmCondition.MI) goto B45;
         if (w9 != 0) goto B15;
         UnresolvedCall();
         if (x8 == 0) goto B38;
 
     B15:
         if (x9 == 0) goto B39;
-        // fcmp s10, s0
-        if (ArmCondition.MI) goto B37;
+        // fcmp s10, s1
+        if (ArmCondition.MI) goto B45;
         if (w8 != 0) goto B19;
 
     B18:
@@ -934,20 +946,22 @@ class LiveLogic
         // cmp x21, x9
         if (ArmCondition.HS) goto B39;
         // fcmp s0, #0.0
-        if (ArmCondition.LS) goto B30;
+        if (ArmCondition.LS) goto B46;
         if (w8 != 0) goto B19;
         goto B18;
 
     B27:
-        if (w9 != 0) goto B29;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
         if (x8 == 0) goto B38;
 
-    B29:
-        goto B37;
+    B44:
 
-    B30:
-        if (w21 == 0) goto B36;
+    B45:
+        return Result();
+
+    B46:
+        if (x21 == 0) goto B37;
         if (w9 != 0) goto B33;
         UnresolvedCall();
         if (x8 == 0) goto B38;
@@ -957,9 +971,7 @@ class LiveLogic
         if (ArmCondition.HS) goto B39;
         // cmp w21, w10
         if (ArmCondition.HS) goto B39;
-        goto B37;
-
-    B36:
+        return Result();
 
     B37:
         return Result();
@@ -1095,10 +1107,7 @@ class LiveLogic
         if (ArmCondition.PL) goto B14;
         goto B5;
 
-    B11:
-        if (x24 == 0) goto B80;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
+    B81:
 
     B13:
         if (ArmCondition.MI) goto B5;
@@ -1111,23 +1120,23 @@ class LiveLogic
         // cmp w8, #2
         if (ArmCondition.LT) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x24 == 0) goto B80;
+        if (x22 == 0) goto B80;
         if (x8 == 0) goto B80;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B35;
         _ = Live.NoteBase.Result;
-        if (w0 != 0) goto B26;
+        if (w0 != 0) goto B84;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B26;
+        if (ArmCondition.NE) goto B84;
         if (x0 == 0) goto B80;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Core.Live.LiveLogic.ConvertLaneBy(/* … */);
-        if (x24 != 0) goto B32;
+        if (x22 != 0) goto B32;
         goto B80;
 
-    B26:
+    B84:
         ImprovedLinq.Last<__Il2CppFullySharedGenericType>(/* … */);
-        if (x24 == 0) goto B80;
+        if (x22 == 0) goto B80;
         CallIndirect(x9);
         // cmp w0, #3
         if (ArmCondition.EQ) goto B29;
@@ -1154,23 +1163,23 @@ class LiveLogic
     B35:
         if (x0 == 0) goto B80;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x25 == 0) goto B80;
+        if (x23 == 0) goto B80;
         if (x8 == 0) goto B80;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B53;
+        if (ArmCondition.EQ) goto B88;
         _ = Live.NoteBase.Result;
-        if (w0 != 0) goto B44;
+        if (w0 != 0) goto B87;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B87;
         if (x0 == 0) goto B80;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Core.Live.LiveLogic.ConvertLaneBy(/* … */);
-        if (x25 != 0) goto B50;
+        if (x23 != 0) goto B50;
         goto B80;
 
-    B44:
+    B87:
         ImprovedLinq.Last<__Il2CppFullySharedGenericType>(/* … */);
-        if (x25 == 0) goto B80;
+        if (x23 == 0) goto B80;
         CallIndirect(x9);
         // cmp w0, #3
         if (ArmCondition.EQ) goto B47;
@@ -1190,13 +1199,13 @@ class LiveLogic
 
     B50:
         CallIndirect(x9);
-        if ((w0 & (1UL << 0)) != 0) goto B53;
+        if ((w0 & (1UL << 0)) != 0) goto B88;
         if (x0 == 0) goto B80;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
 
-    B53:
-        if (x24 == 0) goto B80;
-        if (x25 == 0) goto B80;
+    B88:
+        if (x22 == 0) goto B80;
+        if (x23 == 0) goto B80;
         System.Single.Equals(/* … */);
         if (w0 == 0) goto B60;
         CallIndirect(x9);
@@ -1220,12 +1229,18 @@ class LiveLogic
         if (ArmCondition.LT) goto B62;
         CallIndirect(x9);
         // cmp w0, #5
-        if (ArmCondition.LE) goto B74;
+        if (ArmCondition.LE) goto B95;
 
     B62:
         // fcmp s0, s1
-        if (ArmCondition.MI) goto B11;
-        goto B71;
+        if (ArmCondition.MI) goto B93;
+
+    B90:
+        if (x22 == 0) goto B80;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
+        if (x0 != 0) goto B76;
+        goto B80;
 
     B64:
 
@@ -1244,24 +1259,23 @@ class LiveLogic
         if (ArmCondition.NE) goto B69;
         CallIndirect(x9);
         Core.Live.LiveLogic.GetJudgmentLane(/* … */);
-        goto B70;
+        goto B92;
 
     B69:
 
-    B70:
+    B92:
         CallIndirect(x9);
         // fcmp s8, s0
-        if (ArmCondition.MI) goto B11;
+        if (ArmCondition.PL) goto B90;
 
-    B71:
-        if (x24 == 0) goto B80;
+    B93:
+        if (x22 == 0) goto B80;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
-        if (x0 != 0) goto B76;
-        goto B80;
+        goto B13;
 
-    B74:
-        if (x23 == 0) goto B80;
+    B95:
+        if (x21 == 0) goto B80;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
         if (x0 == 0) goto B80;
@@ -1269,14 +1283,13 @@ class LiveLogic
     B76:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B80;
-        if (x8 == 0) goto B80;
-        goto B13;
-
-    B79:
-        return;
+        if (x8 != 0) goto B81;
 
     B80:
         UnresolvedCall();
+
+    B79:
+        return;
     }
 
     public void OnAutoInput()
@@ -1312,10 +1325,10 @@ class LiveLogic
 
     private void OnDamage(NoteBase noteInfo)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1357,7 +1370,7 @@ class LiveLogic
         if (ArmCondition.LT) goto B34;
         goto B13;
 
-    B10:
+    B64:
         _ = UnityEngine.InputSystem.EnhancedTouch.Touch.touchId;
         _ = UnityEngine.InputSystem.EnhancedTouch.Touch.time;
         _ = UnityEngine.InputSystem.EnhancedTouch.Touch.phase;
@@ -1365,8 +1378,8 @@ class LiveLogic
         if (x21 == 0) goto B61;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
-    B12:
-        // cmp x24, w8, sxtw
+    B65:
+        // cmp x25, w8, sxtw
         if (ArmCondition.GE) goto B34;
 
     B13:
@@ -1387,7 +1400,7 @@ class LiveLogic
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         _ = UnityEngine.InputSystem.EnhancedTouch.Touch.time;
         // fcmp d0, d8
-        if (ArmCondition.LT) goto B12;
+        if (ArmCondition.LT) goto B65;
         if (w8 != 0) goto B23;
         UnresolvedCall();
 
@@ -1398,23 +1411,23 @@ class LiveLogic
         // cmp w8, #3
         if (ArmCondition.EQ) goto B33;
         Core.Live.LiveLogic.TouchExecution(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B64;
         UnresolvedCall();
-        goto B10;
+        goto B64;
 
     B27:
         Core.Live.LiveLogic.TouchExecution(/* … */);
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B66;
         UnresolvedCall();
 
-    B29:
+    B66:
         _ = UnityEngine.InputSystem.EnhancedTouch.Touch.touchId;
         _ = UnityEngine.InputSystem.EnhancedTouch.Touch.time;
         _ = UnityEngine.InputSystem.EnhancedTouch.Touch.phase;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B61;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B12;
+        goto B65;
 
     B31:
         if (w8 != 0) goto B7;
@@ -1430,16 +1443,8 @@ class LiveLogic
         if (ArmCondition.LT) goto B60;
         goto B39;
 
-    B36:
-        _ = UnityEngine.InputSystem.EnhancedTouch.Touch.touchId;
-        _ = UnityEngine.InputSystem.EnhancedTouch.Touch.time;
-        _ = UnityEngine.InputSystem.EnhancedTouch.Touch.screenPosition;
-        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B61;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-
-    B38:
-        // cmp x24, x8
+    B68:
+        // cmp x25, x8
         if (ArmCondition.GE) goto B60;
 
     B39:
@@ -1465,7 +1470,7 @@ class LiveLogic
         _ = UnityEngine.InputSystem.EnhancedTouch.Touch.touchId;
         if (x21 == 0) goto B61;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
-        goto B38;
+        goto B68;
 
     B50:
         if (w8 != 0) goto B52;
@@ -1478,7 +1483,7 @@ class LiveLogic
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B61;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B38;
+        goto B68;
 
     B54:
         if (w9 != 0) goto B56;
@@ -1490,10 +1495,18 @@ class LiveLogic
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         _ = UnityEngine.InputSystem.EnhancedTouch.Touch.time;
         // fcmp d0, d8
-        if (ArmCondition.LE) goto B38;
-        if (w8 != 0) goto B36;
+        if (ArmCondition.LE) goto B68;
+        if (w8 != 0) goto B70;
         UnresolvedCall();
-        goto B36;
+
+    B70:
+        _ = UnityEngine.InputSystem.EnhancedTouch.Touch.touchId;
+        _ = UnityEngine.InputSystem.EnhancedTouch.Touch.time;
+        _ = UnityEngine.InputSystem.EnhancedTouch.Touch.screenPosition;
+        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B61;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B68;
 
     B60:
         Core.Live.LiveLogic.Judgment(/* … */);
@@ -1505,10 +1518,10 @@ class LiveLogic
 
     private void OnJudgmentNote(NoteBase noteInfo)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1544,12 +1557,40 @@ class LiveLogic
 
     private void OnSpawnNote(NoteBase noteInfo)
     {
-        TailCall(Sekai.Core.Live.LiveViewExt.SpawnNote);
+        if (x20 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B13;
+
+    B11:
+        if (x0 == 0) goto B14;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B11;
+
+    B13:
+        return;
+
+    B14:
+        UnresolvedCall();
     }
 
     private void OnUnSpawnNote(NoteBase noteInfo)
     {
-        TailCall(Sekai.Core.Live.LiveViewExt.UnspawnNote);
+        if (x20 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B13;
+
+    B11:
+        if (x0 == 0) goto B14;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B11;
+
+    B13:
+        return;
+
+    B14:
+        UnresolvedCall();
     }
 
     public void OnUpdate(float scoreInfoTime, double currentGameTime)
@@ -1560,7 +1601,7 @@ class LiveLogic
 
     B2:
         // cmp w8, #2
-        if (ArmCondition.GT) goto B24;
+        if (ArmCondition.GT) goto B32;
         if (x0 == 0) goto B26;
         Live.MusicScore.Update(/* … */);
         System.Single.Equals(/* … */);
@@ -1573,13 +1614,15 @@ class LiveLogic
         Core.Live.LiveLogic.InitializeUpdate(/* … */);
         if (x8 == 0) goto B26;
 
-    B9:
-        // cmp x21, x9
+    B31:
+        // cmp x20, x9
         if (ArmCondition.GE) goto B13;
         if (x0 == 0) goto B26;
         CallIndirect(x9);
-        if (x8 != 0) goto B9;
-        goto B26;
+        if (x8 != 0) goto B31;
+
+    B26:
+        UnresolvedCall();
 
     B13:
         if (x0 == 0) goto B26;
@@ -1597,48 +1640,45 @@ class LiveLogic
     B19:
         if (x8 == 0) goto B26;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B32;
         if (x8 == 0) goto B26;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B24;
-        if (w8 == 0) goto B25;
+        if (ArmCondition.NE) goto B32;
+        if (w8 == 0) goto B33;
 
-    B24:
+    B32:
         return;
 
-    B25:
+    B33:
         CP.SystemUtility.SafeCallback(/* … */);
         return;
-
-    B26:
-        UnresolvedCall();
     }
 
     private void OnUpdateCombo(NoteBase noteInfo)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private ValueTuple<NoteResult, NoteResultDescription> OnUpdateResult(ValueTuple<NoteResult, NoteResultDescription> result)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnUpdateScore(NoteBase noteInfo)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #0
         TailJumpIndirect(x4);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1662,51 +1702,52 @@ class LiveLogic
 
     B6:
         if (x8 == 0) goto B129;
-        if (ArmCondition.PL) goto B12;
+        if (ArmCondition.PL) goto B134;
         goto B5;
 
-    B9:
+    B132:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
 
     B10:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
 
-    B11:
-        // cmp w9, #0
+    B133:
+        // cmp w21, #0
         if (ArmCondition.LE) goto B5;
 
-    B12:
+    B134:
         // cmp w8, w9
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B133;
         if (x0 == 0) goto B129;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B129;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x21 == 0) goto B129;
+        if (x20 == 0) goto B129;
         if (x0 == 0) goto B129;
         // cmp w8, #2
         if (ArmCondition.NE) goto B32;
-        if (x22 == 0) goto B129;
+        if (x24 == 0) goto B129;
         if (x8 == 0) goto B129;
         // cmp w8, #2
         if (ArmCondition.NE) goto B32;
 
-    B22:
-        // cmp w23, w8
-        if (ArmCondition.GE) goto B121;
+    B137:
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B150;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B129;
 
-    B25:
-        // cmp w24, w8
+    B138:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B31;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         // cmp x25, x8
         if (ArmCondition.EQ) goto B29;
-        if (x0 != 0) goto B25;
+        if (x0 != 0) goto B138;
         goto B129;
 
     B29:
-        if (x0 != 0) goto B22;
+        if (x0 != 0) goto B137;
         goto B129;
 
     B31:
@@ -1714,11 +1755,11 @@ class LiveLogic
 
     B32:
         if (ArmCondition.PL) goto B35;
-        goto B11;
+        goto B133;
 
-    B34:
-        // cmp w23, #0
-        if (ArmCondition.LE) goto B11;
+    B139:
+        // cmp w22, #0
+        if (ArmCondition.LE) goto B133;
 
     B35:
         if (x8 == 0) goto B129;
@@ -1726,24 +1767,24 @@ class LiveLogic
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B129;
         if (x8 == 0) goto B129;
-        // cmp w24, #1
-        if (ArmCondition.MI) goto B34;
-        goto B43;
+        // cmp w23, #1
+        if (ArmCondition.MI) goto B139;
+        goto B142;
 
     B41:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
 
-    B42:
-        // cmp w24, #1
-        if (ArmCondition.LT) goto B34;
+    B141:
+        // cmp w23, #1
+        if (ArmCondition.LT) goto B139;
 
-    B43:
-        if (x22 == 0) goto B129;
+    B142:
+        if (x20 == 0) goto B129;
         if (x0 == 0) goto B129;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // cmp x25, x8
-        if (ArmCondition.NE) goto B42;
-        if (x21 == 0) goto B129;
+        // cmp x24, x8
+        if (ArmCondition.NE) goto B141;
+        if (x27 == 0) goto B129;
         if (x0 == 0) goto B129;
         // cmp w9, #1
         if (ArmCondition.LE) goto B51;
@@ -1753,25 +1794,25 @@ class LiveLogic
     B51:
         if (x8 == 0) goto B129;
         // cmp w10, #2
-        if (ArmCondition.LT) goto B42;
+        if (ArmCondition.LT) goto B141;
 
     B53:
         // cmp w10, #1
         if (ArmCondition.NE) goto B56;
         // cmp w9, #2
         if (ArmCondition.GE) goto B41;
-        goto B57;
+        goto B145;
 
     B56:
         // cmp w9, #1
         // ccmp w10, #2, #8, eq
         if (ArmCondition.GE) goto B65;
 
-    B57:
-        if (x25 == 0) goto B129;
+    B145:
+        if (x24 == 0) goto B129;
         if (x0 == 0) goto B129;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B66;
+        if (ArmCondition.NE) goto B146;
         CallIndirect(x9);
         // cmp w0, #3
         if (ArmCondition.EQ) goto B62;
@@ -1791,9 +1832,9 @@ class LiveLogic
     B65:
         goto B120;
 
-    B66:
+    B146:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x26 == 0) goto B129;
+        if (x25 == 0) goto B129;
         CallIndirect(x9);
         // cmp w0, #3
         if (ArmCondition.EQ) goto B69;
@@ -1807,16 +1848,16 @@ class LiveLogic
         if (ArmCondition.NE) goto B71;
         CallIndirect(x9);
         Core.Live.LiveLogic.GetJudgmentLane(/* … */);
-        goto B72;
+        goto B147;
 
     B71:
 
-    B72:
+    B147:
         CallIndirect(x9);
-        if (w0 != 0) goto B83;
+        if (w0 != 0) goto B149;
         if (x0 == 0) goto B129;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x26 == 0) goto B129;
+        if (x25 == 0) goto B129;
         CallIndirect(x9);
         // cmp w0, #3
         if (ArmCondition.EQ) goto B77;
@@ -1840,9 +1881,9 @@ class LiveLogic
 
     B82:
         CallIndirect(x9);
-        if (w0 == 0) goto B108;
+        if (w0 == 0) goto B141;
 
-    B83:
+    B149:
         CallIndirect(x9);
         // cmp w0, #3
         if (ArmCondition.EQ) goto B85;
@@ -1886,7 +1927,7 @@ class LiveLogic
         if (x0 == 0) goto B129;
         // cmp w8, #2
         if (ArmCondition.GE) goto B41;
-        goto B42;
+        goto B141;
 
     B97:
         if (x0 != 0) goto B118;
@@ -1919,9 +1960,6 @@ class LiveLogic
         if (x8 != 0) goto B110;
         goto B129;
 
-    B108:
-        goto B42;
-
     B109:
         if (x8 == 0) goto B129;
 
@@ -1935,7 +1973,7 @@ class LiveLogic
         if (x0 == 0) goto B129;
         // cmp w8, #1
         if (ArmCondition.GT) goto B41;
-        goto B42;
+        goto B141;
 
     B116:
         if (x8 == 0) goto B129;
@@ -1943,39 +1981,39 @@ class LiveLogic
 
     B118:
         // cmp w8, #2
-        if (ArmCondition.LT) goto B42;
+        if (ArmCondition.LT) goto B141;
 
     B120:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
-        goto B42;
+        goto B141;
 
-    B121:
+    B150:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Core.Live.LiveLogic.ConvertLaneBy(/* … */);
-        if (x23 == 0) goto B129;
+        if (x22 == 0) goto B129;
         CallIndirect(x9);
         Core.Live.LiveLogic.ConvertLaneBy(/* … */);
         CallIndirect(x9);
         // fcmp s8, s0
         if (ArmCondition.PL) goto B126;
-        if (x24 == 0) goto B129;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
         if (x23 == 0) goto B129;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        goto B10;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
+        if (x22 != 0) goto B132;
+        goto B129;
 
     B126:
         if (x0 == 0) goto B129;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x24 == 0) goto B129;
+        if (x23 == 0) goto B129;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
-        if (x0 != 0) goto B9;
-
-    B129:
-        UnresolvedCall();
+        if (x0 == 0) goto B129;
+        goto B10;
 
     B130:
         return;
+
+    B129:
+        UnresolvedCall();
     }
 
     private void PickUpNotBeginInputNotes()
@@ -2271,51 +2309,51 @@ class LiveLogic
         UnresolvedCall();
         if (x20 == 0) goto B92;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B26;
+        if (ArmCondition.LT) goto B109;
         goto B15;
 
-    B12:
-        if (w8 == 0) goto B25;
+    B104:
+        if (w9 == 0) goto B108;
 
-    B13:
+    B105:
         LiveUtility.CalculateMaxSimultaneousNotes(/* … */);
         CallIndirect(x9);
 
-    B14:
-        // cmp x24, x8
-        if (ArmCondition.GE) goto B26;
+    B106:
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B109;
 
     B15:
-        if (x22 == 0) goto B14;
+        if (x22 == 0) goto B106;
         // cmp w9, w11
         if (ArmCondition.LO) goto B18;
         // cmp x11, x10
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B104;
 
     B18:
         // cmp w9, w11
         if (ArmCondition.LO) goto B20;
         // cmp x11, x10
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B104;
 
     B20:
         // cmp w9, w11
-        if (ArmCondition.LO) goto B22;
+        if (ArmCondition.LO) goto B107;
         // cmp x11, x10
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B104;
 
-    B22:
+    B107:
         // cmp w9, w11
-        if (ArmCondition.LO) goto B14;
+        if (ArmCondition.LO) goto B106;
         // cmp x8, x10
-        if (ArmCondition.NE) goto B14;
-        goto B12;
+        if (ArmCondition.NE) goto B106;
+        goto B104;
 
-    B25:
+    B108:
         UnresolvedCall();
-        goto B13;
+        goto B105;
 
-    B26:
+    B109:
         if (x0 == 0) goto B92;
         Live.MusicScore.Update(/* … */);
         if (x8 == 0) goto B92;
@@ -2351,7 +2389,7 @@ class LiveLogic
 
     B40:
         // cmp w23, w9
-        if (ArmCondition.GE) goto B84;
+        if (ArmCondition.GE) goto B113;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B92;
@@ -2416,12 +2454,12 @@ class LiveLogic
     B69:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        if ((w9 & (1UL << 0)) != 0) goto B73;
+        if ((w9 & (1UL << 0)) != 0) goto B110;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B74;
         goto B75;
 
-    B73:
+    B110:
         if ((w9 & (1UL << 0)) != 0) goto B75;
 
     B74:
@@ -2438,22 +2476,22 @@ class LiveLogic
 
     B77:
         UnresolvedCall();
-        goto B100;
-        goto B81;
-        goto B81;
-        goto B81;
+        goto B115;
+        goto B111;
+        goto B111;
+        goto B111;
 
-    B81:
+    B111:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B101;
+        if (ArmCondition.NE) goto B116;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B39;
         UnresolvedCall();
 
-    B84:
-        if (x26 == 0) goto B92;
+    B113:
+        if (x25 == 0) goto B92;
 
     B86:
         // cmp x24, x8
@@ -2473,7 +2511,7 @@ class LiveLogic
         // cmp x24, x8
         if (ArmCondition.HS) goto B98;
         UnresolvedCall();
-        if (x26 != 0) goto B86;
+        if (x25 != 0) goto B86;
 
     B92:
         UnresolvedCall();
@@ -2501,9 +2539,9 @@ class LiveLogic
         UnresolvedCall();
         UnresolvedCall();
 
-    B100:
+    B115:
 
-    B101:
+    B116:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2556,7 +2594,7 @@ class LiveLogic
 
     B2:
         // cmp w20, w9
-        if (ArmCondition.GE) goto B6;
+        if (ArmCondition.GE) goto B9;
         if (x0 == 0) goto B5;
         CallIndirect(x9);
         if (x8 != 0) goto B2;
@@ -2564,7 +2602,7 @@ class LiveLogic
     B5:
         UnresolvedCall();
 
-    B6:
+    B9:
         return;
     }
 
@@ -2590,20 +2628,20 @@ class LiveLogic
     private void UpdateNote()
     {
         if (x8 == 0) goto B46;
-        goto B3;
+        goto B49;
 
     B2:
         if (x8 == 0) goto B46;
 
-    B3:
-        // cmp w24, w9
+    B49:
+        // cmp w23, w9
         if (ArmCondition.GE) goto B23;
         if (ArmCondition.HS) goto B47;
         if (x21 == 0) goto B46;
         CallIndirect(x9);
         // cmp w0, #6
         if (ArmCondition.NE) goto B9;
-        // cmp w24, w8
+        // cmp w23, w8
         if (ArmCondition.NE) goto B2;
         goto B2;
 
@@ -2647,20 +2685,20 @@ class LiveLogic
 
     B23:
         if (x8 == 0) goto B46;
-        goto B26;
+        goto B51;
 
     B25:
         if (x8 == 0) goto B46;
 
-    B26:
-        // cmp w24, w9
+    B51:
+        // cmp w23, w9
         if (ArmCondition.GE) goto B45;
         if (ArmCondition.HS) goto B47;
         if (x21 == 0) goto B46;
         CallIndirect(x9);
         // cmp w0, #6
         if (ArmCondition.NE) goto B32;
-        // cmp w24, w8
+        // cmp w23, w8
         if (ArmCondition.NE) goto B25;
         goto B25;
 
@@ -2769,11 +2807,10 @@ class LiveLogic
 
     public bool get_IsAllPerfectCombo()
     {
-        if (x8 == 0) goto B2;
-        // cmp w9, w8
-        return Result();
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.Core.Live.ScoreLogic.get_IsAllPerfectCombo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2795,11 +2832,10 @@ class LiveLogic
 
     public bool get_IsPerfectCombo()
     {
-        if (x8 == 0) goto B2;
-        // cmp w9, w8
-        return Result();
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.Core.Live.ScoreLogic.get_IsPerfectCombo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2810,10 +2846,10 @@ class LiveLogic
 
     public LiveScore get_Score()
     {
-        if (x9 == 0) goto B2;
+        if (x9 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2873,19 +2909,19 @@ class LiveLogic
     private void set_Result(LiveResult value)
     {
         // cmp w8, w1
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B9;
         // cmp w1, #2
         if (ArmCondition.NE) goto B3;
         CP.SystemUtility.SafeCallback(/* … */);
 
     B3:
         // cmp w1, #3
-        if (ArmCondition.GE) goto B5;
+        if (ArmCondition.GE) goto B10;
 
-    B4:
+    B9:
         return;
 
-    B5:
+    B10:
         TailCall(CP.SystemUtility.SafeCallback);
     }
 

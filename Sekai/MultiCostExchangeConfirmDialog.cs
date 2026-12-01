@@ -91,21 +91,21 @@ class MultiCostExchangeConfirmDialog
 
     private void OnSliderValueChange(int value)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
-    B2:
+    B19:
         if (w8 == 0) goto B7;
 
     B3:
         if (x8 != 0) goto B8;
         goto B16;
 
-    B5:
+    B20:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
 
-    B6:
+    B21:
         UnresolvedCall();
         if (w8 != 0) goto B3;
 
@@ -172,16 +172,17 @@ class MultiCostExchangeConfirmDialog
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         CallIndirect(x9);
-        goto B11;
+        goto B23;
 
     B9:
         if (x20 == 0) goto B22;
         MultiCostExchangeConfirmDialog.SetupExchangeItemThumbnail(/* … */);
 
-    B11:
+    B23:
         MultiCostExchangeConfirmDialog.SetupCostCells(/* … */);
         _ = MultiCostExchangeConfirmData.MaxExchangeCount;
-        if (w25 == 0) goto B13;
+        // cmp w25, #1
+        if (ArmCondition.NE) goto B13;
         // cmp w21, w8
 
     B13:
@@ -193,8 +194,12 @@ class MultiCostExchangeConfirmDialog
         UI.UIPartsSelectCost.Setup(/* … */);
         if (x0 == 0) goto B22;
         UI.UIPartsSelectCost.SetSliderPositionOneValueMax(/* … */);
-        if (w8 == 0) goto B20;
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        if (w8 != 0) goto B17;
+        UnresolvedCall();
 
     B17:
         MultiCostExchangeConfirmDialog.OnSliderValueChange(/* … */);
@@ -203,45 +208,37 @@ class MultiCostExchangeConfirmDialog
         if (x19 == 0) goto B22;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B20:
-        UnresolvedCall();
-        if (w8 != 0) goto B17;
-
-    B21:
-        UnresolvedCall();
-        goto B17;
-
     B22:
         UnresolvedCall();
     }
 
     private void SetupCostCells(MultiCostExchangeConfirmData.CostData[] costResources)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x19 == 0) goto B10;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B9;
+        if (ArmCondition.LT) goto B15;
 
-    B5:
+    B13:
         CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x27 == 0) goto B10;
+        if (x26 == 0) goto B10;
         if (x0 == 0) goto B10;
         UserResourcePriceCell.Setup(/* … */);
         if (x0 == 0) goto B10;
         UnresolvedCall();
-        // cmp w23, w8
-        if (ArmCondition.LT) goto B5;
+        // cmp w22, w8
+        if (ArmCondition.LT) goto B13;
 
-    B9:
+    B15:
         return;
 
     B10:
@@ -264,9 +261,9 @@ class MultiCostExchangeConfirmDialog
         if (w0 == 0) goto B48;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B30;
-        if (x24 == 0) goto B49;
+        if (x23 == 0) goto B49;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B27;
+        if (ArmCondition.LT) goto B60;
 
     B8:
         UnresolvedCall();
@@ -274,59 +271,59 @@ class MultiCostExchangeConfirmDialog
         if (x0 == 0) goto B49;
         _ = UnityEngine.GameObject.transform;
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B55;
         // cmp w11, w9
         if (ArmCondition.HS) goto B16;
         // cmp w11, w9
-        if (ArmCondition.LO) goto B17;
+        if (ArmCondition.LO) goto B56;
 
-    B12:
+    B54:
         // cmp x9, x8
         UnresolvedCall();
-        if (x21 != 0) goto B18;
+        if (x20 != 0) goto B18;
         goto B49;
 
-    B14:
+    B55:
         UnresolvedCall();
-        if (x21 != 0) goto B18;
+        if (x20 != 0) goto B18;
         goto B49;
 
     B16:
         // cmp x10, x8
         // cmp w11, w9
-        if (ArmCondition.HS) goto B12;
+        if (ArmCondition.HS) goto B54;
 
-    B17:
+    B56:
         UnresolvedCall();
-        if (x21 == 0) goto B49;
+        if (x20 == 0) goto B49;
 
     B18:
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B57;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B49;
         MasterDataManager.GetMasterMaterial(/* … */);
         if (x0 == 0) goto B49;
         if (x0 == 0) goto B49;
-        goto B25;
+        goto B58;
 
-    B23:
+    B57:
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
-        if (x23 == 0) goto B49;
+        if (x22 == 0) goto B49;
 
-    B25:
+    B58:
         CallIndirect(x9);
         Utility.UserDataUtility.GetHaveQuantity(/* … */);
         System.Int32.ToString(/* … */);
-        if (x21 == 0) goto B49;
+        if (x20 == 0) goto B49;
         CallIndirect(x9);
-        // cmp w25, w8
+        // cmp w24, w8
         if (ArmCondition.LT) goto B8;
 
-    B27:
-        if (w8 == 0) goto B44;
+    B60:
+        if (w9 == 0) goto B63;
 
-    B28:
+    B61:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B45;
         goto B48;
@@ -366,9 +363,9 @@ class MultiCostExchangeConfirmDialog
         System.Int32.ToString(/* … */);
         if (x20 == 0) goto B49;
         CallIndirect(x9);
-        if (w8 != 0) goto B28;
+        if (w9 != 0) goto B61;
 
-    B44:
+    B63:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B48;

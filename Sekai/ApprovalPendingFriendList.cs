@@ -44,12 +44,12 @@ class ApprovalPendingFriendList
     B6:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -58,12 +58,12 @@ class ApprovalPendingFriendList
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -74,12 +74,12 @@ class ApprovalPendingFriendList
         UnresolvedCall();
         if (x0 == 0) goto B35;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -90,12 +90,12 @@ class ApprovalPendingFriendList
         UnresolvedCall();
         if (x0 == 0) goto B36;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B27:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -189,10 +189,10 @@ class ApprovalPendingFriendList
 
     public void Refresh(List<ApprovalPendingFriendList.ViewData> viewData, bool resetContentPosition)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
@@ -229,12 +229,12 @@ class ApprovalPendingFriendList
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -243,12 +243,12 @@ class ApprovalPendingFriendList
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -277,21 +277,21 @@ class ApprovalPendingFriendList
 
     B23:
         UnresolvedCall();
-        goto B27;
-        goto B27;
-        goto B27;
-        goto B27;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
 
-    B27:
+    B33:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B30;
+        if (ArmCondition.NE) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
 
-    B30:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -299,10 +299,10 @@ class ApprovalPendingFriendList
 
     public Button.ButtonClickedEvent get_OnStartSearchId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

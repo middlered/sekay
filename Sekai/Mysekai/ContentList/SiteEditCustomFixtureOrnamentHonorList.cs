@@ -5,18 +5,18 @@ class SiteEditCustomFixtureOrnamentHonorList
 {
     public SiteEditCustomFixtureOrnamentHonorList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -50,46 +50,46 @@ class SiteEditCustomFixtureOrnamentHonorList
     B2:
         if (w8 == 0) goto B6;
         CustomProfile.CustomProfileUtility.GetSelectableUserHonor(/* … */);
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B70;
 
-    B4:
-        if (x20 != 0) goto B11;
-        goto B8;
+    B69:
+        if (x1 != 0) goto B73;
+        goto B71;
 
     B6:
         UnresolvedCall();
         CustomProfile.CustomProfileUtility.GetSelectableUserHonor(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B69;
 
-    B7:
+    B70:
         UnresolvedCall();
-        if (x20 != 0) goto B11;
+        if (x1 != 0) goto B73;
 
-    B8:
-        if (w9 != 0) goto B10;
+    B71:
+        if (w9 != 0) goto B72;
         UnresolvedCall();
 
-    B10:
+    B72:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B73:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B75;
         UnresolvedCall();
 
-    B13:
-        if (x20 != 0) goto B17;
-        if (w9 != 0) goto B16;
+    B75:
+        if (x1 != 0) goto B78;
+        if (w9 != 0) goto B77;
         UnresolvedCall();
 
-    B16:
+    B77:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B78:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B41;
@@ -101,12 +101,12 @@ class SiteEditCustomFixtureOrnamentHonorList
     B20:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B35;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B80:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -245,11 +245,16 @@ class SiteEditCustomFixtureOrnamentHonorList
 
     private IEnumerable<UserResource> GetFilteredCellDataList(List<UserResource> cellDatas)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B9;
-
-    B2:
         if (x8 == 0) goto B10;
         if ((w8 & (1UL << 0)) == 0) goto B11;
 
@@ -264,15 +269,6 @@ class SiteEditCustomFixtureOrnamentHonorList
 
     B7:
         return Result();
-
-    B8:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 != 0) goto B2;
 
     B9:
         UnresolvedCall();
@@ -364,13 +360,13 @@ class SiteEditCustomFixtureOrnamentHonorList
 
     public void Initialize(Action<MysekaiCustomFixtureOrnamentHonorData, int> onSelectCell)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -468,20 +464,20 @@ class SiteEditCustomFixtureOrnamentHonorList
 
     B2:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B12;
         // cmp w8, #4
         if (ArmCondition.EQ) goto B7;
         // cmp w8, #3
         if (ArmCondition.NE) goto B9;
         goto B11;
 
-    B6:
-        goto B11;
-
     B7:
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
         return Result();
+
+    B12:
+        goto B11;
 
     B9:
         return Result();
@@ -494,17 +490,28 @@ class SiteEditCustomFixtureOrnamentHonorList
 
     private bool IsValidFilter(UserResource target)
     {
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B3;
-        TailJumpIndirect(x10);
-        TailCall(Sekai.Mysekai.ContentList.SiteEditCustomFixtureOrnamentHonorList.IsValidHonor);
-
-    B3:
-        return Result();
-        return Result();
+        // cmp w9, #2
+        if (ArmCondition.GT) goto B12;
+        if (w9 == 0) goto B14;
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B13;
+        // cmp w9, #2
+        if (ArmCondition.NE) goto B15;
         if (x1 == 0) goto B7;
         _ = UserResource.ResourceType;
         // cmp w0, #0x20
+        return Result();
+
+    B12:
+        // cmp w9, #2
+        if (ArmCondition.HS) goto B15;
+
+    B13:
+        TailCall(Sekai.Mysekai.ContentList.SiteEditCustomFixtureOrnamentHonorList.IsValidHonor);
+
+    B14:
+
+    B15:
         return Result();
 
     B7:
@@ -556,9 +563,9 @@ class SiteEditCustomFixtureOrnamentHonorList
         if (x21 == 0) goto B11;
         // cmp w10, w8
         if (ArmCondition.LO) goto B17;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B17;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B17;
         // cmp x8, x1
         if (ArmCondition.NE) goto B17;
@@ -633,11 +640,11 @@ class SiteEditCustomFixtureOrnamentHonorList
 
     private void RefreshFilterButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #0
         TailCall(Sekai.UIPartsFilterButton.set_Filter);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -719,7 +726,7 @@ class SiteEditCustomFixtureOrnamentHonorList
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B9;
         goto B8;
 
     B4:
@@ -734,11 +741,11 @@ class SiteEditCustomFixtureOrnamentHonorList
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
 
-    B6:
+    B9:
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x22 == 0) goto B8;
         TailCall(Sekai.HonorGroupFilterDialog.Setup);
 
     B8:
@@ -761,14 +768,14 @@ class SiteEditCustomFixtureOrnamentHonorList
         if (x22 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x23 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B8;
@@ -792,27 +799,27 @@ class SiteEditCustomFixtureOrnamentHonorList
 
     B2:
         // cmp w22, #4
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B10;
         if (w22 != 0) goto B8;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w19 == 0) goto B7;
+        if (w19 != 0) goto B5;
 
-    B5:
-        TailCall(System.Linq.Enumerable.Reverse<__Il2CppFullySharedGenericType>);
+    B7:
+        return Result();
 
-    B6:
+    B10:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w19 != 0) goto B5;
+        if (w19 == 0) goto B7;
 
-    B7:
-        return Result();
+    B5:
+        TailCall(System.Linq.Enumerable.Reverse<__Il2CppFullySharedGenericType>);
 
     B8:
         UnresolvedCall();
@@ -849,7 +856,7 @@ class SiteEditCustomFixtureOrnamentHonorList
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:

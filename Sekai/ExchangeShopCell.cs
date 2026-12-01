@@ -290,10 +290,10 @@ class ExchangeShopCell
     B8:
         if (x0 == 0) goto B27;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B11:
+    B30:
         UnityEngine.Object.Destroy(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
@@ -315,12 +315,12 @@ class ExchangeShopCell
         if (x20 == 0) goto B27;
         _ = UserResource.ResourceType;
         // cmp w0, #9
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B31;
         if (x0 == 0) goto B27;
         goto B25;
 
-    B21:
-        if (w8 != 0) goto B23;
+    B31:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
     B23:

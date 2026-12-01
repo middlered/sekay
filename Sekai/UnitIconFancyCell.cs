@@ -74,14 +74,14 @@ class UnitIconFancyCell
         if (x21 == 0) goto B20;
         AtlasImage.set_SpriteName(/* … */);
         _ = VirtualLivePenlightSelectorUnitIconConfiguration.ExistMasterPenlightColor;
-        if ((w0 & (1UL << 0)) == 0) goto B17;
-        if (x11 != 0) goto B18;
+        if ((w0 & (1UL << 0)) == 0) goto B22;
+        if (x8 != 0) goto B23;
         goto B20;
 
-    B17:
-        if (x11 == 0) goto B20;
+    B22:
+        if (x8 == 0) goto B20;
 
-    B18:
+    B23:
         if (x20 == 0) goto B20;
         TailJumpIndirect(x2);
 

@@ -39,12 +39,12 @@ class SubscribeManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -82,20 +82,20 @@ class SubscribeManager
 
     B21:
         UnresolvedCall();
-        goto B24;
-        goto B24;
-        goto B24;
+        goto B29;
+        goto B29;
+        goto B29;
 
-    B24:
+    B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
 
-    B27:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -113,7 +113,7 @@ class SubscribeManager
     B3:
         if (x0 == 0) goto B31;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        goto B8;
+        goto B42;
 
     B5:
         UnresolvedCall();
@@ -135,7 +135,7 @@ class SubscribeManager
     B7:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
 
-    B8:
+    B42:
         UnresolvedCall();
         if (x0 == 0) goto B31;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -143,12 +143,12 @@ class SubscribeManager
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -166,8 +166,7 @@ class SubscribeManager
         if (x20 == 0) goto B29;
         UnityEngine.GameObject.GetComponents<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B10;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
+        // cmp w8, #1
         if (ArmCondition.LT) goto B10;
 
     B23:
@@ -194,24 +193,24 @@ class SubscribeManager
 
     B31:
         UnresolvedCall();
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
 
-    B38:
+    B45:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B41;
+        if (ArmCondition.NE) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B27;
         UnresolvedCall();
 
-    B41:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -358,7 +357,7 @@ class SubscribeManager
 
     public void OnChangedApplicationPause(bool pause)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -366,8 +365,9 @@ class SubscribeManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B29;
+    B39:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B43;
         if (x0 == 0) goto B31;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B7;
@@ -380,13 +380,13 @@ class SubscribeManager
 
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B42;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -407,11 +407,11 @@ class SubscribeManager
     B19:
         goto B6;
 
-    B20:
+    B42:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B21:
-        if (x20 == 0) goto B29;
+        if (x20 == 0) goto B43;
         if (x9 == 0) goto B26;
 
     B24:
@@ -428,7 +428,7 @@ class SubscribeManager
     B28:
         CallIndirect(x8);
 
-    B29:
+    B43:
         return;
 
     B30:
@@ -478,8 +478,8 @@ class SubscribeManager
 
     B6:
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B12;
-        if (w8 == 0) goto B13;
+        if (w8 == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
     B9:
         if (w8 == 0) goto B14;
@@ -488,9 +488,9 @@ class SubscribeManager
         if (x9 != 0) goto B15;
         goto B17;
 
-    B12:
+    B28:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
 
     B13:
         UnresolvedCall();
@@ -517,26 +517,26 @@ class SubscribeManager
         if (ArmCondition.NE) goto B18;
 
     B20:
-        if (w8 == 0) goto B24;
-        if (w8 == 0) goto B25;
+        if (w8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
 
-    B22:
+    B21:
         if (w8 == 0) goto B26;
 
-    B23:
+    B30:
         TailCall(Unresolved);
 
-    B24:
+    B31:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
 
     B25:
         UnresolvedCall();
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B30;
 
     B26:
         UnresolvedCall();
-        goto B23;
+        goto B30;
     }
 
     public void OnPause(bool pause)
@@ -562,12 +562,12 @@ class SubscribeManager
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -599,20 +599,20 @@ class SubscribeManager
 
     B22:
         UnresolvedCall();
-        goto B25;
-        goto B25;
-        goto B25;
+        goto B30;
+        goto B30;
+        goto B30;
 
-    B25:
+    B30:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
 
-    B28:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -641,12 +641,12 @@ class SubscribeManager
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -678,19 +678,19 @@ class SubscribeManager
 
     B22:
         UnresolvedCall();
-        goto B24;
-        goto B24;
+        goto B29;
+        goto B29;
 
-    B24:
+    B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
 
-    B27:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -711,7 +711,7 @@ class SubscribeManager
 
     private IEnumerator SetupServerTimer()
     {
-        // Generated implementations: 7, 1172 bytes total.
+        // Generated implementations: 7, 1160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -742,12 +742,12 @@ class SubscribeManager
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -785,20 +785,20 @@ class SubscribeManager
 
     B22:
         UnresolvedCall();
-        goto B25;
-        goto B25;
-        goto B25;
+        goto B30;
+        goto B30;
+        goto B30;
 
-    B25:
+    B30:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
 
-    B28:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -828,11 +828,12 @@ class SubscribeManager
 
     public bool get_IsRecording()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (w8 == 0) goto B6;
         TailCall(UnityEngine.Object.op_Inequality);
 

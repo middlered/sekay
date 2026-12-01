@@ -10,11 +10,11 @@ class PlayerActivationBehaviour
 
     public override void OnBehaviourPause(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPause(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
@@ -52,12 +52,12 @@ class PlayerActivationBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B14;

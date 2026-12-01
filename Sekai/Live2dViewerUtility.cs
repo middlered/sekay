@@ -32,36 +32,48 @@ class Live2dViewerUtility
 
     B2:
         if (w20 == 0) goto B7;
+        // cmp w21, #1
+        if (ArmCondition.GT) goto B22;
+        if (w21 == 0) goto B5;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B7;
+        if (w8 == 0) goto B15;
+        TailCall(Sekai.Live2dViewerUtility.MasterLoginBonusLive2DToLive2DViewData);
+
+    B22:
+        // cmp w21, #2
+        if (ArmCondition.EQ) goto B10;
         // cmp w21, #3
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
-        if (w8 == 0) goto B14;
-        TailCall(Sekai.Live2dViewerUtility.MasterSystemLive2DToLive2DViewData);
+        if (ArmCondition.NE) goto B7;
+        if (w8 == 0) goto B17;
+        TailCall(Sekai.Live2dViewerUtility.MasterBondRankUpLive2DToLive2DViewData);
 
     B7:
         return Result();
-        if (w8 == 0) goto B15;
-        TailCall(Sekai.Live2dViewerUtility.MasterLoginBonusLive2DToLive2DViewData);
+
+    B5:
+        if (w8 == 0) goto B14;
+        TailCall(Sekai.Live2dViewerUtility.MasterSystemLive2DToLive2DViewData);
+
+    B10:
         if (w8 == 0) goto B16;
         TailCall(Sekai.Live2dViewerUtility.MasterBondLive2DToLive2DViewData);
-        if (w8 == 0) goto B17;
+
+    B15:
+        UnresolvedCall();
+        TailCall(Sekai.Live2dViewerUtility.MasterLoginBonusLive2DToLive2DViewData);
+
+    B17:
+        UnresolvedCall();
         TailCall(Sekai.Live2dViewerUtility.MasterBondRankUpLive2DToLive2DViewData);
 
     B14:
         UnresolvedCall();
         TailCall(Sekai.Live2dViewerUtility.MasterSystemLive2DToLive2DViewData);
 
-    B15:
-        UnresolvedCall();
-        TailCall(Sekai.Live2dViewerUtility.MasterLoginBonusLive2DToLive2DViewData);
-
     B16:
         UnresolvedCall();
         TailCall(Sekai.Live2dViewerUtility.MasterBondLive2DToLive2DViewData);
-
-    B17:
-        UnresolvedCall();
-        TailCall(Sekai.Live2dViewerUtility.MasterBondRankUpLive2DToLive2DViewData);
     }
 
     public static float GetViewPosition(MenuScreenType screenType, int index = 0)
@@ -71,9 +83,9 @@ class Live2dViewerUtility
 
     B2:
         // cmp w20, #0xc9
-        if (ArmCondition.EQ) goto B8;
-        // cmp w20, #0xa2
         if (ArmCondition.EQ) goto B12;
+        // cmp w20, #0xa2
+        if (ArmCondition.EQ) goto B8;
         // cmp w20, #0x38
         if (ArmCondition.NE) goto B16;
         if (w8 != 0) goto B7;
@@ -124,16 +136,16 @@ class Live2dViewerUtility
     public static bool IsUsedScreenType(MenuScreenType screenType)
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<Live2dViewerUtility.<>c__DisplayClass9_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B6;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -205,12 +217,12 @@ class Live2dViewerUtility
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -347,12 +359,12 @@ class Live2dViewerUtility
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -489,12 +501,12 @@ class Live2dViewerUtility
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -661,12 +673,12 @@ class Live2dViewerUtility
     B25:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B65;
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B88;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B88:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -737,12 +749,12 @@ class Live2dViewerUtility
     B57:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B65;
-        if ((w9 & (1UL << 0)) != 0) goto B61;
+        if ((w9 & (1UL << 0)) != 0) goto B89;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B62;
         goto B63;
 
-    B61:
+    B89:
         if ((w9 & (1UL << 0)) != 0) goto B63;
 
     B62:

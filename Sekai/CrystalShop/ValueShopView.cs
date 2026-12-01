@@ -10,12 +10,12 @@ class ValueShopView
 
     public override UniTask Cache()
     {
-        // Async MoveNext: 948 bytes, 54 blocks, 26 conditional branches.
-        // Generated implementations: 2, 960 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 904 bytes, 51 blocks, 23 conditional branches.
+        // Generated implementations: 2, 916 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -41,12 +41,12 @@ class ValueShopView
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -122,7 +122,7 @@ class ValueShopView
 
     public void OnClickShopDetailCallback(ShopBaseItemData.Setting data)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -143,16 +143,16 @@ class ValueShopView
         if (x21 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B11;
+        if (x25 == 0) goto B11;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B11;
@@ -192,10 +192,10 @@ class ValueShopView
         CrystalShop.ValueShopCell.Setup(/* … */);
         return;
 
-    B7:
+    B8:
         UnresolvedCall();
 
-    B8:
+    B7:
         UnresolvedCall();
     }
 
@@ -226,12 +226,12 @@ class ValueShopView
 
     public override UniTask PreLoad(UserShopItemResponse response)
     {
-        // Async MoveNext: 948 bytes, 54 blocks, 26 conditional branches.
-        // Generated implementations: 2, 960 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 904 bytes, 51 blocks, 23 conditional branches.
+        // Generated implementations: 2, 916 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -261,7 +261,7 @@ class ValueShopView
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -274,10 +274,10 @@ class ValueShopView
 
     public override void Show(UserShopItemResponse response, bool isForce = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         CrystalShop.ValueShopView.CreateData(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         CrystalShop.ValueShopView.SetCellData(/* … */);
@@ -312,12 +312,12 @@ class ValueShopView
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -365,25 +365,25 @@ class ValueShopView
 
     B26:
         UnresolvedCall();
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
+        goto B39;
+        goto B39;
+        goto B39;
+        goto B39;
+        goto B39;
+        goto B39;
+        goto B39;
+        goto B39;
 
-    B34:
+    B39:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.NE) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
 
-    B37:
+    B42:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

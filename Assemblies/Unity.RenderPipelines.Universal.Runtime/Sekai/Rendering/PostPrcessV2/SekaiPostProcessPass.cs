@@ -31,8 +31,8 @@ class SekaiPostProcessPass
     B2:
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         UnityEngine.RenderTextureDescriptor.set_graphicsFormat(/* … */);
-        if (w20 == 0) goto B7;
-        if (x8 == 0) goto B12;
+        if (w20 == 0) goto B14;
+        if (x8 == 0) goto B10;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -40,44 +40,48 @@ class SekaiPostProcessPass
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
         return;
 
-    B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
+    B14:
+        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B17;
 
     B11:
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
         UnresolvedCall();
         return;
 
-    B12:
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B17:
+        UnresolvedCall();
+        goto B11;
+
+    B10:
         UnresolvedCall();
     }
 
     private void AllocBlurTexHandle(int postWidth, int postHeight, bool requireReAllocate)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B41:
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         UnityEngine.RenderTextureDescriptor.set_graphicsFormat(/* … */);
-        if (w20 == 0) goto B17;
+        if (w20 == 0) goto B50;
         if (x8 == 0) goto B38;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B6:
+    B43:
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
         goto B8;
 
-    B7:
+    B44:
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
 
     B8:
@@ -85,6 +89,36 @@ class SekaiPostProcessPass
         UnresolvedCall();
 
     B10:
+        if (x8 == 0) goto B38;
+        // cmp x20, x9
+        if (ArmCondition.GE) goto B37;
+        if (w9 != 0) goto B47;
+        UnresolvedCall();
+        if (x8 == 0) goto B38;
+
+    B47:
+        // cmp x20, x9
+        if (ArmCondition.HS) goto B39;
+        if (w8 != 0) goto B44;
+        UnresolvedCall();
+        goto B44;
+
+    B50:
+        if (w8 == 0) goto B57;
+        if (w8 == 0) goto B16;
+
+    B21:
+        UnityEngine.Rendering.RTHandles.Alloc(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B38;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B54;
+
+    B53:
+        UnresolvedCall();
+
+    B54:
         if (x8 == 0) goto B38;
         // cmp x22, x9
         if (ArmCondition.GE) goto B37;
@@ -95,59 +129,33 @@ class SekaiPostProcessPass
     B14:
         // cmp x22, x9
         if (ArmCondition.HS) goto B39;
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
-        goto B7;
-
-    B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B55;
         UnresolvedCall();
 
-    B19:
-        if (w8 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
+    B55:
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
-        UnresolvedCall();
-        if (x8 == 0) goto B38;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B24;
-
-    B23:
-        UnresolvedCall();
-
-    B24:
-        if (x8 == 0) goto B38;
-        // cmp x25, x9
-        if (ArmCondition.GE) goto B37;
-        if (w9 != 0) goto B28;
-        UnresolvedCall();
-        if (x8 == 0) goto B38;
-
-    B28:
-        // cmp x25, x9
-        if (ArmCondition.HS) goto B39;
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        UnityEngine.Rendering.RTHandles.Alloc(/* … */);
-        if (x26 == 0) goto B38;
-        if (x0 == 0) goto B34;
+        if (x25 == 0) goto B38;
+        if (x0 == 0) goto B56;
         UnresolvedCall();
         if (x0 == 0) goto B40;
 
-    B34:
-        // cmp x25, x8
+    B56:
+        // cmp x22, x8
         if (ArmCondition.HS) goto B39;
         UnresolvedCall();
-        if (w8 != 0) goto B24;
-        goto B23;
+        if (w8 != 0) goto B54;
+        goto B53;
 
     B37:
         return;
+
+    B57:
+        UnresolvedCall();
+        if (w8 != 0) goto B21;
+
+    B16:
+        UnresolvedCall();
+        goto B21;
 
     B38:
         UnresolvedCall();
@@ -171,8 +179,8 @@ class SekaiPostProcessPass
         _ = UnityEngine.RenderTextureDescriptor.graphicsFormat;
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         UnityEngine.RenderTextureDescriptor.set_graphicsFormat(/* … */);
-        if (w20 == 0) goto B7;
-        if (x8 == 0) goto B12;
+        if (w20 == 0) goto B14;
+        if (x8 == 0) goto B10;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -180,20 +188,24 @@ class SekaiPostProcessPass
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
         return;
 
-    B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
+    B14:
+        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B17;
 
     B11:
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
         UnresolvedCall();
         return;
 
-    B12:
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B17:
+        UnresolvedCall();
+        goto B11;
+
+    B10:
         UnresolvedCall();
     }
 
@@ -210,8 +222,8 @@ class SekaiPostProcessPass
         UnityEngine.RenderTextureDescriptor.set_graphicsFormat(/* … */);
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         UnityEngine.RenderTextureDescriptor.set_graphicsFormat(/* … */);
-        if (w20 == 0) goto B7;
-        if (x8 == 0) goto B12;
+        if (w20 == 0) goto B14;
+        if (x8 == 0) goto B10;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -219,20 +231,24 @@ class SekaiPostProcessPass
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
         return;
 
-    B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
+    B14:
+        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B17;
 
     B11:
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
         UnresolvedCall();
         return;
 
-    B12:
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B17:
+        UnresolvedCall();
+        goto B11;
+
+    B10:
         UnresolvedCall();
     }
 
@@ -249,10 +265,10 @@ class SekaiPostProcessPass
         _ = UnityEngine.RenderTexture.descriptor;
         if (w20 == 0) goto B9;
         if (x8 == 0) goto B14;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B8:
+    B17:
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
         return;
 
@@ -275,20 +291,18 @@ class SekaiPostProcessPass
 
     private void AllocSekaiDofHandle(int postWidth, int postHeight, bool requireReAllocate)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B81:
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         UnityEngine.RenderTextureDescriptor.set_graphicsFormat(/* … */);
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         UnityEngine.RenderTextureDescriptor.set_graphicsFormat(/* … */);
-        // cmp w22, #0
-        // cmp w21, #0
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         UnityEngine.RenderTextureDescriptor.set_graphicsFormat(/* … */);
         _ = UnityEngine.RenderTextureDescriptor.graphicsFormat;
@@ -337,10 +351,10 @@ class SekaiPostProcessPass
         UnresolvedCall();
 
     B28:
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B83;
         UnresolvedCall();
 
-    B30:
+    B83:
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
         UnresolvedCall();
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
@@ -350,7 +364,7 @@ class SekaiPostProcessPass
         if (x8 == 0) goto B78;
         if (w9 == 0) goto B79;
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
-        if (x21 == 0) goto B78;
+        if (x20 == 0) goto B78;
         if (x0 == 0) goto B35;
         UnresolvedCall();
         if (x0 == 0) goto B80;
@@ -376,7 +390,7 @@ class SekaiPostProcessPass
         if (x8 == 0) goto B78;
         if (w9 == 0) goto B79;
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
-        if (x21 == 0) goto B78;
+        if (x20 == 0) goto B78;
         if (x0 == 0) goto B47;
         UnresolvedCall();
         if (x0 == 0) goto B80;
@@ -402,7 +416,7 @@ class SekaiPostProcessPass
         if (x8 == 0) goto B78;
         if (w9 == 0) goto B79;
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
-        if (x21 == 0) goto B78;
+        if (x20 == 0) goto B78;
         if (x0 == 0) goto B59;
         UnresolvedCall();
         if (x0 == 0) goto B80;
@@ -429,8 +443,8 @@ class SekaiPostProcessPass
     B67:
         if (x8 == 0) goto B78;
         if (w9 == 0) goto B79;
-        if (x9 == 0) goto B78;
         if (x8 == 0) goto B78;
+        if (x9 == 0) goto B78;
         if (w10 == 0) goto B79;
         if (x8 == 0) goto B78;
         // tst w9, #0xfffffffe
@@ -468,10 +482,10 @@ class SekaiPostProcessPass
         if (x8 == 0) goto B21;
         if (w9 == 0) goto B22;
         if (x9 == 0) goto B21;
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B11:
+    B24:
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
         if (x8 == 0) goto B21;
         TailCall(UnityEngine.Rendering.Blitter.BlitCameraTexture);
@@ -487,10 +501,10 @@ class SekaiPostProcessPass
         UnityEngine.Material.DisableKeyword(/* … */);
         UnityEngine.Material.DisableKeyword(/* … */);
         if (x8 == 0) goto B21;
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B20:
+    B26:
         TailCall(UnityEngine.Rendering.Blitter.BlitCameraTexture);
 
     B21:
@@ -544,11 +558,11 @@ class SekaiPostProcessPass
 
     B4:
         if (x8 == 0) goto B41;
-        if (ArmCondition.LT) goto B26;
+        if (ArmCondition.LT) goto B52;
 
-    B7:
-        if (x24 == 0) goto B41;
-        // cmp w19, w8
+    B43:
+        if (x20 == 0) goto B41;
+        // cmp w28, w8
         if (ArmCondition.HS) goto B42;
         if (x8 == 0) goto B41;
         if (x0 == 0) goto B41;
@@ -560,52 +574,33 @@ class SekaiPostProcessPass
 
     B13:
         if (x8 == 0) goto B41;
-        // cmp w19, w9
+        // cmp w28, w9
         if (ArmCondition.HS) goto B42;
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B17:
-        // cmp w19, w8
+    B46:
+        // cmp w28, w8
         if (ArmCondition.HS) goto B42;
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
         if (x8 == 0) goto B41;
-        // cmp w19, w9
+        // cmp w28, w9
         if (ArmCondition.HS) goto B42;
         if (x9 == 0) goto B41;
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B23:
+    B49:
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
-        if (x24 == 0) goto B41;
-        // cmp w19, w8
+        if (x20 == 0) goto B41;
+        // cmp w28, w8
         if (ArmCondition.HS) goto B42;
-        // cmp w28, #0
-        // cmp w27, #0
-        // cmp w8, w19
-        if (ArmCondition.NE) goto B7;
+        // cmp w8, w28
+        if (ArmCondition.NE) goto B43;
 
-    B26:
+    B52:
         // cmp w26, #1
-        if (ArmCondition.LT) goto B35;
-        goto B29;
-
-    B28:
-        UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
-        // cmp x8, #1
-        if (ArmCondition.LS) goto B35;
-
-    B29:
-        if (x8 == 0) goto B41;
-        // cmp x26, x9
-        if (ArmCondition.HS) goto B42;
-        // cmp w19, w9
-        if (ArmCondition.HS) goto B42;
-        if (x9 == 0) goto B41;
-        if (w8 != 0) goto B28;
-        UnresolvedCall();
-        goto B28;
+        if (ArmCondition.GE) goto B54;
 
     B35:
         if (x8 == 0) goto B41;
@@ -617,6 +612,22 @@ class SekaiPostProcessPass
     B40:
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
         return;
+
+    B53:
+        UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
+        // cmp x8, #1
+        if (ArmCondition.LS) goto B35;
+
+    B54:
+        if (x8 == 0) goto B41;
+        // cmp x26, x9
+        if (ArmCondition.HS) goto B42;
+        // cmp x19, x9
+        if (ArmCondition.HS) goto B42;
+        if (x9 == 0) goto B41;
+        if (w8 != 0) goto B53;
+        UnresolvedCall();
+        goto B53;
 
     B41:
         UnresolvedCall();
@@ -660,41 +671,41 @@ class SekaiPostProcessPass
         UnityEngine.Rendering.RTHandle.Release(/* … */);
 
     B6:
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B23;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
 
-    B8:
+    B23:
         Rendering.PostPrcessV2.SekaiPostProcessPass.DisposeBlurHandle(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B24;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
 
-    B10:
+    B24:
         UnresolvedCall();
         Rendering.PostPrcessV2.SekaiPostProcessPass.DisposeSekaiDofHandle(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B25;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
 
-    B12:
+    B25:
         UnresolvedCall();
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B26;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
 
-    B14:
+    B26:
         UnresolvedCall();
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B27;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
 
-    B16:
+    B27:
         UnresolvedCall();
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B28;
         Rendering.PostPrcessV2.MaterialLibrary.Cleanup(/* … */);
 
-    B18:
+    B28:
         UnresolvedCall();
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B29;
         Pass.PostProcessV2.TextureResources.Cleanup(/* … */);
 
-    B20:
+    B29:
         UnresolvedCall();
         if (x0 == 0) goto B22;
         Rendering.BloomExtension.Dispose(/* … */);
@@ -715,16 +726,16 @@ class SekaiPostProcessPass
 
     private void DisposeBlurHandle()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         if (x0 == 0) goto B4;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
 
     B4:
         UnresolvedCall();
-        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B26;
         if (w8 != 0) goto B7;
 
     B6:
@@ -732,26 +743,26 @@ class SekaiPostProcessPass
 
     B7:
         if (x8 == 0) goto B18;
-        // cmp x23, x8
-        if (ArmCondition.GE) goto B16;
+        // cmp x20, x8
+        if (ArmCondition.GE) goto B25;
         if (x8 == 0) goto B18;
-        // cmp x23, x9
+        // cmp x20, x9
         if (ArmCondition.HS) goto B19;
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B24;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
         if (x8 == 0) goto B18;
 
-    B13:
-        // cmp x23, x9
+    B24:
+        // cmp x20, x9
         if (ArmCondition.HS) goto B19;
         UnresolvedCall();
         if (w8 != 0) goto B7;
         goto B6;
 
-    B16:
+    B25:
         TailCall(Unresolved);
 
-    B17:
+    B26:
         return;
 
     B18:
@@ -790,10 +801,10 @@ class SekaiPostProcessPass
 
     private void DisposeSekaiDofHandle()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B34;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
 
-    B2:
+    B34:
         UnresolvedCall();
         if (x0 == 0) goto B4;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
@@ -802,18 +813,18 @@ class SekaiPostProcessPass
         UnresolvedCall();
         if (x8 == 0) goto B13;
 
-    B6:
-        // cmp x23, x9
+    B36:
+        // cmp x20, x9
         if (ArmCondition.GE) goto B12;
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B38;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
         if (x8 == 0) goto B29;
 
-    B9:
-        // cmp x23, x9
+    B38:
+        // cmp x20, x9
         if (ArmCondition.HS) goto B32;
         UnresolvedCall();
-        if (x8 != 0) goto B6;
+        if (x8 != 0) goto B36;
         goto B29;
 
     B12:
@@ -822,46 +833,46 @@ class SekaiPostProcessPass
     B13:
         if (x8 == 0) goto B22;
 
-    B15:
-        // cmp x23, x9
+    B40:
+        // cmp x20, x9
         if (ArmCondition.GE) goto B21;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B42;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
         if (x8 == 0) goto B29;
 
-    B18:
-        // cmp x23, x9
+    B42:
+        // cmp x20, x9
         if (ArmCondition.HS) goto B32;
         UnresolvedCall();
-        if (x8 != 0) goto B15;
+        if (x8 != 0) goto B40;
         goto B29;
 
     B21:
         UnresolvedCall();
 
     B22:
-        if (x8 == 0) goto B31;
+        if (x8 == 0) goto B48;
 
-    B24:
-        // cmp x22, x9
-        if (ArmCondition.GE) goto B30;
-        if (x0 == 0) goto B27;
+    B44:
+        // cmp x20, x9
+        if (ArmCondition.GE) goto B47;
+        if (x0 == 0) goto B46;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
         if (x8 == 0) goto B29;
 
-    B27:
-        // cmp x22, x9
+    B46:
+        // cmp x20, x9
         if (ArmCondition.HS) goto B32;
         UnresolvedCall();
-        if (x8 != 0) goto B24;
+        if (x8 != 0) goto B44;
 
     B29:
         UnresolvedCall();
 
-    B30:
+    B47:
         TailCall(Unresolved);
 
-    B31:
+    B48:
         return;
 
     B32:
@@ -870,7 +881,7 @@ class SekaiPostProcessPass
 
     private void DoSubpixelMorphologicalAntialiasing(ref CameraData cameraData, CommandBuffer cmd, RTHandle source, RTHandle destination)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -878,8 +889,8 @@ class SekaiPostProcessPass
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B55:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
@@ -888,39 +899,31 @@ class SekaiPostProcessPass
         if (x9 == 0) goto B53;
         UnityEngine.Rendering.RenderTargetIdentifier.op_Implicit(/* … */);
         UnityEngine.Rendering.RenderTargetIdentifier.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B57;
         // cmp w8, #2
-        if (ArmCondition.GE) goto B11;
+        if (ArmCondition.GE) goto B57;
         if (x8 == 0) goto B53;
-        goto B16;
+        goto B60;
 
-    B11:
+    B57:
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         UnityEngine.RenderTextureDescriptor.set_graphicsFormat(/* … */);
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
+        if (w8 == 0) goto B69;
+        if (w8 == 0) goto B70;
 
-    B13:
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
+    B59:
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
 
-    B16:
+    B60:
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         UnityEngine.RenderTextureDescriptor.set_graphicsFormat(/* … */);
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
+        if (w8 == 0) goto B67;
+        if (w8 == 0) goto B68;
 
-    B18:
-        if (w8 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
+    B62:
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
         if (x0 == 0) goto B53;
-        if (w8 == 0) goto B32;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
         _ = UnityEngine.Rendering.RTHandle.rtHandleProperties;
         if (w8 != 0) goto B24;
 
@@ -940,31 +943,11 @@ class SekaiPostProcessPass
         UnityEngine.Rendering.CommandBuffer.SetGlobalFloat(/* … */);
         if (x23 == 0) goto B53;
         UnityEngine.Material.set_shaderKeywords(/* … */);
-        if (w8 == 0) goto B37;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B38;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B40;
-        goto B39;
-
-    B32:
-        if (x0 == 0) goto B53;
-        CallIndirect(x9);
-        if (x8 == 0) goto B53;
-        if (x0 == 0) goto B53;
-        CallIndirect(x9);
-        if (w8 != 0) goto B24;
-        goto B23;
-
-    B37:
-        goto B39;
-
-    B38:
-
-    B39:
+        if (ArmCondition.HI) goto B66;
         UnityEngine.Material.EnableKeyword(/* … */);
 
-    B40:
+    B66:
         if (w8 != 0) goto B42;
         UnresolvedCall();
 
@@ -991,6 +974,31 @@ class SekaiPostProcessPass
     B52:
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
         return;
+
+    B32:
+        if (x0 == 0) goto B53;
+        CallIndirect(x9);
+        if (x8 == 0) goto B53;
+        if (x0 == 0) goto B53;
+        CallIndirect(x9);
+        if (w8 != 0) goto B24;
+        goto B23;
+
+    B67:
+        UnresolvedCall();
+        if (w8 != 0) goto B62;
+
+    B68:
+        UnresolvedCall();
+        goto B62;
+
+    B69:
+        UnresolvedCall();
+        if (w8 != 0) goto B59;
+
+    B70:
+        UnresolvedCall();
+        goto B59;
 
     B53:
         UnresolvedCall();
@@ -1236,14 +1244,16 @@ class SekaiPostProcessPass
     B9:
         if (x0 == 0) goto B94;
         CallIndirect(x9);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B199;
         if (x0 == 0) goto B94;
         CallIndirect(x9);
-        if (w8 != 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B15;
         goto B16;
 
-    B14:
-        if (w8 == 0) goto B16;
+    B199:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
 
     B15:
         Rendering.PostPrcessV2.SekaiPostProcessPass.AllocBlurTexHandle(/* … */);
@@ -1711,17 +1721,17 @@ class SekaiPostProcessPass
 
     internal void Setup(RenderPassEvent evt, SekaiBuffer buffer, RenderTextureDescriptor baseDescriptor, in RTHandle source, in RTHandle destination)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
         if (w8 == 0) goto B8;
 
     B4:
@@ -1734,7 +1744,7 @@ class SekaiPostProcessPass
         if (ArmCondition.NE) goto B12;
         goto B11;
 
-    B7:
+    B31:
         UnresolvedCall();
         if (w8 != 0) goto B4;
 
@@ -1750,16 +1760,16 @@ class SekaiPostProcessPass
 
     B11:
         // tst x8, #1
-        goto B14;
+        goto B32;
 
     B12:
-        goto B14;
+        goto B32;
 
     B13:
 
-    B14:
+    B32:
         // fcmp d0, d1
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         CallConstructor<Rendering.PostPrcessV2.MaterialLibrary>(/* … */);
         UnresolvedCall();
@@ -1863,10 +1873,10 @@ class SekaiPostProcessPass
         if (x8 == 0) goto B9;
         if (w9 == 0) goto B10;
         if (x9 == 0) goto B9;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B8:
+    B12:
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
         TailCall(Sekai.Rendering.PostPrcessV2.SekaiPostProcessPass.BoxBlur);
 
@@ -2080,10 +2090,10 @@ class SekaiPostProcessPass
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
         CallIndirect(x9);
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B18:
+    B28:
         if (w8 != 0) goto B20;
         UnresolvedCall();
 
@@ -2125,12 +2135,17 @@ class SekaiPostProcessPass
         if (x8 == 0) goto B80;
         if (x0 == 0) goto B80;
         CallIndirect(x9);
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
+        if (w9 == 0) goto B84;
+        UnityEngine.Object.op_Implicit(/* … */);
+        if (w0 != 0) goto B11;
+        goto B38;
 
-    B10:
+    B84:
+        UnresolvedCall();
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B38;
+
+    B11:
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -2168,7 +2183,7 @@ class SekaiPostProcessPass
         if (x8 == 0) goto B80;
         if (x0 == 0) goto B80;
         CallIndirect(x9);
-        if (w8 != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
     B33:
@@ -2187,7 +2202,7 @@ class SekaiPostProcessPass
         if (x8 == 0) goto B80;
         if (x0 == 0) goto B80;
         CallIndirect(x9);
-        if (w8 == 0) goto B45;
+        if (w9 == 0) goto B88;
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 != 0) goto B46;
 
@@ -2198,7 +2213,7 @@ class SekaiPostProcessPass
         if (x20 != 0) goto B74;
         goto B80;
 
-    B45:
+    B88:
         UnresolvedCall();
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B42;
@@ -2241,19 +2256,19 @@ class SekaiPostProcessPass
         if (x8 == 0) goto B80;
         if (x0 == 0) goto B80;
         CallIndirect(x9);
-        if (w8 != 0) goto B68;
+        if ((w8 & (1UL << 0)) != 0) goto B90;
         UnresolvedCall();
 
-    B68:
-        if (w8 != 0) goto B70;
+    B90:
+        if (w8 != 0) goto B91;
         UnresolvedCall();
 
-    B70:
-        // fcmp s12, #0.0
+    B91:
+        // fcmp s2, #0.0
         if (ArmCondition.NE) goto B78;
-        if (w8 == 0) goto B79;
+        if (w8 == 0) goto B93;
 
-    B72:
+    B92:
         UnityEngine.Rendering.CommandBuffer.SetGlobalVector(/* … */);
         if (w8 != 0) goto B43;
 
@@ -2276,11 +2291,11 @@ class SekaiPostProcessPass
         goto B37;
 
     B78:
-        if (w8 != 0) goto B72;
+        if (w8 != 0) goto B92;
 
-    B79:
+    B93:
         UnresolvedCall();
-        goto B72;
+        goto B92;
 
     B80:
         UnresolvedCall();
@@ -2346,10 +2361,10 @@ class SekaiPostProcessPass
         CallIndirect(x9);
         UnityEngine.Rendering.CommandBuffer.SetGlobalFloat(/* … */);
         if (x8 == 0) goto B20;
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B12:
+    B22:
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
         if (x8 == 0) goto B20;
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
@@ -2398,10 +2413,10 @@ class SekaiPostProcessPass
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         CallIndirect(x9);
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B15:
+    B36:
         System.Convert.ToSingle(/* … */);
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
@@ -2469,22 +2484,30 @@ class SekaiPostProcessPass
         if (x21 == 0) goto B85;
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
         UnityEngine.Rendering.Universal.PostProcessUtils.SetSourceSize(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B90;
         UnresolvedCall();
 
-    B10:
+    B90:
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
-        if (x24 == 0) goto B85;
+        if (x1 == 0) goto B85;
         if (w8 == 0) goto B86;
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B93;
         UnresolvedCall();
 
-    B14:
+    B93:
         UnityEngine.Rendering.CoreUtils.SetRenderTarget(/* … */);
         if (x23 == 0) goto B85;
-        if (w8 == 0) goto B81;
+        if ((w8 & (1UL << 0)) == 0) goto B95;
         _ = UnityEngine.Rendering.RTHandle.rtHandleProperties;
         _ = UnityEngine.Rendering.RTHandle.rtHandleProperties;
+        if (w8 != 0) goto B18;
+        goto B17;
+
+    B95:
+        if ((w8 & (1UL << 0)) != 0) goto B96;
+        UnresolvedCall();
+
+    B96:
         if (w8 != 0) goto B18;
 
     B17:
@@ -2533,11 +2556,11 @@ class SekaiPostProcessPass
         if (x9 == 0) goto B85;
         UnityEngine.Rendering.RenderTargetIdentifier.op_Implicit(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
-        if (w8 != 0) goto B47;
+        if (w8 != 0) goto B99;
         UnresolvedCall();
 
-    B47:
-        goto B80;
+    B99:
+        goto B101;
 
     B48:
         if (w9 != 0) goto B50;
@@ -2596,17 +2619,9 @@ class SekaiPostProcessPass
         if (ArmCondition.EQ) goto B86;
         Rendering.PostPrcessV2.SekaiPostProcessPass.Blur(/* … */);
 
-    B80:
+    B101:
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
         return;
-
-    B81:
-        if (w8 != 0) goto B83;
-        UnresolvedCall();
-
-    B83:
-        if (w8 != 0) goto B18;
-        goto B17;
 
     B85:
         UnresolvedCall();

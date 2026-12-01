@@ -47,14 +47,14 @@ class TrainingCategoryVoicePageController
         if (w0 == 0) goto B14;
 
     B7:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B9:
+    B20:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B16;
+        if (x23 == 0) goto B16;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B16;
@@ -78,10 +78,10 @@ class TrainingCategoryVoicePageController
 
     private void Sekai.CharacterArchive.Voice.IVoicePageController.Hide()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CharacterArchive.CharacterArchivePageBase.Hide);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -119,10 +119,10 @@ class TrainingCategoryVoicePageController
 
     private void Sekai.CharacterArchive.Voice.IVoicePageController.Show()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CharacterArchive.CharacterArchivePageBase.Show);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -168,19 +168,19 @@ class TrainingCategoryVoicePageController
 
     private bool Sekai.CharacterArchive.Voice.IVoicePageController.get_IsEnabledUnitFilter()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private int Sekai.CharacterArchive.Voice.IVoicePageController.get_PageCount()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -191,10 +191,10 @@ class TrainingCategoryVoicePageController
 
     private SortFilterDisplayStatus Sekai.CharacterArchive.Voice.IVoicePageController.get_SortFilterDisplayStatus()
     {
-        if (x9 == 0) goto B2;
+        if (x9 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

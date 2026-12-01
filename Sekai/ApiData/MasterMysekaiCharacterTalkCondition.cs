@@ -33,19 +33,17 @@ class MasterMysekaiCharacterTalkCondition
         if ((w8 & (1UL << 0)) == 0) goto B14;
 
     B7:
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B23;
 
-    B8:
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-
-    B9:
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B10:
-        if (w8 != 0) goto B12;
+    B21:
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B12:
+    B22:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -55,12 +53,11 @@ class MasterMysekaiCharacterTalkCondition
 
     B14:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B20;
 
-    B15:
+    B23:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B20;
 
     B17:
         UnresolvedCall();

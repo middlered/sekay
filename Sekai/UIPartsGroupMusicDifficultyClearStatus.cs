@@ -50,7 +50,7 @@ class UIPartsGroupMusicDifficultyClearStatus
 
     public void Setup(MusicViewDataBase viewData)
     {
-        if (x22 == 0) goto B6;
+        if (x23 == 0) goto B6;
         // cmp w8, #1
         if (x1 == 0) goto B14;
         if (ArmCondition.LT) goto B15;
@@ -59,7 +59,7 @@ class UIPartsGroupMusicDifficultyClearStatus
         if (x20 == 0) goto B6;
         MusicViewDataBase.GetClearStatus(/* … */);
         MusicDifficultyClearStatusInfo.Setup(/* … */);
-        // cmp w23, w8
+        // cmp w24, w8
         if (ArmCondition.LT) goto B11;
         goto B15;
 

@@ -10,13 +10,13 @@ class RankUpBondEffect
 
     public UniTask Play(CancellationToken token)
     {
-        // Async MoveNext: 1016 bytes, 60 blocks, 27 conditional branches.
+        // Async MoveNext: 972 bytes, 57 blocks, 24 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Generated implementations: 2, 1028 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 984 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

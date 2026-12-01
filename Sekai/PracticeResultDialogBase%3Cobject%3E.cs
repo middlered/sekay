@@ -59,14 +59,14 @@ class PracticeResultDialogBase<object>
     public void OnClickScreen()
     {
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B9;
         // cmp w8, #1
         if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B6;
         CallIndirect(x9);
         TailJumpIndirect(x2);
 
-    B4:
+    B9:
         TailJumpIndirect(x2);
 
     B5:
@@ -141,7 +141,7 @@ class PracticeResultDialogBase<object>
         if (w8 == 0) goto B14;
 
     B10:
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B11:
         UnresolvedCall();
@@ -156,7 +156,7 @@ class PracticeResultDialogBase<object>
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
 
-    B15:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:

@@ -241,7 +241,8 @@ class ShaderPropertyControlGroupMixerBehaviourBase<__Il2CppFullySharedGenericTyp
         if (x26 == 0) goto B35;
         if (x28 == 0) goto B24;
         UnresolvedCall();
-        if (w8 == 0) goto B54;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         if ((w9 & (1UL << 31)) != 0) goto B53;
@@ -358,9 +359,9 @@ class ShaderPropertyControlGroupMixerBehaviourBase<__Il2CppFullySharedGenericTyp
         if (x8 == 0) goto B24;
         // cmp x27, x9
         if (ArmCondition.HS) goto B137;
-        if ((w10 & (1UL << 31)) != 0) goto B105;
+        if ((w10 & (1UL << 31)) != 0) goto B141;
 
-    B105:
+    B141:
         CallIndirect(x8);
         UnresolvedCall();
         if (x0 == 0) goto B24;

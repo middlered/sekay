@@ -83,7 +83,7 @@ class MultiplayControllerBase
 
     public IEnumerator CheckConnectionStatus(Action onChecked)
     {
-        // Generated implementations: 7, 884 bytes total.
+        // Generated implementations: 7, 896 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -260,12 +260,12 @@ class MultiplayControllerBase
 
     public UniTask ExitRoom()
     {
-        // Async MoveNext: 1160 bytes, 66 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1172 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1100 bytes, 63 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -287,15 +287,15 @@ class MultiplayControllerBase
 
     public UniTask LeaveRoomAsync()
     {
-        // Async MoveNext: 1608 bytes, 95 blocks, 44 conditional branches.
+        // Async MoveNext: 1528 bytes, 89 blocks, 38 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1712 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1632 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -329,32 +329,28 @@ class MultiplayControllerBase
     protected virtual void OnConnected()
     {
         // cmp w8, #2
-        if (ArmCondition.NE) goto B3;
-        if (x0 == 0) goto B4;
+        if (ArmCondition.NE) goto B7;
+        if (x0 == 0) goto B8;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     protected virtual void OnDisconnected()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         // cmp w8, #4
         if (ArmCondition.NE) goto B4;
-
-    B2:
         return;
-
-    B3:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        // cmp w8, #4
-        if (ArmCondition.EQ) goto B2;
 
     B4:
         if (x8 == 0) goto B12;
@@ -427,25 +423,27 @@ class MultiplayControllerBase
         if (x20 == 0) goto B27;
         // cmp w21, w8
         if (ArmCondition.HS) goto B26;
-        if (x10 == 0) goto B27;
-        // cmp w12, #1
-        if (ArmCondition.LT) goto B12;
+        if (x12 == 0) goto B27;
+        // cmp w11, #1
+        if (ArmCondition.LT) goto B34;
 
-    B8:
-        // cmp w14, w11
+    B31:
+        // cmp w14, w10
         if (ArmCondition.HS) goto B26;
-        // cmp w13, w11
+        // cmp w13, w10
         if (ArmCondition.HS) goto B26;
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B31;
         // fcmp s0, #0.0
         if (ArmCondition.MI) goto B13;
-
-    B12:
         // fcmp s0, s1
         if (ArmCondition.LS) goto B14;
 
     B13:
         return;
+
+    B34:
+        // fcmp s0, s1
+        if (ArmCondition.HI) goto B13;
 
     B14:
         if (x8 == 0) goto B22;
@@ -532,10 +530,10 @@ class MultiplayControllerBase
 
     private void OnRejoinRoom()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 
@@ -546,19 +544,15 @@ class MultiplayControllerBase
 
     protected IEnumerator Rejoin()
     {
-        // Generated implementations: 7, 1248 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 7, 1264 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.MultiplayControllerBase.<Rejoin>d__52>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     protected void SaveConnectData()
@@ -789,14 +783,14 @@ class MultiplayControllerBase
         if (w0 == 0) goto B16;
 
     B6:
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B8:
+    B18:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B17;
+        if (x22 == 0) goto B17;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B17;
@@ -837,26 +831,26 @@ class MultiplayControllerBase
         CallIndirect(x9);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B15;
 
-    B4:
-        if (w8 != 0) goto B6;
+    B12:
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B10;
+        if (x22 == 0) goto B10;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         TailCall(Unresolved);
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B4;
+        if (w0 != 0) goto B12;
 
-    B9:
+    B15:
         return;
 
     B10:
@@ -927,7 +921,7 @@ class MultiplayControllerBase
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B28;
         goto B11;
 
     B4:
@@ -939,41 +933,44 @@ class MultiplayControllerBase
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
 
-    B6:
+    B28:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B30;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B30:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
 
     B10:
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B31;
 
     B11:
         return;
 
-    B12:
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
+    B31:
+        if ((w8 & (1UL << 0)) == 0) goto B33;
         if (w8 == 0) goto B17;
+
+    B15:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B18;
+        if (w0 != 0) goto B34;
         goto B22;
+
+    B33:
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
 
     B17:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B22;
 
-    B18:
-        if (w8 != 0) goto B20;
+    B34:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
     B20:
@@ -981,13 +978,12 @@ class MultiplayControllerBase
         LiveTransitioner.Destroy(/* … */);
 
     B22:
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B26:
+    B35:
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.MultiplayControllerBase.<Rejoin>d__52>(/* … */);
-        if (x21 == 0) goto B25;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);

@@ -32,10 +32,10 @@ class BoxAnimationState
         AssetBundleNames.GetCustomProfileCollectionGachaSpinAnimationName(/* … */);
         if (x20 == 0) goto B9;
         AssetManager.LoadAssetBundle<object>(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -84,7 +84,7 @@ class BoxAnimationState
 
     public void OnUpdate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -92,13 +92,8 @@ class BoxAnimationState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+    B41:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (w8 == 0) goto B12;
         _ = System.Threading.CancellationToken.IsCancellationRequested;
         if (w0 == 0) goto B13;
@@ -109,7 +104,7 @@ class BoxAnimationState
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B30;
+        if (ArmCondition.EQ) goto B44;
         if (ArmCondition.NE) goto B9;
 
     B11:
@@ -125,27 +120,56 @@ class BoxAnimationState
         if (w8 == 0) goto B16;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B17;
-        goto B19;
+        goto B42;
 
     B16:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B19;
+        if (w0 == 0) goto B42;
 
     B17:
-        if (w8 == 0) goto B33;
+        if (w8 == 0) goto B46;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B34;
+        if (w0 != 0) goto B47;
 
-    B19:
-        if (w8 != 0) goto B21;
+    B42:
+        if (w8 == 0) goto B48;
 
-    B20:
+    B43:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B22;
+
+    B3:
+        return;
+
+    B44:
+
+    B31:
+        CallIndirect(x8);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B40;
+        SoundManager.FadeStopSE(/* … */);
+
+    B39:
+        return;
+
+    B46:
         UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B42;
 
-    B21:
+    B47:
+        if (x0 == 0) goto B40;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B43;
+
+    B48:
+        UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
+
+    B22:
         if (x0 == 0) goto B40;
         UnityEngine.Animator.GetCurrentAnimatorStateInfo(/* … */);
         UnityEngine.AnimatorStateInfo.IsName(/* … */);
@@ -155,41 +179,18 @@ class BoxAnimationState
 
     B27:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B37;
+        if (ArmCondition.EQ) goto B30;
         if (ArmCondition.NE) goto B27;
 
     B29:
         UnresolvedCall();
-        goto B38;
+        goto B49;
 
     B30:
 
-    B31:
+    B49:
         CallIndirect(x8);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B40;
-        SoundManager.FadeStopSE(/* … */);
         goto B39;
-
-    B33:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B19;
-
-    B34:
-        if (x0 == 0) goto B40;
-        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        if (w8 != 0) goto B21;
-        goto B20;
-
-    B37:
-
-    B38:
-        CallIndirect(x8);
-
-    B39:
-        return;
 
     B40:
         UnresolvedCall();

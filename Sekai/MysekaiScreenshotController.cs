@@ -27,7 +27,7 @@ class MysekaiScreenshotController
 
     public UniTask TakeMysekaiScreenshotAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2904 bytes, 133 blocks, 44 conditional branches.
+        // Async MoveNext: 2860 bytes, 133 blocks, 45 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.MysekaiScreenshotController.WaitEndFrameRendering x1
         // Async call: Sekai.Rendering.Mysekai.MysekaiCameraCaptureBridge.EndCaptureAll x1
@@ -42,11 +42,11 @@ class MysekaiScreenshotController
         // Async call: UnityEngine.RenderTexture.ReleaseTemporary x1
         // Async call: UnityEngine.Screen.get_height x1
         // Async call: UnityEngine.Screen.get_width x1
-        // Generated implementations: 5, 2940 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2896 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -57,24 +57,24 @@ class MysekaiScreenshotController
 
     private UniTask<bool> WaitEndFrameRendering(CancellationToken ct)
     {
-        // Async MoveNext: 1380 bytes, 73 blocks, 22 conditional branches.
+        // Async MoveNext: 1376 bytes, 73 blocks, 22 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToMainThread x2
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToThreadPool x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Rendering.RenderPipelineManager.add_endFrameRendering x1
         // Async call: UnityEngine.Rendering.RenderPipelineManager.remove_endFrameRendering x2
-        // Generated implementations: 2, 1472 bytes total.
+        // Generated implementations: 2, 1468 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

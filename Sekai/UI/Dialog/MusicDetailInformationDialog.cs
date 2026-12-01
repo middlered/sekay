@@ -24,10 +24,10 @@ class MusicDetailInformationDialog
 
     public override void Close()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         DialogBase.Close(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B4;
@@ -67,10 +67,10 @@ class MusicDetailInformationDialog
         // Async call: Sekai.MusicUtility.HasSpecifiedMusic x1
         // Async call: System.Action..ctor x1
         // Generated implementations: 3, 600 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -85,11 +85,11 @@ class MusicDetailInformationDialog
         // Async call: Sekai.MusicDialogUtility.ReceiveMusicFromPresentBox x1
         // Async call: Sekai.MusicUtility.HasSpecifiedMusic x1
         // Async call: System.Action..ctor x1
-        // Generated implementations: 3, 596 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 600 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -161,10 +161,10 @@ class MusicDetailInformationDialog
         MusicUtility.GetMasterMusicVocal(/* … */);
         if (x0 == 0) goto B49;
         _ = MasterMusicVocalModel.AssetBundleName;
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B53;
         UnresolvedCall();
 
-    B19:
+    B53:
         AssetBundleNames.GetMusicShortName(/* … */);
         _ = MasterMusicVocalModel.AssetBundleName;
         AssetBundleNames.GetMusicShortFileName(/* … */);
@@ -173,7 +173,7 @@ class MusicDetailInformationDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x27 == 0) goto B49;
+        if (x28 == 0) goto B49;
         SoundManager.LoadSoundBundleAsync(/* … */);
         if (x0 == 0) goto B49;
         UnityEngine.Behaviour.set_enabled(/* … */);
@@ -186,7 +186,7 @@ class MusicDetailInformationDialog
         // tst x25, #1
         UnityEngine.GameObject.SetActive(/* … */);
         if ((w25 & (1UL << 0)) != 0) goto B30;
-        if (x24 == 0) goto B49;
+        if (x20 == 0) goto B49;
         if (x0 == 0) goto B49;
         CallIndirect(x9);
         if (x0 == 0) goto B49;

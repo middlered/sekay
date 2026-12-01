@@ -18,10 +18,10 @@ class OutGameBGMController
 
     private void CalcNextIndex()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -177,23 +177,23 @@ class OutGameBGMController
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
 
-    B1:
+    B34:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B27;
+        if (ArmCondition.EQ) goto B36;
         UnresolvedCall();
         if (x8 == 0) goto B31;
 
-    B5:
-        // cmp x27, w9, sxtw
+    B35:
+        // cmp x26, w9, sxtw
         if (ArmCondition.GE) goto B9;
         System.String.op_Inequality(/* … */);
         if (w0 == 0) goto B26;
-        if (x8 != 0) goto B5;
+        if (x8 != 0) goto B35;
         goto B31;
 
     B9:
@@ -229,13 +229,13 @@ class OutGameBGMController
 
     B23:
         if (x8 == 0) goto B30;
-        if ((w8 & (1UL << 0)) == 0) goto B1;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
         goto B2;
 
     B26:
         TailCall(Sekai.OutGameBGMController.PlayBGM);
 
-    B27:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -314,7 +314,7 @@ class OutGameBGMController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B12;
+        if (x22 == 0) goto B12;
         TailCall(Sekai.SoundManager.LoadSoundBundleAsync);
 
     B22:
@@ -416,6 +416,9 @@ class OutGameBGMController
         if (x8 == 0) goto B19;
         goto B5;
 
+    B21:
+        UnresolvedCall();
+
     B4:
         if (x8 == 0) goto B19;
 
@@ -426,7 +429,7 @@ class OutGameBGMController
         if ((w0 & (1UL << 0)) != 0) goto B4;
         if (x8 == 0) goto B19;
         // cmp x25, x9
-        if (ArmCondition.HS) goto B20;
+        if (ArmCondition.HS) goto B23;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B12;
         if (x8 == 0) goto B19;
@@ -436,22 +439,20 @@ class OutGameBGMController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B19;
         // cmp x25, x9
-        if (ArmCondition.HS) goto B20;
+        if (ArmCondition.HS) goto B23;
         if (x0 == 0) goto B19;
         SoundManager.UnloadSoundBundle(/* … */);
         if (x8 == 0) goto B19;
         // cmp x25, x9
-        if (ArmCondition.HS) goto B20;
+        if (ArmCondition.LO) goto B21;
+
+    B23:
         UnresolvedCall();
-        goto B4;
 
     B18:
         return;
 
     B19:
-        UnresolvedCall();
-
-    B20:
         UnresolvedCall();
     }
 

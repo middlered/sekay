@@ -44,17 +44,17 @@ class LiveArchiveShopResultSubWindowDialog
         if (x8 == 0) goto B16;
         if (w9 == 0) goto B17;
         if (x8 == 0) goto B16;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B9:
+    B20:
         AssetBundleNames.GetPaidVirtualLiveThumbnail(/* … */);
         if (x8 == 0) goto B16;
         if (w9 == 0) goto B17;
         if (x8 == 0) goto B16;
         if (x21 == 0) goto B16;
         UI.UITextureLoader.Load(/* … */);
-        if (w8 == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         return;
 
     B15:

@@ -38,7 +38,7 @@ class WaterCausticsLoader
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B13;
 
     B8:
         return Result();
@@ -48,12 +48,12 @@ class WaterCausticsLoader
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B8;
 
-    B10:
+    B13:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B12:
+    B15:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
     }

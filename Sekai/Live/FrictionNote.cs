@@ -24,9 +24,11 @@ class FrictionNote
         if (ArmCondition.NE) goto B6;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
 
-    B5:
+    B24:
         CallIndirect(x9);
-        goto B22;
+
+    B22:
+        return;
 
     B6:
         CallIndirect(x9);
@@ -49,7 +51,8 @@ class FrictionNote
         CallIndirect(x9);
         // cmp w0, #3
         if (ArmCondition.EQ) goto B16;
-        if (w8 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
 
     B16:
         // fcmp s8, s0
@@ -64,10 +67,7 @@ class FrictionNote
     B20:
         // fcmp s8, s0
         if (ArmCondition.LE) goto B22;
-        goto B5;
-
-    B22:
-        return;
+        goto B24;
     }
 
     public override bool IsJudgment(ref LiveTouch touch, float lane)

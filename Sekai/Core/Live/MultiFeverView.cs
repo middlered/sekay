@@ -81,15 +81,15 @@ class MultiFeverView
 
     private void FadeIn(SpriteRenderer[] targetRenderers, float duration)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // Generated implementations: 1, 28 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<Core.Live.MultiFeverView.<>c__DisplayClass48_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -105,14 +105,14 @@ class MultiFeverView
     private void FadeInFeverChance()
     {
         // Generated implementations: 2, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         Core.Live.MultiFeverView.FadeIn(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
@@ -135,11 +135,11 @@ class MultiFeverView
     {
         if (x1 == 0) goto B5;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B3:
-        if (x20 == 0) goto B5;
+    B8:
+        if (x0 == 0) goto B5;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.Component.transform;
         DG.Tweening.ShortcutExtensions.DOLocalMoveX(/* … */);
@@ -154,15 +154,15 @@ class MultiFeverView
 
     private void FadeOut(SpriteRenderer[] targetRenderers, float duration)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // Generated implementations: 1, 28 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<Core.Live.MultiFeverView.<>c__DisplayClass49_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -177,15 +177,15 @@ class MultiFeverView
 
     private void FadeOutFeverLineText(SpriteRenderer target, float duration = 0.2)
     {
-        // Generated implementations: 1, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // Generated implementations: 1, 120 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<Core.Live.MultiFeverView.<>c__DisplayClass40_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B4;
         UnresolvedCall();
         DG.Tweening.ShortcutExtensions43.DOColor(/* … */);
@@ -257,10 +257,10 @@ class MultiFeverView
         if (x0 == 0) goto B17;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B16:
+    B18:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -314,10 +314,10 @@ class MultiFeverView
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_position x2
         // Generated implementations: 2, 848 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -353,21 +353,21 @@ class MultiFeverView
     B2:
         if (x0 == 0) goto B21;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B5:
-        if (x20 == 0) goto B21;
+    B25:
+        if (x0 == 0) goto B21;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B21;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B9:
-        if (x20 == 0) goto B21;
+    B29:
+        if (x0 == 0) goto B21;
         UnityEngine.Transform.set_localScale(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
@@ -478,11 +478,11 @@ class MultiFeverView
 
     private void UpdateFeverChanceFrame()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B18:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
 
     B3:
         return;
@@ -535,71 +535,70 @@ class MultiFeverView
         UnresolvedCall();
 
     B5:
-        if (x8 == 0) goto B38;
+        if (x8 == 0) goto B40;
 
     B7:
         // cmp w22, w9
         if (ArmCondition.GE) goto B17;
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B40;
         UnityEngine.Renderer.GetPropertyBlock(/* … */);
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
     B11:
-        if (x20 == 0) goto B38;
+        if (x20 == 0) goto B40;
         UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
-        if (x8 == 0) goto B38;
+        if (x8 == 0) goto B40;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B39;
-        if (x0 == 0) goto B38;
+        if (ArmCondition.HS) goto B38;
+        if (x0 == 0) goto B40;
         UnityEngine.Renderer.SetPropertyBlock(/* … */);
         if (x8 != 0) goto B7;
-        goto B38;
+        goto B40;
 
     B17:
-        if (x8 == 0) goto B38;
+        if (x8 == 0) goto B40;
 
     B19:
         // cmp w22, w9
         if (ArmCondition.GE) goto B29;
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B40;
         UnityEngine.Renderer.GetPropertyBlock(/* … */);
         if (w8 != 0) goto B23;
         UnresolvedCall();
 
     B23:
-        if (x20 == 0) goto B38;
+        if (x20 == 0) goto B40;
         UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
-        if (x8 == 0) goto B38;
+        if (x8 == 0) goto B40;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B39;
-        if (x0 == 0) goto B38;
+        if (ArmCondition.HS) goto B38;
+        if (x0 == 0) goto B40;
         UnityEngine.Renderer.SetPropertyBlock(/* … */);
         if (x8 != 0) goto B19;
-        goto B38;
+
+    B40:
+        UnresolvedCall();
 
     B29:
         // fcmp s9, #0.0
         if (ArmCondition.LE) goto B37;
         // cmp w8, #1
         if (ArmCondition.NE) goto B37;
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B40;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x9 == 0) goto B38;
+        if (x9 == 0) goto B40;
         // cmp w8, #1
         if (ArmCondition.LT) goto B37;
 
     B35:
-        if (x11 == 0) goto B38;
+        if (x11 == 0) goto B40;
         if (ArmCondition.NE) goto B35;
 
     B37:
         return;
 
     B38:
-        UnresolvedCall();
-
-    B39:
         UnresolvedCall();
     }
 
@@ -611,14 +610,13 @@ class MultiFeverView
 
     private UniTask Warmup()
     {
-        // Async MoveNext: 1532 bytes, 94 blocks, 36 conditional branches.
+        // Async MoveNext: 2256 bytes, 107 blocks, 41 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
-        // Async call: Sekai.Core.Live.MultiFeverView.MoveObjectOffScreenAndBack x8
-        // Generated implementations: 2, 1544 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2268 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

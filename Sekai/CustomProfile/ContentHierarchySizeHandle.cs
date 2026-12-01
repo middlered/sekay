@@ -5,19 +5,19 @@ class ContentHierarchySizeHandle
 {
     public ContentHierarchySizeHandle()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void UnityEngine.EventSystems.IBeginDragHandler.OnBeginDrag(PointerEventData data)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -37,10 +37,10 @@ class ContentHierarchySizeHandle
 
     public Button.ButtonClickedEvent get_OnChangeSize()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

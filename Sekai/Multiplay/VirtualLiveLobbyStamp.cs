@@ -14,25 +14,25 @@ class VirtualLiveLobbyStamp
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
         CallIndirect(x9);
 
-    B4:
+    B7:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B9;
         TailCall(UnityEngine.Object.Destroy);
 
-    B6:
+    B9:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
 
     private void OnLoadStamp(AssetManager.BundleElement element, bool isA)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -80,7 +80,7 @@ class VirtualLiveLobbyStamp
 
     public void Setup(Transform followTarget, string userId, int stampId, Camera lobbyCamera, Camera uiCamera)
     {
-        // Generated implementations: 1, 116 bytes total.
+        // Generated implementations: 1, 120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -97,22 +97,22 @@ class VirtualLiveLobbyStamp
         UnresolvedCall();
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B34;
 
     B5:
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
-        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B31;
         CallIndirect(x9);
 
-    B9:
+    B31:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B11:
+    B33:
         TailCall(UnityEngine.Object.Destroy);
 
     B12:
@@ -120,17 +120,17 @@ class VirtualLiveLobbyStamp
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B5;
 
-    B13:
+    B34:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B15:
-        if (x22 == 0) goto B30;
+    B36:
+        if (x0 == 0) goto B30;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B30;
         CallIndirect(x9);
@@ -154,17 +154,17 @@ class VirtualLiveLobbyStamp
         UI.UITextureLoader.Load(/* … */);
         _ = MasterStampModel.IsIllustration;
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        goto B26;
+        goto B38;
 
     B25:
         _ = MasterStampModel.IsNoCharacterIllustration;
 
-    B26:
+    B38:
         _ = MasterStampModel.AssetBundleName;
-        if (w8 != 0) goto B28;
+        if (w9 != 0) goto B40;
         UnresolvedCall();
 
-    B28:
+    B40:
         AssetBundleNames.GetStampBundleName(/* … */);
         _ = MasterStampModel.AssetBundleName;
         UnresolvedCall();
@@ -190,15 +190,12 @@ class VirtualLiveLobbyStamp
         UnresolvedCall();
 
     B5:
-        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B16;
         CallIndirect(x9);
 
-    B7:
+    B16:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
+        if (w9 == 0) goto B18;
         TailCall(UnityEngine.Object.Destroy);
 
     B10:
@@ -223,6 +220,10 @@ class VirtualLiveLobbyStamp
 
     B14:
         return;
+
+    B18:
+        UnresolvedCall();
+        TailCall(UnityEngine.Object.Destroy);
 
     B15:
         _ = UnityEngine.Component.transform;

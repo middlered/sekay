@@ -73,28 +73,28 @@ class ScreenLayerMysekaiEditTutorialNavigate
 
     public void PlaySwipeNavigate(Vector2 from, Vector2 to)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerMysekaiEditTutorialNavigateView.PlaySwipeNavigate);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetupRect(float x, float y, float width, float height)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerMysekaiEditTutorialNavigateView.SetupRect);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void StopAllNavigate()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerMysekaiEditTutorialNavigateView.Reset);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

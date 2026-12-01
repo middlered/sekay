@@ -43,7 +43,7 @@ class RecommendedDeckOrganizationDialog
 
     private UniTask<List<RecommendedDeckOrganizationDialog.RecommendData>> CreateRecommendData()
     {
-        // Async MoveNext: 2300 bytes, 152 blocks, 51 conditional branches.
+        // Async MoveNext: 2296 bytes, 152 blocks, 51 conditional branches.
         // Async call: CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType> x4
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToThreadPool x1
@@ -57,17 +57,17 @@ class RecommendedDeckOrganizationDialog
         // Async call: Sekai.MasterDataManager.GetMasterGameCharacterUnit x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 2, 2392 bytes total.
+        // Generated implementations: 2, 2388 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -78,7 +78,7 @@ class RecommendedDeckOrganizationDialog
 
     private UniTask<List<RecommendedDeckOrganizationDialog.RecommendData>> GetBestMembersAsync(List<RecommendedDeckOrganizationDialog.RecommendData> entries, RecommendedDeckOrganizationDialog.RecommendUnitType recommendUnitType, RecommendedDeckOrganizationDialog.RecommendAttributeType recommendAttributeType, HashSet<int> ignoreCharacterId)
     {
-        // Async MoveNext: 3196 bytes, 165 blocks, 52 conditional branches.
+        // Async MoveNext: 3192 bytes, 165 blocks, 52 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToThreadPool x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x2
@@ -90,17 +90,17 @@ class RecommendedDeckOrganizationDialog
         // Async call: System.Comparison<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Object..ctor x5
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x6
-        // Generated implementations: 11, 4068 bytes total.
+        // Generated implementations: 11, 4052 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -112,7 +112,7 @@ class RecommendedDeckOrganizationDialog
 
     private void Initialize()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -133,24 +133,24 @@ class RecommendedDeckOrganizationDialog
         if (x0 == 0) goto B15;
         MasterDataManager.GetMasterEventDeckBonusList(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B9;
-        if (x21 != 0) goto B13;
+        if (w8 == 0) goto B17;
+        if (x1 != 0) goto B19;
         goto B10;
 
-    B9:
+    B17:
         UnresolvedCall();
-        if (x21 != 0) goto B13;
+        if (x1 != 0) goto B19;
 
     B10:
-        if (w9 != 0) goto B12;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B19:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
@@ -178,7 +178,7 @@ class RecommendedDeckOrganizationDialog
 
     protected override void OnClickOK()
     {
-        // Async MoveNext: 6444 bytes, 378 blocks, 126 conditional branches.
+        // Async MoveNext: 6456 bytes, 382 blocks, 131 conditional branches.
         // Async call: Sekai.DialogBase.Close x1
         // Async call: Sekai.RecommendedDeckOrganizationDialog.CreateRecommendData x1
         // Async call: Sekai.RecommendedDeckOrganizationDialog.GetBestMembersAsync x4
@@ -197,11 +197,11 @@ class RecommendedDeckOrganizationDialog
         // Async call: System.Comparison<__Il2CppFullySharedGenericType>..ctor x7
         // Async call: System.Object..ctor x2
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x4
-        // Generated implementations: 13, 7500 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 13, 7492 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

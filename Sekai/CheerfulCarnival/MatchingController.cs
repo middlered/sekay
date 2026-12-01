@@ -96,46 +96,42 @@ class MatchingController
 
     public static void DestroyInstance()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B11;
-        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B13;
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B0;
+        UnresolvedCall();
 
-    B3:
+    B0:
+        if ((w8 & (1UL << 0)) == 0) goto B25;
         if (w8 == 0) goto B14;
+
+    B4:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B15;
 
-    B5:
-        if (w8 != 0) goto B7;
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
         if (x0 == 0) goto B16;
         CheerfulCarnival.MultiplayControllerBase<object>.Destroy(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B10:
+    B24:
         TailCall(Unresolved);
 
-    B11:
+    B25:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-
-    B12:
-        UnresolvedCall();
-        if (w8 != 0) goto B3;
-
-    B13:
-        UnresolvedCall();
-        goto B3;
+        if (w8 != 0) goto B4;
 
     B14:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B22;
 
     B15:
         return;
@@ -146,42 +142,41 @@ class MatchingController
 
     public static MatchingController GetOrCreateInstance()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        if ((w8 & (1UL << 0)) == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B9;
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
 
-    B3:
+    B25:
+        if ((w8 & (1UL << 0)) == 0) goto B29;
         if (w8 == 0) goto B10;
+
+    B4:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
-    B5:
-        if (w8 == 0) goto B17;
+    B27:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+
+    B28:
+        UnresolvedCall();
 
     B6:
         return Result();
 
-    B7:
+    B29:
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-
-    B8:
-        UnresolvedCall();
-        if (w8 != 0) goto B3;
-
-    B9:
-        UnresolvedCall();
-        goto B3;
+        if (w8 != 0) goto B4;
 
     B10:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B27;
 
     B11:
         UnresolvedCall();
@@ -192,24 +187,21 @@ class MatchingController
         UnityEngine.Transform.SetParent(/* … */);
         UnityEngine.Object.set_name(/* … */);
         UnityEngine.GameObject.AddComponent<object>(/* … */);
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B15:
+    B31:
         UnresolvedCall();
-        if (w8 == 0) goto B18;
+        if (w8 == 0) goto B34;
         UnityEngine.Object.DontDestroyOnLoad(/* … */);
-        if (w8 != 0) goto B6;
-
-    B17:
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B28;
         goto B6;
 
-    B18:
+    B34:
         UnresolvedCall();
         UnityEngine.Object.DontDestroyOnLoad(/* … */);
-        if (w8 != 0) goto B6;
-        goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+        goto B6;
 
     B20:
         UnresolvedCall();
@@ -217,10 +209,10 @@ class MatchingController
 
     protected override MultiplayControllerBase<MatchingRoom> GetStaticInstance()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return Result();
     }
 
@@ -240,7 +232,7 @@ class MatchingController
 
     B2:
         _ = System.Threading.CancellationToken.IsCancellationRequested;
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B23;
 
     B3:
         CheerfulCarnival.MultiplayControllerBase<object>.CancelCore(/* … */);
@@ -261,8 +253,8 @@ class MatchingController
         _ = System.Threading.CancellationToken.IsCancellationRequested;
         if (w0 != 0) goto B3;
 
-    B7:
-        if (w8 != 0) goto B4;
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         if (x8 == 0) goto B22;
         System.String.IsNullOrEmpty(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B15;
@@ -280,15 +272,15 @@ class MatchingController
         CheerfulCarnival.MatchingRoom.RecreateRoom(/* … */);
         return;
 
-    B17:
-        CheerfulCarnival.MatchingRoom.Create(/* … */);
-        return;
-
     B18:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B21;
         if (w8 != 0) goto B4;
         CheerfulCarnival.MatchingRoom.UnLockJoin(/* … */);
+        return;
+
+    B17:
+        CheerfulCarnival.MatchingRoom.Create(/* … */);
         return;
 
     B21:
@@ -314,19 +306,19 @@ class MatchingController
         // Async MoveNext: 1892 bytes, 87 blocks, 30 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Sekai.CheerfulCarnival.CarnivalRoomBase..ctor x1
         // Async call: Sekai.CheerfulCarnival.MatchingRoom.SetupReserveRoom x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
+        // Async call: Sekai.MultiLive.MultiLiveRoomBase..ctor x1
         // Async call: Sekai.MultiplayCore.Connect x1
         // Async call: Sekai.MultiplayCore.ReadyConnection x1
         // Async call: System.Action..ctor x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Generated implementations: 5, 2084 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -344,14 +336,15 @@ class MatchingController
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B12;
-        if (w8 != 0) goto B7;
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
 
-    B6:
+    B5:
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -360,42 +353,37 @@ class MatchingController
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B15;
 
-    B9:
-        if (w8 != 0) goto B11;
+    B26:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
-        goto B22;
-
-    B12:
-        UnresolvedCall();
-        if (w8 != 0) goto B7;
-        goto B6;
+        goto B31;
 
     B14:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B9;
+        if (w0 != 0) goto B26;
 
     B15:
-        if (x20 == 0) goto B18;
+        if (x20 == 0) goto B27;
         // cmp w11, w10
-        if (ArmCondition.HS) goto B20;
+        if (ArmCondition.HS) goto B29;
 
-    B18:
-        if (w9 != 0) goto B23;
-        goto B21;
+    B27:
+        if ((w9 & (1UL << 0)) == 0) goto B30;
 
-    B20:
+    B28:
+        TailCall(Unresolved);
+
+    B29:
         // cmp x9, x8
-        if (w9 != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
 
-    B21:
+    B30:
         UnresolvedCall();
 
-    B22:
-
-    B23:
+    B31:
         TailCall(Unresolved);
     }
 
@@ -423,12 +411,12 @@ class MatchingController
 
     B2:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<CheerfulCarnival.CarnivalRoomBase>(/* … */);
+        CallConstructor<MultiLive.MultiLiveRoomBase>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B13;
         CP.Realtime.MultiplayCore<object>.TakeOverRoomModule(/* … */);
@@ -467,25 +455,25 @@ class MatchingController
 
     public UniTask StartPrivateRoom(MatchingController.PrivateRoomStartOptions options)
     {
-        // Async MoveNext: 2316 bytes, 124 blocks, 41 conditional branches.
+        // Async MoveNext: 2312 bytes, 124 blocks, 41 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Sekai.CheerfulCarnival.CarnivalRoomBase..ctor x1
         // Async call: Sekai.CheerfulCarnival.MatchingRoom.SetupPrivatePartyMatching x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.CancelCore x1
         // Async call: Sekai.CheerfulCarnivalPrivateRoomParamater..ctor x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
+        // Async call: Sekai.MultiLive.MultiLiveRoomBase..ctor x1
         // Async call: Sekai.MultiplayCore.Connect x1
         // Async call: Sekai.MultiplayCore.ReadyConnection x1
         // Async call: System.Action..ctor x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 5, 2508 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2504 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -499,10 +487,10 @@ class MatchingController
         // Async MoveNext: 2024 bytes, 96 blocks, 33 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Sekai.CheerfulCarnival.CarnivalRoomBase..ctor x1
         // Async call: Sekai.CheerfulCarnival.MatchingRoom.SetupPartySettingCommon x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.CancelCore x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
+        // Async call: Sekai.MultiLive.MultiLiveRoomBase..ctor x1
         // Async call: Sekai.MultiLive.MultiLiveRoomBase.SetupMasterLobby x1
         // Async call: Sekai.MultiplayCore.Connect x1
         // Async call: Sekai.MultiplayCore.ReadyConnection x1
@@ -511,10 +499,10 @@ class MatchingController
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Generated implementations: 5, 2216 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -530,17 +518,17 @@ class MatchingController
         // Async MoveNext: 1448 bytes, 73 blocks, 25 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Sekai.CheerfulCarnival.CarnivalRoomBase..ctor x1
         // Async call: Sekai.CheerfulCarnival.MatchingRoom.SetupRecreateRoom x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
+        // Async call: Sekai.MultiLive.MultiLiveRoomBase..ctor x1
         // Async call: Sekai.MultiplayCore.Connect x1
         // Async call: Sekai.MultiplayCore.ReadyConnection x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Generated implementations: 2, 1460 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -553,37 +541,35 @@ class MatchingController
 
     public override bool get_ExistInstance()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B6;
-        TailCall(UnityEngine.Object.op_Inequality);
-
-    B6:
+    B9:
+        if (w8 != 0) goto B11;
         UnresolvedCall();
+
+    B11:
         TailCall(UnityEngine.Object.op_Inequality);
     }
 
     public static bool get_Exists()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B6;
-        TailCall(UnityEngine.Object.op_Inequality);
-
-    B6:
+    B9:
+        if (w8 != 0) goto B11;
         UnresolvedCall();
+
+    B11:
         TailCall(UnityEngine.Object.op_Inequality);
     }
 
@@ -603,10 +589,10 @@ class MatchingController
 
     private static void set_Instance(MatchingController value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 

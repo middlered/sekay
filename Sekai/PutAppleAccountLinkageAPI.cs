@@ -31,15 +31,15 @@ class PutAppleAccountLinkageAPI
 
     public override string Execute(APICore<A, B>.OnAPIEventHandler onCallBackResponse)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B9;
+    B14:
+        if (x1 == 0) goto B9;
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();

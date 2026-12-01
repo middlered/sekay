@@ -86,42 +86,74 @@ class PaidVirtualLiveUtility
 
     public static UnitType[] ConvertTabTypeToUnitTypes(ScreenLayerLiveArchiveShop.TabType tabType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
+        // cmp w19, #3
+        if (ArmCondition.GT) goto B34;
+        // cmp w19, #1
+        if (ArmCondition.GT) goto B40;
+        if (w19 == 0) goto B4;
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B26;
+        UnresolvedCall();
+        if (x0 == 0) goto B24;
+        if (w8 == 0) goto B25;
+        return Result();
+
+    B34:
+        // cmp w19, #5
+        if (ArmCondition.GT) goto B45;
+        // cmp w19, #4
+        if (ArmCondition.EQ) goto B5;
+        // cmp w19, #5
+        if (ArmCondition.NE) goto B26;
+        UnresolvedCall();
+        if (x0 == 0) goto B24;
+        if (w8 == 0) goto B25;
+        return Result();
+
+    B40:
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B8;
+        // cmp w19, #3
+        if (ArmCondition.NE) goto B26;
+        UnresolvedCall();
+        if (x0 == 0) goto B24;
+        if (w8 == 0) goto B25;
+        return Result();
+
+    B45:
+        // cmp w19, #6
+        if (ArmCondition.EQ) goto B11;
         // cmp w19, #7
-        if (ArmCondition.HI) goto B26;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B26;
+        TailCall(Unresolved);
+
+    B4:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         return Result();
+
+    B5:
         UnresolvedCall();
         if (x0 == 0) goto B24;
         if (w8 == 0) goto B25;
         return Result();
+
+    B8:
         UnresolvedCall();
         if (x0 == 0) goto B24;
         if (w8 == 0) goto B25;
         return Result();
+
+    B11:
         UnresolvedCall();
         if (x0 == 0) goto B24;
         if (w8 == 0) goto B25;
         return Result();
-        UnresolvedCall();
-        if (x0 == 0) goto B24;
-        if (w8 == 0) goto B25;
-        return Result();
-        UnresolvedCall();
-        if (x0 == 0) goto B24;
-        if (w8 == 0) goto B25;
-        return Result();
-        UnresolvedCall();
-        if (x0 == 0) goto B24;
-        if (w8 == 0) goto B25;
-        return Result();
-        TailCall(Unresolved);
 
     B24:
         UnresolvedCall();
@@ -213,7 +245,7 @@ class PaidVirtualLiveUtility
 
     public static MasterPaidVirtualLive[] FilteredArchivePlayList(PaidVirtualLivePlayListFilterData data, PaidVirtualLiveType paidVirtualLiveType)
     {
-        // Generated implementations: 7, 2016 bytes total.
+        // Generated implementations: 7, 2056 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -283,16 +315,16 @@ class PaidVirtualLiveUtility
         if (ArmCondition.LT) goto B13;
         goto B9;
 
-    B8:
+    B27:
         VirtualLiveUtility.GetBeginnerLiveSchedules(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-        // cmp x22, x8
+        // cmp x23, x8
         if (ArmCondition.GE) goto B13;
 
     B9:
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
-        goto B8;
+        goto B27;
 
     B11:
         return Result();
@@ -335,7 +367,7 @@ class PaidVirtualLiveUtility
 
     public static int[] GetCharacterIds(MasterPaidVirtualLive paidVirtualLive)
     {
-        // Generated implementations: 2, 212 bytes total.
+        // Generated implementations: 2, 208 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
@@ -362,20 +394,20 @@ class PaidVirtualLiveUtility
         if (x0 == 0) goto B13;
         MasterDataManager.GetMasterVirtualLive(/* … */);
         if (x0 == 0) goto B13;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B8:
-        if (x21 != 0) goto B12;
-        if (w9 != 0) goto B11;
+    B16:
+        if (x1 != 0) goto B18;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B11:
+    B17:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B18:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -388,7 +420,7 @@ class PaidVirtualLiveUtility
 
     public static List<MasterPaidVirtualLiveShopItem> GetFilteredPaidVirtualLiveShopItems(List<MasterPaidVirtualLiveShopItem> masterList, PaidVirtualLiveType currentSelectPaidVirtualLiveType, ScreenLayerLiveArchiveShop.TabType tabType, PaidVirtualLiveShopItemFilterData paidVirtualLiveShopItemFilterData)
     {
-        // Generated implementations: 7, 2496 bytes total.
+        // Generated implementations: 7, 2532 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -423,7 +455,7 @@ class PaidVirtualLiveUtility
     B2:
         if (x19 == 0) goto B9;
         _ = MasterPaidVirtualLive.PaidVirtualLiveType;
-        if (w8 == 0) goto B5;
+        if (w0 == 0) goto B5;
 
     B4:
         return Result();
@@ -473,7 +505,7 @@ class PaidVirtualLiveUtility
 
     private static bool IsAddPaidVirtualLive(MasterVirtualLive virtualLive, PaidVirtualLiveShopItemFilterData data, MasterPaidVirtualLive master)
     {
-        // Generated implementations: 2, 148 bytes total.
+        // Generated implementations: 2, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
@@ -498,20 +530,20 @@ class PaidVirtualLiveUtility
         if (x19 == 0) goto B36;
         if (x0 == 0) goto B36;
         MasterDataManager.GetMasterVirtualLiveSchedules(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B7:
-        if (x24 != 0) goto B11;
-        if (w9 != 0) goto B10;
+    B41:
+        if (x1 != 0) goto B43;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B10:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B43:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -542,7 +574,7 @@ class PaidVirtualLiveUtility
         _ = MasterPaidVirtualLive.PaidVirtualLiveType;
         // cmp w0, #3
         if (ArmCondition.NE) goto B31;
-        if (x25 == 0) goto B36;
+        if (x26 == 0) goto B36;
         // cmp w8, #1
         if (ArmCondition.NE) goto B31;
         if (w8 != 0) goto B30;
@@ -577,7 +609,7 @@ class PaidVirtualLiveUtility
 
     private static bool IsJoinedPaidVirtualLive(PaidVirtualLiveShopItemFilterData data, List<MasterPaidVirtualLive> paidVirtualLives)
     {
-        // Generated implementations: 3, 260 bytes total.
+        // Generated implementations: 3, 256 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -608,15 +640,15 @@ class PaidVirtualLiveUtility
         if (x8 == 0) goto B57;
         if (x21 == 0) goto B57;
         MasterDataManager.GetMasterVirtualLiveSchedules(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B66;
         UnresolvedCall();
 
-    B7:
-        if (x22 != 0) goto B11;
-        if (w9 != 0) goto B10;
+    B66:
+        if (x21 != 0) goto B11;
+        if (w9 != 0) goto B68;
         UnresolvedCall();
 
-    B10:
+    B68:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -633,8 +665,7 @@ class PaidVirtualLiveUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B57;
         UserDataManager.GetVirtualLiveReward(/* … */);
-        if (x0 == 0) goto B40;
-        // cmp w8, #0
+        if (x0 == 0) goto B73;
         if (w8 != 0) goto B18;
 
     B17:
@@ -655,13 +686,13 @@ class PaidVirtualLiveUtility
 
     B25:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B38;
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w0 & (1UL << 0)) == 0) goto B72;
+        if ((w9 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B70:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -674,7 +705,7 @@ class PaidVirtualLiveUtility
         if (x0 == 0) goto B56;
         UserDataManager.GetVirtualLiveReward(/* … */);
         if (x0 == 0) goto B25;
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
         goto B25;
 
     B35:
@@ -682,15 +713,11 @@ class PaidVirtualLiveUtility
         if (x22 != 0) goto B46;
         goto B43;
 
-    B38:
+    B72:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-
-    B39:
-        // tst w21, #0xff
         goto B54;
 
-    B40:
-        // cmp w8, #0
+    B73:
         if (w8 != 0) goto B18;
         goto B17;
 
@@ -732,8 +759,13 @@ class PaidVirtualLiveUtility
     B54:
         if (x19 == 0) goto B57;
         // cmp w8, #1
+        if ((w9 & (1UL << 0)) == 0) goto B76;
+        goto B77;
+
+    B76:
         // cmp w8, #2
-        // tst w9, #1
+
+    B77:
         return Result();
 
     B56:
@@ -752,7 +784,7 @@ class PaidVirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B39;
+        if (x20 == 0) goto B54;
         UnresolvedCall();
 
     B64:
@@ -795,24 +827,24 @@ class PaidVirtualLiveUtility
 
     B13:
         if (x20 == 0) goto B22;
-        if (w8 == 0) goto B17;
-        if (x20 != 0) goto B21;
+        if (w8 == 0) goto B25;
+        if (x1 != 0) goto B27;
         goto B18;
 
-    B17:
+    B25:
         UnresolvedCall();
-        if (x20 != 0) goto B21;
+        if (x1 != 0) goto B27;
 
     B18:
-        if (w9 != 0) goto B20;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B20:
+    B26:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B27:
         TailCall(ImprovedLinq.All<__Il2CppFullySharedGenericType>);
 
     B22:

@@ -79,7 +79,7 @@ class AreaObjectStaticView
         if (x21 == 0) goto B16;
         // cmp w8, #1
         if (ArmCondition.LT) goto B15;
-        goto B8;
+        goto B18;
 
     B6:
         UnresolvedCall();
@@ -89,7 +89,7 @@ class AreaObjectStaticView
         // cmp w22, w8
         if (ArmCondition.GE) goto B15;
 
-    B8:
+    B18:
         if (x20 == 0) goto B16;
         if (x9 == 0) goto B6;
 

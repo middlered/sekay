@@ -10,7 +10,7 @@ class MysekaiFixtureShopCell
 
     public void Setup(ShopBaseItemData.Setting data, Action<ShopBaseItemData.Setting> onClickAction)
     {
-        // Async MoveNext: 3260 bytes, 252 blocks, 98 conditional branches.
+        // Async MoveNext: 3264 bytes, 255 blocks, 102 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: ImprovedLinq.First<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.CrystalShop.ShopBaseCell.LoadAsset x1
@@ -28,11 +28,11 @@ class MysekaiFixtureShopCell
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.GameObject.SetActive x7
         // Async call: UnityEngine.UI.Image.set_sprite x1
-        // Generated implementations: 2, 3272 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3276 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

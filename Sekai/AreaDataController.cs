@@ -93,12 +93,12 @@ class AreaDataController
         _ = UnityEngine.Behaviour.enabled;
         if (w0 == 0) goto B5;
         System.Object.GetType(/* … */);
-        if (w8 == 0) goto B18;
+        if (w9 == 0) goto B24;
         System.Type.op_Equality(/* … */);
         if (w0 == 0) goto B5;
         goto B19;
 
-    B18:
+    B24:
         UnresolvedCall();
         System.Type.op_Equality(/* … */);
         if (w0 == 0) goto B5;
@@ -172,21 +172,26 @@ class AreaDataController
         if (x0 == 0) goto B75;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x22 == 0) goto B5;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B76;
 
     B10:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B80;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B76:
         UnresolvedCall();
         CallIndirect(x8);
-        // cmp w0, #6
-        if (ArmCondition.HI) goto B20;
+        // cmp w0, #2
+        if (ArmCondition.LE) goto B81;
 
-    B13:
-        TailJumpIndirect(x9);
+    B77:
+        // cmp w0, #4
+        if (ArmCondition.GT) goto B84;
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B35;
+        // cmp w0, #4
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x9 == 0) goto B49;
@@ -197,12 +202,17 @@ class AreaDataController
         if (ArmCondition.NE) goto B16;
         goto B49;
 
-    B19:
+    B80:
         CallIndirect(x8);
-        // cmp w0, #6
-        if (ArmCondition.LS) goto B13;
+        // cmp w0, #2
+        if (ArmCondition.GT) goto B77;
 
-    B20:
+    B81:
+        if (w0 == 0) goto B87;
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B45;
+        // cmp w0, #2
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x9 == 0) goto B49;
@@ -212,6 +222,12 @@ class AreaDataController
         if (ArmCondition.EQ) goto B50;
         if (ArmCondition.NE) goto B22;
         goto B49;
+
+    B84:
+        // cmp w0, #5
+        if (ArmCondition.EQ) goto B40;
+        // cmp w0, #6
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x9 == 0) goto B49;
@@ -221,6 +237,8 @@ class AreaDataController
         if (ArmCondition.EQ) goto B50;
         if (ArmCondition.NE) goto B27;
         goto B49;
+
+    B30:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x9 == 0) goto B49;
@@ -230,6 +248,8 @@ class AreaDataController
         if (ArmCondition.EQ) goto B50;
         if (ArmCondition.NE) goto B32;
         goto B49;
+
+    B35:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x9 == 0) goto B49;
@@ -239,6 +259,8 @@ class AreaDataController
         if (ArmCondition.EQ) goto B50;
         if (ArmCondition.NE) goto B37;
         goto B49;
+
+    B40:
         if (x9 == 0) goto B44;
 
     B42:
@@ -249,6 +271,8 @@ class AreaDataController
     B44:
         UnresolvedCall();
         goto B70;
+
+    B45:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x9 == 0) goto B49;
@@ -260,40 +284,34 @@ class AreaDataController
 
     B49:
         UnresolvedCall();
-        goto B51;
+        goto B86;
 
     B50:
 
-    B51:
+    B86:
         CallIndirect(x8);
-        if (x9 == 0) goto B55;
+
+    B87:
+        if (x9 == 0) goto B88;
 
     B52:
 
     B53:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B56;
+        if (ArmCondition.EQ) goto B91;
         if (ArmCondition.NE) goto B53;
 
-    B55:
+    B88:
         UnresolvedCall();
-        goto B57;
-
-    B56:
-
-    B57:
         CallIndirect(x8);
-        if (w8 == 0) goto B60;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B5;
-        goto B61;
+        if (w9 != 0) goto B90;
 
-    B60:
+    B89:
         UnresolvedCall();
+
+    B90:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B5;
-
-    B61:
         if (x9 == 0) goto B65;
 
     B63:
@@ -304,14 +322,19 @@ class AreaDataController
     B65:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x23 != 0) goto B68;
+        if (x23 != 0) goto B93;
         goto B75;
+
+    B91:
+        CallIndirect(x8);
+        if (w9 != 0) goto B90;
+        goto B89;
 
     B67:
         CallIndirect(x8);
         if (x23 == 0) goto B75;
 
-    B68:
+    B93:
         UnresolvedCall();
         goto B5;
 
@@ -325,7 +348,7 @@ class AreaDataController
         if (ArmCondition.NE) goto B75;
         AreaObjectStatic.Setup(/* … */);
         if (x9 != 0) goto B52;
-        goto B55;
+        goto B88;
 
     B74:
         return;
@@ -460,12 +483,12 @@ class AreaDataController
         _ = UnityEngine.Behaviour.enabled;
         if (w0 == 0) goto B4;
         System.Object.GetType(/* … */);
-        if (w8 == 0) goto B17;
+        if (w9 == 0) goto B23;
         System.Type.op_Equality(/* … */);
         if (w0 == 0) goto B4;
         goto B18;
 
-    B17:
+    B23:
         UnresolvedCall();
         System.Type.op_Equality(/* … */);
         if (w0 == 0) goto B4;
@@ -499,27 +522,32 @@ class AreaDataController
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B37;
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B36:
+        if ((w9 & (1UL << 0)) != 0) goto B37;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B20;
-        _ = AreaObjectAreaItem.IsPut;
+        if (x21 == 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
+        UnresolvedCall();
+
+    B39:
+        if (w8 != 0) goto B41;
+        UnresolvedCall();
+
+    B41:
+        UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
-        _ = AreaObjectAreaItem.Master;
-        if (x0 == 0) goto B5;
-        _ = AreaObjectAreaItem.Master;
-        if (x0 == 0) goto B21;
+        if (x8 == 0) goto B5;
         // cmp w8, w19
         if (ArmCondition.NE) goto B5;
         goto B18;
@@ -529,40 +557,31 @@ class AreaDataController
     B18:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B19:
+    B43:
         return Result();
 
-    B20:
+    B44:
         UnresolvedCall();
-        goto B22;
-
-    B21:
-        UnresolvedCall();
-
-    B22:
 
     B23:
         UnresolvedCall();
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
+        goto B45;
+        goto B45;
+        goto B45;
 
-    B29:
+    B45:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B33;
+        if (ArmCondition.NE) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B32;
-        goto B19;
+        if (x19 != 0) goto B47;
+        goto B43;
 
-    B32:
+    B47:
         UnresolvedCall();
 
-    B33:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -637,12 +656,12 @@ class AreaDataController
     B21:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -774,7 +793,9 @@ class AreaDataController
         System.String.op_Equality(/* … */);
         if (w0 != 0) goto B10;
         if (x0 != 0) goto B3;
-        goto B13;
+
+    B13:
+        UnresolvedCall();
 
     B9:
         return Result();
@@ -784,9 +805,6 @@ class AreaDataController
         UnityEngine.Transform.GetChild(/* … */);
         if (x0 == 0) goto B13;
         TailCall(UnityEngine.Component.get_gameObject);
-
-    B13:
-        UnresolvedCall();
     }
 
     public AreaObjectWorldTree GetWorldTreeSpawnObject(int areaId)
@@ -893,6 +911,9 @@ class AreaDataController
         if (x0 == 0) goto B39;
         goto B9;
 
+    B41:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+
     B8:
         if (x0 == 0) goto B39;
 
@@ -919,9 +940,10 @@ class AreaDataController
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B39;
         _ = UnityEngine.Object.name;
-        if (x24 == 0) goto B39;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B8;
+        if (x24 != 0) goto B41;
+
+    B39:
+        UnresolvedCall();
 
     B20:
         UnresolvedCall();
@@ -939,14 +961,16 @@ class AreaDataController
 
     B24:
         if (x0 == 0) goto B39;
-        goto B34;
+        goto B44;
 
-    B26:
+    B43:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (x0 != 0) goto B34;
-        goto B39;
+        if (x0 == 0) goto B39;
 
-    B28:
+    B44:
+        _ = UnityEngine.Transform.childCount;
+        // cmp w22, w0
+        if (ArmCondition.GE) goto B40;
         if (x0 == 0) goto B39;
         UnityEngine.Transform.GetChild(/* … */);
         if (x0 == 0) goto B39;
@@ -957,14 +981,7 @@ class AreaDataController
 
     B32:
         if (x0 == 0) goto B39;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (x0 == 0) goto B39;
-
-    B34:
-        _ = UnityEngine.Transform.childCount;
-        // cmp w22, w0
-        if (ArmCondition.LT) goto B28;
-        goto B40;
+        goto B43;
 
     B36:
         UnresolvedCall();
@@ -975,10 +992,8 @@ class AreaDataController
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B39;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
-        if (x0 != 0) goto B26;
-
-    B39:
-        UnresolvedCall();
+        if (x0 == 0) goto B39;
+        goto B43;
 
     B40:
         return;
@@ -1016,10 +1031,10 @@ class AreaDataController
 
     private void OnAreaObjectClick(IAreaObject areaObject)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>);
     }
 
@@ -1036,14 +1051,14 @@ class AreaDataController
 
     public void PauseAreaItemAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         if (x0 == 0) goto B16;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B16;
@@ -1052,28 +1067,39 @@ class AreaDataController
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B26;
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B25:
+        if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
+        if (x26 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
         if (x0 == 0) goto B15;
-        AreaObjectAreaItem.PauseAnimation(/* … */);
+        AreaObjectAreaItemView.PauseAnimation(/* … */);
         goto B5;
 
     B13:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B14:
+    B34:
         return;
 
     B15:
@@ -1090,7 +1116,7 @@ class AreaDataController
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B14;
+        if (x19 == 0) goto B34;
         UnresolvedCall();
 
     B21:
@@ -1101,14 +1127,14 @@ class AreaDataController
 
     public void ResumeAreaItemAnimation(float timeScale = 1)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         if (x0 == 0) goto B16;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B16;
@@ -1117,28 +1143,39 @@ class AreaDataController
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B27;
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B26:
+        if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B27:
         UnresolvedCall();
         UnresolvedCall();
+        if (x26 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+
+    B30:
+        if (w8 != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
         if (x0 == 0) goto B15;
-        AreaObjectAreaItem.ResumeAnimation(/* … */);
+        AreaObjectAreaItemView.ResumuAnimation(/* … */);
         goto B5;
 
     B13:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B14:
+    B35:
         return;
 
     B15:
@@ -1156,7 +1193,7 @@ class AreaDataController
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B14;
+        if (x19 == 0) goto B35;
         UnresolvedCall();
 
     B22:
@@ -1175,14 +1212,14 @@ class AreaDataController
     B2:
         UnresolvedCall();
         if (x0 == 0) goto B41;
-        if (x22 == 0) goto B5;
+        if (x23 == 0) goto B5;
         UnresolvedCall();
         if (x0 == 0) goto B43;
 
     B5:
         if (w8 == 0) goto B42;
         UnresolvedCall();
-        if (x22 == 0) goto B8;
+        if (x23 == 0) goto B8;
         UnresolvedCall();
         if (x0 == 0) goto B43;
 
@@ -1192,17 +1229,17 @@ class AreaDataController
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.LT) goto B26;
-        goto B12;
+        goto B46;
 
-    B11:
-        // cmp w27, w8
+    B45:
+        // cmp w28, w8
         if (ArmCondition.GE) goto B26;
 
-    B12:
-        if (x23 == 0) goto B41;
+    B46:
+        if (x24 == 0) goto B41;
         _ = UnityEngine.Transform.childCount;
         // cmp w0, #1
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B45;
         goto B18;
 
     B15:
@@ -1211,17 +1248,17 @@ class AreaDataController
     B16:
         CallIndirect(x8);
 
-    B17:
+    B47:
         _ = UnityEngine.Transform.childCount;
-        // cmp w24, w0
-        if (ArmCondition.GE) goto B11;
+        // cmp w25, w0
+        if (ArmCondition.GE) goto B45;
 
     B18:
         UnityEngine.Transform.GetChild(/* … */);
         if (x0 == 0) goto B41;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         // cmp x8, #0
-        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B47;
         if (x9 == 0) goto B15;
 
     B22:
@@ -1237,7 +1274,7 @@ class AreaDataController
         if (x21 == 0) goto B41;
         // cmp w8, #1
         if (ArmCondition.LT) goto B40;
-        goto B32;
+        goto B49;
 
     B29:
         UnresolvedCall();
@@ -1249,7 +1286,7 @@ class AreaDataController
         // cmp w22, w8
         if (ArmCondition.GE) goto B40;
 
-    B32:
+    B49:
         if (x0 == 0) goto B41;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         // cmp x8, #0
@@ -1304,63 +1341,63 @@ class AreaDataController
     B9:
         if (x20 == 0) goto B32;
         AreaDataController.SetupMultiScrolls(/* … */);
-        if (w8 == 0) goto B20;
+        if (w9 == 0) goto B41;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B21;
 
     B12:
-        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
 
-    B13:
-        if (w8 == 0) goto B23;
+    B35:
+        if (w9 == 0) goto B43;
 
-    B14:
+    B36:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B24;
+        if (w0 != 0) goto B44;
 
-    B15:
-        if (w8 == 0) goto B25;
+    B37:
+        if (w9 == 0) goto B45;
 
-    B16:
+    B38:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B26;
 
-    B17:
-        if (w8 == 0) goto B30;
+    B39:
+        if (w9 == 0) goto B47;
 
-    B18:
+    B40:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B31;
 
     B19:
         TailCall(Sekai.AreaDataController.SetupWalkPath);
 
-    B20:
+    B41:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
 
     B21:
         AreaDataController.AttachEvents(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
 
-    B22:
+    B42:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B36;
 
-    B23:
+    B43:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B37;
 
-    B24:
+    B44:
         AreaDataController.AttachEvents(/* … */);
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B38;
 
-    B25:
+    B45:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B39;
 
     B26:
         AreaDataController.SetupIconObjects(/* … */);
@@ -1372,9 +1409,9 @@ class AreaDataController
         if (x0 == 0) goto B32;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B40;
 
-    B30:
+    B47:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B19;
@@ -1450,7 +1487,7 @@ class AreaDataController
         if (x0 == 0) goto B22;
         goto B6;
 
-    B4:
+    B24:
         AreaIconShop.Setup(/* … */);
 
     B5:
@@ -1494,7 +1531,7 @@ class AreaDataController
         // cmp w11, w10
         if (ArmCondition.LO) goto B22;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B24;
 
     B22:
         UnresolvedCall();
@@ -1540,12 +1577,12 @@ class AreaDataController
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -1624,6 +1661,9 @@ class AreaDataController
         if (ArmCondition.LT) goto B17;
         goto B10;
 
+    B19:
+        UnresolvedCall();
+
     B9:
         _ = UnityEngine.Transform.childCount;
         // cmp w21, w0
@@ -1636,23 +1676,21 @@ class AreaDataController
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
-        goto B15;
+        goto B20;
 
     B14:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
 
-    B15:
-        if (x0 == 0) goto B18;
-        UnresolvedCall();
-        goto B9;
-
-    B17:
-        return;
+    B20:
+        if (x0 != 0) goto B19;
 
     B18:
         UnresolvedCall();
+
+    B17:
+        return;
     }
 
     public void ShowIconObjects()
@@ -1712,18 +1750,27 @@ class AreaDataController
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
-        if (x19 == 0) goto B9;
+        if ((w0 & (1UL << 0)) != 0) goto B17;
+        if (x21 == 0) goto B9;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B17;
+        goto B14;
 
-    B6:
-        if (x0 == 0) goto B9;
-        AreaIconShop.UpdateReadHistory(/* … */);
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B6;
+    B13:
+        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B17;
 
-    B8:
+    B14:
+        if (x20 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+        goto B13;
+
+    B17:
         return;
 
     B9:

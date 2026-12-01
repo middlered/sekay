@@ -22,31 +22,31 @@ class MysekaiPhotoAlbumUtility
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B8;
         MasterDataManager.GetMasterConfigToString(/* … */);
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
         return Result();
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B7:
+    B11:
         _ = EnvironmentConfig.SekaiGameAPIDomain;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         TailCall(System.IO.Path.Combine);
 
-    B10:
+    B8:
         UnresolvedCall();
     }
 
     private static UniTask<Texture2D> CachePhotoThumbnailToStorageAsync(Texture2D texture, string filePath, CancellationToken token)
     {
-        // Async MoveNext: 2208 bytes, 127 blocks, 48 conditional branches.
+        // Async MoveNext: 2128 bytes, 124 blocks, 46 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x3
         // Async call: System.IO.File.WriteAllBytesAsync x1
         // Async call: UnityEngine.ImageConversion.EncodeToPNG x1
@@ -55,17 +55,17 @@ class MysekaiPhotoAlbumUtility
         // Async call: UnityEngine.Texture2D.Apply x1
         // Async call: UnityEngine.Texture2D.GetPixels32 x1
         // Async call: UnityEngine.Texture2D.SetPixels32 x1
-        // Generated implementations: 2, 2300 bytes total.
+        // Generated implementations: 2, 2220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -78,7 +78,7 @@ class MysekaiPhotoAlbumUtility
 
     public static IEnumerable<IEnumerable<UIPartsPhotoAlbumThumbnail.ViewData>> CreateChunkedPhotoAlbumThumbnailViewDataList(int chunkCount, SortOrderBy sortOrder, Action<int> onSelected)
     {
-        // Generated implementations: 3, 324 bytes total.
+        // Generated implementations: 3, 320 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -267,7 +267,7 @@ class MysekaiPhotoAlbumUtility
 
     private static UniTask<Texture2D> DownloadPhotoThumbnailTextureAsync(string imagePath, CancellationToken token)
     {
-        // Async MoveNext: 2192 bytes, 127 blocks, 51 conditional branches.
+        // Async MoveNext: 2164 bytes, 125 blocks, 49 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: CP.UnityWebRequestClient..ctor x1
@@ -282,17 +282,17 @@ class MysekaiPhotoAlbumUtility
         // Async call: System.String.Format x1
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: UnityEngine.Networking.DownloadHandlerTexture..ctor x1
-        // Generated implementations: 2, 2284 bytes total.
+        // Generated implementations: 2, 2256 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -304,7 +304,7 @@ class MysekaiPhotoAlbumUtility
 
     public static UniTask<Texture2D> GetCacheOrDownloadPhotoThumbnailTexture(string imagePath, CancellationToken token)
     {
-        // Async MoveNext: 2116 bytes, 103 blocks, 34 conditional branches.
+        // Async MoveNext: 2104 bytes, 103 blocks, 34 conditional branches.
         // Async call: CP.Extensions.StringExtensions.IsNullOrEmpty x1
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Mysekai.MysekaiPhotoAlbumUtility.CachePhotoThumbnailToStorageAsync x1
@@ -323,10 +323,10 @@ class MysekaiPhotoAlbumUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -349,10 +349,10 @@ class MysekaiPhotoAlbumUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -364,24 +364,24 @@ class MysekaiPhotoAlbumUtility
 
     private static UniTask<Texture2D> GetCachePhotoThumbnailTextureAsync(string filePath, CancellationToken token)
     {
-        // Async MoveNext: 1248 bytes, 57 blocks, 21 conditional branches.
+        // Async MoveNext: 1244 bytes, 57 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UnityAsyncExtensions.WithCancellation x1
         // Async call: System.IO.File.Exists x1
         // Async call: System.String.Concat x1
         // Async call: UnityEngine.Networking.DownloadHandlerTexture.GetContent x1
         // Async call: UnityEngine.Networking.UnityWebRequest.SendWebRequest x1
         // Async call: UnityEngine.Networking.UnityWebRequestTexture.GetTexture x1
-        // Generated implementations: 2, 1340 bytes total.
+        // Generated implementations: 2, 1336 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -408,7 +408,7 @@ class MysekaiPhotoAlbumUtility
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B6:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B7:
         UnresolvedCall();
@@ -418,7 +418,7 @@ class MysekaiPhotoAlbumUtility
     B9:
         if ((w9 & (1UL << 0)) == 0) goto B7;
 
-    B10:
+    B14:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -497,8 +497,8 @@ class MysekaiPhotoAlbumUtility
 
     public static IEnumerable<IEnumerable<UIPartsPhotoAlbumThumbnail.ViewData>> SortChunkedPhotoAlbumThumbnailViewDataList(IEnumerable<IEnumerable<UIPartsPhotoAlbumThumbnail.ViewData>> list, SortOrderBy sort)
     {
-        // Generated implementations: 2, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 48 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -516,7 +516,7 @@ class MysekaiPhotoAlbumUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B71:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B60;
@@ -598,17 +598,17 @@ class MysekaiPhotoAlbumUtility
         if (x21 != 0) goto B61;
         if (w20 == 0) goto B40;
         if (w8 == 0) goto B43;
-        if (x20 != 0) goto B47;
+        if (x20 != 0) goto B72;
         goto B44;
 
     B40:
         if (w8 == 0) goto B50;
-        if (x20 != 0) goto B54;
+        if (x20 != 0) goto B75;
         goto B51;
 
     B43:
         UnresolvedCall();
-        if (x20 != 0) goto B47;
+        if (x20 != 0) goto B72;
 
     B44:
         if (w9 != 0) goto B46;
@@ -619,21 +619,21 @@ class MysekaiPhotoAlbumUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B47:
+    B72:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B49;
+        if (w9 != 0) goto B74;
 
-    B48:
+    B73:
         UnresolvedCall();
 
-    B49:
+    B74:
         Extensions.CollectionExtensions.Chunk<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
 
     B50:
         UnresolvedCall();
-        if (x20 != 0) goto B54;
+        if (x20 != 0) goto B75;
 
     B51:
         if (w9 != 0) goto B53;
@@ -644,11 +644,11 @@ class MysekaiPhotoAlbumUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B54:
+    B75:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B49;
-        goto B48;
+        if (w9 != 0) goto B74;
+        goto B73;
 
     B56:
         UnresolvedCall();
@@ -668,21 +668,21 @@ class MysekaiPhotoAlbumUtility
 
     B61:
         UnresolvedCall();
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
 
-    B66:
+    B76:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B70;
+        if (ArmCondition.NE) goto B78;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B28;
         goto B35;
 
-    B70:
+    B78:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

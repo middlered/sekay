@@ -97,10 +97,10 @@ class MaterialLibrary
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B19:
+    B34:
         UnityEngine.Debug.LogErrorFormat(/* … */);
         goto B25;
 

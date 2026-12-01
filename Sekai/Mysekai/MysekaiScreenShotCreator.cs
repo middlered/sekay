@@ -296,23 +296,21 @@ class MysekaiScreenShotCreator
         // fcmp s0, s1
         if (ArmCondition.LE) goto B8;
         // fcmp s8, s0
-        if (ArmCondition.LE) goto B9;
+        if (ArmCondition.LE) goto B13;
         CallIndirect(x9);
         // fcmp s0, s1
         CallIndirect(x9);
         CallIndirect(x9);
-        // cmp w8, #0
         goto B10;
 
     B8:
         return Result();
 
-    B9:
+    B13:
         CallIndirect(x9);
         CallIndirect(x9);
         // fcmp s0, s1
         CallIndirect(x9);
-        // cmp w8, #0
 
     B10:
         TailCall(Sekai.ScreenShotUtility.CropTexture);
@@ -332,9 +330,7 @@ class MysekaiScreenShotCreator
         if (x0 == 0) goto B8;
         _ = UnityEngine.Camera.pixelWidth;
         if (x0 == 0) goto B8;
-        // cmp w22, #0
         _ = UnityEngine.Camera.pixelHeight;
-        // cmp w8, #0
         // cmn w22, #1
         // cmn w8, #1
         if (x19 == 0) goto B8;

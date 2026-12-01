@@ -5,16 +5,7 @@ class FrictionLongNote
 {
     public FrictionLongNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, LiveBundleBuildData bundleBuildData, float speedRatio, NoteLineType lineType = (NoteLineType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        CallConstructor<Live.NoteBase>(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        LiveUtility.GetLaneOffset(/* … */);
+        CallConstructor<Live.LongNote>(/* … */);
         return Result();
     }
 
@@ -33,10 +24,10 @@ class FrictionLongNote
 
     B2:
         CallIndirect(x9);
-        if (w0 != 0) goto B4;
+        if (w0 != 0) goto B67;
         CallIndirect(x9);
 
-    B4:
+    B67:
         CallIndirect(x9);
         // cmp w0, #5
         if (ArmCondition.NE) goto B66;
@@ -48,41 +39,40 @@ class FrictionLongNote
 
     B66:
         Live.NoteBase.CalcProgress(/* … */);
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B70;
 
     B10:
         // cmp w21, w8
         if (ArmCondition.GE) goto B19;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x27 == 0) goto B65;
+        if (x28 == 0) goto B70;
         CallIndirect(x8);
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B70;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B65;
+        if (x8 == 0) goto B70;
         // fcmp s9, s0
         if (ArmCondition.LS) goto B19;
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B70;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B70;
         CallIndirect(x9);
         if (x0 != 0) goto B10;
-        goto B65;
+
+    B70:
+        UnresolvedCall();
 
     B19:
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B70;
         goto B23;
 
-    B21:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-
     B22:
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B70;
 
     B23:
         // cmp w21, w8
         if (ArmCondition.GE) goto B45;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B65;
+        if (x22 == 0) goto B70;
         if (x9 == 0) goto B29;
 
     B27:
@@ -101,9 +91,9 @@ class FrictionLongNote
         if ((w0 & (1UL << 0)) != 0) goto B22;
 
     B32:
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B70;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B65;
+        if (x22 == 0) goto B70;
         if (x9 == 0) goto B38;
 
     B36:
@@ -121,11 +111,12 @@ class FrictionLongNote
         CallIndirect(x8);
         // cmp w8, #6
         if (ArmCondition.NE) goto B43;
-        if (x0 != 0) goto B21;
-        goto B65;
+        if (x0 == 0) goto B70;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        goto B22;
 
     B43:
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B70;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
 
     B45:
@@ -149,7 +140,8 @@ class FrictionLongNote
         if (x8 != 0) goto B57;
         // cmp w8, #5
         if (ArmCondition.GT) goto B57;
-        if (w8 == 0) goto B57;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B57;
         // fcmp s0, s1
         if (ArmCondition.MI) goto B64;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -177,9 +169,6 @@ class FrictionLongNote
 
     B64:
         return;
-
-    B65:
-        UnresolvedCall();
     }
 
     public override bool IsJudgment(ref LiveTouch touch, float lane)
@@ -191,16 +180,16 @@ class FrictionLongNote
         CallIndirect(x9);
         // cmp w0, #6
         if (ArmCondition.EQ) goto B12;
-        if (x9 == 0) goto B7;
-        CallIndirect(x9);
+        if (x8 == 0) goto B16;
+        _ = Live.LongNote.JudgedLaneStart;
         // fcmp s0, s8
         if (ArmCondition.GT) goto B12;
-        CallIndirect(x9);
+        _ = Live.LongNote.JudgedLaneEnd;
         // fcmp s0, s8
         if (ArmCondition.PL) goto B9;
         goto B12;
 
-    B7:
+    B16:
         CallIndirect(x9);
         // fcmp s0, s8
         if (ArmCondition.GT) goto B12;
@@ -234,12 +223,12 @@ class FrictionLongNote
         if (ArmCondition.EQ) goto B5;
         CallIndirect(x9);
         // cmp w0, #2
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B28;
 
     B5:
         CallIndirect(x9);
 
-    B6:
+    B28:
         _ = UnityEngine.Time.frameCount;
         Live.LongNote.ConnectionNoteJudgment(/* … */);
         if (x0 == 0) goto B27;

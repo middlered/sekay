@@ -18,10 +18,10 @@ class CutInController
 
     private void Awake()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         TailCall(Unresolved);
     }
 
@@ -369,10 +369,10 @@ class CutInController
 
     private void OnEnable()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         TailCall(Unresolved);
     }
 
@@ -530,10 +530,10 @@ class CutInController
 
     private void Setup()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         TailCall(Unresolved);
     }
 
@@ -572,10 +572,10 @@ class CutInController
 
     private static void set_Instance(CutInController value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 

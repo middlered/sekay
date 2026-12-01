@@ -56,7 +56,7 @@ class ScreenLayerSuperVirtualLiveLobby
 
     private void OnClickAction()
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -101,7 +101,7 @@ class ScreenLayerSuperVirtualLiveLobby
 
     private void OnClickStamp()
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -156,10 +156,10 @@ class ScreenLayerSuperVirtualLiveLobby
 
     protected override void OnExitScene()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.VirtualLiveStampSelector.Finish);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -191,7 +191,9 @@ class ScreenLayerSuperVirtualLiveLobby
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B87;
+
+    B141:
+        return;
 
     B4:
         UnresolvedCall();
@@ -216,7 +218,7 @@ class ScreenLayerSuperVirtualLiveLobby
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B87;
+        if ((w0 & (1UL << 0)) != 0) goto B141;
 
     B6:
         if (x8 == 0) goto B89;
@@ -224,15 +226,15 @@ class ScreenLayerSuperVirtualLiveLobby
         CP.GameObjectUtility.DestroyInTransform(/* … */);
         if (x20 == 0) goto B91;
         // cmp w8, #4
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B143;
         UnityEngine.Resources.Load<object>(/* … */);
         UnityEngine.Resources.Load<object>(/* … */);
-        goto B12;
+        goto B144;
 
-    B11:
+    B143:
         UnityEngine.Resources.Load<object>(/* … */);
 
-    B12:
+    B144:
         CP.GameObjectUtility.Instantiate(/* … */);
         if (x0 == 0) goto B92;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -244,12 +246,12 @@ class ScreenLayerSuperVirtualLiveLobby
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
         CP.GameObjectUtility.Instantiate(/* … */);
-        if (x0 == 0) goto B97;
+        if (x0 == 0) goto B96;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B98;
+        if (x20 == 0) goto B97;
         if (x9 == 0) goto B22;
 
     B20:
@@ -269,8 +271,8 @@ class ScreenLayerSuperVirtualLiveLobby
     B25:
         if (x8 == 0) goto B93;
         if (x8 == 0) goto B94;
-        if (w9 == 0) goto B34;
-        if (x21 == 0) goto B96;
+        if ((w9 & (1UL << 0)) == 0) goto B149;
+        if (x20 == 0) goto B98;
         if (x9 == 0) goto B33;
 
     B31:
@@ -280,62 +282,62 @@ class ScreenLayerSuperVirtualLiveLobby
 
     B33:
         UnresolvedCall();
-        goto B41;
+        goto B150;
 
-    B34:
-        if (x21 == 0) goto B101;
+    B149:
+        if (x20 == 0) goto B99;
         if (x9 == 0) goto B39;
 
     B37:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B51;
+        if (ArmCondition.EQ) goto B158;
         if (ArmCondition.NE) goto B37;
 
     B39:
         UnresolvedCall();
-        goto B52;
+        goto B159;
 
     B40:
 
-    B41:
+    B150:
         CallIndirect(x8);
-        if (x21 == 0) goto B62;
-        if (x8 == 0) goto B99;
+        if (x20 == 0) goto B62;
         if (x8 == 0) goto B100;
+        if (x8 == 0) goto B102;
+        if (x9 == 0) goto B157;
+
+    B155:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B49;
+        if (ArmCondition.NE) goto B155;
+
+    B157:
+        UnresolvedCall();
+        goto B50;
+
+    B158:
+
+    B159:
+        CallIndirect(x8);
+        if (x20 == 0) goto B62;
+        if (x8 == 0) goto B101;
+        if (x8 == 0) goto B103;
         if (x9 == 0) goto B48;
 
     B46:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B49;
+        if (ArmCondition.EQ) goto B60;
         if (ArmCondition.NE) goto B46;
 
     B48:
         UnresolvedCall();
-        goto B50;
+        goto B61;
 
     B49:
 
     B50:
         CallIndirect(x8);
         goto B62;
-
-    B51:
-
-    B52:
-        CallIndirect(x8);
-        if (x21 == 0) goto B62;
-        if (x8 == 0) goto B102;
-        if (x8 == 0) goto B103;
-        if (x9 == 0) goto B59;
-
-    B57:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B60;
-        if (ArmCondition.NE) goto B57;
-
-    B59:
-        UnresolvedCall();
-        goto B61;
 
     B60:
 
@@ -392,15 +394,15 @@ class ScreenLayerSuperVirtualLiveLobby
         if (x0 == 0) goto B88;
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B82;
+        if (w9 == 0) goto B162;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B135;
-        goto B87;
+        if (w0 == 0) goto B141;
+        goto B135;
 
-    B82:
+    B162:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B87;
+        if (w0 == 0) goto B141;
 
     B135:
         if (x8 == 0) goto B88;
@@ -411,8 +413,6 @@ class ScreenLayerSuperVirtualLiveLobby
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B88;
         SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.ChangeToNormalHeader(/* … */);
-
-    B87:
         return;
 
     B88:
@@ -558,7 +558,8 @@ class ScreenLayerSuperVirtualLiveLobby
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         if (x8 == 0) goto B17;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.DOVirtual.DelayedCall(/* … */);
@@ -570,7 +571,8 @@ class ScreenLayerSuperVirtualLiveLobby
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         if (x8 == 0) goto B17;
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         if (x8 == 0) goto B17;
@@ -764,7 +766,7 @@ class ScreenLayerSuperVirtualLiveLobby
 
     private void ShowVirtualLiveRewardsDialog(VirtualLiveRewardData reward)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
@@ -790,13 +792,13 @@ class ScreenLayerSuperVirtualLiveLobby
         if (x8 == 0) goto B17;
 
     B8:
-        if (x1 == 0) goto B11;
-        if (x8 == 0) goto B11;
+        if (x1 == 0) goto B22;
+        if (x8 == 0) goto B22;
         System.Linq.Enumerable.Concat<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
 
-    B11:
-        if (x21 == 0) goto B16;
+    B22:
+        if (x0 == 0) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         UserDataManager.GetUnreadTopics(/* … */);
@@ -823,10 +825,10 @@ class ScreenLayerSuperVirtualLiveLobby
     B2:
         if (x0 == 0) goto B18;
         _ = Joystick.Direction;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B5:
+    B23:
         // fcmp s0, s1
         if (ArmCondition.MI) goto B9;
         if (x20 == 0) goto B9;
@@ -836,7 +838,8 @@ class ScreenLayerSuperVirtualLiveLobby
 
     B9:
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -844,11 +847,11 @@ class ScreenLayerSuperVirtualLiveLobby
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B18;
         ScreenManager.ExistsDialog(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
+        if ((w0 & (1UL << 0)) != 0) goto B25;
         if (x19 == 0) goto B18;
         SuperVirtualLive.MultiplayControllerBase.ShowOfflineDialog(/* … */);
 
-    B17:
+    B25:
         return;
 
     B18:

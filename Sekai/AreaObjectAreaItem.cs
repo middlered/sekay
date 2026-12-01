@@ -79,19 +79,19 @@ class AreaObjectAreaItem
 
     B20:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.EQ) goto B62;
         if (w8 != 0) goto B55;
-        if (w8 != 0) goto B24;
+        if (w9 != 0) goto B60;
         UnresolvedCall();
 
-    B24:
+    B60:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B33;
         if (w20 == 0) goto B33;
         AreaObjectBase.ViewToCalcPosition(/* … */);
         AreaObjectBase.ConvertCalcToCellPosition(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
     B28:
@@ -123,11 +123,11 @@ class AreaObjectAreaItem
         if (w0 != 0) goto B44;
         goto B55;
 
-    B40:
-        if (w8 != 0) goto B42;
+    B62:
+        if (w9 != 0) goto B64;
         UnresolvedCall();
 
-    B42:
+    B64:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B55;
         AreaObjectBase.ViewToCalcPosition(/* … */);
@@ -244,10 +244,10 @@ class AreaObjectAreaItem
     B4:
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
         TailCall(Unresolved);
@@ -287,10 +287,10 @@ class AreaObjectAreaItem
     B4:
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         UnityEngine.Object.DestroyImmediate(/* … */);
         UnresolvedCall();
         TailCall(Unresolved);
@@ -508,8 +508,6 @@ class AreaObjectAreaItem
         if (ArmCondition.LT) goto B30;
         goto B22;
 
-    B20:
-
     B21:
         UnityEngine.Renderer.set_sortingOrder(/* … */);
         // cmp w23, w8
@@ -527,8 +525,8 @@ class AreaObjectAreaItem
 
     B27:
         if (x8 == 0) goto B36;
-        if (x21 != 0) goto B20;
-        goto B36;
+        if (x21 == 0) goto B36;
+        goto B21;
 
     B30:
         if (x0 == 0) goto B36;
@@ -556,20 +554,20 @@ class AreaObjectAreaItem
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B16;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B16;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;
 
-    B6:
-        if (w8 == 0) goto B14;
+    B19:
+        if (w9 == 0) goto B22;
 
-    B7:
+    B20:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B15;
+        if (w0 != 0) goto B23;
 
     B8:
         return;
@@ -577,32 +575,32 @@ class AreaObjectAreaItem
     B9:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B19;
 
     B10:
-        if (x20 == 0) goto B18;
+        if (x20 == 0) goto B16;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B13:
+    B21:
         UnityEngine.Object.Destroy(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B20;
 
-    B14:
+    B22:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B8;
 
-    B15:
-        if (w8 != 0) goto B17;
+    B23:
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B17:
+    B25:
         UnityEngine.Object.Destroy(/* … */);
         return;
 
-    B18:
+    B16:
         UnresolvedCall();
     }
 
@@ -764,28 +762,28 @@ class AreaObjectAreaItem
 
     public int get_AreaItemId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public ColorFader get_ColorFader()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Transform get_InstantiateParent()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B10;
 
-    B2:
+    B9:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B6;
 
@@ -795,9 +793,9 @@ class AreaObjectAreaItem
     B4:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B9;
 
-    B5:
+    B10:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B3;
@@ -842,10 +840,10 @@ class AreaObjectAreaItem
 
     public override Vector2 get_Size()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return Result();
     }
 

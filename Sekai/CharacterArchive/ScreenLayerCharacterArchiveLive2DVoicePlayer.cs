@@ -61,10 +61,10 @@ class ScreenLayerCharacterArchiveLive2DVoicePlayer
 
     protected override void OnFinishStartAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -105,7 +105,7 @@ class ScreenLayerCharacterArchiveLive2DVoicePlayer
 
     private UniTask Play()
     {
-        // Async MoveNext: 2276 bytes, 132 blocks, 56 conditional branches.
+        // Async MoveNext: 2192 bytes, 126 blocks, 50 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.ScreenManager.BackUIScreen x1
@@ -116,11 +116,11 @@ class ScreenLayerCharacterArchiveLive2DVoicePlayer
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 4, 2308 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2224 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -130,7 +130,7 @@ class ScreenLayerCharacterArchiveLive2DVoicePlayer
 
     private UniTask PlayVoice()
     {
-        // Async MoveNext: 1612 bytes, 113 blocks, 44 conditional branches.
+        // Async MoveNext: 1568 bytes, 110 blocks, 41 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.TalkWindow.Play x1
         // Async call: Sekai.TalkWindow.SetWordsInfo x1
@@ -140,11 +140,11 @@ class ScreenLayerCharacterArchiveLive2DVoicePlayer
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 3, 1632 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1588 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

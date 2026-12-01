@@ -220,7 +220,7 @@ class MysekaiHousingCompetitionSubmitConfirmDialog
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B15;
+        if (x21 == 0) goto B15;
         TailCall(Unresolved);
 
     B15:

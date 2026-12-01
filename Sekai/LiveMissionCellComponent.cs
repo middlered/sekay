@@ -28,7 +28,7 @@ class LiveMissionCellComponent
 
     private UIPartsThumbnail CreateThumbnailByExpandResourceBox(MasterResourceBox box)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -162,7 +162,7 @@ class LiveMissionCellComponent
     public void Setup(LiveMissionViewData viewData, Action<LiveMissionViewData> onClickCell)
     {
         // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B73;
+        if ((w8 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -173,16 +173,16 @@ class LiveMissionCellComponent
         UnresolvedCall();
         UnresolvedCall();
 
-    B73:
+    B74:
         UnresolvedCall();
-        CallConstructor<LiveMissionCellComponent.<>c__DisplayClass13_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B57;
         UnresolvedCall();
-        if (x8 == 0) goto B57;
+        if (x24 == 0) goto B57;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Combine(/* … */);
@@ -268,22 +268,22 @@ class LiveMissionCellComponent
         UnresolvedCall();
         if (x0 == 0) goto B48;
 
-    B41:
-        if (x9 == 0) goto B45;
+    B77:
+        if (x9 == 0) goto B78;
 
     B43:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B46;
         if (ArmCondition.NE) goto B43;
 
-    B45:
+    B78:
         UnresolvedCall();
-        goto B47;
+        goto B79;
 
     B46:
 
-    B47:
-        CallIndirect(x8);
+    B79:
+        CallIndirect(x9);
 
     B48:
         if (x21 != 0) goto B63;
@@ -295,7 +295,6 @@ class LiveMissionCellComponent
 
     B53:
         if (x0 == 0) goto B57;
-        // cmp w21, #0
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp x20, x8
         if (ArmCondition.LT) goto B53;
@@ -328,22 +327,22 @@ class LiveMissionCellComponent
 
     B63:
         UnresolvedCall();
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
 
-    B68:
+    B82:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B72;
+        if (ArmCondition.NE) goto B84;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B41;
+        if (x0 != 0) goto B77;
         goto B48;
 
-    B72:
+    B84:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -468,10 +467,10 @@ class LiveMissionCellComponent
         UnresolvedCall();
 
     B28:
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B30:
+    B37:
         TailCall(CP.LogUtility.LogError);
 
     B31:

@@ -67,7 +67,9 @@ class RoomPenlightAggregator
         // cmp w8, w20
         if (ArmCondition.EQ) goto B11;
         if (x0 != 0) goto B4;
-        goto B14;
+
+    B14:
+        UnresolvedCall();
 
     B9:
         UnresolvedCall();
@@ -81,14 +83,11 @@ class RoomPenlightAggregator
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B14;
         return;
-
-    B14:
-        UnresolvedCall();
     }
 
     private UniTask ApplyRoomPropertyAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2432 bytes, 152 blocks, 67 conditional branches.
+        // Async MoveNext: 2348 bytes, 148 blocks, 62 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -100,11 +99,11 @@ class RoomPenlightAggregator
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 2444 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2360 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -160,10 +159,10 @@ class RoomPenlightAggregator
     {
         if (x0 == 0) goto B7;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B3:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -172,10 +171,10 @@ class RoomPenlightAggregator
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x0 == 0) goto B7;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -190,15 +189,15 @@ class RoomPenlightAggregator
 
     private UniTask SendRequestAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1356 bytes, 79 blocks, 34 conditional branches.
+        // Async MoveNext: 1316 bytes, 76 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1328 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -227,7 +226,7 @@ class RoomPenlightAggregator
 
     public void TakeOver(Dictionary<int, int> progress)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -238,10 +237,10 @@ class RoomPenlightAggregator
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B29;
+    B42:
+        if (x1 == 0) goto B29;
         UnresolvedCall();
-        if (x20 == 0) goto B31;
+        if (x21 == 0) goto B31;
         UnresolvedCall();
         if (w0 == 0) goto B7;
         // cmp w2, #1
@@ -258,12 +257,12 @@ class RoomPenlightAggregator
     B10:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -272,12 +271,12 @@ class RoomPenlightAggregator
     B16:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -286,12 +285,12 @@ class RoomPenlightAggregator
     B21:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -317,22 +316,22 @@ class RoomPenlightAggregator
 
     B31:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
 
-    B36:
+    B47:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B50;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B29;
         UnresolvedCall();
 
-    B39:
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -63,7 +63,7 @@ class MasterLessonMaterialCell
 
     protected override int GetValueChangeNum(float num)
     {
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         if (w8 == 0) goto B8;
 
     B2:
@@ -84,7 +84,7 @@ class MasterLessonMaterialCell
         // cmp w20, #0
         return Result();
 
-    B7:
+    B15:
         UnresolvedCall();
         if (w8 != 0) goto B2;
 

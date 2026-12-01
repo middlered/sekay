@@ -5,12 +5,12 @@ class MysekaiConstants
 {
     static MysekaiConstants()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         if (x0 == 0) goto B5;
         if (w8 == 0) goto B6;
@@ -36,10 +36,10 @@ class MysekaiConstants
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         return Result();
     }
 

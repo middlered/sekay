@@ -5,10 +5,10 @@ class Live2DModelView<object>
 {
     public Live2DModelView()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -29,10 +29,10 @@ class Live2DModelView<object>
 
     public void BindModel(T model)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -66,12 +66,12 @@ class Live2DModelView<object>
     B3:
         if (w20 == 0) goto B12;
 
-    B4:
+    B14:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B6:
+    B16:
         TailCall(UnityEngine.Object.Destroy);
 
     B7:
@@ -92,7 +92,7 @@ class Live2DModelView<object>
         if (x0 == 0) goto B13;
         Live2D.Live2DModel.Destroy(/* … */);
         UnresolvedCall();
-        if (w20 != 0) goto B4;
+        if (w20 != 0) goto B14;
 
     B12:
         return;
@@ -130,7 +130,7 @@ class Live2DModelView<object>
         UnresolvedCall();
     }
 
-    void Sekai_Live2D_Live2DModelView_object___FadeOpacity (Sekai_Live2D_Live2DModelView_T__o* __this, float target, float duration, System_Action_o* callback, const MethodInfo_1F023F8* method) // Native signature
+    void Sekai_Live2D_Live2DModelView_object___FadeOpacity (Sekai_Live2D_Live2DModelView_T__o* __this, float target, float duration, System_Action_o* callback, const MethodInfo_4616B58* method) // Native signature
     {
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B3;
@@ -150,7 +150,7 @@ class Live2DModelView<object>
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
     }
 
-    void Sekai_Live2D_Live2DModelView_object___FadeOpacity (Sekai_Live2D_Live2DModelView_T__o* __this, float target, float duration, float delay, System_Action_o* callback, const MethodInfo_1F024DC* method) // Native signature
+    void Sekai_Live2D_Live2DModelView_object___FadeOpacity (Sekai_Live2D_Live2DModelView_T__o* __this, float target, float duration, float delay, System_Action_o* callback, const MethodInfo_4616C3C* method) // Native signature
     {
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B3;
@@ -190,7 +190,8 @@ class Live2DModelView<object>
     protected void OnChangeRenderActive(Live2DModel model)
     {
         if (x1 == 0) goto B15;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         UnityEngine.UI.RawImage.set_texture(/* … */);
@@ -219,28 +220,28 @@ class Live2DModelView<object>
 
     public void SetColor(float r, float g, float b)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetOpacity(float opacity)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected virtual void Start()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 
@@ -273,13 +274,13 @@ class Live2DModelView<object>
         UnityEngine.RectTransform.set_anchorMin(/* … */);
         if (x0 == 0) goto B35;
         UnityEngine.RectTransform.set_anchorMax(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
         if (x20 == 0) goto B35;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
     B16:
@@ -302,7 +303,7 @@ class Live2DModelView<object>
         UnityEngine.RectTransform.set_anchorMin(/* … */);
         if (x0 == 0) goto B35;
         UnityEngine.RectTransform.set_anchorMax(/* … */);
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
     B27:
@@ -328,10 +329,10 @@ class Live2DModelView<object>
 
     protected void UpdateScaleWithScreenSize(float targetScaleX, float targetScaleY)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_localScale);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -342,10 +343,10 @@ class Live2DModelView<object>
 
     public Color get_ModelColor()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

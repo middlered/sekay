@@ -110,7 +110,7 @@ class BonusMissionDetailDialog
 
     private void SetTransition(EventMissionType missionType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -120,18 +120,13 @@ class BonusMissionDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w9, #8
-        if (ArmCondition.HI) goto B12;
-        TailJumpIndirect(x11);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        WordingManager.Get(/* … */);
-        if (x20 == 0) goto B28;
-        CallIndirect(x9);
-        return;
+    B29:
+        // cmp w20, #5
+        if (ArmCondition.GT) goto B32;
+        // cmp w9, #4
+        if (ArmCondition.LO) goto B4;
+        // cmp w20, #5
+        if (ArmCondition.NE) goto B12;
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
@@ -140,6 +135,14 @@ class BonusMissionDetailDialog
         if (x20 == 0) goto B28;
         CallIndirect(x9);
         return;
+
+    B32:
+        // cmp w20, #7
+        if (ArmCondition.GT) goto B38;
+        // cmp w20, #6
+        if (ArmCondition.EQ) goto B20;
+        // cmp w20, #7
+        if (ArmCondition.EQ) goto B4;
 
     B12:
         UnresolvedCall();
@@ -157,12 +160,32 @@ class BonusMissionDetailDialog
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B19:
+    B36:
         CP.LogUtility.LogError(/* … */);
+
+    B37:
         return;
+
+    B38:
+        // cmp w20, #8
+        if (ArmCondition.EQ) goto B37;
+        // cmp w20, #9
+        if (ArmCondition.NE) goto B12;
+
+    B4:
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        WordingManager.Get(/* … */);
+        if (x20 == 0) goto B28;
+        CallIndirect(x9);
+        return;
+
+    B20:
         if (w8 != 0) goto B22;
         UnresolvedCall();
 

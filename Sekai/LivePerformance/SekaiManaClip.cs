@@ -184,20 +184,20 @@ class SekaiManaClip
 
     B2:
         if ((w19 & (1UL << 0)) == 0) goto B5;
-        // fcmp d8, d1
-        if (ArmCondition.LT) goto B8;
+        // fcmp d0, d1
+        if (ArmCondition.LT) goto B13;
         UnresolvedCall();
-        goto B8;
+        goto B13;
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         System.Math.Min(/* … */);
 
-    B8:
-        // fcmp d8, d0
+    B13:
+        // fcmp d0, d1
         return Result();
     }
 
@@ -216,12 +216,12 @@ class SekaiManaClip
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -325,10 +325,10 @@ class SekaiManaClip
 
     public void SetResolver(IManaResolver resolver)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         if (x20 == 0) goto B10;
         if (x9 == 0) goto B7;
@@ -354,11 +354,11 @@ class SekaiManaClip
 
     private void SetShaderBlendMode(SekaiManaClip.ShaderBlendMode blendMode, Material material)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #5
+    B10:
+        // cmp w21, #5
         if (ArmCondition.HI) goto B5;
         if (w8 != 0) goto B7;
         goto B6;
@@ -410,29 +410,30 @@ class SekaiManaClip
 
     B10:
         if (x8 == 0) goto B71;
-        if (w9 == 0) goto B16;
-        if (w8 != 0) goto B14;
+        if ((w9 & (1UL << 0)) == 0) goto B16;
+        if (w8 != 0) goto B73;
         UnresolvedCall();
 
-    B14:
-        if (x24 != 0) goto B19;
-        goto B71;
+    B73:
+        goto B75;
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B74;
         UnresolvedCall();
 
-    B18:
-        if (x24 == 0) goto B71;
+    B74:
 
-    B19:
+    B75:
+        if (x24 == 0) goto B71;
         UnityEngine.Material.SetFloat(/* … */);
-        if (w8 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B77;
         if (x8 == 0) goto B71;
         LivePerformance.SekaiManaClip.SetShaderBlendMode(/* … */);
 
-    B22:
-        if (w9 == 0) goto B39;
+    B77:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B39;
         if (x8 == 0) goto B71;
         if (w8 != 0) goto B26;
         UnresolvedCall();
@@ -440,7 +441,8 @@ class SekaiManaClip
     B26:
         if (x24 == 0) goto B71;
         UnityEngine.Material.EnableKeyword(/* … */);
-        if (w9 == 0) goto B44;
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B44;
 
     B28:
         if (x8 == 0) goto B71;
@@ -449,8 +451,9 @@ class SekaiManaClip
 
     B31:
         if (x24 == 0) goto B71;
-        UnityEngine.Material.EnableKeyword(/* … */);
-        if (w9 == 0) goto B49;
+        UnityEngine.Material.DisableKeyword(/* … */);
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B49;
 
     B33:
         if (x8 == 0) goto B71;
@@ -459,9 +462,8 @@ class SekaiManaClip
 
     B36:
         if (x24 == 0) goto B71;
-        UnityEngine.Material.EnableKeyword(/* … */);
-        if (x8 != 0) goto B54;
-        goto B71;
+        UnityEngine.Material.DisableKeyword(/* … */);
+        goto B84;
 
     B39:
         if (x8 == 0) goto B71;
@@ -471,7 +473,8 @@ class SekaiManaClip
     B42:
         if (x24 == 0) goto B71;
         UnityEngine.Material.DisableKeyword(/* … */);
-        if (w9 != 0) goto B28;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B28;
 
     B44:
         if (x8 == 0) goto B71;
@@ -480,8 +483,9 @@ class SekaiManaClip
 
     B47:
         if (x24 == 0) goto B71;
-        UnityEngine.Material.DisableKeyword(/* … */);
-        if (w9 != 0) goto B33;
+        UnityEngine.Material.EnableKeyword(/* … */);
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B33;
 
     B49:
         if (x8 == 0) goto B71;
@@ -490,10 +494,10 @@ class SekaiManaClip
 
     B52:
         if (x24 == 0) goto B71;
-        UnityEngine.Material.DisableKeyword(/* … */);
-        if (x8 == 0) goto B71;
+        UnityEngine.Material.EnableKeyword(/* … */);
 
-    B54:
+    B84:
+        if (x8 == 0) goto B71;
         if (w8 != 0) goto B56;
         UnresolvedCall();
 
@@ -558,10 +562,10 @@ class SekaiManaClip
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         return Result();
     }

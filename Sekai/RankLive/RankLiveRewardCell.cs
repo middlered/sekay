@@ -15,10 +15,10 @@ class RankLiveRewardCell
 
     public void OnClickButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -65,12 +65,12 @@ class RankLiveRewardCell
     B13:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -122,32 +122,32 @@ class RankLiveRewardCell
         UnresolvedCall();
 
     B34:
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B46:
+    B61:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B50;
+        if (ArmCondition.NE) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 != 0) goto B49;
+        if (x22 != 0) goto B63;
         goto B51;
 
-    B49:
+    B63:
         UnresolvedCall();
 
-    B50:
+    B64:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

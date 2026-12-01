@@ -60,10 +60,10 @@ class FixtureTalkCategoryMysekaiPageView
 
     public void HideLoading()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsLoadingCircle.Hide);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -246,7 +246,7 @@ class FixtureTalkCategoryMysekaiPageView
 
     public override void SetPageInputs()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -276,10 +276,10 @@ class FixtureTalkCategoryMysekaiPageView
 
     public void ShowLoading()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsLoadingCircle.Show);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

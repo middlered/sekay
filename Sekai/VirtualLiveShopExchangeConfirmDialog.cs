@@ -10,38 +10,37 @@ class VirtualLiveShopExchangeConfirmDialog
 
     private void ExecuteAPI()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+
+    B16:
+        if (x8 == 0) goto B14;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B2;
+        if (x8 == 0) goto B14;
+        goto B25;
 
     B2:
         if (x9 == 0) goto B14;
-        if (w10 == 0) goto B6;
-        if (x9 == 0) goto B14;
-        UnresolvedCall();
-        goto B12;
+        if (w9 == 0) goto B23;
+        if (x8 == 0) goto B14;
+        goto B25;
 
-    B6:
-        if (x10 == 0) goto B14;
-        if (w10 == 0) goto B10;
-        if (x9 == 0) goto B14;
-        UnresolvedCall();
-        goto B12;
+    B23:
+        if (x8 == 0) goto B14;
 
-    B10:
-        if (x9 == 0) goto B14;
+    B25:
         UnresolvedCall();
-
-    B12:
         CallConstructor<PostUserVirtualShopAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B14;
+        if (x22 == 0) goto B14;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -105,7 +104,7 @@ class VirtualLiveShopExchangeConfirmDialog
 
     private void OnFinishAPI(APICore<EmptyRequest, UserVirtualShopResponse> param)
     {
-        // Async MoveNext: 1544 bytes, 84 blocks, 34 conditional branches.
+        // Async MoveNext: 1516 bytes, 82 blocks, 32 conditional branches.
         // Async call: CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Common2ButtonDialog.OnClickOK x1
@@ -115,11 +114,11 @@ class VirtualLiveShopExchangeConfirmDialog
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1556 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1528 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -167,14 +166,14 @@ class VirtualLiveShopExchangeConfirmDialog
         if (x8 == 0) goto B13;
         // cmp w8, #4
         if (ArmCondition.HI) goto B12;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B13;
         if (x8 == 0) goto B13;
@@ -220,18 +219,19 @@ class VirtualLiveShopExchangeConfirmDialog
 
     B2:
         if (x8 == 0) goto B24;
-        if (x8 == 0) goto B24;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if (x21 == 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B6:
+    B27:
         UnresolvedCall();
-        if (w8 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
         if (x8 == 0) goto B24;
         if (x8 == 0) goto B24;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x8 == 0) goto B22;
         if (w20 == 0) goto B22;
+        if (x8 == 0) goto B22;
         if (x0 == 0) goto B24;
         UIPartsBalloon.set_Enable(/* … */);
         if (w8 != 0) goto B14;
@@ -268,11 +268,11 @@ class VirtualLiveShopExchangeConfirmDialog
 
     private void SetDialogSize(bool isMultiCost)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         TailCall(Sekai.DialogSetting.SetSize);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -304,7 +304,8 @@ class VirtualLiveShopExchangeConfirmDialog
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
         if (x21 == 0) goto B60;
         CallIndirect(x9);
-        if (w8 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
         if (x21 == 0) goto B60;
         // cmp w8, #1
         if (ArmCondition.LT) goto B12;
@@ -312,7 +313,7 @@ class VirtualLiveShopExchangeConfirmDialog
     B10:
         if (x0 == 0) goto B60;
         UnityEngine.GameObject.SetActive(/* … */);
-        // cmp x23, x8
+        // cmp x22, x8
         if (ArmCondition.LT) goto B10;
 
     B12:
@@ -353,9 +354,7 @@ class VirtualLiveShopExchangeConfirmDialog
         if (x0 == 0) goto B60;
         // cmp w25, w26
         UnityEngine.Behaviour.set_enabled(/* … */);
-        VirtualLiveShopExchangeConfirmDialog.SetBalloon(/* … */);
-        if (x0 != 0) goto B57;
-        goto B60;
+        goto B71;
 
     B28:
         if (x21 == 0) goto B60;
@@ -365,7 +364,7 @@ class VirtualLiveShopExchangeConfirmDialog
     B31:
         if (x0 == 0) goto B60;
         UnityEngine.GameObject.SetActive(/* … */);
-        // cmp x23, x8
+        // cmp x22, x8
         if (ArmCondition.LT) goto B31;
 
     B33:
@@ -421,10 +420,10 @@ class VirtualLiveShopExchangeConfirmDialog
         _ = UI.CustomIndexToggleGroup.SelectedIndex;
         if (x22 == 0) goto B60;
         CallIndirect(x8);
+
+    B71:
         VirtualLiveShopExchangeConfirmDialog.SetBalloon(/* … */);
         if (x0 == 0) goto B60;
-
-    B57:
         // cmp w8, #0
         DialogSetting.SetSize(/* … */);
         if (x8 == 0) goto B60;

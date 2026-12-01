@@ -10,37 +10,37 @@ class FixtureTagSearch
 
     public void Close()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Dispose()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool GetIsNotCreatedFilter()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int[] GetTagIds()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -61,10 +61,10 @@ class FixtureTagSearch
 
     private void OnChangeSeriesSortOrderBy(SortOrderBy sortOrder)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.Mysekai.FixtureTagSearch.Refresh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -260,7 +260,7 @@ class FixtureTagSearch
 
     private void RefreshSeriesHashTagData()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -340,11 +340,11 @@ class FixtureTagSearch
 
     public void Setup(MysekaiFixtureFilteredData filteredData, bool isShowNotCreatedFilter)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         Mysekai.FixtureTagSearch.SetupFreeWordFilter(/* … */);
         if (x8 == 0) goto B8;

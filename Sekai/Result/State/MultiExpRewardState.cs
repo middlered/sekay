@@ -30,11 +30,11 @@ class MultiExpRewardState
 
     public override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
@@ -53,7 +53,7 @@ class MultiExpRewardState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1804 bytes, 117 blocks, 49 conditional branches.
+        // Async MoveNext: 1720 bytes, 111 blocks, 43 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveMusicAchievementButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
@@ -61,11 +61,11 @@ class MultiExpRewardState
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowBondsRankUpDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowDifficultyUnlockSubWindow x1
         // Async call: Sekai.ScreenLayerLiveResultBase.UpdateProgressButtonText x1
-        // Generated implementations: 2, 1816 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1732 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -74,10 +74,10 @@ class MultiExpRewardState
 
     protected override void OnNextProgress()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Result.ScreenLayerMultiLiveResult.OnRewardEnd);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -88,16 +88,16 @@ class MultiExpRewardState
 
     protected override UniTaskVoid PlayStartAnimationAsync(CancellationToken token)
     {
-        // Async MoveNext: 1268 bytes, 87 blocks, 37 conditional branches.
+        // Async MoveNext: 1232 bytes, 84 blocks, 34 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.Result.ExpReward.PlayStartAnimation x1
         // Async call: Sekai.Result.ResultCharacter3D.MovePosition x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
-        // Generated implementations: 2, 1280 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

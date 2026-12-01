@@ -5,7 +5,7 @@ class TextButtonTapEffect
 {
     public TextButtonTapEffect()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.UI.GraphicButtonTapEffect..ctor);
     }
 
 }

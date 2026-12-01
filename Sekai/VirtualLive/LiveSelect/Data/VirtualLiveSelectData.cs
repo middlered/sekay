@@ -10,7 +10,7 @@ class VirtualLiveSelectData
 
     public List<VirtualLiveSelectData.Setting> Create()
     {
-        // Generated implementations: 5, 328 bytes total.
+        // Generated implementations: 5, 320 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -41,14 +41,14 @@ class VirtualLiveSelectData
     B2:
         if (w8 == 0) goto B21;
         VirtualLiveUtility.GetAdmissibleLiveMap(/* … */);
-        if (w8 == 0) goto B22;
+        if (w8 == 0) goto B71;
 
-    B4:
-        if (x21 != 0) goto B8;
-        if (w9 != 0) goto B7;
+    B60:
+        if (x20 != 0) goto B8;
+        if (w9 != 0) goto B63;
         UnresolvedCall();
 
-    B7:
+    B63:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -58,20 +58,20 @@ class VirtualLiveSelectData
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B65;
         UnresolvedCall();
 
-    B10:
-        if (x22 != 0) goto B14;
-        if (w9 != 0) goto B13;
+    B65:
+        if (x1 != 0) goto B67;
+        if (w9 != 0) goto B66;
         UnresolvedCall();
 
-    B13:
+    B66:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B67:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B59;
@@ -80,24 +80,24 @@ class VirtualLiveSelectData
         if (ArmCondition.LT) goto B27;
         goto B19;
 
-    B18:
-        // cmp x23, x8
+    B70:
+        // cmp x25, x8
         if (ArmCondition.GE) goto B27;
 
     B19:
         VirtualLive.LiveSelect.Data.VirtualLiveSelectData.TryCreateVirtualLiveScheduleInfo(/* … */);
-        if (w0 == 0) goto B18;
+        if (w0 == 0) goto B70;
         UnresolvedCall();
-        goto B18;
+        goto B70;
 
     B21:
         UnresolvedCall();
         VirtualLiveUtility.GetAdmissibleLiveMap(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B60;
 
-    B22:
+    B71:
         UnresolvedCall();
-        goto B4;
+        goto B60;
 
     B23:
         if (ArmCondition.LT) goto B27;
@@ -105,25 +105,25 @@ class VirtualLiveSelectData
     B25:
         VirtualLive.LiveSelect.Data.VirtualLiveSelectData.TryCreateVirtualLiveScheduleInfo(/* … */);
         if (w0 != 0) goto B59;
-        // cmp x23, x8
+        // cmp x25, x8
         if (ArmCondition.LT) goto B25;
 
     B27:
         System.Linq.Enumerable.Except<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B75;
         UnresolvedCall();
 
-    B29:
-        if (x22 != 0) goto B33;
-        if (w9 != 0) goto B32;
+    B75:
+        if (x1 != 0) goto B78;
+        if (w9 != 0) goto B77;
         UnresolvedCall();
 
-    B32:
+    B77:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B33:
+    B78:
         System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B59;
@@ -132,15 +132,15 @@ class VirtualLiveSelectData
         if (ArmCondition.LT) goto B44;
         goto B38;
 
-    B37:
-        // cmp x22, x8
+    B18:
+        // cmp x23, x8
         if (ArmCondition.GE) goto B44;
 
     B38:
         VirtualLive.LiveSelect.Data.VirtualLiveSelectData.TryCreateGroupedVirtualLiveScheduleInfo(/* … */);
-        if (w0 == 0) goto B37;
+        if (w0 == 0) goto B18;
         UnresolvedCall();
-        goto B37;
+        goto B18;
 
     B40:
         if (ArmCondition.LT) goto B44;
@@ -148,43 +148,43 @@ class VirtualLiveSelectData
     B42:
         VirtualLive.LiveSelect.Data.VirtualLiveSelectData.TryCreateGroupedVirtualLiveScheduleInfo(/* … */);
         if (w0 != 0) goto B59;
-        // cmp x22, x8
+        // cmp x23, x8
         if (ArmCondition.LT) goto B42;
 
     B44:
-        if (w8 == 0) goto B47;
-        if (x21 != 0) goto B51;
+        if (w8 == 0) goto B83;
+        if (x1 != 0) goto B85;
         goto B48;
 
-    B47:
+    B83:
         UnresolvedCall();
-        if (x21 != 0) goto B51;
+        if (x1 != 0) goto B85;
 
     B48:
-        if (w9 != 0) goto B50;
+        if (w9 != 0) goto B84;
         UnresolvedCall();
 
-    B50:
+    B84:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B51:
+    B85:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B53;
+        if (w8 != 0) goto B87;
         UnresolvedCall();
 
-    B53:
-        if (x21 != 0) goto B57;
-        if (w9 != 0) goto B56;
+    B87:
+        if (x1 != 0) goto B90;
+        if (w9 != 0) goto B89;
         UnresolvedCall();
 
-    B56:
+    B89:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B57:
+    B90:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B59;
@@ -223,12 +223,12 @@ class VirtualLiveSelectData
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B6:
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -299,12 +299,12 @@ class VirtualLiveSelectData
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B6:
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -370,12 +370,12 @@ class VirtualLiveSelectData
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -507,18 +507,18 @@ class VirtualLiveSelectData
         if (ArmCondition.LT) goto B20;
         goto B9;
 
-    B8:
+    B33:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w24, w8
+        // cmp w25, w8
         if (ArmCondition.GE) goto B20;
 
     B9:
         if (x21 == 0) goto B27;
         _ = CharacterIconAtlasAssetBundleInfo.AtlasFileName;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
-        goto B8;
+        goto B33;
 
     B12:
         if (x8 == 0) goto B21;
@@ -532,10 +532,10 @@ class VirtualLiveSelectData
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B19:
+    B35:
         CP.LogUtility.LogError(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -595,11 +595,11 @@ class VirtualLiveSelectData
 
     B7:
         UnresolvedCall();
-        goto B9;
+        goto B30;
 
     B8:
 
-    B9:
+    B30:
         CallIndirect(x8);
         if (w8 != 0) goto B11;
         UnresolvedCall();
@@ -608,12 +608,12 @@ class VirtualLiveSelectData
         VirtualLiveUtility.CreateGroupedVirtualLiveSelectData(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B15;
-        if (x8 == 0) goto B25;
+        if (x8 == 0) goto B26;
         if (w8 != 0) goto B20;
-        goto B25;
+        goto B26;
 
     B15:
-        if (x8 == 0) goto B25;
+        if (x8 == 0) goto B26;
         // cmp w9, #3
         if (ArmCondition.LO) goto B19;
         // cmp w8, #1
@@ -621,28 +621,27 @@ class VirtualLiveSelectData
         if (w8 != 0) goto B20;
 
     B19:
-        if (x8 == 0) goto B25;
+        if (x8 == 0) goto B26;
 
     B20:
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
         VirtualLive.LiveSelect.Data.VirtualLiveSelectData.GetUserStreamingLiveTicket(/* … */);
         if (x21 == 0) goto B27;
         // cmp w8, #6
-        if (ArmCondition.NE) goto B23;
-        if (x0 == 0) goto B26;
+        if (ArmCondition.NE) goto B33;
+        if (x0 != 0) goto B33;
+        return Result();
 
-    B23:
+    B33:
         VirtualLive.LiveSelect.Data.VirtualLiveSelectData.LoadPerformerCharacterIconAssetBundleAtlas(/* … */);
         VirtualLive.LiveSelect.Data.VirtualLiveSelectData.CreateLivePerformerIconConfigurations(/* … */);
         UnresolvedCall();
         VirtualLive.LiveSelect.Data.VirtualLiveSelectData.CreateAfterEventPerformerIconConfigurations(/* … */);
         UnresolvedCall();
-        goto B26;
+        return Result();
 
     B24:
         if (x8 != 0) goto B20;
-
-    B25:
 
     B26:
         return Result();
@@ -653,10 +652,10 @@ class VirtualLiveSelectData
 
     private bool TryCreateVirtualLiveScheduleInfo(MasterVirtualLive virtualLive, out VirtualLiveSelectData.Setting setting)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
+    B17:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -664,22 +663,22 @@ class VirtualLiveSelectData
         VirtualLiveUtility.GetVirtualLiveScheduleInfo(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B8;
-        if (x8 == 0) goto B15;
-        if (w8 != 0) goto B13;
-        goto B15;
+        if (x8 == 0) goto B19;
+        if (w8 != 0) goto B18;
+        goto B19;
 
     B8:
-        if (x8 == 0) goto B15;
+        if (x8 == 0) goto B19;
         // cmp w9, #3
         if (ArmCondition.LO) goto B12;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B14;
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B18;
 
     B12:
-        if (x8 == 0) goto B15;
+        if (x8 == 0) goto B19;
 
-    B13:
+    B18:
         VirtualLive.LiveSelect.Data.VirtualLiveSelectData.LoadPerformerCharacterIconAssetBundleAtlas(/* … */);
         VirtualLive.LiveSelect.Data.VirtualLiveSelectData.CreateLivePerformerIconConfigurations(/* … */);
         UnresolvedCall();
@@ -688,9 +687,9 @@ class VirtualLiveSelectData
         return Result();
 
     B14:
-        if (x8 != 0) goto B13;
+        if (x8 != 0) goto B18;
 
-    B15:
+    B19:
         return Result();
     }
 

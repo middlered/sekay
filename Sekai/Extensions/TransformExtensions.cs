@@ -5,14 +5,14 @@ class TransformExtensions
 {
     public static void DestroyAllChildren(Transform parent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B40;
+    B53:
+        if (x0 == 0) goto B40;
         UnityEngine.Transform.GetEnumerator(/* … */);
         goto B5;
 
@@ -67,22 +67,22 @@ class TransformExtensions
         UnresolvedCall();
         if (x0 == 0) goto B33;
 
-    B26:
-        if (x9 == 0) goto B30;
+    B55:
+        if (x9 == 0) goto B56;
 
     B28:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B31;
         if (ArmCondition.NE) goto B28;
 
-    B30:
+    B56:
         UnresolvedCall();
-        goto B32;
+        goto B57;
 
     B31:
 
-    B32:
-        CallIndirect(x8);
+    B57:
+        CallIndirect(x9);
 
     B33:
         if (x19 != 0) goto B41;
@@ -110,22 +110,22 @@ class TransformExtensions
 
     B41:
         UnresolvedCall();
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
 
-    B46:
+    B58:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B50;
+        if (ArmCondition.NE) goto B60;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B26;
+        if (x0 != 0) goto B55;
         goto B33;
 
-    B50:
+    B60:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -178,16 +178,16 @@ class TransformExtensions
     B2:
         if (x19 == 0) goto B8;
 
-    B4:
+    B10:
         _ = UnityEngine.Transform.parent;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B6:
+    B12:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
         _ = UnityEngine.Transform.parent;
-        if (x0 != 0) goto B4;
+        if (x0 != 0) goto B10;
 
     B8:
         UnresolvedCall();
@@ -222,39 +222,43 @@ class TransformExtensions
     {
         Extensions.TransformExtensions.GetWorldRect(/* … */);
         Extensions.TransformExtensions.GetWorldRect(/* … */);
-        if (w8 == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B109;
+        if (w8 == 0) goto B110;
 
-    B2:
+    B108:
         UnresolvedCall();
-        // fcmp s11, #0.0
+        // fcmp s8, #0.0
         if (ArmCondition.GE) goto B7;
 
     B3:
         // fcmp d0, d1
-        if (ArmCondition.NE) goto B17;
-        goto B9;
+        if (ArmCondition.NE) goto B115;
+        goto B111;
 
-    B5:
+    B109:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B108;
 
-    B6:
+    B110:
         UnresolvedCall();
         UnresolvedCall();
-        // fcmp s11, #0.0
+        // fcmp s8, #0.0
         if (ArmCondition.LT) goto B3;
 
     B7:
         // fcmp d0, d1
-        if (ArmCondition.NE) goto B19;
+        if (ArmCondition.NE) goto B116;
 
-    B9:
+    B111:
         // tst x8, #1
-        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B113;
 
-    B10:
-        if (w8 == 0) goto B21;
+    B112:
+        UnresolvedCall();
+
+    B113:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
 
     B11:
         UnresolvedCall();
@@ -272,20 +276,13 @@ class TransformExtensions
         // tst x8, #1
         goto B24;
 
-    B17:
-        if (w8 != 0) goto B10;
-        goto B20;
+    B115:
+        if ((w8 & (1UL << 0)) == 0) goto B112;
+        goto B113;
 
-    B19:
-        if (w8 != 0) goto B10;
-
-    B20:
-        UnresolvedCall();
-        if (w8 != 0) goto B11;
-
-    B21:
-        UnresolvedCall();
-        goto B11;
+    B116:
+        if ((w8 & (1UL << 0)) != 0) goto B113;
+        goto B112;
 
     B22:
         goto B24;
@@ -297,7 +294,7 @@ class TransformExtensions
         // fcmp d11, d1
         // ccmp w8, w21, #0, ne
         if (ArmCondition.LT) goto B79;
-        if (w8 == 0) goto B30;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
         if (w8 == 0) goto B31;
 
     B27:
@@ -326,16 +323,16 @@ class TransformExtensions
 
     B34:
         // tst x8, #1
-        goto B37;
+        goto B119;
 
     B35:
-        goto B37;
+        goto B119;
 
     B36:
 
-    B37:
+    B119:
         // fcmp d0, d1
-        if (w8 == 0) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
         if (w8 == 0) goto B43;
 
     B39:
@@ -366,23 +363,23 @@ class TransformExtensions
         // tst x8, #1
         // fcmp d0, d1
         if (ArmCondition.NE) goto B51;
-        goto B52;
+        goto B120;
 
     B48:
         // fcmp d0, d1
         if (ArmCondition.NE) goto B51;
-        goto B52;
+        goto B120;
 
     B50:
         // fcmp d0, d1
-        if (ArmCondition.EQ) goto B52;
+        if (ArmCondition.EQ) goto B120;
 
     B51:
         // cmp w21, w8
         if (ArmCondition.LT) goto B79;
 
-    B52:
-        if (w8 == 0) goto B57;
+    B120:
+        if ((w8 & (1UL << 0)) == 0) goto B57;
         if (w8 == 0) goto B58;
 
     B54:
@@ -392,8 +389,8 @@ class TransformExtensions
 
     B55:
         // fcmp d0, d1
-        if (ArmCondition.NE) goto B71;
-        goto B61;
+        if (ArmCondition.NE) goto B122;
+        goto B121;
 
     B57:
         UnresolvedCall();
@@ -407,11 +404,11 @@ class TransformExtensions
 
     B59:
         // fcmp d0, d1
-        if (ArmCondition.NE) goto B73;
+        if (ArmCondition.NE) goto B123;
 
-    B61:
+    B121:
         // tst x8, #1
-        if (w8 != 0) goto B63;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
 
     B62:
         UnresolvedCall();
@@ -441,12 +438,12 @@ class TransformExtensions
         // tst x8, #1
         goto B77;
 
-    B71:
-        if (w8 != 0) goto B63;
-        goto B62;
+    B122:
+        if ((w8 & (1UL << 0)) == 0) goto B62;
+        goto B63;
 
-    B73:
-        if (w8 != 0) goto B63;
+    B123:
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         goto B62;
 
     B75:
@@ -457,17 +454,17 @@ class TransformExtensions
     B77:
         // fcmp d0, d1
         // fcmp d12, d1
-        if (ArmCondition.EQ) goto B81;
+        if (ArmCondition.EQ) goto B124;
         // cmp w8, w9
-        if (ArmCondition.GE) goto B81;
+        if (ArmCondition.GE) goto B124;
 
     B79:
 
     B80:
         return Result();
 
-    B81:
-        if (w8 == 0) goto B86;
+    B124:
+        if ((w8 & (1UL << 0)) == 0) goto B86;
         if (w8 == 0) goto B87;
 
     B83:
@@ -496,16 +493,16 @@ class TransformExtensions
 
     B90:
         // tst x8, #1
-        goto B93;
+        goto B125;
 
     B91:
-        goto B93;
+        goto B125;
 
     B92:
 
-    B93:
+    B125:
         // fcmp d0, d1
-        if (w8 == 0) goto B98;
+        if ((w8 & (1UL << 0)) == 0) goto B98;
         if (w8 == 0) goto B99;
 
     B95:

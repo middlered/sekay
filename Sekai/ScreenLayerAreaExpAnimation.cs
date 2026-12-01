@@ -188,14 +188,14 @@ class ScreenLayerAreaExpAnimation
         if (x0 == 0) goto B21;
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B24;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
     B9:
         return;
 
-    B10:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
@@ -213,10 +213,10 @@ class ScreenLayerAreaExpAnimation
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOSetter<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B19:
+    B26:
         DG.Tweening.DOTween.To(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         UnresolvedCall();
@@ -257,7 +257,7 @@ class ScreenLayerAreaExpAnimation
 
     private IEnumerator PlayCore(ScreenLayerAreaExpAnimation.PlayData data)
     {
-        // Generated implementations: 7, 1348 bytes total.
+        // Generated implementations: 7, 1372 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

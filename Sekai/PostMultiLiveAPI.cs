@@ -40,7 +40,7 @@ class PostMultiLiveAPI
         if (x0 == 0) goto B60;
         MultiLive.MultiLiveRoomBase.GetPartyMembers(/* … */);
         UnresolvedCall();
-        CallConstructor<MultiLiveRequest>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B60;
         if (x8 == 0) goto B60;
@@ -89,7 +89,7 @@ class PostMultiLiveAPI
         _ = MultiLive.MultiLiveRoomBase.IsPrivateRoom;
         if (w0 == 0) goto B51;
         UnresolvedCall();
-        CallConstructor<UserPrivateRoomSettings>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B60;
         System.Enum.ToString(/* … */);
         if (x21 == 0) goto B60;
@@ -158,14 +158,14 @@ class PostMultiLiveAPI
 
     public override string Execute(APICore<A, B>.OnAPIEventHandler onCallBackResponse)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B9;
+    B12:
+        if (x1 == 0) goto B9;
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();
@@ -190,15 +190,15 @@ class PostMultiLiveAPI
     private long GetUserId(List<PlayerInfo> partyInfo, int index)
     {
         // Generated implementations: 1, 20 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<PostMultiLiveAPI.<>c__DisplayClass2_0>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);

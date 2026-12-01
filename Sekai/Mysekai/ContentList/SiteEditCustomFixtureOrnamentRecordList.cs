@@ -5,18 +5,18 @@ class SiteEditCustomFixtureOrnamentRecordList
 {
     public SiteEditCustomFixtureOrnamentRecordList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -40,29 +40,29 @@ class SiteEditCustomFixtureOrnamentRecordList
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B82;
-        if (x24 == 0) goto B82;
+        if (x8 == 0) goto B82;
         // cmp w8, #1
         if (ArmCondition.LT) goto B81;
-        goto B8;
+        goto B93;
 
     B6:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
 
-    B7:
+    B92:
         // cmp x20, x8
         if (ArmCondition.GE) goto B81;
 
-    B8:
-        if (x28 == 0) goto B61;
+    B93:
+        if (x19 == 0) goto B61;
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiMusicRecordModel>(/* … */);
         if (x23 == 0) goto B82;
         _ = Mysekai.MysekaiMusicRecordModel.IsSoundTrack;
-        if ((w0 & (1UL << 0)) != 0) goto B7;
-        if (w8 != 0) goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B92;
+        if (w9 != 0) goto B96;
         UnresolvedCall();
 
-    B13:
+    B96:
         MusicUtility.GetMasterMusicVocal(/* … */);
         if (x0 == 0) goto B82;
         _ = MasterMusicVocalModel.Id;
@@ -74,21 +74,21 @@ class SiteEditCustomFixtureOrnamentRecordList
         if (x0 == 0) goto B82;
         _ = MasterMusicAllModel.MusicVocals;
         if (x0 == 0) goto B82;
-        if (x9 == 0) goto B21;
+        if (x9 == 0) goto B98;
 
     B19:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B19;
 
-    B21:
+    B98:
         UnresolvedCall();
-        goto B23;
+        goto B99;
 
     B22:
 
-    B23:
-        CallIndirect(x8);
+    B99:
+        CallIndirect(x9);
         if (x0 != 0) goto B26;
 
     B24:
@@ -115,7 +115,7 @@ class SiteEditCustomFixtureOrnamentRecordList
     B32:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B45;
-        if (x23 == 0) goto B57;
+        if (x23 == 0) goto B59;
         if (x9 == 0) goto B38;
 
     B36:
@@ -133,9 +133,9 @@ class SiteEditCustomFixtureOrnamentRecordList
         CallIndirect(x8);
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiMusicRecordModel>(/* … */);
-        if (x24 == 0) goto B58;
+        if (x24 == 0) goto B57;
         _ = MasterMusicVocalModel.Id;
-        if (x23 == 0) goto B59;
+        if (x23 == 0) goto B58;
         Mysekai.MysekaiMusicRecordModel.SetupMusicVocalInfo(/* … */);
         _ = Mysekai.MysekaiMusicRecordModel.IsMusicAssetVariant;
         if ((w0 & (1UL << 0)) == 0) goto B25;
@@ -165,9 +165,9 @@ class SiteEditCustomFixtureOrnamentRecordList
 
     B53:
         if (x23 != 0) goto B83;
-        // cmp w25, #9
+        // cmp w19, #9
         if (ArmCondition.EQ) goto B6;
-        if (w25 == 0) goto B6;
+        if (w19 == 0) goto B6;
         goto B81;
 
     B57:
@@ -200,12 +200,12 @@ class SiteEditCustomFixtureOrnamentRecordList
         if (w0 == 0) goto B84;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B67;
+        if (w8 != 0) goto B102;
         UnresolvedCall();
 
-    B67:
+    B102:
         CP.LogUtility.LogException(/* … */);
-        goto B7;
+        goto B92;
         goto B78;
         goto B78;
         goto B78;
@@ -279,11 +279,16 @@ class SiteEditCustomFixtureOrnamentRecordList
 
     private IEnumerable<MysekaiMusicRecordModel> GetFilteredCellDataList(List<MysekaiMusicRecordModel> cellDataList)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B9;
-
-    B2:
         if (x8 == 0) goto B10;
         if ((w8 & (1UL << 0)) == 0) goto B11;
 
@@ -298,15 +303,6 @@ class SiteEditCustomFixtureOrnamentRecordList
 
     B7:
         return Result();
-
-    B8:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 != 0) goto B2;
 
     B9:
         UnresolvedCall();
@@ -344,10 +340,10 @@ class SiteEditCustomFixtureOrnamentRecordList
 
     private int GetSortTypeDefaultOrderValue(MysekaiMusicRecordModel recordModel)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -372,13 +368,13 @@ class SiteEditCustomFixtureOrnamentRecordList
 
     public void Initialize(Action<MysekaiMusicRecordModel, int> onSelectCell)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -471,7 +467,12 @@ class SiteEditCustomFixtureOrnamentRecordList
     B2:
         if (x21 == 0) goto B11;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B11;
+        if (ArmCondition.HS) goto B4;
+
+    B11:
+        return;
+
+    B4:
         if ((w19 & (1UL << 31)) != 0) goto B11;
         // cmp x9, x8
         if (ArmCondition.NE) goto B11;
@@ -484,8 +485,6 @@ class SiteEditCustomFixtureOrnamentRecordList
         UIPartsItemThumbnail.SetSeName(/* … */);
         if (x8 == 0) goto B11;
         CallIndirect(x9);
-
-    B11:
         return;
 
     B12:
@@ -510,20 +509,20 @@ class SiteEditCustomFixtureOrnamentRecordList
 
     private void OnSelectRecord(MysekaiMusicRecordModel recordModel, int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     private void RefreshFilterButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #7
         TailCall(Sekai.UIPartsFilterButton.set_Filter);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -558,7 +557,7 @@ class SiteEditCustomFixtureOrnamentRecordList
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B9;
         goto B8;
 
     B4:
@@ -573,11 +572,11 @@ class SiteEditCustomFixtureOrnamentRecordList
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
 
-    B6:
+    B9:
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x22 == 0) goto B8;
         TailCall(Sekai.UnitFilterDialog.Setup);
 
     B8:
@@ -601,9 +600,9 @@ class SiteEditCustomFixtureOrnamentRecordList
 
     B2:
         // cmp w22, #4
-        if (ArmCondition.EQ) goto B7;
-        // cmp w22, #2
         if (ArmCondition.EQ) goto B8;
+        // cmp w22, #2
+        if (ArmCondition.EQ) goto B7;
         if (w22 != 0) goto B11;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -667,7 +666,7 @@ class SiteEditCustomFixtureOrnamentRecordList
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:

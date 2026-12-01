@@ -86,7 +86,7 @@ class ScreenLayerMysekaiNotice
 
     private string GetMysekaiName()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -97,18 +97,18 @@ class ScreenLayerMysekaiNotice
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B38:
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B40;
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.IsVisiting(/* … */);
         if (w0 == 0) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
         _ = Mysekai.MysekaiMultiplayController.SubmitEntryData;
-        if (x0 == 0) goto B24;
+        if (x0 == 0) goto B44;
         return Result();
 
-    B7:
+    B40:
         if (x8 == 0) goto B20;
         if ((w8 & (1UL << 0)) == 0) goto B21;
 
@@ -122,12 +122,12 @@ class ScreenLayerMysekaiNotice
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B14:
+    B41:
 
-    B15:
+    B42:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -155,25 +155,21 @@ class ScreenLayerMysekaiNotice
         if ((w8 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B24:
+    B44:
         if (x8 == 0) goto B32;
         if ((w8 & (1UL << 0)) == 0) goto B33;
 
     B26:
-        if (w8 == 0) goto B34;
+        if (w8 == 0) goto B48;
 
-    B27:
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+    B45:
+        if ((w8 & (1UL << 0)) == 0) goto B49;
 
-    B28:
-        UnresolvedCall();
+    B46:
+        if (w8 == 0) goto B50;
 
-    B29:
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        goto B15;
+    B47:
+        goto B42;
 
     B32:
         UnresolvedCall();
@@ -181,12 +177,19 @@ class ScreenLayerMysekaiNotice
 
     B33:
         UnresolvedCall();
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B45;
 
-    B34:
+    B48:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B28;
-        goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
+
+    B49:
+        UnresolvedCall();
+        if (w8 != 0) goto B47;
+
+    B50:
+        UnresolvedCall();
+        goto B47;
 
     B36:
         UnresolvedCall();
@@ -212,7 +215,8 @@ class ScreenLayerMysekaiNotice
         if (x0 == 0) goto B15;
         ResourcePool<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B15;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B15;
         ResourcePool<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B15;
@@ -243,10 +247,10 @@ class ScreenLayerMysekaiNotice
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x1
         // Generated implementations: 2, 956 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -268,10 +272,10 @@ class ScreenLayerMysekaiNotice
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x2
         // Generated implementations: 2, 1012 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -329,15 +333,15 @@ class ScreenLayerMysekaiNotice
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         WordingManager.Get(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         TailCall(Sekai.Mysekai.MysekaiUtility.DefaultNotice);
     }
 
@@ -351,21 +355,21 @@ class ScreenLayerMysekaiNotice
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         WordingManager.Get(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         TailCall(Sekai.Mysekai.MysekaiUtility.DefaultNotice);
     }
 
     public UniTask NoticeMissionProgress(MasterMysekaiNormalMission mission, int before, int after)
     {
-        // Async MoveNext: 1736 bytes, 108 blocks, 41 conditional branches.
+        // Async MoveNext: 1708 bytes, 106 blocks, 39 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiNotice.GetPlayingMissionData x1
@@ -374,11 +378,11 @@ class ScreenLayerMysekaiNotice
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1888 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1856 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -436,16 +440,16 @@ class ScreenLayerMysekaiNotice
 
     private void OnDisable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.UserDataManager.RemoveMysekaiMissionHandler);
 
     B4:
@@ -454,16 +458,16 @@ class ScreenLayerMysekaiNotice
 
     private void OnEnable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.UserDataManager.AddMysekaiMissionHandler);
 
     B4:
@@ -566,25 +570,25 @@ class ScreenLayerMysekaiNotice
         if ((w0 & (1UL << 0)) == 0) goto B26;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
-        goto B13;
+        goto B51;
 
-    B11:
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+    B50:
+        if ((w9 & (1UL << 0)) != 0) goto B51;
 
     B12:
         UnresolvedCall();
 
-    B13:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 == 0) goto B29;
+        if (x21 == 0) goto B29;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B30;
-        if (x26 == 0) goto B17;
+        if (x23 == 0) goto B17;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
@@ -595,13 +599,13 @@ class ScreenLayerMysekaiNotice
     B18:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B28;
-        if (x26 == 0) goto B7;
+        if (x23 == 0) goto B7;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B7;
-        if (x21 == 0) goto B7;
-        // cmp w21, w26
+        if (x28 == 0) goto B7;
+        // cmp w23, w24
         if (ArmCondition.LE) goto B7;
         if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
@@ -636,30 +640,30 @@ class ScreenLayerMysekaiNotice
 
     B32:
         UnresolvedCall();
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
 
-    B45:
+    B56:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B48;
+        if (ArmCondition.NE) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B27;
         UnresolvedCall();
 
-    B48:
+    B59:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -672,7 +676,7 @@ class ScreenLayerMysekaiNotice
 
     private void SetupCollectItem()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -680,17 +684,17 @@ class ScreenLayerMysekaiNotice
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         CallConstructor<ResourcePool<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B3:
+    B10:
         UnresolvedCall();
         CallConstructor<Mysekai.HarvestCollectItemNoticeViewData>(/* … */);
-        if (x21 == 0) goto B7;
+        if (x20 == 0) goto B7;
         CallIndirect(x9);
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B10;
         UnresolvedCall();
         CallConstructor<Mysekai.SlideNoticeContoller<__Il2CppFullySharedGenericType, object>>(/* … */);
         UnresolvedCall();
@@ -703,7 +707,7 @@ class ScreenLayerMysekaiNotice
 
     private void SetupLeftUpperMessageNoticeController()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -721,45 +725,45 @@ class ScreenLayerMysekaiNotice
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B38:
         UnresolvedCall();
         CallConstructor<ResourcePool<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
@@ -770,31 +774,31 @@ class ScreenLayerMysekaiNotice
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiMissionNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiMissionNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiMissionNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiMissionNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiMissionNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiMissionNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiMissionNoticeViewData>(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiMissionNoticeViewData>(/* … */);
@@ -820,14 +824,14 @@ class ScreenLayerMysekaiNotice
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B35;
-        if (x19 == 0) goto B26;
+        if (x22 == 0) goto B26;
         UnresolvedCall();
         if (x0 == 0) goto B37;
 
     B26:
         if (w8 == 0) goto B36;
         UnresolvedCall();
-        if (x19 == 0) goto B29;
+        if (x22 == 0) goto B29;
         UnresolvedCall();
         if (x0 == 0) goto B37;
 
@@ -843,7 +847,7 @@ class ScreenLayerMysekaiNotice
         // cmp w8, #2
         if (ArmCondition.LS) goto B36;
         UnresolvedCall();
-        if (x22 == 0) goto B35;
+        if (x20 == 0) goto B35;
         TailCall(Unresolved);
 
     B35:
@@ -859,7 +863,7 @@ class ScreenLayerMysekaiNotice
 
     private void SetupRightUnderMessage()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -867,37 +871,37 @@ class ScreenLayerMysekaiNotice
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         CallConstructor<ResourcePool<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x20 == 0) goto B12;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x20 == 0) goto B12;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x20 == 0) goto B12;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x20 == 0) goto B12;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x20 == 0) goto B12;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x20 == 0) goto B12;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x20 == 0) goto B12;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
@@ -915,7 +919,7 @@ class ScreenLayerMysekaiNotice
 
     private void SetupRightUpperMessage()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -923,17 +927,17 @@ class ScreenLayerMysekaiNotice
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         CallConstructor<ResourcePool<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B3:
+    B10:
         UnresolvedCall();
         CallConstructor<Mysekai.MySekaiCommonNoticeViewData>(/* … */);
-        if (x21 == 0) goto B7;
+        if (x20 == 0) goto B7;
         CallIndirect(x9);
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B10;
         UnresolvedCall();
         CallConstructor<Mysekai.SlideNoticeContoller<__Il2CppFullySharedGenericType, object>>(/* … */);
         UnresolvedCall();
@@ -982,21 +986,11 @@ class ScreenLayerMysekaiNotice
 
     B12:
         // cmp w21, #2
-        if (ArmCondition.NE) goto B17;
-        if (w8 != 0) goto B15;
+        if (ArmCondition.NE) goto B26;
+        if (w8 != 0) goto B20;
+
+    B14:
         UnresolvedCall();
-
-    B15:
-        goto B20;
-
-    B16:
-        return;
-
-    B17:
-        if (w8 != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
 
     B20:
         WordingManager.Get(/* … */);
@@ -1004,6 +998,13 @@ class ScreenLayerMysekaiNotice
         UnresolvedCall();
         if (x0 == 0) goto B24;
         TailCall(Sekai.Mysekai.SlideNoticeContoller<__Il2CppFullySharedGenericType, object>.Enqueue);
+
+    B16:
+        return;
+
+    B26:
+        if (w8 != 0) goto B20;
+        goto B14;
 
     B22:
         if (w8 != 0) goto B11;
@@ -1046,10 +1047,10 @@ class ScreenLayerMysekaiNotice
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.RectTransform.set_anchoredPosition x1
         // Generated implementations: 2, 1204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1077,10 +1078,10 @@ class ScreenLayerMysekaiNotice
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.RectTransform.set_anchoredPosition x1
         // Generated implementations: 2, 1416 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

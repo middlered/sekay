@@ -18,12 +18,13 @@ class InheritLimitData
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B4:
+    B17:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         InheritLimitData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B16;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -43,10 +44,10 @@ class InheritLimitData
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B14:
+    B18:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
 
@@ -69,19 +70,19 @@ class InheritLimitData
 
     B4:
         PersistentDataUtility.Delete<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         TailCall(Unresolved);
     }
 
     public static void DeleteCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -154,11 +155,11 @@ class InheritLimitData
 
     B5:
         PersistentDataUtility.Load<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B7;
+        if (x19 != 0) goto B14;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
 
-    B7:
+    B14:
         UnresolvedCall();
         if (x19 == 0) goto B13;
 
@@ -200,10 +201,10 @@ class InheritLimitData
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B10:
+    B13:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
 
@@ -222,10 +223,10 @@ class InheritLimitData
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }

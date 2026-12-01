@@ -36,12 +36,12 @@ class ColorfulSelectNormalMemberConfirmDialog
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -88,29 +88,29 @@ class ColorfulSelectNormalMemberConfirmDialog
 
     B27:
         UnresolvedCall();
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
 
-    B39:
+    B44:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B42;
+        if (ArmCondition.NE) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
 
-    B42:
+    B47:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

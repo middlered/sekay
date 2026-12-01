@@ -185,12 +185,12 @@ class LiveEventData
         if (w8 == 0) goto B33;
 
     B19:
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
 
     B20:
         UnresolvedCall();
 
-    B21:
+    B36:
         goto B26;
 
     B22:
@@ -252,7 +252,7 @@ class LiveEventData
     B33:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B20;
-        goto B21;
+        goto B36;
 
     B35:
         UnresolvedCall();
@@ -404,10 +404,10 @@ class LiveEventData
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B18:
+    B26:
         CP.LogUtility.LogError(/* … */);
 
     B19:
@@ -432,7 +432,7 @@ class LiveEventData
 
     private void SortCutInData(IngameComboCutin[] comboCutIns)
     {
-        // Generated implementations: 4, 84 bytes total.
+        // Generated implementations: 4, 80 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -521,7 +521,7 @@ class LiveEventData
 
     private void SortCutInDataMulti(List<CutinData> multiCutIns)
     {
-        // Generated implementations: 4, 104 bytes total.
+        // Generated implementations: 4, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

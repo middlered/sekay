@@ -31,7 +31,7 @@ class CharacterBehaviour<__Il2CppFullySharedGenericType>
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B6;
+        if (x22 == 0) goto B6;
         if ((w9 & (1UL << 31)) != 0) goto B4;
 
     B4:

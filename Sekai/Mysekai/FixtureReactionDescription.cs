@@ -47,10 +47,10 @@ class FixtureReactionDescription
         // Async call: Sekai.Mysekai.MysekaiFixtureUtility.GetFixtureReactionDataAsync x1
         // Async call: UnityEngine.GameObject.SetActive x3
         // Generated implementations: 2, 1364 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -61,37 +61,33 @@ class FixtureReactionDescription
 
     private UniTask<bool> SetupReactionListAsync(FixtureReactionData fixtureReactionData, CancellationToken token)
     {
-        // Async MoveNext: 3352 bytes, 219 blocks, 88 conditional branches.
+        // Async MoveNext: 3344 bytes, 247 blocks, 122 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
-        // Async call: Sekai.Character2DModel..ctor x1
-        // Async call: Sekai.CharacterUtility.ConvertGameCharacterUnitToCharacter2D x1
         // Async call: Sekai.MasterDataManager.GetMasterGameCharacterUnit x1
         // Async call: Sekai.MasterGameCharacterUnit.get_UnitType x3
-        // Async call: Sekai.Mysekai.CharacterBandIcon.Setup x1
+        // Async call: Sekai.Mysekai.CharacterBand.Setup x1
         // Async call: Sekai.Mysekai.FixtureReactionDescription.SetLayoutEnabled x1
         // Async call: Sekai.Mysekai.FixtureReactionDescription.TryAddLine x1
         // Async call: Sekai.Mysekai.UnitCharacterList.Setup x1
         // Async call: Sekai.WordingManager.GetFormat x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: UnityEngine.Behaviour.set_enabled x4
-        // Async call: UnityEngine.Component.get_gameObject x1
-        // Async call: UnityEngine.Component.get_transform x3
-        // Async call: UnityEngine.GameObject.SetActive x2
-        // Async call: UnityEngine.Object.Instantiate<object> x4
+        // Async call: UnityEngine.Component.get_transform x2
+        // Async call: UnityEngine.Object.Instantiate<object> x3
         // Async call: UnityEngine.UI.ScrollRect.set_verticalNormalizedPosition x1
-        // Generated implementations: 2, 3444 bytes total.
+        // Generated implementations: 2, 3436 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

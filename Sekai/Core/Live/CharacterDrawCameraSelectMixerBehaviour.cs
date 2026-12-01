@@ -5,10 +5,10 @@ class CharacterDrawCameraSelectMixerBehaviour
 {
     public CharacterDrawCameraSelectMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.CharacterMixerBehaviour<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -77,10 +77,10 @@ class CharacterDrawCameraSelectMixerBehaviour
 
     public void Initialize(CharacterTrackAsset<TClip>.State state, CharacterModel characterModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

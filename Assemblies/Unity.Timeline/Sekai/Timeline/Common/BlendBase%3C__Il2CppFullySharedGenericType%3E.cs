@@ -63,41 +63,56 @@ class BlendBase<__Il2CppFullySharedGenericType>
 
     public static bool Setup(BlendBase<T>[] blends, TimelineClip[] timelineClips)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B17:
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.SetupRuntimeTimeStamp(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
+        if ((w0 & (1UL << 0)) == 0) goto B21;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B18:
+        return Result();
+
+    B19:
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B20:
+        UnresolvedCall();
+        Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.SetupRuntimeTimeStamp(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B18;
+
+    B21:
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+        if (w8 == 0) goto B27;
 
     B9:
         System.Type.GetTypeFromHandle(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B3;
+
+    B23:
         CallIndirect(x9);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B12:
+    B25:
         UnityEngine.Debug.LogError(/* … */);
-
-    B13:
         return Result();
 
-    B14:
+    B26:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B27:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (x0 != 0) goto B23;
+
+    B3:
         UnresolvedCall();
     }
 
@@ -108,9 +123,9 @@ class BlendBase<__Il2CppFullySharedGenericType>
         UnresolvedCall();
 
     B2:
-        if (x21 == 0) goto B97;
-        if (x20 == 0) goto B97;
-        // cmp w9, w8
+        if (x21 == 0) goto B108;
+        if (x20 == 0) goto B108;
+        // cmp w25, w8
         if (ArmCondition.NE) goto B84;
         if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
@@ -197,7 +212,7 @@ class BlendBase<__Il2CppFullySharedGenericType>
 
     B32:
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B53;
+        if ((w9 & (1UL << 0)) != 0) goto B102;
 
     B33:
         UnresolvedCall();
@@ -264,7 +279,7 @@ class BlendBase<__Il2CppFullySharedGenericType>
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
 
-    B53:
+    B102:
         if ((w9 & (1UL << 0)) != 0) goto B55;
 
     B54:
@@ -356,45 +371,45 @@ class BlendBase<__Il2CppFullySharedGenericType>
 
     B83:
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B85;
+        if ((w8 & (1UL << 0)) == 0) goto B103;
 
     B84:
-        goto B97;
+        goto B108;
 
-    B85:
-        // cmp w8, #1
+    B103:
+        // cmp w25, #1
         if (ArmCondition.LT) goto B96;
-        goto B88;
+        goto B105;
 
-    B87:
+    B104:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, w26
+        // cmp w25, w24
         if (ArmCondition.EQ) goto B96;
 
-    B88:
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B98;
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B98;
-        if (x23 == 0) goto B99;
-        if (x22 == 0) goto B99;
-        if ((w8 & (1UL << 0)) != 0) goto B94;
+    B105:
+        // cmp w24, w8
+        if (ArmCondition.HS) goto B99;
+        // cmp w24, w8
+        if (ArmCondition.HS) goto B99;
+        if (x23 == 0) goto B98;
+        if (x22 == 0) goto B98;
+        if ((w8 & (1UL << 0)) != 0) goto B107;
         UnresolvedCall();
 
-    B94:
+    B107:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         _ = UnityEngine.Timeline.TimelineClip.end;
-        if ((w8 & (1UL << 0)) != 0) goto B87;
+        if ((w8 & (1UL << 0)) != 0) goto B104;
         UnresolvedCall();
-        goto B87;
+        goto B104;
 
     B96:
 
-    B97:
+    B108:
         return Result();
 
     B98:

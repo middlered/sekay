@@ -107,10 +107,10 @@ class VirtualLiveIMessageCell
         if (x8 == 0) goto B32;
         if (x21 == 0) goto B32;
         _ = ClientConfig.VirtualLive.VirtualLiveItemSendTempLimitTime;
-        if (w8 != 0) goto B22;
+        if (w9 != 0) goto B65;
         UnresolvedCall();
 
-    B22:
+    B65:
         TimeUtility.SecToTimestamp(/* … */);
         TimeUtility.GetCurrentTimestamp(/* … */);
         // cmp x8, x0

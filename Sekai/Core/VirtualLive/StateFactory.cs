@@ -71,12 +71,12 @@ class StateFactory
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B48;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B73:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -201,26 +201,26 @@ class StateFactory
 
     B60:
         UnresolvedCall();
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
 
-    B69:
+    B74:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B72;
+        if (ArmCondition.NE) goto B77;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B49;
         UnresolvedCall();
 
-    B72:
+    B77:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

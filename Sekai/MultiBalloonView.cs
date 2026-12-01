@@ -75,13 +75,13 @@ class MultiBalloonView
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        CallConstructor<MultiBalloonView.<>c__DisplayClass8_0>(/* … */);
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -119,24 +119,24 @@ class MultiBalloonView
 
     B22:
         UnresolvedCall();
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
+        goto B35;
+        goto B35;
+        goto B35;
+        goto B35;
+        goto B35;
+        goto B35;
+        goto B35;
 
-    B29:
+    B35:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B17;
         UnresolvedCall();
 
-    B32:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -200,12 +200,12 @@ class MultiBalloonView
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:

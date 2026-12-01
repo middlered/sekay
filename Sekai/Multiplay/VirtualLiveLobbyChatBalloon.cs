@@ -5,7 +5,7 @@ class VirtualLiveLobbyChatBalloon
 {
     public VirtualLiveLobbyChatBalloon()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.Multiplay.VirtualLiveLobbyHUD..ctor);
     }
 
     public void Destroy()
@@ -14,15 +14,15 @@ class VirtualLiveLobbyChatBalloon
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
         CallIndirect(x9);
 
-    B4:
+    B7:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B9;
         TailCall(UnityEngine.Object.Destroy);
 
-    B6:
+    B9:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
@@ -35,22 +35,22 @@ class VirtualLiveLobbyChatBalloon
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B35;
 
     B3:
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
-        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B32;
         CallIndirect(x9);
 
-    B7:
+    B32:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B9:
+    B34:
         TailCall(UnityEngine.Object.Destroy);
 
     B10:
@@ -66,10 +66,9 @@ class VirtualLiveLobbyChatBalloon
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B3;
 
-    B12:
+    B35:
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        Multiplay.VirtualLiveLobbyHUD.Setup(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B31;
         CallIndirect(x9);
@@ -89,19 +88,19 @@ class VirtualLiveLobbyChatBalloon
         // fcmp s0, s1
         if (ArmCondition.LE) goto B21;
         if (x0 == 0) goto B31;
-        goto B23;
+        goto B36;
 
     B21:
         if (x0 == 0) goto B31;
 
-    B23:
+    B36:
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B25:
-        if (x20 == 0) goto B31;
+    B38:
+        if (x0 == 0) goto B31;
         UnityEngine.Transform.set_localScale(/* … */);
         Multiplay.VirtualLiveLobbyChatBalloon.UpdatePosition(/* … */);
         if (x0 == 0) goto B31;
@@ -135,15 +134,12 @@ class VirtualLiveLobbyChatBalloon
         UnresolvedCall();
 
     B5:
-        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B16;
         CallIndirect(x9);
 
-    B7:
+    B16:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
+        if (w9 == 0) goto B18;
         TailCall(UnityEngine.Object.Destroy);
 
     B10:
@@ -169,6 +165,10 @@ class VirtualLiveLobbyChatBalloon
     B14:
         return;
 
+    B18:
+        UnresolvedCall();
+        TailCall(UnityEngine.Object.Destroy);
+
     B15:
         _ = UnityEngine.Component.transform;
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
@@ -182,11 +182,8 @@ class VirtualLiveLobbyChatBalloon
         if (x0 == 0) goto B5;
         _ = UnityEngine.Transform.position;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B5;
-        UnityEngine.Camera.WorldToScreenPoint(/* … */);
-        if (x0 == 0) goto B5;
-        UnityEngine.Camera.ScreenToWorldPoint(/* … */);
-        if (x19 == 0) goto B5;
+        Multiplay.VirtualLiveLobbyHUD.LobbyToUIPosition(/* … */);
+        if (x20 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_position);
 
     B5:

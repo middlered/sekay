@@ -70,29 +70,23 @@ class DeliverySiteModel
         Mysekai.DeliverySiteModel.GetBirthdayPartySiteData(/* … */);
         if (x0 == 0) goto B5;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B6;
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (ArmCondition.LT) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
 
-    B4:
+    B13:
+        if (w9 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
         // fcmp s0, s1
-        goto B7;
+        TailCall(Sekai.Mysekai.BirthdayPartySiteData.CalculateDeliveryData);
 
     B5:
         return;
 
-    B6:
-
     B7:
         TailCall(Sekai.Mysekai.BirthdayPartySiteData.CalculateDeliveryData);
-
-    B8:
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-
-    B9:
-        UnresolvedCall();
-        goto B4;
     }
 
     public void EndDeliveryExecute()
@@ -174,12 +168,12 @@ class DeliverySiteModel
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -191,14 +185,12 @@ class DeliverySiteModel
         if (x0 == 0) goto B16;
         Mysekai.BirthdayPartySiteData.GetDropItem(/* … */);
         if (x0 == 0) goto B4;
-        goto B14;
+        goto B27;
 
     B13:
 
-    B14:
+    B27:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-
-    B15:
         return Result();
 
     B16:
@@ -217,7 +209,7 @@ class DeliverySiteModel
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 != 0) goto B23;
-        goto B15;
+        return Result();
 
     B23:
         UnresolvedCall();
@@ -248,12 +240,12 @@ class DeliverySiteModel
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -340,23 +332,20 @@ class DeliverySiteModel
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B15;
+        if (x22 == 0) goto B17;
         UnresolvedCall();
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B6;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x20 == 0) goto B17;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAll(/* … */);
 
     B6:
-        if (x24 == 0) goto B15;
+        if (x24 == 0) goto B17;
         // cmp w8, #1
         if (ArmCondition.LT) goto B16;
         goto B11;
-
-    B9:
-        UnresolvedCall();
 
     B10:
         // cmp x25, x8
@@ -366,8 +355,8 @@ class DeliverySiteModel
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         // cmp x25, x8
-        if (ArmCondition.HS) goto B17;
-        if (x20 == 0) goto B15;
+        if (ArmCondition.HS) goto B21;
+        if (x21 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -375,10 +364,9 @@ class DeliverySiteModel
         if ((w0 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         CallConstructor<Mysekai.BirthdayPartySiteData>(/* … */);
-        if (x20 != 0) goto B9;
-
-    B15:
+        if (x21 == 0) goto B17;
         UnresolvedCall();
+        goto B10;
 
     B16:
         _ = ClientConfig.Mysekai.MinBirthdayDeliveryCostCountPerSecond;
@@ -388,6 +376,9 @@ class DeliverySiteModel
         return;
 
     B17:
+        UnresolvedCall();
+
+    B21:
         UnresolvedCall();
     }
 
@@ -421,12 +412,12 @@ class DeliverySiteModel
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

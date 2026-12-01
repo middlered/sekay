@@ -28,15 +28,15 @@ class LotteryResultViewData
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiHousingCompetition.LotteryResult.HeaderViewData>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B5:
+    B18:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B7:
+    B20:
         System.Enum.GetValues(/* … */);
         System.Linq.Enumerable.Cast<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -79,7 +79,7 @@ class LotteryResultViewData
 
     public void Refresh(string backgroundImageAssetbundleFileName, string theme, string submitPeriod, string reviewPeriod, string message, MysekaiHousingCompetitionTabType tabType, LotteryResultCellData[] lotteryResultCellDataList, bool shouldEnableSearchSubmitButton, bool shouldEnableForceLotteryButton)
     {
-        // Generated implementations: 1, 52 bytes total.
+        // Generated implementations: 1, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

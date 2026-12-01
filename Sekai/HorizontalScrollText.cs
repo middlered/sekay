@@ -33,15 +33,17 @@ class HorizontalScrollText
 
     private void LateUpdate()
     {
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B7;
         CallIndirect(x9);
 
     B3:
         return;
 
-    B4:
-        if (w8 == 0) goto B3;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (x0 == 0) goto B7;
         CallIndirect(x9);
         _ = UnityEngine.Time.deltaTime;
@@ -91,9 +93,9 @@ class HorizontalScrollText
     B2:
         if (x0 == 0) goto B41;
         // cmp w23, #6
-        if (ArmCondition.LT) goto B42;
+        if (ArmCondition.LT) goto B53;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B44;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B41;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -105,8 +107,9 @@ class HorizontalScrollText
         // fcmp s2, s8
         if (ArmCondition.PL) goto B22;
 
-    B9:
-        if (w8 == 0) goto B11;
+    B44:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         goto B36;
 
     B11:
@@ -122,7 +125,8 @@ class HorizontalScrollText
         _ = UnityEngine.RectTransform.anchorMin;
         // fcmp s1, s0
         if (ArmCondition.PL) goto B28;
-        if (w8 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
         if (x0 == 0) goto B41;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B41;
@@ -136,7 +140,7 @@ class HorizontalScrollText
 
     B24:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B42;
+        if (ArmCondition.GE) goto B53;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B41;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
@@ -154,7 +158,8 @@ class HorizontalScrollText
         _ = UnityEngine.RectTransform.anchorMin;
         // fcmp s1, s0
         if (ArmCondition.MI) goto B36;
-        if (w8 == 0) goto B36;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B36;
         _ = UnityEngine.Time.deltaTime;
 
     B35:
@@ -164,7 +169,7 @@ class HorizontalScrollText
 
     B38:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B42;
+        if (ArmCondition.GE) goto B53;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B41;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
@@ -173,7 +178,7 @@ class HorizontalScrollText
     B41:
         UnresolvedCall();
 
-    B42:
+    B53:
         return;
     }
 
@@ -199,10 +204,10 @@ class HorizontalScrollText
 
     public string get_Text()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -213,10 +218,10 @@ class HorizontalScrollText
 
     public void set_Text(string value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

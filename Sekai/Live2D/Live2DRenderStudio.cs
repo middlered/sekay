@@ -86,7 +86,13 @@ class Live2DRenderStudio
     B4:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B11;
-        goto B14;
+
+    B18:
+        _ = UnityEngine.Component.gameObject;
+        if (w9 == 0) goto B21;
+
+    B19:
+        TailCall(UnityEngine.Object.Destroy);
 
     B6:
         UnresolvedCall();
@@ -106,20 +112,17 @@ class Live2DRenderStudio
     B10:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B18;
 
     B11:
         if (x0 == 0) goto B17;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B17;
         UnityEngine.Transform.set_parent(/* … */);
-
-    B14:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B16;
-        TailCall(UnityEngine.Object.Destroy);
+        if (w9 != 0) goto B19;
 
-    B16:
+    B21:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -170,18 +173,18 @@ class Live2DRenderStudio
 
     public void Initialize(int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
+        if (w9 == 0) goto B13;
         // cmp w9, #1
-        if (ArmCondition.EQ) goto B5;
-        if (w9 != 0) goto B7;
-        goto B6;
+        if (ArmCondition.NE) goto B7;
+        goto B14;
 
-    B5:
+    B13:
 
-    B6:
+    B14:
         goto B8;
 
     B7:

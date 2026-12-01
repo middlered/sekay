@@ -103,16 +103,28 @@ class UIPartsOfflineEventListCellViewModel
     B2:
         if (x0 == 0) goto B6;
         _ = UserOfflineEvent.OfflineEventEntryStatus;
-        // cmp w0, #3
-        if (ArmCondition.HI) goto B10;
-        TailJumpIndirect(x10);
-        TailCall(Sekai.UIPartsOfflineEventListCellViewModel.GetEntryText);
+        // cmp w0, #1
+        if (ArmCondition.GT) goto B14;
+        if (w0 == 0) goto B5;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B10;
+        TailCall(Sekai.UIPartsOfflineEventListCellViewModel.GetNotApplicableText);
 
     B6:
         return Result();
-        TailCall(Sekai.UIPartsOfflineEventListCellViewModel.GetBeforeEntryText);
-        TailCall(Sekai.UIPartsOfflineEventListCellViewModel.GetNotApplicableText);
+
+    B14:
+        // cmp w0, #2
+        if (ArmCondition.EQ) goto B7;
+        // cmp w0, #3
+        if (ArmCondition.NE) goto B10;
         TailCall(Sekai.UIPartsOfflineEventListCellViewModel.GetCanEntryContinuousBuyText);
+
+    B5:
+        TailCall(Sekai.UIPartsOfflineEventListCellViewModel.GetEntryText);
+
+    B7:
+        TailCall(Sekai.UIPartsOfflineEventListCellViewModel.GetBeforeEntryText);
 
     B10:
         UnresolvedCall();
@@ -234,10 +246,10 @@ class UIPartsOfflineEventListCellViewModel
 
     public string GetEventName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

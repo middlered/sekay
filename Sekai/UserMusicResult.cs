@@ -10,7 +10,7 @@ class UserMusicResult
 
     public int get_ClearStatus()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return Result();
 
     B2:

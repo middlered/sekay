@@ -23,11 +23,11 @@ class MaterialChangeClip
 
     public void SetMaterialChangeController(MaterialChangeController materialChangeController)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);

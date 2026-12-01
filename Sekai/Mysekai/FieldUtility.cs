@@ -49,9 +49,7 @@ class FieldUtility
     B3:
         MasterDataManager.GetMasterMysekaiSiteLayout(/* … */);
         if (x0 == 0) goto B18;
-        // cmp w8, #0
         // cmp w9, #1
-        // cmp w8, #0
         // cmp w9, #1
         // cmp w20, #0x20
         if (ArmCondition.HI) goto B13;
@@ -118,21 +116,17 @@ class FieldUtility
 
     private static int CalcAdjustSizeX(Vector3Int size)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+
+    B1:
         // cmp w19, w20
         if (ArmCondition.NE) goto B6;
-
-    B2:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
     B4:
         TailCall(System.Math.Min);
-
-    B5:
-        UnresolvedCall();
-        // cmp w19, w20
-        if (ArmCondition.EQ) goto B2;
 
     B6:
         // cmp w8, #1
@@ -141,21 +135,17 @@ class FieldUtility
 
     private static int CalcAdjustSizeZ(Vector3Int size)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+
+    B1:
         // cmp w19, w20
         if (ArmCondition.NE) goto B6;
-
-    B2:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
     B4:
         TailCall(System.Math.Min);
-
-    B5:
-        UnresolvedCall();
-        // cmp w19, w20
-        if (ArmCondition.EQ) goto B2;
 
     B6:
         // cmp w8, #1
@@ -164,38 +154,30 @@ class FieldUtility
 
     public static Direction ConvertAngleToDirection(Vector3 rotation)
     {
-        if (w8 == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
 
-    B2:
-        // fcmp s1, s0
+    B7:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        // fcmp s0, s1
         return Result();
-
-    B3:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B4:
-        UnresolvedCall();
-        goto B2;
     }
 
     public static Direction ConvertAngleToDirection(float rotY)
     {
-        if (w8 == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        if (w8 != 0) goto B2;
+        UnresolvedCall();
 
     B2:
         // fcmp s0, s1
         return Result();
-
-    B3:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B4:
-        UnresolvedCall();
-        goto B2;
     }
 
     public static GridPosition ConvertFieldToGrid(FieldPosition pos, Vector3Int size)
@@ -208,16 +190,16 @@ class FieldUtility
 
     B3:
         // cmp w19, w20
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B22;
 
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B6:
+    B21:
         System.Math.Min(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        goto B12;
 
     B8:
         UnresolvedCall();
@@ -233,15 +215,16 @@ class FieldUtility
         // cmp w19, w20
         if (ArmCondition.EQ) goto B4;
 
-    B11:
+    B22:
         // cmp w8, #1
-        if ((w8 & (1UL << 0)) == 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B23:
+        UnresolvedCall();
 
     B12:
         // cmp w19, w20
         if (ArmCondition.NE) goto B18;
-
-    B13:
         if (w8 != 0) goto B15;
         UnresolvedCall();
 
@@ -249,11 +232,6 @@ class FieldUtility
         System.Math.Min(/* … */);
         if (w8 != 0) goto B20;
         goto B19;
-
-    B17:
-        UnresolvedCall();
-        // cmp w19, w20
-        if (ArmCondition.EQ) goto B13;
 
     B18:
         // cmp w8, #1
@@ -270,10 +248,20 @@ class FieldUtility
 
     public static Vector3Int ConvertGridSize(Vector3Int size, Direction dir)
     {
+        // cmp w2, #1
+        if (ArmCondition.GT) goto B8;
+        if (w2 == 0) goto B10;
+        // cmp w2, #1
+        if (ArmCondition.NE) goto B3;
+
+    B7:
+        goto B10;
+
+    B8:
+        // cmp w2, #2
+        if (ArmCondition.EQ) goto B10;
         // cmp w2, #3
-        if (ArmCondition.HI) goto B3;
-        TailJumpIndirect(x10);
-        return Result();
+        if (ArmCondition.EQ) goto B7;
 
     B3:
         UnresolvedCall();
@@ -281,6 +269,9 @@ class FieldUtility
         CallConstructor<System.InvalidOperationException>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
+
+    B10:
+        return Result();
     }
 
     public static FieldPosition ConvertGridToField(GridPosition pos, Vector3Int size)
@@ -296,16 +287,16 @@ class FieldUtility
 
     B4:
         // cmp w19, w20
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B22;
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B7:
+    B21:
         System.Math.Min(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        goto B12;
 
     B9:
         UnresolvedCall();
@@ -316,15 +307,16 @@ class FieldUtility
         // cmp w19, w20
         if (ArmCondition.EQ) goto B5;
 
-    B11:
+    B22:
         // cmp w8, #1
-        if ((w8 & (1UL << 0)) == 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B23:
+        UnresolvedCall();
 
     B12:
         // cmp w19, w20
         if (ArmCondition.NE) goto B18;
-
-    B13:
         if (w8 != 0) goto B15;
         UnresolvedCall();
 
@@ -332,11 +324,6 @@ class FieldUtility
         System.Math.Min(/* … */);
         if (w8 != 0) goto B20;
         goto B19;
-
-    B17:
-        UnresolvedCall();
-        // cmp w19, w20
-        if (ArmCondition.EQ) goto B13;
 
     B18:
         // cmp w8, #1
@@ -353,24 +340,34 @@ class FieldUtility
     public static FieldPosition ConvertGridToField(GridPosition pos, Vector3Int size, Direction dir)
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B12;
 
-    B2:
-        // cmp w21, #3
-        if (ArmCondition.HI) goto B7;
+    B8:
+        // cmp w21, #1
+        if (ArmCondition.GT) goto B13;
 
-    B3:
-        TailJumpIndirect(x11);
-        TailCall(Sekai.Mysekai.FieldUtility.ConvertGridToField);
+    B9:
+        if (w21 == 0) goto B15;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B7;
+
+    B11:
+        goto B15;
 
     B5:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B8;
 
-    B6:
+    B12:
         UnresolvedCall();
+        // cmp w21, #1
+        if (ArmCondition.LE) goto B9;
+
+    B13:
+        // cmp w21, #2
+        if (ArmCondition.EQ) goto B15;
         // cmp w21, #3
-        if (ArmCondition.LS) goto B3;
+        if (ArmCondition.EQ) goto B11;
 
     B7:
         UnresolvedCall();
@@ -378,6 +375,9 @@ class FieldUtility
         CallConstructor<System.InvalidOperationException>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
+
+    B15:
+        TailCall(Sekai.Mysekai.FieldUtility.ConvertGridToField);
     }
 
     public static GridBound ConvertGridToGridBound(GridPosition axis, Vector3Int size)
@@ -387,15 +387,15 @@ class FieldUtility
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         Mysekai.FieldUtility.ConvertGridToField(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         CallConstructor<Mysekai.FieldPosition>(/* … */);
         Mysekai.FieldPosition.ToGridPosition(/* … */);
         CallConstructor<Mysekai.GridBound>(/* … */);
@@ -466,9 +466,7 @@ class FieldUtility
     B3:
         MasterDataManager.GetMasterMysekaiSiteLayout(/* … */);
         if (x0 == 0) goto B18;
-        // cmp w8, #0
         // cmp w9, #1
-        // cmp w8, #0
         // cmp w9, #1
         // cmp w20, #0x20
         if (ArmCondition.HI) goto B13;
@@ -584,10 +582,10 @@ class FieldUtility
 
     public static Vector3Int GridSizeToVector3Int(MasterMysekaiFixture.MasterGridSize gridSize)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -21,16 +21,17 @@ class MultiLiveResultMemberScoreDetailPlayerCell
 
     private void FriendButtonProcessAsync(long targetUserId)
     {
-        // Async MoveNext: 1036 bytes, 65 blocks, 26 conditional branches.
+        // Async MoveNext: 1032 bytes, 67 blocks, 27 conditional branches.
+        // Async call: Sekai.FriendButtonForEachStatus.Refresh x1
+        // Async call: Sekai.FriendButtonForEachStatus.set_Enable x1
         // Async call: Sekai.FriendUtility.ExecuteForApprovalStatus x1
         // Async call: Sekai.FriendUtility.GetApprovalStatusTypeOf x2
-        // Async call: Sekai.MultiLiveResultMemberScoreDetailPlayerCell.UpdateFriendButtonStatus x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
-        // Generated implementations: 2, 1048 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1044 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -66,10 +67,10 @@ class MultiLiveResultMemberScoreDetailPlayerCell
         // Async call: UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType> x2
         // Async call: UnityEngine.Transform.get_parent x2
         // Generated implementations: 3, 1140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -101,8 +102,8 @@ class MultiLiveResultMemberScoreDetailPlayerCell
 
     public void Setup(MultiLiveResultMemberScoreDetailPlayerCell.ViewData data, bool disconnected, Action<long> onPushedOpenProfileButton)
     {
-        // Generated implementations: 4, 744 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B216;
+        // Generated implementations: 4, 900 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B217;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -110,9 +111,9 @@ class MultiLiveResultMemberScoreDetailPlayerCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B216:
+    B217:
         UnresolvedCall();
-        CallConstructor<MultiLiveResultMemberScoreDetailPlayerCell.<>c__DisplayClass28_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B80;
         UnresolvedCall();
         UnresolvedCall();
@@ -144,10 +145,9 @@ class MultiLiveResultMemberScoreDetailPlayerCell
         if (x0 == 0) goto B125;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B126;
-        if (w9 == 0) goto B34;
+        if ((w9 & (1UL << 0)) == 0) goto B221;
         // cmp w8, #0
-        if (x0 != 0) goto B35;
-        goto B79;
+        goto B222;
 
     B19:
         CardDeckCutOutViewDataBase.CreateEmptyCardData(/* … */);
@@ -182,10 +182,10 @@ class MultiLiveResultMemberScoreDetailPlayerCell
         UnityEngine.GameObject.SetActive(/* … */);
         goto B36;
 
-    B34:
-        if (x0 == 0) goto B79;
+    B221:
 
-    B35:
+    B222:
+        if (x0 == 0) goto B79;
         UnityEngine.GameObject.SetActive(/* … */);
 
     B36:
@@ -644,12 +644,12 @@ class MultiLiveResultMemberScoreDetailPlayerCell
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B5:
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B74:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -663,50 +663,68 @@ class MultiLiveResultMemberScoreDetailPlayerCell
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B13:
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
-        goto B18;
+        goto B76;
 
-    B16:
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+    B75:
+        if ((w9 & (1UL << 0)) != 0) goto B76;
 
     B17:
         UnresolvedCall();
 
-    B18:
+    B76:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B20;
-        if (w9 == 0) goto B26;
+        if (x9 == 0) goto B81;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B55;
+        if (w9 != 0) goto B81;
+        if ((w22 & (1UL << 0)) != 0) goto B28;
+        if (w8 == 0) goto B35;
 
-    B20:
+    B28:
+        if (x0 == 0) goto B73;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B73;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B73;
+        PlayerFrameCell.HideTopCenterImage(/* … */);
+        if (x0 == 0) goto B73;
+        _ = UnityEngine.GameObject.activeSelf;
+        if ((w0 & (1UL << 0)) != 0) goto B45;
+        if (x0 != 0) goto B98;
+        goto B73;
+
+    B55:
+        if (w9 == 0) goto B35;
+
+    B81:
         if (x0 == 0) goto B73;
         PlayerFrameCell.HideTopCenterImage(/* … */);
         if (x8 == 0) goto B45;
+        // cmp w8, #2
+        if (ArmCondition.LE) goto B88;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B46;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B45;
-        TailJumpIndirect(x10);
+        if (ArmCondition.EQ) goto B48;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B45;
         if (x0 != 0) goto B53;
         goto B73;
 
-    B26:
-        if (w10 == 0) goto B35;
-        if (w8 == 0) goto B35;
-        if (x0 == 0) goto B73;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B73;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B73;
-        PlayerFrameCell.HideTopCenterImage(/* … */);
-        if (x0 == 0) goto B73;
-        _ = UnityEngine.GameObject.activeSelf;
-        if ((w0 & (1UL << 0)) != 0) goto B45;
-        if (x0 != 0) goto B42;
+    B88:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B52;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B45;
+        if (x0 != 0) goto B53;
         goto B73;
 
     B35:
-        if (w22 == 0) goto B55;
+        if (w22 == 0) goto B99;
         if (x0 == 0) goto B73;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B73;
@@ -718,7 +736,24 @@ class MultiLiveResultMemberScoreDetailPlayerCell
         if ((w0 & (1UL << 0)) != 0) goto B45;
         if (x0 == 0) goto B73;
 
-    B42:
+    B98:
+        UnityEngine.GameObject.SetActive(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B73;
+        goto B44;
+
+    B99:
+        if (w8 == 0) goto B64;
+        if (x0 == 0) goto B73;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B73;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B73;
+        PlayerFrameCell.HideTopCenterImage(/* … */);
+        if (x0 == 0) goto B73;
+        _ = UnityEngine.GameObject.activeSelf;
+        if ((w0 & (1UL << 0)) != 0) goto B45;
+        if (x0 == 0) goto B73;
         UnityEngine.GameObject.SetActive(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B73;
@@ -728,12 +763,16 @@ class MultiLiveResultMemberScoreDetailPlayerCell
 
     B45:
         return;
+
+    B46:
         if (x0 != 0) goto B53;
         goto B73;
+
+    B48:
         if (x0 != 0) goto B53;
         goto B73;
-        if (x0 != 0) goto B53;
-        goto B73;
+
+    B52:
         if (x0 == 0) goto B73;
 
     B53:
@@ -741,23 +780,6 @@ class MultiLiveResultMemberScoreDetailPlayerCell
     B54:
         UnityEngine.GameObject.SetActive(/* … */);
         return;
-
-    B55:
-        if (w9 == 0) goto B64;
-        if (x0 == 0) goto B73;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B73;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B73;
-        PlayerFrameCell.HideTopCenterImage(/* … */);
-        if (x0 == 0) goto B73;
-        _ = UnityEngine.GameObject.activeSelf;
-        if ((w0 & (1UL << 0)) != 0) goto B45;
-        if (x0 == 0) goto B73;
-        UnityEngine.GameObject.SetActive(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B73;
-        goto B44;
 
     B64:
         if (x0 == 0) goto B73;

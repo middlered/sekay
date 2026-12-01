@@ -63,10 +63,10 @@ class ScenarioFullScreenTextDialog
 
     private void OnDestroy()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(System.Threading.CancellationTokenSource.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -85,10 +85,10 @@ class ScenarioFullScreenTextDialog
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B5;
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -102,7 +102,7 @@ class ScenarioFullScreenTextDialog
 
     private UniTask PlayCinemascope(bool show)
     {
-        // Async MoveNext: 1360 bytes, 87 blocks, 30 conditional branches.
+        // Async MoveNext: 1332 bytes, 85 blocks, 28 conditional branches.
         // Async call: DG.Tweening.DOTween.Sequence x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOSizeDelta x2
@@ -114,11 +114,11 @@ class ScenarioFullScreenTextDialog
         // Async call: Sekai.UI.CustomImage.set_Alpha x1
         // Async call: UnityEngine.RectTransform.get_rect x4
         // Async call: UnityEngine.RectTransform.set_sizeDelta x2
-        // Generated implementations: 2, 1372 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1344 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -128,7 +128,7 @@ class ScenarioFullScreenTextDialog
 
     private UniTask PlayCore()
     {
-        // Async MoveNext: 4448 bytes, 288 blocks, 117 conditional branches.
+        // Async MoveNext: 4368 bytes, 286 blocks, 115 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
@@ -145,11 +145,11 @@ class ScenarioFullScreenTextDialog
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.Time.get_deltaTime x2
-        // Generated implementations: 3, 4472 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 4392 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

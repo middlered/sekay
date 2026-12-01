@@ -159,7 +159,7 @@ class NewsCell
         if (x0 == 0) goto B25;
         _ = TMPro.TMP_Text.rectTransform;
         if (x0 == 0) goto B25;
-        goto B15;
+        goto B27;
 
     B10:
         if (x0 == 0) goto B25;
@@ -170,12 +170,12 @@ class NewsCell
         _ = TMPro.TMP_Text.rectTransform;
         if (x0 == 0) goto B25;
 
-    B15:
+    B27:
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B17:
+    B29:
         TimeUtility.TimestampToDateTime(/* … */);
         Extensions.DateTimeExtenstions.ToDisplayString(/* … */);
         if (x24 == 0) goto B25;

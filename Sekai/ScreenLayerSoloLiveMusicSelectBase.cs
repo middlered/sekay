@@ -21,10 +21,10 @@ class ScreenLayerSoloLiveMusicSelectBase
 
     private UniTask ExecuteShuffle<T>(T picked, CancellationToken ct)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -62,7 +62,7 @@ class ScreenLayerSoloLiveMusicSelectBase
 
     public override void OnClickDecide()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -71,7 +71,7 @@ class ScreenLayerSoloLiveMusicSelectBase
 
     protected override void OnClickFilter()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -80,7 +80,7 @@ class ScreenLayerSoloLiveMusicSelectBase
 
     public void OnClickMusicAchievement()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -89,7 +89,7 @@ class ScreenLayerSoloLiveMusicSelectBase
 
     protected void OnClickShuffleButton()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

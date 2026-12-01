@@ -21,42 +21,41 @@ class TierPointIconView
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B20;
 
     B4:
         // cmp w20, w8
         if (ArmCondition.GE) goto B8;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B20;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B4;
-        goto B19;
 
-    B8:
-        if (x0 == 0) goto B19;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B19;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B19;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B19;
-        _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B14;
+    B20:
         UnresolvedCall();
 
-    B14:
-        if (x20 == 0) goto B19;
+    B8:
+        if (x0 == 0) goto B20;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B20;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B20;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B20;
+        _ = UnityEngine.Component.transform;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        if (x0 == 0) goto B20;
         UnityEngine.Transform.set_localScale(/* … */);
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
-        if (x19 == 0) goto B19;
+        if (x19 == 0) goto B20;
         CallIndirect(x9);
         return;
-
-    B19:
-        UnresolvedCall();
     }
 
     public void Deactivate()
@@ -67,42 +66,41 @@ class TierPointIconView
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B20;
 
     B4:
         // cmp w20, w8
         if (ArmCondition.GE) goto B8;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B20;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B4;
-        goto B19;
 
-    B8:
-        if (x0 == 0) goto B19;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B19;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B19;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B19;
-        _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B14;
+    B20:
         UnresolvedCall();
 
-    B14:
-        if (x20 == 0) goto B19;
+    B8:
+        if (x0 == 0) goto B20;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B20;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B20;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B20;
+        _ = UnityEngine.Component.transform;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        if (x0 == 0) goto B20;
         UnityEngine.Transform.set_localScale(/* … */);
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
-        if (x19 == 0) goto B19;
+        if (x19 == 0) goto B20;
         CallIndirect(x9);
         return;
-
-    B19:
-        UnresolvedCall();
     }
 
     public void PlayAddtiveAnimation()
@@ -121,7 +119,9 @@ class TierPointIconView
         if (x0 == 0) goto B11;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B4;
-        goto B11;
+
+    B11:
+        UnresolvedCall();
 
     B8:
         if (x0 == 0) goto B11;
@@ -129,9 +129,6 @@ class TierPointIconView
         if (x0 == 0) goto B11;
         UnityEngine.Animator.SetBool(/* … */);
         return;
-
-    B11:
-        UnresolvedCall();
     }
 
     public void PlaySubtractionAnimation()
@@ -150,7 +147,9 @@ class TierPointIconView
         if (x0 == 0) goto B11;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B4;
-        goto B11;
+
+    B11:
+        UnresolvedCall();
 
     B8:
         if (x0 == 0) goto B11;
@@ -158,9 +157,6 @@ class TierPointIconView
         if (x0 == 0) goto B11;
         UnityEngine.Animator.SetBool(/* … */);
         return;
-
-    B11:
-        UnresolvedCall();
     }
 
     public bool get_PlayingAnimation()

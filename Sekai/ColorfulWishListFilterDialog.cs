@@ -31,28 +31,28 @@ class ColorfulWishListFilterDialog
 
     private void OnFilterAlreadyHaveSelectedIndexChanged(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnFilterAttributeSelectedIndexChanged(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnFilterCardTypeSelectedIndexChanged(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -78,7 +78,8 @@ class ColorfulWishListFilterDialog
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
         if (x9 == 0) goto B18;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B5;
         UnresolvedCall();
         goto B5;
 
@@ -88,7 +89,7 @@ class ColorfulWishListFilterDialog
 
     B12:
         if (x11 == 0) goto B18;
-        if (w11 != 0) goto B18;
+        if ((w11 & (1UL << 0)) != 0) goto B18;
         // cmp w10, w9
         if (ArmCondition.LT) goto B12;
 
@@ -105,23 +106,23 @@ class ColorfulWishListFilterDialog
 
     private void OnFilterUnitSelectedIndexChanged(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(CharaTicketItemFilterDialog.SettingData filterSetting)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         ColorfulWishListFilterDialog.InitializeFilteringToggleGroup(/* … */);
         UnresolvedCall();

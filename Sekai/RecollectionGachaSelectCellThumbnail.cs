@@ -10,28 +10,28 @@ class RecollectionGachaSelectCellThumbnail
 
     public void SetActiveObtainedLabel(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveSelectedLabel(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveThumbnailCover(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -51,17 +51,21 @@ class RecollectionGachaSelectCellThumbnail
         if (x20 == 0) goto B16;
         if (x0 == 0) goto B16;
         MasterDataManager.GetMasterCardSupply(/* … */);
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
+        if (w9 == 0) goto B19;
         CardUtility.GetOrDefaultCardSupplyLabelResource(/* … */);
         if (w8 == 0) goto B11;
+
+    B9:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
 
     B10:
         return;
+
+    B19:
+        UnresolvedCall();
+        CardUtility.GetOrDefaultCardSupplyLabelResource(/* … */);
+        if (w8 != 0) goto B9;
 
     B11:
         UnresolvedCall();
@@ -82,10 +86,10 @@ class RecollectionGachaSelectCellThumbnail
 
     public void SetSelecting(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardThumbnail.set_IsCheck);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

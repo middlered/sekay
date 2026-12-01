@@ -87,7 +87,7 @@ class CharacterArchiveAnotherVocalCell
     B5:
         if (x21 == 0) goto B53;
         CallIndirect(x9);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -99,7 +99,7 @@ class CharacterArchiveAnotherVocalCell
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B53;
+        if (x24 == 0) goto B53;
         AssetManager.LoadAssetBundleAndDownload(/* … */);
         CP.GameObjectUtility.DestroyInTransform(/* … */);
         if (x0 == 0) goto B53;
@@ -175,9 +175,9 @@ class CharacterArchiveAnotherVocalCell
         System.String.Concat(/* … */);
         if (x0 == 0) goto B53;
 
-    B46:
-        if ((w22 & (1UL << 31)) != 0) goto B51;
-        if (x23 == 0) goto B53;
+    B56:
+        if ((w23 & (1UL << 31)) != 0) goto B51;
+        if (x22 == 0) goto B53;
         System.String.Remove(/* … */);
         if (x0 == 0) goto B53;
         CallIndirect(x9);
@@ -185,7 +185,7 @@ class CharacterArchiveAnotherVocalCell
         CallIndirect(x9);
         _ = UnityEngine.RectTransform.sizeDelta;
         // fcmp s8, s0
-        if (ArmCondition.HI) goto B46;
+        if (ArmCondition.HI) goto B56;
 
     B51:
         if (x0 == 0) goto B53;

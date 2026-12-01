@@ -10,7 +10,7 @@ class ScreenLayerSpecialTrainingAnimation
 
     private IEnumerator LoadAndPlay()
     {
-        // Generated implementations: 6, 936 bytes total.
+        // Generated implementations: 6, 944 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

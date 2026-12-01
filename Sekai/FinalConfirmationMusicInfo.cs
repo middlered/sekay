@@ -120,44 +120,44 @@ class FinalConfirmationMusicInfo
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B4:
+    B19:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B17;
+        if (x21 == 0) goto B13;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B13;
         ChangeVocalSubWindowDialog.Setup(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;
-        goto B16;
+        goto B24;
 
     B9:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B24;
 
     B10:
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B13;
         _ = UnityEngine.GameObject.activeSelf;
-        if (w0 == 0) goto B16;
-        if (w8 != 0) goto B14;
+        if (w0 == 0) goto B24;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B14:
+    B22:
         SpecialSeasonUtility.SetAsReadAprilFoolMusic(/* … */);
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B13;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B16:
+    B24:
         return;
 
-    B17:
+    B13:
         UnresolvedCall();
     }
 
@@ -195,7 +195,7 @@ class FinalConfirmationMusicInfo
         MusicSettingDataList.SaveToStorage(/* … */);
         if (w8 == 0) goto B15;
         SpecialSeasonUtility.IsAprilFool(/* … */);
-        if (w0 != 0) goto B16;
+        if (w0 != 0) goto B26;
         goto B24;
 
     B15:
@@ -203,22 +203,23 @@ class FinalConfirmationMusicInfo
         SpecialSeasonUtility.IsAprilFool(/* … */);
         if (w0 == 0) goto B24;
 
-    B16:
-        if (w8 != 0) goto B18;
+    B26:
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B18:
+    B28:
         SpecialSeasonUtility.GetAprilFoolVocalId(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B20:
+    B29:
         UnresolvedCall();
-        if (w8 == 0) goto B24;
-        if (w8 != 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B23:
+    B32:
         SpecialSeasonUtility.SetAprilFoolVocalId(/* … */);
 
     B24:
@@ -322,7 +323,7 @@ class FinalConfirmationMusicInfo
         if (x0 == 0) goto B21;
         // cmp w21, #1
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B19;
+        if (w9 == 0) goto B24;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B20;
 
@@ -331,7 +332,7 @@ class FinalConfirmationMusicInfo
         if (x0 == 0) goto B21;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B19:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B17;

@@ -10,7 +10,7 @@ class MusicShopSortDropdown
 
     public void Setup(SortType sortType, Action<SortType> onCallback)
     {
-        // Generated implementations: 3, 600 bytes total.
+        // Generated implementations: 3, 592 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
@@ -56,7 +56,7 @@ class MusicShopSortDropdown
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B18;
+        if (x23 == 0) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         if (x21 == 0) goto B18;
         TMPro.TMP_Dropdown.set_value(/* … */);

@@ -12,11 +12,10 @@ class StageSwitchMixerBehaviour
     {
         if (x1 == 0) goto B5;
         if (x8 == 0) goto B5;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         return Result();
 
-    B4:
-        // fcmp s0, #0.0
+    B8:
         // fcmp s0, s1
         return Result();
 
@@ -54,7 +53,7 @@ class StageSwitchMixerBehaviour
 
     private void RefreshDecoration()
     {
-        // Generated implementations: 1, 336 bytes total.
+        // Generated implementations: 1, 324 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -82,7 +81,7 @@ class StageSwitchMixerBehaviour
 
     private void SetActiveDecoration(bool active)
     {
-        // Generated implementations: 1, 212 bytes total.
+        // Generated implementations: 1, 208 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -116,8 +115,6 @@ class StageSwitchMixerBehaviour
         if (x8 == 0) goto B14;
         goto B7;
 
-    B5:
-
     B6:
         if (x8 == 0) goto B14;
 
@@ -131,7 +128,8 @@ class StageSwitchMixerBehaviour
         // cmp x10, x9
         if (ArmCondition.NE) goto B6;
         CallIndirect(x8);
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        goto B6;
 
     B13:
         return;

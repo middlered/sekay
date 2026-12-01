@@ -10,7 +10,7 @@ class DescriptionCell
 
     private UniTask OnChangeSite()
     {
-        // Async MoveNext: 1296 bytes, 71 blocks, 30 conditional branches.
+        // Async MoveNext: 1252 bytes, 68 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ScreenManager.CloseDialogs x1
         // Async call: Sekai.ScreenManager.HideBackground x1
@@ -18,11 +18,11 @@ class DescriptionCell
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1332 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1288 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -37,7 +37,8 @@ class DescriptionCell
 
     B2:
         if (x20 == 0) goto B32;
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (x8 == 0) goto B32;
         if (x0 == 0) goto B32;
         UI.CustomTextMesh.SetText(/* … */);
@@ -49,14 +50,7 @@ class DescriptionCell
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B32;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B32;
-
-    B11:
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B32;
-        UnityEngine.GameObject.SetActive(/* … */);
-        _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B23;
+        if (x0 != 0) goto B38;
         goto B32;
 
     B14:
@@ -76,20 +70,14 @@ class DescriptionCell
         if (x0 == 0) goto B32;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B32;
-        UnityEngine.GameObject.SetActive(/* … */);
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B32;
-
-    B23:
-        UnityEngine.GameObject.SetActive(/* … */);
-        return;
+        goto B40;
 
     B24:
         if (x21 == 0) goto B32;
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B27:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -104,7 +92,18 @@ class DescriptionCell
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B32;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B11;
+        if (x0 == 0) goto B32;
+
+    B38:
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B32;
+
+    B40:
+        UnityEngine.GameObject.SetActive(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B32;
+        UnityEngine.GameObject.SetActive(/* … */);
+        return;
 
     B32:
         UnresolvedCall();

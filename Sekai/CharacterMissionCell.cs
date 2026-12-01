@@ -10,7 +10,7 @@ class CharacterMissionCell
 
     public void Setup(CharacterMissionCell.ViewData viewData, Action<CharacterMissionCell> OnClick)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -104,15 +104,16 @@ class CharacterMissionCell
 
     B35:
         PaletteUtility.GetColor(/* … */);
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B51;
         UnresolvedCall();
 
-    B37:
+    B51:
         WordingManager.Get(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 == 0) goto B41;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B41;
         // cmp w23, w22
         if (ArmCondition.LT) goto B41;
         PaletteUtility.GetColor(/* … */);

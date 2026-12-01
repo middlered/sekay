@@ -15,10 +15,10 @@ class UIPartsRecordThumbnail
 
     public void Setup(UserResource userResource, Action<AssetManager.BundleElement> onSuccess, Action<AssetManager.BundleElement> onError)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.Mysekai.UIPartsRecordThumbnail.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -73,7 +73,8 @@ class DeliveryPlaceObjectView
 
     private void OnPaused(PlayableDirector _)
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (x19 == 0) goto B5;
         _ = UnityEngine.Playables.PlayableDirector.duration;
         TailCall(UnityEngine.Playables.PlayableDirector.set_time);
@@ -88,7 +89,8 @@ class DeliveryPlaceObjectView
 
     private void OnStopped(PlayableDirector _)
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (x19 == 0) goto B5;
         _ = UnityEngine.Playables.PlayableDirector.duration;
         TailCall(UnityEngine.Playables.PlayableDirector.set_time);
@@ -103,18 +105,18 @@ class DeliveryPlaceObjectView
 
     public UniTask PlayAnimation()
     {
-        // Async MoveNext: 1164 bytes, 73 blocks, 30 conditional branches.
+        // Async MoveNext: 1140 bytes, 71 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Playables.PlayableDirector.Pause x1
         // Async call: UnityEngine.Playables.PlayableDirector.Play x1
-        // Generated implementations: 3, 1260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -124,16 +126,17 @@ class DeliveryPlaceObjectView
 
     public void ResetView()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Playables.PlayableDirector.Pause);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetAnimationStopTime()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (x19 == 0) goto B5;
         _ = UnityEngine.Playables.PlayableDirector.duration;
         TailCall(UnityEngine.Playables.PlayableDirector.set_time);

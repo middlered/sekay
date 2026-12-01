@@ -11,24 +11,25 @@ class VirtualLiveCameraRotater
 
     public void EndDrag(PointerEventData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B4:
+    B19:
         UnresolvedCall();
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (x20 == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -44,7 +45,7 @@ class VirtualLiveCameraRotater
         UnresolvedCall();
         // cmp w20, w22
         if (ArmCondition.NE) goto B16;
-        if (w8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B16:
         return;
@@ -55,26 +56,27 @@ class VirtualLiveCameraRotater
 
     public void OnDrag(PointerEventData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B29:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B4:
+    B30:
         UnresolvedCall();
-        if (w8 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
         if (x20 == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -90,7 +92,7 @@ class VirtualLiveCameraRotater
         UnresolvedCall();
         // cmp w21, w23
         if (ArmCondition.NE) goto B27;
-        if (w8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
         _ = UnityEngine.Screen.dpi;
         if (w8 != 0) goto B17;
         UnresolvedCall();
@@ -124,22 +126,21 @@ class VirtualLiveCameraRotater
 
     public void StartDrag(PointerEventData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         UnresolvedCall();
-        if (w8 == 0) goto B6;
-        return;
-
-    B6:
-        if (x19 == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if (x20 == 0) goto B8;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B5:
         return;
 
     B8:

@@ -81,21 +81,21 @@ class StorySelectCellGroupView
     B27:
         UnresolvedCall();
         if (x0 == 0) goto B35;
-        if (x9 == 0) goto B32;
+        if (x9 == 0) goto B110;
 
     B30:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B33;
         if (ArmCondition.NE) goto B30;
 
-    B32:
+    B110:
         UnresolvedCall();
-        goto B34;
+        goto B111;
 
     B33:
 
-    B34:
-        CallIndirect(x8);
+    B111:
+        CallIndirect(x9);
 
     B35:
         if (x21 != 0) goto B84;
@@ -289,49 +289,138 @@ class StorySelectCellGroupView
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if (x20 == 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B5:
+    B21:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
-        if (x0 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        UnresolvedCall();
+        if ((w22 & (1UL << 0)) != 0) goto B28;
+
+    B24:
+        if (x0 == 0) goto B16;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B16;
+        goto B30;
+
+    B27:
+        if (w22 == 0) goto B24;
+
+    B28:
+        if (x0 == 0) goto B16;
         WorldBloom.UI.StoryCellChapterHeaderView.Setup(/* … */);
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B16;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B20;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B14;
-        goto B20;
+        if (x0 == 0) goto B16;
 
-    B11:
-        if (x0 == 0) goto B20;
+    B30:
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B16;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B16;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B20;
-
-    B14:
-        _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        UnresolvedCall();
-        // cmp w8, #0
-        if (x21 == 0) goto B20;
-
-    B18:
-        UnityEngine.GameObject.SetActive(/* … */);
+        Story.UI.StorySelectCellGroupView.SetupMargin(/* … */);
         Story.UI.StorySelectCellGroupView.CreateCellViews(/* … */);
         return;
 
-    B19:
-        if (x21 != 0) goto B18;
+    B16:
+        UnresolvedCall();
+    }
+
+    private void SetupMargin(StorySelectCellGroupView.ViewData viewData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B36;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B9;
+        if (w8 != 0) goto B20;
+        if (x0 == 0) goto B36;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B36;
+        goto B12;
+
+    B9:
+        if (x0 == 0) goto B36;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B36;
+
+    B12:
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B36;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B36;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B15:
+        if (x0 == 0) goto B36;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B36;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B36;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B36;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B20:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B32;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+
+    B22:
+        if (w8 == 0) goto B34;
+
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+
+    B24:
+        UnresolvedCall();
+
+    B25:
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        CP.LogUtility.LogError(/* … */);
+        if (x0 == 0) goto B36;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B36;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B36;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B36;
+        UnityEngine.GameObject.SetActive(/* … */);
+        return;
+
+    B32:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+
+    B33:
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
+
+    B34:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        goto B25;
+
+    B36:
         UnresolvedCall();
     }
 

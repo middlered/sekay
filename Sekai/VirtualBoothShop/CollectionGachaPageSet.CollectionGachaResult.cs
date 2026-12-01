@@ -28,12 +28,12 @@ class CollectionGachaPageSet.CollectionGachaResult
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -66,21 +66,21 @@ class CollectionGachaPageSet.CollectionGachaResult
 
     B18:
         UnresolvedCall();
-        goto B22;
-        goto B22;
-        goto B22;
-        goto B22;
+        goto B27;
+        goto B27;
+        goto B27;
+        goto B27;
 
-    B22:
+    B27:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B25;
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B25:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

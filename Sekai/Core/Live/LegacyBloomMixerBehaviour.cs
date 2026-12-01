@@ -5,10 +5,10 @@ class LegacyBloomMixerBehaviour
 {
     public LegacyBloomMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.PostEffectMixerBehaviourBase<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericStructType>..ctor);
     }
 
@@ -19,16 +19,16 @@ class LegacyBloomMixerBehaviour
 
     B2:
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B11;
-        // cmp w20, #1
         if (ArmCondition.EQ) goto B17;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B11;
         if (w20 != 0) goto B23;
         if (x19 == 0) goto B30;
         if (x9 == 0) goto B10;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B28;
         if (ArmCondition.NE) goto B8;
 
     B10:
@@ -41,12 +41,12 @@ class LegacyBloomMixerBehaviour
 
     B14:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B24;
         if (ArmCondition.NE) goto B14;
 
     B16:
         UnresolvedCall();
-        goto B27;
+        goto B31;
 
     B17:
         if (x19 == 0) goto B30;
@@ -54,20 +54,20 @@ class LegacyBloomMixerBehaviour
 
     B20:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B28;
+        if (ArmCondition.EQ) goto B26;
         if (ArmCondition.NE) goto B20;
 
     B22:
         UnresolvedCall();
-        goto B29;
+        goto B27;
 
     B23:
         return;
 
     B24:
 
-    B25:
-        TailJumpIndirect(x3);
+    B31:
+        TailJumpIndirect(x2);
 
     B26:
 
@@ -76,8 +76,8 @@ class LegacyBloomMixerBehaviour
 
     B28:
 
-    B29:
-        TailJumpIndirect(x2);
+    B25:
+        TailJumpIndirect(x3);
 
     B30:
         UnresolvedCall();
@@ -85,7 +85,7 @@ class LegacyBloomMixerBehaviour
 
     protected override void OnSetupClip(TimelineClip[] clips)
     {
-        // Generated implementations: 3, 84 bytes total.
+        // Generated implementations: 3, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -179,9 +179,9 @@ class LegacyBloomMixerBehaviour
         // cmp w9, w21
         if (ArmCondition.LS) goto B40;
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B15;
-        // cmp w20, #1
         if (ArmCondition.EQ) goto B23;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B15;
         if (w20 != 0) goto B38;
         if (x8 == 0) goto B39;
         if (x0 == 0) goto B39;
@@ -197,7 +197,7 @@ class LegacyBloomMixerBehaviour
 
     B14:
         UnresolvedCall();
-        goto B34;
+        goto B45;
 
     B15:
         if (x8 == 0) goto B39;
@@ -208,7 +208,7 @@ class LegacyBloomMixerBehaviour
 
     B20:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B20;
 
     B22:
@@ -223,7 +223,7 @@ class LegacyBloomMixerBehaviour
 
     B28:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.EQ) goto B35;
         if (ArmCondition.NE) goto B28;
 
     B30:
@@ -235,12 +235,6 @@ class LegacyBloomMixerBehaviour
     B32:
         goto B36;
 
-    B33:
-
-    B34:
-        // cmp w20, #0
-        TailJumpIndirect(x3);
-
     B35:
 
     B36:
@@ -250,6 +244,11 @@ class LegacyBloomMixerBehaviour
 
     B38:
         return;
+
+    B33:
+
+    B45:
+        TailJumpIndirect(x3);
 
     B39:
         UnresolvedCall();

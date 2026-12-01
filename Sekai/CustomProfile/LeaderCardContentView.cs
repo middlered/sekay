@@ -10,10 +10,10 @@ class LeaderCardContentView
 
     public override void Release()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardSmallStill.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -37,10 +37,10 @@ class LeaderCardContentView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B12;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B9:
+    B15:
         CardUtility.IsDefaultImage(/* … */);
         if (x19 == 0) goto B12;
         UIPartsCardSmallStill.Setup(/* … */);
@@ -90,10 +90,10 @@ class LeaderCardContentView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B19;
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B16:
+    B23:
         CardUtility.IsDefaultImage(/* … */);
         if (x19 == 0) goto B19;
         UIPartsCardSmallStill.Setup(/* … */);

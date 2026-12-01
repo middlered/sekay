@@ -10,12 +10,12 @@ class InheritConfirmDialog
 
     public static string CreateInheritLimitMessage(string baseMessage, UserRestrictInfo restrictInfo, int inheritLimitRestCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         System.String.Concat(/* … */);
         InheritConfirmDialog.GetWarningAppendString(/* … */);
         TailCall(System.String.Concat);
@@ -37,7 +37,7 @@ class InheritConfirmDialog
         if (x20 == 0) goto B23;
         if (x8 == 0) goto B23;
         // cmp w8, #0x199
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B27;
         // cmp w8, #0x195
         if (ArmCondition.EQ) goto B13;
         // cmp w8, #0x194
@@ -50,16 +50,6 @@ class InheritConfirmDialog
         UnresolvedCall();
         goto B21;
 
-    B10:
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        WordingManager.Get(/* … */);
-        InheritConfirmDialog.ShowSubWindow(/* … */);
-        UnresolvedCall();
-        goto B20;
-
     B13:
         EventUtility.GetInheritLimitEndString(/* … */);
         UnresolvedCall();
@@ -71,13 +61,23 @@ class InheritConfirmDialog
     B16:
         if (w8 == 0) goto B24;
         UnresolvedCall();
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B19:
+    B26:
         WordingManager.GetFormat(/* … */);
         InheritConfirmDialog.ShowSubWindow(/* … */);
         WordingManager.Get(/* … */);
+        UnresolvedCall();
+        goto B20;
+
+    B27:
+        if (w8 != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        WordingManager.Get(/* … */);
+        InheritConfirmDialog.ShowSubWindow(/* … */);
         UnresolvedCall();
 
     B20:
@@ -118,24 +118,24 @@ class InheritConfirmDialog
         // cmp w8, #2
         if (ArmCondition.EQ) goto B9;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B14;
         if (w8 != 0) goto B11;
         UnresolvedCall();
         CallConstructor<PutUserPlatformInheritAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         goto B11;
 
-    B7:
+    B14:
         UnresolvedCall();
         CallConstructor<PostPlatformInheritAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -170,7 +170,8 @@ class InheritConfirmDialog
 
     B2:
         if (x20 == 0) goto B23;
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         // cmp w19, #1
         if (ArmCondition.LT) goto B16;
         // cmp w8, #0
@@ -337,24 +338,24 @@ class InheritConfirmDialog
         // cmp w8, #2
         if (ArmCondition.EQ) goto B6;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B22;
         if (w8 != 0) goto B9;
         TailCall(Sekai.InheritConfirmDialog.ExecutePlatformInherit);
 
-    B6:
-        TailCall(Sekai.Common2ButtonDialog.OnClickOK);
-
-    B7:
+    B22:
         UnresolvedCall();
         CallConstructor<PostUserInheritAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x22 == 0) goto B21;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
         TailCall(CP.API.APIUtility.SetErrorHandlingMessageChangeHandler);
+
+    B6:
+        TailCall(Sekai.Common2ButtonDialog.OnClickOK);
 
     B9:
         UnresolvedCall();
@@ -398,7 +399,7 @@ class InheritConfirmDialog
 
     private void OnFinishIPassInherit(APICore<EmptyRequest, PlatformInheritResponse> param)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -425,7 +426,7 @@ class InheritConfirmDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B15;
+        if (x20 == 0) goto B15;
         TailCall(AppLovinManager.InheritSuccessProgress);
 
     B8:
@@ -449,7 +450,7 @@ class InheritConfirmDialog
 
     private void OnFinishInheritPlatform(APICore<EmptyRequest, PlatformInheritResponse> param)
     {
-        // Generated implementations: 1, 84 bytes total.
+        // Generated implementations: 1, 88 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -465,7 +466,7 @@ class InheritConfirmDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x21 == 0) goto B8;
         TailCall(AppLovinManager.InheritSuccessProgress);
 
     B7:
@@ -562,11 +563,12 @@ class InheritConfirmDialog
 
     private void SetupInheritLimitText()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B12;
+    B14:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B13;
         CallIndirect(x9);
         UnresolvedCall();
@@ -635,24 +637,17 @@ class InheritConfirmDialog
 
     private void ShowInheritSuccessDialog(string bodyKey)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
-
-    B2:
-        WordingManager.Get(/* … */);
-        if (w8 != 0) goto B6;
-        goto B9;
-
-    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
-        if (w8 != 0) goto B2;
 
-    B5:
+    B12:
+        if (w8 != 0) goto B14;
         UnresolvedCall();
-        WordingManager.Get(/* … */);
-        if (w8 == 0) goto B9;
 
-    B6:
+    B14:
+        WordingManager.Get(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -684,14 +679,14 @@ class InheritConfirmDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x22 == 0) goto B7;
         TailCall(Sekai.ScreenManager.ShowSubWindowDialog<object>);
 
     B7:

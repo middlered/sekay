@@ -94,10 +94,10 @@ class VirtualLiveCameraManager
 
     public void OnUpdateRenderQualityStreaming(VLQuality quality)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Rendering.RenderCameraSettings.UpdateRenderQualityStreaming);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -133,10 +133,10 @@ class VirtualLiveCameraManager
 
     public void SetTarget(Transform target)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
         if (x19 == 0) goto B8;
         if (x9 == 0) goto B7;
@@ -175,10 +175,10 @@ class VirtualLiveCameraManager
         UnresolvedCall();
         if (x0 == 0) goto B19;
         Core.Rendering.RenderCameraSettings.UpdateRenderQualityStreaming(/* … */);
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B20:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Core.VirtualLive.GyroCamera>(/* … */);
@@ -188,9 +188,8 @@ class VirtualLiveCameraManager
         if (x20 == 0) goto B19;
         if (x0 == 0) goto B19;
         Core.VirtualLive.GyroCamera.Set(/* … */);
+        if (x2 == 0) goto B19;
         if (x0 == 0) goto B19;
-        Core.VirtualLive.GyroCamera.GetCameraType(/* … */);
-        if (x22 == 0) goto B19;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B19;
         UnresolvedCall();
@@ -240,27 +239,27 @@ class VirtualLiveCameraManager
         UnresolvedCall();
         if (x0 == 0) goto B39;
         VirtualLive.Graphics.VirtualLivePostEffect.Setup(/* … */);
-        if (w8 != 0) goto B41;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B41:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Core.VirtualLive.GyroCamera>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B39;
         if (x8 == 0) goto B39;
-        if (w8 == 0) goto B13;
-        if (x23 == 0) goto B14;
+        if (w8 == 0) goto B51;
+        if (x1 == 0) goto B14;
 
-    B11:
+    B50:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 != 0) goto B17;
         goto B31;
 
-    B13:
+    B51:
         UnresolvedCall();
-        if (x23 != 0) goto B11;
+        if (x1 != 0) goto B50;
 
     B14:
         if (w9 != 0) goto B16;
@@ -291,21 +290,19 @@ class VirtualLiveCameraManager
         if (x0 == 0) goto B39;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B31;
-        if (w8 != 0) goto B42;
+        if (w8 != 0) goto B52;
         UnresolvedCall();
 
-    B42:
-        if (x22 == 0) goto B39;
-        Core.VirtualLive.GyroCamera.InitVirtualMessageCamera(/* … */);
+    B52:
+        if (x23 == 0) goto B39;
 
     B31:
         if (x0 == 0) goto B39;
         UnresolvedCall();
         if (x0 == 0) goto B39;
         Core.VirtualLive.GyroCamera.Set(/* … */);
+        if (x2 == 0) goto B39;
         if (x0 == 0) goto B39;
-        Core.VirtualLive.GyroCamera.GetCameraType(/* … */);
-        if (x22 == 0) goto B39;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B39;
         UnresolvedCall();
@@ -367,10 +364,10 @@ class VirtualLiveCameraManager
 
     public void ShakeVertical(float amount, int count, float duration)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Core.VirtualLive.GyroCamera.ShakeVertical);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 

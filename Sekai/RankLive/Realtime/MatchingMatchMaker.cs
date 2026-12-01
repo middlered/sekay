@@ -5,15 +5,25 @@ class MatchingMatchMaker
 {
     public MatchingMatchMaker(IConnection<MatchingRoomStatusDefine.MessageId> roomHandler)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B14:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<RankLive.Room.RankMatchMatchingRoom>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        CallConstructor<CP.Realtime.Room>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
@@ -70,21 +80,21 @@ class MatchingMatchMaker
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B30;
 
-    B4:
+    B28:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
         goto B17;
 
-    B6:
+    B29:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B28;
 
-    B7:
+    B30:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B17;
@@ -144,21 +154,21 @@ class MatchingMatchMaker
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B35;
 
-    B4:
+    B33:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
         goto B8;
 
-    B6:
+    B34:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B33;
 
-    B7:
+    B35:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
@@ -179,7 +189,7 @@ class MatchingMatchMaker
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B30;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
-        if (x0 != 0) goto B31;
+        if (x0 != 0) goto B36;
 
     B16:
         goto B27;
@@ -187,7 +197,7 @@ class MatchingMatchMaker
     B17:
         if (x0 == 0) goto B16;
 
-    B31:
+    B36:
         _ = RankLive.Room.RankMatchMatchingRoom.OpponentPlayer;
         // cmp x0, #0
         if (x0 == 0) goto B26;
@@ -196,7 +206,7 @@ class MatchingMatchMaker
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         if ((w9 & (1UL << 0)) == 0) goto B28;
 
-    B21:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -216,7 +226,7 @@ class MatchingMatchMaker
     B26:
 
     B27:
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
 
     B28:
         UnresolvedCall();
@@ -303,21 +313,21 @@ class MatchingMatchMaker
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B26;
 
-    B4:
+    B24:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
         goto B17;
 
-    B6:
+    B25:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B24;
 
-    B7:
+    B26:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B17;
@@ -366,18 +376,18 @@ class MatchingMatchMaker
     B2:
         if (x20 == 0) goto B9;
         UnresolvedCall();
-        if (w22 == 0) goto B8;
+        // cmp w22, #1
+        if (ArmCondition.NE) goto B11;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
         CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B11;
         CallIndirect(x9);
 
-    B8:
-        // cmp w22, #0
+    B11:
         return Result();
 
     B9:
@@ -539,10 +549,10 @@ class MatchingMatchMaker
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -743,27 +753,20 @@ class MatchingMatchMaker
 
     B2:
         if (x20 == 0) goto B25;
-        // cmp w9, #4
-        if (ArmCondition.HI) goto B12;
-        TailJumpIndirect(x11);
-        // cmp x9, x8
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        return;
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B31;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B5;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B12;
         TailCall(Sekai.RankLive.Realtime.MatchingMatchMaker.LeaveFromRoom);
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B11;
 
-    B11:
-        TailCall(Sekai.RankLive.Realtime.MatchingMatchMaker.Disconnect);
+    B31:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B9;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B12;
+        TailCall(Sekai.RankLive.Realtime.MatchingMatchMaker.HandleHealthCheckRequest);
 
     B12:
         UnresolvedCall();
@@ -781,13 +784,33 @@ class MatchingMatchMaker
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B19:
+    B34:
         CP.LogUtility.LogError(/* … */);
         return;
-        TailCall(Sekai.RankLive.Realtime.MatchingMatchMaker.HandleHealthCheckRequest);
+
+    B5:
+        // cmp x9, x8
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+
+    B9:
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B36;
+
+    B36:
+        TailCall(Sekai.RankLive.Realtime.MatchingMatchMaker.Disconnect);
 
     B21:
         UnresolvedCall();
@@ -808,8 +831,9 @@ class MatchingMatchMaker
 
     private UniTask SendMatchingJoinRequest(MatchingJoinRequest request)
     {
-        // Async MoveNext: 1516 bytes, 85 blocks, 29 conditional branches.
+        // Async MoveNext: 1600 bytes, 89 blocks, 31 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
+        // Async call: CP.Realtime.Room..ctor x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
         // Async call: Sekai.MultiplayCore.Connect x1
@@ -817,14 +841,13 @@ class MatchingMatchMaker
         // Async call: Sekai.RankLive.Realtime.MatchingMatchMaker.InitializeMultiPlayCore x1
         // Async call: Sekai.RankLive.Realtime.MatchingMatchMaker.MatchingRequestCancelCheck x1
         // Async call: Sekai.RankLive.Realtime.MatchingMatchMaker.ReadyConnectionAsync x1
-        // Async call: Sekai.RankLive.Room.RankMatchMatchingRoom..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1760 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1844 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

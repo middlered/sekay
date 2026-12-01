@@ -98,10 +98,10 @@ class GachaMemberDetailDialog
         UnresolvedCall();
 
     B24:
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B26:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -148,15 +148,15 @@ class GachaMemberDetailDialog
 
     private UniTask Select()
     {
-        // Async MoveNext: 2092 bytes, 142 blocks, 65 conditional branches.
+        // Async MoveNext: 2056 bytes, 139 blocks, 62 conditional branches.
         // Async call: Sekai.GachaBonusDetailContent.OnSelect x1
         // Async call: Sekai.GachaMemberDetailContent.OnSelect x1
         // Async call: Sekai.GachaMemberDetailDialog.ResetScrollPosition x1
-        // Generated implementations: 2, 2104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2068 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -166,7 +166,7 @@ class GachaMemberDetailDialog
 
     public UniTask Setup(MasterGacha master)
     {
-        // Async MoveNext: 2044 bytes, 149 blocks, 61 conditional branches.
+        // Async MoveNext: 1964 bytes, 143 blocks, 55 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.Common1ButtonDialog.Open x1
         // Async call: Sekai.GachaMemberDetailDialog.ResetScrollPosition x1
@@ -176,10 +176,10 @@ class GachaMemberDetailDialog
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: UnityEngine.Component.get_gameObject x4
         // Async call: UnityEngine.GameObject.SetActive x4
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -190,7 +190,7 @@ class GachaMemberDetailDialog
 
     public UniTask Setup(MasterGachaDetail detail)
     {
-        // Async MoveNext: 2004 bytes, 142 blocks, 59 conditional branches.
+        // Async MoveNext: 1924 bytes, 136 blocks, 53 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.Common1ButtonDialog.Open x1
@@ -204,10 +204,10 @@ class GachaMemberDetailDialog
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

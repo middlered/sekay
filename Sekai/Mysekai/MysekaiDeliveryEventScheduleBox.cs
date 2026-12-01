@@ -20,19 +20,19 @@ class MysekaiDeliveryEventScheduleBox
 
     private void SetDeliveryLimit(string limitDate)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetHarvestLimit(string limitDate)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

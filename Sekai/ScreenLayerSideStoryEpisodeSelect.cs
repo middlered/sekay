@@ -57,23 +57,21 @@ class ScreenLayerSideStoryEpisodeSelect
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArgBase)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B5;
+    B22:
+        if (x1 == 0) goto B5;
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B24;
 
     B5:
         if (w8 == 0) goto B7;
-
-    B6:
         TailCall(Sekai.ScreenLayer.OnBoot);
 
     B7:
@@ -97,10 +95,6 @@ class ScreenLayerSideStoryEpisodeSelect
         CP.LogUtility.LogError(/* … */);
         TailCall(Sekai.DialogUtility.ShowToTitleDialog);
 
-    B15:
-        UnresolvedCall();
-        goto B6;
-
     B16:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B9;
@@ -113,6 +107,10 @@ class ScreenLayerSideStoryEpisodeSelect
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B11;
         goto B12;
+
+    B24:
+        UnresolvedCall();
+        TailCall(Sekai.ScreenLayer.OnBoot);
     }
 
     private void OnClickFilterButton()
@@ -124,14 +122,14 @@ class ScreenLayerSideStoryEpisodeSelect
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x21 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B8;
@@ -177,7 +175,7 @@ class ScreenLayerSideStoryEpisodeSelect
 
     private void OnFinishedSideStory()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         ScreenLayerSideStoryEpisodeSelect.FadeInScreen(/* … */);
         if (w8 == 0) goto B5;
 
@@ -186,7 +184,7 @@ class ScreenLayerSideStoryEpisodeSelect
         if (x0 != 0) goto B6;
         goto B8;
 
-    B4:
+    B11:
         UnresolvedCall();
         ScreenLayerSideStoryEpisodeSelect.FadeInScreen(/* … */);
         if (w8 != 0) goto B2;

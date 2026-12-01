@@ -47,10 +47,10 @@ class VirtualShopItemCell
         _ = UnityEngine.RectTransform.sizeDelta;
         if (x20 == 0) goto B18;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B14:
+    B20:
         TailCall(UnityEngine.RectTransform.set_anchoredPosition);
 
     B15:
@@ -115,10 +115,10 @@ class VirtualShopItemCell
         if (x0 == 0) goto B133;
         MasterDataManager.GetMasterResourceBox(/* … */);
         if (x0 == 0) goto B133;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B136;
         UnresolvedCall();
 
-    B8:
+    B136:
         AssetBundleNames.GetVirtualLiveBoothShopThumbnailName(/* … */);
         System.String.op_Equality(/* … */);
         if (w8 == 0) goto B13;
@@ -162,7 +162,7 @@ class VirtualShopItemCell
     B22:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B26;
-        goto B31;
+        goto B140;
 
     B24:
         if (w8 != 0) goto B22;
@@ -170,39 +170,40 @@ class VirtualShopItemCell
     B25:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B31;
+        if (w0 == 0) goto B140;
 
     B26:
         if (x0 == 0) goto B133;
         _ = UnityEngine.RectTransform.sizeDelta;
         if (x23 == 0) goto B133;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (w8 != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B139;
         UnresolvedCall();
 
-    B30:
+    B139:
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
 
-    B31:
-        if (x8 == 0) goto B133;
-        if ((w8 & (1UL << 0)) != 0) goto B34;
+    B140:
+        if (x23 == 0) goto B133;
+        if ((w8 & (1UL << 0)) != 0) goto B142;
         UnresolvedCall();
 
-    B34:
+    B142:
         UnresolvedCall();
-        if (w8 == 0) goto B69;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B149;
         if (x8 == 0) goto B133;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 != 0) goto B38;
+        if (w9 != 0) goto B145;
         UnresolvedCall();
 
-    B38:
+    B145:
         TimeUtility.TimestampToDateTime(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B40;
+        if (w8 != 0) goto B146;
         UnresolvedCall();
 
-    B40:
+    B146:
         _ = System.DateTime.Month;
         System.Int32.ToString(/* … */);
         if (x23 == 0) goto B133;
@@ -245,98 +246,84 @@ class VirtualShopItemCell
         if (x23 == 0) goto B133;
         UI.CustomTextMesh.SetWordingText(/* … */);
         if (x0 == 0) goto B133;
+        goto B151;
+
+    B149:
+        if (x0 == 0) goto B133;
+
+    B151:
         UI.CustomTextMesh.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B56;
-
-    B55:
-        UnresolvedCall();
-
-    B56:
+        _ = VirtualShop.VirtualShopItemCell.ViewData.IsCostPaidJewel;
+        if (w8 == 0) goto B156;
+        if (x0 == 0) goto B133;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B133;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x23 == 0) goto B133;
-        if ((w8 & (1UL << 0)) != 0) goto B59;
+        if ((w8 & (1UL << 0)) != 0) goto B154;
         UnresolvedCall();
 
-    B59:
+    B154:
         UnresolvedCall();
-        if (w8 == 0) goto B72;
-        if (x0 == 0) goto B133;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B133;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B133;
-        if ((w8 & (1UL << 0)) != 0) goto B65;
-        UnresolvedCall();
-
-    B65:
-        UnresolvedCall();
-        if (w8 == 0) goto B85;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B170;
         if (x8 == 0) goto B133;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        System.Int32.ToString(/* … */);
-        if (x23 != 0) goto B84;
-        goto B133;
+        goto B168;
 
-    B69:
-        if (x0 == 0) goto B133;
-        UI.CustomTextMesh.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B55;
-        goto B56;
-
-    B72:
+    B156:
         if (x0 == 0) goto B133;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B133;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x26 == 0) goto B133;
-        if ((w8 & (1UL << 0)) != 0) goto B77;
+        if (x25 == 0) goto B133;
+        if ((w8 & (1UL << 0)) != 0) goto B161;
         UnresolvedCall();
 
-    B77:
+    B161:
         UnresolvedCall();
-        if (w8 == 0) goto B80;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B164;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         System.Int32.ToString(/* … */);
         if (x23 == 0) goto B133;
         UI.CustomTextMesh.SetText(/* … */);
 
-    B80:
-        if ((w8 & (1UL << 0)) != 0) goto B82;
+    B164:
+        if ((w8 & (1UL << 0)) != 0) goto B166;
         UnresolvedCall();
 
-    B82:
+    B166:
         UnresolvedCall();
-        if (w8 == 0) goto B85;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B170;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+
+    B168:
         System.Int32.ToString(/* … */);
         if (x23 == 0) goto B133;
-
-    B84:
         UI.CustomTextMesh.SetText(/* … */);
 
-    B85:
-        if (x8 == 0) goto B133;
-        if ((w8 & (1UL << 0)) != 0) goto B88;
+    B170:
+        if (x23 == 0) goto B133;
+        if ((w8 & (1UL << 0)) != 0) goto B173;
         UnresolvedCall();
 
-    B88:
+    B173:
         UnresolvedCall();
-        if (w8 == 0) goto B98;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B69;
         if (x8 == 0) goto B133;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x8 == 0) goto B133;
         // cmp w24, #1
         if (ArmCondition.LT) goto B102;
-        if (x22 == 0) goto B133;
-        if ((w8 & (1UL << 0)) != 0) goto B95;
-        UnresolvedCall();
-
-    B95:
-        if (x8 == 0) goto B133;
-        System.String.op_Equality(/* … */);
+        if (x0 == 0) goto B133;
+        _ = VirtualShop.VirtualShopItemCell.ViewData.IsSoldOut;
         if (x0 != 0) goto B103;
         goto B133;
 
-    B98:
+    B69:
         if (x0 == 0) goto B133;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B133;
@@ -375,7 +362,7 @@ class VirtualShopItemCell
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         if (x8 == 0) goto B133;
-        if (w28 == 0) goto B120;
+        if (w20 == 0) goto B120;
         if (x8 == 0) goto B133;
         VirtualShopUtility.GetItemName(/* … */);
         CP.Extensions.StringExtensions.ChangeNonBreakingSpace(/* … */);
@@ -438,10 +425,10 @@ class VirtualShopItemCell
 
     public bool get_IsSoldOut()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -457,10 +444,10 @@ class VirtualShopItemCell
 
     public void set_IsSoldOut(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

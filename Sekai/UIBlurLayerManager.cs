@@ -72,7 +72,9 @@ class UIBlurLayerManager
 
     B2:
         if (x20 != 0) goto B6;
-        goto B9;
+
+    B11:
+        return;
 
     B4:
         UnresolvedCall();
@@ -80,53 +82,51 @@ class UIBlurLayerManager
 
     B5:
         UnresolvedCall();
-        if (x20 == 0) goto B9;
+        if (x20 == 0) goto B11;
 
     B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B8:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
-
-    B9:
         return;
     }
 
     private void EndBlurCapture(SekaiUIBlurParameter blur)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetCanvas(Canvas canvas)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Extensions.ComponentExtensions.CopyFrom<object>);
     }
 
     private UniTaskVoid StartBlurCaptureAsync(SekaiUIBlurParameter blur, CancellationToken cts)
     {
-        // Async MoveNext: 992 bytes, 64 blocks, 26 conditional branches.
+        // Async MoveNext: 960 bytes, 62 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitForEndOfFrame x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 2, 1004 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -170,10 +170,10 @@ class UIBlurLayerManager
 
     public bool get_IsEnabledBlurImage()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

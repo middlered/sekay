@@ -58,6 +58,9 @@ class BoostStaminaRecoveryMethodItemContent
         if (ArmCondition.LT) goto B22;
         goto B13;
 
+    B24:
+        UnresolvedCall();
+
     B12:
         // cmp w28, w8
         if (ArmCondition.GE) goto B22;
@@ -79,20 +82,18 @@ class BoostStaminaRecoveryMethodItemContent
         CallConstructor<UserResource>(/* … */);
         if (x21 == 0) goto B23;
         UnresolvedCall();
-        if (x0 == 0) goto B23;
-        UnresolvedCall();
-        goto B12;
-
-    B22:
-        return;
+        if (x0 != 0) goto B24;
 
     B23:
         UnresolvedCall();
+
+    B22:
+        return;
     }
 
     private int GetSelectedItemValue()
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -188,11 +189,11 @@ class BoostStaminaRecoveryMethodItemContent
 
     B12:
         UnresolvedCall();
-        goto B14;
+        goto B66;
 
     B13:
 
-    B14:
+    B66:
         CallIndirect(x8);
 
     B15:
@@ -293,23 +294,23 @@ class BoostStaminaRecoveryMethodItemContent
 
     B54:
         UnresolvedCall();
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
 
-    B61:
+    B67:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B65;
+        if (ArmCondition.NE) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B34;
         goto B41;
 
-    B65:
+    B69:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -317,7 +318,7 @@ class BoostStaminaRecoveryMethodItemContent
 
     private int OnGetItemSelectNumMax(LiveBoostRecoverListCell.ViewData data)
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 76 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -341,7 +342,7 @@ class BoostStaminaRecoveryMethodItemContent
 
     B5:
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 != 0) goto B11;
+        if (x8 != 0) goto B18;
         goto B17;
 
     B7:
@@ -359,8 +360,8 @@ class BoostStaminaRecoveryMethodItemContent
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B17;
 
-    B11:
-        if (w8 == 0) goto B15;
+    B18:
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         if (w8 == 0) goto B16;
 
     B13:
@@ -372,7 +373,7 @@ class BoostStaminaRecoveryMethodItemContent
         // cmp w9, w8
         return Result();
 
-    B15:
+    B20:
         UnresolvedCall();
         if (w8 != 0) goto B13;
 
@@ -386,7 +387,7 @@ class BoostStaminaRecoveryMethodItemContent
 
     public void Setup()
     {
-        // Generated implementations: 2, 436 bytes total.
+        // Generated implementations: 2, 432 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -409,26 +410,14 @@ class BoostStaminaRecoveryMethodItemContent
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
         MasterDataManager.GetMasterMysekaiStaminas(/* … */);
-        if (w8 == 0) goto B9;
-        if (x22 != 0) goto B13;
-        goto B10;
+        if (w9 == 0) goto B31;
+        if (x1 == 0) goto B32;
 
-    B9:
-        UnresolvedCall();
-        if (x22 != 0) goto B13;
-
-    B10:
-        if (w9 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B13:
+    B30:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B15;
+
+    B14:
 
     B15:
         System.Int32.ToString(/* … */);
@@ -458,6 +447,22 @@ class BoostStaminaRecoveryMethodItemContent
         if (x19 == 0) goto B27;
         UnityEngine.Behaviour.set_enabled(/* … */);
         return;
+
+    B31:
+        UnresolvedCall();
+        if (x1 != 0) goto B30;
+
+    B32:
+        if (w10 != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B14;
+        goto B15;
 
     B27:
         UnresolvedCall();

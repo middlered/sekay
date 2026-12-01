@@ -11,14 +11,14 @@ class FadeCharacterMixerBehaviour
     public void Initialize(FadeCharacterTrack track)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         if (x0 == 0) goto B10;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);

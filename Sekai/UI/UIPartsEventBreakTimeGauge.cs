@@ -10,37 +10,38 @@ class UIPartsEventBreakTimeGauge
 
     private void CacheInitialPosition()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B19;
+        // cmp x9, x8
+        if (w8 == 0) goto B20;
 
-    B3:
+    B17:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B8;
+
+    B18:
         return;
 
-    B4:
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B10;
-        // cmp x9, x8
-        if (w8 != 0) goto B7;
+    B19:
+        if (w8 != 0) goto B17;
 
-    B6:
+    B20:
         UnresolvedCall();
-
-    B7:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B3;
-        if (x20 == 0) goto B12;
+        if (w0 == 0) goto B18;
+
+    B8:
+        if (x20 == 0) goto B6;
         _ = UnityEngine.RectTransform.anchoredPosition;
         return;
 
-    B10:
-        if (w8 != 0) goto B7;
-        goto B6;
-
-    B12:
+    B6:
         UnresolvedCall();
     }
 
@@ -114,12 +115,14 @@ class UIPartsEventBreakTimeGauge
 
     private void OnClickGauge()
     {
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B7;
         CallIndirect(x9);
-        if (x1 == 0) goto B3;
+        if (x1 == 0) goto B6;
         UI.UIPartsEventBreakTimeGauge.UpdateBalloonMassage(/* … */);
 
-    B3:
+    B6:
+
+    B7:
         return;
     }
 
@@ -219,20 +222,20 @@ class UIPartsEventBreakTimeGauge
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B11;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B4:
-        if (w22 == 0) goto B7;
+    B11:
+        if (w22 == 0) goto B13;
         if (x20 == 0) goto B9;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         DG.Tweening.ShortcutExtensions46.DOAnchorPosY(/* … */);
-        goto B8;
+        goto B14;
 
-    B7:
+    B13:
         DG.Tweening.ShortcutExtensions46.DOAnchorPosY(/* … */);
 
-    B8:
+    B14:
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         TailCall(Unresolved);
 
@@ -242,11 +245,11 @@ class UIPartsEventBreakTimeGauge
 
     private void SetPositionWithoutAnimation(RectTransform rectTransform, bool isActive)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         // cmp w2, #0
         TailCall(UnityEngine.RectTransform.set_anchoredPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -274,7 +277,8 @@ class UIPartsEventBreakTimeGauge
         // fcmp s0, s1
         UI.UIPartsEventBreakTimeGauge.ChangeGaugeColor(/* … */);
         UI.UIPartsEventBreakTimeGauge.UpdateBreakRatioText(/* … */);
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         UI.UIPartsEventBreakTimeGauge.SetActive(/* … */);
         goto B19;
 
@@ -339,10 +343,10 @@ class UIPartsEventBreakTimeGauge
 
     B2:
         if (x20 == 0) goto B15;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B5:
+    B19:
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -366,7 +370,22 @@ class UIPartsEventBreakTimeGauge
     B13:
         WordingManager.GetFormat(/* … */);
         if (x19 == 0) goto B15;
-        UI.UIPartsCommonBalloon.Setup(/* … */);
+        if (x0 == 0) goto B15;
+        UI.CustomTextMesh.SetText(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
+        CallIndirect(x9);
+
+    B23:
+        UI.UIPartsCommonBalloon.SetCanvas(/* … */);
+        if (x0 == 0) goto B15;
+        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
+        if (x0 == 0) goto B26;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B26:
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        UnresolvedCall();
         return;
 
     B15:
@@ -382,7 +401,7 @@ class UIPartsEventBreakTimeGauge
 
     private void UpdateBreakRatioText(EventBreakTimeViewData viewData)
     {
-        // Generated implementations: 2, 364 bytes total.
+        // Generated implementations: 2, 368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -398,7 +417,8 @@ class UIPartsEventBreakTimeGauge
         if (x20 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         goto B7;
 
@@ -423,13 +443,14 @@ class UIPartsEventBreakTimeGauge
     public void UpdateView(EventBreakTimeViewData viewData)
     {
         UI.UIPartsEventBreakTimeGauge.UpdateBreakRatioText(/* … */);
+        if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        _ = UI.UIPartsCommonBalloon.IsHide;
-        if ((w0 & (1UL << 0)) == 0) goto B3;
-        return;
-
-    B3:
+        _ = UnityEngine.CanvasGroup.blocksRaycasts;
+        if (w0 == 0) goto B2;
         TailCall(Sekai.UI.UIPartsEventBreakTimeGauge.UpdateBalloonMassage);
+
+    B2:
+        return;
 
     B4:
         UnresolvedCall();

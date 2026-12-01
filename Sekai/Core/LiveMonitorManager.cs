@@ -5,10 +5,10 @@ class LiveMonitorManager
 {
     public LiveMonitorManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Rendering.Utility.System.SingletonMonoBehaviour<object>..ctor);
     }
 
@@ -100,8 +100,11 @@ class LiveMonitorManager
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B10;
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+
+    B12:
+        UnresolvedCall();
 
     B5:
         if (w8 != 0) goto B7;
@@ -112,12 +115,9 @@ class LiveMonitorManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
 
-    B8:
+    B13:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
-
-    B9:
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         goto B5;
 
     B10:
@@ -127,10 +127,10 @@ class LiveMonitorManager
     public bool IsRequestSubCameraRendering()
     {
         if ((w8 & (1UL << 0)) == 0) goto B21;
-        if (w8 == 0) goto B22;
+        if (w8 == 0) goto B41;
 
-    B2:
-        if (w8 == 0) goto B23;
+    B39:
+        if ((w8 & (1UL << 0)) == 0) goto B23;
 
     B3:
         if (w8 == 0) goto B24;
@@ -144,12 +144,12 @@ class LiveMonitorManager
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -185,11 +185,11 @@ class LiveMonitorManager
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B39;
 
-    B22:
+    B41:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B23:
         UnresolvedCall();
@@ -210,24 +210,24 @@ class LiveMonitorManager
         UnresolvedCall();
 
     B28:
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
 
-    B35:
+    B42:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
 
-    B38:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -286,7 +286,7 @@ class LiveMonitorManager
 
     private void LateUpdate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -294,10 +294,11 @@ class LiveMonitorManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B21;
-        if (w8 == 0) goto B23;
-        if (w8 == 0) goto B24;
+    B36:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
+        if (w8 == 0) goto B39;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
 
     B5:
         if (w8 == 0) goto B25;
@@ -311,12 +312,12 @@ class LiveMonitorManager
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -347,9 +348,9 @@ class LiveMonitorManager
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         return;
 
-    B23:
+    B39:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B24:
         UnresolvedCall();
@@ -388,10 +389,10 @@ class LiveMonitorManager
     public void Refresh()
     {
         if ((w8 & (1UL << 0)) == 0) goto B19;
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B35;
 
-    B2:
-        if (w8 == 0) goto B21;
+    B33:
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
     B3:
         if (w8 == 0) goto B22;
@@ -405,12 +406,12 @@ class LiveMonitorManager
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -442,11 +443,11 @@ class LiveMonitorManager
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B33;
 
-    B20:
+    B35:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B21:
         UnresolvedCall();

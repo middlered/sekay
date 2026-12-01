@@ -18,13 +18,13 @@ class CustomProfileSelectStampSubWindow
     private void ButtonViewUpdate()
     {
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B4;
-        if (w8 != 0) goto B10;
+        if (ArmCondition.EQ) goto B18;
+        if (w8 != 0) goto B19;
         if (x0 == 0) goto B15;
         UIPartsFilterButton.Show(/* … */);
         goto B6;
 
-    B4:
+    B18:
         if (x0 == 0) goto B15;
         UIPartsFilterButton.Hide(/* … */);
 
@@ -36,7 +36,7 @@ class CustomProfileSelectStampSubWindow
         if (x0 == 0) goto B15;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B10:
+    B19:
         if (x0 == 0) goto B15;
         UIPartsFilterButton.Hide(/* … */);
         if (x0 == 0) goto B15;
@@ -85,14 +85,14 @@ class CustomProfileSelectStampSubWindow
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B7;
@@ -177,7 +177,7 @@ class CustomProfileSelectStampSubWindow
     private void OnTabSelectIndexChanged(int index)
     {
         CustomProfile.CustomProfileSelectStampSubWindow.SortAllStamps(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -192,7 +192,7 @@ class CustomProfileSelectStampSubWindow
     private void OnToggleChange(int page, bool resetScroll)
     {
         CustomProfile.CustomProfileSelectStampSubWindow.SortAllStamps(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -207,7 +207,7 @@ class CustomProfileSelectStampSubWindow
 
     private void OnUpdateItem(int dataIndex, int itemIndex, GameObject instance)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -305,20 +305,20 @@ class CustomProfileSelectStampSubWindow
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         UserDataManager.GetStamps(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B9:
-        if (x21 != 0) goto B13;
-        if (w9 != 0) goto B12;
+    B19:
+        if (x1 != 0) goto B22;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B12:
+    B21:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B22:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -439,7 +439,7 @@ class CustomProfileSelectStampSubWindow
     private void SortAllStamps()
     {
         // Generated implementations: 1, 132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -449,32 +449,48 @@ class CustomProfileSelectStampSubWindow
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B31;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B12;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B14;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B6;
+        if (x0 == 0) goto B26;
+        goto B36;
+
+    B31:
+        if (w8 == 0) goto B38;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        if (x0 == 0) goto B26;
+        StampListDataService.CollectUserTextStamps(/* … */);
+        if (w8 != 0) goto B19;
+        goto B18;
+
+    B12:
+        if (x0 == 0) goto B26;
+        goto B36;
+
+    B14:
+        if (x0 == 0) goto B26;
+
+    B36:
+        StampListDataService.CollectValidUserFavoriteStamps(/* … */);
+        if (w8 != 0) goto B19;
+        goto B18;
+
+    B38:
         if (x0 == 0) goto B26;
         StampListDataService.CollectUserCharacterStamps(/* … */);
-        goto B17;
+        if (w8 != 0) goto B19;
+        goto B18;
 
     B6:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B19;
-        goto B18;
-        if (x0 == 0) goto B26;
-        StampListDataService.CollectUserTextStamps(/* … */);
-        goto B17;
-        if (x0 == 0) goto B26;
-        goto B16;
-        if (x0 == 0) goto B26;
-        goto B16;
-        if (x0 == 0) goto B26;
-
-    B16:
-        StampListDataService.CollectValidUserFavoriteStamps(/* … */);
-
-    B17:
         if (w8 != 0) goto B19;
 
     B18:
@@ -652,16 +668,16 @@ class CustomProfileSelectStampSubWindow
 
     private bool get__isFiltering()
     {
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B8;
         // cmp w8, #0x1a
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         // cmp w8, #0
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

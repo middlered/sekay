@@ -23,15 +23,15 @@ class ScreenLayerMysekaiInventory
 
     private UniTask ExecuteHarvestLogData()
     {
-        // Async MoveNext: 1032 bytes, 65 blocks, 29 conditional branches.
+        // Async MoveNext: 996 bytes, 62 blocks, 26 conditional branches.
         // Async call: Sekai.Mysekai.HarvestUserDataManager.WaitHarvestSync x1
         // Async call: Sekai.Mysekai.HarvestUserDataManager.get_Instance x2
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
-        // Generated implementations: 2, 1044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1008 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -41,29 +41,15 @@ class ScreenLayerMysekaiInventory
 
     private Color GetDenomTextColor(int have, int limit)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
         // cmp w20, w19
-        if (ArmCondition.GE) goto B6;
-
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        goto B9;
-
-    B5:
-        UnresolvedCall();
-        // cmp w20, w19
-        if (ArmCondition.LT) goto B2;
-
-    B6:
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-
-    B9:
         return Result();
     }
 
@@ -85,10 +71,10 @@ class ScreenLayerMysekaiInventory
 
     B5:
         // cmp x9, x8
-        goto B9;
+        goto B16;
 
     B6:
-        goto B9;
+        goto B16;
 
     B7:
         // cmp x10, x8
@@ -97,19 +83,19 @@ class ScreenLayerMysekaiInventory
 
     B8:
 
-    B9:
+    B16:
         UnresolvedCall();
         Mysekai.MysekaiFixtureFilteredData.LoadFromStorage(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         Mysekai.EventDispatcher.Register(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B12:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -245,7 +231,7 @@ class ScreenLayerMysekaiInventory
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         Mysekai.EventDispatcher.Remove(/* … */);
         if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.ContentList.InventoryContentListSelector.Dispose);
@@ -293,9 +279,9 @@ class ScreenLayerMysekaiInventory
         if (x22 == 0) goto B16;
         // cmp w10, w8
         if (ArmCondition.LO) goto B110;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B110;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B110;
         // cmp x8, x1
         if (ArmCondition.NE) goto B110;
@@ -317,7 +303,7 @@ class ScreenLayerMysekaiInventory
     B14:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B23;
+        if (x0 != 0) goto B115;
         goto B106;
 
     B16:
@@ -341,17 +327,17 @@ class ScreenLayerMysekaiInventory
         CallIndirect(x8);
         if (x0 == 0) goto B106;
 
-    B23:
-        if (x9 == 0) goto B27;
+    B115:
+        if (x9 == 0) goto B116;
 
     B25:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B36;
+        if (ArmCondition.EQ) goto B117;
         if (ArmCondition.NE) goto B25;
 
-    B27:
+    B116:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w0, #0
         if (ArmCondition.LE) goto B37;
 
@@ -368,11 +354,11 @@ class ScreenLayerMysekaiInventory
     B34:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B59;
+        if (x0 != 0) goto B120;
         goto B106;
 
-    B36:
-        CallIndirect(x8);
+    B117:
+        CallIndirect(x9);
         // cmp w0, #0
         if (ArmCondition.GT) goto B28;
 
@@ -404,10 +390,10 @@ class ScreenLayerMysekaiInventory
         UnresolvedCall();
 
     B47:
-        if (w8 != 0) goto B49;
+        if (w8 != 0) goto B119;
         UnresolvedCall();
 
-    B49:
+    B119:
         CP.LogUtility.LogError(/* … */);
         goto B109;
 
@@ -440,25 +426,25 @@ class ScreenLayerMysekaiInventory
         CallIndirect(x8);
         if (x0 == 0) goto B106;
 
-    B59:
-        if (x9 == 0) goto B63;
+    B120:
+        if (x9 == 0) goto B121;
 
     B61:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B65;
+        if (ArmCondition.EQ) goto B122;
         if (ArmCondition.NE) goto B61;
 
-    B63:
+    B121:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w0, #1
         if (ArmCondition.NE) goto B66;
 
     B64:
         goto B94;
 
-    B65:
-        CallIndirect(x8);
+    B122:
+        CallIndirect(x9);
         // cmp w0, #1
         if (ArmCondition.EQ) goto B64;
 
@@ -473,30 +459,30 @@ class ScreenLayerMysekaiInventory
     B70:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B73;
+        if (x0 != 0) goto B123;
         goto B106;
 
     B72:
         CallIndirect(x8);
         if (x0 == 0) goto B106;
 
-    B73:
-        if (x9 == 0) goto B77;
+    B123:
+        if (x9 == 0) goto B124;
 
     B75:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B79;
+        if (ArmCondition.EQ) goto B125;
         if (ArmCondition.NE) goto B75;
 
-    B77:
+    B124:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w23, w0
         if (ArmCondition.GE) goto B80;
         goto B95;
 
-    B79:
-        CallIndirect(x8);
+    B125:
+        CallIndirect(x9);
         // cmp w23, w0
         if (ArmCondition.LT) goto B95;
 
@@ -517,21 +503,21 @@ class ScreenLayerMysekaiInventory
     B86:
         CallIndirect(x8);
         if (x0 == 0) goto B106;
-        if (x9 == 0) goto B91;
+        if (x9 == 0) goto B127;
 
     B89:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B92;
         if (ArmCondition.NE) goto B89;
 
-    B91:
+    B127:
         UnresolvedCall();
-        goto B93;
+        goto B128;
 
     B92:
 
-    B93:
-        CallIndirect(x8);
+    B128:
+        CallIndirect(x9);
 
     B94:
 
@@ -548,29 +534,29 @@ class ScreenLayerMysekaiInventory
         CallIndirect(x8);
         if (x0 == 0) goto B106;
 
-    B100:
-        if (x9 == 0) goto B104;
+    B23:
+        if (x9 == 0) goto B129;
 
     B102:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B107;
         if (ArmCondition.NE) goto B102;
 
-    B104:
+    B129:
         UnresolvedCall();
-        goto B108;
+        goto B130;
 
     B105:
         CallIndirect(x8);
-        if (x0 != 0) goto B100;
+        if (x0 != 0) goto B23;
 
     B106:
         UnresolvedCall();
 
     B107:
 
-    B108:
-        CallIndirect(x8);
+    B130:
+        CallIndirect(x9);
 
     B109:
         return Result();
@@ -786,7 +772,7 @@ class ScreenLayerMysekaiInventory
         // cmp w11, w10
         if (ArmCondition.LO) goto B6;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B55;
 
     B6:
         if (x0 == 0) goto B52;
@@ -795,36 +781,36 @@ class ScreenLayerMysekaiInventory
         // cmp w11, w10
         if (ArmCondition.LO) goto B10;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B11;
 
     B10:
         return;
 
-    B11:
+    B55:
         if (x22 == 0) goto B52;
-        if (x9 == 0) goto B16;
+        if (x9 == 0) goto B60;
 
-    B14:
+    B58:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B25;
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B58;
 
-    B16:
+    B60:
         UnresolvedCall();
         CallIndirect(x8);
         if (w0 != 0) goto B26;
         goto B10;
 
-    B18:
-        if (x23 == 0) goto B52;
-        if (x9 == 0) goto B23;
+    B11:
+        if (x22 == 0) goto B52;
+        if (x9 == 0) goto B62;
 
-    B21:
+    B14:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B28;
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.EQ) goto B63;
+        if (ArmCondition.NE) goto B14;
 
-    B23:
+    B62:
         UnresolvedCall();
         CallIndirect(x8);
         if (w0 != 0) goto B29;
@@ -840,7 +826,7 @@ class ScreenLayerMysekaiInventory
         Mysekai.ScreenLayerMysekaiInventory.SelectContent(/* … */);
         return;
 
-    B28:
+    B63:
         CallIndirect(x8);
         if (w0 == 0) goto B10;
 
@@ -925,7 +911,7 @@ class ScreenLayerMysekaiInventory
 
     private void SelectContent(ContentListBase contentListBase, object obj, int selectIndex)
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 268 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
@@ -965,7 +951,7 @@ class ScreenLayerMysekaiInventory
         _ = Mysekai.ContentList.ContentListSelector.SelectList;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x23 == 0) goto B21;
         CallIndirect(x9);
         if (x20 == 0) goto B21;
         // cmp w8, #6
@@ -1005,9 +991,9 @@ class ScreenLayerMysekaiInventory
         Mysekai.ContentList.InventoryContentListSelector.GetCellDataList(/* … */);
         if (x0 == 0) goto B19;
         // cmp w10, w9
-        if (ArmCondition.LO) goto B20;
+        if (ArmCondition.LO) goto B23;
         // cmp x8, x1
-        if (ArmCondition.NE) goto B20;
+        if (ArmCondition.NE) goto B23;
         if (w8 == 0) goto B16;
         if ((w1 & (1UL << 31)) != 0) goto B16;
         // cmp w1, w8
@@ -1021,7 +1007,6 @@ class ScreenLayerMysekaiInventory
         // cmp w8, #0
         // ccmp w9, #2, #4, gt
         if (x0 == 0) goto B19;
-        // cmp w22, #0
         Mysekai.Inventory.InventoryPreview.SetRecycleButtonState(/* … */);
         if (x0 == 0) goto B19;
         Mysekai.Inventory.InventoryPreview.SetRecycleButtonEnable(/* … */);
@@ -1036,7 +1021,7 @@ class ScreenLayerMysekaiInventory
     B19:
         UnresolvedCall();
 
-    B20:
+    B23:
         UnresolvedCall();
     }
 
@@ -1122,40 +1107,27 @@ class ScreenLayerMysekaiInventory
         MysekaiUserDataUtility.GetFixtureMaxCount(/* … */);
         if (x0 == 0) goto B25;
         UI.CustomTextMesh.SetWordingText(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+        if (w8 == 0) goto B32;
 
-    B8:
-        // cmp w21, w22
-        if (ArmCondition.GE) goto B16;
-
-    B9:
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-        goto B19;
+    B28:
+        if (x20 != 0) goto B33;
+        goto B25;
 
     B12:
         MysekaiUserDataUtility.GetTotalMaterialPossession(/* … */);
         MysekaiUserDataUtility.GetMaterialMaxCount(/* … */);
         if (x0 == 0) goto B25;
         UI.CustomTextMesh.SetWordingText(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B36;
+        if (w8 != 0) goto B28;
+
+    B32:
         UnresolvedCall();
-
-    B15:
-        // cmp w21, w22
-        if (ArmCondition.LT) goto B9;
-
-    B16:
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-
-    B19:
         if (x20 == 0) goto B25;
+
+    B33:
+        // cmp w21, w22
         CallIndirect(x9);
         System.Int32.ToString(/* … */);
         if (x20 == 0) goto B25;
@@ -1168,6 +1140,16 @@ class ScreenLayerMysekaiInventory
     B23:
         if (x0 == 0) goto B25;
         TailCall(UnityEngine.GameObject.SetActive);
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B28;
+        goto B32;
+
+    B36:
+        UnresolvedCall();
+        if (w8 != 0) goto B28;
+        goto B32;
 
     B25:
         UnresolvedCall();
@@ -1190,7 +1172,7 @@ class ScreenLayerMysekaiInventory
         // cmp w11, w10
         if (ArmCondition.LO) goto B6;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B48;
 
     B6:
         if (x0 == 0) goto B43;
@@ -1200,43 +1182,43 @@ class ScreenLayerMysekaiInventory
         if (ArmCondition.LO) goto B40;
         // cmp x9, x8
         if (ArmCondition.NE) goto B40;
-        if (x21 == 0) goto B43;
-        if (x9 == 0) goto B15;
+        if (x20 == 0) goto B43;
+        if (x9 == 0) goto B47;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.EQ) goto B52;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B47:
         UnresolvedCall();
         CallIndirect(x8);
         if (w0 != 0) goto B33;
         goto B40;
 
-    B17:
-        if (x21 == 0) goto B43;
-        if (x9 == 0) goto B22;
+    B48:
+        if (x20 == 0) goto B43;
+        if (x9 == 0) goto B49;
 
     B20:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B50;
         if (ArmCondition.NE) goto B20;
 
-    B22:
+    B49:
         UnresolvedCall();
         CallIndirect(x8);
         if (w0 != 0) goto B25;
         goto B40;
 
-    B24:
+    B50:
         CallIndirect(x8);
         if (w0 == 0) goto B40;
 
     B25:
         if (x0 == 0) goto B43;
         _ = Mysekai.ContentList.ContentListSelector.SelectList;
-        if (x20 == 0) goto B43;
+        if (x21 == 0) goto B43;
         if (x9 == 0) goto B39;
 
     B29:
@@ -1245,14 +1227,14 @@ class ScreenLayerMysekaiInventory
         if (ArmCondition.NE) goto B29;
         goto B39;
 
-    B32:
+    B52:
         CallIndirect(x8);
         if (w0 == 0) goto B40;
 
     B33:
         if (x0 == 0) goto B43;
         _ = Mysekai.ContentList.ContentListSelector.SelectList;
-        if (x20 == 0) goto B43;
+        if (x21 == 0) goto B43;
         if (x9 == 0) goto B39;
 
     B37:
@@ -1337,9 +1319,9 @@ class ScreenLayerMysekaiInventory
         if (x22 == 0) goto B16;
         // cmp w10, w8
         if (ArmCondition.LO) goto B132;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B132;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B132;
         // cmp x8, x1
         if (ArmCondition.NE) goto B132;
@@ -1369,13 +1351,26 @@ class ScreenLayerMysekaiInventory
         // cmp w0, #0x29
         if (ArmCondition.EQ) goto B22;
         // cmp w0, #0x2a
-        if (ArmCondition.EQ) goto B27;
+        if (ArmCondition.EQ) goto B137;
         // cmp w0, #0x2b
         if (ArmCondition.NE) goto B46;
         if (x21 == 0) goto B128;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         goto B24;
+
+    B137:
+        if (x8 == 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
+
+    B139:
+        UnresolvedCall();
+        if (w8 != 0) goto B41;
+
+    B140:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B42;
+        goto B43;
 
     B22:
         if (x21 == 0) goto B128;
@@ -1387,19 +1382,6 @@ class ScreenLayerMysekaiInventory
         if (x8 == 0) goto B128;
         if (x9 != 0) goto B47;
         goto B50;
-
-    B27:
-        if (x8 == 0) goto B39;
-        if ((w8 & (1UL << 0)) != 0) goto B40;
-
-    B29:
-        UnresolvedCall();
-        if (w8 != 0) goto B41;
-
-    B30:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B42;
-        goto B43;
 
     B32:
         UnresolvedCall();
@@ -1424,10 +1406,10 @@ class ScreenLayerMysekaiInventory
 
     B39:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B139;
 
     B40:
-        if (w8 == 0) goto B30;
+        if (w8 == 0) goto B140;
 
     B41:
         if ((w8 & (1UL << 0)) != 0) goto B43;
@@ -1455,24 +1437,24 @@ class ScreenLayerMysekaiInventory
     B50:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B53;
+        if (x0 != 0) goto B142;
         goto B128;
 
     B52:
         CallIndirect(x8);
         if (x0 == 0) goto B128;
 
-    B53:
-        if (x9 == 0) goto B57;
+    B142:
+        if (x9 == 0) goto B143;
 
     B55:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B65;
+        if (ArmCondition.EQ) goto B144;
         if (ArmCondition.NE) goto B55;
 
-    B57:
+    B143:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w0, #0
         if (ArmCondition.LE) goto B66;
 
@@ -1488,11 +1470,11 @@ class ScreenLayerMysekaiInventory
     B63:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B81;
+        if (x0 != 0) goto B145;
         goto B128;
 
-    B65:
-        CallIndirect(x8);
+    B144:
+        CallIndirect(x9);
         // cmp w0, #0
         if (ArmCondition.GT) goto B58;
 
@@ -1539,25 +1521,25 @@ class ScreenLayerMysekaiInventory
         CallIndirect(x8);
         if (x0 == 0) goto B128;
 
-    B81:
-        if (x9 == 0) goto B85;
+    B145:
+        if (x9 == 0) goto B146;
 
     B83:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B87;
+        if (ArmCondition.EQ) goto B147;
         if (ArmCondition.NE) goto B83;
 
-    B85:
+    B146:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w0, #1
         if (ArmCondition.NE) goto B88;
 
     B86:
         goto B116;
 
-    B87:
-        CallIndirect(x8);
+    B147:
+        CallIndirect(x9);
         // cmp w0, #1
         if (ArmCondition.EQ) goto B86;
 
@@ -1572,30 +1554,30 @@ class ScreenLayerMysekaiInventory
     B92:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B95;
+        if (x0 != 0) goto B148;
         goto B128;
 
     B94:
         CallIndirect(x8);
         if (x0 == 0) goto B128;
 
-    B95:
-        if (x9 == 0) goto B99;
+    B148:
+        if (x9 == 0) goto B149;
 
     B97:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B101;
+        if (ArmCondition.EQ) goto B150;
         if (ArmCondition.NE) goto B97;
 
-    B99:
+    B149:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w24, w0
         if (ArmCondition.GE) goto B102;
         goto B117;
 
-    B101:
-        CallIndirect(x8);
+    B150:
+        CallIndirect(x9);
         // cmp w24, w0
         if (ArmCondition.LT) goto B117;
 
@@ -1616,21 +1598,21 @@ class ScreenLayerMysekaiInventory
     B108:
         CallIndirect(x8);
         if (x0 == 0) goto B128;
-        if (x9 == 0) goto B113;
+        if (x9 == 0) goto B152;
 
     B111:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B114;
         if (ArmCondition.NE) goto B111;
 
-    B113:
+    B152:
         UnresolvedCall();
-        goto B115;
+        goto B153;
 
     B114:
 
-    B115:
-        CallIndirect(x8);
+    B153:
+        CallIndirect(x9);
 
     B116:
 
@@ -1647,29 +1629,29 @@ class ScreenLayerMysekaiInventory
         CallIndirect(x8);
         if (x0 == 0) goto B128;
 
-    B122:
-        if (x9 == 0) goto B126;
+    B154:
+        if (x9 == 0) goto B155;
 
     B124:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B129;
         if (ArmCondition.NE) goto B124;
 
-    B126:
+    B155:
         UnresolvedCall();
-        goto B130;
+        goto B156;
 
     B127:
         CallIndirect(x8);
-        if (x0 != 0) goto B122;
+        if (x0 != 0) goto B154;
 
     B128:
         UnresolvedCall();
 
     B129:
 
-    B130:
-        CallIndirect(x8);
+    B156:
+        CallIndirect(x9);
 
     B131:
         return Result();

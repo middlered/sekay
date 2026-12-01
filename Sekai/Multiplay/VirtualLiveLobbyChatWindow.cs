@@ -203,7 +203,9 @@ class VirtualLiveLobbyChatWindow
         if (x0 == 0) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (x23 != 0) goto B11;
-        goto B22;
+
+    B22:
+        UnresolvedCall();
 
     B15:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
@@ -223,21 +225,18 @@ class VirtualLiveLobbyChatWindow
         if (x20 == 0) goto B22;
         LobbyChatLogCell.ChangeBlockStatus(/* … */);
         return;
-
-    B22:
-        UnresolvedCall();
     }
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -248,10 +247,10 @@ class VirtualLiveLobbyChatWindow
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CP.GameObjectUtility.DestroyInTransform(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         if (x0 == 0) goto B8;
         _ = UnityEngine.RectTransform.sizeDelta;
         if (x0 == 0) goto B8;
@@ -398,12 +397,12 @@ class VirtualLiveLobbyChatWindow
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -473,8 +472,8 @@ class VirtualLiveLobbyChatWindow
 
     public void OnClickPlayerDetail(string userId)
     {
-        // Generated implementations: 2, 360 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 368 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -486,9 +485,9 @@ class VirtualLiveLobbyChatWindow
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Multiplay.VirtualLiveLobbyChatWindow.<>c__DisplayClass44_0>(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
@@ -567,10 +566,10 @@ class VirtualLiveLobbyChatWindow
     B2:
         // cmp w8, #2
         if (ArmCondition.NE) goto B10;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B5:
+    B13:
         if (x20 == 0) goto B11;
         if (x0 == 0) goto B11;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
@@ -621,8 +620,8 @@ class VirtualLiveLobbyChatWindow
 
     private void SetupButton(string otherUserId, int index)
     {
-        // Generated implementations: 5, 2012 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2008 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -630,9 +629,9 @@ class VirtualLiveLobbyChatWindow
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Multiplay.VirtualLiveLobbyChatWindow.<>c__DisplayClass46_0>(/* … */);
         if (x20 == 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
@@ -705,7 +704,7 @@ class VirtualLiveLobbyChatWindow
 
     private void UpdateListTransform()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -713,11 +712,11 @@ class VirtualLiveLobbyChatWindow
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B64:
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
 
-    B4:
+    B65:
         if (x0 == 0) goto B46;
         _ = UnityEngine.RectTransform.sizeDelta;
         if (w8 == 0) goto B8;
@@ -741,12 +740,12 @@ class VirtualLiveLobbyChatWindow
     B13:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B66:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -783,26 +782,19 @@ class VirtualLiveLobbyChatWindow
     B30:
         if (x0 == 0) goto B46;
         _ = UnityEngine.Component.transform;
-        if (w8 == 0) goto B36;
-        if (x20 == 0) goto B37;
+        if (w9 != 0) goto B69;
+        UnresolvedCall();
 
-    B33:
+    B69:
+        if (x0 == 0) goto B71;
         // cmp x9, x8
+
+    B71:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-
-    B34:
         CP.MathUtility.ClampMin(/* … */);
         if (x0 == 0) goto B46;
         goto B40;
-
-    B36:
-        UnresolvedCall();
-        if (x20 != 0) goto B33;
-
-    B37:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B34;
 
     B38:
         if (x0 == 0) goto B46;
@@ -863,9 +855,9 @@ class VirtualLiveLobbyChatWindow
 
     private void UpdateWindowStatusView()
     {
-        if (w8 == 0) goto B14;
+        if (w8 == 0) goto B52;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.EQ) goto B14;
         // cmp w8, #2
         if (ArmCondition.NE) goto B34;
         if (x0 == 0) goto B51;
@@ -893,51 +885,6 @@ class VirtualLiveLobbyChatWindow
         if (x0 == 0) goto B51;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         if (x0 == 0) goto B51;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B51;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B51;
-        UnityEngine.CanvasGroup.set_interactable(/* … */);
-        if (x0 == 0) goto B51;
-        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
-        if (x0 == 0) goto B51;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B51;
-        UnityEngine.CanvasGroup.set_interactable(/* … */);
-        if (x0 == 0) goto B51;
-        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
-        if (x20 == 0) goto B51;
-        _ = UnityEngine.RectTransform.sizeDelta;
-        UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (x0 == 0) goto B51;
-        _ = UnityEngine.RectTransform.sizeDelta;
-        if (x20 == 0) goto B51;
-        UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (x0 == 0) goto B51;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B51;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B51;
-        _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B30;
-        UnresolvedCall();
-
-    B30:
-        if (x20 == 0) goto B51;
-        UnityEngine.Transform.set_localScale(/* … */);
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B51;
-        _ = UnityEngine.GameObject.activeInHierarchy;
-        if (w0 == 0) goto B34;
-        TailCall(Sekai.Multiplay.VirtualLiveLobbyChatWindow.UpdateWrappedChatlogsPosition);
-
-    B34:
-        return;
-
-    B35:
-        if (x0 == 0) goto B51;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B51;
         UnityEngine.CanvasGroup.set_interactable(/* … */);
         if (x0 == 0) goto B51;
         UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
@@ -966,6 +913,51 @@ class VirtualLiveLobbyChatWindow
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B51;
         TailCall(UnityEngine.GameObject.SetActive);
+
+    B52:
+        if (x0 == 0) goto B51;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        if (x0 == 0) goto B51;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B51;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        if (x0 == 0) goto B51;
+        UnityEngine.CanvasGroup.set_interactable(/* … */);
+        if (x0 == 0) goto B51;
+        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
+        if (x0 == 0) goto B51;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        if (x0 == 0) goto B51;
+        UnityEngine.CanvasGroup.set_interactable(/* … */);
+        if (x0 == 0) goto B51;
+        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
+        if (x20 == 0) goto B51;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        UnityEngine.RectTransform.set_sizeDelta(/* … */);
+        if (x0 == 0) goto B51;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        if (x20 == 0) goto B51;
+        UnityEngine.RectTransform.set_sizeDelta(/* … */);
+        if (x0 == 0) goto B51;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B51;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B51;
+        _ = UnityEngine.GameObject.transform;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
+        UnresolvedCall();
+
+    B67:
+        if (x0 == 0) goto B51;
+        UnityEngine.Transform.set_localScale(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B51;
+        _ = UnityEngine.GameObject.activeInHierarchy;
+        if (w0 == 0) goto B34;
+        TailCall(Sekai.Multiplay.VirtualLiveLobbyChatWindow.UpdateWrappedChatlogsPosition);
+
+    B34:
+        return;
 
     B51:
         UnresolvedCall();
@@ -1013,7 +1005,9 @@ class VirtualLiveLobbyChatWindow
         if (x0 == 0) goto B32;
         LobbyChatLogCell.GetCellHeight(/* … */);
         if (x0 != 0) goto B12;
-        goto B32;
+
+    B32:
+        UnresolvedCall();
 
     B20:
         if (x0 == 0) goto B32;
@@ -1041,9 +1035,6 @@ class VirtualLiveLobbyChatWindow
 
     B31:
         return;
-
-    B32:
-        UnresolvedCall();
     }
 
     private void UpdateWrappedLogCells()
@@ -1068,38 +1059,38 @@ class VirtualLiveLobbyChatWindow
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B13;
+        // cmp w21, #1
+        if (ArmCondition.LT) goto B31;
 
     B6:
         if (x0 == 0) goto B25;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B25;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B10:
+    B30:
         UnityEngine.Object.Destroy(/* … */);
         if (x0 == 0) goto B25;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
         if (ArmCondition.NE) goto B6;
 
-    B13:
-        // cmp w25, w8
+    B31:
+        // cmp w21, w8
         if (ArmCondition.GE) goto B24;
         goto B16;
 
-    B15:
+    B32:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Multiplay.VirtualLiveLobbyChatWindow.AddLogToWrappedList(/* … */);
-        // cmp w9, w8
+        // cmp w21, w8
         if (ArmCondition.GE) goto B24;
 
     B16:
         if (x8 == 0) goto B25;
-        // cmp w8, w21
-        if (ArmCondition.LE) goto B15;
+        // cmp w8, w22
+        if (ArmCondition.LE) goto B32;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B25;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -1107,11 +1098,11 @@ class VirtualLiveLobbyChatWindow
         LobbyChatLogCell.Setup(/* … */);
         if (x0 == 0) goto B25;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B25;
-        Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
         if (x23 == 0) goto B25;
+        Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
+        if (x24 == 0) goto B25;
         LobbyChatLogCell.ChangeBlockStatus(/* … */);
-        // cmp w9, w8
+        // cmp w21, w8
         if (ArmCondition.LT) goto B16;
 
     B24:

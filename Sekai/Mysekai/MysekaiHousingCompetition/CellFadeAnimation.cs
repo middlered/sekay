@@ -36,10 +36,10 @@ class CellFadeAnimation
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Generated implementations: 2, 744 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -57,10 +57,10 @@ class CellFadeAnimation
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Generated implementations: 2, 744 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

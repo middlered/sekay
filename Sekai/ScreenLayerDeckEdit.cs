@@ -43,6 +43,34 @@ class ScreenLayerDeckEdit
         UnresolvedCall();
     }
 
+    protected override TotalPowerDataModel CreateTotalPowerDataModel()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        TotalPowerDataModel.IsTotalPowerLimitEnabled(/* … */);
+        if (w0 == 0) goto B7;
+        if (x8 == 0) goto B9;
+        goto B8;
+
+    B7:
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<TotalPowerDataModel>(/* … */);
+        return Result();
+
+    B9:
+        UnresolvedCall();
+    }
+
     protected virtual IDeckEditCardSelectViewModel GetSupportCardSelectViewModel(CardDeckCutOutViewDataBase data)
     {
         // Generated implementations: 1, 48 bytes total.
@@ -202,11 +230,11 @@ class ScreenLayerDeckEdit
 
     private void OnClickChangeDeckTypeButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #0
         TailCall(Sekai.ScreenLayerDeckEdit.SetupDeckView);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -344,6 +372,7 @@ class ScreenLayerDeckEdit
         ScreenLayerDeckEdit.UpdateMainDeckSettingButton(/* … */);
         ScreenLayerDeckEdit.UpdateResetButton(/* … */);
         ScreenLayerDeckEdit.UpdateNameEditInputFieldText(/* … */);
+        ScreenLayerDeckEdit.UpdateTotalPowerView(/* … */);
         if (x8 == 0) goto B2;
         TailCall(Sekai.ScreenLayerDeckEdit.SetupEventBonusView);
 
@@ -389,7 +418,7 @@ class ScreenLayerDeckEdit
     protected override void OnFlick(PointerGestureData gestureData)
     {
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B11;
         if (w8 != 0) goto B4;
         if (x0 == 0) goto B7;
         _ = DeckListEditController.IsMemberSwapMode;
@@ -398,7 +427,7 @@ class ScreenLayerDeckEdit
     B4:
         return;
 
-    B5:
+    B11:
         TailCall(Sekai.ScreenLayerDeckEdit.MoveSupportDeck);
 
     B6:
@@ -410,8 +439,10 @@ class ScreenLayerDeckEdit
 
     protected override void OnInitComponent()
     {
+        CallIndirect(x9);
+        UnresolvedCall();
         // cmp w8, #0
-        CallIndirect(x10);
+        CallIndirect(x8);
         ScreenLayerDeckEdit.SetupSupportDeck(/* … */);
         TailCall(Sekai.ScreenLayerDeckEdit.SetupDeckView);
     }
@@ -555,7 +586,7 @@ class ScreenLayerDeckEdit
 
     public override void OnWillExit()
     {
-        // Generated implementations: 2, 188 bytes total.
+        // Generated implementations: 2, 180 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -603,10 +634,10 @@ class ScreenLayerDeckEdit
         TailCall(Sekai.DeckUtility.ShowNotSavedDeckDialog);
 
     B16:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B18:
+    B20:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -625,10 +656,10 @@ class ScreenLayerDeckEdit
         // Async call: Sekai.ScreenLayer.ScreenWillExitDone x1
         // Async call: Sekai.ScreenLayerDeckEditBase.ExecuteEditAPI x1
         // Generated implementations: 2, 696 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -702,14 +733,14 @@ class ScreenLayerDeckEdit
     private void SetupDeckView()
     {
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B3;
-        if (w8 != 0) goto B4;
+        if (ArmCondition.EQ) goto B7;
+        if (w8 != 0) goto B8;
         TailCall(Sekai.ScreenLayerDeckEdit.SetupDefaultDeckEditView);
 
-    B3:
+    B7:
         TailCall(Sekai.ScreenLayerDeckEdit.SetupSupportDeckEditView);
 
-    B4:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
@@ -747,7 +778,8 @@ class ScreenLayerDeckEdit
         DeckListEditController.SetupView(/* … */);
         ScreenLayerDeckEdit.UpdateMainDeckSettingButton(/* … */);
         ScreenLayerDeckEdit.UpdateResetButton(/* … */);
-        TailCall(Sekai.ScreenLayerDeckEdit.SetupEventBonusView);
+        ScreenLayerDeckEdit.SetupEventBonusView(/* … */);
+        TailCall(Sekai.ScreenLayerDeckEdit.UpdateTotalPowerView);
 
     B11:
         UnresolvedCall();
@@ -851,18 +883,18 @@ class ScreenLayerDeckEdit
     private void SetupSupportDeckData()
     {
         if (x8 == 0) goto B11;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B11;
         DeckListEditController.CreateSupportDeckData(/* … */);
-        if (x8 != 0) goto B7;
-        goto B11;
+        goto B15;
 
     B5:
         if (x0 == 0) goto B11;
         DeckListEditController.UpdateSupportDeckData(/* … */);
-        if (x8 == 0) goto B11;
 
-    B7:
+    B15:
+        if (x8 == 0) goto B11;
         if (w9 == 0) goto B10;
         if (x0 == 0) goto B11;
         TailCall(Sekai.DeckListEditController.SetupSupportDeckIndex);
@@ -1021,14 +1053,14 @@ class ScreenLayerDeckEdit
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -1083,7 +1115,7 @@ class ScreenLayerDeckEdit
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B9;
         goto B8;
 
     B4:
@@ -1097,11 +1129,11 @@ class ScreenLayerDeckEdit
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
 
-    B6:
+    B9:
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<DeckEditBonusDetailDialog.ViewData>(/* … */);
-        if (x22 == 0) goto B8;
+        if (x23 == 0) goto B8;
         TailCall(Sekai.DeckEditBonusDetailDialog.Setup);
 
     B8:
@@ -1249,6 +1281,24 @@ class ScreenLayerDeckEdit
         if (x19 != 0) goto B3;
 
     B5:
+        UnresolvedCall();
+    }
+
+    private void UpdateTotalPowerView()
+    {
+        if (x0 == 0) goto B7;
+        if (w9 == 0) goto B3;
+        return;
+
+    B3:
+        _ = DeckListEditController.CurrentDeckData;
+        if (x19 == 0) goto B7;
+        TotalPowerDataModel.UpdateDeckData(/* … */);
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.DeckListView.SetTotalPower);
+
+    B7:
         UnresolvedCall();
     }
 

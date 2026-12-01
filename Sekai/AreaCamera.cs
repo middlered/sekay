@@ -5,10 +5,14 @@ class AreaCamera
 {
     public AreaCamera()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
         TailCall(Sekai.ScrollCameraBase..ctor);
     }
 
@@ -65,10 +69,10 @@ class AreaCamera
 
     public void BackupPosition()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_localPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -112,15 +116,15 @@ class AreaCamera
 
     public void FocusBackup(float delay, float duration, Action onFinish)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         if (x0 == 0) goto B7;
         _ = UnityEngine.Transform.position;
         UnresolvedCall();
@@ -136,16 +140,23 @@ class AreaCamera
 
     public void FocusTarget(Vector3 worldPosition, float pinch, float delay, float duration, Action onFinish)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B11:
+        if (x0 != 0) goto B5;
+        goto B8;
 
-    B4:
+    B13:
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+
+    B14:
+        UnresolvedCall();
         if (x0 == 0) goto B8;
+
+    B5:
         _ = UnityEngine.Camera.aspect;
         if (x0 == 0) goto B8;
         _ = UnityEngine.Camera.aspect;
@@ -270,23 +281,23 @@ class AreaCamera
 
     private void PinchScaleQuarterView(PointerGestureData gestureData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         // fcmp s0, s2
         // fcmp s0, s1
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void PinchScaleSideView(PointerGestureData gestureData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         // fcmp s0, s2
         // fcmp s0, s1
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -299,14 +310,14 @@ class AreaCamera
 
     public void Setup(AreaViewType viewType, Vector3 defaultPosition, Vector2 scrollLimitMin, Vector2 scrollLimitMax)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B4:
+    B15:
         if (w20 == 0) goto B7;
         // cmp w20, #1
         if (ArmCondition.NE) goto B9;
@@ -334,7 +345,7 @@ class AreaCamera
 
     private void StartNextFocus()
     {
-        // Generated implementations: 2, 112 bytes total.
+        // Generated implementations: 2, 108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -378,10 +389,10 @@ class AreaCamera
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOSetter<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B19;
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B16:
+    B21:
         DG.Tweening.DOTween.To(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B19;

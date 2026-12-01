@@ -171,15 +171,15 @@ class ScreenLayerWishList
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerWishList.<>c__DisplayClass15_0>(/* … */);
         if (x22 == 0) goto B24;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -190,10 +190,10 @@ class ScreenLayerWishList
         UnresolvedCall();
         UnresolvedCall();
         if (x1 == 0) goto B25;
-        if (w8 == 0) goto B9;
-        if (x0 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if (x0 == 0) goto B26;
         UnresolvedCall();
-        if (x20 == 0) goto B26;
+        if (x20 == 0) goto B27;
         // cmp w8, #1
         if (ArmCondition.LT) goto B9;
         UnresolvedCall();
@@ -226,26 +226,26 @@ class ScreenLayerWishList
 
     B29:
         UnresolvedCall();
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
 
-    B38:
+    B45:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B41;
+        if (ArmCondition.NE) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B23;
         UnresolvedCall();
 
-    B41:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -253,8 +253,8 @@ class ScreenLayerWishList
 
     private void ExecuteAPI(bool doBackscreen = true)
     {
-        // Generated implementations: 1, 332 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 336 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -262,9 +262,9 @@ class ScreenLayerWishList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerWishList.<>c__DisplayClass28_0>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -279,7 +279,7 @@ class ScreenLayerWishList
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x22 == 0) goto B8;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -341,16 +341,16 @@ class ScreenLayerWishList
     private bool IsExitLock()
     {
         // Generated implementations: 1, 144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B45:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerWishList.<>c__DisplayClass26_0>(/* … */);
         if (x8 == 0) goto B22;
         if (x9 == 0) goto B23;
         // cmp w8, w9
@@ -372,13 +372,13 @@ class ScreenLayerWishList
     B13:
         // cmp w9, w8
         if (ArmCondition.GE) goto B6;
-        if (x23 != 0) goto B16;
+        if (x22 != 0) goto B48;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
-        if (x22 == 0) goto B21;
+    B48:
+        if (x21 == 0) goto B21;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Exists(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
         if (x8 != 0) goto B13;
@@ -513,12 +513,12 @@ class ScreenLayerWishList
 
     private void OnClickListItem(object item)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B7;
+    B25:
+        if (x19 == 0) goto B26;
         // cmp w9, w11
         if (ArmCondition.LO) goto B5;
         // cmp x11, x10
@@ -526,38 +526,37 @@ class ScreenLayerWishList
 
     B5:
         // cmp w9, w11
-        if (ArmCondition.LO) goto B7;
+        if (ArmCondition.LO) goto B26;
         // cmp x8, x10
         if (ArmCondition.EQ) goto B13;
 
-    B7:
+    B26:
         TailCall(Sekai.ScreenLayerWishList.ChangeCanSelectStatus);
 
     B8:
-        if (x1 == 0) goto B7;
-        if (w8 == 0) goto B17;
-        if (x0 == 0) goto B22;
+        if (x1 == 0) goto B26;
+        if ((w9 & (1UL << 0)) == 0) goto B31;
+        if (x8 == 0) goto B22;
         GachaWishListSelect.RemoveDetail(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
         goto B19;
 
     B13:
-        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B26;
         if (x0 == 0) goto B22;
         GachaWishList.SetSelectedSymbol(/* … */);
         if (x0 == 0) goto B22;
         GachaWishListSelect.RemoveDetail(/* … */);
         TailCall(Sekai.ScreenLayerWishList.ChangeCanSelectStatus);
 
-    B17:
-        if (x0 == 0) goto B22;
+    B31:
+        if (x8 == 0) goto B22;
         GachaWishListSelect.AddDetail(/* … */);
-        if (w0 == 0) goto B7;
+        if (w8 == 0) goto B26;
 
     B19:
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
-        // cmp w9, #0
         GachaWishList.SetSelectedSymbol(/* … */);
         TailCall(Sekai.ScreenLayerWishList.ChangeCanSelectStatus);
 
@@ -651,13 +650,13 @@ class ScreenLayerWishList
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B41;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B30;
+        CallConstructor<ScreenLayerWishList.<>c__DisplayClass18_0>(/* … */);
+        if ((w9 & (1UL << 0)) != 0) goto B116;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B31;
         goto B32;
 
-    B30:
+    B116:
         if ((w9 & (1UL << 0)) != 0) goto B32;
 
     B31:
@@ -693,13 +692,13 @@ class ScreenLayerWishList
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B48;
+        CallConstructor<ScreenLayerWishList.<>c__DisplayClass18_1>(/* … */);
+        if ((w9 & (1UL << 0)) != 0) goto B118;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B49;
         goto B50;
 
-    B48:
+    B118:
         if ((w9 & (1UL << 0)) != 0) goto B50;
 
     B49:
@@ -993,20 +992,20 @@ class ScreenLayerWishList
         ScreenLayer.ScreenWillExitDone(/* … */);
         ScreenLayerWishList.IsExitLock(/* … */);
         if (w0 == 0) goto B8;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x22 == 0) goto B9;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         TailCall(Sekai.WishListConfirmDialog.Setup);
 
     B8:

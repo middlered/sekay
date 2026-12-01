@@ -10,10 +10,10 @@ class ScreenLayerRankLiveCellPhone
 
     public void ChangeEnableDecideButton(bool isEnable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MultiFinalConfirmButtonContent.ChangeEnableDecideButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -90,10 +90,10 @@ class ScreenLayerRankLiveCellPhone
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CollaborationModeToggle.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -230,26 +230,26 @@ class ScreenLayerRankLiveCellPhone
     B5:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B16;
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B8:
+    B18:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B16;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B20;
 
     B11:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B14;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B20:
         UnresolvedCall();
-        goto B15;
+        goto B21;
 
     B14:
 
-    B15:
+    B21:
         TailJumpIndirect(x3);
 
     B16:
@@ -284,19 +284,19 @@ class ScreenLayerRankLiveCellPhone
 
     public void SwitchButtonState(MultiFinalConfirmButtonContent.ButtonState state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MultiFinalConfirmButtonContent.SwitchButtonState);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SwitchCollaborationToggleContent(bool isTouchable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CollaborationModeToggle.SwitchIsTouchable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -334,73 +334,73 @@ class ScreenLayerRankLiveCellPhone
 
     public void UpdatePlayerProgress(float progress)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.RankLiveLoadingContent.UpdateProgress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UpdateRivalProgress(float progress)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.RankLiveLoadingContent.UpdateProgress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public float get_PlayerProgress()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.RankLiveLoadingContent.get_Progress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public float get_RivalProgress()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.RankLiveLoadingContent.get_Progress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnChangeVocalButton(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickCancel(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickReady(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnSettingButton(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -58,7 +58,7 @@ class PlayerControllerBase
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B11;
         UnresolvedCall();
-        if (x0 != 0) goto B12;
+        if (x0 != 0) goto B44;
         goto B35;
 
     B10:
@@ -66,7 +66,7 @@ class PlayerControllerBase
 
     B11:
 
-    B12:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -77,12 +77,12 @@ class PlayerControllerBase
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B16;
         UnresolvedCall();
-        if (x0 != 0) goto B17;
+        if (x0 != 0) goto B45;
         goto B35;
 
     B16:
 
-    B17:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -93,12 +93,12 @@ class PlayerControllerBase
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B21;
         UnresolvedCall();
-        if (x0 != 0) goto B22;
+        if (x0 != 0) goto B46;
         goto B35;
 
     B21:
 
-    B22:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -109,12 +109,12 @@ class PlayerControllerBase
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B26;
         UnresolvedCall();
-        if (x0 != 0) goto B27;
+        if (x0 != 0) goto B47;
         goto B35;
 
     B26:
 
-    B27:
+    B47:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -125,12 +125,12 @@ class PlayerControllerBase
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B31;
         UnresolvedCall();
-        if (x0 != 0) goto B32;
+        if (x0 != 0) goto B48;
         goto B35;
 
     B31:
 
-    B32:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -141,14 +141,14 @@ class PlayerControllerBase
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B36;
         UnresolvedCall();
-        if (x0 != 0) goto B37;
+        if (x0 != 0) goto B49;
 
     B35:
         UnresolvedCall();
 
     B36:
 
-    B37:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -159,12 +159,12 @@ class PlayerControllerBase
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B41;
         UnresolvedCall();
-        if (x0 != 0) goto B42;
+        if (x0 != 0) goto B50;
         UnresolvedCall();
 
     B41:
 
-    B42:
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
@@ -218,7 +218,7 @@ class PlayerControllerBase
 
     protected virtual StateBehaviour EmoteState()
     {
-        // Generated implementations: 1, 140 bytes total.
+        // Generated implementations: 1, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -307,7 +307,7 @@ class PlayerControllerBase
 
     protected virtual StateBehaviour PadMoveState()
     {
-        // Generated implementations: 2, 1184 bytes total.
+        // Generated implementations: 2, 1188 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -332,7 +332,7 @@ class PlayerControllerBase
 
     protected virtual StateBehaviour ReadyState()
     {
-        // Generated implementations: 2, 300 bytes total.
+        // Generated implementations: 2, 304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

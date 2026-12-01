@@ -19,14 +19,21 @@ class ResourceLoader
     B2:
         if (x0 == 0) goto B15;
 
-    B3:
+    B17:
         _ = UnityEngine.ResourceRequest.asset;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+        if (w9 == 0) goto B20;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B19:
+        return Result();
+
+    B20:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B19;
+
+    B6:
         // cmp w8, #2
         if (ArmCondition.NE) goto B13;
         if (x0 == 0) goto B16;
@@ -37,20 +44,23 @@ class ResourceLoader
     B10:
         if (x20 == 0) goto B13;
         UnresolvedCall();
-        if (x0 != 0) goto B15;
-        UnresolvedCall();
+        if (x0 == 0) goto B23;
+
+    B15:
+        return Result();
 
     B13:
         return Result();
 
     B14:
         UnresolvedCall();
-        if (x0 != 0) goto B3;
-
-    B15:
-        return Result();
+        if (x0 != 0) goto B17;
+        goto B15;
 
     B16:
+        UnresolvedCall();
+
+    B23:
         UnresolvedCall();
     }
 
@@ -93,10 +103,10 @@ class ResourceLoader
 
     public override int LoadResourceAsync<T>(string name, MonoBehaviour mb, Action<T> onFinish)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         ResourceLoader.LoadResourceAsyncCore<object>(/* … */);
         if (x19 == 0) goto B4;
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
@@ -134,18 +144,18 @@ class ResourceLoader
 
     public T[] LoadResourcesAll<T>(string name)
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B6;
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnityEngine.Resources.LoadAll<object>(/* … */);
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B8;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
 
-    B5:
+    B8:
         return Result();
     }
 
@@ -170,12 +180,12 @@ class ResourceLoader
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

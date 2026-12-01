@@ -10,7 +10,7 @@ class CollectionCustomPrefabContentView
 
     public void RefreshAsync(GenerateCollectionData collectionData, MasterResource masterResource, Action<GameObject> onLoadedObject)
     {
-        // Async MoveNext: 2848 bytes, 200 blocks, 68 conditional branches.
+        // Async MoveNext: 2792 bytes, 199 blocks, 68 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
@@ -25,11 +25,11 @@ class CollectionCustomPrefabContentView
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x4
         // Async call: UnityEngine.GameObject.get_gameObject x2
-        // Generated implementations: 4, 3260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3204 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -42,10 +42,10 @@ class CollectionCustomPrefabContentView
 
     public override float get_Alpha()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -61,10 +61,10 @@ class CollectionCustomPrefabContentView
 
     public override bool get_Editable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_blocksRaycasts);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -91,10 +91,10 @@ class CollectionCustomPrefabContentView
 
     public override void set_Alpha(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -105,10 +105,10 @@ class CollectionCustomPrefabContentView
 
     public override void set_Editable(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

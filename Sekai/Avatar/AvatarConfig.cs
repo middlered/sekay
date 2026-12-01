@@ -87,40 +87,43 @@ class AvatarConfig
 
     public static AvatarMotionData GetGestureMotion(GestureType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+    B20:
+        // cmp w19, #2
+        if (ArmCondition.GT) goto B25;
+        // cmp w19, #1
+        if (ArmCondition.EQ) goto B30;
+        // cmp w19, #2
+        if (ArmCondition.NE) goto B29;
         if (w8 != 0) goto B6;
+        goto B5;
+
+    B25:
+        // cmp w19, #4
+        if (ArmCondition.EQ) goto B32;
+        // cmp w19, #3
+        if (ArmCondition.NE) goto B29;
+        if (w8 != 0) goto B6;
+        goto B5;
+
+    B29:
+        if (w8 != 0) goto B6;
+
+    B5:
         UnresolvedCall();
 
     B6:
         return Result();
 
-    B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
+    B30:
+        if (w8 != 0) goto B6;
+        goto B5;
 
-    B9:
-        return Result();
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        return Result();
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        return Result();
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        return Result();
+    B32:
+        if (w8 != 0) goto B6;
+        goto B5;
     }
 
 }

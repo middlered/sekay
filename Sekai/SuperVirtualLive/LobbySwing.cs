@@ -61,21 +61,21 @@ class LobbySwing
 
     public bool CanSit(Transform player)
     {
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         if (x1 == 0) goto B22;
         _ = UnityEngine.Transform.position;
         // fcmp s6, s7
         if (ArmCondition.GT) goto B17;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B5:
+    B27:
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
     B7:
         // fcmp s0, s1
-        if (ArmCondition.MI) goto B11;
+        if (ArmCondition.MI) goto B28;
         // fcmp s0, s1
         // fcmp s0, s2
         if (w8 != 0) goto B10;
@@ -86,9 +86,9 @@ class LobbySwing
         // fcmp s0, s1
         if (ArmCondition.GT) goto B17;
 
-    B11:
+    B28:
         _ = UnityEngine.Transform.forward;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
@@ -122,7 +122,7 @@ class LobbySwing
 
     public void PlaySwing(bool isStart = true)
     {
-        // Generated implementations: 3, 556 bytes total.
+        // Generated implementations: 3, 572 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -138,8 +138,10 @@ class LobbySwing
         if (x20 == 0) goto B12;
         UnresolvedCall();
         if (w21 == 0) goto B9;
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x8 == 0) goto B8;
         CallIndirect(x9);
         UnresolvedCall();
@@ -253,19 +255,18 @@ class LobbySwing
 
     public void StopSwing(Action onDetach)
     {
-        if (w8 == 0) goto B5;
-        if (w8 == 0) goto B6;
-        if (x1 == 0) goto B4;
-        CallIndirect(x8);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        if (x1 == 0) goto B10;
+        CallIndirect(x9);
 
-    B4:
+    B10:
         TailCall(Unresolved);
 
-    B5:
+    B11:
         return;
-
-    B6:
-        TailCall(Unresolved);
     }
 
     public Transform get_AttchRoot()

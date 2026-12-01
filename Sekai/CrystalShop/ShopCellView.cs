@@ -10,37 +10,37 @@ class ShopCellView
 
     public void SetActiveAdPlayArrow(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveAdRewardEndCover(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveBalloon(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsBalloon.set_Enable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveJewelIcon(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -62,19 +62,19 @@ class ShopCellView
 
     public void SetActivePaidJewelLabel(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveSaleDate(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -91,28 +91,28 @@ class ShopCellView
 
     public void SetItemName(string text)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetPrice(string text)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetTextBalloon(string text)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsBalloon.set_MessageText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -128,10 +128,10 @@ class ShopCellView
 
     public void SetTextSaleDate(string text)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

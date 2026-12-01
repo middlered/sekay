@@ -66,7 +66,7 @@ class FireBaseManager
 
     private IEnumerator DelayInitialize()
     {
-        // Generated implementations: 6, 228 bytes total.
+        // Generated implementations: 6, 236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -78,20 +78,20 @@ class FireBaseManager
 
     public UniTask<string> GetTokenAsync()
     {
-        // Async MoveNext: 964 bytes, 52 blocks, 22 conditional branches.
+        // Async MoveNext: 908 bytes, 49 blocks, 19 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1152 bytes total.
+        // Generated implementations: 3, 1096 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -106,10 +106,10 @@ class FireBaseManager
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
         // Generated implementations: 2, 320 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -124,29 +124,24 @@ class FireBaseManager
 
     private void OnTokenReceived(object sender, TokenReceivedEventArgs token)
     {
-        if (x2 == 0) goto B2;
+        if (x2 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         CallConstructor<System.EventHandler<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
         Firebase.Messaging.FirebaseMessaging.add_TokenReceived(/* … */);
         UnresolvedCall();
         CallConstructor<System.EventHandler<__Il2CppFullySharedGenericType>>(/* … */);

@@ -5,13 +5,13 @@ class MysekaiMaterialKeywordBuilder
 {
     private static void SetKeywordActive(Material material, string keyword, bool active, ref bool isModified)
     {
-        if (w2 == 0) goto B3;
-        if (x21 == 0) goto B5;
+        if (w2 == 0) goto B8;
+        if (x0 == 0) goto B5;
         UnityEngine.Material.IsKeywordEnabled(/* … */);
         TailCall(UnityEngine.Material.EnableKeyword);
 
-    B3:
-        if (x21 == 0) goto B5;
+    B8:
+        if (x0 == 0) goto B5;
         UnityEngine.Material.IsKeywordEnabled(/* … */);
         TailCall(UnityEngine.Material.DisableKeyword);
 

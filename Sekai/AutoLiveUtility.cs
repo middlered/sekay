@@ -5,7 +5,7 @@ class AutoLiveUtility
 {
     public static void CheckAndNextLive(Action onCheckOK, Action onAutoLiveFinished, bool isEventMaintenance = false)
     {
-        // Generated implementations: 8, 636 bytes total.
+        // Generated implementations: 8, 628 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -80,7 +80,7 @@ class AutoLiveUtility
         if (x0 == 0) goto B212;
         if (x8 == 0) goto B212;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
-        if (w20 == 0) goto B11;
+        if ((w20 & (1UL << 0)) == 0) goto B11;
         if (x0 == 0) goto B212;
         _ = ApplicationLocalSettings.EventBoostConsumeCount;
         AutoLiveUtility.IsRunningConsecutiveAutoLive(/* … */);
@@ -100,30 +100,31 @@ class AutoLiveUtility
         if (x0 == 0) goto B212;
         AutoLiveUtility.LoadConsecutiveAutoLiveData(/* … */);
         // cmp w21, #1
-        if (ArmCondition.EQ) goto B18;
-        if (w21 != 0) goto B21;
+        if (ArmCondition.EQ) goto B230;
+        if (w21 != 0) goto B232;
         AutoLiveUtility.GetAutoLiveRemainingCount(/* … */);
-        if (w0 != 0) goto B21;
+        if (w0 != 0) goto B232;
         goto B40;
 
-    B18:
+    B230:
         AutoLiveUtility.GetCurrentConsecutiveAutoLiveRemainCount(/* … */);
-        if (x25 == 0) goto B212;
+        if (x21 == 0) goto B212;
         // cmp w0, #1
         if (ArmCondition.LT) goto B40;
-        // cmp w8, w9
+        // cmp w9, w8
         if (ArmCondition.GE) goto B40;
 
-    B21:
+    B232:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B212;
         _ = UserDataManager.UserColorfulPassV2;
         if (x0 == 0) goto B212;
         _ = UserColorfulPassV2.HasColorfulPass;
-        if ((w0 & (1UL << 0)) == 0) goto B46;
+        if ((w0 & (1UL << 0)) == 0) goto B53;
 
     B25:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -147,44 +148,35 @@ class AutoLiveUtility
         if (ArmCondition.LE) goto B52;
 
     B34:
-        if ((w8 & (1UL << 0)) != 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B233;
         UnresolvedCall();
         UnresolvedCall();
 
-    B36:
+    B233:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B38;
+        if (w9 != 0) goto B235;
         UnresolvedCall();
 
-    B38:
-        if (x19 == 0) goto B212;
+    B235:
+        if (x0 == 0) goto B212;
         UserDataManager.RemoveTemporaryCache(/* … */);
         AutoLiveUtility.ShowConsecutiveAutoLiveEndedLimitedMusicDialog(/* … */);
         goto B207;
 
     B40:
-        if ((w8 & (1UL << 0)) != 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B237;
         UnresolvedCall();
         UnresolvedCall();
 
-    B42:
+    B237:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B44;
+        if (w9 != 0) goto B239;
         UnresolvedCall();
 
-    B44:
-        if (x19 == 0) goto B212;
+    B239:
+        if (x0 == 0) goto B212;
         UserDataManager.RemoveTemporaryCache(/* … */);
         TailCall(Sekai.AutoLiveUtility.ShowConsecutiveAutoLiveCompleteDialog);
-
-    B46:
-        if ((w8 & (1UL << 0)) == 0) goto B76;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B77;
-
-    B48:
-        if (x19 != 0) goto B78;
-        goto B212;
 
     B50:
         if (w8 != 0) goto B33;
@@ -197,20 +189,35 @@ class AutoLiveUtility
 
     B52:
         if (w22 == 0) goto B59;
-        if ((w8 & (1UL << 0)) != 0) goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B243;
         UnresolvedCall();
         UnresolvedCall();
 
-    B55:
+    B243:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B57;
+        if (w9 != 0) goto B245;
         UnresolvedCall();
 
-    B57:
-        if (x19 == 0) goto B212;
+    B245:
+        if (x0 == 0) goto B212;
         UserDataManager.RemoveTemporaryCache(/* … */);
         AutoLiveUtility.RemoveConsecutiveAutoLiveFrontScreen(/* … */);
         goto B207;
+
+    B53:
+        if ((w8 & (1UL << 0)) != 0) goto B247;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B247:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B249;
+        UnresolvedCall();
+
+    B249:
+        if (x0 == 0) goto B212;
+        UserDataManager.RemoveTemporaryCache(/* … */);
+        TailCall(Sekai.AutoLiveUtility.ShowConsecutiveAutoLiveExpiredColorfulPassDialog);
 
     B59:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -219,7 +226,8 @@ class AutoLiveUtility
         if (ArmCondition.LE) goto B79;
         if (x8 == 0) goto B212;
         if (w8 != 0) goto B64;
-        if (w8 == 0) goto B115;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B115;
 
     B64:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -235,12 +243,12 @@ class AutoLiveUtility
     B68:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B82;
-        if ((w9 & (1UL << 0)) != 0) goto B72;
+        if ((w9 & (1UL << 0)) != 0) goto B252;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B73;
         goto B74;
 
-    B72:
+    B252:
         if ((w9 & (1UL << 0)) != 0) goto B74;
 
     B73:
@@ -255,20 +263,6 @@ class AutoLiveUtility
         UnresolvedCall();
         goto B68;
 
-    B76:
-        UnresolvedCall();
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B48;
-
-    B77:
-        UnresolvedCall();
-        if (x19 == 0) goto B212;
-
-    B78:
-        UserDataManager.RemoveTemporaryCache(/* … */);
-        TailCall(Sekai.AutoLiveUtility.ShowConsecutiveAutoLiveExpiredColorfulPassDialog);
-
     B79:
         if (x8 == 0) goto B207;
         CallIndirect(x9);
@@ -280,20 +274,20 @@ class AutoLiveUtility
 
     B82:
         UnresolvedCall();
-        if (w8 != 0) goto B84;
+        if (w8 != 0) goto B253;
         UnresolvedCall();
 
-    B84:
-        if (x24 != 0) goto B88;
-        if (w9 != 0) goto B87;
+    B253:
+        if (x1 != 0) goto B255;
+        if (w9 != 0) goto B254;
         UnresolvedCall();
 
-    B87:
+    B254:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B88:
+    B255:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B212;
@@ -306,21 +300,21 @@ class AutoLiveUtility
         if ((w0 & (1UL << 0)) == 0) goto B109;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B95;
+        if ((w9 & (1UL << 0)) != 0) goto B256;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B96;
-        goto B97;
+        goto B257;
 
-    B95:
-        if ((w9 & (1UL << 0)) != 0) goto B97;
+    B256:
+        if ((w9 & (1UL << 0)) != 0) goto B257;
 
     B96:
         UnresolvedCall();
 
-    B97:
+    B257:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B150;
+        if (x24 == 0) goto B150;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -330,7 +324,7 @@ class AutoLiveUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B91;
+        if (x24 == 0) goto B91;
         // cmp w8, #1
         if (ArmCondition.LT) goto B107;
         if (x22 == 0) goto B158;
@@ -357,7 +351,8 @@ class AutoLiveUtility
         if (ArmCondition.GE) goto B117;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B212;
-        if (w8 == 0) goto B115;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B115;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B212;
         _ = UserDataManager.CurrentTotalJewel;
@@ -654,9 +649,9 @@ class AutoLiveUtility
     public static bool CheckConsecutiveAutoLiveEnd(ConsecutiveAutoLiveData.RunMode runMode)
     {
         AutoLiveUtility.LoadConsecutiveAutoLiveData(/* … */);
-        // cmp w20, #1
+        // cmp w19, #1
         if (ArmCondition.EQ) goto B3;
-        if (w20 != 0) goto B5;
+        if (w19 != 0) goto B5;
         AutoLiveUtility.GetAutoLiveRemainingCount(/* … */);
         // cmp w0, #0
         return Result();
@@ -665,7 +660,7 @@ class AutoLiveUtility
         AutoLiveUtility.GetCurrentConsecutiveAutoLiveRemainCount(/* … */);
         if (x19 == 0) goto B6;
         // cmp w0, #1
-        // ccmp w8, w9, #0, ge
+        // ccmp w9, w8, #0, ge
         return Result();
 
     B5:
@@ -695,25 +690,25 @@ class AutoLiveUtility
         if (x0 == 0) goto B2;
 
     B2:
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B13;
 
-    B4:
-        if (x20 == 0) goto B8;
+    B10:
+        if (x0 == 0) goto B8;
 
-    B5:
+    B11:
         TailCall(Sekai.UserDataManager.AddTemporaryCache);
 
-    B6:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B10;
 
-    B7:
+    B13:
         UnresolvedCall();
-        if (x20 != 0) goto B5;
+        if (x21 != 0) goto B11;
 
     B8:
         UnresolvedCall();
@@ -856,23 +851,30 @@ class AutoLiveUtility
 
     public static bool IsCreatedConsecutiveAutoLiveData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w9 == 0) goto B12;
 
-    B4:
-        if (x19 == 0) goto B6;
+    B9:
+        if (x0 == 0) goto B3;
+
+    B10:
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
         // cmp x8, #0
         return Result();
 
-    B6:
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B9;
+
+    B12:
+        UnresolvedCall();
+        if (x20 != 0) goto B10;
+
+    B3:
         UnresolvedCall();
     }
 
@@ -914,7 +916,8 @@ class AutoLiveUtility
     {
         AutoLiveUtility.LoadConsecutiveAutoLiveData(/* … */);
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         // cmp w8, #1
 
     B3:
@@ -926,27 +929,32 @@ class AutoLiveUtility
 
     public static bool IsRunningConsecutiveAutoLive()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w9 == 0) goto B15;
 
-    B4:
-        if (x19 == 0) goto B8;
+    B11:
+        if (x0 == 0) goto B3;
+
+    B12:
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B7;
-        // cmp w8, #0
-        return Result();
 
     B7:
         return Result();
 
-    B8:
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B11;
+
+    B15:
+        UnresolvedCall();
+        if (x20 != 0) goto B12;
+
+    B3:
         UnresolvedCall();
     }
 
@@ -962,46 +970,53 @@ class AutoLiveUtility
 
     public static ConsecutiveAutoLiveData LoadConsecutiveAutoLiveData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w9 == 0) goto B12;
 
-    B4:
-        if (x19 == 0) goto B6;
+    B9:
+        if (x0 == 0) goto B3;
+
+    B10:
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
 
-    B6:
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B9;
+
+    B12:
+        UnresolvedCall();
+        if (x20 != 0) goto B10;
+
+    B3:
         UnresolvedCall();
     }
 
     public static void RemoveConsecutiveAutoLiveData()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B11;
 
-    B2:
-        if (x19 == 0) goto B6;
+    B8:
+        if (x0 == 0) goto B6;
 
-    B3:
+    B9:
         TailCall(Sekai.UserDataManager.RemoveTemporaryCache);
 
-    B4:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B8;
 
-    B5:
+    B11:
         UnresolvedCall();
-        if (x19 != 0) goto B3;
+        if (x20 != 0) goto B9;
 
     B6:
         UnresolvedCall();
@@ -1014,7 +1029,7 @@ class AutoLiveUtility
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B16;
         goto B14;
 
     B4:
@@ -1028,11 +1043,11 @@ class AutoLiveUtility
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B14;
 
-    B6:
+    B16:
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B19;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B20;
 
     B8:
         if (w8 != 0) goto B10;
@@ -1043,12 +1058,12 @@ class AutoLiveUtility
         if (x0 == 0) goto B14;
         TailCall(Sekai.ScreenManager.RemoveScreen);
 
-    B12:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B8;
 
-    B13:
+    B20:
         return;
 
     B14:
@@ -1061,25 +1076,25 @@ class AutoLiveUtility
         if (x0 == 0) goto B2;
 
     B2:
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B13;
 
-    B4:
-        if (x20 == 0) goto B8;
+    B10:
+        if (x0 == 0) goto B8;
 
-    B5:
+    B11:
         TailCall(Sekai.UserDataManager.AddTemporaryCache);
 
-    B6:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B10;
 
-    B7:
+    B13:
         UnresolvedCall();
-        if (x20 != 0) goto B5;
+        if (x21 != 0) goto B11;
 
     B8:
         UnresolvedCall();
@@ -1087,25 +1102,25 @@ class AutoLiveUtility
 
     public static void SaveConsecutiveAutoLiveData(ConsecutiveAutoLiveData data)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B11;
 
-    B2:
-        if (x20 == 0) goto B6;
+    B8:
+        if (x0 == 0) goto B6;
 
-    B3:
+    B9:
         TailCall(Sekai.UserDataManager.AddTemporaryCache);
 
-    B4:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B8;
 
-    B5:
+    B11:
         UnresolvedCall();
-        if (x20 != 0) goto B3;
+        if (x21 != 0) goto B9;
 
     B6:
         UnresolvedCall();
@@ -1176,14 +1191,14 @@ class AutoLiveUtility
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B7;
+        if (x21 == 0) goto B7;
         TailCall(Sekai.ScreenManager.ShowSubWindowDialog<object>);
 
     B7:

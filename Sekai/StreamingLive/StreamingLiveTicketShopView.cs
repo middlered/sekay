@@ -32,19 +32,19 @@ class StreamingLiveTicketShopView
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B7;
+        if (x20 == 0) goto B4;
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         AssetBundleNames.GetStreamingLiveTicketName(/* … */);
-        if (x21 == 0) goto B7;
+        if (x21 == 0) goto B4;
         UI.UITextureLoader.Load(/* … */);
         StreamingLive.StreamingLiveTicketShopView.SetupExchangeButtons(/* … */);
         return;
 
-    B7:
+    B4:
         UnresolvedCall();
     }
 
@@ -58,50 +58,51 @@ class StreamingLiveTicketShopView
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B20;
+        if (x19 == 0) goto B14;
         // cmp w8, #1
         if (ArmCondition.LT) goto B19;
         goto B6;
 
-    B5:
+    B22:
+        UnresolvedCall();
         // cmp x21, x8
         if (ArmCondition.GE) goto B19;
 
     B6:
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B14;
         // cmp x21, x8
         if (ArmCondition.GE) goto B11;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         // cmp x21, x8
-        if (ArmCondition.HS) goto B21;
-        if (x0 == 0) goto B20;
+        if (ArmCondition.HS) goto B20;
+        if (x0 == 0) goto B14;
         StreamingLive.ExchangeButtonView.SetupView(/* … */);
-        goto B5;
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B6;
+        goto B19;
 
     B11:
-        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B14;
         // cmp x21, x9
-        if (ArmCondition.HS) goto B21;
-        if (w8 != 0) goto B15;
+        if (ArmCondition.HS) goto B20;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B15:
+    B27:
         UnityEngine.Object.Instantiate<object>(/* … */);
         // cmp x21, x8
-        if (ArmCondition.HS) goto B21;
-        if (x0 == 0) goto B20;
+        if (ArmCondition.HS) goto B20;
+        if (x0 == 0) goto B14;
         StreamingLive.ExchangeButtonView.SetupView(/* … */);
-        if (x0 == 0) goto B20;
+        if (x0 != 0) goto B22;
+
+    B14:
         UnresolvedCall();
-        goto B5;
 
     B19:
         return;
 
     B20:
-        UnresolvedCall();
-
-    B21:
         UnresolvedCall();
     }
 

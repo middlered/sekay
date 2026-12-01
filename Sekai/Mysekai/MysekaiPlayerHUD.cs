@@ -10,15 +10,19 @@ class MysekaiPlayerHUD
 
     public void Destroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B9;
+
+    B7:
         TailCall(UnityEngine.Object.Destroy);
 
-    B4:
+    B8:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B7;
+
+    B9:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
@@ -59,16 +63,16 @@ class MysekaiPlayerHUD
 
     public void OnDisable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.UserDataManager.remove_OnUpdateFriend);
 
     B4:
@@ -77,16 +81,16 @@ class MysekaiPlayerHUD
 
     public void OnEnable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.UserDataManager.add_OnUpdateFriend);
 
     B4:
@@ -147,15 +151,15 @@ class MysekaiPlayerHUD
         if (w0 == 0) goto B10;
 
     B3:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B5:
+    B19:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B7:
+    B21:
         TailCall(UnityEngine.Object.Destroy);
 
     B8:
@@ -214,7 +218,7 @@ class MysekaiPlayerHUD
     B2:
         // cmp w8, w20
         if (ArmCondition.EQ) goto B11;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -260,11 +264,12 @@ class MysekaiPlayerHUD
 
     private void UpdateColor()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B9;
+    B48:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -374,27 +379,28 @@ class MysekaiPlayerHUD
 
     public void UpdateHud()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B48;
+    B52:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B48;
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B11;
 
     B5:
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
 
-    B7:
+    B53:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B55;
         UnresolvedCall();
 
-    B9:
+    B55:
         TailCall(UnityEngine.Object.Destroy);
 
     B10:
@@ -405,15 +411,16 @@ class MysekaiPlayerHUD
     B11:
         if (x8 == 0) goto B14;
         CallIndirect(x9);
-        if (x8 != 0) goto B15;
+        if (x8 != 0) goto B56;
         goto B16;
 
     B14:
         if (x8 == 0) goto B16;
 
-    B15:
+    B56:
         CallIndirect(x9);
-        if (w8 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
 
     B16:
         if (w8 == 0) goto B23;
@@ -424,7 +431,6 @@ class MysekaiPlayerHUD
     B19:
         if (x8 == 0) goto B49;
         CallIndirect(x9);
-        // cmp w8, #0
         if (w8 != 0) goto B25;
         goto B24;
 
@@ -447,14 +453,15 @@ class MysekaiPlayerHUD
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B51;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w21 == 0) goto B48;
+        if ((w21 & (1UL << 0)) == 0) goto B48;
         if (x8 == 0) goto B34;
         CallIndirect(x9);
-        if (w8 == 0) goto B34;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
         if (x0 == 0) goto B51;
         _ = UnityEngine.Transform.position;
         Mysekai.MysekaiPlayerHUD.LobbyToUIPosition(/* … */);
-        if (x21 != 0) goto B36;
+        if (x21 != 0) goto B60;
         goto B51;
 
     B34:
@@ -463,9 +470,9 @@ class MysekaiPlayerHUD
         Mysekai.MysekaiPlayerHUD.LobbyToUIPosition(/* … */);
         if (x21 == 0) goto B51;
 
-    B36:
+    B60:
         UnityEngine.Transform.set_position(/* … */);
-        if (w8 != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
     B38:
@@ -474,7 +481,8 @@ class MysekaiPlayerHUD
         if ((w20 & (1UL << 0)) == 0) goto B48;
         if (x8 == 0) goto B44;
         CallIndirect(x9);
-        if (w8 == 0) goto B44;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B44;
         if (x0 == 0) goto B51;
         _ = UnityEngine.Transform.position;
         goto B46;

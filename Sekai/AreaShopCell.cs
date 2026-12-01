@@ -64,14 +64,14 @@ class AreaShopCell
         if (ArmCondition.LT) goto B18;
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B20:
+    B27:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B26;
+        if (x21 == 0) goto B26;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
@@ -91,13 +91,13 @@ class AreaShopCell
 
     private void OnClickDetailOK()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
+        if (w8 == 0) goto B5;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B5;
-        if (w8 != 0) goto B7;
+        if (ArmCondition.NE) goto B7;
         goto B6;
 
     B5:
@@ -111,7 +111,7 @@ class AreaShopCell
 
     public void Setup(AreaShopCell.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B132;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -139,17 +139,17 @@ class AreaShopCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B132:
         UnresolvedCall();
         if (x8 == 0) goto B129;
         if (x8 == 0) goto B129;
         if (x0 == 0) goto B129;
         CallIndirect(x9);
         if (x8 == 0) goto B129;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B135;
         UnresolvedCall();
 
-    B8:
+    B135:
         CardUtility.GetAreaItemRate(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
@@ -229,23 +229,17 @@ class AreaShopCell
         if (x8 == 0) goto B129;
         if (x8 == 0) goto B129;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B57;
+        if ((w0 & (1UL << 0)) == 0) goto B63;
         if (x0 == 0) goto B129;
         goto B82;
 
     B54:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B60;
+        if ((w0 & (1UL << 0)) == 0) goto B57;
         if (x0 == 0) goto B129;
         goto B75;
 
     B57:
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B63;
-        if (x0 == 0) goto B129;
-        goto B82;
-
-    B60:
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B66;
         if (x0 == 0) goto B129;
@@ -265,7 +259,7 @@ class AreaShopCell
 
     B69:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B76;
+        if ((w0 & (1UL << 0)) == 0) goto B136;
         if (x0 == 0) goto B129;
         goto B82;
 
@@ -277,6 +271,12 @@ class AreaShopCell
     B75:
         AtlasImage.set_SpriteName(/* … */);
         goto B83;
+
+    B136:
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B76;
+        if (x0 == 0) goto B129;
+        goto B82;
 
     B76:
         System.String.op_Equality(/* … */);
@@ -395,28 +395,28 @@ class AreaShopCell
 
     public Texture get_ImageTexture()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsLock()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsSoldOut()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -427,10 +427,10 @@ class AreaShopCell
 
     public MasterAreaItem get_Master()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

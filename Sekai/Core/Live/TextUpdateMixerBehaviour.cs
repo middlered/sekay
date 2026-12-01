@@ -98,7 +98,8 @@ class TextUpdateMixerBehaviour
         if (ArmCondition.GT) goto B3;
         // cmp w9, w8
         if (ArmCondition.LT) goto B14;
-        if (w10 == 0) goto B13;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B13;
 
     B13:
 
@@ -117,10 +118,10 @@ class TextUpdateMixerBehaviour
         // fcmp s8, s1
         if (ArmCondition.PL) goto B3;
         if (x21 == 0) goto B28;
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B21:
+    B31:
         if (w8 != 0) goto B23;
         UnresolvedCall();
 

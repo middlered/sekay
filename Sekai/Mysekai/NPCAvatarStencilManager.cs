@@ -33,12 +33,12 @@ class NPCAvatarStencilManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -69,23 +69,23 @@ class NPCAvatarStencilManager
 
     B18:
         UnresolvedCall();
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
 
-    B24:
+    B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B16;
         UnresolvedCall();
 
-    B27:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

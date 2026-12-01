@@ -10,7 +10,7 @@ class MasterUnitStory
 
     public MasterUnitStoryChapter GetChapter(int chapterId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -34,7 +34,7 @@ class MasterUnitStory
 
     public int GetUnitStoryEpisodeGroupId()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

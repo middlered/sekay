@@ -27,11 +27,11 @@ class ChallengeLiveItemRewardState
 
     public override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
@@ -52,17 +52,17 @@ class ChallengeLiveItemRewardState
 
     private UniTask OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1248 bytes, 79 blocks, 33 conditional branches.
+        // Async MoveNext: 1188 bytes, 76 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveMusicAchievementButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveProgressButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowRankUpSubWindow x1
-        // Generated implementations: 2, 1260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1200 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,10 +72,10 @@ class ChallengeLiveItemRewardState
 
     protected override void OnNextProgress()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Result.ScreenLayerChallengeLiveResult.ChangeStateTo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -92,10 +92,10 @@ class ChallengeLiveItemRewardState
         // Async call: Sekai.Result.ResultCharacter3D.MovePosition x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Generated implementations: 2, 1092 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -14,10 +14,10 @@ class MasterMusicVocalCharacter
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         if (w8 == 0) goto B6;
 
@@ -37,11 +37,11 @@ class MasterMusicVocalCharacter
 
     public void OnAfterDeserialize()
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B5;
         System.String.Intern(/* … */);
         TailCall(Unresolved);
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 

@@ -10,15 +10,16 @@ class MysekaiInventoryScrapFixtureDialog
 
     private UniTask SetCellData()
     {
-        // Async MoveNext: 1072 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1116 bytes, 73 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
+        // Async call: Sekai.Mysekai.UIPartsFixtureThumbnail.Setup x1
         // Async call: Sekai.UIPartsItemThumbnail.Setup x1
         // Async call: Sekai.UIPartsItemThumbnail.ShowInnerText x1
-        // Generated implementations: 2, 1084 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1128 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -43,13 +44,13 @@ class MysekaiInventoryScrapFixtureDialog
 
     public UniTask Setup(UIPartsSelectNumberItemCell.ViewData viewData, string description, UIPartsFixtureThumbnail.FixtureThumbnailData data, int selectedNum)
     {
-        // Async MoveNext: 1024 bytes, 65 blocks, 29 conditional branches.
+        // Async MoveNext: 1008 bytes, 62 blocks, 26 conditional branches.
         // Async call: Sekai.MysekaiInventoryScrapFixtureDialog.SetupBase x1
         // Async call: Sekai.MysekaiInventoryScrapFixtureDialog.SetupFixture x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -62,13 +63,13 @@ class MysekaiInventoryScrapFixtureDialog
 
     public UniTask Setup(UIPartsSelectNumberItemCell.ViewData viewData, string description, string word, string title, ResourceBoxDetail resourceBoxDetail, int selectedNum)
     {
-        // Async MoveNext: 1028 bytes, 65 blocks, 29 conditional branches.
+        // Async MoveNext: 992 bytes, 62 blocks, 26 conditional branches.
         // Async call: Sekai.MysekaiInventoryScrapFixtureDialog.SetupBase x1
         // Async call: Sekai.MysekaiInventoryScrapFixtureDialog.SetupOther x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -83,15 +84,15 @@ class MysekaiInventoryScrapFixtureDialog
 
     private UniTask SetupBase(UIPartsSelectNumberItemCell.ViewData viewData, string description)
     {
-        // Async MoveNext: 1464 bytes, 89 blocks, 37 conditional branches.
+        // Async MoveNext: 1404 bytes, 86 blocks, 34 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiInventoryUtility.SetSelectedNum x1
         // Async call: System.Int32.ToString x2
         // Async call: System.String.op_Inequality x1
-        // Generated implementations: 2, 1476 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1416 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

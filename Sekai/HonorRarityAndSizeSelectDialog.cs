@@ -10,7 +10,7 @@ class HonorRarityAndSizeSelectDialog
 
     protected override void Awake()
     {
-        // Generated implementations: 4, 2552 bytes total.
+        // Generated implementations: 4, 2576 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -44,10 +44,10 @@ class HonorRarityAndSizeSelectDialog
 
     public void ChangeDecideButtonSE(string seName)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.ChangeOtherSE);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -145,18 +145,18 @@ class HonorRarityAndSizeSelectDialog
 
     private void OnToggleValueChanged(CustomToggle toggle, bool value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B16;
+    B17:
+        if (x21 == 0) goto B16;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
 
-    B5:
-        if (x23 == 0) goto B16;
+    B2:
+        if (x22 == 0) goto B16;
         UnityEngine.UI.Toggle.set_isOn(/* … */);
         if (x0 != 0) goto B13;
         goto B16;
@@ -164,7 +164,7 @@ class HonorRarityAndSizeSelectDialog
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B2;
 
     B9:
         if (w8 == 0) goto B14;
@@ -194,7 +194,7 @@ class HonorRarityAndSizeSelectDialog
     public void Setup(HonorUtility.HonorGroupData data)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B114;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -210,19 +210,19 @@ class HonorRarityAndSizeSelectDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B114:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x19 == 0) goto B68;
-        if (w8 == 0) goto B6;
-        if (x23 != 0) goto B10;
+        if (w8 == 0) goto B116;
+        if (x22 != 0) goto B117;
         goto B7;
 
-    B6:
+    B116:
         UnresolvedCall();
-        if (x23 != 0) goto B10;
+        if (x22 != 0) goto B117;
 
     B7:
         if (w9 != 0) goto B9;
@@ -233,27 +233,27 @@ class HonorRarityAndSizeSelectDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B117:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B69;
-        if (x9 == 0) goto B15;
+        if (x9 == 0) goto B118;
 
     B13:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B118:
         UnresolvedCall();
-        goto B17;
+        goto B119;
 
     B16:
 
-    B17:
-        CallIndirect(x8);
+    B119:
+        CallIndirect(x9);
 
-    B18:
-        if (x23 == 0) goto B57;
+    B120:
+        if (x21 == 0) goto B57;
         if (x9 == 0) goto B23;
 
     B21:
@@ -270,7 +270,7 @@ class HonorRarityAndSizeSelectDialog
     B25:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B47;
-        if (x23 == 0) goto B59;
+        if (x21 == 0) goto B58;
         if (x9 == 0) goto B31;
 
     B29:
@@ -286,12 +286,12 @@ class HonorRarityAndSizeSelectDialog
 
     B33:
         CallIndirect(x8);
-        if (x0 == 0) goto B61;
-        if (x8 == 0) goto B58;
+        if (x0 == 0) goto B62;
+        if (x8 == 0) goto B59;
         System.Int32.ToString(/* … */);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x8 == 0) goto B64;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B60;
         HonorSettingCell.Setup(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -301,11 +301,11 @@ class HonorRarityAndSizeSelectDialog
 
     B39:
         if (x8 == 0) goto B63;
-        if (x8 == 0) goto B60;
+        if (x8 == 0) goto B61;
         _ = HonorUtility.HonorGroupData.MainViewData;
         if (x0 == 0) goto B65;
         if (x8 == 0) goto B66;
-        // cmp w24, w8
+        // cmp w22, w8
         if (ArmCondition.NE) goto B45;
         HonorSettingCell.set_IsSelected(/* … */);
         UnresolvedCall();
@@ -313,7 +313,7 @@ class HonorRarityAndSizeSelectDialog
     B45:
         if (x0 == 0) goto B67;
         UnresolvedCall();
-        goto B18;
+        goto B120;
 
     B47:
         if (x20 == 0) goto B55;

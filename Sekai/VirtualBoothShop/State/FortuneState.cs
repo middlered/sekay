@@ -35,13 +35,13 @@ class FortuneState
 
     private void CallGameAsync(MasterOmikujiGroup omikujiGroup, MasterOmikujiCost cost)
     {
-        // Async MoveNext: 836 bytes, 47 blocks, 21 conditional branches.
+        // Async MoveNext: 792 bytes, 44 blocks, 18 conditional branches.
         // Async call: Sekai.LotteryGame.LotteryGameUtility.RunGameAsync x1
-        // Generated implementations: 2, 848 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 804 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -52,7 +52,7 @@ class FortuneState
 
     private void CheckExecute(int dataIndex)
     {
-        // Generated implementations: 2, 424 bytes total.
+        // Generated implementations: 2, 416 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -283,10 +283,10 @@ class FortuneState
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B60;
         UnresolvedCall();
 
-    B19:
+    B60:
         CP.LogUtility.LogError(/* … */);
 
     B20:

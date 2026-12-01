@@ -48,7 +48,65 @@ class UIPartsWorldBloomChapterCellGroup
         UnresolvedCall();
     }
 
-    public void Setup(IReadOnlyList<UIPartsWorldBloomChapterCell.ViewData> viewDataList, int startIndex, bool isWide)
+    private UIPartsWorldBloomChapterCell GetCellPrefab(UIPartsWorldBloomEventTopGroupViewModel.ChapterCountType chapterCountType)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B15;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B6;
+        if (w20 != 0) goto B7;
+        return Result();
+
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+
+    B9:
+        if (w8 == 0) goto B18;
+
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B11:
+        UnresolvedCall();
+
+    B12:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        CP.LogUtility.LogError(/* … */);
+
+    B15:
+        return Result();
+
+    B16:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+
+    B17:
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+
+    B18:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        goto B12;
+    }
+
+    public void Setup(IReadOnlyList<UIPartsWorldBloomChapterCell.ViewData> viewDataList, int startIndex, UIPartsWorldBloomEventTopGroupViewModel.ChapterCountType chapterCountType)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -69,7 +127,11 @@ class UIPartsWorldBloomChapterCellGroup
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B48;
         UnityEngine.GameObject.SetActive(/* … */);
-        // cmp w22, #0
+        if (x0 == 0) goto B48;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B48;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UI.WorldBloom.UIPartsWorldBloomChapterCellGroup.GetCellPrefab(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B48;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -77,12 +139,12 @@ class UIPartsWorldBloomChapterCellGroup
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -129,28 +191,28 @@ class UIPartsWorldBloomChapterCellGroup
 
     B29:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x9 == 0) goto B33;
+        if (x9 == 0) goto B61;
 
     B31:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.EQ) goto B62;
         if (ArmCondition.NE) goto B31;
 
-    B33:
+    B61:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x27 != 0) goto B36;
+        if (x24 != 0) goto B36;
         goto B48;
 
-    B35:
+    B62:
         CallIndirect(x8);
-        if (x27 == 0) goto B48;
+        if (x24 == 0) goto B48;
 
     B36:
-        if ((w8 & (1UL << 0)) != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
 
-    B38:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -180,21 +242,19 @@ class UIPartsWorldBloomChapterCellGroup
 
     B49:
         UnresolvedCall();
-        goto B51;
         goto B52;
-
-    B51:
+        goto B52;
 
     B52:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B55;
+        if (ArmCondition.NE) goto B68;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 == 0) goto B18;
         UnresolvedCall();
 
-    B55:
+    B68:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

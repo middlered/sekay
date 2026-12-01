@@ -46,15 +46,15 @@ class MysekaiConvertFixtureSlotCellTimerView
 
     public void Refresh(MysekaiConvertFurnitureSlotModel slotModel)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B8;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         TailCall(Sekai.Mysekai.MysekaiConvertFixtureSlotCellTimerView.RefreshInProcessing);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -81,19 +81,31 @@ class MysekaiConvertFixtureSlotCellTimerView
     {
         UnresolvedCall();
         if (x21 == 0) goto B9;
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B8;
-        TailJumpIndirect(x10);
-        Mysekai.MysekaiConvertFixtureSlotCellTimerView.SetupInLocked(/* … */);
-        goto B8;
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B13;
+        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         Mysekai.MysekaiConvertFixtureSlotCellTimerView.SetupInReady(/* … */);
         goto B8;
+
+    B13:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B5;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B8;
+        Mysekai.MysekaiConvertFixtureSlotCellTimerView.SetupInComplete(/* … */);
+        goto B8;
+
+    B3:
+        Mysekai.MysekaiConvertFixtureSlotCellTimerView.SetupInLocked(/* … */);
+        goto B8;
+
+    B5:
         Extensions.GraphicExtensions.SetOpacity(/* … */);
         if (x0 == 0) goto B9;
         UI.CustomButton.SetActive(/* … */);
         Mysekai.MysekaiConvertFixtureSlotCellTimerView.RefreshInProcessing(/* … */);
-        goto B8;
-        Mysekai.MysekaiConvertFixtureSlotCellTimerView.SetupInComplete(/* … */);
 
     B8:
         UnresolvedCall();

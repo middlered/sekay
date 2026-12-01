@@ -48,12 +48,12 @@ class UniqueControlFaceData
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -150,12 +150,12 @@ class UniqueControlFaceData
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -197,24 +197,24 @@ class UniqueControlFaceData
 
     B21:
         UnresolvedCall();
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
 
-    B28:
+    B33:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B17;
         UnresolvedCall();
 
-    B31:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -244,12 +244,12 @@ class UniqueControlFaceData
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -291,25 +291,25 @@ class UniqueControlFaceData
 
     B21:
         UnresolvedCall();
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
 
-    B29:
+    B34:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B17;
         UnresolvedCall();
 
-    B32:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

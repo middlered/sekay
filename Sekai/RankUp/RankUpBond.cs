@@ -43,17 +43,17 @@ class RankUpBond
 
     public UniTask Play(CancellationToken token)
     {
-        // Async MoveNext: 1452 bytes, 85 blocks, 35 conditional branches.
+        // Async MoveNext: 1388 bytes, 82 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.CharacterUtility.GetCharacterUnitColor x1
         // Async call: Sekai.ScreenLayerLive2DCharacter.ShowCharacter x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1464 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1400 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -64,13 +64,13 @@ class RankUpBond
 
     public UniTask Setup(int characterId1, int characterId2, int beforeRank, int afterRank, int live2DSortingOrder)
     {
-        // Async MoveNext: 1192 bytes, 70 blocks, 32 conditional branches.
+        // Async MoveNext: 1132 bytes, 67 blocks, 29 conditional branches.
         // Async call: Sekai.UIPartsBondRankBadge.Setup x2
-        // Generated implementations: 2, 1204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1144 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -80,7 +80,7 @@ class RankUpBond
 
     private UniTask SetupLive2DAsync(int sortingOrder)
     {
-        // Async MoveNext: 2352 bytes, 150 blocks, 55 conditional branches.
+        // Async MoveNext: 2316 bytes, 147 blocks, 52 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.BondsUtility.GenerateViewUnitType x1
@@ -97,11 +97,11 @@ class RankUpBond
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 4, 2444 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2408 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

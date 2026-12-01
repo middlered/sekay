@@ -78,7 +78,7 @@ class MasterMysekaiFixtureGameCharacterGroupPerformanceBonusModel
 
     private void SetFixtureBonusTargetCharacterId()
     {
-        // Generated implementations: 2, 132 bytes total.
+        // Generated implementations: 2, 128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -107,20 +107,20 @@ class MasterMysekaiFixtureGameCharacterGroupPerformanceBonusModel
         if (x0 == 0) goto B53;
         MasterDataManager.GetMysekaiFixtureGameCharacterGroupsById(/* … */);
         if (x0 == 0) goto B30;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B56;
         UnresolvedCall();
 
-    B7:
-        if (x22 != 0) goto B11;
-        if (w9 != 0) goto B10;
+    B56:
+        if (x21 != 0) goto B60;
+        if (w10 != 0) goto B59;
         UnresolvedCall();
 
-    B10:
+    B59:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B60:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B53;
@@ -142,10 +142,10 @@ class MasterMysekaiFixtureGameCharacterGroupPerformanceBonusModel
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B62;
         UnresolvedCall();
 
-    B21:
+    B62:
         CP.LogUtility.LogError(/* … */);
 
     B22:
@@ -198,10 +198,10 @@ class MasterMysekaiFixtureGameCharacterGroupPerformanceBonusModel
         UnresolvedCall();
 
     B41:
-        if (w8 != 0) goto B43;
+        if (w8 != 0) goto B64;
         UnresolvedCall();
 
-    B43:
+    B64:
         CP.LogUtility.LogError(/* … */);
 
     B44:

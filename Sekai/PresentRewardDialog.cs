@@ -25,10 +25,10 @@ class PresentRewardDialog
         UI.PresentRewardCell.Setup(/* … */);
         return;
 
-    B7:
+    B8:
         UnresolvedCall();
 
-    B8:
+    B7:
         UnresolvedCall();
     }
 
@@ -54,7 +54,7 @@ class PresentRewardDialog
 
     private void ResetListViewContentPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -67,7 +67,7 @@ class PresentRewardDialog
 
     private UniTask SetCellData()
     {
-        // Async MoveNext: 1984 bytes, 118 blocks, 52 conditional branches.
+        // Async MoveNext: 1904 bytes, 112 blocks, 46 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.UI.ListView.CreateViewItem x1
@@ -75,11 +75,11 @@ class PresentRewardDialog
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2004 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1924 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -89,12 +89,12 @@ class PresentRewardDialog
 
     public UniTask Setup(List<UserPresentData> presents)
     {
-        // Async MoveNext: 1112 bytes, 62 blocks, 28 conditional branches.
-        // Generated implementations: 2, 1124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1064 bytes, 59 blocks, 25 conditional branches.
+        // Generated implementations: 2, 1076 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

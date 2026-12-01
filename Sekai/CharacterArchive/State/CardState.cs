@@ -5,7 +5,7 @@ class CardState
 {
     public CardState(ScreenLayerCharacterArchive owner, CharacterArchivePageBase targetPage, Action<bool> setActiveInfoButton)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -16,7 +16,7 @@ class CardState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -156,7 +156,7 @@ class CardState
 
     private List<CharacterArchiveCardCell.ViewData> CreateShowViewData(CharacterArchiveSortFilterData setting)
     {
-        // Generated implementations: 6, 380 bytes total.
+        // Generated implementations: 6, 364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -199,25 +199,25 @@ class CardState
     B10:
         if (ArmCondition.EQ) goto B22;
         if (w8 != 0) goto B42;
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B51;
         UnresolvedCall();
 
-    B14:
-        if (x20 != 0) goto B18;
-        if (w9 != 0) goto B17;
+    B51:
+        if (x1 != 0) goto B18;
+        if (w9 != 0) goto B52;
         UnresolvedCall();
 
-    B17:
+    B52:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B18:
-        goto B40;
+        goto B56;
 
     B19:
-        if (w8 == 0) goto B35;
-        if (x20 != 0) goto B39;
+        if (w8 == 0) goto B54;
+        if (x1 != 0) goto B39;
         goto B36;
 
     B22:
@@ -256,22 +256,22 @@ class CardState
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         goto B41;
 
-    B35:
+    B54:
         UnresolvedCall();
-        if (x20 != 0) goto B39;
+        if (x1 != 0) goto B39;
 
     B36:
-        if (w9 != 0) goto B38;
+        if (w9 != 0) goto B55;
         UnresolvedCall();
 
-    B38:
+    B55:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B39:
 
-    B40:
+    B56:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B41:
@@ -308,11 +308,11 @@ class CardState
 
     private SortFilterDisplayStatus CreateSortFilterDisplayStatus()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         CallConstructor<CharacterArchive.SortFilterDisplayStatus>(/* … */);
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -357,7 +357,7 @@ class CardState
 
     private List<CharacterArchiveCardCell.ViewData> CreateViewData()
     {
-        // Generated implementations: 1, 252 bytes total.
+        // Generated implementations: 1, 248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -383,22 +383,24 @@ class CardState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B56;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B73;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B75;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B73:
         UnresolvedCall();
-        goto B10;
+        CallIndirect(x9);
+        if (x0 != 0) goto B11;
+        goto B50;
 
-    B9:
-
-    B10:
-        CallIndirect(x8);
+    B75:
+        CallIndirect(x9);
         if (x0 == 0) goto B50;
+
+    B11:
         goto B13;
 
     B12:
@@ -437,12 +439,12 @@ class CardState
 
     B27:
         CallIndirect(x8);
-        if ((w9 & (1UL << 0)) != 0) goto B30;
+        if ((w9 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B31;
         goto B32;
 
-    B30:
+    B76:
         if ((w9 & (1UL << 0)) != 0) goto B32;
 
     B31:
@@ -520,26 +522,26 @@ class CardState
 
     B57:
         UnresolvedCall();
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
 
-    B67:
+    B77:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B71;
+        if (ArmCondition.NE) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B41;
         goto B48;
 
-    B71:
+    B79:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -547,34 +549,34 @@ class CardState
 
     public override void Dispose()
     {
-        if (x8 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if (x8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B3:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B4:
+    B8:
         return;
     }
 
     private UniTask DisposeAsync()
     {
-        // Async MoveNext: 984 bytes, 58 blocks, 21 conditional branches.
+        // Async MoveNext: 944 bytes, 56 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.CharacterArchive.State.BaseCharacterArchivePageState.DisposeAsset x3
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 996 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 956 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -667,13 +669,11 @@ class CardState
 
     public override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        CharacterArchive.State.BaseCharacterArchivePageState.OnExit(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        CharacterArchive.State.BaseCharacterArchivePageState.ClearRefreshCoroutine(/* … */);
         if (w8 == 0) goto B9;
+
+    B3:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
 
@@ -690,6 +690,12 @@ class CardState
         if (x0 == 0) goto B11;
         TailCall(Unresolved);
 
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        CharacterArchive.State.BaseCharacterArchivePageState.ClearRefreshCoroutine(/* … */);
+        if (w8 != 0) goto B3;
+
     B9:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
@@ -704,7 +710,7 @@ class CardState
 
     private void OnSelectedItem(int pageIndex, int dataIndex)
     {
-        // Async MoveNext: 1292 bytes, 77 blocks, 25 conditional branches.
+        // Async MoveNext: 1288 bytes, 77 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.CharacterArchiveCardLockSubWindowDialog.Setup x1
         // Async call: Sekai.Menu.ScreenLayerCardViewer.ViewData..ctor x1
@@ -716,11 +722,11 @@ class CardState
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
-        // Generated implementations: 4, 1688 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1684 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -764,14 +770,14 @@ class CardState
         UnresolvedCall();
         UnresolvedCall();
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B9;
+        if (x23 == 0) goto B9;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B9;
@@ -785,14 +791,14 @@ class CardState
 
     private void RefreshAllPage()
     {
-        // Generated implementations: 1, 400 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 396 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
         CharacterArchive.State.CardState.CreateShowViewData(/* … */);
         UnresolvedCall();
@@ -801,14 +807,14 @@ class CardState
         // cmp w8, #0
         CharacterArchive.ScreenLayerCharacterArchive.SetActiveNoContentsMessage(/* … */);
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
         if (w8 == 0) goto B10;
 
     B7:
         if (x20 != 0) goto B11;
         goto B18;
 
-    B9:
+    B22:
         UnresolvedCall();
         if (w8 != 0) goto B7;
 

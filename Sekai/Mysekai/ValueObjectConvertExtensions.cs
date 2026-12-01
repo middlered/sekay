@@ -35,7 +35,7 @@ class ValueObjectConvertExtensions
 
     public static LocationData GetLocation(Grid2DIndex gridIndex, GridType gridType, GridBound bound)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w9 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -49,13 +49,12 @@ class ValueObjectConvertExtensions
 
     public static LocationData GetLocation(GridPosition grid)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w9 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B4;
-        Mysekai.LocationTable.Get(/* … */);
-        return Result();
+        TailCall(Sekai.Mysekai.LocationTable.Get);
 
     B4:
         UnresolvedCall();
@@ -63,10 +62,10 @@ class ValueObjectConvertExtensions
 
     public static void Setup(LocationTable locationTable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -168,7 +167,8 @@ class ValueObjectConvertExtensions
         if ((w19 & (1UL << 4)) != 0) goto B29;
         if ((w19 & (1UL << 5)) != 0) goto B29;
         if ((w19 & (1UL << 7)) != 0) goto B40;
-        if ((w19 & (1UL << 6)) != 0) goto B49;
+        // cmp w19, #0x40
+        if (ArmCondition.HS) goto B49;
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
@@ -370,42 +370,61 @@ class ValueObjectConvertExtensions
 
     public static GridPosition ToGrid3D(Grid2DPosition position, GridType gridType, GridBound bound)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B20;
-        TailJumpIndirect(x10);
-        CallConstructor<Mysekai.GridPosition>(/* … */);
-        return Result();
+    B22:
+        // cmp w22, #2
+        if (ArmCondition.LE) goto B29;
+        // cmp w22, #3
+        if (ArmCondition.EQ) goto B8;
+        // cmp w22, #4
+        if (ArmCondition.EQ) goto B15;
+        // cmp w22, #5
+        if (ArmCondition.NE) goto B20;
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        goto B32;
+
+    B29:
+        // cmp w22, #1
+        if (ArmCondition.EQ) goto B35;
+        // cmp w22, #2
+        if (ArmCondition.NE) goto B20;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
     B7:
-        goto B11;
+        goto B31;
+
+    B8:
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
     B10:
 
-    B11:
-        goto B19;
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
+    B31:
+        goto B33;
 
-    B14:
-        goto B18;
+    B15:
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
 
-    B18:
+    B32:
 
-    B19:
+    B33:
         CallConstructor<Mysekai.GridPosition>(/* … */);
+
+    B34:
         return Result();
+
+    B35:
+        CallConstructor<Mysekai.GridPosition>(/* … */);
+        goto B34;
 
     B20:
         UnresolvedCall();
@@ -486,11 +505,11 @@ class ValueObjectConvertExtensions
 
     public static Grid2DPosition ToWallGridPosition(GridPosition grid, MysekaiLayoutType layoutType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         Mysekai.BitUtility.HasAnyFlag<__Il2CppFullySharedGenericStructType>(/* … */);
         if (w0 == 0) goto B6;
         if (w8 != 0) goto B5;

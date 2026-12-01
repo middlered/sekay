@@ -71,30 +71,30 @@ class PairNoteLineView
     B20:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B23;
+        if (x0 != 0) goto B66;
         goto B65;
 
     B22:
         CallIndirect(x8);
         if (x0 == 0) goto B65;
 
-    B23:
-        if (x9 == 0) goto B27;
+    B66:
+        if (x9 == 0) goto B67;
 
     B25:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B29;
+        if (ArmCondition.EQ) goto B68;
         if (ArmCondition.NE) goto B25;
 
-    B27:
+    B67:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w21, w0
         if (ArmCondition.GE) goto B8;
         goto B30;
 
-    B29:
-        CallIndirect(x8);
+    B68:
+        CallIndirect(x9);
         // cmp w21, w0
         if (ArmCondition.GE) goto B8;
 
@@ -129,30 +129,30 @@ class PairNoteLineView
     B41:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B44;
+        if (x0 != 0) goto B69;
         goto B65;
 
     B43:
         CallIndirect(x8);
         if (x0 == 0) goto B65;
 
-    B44:
-        if (x9 == 0) goto B48;
+    B69:
+        if (x9 == 0) goto B70;
 
     B46:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B50;
+        if (ArmCondition.EQ) goto B71;
         if (ArmCondition.NE) goto B46;
 
-    B48:
+    B70:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w0, #0xd
         if (ArmCondition.EQ) goto B8;
         goto B51;
 
-    B50:
-        CallIndirect(x8);
+    B71:
+        CallIndirect(x9);
         // cmp w0, #0xd
         if (ArmCondition.EQ) goto B8;
 
@@ -233,15 +233,15 @@ class PairNoteLineView
 
     private void ClearVertex()
     {
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B8;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B3;
+        if (ArmCondition.LT) goto B7;
         TailCall(Unresolved);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -305,38 +305,36 @@ class PairNoteLineView
     B22:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B25;
+        if (x0 != 0) goto B141;
         goto B140;
 
     B24:
         CallIndirect(x8);
         if (x0 == 0) goto B140;
 
-    B25:
-        if (x9 == 0) goto B29;
+    B141:
+        if (x9 == 0) goto B142;
 
     B27:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B31;
+        if (ArmCondition.EQ) goto B143;
         if (ArmCondition.NE) goto B27;
 
-    B29:
+    B142:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w0, #2
         if (ArmCondition.GE) goto B4;
         goto B6;
 
-    B31:
-        CallIndirect(x8);
+    B143:
+        CallIndirect(x9);
         // cmp w0, #2
         if (ArmCondition.GE) goto B4;
         goto B6;
 
     B33:
         goto B36;
-
-    B34:
 
     B35:
 
@@ -391,13 +389,13 @@ class PairNoteLineView
     B56:
         if (x8 == 0) goto B140;
         // cmp w28, w9
-        if (ArmCondition.HS) goto B136;
+        if (ArmCondition.HS) goto B158;
         // cmp w11, w9
-        if (ArmCondition.HS) goto B136;
+        if (ArmCondition.HS) goto B158;
         // cmp w11, w9
-        if (ArmCondition.HS) goto B136;
+        if (ArmCondition.HS) goto B158;
         // cmp w10, w9
-        if (ArmCondition.HS) goto B136;
+        if (ArmCondition.HS) goto B158;
         goto B35;
 
     B62:
@@ -433,7 +431,7 @@ class PairNoteLineView
 
     B73:
         // cmp w0, w8
-        if (ArmCondition.HS) goto B136;
+        if (ArmCondition.HS) goto B158;
         if (x9 == 0) goto B78;
 
     B76:
@@ -453,7 +451,7 @@ class PairNoteLineView
 
     B81:
         // cmp w0, w8
-        if (ArmCondition.HS) goto B136;
+        if (ArmCondition.HS) goto B158;
         if (x9 == 0) goto B86;
 
     B84:
@@ -464,34 +462,34 @@ class PairNoteLineView
     B86:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B89;
+        if (x0 != 0) goto B145;
         goto B140;
 
     B88:
         CallIndirect(x8);
         if (x0 == 0) goto B140;
 
-    B89:
-        if (x9 == 0) goto B93;
+    B145:
+        if (x9 == 0) goto B146;
 
     B91:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B95;
+        if (ArmCondition.EQ) goto B147;
         if (ArmCondition.NE) goto B91;
 
-    B93:
+    B146:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x26 != 0) goto B96;
         goto B140;
 
-    B95:
-        CallIndirect(x8);
+    B147:
+        CallIndirect(x9);
         if (x26 == 0) goto B140;
 
     B96:
         // cmp w0, w8
-        if (ArmCondition.HS) goto B136;
+        if (ArmCondition.HS) goto B158;
         if (x9 == 0) goto B101;
 
     B99:
@@ -502,34 +500,34 @@ class PairNoteLineView
     B101:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B104;
+        if (x0 != 0) goto B148;
         goto B140;
 
     B103:
         CallIndirect(x8);
         if (x0 == 0) goto B140;
 
-    B104:
-        if (x9 == 0) goto B108;
+    B148:
+        if (x9 == 0) goto B149;
 
     B106:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B110;
+        if (ArmCondition.EQ) goto B150;
         if (ArmCondition.NE) goto B106;
 
-    B108:
+    B149:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x26 != 0) goto B111;
         goto B140;
 
-    B110:
-        CallIndirect(x8);
+    B150:
+        CallIndirect(x9);
         if (x26 == 0) goto B140;
 
     B111:
         // cmp w0, w8
-        if (ArmCondition.HS) goto B136;
+        if (ArmCondition.HS) goto B158;
         if (x9 == 0) goto B116;
 
     B114:
@@ -557,48 +555,34 @@ class PairNoteLineView
         UnresolvedCall();
         CallIndirect(x8);
         // fcmp s0, #0.0
-        if (ArmCondition.GE) goto B127;
-
-    B123:
-        if (w8 == 0) goto B131;
-
-    B124:
-        if (x9 != 0) goto B132;
-        goto B140;
+        if (ArmCondition.GE) goto B151;
+        goto B153;
 
     B126:
         CallIndirect(x8);
         // fcmp s0, #0.0
-        if (ArmCondition.LT) goto B123;
+        if (ArmCondition.LT) goto B153;
 
-    B127:
+    B151:
         // cmp w11, w10
-        if (ArmCondition.HS) goto B129;
-        goto B130;
-
-    B129:
+        if (ArmCondition.LO) goto B153;
         // cmp x9, x8
 
-    B130:
-        // cmp x8, #0
-        if (w8 != 0) goto B124;
-
-    B131:
+    B153:
+        if (w8 != 0) goto B155;
         UnresolvedCall();
+
+    B155:
         if (x9 == 0) goto B140;
-
-    B132:
         // cmp w28, w8
-        if (ArmCondition.HS) goto B136;
+        if (ArmCondition.HS) goto B158;
         // cmp w11, w8
-        if (ArmCondition.HS) goto B136;
+        if (ArmCondition.HS) goto B158;
         // cmp w11, w8
-        if (ArmCondition.HS) goto B136;
+        if (ArmCondition.HS) goto B158;
         // cmp w10, w8
-        if (ArmCondition.LO) goto B34;
-
-    B136:
-        UnresolvedCall();
+        if (ArmCondition.HS) goto B158;
+        goto B35;
 
     B137:
         if (x0 == 0) goto B140;
@@ -608,6 +592,9 @@ class PairNoteLineView
         return;
 
     B140:
+        UnresolvedCall();
+
+    B158:
         UnresolvedCall();
     }
 
@@ -646,14 +633,14 @@ class PairNoteLineView
         if (x0 == 0) goto B37;
         _ = UnityEngine.Renderer.material;
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B8:
-        if (w8 != 0) goto B10;
+    B38:
+        if (w9 != 0) goto B40;
         UnresolvedCall();
 
-    B10:
+    B40:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x21 == 0) goto B37;
         UnityEngine.Material.SetTexture(/* … */);
@@ -681,7 +668,7 @@ class PairNoteLineView
     B15:
         // cmp x26, x8
         if (ArmCondition.GE) goto B30;
-        if (x11 == 0) goto B37;
+        if (x8 == 0) goto B37;
         // cmp w25, w12
         if (ArmCondition.HS) goto B36;
         // cmp w8, w12
@@ -690,18 +677,18 @@ class PairNoteLineView
         if (ArmCondition.HS) goto B36;
         // cmp w9, w12
         if (ArmCondition.HS) goto B36;
-        if (x11 == 0) goto B37;
-        // cmp w13, w12
+        if (x12 == 0) goto B37;
+        // cmp w13, w11
         if (ArmCondition.HS) goto B36;
-        // cmp w13, w12
+        // cmp w13, w11
         if (ArmCondition.HS) goto B36;
-        // cmp w13, w12
+        // cmp w13, w11
         if (ArmCondition.HS) goto B36;
-        // cmp w13, w12
+        // cmp w13, w11
         if (ArmCondition.HS) goto B36;
-        // cmp w10, w12
+        // cmp w10, w11
         if (ArmCondition.HS) goto B36;
-        // cmp w27, w12
+        // cmp w27, w11
         if (ArmCondition.HS) goto B36;
         if (w8 != 0) goto B15;
         goto B14;

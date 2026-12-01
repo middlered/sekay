@@ -84,24 +84,24 @@ class ScreenLayerMysekaiBGMSelect
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B4;
+    B7:
+        if (x19 == 0) goto B9;
         // cmp x9, x8
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiBGMSelect.BootProcess);
 
-    B4:
+    B9:
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiBGMSelect.BootProcess);
     }
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.BGMSelectPresenter.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -127,7 +127,8 @@ class ScreenLayerMysekaiBGMSelect
         if (x19 == 0) goto B8;
         Mysekai.BGMSelectPresenter.SetupBGMPlayerView(/* … */);
         if (x8 == 0) goto B8;
-        if (w9 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
         if ((w9 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         if (x8 == 0) goto B8;
@@ -146,10 +147,10 @@ class ScreenLayerMysekaiBGMSelect
 
     public override void OnWillExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -160,14 +161,14 @@ class ScreenLayerMysekaiBGMSelect
 
     private UniTask OnWillExitAsync()
     {
-        // Async MoveNext: 560 bytes, 27 blocks, 10 conditional branches.
+        // Async MoveNext: 544 bytes, 27 blocks, 10 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.ScreenLayer.ScreenWillExitDone x1
-        // Generated implementations: 2, 572 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 556 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

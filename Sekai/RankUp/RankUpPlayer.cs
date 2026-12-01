@@ -22,16 +22,16 @@ class RankUpPlayer
 
     public UniTask Play(CancellationToken token)
     {
-        // Async MoveNext: 1280 bytes, 76 blocks, 32 conditional branches.
+        // Async MoveNext: 1220 bytes, 73 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1232 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -42,19 +42,19 @@ class RankUpPlayer
 
     public void Setup(int beforeRank, int afterRank)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B4;
         TailCall(Sekai.RankUp.RankUpPlayerEffect.SetUp);
 
-    B2:
+    B4:
         UnresolvedCall();
     }
 
     public void Setup(int beforeRank, int afterRank, int beforeBonus, int afterBonus)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B4;
         TailCall(Sekai.RankUp.RankUpPlayerEffect.SetUp);
 
-    B2:
+    B4:
         UnresolvedCall();
     }
 

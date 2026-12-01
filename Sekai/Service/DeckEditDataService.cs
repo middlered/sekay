@@ -5,7 +5,7 @@ class DeckEditDataService
 {
     public DeckEditDataService()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.Service.ServiceBase..ctor);
     }
 
     public PutUserDeckAPI CreatePutUserDeckAPI(PutUserDeckRequest userDeckRequest)
@@ -29,18 +29,17 @@ class DeckEditDataService
     B2:
         if (x19 == 0) goto B9;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B12;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if (w0 == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B7:
+    B11:
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
 
-    B8:
+    B12:
         return Result();
 
     B9:
@@ -77,7 +76,7 @@ class DeckEditDataService
 
     public UniTask<bool> PutDeckAPI(PutUserDeckRequest userDeckRequest, Action onSuccessSaveDeck)
     {
-        // Async MoveNext: 1340 bytes, 65 blocks, 25 conditional branches.
+        // Async MoveNext: 1284 bytes, 62 blocks, 22 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -85,17 +84,17 @@ class DeckEditDataService
         // Async call: Sekai.PutUserDeckAPI..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1464 bytes total.
+        // Generated implementations: 3, 1408 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

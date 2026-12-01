@@ -78,7 +78,7 @@ class VocalTypeFilteredData
 
     public void Setup()
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -174,11 +174,10 @@ class VocalTypeFilteredData
         if (x8 == 0) goto B7;
         if (x9 == 0) goto B7;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B6;
-        // cmp w8, #0
+        if (ArmCondition.NE) goto B9;
         return Result();
 
-    B6:
+    B9:
         return Result();
 
     B7:

@@ -10,38 +10,38 @@ class PaidVirtualLivePlayListFilterDialog
 
     private void OnFilterJoinedStatusSelectedIndexChanged(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnFilterPurchasedStatusSelectedIndexChanged(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(PaidVirtualLivePlayListFilterData data, Action onClickOK)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
         CallConstructor<PaidVirtualLivePlayListFilterData>(/* … */);
         UnresolvedCall();
         if (x21 == 0) goto B13;
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B13;
+        if (x22 == 0) goto B13;
         UnresolvedCall();
         if (x0 == 0) goto B13;
         UnresolvedCall();

@@ -31,12 +31,12 @@ class ScreenLayerScenario
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B16;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B6;
         goto B10;
 
-    B5:
+    B16:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B10;
@@ -95,34 +95,34 @@ class ScreenLayerScenario
 
     public void EnableConsecutivePlayScenario(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScenarioPlayer.set_IsConsecutiveScenarioPlay);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void EnableContinuousPlayStart(bool enable)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void EnabledBookMarkButton(bool enabled)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScenarioPlayer.EnabledBookMarkButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private UniTask FinishScreen()
     {
-        // Async MoveNext: 2552 bytes, 163 blocks, 66 conditional branches.
+        // Async MoveNext: 2548 bytes, 164 blocks, 66 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ScenarioStudioCamera.BlurFadeOut x1
@@ -133,11 +133,11 @@ class ScreenLayerScenario
         // Async call: Sekai.TutorialManager.get_IsTutorial x1
         // Async call: Sekai.UIUtility.PlayLiveTransition x4
         // Async call: System.Action..ctor x4
-        // Generated implementations: 6, 3148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 3144 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -152,10 +152,10 @@ class ScreenLayerScenario
         // Async call: Sekai.ScenarioPlayer.ExecuteAllSkip x1
         // Async call: Sekai.ScenarioPlayer.get_IsPlaying x1
         // Generated implementations: 2, 716 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -165,34 +165,34 @@ class ScreenLayerScenario
 
     public int GetBookmarkSequenceId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool GetConsecutivePlayScenarioEnabled()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool GetIsPlayVoice()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private IEnumerator LoadScenarioSceneDataAsync()
     {
-        // Generated implementations: 9, 8604 bytes total.
+        // Generated implementations: 9, 8684 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -205,10 +205,10 @@ class ScreenLayerScenario
 
     public void OnBackButtonClick()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -285,10 +285,10 @@ class ScreenLayerScenario
 
     public void OnClickAfternoon()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScenarioPlayer.SetAmbientColor);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -336,19 +336,19 @@ class ScreenLayerScenario
 
     public void OnClickEvening()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScenarioPlayer.SetAmbientColor);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void OnClickNight()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScenarioPlayer.SetAmbientColor);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -359,23 +359,23 @@ class ScreenLayerScenario
 
     private void OnDownloadFinished(AssetBundleManager.DownloadInfo downloadInfo)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B7;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B6;
 
-    B3:
+    B6:
         return;
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 
     protected override void OnExitScene()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.SubScreenStudio.Destroy);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -406,12 +406,13 @@ class ScreenLayerScenario
 
     B10:
         _ = ScreenManager.Instance;
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B12:
+    B28:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerScenario.<UnloadSoundBundle>d__113>(/* … */);
+        if (x21 == 0) goto B27;
         UnresolvedCall();
         if (x20 == 0) goto B27;
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
@@ -499,12 +500,12 @@ class ScreenLayerScenario
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B104;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B104:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -528,12 +529,12 @@ class ScreenLayerScenario
     B17:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B105;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B105:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -551,11 +552,11 @@ class ScreenLayerScenario
     B26:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B27:
-        if (w8 != 0) goto B29;
+    B106:
+        if ((w8 & (1UL << 0)) != 0) goto B107;
         UnresolvedCall();
 
-    B29:
+    B107:
         if (x0 == 0) goto B77;
         Live2D.Live2DManager.DestroyLoaderAll(/* … */);
         if (x8 == 0) goto B77;
@@ -567,12 +568,12 @@ class ScreenLayerScenario
     B34:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B42;
-        if ((w9 & (1UL << 0)) != 0) goto B38;
+        if ((w9 & (1UL << 0)) != 0) goto B108;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B39;
         goto B40;
 
-    B38:
+    B108:
         if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B39:
@@ -691,23 +692,23 @@ class ScreenLayerScenario
     B87:
         UnresolvedCall();
         goto B103;
-        goto B94;
-        goto B94;
-        goto B94;
-        goto B94;
-        goto B94;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
         goto B99;
 
-    B94:
+    B109:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B98;
+        if (ArmCondition.NE) goto B111;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B27;
+        if (x20 == 0) goto B106;
         goto B101;
 
-    B98:
+    B111:
         UnresolvedCall();
         goto B103;
 
@@ -825,10 +826,10 @@ class ScreenLayerScenario
         if (w8 != 0) goto B14;
 
     B18:
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B20:
+    B22:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1001,18 +1002,26 @@ class ScreenLayerScenario
 
     public void PlayNext()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         CallIndirect(x9);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w8 == 0) goto B10;
 
     B4:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B6;
+
+    B5:
         TailCall(Sekai.ScreenManager.FadeIn);
+
+    B9:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (w8 != 0) goto B4;
+
+    B10:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B5;
 
     B6:
         UnresolvedCall();
@@ -1053,19 +1062,19 @@ class ScreenLayerScenario
 
     public void SetFirstCoverColor(Color color)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetMovieSkipEnable(bool movieSkipEnableFlag)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1081,9 +1090,9 @@ class ScreenLayerScenario
         UnityEngine.Transform.set_parent(/* … */);
         if (x0 == 0) goto B20;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B27;
         // cmp x9, x8
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B7:
         UnresolvedCall();
@@ -1091,30 +1100,30 @@ class ScreenLayerScenario
     B8:
         if (x19 == 0) goto B20;
         UnityEngine.RectTransform.set_anchorMax(/* … */);
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B11:
+    B23:
         UnityEngine.RectTransform.set_anchorMin(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B13:
+    B24:
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B15:
+    B25:
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B17:
+    B26:
         TailCall(UnityEngine.Transform.set_localScale);
 
-    B18:
-        if (w8 != 0) goto B8;
-        goto B7;
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        goto B8;
 
     B20:
         UnresolvedCall();
@@ -1151,13 +1160,13 @@ class ScreenLayerScenario
         if (x0 == 0) goto B32;
         MasterDataManager.GetMasterActionSet(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
         if (x8 == 0) goto B33;
         if (x8 == 0) goto B34;
-        if (w8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         if (w8 != 0) goto B16;
         UnresolvedCall();
 
@@ -1328,13 +1337,13 @@ class ScreenLayerScenario
         if (x0 == 0) goto B28;
         MasterDataManager.GetMasterActionSet(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
         if (x8 == 0) goto B29;
         if (x8 == 0) goto B30;
-        if (w8 == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         if (w8 != 0) goto B14;
         UnresolvedCall();
 
@@ -1681,12 +1690,12 @@ class ScreenLayerScenario
     B13:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B54:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -1748,29 +1757,29 @@ class ScreenLayerScenario
 
     B38:
         UnresolvedCall();
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
 
-    B50:
+    B55:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B53;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B27;
         UnresolvedCall();
 
-    B53:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1828,7 +1837,7 @@ class ScreenLayerScenario
 
     private void ShowDownloadErrorDialogRetry(AssetBundleManager.DownloadInfo downloadInfo)
     {
-        // Generated implementations: 1, 332 bytes total.
+        // Generated implementations: 1, 320 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1852,10 +1861,10 @@ class ScreenLayerScenario
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B14;
         ScreenManager.ReleaseLoadingScreen(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B10:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1906,7 +1915,7 @@ class ScreenLayerScenario
 
     private void ShowResourceErrorDialog()
     {
-        // Generated implementations: 1, 276 bytes total.
+        // Generated implementations: 1, 272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1917,14 +1926,14 @@ class ScreenLayerScenario
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         return;
 
@@ -1941,14 +1950,18 @@ class ScreenLayerScenario
     private IEnumerator UnloadSoundBundle()
     {
         // Generated implementations: 6, 1652 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerScenario.<UnloadSoundBundle>d__113>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void Update()
@@ -1958,10 +1971,10 @@ class ScreenLayerScenario
 
     public void UseConsecutivePlayButton(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScenarioPlayer.UseConsecutivePlayButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1977,10 +1990,10 @@ class ScreenLayerScenario
 
     public bool get_IsAllSkip()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScenarioPlayer.IsAllSkip);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2026,10 +2039,10 @@ class ScreenLayerScenario
 
     public UserStoryEpisodeBookmark get_UserStoryEpisodeBookmark()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2080,10 +2093,10 @@ class ScreenLayerScenario
 
     public void set_UserStoryEpisodeBookmark(UserStoryEpisodeBookmark value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -46,16 +46,16 @@ class MysekaiAreaTreeView
         Mysekai.PlayerAvatarPresenter.GetViewTransform(/* … */);
         if (x0 == 0) goto B28;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B12:
+    B30:
         if (w8 != 0) goto B14;
         UnresolvedCall();
 
     B14:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B18;
+        if (ArmCondition.LE) goto B31;
         goto B21;
 
     B16:
@@ -66,11 +66,11 @@ class MysekaiAreaTreeView
     B17:
         return;
 
-    B18:
-        if (w8 != 0) goto B20;
+    B31:
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B20:
+    B32:
 
     B21:
         if (x19 == 0) goto B28;
@@ -103,10 +103,10 @@ class MysekaiAreaTreeView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B4:
+    B21:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -147,10 +147,10 @@ class MysekaiAreaTreeView
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         Mysekai.Site.SiteObjectManager.Unregister(/* … */);
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B18:
+    B22:
         return Result();
 
     B19:
@@ -184,10 +184,10 @@ class MysekaiAreaTreeView
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Renderer.get_material x1
         // Generated implementations: 2, 1048 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -197,11 +197,11 @@ class MysekaiAreaTreeView
 
     private Transform FindUnderTree()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B12;
         // cmp w8, #1
@@ -335,49 +335,60 @@ class MysekaiAreaTreeView
 
     public void PlayDamageNormalEffect(int effectID)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+    B43:
+        // cmp w21, #2
+        if (ArmCondition.LE) goto B47;
+        // cmp w21, #3
+        if (ArmCondition.EQ) goto B12;
+        // cmp w21, #4
+        if (ArmCondition.EQ) goto B12;
+        // cmp w21, #5
+        if (ArmCondition.NE) goto B50;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B42;
-        goto B18;
+        goto B49;
 
-    B7:
-        if (w8 != 0) goto B19;
-        goto B30;
+    B47:
+        // cmp w21, #1
+        if (ArmCondition.EQ) goto B15;
+        // cmp w21, #2
+        if (ArmCondition.NE) goto B50;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B42;
-        goto B18;
+        goto B49;
+
+    B12:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B42;
-        goto B18;
+        goto B49;
+
+    B15:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B42;
 
-    B18:
+    B49:
         Mysekai.EffectManager.Emit(/* … */);
-        if (w8 == 0) goto B30;
 
-    B19:
+    B50:
+        if (w8 == 0) goto B30;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B31;
 
@@ -391,16 +402,16 @@ class MysekaiAreaTreeView
         Mysekai.PlayerAvatarPresenter.GetViewTransform(/* … */);
         if (x0 == 0) goto B42;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B26:
+    B7:
         if (w8 != 0) goto B28;
         UnresolvedCall();
 
     B28:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B32;
+        if (ArmCondition.LE) goto B52;
         goto B35;
 
     B30:
@@ -411,11 +422,11 @@ class MysekaiAreaTreeView
     B31:
         return;
 
-    B32:
-        if (w8 != 0) goto B34;
+    B52:
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
 
-    B34:
+    B53:
 
     B35:
         if (x20 == 0) goto B42;
@@ -442,18 +453,18 @@ class MysekaiAreaTreeView
 
     private UniTask PlayFadeAnimation(Material material, float duration, CancellationToken ct)
     {
-        // Async MoveNext: 1216 bytes, 76 blocks, 32 conditional branches.
+        // Async MoveNext: 1180 bytes, 73 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.Mysekai.MysekaiMaterialExtension.SetDitherAlpha x2
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -465,7 +476,7 @@ class MysekaiAreaTreeView
 
     private UniTask PlayFadeAsync(Material material, float duration, CancellationToken ct)
     {
-        // Async MoveNext: 2076 bytes, 131 blocks, 54 conditional branches.
+        // Async MoveNext: 1996 bytes, 125 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Mysekai.EffectManager.Emit x1
@@ -476,11 +487,11 @@ class MysekaiAreaTreeView
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.get_rotation x1
-        // Generated implementations: 2, 2088 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2008 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -552,12 +563,12 @@ class MysekaiAreaTreeView
 
     public override void Setup(MysekaiUniqueID uid, bool isRareFixture, Action<ICollisionObject> onPlayerCollisionEnterFunction, Action<ICollisionObject> onPlayerCollisionExitFunction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B36:
         Mysekai.HarvestBaseView.Setup(/* … */);
         Mysekai.HarvestBaseView.SetupScaleRandom(/* … */);
         if (x0 == 0) goto B5;
@@ -596,7 +607,7 @@ class MysekaiAreaTreeView
 
     B14:
         if (w20 != 0) goto B20;
-        goto B25;
+        goto B37;
 
     B16:
         UnresolvedCall();
@@ -608,7 +619,7 @@ class MysekaiAreaTreeView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B33;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w20 == 0) goto B25;
+        if (w20 == 0) goto B37;
 
     B20:
         if (x0 == 0) goto B33;
@@ -617,16 +628,16 @@ class MysekaiAreaTreeView
         Mysekai.MysekaiMaterialExtension.SetRareType(/* … */);
 
     B23:
-        if (x0 == 0) goto B25;
+        if (x0 == 0) goto B37;
         Mysekai.MysekaiMaterialExtension.SetRareType(/* … */);
 
-    B25:
-        if (w8 == 0) goto B28;
+    B37:
+        if (w9 == 0) goto B39;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B29;
         goto B31;
 
-    B28:
+    B39:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B31;
@@ -658,9 +669,9 @@ class MysekaiAreaTreeView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B17;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B18;
 
     B7:
         if (x0 == 0) goto B12;
@@ -668,12 +679,12 @@ class MysekaiAreaTreeView
         if (x0 == 0) goto B12;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B10:
+    B17:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
 
-    B11:
+    B18:
         return;
 
     B12:
@@ -688,7 +699,7 @@ class MysekaiAreaTreeView
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
-        goto B8;
+        goto B30;
 
     B4:
         UnresolvedCall();
@@ -698,25 +709,25 @@ class MysekaiAreaTreeView
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B30;
 
     B6:
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
 
-    B8:
-        if (w8 == 0) goto B18;
+    B30:
+        if (w9 == 0) goto B33;
 
-    B9:
+    B31:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B19;
+        if (w0 != 0) goto B34;
         goto B28;
 
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B30;
 
     B12:
         if (w8 != 0) goto B14;
@@ -729,15 +740,15 @@ class MysekaiAreaTreeView
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B29;
         UnityEngine.Material.SetVector(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B31;
 
-    B18:
+    B33:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B28;
 
-    B19:
-        if (w8 == 0) goto B27;
+    B34:
+        if (w9 == 0) goto B36;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B28;
 
@@ -753,7 +764,7 @@ class MysekaiAreaTreeView
         if (x20 == 0) goto B29;
         TailCall(UnityEngine.Material.SetVector);
 
-    B27:
+    B36:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B21;

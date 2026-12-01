@@ -37,7 +37,7 @@ class CharacterMissionInformationDialog
         UnresolvedCall();
         if (w8 == 0) goto B8;
         System.Enum.IsDefined(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B17;
 
     B6:
         if (x0 != 0) goto B12;
@@ -48,13 +48,13 @@ class CharacterMissionInformationDialog
         System.Enum.IsDefined(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
 
-    B9:
+    B17:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B11:
+    B19:
         UnityEngine.Debug.LogError(/* … */);
         if (x0 == 0) goto B16;
 

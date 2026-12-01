@@ -128,31 +128,15 @@ class MySekaiMissionNoticeCell
     B5:
         // cmp x9, x8
         UnresolvedCall();
-        if (x8 != 0) goto B8;
+        if (x8 != 0) goto B25;
         goto B13;
 
     B7:
         UnresolvedCall();
         if (x8 == 0) goto B13;
 
-    B8:
-        if (w9 == 0) goto B14;
-        if (x0 != 0) goto B22;
-        goto B23;
-
-    B11:
-        // cmp x10, x8
-        // cmp w11, w9
-        if (ArmCondition.HS) goto B5;
-
-    B12:
-        UnresolvedCall();
-        if (x8 != 0) goto B8;
-
-    B13:
-        return;
-
-    B14:
+    B25:
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         if (x0 == 0) goto B24;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B24;
@@ -164,15 +148,27 @@ class MySekaiMissionNoticeCell
         if (x0 == 0) goto B24;
         CallIndirect(x9);
         if (x8 == 0) goto B24;
-        if (x0 == 0) goto B23;
 
-    B22:
+    B27:
+        if (x0 == 0) goto B23;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B24;
 
     B23:
         TailCall(Sekai.Mysekai.MySekaiMissionNoticeCell.PlayAnimation);
+
+    B11:
+        // cmp x10, x8
+        // cmp w11, w9
+        if (ArmCondition.HS) goto B5;
+
+    B12:
+        UnresolvedCall();
+        if (x8 != 0) goto B25;
+
+    B13:
+        return;
 
     B24:
         UnresolvedCall();

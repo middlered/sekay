@@ -54,11 +54,11 @@ class ScreenShotEffect
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B32;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B11:
-        if (x22 == 0) goto B32;
+    B35:
+        if (x0 == 0) goto B32;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B32;
         CallIndirect(x9);
@@ -68,11 +68,11 @@ class ScreenShotEffect
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B32;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B18:
-        if (x22 == 0) goto B32;
+    B39:
+        if (x0 == 0) goto B32;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B32;
         _ = UnityEngine.GameObject.transform;

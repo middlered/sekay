@@ -95,12 +95,12 @@ class HarvestBaseView
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -163,12 +163,12 @@ class HarvestBaseView
 
     public virtual void Setup(MysekaiUniqueID uid, bool isRareFixture, Action<ICollisionObject> onPlayerCollisionEnterFunction, Action<ICollisionObject> onPlayerCollisionExitFunction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -190,20 +190,20 @@ class HarvestBaseView
 
     private protected void SetupScaleRandom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         _ = ClientConfig.Mysekai.HarvestObjectScaleMin;
         _ = ClientConfig.Mysekai.HarvestObjectScaneMax;
         UnityEngine.Random.Range(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B4:
-        if (x20 == 0) goto B13;
+    B16:
+        if (x0 == 0) goto B13;
         UnityEngine.Transform.set_localScale(/* … */);
         UnityEngine.Component.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();

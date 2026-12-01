@@ -33,13 +33,13 @@ class BackNumberListCell
 
     public UniTask PlayInAnimationAsync(float delay)
     {
-        // Async MoveNext: 1004 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 960 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CellFadeAnimation.PlayInAsync x1
-        // Generated implementations: 2, 1016 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -49,13 +49,13 @@ class BackNumberListCell
 
     public UniTask PlayOutAnimationAsync(float delay)
     {
-        // Async MoveNext: 1004 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 960 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CellFadeAnimation.PlayOutAsync x1
-        // Generated implementations: 2, 1016 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

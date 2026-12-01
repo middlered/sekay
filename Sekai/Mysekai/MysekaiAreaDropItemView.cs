@@ -10,10 +10,10 @@ class MysekaiAreaDropItemView
 
     public virtual void Init(MysekaiUniqueID uid)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B4;
@@ -41,12 +41,13 @@ class MysekaiAreaDropItemView
         _ = ClientConfig.Mysekai.DropItemApproachDistance;
         _ = ClientConfig.Mysekai.DropItemApproachDistance;
         // fcmp s9, s0
-        if (ArmCondition.PL) goto B10;
-        if (x20 == 0) goto B10;
+        if (ArmCondition.PL) goto B28;
+        if (x20 == 0) goto B28;
         CallIndirect(x8);
 
-    B10:
-        if (w8 == 0) goto B26;
+    B28:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
         _ = UnityEngine.Time.deltaTime;
         _ = UnityEngine.Component.transform;
         _ = UnityEngine.Component.transform;
@@ -59,7 +60,7 @@ class MysekaiAreaDropItemView
         if (x0 == 0) goto B27;
         _ = UnityEngine.Transform.position;
         _ = ClientConfig.Mysekai.DropItemApproachSpeed;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
     B18:
@@ -71,10 +72,10 @@ class MysekaiAreaDropItemView
         if (ArmCondition.LS) goto B24;
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B23:
+    B30:
 
     B24:
         if (x20 == 0) goto B27;
@@ -89,7 +90,7 @@ class MysekaiAreaDropItemView
 
     public UniTask MoveItemTowardsPlayerAsync(Action itemsToCollect, CancellationToken ct)
     {
-        // Async MoveNext: 1428 bytes, 93 blocks, 32 conditional branches.
+        // Async MoveNext: 1432 bytes, 93 blocks, 32 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ClientConfig.Mysekai.get_DropItemApproachDistance x2
@@ -100,11 +101,11 @@ class MysekaiAreaDropItemView
         // Async call: UnityEngine.Time.get_deltaTime x1
         // Async call: UnityEngine.Transform.get_position x3
         // Async call: UnityEngine.Transform.set_position x1
-        // Generated implementations: 2, 1440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1444 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -126,7 +127,7 @@ class MysekaiAreaDropItemView
 
     private UniTask PlayDeliveryDropAnimationAsync(Vector3 createPosition)
     {
-        // Async MoveNext: 2360 bytes, 111 blocks, 25 conditional branches.
+        // Async MoveNext: 2332 bytes, 110 blocks, 24 conditional branches.
         // Async call: DG.Tweening.DOTween.Sequence x3
         // Async call: DG.Tweening.ShortcutExtensions.DOMove x1
         // Async call: DG.Tweening.ShortcutExtensions.DOMoveY x4
@@ -148,11 +149,11 @@ class MysekaiAreaDropItemView
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_localScale x1
         // Async call: UnityEngine.Transform.set_rotation x1
-        // Generated implementations: 2, 2372 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2344 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -162,7 +163,7 @@ class MysekaiAreaDropItemView
 
     public UniTask PlayDropAnimationAsync(Vector3 createPosition, int siteId)
     {
-        // Async MoveNext: 2408 bytes, 143 blocks, 60 conditional branches.
+        // Async MoveNext: 2372 bytes, 141 blocks, 58 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -170,11 +171,11 @@ class MysekaiAreaDropItemView
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.String.Format x2
-        // Generated implementations: 2, 2420 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2384 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -184,7 +185,7 @@ class MysekaiAreaDropItemView
 
     private UniTask PlayHarvestDropAnimationAsync(Vector3 createPosition)
     {
-        // Async MoveNext: 2104 bytes, 97 blocks, 22 conditional branches.
+        // Async MoveNext: 2076 bytes, 96 blocks, 21 conditional branches.
         // Async call: DG.Tweening.DOTween.Sequence x3
         // Async call: DG.Tweening.ShortcutExtensions.DOMove x1
         // Async call: DG.Tweening.ShortcutExtensions.DOMoveY x4
@@ -204,11 +205,11 @@ class MysekaiAreaDropItemView
         // Async call: UnityEngine.RaycastHit.get_point x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_rotation x1
-        // Generated implementations: 2, 2116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2088 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -247,63 +248,23 @@ class MysekaiAreaDropItemView
 
     public void ShowRareDropEffect(MysekaiMaterialRarityType mysekaiMaterialRarityType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B2:
+    B26:
+        // cmp w20, #1
+        if (ArmCondition.GT) goto B30;
+        if (w20 == 0) goto B32;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B25;
+        if (w8 != 0) goto B34;
+        goto B36;
+
+    B30:
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B33;
         // cmp w20, #3
-        if (ArmCondition.HI) goto B25;
-        TailJumpIndirect(x10);
-        if (w8 == 0) goto B13;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B14;
-        goto B23;
-        if (w8 == 0) goto B16;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B17;
-        goto B23;
-        if (w8 == 0) goto B19;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B20;
-        goto B23;
-
-    B13:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B23;
-
-    B14:
-        if (x0 == 0) goto B24;
-        UnityEngine.ParticleSystem.Play(/* … */);
-        goto B22;
-
-    B16:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B23;
-
-    B17:
-        if (x0 == 0) goto B24;
-        UnityEngine.ParticleSystem.Play(/* … */);
-        goto B22;
-
-    B19:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B23;
-
-    B20:
-        if (x0 == 0) goto B24;
-        UnityEngine.ParticleSystem.Play(/* … */);
-
-    B22:
-        TailCall(Unresolved);
-
-    B23:
-        return;
-
-    B24:
-        UnresolvedCall();
+        if (ArmCondition.EQ) goto B23;
 
     B25:
         UnresolvedCall();
@@ -313,6 +274,33 @@ class MysekaiAreaDropItemView
         UnresolvedCall();
         CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
         UnresolvedCall();
+        UnresolvedCall();
+
+    B32:
+        if (w8 != 0) goto B34;
+        goto B36;
+
+    B33:
+        if (w8 == 0) goto B36;
+
+    B34:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B23;
+
+    B14:
+        if (x0 == 0) goto B24;
+        UnityEngine.ParticleSystem.Play(/* … */);
+        TailCall(Unresolved);
+
+    B36:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B14;
+
+    B23:
+        return;
+
+    B24:
         UnresolvedCall();
     }
 

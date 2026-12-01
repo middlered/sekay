@@ -11,11 +11,9 @@ class StreamingLiveTicketExchangeConfirmDialog
     private void AdjustSize(int itemCount)
     {
         // cmp w1, #2
-        if (ArmCondition.GE) goto B7;
-        if (x8 == 0) goto B11;
+        if (ArmCondition.GE) goto B14;
         if (x0 == 0) goto B11;
-        // cmp w8, #0
-        DialogSizeFitter.Setup(/* … */);
+        DialogSetting.SetSize(/* … */);
         if (x20 == 0) goto B11;
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
@@ -23,11 +21,9 @@ class StreamingLiveTicketExchangeConfirmDialog
         if (x0 == 0) goto B11;
         TailCall(UnityEngine.RectOffset.set_top);
 
-    B7:
-        if (x8 == 0) goto B11;
+    B14:
         if (x0 == 0) goto B11;
-        // cmp w8, #0
-        DialogSizeFitter.Setup(/* … */);
+        DialogSetting.SetSize(/* … */);
         if (x19 == 0) goto B11;
         _ = UnityEngine.RectTransform.sizeDelta;
         TailCall(UnityEngine.RectTransform.set_sizeDelta);
@@ -53,10 +49,10 @@ class StreamingLiveTicketExchangeConfirmDialog
 
     private void OnClickHasReadTermsOfServiceCheckBox(bool hasReadTos)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -130,9 +126,9 @@ class StreamingLiveTicketExchangeConfirmDialog
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B10;
         // cmp w9, w20
-        if (ArmCondition.LS) goto B10;
+        if (ArmCondition.LS) goto B11;
         if (x19 == 0) goto B7;
         // cmp w12, w11
         if (ArmCondition.LO) goto B7;
@@ -143,7 +139,7 @@ class StreamingLiveTicketExchangeConfirmDialog
         return;
 
     B8:
-        if (x20 == 0) goto B11;
+        if (x20 == 0) goto B10;
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
         TailCall(Sekai.UI.TicketItemCell.Setup);
 
@@ -174,18 +170,19 @@ class StreamingLiveTicketExchangeConfirmDialog
     B2:
         if (x0 == 0) goto B25;
         UIPartsBalloon.set_Enable(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B5:
+    B26:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -200,7 +197,7 @@ class StreamingLiveTicketExchangeConfirmDialog
     B13:
         UnresolvedCall();
         if (x20 != 0) goto B16;
-        if (w8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B15:
         return;
@@ -235,7 +232,7 @@ class StreamingLiveTicketExchangeConfirmDialog
 
     public UniTaskVoid Setup(StreamingLiveTicketExchangeConfirmDialog.ViewData[] viewData, int costAmount, int possessionAmount, ResourceType resourceType, int resourceId, bool canExchange, Nullable<int> paidPossession, Nullable<long> endAt)
     {
-        // Async MoveNext: 1376 bytes, 70 blocks, 27 conditional branches.
+        // Async MoveNext: 1320 bytes, 67 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: ImprovedLinq.Count<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x2
@@ -248,11 +245,11 @@ class StreamingLiveTicketExchangeConfirmDialog
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: TMPro.TMP_Text.set_fontSize x1
-        // Generated implementations: 2, 1388 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1332 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

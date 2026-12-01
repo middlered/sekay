@@ -51,10 +51,6 @@ class PlanarReflection
         if (ArmCondition.LT) goto B19;
         goto B8;
 
-    B6:
-        UnresolvedCall();
-        Rendering.PlanarReflection.SetupMaterial(/* … */);
-
     B7:
         // cmp x23, x8
         if (ArmCondition.GE) goto B19;
@@ -74,8 +70,10 @@ class PlanarReflection
         // cmp x8, x10
         if (ArmCondition.NE) goto B7;
         _ = UnityEngine.SkinnedMeshRenderer.sharedMesh;
-        if (x22 != 0) goto B6;
-        goto B20;
+        if (x22 == 0) goto B20;
+        UnresolvedCall();
+        Rendering.PlanarReflection.SetupMaterial(/* … */);
+        goto B7;
 
     B15:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);

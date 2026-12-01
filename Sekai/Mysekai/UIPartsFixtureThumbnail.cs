@@ -10,10 +10,10 @@ class UIPartsFixtureThumbnail
 
     public void RegisterOnLongPress(Action onLongPress)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -54,18 +54,19 @@ class UIPartsFixtureThumbnail
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B23;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B11:
+    B26:
         CardUtility.GetMasterCard(/* … */);
-        if (x8 == 0) goto B23;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if (x21 == 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B14:
+    B28:
         UnresolvedCall();
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x8 == 0) goto B23;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         // cmp w8, #0
@@ -128,13 +129,13 @@ class UIPartsFixtureThumbnail
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         if (x27 == 0) goto B13;
-        if (x25 != 0) goto B14;
+        if (x25 != 0) goto B26;
         goto B25;
 
     B13:
         if (x25 == 0) goto B25;
 
-    B14:
+    B26:
         System.Enum.ToString(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B16;
@@ -149,13 +150,14 @@ class UIPartsFixtureThumbnail
         if (x27 == 0) goto B24;
         // cmp w8, #7
         if (ArmCondition.NE) goto B24;
-        if (x8 == 0) goto B25;
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if (x20 == 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B22:
+    B29:
         UnresolvedCall();
-        if (w8 == 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
         Mysekai.UIPartsFixtureThumbnail.SetCanvasSubIcon(/* … */);
 
     B24:
@@ -199,43 +201,33 @@ class UIPartsFixtureThumbnail
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B15;
         // cmp w19, #1
-        if (ArmCondition.LT) goto B8;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B6:
-        goto B11;
-
-    B7:
-        return;
-
-    B8:
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-
-    B11:
+    B14:
         TailCall(Sekai.UIPartsThumbnail.SetQuantityWithColor);
+
+    B15:
+        return;
     }
 
     public Nullable<int> get_CardId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Nullable<bool> get_IsSpecialTraining()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

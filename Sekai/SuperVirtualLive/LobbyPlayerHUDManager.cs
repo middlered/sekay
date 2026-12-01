@@ -24,7 +24,7 @@ class LobbyPlayerHUDManager
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
-        goto B16;
+        goto B23;
 
     B4:
         UnresolvedCall();
@@ -37,7 +37,7 @@ class LobbyPlayerHUDManager
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B23;
 
     B6:
         if (x8 == 0) goto B17;
@@ -51,19 +51,19 @@ class LobbyPlayerHUDManager
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B13:
+    B20:
         CP.LogUtility.LogError(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B15:
+    B22:
         UnityEngine.Object.Destroy(/* … */);
 
-    B16:
+    B23:
         TailCall(Unresolved);
 
     B17:
@@ -81,16 +81,16 @@ class LobbyPlayerHUDManager
 
     public void Destroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
     }

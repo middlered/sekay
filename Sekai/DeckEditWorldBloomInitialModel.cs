@@ -18,12 +18,12 @@ class DeckEditWorldBloomInitialModel
     B5:
         UnresolvedCall();
         // cmp w8, #0
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         UnresolvedCall();
-        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         goto B12;
 

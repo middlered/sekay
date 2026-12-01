@@ -105,7 +105,7 @@ class UIPartsDialogTabGroup
         if (ArmCondition.MI) goto B10;
         goto B6;
 
-    B5:
+    B43:
         UnityEngine.Object.DestroyImmediate(/* … */);
         // cmp w20, #0
         if (ArmCondition.LE) goto B10;
@@ -116,9 +116,9 @@ class UIPartsDialogTabGroup
         UnityEngine.Transform.GetChild(/* … */);
         if (x0 == 0) goto B41;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B43;
         UnresolvedCall();
-        goto B5;
+        goto B43;
 
     B10:
         // cmp w21, #1
@@ -206,7 +206,7 @@ class UIPartsDialogTabGroup
 
     private void SetupTab()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -243,14 +243,15 @@ class UIPartsDialogTabGroup
     B10:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         if (x0 == 0) goto B25;
-        goto B23;
+        goto B26;
 
-    B12:
+    B22:
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B23;
-        goto B25;
+        if (x0 == 0) goto B25;
 
-    B14:
+    B26:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B24;
         if (w9 == 0) goto B20;
         // cmn w9, #1
         if (ArmCondition.EQ) goto B20;
@@ -258,23 +259,21 @@ class UIPartsDialogTabGroup
         if (ArmCondition.EQ) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B25;
-        if (x0 != 0) goto B12;
+        if (x0 == 0) goto B25;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 != 0) goto B26;
         goto B25;
 
     B20:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B25;
-        if (x0 == 0) goto B25;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B25;
-
-    B23:
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B14;
-        return;
+        if (x0 != 0) goto B22;
 
     B25:
         UnresolvedCall();
+
+    B24:
+        return;
     }
 
     public void ShowBadge(int index, bool isShow)

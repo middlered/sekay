@@ -5,7 +5,7 @@ class CommunityReportDialog
 {
     public CommunityReportDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     private CommunityReportUtility.CommunityReportCategory ConvertToCommunityReportCategory(CommunityReportDialog.DisplayCategory displayCategory)
@@ -35,7 +35,8 @@ class CommunityReportDialog
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
         if (x9 == 0) goto B16;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B5;
         UnresolvedCall();
         goto B5;
 
@@ -45,7 +46,7 @@ class CommunityReportDialog
 
     B12:
         if (x11 == 0) goto B16;
-        if (w11 != 0) goto B16;
+        if ((w11 & (1UL << 0)) != 0) goto B16;
         // cmp w10, w9
         if (ArmCondition.LT) goto B12;
 
@@ -139,7 +140,7 @@ class CommunityReportDialog
 
     public void Setup(CommunityReportUtility.CommunityReportCategory[] categories)
     {
-        // Generated implementations: 3, 476 bytes total.
+        // Generated implementations: 3, 472 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

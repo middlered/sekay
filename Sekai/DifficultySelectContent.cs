@@ -234,7 +234,7 @@ class DifficultySelectContent
 
     private void SetEnabledChangeModeButton(bool changeModeEnabled)
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -392,7 +392,9 @@ class DifficultySelectContent
         // cmp x20, x21
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 != 0) goto B10;
-        goto B26;
+
+    B26:
+        UnresolvedCall();
 
     B15:
         if (x0 == 0) goto B20;
@@ -419,9 +421,6 @@ class DifficultySelectContent
 
     B25:
         return;
-
-    B26:
-        UnresolvedCall();
     }
 
     private void SetupViewRoot()

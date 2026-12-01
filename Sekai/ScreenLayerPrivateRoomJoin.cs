@@ -336,10 +336,10 @@ class ScreenLayerPrivateRoomJoin
 
     protected override void OnScreenStart()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -370,12 +370,12 @@ class ScreenLayerPrivateRoomJoin
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -455,14 +455,14 @@ class ScreenLayerPrivateRoomJoin
         if (x20 != 0) goto B17;
         goto B32;
 
-    B9:
-        UnresolvedCall();
-        CallConstructor<SuperVirtualLive.VirtualLivePrivateRoomJoiner>(/* … */);
-        goto B12;
-
     B10:
         UnresolvedCall();
         CallConstructor<CheerfulCarnival.CheerfulCarnivalPrivateRoomJoiner>(/* … */);
+        goto B12;
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<SuperVirtualLive.VirtualLivePrivateRoomJoiner>(/* … */);
         goto B12;
 
     B11:
@@ -547,11 +547,11 @@ class ScreenLayerPrivateRoomJoin
 
     private void UpdateJoinButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, w9
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

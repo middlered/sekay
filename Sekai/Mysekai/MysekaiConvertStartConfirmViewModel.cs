@@ -13,7 +13,7 @@ class MysekaiConvertStartConfirmViewModel
     B2:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B14;
+        if (x20 == 0) goto B10;
         if (x9 == 0) goto B7;
 
     B5:
@@ -23,25 +23,30 @@ class MysekaiConvertStartConfirmViewModel
 
     B7:
         UnresolvedCall();
-        goto B9;
+        goto B15;
 
     B8:
 
-    B9:
+    B15:
         CallIndirect(x8);
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
+        if (w8 == 0) goto B18;
         System.TimeSpan.FromMinutes(/* … */);
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
+        if (w9 == 0) goto B19;
 
-    B13:
+    B17:
         Extensions.TimeSpanExtensions.ToTimeString(/* … */);
         TailCall(Unresolved);
 
-    B14:
+    B18:
+        UnresolvedCall();
+        System.TimeSpan.FromMinutes(/* … */);
+        if (w9 != 0) goto B17;
+
+    B19:
+        UnresolvedCall();
+        goto B17;
+
+    B10:
         UnresolvedCall();
     }
 

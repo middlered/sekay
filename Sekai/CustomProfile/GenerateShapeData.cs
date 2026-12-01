@@ -40,34 +40,32 @@ class GenerateShapeData
 
     public bool Equals(GenerateShapeData other)
     {
-        if (x1 == 0) goto B10;
+        if (x1 == 0) goto B9;
         // cmp w8, w9
         if (ArmCondition.NE) goto B9;
         // cmp w8, w9
         if (ArmCondition.NE) goto B9;
         // cmp w8, w9
         if (ArmCondition.NE) goto B9;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B6:
+    B15:
         // fcmp s0, s1
         // fcmp s2, s0
         // fcmp s2, s1
         if (ArmCondition.PL) goto B9;
-        // fcmp s3, s4
-        // fcmp s3, s0
-        // fcmp s1, s3
-        if (ArmCondition.PL) goto B9;
-        // fcmp s3, s4
-        // fcmp s3, s0
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        // fcmp s1, s2
         // fcmp s1, s0
-        return Result();
+        // fcmp s1, s0
+        if (ArmCondition.PL) goto B9;
+        TailCall(Unresolved);
 
     B9:
-        return Result();
-
-    B10:
         return Result();
     }
 

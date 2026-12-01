@@ -59,7 +59,8 @@ class FenceEditConfirmState
     {
         if (x0 == 0) goto B5;
         if (x8 == 0) goto B5;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         CallIndirect(x9);
         // cmp x0, #0
         return Result();
@@ -121,15 +122,15 @@ class FenceEditConfirmState
         if (w0 == 0) goto B23;
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B20:
+    B39:
         _ = Mysekai.TileData.FixtureId;
-        if (w8 != 0) goto B22;
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
-    B22:
+    B41:
         Mysekai.MysekaiFixtureUtility.IsFence(/* … */);
         if (w0 == 0) goto B36;
 
@@ -179,7 +180,7 @@ class FenceEditConfirmState
 
     private UniTask DelayUpdateHUD()
     {
-        // Async MoveNext: 2004 bytes, 131 blocks, 48 conditional branches.
+        // Async MoveNext: 1956 bytes, 128 blocks, 45 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -193,11 +194,11 @@ class FenceEditConfirmState
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 3, 2112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2064 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -207,10 +208,10 @@ class FenceEditConfirmState
 
     public void OnClickCameraRotationButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -229,10 +230,10 @@ class FenceEditConfirmState
         Mysekai.FenceEditConfirmState.ResetCore(/* … */);
         if (x0 == 0) goto B7;
         Mysekai.FenceEditState.ChangeSubState(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -255,10 +256,10 @@ class FenceEditConfirmState
         Mysekai.FenceEditState.UpdatePlacedFenceList(/* … */);
         if (x0 == 0) goto B10;
         Mysekai.FenceEditState.UpdateConnectFence(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -514,7 +515,6 @@ class FenceEditConfirmState
         if (ArmCondition.NE) goto B16;
         if (x8 == 0) goto B77;
         if (x9 == 0) goto B77;
-        // cmp w9, #0
         goto B18;
 
     B16:
@@ -662,20 +662,20 @@ class FenceEditConfirmState
 
     B78:
         UnresolvedCall();
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
 
-    B82:
+    B88:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B86;
+        if (ArmCondition.NE) goto B90;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B65;
         goto B72;
 
-    B86:
+    B90:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -683,17 +683,17 @@ class FenceEditConfirmState
 
     public void OnDragStart(Ray ray)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B4:
+    B22:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -701,7 +701,8 @@ class FenceEditConfirmState
         Mysekai.EventDispatcher.Publish(/* … */);
         if (x0 == 0) goto B20;
         if (x8 == 0) goto B20;
-        if (w8 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
         CallIndirect(x9);
         if (x0 == 0) goto B19;
         if (x0 == 0) goto B20;
@@ -788,10 +789,10 @@ class FenceEditConfirmState
         Mysekai.FenceEditConfirmState.ResetCore(/* … */);
         if (x0 == 0) goto B7;
         Mysekai.FenceEditState.ChangeSubState(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -817,10 +818,10 @@ class FenceEditConfirmState
         // cmp w8, #2
         if (ArmCondition.EQ) goto B9;
         if (w8 != 0) goto B17;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B7:
+    B31:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -853,7 +854,6 @@ class FenceEditConfirmState
         if (ArmCondition.NE) goto B23;
         if (x8 == 0) goto B29;
         if (x9 == 0) goto B29;
-        // cmp w9, #0
         goto B25;
 
     B23:
@@ -889,10 +889,10 @@ class FenceEditConfirmState
         // cmp w8, #2
         if (ArmCondition.EQ) goto B8;
         if (w8 != 0) goto B15;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B7:
+    B18:
         UnresolvedCall();
         goto B13;
 
@@ -935,10 +935,10 @@ class FenceEditConfirmState
         // cmp w8, #2
         if (ArmCondition.EQ) goto B9;
         if (w8 != 0) goto B17;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B7:
+    B31:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -971,7 +971,6 @@ class FenceEditConfirmState
         if (ArmCondition.NE) goto B23;
         if (x8 == 0) goto B29;
         if (x9 == 0) goto B29;
-        // cmp w9, #0
         goto B25;
 
     B23:
@@ -1014,7 +1013,8 @@ class FenceEditConfirmState
         if (ArmCondition.NE) goto B78;
         if (x0 == 0) goto B83;
         if (x8 == 0) goto B83;
-        if (w8 == 0) goto B78;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B78;
         Mysekai.FenceEditState.GetSelectTile(/* … */);
         if (w8 != 0) goto B9;
         UnresolvedCall();
@@ -1025,13 +1025,13 @@ class FenceEditConfirmState
         if (x8 == 0) goto B83;
         if (x0 == 0) goto B83;
         Mysekai.FenceEditModel.GetSelectedFixtureCenterPosition(/* … */);
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B100;
         UnresolvedCall();
 
-    B14:
+    B100:
         CallConstructor<Mysekai.FieldPosition>(/* … */);
         Mysekai.FieldPosition.ToGridPosition(/* … */);
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
     B16:
@@ -1154,7 +1154,6 @@ class FenceEditConfirmState
         if (ArmCondition.NE) goto B72;
         if (x8 == 0) goto B83;
         if (x9 == 0) goto B83;
-        // cmp w9, #0
         goto B74;
 
     B72:
@@ -1375,7 +1374,7 @@ class FenceEditConfirmState
     B58:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B71;
-        if (x20 == 0) goto B89;
+        if (x20 == 0) goto B88;
         if (x9 == 0) goto B64;
 
     B62:
@@ -1392,7 +1391,7 @@ class FenceEditConfirmState
     B66:
         CallIndirect(x8);
         if (x0 == 0) goto B87;
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B89;
         Mysekai.FenceEditState.RemoveOldFence(/* … */);
         if (x0 == 0) goto B86;
         Mysekai.FenceEditState.UpdateTileData(/* … */);
@@ -1481,46 +1480,46 @@ class FenceEditConfirmState
 
     B97:
         UnresolvedCall();
-        goto B120;
-        goto B120;
-        goto B120;
-        goto B120;
-        goto B120;
-        goto B120;
-        goto B120;
-        goto B115;
-        goto B115;
-        goto B115;
-        goto B115;
-        goto B115;
-        goto B115;
-        goto B120;
-        goto B115;
-        goto B120;
-        goto B115;
-        goto B120;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B126;
+        goto B126;
+        goto B126;
+        goto B126;
+        goto B126;
+        goto B126;
+        goto B128;
+        goto B126;
+        goto B128;
+        goto B126;
+        goto B128;
 
-    B115:
+    B126:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B119;
+        if (ArmCondition.NE) goto B127;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B72;
         goto B79;
 
-    B119:
+    B127:
         UnresolvedCall();
         goto B125;
 
-    B120:
+    B128:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B124;
+        if (ArmCondition.NE) goto B131;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B33;
         goto B40;
 
-    B124:
+    B131:
         UnresolvedCall();
 
     B125:
@@ -1630,10 +1629,10 @@ class FenceEditConfirmState
         if (x0 == 0) goto B54;
         if (x8 == 0) goto B54;
         Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
-        if (w8 != 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
 
-    B47:
+    B67:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1663,22 +1662,22 @@ class FenceEditConfirmState
 
     B55:
         UnresolvedCall();
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
 
-    B61:
+    B68:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B65;
+        if (ArmCondition.NE) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B31;
         goto B38;
 
-    B65:
+    B70:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1696,7 +1695,7 @@ class FenceEditConfirmState
 
     private void SetFocusMultiTarget()
     {
-        // Generated implementations: 2, 176 bytes total.
+        // Generated implementations: 2, 132 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1715,20 +1714,20 @@ class FenceEditConfirmState
         System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B15;
         if (x8 == 0) goto B15;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B8:
-        if (x22 != 0) goto B12;
-        if (w9 != 0) goto B11;
+    B16:
+        if (x1 != 0) goto B18;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B11:
+    B17:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B18:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B15;

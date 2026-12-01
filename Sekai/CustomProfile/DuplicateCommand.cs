@@ -48,29 +48,30 @@ class DuplicateCommand
 
     B2:
         if (x20 == 0) goto B46;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B53;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B55;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B53:
         UnresolvedCall();
-        goto B9;
-
-    B8:
-
-    B9:
         CallIndirect(x8);
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B56;
+
+    B54:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
 
     B11:
         return;
 
-    B12:
+    B55:
+        CallIndirect(x8);
+        if (w9 != 0) goto B54;
+
+    B56:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
@@ -87,21 +88,21 @@ class DuplicateCommand
     B18:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B21;
+        if (x0 != 0) goto B57;
         goto B46;
 
     B20:
         CallIndirect(x8);
         if (x0 == 0) goto B46;
 
-    B21:
+    B57:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B24;
+        if (w9 == 0) goto B59;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
         goto B25;
 
-    B24:
+    B59:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
@@ -113,12 +114,12 @@ class DuplicateCommand
     B27:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B35;
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B32;
         goto B33;
 
-    B31:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B33;
 
     B32:
@@ -148,18 +149,18 @@ class DuplicateCommand
         CallIndirect(x8);
         if (x0 == 0) goto B46;
 
-    B42:
+    B61:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B44;
+        if (w9 != 0) goto B63;
         UnresolvedCall();
 
-    B44:
+    B63:
         UnityEngine.Object.Destroy(/* … */);
         return;
 
     B45:
         CallIndirect(x8);
-        if (x0 != 0) goto B42;
+        if (x0 != 0) goto B61;
 
     B46:
         UnresolvedCall();
@@ -199,12 +200,12 @@ class DuplicateCommand
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -262,12 +263,12 @@ class DuplicateCommand
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -347,12 +348,12 @@ class DuplicateCommand
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

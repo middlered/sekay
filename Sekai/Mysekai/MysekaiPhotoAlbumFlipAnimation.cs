@@ -5,14 +5,14 @@ class MysekaiPhotoAlbumFlipAnimation
 {
     static MysekaiPhotoAlbumFlipAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -26,23 +26,23 @@ class MysekaiPhotoAlbumFlipAnimation
 
     private void Hide()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask PlayNextAnimationAsync()
     {
-        // Async MoveNext: 1104 bytes, 68 blocks, 31 conditional branches.
+        // Async MoveNext: 1048 bytes, 65 blocks, 28 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.CrossFadeInFixedTimeAsync x1
         // Async call: UnityEngine.CanvasGroup.set_alpha x2
-        // Generated implementations: 2, 1116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1060 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -52,14 +52,14 @@ class MysekaiPhotoAlbumFlipAnimation
 
     public UniTask PlayPrevAnimationAsync()
     {
-        // Async MoveNext: 1104 bytes, 68 blocks, 31 conditional branches.
+        // Async MoveNext: 1048 bytes, 65 blocks, 28 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.CrossFadeInFixedTimeAsync x1
         // Async call: UnityEngine.CanvasGroup.set_alpha x2
-        // Generated implementations: 2, 1116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1060 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -69,14 +69,14 @@ class MysekaiPhotoAlbumFlipAnimation
 
     public UniTask SetupAsync(AssetBundleLoader assetBundleLoader, CancellationToken ct)
     {
-        // Async MoveNext: 1004 bytes, 61 blocks, 28 conditional branches.
+        // Async MoveNext: 960 bytes, 58 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiPhotoAlbumFlipAnimation.SetupImageAsync x1
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
-        // Generated implementations: 2, 1016 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -88,7 +88,7 @@ class MysekaiPhotoAlbumFlipAnimation
 
     private UniTask SetupImageAsync(AssetBundleLoader assetBundleLoader, CancellationToken ct)
     {
-        // Async MoveNext: 2892 bytes, 147 blocks, 52 conditional branches.
+        // Async MoveNext: 2884 bytes, 147 blocks, 51 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.ContinueWith<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x2
@@ -101,11 +101,11 @@ class MysekaiPhotoAlbumFlipAnimation
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Object.op_Equality x2
         // Async call: UnityEngine.UI.Image.set_sprite x2
-        // Generated implementations: 4, 2984 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2976 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -117,10 +117,10 @@ class MysekaiPhotoAlbumFlipAnimation
 
     private void Show()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

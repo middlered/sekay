@@ -46,8 +46,8 @@ class HonorUtility.ViewData
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B26;
         if (x20 == 0) goto B17;
-        if (w8 == 0) goto B18;
-        if (x21 != 0) goto B22;
+        if (w8 == 0) goto B28;
+        if (x1 != 0) goto B30;
         goto B19;
 
     B15:
@@ -56,20 +56,20 @@ class HonorUtility.ViewData
     B17:
         return Result();
 
-    B18:
+    B28:
         UnresolvedCall();
-        if (x21 != 0) goto B22;
+        if (x1 != 0) goto B30;
 
     B19:
-        if (w9 != 0) goto B21;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B21:
+    B29:
         UnresolvedCall();
         CallConstructor<System.Comparison<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
+    B30:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
@@ -126,30 +126,30 @@ class HonorUtility.ViewData
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B32;
         if (x21 == 0) goto B25;
-        if (w8 == 0) goto B18;
-        if (x22 != 0) goto B22;
+        if (w8 == 0) goto B34;
+        if (x1 != 0) goto B36;
         goto B19;
 
     B15:
         if (x0 == 0) goto B32;
         MasterHonor.GetBonus(/* … */);
         if (x8 != 0) goto B26;
-        goto B30;
+        goto B38;
 
-    B18:
+    B34:
         UnresolvedCall();
-        if (x22 != 0) goto B22;
+        if (x1 != 0) goto B36;
 
     B19:
-        if (w9 != 0) goto B21;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B21:
+    B35:
         UnresolvedCall();
         CallConstructor<System.Comparison<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
+    B36:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
@@ -159,21 +159,21 @@ class HonorUtility.ViewData
         if (x8 == 0) goto B32;
 
     B25:
-        if (x8 == 0) goto B30;
+        if (x8 == 0) goto B38;
 
     B26:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B32;
         if (x0 == 0) goto B32;
         MasterDataManager.GetMasterHonorGroup(/* … */);
-        goto B31;
+        goto B39;
 
     B29:
         if (x8 != 0) goto B26;
 
-    B30:
+    B38:
 
-    B31:
+    B39:
         UnresolvedCall();
         return Result();
 
@@ -183,7 +183,7 @@ class HonorUtility.ViewData
 
     public HonorRarity GetHonorRarity()
     {
-        // Generated implementations: 2, 84 bytes total.
+        // Generated implementations: 2, 80 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -196,12 +196,12 @@ class HonorUtility.ViewData
     B2:
         if (x0 == 0) goto B21;
         _ = MasterHonor.Rarity;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B5:
+    B22:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         if (x0 == 0) goto B21;
         _ = MasterHonor.Rarity;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -218,11 +218,15 @@ class HonorUtility.ViewData
 
     B12:
         if (x8 == 0) goto B21;
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
+        if (w8 == 0) goto B25;
         if (x20 != 0) goto B19;
+        goto B16;
+
+    B25:
+        UnresolvedCall();
+        if (x20 != 0) goto B19;
+
+    B16:
         if (w9 != 0) goto B18;
         UnresolvedCall();
 

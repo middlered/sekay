@@ -60,17 +60,17 @@ class Live2DVoice
     public void Play(string voiceId, float volume, Action onFinished)
     {
         // Generated implementations: 1, 8 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B7;
+        if (x23 == 0) goto B7;
         SoundManager.PlayVoice(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
@@ -89,17 +89,17 @@ class Live2DVoice
 
     public void PlayReference(CriAtomExOutputAnalyzer refAnalyzer, Nullable<CriAtomExPlayback> refPlayback, Action onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         UnresolvedCall();
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         return;
 
     B6:
@@ -153,18 +153,19 @@ class Live2DVoice
 
     public void StopVoice()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x20 == 0) goto B8;
@@ -202,12 +203,12 @@ class Live2DVoice
     B6:
         if (w8 == 0) goto B9;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B29;
         goto B23;
 
     B9:
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B30;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B16;
         // cmp w8, #1
@@ -219,9 +220,6 @@ class Live2DVoice
         // cmp w0, #2
         if (ArmCondition.NE) goto B19;
         goto B17;
-
-    B15:
-        goto B19;
 
     B16:
 
@@ -235,8 +233,8 @@ class Live2DVoice
         // cmp w8, #1
         if (ArmCondition.NE) goto B23;
 
-    B20:
-        if (w8 != 0) goto B23;
+    B29:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         if (x8 == 0) goto B28;
 
     B23:
@@ -250,6 +248,11 @@ class Live2DVoice
     B26:
         if (x8 == 0) goto B28;
         return;
+
+    B30:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B29;
+        goto B23;
 
     B28:
         UnresolvedCall();

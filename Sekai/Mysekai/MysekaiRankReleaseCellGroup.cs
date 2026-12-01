@@ -24,7 +24,6 @@ class MysekaiRankReleaseCellGroup
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
         MasterDataManager.GetMasterMysekaiReleaseConditionIcon(/* … */);
-        // cmp x0, #0
         if (x0 == 0) goto B7;
         goto B8;
 
@@ -172,20 +171,20 @@ class MysekaiRankReleaseCellGroup
 
     B47:
         UnresolvedCall();
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
 
-    B51:
+    B56:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B55;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B34;
         goto B41;
 
-    B55:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

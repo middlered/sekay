@@ -49,16 +49,16 @@ class ImageSequenceTrack
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
-        goto B54;
+        goto B74;
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B54;
+        if (w0 == 0) goto B74;
 
     B9:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (x0 == 0) goto B54;
+        if (x0 == 0) goto B74;
         if (x21 == 0) goto B62;
         UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
         if (x0 == 0) goto B13;
@@ -166,11 +166,11 @@ class ImageSequenceTrack
     B53:
         if (x19 != 0) goto B63;
 
-    B54:
-        if (w8 != 0) goto B56;
+    B74:
+        if (w9 != 0) goto B76;
         UnresolvedCall();
 
-    B56:
+    B76:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
 

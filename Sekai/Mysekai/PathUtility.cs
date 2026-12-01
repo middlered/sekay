@@ -15,7 +15,7 @@ class PathUtility
     B2:
         // cmp w21, #1
         if (ArmCondition.EQ) goto B4;
-        if (w21 != 0) goto B8;
+        if (w21 != 0) goto B13;
 
     B4:
         UnresolvedCall();
@@ -27,13 +27,13 @@ class PathUtility
         UnresolvedCall();
         TailCall(Sekai.Mysekai.PathUtility.GetSlashCombinePath);
 
-    B8:
+    B13:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B10:
+    B15:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
@@ -56,7 +56,7 @@ class PathUtility
     B2:
         // cmp w22, #1
         if (ArmCondition.EQ) goto B4;
-        if (w22 != 0) goto B9;
+        if (w22 != 0) goto B14;
 
     B4:
         UnresolvedCall();
@@ -71,13 +71,13 @@ class PathUtility
         UnresolvedCall();
         TailCall(Sekai.Mysekai.PathUtility.GetSlashCombinePath);
 
-    B9:
+    B14:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
@@ -100,7 +100,7 @@ class PathUtility
     B2:
         // cmp w23, #1
         if (ArmCondition.EQ) goto B4;
-        if (w23 != 0) goto B10;
+        if (w23 != 0) goto B15;
 
     B4:
         UnresolvedCall();
@@ -118,13 +118,13 @@ class PathUtility
         UnresolvedCall();
         TailCall(Sekai.Mysekai.PathUtility.GetSlashCombinePath);
 
-    B10:
+    B15:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B12:
+    B17:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
@@ -147,7 +147,7 @@ class PathUtility
     B2:
         // cmp w24, #1
         if (ArmCondition.EQ) goto B4;
-        if (w24 != 0) goto B11;
+        if (w24 != 0) goto B16;
 
     B4:
         UnresolvedCall();
@@ -168,13 +168,13 @@ class PathUtility
         UnresolvedCall();
         TailCall(Sekai.Mysekai.PathUtility.GetSlashCombinePath);
 
-    B11:
+    B16:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
@@ -196,25 +196,25 @@ class PathUtility
     B2:
         // cmp w20, #1
         if (ArmCondition.EQ) goto B4;
-        if (w20 != 0) goto B5;
+        if (w20 != 0) goto B8;
 
     B4:
         TailCall(Sekai.Mysekai.PathUtility.GetSlashCombinePath);
 
-    B5:
+    B8:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
     }
 
     public static string GetDirectoryName(PathUtility.PathCombineType pathCombineType, string path)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -224,48 +224,40 @@ class PathUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         System.String.IsNullOrEmpty(/* … */);
-        if (w0 == 0) goto B6;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        goto B16;
-
-    B6:
-        if (w8 == 0) goto B9;
-        System.IO.Path.GetDirectoryName(/* … */);
-        // cmp w19, #1
-        if (ArmCondition.NE) goto B10;
-
-    B8:
-        return Result();
-
-    B9:
-        UnresolvedCall();
-        System.IO.Path.GetDirectoryName(/* … */);
-        // cmp w19, #1
-        if (ArmCondition.EQ) goto B8;
-
-    B10:
-        if (w19 != 0) goto B13;
-        if (x0 == 0) goto B17;
-        TailCall(System.String.Replace);
-
-    B13:
-        UnresolvedCall();
-        System.String.Format(/* … */);
+        if (w0 == 0) goto B20;
         if (w8 != 0) goto B15;
         UnresolvedCall();
 
     B15:
 
-    B16:
+    B19:
         UnityEngine.Debug.LogError(/* … */);
+
+    B8:
         return Result();
 
-    B17:
+    B20:
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        System.IO.Path.GetDirectoryName(/* … */);
+        // cmp w19, #1
+        if (ArmCondition.EQ) goto B8;
+        if (w19 != 0) goto B23;
+        if (x0 == 0) goto B14;
+        TailCall(System.String.Replace);
+
+    B23:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (w9 != 0) goto B19;
+        UnresolvedCall();
+        goto B19;
+
+    B14:
         UnresolvedCall();
     }
 

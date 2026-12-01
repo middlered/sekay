@@ -21,7 +21,7 @@ class GachaColorfulWishList
 
     public void Initialize(List<MasterGachaDetail> details, List<KeyValuePair<GachaDetailWishType, MasterGachaDetail>> userDetails, Action<object> onClickCell, Action<object> onLongPressCell, Action onClickFilterbutton)
     {
-        // Generated implementations: 1, 248 bytes total.
+        // Generated implementations: 1, 244 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -55,12 +55,12 @@ class GachaColorfulWishList
         if ((w0 & (1UL << 0)) == 0) goto B16;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -72,18 +72,18 @@ class GachaColorfulWishList
         if (x25 == 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<GachaColorfulWishListViewData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B23;
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B48;
         UserDataManager.GetCard(/* … */);
+        if (x27 == 0) goto B21;
         // cmp x0, #0
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B24;
-        if (x0 == 0) goto B25;
+        if (x8 == 0) goto B25;
+        if (x0 == 0) goto B24;
         UnresolvedCall();
         goto B4;
 
@@ -109,6 +109,10 @@ class GachaColorfulWishList
         GachaColorfulWishList.UpdateListView(/* … */);
         return;
 
+    B48:
+        UnresolvedCall();
+        goto B26;
+
     B21:
         UnresolvedCall();
         goto B26;
@@ -132,30 +136,31 @@ class GachaColorfulWishList
 
     B27:
         UnresolvedCall();
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
 
-    B40:
+    B50:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x23 == 0) goto B17;
         UnresolvedCall();
 
-    B43:
+    B53:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -168,7 +173,7 @@ class GachaColorfulWishList
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B15;
         goto B10;
 
     B4:
@@ -184,15 +189,15 @@ class GachaColorfulWishList
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B10;
 
-    B6:
-        if (w8 != 0) goto B8;
+    B15:
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B8:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x22 == 0) goto B13;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
 
@@ -306,12 +311,12 @@ class GachaColorfulWishList
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -360,7 +365,7 @@ class GachaColorfulWishList
 
     public void SetCanSelectStatus(GachaDetailWishType wishType, bool canSelect)
     {
-        // Generated implementations: 1, 208 bytes total.
+        // Generated implementations: 1, 204 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -382,7 +387,7 @@ class GachaColorfulWishList
 
     public void SetSelectedSymbol(int detailId, bool isSelected)
     {
-        // Generated implementations: 1, 296 bytes total.
+        // Generated implementations: 1, 292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -402,12 +407,12 @@ class GachaColorfulWishList
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -443,20 +448,20 @@ class GachaColorfulWishList
 
     B21:
         UnresolvedCall();
-        goto B24;
-        goto B24;
-        goto B24;
+        goto B29;
+        goto B29;
+        goto B29;
 
-    B24:
+    B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B16;
         UnresolvedCall();
 
-    B27:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -464,15 +469,15 @@ class GachaColorfulWishList
 
     public void UpdateListView()
     {
-        // Generated implementations: 7, 316 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        // Generated implementations: 7, 292 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B59;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
         if (x20 != 0) goto B6;
         goto B57;
 
-    B4:
+    B59:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -488,7 +493,7 @@ class GachaColorfulWishList
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         UnresolvedCall();

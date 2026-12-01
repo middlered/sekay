@@ -21,10 +21,10 @@ class EffectController
         UnresolvedCall();
         if (x0 == 0) goto B6;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -50,10 +50,10 @@ class EffectController
         UnresolvedCall();
         if (x0 == 0) goto B6;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -81,10 +81,10 @@ class EffectController
         UnresolvedCall();
         if (x0 == 0) goto B7;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -112,10 +112,10 @@ class EffectController
         UnresolvedCall();
         if (x0 == 0) goto B7;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -140,10 +140,10 @@ class EffectController
         UnresolvedCall();
         if (x0 == 0) goto B6;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -168,10 +168,10 @@ class EffectController
         UnresolvedCall();
         if (x0 == 0) goto B6;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -186,7 +186,7 @@ class EffectController
 
     private UniTask Run(float duration, float offset, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 2016 bytes, 141 blocks, 59 conditional branches.
+        // Async MoveNext: 1932 bytes, 135 blocks, 53 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Core.VirtualLive.EffectController.Stop x1
@@ -201,10 +201,10 @@ class EffectController
         // Async call: UnityEngine.Time.get_deltaTime x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_position x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -215,7 +215,7 @@ class EffectController
 
     private UniTask Run(float offset, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1332 bytes, 98 blocks, 39 conditional branches.
+        // Async MoveNext: 1296 bytes, 95 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Core.VirtualLive.EffectController.Stop x1
         // Async call: UnityEngine.Component.get_gameObject x1
@@ -227,10 +227,10 @@ class EffectController
         // Async call: UnityEngine.ParticleSystem.Simulate x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_position x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -272,10 +272,10 @@ class EffectController
 
     public bool get_IsPlaying()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.ParticleSystem.IsAlive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

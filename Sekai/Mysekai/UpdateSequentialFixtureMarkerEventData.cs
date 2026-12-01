@@ -5,20 +5,20 @@ class UpdateSequentialFixtureMarkerEventData
 {
     public UpdateSequentialFixtureMarkerEventData(SequentialFixtureMarkerType type, bool isActive)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
         return Result();
     }
 
     public UpdateSequentialFixtureMarkerEventData(SequentialFixtureMarkerType type, bool isActive, Vector3 targetPosition)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
         return Result();
     }

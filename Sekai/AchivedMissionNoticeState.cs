@@ -5,13 +5,14 @@ class AchivedMissionNoticeState
 {
     public AchivedMissionNoticeState(ScreenLayerInsertNoti owner, float animationWaitTimeSec)
     {
-        CallConstructor<InsertNoticeStateBase>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         return Result();
     }
 
     private UniTask AnimationAsync(CancellationToken cancelToken, int createAnimationTaskCount)
     {
-        // Async MoveNext: 4660 bytes, 337 blocks, 135 conditional branches.
+        // Async MoveNext: 4484 bytes, 328 blocks, 126 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x2
@@ -25,11 +26,11 @@ class AchivedMissionNoticeState
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.GameObject.get_activeSelf x2
-        // Generated implementations: 2, 4672 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4496 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -102,10 +103,10 @@ class AchivedMissionNoticeState
         UnresolvedCall();
         if (x0 == 0) goto B31;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B30:
+    B33:
         // cmp w8, #4
         UnresolvedCall();
         UnresolvedCall();

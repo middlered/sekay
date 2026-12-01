@@ -144,7 +144,7 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
 
     public void DisconnectToRoomSelect(string messgeKey = "MSG_MULTIPLAY_ERROR_DISCONNECT", string headerKey = "WORD_DISCONNECT")
     {
-        // Generated implementations: 1, 636 bytes total.
+        // Generated implementations: 1, 436 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -324,7 +324,7 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
 
     B6:
         ScreenManager.IsActiveScreen(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B17;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -333,13 +333,13 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
         if (x0 == 0) goto B16;
         ScreenManager.RemoveScreen(/* … */);
 
-    B11:
+    B17:
         Multiplay.MultiLiveUtility.RemoveStampScreen(/* … */);
         Multiplay.MultiLiveUtility.RemoveLiveBoostPresent(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         if (x0 == 0) goto B16;
         OutGameController.PlayBgm(/* … */);
         if (x0 == 0) goto B16;
@@ -473,14 +473,14 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B64;
         UnresolvedCall();
 
-    B27:
+    B64:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B23;
+        if (x21 == 0) goto B23;
         UnresolvedCall();
         if (w8 != 0) goto B30;
         UnresolvedCall();
@@ -609,16 +609,16 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
 
     B10:
         Multiplay.MultiLiveUtility.IsActiveDisconnectDialog(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B39;
         return;
 
-    B12:
-        if (w8 == 0) goto B15;
+    B39:
+        if (w9 == 0) goto B41;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
         goto B21;
 
-    B15:
+    B41:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B21;
@@ -834,7 +834,7 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B10;
+        if (x20 == 0) goto B18;
         if (x9 == 0) goto B7;
 
     B5:
@@ -851,16 +851,16 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
     B9:
         CallIndirect(x8);
 
-    B10:
+    B18:
         Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus(/* … */);
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B20;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
 
     B12:
         TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalMatchingRoom.OnErrorCleanup);
 
-    B13:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
@@ -878,10 +878,10 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
 
     private void OnFinishScreen()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B42;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B65;
+        if (w9 == 0) goto B66;
 
-    B2:
+    B64:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
 
@@ -892,7 +892,7 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
     B41:
         return;
 
-    B42:
+    B65:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -901,9 +901,9 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B64;
 
-    B6:
+    B66:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
@@ -924,12 +924,12 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
     B46:
 
     B47:
-        if ((w9 & (1UL << 0)) != 0) goto B50;
+        if ((w9 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B51;
         goto B52;
 
-    B50:
+    B67:
         if ((w9 & (1UL << 0)) != 0) goto B52;
 
     B51:
@@ -1127,16 +1127,16 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
 
     B10:
         Multiplay.MultiLiveUtility.IsActiveDisconnectDialog(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B29;
         return;
 
-    B12:
-        if (w8 == 0) goto B15;
+    B29:
+        if (w9 == 0) goto B31;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
         goto B21;
 
-    B15:
+    B31:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B21;
@@ -1213,7 +1213,7 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
         if (x0 == 0) goto B25;
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B17;
+        if (w9 == 0) goto B28;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B18;
         goto B20;
@@ -1223,7 +1223,7 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
         UnityEngine.GameObject.SetActive(/* … */);
         TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalMatchingRoom.DisconnectToRoomSelect);
 
-    B17:
+    B28:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B20;
@@ -1418,7 +1418,7 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         CheerfulCarnival.MatchingRoom.MatchingLandedRestart(/* … */);
-        if (w8 == 0) goto B22;
+        if (w9 == 0) goto B32;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B23;
 
@@ -1436,7 +1436,7 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
         if (x0 == 0) goto B29;
         TailCall(Sekai.ScreenLayerLiveCellPhoneBase.RemoveScreen);
 
-    B22:
+    B32:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
@@ -1526,10 +1526,10 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
 
     private void ShowComponent()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

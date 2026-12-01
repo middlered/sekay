@@ -10,16 +10,16 @@ class VirtualLivePlayListItem
 
     public void SetSelectImageObjectActive(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(MasterPaidVirtualLive master, bool selectedCell)
     {
-        // Generated implementations: 1, 92 bytes total.
+        // Generated implementations: 1, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -58,7 +58,7 @@ class VirtualLivePlayListItem
         if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
         UserDataManager.HasUserPaidVirtualLive(/* … */);
-        if (x0 == 0) goto B17;
+        if (x8 == 0) goto B17;
         UnityEngine.GameObject.SetActive(/* … */);
         return;
 

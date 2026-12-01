@@ -5,10 +5,10 @@ class SaturationBlurMixerBehaviour
 {
     public SaturationBlurMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.PostEffectMixerBehaviourBase<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericStructType>..ctor);
     }
 
@@ -46,7 +46,7 @@ class SaturationBlurMixerBehaviour
 
     protected override void OnSetupClip(TimelineClip[] clips)
     {
-        // Generated implementations: 3, 84 bytes total.
+        // Generated implementations: 3, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

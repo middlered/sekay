@@ -5,10 +5,10 @@ class MusicScore
 {
     public MusicScore()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         CallConstructor<System.Object>(/* … */);
         return Result();
     }
@@ -108,23 +108,16 @@ class MusicScore
         if (x8 == 0) goto B14;
         // cmp w9, w10
         if (ArmCondition.HS) goto B15;
-        if (w8 == 0) goto B5;
-        if (w8 == 0) goto B6;
-
-    B4:
-        goto B7;
-
-    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
-        if (w8 != 0) goto B4;
 
-    B6:
+    B18:
+        if (w9 != 0) goto B20;
         UnresolvedCall();
-        // cmp w8, #0
 
-    B7:
+    B20:
         // fcmp s0, s1
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -158,38 +151,39 @@ class MusicScore
 
     B6:
         // fcmp s0, s8
-        if (ArmCondition.LS) goto B13;
+        if (ArmCondition.LS) goto B28;
         if (ArmCondition.NE) goto B6;
 
     B8:
         if (w9 == 0) goto B20;
-        goto B14;
-
-    B10:
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B12:
-        UnityEngine.Debug.LogWarning(/* … */);
-        return Result();
+    B24:
+        if (w8 != 0) goto B26;
 
-    B13:
+    B25:
+        UnresolvedCall();
 
-    B14:
-        if (w8 == 0) goto B17;
-        if (w8 == 0) goto B18;
-
-    B16:
+    B26:
         // fcmp s0, s1
         return Result();
 
-    B17:
+    B10:
+        if (w8 != 0) goto B27;
         UnresolvedCall();
-        if (w8 != 0) goto B16;
 
-    B18:
+    B27:
+        UnityEngine.Debug.LogWarning(/* … */);
+        return Result();
+
+    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
-        goto B16;
+
+    B30:
+        if (w8 != 0) goto B26;
+        goto B25;
 
     B19:
         UnresolvedCall();
@@ -206,7 +200,7 @@ class MusicScore
 
     B2:
         if (x9 == 0) goto B15;
-        if (x8 != 0) goto B7;
+        if (x8 != 0) goto B16;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -214,11 +208,11 @@ class MusicScore
         UnityEngine.Debug.LogWarning(/* … */);
         if (x9 == 0) goto B15;
 
-    B7:
+    B16:
 
     B8:
         if (ArmCondition.MI) goto B12;
-        // cmp w10, w8
+        // cmp w12, w8
         if (ArmCondition.HS) goto B14;
         // fcmp s0, s8
         if (ArmCondition.GT) goto B8;
@@ -302,12 +296,12 @@ class MusicScore
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B4:
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -323,10 +317,10 @@ class MusicScore
         UnresolvedCall();
         // cmp w23, w21
         if (ArmCondition.GE) goto B18;
-        if (w8 == 0) goto B18;
-        if (x8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if (x8 == 0) goto B20;
         // cmp w23, w9
-        if (ArmCondition.HS) goto B20;
+        if (ArmCondition.HS) goto B19;
         // cmp w10, w19
         if (ArmCondition.GT) goto B18;
         if (x8 != 0) goto B3;
@@ -349,10 +343,10 @@ class MusicScore
 
     public void Update(float time)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Live.MusicScore.GetMusicScoreInfoFromTime);
     }
 

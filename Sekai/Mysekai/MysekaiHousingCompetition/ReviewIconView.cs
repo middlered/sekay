@@ -5,13 +5,13 @@ class ReviewIconView
 {
     static ReviewIconView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
@@ -39,25 +39,15 @@ class ReviewIconView
 
     public void Setup(bool isReviewed)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if ((w20 & (1UL << 0)) == 0) goto B6;
-
-    B2:
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B4:
-        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.ReviewIconView.SetupIcon);
-
-    B5:
-        UnresolvedCall();
-        if ((w20 & (1UL << 0)) != 0) goto B2;
-
-    B6:
-        if (w8 != 0) goto B8;
+    B11:
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B8:
+    B12:
+        // cmp w20, #0
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.ReviewIconView.SetupIcon);
     }
 

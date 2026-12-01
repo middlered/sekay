@@ -16,36 +16,36 @@ class Grid2DTileTable
 
     public void AddState(Grid2DBound targetBound, GridFillState value)
     {
-        // cmp w21, w27
+        // cmp w21, w26
         if (ArmCondition.GT) goto B2;
-        // cmp w9, w8
-        if (ArmCondition.LE) goto B3;
+        // cmp w27, w8
+        if (ArmCondition.LE) goto B11;
 
     B2:
         return;
 
-    B3:
+    B11:
         goto B5;
 
-    B4:
-        // cmp w21, w27
+    B12:
+        // cmp w21, w26
         if (ArmCondition.EQ) goto B2;
 
     B5:
         goto B7;
 
-    B6:
-        // cmp w28, w26
-        if (ArmCondition.EQ) goto B4;
+    B13:
+        // cmp w28, w25
+        if (ArmCondition.EQ) goto B12;
 
     B7:
         CallConstructor<Mysekai.HUD.Grid2DPosition>(/* … */);
         Mysekai.HUD.Grid2DBound.IsOutSide(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B13;
         CallConstructor<Mysekai.HUD.Grid2DIndex>(/* … */);
         Mysekai.ValueObjectConvertExtensions.ToGridIndex(/* … */);
         Mysekai.ValueObjectConvertExtensions.ToArrayIndex(/* … */);
-        goto B6;
+        goto B13;
     }
 
     public void AddState(Grid2DIndex index2d, GridFillState value)

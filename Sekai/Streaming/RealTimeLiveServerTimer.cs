@@ -84,12 +84,11 @@ class RealTimeLiveServerTimer
 
     B4:
         System.DateTime.AddSeconds(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         _ = System.DateTime.Ticks;
-        // cmp x20, #0
         CallConstructor<System.DateTime>(/* … */);
         System.DateTime.op_Subtraction(/* … */);
         if (w9 != 0) goto B8;
@@ -119,7 +118,7 @@ class RealTimeLiveServerTimer
 
     public bool Setup()
     {
-        // Generated implementations: 2, 296 bytes total.
+        // Generated implementations: 2, 292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -152,7 +151,8 @@ class RealTimeLiveServerTimer
 
     private void Start()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.Streaming.RealTimeLiveServerTimer.Setup);
 
     B2:

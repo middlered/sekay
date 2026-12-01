@@ -10,12 +10,12 @@ class Common2ButtonDialog
 
     private void Initialize(string messageBodyKey, string okButtonLabelKey, string cancelButtonLabelKey, Action onClickOK, Action onClickCancel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B39:
         UnresolvedCall();
         UnresolvedCall();
         System.String.IsNullOrEmpty(/* … */);
@@ -128,7 +128,9 @@ class Common2ButtonDialog
 
     public virtual void Initialize(string messageBodyKey, string okButtonLabelKey, string cancelButtonLabelKey, Action onClickOK, Action onClickCancel, DialogSize dialogSize = (DialogSize)3, bool allowCloseExternal = true)
     {
-        DialogBase.Initialize(/* … */);
+        DialogBase.SetupDialogSize(/* … */);
+        DialogBase.SetActiveBackground(/* … */);
+        DialogBase.SetCloseExternal(/* … */);
         TailCall(Sekai.Common2ButtonDialog.Initialize);
     }
 
@@ -152,7 +154,6 @@ class Common2ButtonDialog
 
     protected override void OnCloseExternal()
     {
-        DialogBase.OnCloseExternal(/* … */);
         TailJumpIndirect(x2);
     }
 
@@ -168,26 +169,24 @@ class Common2ButtonDialog
 
     private void SetMessageBodyText()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if (w8 == 0) goto B15;
 
-    B2:
+    B12:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B16;
+        goto B8;
 
-    B3:
-        TailCall(Unresolved);
-
-    B4:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B12;
 
-    B5:
+    B15:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B8;
 
-    B6:
+    B16:
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;

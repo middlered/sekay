@@ -25,11 +25,11 @@ class RankLiveItemRewardState
 
     public override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
@@ -50,7 +50,7 @@ class RankLiveItemRewardState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 2372 bytes, 164 blocks, 70 conditional branches.
+        // Async MoveNext: 2248 bytes, 155 blocks, 61 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.RankLive.Result.ScreenLayerRankLiveResult.SetActiveGoToEventButton x1
         // Async call: Sekai.RankLive.Result.ScreenLayerRankLiveResult.SetActiveToRankTopButton x1
@@ -60,11 +60,11 @@ class RankLiveItemRewardState
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowNewMusicAchievementsDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowRankUpSubWindow x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowUnlockChallengeLiveDialog x1
-        // Generated implementations: 2, 2384 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2260 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -73,10 +73,10 @@ class RankLiveItemRewardState
 
     protected override void OnNextProgress()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.RankLive.Result.ScreenLayerRankLiveResult.ChangeStateTo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -87,17 +87,17 @@ class RankLiveItemRewardState
 
     protected override UniTask PlayStartAnimationAsync(CancellationToken token)
     {
-        // Async MoveNext: 1940 bytes, 136 blocks, 65 conditional branches.
+        // Async MoveNext: 1904 bytes, 133 blocks, 62 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.Result.LiveReward.PlayStartAnimation x1
         // Async call: Sekai.Result.ResultCharacter3D.MovePosition x2
         // Async call: Sekai.Result.ResultCharacter3D.Play x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
-        // Generated implementations: 2, 1952 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1916 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

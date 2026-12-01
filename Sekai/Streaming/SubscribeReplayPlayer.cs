@@ -33,7 +33,7 @@ class SubscribeReplayPlayer
 
     private IEnumerator AutoStartAsync()
     {
-        // Generated implementations: 6, 1124 bytes total.
+        // Generated implementations: 6, 1140 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -46,7 +46,7 @@ class SubscribeReplayPlayer
 
     private IEnumerator LoadAllFramesAsync()
     {
-        // Generated implementations: 7, 448 bytes total.
+        // Generated implementations: 7, 432 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -97,7 +97,7 @@ class SubscribeReplayPlayer
 
     public IEnumerator LoadFromAssetbundleAsync(string assetBundleName, Action<bool> onFinished)
     {
-        // Generated implementations: 6, 696 bytes total.
+        // Generated implementations: 6, 700 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -112,7 +112,7 @@ class SubscribeReplayPlayer
 
     public IEnumerator LoadFromLocalAsync(string targetName, Action<bool> onFinished)
     {
-        // Generated implementations: 6, 640 bytes total.
+        // Generated implementations: 6, 644 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -127,7 +127,7 @@ class SubscribeReplayPlayer
 
     public IEnumerator LoadFromRemoteAsync(string subKey, string remoteAddress, bool enableCache, Action<bool> onFinished)
     {
-        // Generated implementations: 6, 816 bytes total.
+        // Generated implementations: 6, 820 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -175,29 +175,30 @@ class SubscribeReplayPlayer
         UnresolvedCall();
 
     B2:
-        if (w20 == 0) goto B5;
+        if (w20 == 0) goto B21;
         if (x8 == 0) goto B20;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         Streaming.SubscribeReplayPlayer.set_Pause(/* … */);
         return;
 
-    B5:
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B7:
+    B22:
         UnresolvedCall();
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         Streaming.SubscribeReplayPlayer.set_Pause(/* … */);
 
     B12:
         if (x21 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B15:
-        if (w8 == 0) goto B17;
+    B23:
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         goto B19;
 
     B17:
@@ -233,30 +234,31 @@ class SubscribeReplayPlayer
 
     B2:
         if (x20 == 0) goto B8;
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if (w8 == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
-    B6:
+    B5:
         if (w8 == 0) goto B11;
 
-    B7:
+    B14:
         UnresolvedCall();
 
     B8:
         TailCall(Sekai.Streaming.SubscribeReplayPlayer.RestoreCacheAll);
 
-    B9:
+    B15:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B10:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B14;
 
     B11:
         UnresolvedCall();
-        goto B7;
+        goto B14;
     }
 
     private void OnFinishedFrames(bool result)
@@ -314,14 +316,31 @@ class SubscribeReplayPlayer
 
     private bool OnUpdate()
     {
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if (x20 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
 
-    B7:
-        return Result();
+    B14:
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        goto B19;
 
-    B8:
+    B16:
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        _ = System.DateTime.Now;
+        _ = System.DateTime.Ticks;
+
+    B19:
         Streaming.SubscribeReplayPlayer.PlaybackNext(/* … */);
+
+    B20:
+
+    B21:
         return Result();
     }
 
@@ -393,11 +412,11 @@ class SubscribeReplayPlayer
     private bool PlaybackNext()
     {
         if (x21 == 0) goto B12;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B6:
-        if (w8 == 0) goto B8;
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         goto B11;
 
     B8:
@@ -417,13 +436,13 @@ class SubscribeReplayPlayer
 
     private bool PlaybackNext(long ticks)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B25;
+    B48:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         if (x8 == 0) goto B40;
         if (w8 == 0) goto B24;
         if ((w8 & (1UL << 0)) != 0) goto B7;
@@ -491,13 +510,14 @@ class SubscribeReplayPlayer
         UnresolvedCall();
 
     B43:
-        if (w8 != 0) goto B45;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B45:
+    B49:
         _ = System.DateTime.Now;
         _ = System.DateTime.Ticks;
-        if (w8 == 0) goto B47;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B47;
 
     B47:
         Streaming.SubscribeReplayPlayer.RealTimeLiveReplayTimer.UpdateOffsetTicks(/* … */);
@@ -527,12 +547,12 @@ class SubscribeReplayPlayer
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B34;
 
-    B11:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B34;
 
     B12:
@@ -600,8 +620,8 @@ class SubscribeReplayPlayer
         return;
 
     B6:
-        if (w8 == 0) goto B15;
-        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B8:
         if (w8 == 0) goto B17;
@@ -621,9 +641,9 @@ class SubscribeReplayPlayer
         UnresolvedCall();
         goto B20;
 
-    B15:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B16:
         UnresolvedCall();
@@ -645,51 +665,49 @@ class SubscribeReplayPlayer
 
     private void SetTimer(long baseTime, float delayTime)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
         CallConstructor<Streaming.SubscribeReplayPlayer.RealTimeLiveReplayTimer>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        if (w8 == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
-    B5:
+    B4:
         if (w8 == 0) goto B10;
 
-    B6:
+    B14:
         UnresolvedCall();
 
     B7:
         return;
 
-    B8:
+    B15:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
 
     B9:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B14;
 
     B10:
         UnresolvedCall();
-        goto B6;
+        goto B14;
     }
 
     public bool SetupReceiver(ISubscribeAccepter accepter)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B49;
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if (w8 == 0) goto B50;
 
-    B2:
-        UnresolvedCall();
-        if (w8 == 0) goto B11;
-        if (w8 == 0) goto B12;
+    B48:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B4:
         if (w8 == 0) goto B13;
@@ -713,9 +731,16 @@ class SubscribeReplayPlayer
     B10:
         return Result();
 
-    B11:
+    B49:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B48;
+
+    B50:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B4;
 
     B12:
         UnresolvedCall();
@@ -787,7 +812,7 @@ class SubscribeReplayPlayer
     B33:
         if (w8 == 0) goto B36;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B37;
+        if ((w0 & (1UL << 0)) == 0) goto B51;
 
     B35:
         return Result();
@@ -797,8 +822,9 @@ class SubscribeReplayPlayer
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B35;
 
-    B37:
-        if (w8 == 0) goto B43;
+    B51:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B43;
         Streaming.SubscribeReplayPlayer.SwitchArchiveFileLoader(/* … */);
         if (w0 == 0) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B45;
@@ -818,48 +844,46 @@ class SubscribeReplayPlayer
     {
         Streaming.SubscribeReplayPlayer.SetTimer(/* … */);
         Streaming.SubscribeReplayPlayer.set_Pause(/* … */);
-        if (x20 == 0) goto B23;
+        if (x20 == 0) goto B35;
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B9:
+    B28:
         _ = System.DateTime.Now;
         _ = System.DateTime.Ticks;
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
 
     B11:
         Streaming.SubscribeReplayPlayer.RealTimeLiveReplayTimer.UpdateOffsetTicks(/* … */);
-        if (x23 == 0) goto B23;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if (x23 == 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B14:
-        if (w8 == 0) goto B20;
-        if (x23 == 0) goto B23;
-
-    B16:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        if (w8 == 0) goto B24;
-        goto B27;
+    B29:
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        goto B31;
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B22:
+    B30:
         _ = System.DateTime.Now;
         _ = System.DateTime.Ticks;
-        if (x23 != 0) goto B16;
 
-    B23:
+    B31:
+        if (x23 == 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
+
+    B33:
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        goto B27;
 
     B24:
         if (w8 != 0) goto B26;
@@ -873,6 +897,9 @@ class SubscribeReplayPlayer
         Streaming.SubscribeReplayPlayer.UpdateCurrentIndex(/* … */);
         Streaming.SubscribeReplayPlayer.set_Pause(/* … */);
         return Result();
+
+    B35:
+        UnresolvedCall();
     }
 
     public bool StartPlaybackChapter(int index)
@@ -887,61 +914,58 @@ class SubscribeReplayPlayer
         if (ArmCondition.LE) goto B30;
         Streaming.SubscribeReplayPlayer.SetTimer(/* … */);
         Streaming.SubscribeReplayPlayer.set_Pause(/* … */);
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B47;
         Streaming.ArchiveHeader.get_Item(/* … */);
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B47;
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
     B8:
         TimeUtil.SecToTicks(/* … */);
-        if (x20 == 0) goto B34;
+        if (x20 == 0) goto B47;
         if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B19:
+    B40:
         _ = System.DateTime.Now;
         _ = System.DateTime.Ticks;
-        if (w8 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
 
     B21:
         Streaming.SubscribeReplayPlayer.RealTimeLiveReplayTimer.UpdateOffsetTicks(/* … */);
-        if (x23 == 0) goto B34;
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if (x23 == 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
-    B24:
-        if (w8 == 0) goto B31;
-        Streaming.SubscribeReplayPlayer.UpdateCurrentIndex(/* … */);
-        if (x23 == 0) goto B34;
-
-    B26:
-        if ((w8 & (1UL << 0)) != 0) goto B28;
-        UnresolvedCall();
-
-    B28:
-        if (w8 == 0) goto B35;
-        goto B38;
+    B41:
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        goto B43;
 
     B30:
         goto B39;
 
     B31:
-        if (w8 != 0) goto B33;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B33:
+    B42:
         _ = System.DateTime.Now;
         _ = System.DateTime.Ticks;
-        Streaming.SubscribeReplayPlayer.UpdateCurrentIndex(/* … */);
-        if (x23 != 0) goto B26;
 
-    B34:
+    B43:
+        Streaming.SubscribeReplayPlayer.UpdateCurrentIndex(/* … */);
+        if (x23 == 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
+
+    B45:
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+        goto B38;
 
     B35:
         if (w8 != 0) goto B37;
@@ -956,6 +980,9 @@ class SubscribeReplayPlayer
 
     B39:
         return Result();
+
+    B47:
+        UnresolvedCall();
     }
 
     public bool StartPlaybackSeconds(float seconds)
@@ -971,50 +998,47 @@ class SubscribeReplayPlayer
 
     B4:
         TimeUtil.SecToTicks(/* … */);
-        if (x20 == 0) goto B27;
+        if (x20 == 0) goto B39;
         if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B13:
+    B32:
         _ = System.DateTime.Now;
         _ = System.DateTime.Ticks;
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
 
     B15:
         Streaming.SubscribeReplayPlayer.RealTimeLiveReplayTimer.UpdateOffsetTicks(/* … */);
-        if (x23 == 0) goto B27;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if (x23 == 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B18:
-        if (w8 == 0) goto B24;
-        Streaming.SubscribeReplayPlayer.UpdateCurrentIndex(/* … */);
-        if (x23 == 0) goto B27;
-
-    B20:
-        if ((w8 & (1UL << 0)) != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
-        if (w8 == 0) goto B28;
-        goto B31;
+    B33:
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        goto B35;
 
     B24:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B26:
+    B34:
         _ = System.DateTime.Now;
         _ = System.DateTime.Ticks;
-        Streaming.SubscribeReplayPlayer.UpdateCurrentIndex(/* … */);
-        if (x23 != 0) goto B20;
 
-    B27:
+    B35:
+        Streaming.SubscribeReplayPlayer.UpdateCurrentIndex(/* … */);
+        if (x23 == 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
+
+    B37:
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+        goto B31;
 
     B28:
         if (w8 != 0) goto B30;
@@ -1027,11 +1051,14 @@ class SubscribeReplayPlayer
     B31:
         Streaming.SubscribeReplayPlayer.set_Pause(/* … */);
         return Result();
+
+    B39:
+        UnresolvedCall();
     }
 
     private bool SwitchArchiveFileLoader(ArchiveFileLoader loader)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1042,7 +1069,7 @@ class SubscribeReplayPlayer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -1086,14 +1113,7 @@ class SubscribeReplayPlayer
 
     private void Update()
     {
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B8;
-
-    B7:
-        return;
-
-    B8:
-        TailCall(Sekai.Streaming.SubscribeReplayPlayer.PlaybackNext);
+        TailCall(Sekai.Streaming.SubscribeReplayPlayer.OnUpdate);
     }
 
     private void UpdateCurrentIndex(long ticks)
@@ -1247,10 +1267,10 @@ class SubscribeReplayPlayer
 
     public bool get_Pause()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

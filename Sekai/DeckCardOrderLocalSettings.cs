@@ -37,10 +37,10 @@ class DeckCardOrderLocalSettings
 
     public static void DeleteCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -115,7 +115,7 @@ class DeckCardOrderLocalSettings
     public Dictionary<int, int> GetSetOrderMapByCardIndices(int deckId, IEnumerable<int> cardIndices)
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -128,7 +128,7 @@ class DeckCardOrderLocalSettings
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B62:
         DeckCardOrderLocalSettings.GetEnhancedDeckCardOrder(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -245,25 +245,25 @@ class DeckCardOrderLocalSettings
 
     B46:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
 
-    B55:
+    B63:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B31;
         goto B38;
 
-    B59:
+    B65:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -313,11 +313,11 @@ class DeckCardOrderLocalSettings
 
     B5:
         PersistentDataUtility.Load<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B7;
+        if (x19 != 0) goto B10;
         UnresolvedCall();
         CallConstructor<DeckCardOrderLocalSettings>(/* … */);
 
-    B7:
+    B10:
         UnresolvedCall();
         if (x0 == 0) goto B9;
 
@@ -437,7 +437,7 @@ class DeckCardOrderLocalSettings
     public void SetDeckCardOrderFromMemberData(int deckId, CardDeckCutOutViewDataBase[] memberData, int eventId)
     {
         // Generated implementations: 4, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -453,8 +453,8 @@ class DeckCardOrderLocalSettings
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w21, #1
+    B74:
+        // cmp w20, #1
         if (ArmCondition.LT) goto B72;
         if (x19 == 0) goto B72;
         UnresolvedCall();
@@ -463,24 +463,24 @@ class DeckCardOrderLocalSettings
         if (x0 == 0) goto B70;
         // cmp w8, #1
         if (ArmCondition.LT) goto B15;
-        if (w8 == 0) goto B9;
-        if (x25 != 0) goto B13;
+        if (w8 == 0) goto B76;
+        if (x1 != 0) goto B78;
         goto B10;
 
-    B9:
+    B76:
         UnresolvedCall();
-        if (x25 != 0) goto B13;
+        if (x1 != 0) goto B78;
 
     B10:
-        if (w9 != 0) goto B12;
+        if (w9 != 0) goto B77;
         UnresolvedCall();
 
-    B12:
+    B77:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B78:
         System.Linq.Enumerable.Max<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w0, w8
         if (ArmCondition.LT) goto B15;
@@ -536,7 +536,7 @@ class DeckCardOrderLocalSettings
 
     B33:
         // cmp w8, #1
-        if (ArmCondition.GE) goto B40;
+        if (ArmCondition.GE) goto B79;
         goto B71;
 
     B35:
@@ -557,75 +557,75 @@ class DeckCardOrderLocalSettings
         // cmp w8, #1
         if (ArmCondition.LT) goto B71;
 
-    B40:
+    B79:
         if (x25 == 0) goto B53;
-        if (x23 == 0) goto B61;
+        if (x23 == 0) goto B88;
         goto B45;
 
     B43:
         UnresolvedCall();
 
-    B44:
-        // cmp x26, w8, sxtw
+    B81:
+        // cmp x27, w8, sxtw
         if (ArmCondition.GE) goto B71;
 
     B45:
-        if (x9 == 0) goto B44;
+        if (x9 == 0) goto B81;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B44;
+        if (ArmCondition.LT) goto B81;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         // cmp w0, #0
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        // cmp x26, x8
+        // cmp x27, x8
         if (ArmCondition.HS) goto B73;
         if (x8 == 0) goto B70;
         if (x0 == 0) goto B70;
         MasterDataManager.GetEventBonusRate(/* … */);
         // fcmp s0, #0.0
-        // cmp x26, x9
+        // cmp x27, x9
         if (ArmCondition.HS) goto B73;
         if (x9 != 0) goto B43;
         goto B70;
 
     B53:
-        if (x9 == 0) goto B55;
+        if (x9 == 0) goto B84;
         // cmp w9, #0
         if (ArmCondition.GT) goto B70;
 
-    B55:
-        // cmp x9, x8, lsl #32
-        if (ArmCondition.GT) goto B71;
-        goto B58;
+    B84:
+        // cmp x8, #2
+        if (ArmCondition.LO) goto B71;
+        goto B86;
 
-    B57:
+    B85:
         // cmp x10, x8
-        if (ArmCondition.GE) goto B71;
+        if (ArmCondition.HS) goto B71;
 
-    B58:
-        if (x10 == 0) goto B57;
-        // cmp w10, #0
-        if (ArmCondition.LE) goto B57;
+    B86:
+        if (x11 == 0) goto B85;
+        // cmp w11, #0
+        if (ArmCondition.LE) goto B85;
         goto B70;
 
-    B61:
-        goto B63;
+    B88:
+        goto B90;
 
-    B62:
-        // cmp x20, x8
-        if (ArmCondition.GE) goto B71;
+    B89:
+        // cmp x21, x8
+        if (ArmCondition.HS) goto B71;
 
-    B63:
-        if (x10 == 0) goto B62;
-        // cmp w10, #1
-        if (ArmCondition.LT) goto B62;
+    B90:
+        if (x9 == 0) goto B89;
+        // cmp w9, #1
+        if (ArmCondition.LT) goto B89;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        // cmp w20, w8
+        // cmp w21, w8
         if (ArmCondition.HS) goto B73;
         if (x8 == 0) goto B70;
         if (x0 == 0) goto B70;
         MasterDataManager.GetEventBonusRate(/* … */);
-        // cmp w20, w8
+        // cmp w21, w8
         if (ArmCondition.HS) goto B73;
 
     B70:

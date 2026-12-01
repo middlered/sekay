@@ -5,7 +5,7 @@ class NPCAvatarUtility
 {
     public static UniTask<NPCAvatarPresenter> CreateCharacterRandomPosition(int characterId, CancellationToken ct, int maxDistance = 3)
     {
-        // Async MoveNext: 2404 bytes, 160 blocks, 64 conditional branches.
+        // Async MoveNext: 2324 bytes, 154 blocks, 58 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
@@ -21,17 +21,17 @@ class NPCAvatarUtility
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2632 bytes total.
+        // Generated implementations: 4, 2556 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -64,17 +64,17 @@ class NPCAvatarUtility
     B8:
         _ = Mysekai.MysekaiSiteModel.WalkableGridPositionList;
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B15;
         Extensions.CollectionExtensions.RandomPick<__Il2CppFullySharedGenericType>(/* … */);
         Mysekai.ValueObjectConvertExtensions.ToFieldPosition(/* … */);
         Mysekai.FieldPosition.ToVector3(/* … */);
         return Result();
 
-    B10:
-        if (w8 != 0) goto B12;
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B12:
+    B16:
         return Result();
 
     B13:

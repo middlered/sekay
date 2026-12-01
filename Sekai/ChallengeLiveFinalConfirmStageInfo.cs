@@ -39,7 +39,7 @@ class ChallengeLiveFinalConfirmStageInfo
 
     public void Setup(int characterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -54,17 +54,8 @@ class ChallengeLiveFinalConfirmStageInfo
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B55;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
+    B63:
         if (x0 == 0) goto B55;
-        UserDataManager.GetCurrentChallengeLiveSoloStages(/* … */);
-        if (x0 == 0) goto B55;
-        // cmp w8, #1
         ChallengeLiveStageGauge.Setup(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B55;
@@ -85,12 +76,12 @@ class ChallengeLiveFinalConfirmStageInfo
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B65:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -100,7 +91,7 @@ class ChallengeLiveFinalConfirmStageInfo
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B54;
-        // cmp w8, w28
+        // cmp w8, w26
         if (ArmCondition.LE) goto B14;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         goto B24;
@@ -111,62 +102,60 @@ class ChallengeLiveFinalConfirmStageInfo
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B25:
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
 
-    B27:
+    B67:
         UnresolvedCall();
-        if (w8 == 0) goto B36;
+        if ((w8 & (1UL << 0)) == 0) goto B69;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x20 == 0) goto B55;
         MasterDataManager.GetMasterResourceBox(/* … */);
         if (x0 == 0) goto B55;
         MasterResourceBox.IsExistDetails(/* … */);
-        if (w0 == 0) goto B37;
+        if (w0 == 0) goto B69;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B41;
         if (x8 == 0) goto B55;
         if (w9 == 0) goto B56;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (w8 != 0) goto B38;
-        goto B42;
+        if (w8 != 0) goto B70;
+        goto B75;
 
-    B36:
+    B69:
+        if (w8 == 0) goto B75;
 
-    B37:
-        if (w8 == 0) goto B42;
-
-    B38:
+    B70:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B43;
+        if (w0 == 0) goto B76;
 
-    B39:
+    B43:
+        if (x0 == 0) goto B55;
+        _ = UnityEngine.Component.gameObject;
+        if (w9 == 0) goto B74;
+        UnityEngine.Object.Destroy(/* … */);
+        if (x20 != 0) goto B48;
+        goto B51;
+
+    B74:
+        UnresolvedCall();
+        UnityEngine.Object.Destroy(/* … */);
         if (x20 != 0) goto B48;
         goto B51;
 
     B41:
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (w8 != 0) goto B38;
+        if (w8 != 0) goto B70;
 
-    B42:
+    B75:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B39;
+        if (w0 != 0) goto B43;
 
-    B43:
-        if (x0 == 0) goto B55;
-        _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B47;
-        UnityEngine.Object.Destroy(/* … */);
-        if (x20 != 0) goto B48;
-        goto B51;
-
-    B47:
-        UnresolvedCall();
-        UnityEngine.Object.Destroy(/* … */);
+    B76:
         if (x20 == 0) goto B51;
 
     B48:

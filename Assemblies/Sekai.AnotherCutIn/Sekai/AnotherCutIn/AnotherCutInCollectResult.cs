@@ -11,17 +11,16 @@ class AnotherCutInCollectResult
 
     public bool IsUnlockCutIn(int cutInOrder)
     {
-        if ((w1 & (1UL << 31)) != 0) goto B4;
-        if (x8 == 0) goto B5;
+        if ((w1 & (1UL << 31)) != 0) goto B8;
+        if (x8 == 0) goto B9;
         // cmp w9, w1
-        if (ArmCondition.LE) goto B4;
-        // cmp w8, #0
+        if (ArmCondition.LE) goto B8;
         return Result();
 
-    B4:
+    B8:
         return Result();
 
-    B5:
+    B9:
         UnresolvedCall();
     }
 

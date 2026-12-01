@@ -5,13 +5,13 @@ class StreamingCommon
 {
     static StreamingCommon()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         UnresolvedCall();
@@ -41,23 +41,23 @@ class StreamingCommon
 
     public static bool CheckHeader(byte[] data, int length, ref bool base64Encode, ref bool split, int offset = 0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B37;
+    B41:
+        if (x21 == 0) goto B51;
         if (w8 == 0) goto B6;
         // cmp w9, w23
-        if (ArmCondition.LE) goto B7;
-        goto B37;
+        if (ArmCondition.LE) goto B42;
+        goto B51;
 
     B6:
         UnresolvedCall();
         // cmp w9, w23
-        if (ArmCondition.GT) goto B37;
+        if (ArmCondition.GT) goto B51;
 
-    B7:
-        // cmp w9, w21
+    B42:
+        // cmp w9, w20
         if (ArmCondition.LS) goto B38;
         if (w9 != 0) goto B10;
         UnresolvedCall();
@@ -65,8 +65,8 @@ class StreamingCommon
     B10:
         if (x9 == 0) goto B39;
         if (w10 == 0) goto B38;
-        // cmp w23, w10
-        if (ArmCondition.NE) goto B37;
+        // cmp w25, w10
+        if (ArmCondition.NE) goto B51;
         // cmp w10, w11
         if (ArmCondition.HS) goto B38;
         if (w10 != 0) goto B16;
@@ -76,8 +76,8 @@ class StreamingCommon
     B16:
         // tst w10, #0xfffffffe
         if (ArmCondition.EQ) goto B38;
-        // cmp w23, w10
-        if (ArmCondition.NE) goto B37;
+        // cmp w25, w10
+        if (ArmCondition.NE) goto B51;
         // cmp w10, w11
         if (ArmCondition.HS) goto B38;
         if (w10 != 0) goto B21;
@@ -87,8 +87,8 @@ class StreamingCommon
     B21:
         // cmp w10, #2
         if (ArmCondition.LS) goto B38;
-        // cmp w23, w10
-        if (ArmCondition.NE) goto B37;
+        // cmp w25, w10
+        if (ArmCondition.NE) goto B51;
         // cmp w10, w11
         if (ArmCondition.HS) goto B38;
         if (w10 != 0) goto B26;
@@ -98,8 +98,8 @@ class StreamingCommon
     B26:
         // tst w10, #0xfffffffc
         if (ArmCondition.EQ) goto B38;
-        // cmp w23, w9
-        if (ArmCondition.NE) goto B37;
+        // cmp w25, w9
+        if (ArmCondition.NE) goto B51;
         if (w9 != 0) goto B30;
         UnresolvedCall();
 
@@ -116,7 +116,7 @@ class StreamingCommon
         // cmp w8, w9
         return Result();
 
-    B37:
+    B51:
         return Result();
 
     B38:
@@ -128,36 +128,37 @@ class StreamingCommon
 
     public static int GetEncodedLength(byte[] data, int offset = 0)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         _ = System.Text.Encoding.UTF8;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B14;
 
     B2:
-        if (x8 != 0) goto B6;
-        goto B11;
+        if (x8 != 0) goto B15;
+        goto B9;
 
-    B4:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         _ = System.Text.Encoding.UTF8;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B2;
 
-    B5:
+    B14:
         UnresolvedCall();
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B9;
 
-    B6:
-        if (x21 == 0) goto B11;
-        CallIndirect(x9);
-        if (x0 == 0) goto B11;
+    B15:
+        if (x0 == 0) goto B9;
+        CallIndirect(x10);
+        if (x0 == 0) goto B9;
         System.String.TrimStart(/* … */);
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
+        if (w9 == 0) goto B19;
         TailCall(System.Convert.ToInt32);
 
-    B11:
+    B19:
+        UnresolvedCall();
+        TailCall(System.Convert.ToInt32);
+
+    B9:
         UnresolvedCall();
     }
 
@@ -208,8 +209,8 @@ class StreamingCommon
         _ = System.DateTime.Second;
         _ = System.DateTime.Minute;
         _ = System.DateTime.Hour;
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B6:
         if (w8 == 0) goto B10;
@@ -218,9 +219,9 @@ class StreamingCommon
         _ = Streaming.StreamingCommon.BaseSequenceNo;
         return Result();
 
-    B8:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
 
     B9:
         UnresolvedCall();
@@ -233,16 +234,24 @@ class StreamingCommon
 
     public static byte ParseSignature(byte[] data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         _ = System.Text.Encoding.UTF8;
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w9 == 0) goto B15;
 
-    B4:
-        if (x20 == 0) goto B9;
+    B12:
+        if (x0 != 0) goto B16;
+        goto B9;
+
+    B14:
+        UnresolvedCall();
+        _ = System.Text.Encoding.UTF8;
+        if (w9 != 0) goto B12;
+
+    B15:
+        UnresolvedCall();
+        if (x21 == 0) goto B9;
+
+    B16:
         CallIndirect(x9);
         if (x0 == 0) goto B9;
         System.String.TrimStart(/* … */);
@@ -289,11 +298,11 @@ class StreamingCommon
         // cmp w0, w8
         if (ArmCondition.NE) goto B13;
         _ = System.Text.Encoding.UTF8;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B11:
-        if (x22 == 0) goto B14;
+    B17:
+        if (x0 == 0) goto B14;
         CallIndirect(x9);
 
     B13:

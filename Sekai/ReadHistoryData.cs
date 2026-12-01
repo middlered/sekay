@@ -10,10 +10,10 @@ class ReadHistoryData
 
     public static void DeleteCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -163,11 +163,11 @@ class ReadHistoryData
 
     B5:
         PersistentDataUtility.Load<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B7;
+        if (x19 != 0) goto B10;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
 
-    B7:
+    B10:
         UnresolvedCall();
         if (x0 == 0) goto B9;
 
@@ -187,10 +187,10 @@ class ReadHistoryData
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }

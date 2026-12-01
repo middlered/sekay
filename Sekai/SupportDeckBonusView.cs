@@ -27,27 +27,28 @@ class SupportDeckBonusView
         EventUtility.GetIconTextureLoader(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         EventUtility.GetIconTextureLoader(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
 
-    B5:
+    B34:
         UnresolvedCall();
-        if (w9 == 0) goto B19;
-        if (w8 != 0) goto B8;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B19;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B8:
+    B36:
         WordingManager.Get(/* … */);
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 == 0) goto B27;
-        if (w8 == 0) goto B28;
+        if (w8 == 0) goto B46;
+        if ((w8 & (1UL << 0)) == 0) goto B47;
 
-    B10:
-        if (w8 == 0) goto B29;
+    B9:
+        if (w8 == 0) goto B31;
 
-    B11:
+    B38:
         System.Decimal.Truncate(/* … */);
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
     B13:
@@ -57,8 +58,12 @@ class SupportDeckBonusView
         if (x22 == 0) goto B32;
         CallIndirect(x9);
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 == 0) goto B30;
-        if (w8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
+        UnresolvedCall();
+
+    B42:
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
 
     B16:
         System.Decimal.Truncate(/* … */);
@@ -66,9 +71,7 @@ class SupportDeckBonusView
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x22 == 0) goto B32;
-        CallIndirect(x9);
-        if (x0 != 0) goto B24;
-        goto B32;
+        goto B45;
 
     B19:
         if (w8 != 0) goto B21;
@@ -79,10 +82,10 @@ class SupportDeckBonusView
         if (x0 == 0) goto B32;
         CallIndirect(x9);
         if (x0 == 0) goto B32;
+
+    B45:
         CallIndirect(x9);
         if (x0 == 0) goto B32;
-
-    B24:
         CallIndirect(x9);
         if (x0 == 0) goto B32;
         CallIndirect(x9);
@@ -90,25 +93,17 @@ class SupportDeckBonusView
         if (ArmCondition.NE) goto B33;
         return;
 
-    B27:
+    B46:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
 
-    B28:
+    B47:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
-
-    B29:
-        UnresolvedCall();
-        goto B11;
-
-    B30:
-        UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B38;
 
     B31:
         UnresolvedCall();
-        goto B16;
+        goto B38;
 
     B32:
         UnresolvedCall();

@@ -220,39 +220,23 @@ class TutorialUnitSelectVirtualSingers
     B10:
         if (x22 == 0) goto B71;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B68;
-        TailJumpIndirect(x10);
+        // cmp w21, #3
+        if (ArmCondition.LE) goto B178;
+        // cmp w21, #4
+        if (ArmCondition.EQ) goto B35;
+        // cmp w21, #5
+        if (ArmCondition.EQ) goto B46;
+        // cmp w21, #6
+        if (ArmCondition.NE) goto B68;
         if (x0 == 0) goto B89;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B92;
+        if (x20 == 0) goto B94;
         UnresolvedCall();
         CallIndirect(x8);
-        if (x24 == 0) goto B73;
-        if (x0 == 0) goto B73;
+        if (x23 == 0) goto B74;
+        if (x0 == 0) goto B74;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x0 == 0) goto B97;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x24 == 0) goto B79;
-        if (x0 == 0) goto B79;
-        UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x0 == 0) goto B105;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B84;
-        if (x0 == 0) goto B84;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B68;
-        if (x0 == 0) goto B87;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B93;
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x23 == 0) goto B72;
-        if (x0 == 0) goto B72;
-        UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x0 == 0) goto B98;
+        if (x0 == 0) goto B99;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B77;
         if (x0 == 0) goto B77;
@@ -263,50 +247,12 @@ class TutorialUnitSelectVirtualSingers
         if (x0 == 0) goto B82;
         UnityEngine.GameObject.SetActive(/* … */);
         goto B68;
-        if (x0 == 0) goto B88;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B94;
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x24 == 0) goto B74;
-        if (x0 == 0) goto B74;
-        UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x0 == 0) goto B99;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x24 == 0) goto B78;
-        if (x0 == 0) goto B78;
-        UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x0 == 0) goto B103;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x22 == 0) goto B86;
-        if (x0 == 0) goto B86;
-        UnityEngine.UI.RawImage.set_texture(/* … */);
-        goto B68;
-        if (x0 == 0) goto B90;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B95;
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x24 == 0) goto B75;
-        if (x0 == 0) goto B75;
-        UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x0 == 0) goto B100;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x24 == 0) goto B80;
-        if (x0 == 0) goto B80;
-        UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x0 == 0) goto B104;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B83;
-        if (x0 == 0) goto B83;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B68;
+
+    B178:
+        // cmp w21, #2
+        if (ArmCondition.EQ) goto B57;
+        // cmp w21, #3
+        if (ArmCondition.NE) goto B68;
         if (x0 == 0) goto B91;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x20 == 0) goto B96;
@@ -326,6 +272,77 @@ class TutorialUnitSelectVirtualSingers
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B85;
         if (x0 == 0) goto B85;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B68;
+
+    B35:
+        if (x0 == 0) goto B87;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x20 == 0) goto B92;
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x24 == 0) goto B72;
+        if (x0 == 0) goto B72;
+        UnityEngine.UI.RawImage.set_texture(/* … */);
+        if (x0 == 0) goto B97;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x24 == 0) goto B78;
+        if (x0 == 0) goto B78;
+        UnityEngine.UI.RawImage.set_texture(/* … */);
+        if (x0 == 0) goto B103;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x22 == 0) goto B86;
+        if (x0 == 0) goto B86;
+        UnityEngine.UI.RawImage.set_texture(/* … */);
+        goto B68;
+
+    B46:
+        if (x0 == 0) goto B88;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x20 == 0) goto B93;
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x24 == 0) goto B73;
+        if (x0 == 0) goto B73;
+        UnityEngine.UI.RawImage.set_texture(/* … */);
+        if (x0 == 0) goto B98;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x24 == 0) goto B79;
+        if (x0 == 0) goto B79;
+        UnityEngine.UI.RawImage.set_texture(/* … */);
+        if (x0 == 0) goto B104;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B83;
+        if (x0 == 0) goto B83;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B68;
+
+    B57:
+        if (x0 == 0) goto B90;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x20 == 0) goto B95;
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x24 == 0) goto B75;
+        if (x0 == 0) goto B75;
+        UnityEngine.UI.RawImage.set_texture(/* … */);
+        if (x0 == 0) goto B100;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x24 == 0) goto B80;
+        if (x0 == 0) goto B80;
+        UnityEngine.UI.RawImage.set_texture(/* … */);
+        if (x0 == 0) goto B105;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B84;
+        if (x0 == 0) goto B84;
         UnityEngine.GameObject.SetActive(/* … */);
 
     B68:

@@ -48,12 +48,13 @@ class MultiThumbnailViewGroup
 
     public void Setup(MultiLivePartyMember[] members)
     {
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B25;
         if (x1 == 0) goto B17;
         goto B4;
 
-    B3:
-        if (x8 == 0) goto B19;
+    B21:
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 == 0) goto B25;
 
     B4:
         // cmp x23, x9
@@ -62,38 +63,37 @@ class MultiThumbnailViewGroup
         if (ArmCondition.GE) goto B8;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B25;
 
     B8:
         // cmp x23, x9
-        if (ArmCondition.HS) goto B20;
-        if (x0 == 0) goto B19;
+        if (ArmCondition.HS) goto B19;
+        if (x0 == 0) goto B25;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B19;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B3;
+        if (x0 != 0) goto B21;
+        goto B25;
 
     B12:
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B25;
         // cmp x23, x9
-        if (ArmCondition.HS) goto B20;
+        if (ArmCondition.HS) goto B19;
         // cmp x23, x9
-        if (ArmCondition.HS) goto B20;
-        if (x0 == 0) goto B19;
+        if (ArmCondition.HS) goto B19;
+        if (x0 == 0) goto B25;
         Core.Live.MultiThumbnailView.Setup(/* … */);
-        goto B3;
+        if (x8 != 0) goto B4;
+
+    B25:
+        UnresolvedCall();
 
     B17:
         // cmp w8, #0
-        if (ArmCondition.GT) goto B19;
+        if (ArmCondition.GT) goto B25;
 
     B18:
         return;
 
     B19:
-        UnresolvedCall();
-
-    B20:
         UnresolvedCall();
     }
 
@@ -120,9 +120,6 @@ class MultiThumbnailViewGroup
         if (x8 == 0) goto B8;
         goto B4;
 
-    B2:
-        Core.Live.MultiThumbnailView.UpdateScore(/* … */);
-
     B3:
         if (x8 == 0) goto B8;
 
@@ -132,13 +129,15 @@ class MultiThumbnailViewGroup
         if (x9 == 0) goto B8;
         // cmp x22, x10
         if (ArmCondition.GE) goto B3;
-        if (x0 != 0) goto B2;
-
-    B8:
-        UnresolvedCall();
+        if (x0 == 0) goto B8;
+        Core.Live.MultiThumbnailView.UpdateScore(/* … */);
+        goto B3;
 
     B9:
         return;
+
+    B8:
+        UnresolvedCall();
     }
 
     public Color get_ThumbnailGroupColor()

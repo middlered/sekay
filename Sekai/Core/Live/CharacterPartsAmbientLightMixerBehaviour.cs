@@ -5,10 +5,10 @@ class CharacterPartsAmbientLightMixerBehaviour
 {
     public CharacterPartsAmbientLightMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.CharacterMixerBehaviour<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -105,7 +105,7 @@ class CharacterPartsAmbientLightMixerBehaviour
 
     public void Initialize(PlayableDirector director, TimelineClip[] clips, CharacterTrackAsset<TClip>.State state, CharacterModel characterModel)
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -154,37 +154,37 @@ class CharacterPartsAmbientLightMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B14:
-        if (x20 != 0) goto B18;
-        if (w9 != 0) goto B17;
+    B25:
+        if (x1 != 0) goto B27;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B17:
+    B26:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B18:
+    B27:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B20:
-        if (x21 != 0) goto B24;
-        if (w9 != 0) goto B23;
+    B29:
+        if (x1 != 0) goto B32;
+        if (w9 != 0) goto B31;
         UnresolvedCall();
 
-    B23:
+    B31:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B24:
+    B32:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Sekai.Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.Setup);

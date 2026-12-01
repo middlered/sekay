@@ -233,7 +233,7 @@ class FarAvatarGroup
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, w9
         if (ArmCondition.HS) goto B22;
-        if (x22 == 0) goto B21;
+        if (x23 == 0) goto B21;
         _ = UnityEngine.Component.transform;
         Utility.AvatarUtility.CreateRenderAvatar(/* … */);
         Core.VirtualLive.FarBaseAvatar.SetupMesh(/* … */);
@@ -246,9 +246,9 @@ class FarAvatarGroup
         System.String.Concat(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
-        if (x23 == 0) goto B21;
+        if (x25 == 0) goto B21;
         _ = UnityEngine.GameObject.transform;
-        if (x22 == 0) goto B21;
+        if (x23 == 0) goto B21;
         UnresolvedCall();
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B21;
@@ -256,14 +256,14 @@ class FarAvatarGroup
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B21;
         _ = UnityEngine.Transform.rotation;
-        if (x24 == 0) goto B21;
+        if (x25 == 0) goto B21;
         UnityEngine.Transform.SetPositionAndRotation(/* … */);
         _ = UnityEngine.Component.transform;
-        if (x23 == 0) goto B21;
+        if (x24 == 0) goto B21;
         UnityEngine.Transform.SetParent(/* … */);
         if (x0 == 0) goto B21;
         UnresolvedCall();
-        // cmp w24, #7
+        // cmp w25, #7
         if (ArmCondition.LT) goto B8;
         return;
 
@@ -313,7 +313,8 @@ class FarAvatarGroup
 
     public void FinishJumpMode()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
 
     B2:
         return;
@@ -327,7 +328,7 @@ class FarAvatarGroup
 
     B2:
         if (x0 == 0) goto B7;
-        // cmp w8, w19
+        // cmp w8, w1
         if (ArmCondition.LE) goto B6;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B7;
@@ -422,7 +423,7 @@ class FarAvatarGroup
 
     B2:
         if (x0 == 0) goto B7;
-        // cmp w8, w19
+        // cmp w8, w1
         if (ArmCondition.LE) goto B6;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B7;
@@ -490,23 +491,23 @@ class FarAvatarGroup
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B46;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
         if (x0 == 0) goto B46;
         CallIndirect(x9);
         if (x0 == 0) goto B46;
-        if (x9 == 0) goto B16;
+        if (x9 == 0) goto B49;
 
     B14:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B49:
         UnresolvedCall();
-        goto B33;
+        goto B52;
 
     B17:
         ApplicationLocalSettings.LoadFromStorage(/* … */);
@@ -525,16 +526,16 @@ class FarAvatarGroup
         if (x0 == 0) goto B46;
         CallIndirect(x9);
         if (x0 == 0) goto B46;
-        if (x9 == 0) goto B29;
+        if (x9 == 0) goto B51;
 
     B27:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B34;
+        if (ArmCondition.EQ) goto B53;
         if (ArmCondition.NE) goto B27;
 
-    B29:
+    B51:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B35;
         goto B46;
 
@@ -543,11 +544,11 @@ class FarAvatarGroup
 
     B32:
 
-    B33:
+    B52:
         TailJumpIndirect(x5);
 
-    B34:
-        CallIndirect(x8);
+    B53:
+        CallIndirect(x9);
         if (x0 == 0) goto B46;
 
     B35:
@@ -635,34 +636,34 @@ class FarAvatarGroup
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B51;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
 
-    B20:
+    B67:
         UnityEngine.Transform.set_position(/* … */);
         if (x0 == 0) goto B51;
         CallIndirect(x9);
         if (x0 == 0) goto B51;
         CallIndirect(x9);
         if (x0 == 0) goto B51;
-        if (x9 == 0) goto B27;
+        if (x9 == 0) goto B69;
 
     B25:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B30;
+        if (ArmCondition.EQ) goto B70;
         if (ArmCondition.NE) goto B25;
 
-    B27:
+    B69:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B31;
         goto B51;
 
     B29:
-        goto B50;
+        goto B74;
 
-    B30:
-        CallIndirect(x8);
+    B70:
+        CallIndirect(x9);
         if (x0 == 0) goto B51;
 
     B31:
@@ -696,13 +697,13 @@ class FarAvatarGroup
         UnresolvedCall();
 
     B53:
-        if ((w8 & (1UL << 0)) != 0) goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
 
-    B55:
+    B71:
         UnresolvedCall();
-        if (w8 == 0) goto B59;
-        if ((w9 & (1UL << 0)) != 0) goto B61;
+        if ((w8 & (1UL << 0)) == 0) goto B59;
+        if ((w9 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B62;
         goto B63;
@@ -711,7 +712,7 @@ class FarAvatarGroup
         if (x22 == 0) goto B51;
         goto B45;
 
-    B61:
+    B72:
         if ((w9 & (1UL << 0)) != 0) goto B63;
 
     B62:
@@ -726,11 +727,10 @@ class FarAvatarGroup
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B51;
         if (x0 == 0) goto B51;
-        // cmp w22, #0
         UnityEngine.Renderer.set_enabled(/* … */);
         _ = UnityEngine.GameObject.transform;
 
-    B50:
+    B74:
         return Result();
 
     B51:
@@ -753,21 +753,21 @@ class FarAvatarGroup
         if (x0 == 0) goto B39;
         CallIndirect(x9);
         if (x0 == 0) goto B39;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B50;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B51;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B50:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B12;
         goto B39;
 
-    B11:
-        CallIndirect(x8);
+    B51:
+        CallIndirect(x9);
         if (x0 == 0) goto B39;
 
     B12:
@@ -796,26 +796,25 @@ class FarAvatarGroup
     B22:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
-        goto B28;
+        goto B53;
 
-    B26:
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+    B52:
+        if ((w9 & (1UL << 0)) != 0) goto B53;
 
     B27:
         UnresolvedCall();
 
-    B28:
+    B53:
         UnresolvedCall();
         UnresolvedCall();
-        if (x19 == 0) goto B35;
+        if (x20 == 0) goto B35;
         if (x0 == 0) goto B36;
         _ = UnityEngine.GameObject.activeSelf;
         if ((w0 & (1UL << 0)) == 0) goto B22;
         if (x0 == 0) goto B37;
-        // cmp w23, #0
         UnityEngine.Renderer.set_enabled(/* … */);
         goto B22;
 
@@ -840,23 +839,23 @@ class FarAvatarGroup
 
     B39:
         UnresolvedCall();
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
 
-    B45:
+    B55:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B48;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B34;
         UnresolvedCall();
 
-    B48:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -879,12 +878,12 @@ class FarAvatarGroup
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -922,23 +921,23 @@ class FarAvatarGroup
 
     B21:
         UnresolvedCall();
-        goto B27;
-        goto B27;
-        goto B27;
-        goto B27;
-        goto B27;
-        goto B27;
+        goto B32;
+        goto B32;
+        goto B32;
+        goto B32;
+        goto B32;
+        goto B32;
 
-    B27:
+    B32:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B30;
+        if (ArmCondition.NE) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B16;
         UnresolvedCall();
 
-    B30:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1058,7 +1057,8 @@ class FarAvatarGroup
     B4:
         // cmp w20, w8
         if (ArmCondition.GE) goto B34;
-        if (w8 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x25 == 0) goto B33;
         _ = UnityEngine.Time.deltaTime;

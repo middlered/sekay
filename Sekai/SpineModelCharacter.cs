@@ -5,24 +5,27 @@ class SpineModelCharacter
 {
     public SpineModelCharacter()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B4;
-
-    B2:
-        TailCall(Sekai.SpineModel..ctor);
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
-        if (w8 != 0) goto B2;
 
-    B4:
+    B7:
+        if (w8 != 0) goto B9;
         UnresolvedCall();
-        TailCall(Sekai.SpineModel..ctor);
+
+    B9:
+        TailCall(Spine.Unity.SkeletonAnimation..ctor);
     }
 
     public override void Awake()
     {
-        TailCall(Sekai.SpineModel.Awake);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        Spine.Unity.SkeletonRenderer.Awake(/* … */);
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        return;
     }
 
     public void BuildFromCharacterCacheData(CharacterCacheData charaAsset, bool isCacheStream = false)
@@ -40,7 +43,7 @@ class SpineModelCharacter
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B35;
+        if (x20 == 0) goto B28;
         UnresolvedCall();
         if (w8 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
@@ -61,10 +64,10 @@ class SpineModelCharacter
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B12:
+    B37:
         TailCall(CP.LogUtility.LogError);
 
     B13:
@@ -73,7 +76,7 @@ class SpineModelCharacter
         if (w0 != 0) goto B5;
 
     B14:
-        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B28;
         if (x0 == 0) goto B21;
         // cmp w8, #1
         if (ArmCondition.LT) goto B21;
@@ -84,29 +87,31 @@ class SpineModelCharacter
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         SpineModel.AttachTexture(/* … */);
         if (x0 != 0) goto B18;
-        goto B35;
+        goto B28;
 
     B21:
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B40;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B27;
+        if (ArmCondition.LT) goto B40;
 
     B24:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B27;
+        if (ArmCondition.GE) goto B40;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         SpineModel.AddAnimationData(/* … */);
         if (x0 != 0) goto B24;
-        goto B35;
 
-    B27:
-        SpineModel.BuildFinalize(/* … */);
-        _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B29;
+    B28:
         UnresolvedCall();
 
-    B29:
-        if (x19 == 0) goto B35;
+    B40:
+        SpineModel.BuildFinalize(/* … */);
+        _ = UnityEngine.Component.transform;
+        if (w9 != 0) goto B42;
+        UnresolvedCall();
+
+    B42:
+        if (x0 == 0) goto B28;
         UnityEngine.Transform.set_localScale(/* … */);
         return;
 
@@ -122,9 +127,6 @@ class SpineModelCharacter
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B9;
         goto B10;
-
-    B35:
-        UnresolvedCall();
     }
 
     public void BuildTextureFromCharacterCacheData(CharacterCacheData boneCharaAsset, Vector2 scaleRatio)
@@ -137,7 +139,7 @@ class SpineModelCharacter
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B19;
+        if (x20 == 0) goto B16;
         if (x0 == 0) goto B9;
         // cmp w8, #1
         if (ArmCondition.LT) goto B9;
@@ -148,40 +150,44 @@ class SpineModelCharacter
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         SpineModel.ReplaceTexture(/* … */);
         if (x0 != 0) goto B6;
-        goto B19;
+        goto B16;
 
     B9:
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B22;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B15;
+        if (ArmCondition.LT) goto B22;
 
     B12:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B15;
+        if (ArmCondition.GE) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         SpineModel.AddAnimationData(/* … */);
         if (x0 != 0) goto B12;
-        goto B19;
 
-    B15:
-        CallIndirect(x9);
-        SpineModel.UpdateProperty(/* … */);
-        _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B17;
+    B16:
         UnresolvedCall();
 
-    B17:
-        if (x19 == 0) goto B19;
+    B22:
+        CallIndirect(x9);
+        if (x0 == 0) goto B24;
+        Spine.Unity.SkeletonExtensions.SetColor(/* … */);
+
+    B24:
+        SpineModel.set_SortingOrder(/* … */);
+        SpineModel.set_SortingLayerName(/* … */);
+        _ = UnityEngine.Component.transform;
+        if (w9 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        if (x0 == 0) goto B16;
         UnityEngine.Transform.set_localScale(/* … */);
         return;
-
-    B19:
-        UnresolvedCall();
     }
 
     protected override void Start()
     {
-        TailCall(Sekai.SpineModel.Start);
+        return;
     }
 
 }

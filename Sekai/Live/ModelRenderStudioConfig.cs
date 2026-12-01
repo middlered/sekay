@@ -33,29 +33,45 @@ class ModelRenderStudioConfig
 
     public ModelRenderStudioConfig.CameraSettingData GetCameraSettings(Model3DViewerType viewerType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #8
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x10);
-        return Result();
+    B12:
+        // cmp w20, #3
+        if (ArmCondition.LE) goto B15;
+        // cmp w8, #4
+        if (ArmCondition.HS) goto B20;
         return Result();
 
-    B6:
+    B15:
+        // cmp w8, #2
+        if (ArmCondition.LO) goto B19;
+        if (w20 == 0) goto B22;
+        // cmp w20, #3
+        if (ArmCondition.NE) goto B23;
+        return Result();
+
+    B19:
+        return Result();
+
+    B20:
+        // cmp w20, #4
+        if (ArmCondition.NE) goto B23;
+        return Result();
+
+    B22:
+        return Result();
+
+    B23:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B8:
+    B25:
         UnityEngine.Debug.LogError(/* … */);
-        return Result();
-        return Result();
-        return Result();
         return Result();
     }
 

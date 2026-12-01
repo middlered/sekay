@@ -17,15 +17,15 @@ class TitleMenuDialog
         UnresolvedCall();
 
     B2:
-        if ((w21 & (1UL << 0)) != 0) goto B5;
-        if (w20 != 0) goto B5;
+        if ((w21 & (1UL << 0)) != 0) goto B8;
+        if (w20 != 0) goto B8;
         return;
 
-    B5:
+    B8:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         TailCall(Sekai.UserAccountManager.ExecuteGetUserGameData);
 
     B7:
@@ -112,14 +112,14 @@ class TitleMenuDialog
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         TailCall(Sekai.ScreenManager.Show2ButtonDialog<object>);
 
     B6:
@@ -129,17 +129,17 @@ class TitleMenuDialog
     private void OnClickUserDeleteOk()
     {
         // Generated implementations: 1, 4 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.UserAccountManager.AuthenticationIgnoreRuleAgreement);
 
     B4:
@@ -148,10 +148,10 @@ class TitleMenuDialog
 
     public void Setup(Action onClearCacheClicked)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;

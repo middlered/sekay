@@ -142,10 +142,10 @@ class AreaObjectAreaItemView
 
     public void PauseAnimation()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        if (w9 == 0) goto B18;
 
-    B2:
+    B16:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
 
@@ -153,11 +153,11 @@ class AreaObjectAreaItemView
         if (x9 != 0) goto B9;
         goto B13;
 
-    B5:
+    B17:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B16;
 
-    B6:
+    B18:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
@@ -217,6 +217,10 @@ class AreaObjectAreaItemView
         if (ArmCondition.LT) goto B24;
         goto B15;
 
+    B22:
+        SpineModel.ChangeAnimation(/* … */);
+        if (x0 == 0) goto B25;
+
     B14:
         // cmp w23, w8
         if (ArmCondition.GE) goto B24;
@@ -228,14 +232,11 @@ class AreaObjectAreaItemView
         if (x0 == 0) goto B25;
         Spine.AnimationState.GetCurrent(/* … */);
         if (x0 == 0) goto B22;
-        if (w8 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
         if (x8 == 0) goto B25;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B14;
-
-    B22:
-        SpineModel.ChangeAnimation(/* … */);
-        if (x0 == 0) goto B25;
+        if ((w0 & (1UL << 0)) == 0) goto B22;
         goto B14;
 
     B24:
@@ -247,10 +248,10 @@ class AreaObjectAreaItemView
 
     public void ResumuAnimation(float timeScale = 1)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        if (w9 == 0) goto B18;
 
-    B2:
+    B16:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
 
@@ -258,11 +259,11 @@ class AreaObjectAreaItemView
         if (x9 != 0) goto B9;
         goto B13;
 
-    B5:
+    B17:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B16;
 
-    B6:
+    B18:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
@@ -312,8 +313,7 @@ class AreaObjectAreaItemView
 
     B10:
         if (x20 == 0) goto B15;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
+        // cmp w8, #1
         if (ArmCondition.LT) goto B15;
 
     B13:

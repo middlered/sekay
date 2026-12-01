@@ -164,7 +164,7 @@ class ScreenLayerBonds
         AssetBundleNames.GetCharacterNameAlphabetAssetBundleName(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B24;
+        if (x22 == 0) goto B24;
         AssetManager.LoadAssetBundleAsync(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
@@ -242,7 +242,7 @@ class ScreenLayerBonds
         System.Enum.ToString(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.String.Concat(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         AssetManager.LoadAssetBundle<object>(/* … */);
         if (x19 == 0) goto B7;
         UnityEngine.UI.RawImage.set_texture(/* … */);
@@ -430,7 +430,7 @@ class ScreenLayerBonds
 
     private IEnumerator SetupLive2DAsync(int mainId, int partnerId)
     {
-        // Generated implementations: 8, 1400 bytes total.
+        // Generated implementations: 8, 1388 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

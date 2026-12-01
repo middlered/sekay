@@ -10,7 +10,7 @@ class StoryDataService
 
     public UniTask<GetReleaseConditionAndEpisodeStatusAPI.Response> GetReleaseConditionsAndEpisodeStatusAsync()
     {
-        // Async MoveNext: 1496 bytes, 79 blocks, 30 conditional branches.
+        // Async MoveNext: 1452 bytes, 76 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -19,17 +19,17 @@ class StoryDataService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1888 bytes total.
+        // Generated implementations: 4, 1840 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -40,22 +40,22 @@ class StoryDataService
 
     private void OnFinishSendLogAPI(APICore<UserStoryLogRequest, UserStoryLogResponse> apiCore, Action<APICore<UserStoryLogRequest, UserStoryLogResponse>> onFinish)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B10;
+    B13:
+        if (x1 == 0) goto B10;
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B6;
-        if (x20 == 0) goto B9;
+        if (x19 == 0) goto B9;
 
-    B5:
+    B15:
         TailJumpIndirect(x3);
 
     B6:
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B10;
-        if (x20 != 0) goto B5;
+        if (x19 != 0) goto B15;
 
     B9:
         return;
@@ -66,7 +66,7 @@ class StoryDataService
 
     public UniTask SendLog(UserStoryLogSetting setting, Action<APICore<UserStoryLogRequest, UserStoryLogResponse>> onFinish, Action onInterruption)
     {
-        // Async MoveNext: 2176 bytes, 116 blocks, 44 conditional branches.
+        // Async MoveNext: 2160 bytes, 114 blocks, 40 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -81,11 +81,11 @@ class StoryDataService
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 2556 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2536 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

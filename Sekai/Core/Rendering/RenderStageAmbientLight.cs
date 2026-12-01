@@ -18,7 +18,6 @@ class RenderStageAmbientLight
         // fcmp s0, #0.0
         if (ArmCondition.LS) goto B2;
         // fcmp s0, s1
-        // fcmp s0, #0.0
 
     B2:
         return;
@@ -44,10 +43,10 @@ class RenderStageAmbientLight
     private void Update()
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B17;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B16:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 == 0) goto B9;
@@ -61,11 +60,11 @@ class RenderStageAmbientLight
     B6:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B16;
 
-    B7:
+    B17:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -80,7 +79,7 @@ class RenderStageAmbientLight
         if (ArmCondition.LO) goto B5;
         // cmp x10, x9
         if (ArmCondition.NE) goto B5;
-        if (w9 != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
         if (x8 == 0) goto B15;
         return;
 

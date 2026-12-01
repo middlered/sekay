@@ -10,16 +10,15 @@ class CompleteReadExpLayout
 
     public UniTask CheckAnimation()
     {
-        // Async MoveNext: 1188 bytes, 79 blocks, 34 conditional branches.
-        // Async call: Sekai.RankExpIcon.CheckAnimation x1
-        // Async call: Sekai.RankExpIcon.IsPlay x1
+        // Async MoveNext: 1296 bytes, 82 blocks, 35 conditional branches.
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Async call: UnityEngine.GameObject.get_activeSelf x1
-        // Generated implementations: 2, 1200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: UnityEngine.GameObject.get_activeSelf x2
+        // Async call: UnityEngine.GameObject.get_gameObject x1
+        // Generated implementations: 2, 1308 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -50,7 +49,7 @@ class CompleteReadExpLayout
 
     private IEnumerator PlayCore(int startTotalExp, int endTotalExp, Action onFinished)
     {
-        // Generated implementations: 7, 1596 bytes total.
+        // Generated implementations: 7, 1616 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -64,24 +63,20 @@ class CompleteReadExpLayout
 
     private IEnumerator PlayExpOnce(int totalExp)
     {
-        // Generated implementations: 6, 816 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 804 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<CompleteReadExpLayout.<PlayExpOnce>d__10>(/* … */);
-        if (x21 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     private void SetNextResourceThumbnail(int totalExp)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -120,9 +115,10 @@ class CompleteReadExpLayout
     B2:
         // cmp w21, w9
         if (ArmCondition.GE) goto B6;
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         // cmp w21, w22
-        RankExpIcon.set_Enable(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x8 != 0) goto B2;
 
     B5:
@@ -144,6 +140,9 @@ class CompleteReadExpLayout
         if (ArmCondition.LT) goto B10;
         goto B6;
 
+    B12:
+        UnityEngine.GameObject.SetActive(/* … */);
+
     B5:
         // cmp w21, w8
         if (ArmCondition.GE) goto B10;
@@ -154,14 +153,19 @@ class CompleteReadExpLayout
         if (x0 == 0) goto B11;
         _ = UnityEngine.GameObject.activeSelf;
         if (w0 == 0) goto B5;
-        RankExpIcon.Stop(/* … */);
-        goto B5;
+        if (x0 == 0) goto B15;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
 
-    B10:
-        return;
+    B15:
+        if (x0 == 0) goto B11;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 != 0) goto B12;
 
     B11:
         UnresolvedCall();
+
+    B10:
+        return;
     }
 
     private void UpdateExp(int currectExp, int maxExp)
@@ -219,8 +223,9 @@ class CompleteReadExpLayout
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp x22, x23
         if (ArmCondition.GE) goto B16;
+        if (x0 == 0) goto B23;
         // cmp x22, x21
-        RankExpIcon.set_Enable(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
         goto B16;
 
     B22:

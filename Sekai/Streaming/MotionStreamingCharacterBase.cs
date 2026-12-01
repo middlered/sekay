@@ -17,13 +17,13 @@ class MotionStreamingCharacterBase
         if (x21 == 0) goto B18;
         // cmp w8, #1
         if (ArmCondition.LT) goto B17;
-        goto B6;
+        goto B20;
 
     B5:
         // cmp x22, x8
         if (ArmCondition.GE) goto B17;
 
-    B6:
+    B20:
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
@@ -44,7 +44,7 @@ class MotionStreamingCharacterBase
     B14:
         if (x0 == 0) goto B18;
         UnityEngine.Material.SetColor(/* … */);
-        // cmp w24, w8
+        // cmp w25, w8
         if (ArmCondition.LT) goto B14;
         goto B5;
 
@@ -70,27 +70,27 @@ class MotionStreamingCharacterBase
         if (ArmCondition.LT) goto B20;
         goto B7;
 
-    B6:
-        // cmp x23, x8
+    B26:
+        // cmp x24, x8
         if (ArmCondition.GE) goto B19;
 
     B7:
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B26;
         goto B11;
 
     B10:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B26;
 
     B11:
         if (x21 == 0) goto B22;
         UnityEngine.Renderer.GetPropertyBlock(/* … */);
         UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
         UnityEngine.Renderer.SetPropertyBlock(/* … */);
-        goto B6;
+        goto B26;
 
     B13:
         if (ArmCondition.LT) goto B22;
@@ -131,7 +131,7 @@ class MotionStreamingCharacterBase
 
     public UniTask<Tween> PlaySpawnTweenAsync()
     {
-        // Async MoveNext: 1876 bytes, 95 blocks, 32 conditional branches.
+        // Async MoveNext: 1836 bytes, 92 blocks, 29 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: DG.Tweening.DOTween.Sequence x1
@@ -146,17 +146,17 @@ class MotionStreamingCharacterBase
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.get_rotation x1
-        // Generated implementations: 5, 2324 bytes total.
+        // Generated implementations: 5, 2280 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

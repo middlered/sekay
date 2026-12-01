@@ -5,11 +5,11 @@ class MysekaiMissionStartDialog
 {
     static MysekaiMissionStartDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -26,10 +26,10 @@ class MysekaiMissionStartDialog
 
     private void DisableCloseButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -71,19 +71,19 @@ class MysekaiMissionStartDialog
 
     private void EnableCloseButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void HideFxRoot()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -114,10 +114,10 @@ class MysekaiMissionStartDialog
     protected override void OnFinishOpenAnimation()
     {
         DialogBase.OnFinishOpenAnimation(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -128,18 +128,18 @@ class MysekaiMissionStartDialog
 
     private UniTask PlayAnimationAsync()
     {
-        // Async MoveNext: 1424 bytes, 86 blocks, 37 conditional branches.
+        // Async MoveNext: 1388 bytes, 83 blocks, 34 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Mysekai.MysekaiMissionStartPlayer.PlayAsync x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
-        // Generated implementations: 2, 1436 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1400 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -171,10 +171,10 @@ class MysekaiMissionStartDialog
         if (x0 == 0) goto B58;
         AssetManager.LoadAssetBundle(/* … */);
         if (x0 == 0) goto B18;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B62;
         UnresolvedCall();
 
-    B6:
+    B62:
         UnresolvedCall();
         CallIndirect(x8);
         if (w8 == 0) goto B27;
@@ -204,7 +204,7 @@ class MysekaiMissionStartDialog
         UnresolvedCall();
 
     B17:
-        goto B26;
+        goto B63;
 
     B18:
         if (x8 == 0) goto B40;
@@ -225,7 +225,7 @@ class MysekaiMissionStartDialog
 
     B25:
 
-    B26:
+    B63:
         CP.LogUtility.LogError(/* … */);
         TailJumpIndirect(x2);
 
@@ -241,7 +241,7 @@ class MysekaiMissionStartDialog
         if (x0 == 0) goto B58;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B48;
+        if (w9 == 0) goto B68;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B49;
 
@@ -259,13 +259,13 @@ class MysekaiMissionStartDialog
         UnresolvedCall();
 
     B37:
-        if (w8 != 0) goto B39;
+        if (w8 != 0) goto B67;
         UnresolvedCall();
 
-    B39:
+    B67:
         CP.LogUtility.LogError(/* … */);
         CallIndirect(x9);
-        goto B53;
+        return;
 
     B40:
         UnresolvedCall();
@@ -293,7 +293,7 @@ class MysekaiMissionStartDialog
         if ((w8 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B48:
+    B68:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B32;
@@ -309,8 +309,6 @@ class MysekaiMissionStartDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B58;
         SoundManager.PlaySEOneShot(/* … */);
-
-    B53:
         return;
 
     B54:
@@ -332,10 +330,10 @@ class MysekaiMissionStartDialog
 
     private void ShowFxRoot()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

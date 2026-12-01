@@ -5,10 +5,10 @@ class VignetteMixerBehaviour
 {
     public VignetteMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.PostEffectMixerBehaviourBase<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericStructType>..ctor);
     }
 
@@ -39,7 +39,7 @@ class VignetteMixerBehaviour
 
     protected override void OnSetupClip(TimelineClip[] clips)
     {
-        // Generated implementations: 7, 196 bytes total.
+        // Generated implementations: 7, 168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -103,7 +103,7 @@ class VignetteMixerBehaviour
         UnresolvedCall();
 
     B18:
-        if (x23 != 0) goto B22;
+        if (x23 != 0) goto B53;
         if (w9 != 0) goto B21;
         UnresolvedCall();
 
@@ -112,7 +112,7 @@ class VignetteMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
+    B53:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B26;
@@ -139,12 +139,32 @@ class VignetteMixerBehaviour
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B33;
-        if (x25 != 0) goto B37;
-        goto B34;
+        if (x25 != 0) goto B57;
+        goto B54;
 
     B33:
         UnresolvedCall();
-        if (x25 != 0) goto B37;
+        if (x25 != 0) goto B57;
+
+    B54:
+        if (w9 != 0) goto B56;
+        UnresolvedCall();
+
+    B56:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B57:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B60;
+        if (x26 != 0) goto B61;
+        goto B34;
+
+    B60:
+        UnresolvedCall();
+        if (x26 != 0) goto B61;
 
     B34:
         if (w9 != 0) goto B36;
@@ -155,46 +175,23 @@ class VignetteMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B37:
+    B61:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B40;
-        if (x26 != 0) goto B44;
-        goto B41;
-
-    B40:
-        UnresolvedCall();
-        if (x26 != 0) goto B44;
-
-    B41:
-        if (w9 != 0) goto B43;
-        UnresolvedCall();
-
-    B43:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B44:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B46;
-        goto B47;
-
-    B46:
+        if (w8 != 0) goto B47;
         UnresolvedCall();
 
     B47:
-        if (x26 != 0) goto B51;
-        if (w9 != 0) goto B50;
+        if (x26 != 0) goto B64;
+        if (w9 != 0) goto B63;
         UnresolvedCall();
 
-    B50:
+    B63:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B51:
+    B64:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.Setup(/* … */);

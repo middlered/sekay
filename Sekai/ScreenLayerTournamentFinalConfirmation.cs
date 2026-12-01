@@ -58,7 +58,7 @@ class ScreenLayerTournamentFinalConfirmation
     private void CheckLive()
     {
         // Generated implementations: 1, 144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -74,8 +74,8 @@ class ScreenLayerTournamentFinalConfirmation
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B37:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return;
 
     B4:
@@ -200,6 +200,9 @@ class ScreenLayerTournamentFinalConfirmation
         if (x23 == 0) goto B37;
         goto B17;
 
+    B53:
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+
     B16:
         _ = ScreenLayerDeckEditBase.DeckListData;
         if (x0 == 0) goto B48;
@@ -233,9 +236,8 @@ class ScreenLayerTournamentFinalConfirmation
         if (x0 == 0) goto B48;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
-        if (x0 == 0) goto B48;
-        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B16;
+        if (x0 != 0) goto B53;
+        goto B48;
 
     B37:
         if (x8 == 0) goto B48;
@@ -269,12 +271,17 @@ class ScreenLayerTournamentFinalConfirmation
         UnresolvedCall();
     }
 
+    protected override TotalPowerDataModel CreateTotalPowerDataModel()
+    {
+        TailCall(Sekai.EventUtility.CreateCurrentEventTotalPowerDataModel);
+    }
+
     private void ExecuteAPIInternalAsync<T1, T2>(APICaller<T1, T2> api, Action<APICore<T1, T2>> onFinish)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -325,14 +332,12 @@ class ScreenLayerTournamentFinalConfirmation
         if (x0 == 0) goto B57;
         goto B12;
 
-    B9:
-        CallConstructor<UserDeckUpdate>(/* … */);
-        if (x0 == 0) goto B57;
+    B60:
+        DeckView.DeckData.GetConvertedUserDeck(/* … */);
         UnresolvedCall();
-
-    B11:
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B57;
+        CallConstructor<UserDeckUpdate>(/* … */);
+        if (x0 != 0) goto B10;
+        goto B57;
 
     B12:
         if (x8 == 0) goto B57;
@@ -356,28 +361,35 @@ class ScreenLayerTournamentFinalConfirmation
         if (x1 == 0) goto B28;
         if (x0 == 0) goto B57;
         DeckView.DeckData.IsSameUserDeck(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B63;
         if (x0 == 0) goto B57;
         DeckView.DeckData.EnabledSaveDeck(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B63;
         if (x0 == 0) goto B57;
         DeckView.DeckData.GetConvertedUserDeck(/* … */);
         if (x0 == 0) goto B57;
         DeckView.DeckData.IsEmptyDeck(/* … */);
         UnresolvedCall();
-        goto B9;
+        CallConstructor<UserDeckUpdate>(/* … */);
+        if (x0 == 0) goto B57;
+
+    B10:
+        UnresolvedCall();
+
+    B63:
+        _ = ScreenLayerDeckEditBase.DeckListData;
+        if (x0 != 0) goto B12;
+        goto B57;
 
     B28:
         if (x0 == 0) goto B57;
         DeckView.DeckData.IsEmptyDeck(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B63;
         if (x0 == 0) goto B57;
         DeckView.DeckData.EnabledSaveDeck(/* … */);
-        if (w0 == 0) goto B11;
-        if (x0 == 0) goto B57;
-        DeckView.DeckData.GetConvertedUserDeck(/* … */);
-        UnresolvedCall();
-        goto B9;
+        if (w0 == 0) goto B63;
+        if (x0 != 0) goto B60;
+        goto B57;
 
     B34:
         UnresolvedCall();
@@ -642,10 +654,10 @@ class ScreenLayerTournamentFinalConfirmation
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         if (x8 == 0) goto B5;
         if (x8 == 0) goto B5;
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
@@ -699,13 +711,13 @@ class ScreenLayerTournamentFinalConfirmation
     private void OnClickCancelNotSavedDeckDialog()
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B5;
         ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
         if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
 
-    B4:
+    B8:
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
 
     B5:
@@ -761,14 +773,14 @@ class ScreenLayerTournamentFinalConfirmation
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         UnresolvedCall();
         if (x22 == 0) goto B9;
@@ -842,15 +854,15 @@ class ScreenLayerTournamentFinalConfirmation
         // cmp w9, w10
         if (ArmCondition.HS) goto B67;
         if (x23 == 0) goto B66;
-        if (x19 == 0) goto B66;
+        if (x22 == 0) goto B66;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B59;
-        if (x9 == 0) goto B59;
+        if (ArmCondition.LT) goto B81;
+        if (x9 == 0) goto B81;
         goto B13;
 
     B12:
         // cmp w8, w25
-        if (ArmCondition.EQ) goto B59;
+        if (ArmCondition.EQ) goto B81;
 
     B13:
         if (x26 == 0) goto B66;
@@ -862,18 +874,18 @@ class ScreenLayerTournamentFinalConfirmation
 
     B17:
 
-    B18:
-        if (x19 == 0) goto B66;
+    B71:
+        if (x22 == 0) goto B66;
 
     B19:
         // cmp w27, w10
         if (ArmCondition.GE) goto B45;
-        if (x19 == 0) goto B66;
-        if (x10 == 0) goto B18;
+        if (x24 == 0) goto B66;
+        if (x10 == 0) goto B71;
         if (x11 == 0) goto B66;
         // cmp w11, w10
         // ccmp w25, w27, #4, eq
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B71;
         UnresolvedCall();
         if (x8 == 0) goto B66;
         UnresolvedCall();
@@ -928,46 +940,44 @@ class ScreenLayerTournamentFinalConfirmation
         CP.LogUtility.LogError(/* … */);
         // cmp w8, w9
         if (ArmCondition.EQ) goto B17;
-        goto B18;
+        goto B71;
 
     B45:
         if ((w9 & (1UL << 0)) == 0) goto B58;
-        if (x9 == 0) goto B48;
-        // cmp w25, w21
-        // ccmp w9, w8, #0, eq
+        if (x10 == 0) goto B48;
+        // cmp w25, w9
+        // ccmp w10, w8, #0, eq
         if (ArmCondition.EQ) goto B65;
 
     B48:
         // cmn w25, #1
-        if (ArmCondition.EQ) goto B60;
-        // cmp w25, w21
-        if (ArmCondition.EQ) goto B60;
-        // cmp w21, w8
+        if (ArmCondition.EQ) goto B84;
+        // cmp w25, w9
+        if (ArmCondition.EQ) goto B84;
+        // cmp w9, w8
         if (ArmCondition.HS) goto B67;
         if (x21 == 0) goto B66;
         UnresolvedCall();
         if (x0 == 0) goto B68;
-        // cmp w22, w8
+        // cmp w24, w8
         if (ArmCondition.HS) goto B67;
         UnresolvedCall();
-        if (x19 == 0) goto B66;
+        if (x22 == 0) goto B66;
         UnresolvedCall();
         if (x0 == 0) goto B68;
-        // cmp w25, w8
-        if (ArmCondition.HS) goto B67;
-        goto B63;
+        goto B82;
 
     B58:
 
-    B59:
-
-    B60:
+    B81:
         UnresolvedCall();
         if (x0 == 0) goto B68;
-        // cmp w21, w8
-        if (ArmCondition.HS) goto B67;
 
-    B63:
+    B59:
+
+    B82:
+        // cmp w25, w8
+        if (ArmCondition.HS) goto B67;
         UnresolvedCall();
         _ = ScreenLayerDeckEditBase.DeckListView;
         if (x0 == 0) goto B66;
@@ -976,14 +986,18 @@ class ScreenLayerTournamentFinalConfirmation
     B65:
         return;
 
+    B84:
+        UnresolvedCall();
+        if (x0 != 0) goto B59;
+
+    B68:
+        UnresolvedCall();
+        UnresolvedCall();
+
     B66:
         UnresolvedCall();
 
     B67:
-        UnresolvedCall();
-
-    B68:
-        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -1018,7 +1032,7 @@ class ScreenLayerTournamentFinalConfirmation
 
     private ScreenLayerHeader.MenuStateType OnClickMenu()
     {
-        // Generated implementations: 2, 108 bytes total.
+        // Generated implementations: 2, 104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1074,15 +1088,16 @@ class ScreenLayerTournamentFinalConfirmation
     B2:
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B10;
-        if (w8 == 0) goto B9;
-        if (w8 != 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B10;
+        if (x21 == 0) goto B10;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B10;
         TailCall(Sekai.LiveNoteSpeedDialog.Setup);
@@ -1117,25 +1132,25 @@ class ScreenLayerTournamentFinalConfirmation
 
     protected override void OnExitStart()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         UserDataManager.remove_OnUpdateUserInformation(/* … */);
         if (x8 == 0) goto B13;
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B6:
+    B16:
         if (x20 == 0) goto B13;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -1180,45 +1195,45 @@ class ScreenLayerTournamentFinalConfirmation
         if (x0 == 0) goto B42;
         ScreenManager.GetNextUIScreenType(/* … */);
         // cmp w0, #0xcc
-        if (ArmCondition.EQ) goto B7;
-        // cmp w19, #0xf
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.EQ) goto B47;
+        // cmp w0, #0xf
+        if (ArmCondition.NE) goto B54;
 
-    B7:
+    B47:
         if (x0 == 0) goto B42;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B9:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+        goto B49;
 
-    B13:
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+    B48:
+        if ((w9 & (1UL << 0)) != 0) goto B49;
 
     B14:
         UnresolvedCall();
 
-    B15:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B21;
-        if (w8 != 0) goto B18;
+        if (x20 == 0) goto B21;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B18:
+    B50:
         AssetBundleNames.GetMemberCutOutName(/* … */);
-        if (x20 == 0) goto B22;
+        if (x19 == 0) goto B22;
         AssetManager.Dispose(/* … */);
         goto B9;
 
     B20:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        goto B37;
+        goto B57;
 
     B21:
         UnresolvedCall();
@@ -1228,36 +1243,36 @@ class ScreenLayerTournamentFinalConfirmation
         UnresolvedCall();
 
     B23:
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
 
-    B29:
+    B51:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B43;
+        if (x19 != 0) goto B58;
 
-    B31:
-        // cmp w19, #0xf
-        // cmp w9, w19
-        if (ArmCondition.EQ) goto B37;
-        // cmp w8, w19
-        if (ArmCondition.EQ) goto B37;
-        if (w8 != 0) goto B35;
+    B54:
+        // cmp w0, #0xf
+        // cmp w9, w0
+        if (ArmCondition.EQ) goto B57;
+        // cmp w8, w0
+        if (ArmCondition.EQ) goto B57;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
     B35:
         if (x0 == 0) goto B42;
         OutGameController.PlayBgm(/* … */);
 
-    B37:
-        if (w8 != 0) goto B39;
+    B57:
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
     B39:
@@ -1268,10 +1283,10 @@ class ScreenLayerTournamentFinalConfirmation
     B42:
         UnresolvedCall();
 
-    B43:
+    B58:
         UnresolvedCall();
 
-    B44:
+    B59:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1338,10 +1353,10 @@ class ScreenLayerTournamentFinalConfirmation
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B55;
         if (x8 == 0) goto B55;
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
 
-    B22:
+    B58:
         if (x0 == 0) goto B55;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B55;
@@ -1384,10 +1399,10 @@ class ScreenLayerTournamentFinalConfirmation
         AutoLiveUtility.RemoveConsecutiveAutoLiveData(/* … */);
 
     B43:
-        if ((w8 & (1UL << 0)) != 0) goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
 
-    B45:
+    B59:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1461,17 +1476,17 @@ class ScreenLayerTournamentFinalConfirmation
 
     private void OnFinishedAPI(APICoreParam param)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B7;
+    B10:
+        if (x1 == 0) goto B7;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B6;
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.EQ) goto B11;
         return;
 
-    B6:
+    B11:
         TailCall(CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>);
 
     B7:
@@ -1480,14 +1495,14 @@ class ScreenLayerTournamentFinalConfirmation
 
     private void OnFinishedPreChangeUIScreenAPI(APICoreParam param)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B16;
+    B19:
+        if (x19 == 0) goto B16;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B10;
-        if (w8 == 0) goto B11;
+        if (ArmCondition.NE) goto B20;
+        if (w8 == 0) goto B21;
         // cmp w9, #0xf
         if (ArmCondition.NE) goto B12;
         if (w8 != 0) goto B8;
@@ -1498,10 +1513,10 @@ class ScreenLayerTournamentFinalConfirmation
         if (x0 == 0) goto B16;
         TailCall(Sekai.ScreenManager.BackUIScreen);
 
-    B10:
+    B20:
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
 
-    B11:
+    B21:
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
 
     B12:
@@ -1522,10 +1537,10 @@ class ScreenLayerTournamentFinalConfirmation
         if (x1 == 0) goto B7;
         if (x8 == 0) goto B7;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B10;
         TailCall(Sekai.ScreenLayerTournamentFinalConfirmation.StartLive);
 
-    B4:
+    B10:
         if (x0 == 0) goto B7;
         ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
         if (x0 == 0) goto B7;
@@ -1537,7 +1552,7 @@ class ScreenLayerTournamentFinalConfirmation
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1550,33 +1565,35 @@ class ScreenLayerTournamentFinalConfirmation
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B49:
+        CallIndirect(x9);
+        UnresolvedCall();
         if (w9 == 0) goto B6;
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;
-        goto B16;
+        goto B50;
 
     B6:
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B13;
-        goto B16;
+        goto B50;
 
     B9:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B50;
 
     B10:
         if (x0 == 0) goto B47;
         DeckEditCardSelector.Initialize(/* … */);
-        goto B16;
+        goto B50;
 
     B12:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B50;
 
     B13:
         if (x0 == 0) goto B47;
@@ -1584,17 +1601,17 @@ class ScreenLayerTournamentFinalConfirmation
         if (x0 == 0) goto B47;
         DeckEditCardSelector.CloseImmediate(/* … */);
 
-    B16:
+    B50:
         ScreenLayerTournamentFinalConfirmation.SetupCellphone(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B47;
+        if (x21 == 0) goto B47;
         UserDataManager.add_OnUpdateUserInformation(/* … */);
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B19:
+    B52:
         if (x20 == 0) goto B47;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -1617,7 +1634,7 @@ class ScreenLayerTournamentFinalConfirmation
         if (x8 == 0) goto B47;
         if (x0 == 0) goto B47;
         _ = MasterMusicVocalModel.AssetBundleName;
-        if (w8 != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
     B30:
@@ -1807,7 +1824,7 @@ class ScreenLayerTournamentFinalConfirmation
         if (ArmCondition.EQ) goto B13;
         // cmp w0, #0x102
         if (ArmCondition.EQ) goto B13;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B17;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
 
@@ -1815,7 +1832,7 @@ class ScreenLayerTournamentFinalConfirmation
         if (x0 == 0) goto B14;
         TailCall(Sekai.ScreenLayerLiveCellPhoneBase.RemoveScreen);
 
-    B12:
+    B17:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;
@@ -1862,10 +1879,10 @@ class ScreenLayerTournamentFinalConfirmation
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B4:
+    B22:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B11;
         if (x0 == 0) goto B21;
@@ -1890,15 +1907,15 @@ class ScreenLayerTournamentFinalConfirmation
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x20 == 0) goto B21;
         ScreenLayerFreeLiveCellPhone.set_OnClickStart(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x20 == 0) goto B21;
         ScreenLayerFreeLiveCellPhone.set_OnClickSetting(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x20 == 0) goto B21;
         ScreenLayerFreeLiveCellPhone.set_OnClickChangeVocal(/* … */);
         if (x8 == 0) goto B21;
         UnresolvedCall();
@@ -1927,9 +1944,9 @@ class ScreenLayerTournamentFinalConfirmation
         if (x0 == 0) goto B12;
         LiveModeButton.SetupLiveMode(/* … */);
         ScreenLayerTournamentFinalConfirmation.SetupVocalView(/* … */);
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B17;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B18;
 
     B7:
         if (x0 == 0) goto B12;
@@ -1937,12 +1954,12 @@ class ScreenLayerTournamentFinalConfirmation
         if (x0 == 0) goto B12;
         TailCall(Sekai.DeckEditCardSelector.CloseImmediate);
 
-    B10:
+    B17:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
 
-    B11:
+    B18:
         return;
 
     B12:
@@ -1958,10 +1975,10 @@ class ScreenLayerTournamentFinalConfirmation
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         _ = MasterMusicVocalModel.AssetBundleName;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         if (x8 == 0) goto B11;
         if (w8 != 0) goto B9;
         UnresolvedCall();
@@ -2051,14 +2068,14 @@ class ScreenLayerTournamentFinalConfirmation
         _ = ScreenLayerDeckEditBase.DeckListView;
         if (x0 == 0) goto B14;
         DeckView.DeckData.ConvertDeckIndexToDeckId(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B5:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B14;
+        if (x22 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B14;
@@ -2125,7 +2142,7 @@ class ScreenLayerTournamentFinalConfirmation
 
     private void TransitionLive()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2154,10 +2171,10 @@ class ScreenLayerTournamentFinalConfirmation
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         _ = MasterMusicVocalModel.Id;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B12:
+    B17:
         LiveUtility.GetMusicCategoryByLiveMode(/* … */);
         if (x0 == 0) goto B14;
         ScreenLayerFreeLiveCellPhone.PlayTapEffect(/* … */);
@@ -2174,7 +2191,7 @@ class ScreenLayerTournamentFinalConfirmation
 
     private void TransitionLiveLoading()
     {
-        // Async MoveNext: 1216 bytes, 77 blocks, 30 conditional branches.
+        // Async MoveNext: 1172 bytes, 74 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.ScreenLayerFreeLiveCellPhone.PlayTransitionEffect x1
         // Async call: Sekai.ScreenManager.AddScreen x1
@@ -2183,11 +2200,11 @@ class ScreenLayerTournamentFinalConfirmation
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x4
         // Async call: System.Action..ctor x1
-        // Generated implementations: 2, 1228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -2265,50 +2282,51 @@ class ScreenLayerTournamentFinalConfirmation
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B22;
-        if (x0 == 0) goto B22;
+        if (x8 == 0) goto B26;
+        if (x0 == 0) goto B26;
         _ = MasterMusicAllModel.Music;
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B26;
         _ = MasterMusicModel.DancerCount;
-        if (x8 == 0) goto B22;
+        if (x8 == 0) goto B26;
         goto B8;
 
+    B24:
+        DeckDanceFormationCell.SetFormationPoint(/* … */);
+
     B7:
-        if (x8 == 0) goto B22;
+        if (x8 == 0) goto B26;
 
     B8:
         // cmp w22, w8
         if (ArmCondition.GE) goto B21;
         _ = ScreenLayerDeckEditBase.DeckListView;
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B26;
         DeckView.DeckData.ConvertDeckIndexToDeckId(/* … */);
-        if (x21 == 0) goto B22;
+        if (x21 == 0) goto B26;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B22;
+        if (x8 == 0) goto B26;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B23;
-        if (x9 == 0) goto B22;
+        if (ArmCondition.HS) goto B22;
+        if (x9 == 0) goto B26;
         // cmp w22, w10
-        if (ArmCondition.HS) goto B23;
-        if (x0 == 0) goto B22;
+        if (ArmCondition.HS) goto B22;
+        if (x0 == 0) goto B26;
         // cmp w21, w20
         DeckDanceFormationCell.SetJoin(/* … */);
         // cmp w21, w20
         if (ArmCondition.GE) goto B7;
-        if (x8 == 0) goto B22;
+        if (x8 == 0) goto B26;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B23;
-        if (x0 == 0) goto B22;
-        DeckDanceFormationCell.SetFormationPoint(/* … */);
-        goto B7;
+        if (ArmCondition.HS) goto B22;
+        if (x0 != 0) goto B24;
+
+    B26:
+        UnresolvedCall();
 
     B21:
         return;
 
     B22:
-        UnresolvedCall();
-
-    B23:
         UnresolvedCall();
     }
 

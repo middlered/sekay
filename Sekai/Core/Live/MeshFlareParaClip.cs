@@ -5,7 +5,7 @@ class MeshFlareParaClip
 {
     public MeshFlareParaClip()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -14,31 +14,31 @@ class MeshFlareParaClip
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceEnumParam<__Il2CppFullySharedGenericStructType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceColorBlend>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceVector3Blend>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceVector2Blend>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceFloatBlend>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:

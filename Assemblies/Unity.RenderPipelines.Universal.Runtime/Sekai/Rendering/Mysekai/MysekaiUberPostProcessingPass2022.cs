@@ -157,10 +157,14 @@ class MysekaiUberPostProcessingPass2022
         _ = UnityEngine.Rendering.Universal.ScriptableRenderer.cameraColorTargetHandle;
         if (x23 == 0) goto B35;
         UnresolvedCall();
-        if (w8 == 0) goto B33;
-        if (w8 == 0) goto B34;
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
 
-    B8:
+    B38:
+        if ((w8 & (1UL << 0)) != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
         UnityEngine.GL.GetGPUProjectionMatrix(/* … */);
         if (x20 == 0) goto B35;
         UnityEngine.Rendering.CommandBuffer.SetGlobalMatrix(/* … */);
@@ -208,14 +212,6 @@ class MysekaiUberPostProcessingPass2022
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
         UnityEngine.Rendering.Universal.ScriptableRenderPass.Blit(/* … */);
         return;
-
-    B33:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B34:
-        UnresolvedCall();
-        goto B8;
 
     B35:
         UnresolvedCall();

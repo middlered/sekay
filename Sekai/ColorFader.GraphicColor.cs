@@ -23,26 +23,28 @@ class ColorFader.GraphicColor
         // cmp w11, w10
         if (ArmCondition.LO) goto B6;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B18;
 
     B6:
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B11;
 
-    B8:
-        if (w8 != 0) goto B13;
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B13;
         goto B16;
 
     B10:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B18;
 
     B11:
         if (x0 == 0) goto B17;
         UnresolvedCall();
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
 
     B13:
         _ = UnityEngine.Transform.childCount;

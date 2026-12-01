@@ -30,7 +30,7 @@ class LotteryResultCell
         if (x0 == 0) goto B8;
         // cmp w20, #0
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w20 == 0) goto B7;
+        if ((w20 & (1UL << 0)) == 0) goto B7;
         return;
 
     B7:
@@ -87,7 +87,7 @@ class LotteryResultCell
 
     private UniTask<Texture2D> LoadThumbnailAsync()
     {
-        // Async MoveNext: 1456 bytes, 86 blocks, 26 conditional branches.
+        // Async MoveNext: 1424 bytes, 82 blocks, 25 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitThumbnailTextureLoader..ctor x1
@@ -99,17 +99,17 @@ class LotteryResultCell
         // Async call: Sekai.TextureScaler.ExecuteByRenderTexture x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1548 bytes total.
+        // Generated implementations: 2, 1516 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -125,13 +125,13 @@ class LotteryResultCell
 
     public UniTask PlayInAnimationAsync(float delay)
     {
-        // Async MoveNext: 1004 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 960 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CellFadeAnimation.PlayInAsync x1
-        // Generated implementations: 2, 1016 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -141,13 +141,13 @@ class LotteryResultCell
 
     public UniTask PlayOutAnimationAsync(float delay)
     {
-        // Async MoveNext: 1004 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 960 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CellFadeAnimation.PlayOutAsync x1
-        // Generated implementations: 2, 1016 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -157,13 +157,13 @@ class LotteryResultCell
 
     public UniTask PlayStampAnimationIfNeededAsync()
     {
-        // Async MoveNext: 1032 bytes, 67 blocks, 30 conditional branches.
+        // Async MoveNext: 996 bytes, 64 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.EnteredStampView.PlayAnimationAsync x1
-        // Generated implementations: 2, 1044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1008 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -177,16 +177,17 @@ class LotteryResultCell
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B5;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultCell.SetupContents(/* … */);
-        if (x0 == 0) goto B5;
+        goto B9;
 
-    B3:
-        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.CellFadeAnimation.Initialize);
-
-    B4:
+    B8:
         Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultCell.SetupEmpty(/* … */);
-        if (x0 != 0) goto B3;
+
+    B9:
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.CellFadeAnimation.Initialize);
 
     B5:
         UnresolvedCall();
@@ -199,10 +200,10 @@ class LotteryResultCell
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B4:
+    B21:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -269,20 +270,21 @@ class LotteryResultCell
     private void SetupEnteredStampView()
     {
         if (x8 == 0) goto B11;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B5;
         System.Int64.GetHashCode(/* … */);
         if (x0 == 0) goto B11;
         Mysekai.MysekaiHousingCompetition.EnteredStampView.Setup(/* … */);
-        if (x8 != 0) goto B7;
-        goto B11;
+        goto B15;
 
     B5:
         if (x0 == 0) goto B11;
         Mysekai.MysekaiHousingCompetition.EnteredStampView.SetupEmpty(/* … */);
-        if (x8 == 0) goto B11;
 
-    B7:
-        if (w8 == 0) goto B10;
+    B15:
+        if (x8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x0 == 0) goto B11;
         Mysekai.MysekaiHousingCompetition.EnteredStampView.InitializeAnimation(/* … */);
 
@@ -321,10 +323,10 @@ class LotteryResultCell
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.UI.RawImage.set_texture x1
         // Generated implementations: 2, 1008 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -5,13 +5,13 @@ class SiteLayoutLoader
 {
     static SiteLayoutLoader()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         UnresolvedCall();
@@ -32,7 +32,7 @@ class SiteLayoutLoader
         if (x21 == 0) goto B18;
         if (w8 == 0) goto B6;
         Mysekai.MysekaiFixtureUtility.IsGateFixture(/* … */);
-        if (w0 != 0) goto B7;
+        if (w0 != 0) goto B20;
         goto B17;
 
     B6:
@@ -40,11 +40,13 @@ class SiteLayoutLoader
         Mysekai.MysekaiFixtureUtility.IsGateFixture(/* … */);
         if (w0 == 0) goto B17;
 
-    B7:
-        if (w8 == 0) goto B16;
-        if (w8 == 0) goto B17;
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
 
-    B9:
+    B22:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
         MasterDataManager.GetMasterFixture(/* … */);
@@ -63,10 +65,6 @@ class SiteLayoutLoader
         if (x20 == 0) goto B18;
         TailCall(Sekai.Mysekai.MysekaiSiteModel.AddTileData);
 
-    B16:
-        UnresolvedCall();
-        if (w8 != 0) goto B9;
-
     B17:
         return;
 
@@ -76,7 +74,7 @@ class SiteLayoutLoader
 
     private static UniTask LoadLayoutData(MysekaiSiteView view, MysekaiSiteModel model, IEnumerable<UserMysekaiSiteHousingLayoutData> targetLayoutList)
     {
-        // Async MoveNext: 2796 bytes, 177 blocks, 71 conditional branches.
+        // Async MoveNext: 2432 bytes, 171 blocks, 66 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Mysekai.FixtureManager.UpdateCutsceneAreaWithinGridAll x1
@@ -86,15 +84,17 @@ class SiteLayoutLoader
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteType x2
         // Async call: Sekai.Mysekai.MysekaiSiteView.RemoveFixtureAll x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.ShowFixtureAll x1
+        // Async call: Sekai.Mysekai.SiteLayoutLoader.PutFloorFixtureAll x1
+        // Async call: Sekai.Mysekai.SiteLayoutLoader.PutWallFixtureAll x1
         // Async call: Sekai.Mysekai.SiteLayoutUtility.UpdateConnectFence x1
         // Async call: Sekai.Mysekai.SiteLayoutUtility.UpdateConnectRoad x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType> x2
-        // Generated implementations: 2, 2808 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2444 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -106,15 +106,15 @@ class SiteLayoutLoader
 
     public static UniTask LoadPlayerLayoutDataAsync(MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 1108 bytes, 68 blocks, 30 conditional branches.
+        // Async MoveNext: 1072 bytes, 65 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x1
         // Async call: Sekai.Mysekai.SiteLayoutLoader.LoadLayoutData x1
         // Async call: Sekai.Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout x1
-        // Generated implementations: 2, 1120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1084 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -125,7 +125,7 @@ class SiteLayoutLoader
 
     private static UniTask PutCanvasFixtureCaseNormal(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2280 bytes, 127 blocks, 43 conditional branches.
+        // Async MoveNext: 2268 bytes, 127 blocks, 43 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -141,11 +141,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2280 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -157,7 +157,7 @@ class SiteLayoutLoader
 
     private static UniTask PutFloorFixtureAll(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2020 bytes, 120 blocks, 48 conditional branches.
+        // Async MoveNext: 1940 bytes, 114 blocks, 42 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Mysekai.SiteLayoutLoader.PutCanvasFixtureCaseNormal x1
         // Async call: Sekai.Mysekai.SiteLayoutLoader.PutFloorFixtureCaseBondsHonor x1
@@ -169,11 +169,11 @@ class SiteLayoutLoader
         // Async call: Sekai.Mysekai.SiteLayoutLoader.PutFloorFixtureCasePhoto x1
         // Async call: Sekai.Mysekai.SiteLayoutLoader.SetupStackedFixtures x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 2032 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1952 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -185,7 +185,7 @@ class SiteLayoutLoader
 
     private static UniTask PutFloorFixtureCaseBondsHonor(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model, CancellationToken token)
     {
-        // Async MoveNext: 2716 bytes, 166 blocks, 54 conditional branches.
+        // Async MoveNext: 2708 bytes, 166 blocks, 54 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -206,11 +206,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2728 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2720 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -223,7 +223,7 @@ class SiteLayoutLoader
 
     private static UniTask PutFloorFixtureCaseCollection(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2312 bytes, 131 blocks, 44 conditional branches.
+        // Async MoveNext: 2304 bytes, 131 blocks, 44 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -240,11 +240,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2324 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2316 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -256,7 +256,7 @@ class SiteLayoutLoader
 
     private static UniTask PutFloorFixtureCaseGrowingPlant(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2300 bytes, 134 blocks, 45 conditional branches.
+        // Async MoveNext: 2292 bytes, 134 blocks, 45 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -273,11 +273,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2312 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2304 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -289,7 +289,7 @@ class SiteLayoutLoader
 
     private static UniTask PutFloorFixtureCaseHonor(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2732 bytes, 170 blocks, 54 conditional branches.
+        // Async MoveNext: 2724 bytes, 170 blocks, 54 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -310,11 +310,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2744 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2736 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -326,7 +326,7 @@ class SiteLayoutLoader
 
     private static UniTask PutFloorFixtureCaseNormal(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2844 bytes, 166 blocks, 54 conditional branches.
+        // Async MoveNext: 2836 bytes, 166 blocks, 54 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -351,11 +351,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort x1
         // Async call: System.Comparison<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Time.get_realtimeSinceStartup x2
-        // Generated implementations: 3, 2912 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2904 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -367,7 +367,7 @@ class SiteLayoutLoader
 
     private static UniTask PutFloorFixtureCasePenlight(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2312 bytes, 131 blocks, 44 conditional branches.
+        // Async MoveNext: 2304 bytes, 131 blocks, 44 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -384,11 +384,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2324 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2316 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -400,7 +400,7 @@ class SiteLayoutLoader
 
     private static UniTask PutFloorFixtureCasePhoto(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model, CancellationToken token)
     {
-        // Async MoveNext: 2684 bytes, 151 blocks, 50 conditional branches.
+        // Async MoveNext: 2676 bytes, 151 blocks, 50 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -420,11 +420,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 2744 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2736 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -437,7 +437,7 @@ class SiteLayoutLoader
 
     private static UniTask PutWallCustomFixtureBondsHonor(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model, CancellationToken token)
     {
-        // Async MoveNext: 2820 bytes, 180 blocks, 58 conditional branches.
+        // Async MoveNext: 2812 bytes, 180 blocks, 58 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -460,11 +460,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2832 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2824 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -477,7 +477,7 @@ class SiteLayoutLoader
 
     private static UniTask PutWallCustomFixtureCanvas(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model, CancellationToken tokken)
     {
-        // Async MoveNext: 2408 bytes, 146 blocks, 48 conditional branches.
+        // Async MoveNext: 2392 bytes, 146 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -496,11 +496,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2420 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2404 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -513,7 +513,7 @@ class SiteLayoutLoader
 
     private static UniTask PutWallCustomFixtureCollection(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2392 bytes, 144 blocks, 48 conditional branches.
+        // Async MoveNext: 2384 bytes, 144 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -532,11 +532,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2404 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2396 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -548,7 +548,7 @@ class SiteLayoutLoader
 
     private static UniTask PutWallCustomFixtureHonor(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2840 bytes, 183 blocks, 59 conditional branches.
+        // Async MoveNext: 2832 bytes, 183 blocks, 59 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -571,11 +571,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2852 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2844 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -587,7 +587,7 @@ class SiteLayoutLoader
 
     private static UniTask PutWallCustomFixturePenlight(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2392 bytes, 144 blocks, 48 conditional branches.
+        // Async MoveNext: 2384 bytes, 144 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -606,11 +606,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2404 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2396 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -622,7 +622,7 @@ class SiteLayoutLoader
 
     private static UniTask PutWallCustomFixtureRecordJacket(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model, CancellationToken tokken)
     {
-        // Async MoveNext: 2400 bytes, 146 blocks, 48 conditional branches.
+        // Async MoveNext: 2392 bytes, 146 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -641,11 +641,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2412 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2404 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -658,7 +658,7 @@ class SiteLayoutLoader
 
     private static UniTask PutWallFixtureAll(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 4644 bytes, 298 blocks, 133 conditional branches.
+        // Async MoveNext: 4428 bytes, 286 blocks, 122 conditional branches.
         // Async call: Sekai.Mysekai.SiteLayoutLoader.PutWallCustomFixtureBondsHonor x1
         // Async call: Sekai.Mysekai.SiteLayoutLoader.PutWallCustomFixtureCanvas x1
         // Async call: Sekai.Mysekai.SiteLayoutLoader.PutWallCustomFixtureCollection x1
@@ -666,11 +666,11 @@ class SiteLayoutLoader
         // Async call: Sekai.Mysekai.SiteLayoutLoader.PutWallCustomFixturePenlight x1
         // Async call: Sekai.Mysekai.SiteLayoutLoader.PutWallCustomFixtureRecordJacket x1
         // Async call: Sekai.Mysekai.SiteLayoutLoader.PutWallNormalFixture x1
-        // Generated implementations: 2, 4656 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4440 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -682,7 +682,7 @@ class SiteLayoutLoader
 
     private static UniTask PutWallNormalFixture(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2448 bytes, 143 blocks, 48 conditional branches.
+        // Async MoveNext: 2440 bytes, 143 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -702,11 +702,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2460 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2452 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -718,7 +718,7 @@ class SiteLayoutLoader
 
     public static UniTask ReloadPlayerLayoutDataAsync(MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2332 bytes, 138 blocks, 60 conditional branches.
+        // Async MoveNext: 2244 bytes, 132 blocks, 54 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.FixtureController.Dispose x1
         // Async call: Sekai.Mysekai.FixtureManager.ClearCachedFixtureData x1
@@ -727,11 +727,11 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2344 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2256 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -742,18 +742,18 @@ class SiteLayoutLoader
 
     public static UniTask ReloadPlayerLayoutDataAsyncAll()
     {
-        // Async MoveNext: 2096 bytes, 136 blocks, 58 conditional branches.
+        // Async MoveNext: 2056 bytes, 133 blocks, 55 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FixtureSiteLayoutedManager.SyncByUserData x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.ClearAllTileData x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.RemoveFixtureAll x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 2108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2068 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -762,16 +762,16 @@ class SiteLayoutLoader
 
     public static UniTask ReloadPlayerLayoutDataAsyncBy(MysekaiSiteType siteType)
     {
-        // Async MoveNext: 1640 bytes, 97 blocks, 42 conditional branches.
+        // Async MoveNext: 1600 bytes, 94 blocks, 39 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FixtureSiteLayoutedManager.SyncByUserData x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
-        // Generated implementations: 2, 1652 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1612 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -819,21 +819,21 @@ class SiteLayoutLoader
         // cmp w23, w0
         if (ArmCondition.NE) goto B10;
         _ = Mysekai.FixtureController.FixtureId;
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B30;
         Mysekai.MysekaiFixtureUtility.IsPutTarget(/* … */);
-        if (w0 != 0) goto B12;
+        if (w0 != 0) goto B31;
 
     B10:
         return;
 
-    B11:
+    B30:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsPutTarget(/* … */);
         if (w0 == 0) goto B10;
 
-    B12:
+    B31:
         _ = Mysekai.FixtureController.Center;
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
     B14:
@@ -841,10 +841,10 @@ class SiteLayoutLoader
         if (ArmCondition.LT) goto B10;
         _ = Mysekai.FixtureController.LayoutData;
         if (x0 == 0) goto B27;
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B18:
+    B35:
         Mysekai.GridPosition.op_Addition(/* … */);
         Mysekai.MysekaiSiteModel.GetTileData(/* … */);
         if (w8 != 0) goto B20;
@@ -897,12 +897,12 @@ class SiteLayoutLoader
     B7:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -972,21 +972,21 @@ class SiteLayoutLoader
         // cmp w22, w0
         if (ArmCondition.NE) goto B10;
         _ = Mysekai.FixtureController.FixtureId;
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B32;
         Mysekai.MysekaiFixtureUtility.IsPutTarget(/* … */);
-        if (w0 != 0) goto B12;
+        if (w0 != 0) goto B33;
 
     B10:
         return;
 
-    B11:
+    B32:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsPutTarget(/* … */);
         if (w0 == 0) goto B10;
 
-    B12:
+    B33:
         _ = Mysekai.FixtureController.Center;
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
     B14:
@@ -994,10 +994,10 @@ class SiteLayoutLoader
         if (ArmCondition.LT) goto B10;
         _ = Mysekai.FixtureController.LayoutData;
         if (x0 == 0) goto B29;
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B18:
+    B37:
         Mysekai.GridPosition.op_Addition(/* … */);
         Mysekai.MysekaiSiteModel.GetTileData(/* … */);
         if (w8 != 0) goto B20;
@@ -1045,34 +1045,34 @@ class SiteLayoutLoader
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B17;
         if (ArmCondition.MI) goto B15;
-        goto B7;
+        goto B20;
 
-    B6:
+    B19:
         Mysekai.SiteLayoutLoader.SetupStackedFixture(/* … */);
-        // cmp w25, #0
+        // cmp x26, #0
         if (ArmCondition.LE) goto B10;
 
-    B7:
-        // cmp w25, w8
+    B20:
+        // cmp x26, x8
         if (ArmCondition.HS) goto B16;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
-        goto B6;
+        goto B19;
 
     B10:
         // cmp w8, #1
         if (ArmCondition.LT) goto B15;
         goto B13;
 
-    B12:
+    B22:
         Mysekai.SiteLayoutLoader.RemoveFloatingFixture(/* … */);
-        // cmp x25, x8
+        // cmp x26, x8
         if (ArmCondition.GE) goto B15;
 
     B13:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
-        goto B12;
+        goto B22;
 
     B15:
         return;

@@ -51,7 +51,8 @@ class ParticleSystemController
 
     public void Play()
     {
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B3;
         UnityEngine.ParticleSystem.Stop(/* … */);
 
@@ -113,7 +114,8 @@ class ParticleSystemController
 
     private void Update()
     {
-        if (w8 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
         if (x8 == 0) goto B17;
 
     B3:
@@ -162,16 +164,15 @@ class ParticleSystemController
         if (x0 == 0) goto B8;
         _ = UnityEngine.ParticleSystem.particleCount;
         if (x8 != 0) goto B2;
-        goto B8;
+
+    B8:
+        UnresolvedCall();
 
     B6:
         if (x0 == 0) goto B8;
         _ = UnityEngine.ParticleSystem.isPlaying;
         // cmp w20, #0
         return Result();
-
-    B8:
-        UnresolvedCall();
     }
 
 }

@@ -105,22 +105,24 @@ class ScreenLayerGachaAnimation
         if (ArmCondition.NE) goto B57;
         CallIndirect(x9);
         if (x0 == 0) goto B57;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B77;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B79;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B77:
         UnresolvedCall();
-        goto B13;
+        CallIndirect(x9);
+        if (x0 != 0) goto B14;
+        goto B51;
 
-    B12:
-
-    B13:
-        CallIndirect(x8);
+    B79:
+        CallIndirect(x9);
         if (x0 == 0) goto B51;
+
+    B14:
         goto B16;
 
     B15:
@@ -313,7 +315,8 @@ class ScreenLayerGachaAnimation
         if (x0 == 0) goto B25;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
 
     B5:
         if (x21 == 0) goto B25;
@@ -357,7 +360,8 @@ class ScreenLayerGachaAnimation
         if (w8 == 0) goto B24;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B5;
 
     B23:
         return Result();
@@ -456,26 +460,26 @@ class ScreenLayerGachaAnimation
         UnresolvedCall();
         if (x0 == 0) goto B84;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B89;
         UnresolvedCall();
 
-    B22:
-        if (x21 == 0) goto B84;
+    B89:
+        if (x0 == 0) goto B84;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B84;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B93;
         UnresolvedCall();
 
-    B26:
-        if (x21 == 0) goto B84;
+    B93:
+        if (x0 == 0) goto B84;
         UnityEngine.Transform.set_position(/* … */);
         if (x0 == 0) goto B84;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B96;
         UnresolvedCall();
 
-    B30:
+    B96:
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
         if (x21 == 0) goto B84;
         UnityEngine.Transform.set_rotation(/* … */);
@@ -488,12 +492,12 @@ class ScreenLayerGachaAnimation
         if (ArmCondition.LT) goto B57;
 
     B36:
-        if ((w9 & (1UL << 0)) != 0) goto B39;
+        if ((w9 & (1UL << 0)) != 0) goto B98;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B40;
         goto B41;
 
-    B39:
+    B98:
         if ((w9 & (1UL << 0)) != 0) goto B41;
 
     B40:
@@ -502,10 +506,10 @@ class ScreenLayerGachaAnimation
     B41:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B43;
+        if (w8 != 0) goto B100;
         UnresolvedCall();
 
-    B43:
+    B100:
         AssetBundleUtility.LoadGameObject(/* … */);
         if (x0 == 0) goto B84;
         _ = UnityEngine.GameObject.transform;
@@ -526,12 +530,12 @@ class ScreenLayerGachaAnimation
 
     B50:
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B53;
+        if ((w9 & (1UL << 0)) != 0) goto B101;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B54;
         goto B55;
 
-    B53:
+    B101:
         if ((w9 & (1UL << 0)) != 0) goto B55;
 
     B54:
@@ -685,26 +689,26 @@ class ScreenLayerGachaAnimation
         UnresolvedCall();
         if (x0 == 0) goto B66;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
 
-    B13:
-        if (x21 == 0) goto B66;
+    B70:
+        if (x0 == 0) goto B66;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B66;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
 
-    B17:
-        if (x21 == 0) goto B66;
+    B74:
+        if (x0 == 0) goto B66;
         UnityEngine.Transform.set_position(/* … */);
         if (x0 == 0) goto B66;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
 
-    B21:
+    B77:
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
         if (x21 == 0) goto B66;
         UnityEngine.Transform.set_rotation(/* … */);
@@ -1042,10 +1046,10 @@ class ScreenLayerGachaAnimation
         ScreenLayerGachaAnimation.Unload(/* … */);
         // cmp w8, #0x1b
         if (ArmCondition.NE) goto B5;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B3:
+    B8:
         if (x0 == 0) goto B6;
         TailCall(Sekai.OutGameController.PlayBgm);
 
@@ -1058,7 +1062,7 @@ class ScreenLayerGachaAnimation
 
     protected override void OnFinishStartAnimation()
     {
-        // Async MoveNext: 1260 bytes, 72 blocks, 29 conditional branches.
+        // Async MoveNext: 1204 bytes, 69 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.ScreenLayerGachaAnimation.NextState x1
         // Async call: Sekai.ScreenManager.WhiteIn x1
@@ -1066,11 +1070,11 @@ class ScreenLayerGachaAnimation
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Events.UnityAction..ctor x2
         // Async call: UnityEngine.Events.UnityEvent.AddListener x2
-        // Generated implementations: 3, 1412 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1356 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1143,10 +1147,10 @@ class ScreenLayerGachaAnimation
         // Async call: SekaiCharacterReflectionOffSettings.Clear x1
         // Async call: UnityEngine.Debug.LogError x1
         // Generated implementations: 2, 580 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1286,12 +1290,12 @@ class ScreenLayerGachaAnimation
     B11:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -1300,12 +1304,12 @@ class ScreenLayerGachaAnimation
     B17:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -1328,14 +1332,14 @@ class ScreenLayerGachaAnimation
     B27:
         if (w8 == 0) goto B32;
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B33;
+        if ((w0 & (1UL << 0)) != 0) goto B49;
 
     B29:
         if (w8 == 0) goto B36;
 
     B30:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B37;
+        if (w0 != 0) goto B52;
         goto B40;
 
     B32:
@@ -1343,11 +1347,11 @@ class ScreenLayerGachaAnimation
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
 
-    B33:
-        if (w8 != 0) goto B35;
+    B49:
+        if (w9 != 0) goto B51;
         UnresolvedCall();
 
-    B35:
+    B51:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B30;
@@ -1357,11 +1361,11 @@ class ScreenLayerGachaAnimation
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B40;
 
-    B37:
-        if (w8 != 0) goto B39;
+    B52:
+        if (w9 != 0) goto B54;
         UnresolvedCall();
 
-    B39:
+    B54:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
 
@@ -1402,10 +1406,10 @@ class ScreenLayerGachaAnimation
 
     public void SetTapToObjectActive(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1465,12 +1469,12 @@ class ScreenLayerGachaAnimation
     B15:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -1479,12 +1483,12 @@ class ScreenLayerGachaAnimation
     B21:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -1509,19 +1513,19 @@ class ScreenLayerGachaAnimation
 
     B31:
         UnresolvedCall();
-        goto B33;
-        goto B33;
+        goto B39;
+        goto B39;
 
-    B33:
+    B39:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B36;
+        if (ArmCondition.NE) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B28;
         UnresolvedCall();
 
-    B36:
+    B42:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1614,7 +1618,9 @@ class ScreenLayerGachaAnimation
         if (x0 == 0) goto B28;
         UnityEngine.Camera.set_targetTexture(/* … */);
         if (x8 != 0) goto B12;
-        goto B28;
+
+    B28:
+        UnresolvedCall();
 
     B16:
         UnresolvedCall();
@@ -1664,9 +1670,6 @@ class ScreenLayerGachaAnimation
     B27:
         UnresolvedCall();
         goto B9;
-
-    B28:
-        UnresolvedCall();
     }
 
     public Dictionary<EffectType, GameObject> get_Effects()

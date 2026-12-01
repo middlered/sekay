@@ -10,10 +10,10 @@ class UpdateMyRoomBehaviour
 
     public override void OnGraphStart(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,7 +24,7 @@ class UpdateMyRoomBehaviour
 
     private UniTask UpdateRoomView()
     {
-        // Async MoveNext: 4176 bytes, 253 blocks, 106 conditional branches.
+        // Async MoveNext: 4048 bytes, 246 blocks, 100 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.Mysekai.MyRoomSiteController.UpdateRoomView x2
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
@@ -39,11 +39,11 @@ class UpdateMyRoomBehaviour
         // Async call: UnityEngine.Playables.PlayableExtensions.GetGraph<__Il2CppFullySharedGenericStructType> x2
         // Async call: UnityEngine.Playables.PlayableExtensions.SetSpeed<__Il2CppFullySharedGenericStructType> x2
         // Async call: UnityEngine.Playables.PlayableGraph.GetRootPlayable x2
-        // Generated implementations: 6, 4228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 4100 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

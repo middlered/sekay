@@ -54,7 +54,7 @@ class ScreenLayerTutorialUnitQuestion
 
     private void FinalAnimation()
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -150,12 +150,12 @@ class ScreenLayerTutorialUnitQuestion
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -225,12 +225,12 @@ class ScreenLayerTutorialUnitQuestion
     B5:
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -281,24 +281,24 @@ class ScreenLayerTutorialUnitQuestion
 
     B26:
         UnresolvedCall();
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
 
-    B33:
+    B38:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B36;
+        if (ArmCondition.NE) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
 
-    B36:
+    B41:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -307,27 +307,35 @@ class ScreenLayerTutorialUnitQuestion
     public void NextQuestion()
     {
         ScreenLayerTutorialUnitQuestion.Reset(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerTutorialUnitQuestion.<NextQuestionAnimation>d__24>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B5:
+        UnresolvedCall();
     }
 
     private IEnumerator NextQuestionAnimation()
     {
-        // Generated implementations: 7, 1552 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 1544 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerTutorialUnitQuestion.<NextQuestionAnimation>d__24>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
@@ -337,7 +345,7 @@ class ScreenLayerTutorialUnitQuestion
 
     private void OnClickIcon(TutorialUnitQuestionIcon target)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -347,8 +355,8 @@ class ScreenLayerTutorialUnitQuestion
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B21;
+    B33:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         if (x0 == 0) goto B23;
         TutorialUnitQuestionTitle.Hide(/* … */);
         if (x0 == 0) goto B23;
@@ -357,12 +365,12 @@ class ScreenLayerTutorialUnitQuestion
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -462,10 +470,10 @@ class ScreenLayerTutorialUnitQuestion
 
     protected override void OnExitStart()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.SubScreenStudio.FadeOut);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -482,7 +490,7 @@ class ScreenLayerTutorialUnitQuestion
 
     private void OnFinishDesideAnimation(TutorialUnitQuestionIcon target)
     {
-        // Generated implementations: 1, 132 bytes total.
+        // Generated implementations: 1, 4 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -501,12 +509,12 @@ class ScreenLayerTutorialUnitQuestion
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -608,14 +616,18 @@ class ScreenLayerTutorialUnitQuestion
 
     protected override void OnFinishStartAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerTutorialUnitQuestion.<StartAnimation>d__22>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B5:
+        UnresolvedCall();
     }
 
     protected override void OnInitComponent()
@@ -672,7 +684,7 @@ class ScreenLayerTutorialUnitQuestion
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerTutorialUnitQuestion.QuestionData>(/* … */);
         if (x21 == 0) goto B95;
         UnresolvedCall();
         UnresolvedCall();
@@ -741,7 +753,7 @@ class ScreenLayerTutorialUnitQuestion
         if (x0 == 0) goto B95;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerTutorialUnitQuestion.QuestionData>(/* … */);
         if (x21 == 0) goto B95;
         UnresolvedCall();
         UnresolvedCall();
@@ -810,7 +822,7 @@ class ScreenLayerTutorialUnitQuestion
         if (x0 == 0) goto B95;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerTutorialUnitQuestion.QuestionData>(/* … */);
         if (x21 == 0) goto B95;
         UnresolvedCall();
         UnresolvedCall();
@@ -895,12 +907,12 @@ class ScreenLayerTutorialUnitQuestion
     B80:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B88;
-        if ((w9 & (1UL << 0)) != 0) goto B84;
+        if ((w9 & (1UL << 0)) != 0) goto B105;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B85;
         goto B86;
 
-    B84:
+    B105:
         if ((w9 & (1UL << 0)) != 0) goto B86;
 
     B85:
@@ -937,19 +949,19 @@ class ScreenLayerTutorialUnitQuestion
 
     B96:
         UnresolvedCall();
-        goto B98;
-        goto B98;
+        goto B106;
+        goto B106;
 
-    B98:
+    B106:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B101;
+        if (ArmCondition.NE) goto B109;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B89;
         UnresolvedCall();
 
-    B101:
+    B109:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -999,12 +1011,12 @@ class ScreenLayerTutorialUnitQuestion
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1028,19 +1040,19 @@ class ScreenLayerTutorialUnitQuestion
 
     B16:
         UnresolvedCall();
-        goto B18;
-        goto B18;
+        goto B23;
+        goto B23;
 
-    B18:
+    B23:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B21:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1048,15 +1060,19 @@ class ScreenLayerTutorialUnitQuestion
 
     private IEnumerator StartAnimation()
     {
-        // Generated implementations: 8, 1812 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 1816 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerTutorialUnitQuestion.<StartAnimation>d__22>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
 }

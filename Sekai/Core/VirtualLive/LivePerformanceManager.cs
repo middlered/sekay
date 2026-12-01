@@ -10,18 +10,18 @@ class LivePerformanceManager
 
     public UniTask ChangeStateAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 3932 bytes, 283 blocks, 144 conditional branches.
+        // Async MoveNext: 3876 bytes, 279 blocks, 140 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Sekai.BaseVirtualLiveData.GetCharacterIds x2
         // Async call: Sekai.Core.VirtualLive.LivePerformanceManager.GetCurrentLiveElapsedTime x2
         // Async call: Sekai.Core.VirtualLive.StateExt.CalculateCurrentStateIndex x1
         // Async call: Sekai.Core.VirtualLive.StateExt.CalculateCurrentStateTime x1
-        // Generated implementations: 2, 3944 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3888 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -44,7 +44,7 @@ class LivePerformanceManager
 
     B4:
         Core.VirtualLive.StateExt.CalculateCurrentStateIndex(/* … */);
-        if (x21 == 0) goto B10;
+        if (x21 == 0) goto B21;
         if (x9 == 0) goto B9;
 
     B7:
@@ -56,18 +56,18 @@ class LivePerformanceManager
         UnresolvedCall();
         CallIndirect(x8);
         // cmp w0, w20
-        if (ArmCondition.NE) goto B12;
+        if (ArmCondition.NE) goto B22;
 
-    B10:
+    B21:
         return;
 
     B11:
         CallIndirect(x8);
         // cmp w0, w20
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B21;
 
-    B12:
-        if (w8 != 0) goto B10;
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         if (x0 == 0) goto B15;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
 
@@ -77,10 +77,10 @@ class LivePerformanceManager
         UnresolvedCall();
         if (x0 == 0) goto B19;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B18:
+    B23:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -128,12 +128,12 @@ class LivePerformanceManager
         if (ArmCondition.EQ) goto B21;
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B17:
+    B42:
         Core.VirtualLive.StateExt.CalculateLiveTime(/* … */);
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
     B19:
@@ -178,10 +178,10 @@ class LivePerformanceManager
         UnresolvedCall();
 
     B32:
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B45;
         UnresolvedCall();
 
-    B34:
+    B45:
         CP.LogUtility.LogError(/* … */);
 
     B35:
@@ -255,13 +255,13 @@ class LivePerformanceManager
         if (x23 == 0) goto B45;
         // cmp w8, #1
         if (ArmCondition.LT) goto B39;
-        goto B6;
+        goto B47;
 
     B5:
         // cmp w25, w8
         if (ArmCondition.GE) goto B39;
 
-    B6:
+    B47:
         if (x20 == 0) goto B45;
         if (x9 == 0) goto B11;
 
@@ -304,12 +304,12 @@ class LivePerformanceManager
 
     B23:
         if (x8 == 0) goto B45;
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B27:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -325,7 +325,7 @@ class LivePerformanceManager
         UnresolvedCall();
         // cmp w21, w19
         if (ArmCondition.NE) goto B5;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         if (x9 == 0) goto B37;
 
     B35:
@@ -380,22 +380,24 @@ class LivePerformanceManager
         if (x0 == 0) goto B28;
         CallIndirect(x9);
         if (x0 == 0) goto B28;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B32;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B34;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B32:
         UnresolvedCall();
-        goto B13;
+        CallIndirect(x9);
+        if (x8 != 0) goto B14;
+        goto B28;
 
-    B12:
-
-    B13:
-        CallIndirect(x8);
+    B34:
+        CallIndirect(x9);
         if (x8 == 0) goto B28;
+
+    B14:
         goto B17;
 
     B15:
@@ -688,7 +690,8 @@ class LivePerformanceManager
 
     B2:
         if (x8 == 0) goto B13;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         Core.VirtualLive.LivePerformanceManager.CheckAndChangeState(/* … */);
         Core.VirtualLive.LivePerformanceManager.GetCurrentLiveElapsedTime(/* … */);
         if (w8 != 0) goto B6;
@@ -736,7 +739,7 @@ class LivePerformanceManager
     public void Setup(VirtualLiveController controller)
     {
         // Generated implementations: 1, 204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -745,27 +748,35 @@ class LivePerformanceManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B23:
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.MusicVideoManager>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B25:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B19;
         _ = UnityEngine.Component.transform;
         if (x21 == 0) goto B19;
         Core.VirtualLive.MusicVideoManager.Setup(/* … */);
         if (x8 == 0) goto B19;
-        if (w8 == 0) goto B11;
-        if (x22 == 0) goto B12;
+        if (w8 == 0) goto B29;
+        if (x1 == 0) goto B12;
 
-    B9:
+    B28:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 != 0) goto B15;
         goto B17;
 
-    B11:
+    B29:
         UnresolvedCall();
-        if (x22 != 0) goto B9;
+        if (x1 != 0) goto B28;
 
     B12:
         if (w9 != 0) goto B14;
@@ -815,10 +826,10 @@ class LivePerformanceManager
         UnresolvedCall();
         if (x0 == 0) goto B8;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -833,20 +844,20 @@ class LivePerformanceManager
 
     public void TryChangeSekai(int currentIndex, float duration)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x8 == 0) goto B44;
-        // cmp w9, w10
+    B46:
+        if (x9 == 0) goto B44;
+        // cmp w8, w10
         if (ArmCondition.GE) goto B43;
         // cmp w10, w20
         if (ArmCondition.LS) goto B45;
-        // cmp w9, w10
+        // cmp w8, w10
         if (ArmCondition.HS) goto B45;
         if (x21 == 0) goto B44;
         if (x9 == 0) goto B11;
@@ -864,12 +875,13 @@ class LivePerformanceManager
 
     B13:
         CallIndirect(x8);
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
 
-    B15:
+    B50:
         UnresolvedCall();
-        if (w8 == 0) goto B43;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B43;
         if (x20 == 0) goto B44;
         if (x9 == 0) goto B21;
 
@@ -886,12 +898,13 @@ class LivePerformanceManager
 
     B23:
         CallIndirect(x8);
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
 
-    B25:
+    B51:
         UnresolvedCall();
-        if (w8 == 0) goto B43;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B43;
         if (x9 == 0) goto B30;
 
     B28:

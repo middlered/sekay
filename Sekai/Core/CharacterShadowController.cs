@@ -84,30 +84,20 @@ class CharacterShadowController
 
     public static CharacterShadowController Create(CharacterModel characterModel)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
+    B18:
+        if (w8 != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
-
-    B3:
-        return Result();
-
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (x19 == 0) goto B15;
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
@@ -118,20 +108,22 @@ class CharacterShadowController
         _ = UnityEngine.Component.transform;
         if (x21 == 0) goto B15;
         UnityEngine.Transform.SetParent(/* … */);
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B11:
+    B22:
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B13:
+    B23:
         UnityEngine.Transform.set_localRotation(/* … */);
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B15;
         Core.CharacterShadowController.Setup(/* … */);
+
+    B3:
         return Result();
 
     B15:
@@ -157,7 +149,7 @@ class CharacterShadowController
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
-        if (x23 == 0) goto B11;
+        if (x24 == 0) goto B11;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.transform;
@@ -177,12 +169,11 @@ class CharacterShadowController
 
     private void OnBeginRendering(ScriptableRenderContext context, Camera[] cameras)
     {
-        // cmp w8, w9
-        if (ArmCondition.NE) goto B2;
+        // cmp w1, w8
+        if (ArmCondition.NE) goto B4;
         return;
 
-    B2:
-        // cmp w8, #0
+    B4:
         TailCall(Sekai.Core.CharacterShadowController.SetEnableDirectionalShadow);
     }
 
@@ -242,14 +233,14 @@ class CharacterShadowController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x28 == 0) goto B36;
+        if (x23 == 0) goto B36;
         _ = UnityEngine.Component.transform;
         // cmp w22, #1
         if (ArmCondition.LT) goto B33;
         goto B13;
 
-    B12:
-        // cmp x27, x21
+    B40:
+        // cmp x27, x19
         if (ArmCondition.EQ) goto B33;
 
     B13:
@@ -263,15 +254,15 @@ class CharacterShadowController
         Core.CharacterShadowController.SearchBone(/* … */);
         if (w8 == 0) goto B20;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
-        goto B21;
+        if ((w0 & (1UL << 0)) != 0) goto B40;
+        goto B41;
 
     B20:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B40;
 
-    B21:
+    B41:
         _ = UnityEngine.Component.transform;
         if (x22 == 0) goto B36;
         _ = UnityEngine.Object.name;
@@ -300,7 +291,7 @@ class CharacterShadowController
         // cmp x27, x8
         if (ArmCondition.HS) goto B37;
         UnresolvedCall();
-        goto B12;
+        goto B40;
 
     B33:
         Core.CharacterShadowController.SetEnableDirectionalShadow(/* … */);
@@ -330,15 +321,15 @@ class CharacterShadowController
 
     private static Transform SearchBone(Transform parent, string targetName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B45;
+    B64:
+        if (x0 == 0) goto B45;
         UnityEngine.Transform.GetEnumerator(/* … */);
 
     B4:
@@ -404,22 +395,22 @@ class CharacterShadowController
         UnresolvedCall();
         if (x0 == 0) goto B38;
 
-    B31:
-        if (x9 == 0) goto B35;
+    B66:
+        if (x9 == 0) goto B67;
 
     B33:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B36;
         if (ArmCondition.NE) goto B33;
 
-    B35:
+    B67:
         UnresolvedCall();
-        goto B37;
+        goto B68;
 
     B36:
 
-    B37:
-        CallIndirect(x8);
+    B68:
+        CallIndirect(x9);
 
     B38:
         if (x19 != 0) goto B46;
@@ -447,28 +438,28 @@ class CharacterShadowController
 
     B46:
         UnresolvedCall();
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
 
-    B57:
+    B69:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B61;
+        if (ArmCondition.NE) goto B71;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B31;
+        if (x0 != 0) goto B66;
         goto B38;
 
-    B61:
+    B71:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -554,7 +545,8 @@ class CharacterShadowController
 
     public void SetDrawEnable(bool enable)
     {
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x20 == 0) goto B15;
         // cmp w8, #1
         if (ArmCondition.LT) goto B14;
@@ -593,7 +585,7 @@ class CharacterShadowController
 
     B2:
         if (x8 != 0) goto B6;
-        goto B33;
+        goto B46;
 
     B4:
         UnresolvedCall();
@@ -602,27 +594,29 @@ class CharacterShadowController
 
     B5:
         UnresolvedCall();
-        if (x8 == 0) goto B33;
+        if (x8 == 0) goto B46;
 
     B6:
         // cmp w8, #1
         if (ArmCondition.LT) goto B32;
         goto B9;
 
-    B8:
-        // cmp x26, x24
+    B36:
+        UnityEngine.GameObject.SetActive(/* … */);
+
+    B37:
         if (ArmCondition.EQ) goto B32;
 
     B9:
-        if (x8 == 0) goto B33;
-        // cmp x24, x9
-        if (ArmCondition.HS) goto B34;
-        if (x9 == 0) goto B33;
-        // cmp x24, x10
-        if (ArmCondition.HS) goto B34;
+        if (x8 == 0) goto B46;
+        // cmp x9, x10
+        if (ArmCondition.HS) goto B33;
+        if (x10 == 0) goto B46;
+        // cmp x9, x11
+        if (ArmCondition.HS) goto B33;
         if (w8 == 0) goto B16;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B17;
+        if (w0 != 0) goto B42;
         goto B22;
 
     B16:
@@ -630,54 +624,52 @@ class CharacterShadowController
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B22;
 
-    B17:
-        if (x23 == 0) goto B33;
+    B42:
+        if (x22 == 0) goto B46;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B46;
         _ = UnityEngine.GameObject.activeSelf;
         // cmp w0, w19
         if (ArmCondition.NE) goto B22;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B46;
         UnityEngine.GameObject.SetActive(/* … */);
 
     B22:
         if (w8 == 0) goto B25;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
-        goto B26;
+        if (w0 == 0) goto B37;
+        goto B43;
 
     B25:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B37;
 
-    B26:
-        if (x23 == 0) goto B33;
+    B43:
+        if (x22 == 0) goto B46;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B46;
         _ = UnityEngine.GameObject.activeSelf;
         // cmp w0, w19
-        if (ArmCondition.EQ) goto B8;
-        if (x22 == 0) goto B33;
+        if (ArmCondition.EQ) goto B37;
+        if (x21 == 0) goto B46;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B33;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B8;
+        if (x0 != 0) goto B36;
+
+    B46:
+        UnresolvedCall();
 
     B32:
         return;
 
     B33:
         UnresolvedCall();
-
-    B34:
-        UnresolvedCall();
     }
 
     public void SetTargetLight(Transform targetLight)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -737,14 +729,14 @@ class CharacterShadowController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x26 == 0) goto B39;
+        if (x22 == 0) goto B39;
         _ = UnityEngine.Component.transform;
         // cmp w23, #1
         if (ArmCondition.LT) goto B36;
         goto B13;
 
-    B12:
-        // cmp x28, x22
+    B43:
+        // cmp x28, x19
         if (ArmCondition.EQ) goto B36;
 
     B13:
@@ -758,20 +750,20 @@ class CharacterShadowController
         Core.CharacterShadowController.SearchBone(/* … */);
         if (w8 == 0) goto B20;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B43;
         goto B21;
 
     B20:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B43;
 
     B21:
         if (x23 == 0) goto B39;
         _ = UnityEngine.Object.name;
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
-        if (x24 == 0) goto B39;
+        if (x25 == 0) goto B39;
         _ = UnityEngine.GameObject.transform;
         _ = UnityEngine.Component.transform;
         if (x24 == 0) goto B39;
@@ -801,7 +793,7 @@ class CharacterShadowController
         if (ArmCondition.HS) goto B40;
         _ = UnityEngine.Transform.position;
         if (x24 == 0) goto B39;
-        goto B12;
+        goto B43;
 
     B36:
         Core.CharacterShadowController.SetEnableDirectionalShadow(/* … */);

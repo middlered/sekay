@@ -81,16 +81,16 @@ class ScreenLayerMysekaiMyRoom
         if (x0 == 0) goto B19;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B19;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B21;
 
     B9:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B14;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B21:
         UnresolvedCall();
-        goto B15;
+        goto B22;
 
     B12:
         UnresolvedCall();
@@ -100,8 +100,8 @@ class ScreenLayerMysekaiMyRoom
 
     B14:
 
-    B15:
-        CallIndirect(x8);
+    B22:
+        CallIndirect(x9);
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
@@ -120,10 +120,10 @@ class ScreenLayerMysekaiMyRoom
 
     protected override void OnExitScene()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiMyRoomPresenter.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -134,19 +134,19 @@ class ScreenLayerMysekaiMyRoom
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiMyRoomPresenter.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected override void OnFinishStartAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -182,10 +182,10 @@ class ScreenLayerMysekaiMyRoom
 
     public void RegisterBackKeyProcess()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiMyRoomPresenter.RegisterBackKeyProcess);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -240,13 +240,13 @@ class ScreenLayerMysekaiMyRoom
 
     private UniTask UpdateSiteLevelIfNeeded()
     {
-        // Async MoveNext: 1040 bytes, 60 blocks, 28 conditional branches.
+        // Async MoveNext: 988 bytes, 57 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.RoomSitePerformExecutor.PlayRoomSiteExpansionPerformAsync x1
-        // Generated implementations: 2, 1052 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1000 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

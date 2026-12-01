@@ -10,7 +10,7 @@ class SoloPlayController
 
     public void ExecuteCheerMessageAPI(VirtualLiveCurrencyType currencyType, int messageId, int quantity, Action onSuccess, Action onFailed, string requestId)
     {
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
         TailCall(Sekai.Core.VirtualLive.VirtualLiveAPIManager.ExecuteArchiveCheerMessageAPI);
@@ -28,7 +28,8 @@ class SoloPlayController
 
     private void ExecuteCheerPointAPI(bool isForce = false)
     {
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Core.VirtualLive.VirtualLiveAPIManager.ExecuteArchiveCheerPointAPI(/* … */);
@@ -53,7 +54,8 @@ class SoloPlayController
         if (x20 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         // cmp w8, #3
         if (ArmCondition.NE) goto B7;
 
@@ -61,15 +63,15 @@ class SoloPlayController
         if (x8 == 0) goto B10;
         TailJumpIndirect(x2);
 
+    B10:
+        return;
+
     B7:
         if (x8 == 0) goto B11;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x19 == 0) goto B11;
         TailCall(Sekai.Core.VirtualLive.VirtualLiveAPIManager.ExecuteArchiveFinishAPI);
-
-    B10:
-        return;
 
     B11:
         UnresolvedCall();
@@ -139,16 +141,17 @@ class SoloPlayController
         UserDataManager.GetArchiveVirtualLiveStatus(/* … */);
         if (x0 == 0) goto B12;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
 
     B6:
         UnresolvedCall();
 
-    B7:
+    B17:
         UnresolvedCall();
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
 
     B9:
         if (x8 == 0) goto B15;
@@ -160,7 +163,7 @@ class SoloPlayController
 
     B12:
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        goto B7;
+        goto B17;
 
     B14:
         return;
@@ -175,19 +178,17 @@ class SoloPlayController
         if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B4;
-        if (w8 == 0) goto B5;
-
-    B4:
-        return;
-
-    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.LT) goto B4;
-        if (w8 == 0) goto B4;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         Core.VirtualLive.VirtualLiveAPIManager.ExecuteArchiveCheerPointAPI(/* … */);
+
+    B4:
         return;
 
     B10:

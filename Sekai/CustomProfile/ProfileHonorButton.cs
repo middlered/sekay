@@ -36,7 +36,7 @@ class ProfileHonorButton
 
     public UniTask RefreshAsync(int dataIndex, ProfileHonorButton.ViewData viewData, bool enableButton)
     {
-        // Async MoveNext: 3136 bytes, 204 blocks, 74 conditional branches.
+        // Async MoveNext: 3132 bytes, 204 blocks, 74 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.BondsUtility.GetMasterBondsHonor x1
@@ -58,11 +58,11 @@ class ProfileHonorButton
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Values x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 2, 3148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3144 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

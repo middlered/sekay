@@ -25,7 +25,7 @@ class ReleasedActionSets
         if (x0 == 0) goto B45;
         MasterDataManager.GetMasterActionSet(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B25;
+        if (x8 == 0) goto B46;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B45;
         if (x0 == 0) goto B45;
@@ -54,11 +54,11 @@ class ReleasedActionSets
         return Result();
 
     B17:
-        if (x8 == 0) goto B40;
-        if ((w8 & (1UL << 0)) == 0) goto B41;
+        if (x8 == 0) goto B57;
+        if ((w8 & (1UL << 0)) == 0) goto B58;
 
     B19:
-        if (w8 == 0) goto B42;
+        if (w8 == 0) goto B59;
 
     B20:
         if ((w8 & (1UL << 0)) != 0) goto B22;
@@ -73,15 +73,8 @@ class ReleasedActionSets
     B24:
         TailCall(CP.LogUtility.LogError);
 
-    B25:
+    B46:
         UnresolvedCall();
-        goto B28;
-
-    B26:
-        if (x8 == 0) goto B45;
-        UnresolvedCall();
-
-    B28:
         System.String.Format(/* … */);
         if (x8 == 0) goto B36;
         if ((w8 & (1UL << 0)) == 0) goto B37;
@@ -96,12 +89,50 @@ class ReleasedActionSets
         UnresolvedCall();
 
     B33:
-        if (w8 != 0) goto B35;
+        if (w8 != 0) goto B47;
         UnresolvedCall();
 
-    B35:
+    B47:
+        goto B56;
+
+    B26:
+        if (x8 == 0) goto B45;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B40;
+        if ((w8 & (1UL << 0)) == 0) goto B41;
+
+    B50:
+        if (w8 == 0) goto B42;
+
+    B51:
+        if ((w8 & (1UL << 0)) != 0) goto B53;
+
+    B52:
+        UnresolvedCall();
+
+    B53:
+        if (w8 != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+
+    B56:
         CP.LogUtility.LogError(/* … */);
         return Result();
+
+    B57:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+
+    B58:
+        UnresolvedCall();
+        if (w8 != 0) goto B20;
+
+    B59:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        goto B22;
 
     B36:
         UnresolvedCall();
@@ -118,16 +149,16 @@ class ReleasedActionSets
 
     B40:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
 
     B41:
         UnresolvedCall();
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B51;
 
     B42:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B21;
-        goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B52;
+        goto B53;
 
     B44:
         return Result();
@@ -138,7 +169,7 @@ class ReleasedActionSets
 
     public static ReleasedActionSets[] CreateReleasedActionSets(int[] releasedActionSetIds, long currentTime)
     {
-        // Generated implementations: 6, 592 bytes total.
+        // Generated implementations: 6, 564 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -242,10 +273,10 @@ class ReleasedActionSets
 
     public string get_AreaName()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MasterAreaModel.get_Name);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -13,7 +13,7 @@ class APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySha
         goto B6;
 
     B3:
-        if (w22 == 0) goto B7;
+        if (w22 == 0) goto B17;
         if (x21 == 0) goto B16;
 
     B5:
@@ -21,8 +21,9 @@ class APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySha
     B6:
         return Result();
 
-    B7:
-        if (w8 == 0) goto B11;
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         if (w21 == 0) goto B12;

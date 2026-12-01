@@ -5,15 +5,19 @@ class CharacterModelRenderStudio
 {
     public CharacterModelRenderStudio()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        if (w8 == 0) goto B9;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B7:
+        TailCall(Sekai.ModelRenderStudioBase..ctor);
 
-    B4:
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+    B8:
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+
+    B9:
+        UnresolvedCall();
+        TailCall(Sekai.ModelRenderStudioBase..ctor);
     }
 
     public void ChangeModel(LiveCharacterModelData modelData, Action onFinished, bool immediateAssetBundle = true)
@@ -43,7 +47,7 @@ class CharacterModelRenderStudio
 
     public IEnumerator ChangeModelCore(LiveCharacterModelData modelData, Action onFinished, bool immediateAssetBundle = true)
     {
-        // Generated implementations: 7, 1728 bytes total.
+        // Generated implementations: 7, 1708 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -63,23 +67,12 @@ class CharacterModelRenderStudio
         UnresolvedCall();
 
     B2:
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B11;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
         UnresolvedCall();
 
-    B4:
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        UnresolvedCall();
-        CallConstructor<ModelRenderStudioBase.<Destroy>d__36>(/* … */);
-        if (x20 == 0) goto B9;
-        UnresolvedCall();
-        return Result();
-
-    B9:
-        UnresolvedCall();
+    B11:
+        TailCall(Sekai.ModelRenderStudioBase.Destroy);
     }
 
     private void DisposeModelAssets()
@@ -134,7 +127,7 @@ class CharacterModelRenderStudio
 
     private IEnumerator PlayMotionCore(MasterGameCharacterUnit character, Model3dMotionType motionType, bool resetSpringBone = false, bool forceUpdate = true)
     {
-        // Generated implementations: 7, 724 bytes total.
+        // Generated implementations: 7, 728 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -168,7 +161,7 @@ class CharacterModelRenderStudio
 
     private IEnumerator PlaySystemVoiceCore(string voiceFileName, Action onFinished)
     {
-        // Generated implementations: 7, 464 bytes total.
+        // Generated implementations: 7, 460 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

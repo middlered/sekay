@@ -105,9 +105,6 @@ class ApprovalPendingFriendListItem
     B11:
         goto B14;
 
-    B12:
-        UnresolvedCall();
-
     B13:
         if (x8 == 0) goto B80;
 
@@ -134,7 +131,7 @@ class ApprovalPendingFriendListItem
 
     B23:
         // cmp x23, x9
-        if (ArmCondition.HS) goto B33;
+        if (ArmCondition.HS) goto B93;
         if (x22 == 0) goto B80;
         if (x9 == 0) goto B29;
 
@@ -146,46 +143,40 @@ class ApprovalPendingFriendListItem
     B29:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x8 != 0) goto B32;
+        if (x8 != 0) goto B81;
         goto B80;
 
     B31:
         CallIndirect(x8);
         if (x8 == 0) goto B80;
 
-    B32:
+    B81:
         // cmp x23, x9
-        if (ArmCondition.LO) goto B12;
-
-    B33:
+        if (ArmCondition.HS) goto B93;
         UnresolvedCall();
+        goto B13;
 
     B34:
         if (x8 == 0) goto B80;
         goto B39;
-
-    B36:
-        // cmp w28, w8
-        if (ArmCondition.HS) goto B33;
-        UnresolvedCall();
 
     B38:
         if (x8 == 0) goto B80;
 
     B39:
         // cmp w27, w9
-        if (ArmCondition.GE) goto B54;
+        if (ArmCondition.GE) goto B85;
         if (x0 == 0) goto B80;
         _ = Honor.HonorInfo.IsValid;
         if (w0 == 0) goto B38;
         if (x8 == 0) goto B80;
         // cmp w27, w9
-        if (ArmCondition.HS) goto B33;
+        if (ArmCondition.HS) goto B93;
         if (x8 == 0) goto B80;
         if (x22 == 0) goto B80;
         if (x9 == 0) goto B80;
         // cmp w28, w10
-        if (ArmCondition.HS) goto B33;
+        if (ArmCondition.HS) goto B93;
         if (w8 != 0) goto B50;
         UnresolvedCall();
 
@@ -194,32 +185,37 @@ class ApprovalPendingFriendListItem
         if (x26 == 0) goto B80;
         if (x0 == 0) goto B36;
         UnresolvedCall();
-        if (x0 != 0) goto B36;
-        goto B67;
+        if (x0 == 0) goto B67;
 
-    B54:
-        if (x24 == 0) goto B80;
-        goto B59;
+    B36:
+        // cmp w28, w8
+        if (ArmCondition.HS) goto B93;
+        UnresolvedCall();
+        goto B38;
+
+    B85:
+        if (x25 == 0) goto B80;
+        goto B88;
 
     B56:
         // cmp x27, x8
-        if (ArmCondition.HS) goto B33;
+        if (ArmCondition.HS) goto B93;
         UnresolvedCall();
 
-    B58:
-        if (x24 == 0) goto B80;
+    B87:
+        if (x25 == 0) goto B80;
 
-    B59:
-        // cmp x27, x8
+    B88:
+        // cmp x22, x8
         if (ArmCondition.GE) goto B68;
-        if (x8 != 0) goto B58;
+        if (x8 != 0) goto B87;
         if (x8 == 0) goto B80;
         // cmp x27, x9
-        if (ArmCondition.HS) goto B33;
-        if (w8 != 0) goto B65;
+        if (ArmCondition.HS) goto B93;
+        if (w8 != 0) goto B92;
         UnresolvedCall();
 
-    B65:
+    B92:
         HonorUtility.InstantiateEmpty(/* … */);
         if (x0 == 0) goto B56;
         UnresolvedCall();
@@ -256,6 +252,9 @@ class ApprovalPendingFriendListItem
         TailCall(UnityEngine.GameObject.SetActive);
 
     B80:
+        UnresolvedCall();
+
+    B93:
         UnresolvedCall();
     }
 

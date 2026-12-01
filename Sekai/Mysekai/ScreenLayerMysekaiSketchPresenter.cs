@@ -104,7 +104,7 @@ class ScreenLayerMysekaiSketchPresenter
 
     private void OnClickSketchButton(UserResource resource)
     {
-        // Generated implementations: 2, 296 bytes total.
+        // Generated implementations: 2, 280 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -168,14 +168,14 @@ class ScreenLayerMysekaiSketchPresenter
         return;
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B25:
+    B31:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B30;
+        if (x22 == 0) goto B30;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (w8 != 0) goto B28;
         UnresolvedCall();
@@ -226,7 +226,7 @@ class ScreenLayerMysekaiSketchPresenter
 
     private UniTask OnExecuteSketch(FixtureController target)
     {
-        // Async MoveNext: 1704 bytes, 87 blocks, 34 conditional branches.
+        // Async MoveNext: 1656 bytes, 84 blocks, 31 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Mysekai.FixtureController.get_FixtureId x1
         // Async call: Sekai.Mysekai.MysekaiMissionUtility.SetNoticeWait x2
@@ -237,11 +237,11 @@ class ScreenLayerMysekaiSketchPresenter
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1940 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1888 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -290,7 +290,7 @@ class ScreenLayerMysekaiSketchPresenter
 
     private UniTask OnSuccessApi(FixtureController target, int sketchTargetBpId)
     {
-        // Async MoveNext: 3696 bytes, 246 blocks, 97 conditional branches.
+        // Async MoveNext: 3580 bytes, 240 blocks, 92 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -308,11 +308,11 @@ class ScreenLayerMysekaiSketchPresenter
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.TimeSpan.FromSeconds x3
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 4, 3724 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3608 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -332,17 +332,20 @@ class ScreenLayerMysekaiSketchPresenter
 
     B3:
         HeaderUtility.ShowBackUIScreen(/* … */);
-        if (x21 == 0) goto B18;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if (x21 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B6:
-        if (w8 != 0) goto B8;
+    B20:
+        if (w8 != 0) goto B21;
+
+    B7:
         UnresolvedCall();
 
-    B8:
+    B21:
         DG.Tweening.DOTween.Kill(/* … */);
-        goto B17;
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        TailCall(Unresolved);
 
     B9:
         UnresolvedCall();
@@ -355,31 +358,24 @@ class ScreenLayerMysekaiSketchPresenter
 
     B11:
         HeaderUtility.HideBackUIScreen(/* … */);
-        if (x21 == 0) goto B18;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if (x21 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B14:
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
+    B22:
+        if (w8 != 0) goto B21;
+        goto B7;
 
-    B16:
-        DG.Tweening.DOTween.Kill(/* … */);
-
-    B17:
-        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
-        TailCall(Unresolved);
-
-    B18:
+    B15:
         UnresolvedCall();
     }
 
     public void Setup(ScreenLayerMysekaiSketchView view)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         Mysekai.ScreenLayerMysekaiSketchPresenter.SetupModel(/* … */);
         Mysekai.ScreenLayerMysekaiSketchPresenter.SetupView(/* … */);
@@ -508,10 +504,10 @@ class ScreenLayerMysekaiSketchPresenter
 
     public void Update()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ActionButton.SelectFixtureHeadUpDisplayPresenter.Update);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

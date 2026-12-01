@@ -51,7 +51,7 @@ class CustomIndexToggleGroup
         if (ArmCondition.GE) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B25;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         if (x0 != 0) goto B10;
         goto B25;
 
@@ -139,7 +139,7 @@ class CustomIndexToggleGroup
         if (ArmCondition.GE) goto B11;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B10;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         if (x0 != 0) goto B6;
 
     B10:
@@ -167,30 +167,26 @@ class CustomIndexToggleGroup
 
     B5:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B11;
+        if (ArmCondition.GE) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B14;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         if (x0 != 0) goto B5;
-        goto B14;
+
+    B14:
+        UnresolvedCall();
 
     B10:
         if (x0 == 0) goto B14;
 
-    B11:
+    B16:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
 
     B12:
         return;
-
-    B13:
-        CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
-        return;
-
-    B14:
-        UnresolvedCall();
     }
 
     public void SetSelectedIndexWithoutNotify(int value)
@@ -281,7 +277,7 @@ class CustomIndexToggleGroup
         if (ArmCondition.GE) goto B9;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B8;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         if (x0 != 0) goto B4;
 
     B8:

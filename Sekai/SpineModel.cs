@@ -318,10 +318,9 @@ class SpineModel
 
     public void PauseAnimation()
     {
-        if (w8 == 0) goto B2;
-        return;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
 
-    B2:
+    B1:
         return;
     }
 
@@ -441,7 +440,8 @@ class SpineModel
 
     public void ResumeAnimation()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
 
     B2:
         return;
@@ -474,49 +474,46 @@ class SpineModel
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B32;
         goto B6;
 
-    B4:
-        Spine.Atlas.Dispose(/* … */);
-
     B5:
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B32;
 
     B6:
-        if (x8 == 0) goto B30;
-        // cmp w22, w9
+        if (x8 == 0) goto B32;
+        // cmp w21, w9
         if (ArmCondition.GE) goto B31;
-        if (x20 == 0) goto B30;
+        if (x20 == 0) goto B32;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B30;
+        if (ArmCondition.LO) goto B32;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B30;
+        if (ArmCondition.NE) goto B32;
         if (x8 == 0) goto B24;
         if (x9 == 0) goto B24;
-        goto B15;
+        goto B34;
 
     B14:
-        if (x8 == 0) goto B30;
+        if (x8 == 0) goto B32;
 
-    B15:
-        // cmp x26, x9
+    B34:
+        // cmp x25, x9
         if (ArmCondition.GE) goto B24;
-        if (w8 == 0) goto B19;
+        if (w9 == 0) goto B37;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B14;
         goto B20;
 
-    B19:
+    B37:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B14;
 
     B20:
-        if (x8 == 0) goto B30;
-        // cmp x26, x9
-        if (ArmCondition.HS) goto B32;
-        if (x0 == 0) goto B30;
+        if (x8 == 0) goto B32;
+        // cmp x25, x9
+        if (ArmCondition.HS) goto B41;
+        if (x0 == 0) goto B32;
         _ = UnityEngine.Material.mainTexture;
         UnityEngine.Resources.UnloadAsset(/* … */);
         goto B14;
@@ -536,16 +533,18 @@ class SpineModel
         CallIndirect(x9);
         if (x0 == 0) goto B5;
         CallIndirect(x9);
-        if (x0 != 0) goto B4;
-
-    B30:
-        UnresolvedCall();
+        if (x0 == 0) goto B32;
+        Spine.Atlas.Dispose(/* … */);
+        goto B5;
 
     B31:
         Spine.Unity.SkeletonDataAsset.Clear(/* … */);
         TailCall(Unresolved);
 
     B32:
+        UnresolvedCall();
+
+    B41:
         UnresolvedCall();
     }
 
@@ -585,19 +584,19 @@ class SpineModel
 
     public bool get_FlipX()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Spine.Skeleton.get_FlipX);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_FlipY()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Spine.Skeleton.get_FlipY);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -623,10 +622,10 @@ class SpineModel
 
     public Vector2 get_Pivot()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return Result();
     }
 
@@ -666,19 +665,19 @@ class SpineModel
 
     public void set_FlipX(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Spine.Skeleton.set_FlipX);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_FlipY(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Spine.Skeleton.set_FlipY);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -699,9 +698,9 @@ class SpineModel
     public void set_OrderInLayerOffset(int value)
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B10;
 
-    B2:
+    B9:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B7;
 
@@ -715,9 +714,9 @@ class SpineModel
     B5:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B9;
 
-    B6:
+    B10:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B3;
@@ -738,34 +737,34 @@ class SpineModel
 
     public void set_SortingLayerName(string value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B15;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B7;
+        if (w0 != 0) goto B16;
 
-    B4:
+    B13:
         UnityEngine.SortingLayer.NameToID(/* … */);
-        if (x19 == 0) goto B8;
+        if (x20 == 0) goto B8;
 
-    B5:
+    B14:
         UnityEngine.Renderer.set_sortingLayerID(/* … */);
         return;
 
-    B6:
+    B15:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B4;
+        if (w0 == 0) goto B13;
 
-    B7:
+    B16:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         UnityEngine.SortingLayer.NameToID(/* … */);
-        if (x19 != 0) goto B5;
+        if (x20 != 0) goto B14;
 
     B8:
         UnresolvedCall();
@@ -774,9 +773,9 @@ class SpineModel
     public void set_SortingOrder(int value)
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B10;
 
-    B2:
+    B9:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B7;
 
@@ -790,9 +789,9 @@ class SpineModel
     B5:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B9;
 
-    B6:
+    B10:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B3;

@@ -48,18 +48,19 @@ class DeckListView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B4:
+    B19:
         UnresolvedCall();
-        if (w8 == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -70,7 +71,7 @@ class DeckListView
         UnresolvedCall();
         // cmp w8, #4
         if (ArmCondition.NE) goto B16;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
 
     B13:
         return Result();
@@ -111,25 +112,30 @@ class DeckListView
         UnresolvedCall();
     }
 
-    public void Initialize(DeckListView.DeckListData data, Nullable<LivePlayMode> livePlayMode, bool isAvailableCostumeSelection = false, bool isMVOnlyDeck = false)
+    public void Initialize(DeckListView.DeckListData data, Nullable<LivePlayMode> livePlayMode, TotalPowerDataModel totalPowerData, Action<int> onSelectDeck, bool isAvailableCostumeSelection = false, bool isMVOnlyDeck = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        if ((w22 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        if ((w23 & (1UL << 0)) != 0) goto B25;
         if (x8 == 0) goto B19;
         if (x8 == 0) goto B19;
         // cmp w8, #9
         if (ArmCondition.LE) goto B7;
 
-    B6:
+    B25:
         DeckListView.GetStartTabIndexByLivePlayMode(/* … */);
         DeckListView.InitializeDeckTabList(/* … */);
+        if (x22 == 0) goto B19;
+        UnresolvedCall();
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        UnresolvedCall();
         DeckListView.SetDeck(/* … */);
         TailCall(Sekai.DeckListView.SetCallback);
 
@@ -155,10 +161,10 @@ class DeckListView
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B20;
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B18:
+    B27:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -175,30 +181,29 @@ class DeckListView
 
     private void InitializeDeckTabList(int startTabIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-        return;
-
-    B4:
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B10;
         if (x0 == 0) goto B10;
         UnresolvedCall();
         if (x20 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B9:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B3:
         return;
 
     B10:
@@ -207,12 +212,16 @@ class DeckListView
 
     private void OnSelectDeckTabList(int deckNum)
     {
-        // cmp w8, w1
-        if (ArmCondition.NE) goto B2;
-        return;
+        // cmp w8, w19
+        if (ArmCondition.EQ) goto B5;
+        DeckListView.SetDeck(/* … */);
 
-    B2:
-        TailCall(Sekai.DeckListView.SetDeck);
+    B5:
+        if (x8 == 0) goto B7;
+        CallIndirect(x9);
+
+    B7:
+        return;
     }
 
     private void SetCallback()
@@ -255,12 +264,12 @@ class DeckListView
         if (x8 == 0) goto B14;
         // cmp w9, w21
         if (ArmCondition.LS) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B16:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -275,9 +284,7 @@ class DeckListView
     B12:
         UnresolvedCall();
         if (x20 == 0) goto B14;
-        // cmp w25, #0
-        // cmp w24, #4
-        // ccmp w8, #0, #4, eq
+        // cmp w25, #4
         DeckView.Setup(/* … */);
         CP.SystemUtility.SafeCallback(/* … */);
         return;
@@ -291,25 +298,25 @@ class DeckListView
 
     public void SetDeckSelectorCellButtonEnable(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DeckSelector.SetButtonEnable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetDeckView()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DeckView.SetCardViews);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetInteractive(bool interactive, int mainDeckId)
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -326,8 +333,17 @@ class DeckListView
 
     public void SetMainDeck(int deckIndex)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DeckSelector.UpdateMain);
+
+    B5:
+        UnresolvedCall();
+    }
+
+    public void SetTotalPower(TotalPowerDataModel totalPowerData)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.DeckView.SetTotalPowerData);
 
     B2:
         UnresolvedCall();
@@ -360,7 +376,7 @@ class DeckListView
         if (ArmCondition.LT) goto B71;
         goto B15;
 
-    B13:
+    B75:
         // cmp x21, #5
         DeckCardView.SetActive(/* … */);
 
@@ -382,7 +398,7 @@ class DeckListView
     B19:
         // cmp x21, x8
         if (ArmCondition.HS) goto B72;
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B75;
 
     B21:
         UnresolvedCall();
@@ -479,25 +495,25 @@ class DeckListView
     B61:
         // cmp w8, #7
         if (ArmCondition.LT) goto B71;
-        goto B65;
+        goto B85;
 
-    B63:
+    B83:
         DeckCardView.SetActive(/* … */);
 
-    B64:
-        // cmp x9, x8
+    B84:
+        // cmp x22, x8
         if (ArmCondition.GE) goto B71;
 
-    B65:
-        if (w8 != 0) goto B67;
+    B85:
+        if (w9 != 0) goto B87;
         UnresolvedCall();
 
-    B67:
+    B87:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B64;
-        // cmp x8, x9
+        if ((w0 & (1UL << 0)) != 0) goto B84;
+        // cmp x22, x8
         if (ArmCondition.HS) goto B72;
-        if (x0 != 0) goto B63;
+        if (x0 != 0) goto B83;
         goto B21;
 
     B71:

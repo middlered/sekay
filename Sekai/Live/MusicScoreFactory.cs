@@ -10,7 +10,7 @@ class MusicScoreFactory
 
     public static MusicScore Create(LiveBootDataBase bootData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -19,29 +19,29 @@ class MusicScoreFactory
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
         CallConstructor<SUS.Converter>(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B4:
+    B22:
         // cmp w8, #1
         if (ArmCondition.NE) goto B15;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B25;
 
-    B6:
+    B24:
         UnresolvedCall();
 
-    B7:
+    B25:
         AssetBundleNames.GetLiveMusicScoreName(/* … */);
         if (x20 == 0) goto B20;
         if (x8 == 0) goto B20;
         if (x8 == 0) goto B20;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B12:
+    B28:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B20;
         _ = UnityEngine.TextAsset.text;
@@ -54,8 +54,8 @@ class MusicScoreFactory
         if (x8 == 0) goto B20;
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B7;
-        goto B6;
+        if (w9 != 0) goto B25;
+        goto B24;
 
     B20:
         UnresolvedCall();
@@ -73,15 +73,15 @@ class MusicScoreFactory
     B2:
         UnresolvedCall();
         CallConstructor<SUS.Converter>(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         AssetBundleNames.GetLiveMusicScoreName(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B6:
+    B12:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B9;
         _ = UnityEngine.TextAsset.text;

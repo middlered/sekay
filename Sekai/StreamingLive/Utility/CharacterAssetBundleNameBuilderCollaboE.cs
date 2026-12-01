@@ -21,7 +21,7 @@ class CharacterAssetBundleNameBuilderCollaboE
 
     public void AddAssetBundleNames(StreamingLiveData.CharacterCostumeData costumeData, HashSet<string> datas)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -52,12 +52,12 @@ class CharacterAssetBundleNameBuilderCollaboE
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -96,26 +96,26 @@ class CharacterAssetBundleNameBuilderCollaboE
 
     B26:
         UnresolvedCall();
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
 
-    B35:
+    B40:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B22;
         UnresolvedCall();
 
-    B38:
+    B43:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

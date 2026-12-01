@@ -66,10 +66,10 @@ class UIPartsTabListTextCell
 
     public override void Setup(UIPartsTabListCellBase.ViewData data, Action<UIPartsTabListCellBase.ViewData> onSelect)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UIPartsTabListCellBase.Setup(/* … */);
         if (x20 == 0) goto B7;
         // cmp w10, w9
@@ -80,19 +80,19 @@ class UIPartsTabListTextCell
         CallIndirect(x9);
         TailCall(Unresolved);
 
-    B7:
+    B8:
         UnresolvedCall();
 
-    B8:
+    B7:
         UnresolvedCall();
     }
 
     public bool get_ButtonInteractable()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -108,10 +108,10 @@ class UIPartsTabListTextCell
 
     public void set_ButtonInteractable(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Selectable.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

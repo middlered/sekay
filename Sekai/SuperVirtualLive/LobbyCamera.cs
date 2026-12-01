@@ -100,11 +100,11 @@ class LobbyCamera
 
     public override void UpdateProcess()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B18;
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         Multiplay.VirtualLiveLobbyCamera.UpdateProcess(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -128,12 +128,12 @@ class LobbyCamera
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B19;
         UnityEngine.Transform.set_position(/* … */);
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B14:
+    B22:
         UnityEngine.Transform.set_forward(/* … */);
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
     B16:

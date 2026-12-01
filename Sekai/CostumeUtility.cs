@@ -5,12 +5,12 @@ class CostumeUtility
 {
     static CostumeUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         TailCall(Unresolved);
@@ -38,8 +38,8 @@ class CostumeUtility
 
     public static MasterCostume3D GetAvailableHeadCostume3D(int characterId, UnitType partType, int hairCostume3dId)
     {
-        // Generated implementations: 3, 408 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 404 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -52,9 +52,9 @@ class CostumeUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CostumeUtility.<>c__DisplayClass22_0>(/* … */);
         if (x22 == 0) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;
@@ -174,12 +174,12 @@ class CostumeUtility
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -227,27 +227,27 @@ class CostumeUtility
 
     B27:
         UnresolvedCall();
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
 
-    B37:
+    B42:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B40;
+        if (ArmCondition.NE) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B22;
         UnresolvedCall();
 
-    B40:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -261,10 +261,10 @@ class CostumeUtility
 
     B2:
         if (x19 == 0) goto B9;
-        if (w20 != 0) goto B5;
+        if (w20 != 0) goto B11;
         if (w20 == 0) goto B8;
 
-    B5:
+    B11:
         UnresolvedCall();
         CallConstructor<MasterCostume3DDataModel>(/* … */);
         if (x19 == 0) goto B8;
@@ -281,8 +281,8 @@ class CostumeUtility
 
     public static List<MasterCostume3D> GetEnableCostume3DList(int gameCharacterId, UnitType partType)
     {
-        // Generated implementations: 3, 180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B84;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -304,9 +304,9 @@ class CostumeUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B84:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CostumeUtility.<>c__DisplayClass13_0>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (w8 != 0) goto B4;
@@ -320,74 +320,76 @@ class CostumeUtility
         MasterDataManager.GetMasterCostume3DMap(/* … */);
         if (x0 == 0) goto B28;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (x24 != 0) goto B9;
+        if (x23 != 0) goto B87;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B9:
+    B87:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B12;
-        if (x23 != 0) goto B16;
-        goto B13;
+        if (w8 == 0) goto B89;
+        if (x22 != 0) goto B16;
+        goto B90;
 
-    B12:
+    B89:
         UnresolvedCall();
-        if (x23 != 0) goto B16;
+        if (x22 != 0) goto B16;
 
-    B13:
-        if (w9 != 0) goto B15;
+    B90:
+        if (w9 != 0) goto B91;
         UnresolvedCall();
 
-    B15:
+    B91:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B16:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B24;
-        if (x23 == 0) goto B25;
+        if (w8 == 0) goto B96;
+        if (x22 == 0) goto B97;
 
     B18:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B28;
 
-    B19:
-        if (x9 == 0) goto B23;
+    B93:
+        if (x9 == 0) goto B94;
 
     B21:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B29;
+        if (ArmCondition.EQ) goto B99;
         if (ArmCondition.NE) goto B21;
 
-    B23:
+    B94:
         UnresolvedCall();
-        goto B30;
+        CallIndirect(x9);
+        if (x0 != 0) goto B31;
+        goto B64;
 
-    B24:
+    B96:
         UnresolvedCall();
-        if (x23 != 0) goto B18;
+        if (x22 != 0) goto B18;
 
-    B25:
-        if (w9 != 0) goto B27;
+    B97:
+        if (w9 != 0) goto B98;
         UnresolvedCall();
 
-    B27:
+    B98:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B19;
+        if (x0 != 0) goto B93;
 
     B28:
         UnresolvedCall();
 
-    B29:
-
-    B30:
-        CallIndirect(x8);
+    B99:
+        CallIndirect(x9);
         if (x0 == 0) goto B64;
+
+    B31:
         goto B33;
 
     B32:
@@ -486,25 +488,25 @@ class CostumeUtility
 
     B70:
         UnresolvedCall();
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
+        goto B100;
+        goto B100;
+        goto B100;
+        goto B100;
+        goto B100;
+        goto B100;
+        goto B100;
+        goto B100;
+        goto B100;
 
-    B79:
+    B100:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B83;
+        if (ArmCondition.NE) goto B102;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B55;
         goto B62;
 
-    B83:
+    B102:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -512,7 +514,7 @@ class CostumeUtility
 
     public static ValueTuple<CostumeReleaseConditionType, string> GetReleaseCondition(MasterCostume3DDataModel targetCostume)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -524,9 +526,9 @@ class CostumeUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CostumeUtility.<>c__DisplayClass5_0>(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -726,7 +728,7 @@ class CostumeUtility
         if (x20 == 0) goto B44;
         _ = MasterCostume3DDataModel.HowToObtain;
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B107;
         if (x21 == 0) goto B46;
         _ = UserCostume3DStatus.Status;
         if (w0 == 0) goto B12;
@@ -737,13 +739,11 @@ class CostumeUtility
 
     B9:
         WordingManager.Get(/* … */);
-        goto B11;
+        goto B113;
 
-    B10:
+    B107:
         _ = MasterCostume3DDataModel.HowToObtain;
-
-    B11:
-        goto B43;
+        goto B113;
 
     B12:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -766,7 +766,7 @@ class CostumeUtility
         if (x20 == 0) goto B51;
         _ = MasterGameCharacter.FullName;
         System.String.Format(/* … */);
-        goto B11;
+        goto B113;
 
     B21:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -780,12 +780,12 @@ class CostumeUtility
     B25:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B37;
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B108;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B108:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -807,23 +807,23 @@ class CostumeUtility
         if (x0 == 0) goto B56;
         MasterDataManager.GetMasterReleaseCondition(/* … */);
         UnresolvedCall();
-        if (x21 == 0) goto B57;
+        if (x20 == 0) goto B57;
         goto B38;
 
     B37:
 
     B38:
 
-    B39:
+    B110:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B55;
-        if (w21 == 0) goto B42;
-        // cmp w21, #0xb
-        if (ArmCondition.NE) goto B43;
+        if (x19 != 0) goto B55;
+        if (w20 == 0) goto B42;
+        // cmp w20, #0xb
+        if (ArmCondition.NE) goto B113;
 
     B42:
 
-    B43:
+    B113:
         return Result();
 
     B44:
@@ -926,7 +926,7 @@ class CostumeUtility
         if (ArmCondition.NE) goto B98;
         UnresolvedCall();
         UnresolvedCall();
-        goto B39;
+        goto B110;
 
     B98:
         UnresolvedCall();
@@ -1000,12 +1000,12 @@ class CostumeUtility
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B35;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B112;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B112:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1039,12 +1039,12 @@ class CostumeUtility
     B22:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B36;
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B113;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B113:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -1077,12 +1077,12 @@ class CostumeUtility
     B38:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 == 0) goto B48;
-        if ((w9 & (1UL << 0)) != 0) goto B42;
+        if ((w9 & (1UL << 0)) != 0) goto B114;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B43;
         goto B44;
 
-    B42:
+    B114:
         if ((w9 & (1UL << 0)) != 0) goto B44;
 
     B43:
@@ -1121,12 +1121,12 @@ class CostumeUtility
     B56:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B64;
-        if ((w9 & (1UL << 0)) != 0) goto B60;
+        if ((w9 & (1UL << 0)) != 0) goto B115;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B61;
         goto B62;
 
-    B60:
+    B115:
         if ((w9 & (1UL << 0)) != 0) goto B62;
 
     B61:
@@ -1205,7 +1205,7 @@ class CostumeUtility
         goto B99;
         goto B95;
         goto B95;
-        goto B107;
+        goto B116;
 
     B95:
         // cmp w1, #1
@@ -1230,21 +1230,21 @@ class CostumeUtility
     B102:
         UnresolvedCall();
         goto B111;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
+        goto B116;
+        goto B116;
+        goto B116;
+        goto B116;
 
-    B107:
+    B116:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B110;
+        if (ArmCondition.NE) goto B109;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B67;
         UnresolvedCall();
 
-    B110:
+    B109:
         UnresolvedCall();
 
     B111:
@@ -1262,10 +1262,10 @@ class CostumeUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
         MasterDataManager.GetMasterCard(/* … */);
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B9;
         TailCall(Sekai.CostumeUtility.GetWearableCharacters);
 
-    B5:
+    B9:
         UnresolvedCall();
         TailCall(Sekai.CostumeUtility.GetWearableCharacters);
 
@@ -1551,15 +1551,15 @@ class CostumeUtility
         if (x20 == 0) goto B11;
         if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         CallConstructor<MasterCostume3D>(/* … */);
         UnresolvedCall();
 
-    B7:
+    B12:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = UserCharacterCostume3D.UnitType;
-        if (x21 == 0) goto B11;
+        if (x22 == 0) goto B11;
         MasterDataManager.GetMasterCostume3DModel(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B10;
@@ -1589,30 +1589,30 @@ class CostumeUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         MasterDataManager.GetMasterCostume3DDictionary(/* … */);
-        if (x20 == 0) goto B12;
+        if (x19 == 0) goto B12;
         if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         CallConstructor<MasterCostume3D>(/* … */);
         UnresolvedCall();
 
-    B7:
+    B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = UserCharacterCostume3D.UnitType;
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         MasterDataManager.GetMasterCostume3DModel(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B15;
         return;
 
-    B10:
+    B15:
         UnresolvedCall();
         CallConstructor<MasterCostume3DModel>(/* … */);
         UnresolvedCall();
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (x19 == 0) goto B12;
+        if (x20 == 0) goto B12;
         UnresolvedCall();
         return;
 
@@ -1634,30 +1634,30 @@ class CostumeUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         MasterDataManager.GetMasterCostume3DDictionary(/* … */);
-        if (x20 == 0) goto B12;
+        if (x19 == 0) goto B12;
         if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         CallConstructor<MasterCostume3D>(/* … */);
         UnresolvedCall();
 
-    B7:
+    B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = UserCharacterCostume3D.UnitType;
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         MasterDataManager.GetMasterCostume3DModel(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B15;
         return;
 
-    B10:
+    B15:
         UnresolvedCall();
         CallConstructor<MasterCostume3DModel>(/* … */);
         UnresolvedCall();
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (x19 == 0) goto B12;
+        if (x20 == 0) goto B12;
         UnresolvedCall();
         return;
 

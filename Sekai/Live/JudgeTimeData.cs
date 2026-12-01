@@ -5,10 +5,10 @@ class JudgeTimeData
 {
     public JudgeTimeData(MasterIngameJudgeFrame masterIngameJudgeFrame)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

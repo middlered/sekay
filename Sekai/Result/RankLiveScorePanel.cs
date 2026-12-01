@@ -10,15 +10,15 @@ class RankLiveScorePanel
 
     public UniTask PlayEndAnimation()
     {
-        // Async MoveNext: 1060 bytes, 64 blocks, 29 conditional branches.
+        // Async MoveNext: 1004 bytes, 61 blocks, 26 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1072 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1016 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -92,16 +92,16 @@ class RankLiveScorePanel
 
     public UniTask Show(CancellationToken token)
     {
-        // Async MoveNext: 588 bytes, 25 blocks, 10 conditional branches.
+        // Async MoveNext: 572 bytes, 25 blocks, 10 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Result.RankLiveScorePanel.UpdateLateFastResult x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 600 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 584 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -118,10 +118,10 @@ class RankLiveScorePanel
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
         // Generated implementations: 2, 668 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

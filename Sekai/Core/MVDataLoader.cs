@@ -16,15 +16,15 @@ class MVDataLoader
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B4:
+    B14:
         AssetBundleNames.GetLiveStageOverrideTextureName(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B6:
+    B16:
         AssetBundleUtility.LoadAssets<object>(/* … */);
         if (w8 == 0) goto B9;
         if (x20 != 0) goto B13;
@@ -49,7 +49,7 @@ class MVDataLoader
 
     public static GameObject LoadBaseStageObj(int stageId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -60,12 +60,12 @@ class MVDataLoader
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B4:
+    B23:
         AssetBundleNames.GetLiveStageModelName(/* … */);
         if (w8 != 0) goto B6;
         UnresolvedCall();
@@ -137,10 +137,10 @@ class MVDataLoader
         AssetBundleNames.GetLiveHeightFogPath(/* … */);
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B7:
+    B24:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Equality(/* … */);
@@ -199,15 +199,15 @@ class MVDataLoader
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         AssetBundleNames.GetLiveSekaiLensFlareMegaPresetsPath(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         TailCall(Sekai.AssetBundleUtility.LoadAsset<object>);
     }
 
@@ -220,15 +220,15 @@ class MVDataLoader
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         AssetBundleNames.GetLiveMeshFlareParaControllerFolderPath(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         TailCall(Sekai.AssetBundleUtility.LoadAsset<object>);
     }
 
@@ -305,7 +305,7 @@ class MVDataLoader
 
     public static GameObject LoadMusicItemModel(int musicItemId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -316,12 +316,12 @@ class MVDataLoader
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B4:
+    B23:
         AssetBundleNames.GetLiveMusicItemModelName(/* … */);
         if (w8 != 0) goto B6;
         UnresolvedCall();
@@ -443,27 +443,27 @@ class MVDataLoader
 
     public static TimelineAsset LoadTimelineAsset(string timelineName, int mvId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B8;
+    B11:
+        if (x0 == 0) goto B6;
         System.String.ToLower(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B5:
+    B13:
         AssetBundleNames.GetLiveTimelinelName(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         TailCall(Sekai.AssetBundleUtility.LoadAsset<object>);
 
-    B8:
+    B6:
         UnresolvedCall();
     }
 

@@ -29,11 +29,11 @@ class AreaObjectCharacterView
         UnityEngine.Transform.set_parent(/* … */);
         if (x0 == 0) goto B14;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B8:
-        if (x23 == 0) goto B14;
+    B17:
+        if (x0 == 0) goto B14;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B14;
         _ = UnityEngine.GameObject.transform;
@@ -83,17 +83,21 @@ class AreaObjectCharacterView
     public void DisableColliders()
     {
         // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         _ = UnityEngine.Component.transform;
         if (w8 == 0) goto B5;
+
+    B3:
         if (x20 != 0) goto B9;
         goto B6;
+
+    B12:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B3;
 
     B5:
         UnresolvedCall();

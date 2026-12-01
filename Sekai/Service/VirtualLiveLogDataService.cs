@@ -30,7 +30,7 @@ class VirtualLiveLogDataService
 
     public UniTask SendLog(PostUserVirtualLiveWaitingRoomLogAPI.Setting setting)
     {
-        // Async MoveNext: 1456 bytes, 77 blocks, 31 conditional branches.
+        // Async MoveNext: 1400 bytes, 74 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -38,11 +38,11 @@ class VirtualLiveLogDataService
         // Async call: Sekai.PostUserVirtualLiveWaitingRoomLogAPI..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1488 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1432 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

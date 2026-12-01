@@ -40,10 +40,10 @@ class CostumeShopCell
         if (x0 == 0) goto B18;
         if (x9 == 0) goto B18;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B13;
+        if (ArmCondition.NE) goto B19;
         return Result();
 
-    B13:
+    B19:
         CostumeShopCell.ViewData.IsAlreadyMade(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
         return Result();
@@ -180,21 +180,35 @@ class CostumeShopCell
 
     private void SetupLabelBuyMode()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B39:
         CostumeShopCell.GetCostumeStatus(/* … */);
-        // cmp w0, #3
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x10);
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B45;
+        if (w8 == 0) goto B51;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B49;
+        if (x0 == 0) goto B38;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B38;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B38;
+        goto B30;
+
+    B45:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B52;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B49;
         if (x0 == 0) goto B38;
         goto B23;
 
-    B6:
+    B49:
         if (x0 == 0) goto B38;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B38;
@@ -222,12 +236,8 @@ class CostumeShopCell
     B16:
         CP.LogUtility.LogError(/* … */);
         goto B31;
-        if (x0 == 0) goto B38;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B38;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B38;
-        goto B30;
+
+    B51:
         if (x0 == 0) goto B38;
 
     B23:
@@ -236,6 +246,8 @@ class CostumeShopCell
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B29;
         goto B38;
+
+    B52:
         if (x0 == 0) goto B38;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B38;
@@ -298,10 +310,10 @@ class CostumeShopCell
 
     private bool get_IsLock()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -322,37 +334,37 @@ class CostumeShopCell
 
     private void set_IsLock(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsNew(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsSelected(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsSoldOut(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

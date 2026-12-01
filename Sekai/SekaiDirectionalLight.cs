@@ -15,10 +15,10 @@ class SekaiDirectionalLight
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B27;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B3:
+    B31:
         UnityEngine.Gizmos.DrawCube(/* … */);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B27;

@@ -54,10 +54,10 @@ class ScreenLayerMemberTopBase
     B2:
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B5:
+    B19:
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -66,14 +66,14 @@ class ScreenLayerMemberTopBase
         if (x0 == 0) goto B16;
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B16;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B21;
 
     B11:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B14;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B21:
         UnresolvedCall();
         goto B15;
 
@@ -106,26 +106,26 @@ class ScreenLayerMemberTopBase
     B6:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B17;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B9:
+    B19:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B17;
-        if (x9 == 0) goto B14;
+        if (x9 == 0) goto B21;
 
     B12:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B21:
         UnresolvedCall();
-        goto B16;
+        goto B22;
 
     B15:
 
-    B16:
+    B22:
         TailJumpIndirect(x3);
 
     B17:

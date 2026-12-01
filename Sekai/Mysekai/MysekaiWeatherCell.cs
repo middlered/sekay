@@ -10,10 +10,10 @@ class MysekaiWeatherCell
 
     public void SetCover(bool isCover)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -52,12 +52,12 @@ class MysekaiWeatherCell
         if (x8 == 0) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B30;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B10:
+    B34:
         AssetBundleNames.GetMysekaiPhenomenaThumbnail(/* … */);
-        if (x21 == 0) goto B30;
+        if (x20 == 0) goto B30;
         AssetManager.LoadAssetBundle(/* … */);
         if (x0 == 0) goto B16;
         if (x8 == 0) goto B30;
@@ -82,16 +82,13 @@ class MysekaiWeatherCell
         if (w8 == 0) goto B28;
 
     B21:
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
 
     B22:
         UnresolvedCall();
 
-    B23:
-        if (w8 != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
+    B36:
+        if (w8 == 0) goto B38;
         TailCall(CP.LogUtility.LogError);
 
     B26:
@@ -105,7 +102,11 @@ class MysekaiWeatherCell
     B28:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B22;
-        goto B23;
+        goto B36;
+
+    B38:
+        UnresolvedCall();
+        TailCall(CP.LogUtility.LogError);
 
     B30:
         UnresolvedCall();

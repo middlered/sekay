@@ -57,10 +57,10 @@ class MysekaiAreadDriftageView
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.ParticleSystem.Stop x1
         // Generated implementations: 2, 1076 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -183,18 +183,22 @@ class MysekaiAreadDriftageView
 
     public override void Setup(MysekaiUniqueID uid, bool isRareFixture, Action<ICollisionObject> onPlayerCollisionEnterFunction, Action<ICollisionObject> onPlayerCollisionExitFunction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         Mysekai.HarvestBaseView.Setup(/* … */);
         if (w8 == 0) goto B6;
+
+    B3:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
     B4:
         if (x0 == 0) goto B8;
         TailCall(UnityEngine.ParticleSystem.Play);
+
+    B11:
+        UnresolvedCall();
+        Mysekai.HarvestBaseView.Setup(/* … */);
+        if (w8 != 0) goto B3;
 
     B6:
         UnresolvedCall();

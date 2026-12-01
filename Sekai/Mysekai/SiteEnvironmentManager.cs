@@ -5,23 +5,23 @@ class SiteEnvironmentManager
 {
     public SiteEnvironmentManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiSingletonMonoBehaviour<object>..ctor);
     }
 
     public UniTask CreateEnvironmentAsync(MysekaiSiteView siteView, string siteName, int phenomenaId)
     {
-        // Async MoveNext: 1228 bytes, 77 blocks, 35 conditional branches.
+        // Async MoveNext: 1192 bytes, 74 blocks, 32 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewManager.CreateEnvironmentAsync x1
-        // Generated implementations: 2, 1240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1204 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33,7 +33,7 @@ class SiteEnvironmentManager
 
     public UniTask CrossFade(EnvironmentCrossFieldParam environmentCrossFieldParam)
     {
-        // Async MoveNext: 2128 bytes, 134 blocks, 55 conditional branches.
+        // Async MoveNext: 2108 bytes, 131 blocks, 52 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -45,11 +45,11 @@ class SiteEnvironmentManager
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
-        // Generated implementations: 3, 2180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2156 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -59,20 +59,19 @@ class SiteEnvironmentManager
 
     public void ResetSiteExtension()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
-        if (w8 != 0) goto B5;
+    B21:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B5:
+    B22:
         if (x19 == 0) goto B19;
-        UnresolvedCall();
         Mysekai.SiteEnvironmentViewManager.SetSiteExtension(/* … */);
         return;
 
@@ -81,19 +80,17 @@ class SiteEnvironmentManager
         if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B9:
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B26;
 
-    B10:
+    B24:
         if ((w8 & (1UL << 0)) != 0) goto B12;
-
-    B11:
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B14:
+    B25:
         TailCall(CP.LogUtility.LogError);
 
     B15:
@@ -102,12 +99,11 @@ class SiteEnvironmentManager
 
     B16:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B24;
 
-    B17:
+    B26:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B24;
 
     B19:
         UnresolvedCall();
@@ -115,13 +111,13 @@ class SiteEnvironmentManager
 
     public void SetSiteExtension(EnvironmentSiteExtensionData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B18:
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         if (x0 == 0) goto B17;
         Mysekai.SiteEnvironmentViewManager.SetSiteExtension(/* … */);
         return;
@@ -131,19 +127,17 @@ class SiteEnvironmentManager
         if ((w8 & (1UL << 0)) == 0) goto B14;
 
     B7:
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B21;
 
-    B8:
+    B19:
         if ((w8 & (1UL << 0)) != 0) goto B10;
-
-    B9:
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B12:
+    B20:
         TailCall(CP.LogUtility.LogError);
 
     B13:
@@ -152,12 +146,11 @@ class SiteEnvironmentManager
 
     B14:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B19;
 
-    B15:
+    B21:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B19;
 
     B17:
         UnresolvedCall();

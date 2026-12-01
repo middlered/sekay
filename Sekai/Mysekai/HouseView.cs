@@ -5,10 +5,10 @@ class HouseView
 {
     static HouseView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         return Result();
     }
 
@@ -128,11 +128,11 @@ class HouseView
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B8;
 
-    B3:
-        if (w8 != 0) goto B5;
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B5:
+    B19:
         goto B16;
 
     B6:
@@ -142,7 +142,7 @@ class HouseView
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B18;
 
     B8:
         if (x0 == 0) goto B17;
@@ -268,18 +268,18 @@ class HouseView
 
     public UniTask PlayAnimationAsync(string stateName, CancellationToken ct)
     {
-        // Async MoveNext: 1740 bytes, 107 blocks, 42 conditional branches.
+        // Async MoveNext: 1700 bytes, 104 blocks, 39 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Animator.GetCurrentAnimatorStateInfo x1
         // Async call: UnityEngine.Animator.Play x1
         // Async call: UnityEngine.AnimatorStateInfo.get_length x2
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1752 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1712 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -322,10 +322,10 @@ class HouseView
         // Async call: UnityEngine.Animator.Update x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Generated implementations: 2, 760 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -354,10 +354,10 @@ class HouseView
 
     public void SetAnimationTrigger(string trigger)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Animator.SetTrigger);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -423,10 +423,10 @@ class HouseView
 
     B13:
         Mysekai.MysekaiGraphicsConfigLoader.LoadFromResource(/* … */);
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B15:
+    B30:
         UnresolvedCall();
         if (x0 == 0) goto B29;
 
@@ -444,13 +444,13 @@ class HouseView
         if (x0 == 0) goto B29;
         _ = UnityEngine.Transform.worldToLocalMatrix;
         UnityEngine.Matrix4x4.op_Multiply(/* … */);
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B23:
+    B33:
         Mysekai.HouseView.CalculateDistance(/* … */);
         if (x8 == 0) goto B29;
-        // fcmp s0, s2
+        // fcmp s2, s3
         // fcmp s0, #0.0
         _ = Mysekai.HouseView.Materials;
         if (x0 == 0) goto B29;
@@ -477,13 +477,13 @@ class HouseView
     public Material[] get_Materials()
     {
         // Generated implementations: 2, 132 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (x0 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if (x8 == 0) goto B23;
 
-    B2:
+    B21:
         return Result();
 
-    B3:
+    B22:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -493,9 +493,9 @@ class HouseView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B2;
+        if (x8 != 0) goto B21;
 
-    B4:
+    B23:
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B7;
         if (x21 != 0) goto B11;
@@ -517,12 +517,12 @@ class HouseView
     B11:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B14;
-        if (x21 != 0) goto B18;
+        if (x21 != 0) goto B24;
         goto B15;
 
     B14:
         UnresolvedCall();
-        if (x21 != 0) goto B18;
+        if (x21 != 0) goto B24;
 
     B15:
         if (w9 != 0) goto B17;
@@ -533,7 +533,7 @@ class HouseView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B18:
+    B24:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();

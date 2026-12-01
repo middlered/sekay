@@ -56,11 +56,11 @@ class ScreenLayerAdRewardList
     {
         if (x0 == 0) goto B5;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B3:
-        if (x20 == 0) goto B5;
+    B9:
+        if (x0 == 0) goto B5;
         UnityEngine.Transform.set_position(/* … */);
         return;
 
@@ -90,27 +90,28 @@ class ScreenLayerAdRewardList
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         ScreenLayerAreaShopBase.OnInitComponent(/* … */);
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (x0 == 0) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -123,7 +124,7 @@ class ScreenLayerAdRewardList
         UIPartsAdRewardListCell.RefleshDisplay(/* … */);
         goto B5;
 
-    B13:
+    B25:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B14:
@@ -182,12 +183,12 @@ class ScreenLayerAdRewardList
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -224,19 +225,19 @@ class ScreenLayerAdRewardList
 
     B22:
         UnresolvedCall();
-        goto B24;
-        goto B24;
+        goto B29;
+        goto B29;
 
-    B24:
+    B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();
 
-    B27:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -244,7 +245,7 @@ class ScreenLayerAdRewardList
 
     public void Setup(string[] adRewardPlayTypes, Action onRefleshListCallback)
     {
-        // Async MoveNext: 1748 bytes, 105 blocks, 43 conditional branches.
+        // Async MoveNext: 1632 bytes, 102 blocks, 40 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.UIPartsAdRewardListCell.Setup x1
@@ -252,11 +253,11 @@ class ScreenLayerAdRewardList
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 1760 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1644 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

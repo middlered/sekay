@@ -25,20 +25,18 @@ class BeginnerMissionCell
         if (x20 == 0) goto B21;
         if (x23 == 0) goto B21;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B20;
-        goto B9;
+        if (ArmCondition.LT) goto B31;
+        goto B26;
 
-    B6:
-        _ = MissionCellBase.RewardThumbnailRoot;
-        Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
-        if (x0 == 0) goto B21;
-        UIPartsThumbnail.Stretch(/* … */);
+    B24:
+
+    B25:
 
     B8:
         // cmp w24, w8
-        if (ArmCondition.GE) goto B20;
+        if (ArmCondition.GE) goto B31;
 
-    B9:
+    B26:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x21 == 0) goto B21;
         if (x0 == 0) goto B21;
@@ -48,9 +46,9 @@ class BeginnerMissionCell
         if (w0 == 0) goto B8;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B6;
-        if (x27 == 0) goto B21;
+        if (x25 == 0) goto B21;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B25;
 
     B17:
         UnresolvedCall();
@@ -59,11 +57,18 @@ class BeginnerMissionCell
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
         if (x0 == 0) goto B21;
         UIPartsThumbnail.Stretch(/* … */);
-        // cmp x25, x8
+        // cmp x26, x8
         if (ArmCondition.LT) goto B17;
+        goto B24;
+
+    B6:
+        _ = MissionCellBase.RewardThumbnailRoot;
+        Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
+        if (x0 == 0) goto B21;
+        UIPartsThumbnail.Stretch(/* … */);
         goto B8;
 
-    B20:
+    B31:
         return;
 
     B21:
@@ -145,22 +150,22 @@ class BeginnerMissionCell
         UnresolvedCall();
         if (x0 == 0) goto B35;
 
-    B28:
-        if (x9 == 0) goto B32;
+    B63:
+        if (x9 == 0) goto B64;
 
     B30:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B33;
         if (ArmCondition.NE) goto B30;
 
-    B32:
+    B64:
         UnresolvedCall();
-        goto B34;
+        goto B65;
 
     B33:
 
-    B34:
-        CallIndirect(x8);
+    B65:
+        CallIndirect(x9);
 
     B35:
         if (x22 != 0) goto B53;
@@ -217,22 +222,22 @@ class BeginnerMissionCell
 
     B53:
         UnresolvedCall();
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
 
-    B58:
+    B66:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B62;
+        if (ArmCondition.NE) goto B68;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B28;
+        if (x0 != 0) goto B63;
         goto B35;
 
-    B62:
+    B68:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

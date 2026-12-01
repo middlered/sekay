@@ -17,15 +17,15 @@ class SiteEditView
 
     private void LayoutEditAction(EditActionType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.LayoutEditEventData>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B4:
@@ -103,15 +103,15 @@ class SiteEditView
 
     private void OnPushRotateCameraButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.Event.OnPushCameraRotationButtonEventData>(/* … */);
-        if (x19 == 0) goto B4;
+        if (x20 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B4:
@@ -138,17 +138,17 @@ class SiteEditView
 
     public void SetEnableChangeLookButton(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(Action onRemoveFixtureAll, Action onMoveToPreset, Action onPushLayoutSave)
     {
         // Generated implementations: 1, 8 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -159,7 +159,7 @@ class SiteEditView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -189,18 +189,16 @@ class SiteEditView
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         if (x0 == 0) goto B10;
         UI.CustomButton.SetActive(/* … */);
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
 
-    B5:
+    B16:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B10;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B10;
         TailCall(UnityEngine.Behaviour.set_enabled);
-
-    B8:
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
 
     B9:
         return;

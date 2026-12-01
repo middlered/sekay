@@ -3,7 +3,7 @@ namespace Sekai.Timeline.Common;
 
 class ControlGroupProcessorImpl
 {
-    double Sekai_Timeline_Common_ControlGroupProcessorImpl__GetLoopedTime___Il2CppFullySharedGenericType_ (Sekai_Timeline_Common_IControlGroupSingleLayerSequence_TValue__o* sequence, double timeFromClipStart, const MethodInfo_1C523B0* method) // Native signature
+    double Sekai_Timeline_Common_ControlGroupProcessorImpl__GetLoopedTime___Il2CppFullySharedGenericType_ (Sekai_Timeline_Common_IControlGroupSingleLayerSequence_TValue__o* sequence, double timeFromClipStart, const MethodInfo_4357784* method) // Native signature
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -31,7 +31,7 @@ class ControlGroupProcessorImpl
         UnresolvedCall();
     }
 
-    double Sekai_Timeline_Common_ControlGroupProcessorImpl__GetLoopedTime___Il2CppFullySharedGenericType_ (System_Collections_Generic_IReadOnlyList_IControlGroupSingleLayerSequence_TValue___o* sequences, double timeFromClipStart, const MethodInfo_1C52468* method) // Native signature
+    double Sekai_Timeline_Common_ControlGroupProcessorImpl__GetLoopedTime___Il2CppFullySharedGenericType_ (System_Collections_Generic_IReadOnlyList_IControlGroupSingleLayerSequence_TValue___o* sequences, double timeFromClipStart, const MethodInfo_435783C* method) // Native signature
     {
         if (x8 == 0) goto B6;
         if ((w8 & (1UL << 0)) == 0) goto B7;
@@ -63,11 +63,11 @@ class ControlGroupProcessorImpl
         if (x21 != 0) goto B20;
 
     B10:
-        if ((w8 & (1UL << 0)) == 0) goto B41;
-        if (w8 == 0) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B40;
+        if (w8 == 0) goto B41;
 
     B12:
-        if ((w9 & (1UL << 0)) == 0) goto B43;
+        if ((w9 & (1UL << 0)) == 0) goto B42;
 
     B13:
         if ((w8 & (1UL << 0)) != 0) goto B15;
@@ -90,91 +90,91 @@ class ControlGroupProcessorImpl
 
     B20:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B27;
-        if (w8 == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+        if (w8 == 0) goto B27;
 
     B22:
-        if ((w9 & (1UL << 0)) == 0) goto B29;
+        if ((w9 & (1UL << 0)) == 0) goto B28;
 
     B23:
-        if (x21 == 0) goto B30;
+        if (x21 == 0) goto B29;
 
     B24:
-        if (x8 != 0) goto B26;
+        if (x8 == 0) goto B39;
 
     B25:
-        UnresolvedCall();
-
-    B26:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Sum(/* … */);
         TailCall(Unresolved);
 
-    B27:
+    B26:
         UnresolvedCall();
         if (w8 != 0) goto B22;
 
-    B28:
+    B27:
         UnresolvedCall();
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
-    B29:
+    B28:
         UnresolvedCall();
         if (x21 != 0) goto B24;
 
-    B30:
-        if ((w8 & (1UL << 0)) == 0) goto B45;
-        if (w8 == 0) goto B46;
+    B29:
+        if ((w8 & (1UL << 0)) == 0) goto B44;
+        if (w8 == 0) goto B45;
+
+    B31:
+        if ((w9 & (1UL << 0)) == 0) goto B46;
 
     B32:
-        if ((w9 & (1UL << 0)) == 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
 
     B33:
-        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
 
     B34:
         UnresolvedCall();
-
-    B35:
-        UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B37:
-        if ((w8 & (1UL << 0)) != 0) goto B39;
+    B36:
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
+
+    B38:
+        UnresolvedCall();
+        if (x8 != 0) goto B25;
 
     B39:
         UnresolvedCall();
-        if (x8 != 0) goto B26;
         goto B25;
 
-    B41:
+    B40:
         UnresolvedCall();
         if (w8 != 0) goto B12;
 
-    B42:
+    B41:
         UnresolvedCall();
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
-    B43:
+    B42:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
+    B44:
+        UnresolvedCall();
+        if (w8 != 0) goto B31;
+
     B45:
         UnresolvedCall();
-        if (w8 != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
 
     B46:
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B33;
-
-    B47:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B34;
-        goto B35;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        goto B34;
     }
 
     public static void GetProcessResult<TValue>(IControlGroupProcessor<TValue> processor, double loopedTime, int groupCount, List<int> rangeIndexes, List<TValue> clipResult)
@@ -268,24 +268,24 @@ class ControlGroupProcessorImpl
     B10:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B23;
         goto B19;
 
     B12:
         CallIndirect(x8);
         if (x0 == 0) goto B19;
 
-    B13:
-        if (x9 == 0) goto B17;
+    B23:
+        if (x9 == 0) goto B24;
 
     B15:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B20;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B24:
         UnresolvedCall();
-        goto B21;
+        goto B25;
 
     B18:
         UnresolvedCall();
@@ -298,7 +298,7 @@ class ControlGroupProcessorImpl
 
     B20:
 
-    B21:
+    B25:
         TailJumpIndirect(x4);
 
     B22:
@@ -371,30 +371,30 @@ class ControlGroupProcessorImpl
     B24:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B27;
+        if (x0 != 0) goto B39;
         goto B38;
 
     B26:
         CallIndirect(x8);
         if (x0 == 0) goto B38;
 
-    B27:
-        if (x9 == 0) goto B31;
+    B39:
+        if (x9 == 0) goto B40;
 
     B29:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B33;
+        if (ArmCondition.EQ) goto B41;
         if (ArmCondition.NE) goto B29;
 
-    B31:
+    B40:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // fcmp s0, #0.0
         if (ArmCondition.LS) goto B11;
         goto B34;
 
-    B33:
-        CallIndirect(x8);
+    B41:
+        CallIndirect(x9);
         // fcmp s0, #0.0
         if (ArmCondition.LS) goto B11;
 
@@ -427,20 +427,15 @@ class ControlGroupProcessorImpl
         UnresolvedCall();
 
     B7:
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B29;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B30;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B29:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B14;
-        goto B27;
-
-    B13:
         CallIndirect(x8);
         if (x0 == 0) goto B27;
 
@@ -458,15 +453,20 @@ class ControlGroupProcessorImpl
 
     B20:
         UnresolvedCall();
-        goto B22;
+        goto B31;
+
+    B30:
+        CallIndirect(x8);
+        if (x0 != 0) goto B14;
+
+    B27:
+        return;
 
     B21:
 
-    B22:
+    B31:
         CallIndirect(x8);
         UnresolvedCall();
-        // fcmp d0, #0.0
-        if (ArmCondition.MI) goto B27;
         if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
@@ -476,9 +476,6 @@ class ControlGroupProcessorImpl
         UnresolvedCall();
         Timeline.Common.ControlGroupProcessorImpl.GetRangeIndexes<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Sekai.Timeline.Common.ControlGroupProcessorImpl.GetProcessResult<__Il2CppFullySharedGenericType>);
-
-    B27:
-        return;
 
     B28:
         UnresolvedCall();

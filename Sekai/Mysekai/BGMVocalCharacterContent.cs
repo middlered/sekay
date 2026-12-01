@@ -114,12 +114,12 @@ class BGMVocalCharacterContent
     B18:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -195,12 +195,12 @@ class BGMVocalCharacterContent
         UnresolvedCall();
 
     B2:
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B6;
         goto B7;
 
-    B5:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B7;
 
     B6:
@@ -218,18 +218,18 @@ class BGMVocalCharacterContent
         if ((w0 & (1UL << 0)) != 0) goto B14;
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
     B14:
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -241,7 +241,7 @@ class BGMVocalCharacterContent
         if (x0 == 0) goto B26;
         goto B25;
 
-    B21:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -276,12 +276,12 @@ class BGMVocalCharacterContent
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -290,12 +290,12 @@ class BGMVocalCharacterContent
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -372,11 +372,10 @@ class BGMVocalCharacterContent
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B10;
 
     B3:
         if (x8 == 0) goto B8;
-        // cmp w8, #0
         return Result();
 
     B5:
@@ -388,7 +387,7 @@ class BGMVocalCharacterContent
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B3;
 
-    B7:
+    B10:
         return Result();
 
     B8:
@@ -397,7 +396,7 @@ class BGMVocalCharacterContent
 
     public int[] GetUnCheckedIds()
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -454,12 +453,13 @@ class BGMVocalCharacterContent
 
     private UnitType GetUnitType(int characterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w20 == 0) goto B6;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B9;
         MasterDataManager.GetMasterGameCharacterUnit(/* … */);
         if (x0 == 0) goto B9;
@@ -533,7 +533,7 @@ class BGMVocalCharacterContent
 
     private bool IsAllCheck()
     {
-        // Generated implementations: 2, 448 bytes total.
+        // Generated implementations: 2, 440 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if ((w8 & (1UL << 0)) == 0) goto B6;
 
@@ -565,7 +565,8 @@ class BGMVocalCharacterContent
 
     B8:
         if (x8 == 0) goto B26;
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
 
     B10:
         if (w8 == 0) goto B13;
@@ -632,7 +633,7 @@ class BGMVocalCharacterContent
 
     public void SetCheckValueByToggleEnabled()
     {
-        // Generated implementations: 1, 216 bytes total.
+        // Generated implementations: 1, 212 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -651,12 +652,12 @@ class BGMVocalCharacterContent
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -665,12 +666,12 @@ class BGMVocalCharacterContent
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -706,7 +707,7 @@ class BGMVocalCharacterContent
 
     B24:
         if (x8 == 0) goto B36;
-        if (w8 == 0) goto B35;
+        if ((w8 & (1UL << 0)) == 0) goto B35;
 
     B26:
         if (w8 == 0) goto B29;
@@ -742,20 +743,20 @@ class BGMVocalCharacterContent
 
     B37:
         UnresolvedCall();
-        goto B40;
-        goto B40;
-        goto B40;
+        goto B47;
+        goto B47;
+        goto B47;
 
-    B40:
+    B47:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B50;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
 
-    B43:
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -792,7 +793,7 @@ class BGMVocalCharacterContent
 
     public void Setup(int[] enableCharacterIds, int[] fixedCharacterIds, bool isOtherChecked = true)
     {
-        // Generated implementations: 5, 700 bytes total.
+        // Generated implementations: 5, 696 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -813,7 +814,7 @@ class BGMVocalCharacterContent
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B46;
+        if (x20 == 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -822,53 +823,55 @@ class BGMVocalCharacterContent
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B46;
+        if (x8 == 0) goto B53;
 
     B5:
         // cmp x22, x8
         if (ArmCondition.GE) goto B27;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x24 == 0) goto B46;
+        if (x24 == 0) goto B53;
         UnresolvedCall();
         CharacterUtility.FilterTypeToUnitType(/* … */);
-        if (x8 == 0) goto B46;
+        if (x8 == 0) goto B53;
         // cmp x22, x9
-        if (ArmCondition.HS) goto B47;
-        if (x0 == 0) goto B46;
+        if (ArmCondition.HS) goto B46;
+        if (x0 == 0) goto B53;
         UIPartsCheckBox.set_OnPointerClickAction(/* … */);
-        if (x8 == 0) goto B46;
+        if (x8 == 0) goto B53;
         // cmp x22, x9
-        if (ArmCondition.HS) goto B47;
-        if (x0 == 0) goto B46;
+        if (ArmCondition.HS) goto B46;
+        if (x0 == 0) goto B53;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B46;
+        if (x8 == 0) goto B53;
         // cmp x22, x9
-        if (ArmCondition.HS) goto B47;
-        if (x27 == 0) goto B46;
-        if (x28 != 0) goto B18;
+        if (ArmCondition.HS) goto B46;
+        if (x26 == 0) goto B53;
+        if (x27 != 0) goto B51;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B18:
+    B51:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (x25 == 0) goto B46;
+        if (x25 == 0) goto B53;
         UIPartsCheckBox.set_Check(/* … */);
-        if (x8 == 0) goto B46;
+        if (x8 == 0) goto B53;
         // cmp x22, x9
-        if (ArmCondition.HS) goto B47;
-        if (x0 == 0) goto B46;
+        if (ArmCondition.HS) goto B46;
+        if (x0 == 0) goto B53;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (x8 == 0) goto B46;
+        if (x8 == 0) goto B53;
         // cmp x10, x9
-        if (ArmCondition.HS) goto B47;
+        if (ArmCondition.HS) goto B46;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B46;
+        if (x25 == 0) goto B53;
         UIPartsCheckBox.set_OnPointerClickAction(/* … */);
         if (x8 != 0) goto B5;
-        goto B46;
+
+    B53:
+        UnresolvedCall();
 
     B27:
         UnresolvedCall();
@@ -891,16 +894,16 @@ class BGMVocalCharacterContent
         if (w0 == 0) goto B35;
 
     B33:
-        if (x0 == 0) goto B46;
+        if (x0 == 0) goto B53;
         UIPartsCheckBox.set_Check(/* … */);
 
     B35:
         Mysekai.BGMVocalCharacterContent.IsAllCheck(/* … */);
-        if (x21 == 0) goto B46;
+        if (x21 == 0) goto B53;
         UIPartsCheckBox.set_Check(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B46;
+        if (x21 == 0) goto B53;
         UIPartsCheckBox.set_OnPointerClickAction(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B41;
         if (w8 == 0) goto B42;
@@ -922,7 +925,7 @@ class BGMVocalCharacterContent
     B43:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B46;
+        if (x19 == 0) goto B53;
         UIPartsCheckBox.set_OnPointerClickAction(/* … */);
 
     B45:
@@ -930,14 +933,11 @@ class BGMVocalCharacterContent
 
     B46:
         UnresolvedCall();
-
-    B47:
-        UnresolvedCall();
     }
 
     private void SetupCharacterCheckBox(int[] enableCharacterIds)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -960,7 +960,7 @@ class BGMVocalCharacterContent
         if (x0 == 0) goto B27;
         // cmp w8, #1
         if (ArmCondition.LT) goto B4;
-        goto B12;
+        goto B30;
 
     B10:
         UIPartsCharacterIconAndCheckBox.set_Check(/* … */);
@@ -972,7 +972,7 @@ class BGMVocalCharacterContent
         // cmp w22, w8
         if (ArmCondition.GE) goto B4;
 
-    B12:
+    B30:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x25 == 0) goto B27;
@@ -982,19 +982,19 @@ class BGMVocalCharacterContent
         if (x0 == 0) goto B27;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UIPartsCharacterIconAndCheckBox.ApplySerializeFieldSetting(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B32:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B19;
-        goto B20;
+        if ((w0 & (1UL << 0)) == 0) goto B33;
+        goto B34;
 
-    B19:
+    B33:
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
 
-    B20:
+    B34:
         UIPartsCharacterIconAndCheckBox.SetEnableCheckBox(/* … */);
         if (x19 == 0) goto B27;
         // cmp w8, #1
@@ -1017,7 +1017,7 @@ class BGMVocalCharacterContent
 
     public void UpdateByFilterUnit(CardList.FilterUnit filterUnit)
     {
-        // Generated implementations: 2, 448 bytes total.
+        // Generated implementations: 2, 440 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1039,18 +1039,18 @@ class BGMVocalCharacterContent
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B113;
+        if (x0 == 0) goto B162;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B79;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B150;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B150:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1059,12 +1059,12 @@ class BGMVocalCharacterContent
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B151;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B151:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -1073,12 +1073,12 @@ class BGMVocalCharacterContent
     B15:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B152;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B152:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -1092,46 +1092,46 @@ class BGMVocalCharacterContent
         if (ArmCondition.EQ) goto B28;
         // cmp w23, #6
         if (ArmCondition.EQ) goto B28;
-        if (x22 == 0) goto B99;
+        if (x22 == 0) goto B106;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B100;
-        _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B101;
+        _ = UnityEngine.Transform.parent;
+        if (x0 == 0) goto B99;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B102;
+        if (x0 == 0) goto B100;
         UnityEngine.GameObject.SetActive(/* … */);
         goto B4;
 
     B28:
-        if (x22 == 0) goto B103;
+        if (x22 == 0) goto B104;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B104;
-        _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B105;
+        _ = UnityEngine.Transform.parent;
+        if (x0 == 0) goto B102;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B106;
+        if (x0 == 0) goto B103;
         _ = UnityEngine.GameObject.activeSelf;
         if ((w0 & (1UL << 0)) != 0) goto B4;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B107;
-        _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B108;
-        _ = UnityEngine.Component.gameObject;
+        _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B109;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B161;
         UnityEngine.GameObject.SetActive(/* … */);
         CharacterUtility.FilterTypeToUnitType(/* … */);
-        if (x0 == 0) goto B110;
+        if (x0 == 0) goto B107;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B38:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B66;
-        if ((w9 & (1UL << 0)) != 0) goto B42;
+        if ((w9 & (1UL << 0)) != 0) goto B153;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B43;
         goto B44;
 
-    B42:
+    B153:
         if ((w9 & (1UL << 0)) != 0) goto B44;
 
     B43:
@@ -1140,12 +1140,12 @@ class BGMVocalCharacterContent
     B44:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B47;
+        if ((w9 & (1UL << 0)) != 0) goto B154;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B48;
         goto B49;
 
-    B47:
+    B154:
         if ((w9 & (1UL << 0)) != 0) goto B49;
 
     B48:
@@ -1176,12 +1176,12 @@ class BGMVocalCharacterContent
         if (ArmCondition.NE) goto B38;
 
     B59:
-        if ((w9 & (1UL << 0)) != 0) goto B62;
+        if ((w9 & (1UL << 0)) != 0) goto B155;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B63;
         goto B64;
 
-    B62:
+    B155:
         if ((w9 & (1UL << 0)) != 0) goto B64;
 
     B63:
@@ -1198,7 +1198,7 @@ class BGMVocalCharacterContent
 
     B67:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x23 != 0) goto B111;
+        if (x23 != 0) goto B160;
         UIPartsCheckBox.set_Check(/* … */);
         goto B4;
 
@@ -1209,16 +1209,16 @@ class BGMVocalCharacterContent
     B70:
         UnresolvedCall();
         goto B112;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
+        goto B156;
+        goto B156;
+        goto B156;
+        goto B156;
+        goto B156;
+        goto B156;
 
-    B77:
-        // cmp w23, #1
-        if (ArmCondition.NE) goto B114;
+    B156:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B157;
         UnresolvedCall();
         UnresolvedCall();
         goto B67;
@@ -1271,11 +1271,19 @@ class BGMVocalCharacterContent
 
     B96:
         System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B113;
+        if (x20 == 0) goto B162;
         UIPartsCheckBox.set_Check(/* … */);
 
     B98:
         return;
+
+    B157:
+
+    B158:
+        UnresolvedCall();
+
+    B159:
+        goto B164;
 
     B99:
         UnresolvedCall();
@@ -1313,6 +1321,10 @@ class BGMVocalCharacterContent
         UnresolvedCall();
         goto B112;
 
+    B160:
+        UnresolvedCall();
+        goto B112;
+
     B108:
         UnresolvedCall();
         goto B112;
@@ -1321,58 +1333,49 @@ class BGMVocalCharacterContent
         UnresolvedCall();
         goto B112;
 
-    B110:
-        UnresolvedCall();
-        goto B112;
-
-    B111:
+    B161:
         UnresolvedCall();
 
     B112:
 
-    B113:
+    B162:
         UnresolvedCall();
-
-    B114:
-        UnresolvedCall();
-        goto B146;
+        goto B158;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
         goto B121;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
+        goto B164;
 
     B121:
-        goto B146;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
-        goto B145;
+        goto B159;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
+        goto B164;
 
-    B145:
-
-    B146:
-        // cmp w23, #1
+    B164:
+        // cmp w1, #1
         if (ArmCondition.NE) goto B149;
         UnresolvedCall();
         UnresolvedCall();

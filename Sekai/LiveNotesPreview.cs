@@ -60,8 +60,8 @@ class LiveNotesPreview
         if (ArmCondition.EQ) goto B2;
 
     B4:
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B6:
         if (w8 == 0) goto B10;
@@ -69,9 +69,9 @@ class LiveNotesPreview
     B7:
         return;
 
-    B8:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
 
     B9:
         UnresolvedCall();
@@ -171,8 +171,8 @@ class LiveNotesPreview
         if (ArmCondition.EQ) goto B3;
 
     B7:
-        if (w8 == 0) goto B12;
-        if (w8 == 0) goto B13;
+        if (w8 == 0) goto B37;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
     B9:
         if (w8 == 0) goto B14;
@@ -182,9 +182,9 @@ class LiveNotesPreview
         if (ArmCondition.GE) goto B15;
         goto B29;
 
-    B12:
+    B37:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
 
     B13:
         UnresolvedCall();
@@ -218,7 +218,7 @@ class LiveNotesPreview
         _ = UnityEngine.Transform.localPosition;
         if (x0 == 0) goto B35;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
     B27:

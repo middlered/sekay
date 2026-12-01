@@ -129,20 +129,20 @@ class ReorderableList
 
     B40:
         UnresolvedCall();
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
 
-    B44:
+    B49:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B48;
+        if (ArmCondition.NE) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B27;
         goto B34;
 
-    B48:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -156,19 +156,19 @@ class ReorderableList
     public void BeginOrder(ReorderableElement element, PointerEventData eventData)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
 
-    B2:
-        if (w8 != 0) goto B8;
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         goto B6;
 
     B4:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
-    B5:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B6:
         if (x0 == 0) goto B12;
@@ -239,7 +239,7 @@ class ReorderableList
         if (ArmCondition.MI) goto B14;
         goto B9;
 
-    B8:
+    B16:
         UnityEngine.Object.Destroy(/* … */);
         // cmp w20, #0
         if (ArmCondition.LE) goto B14;
@@ -250,9 +250,9 @@ class ReorderableList
         UnityEngine.Transform.GetChild(/* … */);
         if (x0 == 0) goto B15;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
-        goto B8;
+        goto B16;
 
     B14:
         return;
@@ -331,18 +331,14 @@ class ReorderableList
     private IEnumerator DelayCallFunction(Action callback)
     {
         // Generated implementations: 6, 340 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<UI.ReorderableList.<DelayCallFunction>d__63>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     private void DestroyEmptySpace(ReorderableElement element)
@@ -363,10 +359,10 @@ class ReorderableList
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B11;
         UnityEngine.Transform.SetSiblingIndex(/* … */);
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B14;
         TailCall(UnityEngine.Object.Destroy);
 
-    B10:
+    B14:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -377,14 +373,14 @@ class ReorderableList
     public void EndOrder(ReorderableElement element, PointerEventData eventData)
     {
         // Generated implementations: 1, 144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B18:
         UnresolvedCall();
-        CallConstructor<UI.ReorderableList.<>c__DisplayClass55_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
@@ -393,12 +389,12 @@ class ReorderableList
         UnresolvedCall();
 
     B5:
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B19;
         if (x0 == 0) goto B14;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.Invoke(/* … */);
 
-    B8:
-        if (w8 != 0) goto B10;
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -406,13 +402,12 @@ class ReorderableList
         UI.ReorderableList.DestroyEmptySpace(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B16:
+    B20:
         UnresolvedCall();
-        CallConstructor<UI.ReorderableList.<DelayCallFunction>d__63>(/* … */);
-        if (x20 == 0) goto B14;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         return;
@@ -435,27 +430,28 @@ class ReorderableList
 
     private void LateUpdate()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B178;
+        if (w9 == 0) goto B179;
 
-    B2:
+    B177:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B174;
 
-    B4:
+    B178:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B177;
 
-    B5:
+    B179:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B174;
 
     B6:
         if (x0 == 0) goto B175;
-        if (w8 == 0) goto B174;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B174;
         _ = UI.ReorderableElement.RectTransform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.RectTransform.anchoredPosition;
@@ -478,19 +474,19 @@ class ReorderableList
         _ = UI.ReorderableElement.RectTransform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.RectTransform.pivot;
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B183;
         UnresolvedCall();
 
-    B22:
+    B183:
         // fcmp s8, s0
         // fcmp s9, s1
-        if (w9 != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B184;
         UnresolvedCall();
 
-    B24:
+    B184:
         // fcmp s8, s0
         // fcmp s9, s1
-        if (w8 == 0) goto B47;
+        if ((w8 & (1UL << 0)) == 0) goto B47;
         if (w8 == 0) goto B48;
 
     B26:
@@ -515,32 +511,34 @@ class ReorderableList
         _ = UI.ReorderableElement.RectTransform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.RectTransform.pivot;
-        if (w8 != 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B186;
         UnresolvedCall();
 
-    B37:
+    B186:
         // fcmp s8, s0
         // fcmp s9, s1
-        if (w9 != 0) goto B39;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
     B39:
         // fcmp s8, s0
         // fcmp s9, s1
         if (x8 == 0) goto B175;
-        if (w9 == 0) goto B52;
-        if (w8 != 0) goto B43;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B191;
+        if ((w8 & (1UL << 0)) != 0) goto B189;
         UnresolvedCall();
 
-    B43:
-        if (w8 == 0) goto B56;
+    B189:
+        if (w8 != 0) goto B44;
+
+    B190:
+        UnresolvedCall();
 
     B44:
         UnresolvedCall();
         // fcmp s9, #0.0
         if (ArmCondition.GE) goto B57;
-
-    B45:
         // fcmp d0, d1
         if (ArmCondition.NE) goto B94;
         goto B59;
@@ -561,21 +559,17 @@ class ReorderableList
 
     B51:
         // tst x8, #1
-        goto B62;
+        goto B195;
 
-    B52:
-        if (w8 == 0) goto B103;
-        if (w8 != 0) goto B55;
+    B191:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B103;
+        if ((w8 & (1UL << 0)) != 0) goto B193;
         UnresolvedCall();
 
-    B55:
+    B193:
         if (w8 != 0) goto B44;
-
-    B56:
-        UnresolvedCall();
-        UnresolvedCall();
-        // fcmp s9, #0.0
-        if (ArmCondition.LT) goto B45;
+        goto B190;
 
     B57:
         // fcmp d0, d1
@@ -586,13 +580,13 @@ class ReorderableList
         goto B96;
 
     B60:
-        goto B62;
+        goto B195;
 
     B61:
 
-    B62:
+    B195:
         // fcmp d0, d1
-        if (w8 == 0) goto B67;
+        if ((w8 & (1UL << 0)) == 0) goto B67;
         if (w8 == 0) goto B68;
 
     B64:
@@ -621,16 +615,16 @@ class ReorderableList
 
     B71:
         // tst x8, #1
-        goto B74;
+        goto B196;
 
     B72:
-        goto B74;
+        goto B196;
 
     B73:
 
-    B74:
+    B196:
         // fcmp d0, d3
-        if (w8 != 0) goto B76;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
 
     B76:
@@ -645,7 +639,8 @@ class ReorderableList
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B175;
         UnityEngine.Transform.GetSiblingIndex(/* … */);
-        if (w8 == 0) goto B92;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B92;
         if (x8 == 0) goto B175;
 
     B83:
@@ -709,50 +704,62 @@ class ReorderableList
         _ = UI.ReorderableElement.RectTransform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.Transform.localPosition;
-        if (w8 == 0) goto B114;
-        // fcmp s10, s12
-        if (ArmCondition.PL) goto B115;
-
-    B113:
-        goto B117;
-
-    B114:
+        if ((w8 & (1UL << 0)) != 0) goto B112;
         UnresolvedCall();
-        // fcmp s10, s12
-        if (ArmCondition.MI) goto B113;
 
-    B115:
+    B112:
+        // fcmp s10, s12
+        if (ArmCondition.PL) goto B201;
+        goto B134;
+
+    B201:
         // fcmp s2, s3
         if (ArmCondition.LE) goto B117;
 
+    B134:
+
     B117:
         // fcmp s1, s0
-        if (ArmCondition.PL) goto B119;
-        goto B121;
+        if (ArmCondition.PL) goto B202;
+        goto B206;
 
-    B119:
+    B202:
         // fcmp s1, s2
-        if (ArmCondition.LE) goto B121;
+        if (ArmCondition.GT) goto B120;
+        if ((w8 & (1UL << 0)) == 0) goto B207;
 
-    B121:
+    B204:
+        if (x8 != 0) goto B208;
+        goto B175;
+
+    B120:
+
+    B206:
+        if ((w8 & (1UL << 0)) != 0) goto B204;
+
+    B207:
+        UnresolvedCall();
         if (x8 == 0) goto B175;
-        if (w9 == 0) goto B134;
+
+    B208:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B211;
         if (x0 == 0) goto B175;
         _ = UnityEngine.RectTransform.rect;
         if (x8 == 0) goto B175;
         if (x0 == 0) goto B175;
         _ = UnityEngine.RectTransform.rect;
         // fcmp s8, s2
-        if (ArmCondition.PL) goto B134;
-        // fcmp s13, #0.0
-        if (ArmCondition.PL) goto B130;
+        if (ArmCondition.PL) goto B211;
+        // fcmp s0, #0.0
+        if (ArmCondition.PL) goto B210;
         if (x0 == 0) goto B175;
         _ = UnityEngine.UI.ScrollRect.horizontalNormalizedPosition;
         // fcmp s0, #0.0
         if (ArmCondition.GE) goto B148;
 
-    B130:
-        // fcmp s13, #0.0
+    B210:
+        // fcmp s0, #0.0
         if (ArmCondition.LE) goto B133;
         if (x0 == 0) goto B175;
         _ = UnityEngine.UI.ScrollRect.horizontalNormalizedPosition;
@@ -762,27 +769,28 @@ class ReorderableList
     B133:
         goto B135;
 
-    B134:
+    B211:
 
     B135:
         if (x8 == 0) goto B175;
-        if (w9 == 0) goto B165;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B222;
         if (x0 == 0) goto B175;
         _ = UnityEngine.RectTransform.rect;
         if (x8 == 0) goto B175;
         if (x0 == 0) goto B175;
         _ = UnityEngine.RectTransform.rect;
         // fcmp s8, s3
-        if (ArmCondition.PL) goto B165;
-        // fcmp s11, #0.0
-        if (ArmCondition.PL) goto B144;
+        if (ArmCondition.PL) goto B222;
+        // fcmp s0, #0.0
+        if (ArmCondition.PL) goto B214;
         if (x0 == 0) goto B175;
         _ = UnityEngine.UI.ScrollRect.verticalNormalizedPosition;
         // fcmp s0, #0.0
         if (ArmCondition.GE) goto B157;
 
-    B144:
-        // fcmp s11, #0.0
+    B214:
+        // fcmp s0, #0.0
         if (ArmCondition.LE) goto B147;
         if (x0 == 0) goto B175;
         _ = UnityEngine.UI.ScrollRect.verticalNormalizedPosition;
@@ -790,27 +798,27 @@ class ReorderableList
         if (ArmCondition.LS) goto B157;
 
     B147:
-        goto B165;
+        goto B222;
 
     B148:
         if (x0 == 0) goto B175;
         _ = UI.ReorderableElement.RectTransform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.RectTransform.sizeDelta;
-        // fcmp s8, #0.0
-        if (ArmCondition.LE) goto B153;
+        // fcmp s1, #0.0
+        if (ArmCondition.LE) goto B216;
         if (x8 == 0) goto B175;
         // fcmp s0, #0.0
-        if (ArmCondition.GT) goto B156;
+        if (ArmCondition.GT) goto B217;
 
-    B153:
-        // fcmp s8, #0.0
+    B216:
+        // fcmp s1, #0.0
         if (ArmCondition.PL) goto B135;
         if (x8 == 0) goto B175;
         // fcmp s0, #0.0
         if (ArmCondition.PL) goto B135;
 
-    B156:
+    B217:
         UnresolvedCall();
         goto B135;
 
@@ -820,26 +828,26 @@ class ReorderableList
         if (x0 == 0) goto B175;
         _ = UnityEngine.RectTransform.sizeDelta;
         if (x8 == 0) goto B175;
-        // fcmp s8, #0.0
-        if (ArmCondition.LE) goto B162;
         // fcmp s1, #0.0
-        if (ArmCondition.GT) goto B164;
+        if (ArmCondition.LE) goto B163;
+        // fcmp s0, #0.0
+        if (ArmCondition.GT) goto B221;
 
-    B162:
-        // fcmp s8, #0.0
-        if (ArmCondition.PL) goto B165;
+    B163:
         // fcmp s1, #0.0
-        if (ArmCondition.PL) goto B165;
+        if (ArmCondition.PL) goto B222;
+        // fcmp s0, #0.0
+        if (ArmCondition.PL) goto B222;
 
-    B164:
+    B221:
         UnresolvedCall();
 
-    B165:
+    B222:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B170;
+        if (ArmCondition.LE) goto B225;
         _ = UnityEngine.Time.deltaTime;
         // fcmp s1, #0.0
-        if (w8 != 0) goto B168;
+        if ((w8 & (1UL << 0)) != 0) goto B168;
         UnresolvedCall();
 
     B168:
@@ -848,8 +856,8 @@ class ReorderableList
         // fcmp s8, #0.0
         goto B174;
 
-    B170:
-        if (w8 != 0) goto B172;
+    B225:
+        if ((w8 & (1UL << 0)) != 0) goto B172;
         UnresolvedCall();
 
     B172:
@@ -864,17 +872,13 @@ class ReorderableList
 
     private Vector2 OutArea(Vector2 min, Vector2 max, Rect area)
     {
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+
+    B1:
         // fcmp s15, s13
         if (ArmCondition.PL) goto B4;
-
-    B2:
         goto B6;
-
-    B3:
-        UnresolvedCall();
-        // fcmp s15, s13
-        if (ArmCondition.MI) goto B2;
 
     B4:
         // fcmp s14, s1
@@ -904,10 +908,10 @@ class ReorderableList
         UnityEngine.Transform.GetChild(/* … */);
         if (x0 == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B14;
         TailCall(UnityEngine.Object.Destroy);
 
-    B7:
+    B14:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -1052,7 +1056,7 @@ class ReorderableList
         if (x0 == 0) goto B20;
         // cmp w8, #1
         if (ArmCondition.LT) goto B14;
-        goto B7;
+        goto B23;
 
     B5:
 
@@ -1060,33 +1064,33 @@ class ReorderableList
         // cmp w22, w8
         if (ArmCondition.GE) goto B14;
 
-    B7:
-        if (x23 == 0) goto B20;
+    B23:
+        if (x24 == 0) goto B20;
         if (x9 == 0) goto B6;
 
-    B10:
-        // cmp x24, x8
+    B24:
+        // cmp x25, x8
         if (ArmCondition.GE) goto B5;
         if (x0 == 0) goto B20;
         UnityEngine.UI.Selectable.set_interactable(/* … */);
-        if (x9 != 0) goto B10;
+        if (x9 != 0) goto B24;
         goto B5;
 
     B14:
-        if ((w20 & (1UL << 0)) != 0) goto B19;
+        if ((w20 & (1UL << 0)) != 0) goto B26;
         if (w8 == 0) goto B18;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B19;
+        if (w0 == 0) goto B26;
 
-    B17:
+    B25:
         TailCall(Sekai.UI.ReorderableList.EndOrder);
 
     B18:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B17;
+        if (w0 != 0) goto B25;
 
-    B19:
+    B26:
         return;
 
     B20:

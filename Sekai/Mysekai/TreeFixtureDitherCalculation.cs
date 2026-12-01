@@ -11,7 +11,7 @@ class TreeFixtureDitherCalculation
 
     private void ExecuteDitherCalculation(Camera camera, PlayerAvatarPresenter avatar, int numObjects, HashSet<TreeFixtureView> treeFixtureViews)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B84;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -25,7 +25,7 @@ class TreeFixtureDitherCalculation
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B84:
         CallConstructor<Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>>(/* … */);
@@ -36,12 +36,12 @@ class TreeFixtureDitherCalculation
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B85;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B85:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -51,7 +51,7 @@ class TreeFixtureDitherCalculation
         UnresolvedCall();
         UnresolvedCall();
         if (x23 == 0) goto B34;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B38;
         _ = UnityEngine.Transform.position;
@@ -70,7 +70,7 @@ class TreeFixtureDitherCalculation
     B16:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B17:
+    B89:
         Mysekai.TreeFixtureDitherCalculation.RunRaycastJob(/* … */);
         if (x20 == 0) goto B35;
         _ = UnityEngine.Camera.worldToCameraMatrix;
@@ -86,12 +86,12 @@ class TreeFixtureDitherCalculation
     B21:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B91;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B91:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -101,7 +101,7 @@ class TreeFixtureDitherCalculation
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B33;
-        if (w9 == 0) goto B21;
+        if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B21;
 
     B30:
@@ -159,7 +159,7 @@ class TreeFixtureDitherCalculation
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x23 == 0) goto B17;
+        if (x23 == 0) goto B89;
         UnresolvedCall();
 
     B56:
@@ -200,7 +200,7 @@ class TreeFixtureDitherCalculation
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B72;
-        if (w9 == 0) goto B62;
+        if ((w9 & (1UL << 0)) == 0) goto B62;
         goto B62;
 
     B71:
@@ -298,12 +298,12 @@ class TreeFixtureDitherCalculation
     B17:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -395,10 +395,10 @@ class TreeFixtureDitherCalculation
 
     private FieldCamera get_FieldCamera()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -409,10 +409,10 @@ class TreeFixtureDitherCalculation
 
     private HashSet<TreeFixtureView> get_TreeFixtureViewHashSet()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

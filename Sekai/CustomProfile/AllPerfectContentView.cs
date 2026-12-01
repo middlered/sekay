@@ -88,26 +88,30 @@ class AllPerfectContentView
     B24:
         if (x21 == 0) goto B59;
         CallIndirect(x9);
-        if (w8 == 0) goto B28;
-        if (x23 != 0) goto B32;
-        goto B29;
+        if (w8 == 0) goto B62;
+        if (x1 == 0) goto B29;
 
-    B28:
+    B61:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B33;
+        goto B34;
+
+    B62:
         UnresolvedCall();
-        if (x23 != 0) goto B32;
+        if (x1 != 0) goto B61;
 
     B29:
-        if (w9 != 0) goto B31;
+        if (w9 != 0) goto B63;
         UnresolvedCall();
 
-    B31:
+    B63:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B32:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B34;
+
+    B33:
         System.Int32.ToString(/* … */);
         if (x0 != 0) goto B35;
 
@@ -116,26 +120,30 @@ class AllPerfectContentView
     B35:
         if (x21 == 0) goto B59;
         CallIndirect(x9);
-        if (w8 == 0) goto B39;
-        if (x23 != 0) goto B43;
-        goto B40;
+        if (w8 == 0) goto B66;
+        if (x1 == 0) goto B40;
 
-    B39:
+    B65:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B44;
+        goto B45;
+
+    B66:
         UnresolvedCall();
-        if (x23 != 0) goto B43;
+        if (x1 != 0) goto B65;
 
     B40:
-        if (w9 != 0) goto B42;
+        if (w9 != 0) goto B67;
         UnresolvedCall();
 
-    B42:
+    B67:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B43:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B45;
+
+    B44:
         System.Int32.ToString(/* … */);
         if (x0 != 0) goto B46;
 
@@ -144,26 +152,30 @@ class AllPerfectContentView
     B46:
         if (x21 == 0) goto B59;
         CallIndirect(x9);
-        if (w8 == 0) goto B50;
-        if (x22 != 0) goto B54;
-        goto B51;
+        if (w8 == 0) goto B70;
+        if (x1 == 0) goto B51;
 
-    B50:
+    B69:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B55;
+        goto B56;
+
+    B70:
         UnresolvedCall();
-        if (x22 != 0) goto B54;
+        if (x1 != 0) goto B69;
 
     B51:
-        if (w9 != 0) goto B53;
+        if (w9 != 0) goto B71;
         UnresolvedCall();
 
-    B53:
+    B71:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B54:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B56;
+
+    B55:
         System.Int32.ToString(/* … */);
         if (x0 != 0) goto B57;
 
@@ -249,24 +261,24 @@ class AllPerfectContentView
         if (x21 == 0) goto B59;
         CallIndirect(x9);
         if (x22 == 0) goto B34;
-        if (w8 == 0) goto B29;
-        if (x23 != 0) goto B33;
+        if (w8 == 0) goto B61;
+        if (x1 != 0) goto B63;
         goto B30;
 
-    B29:
+    B61:
         UnresolvedCall();
-        if (x23 != 0) goto B33;
+        if (x1 != 0) goto B63;
 
     B30:
-        if (w9 != 0) goto B32;
+        if (w9 != 0) goto B62;
         UnresolvedCall();
 
-    B32:
+    B62:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B33:
+    B63:
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
         System.Int32.ToString(/* … */);
         if (x0 != 0) goto B35;
@@ -277,24 +289,24 @@ class AllPerfectContentView
         if (x21 == 0) goto B59;
         CallIndirect(x9);
         if (x22 == 0) goto B45;
-        if (w8 == 0) goto B40;
-        if (x23 != 0) goto B44;
+        if (w8 == 0) goto B65;
+        if (x1 != 0) goto B67;
         goto B41;
 
-    B40:
+    B65:
         UnresolvedCall();
-        if (x23 != 0) goto B44;
+        if (x1 != 0) goto B67;
 
     B41:
-        if (w9 != 0) goto B43;
+        if (w9 != 0) goto B66;
         UnresolvedCall();
 
-    B43:
+    B66:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B44:
+    B67:
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
         System.Int32.ToString(/* … */);
         if (x0 != 0) goto B46;
@@ -305,24 +317,24 @@ class AllPerfectContentView
         if (x21 == 0) goto B59;
         CallIndirect(x9);
         if (x20 == 0) goto B56;
-        if (w8 == 0) goto B51;
-        if (x22 != 0) goto B55;
+        if (w8 == 0) goto B69;
+        if (x1 != 0) goto B71;
         goto B52;
 
-    B51:
+    B69:
         UnresolvedCall();
-        if (x22 != 0) goto B55;
+        if (x1 != 0) goto B71;
 
     B52:
-        if (w9 != 0) goto B54;
+        if (w9 != 0) goto B70;
         UnresolvedCall();
 
-    B54:
+    B70:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B55:
+    B71:
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
         System.Int32.ToString(/* … */);
         if (x0 != 0) goto B57;

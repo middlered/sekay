@@ -5,10 +5,10 @@ class UpdateOpponentPlayerStepResponse
 {
     public UpdateOpponentPlayerStepResponse(PlayerStep playerStep, string userId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
         return Result();
     }

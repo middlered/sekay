@@ -42,9 +42,9 @@ class MoveExchangeLayerButton
         UI.UITextureLoader.Load(/* … */);
         if (x0 == 0) goto B23;
         _ = UI.UITextureLoader.RawImage;
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B26;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B16;
+        if (w0 != 0) goto B27;
 
     B11:
         if (x8 != 0) goto B19;
@@ -54,17 +54,17 @@ class MoveExchangeLayerButton
         if (x0 == 0) goto B23;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B15:
+    B26:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B11;
 
-    B16:
+    B27:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B18:
+    B29:
         UnityEngine.Debug.LogError(/* … */);
         if (x8 == 0) goto B23;
 

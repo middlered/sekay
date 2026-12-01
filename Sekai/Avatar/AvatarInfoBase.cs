@@ -37,7 +37,8 @@ class AvatarInfoBase
         if (x8 == 0) goto B11;
         System.Int64.ToString(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
 
     B10:
         return;
@@ -49,15 +50,19 @@ class AvatarInfoBase
     public void Setup(NetworkView networkView, Player player)
     {
         if (x1 == 0) goto B6;
-        if (x2 == 0) goto B3;
+        if (x2 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
-    B3:
-        if (w8 == 0) goto B5;
+    B4:
 
     B5:
         return;
+
+    B9:
+        if (w8 != 0) goto B4;
+        goto B5;
 
     B6:
         UnresolvedCall();
@@ -105,19 +110,15 @@ class AvatarInfoBase
 
     public string get_NickName()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
         if (w0 == 0) goto B5;
-
-    B2:
         if (w8 == 0) goto B6;
         TailCall(Sekai.WordingManager.Get);
-
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
-        if (w0 != 0) goto B2;
 
     B5:
         return Result();

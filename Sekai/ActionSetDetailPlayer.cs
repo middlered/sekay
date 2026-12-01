@@ -10,7 +10,7 @@ class ActionSetDetailPlayer
 
     public bool GetShowNewIcon()
     {
-        // Generated implementations: 2, 88 bytes total.
+        // Generated implementations: 2, 84 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

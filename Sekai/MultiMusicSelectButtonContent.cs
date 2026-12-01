@@ -10,10 +10,10 @@ class MultiMusicSelectButtonContent
 
     public void ChangeEnableDecideButton(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

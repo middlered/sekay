@@ -49,14 +49,11 @@ class VirtualLiveLobbyOpeningCanvasView
 
     public void UpdateStatus(LiveScheduleStatus status)
     {
-        // cmp w1, #4
-        if (ArmCondition.HI) goto B4;
-        TailJumpIndirect(x10);
-        if (x0 != 0) goto B16;
-        goto B17;
-
-    B4:
-        return;
+        // cmp w1, #2
+        if (ArmCondition.GT) goto B21;
+        if (ArmCondition.LO) goto B2;
+        // cmp w1, #2
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B17;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B17;
@@ -67,6 +64,18 @@ class VirtualLiveLobbyOpeningCanvasView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B17;
         TailCall(UnityEngine.GameObject.SetActive);
+
+    B21:
+        // cmp w1, #3
+        if (ArmCondition.EQ) goto B11;
+        // cmp w1, #4
+        if (ArmCondition.NE) goto B4;
+
+    B2:
+        if (x0 != 0) goto B16;
+        goto B17;
+
+    B11:
         if (x0 == 0) goto B17;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B17;
@@ -79,6 +88,9 @@ class VirtualLiveLobbyOpeningCanvasView
 
     B16:
         TailCall(UnityEngine.GameObject.SetActive);
+
+    B4:
+        return;
 
     B17:
         UnresolvedCall();

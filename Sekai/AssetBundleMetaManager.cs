@@ -110,7 +110,7 @@ class AssetBundleMetaManager
 
     public void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -126,12 +126,12 @@ class AssetBundleMetaManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B36:
         AssetBundleMetaManager.InitLocalPaths(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B4:
+    B38:
         System.IO.Path.Combine(/* … */);
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -317,7 +317,7 @@ class AssetBundleMetaManager
 
     private IEnumerator UpdateAllClientMeta(List<string> info)
     {
-        // Generated implementations: 8, 1856 bytes total.
+        // Generated implementations: 8, 1796 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -366,14 +366,8 @@ class AssetBundleMetaManager
         if (w0 == 0) goto B22;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (x8 == 0) goto B26;
-        if (x0 == 0) goto B29;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B26;
+        AssetBundleManager.ExistsClientBundleFile(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B32;
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -391,7 +385,7 @@ class AssetBundleMetaManager
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         return;
 
-    B26:
+    B32:
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);

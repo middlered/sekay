@@ -12,21 +12,21 @@ class MysekaiGateUnitDetailInfoViewDataModel
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B8;
-        if (w9 == 0) goto B3;
-        goto B4;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B3;
+        goto B10;
 
     B3:
         Mysekai.MysekaiGateUtility.IsAllowedToChangeGate(/* … */);
         if (x8 == 0) goto B8;
 
-    B4:
-        if (w9 == 0) goto B6;
-        goto B7;
+    B10:
+        if ((w9 & (1UL << 0)) == 0) goto B11;
+        goto B12;
 
-    B6:
-        // cmp w8, #0
+    B11:
 
-    B7:
+    B12:
         return Result();
 
     B8:
@@ -41,16 +41,16 @@ class MysekaiGateUnitDetailInfoViewDataModel
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         WordingManager.Get(/* … */);
         Mysekai.MysekaiGateUtility.GetChangeGateWaitingTime(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         Extensions.TimeSpanExtensions.ToTimeString(/* … */);
         TailCall(System.String.Format);
     }

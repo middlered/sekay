@@ -10,7 +10,7 @@ class CheerfulCarnivalLiveResultGaugeView
 
     public UniTask PlayOneShotAsync(int ownPartyScore, int opponentPartyScore, float duration, CancellationToken ctx)
     {
-        // Async MoveNext: 6268 bytes, 334 blocks, 117 conditional branches.
+        // Async MoveNext: 6212 bytes, 332 blocks, 117 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType> x3
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x2
@@ -33,11 +33,11 @@ class CheerfulCarnivalLiveResultGaugeView
         // Async call: UnityEngine.Random.Range x2
         // Async call: UnityEngine.RectTransform.get_sizeDelta x3
         // Async call: UnityEngine.RectTransform.set_sizeDelta x2
-        // Generated implementations: 18, 7012 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 18, 6940 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -48,7 +48,7 @@ class CheerfulCarnivalLiveResultGaugeView
 
     private UniTask PlayResultAnimationAsync(Animator targetAnimator, CancellationToken ctx)
     {
-        // Async MoveNext: 1480 bytes, 90 blocks, 36 conditional branches.
+        // Async MoveNext: 1436 bytes, 87 blocks, 33 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
@@ -58,11 +58,11 @@ class CheerfulCarnivalLiveResultGaugeView
         // Async call: UnityEngine.AnimatorStateInfo.get_normalizedTime x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 3, 1624 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1580 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -74,15 +74,15 @@ class CheerfulCarnivalLiveResultGaugeView
 
     public UniTask PlayTeamResultGaugeOutAnimation(CancellationToken ctx)
     {
-        // Async MoveNext: 1184 bytes, 78 blocks, 33 conditional branches.
+        // Async MoveNext: 1140 bytes, 75 blocks, 30 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x3
-        // Generated implementations: 2, 1196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1152 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -10,10 +10,10 @@ class MysekaiBlueprintRandomBoxCategoryCell
 
     public void Dispose()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UITextureLoader.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

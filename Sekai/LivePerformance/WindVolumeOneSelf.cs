@@ -33,48 +33,48 @@ class WindVolumeOneSelf
     private Vector3 GetForceOnBone(SpringBone springBone)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B51;
 
-    B2:
-        // fcmp s13, s0
+    B50:
+        // fcmp s1, s0
         if (ArmCondition.HI) goto B6;
-        goto B30;
+        goto B65;
 
     B4:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B50;
 
-    B5:
+    B51:
         UnresolvedCall();
-        // fcmp s13, s0
-        if (ArmCondition.LS) goto B30;
+        // fcmp s1, s0
+        if (ArmCondition.LS) goto B65;
 
     B6:
-        if (w9 == 0) goto B29;
+        if (w9 == 0) goto B64;
         // fcmp s8, s0
-        if (ArmCondition.LS) goto B30;
+        if (ArmCondition.LS) goto B65;
 
-    B8:
+    B52:
         _ = UnityEngine.Time.deltaTime;
-        // fcmp s15, s14
+        // fcmp s13, s12
         if (ArmCondition.LT) goto B10;
 
-    B9:
-        // fcmp s15, s14
-        if (ArmCondition.GE) goto B9;
+    B53:
+        // fcmp s13, s12
+        if (ArmCondition.GE) goto B53;
 
     B10:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B49;
         _ = UnityEngine.Transform.up;
         // fcmp s2, s3
-        if (ArmCondition.LE) goto B17;
-        // fcmp s11, s12
+        if (ArmCondition.LE) goto B56;
+        // fcmp s14, s11
         if (ArmCondition.LT) goto B14;
 
-    B13:
-        // fcmp s11, s12
-        if (ArmCondition.GE) goto B13;
+    B55:
+        // fcmp s14, s11
+        if (ArmCondition.GE) goto B55;
 
     B14:
         _ = UnityEngine.Component.transform;
@@ -85,7 +85,7 @@ class WindVolumeOneSelf
         UnresolvedCall();
         _ = UnityEngine.Transform.up;
 
-    B17:
+    B56:
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
@@ -104,69 +104,65 @@ class WindVolumeOneSelf
         UnresolvedCall();
         UnresolvedCall();
         _ = UnityEngine.Transform.forward;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
 
-    B25:
-        if (w8 != 0) goto B27;
+    B60:
+        if (w8 != 0) goto B62;
         UnresolvedCall();
 
-    B27:
+    B62:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B33;
-        goto B36;
+        if (ArmCondition.LE) goto B67;
+        goto B68;
 
-    B29:
+    B64:
         UnresolvedCall();
         // fcmp s8, s0
-        if (ArmCondition.HI) goto B8;
+        if (ArmCondition.HI) goto B52;
 
-    B30:
-        if (w8 != 0) goto B32;
+    B65:
+        if ((w8 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
 
-    B32:
-        goto B46;
+    B66:
+        goto B77;
 
-    B33:
-        if (w8 != 0) goto B35;
+    B67:
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
     B35:
 
-    B36:
+    B68:
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (w8 != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
 
-    B38:
+    B70:
         UnityEngine.Quaternion.op_Multiply(/* … */);
-        if (w8 == 0) goto B47;
-        if (w8 == 0) goto B48;
-
-    B40:
-        // fcmp s2, s0
-        if (ArmCondition.LE) goto B42;
-        goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
+        UnresolvedCall();
 
     B42:
-        if (w8 != 0) goto B44;
+        if (w8 != 0) goto B73;
+        UnresolvedCall();
+
+    B73:
+        // fcmp s0, s2
+        if (ArmCondition.LE) goto B75;
+        goto B76;
+
+    B75:
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
     B44:
 
-    B45:
+    B76:
 
-    B46:
+    B77:
         return Result();
-
-    B47:
-        UnresolvedCall();
-        if (w8 != 0) goto B40;
-
-    B48:
-        UnresolvedCall();
-        goto B40;
 
     B49:
         UnresolvedCall();
@@ -186,7 +182,7 @@ class WindVolumeOneSelf
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B28;
         goto B14;
 
     B4:
@@ -198,8 +194,8 @@ class WindVolumeOneSelf
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B14;
 
-    B6:
-        if (w9 == 0) goto B12;
+    B28:
+        if ((w9 & (1UL << 0)) == 0) goto B12;
         if (x8 == 0) goto B26;
         if (x21 == 0) goto B14;
         // cmp w8, #0
@@ -222,8 +218,6 @@ class WindVolumeOneSelf
     B16:
         goto B19;
 
-    B17:
-
     B18:
         UTJ.SpringBone.SatisfyConstraintsAndComputeRotation(/* … */);
         // cmp w22, w8
@@ -238,7 +232,8 @@ class WindVolumeOneSelf
         if (x8 == 0) goto B26;
         // cmp w22, w9
         if (ArmCondition.HS) goto B27;
-        if (w8 != 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         goto B18;
 
     B26:

@@ -78,15 +78,15 @@ class EditTextParameterViewController
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B4:
+    B14:
         ColorUtility.ToColorCode(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B6:
+    B16:
         CustomProfile.CustomProfileUtility.GetMasterColorFromColorCode(/* … */);
         if (x0 == 0) goto B13;
         CallIndirect(x9);
@@ -134,15 +134,15 @@ class EditTextParameterViewController
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B4:
+    B14:
         ColorUtility.ToColorCode(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B6:
+    B16:
         CustomProfile.CustomProfileUtility.GetMasterColorFromColorCode(/* … */);
         if (x0 == 0) goto B13;
         CallIndirect(x9);
@@ -172,7 +172,7 @@ class EditTextParameterViewController
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<CustomProfile.GenerateTextData>(/* … */);
-        if (x20 == 0) goto B24;
+        if (x21 == 0) goto B24;
         CustomProfile.GenerateTextData.Equals(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
@@ -214,7 +214,7 @@ class EditTextParameterViewController
 
     private void Sekai.CustomProfile.IEditParameterViewController.Setup(ScreenLayerCustomProfileCardEditor editor, CustomProfileEditParameterSubWindow parent)
     {
-        // Generated implementations: 11, 1680 bytes total.
+        // Generated implementations: 11, 1676 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -290,51 +290,51 @@ class EditTextParameterViewController
         if (x8 == 0) goto B64;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B64;
+        if (x21 == 0) goto B64;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
         if (x8 == 0) goto B64;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B64;
+        if (x21 == 0) goto B64;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
-        if (w8 == 0) goto B26;
-        if (w8 == 0) goto B27;
+        if (w8 == 0) goto B72;
+        if ((w8 & (1UL << 0)) == 0) goto B73;
 
-    B23:
-        if (w8 == 0) goto B28;
+    B22:
+        if (w8 == 0) goto B74;
 
-    B24:
-        if (x22 != 0) goto B29;
+    B70:
+        if (x21 != 0) goto B75;
         goto B64;
 
-    B26:
+    B72:
         UnresolvedCall();
-        if (w8 != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
 
-    B27:
+    B73:
         UnresolvedCall();
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B70;
 
-    B28:
+    B74:
         UnresolvedCall();
-        if (x22 == 0) goto B64;
+        if (x21 == 0) goto B64;
 
-    B29:
+    B75:
         UnityEngine.UI.Slider.set_minValue(/* … */);
-        if (w8 == 0) goto B33;
-        if (w8 == 0) goto B34;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if (w8 == 0) goto B77;
 
-    B31:
-        if (x22 != 0) goto B35;
+    B76:
+        if (x21 != 0) goto B35;
         goto B64;
 
     B33:
         UnresolvedCall();
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B76;
 
-    B34:
+    B77:
         UnresolvedCall();
-        if (x22 == 0) goto B64;
+        if (x21 == 0) goto B64;
 
     B35:
         UnityEngine.UI.Slider.set_maxValue(/* … */);
@@ -344,7 +344,7 @@ class EditTextParameterViewController
         if (x8 == 0) goto B64;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B64;
+        if (x21 == 0) goto B64;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
         if (x0 == 0) goto B64;
         UnityEngine.UI.Slider.set_minValue(/* … */);
@@ -356,7 +356,7 @@ class EditTextParameterViewController
         if (x8 == 0) goto B64;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B64;
+        if (x21 == 0) goto B64;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
         if (x0 == 0) goto B64;
         UnityEngine.UI.Slider.set_minValue(/* … */);
@@ -368,7 +368,7 @@ class EditTextParameterViewController
         if (x8 == 0) goto B64;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B64;
+        if (x21 == 0) goto B64;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
         if (x8 == 0) goto B64;
         if (x0 == 0) goto B64;

@@ -16,7 +16,7 @@ class MysekaiRenderPipelineAssetLoader
         UnityEngine.Resources.Load<object>(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B9;
 
     B4:
         return Result();
@@ -26,12 +26,12 @@ class MysekaiRenderPipelineAssetLoader
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B4;
 
-    B6:
+    B9:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B8:
+    B11:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
     }

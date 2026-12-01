@@ -10,7 +10,7 @@ class CostumeSelectViewUseCase
 
     public IEnumerable<MasterCostume3D> GetFilteredMasterCostume3D(int characterId, UnitType availableUnit)
     {
-        // Generated implementations: 3, 316 bytes total.
+        // Generated implementations: 3, 308 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -43,43 +43,43 @@ class CostumeSelectViewUseCase
         if (x19 == 0) goto B22;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B10;
-        if (x20 != 0) goto B14;
-        goto B11;
+        if (w8 == 0) goto B24;
+        if (x1 != 0) goto B27;
+        goto B25;
 
-    B10:
+    B24:
         UnresolvedCall();
-        if (x20 != 0) goto B14;
+        if (x1 != 0) goto B27;
 
-    B11:
-        if (w9 != 0) goto B13;
+    B25:
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B13:
+    B26:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B27:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B17;
-        if (x20 != 0) goto B21;
-        goto B18;
+        if (w8 == 0) goto B29;
+        if (x1 != 0) goto B32;
+        goto B30;
 
-    B17:
+    B29:
         UnresolvedCall();
-        if (x20 != 0) goto B21;
+        if (x1 != 0) goto B32;
 
-    B18:
-        if (w9 != 0) goto B20;
+    B30:
+        if (w9 != 0) goto B31;
         UnresolvedCall();
 
-    B20:
+    B31:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B32:
         TailCall(System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>);
 
     B22:
@@ -147,12 +147,12 @@ class CostumeSelectViewUseCase
 
     public void ResetSelectedColor(ScreenLayerLiveCostumeSelect.CostumePage page)
     {
+        if (w1 == 0) goto B8;
         // cmp w1, #1
-        if (ArmCondition.EQ) goto B3;
-        if (w1 != 0) goto B4;
+        if (ArmCondition.NE) goto B4;
         TailCall(Unresolved);
 
-    B3:
+    B8:
         TailCall(Unresolved);
 
     B4:
@@ -225,10 +225,10 @@ class CostumeSelectViewUseCase
         UnresolvedCall();
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B24:
+    B36:
         TailCall(CP.LogUtility.LogError);
 
     B25:
@@ -307,16 +307,7 @@ class CostumeSelectViewUseCase
     public void SetSelectedCostume(ScreenLayerLiveCostumeSelect.CostumePage page)
     {
         // cmp w1, #2
-        if (ArmCondition.EQ) goto B4;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B5;
-        if (w1 != 0) goto B6;
-        TailCall(Unresolved);
-
-    B4:
-        TailCall(Unresolved);
-
-    B5:
+        if (ArmCondition.HI) goto B6;
         TailCall(Unresolved);
 
     B6:

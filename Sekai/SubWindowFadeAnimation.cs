@@ -20,10 +20,10 @@ class SubWindowFadeAnimation
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.GameObject.get_activeSelf x2
         // Async call: UnityEngine.Object.op_Equality x2
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -44,10 +44,10 @@ class SubWindowFadeAnimation
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.GameObject.get_activeSelf x2
         // Async call: UnityEngine.Object.op_Equality x2
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -93,10 +93,10 @@ class SubWindowFadeAnimation
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.GameObject.get_activeSelf x1
         // Generated implementations: 2, 828 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

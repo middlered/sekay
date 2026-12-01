@@ -30,19 +30,19 @@ class ReceiveStatusAccepter.MusicAdjustInfo
 
     public ReceiveStatusAccepter.MusicAdjustInfo Copy(ReceiveStatusAccepter.MusicAdjustInfo info)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public ReceiveStatusAccepter.MusicAdjustInfo Copy(StatusData status)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

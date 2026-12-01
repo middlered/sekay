@@ -38,14 +38,14 @@ class UseResourceUtility
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B9;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B9;
+        if (x24 == 0) goto B9;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B9;
         _ = UnityEngine.Component.gameObject;
@@ -239,7 +239,7 @@ class UseResourceUtility
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B73;
+        if (x22 == 0) goto B73;
         UI.Dialog.CollectionUseResourceConfirmDialog.Setup(/* … */);
         return;
 
@@ -312,10 +312,10 @@ class UseResourceUtility
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B59;
         UnresolvedCall();
 
-    B4:
+    B59:
         WordingManager.Get(/* … */);
         // cmp w8, #2
         if (ArmCondition.HS) goto B30;
@@ -473,14 +473,14 @@ class UseResourceUtility
         if (x22 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x24 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.FreeGachaConfirmDialog.Setup);
@@ -491,7 +491,7 @@ class UseResourceUtility
 
     public static SelectedCardUseResourceConfirmDialog ShowSelectedCardUseResourceConfirmDialog(MasterGacha master, MasterGachaBehavior behavior, Action<bool, bool, MasterGachaBehavior> onClickOk)
     {
-        // Generated implementations: 1, 476 bytes total.
+        // Generated implementations: 1, 456 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -509,14 +509,14 @@ class UseResourceUtility
         if (x22 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B8;
+        if (x25 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B8;
@@ -529,7 +529,7 @@ class UseResourceUtility
 
     public static SelectedItemUseResourceConfirmDialog ShowSelectedItemUseResourceConfirmDialog(MasterGacha master, MasterGachaBehavior behavior, Action<bool, bool, MasterGachaBehavior> onClickOk)
     {
-        // Generated implementations: 1, 476 bytes total.
+        // Generated implementations: 1, 456 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -547,14 +547,14 @@ class UseResourceUtility
         if (x22 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B8;
+        if (x25 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B8;

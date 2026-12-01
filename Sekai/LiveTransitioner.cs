@@ -10,18 +10,18 @@ class LiveTransitioner
 
     protected override void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         SubScreenStudio.Awake(/* … */);
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B7;
         TailCall(UnityEngine.Object.DontDestroyOnLoad);
 
-    B4:
+    B7:
         UnresolvedCall();
         TailCall(UnityEngine.Object.DontDestroyOnLoad);
     }
@@ -33,7 +33,7 @@ class LiveTransitioner
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B7;
 
     B3:
         return;
@@ -48,7 +48,7 @@ class LiveTransitioner
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
+    B7:
         UnresolvedCall();
         CP.SystemUtility.StopCoroutine(/* … */);
         _ = UnityEngine.Component.gameObject;
@@ -57,7 +57,7 @@ class LiveTransitioner
 
     private IEnumerator DestroyMySelf(float delay)
     {
-        // Generated implementations: 6, 448 bytes total.
+        // Generated implementations: 6, 456 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -422,28 +422,31 @@ class LiveTransitioner
 
     public static void SafeFinish(Action onFinish)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         if (w8 == 0) goto B7;
+
+    B5:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B16;
 
     B6:
         return;
+
+    B15:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:

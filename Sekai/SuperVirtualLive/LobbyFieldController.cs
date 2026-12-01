@@ -48,7 +48,7 @@ class LobbyFieldController
 
     B3:
 
-    B4:
+    B23:
         return Result();
 
     B5:
@@ -63,13 +63,13 @@ class LobbyFieldController
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
     B7:
-        if (x19 == 0) goto B11;
+        if (x19 == 0) goto B4;
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B13;
         goto B19;
 
-    B11:
+    B4:
         return Result();
 
     B12:
@@ -85,7 +85,7 @@ class LobbyFieldController
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         SuperVirtualLive.RoomBase.CheckRoomFlag(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
 
     B19:
         if (w8 == 0) goto B21;
@@ -110,7 +110,7 @@ class LobbyFieldController
 
     B3:
 
-    B4:
+    B23:
         return Result();
 
     B5:
@@ -125,13 +125,13 @@ class LobbyFieldController
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
     B7:
-        if (x19 == 0) goto B11;
+        if (x19 == 0) goto B4;
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B13;
         goto B19;
 
-    B11:
+    B4:
         return Result();
 
     B12:
@@ -147,7 +147,7 @@ class LobbyFieldController
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         SuperVirtualLive.RoomBase.CheckRoomFlag(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
 
     B19:
         if (w8 == 0) goto B21;
@@ -248,49 +248,29 @@ class LobbyFieldController
     B2:
         if (x20 == 0) goto B76;
         if (x8 == 0) goto B76;
+        // cmp w8, #4
+        if (ArmCondition.GT) goto B84;
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B88;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B58;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B105;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B25;
+        VirtualShopUtility.CanExecuteBoothShopAction(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B104;
+        goto B41;
+
+    B84:
+        // cmp w8, #6
+        if (ArmCondition.LE) goto B94;
+        // cmp w8, #7
+        if (ArmCondition.EQ) goto B64;
+        // cmp w8, #8
+        if (ArmCondition.EQ) goto B106;
         // cmp w8, #9
-        if (ArmCondition.HI) goto B25;
-        TailJumpIndirect(x10);
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B76;
-        ScreenManager.PushUIScreen(/* … */);
-        if (x8 == 0) goto B76;
-        if (x0 == 0) goto B76;
-        SuperVirtualLive.LobbyRoomBase.ChangeLobbyStatus(/* … */);
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B76;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B76;
-        goto B51;
-        EventUtility.TryCheerfulCarnivalEventFromVirtualLive(/* … */);
-        if (w0 == 0) goto B25;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B76;
-        if (x0 == 0) goto B76;
-        MasterDataManager.GetCheerfulCarnivalSummary(/* … */);
-        if (x0 == 0) goto B76;
-        if (w8 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        TimeUtility.IsPassedCurrentTime(/* … */);
-        if (w8 == 0) goto B70;
-        if (w9 != 0) goto B23;
-        UnresolvedCall();
-
-    B23:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B76;
-        ScreenManager.Show1ButtonDialog<object>(/* … */);
-
-    B25:
-        return;
+        if (ArmCondition.NE) goto B25;
         if (w8 != 0) goto B28;
         UnresolvedCall();
 
@@ -301,27 +281,40 @@ class LobbyFieldController
         if (x8 == 0) goto B76;
         if (x0 == 0) goto B76;
         TailCall(Sekai.SuperVirtualLive.LobbyRoomBase.ChangeLobbyStatus);
-        VirtualShopUtility.CanExecuteBoothShopAction(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B41;
 
-    B33:
+    B88:
+        if (w8 == 0) goto B97;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
+        EventUtility.TryCheerfulCarnivalEventFromVirtualLive(/* … */);
+        if (w0 == 0) goto B25;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B76;
-        VirtualShopUtility.GetBootPageType(/* … */);
-        if (w8 != 0) goto B36;
+        if (x0 == 0) goto B76;
+        MasterDataManager.GetCheerfulCarnivalSummary(/* … */);
+        if (x0 == 0) goto B76;
+        if (w9 != 0) goto B92;
+        UnresolvedCall();
+
+    B92:
+        TimeUtility.IsPassedCurrentTime(/* … */);
+        if (w8 == 0) goto B70;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
     B36:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B76;
-        ScreenManager.PushUIScreen(/* … */);
-        if (x8 == 0) goto B76;
-        if (x0 == 0) goto B76;
-        TailCall(Sekai.SuperVirtualLive.LobbyRoomBase.ChangeLobbyStatus);
-        VirtualShopUtility.CanExecuteBoothShopAction(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B33;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
 
-    B41:
-        TailCall(Sekai.VirtualShopUtility.OpenTimeOverDialog);
+    B25:
+        return;
+
+    B94:
+        // cmp w8, #5
+        if (ArmCondition.EQ) goto B32;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B25;
         if (w8 != 0) goto B44;
         UnresolvedCall();
 
@@ -342,10 +335,37 @@ class LobbyFieldController
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B76;
+        if (x21 == 0) goto B76;
+        goto B51;
+
+    B97:
+        if (w8 != 0) goto B99;
+        UnresolvedCall();
+
+    B99:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B76;
+        ScreenManager.PushUIScreen(/* … */);
+        if (x8 == 0) goto B76;
+        if (x0 == 0) goto B76;
+        SuperVirtualLive.LobbyRoomBase.ChangeLobbyStatus(/* … */);
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B76;
+        ScreenManager.GetLayerComponent<object>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x21 == 0) goto B76;
 
     B51:
         TailCall(Unresolved);
+
+    B32:
+        VirtualShopUtility.CanExecuteBoothShopAction(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B41;
+
+    B104:
+        if (x8 == 0) goto B76;
+        VirtualShopUtility.GetBootPageType(/* … */);
         if (w8 != 0) goto B54;
         UnresolvedCall();
 
@@ -356,6 +376,8 @@ class LobbyFieldController
         if (x8 == 0) goto B76;
         if (x0 == 0) goto B76;
         TailCall(Sekai.SuperVirtualLive.LobbyRoomBase.ChangeLobbyStatus);
+
+    B58:
         if (w8 != 0) goto B60;
         UnresolvedCall();
 
@@ -366,10 +388,31 @@ class LobbyFieldController
         if (x8 == 0) goto B76;
         if (x0 == 0) goto B76;
         TailCall(Sekai.SuperVirtualLive.LobbyRoomBase.ChangeLobbyStatus);
+
+    B64:
         if (w8 != 0) goto B66;
         UnresolvedCall();
 
     B66:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B76;
+        ScreenManager.PushUIScreen(/* … */);
+        if (x8 == 0) goto B76;
+        if (x0 == 0) goto B76;
+        TailCall(Sekai.SuperVirtualLive.LobbyRoomBase.ChangeLobbyStatus);
+
+    B105:
+        VirtualShopUtility.CanExecuteBoothShopAction(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B104;
+
+    B41:
+        TailCall(Sekai.VirtualShopUtility.OpenTimeOverDialog);
+
+    B106:
+        if (w8 != 0) goto B108;
+        UnresolvedCall();
+
+    B108:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B76;
         ScreenManager.PushUIScreen(/* … */);
@@ -390,7 +433,7 @@ class LobbyFieldController
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B76;
+        if (x21 == 0) goto B76;
         UnresolvedCall();
         return;
 
@@ -426,12 +469,12 @@ class LobbyFieldController
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -441,7 +484,7 @@ class LobbyFieldController
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B18;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B19;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -504,10 +547,10 @@ class LobbyFieldController
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_position x1
         // Generated implementations: 2, 1596 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -562,7 +605,7 @@ class LobbyFieldController
         _ = SuperVirtualLive.RoomBase.MyPlayerIsPurePrivateRoomMember;
         EventUtility.TryCheerfulCarnivalEventFromVirtualLive(/* … */);
         if (w0 == 0) goto B41;
-        if ((w25 & (1UL << 0)) != 0) goto B41;
+        if ((w24 & (1UL << 0)) != 0) goto B41;
         EventUtility.IsAvailableTeamChange(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B41;
 
@@ -596,12 +639,12 @@ class LobbyFieldController
 
     B34:
         if (x8 == 0) goto B64;
-        if (x26 != 0) goto B37;
+        if (x25 != 0) goto B68;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B37:
+    B68:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B47;
         UnityEngine.Object.op_Equality(/* … */);
@@ -633,10 +676,10 @@ class LobbyFieldController
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B64;
         _ = UnityEngine.Component.transform;
-        if (x25 == 0) goto B64;
+        if (x24 == 0) goto B64;
         if (x0 == 0) goto B64;
         _ = UnityEngine.Transform.position;
-        if (x26 == 0) goto B64;
+        if (x25 == 0) goto B64;
         UnityEngine.Transform.set_position(/* … */);
         if (x0 == 0) goto B64;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -653,7 +696,7 @@ class LobbyFieldController
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x25 == 0) goto B64;
+        if (x24 == 0) goto B64;
         UnresolvedCall();
         goto B5;
 

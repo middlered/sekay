@@ -221,10 +221,10 @@ class MysekaiMusicRecordModel
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B22:
+    B29:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -277,13 +277,13 @@ class MysekaiMusicRecordModel
         if (x0 == 0) goto B14;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B42;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
 
-    B10:
+    B47:
         UnresolvedCall();
-        if (w8 == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B50;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B29;
         goto B30;
@@ -305,14 +305,18 @@ class MysekaiMusicRecordModel
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B21:
+    B49:
         CP.LogUtility.LogError(/* … */);
 
     B22:
         return;
+
+    B50:
+        _ = MasterMusicVocalModel.Id;
+        goto B31;
 
     B23:
         UnresolvedCall();
@@ -327,11 +331,7 @@ class MysekaiMusicRecordModel
         if ((w8 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B27:
-        _ = MasterMusicVocalModel.Id;
-        goto B31;
-
-    B28:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B29:
@@ -343,13 +343,13 @@ class MysekaiMusicRecordModel
 
     B31:
         Mysekai.MysekaiMusicRecordModel.SetupMusicVocalInfo(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B33:
+    B52:
         UnresolvedCall();
-        if (w8 == 0) goto B37;
-        if ((w9 & (1UL << 0)) != 0) goto B38;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B39;
         goto B40;
@@ -358,7 +358,7 @@ class MysekaiMusicRecordModel
         _ = MasterMusicVocalModel.Id;
         goto B41;
 
-    B38:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B39:
@@ -413,10 +413,10 @@ class MysekaiMusicRecordModel
         if (x0 == 0) goto B13;
         MasterDataManager.GetMasterMusicSoundTrackCategory(/* … */);
         if (x0 == 0) goto B11;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         AssetBundleNames.GetMysekaiMusicRecordSoundtrackJacketName(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -501,7 +501,7 @@ class MysekaiMusicRecordModel
 
     public void SetupUserData()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

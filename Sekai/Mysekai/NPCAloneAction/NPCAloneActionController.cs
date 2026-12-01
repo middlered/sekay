@@ -61,7 +61,7 @@ class NPCAloneActionController
         if (w8 == 0) goto B5;
 
     B2:
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B20;
         goto B19;
 
     B4:
@@ -73,9 +73,9 @@ class NPCAloneActionController
         UnresolvedCall();
         if (x0 == 0) goto B19;
 
-    B6:
+    B20:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         if (w8 == 0) goto B17;
         if ((w8 & (1UL << 0)) == 0) goto B18;
 
@@ -122,7 +122,7 @@ class NPCAloneActionController
         if (w8 == 0) goto B5;
 
     B2:
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B19;
         goto B18;
 
     B4:
@@ -134,9 +134,9 @@ class NPCAloneActionController
         UnresolvedCall();
         if (x0 == 0) goto B18;
 
-    B6:
+    B19:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         if (w8 == 0) goto B16;
         if ((w8 & (1UL << 0)) == 0) goto B17;
 
@@ -180,7 +180,7 @@ class NPCAloneActionController
         if (w8 == 0) goto B5;
 
     B2:
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B20;
         goto B19;
 
     B4:
@@ -192,14 +192,9 @@ class NPCAloneActionController
         UnresolvedCall();
         if (x0 == 0) goto B19;
 
-    B6:
+    B20:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B8;
-
-    B7:
-        return;
-
-    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         if (w8 == 0) goto B17;
         if ((w8 & (1UL << 0)) == 0) goto B18;
 
@@ -221,6 +216,8 @@ class NPCAloneActionController
         // cmp w0, #7
         if (ArmCondition.NE) goto B7;
         Mysekai.NPCAvatarPresenter.ChangeEyePattern(/* … */);
+
+    B7:
         return;
 
     B17:
@@ -242,7 +239,7 @@ class NPCAloneActionController
         if (w8 == 0) goto B5;
 
     B2:
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B20;
         goto B19;
 
     B4:
@@ -254,14 +251,9 @@ class NPCAloneActionController
         UnresolvedCall();
         if (x0 == 0) goto B19;
 
-    B6:
+    B20:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B8;
-
-    B7:
-        return;
-
-    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         if (w8 == 0) goto B17;
         if ((w8 & (1UL << 0)) == 0) goto B18;
 
@@ -283,6 +275,8 @@ class NPCAloneActionController
         // cmp w0, #7
         if (ArmCondition.NE) goto B7;
         Mysekai.NPCAvatarPresenter.ChangeLipSyncPattern(/* … */);
+
+    B7:
         return;
 
     B17:
@@ -518,7 +512,7 @@ class NPCAloneActionController
 
     public UniTask Execute(int characterUnitId, CancellationToken ct)
     {
-        // Async MoveNext: 2228 bytes, 118 blocks, 48 conditional branches.
+        // Async MoveNext: 2180 bytes, 115 blocks, 45 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Mysekai.NPCAloneAction.NPCAloneActionController.CreateStartLuaMethod x1
         // Async call: Sekai.Mysekai.NPCAloneAction.NPCAloneActionController.GetTextContent x1
@@ -527,11 +521,11 @@ class NPCAloneActionController
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item x1
         // Async call: System.String.Format x1
         // Async call: System.String.IsNullOrEmpty x1
-        // Generated implementations: 2, 2240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -542,7 +536,7 @@ class NPCAloneActionController
 
     private static NPCAvatarPresenter FindNPCCharacter(long characterUnitId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -625,7 +619,7 @@ class NPCAloneActionController
 
     B2:
         Mysekai.NPCAloneAction.NPCAloneActionController.FindNPCCharacter(/* … */);
-        if (x0 == 0) goto B6;
+        if (x0 == 0) goto B10;
 
     B3:
         _ = Mysekai.NPCAvatarPresenter.Position;
@@ -641,11 +635,11 @@ class NPCAloneActionController
         Mysekai.NPCAloneAction.NPCAloneActionController.FindNPCCharacter(/* … */);
         if (x0 != 0) goto B3;
 
-    B6:
-        if (w8 != 0) goto B8;
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B8:
+    B11:
 
     B9:
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -654,7 +648,7 @@ class NPCAloneActionController
 
     private UniTask<string> GetTextContent(int characterUnitId, CancellationToken ct)
     {
-        // Async MoveNext: 1204 bytes, 56 blocks, 19 conditional branches.
+        // Async MoveNext: 1196 bytes, 56 blocks, 19 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsset_Old<object> x1
@@ -662,17 +656,17 @@ class NPCAloneActionController
         // Async call: System.String.Concat x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.TextAsset.get_text x1
-        // Generated implementations: 2, 1296 bytes total.
+        // Generated implementations: 2, 1288 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -687,7 +681,7 @@ class NPCAloneActionController
         if (w8 == 0) goto B5;
 
     B2:
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B20;
         goto B19;
 
     B4:
@@ -699,14 +693,9 @@ class NPCAloneActionController
         UnresolvedCall();
         if (x0 == 0) goto B19;
 
-    B6:
+    B20:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B8;
-
-    B7:
-        return;
-
-    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         if (w8 == 0) goto B17;
         if ((w8 & (1UL << 0)) == 0) goto B18;
 
@@ -729,6 +718,8 @@ class NPCAloneActionController
         if (ArmCondition.NE) goto B7;
         Mysekai.NPCAvatarPresenter.HideEmoticonAsync(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B7:
         return;
 
     B17:
@@ -750,7 +741,7 @@ class NPCAloneActionController
         if (w8 == 0) goto B5;
 
     B2:
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B22;
         goto B21;
 
     B4:
@@ -765,14 +756,9 @@ class NPCAloneActionController
         UnresolvedCall();
         if (x0 == 0) goto B21;
 
-    B6:
+    B22:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B8;
-
-    B7:
-        return;
-
-    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         if (w8 == 0) goto B12;
         if ((w8 & (1UL << 0)) == 0) goto B13;
 
@@ -808,8 +794,10 @@ class NPCAloneActionController
         _ = Mysekai.NPCAvatarPresenter.CurrentSiteType;
         UnresolvedCall();
         CallConstructor<Mysekai.TweetHUDEvent>(/* … */);
-        if (x20 == 0) goto B21;
+        if (x21 == 0) goto B21;
         Mysekai.EventDispatcher.Publish(/* … */);
+
+    B7:
         return;
 
     B21:
@@ -832,10 +820,10 @@ class NPCAloneActionController
     B2:
         UnresolvedCall();
         CallConstructor<XLua.LuaEnv>(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<XLua.LuaEnv.CustomLoader>(/* … */);
@@ -901,8 +889,8 @@ class NPCAloneActionController
         if (w8 == 0) goto B5;
 
     B2:
-        if (x0 != 0) goto B6;
-        goto B23;
+        if (x0 != 0) goto B35;
+        goto B39;
 
     B4:
         UnresolvedCall();
@@ -915,23 +903,55 @@ class NPCAloneActionController
 
     B5:
         UnresolvedCall();
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B39;
 
-    B6:
+    B35:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         if (w8 == 0) goto B21;
         if ((w8 & (1UL << 0)) == 0) goto B22;
 
     B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B39;
 
     B10:
         _ = Mysekai.GameStateManager.CurrentType;
         // cmp w0, #5
         if (ArmCondition.EQ) goto B30;
-        if (w8 == 0) goto B24;
+        if (w8 == 0) goto B40;
+        Mysekai.NPCAloneAction.NPCAloneActionController.GetTargetPosition(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+
+    B25:
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        if ((w8 & (1UL << 0)) != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        goto B30;
+
+    B21:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+
+    B22:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B10;
+
+    B39:
+        UnresolvedCall();
+
+    B40:
+        UnresolvedCall();
         Mysekai.NPCAloneAction.NPCAloneActionController.GetTargetPosition(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B25;
 
@@ -951,43 +971,11 @@ class NPCAloneActionController
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B20:
+    B41:
         CP.LogUtility.LogError(/* … */);
-        goto B30;
-
-    B21:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-
-    B22:
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B10;
-
-    B23:
-        UnresolvedCall();
-
-    B24:
-        UnresolvedCall();
-        Mysekai.NPCAloneAction.NPCAloneActionController.GetTargetPosition(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
-
-    B25:
-        if (w8 != 0) goto B27;
-        UnresolvedCall();
-
-    B27:
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask(/* … */);
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
     B30:
         return;
@@ -1020,7 +1008,7 @@ class NPCAloneActionController
 
     private static IEnumerator NPCLookAtBodyWait(long characterUnitId, Vector3 targetPosition, float time)
     {
-        // Generated implementations: 6, 688 bytes total.
+        // Generated implementations: 6, 764 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1043,10 +1031,10 @@ class NPCAloneActionController
         // Async call: UnityEngine.Debug.LogError x1
         // Async call: XLua.LuaTable.Get<__Il2CppFullySharedGenericType> x1
         // Generated implementations: 3, 1700 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1061,7 +1049,7 @@ class NPCAloneActionController
         if (w8 == 0) goto B5;
 
     B2:
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B20;
         goto B19;
 
     B4:
@@ -1073,14 +1061,9 @@ class NPCAloneActionController
         UnresolvedCall();
         if (x0 == 0) goto B19;
 
-    B6:
+    B20:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B8;
-
-    B7:
-        return;
-
-    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         if (w8 == 0) goto B17;
         if ((w8 & (1UL << 0)) == 0) goto B18;
 
@@ -1103,6 +1086,8 @@ class NPCAloneActionController
         if (ArmCondition.NE) goto B7;
         Mysekai.NPCAvatarPresenter.ShowEmoticonAsync(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B7:
         return;
 
     B17:
@@ -1124,7 +1109,7 @@ class NPCAloneActionController
         if (w8 == 0) goto B5;
 
     B2:
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B22;
         goto B21;
 
     B4:
@@ -1138,14 +1123,9 @@ class NPCAloneActionController
         UnresolvedCall();
         if (x0 == 0) goto B21;
 
-    B6:
+    B22:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B8;
-
-    B7:
-        return;
-
-    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         if (w8 == 0) goto B12;
         if ((w8 & (1UL << 0)) == 0) goto B13;
 
@@ -1181,8 +1161,10 @@ class NPCAloneActionController
         _ = Mysekai.NPCAvatarPresenter.CurrentSiteType;
         UnresolvedCall();
         CallConstructor<Mysekai.TweetHUDEvent>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x22 == 0) goto B21;
         Mysekai.EventDispatcher.Publish(/* … */);
+
+    B7:
         return;
 
     B21:
@@ -1191,7 +1173,7 @@ class NPCAloneActionController
 
     public static IEnumerator WaitLookAtBody(int characterUnitId, int targetCharacterUnitId, int time)
     {
-        // Generated implementations: 6, 952 bytes total.
+        // Generated implementations: 6, 968 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

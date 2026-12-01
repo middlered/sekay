@@ -10,12 +10,12 @@ class MasterLessonResultRewardCell
 
     public void Setup(MasterMasterLessonAchieveResource[] masterLessonAchieveResources)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x1 == 0) goto B35;
+    B38:
+        if (x22 == 0) goto B35;
         // cmp w8, #1
         if (ArmCondition.LT) goto B36;
         goto B7;
@@ -57,7 +57,7 @@ class MasterLessonResultRewardCell
         UIPartsItemThumbnail.set_Interactable(/* … */);
         // cmp w8, #2
         if (ArmCondition.LT) goto B5;
-        goto B22;
+        goto B40;
 
     B20:
         UnresolvedCall();
@@ -68,14 +68,11 @@ class MasterLessonResultRewardCell
         // cmp w8, #2
         if (ArmCondition.LT) goto B5;
 
-    B22:
+    B40:
         goto B25;
 
-    B23:
-        UIPartsItemThumbnail.set_Interactable(/* … */);
-
-    B24:
-        // cmp x9, x8
+    B41:
+        // cmp x26, x8
         if (ArmCondition.GE) goto B5;
 
     B25:
@@ -98,22 +95,24 @@ class MasterLessonResultRewardCell
         CallIndirect(x9);
         if (w8 == 0) goto B33;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B24;
-        goto B34;
+        if (w0 == 0) goto B41;
+        goto B43;
 
     B33:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B24;
+        if (w0 == 0) goto B41;
 
-    B34:
-        if (x22 != 0) goto B23;
-
-    B35:
-        UnresolvedCall();
+    B43:
+        if (x22 == 0) goto B35;
+        UIPartsItemThumbnail.set_Interactable(/* … */);
+        goto B41;
 
     B36:
         return;
+
+    B35:
+        UnresolvedCall();
     }
 
     public void Setup(MasterResourceBox box)
@@ -191,14 +190,14 @@ class MasterLessonResultRewardCell
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
 
-    B10:
-        if (x21 == 0) goto B14;
+    B15:
+        if (x20 == 0) goto B14;
         TailCall(Sekai.UIPartsItemThumbnail.set_Interactable);
 
     B12:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B15;
 
     B13:
         return;

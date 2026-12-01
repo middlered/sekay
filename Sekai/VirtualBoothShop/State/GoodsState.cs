@@ -59,24 +59,24 @@ class GoodsState
         VirtualShopUtility.GetBoothShopsInCurrentVirtualLive(/* … */);
         if (x0 == 0) goto B16;
         if (w8 == 0) goto B16;
-        if (w8 == 0) goto B7;
-        if (x20 != 0) goto B11;
-        goto B8;
+        if (w9 == 0) goto B45;
+        if (x19 != 0) goto B49;
+        goto B46;
 
-    B7:
+    B45:
         UnresolvedCall();
-        if (x20 != 0) goto B11;
+        if (x19 != 0) goto B49;
 
-    B8:
-        if (w9 != 0) goto B10;
+    B46:
+        if (w10 != 0) goto B48;
         UnresolvedCall();
 
-    B10:
+    B48:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B49:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B16;
         VirtualShopUtility.GetVirtualShopItemsOf(/* … */);
@@ -126,6 +126,9 @@ class GoodsState
         if (x8 == 0) goto B40;
         goto B30;
 
+    B50:
+        UnresolvedCall();
+
     B29:
         if (x8 == 0) goto B40;
 
@@ -145,9 +148,7 @@ class GoodsState
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<VirtualShop.VirtualShopItemCell.ViewData>(/* … */);
-        if (x20 == 0) goto B40;
-        UnresolvedCall();
-        goto B29;
+        if (x20 != 0) goto B50;
 
     B40:
         UnresolvedCall();
@@ -158,7 +159,7 @@ class GoodsState
 
     public override void OnEnter()
     {
-        // Generated implementations: 1, 216 bytes total.
+        // Generated implementations: 1, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -222,10 +223,10 @@ class GoodsState
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.String.op_Equality x5
         // Generated implementations: 3, 2160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

@@ -31,12 +31,31 @@ class MultiLivePlayerDeckCardView
         if (x20 == 0) goto B37;
         // cmp w8, #8
         if (ArmCondition.NE) goto B36;
-        // cmp w8, #5
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B44;
+        if (w8 == 0) goto B48;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B17;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B50;
         goto B19;
 
-    B7:
+    B44:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B49;
+        // cmp w8, #5
+        if (ArmCondition.EQ) goto B18;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B50;
+        goto B19;
+
+    B48:
+        goto B19;
+
+    B49:
+        goto B19;
+
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         if (x21 == 0) goto B37;
@@ -53,10 +72,11 @@ class MultiLivePlayerDeckCardView
     B13:
         CP.LogUtility.LogError(/* … */);
         goto B20;
+
+    B17:
         goto B19;
-        goto B19;
-        goto B19;
-        goto B19;
+
+    B18:
 
     B19:
 
@@ -72,11 +92,11 @@ class MultiLivePlayerDeckCardView
         if (x21 == 0) goto B37;
         AssetManager.LoadAssetBundle(/* … */);
         if (x8 == 0) goto B37;
-        if (x22 == 0) goto B31;
-        if (w8 != 0) goto B29;
+        if (x0 == 0) goto B31;
+        if (w9 != 0) goto B54;
         UnresolvedCall();
 
-    B29:
+    B54:
         AssetBundleNames.GetMemberCutoutFileName(/* … */);
         if (x21 != 0) goto B34;
         goto B37;
@@ -121,7 +141,7 @@ class MultiLivePlayerDeckCardView
 
     public void Setup(CardDeckCutOutViewDataBase data, MultiLivePlayerDeckCardView.Size size, bool isRarityActive, bool isParamActive, bool isAttributeActive, bool isMasterLvActive)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -135,7 +155,7 @@ class MultiLivePlayerDeckCardView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B47:
         UnresolvedCall();
         if (x0 == 0) goto B42;
         CardViewDataBase.ExistsCard(/* … */);
@@ -161,10 +181,10 @@ class MultiLivePlayerDeckCardView
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B42;
         if (x8 == 0) goto B42;
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B50;
         UnresolvedCall();
 
-    B18:
+    B50:
         AssetBundleNames.GetMemberCutOutName(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -190,7 +210,6 @@ class MultiLivePlayerDeckCardView
         if (x8 == 0) goto B42;
         CallIndirect(x9);
         if (x24 == 0) goto B42;
-        // cmp w28, #0
         UIPartsCardInfoView.Refresh(/* … */);
         if (x0 == 0) goto B42;
         UIPartsCardInfoView.SetActiveRarity(/* … */);

@@ -21,19 +21,19 @@ class RankLiveLoadingContent
 
     public void UpdateProgress(float progress)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MultiLiveLoadingPlayerCell.UpdateProgress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public float get_Progress()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MultiLiveLoadingPlayerCell.get_Progress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -10,7 +10,7 @@ class BeginnerMissionView
 
     public void CreateMissionList()
     {
-        // Generated implementations: 3, 124 bytes total.
+        // Generated implementations: 3, 132 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -53,27 +53,27 @@ class BeginnerMissionView
         // cmp w0, #1
         if (ArmCondition.LT) goto B22;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (x0 == 0) goto B122;
+        if (x0 == 0) goto B121;
         System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B202;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
-        goto B13;
+        goto B203;
 
-    B11:
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+    B202:
+        if ((w9 & (1UL << 0)) != 0) goto B203;
 
     B12:
         UnresolvedCall();
 
-    B13:
+    B203:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B112;
+        if (x22 == 0) goto B111;
         _ = MasterBeginnerMission.BeginnerMissionCategory;
         if (w0 != 0) goto B17;
         MissionUtility.GetBeginnerMissionViewData(/* … */);
@@ -90,10 +90,11 @@ class BeginnerMissionView
 
     B19:
 
-    B20:
+    B204:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 != 0) goto B123;
-        goto B23;
+        if (x22 == 0) goto B23;
+        UnresolvedCall();
+        goto B199;
 
     B22:
 
@@ -103,12 +104,12 @@ class BeginnerMissionView
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (w8 == 0) goto B26;
-        if (x25 != 0) goto B30;
+        if (x25 != 0) goto B206;
         goto B27;
 
     B26:
         UnresolvedCall();
-        if (x25 != 0) goto B30;
+        if (x25 != 0) goto B206;
 
     B27:
         if (w9 != 0) goto B29;
@@ -119,24 +120,24 @@ class BeginnerMissionView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B30:
+    B206:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B115;
-        if (x9 == 0) goto B35;
+        if (x9 == 0) goto B207;
 
     B33:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B36;
         if (ArmCondition.NE) goto B33;
 
-    B35:
+    B207:
         UnresolvedCall();
-        goto B37;
+        goto B208;
 
     B36:
 
-    B37:
-        CallIndirect(x8);
+    B208:
+        CallIndirect(x9);
 
     B38:
         if (x24 == 0) goto B107;
@@ -209,12 +210,12 @@ class BeginnerMissionView
     B68:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B85;
-        if ((w9 & (1UL << 0)) != 0) goto B72;
+        if ((w9 & (1UL << 0)) != 0) goto B209;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B73;
         goto B74;
 
-    B72:
+    B209:
         if ((w9 & (1UL << 0)) != 0) goto B74;
 
     B73:
@@ -224,19 +225,19 @@ class BeginnerMissionView
         UnresolvedCall();
         UnresolvedCall();
         if (x24 == 0) goto B110;
-        if (w8 == 0) goto B68;
-        if (x0 == 0) goto B82;
+        if ((w8 & (1UL << 0)) == 0) goto B68;
+        if (x0 == 0) goto B213;
         _ = UserMissionStatus.IsReceived;
         if ((w0 & (1UL << 0)) == 0) goto B84;
-        if (x0 == 0) goto B111;
+        if (x0 == 0) goto B112;
         _ = UserMissionStatus.IsAchieved;
         if ((w0 & (1UL << 0)) == 0) goto B68;
-        if (x22 == 0) goto B124;
+        if (x0 == 0) goto B124;
         UnresolvedCall();
         goto B68;
 
-    B82:
-        if (x22 == 0) goto B121;
+    B213:
+        if (x0 == 0) goto B122;
         UnresolvedCall();
         goto B68;
 
@@ -248,9 +249,9 @@ class BeginnerMissionView
     B86:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x24 != 0) goto B118;
-        // cmp w19, #0xe
+        // cmp w22, #0xe
         if (ArmCondition.EQ) goto B89;
-        if (w19 != 0) goto B106;
+        if (w22 != 0) goto B106;
 
     B89:
         if (w8 == 0) goto B92;
@@ -274,12 +275,12 @@ class BeginnerMissionView
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B99;
-        if (x24 != 0) goto B103;
+        if (x24 != 0) goto B217;
         goto B100;
 
     B99:
         UnresolvedCall();
-        if (x24 != 0) goto B103;
+        if (x24 != 0) goto B217;
 
     B100:
         if (w9 != 0) goto B102;
@@ -290,7 +291,7 @@ class BeginnerMissionView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B103:
+    B217:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x23 == 0) goto B119;
@@ -367,10 +368,6 @@ class BeginnerMissionView
         UnresolvedCall();
         goto B199;
 
-    B123:
-        UnresolvedCall();
-        goto B199;
-
     B124:
         UnresolvedCall();
         goto B199;
@@ -379,15 +376,15 @@ class BeginnerMissionView
         goto B161;
         goto B161;
         goto B161;
-        goto B161;
-        goto B161;
-        goto B161;
-        goto B161;
+        goto B183;
+        goto B183;
         goto B183;
         goto B183;
         goto B161;
-        goto B183;
-        goto B183;
+        goto B161;
+        goto B161;
+        goto B161;
+        goto B161;
         goto B161;
         goto B161;
         goto B161;
@@ -416,14 +413,14 @@ class BeginnerMissionView
         goto B175;
         goto B175;
         goto B175;
-        goto B175;
-        goto B175;
-        goto B175;
-        goto B175;
+        goto B183;
         goto B183;
         goto B183;
         goto B175;
-        goto B183;
+        goto B175;
+        goto B175;
+        goto B175;
+        goto B175;
         goto B183;
         goto B183;
 
@@ -432,7 +429,7 @@ class BeginnerMissionView
         if (ArmCondition.NE) goto B178;
         UnresolvedCall();
         UnresolvedCall();
-        goto B20;
+        goto B204;
 
     B178:
         UnresolvedCall();
@@ -529,12 +526,12 @@ class BeginnerMissionView
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B67:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -662,13 +659,13 @@ class BeginnerMissionView
 
     public void Initialize(Action<BeginnerMissionCell.ViewData, bool> onClickCell)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -777,7 +774,7 @@ class BeginnerMissionView
 
     public BeginnerMissionCell.ViewData SetContentFirstIndex(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

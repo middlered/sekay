@@ -15,15 +15,15 @@ class NPCAvatarCutSceneObjective
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 1232 bytes, 75 blocks, 33 conditional branches.
+        // Async MoveNext: 1188 bytes, 72 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1340 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1296 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

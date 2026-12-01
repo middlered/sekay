@@ -53,12 +53,12 @@ class EventResultScoreBonusCalculator
         if ((w0 & (1UL << 0)) == 0) goto B35;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B75:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -162,39 +162,39 @@ class EventResultScoreBonusCalculator
 
     B49:
         UnresolvedCall();
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
 
-    B71:
+    B76:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B74;
+        if (ArmCondition.NE) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B36;
         UnresolvedCall();
 
-    B74:
+    B79:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -202,7 +202,7 @@ class EventResultScoreBonusCalculator
 
     public float GetHonorBonusRate(int eventId, MasterCard masterCard)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -218,12 +218,12 @@ class EventResultScoreBonusCalculator
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B26;
         if (w8 == 0) goto B6;
-        if (x22 != 0) goto B10;
+        if (x22 != 0) goto B27;
         goto B7;
 
     B6:
         UnresolvedCall();
-        if (x22 != 0) goto B10;
+        if (x22 != 0) goto B27;
 
     B7:
         if (w9 != 0) goto B9;
@@ -234,10 +234,10 @@ class EventResultScoreBonusCalculator
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B27:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B25;
         if (x21 == 0) goto B25;
+        if (x20 == 0) goto B25;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B26;
         MasterDataManager.GetMasterEventHonorBonus(/* … */);
@@ -248,18 +248,19 @@ class EventResultScoreBonusCalculator
     B15:
 
     B16:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B18:
+    B29:
         UnresolvedCall();
-        if (w8 == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:

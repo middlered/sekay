@@ -5,12 +5,12 @@ class Grid2DFaceUber
 {
     static Grid2DFaceUber()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         TailCall(Unresolved);
@@ -135,20 +135,16 @@ class Grid2DFaceUber
 
     private Vector3 GetGridNormal(GridType gridType)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         // cmp w8, #5
         if (ArmCondition.HS) goto B4;
-
-    B2:
         return Result();
-
-    B3:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        // cmp w8, #5
-        if (ArmCondition.LO) goto B2;
 
     B4:
         UnresolvedCall();
@@ -191,24 +187,29 @@ class Grid2DFaceUber
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B4;
+        if (w0 == 0) goto B64;
 
     B3:
         UnresolvedCall();
         CallConstructor<UnityEngine.Mesh>(/* … */);
 
-    B4:
+    B64:
         Mysekai.ValueObjectConvertExtensions.GetLocation(/* … */);
         Mysekai.ValueObjectConvertExtensions.GetLocation(/* … */);
         Mysekai.HUD.Grid2DFaceUber.GetGridNormal(/* … */);
         Mysekai.ValueObjectConvertExtensions.ToGrid2D(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
 
-    B6:
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B62;
-        TailJumpIndirect(x10);
+    B65:
+        // cmp w21, #2
+        if (ArmCondition.LE) goto B74;
+        // cmp w21, #3
+        if (ArmCondition.EQ) goto B8;
+        // cmp w21, #4
+        if (ArmCondition.EQ) goto B26;
+        // cmp w21, #5
+        if (ArmCondition.NE) goto B62;
         if (x8 == 0) goto B61;
         if (w9 == 0) goto B60;
         // cmp w9, #1
@@ -226,7 +227,13 @@ class Grid2DFaceUber
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B3;
-        goto B4;
+        goto B64;
+
+    B74:
+        // cmp w21, #1
+        if (ArmCondition.EQ) goto B82;
+        // cmp w21, #2
+        if (ArmCondition.NE) goto B62;
         if (x8 == 0) goto B61;
         if (w9 == 0) goto B60;
         // cmp w9, #1
@@ -234,13 +241,17 @@ class Grid2DFaceUber
         // cmp w9, #3
         if (ArmCondition.LS) goto B60;
         goto B31;
+
+    B8:
         if (x8 == 0) goto B61;
         if (w9 == 0) goto B60;
         // cmp w9, #1
         if (ArmCondition.EQ) goto B60;
         // cmp w9, #3
         if (ArmCondition.LS) goto B60;
-        goto B40;
+        goto B41;
+
+    B26:
         if (x8 == 0) goto B61;
         if (w9 == 0) goto B60;
         // cmp w9, #1
@@ -254,14 +265,14 @@ class Grid2DFaceUber
         // cmp w9, #2
         if (ArmCondition.LS) goto B60;
         goto B45;
+
+    B82:
         if (x8 == 0) goto B61;
         if (w9 == 0) goto B60;
         // cmp w9, #1
         if (ArmCondition.EQ) goto B60;
         // cmp w9, #3
         if (ArmCondition.LS) goto B60;
-
-    B40:
 
     B41:
         if (x8 == 0) goto B61;
@@ -324,7 +335,7 @@ class Grid2DFaceUber
 
     private static Color32 PackGridFillState(GridFillState state)
     {
-        // Generated implementations: 1, 140 bytes total.
+        // Generated implementations: 1, 128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -361,16 +372,17 @@ class Grid2DFaceUber
     B15:
         // cmp w21, w9
         if (ArmCondition.HS) goto B20;
-        if (w8 == 0) goto B18;
-        // cmp w15, #0
+        if (w8 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B23;
+        // cmp w14, #0
         // cmp w8, #0x40
         // cmp w8, #0x20
         // cmp w8, #0x10
         // cmp w8, #8
         // cmp w8, #4
-        // cmp w8, #2
 
-    B18:
+    B23:
         // tst w8, #1
         return Result();
 
@@ -409,17 +421,17 @@ class Grid2DFaceUber
 
     B9:
         if (x8 == 0) goto B31;
-        if (w8 == 0) goto B15;
-        if (w22 == 0) goto B16;
+        if (w8 == 0) goto B33;
+        if ((w22 & (1UL << 0)) == 0) goto B16;
 
     B12:
         if (x20 == 0) goto B31;
         if (x8 != 0) goto B18;
         goto B31;
 
-    B15:
+    B33:
         UnresolvedCall();
-        if (w22 != 0) goto B12;
+        if ((w22 & (1UL << 0)) != 0) goto B12;
 
     B16:
         if (x20 == 0) goto B31;
@@ -595,62 +607,57 @@ class Grid2DFaceUber
     B6:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B16;
-        if (x8 == 0) goto B19;
-        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if (x8 == 0) goto B74;
+        if ((w8 & (1UL << 0)) == 0) goto B75;
 
     B9:
-        if (w8 == 0) goto B21;
+        if (w8 == 0) goto B76;
 
-    B10:
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+    B72:
+        if ((w8 & (1UL << 0)) != 0) goto B77;
 
-    B11:
+    B73:
         UnresolvedCall();
+        goto B12;
 
-    B12:
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        CP.LogUtility.LogError(/* … */);
-        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        if (w8 == 0) goto B23;
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B24;
-
-    B16:
-        if (w8 == 0) goto B26;
-
-    B17:
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B27;
-        goto B36;
-
-    B19:
+    B74:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B9;
 
-    B20:
+    B75:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B72;
 
-    B21:
+    B76:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B73;
 
-    B23:
+    B77:
+
+    B12:
+        if (w8 != 0) goto B78;
         UnresolvedCall();
+
+    B78:
+        CP.LogUtility.LogError(/* … */);
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B80;
+        UnresolvedCall();
+
+    B80:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B16;
-
-    B24:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B53;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+
+    B16:
+        if (w8 == 0) goto B26;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B27;
+        goto B36;
 
     B26:
         UnresolvedCall();

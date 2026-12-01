@@ -5,7 +5,7 @@ class MovieMaterialPlayer
 {
     public MovieMaterialPlayer()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15,12 +15,12 @@ class MovieMaterialPlayer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.MovieMaterialPlayer.MovieMaterialContainer>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.MovieMaterialPlayer.MovieMaterialContainer>(/* … */);
         UnresolvedCall();
         UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
@@ -140,15 +140,15 @@ class MovieMaterialPlayer
 
     B2:
         if (x8 == 0) goto B34;
-        if (x21 == 0) goto B34;
+        if (x20 == 0) goto B34;
         if (x8 == 0) goto B30;
         if (w8 == 0) goto B35;
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B39;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
         goto B30;
 
-    B9:
+    B39:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B30;
@@ -156,12 +156,12 @@ class MovieMaterialPlayer
     B10:
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B35;
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B42;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
         goto B30;
 
-    B14:
+    B42:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B30;
@@ -170,7 +170,7 @@ class MovieMaterialPlayer
         if (w9 == 0) goto B35;
         if (x8 == 0) goto B34;
         // cmp w9, #1
-        if (ArmCondition.LS) goto B35;
+        if (ArmCondition.EQ) goto B35;
         if (x9 == 0) goto B34;
         if (x10 == 0) goto B34;
         if (x10 == 0) goto B34;

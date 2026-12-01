@@ -5,10 +5,10 @@ class IntensityMixerBehaviour
 {
     public IntensityMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Timeline.Common.ShaderProperty.ShaderPropertyControlGroupMixerBehaviourBase<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -119,9 +119,9 @@ class IntensityMixerBehaviour
     B2:
         if (x19 == 0) goto B11;
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B12;
-        // cmp w20, #1
         if (ArmCondition.EQ) goto B17;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B12;
         if (w20 != 0) goto B11;
         if (x9 == 0) goto B33;
 

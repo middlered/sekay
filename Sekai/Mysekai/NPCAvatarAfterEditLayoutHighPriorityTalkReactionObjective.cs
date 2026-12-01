@@ -19,7 +19,7 @@ class NPCAvatarAfterEditLayoutHighPriorityTalkReactionObjective
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 2584 bytes, 181 blocks, 69 conditional branches.
+        // Async MoveNext: 2504 bytes, 175 blocks, 63 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Mysekai.FixtureController.get_GlobalPosition x1
@@ -35,11 +35,11 @@ class NPCAvatarAfterEditLayoutHighPriorityTalkReactionObjective
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ShowEmoticonAsync x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 2596 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2516 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

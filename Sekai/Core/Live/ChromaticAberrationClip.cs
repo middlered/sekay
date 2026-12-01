@@ -5,26 +5,26 @@ class ChromaticAberrationClip
 {
     public ChromaticAberrationClip()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceVector2Blend>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceVector2Blend>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:

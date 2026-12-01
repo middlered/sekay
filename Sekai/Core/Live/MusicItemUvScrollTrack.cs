@@ -67,12 +67,13 @@ class MusicItemUvScrollTrack
 
     protected override void OnBeforeTrackSerialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         UnityEngine.Timeline.TrackAsset.OnBeforeTrackSerialize(/* … */);
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         Timeline.Common.TrackAssetExtensions.FindIndex(/* … */);
         if ((x0 & (1UL << 63)) != 0) goto B7;
         if ((w8 & (1UL << 0)) != 0) goto B6;

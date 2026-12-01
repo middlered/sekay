@@ -79,7 +79,7 @@ class MasterCharacterArchiveVoiceModel
 
     public bool ContainsTag(CharacterArchiveVoiceTagType tagType)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -254,7 +254,7 @@ class MasterCharacterArchiveVoiceModel
         if (x19 == 0) goto B7;
         UnresolvedCall();
         CallConstructor<MasterCharacterArchiveVoiceModel>(/* … */);
-        goto B17;
+        return Result();
 
     B7:
         if (x8 == 0) goto B21;
@@ -272,13 +272,11 @@ class MasterCharacterArchiveVoiceModel
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B16:
+    B24:
         CP.LogUtility.LogError(/* … */);
-
-    B17:
         return Result();
 
     B18:
@@ -324,37 +322,37 @@ class MasterCharacterArchiveVoiceModel
 
     public string get_AssetName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_DisplayPhrase()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_DisplayPhrase2()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public long get_DisplayStartAt()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -366,11 +364,11 @@ class MasterCharacterArchiveVoiceModel
 
     public bool get_ExistsUnitType()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp x8, #0
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -405,46 +403,46 @@ class MasterCharacterArchiveVoiceModel
 
     public int get_ExternalId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_GameCharacterId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_GroupId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_Id()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsNextGrade()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

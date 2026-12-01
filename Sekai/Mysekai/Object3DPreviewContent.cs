@@ -23,14 +23,14 @@ class Object3DPreviewContent
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B6;
         UnityEngine.Transform.set_localRotation(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
         if (x22 == 0) goto B6;
-        // fcmp s1, s2
-        // fcmp s1, s4
-        // fcmp s1, s2
+        // fcmp s2, s3
+        // fcmp s2, s3
+        // fcmp s2, s3
         TailCall(UnityEngine.Transform.set_localScale);
 
     B6:
@@ -172,36 +172,42 @@ class Object3DPreviewContent
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B12;
         UnityEngine.GameObject.SetActive(/* … */);
         if (w8 == 0) goto B7;
         // cmp w9, #0x3e9
         if (ArmCondition.GE) goto B8;
-        goto B11;
+
+    B16:
+        _ = UnityEngine.Component.transform;
+        if (w9 == 0) goto B20;
+
+    B17:
+        if (x0 == 0) goto B12;
+
+    B18:
+        TailCall(UnityEngine.Transform.set_position);
 
     B7:
         UnresolvedCall();
         // cmp w9, #0x3e9
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B16;
 
     B8:
-        if (w9 != 0) goto B10;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B10:
-
-    B11:
+    B19:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B17;
+
+    B20:
         UnresolvedCall();
+        if (x19 != 0) goto B18;
 
-    B13:
-        if (x19 == 0) goto B15;
-        TailCall(UnityEngine.Transform.set_position);
-
-    B15:
+    B12:
         UnresolvedCall();
     }
 

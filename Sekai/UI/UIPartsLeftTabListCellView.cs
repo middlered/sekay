@@ -15,10 +15,10 @@ class UIPartsLeftTabListCellView
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -33,19 +33,19 @@ class UIPartsLeftTabListCellView
 
     public void SetActiveText(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetAttentionBadge(bool showsBadge)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -57,21 +57,12 @@ class UIPartsLeftTabListCellView
     B2:
         if (x0 == 0) goto B12;
         UI.CustomImage.SetActive(/* … */);
-        if ((w20 & (1UL << 0)) == 0) goto B7;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
-
-    B6:
-        goto B10;
-
-    B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
 
     B10:
         if (x19 == 0) goto B12;
+        // cmp w20, #0
         TailJumpIndirect(x2);
 
     B12:
@@ -105,7 +96,7 @@ class UIPartsLeftTabListCellView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B25;
         _ = UnityEngine.GameObject.activeSelf;
-        if ((w0 & (1UL << 0)) != 0) goto B27;
+        if ((w0 & (1UL << 0)) != 0) goto B30;
         if (x0 == 0) goto B25;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B25;
@@ -113,9 +104,24 @@ class UIPartsLeftTabListCellView
         if (x0 == 0) goto B25;
         UI.UIPartsCommonBalloon.Initialize(/* … */);
 
-    B27:
+    B30:
+        if (x20 == 0) goto B25;
         if (x0 == 0) goto B25;
-        TailCall(Sekai.UI.UIPartsCommonBalloon.Setup);
+        UI.CustomTextMesh.SetText(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
+        CallIndirect(x9);
+
+    B34:
+        UI.UIPartsCommonBalloon.SetCanvas(/* … */);
+        if (x0 == 0) goto B25;
+        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
+        if (x0 == 0) goto B37;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B37:
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        TailCall(Unresolved);
 
     B22:
         if (x0 == 0) goto B25;
@@ -239,10 +245,10 @@ class UIPartsLeftTabListCellView
 
     public void SetText(string name)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

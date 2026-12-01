@@ -307,19 +307,19 @@ class ProfileCardWorkSpaceView
 
     public void UpdateHorizontalLine(Vector3 centerPosition)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_localPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UpdateVericalLine(Vector3 centerPosition)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_localPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -58,12 +58,12 @@ class SoloResultBaseState
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B19:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -169,12 +169,12 @@ class SoloResultBaseState
 
     public virtual UniTask OnExiting()
     {
-        // Async MoveNext: 208 bytes, 10 blocks, 6 conditional branches.
-        // Generated implementations: 2, 220 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 200 bytes, 10 blocks, 5 conditional branches.
+        // Generated implementations: 2, 212 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -191,10 +191,10 @@ class SoloResultBaseState
         // Async call: Sekai.ScreenLayerLiveResultBase.SetOverlayButtonEvent x2
         // Async call: System.Action..ctor x3
         // Generated implementations: 2, 720 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -216,10 +216,10 @@ class SoloResultBaseState
 
     protected void SetupOverlayButton(Action onClick)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerLiveResultBase.SetOverlayButtonEvent);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

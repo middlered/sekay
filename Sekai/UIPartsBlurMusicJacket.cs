@@ -63,10 +63,10 @@ class UIPartsBlurMusicJacket
         _ = UnityEngine.Object.name;
         if (x23 == 0) goto B20;
         UnityEngine.Object.set_name(/* … */);
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B17:
+    B22:
         UnityEngine.Graphics.Blit(/* … */);
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
@@ -116,10 +116,10 @@ class UIPartsBlurMusicJacket
         if (w0 == 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B14:
+    B18:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -144,21 +144,21 @@ class UIPartsBlurMusicJacket
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B6;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B6;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B6;
         _ = UnityEngine.RectTransform.rect;
         _ = UnityEngine.RectTransform.rect;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UIUtility.GetHoldedAspectScaleSize(/* … */);
         TailCall(UnityEngine.Transform.set_localScale);
 
-    B8:
+    B6:
         UnresolvedCall();
     }
 
@@ -170,31 +170,26 @@ class UIPartsBlurMusicJacket
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B6;
-        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B31;
+        if (x8 == 0) goto B31;
         _ = MasterMusicModel.Id;
         if (x22 == 0) goto B9;
         _ = MasterMusicModel.Id;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         goto B10;
 
-    B6:
-
-    B7:
-        return Result();
-
-    B8:
-        return Result();
+    B31:
+        goto B8;
 
     B9:
 
     B10:
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -203,20 +198,20 @@ class UIPartsBlurMusicJacket
     B15:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B17:
+    B33:
         UnresolvedCall();
         // cmp w21, w24
-        if (ArmCondition.NE) goto B7;
-        if (w8 == 0) goto B7;
+        if (ArmCondition.NE) goto B8;
+        if ((w9 & (1UL << 0)) == 0) goto B8;
         if (x0 == 0) goto B30;
         _ = MasterMusicVocalModel.Id;
         if (x19 == 0) goto B24;
         _ = MasterMusicVocalModel.Id;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B22:
         UnresolvedCall();
@@ -226,7 +221,7 @@ class UIPartsBlurMusicJacket
     B24:
         if ((w9 & (1UL << 0)) == 0) goto B22;
 
-    B25:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -235,13 +230,14 @@ class UIPartsBlurMusicJacket
     B27:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B29:
+    B36:
         UnresolvedCall();
         // cmp w20, w19
-        // ccmp w8, #0, #4, eq
+
+    B8:
         return Result();
 
     B30:
@@ -250,14 +246,14 @@ class UIPartsBlurMusicJacket
 
     private UniTaskVoid LoadJacketAsync(MasterMusicAllModel masterMusicAll)
     {
-        // Async MoveNext: 972 bytes, 59 blocks, 24 conditional branches.
+        // Async MoveNext: 928 bytes, 56 blocks, 21 conditional branches.
         // Async call: Sekai.AssetBundleNames.GetMusicJacketThumbnailName x1
         // Async call: Sekai.MusicUtility.GetJacketResourceInfo x1
         // Async call: Sekai.UIPartsBlurMusicJacket.LoadJacketAsync x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -267,7 +263,7 @@ class UIPartsBlurMusicJacket
 
     public UniTask LoadJacketAsync(string assetBundleName, string fileName)
     {
-        // Async MoveNext: 1492 bytes, 81 blocks, 31 conditional branches.
+        // Async MoveNext: 1452 bytes, 80 blocks, 30 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SystemUtility.SafeCallback x1
         // Async call: Sekai.LruAssetCache<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetHandle x1
@@ -276,10 +272,10 @@ class UIPartsBlurMusicJacket
         // Async call: Sekai.UIPartsBlurMusicJacket.Blur x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Object.op_Equality x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

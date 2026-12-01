@@ -5,10 +5,10 @@ class TileDataFactory
 {
     public static TileData Create()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
-    B2:
+    B10:
         if (x8 == 0) goto B8;
 
     B3:
@@ -19,11 +19,11 @@ class TileDataFactory
         Mysekai.TileData.Allocate(/* … */);
         return Result();
 
-    B6:
+    B11:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
 
-    B7:
+    B12:
         UnresolvedCall();
         if (x8 != 0) goto B3;
 

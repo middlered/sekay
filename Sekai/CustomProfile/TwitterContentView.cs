@@ -159,19 +159,19 @@ class TwitterContentView
 
     public string get_Value()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_Value(string value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(TMPro.TMP_InputField.set_text);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

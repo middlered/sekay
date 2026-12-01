@@ -25,11 +25,11 @@ class SkillTextViewAnimation
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B4:
-        if (x20 == 0) goto B16;
+    B19:
+        if (x0 == 0) goto B16;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B7;
         Core.Live.SkillTextViewThumbnail.SetActive(/* … */);
@@ -40,11 +40,11 @@ class SkillTextViewAnimation
 
     B9:
         if (x0 == 0) goto B11;
-        Core.Live.SkillTextViewThumbnail.ChangeAllAlpha(/* … */);
+        Core.Live.SkillTextViewThumbnail.FadeOutImmediate(/* … */);
 
     B11:
         if (x0 == 0) goto B13;
-        Core.Live.SkillTextViewThumbnail.ChangeAllAlpha(/* … */);
+        Core.Live.SkillTextViewThumbnail.FadeOutImmediate(/* … */);
 
     B13:
         if (x0 == 0) goto B16;
@@ -58,8 +58,8 @@ class SkillTextViewAnimation
 
     private void CreateAnimation()
     {
-        // Generated implementations: 5, 684 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 660 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -73,9 +73,9 @@ class SkillTextViewAnimation
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Live.SkillTextViewAnimation.<>c__DisplayClass22_0>(/* … */);
         if (x20 == 0) goto B24;
         UnresolvedCall();
         if (x0 == 0) goto B24;
@@ -88,10 +88,10 @@ class SkillTextViewAnimation
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.OnPlay<object>(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B8:
+    B26:
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback<__Il2CppFullySharedGenericType>>(/* … */);
         DG.Tweening.DOVirtual.Float(/* … */);
@@ -100,7 +100,8 @@ class SkillTextViewAnimation
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
         DG.Tweening.ShortcutExtensions.DOLocalMove(/* … */);
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
-        if (w9 == 0) goto B15;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B29;
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
@@ -111,14 +112,15 @@ class SkillTextViewAnimation
         if (x0 == 0) goto B24;
         Core.Live.SkillTextViewThumbnail.FadeIn(/* … */);
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        goto B31;
 
-    B14:
-        goto B16;
+    B29:
+        if (w8 != 0) goto B32;
+        UnresolvedCall();
 
-    B15:
-        if (w8 == 0) goto B23;
+    B31:
 
-    B16:
+    B32:
         DG.Tweening.ShortcutExtensions43.DOFade(/* … */);
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
         DG.Tweening.TweenSettingsExtensions.AppendInterval(/* … */);
@@ -128,7 +130,8 @@ class SkillTextViewAnimation
         DG.Tweening.TweenSettingsExtensions.Append(/* … */);
         DG.Tweening.ShortcutExtensions.DOLocalMoveX(/* … */);
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
-        if (w8 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         if (x0 == 0) goto B24;
         Core.Live.SkillTextViewThumbnail.FadeOut(/* … */);
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
@@ -170,38 +173,34 @@ class SkillTextViewAnimation
         DG.Tweening.TweenExtensions.Pause<object>(/* … */);
         TailCall(DG.Tweening.TweenSettingsExtensions.SetAutoKill<object>);
 
-    B23:
-        UnresolvedCall();
-        goto B14;
-
     B24:
         UnresolvedCall();
     }
 
     public void Execute(bool isEncore = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
-        if (x20 == 0) goto B9;
+    B12:
+        if (x0 == 0) goto B6;
         UnityEngine.Transform.set_localScale(/* … */);
         DG.Tweening.TweenExtensions.Restart(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B7:
-        if (x19 == 0) goto B9;
+    B15:
+        if (x0 == 0) goto B6;
         TailCall(Sekai.SoundManager.PlayIngameSEOneShot);
 
-    B9:
+    B6:
         UnresolvedCall();
     }
 
@@ -223,14 +222,14 @@ class SkillTextViewAnimation
     B6:
         if (x0 == 0) goto B15;
         _ = UnityEngine.SpriteRenderer.color;
-        if (w8 == 0) goto B10;
-        // fcmp s0, s1
+        if (w8 == 0) goto B19;
+        // fcmp s3, s4
         if (ArmCondition.MI) goto B5;
         goto B11;
 
-    B10:
+    B19:
         UnresolvedCall();
-        // fcmp s0, s1
+        // fcmp s3, s4
         if (ArmCondition.MI) goto B5;
 
     B11:
@@ -253,21 +252,29 @@ class SkillTextViewAnimation
     public void Initialize(bool isReferenceSkill = false)
     {
         // Generated implementations: 1, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B16;
 
-    B4:
-        if (x21 == 0) goto B10;
+    B13:
+        if (x0 != 0) goto B17;
+        goto B10;
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = UnityEngine.Component.transform;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B16:
+        UnresolvedCall();
+        if (x22 == 0) goto B10;
+
+    B17:
         UnityEngine.Transform.set_localScale(/* … */);
         if (w8 != 0) goto B7;
         UnresolvedCall();

@@ -5,7 +5,7 @@ class FriendUtility
 {
     public static UniTask<ValueTuple<APICore<EmptyRequest, SuiteUserCommonResponse>, bool>> ApprovalRequestAsync(long id)
     {
-        // Async MoveNext: 2072 bytes, 104 blocks, 38 conditional branches.
+        // Async MoveNext: 2040 bytes, 101 blocks, 35 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -21,17 +21,17 @@ class FriendUtility
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: UnityEngine.Application.get_internetReachability x1
-        // Generated implementations: 6, 2232 bytes total.
+        // Generated implementations: 6, 2196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -42,7 +42,7 @@ class FriendUtility
     public static bool CheckExistUpdateFriendRequestList()
     {
         // Generated implementations: 2, 260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -54,9 +54,9 @@ class FriendUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<FriendUtility.<>c__DisplayClass9_0>(/* … */);
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
@@ -87,22 +87,24 @@ class FriendUtility
         UnresolvedCall();
         if (x20 == 0) goto B27;
         if (x8 == 0) goto B23;
-        if (x9 == 0) goto B27;
+        if (x8 == 0) goto B27;
 
-    B16:
-        // cmp w8, w9
+    B31:
+        // cmp w9, w8
         if (ArmCondition.GE) goto B26;
-        if (x23 != 0) goto B19;
+        if (x22 != 0) goto B33;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
-        if (x22 == 0) goto B27;
+    B33:
+        if (x21 == 0) goto B27;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
         if (x8 == 0) goto B25;
-        if (x9 != 0) goto B16;
-        goto B27;
+        if (x8 != 0) goto B31;
+
+    B27:
+        UnresolvedCall();
 
     B23:
         if (x8 == 0) goto B27;
@@ -113,9 +115,6 @@ class FriendUtility
 
     B26:
         return Result();
-
-    B27:
-        UnresolvedCall();
     }
 
     public static void DateSort(ref List<FriendViewData> target, SortOrderBy type)
@@ -243,8 +242,10 @@ class FriendUtility
 
     public static UniTask ExecuteForApprovalStatus(long targetUserId, FriendUtility.ApprovalStatusType status, string location)
     {
-        // Async MoveNext: 4812 bytes, 259 blocks, 100 conditional branches.
+        // Async MoveNext: 4596 bytes, 257 blocks, 101 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x3
+        // Async call: Sekai.FriendUtility.OnCancelFriendRequestAsync x1
+        // Async call: Sekai.FriendUtility.OnReleaseFriendAsync x1
         // Async call: Sekai.FriendUtility.RequestAsync x1
         // Async call: Sekai.FriendUtility.ShowBlockUserDialog x1
         // Async call: Sekai.FriendUtility.ShowRequestFriendDialog x1
@@ -257,11 +258,11 @@ class FriendUtility
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Object..ctor x3
-        // Generated implementations: 8, 4988 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 4760 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -271,7 +272,7 @@ class FriendUtility
 
     public static UniTask<ValueTuple<APICore<PutUserFriendFavoriteRequest, SuiteUserCommonResponse>, bool>> FavoriteAsync(List<long> ids)
     {
-        // Async MoveNext: 1784 bytes, 85 blocks, 32 conditional branches.
+        // Async MoveNext: 1752 bytes, 82 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -283,17 +284,17 @@ class FriendUtility
         // Async call: System.Object..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: UnityEngine.Application.get_internetReachability x1
-        // Generated implementations: 5, 1904 bytes total.
+        // Generated implementations: 5, 1872 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -304,7 +305,7 @@ class FriendUtility
 
     public static UniTask<ValueTuple<APICore<EmptyRequest, GetAnotherProfileResponse>, bool>> FindIdAsync(long id)
     {
-        // Async MoveNext: 1780 bytes, 85 blocks, 32 conditional branches.
+        // Async MoveNext: 1744 bytes, 82 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -315,17 +316,17 @@ class FriendUtility
         // Async call: System.Object..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: UnityEngine.Application.get_internetReachability x1
-        // Generated implementations: 5, 1900 bytes total.
+        // Generated implementations: 5, 1864 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -510,12 +511,12 @@ class FriendUtility
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -609,22 +610,22 @@ class FriendUtility
         if (x19 == 0) goto B21;
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.LT) goto B20;
+        if (ArmCondition.LT) goto B27;
 
     B15:
         UnresolvedCall();
         CallConstructor<UserFriendRequestCacheData>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B21;
-        if (x24 == 0) goto B21;
+        if (x23 == 0) goto B21;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B21;
-        if (x23 == 0) goto B21;
+        if (x22 == 0) goto B21;
         UnresolvedCall();
-        // cmp w22, w8
+        // cmp w21, w8
         if (ArmCondition.LT) goto B15;
 
-    B20:
+    B27:
         ApplicationLocalSettings.SaveToStorage(/* … */);
         return;
 
@@ -696,14 +697,14 @@ class FriendUtility
 
     private static UniTask OnCancelFriendRequestAsync(long targetUserId)
     {
-        // Async MoveNext: 1088 bytes, 45 blocks, 16 conditional branches.
+        // Async MoveNext: 1092 bytes, 45 blocks, 16 conditional branches.
         // Async call: Sekai.FriendUtility.RejectRequestAsync x1
         // Async call: Sekai.FriendUtility.TryFriendAPIErrorProcessAsync<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -712,14 +713,14 @@ class FriendUtility
 
     private static UniTask OnReleaseFriendAsync(long targetUserId)
     {
-        // Async MoveNext: 1088 bytes, 45 blocks, 16 conditional branches.
+        // Async MoveNext: 1092 bytes, 45 blocks, 16 conditional branches.
         // Async call: Sekai.FriendUtility.RejectRequestAsync x1
         // Async call: Sekai.FriendUtility.TryFriendAPIErrorProcessAsync<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -747,7 +748,7 @@ class FriendUtility
 
     public static UniTask<ValueTuple<APICore<EmptyRequest, SuiteUserCommonResponse>, bool>> RejectRequestAsync(long id, DeleteFriendRejectAPI.UseCase useCase)
     {
-        // Async MoveNext: 2080 bytes, 104 blocks, 38 conditional branches.
+        // Async MoveNext: 2048 bytes, 101 blocks, 35 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -763,17 +764,17 @@ class FriendUtility
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: UnityEngine.Application.get_internetReachability x1
-        // Generated implementations: 6, 2240 bytes total.
+        // Generated implementations: 6, 2204 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -783,7 +784,7 @@ class FriendUtility
 
     public static UniTask<ValueTuple<APICore<PostUserFriendRequest, SuiteUserCommonResponse>, bool>> RequestAsync(long id, string message, string location)
     {
-        // Async MoveNext: 1796 bytes, 85 blocks, 32 conditional branches.
+        // Async MoveNext: 1764 bytes, 82 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -795,17 +796,17 @@ class FriendUtility
         // Async call: System.Object..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: UnityEngine.Application.get_internetReachability x1
-        // Generated implementations: 5, 1916 bytes total.
+        // Generated implementations: 5, 1884 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -864,17 +865,17 @@ class FriendUtility
 
     public static FindPlayerIdDialog ShowFindPlayerIdDialog(Action<GetAnotherProfileResponse> onFoundPlayerId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<FriendUtility.<>c__DisplayClass7_0>(/* … */);
         if (x19 == 0) goto B8;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -1013,10 +1014,10 @@ class FriendUtility
         UnresolvedCall();
 
     B3:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B5:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

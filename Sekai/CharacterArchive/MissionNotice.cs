@@ -65,7 +65,7 @@ class MissionNotice
 
     public void Setup(int characterId, CharacterMissionType missionType)
     {
-        // Generated implementations: 2, 68 bytes total.
+        // Generated implementations: 2, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -188,7 +188,7 @@ class MissionNotice
         if (x21 == 0) goto B59;
         CallIndirect(x9);
         if (x0 == 0) goto B59;
-        goto B50;
+        goto B61;
 
     B43:
         if (x0 == 0) goto B59;
@@ -203,7 +203,7 @@ class MissionNotice
         CallIndirect(x9);
         if (x0 == 0) goto B59;
 
-    B50:
+    B61:
         CallIndirect(x9);
 
     B51:
@@ -232,14 +232,15 @@ class MissionNotice
     public void Show()
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B10:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B5;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
@@ -253,7 +254,7 @@ class MissionNotice
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         TailCall(Unresolved);
 
-    B7:
+    B12:
         return;
 
     B8:
@@ -262,15 +263,15 @@ class MissionNotice
 
     public UniTask ShowRoutine()
     {
-        // Async MoveNext: 560 bytes, 26 blocks, 11 conditional branches.
+        // Async MoveNext: 552 bytes, 26 blocks, 10 conditional branches.
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
         // Async call: UnityEngine.MonoBehaviour.StopCoroutine x1
-        // Generated implementations: 2, 572 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 564 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -280,7 +281,7 @@ class MissionNotice
 
     private IEnumerator ShowRoutineCore()
     {
-        // Generated implementations: 6, 316 bytes total.
+        // Generated implementations: 6, 320 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

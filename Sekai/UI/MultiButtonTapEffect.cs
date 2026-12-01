@@ -5,7 +5,7 @@ class MultiButtonTapEffect
 {
     public MultiButtonTapEffect()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.UI.ButtonViewInteractionBase..ctor);
     }
 
     public override void KillFadeTween()
@@ -43,10 +43,11 @@ class MultiButtonTapEffect
 
     public override void OnButtonViewDisabled()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
+        UI.ButtonViewInteractionBase.OnButtonViewDisabled(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
         if (x19 == 0) goto B10;
@@ -72,10 +73,11 @@ class MultiButtonTapEffect
 
     public override void OnButtonViewEnabled()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
+        UI.ButtonViewInteractionBase.OnButtonViewEnabled(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
         if (x19 == 0) goto B9;

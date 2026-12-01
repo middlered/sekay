@@ -78,13 +78,14 @@ class MysekaiCharacterReactionCountView
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B32;
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B11:
+    B37:
         UnresolvedCall();
-        if (w8 == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
@@ -115,7 +116,7 @@ class MysekaiCharacterReactionCountView
     B23:
         goto B27;
 
-    B24:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:

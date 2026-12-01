@@ -32,11 +32,11 @@ class UIPartsThumbnailWithBalloon
         if (x8 == 0) goto B43;
         if (x0 == 0) goto B43;
         MasterDataManager.GetMasterCard(/* … */);
-        if (x0 == 0) goto B46;
+        if (x0 == 0) goto B51;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B43;
         MasterDataManager.GetMasterGameCharacter(/* … */);
-        if (x0 == 0) goto B46;
+        if (x0 == 0) goto B51;
         _ = MasterGameCharacter.FullName;
         System.String.Concat(/* … */);
         goto B45;
@@ -54,9 +54,24 @@ class UIPartsThumbnailWithBalloon
 
     B45:
 
-    B46:
+    B51:
+        if (x19 == 0) goto B43;
         if (x0 == 0) goto B43;
-        UI.UIPartsCommonBalloon.Setup(/* … */);
+        UI.CustomTextMesh.SetText(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B55;
+        CallIndirect(x9);
+
+    B55:
+        UI.UIPartsCommonBalloon.SetCanvas(/* … */);
+        if (x0 == 0) goto B43;
+        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
+        if (x0 == 0) goto B58;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B58:
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        UnresolvedCall();
         return;
 
     B15:
@@ -74,7 +89,7 @@ class UIPartsThumbnailWithBalloon
         MasterDataManager.GetMasterMusicAll(/* … */);
         if (x0 == 0) goto B43;
         if (x8 == 0) goto B43;
-        goto B46;
+        goto B51;
 
     B25:
         if (x0 == 0) goto B43;
@@ -99,7 +114,7 @@ class UIPartsThumbnailWithBalloon
 
     B50:
         // cmp x8, #0
-        goto B46;
+        goto B51;
 
     B43:
         UnresolvedCall();
@@ -172,11 +187,11 @@ class UIPartsThumbnailWithBalloon
 
     public void Setup(UserResource userResource, string assetBundleName, string fileName, bool isForceShowInnerText = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         if (x0 == 0) goto B9;
         UI.UIPartsCommonBalloon.Initialize(/* … */);
@@ -197,6 +212,16 @@ class UIPartsThumbnailWithBalloon
         TailCall(Sekai.UIPartsThumbnail.set_VisibleInnerText);
 
     B9:
+        UnresolvedCall();
+    }
+
+    public void SetupFontAsset()
+    {
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.UI.CustomTextMesh.SetDefaultFontDB);
+
+    B3:
         UnresolvedCall();
     }
 

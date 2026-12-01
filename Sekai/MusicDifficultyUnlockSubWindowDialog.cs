@@ -98,7 +98,10 @@ class MusicDifficultyUnlockSubWindowDialog
         AssetManager.LoadAssetBundle<object>(/* … */);
         if (x20 == 0) goto B45;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (w8 == 0) goto B77;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B82:
+        DialogBase.Open(/* … */);
 
     B28:
         return;
@@ -214,16 +217,13 @@ class MusicDifficultyUnlockSubWindowDialog
         if (w0 == 0) goto B78;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B76;
+        if (w8 != 0) goto B83;
         UnresolvedCall();
 
-    B76:
+    B83:
         CP.LogUtility.LogException(/* … */);
-        if (w8 != 0) goto B28;
-
-    B77:
-        DialogBase.Open(/* … */);
-        return;
+        if ((w8 & (1UL << 0)) == 0) goto B82;
+        goto B28;
 
     B78:
         UnresolvedCall();

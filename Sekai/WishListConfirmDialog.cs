@@ -10,28 +10,28 @@ class WishListConfirmDialog
 
     public void ChangeMainText(string key)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomText.SetWordingText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void ChangeSubText(string key)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetWordingText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnClickRandom()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 

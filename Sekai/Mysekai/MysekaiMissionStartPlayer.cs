@@ -5,11 +5,11 @@ class MysekaiMissionStartPlayer
 {
     static MysekaiMissionStartPlayer()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -20,13 +20,13 @@ class MysekaiMissionStartPlayer
 
     public UniTask PlayAsync(CancellationToken ctx)
     {
-        // Async MoveNext: 1048 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 1004 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Generated implementations: 2, 1060 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1016 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

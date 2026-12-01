@@ -242,8 +242,9 @@ class UIPartsNumberChanger
     public void SetUp(int numBefore, int numAfter)
     {
         UIPartsNumberChanger.SetText(/* … */);
-        if (w8 == 0) goto B3;
-        // cmp w21, w20
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
+        // cmp w20, w19
         if (ArmCondition.NE) goto B4;
         TailCall(Sekai.UIPartsNumberChanger.HideAfterDisplay);
 
@@ -257,8 +258,9 @@ class UIPartsNumberChanger
     public void SetUp(string formatBefore, string formatAfter, int numBefore, int numAfter)
     {
         UIPartsNumberChanger.SetText(/* … */);
-        if (w8 == 0) goto B3;
-        // cmp w21, w20
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
+        // cmp w20, w19
         if (ArmCondition.NE) goto B4;
         TailCall(Sekai.UIPartsNumberChanger.HideAfterDisplay);
 
@@ -271,21 +273,22 @@ class UIPartsNumberChanger
 
     public void SetUpChangeAfterColorFormat(int numBefore, int numAfter, bool activeEmptyFormat = false, bool isEmptyBefore = false, bool isEmptyAfter = false, bool addPlusMark = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
         if (w25 == 0) goto B10;
         if (w26 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
-        if (w8 == 0) goto B8;
+    B33:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         goto B9;
 
     B8:
@@ -295,48 +298,51 @@ class UIPartsNumberChanger
         System.String.Concat(/* … */);
 
     B10:
-        if (w25 == 0) goto B16;
-        if (w24 == 0) goto B16;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if (w25 == 0) goto B36;
+        if (w24 == 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
-        if (w8 == 0) goto B24;
+    B35:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
         goto B25;
 
-    B16:
-        if (w8 == 0) goto B19;
+    B36:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B38;
         // cmp w21, w20
-        if (ArmCondition.GE) goto B20;
-
-    B18:
-        goto B22;
-
-    B19:
-        PaletteUtility.GetColorCode(/* … */);
-        // cmp w21, w20
-        if (ArmCondition.LT) goto B18;
+        if (ArmCondition.LT) goto B21;
 
     B20:
         if (ArmCondition.LE) goto B23;
+        goto B22;
+
+    B38:
+        PaletteUtility.GetColorCode(/* … */);
+        // cmp w21, w20
+        if (ArmCondition.GE) goto B20;
+
+    B21:
 
     B22:
         PaletteUtility.GetColorCode(/* … */);
 
     B23:
         // cmp w22, #0
-        goto B26;
+        goto B39;
 
     B24:
         PaletteUtility.GetColorCode(/* … */);
 
     B25:
 
-    B26:
+    B39:
         System.String.Concat(/* … */);
         UIPartsNumberChanger.SetText(/* … */);
-        if (w8 == 0) goto B29;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B29;
         // cmp w21, w20
         if (ArmCondition.NE) goto B30;
         TailCall(Sekai.UIPartsNumberChanger.HideAfterDisplay);
@@ -415,12 +421,13 @@ class UIPartsNumberChanger
 
     private string get_FormatEmpty()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B6:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         goto B5;
 
     B4:
@@ -432,7 +439,8 @@ class UIPartsNumberChanger
 
     private string get_NumberAfterColorCode()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         return Result();
 
     B2:

@@ -77,7 +77,7 @@ class ScreenLayerMysekaiDeliveryModel
 
     public List<MysekaiDeliveryCharacterCell.ViewData> GetCharacterCellViewDataList()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -88,19 +88,15 @@ class ScreenLayerMysekaiDeliveryModel
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B4;
+        if ((w0 & (1UL << 0)) == 0) goto B14;
         return Result();
 
-    B4:
-        if (w8 == 0) goto B7;
-        if (x20 != 0) goto B11;
-        goto B8;
-
-    B7:
+    B14:
+        if (w8 != 0) goto B16;
         UnresolvedCall();
-        if (x20 != 0) goto B11;
 
-    B8:
+    B16:
+        if (x20 != 0) goto B17;
         if (w9 != 0) goto B10;
         UnresolvedCall();
 
@@ -109,7 +105,7 @@ class ScreenLayerMysekaiDeliveryModel
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B17:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
     }
@@ -201,6 +197,8 @@ class ScreenLayerMysekaiDeliveryModel
         if (x0 == 0) goto B67;
         goto B16;
 
+    B102:
+
     B15:
         if (x20 == 0) goto B67;
 
@@ -239,11 +237,11 @@ class ScreenLayerMysekaiDeliveryModel
 
     B30:
         CallIndirect(x8);
-        if (x20 == 0) goto B70;
+        if (x20 == 0) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B69;
+        if (x22 == 0) goto B70;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         // cmn w1, #1
         if (ArmCondition.EQ) goto B38;
@@ -252,14 +250,14 @@ class ScreenLayerMysekaiDeliveryModel
         if (x0 == 0) goto B71;
         _ = Mysekai.BirthdayPartySiteData.CurrentCostItemQuantity;
         if (x20 == 0) goto B66;
-        if (x8 == 0) goto B66;
-        goto B15;
+        if (x8 != 0) goto B102;
+        goto B66;
 
     B38:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B75;
+        if (x0 == 0) goto B74;
         _ = Mysekai.BirthdayPartySiteData.BirthdayDeliveryId;
-        if (x23 == 0) goto B74;
+        if (x23 == 0) goto B75;
         MasterDataManager.GetMasterBirthdayPartyDeliveryRewardsByPartyId(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiBirthdayDeliveryViewData>(/* … */);
@@ -294,26 +292,30 @@ class ScreenLayerMysekaiDeliveryModel
         if (w22 != 0) goto B65;
 
     B53:
-        if (w8 == 0) goto B56;
-        if (x21 != 0) goto B60;
-        goto B57;
+        if (w8 == 0) goto B107;
+        if (x1 == 0) goto B57;
 
-    B56:
+    B106:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x1 != 0) goto B61;
+        goto B64;
+
+    B107:
         UnresolvedCall();
-        if (x21 != 0) goto B60;
+        if (x1 != 0) goto B106;
 
     B57:
-        if (w9 != 0) goto B59;
+        if (w9 != 0) goto B108;
         UnresolvedCall();
 
-    B59:
+    B108:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B60:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x1 == 0) goto B64;
+
+    B61:
         if (x0 == 0) goto B77;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.IndexOf(/* … */);
         // cmn w0, #1
@@ -419,10 +421,11 @@ class ScreenLayerMysekaiDeliveryModel
         if (x8 == 0) goto B11;
         if (x19 == 0) goto B11;
         // cmp w9, #1
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B12;
 
-    B7:
-        if (w9 == 0) goto B10;
+    B12:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B10;
         if (x10 == 0) goto B11;
 
     B10:

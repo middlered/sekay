@@ -102,25 +102,25 @@ class FriendInviteGuestMissionContent
         // cmp w8, #1
         if (x20 == 0) goto B22;
         if (ArmCondition.LT) goto B33;
-        goto B14;
+        goto B44;
 
-    B13:
-        // cmp w22, w8
+    B43:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B30;
 
-    B14:
-        if (x25 == 0) goto B41;
+    B44:
+        if (x26 == 0) goto B41;
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
-        if (x25 == 0) goto B41;
+        if ((w0 & (1UL << 0)) != 0) goto B43;
+        if (x26 == 0) goto B41;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B13;
+        if (ArmCondition.LT) goto B43;
 
-    B19:
+    B46:
         UnresolvedCall();
-        // cmp x26, x8
-        if (ArmCondition.LT) goto B19;
-        goto B13;
+        // cmp x27, x8
+        if (ArmCondition.LT) goto B46;
+        goto B43;
 
     B21:
         return;
@@ -129,35 +129,35 @@ class FriendInviteGuestMissionContent
         if (ArmCondition.LT) goto B37;
         goto B25;
 
-    B24:
-        // cmp w22, w8
+    B48:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B30;
 
     B25:
         if (x25 == 0) goto B41;
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B24;
+        if ((w0 & (1UL << 0)) != 0) goto B48;
         if (x8 == 0) goto B41;
         // cmp w8, #0
-        if (ArmCondition.LE) goto B24;
+        if (ArmCondition.LE) goto B48;
         goto B41;
 
     B30:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B38;
-        if (x20 != 0) goto B34;
+        if (x20 != 0) goto B49;
         goto B41;
 
     B33:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B38;
 
-    B34:
+    B49:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (w8 != 0) goto B36;
+        if (w9 != 0) goto B51;
         UnresolvedCall();
 
-    B36:
+    B51:
         UIUtility.ShowRewardDialog(/* … */);
         goto B38;
 
@@ -193,23 +193,23 @@ class FriendInviteGuestMissionContent
 
     private void SetDisableButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(MasterFriendInvitationCampaign master)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
         if (x8 == 0) goto B11;
         UnresolvedCall();
@@ -253,7 +253,7 @@ class FriendInviteGuestMissionContent
 
     private void UpdateMissionView(UserFriendInvitationCampaign userData)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

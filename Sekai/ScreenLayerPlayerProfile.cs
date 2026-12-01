@@ -14,6 +14,11 @@ class ScreenLayerPlayerProfile
         TailCall(Sekai.ScreenLayer..ctor);
     }
 
+    private TotalPowerDataModel CreateTotalPowerDataModel()
+    {
+        TailCall(Sekai.EventUtility.CreateCurrentEventTotalPowerDataModel);
+    }
+
     public override object GetStackObject()
     {
         return Result();
@@ -27,7 +32,7 @@ class ScreenLayerPlayerProfile
     B2:
         _ = ScreenManager.Instance;
         if (x0 != 0) goto B6;
-        goto B56;
+        goto B67;
 
     B4:
         UnresolvedCall();
@@ -43,12 +48,12 @@ class ScreenLayerPlayerProfile
     B5:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B56;
+        if (x0 == 0) goto B67;
 
     B6:
         ScreenManager.ShowBackground(/* … */);
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B56;
+        if (x0 == 0) goto B67;
         ScreenManager.IsExistInScreenMap(/* … */);
         if (w0 == 0) goto B17;
         if (w8 != 0) goto B10;
@@ -56,7 +61,7 @@ class ScreenLayerPlayerProfile
 
     B10:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B56;
+        if (x0 == 0) goto B67;
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -69,17 +74,17 @@ class ScreenLayerPlayerProfile
         if (w0 == 0) goto B17;
 
     B15:
-        if (x20 == 0) goto B56;
+        if (x20 == 0) goto B67;
         SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.set_EnableScreenShot(/* … */);
 
     B17:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B56;
-        if (x8 == 0) goto B56;
+        if (x0 == 0) goto B67;
+        if (x8 == 0) goto B67;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B56;
-        if (x8 == 0) goto B56;
+        if (x0 == 0) goto B67;
+        if (x8 == 0) goto B67;
         UnresolvedCall();
         if (w8 == 0) goto B27;
         if (x8 == 0) goto B31;
@@ -91,8 +96,8 @@ class ScreenLayerPlayerProfile
     B25:
         // cmp x10, x9
         UnresolvedCall();
-        if (x8 != 0) goto B35;
-        goto B56;
+        if (x8 != 0) goto B57;
+        goto B67;
 
     B27:
         if (w8 != 0) goto B29;
@@ -100,14 +105,14 @@ class ScreenLayerPlayerProfile
 
     B29:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B56;
+        if (x0 == 0) goto B67;
         ScreenManager.GetBootData<__Il2CppFullySharedGenericType>(/* … */);
         goto B53;
 
     B31:
         UnresolvedCall();
-        if (x8 != 0) goto B35;
-        goto B56;
+        if (x8 != 0) goto B57;
+        goto B67;
 
     B33:
         // cmp x11, x9
@@ -116,37 +121,29 @@ class ScreenLayerPlayerProfile
 
     B34:
         UnresolvedCall();
-        if (x8 == 0) goto B56;
+        if (x8 == 0) goto B67;
 
-    B35:
-        if (w10 == 0) goto B40;
-        // cmp w10, #0
-        if (w9 == 0) goto B44;
-        if (w8 == 0) goto B42;
+    B57:
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B60;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
+        if ((w22 & (1UL << 0)) != 0) goto B65;
+        goto B68;
 
-    B38:
-        _ = CustomProfile.CustomProfileUtility.IsSetToCustomProfile;
-        if (x8 != 0) goto B43;
-        goto B56;
+    B60:
+        if ((w9 & (1UL << 0)) == 0) goto B54;
 
-    B40:
-        if (w9 == 0) goto B54;
-        if (w8 != 0) goto B38;
-
-    B42:
+    B61:
+        if (w8 != 0) goto B63;
         UnresolvedCall();
+
+    B63:
         _ = CustomProfile.CustomProfileUtility.IsSetToCustomProfile;
-        if (x8 == 0) goto B56;
+        if (x8 == 0) goto B67;
+        if ((w22 & (1UL << 0)) == 0) goto B68;
 
-    B43:
-
-    B44:
-        if (w21 == 0) goto B46;
-        if (w9 == 0) goto B48;
-
-    B46:
-        if (w21 == 0) goto B52;
-        if (w9 == 0) goto B55;
+    B65:
+        if ((w9 & (1UL << 0)) != 0) goto B68;
 
     B48:
         if (w8 != 0) goto B50;
@@ -154,13 +151,24 @@ class ScreenLayerPlayerProfile
 
     B50:
         CustomProfile.CustomProfileUtility.GetClientUserProfileData(/* … */);
-        if (x8 == 0) goto B56;
+        if (x8 == 0) goto B67;
         CustomProfile.CustomProfileUtility.GetCardGroupData(/* … */);
         UnresolvedCall();
         CallConstructor<CustomProfile.ScreenLayerCustomProfileViewer.BootArgs>(/* … */);
-        if (x8 == 0) goto B56;
+        if (x8 != 0) goto B71;
 
-    B52:
+    B67:
+        UnresolvedCall();
+
+    B68:
+        if ((w22 & (1UL << 0)) == 0) goto B70;
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B48;
+        goto B71;
+
+    B70:
+
+    B71:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -171,12 +179,6 @@ class ScreenLayerPlayerProfile
     B54:
         ScreenLayer.ScreenBootDone(/* … */);
         return;
-
-    B55:
-        goto B52;
-
-    B56:
-        UnresolvedCall();
     }
 
     private void OnCopyUserId()
@@ -239,14 +241,15 @@ class ScreenLayerPlayerProfile
 
     B2:
         if (x8 == 0) goto B41;
-        if (w9 == 0) goto B41;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B41;
         if (x8 == 0) goto B41;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
     B7:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B57;
+        if (x0 == 0) goto B61;
         ScreenManager.IsActiveScreen(/* … */);
         if (w0 == 0) goto B46;
         if (w8 != 0) goto B11;
@@ -254,75 +257,76 @@ class ScreenLayerPlayerProfile
 
     B11:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B57;
+        if (x0 == 0) goto B61;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 == 0) goto B57;
-        if (x8 == 0) goto B57;
+        if (x0 == 0) goto B61;
+        if (x8 == 0) goto B61;
         goto B16;
 
-    B15:
-        if (x8 == 0) goto B57;
+    B60:
 
     B16:
         // cmp x25, x9
         if (ArmCondition.GE) goto B55;
-        if (x9 == 0) goto B15;
-        if (x8 == 0) goto B57;
+        if (x9 == 0) goto B60;
+        if (x8 == 0) goto B61;
         goto B22;
 
     B20:
         _ = CustomProfile.CommentContentView.Value;
 
     B21:
-        if (x8 == 0) goto B57;
+        if (x8 == 0) goto B61;
 
     B22:
         // cmp x25, x9
-        if (ArmCondition.HS) goto B58;
-        if (x0 == 0) goto B57;
+        if (ArmCondition.HS) goto B57;
+        if (x0 == 0) goto B61;
         // cmp w23, w9
-        if (ArmCondition.GE) goto B15;
+        if (ArmCondition.GE) goto B60;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B57;
+        if (x0 == 0) goto B61;
         CallIndirect(x9);
         // cmp w0, #1
         if (ArmCondition.NE) goto B21;
-        if (x8 == 0) goto B57;
+        if (x8 == 0) goto B61;
         // cmp x25, x9
-        if (ArmCondition.HS) goto B58;
-        if (x0 == 0) goto B57;
+        if (ArmCondition.HS) goto B57;
+        if (x0 == 0) goto B61;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B57;
+        if (x0 == 0) goto B61;
         // cmp w9, w11
-        if (ArmCondition.LO) goto B57;
+        if (ArmCondition.LO) goto B61;
         // cmp x11, x10
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B61;
         // cmp w10, #4
         if (ArmCondition.EQ) goto B38;
         // cmp w10, #1
         if (ArmCondition.NE) goto B21;
         // cmp w9, w11
-        if (ArmCondition.LO) goto B57;
+        if (ArmCondition.LO) goto B61;
         // cmp x8, x10
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B61;
         _ = CustomProfile.TwitterContentView.Value;
         goto B21;
 
     B38:
         // cmp w9, w11
-        if (ArmCondition.LO) goto B57;
+        if (ArmCondition.LO) goto B61;
         // cmp x8, x10
         if (ArmCondition.EQ) goto B20;
-        goto B57;
+
+    B61:
+        UnresolvedCall();
 
     B41:
-        if (x0 == 0) goto B57;
+        if (x0 == 0) goto B61;
         _ = UserProfileView.Comment;
-        if (x0 == 0) goto B57;
+        if (x0 == 0) goto B61;
         _ = UserProfileView.Twitterid;
         ScreenLayerPlayerProfile.UpdateProfielAPI(/* … */);
-        if (x8 == 0) goto B57;
-        if (x9 == 0) goto B57;
+        if (x8 == 0) goto B61;
+        if (x9 == 0) goto B61;
 
     B46:
         if (w8 != 0) goto B48;
@@ -332,7 +336,7 @@ class ScreenLayerPlayerProfile
 
     B48:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B57;
+        if (x0 == 0) goto B61;
         ScreenManager.IsActiveScreen(/* … */);
         if (w0 == 0) goto B54;
         if (w8 != 0) goto B52;
@@ -340,7 +344,7 @@ class ScreenLayerPlayerProfile
 
     B52:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B57;
+        if (x0 == 0) goto B61;
         ScreenManager.RemoveScreen(/* … */);
 
     B54:
@@ -353,15 +357,13 @@ class ScreenLayerPlayerProfile
 
     B57:
         UnresolvedCall();
-
-    B58:
-        UnresolvedCall();
     }
 
     protected override void OnExited()
     {
         if (x8 == 0) goto B4;
-        if (w9 == 0) goto B4;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B4;
         TailCall(Unresolved);
 
@@ -381,8 +383,8 @@ class ScreenLayerPlayerProfile
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -395,16 +397,21 @@ class ScreenLayerPlayerProfile
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B47:
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        UnresolvedCall();
         if (x8 == 0) goto B46;
-        if (x8 == 0) goto B6;
-        if (w9 == 0) goto B39;
+        if (x8 == 0) goto B51;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B51;
         // cmp x8, #0
+        if (x0 != 0) goto B52;
+        goto B46;
 
-    B6:
+    B51:
         if (x0 == 0) goto B46;
 
-    B7:
+    B52:
         UnityEngine.GameObject.SetActive(/* … */);
         if (w8 != 0) goto B9;
         UnresolvedCall();
@@ -414,7 +421,8 @@ class ScreenLayerPlayerProfile
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B46;
         if (x8 == 0) goto B46;
-        if (w9 == 0) goto B23;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B23;
         if (x9 == 0) goto B23;
         if (x8 == 0) goto B46;
         if (x8 == 0) goto B46;
@@ -478,10 +486,6 @@ class ScreenLayerPlayerProfile
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
 
-    B39:
-        if (x0 != 0) goto B7;
-        goto B46;
-
     B41:
         if (w8 != 0) goto B43;
         UnresolvedCall();
@@ -529,9 +533,9 @@ class ScreenLayerPlayerProfile
         if (x22 == 0) goto B12;
         UnresolvedCall();
         System.String.IsNullOrEmpty(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B13;
 
-    B9:
+    B13:
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
@@ -540,7 +544,7 @@ class ScreenLayerPlayerProfile
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B11:
@@ -553,7 +557,8 @@ class ScreenLayerPlayerProfile
     public bool get_ShowCustomProfile()
     {
         if (x8 == 0) goto B3;
-        if (w9 == 0) goto B3;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B3;
         // cmp x8, #0
         return Result();
 

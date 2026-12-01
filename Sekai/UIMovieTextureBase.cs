@@ -34,18 +34,18 @@ class UIMovieTextureBase
 
     public virtual UniTask Load(string assetBundleName)
     {
-        // Async MoveNext: 1720 bytes, 104 blocks, 40 conditional branches.
+        // Async MoveNext: 1684 bytes, 101 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.AssetBundleNames.GetMovieAssetBundleName x1
         // Async call: Sekai.Movie.MovieManager.PreLoad x1
         // Async call: Sekai.Movie.MovieManager.Prepare x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1732 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1696 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -56,17 +56,17 @@ class UIMovieTextureBase
 
     public virtual UniTask LoadFromBuildData(string assetBundleName, AssetBundleLoader loader, MovieBundleBuildData buildData)
     {
-        // Async MoveNext: 1672 bytes, 101 blocks, 39 conditional branches.
+        // Async MoveNext: 1636 bytes, 98 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Movie.MovieManager.PreLoadFromBuildData x1
         // Async call: Sekai.Movie.MovieManager.Prepare x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1684 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1648 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -94,16 +94,16 @@ class UIMovieTextureBase
 
     public virtual UniTask Play(int startFrame, bool isLoop, Action onFinished)
     {
-        // Async MoveNext: 1208 bytes, 82 blocks, 34 conditional branches.
+        // Async MoveNext: 1152 bytes, 79 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.Movie.MovieManager.Play x1
         // Async call: Sekai.Movie.MovieManager.SetSeekPosition x1
         // Async call: Sekai.Movie.MovieManager.WaitEnd x1
-        // Generated implementations: 2, 1220 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -129,14 +129,14 @@ class UIMovieTextureBase
 
     public virtual UniTask Stop()
     {
-        // Async MoveNext: 1064 bytes, 67 blocks, 29 conditional branches.
+        // Async MoveNext: 1008 bytes, 64 blocks, 26 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Movie.MovieManager.Stop x1
-        // Generated implementations: 2, 1076 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1020 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -146,15 +146,15 @@ class UIMovieTextureBase
 
     public virtual UniTask Unload()
     {
-        // Async MoveNext: 1124 bytes, 73 blocks, 31 conditional branches.
+        // Async MoveNext: 1068 bytes, 70 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.AssetManager.Dispose x1
         // Async call: Sekai.Movie.MovieManager.Free x1
-        // Generated implementations: 2, 1136 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

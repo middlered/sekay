@@ -132,22 +132,22 @@ class VirtualLiveAssetLoader
 
     B45:
         UnresolvedCall();
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
 
-    B51:
+    B56:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B55;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B29;
         goto B36;
 
-    B55:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -180,7 +180,7 @@ class VirtualLiveAssetLoader
 
     public UniTask Download(Action onFinished, Action onError, Object commandObj, MasterVirtualLive master, bool isCheck = true, DisplayLayerType downloadDialoglayerType = (DisplayLayerType)4, Action onDownloadCancel)
     {
-        // Async MoveNext: 1832 bytes, 119 blocks, 40 conditional branches.
+        // Async MoveNext: 1824 bytes, 119 blocks, 40 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Sekai.AssetBundleManager.InitBundleListDownloadInfo x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
@@ -195,11 +195,11 @@ class VirtualLiveAssetLoader
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item x1
-        // Generated implementations: 2, 1844 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1836 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -248,7 +248,7 @@ class VirtualLiveAssetLoader
 
     private void OnDownloadFinished(AssetBundleManager.DownloadInfo downloadInfo)
     {
-        // Generated implementations: 1, 224 bytes total.
+        // Generated implementations: 1, 220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -309,10 +309,10 @@ class VirtualLiveAssetLoader
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange x2
         // Generated implementations: 2, 1888 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

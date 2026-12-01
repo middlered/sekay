@@ -5,12 +5,12 @@ class WordingManager
 {
     static WordingManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -52,12 +52,12 @@ class WordingManager
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -451,10 +451,11 @@ class WordingManager
     public static void Init()
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B10;
 
-    B2:
-        if (w8 == 0) goto B7;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
 
     B3:
         if (w8 == 0) goto B8;
@@ -462,11 +463,12 @@ class WordingManager
 
     B5:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B9;
 
-    B6:
+    B10:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B3;
 
     B7:
         return;
@@ -483,7 +485,7 @@ class WordingManager
 
     B2:
         // cmp w9, w19
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B18;
         goto B16;
 
     B4:
@@ -497,20 +499,20 @@ class WordingManager
         // cmp w9, w19
         if (ArmCondition.EQ) goto B16;
 
-    B6:
+    B18:
         if (w9 == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B20;
 
-    B8:
+    B19:
         UnityEngine.Object.FindObjectsOfType<object>(/* … */);
         if (x0 != 0) goto B12;
         goto B17;
 
     B10:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B19;
 
-    B11:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.FindObjectsOfType<object>(/* … */);
         if (x0 == 0) goto B17;

@@ -5,7 +5,7 @@ class CharacterAttachableAccessory
 {
     public CharacterAttachableAccessory(MasterGameCharacter gameCharacter, string[] allAssetBundleNames)
     {
-        // Generated implementations: 6, 1040 bytes total.
+        // Generated implementations: 6, 1032 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -11,23 +11,24 @@ class ChallengeLivePlayDayRewardSelectDialog
     private void OnSelectItem(MasterResourceBox box, MasterChallengeLivePlayDayReward reward)
     {
         // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B8;
-        if (w8 != 0) goto B5;
+    B10:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B9;
+        if (x23 == 0) goto B9;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B9;
         RewardSelectConfirmDialog.Setup(/* … */);
@@ -42,8 +43,8 @@ class ChallengeLivePlayDayRewardSelectDialog
 
     public void Setup(bool isItemSelectMode, int cellCount, int stampNeedCount, MasterChallengeLivePlayDayReward[] rewards, Action<MasterChallengeLivePlayDayReward> onItemSelect)
     {
-        // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -55,28 +56,27 @@ class ChallengeLivePlayDayRewardSelectDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         RewardSelectDialog.SetupSetting(/* … */);
-        if (w9 == 0) goto B7;
-        if (w8 != 0) goto B5;
+        if ((w9 & (1UL << 0)) == 0) goto B26;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B5:
+    B25:
         WordingManager.Get(/* … */);
-        if (x23 != 0) goto B10;
-        goto B20;
+        goto B29;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B26:
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B9:
+    B28:
         WordingManager.Get(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x23 == 0) goto B20;
 
-    B10:
+    B29:
+        if (x23 == 0) goto B20;
         CallIndirect(x9);
         UnresolvedCall();
         if (x19 == 0) goto B20;
@@ -99,7 +99,7 @@ class ChallengeLivePlayDayRewardSelectDialog
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B20;
+        if (x24 == 0) goto B20;
         UIPartsRewardSelectDialogCell.Setup(/* … */);
         // cmp x25, x8
         if (ArmCondition.LT) goto B13;

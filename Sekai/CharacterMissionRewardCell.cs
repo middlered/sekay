@@ -74,19 +74,16 @@ class CharacterMissionRewardCell
         if (x0 == 0) goto B18;
         CallIndirect(x9);
         // cmp w9, #0xa
-        if (ArmCondition.HS) goto B6;
-        if ((w10 & (1UL << 0)) != 0) goto B8;
+        if (ArmCondition.HS) goto B21;
+        if ((w10 & (1UL << 0)) == 0) goto B21;
+        goto B22;
 
-    B6:
+    B21:
         // cmp w8, #3
         // cmp w8, #0
-        if (x0 != 0) goto B9;
-        goto B18;
 
-    B8:
+    B22:
         if (x0 == 0) goto B18;
-
-    B9:
         AtlasImage.set_SpriteName(/* … */);
         if (x0 == 0) goto B18;
         CallIndirect(x9);

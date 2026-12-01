@@ -16,13 +16,13 @@ class RequestFriendDialog
 
     protected override void OnClickOK()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B11;
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         RequestFriendDialog.Validate(/* … */);
         if (w0 == 0) goto B11;
         if (x8 == 0) goto B12;
@@ -48,27 +48,27 @@ class RequestFriendDialog
 
     public void Setup(long targetUserId, Action<string> onRequest, Action onCancel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B6;
         UnresolvedCall();
         if (x0 == 0) goto B5;
         UnresolvedCall();
-        if (x0 != 0) goto B7;
+        if (x0 != 0) goto B20;
 
     B5:
         UnresolvedCall();
 
     B6:
 
-    B7:
+    B20:
         UnresolvedCall();
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B12;

@@ -42,8 +42,8 @@ class TutorialUnitSelectSekaiInfo
 
     public void ChangeCharacter(TutorialUnitSelectSekaiInfo.ChangeDirection direction)
     {
-        // Generated implementations: 1, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 92 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -53,9 +53,9 @@ class TutorialUnitSelectSekaiInfo
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         UnresolvedCall();
-        CallConstructor<TutorialUnitSelectSekaiInfo.<>c__DisplayClass41_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
         if (x0 == 0) goto B24;
@@ -124,7 +124,7 @@ class TutorialUnitSelectSekaiInfo
 
     B2:
         if (x0 == 0) goto B11;
-        UnitLogoLoader.Load(/* … */);
+        UnitLogoLoader.LoadForRuntime(/* … */);
         if (x8 == 0) goto B11;
         if (w8 != 0) goto B6;
         UnresolvedCall();
@@ -132,8 +132,13 @@ class TutorialUnitSelectSekaiInfo
     B6:
         if (x20 == 0) goto B11;
         CallIndirect(x9);
+        if (x20 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
         if (x0 == 0) goto B11;
-        UITextTypingPlayer.Clear(/* … */);
+        CallIndirect(x9);
         if (x0 == 0) goto B11;
         if (x8 == 0) goto B11;
         TailCall(Sekai.UITextTypingPlayer.Play);
@@ -144,10 +149,10 @@ class TutorialUnitSelectSekaiInfo
 
     private void ChangeVirtualSinger()
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.TutorialUnitSelectVirtualSingers.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -166,12 +171,12 @@ class TutorialUnitSelectSekaiInfo
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -225,12 +230,12 @@ class TutorialUnitSelectSekaiInfo
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -396,12 +401,12 @@ class TutorialUnitSelectSekaiInfo
     private IEnumerator ShowIntroduction()
     {
         // Generated implementations: 6, 220 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<TutorialUnitSelectSekaiInfo.<ShowIntroduction>d__43>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         return Result();
     }
 
@@ -442,7 +447,7 @@ class TutorialUnitSelectSekaiInfo
     public void StartScreenSekaiInfo()
     {
         // Generated implementations: 4, 504 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -455,9 +460,9 @@ class TutorialUnitSelectSekaiInfo
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         UnresolvedCall();
-        CallConstructor<TutorialUnitSelectSekaiInfo.<>c__DisplayClass34_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B27;
         UnresolvedCall();
         if (x0 == 0) goto B27;
@@ -484,11 +489,11 @@ class TutorialUnitSelectSekaiInfo
         CallIndirect(x9);
         if (x0 == 0) goto B27;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B17:
-        if (x21 == 0) goto B27;
+    B31:
+        if (x0 == 0) goto B27;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B27;
         _ = UnityEngine.Component.gameObject;
@@ -537,23 +542,28 @@ class TutorialUnitSelectSekaiInfo
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B22;
-        UnitLogoLoader.Load(/* … */);
-        if (x8 == 0) goto B23;
+        if (x0 == 0) goto B23;
+        UnitLogoLoader.LoadForRuntime(/* … */);
+        if (x8 == 0) goto B24;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
-        if (x20 == 0) goto B24;
+        if (x20 == 0) goto B25;
         CallIndirect(x9);
-        if (x8 == 0) goto B25;
-        if (w8 != 0) goto B10;
+        if (x8 == 0) goto B26;
+        if (w8 != 0) goto B70;
         UnresolvedCall();
 
-    B10:
+    B70:
         UIUtility.BlinkImage(/* … */);
-        if (x0 == 0) goto B26;
-        UITextTypingPlayer.Clear(/* … */);
+        if (x20 == 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B73;
+        UnresolvedCall();
+
+    B73:
+        if (x0 == 0) goto B22;
+        CallIndirect(x9);
         if (x20 == 0) goto B27;
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B29;

@@ -206,7 +206,7 @@ class MusicMyListLayer
 
     protected override void InitializeTab()
     {
-        // Generated implementations: 5, 156 bytes total.
+        // Generated implementations: 5, 140 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -335,11 +335,20 @@ class MusicMyListLayer
         if (x1 == 0) goto B11;
         if (x8 == 0) goto B11;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B17;
+        if (ArmCondition.NE) goto B24;
         if (x0 == 0) goto B11;
         BaseMusicSelectContent.UpdateView(/* … */);
-        if (x0 == 0) goto B11;
-        MyListDifficultyButton.UpdateDifficultyButton(/* … */);
+        if (x20 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+        MyListDifficultyButton.InitializeDisplay(/* … */);
+        MyListDifficultyButton.UpdateDisplayButton(/* … */);
         if (x0 == 0) goto B11;
         ScreenLayerMusicSelectBackground.ChangeDifficulty(/* … */);
         MusicMyListLayer.UpdateViewLinkOriginButton(/* … */);
@@ -347,7 +356,7 @@ class MusicMyListLayer
         if (x0 == 0) goto B11;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B17:
+    B24:
         return;
 
     B11:
@@ -396,7 +405,7 @@ class MusicMyListLayer
 
     private void OnClickButton()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         if (w8 == 0) goto B8;
 
     B2:
@@ -412,7 +421,7 @@ class MusicMyListLayer
         if (x0 == 0) goto B10;
         TailCall(Sekai.ScreenManager.PushUIScreen);
 
-    B7:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -473,16 +482,16 @@ class MusicMyListLayer
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x22 == 0) goto B11;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B8;
@@ -525,14 +534,14 @@ class MusicMyListLayer
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B10;
+        if (x21 == 0) goto B10;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (w8 != 0) goto B7;
         UnresolvedCall();
@@ -558,16 +567,16 @@ class MusicMyListLayer
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B4:
+    B21:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x22 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B8;
@@ -700,23 +709,23 @@ class MusicMyListLayer
         MusicSelectSortFilterConfigBase.SetFilterType(/* … */);
         UnresolvedCall();
         MusicMyListLayer.SaveSortFilterConfig(/* … */);
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B38;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B9;
+        if (w0 != 0) goto B39;
         goto B35;
 
-    B8:
+    B38:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B35;
 
-    B9:
-        if (w8 == 0) goto B12;
+    B39:
+        if (w9 == 0) goto B41;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B30;
         goto B35;
 
-    B12:
+    B41:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B35;
@@ -747,11 +756,11 @@ class MusicMyListLayer
 
     protected override void OnSelectCellTabList(UIPartsTabListCellBase.ViewData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B22:
         BaseMusicSelectLayer.OnSelectCellTabList(/* … */);
         if (x8 == 0) goto B17;
         if (x9 == 0) goto B17;
@@ -943,18 +952,19 @@ class MusicMyListLayer
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B31;
-        MyListDifficultyButton.Setup(/* … */);
+        UnresolvedCall();
+        MyListDifficultyButton.AdjustDifficultyButtonPosition(/* … */);
         MusicMyListLayer.UpdateDifficultyView(/* … */);
         MusicMyListLayer.UpdateViewLinkOriginButton(/* … */);
         if (x8 == 0) goto B31;
-        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B41;
         return;
 
-    B27:
-        if (w8 != 0) goto B29;
+    B41:
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
-    B29:
+    B42:
         if (x0 == 0) goto B31;
         TailCall(Sekai.OutGameController.PlayBgm);
 

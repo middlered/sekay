@@ -33,6 +33,22 @@ class SupportDeckEditCardSelectViewModel
     public override CardListCell.ViewData.EditType GetEditType(int cardId)
     {
         if (x0 == 0) goto B5;
+        if (x9 == 0) goto B5;
+        if (x10 == 0) goto B16;
+        if (x11 == 0) goto B5;
+        // cmp w11, w1
+        if (ArmCondition.NE) goto B11;
+        return Result();
+
+    B11:
+        // tst x10, #0xfffffffe
+        if (ArmCondition.EQ) goto B16;
+        if (x9 == 0) goto B5;
+        // cmp w9, w1
+        if (ArmCondition.NE) goto B15;
+        return Result();
+
+    B15:
         DeckView.DeckData.ContainsCardExcept6thMember(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B3;
         return Result();
@@ -43,6 +59,9 @@ class SupportDeckEditCardSelectViewModel
         return Result();
 
     B5:
+        UnresolvedCall();
+
+    B16:
         UnresolvedCall();
     }
 

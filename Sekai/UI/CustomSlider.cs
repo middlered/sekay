@@ -15,18 +15,20 @@ class CustomSlider
 
     B2:
         UnityEngine.UI.Selectable.Awake(/* … */);
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B8;
         UI.CustomSelectableDefine.SetDefalutValue(/* … */);
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
     B4:
         _ = UnityEngine.UI.Slider.value;
         TailCall(Sekai.UI.CustomSlider.SetOnValueChangeEvent);
 
-    B5:
+    B8:
         UnresolvedCall();
         UI.CustomSelectableDefine.SetDefalutValue(/* … */);
-        if (w8 != 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B4;
 
     B6:
         return;
@@ -60,19 +62,21 @@ class CustomSlider
     protected override void OnEnable()
     {
         UnityEngine.UI.Slider.OnEnable(/* … */);
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         UI.CustomSlider.SetOnValueChangeEvent(/* … */);
 
-    B2:
-        if (w8 == 0) goto B10;
-        if (w8 != 0) goto B5;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B5:
+    B15:
         // fcmp s0, s1
         // fcmp s0, s1
         // fcmp s1, s0
-        if (ArmCondition.PL) goto B10;
+        if (ArmCondition.PL) goto B17;
         if (x0 == 0) goto B11;
         UnityEngine.RectTransform.set_anchorMax(/* … */);
         if (x0 == 0) goto B11;
@@ -80,7 +84,7 @@ class CustomSlider
         if (x0 == 0) goto B11;
         TailCall(UnityEngine.RectTransform.set_anchorMax);
 
-    B10:
+    B17:
         return;
 
     B11:
@@ -146,10 +150,12 @@ class CustomSlider
     B10:
         _ = UnityEngine.Behaviour.enabled;
         if (w0 == 0) goto B8;
-        if (w8 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B20;
-        if (w8 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         // fcmp s9, s8
         if (ArmCondition.LS) goto B17;
@@ -198,10 +204,10 @@ class CustomSlider
 
     public void SetSliderPositionOneValueMax()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         // fcmp s0, s1
         // fcmp s0, s1
         // fcmp s1, s0
@@ -211,7 +217,7 @@ class CustomSlider
         if (x0 == 0) goto B11;
         UnityEngine.RectTransform.set_anchorMin(/* … */);
         if (x0 == 0) goto B11;
-        TailCall(UnityEngine.RectTransform.set_anchorMax);
+        goto B10;
 
     B7:
         if (x0 == 0) goto B11;
@@ -219,6 +225,8 @@ class CustomSlider
         if (x0 == 0) goto B11;
         UnityEngine.RectTransform.set_anchorMin(/* … */);
         if (x0 == 0) goto B11;
+
+    B10:
         TailCall(UnityEngine.RectTransform.set_anchorMax);
 
     B11:

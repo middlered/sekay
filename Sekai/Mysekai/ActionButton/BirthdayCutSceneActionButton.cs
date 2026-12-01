@@ -42,20 +42,9 @@ class BirthdayCutSceneActionButton
         Mysekai.FixtureManager.GetFixture(/* … */);
         if (x0 == 0) goto B15;
         _ = Mysekai.FixtureController.FixtureId;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B19;
         Mysekai.MysekaiFixtureUtility.IsBirthDayCutSceneFixture(/* … */);
-        if (w8 != 0) goto B11;
-
-    B8:
-        return Result();
-
-    B9:
-        return Result();
-
-    B10:
-        UnresolvedCall();
-        Mysekai.MysekaiFixtureUtility.IsBirthDayCutSceneFixture(/* … */);
-        if (w8 == 0) goto B8;
+        if (w0 == 0) goto B9;
 
     B11:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -66,6 +55,16 @@ class BirthdayCutSceneActionButton
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         MasterDataManager.GetMasterBirthdayParty(/* … */);
+
+    B8:
+        return Result();
+
+    B19:
+        UnresolvedCall();
+        Mysekai.MysekaiFixtureUtility.IsBirthDayCutSceneFixture(/* … */);
+        if (w0 != 0) goto B11;
+
+    B9:
         return Result();
 
     B15:
@@ -164,11 +163,11 @@ class BirthdayCutSceneActionButton
 
     public override void Setup(List<ValueTuple<PlayerActionButtonType, MysekaiUniqueID>> onShowButtonStack, Action onAction, CancellationToken cancellationToken)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         Mysekai.ActionButton.MysekaiActionButtonBase.Setup(/* … */);
         UnresolvedCall();
         UnresolvedCall();

@@ -19,8 +19,8 @@ class DeckContentView
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B23;
-        if (x8 == 0) goto B23;
+        if (x19 == 0) goto B25;
+        if (x8 == 0) goto B25;
         if (x21 == 0) goto B21;
 
     B6:
@@ -28,39 +28,38 @@ class DeckContentView
         if (ArmCondition.GE) goto B22;
         UnresolvedCall();
         CallConstructor<DeckView.DeckData>(/* … */);
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B25;
         // cmp w27, w9
-        if (ArmCondition.HS) goto B24;
-        if (x22 == 0) goto B23;
-        if (x9 == 0) goto B23;
+        if (ArmCondition.HS) goto B23;
+        if (x22 == 0) goto B25;
+        if (x9 == 0) goto B25;
         // cmp w27, w10
-        if (ArmCondition.HS) goto B24;
-        if (x0 == 0) goto B23;
+        if (ArmCondition.HS) goto B23;
+        if (x0 == 0) goto B25;
         CallIndirect(x9);
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B25;
         // cmp w27, w9
-        if (ArmCondition.HS) goto B24;
-        if (x0 == 0) goto B23;
+        if (ArmCondition.HS) goto B23;
+        if (x0 == 0) goto B25;
         DeckCardViewBase.UpdateLeaderDisplay(/* … */);
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B25;
         // cmp w27, w9
-        if (ArmCondition.HS) goto B24;
-        if (x0 == 0) goto B23;
+        if (ArmCondition.HS) goto B23;
+        if (x0 == 0) goto B25;
         DeckCardViewBase.set_EnableToutch(/* … */);
         if (x8 != 0) goto B6;
-        goto B23;
+
+    B25:
+        UnresolvedCall();
 
     B21:
         // cmp w8, #0
-        if (ArmCondition.GT) goto B23;
+        if (ArmCondition.GT) goto B25;
 
     B22:
         return;
 
     B23:
-        UnresolvedCall();
-
-    B24:
         UnresolvedCall();
     }
 
@@ -199,16 +198,15 @@ class DeckContentView
     {
         if (x9 == 0) goto B8;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B12;
 
-    B3:
-        if (x10 == 0) goto B8;
-        if (x10 == 0) goto B8;
-        // cmp w10, #0
-        if (ArmCondition.NE) goto B3;
+    B9:
+        if (x11 == 0) goto B8;
+        if (x11 == 0) goto B8;
+        if (ArmCondition.NE) goto B9;
         return Result();
 
-    B7:
+    B12:
         return Result();
 
     B8:

@@ -19,10 +19,10 @@ class CutSceneFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35,21 +35,21 @@ class CutSceneFactory
 
     public static UniTask<ValueTuple<bool, CutScenePresenter>> DebugCreateAsync(PlayerAvatarPresenter player, int[] characterUnitIds, GameObject cutScenePrefab, Transform parent, Transform startTransform, Camera camera, CancellationToken ct, bool showUI, string voiceAssetBundle)
     {
-        // Async MoveNext: 856 bytes, 27 blocks, 8 conditional branches.
+        // Async MoveNext: 852 bytes, 27 blocks, 8 conditional branches.
         // Async call: Sekai.Mysekai.CutScenePresenter.DebugSetUpAsync x1
         // Async call: System.Object..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 948 bytes total.
+        // Generated implementations: 2, 944 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -70,16 +70,16 @@ class CutSceneFactory
         // Async MoveNext: 676 bytes, 25 blocks, 8 conditional branches.
         // Async call: Sekai.Mysekai.CutScenePresenter.FadeAndSetUpAsync x1
         // Generated implementations: 2, 768 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -100,16 +100,16 @@ class CutSceneFactory
         // Async MoveNext: 676 bytes, 25 blocks, 8 conditional branches.
         // Async call: Sekai.Mysekai.CutScenePresenter.FadeAndSetUpForTutorialAsync x1
         // Generated implementations: 2, 768 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -139,10 +139,10 @@ class CutSceneFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -164,10 +164,10 @@ class CutSceneFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

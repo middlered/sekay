@@ -48,7 +48,6 @@ class SelectedCardUseResourceConfirmDialog
     protected override bool GetEnableExecuteGachaBehavior(bool useJewel)
     {
         GachaUtility.EnableGachaBonusRewardSelectCard(/* … */);
-        // cmp w8, #0
         return Result();
     }
 

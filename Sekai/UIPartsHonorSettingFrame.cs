@@ -82,14 +82,14 @@ class UIPartsHonorSettingFrame
 
     public void SetScale(UIPartsHonorImage.Size sizeType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -135,13 +135,13 @@ class UIPartsHonorSettingFrame
 
     public void Setup(MasterBondsHonor bondsHonor, bool isLock, HonorSlot honorSlot)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
         UIPartsHonorSettingFrame.SetSlot(/* … */);
         UIPartsHonorSettingFrame.SetScale(/* … */);
@@ -176,19 +176,19 @@ class UIPartsHonorSettingFrame
 
     public bool get_IsLock()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsSelected()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -223,10 +223,10 @@ class UIPartsHonorSettingFrame
 
     public void set_IsSelected(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

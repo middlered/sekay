@@ -33,13 +33,13 @@ class PenlightTalkAggregationResult
         if (x19 == 0) goto B11;
         if (ArmCondition.LT) goto B8;
 
-    B7:
+    B16:
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
         System.Text.StringBuilder.Append(/* … */);
-        // cmp x22, x8
-        if (ArmCondition.LT) goto B7;
+        // cmp x23, x8
+        if (ArmCondition.LT) goto B16;
 
     B8:
         CallIndirect(x9);

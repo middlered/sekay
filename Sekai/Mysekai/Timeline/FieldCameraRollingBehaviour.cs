@@ -10,12 +10,12 @@ class FieldCameraRollingBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B6;
@@ -37,7 +37,7 @@ class FieldCameraRollingBehaviour
         if (x20 == 0) goto B16;
         if (x8 == 0) goto B16;
         if (x8 == 0) goto B16;
-        if (w9 == 0) goto B13;
+        if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B15;
 
     B13:
@@ -52,14 +52,14 @@ class FieldCameraRollingBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B15;

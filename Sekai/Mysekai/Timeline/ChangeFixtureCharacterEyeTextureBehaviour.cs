@@ -16,13 +16,13 @@ class ChangeFixtureCharacterEyeTextureBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
         if (x0 == 0) goto B21;
         Mysekai.Timeline.ChangeFixtureCharacterEyeTextureTrack.GetBindingObject(/* … */);

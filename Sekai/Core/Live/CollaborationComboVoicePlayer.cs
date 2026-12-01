@@ -44,11 +44,11 @@ class CollaborationComboVoicePlayer
 
     public string GetComboVoiceCueName(int comboCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B9:
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         if (x0 == 0) goto B6;
         TailCall(Sekai.Core.Live.CollaborationComboVoiceModel.GetMatchedComboVoiceThresholdCount);
 
@@ -76,7 +76,7 @@ class CollaborationComboVoicePlayer
 
     private void InitializeCueDurationCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -86,8 +86,9 @@ class CollaborationComboVoicePlayer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B51;
+    B82:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B51;
         CriWare.CriAtom.GetAcb(/* … */);
         if (x0 == 0) goto B51;
         if (x8 == 0) goto B55;
@@ -146,12 +147,12 @@ class CollaborationComboVoicePlayer
 
     B29:
         CallIndirect(x8);
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B83;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
         goto B34;
 
-    B32:
+    B83:
         if ((w9 & (1UL << 0)) != 0) goto B34;
 
     B33:
@@ -160,12 +161,12 @@ class CollaborationComboVoicePlayer
     B34:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B37;
+        if ((w9 & (1UL << 0)) != 0) goto B84;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B38;
         goto B39;
 
-    B37:
+    B84:
         if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B38:
@@ -281,30 +282,32 @@ class CollaborationComboVoicePlayer
     public void PlayComboVoice(int comboCount)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B20:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (x0 == 0) goto B18;
         Core.Live.CollaborationComboVoiceModel.GetMatchedComboVoiceThresholdCount(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
-        goto B17;
+
+    B21:
+        return;
 
     B6:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
 
-    B7:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
+        if ((w0 & (1UL << 0)) != 0) goto B21;
 
     B9:
         if ((w8 & (1UL << 0)) != 0) goto B11;
@@ -324,18 +327,16 @@ class CollaborationComboVoicePlayer
         UnresolvedCall();
         if (x0 == 0) goto B18;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B16:
+    B23:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-
-    B17:
         return;
 
     B18:
@@ -344,14 +345,14 @@ class CollaborationComboVoicePlayer
 
     private UniTask WaitVoiceEnd(CancellationToken cancellationToken, float voiceDuration)
     {
-        // Async MoveNext: 1248 bytes, 76 blocks, 32 conditional branches.
+        // Async MoveNext: 1200 bytes, 73 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1212 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

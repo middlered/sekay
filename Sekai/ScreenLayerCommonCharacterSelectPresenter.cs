@@ -20,14 +20,14 @@ class ScreenLayerCommonCharacterSelectPresenter
 
     public void OnClickBackButton()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -47,14 +47,14 @@ class ScreenLayerCommonCharacterSelectPresenter
 
     public void Setup(ScreenLayerCommonCharacterSelectView view, ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         UnresolvedCall();
         if (x20 == 0) goto B5;
         // cmp w11, w10
@@ -107,19 +107,19 @@ class ScreenLayerCommonCharacterSelectPresenter
 
     public CharacterSelectCellBase get_MSizeCharacterSelectCellPrefab()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public CharacterSelectCellBase get_SSizeCharacterSelectCellPrefab()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -37,12 +37,12 @@ class NotesViewManager
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -71,7 +71,7 @@ class NotesViewManager
         NoteLineView.Clear(/* … */);
         if (x0 == 0) goto B25;
         NoteLineView.Clear(/* … */);
-        if (w8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
         if (x0 == 0) goto B25;
         PairNoteLineView.Clear(/* … */);
 
@@ -121,21 +121,21 @@ class NotesViewManager
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B10;
         UnityEngine.Transform.SetParent(/* … */);
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B14;
 
-    B7:
+    B12:
         AssetBundleUtility.LoadGameObject(/* … */);
         NotePool.Setup(/* … */);
         return Result();
 
-    B8:
+    B13:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B12;
 
-    B9:
+    B14:
         UnresolvedCall();
-        goto B7;
+        goto B12;
 
     B10:
         UnresolvedCall();
@@ -297,10 +297,10 @@ class NotesViewManager
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B59;
         UnresolvedCall();
 
-    B20:
+    B59:
         System.Type.GetTypeFromHandle(/* … */);
         if (x21 == 0) goto B54;
         if (x0 == 0) goto B23;
@@ -348,7 +348,8 @@ class NotesViewManager
         if (x8 == 0) goto B54;
         if (x0 == 0) goto B54;
         NoteLineView.Setup(/* … */);
-        if (w8 == 0) goto B52;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B52;
         UnresolvedCall();
         if (w8 != 0) goto B43;
         UnresolvedCall();
@@ -410,12 +411,12 @@ class NotesViewManager
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -436,7 +437,7 @@ class NotesViewManager
         NoteLineView.Excute(/* … */);
         if (x0 == 0) goto B21;
         NoteLineView.Excute(/* … */);
-        if (w8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
         if (x0 == 0) goto B21;
         PairNoteLineView.Execute(/* … */);
 
@@ -507,7 +508,8 @@ class NotesViewManager
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         UnityEngine.Material.SetFloat(/* … */);
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         TailCall(UnityEngine.Material.SetFloat);
@@ -570,7 +572,7 @@ class NotesViewManager
 
     B16:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B54;
+        if (w0 == 0) goto B59;
         if (x9 == 0) goto B21;
 
     B19:
@@ -619,7 +621,7 @@ class NotesViewManager
 
     B36:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B54;
+        if (w0 == 0) goto B59;
         if (x9 == 0) goto B41;
 
     B39:
@@ -663,8 +665,9 @@ class NotesViewManager
         if (x0 == 0) goto B58;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
-    B54:
-        if (w8 == 0) goto B57;
+    B59:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B57;
         if (x0 == 0) goto B58;
         PairNoteLineView.Add(/* … */);
 

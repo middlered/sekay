@@ -84,10 +84,10 @@ class PageCarousel
     B6:
         if (x0 == 0) goto B24;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B9:
+    B27:
         UnityEngine.Object.Destroy(/* … */);
 
     B10:
@@ -99,13 +99,13 @@ class PageCarousel
         _ = UnityEngine.Component.transform;
         if (x21 == 0) goto B24;
         UnityEngine.Transform.SetParent(/* … */);
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
     B14:
         if (x21 == 0) goto B24;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
@@ -140,11 +140,11 @@ class PageCarousel
         CP.GameObjectUtility.Instantiate(/* … */);
         if (x0 == 0) goto B16;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B7:
-        if (x23 == 0) goto B16;
+    B19:
+        if (x0 == 0) goto B16;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B16;
         UnresolvedCall();

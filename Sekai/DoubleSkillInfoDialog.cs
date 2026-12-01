@@ -10,29 +10,26 @@ class DoubleSkillInfoDialog
 
     public void Setup(CardViewDataBase cardViewData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.DoubleSkillInfoDialog.SetupInternal);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(MasterCard masterCard, bool isShowSkillMax = false)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w19 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
 
-    B2:
+    B1:
+        if (w19 == 0) goto B6;
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
     B4:
         CardUtility.GetSkillLvMax(/* … */);
         goto B9;
-
-    B5:
-        UnresolvedCall();
-        if (w19 != 0) goto B2;
 
     B6:
         if (w8 != 0) goto B8;
@@ -63,10 +60,10 @@ class DoubleSkillInfoDialog
         if (x0 == 0) goto B10;
         MasterDataManager.GetMasterSkill(/* … */);
         if (x0 == 0) goto B10;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B7:
+    B13:
         CardUtility.GetDisplaySkillDescription(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;

@@ -15,15 +15,19 @@ class UIPartsEmptyHonorImage
 
     public void Release()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B9;
+
+    B7:
         TailCall(UnityEngine.Object.Destroy);
 
-    B4:
+    B8:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B7;
+
+    B9:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
@@ -48,15 +52,15 @@ class UIPartsEmptyHonorImage
 
     public void SetScale(UIPartsHonorImage.Size sizeType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -71,18 +75,27 @@ class UIPartsEmptyHonorImage
 
     public void SetSlot(HonorSlot slotType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w8 == 0) goto B13;
 
-    B4:
+    B10:
+        HonorUtility.GetSlotSize(/* … */);
+        if (x20 != 0) goto B5;
+        goto B7;
+
+    B12:
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B10;
+
+    B13:
+        UnresolvedCall();
         HonorUtility.GetSlotSize(/* … */);
         if (x20 == 0) goto B7;
+
+    B5:
         // cmp x9, x8
         if (ArmCondition.NE) goto B7;
         TailCall(UnityEngine.RectTransform.set_sizeDelta);
@@ -118,10 +131,10 @@ class UIPartsEmptyHonorImage
 
     public Vector2 get_SizeDelta()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B5;
         // cmp x9, x8

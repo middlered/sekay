@@ -60,22 +60,22 @@ class Bloom
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B34;
+        if (x24 == 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B34;
+        if (x23 == 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B34;
+        if (x22 == 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B34;
+        if (x21 == 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -93,49 +93,51 @@ class Bloom
     B10:
         // cmp w25, w8
         if (ArmCondition.GE) goto B32;
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B36;
 
     B13:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B36;
         // cmp x28, x8
         if (ArmCondition.GE) goto B23;
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B36;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B36;
         // cmp x28, x9
-        if (ArmCondition.HS) goto B35;
+        if (ArmCondition.HS) goto B34;
         UnresolvedCall();
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B36;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B36;
         // cmp x28, x9
-        if (ArmCondition.HS) goto B35;
+        if (ArmCondition.HS) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 != 0) goto B13;
-        goto B34;
+        goto B36;
 
     B23:
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B36;
 
     B25:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B36;
         // cmp x26, x8
         if (ArmCondition.GE) goto B7;
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B36;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B36;
         // cmp x26, x9
-        if (ArmCondition.HS) goto B35;
+        if (ArmCondition.HS) goto B34;
         UnresolvedCall();
         if (x0 != 0) goto B25;
-        goto B34;
+
+    B36:
+        UnresolvedCall();
 
     B32:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (x19 == 0) goto B34;
+        if (x19 == 0) goto B36;
         UnityEngine.Mesh.set_vertices(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnityEngine.Mesh.set_uv(/* … */);
@@ -146,9 +148,6 @@ class Bloom
         return Result();
 
     B34:
-        UnresolvedCall();
-
-    B35:
         UnresolvedCall();
     }
 
@@ -182,22 +181,22 @@ class Bloom
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B36;
+        if (x24 == 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B36;
+        if (x23 == 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B36;
+        if (x22 == 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B36;
+        if (x21 == 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -215,52 +214,54 @@ class Bloom
     B10:
         // cmp w25, w8
         if (ArmCondition.GE) goto B34;
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B38;
 
     B13:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B36;
+        if (x8 == 0) goto B38;
         // cmp x26, x8
         if (ArmCondition.GE) goto B23;
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B38;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B36;
+        if (x8 == 0) goto B38;
         // cmp x26, x9
-        if (ArmCondition.HS) goto B37;
+        if (ArmCondition.HS) goto B36;
         UnresolvedCall();
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B38;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B36;
+        if (x8 == 0) goto B38;
         // cmp x26, x9
-        if (ArmCondition.HS) goto B37;
+        if (ArmCondition.HS) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 != 0) goto B13;
-        goto B36;
+        goto B38;
 
     B23:
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B38;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B36;
-        if (x0 == 0) goto B36;
+        if (x8 == 0) goto B38;
+        if (x0 == 0) goto B38;
 
     B27:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B36;
+        if (x8 == 0) goto B38;
         // cmp x28, x8
         if (ArmCondition.GE) goto B7;
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B38;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B36;
+        if (x8 == 0) goto B38;
         // cmp x28, x9
-        if (ArmCondition.HS) goto B37;
+        if (ArmCondition.HS) goto B36;
         UnresolvedCall();
         if (x0 != 0) goto B27;
-        goto B36;
+
+    B38:
+        UnresolvedCall();
 
     B34:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (x19 == 0) goto B36;
+        if (x19 == 0) goto B38;
         UnityEngine.Mesh.set_vertices(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnityEngine.Mesh.set_uv(/* … */);
@@ -271,9 +272,6 @@ class Bloom
         return Result();
 
     B36:
-        UnresolvedCall();
-
-    B37:
         UnresolvedCall();
     }
 
@@ -429,10 +427,10 @@ class Bloom
     B7:
         if (x21 == 0) goto B11;
         UnityEngine.Material.SetTexture(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B10:
+    B13:
         UnityEngine.Graphics.DrawMeshNow(/* … */);
         return;
 
@@ -458,8 +456,8 @@ class Bloom
         // cmp w21, #1
         if (ArmCondition.LT) goto B13;
         // cmp w21, #1
-        if (ArmCondition.NE) goto B14;
-        goto B17;
+        if (ArmCondition.NE) goto B34;
+        goto B36;
 
     B8:
         if (w8 != 0) goto B10;
@@ -477,53 +475,53 @@ class Bloom
     B13:
         goto B19;
 
-    B14:
+    B34:
 
-    B15:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
         // cmp w24, w23
-        if (ArmCondition.NE) goto B15;
+        if (ArmCondition.NE) goto B35;
         // cmp w21, w23
         if (ArmCondition.EQ) goto B19;
 
-    B17:
+    B36:
 
-    B18:
+    B37:
         UnresolvedCall();
         // cmp w21, w23
-        if (ArmCondition.NE) goto B18;
+        if (ArmCondition.NE) goto B37;
 
     B19:
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B31;
         UnityEngine.Material.SetPass(/* … */);
         if (w8 != 0) goto B22;
         UnresolvedCall();
 
     B22:
-        if (x21 == 0) goto B33;
+        if (x21 == 0) goto B31;
         UnityEngine.Material.SetTexture(/* … */);
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B31;
         UnityEngine.Material.SetFloat(/* … */);
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B31;
         UnityEngine.Material.SetFloat(/* … */);
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B31;
         UnityEngine.Material.SetFloat(/* … */);
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B28:
-        if (w8 != 0) goto B30;
+    B39:
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B30:
-        if (w8 != 0) goto B32;
+    B40:
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B32:
+    B42:
         TailCall(UnityEngine.Graphics.DrawMeshNow);
 
-    B33:
+    B31:
         UnresolvedCall();
     }
 
@@ -534,9 +532,9 @@ class Bloom
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B8;
         CallIndirect(x9);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B8;
         CallIndirect(x9);
         UnityEngine.RenderTexture.GetTemporary(/* … */);
         Core.Graphics.Bloom.DrawBloomSheet(/* … */);
@@ -544,17 +542,17 @@ class Bloom
         UnresolvedCall();
 
     B6:
-        if (x21 == 0) goto B10;
+        if (x21 == 0) goto B8;
         UnityEngine.Material.SetTexture(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B9:
+    B12:
         UnityEngine.Graphics.Blit(/* … */);
         UnityEngine.RenderTexture.ReleaseTemporary(/* … */);
         TailCall(Sekai.Core.Graphics.Bloom.DrawBloomTexture);
 
-    B10:
+    B8:
         UnresolvedCall();
     }
 
@@ -571,57 +569,50 @@ class Bloom
 
     private void SetupMaterial()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
+    B17:
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B10;
-
-    B3:
-        if (w8 == 0) goto B11;
+        if (w0 != 0) goto B21;
+        if (w8 == 0) goto B9;
 
     B4:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B12;
+        if (w0 != 0) goto B22;
 
     B5:
         if (w8 == 0) goto B13;
 
     B6:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B23;
 
-    B7:
+    B20:
         UnityEngine.Shader.Find(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.Material>(/* … */);
         TailCall(Unresolved);
 
-    B8:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B9:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B3;
-
-    B10:
+    B21:
         UnityEngine.Shader.Find(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.Material>(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B4;
 
-    B11:
+    B9:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B5;
 
-    B12:
+    B22:
         UnityEngine.Shader.Find(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.Material>(/* … */);
@@ -631,15 +622,15 @@ class Bloom
     B13:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B7;
+        if (w0 != 0) goto B20;
 
-    B14:
+    B23:
         return;
     }
 
     private void SetupTexture(int width, int height)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B119;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -649,42 +640,41 @@ class Bloom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B119:
         if (x22 == 0) goto B96;
         UnresolvedCall();
         if (w0 == 0) goto B6;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B97;
+        if (ArmCondition.LT) goto B120;
         System.Array.Clear(/* … */);
-        goto B97;
+        goto B120;
 
     B6:
 
-    B97:
-        if (w8 != 0) goto B9;
+    B120:
+        if (w8 != 0) goto B121;
 
     B8:
         UnresolvedCall();
 
-    B9:
+    B121:
         // cmp w22, w8
-        if (ArmCondition.GE) goto B13;
+        if (ArmCondition.GE) goto B124;
+        if (x20 == 0) goto B96;
         UnresolvedCall();
         // fcmp s1, s2
         // fcmp s0, s2
-        CallConstructor<Core.Graphics.Bloom.Size>(/* … */);
-        if (x20 == 0) goto B96;
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B121;
         goto B8;
 
-    B13:
-        if (x0 == 0) goto B96;
+    B124:
+        if (x20 == 0) goto B96;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B101;
+        if (w8 != 0) goto B126;
         UnresolvedCall();
 
-    B101:
+    B126:
         if (x8 == 0) goto B96;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B96;

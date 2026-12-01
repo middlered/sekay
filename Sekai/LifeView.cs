@@ -38,13 +38,13 @@ class LifeView
 
     public void Clear()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B11;
         UnityEngine.Transform.set_localScale(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -68,32 +68,32 @@ class LifeView
         // fcmp s0, s1
         // fcmp s0, #0.0
         // fcmp s8, s0
-        if (ArmCondition.LE) goto B4;
-        if (w8 != 0) goto B3;
+        if (ArmCondition.LE) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
     B3:
         goto B7;
 
-    B4:
-        if (w8 != 0) goto B6;
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B6:
+    B25:
 
     B7:
         if (x21 == 0) goto B21;
         UnityEngine.Transform.set_localScale(/* … */);
         // fcmp s8, s0
-        if (ArmCondition.LE) goto B12;
-        if (w8 != 0) goto B11;
+        if (ArmCondition.LE) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
         goto B15;
 
-    B12:
-        if (w8 != 0) goto B14;
+    B27:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
     B14:
@@ -121,39 +121,19 @@ class LifeView
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B16;
-        if (x0 == 0) goto B16;
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
         _ = UnityEngine.SpriteRenderer.size;
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B9;
         _ = UnityEngine.SpriteRenderer.size;
-        if (x21 == 0) goto B16;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        ColorUtility.Create(/* … */);
-        ColorUtility.Create(/* … */);
+        if (x0 == 0) goto B9;
         NumberView.Setup(/* … */);
-        if (x21 == 0) goto B16;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        ColorUtility.Create(/* … */);
-        ColorUtility.Create(/* … */);
+        if (x0 == 0) goto B9;
         NumberView.Setup(/* … */);
         LifeView.SetupButton(/* … */);
         TailCall(Sekai.LifeView.Clear);
 
-    B16:
+    B9:
         UnresolvedCall();
     }
 
@@ -172,7 +152,7 @@ class LifeView
         if (x20 == 0) goto B22;
         UnresolvedCall();
         if (x8 == 0) goto B15;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:

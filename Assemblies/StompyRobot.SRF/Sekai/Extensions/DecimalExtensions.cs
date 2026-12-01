@@ -10,31 +10,27 @@ class DecimalExtensions
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         System.Math.Pow(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         System.Decimal.op_Explicit(/* … */);
         System.Decimal.op_Multiply(/* … */);
-        if (w8 == 0) goto B9;
-        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
 
     B8:
         System.Decimal.Truncate(/* … */);
         TailCall(System.Decimal.op_Division);
-
-    B9:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B10:
-        UnresolvedCall();
-        goto B8;
     }
 
 }

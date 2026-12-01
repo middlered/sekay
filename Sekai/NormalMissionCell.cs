@@ -25,7 +25,7 @@ class NormalMissionCell
         if (x24 == 0) goto B71;
         if (x9 == 0) goto B7;
         if (x8 == 0) goto B71;
-        // cmp w10, w11
+        // cmp w22, w10
         if (x9 != 0) goto B9;
         goto B71;
 
@@ -91,22 +91,22 @@ class NormalMissionCell
         UnresolvedCall();
         if (x0 == 0) goto B41;
 
-    B34:
-        if (x9 == 0) goto B38;
+    B89:
+        if (x9 == 0) goto B90;
 
     B36:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B39;
         if (ArmCondition.NE) goto B36;
 
-    B38:
+    B90:
         UnresolvedCall();
-        goto B40;
+        goto B91;
 
     B39:
 
-    B40:
-        CallIndirect(x8);
+    B91:
+        CallIndirect(x9);
 
     B41:
         if (x25 != 0) goto B77;
@@ -119,17 +119,19 @@ class NormalMissionCell
         if (x20 == 0) goto B71;
         // cmp w8, #1
         if (ArmCondition.LT) goto B65;
-        goto B50;
+        goto B95;
 
-    B48:
+    B93:
+
+    B94:
 
     B49:
         // cmp w27, w8
         if (ArmCondition.GE) goto B65;
 
-    B50:
+    B95:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B71;
+        if (x19 == 0) goto B71;
         if (x0 == 0) goto B71;
         MasterDataManager.GetMasterResourceBox(/* … */);
         if (x0 == 0) goto B49;
@@ -137,20 +139,20 @@ class NormalMissionCell
         if (w0 == 0) goto B49;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B62;
-        if (x21 == 0) goto B71;
+        if (x23 == 0) goto B71;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B49;
+        if (ArmCondition.LT) goto B94;
 
-    B58:
+    B98:
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         if (x8 == 0) goto B71;
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
         if (x0 == 0) goto B71;
         UIPartsThumbnail.Stretch(/* … */);
-        // cmp x28, x8
-        if (ArmCondition.LT) goto B58;
-        goto B48;
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B98;
+        goto B93;
 
     B62:
         if (x8 == 0) goto B71;
@@ -194,22 +196,22 @@ class NormalMissionCell
 
     B77:
         UnresolvedCall();
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
 
-    B82:
+    B101:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B86;
+        if (ArmCondition.NE) goto B103;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B34;
+        if (x0 != 0) goto B89;
         goto B41;
 
-    B86:
+    B103:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

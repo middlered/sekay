@@ -15,28 +15,28 @@ class UIPartsMasterLevel
 
     private void SetReferenceTween(TweenAlpha tween)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetReferenceTween(TweenPosition tween)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetReferenceTween(TweenScale tween)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -56,24 +56,23 @@ class UIPartsMasterLevel
 
     public void Setup(UIPartsMasterLevel.Size size, int masterLv)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #0
+    B11:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B10;
-        // cmp w22, w20
+        // cmp w21, w20
         UnityEngine.GameObject.SetActive(/* … */);
-        // cmp w22, w20
+        // cmp w21, w20
         if (ArmCondition.GT) goto B8;
-        if (w21 == 0) goto B9;
+        if (w22 == 0) goto B16;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x22 == 0) goto B10;
+        if (x21 == 0) goto B10;
 
     B7:
         AtlasImage.set_SpriteName(/* … */);
@@ -82,10 +81,10 @@ class UIPartsMasterLevel
     B8:
         return;
 
-    B9:
+    B16:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x22 != 0) goto B7;
+        if (x21 != 0) goto B7;
 
     B10:
         UnresolvedCall();

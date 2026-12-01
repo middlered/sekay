@@ -6,10 +6,10 @@ class ClientConfig.Live
     public static int get_AnotherCutInUnlockMasterRank()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -27,11 +27,11 @@ class ClientConfig.Live
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -56,10 +56,10 @@ class ClientConfig.Live
     public static int get_CustomNoteSeCount()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -77,11 +77,11 @@ class ClientConfig.Live
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -106,10 +106,10 @@ class ClientConfig.Live
     public static int get_CustomNoteSkinCount()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -127,11 +127,11 @@ class ClientConfig.Live
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -156,10 +156,10 @@ class ClientConfig.Live
     public static int get_DifferentTypeBonusCount1Rate()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -177,11 +177,11 @@ class ClientConfig.Live
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -206,10 +206,10 @@ class ClientConfig.Live
     public static int get_DifferentTypeBonusCount2Rate()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -227,11 +227,11 @@ class ClientConfig.Live
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -256,10 +256,10 @@ class ClientConfig.Live
     public static int get_DifferentTypeBonusCount3Rate()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -277,11 +277,11 @@ class ClientConfig.Live
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -306,10 +306,10 @@ class ClientConfig.Live
     public static int get_DifferentTypeBonusCount4Rate()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -327,11 +327,11 @@ class ClientConfig.Live
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -356,10 +356,10 @@ class ClientConfig.Live
     public static int get_DifferentTypeBonusCount5Rate()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -377,11 +377,11 @@ class ClientConfig.Live
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -406,10 +406,10 @@ class ClientConfig.Live
     public static int get_InvalidateOnlineLiveDelayTimeMs()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -427,11 +427,11 @@ class ClientConfig.Live
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -456,10 +456,10 @@ class ClientConfig.Live
     public static float get_SpriteAnchorSizeOffset()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -477,11 +477,11 @@ class ClientConfig.Live
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();

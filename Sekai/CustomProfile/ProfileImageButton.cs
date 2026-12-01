@@ -106,11 +106,11 @@ class ProfileImageButton
         // fcmp s0, s1
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B11:
-        if (x19 == 0) goto B16;
+    B19:
+        if (x0 == 0) goto B16;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B13:
@@ -192,10 +192,10 @@ class ProfileImageButton
 
     public bool get_EnableButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -206,19 +206,19 @@ class ProfileImageButton
 
     public SeType get_PlaySeType()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_EnableButton(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -229,10 +229,10 @@ class ProfileImageButton
 
     public void set_PlaySeType(SeType value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

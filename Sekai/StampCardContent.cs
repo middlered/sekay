@@ -22,7 +22,8 @@ class StampCardContent
         _ = UnityEngine.Component.gameObject;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x20 == 0) goto B18;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.gameObject;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
@@ -35,7 +36,8 @@ class StampCardContent
         _ = StampCardData.CardAssetBundleName;
         if (x20 == 0) goto B18;
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x0 == 0) goto B18;
         TailCall(Sekai.StampCardCompleteMissionIcon.Setup);
 
@@ -60,10 +62,10 @@ class StampCardContent
     private bool CanOpenMissionDetailDialog(StampMissionData missionData)
     {
         if (x1 == 0) goto B4;
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         return Result();
 
-    B3:
+    B6:
         _ = StampMissionData.Progress;
         _ = StampMissionData.Requirement;
         // cmp w20, w0
@@ -110,7 +112,7 @@ class StampCardContent
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B5;
+        if (x22 == 0) goto B5;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -130,10 +132,10 @@ class StampCardContent
     B3:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
@@ -161,17 +163,18 @@ class StampCardContent
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B8;
-        if (x0 == 0) goto B8;
+        if (x8 == 0) goto B6;
+        if (x0 == 0) goto B6;
         MasterDataManager.GetMasterPanelMission(/* … */);
-        if (x0 == 0) goto B8;
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
+        if (x0 == 0) goto B6;
+        if (w9 == 0) goto B11;
         TailCall(Sekai.TimeUtility.IsWithinCurrentTime);
 
-    B8:
+    B11:
+        UnresolvedCall();
+        TailCall(Sekai.TimeUtility.IsWithinCurrentTime);
+
+    B6:
         UnresolvedCall();
     }
 
@@ -202,7 +205,7 @@ class StampCardContent
 
     private void OnClickAllReceiveButton()
     {
-        // Generated implementations: 3, 788 bytes total.
+        // Generated implementations: 3, 768 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -241,12 +244,12 @@ class StampCardContent
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B42:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -257,7 +260,7 @@ class StampCardContent
         UnresolvedCall();
         if (x22 == 0) goto B28;
         if (x23 == 0) goto B29;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         _ = StampMissionData.Progress;
         _ = StampMissionData.Requirement;
         // cmp w24, w0
@@ -273,24 +276,24 @@ class StampCardContent
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B20:
-        if (w8 == 0) goto B23;
-        if (x22 != 0) goto B27;
+        if (w8 == 0) goto B45;
+        if (x1 != 0) goto B47;
         goto B24;
 
-    B23:
+    B45:
         UnresolvedCall();
-        if (x22 != 0) goto B27;
+        if (x1 != 0) goto B47;
 
     B24:
-        if (w9 != 0) goto B26;
+        if (w9 != 0) goto B46;
         UnresolvedCall();
 
-    B26:
+    B46:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B27:
+    B47:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         StampCardContent.ShowUICover(/* … */);
@@ -338,7 +341,7 @@ class StampCardContent
 
     private void OnClickMissionButton(StampCardMissionButton button)
     {
-        // Generated implementations: 3, 576 bytes total.
+        // Generated implementations: 3, 556 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -374,7 +377,7 @@ class StampCardContent
         if (x8 == 0) goto B55;
         UnresolvedCall();
         if (x22 == 0) goto B55;
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         _ = StampMissionData.Progress;
         _ = StampMissionData.Requirement;
         // cmp w23, w0
@@ -448,12 +451,12 @@ class StampCardContent
     B36:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B47;
-        if ((w9 & (1UL << 0)) != 0) goto B40;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B41;
         goto B42;
 
-    B40:
+    B73:
         if ((w9 & (1UL << 0)) != 0) goto B42;
 
     B41:
@@ -536,17 +539,17 @@ class StampCardContent
 
     public UniTask PlayCompleteAnimation()
     {
-        // Async MoveNext: 1184 bytes, 74 blocks, 33 conditional branches.
+        // Async MoveNext: 1136 bytes, 71 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.GameObject.get_gameObject x1
-        // Generated implementations: 2, 1196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1148 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -603,7 +606,7 @@ class StampCardContent
 
     public override void SetupContent()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -632,12 +635,12 @@ class StampCardContent
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -680,9 +683,7 @@ class StampCardContent
         if (x20 == 0) goto B28;
         if (x8 == 0) goto B34;
         if (x0 == 0) goto B34;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
-        // cmp w8, #0
         if (x0 != 0) goto B31;
         goto B34;
 
@@ -727,7 +728,7 @@ class StampCardContent
 
     protected override void SetupCover()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -758,24 +759,26 @@ class StampCardContent
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B22;
         _ = UnityEngine.GameObject.gameObject;
-        if (w21 == 0) goto B16;
-        goto B20;
+        if ((w20 & (1UL << 0)) == 0) goto B25;
+        goto B27;
 
     B14:
         if (x0 == 0) goto B22;
         _ = UnityEngine.GameObject.gameObject;
 
-    B16:
+    B25:
         StampCardContent.IsProgress(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        goto B20;
+        goto B26;
 
     B18:
         if (x0 == 0) goto B22;
         _ = StampCardData.IsDummy;
 
-    B20:
-        if (x20 == 0) goto B22;
+    B26:
+
+    B27:
+        if (x0 == 0) goto B22;
         UnityEngine.GameObject.SetActive(/* … */);
         return;
 
@@ -815,7 +818,7 @@ class StampCardContent
 
     private void ShowCharacterRankExpRewardDialogIfNeeded()
     {
-        // Async MoveNext: 3868 bytes, 237 blocks, 96 conditional branches.
+        // Async MoveNext: 3740 bytes, 228 blocks, 87 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x3
         // Async call: Sekai.CharacterRankExpRewardDialog.Setup x1
@@ -830,11 +833,11 @@ class StampCardContent
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Object..ctor x1
-        // Generated implementations: 6, 3912 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 3784 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -932,7 +935,7 @@ class StampCardContent
 
     private void ShowRewardDialog(int characterId, int before, int after, Action onFinish)
     {
-        // Generated implementations: 2, 108 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -979,7 +982,7 @@ class StampCardContent
 
     B7:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B142;
         goto B100;
 
     B9:
@@ -997,22 +1000,22 @@ class StampCardContent
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B100;
 
-    B13:
-        if (x9 == 0) goto B17;
+    B142:
+        if (x9 == 0) goto B143;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B163;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B143:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B77;
 
-    B18:
+    B144:
 
-    B19:
+    B145:
         if (x9 == 0) goto B23;
 
     B21:
@@ -1028,7 +1031,7 @@ class StampCardContent
 
     B25:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B70;
+        if ((w0 & (1UL << 0)) == 0) goto B161;
         if (x9 == 0) goto B30;
 
     B28:
@@ -1046,7 +1049,7 @@ class StampCardContent
         CallIndirect(x8);
         if (x0 == 0) goto B95;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B145;
         if (x0 == 0) goto B96;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B38;
@@ -1058,7 +1061,7 @@ class StampCardContent
     B38:
         if (x22 == 0) goto B97;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B52;
+        if (ArmCondition.LT) goto B150;
         goto B43;
 
     B41:
@@ -1066,94 +1069,94 @@ class StampCardContent
 
     B42:
         // cmp x21, x8
-        if (ArmCondition.GE) goto B52;
+        if (ArmCondition.GE) goto B150;
 
     B43:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B169;
         MasterDataManager.GetMasterResourceBox(/* … */);
-        if (x0 == 0) goto B89;
+        if (x0 == 0) goto B170;
         MasterResourceBox.IsExistDetails(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B42;
-        if (x27 == 0) goto B92;
+        if (x23 == 0) goto B92;
         // cmp w8, #1
         if (x20 == 0) goto B41;
         if (ArmCondition.LT) goto B42;
 
-    B50:
+    B149:
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         UnresolvedCall();
-        // cmp x28, x8
-        if (ArmCondition.LT) goto B50;
+        // cmp x19, x8
+        if (ArmCondition.LT) goto B149;
         goto B42;
 
-    B52:
-        if (x21 == 0) goto B98;
+    B150:
+        if (x22 == 0) goto B98;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B19;
-        if (x20 == 0) goto B64;
-        goto B58;
+        if (ArmCondition.LT) goto B145;
+        if (x20 == 0) goto B157;
+        goto B155;
 
-    B56:
+    B153:
 
-    B57:
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B19;
+    B154:
+        // cmp w23, w8
+        if (ArmCondition.GE) goto B145;
 
-    B58:
-        if (x9 == 0) goto B91;
-        if (x23 == 0) goto B90;
+    B155:
+        if (x9 == 0) goto B90;
+        if (x19 == 0) goto B91;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B57;
+        if (ArmCondition.LT) goto B154;
 
     B62:
         UnresolvedCall();
         // cmp x24, x8
         if (ArmCondition.LT) goto B62;
-        goto B56;
+        goto B153;
 
-    B64:
+    B157:
 
-    B65:
-        if (x11 == 0) goto B91;
-        if (x11 == 0) goto B90;
-        // cmp w11, #0
+    B158:
+        if (x10 == 0) goto B90;
+        if (x10 == 0) goto B91;
+        // cmp w10, #0
         if (ArmCondition.GT) goto B93;
         // cmp w9, w8
-        if (ArmCondition.LT) goto B65;
-        goto B19;
+        if (ArmCondition.LT) goto B158;
+        goto B145;
 
-    B70:
-        if (x24 == 0) goto B80;
+    B161:
+        if (x8 == 0) goto B165;
 
     B71:
-        if (x9 == 0) goto B75;
+        if (x9 == 0) goto B162;
 
     B73:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B78;
+        if (ArmCondition.EQ) goto B164;
         if (ArmCondition.NE) goto B73;
 
-    B75:
+    B162:
         UnresolvedCall();
         goto B79;
 
-    B76:
-        CallIndirect(x8);
-        if (x0 != 0) goto B18;
+    B163:
+        CallIndirect(x9);
+        if (x0 != 0) goto B144;
 
     B77:
         UnresolvedCall();
         goto B141;
 
-    B78:
+    B164:
 
     B79:
         CallIndirect(x8);
 
-    B80:
-        if (x23 != 0) goto B101;
+    B165:
+        if (x22 != 0) goto B101;
         // cmp w19, #0xf
         if (ArmCondition.EQ) goto B83;
         if (w19 != 0) goto B87;
@@ -1161,20 +1164,20 @@ class StampCardContent
     B83:
         if (x20 == 0) goto B100;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (w8 != 0) goto B86;
+        if (w9 != 0) goto B168;
         UnresolvedCall();
 
-    B86:
+    B168:
         UIUtility.ShowRewardDialog(/* … */);
 
     B87:
         return;
 
-    B88:
+    B169:
         UnresolvedCall();
         goto B141;
 
-    B89:
+    B170:
         UnresolvedCall();
         goto B141;
 
@@ -1225,47 +1228,43 @@ class StampCardContent
 
     B101:
         UnresolvedCall();
-        goto B124;
-        goto B124;
-        goto B124;
-        goto B124;
-        goto B124;
-        goto B124;
-        goto B124;
-        goto B124;
-        goto B124;
-        goto B124;
-        goto B118;
-        goto B118;
-        goto B118;
-        goto B124;
-        goto B118;
-        goto B118;
-        goto B118;
-
-    B118:
         goto B125;
-        goto B124;
-        goto B124;
-        goto B124;
-        goto B124;
-        goto B124;
-
-    B124:
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
+        goto B125;
 
     B125:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B128;
+        if (ArmCondition.NE) goto B173;
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 != 0) goto B71;
-        goto B80;
+        if (x8 != 0) goto B71;
+        goto B165;
 
-    B128:
+    B173:
         goto B130;
 
     B130:
-        if (x8 == 0) goto B138;
+        if (x8 == 0) goto B174;
         if (x9 == 0) goto B135;
 
     B133:
@@ -1282,8 +1281,8 @@ class StampCardContent
     B137:
         CallIndirect(x8);
 
-    B138:
-        if (x23 != 0) goto B140;
+    B174:
+        if (x22 != 0) goto B140;
         UnresolvedCall();
 
     B140:

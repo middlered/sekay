@@ -10,7 +10,7 @@ class InventoryPamphletDetailDialog
 
     public IEnumerator Initialize(string assetBundleName)
     {
-        // Generated implementations: 15, 3304 bytes total.
+        // Generated implementations: 15, 3312 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -111,7 +111,6 @@ class InventoryPamphletDetailDialog
         _ = UnityEngine.Component.gameObject;
         if (x8 == 0) goto B44;
         if (x0 == 0) goto B44;
-        // cmp w8, #0
         goto B43;
 
     B36:
@@ -119,7 +118,6 @@ class InventoryPamphletDetailDialog
         _ = UnityEngine.Component.gameObject;
         if (x8 == 0) goto B44;
         if (x0 == 0) goto B44;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B44;
         _ = UnityEngine.Component.gameObject;

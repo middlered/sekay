@@ -64,7 +64,7 @@ class MysekaiMissionPassCell
         UnresolvedCall();
 
     B8:
-        if (x20 != 0) goto B12;
+        if (x20 != 0) goto B17;
         if (w9 != 0) goto B11;
         UnresolvedCall();
 
@@ -73,7 +73,7 @@ class MysekaiMissionPassCell
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B17:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B14;
@@ -148,10 +148,10 @@ class MysekaiMissionPassCell
         if (ArmCondition.EQ) goto B9;
         CrystalShop.MysekaiMissionPassCell.GetRewardFixture(/* … */);
         if (x0 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B6:
+    B23:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -235,7 +235,7 @@ class MysekaiMissionPassCell
 
     public UniTask Setup(LiveMissionPassItemDataSettings data, Action<ShopBaseItemData.Setting, bool, WebviewPageType> onClickPurchaseButton, Action onClickDetailButton)
     {
-        // Async MoveNext: 2880 bytes, 169 blocks, 59 conditional branches.
+        // Async MoveNext: 2840 bytes, 166 blocks, 56 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -259,11 +259,11 @@ class MysekaiMissionPassCell
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x2
         // Async call: UnityEngine.UI.Image.set_sprite x1
-        // Generated implementations: 3, 2968 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2928 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -381,7 +381,7 @@ class MysekaiMissionPassCell
 
     private void SetupCharacterScrollView(int groupId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -390,7 +390,7 @@ class MysekaiMissionPassCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         CrystalShop.MysekaiMissionPassCell.CreateRewardGameCharacters(/* … */);
         if (x0 == 0) goto B8;
         FancyScrollView.CustomFancyScrollView<__Il2CppFullySharedGenericType, object>.UpdateData(/* … */);
@@ -549,7 +549,7 @@ class MysekaiMissionPassCell
 
     private UniTask SetupRewardBlueprintName(int index)
     {
-        // Async MoveNext: 1636 bytes, 103 blocks, 42 conditional branches.
+        // Async MoveNext: 1580 bytes, 100 blocks, 39 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.UI.UIPartsMarquee.Init x1
@@ -559,11 +559,11 @@ class MysekaiMissionPassCell
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Format x1
         // Async call: System.String.IsNullOrEmpty x1
-        // Generated implementations: 3, 1680 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1620 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -594,12 +594,12 @@ class MysekaiMissionPassCell
         UnityEngine.RaycastHit2D.op_Implicit(/* … */);
         if (w0 == 0) goto B17;
         _ = UnityEngine.RaycastHit2D.collider;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B29;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B11;
         goto B17;
 
-    B10:
+    B29:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
@@ -620,21 +620,22 @@ class MysekaiMissionPassCell
 
     B17:
         UnityEngine.Input.GetMouseButtonUp(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B20;
+        if ((w0 & (1UL << 0)) == 0) goto B31;
         _ = UnityEngine.Time.deltaTime;
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         goto B25;
 
-    B20:
+    B31:
         _ = UnityEngine.Time.deltaTime;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
 
     B21:
         // fcmp s0, s1
         if (ArmCondition.LT) goto B25;
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if (x0 == 0) goto B26;
-        CallIndirect(x9);
+        CallIndirect(x10);
 
     B25:
         return;

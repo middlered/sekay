@@ -20,10 +20,10 @@ class CharacterArchivePageCellTag
 
     public void SetTag(string tagText)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

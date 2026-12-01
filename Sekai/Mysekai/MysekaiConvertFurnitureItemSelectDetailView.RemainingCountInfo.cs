@@ -10,10 +10,10 @@ class MysekaiConvertFurnitureItemSelectDetailView.RemainingCountInfo
 
     public void Hide()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomImage.Hide);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -52,10 +52,10 @@ class MysekaiConvertFurnitureItemSelectDetailView.RemainingCountInfo
 
     public void Show()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomImage.Show);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

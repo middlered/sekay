@@ -42,13 +42,13 @@ class GachaItemExchangeConfirmDialog
 
     private void CreateViewData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B11;
@@ -78,15 +78,15 @@ class GachaItemExchangeConfirmDialog
 
     private UniTask FixScrollToShowDialog()
     {
-        // Async MoveNext: 1136 bytes, 70 blocks, 30 conditional branches.
+        // Async MoveNext: 1080 bytes, 67 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
-        // Generated implementations: 3, 1164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -180,28 +180,28 @@ class GachaItemExchangeConfirmDialog
     B32:
         // cmp w9, w8
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B304;
         UnresolvedCall();
 
-    B34:
+    B304:
         WordingManager.Get(/* … */);
-        if (x23 == 0) goto B189;
+        if (x22 == 0) goto B189;
         UIPartsShopExchangeConfirmCell.SetUp(/* … */);
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B305;
         UnresolvedCall();
 
-    B37:
+    B305:
         AssetBundleNames.GetGachaItemThumbnailName(/* … */);
         if (x8 == 0) goto B190;
-        if (x23 == 0) goto B191;
+        if (x22 == 0) goto B191;
         UIPartsShopExchangeConfirmCell.SetIconLoader(/* … */);
         if (x8 == 0) goto B192;
-        if (w8 != 0) goto B42;
+        if (w8 != 0) goto B307;
         UnresolvedCall();
 
-    B42:
+    B307:
         CardUtility.CanDoSpecialTraining(/* … */);
-        if (x23 == 0) goto B193;
+        if (x22 == 0) goto B193;
         UnityEngine.Behaviour.set_enabled(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B194;
@@ -210,8 +210,8 @@ class GachaItemExchangeConfirmDialog
         if (x0 == 0) goto B144;
         if (x8 == 0) goto B145;
 
-    B47:
-        if (x21 == 0) goto B196;
+    B308:
+        if (x22 == 0) goto B196;
         // cmp w9, #1
         if (ArmCondition.LT) goto B98;
         goto B51;
@@ -226,44 +226,44 @@ class GachaItemExchangeConfirmDialog
         if (x8 == 0) goto B153;
         if (x8 == 0) goto B154;
         // cmp x9, x10
-        if (ArmCondition.GE) goto B60;
-        if (x27 == 0) goto B157;
+        if (ArmCondition.GE) goto B313;
+        if (x26 == 0) goto B157;
         UnresolvedCall();
-        if (x8 == 0) goto B57;
+        if (x8 == 0) goto B312;
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B63;
+        if ((w0 & (1UL << 0)) == 0) goto B314;
 
-    B57:
-        if (x25 == 0) goto B161;
+    B312:
+        if (x24 == 0) goto B161;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B160;
         UnityEngine.GameObject.SetActive(/* … */);
         goto B50;
 
-    B60:
-        if (x25 == 0) goto B156;
+    B313:
+        if (x24 == 0) goto B156;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B158;
         UnityEngine.GameObject.SetActive(/* … */);
         goto B50;
 
-    B63:
+    B314:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B169;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B67;
-        if (x0 != 0) goto B68;
+        if (x8 == 0) goto B317;
+        if (x0 != 0) goto B318;
         goto B168;
 
-    B67:
+    B317:
         if (x0 == 0) goto B168;
 
-    B68:
+    B318:
         _ = MasterGachaCeilExchangeSubstituteCost.ResourceType;
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
-        if (x25 == 0) goto B167;
+        if (x24 == 0) goto B167;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B166;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -274,10 +274,10 @@ class GachaItemExchangeConfirmDialog
         WordingManager.Get(/* … */);
         System.String.Format(/* … */);
         UIPartsShopExchangeConfirmCell.SetUp(/* … */);
-        if (w8 != 0) goto B74;
+        if (w8 != 0) goto B319;
         UnresolvedCall();
 
-    B74:
+    B319:
         AssetBundleNames.GetGachaItemThumbnailName(/* … */);
         if (x8 == 0) goto B165;
         UIPartsShopExchangeConfirmCell.SetIconLoader(/* … */);
@@ -445,7 +445,7 @@ class GachaItemExchangeConfirmDialog
         goto B300;
 
     B144:
-        if (x8 != 0) goto B47;
+        if (x8 != 0) goto B308;
 
     B145:
         UnresolvedCall();
@@ -835,7 +835,7 @@ class GachaItemExchangeConfirmDialog
 
     public UniTask Setup(GachaItemExchangeCell.ViewData viewData)
     {
-        // Async MoveNext: 1520 bytes, 95 blocks, 39 conditional branches.
+        // Async MoveNext: 1480 bytes, 92 blocks, 36 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.CardViewDataBase.get_CardTrainingType x1
@@ -844,11 +844,11 @@ class GachaItemExchangeConfirmDialog
         // Async call: Sekai.GachaItemExchangeConfirmDialog.SetupToggleGroup x1
         // Async call: Sekai.GachaItemExchangeConfirmDialog.UpdateSkillInfo x1
         // Async call: Sekai.UIPartsCardHorizontal.Setup x1
-        // Generated implementations: 2, 1532 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1492 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -890,10 +890,10 @@ class GachaItemExchangeConfirmDialog
 
     private void Unload()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardHorizontal.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -937,7 +937,6 @@ class GachaItemExchangeConfirmDialog
         UIPartsBalloon.set_Enable(/* … */);
         if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
-        // cmp w9, #0
         TailCall(Sekai.CardSkillInfo.Setup);
 
     B8:

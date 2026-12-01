@@ -5,7 +5,7 @@ class SetupVirtualLiveUtility
 {
     public static void MuteMVPerformTracks(List<PlayableDirector> playableDirectors, MainCamera mainCamera, ReadOnlyCollection<string> postEffectTrackNames)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B122;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -25,8 +25,8 @@ class SetupVirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B101;
+    B122:
+        if (x0 == 0) goto B101;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B7;
 
@@ -42,12 +42,12 @@ class SetupVirtualLiveUtility
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B93;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B124;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B124:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -79,21 +79,21 @@ class SetupVirtualLiveUtility
         if (x21 == 0) goto B98;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (x0 == 0) goto B97;
-        if (x9 == 0) goto B27;
+        if (x9 == 0) goto B126;
 
     B25:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B28;
         if (ArmCondition.NE) goto B25;
 
-    B27:
+    B126:
         UnresolvedCall();
-        goto B29;
+        goto B127;
 
     B28:
 
-    B29:
-        CallIndirect(x8);
+    B127:
+        CallIndirect(x9);
         if (x0 != 0) goto B33;
 
     B30:

@@ -10,7 +10,7 @@ class VocalVersionPage
 
     public void Initialize(int musicId, Action cellTap)
     {
-        // Generated implementations: 3, 128 bytes total.
+        // Generated implementations: 3, 124 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -43,13 +43,13 @@ class VocalVersionPage
         MasterDataManager.GetMasterMusicAll(/* … */);
         UnresolvedCall();
         CallConstructor<MasterMusicAllModel>(/* … */);
-        if (x22 == 0) goto B64;
+        if (x23 == 0) goto B64;
         _ = MasterMusicAllModel.MusicVocals;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B109;
         UnresolvedCall();
 
-    B7:
-        if (x23 != 0) goto B11;
+    B109:
+        if (x22 != 0) goto B11;
         if (w9 != 0) goto B10;
         UnresolvedCall();
 
@@ -73,11 +73,11 @@ class VocalVersionPage
 
     B18:
         UnresolvedCall();
-        goto B20;
+        goto B111;
 
     B19:
 
-    B20:
+    B111:
         CallIndirect(x8);
         if (x0 == 0) goto B56;
         goto B24;
@@ -85,8 +85,8 @@ class VocalVersionPage
     B22:
         MusicShopDetailVersionInfoCell.SetLocked(/* … */);
 
-    B23:
-        if (x24 == 0) goto B56;
+    B113:
+        if (x23 == 0) goto B56;
 
     B24:
         if (x9 == 0) goto B28;
@@ -107,7 +107,7 @@ class VocalVersionPage
         if ((w0 & (1UL << 0)) == 0) goto B95;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x25 == 0) goto B58;
+        if (x24 == 0) goto B58;
         if (x9 == 0) goto B36;
 
     B34:
@@ -117,17 +117,17 @@ class VocalVersionPage
 
     B36:
         UnresolvedCall();
-        goto B38;
+        goto B115;
 
     B37:
 
-    B38:
+    B115:
         CallIndirect(x8);
-        if (x24 == 0) goto B59;
+        if (x23 == 0) goto B59;
         UnresolvedCall();
         if (x0 == 0) goto B57;
         _ = MasterMusicVocalModel.IsStreamingLiveVersion;
-        if (w0 != 0) goto B23;
+        if (w0 != 0) goto B113;
         if (w8 != 0) goto B43;
         UnresolvedCall();
 
@@ -137,20 +137,20 @@ class VocalVersionPage
         MusicShopDetailVersionInfoCell.SetUp(/* … */);
         if (x8 == 0) goto B61;
         // cmp w8, #3
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B113;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B62;
         _ = MasterMusicVocalModel.ReleaseConditionId;
-        if (x27 == 0) goto B63;
+        if (x26 == 0) goto B63;
         MasterDataManager.GetMasterReleaseCondition(/* … */);
-        if (x27 != 0) goto B50;
+        if (x26 != 0) goto B119;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B50:
+    B119:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x27 == 0) goto B55;
+        if (x26 == 0) goto B55;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B65;
         UserDataManager.GetUserMusicVocals(/* … */);
@@ -159,11 +159,11 @@ class VocalVersionPage
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B22;
-        goto B23;
+        goto B113;
 
     B55:
         MusicShopDetailVersionInfoCell.SetLocked(/* … */);
-        goto B23;
+        goto B113;
 
     B56:
         UnresolvedCall();
@@ -204,37 +204,37 @@ class VocalVersionPage
         UnresolvedCall();
 
     B66:
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
+        goto B121;
 
-    B93:
+    B121:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B106;
+        if (ArmCondition.NE) goto B124;
         UnresolvedCall();
         UnresolvedCall();
 
@@ -257,13 +257,13 @@ class VocalVersionPage
         CallIndirect(x8);
 
     B103:
-        if (x0 != 0) goto B105;
+        if (x0 != 0) goto B123;
         return;
 
-    B105:
+    B123:
         UnresolvedCall();
 
-    B106:
+    B124:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

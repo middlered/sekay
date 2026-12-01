@@ -66,31 +66,42 @@ class NPCAvatarPresenter
     {
         if (x8 == 0) goto B13;
         if (x8 == 0) goto B13;
-        if (w9 == 0) goto B4;
-
-    B3:
-        return Result();
-
-    B4:
-        if (x9 == 0) goto B6;
+        if ((w9 & (1UL << 0)) != 0) goto B3;
+        if (x9 == 0) goto B16;
         // cmp w9, #2
         if (ArmCondition.LO) goto B3;
 
-    B6:
-        if (x8 == 0) goto B8;
-        // cmp w8, #2
+    B16:
+        if (x9 == 0) goto B18;
+        // cmp w9, #2
         if (ArmCondition.LO) goto B3;
 
-    B8:
-        Mysekai.NPCAvatarPresenter.IsValidSomeCharacterCommunicationMainStateType(/* … */);
-        if (w0 == 0) goto B3;
-        Mysekai.NPCAvatarPresenter.IsValidSomeCharacterCommunicationTalkType(/* … */);
-        if (w0 == 0) goto B3;
+    B18:
+        if (x9 == 0) goto B13;
+        // cmp w9, #1
+        if (ArmCondition.LE) goto B22;
+        // cmp w9, #0xa
+        // ccmp w9, #0, #4, ls
+        if (ArmCondition.NE) goto B6;
+        goto B3;
+
+    B22:
+        // cmp w9, #2
+        if (ArmCondition.HS) goto B3;
+
+    B6:
+        if (x8 == 0) goto B3;
+        // cmp w8, #0xf
+        // ccmp w8, #0, #4, ls
+        if (ArmCondition.EQ) goto B3;
         Mysekai.NPCAvatarPresenter.IsValidSomeCharacterCommunicationEntryGate(/* … */);
         if (w0 == 0) goto B3;
         // fcmp s0, s1
         if (ArmCondition.MI) goto B3;
         TailCall(Sekai.Mysekai.NPCAvatarPresenter.IsValidSomeCharacterCommunicationTime);
+
+    B3:
+        return Result();
 
     B13:
         UnresolvedCall();
@@ -100,12 +111,12 @@ class NPCAvatarPresenter
     {
         if (x8 == 0) goto B21;
         if (x8 == 0) goto B21;
-        if (w9 == 0) goto B5;
+        if ((w9 & (1UL << 0)) == 0) goto B23;
 
     B4:
         return Result();
 
-    B5:
+    B23:
         if (x9 == 0) goto B21;
         // cmp w9, #0x14
         // ccmp w9, #0, #4, ls
@@ -130,12 +141,12 @@ class NPCAvatarPresenter
 
     B18:
         // fcmp s0, s1
-        if (ArmCondition.PL) goto B20;
+        if (ArmCondition.PL) goto B25;
 
     B19:
         return Result();
 
-    B20:
+    B25:
         _ = Mysekai.NPCAvatarPresenter.CurrentObjectiveType;
         // cmp w0, #5
         return Result();
@@ -151,13 +162,13 @@ class NPCAvatarPresenter
 
     public UniTask ChangeAnimation(string animName, bool hasExitTime, float animationBlendTime = 0.5, float animationSpeed = 1, bool playEndAnimation = true)
     {
-        // Async MoveNext: 1044 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 1000 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarView.ChangeAnimationAsync x1
-        // Generated implementations: 2, 1056 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1012 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -168,13 +179,13 @@ class NPCAvatarPresenter
 
     public UniTask ChangeAnimationWithSuffixAsync(string animName, bool hasExitTime, NPCAvatarMotioSuffixType type, float animationBlendTime = 0.5, float animationSpeed = 1, bool playEndAnimation = true)
     {
-        // Async MoveNext: 1048 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 1004 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarView.ChangeAnimationWithSuffixAsync x1
-        // Generated implementations: 2, 1060 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1016 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -185,13 +196,13 @@ class NPCAvatarPresenter
 
     public UniTask ChangeBrightnessAsync(float startBrightness, float endBrightness, float duration, CancellationToken ct)
     {
-        // Async MoveNext: 1012 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 968 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarView.ChangeMaterialBrightnessAsync x1
-        // Generated implementations: 2, 1024 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 980 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -300,14 +311,14 @@ class NPCAvatarPresenter
     public void ChangeState(NPCActionStateType stateType)
     {
         if (x8 == 0) goto B6;
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         return;
 
-    B3:
-        if (x0 == 0) goto B5;
+    B8:
+        if (x8 == 0) goto B10;
         Mysekai.NPCAvatarStateMachine.ChangeStatus(/* … */);
 
-    B5:
+    B10:
         TailCall(Sekai.Mysekai.NPCAvatarPresenter.UpdateIKState);
 
     B6:
@@ -357,22 +368,22 @@ class NPCAvatarPresenter
 
     public UniTask DOLocalRotateAsync(Vector3 endValue, CancellationToken ct, RotateMode mode = (RotateMode)0, float time = 0)
     {
-        // Async MoveNext: 1932 bytes, 127 blocks, 53 conditional branches.
+        // Async MoveNext: 2208 bytes, 132 blocks, 53 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetRotateTime x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeAnimation x2
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.GetRotateMotionFromTargetRotation x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ResetMagicaBoneCloth x1
         // Async call: Sekai.Mysekai.NPCAvatarView.DOLocalRotateAsync x1
+        // Async call: Sekai.Mysekai.NPCAvatarView.ResetMagicaBoneCloth x1
         // Async call: UnityEngine.Component.get_transform x1
+        // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Quaternion.Internal_MakePositive x1
         // Async call: UnityEngine.Quaternion.Internal_ToEulerRad x1
         // Async call: UnityEngine.Transform.get_rotation x1
-        // Generated implementations: 2, 1944 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2220 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -384,7 +395,8 @@ class NPCAvatarPresenter
     private void DebugForceUpdateObjectiveForFixtureAction(int fixtureId)
     {
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Mysekai.NPCAvatarAIModel.DebugChangeFixtureActionObjective(/* … */);
@@ -399,7 +411,8 @@ class NPCAvatarPresenter
     private void DebugForceUpdateObjectiveForNoneTalkFixtureAction(int fixtureId)
     {
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Mysekai.NPCAvatarAIModel.DebugChangeNoneTalkFixtureActionObjective(/* … */);
@@ -414,7 +427,8 @@ class NPCAvatarPresenter
     private void DebugUpdateObjectiveForCommonTalk(int talkId)
     {
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Mysekai.NPCAvatarAIModel.DebugChangeCommonTalkObjective(/* … */);
@@ -454,25 +468,25 @@ class NPCAvatarPresenter
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B13;
-        goto B15;
+        goto B20;
 
     B12:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B20;
 
     B13:
         if (x0 == 0) goto B18;
         Mysekai.NPCAvatarView.Dispose(/* … */);
         UnresolvedCall();
 
-    B15:
+    B20:
         Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
         Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B18;
+        if (x21 == 0) goto B18;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
@@ -506,30 +520,29 @@ class NPCAvatarPresenter
         // cmp w8, #1
         if (x22 == 0) goto B12;
         if (ArmCondition.LT) goto B15;
-        goto B7;
+        goto B35;
+
+    B34:
+        if (w8 == 0) goto B11;
 
     B6:
         UnresolvedCall();
         // cmp w23, w8
         if (ArmCondition.GE) goto B16;
 
-    B7:
+    B35:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B10;
-        if (w8 != 0) goto B6;
-        goto B11;
-
-    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        goto B34;
 
     B11:
         UnresolvedCall();
         goto B6;
 
     B12:
-        if (ArmCondition.GE) goto B29;
+        if (ArmCondition.GE) goto B37;
         // cmp w20, #1
         if (ArmCondition.LE) goto B28;
         goto B33;
@@ -574,10 +587,10 @@ class NPCAvatarPresenter
     B28:
         return Result();
 
-    B29:
+    B37:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
     B31:
@@ -590,16 +603,16 @@ class NPCAvatarPresenter
 
     public UniTask DoLookAtAsync(Vector3 towards, float duration, CancellationToken token, Ease ease = (Ease)12, Nullable<Vector3> up)
     {
-        // Async MoveNext: 1844 bytes, 117 blocks, 50 conditional branches.
+        // Async MoveNext: 2136 bytes, 122 blocks, 51 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeAnimation x2
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.GetRotateMotionFromTargetPosition x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ResetMagicaBoneCloth x1
         // Async call: Sekai.Mysekai.NPCAvatarView.DoLookAtAsync x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: Sekai.Mysekai.NPCAvatarView.ResetMagicaBoneCloth x1
+        // Async call: UnityEngine.Object.op_Equality x1
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -610,16 +623,16 @@ class NPCAvatarPresenter
 
     public UniTask DoLookAtAsync(Vector3 towards, float duration, Ease ease = (Ease)1, Nullable<Vector3> up)
     {
-        // Async MoveNext: 1744 bytes, 113 blocks, 49 conditional branches.
+        // Async MoveNext: 2024 bytes, 118 blocks, 49 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeAnimation x2
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.GetRotateMotionFromTargetPosition x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ResetMagicaBoneCloth x1
         // Async call: Sekai.Mysekai.NPCAvatarView.DoLookAtAsync x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: Sekai.Mysekai.NPCAvatarView.ResetMagicaBoneCloth x1
+        // Async call: UnityEngine.Object.op_Equality x1
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -629,14 +642,15 @@ class NPCAvatarPresenter
 
     public UniTask DoLookAtNoMotionAsync(Vector3 towards, float duration, Ease ease = (Ease)1, Nullable<Vector3> up)
     {
-        // Async MoveNext: 1048 bytes, 66 blocks, 29 conditional branches.
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ResetMagicaBoneCloth x1
+        // Async MoveNext: 1076 bytes, 70 blocks, 30 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarView.DoLookAtAsync x1
-        // Generated implementations: 2, 1060 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: Sekai.Mysekai.NPCAvatarView.ResetMagicaBoneCloth x1
+        // Async call: UnityEngine.Object.op_Equality x1
+        // Generated implementations: 2, 1088 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -646,17 +660,18 @@ class NPCAvatarPresenter
 
     public void EndSomeCharacterCommunication()
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B5;
         Mysekai.SomeCharacterCommunication.NPCAvatarSomeCharacterCommunicationLuaController.Dispose(/* … */);
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 
     private void ExecuteGreeting()
     {
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Mysekai.NPCAvatarAIModel.ForceUpdateGreetingObjective(/* … */);
@@ -671,7 +686,7 @@ class NPCAvatarPresenter
 
     public bool ExecuteRandomFixtureAction()
     {
-        // Generated implementations: 1, 776 bytes total.
+        // Generated implementations: 1, 768 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -710,34 +725,34 @@ class NPCAvatarPresenter
         if (ArmCondition.LT) goto B35;
         goto B13;
 
-    B12:
-        // cmp x27, x8
+    B64:
+        // cmp x28, x8
         if (ArmCondition.GE) goto B35;
 
     B13:
         if (w8 == 0) goto B16;
         Mysekai.NPCAvatarPresenter.<ExecuteRandomFixtureAction>g__IsTargetFixture|245_0(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B64;
         goto B17;
 
     B16:
         UnresolvedCall();
         Mysekai.NPCAvatarPresenter.<ExecuteRandomFixtureAction>g__IsTargetFixture|245_0(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B64;
 
     B17:
         if (x23 == 0) goto B61;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B12;
+        if (ArmCondition.NE) goto B64;
         if (w8 != 0) goto B21;
         UnresolvedCall();
 
     B21:
         Mysekai.MysekaiTalkUtility.GetTargetNoTalkFixture(/* … */);
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
-        goto B12;
+        goto B64;
 
     B23:
         if (ArmCondition.LT) goto B35;
@@ -779,7 +794,7 @@ class NPCAvatarPresenter
         Extensions.CollectionExtensions.RandomPick<__Il2CppFullySharedGenericType>(/* … */);
         // cmp x20, #0
         // ccmp x19, #0, #4, ne
-        if (ArmCondition.NE) goto B42;
+        if (ArmCondition.NE) goto B66;
         if (x20 == 0) goto B54;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         ApiData.MasterMysekaiCharacterTalk.GetMysekaiGameCharacterUnitGroup(/* … */);
@@ -790,14 +805,14 @@ class NPCAvatarPresenter
         Mysekai.NPCAvatarPresenter.ForceExecuteReadTalkFixtureTalk(/* … */);
         goto B58;
 
-    B42:
+    B66:
         _ = UnityEngine.Random.value;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         // fcmp s8, s0
-        if (ArmCondition.LE) goto B51;
+        if (ArmCondition.LE) goto B69;
         ApiData.MasterMysekaiCharacterTalk.GetMysekaiGameCharacterUnitGroup(/* … */);
         if (x0 == 0) goto B61;
-        if (x21 == 0) goto B61;
+        if (x19 == 0) goto B61;
         Mysekai.AvatarDataStore.FindNPC(/* … */);
         if (x0 == 0) goto B61;
         Mysekai.NPCAvatarPresenter.ForceExecuteReadTalkFixtureTalk(/* … */);
@@ -810,8 +825,8 @@ class NPCAvatarPresenter
         Mysekai.NPCAvatarPresenter.TrySetTalkDataSubCharacter(/* … */);
         goto B59;
 
-    B51:
-        if (x21 == 0) goto B61;
+    B69:
+        if (x0 == 0) goto B61;
         Mysekai.AvatarDataStore.FindNPC(/* … */);
         if (x0 == 0) goto B61;
         Mysekai.NPCAvatarPresenter.ForceExecuteNoneTalkFixtureActionObjective(/* … */);
@@ -839,25 +854,25 @@ class NPCAvatarPresenter
 
     private static FixtureController FindFixtureAtSamePosition(List<FixtureController> fixtureList, Vector3 position)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B17;
+    B26:
+        if (x0 == 0) goto B17;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -906,14 +921,15 @@ class NPCAvatarPresenter
 
     public UniTask ForceCancelFixtureAction()
     {
-        // Async MoveNext: 1600 bytes, 99 blocks, 44 conditional branches.
-        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_CurrentState x2
-        // Generated implementations: 2, 1612 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1480 bytes, 98 blocks, 44 conditional branches.
+        // Async call: Sekai.Mysekai.NPCAvatarFixtureActionState.ForceCancel x1
+        // Async call: Sekai.Mysekai.NPCAvatarFixtureActionState.WaitTimelineFinished x1
+        // Async call: Sekai.Mysekai.NPCAvatarStateMachine.get_CurrentState x2
+        // Generated implementations: 2, 1492 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -926,21 +942,22 @@ class NPCAvatarPresenter
         if (x8 == 0) goto B8;
         // cmp w8, #0xf
         // ccmp w8, #0, #4, ls
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B16;
 
     B10:
         return;
 
-    B11:
+    B16:
         if (x8 == 0) goto B8;
         if (x8 == 0) goto B8;
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B17;
         // cmp w8, #5
         if (ArmCondition.EQ) goto B10;
 
-    B12:
+    B17:
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
         Mysekai.NPCAvatarAIModel.ForceUpdatePhotoShotObjective(/* … */);
@@ -953,7 +970,8 @@ class NPCAvatarPresenter
     private void ForceExecuteNoneTalkFixtureActionObjective(MasterMysekaiCharacterTalkNoTalkMysekaiFixtureAction actionData)
     {
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         Mysekai.NPCAvatarAIModel.ForceUpdateNoneTalkFixtureActionObjective(/* … */);
@@ -974,12 +992,13 @@ class NPCAvatarPresenter
 
     private void ForceExecuteReadTalkFixtureTalk(MasterMysekaiCharacterTalk masterTalk)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B2:
+    B23:
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         Mysekai.NPCAvatarAIModel.ForceUpdateReadTalkFixtureTalk(/* … */);
@@ -991,10 +1010,10 @@ class NPCAvatarPresenter
         Mysekai.NPCAvatarAIModel.SetCanInterruptTalkData(/* … */);
         if (x8 == 0) goto B15;
         if (x9 == 0) goto B15;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B13:
+    B26:
         Mysekai.NPCAvatarPresenter.TrySetTalkDataSubCharacter(/* … */);
         Mysekai.NPCAvatarPresenter.ForceSetFixtureActionPointNearPosition(/* … */);
 
@@ -1017,7 +1036,7 @@ class NPCAvatarPresenter
 
     private bool ForceSetFixtureActionPointNearPosition()
     {
-        // Generated implementations: 4, 168 bytes total.
+        // Generated implementations: 4, 164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1047,43 +1066,43 @@ class NPCAvatarPresenter
         if (x0 == 0) goto B110;
         ApiData.MasterMysekaiCharacterTalk.GetMysekaiGameCharacterUnitGroup(/* … */);
         if (x0 == 0) goto B140;
-        if (w8 == 0) goto B10;
-        if (x21 != 0) goto B14;
+        if (w8 == 0) goto B144;
+        if (x1 != 0) goto B146;
         goto B11;
 
-    B10:
+    B144:
         UnresolvedCall();
-        if (x21 != 0) goto B14;
+        if (x1 != 0) goto B146;
 
     B11:
-        if (w9 != 0) goto B13;
+        if (w9 != 0) goto B145;
         UnresolvedCall();
 
-    B13:
+    B145:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B146:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B17;
-        if (x21 != 0) goto B21;
-        goto B18;
+        if (w8 == 0) goto B148;
+        if (x1 != 0) goto B151;
+        goto B149;
 
-    B17:
+    B148:
         UnresolvedCall();
-        if (x21 != 0) goto B21;
+        if (x1 != 0) goto B151;
 
-    B18:
-        if (w9 != 0) goto B20;
+    B149:
+        if (w9 != 0) goto B150;
         UnresolvedCall();
 
-    B20:
+    B150:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B151:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1102,13 +1121,13 @@ class NPCAvatarPresenter
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B71;
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarPresenter.<>c__DisplayClass244_0>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B33;
+        CallConstructor<System.Object>(/* … */);
+        if ((w9 & (1UL << 0)) != 0) goto B153;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B34;
         goto B35;
 
-    B33:
+    B153:
         if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B34:
@@ -1117,9 +1136,9 @@ class NPCAvatarPresenter
     B35:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B77;
+        if (x23 == 0) goto B76;
         UnresolvedCall();
-        if (x20 == 0) goto B78;
+        if (x20 == 0) goto B77;
         if (x8 == 0) goto B72;
         if (x8 == 0) goto B72;
         if (x8 == 0) goto B72;
@@ -1134,37 +1153,35 @@ class NPCAvatarPresenter
         if (w8 == 0) goto B70;
         if (x8 == 0) goto B74;
         if (x8 == 0) goto B74;
-        if (x24 == 0) goto B74;
-        if (x0 == 0) goto B75;
-        _ = Mysekai.FixtureController.IsDisposed;
-        if ((w0 & (1UL << 0)) != 0) goto B75;
-        if (x0 == 0) goto B75;
+        if (x0 == 0) goto B74;
+        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
+        if (x0 == 0) goto B78;
         _ = Mysekai.FixtureController.ActionPoints;
-        if (x0 == 0) goto B81;
-        if (x9 == 0) goto B56;
+        if (x0 == 0) goto B82;
+        if (x9 == 0) goto B156;
 
     B54:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B57;
         if (ArmCondition.NE) goto B54;
 
-    B56:
+    B156:
         UnresolvedCall();
-        goto B58;
+        goto B157;
 
     B57:
 
-    B58:
-        CallIndirect(x8);
+    B157:
+        CallIndirect(x9);
+        if (x0 == 0) goto B81;
         if (x0 == 0) goto B80;
-        if (x0 == 0) goto B79;
         _ = UnityEngine.GameObject.transform;
-        if (x0 == 0) goto B82;
+        if (x0 == 0) goto B79;
         _ = UnityEngine.Transform.position;
         UnityEngine.AI.NavMesh.SamplePosition(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B70;
         _ = UnityEngine.AI.NavMeshHit.position;
-        if (x23 == 0) goto B76;
+        if (x23 == 0) goto B75;
         if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
 
@@ -1175,7 +1192,7 @@ class NPCAvatarPresenter
     B67:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B29;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B75;
         Mysekai.NPCAvatarView.ForceSetPosition(/* … */);
         goto B29;
 
@@ -1274,23 +1291,21 @@ class NPCAvatarPresenter
         if (w8 == 0) goto B126;
         if (x8 == 0) goto B140;
         if (x8 == 0) goto B140;
-        if (x19 == 0) goto B140;
         if (x0 == 0) goto B140;
-        _ = Mysekai.FixtureController.IsDisposed;
-        if ((w0 & (1UL << 0)) != 0) goto B140;
+        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
         if (x0 == 0) goto B140;
         _ = Mysekai.FixtureController.ActionPoints;
         if (x0 == 0) goto B140;
-        if (x9 == 0) goto B124;
+        if (x9 == 0) goto B160;
 
     B122:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B128;
+        if (ArmCondition.EQ) goto B161;
         if (ArmCondition.NE) goto B122;
 
-    B124:
+    B160:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B129;
         goto B140;
 
@@ -1299,8 +1314,8 @@ class NPCAvatarPresenter
     B127:
         return Result();
 
-    B128:
-        CallIndirect(x8);
+    B161:
+        CallIndirect(x9);
         if (x0 == 0) goto B140;
 
     B129:
@@ -1311,21 +1326,21 @@ class NPCAvatarPresenter
         UnityEngine.AI.NavMesh.SamplePosition(/* … */);
         if (w0 == 0) goto B127;
         _ = UnityEngine.AI.NavMeshHit.position;
-        if ((w8 & (1UL << 0)) == 0) goto B136;
-        if (w8 == 0) goto B137;
+        if ((w8 & (1UL << 0)) == 0) goto B164;
+        if (w9 == 0) goto B165;
 
-    B134:
+    B163:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B138;
 
     B135:
         goto B127;
 
-    B136:
+    B164:
         UnresolvedCall();
-        if (w8 != 0) goto B134;
+        if (w9 != 0) goto B163;
 
-    B137:
+    B165:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B135;
@@ -1403,7 +1418,8 @@ class NPCAvatarPresenter
     public void ForceUpdateCommunicationWhileDoingWaitObjective(NPCAvatarAITalkData aiModelAITalkData)
     {
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Mysekai.NPCAvatarAIModel.ForceUpdateCommunicationWhileDoingWaitObjective(/* … */);
@@ -1428,7 +1444,8 @@ class NPCAvatarPresenter
     public void ForceUpdateFreeWalkTutorialObjective(int defaultTalkId)
     {
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Mysekai.NPCAvatarAIModel.ForceUpdateTutorialRandomWalkObjective(/* … */);
@@ -1443,16 +1460,14 @@ class NPCAvatarPresenter
     public void ForceUpdateObjective()
     {
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (x8 == 0) goto B7;
-        if (w9 == 0) goto B8;
-
-    B3:
-        return;
-
-    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B3;
         if (x0 == 0) goto B7;
         Mysekai.NPCAvatarAIModel.ForceUpdateObjective(/* … */);
+
+    B3:
         return;
 
     B7:
@@ -1462,7 +1477,8 @@ class NPCAvatarPresenter
     private void ForceUpdateObjectiveForCommonFixtureTalk(int fixtureId, MasterMysekaiCharacterTalk masterTalk)
     {
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Mysekai.NPCAvatarAIModel.ChangeFixtureCommonTalkObjective(/* … */);
@@ -1487,7 +1503,8 @@ class NPCAvatarPresenter
     public void ForceUpdateRandomWalkBackObjective()
     {
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Mysekai.NPCAvatarAIModel.ForceUpdateRandomWalkBackTalkData(/* … */);
@@ -1512,7 +1529,8 @@ class NPCAvatarPresenter
     public void ForceUpdateWaitingTutorialObjective(int tutorialTalkId)
     {
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Mysekai.NPCAvatarAIModel.ForceUpdateWaitingTutorialObjective(/* … */);
@@ -1527,7 +1545,8 @@ class NPCAvatarPresenter
     public void ForceUpdateWaitingTutorialObjective(int tutorialTalkId, Action onOverwriteTalk, bool restoreRotate = true)
     {
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Mysekai.NPCAvatarAIModel.ForceUpdateWaitingTutorialObjective(/* … */);
@@ -1585,16 +1604,18 @@ class NPCAvatarPresenter
         _ = UnityEngine.AI.NavMeshPath.corners;
         System.Linq.Enumerable.Skip<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B23;
-        if (x9 == 0) goto B21;
+        if (x9 == 0) goto B68;
 
     B19:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B70;
         if (ArmCondition.NE) goto B19;
 
-    B21:
+    B68:
         UnresolvedCall();
-        goto B25;
+        CallIndirect(x9);
+        if (x0 != 0) goto B26;
+        goto B43;
 
     B22:
         // cmp w8, #0
@@ -1603,11 +1624,11 @@ class NPCAvatarPresenter
     B23:
         UnresolvedCall();
 
-    B24:
-
-    B25:
-        CallIndirect(x8);
+    B70:
+        CallIndirect(x9);
         if (x0 == 0) goto B43;
+
+    B26:
 
     B27:
         if (x9 == 0) goto B31;
@@ -1709,10 +1730,10 @@ class NPCAvatarPresenter
 
     public INPCAvatarAIModel GetAIModelForCreateTalk()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1739,12 +1760,12 @@ class NPCAvatarPresenter
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B39;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B71:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1851,37 +1872,37 @@ class NPCAvatarPresenter
 
     B47:
         UnresolvedCall();
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
 
-    B67:
+    B72:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B70;
+        if (ArmCondition.NE) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B40;
         UnresolvedCall();
 
-    B70:
+    B75:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1889,19 +1910,19 @@ class NPCAvatarPresenter
 
     public string GetCurrentAnimationName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string GetCurrentMoveTypeMotionName()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.NPCAvatarModel.GetCurrentMoveTypeMotionName);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1917,16 +1938,16 @@ class NPCAvatarPresenter
         if (x0 == 0) goto B14;
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B12;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B16;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B16:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B14;
 
     B11:
@@ -1938,8 +1959,8 @@ class NPCAvatarPresenter
         _ = Mysekai.NPCAvatarPresenter.Position;
         TailCall(Sekai.Mysekai.ValueObjectConvertExtensions.ToGridPosition);
 
-    B13:
-        CallIndirect(x8);
+    B17:
+        CallIndirect(x9);
         if (x0 != 0) goto B11;
 
     B14:
@@ -1956,24 +1977,23 @@ class NPCAvatarPresenter
         if (x19 == 0) goto B13;
         // cmp w8, #1
         if (ArmCondition.LT) goto B11;
-        goto B6;
+        goto B15;
+
+    B14:
+        if (w8 == 0) goto B10;
 
     B5:
         // cmp w20, w8
         if (ArmCondition.GE) goto B12;
 
-    B6:
+    B15:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B9;
-        if (w8 != 0) goto B5;
-        goto B10;
-
-    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        goto B14;
 
     B10:
         UnresolvedCall();
@@ -2022,12 +2042,12 @@ class NPCAvatarPresenter
     B8:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B72;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B122;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B122:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -2036,13 +2056,13 @@ class NPCAvatarPresenter
     B14:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B82;
+        if (x0 == 0) goto B84;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Clear(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B83;
-        if (x0 == 0) goto B84;
+        if (x21 == 0) goto B82;
+        if (x0 == 0) goto B85;
         MasterDataManager.GetMysekaiCharacterTalkFixtureCommonMysekaiFixtureGroup(/* … */);
-        if (x8 == 0) goto B85;
+        if (x8 == 0) goto B83;
         if (w8 == 0) goto B8;
         if (x0 == 0) goto B87;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Clear(/* … */);
@@ -2052,12 +2072,12 @@ class NPCAvatarPresenter
     B22:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B123;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B123:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -2076,9 +2096,9 @@ class NPCAvatarPresenter
     B32:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 != 0) goto B86;
-        // cmp w22, #7
+        // cmp w28, #7
         if (ArmCondition.EQ) goto B35;
-        if (w22 != 0) goto B73;
+        if (w28 != 0) goto B73;
 
     B35:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -2087,18 +2107,18 @@ class NPCAvatarPresenter
         if (x0 == 0) goto B81;
         Mysekai.FixtureManager.AnyExistsFixturesNonAlloc(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
-        if (x0 == 0) goto B90;
+        if (x0 == 0) goto B139;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B41:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B50;
-        if ((w9 & (1UL << 0)) != 0) goto B45;
+        if ((w9 & (1UL << 0)) != 0) goto B126;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B46;
         goto B47;
 
-    B45:
+    B126:
         if ((w9 & (1UL << 0)) != 0) goto B47;
 
     B46:
@@ -2117,47 +2137,47 @@ class NPCAvatarPresenter
 
     B51:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 != 0) goto B91;
-        // cmp w22, #3
+        if (x21 != 0) goto B93;
+        // cmp w28, #3
         if (ArmCondition.EQ) goto B8;
-        if (w22 == 0) goto B8;
+        if (w28 == 0) goto B8;
         goto B73;
 
     B55:
         UnresolvedCall();
-        goto B92;
+        goto B140;
 
     B56:
         UnresolvedCall();
-        goto B92;
+        goto B140;
 
     B57:
         UnresolvedCall();
-        goto B92;
+        goto B140;
 
     B58:
         UnresolvedCall();
-        goto B92;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
+        goto B140;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
 
-    B64:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B93;
+    B129:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B137;
         UnresolvedCall();
         UnresolvedCall();
         goto B51;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
 
-    B70:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B95;
+    B131:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B135;
         UnresolvedCall();
         UnresolvedCall();
         goto B32;
@@ -2166,12 +2186,12 @@ class NPCAvatarPresenter
 
     B73:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B120;
+        if (x20 != 0) goto B91;
 
-    B74:
-        // cmp w22, #0xa
+    B133:
+        // cmp w28, #0xa
         if (ArmCondition.EQ) goto B76;
-        if (w22 != 0) goto B80;
+        if (w28 != 0) goto B80;
 
     B76:
         if (x0 == 0) goto B89;
@@ -2184,93 +2204,101 @@ class NPCAvatarPresenter
     B80:
         return;
 
+    B135:
+
+    B136:
+        UnresolvedCall();
+        goto B142;
+
+    B137:
+
+    B138:
+        UnresolvedCall();
+        goto B142;
+
     B81:
         UnresolvedCall();
-        goto B92;
+        goto B140;
 
     B82:
         UnresolvedCall();
-        goto B92;
+        goto B140;
 
     B83:
         UnresolvedCall();
-        goto B92;
+        goto B140;
 
     B84:
         UnresolvedCall();
-        goto B92;
+        goto B140;
 
     B85:
         UnresolvedCall();
-        goto B92;
+        goto B140;
 
     B86:
         UnresolvedCall();
-        goto B92;
+        goto B140;
 
     B87:
         UnresolvedCall();
-        goto B92;
+        goto B140;
 
     B88:
         UnresolvedCall();
-        goto B92;
+        goto B140;
 
     B89:
         UnresolvedCall();
 
-    B90:
+    B93:
         UnresolvedCall();
-        goto B92;
+        goto B140;
+
+    B139:
+        UnresolvedCall();
+
+    B140:
+        goto B138;
+        goto B136;
+        goto B153;
+        goto B153;
+        goto B117;
+        goto B117;
+        goto B153;
+        goto B153;
+        goto B117;
+        goto B153;
+        goto B153;
+        goto B153;
+
+    B117:
+
+    B142:
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+        goto B153;
+
+    B153:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B155;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B133;
 
     B91:
         UnresolvedCall();
 
-    B92:
-
-    B93:
-        UnresolvedCall();
-        goto B118;
-
-    B95:
-        UnresolvedCall();
-        goto B118;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-        goto B117;
-
-    B117:
-
-    B118:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B121;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B74;
-
-    B120:
-        UnresolvedCall();
-
-    B121:
+    B155:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2278,10 +2306,10 @@ class NPCAvatarPresenter
 
     public string GetIdleMotionName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2324,6 +2352,11 @@ class NPCAvatarPresenter
     B5:
         goto B7;
 
+    B40:
+
+    B41:
+        if (w8 == 0) goto B21;
+
     B6:
         // fcmp s0, s14
         if (ArmCondition.MI) goto B5;
@@ -2331,12 +2364,12 @@ class NPCAvatarPresenter
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B42:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -2353,13 +2386,9 @@ class NPCAvatarPresenter
         _ = UnityEngine.Transform.position;
         if (x22 == 0) goto B24;
         _ = Mysekai.NPCAvatarPresenter.Position;
-        if (w8 == 0) goto B20;
-        if (w8 != 0) goto B6;
-        goto B21;
-
-    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        goto B40;
 
     B21:
         UnresolvedCall();
@@ -2386,25 +2415,25 @@ class NPCAvatarPresenter
 
     B28:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
 
-    B36:
+    B45:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
 
-    B39:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2412,7 +2441,7 @@ class NPCAvatarPresenter
 
     private PlayerAvatarPresenter GetNearPlayer()
     {
-        // Generated implementations: 2, 292 bytes total.
+        // Generated implementations: 2, 268 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2476,10 +2505,10 @@ class NPCAvatarPresenter
 
     public NPCRandomMoveRange GetRandomMoveDistance()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.NPCAvatarModel.GetRandomMoveDistance);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2489,10 +2518,10 @@ class NPCAvatarPresenter
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B5;
         _ = UnityEngine.Transform.forward;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         UnresolvedCall();
         TailCall(Sekai.Mysekai.NPCAvatarPresenter.GetRotateMotionFromTargetRotation);
 
@@ -2592,16 +2621,15 @@ class NPCAvatarPresenter
 
     public UniTask HideEmoticonAsync(bool isSendMultiplay = true)
     {
-        // Async MoveNext: 1280 bytes, 86 blocks, 38 conditional branches.
+        // Async MoveNext: 1360 bytes, 85 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Exsits x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x2
-        // Async call: Sekai.Mysekai.NPCAvatarEmoticonPresenter.HideEmoticon x1
-        // Generated implementations: 2, 1292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1372 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2611,10 +2639,10 @@ class NPCAvatarPresenter
 
     public bool IsDisposed()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2685,32 +2713,32 @@ class NPCAvatarPresenter
 
     private bool IsEnabledCancelCondition()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w8, #4
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private bool IsFixtureActionState()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w8, #0x13
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private bool IsGreetingBeforeState()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w8, #2
         // ccmp w8, #5, #4, hs
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2724,42 +2752,37 @@ class NPCAvatarPresenter
     B2:
         if (x8 == 0) goto B33;
         if (x8 == 0) goto B33;
-        if (x20 == 0) goto B9;
         if (x0 == 0) goto B10;
-        _ = Mysekai.FixtureController.IsDisposed;
-        if ((w0 & (1UL << 0)) != 0) goto B9;
-        if (x20 == 0) goto B9;
+        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
+        if (x0 == 0) goto B10;
         Mysekai.FixtureController.GetSettableLayoutType(/* … */);
         // cmp w8, #4
         if (ArmCondition.NE) goto B11;
-
-    B9:
-
-    B10:
-        return Result();
+        goto B10;
 
     B11:
         _ = Mysekai.FixtureController.SystemFixtureType;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
-        goto B14;
-
-    B13:
+        if ((w9 & (1UL << 0)) == 0) goto B15;
+        goto B16;
 
     B14:
         if ((w9 & (1UL << 0)) != 0) goto B16;
+
+    B15:
         UnresolvedCall();
 
     B16:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B18:
+    B38:
         UnresolvedCall();
-        // cmp w8, #0
-        // ccmp w21, #2, #0, ne
+        // cmp w21, #2
+        // tst w9, w8
         if (w8 != 0) goto B20;
         UnresolvedCall();
 
@@ -2771,23 +2794,24 @@ class NPCAvatarPresenter
         Mysekai.GridPosition.op_Addition(/* … */);
         // cmp w24, w25, sxtb
         if (ArmCondition.GE) goto B22;
-        goto B25;
+        if (w8 != 0) goto B27;
+        goto B26;
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B24:
+    B41:
         // cmp w9, w8, sxtb
-
-    B25:
         if (w8 != 0) goto B27;
+
+    B26:
         UnresolvedCall();
 
     B27:
         // cmp w8, w21, asr #24
         if (ArmCondition.GE) goto B29;
-        goto B32;
+        goto B42;
 
     B29:
         if (w8 != 0) goto B31;
@@ -2796,8 +2820,10 @@ class NPCAvatarPresenter
     B31:
         // cmp w8, w20, asr #24
 
-    B32:
-        goto B10;
+    B42:
+
+    B10:
+        return Result();
 
     B33:
         UnresolvedCall();
@@ -2824,8 +2850,10 @@ class NPCAvatarPresenter
 
     B6:
         if (x8 == 0) goto B13;
-        if (w8 == 0) goto B12;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x8 == 0) goto B13;
         if (x8 == 0) goto B13;
         // cmp x8, #0
@@ -2858,7 +2886,7 @@ class NPCAvatarPresenter
 
     private bool IsNeedTeleportCurrentPosition()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2875,63 +2903,60 @@ class NPCAvatarPresenter
         Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
         if (w0 == 0) goto B79;
         _ = Mysekai.Site.SiteManager.Instance;
-        if (x8 == 0) goto B89;
-        if (x8 == 0) goto B89;
-        if (x0 == 0) goto B89;
+        if (x8 == 0) goto B123;
+        if (x8 == 0) goto B123;
+        if (x0 == 0) goto B123;
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B79;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B109;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B110;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B109:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B14;
-        goto B89;
+        CallIndirect(x9);
+        if (x0 != 0) goto B111;
+        goto B123;
 
-    B13:
-        CallIndirect(x8);
-        if (x0 == 0) goto B89;
+    B110:
+        CallIndirect(x9);
+        if (x0 == 0) goto B123;
 
-    B14:
+    B111:
         _ = Mysekai.NPCAvatarView.Position;
-        if (x21 == 0) goto B89;
+        if (x24 == 0) goto B123;
         _ = Mysekai.MysekaiSiteModel.SitePosition;
         Mysekai.ValueObjectConvertExtensions.ToGridPosition(/* … */);
-        if (w8 == 0) goto B18;
-        if (w8 != 0) goto B19;
-        goto B77;
-
-    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B114;
         UnresolvedCall();
-        if (w8 == 0) goto B77;
 
-    B19:
+    B114:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B77;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B89;
+        if (x0 == 0) goto B123;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B89;
-        if (x9 == 0) goto B25;
+        if (x0 == 0) goto B123;
+        if (x9 == 0) goto B116;
 
     B23:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B26;
         if (ArmCondition.NE) goto B23;
 
-    B25:
+    B116:
         UnresolvedCall();
-        goto B27;
+        goto B117;
 
     B26:
 
-    B27:
-        CallIndirect(x8);
+    B117:
+        CallIndirect(x9);
 
     B28:
         if (x22 == 0) goto B84;
@@ -2950,7 +2975,7 @@ class NPCAvatarPresenter
 
     B35:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B67;
+        if ((w0 & (1UL << 0)) == 0) goto B121;
         if (x25 == 0) goto B85;
         if (x9 == 0) goto B41;
 
@@ -2984,15 +3009,11 @@ class NPCAvatarPresenter
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B86;
         _ = Mysekai.NPCAvatarView.Position;
-        if (w8 == 0) goto B55;
-        if (w8 != 0) goto B57;
-        goto B56;
-
-    B55:
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
-        if (w8 != 0) goto B57;
 
-    B56:
+    B53:
+        if (w8 != 0) goto B57;
         UnresolvedCall();
 
     B57:
@@ -3014,7 +3035,7 @@ class NPCAvatarPresenter
         if (x24 != 0) goto B68;
         goto B75;
 
-    B67:
+    B121:
         if (x24 == 0) goto B75;
 
     B68:
@@ -3041,7 +3062,7 @@ class NPCAvatarPresenter
 
     B77:
         _ = Mysekai.MysekaiSiteModel.WalkableGridPositionList;
-        if (x0 == 0) goto B89;
+        if (x0 == 0) goto B123;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B81;
 
@@ -3062,6 +3083,9 @@ class NPCAvatarPresenter
         UnresolvedCall();
         goto B88;
 
+    B123:
+        UnresolvedCall();
+
     B84:
         UnresolvedCall();
         goto B88;
@@ -3078,9 +3102,6 @@ class NPCAvatarPresenter
         UnresolvedCall();
 
     B88:
-
-    B89:
-        UnresolvedCall();
 
     B90:
         UnresolvedCall();
@@ -3163,6 +3184,11 @@ class NPCAvatarPresenter
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B6;
 
+    B32:
+
+    B33:
+        if (w8 == 0) goto B18;
+
     B5:
         // fcmp s0, s8
         if (ArmCondition.MI) goto B19;
@@ -3170,12 +3196,12 @@ class NPCAvatarPresenter
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -3189,13 +3215,9 @@ class NPCAvatarPresenter
         _ = Mysekai.NPCAvatarPresenter.Position;
         if (x22 == 0) goto B21;
         _ = Mysekai.NPCAvatarPresenter.Position;
-        if (w8 == 0) goto B17;
-        if (w8 != 0) goto B5;
-        goto B18;
-
-    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        goto B32;
 
     B18:
         UnresolvedCall();
@@ -3253,6 +3275,11 @@ class NPCAvatarPresenter
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B6;
 
+    B31:
+
+    B32:
+        if (w8 == 0) goto B18;
+
     B5:
         // fcmp s0, s11
         if (ArmCondition.MI) goto B19;
@@ -3260,12 +3287,12 @@ class NPCAvatarPresenter
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -3278,13 +3305,9 @@ class NPCAvatarPresenter
         if (ArmCondition.EQ) goto B6;
         if (x0 == 0) goto B21;
         _ = Mysekai.NPCAvatarPresenter.Position;
-        if (w8 == 0) goto B17;
-        if (w8 != 0) goto B5;
-        goto B18;
-
-    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        goto B31;
 
     B18:
         UnresolvedCall();
@@ -3376,22 +3399,15 @@ class NPCAvatarPresenter
     B2:
         if (x8 == 0) goto B17;
         if (x9 == 0) goto B17;
-        if (x21 == 0) goto B16;
+        if (x0 == 0) goto B21;
         // cmp w9, #7
         if (ArmCondition.NE) goto B13;
-        if (x0 == 0) goto B9;
-        _ = Mysekai.FixtureController.IsDisposed;
-        if ((w0 & (1UL << 0)) != 0) goto B10;
-        goto B10;
-
-    B9:
-
-    B10:
+        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         Mysekai.FixtureManager.GetGateFixture(/* … */);
         // cmp x20, x0
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B22;
         if (x8 == 0) goto B17;
 
     B13:
@@ -3399,9 +3415,11 @@ class NPCAvatarPresenter
         if (x8 == 0) goto B17;
         // cmp w8, #3
         // ccmp w8, #0x10, #4, ne
+
+    B21:
         return Result();
 
-    B16:
+    B22:
         return Result();
 
     B17:
@@ -3410,22 +3428,22 @@ class NPCAvatarPresenter
 
     private bool IsValidSomeCharacterCommunicationMainStateType()
     {
-        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B11;
         // cmp w8, #1
         if (ArmCondition.LE) goto B4;
         // cmp w8, #0xb
-        if (ArmCondition.HS) goto B6;
+        if (ArmCondition.HS) goto B10;
         return Result();
 
     B4:
         // cmp w8, #2
-        if (ArmCondition.HS) goto B6;
+        if (ArmCondition.HS) goto B10;
         return Result();
 
-    B6:
+    B10:
         return Result();
 
-    B7:
+    B11:
         UnresolvedCall();
     }
 
@@ -3433,18 +3451,17 @@ class NPCAvatarPresenter
     {
         if (x8 == 0) goto B9;
         if (x8 == 0) goto B9;
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B11;
         if (x8 == 0) goto B9;
         // cmp w8, #0xc
-        if (ArmCondition.HI) goto B7;
-        return Result();
+        if (ArmCondition.HI) goto B11;
 
     B7:
         return Result();
 
-    B8:
+    B11:
         return Result();
 
     B9:
@@ -3453,11 +3470,11 @@ class NPCAvatarPresenter
 
     private bool IsValidSomeCharacterCommunicationSubStateType()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w8, #0x15
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -3467,10 +3484,12 @@ class NPCAvatarPresenter
         if (x8 == 0) goto B6;
         if (x8 == 0) goto B5;
         // cmp w8, #0xf
-        if (ArmCondition.HI) goto B5;
-        return Result();
+        if (ArmCondition.HI) goto B8;
 
     B5:
+        return Result();
+
+    B8:
         return Result();
 
     B6:
@@ -3529,71 +3548,33 @@ class NPCAvatarPresenter
 
     public void LookAtNavMeshCorner(float npcLookAtTime)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.NPCAvatarView.LookAtNavMeshCorner);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private UniTask MoveNextPosition(MovePositionData nextPosition, CancellationToken moveStackCancellationToken, CancellationToken ct)
     {
-        // Async MoveNext: 1428 bytes, 98 blocks, 35 conditional branches.
+        // Async MoveNext: 1656 bytes, 122 blocks, 49 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.NPCAvatarAIModel.SetRecalcucatePathAndMove x1
         // Async call: Sekai.Mysekai.NPCAvatarAutoMoveState.UpdatePosition x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeState x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetDestinationIfMoving x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetupMoveNavMesh x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_CurrentState x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_CurrentStateType x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_NavMeshAgent x3
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.UpdateIKState x1
+        // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x1
+        // Async call: Sekai.Mysekai.NPCAvatarStateMachine.get_CurrentState x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
         // Async call: UnityEngine.AI.NavMeshAgent.get_isOnNavMesh x1
         // Async call: UnityEngine.AI.NavMeshAgent.get_remainingDistance x1
         // Async call: UnityEngine.AI.NavMeshAgent.set_autoBraking x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.op_Equality x1
+        // Async call: UnityEngine.Object.op_Inequality x3
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 1440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        return Result();
-    }
-
-    public UniTask<NPCAvatarMoveResult> MoveToTargetAsync(CancellationToken destroyCancellationToken)
-    {
-        // Async MoveNext: 2316 bytes, 166 blocks, 65 conditional branches.
-        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
-        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
-        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeState x2
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.IsDisposed x2
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.MoveNextPosition x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetupMoveNavMesh x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.TryGeneratePath x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_NavMeshAgent x2
-        // Async call: Sekai.Mysekai.NPCAvatarView.HasNextCorner x1
-        // Async call: Sekai.Mysekai.NPCAvatarView.StepNextPosition x1
-        // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x3
-        // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Async call: UnityEngine.AI.NavMeshAgent.get_destination x1
-        // Async call: UnityEngine.AI.NavMeshAgent.get_isOnNavMesh x1
-        // Generated implementations: 2, 2408 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        // Generated implementations: 2, 1668 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -3607,19 +3588,57 @@ class NPCAvatarPresenter
         return Result();
     }
 
+    public UniTask<NPCAvatarMoveResult> MoveToTargetAsync(CancellationToken destroyCancellationToken)
+    {
+        // Async MoveNext: 2444 bytes, 184 blocks, 74 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.MoveNextPosition x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetupMoveNavMesh x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.TryGeneratePath x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.UpdateIKState x2
+        // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x2
+        // Async call: Sekai.Mysekai.NPCAvatarView.HasNextCorner x1
+        // Async call: Sekai.Mysekai.NPCAvatarView.StepNextPosition x1
+        // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x3
+        // Async call: System.Threading.CancellationTokenSource.get_Token x1
+        // Async call: UnityEngine.AI.NavMeshAgent.get_destination x1
+        // Async call: UnityEngine.AI.NavMeshAgent.get_isOnNavMesh x1
+        // Async call: UnityEngine.Object.op_Inequality x2
+        // Generated implementations: 2, 2536 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     public UniTask MultiCreateFixtureTimelineForNPCAsync(NPCFixtureTimelineOccuredPayload payload, FixtureController fixture, List<NPCAvatarPresenter> characters, NPCAvatarPresenter mainCharacter, bool startedFixtureTimelineOccured)
     {
-        // Async MoveNext: 1152 bytes, 70 blocks, 29 conditional branches.
+        // Async MoveNext: 1100 bytes, 67 blocks, 26 conditional branches.
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
         // Async call: Sekai.Mysekai.Timeline.FixtureTimelineFactory.CreateFixtureTimelineForNPCAsync x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3633,17 +3652,17 @@ class NPCAvatarPresenter
 
     public UniTask MultiCreateImmediateFixtureTimelineForNPCAsync(NPCFixtureTimelineOccuredPayload payload, FixtureController fixture, List<NPCAvatarPresenter> characters, NPCAvatarPresenter mainCharacter, bool startedFixtureTimelineOccured)
     {
-        // Async MoveNext: 1128 bytes, 70 blocks, 29 conditional branches.
+        // Async MoveNext: 1080 bytes, 67 blocks, 26 conditional branches.
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
         // Async call: Sekai.Mysekai.Timeline.FixtureTimelineFactory.ImmediateCreateFixtureTimelineForNPCAsync x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1092 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3656,10 +3675,10 @@ class NPCAvatarPresenter
 
     private void OnCompleteSomeCharacterCommunication()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3670,12 +3689,13 @@ class NPCAvatarPresenter
 
     public void OnMultiPlayUpdate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B9;
+    B32:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
@@ -3688,13 +3708,9 @@ class NPCAvatarPresenter
 
     B7:
         if (x8 == 0) goto B31;
-        if (w9 == 0) goto B10;
-
-    B9:
-        return;
-
-    B10:
-        if (w8 == 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B31;
         Mysekai.NPCAvatarView.UpdateCollisionBox2D(/* … */);
         if (x0 == 0) goto B31;
@@ -3722,6 +3738,9 @@ class NPCAvatarPresenter
         if (w0 != 0) goto B27;
         goto B31;
 
+    B9:
+        return;
+
     B25:
         UnresolvedCall();
         if (w8 != 0) goto B23;
@@ -3747,7 +3766,7 @@ class NPCAvatarPresenter
     private void OnReceiveTweetUI(MysekaiEventDataBase obj)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3755,9 +3774,9 @@ class NPCAvatarPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarPresenter.<>c__DisplayClass98_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B23;
         if (x22 == 0) goto B8;
         // cmp w11, w9
@@ -3810,11 +3829,12 @@ class NPCAvatarPresenter
 
     public void OnUpdate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B9;
+    B27:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
@@ -3827,13 +3847,9 @@ class NPCAvatarPresenter
 
     B7:
         if (x8 == 0) goto B26;
-        if (w9 == 0) goto B10;
-
-    B9:
-        return;
-
-    B10:
-        if (w8 == 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         _ = UnityEngine.Time.deltaTime;
         if (x0 == 0) goto B26;
         Mysekai.NPCAvatarView.UpdateCollisionBox2D(/* … */);
@@ -3871,7 +3887,12 @@ class NPCAvatarPresenter
         if ((w0 & (1UL << 0)) != 0) goto B9;
         Mysekai.NPCAvatarPresenter.TrySomeCharacterCommunication(/* … */);
         // cmp w0, #1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.NE) goto B25;
+
+    B9:
+        return;
+
+    B25:
         TailCall(Sekai.Mysekai.NPCAvatarPresenter.TryGreeting);
 
     B26:
@@ -3880,13 +3901,13 @@ class NPCAvatarPresenter
 
     public UniTask PlayAnimation(string animName, float animationSpeed = 1, float animationBlendTime = 0.5, CancellationToken ct)
     {
-        // Async MoveNext: 1016 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 972 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarView.PlayAnimationAsync x1
-        // Generated implementations: 2, 1028 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 984 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3898,15 +3919,15 @@ class NPCAvatarPresenter
 
     public UniTask PlaySomeCharacterCommunication(CancellationToken ct)
     {
-        // Async MoveNext: 1148 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 1092 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.SomeCharacterCommunication.NPCAvatarSomeCharacterCommunicationLuaController..ctor x1
         // Async call: Sekai.Mysekai.SomeCharacterCommunication.NPCAvatarSomeCharacterCommunicationLuaController.SetUpAndPlayAsync x1
         // Async call: System.Action..ctor x1
-        // Generated implementations: 2, 1160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4050,28 +4071,28 @@ class NPCAvatarPresenter
 
     public void SetBirthdayLua(string lua)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetBlink(string patternName, bool state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.NPCAvatarView.SetBlinkEnabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetBlinkEnabled(bool isEnable)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -4087,19 +4108,19 @@ class NPCAvatarPresenter
 
     public void SetChangeSiteData(MysekaiSiteType targetSiteType)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetCompleteFirstTalk()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -4127,19 +4148,19 @@ class NPCAvatarPresenter
         if (x0 == 0) goto B28;
         _ = UnityEngine.AI.NavMeshAgent.isOnNavMesh;
         if (w0 == 0) goto B22;
-        if ((w8 & (1UL << 0)) == 0) goto B13;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        if (w9 == 0) goto B32;
 
-    B11:
+    B30:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B15;
         goto B28;
 
-    B13:
+    B31:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B30;
 
-    B14:
+    B32:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B28;
@@ -4149,10 +4170,10 @@ class NPCAvatarPresenter
         if (x0 == 0) goto B28;
         _ = UnityEngine.Behaviour.enabled;
         if (w0 == 0) goto B22;
-        if ((w8 & (1UL << 0)) == 0) goto B23;
-        if (w8 == 0) goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+        if (w9 == 0) goto B36;
 
-    B20:
+    B34:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B25;
         goto B28;
@@ -4160,11 +4181,11 @@ class NPCAvatarPresenter
     B22:
         return;
 
-    B23:
+    B35:
         UnresolvedCall();
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B34;
 
-    B24:
+    B36:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B28;
@@ -4180,10 +4201,10 @@ class NPCAvatarPresenter
 
     public void SetEnableStopWhenIdleState(bool state)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -4207,7 +4228,6 @@ class NPCAvatarPresenter
     B7:
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
-        // cmp w8, #0
         // cmp w8, w19
         if (ArmCondition.EQ) goto B11;
         TailCall(CP.Realtime.NetworkTransformView.UpdateSyncInfo);
@@ -4366,10 +4386,10 @@ class NPCAvatarPresenter
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4424,12 +4444,12 @@ class NPCAvatarPresenter
     B14:
         if (x20 == 0) goto B44;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B18;
+        if (w8 == 0) goto B54;
         Mysekai.NPCAvatarPresenter.FindFixtureAtSamePosition(/* … */);
         if (x0 != 0) goto B19;
         goto B21;
 
-    B18:
+    B54:
         UnresolvedCall();
         Mysekai.NPCAvatarPresenter.FindFixtureAtSamePosition(/* … */);
         if (x0 == 0) goto B21;
@@ -4443,6 +4463,11 @@ class NPCAvatarPresenter
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B24;
 
+    B55:
+
+    B56:
+        if (w8 == 0) goto B35;
+
     B23:
         // fcmp s0, s14
         // fcmp s0, s15
@@ -4451,12 +4476,12 @@ class NPCAvatarPresenter
     B24:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B36;
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B29;
         goto B30;
 
-    B28:
+    B57:
         if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B29:
@@ -4467,13 +4492,9 @@ class NPCAvatarPresenter
         UnresolvedCall();
         if (x22 == 0) goto B43;
         _ = Mysekai.FixtureController.GlobalPosition;
-        if (w8 == 0) goto B34;
-        if (w8 != 0) goto B23;
-        goto B35;
-
-    B34:
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
-        if (w8 != 0) goto B23;
+        goto B55;
 
     B35:
         UnresolvedCall();
@@ -4525,33 +4546,33 @@ class NPCAvatarPresenter
     private bool SetIKTargetNpc()
     {
         Mysekai.NPCAvatarPresenter.GetNearNPC(/* … */);
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B15;
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B16;
 
-    B3:
+    B14:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
-        goto B10;
 
-    B5:
-        goto B10;
+    B15:
+        if (x19 != 0) goto B11;
+        goto B13;
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if (w8 != 0) goto B14;
 
-    B7:
+    B16:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) != 0) goto B15;
 
     B8:
         if (x0 == 0) goto B13;
         _ = UnityEngine.Component.transform;
-
-    B10:
         if (x19 == 0) goto B13;
+
+    B11:
         UnresolvedCall();
         if (x0 == 0) goto B13;
         Mysekai.NPCAvatarView.SetCharaIKTarget(/* … */);
@@ -4574,35 +4595,35 @@ class NPCAvatarPresenter
 
     public void SetLastSomeCharacterCommunicationTime(float time)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetLipSyncEnabled(bool state, CriAtomExOutputAnalyzer analyzer)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.NPCAvatarView.SetLipSyncEnabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetLocalRotation(Quaternion euler)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.NPCAvatarView.SetLocalRotation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetMeshRendererUpdateWhenOffScreen(bool isEnable)
     {
         if (x8 == 0) goto B5;
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
         return;
 
     B3:
@@ -4669,10 +4690,10 @@ class NPCAvatarPresenter
 
     public void SetParent(Transform parent, bool worldPositionStays, Vector3 localPosition)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.NPCAvatarView.SetParent);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -4688,10 +4709,10 @@ class NPCAvatarPresenter
 
     public void SetTalkEnabled(bool state)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -4742,7 +4763,7 @@ class NPCAvatarPresenter
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B50;
         MasterDataManager.GetMasterGameCharacterUnit(/* … */);
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B61;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B50;
         MasterDataManager.GetMasterMysekaiCharacterTalkMotion(/* … */);
@@ -4763,10 +4784,12 @@ class NPCAvatarPresenter
         _ = System.Threading.CancellationTokenSource.Token;
         if (x22 == 0) goto B50;
         Mysekai.NPCAvatarStateMachine.Setup(/* … */);
-        if (w8 == 0) goto B22;
-        if (w8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
+        UnresolvedCall();
 
-    B14:
+    B59:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         UnresolvedCall();
         CallConstructor<Mysekai.NPCAvatarAIController>(/* … */);
         UnresolvedCall();
@@ -4779,25 +4802,19 @@ class NPCAvatarPresenter
         if (x21 == 0) goto B50;
         Mysekai.NPCAvatarAIController.StartAIAsync(/* … */);
         Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B39;
-        goto B50;
+        goto B68;
 
-    B19:
+    B61:
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B63;
         UnresolvedCall();
 
-    B21:
+    B63:
         UnityEngine.Debug.LogError(/* … */);
         Mysekai.NPCAvatarPresenter.CreateDummyTalkMotion(/* … */);
         UnresolvedCall();
         goto B56;
-
-    B22:
-        UnresolvedCall();
-        if (w8 != 0) goto B14;
 
     B23:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -4808,23 +4825,23 @@ class NPCAvatarPresenter
         if (x0 == 0) goto B50;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B50;
-        if (x9 == 0) goto B31;
+        if (x9 == 0) goto B65;
 
     B29:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B29;
 
-    B31:
+    B65:
         UnresolvedCall();
-        goto B33;
+        goto B66;
 
     B32:
 
-    B33:
-        CallIndirect(x8);
+    B66:
+        CallIndirect(x9);
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B38;
+        if (w0 == 0) goto B67;
         UnresolvedCall();
         CallConstructor<Mysekai.NPCAvatarAIController>(/* … */);
         UnresolvedCall();
@@ -4838,17 +4855,17 @@ class NPCAvatarPresenter
         Mysekai.NPCAvatarAIController.StartAIAsync(/* … */);
         Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
 
-    B38:
+    B67:
+
+    B68:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B50;
-
-    B39:
         Mysekai.AvatarDataStore.SetNpc(/* … */);
         if (x8 == 0) goto B50;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B50;
+        if (x22 == 0) goto B50;
         Mysekai.EventDispatcher.Register(/* … */);
         Mysekai.MysekaiGraphicsConfigLoader.LoadFromResource(/* … */);
         UnresolvedCall();
@@ -4882,10 +4899,10 @@ class NPCAvatarPresenter
 
     public void SetVisitCount(int visitCount)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -4947,19 +4964,19 @@ class NPCAvatarPresenter
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
         UnityEngine.AI.NavMeshAgent.set_isStopped(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B12;
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+        if (w9 == 0) goto B29;
 
-    B10:
+    B27:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
         goto B25;
 
-    B12:
+    B28:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B27;
 
-    B13:
+    B29:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B25;
@@ -4968,19 +4985,19 @@ class NPCAvatarPresenter
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
         UnityEngine.AI.NavMeshAgent.set_acceleration(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B20;
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+        if (w9 == 0) goto B33;
 
-    B18:
+    B31:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B22;
         goto B25;
 
-    B20:
+    B32:
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B31;
 
-    B21:
+    B33:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B25;
@@ -4996,10 +5013,10 @@ class NPCAvatarPresenter
 
     public void SetupMoveNonNavMesh(NPCAvatarMoveSpeedType moveSpeedType = (NPCAvatarMoveSpeedType)2)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -5014,26 +5031,29 @@ class NPCAvatarPresenter
         if (x0 == 0) goto B11;
         Mysekai.NPCAvatarView.Show(/* … */);
         if (x8 == 0) goto B11;
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
         Mysekai.NPCAvatarPresenter.IsNeedTeleportCurrentPosition(/* … */);
-        if (w0 != 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w0 != 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
 
-    B6:
-        if (w8 == 0) goto B10;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
 
-    B7:
+    B16:
         TailCall(Sekai.Mysekai.NPCAvatarPresenter.TryTeleportToNearestCharacterPosition);
 
-    B8:
+    B17:
         Mysekai.NPCAvatarPresenter.TeleportToNearestMovablePosition(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
 
-    B9:
+    B18:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B16;
 
-    B10:
+    B19:
         return;
 
     B11:
@@ -5061,20 +5081,20 @@ class NPCAvatarPresenter
 
     public UniTask ShowEmoticonAsync(string label, Camera targetCamera, bool isPlaySE = true, CancellationToken ct, bool isSendMultiplay = true, bool useRootTransform = false)
     {
-        // Async MoveNext: 1880 bytes, 130 blocks, 53 conditional branches.
+        // Async MoveNext: 1832 bytes, 127 blocks, 50 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Exsits x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x2
-        // Async call: Sekai.Mysekai.NPCAvatarEmoticonPresenter..ctor x1
         // Async call: Sekai.Mysekai.NPCAvatarEmoticonPresenter.ShowEmoticonAsync x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.op_Equality x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
-        // Generated implementations: 2, 1892 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1844 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5087,13 +5107,13 @@ class NPCAvatarPresenter
 
     public UniTask ShowWarpEffect(bool showsAvatar, float animationDelayTime, CancellationToken token, Action onFinish)
     {
-        // Async MoveNext: 1012 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 968 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarView.ShowWarpEffect x1
-        // Generated implementations: 2, 1024 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 980 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5115,7 +5135,8 @@ class NPCAvatarPresenter
     private void StartPhotoMode()
     {
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Mysekai.NPCAvatarAIModel.ForceUpdatePhotoShotObjective(/* … */);
@@ -5152,10 +5173,10 @@ class NPCAvatarPresenter
 
     B8:
         if (x8 == 0) goto B12;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B11:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5170,17 +5191,17 @@ class NPCAvatarPresenter
 
     public void StopMotion()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.NPCAvatarView.StopMotion);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void TeleportToNearestMovablePosition()
     {
         // Generated implementations: 1, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5196,25 +5217,25 @@ class NPCAvatarPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B49:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarPresenter.<>c__DisplayClass177_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = Mysekai.Site.SiteManager.Instance;
         if (x8 == 0) goto B48;
         if (x8 == 0) goto B48;
         if (x0 == 0) goto B48;
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B12;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B51;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.EQ) goto B52;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B51:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B23;
         goto B48;
 
@@ -5243,8 +5264,8 @@ class NPCAvatarPresenter
         CP.LogUtility.LogError(/* … */);
         goto B47;
 
-    B22:
-        CallIndirect(x8);
+    B52:
+        CallIndirect(x9);
         if (x0 == 0) goto B48;
 
     B23:
@@ -5267,7 +5288,7 @@ class NPCAvatarPresenter
         // cmp w8, #1
         if (ArmCondition.LT) goto B47;
 
-    B30:
+    B53:
         Mysekai.ValueObjectConvertExtensions.ToFieldPosition(/* … */);
         Mysekai.FieldPosition.ToVector3(/* … */);
         if (w8 != 0) goto B32;
@@ -5277,7 +5298,7 @@ class NPCAvatarPresenter
         UnityEngine.AI.NavMesh.SamplePosition(/* … */);
         if (w0 != 0) goto B39;
         // cmp x22, x8
-        if (ArmCondition.LT) goto B30;
+        if (ArmCondition.LT) goto B53;
         goto B47;
 
     B35:
@@ -5351,40 +5372,39 @@ class NPCAvatarPresenter
         if (x8 == 0) goto B143;
         if (x0 == 0) goto B143;
         Mysekai.Site.SiteManager.GetSite(/* … */);
-        if (x0 == 0) goto B53;
-        if (x9 == 0) goto B10;
+        if (x0 == 0) goto B177;
+        if (x9 == 0) goto B165;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B52;
+        if (ArmCondition.EQ) goto B176;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B165:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 == 0) goto B53;
+        CallIndirect(x9);
+        if (x0 == 0) goto B177;
 
     B11:
         _ = Mysekai.MysekaiSiteModel.WalkableGridPositionList;
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B65;
+        if ((w0 & (1UL << 0)) == 0) goto B186;
         _ = Mysekai.NPCAvatarPresenter.Position;
         Mysekai.ValueObjectConvertExtensions.ToGridPosition(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B144;
-        if (x21 == 0) goto B77;
+        if (x21 == 0) goto B81;
         goto B16;
 
-    B15:
-        // cmp w28, #5
-        if (ArmCondition.EQ) goto B106;
+    B168:
+        if (ArmCondition.EQ) goto B174;
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B169;
         UnresolvedCall();
 
-    B18:
+    B169:
         CallConstructor<Mysekai.GridPosition>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if (w0 == 0) goto B20;
@@ -5467,95 +5487,11 @@ class NPCAvatarPresenter
     B50:
         CallConstructor<Mysekai.GridPosition>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B168;
         UnresolvedCall();
-        goto B15;
+        goto B168;
 
-    B52:
-        CallIndirect(x8);
-        if (x0 != 0) goto B11;
-
-    B53:
-        if (x8 == 0) goto B61;
-        if ((w8 & (1UL << 0)) == 0) goto B62;
-
-    B55:
-        if (w8 == 0) goto B63;
-
-    B56:
-        if ((w8 & (1UL << 0)) != 0) goto B58;
-
-    B57:
-        UnresolvedCall();
-
-    B58:
-        if (w8 != 0) goto B60;
-        UnresolvedCall();
-
-    B60:
-        goto B71;
-
-    B61:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B55;
-
-    B62:
-        UnresolvedCall();
-        if (w8 != 0) goto B56;
-
-    B63:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B57;
-        goto B58;
-
-    B65:
-        if (x8 == 0) goto B72;
-        if ((w8 & (1UL << 0)) == 0) goto B73;
-
-    B67:
-        if (w8 == 0) goto B74;
-
-    B68:
-        if ((w8 & (1UL << 0)) == 0) goto B75;
-
-    B69:
-        if (w8 == 0) goto B76;
-
-    B70:
-
-    B71:
-        TailCall(CP.LogUtility.LogError);
-
-    B72:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B67;
-
-    B73:
-        UnresolvedCall();
-        if (w8 != 0) goto B68;
-
-    B74:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B69;
-
-    B75:
-        UnresolvedCall();
-        if (w8 != 0) goto B70;
-
-    B76:
-        UnresolvedCall();
-        goto B70;
-
-    B77:
-
-    B78:
-        if (w8 != 0) goto B80;
-        UnresolvedCall();
-
-    B80:
-        CallConstructor<Mysekai.GridPosition>(/* … */);
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B143;
+    B81:
         if (w8 != 0) goto B83;
         UnresolvedCall();
 
@@ -5612,13 +5548,19 @@ class NPCAvatarPresenter
         CallConstructor<Mysekai.GridPosition>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B143;
-        // cmp w19, #5
-        if (ArmCondition.NE) goto B78;
+        if (w8 != 0) goto B172;
+        UnresolvedCall();
 
-    B106:
+    B172:
+        CallConstructor<Mysekai.GridPosition>(/* … */);
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B143;
+        if (ArmCondition.NE) goto B81;
+
+    B174:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = Mysekai.MysekaiSiteModel.SiteType;
-        if (x19 == 0) goto B143;
+        if (x20 == 0) goto B143;
         MasterDataManager.GetMasterMysekaiSite(/* … */);
         if (x0 == 0) goto B127;
         if (x21 == 0) goto B143;
@@ -5627,12 +5569,12 @@ class NPCAvatarPresenter
     B110:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B141;
-        if ((w9 & (1UL << 0)) != 0) goto B114;
+        if ((w9 & (1UL << 0)) != 0) goto B175;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B115;
         goto B116;
 
-    B114:
+    B175:
         if ((w9 & (1UL << 0)) != 0) goto B116;
 
     B115:
@@ -5664,6 +5606,81 @@ class NPCAvatarPresenter
         if (w0 == 0) goto B138;
         if (x8 == 0) goto B148;
         goto B139;
+
+    B176:
+        CallIndirect(x9);
+        if (x0 != 0) goto B11;
+
+    B177:
+        if (x8 == 0) goto B183;
+        if ((w8 & (1UL << 0)) == 0) goto B184;
+
+    B179:
+        if (w8 == 0) goto B63;
+
+    B56:
+        if ((w8 & (1UL << 0)) != 0) goto B58;
+
+    B180:
+        UnresolvedCall();
+
+    B58:
+        if (w8 != 0) goto B182;
+        UnresolvedCall();
+
+    B182:
+        goto B191;
+
+    B183:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B179;
+
+    B184:
+        UnresolvedCall();
+        if (w8 != 0) goto B56;
+
+    B63:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B180;
+        goto B58;
+
+    B186:
+        if (x8 == 0) goto B192;
+        if ((w8 & (1UL << 0)) == 0) goto B193;
+
+    B188:
+        if (w8 == 0) goto B194;
+
+    B189:
+        if ((w8 & (1UL << 0)) == 0) goto B195;
+
+    B190:
+        if (w8 == 0) goto B196;
+
+    B77:
+
+    B191:
+        TailCall(CP.LogUtility.LogError);
+
+    B192:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B188;
+
+    B193:
+        UnresolvedCall();
+        if (w8 != 0) goto B189;
+
+    B194:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B190;
+
+    B195:
+        UnresolvedCall();
+        if (w8 != 0) goto B77;
+
+    B196:
+        UnresolvedCall();
+        goto B77;
 
     B127:
         if (x8 == 0) goto B133;
@@ -5719,10 +5736,10 @@ class NPCAvatarPresenter
         UnresolvedCall();
 
     B144:
-        if (w8 != 0) goto B146;
+        if (w8 != 0) goto B197;
         UnresolvedCall();
 
-    B146:
+    B197:
         CallConstructor<Mysekai.GridPosition>(/* … */);
         UnresolvedCall();
 
@@ -5786,16 +5803,16 @@ class NPCAvatarPresenter
         if (x8 == 0) goto B6;
         if (x9 == 0) goto B5;
         // cmp w9, #2
-        if (ArmCondition.LO) goto B21;
+        if (ArmCondition.LO) goto B15;
 
     B5:
         // cmp w8, #6
         // ccmp w8, #3, #4, ne
-        if (ArmCondition.EQ) goto B21;
+        if (ArmCondition.EQ) goto B15;
 
     B6:
         Mysekai.NPCAvatarPresenter.IsOverlapOtherNpc(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B21;
+        if ((w0 & (1UL << 0)) == 0) goto B15;
         _ = ClientConfig.Mysekai.CharacterOverlapTime;
         // fcmp s8, s0
         if (ArmCondition.PL) goto B9;
@@ -5806,20 +5823,19 @@ class NPCAvatarPresenter
         if (x8 == 0) goto B17;
         // cmp w8, #0x14
         // ccmp w8, #0, #4, ls
-        if (ArmCondition.EQ) goto B21;
+        if (ArmCondition.EQ) goto B15;
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
         if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
         Mysekai.NPCAvatarAIModel.SetImmediatelyExecuteNextObjective(/* … */);
-        goto B15;
-
-    B21:
+        return Result();
 
     B15:
         return Result();
 
-    B22:
+    B26:
         return Result();
 
     B17:
@@ -5866,7 +5882,7 @@ class NPCAvatarPresenter
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Insert(/* … */);
         Mysekai.NPCAvatarPresenter.GetDistance(/* … */);
         UnityEngine.Random.Range(/* … */);
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B111;
         if (w8 == 0) goto B22;
 
     B16:
@@ -5881,10 +5897,10 @@ class NPCAvatarPresenter
 
     B19:
 
-    B20:
+    B110:
         return Result();
 
-    B21:
+    B111:
         UnresolvedCall();
         if (w8 != 0) goto B16;
 
@@ -5945,12 +5961,12 @@ class NPCAvatarPresenter
     B40:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B48;
-        if ((w9 & (1UL << 0)) != 0) goto B44;
+        if ((w9 & (1UL << 0)) != 0) goto B112;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B45;
         goto B99;
 
-    B44:
+    B112:
         if ((w9 & (1UL << 0)) != 0) goto B99;
 
     B45:
@@ -5979,46 +5995,38 @@ class NPCAvatarPresenter
     B52:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B70;
-        if ((w9 & (1UL << 0)) != 0) goto B56;
+        if ((w9 & (1UL << 0)) != 0) goto B113;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B57;
-        goto B58;
+        goto B114;
 
-    B56:
-        if ((w9 & (1UL << 0)) != 0) goto B58;
+    B113:
+        if ((w9 & (1UL << 0)) != 0) goto B114;
 
     B57:
         UnresolvedCall();
 
-    B58:
+    B114:
         UnresolvedCall();
         UnresolvedCall();
         _ = Mysekai.NPCAvatarPresenter.Position;
-        if (w8 == 0) goto B61;
-        if (w8 != 0) goto B63;
-        goto B62;
-
-    B61:
-        UnresolvedCall();
-        if (w8 != 0) goto B63;
-
-    B62:
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
 
-    B63:
+    B59:
+        if (w8 != 0) goto B116;
+        UnresolvedCall();
+
+    B116:
         _ = Mysekai.NPCAvatarPresenter.Position;
-        if (w8 == 0) goto B66;
-        if (w8 != 0) goto B100;
-        goto B67;
-
-    B66:
-        UnresolvedCall();
-        if (w8 != 0) goto B100;
-
-    B67:
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
 
-    B100:
+    B64:
+        if (w8 != 0) goto B118;
+        UnresolvedCall();
+
+    B118:
         // fcmp s4, s1
         if (ArmCondition.LE) goto B52;
         CallConstructor<Mysekai.MovePositionData>(/* … */);
@@ -6031,7 +6039,7 @@ class NPCAvatarPresenter
     B71:
         if (x0 == 0) goto B73;
         Mysekai.NPCAvatarView.UpdateMovePositionList(/* … */);
-        goto B20;
+        goto B110;
 
     B73:
         UnresolvedCall();
@@ -6097,72 +6105,66 @@ class NPCAvatarPresenter
 
     private NPCAvatarUpdateActionType TryGreeting()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B45;
+        if ((w8 & (1UL << 0)) == 0) goto B46;
 
-    B2:
-        if (w8 == 0) goto B7;
+    B43:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
 
     B3:
 
-    B4:
+    B44:
         return Result();
 
-    B5:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
 
-    B6:
+    B46:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B7:
         if (x8 == 0) goto B40;
         if (x8 == 0) goto B40;
-        if (w9 == 0) goto B11;
+        if ((w9 & (1UL << 0)) == 0) goto B11;
         return Result();
 
     B11:
         if (x9 == 0) goto B40;
         // cmp w9, #0xa
         if (ArmCondition.NE) goto B14;
+
+    B49:
         return Result();
 
     B14:
         if (x8 == 0) goto B17;
         // cmp w8, #5
-        if (ArmCondition.NE) goto B17;
-        return Result();
+        if (ArmCondition.EQ) goto B54;
 
     B17:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B40;
         _ = Mysekai.GameStateManager.CurrentType;
         // cmp w0, #5
-        if (ArmCondition.NE) goto B20;
-        return Result();
-
-    B20:
+        if (ArmCondition.EQ) goto B54;
         if (x8 == 0) goto B40;
-        if (w8 == 0) goto B23;
-        return Result();
-
-    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         // fcmp s0, s1
-        if (ArmCondition.PL) goto B25;
-        return Result();
-
-    B25:
+        if (ArmCondition.MI) goto B54;
         if (x8 == 0) goto B40;
         // cmp w8, #7
-        if (ArmCondition.HI) goto B4;
+        if (ArmCondition.HI) goto B44;
         // tst w8, w9
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B44;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B40;
         Mysekai.GameStateManager.HasContext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B31;
+
+    B54:
         return Result();
 
     B31:
@@ -6174,16 +6176,14 @@ class NPCAvatarPresenter
         _ = Mysekai.NPCAvatarPresenter.Position;
         UnresolvedCall();
         if (x8 == 0) goto B40;
-        // cmp w9, #2
+        // cmp w8, #2
         // ccmp w8, #5, #4, hs
-        // cmp w9, #0xa
-        if (ArmCondition.EQ) goto B4;
-        if (w20 != 0) goto B4;
         // fcmp s0, s1
-        if (ArmCondition.PL) goto B4;
-        if (w8 == 0) goto B4;
+        if (ArmCondition.PL) goto B44;
+        if (w20 != 0) goto B44;
+        if (w8 == 0) goto B44;
         Mysekai.NPCAvatarPresenter.ExecuteGreeting(/* … */);
-        return Result();
+        goto B49;
 
     B40:
         UnresolvedCall();
@@ -6213,12 +6213,7 @@ class NPCAvatarPresenter
     B6:
         if (x8 == 0) goto B47;
         if (x8 == 0) goto B47;
-        if (w8 == 0) goto B10;
-
-    B9:
-        return;
-
-    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B47;
         if (x0 == 0) goto B47;
@@ -6226,12 +6221,12 @@ class NPCAvatarPresenter
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B16;
-        goto B28;
+        goto B51;
 
     B15:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B28;
+        if (w0 == 0) goto B51;
 
     B16:
         _ = Mysekai.NPCAvatarPresenter.Position;
@@ -6239,10 +6234,10 @@ class NPCAvatarPresenter
         if (x0 == 0) goto B47;
         if (x0 == 0) goto B47;
         _ = Mysekai.PlayerAvatarPresenter.Position;
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
 
-    B20:
+    B50:
         if (w8 != 0) goto B22;
         UnresolvedCall();
 
@@ -6254,7 +6249,7 @@ class NPCAvatarPresenter
 
     B25:
         // fcmp s8, s0
-        if (ArmCondition.LE) goto B28;
+        if (ArmCondition.LE) goto B51;
 
     B26:
         UnresolvedCall();
@@ -6262,13 +6257,18 @@ class NPCAvatarPresenter
         Mysekai.NPCAvatarView.SetCharaIKTarget(/* … */);
         goto B9;
 
-    B28:
-        if (w8 != 0) goto B30;
-        UnresolvedCall();
+    B51:
+        if (w9 == 0) goto B54;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B31;
+        goto B9;
 
-    B30:
+    B54:
+        UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B9;
+
+    B31:
         if (w8 != 0) goto B33;
         UnresolvedCall();
 
@@ -6294,12 +6294,17 @@ class NPCAvatarPresenter
         if (x0 == 0) goto B47;
         if (x0 == 0) goto B47;
         Mysekai.PlayerAvatarPresenter.GetViewTransform(/* … */);
-        if (w8 != 0) goto B45;
+        if (w8 != 0) goto B55;
         UnresolvedCall();
 
-    B45:
+    B55:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B46;
+
+    B9:
+        return;
+
+    B46:
         TailCall(Sekai.Mysekai.NPCAvatarPresenter.SetFreeLookIKTarget);
 
     B47:
@@ -6314,10 +6319,10 @@ class NPCAvatarPresenter
 
     B2:
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
+        if ((w0 & (1UL << 0)) != 0) goto B21;
         if (x8 == 0) goto B18;
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
+        if ((w0 & (1UL << 0)) != 0) goto B21;
         if ((w8 & (1UL << 0)) == 0) goto B9;
         if (w8 == 0) goto B10;
 
@@ -6339,15 +6344,15 @@ class NPCAvatarPresenter
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         _ = UnityEngine.AI.NavMeshAgent.destination;
-        // cmp w8, w9
-        if (ArmCondition.NE) goto B17;
+        // fcmp s0, s1
+        if (ArmCondition.NE) goto B21;
         if (x0 == 0) goto B18;
         Mysekai.NPCAvatarView.SetNavMeshAgentActive(/* … */);
         if (x0 == 0) goto B18;
         Mysekai.NPCAvatarView.SetNavMeshAgentActive(/* … */);
         return Result();
 
-    B17:
+    B21:
         return Result();
 
     B18:
@@ -6436,12 +6441,12 @@ class NPCAvatarPresenter
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B41;
 
-    B10:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B41;
 
     B11:
@@ -6450,25 +6455,26 @@ class NPCAvatarPresenter
     B41:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B23;
+        if (x21 == 0) goto B54;
         // cmp w8, w19
         if (ArmCondition.EQ) goto B6;
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B46;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B46;
         if (x8 == 0) goto B25;
-        if (w9 != 0) goto B46;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         if (x0 == 0) goto B25;
         Mysekai.NPCAvatarAIModel.ForceUpdateObjective(/* … */);
 
     B46:
-        if (x8 == 0) goto B24;
-        if (x0 == 0) goto B24;
-        Mysekai.NPCAvatarAIModel.ForceUpdateSomeCharacterActionFixtureObjective(/* … */);
-        if (x8 == 0) goto B54;
-        if (x0 == 0) goto B54;
-        Mysekai.NPCAvatarAIModel.SetImmediatelyExecuteNextObjective(/* … */);
         if (x8 == 0) goto B55;
         if (x0 == 0) goto B55;
+        Mysekai.NPCAvatarAIModel.ForceUpdateSomeCharacterActionFixtureObjective(/* … */);
+        if (x8 == 0) goto B23;
+        if (x0 == 0) goto B23;
+        Mysekai.NPCAvatarAIModel.SetImmediatelyExecuteNextObjective(/* … */);
+        if (x8 == 0) goto B24;
+        if (x0 == 0) goto B24;
         Mysekai.NPCAvatarAIModel.SetCanInterruptTalkData(/* … */);
         goto B6;
 
@@ -6529,41 +6535,45 @@ class NPCAvatarPresenter
 
     private NPCAvatarUpdateActionType TrySomeCharacterCommunication()
     {
-        // Generated implementations: 2, 264 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        // Generated implementations: 2, 372 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
 
-    B2:
-        if (w8 != 0) goto B26;
-        goto B6;
+    B31:
+        if ((w8 & (1UL << 0)) == 0) goto B6;
 
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
+    B32:
+        return Result();
 
-    B5:
+    B33:
         UnresolvedCall();
-        if (w8 != 0) goto B26;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+
+    B34:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B32;
 
     B6:
         Mysekai.NPCAvatarPresenter.CanExecuteSomeCharacterCommunicationMain(/* … */);
-        if (w0 == 0) goto B26;
-        if (w8 == 0) goto B10;
+        if (w0 == 0) goto B36;
+        if (w8 == 0) goto B37;
         Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.HasNearCharacter(/* … */);
-        if (w0 == 0) goto B26;
-        goto B11;
+        if (w0 != 0) goto B11;
 
-    B10:
+    B36:
+        return Result();
+
+    B37:
         UnresolvedCall();
         Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.HasNearCharacter(/* … */);
-        if (w0 == 0) goto B26;
+        if (w0 == 0) goto B36;
 
     B11:
         if (w8 != 0) goto B13;
@@ -6581,46 +6591,45 @@ class NPCAvatarPresenter
 
     B17:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B26;
-        if (x0 == 0) goto B29;
+        if (w0 == 0) goto B36;
+        if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B40;
         UnresolvedCall();
 
-    B21:
+    B40:
         Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.IsAnyCharacterExecuting(/* … */);
         if (w0 == 0) goto B24;
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B44;
 
-    B23:
+    B42:
         Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective(/* … */);
         Mysekai.NPCAvatarPresenter.SetCanInterruptTalkData(/* … */);
-        goto B27;
+        return Result();
 
     B24:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.All<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B28;
+        if (w0 == 0) goto B45;
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 != 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B42;
 
-    B26:
-
-    B27:
+    B44:
         return Result();
 
-    B28:
-        goto B27;
+    B45:
+        return Result();
 
-    B29:
+    B20:
         UnresolvedCall();
     }
 
     private void TryTeleportToNearestCharacterPosition()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -6640,22 +6649,24 @@ class NPCAvatarPresenter
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B68;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B89;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B91;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B89:
         UnresolvedCall();
-        goto B11;
+        CallIndirect(x9);
+        if (x0 != 0) goto B12;
+        goto B63;
 
-    B10:
-
-    B11:
-        CallIndirect(x8);
+    B91:
+        CallIndirect(x9);
         if (x0 == 0) goto B63;
+
+    B12:
         goto B14;
 
     B13:
@@ -6711,15 +6722,11 @@ class NPCAvatarPresenter
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B64;
         _ = Mysekai.NPCAvatarView.Position;
-        if (w8 == 0) goto B40;
-        if (w8 != 0) goto B42;
-        goto B41;
-
-    B40:
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
-        if (w8 != 0) goto B42;
 
-    B41:
+    B38:
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
     B42:
@@ -6797,30 +6804,30 @@ class NPCAvatarPresenter
 
     B69:
         UnresolvedCall();
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
 
-    B83:
+    B94:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B87;
+        if (ArmCondition.NE) goto B96;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B52;
         goto B59;
 
-    B87:
+    B96:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6850,20 +6857,20 @@ class NPCAvatarPresenter
         if (x0 == 0) goto B13;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B13;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B17;
 
     B8:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B11;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B17:
         UnresolvedCall();
-        goto B12;
+        goto B18;
 
     B11:
 
-    B12:
+    B18:
         TailJumpIndirect(x4);
 
     B13:
@@ -6996,21 +7003,21 @@ class NPCAvatarPresenter
         TailCall(Sekai.Mysekai.NPCAvatarPresenter.UpdateFreeLockOnIK);
 
     B7:
-        if ((w8 & (1UL << 0)) == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if (w9 == 0) goto B19;
 
-    B9:
+    B17:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
 
     B10:
         return;
 
-    B11:
+    B18:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B17;
 
-    B12:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
@@ -7026,7 +7033,7 @@ class NPCAvatarPresenter
     public void UpdateNpcAvatarFixtureTimelineData(string fixtureAssetBundleName, string fixtureTimelineAssetName, MysekaiUniqueID fixtureUniqueId, int characterUnitId, bool isImmediately, List<FixtureNpcActionLocateData> fixtureNpcActionLocateDataList)
     {
         if (x8 == 0) goto B6;
-        if (w9 == 0) goto B10;
+        if ((w9 & (1UL << 0)) == 0) goto B10;
         return;
 
     B10:
@@ -7120,19 +7127,19 @@ class NPCAvatarPresenter
 
     public NPCActionStateType get_BeforeStateType()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_BirthDayLua()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -7148,10 +7155,10 @@ class NPCAvatarPresenter
 
     public string get_CurrentObjectiveName()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.NPCAvatarAIController.get_CurrentObjectiveName);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -7181,19 +7188,19 @@ class NPCAvatarPresenter
 
     public INPCAvatarState get_CurrentState()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.NPCAvatarStateMachine.get_CurrentState);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public NPCActionStateType get_CurrentStateType()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -7204,19 +7211,19 @@ class NPCAvatarPresenter
 
     public bool get_EnableTalk()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Transform get_HipTransform()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -7237,19 +7244,19 @@ class NPCAvatarPresenter
 
     public bool get_IsTweeting()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsVisible()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -7311,15 +7318,15 @@ class NPCAvatarPresenter
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B10:
+    B22:
         CP.LogUtility.LogError(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B12:
+    B23:
         return Result();
 
     B13:
@@ -7378,10 +7385,10 @@ class NPCAvatarPresenter
 
     public MysekaiSiteType get_TargetMoveSiteType()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -7392,10 +7399,10 @@ class NPCAvatarPresenter
 
     private MysekaiNetworkTransformView get_TransformView()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -7419,8 +7426,8 @@ class NPCAvatarPresenter
         if (w0 == 0) goto B9;
 
     B3:
-        if (w8 == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B5:
         if (w8 == 0) goto B13;
@@ -7442,9 +7449,9 @@ class NPCAvatarPresenter
         if (x8 == 0) goto B14;
         return Result();
 
-    B11:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B12:
         UnresolvedCall();
@@ -7460,10 +7467,10 @@ class NPCAvatarPresenter
 
     public IReadOnlyList<MysekaiUniqueID> get_UnmovableFixtureList()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -115,7 +115,7 @@ class LobbyRoom
 
     B5:
         if (x20 == 0) goto B36;
-        goto B35;
+        goto B41;
 
     B7:
         UnresolvedCall();
@@ -143,13 +143,40 @@ class LobbyRoom
         if (x22 == 0) goto B37;
         if (x8 == 0) goto B37;
         if (x9 == 0) goto B37;
-        if (w8 != 0) goto B19;
+        if (w9 == 0) goto B42;
+        StreamingLive.Utility.StreamingLiveUtility.HasLiveTicket(/* … */);
+        // cmp w0, w22
+        if (ArmCondition.EQ) goto B5;
+        goto B20;
+
+    B27:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+
+    B28:
+        if (w8 == 0) goto B11;
+
+    B29:
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B19:
-        // cmp w25, #0
+    B31:
+        if (w8 != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        CP.LogUtility.LogError(/* … */);
+        if (x20 == 0) goto B36;
+
+    B41:
+        CallIndirect(x8);
+        goto B36;
+
+    B42:
+        UnresolvedCall();
         StreamingLive.Utility.StreamingLiveUtility.HasLiveTicket(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        // cmp w0, w22
+        if (ArmCondition.EQ) goto B5;
 
     B20:
         SuperVirtualLive.RoomBase.SetupPropertiesForMove(/* … */);
@@ -171,29 +198,6 @@ class LobbyRoom
         UnresolvedCall();
         CP.BinarySerializer.Serialize<__Il2CppFullySharedGenericType>(/* … */);
         SuperVirtualLive.RoomBase.SendCustomMove(/* … */);
-        goto B36;
-
-    B27:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B10;
-
-    B28:
-        if (w8 == 0) goto B11;
-
-    B29:
-        if ((w8 & (1UL << 0)) != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        if (w8 != 0) goto B33;
-        UnresolvedCall();
-
-    B33:
-        CP.LogUtility.LogError(/* … */);
-        if (x20 == 0) goto B36;
-
-    B35:
-        CallIndirect(x8);
 
     B36:
         return;
@@ -204,11 +208,11 @@ class LobbyRoom
 
     protected override void OnPush(uint ver, uint cmd, byte[] payload, bool reliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         SuperVirtualLive.RoomBase.OnPush(/* … */);
         // cmp w8, #0x15
         if (ArmCondition.HI) goto B9;
@@ -280,10 +284,10 @@ class LobbyRoom
 
     protected override void OnResponse(uint ver, uint cmd, uint status, byte[] payload, bool reliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B2:
+    B18:
         SuperVirtualLive.RoomBase.OnResponse(/* … */);
         // cmp w8, #0xdb1
         if (ArmCondition.NE) goto B8;
@@ -378,23 +382,24 @@ class LobbyRoom
     protected override void ResponseJoinPostProcess(uint cmd, uint status, byte[] payload)
     {
         // cmp w8, w9
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B13;
         // cmp w2, #1
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B14;
         CP.Realtime.Room.StopSync(/* … */);
-        if (x8 == 0) goto B8;
-        goto B7;
+        if (x8 == 0) goto B17;
+        CallIndirect(x9);
+        goto B16;
 
-    B4:
+    B13:
         TailCall(Sekai.SuperVirtualLive.RoomBase.ResponseJoinPostProcess);
 
-    B5:
-        if (x8 == 0) goto B8;
+    B14:
+        if (x9 == 0) goto B17;
+        CallIndirect(x10);
 
-    B7:
-        CallIndirect(x9);
+    B16:
 
-    B8:
+    B17:
         // cmp w20, w8
         CP.Realtime.Room.CallJoinPatternProcessInternal(/* … */);
         return;

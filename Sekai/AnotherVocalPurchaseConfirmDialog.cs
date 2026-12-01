@@ -27,10 +27,10 @@ class AnotherVocalPurchaseConfirmDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         SoundManager.PopBGM(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         if (x0 == 0) goto B8;
         TailCall(Sekai.OutGameController.SetupBeatSync);
 
@@ -88,7 +88,7 @@ class AnotherVocalPurchaseConfirmDialog
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B6;
+        if (x22 == 0) goto B6;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -112,21 +112,21 @@ class AnotherVocalPurchaseConfirmDialog
 
     private void OnFinishedPostUserShopAPI(APICore<UserShopRequest, UserShopResponse> apiCore)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B8;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         TailCall(Sekai.Common2ButtonDialog.OnClickOK);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     public void Setup(AnotherVocalShopCellViewData viewData, bool isLongTap = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -139,60 +139,60 @@ class AnotherVocalPurchaseConfirmDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B49:
         UnresolvedCall();
-        if (x27 == 0) goto B48;
+        if (x26 == 0) goto B59;
         UnresolvedCall();
         AnotherVocalPurchaseConfirmDialog.UpdateItemInfo(/* … */);
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         _ = MasterMusicVocalModel.AssetBundleName;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B52;
         UnresolvedCall();
 
-    B6:
+    B52:
         AssetBundleNames.GetMusicShortName(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         _ = MasterMusicVocalModel.AssetBundleName;
         AssetBundleNames.GetMusicShortFileName(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B48;
+        if (x24 == 0) goto B59;
         SoundManager.LoadSoundBundleAsync(/* … */);
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B56;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B12;
+        if (w0 != 0) goto B57;
         goto B19;
 
-    B11:
+    B56:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B19;
 
-    B12:
-        if (x9 == 0) goto B48;
-        if (x8 == 0) goto B48;
-        if (x0 == 0) goto B48;
+    B57:
+        if (x8 == 0) goto B59;
+        if (x9 == 0) goto B59;
+        if (x0 == 0) goto B59;
         _ = MasterMusicVocalModel.Id;
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
         MusicUtility.GetJacketVariableResourceInfo(/* … */);
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         UI.UITextureLoader.Load(/* … */);
 
     B19:
         CP.GameObjectUtility.DestroyInTransform(/* … */);
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x8 == 0) goto B48;
-        if (x8 == 0) goto B48;
-        if (x28 == 0) goto B48;
+        if (x8 == 0) goto B59;
+        if (x8 == 0) goto B59;
+        if (x28 == 0) goto B59;
         // cmp w8, #1
         if (ArmCondition.LT) goto B35;
         goto B27;
@@ -205,53 +205,52 @@ class AnotherVocalPurchaseConfirmDialog
         if (ArmCondition.GE) goto B35;
 
     B27:
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         _ = UnityEngine.Component.transform;
         CP.GameObjectUtility.Instantiate(/* … */);
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B48;
-        if (x8 == 0) goto B48;
+        if (x23 == 0) goto B59;
+        if (x8 == 0) goto B59;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x22 == 0) goto B48;
+        if (x22 == 0) goto B59;
         UserResourcePriceCell.Setup(/* … */);
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         if (x0 != 0) goto B25;
-        goto B48;
+
+    B59:
+        UnresolvedCall();
 
     B35:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B48;
+        if (x22 == 0) goto B59;
         UnresolvedCall();
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         UI.CustomIndexToggleGroup.set_SelectedIndex(/* … */);
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         _ = UI.CustomIndexToggleGroup.SelectedIndex;
         AnotherVocalPurchaseConfirmDialog.OnChangeTab(/* … */);
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         _ = MasterMusicAllModel.Music;
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         _ = MasterMusicModel.Composer;
-        if (x21 == 0) goto B48;
+        if (x21 == 0) goto B59;
         UI.CustomTextMesh.SetText(/* … */);
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         _ = MasterMusicAllModel.Music;
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         _ = MasterMusicModel.Lyricist;
-        if (x21 == 0) goto B48;
+        if (x21 == 0) goto B59;
         UI.CustomTextMesh.SetText(/* … */);
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         _ = MasterMusicAllModel.Music;
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B59;
         _ = MasterMusicModel.Arranger;
-        if (x19 == 0) goto B48;
+        if (x19 == 0) goto B59;
         UI.CustomTextMesh.SetText(/* … */);
         return;
-
-    B48:
-        UnresolvedCall();
     }
 
     private void UpdateItemInfo()

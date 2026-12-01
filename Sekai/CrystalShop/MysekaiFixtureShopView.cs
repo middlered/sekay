@@ -53,12 +53,12 @@ class MysekaiFixtureShopView
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -131,25 +131,17 @@ class MysekaiFixtureShopView
 
     public void CreateData(UserShopItemResponse response)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         CrystalShop.MysekaiFixtureShopView.LoadLocalData(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.MysekaiFixtureShopItemData>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B15;
         CallIndirect(x9);
@@ -158,7 +150,6 @@ class MysekaiFixtureShopView
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B15;
-        // cmp w22, #0
         UIPartsSortOrder.Setup(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
@@ -230,7 +221,7 @@ class MysekaiFixtureShopView
 
     protected virtual List<ShopBaseItemData.Setting> GetFilteredCellDataList(List<ShopBaseItemData.Setting> cellDatas)
     {
-        // Generated implementations: 2, 440 bytes total.
+        // Generated implementations: 2, 448 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -281,13 +272,13 @@ class MysekaiFixtureShopView
 
     private void OnCancel(Action onCancel)
     {
-        // Async MoveNext: 860 bytes, 49 blocks, 22 conditional branches.
+        // Async MoveNext: 816 bytes, 46 blocks, 19 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
-        // Generated implementations: 2, 872 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 828 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -316,14 +307,14 @@ class MysekaiFixtureShopView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B9;
+        if (x25 == 0) goto B9;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B9;
@@ -384,14 +375,14 @@ class MysekaiFixtureShopView
         if (x20 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x23 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B8;
@@ -434,7 +425,7 @@ class MysekaiFixtureShopView
 
     private void OpenValueShopBuyConfirmDialog(ShopBaseItemData.Setting data, Action onCancel)
     {
-        // Generated implementations: 2, 276 bytes total.
+        // Generated implementations: 2, 268 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -456,16 +447,16 @@ class MysekaiFixtureShopView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B11;
+        if (x25 == 0) goto B11;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B11;
@@ -536,7 +527,7 @@ class MysekaiFixtureShopView
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
     B16:
@@ -627,7 +618,7 @@ class MysekaiFixtureShopView
         UnresolvedCall();
 
     B4:
-        if (x21 != 0) goto B8;
+        if (x21 != 0) goto B12;
         if (w9 != 0) goto B7;
         UnresolvedCall();
 
@@ -636,11 +627,11 @@ class MysekaiFixtureShopView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B8:
+    B12:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (w23 == 0) goto B10;
+        if ((w23 & (1UL << 0)) == 0) goto B10;
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         goto B11;
 
@@ -701,12 +692,12 @@ class MysekaiFixtureShopView
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -715,11 +706,11 @@ class MysekaiFixtureShopView
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B24;
-        ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B25;
+        ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B26;
         if (x8 == 0) goto B23;
-        if (x9 == 0) goto B26;
+        if (x9 == 0) goto B24;
         if (x0 == 0) goto B22;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
@@ -765,28 +756,28 @@ class MysekaiFixtureShopView
 
     B30:
         UnresolvedCall();
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
 
-    B41:
+    B46:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
 
-    B44:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -28,7 +28,7 @@ class ObjectCollisionManager
 
     private void AddObjectList(ICollisionObject target)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -112,12 +112,12 @@ class ObjectCollisionManager
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B81:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -154,12 +154,12 @@ class ObjectCollisionManager
     B28:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B49;
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
         goto B34;
 
-    B32:
+    B82:
         if ((w9 & (1UL << 0)) != 0) goto B34;
 
     B33:
@@ -301,12 +301,12 @@ class ObjectCollisionManager
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B75:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -342,12 +342,12 @@ class ObjectCollisionManager
     B21:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B76:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -356,9 +356,9 @@ class ObjectCollisionManager
     B27:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B47;
+        if (x0 == 0) goto B46;
         UnresolvedCall();
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B47;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
         if (x20 == 0) goto B45;
         if (x9 == 0) goto B34;
@@ -376,7 +376,7 @@ class ObjectCollisionManager
 
     B36:
         CallIndirect(x8);
-        if (x21 == 0) goto B46;
+        if (x21 == 0) goto B48;
         if (x9 == 0) goto B19;
 
     B39:
@@ -723,12 +723,12 @@ class ObjectCollisionManager
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -822,26 +822,22 @@ class ObjectCollisionManager
         CallIndirect(x8);
         if (x0 == 0) goto B14;
 
-    B8:
+    B15:
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
 
     B10:
         // fcmp s0, s8
         return Result();
 
-    B11:
-        UnresolvedCall();
-        if (w8 != 0) goto B10;
-
-    B12:
-        UnresolvedCall();
-        goto B10;
-
     B13:
         CallIndirect(x8);
-        if (x0 != 0) goto B8;
+        if (x0 != 0) goto B15;
 
     B14:
         UnresolvedCall();
@@ -913,16 +909,16 @@ class ObjectCollisionManager
 
     B27:
         UnresolvedCall();
-        goto B29;
+        goto B55;
 
     B28:
 
-    B29:
+    B55:
         CallIndirect(x8);
-        if (w8 != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
 
-    B31:
+    B57:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         if (x20 == 0) goto B54;
         _ = UnityEngine.Transform.position;
@@ -935,16 +931,16 @@ class ObjectCollisionManager
 
     B36:
         UnresolvedCall();
-        goto B38;
+        goto B58;
 
     B37:
 
-    B38:
+    B58:
         CallIndirect(x8);
-        if (w8 != 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
 
-    B40:
+    B59:
         if (w8 != 0) goto B42;
         UnresolvedCall();
 
@@ -1035,12 +1031,12 @@ class ObjectCollisionManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1105,16 +1101,18 @@ class ObjectCollisionManager
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B5;
-        return Result();
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+        goto B4;
 
-    B5:
+    B8:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+
+    B4:
         return Result();
 
     B6:
@@ -1158,12 +1156,12 @@ class ObjectCollisionManager
         if ((w0 & (1UL << 0)) == 0) goto B15;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1216,26 +1214,26 @@ class ObjectCollisionManager
 
     B26:
         UnresolvedCall();
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
 
-    B35:
+    B40:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B16;
         UnresolvedCall();
 
-    B38:
+    B43:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1352,7 +1350,7 @@ class ObjectCollisionManager
 
     private void RemoveRemoveTargetList(ICollisionObject target)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1403,12 +1401,12 @@ class ObjectCollisionManager
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1462,22 +1460,22 @@ class ObjectCollisionManager
 
     B31:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
 
-    B36:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B27;
         UnresolvedCall();
 
-    B39:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1499,12 +1497,12 @@ class ObjectCollisionManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

@@ -45,10 +45,10 @@ class BloomExtension
     B5:
         if (x8 == 0) goto B20;
         if (w9 == 0) goto B21;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B9:
+    B24:
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
         if (x23 == 0) goto B20;
         if (x0 == 0) goto B12;
@@ -88,12 +88,12 @@ class BloomExtension
 
     private void AllocBloomBufferHandles(int blurWidth, int blurHeight, bool requireReAllocate)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B38:
         CallConstructor<UnityEngine.RenderTextureDescriptor>(/* … */);
         if (w21 == 0) goto B16;
         if (x20 == 0) goto B33;
@@ -166,12 +166,12 @@ class BloomExtension
 
     private void AllocTempBufferHandle(int width, int height, bool requireReAllocate)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         CallConstructor<UnityEngine.RenderTextureDescriptor>(/* … */);
         UnityEngine.RenderTextureDescriptor.set_useMipMap(/* … */);
         UnityEngine.RenderTextureDescriptor.set_autoGenerateMips(/* … */);
@@ -211,7 +211,7 @@ class BloomExtension
 
     private Mesh CreateSheetToTextureMesh()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -228,10 +228,10 @@ class BloomExtension
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         UnresolvedCall();
         CallConstructor<UnityEngine.Mesh>(/* … */);
-        if (x23 == 0) goto B32;
+        if (x20 == 0) goto B32;
         UnityEngine.Object.set_hideFlags(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -333,7 +333,7 @@ class BloomExtension
 
     private Mesh CreateTextureToSheetMesh()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -350,10 +350,10 @@ class BloomExtension
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B37:
         UnresolvedCall();
         CallConstructor<UnityEngine.Mesh>(/* … */);
-        if (x23 == 0) goto B34;
+        if (x20 == 0) goto B34;
         UnityEngine.Object.set_hideFlags(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -519,18 +519,18 @@ class BloomExtension
         UnresolvedCall();
         if (x8 == 0) goto B15;
 
-    B8:
-        // cmp x22, x9
+    B17:
+        // cmp x20, x9
         if (ArmCondition.GE) goto B14;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B19;
         UnityEngine.Rendering.RTHandle.Release(/* … */);
         if (x8 == 0) goto B13;
 
-    B11:
-        // cmp x22, x9
+    B19:
+        // cmp x20, x9
         if (ArmCondition.HS) goto B16;
         UnresolvedCall();
-        if (x8 != 0) goto B8;
+        if (x8 != 0) goto B17;
 
     B13:
         UnresolvedCall();
@@ -555,12 +555,12 @@ class BloomExtension
         if (x8 == 0) goto B11;
         UnityEngine.Rendering.RenderTargetIdentifier.op_Implicit(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         UnityEngine.Rendering.CommandBuffer.SetViewProjectionMatrices(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -592,8 +592,8 @@ class BloomExtension
         // cmp w22, #1
         if (ArmCondition.LT) goto B12;
         // cmp w22, #1
-        if (ArmCondition.NE) goto B13;
-        goto B16;
+        if (ArmCondition.NE) goto B32;
+        goto B34;
 
     B7:
         if (w8 != 0) goto B9;
@@ -611,41 +611,41 @@ class BloomExtension
     B12:
         goto B18;
 
-    B13:
+    B32:
 
-    B14:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         // cmp w24, w23
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B33;
         // cmp w22, w23
         if (ArmCondition.EQ) goto B18;
 
-    B16:
+    B34:
 
-    B17:
+    B35:
         UnresolvedCall();
         // cmp w22, w23
-        if (ArmCondition.NE) goto B17;
+        if (ArmCondition.NE) goto B35;
 
     B18:
         if (x8 == 0) goto B29;
         if (w9 == 0) goto B30;
         if (x8 == 0) goto B29;
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B23:
+    B36:
         UnityEngine.Rendering.CommandBuffer.SetGlobalFloat(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalFloat(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalFloat(/* … */);
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B25:
+    B37:
         UnityEngine.Rendering.CommandBuffer.SetViewProjectionMatrices(/* … */);
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
     B27:
@@ -673,10 +673,10 @@ class BloomExtension
         if (w9 == 0) goto B10;
         // cmp w9, #1
         if (ArmCondition.EQ) goto B10;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B7:
+    B13:
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
         if (x8 == 0) goto B11;
         // tst w9, #0xfffffffe
@@ -692,13 +692,13 @@ class BloomExtension
 
     public void Execute(CommandBuffer commandBuffer, Camera camera, Material material, int postWidth, int postHeight)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         Rendering.BloomExtension.SetupTexture(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
@@ -775,7 +775,7 @@ class BloomExtension
 
     private void SetupSizeInfo(int postWidth, int postHeight, out int blurWidth, out int blurHeight)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B91;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -784,7 +784,7 @@ class BloomExtension
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B91:
         CallConstructor<Rendering.BloomExtension.Size>(/* … */);
         Rendering.BloomExtension.Size.IsEqual(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
@@ -800,7 +800,8 @@ class BloomExtension
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B88;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B80;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B80;
         if (x22 == 0) goto B88;
         UnresolvedCall();
         if (w0 == 0) goto B17;
@@ -812,11 +813,31 @@ class BloomExtension
     B13:
         if (x22 == 0) goto B88;
         UnresolvedCall();
-        if (w0 == 0) goto B81;
+        if (w0 == 0) goto B93;
         // cmp w2, #1
         if (ArmCondition.LT) goto B82;
         System.Array.Clear(/* … */);
         goto B82;
+
+    B93:
+
+    B82:
+        if (w8 != 0) goto B84;
+
+    B94:
+        UnresolvedCall();
+
+    B84:
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B3;
+        UnresolvedCall();
+        // fcmp s1, s3
+        // fcmp s0, s3
+        CallConstructor<Rendering.BloomExtension.Size>(/* … */);
+        if (x23 == 0) goto B88;
+        UnresolvedCall();
+        if (w8 != 0) goto B84;
+        goto B94;
 
     B17:
 
@@ -953,26 +974,6 @@ class BloomExtension
 
     B80:
         return;
-
-    B81:
-
-    B82:
-        if (w8 != 0) goto B84;
-
-    B83:
-        UnresolvedCall();
-
-    B84:
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B3;
-        UnresolvedCall();
-        // fcmp s1, s3
-        // fcmp s0, s3
-        CallConstructor<Rendering.BloomExtension.Size>(/* … */);
-        if (x23 == 0) goto B88;
-        UnresolvedCall();
-        if (w8 != 0) goto B84;
-        goto B83;
 
     B88:
         UnresolvedCall();

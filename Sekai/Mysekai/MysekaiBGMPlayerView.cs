@@ -102,12 +102,12 @@ class MysekaiBGMPlayerView
         LruAssetCacheHandle<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 == 0) goto B54;
         UIPartsBlurMusicJacket.Release(/* … */);
-        if (w8 == 0) goto B48;
+        if (w9 == 0) goto B58;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B49;
         goto B51;
 
-    B48:
+    B58:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B51;
@@ -150,10 +150,10 @@ class MysekaiBGMPlayerView
         if (x22 == 0) goto B10;
         UnresolvedCall();
         CallIndirect(x8);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x0 == 0) goto B10;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
@@ -186,7 +186,7 @@ class MysekaiBGMPlayerView
 
     private UniTask LoadJacket(string assetBundleName, string fileName)
     {
-        // Async MoveNext: 1600 bytes, 101 blocks, 36 conditional branches.
+        // Async MoveNext: 1560 bytes, 100 blocks, 35 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.LruAssetCache<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetHandle x1
         // Async call: Sekai.LruAssetCacheHandle<__Il2CppFullySharedGenericType>.Dispose x1
@@ -198,11 +198,11 @@ class MysekaiBGMPlayerView
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x4
         // Async call: UnityEngine.UI.RawImage.set_texture x2
-        // Generated implementations: 2, 1612 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1572 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -214,22 +214,22 @@ class MysekaiBGMPlayerView
 
     public void LoopRecord()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.MysekaiBGMRecordPlayer.LoopRecord);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     public UniTask PlayInAsync(CancellationToken token)
     {
-        // Async MoveNext: 1164 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1148 bytes, 68 blocks, 29 conditional branches.
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 2, 1176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -240,14 +240,14 @@ class MysekaiBGMPlayerView
 
     public UniTask PlayOutAsync(CancellationToken token)
     {
-        // Async MoveNext: 1256 bytes, 74 blocks, 32 conditional branches.
+        // Async MoveNext: 1236 bytes, 73 blocks, 31 conditional branches.
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1248 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -258,13 +258,13 @@ class MysekaiBGMPlayerView
 
     public UniTask PlayPauseAsync(CancellationToken token)
     {
-        // Async MoveNext: 1232 bytes, 72 blocks, 32 conditional branches.
+        // Async MoveNext: 1196 bytes, 70 blocks, 30 conditional branches.
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 2, 1244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1208 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -275,14 +275,14 @@ class MysekaiBGMPlayerView
 
     public UniTask PlayResumeAsync(CancellationToken token)
     {
-        // Async MoveNext: 1852 bytes, 116 blocks, 51 conditional branches.
+        // Async MoveNext: 1800 bytes, 113 blocks, 48 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiBGMPlayerView.PlayInAsync x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
-        // Generated implementations: 2, 1864 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1812 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -311,23 +311,19 @@ class MysekaiBGMPlayerView
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B16;
         _ = TMPro.TMP_Text.transform;
-        if (w8 == 0) goto B14;
-        if (x19 == 0) goto B15;
+        if (w9 != 0) goto B19;
+        UnresolvedCall();
 
-    B11:
+    B19:
+        if (x0 == 0) goto B21;
         // cmp x9, x8
+
+    B21:
         TailCall(UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate);
 
     B12:
         if (x0 == 0) goto B16;
         TailCall(UnityEngine.GameObject.SetActive);
-
-    B14:
-        UnresolvedCall();
-        if (x19 != 0) goto B11;
-
-    B15:
-        TailCall(UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate);
 
     B16:
         UnresolvedCall();
@@ -335,10 +331,10 @@ class MysekaiBGMPlayerView
 
     public void SetPlaying()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.MysekaiBGMRecordPlayer.SetPlaying);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
@@ -385,7 +381,8 @@ class MysekaiBGMPlayerView
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         if (x0 == 0) goto B8;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
 
     B6:

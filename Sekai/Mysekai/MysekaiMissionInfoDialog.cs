@@ -53,14 +53,14 @@ class MysekaiMissionInfoDialog
 
     public void Setup(MysekaiMissionListViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         UnresolvedCall();
         if (x8 == 0) goto B22;
         if (x8 == 0) goto B22;

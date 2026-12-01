@@ -18,7 +18,7 @@ class ArchiveFileLoader
 
     public virtual IEnumerator LoadAllFramesAsync()
     {
-        // Generated implementations: 6, 360 bytes total.
+        // Generated implementations: 6, 344 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -56,7 +56,7 @@ class ArchiveFileLoader
 
     public virtual IEnumerator LoadFramesAsync(long start, long end)
     {
-        // Generated implementations: 7, 1352 bytes total.
+        // Generated implementations: 7, 1336 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -69,7 +69,7 @@ class ArchiveFileLoader
 
     public virtual IEnumerator LoadPreDataAsync(Action<bool> onFinish)
     {
-        // Generated implementations: 6, 224 bytes total.
+        // Generated implementations: 6, 216 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -91,22 +91,22 @@ class ArchiveFileLoader
 
     protected void OnLoadedFrames(ReplayFrameDataCache cache)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B11;
         TailJumpIndirect(x3);
 
-    B2:
-        if (x19 == 0) goto B8;
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+    B11:
+        if (x1 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if (w8 == 0) goto B13;
 
     B5:
         TailCall(Sekai.Streaming.ReplayFrameDataCache.RestoreCache);
 
-    B6:
+    B12:
         UnresolvedCall();
         if (w8 != 0) goto B5;
 
-    B7:
+    B13:
         UnresolvedCall();
         TailCall(Sekai.Streaming.ReplayFrameDataCache.RestoreCache);
 
@@ -176,14 +176,14 @@ class ArchiveFileLoader
 
     protected void set_Header(ArchiveHeader value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B39:
         UnresolvedCall();
         if (x8 == 0) goto B18;
         // cmp w22, #1

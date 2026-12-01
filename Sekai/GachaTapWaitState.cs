@@ -96,22 +96,24 @@ class GachaTapWaitState
         if (ArmCondition.NE) goto B57;
         CallIndirect(x9);
         if (x0 == 0) goto B57;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B77;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B79;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B77:
         UnresolvedCall();
-        goto B13;
+        CallIndirect(x9);
+        if (x0 != 0) goto B14;
+        goto B51;
 
-    B12:
-
-    B13:
-        CallIndirect(x8);
+    B79:
+        CallIndirect(x9);
         if (x0 == 0) goto B51;
+
+    B14:
         goto B16;
 
     B15:
@@ -451,10 +453,10 @@ class GachaTapWaitState
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B54;
         UnityEngine.Playables.PlayableDirector.Play(/* … */);
-        if (w8 != 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
 
-    B47:
+    B56:
         if (x0 == 0) goto B54;
         OutGameController.PlayBgm(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -481,7 +483,7 @@ class GachaTapWaitState
 
     private void ReplaceAnimationClip(IEnumerable<TrackAsset> tracks, string trackName, string clipName, string animationClipName)
     {
-        // Generated implementations: 2, 96 bytes total.
+        // Generated implementations: 2, 92 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -547,10 +549,10 @@ class GachaTapWaitState
         if (ArmCondition.NE) goto B22;
         UnityEngine.Timeline.AnimationPlayableAsset.set_clip(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B20:
+    B25:
         UnityEngine.Debug.Log(/* … */);
 
     B21:
@@ -579,8 +581,8 @@ class GachaTapWaitState
 
     private void ReplaceEmitEffect(IEnumerable<TrackAsset> tracks, string trackName, string clipName, string prefabName)
     {
-        // Generated implementations: 2, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 92 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -593,10 +595,10 @@ class GachaTapWaitState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B21;
+        if (x21 == 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -660,15 +662,15 @@ class GachaTapWaitState
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         AssetBundleUtility.LoadGameObject(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x0 == 0) goto B8;
         TailCall(System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item);
@@ -737,10 +739,10 @@ class GachaTapWaitState
         if (x23 == 0) goto B45;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B48;
         UnresolvedCall();
 
-    B14:
+    B48:
         UnityEngine.Object.Destroy(/* … */);
         GachaTapWaitState.DisableObject<object>(/* … */);
         Core.GraphicsUtility.CreateAmbientLight(/* … */);
@@ -797,10 +799,10 @@ class GachaTapWaitState
         if (x24 == 0) goto B45;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B35;
+        if (w9 != 0) goto B51;
         UnresolvedCall();
 
-    B35:
+    B51:
         UnityEngine.Object.Destroy(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
@@ -867,12 +869,12 @@ class GachaTapWaitState
         if (x20 == 0) goto B31;
         if (ArmCondition.LT) goto B12;
 
-    B9:
+    B38:
         UnityEngine.Transform.Find(/* … */);
         CP.GameObjectUtility.DestroyInTransform(/* … */);
         UnresolvedCall();
-        // cmp x24, x8
-        if (ArmCondition.LT) goto B9;
+        // cmp x25, x8
+        if (ArmCondition.LT) goto B38;
         goto B12;
 
     B11:
@@ -1033,48 +1035,48 @@ class GachaTapWaitState
         UnresolvedCall();
         if (x0 == 0) goto B34;
 
-    B27:
-        if (x9 == 0) goto B31;
+    B94:
+        if (x9 == 0) goto B95;
 
     B29:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B29;
 
-    B31:
+    B95:
         UnresolvedCall();
-        goto B33;
+        goto B96;
 
     B32:
 
-    B33:
-        CallIndirect(x8);
+    B96:
+        CallIndirect(x9);
 
     B34:
         if (x22 != 0) goto B83;
         UnityEngine.Random.Range(/* … */);
         // cmp w9, #2
-        if (ArmCondition.LO) goto B39;
+        if (ArmCondition.LO) goto B98;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B41;
         // cmp w8, #3
         if (ArmCondition.NE) goto B43;
-        goto B44;
+        goto B99;
 
-    B39:
+    B98:
         // cmp w0, w8
         if (ArmCondition.LE) goto B42;
-        goto B44;
+        goto B99;
 
     B41:
-        goto B44;
+        goto B99;
 
     B42:
-        goto B44;
+        goto B99;
 
     B43:
 
-    B44:
+    B99:
         GachaTapWaitState.ReplaceBindObject(/* … */);
         GachaTapWaitState.ReplaceBindObject(/* … */);
         if (x0 == 0) goto B82;
@@ -1120,13 +1122,13 @@ class GachaTapWaitState
 
     B60:
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B63;
+        if (ArmCondition.EQ) goto B101;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B75;
+        if (ArmCondition.NE) goto B109;
         goto B74;
 
-    B63:
-        goto B75;
+    B101:
+        goto B107;
 
     B64:
         UnresolvedCall();
@@ -1136,27 +1138,29 @@ class GachaTapWaitState
     B65:
         if (x21 == 0) goto B82;
         _ = UnityEngine.Renderer.sharedMaterial;
-        if (w8 != 0) goto B68;
+        if (w9 != 0) goto B104;
         UnresolvedCall();
 
-    B68:
-        if (x21 == 0) goto B82;
+    B104:
+        if (x0 == 0) goto B82;
         UnityEngine.Material.SetTexture(/* … */);
         // cmp w9, #2
         if (ArmCondition.HS) goto B60;
 
     B70:
         // cmp w9, #3
-        if (ArmCondition.NE) goto B72;
-        goto B75;
+        if (ArmCondition.NE) goto B108;
 
-    B72:
+    B107:
+        goto B109;
+
+    B108:
         // cmp w8, #4
-        if (ArmCondition.NE) goto B75;
+        if (ArmCondition.NE) goto B109;
 
     B74:
 
-    B75:
+    B109:
         GachaTapWaitState.ReplaceEmitEffect(/* … */);
         GachaTapWaitState.ReplaceAnimationClip(/* … */);
         return;
@@ -1187,23 +1191,23 @@ class GachaTapWaitState
 
     B83:
         UnresolvedCall();
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
 
-    B89:
+    B110:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B93;
+        if (ArmCondition.NE) goto B112;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B27;
+        if (x0 != 0) goto B94;
         goto B34;
 
-    B93:
+    B112:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

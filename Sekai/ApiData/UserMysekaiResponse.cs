@@ -10,15 +10,15 @@ class UserMysekaiResponse
 
     public MysekaiHousingCompetitionBackNumber GetLatestMysekaiHousingCompetitionBackNumber()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B16;
 
-    B3:
+    B15:
         return Result();
 
     B4:
@@ -32,18 +32,14 @@ class UserMysekaiResponse
     B5:
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B15;
 
-    B6:
-        if (w8 == 0) goto B9;
-        if (x20 != 0) goto B13;
-        goto B10;
-
-    B9:
+    B16:
+        if (w8 != 0) goto B18;
         UnresolvedCall();
-        if (x20 != 0) goto B13;
 
-    B10:
+    B18:
+        if (x20 != 0) goto B19;
         if (w9 != 0) goto B12;
         UnresolvedCall();
 
@@ -52,7 +48,7 @@ class UserMysekaiResponse
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B19:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
         return Result();

@@ -23,7 +23,7 @@ class MysekaiRecoverBoostStaminaDialog
 
     private UniTask OnClickItemRecoverOK(List<UserMysekaiStaminaRecoveryConsumeResource> userMysekaiStaminaRecoveryConsumeResources)
     {
-        // Async MoveNext: 1324 bytes, 76 blocks, 31 conditional branches.
+        // Async MoveNext: 1268 bytes, 73 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Api.PostUserMysekaiBoostStaminaRecoveryApi..ctor x1
         // Async call: Sekai.ApiData.UserMysekaiStaminaRequest..ctor x1
@@ -31,11 +31,11 @@ class MysekaiRecoverBoostStaminaDialog
         // Async call: Sekai.Mysekai.RecoverStamina..ctor x1
         // Async call: Sekai.Mysekai.RecoverStamina.Execute x1
         // Async call: System.Enum.ToString x1
-        // Generated implementations: 2, 1336 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1280 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -46,7 +46,7 @@ class MysekaiRecoverBoostStaminaDialog
 
     private UniTask OnClickJewelRecoverOK()
     {
-        // Async MoveNext: 1624 bytes, 93 blocks, 36 conditional branches.
+        // Async MoveNext: 1568 bytes, 90 blocks, 33 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Api.PostUserMysekaiBoostStaminaRecoveryApi..ctor x1
         // Async call: Sekai.ApiData.UserMysekaiStaminaRecoveryConsumeResource..ctor x1
@@ -58,11 +58,11 @@ class MysekaiRecoverBoostStaminaDialog
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Enum.ToString x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
-        // Generated implementations: 2, 1636 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1580 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,7 +72,7 @@ class MysekaiRecoverBoostStaminaDialog
 
     private UniTask OnClickLiveBonusConvertBoostStaminaOK()
     {
-        // Async MoveNext: 1568 bytes, 93 blocks, 36 conditional branches.
+        // Async MoveNext: 1512 bytes, 90 blocks, 33 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Api.PostUserMysekaiBoostStaminaRecoveryApi..ctor x1
         // Async call: Sekai.ApiData.UserMysekaiStaminaRecoveryConsumeResource..ctor x1
@@ -83,11 +83,11 @@ class MysekaiRecoverBoostStaminaDialog
         // Async call: Sekai.UI.UIPartsSelectCost.get_SliderValue x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Enum.ToString x1
-        // Generated implementations: 2, 1580 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1524 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -97,7 +97,7 @@ class MysekaiRecoverBoostStaminaDialog
 
     private void OnClickOk()
     {
-        // Generated implementations: 5, 808 bytes total.
+        // Generated implementations: 5, 780 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -160,12 +160,12 @@ class MysekaiRecoverBoostStaminaDialog
     B13:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B40;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B77:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -186,22 +186,24 @@ class MysekaiRecoverBoostStaminaDialog
         goto B13;
 
     B24:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B78;
         UnresolvedCall();
 
-    B26:
+    B78:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B62;
+        if (x23 == 0) goto B62;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B62;
         if (x0 == 0) goto B62;
         _ = UI.UIPartsSelectCost.SliderValue;
         if (x8 == 0) goto B62;
-        goto B59;
+        CallConstructor<Mysekai.StaminaData>(/* … */);
+        if (x20 != 0) goto B85;
+        goto B62;
 
     B31:
         if (x8 == 0) goto B62;
@@ -212,18 +214,18 @@ class MysekaiRecoverBoostStaminaDialog
         MasterDataManager.GetMasterJewelBehavior(/* … */);
         if (x0 == 0) goto B62;
         if (x8 == 0) goto B62;
-        if (w8 != 0) goto B38;
+        if (w8 != 0) goto B81;
         UnresolvedCall();
 
-    B38:
+    B81:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B62;
+        if (x23 == 0) goto B62;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
-        goto B58;
+        goto B83;
 
     B40:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -263,23 +265,23 @@ class MysekaiRecoverBoostStaminaDialog
 
     B54:
         System.Math.Min(/* … */);
-        if (w8 != 0) goto B56;
+        if (w8 != 0) goto B82;
         UnresolvedCall();
 
-    B56:
+    B82:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B62;
+        if (x22 == 0) goto B62;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
 
-    B58:
-
-    B59:
+    B83:
         CallConstructor<Mysekai.StaminaData>(/* … */);
-        if (x21 == 0) goto B62;
+        if (x19 == 0) goto B62;
+
+    B85:
         Mysekai.BoostStaminaRecoverConfirmDialog.Initialize(/* … */);
 
     B61:
@@ -365,7 +367,7 @@ class MysekaiRecoverBoostStaminaDialog
 
     private void OnLiveBoostUseOrRecoverTabChangeTab(int tabIndex)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -468,7 +470,7 @@ class MysekaiRecoverBoostStaminaDialog
 
     private void SetEnabledPositiveButton(MysekaiRecoverBoostStaminaDialog.recoverContentSelectTabType tabType)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -485,9 +487,9 @@ class MysekaiRecoverBoostStaminaDialog
         if (x0 == 0) goto B22;
         Mysekai.BoostStaminaRecoveryMethodItemContent.GetSelectingItemSendDataList(/* … */);
         if (x0 == 0) goto B14;
-        if (w8 == 0) goto B15;
-        if (x21 != 0) goto B19;
-        goto B16;
+        if (w9 == 0) goto B26;
+        if (x20 != 0) goto B30;
+        goto B27;
 
     B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -504,20 +506,20 @@ class MysekaiRecoverBoostStaminaDialog
     B14:
         goto B20;
 
-    B15:
+    B26:
         UnresolvedCall();
-        if (x21 != 0) goto B19;
+        if (x20 != 0) goto B30;
 
-    B16:
-        if (w9 != 0) goto B18;
+    B27:
+        if (w10 != 0) goto B29;
         UnresolvedCall();
 
-    B18:
+    B29:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
+    B30:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
 
     B20:
@@ -543,7 +545,7 @@ class MysekaiRecoverBoostStaminaDialog
 
     private void SetUpBoostRecoveryContents()
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -599,23 +601,23 @@ class MysekaiRecoverBoostStaminaDialog
 
     private void SetUpLiveBoostConsumptionNumberSettingContent()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ConvertLiveBonusToBoostStaminaView.Initialize);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(Action onRecoverFinish)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
         Mysekai.MysekaiRecoverBoostStaminaDialog.SetUpBoostRecoveryContents(/* … */);
         if (x0 == 0) goto B14;
@@ -661,11 +663,11 @@ class MysekaiRecoverBoostStaminaDialog
 
     private void UpdateStaminaView()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B41;
 
-    B2:
+    B40:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B6;
         goto B10;
@@ -681,9 +683,9 @@ class MysekaiRecoverBoostStaminaDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B40;
 
-    B5:
+    B41:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B10;
@@ -706,26 +708,30 @@ class MysekaiRecoverBoostStaminaDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B38;
         MasterDataManager.GetMasterMysekaiStaminas(/* … */);
-        if (w8 == 0) goto B16;
-        if (x22 != 0) goto B20;
-        goto B17;
+        if (w9 == 0) goto B45;
+        if (x1 == 0) goto B46;
 
-    B16:
+    B44:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B21;
+        goto B38;
+
+    B45:
         UnresolvedCall();
-        if (x22 != 0) goto B20;
+        if (x1 != 0) goto B44;
 
-    B17:
-        if (w9 != 0) goto B19;
+    B46:
+        if (w10 != 0) goto B48;
         UnresolvedCall();
 
-    B19:
+    B48:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B20:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B38;
+
+    B21:
         Mysekai.HarvestUtility.GetStaminaGageRate(/* … */);
         if (x8 == 0) goto B38;
         if (x0 == 0) goto B38;
@@ -757,10 +763,10 @@ class MysekaiRecoverBoostStaminaDialog
         Mysekai.HarvestSiteController.RefreshUI(/* … */);
 
     B35:
-        if (x8 == 0) goto B37;
+        if (x8 == 0) goto B49;
         CallIndirect(x9);
 
-    B37:
+    B49:
         return;
 
     B38:

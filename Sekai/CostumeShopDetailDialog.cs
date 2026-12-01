@@ -5,7 +5,7 @@ class CostumeShopDetailDialog
 {
     public CostumeShopDetailDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     private void ClearItems()
@@ -29,12 +29,12 @@ class CostumeShopDetailDialog
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -92,7 +92,7 @@ class CostumeShopDetailDialog
 
     private void LoadItems()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -104,7 +104,7 @@ class CostumeShopDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B60:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -112,10 +112,10 @@ class CostumeShopDetailDialog
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B24;
         if (x8 == 0) goto B25;
-        if (x27 == 0) goto B26;
+        if (x26 == 0) goto B26;
         // cmp w8, #1
-        if (x21 == 0) goto B27;
-        if (ArmCondition.LT) goto B10;
+        if (x20 == 0) goto B27;
+        if (ArmCondition.LT) goto B64;
 
     B8:
         if (x8 == 0) goto B29;
@@ -125,8 +125,8 @@ class CostumeShopDetailDialog
         // cmp w28, w8
         if (ArmCondition.LT) goto B8;
 
-    B10:
-        // cmp w24, #1
+    B64:
+        // cmp w23, #1
         if (ArmCondition.LT) goto B19;
 
     B12:
@@ -136,14 +136,14 @@ class CostumeShopDetailDialog
         if (x0 == 0) goto B21;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B22;
+        if (x22 == 0) goto B22;
         UserResourcePriceCell.Setup(/* … */);
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
 
     B17:
         if (x0 == 0) goto B23;
         UnresolvedCall();
-        // cmp w24, w22
+        // cmp w23, w21
         if (ArmCondition.NE) goto B12;
 
     B19:
@@ -151,31 +151,31 @@ class CostumeShopDetailDialog
 
     B20:
         UnresolvedCall();
-        goto B58;
+        goto B71;
 
     B21:
         UnresolvedCall();
-        goto B58;
+        goto B71;
 
     B22:
         UnresolvedCall();
-        goto B58;
+        goto B71;
 
     B23:
         UnresolvedCall();
-        goto B58;
+        goto B71;
 
     B24:
         UnresolvedCall();
-        goto B58;
+        goto B71;
 
     B25:
         UnresolvedCall();
-        goto B58;
+        goto B71;
 
     B26:
         UnresolvedCall();
-        goto B58;
+        goto B71;
 
     B27:
         if (ArmCondition.LT) goto B30;
@@ -183,41 +183,41 @@ class CostumeShopDetailDialog
 
     B29:
         UnresolvedCall();
-        goto B58;
+        goto B71;
 
     B30:
         UnresolvedCall();
-        goto B58;
+        goto B71;
 
     B31:
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         UnresolvedCall();
-        goto B58;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
+        goto B71;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
 
-    B52:
+    B68:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -231,14 +231,15 @@ class CostumeShopDetailDialog
         CP.LogUtility.LogException(/* … */);
         goto B19;
 
+    B70:
+        UnresolvedCall();
+
     B57:
         UnresolvedCall();
         UnresolvedCall();
 
-    B58:
+    B71:
         UnresolvedCall();
-
-    B59:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -283,7 +284,7 @@ class CostumeShopDetailDialog
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B14;
+        if (x22 == 0) goto B14;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -299,7 +300,7 @@ class CostumeShopDetailDialog
     B2:
         if (x20 == 0) goto B13;
         // cmp w8, #0x12
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B14;
         if (w8 == 0) goto B11;
 
     B5:
@@ -315,8 +316,9 @@ class CostumeShopDetailDialog
         if (x0 == 0) goto B13;
         TailCall(Sekai.ScreenManager.ReleaseNetworkIndicatorScreen);
 
-    B10:
-        Common2ButtonDialog.OnClickOK(/* … */);
+    B14:
+        CP.SystemUtility.SafeCallback(/* … */);
+        CallIndirect(x9);
         if (w8 != 0) goto B5;
 
     B11:

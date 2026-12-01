@@ -38,19 +38,19 @@ class TalkLogWindowDialog
 
     protected override void CloseProcess()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 
     public void Initialize(Action onClose)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         SubWindowDialog.Initialize(/* … */);
         TailCall(Sekai.TalkLogWindowDialog.ResetCells);

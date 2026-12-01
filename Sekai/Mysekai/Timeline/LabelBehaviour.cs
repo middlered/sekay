@@ -15,11 +15,11 @@ class LabelBehaviour
 
     public override void OnBehaviourPause(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPause(/* … */);
         if (x19 == 0) goto B10;
         if (x9 == 0) goto B7;

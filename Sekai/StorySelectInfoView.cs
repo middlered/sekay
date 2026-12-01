@@ -10,16 +10,16 @@ class StorySelectInfoView
 
     public void Initialize()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.StoryFavorite.StoryFavoriteCommentStatisticsView.Initialize);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetupCommentStatisticsView(IMasterStory masterStory, FriendStoryFavoriteStatus friendStoryFavoriteStatus)
     {
-        // Generated implementations: 2, 456 bytes total.
+        // Generated implementations: 2, 452 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -50,11 +50,10 @@ class StorySelectInfoView
         if (x22 == 0) goto B20;
         StoryFavorite.StoryFavoriteCommentStatisticsView.SetOnClickOpenCommentDialogButton(/* … */);
         if (x8 == 0) goto B20;
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x0 == 0) goto B20;
-        StoryFavorite.StoryFavoriteCommentStatisticsView.SetActiveOpenCommentDialogButton(/* … */);
-        if (x0 != 0) goto B19;
-        goto B20;
+        goto B24;
 
     B15:
         if (x0 == 0) goto B20;
@@ -62,10 +61,10 @@ class StorySelectInfoView
 
     B17:
         if (x0 == 0) goto B20;
+
+    B24:
         StoryFavorite.StoryFavoriteCommentStatisticsView.SetActiveOpenCommentDialogButton(/* … */);
         if (x0 == 0) goto B20;
-
-    B19:
         StoryFavorite.StoryFavoriteCommentStatisticsView.Show(/* … */);
         return;
 

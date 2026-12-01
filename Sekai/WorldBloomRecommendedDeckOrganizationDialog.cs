@@ -43,7 +43,7 @@ class WorldBloomRecommendedDeckOrganizationDialog
 
     private WorldBloomRecommendedDeckOrganizationDialog.RecommendData CreateLeaderRecommendData()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -131,10 +131,10 @@ class WorldBloomRecommendedDeckOrganizationDialog
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -145,7 +145,7 @@ class WorldBloomRecommendedDeckOrganizationDialog
 
     private UniTask<WorldBloomRecommendedDeckOrganizationDialog.RecommendDeckData> GetBestMembers(WorldBloomRecommendedDeckOrganizationDialog.RecommendData[] bestAllAttributeMembers, WorldBloomRecommendedDeckOrganizationDialog.RecommendData[] bestAllMembers)
     {
-        // Async MoveNext: 1748 bytes, 84 blocks, 31 conditional branches.
+        // Async MoveNext: 1744 bytes, 84 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToThreadPool x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.WorldBloomChapterUtility.GetDifferentTypeBonusRateByTypeCount x5
@@ -155,17 +155,17 @@ class WorldBloomRecommendedDeckOrganizationDialog
         // Async call: System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 4, 1964 bytes total.
+        // Generated implementations: 4, 1956 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -178,7 +178,7 @@ class WorldBloomRecommendedDeckOrganizationDialog
 
     private UniTask<List<WorldBloomRecommendedDeckOrganizationDialog.RecommendData>> GetBestMembersAsync(List<WorldBloomRecommendedDeckOrganizationDialog.RecommendData> entries, WorldBloomRecommendedDeckOrganizationDialog.RecommendUnitType recommendUnitType, WorldBloomRecommendedDeckOrganizationDialog.RecommendAttributeType recommendAttributeType)
     {
-        // Async MoveNext: 3436 bytes, 184 blocks, 62 conditional branches.
+        // Async MoveNext: 3432 bytes, 184 blocks, 62 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToThreadPool x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x2
@@ -190,17 +190,17 @@ class WorldBloomRecommendedDeckOrganizationDialog
         // Async call: System.Comparison<__Il2CppFullySharedGenericType>..ctor x5
         // Async call: System.Object..ctor x5
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x5
-        // Generated implementations: 12, 4596 bytes total.
+        // Generated implementations: 12, 4572 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -212,7 +212,7 @@ class WorldBloomRecommendedDeckOrganizationDialog
 
     private WorldBloomRecommendedDeckOrganizationDialog.RecommendDeckData GetBestMembersBonusPairByTypeCount(IEnumerable<WorldBloomRecommendedDeckOrganizationDialog.RecommendData> bestAllAttributeMembers, IEnumerable<WorldBloomRecommendedDeckOrganizationDialog.RecommendData> bestAllMembers, int attributeCount)
     {
-        // Generated implementations: 3, 340 bytes total.
+        // Generated implementations: 3, 336 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -299,7 +299,7 @@ class WorldBloomRecommendedDeckOrganizationDialog
 
     protected override void OnClickOK()
     {
-        // Async MoveNext: 9432 bytes, 545 blocks, 173 conditional branches.
+        // Async MoveNext: 9420 bytes, 554 blocks, 183 conditional branches.
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x8
         // Async call: Sekai.DialogBase.Close x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
@@ -325,11 +325,11 @@ class WorldBloomRecommendedDeckOrganizationDialog
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToHashSet<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 14, 10928 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 14, 10904 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

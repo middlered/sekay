@@ -73,10 +73,10 @@ class ScreenLayerMysekaiHUD
 
     public ObjectAttentionHeadUpDisplay CreateObjectHeadUpDisplayIcon(MysekaiUniqueID uid, Transform target, Vector3 offset, MysekaiSiteType siteType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaObjectHeadUpDisplayController.CreateObjectAttentionIcon);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -90,10 +90,10 @@ class ScreenLayerMysekaiHUD
         Mysekai.ScreenLayerMysekaiHUD.DestroyTutorialNavigateArrow(/* … */);
         if (x0 == 0) goto B9;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B9;
@@ -165,15 +165,16 @@ class ScreenLayerMysekaiHUD
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B14;
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (x0 == 0) goto B15;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B15;
         _ = UnityEngine.Transform.parent;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B10:
+    B19:
         UnityEngine.Object.Destroy(/* … */);
 
     B11:
@@ -208,28 +209,30 @@ class ScreenLayerMysekaiHUD
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
-        if (w8 == 0) goto B11;
-        if (x21 == 0) goto B12;
+        if (w8 == 0) goto B77;
+        if (x1 == 0) goto B12;
 
-    B5:
+    B73:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B15;
 
-    B6:
-        if (x9 == 0) goto B10;
+    B74:
+        if (x9 == 0) goto B75;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B78;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B75:
         UnresolvedCall();
-        goto B17;
+        CallIndirect(x9);
+        if (x0 != 0) goto B18;
+        goto B50;
 
-    B11:
+    B77:
         UnresolvedCall();
-        if (x21 != 0) goto B5;
+        if (x1 != 0) goto B73;
 
     B12:
         if (w9 != 0) goto B14;
@@ -240,16 +243,16 @@ class ScreenLayerMysekaiHUD
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B74;
 
     B15:
         UnresolvedCall();
 
-    B16:
-
-    B17:
-        CallIndirect(x8);
+    B78:
+        CallIndirect(x9);
         if (x0 == 0) goto B50;
+
+    B18:
         goto B20;
 
     B19:
@@ -349,26 +352,26 @@ class ScreenLayerMysekaiHUD
 
     B57:
         UnresolvedCall();
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
 
-    B67:
+    B79:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B71;
+        if (ArmCondition.NE) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B41;
         goto B48;
 
-    B71:
+    B81:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -381,7 +384,7 @@ class ScreenLayerMysekaiHUD
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B11;
 
     B3:
         return;
@@ -395,17 +398,17 @@ class ScreenLayerMysekaiHUD
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
-        if (x0 == 0) goto B10;
+    B11:
+        if (x0 == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
-    B10:
+    B8:
         UnresolvedCall();
     }
 
@@ -469,12 +472,12 @@ class ScreenLayerMysekaiHUD
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -500,12 +503,12 @@ class ScreenLayerMysekaiHUD
     B17:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -624,7 +627,7 @@ class ScreenLayerMysekaiHUD
 
     public UniTask HideAsync(float duration)
     {
-        // Async MoveNext: 1532 bytes, 92 blocks, 36 conditional branches.
+        // Async MoveNext: 1520 bytes, 92 blocks, 35 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -636,11 +639,11 @@ class ScreenLayerMysekaiHUD
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1544 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1532 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -733,12 +736,12 @@ class ScreenLayerMysekaiHUD
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -763,12 +766,12 @@ class ScreenLayerMysekaiHUD
     B17:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -900,7 +903,7 @@ class ScreenLayerMysekaiHUD
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -908,26 +911,26 @@ class ScreenLayerMysekaiHUD
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B7:
@@ -950,12 +953,12 @@ class ScreenLayerMysekaiHUD
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -964,12 +967,12 @@ class ScreenLayerMysekaiHUD
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -1028,12 +1031,12 @@ class ScreenLayerMysekaiHUD
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1042,12 +1045,12 @@ class ScreenLayerMysekaiHUD
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -1100,13 +1103,14 @@ class ScreenLayerMysekaiHUD
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B9;
 
     B5:
         return;
 
-    B6:
-        if (w8 == 0) goto B8;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         Mysekai.ScreenLayerMysekaiHUD.ShowTweet(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
 
@@ -1149,7 +1153,7 @@ class ScreenLayerMysekaiHUD
 
     public override void OnWillExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1158,7 +1162,7 @@ class ScreenLayerMysekaiHUD
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         if (x0 == 0) goto B7;
         _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
         if ((w0 & (1UL << 0)) != 0) goto B7;
@@ -1174,22 +1178,22 @@ class ScreenLayerMysekaiHUD
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         Mysekai.EventDispatcher.Remove(/* … */);
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
 
@@ -1410,7 +1414,7 @@ class ScreenLayerMysekaiHUD
 
     private void SetSiblingTweetHUD()
     {
-        // Generated implementations: 2, 1208 bytes total.
+        // Generated implementations: 2, 1152 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1469,12 +1473,12 @@ class ScreenLayerMysekaiHUD
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -1483,12 +1487,12 @@ class ScreenLayerMysekaiHUD
     B21:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -1520,23 +1524,23 @@ class ScreenLayerMysekaiHUD
 
     B34:
         UnresolvedCall();
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
 
-    B40:
+    B47:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B50;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B30;
         UnresolvedCall();
 
-    B43:
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1544,7 +1548,7 @@ class ScreenLayerMysekaiHUD
 
     public MysekaiPlayerHUD SetupPlayerName(MysekaiAudienceAvatarInfo info, PlayerAvatarView playerView)
     {
-        // Generated implementations: 4, 972 bytes total.
+        // Generated implementations: 4, 964 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
@@ -1602,7 +1606,6 @@ class ScreenLayerMysekaiHUD
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         if (x19 == 0) goto B21;
-        // cmp w25, #0
         Mysekai.MysekaiPlayerHUD.Setup(/* … */);
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B21;
@@ -1619,7 +1622,7 @@ class ScreenLayerMysekaiHUD
 
     public UniTask ShowAsync(float duration)
     {
-        // Async MoveNext: 1548 bytes, 95 blocks, 37 conditional branches.
+        // Async MoveNext: 1536 bytes, 95 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -1631,11 +1634,11 @@ class ScreenLayerMysekaiHUD
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1560 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1548 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1745,7 +1748,7 @@ class ScreenLayerMysekaiHUD
     public void ShowPlayerInfo(MysekaiAudienceAvatarInfo info, PlayerAvatarView player)
     {
         // Generated implementations: 1, 108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1755,12 +1758,12 @@ class ScreenLayerMysekaiHUD
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B29:
         UnresolvedCall();
         CallConstructor<Mysekai.ScreenLayerMysekaiHUD.<>c__DisplayClass43_0>(/* … */);
-        if (x20 == 0) goto B26;
+        if (x21 == 0) goto B26;
         UnresolvedCall();
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B34;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B17;
 
@@ -1769,7 +1772,7 @@ class ScreenLayerMysekaiHUD
 
     B6:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B21;
+        if (w0 == 0) goto B35;
 
     B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1781,18 +1784,18 @@ class ScreenLayerMysekaiHUD
         if (x0 == 0) goto B26;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B26;
-        if (x9 == 0) goto B15;
+        if (x9 == 0) goto B33;
 
     B13:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B33:
         UnresolvedCall();
-        goto B23;
+        goto B36;
 
-    B16:
+    B34:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B5;
@@ -1810,13 +1813,13 @@ class ScreenLayerMysekaiHUD
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
 
-    B21:
+    B35:
         return;
 
     B22:
 
-    B23:
-        CallIndirect(x8);
+    B36:
+        CallIndirect(x9);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1973,7 +1976,9 @@ class ScreenLayerMysekaiHUD
         if (x0 == 0) goto B11;
         Mysekai.MysekaiPlayerHUD.UpdateHud(/* … */);
         if (x0 != 0) goto B4;
-        goto B11;
+
+    B11:
+        UnresolvedCall();
 
     B8:
         if (x0 == 0) goto B11;
@@ -1981,9 +1986,6 @@ class ScreenLayerMysekaiHUD
         if (x0 == 0) goto B11;
         Mysekai.MysekaObjectHeadUpDisplayController.Refresh(/* … */);
         return;
-
-    B11:
-        UnresolvedCall();
     }
 
     public void VisibleAllNavigateIcon()
@@ -2009,12 +2011,12 @@ class ScreenLayerMysekaiHUD
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B77:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -2042,12 +2044,12 @@ class ScreenLayerMysekaiHUD
     B18:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B78:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -2075,12 +2077,12 @@ class ScreenLayerMysekaiHUD
     B31:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B40;
-        if ((w9 & (1UL << 0)) != 0) goto B35;
+        if ((w9 & (1UL << 0)) != 0) goto B79;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B36;
         goto B37;
 
-    B35:
+    B79:
         if ((w9 & (1UL << 0)) != 0) goto B37;
 
     B36:

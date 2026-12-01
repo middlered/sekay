@@ -17,10 +17,10 @@ class SekaiCharacterOutlineFeature
 
     public override void AddRenderPasses(ScriptableRenderer renderer, ref RenderingData renderingData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

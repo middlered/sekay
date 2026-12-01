@@ -57,7 +57,7 @@ class VisitModelRoomSelectDialog
     B8:
         if (x8 == 0) goto B15;
         UnresolvedCall();
-        // cmp w23, w8
+        // cmp w24, w8
         if (ArmCondition.LT) goto B8;
         goto B12;
 

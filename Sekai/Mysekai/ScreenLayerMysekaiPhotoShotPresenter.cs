@@ -53,10 +53,10 @@ class ScreenLayerMysekaiPhotoShotPresenter
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B17:
+    B24:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -147,10 +147,10 @@ class ScreenLayerMysekaiPhotoShotPresenter
         // Async call: Sekai.Mysekai.MysekaiPhotoSaveAnimation.Dispose x1
         // Async call: Sekai.Mysekai.MysekaiPhotoSaveAnimation.HideAsync x1
         // Generated implementations: 2, 872 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -161,15 +161,15 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     public UniTask InitializeAsync(Action<int> onSelectAvatarMotion, Action onShowSelectPhotoEffectDialog, Action<float> onAdjustDof, Action<int, string> onSavePhoto)
     {
-        // Async MoveNext: 1232 bytes, 71 blocks, 31 conditional branches.
+        // Async MoveNext: 1172 bytes, 68 blocks, 28 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiPhotoShotView.Hide x1
         // Async call: Sekai.Mysekai.MysekaiSelectFrameView.Hide x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.LoadAssetBundle x1
-        // Generated implementations: 2, 1244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -209,10 +209,10 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     private void OnAdjustDof(float value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -225,14 +225,14 @@ class ScreenLayerMysekaiPhotoShotPresenter
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         TailCall(Unresolved);
 
     B6:
@@ -269,19 +269,19 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     private void OnSavePhoto(int photoFilmId, string encodePhotoTexture)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     private void OnSelectAvatarMotion(int motionId)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -296,7 +296,7 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     public UniTask PlayPhotoSaveAnimationAsync(CancellationToken ct)
     {
-        // Async MoveNext: 3816 bytes, 248 blocks, 123 conditional branches.
+        // Async MoveNext: 3708 bytes, 243 blocks, 119 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x2
@@ -305,11 +305,11 @@ class ScreenLayerMysekaiPhotoShotPresenter
         // Async call: Sekai.Mysekai.MysekaiPhotoSaveAnimation.SetupAsync x1
         // Async call: Sekai.Mysekai.MysekaiPhotoSaveAnimation.ShowAsync x1
         // Async call: System.TimeSpan.FromSeconds x2
-        // Generated implementations: 2, 3828 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3720 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -325,7 +325,7 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     private UniTask SetupViewStateMachineAsync()
     {
-        // Async MoveNext: 1832 bytes, 80 blocks, 31 conditional branches.
+        // Async MoveNext: 1800 bytes, 77 blocks, 28 conditional branches.
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.Add x2
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
@@ -335,11 +335,11 @@ class ScreenLayerMysekaiPhotoShotPresenter
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x3
-        // Generated implementations: 2, 1844 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1812 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -353,7 +353,7 @@ class ScreenLayerMysekaiPhotoShotPresenter
         if (w0 == 0) goto B3;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B7;
-        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
     B3:
         return;
@@ -380,10 +380,10 @@ class ScreenLayerMysekaiPhotoShotPresenter
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -405,14 +405,14 @@ class ScreenLayerMysekaiPhotoShotPresenter
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();

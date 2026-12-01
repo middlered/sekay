@@ -36,8 +36,8 @@ class NewsUtility
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
 
-    B13:
-        // cmp w21, w8
+    B30:
+        // cmp w22, w8
         if (ArmCondition.GE) goto B24;
 
     B14:
@@ -46,7 +46,7 @@ class NewsUtility
         if ((w0 & (1UL << 0)) != 0) goto B12;
         System.String.op_Equality(/* … */);
         if (w0 != 0) goto B12;
-        goto B13;
+        goto B30;
 
     B18:
         if (ArmCondition.LT) goto B24;
@@ -74,11 +74,11 @@ class NewsUtility
 
     public static bool HasQueryString(string url)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B4;
+    B7:
+        if (x0 == 0) goto B4;
         TailCall(System.String.Contains);
 
     B4:
@@ -87,7 +87,7 @@ class NewsUtility
 
     private static UniTask<bool> SyncTimeAsyncInternal()
     {
-        // Async MoveNext: 1372 bytes, 68 blocks, 26 conditional branches.
+        // Async MoveNext: 1312 bytes, 65 blocks, 23 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -95,17 +95,17 @@ class NewsUtility
         // Async call: Sekai.GetSystemAPI..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1488 bytes total.
+        // Generated implementations: 4, 1428 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -115,7 +115,7 @@ class NewsUtility
 
     public static UniTask<bool> UpdateAsync(Object lockObject)
     {
-        // Async MoveNext: 1384 bytes, 72 blocks, 23 conditional branches.
+        // Async MoveNext: 1376 bytes, 72 blocks, 23 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.NewsUtility.SyncTimeAsyncInternal x1
         // Async call: Sekai.NewsUtility.UpdateAsyncInternal x1
@@ -123,17 +123,17 @@ class NewsUtility
         // Async call: Sekai.ScreenManager.ShowNetworkIndicatorScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: UnityEngine.Object.op_Inequality x3
-        // Generated implementations: 2, 1476 bytes total.
+        // Generated implementations: 2, 1468 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -144,7 +144,7 @@ class NewsUtility
 
     private static UniTask<bool> UpdateAsyncInternal()
     {
-        // Async MoveNext: 2428 bytes, 124 blocks, 43 conditional branches.
+        // Async MoveNext: 2380 bytes, 121 blocks, 40 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -158,17 +158,17 @@ class NewsUtility
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x3
         // Async call: System.Object..ctor x2
-        // Generated implementations: 8, 3032 bytes total.
+        // Generated implementations: 8, 2976 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -21,19 +21,19 @@ class FixtureAttentionHeadUpDisplay
         _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B10;
         UnityEngine.Camera.WorldToScreenPoint(/* … */);
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B13;
         if (x20 != 0) goto B8;
-        goto B9;
+        goto B14;
 
-    B7:
+    B13:
         UnresolvedCall();
-        if (x20 == 0) goto B9;
+        if (x20 == 0) goto B14;
 
     B8:
         // cmp x8, x1
         if (ArmCondition.NE) goto B11;
 
-    B9:
+    B14:
         UnityEngine.RectTransformUtility.ScreenPointToLocalPointInRectangle(/* … */);
         return Result();
 
@@ -51,10 +51,10 @@ class FixtureAttentionHeadUpDisplay
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Generated implementations: 2, 620 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -116,7 +116,7 @@ class FixtureAttentionHeadUpDisplay
         if (x8 == 0) goto B20;
         if (x8 == 0) goto B20;
         Mysekai.GridSize.op_Implicit(/* … */);
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
     B13:
@@ -166,10 +166,10 @@ class FixtureAttentionHeadUpDisplay
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Generated implementations: 2, 620 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -200,26 +200,26 @@ class FixtureAttentionHeadUpDisplay
         if (x0 == 0) goto B17;
         UnityEngine.Camera.WorldToScreenPoint(/* … */);
         // fcmp s1, s2
-        if (ArmCondition.GE) goto B12;
+        if (ArmCondition.GE) goto B21;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B10:
-        if (x19 == 0) goto B17;
-        goto B16;
+    B20:
+        if (x0 == 0) goto B17;
+        goto B24;
 
-    B12:
-        // fcmp s1, s3
+    B21:
+        // fcmp s1, s2
         // fcmp s1, #0.0
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B14:
-        if (x19 == 0) goto B17;
+    B23:
+        if (x0 == 0) goto B17;
 
-    B16:
+    B24:
         TailCall(UnityEngine.Transform.set_localScale);
 
     B17:

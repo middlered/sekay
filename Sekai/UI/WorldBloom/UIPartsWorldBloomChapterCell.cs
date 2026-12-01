@@ -133,10 +133,10 @@ class UIPartsWorldBloomChapterCell
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Generated implementations: 3, 1500 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -156,11 +156,11 @@ class UIPartsWorldBloomChapterCell
 
     public void UpdateBaseImageAlpha(bool isSelected)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         TailCall(Sekai.UI.CustomImage.set_Alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

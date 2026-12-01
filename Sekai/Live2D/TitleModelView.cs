@@ -5,23 +5,23 @@ class TitleModelView
 {
     public TitleModelView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Live2D.Live2DModelView<object>..ctor);
     }
 
     protected override void Start()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         UnresolvedCall();
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;

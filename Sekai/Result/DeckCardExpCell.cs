@@ -34,17 +34,17 @@ class DeckCardExpCell
 
     public UniTask PlayExpGaugeAnimation(float duration = 1, CancellationToken token)
     {
-        // Async MoveNext: 1356 bytes, 78 blocks, 32 conditional branches.
+        // Async MoveNext: 1312 bytes, 75 blocks, 29 conditional branches.
         // Async call: Sekai.CardUtility.GetCardLvMax x1
         // Async call: Sekai.UIPartsGaugeExp.SetupAsync x1
         // Async call: Sekai.UIPartsGaugeExp.EaseInfo..ctor x1
         // Async call: Sekai.UIPartsGaugeExp.SetupData..ctor x1
         // Async call: System.String.op_Equality x1
-        // Generated implementations: 2, 1368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1324 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

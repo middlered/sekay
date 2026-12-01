@@ -54,24 +54,21 @@ class NoteShowRateView
 
     B2:
         if (x20 == 0) goto B23;
-        _ = LiveSettingData.NoteShowRate;
         System.Single.Equals(/* … */);
-        if (w0 == 0) goto B26;
+        if (w0 == 0) goto B32;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B23;
-        goto B29;
+        goto B38;
 
-    B26:
-        _ = LiveSettingData.NoteShowRate;
-        if (w8 != 0) goto B27;
+    B32:
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B27:
+    B33:
         LiveUtility.CalcNoteShowRatePosition(/* … */);
         LiveUtility.CalcNoteShowRate(/* … */);
-        _ = LiveSettingData.NoteShowRate;
-        if (x21 == 0) goto B23;
-        // fcmp s0, s2
+        if (x0 == 0) goto B23;
+        // fcmp s0, s1
         // fcmp s0, #0.0
         UnityEngine.SpriteRenderer.set_size(/* … */);
         if (x0 == 0) goto B23;
@@ -80,7 +77,7 @@ class NoteShowRateView
         _ = UnityEngine.SpriteRenderer.size;
         if (x20 == 0) goto B23;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B37;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B17;
 
@@ -88,7 +85,7 @@ class NoteShowRateView
         if (x0 != 0) goto B18;
         goto B23;
 
-    B16:
+    B37:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B14;
@@ -109,7 +106,7 @@ class NoteShowRateView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B23;
 
-    B29:
+    B38:
         UnityEngine.GameObject.SetActive(/* … */);
         return;
 

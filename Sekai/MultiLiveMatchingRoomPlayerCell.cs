@@ -158,17 +158,17 @@ class MultiLiveMatchingRoomPlayerCell
 
     public void Setup(PlayerInfo data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B43:
         MultiLive.PlayerInfo.PlayerEquals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B44;
         if (x0 == 0) goto B42;
         MultiLivePlayerCellCommonInfo.Setup(/* … */);
 
-    B5:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B8;
@@ -210,13 +210,13 @@ class MultiLiveMatchingRoomPlayerCell
         if (x0 == 0) goto B42;
         CP.Realtime.Room.GetPlayer(/* … */);
         if (x0 == 0) goto B42;
-        if (w8 == 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B47;
         _ = MultiLive.MultiLiveRoomMatchingController.Instance;
         if (x0 == 0) goto B42;
         if (x0 == 0) goto B42;
         _ = MultiLive.MultiLiveRoomBase.IsCustomRoom;
-        if (x22 != 0) goto B31;
-        goto B42;
+        goto B48;
 
     B27:
         if (x0 == 0) goto B42;
@@ -224,10 +224,10 @@ class MultiLiveMatchingRoomPlayerCell
         if (x0 != 0) goto B32;
         goto B42;
 
-    B30:
-        if (x22 == 0) goto B42;
+    B47:
 
-    B31:
+    B48:
+        if (x22 == 0) goto B42;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B42;
 
@@ -267,25 +267,25 @@ class MultiLiveMatchingRoomPlayerCell
 
     public void SetupCheerfulCarnival(PlayerInfo data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         MultiLive.PlayerInfo.PlayerEquals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B30;
         if (x0 == 0) goto B24;
         MultiLivePlayerCellCommonInfo.Setup(/* … */);
 
-    B5:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B7;
-        goto B8;
+        goto B31;
 
     B7:
 
-    B8:
+    B31:
         MultiLivePlayerCellBase.SetupFrame(/* … */);
         System.String.op_Inequality(/* … */);
         UnresolvedCall();
@@ -381,18 +381,18 @@ class MultiLiveMatchingRoomPlayerCell
 
     public void UpdatePlayerStatus()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
 
-    B2:
+    B12:
         if (x8 != 0) goto B6;
         goto B9;
 
-    B4:
+    B13:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
 
-    B5:
+    B14:
         UnresolvedCall();
         if (x8 == 0) goto B9;
 
@@ -456,10 +456,10 @@ class MultiLiveMatchingRoomPlayerCell
 
     public RectTransform get_Transform()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B4;
         // cmp x9, x8

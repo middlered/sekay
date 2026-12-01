@@ -18,7 +18,7 @@ class CylinderListView
 
     public void CreateViewItem(int dataNum, int defaultIndex = 0)
     {
-        // Generated implementations: 5, 328 bytes total.
+        // Generated implementations: 5, 324 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -38,13 +38,17 @@ class CylinderListView
         if (x0 == 0) goto B42;
         _ = UnityEngine.RectTransform.rect;
         if (x8 == 0) goto B42;
-        if (w8 == 0) goto B36;
-        if (w8 == 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
+        UnresolvedCall();
 
-    B6:
+    B45:
+        if (w8 != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
         // fcmp s0, s1
-        // ccmp w23, w8, #2, ne
-        if (ArmCondition.HI) goto B24;
+        // cmp w24, #1
+        if (ArmCondition.LT) goto B24;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Component.gameObject;
         if (x8 == 0) goto B42;
@@ -64,8 +68,8 @@ class CylinderListView
         UnityEngine.RectTransform.set_anchorMax(/* … */);
         UnityEngine.RectTransform.set_anchorMin(/* … */);
         UI.CylinderListView.SetListViewItem(/* … */);
-        // cmp w28, #2
-        if (ArmCondition.LO) goto B24;
+        // cmp w24, #1
+        if (ArmCondition.EQ) goto B24;
 
     B16:
         if (x0 == 0) goto B42;
@@ -87,8 +91,8 @@ class CylinderListView
         UnityEngine.RectTransform.set_anchorMax(/* … */);
         UnityEngine.RectTransform.set_anchorMin(/* … */);
         UI.CylinderListView.SetListViewItem(/* … */);
-        // cmp w28, w21
-        if (ArmCondition.GT) goto B16;
+        // cmp w24, w21
+        if (ArmCondition.NE) goto B16;
 
     B24:
         if (x8 == 0) goto B42;
@@ -128,14 +132,6 @@ class CylinderListView
     B35:
         return;
 
-    B36:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B37:
-        UnresolvedCall();
-        goto B6;
-
     B38:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
@@ -168,7 +164,6 @@ class CylinderListView
         // cmp w20, #0
         // fcmp s0, s2
         // fcmp s1, #0.0
-        // fcmp s0, #0.0
         return Result();
 
     B5:
@@ -183,7 +178,7 @@ class CylinderListView
         if (x0 == 0) goto B10;
         _ = UnityEngine.RectTransform.rect;
         if (x8 == 0) goto B10;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         if (w8 == 0) goto B9;
 
     B6:
@@ -196,7 +191,7 @@ class CylinderListView
         // fcmp s3, s0
         return Result();
 
-    B8:
+    B13:
         UnresolvedCall();
         if (w8 != 0) goto B6;
 
@@ -272,7 +267,7 @@ class CylinderListView
     {
         UI.CylinderListView.GetCenterIndex(/* … */);
         if (x8 == 0) goto B3;
-        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
         _ = UnityEngine.RectTransform.anchoredPosition;
         UI.CylinderListView.GetGridPosition(/* … */);
         TailCall(Sekai.UI.CylinderListView.MoveScrollPosition);
@@ -312,7 +307,7 @@ class CylinderListView
 
     B6:
         // fcmp s2, s3
-        if (ArmCondition.PL) goto B13;
+        if (ArmCondition.PL) goto B23;
         if (x0 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B12;
@@ -326,8 +321,8 @@ class CylinderListView
     B12:
         UnresolvedCall();
 
-    B13:
-        // fcmp s2, #0.0
+    B23:
+        // fcmp s8, s0
         if (ArmCondition.LE) goto B20;
 
     B15:
@@ -339,7 +334,7 @@ class CylinderListView
         if (x0 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Insert(/* … */);
         UI.CylinderListView.SetListViewItem(/* … */);
-        // fcmp s1, #0.0
+        // fcmp s8, s0
         if (ArmCondition.GT) goto B15;
 
     B20:
@@ -384,10 +379,10 @@ class CylinderListView
 
     private float get_ItemSize()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

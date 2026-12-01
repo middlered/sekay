@@ -10,17 +10,17 @@ class PhotoRenderStudio
 
     private UniTask CaptureAsync()
     {
-        // Async MoveNext: 1272 bytes, 72 blocks, 31 conditional branches.
+        // Async MoveNext: 1224 bytes, 69 blocks, 28 conditional branches.
         // Async call: UnityEngine.Camera.Render x1
         // Async call: UnityEngine.Camera.set_targetTexture x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.RenderTexture..ctor x1
-        // Generated implementations: 2, 1284 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -42,22 +42,22 @@ class PhotoRenderStudio
 
     public UniTask<RenderTexture> ExecuteAsync(UIPartsPhotoThumbnail.ViewData viewData)
     {
-        // Async MoveNext: 2844 bytes, 169 blocks, 72 conditional branches.
+        // Async MoveNext: 2740 bytes, 161 blocks, 64 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2952 bytes total.
+        // Generated implementations: 3, 2848 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -69,25 +69,25 @@ class PhotoRenderStudio
 
     private void OnDestroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
     private UniTask SetupPhoto(UIPartsPhotoThumbnail.ViewData viewData)
     {
-        // Async MoveNext: 1112 bytes, 66 blocks, 28 conditional branches.
+        // Async MoveNext: 1068 bytes, 63 blocks, 25 conditional branches.
         // Async call: CP.GameObjectUtility.DestroyInTransform x1
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Sekai.UIPartsPhotoThumbnail.SetupAsync x1
         // Async call: UnityEngine.Resources.Load<object> x1
-        // Generated implementations: 2, 1124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -110,14 +110,14 @@ class PhotoRenderStudio
 
     private UniTask WaitForRendering()
     {
-        // Async MoveNext: 1036 bytes, 59 blocks, 28 conditional branches.
+        // Async MoveNext: 988 bytes, 56 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 2, 1048 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1000 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -132,7 +132,7 @@ class PhotoRenderStudio
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B10;
         goto B9;
 
     B4:
@@ -148,12 +148,12 @@ class PhotoRenderStudio
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
 
-    B6:
+    B10:
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B8:
+    B12:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnresolvedCall();
 

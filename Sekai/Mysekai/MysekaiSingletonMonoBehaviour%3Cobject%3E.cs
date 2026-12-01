@@ -17,8 +17,8 @@ class MysekaiSingletonMonoBehaviour<object>
     B2:
         if (x19 == 0) goto B11;
         CP.SingletonMonoBehaviour<object>.OnInitialize(/* … */);
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B5:
         if (w8 == 0) goto B10;
@@ -29,9 +29,9 @@ class MysekaiSingletonMonoBehaviour<object>
     B7:
         TailCall(Unresolved);
 
-    B8:
+    B13:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B9:
         UnresolvedCall();

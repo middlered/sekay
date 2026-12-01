@@ -20,7 +20,7 @@ class CharacterArchiveMysekaiCellCharacterIconView
     B3:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 != 0) goto B10;
-        goto B22;
+        goto B21;
 
     B5:
         UnresolvedCall();
@@ -43,7 +43,7 @@ class CharacterArchiveMysekaiCellCharacterIconView
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 == 0) goto B22;
+        if (x19 == 0) goto B21;
 
     B10:
         if (w8 == 0) goto B13;
@@ -61,15 +61,15 @@ class CharacterArchiveMysekaiCellCharacterIconView
     B14:
 
     B15:
-        if (x8 == 0) goto B22;
+        if (x8 == 0) goto B21;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B21;
+        if (ArmCondition.HS) goto B22;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B21;
-        if (x21 == 0) goto B22;
+        if (ArmCondition.HS) goto B22;
+        if (x21 == 0) goto B21;
         Mysekai.CharacterBandIcon.Setup(/* … */);
         Mysekai.CharacterBandIcon.Show(/* … */);
-        // cmp w23, w22
+        // cmp w24, w22
         if (ArmCondition.NE) goto B15;
 
     B20:
@@ -86,10 +86,10 @@ class CharacterArchiveMysekaiCellCharacterIconView
     {
         // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B41;
 
-    B2:
-        if (x22 != 0) goto B9;
+    B40:
+        if (x1 != 0) goto B43;
         goto B6;
 
     B4:
@@ -98,27 +98,27 @@ class CharacterArchiveMysekaiCellCharacterIconView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B40;
 
-    B5:
+    B41:
         UnresolvedCall();
-        if (x22 != 0) goto B9;
+        if (x1 != 0) goto B43;
 
     B6:
-        if (w9 != 0) goto B8;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B8:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B9:
+    B43:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B32;
-        if (x22 == 0) goto B33;
+        if (w8 == 0) goto B50;
+        if (x1 == 0) goto B33;
 
-    B11:
+    B45:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B36;
 
@@ -146,27 +146,27 @@ class CharacterArchiveMysekaiCellCharacterIconView
         Mysekai.CharacterBandIcon.Setup(/* … */);
         Mysekai.CharacterBandIcon.Show(/* … */);
         // cmp w8, #6
-        // cmp w22, #1
+        // cmp w23, #1
         if (ArmCondition.LT) goto B31;
 
     B26:
         if (x9 == 0) goto B39;
         // cmp w8, w10
         if (ArmCondition.HS) goto B38;
-        // cmp w23, w10
+        // cmp w24, w10
         if (ArmCondition.HS) goto B38;
         if (x21 == 0) goto B39;
         Mysekai.CharacterBandIcon.Setup(/* … */);
         Mysekai.CharacterBandIcon.Show(/* … */);
-        // cmp w8, w22
+        // cmp w8, w23
         if (ArmCondition.NE) goto B26;
 
     B31:
         return;
 
-    B32:
+    B50:
         UnresolvedCall();
-        if (x22 != 0) goto B11;
+        if (x1 != 0) goto B45;
 
     B33:
         if (w9 != 0) goto B35;
@@ -192,11 +192,11 @@ class CharacterArchiveMysekaiCellCharacterIconView
 
     private int GetBottomLineCharacterIconCount(Character2DModel[] character2Ds)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         // cmp w8, #6
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

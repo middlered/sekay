@@ -30,19 +30,19 @@ class TeamInfoView
 
     public float get_Alpha()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_Alpha(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

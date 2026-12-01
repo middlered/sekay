@@ -5,12 +5,12 @@ class MasterHonor
 {
     static MasterHonor()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         TailCall(Unresolved);
@@ -23,30 +23,27 @@ class MasterHonor
 
     public int GetBonus(int level)
     {
-        if (x9 == 0) goto B12;
-        if (x8 == 0) goto B12;
+        if (x9 == 0) goto B16;
+        if (x8 == 0) goto B16;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B12;
+        if (ArmCondition.LT) goto B16;
 
     B4:
         if (x12 == 0) goto B14;
         // cmp w12, #1
-        if (ArmCondition.GE) goto B8;
+        if (ArmCondition.GE) goto B9;
         if (ArmCondition.NE) goto B4;
-        goto B12;
 
-    B8:
+    B16:
+        return Result();
+
+    B17:
+        if (ArmCondition.EQ) goto B16;
 
     B9:
         if (x10 == 0) goto B14;
         // cmp w11, w1
-        if (ArmCondition.EQ) goto B13;
-        if (ArmCondition.NE) goto B9;
-
-    B12:
-        return Result();
-
-    B13:
+        if (ArmCondition.NE) goto B17;
         return Result();
 
     B14:
@@ -55,7 +52,7 @@ class MasterHonor
 
     public string GetLevelDescription(int level)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -84,10 +81,10 @@ class MasterHonor
     public bool IsLiveMasterHonor()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B12;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B11:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -104,11 +101,11 @@ class MasterHonor
     B7:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B11;
 
-    B8:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -121,11 +118,11 @@ class MasterHonor
 
     public void OnAfterDeserialize()
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B5;
         System.String.Intern(/* … */);
         TailCall(Unresolved);
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 
@@ -136,14 +133,14 @@ class MasterHonor
 
     public bool get_ExistsBonus()
     {
-        if (x9 == 0) goto B7;
         if (x8 == 0) goto B7;
+        if (x9 == 0) goto B7;
         if (ArmCondition.LT) goto B7;
 
     B4:
         if (x10 == 0) goto B8;
         // cmp w10, #0
-        // ccmp w8, #0, #4, le
+        // ccmp w9, #0, #4, le
         if (ArmCondition.NE) goto B4;
         return Result();
 

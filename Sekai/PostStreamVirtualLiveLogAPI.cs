@@ -79,38 +79,38 @@ class PostStreamVirtualLiveLogAPI
 
     public void SetupEnter(int virtualLiveId, int virtualLiveScheduleId, string roomId, int ticketId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         System.Guid.NewGuid(/* … */);
         System.Guid.ToString(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B4:
-        if (x25 == 0) goto B7;
+    B11:
+        if (x0 == 0) goto B3;
         UserDataManager.AddTemporaryCache(/* … */);
         UnresolvedCall();
         CallConstructor<UserStreamVirtualLiveLogRequest>(/* … */);
-        if (x25 == 0) goto B7;
+        if (x25 == 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return;
 
-    B7:
+    B3:
         UnresolvedCall();
     }
 
     public void SetupLeave(int virtualLiveId, int virtualLiveScheduleId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -118,13 +118,13 @@ class PostStreamVirtualLiveLogAPI
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B4:
-        if (x22 == 0) goto B7;
+    B10:
+        if (x0 == 0) goto B7;
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<UserStreamVirtualLiveLogRequest>(/* … */);

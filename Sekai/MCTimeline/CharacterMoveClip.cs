@@ -5,11 +5,11 @@ class CharacterMoveClip
 {
     public CharacterMoveClip()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        TailCall(UnityEngine.Playables.PlayableAsset..ctor);
+    B5:
+        TailCall(Sekai.MCTimeline.MCTimelineCharacterBaseClip..ctor);
     }
 
     public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)
@@ -125,18 +125,18 @@ class CharacterMoveClip
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B46;
-        if (w8 == 0) goto B51;
+        if (w8 == 0) goto B59;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B24:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B29;
         goto B30;
 
-    B28:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B29:
@@ -159,13 +159,13 @@ class CharacterMoveClip
         if (x0 == 0) goto B44;
         // cmp w8, w9
         if (ArmCondition.NE) goto B24;
-        goto B39;
+        goto B58;
 
     B38:
 
-    B39:
+    B58:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        goto B52;
+        return Result();
 
     B40:
         UnresolvedCall();
@@ -199,9 +199,7 @@ class CharacterMoveClip
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 != 0) goto B53;
 
-    B51:
-
-    B52:
+    B59:
         return Result();
 
     B53:
@@ -224,7 +222,7 @@ class CharacterMoveClip
 
     public string GetMoveKey()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -236,16 +234,18 @@ class CharacterMoveClip
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B20;
         // cmp w8, #3
-        if (w9 == 0) goto B7;
-        if (ArmCondition.EQ) goto B12;
-        // cmp w8, #2
         if (ArmCondition.EQ) goto B13;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B12;
         if (w8 != 0) goto B14;
         return Result();
 
-    B7:
+    B20:
+        // cmp w8, #3
         if (ArmCondition.HS) goto B9;
         return Result();
 
@@ -305,13 +305,13 @@ class CharacterMoveClip
 
     B2:
         MCTimeline.CharacterMoveClip.GetCharacterTrack<object>(/* … */);
-        if (x0 == 0) goto B52;
+        if (x0 == 0) goto B57;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w0, #1
         if (ArmCondition.LT) goto B29;
-        if (x20 == 0) goto B52;
+        if (x20 == 0) goto B57;
         goto B8;
 
     B6:
@@ -325,7 +325,7 @@ class CharacterMoveClip
 
     B8:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B52;
+        if (x8 == 0) goto B57;
         if (w8 == 0) goto B12;
         if (x26 != 0) goto B13;
         goto B6;
@@ -346,7 +346,7 @@ class CharacterMoveClip
         UnresolvedCall();
         if (w21 == 0) goto B21;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B52;
+        if (x8 == 0) goto B57;
         if (x8 == 0) goto B29;
         // cmp w12, w11
         if (ArmCondition.LO) goto B29;
@@ -356,18 +356,18 @@ class CharacterMoveClip
 
     B21:
         MCTimeline.CharacterMoveClip.GetCharacterTrack<object>(/* … */);
-        if (x0 == 0) goto B52;
+        if (x0 == 0) goto B57;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w0, #1
         if (ArmCondition.LT) goto B29;
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B52;
-        if (x20 == 0) goto B52;
+        if (x8 == 0) goto B57;
+        if (x20 == 0) goto B57;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B52;
+        if (ArmCondition.LO) goto B57;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B52;
+        if (ArmCondition.NE) goto B57;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B45;
         goto B47;
@@ -380,42 +380,28 @@ class CharacterMoveClip
         if ((w0 & (1UL << 0)) == 0) goto B49;
 
     B31:
-        if (x20 == 0) goto B52;
+        if (x20 == 0) goto B57;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B36;
-        if (x19 == 0) goto B52;
+        if (x19 == 0) goto B57;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if (w0 != 0) goto B50;
+        if (w0 != 0) goto B55;
         goto B38;
 
     B36:
-        if (x0 == 0) goto B52;
+        if (x0 == 0) goto B57;
         VirtualLive.VirtualLivePerformerBundleBuildData.GetPosition(/* … */);
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if (w0 != 0) goto B50;
+        if (w0 != 0) goto B55;
 
     B38:
-        if (x0 == 0) goto B52;
+        if (x0 == 0) goto B57;
         VirtualLive.VirtualLivePerformerBundleBuildData.GetPosition(/* … */);
-        if (w8 != 0) goto B41;
-
-    B40:
-        UnresolvedCall();
-
-    B41:
-        if (w8 != 0) goto B43;
-        UnresolvedCall();
-
-    B43:
-        // cmp w8, #2
-        // cmp w8, #0
-        if (x0 == 0) goto B52;
-        // cmp w8, #0
-        UnityEngine.Timeline.TimelineClip.set_duration(/* … */);
-        return;
+        if ((w8 & (1UL << 0)) == 0) goto B40;
+        goto B56;
 
     B45:
-        if (x0 == 0) goto B52;
+        if (x0 == 0) goto B57;
         VirtualLive.VirtualLivePerformerBundleBuildData.GetPosition(/* … */);
 
     B47:
@@ -430,11 +416,25 @@ class CharacterMoveClip
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B38;
 
-    B50:
-        if (w8 != 0) goto B41;
-        goto B40;
+    B55:
+        if ((w8 & (1UL << 0)) != 0) goto B56;
 
-    B52:
+    B40:
+        UnresolvedCall();
+
+    B56:
+        if (w8 != 0) goto B43;
+        UnresolvedCall();
+
+    B43:
+        // cmp w8, #2
+        // cmp w8, #0
+        if (x0 == 0) goto B57;
+        // cmp w8, #0
+        UnityEngine.Timeline.TimelineClip.set_duration(/* … */);
+        return;
+
+    B57:
         UnresolvedCall();
     }
 

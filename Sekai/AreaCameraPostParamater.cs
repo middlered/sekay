@@ -16,24 +16,27 @@ class AreaCameraPostParamater
     public void UpdateParam()
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B20;
 
-    B2:
-        if (w9 != 0) goto B7;
+    B18:
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B7;
 
-    B3:
-        if (w8 != 0) goto B13;
+    B19:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B13;
 
     B4:
         return;
 
     B5:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B18;
 
-    B6:
+    B20:
         UnresolvedCall();
-        if (w9 == 0) goto B3;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B19;
 
     B7:
         if (w9 == 0) goto B10;
@@ -46,7 +49,8 @@ class AreaCameraPostParamater
 
     B11:
         if (x8 == 0) goto B17;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
 
     B13:
         if (w8 != 0) goto B15;

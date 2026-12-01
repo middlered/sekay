@@ -5,12 +5,12 @@ class SekaiManaTrack
 {
     static SekaiManaTrack()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -69,12 +69,12 @@ class SekaiManaTrack
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
-        goto B110;
+        goto B155;
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B110;
+        if (w0 != 0) goto B155;
 
     B9:
         if (w8 != 0) goto B11;
@@ -88,7 +88,7 @@ class SekaiManaTrack
         if (x0 == 0) goto B137;
         UnresolvedCall();
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (x0 == 0) goto B110;
+        if (x0 == 0) goto B155;
         if (x9 == 0) goto B18;
 
     B16:
@@ -206,21 +206,21 @@ class SekaiManaTrack
         if (ArmCondition.HS) goto B68;
 
     B65:
-        if (w8 == 0) goto B69;
+        if (w8 == 0) goto B154;
 
-    B66:
+    B153:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B77;
+        if ((w0 & (1UL << 0)) != 0) goto B76;
         goto B70;
 
     B68:
         // cmp x9, x8
-        if (w8 != 0) goto B66;
+        if (w8 != 0) goto B153;
 
-    B69:
+    B154:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B77;
+        if ((w0 & (1UL << 0)) != 0) goto B76;
 
     B70:
         if (x22 == 0) goto B137;
@@ -307,11 +307,11 @@ class SekaiManaTrack
     B109:
         UnresolvedCall();
 
-    B110:
-        if (w8 != 0) goto B112;
+    B155:
+        if (w9 != 0) goto B157;
         UnresolvedCall();
 
-    B112:
+    B157:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
 
     B113:
@@ -476,12 +476,12 @@ class SekaiManaTrack
     B10:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B84;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B84:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -490,12 +490,12 @@ class SekaiManaTrack
     B16:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B85;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B85:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -507,12 +507,12 @@ class SekaiManaTrack
         if (x20 == 0) goto B59;
         System.Guid.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B86;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B86:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -535,12 +535,12 @@ class SekaiManaTrack
     B33:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B51;
-        if ((w9 & (1UL << 0)) != 0) goto B37;
+        if ((w9 & (1UL << 0)) != 0) goto B87;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B38;
         goto B39;
 
-    B37:
+    B87:
         if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B38:
@@ -681,22 +681,24 @@ class SekaiManaTrack
         UnresolvedCall();
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B51;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B66;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B68;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B66:
         UnresolvedCall();
-        goto B9;
+        CallIndirect(x9);
+        if (x0 != 0) goto B10;
+        goto B46;
 
-    B8:
-
-    B9:
-        CallIndirect(x8);
+    B68:
+        CallIndirect(x9);
         if (x0 == 0) goto B46;
+
+    B10:
         goto B12;
 
     B11:
@@ -804,24 +806,24 @@ class SekaiManaTrack
 
     B52:
         UnresolvedCall();
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
 
-    B60:
+    B70:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B64;
+        if (ArmCondition.NE) goto B72;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B37;
         goto B44;
 
-    B64:
+    B72:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -22,11 +22,11 @@ class MysekaiResourceUtility
 
     public static MysekaiPlayerStatusUpdateDialog CreateChainPlayerStatusUpdateDialog(ChainDialogPlayer chainDialogPlayer, MysekaiPlayerStatusUpdateDialog.ViewData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B5;
+    B8:
+        if (x0 == 0) goto B5;
         ChainDialogPlayer.ChainSubWindowDialog<object>(/* … */);
         if (x0 == 0) goto B5;
         Mysekai.MysekaiPlayerStatusUpdateDialog.Setup(/* … */);
@@ -116,9 +116,18 @@ class MysekaiResourceUtility
         // cmp w22, #1
         if (ArmCondition.EQ) goto B11;
         // cmp w22, #2
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B5;
         // cmp w22, #3
         if (ArmCondition.NE) goto B10;
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        AssetBundleNames.GetMysekaiPlayerStatusThumbnail(/* … */);
+        if (w8 != 0) goto B9;
+        goto B8;
+
+    B5:
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -141,15 +150,6 @@ class MysekaiResourceUtility
         UnresolvedCall();
 
     B13:
-        AssetBundleNames.GetMysekaiPlayerStatusThumbnail(/* … */);
-        if (w8 != 0) goto B9;
-        goto B8;
-
-    B15:
-        if (w8 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
         AssetBundleNames.GetMysekaiPlayerStatusThumbnail(/* … */);
         if (w8 != 0) goto B9;
         goto B8;
@@ -208,7 +208,7 @@ class MysekaiResourceUtility
 
     public static string GetPlayerStatusWord(MysekaiNormalMissionRewardType playerStatusType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -216,10 +216,24 @@ class MysekaiResourceUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+    B17:
+        // cmp w19, #2
+        if (ArmCondition.GT) goto B23;
+        // cmp w19, #1
+        if (ArmCondition.EQ) goto B8;
+        // cmp w19, #2
+        if (ArmCondition.NE) goto B7;
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        TailCall(Sekai.WordingManager.Get);
+
+    B23:
+        // cmp w19, #4
+        if (ArmCondition.EQ) goto B11;
+        // cmp w19, #3
+        if (ArmCondition.NE) goto B7;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -228,35 +242,34 @@ class MysekaiResourceUtility
 
     B7:
         return Result();
+
+    B8:
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
     B10:
         TailCall(Sekai.WordingManager.Get);
+
+    B11:
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
     B13:
         TailCall(Sekai.WordingManager.Get);
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        TailCall(Sekai.WordingManager.Get);
     }
 
     public static void Initialize()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         TailCall(Unresolved);
     }
 
     public static void NoticeCollectItem(string resourceType, int resourceId, int quantity)
     {
-        // Generated implementations: 2, 176 bytes total.
+        // Generated implementations: 2, 160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -312,8 +325,16 @@ class MysekaiResourceUtility
     B13:
         Mysekai.MysekaiResourceUtility.PlayDropItemSound(/* … */);
         // cmp w8, #3
-        if (w8 != 0) goto B93;
-        goto B92;
+        if (w8 != 0) goto B142;
+
+    B141:
+        UnresolvedCall();
+
+    B142:
+        Mysekai.MysekaiUtility.NoticeCollectItem(/* … */);
+
+    B94:
+        return;
 
     B15:
         System.String.op_Equality(/* … */);
@@ -367,8 +388,8 @@ class MysekaiResourceUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B140;
         SoundManager.PlaySEOneShot(/* … */);
-        if (w8 != 0) goto B93;
-        goto B92;
+        if (w8 != 0) goto B142;
+        goto B141;
 
     B39:
         System.String.op_Equality(/* … */);
@@ -379,7 +400,7 @@ class MysekaiResourceUtility
         if (x0 == 0) goto B94;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B104;
-        if (w8 != 0) goto B111;
+        if (w8 != 0) goto B165;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B140;
         MasterDataManager.GetMasterMusicAll(/* … */);
@@ -390,7 +411,7 @@ class MysekaiResourceUtility
 
     B49:
         AssetBundleNames.GetMusicJacketThumbnailName(/* … */);
-        if (x8 != 0) goto B111;
+        if (x8 != 0) goto B165;
         goto B140;
 
     B51:
@@ -400,12 +421,12 @@ class MysekaiResourceUtility
         if (x0 == 0) goto B94;
 
     B53:
-        if (w8 != 0) goto B55;
+        if (w8 != 0) goto B143;
         UnresolvedCall();
 
-    B55:
+    B143:
         AssetBundleNames.GetMysekaiCategoryIconName(/* … */);
-        if (w8 != 0) goto B57;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
 
     B57:
@@ -417,36 +438,34 @@ class MysekaiResourceUtility
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B140;
         ScreenManager.CreateChainDialogPlayer(/* … */);
-        if (w8 != 0) goto B63;
+        if ((w8 & (1UL << 0)) != 0) goto B145;
         UnresolvedCall();
 
-    B63:
+    B145:
         UnresolvedCall();
 
     B64:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B140;
         UserDataManager.HasMysekaiBlueprint(/* … */);
-        if (w0 == 0) goto B71;
+        if (w0 == 0) goto B147;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B140;
         MasterDataManager.GetMysekaiItem(/* … */);
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         if (x20 == 0) goto B140;
-        if (x22 == 0) goto B140;
-        UnresolvedCall();
-        if (w8 != 0) goto B74;
-        goto B73;
+        if (x23 == 0) goto B140;
+        goto B149;
 
-    B71:
+    B147:
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x22 == 0) goto B140;
-        UnresolvedCall();
-        if (w8 != 0) goto B74;
+        if (x23 == 0) goto B140;
 
-    B73:
+    B149:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
 
     B74:
@@ -455,30 +474,19 @@ class MysekaiResourceUtility
         if (x0 == 0) goto B140;
         Mysekai.MysekaiGetResourceSubWindowDialog.Setup(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        if (w8 != 0) goto B78;
+        if ((w8 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
 
     B78:
         if (x19 == 0) goto B140;
-        // cmp w8, #2
+        // cmp w9, #2
         if (ArmCondition.EQ) goto B94;
-        if (w8 != 0) goto B82;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B156;
+        if (w8 == 0) goto B157;
 
     B82:
-        if (x20 != 0) goto B87;
-        if (w9 != 0) goto B85;
-        UnresolvedCall();
-
-    B85:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-
-    B86:
-        UnresolvedCall();
-
-    B87:
-        TailCall(Sekai.ChainDialogPlayer.Play);
+        if (x20 != 0) goto B177;
+        goto B158;
 
     B88:
         if (w8 != 0) goto B90;
@@ -491,16 +499,8 @@ class MysekaiResourceUtility
 
     B91:
         SoundManager.PlaySEOneShot(/* … */);
-        if (w8 != 0) goto B93;
-
-    B92:
-        UnresolvedCall();
-
-    B93:
-        Mysekai.MysekaiUtility.NoticeCollectItem(/* … */);
-
-    B94:
-        return;
+        if (w8 != 0) goto B142;
+        goto B141;
 
     B95:
         System.String.op_Equality(/* … */);
@@ -520,9 +520,28 @@ class MysekaiResourceUtility
         if (x0 != 0) goto B91;
         goto B140;
 
+    B156:
+        UnresolvedCall();
+        if (w8 != 0) goto B82;
+
+    B157:
+        UnresolvedCall();
+        if (x20 != 0) goto B177;
+
+    B158:
+        if (w9 != 0) goto B160;
+        UnresolvedCall();
+
+    B160:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        if (x19 != 0) goto B87;
+        goto B140;
+
     B102:
-        if (w8 != 0) goto B93;
-        goto B92;
+        if (w8 != 0) goto B142;
+        goto B141;
 
     B104:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -532,18 +551,18 @@ class MysekaiResourceUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B140;
         MasterDataManager.GetMasterMusicSoundTrackCategory(/* … */);
-        if (x0 == 0) goto B111;
-        if (w8 != 0) goto B110;
+        if (x0 == 0) goto B165;
+        if (w9 != 0) goto B164;
         UnresolvedCall();
 
-    B110:
+    B164:
         AssetBundleNames.GetMysekaiMusicRecordSoundtrackJacketName(/* … */);
 
-    B111:
-        if (w8 != 0) goto B113;
+    B165:
+        if ((w8 & (1UL << 0)) != 0) goto B166;
         UnresolvedCall();
 
-    B113:
+    B166:
         if (x8 != 0) goto B118;
         if (w8 != 0) goto B116;
         UnresolvedCall();
@@ -558,24 +577,24 @@ class MysekaiResourceUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B140;
         UserDataManager.HasMysekaiMusicRecord(/* … */);
-        if (w0 == 0) goto B124;
+        if (w0 == 0) goto B169;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B140;
         MasterDataManager.GetMysekaiItem(/* … */);
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         if (x20 == 0) goto B140;
-        if (x22 == 0) goto B140;
-        goto B126;
+        if (x23 == 0) goto B140;
+        goto B171;
 
-    B124:
+    B169:
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x22 == 0) goto B140;
+        if (x23 == 0) goto B140;
 
-    B126:
+    B171:
         UnresolvedCall();
-        if (w8 != 0) goto B128;
+        if ((w8 & (1UL << 0)) != 0) goto B128;
         UnresolvedCall();
 
     B128:
@@ -584,25 +603,42 @@ class MysekaiResourceUtility
         if (x0 == 0) goto B140;
         Mysekai.MysekaiGetResourceSubWindowDialog.Setup(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        if (w8 != 0) goto B132;
+        if ((w8 & (1UL << 0)) != 0) goto B132;
         UnresolvedCall();
 
     B132:
         if (x19 == 0) goto B140;
-        // cmp w8, #2
+        // cmp w9, #2
         if (ArmCondition.EQ) goto B94;
-        if (w8 != 0) goto B136;
+        if ((w8 & (1UL << 0)) == 0) goto B178;
+        if (w8 == 0) goto B179;
+
+    B176:
+        if (x20 == 0) goto B137;
+
+    B177:
+        if (x19 == 0) goto B140;
+
+    B87:
+        TailCall(Sekai.ChainDialogPlayer.Play);
+
+    B178:
+        UnresolvedCall();
+        if (w8 != 0) goto B176;
+
+    B179:
+        UnresolvedCall();
+        if (x20 != 0) goto B177;
+
+    B137:
+        if (w9 != 0) goto B180;
         UnresolvedCall();
 
-    B136:
-        if (x20 != 0) goto B87;
-        if (w9 != 0) goto B139;
-        UnresolvedCall();
-
-    B139:
+    B180:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        goto B86;
+        UnresolvedCall();
+        if (x19 != 0) goto B87;
 
     B140:
         UnresolvedCall();
@@ -688,10 +724,10 @@ class MysekaiResourceUtility
 
     private static void set__chainDialogPlayer(ChainDialogPlayer value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 

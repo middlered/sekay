@@ -44,8 +44,8 @@ class MysekaiBGMSelectListCellCommonData
 
     public bool get_ShowsInSetting()
     {
-        if (w8 == 0) goto B2;
-        // cmp w8, #0
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         return Result();
 
     B2:

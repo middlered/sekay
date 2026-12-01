@@ -5,7 +5,7 @@ class MaterialExchangeUtility
 {
     public static List<MasterMaterialExchangeSummary> GetAlivableExchangeSummries()
     {
-        // Generated implementations: 1, 384 bytes total.
+        // Generated implementations: 1, 396 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -55,19 +55,19 @@ class MaterialExchangeUtility
 
     public static DateTime GetEndAtTime(MasterMaterialExchangeSummary summary)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         MaterialExchangeUtility.GetEndAtTimeStamp(/* … */);
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B9;
 
-    B2:
+    B7:
         TailCall(Sekai.TimeUtility.TimestampToDateTime);
 
-    B3:
+    B8:
         UnresolvedCall();
         MaterialExchangeUtility.GetEndAtTimeStamp(/* … */);
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B7;
 
-    B4:
+    B9:
         UnresolvedCall();
         TailCall(Sekai.TimeUtility.TimestampToDateTime);
     }
@@ -81,37 +81,40 @@ class MaterialExchangeUtility
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B16;
+        if (x19 == 0) goto B12;
         _ = MasterMaterialExchangeSummary.ExchangeType;
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B22;
         _ = MasterMaterialExchangeSummary.ExchangeType;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B14;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B21;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B16;
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B12;
         _ = UserTutorial.TutorialStatus;
-        // cmp w8, #0xb
-        if (ArmCondition.NE) goto B14;
+        // cmp w0, #0xb
+        if (ArmCondition.NE) goto B21;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B16;
-        if (x8 == 0) goto B16;
+        if (x0 == 0) goto B12;
+        if (x8 == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B12;
         MasterDataManager.GetMasterConfigToInt(/* … */);
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
+        if (w9 == 0) goto B23;
         TimeUtility.HourToTimestamp(/* … */);
-
-    B14:
         return Result();
 
-    B15:
+    B21:
         return Result();
 
-    B16:
+    B22:
+        return Result();
+
+    B23:
+        UnresolvedCall();
+        TimeUtility.HourToTimestamp(/* … */);
+        return Result();
+
+    B12:
         UnresolvedCall();
     }
 
@@ -185,7 +188,7 @@ class MaterialExchangeUtility
 
     public static UserMaterial GetHasUserMaterialFrom(MasterMaterialExchangeSummary summary, bool checkTime = true)
     {
-        // Generated implementations: 1, 336 bytes total.
+        // Generated implementations: 1, 340 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -211,19 +214,19 @@ class MaterialExchangeUtility
 
     public static DateTime GetStartAtTime(MasterMaterialExchangeSummary summary)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         MaterialExchangeUtility.GetStartAtTimeStamp(/* … */);
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B9;
 
-    B2:
+    B7:
         TailCall(Sekai.TimeUtility.TimestampToDateTime);
 
-    B3:
+    B8:
         UnresolvedCall();
         MaterialExchangeUtility.GetStartAtTimeStamp(/* … */);
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B7;
 
-    B4:
+    B9:
         UnresolvedCall();
         TailCall(Sekai.TimeUtility.TimestampToDateTime);
     }
@@ -236,7 +239,7 @@ class MaterialExchangeUtility
     B2:
         if (x19 == 0) goto B13;
         _ = MasterMaterialExchangeSummary.ExchangeType;
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B10;
         _ = MasterMaterialExchangeSummary.ExchangeType;
         // cmp w0, #1
         if (ArmCondition.NE) goto B11;
@@ -248,13 +251,12 @@ class MaterialExchangeUtility
         if (ArmCondition.NE) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;
-        if (x8 == 0) goto B13;
+        if (x19 == 0) goto B13;
+
+    B10:
         return Result();
 
     B11:
-        return Result();
-
-    B12:
         return Result();
 
     B13:
@@ -347,7 +349,7 @@ class MaterialExchangeUtility
         _ = System.DateTime.Ticks;
         if (x21 == 0) goto B20;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        goto B19;
+        goto B23;
 
     B15:
         if (w9 != 0) goto B17;
@@ -358,7 +360,7 @@ class MaterialExchangeUtility
         if (x21 == 0) goto B20;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
-    B19:
+    B23:
         ApplicationLocalSettings.SaveToStorage(/* … */);
         return;
 

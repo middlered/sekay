@@ -10,91 +10,90 @@ class PlayerFrameCell
 
     private void AdjustFramePartsXPositionIfNeeded(PlayerFrameModel.PlayerFrameCellType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B31;
+    B34:
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         // cmp w19, #2
         if (ArmCondition.NE) goto B31;
         UnresolvedCall();
-        if (x0 == 0) goto B30;
-        if (x21 == 0) goto B7;
+        if (x0 == 0) goto B32;
+        if (x22 == 0) goto B7;
         UnresolvedCall();
         if (x0 == 0) goto B33;
 
     B7:
-        if (w8 == 0) goto B32;
+        if (w8 == 0) goto B44;
         UnresolvedCall();
-        if (x21 == 0) goto B10;
+        if (x22 == 0) goto B10;
         UnresolvedCall();
         if (x0 == 0) goto B33;
 
     B10:
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.EQ) goto B44;
         UnresolvedCall();
-        if (x21 == 0) goto B13;
+        if (x22 == 0) goto B13;
         UnresolvedCall();
         if (x0 == 0) goto B33;
 
     B13:
         // cmp w8, #2
-        if (ArmCondition.LS) goto B32;
+        if (ArmCondition.LS) goto B44;
         UnresolvedCall();
-        if (x21 == 0) goto B16;
+        if (x22 == 0) goto B16;
         UnresolvedCall();
         if (x0 == 0) goto B33;
 
     B16:
         // tst w8, #0xfffffffc
-        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.EQ) goto B44;
         UnresolvedCall();
-        if (x20 == 0) goto B19;
+        if (x21 == 0) goto B19;
         UnresolvedCall();
         if (x0 == 0) goto B33;
 
     B19:
         // cmp w8, #4
-        if (ArmCondition.LS) goto B32;
+        if (ArmCondition.LS) goto B44;
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.LT) goto B31;
         goto B24;
 
-    B22:
-        _ = UnityEngine.RectTransform.anchoredPosition;
-        UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-
-    B23:
-        // cmp w21, w8
+    B41:
+        // cmp w22, w8
         if (ArmCondition.GE) goto B31;
 
     B24:
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B32;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B28;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B23;
-        goto B29;
+        if (w0 == 0) goto B41;
+        goto B42;
 
     B28:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B41;
 
-    B29:
-        if (x20 != 0) goto B22;
-
-    B30:
-        UnresolvedCall();
+    B42:
+        if (x21 == 0) goto B32;
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        UnityEngine.RectTransform.set_anchoredPosition(/* … */);
+        goto B41;
 
     B31:
         return;
 
     B32:
+        UnresolvedCall();
+
+    B44:
         UnresolvedCall();
 
     B33:

@@ -31,15 +31,15 @@ class PlayerEmoticonClip
 
     public string get_PlayerEmoticonName()
     {
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B6;
         // cmp w9, w10
-        if (ArmCondition.HS) goto B4;
+        if (ArmCondition.HS) goto B7;
         return Result();
 
-    B3:
+    B6:
         return Result();
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 

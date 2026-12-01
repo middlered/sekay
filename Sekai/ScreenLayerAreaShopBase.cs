@@ -12,11 +12,11 @@ class ScreenLayerAreaShopBase
     {
         if (x0 == 0) goto B5;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B3:
-        if (x19 == 0) goto B5;
+    B8:
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_position);
 
     B5:
@@ -79,11 +79,11 @@ class ScreenLayerAreaShopBase
     B2:
         if (x0 == 0) goto B10;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B5:
-        if (x19 == 0) goto B10;
+    B13:
+        if (x0 == 0) goto B10;
         UnityEngine.Transform.set_localScale(/* … */);
         if (w8 != 0) goto B8;
         UnresolvedCall();
@@ -114,10 +114,10 @@ class ScreenLayerAreaShopBase
         DG.Tweening.TweenSettingsExtensions.OnUpdate<object>(/* … */);
         if (x0 == 0) goto B7;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         TailCall(DG.Tweening.ShortcutExtensions.DOMove);
 
     B7:

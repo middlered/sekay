@@ -15,10 +15,10 @@ class EventRankingRewardCell
 
     public void OnClickButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -54,12 +54,12 @@ class EventRankingRewardCell
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B98;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B98:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -84,12 +84,12 @@ class EventRankingRewardCell
     B17:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B39;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B99;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B99:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -137,8 +137,8 @@ class EventRankingRewardCell
     B39:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B40:
-        if (w9 == 0) goto B45;
+    B100:
+        if ((w9 & (1UL << 0)) == 0) goto B45;
         if (w8 != 0) goto B43;
         UnresolvedCall();
 
@@ -217,57 +217,57 @@ class EventRankingRewardCell
         UnresolvedCall();
 
     B63:
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B87;
-        goto B93;
-        goto B93;
-        goto B87;
-        goto B93;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B104;
+        goto B104;
+        goto B101;
+        goto B104;
 
-    B87:
+    B101:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B91;
+        if (ArmCondition.NE) goto B103;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B40;
-        goto B95;
+        if (x21 == 0) goto B100;
+        goto B96;
 
-    B91:
+    B103:
         UnresolvedCall();
         goto B97;
-        goto B93;
+        goto B104;
 
-    B93:
+    B104:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B96;
+        if (ArmCondition.NE) goto B95;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B15;
 
-    B95:
+    B96:
         UnresolvedCall();
 
-    B96:
+    B95:
         UnresolvedCall();
 
     B97:

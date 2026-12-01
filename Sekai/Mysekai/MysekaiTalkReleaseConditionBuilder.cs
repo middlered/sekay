@@ -667,55 +667,36 @@ class MysekaiTalkReleaseConditionBuilder
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B29;
         if (x8 == 0) goto B16;
         if ((w8 & (1UL << 0)) == 0) goto B17;
 
     B5:
-        if (w8 == 0) goto B18;
+        if (w8 == 0) goto B34;
 
-    B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-
-    B7:
+    B26:
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B8:
-        if (w8 != 0) goto B10;
+    B27:
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B10:
+    B28:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B11:
-        if (w8 != 0) goto B13;
+    B29:
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B13:
+    B30:
         WordingManager.Get(/* … */);
-        if (w8 == 0) goto B20;
-        if (x21 != 0) goto B24;
-        goto B21;
-
-    B16:
+        if (w8 != 0) goto B32;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B5;
 
-    B17:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B18:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
-
-    B20:
-        UnresolvedCall();
-        if (x21 != 0) goto B24;
-
-    B21:
+    B32:
+        if (x21 != 0) goto B33;
         if (w9 != 0) goto B23;
         UnresolvedCall();
 
@@ -724,17 +705,29 @@ class MysekaiTalkReleaseConditionBuilder
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B24:
+    B33:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.String.Join);
+
+    B16:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+
+    B17:
+        UnresolvedCall();
+        if (w8 != 0) goto B26;
+
+    B34:
+        UnresolvedCall();
+        goto B26;
     }
 
     private bool IsAllCharacterVisitCountCondition(MasterMysekaiCharacterTalkCondition[] conditions)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -768,7 +761,7 @@ class MysekaiTalkReleaseConditionBuilder
 
     private bool IsAllPhenomenaCondition(MasterMysekaiCharacterTalkCondition[] conditions)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -802,7 +795,7 @@ class MysekaiTalkReleaseConditionBuilder
 
     private bool IsAllReadEventStoryEpisodeCondition(MasterMysekaiCharacterTalkCondition[] conditions)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -836,7 +829,7 @@ class MysekaiTalkReleaseConditionBuilder
 
     private bool IsAllUseFixtureCondition(MasterMysekaiCharacterTalkCondition[] conditions)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 

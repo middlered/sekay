@@ -21,17 +21,17 @@ class SoloLiveResultScoreGauge
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
 
-    B5:
-        if (w8 != 0) goto B7;
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B7:
+    B13:
         return Result();
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B12;
 
     B9:
         if (x19 == 0) goto B11;
@@ -45,10 +45,10 @@ class SoloLiveResultScoreGauge
 
     public void Clear()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -65,10 +65,10 @@ class SoloLiveResultScoreGauge
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1096 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -100,10 +100,10 @@ class SoloLiveResultScoreGauge
 
     public void Setup(MasterPlayLevelScore scoreInfo)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.Result.SoloLiveResultScoreGauge.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

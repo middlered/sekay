@@ -34,68 +34,68 @@ class BondExpDialog
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B34;
+        if (x21 == 0) goto B48;
         UnresolvedCall();
-        if (x8 == 0) goto B34;
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        if (x22 != 0) goto B10;
-        if (w9 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B10:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B48;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
+        if (x1 != 0) goto B40;
+        if (w9 != 0) goto B39;
+        UnresolvedCall();
+
+    B39:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B40:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B48;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B48;
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.LT) goto B22;
-        if (x22 == 0) goto B29;
+        if (x21 == 0) goto B47;
 
     B15:
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B48;
         LevelUtility.GetNeedsLvUpExp(/* … */);
         UnresolvedCall();
         CallConstructor<UpdateExpResult>(/* … */);
-        // cmp w20, w8
+        // cmp w19, w8
         if (ArmCondition.HS) goto B31;
-        if (x8 == 0) goto B34;
-        if (x24 == 0) goto B34;
+        if (x8 == 0) goto B48;
+        if (x24 == 0) goto B48;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B28;
-        // cmp w20, w8
+        // cmp w19, w8
         if (ArmCondition.HS) goto B31;
         UnresolvedCall();
-        // cmp w20, w8
+        // cmp w19, w8
         if (ArmCondition.LT) goto B15;
 
     B22:
-        if (x8 == 0) goto B34;
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B48;
+        if (x8 == 0) goto B48;
         if (w9 == 0) goto B31;
-        if (x8 == 0) goto B34;
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B48;
+        if (x8 == 0) goto B48;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -106,8 +106,13 @@ class BondExpDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B29:
-        if (x8 == 0) goto B34;
+    B47:
+        if (x8 != 0) goto B30;
+
+    B48:
+        UnresolvedCall();
+
+    B30:
         LevelUtility.GetNeedsLvUpExp(/* … */);
         UnresolvedCall();
         CallConstructor<UpdateExpResult>(/* … */);
@@ -117,13 +122,8 @@ class BondExpDialog
         UnresolvedCall();
 
     B32:
-        if (x8 == 0) goto B34;
-        if (x19 != 0) goto B35;
-
-    B34:
-        UnresolvedCall();
-
-    B35:
+        if (x8 == 0) goto B48;
+        if (x19 == 0) goto B48;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -151,10 +151,10 @@ class BondExpDialog
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B11;
-        // cmp w27, w8
+        // cmp w28, w8
         if (ArmCondition.HS) goto B12;
         UnresolvedCall();
-        // cmp w27, w8
+        // cmp w28, w8
         if (ArmCondition.LT) goto B6;
 
     B10:

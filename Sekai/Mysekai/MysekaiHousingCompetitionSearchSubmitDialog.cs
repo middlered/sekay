@@ -35,11 +35,11 @@ class MysekaiHousingCompetitionSearchSubmitDialog
 
     protected override void OnClickOK()
     {
-        if (x8 == 0) goto B3;
-        if (x8 == 0) goto B3;
-        CallIndirect(x9);
+        if (x8 == 0) goto B6;
+        if (x9 == 0) goto B6;
+        CallIndirect(x10);
 
-    B3:
+    B6:
         TailCall(Sekai.Common2ButtonDialog.OnClickOK);
     }
 
@@ -106,24 +106,24 @@ class MysekaiHousingCompetitionSearchSubmitDialog
 
     private void RefreshSubmitIdInputField()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(TMPro.TMP_InputField.SetTextWithoutNotify);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void Setup(MysekaiHousingCompetitionSearchSubmitDialog.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B5;
+        if (x22 == 0) goto B5;
         UnresolvedCall();
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.GetSearchIdLength(/* … */);
         if (x20 == 0) goto B5;

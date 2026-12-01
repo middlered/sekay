@@ -5,11 +5,11 @@ class MusicItemUvScrollClip
 {
     public MusicItemUvScrollClip()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
-        if (w9 != 0) goto B4;
+    B6:
+        if ((w9 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:

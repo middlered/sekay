@@ -36,8 +36,10 @@ class CostumeSelectCell
 
     B6:
         if (x8 == 0) goto B24;
-        if (w9 == 0) goto B18;
-        if (w8 == 0) goto B18;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
@@ -74,7 +76,8 @@ class CostumeSelectCell
     private void SetActiveInfoView()
     {
         if (x8 == 0) goto B6;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B6;
         TailCall(Sekai.UI.UIPartsIconInfoView.Show);
 
@@ -89,41 +92,39 @@ class CostumeSelectCell
     private void SetActiveView()
     {
         if (x8 == 0) goto B27;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B27;
         UI.UIPartsIconInfoView.Show(/* … */);
-        if (x8 != 0) goto B7;
-        goto B27;
+        goto B31;
 
     B5:
         if (x0 == 0) goto B27;
         UI.UIPartsIconInfoView.Hide(/* … */);
-        if (x8 == 0) goto B27;
 
-    B7:
+    B31:
+        if (x8 == 0) goto B27;
         if (x0 == 0) goto B27;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B27;
-        if (w9 == 0) goto B12;
-        // cmp w8, #0
-        if (x0 != 0) goto B13;
-        goto B27;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B34;
+        goto B35;
 
-    B12:
+    B34:
+
+    B35:
         if (x0 == 0) goto B27;
-
-    B13:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B27;
-        if (w9 == 0) goto B17;
-        // cmp w8, #0
-        if (x0 != 0) goto B18;
-        goto B27;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B39;
+        goto B40;
 
-    B17:
+    B39:
+
+    B40:
         if (x0 == 0) goto B27;
-
-    B18:
         UI.CustomImage.SetActive(/* … */);
         if (x8 == 0) goto B27;
         if (x0 == 0) goto B27;
@@ -163,17 +164,21 @@ class CostumeSelectCell
         if (x20 == 0) goto B13;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x8 == 0) goto B13;
-        if (w9 == 0) goto B9;
-        if (w8 == 0) goto B11;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
 
     B9:
         if (x21 == 0) goto B13;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        TailCall(Unresolved);
+        goto B19;
 
-    B11:
-        if (x8 == 0) goto B13;
+    B17:
+        if (x21 == 0) goto B13;
+
+    B19:
         TailCall(Unresolved);
 
     B13:

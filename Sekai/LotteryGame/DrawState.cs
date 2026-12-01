@@ -12,7 +12,7 @@ class DrawState
 
     private IEnumerator FinishProcess()
     {
-        // Generated implementations: 7, 1272 bytes total.
+        // Generated implementations: 7, 1300 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -50,8 +50,8 @@ class DrawState
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B12;
-        // cmp x10, x9
-        // cmp x10, x9
+        // cmp x9, x8
+        // cmp x9, x8
         UnresolvedCall();
         if (x0 != 0) goto B13;
         goto B16;
@@ -92,7 +92,7 @@ class DrawState
 
     private IEnumerator RevertPositionProcess()
     {
-        // Generated implementations: 6, 492 bytes total.
+        // Generated implementations: 6, 488 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -137,7 +137,7 @@ class DrawState
         if (x0 == 0) goto B58;
         _ = UnityEngine.RectTransform.sizeDelta;
         // fcmp s8, s0
-        if (ArmCondition.GE) goto B31;
+        if (ArmCondition.GE) goto B60;
         if (x20 == 0) goto B58;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B58;
@@ -153,7 +153,7 @@ class DrawState
     B21:
         if (x21 == 0) goto B58;
         _ = UnityEngine.RectTransform.anchoredPosition;
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
     B24:
@@ -168,13 +168,13 @@ class DrawState
         if (x0 == 0) goto B58;
         _ = UnityEngine.RectTransform.sizeDelta;
         // fcmp s8, s0
-        if (ArmCondition.GE) goto B53;
+        if (ArmCondition.GE) goto B62;
 
     B30:
         return;
 
-    B31:
-        if (w8 != 0) goto B33;
+    B60:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
     B33:
@@ -186,6 +186,19 @@ class DrawState
         _ = ScreenLayerLotteryGame.PerformanceAnimator;
         if (x0 == 0) goto B58;
         TailCall(UnityEngine.Animator.SetBool);
+
+    B48:
+        if ((w8 & (1UL << 0)) != 0) goto B50;
+        UnresolvedCall();
+
+    B50:
+
+    B51:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        if (x20 == 0) goto B58;
+        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B38:
         if (x1 == 0) goto B41;
@@ -211,21 +224,8 @@ class DrawState
         if (x0 == 0) goto B58;
         TailCall(Sekai.SoundManager.PlaySE);
 
-    B48:
-        if ((w8 & (1UL << 0)) != 0) goto B50;
-        UnresolvedCall();
-
-    B50:
-
-    B51:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        if (x20 == 0) goto B58;
-        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
-
-    B53:
-        if (w8 != 0) goto B55;
+    B62:
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
 
     B55:

@@ -14,15 +14,15 @@ class MysekaiShaderPreloader
 
     public static UniTask DisposeAsync()
     {
-        // Async MoveNext: 1224 bytes, 71 blocks, 32 conditional branches.
+        // Async MoveNext: 1180 bytes, 68 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Core.ProgressiveShaderPreloader.Destroy x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1364 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1320 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -40,10 +40,10 @@ class MysekaiShaderPreloader
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -54,23 +54,23 @@ class MysekaiShaderPreloader
 
     public static UniTask<bool> PreloadShaders(CancellationToken ct)
     {
-        // Async MoveNext: 1216 bytes, 59 blocks, 22 conditional branches.
+        // Async MoveNext: 1200 bytes, 58 blocks, 21 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Core.ProgressiveShaderPreloader.WarmupShaderVariant x1
         // Async call: Sekai.Mysekai.MysekaiShaderPreloader.LoadShaderVariantCollection x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1308 bytes total.
+        // Generated implementations: 2, 1292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

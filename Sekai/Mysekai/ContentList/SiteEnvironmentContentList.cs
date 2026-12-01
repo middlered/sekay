@@ -5,10 +5,10 @@ class SiteEnvironmentContentList
 {
     public SiteEnvironmentContentList()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.ContentList.ContentListBase..ctor);
     }
 
@@ -29,7 +29,7 @@ class SiteEnvironmentContentList
 
     private List<UIPartsSiteEnvironmentThumbnail.ThumbnailData> CreateSiteEnvironmentThumbnailDataList()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -50,15 +50,12 @@ class SiteEnvironmentContentList
         CallConstructor<Mysekai.UIPartsSiteEnvironmentThumbnail.ThumbnailData>(/* … */);
         if (x19 == 0) goto B22;
         UnresolvedCall();
-        if (w8 == 0) goto B6;
-        if (w8 == 0) goto B7;
-
-    B5:
-        return Result();
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+
+    B25:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        return Result();
 
     B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -137,10 +134,10 @@ class SiteEnvironmentContentList
 
     public void HideSubTabList()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsLeftTabListController.HideSubTabList);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -175,7 +172,7 @@ class SiteEnvironmentContentList
 
     private void InitListView()
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -202,7 +199,7 @@ class SiteEnvironmentContentList
         CallConstructor<System.Action>(/* … */);
         if (x21 == 0) goto B21;
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
@@ -218,7 +215,7 @@ class SiteEnvironmentContentList
     B17:
         if (x0 == 0) goto B21;
         UI.ListView.SetContentPosition(/* … */);
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
     B20:
@@ -273,18 +270,18 @@ class SiteEnvironmentContentList
         if (x0 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B15;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         if (x0 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B15;
         if (x8 == 0) goto B15;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
-    B10:
+    B18:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.Event.ChangeSiteEnvironmentEventData>(/* … */);
-        if (x22 == 0) goto B15;
+        if (x23 == 0) goto B15;
         Mysekai.EventDispatcher.Publish(/* … */);
         if (x19 == 0) goto B14;
         // cmp w10, w9
@@ -321,9 +318,9 @@ class SiteEnvironmentContentList
         if (x19 == 0) goto B10;
         // cmp w10, w8
         if (ArmCondition.LO) goto B16;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B16;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B16;
         // cmp x8, x1
         if (ArmCondition.NE) goto B16;
@@ -356,35 +353,32 @@ class SiteEnvironmentContentList
 
     private void OnSelectCellTabList(UIPartsLeftTabListCellBase.ViewData data)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
-        if (x21 != 0) goto B6;
+        if (x21 != 0) goto B29;
         goto B25;
 
-    B4:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         UnresolvedCall();
         if (x21 == 0) goto B25;
 
-    B6:
+    B29:
         UI.ListView.SetContentPosition(/* … */);
-        if (w8 == 0) goto B9;
-        if (x8 != 0) goto B10;
-        goto B13;
-
-    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
-        if (x8 == 0) goto B13;
 
-    B10:
+    B31:
+        if (x8 == 0) goto B13;
         CallIndirect(x9);
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x0 == 0) goto B25;
         UI.UIPartsLeftTabListController.SetExpansionOpenDelay(/* … */);
 
@@ -392,9 +386,9 @@ class SiteEnvironmentContentList
         if (x20 == 0) goto B20;
         // cmp w10, w8
         if (ArmCondition.LO) goto B26;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B26;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B26;
         // cmp x8, x1
         if (ArmCondition.NE) goto B26;
@@ -427,7 +421,8 @@ class SiteEnvironmentContentList
     {
         if (x8 == 0) goto B4;
         CallIndirect(x9);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B5;
         UI.UIPartsLeftTabListController.SetExpansionOpenDelay(/* … */);
 
@@ -440,10 +435,10 @@ class SiteEnvironmentContentList
 
     private void ResetBackupScrollPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return;
     }
 
@@ -453,11 +448,11 @@ class SiteEnvironmentContentList
         if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
         _ = UI.CustomScrollRect.Scrollable;
-        if ((w0 & (1UL << 0)) == 0) goto B4;
+        if ((w0 & (1UL << 0)) == 0) goto B9;
         return;
 
-    B4:
-        if (w8 != 0) goto B6;
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -470,7 +465,7 @@ class SiteEnvironmentContentList
 
     private void ResetListViewContentPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -530,10 +525,10 @@ class SiteEnvironmentContentList
 
     private void SetSelectedCell()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.GetFirstItem);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -551,8 +546,8 @@ class SiteEnvironmentContentList
 
     protected virtual List<UIPartsSiteEnvironmentThumbnail.ThumbnailData> SortCellDataList(List<UIPartsSiteEnvironmentThumbnail.ThumbnailData> sortList, SortType sortType, SortOrderBy sortOrder)
     {
-        // Generated implementations: 2, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -563,59 +558,55 @@ class SiteEnvironmentContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         // cmp w21, #2
-        if (ArmCondition.LO) goto B7;
+        if (ArmCondition.LO) goto B29;
         if (ArmCondition.NE) goto B23;
+        if (w8 == 0) goto B35;
+        if (x21 == 0) goto B36;
+
+    B28:
+        goto B20;
+
+    B29:
         if (w8 == 0) goto B15;
-        if (x21 != 0) goto B19;
-        goto B16;
-
-    B7:
-        if (w8 == 0) goto B10;
-        if (x21 != 0) goto B14;
-        goto B11;
-
-    B10:
-        UnresolvedCall();
-        if (x21 != 0) goto B14;
-
-    B11:
-        if (w9 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
+        if (x21 == 0) goto B31;
 
     B14:
         goto B20;
 
     B15:
         UnresolvedCall();
-        if (x21 != 0) goto B19;
+        if (x21 != 0) goto B14;
 
-    B16:
-        if (w9 != 0) goto B18;
+    B31:
+        if (w9 != 0) goto B32;
+
+    B17:
         UnresolvedCall();
 
-    B18:
+    B32:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
-
     B20:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (w19 == 0) goto B22;
+        if (w19 == 0) goto B34;
         System.Linq.Enumerable.Reverse<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
 
-    B22:
+    B34:
         return Result();
+
+    B35:
+        UnresolvedCall();
+        if (x21 != 0) goto B28;
+
+    B36:
+        if (w9 != 0) goto B32;
+        goto B17;
 
     B23:
         UnresolvedCall();
@@ -634,7 +625,7 @@ class SiteEnvironmentContentList
         if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:

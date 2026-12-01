@@ -10,12 +10,12 @@ class EmoticonBehaviour
 
     public override void OnBehaviourPause(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPause(/* … */);
         if (w8 == 0) goto B5;
         _ = UnityEngine.Application.isPlaying;
@@ -66,13 +66,13 @@ class EmoticonBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
         if (w8 == 0) goto B5;
         _ = UnityEngine.Application.isPlaying;

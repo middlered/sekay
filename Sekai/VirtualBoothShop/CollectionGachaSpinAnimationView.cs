@@ -138,12 +138,12 @@ class CollectionGachaSpinAnimationView
 
     public void Setup(CollectionGachaSpinAnimationView.IViewHandler viewHandler, int behaviourId, ResourceType costResourceType, int resourceId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         VirtualBoothShop.CollectionGachaSpinAnimationView.RemoveAllViewListeners(/* … */);
         VirtualBoothShop.CollectionGachaSpinAnimationView.RegisterViewHandler(/* … */);
         Utility.CollectionGachaUtility.FindMasterCustomProfileCollectionGachaBehaviourById(/* … */);

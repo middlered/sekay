@@ -36,11 +36,12 @@ class GachaBonusGauge
         UserDataManager.GetGachaBonusPoint(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B9;
-        if (x0 == 0) goto B7;
-        if (w8 == 0) goto B7;
+        if (x8 == 0) goto B14;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B14;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B7:
+    B14:
         UnresolvedCall();
         if (x8 == 0) goto B10;
         TailCall(Sekai.GachaBonusGauge.UpdateGauge);
@@ -54,7 +55,7 @@ class GachaBonusGauge
 
     public void SetupAnimation(int gachaId, int spinCount, float delay, bool isOnce)
     {
-        // Generated implementations: 4, 420 bytes total.
+        // Generated implementations: 4, 428 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -82,7 +83,8 @@ class GachaBonusGauge
         if (x19 == 0) goto B22;
         UnresolvedCall();
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B6:
@@ -93,11 +95,11 @@ class GachaBonusGauge
         UnresolvedCall();
         if (x8 == 0) goto B19;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B10:
-        if (x24 == 0) goto B22;
+    B26:
+        if (x0 == 0) goto B22;
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B20;
         UnresolvedCall();
@@ -146,11 +148,12 @@ class GachaBonusGauge
 
     public void StopAnimation()
     {
-        if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        if (x8 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B3:
+    B7:
         TailCall(Unresolved);
     }
 

@@ -36,7 +36,7 @@ class MultipleExchangeDialog.InjectData
 
     public int get_EnableMaxExchangeCount()
     {
-        if (w9 == 0) goto B3;
+        if ((w9 & (1UL << 0)) == 0) goto B3;
         if (w8 == 0) goto B5;
         // cmp w8, #1
         // cmp w8, w9

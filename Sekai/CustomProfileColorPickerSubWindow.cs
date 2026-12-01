@@ -10,20 +10,20 @@ class CustomProfileColorPickerSubWindow
 
     protected override void CloseProcess()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         CallIndirect(x9);
         return;
     }
 
     private void OnClickColorCell(Color selectedColor)
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         CallIndirect(x9);
         return;
     }
@@ -64,7 +64,7 @@ class CustomProfileColorPickerSubWindow
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B14;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:

@@ -45,7 +45,7 @@ class LivePerformanceData
 
     public PerformanceEvent[] GetPerformanceArray()
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

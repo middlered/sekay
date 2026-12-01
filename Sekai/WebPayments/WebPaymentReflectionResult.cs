@@ -5,7 +5,7 @@ class WebPaymentReflectionResult
 {
     public WebPaymentReflectionResult(bool isSucceeded, IReadOnlyList<ProductInfoModel> productInfos)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13,7 +13,7 @@ class WebPaymentReflectionResult
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B61:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
@@ -22,12 +22,21 @@ class WebPaymentReflectionResult
         UnresolvedCall();
         WebPayments.WebPaymentReflectionResult.CreateWebPaymentTermProducts(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B6;
-        if (x8 == 0) goto B43;
-        if (x8 == 0) goto B41;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B64;
+        if (x8 == 0) goto B68;
+        if (x8 == 0) goto B66;
+        if (x20 != 0) goto B7;
+        goto B68;
 
-    B6:
-        if (x20 == 0) goto B43;
+    B64:
+        if (x20 != 0) goto B7;
+        goto B68;
+
+    B66:
+        if (x8 == 0) goto B68;
+        // cmp w8, #0
+        if (x20 == 0) goto B68;
 
     B7:
         if (x9 == 0) goto B11;
@@ -108,14 +117,6 @@ class WebPaymentReflectionResult
         UnresolvedCall();
         goto B45;
 
-    B41:
-        if (x8 == 0) goto B43;
-        // cmp w8, #0
-        if (x20 != 0) goto B7;
-
-    B43:
-        UnresolvedCall();
-
     B44:
 
     B45:
@@ -138,22 +139,25 @@ class WebPaymentReflectionResult
 
     B51:
 
+    B68:
+        UnresolvedCall();
+
     B52:
         UnresolvedCall();
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
 
-    B56:
+    B69:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B60;
+        if (ArmCondition.NE) goto B71;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B36;
         goto B46;
 
-    B60:
+    B71:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -172,11 +176,33 @@ class WebPaymentReflectionResult
 
     B2:
         if (x19 == 0) goto B20;
-        // cmp w9, #5
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x11);
+        // cmp w8, #6
+        if (ArmCondition.LE) goto B26;
+        // cmp w8, #9
+        if (ArmCondition.EQ) goto B5;
+        // cmp w8, #8
+        if (ArmCondition.EQ) goto B15;
+        // cmp w8, #7
+        if (ArmCondition.EQ) goto B5;
+        goto B6;
+
+    B26:
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B5;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B6;
+        UnresolvedCall();
+        CallConstructor<WebPayments.WebPaymentColorfulPassProduct>(/* … */);
+        return Result();
+
+    B5:
         UnresolvedCall();
         CallConstructor<WebPayments.WebPaymentMissionPassProduct>(/* … */);
+        return Result();
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<WebPayments.WebPaymentMysekaiColorfulPassProduct>(/* … */);
         return Result();
 
     B6:
@@ -200,12 +226,6 @@ class WebPaymentReflectionResult
 
     B13:
         CP.LogUtility.LogError(/* … */);
-        return Result();
-        UnresolvedCall();
-        CallConstructor<WebPayments.WebPaymentColorfulPassProduct>(/* … */);
-        return Result();
-        UnresolvedCall();
-        CallConstructor<WebPayments.WebPaymentMysekaiColorfulPassProduct>(/* … */);
         return Result();
 
     B16:
@@ -370,22 +390,22 @@ class WebPaymentReflectionResult
 
     B50:
         UnresolvedCall();
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B56:
+    B61:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B60;
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B30;
         goto B37;
 
-    B60:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

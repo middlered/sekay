@@ -194,18 +194,21 @@ class VoicePageCellTagView
         if (w0 != 0) goto B30;
         if (x0 == 0) goto B57;
         CharacterArchive.CharacterArchivePageCellTag.Hide(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B58;
         UnresolvedCall();
 
-    B13:
-        if (x20 != 0) goto B56;
-        if (w9 != 0) goto B16;
+    B58:
+        if (x1 != 0) goto B60;
+        if (w9 != 0) goto B59;
         UnresolvedCall();
 
-    B16:
+    B59:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        goto B55;
+        UnresolvedCall();
+
+    B60:
+        TailCall(Sekai.Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>);
 
     B17:
         if (x0 == 0) goto B57;

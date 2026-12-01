@@ -5,26 +5,29 @@ class MysekaiRenderSettings.PostProcess
 {
     public static void Reset()
     {
-        if (w8 != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if ((w9 & (1UL << 0)) == 0) goto B14;
 
-    B2:
-        if (w9 == 0) goto B6;
-        if (w9 == 0) goto B7;
+    B11:
+        if ((w9 & (1UL << 0)) == 0) goto B15;
 
-    B4:
-        if (w9 == 0) goto B8;
+    B12:
+        if ((w9 & (1UL << 0)) == 0) goto B8;
 
     B5:
         return;
 
-    B6:
+    B13:
         UnresolvedCall();
-        if (w9 != 0) goto B4;
+        if ((w9 & (1UL << 0)) != 0) goto B11;
 
-    B7:
+    B14:
         UnresolvedCall();
-        if (w9 != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B12;
+
+    B15:
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) != 0) goto B5;
 
     B8:
         UnresolvedCall();

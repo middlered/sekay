@@ -59,7 +59,7 @@ class SelectableRewardVerticalListDialog
         UnresolvedCall();
         if (x0 == 0) goto B6;
         UI.CustomTextMesh.SetWordingText(/* … */);
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
         return;
 
     B3:

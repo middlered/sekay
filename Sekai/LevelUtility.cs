@@ -10,12 +10,12 @@ class LevelUtility
 
     public static int GetLvFromExp(string lvType, int lvMax, int exp)
     {
-    B1:
-        // cmp w23, w21
+    B6:
+        // cmp w8, #1
         if (ArmCondition.EQ) goto B4;
         LevelUtility.GetNeedsLvUpExp(/* … */);
         // cmp w0, w20
-        if (ArmCondition.LE) goto B1;
+        if (ArmCondition.LE) goto B6;
 
     B4:
         return Result();
@@ -23,7 +23,7 @@ class LevelUtility
 
     public static int GetLvFromTotalExp(string levelType, int totalExp)
     {
-        // Generated implementations: 2, 68 bytes total.
+        // Generated implementations: 2, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -70,7 +70,7 @@ class LevelUtility
 
     public static int GetLvMax(string lvType)
     {
-        // Generated implementations: 1, 216 bytes total.
+        // Generated implementations: 1, 212 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -119,7 +119,7 @@ class LevelUtility
     B14:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B37;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B38;
         goto B39;
@@ -176,7 +176,7 @@ class LevelUtility
         if ((w8 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B37:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B38:

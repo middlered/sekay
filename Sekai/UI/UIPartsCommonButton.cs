@@ -118,19 +118,19 @@ class UIPartsCommonButton
 
     public void Disable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Enable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -257,16 +257,17 @@ class UIPartsCommonButton
 
     public void RemoveTapEffect()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetBaseImage()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (x19 == 0) goto B4;
         UI.UIPartsCommonButton.GetSpriteName(/* … */);
         SpriteAtlasUtility.GetSprite(/* … */);
@@ -281,28 +282,28 @@ class UIPartsCommonButton
 
     public void SetCustomButtonActive(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetDefaultFontDB()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetDefaultFontDB);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetDefaultFontEB()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetDefaultFontEB);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -422,13 +423,14 @@ class UIPartsCommonButton
 
     public void SetImage(UIPartsCommonButton.DisplayTypeEnum displayTypeEnum)
     {
-        if (w8 == 0) goto B3;
-        if (x20 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if (x19 == 0) goto B4;
         UI.UIPartsCommonButton.GetSpriteName(/* … */);
         SpriteAtlasUtility.GetSprite(/* … */);
         UnityEngine.UI.Image.set_sprite(/* … */);
 
-    B3:
+    B8:
         TailCall(Sekai.UI.UIPartsCommonButton.SetGlowCoverColor);
 
     B4:
@@ -437,13 +439,14 @@ class UIPartsCommonButton
 
     public void SetPrimary()
     {
-        if (w8 == 0) goto B3;
-        if (x20 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if (x19 == 0) goto B4;
         UI.UIPartsCommonButton.GetSpriteName(/* … */);
         SpriteAtlasUtility.GetSprite(/* … */);
         UnityEngine.UI.Image.set_sprite(/* … */);
 
-    B3:
+    B8:
         TailCall(Sekai.UI.UIPartsCommonButton.SetGlowCoverColor);
 
     B4:
@@ -472,19 +475,19 @@ class UIPartsCommonButton
 
     public void SetText(string text)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetWordingKey(string wordingKey)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetWordingText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -5,10 +5,10 @@ class GuideNote
 {
     public GuideNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, LiveBundleBuildData bundleBuildData, float speedRatio, NoteLineType lineType = (NoteLineType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         CallConstructor<Live.NoteBase>(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -43,46 +43,48 @@ class GuideNote
     B4:
         CallIndirect(x9);
         // cmp w0, #5
-        if (ArmCondition.NE) goto B54;
+        if (ArmCondition.NE) goto B56;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
 
-    B54:
-        Live.NoteBase.CalcProgress(/* … */);
-        if (x0 == 0) goto B53;
+    B56:
+        System.Single.Equals(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B58;
+
+    B58:
+        if (x0 == 0) goto B59;
 
     B10:
         // cmp w21, w8
         if (ArmCondition.GE) goto B19;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x26 == 0) goto B53;
+        if (x26 == 0) goto B59;
         CallIndirect(x8);
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B59;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B53;
+        if (x8 == 0) goto B59;
         // fcmp s9, s0
         if (ArmCondition.LS) goto B19;
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B59;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B59;
         CallIndirect(x9);
         if (x0 != 0) goto B10;
-        goto B53;
+
+    B59:
+        UnresolvedCall();
 
     B19:
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B59;
         goto B23;
 
-    B21:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-
     B22:
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B59;
 
     B23:
         // cmp w21, w8
         if (ArmCondition.GE) goto B45;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B53;
+        if (x22 == 0) goto B59;
         if (x9 == 0) goto B29;
 
     B27:
@@ -101,9 +103,9 @@ class GuideNote
         if ((w0 & (1UL << 0)) != 0) goto B22;
 
     B32:
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B59;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B53;
+        if (x22 == 0) goto B59;
         if (x9 == 0) goto B38;
 
     B36:
@@ -121,11 +123,12 @@ class GuideNote
         CallIndirect(x8);
         // cmp w8, #6
         if (ArmCondition.NE) goto B43;
-        if (x0 != 0) goto B21;
-        goto B53;
+        if (x0 == 0) goto B59;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        goto B22;
 
     B43:
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B59;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
 
     B45:
@@ -147,9 +150,6 @@ class GuideNote
 
     B52:
         return;
-
-    B53:
-        UnresolvedCall();
     }
 
     public override bool IsJudgment(ref LiveTouch touch, float lane)
@@ -198,9 +198,9 @@ class GuideNote
 
     protected override void set_State(NoteState value)
     {
-        // cmp w1, #6
-        if (ArmCondition.EQ) goto B3;
         // cmp w1, #1
+        if (ArmCondition.EQ) goto B3;
+        // cmp w1, #6
         if (ArmCondition.NE) goto B4;
         TailJumpIndirect(x2);
 

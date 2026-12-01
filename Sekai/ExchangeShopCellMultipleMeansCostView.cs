@@ -20,24 +20,24 @@ class ExchangeShopCellMultipleMeansCostView
 
     public void Setup(ExchangeShopCell.ViewData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B21;
-        if (x8 == 0) goto B7;
+    B24:
+        if (x19 == 0) goto B21;
+        if (x8 == 0) goto B26;
         // cmp w9, #2
-        if (ArmCondition.LO) goto B8;
+        if (ArmCondition.LO) goto B27;
         if (ArmCondition.NE) goto B9;
         TailCall(Sekai.ExchangeShopCellMultipleMeansCostView.SetupMultipleMeansCost);
 
-    B7:
+    B26:
         TailCall(Sekai.ExchangeShopCellMultipleMeansCostView.SetupSingleMeansCost);
 
-    B8:
+    B27:
         TailCall(Sekai.ExchangeShopCellMultipleMeansCostView.SetupSingleMeansCost);
 
     B9:
@@ -156,10 +156,10 @@ class ExchangeShopCellMultipleMeansCostView
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B54;
         UnresolvedCall();
 
-    B22:
+    B54:
         CP.LogUtility.LogError(/* … */);
         if (x8 == 0) goto B32;
         if ((w8 & (1UL << 0)) == 0) goto B33;
@@ -212,23 +212,23 @@ class ExchangeShopCellMultipleMeansCostView
 
     B39:
         // cmp x9, x10
-        if (ArmCondition.GE) goto B48;
+        if (ArmCondition.GE) goto B59;
         // cmp x9, x8
-        if (ArmCondition.GE) goto B45;
+        if (ArmCondition.GE) goto B57;
         if (x8 == 0) goto B49;
-        if (x21 == 0) goto B49;
+        if (x0 == 0) goto B49;
         ExchangeShopExchangeCostParts.Setup(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B49;
         goto B38;
 
-    B45:
-        if (x21 == 0) goto B49;
+    B57:
+        if (x0 == 0) goto B49;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B49;
         goto B38;
 
-    B48:
+    B59:
         return;
 
     B49:

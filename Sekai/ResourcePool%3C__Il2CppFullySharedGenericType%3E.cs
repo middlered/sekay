@@ -3,7 +3,7 @@ namespace Sekai;
 
 class ResourcePool<__Il2CppFullySharedGenericType>
 {
-    void Sekai_ResourcePool___Il2CppFullySharedGenericType____ctor (Sekai_ResourcePool_T__o* __this, const MethodInfo_1F54308* method) // Native signature
+    void Sekai_ResourcePool___Il2CppFullySharedGenericType____ctor (Sekai_ResourcePool_T__o* __this, const MethodInfo_4667B04* method) // Native signature
     {
         CallConstructor<System.Object>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -15,7 +15,7 @@ class ResourcePool<__Il2CppFullySharedGenericType>
         TailCall(Unresolved);
     }
 
-    void Sekai_ResourcePool___Il2CppFullySharedGenericType____ctor (Sekai_ResourcePool_T__o* __this, int32_t capacity, const MethodInfo_1F54378* method) // Native signature
+    void Sekai_ResourcePool___Il2CppFullySharedGenericType____ctor (Sekai_ResourcePool_T__o* __this, int32_t capacity, const MethodInfo_4667B74* method) // Native signature
     {
         CallConstructor<System.Object>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -105,10 +105,10 @@ class ResourcePool<__Il2CppFullySharedGenericType>
 
     public int get_Count()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

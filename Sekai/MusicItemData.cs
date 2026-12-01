@@ -34,8 +34,8 @@ class MusicItemData
     B8:
         MusicUtility.GetMasterMusicVocal(/* … */);
         if (x8 == 0) goto B37;
-        if (w8 == 0) goto B26;
-        if (x8 == 0) goto B26;
+        if (w8 == 0) goto B40;
+        if (x8 == 0) goto B40;
         if (w8 == 0) goto B15;
         SpecialSeasonUtility.GetCurrentSpecialSeason(/* … */);
         if (x0 == 0) goto B16;
@@ -44,6 +44,13 @@ class MusicItemData
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 != 0) goto B17;
         goto B37;
+
+    B40:
+        if (x0 == 0) goto B37;
+
+    B41:
+        _ = MasterMusicVocalModel.Id;
+        goto B43;
 
     B15:
         UnresolvedCall();
@@ -59,7 +66,7 @@ class MusicItemData
         MasterDataManager.GetMasterMusicVocal(/* … */);
         if (w8 == 0) goto B21;
         SpecialSeasonUtility.IsAprilFool(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B22;
+        if ((w0 & (1UL << 0)) == 0) goto B26;
         goto B24;
 
     B21:
@@ -67,35 +74,30 @@ class MusicItemData
         SpecialSeasonUtility.IsAprilFool(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B24;
 
-    B22:
-        if (x23 == 0) goto B37;
+    B26:
+        if (x22 == 0) goto B37;
         // cmp w24, w8
-        if (ArmCondition.NE) goto B26;
+        if (ArmCondition.NE) goto B49;
 
     B24:
         if (x8 == 0) goto B37;
-        goto B28;
 
-    B26:
-        if (x22 == 0) goto B37;
-        _ = MasterMusicVocalModel.Id;
-
-    B28:
+    B43:
         MusicItemData.ChangeMusicVocal(/* … */);
         _ = MasterMusicAll.ArtistName;
-        if (w8 != 0) goto B30;
+        if (w9 != 0) goto B45;
         UnresolvedCall();
 
-    B30:
+    B45:
         MusicUtility.GetCreatorInfoStr(/* … */);
         UnresolvedCall();
         MusicUtility.GetVocalText(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B37;
-        if (w8 != 0) goto B33;
+        if (w9 != 0) goto B48;
         UnresolvedCall();
 
-    B33:
+    B48:
         TimeUtility.TimestampToDateTime(/* … */);
         if (x8 == 0) goto B37;
         TimeUtility.IsPassedCurrentTime(/* … */);
@@ -106,6 +108,9 @@ class MusicItemData
         UnresolvedCall();
         MusicItemData.CheckReleasedMusic(/* … */);
         TailCall(Sekai.MusicItemData.InitializePlayLevelTable);
+
+    B49:
+        if (x23 != 0) goto B41;
 
     B37:
         UnresolvedCall();
@@ -121,7 +126,7 @@ class MusicItemData
     B2:
         if (x8 == 0) goto B11;
         if (w8 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         return;
 
     B6:
@@ -327,7 +332,7 @@ class MusicItemData
 
     public bool IsReleased()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

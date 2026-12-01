@@ -10,7 +10,7 @@ class ExchangeButtonView
 
     public void SetupView(ExchangeButtonView.ViewModel viewModel, int index)
     {
-        // Generated implementations: 1, 56 bytes total.
+        // Generated implementations: 1, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -35,12 +35,12 @@ class ExchangeButtonView
         CallIndirect(x9);
         if (x8 == 0) goto B74;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B20;
-        // cmp w8, #7
         if (ArmCondition.EQ) goto B24;
+        // cmp w8, #7
+        if (ArmCondition.EQ) goto B20;
         // cmp w8, #6
         if (ArmCondition.NE) goto B27;
-        if (x0 != 0) goto B22;
+        if (x0 != 0) goto B25;
         goto B74;
 
     B11:
@@ -48,11 +48,11 @@ class ExchangeButtonView
         if (x0 == 0) goto B74;
         _ = UnityEngine.Object.name;
         System.String.Concat(/* … */);
-        if (x8 == 0) goto B56;
-        if ((w8 & (1UL << 0)) == 0) goto B57;
+        if (x8 == 0) goto B65;
+        if ((w8 & (1UL << 0)) == 0) goto B66;
 
     B14:
-        if (w8 == 0) goto B58;
+        if (w8 == 0) goto B67;
 
     B15:
         if ((w8 & (1UL << 0)) != 0) goto B17;
@@ -69,14 +69,14 @@ class ExchangeButtonView
 
     B20:
         if (x0 == 0) goto B74;
-
-    B22:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B35;
         goto B74;
 
     B24:
         if (x0 == 0) goto B74;
+
+    B25:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B35;
         goto B74;
@@ -84,11 +84,11 @@ class ExchangeButtonView
     B27:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B65;
-        if ((w8 & (1UL << 0)) == 0) goto B66;
+        if (x8 == 0) goto B87;
+        if ((w8 & (1UL << 0)) == 0) goto B88;
 
     B29:
-        if (w8 == 0) goto B67;
+        if (w8 == 0) goto B89;
 
     B30:
         if ((w8 & (1UL << 0)) != 0) goto B32;
@@ -112,9 +112,10 @@ class ExchangeButtonView
         if (x0 == 0) goto B74;
         _ = TMPro.TMP_Text.rectTransform;
         if (x8 == 0) goto B74;
-        if (w9 == 0) goto B42;
-        if (w9 != 0) goto B42;
-        if (w8 == 0) goto B69;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B42;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B69;
 
     B42:
         if (x0 == 0) goto B74;
@@ -124,42 +125,26 @@ class ExchangeButtonView
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x8 == 0) goto B74;
 
-    B45:
-        if (w9 == 0) goto B48;
-        if (x0 != 0) goto B49;
-        goto B74;
+    B79:
+        if ((w9 & (1UL << 0)) == 0) goto B81;
+        goto B82;
 
-    B48:
-        // cmp w8, #0
+    B81:
+
+    B82:
         if (x0 == 0) goto B74;
-
-    B49:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B74;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x8 == 0) goto B74;
-        if (w9 != 0) goto B53;
-        if (w8 == 0) goto B60;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B60;
 
     B53:
         if (x0 == 0) goto B74;
         UnityEngine.UI.Selectable.set_interactable(/* … */);
-
-    B55:
-        return;
-
-    B56:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-
-    B57:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
-
-    B58:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B16;
-        goto B17;
+        goto B55;
 
     B60:
         if (x8 == 0) goto B74;
@@ -170,20 +155,22 @@ class ExchangeButtonView
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         if (x19 == 0) goto B74;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        goto B55;
+
+    B55:
+        return;
 
     B65:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
 
     B66:
         UnresolvedCall();
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B15;
 
     B67:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B31;
-        goto B32;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        goto B17;
 
     B69:
         if (x0 == 0) goto B74;
@@ -194,10 +181,23 @@ class ExchangeButtonView
         if (x22 == 0) goto B74;
         _ = UnityEngine.RectTransform.anchoredPosition;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (x8 != 0) goto B45;
+        if (x8 != 0) goto B79;
 
     B74:
         UnresolvedCall();
+
+    B87:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+
+    B88:
+        UnresolvedCall();
+        if (w8 != 0) goto B30;
+
+    B89:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        goto B32;
     }
 
 }

@@ -48,7 +48,6 @@ class SelectedItemUseResourceConfirmDialog
     protected override bool GetEnableExecuteGachaBehavior(bool useJewel)
     {
         GachaUtility.EnableGachaBonusRewardSelectItem(/* … */);
-        // cmp w8, #0
         return Result();
     }
 
@@ -77,7 +76,7 @@ class SelectedItemUseResourceConfirmDialog
 
     protected override void SetupSelectedThumbnail()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -145,10 +144,10 @@ class SelectedItemUseResourceConfirmDialog
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B26:
+    B38:
         CP.LogUtility.LogError(/* … */);
         goto B34;
 

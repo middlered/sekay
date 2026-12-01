@@ -33,7 +33,7 @@ class GyroFrontView
 
     public override void Fade(Color color, float duration, float offset = 0)
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -82,7 +82,7 @@ class GyroFrontView
 
     private void OnClickBackButon()
     {
-        // Generated implementations: 4, 176 bytes total.
+        // Generated implementations: 4, 164 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -156,42 +156,42 @@ class GyroFrontView
         if (x0 == 0) goto B66;
         CallIndirect(x9);
         if (x0 == 0) goto B26;
-        if (x9 == 0) goto B25;
+        if (x9 == 0) goto B69;
 
     B23:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B27;
         if (ArmCondition.NE) goto B23;
 
-    B25:
+    B69:
         UnresolvedCall();
-        goto B28;
+        goto B70;
 
     B26:
         goto B29;
 
     B27:
 
-    B28:
-        CallIndirect(x8);
+    B70:
+        CallIndirect(x9);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B29:
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
 
-    B31:
+    B71:
         UnresolvedCall();
-        if (w8 == 0) goto B52;
-        if ((w9 & (1UL << 0)) != 0) goto B35;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B52;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B36;
-        goto B37;
+        goto B74;
 
-    B35:
+    B73:
+
+    B74:
         if ((w9 & (1UL << 0)) != 0) goto B37;
-
-    B36:
         UnresolvedCall();
 
     B37:
@@ -204,7 +204,7 @@ class GyroFrontView
         UnresolvedCall();
         // cmp w20, #3
         if (ArmCondition.NE) goto B41;
-        if (w8 != 0) goto B52;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
 
     B41:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -214,22 +214,22 @@ class GyroFrontView
         if (ArmCondition.NE) goto B52;
         if (x0 == 0) goto B66;
         CallIndirect(x9);
-        if (w8 != 0) goto B47;
+        if (w9 != 0) goto B78;
         UnresolvedCall();
 
-    B47:
-        // cmp x20, x9
-        if (ArmCondition.MI) goto B61;
-        if (w8 != 0) goto B50;
+    B78:
+        // cmp x0, x10
+        if (ArmCondition.MI) goto B82;
+        if (w9 != 0) goto B80;
         UnresolvedCall();
 
-    B50:
+    B80:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B66;
+        if (x22 == 0) goto B66;
         goto B65;
 
     B52:
@@ -239,16 +239,16 @@ class GyroFrontView
         // cmp w9, #6
         if (ArmCondition.NE) goto B60;
         // cmp w8, #0x49
-        if (w8 != 0) goto B58;
+        if (w8 != 0) goto B81;
         UnresolvedCall();
 
-    B58:
+    B81:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B66;
+        if (x23 == 0) goto B66;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -256,17 +256,17 @@ class GyroFrontView
         Core.BaseController.Exit(/* … */);
         return;
 
-    B61:
-        if (w8 != 0) goto B63;
+    B82:
+        if (w9 != 0) goto B84;
         UnresolvedCall();
 
-    B63:
+    B84:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B66;
+        if (x22 == 0) goto B66;
 
     B65:
         ScreenManager.Show2ButtonDialog<object>(/* … */);
@@ -460,11 +460,12 @@ class GyroFrontView
 
     public override void SetAlpha(float alpha)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B10;
+    B12:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x0 == 0) goto B11;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         if (x0 == 0) goto B11;
@@ -531,16 +532,16 @@ class GyroFrontView
 
     public void SetTargetCamera(Camera camera)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Canvas.set_worldCamera);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetUIEnabled(bool enabled)
     {
-        // Generated implementations: 5, 1160 bytes total.
+        // Generated implementations: 5, 1156 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -635,13 +636,13 @@ class GyroFrontView
 
     B34:
         if (x0 == 0) goto B41;
-        goto B40;
+        goto B45;
 
     B36:
-        if (w8 != 0) goto B38;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B38:
+    B43:
         DG.Tweening.DOTween.Sequence(/* … */);
         UnresolvedCall();
         DG.Tweening.TweenSettingsExtensions.SetDelay<object>(/* … */);
@@ -651,9 +652,9 @@ class GyroFrontView
         DG.Tweening.TweenSettingsExtensions.Append(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B41;
+        if (x21 == 0) goto B41;
 
-    B40:
+    B45:
         TailCall(Unresolved);
 
     B41:
@@ -675,8 +676,8 @@ class GyroFrontView
     B2:
         Core.VirtualLive.BaseFrontView.Setup(/* … */);
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B4:
         if (w8 == 0) goto B9;
@@ -686,9 +687,9 @@ class GyroFrontView
         if (x0 != 0) goto B10;
         goto B26;
 
-    B7:
+    B28:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
 
     B8:
         UnresolvedCall();
@@ -747,10 +748,10 @@ class GyroFrontView
 
     public void SetupScreenShotCamera(Transform screenShotCamTr, Camera orbitCamera, ScreenShotUxGenerator screenShotUx)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenShotCameraController.SetupVirtualLive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

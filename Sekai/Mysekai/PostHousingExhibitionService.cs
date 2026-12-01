@@ -56,7 +56,7 @@ class PostHousingExhibitionService
 
     public UniTask SendIdSearchVisitApi(int mysekaiHousingExhibitionId, Action<APICore<EmptyRequest, UserMysekaiHousingExhibitionEntryResponse>> onFinish, Action onInterruption)
     {
-        // Async MoveNext: 1460 bytes, 79 blocks, 31 conditional branches.
+        // Async MoveNext: 1404 bytes, 76 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -66,11 +66,11 @@ class PostHousingExhibitionService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1688 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1628 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -82,7 +82,7 @@ class PostHousingExhibitionService
 
     public UniTask SendRandomVisitApi(Action<APICore<EmptyRequest, UserMysekaiHousingExhibitionEntryResponse>> onFinish, Action onInterruption)
     {
-        // Async MoveNext: 1452 bytes, 79 blocks, 31 conditional branches.
+        // Async MoveNext: 1396 bytes, 76 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -92,11 +92,11 @@ class PostHousingExhibitionService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1680 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1620 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

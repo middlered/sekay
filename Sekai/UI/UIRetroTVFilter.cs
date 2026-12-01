@@ -67,21 +67,12 @@ class UIRetroTVFilter
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B10;
         UnityEngine.GameObject.GetComponentInParent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B6;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B7;
-
-    B5:
-        goto B8;
-
-    B6:
+        if (w8 != 0) goto B13;
         UnresolvedCall();
+
+    B13:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B5;
-
-    B7:
-
-    B8:
+        // cmp w0, #0
         UnityEngine.Shader.Find(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.Material>(/* … */);

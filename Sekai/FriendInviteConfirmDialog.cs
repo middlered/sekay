@@ -24,7 +24,7 @@ class FriendInviteConfirmDialog
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B5;
+        if (x22 == 0) goto B5;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -61,10 +61,10 @@ class FriendInviteConfirmDialog
 
     private void Initialize(Action onCancel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -82,7 +82,7 @@ class FriendInviteConfirmDialog
 
     private void OnFinishRegister(APICore<UserFriendInvitationCampaignRequest, UserFriendInvitationCampaignRegisterResponse> apiCore)
     {
-        // Generated implementations: 1, 60 bytes total.
+        // Generated implementations: 1, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

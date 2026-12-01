@@ -48,16 +48,16 @@ class GeneralTalkCategoryMysekaiPageCell
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         CharacterArchive.Mysekai.CharacterArchiveMysekaiCellCharacterIconView.Setup(/* … */);
-        if (x22 == 0) goto B22;
-        if (x8 == 0) goto B17;
+        if (x20 == 0) goto B22;
+        if (x8 == 0) goto B27;
         if ((w9 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
-        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B25;
 
     B12:
 
-    B13:
-        if (x20 == 0) goto B22;
+    B25:
+        if (x0 == 0) goto B22;
         // cmp x8, #0
         CharacterArchive.CharacterArchivePageCellTag.SetTag(/* … */);
         if (x0 == 0) goto B22;
@@ -65,8 +65,8 @@ class GeneralTalkCategoryMysekaiPageCell
         if (x0 != 0) goto B19;
         goto B22;
 
-    B17:
-        if (x20 == 0) goto B22;
+    B27:
+        if (x0 == 0) goto B22;
         CharacterArchive.CharacterArchivePageCellTag.Hide(/* … */);
         if (x0 == 0) goto B22;
 

@@ -6,10 +6,10 @@ class StateMachine<__Il2CppFullySharedGenericType>
     public StateMachine(int capacity = 4)
     {
         CallConstructor<System.Object>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -59,7 +59,7 @@ class StateMachine<__Il2CppFullySharedGenericType>
 
     B2:
         UnresolvedCall();
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B47;
         UnresolvedCall();
         if (x25 == 0) goto B45;
         if (x9 == 0) goto B8;
@@ -78,7 +78,7 @@ class StateMachine<__Il2CppFullySharedGenericType>
     B10:
         CallIndirect(x8);
 
-    B11:
+    B47:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -95,9 +95,9 @@ class StateMachine<__Il2CppFullySharedGenericType>
         // cmp w8, #0
         UnresolvedCall();
         if (x25 == 0) goto B45;
-        if ((w9 & (1UL << 31)) != 0) goto B18;
+        if ((w9 & (1UL << 31)) != 0) goto B48;
 
-    B18:
+    B48:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -259,7 +259,7 @@ class StateMachine<__Il2CppFullySharedGenericType>
 
     B2:
         UnresolvedCall();
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B13;
         UnresolvedCall();
         if (x21 == 0) goto B12;
         if (x9 == 0) goto B8;
@@ -278,7 +278,7 @@ class StateMachine<__Il2CppFullySharedGenericType>
     B10:
         CallIndirect(x8);
 
-    B11:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
@@ -364,10 +364,10 @@ class StateMachine<__Il2CppFullySharedGenericType>
 
     public List<IState> get_StateList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         if (x0 == 0) goto B4;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;

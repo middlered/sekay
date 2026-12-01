@@ -69,15 +69,15 @@ class UIPartsBondsHonorImage
         UnresolvedCall();
 
     B6:
-        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B33;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
-    B9:
+    B33:
         UnresolvedCall();
-        // cmp w20, #4
-        // ccmp w20, #2, #4, ne
+        // cmp w19, #4
+        // ccmp w19, #2, #4, ne
         if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
@@ -148,7 +148,7 @@ class UIPartsBondsHonorImage
 
     B2:
         if (x8 != 0) goto B6;
-        goto B8;
+        goto B12;
 
     B4:
         UnresolvedCall();
@@ -156,20 +156,20 @@ class UIPartsBondsHonorImage
 
     B5:
         UnresolvedCall();
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B12;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
-    B8:
+    B12:
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B14;
         TailCall(UnityEngine.Object.Destroy);
 
-    B10:
+    B14:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -212,15 +212,15 @@ class UIPartsBondsHonorImage
 
     public void SetScale(UIPartsHonorImage.Size sizeType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -265,19 +265,19 @@ class UIPartsBondsHonorImage
         AtlasImage.set_SpriteName(/* … */);
         if (x0 == 0) goto B56;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
 
-    B14:
-        if (x21 == 0) goto B56;
+    B65:
+        if (x0 == 0) goto B56;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B56;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
 
-    B18:
-        if (x21 == 0) goto B56;
+    B69:
+        if (x0 == 0) goto B56;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B56;
         _ = UnityEngine.UI.Graphic.rectTransform;
@@ -299,19 +299,19 @@ class UIPartsBondsHonorImage
         AtlasImage.set_SpriteName(/* … */);
         if (x0 == 0) goto B56;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
 
-    B31:
-        if (x21 == 0) goto B56;
+    B73:
+        if (x0 == 0) goto B56;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B56;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
 
-    B35:
-        if (x21 == 0) goto B56;
+    B77:
+        if (x0 == 0) goto B56;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B56;
         _ = UnityEngine.UI.Graphic.rectTransform;
@@ -319,11 +319,11 @@ class UIPartsBondsHonorImage
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x0 == 0) goto B56;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
 
-    B41:
-        if (x21 == 0) goto B56;
+    B81:
+        if (x0 == 0) goto B56;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x0 == 0) goto B56;
         _ = UnityEngine.Component.gameObject;
@@ -361,10 +361,10 @@ class UIPartsBondsHonorImage
     B57:
         if (x0 == 0) goto B56;
         _ = MasterBondsHonor.Rarity;
-        if (w8 != 0) goto B60;
+        if (w9 != 0) goto B85;
         UnresolvedCall();
 
-    B60:
+    B85:
         HonorUtility.GetFrameSpriteName(/* … */);
         if (x20 == 0) goto B56;
         TailCall(Sekai.AtlasImage.set_SpriteName);
@@ -405,10 +405,10 @@ class UIPartsBondsHonorImage
 
     public Vector2 get_SizeDelta()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B5;
         // cmp x9, x8
@@ -436,11 +436,11 @@ class UIPartsBondsHonorImage
 
     public void set_Enabled(bool value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnityEngine.Behaviour.set_enabled(/* … */);
         _ = UnityEngine.Behaviour.enabled;
         if (w0 == 0) goto B8;
@@ -451,7 +451,7 @@ class UIPartsBondsHonorImage
         if (x20 == 0) goto B14;
         CallIndirect(x9);
         if (x0 == 0) goto B14;
-        goto B13;
+        goto B20;
 
     B8:
         if (w8 != 0) goto B10;
@@ -462,7 +462,7 @@ class UIPartsBondsHonorImage
         CallIndirect(x9);
         if (x0 == 0) goto B14;
 
-    B13:
+    B20:
         TailCall(Sekai.UIPartsHonorLevel.set_Color);
 
     B14:

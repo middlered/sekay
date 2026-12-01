@@ -5,10 +5,10 @@ class MultiRoomMatchingOrganizer
 {
     public MultiRoomMatchingOrganizer()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.MultiLive.Base.BaseMatchingOrganizer<object, object>..ctor);
     }
 
@@ -20,7 +20,7 @@ class MultiRoomMatchingOrganizer
 
     private void CreatePrivateRoom(MultiRoomMatchingOrganizer.CreatePrivateRoomRequest createPrivateRoomRequest)
     {
-        // Generated implementations: 4, 1504 bytes total.
+        // Generated implementations: 4, 1532 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -59,7 +59,7 @@ class MultiRoomMatchingOrganizer
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x23 == 0) goto B8;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -145,10 +145,10 @@ class MultiRoomMatchingOrganizer
         _ = System.Threading.CancellationTokenSource.Token;
         UnresolvedCall();
         if (x19 == 0) goto B14;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B13:
+    B16:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -163,7 +163,7 @@ class MultiRoomMatchingOrganizer
 
     private void JoinPrivateRoom(int roomNumber, Action onJoinComplete, Action<ErrorReason> onMatchingFailed)
     {
-        // Generated implementations: 2, 1484 bytes total.
+        // Generated implementations: 2, 1452 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -190,7 +190,7 @@ class MultiRoomMatchingOrganizer
         _ = UnityEngine.Application.internetReachability;
         if (w0 == 0) goto B8;
 
-    B5:
+    B12:
         UnresolvedCall();
         CallConstructor<GetPrivateRoomNumberAPI>(/* … */);
         _ = APIExecutor.Instance;
@@ -198,14 +198,14 @@ class MultiRoomMatchingOrganizer
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B11;
+        if (x23 == 0) goto B11;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         goto B10;
 
     B7:
         UnresolvedCall();
         _ = UnityEngine.Application.internetReachability;
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B12;
 
     B8:
         if (x8 == 0) goto B10;
@@ -295,7 +295,7 @@ class MultiRoomMatchingOrganizer
 
     protected override UniTask PublishReserveRoomRequest(IPrivateRoomCreateRequest request, IReserveRoomHandler resultHandler)
     {
-        // Async MoveNext: 1560 bytes, 94 blocks, 40 conditional branches.
+        // Async MoveNext: 1548 bytes, 93 blocks, 39 conditional branches.
         // Async call: Sekai.MultiLive.MultiLiveRoomMatchingController.ReserveRoom x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
@@ -303,11 +303,11 @@ class MultiRoomMatchingOrganizer
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1572 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1560 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

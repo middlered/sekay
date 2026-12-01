@@ -87,10 +87,10 @@ class SideStoryEpisodeSelectContentView
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B11;
         UI.UITextureLoader.LoadSync(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
         ColorUtility.GetCharacterColor(/* … */);
         if (x19 == 0) goto B11;
         CallIndirect(x9);

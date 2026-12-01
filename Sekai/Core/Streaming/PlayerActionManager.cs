@@ -89,10 +89,10 @@ class PlayerActionManager
         // Async call: UnityEngine.ParticleSystem.get_main x1
         // Async call: UnityEngine.ParticleSystem.MainModule.set_loop x1
         // Generated implementations: 3, 1516 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -251,7 +251,7 @@ class PlayerActionManager
     B2:
         if ((w21 & (1UL << 0)) != 0) goto B4;
         // cmp w8, #5
-        if (ArmCondition.GE) goto B19;
+        if (ArmCondition.GE) goto B51;
 
     B4:
         if (x19 == 0) goto B46;
@@ -267,39 +267,39 @@ class PlayerActionManager
         AssetBundleUtility.LoadGameObject(/* … */);
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
-        goto B43;
+        if ((w0 & (1UL << 0)) == 0) goto B48;
+        goto B61;
 
     B12:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B43;
+        if ((w0 & (1UL << 0)) != 0) goto B61;
 
-    B13:
-        if (w8 != 0) goto B15;
+    B48:
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
 
-    B15:
+    B49:
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B21;
+        if (ArmCondition.LE) goto B52;
         goto B24;
 
-    B19:
+    B51:
         _ = UnityEngine.Time.realtimeSinceStartup;
         UnresolvedCall();
         if (x20 == 0) goto B46;
         System.Collections.Generic.Stack<__Il2CppFullySharedGenericType>.Push(/* … */);
-        goto B43;
+        goto B61;
 
-    B21:
-        if (w8 != 0) goto B23;
+    B52:
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
 
-    B23:
+    B53:
 
     B24:
         _ = UnityEngine.Component.transform;
@@ -313,18 +313,18 @@ class PlayerActionManager
         if (x0 == 0) goto B46;
         UnityEngine.Transform.set_position(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
 
-    B30:
-        if (x24 == 0) goto B46;
+    B56:
+        if (x0 == 0) goto B46;
         UnityEngine.Transform.set_localRotation(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
 
-    B33:
-        if (x24 == 0) goto B46;
+    B59:
+        if (x0 == 0) goto B46;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.GameObject.transform;
         _ = UnityEngine.GameObject.transform;
@@ -339,17 +339,17 @@ class PlayerActionManager
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B46;
         _ = ApplicationLocalSettings.VirtualLiveItemSE;
-        if (w0 == 0) goto B43;
+        if (w0 == 0) goto B61;
         VirtualLiveSoundDefine.GetVirtualLiveItemSEDefine(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B46;
         CP.CRI.CriCore<object>.ExistsCueName(/* … */);
-        if (w0 == 0) goto B43;
+        if (w0 == 0) goto B61;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B46;
         TailCall(Sekai.SoundManager.PlaySEOneShot);
 
-    B43:
+    B61:
         return;
 
     B44:
@@ -526,18 +526,14 @@ class PlayerActionManager
 
     private void UnloadItemBundle(ref string itemBundleName)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B4;
-
-    B2:
         return;
-
-    B3:
-        UnresolvedCall();
-        UnresolvedCall();
-        System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B2;
 
     B4:
         if (w8 != 0) goto B6;
@@ -553,18 +549,18 @@ class PlayerActionManager
         if (x1 == 0) goto B8;
         _ = MasterVirtualItem.EffectExpressionType;
         // cmp w0, #1
-        if (ArmCondition.EQ) goto B4;
-        if (w0 != 0) goto B7;
+        if (ArmCondition.EQ) goto B11;
+        if (w0 != 0) goto B13;
         TailCall(Sekai.Core.Streaming.PlayerActionManager.ThrowItem);
 
-    B4:
-        if (w8 != 0) goto B6;
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B6:
+    B12:
         TailCall(Sekai.Core.Streaming.PlayerActionManager.SpawnItem);
 
-    B7:
+    B13:
         return;
 
     B8:

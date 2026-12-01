@@ -41,19 +41,13 @@ class MysekaiPlayerStatusUpdateDialog
 
     private void SetupDiff(MysekaiPlayerStatusUpdateDialog.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        if (x0 == 0) goto B18;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B18;
-        TailCall(UnityEngine.GameObject.SetActive);
-
-    B6:
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B25;
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B18;
@@ -68,19 +62,21 @@ class MysekaiPlayerStatusUpdateDialog
         CallIndirect(x9);
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.transform;
-        if (w8 == 0) goto B16;
-        if (x19 == 0) goto B17;
-
-    B15:
-        // cmp x9, x8
-        TailCall(UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate);
-
-    B16:
+        if (w9 != 0) goto B22;
         UnresolvedCall();
-        if (x19 != 0) goto B15;
 
-    B17:
+    B22:
+        if (x0 == 0) goto B24;
+        // cmp x9, x8
+
+    B24:
         TailCall(UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate);
+
+    B25:
+        if (x0 == 0) goto B18;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B18;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B18:
         UnresolvedCall();

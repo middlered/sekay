@@ -5,15 +5,15 @@ class LiveReward
 {
     public LiveReward()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.Result.ResultScreenBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void AddLimitedRewardThumbnails(LimitedTermScoreRankRewardResult[] limitedRewards)
@@ -43,23 +43,23 @@ class LiveReward
         if (x23 == 0) goto B39;
         _ = LimitedTermScoreRankRewardResult.ScoreRankRewardType;
         // cmp w0, #2
-        if (ArmCondition.EQ) goto B12;
-        // cmp w0, #1
         if (ArmCondition.EQ) goto B14;
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B12;
         if (w0 != 0) goto B16;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
-        goto B24;
+        goto B41;
 
     B12:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
-        goto B24;
+        goto B41;
 
     B14:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
-        goto B24;
+        goto B41;
 
     B16:
         _ = LimitedTermScoreRankRewardResult.ScoreRankRewardType;
@@ -86,8 +86,8 @@ class LiveReward
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
 
-    B24:
-        if (x19 == 0) goto B39;
+    B41:
+        if (x27 == 0) goto B39;
         // cmp w8, #1
         if (ArmCondition.LT) goto B5;
 
@@ -168,7 +168,7 @@ class LiveReward
 
     public void PlayEndAnimation(CancellationToken token)
     {
-        // Generated implementations: 1, 12 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -213,10 +213,10 @@ class LiveReward
         // Async call: Sekai.UIPartsGaugeExp.SetupAsync x1
         // Async call: Sekai.UIPartsGaugeExp.EaseInfo..ctor x1
         // Generated implementations: 2, 1096 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -232,10 +232,10 @@ class LiveReward
         // Async call: Sekai.LiveResultLiveMission.LiveMissionPointAnimationProcess x1
         // Async call: Sekai.LiveResultLiveMission.SetFinalDisplay x1
         // Generated implementations: 2, 884 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -246,7 +246,7 @@ class LiveReward
 
     private UniTask PlayRewardAnimationAsync(CancellationToken token)
     {
-        // Async MoveNext: 2532 bytes, 145 blocks, 56 conditional branches.
+        // Async MoveNext: 2492 bytes, 141 blocks, 53 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: DG.Tweening.DOVirtual.Float x1
@@ -260,11 +260,11 @@ class LiveReward
         // Async call: System.Int32.ToString x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: System.TimeSpan.FromSeconds x2
-        // Generated implementations: 3, 2652 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2612 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -275,23 +275,24 @@ class LiveReward
 
     public UniTask PlayStartAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1952 bytes, 82 blocks, 26 conditional branches.
+        // Async MoveNext: 1952 bytes, 83 blocks, 27 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: DG.Tweening.ShortcutExtensions.DOLocalMoveX x1
         // Async call: DG.Tweening.TweenCallback..ctor x1
         // Async call: DG.Tweening.TweenSettingsExtensions.OnComplete<object> x1
-        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
+        // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Component.get_transform x5
+        // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Transform.get_localPosition x3
         // Async call: UnityEngine.Transform.set_localPosition x1
         // Generated implementations: 3, 1968 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -322,7 +323,7 @@ class LiveReward
         if (x0 == 0) goto B50;
         MasterDataManager.GetMasterBoost(/* … */);
         if (x0 == 0) goto B50;
-        if (x0 == 0) goto B50;
+        if (x8 == 0) goto B50;
         UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
         UnresolvedCall();

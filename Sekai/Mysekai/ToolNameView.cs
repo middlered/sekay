@@ -143,7 +143,7 @@ class ToolNameView
         if (x0 == 0) goto B15;
         CallIndirect(x9);
         _ = UnityEngine.Component.transform;
-        // fcmp s8, s0
+        // fcmp s8, s1
         if (ArmCondition.PL) goto B10;
         if (x0 == 0) goto B15;
         // cmp x9, x8

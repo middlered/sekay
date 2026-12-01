@@ -31,15 +31,16 @@ class ShaderPropertyGroup
 
     private void LateUpdate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        if (w8 == 0) goto B19;
+    B30:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
 
     B4:
         if (x0 == 0) goto B23;
@@ -48,25 +49,25 @@ class ShaderPropertyGroup
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B33;
 
-    B10:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+    B32:
+        if ((w9 & (1UL << 0)) != 0) goto B33;
 
     B11:
         UnresolvedCall();
 
-    B12:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
-        if (w9 == 0) goto B15;
+        if ((w9 & (1UL << 0)) == 0) goto B34;
         if (x8 == 0) goto B20;
 
-    B15:
-        if (w9 == 0) goto B6;
+    B34:
+        if ((w9 & (1UL << 0)) == 0) goto B6;
         if (x8 == 0) goto B21;
         goto B6;
 

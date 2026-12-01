@@ -5,7 +5,7 @@ class CharacterArchiveAnotherVocalCell.ViewData
 {
     public ViewData(int musicVocalId)
     {
-        // Generated implementations: 2, 76 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -32,27 +32,27 @@ class CharacterArchiveAnotherVocalCell.ViewData
         MasterDataManager.GetMasterMusicAll(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B31;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B8:
-        if (x23 != 0) goto B12;
-        if (w9 != 0) goto B11;
+    B32:
+        if (x1 != 0) goto B34;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B11:
+    B33:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B34:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B14:
+    B36:
         MusicUtility.GetJacketVariableResourceInfo(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -71,7 +71,7 @@ class CharacterArchiveAnotherVocalCell.ViewData
 
     B20:
         if (x8 == 0) goto B31;
-        if (w8 == 0) goto B25;
+        if (w9 == 0) goto B39;
         TimeUtility.IsPassedCurrentTime(/* … */);
         if (w0 == 0) goto B26;
 
@@ -81,7 +81,7 @@ class CharacterArchiveAnotherVocalCell.ViewData
         // cmp w0, #1
         goto B27;
 
-    B25:
+    B39:
         UnresolvedCall();
         TimeUtility.IsPassedCurrentTime(/* … */);
         if (w0 != 0) goto B23;

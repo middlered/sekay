@@ -41,9 +41,8 @@ class RoadEditState
         if (ArmCondition.EQ) goto B80;
         // cmp w10, #0x10, lsl #12
         if (ArmCondition.LO) goto B80;
-        // cmp w9, #1
 
-    B6:
+    B87:
         goto B9;
 
     B7:
@@ -51,22 +50,22 @@ class RoadEditState
 
     B8:
         // cmp w26, w8
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B105;
 
     B9:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B88;
         UnresolvedCall();
 
-    B11:
+    B88:
         CallConstructor<Mysekai.GridPosition>(/* … */);
         if (x8 == 0) goto B81;
         if (x0 == 0) goto B81;
         Mysekai.MysekaiSiteModel.GetTileData(/* … */);
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B89;
         UnresolvedCall();
 
-    B15:
-        // tst x19, #0xff
+    B89:
+        // tst x23, #0xff
         if (ArmCondition.EQ) goto B79;
         if (w8 == 0) goto B19;
         _ = Mysekai.TileData.IsJointExists;
@@ -79,10 +78,10 @@ class RoadEditState
         if (w0 == 0) goto B8;
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B90;
         UnresolvedCall();
 
-    B22:
+    B90:
         Mysekai.GridPosition.op_Equality(/* … */);
         if (w0 == 0) goto B36;
         if (w8 != 0) goto B25;
@@ -96,27 +95,19 @@ class RoadEditState
     B27:
         Mysekai.GridPosition.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B36;
-        if (w8 == 0) goto B57;
-        if (w21 == 0) goto B58;
+        if (w8 == 0) goto B97;
+        if (x21 != 0) goto B98;
 
-    B30:
-        if (w8 != 0) goto B32;
-        UnresolvedCall();
-
-    B32:
-        if (x8 == 0) goto B81;
-        if (x8 == 0) goto B81;
-        // cmp w21, w9
-        if (ArmCondition.HS) goto B82;
+    B92:
         goto B59;
 
     B36:
-        if (w8 != 0) goto B38;
+        if (w8 != 0) goto B93;
         UnresolvedCall();
 
-    B38:
-        if (w21 == 0) goto B81;
-        if (w8 != 0) goto B41;
+    B93:
+        if (x21 == 0) goto B81;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
     B41:
@@ -130,12 +121,12 @@ class RoadEditState
     B46:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 == 0) goto B7;
-        if ((w9 & (1UL << 0)) != 0) goto B50;
+        if ((w9 & (1UL << 0)) != 0) goto B95;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B51;
         goto B52;
 
-    B50:
+    B95:
         if ((w9 & (1UL << 0)) != 0) goto B52;
 
     B51:
@@ -149,17 +140,25 @@ class RoadEditState
         Mysekai.FixtureManager.GetFixture(/* … */);
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B46;
-        if (x19 == 0) goto B65;
+        if (x23 == 0) goto B65;
         _ = Mysekai.FixtureController.FixtureId;
         // cmp w0, w20
         if (ArmCondition.EQ) goto B46;
         goto B78;
 
-    B57:
+    B97:
         UnresolvedCall();
-        if (w21 != 0) goto B30;
+        if (x21 == 0) goto B92;
 
-    B58:
+    B98:
+        if ((w8 & (1UL << 0)) != 0) goto B100;
+        UnresolvedCall();
+
+    B100:
+        if (x8 == 0) goto B81;
+        if (x8 == 0) goto B81;
+        // cmp w21, w9
+        if (ArmCondition.HS) goto B82;
 
     B59:
         if (w8 == 0) goto B62;
@@ -194,12 +193,12 @@ class RoadEditState
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B84;
+        if (x23 != 0) goto B84;
         goto B8;
 
-    B76:
-        // cmp w12, w11
-        if (ArmCondition.NE) goto B6;
+    B105:
+        // cmp w9, w11
+        if (ArmCondition.NE) goto B87;
         goto B80;
 
     B78:
@@ -246,87 +245,86 @@ class RoadEditState
     B2:
         if (x22 == 0) goto B80;
         if (ArmCondition.EQ) goto B7;
-        // cmp w11, #0x10, lsl #12
-        if (ArmCondition.HS) goto B8;
+        // cmp w10, #0x10, lsl #12
+        if (ArmCondition.HS) goto B87;
 
     B5:
         if (w20 == 0) goto B7;
-        // cmp w11, #0x10, lsl #12
-        if (ArmCondition.HS) goto B70;
+        // cmp w10, #0x10, lsl #12
+        if (ArmCondition.HS) goto B105;
 
     B7:
         goto B69;
 
-    B8:
-        // cmp w10, #1
+    B87:
 
-    B9:
+    B88:
         goto B12;
 
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B11:
-        // cmp w23, w8
-        if (ArmCondition.EQ) goto B65;
+    B89:
+        // cmp w25, w8
+        if (ArmCondition.EQ) goto B104;
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B90;
         UnresolvedCall();
 
-    B14:
+    B90:
         CallConstructor<Mysekai.GridPosition>(/* … */);
         if (x8 == 0) goto B80;
         if (x0 == 0) goto B80;
         Mysekai.MysekaiSiteModel.GetTileData(/* … */);
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B91;
         UnresolvedCall();
 
-    B18:
-        // tst x20, #0xff
+    B91:
+        // tst x23, #0xff
         if (ArmCondition.EQ) goto B68;
         if (w8 == 0) goto B22;
         _ = Mysekai.TileData.IsJointExists;
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B89;
         goto B23;
 
     B22:
         UnresolvedCall();
         _ = Mysekai.TileData.IsJointExists;
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B89;
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B92;
         UnresolvedCall();
 
-    B25:
+    B92:
         Mysekai.GridPosition.op_Equality(/* … */);
-        if (w0 == 0) goto B31;
+        if (w0 == 0) goto B95;
         if (w8 != 0) goto B28;
         UnresolvedCall();
 
     B28:
         _ = Mysekai.TileData.Center;
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B93;
         UnresolvedCall();
 
-    B30:
+    B93:
         Mysekai.GridPosition.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B68;
 
-    B31:
-        if (w8 != 0) goto B33;
+    B95:
+        if (w8 != 0) goto B96;
         UnresolvedCall();
 
-    B33:
-        if (w27 == 0) goto B80;
-        if (w8 != 0) goto B36;
+    B96:
+        if (x20 == 0) goto B80;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
     B36:
         if (x8 == 0) goto B80;
         if (x8 == 0) goto B80;
-        // cmp w27, w9
+        // cmp w20, w9
         if (ArmCondition.HS) goto B81;
         if (x0 == 0) goto B80;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -334,12 +332,12 @@ class RoadEditState
     B41:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 == 0) goto B10;
-        if ((w9 & (1UL << 0)) != 0) goto B45;
+        if ((w9 & (1UL << 0)) != 0) goto B100;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B46;
         goto B47;
 
-    B45:
+    B100:
         if ((w9 & (1UL << 0)) != 0) goto B47;
 
     B46:
@@ -353,7 +351,7 @@ class RoadEditState
         Mysekai.FixtureManager.GetFixture(/* … */);
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B41;
-        if (x20 == 0) goto B53;
+        if (x23 == 0) goto B53;
         _ = Mysekai.FixtureController.FixtureId;
         // cmp w0, w21
         if (ArmCondition.EQ) goto B41;
@@ -366,30 +364,28 @@ class RoadEditState
     B53:
         UnresolvedCall();
         goto B82;
-        goto B59;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-
-    B59:
+        goto B102;
         goto B62;
-        goto B61;
+        goto B62;
+        goto B62;
+        goto B62;
 
-    B61:
+    B102:
+        goto B62;
+        goto B62;
 
     B62:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B84;
+        if (ArmCondition.NE) goto B110;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B11;
-        goto B83;
+        if (x23 == 0) goto B89;
+        goto B109;
 
-    B65:
-        // cmp w12, w9
-        if (ArmCondition.NE) goto B9;
+    B104:
+        // cmp w9, w8
+        if (ArmCondition.NE) goto B88;
         goto B5;
 
     B67:
@@ -400,8 +396,7 @@ class RoadEditState
     B69:
         return Result();
 
-    B70:
-        // cmp w10, #1
+    B105:
 
     B71:
 
@@ -421,9 +416,9 @@ class RoadEditState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B68;
-        // cmp w19, w23
+        // cmp w8, w23
         if (ArmCondition.NE) goto B72;
-        // cmp w20, w9
+        // cmp w20, w8
         if (ArmCondition.NE) goto B71;
         goto B69;
 
@@ -435,10 +430,10 @@ class RoadEditState
 
     B82:
 
-    B83:
+    B109:
         UnresolvedCall();
 
-    B84:
+    B110:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -469,10 +464,10 @@ class RoadEditState
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -512,7 +507,6 @@ class RoadEditState
 
     B7:
         if (x9 == 0) goto B77;
-        // cmp w8, #1
         goto B10;
 
     B9:
@@ -525,51 +519,51 @@ class RoadEditState
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B12:
-        // cmp w28, w8
+    B83:
+        // cmp w21, w8
         if (ArmCondition.EQ) goto B9;
 
     B13:
         CallConstructor<Mysekai.GridPosition>(/* … */);
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B84;
         UnresolvedCall();
 
-    B15:
+    B84:
         Mysekai.GridPosition.op_Addition(/* … */);
         Mysekai.GridData.GetTileData(/* … */);
-        if (w8 == 0) goto B18;
-        if (w24 != 0) goto B19;
-        goto B12;
+        if (w8 == 0) goto B86;
+        if (x28 == 0) goto B83;
+        goto B87;
 
-    B18:
+    B86:
         UnresolvedCall();
-        if (w24 == 0) goto B12;
+        if (x28 == 0) goto B83;
 
-    B19:
-        if (w8 != 0) goto B21;
+    B87:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
         if (x0 == 0) goto B75;
         Mysekai.TileDataPool.IsKeyExist(/* … */);
-        if (w0 == 0) goto B12;
-        if (w8 != 0) goto B25;
+        if (w0 == 0) goto B83;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
     B25:
         if (x0 == 0) goto B75;
         Mysekai.TileDataPool.IsJointValueExist(/* … */);
-        if (w0 == 0) goto B12;
-        if (w8 == 0) goto B31;
-        if (w8 == 0) goto B32;
+        if (w0 == 0) goto B83;
+        if (w8 == 0) goto B90;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
 
     B29:
         if (x8 != 0) goto B33;
         goto B75;
 
-    B31:
+    B90:
         UnresolvedCall();
-        if (w8 != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
 
     B32:
         UnresolvedCall();
@@ -577,7 +571,7 @@ class RoadEditState
 
     B33:
         if (x8 == 0) goto B75;
-        // cmp w24, w9
+        // cmp w28, w9
         if (ArmCondition.HS) goto B76;
         if (x0 == 0) goto B75;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -585,12 +579,12 @@ class RoadEditState
     B37:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B92;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B42;
         goto B43;
 
-    B41:
+    B92:
         if ((w9 & (1UL << 0)) != 0) goto B43;
 
     B42:
@@ -613,7 +607,7 @@ class RoadEditState
         if ((w0 & (1UL << 0)) != 0) goto B37;
         _ = Mysekai.FixtureController.FixtureId;
         _ = Mysekai.FixtureController.FixtureId;
-        // cmp w20, w0
+        // cmp w24, w0
         if (ArmCondition.NE) goto B52;
         _ = Mysekai.FixtureController.Center;
         if (w8 != 0) goto B51;
@@ -632,34 +626,34 @@ class RoadEditState
 
     B55:
         UnresolvedCall();
-        goto B80;
+        goto B96;
 
     B56:
         UnresolvedCall();
-        goto B80;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
+        goto B96;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
 
-    B72:
+    B94:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B81;
+        if (ArmCondition.NE) goto B97;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B12;
+        if (x24 == 0) goto B83;
         UnresolvedCall();
 
     B75:
@@ -677,9 +671,9 @@ class RoadEditState
         Mysekai.GridPosition.op_Addition(/* … */);
         UnresolvedCall();
 
-    B80:
+    B96:
 
-    B81:
+    B97:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -696,10 +690,10 @@ class RoadEditState
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -710,7 +704,7 @@ class RoadEditState
 
     private IEnumerable<FixtureController> GetFixturesWithoutRoad()
     {
-        // Generated implementations: 1, 124 bytes total.
+        // Generated implementations: 1, 152 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -771,10 +765,10 @@ class RoadEditState
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B4:
+    B37:
         UnityEngine.Physics.RaycastAll(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B23;
@@ -790,12 +784,12 @@ class RoadEditState
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -914,7 +908,7 @@ class RoadEditState
 
     public override FixtureController GetTouchedFixture(Ray ray)
     {
-        // Generated implementations: 2, 220 bytes total.
+        // Generated implementations: 2, 248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -955,12 +949,12 @@ class RoadEditState
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B75:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -1064,43 +1058,43 @@ class RoadEditState
         UnresolvedCall();
 
     B47:
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
 
-    B70:
+    B76:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B74;
+        if (ArmCondition.NE) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B73;
+        if (x19 != 0) goto B78;
         goto B33;
 
-    B73:
+    B78:
         UnresolvedCall();
 
-    B74:
+    B79:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1108,15 +1102,15 @@ class RoadEditState
 
     private void HideActionSelector(UpdateEditActionSelectorEventData.ContentListSetType setType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1148,21 +1142,21 @@ class RoadEditState
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B7;
+        if (x19 == 0) goto B13;
         _ = Mysekai.FixtureController.FixtureId;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B12;
         Mysekai.MysekaiFixtureUtility.IsRoad(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B13;
 
-    B5:
+    B11:
         TailCall(Sekai.Mysekai.FixtureController.CanCleanUp);
 
-    B6:
+    B12:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsRoad(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B11;
 
-    B7:
+    B13:
         return Result();
     }
 
@@ -1175,38 +1169,33 @@ class RoadEditState
     B2:
         if (x0 == 0) goto B24;
         Mysekai.RoadEditStateMachine.GetCurrentIRoadEditState(/* … */);
-        if (x0 == 0) goto B11;
-        if (x9 == 0) goto B8;
+        if (x0 == 0) goto B29;
+        if (x9 == 0) goto B27;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B27:
         UnresolvedCall();
-        goto B10;
+        goto B28;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B28:
+        CallIndirect(x9);
 
-    B11:
-        if (w8 == 0) goto B14;
-        if (w8 != 0) goto B15;
-
-    B13:
-        return;
-
-    B14:
+    B29:
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
-        if (w8 == 0) goto B13;
 
-    B15:
+    B31:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         if (x8 == 0) goto B24;
         if (x8 == 0) goto B24;
-        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B23;
         if (x0 == 0) goto B24;
         Mysekai.RoadEditModel.ClearTargetData(/* … */);
         if (x8 == 0) goto B24;
@@ -1215,6 +1204,8 @@ class RoadEditState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
         if (x8 == 0) goto B24;
+
+    B23:
         return;
 
     B24:
@@ -1230,21 +1221,21 @@ class RoadEditState
         if (x0 == 0) goto B11;
         Mysekai.RoadEditStateMachine.GetCurrentIRoadEditState(/* … */);
         if (x0 == 0) goto B9;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B13;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B14;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B13:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
     B9:
         return;
 
-    B10:
+    B14:
         TailJumpIndirect(x2);
 
     B11:
@@ -1253,7 +1244,7 @@ class RoadEditState
 
     public override UniTask OnClickFixtureSelectCell(FixtureSelectorEventData eventData, CancellationToken ct)
     {
-        // Async MoveNext: 2428 bytes, 178 blocks, 72 conditional branches.
+        // Async MoveNext: 2328 bytes, 172 blocks, 66 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FixtureSelectorEventData.get_FixtureId x3
         // Async call: Sekai.Mysekai.LayoutEditorStateBase.UnSelectFixture x1
@@ -1265,11 +1256,11 @@ class RoadEditState
         // Async call: Sekai.Mysekai.TutorialGuideController.UpdateGuideStatus x1
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.Transform.get_position x2
-        // Generated implementations: 2, 2440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2340 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1288,21 +1279,21 @@ class RoadEditState
         if (x0 == 0) goto B13;
         Mysekai.RoadEditStateMachine.GetCurrentIRoadEditState(/* … */);
         if (x0 == 0) goto B11;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B15;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B15:
         UnresolvedCall();
-        goto B10;
+        goto B16;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B16:
+        CallIndirect(x9);
 
     B11:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1323,21 +1314,21 @@ class RoadEditState
         if (x0 == 0) goto B12;
         Mysekai.RoadEditStateMachine.GetCurrentIRoadEditState(/* … */);
         if (x0 == 0) goto B11;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B14;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B14:
         UnresolvedCall();
-        goto B10;
+        goto B15;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B15:
+        CallIndirect(x9);
 
     B11:
         return;
@@ -1355,21 +1346,21 @@ class RoadEditState
         if (x0 == 0) goto B12;
         Mysekai.RoadEditStateMachine.GetCurrentIRoadEditState(/* … */);
         if (x0 == 0) goto B11;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B14;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B14:
         UnresolvedCall();
-        goto B10;
+        goto B15;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B15:
+        CallIndirect(x9);
 
     B11:
         return;
@@ -1407,17 +1398,17 @@ class RoadEditState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B16;
+        if (x21 == 0) goto B16;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B16;
+        if (x21 == 0) goto B16;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B16;
+        if (x21 == 0) goto B16;
         Mysekai.EventDispatcher.Register(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.ChangeEditLayoutEventData>(/* … */);
@@ -1448,17 +1439,17 @@ class RoadEditState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         Mysekai.EventDispatcher.Remove(/* … */);
         if (x0 == 0) goto B13;
         Mysekai.RoadEditModel.ClearPlanningData(/* … */);
@@ -1485,21 +1476,21 @@ class RoadEditState
         if (x0 == 0) goto B12;
         Mysekai.RoadEditStateMachine.GetCurrentIRoadEditState(/* … */);
         if (x0 == 0) goto B11;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B14;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B14:
         UnresolvedCall();
-        goto B10;
+        goto B15;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B15:
+        CallIndirect(x9);
 
     B11:
         return;
@@ -1517,21 +1508,21 @@ class RoadEditState
         if (x0 == 0) goto B11;
         Mysekai.RoadEditStateMachine.GetCurrentIRoadEditState(/* … */);
         if (x0 == 0) goto B9;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B13;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B14;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B13:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
     B9:
         return;
 
-    B10:
+    B14:
         TailJumpIndirect(x2);
 
     B11:
@@ -1574,23 +1565,21 @@ class RoadEditState
         if (x0 == 0) goto B12;
         Mysekai.RoadEditStateMachine.GetCurrentIRoadEditState(/* … */);
         if (x0 == 0) goto B9;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B14;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B14:
         UnresolvedCall();
-        goto B11;
+        TailJumpIndirect(x3);
 
     B9:
         return;
 
-    B10:
-
-    B11:
+    B15:
         TailJumpIndirect(x3);
 
     B12:
@@ -1606,23 +1595,21 @@ class RoadEditState
         if (x0 == 0) goto B12;
         Mysekai.RoadEditStateMachine.GetCurrentIRoadEditState(/* … */);
         if (x0 == 0) goto B9;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B14;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B14:
         UnresolvedCall();
-        goto B11;
+        TailJumpIndirect(x3);
 
     B9:
         return;
 
-    B10:
-
-    B11:
+    B15:
         TailJumpIndirect(x3);
 
     B12:
@@ -1638,23 +1625,21 @@ class RoadEditState
         if (x0 == 0) goto B12;
         Mysekai.RoadEditStateMachine.GetCurrentIRoadEditState(/* … */);
         if (x0 == 0) goto B9;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B14;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B14:
         UnresolvedCall();
-        goto B11;
+        TailJumpIndirect(x3);
 
     B9:
         return;
 
-    B10:
-
-    B11:
+    B15:
         TailJumpIndirect(x3);
 
     B12:
@@ -1671,13 +1656,14 @@ class RoadEditState
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B12;
 
     B5:
         return;
 
-    B6:
-        if (w8 == 0) goto B9;
+    B12:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B11;
         TailCall(Sekai.Mysekai.SiteLayoutEditor.ToggleOnShowFixture);
 
@@ -1709,18 +1695,18 @@ class RoadEditState
         if (x0 == 0) goto B14;
         Mysekai.RoadEditStateMachine.GetCurrentIRoadEditState(/* … */);
         if (x0 == 0) goto B5;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B16;
 
     B10:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B16:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B13:
+    B17:
         TailJumpIndirect(x2);
 
     B14:
@@ -1736,21 +1722,21 @@ class RoadEditState
         if (x0 == 0) goto B12;
         Mysekai.RoadEditStateMachine.GetCurrentIRoadEditState(/* … */);
         if (x0 == 0) goto B11;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B14;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B14:
         UnresolvedCall();
-        goto B10;
+        goto B15;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B15:
+        CallIndirect(x9);
 
     B11:
         return;
@@ -1784,12 +1770,12 @@ class RoadEditState
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -1848,31 +1834,31 @@ class RoadEditState
 
     B29:
         UnresolvedCall();
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
 
-    B43:
+    B48:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B46;
+        if (ArmCondition.NE) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
 
-    B46:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1900,21 +1886,21 @@ class RoadEditState
         if (x0 == 0) goto B86;
         _ = Mysekai.RoadEditModel.PlanningDataList;
         if (x0 == 0) goto B86;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B113;
 
     B9:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B12;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B113:
         UnresolvedCall();
-        goto B13;
+        goto B114;
 
     B12:
 
-    B13:
-        CallIndirect(x8);
+    B114:
+        CallIndirect(x9);
 
     B14:
         if (x22 == 0) goto B73;
@@ -2011,16 +1997,16 @@ class RoadEditState
         if (x8 == 0) goto B86;
         if (x0 == 0) goto B86;
         _ = Mysekai.MysekaiSiteModel.SiteId;
-        if (w8 != 0) goto B61;
+        if (w9 != 0) goto B117;
         UnresolvedCall();
 
-    B61:
+    B117:
         Mysekai.SiteLayoutUtility.UpdateConnectRoad(/* … */);
         Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
         Mysekai.RoadEditState.HideActionSelector(/* … */);
         Mysekai.LayoutEditorStateBase.RegisterLayoutCheckCallback(/* … */);
         if (x8 == 0) goto B86;
-        if (w9 == 0) goto B67;
+        if ((w9 & (1UL << 0)) == 0) goto B67;
         if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
 
@@ -2138,7 +2124,7 @@ class RoadEditState
         Mysekai.RoadEditState.HideActionSelector(/* … */);
         Mysekai.LayoutEditorStateBase.RegisterLayoutCheckCallback(/* … */);
         if (x8 == 0) goto B10;
-        if (w9 == 0) goto B6;
+        if ((w9 & (1UL << 0)) == 0) goto B6;
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2181,33 +2167,40 @@ class RoadEditState
         if (ArmCondition.LT) goto B24;
         goto B10;
 
-    B9:
-        // cmp x28, x8
+    B27:
+        Mysekai.MysekaiSiteView.RemoveFixture(/* … */);
+
+    B28:
+        // cmp x27, x8
         if (ArmCondition.GE) goto B24;
 
     B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
         Mysekai.FixtureManager.GetFixture(/* … */);
-        if (x0 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
+        if (x0 == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
         _ = Mysekai.FixtureController.FixtureId;
-        if (w8 == 0) goto B17;
+        if (w9 == 0) goto B33;
+
+    B31:
         Mysekai.MysekaiFixtureUtility.IsRoad(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B28;
         goto B18;
 
-    B17:
+    B32:
+        UnresolvedCall();
+        _ = Mysekai.FixtureController.FixtureId;
+        if (w9 != 0) goto B31;
+
+    B33:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsRoad(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B28;
 
     B18:
         Mysekai.FixtureController.CanCleanUp(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B28;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
         Mysekai.FixtureSiteLayoutedManager.RemoveSiteLayoutedData(/* … */);
@@ -2216,15 +2209,13 @@ class RoadEditState
         _ = Mysekai.FixtureController.CurrentGridSize;
         Mysekai.GridData.RemoveJointData(/* … */);
         if (x8 == 0) goto B25;
-        if (x0 == 0) goto B25;
-        Mysekai.MysekaiSiteView.RemoveFixture(/* … */);
-        goto B9;
-
-    B24:
-        return;
+        if (x0 != 0) goto B27;
 
     B25:
         UnresolvedCall();
+
+    B24:
+        return;
     }
 
     public void RemoveOldRoad(FixtureController target)
@@ -2236,14 +2227,14 @@ class RoadEditState
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
         Mysekai.MysekaiSiteModel.GetGridData(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B19;
         if (x20 == 0) goto B13;
         _ = Mysekai.FixtureController.LayoutData;
         if (x0 == 0) goto B13;
         Mysekai.GridData.GetTileData(/* … */);
-        if (w8 == 0) goto B11;
-        // tst x22, #0xff
-        if (ArmCondition.EQ) goto B12;
+        if (w9 == 0) goto B18;
+        // tst x0, #0xff
+        if (ArmCondition.EQ) goto B19;
 
     B9:
         _ = Mysekai.FixtureController.LayoutData;
@@ -2251,12 +2242,12 @@ class RoadEditState
         Mysekai.RoadEditState.CreateRemoveTargetList(/* … */);
         TailCall(Sekai.Mysekai.RoadEditState.RemoveAroundTargetTileData);
 
-    B11:
+    B18:
         UnresolvedCall();
         // tst x22, #0xff
         if (ArmCondition.NE) goto B9;
 
-    B12:
+    B19:
         return;
 
     B13:
@@ -2281,12 +2272,12 @@ class RoadEditState
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -2312,14 +2303,14 @@ class RoadEditState
         if ((w0 & (1UL << 0)) == 0) goto B5;
         if (x8 == 0) goto B32;
         _ = Mysekai.FixtureController.UId;
-        if (x22 == 0) goto B30;
+        if (x22 == 0) goto B31;
         Mysekai.MysekaiSiteModel.RemoveTileData(/* … */);
         if (x8 == 0) goto B33;
         _ = Mysekai.FixtureController.UId;
         if (x22 == 0) goto B29;
         Mysekai.MysekaiSiteView.RemoveFixture(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B31;
+        if (x0 == 0) goto B30;
         Mysekai.FixtureSiteLayoutedManager.RemoveSiteLayoutedData(/* … */);
         goto B5;
 
@@ -2364,37 +2355,37 @@ class RoadEditState
 
     B35:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
 
-    B55:
+    B60:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B58;
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B25;
         UnresolvedCall();
 
-    B58:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2437,41 +2428,41 @@ class RoadEditState
         if (w0 == 0) goto B27;
 
     B9:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B11:
+    B36:
         _ = Mysekai.TileData.Center;
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B37;
         Mysekai.GridPosition.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
         goto B27;
 
-    B14:
+    B37:
         UnresolvedCall();
         Mysekai.GridPosition.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B27;
 
     B15:
-        if (w8 == 0) goto B23;
-        if (w22 == 0) goto B24;
+        if (w8 == 0) goto B40;
+        if (x22 != 0) goto B41;
 
-    B17:
-        if (w8 != 0) goto B19;
+    B39:
+        goto B25;
+
+    B40:
+        UnresolvedCall();
+        if (x22 == 0) goto B39;
+
+    B41:
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
-    B19:
+    B42:
         if (x8 == 0) goto B34;
         if (x8 == 0) goto B34;
         // cmp w22, w9
         if (ArmCondition.HS) goto B35;
-        goto B25;
-
-    B23:
-        UnresolvedCall();
-        if (w22 != 0) goto B17;
-
-    B24:
 
     B25:
         _ = Mysekai.FixtureController.UId;
@@ -2583,7 +2574,7 @@ class RoadEditState
 
     public void UpdateConnectPreview()
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 2, 68 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2633,12 +2624,12 @@ class RoadEditState
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B105;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B105:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -2674,12 +2665,12 @@ class RoadEditState
     B29:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B42;
-        if ((w9 & (1UL << 0)) != 0) goto B33;
+        if ((w9 & (1UL << 0)) != 0) goto B106;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B34;
         goto B35;
 
-    B33:
+    B106:
         if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B34:
@@ -2714,24 +2705,24 @@ class RoadEditState
 
     B43:
         if (x8 == 0) goto B62;
-        if (w8 == 0) goto B47;
-        if (x22 != 0) goto B51;
+        if (w8 == 0) goto B108;
+        if (x1 != 0) goto B110;
         goto B48;
 
-    B47:
+    B108:
         UnresolvedCall();
-        if (x22 != 0) goto B51;
+        if (x1 != 0) goto B110;
 
     B48:
-        if (w9 != 0) goto B50;
+        if (w9 != 0) goto B109;
         UnresolvedCall();
 
-    B50:
+    B109:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B51:
+    B110:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
@@ -2857,10 +2848,10 @@ class RoadEditState
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
         _ = Mysekai.MysekaiSiteModel.SiteId;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B10;
         TailCall(Sekai.Mysekai.SiteLayoutUtility.UpdateConnectRoad);
 
-    B6:
+    B10:
         UnresolvedCall();
         TailCall(Sekai.Mysekai.SiteLayoutUtility.UpdateConnectRoad);
 
@@ -2893,12 +2884,12 @@ class RoadEditState
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -3009,10 +3000,10 @@ class RoadEditState
 
     public TutorialGuideController get_TutorialGuideController()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

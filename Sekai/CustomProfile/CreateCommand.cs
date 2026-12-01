@@ -18,27 +18,28 @@ class CreateCommand
 
     B2:
         if (x20 == 0) goto B35;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B36;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B38;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B36:
         UnresolvedCall();
-        goto B9;
-
-    B8:
-
-    B9:
         CallIndirect(x8);
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B39;
+
+    B37:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
         goto B23;
 
-    B12:
+    B38:
+        CallIndirect(x8);
+        if (w9 != 0) goto B37;
+
+    B39:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B23;
@@ -55,23 +56,23 @@ class CreateCommand
     B18:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B21;
+        if (x0 != 0) goto B40;
         goto B35;
 
     B20:
         CallIndirect(x8);
         if (x0 == 0) goto B35;
 
-    B21:
+    B40:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B24;
+        if (w9 == 0) goto B42;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
 
     B23:
         return;
 
-    B24:
+    B42:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B23;
@@ -90,18 +91,18 @@ class CreateCommand
         CallIndirect(x8);
         if (x0 == 0) goto B35;
 
-    B31:
+    B43:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B33;
+        if (w9 == 0) goto B45;
         TailCall(UnityEngine.Object.Destroy);
 
-    B33:
+    B45:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
     B34:
         CallIndirect(x8);
-        if (x0 != 0) goto B31;
+        if (x0 != 0) goto B43;
 
     B35:
         UnresolvedCall();
@@ -189,31 +190,33 @@ class CreateCommand
     B34:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B37;
+        if (x0 != 0) goto B72;
         goto B69;
 
     B36:
         CallIndirect(x8);
         if (x0 == 0) goto B69;
 
-    B37:
+    B72:
         _ = UnityEngine.Transform.localPosition;
-        if (x9 == 0) goto B41;
+        if (x9 == 0) goto B73;
 
     B39:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B42;
+        if (ArmCondition.EQ) goto B75;
         if (ArmCondition.NE) goto B39;
 
-    B41:
+    B73:
         UnresolvedCall();
-        goto B43;
+        CallIndirect(x8);
+        if (x20 != 0) goto B44;
+        goto B69;
 
-    B42:
-
-    B43:
+    B75:
         CallIndirect(x8);
         if (x20 == 0) goto B69;
+
+    B44:
         if (x9 == 0) goto B48;
 
     B46:
@@ -224,31 +227,33 @@ class CreateCommand
     B48:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B51;
+        if (x0 != 0) goto B76;
         goto B69;
 
     B50:
         CallIndirect(x8);
         if (x0 == 0) goto B69;
 
-    B51:
+    B76:
         _ = UnityEngine.Transform.localScale;
-        if (x9 == 0) goto B55;
+        if (x9 == 0) goto B77;
 
     B53:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B56;
+        if (ArmCondition.EQ) goto B79;
         if (ArmCondition.NE) goto B53;
 
-    B55:
+    B77:
         UnresolvedCall();
-        goto B57;
+        CallIndirect(x8);
+        if (x19 != 0) goto B58;
+        goto B69;
 
-    B56:
-
-    B57:
+    B79:
         CallIndirect(x8);
         if (x19 == 0) goto B69;
+
+    B58:
         if (x9 == 0) goto B62;
 
     B60:
@@ -261,29 +266,29 @@ class CreateCommand
         CallIndirect(x8);
         if (x0 == 0) goto B69;
 
-    B63:
+    B80:
         _ = UnityEngine.Transform.rotation;
-        if (x9 == 0) goto B67;
+        if (x9 == 0) goto B81;
 
     B65:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B70;
         if (ArmCondition.NE) goto B65;
 
-    B67:
+    B81:
         UnresolvedCall();
-        goto B71;
+        goto B82;
 
     B68:
         CallIndirect(x8);
-        if (x0 != 0) goto B63;
+        if (x0 != 0) goto B80;
 
     B69:
         UnresolvedCall();
 
     B70:
 
-    B71:
+    B82:
         TailJumpIndirect(x2);
     }
 

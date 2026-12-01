@@ -27,10 +27,10 @@ class PreliminaryTournamentHighScoreDialog
         CallIndirect(x9);
         if (x0 == 0) goto B13;
         CallIndirect(x9);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         TimeUtility.TimestampToDateTime(/* … */);
         Extensions.DateTimeExtenstions.ToDisplayString(/* … */);
         if (x20 == 0) goto B13;

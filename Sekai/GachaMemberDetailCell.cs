@@ -10,18 +10,22 @@ class GachaMemberDetailCell
 
     private void MarkLayoutForRebuild()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         _ = UnityEngine.Component.transform;
         if (w8 == 0) goto B5;
+
+    B3:
         if (x19 == 0) goto B6;
 
     B4:
         // cmp x9, x8
         TailCall(UnityEngine.UI.LayoutRebuilder.MarkLayoutForRebuild);
+
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B3;
 
     B5:
         UnresolvedCall();
@@ -59,7 +63,7 @@ class GachaMemberDetailCell
 
     public UniTask Setup(int cardId)
     {
-        // Async MoveNext: 2592 bytes, 169 blocks, 66 conditional branches.
+        // Async MoveNext: 2520 bytes, 164 blocks, 60 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.CardUtility.CanDoSpecialTraining x1
         // Async call: Sekai.CardUtility.GetCardLvMax x1
@@ -80,11 +84,11 @@ class GachaMemberDetailCell
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.RectTransform.get_sizeDelta x2
         // Async call: UnityEngine.RectTransform.set_sizeDelta x1
-        // Generated implementations: 2, 2604 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2532 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -94,7 +98,7 @@ class GachaMemberDetailCell
 
     private UniTask SetupCardEpisodeCharacter(int cardId)
     {
-        // Async MoveNext: 2808 bytes, 146 blocks, 52 conditional branches.
+        // Async MoveNext: 2800 bytes, 146 blocks, 52 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.AssetBundleNames.GetCardStoryScenarioBundleName x1
@@ -113,11 +117,11 @@ class GachaMemberDetailCell
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.UI.LayoutRebuilder.MarkLayoutForRebuild x2
-        // Generated implementations: 4, 3008 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3000 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -148,12 +152,12 @@ class GachaMemberDetailCell
         if (w21 == 0) goto B12;
         if (x0 == 0) goto B20;
         // cmp w22, #0
-        goto B14;
+        goto B22;
 
     B12:
         if (x0 == 0) goto B20;
 
-    B14:
+    B22:
         CallIndirect(x9);
         if (x0 == 0) goto B20;
         _ = CardViewDataBase.CurrentMasterSkill;

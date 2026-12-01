@@ -22,12 +22,12 @@ class WorldMapSwitchButton
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
 
-    B3:
+    B11:
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B5:
+    B13:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B10;
@@ -43,7 +43,7 @@ class WorldMapSwitchButton
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B11;
 
     B9:
         return;
@@ -70,11 +70,11 @@ class WorldMapSwitchButton
         WorldMapSwitchButton.InstantiateMaterial(/* … */);
         if (x0 == 0) goto B11;
         CallIndirect(x9);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B6:
-        if (x20 == 0) goto B11;
+    B14:
+        if (x0 == 0) goto B11;
         TailCall(UnityEngine.Material.SetFloat);
 
     B8:
@@ -96,7 +96,7 @@ class WorldMapSwitchButton
 
     public void RefreshCollaborationViewInfo(ScreenLayerWorldmap.ControllMode currentMode, AreaTimeType areaTimeType, List<MasterAreaModel> publishingAreas)
     {
-        // Generated implementations: 4, 128 bytes total.
+        // Generated implementations: 4, 120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -203,7 +203,7 @@ class WorldMapSwitchButton
         WorldMapSwitchButton.set_MaskValue(/* … */);
         if (x0 == 0) goto B14;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -226,17 +226,17 @@ class WorldMapSwitchButton
 
     public void Transition(ScreenLayerWorldmap.ControllMode nextMode, bool isSkipAnimation, AreaTimeType areaTimeType, List<MasterAreaModel> publishingAreas)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B2:
-        if (w23 == 0) goto B4;
+    B22:
+        if (w22 == 0) goto B24;
         TailCall(Sekai.WorldMapSwitchButton.Setup);
 
-    B4:
-        // cmp w22, #1
+    B24:
+        // cmp w1, #1
         if (ArmCondition.EQ) goto B10;
-        if (w22 != 0) goto B16;
+        if (w1 != 0) goto B16;
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -275,7 +275,7 @@ class WorldMapSwitchButton
 
     private IEnumerator TransitionPlayList()
     {
-        // Generated implementations: 10, 864 bytes total.
+        // Generated implementations: 10, 856 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -288,7 +288,7 @@ class WorldMapSwitchButton
 
     private IEnumerator TransitionReal()
     {
-        // Generated implementations: 10, 872 bytes total.
+        // Generated implementations: 10, 864 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -340,16 +340,16 @@ class WorldMapSwitchButton
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B7;
+        if (x0 == 0) goto B4;
         CallIndirect(x9);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
-        if (x20 == 0) goto B7;
+    B10:
+        if (x0 == 0) goto B4;
         TailCall(UnityEngine.Material.SetFloat);
 
-    B7:
+    B4:
         UnresolvedCall();
     }
 

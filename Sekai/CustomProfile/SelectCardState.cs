@@ -179,12 +179,12 @@ class SelectCardState
     B6:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -193,12 +193,12 @@ class SelectCardState
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -241,20 +241,20 @@ class SelectCardState
 
     B31:
         UnresolvedCall();
-        goto B34;
-        goto B34;
-        goto B34;
+        goto B40;
+        goto B40;
+        goto B40;
 
-    B34:
+    B40:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.NE) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B20;
         UnresolvedCall();
 
-    B37:
+    B43:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -295,7 +295,7 @@ class SelectCardState
 
     private void OnUpdateItem(int dataIndex, int itemIndex, GameObject instance)
     {
-        // Generated implementations: 1, 236 bytes total.
+        // Generated implementations: 1, 228 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

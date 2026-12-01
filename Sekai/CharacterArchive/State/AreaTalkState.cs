@@ -5,12 +5,12 @@ class AreaTalkState
 {
     public AreaTalkState(ScreenLayerCharacterArchive owner, CharacterArchivePageBase targetPage, Action<bool> setActiveInfoButton)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -43,7 +43,7 @@ class AreaTalkState
 
     private List<CharacterArchiveAreaTalkCell.ViewData> CreateShowViewData(CharacterArchiveSortFilterData setting)
     {
-        // Generated implementations: 13, 1984 bytes total.
+        // Generated implementations: 13, 2016 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -112,29 +112,29 @@ class AreaTalkState
     B16:
         if (x8 == 0) goto B38;
         if (w9 == 0) goto B21;
-        if (w8 == 0) goto B24;
-        if (x19 != 0) goto B28;
+        if (w8 == 0) goto B53;
+        if (x1 != 0) goto B55;
         goto B25;
 
     B21:
-        if (w8 == 0) goto B44;
-        if (x19 != 0) goto B48;
+        if (w8 == 0) goto B60;
+        if (x1 != 0) goto B62;
         goto B45;
 
-    B24:
+    B53:
         UnresolvedCall();
-        if (x19 != 0) goto B28;
+        if (x1 != 0) goto B55;
 
     B25:
-        if (w9 != 0) goto B27;
+        if (w9 != 0) goto B54;
         UnresolvedCall();
 
-    B27:
+    B54:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B28:
+    B55:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B30;
@@ -148,8 +148,8 @@ class AreaTalkState
 
     B32:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAll(/* … */);
-        if (w8 == 0) goto B39;
-        if (x20 != 0) goto B43;
+        if (w8 == 0) goto B57;
+        if (x1 != 0) goto B59;
         goto B40;
 
     B35:
@@ -165,37 +165,37 @@ class AreaTalkState
     B38:
         UnresolvedCall();
 
-    B39:
+    B57:
         UnresolvedCall();
-        if (x20 != 0) goto B43;
+        if (x1 != 0) goto B59;
 
     B40:
-        if (w9 != 0) goto B42;
+        if (w9 != 0) goto B58;
         UnresolvedCall();
 
-    B42:
+    B58:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B43:
+    B59:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAll(/* … */);
         return Result();
 
-    B44:
+    B60:
         UnresolvedCall();
-        if (x19 != 0) goto B48;
+        if (x1 != 0) goto B62;
 
     B45:
-        if (w9 != 0) goto B47;
+        if (w9 != 0) goto B61;
         UnresolvedCall();
 
-    B47:
+    B61:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B48:
+    B62:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B30;
@@ -260,20 +260,20 @@ class AreaTalkState
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B64;
         MasterDataManager.GetMasterActionSetMap(/* … */);
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B64;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B61:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -282,12 +282,12 @@ class AreaTalkState
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B62:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -320,12 +320,12 @@ class AreaTalkState
         _ = CharacterArchive.ScreenLayerCharacterArchive.CharacterId;
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B63:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -364,38 +364,34 @@ class AreaTalkState
 
     B40:
 
-    B41:
+    B64:
         UnresolvedCall();
-        goto B49;
-        goto B49;
-        goto B56;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-
-    B49:
         goto B57;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-
-    B56:
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
 
     B57:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B60;
+        if (ArmCondition.NE) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B35;
         UnresolvedCall();
 
-    B60:
+    B75:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -408,7 +404,7 @@ class AreaTalkState
 
     private IEnumerator InitAllPage()
     {
-        // Generated implementations: 7, 860 bytes total.
+        // Generated implementations: 7, 856 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -534,7 +530,7 @@ class AreaTalkState
 
     public override void OnExit()
     {
-        CharacterArchive.State.BaseCharacterArchivePageState.OnExit(/* … */);
+        CharacterArchive.State.BaseCharacterArchivePageState.ClearRefreshCoroutine(/* … */);
         if (x8 == 0) goto B4;
         if (x0 == 0) goto B5;
         CharacterArchive.ScreenLayerCharacterArchive.ChangeEnableToggle(/* … */);
@@ -640,10 +636,10 @@ class AreaTalkState
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Generated implementations: 2, 1612 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -687,14 +683,14 @@ class AreaTalkState
         UnresolvedCall();
         UnresolvedCall();
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B9;
+        if (x23 == 0) goto B9;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B9;
@@ -708,13 +704,13 @@ class AreaTalkState
 
     private void RefreshAllPage()
     {
-        // Generated implementations: 1, 480 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 476 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
         CharacterArchive.State.AreaTalkState.CreateShowViewData(/* … */);
         UnresolvedCall();
@@ -723,14 +719,14 @@ class AreaTalkState
         // cmp w8, #0
         CharacterArchive.ScreenLayerCharacterArchive.SetActiveNoContentsMessage(/* … */);
         if (x8 == 0) goto B14;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
         if (w8 == 0) goto B10;
 
     B7:
         if (x0 != 0) goto B11;
         goto B14;
 
-    B9:
+    B18:
         UnresolvedCall();
         if (w8 != 0) goto B7;
 

@@ -118,7 +118,7 @@ class UIPartsSelector
     protected virtual void SetCell(int selectedNumber)
     {
         // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -128,44 +128,50 @@ class UIPartsSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B20;
+    B21:
+        if (x0 == 0) goto B20;
 
     B4:
         // cmp w1, w8
-        if (ArmCondition.GE) goto B8;
+        if (ArmCondition.GE) goto B24;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x20 == 0) goto B20;
         UI.UIPartsSelectorCellBase<object>.SetView(/* … */);
-        // cmp w25, #0
+        // cmp w24, #0
         CallIndirect(x9);
         // cmp w8, #0
-        // cmp w25, #0
+        // cmp w24, #0
         UI.UIPartsSelectorCellBase<object>.ShowsLine(/* … */);
-        if (x20 != 0) goto B4;
-        goto B20;
+        if (x0 != 0) goto B4;
 
-    B8:
-        if (w8 == 0) goto B11;
-        if (x21 != 0) goto B15;
-        goto B12;
-
-    B11:
-        UnresolvedCall();
-        if (x21 != 0) goto B15;
-
-    B12:
-        if (w9 != 0) goto B14;
+    B20:
         UnresolvedCall();
 
-    B14:
+    B24:
+        if (w9 == 0) goto B27;
+        if (x1 == 0) goto B28;
+
+    B26:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
+        if (ArmCondition.GE) goto B16;
+        goto B19;
+
+    B27:
+        UnresolvedCall();
+        if (x1 != 0) goto B26;
+
+    B28:
+        if (w10 != 0) goto B30;
+        UnresolvedCall();
+
+    B30:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B15:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         if (ArmCondition.LT) goto B19;
+
+    B16:
         if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B20;
@@ -173,9 +179,6 @@ class UIPartsSelector
 
     B19:
         return;
-
-    B20:
-        UnresolvedCall();
     }
 
     private void SetCells()
@@ -200,7 +203,8 @@ class UIPartsSelector
     {
         if (x0 == 0) goto B8;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B8;
@@ -307,14 +311,14 @@ class UIPartsSelector
 
     public void UpdateSelector(int selectNumber)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #0
-        if (ArmCondition.GT) goto B11;
+    B18:
+        // cmp w1, #0
+        if (ArmCondition.GT) goto B19;
         if (x8 == 0) goto B12;
         if ((w8 & (1UL << 0)) == 0) goto B13;
 
@@ -334,7 +338,7 @@ class UIPartsSelector
     B10:
         CP.LogUtility.LogError(/* … */);
 
-    B11:
+    B19:
         // cmp w8, #0
         TailJumpIndirect(x3);
 

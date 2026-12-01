@@ -130,12 +130,22 @@ class CostumeSelectCell.ViewData
         // tst w9, w10
         if (ArmCondition.NE) goto B9;
         // tst w9, w10
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B20;
         // tst w8, w9
         if (ArmCondition.EQ) goto B13;
         UnresolvedCall();
         if (x0 == 0) goto B18;
         if (w8 == 0) goto B17;
+        goto B23;
+
+    B20:
+        UnresolvedCall();
+        if (x0 == 0) goto B18;
+        if (w8 == 0) goto B17;
+
+    B23:
+
+    B13:
         return Result();
 
     B9:
@@ -144,14 +154,6 @@ class CostumeSelectCell.ViewData
         if (w8 == 0) goto B17;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B17;
-
-    B13:
-        return Result();
-
-    B14:
-        UnresolvedCall();
-        if (x0 == 0) goto B18;
-        if (w8 == 0) goto B17;
         return Result();
 
     B17:
@@ -187,9 +189,9 @@ class CostumeSelectCell.ViewData
         // cmp w10, w11
         if (ArmCondition.NE) goto B19;
         // cmp w8, w10
-        if ((w11 & (1UL << 0)) != 0) goto B23;
+        if ((w11 & (1UL << 0)) != 0) goto B25;
         // cmp w8, #0
-        goto B30;
+        goto B38;
 
     B14:
 
@@ -198,20 +200,19 @@ class CostumeSelectCell.ViewData
         // cmp w10, w11
         if (ArmCondition.NE) goto B21;
         // cmp w8, w10
-        if ((w11 & (1UL << 0)) != 0) goto B25;
+        if ((w11 & (1UL << 0)) != 0) goto B39;
         // cmp w8, #0
-        goto B34;
+        goto B30;
 
     B19:
-        if (w9 != 0) goto B24;
-        goto B29;
+        if (w9 != 0) goto B37;
+
+    B36:
+        // cmp w8, #0
+        goto B38;
 
     B21:
-        if (w9 != 0) goto B26;
-        goto B33;
-
-    B23:
-        if ((w9 & (1UL << 0)) == 0) goto B27;
+        if (w9 != 0) goto B29;
 
     B24:
         // cmp w8, #0
@@ -220,15 +221,14 @@ class CostumeSelectCell.ViewData
     B25:
         if ((w9 & (1UL << 0)) == 0) goto B31;
 
-    B26:
+    B37:
         // cmp w8, #0
-        goto B34;
 
-    B27:
-        // cmp w8, w10
-        if (ArmCondition.NE) goto B29;
-        // cmp w8, #0
-        goto B30;
+    B38:
+        return Result();
+
+    B39:
+        if ((w9 & (1UL << 0)) == 0) goto B40;
 
     B29:
         // cmp w8, #0
@@ -238,15 +238,15 @@ class CostumeSelectCell.ViewData
 
     B31:
         // cmp w8, w10
-        if (ArmCondition.NE) goto B33;
+        if (ArmCondition.NE) goto B36;
         // cmp w8, #0
-        goto B34;
+        goto B38;
 
-    B33:
+    B40:
+        // cmp w8, w10
+        if (ArmCondition.NE) goto B24;
         // cmp w8, #0
-
-    B34:
-        return Result();
+        goto B30;
 
     B35:
         UnresolvedCall();
@@ -400,7 +400,10 @@ class CostumeSelectCell.ViewData
 
     B9:
         if (w9 != 0) goto B12;
-        goto B15;
+
+    B17:
+        // cmp w8, #0
+        return Result();
 
     B11:
         if ((w9 & (1UL << 0)) == 0) goto B13;
@@ -411,11 +414,7 @@ class CostumeSelectCell.ViewData
 
     B13:
         // cmp w8, w10
-        if (ArmCondition.NE) goto B15;
-        // cmp w8, #0
-        return Result();
-
-    B15:
+        if (ArmCondition.NE) goto B17;
         // cmp w8, #0
         return Result();
 
@@ -451,16 +450,18 @@ class CostumeSelectCell.ViewData
         // cmp w10, #1
         if (ArmCondition.NE) goto B14;
 
-    B11:
+    B17:
         // cmp w9, #0
-        goto B18;
+
+    B24:
+        return Result();
 
     B12:
         if (x21 != 0) goto B10;
 
     B13:
         // cmp w10, #1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B17;
 
     B14:
         if (w22 == 0) goto B16;
@@ -471,9 +472,7 @@ class CostumeSelectCell.ViewData
     B16:
         if (w23 == 0) goto B19;
         // cmp w9, #0
-
-    B18:
-        return Result();
+        goto B24;
 
     B19:
         // cmp w8, #0
@@ -517,16 +516,18 @@ class CostumeSelectCell.ViewData
         // cmp w10, #1
         if (ArmCondition.NE) goto B14;
 
-    B11:
+    B17:
         // cmp w9, #0
-        goto B18;
+
+    B24:
+        return Result();
 
     B12:
         if (x21 != 0) goto B10;
 
     B13:
         // cmp w10, #1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B17;
 
     B14:
         if (w22 == 0) goto B16;
@@ -537,9 +538,7 @@ class CostumeSelectCell.ViewData
     B16:
         if (w23 == 0) goto B19;
         // cmp w9, #0
-
-    B18:
-        return Result();
+        goto B24;
 
     B19:
         // cmp w8, #0
@@ -609,12 +608,12 @@ class CostumeSelectCell.ViewData
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -744,11 +743,11 @@ class CostumeSelectCell.ViewData
 
     public bool get_IsSelectable()
     {
-        if (w8 == 0) goto B2;
-        // cmp w8, #0
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         return Result();
 
-    B2:
+    B5:
         return Result();
     }
 
@@ -769,8 +768,8 @@ class CostumeSelectCell.ViewData
 
     public bool get_IsUnrelease()
     {
-        if (w8 == 0) goto B2;
-        // cmp w8, #0
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         return Result();
 
     B2:
@@ -807,9 +806,11 @@ class CostumeSelectCell.ViewData
         if (ArmCondition.GE) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B15;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         if (x0 != 0) goto B7;
-        goto B15;
+
+    B15:
+        UnresolvedCall();
 
     B12:
 
@@ -817,9 +818,6 @@ class CostumeSelectCell.ViewData
         if (x19 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         return Result();
-
-    B15:
-        UnresolvedCall();
     }
 
     public int get_SelectedColorIndex()
@@ -836,7 +834,7 @@ class CostumeSelectCell.ViewData
         if (ArmCondition.GE) goto B9;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B8;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         if (x0 != 0) goto B4;
 
     B8:

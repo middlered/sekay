@@ -48,11 +48,11 @@ class SceneMysekai
         if (x19 == 0) goto B7;
         UnityEngine.Object.set_name(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B5:
-        if (x20 == 0) goto B7;
+    B10:
+        if (x0 == 0) goto B7;
         UnityEngine.Transform.set_position(/* … */);
         return Result();
 
@@ -62,14 +62,14 @@ class SceneMysekai
 
     public UniTask CreateNPCs(bool visitingFromGate, CancellationToken ct)
     {
-        // Async MoveNext: 1176 bytes, 70 blocks, 30 conditional branches.
+        // Async MoveNext: 1136 bytes, 67 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiGateController.SetupNpcVisitingAsync x1
         // Async call: System.Action..ctor x1
-        // Generated implementations: 2, 1188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1148 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -90,10 +90,10 @@ class SceneMysekai
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -189,10 +189,10 @@ class SceneMysekai
         if (x0 == 0) goto B42;
         UnityEngine.Behaviour.set_enabled(/* … */);
         Mysekai.SceneMysekai.RestoreTextureMipmapStreaming(/* … */);
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
-    B28:
+    B44:
         if (x0 == 0) goto B42;
         Mysekai.TileDataPool.Dispose(/* … */);
         if (w8 != 0) goto B39;
@@ -231,8 +231,8 @@ class SceneMysekai
         Mysekai.EventBreakTimeNotificationManager.Dispose(/* … */);
         Mysekai.Notification.NotificationStore.ResetInstanceIfNeeded(/* … */);
         Mysekai.SceneMysekai.UnloadCommonSe(/* … */);
-        if (w8 == 0) goto B29;
-        if (w8 == 0) goto B30;
+        if (w8 == 0) goto B47;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
 
     B5:
         if (w8 == 0) goto B31;
@@ -250,12 +250,12 @@ class SceneMysekai
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -297,9 +297,9 @@ class SceneMysekai
         Mysekai.MysekaiSingletonDictionary.Clear(/* … */);
         return;
 
-    B29:
+    B47:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B30:
         UnresolvedCall();
@@ -320,22 +320,22 @@ class SceneMysekai
         UnresolvedCall();
 
     B35:
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
 
-    B40:
+    B48:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B26;
         UnresolvedCall();
 
-    B43:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -348,10 +348,10 @@ class SceneMysekai
         // Async call: Sekai.AppealUtility.GetAppealListByTargetType x1
         // Async call: Sekai.AppealUtility.GetUserAppealRequestAsync x1
         // Generated implementations: 2, 808 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -413,10 +413,10 @@ class SceneMysekai
     B2:
         if (x0 == 0) goto B6;
         _ = System.Threading.CancellationTokenSource.Token;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B9;
         TailCall(Sekai.Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.Initialize);
 
-    B5:
+    B9:
         UnresolvedCall();
         TailCall(Sekai.Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.Initialize);
 
@@ -475,10 +475,7 @@ class SceneMysekai
 
     B6:
         if (x21 == 0) goto B10;
-        if (w8 != 0) goto B9;
-
-    B8:
-        UnresolvedCall();
+        if (w8 == 0) goto B15;
 
     B9:
         TailCall(Sekai.Mysekai.MysekaiUtility.ShowSimpleMessageDialog);
@@ -492,7 +489,10 @@ class SceneMysekai
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B9;
-        goto B8;
+
+    B15:
+        UnresolvedCall();
+        goto B9;
     }
 
     private void OnExitLoadingScreen()
@@ -526,15 +526,15 @@ class SceneMysekai
 
     private UniTask OnLoadEnvironment(CancellationToken ct)
     {
-        // Async MoveNext: 1320 bytes, 79 blocks, 34 conditional branches.
+        // Async MoveNext: 1272 bytes, 76 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
         // Async call: Sekai.Mysekai.MysekaiTalkDataStore.SetTalkList x1
-        // Generated implementations: 2, 1332 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1284 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -545,18 +545,18 @@ class SceneMysekai
 
     public UniTask RestoreNpcAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1492 bytes, 79 blocks, 33 conditional branches.
+        // Async MoveNext: 1456 bytes, 76 blocks, 30 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.get_IsConnected x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.MysekaiGateController.SetupNpcVisitingAsync x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x2
-        // Generated implementations: 2, 1504 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1468 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -611,12 +611,12 @@ class SceneMysekai
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -701,7 +701,7 @@ class SceneMysekai
 
     private UniTask SetupAsync(CancellationToken ct)
     {
-        // Async MoveNext: 9672 bytes, 607 blocks, 235 conditional branches.
+        // Async MoveNext: 9612 bytes, 609 blocks, 238 conditional branches.
         // Async call: CP.LogUtility.WriteLog x10
         // Async call: CP.SingletonMonoBehaviour<object>.SetupInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x14
@@ -755,11 +755,11 @@ class SceneMysekai
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject..ctor x1
         // Async call: UnityEngine.Object.set_name x1
-        // Generated implementations: 4, 10024 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 9948 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -770,7 +770,7 @@ class SceneMysekai
 
     private UniTask SetupForTutorialAsync(CancellationToken ct)
     {
-        // Async MoveNext: 6188 bytes, 387 blocks, 154 conditional branches.
+        // Async MoveNext: 5996 bytes, 379 blocks, 147 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.SetupInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x14
         // Async call: CP.SystemUtility.GCCollect x1
@@ -815,11 +815,11 @@ class SceneMysekai
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject..ctor x1
         // Async call: UnityEngine.Object.set_name x1
-        // Generated implementations: 3, 6328 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 6136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -869,7 +869,7 @@ class SceneMysekai
 
     private UniTask<bool> SetupSiteRootAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2908 bytes, 170 blocks, 59 conditional branches.
+        // Async MoveNext: 2880 bytes, 169 blocks, 56 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
@@ -892,17 +892,17 @@ class SceneMysekai
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Object.set_name x1
         // Async call: UnityEngine.Transform.SetParent x1
-        // Generated implementations: 2, 3000 bytes total.
+        // Generated implementations: 2, 2972 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1126,8 +1126,8 @@ class SceneMysekai
         SoundManager.AddUnloadIgnoreSoundBundle(/* … */);
         Mysekai.TileDataPool.CreateInstance(/* … */);
         Mysekai.MysekaiResourceUtility.Initialize(/* … */);
-        if (w8 == 0) goto B46;
-        if (w8 == 0) goto B47;
+        if (w8 == 0) goto B67;
+        if ((w8 & (1UL << 0)) == 0) goto B47;
 
     B24:
         if (w8 == 0) goto B48;
@@ -1154,18 +1154,19 @@ class SceneMysekai
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B54;
         Mysekai.AvatarDataStore.Initialize(/* … */);
-        if (w8 != 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
 
-    B34:
-        if (w8 == 0) goto B49;
+    B60:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B62;
         if (x0 == 0) goto B54;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
 
-    B38:
-        goto B53;
+    B61:
+        goto B66;
 
     B39:
         UnresolvedCall();
@@ -1195,6 +1196,23 @@ class SceneMysekai
         UnresolvedCall();
         goto B4;
 
+    B62:
+        if (x0 == 0) goto B54;
+        _ = System.Threading.CancellationTokenSource.Token;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
+        UnresolvedCall();
+
+    B65:
+
+    B66:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+
     B43:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B15;
@@ -1207,9 +1225,9 @@ class SceneMysekai
         UnresolvedCall();
         goto B16;
 
-    B46:
+    B67:
         UnresolvedCall();
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
 
     B47:
         UnresolvedCall();
@@ -1218,23 +1236,6 @@ class SceneMysekai
     B48:
         UnresolvedCall();
         goto B25;
-
-    B49:
-        if (x0 == 0) goto B54;
-        _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B52;
-        UnresolvedCall();
-
-    B52:
-
-    B53:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        return;
 
     B54:
         UnresolvedCall();
@@ -1272,10 +1273,10 @@ class SceneMysekai
     private void UpdateResolution()
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B14;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 == 0) goto B9;
@@ -1286,11 +1287,11 @@ class SceneMysekai
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B13;
 
-    B7:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -1311,7 +1312,7 @@ class SceneMysekai
 
     private static UniTask WaitCharacterSpawnedAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2168 bytes, 117 blocks, 46 conditional branches.
+        // Async MoveNext: 2112 bytes, 114 blocks, 43 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: Cysharp.Threading.Tasks.TimeoutController..ctor x1
         // Async call: Cysharp.Threading.Tasks.TimeoutController.Timeout x1
@@ -1321,11 +1322,11 @@ class SceneMysekai
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 4, 2776 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2736 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

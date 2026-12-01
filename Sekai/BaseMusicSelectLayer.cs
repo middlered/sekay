@@ -22,10 +22,10 @@ class BaseMusicSelectLayer
 
     public void ExitStart()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
 
-    B2:
+    B13:
         if (x20 == 0) goto B9;
 
     B3:
@@ -41,12 +41,12 @@ class BaseMusicSelectLayer
     B6:
         UnresolvedCall();
 
-    B7:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
-    B8:
+    B15:
         UnresolvedCall();
         if (x20 != 0) goto B3;
 
@@ -61,19 +61,19 @@ class BaseMusicSelectLayer
 
     public virtual void Initialize()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
 
-    B2:
+    B17:
         if (x20 != 0) goto B6;
         goto B14;
 
-    B4:
+    B18:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
 
-    B5:
+    B19:
         UnresolvedCall();
         if (x20 == 0) goto B14;
 
@@ -81,30 +81,28 @@ class BaseMusicSelectLayer
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B22;
         // cmp x9, x1
         if (ArmCondition.NE) goto B15;
         // cmp x9, x1
         if (ArmCondition.NE) goto B15;
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+
+    B21:
+        UnresolvedCall();
 
     B10:
         if (x8 == 0) goto B14;
-
-    B11:
         UnresolvedCall();
         BaseMusicSelectLayer.ShowBackgroundJacket(/* … */);
         CallIndirect(x9);
         TailJumpIndirect(x2);
 
-    B12:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
-
-    B13:
-        UnresolvedCall();
-        if (x8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        goto B10;
 
     B14:
         UnresolvedCall();
@@ -131,7 +129,7 @@ class BaseMusicSelectLayer
 
     protected virtual void InitializeTab()
     {
-        // Generated implementations: 4, 140 bytes total.
+        // Generated implementations: 4, 132 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -259,9 +257,9 @@ class BaseMusicSelectLayer
         if (x20 == 0) goto B13;
         // cmp w10, w8
         if (ArmCondition.LO) goto B12;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B12;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B12;
         // cmp x8, x1
         if (ArmCondition.NE) goto B12;

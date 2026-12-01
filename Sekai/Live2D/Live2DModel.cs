@@ -96,12 +96,12 @@ class Live2DModel
     B17:
         if (x20 == 0) goto B85;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B21;
+        if (w9 == 0) goto B90;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B22;
         goto B24;
 
-    B21:
+    B90:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B24;
@@ -146,12 +146,12 @@ class Live2DModel
     B34:
         if (x20 == 0) goto B85;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B38;
+        if (w9 == 0) goto B93;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B39;
         goto B41;
 
-    B38:
+    B93:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B41;
@@ -248,10 +248,10 @@ class Live2DModel
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B81;
 
-    B77:
-        if (w8 == 0) goto B83;
+    B94:
+        if (w9 == 0) goto B97;
 
-    B78:
+    B95:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B84;
 
@@ -261,16 +261,16 @@ class Live2DModel
     B80:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B77;
+        if (w0 == 0) goto B94;
 
     B81:
         if (x0 == 0) goto B85;
         _ = Live2D.Cubism.Core.CubismModel.Parameters;
         Live2D.Cubism.Core.ArrayExtensionMethods.FindById(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B78;
+        if (w9 != 0) goto B95;
 
-    B83:
+    B97:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B79;
@@ -305,19 +305,19 @@ class Live2DModel
 
     public virtual void ChangeArm(string motionName, float blendTime)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.ChangeAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public virtual void ChangeArm(string motionName, float blendTime, PlayableAnimatorLoopType loopType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.ChangeAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -343,28 +343,28 @@ class Live2DModel
 
     public virtual void ChangeFacial(string motionName, float blendTime)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.ChangeAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public virtual void ChangeFacial(string motionName, float blendTime, PlayableAnimatorLoopType loopType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.ChangeAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public virtual void ChangeFacialForce(string motionName)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.ChangeAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -432,7 +432,14 @@ class Live2DModel
     B4:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
-        goto B14;
+
+    B22:
+        _ = UnityEngine.Component.gameObject;
+        if (w19 == 0) goto B26;
+
+    B23:
+        if (w9 == 0) goto B28;
+        TailCall(UnityEngine.Object.DestroyImmediate);
 
     B6:
         UnresolvedCall();
@@ -453,27 +460,23 @@ class Live2DModel
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B22;
 
     B12:
         if (x0 == 0) goto B21;
         CallIndirect(x9);
-
-    B14:
         _ = UnityEngine.Component.gameObject;
-        if (w19 == 0) goto B17;
-        if (w8 == 0) goto B19;
-        TailCall(UnityEngine.Object.DestroyImmediate);
+        if (w19 != 0) goto B23;
 
-    B17:
-        if (w8 == 0) goto B20;
+    B26:
+        if (w9 == 0) goto B29;
         TailCall(UnityEngine.Object.Destroy);
 
-    B19:
+    B28:
         UnresolvedCall();
         TailCall(UnityEngine.Object.DestroyImmediate);
 
-    B20:
+    B29:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -483,10 +486,10 @@ class Live2DModel
 
     public virtual bool ExistsMotion(string motionName)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.ExistsAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -556,7 +559,7 @@ class Live2DModel
         Live2D.Live2DVoice.UpdateParam(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B7;
+        if (w0 != 0) goto B12;
 
     B5:
         return;
@@ -566,11 +569,11 @@ class Live2DModel
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B5;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         // fcmp s0, s2
         if (x20 == 0) goto B11;
         UnresolvedCall();
@@ -795,10 +798,10 @@ class Live2DModel
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B26:
+    B42:
         TailCall(CP.LogUtility.LogError);
 
     B27:
@@ -847,19 +850,19 @@ class Live2DModel
 
     public virtual void RemoveArm(float blendTime)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.ChangeAnimationOff);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public virtual void RemoveFacial(float blendTime)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.PlayableAnimator.ChangeAnimationOff);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -909,7 +912,7 @@ class Live2DModel
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B144;
+        if (x19 == 0) goto B401;
         goto B191;
 
     B189:
@@ -923,8 +926,8 @@ class Live2DModel
 
     B193:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B197;
-        goto B144;
+        if ((w0 & (1UL << 0)) == 0) goto B315;
+        goto B401;
 
     B195:
         UnresolvedCall();
@@ -933,37 +936,37 @@ class Live2DModel
     B196:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
+        if ((w0 & (1UL << 0)) != 0) goto B401;
 
-    B197:
-        if (x23 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w8
+    B315:
+        if (x0 == 0) goto B401;
+        if (x8 == 0) goto B401;
+        // cmp w24, w8
         if (ArmCondition.GE) goto B262;
-        if ((w8 & (1UL << 0)) == 0) goto B204;
-        if (w8 == 0) goto B205;
+        if ((w8 & (1UL << 0)) == 0) goto B319;
+        if (w9 == 0) goto B320;
 
-    B202:
+    B318:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B206;
-        goto B144;
+        goto B401;
 
-    B204:
+    B319:
         UnresolvedCall();
-        if (w8 != 0) goto B202;
+        if (w9 != 0) goto B318;
 
-    B205:
+    B320:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
+        if ((w0 & (1UL << 0)) != 0) goto B401;
 
     B206:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w9
-        if (ArmCondition.HS) goto B314;
-        if (x8 == 0) goto B144;
-        if (x22 == 0) goto B144;
+        if (x8 == 0) goto B401;
+        if (x8 == 0) goto B401;
+        // cmp w24, w9
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B401;
+        if (x22 == 0) goto B401;
         CP.PlayableAnimator.RegisterAnimationClip(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B214;
         if (w8 == 0) goto B215;
@@ -971,7 +974,7 @@ class Live2DModel
     B212:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B216;
-        goto B144;
+        goto B401;
 
     B214:
         UnresolvedCall();
@@ -980,17 +983,17 @@ class Live2DModel
     B215:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
+        if ((w0 & (1UL << 0)) != 0) goto B401;
 
     B216:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w9
-        if (ArmCondition.HS) goto B314;
-        if (x8 == 0) goto B144;
-        if (x0 == 0) goto B144;
+        if (x8 == 0) goto B401;
+        if (x8 == 0) goto B401;
+        // cmp w24, w9
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B401;
+        if (x0 == 0) goto B401;
         _ = UnityEngine.Object.name;
-        if (x22 == 0) goto B144;
+        if (x22 == 0) goto B401;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B225;
         if ((w8 & (1UL << 0)) == 0) goto B229;
@@ -999,16 +1002,16 @@ class Live2DModel
     B223:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B231;
-        goto B144;
+        goto B401;
 
     B225:
-        if ((w8 & (1UL << 0)) == 0) goto B238;
-        if (w8 == 0) goto B239;
+        if ((w8 & (1UL << 0)) == 0) goto B330;
+        if (w8 == 0) goto B331;
 
     B227:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B240;
-        goto B144;
+        if ((w0 & (1UL << 0)) == 0) goto B332;
+        goto B401;
 
     B229:
         UnresolvedCall();
@@ -1017,226 +1020,227 @@ class Live2DModel
     B230:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
+        if ((w0 & (1UL << 0)) != 0) goto B401;
 
     B231:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w9
-        if (ArmCondition.HS) goto B314;
-        if (x8 == 0) goto B144;
-        if (x0 == 0) goto B144;
+        if (x8 == 0) goto B401;
+        if (x8 == 0) goto B401;
+        // cmp w24, w9
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B401;
+        if (x0 == 0) goto B401;
         _ = UnityEngine.Object.name;
-        if ((w8 & (1UL << 0)) == 0) goto B247;
-        if (w8 == 0) goto B248;
+        if ((w8 & (1UL << 0)) == 0) goto B341;
+        if (w9 == 0) goto B342;
 
-    B236:
+    B328:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B249;
-        goto B144;
+        if ((w0 & (1UL << 0)) == 0) goto B343;
+        goto B401;
 
-    B238:
+    B330:
         UnresolvedCall();
         if (w8 != 0) goto B227;
 
-    B239:
+    B331:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
+        if ((w0 & (1UL << 0)) != 0) goto B401;
 
-    B240:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w9
-        if (ArmCondition.HS) goto B314;
-        if (x8 == 0) goto B144;
-        if (x0 == 0) goto B144;
+    B332:
+        if (x8 == 0) goto B401;
+        if (x8 == 0) goto B401;
+        // cmp w24, w9
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B401;
+        if (x0 == 0) goto B401;
         _ = UnityEngine.Object.name;
-        if ((w8 & (1UL << 0)) == 0) goto B254;
-        if (w8 == 0) goto B255;
+        if ((w8 & (1UL << 0)) == 0) goto B349;
+        if (w9 == 0) goto B350;
 
-    B245:
+    B339:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B256;
-        goto B144;
+        if ((w0 & (1UL << 0)) == 0) goto B351;
+        goto B401;
 
-    B247:
+    B341:
         UnresolvedCall();
-        if (w8 != 0) goto B236;
+        if (w9 != 0) goto B328;
 
-    B248:
+    B342:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
+        if ((w0 & (1UL << 0)) != 0) goto B401;
 
-    B249:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w9
-        if (ArmCondition.HS) goto B314;
-        if (x8 == 0) goto B144;
+    B343:
+        if (x8 == 0) goto B401;
+        if (x8 == 0) goto B401;
+        // cmp w24, w9
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B401;
         if (x22 != 0) goto B189;
-        goto B144;
+        goto B401;
 
-    B254:
+    B349:
         UnresolvedCall();
-        if (w8 != 0) goto B245;
+        if (w9 != 0) goto B339;
 
-    B255:
+    B350:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
+        if ((w0 & (1UL << 0)) != 0) goto B401;
 
-    B256:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w9
-        if (ArmCondition.HS) goto B314;
-        if (x8 == 0) goto B144;
-        if (x22 == 0) goto B144;
+    B351:
+        if (x8 == 0) goto B401;
+        if (x8 == 0) goto B401;
+        // cmp w24, w9
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B401;
+        if (x22 == 0) goto B401;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B190;
 
     B262:
-        goto B264;
+        goto B359;
 
-    B263:
-
-    B264:
-        if ((w8 & (1UL << 0)) == 0) goto B268;
-        if (w8 == 0) goto B269;
-
-    B266:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B270;
-        goto B144;
-
-    B268:
-        UnresolvedCall();
-        if (w8 != 0) goto B266;
-
-    B269:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B270:
-        if (x23 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w25, w8
-        if (ArmCondition.GE) goto B143;
-        if ((w8 & (1UL << 0)) == 0) goto B277;
-        if (w8 == 0) goto B278;
-
-    B275:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B279;
-        goto B144;
-
-    B277:
-        UnresolvedCall();
-        if (w8 != 0) goto B275;
-
-    B278:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B279:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B314;
-        if (x8 == 0) goto B144;
-        if (x22 == 0) goto B144;
-        CP.PlayableAnimator.RegisterAnimationClip(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B287;
-        if (w8 == 0) goto B288;
-
-    B285:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B289;
-        goto B144;
-
-    B287:
-        UnresolvedCall();
-        if (w8 != 0) goto B285;
-
-    B288:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B289:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B314;
-        if (x8 == 0) goto B144;
-        if (x0 == 0) goto B144;
-        _ = UnityEngine.Object.name;
-        if (x22 == 0) goto B144;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B263;
-        if ((w8 & (1UL << 0)) == 0) goto B298;
-        if (w8 == 0) goto B299;
-
-    B296:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B300;
-        goto B144;
-
-    B298:
-        UnresolvedCall();
-        if (w8 != 0) goto B296;
-
-    B299:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B300:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B314;
-        if (x8 == 0) goto B144;
-        if (x0 == 0) goto B144;
-        _ = UnityEngine.Object.name;
-        if ((w8 & (1UL << 0)) == 0) goto B307;
-        if (w8 == 0) goto B308;
-
-    B305:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B309;
-        goto B144;
-
-    B307:
-        UnresolvedCall();
-        if (w8 != 0) goto B305;
-
-    B308:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B309:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B314;
-        if (x8 == 0) goto B144;
-        if (x22 == 0) goto B144;
+    B357:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B263;
+
+    B358:
+
+    B359:
+        if ((w8 & (1UL << 0)) == 0) goto B363;
+        if (w8 == 0) goto B364;
+
+    B361:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B365;
+        goto B401;
+
+    B363:
+        UnresolvedCall();
+        if (w8 != 0) goto B361;
+
+    B364:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B401;
+
+    B365:
+        if (x23 == 0) goto B401;
+        if (x8 == 0) goto B401;
+        // cmp w27, w8
+        if (ArmCondition.GE) goto B143;
+        if ((w8 & (1UL << 0)) == 0) goto B372;
+        if (w8 == 0) goto B373;
+
+    B370:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B374;
+        goto B401;
+
+    B372:
+        UnresolvedCall();
+        if (w8 != 0) goto B370;
+
+    B373:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B401;
+
+    B374:
+        if (x8 == 0) goto B401;
+        if (x8 == 0) goto B401;
+        // cmp w27, w9
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B401;
+        if (x22 == 0) goto B401;
+        CP.PlayableAnimator.RegisterAnimationClip(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B383;
+        if (w8 == 0) goto B384;
+
+    B381:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B385;
+        goto B401;
+
+    B383:
+        UnresolvedCall();
+        if (w8 != 0) goto B381;
+
+    B384:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B401;
+
+    B385:
+        if (x8 == 0) goto B401;
+        if (x8 == 0) goto B401;
+        // cmp w27, w9
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B401;
+        if (x0 == 0) goto B401;
+        _ = UnityEngine.Object.name;
+        if (x22 == 0) goto B401;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B358;
+        if ((w8 & (1UL << 0)) == 0) goto B395;
+        if (w9 == 0) goto B396;
+
+    B393:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B397;
+        goto B401;
+
+    B395:
+        UnresolvedCall();
+        if (w9 != 0) goto B393;
+
+    B396:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B401;
+
+    B397:
+        if (x8 == 0) goto B401;
+        if (x8 == 0) goto B401;
+        // cmp w27, w9
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B401;
+        if (x0 == 0) goto B401;
+        _ = UnityEngine.Object.name;
+        if ((w8 & (1UL << 0)) == 0) goto B238;
+        if (w8 == 0) goto B239;
+
+    B236:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B240;
+        goto B401;
+
+    B238:
+        UnresolvedCall();
+        if (w8 != 0) goto B236;
+
+    B239:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B401;
+
+    B240:
+        if (x8 == 0) goto B401;
+        if (x8 == 0) goto B401;
+        // cmp w27, w9
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B401;
+        if (x22 != 0) goto B357;
+
+    B401:
+        UnresolvedCall();
 
     B143:
         return;
 
     B144:
-        UnresolvedCall();
-
-    B314:
         UnresolvedCall();
     }
 
@@ -1283,7 +1287,7 @@ class Live2DModel
 
     B98:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B102;
+        if ((w0 & (1UL << 0)) == 0) goto B143;
         goto B69;
 
     B100:
@@ -1295,24 +1299,24 @@ class Live2DModel
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B69;
 
-    B102:
-        if (x23 == 0) goto B69;
+    B143:
+        if (x0 == 0) goto B69;
         if (x8 == 0) goto B69;
         // cmp w25, w8
         if (ArmCondition.GE) goto B115;
-        if ((w8 & (1UL << 0)) == 0) goto B109;
-        if (w8 == 0) goto B110;
+        if ((w8 & (1UL << 0)) == 0) goto B146;
+        if (w9 == 0) goto B147;
 
-    B107:
+    B145:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B111;
         goto B69;
 
-    B109:
+    B146:
         UnresolvedCall();
-        if (w8 != 0) goto B107;
+        if (w9 != 0) goto B145;
 
-    B110:
+    B147:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B69;

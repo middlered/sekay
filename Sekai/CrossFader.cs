@@ -99,7 +99,7 @@ class CrossFader
 
     private void CrossFade(Texture texture, TweenCallback onComplete, TweenCallback onKill)
     {
-        // Generated implementations: 3, 236 bytes total.
+        // Generated implementations: 3, 228 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -176,10 +176,10 @@ class CrossFader
 
     private string GetCrossFadeTweenId()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = UnityEngine.Object.name;
         TailCall(System.String.Concat);
     }
@@ -263,7 +263,7 @@ class CrossFader
         if (x8 == 0) goto B15;
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B16;
 
     B10:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
@@ -274,7 +274,7 @@ class CrossFader
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B10;
 
-    B12:
+    B16:
         // cmp w8, #2
         if (ArmCondition.NE) goto B14;
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
@@ -319,12 +319,6 @@ class CrossFader
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         TailCall(Sekai.CrossFader.CrossFade);
 
-    B7:
-        UnresolvedCall();
-        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
-        CrossFader.CrossFade(/* … */);
-        goto B11;
-
     B8:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -332,6 +326,12 @@ class CrossFader
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         CrossFader.CrossFade(/* … */);
         return;
+
+    B7:
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
+        CrossFader.CrossFade(/* … */);
+        goto B11;
 
     B9:
         UnresolvedCall();

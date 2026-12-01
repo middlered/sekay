@@ -51,7 +51,7 @@ class LiveViewBase
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
         UnresolvedCall();
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
-        if (x22 == 0) goto B8;
+        if (x24 == 0) goto B8;
         TailCall(Sekai.AssetBundleManager.StartBundleListDownload);
 
     B7:
@@ -116,16 +116,18 @@ class LiveViewBase
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B6;
+        if (x19 == 0) goto B4;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+        if (w9 == 0) goto B9;
         UnityEngine.Debug.Log(/* … */);
         return;
 
-    B6:
+    B9:
+        UnresolvedCall();
+        UnityEngine.Debug.Log(/* … */);
+        return;
+
+    B4:
         UnresolvedCall();
     }
 
@@ -181,10 +183,10 @@ class LiveViewBase
 
     protected GameObject SetupModel(string path)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.LiveViewBase.SetupModel);
     }
 

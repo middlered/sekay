@@ -30,10 +30,10 @@ class SelectProfileTemplateWindowDialog
         if (x0 == 0) goto B14;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B14;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
         CustomProfile.CustomProfileUtility.DecodeCardTexture(/* … */);
         return Result();
 
@@ -69,7 +69,7 @@ class SelectProfileTemplateWindowDialog
     public void Setup(ProfileTemplateLayoutData templateData, Action<ProfileCardData> onSelect)
     {
         // Generated implementations: 1, 260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -88,10 +88,10 @@ class SelectProfileTemplateWindowDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B34;
+        if (x19 == 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -152,8 +152,8 @@ class SelectProfileTemplateWindowDialog
     B26:
         if (x23 == 0) goto B34;
 
-    B28:
-        // cmp w19, w8
+    B37:
+        // cmp w20, w8
         if (ArmCondition.GE) goto B35;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
@@ -165,9 +165,9 @@ class SelectProfileTemplateWindowDialog
         _ = CustomProfile.TemplateLayoutButton.OnSelected;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x23 == 0) goto B34;
+        if (x24 == 0) goto B34;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (x23 != 0) goto B28;
+        if (x23 != 0) goto B37;
 
     B34:
         UnresolvedCall();

@@ -48,12 +48,12 @@ class ScreenLayerRecollectionWishListModel
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -89,21 +89,21 @@ class ScreenLayerRecollectionWishListModel
 
     B20:
         UnresolvedCall();
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
 
-    B24:
+    B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();
 
-    B27:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -111,7 +111,7 @@ class ScreenLayerRecollectionWishListModel
 
     public void ChangeSelectingWishDetail(RecollectionGachaWishListViewData data)
     {
-        // Generated implementations: 2, 92 bytes total.
+        // Generated implementations: 2, 88 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -235,7 +235,7 @@ class ScreenLayerRecollectionWishListModel
 
     private IEnumerable<RecollectionGachaWishListViewData> GetSortDetailList(IEnumerable<RecollectionGachaWishListViewData> list)
     {
-        // Generated implementations: 4, 224 bytes total.
+        // Generated implementations: 4, 216 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -405,24 +405,24 @@ class ScreenLayerRecollectionWishListModel
 
     B8:
         if (x8 == 0) goto B34;
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B36;
         CardUtility.IsAttributeFilteringTarget(/* … */);
         if (w0 != 0) goto B13;
         goto B33;
 
-    B12:
+    B36:
         UnresolvedCall();
         CardUtility.IsAttributeFilteringTarget(/* … */);
         if (w0 == 0) goto B33;
 
     B13:
         if (x8 == 0) goto B34;
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B38;
         CardUtility.IsAlreadyHaveFilteringTarget(/* … */);
         if (w0 != 0) goto B18;
         goto B33;
 
-    B17:
+    B38:
         UnresolvedCall();
         CardUtility.IsAlreadyHaveFilteringTarget(/* … */);
         if (w0 == 0) goto B33;
@@ -430,19 +430,20 @@ class ScreenLayerRecollectionWishListModel
     B18:
         if (x8 == 0) goto B34;
         if (x9 == 0) goto B34;
-        if (w8 == 0) goto B23;
+        if (w9 == 0) goto B41;
         CardUtility.IsCostumeFilteringTarget(/* … */);
         if (w0 != 0) goto B24;
         goto B33;
 
-    B23:
+    B41:
         UnresolvedCall();
         CardUtility.IsCostumeFilteringTarget(/* … */);
         if (w0 == 0) goto B33;
 
     B24:
         if (x8 == 0) goto B34;
-        if (w9 == 0) goto B28;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B28;
         ScreenLayerRecollectionWishListModel.IsCardSupplyTypeFilteringTarget(/* … */);
         if (w0 == 0) goto B33;
         if (x8 == 0) goto B34;
@@ -451,10 +452,10 @@ class ScreenLayerRecollectionWishListModel
         ScreenLayerRecollectionWishListModel.IsSkillTypeFilteringTarget(/* … */);
         if (w0 == 0) goto B33;
         if (x8 == 0) goto B34;
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B32:
+    B44:
         TailCall(Sekai.CardUtility.IsCharacterFilteringTarget);
 
     B33:
@@ -505,7 +506,7 @@ class ScreenLayerRecollectionWishListModel
 
     public void Setup(int gachaId, Action<RecollectionGachaWishListViewData> onChangeSelectingListViewData)
     {
-        // Generated implementations: 5, 736 bytes total.
+        // Generated implementations: 5, 728 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -556,20 +557,20 @@ class ScreenLayerRecollectionWishListModel
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B10:
-        if (x23 != 0) goto B14;
-        if (w9 != 0) goto B13;
+    B23:
+        if (x1 != 0) goto B26;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B13:
+    B25:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B26:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();

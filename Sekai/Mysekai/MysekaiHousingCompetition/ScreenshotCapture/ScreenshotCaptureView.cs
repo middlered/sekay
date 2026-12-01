@@ -5,12 +5,12 @@ class ScreenshotCaptureView
 {
     static ScreenshotCaptureView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         TailCall(Unresolved);
     }
@@ -31,19 +31,19 @@ class ScreenshotCaptureView
         UnityEngine.UI.Image.set_sprite(/* … */);
         if (x0 == 0) goto B11;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         AssetManager.DisposeImmediate(/* … */);
         UnresolvedCall();
 
-    B8:
+    B12:
         Extensions.ButtonExtensions.RemoveAllListeners(/* … */);
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B14;
         TailCall(DG.Tweening.DOTween.Kill);
 
-    B10:
+    B14:
         UnresolvedCall();
         TailCall(DG.Tweening.DOTween.Kill);
 
@@ -53,18 +53,18 @@ class ScreenshotCaptureView
 
     public UniTask FadeInAsync()
     {
-        // Async MoveNext: 1272 bytes, 68 blocks, 29 conditional branches.
+        // Async MoveNext: 1228 bytes, 65 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.ScreenManager.WhiteIn x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1256 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -73,18 +73,18 @@ class ScreenshotCaptureView
 
     public UniTask FadeOutAsync()
     {
-        // Async MoveNext: 1272 bytes, 68 blocks, 29 conditional branches.
+        // Async MoveNext: 1228 bytes, 65 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.ScreenManager.WhiteOut x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1256 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -100,10 +100,10 @@ class ScreenshotCaptureView
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 684 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -182,10 +182,10 @@ class ScreenshotCaptureView
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 700 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -195,17 +195,17 @@ class ScreenshotCaptureView
 
     public UniTask ShowScreenShotUxAsync()
     {
-        // Async MoveNext: 1224 bytes, 68 blocks, 29 conditional branches.
+        // Async MoveNext: 1180 bytes, 65 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ScreenShotUxGenerator.PlayUx x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1256 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1212 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -45,18 +45,22 @@ class CustomScrollRect
         if (x0 == 0) goto B12;
         _ = UnityEngine.RectTransform.rect;
         UnresolvedCall();
-        CallConstructor<UI.CustomScrollRect.ReachedEdgeData>(/* … */);
-        if (w8 == 0) goto B8;
+        CallConstructor<System.Object>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x20 == 0) goto B12;
         // fcmp s1, s0
         // fcmp s9, s0
-        goto B11;
+        goto B16;
 
-    B8:
-        if (w8 == 0) goto B11;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (x20 == 0) goto B12;
         // fcmp s8, s0
         // fcmp s0, s1
+
+    B16:
 
     B11:
         return Result();
@@ -73,19 +77,30 @@ class CustomScrollRect
 
     public override void OnBeginDrag(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B17;
+
+    B14:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B5;
+        goto B11;
+
+    B16:
         UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
 
-    B2:
-        if (w8 == 0) goto B4;
+    B17:
         UI.CustomScrollRect.UpdateScrollableByAuto(/* … */);
-
-    B4:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
+
+    B5:
         InputManager.EnableControledTouchCount(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
 
     B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -112,7 +127,8 @@ class CustomScrollRect
         if (x0 == 0) goto B8;
         InputManager.EnableTouchControl(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
 
     B5:
         UnityEngine.UI.ScrollRect.OnDrag(/* … */);
@@ -136,7 +152,8 @@ class CustomScrollRect
         if (x0 == 0) goto B9;
         InputManager.EnableTouchControl(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
 
     B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -195,21 +212,15 @@ class CustomScrollRect
     B6:
         if (x0 == 0) goto B14;
         UI.ScrollMask.SetMaskEnabled(/* … */);
-        if (w9 == 0) goto B10;
-        // cmp w8, #0
-        UI.CustomScrollRect.CheckScrollableNeed(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B9:
         TailCall(Sekai.UI.CustomScrollRect.SetMaskByScroll);
 
-    B10:
-        if (w8 == 0) goto B9;
-        // cmp w8, #0
+    B17:
         UI.CustomScrollRect.CheckScrollableNeed(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
-
-    B12:
         if (x0 == 0) goto B14;
         UI.ScrollMask.ResetMaskPadding(/* … */);
         TailCall(Sekai.UI.CustomScrollRect.SetMaskByScroll);
@@ -269,12 +280,14 @@ class CustomScrollRect
         if (ArmCondition.LS) goto B29;
         if (x0 == 0) goto B28;
         ScreenManager.WorldToScreenPoint(/* … */);
-        if (w8 == 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B31;
         if (x0 == 0) goto B28;
         TailCall(Sekai.UI.ScrollMask.SetMaskVertical);
 
-    B24:
-        if (w8 == 0) goto B27;
+    B31:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
         if (x0 == 0) goto B28;
         TailCall(Sekai.UI.ScrollMask.SetMaskHorizontal);
 
@@ -290,15 +303,17 @@ class CustomScrollRect
 
     private void UpdateScrollableByAuto()
     {
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (x0 == 0) goto B9;
         _ = UnityEngine.RectTransform.rect;
         if (x0 == 0) goto B9;
         _ = UnityEngine.RectTransform.rect;
         // fcmp s8, s3
 
-    B4:
-        if (w8 == 0) goto B8;
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B9;
         _ = UnityEngine.RectTransform.rect;
         if (x0 == 0) goto B9;
@@ -327,10 +342,10 @@ class CustomScrollRect
 
     public Vector2 get_MaskSoftness()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ScrollMask.get_MaskSoftness);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -341,30 +356,24 @@ class CustomScrollRect
 
     public float get_Velocity()
     {
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
-
-    B2:
-        // fcmp s1, s0
-        if (ArmCondition.LE) goto B4;
-        goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
 
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
-
-    B7:
+    B13:
+        // fcmp s0, s1
+        if (ArmCondition.LE) goto B15;
         return Result();
 
-    B8:
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
-        if (w8 != 0) goto B2;
 
-    B9:
-        UnresolvedCall();
-        goto B2;
+    B16:
+        return Result();
     }
 
 }

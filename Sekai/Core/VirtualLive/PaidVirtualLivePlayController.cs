@@ -10,7 +10,7 @@ class PaidVirtualLivePlayController
 
     public void ExecuteCheerMessageAPI(VirtualLiveCurrencyType currencyType, int messageId, int quantity, Action onSuccess, Action onFailed, string requestId)
     {
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         if (x8 == 0) goto B10;
         if (x9 == 0) goto B10;
         if (x9 == 0) goto B10;
@@ -32,7 +32,8 @@ class PaidVirtualLivePlayController
 
     private void ExecuteCheerPointAPI(bool isForce = false)
     {
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x8 == 0) goto B8;
         if (x9 == 0) goto B8;
         if (x9 == 0) goto B8;
@@ -61,7 +62,8 @@ class PaidVirtualLivePlayController
         if (x20 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         // cmp w8, #3
         if (ArmCondition.NE) goto B7;
 
@@ -69,15 +71,15 @@ class PaidVirtualLivePlayController
         if (x8 == 0) goto B10;
         TailJumpIndirect(x2);
 
+    B10:
+        return;
+
     B7:
         if (x8 == 0) goto B11;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x19 == 0) goto B11;
         TailCall(Sekai.Core.VirtualLive.VirtualLiveAPIManager.ExecutePaidFinishAPI);
-
-    B10:
-        return;
 
     B11:
         UnresolvedCall();
@@ -167,16 +169,17 @@ class PaidVirtualLivePlayController
         UserDataManager.GetUserPaidVirtualLiveStatus(/* … */);
         if (x0 == 0) goto B13;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
 
     B7:
         UnresolvedCall();
 
-    B8:
+    B18:
         UnresolvedCall();
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
 
     B10:
         if (x8 == 0) goto B16;
@@ -188,7 +191,7 @@ class PaidVirtualLivePlayController
 
     B13:
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
+        goto B18;
 
     B15:
         return;
@@ -203,16 +206,12 @@ class PaidVirtualLivePlayController
         if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B4;
-        if (w8 == 0) goto B5;
-
-    B4:
-        return;
-
-    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.LT) goto B4;
-        if (w8 == 0) goto B4;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B13;
         if (x9 == 0) goto B13;
         if (x9 == 0) goto B13;
@@ -220,6 +219,8 @@ class PaidVirtualLivePlayController
         if (ArmCondition.EQ) goto B4;
         if (x0 == 0) goto B13;
         Core.VirtualLive.VirtualLiveAPIManager.ExecutePaidCheerPointAPI(/* … */);
+
+    B4:
         return;
 
     B13:

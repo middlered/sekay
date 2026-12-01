@@ -81,6 +81,10 @@ class EditCategoryButton
         if (x0 == 0) goto B18;
         goto B7;
 
+    B20:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnresolvedCall();
+
     B6:
         if (x0 == 0) goto B18;
 
@@ -96,10 +100,10 @@ class EditCategoryButton
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp w21, w22
         if (ArmCondition.NE) goto B6;
-        if (x0 == 0) goto B18;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 != 0) goto B20;
+
+    B18:
         UnresolvedCall();
-        goto B6;
 
     B14:
         if (x8 == 0) goto B18;
@@ -109,9 +113,6 @@ class EditCategoryButton
         if (x19 == 0) goto B18;
         UI.CustomTextMesh.SetText(/* … */);
         return;
-
-    B18:
-        UnresolvedCall();
     }
 
     protected override void SetSelected(bool isSelect)

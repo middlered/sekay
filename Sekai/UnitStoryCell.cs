@@ -19,23 +19,23 @@ class UnitStoryCell
 
     public void Setup(UnitStoryCell.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         UnresolvedCall();
         if (x21 == 0) goto B21;
         if (x8 == 0) goto B21;
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B6:
+    B38:
         AssetBundleNames.GetStoryChapterImageName(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B21;

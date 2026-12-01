@@ -83,14 +83,14 @@ class APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
 
     protected string Call(string api, APICoreParam.Method method, A request, APICore<A, B>.OnAPIEventHandler onCallBackResponse, bool isUnarchive = true, Dictionary<string, string> optionalHeader)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         // cmp w20, #0
         UnresolvedCall();
-        if (x26 == 0) goto B7;
+        if (x19 == 0) goto B7;
         if ((w20 & (1UL << 31)) != 0) goto B5;
 
     B5:
@@ -108,14 +108,14 @@ class APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
 
     protected string CallFirst(string api, APICoreParam.Method method, A request, APICore<A, B>.OnAPIEventHandler onCallBackResponse, bool isUnarchive = true, Dictionary<string, string> optionalHeader)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         // cmp w20, #0
         UnresolvedCall();
-        if (x26 == 0) goto B7;
+        if (x19 == 0) goto B7;
         if ((w20 & (1UL << 31)) != 0) goto B5;
 
     B5:
@@ -133,17 +133,17 @@ class APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
 
     protected string CallFullURL(string api, APICoreParam.Method method, A request, APICore<A, B>.OnAPIEventHandler onCallBackResponse, APICore<A, B>.OnAPIEventHandler onPreProcess, bool isUnarchive = true, Dictionary<string, string> headers)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         // cmp w21, #0
         UnresolvedCall();
-        if (x27 == 0) goto B7;
-        if ((w21 & (1UL << 31)) != 0) goto B5;
+        if (x19 == 0) goto B7;
+        if ((w21 & (1UL << 31)) != 0) goto B11;
 
-    B5:
+    B11:
         APIManager.CallAPIFull<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         // cmp x9, x8
         if (ArmCondition.NE) goto B8;
@@ -172,14 +172,14 @@ class APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
 
     protected string StubCall(string api, APICoreParam.Method method, A request, APICore<A, B>.OnAPIEventHandler onCallBackResponse, bool isUnarchive = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         // cmp w27, #0
         UnresolvedCall();
-        if (x25 == 0) goto B7;
+        if (x26 == 0) goto B7;
         if ((w27 & (1UL << 31)) != 0) goto B5;
 
     B5:
@@ -197,14 +197,14 @@ class APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
 
     protected string StubCallFullPath(string api, APICoreParam.Method method, A request, APICore<A, B>.OnAPIEventHandler onCallBackResponse, bool isUnarchive = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         // cmp w27, #0
         UnresolvedCall();
-        if (x25 == 0) goto B7;
+        if (x26 == 0) goto B7;
         if ((w27 & (1UL << 31)) != 0) goto B5;
 
     B5:

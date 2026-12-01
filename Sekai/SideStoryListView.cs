@@ -26,7 +26,7 @@ class SideStoryListView
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -106,12 +106,16 @@ class SideStoryListView
 
     public void Setup(Action finishedSideStoryCallback, Action onPlaySideStory)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<StorySelectableSideStory>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        CallConstructor<StorySelectableBase<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
@@ -119,12 +123,16 @@ class SideStoryListView
 
     public void Setup(int eventId, Action finishedSideStoryCallback, Action onPlaySideStory)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
-        CallConstructor<StorySelectableSideStory>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        CallConstructor<StorySelectableBase<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);

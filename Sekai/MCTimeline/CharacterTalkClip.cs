@@ -5,7 +5,7 @@ class CharacterTalkClip
 {
     public CharacterTalkClip()
     {
-        TailCall(UnityEngine.Playables.PlayableAsset..ctor);
+        TailCall(Sekai.MCTimeline.MCTimelineBaseClip..ctor);
     }
 
     public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)
@@ -31,9 +31,9 @@ class CharacterTalkClip
         if (w0 == 0) goto B10;
 
     B6:
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B13;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B15;
+        if (x21 == 0) goto B13;
         UnresolvedCall();
         goto B11;
 
@@ -43,23 +43,23 @@ class CharacterTalkClip
         if (w0 != 0) goto B6;
 
     B10:
-        if (x21 == 0) goto B15;
+        if (x21 == 0) goto B13;
 
     B11:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x19 == 0) goto B15;
+        if (x19 == 0) goto B13;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B14:
+    B18:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
 
-    B15:
+    B13:
         UnresolvedCall();
     }
 

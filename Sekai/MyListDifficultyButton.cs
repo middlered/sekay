@@ -66,46 +66,46 @@ class MyListDifficultyButton
 
     public void OnClickDifficultyEasy()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void OnClickDifficultyExpert()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void OnClickDifficultyHard()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void OnClickDifficultyMaster()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void OnClickDifficultyNormal()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -117,30 +117,52 @@ class MyListDifficultyButton
 
     public void UpdateDifficulty(MusicDifficulty difficulty)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void UpdateDifficultyButton(MusicDifficulty difficultyType, MusicItemData itemData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         UnresolvedCall();
         MyListDifficultyButton.InitializeDisplay(/* … */);
-        // cmp w20, #5
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+        // cmp w20, #2
+        if (ArmCondition.GT) goto B36;
+        if (w20 == 0) goto B43;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B14;
+        // cmp w20, #2
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B26;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B25;
+        if (x0 != 0) goto B42;
+        goto B26;
+
+    B36:
+        // cmp w20, #3
+        if (ArmCondition.EQ) goto B4;
+        // cmp w20, #4
+        if (ArmCondition.EQ) goto B17;
+        // cmp w20, #5
+        if (ArmCondition.NE) goto B7;
+        if (x0 == 0) goto B26;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 != 0) goto B42;
+        goto B26;
+
+    B4:
+        if (x0 == 0) goto B26;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 != 0) goto B42;
         goto B26;
 
     B7:
@@ -160,24 +182,22 @@ class MyListDifficultyButton
     B13:
         CP.LogUtility.LogError(/* … */);
         return;
+
+    B14:
         if (x0 == 0) goto B26;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B25;
+        if (x0 != 0) goto B42;
         goto B26;
-        if (x0 == 0) goto B26;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B25;
-        goto B26;
-        if (x0 == 0) goto B26;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B25;
-        goto B26;
+
+    B17:
         if (x0 == 0) goto B26;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B26;
 
-    B25:
+    B42:
         UnityEngine.GameObject.SetActive(/* … */);
+
+    B43:
         TailCall(Sekai.MyListDifficultyButton.UpdateDisplayButton);
 
     B26:
@@ -196,57 +216,32 @@ class MyListDifficultyButton
         if (x8 == 0) goto B35;
         if (x0 == 0) goto B54;
         _ = UnityEngine.Component.gameObject;
-        if (x22 == 0) goto B54;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
         if (x0 == 0) goto B54;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        MusicItemData.ExistsDifficulty(/* … */);
         if (x20 == 0) goto B54;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B54;
         _ = UnityEngine.Component.gameObject;
-        if (x23 == 0) goto B54;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
         if (x0 == 0) goto B54;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        MusicItemData.ExistsDifficulty(/* … */);
         if (x20 == 0) goto B54;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B54;
         _ = UnityEngine.Component.gameObject;
-        if (x23 == 0) goto B54;
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
         if (x0 == 0) goto B54;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        MusicItemData.ExistsDifficulty(/* … */);
         if (x20 == 0) goto B54;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B54;
         _ = UnityEngine.Component.gameObject;
-        if (x23 == 0) goto B54;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
-        UnresolvedCall();
-
-    B23:
         if (x0 == 0) goto B54;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        MusicItemData.ExistsDifficulty(/* … */);
         if (x20 == 0) goto B54;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B54;
         _ = UnityEngine.Component.gameObject;
-        if (x23 == 0) goto B54;
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
         if (x0 == 0) goto B54;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        MusicItemData.ExistsDifficulty(/* … */);
         if (x20 == 0) goto B54;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B54;
@@ -297,8 +292,7 @@ class MyListDifficultyButton
         if (x0 == 0) goto B54;
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B54;
-        UnityEngine.GameObject.SetActive(/* … */);
-        return;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B54:
         UnresolvedCall();

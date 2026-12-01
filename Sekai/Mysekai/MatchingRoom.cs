@@ -15,7 +15,7 @@ class MatchingRoom
 
     public static bool CreatePlayerProperties(Player player)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -106,9 +106,9 @@ class MatchingRoom
         if (x8 == 0) goto B150;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B50;
+        if (x21 == 0) goto B277;
 
-    B28:
+    B275:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B121;
         if (x8 == 0) goto B122;
@@ -120,7 +120,7 @@ class MatchingRoom
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x2 == 0) goto B173;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B28;
+        goto B275;
 
     B35:
         if (x22 == 0) goto B120;
@@ -164,12 +164,12 @@ class MatchingRoom
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         goto B116;
 
-    B50:
+    B277:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B121;
         if (x8 == 0) goto B122;
         // cmp w8, #1
-        if (ArmCondition.GE) goto B168;
+        if (ArmCondition.GE) goto B303;
 
     B53:
         if (x20 == 0) goto B151;
@@ -211,8 +211,8 @@ class MatchingRoom
         if (ArmCondition.LT) goto B83;
         goto B68;
 
-    B67:
-        // cmp x19, x8
+    B281:
+        // cmp x28, x8
         if (ArmCondition.GE) goto B83;
 
     B68:
@@ -232,29 +232,29 @@ class MatchingRoom
         UnresolvedCall();
         CallConstructor<Mysekai.Multi.RoomUserHonorInfo>(/* … */);
         if (x27 == 0) goto B125;
-        if (x24 == 0) goto B76;
+        if (x24 == 0) goto B282;
         UnresolvedCall();
         if (x0 == 0) goto B129;
 
-    B76:
-        // cmp x19, x8
+    B282:
+        // cmp x28, x8
         if (ArmCondition.HS) goto B123;
         UnresolvedCall();
-        goto B67;
+        goto B281;
 
     B78:
         UnresolvedCall();
         CallConstructor<Mysekai.Multi.RoomUserHonorInfo>(/* … */);
         if (x25 == 0) goto B128;
-        if (x24 == 0) goto B81;
+        if (x24 == 0) goto B283;
         UnresolvedCall();
         if (x0 == 0) goto B130;
 
-    B81:
-        // cmp x19, x8
+    B283:
+        // cmp x28, x8
         if (ArmCondition.HS) goto B124;
         UnresolvedCall();
-        goto B67;
+        goto B281;
 
     B83:
         if (x0 == 0) goto B156;
@@ -267,62 +267,62 @@ class MatchingRoom
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B161;
-        if (x23 == 0) goto B162;
-        if ((w8 & (1UL << 0)) != 0) goto B92;
+        if (x19 == 0) goto B162;
+        if ((w8 & (1UL << 0)) != 0) goto B286;
         UnresolvedCall();
 
-    B92:
+    B286:
         UnresolvedCall();
-        if (w8 == 0) goto B95;
+        if ((w8 & (1UL << 0)) == 0) goto B288;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x20 != 0) goto B96;
-        goto B119;
+        goto B289;
 
-    B95:
-        if (x20 == 0) goto B119;
+    B288:
 
-    B96:
+    B289:
+        if (x20 == 0) goto B302;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B98;
+        if ((w8 & (1UL << 0)) != 0) goto B290;
         UnresolvedCall();
 
-    B98:
+    B290:
         UnresolvedCall();
-        if (w8 == 0) goto B101;
+        if ((w8 & (1UL << 0)) == 0) goto B292;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x20 != 0) goto B102;
-        goto B119;
+        goto B293;
 
-    B101:
-        if (x20 == 0) goto B119;
+    B292:
 
-    B102:
+    B293:
+        if (x20 == 0) goto B302;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B104;
+        if ((w8 & (1UL << 0)) != 0) goto B294;
         UnresolvedCall();
 
-    B104:
+    B294:
         UnresolvedCall();
-        if (w8 == 0) goto B107;
+        if ((w8 & (1UL << 0)) == 0) goto B296;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x20 != 0) goto B108;
-        goto B119;
+        goto B297;
 
-    B107:
-        if (x20 == 0) goto B119;
+    B296:
 
-    B108:
+    B297:
+        if (x20 == 0) goto B302;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B110;
+        if ((w8 & (1UL << 0)) != 0) goto B298;
         UnresolvedCall();
 
-    B110:
+    B298:
         UnresolvedCall();
-        if (w8 == 0) goto B118;
+        if ((w8 & (1UL << 0)) == 0) goto B300;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x20 == 0) goto B119;
+        goto B301;
 
-    B112:
+    B300:
+
+    B301:
+        if (x20 == 0) goto B302;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         if (x0 == 0) goto B163;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
@@ -336,60 +336,57 @@ class MatchingRoom
     B117:
         return Result();
 
-    B118:
-        if (x20 != 0) goto B112;
-
-    B119:
-        UnresolvedCall();
-        goto B269;
-
     B120:
         UnresolvedCall();
 
     B121:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B122:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B123:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B124:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B125:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B126:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B127:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B128:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B129:
         UnresolvedCall();
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B130:
         UnresolvedCall();
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B131:
         UnresolvedCall();
+
+    B302:
+        UnresolvedCall();
+        goto B307;
 
     B132:
         UnresolvedCall();
@@ -397,158 +394,158 @@ class MatchingRoom
 
     B133:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B134:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B135:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B136:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B137:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B138:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B139:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B140:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B141:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B142:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B143:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B144:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B145:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B146:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B147:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B148:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B149:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B150:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B151:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B152:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B153:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B154:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B155:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B156:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B157:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B158:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B159:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B160:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B161:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B162:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B163:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B164:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B165:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B166:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B167:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
-    B168:
+    B303:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 != 0) goto B170;
 
     B169:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B170:
         if (x0 != 0) goto B172;
 
     B171:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B172:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -556,103 +553,103 @@ class MatchingRoom
 
     B173:
         UnresolvedCall();
-        goto B269;
+        goto B307;
 
     B174:
         UnresolvedCall();
-        goto B269;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
-        goto B263;
+        goto B307;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
+        goto B304;
 
-    B263:
+    B304:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B270;
+        if (ArmCondition.NE) goto B306;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -666,14 +663,15 @@ class MatchingRoom
         CP.LogUtility.LogException(/* … */);
         goto B117;
 
+    B306:
+        UnresolvedCall();
+
     B268:
         UnresolvedCall();
         UnresolvedCall();
 
-    B269:
+    B307:
         UnresolvedCall();
-
-    B270:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -691,7 +689,7 @@ class MatchingRoom
 
     private void JoinComplete()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         if (w8 == 0) goto B6;
 
     B2:
@@ -703,7 +701,7 @@ class MatchingRoom
         if (x0 == 0) goto B10;
         TailJumpIndirect(x2);
 
-    B5:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         if (w8 != 0) goto B2;
@@ -737,10 +735,10 @@ class MatchingRoom
 
     public void JoinOrCreateRoom(string roomId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B5;
@@ -786,7 +784,8 @@ class MatchingRoom
     protected override void OnRoomSyncComplete()
     {
         UnresolvedCall();
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.Mysekai.MatchingRoom.JoinComplete);
 
     B2:
@@ -805,11 +804,11 @@ class MatchingRoom
 
     public void SetupJoinMysekai(Action onJoined, Action onError)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         if (x0 == 0) goto B6;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
@@ -835,11 +834,11 @@ class MatchingRoom
 
     public void StartComeback(Action onJoined, Action onError)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         if (x0 == 0) goto B6;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);

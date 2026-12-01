@@ -5,15 +5,15 @@ class MeshClip
 {
     public MeshClip()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         CallConstructor<UnityEngine.Playables.PlayableBehaviour>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.Playables.PlayableAsset..ctor);

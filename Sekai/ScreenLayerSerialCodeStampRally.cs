@@ -37,10 +37,10 @@ class ScreenLayerSerialCodeStampRally
         UnresolvedCall();
 
     B9:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B11:
+    B22:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -62,10 +62,10 @@ class ScreenLayerSerialCodeStampRally
         if (x0 == 0) goto B20;
         ScreenLayerSerialCodeStampRallyPresenter.Setup(/* … */);
         if (x20 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B19:
+    B23:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -80,19 +80,19 @@ class ScreenLayerSerialCodeStampRally
 
     private void OnDestroy()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerSerialCodeStampRallyPresenter.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerSerialCodeStampRallyPresenter.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -103,10 +103,10 @@ class ScreenLayerSerialCodeStampRally
 
     B2:
         if (x19 == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B5:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -120,30 +120,30 @@ class ScreenLayerSerialCodeStampRally
 
     public override void OnWillExit()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
     }
 
     public UniTask<ScreenLayerSerialCodeStampRallyResult> WaitFinish()
     {
-        // Async MoveNext: 1060 bytes, 59 blocks, 24 conditional branches.
+        // Async MoveNext: 1000 bytes, 56 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1212 bytes total.
+        // Generated implementations: 3, 1144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

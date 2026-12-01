@@ -10,7 +10,7 @@ class ScreenLayerCheerfulCarnivalSelectTeam
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 2568 bytes, 152 blocks, 62 conditional branches.
+        // Async MoveNext: 2480 bytes, 146 blocks, 56 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AssetManager.DownloadAssetBundle x1
@@ -23,11 +23,11 @@ class ScreenLayerCheerfulCarnivalSelectTeam
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2596 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2508 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -85,19 +85,28 @@ class ScreenLayerCheerfulCarnivalSelectTeam
 
     protected override void OnExited()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if (w8 == 0) goto B17;
 
-    B2:
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B14:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B5;
+        goto B11;
 
-    B4:
+    B16:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
+
+    B17:
+        UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B11;
+
+    B5:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -193,22 +202,22 @@ class ScreenLayerCheerfulCarnivalSelectTeam
         UnresolvedCall();
         if (x0 == 0) goto B32;
 
-    B25:
-        if (x9 == 0) goto B29;
+    B62:
+        if (x9 == 0) goto B63;
 
     B27:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B30;
         if (ArmCondition.NE) goto B27;
 
-    B29:
+    B63:
         UnresolvedCall();
-        goto B31;
+        goto B64;
 
     B30:
 
-    B31:
-        CallIndirect(x8);
+    B64:
+        CallIndirect(x9);
 
     B32:
         if (x20 != 0) goto B51;
@@ -267,23 +276,23 @@ class ScreenLayerCheerfulCarnivalSelectTeam
 
     B51:
         UnresolvedCall();
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
 
-    B57:
+    B65:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B61;
+        if (ArmCondition.NE) goto B67;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B25;
+        if (x0 != 0) goto B62;
         goto B32;
 
-    B61:
+    B67:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -291,7 +300,7 @@ class ScreenLayerCheerfulCarnivalSelectTeam
 
     private UniTask OnInitializeAsync()
     {
-        // Async MoveNext: 2076 bytes, 144 blocks, 49 conditional branches.
+        // Async MoveNext: 2068 bytes, 143 blocks, 49 conditional branches.
         // Async call: Sekai.CheerfulCarnival.GetUserTeamMemberCountResponce.Data.get_TeamStatus x1
         // Async call: Sekai.CheerfulCarnival.SelectTeamController.Initialize x1
         // Async call: Sekai.CheerfulCarnival.SelectTeamController.TeamViewInfo..ctor x1
@@ -302,11 +311,11 @@ class ScreenLayerCheerfulCarnivalSelectTeam
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x4
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 2, 2088 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -321,7 +330,7 @@ class ScreenLayerCheerfulCarnivalSelectTeam
 
     private void OnSelectedTeam(int teamId)
     {
-        // Async MoveNext: 4840 bytes, 294 blocks, 112 conditional branches.
+        // Async MoveNext: 4780 bytes, 292 blocks, 111 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: CP.SystemUtility.SafeCallback x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
@@ -346,11 +355,11 @@ class ScreenLayerCheerfulCarnivalSelectTeam
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Transform.GetEnumerator x1
-        // Generated implementations: 8, 5028 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 4956 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

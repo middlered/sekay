@@ -26,135 +26,138 @@ class GridData
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B64;
+        if (x19 == 0) goto B93;
         goto B5;
 
     B4:
 
     B5:
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
 
-    B7:
+    B67:
         Mysekai.GridSize.op_Implicit(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B69;
         UnresolvedCall();
 
-    B9:
+    B69:
         Mysekai.FieldUtility.ConvertGridSize(/* … */);
         // cmp w8, w0
         if (ArmCondition.GE) goto B63;
-        goto B12;
-
-    B11:
-
-    B12:
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        Mysekai.GridSize.op_Implicit(/* … */);
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        Mysekai.FieldUtility.ConvertGridSize(/* … */);
-        // cmp w20, w1
-        if (ArmCondition.GE) goto B4;
         goto B19;
 
     B18:
 
     B19:
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
 
-    B21:
+    B71:
         Mysekai.GridSize.op_Implicit(/* … */);
-        if (w8 != 0) goto B23;
+        if (w9 != 0) goto B73;
         UnresolvedCall();
 
-    B23:
+    B73:
         Mysekai.FieldUtility.ConvertGridSize(/* … */);
-        // cmp w21, w8
-        if (ArmCondition.GE) goto B11;
-        if (w8 != 0) goto B26;
+        // cmp w21, w1
+        if (ArmCondition.GE) goto B4;
+        goto B77;
+
+    B75:
+        Mysekai.TileDataDictionary.TryAdd(/* … */);
+
+    B76:
+
+    B77:
+        if ((w8 & (1UL << 0)) != 0) goto B79;
         UnresolvedCall();
 
-    B26:
-        CallConstructor<Mysekai.GridPosition>(/* … */);
-        if (x20 == 0) goto B64;
-        if ((w8 & (1UL << 0)) == 0) goto B31;
-        if (w8 == 0) goto B32;
+    B79:
+        Mysekai.GridSize.op_Implicit(/* … */);
+        if (w9 != 0) goto B81;
+        UnresolvedCall();
 
-    B29:
-        // cmp w8, w28
-        if (ArmCondition.GT) goto B18;
+    B81:
+        Mysekai.FieldUtility.ConvertGridSize(/* … */);
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B18;
+        if (w8 != 0) goto B82;
+        UnresolvedCall();
+
+    B82:
+        CallConstructor<Mysekai.GridPosition>(/* … */);
+        if (x26 == 0) goto B93;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        if (w8 == 0) goto B84;
+
+    B83:
+        // cmp w8, w22
+        if (ArmCondition.GT) goto B76;
         goto B33;
 
     B31:
         UnresolvedCall();
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B83;
 
-    B32:
+    B84:
         UnresolvedCall();
-        // cmp w8, w28
-        if (ArmCondition.GT) goto B18;
+        // cmp w8, w22
+        if (ArmCondition.GT) goto B76;
 
     B33:
-        if (w8 == 0) goto B36;
-        // cmp w8, w28
-        if (ArmCondition.LT) goto B18;
+        if (w8 == 0) goto B86;
+        // cmp w8, w22
+        if (ArmCondition.LT) goto B76;
         goto B37;
 
-    B36:
+    B86:
         UnresolvedCall();
-        // cmp w8, w28
-        if (ArmCondition.LT) goto B18;
+        // cmp w8, w22
+        if (ArmCondition.LT) goto B76;
 
     B37:
-        if (w8 == 0) goto B40;
-        // cmp w8, w24
-        if (ArmCondition.GT) goto B18;
+        if (w8 == 0) goto B88;
+        // cmp w8, w27
+        if (ArmCondition.GT) goto B76;
         goto B41;
 
-    B40:
+    B88:
         UnresolvedCall();
-        // cmp w8, w24
-        if (ArmCondition.GT) goto B18;
+        // cmp w8, w27
+        if (ArmCondition.GT) goto B76;
 
     B41:
-        if (w8 == 0) goto B44;
-        // cmp w8, w24
-        if (ArmCondition.LT) goto B18;
+        if (w8 == 0) goto B90;
+        // cmp w8, w27
+        if (ArmCondition.LT) goto B76;
         goto B45;
 
-    B44:
+    B90:
         UnresolvedCall();
-        // cmp w8, w24
-        if (ArmCondition.LT) goto B18;
+        // cmp w8, w27
+        if (ArmCondition.LT) goto B76;
 
     B45:
         if (w8 == 0) goto B48;
         // cmp w8, w11
-        if (ArmCondition.GT) goto B18;
+        if (ArmCondition.GT) goto B76;
         goto B49;
 
     B48:
         UnresolvedCall();
         // cmp w8, w11
-        if (ArmCondition.GT) goto B18;
+        if (ArmCondition.GT) goto B76;
 
     B49:
         if (w8 == 0) goto B52;
         // cmp w8, w11
-        if (ArmCondition.LT) goto B18;
+        if (ArmCondition.LT) goto B76;
         goto B53;
 
     B52:
         UnresolvedCall();
         // cmp w8, w11
-        if (ArmCondition.LT) goto B18;
+        if (ArmCondition.LT) goto B76;
 
     B53:
         if ((w8 & (1UL << 0)) == 0) goto B57;
@@ -162,7 +165,7 @@ class GridData
 
     B55:
         if (x8 != 0) goto B59;
-        goto B64;
+        goto B93;
 
     B57:
         UnresolvedCall();
@@ -170,23 +173,22 @@ class GridData
 
     B58:
         UnresolvedCall();
-        if (x8 == 0) goto B64;
+        if (x8 == 0) goto B93;
 
     B59:
         // cmp w9, w10
-        if (ArmCondition.HS) goto B65;
-        if (w8 == 0) goto B18;
-        if (x0 == 0) goto B64;
-        Mysekai.TileDataDictionary.TryAdd(/* … */);
-        goto B18;
+        if (ArmCondition.HS) goto B64;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B76;
+        if (x0 != 0) goto B75;
+
+    B93:
+        UnresolvedCall();
 
     B63:
         return;
 
     B64:
-        UnresolvedCall();
-
-    B65:
         UnresolvedCall();
     }
 
@@ -221,29 +223,22 @@ class GridData
         if (x19 == 0) goto B82;
         if (x0 == 0) goto B82;
         Mysekai.TileDataDictionary.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B86;
         if (x0 == 0) goto B82;
         Mysekai.TileDataDictionary.GetValue(/* … */);
         if (w8 == 0) goto B23;
         _ = Mysekai.TileData.IsExists;
         if (w0 == 0) goto B24;
 
-    B8:
+    B84:
         Mysekai.ValueObjectConvertExtensions.ToVector3Int(/* … */);
         UnresolvedCall();
-        goto B10;
-
-    B9:
-        Mysekai.ValueObjectConvertExtensions.ToVector3Int(/* … */);
-        UnresolvedCall();
-
-    B10:
         System.String.Format(/* … */);
-        if (x8 == 0) goto B19;
-        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if (x8 == 0) goto B118;
+        if ((w8 & (1UL << 0)) == 0) goto B119;
 
     B12:
-        if (w8 == 0) goto B21;
+        if (w8 == 0) goto B120;
 
     B13:
         if ((w8 & (1UL << 0)) != 0) goto B15;
@@ -252,10 +247,35 @@ class GridData
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B85;
         UnresolvedCall();
 
-    B17:
+    B85:
+        goto B94;
+
+    B86:
+        Mysekai.ValueObjectConvertExtensions.ToVector3Int(/* … */);
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+
+    B88:
+        if (w8 == 0) goto B21;
+
+    B89:
+        if ((w8 & (1UL << 0)) != 0) goto B91;
+
+    B90:
+        UnresolvedCall();
+
+    B91:
+        if (w8 != 0) goto B93;
+        UnresolvedCall();
+
+    B93:
+
+    B94:
         CP.LogUtility.LogError(/* … */);
 
     B18:
@@ -263,143 +283,146 @@ class GridData
 
     B19:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B88;
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B89;
 
     B21:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B90;
+        goto B91;
 
     B23:
         UnresolvedCall();
         _ = Mysekai.TileData.IsExists;
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B84;
 
     B24:
         if (x0 == 0) goto B82;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B82;
         Mysekai.TileDataDictionary.ContainsKey(/* … */);
-        if (w0 == 0) goto B29;
+        if (w0 == 0) goto B95;
         if (x0 == 0) goto B82;
         Mysekai.TileDataDictionary.TryAdd(/* … */);
 
-    B29:
-        goto B31;
-
-    B30:
-
-    B31:
-        if ((w8 & (1UL << 0)) != 0) goto B33;
-        UnresolvedCall();
-
-    B33:
-        Mysekai.GridSize.op_Implicit(/* … */);
-        if (w8 != 0) goto B35;
-        UnresolvedCall();
-
-    B35:
-        Mysekai.FieldUtility.ConvertGridSize(/* … */);
-        // cmp w27, w0
-        if (ArmCondition.GE) goto B18;
+    B95:
         goto B38;
 
     B37:
 
     B38:
-        if ((w8 & (1UL << 0)) != 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B96;
         UnresolvedCall();
 
-    B40:
+    B96:
         Mysekai.GridSize.op_Implicit(/* … */);
-        if (w8 != 0) goto B42;
+        if (w9 != 0) goto B98;
         UnresolvedCall();
 
-    B42:
+    B98:
+        Mysekai.FieldUtility.ConvertGridSize(/* … */);
+        // cmp w26, w0
+        if (ArmCondition.GE) goto B18;
+        goto B102;
+
+    B100:
+        Mysekai.TileDataDictionary.TryAddJointData(/* … */);
+
+    B101:
+
+    B102:
+        if ((w8 & (1UL << 0)) != 0) goto B104;
+        UnresolvedCall();
+
+    B104:
+        Mysekai.GridSize.op_Implicit(/* … */);
+        if (w9 != 0) goto B106;
+        UnresolvedCall();
+
+    B106:
         Mysekai.FieldUtility.ConvertGridSize(/* … */);
         // cmp w21, w1
-        if (ArmCondition.GE) goto B30;
-        if (w8 != 0) goto B45;
+        if (ArmCondition.GE) goto B37;
+        if (w8 != 0) goto B107;
         UnresolvedCall();
 
-    B45:
+    B107:
         CallConstructor<Mysekai.GridPosition>(/* … */);
-        if (x26 == 0) goto B82;
+        if (x25 == 0) goto B82;
         if ((w8 & (1UL << 0)) == 0) goto B50;
-        if (w8 == 0) goto B51;
+        if (w8 == 0) goto B109;
 
-    B48:
-        // cmp w8, w27
-        if (ArmCondition.GT) goto B37;
+    B108:
+        // cmp w8, w20
+        if (ArmCondition.GT) goto B101;
         goto B52;
 
     B50:
         UnresolvedCall();
-        if (w8 != 0) goto B48;
+        if (w8 != 0) goto B108;
 
-    B51:
+    B109:
         UnresolvedCall();
-        // cmp w8, w27
-        if (ArmCondition.GT) goto B37;
+        // cmp w8, w20
+        if (ArmCondition.GT) goto B101;
 
     B52:
-        if (w8 == 0) goto B55;
-        // cmp w8, w27
-        if (ArmCondition.LT) goto B37;
+        if (w8 == 0) goto B111;
+        // cmp w8, w20
+        if (ArmCondition.LT) goto B101;
         goto B56;
 
-    B55:
+    B111:
         UnresolvedCall();
-        // cmp w8, w27
-        if (ArmCondition.LT) goto B37;
+        // cmp w8, w20
+        if (ArmCondition.LT) goto B101;
 
     B56:
-        if (w8 == 0) goto B59;
-        // cmp w8, w28
-        if (ArmCondition.GT) goto B37;
+        if (w8 == 0) goto B113;
+        // cmp w8, w22
+        if (ArmCondition.GT) goto B101;
         goto B60;
 
-    B59:
+    B113:
         UnresolvedCall();
-        // cmp w8, w28
-        if (ArmCondition.GT) goto B37;
+        // cmp w8, w22
+        if (ArmCondition.GT) goto B101;
 
     B60:
-        if (w8 == 0) goto B63;
-        // cmp w8, w28
-        if (ArmCondition.LT) goto B37;
+        if (w8 == 0) goto B115;
+        // cmp w8, w22
+        if (ArmCondition.LT) goto B101;
         goto B64;
 
-    B63:
+    B115:
         UnresolvedCall();
-        // cmp w8, w28
-        if (ArmCondition.LT) goto B37;
+        // cmp w8, w22
+        if (ArmCondition.LT) goto B101;
 
     B64:
         if (w8 == 0) goto B67;
         // cmp w8, w11
-        if (ArmCondition.GT) goto B37;
+        if (ArmCondition.GT) goto B101;
         goto B68;
 
     B67:
         UnresolvedCall();
         // cmp w8, w11
-        if (ArmCondition.GT) goto B37;
+        if (ArmCondition.GT) goto B101;
 
     B68:
         if (w8 == 0) goto B71;
         // cmp w8, w11
-        if (ArmCondition.LT) goto B37;
+        if (ArmCondition.LT) goto B101;
         goto B72;
 
     B71:
         UnresolvedCall();
         // cmp w8, w11
-        if (ArmCondition.LT) goto B37;
+        if (ArmCondition.LT) goto B101;
 
     B72:
         if ((w8 & (1UL << 0)) == 0) goto B76;
@@ -420,13 +443,25 @@ class GridData
     B78:
         // cmp w9, w10
         if (ArmCondition.HS) goto B83;
-        if (w8 == 0) goto B37;
-        if (x0 == 0) goto B82;
-        Mysekai.TileDataDictionary.TryAddJointData(/* … */);
-        goto B37;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B101;
+        if (x0 != 0) goto B100;
 
     B82:
         UnresolvedCall();
+
+    B118:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B119:
+        UnresolvedCall();
+        if (w8 != 0) goto B13;
+
+    B120:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        goto B15;
 
     B83:
         UnresolvedCall();
@@ -510,10 +545,10 @@ class GridData
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B22:
+    B33:
         CP.LogUtility.LogError(/* … */);
         goto B30;
 
@@ -567,12 +602,12 @@ class GridData
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B60;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B84;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B84:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -581,82 +616,70 @@ class GridData
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B85;
         UnresolvedCall();
 
-    B13:
-        if (w8 == 0) goto B17;
-        if (w8 == 0) goto B18;
+    B85:
+        if ((w8 & (1UL << 0)) != 0) goto B87;
+        UnresolvedCall();
 
-    B15:
-        // cmp w19, #0
-        if (w8 != 0) goto B21;
+    B87:
+        if (w9 == 0) goto B90;
+        if ((w8 & (1UL << 0)) == 0) goto B91;
+
+    B89:
+        if (w8 != 0) goto B92;
         goto B20;
 
-    B17:
+    B90:
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B89;
 
-    B18:
+    B91:
         UnresolvedCall();
-        // cmp w19, #0
-        if (w8 == 0) goto B58;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B92;
 
     B20:
         UnresolvedCall();
 
-    B21:
-        // cmp w21, w26
-        // cmp w20, w25
-        if (x8 == 0) goto B64;
-        // cmp w19, #0
-        goto B24;
+    B92:
+        if (x10 == 0) goto B64;
+        // cmp w9, #0
+        // cmp w9, w8
+        goto B77;
 
-    B23:
-        // cmp w10, w9
+    B94:
+        // cmp w28, w9
         if (ArmCondition.EQ) goto B5;
 
-    B24:
+    B77:
         goto B26;
 
     B25:
-        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.EQ) goto B94;
 
     B26:
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B95;
         UnresolvedCall();
 
-    B28:
+    B95:
         CallConstructor<Mysekai.GridPosition>(/* … */);
-        if (x28 == 0) goto B62;
+        if (x24 == 0) goto B62;
         if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
     B31:
-        if (w8 != 0) goto B33;
+        if (w8 != 0) goto B96;
         UnresolvedCall();
 
-    B33:
-        // cmp w8, w20
+    B96:
+        // cmp w8, w27
         if (ArmCondition.GT) goto B25;
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B97;
         UnresolvedCall();
 
-    B36:
-        // cmp w8, w20
-        if (ArmCondition.LT) goto B25;
-        if (w8 != 0) goto B39;
-        UnresolvedCall();
-
-    B39:
-        // cmp w8, w24
-        if (ArmCondition.GT) goto B25;
-        if (w8 != 0) goto B42;
-        UnresolvedCall();
-
-    B42:
-        // cmp w8, w24
+    B97:
+        // cmp w8, w27
         if (ArmCondition.LT) goto B25;
         if (w8 != 0) goto B45;
         UnresolvedCall();
@@ -670,6 +693,18 @@ class GridData
     B48:
         // cmp w8, w19
         if (ArmCondition.LT) goto B25;
+        if (w8 != 0) goto B100;
+        UnresolvedCall();
+
+    B100:
+        // cmp w8, w22
+        if (ArmCondition.GT) goto B25;
+        if (w8 != 0) goto B103;
+        UnresolvedCall();
+
+    B103:
+        // cmp w8, w22
+        if (ArmCondition.LT) goto B25;
         if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
 
@@ -681,15 +716,11 @@ class GridData
         if (x8 == 0) goto B62;
         // cmp w9, w10
         if (ArmCondition.HS) goto B63;
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if (x0 == 0) goto B62;
         Mysekai.TileDataDictionary.TryAdd(/* … */);
         goto B25;
-
-    B58:
-        UnresolvedCall();
-        if (w8 != 0) goto B21;
-        goto B20;
 
     B60:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -711,31 +742,31 @@ class GridData
 
     B65:
         UnresolvedCall();
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
 
-    B74:
+    B106:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B77;
+        if (ArmCondition.NE) goto B108;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B61;
+        if (x19 == 0) goto B61;
         UnresolvedCall();
 
-    B77:
-        goto B79;
+    B108:
+        goto B109;
 
-    B79:
+    B109:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B81;
+        if (x19 != 0) goto B81;
         UnresolvedCall();
 
     B81:
@@ -819,12 +850,12 @@ class GridData
 
     B24:
         CallIndirect(x8);
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B88;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B27:
+    B88:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -844,12 +875,12 @@ class GridData
         CallConstructor<Mysekai.FixtureLayoutData>(/* … */);
 
     B33:
-        if ((w9 & (1UL << 0)) != 0) goto B36;
+        if ((w9 & (1UL << 0)) != 0) goto B89;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B37;
         goto B38;
 
-    B36:
+    B89:
         if ((w9 & (1UL << 0)) != 0) goto B38;
 
     B37:
@@ -858,12 +889,12 @@ class GridData
     B38:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B90;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B42;
         goto B43;
 
-    B41:
+    B90:
         if ((w9 & (1UL << 0)) != 0) goto B43;
 
     B42:
@@ -877,12 +908,12 @@ class GridData
 
     B45:
         _ = Mysekai.TileData.FixtureId;
-        if ((w9 & (1UL << 0)) != 0) goto B48;
+        if ((w9 & (1UL << 0)) != 0) goto B91;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B49;
         goto B50;
 
-    B48:
+    B91:
         if ((w9 & (1UL << 0)) != 0) goto B50;
 
     B49:
@@ -938,32 +969,32 @@ class GridData
 
     B67:
         UnresolvedCall();
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B92;
+        goto B92;
 
-    B83:
+    B92:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B87;
+        if (ArmCondition.NE) goto B94;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B53;
         goto B60;
 
-    B87:
+    B94:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1024,12 +1055,12 @@ class GridData
         if ((w0 & (1UL << 0)) == 0) goto B15;
         if (x0 == 0) goto B28;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Remove(/* … */);
-        // cmp w8, #1
+        // cmp w21, #1
         if (ArmCondition.LT) goto B23;
         // cmp w8, #1
         if (ArmCondition.LT) goto B23;
 
-    B8:
+    B31:
 
     B9:
         if (w8 != 0) goto B11;
@@ -1040,8 +1071,8 @@ class GridData
         if (x0 == 0) goto B28;
         Mysekai.TileDataDictionary.RemoveJointData(/* … */);
         if (ArmCondition.NE) goto B9;
-        // cmp w26, w8
-        if (ArmCondition.NE) goto B8;
+        // cmp w25, w21
+        if (ArmCondition.NE) goto B31;
         goto B23;
 
     B15:
@@ -1122,25 +1153,23 @@ class GridData
     {
         if (x0 == 0) goto B13;
         Mysekai.TileDataDictionary.Allocate(/* … */);
-        // cmp w23, #0
         // cmp w8, #1
-        // cmp w20, #0
         // cmp w8, #1
         if (ArmCondition.LT) goto B12;
         // cmp w28, #1
         if (ArmCondition.LT) goto B12;
         goto B5;
 
-    B4:
+    B15:
         // cmp w24, w21
-        if (ArmCondition.GE) goto B12;
+        if (ArmCondition.EQ) goto B12;
 
     B5:
         goto B7;
 
     B6:
         // cmp w26, w28
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B15;
 
     B7:
         // cmp w8, #1

@@ -44,17 +44,17 @@ class ScreenLayerMysekaiMyRoomModel
 
     public UniTask ExecuteReviewAPI(Action onFinish)
     {
-        // Async MoveNext: 1168 bytes, 72 blocks, 31 conditional branches.
+        // Async MoveNext: 1124 bytes, 69 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_ExistsInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.MysekaiMultiplayController.get_SubmitEntryData x1
         // Async call: Sekai.MysekaiHousingCompetitionVisitedBehaviour..ctor x1
         // Async call: Sekai.MysekaiHousingCompetitionVisitedBehaviour.ExecuteReview x1
-        // Generated implementations: 2, 1180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -91,11 +91,10 @@ class ScreenLayerMysekaiMyRoomModel
 
     B2:
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.IsVisiting(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B4;
+        if ((w0 & (1UL << 0)) == 0) goto B7;
         return Result();
 
-    B4:
-        // cmp w8, #0
+    B7:
         return Result();
     }
 

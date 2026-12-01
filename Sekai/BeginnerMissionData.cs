@@ -43,11 +43,11 @@ class BeginnerMissionData
 
     public BeginnerMissionData.DisplayType get_MissionDisplayType()
     {
-        // cmp w9, #0
-        // ccmp w8, #1, #4, ne
+        // cmp w9, #1
+        // ccmp w8, #1, #4, eq
         if (ArmCondition.NE) goto B2;
-        // cmp w9, #0
-        // ccmp w8, #1, #0, ne
+        // cmp w8, #1
+        // tst w8, w9
         return Result();
 
     B2:

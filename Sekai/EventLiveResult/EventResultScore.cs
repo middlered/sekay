@@ -10,7 +10,7 @@ class EventResultScore
 
     public IEnumerator Play(bool skip)
     {
-        // Generated implementations: 6, 424 bytes total.
+        // Generated implementations: 6, 392 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

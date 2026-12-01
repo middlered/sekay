@@ -55,28 +55,28 @@ class CameraDecoration
         if ((w0 & (1UL << 0)) != 0) goto B8;
 
     B10:
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B12;
         _ = UnityEngine.Camera.fieldOfView;
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B13:
+    B22:
         Core.SekaiCameraAspect.CalculateInvertVerticalFov(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B15:
+    B23:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B17:
-        if (x19 == 0) goto B19;
+    B25:
+        if (x0 == 0) goto B12;
         UnityEngine.Transform.set_localScale(/* … */);
         return;
 
-    B19:
+    B12:
         UnresolvedCall();
     }
 
@@ -93,10 +93,10 @@ class CameraDecoration
         if (x21 == 0) goto B16;
         UnityEngine.Transform.set_parent(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B6:
+    B19:
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -104,18 +104,18 @@ class CameraDecoration
         if (x20 == 0) goto B16;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B11:
-        if (x20 == 0) goto B16;
+    B22:
+        if (x0 == 0) goto B16;
         UnityEngine.Transform.set_localEulerAngles(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B14:
-        if (x19 == 0) goto B16;
+    B25:
+        if (x0 == 0) goto B16;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B16:

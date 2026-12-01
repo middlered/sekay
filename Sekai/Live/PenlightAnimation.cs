@@ -19,7 +19,7 @@ class PenlightAnimation
         if (x20 == 0) goto B11;
         CallIndirect(x9);
         // cmp w0, #1
-        if (ArmCondition.LT) goto B10;
+        if (ArmCondition.LT) goto B15;
 
     B5:
         if (x0 == 0) goto B11;
@@ -35,7 +35,7 @@ class PenlightAnimation
         // cmp w21, w0
         if (ArmCondition.LT) goto B5;
 
-    B10:
+    B15:
         UnityEngine.Texture2D.Apply(/* … */);
         return Result();
 

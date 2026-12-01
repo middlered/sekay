@@ -10,7 +10,7 @@ class ScenarioMenu
 
     public void Close(bool immediately = false)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -52,98 +52,98 @@ class ScenarioMenu
 
     private void OnClickAuto()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     private void OnClickBookMark()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     private void OnClickConsecutivePlay()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     private void OnClickFastForward()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     private void OnClickLog()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     private void OnClickSkip()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     private void OnClickVisible()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     public void Open(bool immediately = false)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -186,7 +186,7 @@ class ScenarioMenu
 
     private void SetCallback()
     {
-        // Generated implementations: 1, 56 bytes total.
+        // Generated implementations: 1, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -224,7 +224,7 @@ class ScenarioMenu
 
     private void SetConsecutiveToggle()
     {
-        // Generated implementations: 1, 56 bytes total.
+        // Generated implementations: 1, 48 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -249,7 +249,8 @@ class ScenarioMenu
     B6:
         if (x8 == 0) goto B13;
         if (x8 == 0) goto B13;
-        if (w9 == 0) goto B11;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B11;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B13;
@@ -266,16 +267,16 @@ class ScenarioMenu
 
     private void SetInteractive(bool interactive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetView()
     {
-        // Generated implementations: 2, 112 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -290,7 +291,7 @@ class ScenarioMenu
         if (x20 == 0) goto B17;
         // cmp w23, #0
         UI.UIPartsToggleButton.Setup(/* … */);
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B20;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
 
@@ -303,7 +304,7 @@ class ScenarioMenu
         if (x8 == 0) goto B17;
         TailCall(Sekai.Scenario.ScenarioBookMarkButton.Setup);
 
-    B11:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;

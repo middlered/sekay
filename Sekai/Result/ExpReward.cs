@@ -68,10 +68,10 @@ class ExpReward
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Generated implementations: 2, 1292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -91,12 +91,11 @@ class ExpReward
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B8;
         UnityEngine.Animator.Play(/* … */);
-        if (w8 == 0) goto B6;
-        return;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         if (x0 == 0) goto B8;
         UIPartsBalloon.set_Enable(/* … */);
+
+    B5:
         return;
 
     B8:
@@ -105,15 +104,15 @@ class ExpReward
 
     public UniTask PlayEndAnimation(CancellationToken token)
     {
-        // Async MoveNext: 484 bytes, 25 blocks, 11 conditional branches.
+        // Async MoveNext: 476 bytes, 25 blocks, 10 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 2, 496 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 488 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -124,20 +123,23 @@ class ExpReward
 
     public UniTask PlayStartAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1932 bytes, 99 blocks, 39 conditional branches.
+        // Async MoveNext: 1544 bytes, 93 blocks, 35 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask<__Il2CppFullySharedGenericType>.op_Implicit x1
         // Async call: Sekai.Extensions.AnimatorExtensions.GetAnimationClipLength x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
+        // Async call: Sekai.Result.DeckCardExpCell.PlayExpGaugeAnimation x1
+        // Async call: Sekai.Result.ExpReward.PlayBondGaugeAnimationAsync x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1944 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 2, 1556 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -149,7 +151,7 @@ class ExpReward
     public void SetData(ExpReward.Data data)
     {
         // Generated implementations: 4, 1076 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B133;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -169,9 +171,9 @@ class ExpReward
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B133:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Result.ExpReward.<>c__DisplayClass25_0>(/* … */);
         if (x20 == 0) goto B130;
         UnresolvedCall();
         UnresolvedCall();
@@ -226,30 +228,30 @@ class ExpReward
         goto B56;
 
     B29:
-        goto B32;
+        goto B136;
 
     B30:
         DeckCardViewBase.UpdateLeaderDisplay(/* … */);
 
-    B31:
-        // cmp x23, x8
+    B135:
+        // cmp x24, x8
         if (ArmCondition.GE) goto B55;
 
-    B32:
+    B136:
         if (w8 == 0) goto B45;
         if (x0 == 0) goto B130;
         Result.ExpReward.Data.TryGetDeckExpResultByIndex(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B50;
         if (x8 == 0) goto B130;
-        // cmp x24, x9
+        // cmp x23, x9
         if (ArmCondition.HS) goto B131;
-        // cmp x24, x9
+        // cmp x23, x9
         if (ArmCondition.HS) goto B131;
         if (x9 == 0) goto B130;
         if (x0 == 0) goto B130;
         Result.DeckCardExpCell.Setup(/* … */);
         if (x8 == 0) goto B130;
-        // cmp x24, x9
+        // cmp x23, x9
         if (ArmCondition.HS) goto B131;
         if (x8 == 0) goto B130;
         if (x0 != 0) goto B30;
@@ -257,23 +259,23 @@ class ExpReward
 
     B45:
         if (x8 == 0) goto B130;
-        // cmp x24, x9
+        // cmp x23, x9
         if (ArmCondition.HS) goto B131;
         if (x0 == 0) goto B130;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B130;
         UnityEngine.GameObject.SetActive(/* … */);
-        goto B31;
+        goto B135;
 
     B50:
         if (x8 == 0) goto B130;
-        // cmp x24, x9
+        // cmp x23, x9
         if (ArmCondition.HS) goto B131;
         if (x0 == 0) goto B130;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B130;
         UnityEngine.GameObject.SetActive(/* … */);
-        goto B31;
+        goto B135;
 
     B55:
         if (x9 == 0) goto B130;
@@ -321,7 +323,8 @@ class ExpReward
         // cmp x24, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B130;
-        if (w8 == 0) goto B77;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B77;
         if (x0 == 0) goto B130;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         if (x25 == 0) goto B130;
@@ -338,7 +341,7 @@ class ExpReward
         if (x24 == 0) goto B128;
         if (x8 == 0) goto B130;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B87;
+        if ((w0 & (1UL << 0)) == 0) goto B144;
         BondsUtility.GetUserBond(/* … */);
         if (x0 == 0) goto B96;
         System.Int32.ToString(/* … */);
@@ -350,9 +353,9 @@ class ExpReward
         if (x0 == 0) goto B130;
         goto B100;
 
-    B87:
+    B144:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Result.ExpReward.<>c__DisplayClass25_1>(/* … */);
         if (x8 == 0) goto B130;
         if (x10 == 0) goto B130;
         // cmp w8, #1

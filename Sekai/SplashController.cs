@@ -280,34 +280,18 @@ class SplashController
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B62;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B4:
-        // cmp w21, #7
-        if (ArmCondition.HI) goto B12;
-        TailJumpIndirect(x10);
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B8:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        CP.SystemUtility.DelayCall(/* … */);
-        if (x0 == 0) goto B61;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-        DG.Tweening.DOTween.Sequence(/* … */);
-        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
-        goto B27;
-
-    B12:
-        return;
-        if (w8 != 0) goto B17;
+    B62:
+        // cmp w21, #3
+        if (ArmCondition.GT) goto B67;
+        // cmp w21, #1
+        if (ArmCondition.GT) goto B75;
+        if (w21 == 0) goto B6;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
@@ -326,6 +310,116 @@ class SplashController
     B20:
         DG.Tweening.DOTween.Sequence(/* … */);
         goto B37;
+
+    B67:
+        // cmp w21, #5
+        if (ArmCondition.GT) goto B83;
+        // cmp w21, #4
+        if (ArmCondition.EQ) goto B90;
+        // cmp w21, #5
+        if (ArmCondition.NE) goto B12;
+        if (x0 == 0) goto B61;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        if (x0 == 0) goto B61;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        if (w8 != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
+        DG.Tweening.DOTween.Sequence(/* … */);
+        DG.Tweening.TweenSettingsExtensions.AppendInterval(/* … */);
+        goto B47;
+
+    B75:
+        // cmp w21, #2
+        if (ArmCondition.EQ) goto B21;
+        // cmp w21, #3
+        if (ArmCondition.NE) goto B12;
+        if (x0 == 0) goto B61;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        if (x0 == 0) goto B61;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B81;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B33:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        CP.SystemUtility.DelayCall(/* … */);
+
+    B81:
+        if (w8 != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        DG.Tweening.DOTween.Sequence(/* … */);
+
+    B37:
+        DG.Tweening.TweenSettingsExtensions.AppendInterval(/* … */);
+        goto B52;
+
+    B83:
+        // cmp w21, #6
+        if (ArmCondition.EQ) goto B48;
+        // cmp w21, #7
+        if (ArmCondition.NE) goto B12;
+        if (x0 == 0) goto B61;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        if (x0 == 0) goto B61;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B61;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B59;
+        UnresolvedCall();
+
+    B59:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B61;
+        TailCall(Sekai.SceneManager.RequestScene);
+
+    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        CP.SystemUtility.DelayCall(/* … */);
+        if (x0 == 0) goto B61;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        DG.Tweening.DOTween.Sequence(/* … */);
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        goto B27;
+
+    B90:
+        if (x0 == 0) goto B61;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        if (w8 != 0) goto B93;
+        UnresolvedCall();
+
+    B93:
+        DG.Tweening.DOTween.Sequence(/* … */);
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Append(/* … */);
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Append(/* … */);
+
+    B47:
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
+        DG.Tweening.TweenSettingsExtensions.AppendCallback(/* … */);
+        goto B53;
+
+    B21:
         if (x0 == 0) goto B61;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B24;
@@ -348,60 +442,8 @@ class SplashController
 
     B27:
         goto B51;
-        if (x0 == 0) goto B61;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B61;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (w8 != 0) goto B34;
-        if ((w8 & (1UL << 0)) != 0) goto B33;
-        UnresolvedCall();
-        UnresolvedCall();
 
-    B33:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        CP.SystemUtility.DelayCall(/* … */);
-
-    B34:
-        if (w8 != 0) goto B36;
-        UnresolvedCall();
-
-    B36:
-        DG.Tweening.DOTween.Sequence(/* … */);
-
-    B37:
-        DG.Tweening.TweenSettingsExtensions.AppendInterval(/* … */);
-        goto B52;
-        if (x0 == 0) goto B61;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (w8 != 0) goto B41;
-        UnresolvedCall();
-
-    B41:
-        DG.Tweening.DOTween.Sequence(/* … */);
-        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
-        DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
-        DG.Tweening.TweenSettingsExtensions.Append(/* … */);
-        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
-        DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
-        DG.Tweening.TweenSettingsExtensions.Append(/* … */);
-        goto B47;
-        if (x0 == 0) goto B61;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B61;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (w8 != 0) goto B46;
-        UnresolvedCall();
-
-    B46:
-        DG.Tweening.DOTween.Sequence(/* … */);
-        DG.Tweening.TweenSettingsExtensions.AppendInterval(/* … */);
-
-    B47:
-        UnresolvedCall();
-        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
-        DG.Tweening.TweenSettingsExtensions.AppendCallback(/* … */);
-        goto B53;
+    B48:
         if (w8 != 0) goto B50;
         UnresolvedCall();
 
@@ -420,19 +462,9 @@ class SplashController
 
     B53:
         TailCall(Unresolved);
-        if (x0 == 0) goto B61;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B61;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B61;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B59;
-        UnresolvedCall();
 
-    B59:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B61;
-        TailCall(Sekai.SceneManager.RequestScene);
+    B12:
+        return;
 
     B61:
         UnresolvedCall();
@@ -487,16 +519,16 @@ class SplashController
 
     private void GetSignedCookie()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.UserAccountManager.GetSignedCookieSigunature);
 
     B4:
@@ -631,16 +663,16 @@ class SplashController
     private void StartCore()
     {
         // Generated implementations: 1, 276 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         AppLovinManager.CheckATT(/* … */);
         TailCall(Sekai.SplashController.GetSignedCookie);
 

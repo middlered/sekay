@@ -5,21 +5,21 @@ class BookMarkListDialog
 {
     public BookMarkListDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     private void SetSelectItem(int index)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.FixedSizeReuseScroller.Refresh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(UserStoryEpisodeBookmark[] userStoryEpisodeBookmarkList, StoryType storyType, Action<UserStoryEpisodeBookmark> onDeleteBookMark, Action<UserStoryEpisodeBookmark> onRenameBookMark, Action<UserStoryEpisodeBookmark> onPlayBookMark, Nullable<int> selectTalkId)
     {
-        // Generated implementations: 6, 1132 bytes total.
+        // Generated implementations: 6, 1128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -59,16 +59,17 @@ class BookMarkListDialog
         UnityEngine.Behaviour.set_enabled(/* … */);
 
     B10:
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B12:
+    B25:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B24;
+        if (x23 == 0) goto B24;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
 
     B15:

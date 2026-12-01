@@ -29,7 +29,6 @@ class RankMatchRoomMatchmakerUtility
 
     public static RankConditionPayload CreateRankConditionPayload(int myRank, int scaleUpLimit, int scaleDownLimit)
     {
-        CallConstructor<RankLive.Payload.RankConditionPayload>(/* … */);
         return Result();
     }
 
@@ -64,10 +63,10 @@ class RankMatchRoomMatchmakerUtility
 
     public static string GetMatchingName(string matchingId, string multiPlayVersion)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(System.String.Concat);
     }
 

@@ -17,13 +17,14 @@ class CutInMixerBehaviour
 
     B2:
         if (x8 == 0) goto B24;
-        goto B5;
+        if (x20 == 0) goto B29;
+        goto B27;
 
     B4:
         if (x8 == 0) goto B24;
 
-    B5:
-        // cmp w23, w9
+    B27:
+        // cmp w26, w9
         if (ArmCondition.GE) goto B23;
         if (x8 == 0) goto B24;
         if (x8 == 0) goto B9;
@@ -42,7 +43,7 @@ class CutInMixerBehaviour
         if (w8 == 0) goto B17;
         Core.Live.CutInFlags.IsCutInActive(/* … */);
         if (w0 == 0) goto B4;
-        goto B18;
+        goto B28;
 
     B15:
         // cmp x10, x9
@@ -54,14 +55,51 @@ class CutInMixerBehaviour
         Core.Live.CutInFlags.IsCutInActive(/* … */);
         if (w0 == 0) goto B4;
 
-    B18:
-        if (x19 == 0) goto B24;
+    B28:
         CallIndirect(x8);
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         if (x22 == 0) goto B24;
         // fcmp d8, d0
         if (ArmCondition.PL) goto B4;
         goto B4;
+
+    B29:
+        goto B32;
+
+    B30:
+        Core.Live.CutInFlags.IsCutInActive(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B24;
+
+    B31:
+        if (x8 == 0) goto B24;
+
+    B32:
+        // cmp w21, w9
+        if (ArmCondition.GE) goto B43;
+        if (x8 == 0) goto B24;
+        if (x8 == 0) goto B36;
+        // cmp w12, w11
+        if (ArmCondition.HS) goto B41;
+
+    B36:
+        if (w8 != 0) goto B38;
+
+    B37:
+        UnresolvedCall();
+
+    B38:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B31;
+        if (w8 != 0) goto B30;
+        UnresolvedCall();
+        goto B30;
+
+    B41:
+        // cmp x10, x9
+        if (w8 != 0) goto B38;
+        goto B37;
+
+    B43:
 
     B23:
         return Result();
@@ -118,8 +156,10 @@ class CutInMixerBehaviour
 
     B18:
         if (x21 == 0) goto B24;
-        Core.Live.CutInClip.ContainsCutInOffScreenSimulate(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B4;
+        // fcmp d0, d8
+        if (ArmCondition.LT) goto B4;
+        // fcmp d0, d8
+        if (ArmCondition.HI) goto B4;
         goto B23;
 
     B22:
@@ -179,8 +219,10 @@ class CutInMixerBehaviour
 
     B18:
         if (x21 == 0) goto B24;
-        Core.Live.CutInClip.ContainsMainOffScreenSimulate(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B4;
+        // fcmp d0, d8
+        if (ArmCondition.LT) goto B4;
+        // fcmp d0, d8
+        if (ArmCondition.HI) goto B4;
         goto B23;
 
     B22:
@@ -205,8 +247,8 @@ class CutInMixerBehaviour
 
     public void Setup(CutInController controller)
     {
-        // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 24 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -214,7 +256,7 @@ class CutInMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -238,7 +280,7 @@ class CutInMixerBehaviour
 
     private void SwitchCutIn(double time)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -263,7 +305,7 @@ class CutInMixerBehaviour
 
     B8:
         if (x8 == 0) goto B19;
-        // cmp w20, w9
+        // cmp w21, w9
         if (ArmCondition.HS) goto B20;
         if (w8 == 0) goto B16;
         Core.Live.CutInFlags.IsCutInActive(/* … */);
@@ -297,7 +339,7 @@ class CutInMixerBehaviour
 
     private void TransitionCutIn(double time)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 88 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -334,14 +376,14 @@ class CutInMixerBehaviour
         Core.Live.CutInFlags.IsCutInActive(/* … */);
         if (w0 == 0) goto B17;
 
-    B21:
-        if (x8 == 0) goto B18;
+    B24:
+        if (x0 == 0) goto B18;
         TailCall(Sekai.Core.Live.Component.CutInController.OnUpdateCutIn);
 
     B16:
         UnresolvedCall();
         Core.Live.CutInFlags.IsCutInActive(/* … */);
-        if (w0 != 0) goto B21;
+        if (w0 != 0) goto B24;
 
     B17:
         return;

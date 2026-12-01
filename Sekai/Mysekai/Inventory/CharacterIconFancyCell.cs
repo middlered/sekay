@@ -39,10 +39,10 @@ class CharacterIconFancyCell
 
     public override void UpdateContent(SDGameCharacterIconConfiguration itemData)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCharacterIcon.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

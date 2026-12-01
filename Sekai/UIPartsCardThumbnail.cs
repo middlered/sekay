@@ -46,6 +46,15 @@ class UIPartsCardThumbnail
         UnresolvedCall();
     }
 
+    public void DisableButton()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.Behaviour.set_enabled);
+
+    B2:
+        UnresolvedCall();
+    }
+
     public void OnClick()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -57,7 +66,7 @@ class UIPartsCardThumbnail
 
     protected void OnLongPress()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -65,8 +74,9 @@ class UIPartsCardThumbnail
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B8;
+    B22:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
@@ -162,64 +172,64 @@ class UIPartsCardThumbnail
 
     public void SetActiveAttribute(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveAttribute);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveCostume(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveCostume);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveLvParam(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveParamText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveMasterLv(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveMasterLv);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveParamText(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveParamText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveRarity(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveRarity);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetEnableLongPress(bool isEnable)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -291,7 +301,7 @@ class UIPartsCardThumbnail
         if (x0 == 0) goto B23;
         UnityEngine.Transform.SetParent(/* … */);
         if (x8 == 0) goto B23;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
@@ -318,7 +328,6 @@ class UIPartsCardThumbnail
 
     B21:
         if (x0 == 0) goto B23;
-        // cmp w21, #0
         TailCall(UnityEngine.GameObject.SetActive);
 
     B23:
@@ -414,7 +423,6 @@ class UIPartsCardThumbnail
         if (x8 == 0) goto B21;
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B21;
-        // cmp w9, #0
         TailCall(Sekai.UIPartsCardInfoView.RefreshRarity);
 
     B13:
@@ -485,9 +493,29 @@ class UIPartsCardThumbnail
         UnresolvedCall();
         CallConstructor<System.Text.StringBuilder>(/* … */);
         if (x8 == 0) goto B31;
+        // cmp w9, #1
+        if (ArmCondition.LE) goto B39;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B5;
+        // cmp w9, #3
+        if (ArmCondition.EQ) goto B13;
         // cmp w9, #4
-        if (ArmCondition.HI) goto B11;
-        TailJumpIndirect(x11);
+        if (ArmCondition.NE) goto B11;
+        if (x20 == 0) goto B31;
+        System.Text.StringBuilder.Append(/* … */);
+        if (x8 == 0) goto B31;
+        Extensions.DecimalExtensions.TruncatedToDecimalPlaces(/* … */);
+        System.Text.StringBuilder.Append(/* … */);
+        goto B46;
+
+    B39:
+        if (w9 == 0) goto B16;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B11;
+        if (x20 == 0) goto B31;
+        goto B48;
+
+    B5:
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -496,17 +524,20 @@ class UIPartsCardThumbnail
         if (x20 == 0) goto B31;
         System.Text.StringBuilder.Append(/* … */);
         if (x8 == 0) goto B31;
-        System.Text.StringBuilder.Append(/* … */);
-        if (x8 != 0) goto B29;
-        goto B31;
+        goto B48;
 
-    B11:
-        if (x20 != 0) goto B29;
-        goto B31;
+    B13:
         if (x20 == 0) goto B31;
         System.Text.StringBuilder.Append(/* … */);
-        if (x8 != 0) goto B29;
-        goto B31;
+        if (x8 == 0) goto B31;
+        Extensions.FloatExtensions.RoundedToDecimalPlaces(/* … */);
+        System.Text.StringBuilder.Append(/* … */);
+
+    B46:
+        System.Text.StringBuilder.Append(/* … */);
+        goto B49;
+
+    B16:
         if (w8 != 0) goto B18;
         UnresolvedCall();
 
@@ -515,30 +546,20 @@ class UIPartsCardThumbnail
         if (x20 == 0) goto B31;
         System.Text.StringBuilder.Append(/* … */);
         if (x8 == 0) goto B31;
-        System.Text.StringBuilder.Append(/* … */);
-        if (x8 != 0) goto B29;
-        goto B31;
-        if (x20 == 0) goto B31;
-        System.Text.StringBuilder.Append(/* … */);
-        if (x8 == 0) goto B31;
-        Extensions.FloatExtensions.RoundedToDecimalPlaces(/* … */);
-        System.Text.StringBuilder.Append(/* … */);
-        goto B28;
-        if (x20 == 0) goto B31;
-        System.Text.StringBuilder.Append(/* … */);
-        if (x8 == 0) goto B31;
-        Extensions.DecimalExtensions.TruncatedToDecimalPlaces(/* … */);
+
+    B48:
         System.Text.StringBuilder.Append(/* … */);
 
-    B28:
-        System.Text.StringBuilder.Append(/* … */);
+    B49:
         if (x8 == 0) goto B31;
 
     B29:
         CallIndirect(x9);
         if (x21 == 0) goto B31;
-        // cmp w23, #0
         TailCall(Sekai.UIPartsCardInfoView.Refresh);
+
+    B11:
+        if (x20 != 0) goto B29;
 
     B31:
         UnresolvedCall();
@@ -566,18 +587,16 @@ class UIPartsCardThumbnail
 
     public bool get_Interactable()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsCheck()
     {
         if (x8 == 0) goto B2;
-        // cmp w8, #0
-        return Result();
 
     B2:
         return Result();
@@ -585,10 +604,10 @@ class UIPartsCardThumbnail
 
     public GameObject get_NewDisplay()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Component.get_gameObject);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

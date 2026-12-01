@@ -65,7 +65,7 @@ class UIAtlasImageLoader
         if (w0 != 0) goto B21;
 
     B10:
-        if (x22 == 0) goto B23;
+        if (x22 == 0) goto B27;
 
     B11:
         UI.UIAtlasImageLoader.LoadWithLruCache(/* … */);
@@ -110,13 +110,11 @@ class UIAtlasImageLoader
         UnityEngine.GameObject.SetActive(/* … */);
         if (x22 != 0) goto B11;
 
-    B23:
+    B27:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B26;
-        // cmp w25, #0
-        // cmp w24, #0
+        if (x25 == 0) goto B26;
         AssetManager.LoadAssetBundleAndDownload(/* … */);
 
     B25:
@@ -195,7 +193,7 @@ class UIAtlasImageLoader
 
     public UniTask<ValueTuple<bool, AssetManager.BundleElement>> LoadAsync(string assetBundleName, string atlasName, string fileName, LruAssetCacheGeneral<Object> lruCache, CancellationToken ct)
     {
-        // Async MoveNext: 2040 bytes, 126 blocks, 46 conditional branches.
+        // Async MoveNext: 2000 bytes, 123 blocks, 43 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.UI.UIAtlasImageLoader.Load x1
         // Async call: Sekai.UI.UIAtlasImageLoader.ResetLoadingObject x1
@@ -208,17 +206,17 @@ class UIAtlasImageLoader
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Inequality x4
-        // Generated implementations: 5, 2508 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2452 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -234,18 +232,18 @@ class UIAtlasImageLoader
 
     private UniTask LoadWithLruCache(string assetBundleName, string fileName, LruAssetCacheGeneral<Object> lruCache)
     {
-        // Async MoveNext: 1216 bytes, 52 blocks, 17 conditional branches.
+        // Async MoveNext: 1208 bytes, 52 blocks, 17 conditional branches.
         // Async call: CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.AssetManager.BundleElement..ctor x1
         // Async call: Sekai.LruAssetCache<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetHandle x1
         // Async call: Sekai.LruAssetCacheHandle<__Il2CppFullySharedGenericType>.GetResultAsync x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1220 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -258,7 +256,8 @@ class UIAtlasImageLoader
 
     private void OnDisable()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.UI.UIAtlasImageLoader.Unload);
 
     B2:
@@ -267,13 +266,14 @@ class UIAtlasImageLoader
 
     private void OnLoadFinished(AssetManager.BundleElement element)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B57:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         UI.UIAtlasImageLoader.Load(/* … */);
         TailCall(Unresolved);
 
@@ -323,7 +323,7 @@ class UIAtlasImageLoader
     B19:
         if (x0 == 0) goto B56;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x8 != 0) goto B28;
+        if (x8 != 0) goto B58;
         goto B29;
 
     B22:
@@ -347,9 +347,10 @@ class UIAtlasImageLoader
     B27:
         if (x8 == 0) goto B29;
 
-    B28:
+    B58:
         CallIndirect(x9);
-        if (w8 == 0) goto B44;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B44;
 
     B29:
         if (x8 == 0) goto B56;
@@ -370,16 +371,16 @@ class UIAtlasImageLoader
     B35:
         AtlasImage.set_SpriteName(/* … */);
         if (x8 == 0) goto B56;
-        if (w8 == 0) goto B43;
+        if (w9 == 0) goto B63;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B44;
 
     B38:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B53;
-        if (w8 == 0) goto B54;
+        if ((w8 & (1UL << 0)) == 0) goto B68;
+        if (w9 == 0) goto B69;
 
-    B40:
+    B62:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B55;
 
@@ -388,25 +389,25 @@ class UIAtlasImageLoader
         UnityEngine.GameObject.SetActive(/* … */);
         return;
 
-    B43:
+    B63:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B38;
 
     B44:
-        if ((w8 & (1UL << 0)) == 0) goto B48;
-        if (w8 == 0) goto B49;
+        if ((w8 & (1UL << 0)) == 0) goto B66;
+        if (w9 == 0) goto B67;
 
-    B46:
+    B65:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B50;
         goto B52;
 
-    B48:
+    B66:
         UnresolvedCall();
-        if (w8 != 0) goto B46;
+        if (w9 != 0) goto B65;
 
-    B49:
+    B67:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B52;
@@ -419,11 +420,11 @@ class UIAtlasImageLoader
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         return;
 
-    B53:
+    B68:
         UnresolvedCall();
-        if (w8 != 0) goto B40;
+        if (w9 != 0) goto B62;
 
-    B54:
+    B69:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B41;
@@ -559,13 +560,13 @@ class UIAtlasImageLoader
 
     public void Unload()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         LruAssetCacheHandle<__Il2CppFullySharedGenericType>.IsValid(/* … */);
         if (w0 == 0) goto B4;
         LruAssetCacheHandle<__Il2CppFullySharedGenericType>.Dispose(/* … */);

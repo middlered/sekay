@@ -63,7 +63,7 @@ class ScreenLayerCustomProfileSelect
 
     private void ChangeSetProfileRequest()
     {
-        // Async MoveNext: 2008 bytes, 112 blocks, 34 conditional branches.
+        // Async MoveNext: 2032 bytes, 116 blocks, 39 conditional branches.
         // Async call: Sekai.CustomProfile.CustomProfileUtility.ExistProfileOf x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.SaveProfileAPI x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.SetProfileAPI x2
@@ -71,11 +71,11 @@ class ScreenLayerCustomProfileSelect
         // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileSelect.BuildProfileCardOrders x2
         // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileSelect.OnUpdateTabList x1
         // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileSelect.ReorderCardIfNeedAsync x1
-        // Generated implementations: 2, 2020 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2044 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -218,7 +218,9 @@ class ScreenLayerCustomProfileSelect
         _ = CustomProfile.ProfileSelectCell.IsSelect;
         if (w0 != 0) goto B10;
         if (x0 != 0) goto B4;
-        goto B13;
+
+    B13:
+        UnresolvedCall();
 
     B9:
         return Result();
@@ -228,9 +230,6 @@ class ScreenLayerCustomProfileSelect
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B13;
         return Result();
-
-    B13:
-        UnresolvedCall();
     }
 
     private int GetSelectedCardSeq()
@@ -263,7 +262,7 @@ class ScreenLayerCustomProfileSelect
 
     private int GetUnuseCardId()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -378,10 +377,10 @@ class ScreenLayerCustomProfileSelect
         // Async call: Sekai.CustomProfile.CustomProfileUtility.GetProfileName x1
         // Async call: TMPro.TMP_InputField.set_text x1
         // Generated implementations: 2, 780 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -424,19 +423,19 @@ class ScreenLayerCustomProfileSelect
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B15;
-        if (x9 == 0) goto B15;
+        if (x22 == 0) goto B15;
         if (x24 == 0) goto B16;
 
     B10:
         // cmp w9, w8
-        if (ArmCondition.GE) goto B17;
-        if (x28 != 0) goto B13;
+        if (ArmCondition.GE) goto B31;
+        if (x26 != 0) goto B30;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
-        if (x27 == 0) goto B15;
+    B30:
+        if (x25 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B10;
@@ -448,14 +447,14 @@ class ScreenLayerCustomProfileSelect
         // cmp w8, #1
         if (ArmCondition.GE) goto B22;
 
-    B17:
+    B31:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<CustomProfile.ScreenLayerCustomProfileViewer.BootArgs>(/* … */);
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B19:
+    B32:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<ScreenLayerPlayerProfile.BootArgs>(/* … */);
@@ -467,20 +466,20 @@ class ScreenLayerCustomProfileSelect
         return;
 
     B22:
-        if (x22 != 0) goto B24;
+        if (x22 != 0) goto B33;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B24:
-        if (x24 == 0) goto B15;
+    B33:
+        if (x19 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
         UnresolvedCall();
     }
 
     private UniTask OnClickCopy()
     {
-        // Async MoveNext: 2512 bytes, 133 blocks, 49 conditional branches.
+        // Async MoveNext: 2472 bytes, 131 blocks, 47 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.GetCacheOrDownloadProfileThumbnailTexture x1
@@ -504,11 +503,11 @@ class ScreenLayerCustomProfileSelect
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 7, 2720 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 2664 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -559,7 +558,7 @@ class ScreenLayerCustomProfileSelect
 
     private void OnClickDelete()
     {
-        // Async MoveNext: 2888 bytes, 165 blocks, 60 conditional branches.
+        // Async MoveNext: 2852 bytes, 162 blocks, 57 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.DeleteCardAPI x1
@@ -578,11 +577,11 @@ class ScreenLayerCustomProfileSelect
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Format x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 5, 2992 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2948 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -602,10 +601,10 @@ class ScreenLayerCustomProfileSelect
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
         // Generated implementations: 2, 1224 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -677,12 +676,12 @@ class ScreenLayerCustomProfileSelect
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -735,7 +734,7 @@ class ScreenLayerCustomProfileSelect
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B39;
         UI.UIPartsTabGroup.ShowCover(/* … */);
-        if (x10 == 0) goto B39;
+        if (x9 == 0) goto B39;
         // cmp w8, #1
         if (ArmCondition.LT) goto B37;
 
@@ -795,7 +794,7 @@ class ScreenLayerCustomProfileSelect
         CustomProfile.ScreenLayerCustomProfileSelect.UpdateCellsDisplayState(/* … */);
         if (x20 == 0) goto B16;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B17;
 
     B9:
         if (x0 == 0) goto B16;
@@ -803,7 +802,7 @@ class ScreenLayerCustomProfileSelect
         // cmp x21, x8
         if (ArmCondition.LT) goto B9;
 
-    B11:
+    B17:
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -832,10 +831,10 @@ class ScreenLayerCustomProfileSelect
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
         // Generated implementations: 2, 1360 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -846,7 +845,7 @@ class ScreenLayerCustomProfileSelect
 
     private IEnumerator OnDownloadThumbnailTextureCoroutine(ProfileSelectCell cell, string imagePath)
     {
-        // Generated implementations: 7, 604 bytes total.
+        // Generated implementations: 7, 600 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -860,7 +859,7 @@ class ScreenLayerCustomProfileSelect
 
     private UniTaskVoid OnEndOrder(ProfileSelectCell selectCell)
     {
-        // Async MoveNext: 2888 bytes, 179 blocks, 63 conditional branches.
+        // Async MoveNext: 2852 bytes, 177 blocks, 61 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.ReorderCardAPI x1
@@ -879,11 +878,11 @@ class ScreenLayerCustomProfileSelect
         // Async call: UnityEngine.Component.get_transform x4
         // Async call: UnityEngine.Transform.GetSiblingIndex x2
         // Async call: UnityEngine.Transform.SetSiblingIndex x2
-        // Generated implementations: 3, 3224 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -917,7 +916,7 @@ class ScreenLayerCustomProfileSelect
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 2, 308 bytes total.
+        // Generated implementations: 2, 304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -945,7 +944,7 @@ class ScreenLayerCustomProfileSelect
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B66;
         if (w8 == 0) goto B8;
         _ = CustomProfile.CustomProfileUtility.IsSetToCustomProfile;
         if (w0 == 0) goto B9;
@@ -967,37 +966,37 @@ class ScreenLayerCustomProfileSelect
 
     B10:
 
-    B11:
+    B66:
         CP.GameObjectUtility.DestroyInTransform(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x2 == 0) goto B23;
 
-    B13:
-        // cmp x21, x8
+    B68:
+        // cmp x20, x8
         if (ArmCondition.GE) goto B24;
         UnresolvedCall();
         CallConstructor<UIPartsSelectorCell.ViewData>(/* … */);
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B69;
         UnresolvedCall();
 
-    B16:
+    B69:
         _ = CustomProfile.CustomProfileUtility.SettingProfileId;
-        if (x22 == 0) goto B23;
-        // cmp x21, x8
-        if (w8 != 0) goto B19;
+        if (x21 == 0) goto B23;
+        // cmp x20, x8
+        if (w8 != 0) goto B71;
         UnresolvedCall();
 
-    B19:
+    B71:
         WordingManager.Get(/* … */);
         UnresolvedCall();
-        if (x27 == 0) goto B23;
+        if (x28 == 0) goto B23;
         UnresolvedCall();
         if (x0 == 0) goto B64;
-        // cmp x21, x8
-        if (ArmCondition.HS) goto B65;
+        // cmp x20, x8
+        if (ArmCondition.HS) goto B76;
         UnresolvedCall();
-        if (x2 != 0) goto B13;
+        if (x2 != 0) goto B68;
 
     B23:
         UnresolvedCall();
@@ -1062,10 +1061,10 @@ class ScreenLayerCustomProfileSelect
         if (x0 == 0) goto B23;
         if (x8 == 0) goto B23;
         TMPro.TMP_InputField.set_text(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B49;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
 
-    B49:
+    B75:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1118,17 +1117,17 @@ class ScreenLayerCustomProfileSelect
         UnresolvedCall();
         goto B57;
 
-    B64:
-        UnresolvedCall();
+    B76:
         UnresolvedCall();
 
-    B65:
+    B64:
+        UnresolvedCall();
         UnresolvedCall();
     }
 
     private UniTask OnSaveCard(Texture2D texture, ProfileCardData cardData)
     {
-        // Async MoveNext: 1380 bytes, 73 blocks, 25 conditional branches.
+        // Async MoveNext: 1376 bytes, 73 blocks, 25 conditional branches.
         // Async call: Sekai.CustomProfile.CustomProfileUtility.DeleteThumbnailCache x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.EncodeCardTexture x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.SaveCardAPI x1
@@ -1141,11 +1140,11 @@ class ScreenLayerCustomProfileSelect
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1392 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1388 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1162,24 +1161,24 @@ class ScreenLayerCustomProfileSelect
 
     private void OnSelectTabList(int selectTab)
     {
-        // cmp w8, w21
-        if (ArmCondition.EQ) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // cmp w8, w20
+        if (ArmCondition.EQ) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
 
-    B4:
+    B7:
         return;
     }
 
     private void OnSelectedProfileCardCell(int cardId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1208,12 +1207,12 @@ class ScreenLayerCustomProfileSelect
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B80:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1236,12 +1235,12 @@ class ScreenLayerCustomProfileSelect
     B16:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B81:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -1390,7 +1389,7 @@ class ScreenLayerCustomProfileSelect
 
     private void OnSelectedProfileCardCellSwap(int cardId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1404,19 +1403,19 @@ class ScreenLayerCustomProfileSelect
         if (x20 == 0) goto B12;
         // cmp w8, #9
         if (ArmCondition.GT) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B6:
+    B14:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B9:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1435,7 +1434,7 @@ class ScreenLayerCustomProfileSelect
 
     private void OnUpdateReorderableList(int profileId, bool useReorderApi)
     {
-        // Async MoveNext: 3768 bytes, 217 blocks, 77 conditional branches.
+        // Async MoveNext: 3412 bytes, 215 blocks, 75 conditional branches.
         // Async call: SRF.SRFTransformExtensions.DestroyChildren x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.GetCardGroupData x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.GetProfileName x1
@@ -1444,6 +1443,7 @@ class ScreenLayerCustomProfileSelect
         // Async call: Sekai.CustomProfile.ProfileSelectCell.SetActiveLoadIndicator x1
         // Async call: Sekai.CustomProfile.ProfileSelectCell.Setup x2
         // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileSelect.BuildProfileCardOrders x1
+        // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileSelect.ReorderCardIfNeedAsync x1
         // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileSelect.SetCopyButtons x1
         // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileSelect.UpdateCellsDisplayState x1
         // Async call: Sekai.UI.CustomTextMesh.SetText x1
@@ -1464,11 +1464,11 @@ class ScreenLayerCustomProfileSelect
         // Async call: UnityEngine.Object.Instantiate<object> x2
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate x1
-        // Generated implementations: 2, 3780 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3424 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1606,10 +1606,10 @@ class ScreenLayerCustomProfileSelect
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x9
         // Generated implementations: 2, 1308 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1619,22 +1619,22 @@ class ScreenLayerCustomProfileSelect
 
     private UniTask<bool> ReorderCardIfNeedAsync(int profileId, List<UserCustomProfileCardOrder> newOrders)
     {
-        // Async MoveNext: 1012 bytes, 58 blocks, 19 conditional branches.
+        // Async MoveNext: 1008 bytes, 58 blocks, 19 conditional branches.
         // Async call: Sekai.CustomProfile.CustomProfileUtility.ExistProfileOf x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.GetCardOrdersFrom x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.ReorderCardAPI x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x2
-        // Generated implementations: 2, 1104 bytes total.
+        // Generated implementations: 2, 1100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1712,15 +1712,15 @@ class ScreenLayerCustomProfileSelect
         UI.CustomButton.SetActive(/* … */);
         if (x0 == 0) goto B22;
         UI.CustomButton.SetActive(/* … */);
-        if ((w21 & (1UL << 0)) == 0) goto B11;
+        if ((w19 & (1UL << 0)) == 0) goto B25;
         if (x0 == 0) goto B22;
         goto B17;
 
-    B11:
-        if (w8 != 0) goto B13;
+    B25:
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B13:
+    B27:
         CustomProfile.CustomProfileUtility.GetCardGroupData(/* … */);
         if (x0 == 0) goto B22;
         if (x8 == 0) goto B22;
@@ -1757,7 +1757,7 @@ class ScreenLayerCustomProfileSelect
 
     B6:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B24;
+        if (ArmCondition.GE) goto B54;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B51;
         // cmp w8, w9
@@ -1770,15 +1770,15 @@ class ScreenLayerCustomProfileSelect
 
     B12:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B16;
+        if (ArmCondition.GE) goto B52;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B51;
         CustomProfile.ProfileSelectCell.SetNonCopy(/* … */);
         if (x0 != 0) goto B12;
         goto B51;
 
-    B16:
-        if (w8 == 0) goto B27;
+    B52:
+        if (w9 == 0) goto B56;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B28;
         goto B32;
@@ -1787,20 +1787,22 @@ class ScreenLayerCustomProfileSelect
 
     B20:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B24;
+        if (ArmCondition.GE) goto B54;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B51;
         CustomProfile.ProfileSelectCell.SetCopy(/* … */);
         if (x0 != 0) goto B20;
-        goto B51;
 
-    B24:
-        if (w8 == 0) goto B35;
+    B51:
+        UnresolvedCall();
+
+    B54:
+        if (w9 == 0) goto B57;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B36;
         goto B38;
 
-    B27:
+    B56:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B32;
@@ -1821,7 +1823,7 @@ class ScreenLayerCustomProfileSelect
         CallIndirect(x9);
         return;
 
-    B35:
+    B57:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B38;
@@ -1852,24 +1854,21 @@ class ScreenLayerCustomProfileSelect
 
     B48:
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B50;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
 
-    B50:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
-
-    B51:
-        UnresolvedCall();
     }
 
     private UniTask UpdateScrollRectPositionAsync(float targetPos)
     {
-        // Async MoveNext: 1328 bytes, 99 blocks, 39 conditional branches.
+        // Async MoveNext: 1268 bytes, 96 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
@@ -1878,11 +1877,11 @@ class ScreenLayerCustomProfileSelect
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.UI.ScrollRect.set_verticalNormalizedPosition x2
-        // Generated implementations: 2, 1340 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1280 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

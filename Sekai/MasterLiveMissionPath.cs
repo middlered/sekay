@@ -62,10 +62,10 @@ class MasterLiveMissionPath
         if (x0 == 0) goto B29;
         MasterDataManager.GetMasterLiveMissionPeriods(/* … */);
         if (x0 == 0) goto B29;
-        if (w8 != 0) goto B26;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B26:
+    B32:
         TimeUtility.TimestampToDateTime(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;

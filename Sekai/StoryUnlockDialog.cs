@@ -5,7 +5,7 @@ class StoryUnlockDialog
 {
     public StoryUnlockDialog()
     {
-        TailCall(Sekai.SubWindowDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     private void OnDownloadFinish(AssetManager.BundleElement el)
@@ -65,7 +65,7 @@ class StoryUnlockDialog
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B13;
         AssetManager.LoadAssetBundleAndDownload(/* … */);
-        if (w8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
 
     B9:
         return;
@@ -103,12 +103,12 @@ class StoryUnlockDialog
         if (w0 == 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B26:
+    B32:
         CP.LogUtility.LogException(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
 
     B27:
         TailCall(Sekai.DialogBase.Open);
@@ -170,15 +170,18 @@ class StoryUnlockDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
         AssetManager.LoadAssetBundle(/* … */);
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B54;
         if (x8 == 0) goto B26;
         UnresolvedCall();
         CallIndirect(x8);
         if (x20 == 0) goto B27;
         UnityEngine.UI.RawImage.set_texture(/* … */);
 
-    B16:
-        if (w8 == 0) goto B50;
+    B54:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B55:
+        DialogBase.Open(/* … */);
 
     B17:
         return;
@@ -248,16 +251,13 @@ class StoryUnlockDialog
         if (w0 == 0) goto B51;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B49;
+        if (w8 != 0) goto B56;
         UnresolvedCall();
 
-    B49:
+    B56:
         CP.LogUtility.LogException(/* … */);
-        if (w8 != 0) goto B17;
-
-    B50:
-        DialogBase.Open(/* … */);
-        return;
+        if ((w8 & (1UL << 0)) == 0) goto B55;
+        goto B17;
 
     B51:
         UnresolvedCall();

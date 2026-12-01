@@ -10,14 +10,18 @@ class GraphicButtonTapEffect
 
     protected virtual void Awake()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         PaletteUtility.GetColor(/* … */);
         UI.GraphicButtonTapEffect.SetDefaultColor(/* … */);
         PaletteUtility.GetColor(/* … */);
         CallIndirect(x9);
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
-    B3:
+    B6:
+
+    B7:
         return;
     }
 
@@ -33,16 +37,16 @@ class GraphicButtonTapEffect
     private void FadeOut(float duration, Action onComplete)
     {
         // Generated implementations: 2, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.GraphicButtonTapEffect.<>c__DisplayClass22_0>(/* … */);
         if (x20 == 0) goto B4;
         UnresolvedCall();
         CallIndirect(x9);
@@ -96,7 +100,8 @@ class GraphicButtonTapEffect
         UI.GraphicButtonTapEffect.SetDefaultColor(/* … */);
         PaletteUtility.GetColor(/* … */);
         CallIndirect(x9);
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
 
     B2:
         return;
@@ -108,7 +113,8 @@ class GraphicButtonTapEffect
         UI.GraphicButtonTapEffect.SetDefaultColor(/* … */);
         PaletteUtility.GetColor(/* … */);
         CallIndirect(x9);
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
 
     B2:
         return;
@@ -116,15 +122,16 @@ class GraphicButtonTapEffect
 
     public void SetDefaultColor(Color defaultColor)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B2:
+    B16:
         CallIndirect(x9);
-        if (w8 == 0) goto B4;
-
-    B4:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B17;
         if (w8 == 0) goto B10;
+
+    B5:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B11;
 
@@ -138,6 +145,9 @@ class GraphicButtonTapEffect
     B8:
         if (x0 == 0) goto B15;
         TailJumpIndirect(x2);
+
+    B17:
+        if (w8 != 0) goto B5;
 
     B10:
         UnresolvedCall();
@@ -164,7 +174,8 @@ class GraphicButtonTapEffect
     public void SetEffectColor(Color effectColor)
     {
         CallIndirect(x9);
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
 
     B2:
         return;

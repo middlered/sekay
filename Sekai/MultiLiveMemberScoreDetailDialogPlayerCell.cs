@@ -58,14 +58,11 @@ class MultiLiveMemberScoreDetailDialogPlayerCell
         System.String.ToUpper(/* … */);
         if (x0 == 0) goto B57;
         UIPartsMultiLiveDifficulty.SetViewDifficulty(/* … */);
-        if (w8 == 0) goto B35;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B61;
         if (x0 == 0) goto B57;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B57;
-
-    B20:
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B39;
+        if (x0 != 0) goto B64;
         goto B57;
 
     B22:
@@ -99,15 +96,24 @@ class MultiLiveMemberScoreDetailDialogPlayerCell
         CP.LogUtility.LogError(/* … */);
         goto B54;
 
-    B35:
-        if (w8 == 0) goto B55;
+    B61:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B63;
         if (x0 == 0) goto B57;
         UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B57;
+        goto B65;
+
+    B63:
         if (x0 == 0) goto B57;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B57;
 
-    B39:
+    B64:
+
+    B65:
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B57;
         FillNumber.Setup(/* … */);
         if (x0 == 0) goto B57;
         FillNumber.SetNumber(/* … */);
@@ -142,11 +148,6 @@ class MultiLiveMemberScoreDetailDialogPlayerCell
 
     B54:
         return;
-
-    B55:
-        if (x0 == 0) goto B57;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B20;
 
     B57:
         UnresolvedCall();

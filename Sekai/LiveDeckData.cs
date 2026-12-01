@@ -23,11 +23,11 @@ class LiveDeckData
 
     B2:
         CallConstructor<System.Object>(/* … */);
-        if (x8 == 0) goto B66;
+        if (x8 == 0) goto B65;
         UnresolvedCall();
-        if (x0 == 0) goto B67;
-        if (w9 == 0) goto B68;
-        if (x8 == 0) goto B69;
+        if (x0 == 0) goto B66;
+        if (w9 == 0) goto B67;
+        if (x8 == 0) goto B68;
         // cmp w10, #1
         if (ArmCondition.LT) goto B15;
         // cmp x11, x9
@@ -56,7 +56,7 @@ class LiveDeckData
         CallConstructor<UserDeck>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B70;
+        if (x22 == 0) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -69,15 +69,15 @@ class LiveDeckData
         if (x23 == 0) goto B54;
         UnresolvedCall();
         if (x0 == 0) goto B55;
-        if (w8 == 0) goto B60;
+        if (w8 == 0) goto B59;
         UnresolvedCall();
-        if (x8 == 0) goto B57;
-        if (w9 == 0) goto B58;
-        if (x21 == 0) goto B59;
+        if (x8 == 0) goto B56;
+        if (w9 == 0) goto B57;
+        if (x21 == 0) goto B58;
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         // cmp w10, #1
-        if (x9 == 0) goto B56;
-        if (w10 == 0) goto B61;
+        if (x9 == 0) goto B105;
+        if (w10 == 0) goto B60;
         if (x9 == 0) goto B48;
         // cmp w8, #2
         if (ArmCondition.GE) goto B31;
@@ -107,140 +107,151 @@ class LiveDeckData
         UnresolvedCall();
         if (x0 == 0) goto B55;
         // cmp x28, x8
-        if (ArmCondition.HS) goto B60;
+        if (ArmCondition.HS) goto B59;
         UnresolvedCall();
-        if (x8 == 0) goto B57;
+        if (x8 == 0) goto B56;
         // cmp x28, x9
-        if (ArmCondition.HS) goto B58;
-        if (x23 == 0) goto B59;
+        if (ArmCondition.HS) goto B57;
+        if (x23 == 0) goto B58;
         // cmp x27, #0
-        if (x8 == 0) goto B62;
-        // cmp w27, w9
-        if (ArmCondition.HS) goto B65;
-        if (x8 == 0) goto B63;
+        if (x8 == 0) goto B61;
         // cmp w27, w9
         if (ArmCondition.HS) goto B64;
+        if (x8 == 0) goto B62;
+        // cmp w27, w9
+        if (ArmCondition.HS) goto B63;
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         // cmp w10, #1
-        if (x9 == 0) goto B56;
+        if (x9 == 0) goto B105;
         // cmp x28, x10
-        if (ArmCondition.HS) goto B61;
+        if (ArmCondition.HS) goto B60;
         if (x9 != 0) goto B32;
 
     B48:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B49:
-        if (w8 != 0) goto B51;
+        if (w8 != 0) goto B103;
         UnresolvedCall();
 
-    B51:
+    B103:
         HonorUtility.GetTotalPowerBuff(/* … */);
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        if (x0 == 0) goto B70;
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
+        _ = TotalPowerDataModel.TotalPower;
 
     B52:
         return Result();
 
     B53:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B54:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B55:
         UnresolvedCall();
         UnresolvedCall();
-        goto B101;
+        goto B112;
+
+    B105:
+        UnresolvedCall();
+        goto B112;
 
     B56:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B57:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B58:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B59:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B60:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B61:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B62:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B63:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B64:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B65:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B66:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B67:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B68:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B69:
         UnresolvedCall();
-        goto B101;
+        goto B112;
 
     B70:
         UnresolvedCall();
-        goto B101;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
+        goto B112;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
 
-    B95:
+    B109:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B102;
+        if (ArmCondition.NE) goto B111;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -254,14 +265,15 @@ class LiveDeckData
         CP.LogUtility.LogException(/* … */);
         goto B52;
 
+    B111:
+        UnresolvedCall();
+
     B100:
         UnresolvedCall();
         UnresolvedCall();
 
-    B101:
+    B112:
         UnresolvedCall();
-
-    B102:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -302,22 +314,24 @@ class LiveDeckData
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B73;
-        if (x8 == 0) goto B74;
+        if (x0 == 0) goto B156;
+        if (x8 == 0) goto B73;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B75;
+        if (x19 == 0) goto B74;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x8 == 0) goto B76;
-        if (x26 == 0) goto B77;
+        if (x8 == 0) goto B75;
+        if (x26 == 0) goto B76;
+        UnresolvedCall();
+        if (x8 == 0) goto B77;
         UnresolvedCall();
         if (x8 == 0) goto B78;
         UnresolvedCall();
@@ -325,9 +339,7 @@ class LiveDeckData
         UnresolvedCall();
         if (x8 == 0) goto B80;
         UnresolvedCall();
-        if (x8 == 0) goto B81;
-        UnresolvedCall();
-        if (x21 == 0) goto B82;
+        if (x21 == 0) goto B81;
         UnresolvedCall();
         if ((w25 & (1UL << 0)) == 0) goto B29;
         if (w8 == 0) goto B29;
@@ -343,12 +355,12 @@ class LiveDeckData
     B18:
 
     B19:
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B145;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B145:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -370,9 +382,6 @@ class LiveDeckData
         if (x0 == 0) goto B57;
         goto B33;
 
-    B31:
-        // cmp w26, w8
-
     B32:
         if (x0 == 0) goto B57;
 
@@ -382,216 +391,231 @@ class LiveDeckData
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (w8 == 0) goto B32;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B63;
+        if (x0 == 0) goto B64;
         if (x8 == 0) goto B59;
-        if (x27 != 0) goto B39;
+        if (x26 != 0) goto B148;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B39:
+    B148:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<CardViewDataBase>(/* … */);
-        if (x20 == 0) goto B64;
+        if (x20 == 0) goto B65;
         UnresolvedCall();
         if (x0 == 0) goto B60;
-        // cmp w28, w8
-        if (ArmCondition.HS) goto B70;
-        UnresolvedCall();
-        if (x8 == 0) goto B66;
-        // cmp w1, w9
+        // cmp w27, w8
         if (ArmCondition.HS) goto B71;
+        UnresolvedCall();
+        if (x8 == 0) goto B67;
+        // cmp w1, w9
+        if (ArmCondition.HS) goto B155;
         if (x20 == 0) goto B61;
         if (x8 == 0) goto B62;
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B68;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // cmp w26, w8
-        if (x8 == 0) goto B65;
+        // cmp w25, w8
+        if (x8 == 0) goto B63;
         // cmp w1, w9
         if (ArmCondition.HS) goto B69;
         if (x9 == 0) goto B58;
-        if (x0 == 0) goto B68;
+        if (x0 == 0) goto B66;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 != 0) goto B31;
-        UnresolvedCall();
-        goto B141;
+        if (x20 == 0) goto B70;
+        // cmp w25, w8
+        goto B32;
 
     B53:
-        if (w8 != 0) goto B55;
+        if (w8 != 0) goto B153;
         UnresolvedCall();
 
-    B55:
+    B153:
         DeckUtility.GetTotalPowerByDeckId(/* … */);
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        if (x0 == 0) goto B82;
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
+        _ = TotalPowerDataModel.TotalPower;
 
     B56:
         return Result();
 
     B57:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B58:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B59:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B60:
         UnresolvedCall();
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B61:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B62:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B63:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B64:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B65:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B66:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B67:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B68:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B69:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B70:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B71:
         UnresolvedCall();
-        goto B141;
+        goto B163;
+
+    B155:
+        UnresolvedCall();
+        goto B163;
 
     B72:
         UnresolvedCall();
 
+    B156:
+        UnresolvedCall();
+        goto B163;
+
     B73:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B74:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B75:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B76:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B77:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B78:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B79:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B80:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B81:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B82:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B83:
         UnresolvedCall();
-        goto B141;
+        goto B163;
 
     B84:
         UnresolvedCall();
-        goto B141;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
+        goto B163;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
+        goto B160;
 
-    B135:
+    B160:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B142;
+        if (ArmCondition.NE) goto B162;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -605,14 +629,15 @@ class LiveDeckData
         CP.LogUtility.LogException(/* … */);
         goto B56;
 
+    B162:
+        UnresolvedCall();
+
     B140:
         UnresolvedCall();
         UnresolvedCall();
 
-    B141:
+    B163:
         UnresolvedCall();
-
-    B142:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -636,10 +661,10 @@ class LiveDeckData
 
     B2:
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B54;
+        if (x21 == 0) goto B53;
         UnresolvedCall();
-        if (x0 == 0) goto B55;
-        // cmp w8, #1
+        if (x0 == 0) goto B54;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B12;
         // cmp x10, x8
         // cmp x10, #8
@@ -655,19 +680,19 @@ class LiveDeckData
     B9:
 
     B10:
-        if (x8 == 0) goto B42;
+        if (x8 == 0) goto B43;
         if (x9 != 0) goto B10;
 
     B12:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B56;
+        if (x0 == 0) goto B55;
+        if (x8 == 0) goto B56;
         if (x8 == 0) goto B57;
-        if (x8 == 0) goto B58;
         UnresolvedCall();
         CallConstructor<UserDeck>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B59;
+        if (x22 == 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -696,6 +721,10 @@ class LiveDeckData
         if (ArmCondition.LT) goto B39;
         goto B26;
 
+    B97:
+        // cmp x26, #0
+        // cmp x26, #1
+
     B25:
         // cmp x26, w8, sxtw
         if (ArmCondition.GE) goto B39;
@@ -704,142 +733,148 @@ class LiveDeckData
         if (w9 == 0) goto B25;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         // cmp x26, x8
-        if (ArmCondition.HS) goto B51;
-        if (x0 == 0) goto B45;
+        if (ArmCondition.HS) goto B102;
+        if (x0 == 0) goto B46;
         UserDataManager.GetCard(/* … */);
         UnresolvedCall();
         CallConstructor<CardViewDataBase>(/* … */);
-        if (x27 == 0) goto B48;
+        if (x27 == 0) goto B49;
         UnresolvedCall();
         if (x0 == 0) goto B50;
         // cmp x26, x8
-        if (ArmCondition.HS) goto B46;
+        if (ArmCondition.HS) goto B47;
         UnresolvedCall();
-        if (x8 == 0) goto B53;
+        if (x8 == 0) goto B52;
         // cmp x26, x9
-        if (ArmCondition.HS) goto B44;
-        if (x0 == 0) goto B43;
+        if (ArmCondition.HS) goto B45;
+        if (x0 == 0) goto B44;
         CardViewDataBase.SetupUserCardData(/* … */);
-        if (x8 == 0) goto B47;
+        if (x8 == 0) goto B48;
         // cmp x26, x9
-        if (ArmCondition.HS) goto B52;
-        if (x8 == 0) goto B49;
-        // cmp x26, #0
-        // cmp x26, #1
-        goto B25;
+        if (ArmCondition.HS) goto B51;
+        if (x8 != 0) goto B97;
+        UnresolvedCall();
+        goto B109;
 
     B39:
-        if (w8 != 0) goto B41;
+        if (w8 != 0) goto B100;
         UnresolvedCall();
 
-    B41:
+    B100:
         HonorUtility.GetTotalPowerBuff(/* … */);
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        if (x0 == 0) goto B59;
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
+        _ = TotalPowerDataModel.TotalPower;
         return Result();
-
-    B42:
-        UnresolvedCall();
-        goto B94;
 
     B43:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B44:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B45:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B46:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B47:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B48:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B49:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B50:
         UnresolvedCall();
         UnresolvedCall();
-        goto B94;
+        goto B109;
+
+    B102:
+        UnresolvedCall();
+        goto B109;
 
     B51:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B52:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B53:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B54:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B55:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B56:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B57:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B58:
         UnresolvedCall();
-        goto B94;
+        goto B109;
 
     B59:
         UnresolvedCall();
-        goto B94;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
+        goto B109;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
+        goto B106;
 
-    B88:
+    B106:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B95;
+        if (ArmCondition.NE) goto B108;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -852,21 +887,22 @@ class LiveDeckData
     B92:
         TailCall(CP.LogUtility.LogException);
 
+    B108:
+        UnresolvedCall();
+
     B93:
         UnresolvedCall();
         UnresolvedCall();
 
-    B94:
+    B109:
         UnresolvedCall();
-
-    B95:
         UnresolvedCall();
         UnresolvedCall();
     }
 
     public void AttachFormationInfo(int[] formationIndexes)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

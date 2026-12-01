@@ -15,11 +15,11 @@ class ScreenLayerSpecialMaterialExchangePresenter
 
     private void OnClickListItem(ExchangeShopCell.ViewData cellData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B12;
+    B15:
+        if (x19 == 0) goto B12;
         if (x3 == 0) goto B12;
         if (x8 == 0) goto B12;
         if (x1 == 0) goto B12;
@@ -31,10 +31,10 @@ class ScreenLayerSpecialMaterialExchangePresenter
 
     B9:
         // cmp w8, #2
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B18;
         TailCall(Sekai.ScreenLayerSpecialMaterialExchangePresenter.ShowMultipleExchangeCommonDialog);
 
-    B11:
+    B18:
         TailCall(Sekai.ScreenLayerSpecialMaterialExchangePresenter.ShowMultipleExchangeDialog);
 
     B12:
@@ -159,10 +159,10 @@ class ScreenLayerSpecialMaterialExchangePresenter
 
     public void Setup(ScreenLayerSpecialMaterialExchangeView view, Action<SpecialMaterialExchangeShopData> onChangeHeader)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<ScreenLayerSpecialMaterialExchangeModel>(/* … */);
@@ -194,14 +194,14 @@ class ScreenLayerSpecialMaterialExchangePresenter
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B5:
+    B22:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x25 == 0) goto B21;
+        if (x26 == 0) goto B21;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B12;
@@ -210,8 +210,8 @@ class ScreenLayerSpecialMaterialExchangePresenter
 
     B8:
         if (x8 == 0) goto B21;
-        if (w8 == 0) goto B14;
-        if (x25 != 0) goto B18;
+        if (w8 == 0) goto B24;
+        if (x1 != 0) goto B26;
         goto B15;
 
     B12:
@@ -222,20 +222,20 @@ class ScreenLayerSpecialMaterialExchangePresenter
     B13:
         return;
 
-    B14:
+    B24:
         UnresolvedCall();
-        if (x25 != 0) goto B18;
+        if (x1 != 0) goto B26;
 
     B15:
-        if (w9 != 0) goto B17;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B17:
+    B25:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B18:
+    B26:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B21;
@@ -274,14 +274,14 @@ class ScreenLayerSpecialMaterialExchangePresenter
         if (x8 == 0) goto B31;
         // cmp w9, #1
         if (ArmCondition.NE) goto B19;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B8:
+    B33:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B31;
+        if (x21 == 0) goto B31;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B31;
         if (x8 == 0) goto B31;
@@ -315,10 +315,10 @@ class ScreenLayerSpecialMaterialExchangePresenter
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B26:
+    B35:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -368,14 +368,14 @@ class ScreenLayerSpecialMaterialExchangePresenter
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B5:
+    B23:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x24 == 0) goto B22;
+        if (x25 == 0) goto B22;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B9;
@@ -400,14 +400,14 @@ class ScreenLayerSpecialMaterialExchangePresenter
         Utility.UserDataUtility.GetHaveQuantity(/* … */);
         if (x8 == 0) goto B22;
         if (x20 == 0) goto B22;
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B18:
+    B24:
         AssetBundleNames.GetMaterialExchangeThumbnailName(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x24 == 0) goto B22;
+        if (x23 == 0) goto B22;
         UnresolvedCall();
         // cmp w27, #0
         CallConstructor<MultipleExchangeDialog.InjectData>(/* … */);

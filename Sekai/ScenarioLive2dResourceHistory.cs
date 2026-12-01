@@ -36,12 +36,12 @@ class ScenarioLive2dResourceHistory
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -77,22 +77,22 @@ class ScenarioLive2dResourceHistory
 
     B20:
         UnresolvedCall();
-        goto B25;
-        goto B25;
-        goto B25;
-        goto B25;
-        goto B25;
+        goto B30;
+        goto B30;
+        goto B30;
+        goto B30;
+        goto B30;
 
-    B25:
+    B30:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B16;
         UnresolvedCall();
 
-    B28:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

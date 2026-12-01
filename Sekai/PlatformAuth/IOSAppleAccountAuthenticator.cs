@@ -36,7 +36,8 @@ class IOSAppleAccountAuthenticator
 
     B2:
         if (x20 == 0) goto B12;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x8 == 0) goto B12;
         _ = System.Text.Encoding.UTF8;
         if (x22 == 0) goto B24;
@@ -231,7 +232,7 @@ class IOSAppleAccountAuthenticator
 
     public UniTask<PlatformAccountAuthResult> SignInAccountAsync()
     {
-        // Async MoveNext: 1964 bytes, 87 blocks, 25 conditional branches.
+        // Async MoveNext: 1956 bytes, 87 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.PlatformAuth.FirebaseAuthenticator.GetTokenAsync x1
         // Async call: Sekai.PlatformAuth.FirebaseAuthenticator.SignInFirebaseAsync x1
@@ -239,17 +240,17 @@ class IOSAppleAccountAuthenticator
         // Async call: Sekai.PlatformAuth.IOSAppleAccountAuthenticator.GenerateRandomString x1
         // Async call: Sekai.PlatformAuth.IOSAppleAccountAuthenticator.SignInAppleAsync x1
         // Async call: System.String.IsNullOrEmpty x1
-        // Generated implementations: 2, 2056 bytes total.
+        // Generated implementations: 2, 2048 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -260,7 +261,7 @@ class IOSAppleAccountAuthenticator
 
     private UniTask<IOSAppleAccountAuthenticator.AppleSignInResult> SignInAppleAsync(string rawNonce)
     {
-        // Async MoveNext: 1524 bytes, 67 blocks, 25 conditional branches.
+        // Async MoveNext: 1464 bytes, 64 blocks, 22 conditional branches.
         // Async call: AppleAuth.AppleAuthLoginArgs..ctor x1
         // Async call: AppleAuth.AppleAuthManager.LoginWithAppleId x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -268,17 +269,17 @@ class IOSAppleAccountAuthenticator
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 5, 1984 bytes total.
+        // Generated implementations: 5, 1924 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -300,15 +301,15 @@ class IOSAppleAccountAuthenticator
 
     private UniTask UpdateAppleAuthManager()
     {
-        // Async MoveNext: 1032 bytes, 67 blocks, 30 conditional branches.
+        // Async MoveNext: 996 bytes, 64 blocks, 27 conditional branches.
         // Async call: AppleAuth.AppleAuthManager.Update x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1008 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -318,10 +319,10 @@ class IOSAppleAccountAuthenticator
 
     public bool get_IsSignedIn()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

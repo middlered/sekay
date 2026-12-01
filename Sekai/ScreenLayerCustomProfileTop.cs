@@ -168,22 +168,22 @@ class ScreenLayerCustomProfileTop
         UnresolvedCall();
         if (x0 == 0) goto B35;
 
-    B28:
-        if (x9 == 0) goto B32;
+    B109:
+        if (x9 == 0) goto B110;
 
     B30:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B33;
         if (ArmCondition.NE) goto B30;
 
-    B32:
+    B110:
         UnresolvedCall();
-        goto B34;
+        goto B111;
 
     B33:
 
-    B34:
-        CallIndirect(x8);
+    B111:
+        CallIndirect(x9);
 
     B35:
         if (x20 != 0) goto B86;
@@ -245,22 +245,22 @@ class ScreenLayerCustomProfileTop
         UnresolvedCall();
         if (x0 == 0) goto B69;
 
-    B62:
-        if (x9 == 0) goto B66;
+    B112:
+        if (x9 == 0) goto B113;
 
     B64:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B67;
         if (ArmCondition.NE) goto B64;
 
-    B66:
+    B113:
         UnresolvedCall();
-        goto B68;
+        goto B114;
 
     B67:
 
-    B68:
-        CallIndirect(x8);
+    B114:
+        CallIndirect(x9);
 
     B69:
         if (x20 != 0) goto B86;
@@ -341,7 +341,7 @@ class ScreenLayerCustomProfileTop
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B62;
+        if (x0 != 0) goto B112;
         goto B69;
 
     B103:
@@ -354,7 +354,7 @@ class ScreenLayerCustomProfileTop
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B28;
+        if (x0 != 0) goto B109;
         goto B35;
 
     B107:

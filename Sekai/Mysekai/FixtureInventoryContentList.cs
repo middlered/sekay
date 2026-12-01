@@ -19,7 +19,7 @@ class FixtureInventoryContentList
     private bool CheckAllCategoryFilter(int fixtureCategoryId)
     {
         // Generated implementations: 4, 532 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -28,9 +28,9 @@ class FixtureInventoryContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureInventoryContentList.<>c__DisplayClass47_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B10;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -58,7 +58,7 @@ class FixtureInventoryContentList
     private bool CheckCategoryFilter(UIPartsFixtureThumbnail.FixtureThumbnailData thumbnailData)
     {
         // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -67,9 +67,9 @@ class FixtureInventoryContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B42:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureInventoryContentList.<>c__DisplayClass44_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B41;
         UnresolvedCall();
         if (x8 == 0) goto B41;
@@ -119,7 +119,8 @@ class FixtureInventoryContentList
 
     B23:
         if (x8 == 0) goto B41;
-        if (w9 == 0) goto B36;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B36;
         if (w8 != 0) goto B27;
         UnresolvedCall();
 
@@ -162,16 +163,16 @@ class FixtureInventoryContentList
 
     private bool CheckParentCategoryFilter(List<int> selectCellIds, int id)
     {
-        // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 56 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureInventoryContentList.<>c__DisplayClass46_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -226,16 +227,16 @@ class FixtureInventoryContentList
 
     public FixtureInventoryFixtureSelectData GetSelected(UIPartsLeftTabListCellBase.ViewData next)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureInventoryContentList.<>c__DisplayClass63_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -250,7 +251,7 @@ class FixtureInventoryContentList
     private int GetSortTypeCountOrderValue(UIPartsFixtureThumbnail.FixtureThumbnailData sort)
     {
         // Generated implementations: 2, 112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -260,9 +261,9 @@ class FixtureInventoryContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureInventoryContentList.<>c__DisplayClass50_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
         if (x8 == 0) goto B13;
@@ -296,7 +297,7 @@ class FixtureInventoryContentList
     private long GetSortTypeGetOrderValue(UIPartsFixtureThumbnail.FixtureThumbnailData sort)
     {
         // Generated implementations: 2, 112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -306,9 +307,9 @@ class FixtureInventoryContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureInventoryContentList.<>c__DisplayClass49_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();
         if (x8 == 0) goto B9;
@@ -344,18 +345,18 @@ class FixtureInventoryContentList
 
     private int GetSortTypeLayoutCostOrderValue(UIPartsFixtureThumbnail.FixtureThumbnailData sort)
     {
-        if (x8 == 0) goto B4;
-        if (x1 == 0) goto B6;
-        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B9;
+        if (x1 == 0) goto B11;
+        if (x8 == 0) goto B10;
         return Result();
 
-    B4:
+    B9:
         return Result();
 
-    B5:
+    B10:
         return Result();
 
-    B6:
+    B11:
         UnresolvedCall();
     }
 
@@ -375,10 +376,10 @@ class FixtureInventoryContentList
 
     public void HideSubTabList()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsLeftTabListController.HideSubTabList);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -413,7 +414,7 @@ class FixtureInventoryContentList
 
     private void InitListView()
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -439,7 +440,7 @@ class FixtureInventoryContentList
         CallConstructor<System.Action>(/* … */);
         if (x21 == 0) goto B12;
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -555,11 +556,11 @@ class FixtureInventoryContentList
 
     public override void OnClickCell(object obj, int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         Mysekai.ContentList.ContentListBase.OnClickCell(/* … */);
         if (x0 == 0) goto B14;
         UI.UIPartsLeftTabListController.HideSubTabList(/* … */);
@@ -588,25 +589,25 @@ class FixtureInventoryContentList
 
     protected virtual void OnCreateCell(ListViewItem item, int listIndex)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureInventoryContentList.<>c__DisplayClass53_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B14;
         UnresolvedCall();
         if (x19 == 0) goto B10;
         // cmp w10, w8
         if (ArmCondition.LO) goto B15;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B15;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B15;
         // cmp x8, x1
         if (ArmCondition.NE) goto B15;
@@ -644,8 +645,8 @@ class FixtureInventoryContentList
 
     private void OnSelectMainGenre(UIPartsLeftTabListCellBase.ViewData data)
     {
-        // Generated implementations: 2, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 84 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -659,9 +660,9 @@ class FixtureInventoryContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B53:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureInventoryContentList.<>c__DisplayClass59_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B51;
         UnresolvedCall();
         UnresolvedCall();
@@ -674,9 +675,9 @@ class FixtureInventoryContentList
         if (x8 == 0) goto B43;
 
     B7:
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B55;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B17;
+        if (ArmCondition.LT) goto B55;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
@@ -690,12 +691,14 @@ class FixtureInventoryContentList
         if (x0 == 0) goto B51;
         _ = UnityEngine.RectTransform.anchoredPosition;
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureInventoryFixtureSelectData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         if (x23 == 0) goto B51;
         UnresolvedCall();
 
-    B17:
-        if (w8 != 0) goto B19;
+    B55:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
 
     B18:
         UnresolvedCall();
@@ -706,9 +709,9 @@ class FixtureInventoryContentList
         if (x1 == 0) goto B27;
         // cmp w11, w9
         if (ArmCondition.LO) goto B52;
-        // cmp x11, x8
+        // cmp x10, x8
         if (ArmCondition.NE) goto B52;
-        // cmp w12, w9
+        // cmp w11, w9
         if (ArmCondition.LO) goto B52;
         // cmp x9, x8
         if (ArmCondition.NE) goto B52;
@@ -769,11 +772,13 @@ class FixtureInventoryContentList
         if (x0 == 0) goto B51;
         _ = UnityEngine.RectTransform.anchoredPosition;
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureInventoryFixtureSelectData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         if (x23 == 0) goto B51;
         UnresolvedCall();
-        if (w8 != 0) goto B19;
-        goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        goto B19;
 
     B51:
         UnresolvedCall();
@@ -784,7 +789,7 @@ class FixtureInventoryContentList
 
     private void ResetListViewContentPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -797,10 +802,10 @@ class FixtureInventoryContentList
 
     public void SelectFixtureFirstItem()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.SetContentFirstIndex);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -831,10 +836,10 @@ class FixtureInventoryContentList
 
     public override void SetOnSearch(Action onSearch)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsFilterButton.SetCallback);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -845,19 +850,19 @@ class FixtureInventoryContentList
 
     public override void SetOnSortDropDown(Action sortDropDown)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ContentList.ContentListSortDropDown.SetDropDownAction);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override void SetOnSortOrder(Action action)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ContentList.ContentListSortDropDown.SetSortOrderAction);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -902,7 +907,7 @@ class FixtureInventoryContentList
     protected virtual List<UIPartsFixtureThumbnail.FixtureThumbnailData> SortCellDataList(List<UIPartsFixtureThumbnail.FixtureThumbnailData> sortList, SortType sortType, SortOrderBy sortOrder)
     {
         // Generated implementations: 2, 72 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -918,42 +923,54 @@ class FixtureInventoryContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w22, #6
-        if (ArmCondition.HI) goto B26;
-        TailJumpIndirect(x10);
-        if (w8 == 0) goto B14;
-        if (x22 == 0) goto B15;
-
-    B6:
-        goto B23;
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B23;
-        UnresolvedCall();
-        goto B13;
+    B27:
+        // cmp w22, #2
+        if (ArmCondition.GT) goto B29;
+        if (ArmCondition.HS) goto B32;
         if (w8 == 0) goto B18;
         if (x22 != 0) goto B22;
         goto B19;
-        UnresolvedCall();
 
-    B13:
+    B29:
+        // cmp w22, #3
+        if (ArmCondition.EQ) goto B12;
+        // cmp w22, #4
+        if (ArmCondition.EQ) goto B33;
+        // cmp w22, #6
+        if (ArmCondition.NE) goto B26;
+        UnresolvedCall();
+        goto B37;
+
+    B32:
+        // cmp w22, #2
+        if (ArmCondition.NE) goto B26;
+        UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         goto B23;
 
-    B14:
+    B33:
+        if (w8 != 0) goto B35;
         UnresolvedCall();
+
+    B35:
         if (x22 != 0) goto B6;
-
-    B15:
-        if (w9 != 0) goto B17;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B17:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+
+    B6:
         goto B23;
+
+    B12:
+        UnresolvedCall();
+
+    B37:
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        goto B22;
 
     B18:
         UnresolvedCall();
@@ -1089,7 +1106,7 @@ class FixtureInventoryContentList
     B5:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B10;
-        goto B9;
+        goto B14;
 
     B7:
         UnresolvedCall();
@@ -1100,8 +1117,8 @@ class FixtureInventoryContentList
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B10;
 
-    B9:
-        if (w8 == 0) goto B12;
+    B14:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B10:
         if (x20 == 0) goto B13;
@@ -1136,18 +1153,23 @@ class FixtureInventoryContentList
         if (ArmCondition.LT) goto B23;
         goto B7;
 
-    B5:
-        UnresolvedCall();
+    B26:
         CallConstructor<Mysekai.UIPartsFixtureThumbnail.FixtureThumbnailData>(/* … */);
-        if (x21 != 0) goto B16;
-        goto B25;
+        if (x21 == 0) goto B25;
+
+    B16:
+        UnresolvedCall();
+
+    B27:
+        // cmp x27, x8
+        if (ArmCondition.GE) goto B23;
 
     B7:
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B12;
-        // cmp w8, #1
         if (ArmCondition.EQ) goto B19;
-        if (w8 != 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B12;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
         CallConstructor<Mysekai.UIPartsFixtureThumbnail.FixtureThumbnailData>(/* … */);
         if (x21 != 0) goto B16;
@@ -1157,29 +1179,21 @@ class FixtureInventoryContentList
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x22 == 0) goto B25;
         if (x0 == 0) goto B25;
-        Mysekai.FixtureSiteLayoutedManager.GetCanvasPlacedCount(/* … */);
+        Mysekai.FixtureSiteLayoutedManager.GetCanvasPlaceableCount(/* … */);
         // cmp w0, #1
-        if (ArmCondition.LT) goto B17;
+        if (ArmCondition.LT) goto B27;
         UnresolvedCall();
-        CallConstructor<Mysekai.UIPartsFixtureThumbnail.FixtureThumbnailData>(/* … */);
-        if (x21 == 0) goto B25;
-
-    B16:
-        UnresolvedCall();
-
-    B17:
-        // cmp x27, x8
-        if (ArmCondition.LT) goto B7;
-        goto B23;
+        goto B26;
 
     B19:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x22 == 0) goto B25;
         if (x0 == 0) goto B25;
-        Mysekai.FixtureSiteLayoutedManager.GetCanvasPlaceableCount(/* … */);
+        Mysekai.FixtureSiteLayoutedManager.GetCanvasPlacedCount(/* … */);
         // cmp w0, #1
-        if (ArmCondition.GE) goto B5;
-        goto B17;
+        if (ArmCondition.LT) goto B27;
+        UnresolvedCall();
+        goto B26;
 
     B23:
         if (x21 == 0) goto B25;
@@ -1214,14 +1228,14 @@ class FixtureInventoryContentList
         if (x19 == 0) goto B50;
         // cmp w8, #1
         if (ArmCondition.LT) goto B48;
-        goto B10;
+        goto B54;
 
     B5:
         UnresolvedCall();
 
     B6:
 
-    B7:
+    B52:
         CallConstructor<Mysekai.UIPartsFixtureThumbnail.FixtureThumbnailData>(/* … */);
         if (x21 == 0) goto B50;
 
@@ -1232,9 +1246,9 @@ class FixtureInventoryContentList
         // cmp x26, x8
         if (ArmCondition.GE) goto B48;
 
-    B10:
+    B54:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureInventoryContentList.<>c__DisplayClass38_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         // cmp x26, x8
         if (ArmCondition.HS) goto B51;
         if (x23 == 0) goto B50;
@@ -1248,9 +1262,9 @@ class FixtureInventoryContentList
         MasterDataManager.GetMasterFixture(/* … */);
         if (x0 == 0) goto B9;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.EQ) goto B56;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B29;
+        if (ArmCondition.EQ) goto B22;
         if (w8 != 0) goto B9;
         UnresolvedCall();
         CallConstructor<Mysekai.UIPartsFixtureThumbnail.FixtureThumbnailData>(/* … */);
@@ -1259,11 +1273,27 @@ class FixtureInventoryContentList
 
     B22:
         if (x8 == 0) goto B50;
-        if (w8 == 0) goto B36;
+        if (w8 == 0) goto B42;
         Mysekai.MysekaiFixtureUtility.IsAppearance(/* … */);
-        if (w0 == 0) goto B37;
+        if (w0 == 0) goto B43;
 
     B25:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B50;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+        if (x8 != 0) goto B5;
+        goto B50;
+
+    B56:
+        if (x8 == 0) goto B50;
+        if (w9 == 0) goto B61;
+        Mysekai.MysekaiFixtureUtility.IsAppearance(/* … */);
+        if (w0 == 0) goto B62;
+
+    B59:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B50;
         UnresolvedCall();
@@ -1272,45 +1302,12 @@ class FixtureInventoryContentList
         if (w0 == 0) goto B9;
         if (x8 == 0) goto B50;
         UnresolvedCall();
-        goto B7;
-
-    B29:
-        if (x8 == 0) goto B50;
-        if (w8 == 0) goto B42;
-        Mysekai.MysekaiFixtureUtility.IsAppearance(/* … */);
-        if (w0 == 0) goto B43;
-
-    B32:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B50;
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B9;
-        if (x8 == 0) goto B50;
-        UnresolvedCall();
-        goto B6;
-
-    B36:
-        UnresolvedCall();
-        Mysekai.MysekaiFixtureUtility.IsAppearance(/* … */);
-        if (w0 != 0) goto B25;
-
-    B37:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B50;
-        if (x0 == 0) goto B50;
-        Mysekai.FixtureSiteLayoutedManager.GetFixturePlacedCount(/* … */);
-        // cmp w0, #1
-        if (ArmCondition.LT) goto B9;
-        if (x8 == 0) goto B50;
-        UnresolvedCall();
-        goto B7;
+        goto B52;
 
     B42:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsAppearance(/* … */);
-        if (w0 != 0) goto B32;
+        if (w0 != 0) goto B25;
 
     B43:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1319,8 +1316,25 @@ class FixtureInventoryContentList
         Mysekai.FixtureSiteLayoutedManager.GetFixturePlaceableCount(/* … */);
         // cmp w0, #1
         if (ArmCondition.LT) goto B9;
-        if (x8 != 0) goto B5;
-        goto B50;
+        if (x8 == 0) goto B50;
+        UnresolvedCall();
+        goto B6;
+
+    B61:
+        UnresolvedCall();
+        Mysekai.MysekaiFixtureUtility.IsAppearance(/* … */);
+        if (w0 != 0) goto B59;
+
+    B62:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B50;
+        if (x0 == 0) goto B50;
+        Mysekai.FixtureSiteLayoutedManager.GetFixturePlacedCount(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B9;
+        if (x8 == 0) goto B50;
+        UnresolvedCall();
+        goto B52;
 
     B48:
         if (x21 == 0) goto B50;

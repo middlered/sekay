@@ -50,15 +50,16 @@ class EyeController
 
     private void CleareMoveEye()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B12;
+    B14:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B13;
@@ -90,7 +91,8 @@ class EyeController
 
     public void MoveEye(Vector2 rate)
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
 
     B2:
         return;
@@ -213,57 +215,58 @@ class EyeController
 
     private void UpdateMoveEye()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B41;
+    B43:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B41;
         if (x20 == 0) goto B42;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B8;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B6:
-        if (x20 != 0) goto B13;
+        if (x20 != 0) goto B47;
         goto B42;
 
     B8:
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
-        if (ArmCondition.GE) goto B11;
-        if (w8 != 0) goto B6;
+        if (ArmCondition.GE) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         goto B12;
 
-    B11:
-        if (w8 != 0) goto B6;
+    B46:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
 
     B12:
         UnresolvedCall();
         if (x20 == 0) goto B42;
 
-    B13:
-        if (w8 == 0) goto B18;
-        if (w8 == 0) goto B19;
+    B47:
+        if ((w8 & (1UL << 0)) == 0) goto B49;
+        if (w8 == 0) goto B50;
 
-    B15:
-        if (w8 == 0) goto B20;
+    B48:
+        if ((w8 & (1UL << 0)) == 0) goto B20;
 
     B16:
         // fcmp s1, s0
         if (ArmCondition.MI) goto B21;
         goto B21;
 
-    B18:
+    B49:
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B48;
 
-    B19:
+    B50:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
 
     B20:
 
@@ -276,7 +279,8 @@ class EyeController
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B42;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B41;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B41;
         // fcmp s8, #0.0
         if (ArmCondition.LE) goto B30;
         if (x0 == 0) goto B42;

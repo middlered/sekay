@@ -121,30 +121,30 @@ class MasterMusicModel
         if (ArmCondition.LT) goto B23;
         goto B7;
 
-    B6:
+    B33:
         UnresolvedCall();
-        // cmp x22, x8
+        // cmp x23, x8
         if (ArmCondition.GE) goto B23;
 
     B7:
         if (w8 == 0) goto B10;
         System.Enum.TryParse<__Il2CppFullySharedGenericStructType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
-        goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B33;
+        goto B34;
 
     B10:
         UnresolvedCall();
         System.Enum.TryParse<__Il2CppFullySharedGenericStructType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B33;
 
-    B11:
+    B34:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B13:
+    B36:
         UnityEngine.Debug.LogError(/* … */);
-        // cmp x22, x8
+        // cmp x23, x8
         if (ArmCondition.LT) goto B7;
         goto B23;
 
@@ -152,9 +152,9 @@ class MasterMusicModel
         if (ArmCondition.LT) goto B23;
         goto B18;
 
-    B17:
+    B38:
         UnityEngine.Debug.LogError(/* … */);
-        // cmp x22, x8
+        // cmp x23, x8
         if (ArmCondition.GE) goto B23;
 
     B18:
@@ -165,25 +165,25 @@ class MasterMusicModel
         System.Enum.TryParse<__Il2CppFullySharedGenericStructType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B30;
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
-        goto B17;
+        goto B38;
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B25:
-        if (x19 != 0) goto B29;
-        if (w9 != 0) goto B28;
+    B41:
+        if (x1 != 0) goto B43;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B28:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B29:
+    B43:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
@@ -194,19 +194,19 @@ class MasterMusicModel
 
     public string get_Arranger()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_AssetBundleName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -217,46 +217,46 @@ class MasterMusicModel
 
     public string get_Composer()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_CreatorArtistId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_DancerCount()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_Description()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public float get_FillerSec()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -267,15 +267,14 @@ class MasterMusicModel
 
     public bool get_HasAnyMusicVideo()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         return Result();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         return Result();
 
-    B4:
-        // cmp w8, #0
+    B9:
         return Result();
     }
 
@@ -291,55 +290,55 @@ class MasterMusicModel
 
     public int get_Id()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsFullLength()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsNewlyWrittenMusic()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_LiveStageId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_LiveTalkBackgroundAssetbundleName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_Lyricist()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -350,28 +349,28 @@ class MasterMusicModel
 
     public int get_MusicCollaborationId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_Pronunciation()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public long get_PublishedAt()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -382,19 +381,19 @@ class MasterMusicModel
 
     public int get_ReleaseConditionId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public long get_ReleasedAt()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -405,28 +404,28 @@ class MasterMusicModel
 
     public int get_SelfDancerPosition()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_Seq()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_Title()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

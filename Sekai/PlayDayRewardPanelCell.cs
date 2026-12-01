@@ -10,24 +10,24 @@ class PlayDayRewardPanelCell
 
     public void HideRewardInfoButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask Play()
     {
-        // Async MoveNext: 1056 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1012 bytes, 66 blocks, 27 conditional branches.
         // Async call: Sekai.UI.UIPartsGetStamp.Play x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1068 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1024 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -37,10 +37,10 @@ class PlayDayRewardPanelCell
 
     public void SetNext(bool flag)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -142,10 +142,10 @@ class PlayDayRewardPanelCell
 
     public void SkipAnimation()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsGetStamp.Skip);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

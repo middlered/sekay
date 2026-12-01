@@ -30,19 +30,19 @@ class SekaiRenderTargetBufferSystem
 
     public void EnableMSAA(bool enable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UnityEngine.Debug.LogWarning(/* … */);
         return;
     }
@@ -71,11 +71,11 @@ class SekaiRenderTargetBufferSystem
 
     private void ReAllocate(CommandBuffer cmd)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 

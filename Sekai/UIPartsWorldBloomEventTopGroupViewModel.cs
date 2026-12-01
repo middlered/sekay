@@ -5,7 +5,7 @@ class UIPartsWorldBloomEventTopGroupViewModel
 {
     public UIPartsWorldBloomEventTopGroupViewModel(long totalRank, bool isTotalRankingAggregate, UserWorldBloomRanking[] userWorldBloomChapterRankings, DateTime screenEnterAt, DateTime totalRankingAggregateAt, DateTime totalRankingRankingAnnounceAt, UserRankingStatus totalUserRankingStatus)
     {
-        // Generated implementations: 2, 84 bytes total.
+        // Generated implementations: 2, 80 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -29,7 +29,7 @@ class UIPartsWorldBloomEventTopGroupViewModel
         WorldBloomChapterUtility.CollectOpenWorldBloomMasters(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B31;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B28;
         MasterDataManager.GetMasterWorldBloomAll(/* … */);
@@ -38,21 +38,22 @@ class UIPartsWorldBloomEventTopGroupViewModel
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
 
-    B6:
+    B31:
         UIPartsWorldBloomEventTopGroupViewModel.CreateDetailPanelViewDataByChapter(/* … */);
         UnresolvedCall();
         WorldBloomChapterUtility.GetOpenMasterWorldBloom(/* … */);
         if (x0 == 0) goto B8;
-        goto B9;
+        goto B32;
 
     B8:
 
-    B9:
+    B32:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         UIPartsWorldBloomEventTopGroupViewModel.CreateChapterCellViewDataList(/* … */);
         UnresolvedCall();
+        if ((w22 & (1UL << 0)) == 0) goto B34;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 == 0) goto B28;
+        if (x24 == 0) goto B28;
         if (x9 == 0) goto B14;
 
     B12:
@@ -63,38 +64,45 @@ class UIPartsWorldBloomEventTopGroupViewModel
     B14:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B17;
+        if (x0 != 0) goto B35;
         goto B28;
+
+    B34:
+        WorldBloomChapterUtility.GetWorldBloomUnitType(/* … */);
+        goto B38;
 
     B16:
         CallIndirect(x8);
         if (x0 == 0) goto B28;
 
-    B17:
-        if (x22 == 0) goto B28;
+    B35:
+        if (x23 == 0) goto B28;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x0 == 0) goto B28;
-        if (x21 == 0) goto B28;
-        // cmp w8, #5
-        if (w8 == 0) goto B23;
-        if (x20 != 0) goto B27;
+        // cmp x19, #0
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+
+    B38:
+        if (w8 == 0) goto B40;
+        if (x1 != 0) goto B42;
         goto B24;
 
-    B23:
+    B40:
         UnresolvedCall();
-        if (x20 != 0) goto B27;
+        if (x1 != 0) goto B42;
 
     B24:
-        if (w9 != 0) goto B26;
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
-    B26:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B27:
+    B42:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        UIPartsWorldBloomEventTopGroupViewModel.GetChapterCountType(/* … */);
         return Result();
 
     B28:
@@ -103,7 +111,7 @@ class UIPartsWorldBloomEventTopGroupViewModel
 
     private UIPartsWorldBloomChapterCell.ViewData[] CreateChapterCellViewDataList(Nullable<int> holdingChapterNo, MasterWorldBloom[] worldBloomChapterMasters)
     {
-        // Generated implementations: 1, 572 bytes total.
+        // Generated implementations: 1, 560 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -127,7 +135,7 @@ class UIPartsWorldBloomEventTopGroupViewModel
 
     private UIPartsChapterDetailPanel.ViewData[] CreateDetailPanelViewDataByChapter(MasterWorldBloom[] worldBloomChapterMasters, UserWorldBloomRanking[] userWorldBloomChapterRankings, DateTime screenEnterAt)
     {
-        // Generated implementations: 2, 1104 bytes total.
+        // Generated implementations: 2, 1100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -160,6 +168,98 @@ class UIPartsWorldBloomEventTopGroupViewModel
         UnresolvedCall();
     }
 
+    private UIPartsWorldBloomEventTopGroupViewModel.ChapterCountType GetChapterCountType()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+
+    B4:
+        return Result();
+
+    B5:
+        if (x20 == 0) goto B32;
+        if (x9 == 0) goto B10;
+
+    B8:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.NE) goto B8;
+
+    B10:
+        UnresolvedCall();
+        CallIndirect(x8);
+        // cmp w0, #3
+        if (ArmCondition.LO) goto B4;
+        goto B13;
+
+    B12:
+        CallIndirect(x8);
+        // cmp w0, #3
+        if (ArmCondition.LO) goto B4;
+
+    B13:
+        if (x19 == 0) goto B32;
+        if (x9 == 0) goto B18;
+
+    B16:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.NE) goto B16;
+
+    B18:
+        UnresolvedCall();
+        goto B20;
+
+    B19:
+
+    B20:
+        CallIndirect(x8);
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
+
+    B22:
+        if (w8 == 0) goto B30;
+
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+
+    B24:
+        UnresolvedCall();
+
+    B25:
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B28:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+
+    B29:
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
+
+    B30:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        goto B25;
+
+    B32:
+        UnresolvedCall();
+    }
+
     private string GetSDCharacterSpriteName(int gameCharacterId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -180,6 +280,11 @@ class UIPartsWorldBloomEventTopGroupViewModel
         return Result();
     }
 
+    public UIPartsWorldBloomEventTopGroupViewModel.ChapterCountType get_ChapterCount()
+    {
+        return Result();
+    }
+
     public IReadOnlyList<UIPartsChapterDetailPanel.ViewData> get_ChapterDetailViewDataList()
     {
         return Result();
@@ -191,11 +296,6 @@ class UIPartsWorldBloomEventTopGroupViewModel
     }
 
     public bool get_IsTotalRankingAggregate()
-    {
-        return Result();
-    }
-
-    public bool get_IsWideView()
     {
         return Result();
     }

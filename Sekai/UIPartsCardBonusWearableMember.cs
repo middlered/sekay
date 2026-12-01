@@ -22,19 +22,17 @@ class UIPartsCardBonusWearableMember
         if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B5:
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B22;
 
-    B6:
+    B20:
         if ((w8 & (1UL << 0)) != 0) goto B8;
-
-    B7:
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
         TailCall(CP.LogUtility.LogError);
 
     B11:
@@ -60,12 +58,11 @@ class UIPartsCardBonusWearableMember
 
     B16:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B20;
 
-    B17:
+    B22:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
+        goto B20;
 
     B19:
         UnresolvedCall();
@@ -73,7 +70,7 @@ class UIPartsCardBonusWearableMember
 
     private void GenerateCharacterIcons(IEnumerable<int> characterIds)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -81,7 +78,7 @@ class UIPartsCardBonusWearableMember
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B59:
         UIPartsCardBonusWearableMember.ClearCharacterIcons(/* … */);
         if (x20 == 0) goto B45;
         if (x9 == 0) goto B7;
@@ -142,8 +139,9 @@ class UIPartsCardBonusWearableMember
     B28:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x0 == 0) goto B41;
-        UIPartsCharacterIcon.set_CharacterId(/* … */);
-        UIPartsCharacterIcon.ApplySerializeFieldIconSettings(/* … */);
+        UIPartsCharacterIcon.UpdateIcon(/* … */);
+        UIPartsCharacterIcon.UpdateIcon(/* … */);
+        UIPartsCharacterIcon.UpdateSize(/* … */);
         goto B10;
 
     B30:
@@ -192,24 +190,24 @@ class UIPartsCardBonusWearableMember
 
     B46:
         UnresolvedCall();
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B54:
+    B61:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B58;
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B31;
         goto B38;
 
-    B58:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -278,7 +276,7 @@ class UIPartsCardBonusWearableMember
 
     public void Setup(int cardId, int gameCharacterId, Action<int> onClickWearableMemberInfo)
     {
-        // Generated implementations: 4, 172 bytes total.
+        // Generated implementations: 4, 168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -318,53 +316,53 @@ class UIPartsCardBonusWearableMember
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B7:
-        if (x23 != 0) goto B11;
-        if (w9 != 0) goto B10;
+    B29:
+        if (x1 != 0) goto B32;
+        if (w9 != 0) goto B31;
         UnresolvedCall();
 
-    B10:
+    B31:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B32:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B13:
-        if (x23 != 0) goto B17;
-        if (w9 != 0) goto B16;
+    B34:
+        if (x1 != 0) goto B37;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B16:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B37:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B20;
+        if (w9 == 0) goto B39;
         CostumeUtility.GetWearableCharacters(/* … */);
-        if (x0 != 0) goto B21;
+        if (x0 != 0) goto B40;
         goto B26;
 
-    B20:
+    B39:
         UnresolvedCall();
         CostumeUtility.GetWearableCharacters(/* … */);
         if (x0 == 0) goto B26;
 
-    B21:
+    B40:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B27;
+        if (x24 == 0) goto B27;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.SetEquals(/* … */);
         if (w0 == 0) goto B26;
         UIPartsCardBonusWearableMember.SetWearableInfoVisible(/* … */);

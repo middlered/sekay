@@ -5,16 +5,16 @@ class WaterEyeMixerBehaviour
 {
     public WaterEyeMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.CharacterMixerBehaviour<__Il2CppFullySharedGenericType>..ctor);
     }
 
     public override void DisableProcess()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         Core.Live.WaterEyeMixerBehaviour.TryGetMaterialController(/* … */);
         if (w8 == 0) goto B5;
 
@@ -25,7 +25,7 @@ class WaterEyeMixerBehaviour
     B3:
         return;
 
-    B4:
+    B11:
         UnresolvedCall();
         Core.Live.WaterEyeMixerBehaviour.TryGetMaterialController(/* … */);
         if (w8 != 0) goto B2;
@@ -189,37 +189,27 @@ class WaterEyeMixerBehaviour
         if (x0 == 0) goto B21;
         Core.Live.WaterEyeTrack.GetBindingCharacter(/* … */);
         if (x0 == 0) goto B15;
-        if ((w8 & (1UL << 0)) == 0) goto B16;
-        if (w8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
 
-    B12:
+    B24:
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if (x0 == 0) goto B21;
+        Core.Live.WaterEyeTrack.GetBindingCharacter(/* … */);
 
-    B13:
-        if (w8 == 0) goto B20;
-
-    B14:
+    B29:
+        if (w9 == 0) goto B31;
         TailCall(Sekai.Scripts.Live.Character.CharacterEyeMaterialController.GetController);
 
     B15:
         return Result();
 
-    B16:
-        UnresolvedCall();
-        if (w8 != 0) goto B12;
-
-    B17:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
-
-    B18:
-        if (x0 == 0) goto B21;
-        Core.Live.WaterEyeTrack.GetBindingCharacter(/* … */);
-        if (w8 != 0) goto B14;
-
-    B20:
+    B31:
         UnresolvedCall();
         TailCall(Sekai.Scripts.Live.Character.CharacterEyeMaterialController.GetController);
 

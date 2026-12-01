@@ -27,14 +27,17 @@ class SlideNoticeRelationController<object>
         if (x8 == 0) goto B16;
         goto B5;
 
-    B4:
-        if (x8 == 0) goto B19;
+    B12:
+        UnresolvedCall();
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B21;
+        goto B18;
 
     B5:
         // cmp x21, x9
         if (ArmCondition.GE) goto B17;
         // cmp x21, x23
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B22;
         if (x20 == 0) goto B19;
         if (x9 == 0) goto B12;
 
@@ -42,19 +45,19 @@ class SlideNoticeRelationController<object>
         // cmp x11, x1
         if (ArmCondition.EQ) goto B14;
         if (ArmCondition.NE) goto B10;
-
-    B12:
-        UnresolvedCall();
-        CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B15;
-        goto B18;
+        goto B12;
 
     B14:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) != 0) goto B18;
 
-    B15:
-        goto B4;
+    B21:
+
+    B22:
+        if (x8 != 0) goto B5;
+
+    B19:
+        UnresolvedCall();
 
     B16:
 
@@ -63,9 +66,6 @@ class SlideNoticeRelationController<object>
 
     B18:
         return Result();
-
-    B19:
-        UnresolvedCall();
     }
 
     public void SetRelationNoticeContoller(ISlideNoticeController[] relationContollers)

@@ -10,25 +10,25 @@ class CustomProfileFontSelectorSubWindow
 
     protected override void CloseProcess()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 
     private void OnClickFontCell(MasterFont selectedFont)
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 
     public void Setup(List<MasterFont> fontList, Action<MasterFont> onSelect, int selectedFontId)
     {
-        // Generated implementations: 2, 396 bytes total.
+        // Generated implementations: 2, 392 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

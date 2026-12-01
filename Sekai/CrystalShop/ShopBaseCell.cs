@@ -30,10 +30,10 @@ class ShopBaseCell
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -45,7 +45,7 @@ class ShopBaseCell
 
     protected UniTask<Sprite> LoadAsset(string assetBundleName, string fileName)
     {
-        // Async MoveNext: 1388 bytes, 84 blocks, 25 conditional branches.
+        // Async MoveNext: 1384 bytes, 84 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
@@ -60,10 +60,10 @@ class ShopBaseCell
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -76,7 +76,7 @@ class ShopBaseCell
 
     protected UniTask<Sprite> LoadAssetSimple(string assetBundleName, string fileName)
     {
-        // Async MoveNext: 1236 bytes, 74 blocks, 22 conditional branches.
+        // Async MoveNext: 1232 bytes, 74 blocks, 22 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
@@ -84,17 +84,17 @@ class ShopBaseCell
         // Async call: Sekai.AssetManager.LoadAssetBundle x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1468 bytes total.
+        // Generated implementations: 3, 1464 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

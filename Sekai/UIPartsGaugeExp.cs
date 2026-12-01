@@ -17,11 +17,11 @@ class UIPartsGaugeExp
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 988 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 984 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -159,10 +159,10 @@ class UIPartsGaugeExp
 
     public void Setup(int lvNow, int lvMax, int afterTotalExp, int expNeedNowLv, int expNeedNextLv)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.UIPartsGaugeExp.Setup);
     }
 
@@ -275,15 +275,16 @@ class UIPartsGaugeExp
 
     public UniTask SetupAsync(UIPartsGaugeExp.SetupData setupData, UIPartsGaugeExp.EaseInfo easeInfo, int afterLevel, Func<int, UIPartsGaugeExp.GaugeLevelData> getCurrentGaugeLevelData, Func<int, UIPartsGaugeExp.GaugeLevelData> getNextGaugeLevelData, Action<int> onRankUp, CancellationToken token)
     {
-        // Async MoveNext: 1676 bytes, 90 blocks, 31 conditional branches.
+        // Async MoveNext: 1488 bytes, 88 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
+        // Async call: Sekai.UIPartsGaugeExp.IncreaseExpGaugeAsync x1
         // Async call: Sekai.UIPartsGaugeExp.SetMaxLevelView x2
         // Async call: Sekai.UIPartsGaugeExp.UpdateView x1
         // Async call: System.Object..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -299,15 +300,15 @@ class UIPartsGaugeExp
 
     public UniTask SetupAsync(UIPartsGaugeExp.SetupData setupData, UIPartsGaugeExp.EaseInfo easeInfo, string levelType, Action<int> onRankUp, CancellationToken token)
     {
-        // Async MoveNext: 1252 bytes, 70 blocks, 29 conditional branches.
+        // Async MoveNext: 1196 bytes, 67 blocks, 26 conditional branches.
         // Async call: Sekai.LevelUtility.GetLvFromTotalExp x1
         // Async call: Sekai.UIPartsGaugeExp.SetupAsync x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -322,17 +323,17 @@ class UIPartsGaugeExp
 
     public UniTask SetupAsync(UpdateExpResult updateExpResult, UIPartsGaugeExp.EaseInfo easeInfo, string levelType, Action<int> onRankUp, CancellationToken token, string restWordingKey = "MSG_REST_VALUE")
     {
-        // Async MoveNext: 1396 bytes, 79 blocks, 33 conditional branches.
+        // Async MoveNext: 1352 bytes, 76 blocks, 30 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterLevel x1
         // Async call: Sekai.UIPartsGaugeExp.SetupAsync x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.Max<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -417,10 +418,10 @@ class UIPartsGaugeExp
 
     public void UpdateView(int currentPoint, int maxPoint, bool lvMax)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.UIPartsGaugeExp.UpdateView);
     }
 

@@ -10,7 +10,7 @@ class SelectedUseResourceConfirmDialogBase
 
     private void ExecuteSelectedViewAnimation(bool isOpen, float duration = 0)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -100,7 +100,7 @@ class SelectedUseResourceConfirmDialogBase
 
     private Tween GetContentHeightAnimationTween(bool isOpen, float duration)
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -190,16 +190,20 @@ class SelectedUseResourceConfirmDialogBase
         UseCurrencyDialog.GetExecuteGachaBehavior(/* … */);
         UseCurrencyDialog.SetupText(/* … */);
         CallIndirect(x9);
-        // cmp w8, #0
-        if (w9 == 0) goto B4;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B8;
         _ = UnityEngine.GameObject.activeSelf;
         SelectedUseResourceConfirmDialogBase.ExecuteSelectedViewAnimation(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        goto B7;
 
     B4:
         if (w8 == 0) goto B7;
+
+    B5:
         if (x0 == 0) goto B8;
         UnityEngine.Behaviour.set_enabled(/* … */);
 
@@ -246,7 +250,7 @@ class SelectedUseResourceConfirmDialogBase
 
     protected override void OnSetup(MasterGacha masterGacha, MasterGachaBehavior masterBehavior)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -262,12 +266,13 @@ class SelectedUseResourceConfirmDialogBase
         UnresolvedCall();
         CallIndirect(x9);
         CallIndirect(x9);
-        if (x0 == 0) goto B27;
+        if (x8 == 0) goto B27;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B27;
         // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         CallIndirect(x9);
 
     B7:
@@ -276,25 +281,25 @@ class SelectedUseResourceConfirmDialogBase
         if (x0 == 0) goto B27;
         ApplicationLocalSettings.IsPriorityPaidJewelGacha(/* … */);
         CallIndirect(x9);
-        // cmp w8, #0
         CallIndirect(x9);
         if (x0 == 0) goto B26;
         CallIndirect(x9);
         if (x24 == 0) goto B27;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (x0 == 0) goto B27;
         UnityEngine.Behaviour.set_enabled(/* … */);
 
     B14:
         CallIndirect(x9);
-        if (w22 == 0) goto B17;
+        if (w22 == 0) goto B46;
         _ = MasterGacha.ExistAnyGachaBonus;
-        if (w8 != 0) goto B19;
-        goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        goto B19;
 
-    B17:
-        if (w8 != 0) goto B19;
+    B46:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
 
     B18:
 
@@ -302,7 +307,6 @@ class SelectedUseResourceConfirmDialogBase
         if (x0 == 0) goto B27;
         CallIndirect(x9);
         if (w21 == 0) goto B22;
-        // cmp w8, #0
         goto B23;
 
     B22:
@@ -310,10 +314,10 @@ class SelectedUseResourceConfirmDialogBase
     B23:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
 
-    B25:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -396,12 +400,10 @@ class SelectedUseResourceConfirmDialogBase
         if (x8 == 0) goto B23;
         CallIndirect(x9);
         if (x8 == 0) goto B23;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if ((w0 & (1UL << 0)) != 0) goto B14;
-        if (w8 == 0) goto B14;
-
-    B13:
-        return;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
     B14:
         if (x0 == 0) goto B23;
@@ -424,6 +426,8 @@ class SelectedUseResourceConfirmDialogBase
         System.String.Format(/* … */);
         if (x19 == 0) goto B23;
         UIPartsBalloon.set_MessageText(/* … */);
+
+    B13:
         return;
 
     B23:
@@ -435,10 +439,10 @@ class SelectedUseResourceConfirmDialogBase
         // Async MoveNext: 592 bytes, 30 blocks, 12 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Generated implementations: 2, 604 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

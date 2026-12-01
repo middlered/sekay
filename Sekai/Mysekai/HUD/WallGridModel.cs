@@ -21,16 +21,16 @@ class WallGridModel
         UnresolvedCall();
         if (x8 == 0) goto B9;
 
-    B5:
-        // cmp x27, x9
+    B12:
+        // cmp x24, x9
         if (ArmCondition.GE) goto B10;
         UnresolvedCall();
         CallConstructor<Mysekai.HUD.Grid2DModel>(/* … */);
-        if (x28 == 0) goto B9;
-        // cmp x27, x8
+        if (x27 == 0) goto B9;
+        // cmp x24, x8
         if (ArmCondition.HS) goto B11;
         UnresolvedCall();
-        if (x8 != 0) goto B5;
+        if (x8 != 0) goto B12;
 
     B9:
         UnresolvedCall();
@@ -44,23 +44,36 @@ class WallGridModel
 
     public Grid2DModel GetModel(GridType type)
     {
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B16;
-        TailJumpIndirect(x10);
-        if (x8 == 0) goto B14;
-        if (w9 == 0) goto B15;
-        return Result();
-        if (x8 == 0) goto B14;
-        // cmp w9, #2
-        if (ArmCondition.LS) goto B15;
-        return Result();
+        // cmp w1, #3
+        if (ArmCondition.GT) goto B22;
+        // cmp w1, #2
+        if (ArmCondition.EQ) goto B2;
+        // cmp w1, #3
+        if (ArmCondition.NE) goto B16;
         if (x8 == 0) goto B14;
         // tst w9, #0xfffffffe
         if (ArmCondition.EQ) goto B15;
         return Result();
+
+    B22:
+        // cmp w1, #4
+        if (ArmCondition.EQ) goto B5;
+        // cmp w1, #5
+        if (ArmCondition.NE) goto B16;
         if (x8 == 0) goto B14;
         // tst w9, #0xfffffffc
         if (ArmCondition.EQ) goto B15;
+        return Result();
+
+    B2:
+        if (x8 == 0) goto B14;
+        if (w9 == 0) goto B15;
+        return Result();
+
+    B5:
+        if (x8 == 0) goto B14;
+        // cmp w9, #2
+        if (ArmCondition.LS) goto B15;
         return Result();
 
     B14:

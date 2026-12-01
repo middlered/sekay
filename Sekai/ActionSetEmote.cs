@@ -10,19 +10,19 @@ class ActionSetEmote
 
     public bool IsSame(ActionSetEmote emote)
     {
-        if (x1 == 0) goto B6;
+        if (x1 == 0) goto B10;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B9;
         // fcmp s0, s1
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B9;
         // fcmp s0, s1
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B9;
         return Result();
 
-    B5:
+    B9:
         return Result();
 
-    B6:
+    B10:
         UnresolvedCall();
     }
 

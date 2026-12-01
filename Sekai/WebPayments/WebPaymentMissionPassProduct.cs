@@ -25,7 +25,7 @@ class WebPaymentMissionPassProduct
 
     private long GetEndAt()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -45,20 +45,20 @@ class WebPaymentMissionPassProduct
         if (x0 == 0) goto B40;
         UserDataManager.GetLiveMissions(/* … */);
         if (x0 == 0) goto B14;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B43;
         UnresolvedCall();
 
-    B6:
-        if (x20 != 0) goto B10;
-        if (w9 != 0) goto B9;
+    B43:
+        if (x19 != 0) goto B47;
+        if (w10 != 0) goto B46;
         UnresolvedCall();
 
-    B9:
+    B46:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B47:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -104,10 +104,10 @@ class WebPaymentMissionPassProduct
         UnresolvedCall();
 
     B27:
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B29:
+    B48:
 
     B30:
         CP.LogUtility.LogError(/* … */);

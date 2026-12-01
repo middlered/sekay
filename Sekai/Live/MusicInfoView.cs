@@ -10,16 +10,16 @@ class MusicInfoView
 
     public void FadeViewGroup(float alpha)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Play(float durationScale = 1, bool disableOnlyJacketOnFinish = false, float bgFadeoutDuration = 0, Action onFinish, Action onFinishViewGroupFade)
     {
-        // Generated implementations: 6, 1460 bytes total.
+        // Generated implementations: 6, 1464 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -190,15 +190,15 @@ class MusicInfoView
         MasterDataManager.GetMasterMusicAll(/* … */);
         UnresolvedCall();
         CallConstructor<MasterMusicAllModel>(/* … */);
-        if (w8 != 0) goto B56;
+        if (w8 != 0) goto B65;
         UnresolvedCall();
 
-    B56:
+    B65:
         MusicUtility.GetJacketResourceInfo(/* … */);
-        if (w8 != 0) goto B58;
+        if (w9 != 0) goto B67;
         UnresolvedCall();
 
-    B58:
+    B67:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x19 == 0) goto B9;
         UnityEngine.UI.RawImage.set_texture(/* … */);
@@ -215,10 +215,10 @@ class MusicInfoView
 
     private void SetupDifficulty(string difficulty)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B2:
+    B16:
         // cmp w8, #1
         if (ArmCondition.HI) goto B7;
         if (x0 == 0) goto B14;

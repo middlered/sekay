@@ -17,7 +17,7 @@ class CollectionGachaPage
 
     private static CollectionGachaPageView.ViewModel CreateViewModelFromData(CollectionGachaPageSet pageSet)
     {
-        // Generated implementations: 2, 208 bytes total.
+        // Generated implementations: 2, 204 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -103,10 +103,10 @@ class CollectionGachaPage
 
     protected override void OnDisablePage()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.VirtualBoothShop.CollectionGachaPageView.RemoveViewHandler);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -167,7 +167,7 @@ class CollectionGachaPage
 
     private void Sekai.VirtualBoothShop.CollectionGachaPageView.ICollectionGachaPageViewHandler.OnClickSpin(int behaviourId)
     {
-        // Generated implementations: 4, 496 bytes total.
+        // Generated implementations: 4, 492 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -192,7 +192,7 @@ class CollectionGachaPage
         if (ArmCondition.NE) goto B9;
         if (x8 == 0) goto B33;
         if (x8 == 0) goto B33;
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B36;
         TimeUtility.IsWithinCurrentTime(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B14;
         goto B18;
@@ -204,7 +204,7 @@ class CollectionGachaPage
         if (x19 != 0) goto B28;
         goto B25;
 
-    B13:
+    B36:
         UnresolvedCall();
         TimeUtility.IsWithinCurrentTime(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;

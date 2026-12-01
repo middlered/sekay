@@ -26,7 +26,7 @@ class AreaTransitionTextureZoomFader
 
     public void FadeIn(float duration, Action onFinished)
     {
-        // Generated implementations: 3, 152 bytes total.
+        // Generated implementations: 3, 164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -46,7 +46,8 @@ class AreaTransitionTextureZoomFader
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B6:
@@ -82,7 +83,7 @@ class AreaTransitionTextureZoomFader
     B2:
         _ = ScreenManager.Instance;
         if (x0 != 0) goto B6;
-        goto B39;
+        goto B37;
 
     B4:
         UnresolvedCall();
@@ -97,50 +98,51 @@ class AreaTransitionTextureZoomFader
     B5:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B37;
 
     B6:
-        if (x21 == 0) goto B39;
+        if (x21 == 0) goto B37;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B37;
         _ = UnityEngine.UI.Graphic.rectTransform;
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B39;
-        if (x21 == 0) goto B39;
+        if (x0 == 0) goto B37;
+        if (x21 == 0) goto B37;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B39;
-        if (w8 == 0) goto B15;
-        if (w8 == 0) goto B16;
+        if (x0 == 0) goto B37;
+        if ((w8 & (1UL << 0)) == 0) goto B43;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B13:
         if (x21 != 0) goto B17;
-        goto B39;
+        goto B37;
 
-    B15:
+    B43:
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
     B16:
         UnresolvedCall();
-        if (x21 == 0) goto B39;
+        if (x21 == 0) goto B37;
 
     B17:
         UnityEngine.Transform.set_localScale(/* … */);
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B37;
         UnityEngine.RectTransform.set_pivot(/* … */);
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B37;
         _ = UnityEngine.RectTransform.sizeDelta;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B37;
         _ = UnityEngine.RectTransform.pivot;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B37;
         _ = UnityEngine.RectTransform.sizeDelta;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B37;
         _ = UnityEngine.RectTransform.pivot;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B37;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x0 == 0) goto B26;
-        if (w8 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B26:
@@ -148,45 +150,50 @@ class AreaTransitionTextureZoomFader
         UnresolvedCall();
 
     B28:
-        if (x22 == 0) goto B39;
+        if (x22 == 0) goto B37;
         CallIndirect(x9);
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
         UnresolvedCall();
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
-        if (w8 == 0) goto B32;
-        if (x21 != 0) goto B36;
-        goto B33;
+        if (w8 == 0) goto B47;
+        if (x1 == 0) goto B33;
 
-    B32:
-        UnresolvedCall();
-        if (x21 != 0) goto B36;
-
-    B33:
-        if (w9 != 0) goto B35;
-        UnresolvedCall();
-
-    B35:
-        UnresolvedCall();
-        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
-        UnresolvedCall();
-
-    B36:
+    B46:
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
-        if (w8 != 0) goto B38;
-        UnresolvedCall();
+        if (w8 == 0) goto B49;
 
     B38:
         _ = ScreenManager.Instance;
         TailCall(CP.SystemUtility.DelayCall);
 
-    B39:
+    B47:
+        UnresolvedCall();
+        if (x1 != 0) goto B46;
+
+    B33:
+        if (w9 != 0) goto B48;
+        UnresolvedCall();
+
+    B48:
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
+        UnresolvedCall();
+        DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
+        if (w8 != 0) goto B38;
+
+    B49:
+        UnresolvedCall();
+        goto B38;
+
+    B37:
         UnresolvedCall();
     }
 
     private void KillScaleTween()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         TailCall(DG.Tweening.TweenExtensions.Kill);
 
     B3:
@@ -195,10 +202,10 @@ class AreaTransitionTextureZoomFader
 
     public void SetTexture(Texture tex)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.RawImage.set_texture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

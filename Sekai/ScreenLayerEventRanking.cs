@@ -20,10 +20,10 @@ class ScreenLayerEventRanking
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -46,10 +46,10 @@ class ScreenLayerEventRanking
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -60,16 +60,16 @@ class ScreenLayerEventRanking
 
     private UniTask GetRewardCondition()
     {
-        // Async MoveNext: 1056 bytes, 67 blocks, 29 conditional branches.
+        // Async MoveNext: 1020 bytes, 64 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.EventRanking.Data.EventRankingRewardData.GetRewardConditionAsync x1
         // Async call: Sekai.WorldBloomChapterUtility.IsFinalChapterEvent x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 2, 1068 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1032 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -84,7 +84,7 @@ class ScreenLayerEventRanking
 
     private void OnClickReward(EventRankingContent.PageType pageType, bool existsScore, int rank)
     {
-        // Async MoveNext: 3184 bytes, 218 blocks, 82 conditional branches.
+        // Async MoveNext: 3144 bytes, 217 blocks, 82 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.EventRanking.EventRankingContent.GetCharacterTabCurrentCharacterId x4
         // Async call: Sekai.EventRankingRewardDialog.SetContentIndex x4
@@ -92,11 +92,11 @@ class ScreenLayerEventRanking
         // Async call: Sekai.EventUtility.GetEventState x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x2
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Generated implementations: 2, 3196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3156 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -106,7 +106,7 @@ class ScreenLayerEventRanking
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 2120 bytes, 120 blocks, 49 conditional branches.
+        // Async MoveNext: 2036 bytes, 114 blocks, 43 conditional branches.
         // Async call: Sekai.EventRanking.Data.EventRankingRewardData..ctor x1
         // Async call: Sekai.EventRanking.EventRankingContent.Initialize x1
         // Async call: Sekai.EventRanking.EventRankingContent.Refresh x1
@@ -116,11 +116,11 @@ class ScreenLayerEventRanking
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 2132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2048 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

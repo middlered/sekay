@@ -23,18 +23,18 @@ class UIPartsTotalRankingGroup
 
     private string GetRankingText(long totalRank, bool isAggregate, UserRankingStatus rankingStatus)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         // cmp w21, #2
         if (ArmCondition.NE) goto B6;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         TailCall(Sekai.WordingManager.Get);
 
     B6:
@@ -68,6 +68,20 @@ class UIPartsTotalRankingGroup
 
     public void Setup(UIPartsTotalRankingGroup.ViewData viewData)
     {
+        UI.WorldBloom.UIPartsTotalRankingGroup.SetupHeader(/* … */);
+        if (x19 == 0) goto B8;
+        UI.WorldBloom.UIPartsTotalRankingGroup.GetRankingText(/* … */);
+        if (x21 == 0) goto B8;
+        CallIndirect(x9);
+        if (x0 == 0) goto B8;
+        TailCall(UnityEngine.Behaviour.set_enabled);
+
+    B8:
+        UnresolvedCall();
+    }
+
+    private void SetupHeader(UIPartsTotalRankingGroup.ViewData viewData)
+    {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -75,34 +89,35 @@ class UIPartsTotalRankingGroup
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B27;
-        if (w8 == 0) goto B11;
-        if (x0 == 0) goto B27;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B27;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B27;
-        CallIndirect(x9);
+        if (x20 == 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        if (x0 == 0) goto B30;
+        UI.CustomImage.SetActive(/* … */);
+        if (x0 == 0) goto B30;
+        UI.CustomTextMesh.SetText(/* … */);
+        if (x0 == 0) goto B30;
+        UI.CustomTextMesh.SetText(/* … */);
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
     B9:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B27;
-        goto B24;
+        if (x19 == 0) goto B30;
+        TailJumpIndirect(x3);
 
     B11:
-        if (x0 == 0) goto B27;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B27;
-        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B30;
+        // cmp w22, #0
+        UI.CustomImage.SetActive(/* … */);
+        if (w22 == 0) goto B20;
         if ((w8 & (1UL << 0)) == 0) goto B17;
         if (w8 == 0) goto B18;
 
     B15:
         UnitUtility.GetUnitNonLineIconSpriteName(/* … */);
         if (x21 != 0) goto B19;
-        goto B27;
+        goto B30;
 
     B17:
         UnresolvedCall();
@@ -111,28 +126,34 @@ class UIPartsTotalRankingGroup
     B18:
         UnresolvedCall();
         UnitUtility.GetUnitNonLineIconSpriteName(/* … */);
-        if (x21 == 0) goto B27;
+        if (x21 == 0) goto B30;
 
     B19:
         AtlasImage.set_SpriteName(/* … */);
-        if (w8 != 0) goto B21;
+
+    B20:
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B21:
+    B22:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B27;
-        CallIndirect(x9);
-        if (x0 == 0) goto B27;
+        if (w22 == 0) goto B26;
+        if (x0 == 0) goto B30;
+        UI.CustomTextMesh.SetText(/* … */);
+        if (x0 != 0) goto B28;
+        goto B30;
 
-    B24:
-        CallIndirect(x9);
-        UI.WorldBloom.UIPartsTotalRankingGroup.GetRankingText(/* … */);
-        if (x21 == 0) goto B27;
-        CallIndirect(x9);
-        if (x0 == 0) goto B27;
-        TailCall(UnityEngine.Behaviour.set_enabled);
+    B26:
+        if (x0 == 0) goto B30;
+        UI.CustomTextMesh.SetText(/* … */);
+        if (x0 == 0) goto B30;
 
-    B27:
+    B28:
+        UI.CustomTextMesh.SetText(/* … */);
+        if (x0 == 0) goto B30;
+        TailJumpIndirect(x3);
+
+    B30:
         UnresolvedCall();
     }
 

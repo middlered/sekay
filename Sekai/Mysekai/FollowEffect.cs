@@ -40,7 +40,7 @@ class FollowEffect
         if (x22 == 0) goto B32;
         UnityEngine.Transform.set_position(/* … */);
         if (x8 == 0) goto B32;
-        if (w9 == 0) goto B16;
+        if ((w9 & (1UL << 0)) == 0) goto B16;
         if (x0 != 0) goto B17;
         goto B32;
 
@@ -53,7 +53,7 @@ class FollowEffect
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         if (x8 == 0) goto B32;
-        if (w9 == 0) goto B21;
+        if ((w9 & (1UL << 0)) == 0) goto B21;
         if (x0 != 0) goto B22;
         goto B32;
 
@@ -66,7 +66,7 @@ class FollowEffect
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         if (x8 == 0) goto B32;
-        if (w9 == 0) goto B26;
+        if ((w9 & (1UL << 0)) == 0) goto B26;
         if (x0 != 0) goto B27;
         goto B32;
 
@@ -117,7 +117,7 @@ class FollowEffect
         if (x20 == 0) goto B29;
         UnityEngine.Transform.set_position(/* … */);
         if (x8 == 0) goto B29;
-        if (w9 == 0) goto B16;
+        if ((w9 & (1UL << 0)) == 0) goto B16;
         _ = UnityEngine.Component.transform;
         if (x0 != 0) goto B17;
         goto B29;
@@ -141,7 +141,7 @@ class FollowEffect
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         if (x8 == 0) goto B29;
-        if (w9 == 0) goto B21;
+        if ((w9 & (1UL << 0)) == 0) goto B21;
         _ = UnityEngine.Component.transform;
         if (x0 != 0) goto B22;
         goto B29;
@@ -154,7 +154,7 @@ class FollowEffect
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         if (x8 == 0) goto B29;
-        if (w9 == 0) goto B26;
+        if ((w9 & (1UL << 0)) == 0) goto B26;
         _ = UnityEngine.Component.transform;
         if (x0 != 0) goto B27;
         goto B29;

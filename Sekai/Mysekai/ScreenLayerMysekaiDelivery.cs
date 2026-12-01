@@ -40,10 +40,10 @@ class ScreenLayerMysekaiDelivery
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiDeliveryPresenter.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -80,10 +80,10 @@ class ScreenLayerMysekaiDelivery
 
     public void RegisterDeliveryStartAction(Action<int> action)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiDeliveryPresenter.RegisterDeliveryStartAction);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

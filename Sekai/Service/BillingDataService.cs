@@ -10,7 +10,7 @@ class BillingDataService
 
     public UniTask<UserAfterBillingReceiveResponse> AfterBilling(string receipt)
     {
-        // Async MoveNext: 1216 bytes, 61 blocks, 24 conditional branches.
+        // Async MoveNext: 1164 bytes, 58 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -18,17 +18,17 @@ class BillingDataService
         // Async call: Sekai.PutAfterBillingAPI..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1328 bytes total.
+        // Generated implementations: 3, 1276 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -40,7 +40,7 @@ class BillingDataService
 
     public UniTask<UserBeforeBillingReceiveResponse> BeforeBilling(int itemId)
     {
-        // Async MoveNext: 1216 bytes, 61 blocks, 24 conditional branches.
+        // Async MoveNext: 1164 bytes, 58 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -48,17 +48,17 @@ class BillingDataService
         // Async call: Sekai.PostUserBeforeBillingAPI..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1328 bytes total.
+        // Generated implementations: 3, 1276 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -69,7 +69,7 @@ class BillingDataService
 
     public UniTask<UserBillingReceiveResponse> Billing(string receipt, string signature)
     {
-        // Async MoveNext: 1520 bytes, 76 blocks, 29 conditional branches.
+        // Async MoveNext: 1468 bytes, 73 blocks, 26 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -79,17 +79,17 @@ class BillingDataService
         // Async call: Sekai.PutUserBillingAPI..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1632 bytes total.
+        // Generated implementations: 3, 1580 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -102,7 +102,7 @@ class BillingDataService
 
     public UniTask<bool> CancelBilling(int billingShopItemId)
     {
-        // Async MoveNext: 1296 bytes, 62 blocks, 24 conditional branches.
+        // Async MoveNext: 1240 bytes, 59 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -110,17 +110,17 @@ class BillingDataService
         // Async call: Sekai.DeleteBillingTransactionAPI..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 1420 bytes total.
+        // Generated implementations: 4, 1364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -131,7 +131,7 @@ class BillingDataService
 
     public UniTask<IReadOnlyList<string>> CancelBillingBulk(string[] billingProductIds)
     {
-        // Async MoveNext: 1524 bytes, 72 blocks, 27 conditional branches.
+        // Async MoveNext: 1476 bytes, 69 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -141,17 +141,17 @@ class BillingDataService
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 2276 bytes total.
+        // Generated implementations: 5, 2232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -163,7 +163,7 @@ class BillingDataService
 
     public UniTask<UserDeferredBillingAPIResponse> DeferredBilling(string receipt, string signature)
     {
-        // Async MoveNext: 1220 bytes, 61 blocks, 24 conditional branches.
+        // Async MoveNext: 1168 bytes, 58 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -171,17 +171,17 @@ class BillingDataService
         // Async call: Sekai.PostUserDeferredAPI..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1332 bytes total.
+        // Generated implementations: 3, 1280 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -203,7 +203,7 @@ class BillingDataService
         if (x19 == 0) goto B9;
         if (x8 == 0) goto B9;
         // cmp w8, #0x199
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B10;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -213,7 +213,7 @@ class BillingDataService
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
         return Result();
 
-    B8:
+    B10:
         return Result();
 
     B9:
@@ -222,7 +222,7 @@ class BillingDataService
 
     public UniTask<UserInfoBillingReceiveResponse> InfoBilling(string receipt)
     {
-        // Async MoveNext: 1216 bytes, 61 blocks, 24 conditional branches.
+        // Async MoveNext: 1164 bytes, 58 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -230,17 +230,17 @@ class BillingDataService
         // Async call: Sekai.PutInfoBillingAPI..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1328 bytes total.
+        // Generated implementations: 3, 1276 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -287,10 +287,10 @@ class BillingDataService
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B14:
+    B21:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -347,10 +347,10 @@ class BillingDataService
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B14:
+    B21:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -429,10 +429,10 @@ class BillingDataService
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B26:
+    B33:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -489,10 +489,10 @@ class BillingDataService
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B14:
+    B21:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -563,10 +563,10 @@ class BillingDataService
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B14:
+    B21:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -623,10 +623,10 @@ class BillingDataService
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B14:
+    B21:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -683,10 +683,10 @@ class BillingDataService
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B14:
+    B21:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -709,7 +709,7 @@ class BillingDataService
 
     public UniTask<UserBillingRefundReceiveResponse> Refund()
     {
-        // Async MoveNext: 1208 bytes, 61 blocks, 24 conditional branches.
+        // Async MoveNext: 1156 bytes, 58 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -717,17 +717,17 @@ class BillingDataService
         // Async call: Sekai.PatchUserBillingRefundAPI..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1320 bytes total.
+        // Generated implementations: 3, 1268 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -738,7 +738,7 @@ class BillingDataService
 
     public UniTask<UserDeferredSyncAPIResponse> SyncNotReflectedReceipt(UserDeferredSyncAPIRequest request)
     {
-        // Async MoveNext: 1216 bytes, 61 blocks, 24 conditional branches.
+        // Async MoveNext: 1164 bytes, 58 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -746,17 +746,17 @@ class BillingDataService
         // Async call: Sekai.PostUserSyncDeferredAPI..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1328 bytes total.
+        // Generated implementations: 3, 1276 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

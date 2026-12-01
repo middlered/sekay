@@ -141,7 +141,7 @@ class MCTimelineMaster
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B62;
         UnresolvedCall();
-        // cmp w19, w8
+        // cmp w20, w8
         if (ArmCondition.LT) goto B24;
 
     B29:
@@ -151,12 +151,12 @@ class MCTimelineMaster
     B31:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B50;
-        if ((w9 & (1UL << 0)) != 0) goto B35;
+        if ((w9 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B36;
         goto B37;
 
-    B35:
+    B75:
         if ((w9 & (1UL << 0)) != 0) goto B37;
 
     B36:
@@ -165,12 +165,12 @@ class MCTimelineMaster
     B37:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B40;
+        if ((w9 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B41;
         goto B42;
 
-    B40:
+    B76:
         if ((w9 & (1UL << 0)) != 0) goto B42;
 
     B41:
@@ -179,12 +179,12 @@ class MCTimelineMaster
     B42:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B45;
+        if ((w9 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B46;
         goto B47;
 
-    B45:
+    B77:
         if ((w9 & (1UL << 0)) != 0) goto B47;
 
     B46:
@@ -233,23 +233,23 @@ class MCTimelineMaster
 
     B62:
         UnresolvedCall();
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
 
-    B68:
+    B78:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B71;
+        if (ArmCondition.NE) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B51;
         UnresolvedCall();
 
-    B71:
+    B81:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -257,10 +257,10 @@ class MCTimelineMaster
 
     public void CreateFromData(MCTimelineMasterData masterDataAll)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.MCTimeline.MCTimelineMaster.Create);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

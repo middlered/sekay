@@ -5,10 +5,10 @@ class RoomLinkStamp
 {
     public RoomLinkStamp(LiveMultiplayControllerBase controller, LiveRoomBase room, LiveGroupBase group)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         CallConstructor<SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -19,12 +19,12 @@ class RoomLinkStamp
 
     protected override void OnReceiveFromGroup(string channelName, ref GroupMessagePacketData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         CP.Realtime.GroupMessagePacketData.GetObject<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.ValidateBroadcastToRoom(/* … */);
@@ -65,17 +65,17 @@ class RoomLinkStamp
     B2:
         if (x0 == 0) goto B9;
         SuperVirtualLive.LiveRoomBase.IsRoomLinkUser(/* … */);
-        if (x20 == 0) goto B8;
-        if (w0 == 0) goto B8;
-        if (w8 != 0) goto B7;
+        if (x20 == 0) goto B13;
+        if (w0 == 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         CallConstructor<Multiplay.ActionParam>(/* … */);
         CallConstructor<SuperVirtualLive.LiveRoomBase.ActionStack>(/* … */);
         SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.PushStack(/* … */);
 
-    B8:
+    B13:
         return;
 
     B9:
@@ -144,10 +144,10 @@ class RoomLinkStamp
 
     public void Setup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.RegisterReceiver);
     }
 

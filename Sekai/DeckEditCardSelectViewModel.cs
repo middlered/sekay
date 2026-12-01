@@ -29,7 +29,7 @@ class DeckEditCardSelectViewModel
 
     public override CardListCell.ViewData.EditType GetEditType(int cardId)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -62,7 +62,8 @@ class DeckEditCardSelectViewModel
         if (x8 == 0) goto B24;
         // cmp w8, w20
         if (ArmCondition.NE) goto B18;
-        if (w8 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         // cmp w8, #0
         return Result();
 

@@ -79,12 +79,12 @@ class MusicVideoManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B356;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B397;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B397:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -102,12 +102,12 @@ class MusicVideoManager
         if (ArmCondition.NE) goto B359;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B17;
-        if (x23 != 0) goto B21;
+        if (x23 != 0) goto B398;
         goto B18;
 
     B17:
         UnresolvedCall();
-        if (x23 != 0) goto B21;
+        if (x23 != 0) goto B398;
 
     B18:
         if (w9 != 0) goto B20;
@@ -118,24 +118,24 @@ class MusicVideoManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B398:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B361;
-        if (x9 == 0) goto B26;
+        if (x9 == 0) goto B399;
 
     B24:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B27;
         if (ArmCondition.NE) goto B24;
 
-    B26:
+    B399:
         UnresolvedCall();
-        goto B28;
+        goto B400;
 
     B27:
 
-    B28:
-        CallIndirect(x8);
+    B400:
+        CallIndirect(x9);
         if (x0 != 0) goto B31;
 
     B29:
@@ -181,12 +181,12 @@ class MusicVideoManager
         if (x0 == 0) goto B310;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (w8 == 0) goto B49;
-        if (x23 != 0) goto B53;
+        if (x23 != 0) goto B401;
         goto B50;
 
     B49:
         UnresolvedCall();
-        if (x23 != 0) goto B53;
+        if (x23 != 0) goto B401;
 
     B50:
         if (w9 != 0) goto B52;
@@ -197,24 +197,24 @@ class MusicVideoManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B53:
+    B401:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B311;
-        if (x9 == 0) goto B58;
+        if (x9 == 0) goto B402;
 
     B56:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B59;
         if (ArmCondition.NE) goto B56;
 
-    B58:
+    B402:
         UnresolvedCall();
-        goto B60;
+        goto B403;
 
     B59:
 
-    B60:
-        CallIndirect(x8);
+    B403:
+        CallIndirect(x9);
 
     B61:
         if (x22 == 0) goto B115;
@@ -234,7 +234,7 @@ class MusicVideoManager
     B68:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B102;
-        if (x22 == 0) goto B116;
+        if (x22 == 0) goto B117;
         if (x9 == 0) goto B74;
 
     B72:
@@ -250,17 +250,17 @@ class MusicVideoManager
 
     B76:
         CallIndirect(x8);
-        if (x0 == 0) goto B117;
+        if (x0 == 0) goto B119;
         if (x8 == 0) goto B114;
         // cmp w12, w11
         if (ArmCondition.LO) goto B114;
         // cmp x10, x9
         if (ArmCondition.NE) goto B114;
         if (x22 == 0) goto B118;
-        if (x0 == 0) goto B119;
+        if (x0 == 0) goto B116;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B88;
-        if (x0 == 0) goto B120;
+        if (x0 == 0) goto B121;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B86;
         // cmp x9, x8
@@ -271,24 +271,24 @@ class MusicVideoManager
         goto B98;
 
     B88:
-        if (x0 == 0) goto B121;
-        CallIndirect(x9);
         if (x0 == 0) goto B122;
-        if (x9 == 0) goto B94;
+        CallIndirect(x9);
+        if (x0 == 0) goto B120;
+        if (x9 == 0) goto B405;
 
     B92:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B95;
         if (ArmCondition.NE) goto B92;
 
-    B94:
+    B405:
         UnresolvedCall();
-        goto B96;
+        goto B406;
 
     B95:
 
-    B96:
-        CallIndirect(x8);
+    B406:
+        CallIndirect(x9);
         LivePerformance.EffectBehaviour.SetParent(/* … */);
         goto B61;
 
@@ -431,12 +431,12 @@ class MusicVideoManager
     B158:
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B161;
-        if (x22 != 0) goto B165;
+        if (x22 != 0) goto B407;
         goto B162;
 
     B161:
         UnresolvedCall();
-        if (x22 != 0) goto B165;
+        if (x22 != 0) goto B407;
 
     B162:
         if (w9 != 0) goto B164;
@@ -447,24 +447,24 @@ class MusicVideoManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B165:
+    B407:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B363;
-        if (x9 == 0) goto B170;
+        if (x9 == 0) goto B408;
 
     B168:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B171;
         if (ArmCondition.NE) goto B168;
 
-    B170:
+    B408:
         UnresolvedCall();
-        goto B172;
+        goto B409;
 
     B171:
 
-    B172:
-        CallIndirect(x8);
+    B409:
+        CallIndirect(x9);
         if (x0 != 0) goto B175;
 
     B173:
@@ -510,12 +510,12 @@ class MusicVideoManager
         if (x0 == 0) goto B314;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (w8 == 0) goto B193;
-        if (x22 != 0) goto B197;
+        if (x22 != 0) goto B410;
         goto B194;
 
     B193:
         UnresolvedCall();
-        if (x22 != 0) goto B197;
+        if (x22 != 0) goto B410;
 
     B194:
         if (w9 != 0) goto B196;
@@ -526,27 +526,25 @@ class MusicVideoManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B197:
+    B410:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B315;
-        if (x9 == 0) goto B202;
+        if (x9 == 0) goto B411;
 
     B200:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B203;
         if (ArmCondition.NE) goto B200;
 
-    B202:
+    B411:
         UnresolvedCall();
-        goto B204;
+        goto B412;
 
     B203:
 
-    B204:
-        CallIndirect(x8);
+    B412:
+        CallIndirect(x9);
         goto B207;
-
-    B205:
 
     B206:
         LivePerformance.MeshBehaviour.SetTarget(/* … */);
@@ -569,7 +567,7 @@ class MusicVideoManager
     B214:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B251;
-        if (x21 == 0) goto B265;
+        if (x21 == 0) goto B266;
         if (x9 == 0) goto B220;
 
     B218:
@@ -585,17 +583,17 @@ class MusicVideoManager
 
     B222:
         CallIndirect(x8);
-        if (x0 == 0) goto B266;
+        if (x0 == 0) goto B268;
         if (x8 == 0) goto B263;
         // cmp w12, w11
         if (ArmCondition.LO) goto B263;
         // cmp x10, x9
         if (ArmCondition.NE) goto B263;
         if (x21 == 0) goto B267;
-        if (x0 == 0) goto B268;
+        if (x0 == 0) goto B265;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B234;
-        if (x0 == 0) goto B269;
+        if (x0 == 0) goto B270;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B232;
         // cmp x9, x8
@@ -606,27 +604,27 @@ class MusicVideoManager
         goto B245;
 
     B234:
-        if (x0 == 0) goto B270;
-        CallIndirect(x9);
         if (x0 == 0) goto B271;
-        if (x9 == 0) goto B240;
+        CallIndirect(x9);
+        if (x0 == 0) goto B269;
+        if (x9 == 0) goto B414;
 
     B238:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B241;
         if (ArmCondition.NE) goto B238;
 
-    B240:
+    B414:
         UnresolvedCall();
-        goto B242;
+        goto B415;
 
     B241:
 
-    B242:
-        CallIndirect(x8);
-        if (w8 != 0) goto B206;
+    B415:
+        CallIndirect(x9);
+        if ((w8 & (1UL << 0)) != 0) goto B206;
         UnresolvedCall();
-        goto B205;
+        goto B206;
 
     B244:
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -639,7 +637,7 @@ class MusicVideoManager
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B207;
         if (x22 == 0) goto B272;
-        if (w8 != 0) goto B250;
+        if ((w8 & (1UL << 0)) != 0) goto B250;
         UnresolvedCall();
 
     B250:
@@ -841,7 +839,7 @@ class MusicVideoManager
 
     B349:
         // cmp w22, #1
-        if (ArmCondition.NE) goto B370;
+        if (ArmCondition.NE) goto B368;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B300;
@@ -851,7 +849,7 @@ class MusicVideoManager
 
     B353:
         // cmp w22, #1
-        if (ArmCondition.NE) goto B368;
+        if (ArmCondition.NE) goto B370;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B148;
@@ -987,20 +985,20 @@ class MusicVideoManager
         if (x0 == 0) goto B247;
         CallIndirect(x9);
         if (x0 == 0) goto B247;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B268;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B268:
         UnresolvedCall();
-        goto B10;
+        goto B269;
 
     B9:
 
-    B10:
+    B269:
         CallIndirect(x9);
         if (x25 == 0) goto B247;
         _ = UnityEngine.GameObject.gameObject;
@@ -1016,7 +1014,7 @@ class MusicVideoManager
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B247;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B21;
+        if (ArmCondition.LT) goto B272;
 
     B18:
         if (x26 == 0) goto B247;
@@ -1026,8 +1024,8 @@ class MusicVideoManager
         // cmp w22, w8
         if (ArmCondition.LT) goto B18;
 
-    B21:
-        if (x21 == 0) goto B247;
+    B272:
+        if (x20 == 0) goto B247;
         // cmp w8, #1
         if (ArmCondition.LT) goto B43;
         goto B25;
@@ -1084,31 +1082,31 @@ class MusicVideoManager
         if (x0 == 0) goto B247;
         CallIndirect(x9);
         if (x0 == 0) goto B247;
-        if (x9 == 0) goto B52;
+        if (x9 == 0) goto B282;
 
     B50:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B54;
+        if (ArmCondition.EQ) goto B283;
         if (ArmCondition.NE) goto B50;
 
-    B52:
+    B282:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x23 != 0) goto B55;
+        CallIndirect(x9);
+        if (x23 != 0) goto B284;
         goto B247;
 
-    B54:
-        CallIndirect(x8);
+    B283:
+        CallIndirect(x9);
         if (x23 == 0) goto B247;
 
-    B55:
+    B284:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (x22 == 0) goto B247;
+        if (x21 == 0) goto B247;
         if (w8 != 0) goto B58;
         UnresolvedCall();
 
     B58:
-        if (x23 != 0) goto B62;
+        if (x23 != 0) goto B285;
         if (w9 != 0) goto B61;
         UnresolvedCall();
 
@@ -1117,19 +1115,19 @@ class MusicVideoManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B62:
+    B285:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w0, #1
         if (ArmCondition.LT) goto B143;
-        if (x8 == 0) goto B243;
+        if (x25 == 0) goto B243;
         if (x22 == 0) goto B245;
 
     B66:
         if (x8 == 0) goto B247;
-        if (x8 == 0) goto B247;
-        // cmp w9, w10
+        if (x9 == 0) goto B247;
+        // cmp w8, w10
         if (ArmCondition.HS) goto B251;
         if (x0 == 0) goto B247;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -1139,24 +1137,24 @@ class MusicVideoManager
         Core.VirtualLive.MusicVideoManager.GetCharacterKey(/* … */);
         if (x0 == 0) goto B247;
         CallIndirect(x9);
-        // cmp w25, w8
+        // cmp w23, w8
         if (ArmCondition.HS) goto B251;
         if (x0 == 0) goto B247;
-        if (x9 == 0) goto B79;
+        if (x9 == 0) goto B294;
 
     B77:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B81;
+        if (ArmCondition.EQ) goto B295;
         if (ArmCondition.NE) goto B77;
 
-    B79:
+    B294:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B82;
         goto B247;
 
-    B81:
-        CallIndirect(x8);
+    B295:
+        CallIndirect(x9);
         if (x0 == 0) goto B247;
 
     B82:
@@ -1195,21 +1193,21 @@ class MusicVideoManager
         if (x0 == 0) goto B247;
         CallIndirect(x9);
         if (x0 == 0) goto B247;
-        if (x9 == 0) goto B102;
+        if (x9 == 0) goto B297;
 
     B100:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B104;
+        if (ArmCondition.EQ) goto B298;
         if (ArmCondition.NE) goto B100;
 
-    B102:
+    B297:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B105;
         goto B247;
 
-    B104:
-        CallIndirect(x8);
+    B298:
+        CallIndirect(x9);
         if (x0 == 0) goto B247;
 
     B105:
@@ -1239,21 +1237,21 @@ class MusicVideoManager
         if (x0 == 0) goto B247;
         CallIndirect(x9);
         if (x0 == 0) goto B247;
-        if (x9 == 0) goto B120;
+        if (x9 == 0) goto B300;
 
     B118:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B122;
+        if (ArmCondition.EQ) goto B301;
         if (ArmCondition.NE) goto B118;
 
-    B120:
+    B300:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B123;
         goto B247;
 
-    B122:
-        CallIndirect(x8);
+    B301:
+        CallIndirect(x9);
         if (x0 == 0) goto B247;
 
     B123:
@@ -1278,15 +1276,16 @@ class MusicVideoManager
         if (x8 == 0) goto B247;
         if (x8 == 0) goto B247;
         if (x8 == 0) goto B247;
-        if (x27 == 0) goto B247;
+        if (x28 == 0) goto B247;
         UnityEngine.Transform.set_position(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B247;
         UnityEngine.GameObject.SetActive(/* … */);
         Core.MusicItemModel.set_FormationId(/* … */);
         Core.MusicItemModel.Setup(/* … */);
+        Core.MusicItemModel.SetUseNonDefaultShader(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (x27 == 0) goto B247;
+        if (x26 == 0) goto B247;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (x0 == 0) goto B247;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
@@ -1317,12 +1316,12 @@ class MusicVideoManager
     B145:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B219;
-        if ((w9 & (1UL << 0)) != 0) goto B149;
+        if ((w9 & (1UL << 0)) != 0) goto B306;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B150;
         goto B151;
 
-    B149:
+    B306:
         if ((w9 & (1UL << 0)) != 0) goto B151;
 
     B150:
@@ -1340,21 +1339,21 @@ class MusicVideoManager
         if (ArmCondition.NE) goto B238;
         CallIndirect(x9);
         if (x0 == 0) goto B240;
-        if (x9 == 0) goto B160;
+        if (x9 == 0) goto B308;
 
     B158:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B161;
         if (ArmCondition.NE) goto B158;
 
-    B160:
+    B308:
         UnresolvedCall();
-        goto B162;
+        goto B309;
 
     B161:
 
-    B162:
-        CallIndirect(x8);
+    B309:
+        CallIndirect(x9);
         if (x0 == 0) goto B187;
 
     B163:
@@ -1374,7 +1373,7 @@ class MusicVideoManager
     B169:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B188;
-        if (x22 == 0) goto B200;
+        if (x22 == 0) goto B201;
         if (x9 == 0) goto B175;
 
     B173:
@@ -1396,7 +1395,7 @@ class MusicVideoManager
     B179:
         _ = UnityEngine.Playables.PlayableBinding.sourceObject;
         _ = UnityEngine.Playables.PlayableBinding.streamName;
-        if (x23 == 0) goto B201;
+        if (x23 == 0) goto B200;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B185;
         if (w8 != 0) goto B183;
@@ -1443,7 +1442,7 @@ class MusicVideoManager
         // cmp w23, #0xd
         if (ArmCondition.EQ) goto B145;
         if (w23 == 0) goto B145;
-        goto B220;
+        goto B310;
 
     B200:
         UnresolvedCall();
@@ -1472,7 +1471,7 @@ class MusicVideoManager
 
     B216:
         // cmp w21, #1
-        if (ArmCondition.NE) goto B252;
+        if (ArmCondition.NE) goto B322;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B189;
@@ -1480,7 +1479,7 @@ class MusicVideoManager
 
     B219:
 
-    B220:
+    B310:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 != 0) goto B265;
 
@@ -1493,36 +1492,38 @@ class MusicVideoManager
         if (x0 == 0) goto B247;
         CallIndirect(x9);
         if (x0 == 0) goto B247;
-        if (x9 == 0) goto B229;
+        if (x9 == 0) goto B313;
 
     B227:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B230;
+        if (ArmCondition.EQ) goto B317;
         if (ArmCondition.NE) goto B227;
 
-    B229:
+    B313:
         UnresolvedCall();
-        goto B231;
-
-    B230:
-
-    B231:
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (w8 != 0) goto B233;
+
+    B232:
         UnresolvedCall();
 
     B233:
         Core.Setup3DUtility.SetupVirtualLiveUtility.MuteMVPerformTracks(/* … */);
         if (x0 == 0) goto B247;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B236;
+        if (w9 != 0) goto B316;
         UnresolvedCall();
 
-    B236:
+    B316:
         CP.GameObjectUtility.ChangeLayer(/* … */);
 
     B237:
         return;
+
+    B317:
+        CallIndirect(x9);
+        if (w8 != 0) goto B233;
+        goto B232;
 
     B238:
         UnresolvedCall();
@@ -1547,13 +1548,13 @@ class MusicVideoManager
 
     B245:
         if (x8 == 0) goto B247;
-        if (x8 != 0) goto B248;
+        if (x9 != 0) goto B320;
 
     B247:
         UnresolvedCall();
 
-    B248:
-        // cmp w9, w10
+    B320:
+        // cmp w8, w10
         if (ArmCondition.HS) goto B251;
         if (x0 == 0) goto B247;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -1562,20 +1563,20 @@ class MusicVideoManager
     B251:
         UnresolvedCall();
 
-    B252:
+    B322:
         UnresolvedCall();
         goto B263;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
+        goto B323;
+        goto B323;
+        goto B323;
+        goto B323;
+        goto B323;
+        goto B323;
+        goto B323;
+        goto B323;
+        goto B323;
 
-    B262:
+    B323:
 
     B263:
         // cmp w21, #1
@@ -1650,21 +1651,21 @@ class MusicVideoManager
         if (x0 == 0) goto B109;
         CallIndirect(x9);
         if (x0 == 0) goto B109;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B133;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B134;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B133:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B11;
         goto B109;
 
-    B10:
-        CallIndirect(x8);
+    B134:
+        CallIndirect(x9);
         if (x0 == 0) goto B109;
 
     B11:
@@ -1674,21 +1675,21 @@ class MusicVideoManager
         if (x0 == 0) goto B109;
         CallIndirect(x9);
         if (x0 == 0) goto B109;
-        if (x9 == 0) goto B18;
+        if (x9 == 0) goto B136;
 
     B16:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B137;
         if (ArmCondition.NE) goto B16;
 
-    B18:
+    B136:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B21;
         goto B109;
 
-    B20:
-        CallIndirect(x8);
+    B137:
+        CallIndirect(x9);
         if (x0 == 0) goto B109;
 
     B21:
@@ -1697,12 +1698,12 @@ class MusicVideoManager
     B22:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B41;
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B138;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B138:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -1711,12 +1712,12 @@ class MusicVideoManager
     B28:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+        if ((w9 & (1UL << 0)) != 0) goto B139;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B32;
         goto B33;
 
-    B31:
+    B139:
         if ((w9 & (1UL << 0)) != 0) goto B33;
 
     B32:
@@ -1725,12 +1726,12 @@ class MusicVideoManager
     B33:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B36;
+        if ((w9 & (1UL << 0)) != 0) goto B140;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B37;
         goto B38;
 
-    B36:
+    B140:
         if ((w9 & (1UL << 0)) != 0) goto B38;
 
     B37:
@@ -1752,21 +1753,21 @@ class MusicVideoManager
         if (x0 == 0) goto B109;
         CallIndirect(x9);
         if (x0 == 0) goto B109;
-        if (x9 == 0) goto B48;
+        if (x9 == 0) goto B142;
 
     B46:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B50;
+        if (ArmCondition.EQ) goto B143;
         if (ArmCondition.NE) goto B46;
 
-    B48:
+    B142:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B51;
         goto B109;
 
-    B50:
-        CallIndirect(x8);
+    B143:
+        CallIndirect(x9);
         if (x0 == 0) goto B109;
 
     B51:
@@ -1776,21 +1777,21 @@ class MusicVideoManager
         if (x0 == 0) goto B109;
         CallIndirect(x9);
         if (x0 == 0) goto B109;
-        if (x9 == 0) goto B58;
+        if (x9 == 0) goto B145;
 
     B56:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B60;
+        if (ArmCondition.EQ) goto B146;
         if (ArmCondition.NE) goto B56;
 
-    B58:
+    B145:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B61;
         goto B109;
 
-    B60:
-        CallIndirect(x8);
+    B146:
+        CallIndirect(x9);
         if (x0 == 0) goto B109;
 
     B61:
@@ -1800,21 +1801,21 @@ class MusicVideoManager
         if (x0 == 0) goto B109;
         CallIndirect(x9);
         if (x0 == 0) goto B109;
-        if (x9 == 0) goto B123;
+        if (x9 == 0) goto B148;
 
     B66:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B125;
+        if (ArmCondition.EQ) goto B149;
         if (ArmCondition.NE) goto B66;
 
-    B123:
+    B148:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x20 != 0) goto B126;
         goto B109;
 
-    B125:
-        CallIndirect(x8);
+    B149:
+        CallIndirect(x9);
         if (x20 == 0) goto B109;
 
     B126:
@@ -1822,21 +1823,21 @@ class MusicVideoManager
         if (x0 == 0) goto B109;
         CallIndirect(x9);
         if (x0 == 0) goto B109;
-        if (x9 == 0) goto B68;
+        if (x9 == 0) goto B151;
 
     B130:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B70;
+        if (ArmCondition.EQ) goto B152;
         if (ArmCondition.NE) goto B130;
 
-    B68:
+    B151:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B71;
         goto B109;
 
-    B70:
-        CallIndirect(x8);
+    B152:
+        CallIndirect(x9);
         if (x0 == 0) goto B109;
 
     B71:
@@ -1846,21 +1847,21 @@ class MusicVideoManager
         if (x0 == 0) goto B109;
         CallIndirect(x9);
         if (x0 == 0) goto B109;
-        if (x9 == 0) goto B78;
+        if (x9 == 0) goto B154;
 
     B76:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B80;
+        if (ArmCondition.EQ) goto B155;
         if (ArmCondition.NE) goto B76;
 
-    B78:
+    B154:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B81;
         goto B109;
 
-    B80:
-        CallIndirect(x8);
+    B155:
+        CallIndirect(x9);
         if (x0 == 0) goto B109;
 
     B81:
@@ -1870,21 +1871,21 @@ class MusicVideoManager
         if (x0 == 0) goto B109;
         CallIndirect(x9);
         if (x0 == 0) goto B109;
-        if (x9 == 0) goto B88;
+        if (x9 == 0) goto B157;
 
     B86:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B90;
+        if (ArmCondition.EQ) goto B158;
         if (ArmCondition.NE) goto B86;
 
-    B88:
+    B157:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B91;
         goto B109;
 
-    B90:
-        CallIndirect(x8);
+    B158:
+        CallIndirect(x9);
         if (x0 == 0) goto B109;
 
     B91:
@@ -1923,10 +1924,10 @@ class MusicVideoManager
     B105:
         if (x0 == 0) goto B109;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B108;
+        if (w9 != 0) goto B161;
         UnresolvedCall();
 
-    B108:
+    B161:
         CP.GameObjectUtility.ChangeLayer(/* … */);
         return;
 
@@ -1941,23 +1942,23 @@ class MusicVideoManager
         UnresolvedCall();
 
     B112:
-        goto B118;
-        goto B118;
-        goto B118;
-        goto B118;
-        goto B118;
-        goto B118;
+        goto B162;
+        goto B162;
+        goto B162;
+        goto B162;
+        goto B162;
+        goto B162;
 
-    B118:
+    B162:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B121;
+        if (ArmCondition.NE) goto B165;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B42;
         UnresolvedCall();
 
-    B121:
+    B165:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2072,12 +2073,12 @@ class MusicVideoManager
     B41:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B142;
-        if ((w9 & (1UL << 0)) != 0) goto B45;
+        if ((w9 & (1UL << 0)) != 0) goto B182;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B46;
         goto B47;
 
-    B45:
+    B182:
         if ((w9 & (1UL << 0)) != 0) goto B47;
 
     B46:
@@ -2095,21 +2096,21 @@ class MusicVideoManager
         if (ArmCondition.NE) goto B162;
         CallIndirect(x9);
         if (x0 == 0) goto B164;
-        if (x9 == 0) goto B56;
+        if (x9 == 0) goto B184;
 
     B54:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B57;
         if (ArmCondition.NE) goto B54;
 
-    B56:
+    B184:
         UnresolvedCall();
-        goto B58;
+        goto B185;
 
     B57:
 
-    B58:
-        CallIndirect(x8);
+    B185:
+        CallIndirect(x9);
         if (x0 != 0) goto B63;
 
     B59:
@@ -2141,7 +2142,7 @@ class MusicVideoManager
     B69:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B100;
-        if (x22 == 0) goto B112;
+        if (x22 == 0) goto B113;
         if (x9 == 0) goto B75;
 
     B73:
@@ -2162,7 +2163,7 @@ class MusicVideoManager
 
     B79:
         _ = UnityEngine.Playables.PlayableBinding.streamName;
-        if (x0 == 0) goto B113;
+        if (x0 == 0) goto B112;
         System.String.IndexOf(/* … */);
         if ((w8 & (1UL << 31)) != 0) goto B89;
         if (w9 != 0) goto B83;
@@ -2299,36 +2300,38 @@ class MusicVideoManager
         if (x0 == 0) goto B160;
         CallIndirect(x9);
         if (x0 == 0) goto B160;
-        if (x9 == 0) goto B151;
+        if (x9 == 0) goto B187;
 
     B149:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B152;
+        if (ArmCondition.EQ) goto B191;
         if (ArmCondition.NE) goto B149;
 
-    B151:
+    B187:
         UnresolvedCall();
-        goto B153;
-
-    B152:
-
-    B153:
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (w8 != 0) goto B155;
+
+    B154:
         UnresolvedCall();
 
     B155:
         Core.Setup3DUtility.SetupVirtualLiveUtility.MuteMVPerformTracks(/* … */);
         if (x0 == 0) goto B160;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B158;
+        if (w9 != 0) goto B190;
         UnresolvedCall();
 
-    B158:
+    B190:
         CP.GameObjectUtility.ChangeLayer(/* … */);
 
     B159:
         return;
+
+    B191:
+        CallIndirect(x9);
+        if (w8 != 0) goto B155;
+        goto B154;
 
     B160:
         UnresolvedCall();
@@ -2418,12 +2421,12 @@ class MusicVideoManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B167;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B196;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B196:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -2441,12 +2444,12 @@ class MusicVideoManager
         if (ArmCondition.NE) goto B170;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B17;
-        if (x22 != 0) goto B21;
+        if (x22 != 0) goto B197;
         goto B18;
 
     B17:
         UnresolvedCall();
-        if (x22 != 0) goto B21;
+        if (x22 != 0) goto B197;
 
     B18:
         if (w9 != 0) goto B20;
@@ -2457,24 +2460,24 @@ class MusicVideoManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B197:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B172;
-        if (x9 == 0) goto B26;
+        if (x9 == 0) goto B198;
 
     B24:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B27;
         if (ArmCondition.NE) goto B24;
 
-    B26:
+    B198:
         UnresolvedCall();
-        goto B28;
+        goto B199;
 
     B27:
 
-    B28:
-        CallIndirect(x8);
+    B199:
+        CallIndirect(x9);
         if (x0 != 0) goto B31;
 
     B29:
@@ -2520,12 +2523,12 @@ class MusicVideoManager
         if (x0 == 0) goto B146;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (w8 == 0) goto B49;
-        if (x23 != 0) goto B53;
+        if (x23 != 0) goto B200;
         goto B50;
 
     B49:
         UnresolvedCall();
-        if (x23 != 0) goto B53;
+        if (x23 != 0) goto B200;
 
     B50:
         if (w9 != 0) goto B52;
@@ -2536,24 +2539,24 @@ class MusicVideoManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B53:
+    B200:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B144;
-        if (x9 == 0) goto B58;
+        if (x9 == 0) goto B201;
 
     B56:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B59;
         if (ArmCondition.NE) goto B56;
 
-    B58:
+    B201:
         UnresolvedCall();
-        goto B60;
+        goto B202;
 
     B59:
 
-    B60:
-        CallIndirect(x8);
+    B202:
+        CallIndirect(x9);
         if (x0 != 0) goto B64;
 
     B61:
@@ -2582,7 +2585,7 @@ class MusicVideoManager
     B70:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B96;
-        if (x22 == 0) goto B109;
+        if (x22 == 0) goto B110;
         if (x9 == 0) goto B76;
 
     B74:
@@ -2598,7 +2601,7 @@ class MusicVideoManager
 
     B78:
         CallIndirect(x8);
-        if (x0 == 0) goto B110;
+        if (x0 == 0) goto B109;
         if (x8 == 0) goto B108;
         // cmp w12, w11
         if (ArmCondition.LO) goto B108;
@@ -2611,22 +2614,22 @@ class MusicVideoManager
         if (x0 == 0) goto B113;
         CallIndirect(x9);
         if (x0 == 0) goto B114;
-        if (x9 == 0) goto B91;
+        if (x9 == 0) goto B204;
 
     B89:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B92;
         if (ArmCondition.NE) goto B89;
 
-    B91:
+    B204:
         UnresolvedCall();
-        goto B93;
+        goto B205;
 
     B92:
 
-    B93:
-        CallIndirect(x8);
-        if (w8 != 0) goto B95;
+    B205:
+        CallIndirect(x9);
+        if ((w8 & (1UL << 0)) != 0) goto B95;
         UnresolvedCall();
 
     B95:
@@ -2880,12 +2883,12 @@ class MusicVideoManager
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B67;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B96;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B96:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -2903,12 +2906,12 @@ class MusicVideoManager
         if (ArmCondition.NE) goto B70;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B20;
-        if (x20 != 0) goto B24;
+        if (x20 != 0) goto B97;
         goto B21;
 
     B20:
         UnresolvedCall();
-        if (x20 != 0) goto B24;
+        if (x20 != 0) goto B97;
 
     B21:
         if (w9 != 0) goto B23;
@@ -2919,24 +2922,24 @@ class MusicVideoManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B24:
+    B97:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B72;
-        if (x9 == 0) goto B29;
+        if (x9 == 0) goto B98;
 
     B27:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B30;
         if (ArmCondition.NE) goto B27;
 
-    B29:
+    B98:
         UnresolvedCall();
-        goto B31;
+        goto B99;
 
     B30:
 
-    B31:
-        CallIndirect(x8);
+    B99:
+        CallIndirect(x9);
         if (x0 == 0) goto B50;
 
     B32:
@@ -3083,20 +3086,20 @@ class MusicVideoManager
 
     public void Setup(VirtualLiveController controller, Transform parent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
         if (x21 == 0) goto B8;
         _ = UnityEngine.GameObject.transform;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -3219,12 +3222,12 @@ class MusicVideoManager
         if (w0 == 0) goto B41;
         if (x0 == 0) goto B31;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B38;
+        if (w9 == 0) goto B122;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B39;
         goto B41;
 
-    B38:
+    B122:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B41;
@@ -3235,33 +3238,33 @@ class MusicVideoManager
 
     B41:
         if (x21 == 0) goto B31;
-        if (w8 == 0) goto B45;
-        if (x22 != 0) goto B49;
+        if (w8 == 0) goto B124;
+        if (x1 != 0) goto B126;
         goto B46;
 
-    B45:
+    B124:
         UnresolvedCall();
-        if (x22 != 0) goto B49;
+        if (x1 != 0) goto B126;
 
     B46:
-        if (w9 != 0) goto B48;
+        if (w9 != 0) goto B125;
         UnresolvedCall();
 
-    B48:
+    B125:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B49:
+    B126:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B31;
-        if (x11 == 0) goto B105;
+        if (x9 == 0) goto B105;
         // cmp w8, #1
         if (ArmCondition.LT) goto B106;
         goto B54;
 
-    B53:
+    B129:
         // cmp w8, w9
         if (ArmCondition.GE) goto B106;
 
@@ -3302,25 +3305,25 @@ class MusicVideoManager
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B31;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B74;
+        if ((w8 & (1UL << 0)) != 0) goto B133;
         UnresolvedCall();
 
-    B74:
-        if (x23 == 0) goto B31;
+    B133:
+        if (x0 == 0) goto B31;
         UnityEngine.Transform.set_position(/* … */);
 
     B76:
         goto B80;
 
-    B77:
+    B135:
         UnresolvedCall();
 
-    B78:
-        CallIndirect(x8);
+    B136:
+        CallIndirect(x9);
 
     B79:
         // cmp w8, #3
-        if (ArmCondition.GE) goto B53;
+        if (ArmCondition.GE) goto B129;
 
     B80:
         System.Int32.ToString(/* … */);
@@ -3358,25 +3361,25 @@ class MusicVideoManager
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B31;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B96;
+        if ((w8 & (1UL << 0)) != 0) goto B139;
         UnresolvedCall();
 
-    B96:
-        if (x24 == 0) goto B31;
+    B139:
+        if (x0 == 0) goto B31;
         UnityEngine.Transform.set_position(/* … */);
         if (x0 == 0) goto B31;
         CallIndirect(x9);
         if (x0 == 0) goto B31;
-        if (x9 == 0) goto B77;
+        if (x9 == 0) goto B135;
 
     B101:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B104;
         if (ArmCondition.NE) goto B101;
-        goto B77;
+        goto B135;
 
     B104:
-        goto B78;
+        goto B136;
 
     B105:
         // cmp w8, #1
@@ -3389,21 +3392,21 @@ class MusicVideoManager
         if (x0 == 0) goto B31;
         CallIndirect(x9);
         if (x0 == 0) goto B31;
-        if (x9 == 0) goto B114;
+        if (x9 == 0) goto B143;
 
     B112:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B115;
         if (ArmCondition.NE) goto B112;
 
-    B114:
+    B143:
         UnresolvedCall();
-        goto B116;
+        goto B144;
 
     B115:
 
-    B116:
-        CallIndirect(x8);
+    B144:
+        CallIndirect(x9);
         return;
 
     B117:

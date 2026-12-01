@@ -38,7 +38,7 @@ class CraftPreview
         Mysekai.MysekaiBlueprint3DPreview.GetColorCount(/* … */);
         // cmp w0, #2
         if (ArmCondition.LT) goto B5;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
 
     B5:
         if (x0 == 0) goto B9;
@@ -93,30 +93,30 @@ class CraftPreview
         if (x21 == 0) goto B30;
         // cmp w8, #2
         if (ArmCondition.LT) goto B20;
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
         if (x21 == 0) goto B30;
 
-    B12:
+    B32:
         System.Linq.Enumerable.Repeat<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B15;
-        if (x23 != 0) goto B19;
-        goto B16;
+        if (w9 == 0) goto B34;
+        if (x1 != 0) goto B38;
+        goto B35;
 
-    B15:
+    B34:
         UnresolvedCall();
-        if (x23 != 0) goto B19;
+        if (x1 != 0) goto B38;
 
-    B16:
-        if (w9 != 0) goto B18;
+    B35:
+        if (w10 != 0) goto B37;
         UnresolvedCall();
 
-    B18:
+    B37:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
+    B38:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Concat<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
@@ -151,10 +151,10 @@ class CraftPreview
 
     private string GetNameText()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -240,33 +240,35 @@ class CraftPreview
 
     private bool GetShouldHideColorSelector()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B30:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B33;
 
     B3:
-        if (x0 == 0) goto B6;
+        if (x0 == 0) goto B9;
         _ = ApiData.MasterMysekaiBlueprint.MysekaiCraftType;
         if (w0 == 0) goto B10;
 
-    B6:
+    B9:
         return Result();
 
-    B7:
+    B31:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
 
-    B8:
+    B32:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B3;
 
-    B9:
+    B33:
         return Result();
 
     B10:
@@ -295,10 +297,10 @@ class CraftPreview
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B22:
+    B35:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -343,7 +345,7 @@ class CraftPreview
         if (x0 == 0) goto B24;
         MasterDataManager.GetMysekaiBlueprintTermByBlueprintId(/* … */);
         if (x0 == 0) goto B17;
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B27;
         TimeUtility.IsWithinCurrentTime(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
 
@@ -360,26 +362,26 @@ class CraftPreview
     B15:
         TailCall(Sekai.Mysekai.Inventory.CraftPreview.OpenCraftConfirmDialog);
 
-    B16:
+    B27:
         UnresolvedCall();
         TimeUtility.IsWithinCurrentTime(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B19:
-        if (x21 != 0) goto B23;
-        if (w9 != 0) goto B22;
+    B28:
+        if (x2 != 0) goto B31;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B22:
+    B30:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
 
-    B23:
+    B31:
         TailCall(Sekai.DialogUtility.ShowCommon1ButtonDialog);
 
     B24:
@@ -449,17 +451,17 @@ class CraftPreview
 
     private void OnCloseCreateResponseDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         Mysekai.Inventory.CraftPreview.Setup(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateHarvestUserEventData>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         Mysekai.EventDispatcher.Publish(/* … */);
         if (x8 == 0) goto B5;
         TailJumpIndirect(x2);
@@ -473,7 +475,7 @@ class CraftPreview
 
     private UniTask OnCraftExecuted(int beforeMysekaiRankTotalExp, bool isFirstCraft, CraftFixtureBonusViewData fixtureBonusViewData)
     {
-        // Async MoveNext: 5380 bytes, 345 blocks, 132 conditional branches.
+        // Async MoveNext: 5216 bytes, 337 blocks, 125 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x13
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -499,11 +501,11 @@ class CraftPreview
         // Async call: System.TimeSpan.FromSeconds x2
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x2
         // Async call: UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 3, 5400 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 5236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -520,19 +522,19 @@ class CraftPreview
     private void OnSelectCell(int index)
     {
         // cmp w8, w1
-        if (ArmCondition.NE) goto B2;
+        if (ArmCondition.NE) goto B11;
         return;
 
-    B2:
-        if (x8 == 0) goto B8;
+    B11:
+        if (x8 == 0) goto B14;
         // cmp w9, w1
-        if (ArmCondition.LE) goto B8;
+        if (ArmCondition.LE) goto B14;
         if (ArmCondition.LS) goto B10;
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         Mysekai.MysekaiBlueprint3DPreview.SetColorId(/* … */);
 
-    B8:
+    B14:
         TailCall(Sekai.Mysekai.Inventory.CraftPreview.SetupApplyButton);
 
     B9:
@@ -544,7 +546,7 @@ class CraftPreview
 
     private void OpenCraftConfirmDialog()
     {
-        // Generated implementations: 1, 176 bytes total.
+        // Generated implementations: 1, 172 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -559,14 +561,14 @@ class CraftPreview
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B4:
+    B32:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B28;
+        if (x21 == 0) goto B28;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B28;
         _ = ApiData.MasterMysekaiBlueprint.MysekaiCraftType;
@@ -644,7 +646,7 @@ class CraftPreview
 
     private UniTask OpenCreateResponseDialogAsync(int beforeMysekaiRankTotalExp, int afterMysekaiRankTotalExp, bool isFirstCraft)
     {
-        // Async MoveNext: 1680 bytes, 89 blocks, 29 conditional branches.
+        // Async MoveNext: 1676 bytes, 89 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
@@ -661,11 +663,11 @@ class CraftPreview
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 4, 1712 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1708 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -692,16 +694,16 @@ class CraftPreview
 
     private void ResetRotation()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiBlueprint3DPreview.ResetRotation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private UniTask SendCraftApiAsync()
     {
-        // Async MoveNext: 3372 bytes, 205 blocks, 80 conditional branches.
+        // Async MoveNext: 3308 bytes, 201 blocks, 76 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
@@ -726,11 +728,11 @@ class CraftPreview
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
-        // Generated implementations: 4, 3760 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3684 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -740,10 +742,10 @@ class CraftPreview
 
     private void SetActiveScreenButton(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -777,7 +779,7 @@ class CraftPreview
 
     private void SetCanvasQuantityText(MasterMysekaiBlueprint selectedBlueprint)
     {
-        // Generated implementations: 2, 76 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -853,20 +855,20 @@ class CraftPreview
         if (x0 == 0) goto B17;
         _ = ApiData.MasterMysekaiBlueprint.MysekaiCraftType;
         // cmp w0, #1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B20;
         // cmp w0, #2
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B21;
         Mysekai.Inventory.CraftPreview.SetCanvasQuantityText(/* … */);
         goto B15;
 
     B12:
         return;
 
-    B13:
+    B20:
         Mysekai.Inventory.CraftPreview.SetToolQuantityText(/* … */);
         goto B15;
 
-    B14:
+    B21:
         Mysekai.Inventory.CraftPreview.SetFixtureQuantityText(/* … */);
 
     B15:
@@ -936,10 +938,7 @@ class CraftPreview
         if (x0 == 0) goto B17;
         MasterDataManager.GetMasterFixture(/* … */);
         if (x0 == 0) goto B12;
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
+        if (w9 == 0) goto B20;
         Mysekai.MysekaiFixtureUtility.GetLayoutCostText(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B14;
@@ -947,6 +946,12 @@ class CraftPreview
     B12:
         if (x0 == 0) goto B17;
         TailCall(UnityEngine.GameObject.SetActive);
+
+    B20:
+        UnresolvedCall();
+        Mysekai.MysekaiFixtureUtility.GetLayoutCostText(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if (w0 != 0) goto B12;
 
     B14:
         if (x0 == 0) goto B17;
@@ -963,15 +968,15 @@ class CraftPreview
         if (x0 == 0) goto B6;
         _ = ApiData.MasterMysekaiBlueprint.MysekaiCraftType;
         // cmp w0, #1
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B9;
         // cmp w0, #2
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B10;
         TailCall(Sekai.Mysekai.Inventory.CraftPreview.SetCanvasQuantityText);
 
-    B4:
+    B9:
         TailCall(Sekai.Mysekai.Inventory.CraftPreview.SetToolQuantityText);
 
-    B5:
+    B10:
         TailCall(Sekai.Mysekai.Inventory.CraftPreview.SetFixtureQuantityText);
 
     B6:
@@ -1000,10 +1005,10 @@ class CraftPreview
         if (x0 == 0) goto B17;
         MasterDataManager.GetMasterFixture(/* … */);
         if (x0 == 0) goto B15;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B11:
+    B20:
         Mysekai.MysekaiFixtureUtility.GetGridSizeText(/* … */);
         if (x20 == 0) goto B17;
         CallIndirect(x9);
@@ -1091,7 +1096,7 @@ class CraftPreview
 
     public UniTask Setup(MasterMysekaiBlueprint masterMysekaiBlueprint, Action onCrafted, ContentListType contentListType, CancellationToken token)
     {
-        // Async MoveNext: 1756 bytes, 115 blocks, 43 conditional branches.
+        // Async MoveNext: 1716 bytes, 112 blocks, 40 conditional branches.
         // Async call: Sekai.ApiData.MasterMysekaiBlueprint.get_MysekaiCraftType x1
         // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x1
         // Async call: Sekai.Mysekai.Inventory.CraftPreview.ChangeColor x1
@@ -1109,11 +1114,11 @@ class CraftPreview
         // Async call: Sekai.UI.CustomButton.SetActive x1
         // Async call: System.Action..ctor x1
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 2, 1768 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1728 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1190,8 +1195,8 @@ class CraftPreview
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B26;
         MysekaiUserDataUtility.IsCreateCountLimit(/* … */);
-        if (w0 == 0) goto B39;
-        goto B49;
+        if (w0 != 0) goto B49;
+        goto B69;
 
     B26:
         if (x8 == 0) goto B59;
@@ -1201,38 +1206,16 @@ class CraftPreview
         if (x0 == 0) goto B59;
         _ = ApiData.MasterMysekaiBlueprint.MysekaiCraftType;
         // cmp w0, #1
-        if (ArmCondition.EQ) goto B34;
+        if (ArmCondition.EQ) goto B64;
         // cmp w0, #2
-        if (ArmCondition.NE) goto B45;
+        if (ArmCondition.NE) goto B65;
         Mysekai.Inventory.CraftPreview.SetCanvasQuantityText(/* … */);
         MysekaiUserDataUtility.IsCreateCountLimit(/* … */);
-        if (w0 == 0) goto B35;
-        goto B46;
-
-    B34:
-        Mysekai.Inventory.CraftPreview.SetToolQuantityText(/* … */);
-        MysekaiUserDataUtility.IsCreateCountLimit(/* … */);
         if (w0 != 0) goto B46;
+        goto B35;
 
-    B35:
-        MysekaiUserDataUtility.IsReachedPossessionLimitToCraft(/* … */);
-        if (w0 == 0) goto B39;
-        if (x8 == 0) goto B59;
-        if (x0 == 0) goto B59;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B58;
-
-    B39:
-        if (x8 == 0) goto B59;
-        if (w9 == 0) goto B52;
-        if (x8 == 0) goto B59;
-        if (x0 == 0) goto B59;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B59;
-        TailCall(Sekai.UIPartsBalloon.set_Enable);
-
-    B45:
-        Mysekai.Inventory.CraftPreview.SetFixtureQuantityText(/* … */);
+    B64:
+        Mysekai.Inventory.CraftPreview.SetToolQuantityText(/* … */);
         MysekaiUserDataUtility.IsCreateCountLimit(/* … */);
         if (w0 == 0) goto B35;
 
@@ -1248,6 +1231,28 @@ class CraftPreview
         if (x0 == 0) goto B59;
         UnityEngine.Behaviour.set_enabled(/* … */);
         goto B58;
+
+    B65:
+        Mysekai.Inventory.CraftPreview.SetFixtureQuantityText(/* … */);
+        MysekaiUserDataUtility.IsCreateCountLimit(/* … */);
+        if (w0 != 0) goto B46;
+
+    B35:
+        MysekaiUserDataUtility.IsReachedPossessionLimitToCraft(/* … */);
+        if (w0 == 0) goto B69;
+        if (x8 == 0) goto B59;
+        if (x0 == 0) goto B59;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B58;
+
+    B69:
+        if (x8 == 0) goto B59;
+        if ((w9 & (1UL << 0)) == 0) goto B52;
+        if (x8 == 0) goto B59;
+        if (x0 == 0) goto B59;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B59;
+        TailCall(Sekai.UIPartsBalloon.set_Enable);
 
     B52:
         if (x8 == 0) goto B59;
@@ -1307,10 +1312,10 @@ class CraftPreview
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B13:
+    B24:
         TailCall(CP.LogUtility.LogError);
 
     B14:
@@ -1373,10 +1378,10 @@ class CraftPreview
         if (x0 == 0) goto B34;
         if (x0 == 0) goto B47;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B52;
         UnresolvedCall();
 
-    B13:
+    B52:
         TimeUtility.TimestampToDateTime(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B15;
@@ -1456,10 +1461,10 @@ class CraftPreview
         UnresolvedCall();
 
     B40:
-        if (w8 != 0) goto B42;
+        if (w8 != 0) goto B54;
         UnresolvedCall();
 
-    B42:
+    B54:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -1585,10 +1590,10 @@ class CraftPreview
         UnresolvedCall();
 
     B27:
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B29:
+    B43:
         CP.LogUtility.LogError(/* … */);
         if (x0 == 0) goto B41;
         CraftFixtureBonusView.SetActive(/* … */);
@@ -1625,7 +1630,7 @@ class CraftPreview
 
     private void SetupMaterialCostList(MasterMysekaiBlueprint selectedBlueprint)
     {
-        // Generated implementations: 2, 100 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1704,10 +1709,10 @@ class CraftPreview
         UnresolvedCall();
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B24:
+    B31:
         CP.LogUtility.LogError(/* … */);
 
     B25:
@@ -1752,10 +1757,10 @@ class CraftPreview
         // Async call: System.Single.ToString x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Generated implementations: 4, 1700 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1794,10 +1799,10 @@ class CraftPreview
 
     private bool get_IsEnoughMaterialToCraft()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

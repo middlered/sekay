@@ -10,10 +10,10 @@ class AreaPostProcessRendererFeature
 
     public override void AddRenderPasses(ScriptableRenderer renderer, ref RenderingData renderingData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -36,10 +36,10 @@ class AreaPostProcessRendererFeature
 
     protected override void Dispose(bool disposing)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Rendering.AreaPostProcessRenderPass.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

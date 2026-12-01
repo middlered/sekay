@@ -30,7 +30,8 @@ class RecollectionSelectCardFilterDialog
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
         if (x9 == 0) goto B17;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B5;
         UnresolvedCall();
         goto B5;
 
@@ -40,7 +41,7 @@ class RecollectionSelectCardFilterDialog
 
     B12:
         if (x11 == 0) goto B17;
-        if (w11 != 0) goto B17;
+        if ((w11 & (1UL << 0)) != 0) goto B17;
         // cmp w10, w9
         if (ArmCondition.LT) goto B12;
 
@@ -75,7 +76,8 @@ class RecollectionSelectCardFilterDialog
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
         if (x9 == 0) goto B17;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B5;
         UnresolvedCall();
         goto B5;
 
@@ -85,7 +87,7 @@ class RecollectionSelectCardFilterDialog
 
     B12:
         if (x11 == 0) goto B17;
-        if (w11 != 0) goto B17;
+        if ((w11 & (1UL << 0)) != 0) goto B17;
         // cmp w10, w9
         if (ArmCondition.LT) goto B12;
 
@@ -120,7 +122,8 @@ class RecollectionSelectCardFilterDialog
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
         if (x9 == 0) goto B17;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B5;
         UnresolvedCall();
         goto B5;
 
@@ -130,7 +133,7 @@ class RecollectionSelectCardFilterDialog
 
     B12:
         if (x11 == 0) goto B17;
-        if (w11 != 0) goto B17;
+        if ((w11 & (1UL << 0)) != 0) goto B17;
         // cmp w10, w9
         if (ArmCondition.LT) goto B12;
 
@@ -145,10 +148,10 @@ class RecollectionSelectCardFilterDialog
 
     private int[] GetUnCheckedCharacterId()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CharacterFilterContent.GetUnCheckedIds);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -199,19 +202,19 @@ class RecollectionSelectCardFilterDialog
 
     private void OnFilterAlreadyHaveSelectedIndexChanged(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnFilterAttributeSelectedIndexChanged(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -228,15 +231,15 @@ class RecollectionSelectCardFilterDialog
     private void SetFilterSupplyType(RecollectionSelectCardFilterDialog.FilterCardSupplyType[] filterSupplyTypes)
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<RecollectionSelectCardFilterDialog.<>c__DisplayClass23_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B9;
         if (x8 == 0) goto B9;
 
@@ -263,26 +266,26 @@ class RecollectionSelectCardFilterDialog
 
     public void Setup(RecollectionSelectCardFilterDialog.SettingData settingData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         RecollectionSelectCardFilterDialog.InitializeFilteringGroup(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x20 == 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x20 == 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x20 == 0) goto B12;
         UnresolvedCall();
         if (x20 == 0) goto B12;
         // cmp w8, #1
@@ -310,7 +313,7 @@ class RecollectionSelectCardFilterDialog
         if (x0 == 0) goto B7;
         CharacterFilterContent.UpdateByFilterUnit(/* … */);
         if (x8 == 0) goto B7;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -324,15 +327,15 @@ class RecollectionSelectCardFilterDialog
     private void SetupFilterCostume(CardList.FilterCostumeType[] filterCostumes)
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<RecollectionSelectCardFilterDialog.<>c__DisplayClass25_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B9;
         if (x8 == 0) goto B9;
 
@@ -360,15 +363,15 @@ class RecollectionSelectCardFilterDialog
     private void SetupFilterSkillTypes(SkillFilterType[] filterSkillTypes)
     {
         // Generated implementations: 1, 20 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<RecollectionSelectCardFilterDialog.<>c__DisplayClass27_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B9;
         if (x8 == 0) goto B9;
 

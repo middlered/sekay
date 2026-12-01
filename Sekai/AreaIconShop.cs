@@ -151,10 +151,10 @@ class AreaIconShop
         UnityEngine.Component.GetComponentInParent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         AreaIconShop.CreateIcon(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -172,10 +172,10 @@ class AreaIconShop
 
     public void UpdateReadHistory()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -185,7 +185,7 @@ class AreaIconShop
 
     private void UpdateReadHistoryCore()
     {
-        // Async MoveNext: 1020 bytes, 55 blocks, 17 conditional branches.
+        // Async MoveNext: 1016 bytes, 55 blocks, 17 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_ExistsInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.AreaIconResource.GetContentSprite x1
@@ -194,11 +194,11 @@ class AreaIconShop
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1032 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1028 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

@@ -20,7 +20,7 @@ class BlockUserItemView
         if (x19 == 0) goto B71;
         if (x0 == 0) goto B71;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B74;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;
 
@@ -31,7 +31,7 @@ class BlockUserItemView
         if (x8 != 0) goto B16;
         goto B14;
 
-    B9:
+    B74:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B6;
@@ -54,9 +54,6 @@ class BlockUserItemView
 
     B16:
         goto B19;
-
-    B17:
-        UnresolvedCall();
 
     B18:
         if (x8 == 0) goto B71;
@@ -84,7 +81,7 @@ class BlockUserItemView
 
     B28:
         // cmp x23, x9
-        if (ArmCondition.HS) goto B38;
+        if (ArmCondition.HS) goto B87;
         if (x22 == 0) goto B71;
         if (x9 == 0) goto B34;
 
@@ -96,19 +93,18 @@ class BlockUserItemView
     B34:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x8 != 0) goto B37;
+        if (x8 != 0) goto B75;
         goto B71;
 
     B36:
         CallIndirect(x8);
         if (x8 == 0) goto B71;
 
-    B37:
+    B75:
         // cmp x23, x9
-        if (ArmCondition.LO) goto B17;
-
-    B38:
+        if (ArmCondition.HS) goto B87;
         UnresolvedCall();
+        goto B18;
 
     B39:
         if (x8 == 0) goto B71;
@@ -116,7 +112,7 @@ class BlockUserItemView
 
     B41:
         // cmp w23, w8
-        if (ArmCondition.HS) goto B38;
+        if (ArmCondition.HS) goto B87;
         UnresolvedCall();
 
     B43:
@@ -124,7 +120,7 @@ class BlockUserItemView
 
     B44:
         // cmp x27, x9
-        if (ArmCondition.GE) goto B56;
+        if (ArmCondition.GE) goto B77;
         if (x23 == 0) goto B43;
         if (w8 != 0) goto B48;
         UnresolvedCall();
@@ -133,54 +129,57 @@ class BlockUserItemView
         HonorUtility.TryFindUserHonorMissionProgress(/* … */);
         if (x8 == 0) goto B71;
         // cmp x27, x9
-        if (ArmCondition.HS) goto B38;
+        if (ArmCondition.HS) goto B87;
         if (x9 == 0) goto B71;
         // cmp w23, w10
-        if (ArmCondition.HS) goto B38;
+        if (ArmCondition.HS) goto B87;
         HonorUtility.Instantiate(/* … */);
         if (x24 == 0) goto B71;
         if (x0 == 0) goto B41;
         UnresolvedCall();
         if (x0 != 0) goto B41;
+        goto B55;
+
+    B77:
+        if (x26 == 0) goto B71;
+        goto B81;
+
+    B67:
+        // cmp x27, x8
+        if (ArmCondition.HS) goto B87;
+        UnresolvedCall();
+
+    B80:
+        if (x26 == 0) goto B71;
+
+    B81:
+        // cmp x22, x8
+        if (ArmCondition.GE) goto B69;
+        if (x8 != 0) goto B80;
+        if (x8 == 0) goto B71;
+        // cmp x27, x9
+        if (ArmCondition.HS) goto B87;
+        if (w8 != 0) goto B85;
+        UnresolvedCall();
+
+    B85:
+        HonorUtility.InstantiateEmpty(/* … */);
+        if (x0 == 0) goto B67;
+        UnresolvedCall();
+        if (x0 != 0) goto B67;
 
     B55:
         UnresolvedCall();
         UnresolvedCall();
-
-    B56:
-        if (x24 == 0) goto B71;
-        goto B59;
-
-    B58:
-        if (x24 == 0) goto B71;
-
-    B59:
-        // cmp x27, x8
-        if (ArmCondition.GE) goto B69;
-        if (x8 != 0) goto B58;
-        if (x8 == 0) goto B71;
-        // cmp x27, x9
-        if (ArmCondition.HS) goto B38;
-        if (w8 != 0) goto B65;
-        UnresolvedCall();
-
-    B65:
-        HonorUtility.InstantiateEmpty(/* … */);
-        if (x0 == 0) goto B67;
-        UnresolvedCall();
-        if (x0 == 0) goto B55;
-
-    B67:
-        // cmp x27, x8
-        if (ArmCondition.HS) goto B38;
-        UnresolvedCall();
-        goto B58;
 
     B69:
         if (x0 == 0) goto B71;
         TailCall(Sekai.PlayerFrameListCell.Setup);
 
     B71:
+        UnresolvedCall();
+
+    B87:
         UnresolvedCall();
     }
 

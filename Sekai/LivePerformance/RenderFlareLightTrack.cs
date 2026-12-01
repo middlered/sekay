@@ -36,21 +36,21 @@ class RenderFlareLightTrack
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B45;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B56;
 
     B5:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B8;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B56:
         UnresolvedCall();
-        goto B9;
+        goto B57;
 
     B8:
 
-    B9:
-        CallIndirect(x8);
+    B57:
+        CallIndirect(x9);
 
     B10:
         if (x24 == 0) goto B42;
@@ -146,20 +146,20 @@ class RenderFlareLightTrack
 
     B46:
         UnresolvedCall();
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
 
-    B50:
+    B58:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B54;
+        if (ArmCondition.NE) goto B60;
         UnresolvedCall();
         UnresolvedCall();
         if (x25 != 0) goto B27;
         goto B34;
 
-    B54:
+    B60:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

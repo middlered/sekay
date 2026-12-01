@@ -18,15 +18,15 @@ class NGWordChecker
         MasterDataManager.GetNGWordsArray(/* … */);
         if (x0 == 0) goto B9;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B26;
 
-    B6:
-        if (x19 == 0) goto B21;
+    B24:
+        if (x0 == 0) goto B21;
         System.String.Replace(/* … */);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B6;
+        // cmp x19, x8
+        if (ArmCondition.LT) goto B24;
 
-    B8:
+    B26:
         return Result();
 
     B9:
@@ -43,10 +43,10 @@ class NGWordChecker
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B16:
+    B27:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -98,12 +98,11 @@ class NGWordChecker
         if (x8 == 0) goto B9;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B8:
+    B23:
         System.Threading.Tasks.Parallel.ForEach<__Il2CppFullySharedGenericType>(/* … */);
-        // cmp w8, #0
         return Result();
 
     B9:
@@ -118,10 +117,10 @@ class NGWordChecker
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B16:
+    B24:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -143,25 +142,33 @@ class NGWordChecker
 
     public static void ShowNGWordSubWindow(Action onClickOk)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B9:
+        if (w8 == 0) goto B11;
         WordingManager.Get(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w8 == 0) goto B12;
 
     B6:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
+
+    B7:
         TailCall(Sekai.ScreenManager.ShowSubWindowDialog<object>);
+
+    B11:
+        UnresolvedCall();
+        WordingManager.Get(/* … */);
+        if (w8 != 0) goto B6;
+
+    B12:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B7;
 
     B8:
         UnresolvedCall();

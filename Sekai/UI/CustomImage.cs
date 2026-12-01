@@ -79,15 +79,15 @@ class CustomImage
 
     public void set_Alpha(float value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         CallIndirect(x9);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         ColorUtility.SetColor(/* … */);
         TailJumpIndirect(x2);
     }

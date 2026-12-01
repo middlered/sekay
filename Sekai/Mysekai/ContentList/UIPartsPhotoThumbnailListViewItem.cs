@@ -24,10 +24,10 @@ class UIPartsPhotoThumbnailListViewItem
 
     private void OnDisable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsPhotoThumbnail.ReleasePhotoTextureIfNeeded);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -64,12 +64,12 @@ class UIPartsPhotoThumbnailListViewItem
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -127,25 +127,25 @@ class UIPartsPhotoThumbnailListViewItem
 
     public void SetClickSe(string seName)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsPhotoThumbnail.SetSeName);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetSelected(bool isSelected)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(UIPartsPhotoThumbnail.ViewData viewData, Action<UIPartsPhotoThumbnail.ViewData> onClick, Action<AssetManager.BundleElement> onSuccess, Action<AssetManager.BundleElement> onError)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();

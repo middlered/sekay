@@ -6,10 +6,10 @@ class VirtualLiveCurrencyTypeExtensions
     public static ResourceType ToResourceType(VirtualLiveCurrencyType self)
     {
         // cmp w0, #3
-        if (ArmCondition.HS) goto B2;
+        if (ArmCondition.HS) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

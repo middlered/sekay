@@ -5,16 +5,23 @@ class LivePlayerController
 {
     public LivePlayerController(SuperVirtualLiveBaseController controller)
     {
-        CallConstructor<SuperVirtualLive.PlayerControllerBase>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        CallConstructor<UnityEngine.AI.NavMeshPath>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
     }
 
     private ShoutEffect CreateShoutEffect(Object effectPrefab)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B20;
 
-    B2:
+    B19:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
@@ -26,9 +33,9 @@ class LivePlayerController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B19;
 
-    B5:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
@@ -37,20 +44,23 @@ class LivePlayerController
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B10:
+    B23:
         UIUtility.GetBelongedCanvas(/* … */);
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B13:
+    B24:
         UnityEngine.Object.Instantiate(/* … */);
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) == 0) goto B14;
+        return Result();
+
+    B14:
         if (x19 == 0) goto B18;
         // cmp x9, x8
         if (ArmCondition.NE) goto B18;
@@ -88,7 +98,7 @@ class LivePlayerController
     public void OnTimeEventAction(float power)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B83;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -104,10 +114,57 @@ class LivePlayerController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B83:
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B90;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B6;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B88;
+        UnresolvedCall();
+
+    B88:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B41;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        SuperVirtualLive.LivePlayerController.SetEmote(/* … */);
+        if (x8 == 0) goto B80;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x20 == 0) goto B80;
+        Core.VirtualLive.VirtualLiveLogManager.SetAvatarMotionUsage(/* … */);
+        goto B41;
+
+    B90:
         // cmp w8, #3
-        if (ArmCondition.HI) goto B41;
-        TailJumpIndirect(x10);
+        if (ArmCondition.EQ) goto B99;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B41;
+        if (x8 == 0) goto B41;
+        if (x0 == 0) goto B95;
+        DG.Tweening.TweenExtensions.IsPlaying(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B41;
+        if (x8 == 0) goto B80;
+
+    B95:
+        if ((w9 & (1UL << 0)) != 0) goto B47;
+        if (x9 == 0) goto B80;
+        if (x0 == 0) goto B80;
+        ScreenLayerVirtualLiveFrontView.PlayStamp(/* … */);
+        if (x8 == 0) goto B80;
+
+    B47:
+        SuperVirtualLive.LivePlayerController.SetEmote(/* … */);
+        if (w8 == 0) goto B51;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B52;
+
+    B49:
+        if (x8 != 0) goto B54;
+        goto B65;
+
+    B6:
         if (x0 == 0) goto B80;
         SuperVirtualLive.PlayerView.Jump(/* … */);
         if (w0 == 0) goto B41;
@@ -120,25 +177,15 @@ class LivePlayerController
         if (x8 == 0) goto B80;
         if (x0 == 0) goto B80;
         TailCall(Sekai.Core.VirtualLive.VirtualLiveLogManager.SetJumpCount);
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+
+    B99:
+        if ((w8 & (1UL << 0)) != 0) goto B100;
         UnresolvedCall();
 
-    B16:
+    B100:
         UnresolvedCall();
-        if (w8 == 0) goto B41;
-        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        SuperVirtualLive.LivePlayerController.SetEmote(/* … */);
-        if (x8 == 0) goto B80;
-        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x19 == 0) goto B80;
-        Core.VirtualLive.VirtualLiveLogManager.SetAvatarMotionUsage(/* … */);
-        goto B41;
-        if ((w8 & (1UL << 0)) != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
-        UnresolvedCall();
-        if (w8 == 0) goto B41;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B41;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
@@ -163,34 +210,9 @@ class LivePlayerController
     B36:
         if (x19 == 0) goto B80;
         Core.VirtualLive.VirtualLiveLogManager.SetPenlightColorChangeUsage(/* … */);
-        goto B41;
-        if (x8 == 0) goto B41;
-        if (x0 == 0) goto B43;
-        DG.Tweening.TweenExtensions.IsPlaying(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B42;
 
     B41:
         return;
-
-    B42:
-        if (x8 == 0) goto B80;
-
-    B43:
-        if (w9 != 0) goto B47;
-        if (x9 == 0) goto B80;
-        if (x0 == 0) goto B80;
-        ScreenLayerVirtualLiveFrontView.PlayStamp(/* … */);
-        if (x8 == 0) goto B80;
-
-    B47:
-        SuperVirtualLive.LivePlayerController.SetEmote(/* … */);
-        if (w8 == 0) goto B51;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B52;
-
-    B49:
-        if (x8 != 0) goto B54;
-        goto B65;
 
     B51:
         UnresolvedCall();
@@ -243,7 +265,8 @@ class LivePlayerController
         if (x0 == 0) goto B80;
         SoundManager.PlayVirtualLiveSEOneShot(/* … */);
         if (x8 == 0) goto B80;
-        if (w9 == 0) goto B76;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B76;
         if (x9 == 0) goto B80;
         if (x0 == 0) goto B80;
         Core.VirtualLive.VirtualLiveCameraManager.ShakeVertical(/* … */);
@@ -271,12 +294,12 @@ class LivePlayerController
 
     protected override StateBehaviour PadMoveState()
     {
-        // Generated implementations: 1, 1368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // Generated implementations: 1, 1304 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         SuperVirtualLive.PlayerControllerBase.PadMoveState(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -303,6 +326,9 @@ class LivePlayerController
     B4:
         goto B6;
 
+    B25:
+        UnresolvedCall();
+
     B5:
         if (x8 == 0) goto B23;
 
@@ -322,14 +348,15 @@ class LivePlayerController
     B11:
         if (x8 == 0) goto B23;
         // cmp x24, x9
-        if (ArmCondition.HS) goto B24;
+        if (ArmCondition.HS) goto B27;
         if (x0 == 0) goto B23;
         SuperVirtualLive.ShoutEffect.Destroy(/* … */);
         if (x8 == 0) goto B23;
         // cmp x24, x9
-        if (ArmCondition.HS) goto B24;
+        if (ArmCondition.LO) goto B25;
+
+    B27:
         UnresolvedCall();
-        goto B5;
 
     B17:
         TailCall(Unresolved);
@@ -353,9 +380,6 @@ class LivePlayerController
         return;
 
     B23:
-        UnresolvedCall();
-
-    B24:
         UnresolvedCall();
     }
 
@@ -487,21 +511,18 @@ class LivePlayerController
     B2:
         SuperVirtualLive.LivePlayerController.ReleaseShoutEffect(/* … */);
         UnresolvedCall();
-        if (x19 == 0) goto B26;
+        if (x19 == 0) goto B28;
         SuperVirtualLive.LivePlayerController.CreateShoutEffect(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B26;
-        if (x0 == 0) goto B26;
+        if (x8 == 0) goto B28;
+        if (x0 == 0) goto B28;
         _ = ScreenLayerVirtualLiveFrontView.TimeEventButtonTransforms;
-        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.LT) goto B27;
         goto B10;
-
-    B8:
-        UnityEngine.Transform.set_position(/* … */);
 
     B9:
         // cmp x9, x8
@@ -509,47 +530,49 @@ class LivePlayerController
 
     B10:
         SuperVirtualLive.LivePlayerController.CreateShoutEffect(/* … */);
-        if (x28 == 0) goto B26;
+        if (x28 == 0) goto B28;
         if (x0 == 0) goto B13;
         UnresolvedCall();
         if (x0 == 0) goto B29;
 
     B13:
         // cmp x27, x8
-        if (ArmCondition.HS) goto B28;
+        if (ArmCondition.HS) goto B35;
         UnresolvedCall();
-        if (x8 == 0) goto B26;
+        if (x8 == 0) goto B28;
         // cmp x27, x9
-        if (ArmCondition.HS) goto B28;
-        if (w8 == 0) goto B19;
+        if (ArmCondition.HS) goto B35;
+        if (w9 == 0) goto B32;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B9;
         goto B20;
 
-    B19:
+    B32:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B9;
 
     B20:
-        if (x8 == 0) goto B26;
+        if (x8 == 0) goto B28;
         // cmp x27, x9
-        if (ArmCondition.HS) goto B28;
-        if (x0 == 0) goto B26;
+        if (ArmCondition.HS) goto B35;
+        if (x0 == 0) goto B28;
         _ = UnityEngine.Component.transform;
         // cmp x27, x8
-        if (ArmCondition.HS) goto B28;
-        if (x0 == 0) goto B26;
+        if (ArmCondition.HS) goto B35;
+        if (x0 == 0) goto B28;
         _ = UnityEngine.Transform.position;
-        if (x23 != 0) goto B8;
-
-    B26:
-        UnresolvedCall();
+        if (x23 == 0) goto B28;
+        UnityEngine.Transform.set_position(/* … */);
+        goto B9;
 
     B27:
         return;
 
     B28:
+        UnresolvedCall();
+
+    B35:
         UnresolvedCall();
 
     B29:
@@ -608,32 +631,36 @@ class LivePlayerController
     B13:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B16;
+        if (x0 != 0) goto B44;
         goto B43;
 
     B15:
         CallIndirect(x8);
         if (x0 == 0) goto B43;
 
-    B16:
+    B44:
         _ = UnityEngine.Transform.rotation;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B18:
+    B45:
         UnityEngine.Quaternion.op_Multiply(/* … */);
-        if (w8 == 0) goto B39;
-        if (w8 == 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
+        if (w8 != 0) goto B20;
+        UnresolvedCall();
 
     B20:
         // fcmp s3, s1
-        if (ArmCondition.LE) goto B23;
+        if (ArmCondition.LE) goto B49;
         // fcmp s0, #0.0
         if (ArmCondition.GT) goto B26;
         goto B33;
 
-    B23:
-        if (w8 != 0) goto B25;
+    B49:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
     B25:
@@ -660,7 +687,7 @@ class LivePlayerController
 
     B33:
         if (x8 == 0) goto B43;
-        if (w8 == 0) goto B41;
+        if (w9 == 0) goto B52;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B42;
 
@@ -669,15 +696,7 @@ class LivePlayerController
         if (x0 == 0) goto B43;
         TailCall(Sekai.Avatar.AudienceAvatar.UpdateFirstPersonMode);
 
-    B39:
-        UnresolvedCall();
-        if (w8 != 0) goto B20;
-
-    B40:
-        UnresolvedCall();
-        goto B20;
-
-    B41:
+    B52:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B36;
@@ -709,7 +728,7 @@ class LivePlayerController
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -718,21 +737,21 @@ class LivePlayerController
         if (x0 == 0) goto B42;
         CallIndirect(x9);
         if (x0 == 0) goto B42;
-        if (x9 == 0) goto B15;
+        if (x9 == 0) goto B48;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B49;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B48:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B18;
         goto B42;
 
-    B17:
-        CallIndirect(x8);
+    B49:
+        CallIndirect(x9);
         if (x0 == 0) goto B42;
 
     B18:
@@ -753,12 +772,12 @@ class LivePlayerController
     B25:
         CallIndirect(x8);
         SuperVirtualLive.LivePlayerController.ItemThrowCalculator.GetSpawnPoint(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
 
-    B27:
+    B50:
         UnresolvedCall();
-        if (w23 == 0) goto B38;
+        if ((w21 & (1UL << 0)) == 0) goto B38;
         if (x0 == 0) goto B42;
         CallIndirect(x9);
         if (x0 == 0) goto B32;
@@ -776,15 +795,14 @@ class LivePlayerController
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x20 == 0) goto B42;
         Core.VirtualLive.AvatarManager.UseItem(/* … */);
-        goto B41;
+        goto B54;
 
     B38:
         if (x0 == 0) goto B42;
         if (x0 == 0) goto B42;
         ScreenLayerVirtualLiveFrontView.OnRejectedItem(/* … */);
 
-    B41:
-        // cmp w23, #0
+    B54:
         return Result();
 
     B42:
@@ -855,10 +873,10 @@ class LivePlayerController
 
     public Transform get_Transform()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Component.get_transform);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

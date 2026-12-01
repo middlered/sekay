@@ -10,7 +10,7 @@ class FriendInviteMissionSheet
 
     public void Setup(MasterFriendInvitationCampaign campaignMaster)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -30,7 +30,7 @@ class FriendInviteMissionSheet
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B6;
+        if (x22 == 0) goto B6;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -52,14 +52,21 @@ class FriendInviteMissionSheet
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
         if (x8 == 0) goto B23;
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
+        if (w9 == 0) goto B29;
+        TimeUtility.IsWithinTime(/* … */);
+        // cmp w0, #0
+        // ccmp x21, #0, #0, ne
+        if (ArmCondition.NE) goto B9;
+        goto B11;
 
-    B8:
+    B29:
+        UnresolvedCall();
         TimeUtility.IsWithinTime(/* … */);
         // cmp w0, #0
         // ccmp x21, #0, #0, ne
         if (ArmCondition.EQ) goto B11;
+
+    B9:
         if (x21 == 0) goto B17;
         _ = UserFriendInvitationCampaign.InvitationType;
         // cmp w0, #1

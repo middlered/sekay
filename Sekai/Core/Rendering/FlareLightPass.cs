@@ -60,7 +60,7 @@ class FlareLightPass
 
     B2:
         UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B17;
         goto B16;
 
     B4:
@@ -75,25 +75,25 @@ class FlareLightPass
         UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
         if (x0 == 0) goto B16;
 
-    B6:
+    B17:
         UnityEngine.Rendering.CommandBuffer.SetRenderTarget(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B8:
+    B18:
         UnityEngine.Rendering.RenderTargetIdentifier.op_Implicit(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B10:
+    B19:
         UnityEngine.Rendering.CommandBuffer.SetViewProjectionMatrices(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B12:
+    B20:
         UnityEngine.Rendering.CommandBuffer.DrawMesh(/* … */);
-        if (x19 == 0) goto B16;
+        if (x20 == 0) goto B16;
         _ = UnityEngine.Camera.worldToCameraMatrix;
         _ = UnityEngine.Camera.projectionMatrix;
         UnityEngine.Rendering.CommandBuffer.SetViewProjectionMatrices(/* … */);

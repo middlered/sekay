@@ -55,12 +55,12 @@ class UIPartsCardBonusCostume
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B54:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -128,32 +128,30 @@ class UIPartsCardBonusCostume
 
     B35:
         UnresolvedCall();
-        goto B48;
-        goto B48;
-        goto B48;
         goto B49;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-
-    B48:
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
 
     B49:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B52;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 == 0) goto B25;
         UnresolvedCall();
 
-    B52:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

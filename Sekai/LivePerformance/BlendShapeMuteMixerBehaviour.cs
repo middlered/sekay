@@ -107,7 +107,8 @@ class BlendShapeMuteMixerBehaviour
     B29:
         if (x10 == 0) goto B40;
         if (x11 == 0) goto B40;
-        if (w11 != 0) goto B38;
+        // cmp w11, #1
+        if (ArmCondition.EQ) goto B38;
         // fcmp d2, #0.0
         if (ArmCondition.LS) goto B28;
         // fcmp s2, #0.0

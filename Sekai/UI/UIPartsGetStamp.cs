@@ -23,7 +23,7 @@ class UIPartsGetStamp
 
     public UniTask Play()
     {
-        // Async MoveNext: 2048 bytes, 131 blocks, 55 conditional branches.
+        // Async MoveNext: 1968 bytes, 125 blocks, 49 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.UI.CustomImage.SetActive x1
@@ -32,11 +32,11 @@ class UIPartsGetStamp
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 3, 2148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2068 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

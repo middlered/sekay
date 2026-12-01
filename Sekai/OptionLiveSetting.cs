@@ -101,7 +101,7 @@ class OptionLiveSetting
     {
         UnresolvedCall();
         if (x8 == 0) goto B28;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
     B3:
@@ -113,7 +113,6 @@ class OptionLiveSetting
         OptionLiveSetting.SetupBrightness(/* … */);
         OptionLiveSetting.SetupLaneAlpha(/* … */);
         if (x0 == 0) goto B28;
-        // cmp w8, #0
         UI.CustomIndexToggleGroup.InitializeSelectIndex(/* … */);
         if (x0 == 0) goto B28;
         // cmp w8, #0
@@ -124,24 +123,33 @@ class OptionLiveSetting
         if (x0 == 0) goto B28;
         UI.CustomIndexToggleGroup.InitializeSelectIndex(/* … */);
         if (x0 == 0) goto B28;
-        // cmp w8, #0
         UI.CustomIndexToggleGroup.InitializeSelectIndex(/* … */);
         OptionLiveSetting.SetupVibration(/* … */);
         if (x0 == 0) goto B28;
-        // cmp w8, #0
         UI.CustomIndexToggleGroup.InitializeSelectIndex(/* … */);
         if (x0 == 0) goto B28;
-        // cmp w8, #0
         UI.CustomIndexToggleGroup.InitializeSelectIndex(/* … */);
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B35;
+        if (ArmCondition.HS) goto B37;
+        if (x0 == 0) goto B28;
+        goto B22;
+
+    B35:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B20;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B23;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B23;
         if (x0 == 0) goto B28;
         goto B22;
+
+    B37:
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B23;
         if (x0 == 0) goto B28;
         goto B22;
-        if (x0 == 0) goto B28;
-        goto B22;
+
+    B20:
         if (x0 == 0) goto B28;
 
     B22:
@@ -152,10 +160,8 @@ class OptionLiveSetting
         // cmp w8, #0
         UI.CustomIndexToggleGroup.InitializeSelectIndex(/* … */);
         if (x0 == 0) goto B28;
-        // cmp w8, #0
         UI.CustomIndexToggleGroup.InitializeSelectIndex(/* … */);
         if (x0 == 0) goto B28;
-        // cmp w8, #0
         UI.CustomIndexToggleGroup.InitializeSelectIndex(/* … */);
         OptionLiveSetting.SetupUse120FpsToggle(/* … */);
         if (x0 == 0) goto B28;
@@ -167,31 +173,31 @@ class OptionLiveSetting
 
     private void SetupBrightness(float value)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
-    B2:
+    B1:
         if (w8 == 0) goto B7;
 
     B3:
         if (x0 == 0) goto B8;
 
-    B4:
+    B11:
         // fcmp s0, s2
         TailCall(Sekai.UIPartsNumericSelector.Setup);
 
-    B5:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
 
-    B6:
+    B13:
         UnresolvedCall();
         if (w8 != 0) goto B3;
 
     B7:
         UnresolvedCall();
-        if (x0 != 0) goto B4;
+        if (x0 != 0) goto B11;
 
     B8:
         UnresolvedCall();
@@ -199,20 +205,32 @@ class OptionLiveSetting
 
     private void SetupCustomIndexToggleGroup(CustomIndexToggleGroup toggleGroup, LiveSettingData.LiveModeType value)
     {
+        // cmp w2, #2
+        if (ArmCondition.GT) goto B14;
+        if (ArmCondition.HS) goto B18;
+        if (x1 == 0) goto B11;
+        TailCall(Sekai.UI.CustomIndexToggleGroup.InitializeSelectIndex);
+
+    B14:
+        // cmp w2, #3
+        if (ArmCondition.EQ) goto B7;
         // cmp w2, #4
-        if (ArmCondition.HI) goto B4;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B4;
+        if (x1 == 0) goto B11;
+        TailCall(Sekai.UI.CustomIndexToggleGroup.InitializeSelectIndex);
+
+    B18:
+        // cmp w2, #2
+        if (ArmCondition.NE) goto B4;
+        if (x1 == 0) goto B11;
+        TailCall(Sekai.UI.CustomIndexToggleGroup.InitializeSelectIndex);
+
+    B7:
         if (x1 == 0) goto B11;
         TailCall(Sekai.UI.CustomIndexToggleGroup.InitializeSelectIndex);
 
     B4:
         return;
-        if (x1 == 0) goto B11;
-        TailCall(Sekai.UI.CustomIndexToggleGroup.InitializeSelectIndex);
-        if (x1 == 0) goto B11;
-        TailCall(Sekai.UI.CustomIndexToggleGroup.InitializeSelectIndex);
-        if (x1 == 0) goto B11;
-        TailCall(Sekai.UI.CustomIndexToggleGroup.InitializeSelectIndex);
 
     B11:
         UnresolvedCall();
@@ -239,31 +257,31 @@ class OptionLiveSetting
 
     private void SetupLaneAlpha(float value)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
-    B2:
+    B1:
         if (w8 == 0) goto B7;
 
     B3:
         if (x0 == 0) goto B8;
 
-    B4:
+    B11:
         // fcmp s0, s2
         TailCall(Sekai.UIPartsNumericSelector.Setup);
 
-    B5:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
 
-    B6:
+    B13:
         UnresolvedCall();
         if (w8 != 0) goto B3;
 
     B7:
         UnresolvedCall();
-        if (x0 != 0) goto B4;
+        if (x0 != 0) goto B11;
 
     B8:
         UnresolvedCall();
@@ -345,7 +363,7 @@ class OptionLiveSetting
 
     private void SetupUse120FpsToggle()
     {
-        // Generated implementations: 2, 212 bytes total.
+        // Generated implementations: 2, 208 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -381,7 +399,6 @@ class OptionLiveSetting
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        // cmp w8, #0
         TailCall(Sekai.UI.CustomIndexToggleGroup.InitializeSelectIndex);
 
     B5:
@@ -472,16 +489,16 @@ class OptionLiveSetting
         _ = UI.CustomIndexToggleGroup.SelectedIndex;
         if (w0 == 0) goto B32;
         // cmp w0, #2
-        if (ArmCondition.EQ) goto B33;
+        if (ArmCondition.EQ) goto B42;
         // cmp w0, #1
         if (ArmCondition.NE) goto B34;
         goto B35;
 
-    B32:
-        // cmp w21, #1
+    B42:
         goto B35;
 
-    B33:
+    B32:
+        // cmp w21, #1
         goto B35;
 
     B34:

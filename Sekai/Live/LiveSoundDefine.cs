@@ -5,7 +5,7 @@ class LiveSoundDefine
 {
     static LiveSoundDefine()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,7 +34,7 @@ class LiveSoundDefine
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -10,10 +10,10 @@ class MysekaiBGMSelectListCellBase<__Il2CppFullySharedGenericType>
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -191,63 +191,67 @@ class MysekaiBGMSelectListCellBase<__Il2CppFullySharedGenericType>
 
     private void SetupJacket()
     {
-        if ((w9 & (1UL << 0)) != 0) goto B2;
+        if ((w10 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
-        goto B3;
+        goto B33;
 
     B2:
 
-    B3:
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+    B33:
+        if ((w10 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
-        goto B6;
+        goto B34;
 
     B5:
 
-    B6:
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+    B34:
+        if ((w10 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
-        goto B9;
+        goto B35;
 
     B8:
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B35:
+        if ((w10 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
-        goto B12;
+        goto B36;
 
     B11:
 
-    B12:
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+    B36:
+        if ((w10 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
+        goto B14;
+
+    B38:
 
     B14:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B31;
-        if (w9 == 0) goto B27;
+        if (x8 == 0) goto B30;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B27;
         if ((w9 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
     B18:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B31;
+        if (x8 == 0) goto B30;
         if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B31;
+        if (x8 == 0) goto B30;
         if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
     B24:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B31;
+        if (x8 == 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -255,21 +259,20 @@ class MysekaiBGMSelectListCellBase<__Il2CppFullySharedGenericType>
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B30;
-
-    B26:
-        return;
+        goto B42;
 
     B27:
         UnresolvedCall();
-        if (x0 == 0) goto B31;
+        if (x0 == 0) goto B30;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B31;
+        if (x0 == 0) goto B30;
         UnityEngine.Behaviour.set_enabled(/* … */);
+
+    B42:
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.NE) goto B31;
+        return;
 
     B30:
         UnresolvedCall();

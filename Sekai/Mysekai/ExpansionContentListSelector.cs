@@ -20,13 +20,13 @@ class ExpansionContentListSelector
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B4:
+    B29:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
@@ -36,9 +36,9 @@ class ExpansionContentListSelector
         if (x0 == 0) goto B28;
         // cmp w20, #1
         if (ArmCondition.EQ) goto B14;
-        goto B25;
+        goto B31;
 
-    B11:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -48,7 +48,7 @@ class ExpansionContentListSelector
         UnresolvedCall();
         UnresolvedCall();
         // cmp w20, #1
-        if (ArmCondition.NE) goto B25;
+        if (ArmCondition.NE) goto B31;
 
     B14:
         _ = Mysekai.ContentList.ContentListSelector.SelectList;
@@ -82,11 +82,11 @@ class ExpansionContentListSelector
         if (x0 == 0) goto B27;
         // cmp w8, #2
 
-    B25:
+    B31:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.ChangeSiteEditStateEventData>(/* … */);
-        if (x19 == 0) goto B28;
+        if (x21 == 0) goto B28;
         Mysekai.EventDispatcher.Publish(/* … */);
         return;
 
@@ -99,12 +99,12 @@ class ExpansionContentListSelector
 
     private static Vector2 GetLocalPosition(Vector3 position, Transform transform)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B7;
+    B10:
+        if (x0 == 0) goto B7;
         _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B7;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -304,19 +304,19 @@ class ExpansionContentListSelector
 
     private void OnPointerDownHandle(BaseEventData baseEventData)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnPointerUpHandle(BaseEventData baseEventData)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -372,7 +372,7 @@ class ExpansionContentListSelector
     {
         _ = Mysekai.ContentList.ContentListSelector.SelectList;
         Mysekai.ContentList.ContentListSelector.CalcColumnCount(/* … */);
-        if (x19 == 0) goto B2;
+        if (x20 == 0) goto B2;
         TailJumpIndirect(x3);
 
     B2:
@@ -450,7 +450,7 @@ class ExpansionContentListSelector
         if (x20 == 0) goto B35;
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (w8 == 0) goto B30;
+        if (w9 == 0) goto B38;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B31;
         goto B34;
@@ -495,7 +495,7 @@ class ExpansionContentListSelector
         if (x0 == 0) goto B35;
         TailCall(UnityEngine.RectTransform.set_anchoredPosition);
 
-    B30:
+    B38:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B34;
@@ -530,7 +530,8 @@ class ExpansionContentListSelector
 
     B2:
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         DG.Tweening.TweenExtensions.IsComplete(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         Extensions.DoTweenExtention.SafeKill(/* … */);
@@ -555,7 +556,7 @@ class ExpansionContentListSelector
 
     public override void Setup(ContentListType[] tabGroupTypes, Action<ContentListBase, object, int> onSelectContentCell, bool isCalcColumnCount = true, Action onSelectNull, Action onSelectGenreTab)
     {
-        // Generated implementations: 4, 716 bytes total.
+        // Generated implementations: 4, 744 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -587,26 +588,26 @@ class ExpansionContentListSelector
     B7:
         Mysekai.ContentList.ContentListSelector.Initialize(/* … */);
         if (x8 == 0) goto B37;
-        goto B12;
+        goto B40;
 
     B9:
 
-    B10:
+    B39:
         UnresolvedCall();
 
     B11:
         if (x8 == 0) goto B37;
 
-    B12:
-        // cmp w27, w9
+    B40:
+        // cmp w24, w9
         if (ArmCondition.GE) goto B35;
-        if (x26 != 0) goto B15;
+        if (x22 != 0) goto B42;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B15:
-        if (x25 == 0) goto B37;
+    B42:
+        if (x21 == 0) goto B37;
         UnresolvedCall();
         // cmp w9, w11
         if (ArmCondition.LO) goto B18;
@@ -624,28 +625,20 @@ class ExpansionContentListSelector
         if (x0 == 0) goto B37;
         _ = UnityEngine.Transform.parent;
         if (x8 == 0) goto B37;
-        // cmp w27, w8
+        // cmp w24, w8
         Mysekai.ContentList.SiteEnvironmentContentList.ChangeTabParent(/* … */);
-        if (x26 != 0) goto B25;
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B25:
-        goto B10;
+        if (x22 == 0) goto B49;
+        goto B39;
 
     B26:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B37;
         _ = UnityEngine.Transform.parent;
         if (x8 == 0) goto B37;
-        // cmp w27, w8
+        // cmp w24, w8
         Mysekai.ContentList.SiteEditContentList.ChangeTabParent(/* … */);
-        if (x26 != 0) goto B9;
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        goto B9;
+        if (x22 != 0) goto B9;
+        goto B50;
 
     B30:
         UnresolvedCall();
@@ -655,15 +648,21 @@ class ExpansionContentListSelector
         if (x0 == 0) goto B37;
         _ = UnityEngine.Transform.parent;
         if (x8 == 0) goto B37;
-        // cmp w27, w8
+        // cmp w24, w8
         Mysekai.ContentList.FixtureContentList.ChangeTabParent(/* … */);
-        if (x26 != 0) goto B34;
+        if (x22 == 0) goto B48;
+        goto B39;
+
+    B48:
+        goto B50;
+
+    B49:
+
+    B50:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B34:
-        goto B10;
+        goto B39;
 
     B35:
         _ = Mysekai.ContentList.ContentListSelector.SelectList;
@@ -790,13 +789,13 @@ class ExpansionContentListSelector
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B4:
+    B14:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
@@ -806,7 +805,7 @@ class ExpansionContentListSelector
         if (x0 == 0) goto B13;
         return Result();
 
-    B10:
+    B15:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:

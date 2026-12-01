@@ -16,10 +16,10 @@ class StreamingLiveItemView
     private void LookAtPlayer()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B40;
 
-    B2:
-        if (w8 == 0) goto B9;
+    B39:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         if (w8 == 0) goto B10;
@@ -35,11 +35,11 @@ class StreamingLiveItemView
     B7:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B39;
 
-    B8:
+    B40:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -55,8 +55,8 @@ class StreamingLiveItemView
         if ((w0 & (1UL << 0)) != 0) goto B22;
 
     B12:
-        if (w8 == 0) goto B17;
-        if (w8 == 0) goto B18;
+        if (w8 == 0) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B14:
         if (w8 == 0) goto B19;
@@ -65,9 +65,9 @@ class StreamingLiveItemView
         if (x8 != 0) goto B20;
         goto B38;
 
-    B17:
+    B42:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
 
     B18:
         UnresolvedCall();
@@ -91,8 +91,8 @@ class StreamingLiveItemView
         if ((w0 & (1UL << 0)) != 0) goto B22;
 
     B24:
-        if (w8 == 0) goto B29;
-        if (w8 == 0) goto B30;
+        if (w8 == 0) goto B44;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
 
     B26:
         if (w8 == 0) goto B31;
@@ -101,9 +101,9 @@ class StreamingLiveItemView
         if (x8 != 0) goto B32;
         goto B38;
 
-    B29:
+    B44:
         UnresolvedCall();
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
 
     B30:
         UnresolvedCall();

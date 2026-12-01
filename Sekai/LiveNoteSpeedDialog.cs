@@ -23,7 +23,8 @@ class LiveNoteSpeedDialog
     protected override void OnClickOK()
     {
         if (x8 == 0) goto B9;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B9;
         ApplicationLocalSettings.SaveToStorage(/* … */);

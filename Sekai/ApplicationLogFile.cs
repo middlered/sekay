@@ -11,7 +11,7 @@ class ApplicationLogFile
 
     public IEnumerable<byte[]> ReadAsc()
     {
-        // Generated implementations: 10, 2232 bytes total.
+        // Generated implementations: 10, 2228 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -25,7 +25,7 @@ class ApplicationLogFile
 
     public IEnumerable<byte[]> ReadDesc()
     {
-        // Generated implementations: 10, 2472 bytes total.
+        // Generated implementations: 10, 2468 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -39,15 +39,15 @@ class ApplicationLogFile
 
     public void Write(byte[] data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B48:
         UnresolvedCall();
         CallConstructor<System.IO.FileStream>(/* … */);
-        if (x20 == 0) goto B26;
+        if (x21 == 0) goto B26;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.IO.BinaryWriter>(/* … */);

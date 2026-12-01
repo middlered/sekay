@@ -81,10 +81,10 @@ class SupportDialog
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Generated implementations: 2, 756 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -100,23 +100,23 @@ class SupportDialog
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         _ = EnvironmentConfig.SekaiWebDomain;
         System.String.Concat(/* … */);
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B9;
         TailCall(UnityEngine.Application.OpenURL);
 
-    B6:
+    B9:
         UnresolvedCall();
         TailCall(UnityEngine.Application.OpenURL);
     }
 
     public void Setup(bool isFromTitle, Action onFinishLauncherMailer)
     {
-        // Generated implementations: 5, 200 bytes total.
+        // Generated implementations: 5, 180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

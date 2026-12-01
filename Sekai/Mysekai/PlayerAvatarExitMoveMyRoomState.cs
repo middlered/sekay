@@ -17,18 +17,18 @@ class PlayerAvatarExitMoveMyRoomState
 
     private UniTask DisableAvatar()
     {
-        // Async MoveNext: 1200 bytes, 82 blocks, 34 conditional branches.
+        // Async MoveNext: 1196 bytes, 82 blocks, 34 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Sekai.Avatar.AvatarBase.SetVisible x1
         // Async call: Sekai.Mysekai.GameStateManager.get_CurrentType x1
         // Async call: Sekai.Mysekai.PlayerAvatarExitMoveMyRoomState.PlayDoorSe x1
-        // Async call: Sekai.Mysekai.PlayerAvatarView.SetVisible x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1208 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -49,24 +49,24 @@ class PlayerAvatarExitMoveMyRoomState
     {
         if (x0 == 0) goto B9;
         Mysekai.PlayerStateActionData.SetInterceptFlag(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B3:
-        if (x22 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+    B11:
+        if (x20 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B6:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B8:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -93,21 +93,21 @@ class PlayerAvatarExitMoveMyRoomState
         if (x0 == 0) goto B21;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B22;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B41;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B41:
         UnresolvedCall();
-        goto B10;
+        goto B42;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B42:
+        CallIndirect(x9);
         if (x0 == 0) goto B23;
         _ = Mysekai.MysekaiSiteModel.SiteCategory;
         // cmp w0, #1
@@ -193,8 +193,9 @@ class PlayerAvatarExitMoveMyRoomState
         // fcmp s8, s0
         if (ArmCondition.MI) goto B7;
         if (x8 == 0) goto B8;
+        if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
-        Mysekai.PlayerAvatarView.SetVisible(/* … */);
+        Avatar.AvatarBase.SetVisible(/* … */);
         if (x0 == 0) goto B8;
         Mysekai.PlayerStateActionData.SetInterceptFlag(/* … */);
 

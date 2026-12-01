@@ -17,26 +17,26 @@ class MobAvatarMotionMixerBehaviour
         if (x22 == 0) goto B6;
         _ = UnityEngine.Timeline.TimelineClip.end;
         if (x20 == 0) goto B34;
-        if (x9 != 0) goto B8;
+        if (x10 != 0) goto B37;
         goto B34;
 
     B6:
         if (x20 == 0) goto B34;
-        if (x9 == 0) goto B34;
+        if (x10 == 0) goto B34;
 
-    B8:
-        // cmp w12, w10
+    B37:
+        // cmp w12, w9
         if (ArmCondition.LO) goto B34;
-        // cmp x12, x8
+        // cmp x11, x8
         if (ArmCondition.NE) goto B34;
-        if (x9 == 0) goto B34;
-        // cmp x9, x20
+        if (x10 == 0) goto B34;
+        // cmp x10, x20
         if (ArmCondition.EQ) goto B31;
-        if (x9 == 0) goto B19;
-        if (x12 == 0) goto B34;
-        // cmp w14, w10
+        if (x10 == 0) goto B19;
+        if (x11 == 0) goto B34;
+        // cmp w13, w9
         if (ArmCondition.LO) goto B34;
-        // cmp x10, x8
+        // cmp x9, x8
         if (ArmCondition.NE) goto B34;
         if (x8 == 0) goto B34;
         if (x0 == 0) goto B19;
@@ -44,7 +44,7 @@ class MobAvatarMotionMixerBehaviour
 
     B19:
         if (x22 == 0) goto B28;
-        // cmp x9, x22
+        // cmp x10, x22
         if (ArmCondition.EQ) goto B28;
         if (x8 == 0) goto B34;
         // cmp w12, w11
@@ -77,11 +77,11 @@ class MobAvatarMotionMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         if (x0 == 0) goto B8;
         _ = UnityEngine.Playables.PlayableDirector.time;

@@ -102,11 +102,11 @@ class GachaBonusItemReceivableInnerGauge
 
     public void SetAnchorPosition(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         TailCall(UnityEngine.RectTransform.set_anchoredPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -134,39 +134,39 @@ class GachaBonusItemReceivableInnerGauge
 
     public void Setup(float value, float valueMin, float valueMax, MasterGachaBonusItemReceivableRewardGroup[] targetRewardGroups, bool enable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // fcmp s9, s10
-        if (ArmCondition.LE) goto B6;
+    B10:
+        // fcmp s8, s9
+        if (ArmCondition.LE) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B5;
         UnresolvedCall();
 
     B5:
         UnityEngine.Debug.LogError(/* … */);
         return;
 
-    B6:
+    B13:
         GachaBonusItemReceivableInnerGauge.UpdateGauge(/* … */);
         GachaBonusItemReceivableInnerGauge.SetupBorders(/* … */);
         GachaBonusItemReceivableInnerGauge.SetEnable(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B4;
         // cmp w20, #0
         TailCall(UnityEngine.RectTransform.set_anchoredPosition);
 
-    B8:
+    B4:
         UnresolvedCall();
     }
 
     private void SetupBorders(MasterGachaBonusItemReceivableRewardGroup[] targetRewardGroups)
     {
-        // Generated implementations: 1, 48 bytes total.
+        // Generated implementations: 1, 44 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -195,12 +195,12 @@ class GachaBonusItemReceivableInnerGauge
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:

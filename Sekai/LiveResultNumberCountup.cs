@@ -158,10 +158,10 @@ class LiveResultNumberCountup
 
     public void Setup(string seName = "SE_COUNTUP")
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
         if (x0 == 0) goto B16;
         FillNumber.Setup(/* … */);
@@ -212,28 +212,28 @@ class LiveResultNumberCountup
 
     public float get_NumberTweenDelay()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public float get_NumberTweenDuration()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public float get_PlayDuration()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

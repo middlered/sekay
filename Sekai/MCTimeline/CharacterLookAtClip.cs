@@ -5,15 +5,15 @@ class CharacterLookAtClip
 {
     public CharacterLookAtClip()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(UnityEngine.Playables.PlayableAsset..ctor);
+        TailCall(Sekai.MCTimeline.MCTimelineBaseClip..ctor);
     }
 
     public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)
@@ -37,36 +37,36 @@ class CharacterLookAtClip
         if (ArmCondition.HI) goto B6;
 
     B6:
-        if (x20 == 0) goto B15;
+        if (x20 == 0) goto B13;
         UnresolvedCall();
         MCTimeline.CharacterLookAtClip.GetLookAtPosition(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B11;
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        goto B12;
+        goto B16;
 
     B11:
 
-    B12:
+    B16:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B14:
+    B18:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
 
-    B15:
+    B13:
         UnresolvedCall();
     }
 
     private Vector3 GetLookAtPosition()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
         System.String.IsNullOrEmpty(/* … */);
@@ -75,10 +75,10 @@ class CharacterLookAtClip
     B3:
         return Result();
 
-    B4:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         UnresolvedCall();

@@ -24,11 +24,11 @@ class JudgmentView
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B9:
-        if (x19 == 0) goto B12;
+    B15:
+        if (x0 == 0) goto B12;
         UnityEngine.Transform.set_localScale(/* … */);
 
     B11:
@@ -72,26 +72,26 @@ class JudgmentView
     private void Update()
     {
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B6;
+        if (ArmCondition.LE) goto B16;
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B4:
-        if (x19 == 0) goto B11;
+    B14:
+        if (x0 == 0) goto B11;
         TailCall(UnityEngine.Transform.set_localScale);
 
-    B6:
+    B16:
         // fcmp s0, s8
         // fcmp s0, #0.0
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B9:
-        if (x20 == 0) goto B11;
+    B19:
+        if (x0 == 0) goto B11;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.Time.deltaTime;
         return;

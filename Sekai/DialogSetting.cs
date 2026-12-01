@@ -29,39 +29,39 @@ class DialogSetting
 
     public void SetButton(int count)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsDialogButtonGroup.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetButtonSize(UIPartsCommonButton.SizeEnum size)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsDialogButtonGroup.SetButtonSize);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetSize()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #0
         TailCall(Sekai.DialogSizeFitter.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetSize(DialogSize size)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #0
         TailCall(Sekai.DialogSizeFitter.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -86,10 +86,10 @@ class DialogSetting
 
     public CustomIndexToggleGroup get_ToggleGroup()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

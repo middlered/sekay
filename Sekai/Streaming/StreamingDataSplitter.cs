@@ -122,8 +122,8 @@ class StreamingDataSplitter
         // cmp w8, w9
         if (x1 == 0) goto B20;
         Streaming.StreamingDataSplitter.Write(/* … */);
-        if (w8 == 0) goto B18;
-        // cmp w21, w8
+        if (w9 == 0) goto B28;
+        // cmp w0, w8
         if (ArmCondition.NE) goto B19;
 
     B11:
@@ -131,18 +131,18 @@ class StreamingDataSplitter
         CP.TExpandableBuffer<__Il2CppFullySharedGenericType>.CopyFrom(/* … */);
         if (x8 == 0) goto B20;
         if (x8 == 0) goto B20;
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B21:
+    B27:
         Streaming.StreamingCommon.SetSplit(/* … */);
         if (x8 == 0) goto B20;
         Streaming.StreamingCommon.SetEncodedLength(/* … */);
         return Result();
 
-    B18:
+    B28:
         UnresolvedCall();
-        // cmp w21, w8
+        // cmp w0, w8
         if (ArmCondition.EQ) goto B11;
 
     B19:
@@ -177,7 +177,7 @@ class StreamingDataSplitter
         if (w8 == 0) goto B18;
 
     B9:
-        if (x21 != 0) goto B19;
+        if (x21 != 0) goto B32;
         goto B31;
 
     B11:
@@ -206,15 +206,15 @@ class StreamingDataSplitter
         UnresolvedCall();
         if (x21 == 0) goto B31;
 
-    B19:
-        if (w8 == 0) goto B23;
+    B32:
+        if ((w8 & (1UL << 0)) == 0) goto B34;
         if (w8 == 0) goto B24;
 
     B21:
         if (x21 != 0) goto B25;
         goto B31;
 
-    B23:
+    B34:
         UnresolvedCall();
         if (w8 != 0) goto B21;
 
@@ -260,16 +260,16 @@ class StreamingDataSplitter
         if (x21 == 0) goto B17;
         System.Text.StringBuilder.AppendFormat(/* … */);
         UnresolvedCall();
-        if (x21 == 0) goto B17;
+        if (x22 == 0) goto B17;
         System.Text.StringBuilder.AppendFormat(/* … */);
         UnresolvedCall();
-        if (x21 == 0) goto B17;
+        if (x22 == 0) goto B17;
         System.Text.StringBuilder.AppendFormat(/* … */);
         UnresolvedCall();
-        if (x21 == 0) goto B17;
+        if (x22 == 0) goto B17;
         System.Text.StringBuilder.AppendFormat(/* … */);
         UnresolvedCall();
-        if (x21 == 0) goto B17;
+        if (x22 == 0) goto B17;
         System.Text.StringBuilder.AppendFormat(/* … */);
         if (x0 == 0) goto B17;
         CallIndirect(x9);
@@ -298,11 +298,8 @@ class StreamingDataSplitter
         // cmn w9, #1
         if (ArmCondition.EQ) goto B8;
 
-    B3:
-        if (w8 != 0) goto B5;
-
-    B4:
-        UnresolvedCall();
+    B13:
+        if (w8 == 0) goto B14;
 
     B5:
         return Result();
@@ -314,17 +311,20 @@ class StreamingDataSplitter
     B7:
         UnresolvedCall();
         // cmn w9, #1
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B13;
 
     B8:
         if (w9 == 0) goto B11;
         if (w8 != 0) goto B5;
-        goto B4;
+
+    B14:
+        UnresolvedCall();
+        goto B5;
 
     B11:
         UnresolvedCall();
         if (w8 != 0) goto B5;
-        goto B4;
+        goto B14;
     }
 
     public ExpandableByteBuffer get_SplitBuffer()

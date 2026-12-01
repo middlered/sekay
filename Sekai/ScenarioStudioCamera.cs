@@ -27,10 +27,6 @@ class ScenarioStudioCamera
         if ((w8 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B5:
-        if ((w8 & (1UL << 0)) == 0) goto B8;
-        goto B9;
-
     B7:
         if ((w8 & (1UL << 0)) != 0) goto B9;
 
@@ -41,6 +37,10 @@ class ScenarioStudioCamera
 
     B10:
         return;
+
+    B5:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        goto B9;
     }
 
     private void Awake()
@@ -68,7 +68,7 @@ class ScenarioStudioCamera
 
     public void BlurFadeIn(float duration, Action onFinished)
     {
-        // Generated implementations: 3, 244 bytes total.
+        // Generated implementations: 3, 228 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -114,7 +114,7 @@ class ScenarioStudioCamera
 
     public void BlurFadeOut(float duration, Action onFinished)
     {
-        // Generated implementations: 3, 244 bytes total.
+        // Generated implementations: 3, 236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -160,7 +160,7 @@ class ScenarioStudioCamera
 
     public void BlurIn(float duration, Action onFinished)
     {
-        // Generated implementations: 3, 224 bytes total.
+        // Generated implementations: 3, 220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -206,7 +206,7 @@ class ScenarioStudioCamera
 
     public void BlurOut(float duration, Action onFinished)
     {
-        // Generated implementations: 3, 332 bytes total.
+        // Generated implementations: 3, 324 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

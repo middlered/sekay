@@ -31,35 +31,40 @@ class MusicVideoModel
 
     public static void CreateInstance(int cutInCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<Live.Model.MusicVideoModel>(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         TailCall(Unresolved);
     }
 
     private static void Destroyed(MusicVideoModel instance)
     {
-        if (w8 != 0) goto B2;
-        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
+        // cmp x8, x19
+        if (ArmCondition.EQ) goto B13;
 
-    B2:
-        // cmp x9, x20
-        if (ArmCondition.EQ) goto B4;
+    B11:
         return;
 
-    B4:
-        if (x20 == 0) goto B8;
-        if (w9 != 0) goto B7;
+    B12:
+        UnresolvedCall();
+        // cmp x8, x19
+        if (ArmCondition.NE) goto B11;
+
+    B13:
+        if (x19 == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B7:
+    B16:
         TailCall(Unresolved);
 
     B8:
@@ -68,44 +73,27 @@ class MusicVideoModel
 
     public void OnDestroy()
     {
-        if (w8 != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        // cmp x9, x20
-        if (ArmCondition.EQ) goto B4;
-        return;
-
-    B4:
-        if (x20 == 0) goto B8;
-        if (w9 != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        TailCall(Unresolved);
-
-    B8:
-        UnresolvedCall();
+        TailCall(Sekai.Live.Model.MusicVideoModel.Destroyed);
     }
 
     private void OnFinalize()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         TailCall(Unresolved);
     }
 
     public void RegisterCutInCameraModel(MusicVideoCameraModel cameraModel, int cutInIndex)
     {
-        if (x21 == 0) goto B5;
-        if (x1 == 0) goto B3;
+        if (x20 == 0) goto B5;
+        if (x1 == 0) goto B11;
         UnresolvedCall();
         if (x0 == 0) goto B7;
 
-    B3:
-        // cmp w8, w20
+    B11:
+        // cmp w8, w19
         if (ArmCondition.LS) goto B6;
         TailCall(Unresolved);
 
@@ -122,13 +110,13 @@ class MusicVideoModel
 
     public void RegisterCutInCharacterModel(MusicVideoCharacterModel characterModel, int cutInIndex)
     {
-        if (x21 == 0) goto B5;
-        if (x1 == 0) goto B3;
+        if (x20 == 0) goto B5;
+        if (x1 == 0) goto B11;
         UnresolvedCall();
         if (x0 == 0) goto B7;
 
-    B3:
-        // cmp w8, w20
+    B11:
+        // cmp w8, w19
         if (ArmCondition.LS) goto B6;
         TailCall(Unresolved);
 
@@ -145,13 +133,13 @@ class MusicVideoModel
 
     public void RegisterCutInLightModel(MusicVideoLightModel lightModel, int cutInIndex)
     {
-        if (x21 == 0) goto B5;
-        if (x1 == 0) goto B3;
+        if (x20 == 0) goto B5;
+        if (x1 == 0) goto B11;
         UnresolvedCall();
         if (x0 == 0) goto B7;
 
-    B3:
-        // cmp w8, w20
+    B11:
+        // cmp w8, w19
         if (ArmCondition.LS) goto B6;
         TailCall(Unresolved);
 
@@ -168,13 +156,13 @@ class MusicVideoModel
 
     public void RegisterCutInPenlightModel(MusicVideoPenlightModel penglihtModel, int cutInIndex)
     {
-        if (x21 == 0) goto B5;
-        if (x1 == 0) goto B3;
+        if (x20 == 0) goto B5;
+        if (x1 == 0) goto B11;
         UnresolvedCall();
         if (x0 == 0) goto B7;
 
-    B3:
-        // cmp w8, w20
+    B11:
+        // cmp w8, w19
         if (ArmCondition.LS) goto B6;
         TailCall(Unresolved);
 
@@ -191,13 +179,13 @@ class MusicVideoModel
 
     public void RegisterCutInStageModel(MusicVideoStageModel stageModel, int cutInIndex)
     {
-        if (x21 == 0) goto B5;
-        if (x1 == 0) goto B3;
+        if (x20 == 0) goto B5;
+        if (x1 == 0) goto B11;
         UnresolvedCall();
         if (x0 == 0) goto B7;
 
-    B3:
-        // cmp w8, w20
+    B11:
+        // cmp w8, w19
         if (ArmCondition.LS) goto B6;
         TailCall(Unresolved);
 
@@ -214,13 +202,13 @@ class MusicVideoModel
 
     public void RegisterCutInTimelineModel(MusicVideoTimelineModel timelineModel, int cutInIndex)
     {
-        if (x21 == 0) goto B5;
-        if (x1 == 0) goto B3;
+        if (x20 == 0) goto B5;
+        if (x1 == 0) goto B11;
         UnresolvedCall();
         if (x0 == 0) goto B7;
 
-    B3:
-        // cmp w8, w20
+    B11:
+        // cmp w8, w19
         if (ArmCondition.LS) goto B6;
         TailCall(Unresolved);
 
@@ -311,10 +299,10 @@ class MusicVideoModel
 
     public static bool get_IsExistInstance()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         // cmp x8, #0
         return Result();
     }
@@ -386,10 +374,10 @@ class MusicVideoModel
 
     private static void set_Instance(MusicVideoModel value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 

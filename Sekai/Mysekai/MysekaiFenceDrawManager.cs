@@ -105,18 +105,18 @@ class MysekaiFenceDrawManager
         if ((w0 & (1UL << 0)) != 0) goto B38;
         if (x0 == 0) goto B39;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 != 0) goto B24;
+        if (w0 != 0) goto B41;
         if ((w8 & (1UL << 0)) == 0) goto B27;
 
     B22:
         if (x0 != 0) goto B28;
         goto B39;
 
-    B24:
-        if (w8 != 0) goto B26;
+    B41:
+        if (w9 != 0) goto B43;
         UnresolvedCall();
 
-    B26:
+    B43:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B22;
 
@@ -170,12 +170,12 @@ class MysekaiFenceDrawManager
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -184,12 +184,12 @@ class MysekaiFenceDrawManager
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -269,12 +269,12 @@ class MysekaiFenceDrawManager
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -283,12 +283,12 @@ class MysekaiFenceDrawManager
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -308,19 +308,19 @@ class MysekaiFenceDrawManager
 
     B19:
         UnresolvedCall();
-        goto B21;
-        goto B21;
+        goto B27;
+        goto B27;
 
-    B21:
+    B27:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B18;
         UnresolvedCall();
 
-    B24:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -386,12 +386,12 @@ class MysekaiFenceDrawManager
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -400,12 +400,12 @@ class MysekaiFenceDrawManager
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -425,19 +425,19 @@ class MysekaiFenceDrawManager
 
     B19:
         UnresolvedCall();
-        goto B21;
-        goto B21;
+        goto B27;
+        goto B27;
 
-    B21:
+    B27:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B18;
         UnresolvedCall();
 
-    B24:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -497,7 +497,7 @@ class MysekaiFenceDrawManager
     B18:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if (x20 == 0) goto B56;
+        if (x20 == 0) goto B81;
         if (x9 == 0) goto B24;
 
     B22:
@@ -514,7 +514,7 @@ class MysekaiFenceDrawManager
     B77:
         CallIndirect(x8);
         if (x1 == 0) goto B55;
-        if (x8 == 0) goto B81;
+        if (x8 == 0) goto B56;
         // cmp w8, #1
         if (ArmCondition.NE) goto B11;
         Mysekai.MysekaiFenceDrawManager.RegisterFenceTransform(/* … */);
@@ -548,12 +548,12 @@ class MysekaiFenceDrawManager
     B40:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B52;
-        if ((w9 & (1UL << 0)) != 0) goto B44;
+        if ((w9 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B45;
         goto B46;
 
-    B44:
+    B82:
         if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B45:
@@ -562,12 +562,12 @@ class MysekaiFenceDrawManager
     B46:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B49;
+        if ((w9 & (1UL << 0)) != 0) goto B83;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B50;
         goto B51;
 
-    B49:
+    B83:
         if ((w9 & (1UL << 0)) != 0) goto B51;
 
     B50:
@@ -607,37 +607,37 @@ class MysekaiFenceDrawManager
 
     B59:
         UnresolvedCall();
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B72;
-        goto B66;
+        goto B84;
+        goto B84;
+        goto B84;
+        goto B84;
+        goto B84;
+        goto B87;
+        goto B84;
 
-    B66:
+    B84:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B70;
+        if (ArmCondition.NE) goto B86;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B30;
         goto B37;
 
-    B70:
+    B86:
         UnresolvedCall();
         goto B76;
-        goto B72;
+        goto B87;
 
-    B72:
+    B87:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B75;
+        if (ArmCondition.NE) goto B74;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B53;
         UnresolvedCall();
 
-    B75:
+    B74:
         UnresolvedCall();
 
     B76:
@@ -824,12 +824,12 @@ class MysekaiFenceDrawManager
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -838,12 +838,12 @@ class MysekaiFenceDrawManager
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -902,12 +902,12 @@ class MysekaiFenceDrawManager
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -916,12 +916,12 @@ class MysekaiFenceDrawManager
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -979,12 +979,12 @@ class MysekaiFenceDrawManager
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -993,12 +993,12 @@ class MysekaiFenceDrawManager
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -1062,12 +1062,12 @@ class MysekaiFenceDrawManager
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1076,12 +1076,12 @@ class MysekaiFenceDrawManager
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:

@@ -10,7 +10,7 @@ class CommonMultiButtonDialog
 
     public CommonMultiButtonDialogObjects GetButton(string key)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -33,7 +33,7 @@ class CommonMultiButtonDialog
 
     public virtual void Initialize(Dictionary<string, Action> actionDic, DialogSize dialogSize = (DialogSize)3, bool allowCloseExternal = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -46,8 +46,10 @@ class CommonMultiButtonDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        DialogBase.Initialize(/* … */);
+    B45:
+        DialogBase.SetupDialogSize(/* … */);
+        DialogBase.SetActiveBackground(/* … */);
+        DialogBase.SetCloseExternal(/* … */);
         if (x0 == 0) goto B23;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B5;
@@ -58,12 +60,12 @@ class CommonMultiButtonDialog
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -130,28 +132,28 @@ class CommonMultiButtonDialog
         UnresolvedCall();
 
     B30:
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
 
-    B41:
+    B47:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B50;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B23;
         UnresolvedCall();
 
-    B44:
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -179,7 +181,9 @@ class CommonMultiButtonDialog
         if (x22 == 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
-        DialogBase.Initialize(/* … */);
+        DialogBase.SetupDialogSize(/* … */);
+        DialogBase.SetActiveBackground(/* … */);
+        DialogBase.SetCloseExternal(/* … */);
         if (x0 == 0) goto B54;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -190,12 +194,12 @@ class CommonMultiButtonDialog
         CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B46;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B75:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -327,33 +331,33 @@ class CommonMultiButtonDialog
 
     B54:
         UnresolvedCall();
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
 
-    B70:
+    B76:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B73;
+        if (ArmCondition.NE) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B25;
         UnresolvedCall();
 
-    B73:
+    B79:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -361,7 +365,6 @@ class CommonMultiButtonDialog
 
     protected override void OnCloseExternal()
     {
-        DialogBase.OnCloseExternal(/* … */);
         TailJumpIndirect(x2);
     }
 

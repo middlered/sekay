@@ -5,7 +5,7 @@ class PaidVirtualLiveShopItemFilterData
 {
     public PaidVirtualLiveShopItemFilterData()
     {
-        // Generated implementations: 6, 1272 bytes total.
+        // Generated implementations: 6, 1280 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

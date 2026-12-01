@@ -32,24 +32,24 @@ class ScreenLayerPracticeCardSelect
         if (x0 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 == 0) goto B14;
+        if (x25 == 0) goto B14;
 
-    B8:
-        // cmp x27, x8
+    B20:
+        // cmp x23, x8
         if (ArmCondition.GE) goto B15;
-        // cmp x27, x8
+        // cmp x23, x8
         if (ArmCondition.HS) goto B16;
         UnresolvedCall();
         CallConstructor<CardList.CellData>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x21 == 0) goto B22;
         UnresolvedCall();
         if (x0 == 0) goto B17;
 
-    B12:
-        // cmp x27, x8
+    B22:
+        // cmp x23, x8
         if (ArmCondition.HS) goto B16;
         UnresolvedCall();
-        if (x24 != 0) goto B8;
+        if (x25 != 0) goto B20;
 
     B14:
         UnresolvedCall();
@@ -99,17 +99,20 @@ class ScreenLayerPracticeCardSelect
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B7;
 
+    B74:
+        if (x8 == 0) goto B60;
+
     B6:
 
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B76:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -118,20 +121,16 @@ class ScreenLayerPracticeCardSelect
     B13:
         UnresolvedCall();
         UnresolvedCall();
-        if (w26 == 0) goto B17;
+        if (w26 == 0) goto B78;
         // cmp w26, #1
-        if (ArmCondition.NE) goto B19;
-        if (x8 == 0) goto B61;
-        goto B6;
-
-    B17:
-        if (x8 == 0) goto B62;
-        goto B6;
-
-    B19:
+        if (ArmCondition.EQ) goto B74;
         if (x8 == 0) goto B59;
-        if (x27 == 0) goto B60;
+        if (x27 == 0) goto B61;
         UnresolvedCall();
+        goto B6;
+
+    B78:
+        if (x8 == 0) goto B62;
         goto B6;
 
     B22:
@@ -222,41 +221,37 @@ class ScreenLayerPracticeCardSelect
 
     B59:
         UnresolvedCall();
-        goto B63;
+        goto B80;
 
     B60:
         UnresolvedCall();
-        goto B63;
+        goto B80;
 
     B61:
         UnresolvedCall();
-        goto B63;
+        goto B80;
 
     B62:
         UnresolvedCall();
 
-    B63:
-        goto B66;
-        goto B66;
-        goto B66;
-
-    B66:
+    B80:
         goto B70;
-        goto B69;
-        goto B69;
-
-    B69:
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
 
     B70:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B73;
+        if (ArmCondition.NE) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 == 0) goto B23;
         UnresolvedCall();
 
-    B73:
+    B85:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -264,7 +259,7 @@ class ScreenLayerPracticeCardSelect
 
     private void InitializeSortFilterSetting()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -276,24 +271,22 @@ class ScreenLayerPracticeCardSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B77:
+        if (w9 == 0) goto B92;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B93;
 
-    B6:
+    B79:
         System.Enum.GetValues(/* … */);
-        if (x0 == 0) goto B56;
+        if (x0 == 0) goto B94;
+
+    B7:
         System.Array.GetEnumerator(/* … */);
         if (x0 == 0) goto B49;
         goto B10;
 
-    B9:
-        if (x23 == 0) goto B49;
+    B80:
+        if (x20 == 0) goto B49;
 
     B10:
         if (x9 == 0) goto B14;
@@ -312,7 +305,7 @@ class ScreenLayerPracticeCardSelect
     B16:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        if (x23 == 0) goto B51;
+        if (x20 == 0) goto B51;
         if (x9 == 0) goto B22;
 
     B20:
@@ -328,7 +321,7 @@ class ScreenLayerPracticeCardSelect
 
     B24:
         CallIndirect(x8);
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B52;
         // cmp x8, x9
         if (ArmCondition.NE) goto B50;
         UnresolvedCall();
@@ -345,50 +338,75 @@ class ScreenLayerPracticeCardSelect
         System.Enum.GetName(/* … */);
         System.Type.GetTypeFromHandle(/* … */);
         System.Enum.Parse(/* … */);
-        if (x0 == 0) goto B52;
+        if (x0 == 0) goto B53;
         // cmp x8, x9
         if (ArmCondition.NE) goto B54;
         UnresolvedCall();
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B9;
-        TailJumpIndirect(x9);
-        UnresolvedCall();
-        CallConstructor<CardPracticeSortFilterConfig>(/* … */);
-        UnresolvedCall();
-        goto B9;
-        UnresolvedCall();
-        CallConstructor<CardMasterLessonSortFilterConfig>(/* … */);
-        UnresolvedCall();
-        goto B9;
-        UnresolvedCall();
-        CallConstructor<CardSkillPracticeSortFilterConfig>(/* … */);
-        UnresolvedCall();
-        goto B9;
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B86;
+        if (w8 == 0) goto B34;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B80;
         UnresolvedCall();
         CallConstructor<CardSpecialTrainingSortFilterConfig>(/* … */);
         UnresolvedCall();
-        goto B9;
+        goto B80;
+
+    B86:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B89;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B80;
+        UnresolvedCall();
+        CallConstructor<CardSkillPracticeSortFilterConfig>(/* … */);
+        UnresolvedCall();
+        goto B80;
+
+    B34:
+        UnresolvedCall();
+        CallConstructor<CardPracticeSortFilterConfig>(/* … */);
+        UnresolvedCall();
+        goto B80;
+
+    B89:
+        UnresolvedCall();
+        CallConstructor<CardMasterLessonSortFilterConfig>(/* … */);
+        UnresolvedCall();
+        goto B80;
 
     B38:
 
     B39:
         UnresolvedCall();
         if (x0 == 0) goto B47;
-        if (x9 == 0) goto B44;
+        if (x9 == 0) goto B91;
 
     B42:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B45;
         if (ArmCondition.NE) goto B42;
 
-    B44:
+    B91:
         UnresolvedCall();
-        goto B46;
+        goto B95;
+
+    B92:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B79;
+
+    B93:
+        UnresolvedCall();
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B7;
+
+    B94:
+        UnresolvedCall();
 
     B45:
 
-    B46:
-        CallIndirect(x8);
+    B95:
+        CallIndirect(x9);
 
     B47:
         if (x19 != 0) goto B57;
@@ -419,35 +437,32 @@ class ScreenLayerPracticeCardSelect
 
     B55:
 
-    B56:
-        UnresolvedCall();
-
     B57:
         UnresolvedCall();
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
+        goto B96;
+        goto B96;
+        goto B96;
+        goto B96;
+        goto B96;
+        goto B96;
+        goto B96;
+        goto B96;
+        goto B96;
+        goto B96;
+        goto B96;
+        goto B96;
+        goto B96;
+        goto B96;
+        goto B96;
 
-    B72:
+    B96:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B75;
+        if (ArmCondition.NE) goto B98;
         UnresolvedCall();
         UnresolvedCall();
         goto B39;
 
-    B75:
+    B98:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -511,9 +526,30 @@ class ScreenLayerPracticeCardSelect
     B2:
         if (x20 == 0) goto B39;
         if (x8 == 0) goto B39;
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B48;
+        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
+        if (w8 != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x22 == 0) goto B39;
+        ScreenManager.Show2ButtonDialog<object>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B39;
+        SpecialTrainingConfirmDialog.Setup(/* … */);
+        goto B37;
+
+    B48:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B31;
         // cmp w8, #3
-        if (ArmCondition.HI) goto B12;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B12;
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -546,19 +582,8 @@ class ScreenLayerPracticeCardSelect
     B19:
         CP.LogUtility.LogError(/* … */);
         goto B37;
-        if (w8 != 0) goto B22;
-        UnresolvedCall();
 
-    B22:
-        _ = ScreenManager.Instance;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B39;
-        ScreenManager.Show2ButtonDialog<object>(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B39;
-        SpecialTrainingConfirmDialog.Setup(/* … */);
-        goto B37;
+    B25:
         if (w8 != 0) goto B27;
         UnresolvedCall();
 
@@ -571,6 +596,8 @@ class ScreenLayerPracticeCardSelect
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 != 0) goto B36;
         goto B39;
+
+    B31:
         if (w8 != 0) goto B33;
         UnresolvedCall();
 
@@ -617,10 +644,10 @@ class ScreenLayerPracticeCardSelect
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         MasterDataManager.GetMasterResourceBox(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
         TailCall(Sekai.UIUtility.ShowRewardDialog);
 
     B10:
@@ -688,12 +715,6 @@ class ScreenLayerPracticeCardSelect
         if (x8 == 0) goto B20;
         // cmp w8, #3
         if (ArmCondition.HI) goto B8;
-        TailJumpIndirect(x10);
-        goto B7;
-        goto B7;
-        goto B7;
-
-    B7:
         UnresolvedCall();
 
     B8:
@@ -761,14 +782,14 @@ class ScreenLayerPracticeCardSelect
         if (x8 == 0) goto B20;
         UnresolvedCall();
         CallConstructor<SpecialTrainingResultSubWindowDialog.DataShip>(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B9:
+    B21:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B20;
+        if (x22 == 0) goto B20;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (x0 == 0) goto B20;
         PracticeResultDialogBase<object>.Setup(/* … */);
@@ -848,10 +869,10 @@ class ScreenLayerPracticeCardSelect
 
     private void OnLongPressCell(CardThumbnailViewDataBase data)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CardList.BackupScrollPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -862,24 +883,24 @@ class ScreenLayerPracticeCardSelect
 
     private void OnSelectCellTabList(UIPartsLeftTabListCellBase.ViewData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
-        // cmp w10, w8
-        if (ArmCondition.LO) goto B17;
-        // cmp x10, x1
-        if (ArmCondition.NE) goto B17;
-        // cmp w11, w8
-        if (ArmCondition.LO) goto B17;
-        // cmp x8, x1
-        if (ArmCondition.NE) goto B17;
+    B20:
+        if (x1 == 0) goto B26;
+        // cmp w11, w9
+        if (ArmCondition.LO) goto B27;
+        // cmp x10, x8
+        if (ArmCondition.NE) goto B27;
+        // cmp w11, w9
+        if (ArmCondition.LO) goto B27;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B27;
         UnresolvedCall();
         if (x8 != 0) goto B10;
         goto B16;
 
-    B9:
+    B26:
         UnresolvedCall();
         if (x8 == 0) goto B16;
 
@@ -899,7 +920,7 @@ class ScreenLayerPracticeCardSelect
     B16:
         UnresolvedCall();
 
-    B17:
+    B27:
         UnresolvedCall();
     }
 
@@ -1020,7 +1041,7 @@ class ScreenLayerPracticeCardSelect
 
     private void UpdateCardListType(CardGrowthType tabType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1030,18 +1051,29 @@ class ScreenLayerPracticeCardSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #3
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x10);
+    B26:
+        // cmp w19, #1
+        if (ArmCondition.GT) goto B29;
+        if (w19 == 0) goto B14;
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B33;
         if (x8 == 0) goto B21;
         UnresolvedCall();
         goto B20;
 
-    B6:
+    B29:
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B16;
+        // cmp w19, #3
+        if (ArmCondition.NE) goto B33;
+        if (x8 == 0) goto B21;
+        UnresolvedCall();
+        goto B20;
+
+    B33:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B21;
+        if (x20 == 0) goto B21;
         if (x0 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B23;
@@ -1057,12 +1089,13 @@ class ScreenLayerPracticeCardSelect
         if (x8 == 0) goto B21;
         UnresolvedCall();
         return;
+
+    B14:
         if (x8 == 0) goto B21;
         UnresolvedCall();
         goto B20;
-        if (x8 == 0) goto B21;
-        UnresolvedCall();
-        goto B20;
+
+    B16:
         if (x8 == 0) goto B21;
         UnresolvedCall();
 

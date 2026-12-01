@@ -83,8 +83,8 @@ class LiveNotesSettingPreview
         if ((w0 & (1UL << 0)) != 0) goto B2;
 
     B4:
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B6:
         if (w8 == 0) goto B10;
@@ -92,9 +92,9 @@ class LiveNotesSettingPreview
     B7:
         return;
 
-    B8:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
 
     B9:
         UnresolvedCall();
@@ -120,8 +120,8 @@ class LiveNotesSettingPreview
         if ((w0 & (1UL << 0)) != 0) goto B2;
 
     B4:
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B6:
         if (w8 == 0) goto B10;
@@ -129,9 +129,9 @@ class LiveNotesSettingPreview
     B7:
         return;
 
-    B8:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
 
     B9:
         UnresolvedCall();
@@ -145,10 +145,10 @@ class LiveNotesSettingPreview
     public void SetSettings(ValueTuple<float, float, float, float> setting)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B12;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B11:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 == 0) goto B9;
@@ -162,11 +162,11 @@ class LiveNotesSettingPreview
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B11;
 
-    B7:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -311,21 +311,17 @@ class LiveNotesSettingPreview
 
     public void UpdateNote(float currentTime)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B63:
         LiveNotesSettingPreview.SetNoteSpeed(/* … */);
         LiveNotesSettingPreview.SetNoteTiming(/* … */);
         LiveNotesSettingPreview.SetNoteShowRate(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+        if (w8 == 0) goto B68;
         Live.LiveConfig.GetNoteDisplayOffsetTime(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w8 == 0) goto B69;
 
     B6:
         // fcmp s0, s1
@@ -372,7 +368,7 @@ class LiveNotesSettingPreview
         if (x8 == 0) goto B61;
         // cmp w25, w9
         if (ArmCondition.HS) goto B62;
-        if (w8 != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
     B30:
@@ -405,7 +401,7 @@ class LiveNotesSettingPreview
         if (w8 == 0) goto B57;
         // fcmp s1, s2
         if (ArmCondition.PL) goto B8;
-        goto B58;
+        goto B67;
 
     B47:
         UnresolvedCall();
@@ -430,19 +426,28 @@ class LiveNotesSettingPreview
     B55:
         // fcmp s1, s2
         if (ArmCondition.PL) goto B8;
-        goto B58;
+        goto B67;
 
     B57:
         UnresolvedCall();
         // fcmp s1, s2
         if (ArmCondition.PL) goto B8;
 
-    B58:
+    B67:
         goto B8;
 
     B59:
         if (x0 == 0) goto B61;
         TailCall(Sekai.InputTimeEffectList.EffectUpdate);
+
+    B68:
+        UnresolvedCall();
+        Live.LiveConfig.GetNoteDisplayOffsetTime(/* … */);
+        if (w8 != 0) goto B6;
+
+    B69:
+        UnresolvedCall();
+        goto B6;
 
     B61:
         UnresolvedCall();
@@ -480,10 +485,10 @@ class LiveNotesSettingPreview
 
     public void set_NoteSpeed(float value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

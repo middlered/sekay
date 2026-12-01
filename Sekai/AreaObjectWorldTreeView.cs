@@ -290,10 +290,10 @@ class AreaObjectWorldTreeView
 
     public void PlayTreeEffect(TreeState state)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.AreaObjectWorldTreeView.PlayTreeEffect);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -320,7 +320,7 @@ class AreaObjectWorldTreeView
 
     B7:
         // cmp w21, #1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B50;
         if (w21 != 0) goto B45;
         if (w8 == 0) goto B22;
         UnityEngine.Object.op_Equality(/* … */);
@@ -339,8 +339,8 @@ class AreaObjectWorldTreeView
         if (x0 == 0) goto B46;
         TailCall(UnityEngine.Transform.set_localPosition);
 
-    B16:
-        if (w8 == 0) goto B25;
+    B50:
+        if (w9 == 0) goto B52;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B26;
 
@@ -364,7 +364,7 @@ class AreaObjectWorldTreeView
         if (x0 == 0) goto B46;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B25:
+    B52:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B18;

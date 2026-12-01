@@ -84,10 +84,10 @@ class MysekaiGraphicsConfig
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B17:
+    B26:
         CP.LogUtility.LogError(/* … */);
 
     B18:

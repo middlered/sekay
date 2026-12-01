@@ -10,21 +10,21 @@ class MysekaiInfoUtility
 
     public static UniTask<bool> ExecuteReleaseAPIAsync()
     {
-        // Async MoveNext: 1132 bytes, 62 blocks, 25 conditional branches.
+        // Async MoveNext: 1096 bytes, 59 blocks, 22 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Mysekai.Service.MysekaiPhotoSetToMysekaiInfoAPIService..ctor x1
         // Async call: Sekai.Mysekai.Service.MysekaiPhotoSetToMysekaiInfoAPIService.ExecuteReleaseAsync x1
-        // Generated implementations: 2, 1224 bytes total.
+        // Generated implementations: 2, 1188 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,21 +34,21 @@ class MysekaiInfoUtility
 
     public static UniTask<bool> ExecuteSettingAPIAsync(int userMysekaiPhotoSeq)
     {
-        // Async MoveNext: 1140 bytes, 63 blocks, 25 conditional branches.
+        // Async MoveNext: 1104 bytes, 60 blocks, 22 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Mysekai.Service.MysekaiPhotoSetToMysekaiInfoAPIService..ctor x1
         // Async call: Sekai.Mysekai.Service.MysekaiPhotoSetToMysekaiInfoAPIService.ExecuteSettingAsync x1
-        // Generated implementations: 2, 1232 bytes total.
+        // Generated implementations: 2, 1196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

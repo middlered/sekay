@@ -22,10 +22,10 @@ class MysekaiConvertFurnitureItemSelectState
 
     private void OnConvertStart(int convertSlotId, IMysekaiConvertItemModel convertItemModel)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -42,10 +42,10 @@ class MysekaiConvertFurnitureItemSelectState
 
     public void OnExit()
     {
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B10;
         TailCall(Sekai.Mysekai.MysekaiConvertFurnitureItemSelectView.Hide);
 
-    B5:
+    B10:
         UnresolvedCall();
     }
 

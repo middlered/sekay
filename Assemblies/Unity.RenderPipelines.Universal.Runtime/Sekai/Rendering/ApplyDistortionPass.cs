@@ -59,7 +59,7 @@ class ApplyDistortionPass
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
-    B3:
+    B30:
         return;
 
     B4:
@@ -71,11 +71,11 @@ class ApplyDistortionPass
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B30;
 
     B6:
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B3;
+        if (ArmCondition.EQ) goto B30;
         if (x0 == 0) goto B19;
         _ = UnityEngine.Rendering.Universal.ScriptableRenderer.cameraColorTargetHandle;
         if (x0 == 0) goto B19;
@@ -101,10 +101,10 @@ class ApplyDistortionPass
 
     B16:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B18:
+    B32:
         UnityEngine.Rendering.CommandBufferPool.Release(/* … */);
         return;
 

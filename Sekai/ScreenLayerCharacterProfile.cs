@@ -10,17 +10,17 @@ class ScreenLayerCharacterProfile
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B6;
+    B10:
+        if (x19 == 0) goto B11;
         // cmp w11, w10
         if (ArmCondition.LO) goto B7;
         // cmp x9, x8
         if (ArmCondition.NE) goto B7;
 
-    B6:
+    B11:
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
     B7:
@@ -39,10 +39,10 @@ class ScreenLayerCharacterProfile
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CharacterProfileContent.UnloadAssets);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -53,7 +53,7 @@ class ScreenLayerCharacterProfile
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -10,7 +10,7 @@ class LiveResultView
 
     public void Execute(LiveResultAnimationType liveResultAnimationType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -19,17 +19,78 @@ class LiveResultView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #5
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
-        if (w8 == 0) goto B4;
+    B69:
+        // cmp w20, #2
+        if (ArmCondition.GT) goto B81;
+        if (w20 == 0) goto B105;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B106;
+        // cmp w20, #2
+        if (ArmCondition.NE) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B78;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B44;
+        if (w9 != 0) goto B76;
         UnresolvedCall();
 
-    B44:
-        if (x20 == 0) goto B40;
+    B76:
+        if (x0 == 0) goto B40;
+        SoundManager.PlayIngameVoiceOneShot(/* … */);
+
+    B78:
+        if (w8 != 0) goto B80;
+        UnresolvedCall();
+
+    B80:
+        TailCall(Sekai.Live.LiveResultView.Fade);
+
+    B81:
+        // cmp w20, #3
+        if (ArmCondition.EQ) goto B95;
+        // cmp w20, #4
+        if (ArmCondition.EQ) goto B111;
+        // cmp w20, #5
+        if (ArmCondition.NE) goto B7;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B86;
+        UnresolvedCall();
+
+    B86:
+        if (x0 == 0) goto B40;
+        SoundManager.PlayIngameSE(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B92;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B90;
+        UnresolvedCall();
+
+    B90:
+        if (x0 == 0) goto B40;
+        SoundManager.PlayIngameVoiceOneShot(/* … */);
+
+    B92:
+        if (w8 != 0) goto B94;
+        UnresolvedCall();
+
+    B94:
+        TailCall(Sekai.Live.LiveResultView.Fade);
+
+    B95:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B97;
+        UnresolvedCall();
+
+    B97:
+        if (x0 == 0) goto B40;
+        SoundManager.PlayIngameSE(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B101;
+        UnresolvedCall();
+
+    B101:
+        if (x0 == 0) goto B40;
         SoundManager.PlayIngameVoiceOneShot(/* … */);
 
     B4:
@@ -55,19 +116,24 @@ class LiveResultView
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B104;
         UnresolvedCall();
 
-    B14:
+    B104:
         CP.LogUtility.LogError(/* … */);
+
+    B105:
         return;
-        if (w8 == 0) goto B15;
+
+    B106:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B49;
+        if (w9 != 0) goto B109;
         UnresolvedCall();
 
-    B49:
-        if (x20 == 0) goto B40;
+    B109:
+        if (x0 == 0) goto B40;
         SoundManager.PlayIngameVoiceOneShot(/* … */);
 
     B15:
@@ -76,64 +142,23 @@ class LiveResultView
 
     B17:
         TailCall(Sekai.Live.LiveResultView.Fade);
+
+    B111:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B113;
         UnresolvedCall();
 
-    B20:
-        if (x20 == 0) goto B40;
+    B113:
+        if (x0 == 0) goto B40;
         SoundManager.PlayIngameSE(/* … */);
-        if (w8 == 0) goto B56;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B68;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B54;
+        if (w9 != 0) goto B117;
         UnresolvedCall();
 
-    B54:
-        if (x20 == 0) goto B40;
-        SoundManager.PlayIngameVoiceOneShot(/* … */);
-
-    B56:
-        if (w8 != 0) goto B23;
-        UnresolvedCall();
-
-    B23:
-        TailCall(Sekai.Live.LiveResultView.Fade);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-        if (x20 == 0) goto B40;
-        SoundManager.PlayIngameSE(/* … */);
-        if (w8 == 0) goto B62;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B60;
-        UnresolvedCall();
-
-    B60:
-        if (x20 == 0) goto B40;
-        SoundManager.PlayIngameVoiceOneShot(/* … */);
-
-    B62:
-        if (w8 != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
-        TailCall(Sekai.Live.LiveResultView.Fade);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B32;
-        UnresolvedCall();
-
-    B32:
-        if (x20 == 0) goto B40;
-        SoundManager.PlayIngameSE(/* … */);
-        if (w8 == 0) goto B68;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B66;
-        UnresolvedCall();
-
-    B66:
-        if (x20 == 0) goto B40;
+    B117:
+        if (x0 == 0) goto B40;
         SoundManager.PlayIngameVoiceOneShot(/* … */);
 
     B68:
@@ -162,16 +187,16 @@ class LiveResultView
 
     private void Fade(string prefabName)
     {
-        // Generated implementations: 1, 368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 1, 404 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<Live.LiveResultView.<>c__DisplayClass5_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -196,25 +221,25 @@ class LiveResultView
 
     public void Unload()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B11;
 
-    B2:
-        if (x19 == 0) goto B6;
+    B8:
+        if (x0 == 0) goto B6;
 
-    B3:
+    B9:
         TailCall(Sekai.AssetManager.Dispose);
 
-    B4:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B8;
 
-    B5:
+    B11:
         UnresolvedCall();
-        if (x19 != 0) goto B3;
+        if (x20 != 0) goto B9;
 
     B6:
         UnresolvedCall();

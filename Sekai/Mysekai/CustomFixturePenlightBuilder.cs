@@ -11,7 +11,7 @@ class CustomFixturePenlightBuilder
 
     public override UniTask Build(CancellationToken token)
     {
-        // Async MoveNext: 4168 bytes, 250 blocks, 78 conditional branches.
+        // Async MoveNext: 4176 bytes, 250 blocks, 78 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.AssetBundleNames.GetMysekaiCustomFixtureAttachName x1
@@ -42,11 +42,11 @@ class CustomFixturePenlightBuilder
         // Async call: UnityEngine.Renderer.get_sharedMaterials x1
         // Async call: UnityEngine.Renderer.set_materials x1
         // Async call: UnityEngine.Transform.SetParent x1
-        // Generated implementations: 2, 4180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4188 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -66,36 +66,36 @@ class CustomFixturePenlightBuilder
     B2:
         if (x20 == 0) goto B22;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B5:
-        if (x21 == 0) goto B22;
+    B26:
+        if (x0 == 0) goto B22;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B8:
-        if (x21 == 0) goto B22;
+    B29:
+        if (x0 == 0) goto B22;
         UnityEngine.Transform.set_localRotation(/* … */);
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B22;
         UnityEngine.Transform.Find(/* … */);
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B34;
         UnityEngine.Object.op_Equality(/* … */);
         if (x19 != 0) goto B14;
 
-    B12:
+    B33:
         return;
 
-    B13:
+    B34:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (x19 == 0) goto B12;
+        if (x19 == 0) goto B33;
 
     B14:
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B33;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B22;
         UnityEngine.Transform.Find(/* … */);

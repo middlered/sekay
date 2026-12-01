@@ -26,6 +26,21 @@ class TotalPowerContentView
         UnresolvedCall();
     }
 
+    private TotalPowerDataModel CreateDetailDialogTotalPowerDataModel()
+    {
+        TailCall(Sekai.EventUtility.CreateCurrentEventTotalPowerDataModel);
+    }
+
+    private TotalPowerDataModel CreateTotalPowerDataModel()
+    {
+        TailCall(Sekai.EventUtility.CreateCurrentEventTotalPowerDataModel);
+    }
+
+    public void Initialize(TotalPowerDataModel totalPowerData)
+    {
+        TailCall(Unresolved);
+    }
+
     public override void Release()
     {
         return;
@@ -39,13 +54,23 @@ class TotalPowerContentView
     B2:
         if (x20 == 0) goto B6;
         if (x8 == 0) goto B6;
+        if (x0 != 0) goto B9;
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B6;
+
+    B9:
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
+        if (x0 == 0) goto B6;
+        TotalPowerDataModel.CreateTotalPowerViewData(/* … */);
+        if (x27 == 0) goto B6;
+        DeckTotalPowerView.Setup(/* … */);
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        if (x0 == 0) goto B6;
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
         UnresolvedCall();
         CallConstructor<TotalPowerDetailDialog.ViewData>(/* … */);
-        UnresolvedCall();
-        System.Int32.ToString(/* … */);
-        if (x19 == 0) goto B6;
-        UI.CustomTextMesh.SetText(/* … */);
-        return;
+        TailCall(Unresolved);
 
     B6:
         UnresolvedCall();
@@ -53,36 +78,14 @@ class TotalPowerContentView
 
     public override void Setup(GetUserProfileResponse source)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B100;
+        if (w8 == 0) goto B101;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B96:
         CustomProfile.CustomProfileUtility.TryTakeOutDeckDataFrom(/* … */);
-        if (w0 == 0) goto B21;
+        if (w0 == 0) goto B102;
+
+    B5:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -102,8 +105,8 @@ class TotalPowerContentView
         if (x19 == 0) goto B46;
         UnresolvedCall();
         if (x8 == 0) goto B46;
-        if (x28 == 0) goto B23;
-        if (x9 == 0) goto B84;
+        if (x27 == 0) goto B23;
+        if (x24 == 0) goto B84;
         goto B18;
 
     B17:
@@ -113,39 +116,78 @@ class TotalPowerContentView
 
     B18:
         // cmp w9, w8
-        if (ArmCondition.GE) goto B24;
-        if (x22 != 0) goto B17;
+        if (ArmCondition.GE) goto B107;
+        if (x21 != 0) goto B17;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         goto B17;
 
-    B21:
+    B100:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B96;
+
+    B101:
+        UnresolvedCall();
+        CustomProfile.CustomProfileUtility.TryTakeOutDeckDataFrom(/* … */);
+        if (w0 != 0) goto B5;
+
+    B102:
+        if (x0 != 0) goto B104;
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B46;
+
+    B104:
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        if (x0 == 0) goto B46;
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
         UnresolvedCall();
         CallConstructor<TotalPowerDetailDialog.ViewData>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B46;
-        goto B82;
+        DeckTotalPowerView.SetEmpty(/* … */);
+        goto B133;
 
     B23:
         // cmp w8, #0
         if (ArmCondition.GT) goto B46;
 
-    B24:
-        if (x25 == 0) goto B46;
+    B107:
+        if (x24 == 0) goto B46;
         UnresolvedCall();
         if (x0 == 0) goto B46;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B35;
+        if (ArmCondition.LT) goto B113;
 
-    B28:
+    B109:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B31;
+        if (w9 == 0) goto B111;
         CardUtility.GetMasterCard(/* … */);
         if (x0 != 0) goto B32;
         goto B33;
 
-    B31:
+    B111:
         UnresolvedCall();
         CardUtility.GetMasterCard(/* … */);
         if (x0 == 0) goto B33;
@@ -159,15 +201,15 @@ class TotalPowerContentView
         if (ArmCondition.HS) goto B90;
         UnresolvedCall();
         // cmp x19, x8
-        if (ArmCondition.LT) goto B28;
+        if (ArmCondition.LT) goto B109;
 
-    B35:
-        if (x28 == 0) goto B46;
+    B113:
+        if (x27 == 0) goto B46;
         if (x19 == 0) goto B46;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B46;
-        if (x24 == 0) goto B47;
+        if (x23 == 0) goto B47;
 
     B40:
         // cmp w19, w8
@@ -193,14 +235,14 @@ class TotalPowerContentView
         // cmp w8, #1
         if (ArmCondition.LT) goto B77;
 
-    B50:
+    B117:
         // cmp w19, w8
         if (ArmCondition.HS) goto B90;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B53;
+        if (w8 != 0) goto B120;
         UnresolvedCall();
 
-    B53:
+    B120:
         CardUtility.GetTotalPower(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         // cmp w19, w8
@@ -215,16 +257,16 @@ class TotalPowerContentView
         if (ArmCondition.HS) goto B90;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         CardUtility.GetAreaItemPower(/* … */);
-        if (x11 == 0) goto B46;
+        if (x10 == 0) goto B46;
         // cmp w9, #1
         if (ArmCondition.LT) goto B66;
         // cmp w19, w8
         if (ArmCondition.HS) goto B90;
-        if (x10 == 0) goto B46;
+        if (x11 == 0) goto B46;
 
     B63:
         if (x21 == 0) goto B46;
-        // cmp w10, w12
+        // cmp w11, w12
         if (ArmCondition.EQ) goto B67;
         if (ArmCondition.NE) goto B63;
 
@@ -252,25 +294,36 @@ class TotalPowerContentView
         if (ArmCondition.HS) goto B90;
         CardUtility.GetFixtureBonus(/* … */);
         // cmp w19, w8
-        if (ArmCondition.LT) goto B50;
+        if (ArmCondition.LT) goto B117;
         goto B78;
 
     B77:
 
     B78:
-        if (w8 != 0) goto B80;
+        if (w8 != 0) goto B127;
         UnresolvedCall();
 
-    B80:
+    B127:
         HonorUtility.GetTotalPowerBuff(/* … */);
+        if (x0 != 0) goto B129;
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B46;
+
+    B129:
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
+        if (x0 == 0) goto B46;
+        TotalPowerDataModel.CreateTotalPowerViewData(/* … */);
+        if (x20 == 0) goto B46;
+        DeckTotalPowerView.Setup(/* … */);
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        if (x0 == 0) goto B46;
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
         UnresolvedCall();
         CallConstructor<TotalPowerDetailDialog.ViewData>(/* … */);
         UnresolvedCall();
-        System.Int32.ToString(/* … */);
-        if (x19 == 0) goto B46;
 
-    B82:
-        UI.CustomTextMesh.SetText(/* … */);
+    B133:
         return;
 
     B83:
@@ -280,7 +333,7 @@ class TotalPowerContentView
     B84:
         // cmp w8, #1
         if (ArmCondition.LT) goto B46;
-        if (x22 != 0) goto B87;
+        if (x21 != 0) goto B87;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();

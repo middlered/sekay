@@ -5,10 +5,10 @@ class ScreenLayerAnotherVocalShop
 {
     public ScreenLayerAnotherVocalShop()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -72,10 +72,10 @@ class ScreenLayerAnotherVocalShop
 
     private void OnFinishedResultDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>.RefreshViewData);
     }
 
@@ -89,14 +89,14 @@ class ScreenLayerAnotherVocalShop
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B11;
+        if (x22 == 0) goto B11;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);

@@ -15,19 +15,25 @@ class CameraAdjustment
 
     B2:
         _ = Live.Model.MusicVideoModel.IsExistInstance;
-        if (w0 == 0) goto B10;
-        if (w8 != 0) goto B5;
+        if (w0 == 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B5:
+    B14:
+        if (x9 == 0) goto B11;
+        if (x10 == 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        if (x9 == 0) goto B11;
+
+    B6:
         if (x8 == 0) goto B11;
-        if (x8 == 0) goto B10;
         if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B18;
         // cmp w8, #0
 
-    B10:
+    B18:
         return Result();
 
     B11:

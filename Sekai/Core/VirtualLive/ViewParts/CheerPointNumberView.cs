@@ -30,7 +30,7 @@ class CheerPointNumberView
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B38;
+        if (x8 == 0) goto B40;
         // cmp w9, #0xa
         if (ArmCondition.EQ) goto B12;
         if (x8 == 0) goto B34;
@@ -51,7 +51,7 @@ class CheerPointNumberView
 
     B11:
         CP.LogUtility.LogError(/* … */);
-        if (x8 == 0) goto B38;
+        if (x8 == 0) goto B40;
 
     B12:
 
@@ -60,40 +60,42 @@ class CheerPointNumberView
         if (ArmCondition.GE) goto B23;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B40;
         _ = System.String.Chars;
-        if (x8 == 0) goto B38;
+        if (x8 == 0) goto B40;
         // cmp x21, x9
-        if (ArmCondition.HS) goto B39;
-        if (x0 == 0) goto B38;
+        if (ArmCondition.HS) goto B38;
+        if (x0 == 0) goto B40;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (x8 == 0) goto B38;
+        if (x8 == 0) goto B40;
         // cmp x21, x9
-        if (ArmCondition.HS) goto B39;
-        if (x0 == 0) goto B38;
+        if (ArmCondition.HS) goto B38;
+        if (x0 == 0) goto B40;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (x8 != 0) goto B13;
-        goto B38;
+
+    B40:
+        UnresolvedCall();
 
     B23:
         Core.VirtualLive.ViewParts.CheerPointNumberView.SetNumberImage(/* … */);
-        if (x20 == 0) goto B38;
+        if (x20 == 0) goto B40;
         // cmp w8, #1
         if (ArmCondition.LT) goto B28;
 
     B26:
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B40;
         CallIndirect(x9);
         // cmp x21, x8
         if (ArmCondition.LT) goto B26;
 
     B28:
-        if (x20 == 0) goto B38;
+        if (x20 == 0) goto B40;
         // cmp w8, #1
         if (ArmCondition.LT) goto B33;
 
     B31:
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B40;
         CallIndirect(x9);
         // cmp x21, x8
         if (ArmCondition.LT) goto B31;
@@ -115,9 +117,6 @@ class CheerPointNumberView
         goto B9;
 
     B38:
-        UnresolvedCall();
-
-    B39:
         UnresolvedCall();
     }
 
@@ -150,73 +149,73 @@ class CheerPointNumberView
     B2:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B34;
-        if (x0 == 0) goto B34;
+        if (x8 == 0) goto B40;
+        if (x0 == 0) goto B40;
         goto B6;
 
-    B5:
-        if (x8 == 0) goto B34;
+    B36:
+        UnityEngine.UI.Image.set_sprite(/* … */);
+        if (x8 == 0) goto B40;
 
     B6:
         // cmp x26, x9
         if (ArmCondition.GE) goto B30;
         // cmp x26, x21
         if (ArmCondition.GE) goto B23;
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B40;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B40;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B40;
         // cmp x26, x9
-        if (ArmCondition.HS) goto B35;
-        if (x0 == 0) goto B34;
+        if (ArmCondition.HS) goto B34;
+        if (x0 == 0) goto B40;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B40;
         UnityEngine.GameObject.SetActive(/* … */);
         _ = System.String.Chars;
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B40;
         // cmp x26, x9
-        if (ArmCondition.HS) goto B35;
-        if (x0 == 0) goto B34;
+        if (ArmCondition.HS) goto B34;
+        if (x0 == 0) goto B40;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B34;
+        if (x22 == 0) goto B40;
         UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B40;
         // cmp x26, x9
-        if (ArmCondition.HS) goto B35;
-        if (x0 == 0) goto B34;
+        if (ArmCondition.HS) goto B34;
+        if (x0 == 0) goto B40;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B34;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        goto B5;
+        if (x22 != 0) goto B36;
+        goto B40;
 
     B23:
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B40;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B40;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B40;
         // cmp x26, x9
-        if (ArmCondition.HS) goto B35;
-        if (x0 == 0) goto B34;
+        if (ArmCondition.HS) goto B34;
+        if (x0 == 0) goto B40;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B40;
         UnityEngine.GameObject.SetActive(/* … */);
-        goto B5;
+        if (x8 != 0) goto B6;
+
+    B40:
+        UnresolvedCall();
 
     B30:
         _ = UnityEngine.Component.transform;
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B40;
         // cmp w21, w9
-        if (ArmCondition.HS) goto B35;
-        if (x0 == 0) goto B34;
+        if (ArmCondition.HS) goto B34;
+        if (x0 == 0) goto B40;
         UnityEngine.Transform.set_localScale(/* … */);
         return;
 
     B34:
-        UnresolvedCall();
-
-    B35:
         UnresolvedCall();
     }
 

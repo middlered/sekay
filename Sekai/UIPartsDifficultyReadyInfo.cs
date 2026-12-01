@@ -10,10 +10,10 @@ class UIPartsDifficultyReadyInfo
 
     public void Hide()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomImage.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -167,10 +167,10 @@ class UIPartsDifficultyReadyInfo
 
     public void Show()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomImage.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

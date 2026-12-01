@@ -25,7 +25,7 @@ class TalkWindow
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B22;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B61;
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B24;
@@ -41,8 +41,9 @@ class TalkWindow
     B12:
         return;
 
-    B13:
-        if (w8 == 0) goto B12;
+    B61:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B28;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B29;
@@ -220,10 +221,10 @@ class TalkWindow
 
     public string GetVisibleWords()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -246,7 +247,8 @@ class TalkWindow
         if (x0 == 0) goto B10;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B9;
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         TailCall(DG.Tweening.TweenExtensions.Kill);
 
     B9:
@@ -275,7 +277,8 @@ class TalkWindow
     B2:
         if (x0 == 0) goto B11;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         TalkWindow.Close(/* … */);
 
     B5:
@@ -303,11 +306,11 @@ class TalkWindow
 
     private void OnCompleteClose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return;
 
     B4:
@@ -327,10 +330,10 @@ class TalkWindow
 
     private void OnUpdateCanvasA(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -403,7 +406,8 @@ class TalkWindow
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B6:
@@ -416,10 +420,10 @@ class TalkWindow
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOSetter<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B10:
+    B15:
         DG.Tweening.DOTween.To(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         UnresolvedCall();
@@ -453,26 +457,26 @@ class TalkWindow
     public void RefreshMode(ScenarioPlayerData playerData)
     {
         if (x1 == 0) goto B14;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         TalkWindow.ActiveAutoObject(/* … */);
-        if (w8 != 0) goto B5;
-        goto B8;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B18;
+        goto B21;
 
-    B4:
-        // cmp w8, #0
+    B17:
         TalkWindow.ActiveAutoObject(/* … */);
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
 
-    B5:
-        if (w8 != 0) goto B7;
-        if (x8 == 0) goto B13;
+    B18:
+        if (w9 != 0) goto B21;
+        if (x9 != 0) goto B21;
+        TalkWindow.PlayWords(/* … */);
 
-    B7:
-
-    B8:
-        // cmp w8, #0
+    B21:
         TalkWindow.ActiveAutoObject(/* … */);
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x8 == 0) goto B11;
         // cmp w9, w8
         if (ArmCondition.LE) goto B12;
@@ -482,10 +486,6 @@ class TalkWindow
 
     B12:
         return;
-
-    B13:
-        TalkWindow.PlayWords(/* … */);
-        goto B8;
 
     B14:
         UnresolvedCall();
@@ -504,15 +504,16 @@ class TalkWindow
 
     public void SetAutoMode(bool activeAutoMode)
     {
-        if ((w1 & (1UL << 0)) == 0) goto B3;
+        if ((w1 & (1UL << 0)) == 0) goto B9;
         TalkWindow.ActiveAutoObject(/* … */);
-        if (w8 != 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B4;
         goto B6;
 
-    B3:
-        // cmp w8, #0
+    B9:
         TalkWindow.ActiveAutoObject(/* … */);
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
     B4:
         if (w8 != 0) goto B6;
@@ -546,9 +547,9 @@ class TalkWindow
 
     public void SetSkipMode(bool activeSkipMode)
     {
-        // cmp w8, #0
         TalkWindow.ActiveAutoObject(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B3;
         // cmp w9, w8
         if (ArmCondition.LE) goto B4;
@@ -579,10 +580,10 @@ class TalkWindow
         // cmp w1, #0
         if (x0 == 0) goto B10;
         _ = UnityEngine.CanvasGroup.alpha;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B3:
+    B13:
         // fcmp s8, s0
         // fcmp s0, s1
         // fcmp s1, s0
@@ -617,9 +618,9 @@ class TalkWindow
         if (ArmCondition.LT) goto B40;
         goto B10;
 
-    B7:
+    B55:
 
-    B8:
+    B7:
 
     B9:
         // cmp x22, x8
@@ -635,10 +636,10 @@ class TalkWindow
         if (ArmCondition.HS) goto B51;
         if (x0 == 0) goto B48;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // cmp x22, x24
-        if (ArmCondition.GE) goto B28;
+        // cmp x22, x23
+        if (ArmCondition.GE) goto B60;
         if (x8 == 0) goto B48;
-        if (x23 == 0) goto B50;
+        if (x20 == 0) goto B50;
         // cmp w27, w9
         if (ArmCondition.HS) goto B51;
         // cmp x9, x26
@@ -655,11 +656,11 @@ class TalkWindow
         if (ArmCondition.EQ) goto B51;
         // cmp x10, x9
         if (ArmCondition.HS) goto B51;
-        goto B8;
+        goto B7;
 
-    B28:
-        if (x23 == 0) goto B52;
-        if (w8 == 0) goto B35;
+    B60:
+        if (x20 == 0) goto B67;
+        if (w8 == 0) goto B63;
         // cmp w26, w8
         if (ArmCondition.HS) goto B51;
         // cmp w9, #1
@@ -668,9 +669,9 @@ class TalkWindow
         if (ArmCondition.EQ) goto B51;
         // cmp w9, #3
         if (ArmCondition.EQ) goto B51;
-        goto B8;
+        goto B55;
 
-    B35:
+    B63:
         UnresolvedCall();
         // cmp x8, x27
         if (ArmCondition.LS) goto B51;
@@ -679,8 +680,8 @@ class TalkWindow
         // cmp x9, x8
         if (ArmCondition.HS) goto B51;
         // cmp x9, x8
-        if (ArmCondition.LO) goto B7;
-        goto B51;
+        if (ArmCondition.HS) goto B51;
+        goto B55;
 
     B40:
         if (x8 == 0) goto B48;
@@ -710,18 +711,18 @@ class TalkWindow
     B51:
         UnresolvedCall();
 
-    B52:
-        if (w8 != 0) goto B48;
+    B67:
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
     }
 
     public void SetWindowAlpha(float alpha)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -784,7 +785,7 @@ class TalkWindow
 
     private IEnumerator ShowWords(bool startFirst = true)
     {
-        // Generated implementations: 6, 1352 bytes total.
+        // Generated implementations: 6, 1476 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -828,6 +829,9 @@ class TalkWindow
         if (ArmCondition.LT) goto B19;
         goto B13;
 
+    B21:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
+
     B12:
         System.Array.Copy(/* … */);
         // cmp w20, w8
@@ -841,15 +845,13 @@ class TalkWindow
         // cmp w8, w4
         if (ArmCondition.GE) goto B12;
         UnresolvedCall();
-        if (x0 == 0) goto B20;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
-        goto B12;
-
-    B19:
-        return;
+        if (x0 != 0) goto B21;
 
     B20:
         UnresolvedCall();
+
+    B19:
+        return;
     }
 
     private void UpdateNameOutline()

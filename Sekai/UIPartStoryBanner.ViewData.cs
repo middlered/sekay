@@ -17,7 +17,7 @@ class UIPartStoryBanner.ViewData
 
     public int GetStoryId()
     {
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
         if (x8 == 0) goto B4;
 
     B2:
@@ -32,11 +32,11 @@ class UIPartStoryBanner.ViewData
 
     public string GetStoryType()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
-        if (w9 == 0) goto B4;
+    B6:
+        if ((w9 & (1UL << 0)) == 0) goto B4;
         goto B5;
 
     B4:

@@ -5,10 +5,10 @@ class CharacterIconFancyScroll
 {
     public CharacterIconFancyScroll()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.FancyScrollView.CustomFancyScrollView<__Il2CppFullySharedGenericType, object>..ctor);
     }
 
@@ -55,11 +55,11 @@ class CharacterIconFancyScroll
 
     B2:
         if (x8 == 0) goto B6;
-        // cmp w9, w19
-        if (ArmCondition.NE) goto B5;
+        // cmp w9, w1
+        if (ArmCondition.NE) goto B10;
         return;
 
-    B5:
+    B10:
         TailCall(Sekai.FancyScrollView.CustomFancyScrollView<__Il2CppFullySharedGenericType, object>.SelectCell);
 
     B6:
@@ -68,7 +68,7 @@ class CharacterIconFancyScroll
 
     public void SetOnUpdateSelectionCallback(Action onUpdateSelectionCallback)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

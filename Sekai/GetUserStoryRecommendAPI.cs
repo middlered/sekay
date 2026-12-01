@@ -23,7 +23,7 @@ class GetUserStoryRecommendAPI
 
     public override string Execute(APICore<A, B>.OnAPIEventHandler onCallBackResponse)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,8 +31,8 @@ class GetUserStoryRecommendAPI
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
+    B16:
+        if (x1 == 0) goto B9;
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();

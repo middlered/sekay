@@ -36,7 +36,8 @@ class FarAvatarPenlightTrack
         UnityEngine.Playables.ScriptPlayable<object>.Create(/* … */);
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
         if (x0 == 0) goto B6;
-        LivePerformance.FarAvatarPenlightMixerBehaviour.Initialize(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
 

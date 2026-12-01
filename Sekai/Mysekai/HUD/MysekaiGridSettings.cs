@@ -21,10 +21,10 @@ class MysekaiGridSettings
 
     public void CreateMaterialClone()
     {
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         return;
 
-    B3:
+    B6:
         Mysekai.HUD.GridMaterialFactory.CreateMaterialLibrary(/* … */);
         UnresolvedCall();
         Mysekai.HUD.GridMaterialFactory.CreateMaterialLibrary(/* … */);
@@ -33,7 +33,8 @@ class MysekaiGridSettings
 
     public void DisposeMaterialClone()
     {
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B3;
         Mysekai.HUD.MaterialLibrary.DestroyMaterials(/* … */);
 
@@ -45,21 +46,17 @@ class MysekaiGridSettings
         UnresolvedCall();
         TailCall(Unresolved);
 
-    B6:
+    B9:
         return;
     }
 
     public float GetLineSize(GridLineType lineType)
     {
-        // cmp w1, #3
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x10);
-        return Result();
-        return Result();
-        return Result();
+        // cmp w1, #4
+        if (ArmCondition.HS) goto B9;
         return Result();
 
-    B6:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -79,13 +76,13 @@ class MysekaiGridSettings
         _ = UnityEngine.Application.isPlaying;
         if (w0 == 0) goto B9;
 
-    B3:
+    B11:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B5:
-        if (x19 == 0) goto B10;
+    B13:
+        if (x0 == 0) goto B10;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B7:
@@ -97,7 +94,7 @@ class MysekaiGridSettings
     B8:
         UnresolvedCall();
         _ = UnityEngine.Application.isPlaying;
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B11;
 
     B9:
         return;

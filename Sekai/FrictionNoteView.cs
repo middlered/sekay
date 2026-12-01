@@ -24,20 +24,20 @@ class FrictionNoteView
 
     B7:
         UnresolvedCall();
-        goto B9;
+        goto B80;
 
     B8:
 
-    B9:
+    B80:
         CallIndirect(x8);
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B82;
         if (w8 == 0) goto B14;
 
     B11:
         if (x25 != 0) goto B15;
         goto B75;
 
-    B13:
+    B82:
         UnresolvedCall();
         if (w8 != 0) goto B11;
 
@@ -59,13 +59,13 @@ class FrictionNoteView
 
     B21:
         UnresolvedCall();
-        goto B23;
+        goto B83;
 
     B22:
 
-    B23:
+    B83:
         CallIndirect(x8);
-        if (w8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
         if (w8 == 0) goto B28;
 
     B25:
@@ -103,32 +103,25 @@ class FrictionNoteView
         if (x21 == 0) goto B75;
 
     B38:
-        if (x9 == 0) goto B42;
+        if (x9 == 0) goto B84;
 
     B40:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B46;
+        if (ArmCondition.EQ) goto B89;
         if (ArmCondition.NE) goto B40;
 
-    B42:
+    B84:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w8 == 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+
+    B85:
+        UnresolvedCall();
 
     B43:
         if (w8 == 0) goto B48;
-
-    B44:
         if (x26 != 0) goto B49;
         goto B75;
-
-    B46:
-        CallIndirect(x8);
-        if (w8 != 0) goto B43;
-
-    B47:
-        UnresolvedCall();
-        if (w8 != 0) goto B44;
 
     B48:
         UnresolvedCall();
@@ -139,32 +132,25 @@ class FrictionNoteView
         // cmp w8, w9
         if (ArmCondition.HS) goto B78;
         if (x21 == 0) goto B75;
-        if (x9 == 0) goto B55;
+        if (x9 == 0) goto B86;
 
     B53:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B59;
+        if (ArmCondition.EQ) goto B91;
         if (ArmCondition.NE) goto B53;
 
-    B55:
+    B86:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w8 == 0) goto B60;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
+
+    B87:
+        UnresolvedCall();
 
     B56:
         if (w8 == 0) goto B61;
-
-    B57:
         if (x24 != 0) goto B62;
         goto B75;
-
-    B59:
-        CallIndirect(x8);
-        if (w8 != 0) goto B56;
-
-    B60:
-        UnresolvedCall();
-        if (w8 != 0) goto B57;
 
     B61:
         UnresolvedCall();
@@ -187,7 +173,7 @@ class FrictionNoteView
         CallIndirect(x8);
         if (x21 == 0) goto B75;
 
-    B69:
+    B88:
         if (x9 == 0) goto B73;
 
     B71:
@@ -197,26 +183,34 @@ class FrictionNoteView
 
     B73:
         UnresolvedCall();
-        goto B77;
+        goto B93;
+
+    B89:
+        CallIndirect(x8);
+        if ((w8 & (1UL << 0)) == 0) goto B85;
+        goto B43;
+
+    B91:
+        CallIndirect(x8);
+        if ((w8 & (1UL << 0)) == 0) goto B87;
+        goto B56;
 
     B74:
         CallIndirect(x8);
-        if (x21 != 0) goto B69;
+        if (x21 != 0) goto B88;
 
     B75:
         UnresolvedCall();
 
     B76:
 
-    B77:
+    B93:
         CallIndirect(x8);
         // cmp w0, #2
-        UnresolvedCall();
-        // fcmp s0, s11
-        // fcmp s0, #0.0
-        UnresolvedCall();
-        // fcmp s0, s11
-        // fcmp s0, #0.0
+        // fcmp s1, s4
+        // fcmp s1, #0.0
+        // fcmp s3, s4
+        // fcmp s3, #0.0
         return Result();
 
     B78:
@@ -250,28 +244,22 @@ class FrictionNoteView
 
     B10:
         if (x20 == 0) goto B28;
-        if (x9 == 0) goto B15;
+        if (x9 == 0) goto B29;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B30;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B29:
         UnresolvedCall();
+        goto B31;
+
+    B30:
+
+    B31:
         CallIndirect(x8);
-        // fcmp s0, s8
-        if (ArmCondition.LT) goto B19;
-
-    B16:
-        if (w8 == 0) goto B27;
-
-    B17:
-        TailCall(Sekai.Live.LiveConfig.GetNoteViewProgress);
-
-    B18:
-        CallIndirect(x8);
-        // fcmp s0, s8
+        // fcmp s1, s0
         if (ArmCondition.GE) goto B16;
 
     B19:
@@ -285,17 +273,20 @@ class FrictionNoteView
 
     B24:
         UnresolvedCall();
-        goto B26;
+        goto B32;
 
     B25:
 
-    B26:
+    B32:
         CallIndirect(x8);
-        if (w8 != 0) goto B17;
 
-    B27:
+    B16:
+        if (w8 == 0) goto B34;
+        TailCall(Sekai.Live.LiveConfig.GetNoteViewProgress);
+
+    B34:
         UnresolvedCall();
-        goto B17;
+        TailCall(Sekai.Live.LiveConfig.GetNoteViewProgress);
 
     B28:
         UnresolvedCall();
@@ -320,7 +311,7 @@ class FrictionNoteView
         UnresolvedCall();
         CallIndirect(x8);
         // fcmp s0, #0.0
-        if (ArmCondition.LS) goto B20;
+        if (ArmCondition.LS) goto B81;
 
     B8:
         FrictionNoteView.CalcProgress(/* … */);
@@ -329,11 +320,11 @@ class FrictionNoteView
         if (x20 == 0) goto B76;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B79;
         UnresolvedCall();
 
-    B11:
-        if (x20 == 0) goto B76;
+    B79:
+        if (x0 == 0) goto B76;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x20 == 0) goto B76;
         if (x9 == 0) goto B17;
@@ -354,13 +345,13 @@ class FrictionNoteView
         // fcmp s0, #0.0
         if (ArmCondition.HI) goto B8;
 
-    B20:
+    B81:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B83;
         UnresolvedCall();
 
-    B22:
-        if (x19 == 0) goto B76;
+    B83:
+        if (x0 == 0) goto B76;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B24:
@@ -475,11 +466,11 @@ class FrictionNoteView
 
     B69:
         UnresolvedCall();
-        goto B71;
+        goto B85;
 
     B70:
 
-    B71:
+    B85:
         CallIndirect(x8);
         if (w8 != 0) goto B73;
         UnresolvedCall();

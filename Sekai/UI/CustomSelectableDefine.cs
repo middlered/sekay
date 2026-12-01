@@ -173,8 +173,7 @@ class CustomSelectableDefine
         UnityEngine.UI.Selectable.set_targetGraphic(/* … */);
         if (w8 == 0) goto B7;
 
-    B5:
-        UnresolvedCall();
+    B9:
         UnityEngine.UI.Selectable.set_colors(/* … */);
         UnityEngine.UI.Selectable.set_navigation(/* … */);
         UnityEngine.UI.Selectable.set_transition(/* … */);
@@ -183,11 +182,11 @@ class CustomSelectableDefine
     B6:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnityEngine.UI.Selectable.set_targetGraphic(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
 
     B7:
         UnresolvedCall();
-        goto B5;
+        goto B9;
 
     B8:
         UnresolvedCall();

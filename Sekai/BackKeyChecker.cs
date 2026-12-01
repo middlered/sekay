@@ -106,16 +106,16 @@ class BackKeyChecker
 
     public void Initialize(Action<List<RaycastResult>> onBackKey)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = UnityEngine.EventSystems.EventSystem.current;
         UnresolvedCall();
         CallConstructor<UnityEngine.EventSystems.PointerEventData>(/* … */);

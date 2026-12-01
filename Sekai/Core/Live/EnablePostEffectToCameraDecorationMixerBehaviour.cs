@@ -23,12 +23,12 @@ class EnablePostEffectToCameraDecorationMixerBehaviour
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -79,17 +79,17 @@ class EnablePostEffectToCameraDecorationMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);
         Core.Live.EnablePostEffectToCameraDecorationMixerBehaviour.GetClip(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         // cmp x19, #0
         return;
     }

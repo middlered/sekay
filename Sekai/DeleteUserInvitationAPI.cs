@@ -24,7 +24,7 @@ class DeleteUserInvitationAPI
 
     public override string Execute(APICore<A, B>.OnAPIEventHandler onFinish)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -32,8 +32,8 @@ class DeleteUserInvitationAPI
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
+    B15:
+        if (x1 == 0) goto B9;
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();

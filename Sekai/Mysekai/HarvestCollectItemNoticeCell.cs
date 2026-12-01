@@ -20,10 +20,10 @@ class HarvestCollectItemNoticeCell
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Generated implementations: 2, 908 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -50,10 +50,10 @@ class HarvestCollectItemNoticeCell
         System.String.Concat(/* … */);
         if (x21 == 0) goto B8;
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -88,13 +88,13 @@ class HarvestCollectItemNoticeCell
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B5;
+        if (x19 == 0) goto B16;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B5;
+        if (ArmCondition.LO) goto B16;
         // cmp x9, x8
         if (ArmCondition.EQ) goto B6;
 
-    B5:
+    B16:
         return;
 
     B6:
@@ -112,10 +112,10 @@ class HarvestCollectItemNoticeCell
         CallIndirect(x9);
         Mysekai.HarvestCollectItemNoticeCell.SetupLimit(/* … */);
         Mysekai.HarvestCollectItemNoticeCell.SetupEffect(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B13:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -130,7 +130,7 @@ class HarvestCollectItemNoticeCell
 
     private void SetupEffect(bool isRare)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

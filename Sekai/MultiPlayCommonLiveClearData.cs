@@ -20,59 +20,63 @@ class MultiPlayCommonLiveClearData
 
     B2:
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B23;
+        if (x21 == 0) goto B36;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B23;
+        if (x22 == 0) goto B36;
         _ = Multiplay.MultiLivePartyInfo.MemberCount;
         // cmp w0, #1
         if (ArmCondition.LT) goto B22;
         goto B26;
 
-    B6:
+    B28:
+        UnresolvedCall();
+
+    B29:
         _ = Multiplay.MultiLivePartyInfo.MemberCount;
-        // cmp x28, w0, sxtw
+        // cmp x27, w0, sxtw
         if (ArmCondition.GE) goto B22;
 
     B26:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x8 == 0) goto B23;
-        // cmp x28, x9
-        if (ArmCondition.HS) goto B24;
-        if (x24 == 0) goto B23;
+        if (x8 == 0) goto B36;
+        // cmp x27, x9
+        if (ArmCondition.HS) goto B23;
+        if (x24 == 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x25 == 0) goto B23;
+        if (x25 == 0) goto B36;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
-        if ((w0 & (1UL << 31)) != 0) goto B19;
-        if (x25 == 0) goto B6;
-        if (x0 == 0) goto B23;
+        if ((w0 & (1UL << 31)) != 0) goto B34;
+        if (x24 == 0) goto B29;
+        if (x0 == 0) goto B36;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B36;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w0 == 0) goto B6;
-        if (x0 == 0) goto B23;
+        if (w0 == 0) goto B29;
+        if (x0 == 0) goto B36;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Enum.ToString(/* … */);
-        if (x24 == 0) goto B23;
+        if (x24 == 0) goto B36;
         UnresolvedCall();
-        goto B6;
+        goto B29;
 
-    B19:
+    B34:
         UnresolvedCall();
         CallConstructor<UserMultiLiveClearScoreResponse>(/* … */);
         System.Int64.TryParse(/* … */);
-        if (x25 == 0) goto B23;
+        if (x26 == 0) goto B36;
         // cmp w0, #0
         System.Enum.ToString(/* … */);
         UnresolvedCall();
-        if (x24 == 0) goto B23;
+        if (x25 != 0) goto B28;
+
+    B36:
         UnresolvedCall();
-        goto B6;
 
     B22:
         UnresolvedCall();
@@ -91,9 +95,6 @@ class MultiPlayCommonLiveClearData
         return Result();
 
     B23:
-        UnresolvedCall();
-
-    B24:
         UnresolvedCall();
     }
 
@@ -184,6 +185,9 @@ class MultiPlayCommonLiveClearData
         if (x0 == 0) goto B29;
         goto B21;
 
+    B30:
+        UnresolvedCall();
+
     B20:
         if (x0 == 0) goto B29;
 
@@ -198,9 +202,10 @@ class MultiPlayCommonLiveClearData
         if (x0 == 0) goto B29;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Enum.ToString(/* … */);
-        if (x23 == 0) goto B29;
+        if (x23 != 0) goto B30;
+
+    B29:
         UnresolvedCall();
-        goto B20;
 
     B28:
         UnresolvedCall();
@@ -217,9 +222,6 @@ class MultiPlayCommonLiveClearData
         _ = UserMultiLiveClearResponse.MultiScoreRank;
         UnresolvedCall();
         return Result();
-
-    B29:
-        UnresolvedCall();
     }
 
     public int get_AfterEventItemQuantity()

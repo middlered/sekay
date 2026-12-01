@@ -57,7 +57,7 @@ class InventoryAreaItemEffectDialog
 
     private UniTask AttributeEffectSearch(List<MasterAreaItemLevel> data)
     {
-        // Async MoveNext: 2108 bytes, 103 blocks, 43 conditional branches.
+        // Async MoveNext: 2076 bytes, 100 blocks, 40 conditional branches.
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -69,11 +69,11 @@ class InventoryAreaItemEffectDialog
         // Async call: System.Linq.Enumerable.Sum x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 2392 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2352 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -84,14 +84,14 @@ class InventoryAreaItemEffectDialog
 
     private UniTask AttributeInitialize()
     {
-        // Async MoveNext: 1092 bytes, 61 blocks, 28 conditional branches.
+        // Async MoveNext: 1048 bytes, 58 blocks, 25 conditional branches.
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach x1
-        // Generated implementations: 3, 1228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -117,7 +117,7 @@ class InventoryAreaItemEffectDialog
 
     private UniTask CharacterEffectSearch(List<MasterAreaItemLevel> data)
     {
-        // Async MoveNext: 2108 bytes, 103 blocks, 43 conditional branches.
+        // Async MoveNext: 2076 bytes, 100 blocks, 40 conditional branches.
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -129,11 +129,11 @@ class InventoryAreaItemEffectDialog
         // Async call: System.Linq.Enumerable.Sum x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 2356 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2316 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -144,14 +144,14 @@ class InventoryAreaItemEffectDialog
 
     private UniTask CharacterInitialize()
     {
-        // Async MoveNext: 1092 bytes, 61 blocks, 28 conditional branches.
+        // Async MoveNext: 1048 bytes, 58 blocks, 25 conditional branches.
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach x1
-        // Generated implementations: 3, 1236 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -161,13 +161,13 @@ class InventoryAreaItemEffectDialog
 
     private UniTask DataAsync(List<MasterAreaItemLevel> data)
     {
-        // Async MoveNext: 1628 bytes, 80 blocks, 34 conditional branches.
+        // Async MoveNext: 1572 bytes, 77 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
-        // Generated implementations: 2, 1640 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1584 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -178,14 +178,14 @@ class InventoryAreaItemEffectDialog
 
     private UniTask DataInitialize()
     {
-        // Async MoveNext: 1680 bytes, 89 blocks, 37 conditional branches.
+        // Async MoveNext: 1632 bytes, 86 blocks, 34 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear x3
-        // Generated implementations: 2, 1692 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1644 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -195,12 +195,12 @@ class InventoryAreaItemEffectDialog
 
     public UniTask Initialize(List<MasterAreaItemLevel> data)
     {
-        // Async MoveNext: 1808 bytes, 105 blocks, 48 conditional branches.
-        // Generated implementations: 2, 1820 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1732 bytes, 99 blocks, 42 conditional branches.
+        // Generated implementations: 2, 1744 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -211,17 +211,17 @@ class InventoryAreaItemEffectDialog
 
     private UniTask SetAttributeCell()
     {
-        // Async MoveNext: 1808 bytes, 100 blocks, 45 conditional branches.
+        // Async MoveNext: 1760 bytes, 97 blocks, 42 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Sekai.UIPartsAttributeEffectCell.Setup x1
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 1820 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1772 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -231,17 +231,17 @@ class InventoryAreaItemEffectDialog
 
     private UniTask SetCharacterCell()
     {
-        // Async MoveNext: 1808 bytes, 100 blocks, 45 conditional branches.
+        // Async MoveNext: 1760 bytes, 97 blocks, 42 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Sekai.UIPartsCharacterEffectCell.Setup x1
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 1820 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1772 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -251,17 +251,17 @@ class InventoryAreaItemEffectDialog
 
     private UniTask SetUnitCell()
     {
-        // Async MoveNext: 1808 bytes, 100 blocks, 45 conditional branches.
+        // Async MoveNext: 1760 bytes, 97 blocks, 42 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Sekai.UIPartsUnitEffectCell.Setup x1
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 1820 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1772 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -271,13 +271,13 @@ class InventoryAreaItemEffectDialog
 
     public UniTask Setup()
     {
-        // Async MoveNext: 1536 bytes, 80 blocks, 34 conditional branches.
+        // Async MoveNext: 1488 bytes, 77 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
-        // Generated implementations: 2, 1548 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1500 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -287,7 +287,7 @@ class InventoryAreaItemEffectDialog
 
     private UniTask UnitEffectSearch(List<MasterAreaItemLevel> data)
     {
-        // Async MoveNext: 2108 bytes, 103 blocks, 43 conditional branches.
+        // Async MoveNext: 2076 bytes, 100 blocks, 40 conditional branches.
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -299,11 +299,11 @@ class InventoryAreaItemEffectDialog
         // Async call: System.Linq.Enumerable.Sum x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 2392 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2352 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -314,14 +314,14 @@ class InventoryAreaItemEffectDialog
 
     private UniTask UnitInitialize()
     {
-        // Async MoveNext: 1092 bytes, 61 blocks, 28 conditional branches.
+        // Async MoveNext: 1048 bytes, 58 blocks, 25 conditional branches.
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach x1
-        // Generated implementations: 3, 1228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

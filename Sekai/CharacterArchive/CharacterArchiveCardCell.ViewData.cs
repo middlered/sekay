@@ -70,10 +70,10 @@ class CharacterArchiveCardCell.ViewData
 
     B22:
         if (x8 == 0) goto B41;
-        if (w8 != 0) goto B25;
+        if (w9 != 0) goto B45;
         UnresolvedCall();
 
-    B25:
+    B45:
         AssetBundleNames.GetMemberStillName(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B41;
@@ -83,16 +83,16 @@ class CharacterArchiveCardCell.ViewData
         AssetBundleNames.GetMemberCutOutName(/* … */);
         UnresolvedCall();
         if ((w20 & (1UL << 0)) == 0) goto B29;
-        goto B31;
+        goto B46;
 
     B29:
         if (x8 == 0) goto B41;
 
-    B31:
-        if (w8 != 0) goto B33;
+    B46:
+        if (w9 != 0) goto B48;
         UnresolvedCall();
 
-    B33:
+    B48:
         AssetBundleNames.GetMemberCutoutFileName(/* … */);
         UnresolvedCall();
         // cmp w20, #0

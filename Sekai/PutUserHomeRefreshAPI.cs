@@ -27,17 +27,17 @@ class PutUserHomeRefreshAPI
         UnresolvedCall();
         if (x8 == 0) goto B13;
 
-    B8:
-        if (x25 == 0) goto B13;
-        // cmp x26, x8
+    B17:
+        if (x26 == 0) goto B13;
+        // cmp x21, x8
         if (ArmCondition.GE) goto B14;
-        // cmp x26, x8
+        // cmp x21, x8
         if (ArmCondition.HS) goto B15;
         System.Enum.ToString(/* … */);
-        // cmp x26, x8
+        // cmp x21, x8
         if (ArmCondition.HS) goto B15;
         UnresolvedCall();
-        if (x8 != 0) goto B8;
+        if (x8 != 0) goto B17;
 
     B13:
         UnresolvedCall();
@@ -51,7 +51,7 @@ class PutUserHomeRefreshAPI
 
     public override string Execute(APICore<A, B>.OnAPIEventHandler onCallBackResponse)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -59,8 +59,8 @@ class PutUserHomeRefreshAPI
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
+    B16:
+        if (x1 == 0) goto B9;
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();

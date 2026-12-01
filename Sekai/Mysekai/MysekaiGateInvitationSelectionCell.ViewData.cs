@@ -35,11 +35,10 @@ class MysekaiGateInvitationSelectionCell.ViewData
 
     public bool get_IsHighlighted()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return Result();
 
-    B2:
-        // cmp w8, #0
+    B5:
         return Result();
     }
 

@@ -5,16 +5,16 @@ class MysekaiConvertSlotStateDetector
 {
     public MysekaiConvertSlotStateDetector()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiSingletonMonoBehaviour<object>..ctor);
     }
 
     private int CountCompleteSlots()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -122,17 +122,12 @@ class MysekaiConvertSlotStateDetector
     private void PublishEvents(int beforeCompleteCount, int afterCompleteCount)
     {
         // cmp w1, w2
-        if (ArmCondition.LT) goto B3;
-        // cmp w19, w20
-        if (ArmCondition.LT) goto B4;
-        goto B5;
-
-    B3:
+        if (ArmCondition.GE) goto B9;
         Mysekai.MysekaiConvertSlotStateDetector.PublishCompleteEvent(/* … */);
+
+    B9:
         // cmp w19, w20
         if (ArmCondition.GE) goto B5;
-
-    B4:
         Mysekai.MysekaiConvertSlotStateDetector.PublishResetEvent(/* … */);
         if (w19 == 0) goto B6;
 
@@ -209,7 +204,7 @@ class MysekaiConvertSlotStateDetector
 
     public bool get_HasCompleteSlot()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -244,7 +239,7 @@ class MysekaiConvertSlotStateDetector
 
     public bool get_HasProcessingSlot()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -28,34 +28,34 @@ class ExchangeShopUtility
         // cmp w0, #2
         if (ArmCondition.LE) goto B10;
         // cmp w0, #6
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B31;
         // cmp w0, #8
-        if (ArmCondition.NE) goto B13;
-        goto B18;
+        if (ArmCondition.NE) goto B30;
+        goto B32;
 
     B10:
         // cmp w0, #1
         if (ArmCondition.EQ) goto B17;
         // cmp w0, #2
-        if (ArmCondition.NE) goto B13;
-        goto B18;
+        if (ArmCondition.NE) goto B30;
+        goto B32;
 
-    B13:
-        if (x0 != 0) goto B19;
-        goto B29;
+    B30:
+        goto B34;
 
-    B15:
+    B31:
         MaterialExchangeUtility.GetHasUserCostFrom(/* … */);
-        if (x0 != 0) goto B19;
-        goto B29;
+        goto B33;
 
     B17:
 
-    B18:
+    B32:
         Utility.UserDataUtility.GetHaveQuantity(/* … */);
-        if (x0 == 0) goto B29;
 
-    B19:
+    B33:
+
+    B34:
+        if (x0 == 0) goto B29;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x19 == 0) goto B29;
         System.Enum.ToString(/* … */);
@@ -88,7 +88,7 @@ class ExchangeShopUtility
 
     public static EventExchangeCell.ViewData[] CreateExchangeCellViewDataList(int eventId, Nullable<int> characterId)
     {
-        // Generated implementations: 3, 780 bytes total.
+        // Generated implementations: 3, 752 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -202,7 +202,7 @@ class ExchangeShopUtility
         if (x0 == 0) goto B11;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B11;
-        // cmp w19, w8
+        // cmp w20, w8
         return Result();
 
     B11:
@@ -225,7 +225,7 @@ class ExchangeShopUtility
 
     public static MasterHomeExchangeButton[] GetHomeExchangeButtonsInSession()
     {
-        // Generated implementations: 1, 64 bytes total.
+        // Generated implementations: 1, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -262,7 +262,7 @@ class ExchangeShopUtility
 
     public static MasterMaterialExchange[] GetMaterialExchange(int materialExchangeSummaryId)
     {
-        // Generated implementations: 2, 60 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

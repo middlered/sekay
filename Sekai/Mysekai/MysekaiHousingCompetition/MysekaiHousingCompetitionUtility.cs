@@ -5,7 +5,7 @@ class MysekaiHousingCompetitionUtility
 {
     public static UniTask<SubmitInfoData> CreateSubmittedInfoData(int mysekaiHousingCompetitionId, CancellationToken ct)
     {
-        // Async MoveNext: 1464 bytes, 72 blocks, 22 conditional branches.
+        // Async MoveNext: 1460 bytes, 72 blocks, 22 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitInfoData.CreateEmpty x2
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitThumbnailTextureLoader..ctor x1
@@ -18,17 +18,17 @@ class MysekaiHousingCompetitionUtility
         // Async call: Sekai.UserMysekaiHousingCompetitionDataModel.get_ThumbnailPath x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1556 bytes total.
+        // Generated implementations: 2, 1552 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39,10 +39,10 @@ class MysekaiHousingCompetitionUtility
 
     public static string GetBackgroundImageAssetbundleFileName(int mysekaiHousingCompetitionId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.GetMysekaiHousingCompetition(/* … */);
         if (x0 == 0) goto B5;
         if (x0 == 0) goto B5;
@@ -68,22 +68,22 @@ class MysekaiHousingCompetitionUtility
         if (x0 == 0) goto B22;
         MasterDataManager.GetMysekaiHousingCompetitionList(/* … */);
         if (x0 == 0) goto B12;
-        if (w8 == 0) goto B8;
-        if (x20 == 0) goto B9;
+        if (w9 == 0) goto B26;
+        if (x19 == 0) goto B27;
 
-    B6:
+    B25:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B12;
 
     B7:
         return Result();
 
-    B8:
+    B26:
         UnresolvedCall();
-        if (x20 != 0) goto B6;
+        if (x19 != 0) goto B25;
 
-    B9:
-        if (w9 != 0) goto B11;
+    B27:
+        if (w10 != 0) goto B11;
         UnresolvedCall();
 
     B11:
@@ -128,7 +128,7 @@ class MysekaiHousingCompetitionUtility
 
     public static MasterMysekaiHousingCompetition GetMysekaiHousingCompetition(int mysekaiHousingCompetitionId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -157,7 +157,7 @@ class MysekaiHousingCompetitionUtility
 
     public static string GetPeriodOnlyEndAt(int mysekaiHousingCompetitionId, string format)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -165,7 +165,7 @@ class MysekaiHousingCompetitionUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.GetMysekaiHousingCompetition(/* … */);
         if (x0 == 0) goto B14;
         if (w8 != 0) goto B5;
@@ -225,7 +225,7 @@ class MysekaiHousingCompetitionUtility
 
     public static string GetSubmitPeriodOnlyEndAt(int mysekaiHousingCompetitionId, string format)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -233,7 +233,7 @@ class MysekaiHousingCompetitionUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.GetMysekaiHousingCompetition(/* … */);
         if (x0 == 0) goto B14;
         if (w8 != 0) goto B5;
@@ -278,7 +278,7 @@ class MysekaiHousingCompetitionUtility
 
     public static string GetSubmittablePeriod(int mysekaiHousingCompetitionId, string format)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -286,7 +286,7 @@ class MysekaiHousingCompetitionUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.GetMysekaiHousingCompetition(/* … */);
         if (x0 == 0) goto B17;
         if (w8 != 0) goto B5;
@@ -341,10 +341,10 @@ class MysekaiHousingCompetitionUtility
 
     public static string GetTheme(int mysekaiHousingCompetitionId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.GetMysekaiHousingCompetition(/* … */);
         if (x0 == 0) goto B5;
         if (x0 == 0) goto B5;
@@ -410,10 +410,10 @@ class MysekaiHousingCompetitionUtility
 
     public static bool IsWithinSubmissionPeriod(int mysekaiHousingCompetitionId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.GetMysekaiHousingCompetition(/* … */);
         if (x0 == 0) goto B5;
         if (w8 == 0) goto B6;

@@ -11,7 +11,7 @@ class TopState
 
     public void OnEnter()
     {
-        // Generated implementations: 3, 1036 bytes total.
+        // Generated implementations: 3, 1248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -60,24 +60,16 @@ class TopState
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         if (x20 == 0) goto B36;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (w8 == 0) goto B25;
-        MusicUtility.SafeRemoveScreenLayerMusicSelectBackground(/* … */);
-        if (w8 == 0) goto B26;
-
-    B23:
-        if (x0 != 0) goto B27;
-        goto B36;
-
-    B25:
+        if (w8 != 0) goto B39;
         UnresolvedCall();
-        MusicUtility.SafeRemoveScreenLayerMusicSelectBackground(/* … */);
-        if (w8 != 0) goto B23;
 
-    B26:
+    B39:
+        MusicUtility.SafeRemoveScreenLayerMusicSelectBackground(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
+
+    B41:
         if (x0 == 0) goto B36;
-
-    B27:
         OutGameController.PlayBgm(/* … */);
         if (w8 != 0) goto B29;
         UnresolvedCall();
@@ -104,19 +96,18 @@ class TopState
 
     public void OnExit()
     {
-        // Async MoveNext: 1352 bytes, 108 blocks, 41 conditional branches.
-        // Async call: Sekai.RankLive.Matching.TopView.HideAsync x1
+        // Async MoveNext: 1436 bytes, 107 blocks, 39 conditional branches.
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x3
-        // Generated implementations: 2, 1364 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1448 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -160,11 +151,9 @@ class TopState
         if (x0 == 0) goto B48;
         ScreenLayerHeader.SetScreenSubName(/* … */);
         if (x8 == 0) goto B48;
-        if (x0 == 0) goto B48;
-        _ = RankLive.Matching.ScreenLayerRankLiveMatching.ScreenViewData.IsValidSeason;
-        if (w0 == 0) goto B17;
         if (x8 == 0) goto B48;
-        if (x8 == 0) goto B48;
+        if (x0 == 0) goto B17;
+        if (x8 == 0) goto B17;
         RankMatchUtility.GetEventState(/* … */);
         // cmp w0, #1
         if (ArmCondition.NE) goto B17;
@@ -202,7 +191,7 @@ class TopState
         UnresolvedCall();
         if (x26 == 0) goto B48;
         UnresolvedCall();
-        if (x22 == 0) goto B48;
+        if (x20 == 0) goto B48;
         if (x0 == 0) goto B33;
         UnresolvedCall();
         if (x0 == 0) goto B50;
@@ -239,8 +228,9 @@ class TopState
         if (ArmCondition.EQ) goto B49;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x20 == 0) goto B48;
-        RankLive.Matching.TopView.SetNextPeriodText(/* … */);
+        if (x23 == 0) goto B48;
+        if (x0 == 0) goto B48;
+        UI.CustomTextMesh.SetText(/* … */);
 
     B47:
         return Result();

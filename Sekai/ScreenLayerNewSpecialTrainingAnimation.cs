@@ -10,14 +10,14 @@ class ScreenLayerNewSpecialTrainingAnimation
 
     private UniTask CheckAnimation()
     {
-        // Async MoveNext: 1040 bytes, 57 blocks, 26 conditional branches.
+        // Async MoveNext: 996 bytes, 54 blocks, 23 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -27,22 +27,22 @@ class ScreenLayerNewSpecialTrainingAnimation
 
     private UniTask<GameObject> DeepSearch(string name)
     {
-        // Async MoveNext: 872 bytes, 49 blocks, 18 conditional branches.
+        // Async MoveNext: 844 bytes, 49 blocks, 16 conditional branches.
         // Async call: System.String.op_Equality x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Object.get_name x1
-        // Generated implementations: 2, 964 bytes total.
+        // Generated implementations: 2, 936 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -75,10 +75,10 @@ class ScreenLayerNewSpecialTrainingAnimation
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -89,7 +89,7 @@ class ScreenLayerNewSpecialTrainingAnimation
 
     private UniTask LoadAndPlay()
     {
-        // Async MoveNext: 2100 bytes, 139 blocks, 70 conditional branches.
+        // Async MoveNext: 2064 bytes, 136 blocks, 67 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.AssetBundleNames.GetMemberStillName x1
@@ -98,11 +98,11 @@ class ScreenLayerNewSpecialTrainingAnimation
         // Async call: UnityEngine.Animator.Play x2
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 2112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2076 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -194,17 +194,17 @@ class ScreenLayerNewSpecialTrainingAnimation
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 3024 bytes, 173 blocks, 74 conditional branches.
+        // Async MoveNext: 2900 bytes, 167 blocks, 69 conditional branches.
         // Async call: CP.SystemUtility.SafeCallback x2
         // Async call: Sekai.ScreenLayerNewSpecialTrainingAnimation.EffectLoadAndDownload x1
         // Async call: Sekai.ScreenManager.RemoveScreen x2
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Threading.CancellationTokenSource..ctor x1
-        // Generated implementations: 2, 3036 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2912 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -275,10 +275,10 @@ class ScreenLayerNewSpecialTrainingAnimation
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x6
         // Generated implementations: 2, 1804 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -288,14 +288,14 @@ class ScreenLayerNewSpecialTrainingAnimation
 
     private UniTask SetRawImage(CustomRawImage rawImage, string name)
     {
-        // Async MoveNext: 928 bytes, 55 blocks, 22 conditional branches.
+        // Async MoveNext: 904 bytes, 55 blocks, 20 conditional branches.
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.UI.RawImage.set_texture x1
-        // Generated implementations: 2, 940 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 916 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

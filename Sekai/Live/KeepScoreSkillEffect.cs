@@ -24,7 +24,7 @@ class KeepScoreSkillEffect
 
     public void AddCondition(MasterSkillEffect skillEffect, int level)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -191,27 +191,25 @@ class KeepScoreSkillEffect
 
     B48:
         if (x0 == 0) goto B70;
-        goto B55;
+        goto B71;
 
     B50:
         UnresolvedCall();
         CallIndirect(x8);
         // cmp w0, #4
-        if (ArmCondition.NE) goto B54;
+        if (ArmCondition.NE) goto B72;
         goto B66;
 
-    B52:
+    B71:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B69;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B70;
         if (w8 == 0) goto B57;
 
-    B54:
-        if (x0 == 0) goto B70;
-
-    B55:
-        // cmp w21, w8
-        if (ArmCondition.LT) goto B52;
-        goto B69;
+    B72:
+        if (x0 != 0) goto B71;
+        goto B70;
 
     B57:
         if (x0 == 0) goto B70;
@@ -230,7 +228,7 @@ class KeepScoreSkillEffect
     B65:
         CallIndirect(x8);
         // cmp w0, #4
-        if (ArmCondition.NE) goto B54;
+        if (ArmCondition.NE) goto B72;
 
     B66:
         if (x0 == 0) goto B70;
@@ -374,20 +372,22 @@ class KeepScoreSkillEffect
 
     B48:
         if (x0 == 0) goto B69;
-        goto B64;
+        goto B70;
 
     B50:
         UnresolvedCall();
         CallIndirect(x8);
         // cmp w0, #4
-        if (ArmCondition.NE) goto B63;
+        if (ArmCondition.NE) goto B71;
         goto B66;
 
-    B52:
+    B70:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B65;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B69;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B63;
+        if (ArmCondition.NE) goto B71;
         if (x0 == 0) goto B69;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B69;
@@ -406,12 +406,13 @@ class KeepScoreSkillEffect
         // cmp w0, #4
         if (ArmCondition.EQ) goto B66;
 
-    B63:
-        if (x0 == 0) goto B69;
+    B71:
+        if (x0 != 0) goto B70;
 
-    B64:
-        // cmp w21, w8
-        if (ArmCondition.LT) goto B52;
+    B69:
+        UnresolvedCall();
+
+    B65:
         return Result();
 
     B66:
@@ -419,17 +420,14 @@ class KeepScoreSkillEffect
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B69;
         return Result();
-
-    B69:
-        UnresolvedCall();
     }
 
     public override float GetScoreFactor(LiveScore score)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

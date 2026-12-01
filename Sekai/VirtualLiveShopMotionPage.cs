@@ -5,12 +5,20 @@ class VirtualLiveShopMotionPage
 {
     public VirtualLiveShopMotionPage()
     {
-        TailCall(Sekai.VirtualLiveShopPageBase..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     protected override void CreateData()
     {
-        // Generated implementations: 4, 308 bytes total.
+        // Generated implementations: 4, 296 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -62,17 +70,19 @@ class VirtualLiveShopMotionPage
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B22;
 
-    B13:
-        if (x9 == 0) goto B17;
+    B108:
+        if (x9 == 0) goto B109;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.EQ) goto B111;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B109:
         UnresolvedCall();
-        goto B24;
+        CallIndirect(x9);
+        if (x0 != 0) goto B25;
+        goto B83;
 
     B18:
         UnresolvedCall();
@@ -87,16 +97,16 @@ class VirtualLiveShopMotionPage
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B108;
 
     B22:
         UnresolvedCall();
 
-    B23:
-
-    B24:
-        CallIndirect(x8);
+    B111:
+        CallIndirect(x9);
         if (x0 == 0) goto B83;
+
+    B25:
         goto B27;
 
     B26:
@@ -119,7 +129,7 @@ class VirtualLiveShopMotionPage
     B33:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B50;
-        if (x22 == 0) goto B87;
+        if (x22 == 0) goto B86;
         if (x9 == 0) goto B39;
 
     B37:
@@ -137,7 +147,7 @@ class VirtualLiveShopMotionPage
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x22 == 0) goto B85;
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B87;
         MasterDataManager.GetMasterVirtualShopItem(/* … */);
         if (x0 == 0) goto B84;
         if (w8 != 0) goto B46;
@@ -181,60 +191,60 @@ class VirtualLiveShopMotionPage
         if (w19 != 0) goto B82;
 
     B61:
-        if (w8 == 0) goto B64;
-        if (x22 != 0) goto B68;
+        if (w8 == 0) goto B113;
+        if (x1 != 0) goto B115;
         goto B65;
 
-    B64:
+    B113:
         UnresolvedCall();
-        if (x22 != 0) goto B68;
+        if (x1 != 0) goto B115;
 
     B65:
-        if (w9 != 0) goto B67;
+        if (w9 != 0) goto B114;
         UnresolvedCall();
 
-    B67:
+    B114:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B68:
+    B115:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B70;
+        if (w8 != 0) goto B117;
         UnresolvedCall();
 
-    B70:
-        if (x22 != 0) goto B74;
-        if (w9 != 0) goto B73;
+    B117:
+        if (x1 != 0) goto B121;
+        if (w9 != 0) goto B120;
         UnresolvedCall();
 
-    B73:
+    B120:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B74:
+    B121:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B77;
-        if (x21 != 0) goto B81;
-        goto B78;
+        if (w8 == 0) goto B124;
+        if (x1 != 0) goto B126;
+        goto B71;
 
-    B77:
+    B124:
         UnresolvedCall();
-        if (x21 != 0) goto B81;
+        if (x1 != 0) goto B126;
 
-    B78:
-        if (w9 != 0) goto B80;
+    B71:
+        if (w9 != 0) goto B125;
         UnresolvedCall();
 
-    B80:
+    B125:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B81:
+    B126:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
 
@@ -268,29 +278,29 @@ class VirtualLiveShopMotionPage
 
     B90:
         UnresolvedCall();
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
+        goto B127;
+        goto B127;
+        goto B127;
+        goto B127;
+        goto B127;
+        goto B127;
+        goto B127;
+        goto B127;
+        goto B127;
+        goto B127;
+        goto B127;
+        goto B127;
+        goto B127;
 
-    B103:
+    B127:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B107;
+        if (ArmCondition.NE) goto B129;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B51;
         goto B58;
 
-    B107:
+    B129:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -298,7 +308,14 @@ class VirtualLiveShopMotionPage
 
     protected override void RefreshList()
     {
-        VirtualLiveShopPageBase.InitializeData(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
+        ReadHistoryData.LoadFromStorage(/* … */);
+        UnresolvedCall();
+        CallIndirect(x9);
+        CallIndirect(x9);
+
+    B3:
         TailCall(Sekai.VirtualLiveShopPageBase.InitializeList);
     }
 

@@ -75,12 +75,12 @@ class WorldTreeController
     B5:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -139,10 +139,10 @@ class WorldTreeController
 
     public WorldTreeCacheData GetCacheData(int worldTreeId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         AreaController.GetResourceCache<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
     }
@@ -159,7 +159,7 @@ class WorldTreeController
 
     public void Instantiate(int areaId, Dictionary<int, UserArea> userAreaMap, AreaDataController areaDataController)
     {
-        // Generated implementations: 2, 104 bytes total.
+        // Generated implementations: 2, 100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -241,7 +241,7 @@ class WorldTreeController
 
     public IEnumerator LoadWorldTreeOneAsync(int treeId, Action onError)
     {
-        // Generated implementations: 8, 956 bytes total.
+        // Generated implementations: 8, 764 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -267,11 +267,9 @@ class WorldTreeController
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B9;
 
-    B3:
-        if (x8 == 0) goto B10;
+    B4:
         if (x0 == 0) goto B10;
-        if (x8 == 0) goto B10;
-        TailCall(Sekai.AreaObjectWorldTreeView.PlayTreeEffect);
+        TailCall(Sekai.AreaObjectWorldTree.PlayEffect);
 
     B7:
         UnresolvedCall();
@@ -280,7 +278,7 @@ class WorldTreeController
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B4;
 
     B9:
         return;
@@ -298,10 +296,9 @@ class WorldTreeController
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B8;
 
-    B3:
-        if (x8 == 0) goto B9;
+    B4:
         if (x0 == 0) goto B9;
-        TailCall(Sekai.AreaObjectWorldTreeView.PlayTreeEffect);
+        TailCall(Sekai.AreaObjectWorldTree.PlayEffect);
 
     B6:
         UnresolvedCall();
@@ -310,7 +307,7 @@ class WorldTreeController
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B4;
 
     B8:
         return;
@@ -338,12 +335,12 @@ class WorldTreeController
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:

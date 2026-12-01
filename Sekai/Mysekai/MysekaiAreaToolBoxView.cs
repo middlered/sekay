@@ -26,18 +26,18 @@ class MysekaiAreaToolBoxView
 
     public override UniTask ChangeAfterObject()
     {
-        // Async MoveNext: 1744 bytes, 112 blocks, 50 conditional branches.
+        // Async MoveNext: 1664 bytes, 106 blocks, 44 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.ParticleSystem.Stop x1
-        // Generated implementations: 2, 1756 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1676 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -75,10 +75,10 @@ class MysekaiAreaToolBoxView
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.ParticleSystem.Stop x1
         // Generated implementations: 2, 1172 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

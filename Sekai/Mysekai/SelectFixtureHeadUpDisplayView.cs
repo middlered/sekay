@@ -31,13 +31,13 @@ class SelectFixtureHeadUpDisplayView
         Mysekai.FixtureManager.GetFixture(/* … */);
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if (w0 == 0) goto B10;
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B31;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         UnresolvedCall();
 
-    B9:
+    B31:
         UnresolvedCall();
-        goto B29;
+        goto B34;
 
     B10:
         if (x23 == 0) goto B30;
@@ -56,12 +56,6 @@ class SelectFixtureHeadUpDisplayView
         DG.Tweening.ShortcutExtensions.DOLocalMove(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B20;
-        goto B19;
-
-    B17:
-        if (x0 == 0) goto B30;
-        UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 != 0) goto B20;
 
     B19:
         UnresolvedCall();
@@ -73,22 +67,28 @@ class SelectFixtureHeadUpDisplayView
         if (w8 == 0) goto B24;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B25;
-        goto B28;
+        goto B33;
+
+    B17:
+        if (x0 == 0) goto B30;
+        UnityEngine.Transform.set_localPosition(/* … */);
+        if (w8 != 0) goto B20;
+        goto B19;
 
     B24:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B28;
+        if (w0 == 0) goto B33;
 
     B25:
         if (x21 == 0) goto B30;
         Mysekai.ScreenLayerMysekaiHUD.GetEnableNavigateIcon(/* … */);
-        if (w0 == 0) goto B28;
+        if (w0 == 0) goto B33;
         Mysekai.ScreenLayerMysekaiHUD.InvisibleNavigateIcon(/* … */);
 
-    B28:
+    B33:
 
-    B29:
+    B34:
         TailJumpIndirect(x2);
 
     B30:
@@ -97,7 +97,7 @@ class SelectFixtureHeadUpDisplayView
 
     public void ChangeSelectNPC(MysekaiUniqueID uid, MysekaiUniqueID prevUID, bool isSwitch, Action onClickHUD)
     {
-        // Generated implementations: 2, 188 bytes total.
+        // Generated implementations: 2, 208 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
@@ -141,7 +141,7 @@ class SelectFixtureHeadUpDisplayView
 
     B11:
         UnresolvedCall();
-        goto B30;
+        goto B38;
 
     B12:
         if (x0 == 0) goto B36;
@@ -184,7 +184,7 @@ class SelectFixtureHeadUpDisplayView
 
     B27:
         _ = Mysekai.NPCAvatarPresenter.IsTweeting;
-        if (w0 == 0) goto B34;
+        if (w0 == 0) goto B39;
 
     B28:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -195,8 +195,8 @@ class SelectFixtureHeadUpDisplayView
         if (x21 == 0) goto B36;
         Mysekai.EventDispatcher.Publish(/* … */);
 
-    B30:
-        goto B35;
+    B38:
+        goto B40;
 
     B31:
         UnresolvedCall();
@@ -209,10 +209,10 @@ class SelectFixtureHeadUpDisplayView
         _ = Mysekai.NPCAvatarPresenter.IsTweeting;
         if (w0 != 0) goto B28;
 
-    B34:
+    B39:
 
-    B35:
-        CallIndirect(x8);
+    B40:
+        CallIndirect(x9);
         return;
 
     B36:
@@ -234,13 +234,13 @@ class SelectFixtureHeadUpDisplayView
         Mysekai.MysekaiCustomButton.RemoveAllAndAddListener(/* … */);
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if (w0 == 0) goto B9;
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B20;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         UnresolvedCall();
 
-    B8:
+    B20:
         UnresolvedCall();
-        goto B18;
+        goto B22;
 
     B9:
         if (x22 == 0) goto B19;
@@ -258,15 +258,15 @@ class SelectFixtureHeadUpDisplayView
         if ((w21 & (1UL << 0)) == 0) goto B15;
         DG.Tweening.ShortcutExtensions.DOLocalMove(/* … */);
         UnresolvedCall();
-        goto B17;
+        goto B21;
 
     B15:
         if (x0 == 0) goto B19;
         UnityEngine.Transform.set_localPosition(/* … */);
 
-    B17:
+    B21:
 
-    B18:
+    B22:
         TailJumpIndirect(x2);
 
     B19:
@@ -296,19 +296,19 @@ class SelectFixtureHeadUpDisplayView
         _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B10;
         UnityEngine.Camera.WorldToScreenPoint(/* … */);
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B13;
         if (x20 != 0) goto B8;
-        goto B9;
+        goto B14;
 
-    B7:
+    B13:
         UnresolvedCall();
-        if (x20 == 0) goto B9;
+        if (x20 == 0) goto B14;
 
     B8:
         // cmp x8, x1
         if (ArmCondition.NE) goto B11;
 
-    B9:
+    B14:
         UnityEngine.RectTransformUtility.ScreenPointToLocalPointInRectangle(/* … */);
         return Result();
 
@@ -406,14 +406,16 @@ class SelectFixtureHeadUpDisplayView
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
-        CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
-        DG.Tweening.TweenExtensions.IsPlaying(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B4;
 
     B6:
         return;
+
+    B4:
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+        DG.Tweening.TweenExtensions.IsPlaying(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
 
     B7:
         TailCall(Sekai.Mysekai.HeadUpDisplayBase.UpdatePosition);

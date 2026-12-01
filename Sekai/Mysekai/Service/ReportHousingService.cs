@@ -65,7 +65,7 @@ class ReportHousingService
 
     public UniTask<bool> ExecuteAsync()
     {
-        // Async MoveNext: 1688 bytes, 81 blocks, 29 conditional branches.
+        // Async MoveNext: 1632 bytes, 78 blocks, 26 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -77,17 +77,17 @@ class ReportHousingService
         // Async call: Sekai.UserReportReason..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1800 bytes total.
+        // Generated implementations: 3, 1744 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -98,14 +98,14 @@ class ReportHousingService
 
     private void OnFinishAPI(APICore<UserReportMysekaiHousingRequest, EmptyResponse> apiCore)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B7;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B6;
 
-    B3:
+    B6:
         return;
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 

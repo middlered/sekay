@@ -62,7 +62,7 @@ class FriendInviteRewardDialog
 
     private void Initialize()
     {
-        // Generated implementations: 2, 52 bytes total.
+        // Generated implementations: 2, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -86,7 +86,6 @@ class FriendInviteRewardDialog
         ImprovedLinq.All<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B7;
         if (x8 == 0) goto B11;
-        // cmp w8, #0
         goto B8;
 
     B7:
@@ -106,10 +105,10 @@ class FriendInviteRewardDialog
 
     public void Setup(UserReceivedFriendInvitationCampaignMissionReward data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         if (x8 == 0) goto B6;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);

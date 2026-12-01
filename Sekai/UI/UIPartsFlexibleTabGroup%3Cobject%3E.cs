@@ -121,10 +121,10 @@ class UIPartsFlexibleTabGroup<object>
 
     private void OnSelected(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -198,14 +198,14 @@ class UIPartsFlexibleTabGroup<object>
         // cmp w9, #1
         if (ArmCondition.LT) goto B8;
 
-    B5:
-        if (x13 == 0) goto B13;
+    B17:
+        if (x12 == 0) goto B13;
         // cmp w11, w10
-        if (x14 == 0) goto B13;
-        // cmp w10, w14
+        if (x13 == 0) goto B13;
+        // cmp w10, w13
         // ccmp w11, w10, #4, ne
         // cmp w9, w10
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B17;
 
     B8:
         if (ArmCondition.LT) goto B12;
@@ -238,10 +238,10 @@ class UIPartsFlexibleTabGroup<object>
 
     public void ShowCover(bool isShow)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

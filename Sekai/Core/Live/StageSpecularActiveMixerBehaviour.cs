@@ -49,36 +49,36 @@ class StageSpecularActiveMixerBehaviour
     B10:
         UnresolvedCall();
 
-    B11:
-        // cmp w25, w8
+    B37:
+        // cmp w24, w8
         if (ArmCondition.GE) goto B34;
 
     B12:
         if (x22 == 0) goto B36;
         _ = UnityEngine.Renderer.sharedMaterial;
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B40;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B37;
         goto B17;
 
-    B16:
+    B40:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B37;
 
     B17:
         _ = UnityEngine.Renderer.sharedMaterial;
         if (x0 == 0) goto B36;
         _ = UnityEngine.Material.shader;
-        if (w8 == 0) goto B21;
+        if (w9 == 0) goto B43;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B37;
         goto B22;
 
-    B21:
+    B43:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B37;
 
     B22:
         _ = UnityEngine.Renderer.sharedMaterial;
@@ -87,7 +87,7 @@ class StageSpecularActiveMixerBehaviour
         if (x0 == 0) goto B36;
         _ = UnityEngine.Object.name;
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B37;
         _ = UnityEngine.Renderer.sharedMaterial;
         if (w8 != 0) goto B27;
         UnresolvedCall();
@@ -95,14 +95,14 @@ class StageSpecularActiveMixerBehaviour
     B27:
         if (x22 == 0) goto B36;
         UnityEngine.Material.HasProperty(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B37;
         if (w8 != 0) goto B31;
         UnresolvedCall();
 
     B31:
         UnityEngine.Material.GetInt(/* … */);
         // cmp w0, #1
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B37;
         if (x20 != 0) goto B10;
         goto B36;
 
@@ -137,9 +137,6 @@ class StageSpecularActiveMixerBehaviour
         if (ArmCondition.LT) goto B28;
         goto B11;
 
-    B9:
-        UnityEngine.Material.EnableKeyword(/* … */);
-
     B10:
         // cmp x21, x8
         if (ArmCondition.GE) goto B28;
@@ -148,16 +145,17 @@ class StageSpecularActiveMixerBehaviour
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
-        goto B15;
+        goto B30;
 
     B14:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
 
-    B15:
-        if (x19 != 0) goto B9;
-        goto B29;
+    B30:
+        if (x19 == 0) goto B29;
+        UnityEngine.Material.EnableKeyword(/* … */);
+        goto B10;
 
     B17:
         if (x8 == 0) goto B29;

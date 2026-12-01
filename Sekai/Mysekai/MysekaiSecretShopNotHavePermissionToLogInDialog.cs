@@ -17,10 +17,10 @@ class MysekaiSecretShopNotHavePermissionToLogInDialog
     B2:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39,10 +39,10 @@ class MysekaiSecretShopNotHavePermissionToLogInDialog
     B2:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -54,14 +54,14 @@ class MysekaiSecretShopNotHavePermissionToLogInDialog
 
     private UniTask PlayButtonScale(TweenScale tc, Action onFinish)
     {
-        // Async MoveNext: 1112 bytes, 70 blocks, 30 conditional branches.
+        // Async MoveNext: 1068 bytes, 67 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

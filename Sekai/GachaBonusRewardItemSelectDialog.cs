@@ -18,7 +18,7 @@ class GachaBonusRewardItemSelectDialog
 
     private void OnClickCell(UIPartsGachaBonusRewardSelectDialogCell cell)
     {
-        // Generated implementations: 2, 220 bytes total.
+        // Generated implementations: 2, 216 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -39,7 +39,6 @@ class GachaBonusRewardItemSelectDialog
         if (x21 == 0) goto B33;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x26 == 0) goto B33;
-        // cmp w8, #0
         UIPartsGachaBonusRewardSelectDialogCell.SetSelecting(/* … */);
         if (x0 == 0) goto B33;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -49,12 +48,12 @@ class GachaBonusRewardItemSelectDialog
         if ((w0 & (1UL << 0)) == 0) goto B19;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -68,7 +67,7 @@ class GachaBonusRewardItemSelectDialog
         // cmp x8, x26
         if (ArmCondition.EQ) goto B7;
         if (x8 == 0) goto B30;
-        if (w9 == 0) goto B7;
+        if ((w9 & (1UL << 0)) == 0) goto B7;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B31;
@@ -117,23 +116,23 @@ class GachaBonusRewardItemSelectDialog
 
     B33:
         UnresolvedCall();
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
 
-    B39:
+    B46:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B42;
+        if (ArmCondition.NE) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B20;
         UnresolvedCall();
 
-    B42:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -141,7 +140,7 @@ class GachaBonusRewardItemSelectDialog
 
     private void OnClickDecideButton()
     {
-        // Generated implementations: 2, 148 bytes total.
+        // Generated implementations: 2, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -176,14 +175,14 @@ class GachaBonusRewardItemSelectDialog
     B9:
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B15;
+        if (x22 == 0) goto B15;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
@@ -238,7 +237,7 @@ class GachaBonusRewardItemSelectDialog
 
     public void Setup(MasterGacha gacha, MasterGachaBonusItemReceivableRewardGroup rewardGroup, Action<MasterGachaBonusRewardItemGroup> onItemSelect)
     {
-        // Generated implementations: 3, 320 bytes total.
+        // Generated implementations: 3, 312 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

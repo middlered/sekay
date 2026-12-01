@@ -10,15 +10,15 @@ class NPCAvatarGreetingObjective
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 1116 bytes, 67 blocks, 29 conditional branches.
+        // Async MoveNext: 1072 bytes, 64 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

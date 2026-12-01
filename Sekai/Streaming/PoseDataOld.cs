@@ -69,6 +69,8 @@ class PoseDataOld
         if (ArmCondition.LT) goto B15;
         goto B9;
 
+    B43:
+
     B8:
         _ = Streaming.PoseData.BoneCount;
         // cmp x22, w0, sxtw
@@ -83,8 +85,10 @@ class PoseDataOld
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         // cmp x22, x8
-        if (ArmCondition.HS) goto B40;
-        goto B8;
+        if (ArmCondition.LO) goto B43;
+
+    B44:
+        UnresolvedCall();
 
     B15:
         if (x22 == 0) goto B17;
@@ -109,7 +113,7 @@ class PoseDataOld
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B42;
         // cmp x22, x9
-        if (ArmCondition.HS) goto B40;
+        if (ArmCondition.HS) goto B44;
         _ = Streaming.PoseData.ShapeCount;
         // cmp x22, w0, sxtw
         if (ArmCondition.LT) goto B20;
@@ -131,8 +135,6 @@ class PoseDataOld
         if (ArmCondition.LT) goto B41;
         goto B33;
 
-    B31:
-
     B32:
         _ = Streaming.PoseData.PropBoneCount;
         // cmp x22, w0, sxtw
@@ -145,15 +147,13 @@ class PoseDataOld
         if (x8 == 0) goto B32;
         if (x9 == 0) goto B42;
         // cmp x22, x10
-        if (ArmCondition.HS) goto B40;
+        if (ArmCondition.HS) goto B44;
         if (x26 == 0) goto B42;
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         // cmp x22, x8
-        if (ArmCondition.LO) goto B31;
-
-    B40:
-        UnresolvedCall();
+        if (ArmCondition.HS) goto B44;
+        goto B32;
 
     B41:
         return;

@@ -55,7 +55,8 @@ class DeliveryActionButton
     public override void OnPointerExit(PointerEventData eventData)
     {
         UI.CustomButton.OnPointerExit(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B3;
         CallIndirect(x9);
 
@@ -68,7 +69,8 @@ class DeliveryActionButton
     public override void OnPointerUp(PointerEventData eventData)
     {
         UI.CustomButton.OnPointerUp(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B3;
         CallIndirect(x9);
 

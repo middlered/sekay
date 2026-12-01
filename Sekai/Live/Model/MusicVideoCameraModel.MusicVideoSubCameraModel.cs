@@ -19,7 +19,7 @@ class MusicVideoCameraModel.MusicVideoSubCameraModel
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
-    B3:
+    B9:
         return Result();
 
     B4:
@@ -29,11 +29,10 @@ class MusicVideoCameraModel.MusicVideoSubCameraModel
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B9;
 
     B6:
         if (x8 == 0) goto B8;
-        // cmp w8, #0
         return Result();
 
     B8:

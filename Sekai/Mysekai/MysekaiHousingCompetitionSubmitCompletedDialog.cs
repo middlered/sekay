@@ -10,11 +10,11 @@ class MysekaiHousingCompetitionSubmitCompletedDialog
 
     public override void Close()
     {
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
         if (x0 == 0) goto B4;
         Mysekai.MysekaiHousingCompetition.SubmitInfoData.Dispose(/* … */);
 
-    B3:
+    B8:
         TailCall(Sekai.SubWindowDialog.Close);
 
     B4:
@@ -23,14 +23,14 @@ class MysekaiHousingCompetitionSubmitCompletedDialog
 
     public void Dispose()
     {
-        if (x8 == 0) goto B3;
-        if (x0 == 0) goto B4;
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.SubmitInfoData.Dispose);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

@@ -47,7 +47,9 @@ class HierarchyReorderContentState
         if (x0 == 0) goto B20;
         CustomProfile.ContentHierarchyElementView.Deselect(/* … */);
         if (x8 != 0) goto B12;
-        goto B20;
+
+    B20:
+        UnresolvedCall();
 
     B17:
         if (x8 == 0) goto B20;
@@ -56,9 +58,6 @@ class HierarchyReorderContentState
         if (x20 == 0) goto B20;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
         return;
-
-    B20:
-        UnresolvedCall();
     }
 
     public void OnExit()

@@ -10,7 +10,7 @@ class RankLivePointResult
 
     private UniTask ApplyTierResult(UserRankMatchPutResponseJson json, MasterRankMatchSeason masterSeason, CancellationToken token)
     {
-        // Async MoveNext: 2316 bytes, 153 blocks, 66 conditional branches.
+        // Async MoveNext: 2284 bytes, 150 blocks, 63 conditional branches.
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.PlayTierPointAnimationAsync x1
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.SetActiveNoRankDemotion x1
         // Async call: Sekai.RankLive.UserRankMatchPutResponseJson.get_TierChangeType x1
@@ -19,11 +19,11 @@ class RankLivePointResult
         // Async call: Sekai.Result.RankLivePointResult.ApplyTierResultCaseTierUp x1
         // Async call: Sekai.Result.RankLivePointResult.TierResult..ctor x1
         // Async call: Sekai.Result.RankLivePointResult.TierResult.IsNotDemotionRank x1
-        // Generated implementations: 2, 2328 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2296 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -36,17 +36,17 @@ class RankLivePointResult
 
     private UniTask ApplyTierResultCaseTierDown(RankLivePointResult.TierResult result, CancellationToken token)
     {
-        // Async MoveNext: 2380 bytes, 162 blocks, 71 conditional branches.
+        // Async MoveNext: 2260 bytes, 153 blocks, 62 conditional branches.
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.ActivateAllTierPoints x1
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.PlayTierDownAsync x1
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.PlayTierPointAnimationAsync x2
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.UpdateInfomationBoard x1
         // Async call: Sekai.RankMatchUtility.IsBestGrade x2
-        // Generated implementations: 2, 2392 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2272 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -58,18 +58,18 @@ class RankLivePointResult
 
     private UniTask ApplyTierResultCaseTierUp(RankLivePointResult.TierResult result, MasterRankMatchSeason masterSeason, CancellationToken token)
     {
-        // Async MoveNext: 3608 bytes, 251 blocks, 109 conditional branches.
+        // Async MoveNext: 3468 bytes, 242 blocks, 101 conditional branches.
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.DeactivateAllTierPoints x2
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.PlayTierPointAnimationAsync x2
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.PlayTierUpAsync x2
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.UpdateInfomationBoard x2
         // Async call: Sekai.RankMatchUtility.IsBestGrade x3
         // Async call: Sekai.Result.RankLivePointResult.ShowGradeUpDialog x1
-        // Generated implementations: 2, 3620 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3480 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -94,31 +94,43 @@ class RankLivePointResult
 
     B5:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B18;
+        if (ArmCondition.GE) goto B27;
 
     B6:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B19;
         _ = MasterRankMatchBonusPointCondition.CalcType;
+        // cmp w0, #1
+        if (ArmCondition.GT) goto B25;
+        if (w0 == 0) goto B13;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B5;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B19;
+        goto B5;
+
+    B25:
+        // cmp w0, #2
+        if (ArmCondition.EQ) goto B15;
         // cmp w0, #3
-        if (ArmCondition.HI) goto B5;
-        TailJumpIndirect(x9);
+        if (ArmCondition.NE) goto B5;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B19;
         goto B5;
+
+    B13:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B19;
         goto B5;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B19;
-        goto B5;
+
+    B15:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B19;
         goto B5;
 
     B17:
 
-    B18:
+    B27:
         return Result();
 
     B19:
@@ -127,14 +139,14 @@ class RankLivePointResult
 
     public UniTask EndAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1048 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 1004 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.SetActiveNoRankDemotion x1
-        // Generated implementations: 2, 1060 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1016 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -207,10 +219,10 @@ class RankLivePointResult
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B21:
+    B31:
         CP.LogUtility.LogError(/* … */);
 
     B22:
@@ -250,10 +262,10 @@ class RankLivePointResult
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -276,10 +288,10 @@ class RankLivePointResult
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -291,7 +303,7 @@ class RankLivePointResult
 
     public UniTask StartAnimation(UserRankMatchPutResponseJson resultTierJson, UserRankMatchPutResponseJson bonusPointResultTierJson, RankLiveBonusPointResultJson bonusPointJson, CancellationToken token)
     {
-        // Async MoveNext: 7836 bytes, 526 blocks, 200 conditional branches.
+        // Async MoveNext: 7608 bytes, 523 blocks, 198 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x4
@@ -323,11 +335,11 @@ class RankLivePointResult
         // Async call: System.String.Format x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 3, 7948 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 7720 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -5,18 +5,18 @@ class SiteEditFixtureContentListView
 {
     public SiteEditFixtureContentListView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -39,15 +39,15 @@ class SiteEditFixtureContentListView
         if (ArmCondition.LT) goto B14;
         goto B8;
 
-    B7:
-        // cmp x21, x8
+    B18:
+        // cmp x22, x8
         if (ArmCondition.GE) goto B14;
 
     B8:
         Mysekai.ContentList.SiteEditFixtureContentListView.TryConvertUserCanvasToThumbnailData(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B18;
         UnresolvedCall();
-        goto B7;
+        goto B18;
 
     B10:
         if (ArmCondition.LT) goto B14;
@@ -55,7 +55,7 @@ class SiteEditFixtureContentListView
     B12:
         Mysekai.ContentList.SiteEditFixtureContentListView.TryConvertUserCanvasToThumbnailData(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B15;
-        // cmp x21, x8
+        // cmp x22, x8
         if (ArmCondition.LT) goto B12;
 
     B14:
@@ -89,13 +89,13 @@ class SiteEditFixtureContentListView
     B7:
         UnresolvedCall();
 
-    B8:
-        // cmp x23, x8
+    B31:
+        // cmp x24, x8
         if (ArmCondition.GE) goto B28;
 
     B9:
         Mysekai.ContentList.SiteEditFixtureContentListView.TryConvertUserFixturesToThumbnailData(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B31;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B27;
         if (x0 == 0) goto B27;
@@ -107,20 +107,20 @@ class SiteEditFixtureContentListView
         Mysekai.MysekaiFixtureUtility.IsSelectableFixture(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
         // cmp w21, #1
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B31;
         goto B7;
 
     B17:
         if (ArmCondition.LT) goto B28;
         goto B20;
 
-    B19:
-        // cmp x23, x8
+    B33:
+        // cmp x24, x8
         if (ArmCondition.GE) goto B28;
 
     B20:
         Mysekai.ContentList.SiteEditFixtureContentListView.TryConvertUserFixturesToThumbnailData(/* … */);
-        if (w0 == 0) goto B19;
+        if (w0 == 0) goto B33;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B27;
         if (x0 == 0) goto B27;
@@ -132,7 +132,7 @@ class SiteEditFixtureContentListView
         Mysekai.MysekaiFixtureUtility.IsSelectableFixture(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B27;
         // cmp w21, #0
-        if (ArmCondition.LE) goto B19;
+        if (ArmCondition.LE) goto B33;
 
     B27:
         UnresolvedCall();
@@ -184,18 +184,18 @@ class SiteEditFixtureContentListView
         UnresolvedCall();
         if (w0 == 0) goto B6;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B10;
         System.Array.Clear(/* … */);
-        goto B7;
+        goto B10;
 
     B6:
 
-    B7:
+    B10:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B9:
@@ -219,7 +219,7 @@ class SiteEditFixtureContentListView
 
     private int GetSortTypeCountOrderValue(UIPartsFixtureThumbnail.FixtureThumbnailData sort)
     {
-        // Generated implementations: 2, 776 bytes total.
+        // Generated implementations: 2, 768 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -265,7 +265,7 @@ class SiteEditFixtureContentListView
 
     private long GetSortTypeGetOrderValue(UIPartsFixtureThumbnail.FixtureThumbnailData sort)
     {
-        // Generated implementations: 2, 776 bytes total.
+        // Generated implementations: 2, 768 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -312,14 +312,14 @@ class SiteEditFixtureContentListView
 
     private int GetSortTypeLayoutCostOrderValue(UIPartsFixtureThumbnail.FixtureThumbnailData sort)
     {
-        if (x1 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x1 == 0) goto B8;
+        if (x8 == 0) goto B7;
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -356,7 +356,7 @@ class SiteEditFixtureContentListView
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B5;
+        if (x21 == 0) goto B5;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B5:
@@ -415,16 +415,16 @@ class SiteEditFixtureContentListView
         if (x0 == 0) goto B25;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B25;
-        if (x9 == 0) goto B15;
+        if (x9 == 0) goto B28;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B29;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B28:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B25;
 
     B16:
@@ -453,8 +453,8 @@ class SiteEditFixtureContentListView
     B23:
         return Result();
 
-    B24:
-        CallIndirect(x8);
+    B29:
+        CallIndirect(x9);
         if (x0 != 0) goto B16;
 
     B25:
@@ -481,7 +481,8 @@ class SiteEditFixtureContentListView
         if (x20 == 0) goto B23;
         UnresolvedCall();
         if (x8 == 0) goto B23;
-        if (w9 == 0) goto B6;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B6;
         TailCall(Sekai.Mysekai.ContentList.SiteEditFixtureContentListView.IsFilteredBySubGenreSelection);
 
     B6:
@@ -688,7 +689,7 @@ class SiteEditFixtureContentListView
 
     private void OnCellNotFound(MysekaiEventDataBase dataBase)
     {
-        // Generated implementations: 3, 1752 bytes total.
+        // Generated implementations: 3, 1668 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -858,10 +859,10 @@ class SiteEditFixtureContentListView
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B26:
+    B33:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -884,7 +885,7 @@ class SiteEditFixtureContentListView
 
     private void OnCreateCell(ListViewItem item, int listIndex)
     {
-        // Generated implementations: 3, 120 bytes total.
+        // Generated implementations: 3, 112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -912,22 +913,22 @@ class SiteEditFixtureContentListView
         if (x21 == 0) goto B13;
         // cmp w10, w8
         if (ArmCondition.LO) goto B26;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B26;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B26;
         // cmp x8, x1
         if (ArmCondition.NE) goto B26;
         UnresolvedCall();
-        if (x22 != 0) goto B14;
+        if (x22 != 0) goto B30;
         goto B25;
 
     B13:
         UnresolvedCall();
         if (x22 == 0) goto B25;
 
-    B14:
-        if (w8 == 0) goto B18;
+    B30:
+        if (w9 == 0) goto B32;
         Mysekai.MysekaiFixtureUtility.IsHomeFixture(/* … */);
         if (w0 == 0) goto B19;
 
@@ -938,7 +939,7 @@ class SiteEditFixtureContentListView
         UI.FixtureSelectCell.SetupHideInerText(/* … */);
         goto B21;
 
-    B18:
+    B32:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsHomeFixture(/* … */);
         if (w0 != 0) goto B16;
@@ -975,7 +976,7 @@ class SiteEditFixtureContentListView
 
     private UIPartsFixtureThumbnail.FixtureThumbnailData RefreshCanvasCellData(UIPartsFixtureThumbnail.FixtureThumbnailData cellData)
     {
-        // Generated implementations: 1, 628 bytes total.
+        // Generated implementations: 1, 620 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1053,10 +1054,10 @@ class SiteEditFixtureContentListView
 
     public void SetOnSearch(Action onSearch)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsFilterButton.SetCallback);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1096,8 +1097,8 @@ class SiteEditFixtureContentListView
 
     private List<UIPartsFixtureThumbnail.FixtureThumbnailData> SortCellDataList(List<UIPartsFixtureThumbnail.FixtureThumbnailData> sortList, SortType sortType, SortOrderBy sortOrder)
     {
-        // Generated implementations: 2, 192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1115,41 +1116,53 @@ class SiteEditFixtureContentListView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w22, #6
-        if (ArmCondition.HI) goto B26;
-        TailJumpIndirect(x10);
-        if (w8 == 0) goto B14;
-        if (x22 == 0) goto B15;
-
-    B6:
-        goto B23;
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B23;
-        UnresolvedCall();
-        goto B13;
+    B27:
+        // cmp w22, #2
+        if (ArmCondition.GT) goto B29;
+        if (ArmCondition.HS) goto B32;
         if (w8 == 0) goto B18;
         if (x22 != 0) goto B22;
         goto B19;
+
+    B29:
+        // cmp w22, #3
+        if (ArmCondition.EQ) goto B12;
+        // cmp w22, #4
+        if (ArmCondition.EQ) goto B33;
+        // cmp w22, #6
+        if (ArmCondition.NE) goto B26;
+        UnresolvedCall();
+        goto B13;
+
+    B32:
+        // cmp w22, #2
+        if (ArmCondition.NE) goto B26;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        goto B23;
+
+    B33:
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        if (x22 != 0) goto B6;
+        if (w9 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B6:
+        goto B23;
+
+    B12:
         UnresolvedCall();
 
     B13:
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B23;
-
-    B14:
-        UnresolvedCall();
-        if (x22 != 0) goto B6;
-
-    B15:
-        if (w9 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
         goto B23;
 
     B18:
@@ -1235,29 +1248,29 @@ class SiteEditFixtureContentListView
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B17;
+        if (x20 == 0) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         MasterDataManager.GetMasterFixture(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B23;
         if (w8 == 0) goto B9;
         Mysekai.MysekaiFixtureUtility.IsCustomFixture(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
-        goto B16;
+        goto B23;
 
     B8:
-        goto B18;
+        goto B24;
 
     B9:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsCustomFixture(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B16;
+        if ((w0 & (1UL << 0)) != 0) goto B23;
 
     B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         Mysekai.FixtureSiteLayoutedManager.GetFixturePlaceableCount(/* … */);
-        if ((w0 & (1UL << 31)) != 0) goto B16;
+        if ((w0 & (1UL << 31)) != 0) goto B23;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         _ = Mysekai.Site.SiteManager.Instance;
@@ -1267,13 +1280,11 @@ class SiteEditFixtureContentListView
         Mysekai.MysekaiMissionRequireData.IsMissionPutFixture(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UIPartsFixtureThumbnail.FixtureThumbnailData>(/* … */);
-        goto B18;
+        goto B24;
 
-    B16:
+    B23:
 
-    B17:
-
-    B18:
+    B24:
         UnresolvedCall();
         return Result();
 
@@ -1283,7 +1294,7 @@ class SiteEditFixtureContentListView
 
     private void UpdateCellDataEvent(FixtureSelectCell cell, int index, MysekaiEventDataBase dataBase)
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1410,7 +1421,7 @@ class SiteEditFixtureContentListView
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:

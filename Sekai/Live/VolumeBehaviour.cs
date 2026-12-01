@@ -10,7 +10,8 @@ class VolumeBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B6;
         UnresolvedCall();
         if (x0 == 0) goto B6;
@@ -91,28 +92,29 @@ class VolumeBehaviour
         if (w0 == 0) goto B3;
 
     B6:
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         UnityEngine.Rendering.CoreUtils.Destroy(/* … */);
         return;
 
-    B10:
+    B8:
         UnresolvedCall();
     }
 
     public void SetWeight(float weight)
     {
-        if (w8 == 0) goto B3;
-        if (x8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        if (x8 == 0) goto B7;
 
-    B3:
+    B6:
         return;
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 

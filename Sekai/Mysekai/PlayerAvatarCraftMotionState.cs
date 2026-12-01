@@ -21,7 +21,7 @@ class PlayerAvatarCraftMotionState
         if (w8 == 0) goto B5;
 
     B2:
-        if (x21 != 0) goto B6;
+        if (x21 != 0) goto B11;
         goto B10;
 
     B4:
@@ -32,12 +32,14 @@ class PlayerAvatarCraftMotionState
         UnresolvedCall();
         if (x21 == 0) goto B10;
 
-    B6:
-        if (x8 == 0) goto B10;
-        Mysekai.PlayerAvatarView.PlayAnimation(/* … */);
-        if (x8 == 0) goto B10;
+    B11:
+        if (x21 == 0) goto B10;
         if (x0 == 0) goto B10;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.ClearAvatarItem);
+        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
+        if (x0 == 0) goto B10;
+        Avatar.AvatarBase.ChangeMotion(/* … */);
+        if (x0 == 0) goto B10;
+        TailCall(Sekai.Mysekai.PlayerAvatarPresenter.ClearAvatarItem);
 
     B10:
         UnresolvedCall();
@@ -70,10 +72,10 @@ class PlayerAvatarCraftMotionState
         if (x20 == 0) goto B26;
 
     B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B8:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -81,18 +83,19 @@ class PlayerAvatarCraftMotionState
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x8 == 0) goto B26;
-        if (x0 == 0) goto B26;
-        Mysekai.PlayerAvatarView.SetVisible(/* … */);
         if (x8 == 0) goto B26;
-        if (w8 == 0) goto B14;
+        if (x0 == 0) goto B26;
+        Avatar.AvatarBase.SetVisible(/* … */);
+        if (x8 == 0) goto B26;
+        if (w9 == 0) goto B33;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        goto B25;
+        goto B34;
 
-    B14:
+    B33:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B25;
+        if ((w0 & (1UL << 0)) != 0) goto B34;
 
     B15:
         if (x8 == 0) goto B26;
@@ -112,7 +115,7 @@ class PlayerAvatarCraftMotionState
         if (x0 == 0) goto B26;
         UnityEngine.Transform.set_rotation(/* … */);
 
-    B25:
+    B34:
         return;
 
     B26:

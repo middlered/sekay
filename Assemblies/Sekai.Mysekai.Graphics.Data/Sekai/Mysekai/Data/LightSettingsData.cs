@@ -18,7 +18,8 @@ class LightSettingsData
     public Vector3 GetLightDirection(bool isHomeSite)
     {
         if (x8 == 0) goto B5;
-        if (w9 == 0) goto B3;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B3;
         // cmp w1, #0
         goto B4;
 

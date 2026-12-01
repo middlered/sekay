@@ -51,7 +51,7 @@ class LiveCostumeUnitSelectDialog
 
     public void Setup(MasterGameCharacter masterChara)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -72,19 +72,19 @@ class LiveCostumeUnitSelectDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B56;
         MasterDataManager.GetMasterUnitProfileMap(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
         if (x21 == 0) goto B57;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (w8 == 0) goto B9;
-        if (x22 != 0) goto B13;
+        if (x22 != 0) goto B98;
         goto B10;
 
     B9:
         UnresolvedCall();
-        if (x22 != 0) goto B13;
+        if (x22 != 0) goto B98;
 
     B10:
         if (w9 != 0) goto B12;
@@ -95,24 +95,24 @@ class LiveCostumeUnitSelectDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B98:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B58;
-        if (x9 == 0) goto B18;
+        if (x9 == 0) goto B99;
 
     B16:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B16;
 
-    B18:
+    B99:
         UnresolvedCall();
-        goto B20;
+        goto B100;
 
     B19:
 
-    B20:
-        CallIndirect(x8);
+    B100:
+        CallIndirect(x9);
 
     B21:
         if (x22 == 0) goto B52;
@@ -132,7 +132,7 @@ class LiveCostumeUnitSelectDialog
     B28:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B41;
-        if (x22 == 0) goto B54;
+        if (x22 == 0) goto B53;
         if (x9 == 0) goto B34;
 
     B32:
@@ -150,7 +150,7 @@ class LiveCostumeUnitSelectDialog
         CallIndirect(x8);
         if (x0 == 0) goto B55;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B54;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B51;
         // cmp x9, x8

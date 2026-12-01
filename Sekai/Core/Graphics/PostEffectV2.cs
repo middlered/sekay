@@ -5,18 +5,18 @@ class PostEffectV2
 {
     static PostEffectV2()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w9 != 0) goto B4;
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
-        if (w9 != 0) goto B6;
+    B9:
+        if ((w9 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         return Result();
     }
 
@@ -79,10 +79,10 @@ class PostEffectV2
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
         CallIndirect(x9);
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B25:
+    B29:
         TailCall(UnityEngine.Shader.SetGlobalVector);
 
     B26:
@@ -461,7 +461,7 @@ class PostEffectV2
     B4:
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B21;
         goto B15;
 
     B7:
@@ -469,14 +469,14 @@ class PostEffectV2
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B15;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
         if (x20 == 0) goto B20;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
@@ -595,46 +595,46 @@ class PostEffectV2
 
     public void SetDistortionIntensity(float value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetDistortionNoiseTextureScale(Vector2 scale)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetDistortionNoiseUVScrollSpeed(Vector2 speed)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetDistortionOffset(float value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetDistortionScale(float value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -670,19 +670,19 @@ class PostEffectV2
 
     public void SetDistortionTime(float time)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetDistortionUseNoiseTexture(bool value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -823,55 +823,55 @@ class PostEffectV2
 
     public void SetVignetteCenterX(float value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetVignetteCenterY(float value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetVignetteColor(Color value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetVignetteIntensity(float value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetVignetteRoundness(float value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetVignetteSmoothness(float value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

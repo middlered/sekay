@@ -85,10 +85,10 @@ class HomeSiteMapIcon
 
     private void OnClickButtonFeedback()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -100,7 +100,7 @@ class HomeSiteMapIcon
 
     public override UniTask OpenSiteAsync(CancellationToken ct)
     {
-        // Async MoveNext: 3088 bytes, 201 blocks, 77 conditional branches.
+        // Async MoveNext: 3036 bytes, 200 blocks, 74 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.GameObjectUtility.IsNull<object> x3
         // Async call: CP.LogUtility.LogError x1
@@ -124,11 +124,11 @@ class HomeSiteMapIcon
         // Async call: UnityEngine.Object.op_Implicit x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_localPosition x1
-        // Generated implementations: 2, 3100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3048 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -148,10 +148,10 @@ class HomeSiteMapIcon
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Component.get_transform x1
         // Generated implementations: 2, 884 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -169,10 +169,10 @@ class HomeSiteMapIcon
     B2:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -247,10 +247,10 @@ class HomeSiteMapIcon
 
     private void SetHereIcon(bool isHere)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -327,12 +327,12 @@ class HomeSiteMapIcon
         CallIndirect(x8);
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B15;
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B44;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B12;
         goto B14;
 
-    B11:
+    B44:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B14;
@@ -349,18 +349,18 @@ class HomeSiteMapIcon
         UnresolvedCall();
         CallIndirect(x8);
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
+        if ((w0 & (1UL << 0)) == 0) goto B45;
 
     B15:
         return;
 
-    B16:
-        if (w8 == 0) goto B19;
+    B45:
+        if (w9 == 0) goto B47;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B20;
         goto B28;
 
-    B19:
+    B47:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B28;
@@ -404,10 +404,10 @@ class HomeSiteMapIcon
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         if (x0 == 0) goto B39;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
 
-    B38:
+    B50:
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
         TailCall(DG.Tweening.TweenSettingsExtensions.SetEase<object>);
 
@@ -444,7 +444,7 @@ class HomeSiteMapIcon
 
     public override void SiteIconIn(MysekaiSiteType currentSiteType, MasterMysekaiRankRelease[] currentRankRelease, bool isSiteReleaseTopic, Vector3 movePosition)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -497,10 +497,10 @@ class HomeSiteMapIcon
 
     public CustomButton get_ButtonObject()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

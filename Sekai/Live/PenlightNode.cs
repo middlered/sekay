@@ -70,29 +70,29 @@ class PenlightNode
         if (ArmCondition.LT) goto B17;
 
     B20:
-        if (w8 != 0) goto B39;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B39:
+    B43:
         CP.GameObjectUtility.ChangeLayer(/* … */);
         UnresolvedCall();
         CallConstructor<Live.Model.MusicVideoPenlightModel>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B27;
-        if (w8 != 0) goto B25;
+        if ((w9 & (1UL << 0)) == 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
     B25:
         if (x0 == 0) goto B36;
-        Live.Model.MusicVideoModel.RegisterMainPenlightModel(/* … */);
+        Live.Model.MusicVideoModel.RegisterCutInPenlightModel(/* … */);
         goto B35;
 
-    B27:
-        if (w8 != 0) goto B41;
+    B46:
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
 
-    B41:
+    B47:
         if (x0 == 0) goto B36;
-        Live.Model.MusicVideoModel.RegisterCutInPenlightModel(/* … */);
+        Live.Model.MusicVideoModel.RegisterMainPenlightModel(/* … */);
 
     B35:
         return;

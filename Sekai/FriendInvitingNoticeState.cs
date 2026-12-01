@@ -5,30 +5,28 @@ class FriendInvitingNoticeState
 {
     public FriendInvitingNoticeState(ScreenLayerInsertNoti owner, float animeWaitTimeSec, float checkedAnimeWaitTimeSec)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<InsertNoticeStateBase>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         return Result();
     }
 
     private UniTask AnimeAsync(CancellationToken cancelToken, int createTaskCount)
     {
-        // Async MoveNext: 5940 bytes, 465 blocks, 172 conditional branches.
+        // Async MoveNext: 6296 bytes, 471 blocks, 173 conditional branches.
         // Async call: CP.Extensions.StringExtensions.ChangeNonBreakingSpace x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.FriendInviteNoticeCell.Refresh x1
-        // Async call: Sekai.FriendInviteNoticeCell.SetEnableButton x3
-        // Async call: Sekai.InsertNoticeRoot.PlayInAnime x2
-        // Async call: Sekai.InsertNoticeRoot.PlayOutAnime x2
         // Async call: Sekai.ScreenLayerInsertNoti.GotoNextState x1
         // Async call: Sekai.ScreenLayerInsertNoti.RegisterWaitTimeSecAsync x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
@@ -43,14 +41,15 @@ class FriendInvitingNoticeState
         // Async call: System.String.Format x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x3
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
+        // Async call: UnityEngine.Behaviour.set_enabled x6
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.GameObject.get_activeSelf x2
-        // Generated implementations: 4, 6056 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 6420 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -182,13 +181,13 @@ class FriendInvitingNoticeState
         UnresolvedCall();
         if (x8 == 0) goto B29;
         if (x8 == 0) goto B29;
-        // cmp w23, w8
+        // cmp w22, w8
         if (x0 == 0) goto B29;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B28:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -289,14 +288,8 @@ class FriendInvitingNoticeState
 
     private void OnRequestApproveOrRejectAnime(CancellationToken cancelToken, int index, bool approve, bool viewOnly = false)
     {
-        // Async MoveNext: 6256 bytes, 493 blocks, 184 conditional branches.
+        // Async MoveNext: 6928 bytes, 504 blocks, 192 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
-        // Async call: Sekai.FriendInviteNoticeCell.EnableApproveContent x2
-        // Async call: Sekai.FriendInviteNoticeCell.EnableRejectContent x2
-        // Async call: Sekai.FriendInviteNoticeCell.SetEnableButton x1
-        // Async call: Sekai.InsertNoticeRoot.MoveAnime x1
-        // Async call: Sekai.InsertNoticeRoot.PlayInAnime x1
-        // Async call: Sekai.InsertNoticeRoot.PlayOutAnime x2
         // Async call: Sekai.InvitationJoinOrganizer.Join x1
         // Async call: Sekai.InvitationUtility.Delete x1
         // Async call: Sekai.ScreenLayerInsertNoti.CancelFriendNotice x1
@@ -314,13 +307,15 @@ class FriendInvitingNoticeState
         // Async call: System.Object..ctor x3
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x3
+        // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.Component.get_transform x2
+        // Async call: UnityEngine.GameObject.SetActive x8
         // Async call: UnityEngine.Transform.get_position x2
-        // Generated implementations: 5, 6752 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 7452 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -351,15 +346,14 @@ class FriendInvitingNoticeState
         if (x0 == 0) goto B11;
         InsertNoticeRoot.ResetTween(/* … */);
         if (x8 != 0) goto B4;
-        goto B11;
+
+    B11:
+        UnresolvedCall();
 
     B9:
         if (x0 == 0) goto B11;
         InsertNoticeRoot.ResetTween(/* … */);
         return;
-
-    B11:
-        UnresolvedCall();
     }
 
     private void SetupOtherNotice(int totalCount)

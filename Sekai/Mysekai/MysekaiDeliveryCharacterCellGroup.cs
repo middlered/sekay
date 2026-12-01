@@ -31,12 +31,12 @@ class MysekaiDeliveryCharacterCellGroup
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -171,12 +171,12 @@ class MysekaiDeliveryCharacterCellGroup
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -201,20 +201,20 @@ class MysekaiDeliveryCharacterCellGroup
 
     B16:
         UnresolvedCall();
-        goto B19;
-        goto B19;
-        goto B19;
+        goto B24;
+        goto B24;
+        goto B24;
 
-    B19:
+    B24:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B22;
+        if (ArmCondition.NE) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B22:
+    B27:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -245,7 +245,7 @@ class MysekaiDeliveryCharacterCellGroup
 
     public void Setup(List<MysekaiDeliveryCharacterCell.ViewData> cellViewDataList)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -270,16 +270,16 @@ class MysekaiDeliveryCharacterCellGroup
         if (x21 == 0) goto B47;
         // cmp w8, #3
         if (ArmCondition.LT) goto B9;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B54;
         UnresolvedCall();
 
-    B6:
+    B54:
         System.Type.GetTypeFromHandle(/* … */);
         System.String.Format(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B56;
         UnresolvedCall();
 
-    B8:
+    B56:
         UnityEngine.Debug.LogError(/* … */);
 
     B9:
@@ -314,12 +314,12 @@ class MysekaiDeliveryCharacterCellGroup
     B19:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B57:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -368,7 +368,6 @@ class MysekaiDeliveryCharacterCellGroup
         if (x0 == 0) goto B47;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B47;
-        // cmp w22, #0
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp w27, w21
         if (ArmCondition.NE) goto B33;
@@ -382,19 +381,19 @@ class MysekaiDeliveryCharacterCellGroup
 
     B48:
         UnresolvedCall();
-        goto B50;
-        goto B50;
+        goto B59;
+        goto B59;
 
-    B50:
+    B59:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B53;
+        if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B29;
         UnresolvedCall();
 
-    B53:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

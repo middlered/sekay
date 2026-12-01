@@ -42,14 +42,14 @@ class ScreenLayerRecollectionWishListPresenter
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B9;
         if (x8 == 0) goto B9;
@@ -76,14 +76,14 @@ class ScreenLayerRecollectionWishListPresenter
         if (x21 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B10;
+        if (x23 == 0) goto B10;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B10;
@@ -191,16 +191,16 @@ class ScreenLayerRecollectionWishListPresenter
         TailJumpIndirect(x2);
 
     B7:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B9:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B11;
+        if (x22 == 0) goto B11;
         TailCall(Sekai.ScreenManager.Show2ButtonDialog<object>);
 
     B11:
@@ -209,7 +209,7 @@ class ScreenLayerRecollectionWishListPresenter
 
     public void Setup(ScreenLayerRecollectionWishListView view, int gachaId, Action onBackScreen)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -218,7 +218,7 @@ class ScreenLayerRecollectionWishListPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);

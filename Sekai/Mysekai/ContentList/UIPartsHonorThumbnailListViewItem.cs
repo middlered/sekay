@@ -10,10 +10,10 @@ class UIPartsHonorThumbnailListViewItem
 
     public void SetSelected(bool isSelected)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

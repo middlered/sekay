@@ -80,39 +80,31 @@ class DefaultRangeMoveOffsetImpl
     B31:
         CallIndirect(x8);
         // fcmp s9, #0.0
-        if (ArmCondition.LE) goto B35;
-        if (w8 == 0) goto B38;
-        if (w8 == 0) goto B39;
+        if (ArmCondition.LE) goto B49;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
+        if (w8 != 0) goto B34;
+        UnresolvedCall();
 
     B34:
         // fcmp s0, s1
         // cmp w8, w19
         return Result();
 
-    B35:
-        if (w8 == 0) goto B40;
-        if (w8 == 0) goto B41;
+    B49:
+        if ((w8 & (1UL << 0)) != 0) goto B51;
+        UnresolvedCall();
+
+    B51:
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
 
     B37:
         // fcmp s0, s1
         // cmp w20, w8
         return Result();
-
-    B38:
-        UnresolvedCall();
-        if (w8 != 0) goto B34;
-
-    B39:
-        UnresolvedCall();
-        goto B34;
-
-    B40:
-        UnresolvedCall();
-        if (w8 != 0) goto B37;
-
-    B41:
-        UnresolvedCall();
-        goto B37;
 
     B42:
         UnresolvedCall();
@@ -136,9 +128,9 @@ class DefaultRangeMoveOffsetImpl
     B7:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B35;
 
-    B8:
+    B33:
         if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
@@ -154,9 +146,9 @@ class DefaultRangeMoveOffsetImpl
 
     B15:
         CallIndirect(x8);
-        if (x0 != 0) goto B8;
+        if (x0 != 0) goto B33;
 
-    B16:
+    B35:
 
     B17:
         // fcmp s1, s2
@@ -164,16 +156,24 @@ class DefaultRangeMoveOffsetImpl
 
     B18:
         // fcmp s0, #0.0
-        if (ArmCondition.LE) goto B22;
-        if (w8 == 0) goto B28;
-        if (w8 == 0) goto B29;
+        if (ArmCondition.LE) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
 
     B21:
         goto B25;
 
-    B22:
-        if (w8 == 0) goto B30;
-        if (w8 == 0) goto B31;
+    B40:
+        if ((w8 & (1UL << 0)) != 0) goto B42;
+        UnresolvedCall();
+
+    B42:
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
 
     B24:
 
@@ -187,22 +187,6 @@ class DefaultRangeMoveOffsetImpl
 
     B27:
         return Result();
-
-    B28:
-        UnresolvedCall();
-        if (w8 != 0) goto B21;
-
-    B29:
-        UnresolvedCall();
-        goto B21;
-
-    B30:
-        UnresolvedCall();
-        if (w8 != 0) goto B24;
-
-    B31:
-        UnresolvedCall();
-        goto B24;
 
     B32:
         UnresolvedCall();

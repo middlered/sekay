@@ -116,8 +116,8 @@ class StorySelectableUnitStory
     B34:
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B99;
-        if (x0 == 0) goto B98;
+        if (x22 == 0) goto B98;
+        if (x0 == 0) goto B99;
         UserDataManager.GetUnitEpisodeStatus(/* … */);
         if (x0 == 0) goto B39;
         ReleaseConditionUtility.IsClear(/* … */);
@@ -197,7 +197,7 @@ class StorySelectableUnitStory
     B67:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B88;
-        if (x21 == 0) goto B103;
+        if (x21 == 0) goto B102;
         if (x9 == 0) goto B73;
 
     B71:
@@ -214,7 +214,7 @@ class StorySelectableUnitStory
     B75:
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B102;
+        if (x21 == 0) goto B103;
         if (x0 == 0) goto B104;
         UserDataManager.GetUnitEpisodeStatus(/* … */);
         if (x0 == 0) goto B60;
@@ -228,7 +228,7 @@ class StorySelectableUnitStory
         CallIndirect(x9);
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B105;
+        if (x8 == 0) goto B106;
         if (w8 != 0) goto B84;
         UnresolvedCall();
 
@@ -237,10 +237,10 @@ class StorySelectableUnitStory
         UnresolvedCall();
         AssetBundleNames.GetUnitStoryVoiceBundleName(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B106;
+        if (x0 == 0) goto B107;
         UnresolvedCall();
-        if (x8 == 0) goto B107;
-        if (x19 == 0) goto B108;
+        if (x8 == 0) goto B108;
+        if (x19 == 0) goto B105;
         UnresolvedCall();
         goto B60;
 
@@ -419,10 +419,10 @@ class StorySelectableUnitStory
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B15;
-        if (w8 == 0) goto B11;
-        if (x23 == 0) goto B12;
+        if (w8 == 0) goto B183;
+        if (x1 == 0) goto B12;
 
-    B5:
+    B182:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B15;
 
@@ -438,9 +438,9 @@ class StorySelectableUnitStory
         UnresolvedCall();
         goto B17;
 
-    B11:
+    B183:
         UnresolvedCall();
-        if (x23 != 0) goto B5;
+        if (x1 != 0) goto B182;
 
     B12:
         if (w9 != 0) goto B14;
@@ -501,9 +501,9 @@ class StorySelectableUnitStory
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x23 == 0) goto B107;
-        if (x0 == 0) goto B108;
-        MasterDataManager.GetMasterUnitStoryEpisodeGroup(/* … */);
         if (x0 == 0) goto B106;
+        MasterDataManager.GetMasterUnitStoryEpisodeGroup(/* … */);
+        if (x0 == 0) goto B108;
         _ = MasterUnitStoryEpisodeGroup.UnitEpisodeCategoryType;
         // cmp w0, w20
         if (ArmCondition.NE) goto B19;
@@ -608,10 +608,10 @@ class StorySelectableUnitStory
     B79:
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B112;
+        if (x22 == 0) goto B111;
         if (x0 == 0) goto B114;
         MasterDataManager.GetMasterUnitStoryEpisodeGroup(/* … */);
-        if (x0 == 0) goto B111;
+        if (x0 == 0) goto B112;
         _ = MasterUnitStoryEpisodeGroup.UnitEpisodeCategoryType;
         // cmp w0, w20
         if (ArmCondition.NE) goto B64;
@@ -626,7 +626,7 @@ class StorySelectableUnitStory
         if (ArmCondition.LT) goto B64;
         UnresolvedCall();
         CallConstructor<StorySelectCell.ViewData>(/* … */);
-        if (x8 == 0) goto B119;
+        if (x8 == 0) goto B118;
         if (x23 == 0) goto B117;
         UnresolvedCall();
         CallIndirect(x9);
@@ -643,7 +643,7 @@ class StorySelectableUnitStory
         UnresolvedCall();
         if (x0 == 0) goto B121;
         UnresolvedCall();
-        if (x8 == 0) goto B118;
+        if (x8 == 0) goto B119;
         if (x0 == 0) goto B122;
         UnresolvedCall();
         goto B64;
@@ -830,27 +830,27 @@ class StorySelectableUnitStory
 
     public override void Unload()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         CallIndirect(x9);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         AssetBundleNames.GetStoryTitleImageName(/* … */);
-        if (x20 == 0) goto B7;
+        if (x20 == 0) goto B3;
         AssetManager.Dispose(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         CallIndirect(x9);
         AssetBundleNames.GetStoryBackgroundName(/* … */);
-        if (x20 == 0) goto B7;
+        if (x20 == 0) goto B3;
         TailCall(Sekai.AssetManager.Dispose);
 
-    B7:
+    B3:
         UnresolvedCall();
     }
 
@@ -924,10 +924,10 @@ class StorySelectableUnitStory
 
     public override string get_TitleImageBundleName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

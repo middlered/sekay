@@ -36,10 +36,10 @@ class SekaiLegacyDrawUIRendererFeature
 
     private void AddDefaultCameraPass(ScriptableRenderer renderer)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -49,7 +49,7 @@ class SekaiLegacyDrawUIRendererFeature
         if (w8 == 0) goto B5;
 
     B2:
-        if (x8 != 0) goto B6;
+        if (x8 != 0) goto B14;
         goto B13;
 
     B4:
@@ -60,11 +60,13 @@ class SekaiLegacyDrawUIRendererFeature
         UnresolvedCall();
         if (x8 == 0) goto B13;
 
-    B6:
-        if (w8 == 0) goto B11;
+    B14:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         UnityEngine.Rendering.Universal.SekaiCameraExtensions.GetSekaiAdditionalCameraData(/* … */);
         if (x0 == 0) goto B13;
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (x19 == 0) goto B13;
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
@@ -140,10 +142,10 @@ class SekaiLegacyDrawUIRendererFeature
     B16:
         CallConstructor<UnityEngine.Rendering.Universal.ScriptableRenderPass>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B18:
+    B23:
         UnresolvedCall();
         CallConstructor<Rendering.SekaiDrawUIPass>(/* … */);
         UnresolvedCall();
@@ -210,16 +212,17 @@ class SekaiLegacyDrawUIRendererFeature
         System.Object.GetType(/* … */);
         if (x0 == 0) goto B20;
         CallIndirect(x9);
-        goto B7;
+        goto B21;
 
     B6:
 
-    B7:
+    B21:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
+        if (w9 == 0) goto B23;
+        TailCall(UnityEngine.Debug.LogWarning);
 
-    B9:
+    B23:
+        UnresolvedCall();
         TailCall(UnityEngine.Debug.LogWarning);
 
     B10:
@@ -228,11 +231,13 @@ class SekaiLegacyDrawUIRendererFeature
 
     B12:
         if (x8 == 0) goto B20;
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         UnityEngine.Rendering.Universal.SekaiCameraExtensions.GetSekaiAdditionalCameraData(/* … */);
         if (x0 == 0) goto B20;
         _ = UnityEngine.Rendering.Universal.ScriptableRenderer.cameraColorTargetHandle;
-        if (w22 == 0) goto B18;
+        // cmp w22, #1
+        if (ArmCondition.NE) goto B18;
         _ = UnityEngine.Rendering.Universal.ScriptableRenderer.cameraDepthTargetHandle;
         TailCall(Sekai.Rendering.SekaiLegacyDrawUIRendererFeature.SetupUICameraPass);
 

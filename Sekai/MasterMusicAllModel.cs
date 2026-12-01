@@ -136,7 +136,7 @@ class MasterMusicAllModel
 
     public bool ExistDifficulty(MusicDifficulty difficulty)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -159,14 +159,14 @@ class MasterMusicAllModel
     public MusicDifficulty GetDefaultDifficulty()
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         _ = MasterMusicAllModel.MusicDifficulties;
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -199,26 +199,27 @@ class MasterMusicAllModel
 
     B2:
         if (x8 == 0) goto B14;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B14;
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         MasterDataManager.GetMasterLimitedTimeMusic(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B19;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B13;
+        if (ArmCondition.LT) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         MasterDataManager.GetMasterCollaborationMode(/* … */);
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B19;
         UnresolvedCall();
         CallConstructor<MasterCollaborationModeModel>(/* … */);
 
-    B12:
+    B19:
         return Result();
 
-    B13:
+    B12:
         return Result();
 
     B14:
@@ -227,7 +228,7 @@ class MasterMusicAllModel
 
     public MasterMusicDifficultyModel GetMasterMusicDifficulty(MusicDifficulty difficulty)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -273,7 +274,7 @@ class MasterMusicAllModel
 
     public int GetPlayLevelByDifficulty(MusicDifficulty difficulty)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -335,27 +336,27 @@ class MasterMusicAllModel
 
     public bool get_ExistsMultipleMusicVocals()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         _ = MasterMusicAllModel.MusicVocals;
         if (x0 == 0) goto B10;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B15;
 
     B5:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B8;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B15:
         UnresolvedCall();
-        goto B9;
+        goto B16;
 
     B8:
 
-    B9:
-        CallIndirect(x8);
+    B16:
+        CallIndirect(x9);
         // cmp w0, #1
         return Result();
 
@@ -374,10 +375,10 @@ class MasterMusicAllModel
 
     public bool get_IsLimitedTimeMusic()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -388,11 +389,11 @@ class MasterMusicAllModel
 
     public MasterMusicModel get_Music()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B4;
+    B7:
+        if (x0 == 0) goto B4;
         return Result();
 
     B4:
@@ -408,34 +409,34 @@ class MasterMusicAllModel
 
     public MasterMusicAchievement[] get_MusicAchievements()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private MasterMusicArtist get_MusicArtist()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public IReadOnlyList<MasterMusicDifficultyModel> get_MusicDifficulties()
     {
         // Generated implementations: 1, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B4;
+    B14:
+        if (x0 == 0) goto B4;
         return Result();
 
     B4:
@@ -469,24 +470,24 @@ class MasterMusicAllModel
 
     public int get_MusicDifficultyCount()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
         _ = MasterMusicAllModel.MusicDifficulties;
         if (x0 == 0) goto B9;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B14;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B14:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B8:
+    B15:
         TailJumpIndirect(x2);
 
     B9:
@@ -496,15 +497,15 @@ class MasterMusicAllModel
     public IReadOnlyList<MasterMusicVideoCharacterModel> get_MusicVideoCharacters()
     {
         // Generated implementations: 1, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B4;
+    B14:
+        if (x0 == 0) goto B4;
         return Result();
 
     B4:
@@ -539,15 +540,15 @@ class MasterMusicAllModel
     public IReadOnlyList<MasterMusicVocalModel> get_MusicVocals()
     {
         // Generated implementations: 1, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B4;
+    B14:
+        if (x0 == 0) goto B4;
         return Result();
 
     B4:

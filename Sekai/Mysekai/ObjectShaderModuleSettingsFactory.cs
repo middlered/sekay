@@ -51,12 +51,6 @@ class ObjectShaderModuleSettingsFactory
         UnresolvedCall();
         goto B26;
         UnresolvedCall();
-        goto B26;
-        UnresolvedCall();
-        goto B26;
-        UnresolvedCall();
-        goto B26;
-        UnresolvedCall();
         if (x0 == 0) goto B34;
         // cmp w8, #1
         if (ArmCondition.LS) goto B33;
@@ -65,15 +59,6 @@ class ObjectShaderModuleSettingsFactory
         goto B31;
         UnresolvedCall();
         goto B26;
-        UnresolvedCall();
-        goto B32;
-        UnresolvedCall();
-        if (x0 == 0) goto B34;
-        // cmp w8, #1
-        if (ArmCondition.LS) goto B33;
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B33;
-        goto B31;
         UnresolvedCall();
         if (x0 == 0) goto B34;
         // tst w8, #0xfffffffe
@@ -82,9 +67,24 @@ class ObjectShaderModuleSettingsFactory
         UnresolvedCall();
         goto B26;
         UnresolvedCall();
+        if (x0 == 0) goto B34;
+        // cmp w8, #1
+        if (ArmCondition.LS) goto B33;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B33;
+        goto B31;
+        UnresolvedCall();
+        goto B26;
+        UnresolvedCall();
+        goto B26;
+        UnresolvedCall();
+        goto B26;
+        UnresolvedCall();
 
     B26:
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
+        goto B32;
+        UnresolvedCall();
         goto B32;
         UnresolvedCall();
         if (x0 == 0) goto B34;

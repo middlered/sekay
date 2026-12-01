@@ -38,7 +38,7 @@ class IconLayout
         if (x23 == 0) goto B28;
         UIPartsIcon.SetSize(/* … */);
         UnresolvedCall();
-        // cmp x25, x8
+        // cmp x26, x8
         if (ArmCondition.LT) goto B6;
 
     B10:
@@ -48,12 +48,12 @@ class IconLayout
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -94,20 +94,20 @@ class IconLayout
 
     B28:
         UnresolvedCall();
-        goto B31;
-        goto B31;
-        goto B31;
+        goto B39;
+        goto B39;
+        goto B39;
 
-    B31:
+    B39:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B34;
+        if (ArmCondition.NE) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
 
-    B34:
+    B42:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -138,21 +138,21 @@ class IconLayout
     B2:
         if (x20 == 0) goto B16;
         System.String.IsNullOrEmpty(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B5:
+    B19:
         UnresolvedCall();
-        // cmp w8, #0
-        if ((w9 & (1UL << 0)) == 0) goto B10;
-        if ((w21 & (1UL << 0)) == 0) goto B12;
-        if (w8 == 0) goto B14;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B6;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x19 == 0) goto B16;
         UIPartsIcon.Setup(/* … */);
         return;
 
-    B10:
+    B6:
+        if ((w21 & (1UL << 0)) == 0) goto B12;
+        if (w8 == 0) goto B23;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x19 == 0) goto B16;
         UIPartsIcon.Setup(/* … */);
@@ -163,7 +163,7 @@ class IconLayout
         UIPartsIcon.Setup(/* … */);
         return;
 
-    B14:
+    B23:
         if (x19 == 0) goto B16;
         UIPartsIcon.Setup(/* … */);
         return;

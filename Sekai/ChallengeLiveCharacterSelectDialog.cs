@@ -5,7 +5,7 @@ class ChallengeLiveCharacterSelectDialog
 {
     public ChallengeLiveCharacterSelectDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     public void Setup(int characterId)

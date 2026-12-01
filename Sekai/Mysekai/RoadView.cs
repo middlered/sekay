@@ -151,12 +151,12 @@ class RoadView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -189,23 +189,23 @@ class RoadView
 
     B20:
         UnresolvedCall();
-        goto B26;
-        goto B26;
-        goto B26;
-        goto B26;
-        goto B26;
-        goto B26;
+        goto B32;
+        goto B32;
+        goto B32;
+        goto B32;
+        goto B32;
+        goto B32;
 
-    B26:
+    B32:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B29;
+        if (ArmCondition.NE) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B18;
         UnresolvedCall();
 
-    B29:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -213,7 +213,7 @@ class RoadView
 
     public void UpdateView(int fixtureId, GridData gridData, FixtureLayoutData layoutData)
     {
-        // Generated implementations: 4, 144 bytes total.
+        // Generated implementations: 4, 128 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -327,10 +327,10 @@ class RoadView
         CallConstructor<Mysekai.RoadCell.NeighbourData>(/* … */);
         Mysekai.RoadCell.UpdateRoadConnection(/* … */);
         if (x19 == 0) goto B46;
-        if (w8 != 0) goto B40;
+        if (w8 != 0) goto B47;
         UnresolvedCall();
 
-    B40:
+    B47:
         CallConstructor<Mysekai.GridPosition>(/* … */);
         UnresolvedCall();
         if (x23 == 0) goto B46;
@@ -339,13 +339,13 @@ class RoadView
         if (x25 == 0) goto B46;
         CallConstructor<Mysekai.GridPosition>(/* … */);
         UnresolvedCall();
-        if (x25 == 0) goto B46;
+        if (x23 == 0) goto B46;
         CallConstructor<Mysekai.RoadCell.NeighbourData>(/* … */);
         Mysekai.RoadCell.UpdateRoadConnection(/* … */);
-        if (x26 == 0) goto B46;
+        if (x24 == 0) goto B46;
         CallConstructor<Mysekai.GridPosition>(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B46;
+        if (x23 == 0) goto B46;
         CallConstructor<Mysekai.RoadCell.NeighbourData>(/* … */);
         Mysekai.RoadCell.UpdateRoadConnection(/* … */);
         return;
@@ -356,7 +356,7 @@ class RoadView
 
     public void UpdateViewForPreview(int i)
     {
-        // Generated implementations: 4, 144 bytes total.
+        // Generated implementations: 4, 128 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
 

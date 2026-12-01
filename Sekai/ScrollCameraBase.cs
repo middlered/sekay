@@ -5,19 +5,23 @@ class ScrollCameraBase
 {
     public ScrollCameraBase()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void AddGestureHandler(EventSystemGestureHandler handler)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B4;
         TailCall(Sekai.EventSystemGestureListener.AddGestureHandler);
 
-    B2:
+    B4:
         UnresolvedCall();
     }
 
@@ -36,12 +40,12 @@ class ScrollCameraBase
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -83,7 +87,7 @@ class ScrollCameraBase
 
     protected void AdjustPinchScale()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -145,7 +149,7 @@ class ScrollCameraBase
 
     protected Vector3 ClampPosition(Vector3 pos, float pinch)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -159,7 +163,7 @@ class ScrollCameraBase
 
     protected void ClampPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -173,10 +177,10 @@ class ScrollCameraBase
 
     public virtual void Initialize()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.ScrollCameraBase.SetupScrollAreaSize);
     }
 
@@ -213,18 +217,18 @@ class ScrollCameraBase
 
     public virtual void OnPinchScale(PointerGestureData gestureData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         // fcmp s0, s2
         // fcmp s0, s1
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetPosition(Vector3 position)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -291,7 +295,7 @@ class ScrollCameraBase
 
     protected virtual void Update()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -310,19 +314,19 @@ class ScrollCameraBase
 
     public bool get_EnabledInputEvent()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_EnabledScroll()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -348,19 +352,19 @@ class ScrollCameraBase
 
     public void set_EnabledInputEvent(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_EnabledScroll(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

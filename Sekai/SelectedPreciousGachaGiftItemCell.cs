@@ -73,7 +73,18 @@ class SelectedPreciousGachaGiftItemCell
     B2:
         if (x19 == 0) goto B15;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+
+    B10:
+        if (w8 != 0) goto B12;
+
+    B11:
+        UnresolvedCall();
+
+    B12:
+        TailCall(Sekai.Utility.ResourceBoxUtility.CreateThumbnail);
+
+    B4:
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
         if (w8 != 0) goto B7;
@@ -87,18 +98,7 @@ class SelectedPreciousGachaGiftItemCell
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
-
-    B10:
-        if (w8 != 0) goto B12;
-
-    B11:
-        UnresolvedCall();
-
-    B12:
-        TailCall(Sekai.Utility.ResourceBoxUtility.CreateThumbnail);
-
-    B13:
+        if ((w0 & (1UL << 0)) != 0) goto B10;
         System.String.op_Equality(/* … */);
         if (w9 != 0) goto B12;
         goto B11;

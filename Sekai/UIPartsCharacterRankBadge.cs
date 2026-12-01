@@ -50,32 +50,32 @@ class UIPartsCharacterRankBadge
         System.Int32.ToString(/* … */);
         if (x22 == 0) goto B18;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w21 == 0) goto B10;
+        if (w21 == 0) goto B23;
         if (x0 == 0) goto B18;
         _ = TMPro.TMP_Text.transform;
         if (x0 == 0) goto B18;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B18;
         _ = TMPro.TMP_Text.transform;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B9:
+    B22:
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
 
-    B10:
-        if (w8 == 0) goto B13;
+    B23:
+        if (w9 == 0) goto B26;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
 
-    B12:
+    B25:
         return;
 
-    B13:
+    B26:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B25;
 
     B14:
         if (x0 == 0) goto B18;
@@ -83,7 +83,7 @@ class UIPartsCharacterRankBadge
         if (x0 == 0) goto B18;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B18;
-        UIPartsDeformationCharacterIcon.UpdateIcon(/* … */);
+        UIPartsDeformationCharacterIcon.set_CharacterId(/* … */);
         return;
 
     B18:

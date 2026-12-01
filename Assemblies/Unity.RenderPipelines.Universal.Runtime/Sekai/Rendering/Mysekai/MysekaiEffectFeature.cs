@@ -62,10 +62,10 @@ class MysekaiEffectFeature
 
     public override void SetupRenderPasses(ScriptableRenderer renderer, in RenderingData renderingData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         UnityEngine.Rendering.Universal.ScriptableRendererFeature.SetupRenderPasses(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();

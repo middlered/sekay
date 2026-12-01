@@ -149,7 +149,7 @@ class ScoreLogic
         UnresolvedCall();
 
     B2:
-        if (x21 == 0) goto B58;
+        if (x21 == 0) goto B64;
         if (x9 == 0) goto B7;
 
     B5:
@@ -190,62 +190,64 @@ class ScoreLogic
     B19:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B22;
-        goto B58;
+        if (x0 != 0) goto B59;
+        goto B64;
 
     B21:
         CallIndirect(x8);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B64;
 
-    B22:
+    B59:
         CallIndirect(x9);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B64;
         CallIndirect(x9);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B64;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B49;
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B64;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         // fcmp s11, #0.0
         if (ArmCondition.LS) goto B49;
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B64;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B35;
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B64;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B64;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B35;
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B64;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B64;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
 
     B35:
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B64;
 
     B37:
         // cmp w21, w8
         if (ArmCondition.GE) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B42;
-        goto B43;
+        goto B62;
 
-    B41:
-        if ((w9 & (1UL << 0)) != 0) goto B43;
+    B61:
+        if ((w9 & (1UL << 0)) != 0) goto B62;
 
     B42:
         UnresolvedCall();
 
-    B43:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         // cmp w25, w8
-        if (ArmCondition.LE) goto B50;
+        if (ArmCondition.LE) goto B65;
         if (x0 != 0) goto B37;
-        goto B58;
+
+    B64:
+        UnresolvedCall();
 
     B46:
         if (w20 == 0) goto B48;
@@ -257,15 +259,15 @@ class ScoreLogic
     B49:
         return Result();
 
-    B50:
-        if (x0 == 0) goto B58;
+    B65:
+        if (x0 == 0) goto B64;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B54;
+        if ((w9 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B55;
         goto B56;
 
-    B54:
+    B66:
         if ((w9 & (1UL << 0)) != 0) goto B56;
 
     B55:
@@ -276,44 +278,31 @@ class ScoreLogic
         UnresolvedCall();
         if (w20 != 0) goto B47;
         goto B48;
-
-    B58:
-        UnresolvedCall();
     }
 
     public virtual void CalculateScore(INote note, bool dropOut = false)
     {
         CallIndirect(x9);
-        if (w8 == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
 
-    B2:
+    B21:
+        if (w9 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
         // fcmp s0, s1
-        if (w8 != 0) goto B18;
-        goto B7;
-
-    B4:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        // fcmp s0, s1
-        if (w8 == 0) goto B14;
-        if (w8 != 0) goto B18;
-
-    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B18:
+    B6:
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
         // fcmp s0, s1
         CallIndirect(x9);
         TailCall(Sekai.Core.Live.LiveViewExt.UpdateScore);
-
-    B14:
-        UnresolvedCall();
-        if (w8 != 0) goto B18;
-        goto B7;
     }
 
     public virtual void Continue(float time)
@@ -479,13 +468,14 @@ class ScoreLogic
 
     B54:
 
-    B55:
-        if ((w8 & (1UL << 0)) != 0) goto B57;
+    B104:
+        if ((w8 & (1UL << 0)) != 0) goto B105;
         UnresolvedCall();
 
-    B57:
+    B105:
         UnresolvedCall();
-        if (w8 == 0) goto B63;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B106;
         if (x9 == 0) goto B62;
 
     B60:
@@ -495,16 +485,16 @@ class ScoreLogic
 
     B62:
         UnresolvedCall();
-        goto B66;
+        goto B107;
 
-    B63:
-        // cmp w23, #1
+    B106:
+        // cmp w21, #1
         if (ArmCondition.GE) goto B102;
-        goto B82;
+        goto B110;
 
     B65:
 
-    B66:
+    B107:
         CallIndirect(x9);
         if (x9 == 0) goto B70;
 
@@ -515,26 +505,26 @@ class ScoreLogic
 
     B70:
         UnresolvedCall();
-        goto B99;
+        goto B108;
 
     B71:
 
-    B99:
+    B108:
         CallIndirect(x8);
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 != 0) goto B101;
+        if (w8 != 0) goto B109;
         UnresolvedCall();
 
-    B101:
-        // cmp w23, #1
-        if (ArmCondition.LT) goto B82;
+    B109:
+        // cmp w21, #1
+        if (ArmCondition.LT) goto B110;
         // fcmp s1, s0
-        if (ArmCondition.MI) goto B82;
+        if (ArmCondition.MI) goto B110;
 
     B102:
         Core.Live.LiveViewExt.UpdateLife(/* … */);
 
-    B82:
+    B110:
         return;
 
     B83:
@@ -576,7 +566,7 @@ class ScoreLogic
 
     B96:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        goto B55;
+        goto B104;
 
     B97:
         CallIndirect(x8);
@@ -709,7 +699,7 @@ class ScoreLogic
     public virtual void LifeRecovery(int recoveryValue)
     {
         if (x9 == 0) goto B12;
-        if (w9 == 0) goto B16;
+        if ((w9 & (1UL << 0)) == 0) goto B16;
         return;
 
     B16:
@@ -727,7 +717,7 @@ class ScoreLogic
 
     public virtual void Setup(LiveBootDataBase bootData, NoteBase[] noteBases, EventBase[] eventBases, SkillLogic skillLogic, LiveViewBase[] liveViews)
     {
-        // Generated implementations: 5, 684 bytes total.
+        // Generated implementations: 5, 676 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -756,51 +746,51 @@ class ScoreLogic
         if (x8 == 0) goto B32;
         if (x9 == 0) goto B32;
         if (x9 == 0) goto B32;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B10:
+    B35:
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
     B12:
         // fcmp s0, s2
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B14:
-        if (x22 != 0) goto B18;
-        if (w9 != 0) goto B17;
+    B36:
+        if (x1 != 0) goto B38;
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B17:
+    B37:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B18:
+    B38:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B21;
-        if (x22 != 0) goto B25;
+        if (w8 == 0) goto B40;
+        if (x1 != 0) goto B42;
         goto B22;
 
-    B21:
+    B40:
         UnresolvedCall();
-        if (x22 != 0) goto B25;
+        if (x1 != 0) goto B42;
 
     B22:
-        if (w9 != 0) goto B24;
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
-    B24:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B25:
+    B42:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B32;
@@ -857,12 +847,12 @@ class ScoreLogic
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B61;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B117;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B117:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1026,66 +1016,66 @@ class ScoreLogic
 
     B64:
         UnresolvedCall();
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
 
-    B113:
+    B118:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B116;
+        if (ArmCondition.NE) goto B121;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B62;
         UnresolvedCall();
 
-    B116:
+    B121:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1126,12 +1116,12 @@ class ScoreLogic
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B82:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1249,41 +1239,41 @@ class ScoreLogic
         UnresolvedCall();
 
     B54:
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
 
-    B78:
+    B83:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B81;
+        if (ArmCondition.NE) goto B86;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B44;
         UnresolvedCall();
 
-    B81:
+    B86:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1297,24 +1287,24 @@ class ScoreLogic
     B2:
         if (x20 == 0) goto B15;
         _ = Live.NoteBase.Result;
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B21;
         _ = Live.NoteBase.Result;
         // cmp w0, #6
-        if (ArmCondition.LT) goto B7;
-        if (w8 != 0) goto B16;
+        if (ArmCondition.LT) goto B19;
+        if (w8 != 0) goto B20;
         goto B8;
 
-    B7:
-        if (w8 != 0) goto B16;
+    B19:
+        if (w8 != 0) goto B20;
 
     B8:
         UnresolvedCall();
 
-    B16:
+    B20:
         System.Math.Max(/* … */);
         Core.Live.LiveViewExt.UpdateCombo(/* … */);
 
-    B14:
+    B21:
         return;
 
     B15:
@@ -1325,14 +1315,42 @@ class ScoreLogic
     {
         if (x1 == 0) goto B25;
         _ = Live.NoteBase.Result;
-        // cmp w8, #7
-        if (ArmCondition.HI) goto B10;
-        TailJumpIndirect(x10);
+        // cmp w0, #4
+        if (ArmCondition.LE) goto B33;
+        // cmp w0, #6
+        if (ArmCondition.GT) goto B37;
+        // cmp w0, #5
+        if (ArmCondition.EQ) goto B4;
+        // cmp w0, #6
+        if (ArmCondition.NE) goto B10;
         goto B9;
+
+    B33:
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B3;
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B40;
+        // cmp w0, #4
+        if (ArmCondition.NE) goto B10;
         goto B9;
+
+    B37:
+        // cmp w0, #7
+        if (ArmCondition.EQ) goto B5;
+        // cmp w0, #8
+        if (ArmCondition.NE) goto B10;
         goto B9;
+
+    B3:
         goto B9;
+
+    B4:
         goto B9;
+
+    B5:
+        goto B9;
+
+    B40:
 
     B9:
 
@@ -1344,11 +1362,11 @@ class ScoreLogic
         // cmp w0, #6
         if (ArmCondition.GT) goto B27;
         _ = Live.NoteBase.Description;
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B17;
         // cmp w0, #4
         if (ArmCondition.EQ) goto B16;
         // cmp w0, #2
-        if (ArmCondition.EQ) goto B17;
-        // cmp w0, #1
         if (ArmCondition.NE) goto B27;
         goto B18;
 
@@ -1368,30 +1386,30 @@ class ScoreLogic
 
     protected virtual void UpdateScoreRank()
     {
-        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B16;
         // cmp w9, w10
-        if (ArmCondition.GE) goto B6;
+        if (ArmCondition.GE) goto B12;
         // cmp w9, w10
-        if (ArmCondition.GE) goto B7;
+        if (ArmCondition.GE) goto B13;
         // cmp w9, w10
-        if (ArmCondition.GE) goto B8;
+        if (ArmCondition.GE) goto B14;
         // cmp w9, w8
-        if (ArmCondition.GE) goto B9;
+        if (ArmCondition.GE) goto B15;
         return;
 
-    B6:
+    B12:
         return;
 
-    B7:
+    B13:
         return;
 
-    B8:
+    B14:
         return;
 
-    B9:
+    B15:
         return;
 
-    B10:
+    B16:
         UnresolvedCall();
     }
 

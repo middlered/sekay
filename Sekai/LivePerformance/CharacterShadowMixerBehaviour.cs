@@ -10,32 +10,32 @@ class CharacterShadowMixerBehaviour
 
     public override void OnGraphStart(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnityEngine.Playables.PlayableBehaviour.OnGraphStart(/* … */);
         UnityEngine.Playables.PlayableExtensions.GetInputCount<__Il2CppFullySharedGenericStructType>(/* … */);
         // cmp w0, #1
         if (ArmCondition.LT) goto B8;
 
-    B4:
+    B13:
         UnityEngine.Playables.PlayableExtensions.GetInput<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B6:
+    B15:
         UnityEngine.Playables.ScriptPlayable<object>.op_Explicit(/* … */);
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
         if (x0 == 0) goto B9;
         UnresolvedCall();
         UnityEngine.Playables.PlayableExtensions.GetInputCount<__Il2CppFullySharedGenericStructType>(/* … */);
         // cmp w22, w0
-        if (ArmCondition.LT) goto B4;
+        if (ArmCondition.LT) goto B13;
 
     B8:
         return;
@@ -46,31 +46,31 @@ class CharacterShadowMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B40:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B35;
+        goto B48;
 
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B35;
+        if ((w0 & (1UL << 0)) != 0) goto B48;
 
     B6:
-        if (x8 == 0) goto B35;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B35;
+        if (x8 == 0) goto B48;
+        // cmp w23, #1
+        if (ArmCondition.LT) goto B48;
         Timeline.Common.PlayableUtil.GetCurrentClipIndex(/* … */);
         goto B10;
 
-    B9:
-        // cmp x26, x22
+    B42:
+        // cmp x27, x22
         if (ArmCondition.EQ) goto B31;
 
     B10:
@@ -87,12 +87,12 @@ class CharacterShadowMixerBehaviour
         if (x23 == 0) goto B36;
         if (x0 == 0) goto B36;
         _ = UnityEngine.Playables.PlayableDirector.time;
-        // fcmp d10, d0
+        // fcmp d8, d0
         if (ArmCondition.HI) goto B20;
         _ = UnityEngine.Timeline.TimelineClip.end;
         if (x0 == 0) goto B36;
         _ = UnityEngine.Playables.PlayableDirector.time;
-        // fcmp d10, d0
+        // fcmp d8, d0
         if (ArmCondition.GE) goto B13;
 
     B20:
@@ -103,32 +103,31 @@ class CharacterShadowMixerBehaviour
         if (ArmCondition.HS) goto B37;
         if (w8 == 0) goto B25;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B9;
+        if ((w0 & (1UL << 0)) != 0) goto B42;
         goto B26;
 
     B25:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B9;
+        if ((w0 & (1UL << 0)) != 0) goto B42;
 
     B26:
         UnityEngine.Playables.PlayableExtensions.GetInputWeight<__Il2CppFullySharedGenericStructType>(/* … */);
         if (x23 == 0) goto B36;
         if (x8 == 0) goto B36;
         if (x8 == 0) goto B36;
-        // cmp x27, x22
-        if (ArmCondition.NE) goto B9;
-        // cmp w8, #0
-        goto B9;
+        // cmp x26, x22
+        if (ArmCondition.NE) goto B42;
+        goto B42;
 
     B31:
         if (x0 == 0) goto B36;
         Core.CharacterShadowController.SetDirectionalShadowData(/* … */);
         // cmp w8, w28
-        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.EQ) goto B48;
         if (x8 == 0) goto B36;
 
-    B35:
+    B48:
         return;
 
     B36:
@@ -140,12 +139,12 @@ class CharacterShadowMixerBehaviour
 
     public void Setup(CharacterShadowController shadowController, PlayableDirector director, bool isAdjustShadowAlpha, TimelineClip[] clips)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

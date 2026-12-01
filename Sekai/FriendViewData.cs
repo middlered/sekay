@@ -37,20 +37,20 @@ class FriendViewData
     B11:
         UnresolvedCall();
         FriendViewData.SetupLoginStatus(/* … */);
-        if (x8 == 0) goto B15;
-        if (x21 == 0) goto B16;
+        if (x8 == 0) goto B43;
+        if (x22 == 0) goto B44;
         UnresolvedCall();
         CallConstructor<CardThumbnailViewDataBase>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B17;
         goto B29;
 
-    B15:
+    B43:
         UnresolvedCall();
         UnresolvedCall();
-        goto B39;
+        goto B53;
 
-    B16:
+    B44:
         UnresolvedCall();
         if (x8 == 0) goto B29;
 
@@ -62,22 +62,22 @@ class FriendViewData
 
     B20:
         if (x9 == 0) goto B29;
-        // cmp x19, x10
+        // cmp x25, x10
         if (ArmCondition.GE) goto B30;
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B24:
+    B48:
         HonorUtility.TryFindUserHonorMission(/* … */);
         UnresolvedCall();
         CallConstructor<Honor.HonorInfo>(/* … */);
-        if (x27 == 0) goto B29;
-        if (x22 == 0) goto B27;
+        if (x19 == 0) goto B29;
+        if (x22 == 0) goto B49;
         UnresolvedCall();
         if (x0 == 0) goto B41;
 
-    B27:
-        // cmp x19, x8
+    B49:
+        // cmp x25, x8
         if (ArmCondition.HS) goto B40;
         UnresolvedCall();
         if (x8 != 0) goto B20;
@@ -97,8 +97,7 @@ class FriendViewData
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
         UnresolvedCall();
-        CallConstructor<PlayerFrameModel>(/* … */);
-        goto B39;
+        goto B52;
 
     B34:
         if (x8 == 0) goto B29;
@@ -106,9 +105,11 @@ class FriendViewData
         if (w9 == 0) goto B40;
         if (x8 == 0) goto B29;
         UnresolvedCall();
+
+    B52:
         CallConstructor<PlayerFrameModel>(/* … */);
 
-    B39:
+    B53:
         TailCall(Unresolved);
 
     B40:
@@ -180,22 +181,34 @@ class FriendViewData
         if (x20 == 0) goto B21;
         _ = UserLoginStatus.LoginStatus;
         // cmp w0, #7
-        if (ArmCondition.HI) goto B11;
-        TailJumpIndirect(x10);
+        if (ArmCondition.HI) goto B27;
+        // tst w8, w9
+        if (ArmCondition.NE) goto B7;
+        // tst w8, w9
+        if (ArmCondition.EQ) goto B24;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
         goto B15;
+
+    B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
         goto B15;
+
+    B24:
+        // cmp w21, #6
+        if (ArmCondition.NE) goto B27;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B21;
+        goto B15;
+
+    B27:
+        if (w21 != 0) goto B13;
 
     B10:
         return;
 
-    B11:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
-        goto B15;
+    B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
 

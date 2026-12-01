@@ -5,10 +5,10 @@ class ParentFollowInfo
 {
     public ParentFollowInfo()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(System.Object..ctor);
     }
 
@@ -25,14 +25,14 @@ class ParentFollowInfo
     B4:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B10;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B7:
-        if (w8 != 0) goto B9;
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B9:
+    B18:
         goto B14;
 
     B10:

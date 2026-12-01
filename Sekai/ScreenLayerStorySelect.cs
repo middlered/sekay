@@ -125,7 +125,7 @@ class ScreenLayerStorySelect
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B11;
         goto B10;
 
     B4:
@@ -139,12 +139,12 @@ class ScreenLayerStorySelect
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B10;
 
-    B6:
+    B11:
         CallIndirect(x9);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B8:
+    B13:
         AssetBundleNames.GetStoryBackgroundName(/* … */);
         if (x19 == 0) goto B10;
         TailCall(Sekai.ScreenManager.ShowBackground);
@@ -155,10 +155,10 @@ class ScreenLayerStorySelect
 
     private void OnBackUIScreenOverride(bool isWaitExitAnimation)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -215,10 +215,10 @@ class ScreenLayerStorySelect
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -252,10 +252,10 @@ class ScreenLayerStorySelect
         if (x0 == 0) goto B26;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B26;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B8:
+    B29:
         AssetBundleNames.GetStoryTitleImageName(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -266,28 +266,28 @@ class ScreenLayerStorySelect
         if (x20 == 0) goto B26;
         UI.UITextureLoader.Load(/* … */);
         CallIndirect(x9);
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B33;
         if (w8 != 0) goto B14;
         UnresolvedCall();
 
     B14:
         _ = ScreenManager.Instance;
         if (x8 == 0) goto B26;
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B17:
+    B32:
         AssetBundleNames.GetStoryBackgroundName(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B26;
         ScreenManager.ShowBackground(/* … */);
 
-    B19:
+    B33:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
@@ -445,10 +445,10 @@ class ScreenLayerStorySelect
     B10:
         _ = ScreenManager.Instance;
         if (x8 == 0) goto B15;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         AssetBundleNames.GetStoryBackgroundName(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -475,10 +475,10 @@ class ScreenLayerStorySelect
         // Async call: Sekai.StorySelectCell.ViewData..ctor x1
         // Async call: Sekai.UserDataManager.GetUnitEpisodeStatus x1
         // Generated implementations: 2, 2204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -519,15 +519,15 @@ class ScreenLayerStorySelect
         UnresolvedCall();
         CallConstructor<StorySelectableUnitStory>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B9:
+    B17:
         _ = ScreenManager.Instance;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B11:
+    B19:
         AssetBundleNames.GetStoryBackgroundName(/* … */);
         if (x23 == 0) goto B16;
         ScreenManager.ShowBackground(/* … */);
@@ -538,7 +538,7 @@ class ScreenLayerStorySelect
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B16;
+        if (x21 == 0) goto B16;
         TailCall(Unresolved);
 
     B16:

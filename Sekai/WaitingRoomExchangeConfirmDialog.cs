@@ -87,7 +87,7 @@ class WaitingRoomExchangeConfirmDialog
     B24:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        if (x22 == 0) goto B77;
+        if (x22 == 0) goto B76;
         if (x9 == 0) goto B30;
 
     B28:
@@ -104,7 +104,7 @@ class WaitingRoomExchangeConfirmDialog
     B32:
         CallIndirect(x8);
         if (x0 == 0) goto B75;
-        if (x21 == 0) goto B76;
+        if (x21 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B36;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);

@@ -5,13 +5,13 @@ class WaterSurfaceClip
 {
     public WaterSurfaceClip()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceFloatBlend>(/* … */);
         UnresolvedCall();
@@ -21,24 +21,24 @@ class WaterSurfaceClip
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceFloatBlend>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceVector2Blend>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceVector2Blend>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B8:
+    B14:
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceVector2Blend>(/* … */);
         UnresolvedCall();
@@ -57,7 +57,7 @@ class WaterSurfaceClip
         UnresolvedCall();
         CallConstructor<Timeline.Common.ReferenceBoolParam>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:

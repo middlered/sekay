@@ -255,10 +255,10 @@ class CustomProfileSelectCollectionSubWindow
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B32;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B9:
+    B35:
         CustomProfile.CustomProfileUtility.GetValidateRemainCollectionResources(/* … */);
         UnresolvedCall();
         CustomProfile.CustomProfileUtility.GetAllCollectionMasterData(/* … */);

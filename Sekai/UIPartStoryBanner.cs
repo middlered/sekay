@@ -36,7 +36,7 @@ class UIPartStoryBanner
 
     public void SetOnClickAction(Action<UIPartStoryBanner> action)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -65,26 +65,24 @@ class UIPartStoryBanner
     B2:
         if (w21 == 0) goto B6;
         // cmp w8, #4
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
         MasterDataManager.GetMasterEventStory(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        goto B8;
+        goto B14;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
         MasterDataManager.GetMasterUnitStoryEpisodeGroup(/* … */);
+
+    B14:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-
-    B8:
         UnresolvedCall();
         TailCall(Sekai.UIPartStoryBanner.Setup);
 
-    B9:
+    B15:
         return;
 
     B10:
@@ -93,7 +91,7 @@ class UIPartStoryBanner
 
     public void Setup(UIPartStoryBanner.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -101,7 +99,7 @@ class UIPartStoryBanner
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B41:
         UnresolvedCall();
         if (x8 == 0) goto B38;
         if (x9 == 0) goto B18;
@@ -122,10 +120,10 @@ class UIPartStoryBanner
         if (x8 == 0) goto B38;
         if (x8 == 0) goto B38;
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B16:
+    B44:
         AssetBundleNames.GetEventStoryScreenImageName(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -151,10 +149,10 @@ class UIPartStoryBanner
         if (x8 == 0) goto B38;
         if (x8 == 0) goto B38;
         UnresolvedCall();
-        if (w8 != 0) goto B31;
+        if (w9 != 0) goto B47;
         UnresolvedCall();
 
-    B31:
+    B47:
         AssetBundleNames.GetUnitStoryScreenImageName(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);

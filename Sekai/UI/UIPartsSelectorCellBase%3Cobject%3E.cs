@@ -54,10 +54,10 @@ class UIPartsSelectorCellBase<object>
 
     public void SetEnabled(bool isEnabled)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -129,10 +129,10 @@ class UIPartsSelectorCellBase<object>
 
     public void SetText(string text)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -143,7 +143,7 @@ class UIPartsSelectorCellBase<object>
 
     B2:
         if (x8 == 0) goto B13;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return;
 
     B5:
@@ -200,7 +200,6 @@ class UIPartsSelectorCellBase<object>
 
     B7:
         if (x0 == 0) goto B12;
-        // cmp w22, #0
         UnityEngine.GameObject.SetActive(/* … */);
 
     B9:
@@ -216,10 +215,10 @@ class UIPartsSelectorCellBase<object>
 
     private void ShowsBadge(bool shows)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -314,10 +313,10 @@ class UIPartsSelectorCellBase<object>
 
     public bool get_IsSelected()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

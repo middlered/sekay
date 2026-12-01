@@ -167,7 +167,7 @@ class DistributeReplayRecorder
 
     private string GetUniqueTargetName()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -175,13 +175,13 @@ class DistributeReplayRecorder
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B4:
+    B33:
         UnresolvedCall();
-        if (w8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B35;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         UnresolvedCall();
         if (w8 != 0) goto B7;
@@ -252,7 +252,7 @@ class DistributeReplayRecorder
         System.String.Concat(/* … */);
         return Result();
 
-    B27:
+    B35:
         return Result();
 
     B28:
@@ -281,13 +281,17 @@ class DistributeReplayRecorder
 
     private bool PrepareFile()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         ReplayUtility.GetReplayDirectoryPath(/* … */);
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         Streaming.DistributeReplayRecorder.GetUniqueTargetName(/* … */);
+        if (w8 != 0) goto B5;
+        goto B4;
+
+    B6:
         if (w8 != 0) goto B5;
 
     B4:
@@ -298,10 +302,6 @@ class DistributeReplayRecorder
         UnresolvedCall();
         ReplayUtility.InitDirectory(/* … */);
         return Result();
-
-    B6:
-        if (w8 != 0) goto B5;
-        goto B4;
     }
 
     private bool PrepareThread()
@@ -382,12 +382,13 @@ class DistributeReplayRecorder
         UnresolvedCall();
 
     B17:
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
-        if (w8 == 0) goto B24;
+    B77:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
         if (w8 != 0) goto B22;
         UnresolvedCall();
 
@@ -423,12 +424,13 @@ class DistributeReplayRecorder
         UnresolvedCall();
 
     B35:
-        if ((w8 & (1UL << 0)) != 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         UnresolvedCall();
 
-    B37:
-        if (w8 == 0) goto B25;
+    B78:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if (w8 != 0) goto B40;
         UnresolvedCall();
 
@@ -559,7 +561,7 @@ class DistributeReplayRecorder
     private void SaveNextFrame(FileStream file, ReplayFrameDataCache frame)
     {
         if (x8 == 0) goto B16;
-        if (w9 != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B18;
         if (x19 == 0) goto B16;
         CallIndirect(x9);
         // cmp x0, x9
@@ -575,8 +577,8 @@ class DistributeReplayRecorder
     B9:
         if (x8 == 0) goto B16;
 
-    B10:
-        if (w8 == 0) goto B12;
+    B18:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         return;
 
     B12:
@@ -641,23 +643,25 @@ class DistributeReplayRecorder
     private void Update()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B12;
 
-    B9:
+    B11:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
-        if (w8 != 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B6;
 
     B3:
         return;
 
     B4:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B11;
 
-    B10:
+    B12:
         UnresolvedCall();
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
 
     B6:
         if ((w8 & (1UL << 0)) != 0) goto B8;
@@ -686,7 +690,8 @@ class DistributeReplayRecorder
 
     public bool get_CanSend()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         _ = Streaming.DistributeReplayRecorder.IsFinised;
         if ((w0 & (1UL << 0)) == 0) goto B3;
 
@@ -704,10 +709,10 @@ class DistributeReplayRecorder
 
     private ReplayWriteResult.State get_CurrentWriteState()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -719,8 +724,8 @@ class DistributeReplayRecorder
     public bool get_IsFinised()
     {
         System.Threading.Monitor.Enter(/* … */);
-        // cmp w8, #0
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
 
     B1:
         System.Threading.Monitor.Exit(/* … */);
@@ -735,7 +740,8 @@ class DistributeReplayRecorder
         if (ArmCondition.NE) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B1;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B1;
         goto B2;
 
     B8:
@@ -746,10 +752,10 @@ class DistributeReplayRecorder
 
     private bool get_IsOverLimit()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -775,17 +781,18 @@ class DistributeReplayRecorder
 
     private void set_CurrentWriteState(ReplayWriteResult.State value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsFinised(bool value)
     {
         System.Threading.Monitor.Enter(/* … */);
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
 
     B1:
         System.Threading.Monitor.Exit(/* … */);
@@ -800,7 +807,8 @@ class DistributeReplayRecorder
         if (ArmCondition.NE) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B1;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B1;
         goto B2;
 
     B8:
@@ -811,10 +819,10 @@ class DistributeReplayRecorder
 
     private void set_IsOverLimit(bool value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

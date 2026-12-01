@@ -70,9 +70,19 @@ class ScreenLayerMysekaiCraft
         if (x20 == 0) goto B31;
         Mysekai.ContentList.CraftContentList.RefreshSideTab(/* … */);
         if (x8 == 0) goto B31;
-        if (w8 == 0) goto B26;
-        if (w8 != 0) goto B29;
-        goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        MysekaiUserDataUtility.IsCanCraftAnyColor(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B29;
+        TailCall(Sekai.Mysekai.ContentList.CraftContentList.UpdateCells);
+
+    B29:
+        CallIndirect(x9);
+        if (x8 == 0) goto B31;
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiCraft.RestoreSelectItem);
 
     B19:
         UnresolvedCall();
@@ -88,25 +98,11 @@ class ScreenLayerMysekaiCraft
         UnresolvedCall();
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B25:
+    B38:
         TailCall(CP.LogUtility.LogError);
-
-    B26:
-        UnresolvedCall();
-        if (w8 != 0) goto B29;
-
-    B27:
-        MysekaiUserDataUtility.IsCanCraftAnyColor(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B29;
-        TailCall(Sekai.Mysekai.ContentList.CraftContentList.UpdateCells);
-
-    B29:
-        CallIndirect(x9);
-        if (x8 == 0) goto B31;
-        TailCall(Sekai.Mysekai.ScreenLayerMysekaiCraft.RestoreSelectItem);
 
     B31:
         UnresolvedCall();
@@ -114,15 +110,15 @@ class ScreenLayerMysekaiCraft
 
     private UniTask ExecuteHarvestLogData()
     {
-        // Async MoveNext: 1032 bytes, 65 blocks, 29 conditional branches.
+        // Async MoveNext: 996 bytes, 62 blocks, 26 conditional branches.
         // Async call: Sekai.Mysekai.HarvestUserDataManager.WaitHarvestSync x1
         // Async call: Sekai.Mysekai.HarvestUserDataManager.get_Instance x2
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
-        // Generated implementations: 2, 1044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1008 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -132,38 +128,35 @@ class ScreenLayerMysekaiCraft
 
     private bool IsRequireSortAfterCraft(MasterMysekaiBlueprint masterMysekaiBlueprint)
     {
-        if (w8 == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
 
-    B2:
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         return Result();
 
-    B3:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B4:
+    B9:
         MysekaiUserDataUtility.IsCanCraftAnyColor(/* … */);
         return Result();
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         Mysekai.EventDispatcher.Register(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -211,17 +204,17 @@ class ScreenLayerMysekaiCraft
 
     protected override void OnExited()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         Mysekai.EventDispatcher.Remove(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -414,9 +407,6 @@ class ScreenLayerMysekaiCraft
         if (ArmCondition.LT) goto B19;
         goto B11;
 
-    B9:
-        UnresolvedCall();
-
     B10:
         // cmp w22, w8
         if (ArmCondition.GE) goto B16;
@@ -426,8 +416,9 @@ class ScreenLayerMysekaiCraft
         if (x0 == 0) goto B23;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
-        if (x0 != 0) goto B9;
-        goto B23;
+        if (x0 == 0) goto B23;
+        UnresolvedCall();
+        goto B10;
 
     B16:
         if ((w26 & (1UL << 0)) == 0) goto B19;
@@ -481,7 +472,7 @@ class ScreenLayerMysekaiCraft
         // cmp x9, x8
         UnresolvedCall();
         Mysekai.ScreenLayerMysekaiCraft.SetupCraftPreview(/* … */);
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B21;
         goto B20;
 
     B12:
@@ -489,16 +480,16 @@ class ScreenLayerMysekaiCraft
         Mysekai.ScreenLayerMysekaiCraft.SetupCraftPreview(/* … */);
         if (x0 == 0) goto B20;
 
-    B13:
+    B21:
         _ = Mysekai.ContentList.ContentListSelector.SelectList;
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B23;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
 
     B15:
         return;
 
-    B16:
+    B23:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B15;
@@ -514,7 +505,7 @@ class ScreenLayerMysekaiCraft
     B19:
         UnresolvedCall();
         Mysekai.ScreenLayerMysekaiCraft.SetupCraftPreview(/* … */);
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B21;
 
     B20:
         UnresolvedCall();
@@ -589,20 +580,22 @@ class ScreenLayerMysekaiCraft
 
     private void SetupMissionTargetForUpperTab()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
 
-    B2:
-        if (w8 != 0) goto B6;
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B6;
         goto B7;
 
-    B4:
+    B18:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
 
-    B5:
+    B19:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
 
     B6:
         _ = Mysekai.MysekaiMenuUIContent.TutorialEnableMission;
@@ -645,7 +638,7 @@ class ScreenLayerMysekaiCraft
         _ = Mysekai.ContentList.ContentListSelector.SelectList;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B6;
+        if (x20 == 0) goto B6;
         TailJumpIndirect(x4);
 
     B6:

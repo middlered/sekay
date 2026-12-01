@@ -62,7 +62,7 @@ class LiveMonitor
         // ccmp w8, #2, #4, ne
         if (ArmCondition.NE) goto B5;
 
-    B4:
+    B24:
         return Result();
 
     B5:
@@ -75,29 +75,29 @@ class LiveMonitor
         if (w0 == 0) goto B11;
         _ = Live.Model.MusicVideoCharacterModel.CharacterCount;
         // cmp w0, #2
-        if (ArmCondition.GE) goto B16;
+        if (ArmCondition.GE) goto B27;
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B13:
+    B25:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B4;
+        if ((w0 & (1UL << 0)) != 0) goto B24;
         if (x19 == 0) goto B22;
         CallIndirect(x9);
         CallIndirect(x9);
-        goto B4;
+        return Result();
 
-    B16:
-        if (w8 != 0) goto B18;
+    B27:
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B18:
+    B28:
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         _ = Live.Model.MusicVideoCharacterModel.CharacterCount;
-        goto B4;
+        return Result();
 
     B21:
         UnresolvedCall();
@@ -300,31 +300,40 @@ class LiveMonitor
 
     private void SetTextureSheetValue(Material material)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        // cmp w21, #2
+        if (ArmCondition.GE) goto B17;
 
-    B2:
-        // cmp w22, #2
-        if (ArmCondition.LT) goto B4;
-
-    B4:
-        // cmp w23, #1
+    B13:
         // cmp w23, #2
-        if (ArmCondition.GE) goto B8;
+        if (ArmCondition.GE) goto B18;
+
+    B14:
         if (w8 == 0) goto B9;
 
     B6:
         if (x19 == 0) goto B10;
 
-    B7:
+    B15:
+        // cmp w20, #0
+        // cmp w8, #0
         TailCall(UnityEngine.Material.SetVector);
 
-    B8:
+    B16:
+        UnresolvedCall();
+        // cmp w21, #2
+        if (ArmCondition.LT) goto B13;
+
+    B17:
+        // cmp w23, #2
+        if (ArmCondition.LT) goto B14;
+
+    B18:
         if (w8 != 0) goto B6;
 
     B9:
         UnresolvedCall();
-        if (x19 != 0) goto B7;
+        if (x19 != 0) goto B15;
 
     B10:
         UnresolvedCall();
@@ -467,14 +476,14 @@ class LiveMonitor
 
     private void SetupRenderer(ref Renderer renderer)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B5;
@@ -571,12 +580,18 @@ class LiveMonitor
     B2:
         _ = Live.Model.MusicVideoModel.IsExistInstance;
         if (w0 == 0) goto B10;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B5:
+    B28:
+        if (x9 == 0) goto B26;
+        if (x10 == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        if (x9 == 0) goto B26;
+
+    B6:
         if (x8 == 0) goto B26;
-        if (x8 == 0) goto B10;
         if (x8 == 0) goto B10;
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Equality(/* … */);
@@ -591,16 +606,16 @@ class LiveMonitor
         if ((w0 & (1UL << 0)) != 0) goto B10;
 
     B12:
-        if (w8 == 0) goto B16;
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
 
     B14:
         if (x8 != 0) goto B18;
         goto B26;
 
-    B16:
+    B33:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
 
     B17:
         UnresolvedCall();
@@ -610,12 +625,13 @@ class LiveMonitor
         if (x8 == 0) goto B26;
         if (x8 == 0) goto B26;
         if (x8 == 0) goto B26;
-        if (w8 == 0) goto B24;
-        if (x19 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B36;
+        if (x20 == 0) goto B26;
         TailCall(UnityEngine.Material.EnableKeyword);
 
-    B24:
-        if (x19 == 0) goto B26;
+    B36:
+        if (x20 == 0) goto B26;
         TailCall(UnityEngine.Material.DisableKeyword);
 
     B26:
@@ -629,7 +645,7 @@ class LiveMonitor
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B15;
 
     B3:
         return;
@@ -644,19 +660,18 @@ class LiveMonitor
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
+    B15:
         Core.LiveMonitor.UpdateTexture(/* … */);
         Core.LiveMonitor.UpdateTilingOffset(/* … */);
-        if (w8 == 0) goto B8;
-        Core.LiveMonitor.UpdateBgTilingOffset(/* … */);
-
-    B8:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B17;
         Core.LiveMonitor.UpdateManyCharacterShaderKeyword(/* … */);
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
+        if (w8 == 0) goto B18;
 
     B10:
         if (x19 == 0) goto B14;
+
+    B11:
         UnityEngine.Material.SetColor(/* … */);
         UnityEngine.Material.SetFloat(/* … */);
         UnityEngine.Material.SetFloat(/* … */);
@@ -669,6 +684,15 @@ class LiveMonitor
         UnityEngine.Material.SetFloat(/* … */);
         UnityEngine.Material.SetColor(/* … */);
         TailCall(UnityEngine.Material.SetInt);
+
+    B17:
+        Core.LiveMonitor.UpdateBgTilingOffset(/* … */);
+        Core.LiveMonitor.UpdateManyCharacterShaderKeyword(/* … */);
+        if (w8 != 0) goto B10;
+
+    B18:
+        UnresolvedCall();
+        if (x19 != 0) goto B11;
 
     B14:
         UnresolvedCall();
@@ -727,7 +751,7 @@ class LiveMonitor
 
     B15:
         _ = Rendering.Utility.System.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B77;
         if (w8 != 0) goto B18;
         UnresolvedCall();
 
@@ -741,8 +765,41 @@ class LiveMonitor
 
     B21:
         _ = Rendering.Utility.System.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B77;
         goto B50;
+
+    B36:
+        if ((w21 & (1UL << 0)) != 0) goto B72;
+        if (w8 != 0) goto B65;
+        UnresolvedCall();
+
+    B65:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B72;
+        if ((w8 & (1UL << 0)) != 0) goto B68;
+        UnresolvedCall();
+
+    B68:
+        _ = Rendering.Utility.System.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B77;
+        if (w8 != 0) goto B71;
+        UnresolvedCall();
+
+    B71:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B3;
+
+    B72:
+        if ((w8 & (1UL << 0)) != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
+        _ = Rendering.Utility.System.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B77;
+
+    B50:
+        UnresolvedCall();
+        TailCall(Sekai.Core.LiveMonitor.SetTexture);
 
     B23:
         if ((w21 & (1UL << 0)) != 0) goto B30;
@@ -768,44 +825,19 @@ class LiveMonitor
         if ((w8 & (1UL << 0)) == 0) goto B53;
 
     B33:
-        if (w8 == 0) goto B54;
+        if (w8 == 0) goto B76;
 
-    B34:
-        if (x20 != 0) goto B55;
-        goto B62;
+    B75:
+        if (x20 == 0) goto B77;
 
-    B36:
-        if ((w21 & (1UL << 0)) != 0) goto B46;
-        if (w8 != 0) goto B39;
-        UnresolvedCall();
+    B55:
+        UnityEngine.Material.SetTexture(/* … */);
 
-    B39:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B46;
-        if ((w8 & (1UL << 0)) != 0) goto B42;
-        UnresolvedCall();
+    B56:
+        Core.LiveMonitor.SetTextureSheetValue(/* … */);
 
-    B42:
-        _ = Rendering.Utility.System.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B62;
-        if (w8 != 0) goto B45;
-        UnresolvedCall();
-
-    B45:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B3;
-
-    B46:
-        if ((w8 & (1UL << 0)) != 0) goto B48;
-        UnresolvedCall();
-
-    B48:
-        _ = Rendering.Utility.System.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B62;
-
-    B50:
-        UnresolvedCall();
-        TailCall(Sekai.Core.LiveMonitor.SetTexture);
+    B57:
+        return;
 
     B51:
         UnresolvedCall();
@@ -818,20 +850,14 @@ class LiveMonitor
 
     B53:
         UnresolvedCall();
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B75;
 
-    B54:
+    B76:
         UnresolvedCall();
-        if (x20 == 0) goto B62;
+        if (x20 != 0) goto B55;
 
-    B55:
-        UnityEngine.Material.SetTexture(/* … */);
-
-    B56:
-        Core.LiveMonitor.SetTextureSheetValue(/* … */);
-
-    B57:
-        return;
+    B77:
+        UnresolvedCall();
 
     B58:
         // cmp w8, w9
@@ -841,9 +867,6 @@ class LiveMonitor
         // cmp w8, w9
         if (ArmCondition.NE) goto B56;
         goto B57;
-
-    B62:
-        UnresolvedCall();
     }
 
     private void UpdateTilingOffset(Material material, Texture texture)
@@ -869,7 +892,7 @@ class LiveMonitor
     B6:
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B20;
 
     B8:
         return;
@@ -879,29 +902,26 @@ class LiveMonitor
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
 
-    B10:
-        if (w8 == 0) goto B13;
-        if (x8 == 0) goto B14;
-
-    B12:
-        goto B15;
-
-    B13:
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
-        if (x8 != 0) goto B12;
+
+    B22:
+        if (x8 == 0) goto B14;
+        goto B23;
 
     B14:
 
-    B15:
+    B23:
         Core.LiveMonitor.GetTextureTilingOffset(/* … */);
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
-        if (x19 == 0) goto B19;
+        if (x19 == 0) goto B16;
         TailCall(UnityEngine.Material.SetVector);
 
-    B19:
+    B16:
         UnresolvedCall();
     }
 

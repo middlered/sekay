@@ -49,22 +49,52 @@ class CustomJoyStick
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B17;
 
     B5:
         return;
 
-    B6:
+    B17:
+        // cmp w20, #4
+        if (ArmCondition.LE) goto B23;
         // cmp w20, #0xc
         if (ArmCondition.HI) goto B16;
-        TailJumpIndirect(x9);
+        // tst w8, w9
+        if (ArmCondition.NE) goto B8;
+        // cmp w20, #8
+        if (ArmCondition.EQ) goto B11;
+        // cmp w20, #9
+        if (ArmCondition.EQ) goto B27;
+        goto B16;
+
+    B23:
+        if (ArmCondition.LO) goto B27;
+        // cmp w8, #2
+        if (ArmCondition.HS) goto B25;
+
+    B8:
         if (x8 == 0) goto B15;
         Mysekai.CustomJoyStick.PublishEndStateJoyStickEventData(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B15;
         goto B14;
+
+    B25:
+        // cmp w20, #4
+        if (ArmCondition.EQ) goto B27;
+
+    B16:
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B11:
         if (x8 == 0) goto B15;
         Mysekai.CustomJoyStick.PublishEndStateJoyStickEventData(/* … */);
+
+    B27:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B15;
 
@@ -76,27 +106,20 @@ class CustomJoyStick
 
     B15:
         UnresolvedCall();
-
-    B16:
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
     }
 
     private void OnDestroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B4:
@@ -105,28 +128,30 @@ class CustomJoyStick
 
     public override void OnDrag(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B4:
+    B16:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x20 == 0) goto B14;
         // cmp w8, w9
         if (ArmCondition.NE) goto B13;
         Joystick.OnDrag(/* … */);
         _ = Joystick.Direction;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B9:
-        if (w8 == 0) goto B13;
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x8 == 0) goto B14;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
@@ -141,44 +166,51 @@ class CustomJoyStick
 
     public override void OnPointerDown(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B4:
+    B22:
         UnresolvedCall();
-        if (w8 == 0) goto B6;
-
-    B5:
-        return;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         if (x20 == 0) goto B20;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         Joystick.ScreenPointToAnchoredPosition(/* … */);
         if (x21 == 0) goto B20;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
         if (x0 == 0) goto B20;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B20;
         UnityEngine.GameObject.SetActive(/* … */);
 
-    B12:
+    B24:
         Joystick.OnPointerDown(/* … */);
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
 
-    B14:
-        if ((w8 & (1UL << 0)) != 0) goto B16;
-        UnresolvedCall();
+    B26:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B17;
 
-    B16:
-        if (w8 == 0) goto B5;
+    B5:
+        return;
+
+    B27:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B28:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
+
+    B17:
         if (x8 == 0) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
@@ -191,17 +223,18 @@ class CustomJoyStick
 
     public override void OnPointerUp(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         UnresolvedCall();
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x20 == 0) goto B11;
         // cmp w8, w9
@@ -222,21 +255,29 @@ class CustomJoyStick
 
     private void PublishEndStateJoyStickEventData(Vector2 pos)
     {
-        if (w8 != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
+    B12:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
 
-    B4:
-        if (w8 == 0) goto B8;
+    B5:
         if (x8 == 0) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
-    B8:
+    B14:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B15:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B5;
+
+    B16:
         return;
 
     B9:
@@ -245,11 +286,12 @@ class CustomJoyStick
 
     public void PublishJoyStickEventData(InputState state, Vector2 pos, Vector2 dir)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (x8 == 0) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
@@ -264,10 +306,10 @@ class CustomJoyStick
 
     private void ResetStateByCurrentPos()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.Mysekai.CustomJoyStick.PublishEndStateJoyStickEventData);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -309,7 +351,7 @@ class CustomJoyStick
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B6:

@@ -69,7 +69,7 @@ class ScreenLayerCustomProfileSelectEffect
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:

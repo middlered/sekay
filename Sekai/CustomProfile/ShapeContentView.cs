@@ -15,12 +15,12 @@ class ShapeContentView
         if (x0 == 0) goto B8;
         _ = UnityEngine.RectTransform.sizeDelta;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
         if (x8 == 0) goto B8;
-        if (x20 == 0) goto B8;
+        if (x0 == 0) goto B8;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x8 == 0) goto B8;
         // fcmp s0, s10
@@ -39,10 +39,10 @@ class ShapeContentView
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Generated implementations: 2, 584 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -58,10 +58,10 @@ class ShapeContentView
         CustomProfile.ShapeContentView.set_MainColorId(/* … */);
         CustomProfile.ShapeContentView.set_OutlineColorId(/* … */);
         CustomProfile.ShapeContentView.set_OutlineSize(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B3:
+    B5:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -93,10 +93,10 @@ class ShapeContentView
 
     public override float get_Alpha()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -112,10 +112,10 @@ class ShapeContentView
 
     public override bool get_Editable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_blocksRaycasts);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -136,10 +136,10 @@ class ShapeContentView
 
     public float get_OutlineAlpha()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -150,10 +150,10 @@ class ShapeContentView
 
     public float get_OutlineSize()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -164,10 +164,10 @@ class ShapeContentView
 
     public override void set_Alpha(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -178,10 +178,10 @@ class ShapeContentView
 
     public override void set_Editable(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -191,10 +191,10 @@ class ShapeContentView
         CallIndirect(x9);
         if (x0 == 0) goto B5;
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -228,10 +228,10 @@ class ShapeContentView
         CallIndirect(x9);
         if (x0 == 0) goto B10;
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B9:
+    B11:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -245,10 +245,10 @@ class ShapeContentView
     public void set_OutlineAlpha(float value)
     {
         if (x8 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B3:
+    B5:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -269,10 +269,10 @@ class ShapeContentView
         if (x8 == 0) goto B8;
 
     B3:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -295,12 +295,12 @@ class ShapeContentView
     public void set_OutlineSize(float value)
     {
         if (x8 == 0) goto B4;
-        // fcmp s0, s4
+        // fcmp s0, s1
         // fcmp s0, #0.0
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

@@ -16,11 +16,11 @@ class SekaiBG
     public void Hidden(Action onFinished)
     {
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B6;
+    B9:
+        if (x0 == 0) goto B6;
         UnityEngine.Transform.set_localPosition(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B5;
@@ -65,7 +65,7 @@ class SekaiBG
         if (x0 == 0) goto B27;
         _ = UnityEngine.RectTransform.sizeDelta;
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B18;
+        if (ArmCondition.LE) goto B28;
         if (w8 != 0) goto B14;
         UnresolvedCall();
 
@@ -77,13 +77,13 @@ class SekaiBG
         if (x0 == 0) goto B27;
         _ = UnityEngine.RectTransform.sizeDelta;
 
-    B18:
-        if (w8 == 0) goto B21;
+    B28:
+        if (w9 == 0) goto B30;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B22;
         goto B25;
 
-    B21:
+    B30:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B25;
@@ -146,11 +146,11 @@ class SekaiBG
     {
         UnresolvedCall();
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B9;
+    B12:
+        if (x0 == 0) goto B9;
         UnityEngine.Transform.set_localPosition(/* … */);
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;

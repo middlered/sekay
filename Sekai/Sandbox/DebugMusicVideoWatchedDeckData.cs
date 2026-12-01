@@ -122,12 +122,12 @@ class DebugMusicVideoWatchedDeckData
     B9:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B62:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -136,12 +136,12 @@ class DebugMusicVideoWatchedDeckData
     B15:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B63:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -150,12 +150,12 @@ class DebugMusicVideoWatchedDeckData
     B20:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B64:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -171,19 +171,19 @@ class DebugMusicVideoWatchedDeckData
     B27:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B28:
-        if (x20 == 0) goto B45;
+    B65:
+        if (x0 == 0) goto B45;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B30:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        if ((w9 & (1UL << 0)) != 0) goto B34;
+        if ((w9 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B35;
         goto B36;
 
-    B34:
+    B67:
         if ((w9 & (1UL << 0)) != 0) goto B36;
 
     B35:
@@ -218,39 +218,37 @@ class DebugMusicVideoWatchedDeckData
 
     B45:
         UnresolvedCall();
-        goto B57;
+        goto B72;
         goto B53;
-        goto B52;
-        goto B57;
-        goto B52;
-        goto B57;
-        goto B57;
-
-    B52:
+        goto B53;
+        goto B72;
+        goto B53;
+        goto B72;
+        goto B72;
 
     B53:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B56;
+        if (ArmCondition.NE) goto B71;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B39;
         UnresolvedCall();
 
-    B56:
+    B71:
         UnresolvedCall();
         goto B61;
 
-    B57:
+    B72:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B60;
+        if (ArmCondition.NE) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 == 0) goto B28;
+        if (x22 == 0) goto B65;
         UnresolvedCall();
 
-    B60:
+    B55:
         UnresolvedCall();
 
     B61:

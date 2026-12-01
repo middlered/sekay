@@ -74,18 +74,22 @@ class NPCAvatarMoveExecutor
         UnresolvedCall();
         CallConstructor<UnityEngine.AI.NavMeshPath>(/* … */);
         UnityEngine.AI.NavMesh.CalculatePath(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B18;
         if (x19 == 0) goto B11;
         _ = UnityEngine.AI.NavMeshPath.corners;
         ImprovedLinq.Last<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B6:
+    B14:
         // fcmp s0, s1
         // fcmp s2, s0
         // fcmp s2, s1
         if (ArmCondition.PL) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
         // fcmp s1, s2
         // fcmp s1, s0
         // fcmp s1, s0
@@ -93,11 +97,11 @@ class NPCAvatarMoveExecutor
 
     B8:
         UnityEngine.AI.NavMeshPath.ClearCorners(/* … */);
-        goto B10;
+        goto B18;
 
     B9:
 
-    B10:
+    B18:
         return Result();
 
     B11:
@@ -122,8 +126,12 @@ class NPCAvatarMoveExecutor
         if (x8 == 0) goto B26;
         if (x8 == 0) goto B26;
         if (x8 == 0) goto B26;
-        if (w8 == 0) goto B22;
-        if (w8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
 
     B12:
         // fcmp s0, s1
@@ -131,37 +139,25 @@ class NPCAvatarMoveExecutor
         _ = Mysekai.NPCAvatarPresenter.NavMeshAgent;
         if (x0 == 0) goto B26;
         _ = UnityEngine.AI.NavMeshAgent.destination;
-        goto B19;
+        goto B31;
 
     B15:
         if (x8 == 0) goto B26;
         if (x8 == 0) goto B26;
         if (x8 == 0) goto B26;
 
-    B19:
+    B31:
         _ = Mysekai.NPCBehaviourReferences.Position;
-        if (w8 == 0) goto B24;
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
 
     B21:
         // fcmp s0, s8
         return Result();
-
-    B22:
-        UnresolvedCall();
-        if (w8 != 0) goto B12;
-
-    B23:
-        UnresolvedCall();
-        goto B12;
-
-    B24:
-        UnresolvedCall();
-        if (w8 != 0) goto B21;
-
-    B25:
-        UnresolvedCall();
-        goto B21;
 
     B26:
         UnresolvedCall();
@@ -174,14 +170,14 @@ class NPCAvatarMoveExecutor
         if (x21 == 0) goto B22;
         _ = Mysekai.NPCBehaviourReferences.Position;
         _ = UnityEngine.Time.time;
-        goto B4;
+        goto B24;
 
     B3:
         if (x21 == 0) goto B22;
 
-    B4:
+    B24:
         _ = Mysekai.NPCBehaviourReferences.Position;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
         if (w8 == 0) goto B9;
 
     B6:
@@ -189,7 +185,7 @@ class NPCAvatarMoveExecutor
         if (x8 != 0) goto B10;
         goto B22;
 
-    B8:
+    B26:
         UnresolvedCall();
         if (w8 != 0) goto B6;
 
@@ -202,7 +198,8 @@ class NPCAvatarMoveExecutor
         // cmp w8, #7
         if (ArmCondition.EQ) goto B13;
         if (x8 == 0) goto B22;
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
 
     B13:
         _ = Mysekai.NPCBehaviourReferences.Position;
@@ -210,21 +207,21 @@ class NPCAvatarMoveExecutor
 
     B14:
 
-    B15:
+    B28:
         return Result();
 
     B16:
         // fcmp s1, s2
-        if (ArmCondition.GT) goto B19;
+        if (ArmCondition.GT) goto B29;
         // fcmp s1, s3
         if (ArmCondition.GT) goto B13;
-        goto B15;
+        goto B28;
 
-    B19:
-        if (w8 != 0) goto B21;
+    B29:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B21:
+    B30:
         goto B14;
 
     B22:
@@ -304,65 +301,65 @@ class NPCAvatarMoveExecutor
         if (x21 == 0) goto B67;
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B67;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B91;
 
-    B15:
+    B89:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B19;
-        if (ArmCondition.NE) goto B15;
+        if (ArmCondition.EQ) goto B93;
+        if (ArmCondition.NE) goto B89;
 
-    B17:
+    B91:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B20;
+        CallIndirect(x9);
+        if (x0 != 0) goto B94;
         goto B67;
 
-    B19:
-        CallIndirect(x8);
+    B93:
+        CallIndirect(x9);
         if (x0 == 0) goto B67;
 
-    B20:
+    B94:
         _ = Mysekai.MysekaiSiteModel.SitePosition;
         Mysekai.ValueObjectConvertExtensions.ToFieldPosition(/* … */);
         Mysekai.FieldPosition.ToVector3(/* … */);
         Mysekai.ValueObjectConvertExtensions.ToFieldPosition(/* … */);
         Mysekai.FieldPosition.ToVector3(/* … */);
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B96;
         UnresolvedCall();
 
-    B22:
-        if (w8 != 0) goto B24;
+    B96:
+        if (w8 != 0) goto B98;
         UnresolvedCall();
 
-    B24:
+    B98:
         UnityEngine.Debug.DrawRay(/* … */);
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B100;
         UnresolvedCall();
 
-    B26:
+    B100:
         UnityEngine.Debug.DrawRay(/* … */);
-        // fcmp s10, s13
+        // fcmp s10, s9
         if (ArmCondition.LS) goto B33;
         _ = Mysekai.FixtureController.ActionPoints;
         if (x0 == 0) goto B67;
-        if (x9 == 0) goto B32;
+        if (x9 == 0) goto B101;
 
-    B30:
+    B15:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B34;
-        if (ArmCondition.NE) goto B30;
+        if (ArmCondition.NE) goto B15;
 
-    B32:
+    B101:
         UnresolvedCall();
-        goto B35;
+        goto B102;
 
     B33:
         goto B66;
 
     B34:
 
-    B35:
-        CallIndirect(x8);
+    B102:
+        CallIndirect(x9);
 
     B36:
         if (x19 == 0) goto B68;
@@ -382,7 +379,7 @@ class NPCAvatarMoveExecutor
     B43:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B57;
-        if (x20 == 0) goto B70;
+        if (x20 == 0) goto B69;
         if (x9 == 0) goto B49;
 
     B47:
@@ -399,7 +396,7 @@ class NPCAvatarMoveExecutor
     B51:
         CallIndirect(x8);
         if (x0 == 0) goto B71;
-        if (x0 == 0) goto B69;
+        if (x0 == 0) goto B70;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B72;
         _ = UnityEngine.Transform.position;
@@ -485,7 +482,7 @@ class NPCAvatarMoveExecutor
 
     public static UniTask<AvatarMoveStatus> MoveAsync(float goalDistance, NPCBehaviourReferences reference, CancellationToken ct, Vector3 lookAtTarget)
     {
-        // Async MoveNext: 5048 bytes, 417 blocks, 147 conditional branches.
+        // Async MoveNext: 5020 bytes, 415 blocks, 145 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
@@ -516,17 +513,17 @@ class NPCAvatarMoveExecutor
         // Async call: UnityEngine.Transform.get_position x3
         // Async call: UnityEngine.Transform.get_rotation x1
         // Async call: UnityEngine.Transform.set_position x1
-        // Generated implementations: 4, 6212 bytes total.
+        // Generated implementations: 4, 6220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -538,7 +535,7 @@ class NPCAvatarMoveExecutor
 
     public static UniTask<AvatarMoveStatus> NoUseNavmeshMoveAsync(NPCAvatarPresenter npc, Vector3 targetPosition, Quaternion targetRotation, float speed, CancellationToken ct)
     {
-        // Async MoveNext: 1680 bytes, 91 blocks, 32 conditional branches.
+        // Async MoveNext: 1636 bytes, 88 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Mysekai.MoveUtility.NoUseNavmeshMoveLerpAsync x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetRotateTime x1
@@ -551,17 +548,17 @@ class NPCAvatarMoveExecutor
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetupMoveNonNavMesh x1
         // Async call: UnityEngine.Quaternion.Internal_MakePositive x1
         // Async call: UnityEngine.Quaternion.Internal_ToEulerRad x1
-        // Generated implementations: 2, 1772 bytes total.
+        // Generated implementations: 2, 1728 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

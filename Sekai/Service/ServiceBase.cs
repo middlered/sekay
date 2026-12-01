@@ -11,10 +11,10 @@ class ServiceBase
     protected void Check()
     {
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B2;
+        if (ArmCondition.EQ) goto B5;
         return;
 
-    B2:
+    B5:
         System.Int32.ToString(/* … */);
         UnresolvedCall();
         UnresolvedCall();

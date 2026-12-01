@@ -33,11 +33,11 @@ class ScreenLayerMysekaiCustomFixtureEditor
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B52;
+        if (x19 == 0) goto B51;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B55;
         MasterDataManager.GetMasterFixture(/* … */);
-        if (x0 == 0) goto B51;
+        if (x0 == 0) goto B61;
         if (x8 == 0) goto B55;
         // cmp w8, w9
         if (ArmCondition.NE) goto B51;
@@ -71,9 +71,9 @@ class ScreenLayerMysekaiCustomFixtureEditor
         // cmp w8, #0x1c
         if (ArmCondition.LE) goto B25;
         // cmp w8, #0x20
-        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.EQ) goto B59;
         // cmp w8, #0x2c
-        if (ArmCondition.EQ) goto B38;
+        if (ArmCondition.EQ) goto B35;
         // cmp w8, #0x2f
         if (ArmCondition.NE) goto B51;
         if (x28 == 0) goto B55;
@@ -83,9 +83,9 @@ class ScreenLayerMysekaiCustomFixtureEditor
 
     B25:
         // cmp w8, #0x10
-        if (ArmCondition.EQ) goto B41;
+        if (ArmCondition.EQ) goto B38;
         // cmp w8, #0x18
-        if (ArmCondition.EQ) goto B44;
+        if (ArmCondition.EQ) goto B57;
         // cmp w8, #0x1c
         if (ArmCondition.NE) goto B51;
         if (x28 == 0) goto B55;
@@ -106,25 +106,25 @@ class ScreenLayerMysekaiCustomFixtureEditor
 
     B35:
         if (x28 == 0) goto B55;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B16;
+        goto B46;
+
+    B57:
+        if (x28 == 0) goto B55;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B16;
+        goto B46;
+
+    B59:
+        if (x28 == 0) goto B55;
         // cmp w8, #4
         if (ArmCondition.NE) goto B16;
         goto B46;
 
     B38:
         if (x28 == 0) goto B55;
-        // cmp w8, #5
-        if (ArmCondition.NE) goto B16;
-        goto B46;
-
-    B41:
-        if (x28 == 0) goto B55;
         // cmp w8, #3
-        if (ArmCondition.NE) goto B16;
-        goto B46;
-
-    B44:
-        if (x28 == 0) goto B55;
-        // cmp w8, #2
         if (ArmCondition.NE) goto B16;
 
     B46:
@@ -135,24 +135,24 @@ class ScreenLayerMysekaiCustomFixtureEditor
         Mysekai.Site.SiteManager.GetCurrentSiteId(/* … */);
         if (x20 == 0) goto B55;
         Mysekai.MysekaiMissionRequireData.IsMissionPutFixture(/* … */);
-        // cmp w22, #0
+        // cmp w24, #0
         if (x21 == 0) goto B53;
-        goto B54;
+        goto B62;
 
     B51:
 
-    B52:
+    B61:
         return Result();
 
     B53:
 
-    B54:
+    B62:
         UnresolvedCall();
         CallConstructor<Mysekai.UIPartsFixtureThumbnail.FixtureThumbnailData>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        goto B52;
+        goto B61;
 
     B55:
         UnresolvedCall();
@@ -190,7 +190,7 @@ class ScreenLayerMysekaiCustomFixtureEditor
 
     B5:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B84;
         goto B58;
 
     B7:
@@ -208,23 +208,25 @@ class ScreenLayerMysekaiCustomFixtureEditor
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B58;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B84:
+        if (x9 == 0) goto B85;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B87;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B85:
         UnresolvedCall();
-        goto B17;
+        CallIndirect(x9);
+        if (x0 != 0) goto B18;
+        goto B69;
 
-    B16:
-
-    B17:
-        CallIndirect(x8);
+    B87:
+        CallIndirect(x9);
         if (x0 == 0) goto B69;
+
+    B18:
         goto B20;
 
     B19:
@@ -366,22 +368,22 @@ class ScreenLayerMysekaiCustomFixtureEditor
 
     B73:
         UnresolvedCall();
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
 
-    B79:
+    B88:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B83;
+        if (ArmCondition.NE) goto B90;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B38;
         goto B45;
 
-    B83:
+    B90:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -409,10 +411,10 @@ class ScreenLayerMysekaiCustomFixtureEditor
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.UI.RawImage.set_texture x1
         // Generated implementations: 2, 1168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -471,9 +473,9 @@ class ScreenLayerMysekaiCustomFixtureEditor
         if (x22 == 0) goto B10;
         // cmp w10, w8
         if (ArmCondition.LO) goto B16;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B16;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B16;
         // cmp x8, x1
         if (ArmCondition.NE) goto B16;
@@ -531,10 +533,10 @@ class ScreenLayerMysekaiCustomFixtureEditor
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -637,13 +639,13 @@ class ScreenLayerMysekaiCustomFixtureEditor
 
     private void RefreshPreview()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         Extensions.CancellationTokenSourceExtensions.SafeCreate(/* … */);
         if (x8 == 0) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -654,10 +656,8 @@ class ScreenLayerMysekaiCustomFixtureEditor
         if (x8 == 0) goto B25;
         // cmp w9, #0x20
         if (ArmCondition.LE) goto B12;
-        // cmp w9, #0x2c
-        if (ArmCondition.EQ) goto B17;
         // cmp w9, #0x2f
-        if (ArmCondition.NE) goto B16;
+        // cmp w9, #0x2c
         goto B19;
 
     B10:
@@ -666,17 +666,14 @@ class ScreenLayerMysekaiCustomFixtureEditor
 
     B12:
         // cmp w9, #0x10
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B16;
         // cmp w9, #0x20
-        if (ArmCondition.NE) goto B16;
+        if (ArmCondition.NE) goto B18;
         UnresolvedCall();
         if (x8 == 0) goto B25;
         goto B20;
 
     B16:
-        goto B19;
-
-    B17:
         goto B19;
 
     B18:
@@ -690,7 +687,7 @@ class ScreenLayerMysekaiCustomFixtureEditor
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
         _ = System.Threading.CancellationTokenSource.Token;
-        if (x24 == 0) goto B25;
+        if (x23 == 0) goto B25;
         // cmp w19, #0
         Mysekai.Inventory.CustomFixtureEditorPreview.Setup(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
@@ -768,18 +765,18 @@ class ScreenLayerMysekaiCustomFixtureEditor
 
     private UniTask Setup()
     {
-        // Async MoveNext: 1520 bytes, 78 blocks, 33 conditional branches.
+        // Async MoveNext: 1472 bytes, 75 blocks, 30 conditional branches.
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiCustomFixtureEditor.RefreshCustomFixtureDataList x1
         // Async call: Sekai.ScreenManager.ShowBackground x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: Sekai.UIPartsSortOrder.Setup x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 3, 1568 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1520 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

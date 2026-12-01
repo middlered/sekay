@@ -5,7 +5,7 @@ class MasterLessonMaterialCell.MasterLessonMaterialCellViewData
 {
     public MasterLessonMaterialCellViewData(int resourceId, IEnumerable<MasterLessonCost> masterLessonCosts)
     {
-        // Generated implementations: 2, 68 bytes total.
+        // Generated implementations: 2, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -129,7 +129,7 @@ class MasterLessonMaterialCell.MasterLessonMaterialCellViewData
 
     public IEnumerable<int> GetSelectedMasterLessonCostIds(int selectedMasterRank)
     {
-        // Generated implementations: 2, 68 bytes total.
+        // Generated implementations: 2, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

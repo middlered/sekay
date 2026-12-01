@@ -30,14 +30,14 @@ class SiteLayoutEditor
         if (x20 == 0) goto B7;
         DialogBase.remove_OnClose(/* … */);
         CallIndirect(x9);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         TailCall(Unresolved);
 
     B7:
@@ -61,12 +61,12 @@ class SiteLayoutEditor
 
     B2:
         Mysekai.SiteEnvironmentUtility.GetFixedHomesitePhenomenaId(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B6;
         goto B7;
 
-    B5:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B7;
 
     B6:
@@ -77,12 +77,11 @@ class SiteLayoutEditor
         UnresolvedCall();
         // cmp w20, w8
         if (ArmCondition.EQ) goto B14;
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
+        if (w8 == 0) goto B23;
         _ = ScreenManager.Instance;
         if (w8 == 0) goto B15;
+
+    B11:
         if (x21 == 0) goto B16;
 
     B12:
@@ -93,6 +92,11 @@ class SiteLayoutEditor
 
     B14:
         return;
+
+    B23:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (w8 != 0) goto B11;
 
     B15:
         UnresolvedCall();
@@ -142,12 +146,12 @@ class SiteLayoutEditor
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -258,12 +262,12 @@ class SiteLayoutEditor
     B19:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B42;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B178;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B178:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -707,12 +711,12 @@ class SiteLayoutEditor
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -770,35 +774,35 @@ class SiteLayoutEditor
 
     B23:
         UnresolvedCall();
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
 
-    B41:
+    B46:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B17;
         UnresolvedCall();
 
-    B44:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -806,7 +810,7 @@ class SiteLayoutEditor
 
     private UniTask DiscardAsync(CommonMultiButtonDialog dialog)
     {
-        // Async MoveNext: 1560 bytes, 92 blocks, 40 conditional branches.
+        // Async MoveNext: 1484 bytes, 89 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.DialogBase.remove_OnClose x1
         // Async call: Sekai.Mysekai.GameStateManager.ChangeState x1
@@ -814,11 +818,11 @@ class SiteLayoutEditor
         // Async call: Sekai.ScreenManager.BackUIScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x3
         // Async call: System.Action..ctor x1
-        // Generated implementations: 2, 1572 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1496 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -846,7 +850,7 @@ class SiteLayoutEditor
 
     public UniTask EditDiscardAsync()
     {
-        // Async MoveNext: 1800 bytes, 121 blocks, 48 conditional branches.
+        // Async MoveNext: 1756 bytes, 118 blocks, 45 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FixtureSiteLayoutedManager.SyncByUserData x1
         // Async call: Sekai.Mysekai.HUD.MysekaiGridController.SetFocus x1
@@ -862,11 +866,11 @@ class SiteLayoutEditor
         // Async call: Sekai.ScreenManager.ReleaseNetworkIndicatorScreen x1
         // Async call: Sekai.ScreenManager.ShowNetworkIndicatorScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x8
-        // Generated implementations: 2, 1812 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1768 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -876,10 +880,10 @@ class SiteLayoutEditor
 
     public void FillHidedFixtureGrid(MysekaiLayoutType layoutType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.HUD.MysekaiGridController.FillHidedFixtureGrid);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -927,7 +931,7 @@ class SiteLayoutEditor
         if (ArmCondition.LT) goto B6;
         goto B11;
 
-    B9:
+    B36:
         Mysekai.MysekaiFixtureUtility.IsHomeFixture(/* … */);
         if (w0 == 0) goto B34;
 
@@ -979,14 +983,14 @@ class SiteLayoutEditor
         if (w0 == 0) goto B10;
 
     B28:
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B30:
+    B37:
         _ = Mysekai.TileData.FixtureId;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
-        goto B9;
+        goto B36;
 
     B32:
         goto B34;
@@ -1018,12 +1022,12 @@ class SiteLayoutEditor
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1179,12 +1183,12 @@ class SiteLayoutEditor
     B9:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -1258,12 +1262,12 @@ class SiteLayoutEditor
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1364,12 +1368,12 @@ class SiteLayoutEditor
 
     public UniTask OnClickFixtureSelectCell(MysekaiEventDataBase data, CancellationToken ct)
     {
-        // Async MoveNext: 1176 bytes, 68 blocks, 32 conditional branches.
-        // Generated implementations: 2, 1188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1164 bytes, 67 blocks, 31 conditional branches.
+        // Generated implementations: 2, 1176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1545,7 +1549,7 @@ class SiteLayoutEditor
 
     private void OpenCheckBackScreenDialog()
     {
-        // Generated implementations: 3, 292 bytes total.
+        // Generated implementations: 3, 268 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1723,28 +1727,28 @@ class SiteLayoutEditor
 
     public void RemoveEvent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B6:
@@ -1804,12 +1808,12 @@ class SiteLayoutEditor
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B63:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1858,10 +1862,10 @@ class SiteLayoutEditor
     B25:
         if (x0 == 0) goto B39;
         _ = Mysekai.MysekaiSiteModel.SiteId;
-        if (w8 != 0) goto B28;
+        if (w9 != 0) goto B66;
         UnresolvedCall();
 
-    B28:
+    B66:
         Mysekai.SiteLayoutUtility.UpdateConnectFence(/* … */);
         if (x0 == 0) goto B39;
         _ = Mysekai.MysekaiSiteModel.SiteId;
@@ -1903,37 +1907,37 @@ class SiteLayoutEditor
 
     B39:
         UnresolvedCall();
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
 
-    B59:
+    B67:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B62;
+        if (ArmCondition.NE) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B25;
         UnresolvedCall();
 
-    B62:
+    B70:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2069,10 +2073,10 @@ class SiteLayoutEditor
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2084,7 +2088,7 @@ class SiteLayoutEditor
 
     public void SaveLayoutWithValidation(bool shouldValidateCutsceneArea = true)
     {
-        // Generated implementations: 2, 108 bytes total.
+        // Generated implementations: 2, 104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2156,12 +2160,12 @@ class SiteLayoutEditor
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -2216,13 +2220,14 @@ class SiteLayoutEditor
         if (ArmCondition.NE) goto B6;
         if (x20 == 0) goto B10;
         Mysekai.SiteLayoutEditor.ChangeSiteEnvironment(/* … */);
-        goto B7;
+        goto B11;
 
     B6:
         if (x20 == 0) goto B10;
 
-    B7:
-        if (w8 == 0) goto B9;
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
 
     B9:
         return;
@@ -2233,7 +2238,7 @@ class SiteLayoutEditor
 
     public UniTask Setup(int level, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 1752 bytes, 119 blocks, 45 conditional branches.
+        // Async MoveNext: 1716 bytes, 116 blocks, 42 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSiteLayouts x1
@@ -2248,11 +2253,11 @@ class SiteLayoutEditor
         // Async call: Sekai.Mysekai.SiteLayoutLoader.LoadPlayerLayoutDataAsync x1
         // Async call: Sekai.Mysekai.TutorialGuideController..ctor x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
-        // Generated implementations: 2, 1764 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1728 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2264,28 +2269,28 @@ class SiteLayoutEditor
 
     public void SetupEvent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B6:
@@ -2313,12 +2318,12 @@ class SiteLayoutEditor
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -2595,21 +2600,21 @@ class SiteLayoutEditor
         if (x0 == 0) goto B49;
         Mysekai.MysekaiSiteView.GetFixturesWithoutByType(/* … */);
         if (x0 == 0) goto B44;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B60;
 
     B9:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B12;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B60:
         UnresolvedCall();
-        goto B13;
+        goto B61;
 
     B12:
 
-    B13:
-        CallIndirect(x8);
+    B61:
+        CallIndirect(x9);
 
     B14:
         if (x20 == 0) goto B45;
@@ -2700,20 +2705,20 @@ class SiteLayoutEditor
 
     B50:
         UnresolvedCall();
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
 
-    B54:
+    B62:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B58;
+        if (ArmCondition.NE) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B32;
         goto B39;
 
-    B58:
+    B64:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2740,21 +2745,21 @@ class SiteLayoutEditor
         if (x0 == 0) goto B45;
         Mysekai.MysekaiSiteView.GetFixturesWithoutByType(/* … */);
         if (x0 == 0) goto B40;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B56;
 
     B9:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B12;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B56:
         UnresolvedCall();
-        goto B13;
+        goto B57;
 
     B12:
 
-    B13:
-        CallIndirect(x8);
+    B57:
+        CallIndirect(x9);
 
     B14:
         if (x19 == 0) goto B41;
@@ -2838,20 +2843,20 @@ class SiteLayoutEditor
 
     B46:
         UnresolvedCall();
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
 
-    B50:
+    B58:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B54;
+        if (ArmCondition.NE) goto B60;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B32;
         goto B39;
 
-    B54:
+    B60:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2886,14 +2891,14 @@ class SiteLayoutEditor
         if (x0 == 0) goto B29;
         Mysekai.MysekaiSiteModel.GetGridData(/* … */);
         if (x0 == 0) goto B13;
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B10:
+    B30:
         UnityEngine.Object.op_Equality(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w23 == 0) goto B21;
-        if (x22 == 0) goto B29;
+        if (w22 == 0) goto B33;
+        if (x0 == 0) goto B29;
         goto B24;
 
     B13:
@@ -2916,7 +2921,7 @@ class SiteLayoutEditor
     B20:
         TailCall(CP.LogUtility.LogError);
 
-    B21:
+    B33:
         if (x0 == 0) goto B29;
         _ = UnityEngine.Component.transform;
         if (x22 == 0) goto B29;
@@ -2987,10 +2992,10 @@ class SiteLayoutEditor
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.CreateFixture x1
         // Generated implementations: 2, 1704 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

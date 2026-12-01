@@ -167,7 +167,7 @@ class ContentListSortDropDown
 
     private void SetSortDropDown(SortType[] specifySortTypes)
     {
-        // Generated implementations: 3, 656 bytes total.
+        // Generated implementations: 3, 644 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -209,7 +209,7 @@ class ContentListSortDropDown
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         _ = Mysekai.ContentList.ContentListSortDropDown.SortWordDictionary;
-        if (x20 == 0) goto B16;
+        if (x20 == 0) goto B82;
 
     B3:
         UnresolvedCall();
@@ -236,14 +236,21 @@ class ContentListSortDropDown
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
-        // cmp x24, x8
+        // cmp x25, x8
         if (ArmCondition.LT) goto B13;
         goto B61;
 
-    B16:
-        // cmp w8, #5
-        if (ArmCondition.HI) goto B25;
-        TailJumpIndirect(x10);
+    B82:
+        // cmp w8, #0xb
+        if (ArmCondition.LE) goto B86;
+        // cmp w8, #0xc
+        if (ArmCondition.EQ) goto B35;
+        // cmp w8, #0xd
+        if (ArmCondition.EQ) goto B38;
+        // cmp w8, #0xf
+        if (ArmCondition.NE) goto B88;
+
+    B18:
         if (x22 == 0) goto B70;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
         goto B37;
@@ -253,39 +260,46 @@ class ContentListSortDropDown
         if (ArmCondition.GE) goto B70;
         goto B61;
 
+    B86:
+        // cmp w8, #0xa
+        if (ArmCondition.EQ) goto B96;
+        // cmp w8, #0xb
+        if (ArmCondition.EQ) goto B18;
+
+    B88:
+        if (w8 != 0) goto B89;
+        UnresolvedCall();
+
+    B89:
+        if (x1 != 0) goto B93;
+        if (w9 != 0) goto B92;
+        UnresolvedCall();
+
+    B92:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B93:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B43;
+        goto B45;
+
     B22:
         if (ArmCondition.LT) goto B61;
         if (x0 == 0) goto B70;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
 
-    B25:
-        if (w8 != 0) goto B27;
-        UnresolvedCall();
-
-    B27:
-        if (x23 != 0) goto B31;
-        if (w9 != 0) goto B30;
-        UnresolvedCall();
-
-    B30:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B31:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B43;
-        goto B45;
-        if (x22 == 0) goto B70;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
-        goto B42;
+    B35:
         if (x22 == 0) goto B70;
 
     B37:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
         goto B42;
+
+    B38:
         if (w8 != 0) goto B40;
         UnresolvedCall();
 
@@ -294,6 +308,11 @@ class ContentListSortDropDown
         if (x22 == 0) goto B70;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
+        goto B42;
+
+    B96:
+        if (x22 == 0) goto B70;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
 
     B42:
@@ -328,13 +347,13 @@ class ContentListSortDropDown
 
     B52:
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B60;
-        if ((w9 & (1UL << 0)) != 0) goto B56;
+        if ((w0 & (1UL << 0)) == 0) goto B100;
+        if ((w9 & (1UL << 0)) != 0) goto B99;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B57;
         goto B58;
 
-    B56:
+    B99:
         if ((w9 & (1UL << 0)) != 0) goto B58;
 
     B57:
@@ -347,7 +366,7 @@ class ContentListSortDropDown
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B52;
 
-    B60:
+    B100:
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B61:
@@ -358,7 +377,7 @@ class ContentListSortDropDown
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B70;
+        if (x22 == 0) goto B70;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         if (x20 == 0) goto B70;
         TMPro.TMP_Dropdown.SetValueWithoutNotify(/* … */);

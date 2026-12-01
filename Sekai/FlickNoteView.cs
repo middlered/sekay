@@ -26,13 +26,12 @@ class FlickNoteView
 
     B2:
         BaseNoteView.Move(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B4:
-        UnresolvedCall();
+    B12:
         // fcmp s0, #0.0
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -54,11 +53,11 @@ class FlickNoteView
 
     public override void Spawn(INote note, float posZ)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B90;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B90:
         BaseNoteView.Spawn(/* … */);
         if (x19 == 0) goto B86;
         if (x9 == 0) goto B7;
@@ -108,10 +107,10 @@ class FlickNoteView
     B21:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w0 == 0) goto B27;
+        if (w0 == 0) goto B92;
 
-    B22:
-        if (w8 != 0) goto B24;
+    B91:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
     B24:
@@ -120,10 +119,10 @@ class FlickNoteView
 
     B26:
         CallIndirect(x8);
-        if (w0 != 0) goto B22;
+        if (w0 != 0) goto B91;
 
-    B27:
-        if (w8 != 0) goto B29;
+    B92:
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
     B29:
@@ -143,10 +142,10 @@ class FlickNoteView
     B35:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w0 == 0) goto B41;
+        if (w0 == 0) goto B94;
 
-    B36:
-        if (w8 != 0) goto B38;
+    B93:
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
     B38:
@@ -155,10 +154,10 @@ class FlickNoteView
 
     B40:
         CallIndirect(x8);
-        if (w0 != 0) goto B36;
+        if (w0 != 0) goto B93;
 
-    B41:
-        if (w8 != 0) goto B43;
+    B94:
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
 
     B43:
@@ -251,8 +250,7 @@ class FlickNoteView
 
     B79:
         if (x20 == 0) goto B86;
-        UnityEngine.Transform.set_localScale(/* … */);
-        goto B85;
+        goto B97;
 
     B81:
         if (w9 != 0) goto B83;
@@ -260,9 +258,9 @@ class FlickNoteView
 
     B83:
         if (x20 == 0) goto B86;
-        UnityEngine.Transform.set_localScale(/* … */);
 
-    B85:
+    B97:
+        UnityEngine.Transform.set_localScale(/* … */);
         TailCall(UnityEngine.Transform.set_localEulerAngles);
 
     B86:

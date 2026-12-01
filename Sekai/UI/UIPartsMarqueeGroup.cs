@@ -27,7 +27,8 @@ class UIPartsMarqueeGroup
 
     private void Update()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.UI.UIPartsMarqueeGroup.UpdateMarquee);
 
     B2:
@@ -42,9 +43,8 @@ class UIPartsMarqueeGroup
 
     B3:
         if (x12 == 0) goto B10;
-        // cmp w12, #0
         if (ArmCondition.NE) goto B3;
-        if (w10 == 0) goto B22;
+        if ((w11 & (1UL << 0)) == 0) goto B22;
 
     B13:
         goto B15;
@@ -58,14 +58,16 @@ class UIPartsMarqueeGroup
         if (x20 == 0) goto B10;
         UI.UIPartsMarquee.NeedsMarqueeMoveWidth(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
 
     B8:
         if (x0 == 0) goto B10;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B10;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         goto B14;
 
     B22:

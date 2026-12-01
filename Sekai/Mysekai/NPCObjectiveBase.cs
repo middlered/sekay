@@ -37,13 +37,13 @@ class NPCObjectiveBase
     {
         CallIndirect(x9);
         if (w0 == 0) goto B5;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
         return;
 
-    B4:
-        if (w8 == 0) goto B6;
+    B9:
+        if ((w8 & (1UL << 0)) == 0) goto B6;
 
     B5:
         return;

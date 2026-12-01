@@ -119,7 +119,7 @@ class TutorialUnitSelectCharacters
     public void Initialize()
     {
         // Generated implementations: 1, 24 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -129,13 +129,13 @@ class TutorialUnitSelectCharacters
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         TutorialUnitSelectCharacters.CreateNamePositions(/* … */);
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B4:
+    B16:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B13;
@@ -188,7 +188,7 @@ class TutorialUnitSelectCharacters
 
     public void PlayStartAnimation(Action onFinished)
     {
-        // Generated implementations: 7, 716 bytes total.
+        // Generated implementations: 7, 712 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -456,12 +456,12 @@ class TutorialUnitSelectCharacters
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -560,7 +560,7 @@ class TutorialUnitSelectCharacters
 
     B9:
         if (x8 == 0) goto B16;
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B19;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B15;
 
@@ -568,7 +568,7 @@ class TutorialUnitSelectCharacters
         if (x8 == 0) goto B16;
         TailCall(UnityEngine.Resources.UnloadAsset);
 
-    B14:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;

@@ -23,7 +23,7 @@ class ScreenLayerEventTop
     private void ChangeEventBackGround(Nullable<int> chapterNo)
     {
         // Generated implementations: 2, 144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,7 +34,7 @@ class ScreenLayerEventTop
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         EventUtility.GetEventBackgroundName(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -46,17 +46,18 @@ class ScreenLayerEventTop
         if (x0 == 0) goto B18;
         MasterEvent.IsWorldBloomEvent(/* … */);
         if (w0 == 0) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B9:
+    B22:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x8 == 0) goto B18;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B13:
+    B25:
         AssetBundleNames.GetEventStoryScreenImageName(/* … */);
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         UnresolvedCall();
@@ -82,7 +83,7 @@ class ScreenLayerEventTop
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 1672 bytes, 87 blocks, 24 conditional branches.
+        // Async MoveNext: 1668 bytes, 87 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.EventUtility.GetMasterEventStandbyScreenDisplayInSession x1
         // Async call: Sekai.MasterEvent.IsWorldBloomEvent x1
@@ -97,11 +98,11 @@ class ScreenLayerEventTop
         // Async call: System.Action..ctor x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 3, 1772 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1768 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -335,7 +336,7 @@ class ScreenLayerEventTop
 
     private void OnDownloadFinished(AssetBundleManager.DownloadInfo downloadInfo)
     {
-        // Generated implementations: 1, 164 bytes total.
+        // Generated implementations: 1, 156 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -372,10 +373,10 @@ class ScreenLayerEventTop
     {
         EventUtility.CheckNeedsToRevertMenuBgm(/* … */);
         if (w0 == 0) goto B5;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B3:
+    B8:
         if (x0 == 0) goto B6;
         TailCall(Sekai.OutGameController.PlayBgm);
 
@@ -388,10 +389,10 @@ class ScreenLayerEventTop
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsWorldBloomEventTopGroup.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -513,7 +514,7 @@ class ScreenLayerEventTop
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 1, 164 bytes total.
+        // Generated implementations: 1, 156 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -645,7 +646,7 @@ class ScreenLayerEventTop
     B2:
         if (x0 == 0) goto B31;
         MasterEvent.IsWorldBloomEvent(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B32;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -660,8 +661,8 @@ class ScreenLayerEventTop
         if (x20 == 0) goto B31;
         ScreenManager.ShowBackground(/* … */);
 
-    B11:
-        if (w8 != 0) goto B13;
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
@@ -795,7 +796,7 @@ class ScreenLayerEventTop
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x22 == 0) goto B13;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -850,51 +851,56 @@ class ScreenLayerEventTop
         if (x8 == 0) goto B32;
         // cmp w9, w8
         if (ArmCondition.NE) goto B16;
-        if (w8 == 0) goto B18;
-        if (x21 != 0) goto B22;
+        if (w8 == 0) goto B34;
+        if (x1 != 0) goto B36;
         goto B19;
 
     B14:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B37;
         goto B23;
 
     B16:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B37;
         goto B23;
 
-    B18:
+    B34:
         UnresolvedCall();
-        if (x21 != 0) goto B22;
+        if (x1 != 0) goto B36;
 
     B19:
-        if (w9 != 0) goto B21;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B21:
+    B35:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
+    B36:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B37;
 
     B23:
         UnresolvedCall();
 
-    B24:
-        if (x22 != 0) goto B28;
-        if (w9 != 0) goto B27;
+    B37:
+        if (x1 == 0) goto B25;
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B29;
+        goto B32;
+
+    B25:
+        if (w9 != 0) goto B40;
         UnresolvedCall();
 
-    B27:
+    B40:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B28:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B32;
+
+    B29:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B32;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -932,7 +938,8 @@ class ScreenLayerEventTop
         MasterEvent.IsWorldBloomEvent(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
         EventUtility.GetNextEpisodeTextFrom(/* … */);
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -959,8 +966,9 @@ class ScreenLayerEventTop
 
     private UniTask SetupScreenAsync(CancellationToken ct)
     {
-        // Async MoveNext: 3196 bytes, 225 blocks, 75 conditional branches.
+        // Async MoveNext: 3568 bytes, 252 blocks, 83 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
+        // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.AssetBundleLoader.ExistsAsset x1
@@ -989,18 +997,20 @@ class ScreenLayerEventTop
         // Async call: Sekai.WorldBloomChapterUtility.GetOpenMasterWorldBloom x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
+        // Async call: System.String.Format x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.Component.get_transform x1
+        // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.RectTransform.get_rect x1
         // Async call: UnityEngine.Transform.set_localScale x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
         // Async call: UnityEngine.UI.RawImage.set_texture x1
-        // Generated implementations: 3, 3244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3612 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1011,7 +1021,7 @@ class ScreenLayerEventTop
 
     private UniTask SetupUIByWorldBloomAsync(int eventId, CancellationToken ct)
     {
-        // Async MoveNext: 1188 bytes, 56 blocks, 21 conditional branches.
+        // Async MoveNext: 1180 bytes, 56 blocks, 21 conditional branches.
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.UIPartsWorldBloomEventTopGroup.Hide x1
         // Async call: Sekai.UIPartsWorldBloomEventTopGroup.Setup x1
@@ -1022,11 +1032,11 @@ class ScreenLayerEventTop
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
-        // Generated implementations: 2, 1200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1063,12 +1073,13 @@ class ScreenLayerEventTop
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B19;
+        if (x21 == 0) goto B19;
         ScreenLayerHeader.UpdateExtensionHeader(/* … */);
         if (x0 == 0) goto B19;
         ScreenLayerHeader.InitializeExtension(/* … */);
-        if (w8 == 0) goto B11;
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
 
     B11:
         if (x0 == 0) goto B19;

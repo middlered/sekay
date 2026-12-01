@@ -23,7 +23,8 @@ class DisassembleUtility
         UnresolvedCall();
         if (x0 == 0) goto B20;
         if (x8 == 0) goto B20;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         TailCall(Sekai.Mysekai.Inventory.DisassembleUtility.CalcDisassembleRewardFromBlueprint);
 
     B7:
@@ -99,20 +100,20 @@ class DisassembleUtility
         if (x0 == 0) goto B41;
         MasterDataManager.GetMysekaiBlueprints(/* … */);
         if (x0 == 0) goto B30;
-        if (w8 == 0) goto B9;
-        if (x22 == 0) goto B10;
+        if (w9 == 0) goto B46;
+        if (x21 == 0) goto B47;
 
-    B7:
+    B45:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 != 0) goto B13;
         goto B30;
 
-    B9:
+    B46:
         UnresolvedCall();
-        if (x22 != 0) goto B7;
+        if (x21 != 0) goto B45;
 
-    B10:
-        if (w9 != 0) goto B12;
+    B47:
+        if (w10 != 0) goto B12;
         UnresolvedCall();
 
     B12:
@@ -146,8 +147,12 @@ class DisassembleUtility
         MasterDataManager.GetMasterMysekaiMaterial(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B41;
-        if (w8 == 0) goto B28;
-        if (w8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
+        UnresolvedCall();
+
+    B51:
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
 
     B24:
         // fcmp s1, s0
@@ -159,14 +164,6 @@ class DisassembleUtility
         // cmp x22, x8
         if (ArmCondition.LT) goto B19;
         goto B36;
-
-    B28:
-        UnresolvedCall();
-        if (w8 != 0) goto B24;
-
-    B29:
-        UnresolvedCall();
-        goto B24;
 
     B30:
         if (x8 == 0) goto B37;

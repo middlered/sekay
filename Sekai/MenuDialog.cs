@@ -26,14 +26,14 @@ class MenuDialog
 
     private UniTask OnMenuTransitionCallBack(MenuSettingData.Setting setting)
     {
-        // Async MoveNext: 1092 bytes, 67 blocks, 29 conditional branches.
+        // Async MoveNext: 1036 bytes, 64 blocks, 26 conditional branches.
         // Async call: Sekai.Menu.Transition.Common..ctor x1
         // Async call: Sekai.Menu.Transition.Common.Transtion x1
-        // Generated implementations: 2, 1104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1048 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -44,7 +44,7 @@ class MenuDialog
 
     public void Setup()
     {
-        // Generated implementations: 1, 212 bytes total.
+        // Generated implementations: 1, 196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -68,7 +68,7 @@ class MenuDialog
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x0 == 0) goto B14;
         MenuDialogCell.Setup(/* … */);
-        // cmp w24, w8
+        // cmp w25, w8
         if (ArmCondition.LT) goto B7;
         goto B12;
 

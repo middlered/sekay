@@ -27,10 +27,10 @@ class NPCAvatarNoneTalkObjective
         // Async call: System.Object..ctor x1
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
         // Generated implementations: 4, 3300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,21 +72,21 @@ class NPCAvatarNoneTalkObjective
 
     private UniTask<bool> TryPlayTimelineAsync(CancellationToken objectiveCancellationToken)
     {
-        // Async MoveNext: 1032 bytes, 58 blocks, 24 conditional branches.
+        // Async MoveNext: 988 bytes, 55 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1184 bytes total.
+        // Generated implementations: 3, 1140 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

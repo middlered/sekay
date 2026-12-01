@@ -11,7 +11,7 @@ class CollaborationModeToggle
     private void ApplyResourcesDownloadResult()
     {
         if (x8 == 0) goto B12;
-        if (w9 == 0) goto B11;
+        if ((w9 & (1UL << 0)) == 0) goto B11;
         if (x0 == 0) goto B12;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x0 == 0) goto B12;
@@ -94,7 +94,7 @@ class CollaborationModeToggle
 
     private UniTask<CollaborationModeToggleResourceLoadResult> LoadResourcesAsync()
     {
-        // Async MoveNext: 3772 bytes, 215 blocks, 81 conditional branches.
+        // Async MoveNext: 3732 bytes, 212 blocks, 78 conditional branches.
         // Async call: CP.LogUtility.LogError x6
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
@@ -109,17 +109,17 @@ class CollaborationModeToggle
         // Async call: System.Object..ctor x6
         // Async call: System.String.Concat x2
         // Async call: UnityEngine.Object.op_Equality x3
-        // Generated implementations: 4, 3920 bytes total.
+        // Generated implementations: 4, 3876 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -153,7 +153,8 @@ class CollaborationModeToggle
     B2:
         if (x8 == 0) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w19 == 0) goto B6;
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B10;
         goto B8;
 
@@ -184,10 +185,10 @@ class CollaborationModeToggle
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B8;
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -211,10 +212,10 @@ class CollaborationModeToggle
         // Async call: Sekai.CollaborationModeToggle.Dispose x1
         // Async call: Sekai.CollaborationModeToggle.LoadResourcesAsync x1
         // Generated implementations: 2, 848 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -279,10 +280,10 @@ class CollaborationModeToggle
 
     public void SwitchIsTouchable(bool isTouchable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Selectable.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

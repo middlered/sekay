@@ -11,7 +11,7 @@ class CustomFixtureSilverTapeBuilder
 
     public override UniTask Build(CancellationToken token)
     {
-        // Async MoveNext: 2848 bytes, 184 blocks, 60 conditional branches.
+        // Async MoveNext: 2840 bytes, 184 blocks, 60 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.AssetBundleNames.GetMysekaiCustomFixtureAttachName x1
         // Async call: Sekai.AssetManager.LoadAssetBundle x2
@@ -42,11 +42,11 @@ class CustomFixtureSilverTapeBuilder
         // Async call: UnityEngine.Renderer.get_materials x1
         // Async call: UnityEngine.Renderer.set_materials x1
         // Async call: UnityEngine.Transform.set_localPosition x2
-        // Generated implementations: 3, 2900 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2888 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

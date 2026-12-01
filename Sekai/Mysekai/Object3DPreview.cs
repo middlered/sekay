@@ -20,10 +20,10 @@ class Object3DPreview
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,10 +34,10 @@ class Object3DPreview
 
     public Texture GetTexture()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -86,11 +86,12 @@ class Object3DPreview
 
     private void OnPinchScale(PointerGestureData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B11;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
@@ -129,14 +130,14 @@ class Object3DPreview
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B13;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B16;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
 
     B7:
         return;
 
-    B8:
+    B16:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
@@ -144,10 +145,10 @@ class Object3DPreview
     B9:
         if (x0 == 0) goto B13;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B19;
         TailCall(UnityEngine.Object.Destroy);
 
-    B12:
+    B19:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -188,10 +189,10 @@ class Object3DPreview
 
     public void SetCameraDistance(float distance)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -221,10 +222,10 @@ class Object3DPreview
 
     public void SetExDisposeCallback(Action onDispose)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -320,8 +321,9 @@ class Object3DPreview
         _ = UnityEngine.RectTransform.rect;
         if (x25 == 0) goto B20;
         Mysekai.Object3DPreviewContent.Setup(/* … */);
-        if (w8 == 0) goto B19;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
+        if (w9 == 0) goto B24;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
         goto B19;
@@ -329,7 +331,7 @@ class Object3DPreview
     B12:
         return;
 
-    B13:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B19;
@@ -542,10 +544,10 @@ class Object3DPreview
     {
         // fcmp s0, s1
         // fcmp s0, s2
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.Object3DPreviewContent.UpdateCameraZoom);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -9,54 +9,42 @@ class ScenarioUtility
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B6;
+        if (x19 == 0) goto B23;
         if (w20 == 0) goto B7;
-
-    B4:
-
-    B5:
         // cmp w21, #0
         return Result();
 
-    B6:
+    B23:
         return Result();
 
     B7:
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B24;
         // cmp w11, w10
         if (ArmCondition.HS) goto B11;
 
-    B9:
+    B24:
         StoryUtility.IsLimitedTimeReleaseEpisode(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B4;
-        goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B12;
+
+    B25:
+        goto B28;
 
     B11:
         // cmp x9, x8
         StoryUtility.IsLimitedTimeReleaseEpisode(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B4;
+        if ((w0 & (1UL << 0)) != 0) goto B25;
 
     B12:
         if (x20 == 0) goto B21;
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-        UnresolvedCall();
+        ReleaseConditionUtility.IsClear(/* … */);
+        if (w0 == 0) goto B28;
+        ReleaseConditionUtility.IsClear(/* … */);
+        // cmp w21, #0
+        return Result();
 
-    B15:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
-        UserDataManager.GetReleaseCondition(/* … */);
-        // cmp x0, #0
-        if (w20 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
-        UserDataManager.GetReleaseCondition(/* … */);
-        // cmp x0, #0
-        // ccmp x19, #0, #4, ne
-        goto B5;
+    B28:
+        // cmp w21, #0
+        return Result();
 
     B21:
         UnresolvedCall();
@@ -121,7 +109,7 @@ class ScenarioUtility
 
     public static UniTask<ScenarioMVAnotherCutAssetBundleNamesCreationResult> CreateScenarioAnotherCutAssetBundleNames(ScenarioSceneData scenarioData)
     {
-        // Async MoveNext: 3000 bytes, 171 blocks, 62 conditional branches.
+        // Async MoveNext: 2972 bytes, 168 blocks, 59 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.LogUtility.WriteLog x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
@@ -141,17 +129,17 @@ class ScenarioUtility
         // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x3
         // Async call: System.String.Format x1
-        // Generated implementations: 5, 3124 bytes total.
+        // Generated implementations: 5, 3096 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -175,13 +163,13 @@ class ScenarioUtility
         if (x19 == 0) goto B15;
         UnresolvedCall();
         if (x20 == 0) goto B15;
-        if (x23 == 0) goto B13;
+        if (x22 == 0) goto B13;
         // cmp w8, #1
         if (ArmCondition.LT) goto B13;
 
     B7:
         if (x8 == 0) goto B15;
-        if (x22 != 0) goto B10;
+        if (x21 != 0) goto B10;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -189,7 +177,7 @@ class ScenarioUtility
     B10:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B14;
-        // cmp w24, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B7;
         goto B14;
 
@@ -263,23 +251,23 @@ class ScenarioUtility
         if (x0 == 0) goto B39;
         MasterDataManager.GetMasterEventStory(/* … */);
         if (x0 == 0) goto B39;
-        if (w8 != 0) goto B28;
+        if (w9 != 0) goto B43;
         UnresolvedCall();
 
-    B28:
+    B43:
         AssetBundleNames.GetEventStoryScenarioName(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B39;
         UserDataManager.GetArchiveEventEpisodeStatusByEpisodeId(/* … */);
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B47;
         _ = UserArchiveEventEpisodeStatus.Status;
-        if (w8 != 0) goto B32;
+        if (w9 != 0) goto B46;
 
-    B31:
+    B45:
         UnresolvedCall();
 
-    B32:
+    B46:
         AssetBundleNames.GetEventStoryVoiceBundleName(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -290,9 +278,9 @@ class ScenarioUtility
     B34:
         return Result();
 
-    B35:
-        if (w8 != 0) goto B32;
-        goto B31;
+    B47:
+        if (w9 != 0) goto B46;
+        goto B45;
 
     B37:
         if (w8 != 0) goto B20;
@@ -307,7 +295,7 @@ class ScenarioUtility
 
     public static UniTask<bool> GetDownloadInfo(string scenarioId, string scenarioBundleName, string voiceBundleName, bool existsVoice, Action<long> onFinishedDownloadInfo)
     {
-        // Async MoveNext: 3576 bytes, 203 blocks, 72 conditional branches.
+        // Async MoveNext: 3500 bytes, 198 blocks, 67 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType> x2
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
@@ -329,17 +317,17 @@ class ScenarioUtility
         // Async call: System.Object..ctor x2
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: UnityEngine.WaitUntil..ctor x1
-        // Generated implementations: 9, 4472 bytes total.
+        // Generated implementations: 9, 4396 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -368,9 +356,9 @@ class ScenarioUtility
         CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B62;
         // cmp w22, #5
-        if (ArmCondition.EQ) goto B21;
-        // cmp w22, #4
         if (ArmCondition.EQ) goto B33;
+        // cmp w22, #4
+        if (ArmCondition.EQ) goto B21;
         if (w22 != 0) goto B59;
         if (x21 == 0) goto B64;
         // cmp w10, w9
@@ -420,9 +408,9 @@ class ScenarioUtility
         if (x0 == 0) goto B58;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B62;
-        UserDataManager.GetArchiveEventEpisodeStatusByEpisodeId(/* … */);
+        UserDataManager.GetUserEventEpisodeStatus(/* … */);
         if (x0 == 0) goto B45;
-        _ = UserArchiveEventEpisodeStatus.Status;
+        _ = UserEventEpisodeStatus.Status;
         if (w8 != 0) goto B47;
         goto B46;
 
@@ -446,9 +434,9 @@ class ScenarioUtility
         if (x0 == 0) goto B58;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B62;
-        UserDataManager.GetUserEventEpisodeStatus(/* … */);
+        UserDataManager.GetArchiveEventEpisodeStatusByEpisodeId(/* … */);
         if (x0 == 0) goto B45;
-        _ = UserEventEpisodeStatus.Status;
+        _ = UserArchiveEventEpisodeStatus.Status;
         if (w8 != 0) goto B47;
         goto B46;
 
@@ -552,18 +540,21 @@ class ScenarioUtility
     B6:
         UnresolvedCall();
         System.Enum.ToString(/* … */);
-        if (x21 == 0) goto B29;
-        if (w8 == 0) goto B30;
+        if (x21 == 0) goto B33;
+        if (w8 == 0) goto B29;
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B30;
+        if (ArmCondition.EQ) goto B29;
         UnresolvedCall();
-        if (x22 == 0) goto B29;
+        if (x22 == 0) goto B33;
         if (x26 == 0) goto B28;
         // cmp w8, #1
         if (ArmCondition.LT) goto B28;
         goto B14;
+
+    B31:
+        UnresolvedCall();
 
     B13:
         // cmp x27, x8
@@ -573,8 +564,8 @@ class ScenarioUtility
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         // cmp x27, x8
-        if (ArmCondition.HS) goto B30;
-        if (x23 == 0) goto B29;
+        if (ArmCondition.HS) goto B29;
+        if (x23 == 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
@@ -582,14 +573,14 @@ class ScenarioUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
-        if (x8 == 0) goto B29;
-        if (x8 == 0) goto B29;
+        if (x8 == 0) goto B33;
+        if (x8 == 0) goto B33;
         // cmp w9, #1
         if (ArmCondition.GT) goto B13;
-        if (w9 == 0) goto B30;
-        if (x22 == 0) goto B29;
+        if (w9 == 0) goto B29;
+        if (x22 == 0) goto B33;
         UnresolvedCall();
-        if (x8 == 0) goto B29;
+        if (x8 == 0) goto B33;
         if (w8 == 0) goto B13;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -597,23 +588,21 @@ class ScenarioUtility
         if (x22 == 0) goto B13;
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B13;
-        if (x20 == 0) goto B29;
+        if (x20 != 0) goto B31;
+
+    B33:
         UnresolvedCall();
-        goto B13;
 
     B28:
         return Result();
 
     B29:
         UnresolvedCall();
-
-    B30:
-        UnresolvedCall();
     }
 
     public static UniTask<List<EpisodeCharacterCell.ViewData>> GetScenarioCharacters(StoryType storyType, IMasterStoryEpisode[] masterStoryEpisodes, string scenarioBundleName)
     {
-        // Async MoveNext: 2340 bytes, 109 blocks, 36 conditional branches.
+        // Async MoveNext: 2336 bytes, 109 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MasterDataManager.GetMasterGameCharacter x1
@@ -636,10 +625,10 @@ class ScenarioUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -651,7 +640,7 @@ class ScenarioUtility
 
     public static UniTask<List<MasterCharacter2D>> GetScenarioCharacters(StoryType storyType, List<ScenarioUtility.ScenarioEpisodeSet> scenarioSets, string scenarioBundleName)
     {
-        // Async MoveNext: 4552 bytes, 257 blocks, 98 conditional branches.
+        // Async MoveNext: 4536 bytes, 257 blocks, 98 conditional branches.
         // Async call: CP.IEnumerableExtensions.Distinct<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.AssetManager.DisposeImmediate x1
@@ -675,10 +664,10 @@ class ScenarioUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -690,7 +679,7 @@ class ScenarioUtility
 
     public static UniTask<List<MasterCharacter2D>> GetScenarioCharacters(StoryType storyType, int episodeId, string scenarioId, string scenarioBundleName)
     {
-        // Async MoveNext: 3772 bytes, 190 blocks, 67 conditional branches.
+        // Async MoveNext: 3768 bytes, 190 blocks, 67 conditional branches.
         // Async call: CP.IEnumerableExtensions.Distinct<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.AssetManager.DisposeImmediate x1
@@ -716,10 +705,10 @@ class ScenarioUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -731,7 +720,7 @@ class ScenarioUtility
 
     public static UniTask<List<ScenarioSceneData>> GetScenarioData(List<ScenarioUtility.ScenarioEpisodeSet> scenarioSets, string scenarioBundleName)
     {
-        // Async MoveNext: 2476 bytes, 128 blocks, 50 conditional branches.
+        // Async MoveNext: 2432 bytes, 125 blocks, 47 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.AssetBundleManager.InitBundleListDownloadInfo x1
@@ -751,10 +740,10 @@ class ScenarioUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -766,7 +755,7 @@ class ScenarioUtility
 
     public static UniTask<ScenarioSceneData> GetScenarioData(string scenarioId, string scenarioBundleName)
     {
-        // Async MoveNext: 1748 bytes, 86 blocks, 33 conditional branches.
+        // Async MoveNext: 1708 bytes, 83 blocks, 30 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.AssetBundleManager.InitBundleListDownloadInfo x1
@@ -783,10 +772,10 @@ class ScenarioUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -964,9 +953,9 @@ class ScenarioUtility
         UnresolvedCall();
         System.String.Concat(/* … */);
         if (x8 == 0) goto B25;
-        if ((w8 & (1UL << 0)) == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B44;
 
-    B12:
+    B41:
         if (w8 == 0) goto B27;
 
     B13:
@@ -974,10 +963,10 @@ class ScenarioUtility
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B17:
+    B43:
         CP.LogUtility.WriteLog(/* … */);
         if (w8 != 0) goto B19;
         UnresolvedCall();
@@ -1000,9 +989,9 @@ class ScenarioUtility
 
     B25:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
 
-    B26:
+    B44:
         UnresolvedCall();
         if (w8 != 0) goto B13;
 

@@ -10,7 +10,7 @@ class OptionDialog
 
     public override void Close()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         DialogBase.Close(/* … */);
         if (w8 == 0) goto B5;
 
@@ -19,7 +19,7 @@ class OptionDialog
         if (x0 != 0) goto B6;
         goto B12;
 
-    B4:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -55,27 +55,30 @@ class OptionDialog
 
     protected override void OnClickOK()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
+    B14:
         OptionDialog.Save(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+        if ((w8 & (1UL << 0)) == 0) goto B16;
         if (w8 == 0) goto B7;
+
+    B5:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B17;
         goto B12;
+
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -91,27 +94,30 @@ class OptionDialog
 
     private void OnPushedListManagementButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
+    B14:
         OptionDialog.Save(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+        if ((w8 & (1UL << 0)) == 0) goto B16;
         if (w8 == 0) goto B7;
+
+    B5:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B17;
         goto B12;
+
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -160,14 +166,48 @@ class OptionDialog
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B79;
         _ = UnityEngine.GameObject.activeSelf;
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B82;
         if (x0 == 0) goto B79;
         OptionSystemSetting.UpdateLoacalData(/* … */);
 
-    B17:
+    B82:
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B85;
+        if (w8 == 0) goto B47;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B29;
+        if (x0 == 0) goto B79;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B79;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B79;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B79;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B79;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B79;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B79;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B79;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B79;
+        TailCall(Sekai.OptionVolumeSetting.Setup);
+
+    B85:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B57;
         // cmp w8, #3
-        if (ArmCondition.HI) goto B29;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B29;
+        if (x0 == 0) goto B79;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B79;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B79;
+        UnresolvedCall();
         if (x0 == 0) goto B79;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B79;
@@ -181,11 +221,7 @@ class OptionDialog
         if (x0 == 0) goto B79;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B79;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B79;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B79;
-        TailCall(Sekai.OptionLiveSetting.Setup);
+        TailCall(Sekai.OptionCommunicationSetting.Setup);
 
     B29:
         if (x0 == 0) goto B79;
@@ -229,6 +265,8 @@ class OptionDialog
     B46:
         CP.LogUtility.LogError(/* … */);
         return;
+
+    B47:
         if (x0 == 0) goto B79;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B79;
@@ -246,7 +284,9 @@ class OptionDialog
         if (x0 == 0) goto B79;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B79;
-        TailCall(Sekai.OptionVolumeSetting.Setup);
+        TailCall(Sekai.OptionLiveSetting.Setup);
+
+    B57:
         if (x0 == 0) goto B79;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B79;
@@ -269,28 +309,6 @@ class OptionDialog
         UnresolvedCall();
         if (x0 == 0) goto B79;
         TailCall(Sekai.OptionSystemSetting.Setup);
-        if (x0 == 0) goto B79;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B79;
-        UnityEngine.GameObject.SetActive(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B79;
-        UnresolvedCall();
-        if (x0 == 0) goto B79;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B79;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B79;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B79;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B79;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B79;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B79;
-        TailCall(Sekai.OptionCommunicationSetting.Setup);
 
     B79:
         UnresolvedCall();
@@ -325,28 +343,31 @@ class OptionDialog
         OptionDialog.UpdateServerData(/* … */);
         LiveSettingData.SaveToStorage(/* … */);
         ApplicationLocalSettings.SaveToStorage(/* … */);
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        if (w9 == 0) goto B24;
 
-    B8:
-        if (w8 == 0) goto B14;
+    B20:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B25;
 
-    B10:
-        if (w8 != 0) goto B12;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
         if (x0 == 0) goto B16;
         TailCall(Unresolved);
 
-    B14:
+    B23:
+        UnresolvedCall();
+        if (w9 != 0) goto B20;
+
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B21;
 
-    B15:
+    B25:
         return;
 
     B16:

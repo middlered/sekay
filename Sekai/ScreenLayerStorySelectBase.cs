@@ -75,7 +75,7 @@ class ScreenLayerStorySelectBase
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -98,7 +98,7 @@ class ScreenLayerStorySelectBase
 
     protected virtual UniTask<bool> ExecuteEpisodeAPI(StorySelectCell cell)
     {
-        // Async MoveNext: 1760 bytes, 104 blocks, 39 conditional branches.
+        // Async MoveNext: 1704 bytes, 101 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -107,17 +107,17 @@ class ScreenLayerStorySelectBase
         // Async call: System.Enum.ToString x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2064 bytes total.
+        // Generated implementations: 4, 2008 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -141,18 +141,18 @@ class ScreenLayerStorySelectBase
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w20 == 0) goto B8;
-        if (w8 != 0) goto B7;
+        if (w20 == 0) goto B16;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         TailCall(DG.Tweening.TweenSettingsExtensions.OnComplete<object>);
 
-    B8:
-        if (x21 == 0) goto B12;
+    B16:
+        if (x0 == 0) goto B12;
         UI.CustomImage.set_Alpha(/* … */);
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
@@ -173,15 +173,15 @@ class ScreenLayerStorySelectBase
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B10;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w19 == 0) goto B8;
-        if (w8 != 0) goto B7;
+        if (w19 == 0) goto B14;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B7:
+    B13:
         TailCall(DG.Tweening.ShortcutExtensions46.DOFade);
 
-    B8:
-        if (x20 == 0) goto B10;
+    B14:
+        if (x0 == 0) goto B10;
         TailCall(Sekai.UI.CustomImage.set_Alpha);
 
     B10:
@@ -438,10 +438,10 @@ class ScreenLayerStorySelectBase
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -609,11 +609,11 @@ class ScreenLayerStorySelectBase
 
     protected virtual void OnPlay()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         CallIndirect(x9);
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -652,16 +652,16 @@ class ScreenLayerStorySelectBase
 
     protected void PlayScenario(StorySelectCell.ViewData data, bool isPlayVoice, bool isConsecutive, int bookmarkSeaquenceId = 0)
     {
-        // Async MoveNext: 932 bytes, 29 blocks, 11 conditional branches.
+        // Async MoveNext: 924 bytes, 29 blocks, 11 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.ConsecutiveScenarioPlayer..ctor x1
         // Async call: Sekai.ConsecutiveScenarioPlayer.Play x1
         // Async call: System.Action..ctor x6
-        // Generated implementations: 2, 944 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 936 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -704,10 +704,10 @@ class ScreenLayerStorySelectBase
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.StoryReadConfirmDialog.SetupAsync x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -719,10 +719,10 @@ class ScreenLayerStorySelectBase
     protected virtual void ShowPlayConfirmDialog(UserStoryEpisodeBookmark userStoryEpisodeBookmark)
     {
         // Async MoveNext: 16 bytes, 1 blocks, 0 conditional branches.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);

@@ -5,7 +5,7 @@ class DanceFormationDialog
 {
     public DanceFormationDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     private MasterGameCharacter GetCharacter(int cardId)
@@ -94,7 +94,7 @@ class DanceFormationDialog
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
 
     B3:
         return;
@@ -108,25 +108,25 @@ class DanceFormationDialog
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
+    B24:
         if (x11 == 0) goto B22;
         if (x8 == 0) goto B22;
         // cmp w9, #1
         if (ArmCondition.LT) goto B17;
 
-    B10:
-        // cmp w14, w12
-        if (ArmCondition.EQ) goto B13;
+    B27:
+        // cmp w13, w12
+        if (ArmCondition.EQ) goto B28;
         // cmp x11, x10
-        if (ArmCondition.NE) goto B10;
+        if (ArmCondition.NE) goto B27;
 
-    B13:
+    B28:
 
-    B14:
-        // cmp w15, w13
+    B29:
+        // cmp w14, w13
         if (ArmCondition.EQ) goto B19;
         // cmp x11, x12
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B29;
         goto B18;
 
     B17:
@@ -154,14 +154,14 @@ class DanceFormationDialog
         if (x0 == 0) goto B10;
         DanceFormationSelectBalloon.UpdateFormation(/* … */);
         if (x8 == 0) goto B10;
-        if (x10 == 0) goto B10;
-        // cmp w9, #1
+        if (x9 == 0) goto B10;
+        // cmp w10, #1
         if (ArmCondition.LT) goto B7;
 
     B5:
         // cmp w11, w8
         if (ArmCondition.EQ) goto B8;
-        // cmp x9, x2
+        // cmp x10, x2
         if (ArmCondition.NE) goto B5;
 
     B7:
@@ -176,12 +176,13 @@ class DanceFormationDialog
 
     protected override void OnClickOK()
     {
-        TailCall(Sekai.Common2ButtonDialog.OnClickOK);
+        CP.SystemUtility.SafeCallback(/* … */);
+        TailJumpIndirect(x2);
     }
 
     public void Setup(int musicId, DeckView.DeckData deckData, int[] formation)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B100;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -207,40 +208,40 @@ class DanceFormationDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B100:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B97;
+        if (x0 == 0) goto B94;
         MasterDataManager.GetMasterMusicAll(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B97;
-        if (x8 == 0) goto B97;
-        if (x22 == 0) goto B24;
-        if (x23 == 0) goto B97;
+        if (x8 == 0) goto B94;
+        if (x8 == 0) goto B94;
+        if (x20 == 0) goto B24;
+        if (x21 == 0) goto B94;
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.LT) goto B16;
-        if (x13 == 0) goto B97;
-        if (x9 == 0) goto B93;
+        if (ArmCondition.LT) goto B109;
+        if (x11 == 0) goto B94;
+        if (x10 == 0) goto B128;
 
-    B11:
-        // cmp w10, w11
-        if (ArmCondition.EQ) goto B94;
-        if (x14 == 0) goto B97;
-        // cmp w11, w15
-        if (ArmCondition.HS) goto B94;
-        // cmp w8, w11
-        if (ArmCondition.NE) goto B11;
+    B106:
+        // cmp w11, w12
+        if (ArmCondition.EQ) goto B129;
+        if (x14 == 0) goto B94;
+        // cmp w12, w15
+        if (ArmCondition.HS) goto B129;
+        // cmp w8, w12
+        if (ArmCondition.NE) goto B106;
 
-    B16:
+    B109:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x22 == 0) goto B97;
+        if (x20 == 0) goto B94;
         UnityEngine.Transform.Find(/* … */);
         if (w8 == 0) goto B29;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B30;
+        if (w0 == 0) goto B110;
 
     B19:
         System.Int32.ToString(/* … */);
@@ -275,15 +276,15 @@ class DanceFormationDialog
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B19;
 
-    B30:
+    B110:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        // cmp w24, #1
+        // cmp w21, #1
         if (ArmCondition.LT) goto B56;
-        if (x22 == 0) goto B95;
+        if (x20 == 0) goto B95;
 
-    B33:
+    B113:
         UnresolvedCall();
         System.String.Format(/* … */);
         UnityEngine.Transform.Find(/* … */);
@@ -292,73 +293,73 @@ class DanceFormationDialog
 
     B35:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B78;
+        if (w0 != 0) goto B125;
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         CP.GameObjectUtility.Instantiate(/* … */);
-        if (x0 == 0) goto B97;
+        if (x0 == 0) goto B94;
         _ = UnityEngine.GameObject.transform;
-        if (x24 == 0) goto B97;
+        if (x21 == 0) goto B94;
         _ = UnityEngine.Transform.localPosition;
-        if (x26 == 0) goto B97;
+        if (x23 == 0) goto B94;
         UnityEngine.Transform.set_localPosition(/* … */);
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x11 == 0) goto B97;
-        // cmp w10, #1
+        if (x10 == 0) goto B94;
+        // cmp w11, #1
         if (ArmCondition.LT) goto B44;
 
     B42:
         // cmp w12, w9
         if (ArmCondition.EQ) goto B46;
-        // cmp x10, x8
+        // cmp x11, x8
         if (ArmCondition.NE) goto B42;
 
     B44:
-        if (x8 != 0) goto B47;
-        goto B97;
+        if (x8 != 0) goto B119;
+        goto B94;
 
     B46:
-        if (x8 == 0) goto B97;
+        if (x8 == 0) goto B94;
 
-    B47:
-        // cmp x27, x9
-        if (ArmCondition.HS) goto B94;
+    B119:
+        // cmp x24, x9
+        if (ArmCondition.HS) goto B129;
         DanceFormationDialog.GetCharacter(/* … */);
         if (x0 == 0) goto B50;
-        goto B51;
+        goto B120;
 
     B50:
 
-    B51:
+    B120:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B97;
+        if (x21 == 0) goto B94;
         DanceFormationCharacterIcon.Setup(/* … */);
-        if (x8 == 0) goto B97;
-        // cmp x27, x9
-        if (ArmCondition.HS) goto B94;
+        if (x8 == 0) goto B94;
+        // cmp x24, x9
+        if (ArmCondition.HS) goto B129;
         DanceFormationCharacterIcon.set_CardId(/* … */);
-        if (x0 == 0) goto B97;
+        if (x0 == 0) goto B94;
         UnresolvedCall();
-        // cmp w8, w24
-        if (ArmCondition.LT) goto B33;
+        // cmp w8, w21
+        if (ArmCondition.LT) goto B113;
 
     B56:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x8 == 0) goto B97;
-        if (x21 == 0) goto B89;
+        if (x8 == 0) goto B94;
+        if (x20 == 0) goto B89;
         goto B61;
 
     B59:
 
     B60:
         UnresolvedCall();
-        if (x8 == 0) goto B97;
+        if (x8 == 0) goto B94;
 
     B61:
         // cmp x22, x9
-        if (ArmCondition.GE) goto B90;
+        if (ArmCondition.GE) goto B127;
         DanceFormationDialog.GetCharacter(/* … */);
         if (x0 != 0) goto B59;
         goto B60;
@@ -398,22 +399,22 @@ class DanceFormationDialog
         UnresolvedCall();
 
     B75:
-        if (w8 != 0) goto B77;
+        if (w8 != 0) goto B124;
         UnresolvedCall();
 
-    B77:
-        goto B88;
+    B124:
+        goto B126;
 
-    B78:
+    B125:
         UnresolvedCall();
         _ = UnityEngine.Object.name;
-        if (x20 == 0) goto B97;
+        if (x21 == 0) goto B94;
         if (x0 == 0) goto B81;
         UnresolvedCall();
         if (x0 == 0) goto B98;
 
     B81:
-        if (w8 == 0) goto B94;
+        if (w8 == 0) goto B129;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B84;
@@ -422,14 +423,14 @@ class DanceFormationDialog
 
     B84:
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B94;
+        if (ArmCondition.EQ) goto B129;
         UnresolvedCall();
-        if (w8 != 0) goto B87;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B87:
+    B10:
 
-    B88:
+    B126:
         CP.LogUtility.LogError(/* … */);
         CallIndirect(x9);
         goto B92;
@@ -438,17 +439,22 @@ class DanceFormationDialog
         // cmp w9, #1
         if (ArmCondition.GE) goto B99;
 
-    B90:
+    B127:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B97;
+        if (x23 == 0) goto B94;
         DanceFormationSelectBalloon.Initialize(/* … */);
 
     B92:
         return;
 
-    B93:
-        if (w10 != 0) goto B96;
+    B128:
+        if (w11 != 0) goto B130;
+
+    B129:
+        UnresolvedCall();
+
+    B130:
 
     B94:
         UnresolvedCall();
@@ -456,11 +462,6 @@ class DanceFormationDialog
     B95:
         UnresolvedCall();
         System.String.Format(/* … */);
-        UnresolvedCall();
-
-    B96:
-
-    B97:
         UnresolvedCall();
 
     B98:
@@ -484,14 +485,14 @@ class DanceFormationDialog
     B4:
         // cmp w20, w8
         if (ArmCondition.GE) goto B20;
-        if (x10 == 0) goto B19;
-        // cmp w9, #1
+        if (x9 == 0) goto B19;
+        // cmp w10, #1
         if (ArmCondition.LT) goto B10;
 
     B8:
         // cmp w11, w20
         if (ArmCondition.EQ) goto B12;
-        // cmp x9, x8
+        // cmp x10, x8
         if (ArmCondition.NE) goto B8;
 
     B10:

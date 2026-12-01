@@ -31,24 +31,24 @@ class ScreenLayerCardList
         if (x22 == 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 == 0) goto B13;
+        if (x25 == 0) goto B13;
 
-    B7:
-        // cmp x27, x8
+    B19:
+        // cmp x23, x8
         if (ArmCondition.GE) goto B14;
-        // cmp x27, x8
+        // cmp x23, x8
         if (ArmCondition.HS) goto B15;
         UnresolvedCall();
         CallConstructor<CardList.CellData>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x20 == 0) goto B21;
         UnresolvedCall();
         if (x0 == 0) goto B16;
 
-    B11:
-        // cmp x27, x8
+    B21:
+        // cmp x23, x8
         if (ArmCondition.HS) goto B15;
         UnresolvedCall();
-        if (x24 != 0) goto B7;
+        if (x25 != 0) goto B19;
 
     B13:
         UnresolvedCall();
@@ -277,10 +277,10 @@ class ScreenLayerCardList
 
     private void OnLongPressCell(CardThumbnailViewDataBase data)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CardList.BackupScrollPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -291,13 +291,13 @@ class ScreenLayerCardList
 
     public override void OnWillExit()
     {
-        if (x0 == 0) goto B3;
+        if (x8 == 0) goto B8;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
         if (x0 == 0) goto B4;
         System.Threading.CancellationTokenSource.Dispose(/* … */);
         UnresolvedCall();
 
-    B3:
+    B8:
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
 
     B4:

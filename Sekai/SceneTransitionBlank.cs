@@ -123,18 +123,41 @@ class SceneTransitionBlank
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
+        // cmp w8, #3
+        if (ArmCondition.LE) goto B27;
+        // cmp w8, #6
+        if (ArmCondition.GT) goto B30;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B16;
+        // cmp w8, #5
+        if (ArmCondition.EQ) goto B9;
+        goto B13;
+
+    B27:
+        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B18;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+        goto B20;
+
+    B30:
+        // cmp w8, #7
+        if (ArmCondition.EQ) goto B9;
         // cmp w8, #8
-        if (ArmCondition.HI) goto B13;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B13;
         if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         goto B20;
+
+    B9:
         if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-        UnresolvedCall();
-        goto B20;
+
+    B11:
         if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         goto B20;
@@ -145,9 +168,13 @@ class SceneTransitionBlank
         if (x0 == 0) goto B21;
         if (x19 == 0) goto B21;
         TailCall(Sekai.SceneManager.RequestScene);
+
+    B16:
         if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         goto B20;
+
+    B18:
         if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 

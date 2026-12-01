@@ -10,10 +10,10 @@ class SingletonMonoBehaviour<object>
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -66,18 +66,16 @@ class SingletonMonoBehaviour<object>
     B12:
         if (x0 == 0) goto B22;
 
-    B13:
+    B23:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
+        if (w9 == 0) goto B25;
         UnityEngine.Object.Destroy(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B26;
 
     B17:
         if ((w8 & (1UL << 0)) != 0) goto B19;
+
+    B18:
         UnresolvedCall();
 
     B19:
@@ -89,10 +87,20 @@ class SingletonMonoBehaviour<object>
 
     B21:
         UnresolvedCall();
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B23;
 
     B22:
         UnresolvedCall();
+
+    B25:
+        UnresolvedCall();
+        UnityEngine.Object.Destroy(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B26:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        goto B19;
     }
 
     private static void Destroyed(T target)
@@ -260,7 +268,7 @@ class SingletonMonoBehaviour<object>
     B38:
         if (x20 == 0) goto B60;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B58;
+        if (w9 == 0) goto B68;
         TailCall(UnityEngine.Object.Destroy);
 
     B41:
@@ -278,7 +286,7 @@ class SingletonMonoBehaviour<object>
         if ((w8 & (1UL << 0)) == 0) goto B50;
 
     B46:
-        if (x0 != 0) goto B51;
+        if (x0 != 0) goto B63;
         goto B60;
 
     B48:
@@ -292,9 +300,9 @@ class SingletonMonoBehaviour<object>
         UnresolvedCall();
         if (x0 == 0) goto B60;
 
-    B51:
+    B63:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B57;
+        if (w9 == 0) goto B67;
         TailCall(UnityEngine.Object.DontDestroyOnLoad);
 
     B53:
@@ -305,18 +313,18 @@ class SingletonMonoBehaviour<object>
     B54:
         if (x20 == 0) goto B60;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B59;
+        if (w9 == 0) goto B69;
         TailCall(UnityEngine.Object.DestroyImmediate);
 
-    B57:
+    B67:
         UnresolvedCall();
         TailCall(UnityEngine.Object.DontDestroyOnLoad);
 
-    B58:
+    B68:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
-    B59:
+    B69:
         UnresolvedCall();
         TailCall(UnityEngine.Object.DestroyImmediate);
 
@@ -331,10 +339,10 @@ class SingletonMonoBehaviour<object>
 
     private void OnApplicationQuit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -353,10 +361,10 @@ class SingletonMonoBehaviour<object>
 
     private void OnDestroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -558,21 +566,21 @@ class SingletonMonoBehaviour<object>
     B60:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B72;
-        if ((w8 & (1UL << 0)) == 0) goto B73;
+        if ((w8 & (1UL << 0)) == 0) goto B91;
 
-    B62:
-        if (w8 == 0) goto B74;
+    B86:
+        if (w9 == 0) goto B92;
 
-    B63:
+    B87:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B75;
 
-    B64:
+    B88:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B66;
+        if (w9 != 0) goto B90;
         UnresolvedCall();
 
-    B66:
+    B90:
         UnityEngine.Debug.LogError(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B10;
         goto B11;
@@ -592,16 +600,16 @@ class SingletonMonoBehaviour<object>
 
     B72:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B62;
+        if ((w8 & (1UL << 0)) != 0) goto B86;
 
-    B73:
+    B91:
         UnresolvedCall();
-        if (w8 != 0) goto B63;
+        if (w9 != 0) goto B87;
 
-    B74:
+    B92:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B64;
+        if (w0 != 0) goto B88;
 
     B75:
         if ((w8 & (1UL << 0)) == 0) goto B80;

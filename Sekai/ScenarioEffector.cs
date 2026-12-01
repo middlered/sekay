@@ -36,33 +36,37 @@ class ScenarioEffector
 
     protected override void DestroyMySelf()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
-        goto B9;
+
+    B14:
+        _ = UnityEngine.Component.gameObject;
+        if (w9 == 0) goto B17;
+
+    B15:
+        TailCall(UnityEngine.Object.Destroy);
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B14;
 
     B7:
         if (x0 == 0) goto B12;
         CallIndirect(x9);
-
-    B9:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B11;
-        TailCall(UnityEngine.Object.Destroy);
+        if (w9 != 0) goto B15;
 
-    B11:
+    B17:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -82,19 +86,23 @@ class ScenarioEffector
 
     private void OnTimelineFinished(PlayableDirector director)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B11;
+
+    B9:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B6;
 
     B4:
         TailJumpIndirect(x2);
 
-    B5:
+    B10:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B9;
+
+    B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B4;

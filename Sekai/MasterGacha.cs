@@ -19,6 +19,28 @@ class MasterGacha
         return Result();
     }
 
+    public bool get_ExistsCharacterBonus()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        // cmp w8, #0
+        return Result();
+
+    B6:
+        return Result();
+    }
+
     public bool get_ExistsGachaBonus()
     {
         // cmp w8, #0
@@ -33,7 +55,7 @@ class MasterGacha
 
     public MasterGachaBehavior[] get_GachaBehaviorsByGroupFilters()
     {
-        // Generated implementations: 3, 96 bytes total.
+        // Generated implementations: 3, 84 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -173,12 +195,12 @@ class MasterGacha
     B43:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B69;
-        if ((w9 & (1UL << 0)) != 0) goto B47;
+        if ((w9 & (1UL << 0)) != 0) goto B138;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B48;
         goto B49;
 
-    B47:
+    B138:
         if ((w9 & (1UL << 0)) != 0) goto B49;
 
     B48:
@@ -210,12 +232,12 @@ class MasterGacha
 
     B58:
         GachaUtility.GetHaveGachaResourceQuantity(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B61;
+        if ((w9 & (1UL << 0)) != 0) goto B139;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B62;
         goto B63;
 
-    B61:
+    B139:
         if ((w9 & (1UL << 0)) != 0) goto B63;
 
     B62:
@@ -231,7 +253,7 @@ class MasterGacha
         UnresolvedCall();
         // cmp w24, w25
         if (ArmCondition.GE) goto B67;
-        if (w8 != 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
 
     B67:
         if (x0 == 0) goto B77;
@@ -241,14 +263,14 @@ class MasterGacha
 
     B70:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 != 0) goto B109;
+        if (x22 != 0) goto B144;
         // cmp w23, #3
         if (ArmCondition.EQ) goto B17;
         if (w23 == 0) goto B17;
         goto B91;
 
     B74:
-        if (x23 == 0) goto B110;
+        if (x23 == 0) goto B143;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         goto B17;
 
@@ -259,20 +281,20 @@ class MasterGacha
     B77:
         UnresolvedCall();
         goto B111;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
+        goto B141;
+        goto B141;
+        goto B141;
+        goto B141;
+        goto B141;
+        goto B141;
+        goto B141;
+        goto B141;
+        goto B141;
+        goto B141;
 
-    B88:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B114;
+    B141:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B142;
         UnresolvedCall();
         UnresolvedCall();
         goto B70;
@@ -300,7 +322,7 @@ class MasterGacha
         CallIndirect(x8);
 
     B99:
-        if (x0 != 0) goto B113;
+        if (x0 != 0) goto B145;
         // cmp w23, #0xb
         if (ArmCondition.EQ) goto B102;
         if (w23 != 0) goto B104;
@@ -311,6 +333,12 @@ class MasterGacha
 
     B104:
         return Result();
+
+    B142:
+
+    B109:
+        UnresolvedCall();
+        goto B119;
 
     B105:
         UnresolvedCall();
@@ -328,11 +356,11 @@ class MasterGacha
         UnresolvedCall();
         goto B111;
 
-    B109:
+    B143:
         UnresolvedCall();
         goto B111;
 
-    B110:
+    B144:
         UnresolvedCall();
 
     B111:
@@ -340,37 +368,34 @@ class MasterGacha
     B112:
         UnresolvedCall();
 
-    B113:
+    B145:
         UnresolvedCall();
+        goto B109;
+        goto B147;
+        goto B147;
+        goto B146;
+        goto B147;
 
-    B114:
-        UnresolvedCall();
-        goto B134;
-        goto B133;
-        goto B133;
-        goto B119;
-        goto B133;
+    B146:
 
     B119:
-        goto B134;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B147;
 
-    B133:
-
-    B134:
-        // cmp w22, #1
+    B147:
+        // cmp w1, #1
         if (ArmCondition.NE) goto B137;
         UnresolvedCall();
         UnresolvedCall();
@@ -389,30 +414,76 @@ class MasterGacha
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         // cmp w8, #2
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B12;
         GachaUtility.GetBeginnerGachaEndTime(/* … */);
-        if (w8 != 0) goto B9;
-        goto B8;
+        if (w9 != 0) goto B14;
+        goto B13;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B12:
+        if (w9 != 0) goto B14;
 
-    B8:
+    B13:
         UnresolvedCall();
 
-    B9:
+    B14:
         TimeUtility.TimestampToDateTime(/* … */);
         return Result();
     }
 
     public bool get_IsColorfulSelectGacha()
     {
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B5;
+        // cmp w8, #0
+        if (ArmCondition.GT) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B5;
+
+    B4:
+        // cmp w8, #0
+        return Result();
+
+    B5:
+        return Result();
+    }
+
+    public bool get_IsRateSelectGacha()
+    {
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B3;
+        if (w8 != 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B3:
+        return Result();
+
+    B4:
+        // cmp w8, #0
+        return Result();
+    }
+
+    public bool get_IsSelectCharacterGacha()
+    {
+        return Result();
+    }
+
+    public bool get_IsSelectGacha()
+    {
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B3;
+        if (w8 != 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B3:
+        return Result();
+
+    B4:
         // cmp w8, #0
         return Result();
     }

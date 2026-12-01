@@ -10,11 +10,11 @@ class MusicShopCellViewData
 
     public override void Setup(int shopId, UserShopItem userData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UI.MusicShopCellDataBase.Setup(/* … */);
         if (x0 == 0) goto B14;
         MasterResourceBox.IsExistDetails(/* … */);

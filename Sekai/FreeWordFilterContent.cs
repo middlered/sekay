@@ -73,7 +73,8 @@ class FreeWordFilterContent
         UI.CustomInputFieldTextMesh.OnEndEdit(/* … */);
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         FreeWordFilterContent.SwitchActiveSearchIconAndClearTextButton(/* … */);
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         _ = UnityEngine.Component.gameObject;
@@ -94,7 +95,8 @@ class FreeWordFilterContent
 
     private void OnValueChanged(string text)
     {
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         _ = UnityEngine.Component.gameObject;
@@ -111,7 +113,8 @@ class FreeWordFilterContent
 
     private void SetActiveTextComponentIfNeeded(string text)
     {
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         _ = UnityEngine.Component.gameObject;
@@ -128,10 +131,10 @@ class FreeWordFilterContent
 
     public void SetEnable(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -139,7 +142,8 @@ class FreeWordFilterContent
     {
         if (x0 == 0) goto B7;
         TMPro.TMP_InputField.SetTextWithoutNotify(/* … */);
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
         _ = UnityEngine.Component.gameObject;
@@ -189,10 +193,10 @@ class FreeWordFilterContent
 
     public string get_FreeWord()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

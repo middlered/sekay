@@ -16,10 +16,10 @@ class StreamingData
 
     public void Copy(StreamingData src)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -101,17 +101,16 @@ class StreamingData
         if (w8 == 0) goto B13;
 
     B7:
-        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
-    B8:
-        if (w9 == 0) goto B15;
+    B19:
+        if (w8 == 0) goto B22;
 
-    B9:
-        // cmn w8, #1
-        if (ArmCondition.EQ) goto B16;
+    B20:
+        // cmn w0, #1
+        if (ArmCondition.EQ) goto B26;
 
-    B10:
-        if (w9 == 0) goto B18;
+    B11:
         return;
 
     B12:
@@ -120,31 +119,30 @@ class StreamingData
 
     B13:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
 
-    B14:
+    B21:
         UnresolvedCall();
-        if (w9 != 0) goto B9;
+        if (w8 != 0) goto B20;
 
-    B15:
+    B22:
         UnresolvedCall();
-        // cmn w8, #1
-        if (ArmCondition.NE) goto B10;
-
-    B16:
-        if (w9 != 0) goto B17;
+        // cmn w0, #1
+        if (ArmCondition.EQ) goto B24;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
-
-    B17:
-        Streaming.StreamingCommon.InitBaseSequenceNo(/* … */);
         return;
 
-    B18:
+    B24:
+        if (w9 != 0) goto B26;
         UnresolvedCall();
+
+    B26:
+        Streaming.StreamingCommon.InitBaseSequenceNo(/* … */);
         return;
     }
 
-    System_Object_array* Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Object_array** values, const MethodInfo_1CD7F20* method) // Native signature
+    System_Object_array* Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Object_array** values, const MethodInfo_43DDD58* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -176,7 +174,7 @@ class StreamingData
         UnresolvedCall();
     }
 
-    int32_t Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o** values, const MethodInfo_1CD7FE0* method) // Native signature
+    int32_t Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o** values, const MethodInfo_43DDE18* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -205,7 +203,7 @@ class StreamingData
         UnresolvedCall();
     }
 
-    void Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, int32_t length, const MethodInfo_1CD817C* method) // Native signature
+    void Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, int32_t length, const MethodInfo_43DDFB4* method) // Native signature
     {
         if (x8 == 0) goto B3;
         // cmp w20, #1
@@ -252,7 +250,7 @@ class StreamingData
         UnresolvedCall();
     }
 
-    void Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Object_array* values, const MethodInfo_1CD80A8* method) // Native signature
+    void Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Object_array* values, const MethodInfo_43DDEE0* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -269,7 +267,7 @@ class StreamingData
         if (ArmCondition.GE) goto B10;
 
     B6:
-        if (x23 != 0) goto B5;
+        if (x0 != 0) goto B5;
         System.Activator.CreateInstance<__Il2CppFullySharedGenericType>(/* … */);
         // cmp x24, x8
         if (ArmCondition.HS) goto B11;
@@ -314,10 +312,10 @@ class StreamingData
 
     public static bool WriteArray(SerializableValueSet valueSet, ISerializableArrayElement[] values)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.Streaming.StreamingData.WriteArray);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -356,20 +354,20 @@ class StreamingData
         UnresolvedCall();
     }
 
-    bool Sekai_Streaming_StreamingData__WriteArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, const MethodInfo_1CD82B4* method) // Native signature
+    bool Sekai_Streaming_StreamingData__WriteArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, const MethodInfo_43DE0EC* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B4;
+        if (x1 == 0) goto B4;
         TailCall(Sekai.Streaming.StreamingData.WriteArray<object>);
 
     B4:
         UnresolvedCall();
     }
 
-    bool Sekai_Streaming_StreamingData__WriteArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, int32_t length, const MethodInfo_1CD830C* method) // Native signature
+    bool Sekai_Streaming_StreamingData__WriteArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, int32_t length, const MethodInfo_43DE144* method) // Native signature
     {
         if (x8 == 0) goto B3;
         if (x22 != 0) goto B4;

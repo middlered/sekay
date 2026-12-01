@@ -84,7 +84,7 @@ class ScreenLayerEventStorySelect
     B2:
         CallIndirect(x9);
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B20;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B18;
@@ -96,7 +96,7 @@ class ScreenLayerEventStorySelect
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -109,13 +109,13 @@ class ScreenLayerEventStorySelect
         if (x0 == 0) goto B18;
         TailCall(Sekai.ChapterStoryListView.CreateStoryList);
 
-    B15:
+    B20:
         UnresolvedCall();
         CallConstructor<GetSuiteUserAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B18;
+        if (x22 == 0) goto B18;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B17:
@@ -127,7 +127,7 @@ class ScreenLayerEventStorySelect
 
     protected override UniTask<bool> ExecuteEpisodeAPI(StorySelectCell cell)
     {
-        // Async MoveNext: 1780 bytes, 107 blocks, 40 conditional branches.
+        // Async MoveNext: 1724 bytes, 104 blocks, 37 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -136,17 +136,17 @@ class ScreenLayerEventStorySelect
         // Async call: System.Enum.ToString x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1916 bytes total.
+        // Generated implementations: 4, 1856 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -177,17 +177,17 @@ class ScreenLayerEventStorySelect
 
     private UniTask GoToVirtualLiveScene(MasterVirtualLive virtualLiveMaster)
     {
-        // Async MoveNext: 1220 bytes, 75 blocks, 31 conditional branches.
+        // Async MoveNext: 1196 bytes, 73 blocks, 29 conditional branches.
         // Async call: Sekai.ScreenLayerEventStorySelect.SetVirtualLiveReturnMenuData x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.VirtualLive.ArchiveVirtualLiveRunner..ctor x1
         // Async call: Sekai.VirtualLive.ArchiveVirtualLiveRunner.Setup x1
         // Async call: Sekai.VirtualLive.ArchiveVirtualLiveRunner.TransitionToSoloLive x1
-        // Generated implementations: 2, 1232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1208 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -326,10 +326,10 @@ class ScreenLayerEventStorySelect
         // Async call: Sekai.UserDataManager.UpdateEvenEpisodeStatus x1
         // Async call: Sekai.UserDataManager.UpdateReleaseConditions x1
         // Generated implementations: 2, 1096 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -382,8 +382,8 @@ class ScreenLayerEventStorySelect
 
     public void OnClickVirtualLive()
     {
-        // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 24 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -398,15 +398,17 @@ class ScreenLayerEventStorySelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w9 == 0) goto B16;
-        if (x8 == 0) goto B42;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+    B43:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B47;
+        if (x20 == 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
 
-    B6:
+    B46:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B42;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -426,8 +428,8 @@ class ScreenLayerEventStorySelect
     B15:
         return;
 
-    B16:
-        if (x8 == 0) goto B42;
+    B47:
+        if (x20 == 0) goto B42;
         if (w8 == 0) goto B20;
         if (x21 != 0) goto B24;
         goto B21;
@@ -460,7 +462,7 @@ class ScreenLayerEventStorySelect
 
     B29:
         if (x8 == 0) goto B42;
-        if (w8 == 0) goto B38;
+        if (w9 == 0) goto B50;
         TimeUtility.IsWithinCurrentTime(/* … */);
         if (w0 == 0) goto B39;
 
@@ -478,16 +480,16 @@ class ScreenLayerEventStorySelect
         if (x0 == 0) goto B42;
         TailCall(Sekai.ScreenLayerVirtualLiveSelect.SetWaitAnimation);
 
-    B38:
+    B50:
         UnresolvedCall();
         TimeUtility.IsWithinCurrentTime(/* … */);
         if (w0 != 0) goto B32;
 
     B39:
-        if ((w8 & (1UL << 0)) != 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
 
-    B41:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -734,7 +736,6 @@ class ScreenLayerEventStorySelect
         MasterDataManager.GetMasterConfigToBoolean(/* … */);
         if (w0 == 0) goto B11;
         if (x21 == 0) goto B11;
-        // cmp w8, #0
 
     B11:
         UnresolvedCall();
@@ -759,21 +760,15 @@ class ScreenLayerEventStorySelect
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B15;
-        if (w8 == 0) goto B6;
-        if (w8 == 0) goto B14;
-
-    B5:
-        TailCall(Sekai.VirtualLiveUtility.ShowLatestLiveRewardDialog);
-
-    B6:
+        if (x8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         if (w8 == 0) goto B9;
-        if (x20 != 0) goto B13;
+        if (x20 != 0) goto B17;
         goto B10;
 
     B9:
         UnresolvedCall();
-        if (x20 != 0) goto B13;
+        if (x20 != 0) goto B17;
 
     B10:
         if (w9 != 0) goto B12;
@@ -784,15 +779,17 @@ class ScreenLayerEventStorySelect
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B17:
         CP.SystemUtility.DelayCall(/* … */);
+
+    B18:
         if (w8 != 0) goto B5;
-
-    B14:
         UnresolvedCall();
-        goto B5;
 
-    B15:
+    B5:
+        TailCall(Sekai.VirtualLiveUtility.ShowLatestLiveRewardDialog);
+
+    B19:
         UnresolvedCall();
     }
 
@@ -806,7 +803,7 @@ class ScreenLayerEventStorySelect
     protected override void OnInitComponent()
     {
         // Generated implementations: 4, 360 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B127;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -842,8 +839,8 @@ class ScreenLayerEventStorySelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B127:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
@@ -993,7 +990,7 @@ class ScreenLayerEventStorySelect
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        if (w8 != 0) goto B53;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
 
     B53:
@@ -1017,13 +1014,14 @@ class ScreenLayerEventStorySelect
         CallIndirect(x8);
         if (x22 == 0) goto B123;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x8 == 0) goto B123;
-        if ((w8 & (1UL << 0)) != 0) goto B65;
+        if (x22 == 0) goto B123;
+        if ((w8 & (1UL << 0)) != 0) goto B132;
         UnresolvedCall();
 
-    B65:
+    B132:
         UnresolvedCall();
-        if (w8 == 0) goto B71;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B71;
         if (x0 == 0) goto B123;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B123;
@@ -1033,7 +1031,7 @@ class ScreenLayerEventStorySelect
         if (x8 == 0) goto B123;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         ScreenLayerEventStorySelect.SetupVirtualLiveBanner(/* … */);
-        goto B75;
+        goto B133;
 
     B71:
         if (x0 == 0) goto B123;
@@ -1043,11 +1041,11 @@ class ScreenLayerEventStorySelect
         if (x0 == 0) goto B123;
         UnityEngine.GameObject.SetActive(/* … */);
 
-    B75:
+    B133:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<MusicVideoWatchedDataFromMemorial>(/* … */);
-        if (x22 == 0) goto B123;
+        if (x23 == 0) goto B123;
         UserDataManager.SetMusicVideoWatchedDataFromMemorial(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B123;
@@ -1063,12 +1061,12 @@ class ScreenLayerEventStorySelect
     B80:
 
     B81:
-        if ((w9 & (1UL << 0)) != 0) goto B84;
+        if ((w9 & (1UL << 0)) != 0) goto B134;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B85;
         goto B86;
 
-    B84:
+    B134:
         if ((w9 & (1UL << 0)) != 0) goto B86;
 
     B85:
@@ -1085,21 +1083,20 @@ class ScreenLayerEventStorySelect
         // cmp x21, #0
         // cmp w8, #1
         if (ArmCondition.NE) goto B90;
-        // cmp w23, w24
-        // ccmp w8, #0, #4, eq
-        // ccmp w8, #0, #4, eq
-        goto B91;
+        // cmp w28, w24
+        goto B136;
 
     B90:
 
-    B91:
+    B136:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B123;
+        if (x21 == 0) goto B123;
         AllReadRewardInfoView.Setup(/* … */);
         ScreenLayerStorySelectBase.OnInitComponent(/* … */);
         if (x8 == 0) goto B123;
-        if (w8 == 0) goto B122;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B122;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x0 == 0) goto B123;
@@ -1303,7 +1300,7 @@ class ScreenLayerEventStorySelect
 
     private void PushMusicVideoConfirmScreen(int musicId, int vocalId)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         ScreenLayerEventStorySelect.SetVirtualLiveReturnMenuData(/* … */);
         if (w8 == 0) goto B5;
 
@@ -1312,7 +1309,7 @@ class ScreenLayerEventStorySelect
         if (x0 != 0) goto B6;
         goto B14;
 
-    B4:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1363,12 +1360,12 @@ class ScreenLayerEventStorySelect
         // cmp w9, #1
         ChapterStoryListView.Setup(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B5;
-        if (x8 == 0) goto B5;
+        if (ArmCondition.NE) goto B12;
+        if (x8 == 0) goto B12;
         ScreenLayerEventStorySelect.SetupVirtualLiveBanner(/* … */);
 
-    B5:
-        if (w8 != 0) goto B7;
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -1464,10 +1461,10 @@ class ScreenLayerEventStorySelect
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B18:
+    B25:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -1563,7 +1560,7 @@ class ScreenLayerEventStorySelect
     B26:
 
     B27:
-        if ((w9 & (1UL << 0)) != 0) goto B60;
+        if ((w9 & (1UL << 0)) != 0) goto B86;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B61;
         goto B62;
@@ -1635,7 +1632,7 @@ class ScreenLayerEventStorySelect
     B59:
         goto B79;
 
-    B60:
+    B86:
         if ((w9 & (1UL << 0)) != 0) goto B62;
 
     B61:
@@ -1644,12 +1641,12 @@ class ScreenLayerEventStorySelect
     B62:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B65;
+        if ((w9 & (1UL << 0)) != 0) goto B87;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B66;
         goto B67;
 
-    B65:
+    B87:
         if ((w9 & (1UL << 0)) != 0) goto B67;
 
     B66:
@@ -1663,16 +1660,15 @@ class ScreenLayerEventStorySelect
 
     B69:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B71;
+        if ((w8 & (1UL << 0)) != 0) goto B88;
         UnresolvedCall();
 
-    B71:
-        // cmp w26, #0
+    B88:
         UnresolvedCall();
-        // cmp w8, #0
         // cmp x24, x22
         if (ArmCondition.NE) goto B73;
-        if ((w8 & (1UL << 0)) == 0) goto B82;
+        // cmp w25, w8
+        if (ArmCondition.EQ) goto B82;
 
     B73:
         // cmp w21, #0x6b
@@ -1682,7 +1678,7 @@ class ScreenLayerEventStorySelect
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B84;
         if (x8 == 0) goto B84;
-        if (w8 != 0) goto B82;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
         goto B79;
 
     B78:
@@ -1758,28 +1754,28 @@ class ScreenLayerEventStorySelect
         MasterDataManager.GetMasterVirtualLive(/* … */);
         UnresolvedCall();
         ScreenLayerEventStorySelect.LoadBannerTexture(/* … */);
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x8 == 0) goto B35;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if (x20 == 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B20:
+    B39:
         UnresolvedCall();
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B42;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B35;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x21 == 0) goto B35;
+        if (x20 == 0) goto B35;
         UserDataManager.GetReleaseCondition(/* … */);
         // cmp x0, #0
-        if (x0 != 0) goto B26;
-        goto B35;
+        goto B43;
 
-    B25:
+    B42:
+
+    B43:
         if (x0 == 0) goto B35;
-
-    B26:
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
@@ -1791,7 +1787,6 @@ class ScreenLayerEventStorySelect
         if (x0 == 0) goto B35;
         UserDataManager.GetVirtualLiveReward(/* … */);
         if (x0 == 0) goto B34;
-        // cmp w8, #0
         if (x0 == 0) goto B35;
 
     B33:
@@ -1823,10 +1818,10 @@ class ScreenLayerEventStorySelect
         // Async call: Sekai.StorySelectCell.ViewData..ctor x1
         // Async call: Sekai.UserDataManager.GetUserEventEpisodeStatus x1
         // Generated implementations: 2, 2148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

@@ -20,10 +20,10 @@ class TicketItemCell
     B3:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
@@ -68,25 +68,27 @@ class TicketItemCell
         System.String.Format(/* … */);
         if (x22 == 0) goto B19;
         CallIndirect(x9);
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         if (x21 == 0) goto B19;
         CallIndirect(x9);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B12:
+    B22:
         WordingManager.Get(/* … */);
         System.String.Concat(/* … */);
         CallIndirect(x9);
 
-    B13:
-        if (w8 == 0) goto B18;
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         if (x19 == 0) goto B19;
         CallIndirect(x9);
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B17:
+    B25:
         WordingManager.Get(/* … */);
         System.String.Concat(/* … */);
         TailJumpIndirect(x3);

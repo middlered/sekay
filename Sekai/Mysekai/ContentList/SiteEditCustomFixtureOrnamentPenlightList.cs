@@ -5,18 +5,18 @@ class SiteEditCustomFixtureOrnamentPenlightList
 {
     public SiteEditCustomFixtureOrnamentPenlightList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -46,11 +46,16 @@ class SiteEditCustomFixtureOrnamentPenlightList
 
     private IEnumerable<UserResource> GetFilteredCellDataList(List<UserResource> cellDataList)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B9;
-
-    B2:
         if (x8 == 0) goto B10;
         if ((w8 & (1UL << 0)) == 0) goto B11;
 
@@ -65,15 +70,6 @@ class SiteEditCustomFixtureOrnamentPenlightList
 
     B7:
         return Result();
-
-    B8:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 != 0) goto B2;
 
     B9:
         UnresolvedCall();
@@ -150,13 +146,13 @@ class SiteEditCustomFixtureOrnamentPenlightList
 
     public void Initialize(Action<UserResource, int> onSelectCell)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -275,20 +271,20 @@ class SiteEditCustomFixtureOrnamentPenlightList
 
     private void OnSelectPenlight(UserResource userResource, int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     private void RefreshFilterButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #7
         TailCall(Sekai.UIPartsFilterButton.set_Filter);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -323,7 +319,7 @@ class SiteEditCustomFixtureOrnamentPenlightList
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B9;
         goto B8;
 
     B4:
@@ -338,11 +334,11 @@ class SiteEditCustomFixtureOrnamentPenlightList
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
 
-    B6:
+    B9:
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x22 == 0) goto B8;
         TailCall(Sekai.UnitFilterDialog.Setup);
 
     B8:
@@ -363,27 +359,27 @@ class SiteEditCustomFixtureOrnamentPenlightList
 
     B2:
         // cmp w22, #4
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B10;
         if (w22 != 0) goto B8;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w19 == 0) goto B7;
+        if (w19 != 0) goto B5;
 
-    B5:
-        TailCall(System.Linq.Enumerable.Reverse<__Il2CppFullySharedGenericType>);
+    B7:
+        return Result();
 
-    B6:
+    B10:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w19 != 0) goto B5;
+        if (w19 == 0) goto B7;
 
-    B7:
-        return Result();
+    B5:
+        TailCall(System.Linq.Enumerable.Reverse<__Il2CppFullySharedGenericType>);
 
     B8:
         UnresolvedCall();
@@ -420,7 +416,7 @@ class SiteEditCustomFixtureOrnamentPenlightList
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:

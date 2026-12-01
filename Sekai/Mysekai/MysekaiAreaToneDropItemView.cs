@@ -10,13 +10,13 @@ class MysekaiAreaToneDropItemView
 
     public override void Init(MysekaiUniqueID uid)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
+    B26:
         Mysekai.MysekaiAreaDropItemView.Init(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;

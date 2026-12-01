@@ -43,7 +43,7 @@ class MusicAchievementsDialog
 
     public UniTask AddNewAchievements(int musicId, UserMusicAchievement[] newAchievements, UserMusicAchievement[] allAchievements, MusicDifficulty diff = (MusicDifficulty)1)
     {
-        // Async MoveNext: 7904 bytes, 514 blocks, 182 conditional branches.
+        // Async MoveNext: 7760 bytes, 506 blocks, 176 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x4
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x4
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x4
@@ -63,11 +63,11 @@ class MusicAchievementsDialog
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x8
         // Async call: System.TimeSpan.FromSeconds x4
-        // Generated implementations: 8, 8948 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 8804 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -129,13 +129,13 @@ class MusicAchievementsDialog
 
     private bool IsClearAchievements(int id)
     {
-        if (x9 == 0) goto B6;
+        if (x8 == 0) goto B6;
         if (ArmCondition.LT) goto B6;
 
     B3:
         if (x10 == 0) goto B7;
         // cmp w10, w1
-        // ccmp w8, #0, #4, ne
+        // ccmp w9, #0, #4, ne
         if (ArmCondition.NE) goto B3;
         return Result();
 
@@ -148,7 +148,7 @@ class MusicAchievementsDialog
 
     protected override void OnClickOK()
     {
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
         if (x0 == 0) goto B4;
         TailCall(System.Threading.CancellationTokenSource.Cancel);
 
@@ -184,14 +184,14 @@ class MusicAchievementsDialog
         if (x0 == 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
-        if (x10 == 0) goto B12;
-        // cmp w9, #1
+        if (x9 == 0) goto B12;
+        // cmp w10, #1
         if (ArmCondition.LT) goto B12;
 
     B9:
         if (x11 == 0) goto B62;
         // cmp w11, w8
-        // ccmp x9, #0, #4, ne
+        // ccmp x10, #0, #4, ne
         if (ArmCondition.NE) goto B9;
         goto B13;
 
@@ -215,14 +215,14 @@ class MusicAchievementsDialog
         if (x0 == 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
-        if (x10 == 0) goto B24;
-        // cmp w9, #1
+        if (x9 == 0) goto B24;
+        // cmp w10, #1
         if (ArmCondition.LT) goto B24;
 
     B21:
         if (x11 == 0) goto B62;
         // cmp w11, w8
-        // ccmp x9, #0, #4, ne
+        // ccmp x10, #0, #4, ne
         if (ArmCondition.NE) goto B21;
         goto B25;
 
@@ -246,14 +246,14 @@ class MusicAchievementsDialog
         if (x0 == 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
-        if (x10 == 0) goto B36;
-        // cmp w9, #1
+        if (x9 == 0) goto B36;
+        // cmp w10, #1
         if (ArmCondition.LT) goto B36;
 
     B33:
         if (x11 == 0) goto B62;
         // cmp w11, w8
-        // ccmp x9, #0, #4, ne
+        // ccmp x10, #0, #4, ne
         if (ArmCondition.NE) goto B33;
         goto B37;
 
@@ -304,14 +304,14 @@ class MusicAchievementsDialog
         if (x0 == 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
-        if (x10 == 0) goto B58;
-        // cmp w9, #1
+        if (x9 == 0) goto B58;
+        // cmp w10, #1
         if (ArmCondition.LT) goto B58;
 
     B55:
         if (x11 == 0) goto B62;
         // cmp w11, w8
-        // ccmp x9, #0, #4, ne
+        // ccmp x10, #0, #4, ne
         if (ArmCondition.NE) goto B55;
         goto B59;
 
@@ -346,14 +346,14 @@ class MusicAchievementsDialog
         if (x0 == 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
-        if (x10 == 0) goto B11;
-        // cmp w9, #1
+        if (x9 == 0) goto B11;
+        // cmp w10, #1
         if (ArmCondition.LT) goto B11;
 
     B8:
         if (x11 == 0) goto B48;
         // cmp w11, w8
-        // ccmp x9, #0, #4, ne
+        // ccmp x10, #0, #4, ne
         if (ArmCondition.NE) goto B8;
         goto B12;
 
@@ -372,14 +372,14 @@ class MusicAchievementsDialog
         if (x0 == 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
-        if (x10 == 0) goto B22;
-        // cmp w9, #1
+        if (x9 == 0) goto B22;
+        // cmp w10, #1
         if (ArmCondition.LT) goto B22;
 
     B19:
         if (x11 == 0) goto B48;
         // cmp w11, w8
-        // ccmp x9, #0, #4, ne
+        // ccmp x10, #0, #4, ne
         if (ArmCondition.NE) goto B19;
         goto B23;
 
@@ -398,14 +398,14 @@ class MusicAchievementsDialog
         if (x0 == 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
-        if (x10 == 0) goto B33;
-        // cmp w9, #1
+        if (x9 == 0) goto B33;
+        // cmp w10, #1
         if (ArmCondition.LT) goto B33;
 
     B30:
         if (x11 == 0) goto B48;
         // cmp w11, w8
-        // ccmp x9, #0, #4, ne
+        // ccmp x10, #0, #4, ne
         if (ArmCondition.NE) goto B30;
         goto B34;
 
@@ -424,14 +424,14 @@ class MusicAchievementsDialog
         if (x0 == 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
-        if (x10 == 0) goto B44;
-        // cmp w9, #1
+        if (x9 == 0) goto B44;
+        // cmp w10, #1
         if (ArmCondition.LT) goto B44;
 
     B41:
         if (x11 == 0) goto B48;
         // cmp w11, w8
-        // ccmp x9, #0, #4, ne
+        // ccmp x10, #0, #4, ne
         if (ArmCondition.NE) goto B41;
         goto B45;
 
@@ -503,7 +503,7 @@ class MusicAchievementsDialog
 
     private void SetupAppendTab(MasterMusicAllModel musicAllModel)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -606,7 +606,7 @@ class MusicAchievementsDialog
 
     private void SetupMusicDifficultyComboDic(MasterMusicAllModel musicAllModel)
     {
-        // Generated implementations: 2, 144 bytes total.
+        // Generated implementations: 2, 140 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -713,12 +713,12 @@ class MusicAchievementsDialog
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -779,28 +779,28 @@ class MusicAchievementsDialog
 
     B28:
         UnresolvedCall();
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
 
-    B39:
+    B44:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B42;
+        if (ArmCondition.NE) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B20;
         UnresolvedCall();
 
-    B42:
+    B47:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -821,12 +821,12 @@ class MusicAchievementsDialog
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -888,12 +888,12 @@ class MusicAchievementsDialog
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B71:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -917,12 +917,12 @@ class MusicAchievementsDialog
     B16:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B72:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -946,12 +946,12 @@ class MusicAchievementsDialog
     B28:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B37;
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
         goto B34;
 
-    B32:
+    B73:
         if ((w9 & (1UL << 0)) != 0) goto B34;
 
     B33:

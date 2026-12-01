@@ -196,7 +196,7 @@ class AreaCacheData
         UnresolvedCall();
         CallIndirect(x8);
         UnresolvedCall();
-        if (w8 == 0) goto B21;
+        if (w9 == 0) goto B28;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B22;
 
@@ -241,7 +241,7 @@ class AreaCacheData
     B20:
         return Result();
 
-    B21:
+    B28:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B8;

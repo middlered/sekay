@@ -75,7 +75,7 @@ class DeckSelector
 
     public UniTask Initialize(int startIndex)
     {
-        // Async MoveNext: 1456 bytes, 83 blocks, 35 conditional branches.
+        // Async MoveNext: 1400 bytes, 80 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.DeckSelector.CreateCells x1
         // Async call: Sekai.DeckSelector.UpdateMain x1
@@ -83,11 +83,11 @@ class DeckSelector
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
-        // Generated implementations: 4, 1604 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1544 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -97,7 +97,7 @@ class DeckSelector
 
     public void SetButtonEnable(bool enable)
     {
-        // Generated implementations: 1, 108 bytes total.
+        // Generated implementations: 1, 104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -186,12 +186,12 @@ class DeckSelector
     B17:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -220,20 +220,20 @@ class DeckSelector
 
     B31:
         UnresolvedCall();
-        goto B34;
-        goto B34;
-        goto B34;
+        goto B39;
+        goto B39;
+        goto B39;
 
-    B34:
+    B39:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.NE) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B37:
+    B42:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -241,19 +241,19 @@ class DeckSelector
 
     public void UpdateSelector(int selectNumber)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsSelector.UpdateSelector);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnSelectCell(Action<int> value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

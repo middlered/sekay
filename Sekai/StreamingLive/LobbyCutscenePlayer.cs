@@ -55,12 +55,12 @@ class LobbyCutscenePlayer
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -90,22 +90,22 @@ class LobbyCutscenePlayer
 
     B19:
         UnresolvedCall();
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
 
-    B24:
+    B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B17;
         UnresolvedCall();
 
-    B27:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -163,17 +163,17 @@ class LobbyCutscenePlayer
 
     public UniTask PlayAsync(LobbyCutscenePlayer.CutsceneType cutsceneType)
     {
-        // Async MoveNext: 1428 bytes, 92 blocks, 38 conditional branches.
+        // Async MoveNext: 1396 bytes, 90 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.SoundManager.PlaySEOneShot x2
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Playables.PlayableDirector.get_state x1
-        // Generated implementations: 2, 1440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1408 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -398,21 +398,30 @@ class LobbyCutscenePlayer
 
     public void SetupCloneAvatar(AudienceAvatar audienceAvatar)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B3;
+
+    B18:
+        if (x20 != 0) goto B7;
+        goto B15;
+
+    B20:
         UnresolvedCall();
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
+
+    B3:
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+    B21:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
-
-    B6:
         if (x20 == 0) goto B15;
+
+    B7:
         Avatar.AudienceAvatar.GetCloneAvatar(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B15;

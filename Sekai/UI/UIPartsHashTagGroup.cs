@@ -39,10 +39,10 @@ class UIPartsHashTagGroup
 
     public float GetWidth()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B4;
         // cmp x9, x8

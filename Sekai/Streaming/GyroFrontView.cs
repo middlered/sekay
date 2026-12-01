@@ -44,7 +44,7 @@ class GyroFrontView
 
     private void OnClickBackButton()
     {
-        // Generated implementations: 2, 68 bytes total.
+        // Generated implementations: 2, 60 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -107,16 +107,16 @@ class GyroFrontView
         TailCall(Sekai.Core.BaseController.Exit);
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B25:
+    B29:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B28;
+        if (x22 == 0) goto B28;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
 
     B27:
@@ -215,20 +215,21 @@ class GyroFrontView
 
     public void SetActiveScreenShot(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenShotCameraController.set_EnableScreenShot);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override void SetAlpha(float alpha)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B10;
+    B12:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x0 == 0) goto B11;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         if (x0 == 0) goto B11;
@@ -253,10 +254,10 @@ class GyroFrontView
 
     public void SetTargetCamera(Camera camera)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Canvas.set_worldCamera);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -355,13 +356,13 @@ class GyroFrontView
 
     B32:
         if (x0 == 0) goto B39;
-        goto B38;
+        goto B43;
 
     B34:
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B36:
+    B41:
         DG.Tweening.DOTween.Sequence(/* … */);
         UnresolvedCall();
         DG.Tweening.TweenSettingsExtensions.SetDelay<object>(/* … */);
@@ -371,9 +372,9 @@ class GyroFrontView
         DG.Tweening.TweenSettingsExtensions.Append(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B39;
+        if (x21 == 0) goto B39;
 
-    B38:
+    B43:
         TailCall(Unresolved);
 
     B39:
@@ -397,8 +398,8 @@ class GyroFrontView
     B2:
         Core.VirtualLive.BaseFrontView.Setup(/* … */);
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B35;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B4:
         if (w8 == 0) goto B9;
@@ -408,9 +409,9 @@ class GyroFrontView
         if (x0 != 0) goto B10;
         goto B33;
 
-    B7:
+    B35:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
 
     B8:
         UnresolvedCall();
@@ -490,37 +491,37 @@ class GyroFrontView
 
     public void SetupScreenShotCamera(Transform screenShotCamTr, Camera orbitCamera, ScreenShotUxGenerator screenShotUx)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenShotCameraController.SetupStreamingLive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UpdateBufferGauge(float bufferTime)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Streaming.StreamingBufferView.UpdateGauge);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UpdateLoadingView(bool isLoading, bool activeLoadingImage = true)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Streaming.StreamingLoadingView.UpdateLoading);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_EnableTap()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_blocksRaycasts);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

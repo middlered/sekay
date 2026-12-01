@@ -5,26 +5,18 @@ class PerformerModel
 {
     public PerformerModel()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if (w8 == 0) goto B14;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B11:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B15;
 
-    B6:
+    B12:
         System.Enum.GetNames(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B3;
+
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -32,7 +24,26 @@ class PerformerModel
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour..ctor);
 
-    B8:
+    B13:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B14:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B12;
+
+    B15:
+        UnresolvedCall();
+        System.Enum.GetNames(/* … */);
+        if (x0 != 0) goto B7;
+
+    B3:
         UnresolvedCall();
     }
 
@@ -149,25 +160,25 @@ class PerformerModel
 
     public bool IsPlayingVoice()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
 
-    B8:
+    B13:
         return Result();
     }
 
@@ -292,12 +303,12 @@ class PerformerModel
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -435,7 +446,7 @@ class PerformerModel
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B10;
+        if (x23 == 0) goto B10;
         SoundManager.PlayVoiceForVirtualLive(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
@@ -461,10 +472,10 @@ class PerformerModel
 
     public void ResetSpringBone()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.CharacterModel.CalmDownSpringBone);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -473,11 +484,11 @@ class PerformerModel
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B6;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B3:
-        if (w9 != 0) goto B5;
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -494,15 +505,15 @@ class PerformerModel
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B4:
+    B8:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         DG.Tweening.ShortcutExtensions.DOLocalRotate(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         UnresolvedCall();
@@ -511,16 +522,16 @@ class PerformerModel
 
     public void SetCharacterParent(Transform character)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(UnityEngine.Transform.SetParent);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetLayerWeight(MotionController.PLAYABLE_LAYER layer, float weight, float duration = 0, float startTime = 0)
     {
-        // Generated implementations: 1, 56 bytes total.
+        // Generated implementations: 1, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -580,10 +591,10 @@ class PerformerModel
 
     public void SetSpeed(MotionController.PLAYABLE_LAYER layer, float speed)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Model.MotionController.SetSpeed);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -656,10 +667,10 @@ class PerformerModel
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B74;
         UnresolvedCall();
 
-    B21:
+    B74:
         CP.LogUtility.LogError(/* … */);
         goto B71;
 
@@ -709,8 +720,9 @@ class PerformerModel
         UnresolvedCall();
         if (x0 == 0) goto B72;
         Core.VirtualLive.PerformerLookAt.Setup(/* … */);
-        if (w8 == 0) goto B44;
-        if (w8 != 0) goto B45;
+        if (w8 == 0) goto B76;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B45;
         goto B47;
 
     B40:
@@ -726,9 +738,10 @@ class PerformerModel
         if ((w8 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B44:
+    B76:
         UnresolvedCall();
-        if (w8 == 0) goto B47;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B47;
 
     B45:
         if (x22 == 0) goto B72;
@@ -765,20 +778,20 @@ class PerformerModel
     B57:
         if (x20 == 0) goto B72;
         _ = UnityEngine.SkinnedMeshRenderer.bones;
-        if (w8 != 0) goto B60;
+        if (w9 != 0) goto B79;
         UnresolvedCall();
 
-    B60:
-        if (x21 != 0) goto B64;
-        if (w9 != 0) goto B63;
+    B79:
+        if (x1 != 0) goto B83;
+        if (w10 != 0) goto B82;
         UnresolvedCall();
 
-    B63:
+    B82:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B64:
+    B83:
         System.Array.Find<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B67;
         UnityEngine.Object.op_Equality(/* … */);
@@ -889,18 +902,19 @@ class PerformerModel
 
     public void StopVoice()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x20 == 0) goto B8;

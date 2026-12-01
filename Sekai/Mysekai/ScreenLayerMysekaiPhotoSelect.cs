@@ -10,10 +10,10 @@ class ScreenLayerMysekaiPhotoSelect
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,14 +24,14 @@ class ScreenLayerMysekaiPhotoSelect
 
     private UniTask OnBootAsync(ScreenLayer.BootArgBase _)
     {
-        // Async MoveNext: 1028 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 972 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiPhotoSelectPresenter.SetupAsync x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
-        // Generated implementations: 2, 1040 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 984 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -51,10 +51,10 @@ class ScreenLayerMysekaiPhotoSelect
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiPhotoSelectPresenter.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -65,12 +65,12 @@ class ScreenLayerMysekaiPhotoSelect
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
-        if (x20 == 0) goto B6;
+        if (x19 == 0) goto B6;
         Mysekai.MysekaiPhotoSelectPresenter.PlayAnimationAsync(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();

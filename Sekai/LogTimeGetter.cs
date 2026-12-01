@@ -10,11 +10,16 @@ class LogTimeGetter
 
     private string GetApplicationCurrentTime()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if ((w0 & (1UL << 0)) == 0) goto B8;
-
-    B2:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -26,15 +31,6 @@ class LogTimeGetter
     B6:
         System.DateTime.ToString(/* … */);
         return Result();
-
-    B7:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
-        if ((w0 & (1UL << 0)) != 0) goto B2;
 
     B8:
         return Result();

@@ -10,11 +10,11 @@ class DebugModelRoomGateSelectDialog
 
     public void Init(Action<MysekaiGateModel> onClickOK)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         Mysekai.MysekaiGateUtility.GetGateModelInSetting(/* … */);
         if (x0 == 0) goto B7;

@@ -28,10 +28,10 @@ class TournamentMusicScoreDetailSubWindowDialog
         if (x0 == 0) goto B13;
         FillNumber.SetNumber(/* … */);
         _ = UserPreliminaryTournamentLiveResultModel.ScoreUpdatedAt;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         TimeUtility.TimestampToDateTime(/* … */);
         Extensions.DateTimeExtenstions.ToDisplayString(/* … */);
         if (x19 == 0) goto B13;

@@ -28,12 +28,12 @@ class FriendList
     B6:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -42,12 +42,12 @@ class FriendList
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -58,12 +58,12 @@ class FriendList
         UnresolvedCall();
         if (x0 == 0) goto B28;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B42:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -165,13 +165,13 @@ class FriendList
 
     public void Refresh(List<FriendViewData> viewData, bool resetScrollContentPosition)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B19;
@@ -238,12 +238,12 @@ class FriendList
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -252,12 +252,12 @@ class FriendList
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -282,21 +282,21 @@ class FriendList
 
     B21:
         UnresolvedCall();
-        goto B25;
-        goto B25;
-        goto B25;
-        goto B25;
+        goto B31;
+        goto B31;
+        goto B31;
+        goto B31;
 
-    B25:
+    B31:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
 
-    B28:
+    B34:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

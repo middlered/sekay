@@ -39,10 +39,10 @@ class MysekaiConvertFurnitureSlotModel
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B34;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B47;
         UnresolvedCall();
 
-    B5:
+    B47:
         System.Math.Min(/* … */);
         if (x0 == 0) goto B36;
         ApiData.UserMysekaiConvertSlot.ConvertObtainResourcesToDictionary(/* … */);
@@ -52,12 +52,12 @@ class MysekaiConvertFurnitureSlotModel
     B8:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -66,12 +66,12 @@ class MysekaiConvertFurnitureSlotModel
     B14:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -84,12 +84,12 @@ class MysekaiConvertFurnitureSlotModel
         if (ArmCondition.GE) goto B8;
         // cmp w8, w21
         if (ArmCondition.GT) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -98,12 +98,12 @@ class MysekaiConvertFurnitureSlotModel
     B26:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -127,22 +127,22 @@ class MysekaiConvertFurnitureSlotModel
 
     B36:
         UnresolvedCall();
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
+        goto B52;
 
-    B41:
+    B52:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B34;
         UnresolvedCall();
 
-    B44:
+    B55:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -239,20 +239,43 @@ class MysekaiConvertFurnitureSlotModel
 
     private void SetupInEmpty()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         if (w8 == 0) goto B10;
         Mysekai.MysekaiUtility.HasMysekaiColorfulPass(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B19;
 
     B5:
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B7:
+    B16:
+        goto B22;
+
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+        goto B8;
+
+    B10:
+        UnresolvedCall();
+        Mysekai.MysekaiUtility.HasMysekaiColorfulPass(/* … */);
+        if (w0 != 0) goto B5;
+
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+
+    B22:
         UnresolvedCall();
         if (w8 != 0) goto B9;
 
@@ -261,20 +284,6 @@ class MysekaiConvertFurnitureSlotModel
 
     B9:
         return;
-
-    B10:
-        UnresolvedCall();
-        Mysekai.MysekaiUtility.HasMysekaiColorfulPass(/* … */);
-        if (w0 != 0) goto B5;
-
-    B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        UnresolvedCall();
-        if (w8 != 0) goto B9;
-        goto B8;
     }
 
     private void SetupInLocked()
@@ -359,10 +368,10 @@ class MysekaiConvertFurnitureSlotModel
         if (x8 == 0) goto B21;
         Mysekai.MysekaiConvertUtility.CreateMysekaiConvertItemModel(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B9:
+    B31:
         System.Math.Min(/* … */);
         if (x0 == 0) goto B29;
         ApiData.UserMysekaiConvertSlot.GetObtainResources(/* … */);

@@ -10,16 +10,16 @@ class VirtualLiveAvatarMotionLiveSelector
 
     public float CalcCellAngle(int index)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.DialListView.CalcAngle);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected override void CreateCellList()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -71,12 +71,12 @@ class VirtualLiveAvatarMotionLiveSelector
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B61:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -236,7 +236,7 @@ class VirtualLiveAvatarMotionLiveSelector
         UnresolvedCall();
 
     B9:
-        if (x22 != 0) goto B13;
+        if (x22 != 0) goto B17;
         if (w9 != 0) goto B12;
         UnresolvedCall();
 
@@ -245,13 +245,13 @@ class VirtualLiveAvatarMotionLiveSelector
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B17:
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOSetter<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B15:
+    B18:
         DG.Tweening.DOTween.To(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
@@ -302,9 +302,8 @@ class VirtualLiveAvatarMotionLiveSelector
         if (x19 == 0) goto B6;
         // cmp w11, w10
         if (ArmCondition.LO) goto B6;
-        // cmp x11, x8
-        if (ArmCondition.NE) goto B6;
         // cmp x9, x8
+        if (ArmCondition.NE) goto B6;
         TailCall(Unresolved);
 
     B6:
@@ -371,7 +370,7 @@ class VirtualLiveAvatarMotionLiveSelector
         UnresolvedCall();
 
     B9:
-        if (x22 != 0) goto B13;
+        if (x22 != 0) goto B17;
         if (w9 != 0) goto B12;
         UnresolvedCall();
 
@@ -380,13 +379,13 @@ class VirtualLiveAvatarMotionLiveSelector
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B17:
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOSetter<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B15:
+    B18:
         DG.Tweening.DOTween.To(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
@@ -411,19 +410,19 @@ class VirtualLiveAvatarMotionLiveSelector
 
     public float get_ListViewInterval()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public List<ListViewItem> get_ListViewItems()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

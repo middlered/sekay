@@ -34,7 +34,7 @@ class AreaSpineCharaLoader
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         MasterDataManager.GetMasterCostume2d(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B13;
         UnresolvedCall();
         CallConstructor<Character2DModel>(/* … */);
         CharacterUtility.IsEnabledFlipDisplay(/* … */);
@@ -43,14 +43,14 @@ class AreaSpineCharaLoader
         if ((w0 & (1UL << 0)) != 0) goto B11;
         TailCall(System.String.Concat);
 
-    B8:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B10:
+    B15:
         UnityEngine.Debug.LogError(/* … */);
 
     B11:
@@ -99,12 +99,12 @@ class AreaSpineCharaLoader
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B59;
         AssetManager.GetCacheGameObject(/* … */);
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B62;
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
         goto B49;
 
-    B6:
+    B62:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B49;
@@ -125,11 +125,11 @@ class AreaSpineCharaLoader
         if (w0 == 0) goto B43;
 
     B13:
-        if (x8 == 0) goto B55;
-        if ((w8 & (1UL << 0)) == 0) goto B56;
+        if (x8 == 0) goto B51;
+        if ((w8 & (1UL << 0)) == 0) goto B52;
 
     B15:
-        if (w8 == 0) goto B57;
+        if (w8 == 0) goto B53;
 
     B16:
         if ((w8 & (1UL << 0)) != 0) goto B18;
@@ -165,11 +165,11 @@ class AreaSpineCharaLoader
         goto B37;
 
     B29:
-        if (x8 == 0) goto B51;
-        if ((w8 & (1UL << 0)) == 0) goto B52;
+        if (x8 == 0) goto B63;
+        if ((w8 & (1UL << 0)) == 0) goto B64;
 
     B31:
-        if (w8 == 0) goto B53;
+        if (w8 == 0) goto B65;
 
     B32:
         if ((w8 & (1UL << 0)) != 0) goto B34;
@@ -199,6 +199,19 @@ class AreaSpineCharaLoader
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B25;
         goto B26;
+
+    B63:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+
+    B64:
+        UnresolvedCall();
+        if (w8 != 0) goto B32;
+
+    B65:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        goto B34;
 
     B42:
         UnresolvedCall();
@@ -232,26 +245,13 @@ class AreaSpineCharaLoader
 
     B51:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
 
     B52:
         UnresolvedCall();
-        if (w8 != 0) goto B32;
-
-    B53:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B33;
-        goto B34;
-
-    B55:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-
-    B56:
-        UnresolvedCall();
         if (w8 != 0) goto B16;
 
-    B57:
+    B53:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B17;
         goto B18;
@@ -340,10 +340,10 @@ class AreaSpineCharaLoader
 
     public void RemoveCharaCache(int character2dId, int costumeGroupId, AreaObjectCharacter.CharacterDirection direction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         Sandbox.Scenario.AreaSpineCharaLoader.GetCharaResourceId(/* … */);
         if (x0 == 0) goto B4;
         TailCall(System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove);
@@ -440,47 +440,58 @@ class AreaSpineCharaLoader
 
     public GameObject SpawnCharacter(int character2dId, int costumeGroupId, float x, float y, AreaObjectCharacter.CharacterDirection direction, AreaDataController areaDataController)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         SpineUtility.IsV2SpineModel(/* … */);
         Sandbox.Scenario.AreaSpineCharaLoader.LoadBaseModel(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B11;
         Sandbox.Scenario.AreaSpineCharaLoader.LoadCacheData(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B11;
         Sandbox.Scenario.AreaSpineCharaLoader.InstantiateCharaPrefab(/* … */);
         if (x0 == 0) goto B24;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         Sandbox.Scenario.AreaSpineCharaLoader.GetCharaResourceId(/* … */);
-        if (x27 == 0) goto B24;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // cmp w25, #0
-        Sandbox.Scenario.AreaSpineCharaLoader.SetupCharacter(/* … */);
         if (x26 == 0) goto B24;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        // cmp w24, #0
+        Sandbox.Scenario.AreaSpineCharaLoader.SetupCharacter(/* … */);
+        if (x25 == 0) goto B24;
         AreaObjectCharacter.SetCellPosition(/* … */);
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B21;
-        TailJumpIndirect(x10);
+        // cmp w20, #2
+        if (ArmCondition.GT) goto B32;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B17;
+        // cmp w20, #2
+        if (ArmCondition.NE) goto B21;
         if (x0 == 0) goto B24;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B24;
-        goto B16;
+        goto B36;
 
-    B12:
-        goto B23;
+    B11:
+        goto B38;
+
+    B32:
+        // cmp w20, #3
+        if (ArmCondition.EQ) goto B17;
+        // cmp w20, #4
+        if (ArmCondition.NE) goto B21;
         if (x0 == 0) goto B24;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B24;
-
-    B16:
         goto B20;
+
+    B17:
         if (x0 == 0) goto B24;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B24;
+
+    B36:
 
     B20:
         UnityEngine.Transform.set_localEulerAngles(/* … */);
@@ -489,7 +500,7 @@ class AreaSpineCharaLoader
         if (x19 == 0) goto B24;
         AreaDataController.AttachDynamicObjectEvent(/* … */);
 
-    B23:
+    B38:
         return Result();
 
     B24:

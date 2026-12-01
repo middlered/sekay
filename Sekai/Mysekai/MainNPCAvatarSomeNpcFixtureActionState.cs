@@ -36,10 +36,10 @@ class MainNPCAvatarSomeNpcFixtureActionState
 
     private void DisposeCancellationToken()
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B5;
         System.Threading.CancellationTokenSource.Dispose(/* … */);
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 
@@ -50,18 +50,18 @@ class MainNPCAvatarSomeNpcFixtureActionState
 
     protected override void OnEnter()
     {
-        // Async MoveNext: 1604 bytes, 86 blocks, 35 conditional branches.
+        // Async MoveNext: 1568 bytes, 84 blocks, 33 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>.get_Value x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1616 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1580 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -76,7 +76,7 @@ class MainNPCAvatarSomeNpcFixtureActionState
 
     private UniTask ShowMainNPCTimelineAsync()
     {
-        // Async MoveNext: 2972 bytes, 221 blocks, 84 conditional branches.
+        // Async MoveNext: 2944 bytes, 219 blocks, 82 conditional branches.
         // Async call: CP.LogUtility.LogError x3
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.MasterDataManager.GetMasterFixture x1
@@ -94,11 +94,11 @@ class MainNPCAvatarSomeNpcFixtureActionState
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.String.Concat x2
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 3, 3012 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2980 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -108,17 +108,17 @@ class MainNPCAvatarSomeNpcFixtureActionState
 
     private UniTask ShowTimelineAsync()
     {
-        // Async MoveNext: 1524 bytes, 87 blocks, 38 conditional branches.
+        // Async MoveNext: 1484 bytes, 84 blocks, 35 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
-        // Generated implementations: 3, 1688 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1648 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

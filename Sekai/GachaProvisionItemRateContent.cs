@@ -10,18 +10,16 @@ class GachaProvisionItemRateContent
 
     public override UniTask Setup(MasterGacha master)
     {
-        // Async MoveNext: 1376 bytes, 80 blocks, 34 conditional branches.
-        // Async call: Sekai.GachaRateContent.CreateCells x1
-        // Async call: Sekai.GachaRateContent.CreateWordCell x1
-        // Async call: Sekai.MasterGachaModel..ctor x1
+        // Async MoveNext: 1252 bytes, 76 blocks, 31 conditional branches.
+        // Async call: Sekai.GachaRateContent.Setup x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.String.Format x1
         // Async call: UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate x1
-        // Generated implementations: 2, 1388 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1264 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

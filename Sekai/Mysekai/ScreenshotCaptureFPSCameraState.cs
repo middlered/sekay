@@ -5,11 +5,14 @@ class ScreenshotCaptureFPSCameraState
 {
     public ScreenshotCaptureFPSCameraState(FieldCamera camera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        CallConstructor<Mysekai.FieldCameraStateBase>(/* … */);
+    B8:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        _ = ClientConfig.Mysekai.FieldCameraConfigAddDistanceRatio;
+        _ = ClientConfig.Mysekai.FieldCameraConfigMoveLookAtRatio;
         if (x20 == 0) goto B7;
         UnresolvedCall();
         CallConstructor<Mysekai.FieldCameraModel>(/* … */);
@@ -48,16 +51,16 @@ class ScreenshotCaptureFPSCameraState
     public override void OnDrag(Vector2 pos, Vector2 delta)
     {
         if (x8 == 0) goto B5;
-        if (w8 == 0) goto B3;
-        return;
-
-    B3:
-        if (x8 == 0) goto B5;
-        // fcmp s1, s2
-        // fcmp s1, #0.0
+        if ((w9 & (1UL << 0)) != 0) goto B2;
+        if (x9 == 0) goto B5;
         // fcmp s0, s2
-        // fcmp s0, s4
-        TailCall(Sekai.Mysekai.FieldCameraStateBase.SetRotate);
+        // fcmp s0, #0.0
+        // fcmp s1, s2
+        // fcmp s1, s4
+        if (x8 == 0) goto B5;
+
+    B2:
+        return;
 
     B5:
         UnresolvedCall();
@@ -127,7 +130,16 @@ class ScreenshotCaptureFPSCameraState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B32;
         Mysekai.Site.SiteObjectManager.ShowAll(/* … */);
-        TailCall(Sekai.Mysekai.FieldCameraStateBase.ResetHouseDither);
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B32;
+        Mysekai.FixtureManager.GetHouseView(/* … */);
+        if (x0 == 0) goto B32;
+        Mysekai.HouseView.ResetHouseDither(/* … */);
+        return;
 
     B28:
         UnresolvedCall();
@@ -154,14 +166,14 @@ class ScreenshotCaptureFPSCameraState
     public override void OnPinch(float distance)
     {
         // fcmp s0, #0.0
-        if (ArmCondition.LE) goto B3;
-        if (x0 == 0) goto B4;
+        if (ArmCondition.LE) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.Mysekai.FieldCamera.ChangeState);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -176,12 +188,18 @@ class ScreenshotCaptureFPSCameraState
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B10;
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (x0 == 0) goto B10;
-        Mysekai.FieldCamera.UpdateRotation(/* … */);
+        if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B10;
-        _ = Mysekai.FieldCamera.Forward;
+        UnityEngine.Transform.set_rotation(/* … */);
+        if (x0 == 0) goto B10;
+        _ = UnityEngine.Component.transform;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B10;
+        _ = UnityEngine.Transform.forward;
         UnityEngine.Quaternion.LookRotation(/* … */);
         if (x20 == 0) goto B10;
         TailCall(UnityEngine.Transform.set_rotation);

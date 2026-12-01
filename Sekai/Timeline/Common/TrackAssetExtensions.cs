@@ -44,22 +44,24 @@ class TrackAssetExtensions
         if (x21 == 0) goto B69;
         CallIndirect(x9);
         if (x0 == 0) goto B69;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B93;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B95;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B93:
         UnresolvedCall();
-        goto B19;
+        CallIndirect(x9);
+        if (x0 != 0) goto B20;
+        goto B67;
 
-    B18:
-
-    B19:
-        CallIndirect(x8);
+    B95:
+        CallIndirect(x9);
         if (x0 == 0) goto B67;
+
+    B20:
         goto B22;
 
     B21:
@@ -136,38 +138,38 @@ class TrackAssetExtensions
 
     B52:
 
-    B53:
-        if (x20 == 0) goto B61;
-        if (x9 == 0) goto B58;
+    B96:
+        if (x19 == 0) goto B100;
+        if (x9 == 0) goto B97;
 
     B56:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B59;
+        if (ArmCondition.EQ) goto B98;
         if (ArmCondition.NE) goto B56;
 
-    B58:
+    B97:
         UnresolvedCall();
-        goto B60;
+        goto B99;
 
-    B59:
+    B98:
 
-    B60:
+    B99:
         CallIndirect(x8);
 
-    B61:
-        if (x0 != 0) goto B70;
-        // cmp w21, #0xa
+    B100:
+        if (x8 != 0) goto B104;
+        // cmp w20, #0xa
         if (ArmCondition.EQ) goto B64;
-        if (w21 != 0) goto B65;
+        if (w20 != 0) goto B103;
 
     B64:
 
-    B65:
+    B103:
         return Result();
 
     B66:
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B53;
+        goto B96;
 
     B67:
         UnresolvedCall();
@@ -180,7 +182,7 @@ class TrackAssetExtensions
     B69:
         UnresolvedCall();
 
-    B70:
+    B104:
         UnresolvedCall();
 
     B71:
@@ -209,7 +211,7 @@ class TrackAssetExtensions
         if (ArmCondition.NE) goto B91;
         UnresolvedCall();
         UnresolvedCall();
-        goto B53;
+        goto B96;
 
     B91:
         UnresolvedCall();

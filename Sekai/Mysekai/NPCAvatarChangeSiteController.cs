@@ -5,13 +5,13 @@ class NPCAvatarChangeSiteController
 {
     static NPCAvatarChangeSiteController()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -82,26 +82,25 @@ class NPCAvatarChangeSiteController
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B35;
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B34:
+        if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
-        if (x1 == 0) goto B20;
-        if (x8 == 0) goto B19;
-        if (x8 == 0) goto B19;
-        // cmp w8, w20
+        if (x21 == 0) goto B20;
+        _ = Mysekai.NPCAvatarPresenter.CurrentSiteType;
+        // cmp w0, w20
         if (ArmCondition.EQ) goto B5;
-        UnresolvedCall();
+        CallConstructor<Mysekai.NPCAvatarChangeSiteData>(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
         goto B5;
@@ -109,12 +108,8 @@ class NPCAvatarChangeSiteController
     B17:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B18:
+    B38:
         return Result();
-
-    B19:
-        UnresolvedCall();
-        goto B22;
 
     B20:
         UnresolvedCall();
@@ -127,22 +122,22 @@ class NPCAvatarChangeSiteController
 
     B23:
         UnresolvedCall();
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
+        goto B39;
+        goto B39;
+        goto B39;
+        goto B39;
+        goto B39;
 
-    B28:
+    B39:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B18;
+        if (x20 == 0) goto B38;
         UnresolvedCall();
 
-    B31:
+    B42:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -199,17 +194,18 @@ class NPCAvatarChangeSiteController
 
     private static UniTask ChangeSiteAsync(List<NPCAvatarChangeSiteData> moveCharacterDataList, CancellationToken ct)
     {
-        // Async MoveNext: 2284 bytes, 127 blocks, 50 conditional branches.
+        // Async MoveNext: 2088 bytes, 123 blocks, 47 conditional branches.
+        // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.MonitorCharacterObjectiveAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.MoveNPC x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x2
-        // Generated implementations: 2, 2296 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2100 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -237,8 +233,8 @@ class NPCAvatarChangeSiteController
 
     private static MysekaiTalkData[] GetMasterTalksByFixtures(ICollection<FixtureController> putFixtures, bool onlyUnRead = false)
     {
-        // Generated implementations: 3, 528 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 544 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -251,9 +247,9 @@ class NPCAvatarChangeSiteController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.NPCAvatarChangeSiteController.<>c__DisplayClass14_0>(/* … */);
         if (x20 == 0) goto B11;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -286,13 +282,8 @@ class NPCAvatarChangeSiteController
     private static bool HasCharactersMovedAsExpected(NPCAvatarChangeSiteData notArrivedCharacterData)
     {
         if (x1 == 0) goto B6;
-        if (x8 == 0) goto B6;
-        if (x8 == 0) goto B6;
-        if (x8 == 0) goto B5;
-        // cmp w8, #5
-        return Result();
-
-    B5:
+        _ = Mysekai.NPCAvatarPresenter.CurrentObjectiveType;
+        // cmp w0, #5
         return Result();
 
     B6:
@@ -382,23 +373,26 @@ class NPCAvatarChangeSiteController
         if (x0 == 0) goto B39;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B39;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B41;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B43;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B41:
         UnresolvedCall();
-        goto B10;
+        CallIndirect(x9);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B11;
+        goto B39;
 
-    B9:
-
-    B10:
-        CallIndirect(x8);
+    B43:
+        CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B39;
+
+    B11:
         if (x8 == 0) goto B39;
         System.Int64.ToString(/* … */);
         System.String.op_Inequality(/* … */);
@@ -429,10 +423,10 @@ class NPCAvatarChangeSiteController
         UnresolvedCall();
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B45;
         UnresolvedCall();
 
-    B25:
+    B45:
         CP.LogUtility.LogError(/* … */);
 
     B26:
@@ -449,7 +443,7 @@ class NPCAvatarChangeSiteController
 
     B30:
         Mysekai.NPCAvatarChangeSiteController.AllCharacterMoveOutChangeSiteDataList(/* … */);
-        goto B34;
+        goto B46;
 
     B31:
         if (w8 != 0) goto B33;
@@ -458,7 +452,7 @@ class NPCAvatarChangeSiteController
     B33:
         Mysekai.NPCAvatarChangeSiteController.LotteryChangeSiteDataList(/* … */);
 
-    B34:
+    B46:
         UnresolvedCall();
         return;
 
@@ -505,26 +499,25 @@ class NPCAvatarChangeSiteController
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B36;
 
-    B10:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+    B35:
+        if ((w9 & (1UL << 0)) != 0) goto B36;
 
     B11:
         UnresolvedCall();
 
-    B12:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
-        if (x1 == 0) goto B21;
-        if (x8 == 0) goto B20;
-        if (x8 == 0) goto B20;
-        // cmp w8, w20
+        if (x21 == 0) goto B21;
+        _ = Mysekai.NPCAvatarPresenter.CurrentSiteType;
+        // cmp w0, w20
         if (ArmCondition.EQ) goto B6;
-        UnresolvedCall();
+        CallConstructor<Mysekai.NPCAvatarChangeSiteData>(/* … */);
         if (x19 == 0) goto B22;
         UnresolvedCall();
         goto B6;
@@ -532,12 +525,8 @@ class NPCAvatarChangeSiteController
     B18:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B19:
+    B39:
         return Result();
-
-    B20:
-        UnresolvedCall();
-        goto B23;
 
     B21:
         UnresolvedCall();
@@ -550,22 +539,22 @@ class NPCAvatarChangeSiteController
 
     B24:
         UnresolvedCall();
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
 
-    B29:
+    B40:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B19;
+        if (x20 == 0) goto B39;
         UnresolvedCall();
 
-    B32:
+    B43:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -573,8 +562,8 @@ class NPCAvatarChangeSiteController
 
     private static List<NPCAvatarPresenter> LotteryCharacters(MysekaiSiteType siteType)
     {
-        // Generated implementations: 10, 492 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 10, 472 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -618,9 +607,9 @@ class NPCAvatarChangeSiteController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B74:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.NPCAvatarChangeSiteController.<>c__DisplayClass13_0>(/* … */);
         if (x19 == 0) goto B73;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -631,21 +620,21 @@ class NPCAvatarChangeSiteController
         if (x0 == 0) goto B73;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B73;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B76;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B77;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B76:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B14;
         goto B73;
 
-    B13:
-        CallIndirect(x8);
+    B77:
+        CallIndirect(x9);
         if (x0 == 0) goto B73;
 
     B14:
@@ -653,7 +642,7 @@ class NPCAvatarChangeSiteController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B73;
         MasterDataManager.GetMasterMysekaiSiteLevel(/* … */);
-        if (x0 == 0) goto B46;
+        if (x0 == 0) goto B86;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B73;
         if (x8 == 0) goto B73;
@@ -682,10 +671,14 @@ class NPCAvatarChangeSiteController
         if (x0 == 0) goto B73;
         if (x8 == 0) goto B28;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (w8 == 0) goto B47;
-        if (x24 != 0) goto B51;
-        goto B48;
+        CallConstructor<Mysekai.NPCAvatarChangeSiteController.<>c__DisplayClass13_1>(/* … */);
+        if (w8 == 0) goto B87;
+        if (x1 == 0) goto B48;
+
+    B80:
+        System.Linq.Enumerable.Max<__Il2CppFullySharedGenericType>(/* … */);
+        if (x21 != 0) goto B52;
+        goto B73;
 
     B28:
         if (w8 != 0) goto B30;
@@ -716,15 +709,15 @@ class NPCAvatarChangeSiteController
     B37:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x22 == 0) goto B46;
+        if (x22 == 0) goto B86;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.NPCAvatarChangeSiteController.<>c__DisplayClass13_2>(/* … */);
         _ = Mysekai.MysekaiTalkData.MasterMysekaiCharacterTalk;
         if (x0 == 0) goto B73;
-        if (w8 != 0) goto B41;
+        if (w9 != 0) goto B84;
         UnresolvedCall();
 
-    B41:
+    B84:
         Mysekai.MysekaiUtility.GetCharacterUnitIdsFromCharacterGroupId(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B73;
@@ -734,31 +727,31 @@ class NPCAvatarChangeSiteController
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B64;
-        if (x22 != 0) goto B69;
-        goto B65;
+        if (w8 == 0) goto B94;
+        if (x1 != 0) goto B98;
+        goto B95;
 
-    B46:
+    B86:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        goto B72;
+        goto B102;
 
-    B47:
+    B87:
         UnresolvedCall();
-        if (x24 != 0) goto B51;
+        if (x1 != 0) goto B80;
 
     B48:
-        if (w9 != 0) goto B50;
+        if (w9 != 0) goto B88;
         UnresolvedCall();
 
-    B50:
+    B88:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B51:
         System.Linq.Enumerable.Max<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B73;
+
+    B52:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
@@ -779,49 +772,57 @@ class NPCAvatarChangeSiteController
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B60;
-        if (x22 != 0) goto B69;
-        goto B61;
+        if (w8 == 0) goto B90;
+        if (x21 != 0) goto B69;
+        goto B91;
 
-    B60:
+    B90:
         UnresolvedCall();
-        if (x22 != 0) goto B69;
+        if (x21 != 0) goto B69;
 
-    B61:
-        if (w9 != 0) goto B63;
-        UnresolvedCall();
-
-    B63:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B68;
-
-    B64:
-        UnresolvedCall();
-        if (x22 != 0) goto B69;
-
-    B65:
-        if (w9 != 0) goto B67;
+    B91:
+        if (w9 != 0) goto B92;
         UnresolvedCall();
 
-    B67:
+    B92:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-
-    B68:
         UnresolvedCall();
 
     B69:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B71;
+        if (w8 != 0) goto B93;
         UnresolvedCall();
 
-    B71:
+    B93:
+        goto B101;
+
+    B94:
+        UnresolvedCall();
+        if (x1 != 0) goto B98;
+
+    B95:
+        if (w9 != 0) goto B97;
+        UnresolvedCall();
+
+    B97:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B98:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B100;
+        UnresolvedCall();
+
+    B100:
+
+    B101:
         System.Math.Min(/* … */);
         System.Linq.Enumerable.Take<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
 
-    B72:
+    B102:
         return Result();
 
     B73:
@@ -861,14 +862,15 @@ class NPCAvatarChangeSiteController
 
     private static UniTask MonitorCharacterObjectiveAsync(NPCAvatarChangeSiteData moveCharacterData, CancellationToken token)
     {
-        // Async MoveNext: 1172 bytes, 79 blocks, 37 conditional branches.
+        // Async MoveNext: 1120 bytes, 72 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
+        // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.HasCharactersMovedAsExpected x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 2, 1184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1132 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -883,16 +885,12 @@ class NPCAvatarChangeSiteController
         if (ArmCondition.NE) goto B18;
         if (x1 == 0) goto B11;
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w8 == 0) goto B18;
-        if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
-        Mysekai.NPCAvatarAIModel.SetSiteChangeObjective(/* … */);
-        if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
-        Mysekai.NPCAvatarAIModel.SetImmediatelyExecuteNextObjective(/* … */);
-        if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
-        Mysekai.NPCAvatarAIModel.SetCanInterruptTalkData(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
+        Mysekai.NPCAvatarPresenter.SetSiteChangeObjective(/* … */);
+        Mysekai.NPCAvatarPresenter.SetChangeSiteData(/* … */);
+        Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective(/* … */);
+        Mysekai.NPCAvatarPresenter.SetCanInterruptTalkData(/* … */);
 
     B18:
         return;
@@ -911,33 +909,33 @@ class NPCAvatarChangeSiteController
     B2:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         TailCall(Unresolved);
     }
 
     public static UniTask StartChangeSiteLoop(CancellationToken ct)
     {
-        // Async MoveNext: 2684 bytes, 155 blocks, 72 conditional branches.
+        // Async MoveNext: 2284 bytes, 139 blocks, 61 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ClientConfig.Mysekai.get_CharacterChangeSiteIntervalSecond x1
         // Async call: Sekai.ClientConfig.Mysekai.get_CharacterChangeSiteRate x1
+        // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.AllCharacterArrived x1
         // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.Cancel x1
+        // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.ChangeSiteAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.Reset x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach x1
-        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Linq.Enumerable.All<__Il2CppFullySharedGenericType> x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Random.Range x1
-        // Generated implementations: 3, 2700 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2300 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -23,16 +23,16 @@ class InputNameDialog
         if (x8 == 0) goto B11;
         if (x20 == 0) goto B11;
         // cmp w8, #0
-        if (ArmCondition.GT) goto B7;
+        if (ArmCondition.GT) goto B12;
         if (x0 == 0) goto B11;
         CallIndirect(x9);
 
-    B7:
+    B12:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
         UnityEngine.Debug.Log(/* … */);
         UnresolvedCall();
         CallConstructor<UserNameAPIRequest>(/* … */);
@@ -41,7 +41,7 @@ class InputNameDialog
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B11;
+        if (x22 == 0) goto B11;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -51,12 +51,12 @@ class InputNameDialog
 
     protected override void OnClickOK()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B14:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
 
     B3:
         return;
@@ -84,12 +84,12 @@ class InputNameDialog
 
     private void OnFinishUserNameAPI(APICore<UserNameAPIRequest, UserNameAPIResponse> apiCore)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
+    B12:
+        if (x19 == 0) goto B9;
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B7;
         Common1ButtonDialog.OnClickOK(/* … */);

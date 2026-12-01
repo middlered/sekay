@@ -73,7 +73,7 @@ class SDGameCharacterIconConfiguration
 
     private string GetGameCharacterVirtualSingerIconName(UnitType unitType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -83,23 +83,44 @@ class SDGameCharacterIconConfiguration
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #5
-        if (ArmCondition.HI) goto B5;
-        TailJumpIndirect(x10);
+    B12:
+        // cmp w20, #3
+        if (ArmCondition.GT) goto B17;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B21;
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B6;
+        // cmp w20, #3
+        if (ArmCondition.NE) goto B5;
+        UnresolvedCall();
+        goto B11;
+
+    B17:
+        // cmp w20, #4
+        if (ArmCondition.EQ) goto B4;
+        // cmp w20, #5
+        if (ArmCondition.EQ) goto B10;
+        // cmp w20, #6
+        if (ArmCondition.NE) goto B5;
+        UnresolvedCall();
+        goto B11;
+
+    B21:
+        UnresolvedCall();
+        goto B11;
+
+    B4:
         UnresolvedCall();
         goto B11;
 
     B5:
         return Result();
+
+    B6:
         UnresolvedCall();
         goto B11;
-        UnresolvedCall();
-        goto B11;
-        UnresolvedCall();
-        goto B11;
-        UnresolvedCall();
-        goto B11;
+
+    B10:
         UnresolvedCall();
 
     B11:
@@ -132,10 +153,10 @@ class SDGameCharacterIconConfiguration
 
     private string GetSubGameCharacterIconName(MasterSubGameCharacter subGameCharacter)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         SDGameCharacterIconConfiguration.GetIconNamePrefix(/* … */);
         if (x19 == 0) goto B4;
         System.Int32.ToString(/* … */);

@@ -20,17 +20,17 @@ class InviteCodeInputDialog
         if (x8 == 0) goto B9;
         if (x21 == 0) goto B9;
         // cmp w8, #0
-        if (ArmCondition.GT) goto B7;
+        if (ArmCondition.GT) goto B10;
         if (x0 == 0) goto B9;
         CallIndirect(x9);
 
-    B7:
+    B10:
         UnresolvedCall();
         CallConstructor<GetUserFriendInvitationCampaignVerifyApi>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B9;
+        if (x22 == 0) goto B9;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -92,7 +92,7 @@ class InviteCodeInputDialog
         if (x8 == 0) goto B14;
         if (x9 == 0) goto B14;
         // cmp w9, w8
-        if (ArmCondition.GE) goto B11;
+        if (ArmCondition.GE) goto B15;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -106,8 +106,8 @@ class InviteCodeInputDialog
         if (x19 == 0) goto B14;
         TailCall(Sekai.ScreenManager.ShowSubWindowDialog<object>);
 
-    B11:
-        if (w8 == 0) goto B13;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         return;
 
     B13:
@@ -209,7 +209,7 @@ class InviteCodeInputDialog
 
     public void Setup(int id, Action<APICore<UserFriendInvitationCampaignRequest, UserFriendInvitationCampaignRegisterResponse>> callBack, string initText)
     {
-        // Generated implementations: 1, 220 bytes total.
+        // Generated implementations: 1, 216 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

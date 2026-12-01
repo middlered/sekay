@@ -5,22 +5,22 @@ class CharacterMissionDetailDialog
 {
     public CharacterMissionDetailDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     protected override void OnClickOK()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 
     public void SetTransition()
     {
-        // Generated implementations: 8, 1944 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 1936 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -41,14 +41,19 @@ class CharacterMissionDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B45:
         UnresolvedCall();
         if (x8 == 0) goto B44;
         if (x8 == 0) goto B44;
         CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        // cmp w8, #0x16
-        if (ArmCondition.HI) goto B43;
-        TailJumpIndirect(x10);
+        // cmp w8, #0xb
+        if (ArmCondition.GT) goto B51;
+        // cmp w8, #2
+        if (ArmCondition.LO) goto B37;
+        // cmp w9, #2
+        if (ArmCondition.LO) goto B62;
+        // cmp w8, #2
+        if (ArmCondition.HS) goto B43;
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -56,62 +61,41 @@ class CharacterMissionDetailDialog
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B44;
         CallIndirect(x9);
-        if (w8 == 0) goto B33;
-        if (x21 != 0) goto B42;
-        goto B34;
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        WordingManager.Get(/* … */);
-        if (x21 == 0) goto B44;
-        CallIndirect(x9);
         UnresolvedCall();
         goto B41;
-        if (w8 != 0) goto B18;
+
+    B51:
+        // cmp w8, #0x16
+        if (ArmCondition.HI) goto B70;
+        // tst w9, #0x700000
+        if (ArmCondition.NE) goto B16;
+        // tst w9, #0xc000
+        if (ArmCondition.NE) goto B24;
+        // tst w9, #0x30000
+        if (ArmCondition.EQ) goto B70;
+        if (w8 != 0) goto B55;
         UnresolvedCall();
 
-    B18:
+    B55:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B44;
-        CallIndirect(x9);
-        UnresolvedCall();
-        goto B41;
-        if (w8 != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
-        WordingManager.Get(/* … */);
-        if (x21 == 0) goto B44;
-        CallIndirect(x9);
-        UnresolvedCall();
-        goto B41;
-        FacilityUtility.CheckReleased(/* … */);
-        if (w0 == 0) goto B43;
-        if (w8 != 0) goto B27;
-        UnresolvedCall();
-
-    B27:
-        WordingManager.Get(/* … */);
-        if (x21 == 0) goto B44;
-        CallIndirect(x9);
-        UnresolvedCall();
-        goto B41;
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        WordingManager.Get(/* … */);
-        if (x21 == 0) goto B44;
+        if (x20 == 0) goto B44;
         CallIndirect(x9);
         UnresolvedCall();
         goto B41;
 
-    B33:
+    B16:
+        if (w8 != 0) goto B56;
         UnresolvedCall();
-        if (x21 != 0) goto B42;
 
-    B34:
+    B56:
+        WordingManager.Get(/* … */);
+        if (x20 == 0) goto B44;
+        CallIndirect(x9);
+        if (w8 != 0) goto B59;
+        UnresolvedCall();
+
+    B59:
+        if (x20 != 0) goto B42;
         if (w9 != 0) goto B36;
         UnresolvedCall();
 
@@ -120,12 +104,51 @@ class CharacterMissionDetailDialog
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         goto B42;
-        if (w8 != 0) goto B39;
+
+    B37:
+        if (w8 != 0) goto B60;
         UnresolvedCall();
 
-    B39:
+    B60:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B44;
+        if (x20 == 0) goto B44;
+        CallIndirect(x9);
+        UnresolvedCall();
+        goto B41;
+
+    B62:
+        if (w8 != 0) goto B64;
+        UnresolvedCall();
+
+    B64:
+        WordingManager.Get(/* … */);
+        if (x20 == 0) goto B44;
+        CallIndirect(x9);
+        UnresolvedCall();
+        goto B41;
+
+    B24:
+        FacilityUtility.CheckReleased(/* … */);
+        if (w0 == 0) goto B43;
+        if (w8 != 0) goto B68;
+        UnresolvedCall();
+
+    B68:
+        WordingManager.Get(/* … */);
+        if (x20 == 0) goto B44;
+        CallIndirect(x9);
+        UnresolvedCall();
+        goto B41;
+
+    B70:
+        // cmp w8, #0xc
+        if (ArmCondition.NE) goto B43;
+        if (w8 != 0) goto B73;
+        UnresolvedCall();
+
+    B73:
+        WordingManager.Get(/* … */);
+        if (x20 == 0) goto B44;
         CallIndirect(x9);
         UnresolvedCall();
 
@@ -267,18 +290,19 @@ class CharacterMissionDetailDialog
         System.String.Concat(/* … */);
         if (x23 == 0) goto B29;
         CallIndirect(x9);
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B32;
         PaletteUtility.GetColor(/* … */);
         if (x22 == 0) goto B29;
-        goto B14;
+        goto B33;
 
-    B12:
+    B32:
         // cmp w22, w9
-        // ccmp w8, #0, #4, eq
+        // tst w8, w9
         PaletteUtility.GetColor(/* … */);
         if (x0 == 0) goto B29;
 
-    B14:
+    B33:
         CallIndirect(x9);
         CharacterArchiveMissionUtility.ReplaceMissionSentence(/* … */);
         if (x22 == 0) goto B29;

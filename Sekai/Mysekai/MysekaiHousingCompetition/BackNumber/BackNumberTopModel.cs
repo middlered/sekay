@@ -66,7 +66,7 @@ class BackNumberTopModel
 
     private IEnumerable<BackNumberTopCellData> CreateCellDataList(IReadOnlyList<MysekaiHousingCompetitionBackNumberTopResponse> topResponses)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -75,7 +75,7 @@ class BackNumberTopModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B62:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B38;
@@ -142,7 +142,7 @@ class BackNumberTopModel
 
     B30:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -164,7 +164,7 @@ class BackNumberTopModel
         UnresolvedCall();
         goto B40;
 
-    B37:
+    B63:
         goto B48;
 
     B38:
@@ -227,7 +227,7 @@ class BackNumberTopModel
 
     private Dictionary<int, BackNumberTopPageData> CreatePageDataDictionary(IReadOnlyList<MysekaiHousingCompetitionBackNumberTopResponse> topResponses)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B146;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -260,7 +260,7 @@ class BackNumberTopModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B146:
         Mysekai.MysekaiHousingCompetition.BackNumber.BackNumberTopModel.CreateCellDataList(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -299,7 +299,7 @@ class BackNumberTopModel
     B17:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B45;
-        if (x20 == 0) goto B88;
+        if (x20 == 0) goto B90;
         if (x9 == 0) goto B23;
 
     B21:
@@ -355,7 +355,7 @@ class BackNumberTopModel
         UnresolvedCall();
 
     B42:
-        if (x0 == 0) goto B90;
+        if (x0 == 0) goto B88;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B93;
         UnresolvedCall();
@@ -397,12 +397,12 @@ class BackNumberTopModel
     B58:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B83;
-        if ((w9 & (1UL << 0)) != 0) goto B62;
+        if ((w9 & (1UL << 0)) != 0) goto B147;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B63;
         goto B64;
 
-    B62:
+    B147:
         if ((w9 & (1UL << 0)) != 0) goto B64;
 
     B63:
@@ -411,12 +411,12 @@ class BackNumberTopModel
     B64:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B67;
+        if ((w9 & (1UL << 0)) != 0) goto B148;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B68;
         goto B69;
 
-    B67:
+    B148:
         if ((w9 & (1UL << 0)) != 0) goto B69;
 
     B68:
@@ -442,12 +442,12 @@ class BackNumberTopModel
         if (ArmCondition.LT) goto B73;
 
     B76:
-        if ((w9 & (1UL << 0)) != 0) goto B79;
+        if ((w9 & (1UL << 0)) != 0) goto B149;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B80;
         goto B81;
 
-    B79:
+    B149:
         if ((w9 & (1UL << 0)) != 0) goto B81;
 
     B80:
@@ -637,9 +637,13 @@ class BackNumberTopModel
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x0 == 0) goto B68;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Keys;
-        if (w8 == 0) goto B19;
-        if (x21 != 0) goto B23;
-        goto B20;
+        if (w9 == 0) goto B86;
+        if (x1 == 0) goto B87;
+
+    B85:
+        System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B90;
+        goto B68;
 
     B9:
         if (x8 == 0) goto B15;
@@ -670,38 +674,40 @@ class BackNumberTopModel
         if ((w8 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B19:
+    B86:
         UnresolvedCall();
-        if (x21 != 0) goto B23;
+        if (x1 != 0) goto B85;
 
-    B20:
-        if (w9 != 0) goto B22;
+    B87:
+        if (w10 != 0) goto B89;
         UnresolvedCall();
 
-    B22:
+    B89:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B23:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B68;
-        if (x9 == 0) goto B28;
+
+    B90:
+        if (x9 == 0) goto B91;
 
     B26:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B29;
+        if (ArmCondition.EQ) goto B93;
         if (ArmCondition.NE) goto B26;
 
-    B28:
+    B91:
         UnresolvedCall();
-        goto B30;
+        CallIndirect(x9);
+        if (x0 != 0) goto B31;
+        goto B49;
 
-    B29:
-
-    B30:
-        CallIndirect(x8);
+    B93:
+        CallIndirect(x9);
         if (x0 == 0) goto B49;
+
+    B31:
 
     B32:
         if (x9 == 0) goto B36;
@@ -801,25 +807,25 @@ class BackNumberTopModel
 
     B69:
         UnresolvedCall();
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
 
-    B78:
+    B94:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B82;
+        if (ArmCondition.NE) goto B96;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B51;
         goto B58;
 
-    B82:
+    B96:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -837,13 +843,13 @@ class BackNumberTopModel
 
     public UniTask RefreshAsync()
     {
-        // Async MoveNext: 972 bytes, 58 blocks, 27 conditional branches.
+        // Async MoveNext: 928 bytes, 55 blocks, 24 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.BackNumber.BackNumberTopModel.RefreshChunkedCellDataArray x1
-        // Generated implementations: 2, 984 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 940 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -859,12 +865,12 @@ class BackNumberTopModel
 
     B2:
         System.Linq.Enumerable.ElementAtOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B6;
         goto B7;
 
-    B5:
+    B14:
         if ((w9 & (1UL << 0)) != 0) goto B7;
 
     B6:
@@ -897,10 +903,10 @@ class BackNumberTopModel
         // Async call: Sekai.Mysekai.Service.MysekaiHousingCompetition.BackNumberTopListService..ctor x1
         // Async call: Sekai.Mysekai.Service.MysekaiHousingCompetition.BackNumberTopListService.ExecuteAsync x1
         // Generated implementations: 2, 932 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -910,10 +916,10 @@ class BackNumberTopModel
 
     public void UpdateSelectedYear(int value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

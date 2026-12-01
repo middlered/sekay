@@ -10,19 +10,19 @@ class MaterialExchangeCostSelectDialogCell
 
     public void Deselect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Select()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -34,7 +34,6 @@ class MaterialExchangeCostSelectDialogCell
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
         MaterialExchangeCostSelectDialogCell.SetupThumbnail(/* … */);
         if (x0 == 0) goto B4;
-        // cmp w8, #0
         TailCall(UnityEngine.GameObject.SetActive);
 
     B4:

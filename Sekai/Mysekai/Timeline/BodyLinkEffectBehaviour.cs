@@ -10,12 +10,12 @@ class BodyLinkEffectBehaviour
 
     internal void BindContext(BodyLinkEffectTrack track, PlayableDirector playableDirector)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         if (w8 == 0) goto B6;
@@ -73,32 +73,47 @@ class BodyLinkEffectBehaviour
 
     private PlayerAvatarView GetPlayerAvatarView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if (w8 == 0) goto B19;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B16:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
+        if ((w0 & (1UL << 0)) == 0) goto B20;
 
-    B7:
+    B17:
+        return Result();
+
+    B18:
+        UnresolvedCall();
+        if (w8 != 0) goto B16;
+
+    B19:
+        UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B17;
+
+    B20:
+        if (w8 == 0) goto B23;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+
+    B22:
+        return Result();
+
+    B23:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B22;
+
+    B8:
         if (x0 == 0) goto B13;
         Mysekai.Timeline.BodyLinkEffectTrack.GetBindingCharacter(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B11:
+    B24:
         UnityEngine.Object.op_Inequality(/* … */);
         // cmp w0, #0
-
-    B12:
         return Result();
 
     B13:
@@ -112,10 +127,10 @@ class BodyLinkEffectBehaviour
 
     public override void OnBehaviourPause(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B2:
+    B16:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPause(/* … */);
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -157,10 +172,10 @@ class BodyLinkEffectBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -195,12 +210,12 @@ class BodyLinkEffectBehaviour
 
     public override void OnPlayableDestroy(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnityEngine.Playables.PlayableBehaviour.OnPlayableDestroy(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -327,20 +342,20 @@ class BodyLinkEffectBehaviour
     B19:
         if (x8 == 0) goto B51;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.EQ) goto B54;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B27;
+        if (ArmCondition.EQ) goto B25;
         if (w8 != 0) goto B29;
         if (x21 == 0) goto B51;
         goto B30;
 
     B25:
         if (x21 == 0) goto B51;
-        Mysekai.PlayerAvatarView.GetAvatarHead(/* … */);
         goto B30;
 
-    B27:
+    B54:
         if (x21 == 0) goto B51;
+        Mysekai.PlayerAvatarView.GetAvatarHead(/* … */);
         goto B30;
 
     B29:

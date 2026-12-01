@@ -137,8 +137,9 @@ class CutinView.CutinEffect
 
     public void Check()
     {
-        if (w8 == 0) goto B4;
-        if (w8 != 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         if (x0 == 0) goto B6;
         _ = ParticleSystemController.IsPlaying;
         if ((w0 & (1UL << 0)) == 0) goto B5;
@@ -161,11 +162,11 @@ class CutinView.CutinEffect
     B2:
         if (x0 == 0) goto B10;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B5:
-        if (x20 == 0) goto B10;
+    B13:
+        if (x0 == 0) goto B10;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B10;
         UnityEngine.Behaviour.set_enabled(/* … */);
@@ -183,11 +184,11 @@ class CutinView.CutinEffect
     {
         if (x0 == 0) goto B11;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B3:
-        if (x20 == 0) goto B11;
+    B14:
+        if (x0 == 0) goto B11;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B11;
         UnityEngine.Animator.GetCurrentAnimatorStateInfo(/* … */);

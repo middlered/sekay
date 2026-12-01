@@ -5,12 +5,12 @@ class TrolleyMobAvatarAimTarget
 {
     static TrolleyMobAvatarAimTarget()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         TailCall(Unresolved);
     }
@@ -64,7 +64,7 @@ class TrolleyMobAvatarAimTarget
 
     B3:
 
-    B4:
+    B24:
         return Result();
 
     B5:
@@ -84,35 +84,35 @@ class TrolleyMobAvatarAimTarget
     B7:
         if (x20 == 0) goto B22;
         _ = Core.Streaming.StreamingLiveController.MusicManipulator;
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B24;
         // cmp w11, w10
         if (ArmCondition.HS) goto B11;
         return Result();
 
     B11:
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B28;
         return Result();
 
-    B13:
-        if (w8 != 0) goto B15;
+    B28:
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B15:
+    B30:
         Core.Streaming.StreamingLivePerformanceController.GetTimelineTrack<object>(/* … */);
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B17:
+    B32:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
         return Result();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B21:
+    B34:
         Core.Streaming.StreamingLivePerformanceController.BindTimeline<object>(/* … */);
         return Result();
 
@@ -137,47 +137,45 @@ class TrolleyMobAvatarAimTarget
 
     private void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
-        goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+
+    B14:
+        return;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B14;
 
     B8:
         Core.Streaming.TrolleyMobAvatarAimTarget.SetupMobAvatarAimConstraintRuntime(/* … */);
-        if (w0 == 0) goto B3;
+        if (w0 == 0) goto B14;
         Core.Streaming.TrolleyMobAvatarAimTarget.BindingRuntime(/* … */);
-        if (w0 == 0) goto B3;
+        if (w0 == 0) goto B14;
         return;
     }
 
     private void LateUpdate()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         Core.Streaming.TrolleyMobAvatarAimTarget.UpdateAimConstraintActive(/* … */);
         Core.Streaming.TrolleyMobAvatarAimTarget.UpdateMobAvatarAimTrolley(/* … */);
         // fcmp s0, s1
         // fcmp s0, #0.0
         TailCall(Sekai.Core.Streaming.TrolleyMobAvatarAimTarget.UpdateMobAvatarAimStageRoot);
 
-    B2:
+    B5:
         return;
     }
 
@@ -217,12 +215,12 @@ class TrolleyMobAvatarAimTarget
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B63:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -254,12 +252,12 @@ class TrolleyMobAvatarAimTarget
     B21:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B64:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -269,7 +267,7 @@ class TrolleyMobAvatarAimTarget
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B40;
-        if (w8 != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
     B30:
@@ -309,42 +307,42 @@ class TrolleyMobAvatarAimTarget
 
     B43:
         UnresolvedCall();
-        goto B53;
-        goto B58;
-        goto B58;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B58;
-        goto B58;
-        goto B53;
-        goto B58;
+        goto B69;
+        goto B66;
+        goto B69;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B69;
+        goto B69;
+        goto B66;
+        goto B69;
 
-    B53:
+    B66:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B68;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B33;
-        goto B60;
+        goto B61;
 
-    B57:
+    B68:
         UnresolvedCall();
         goto B62;
 
-    B58:
+    B69:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B61;
+        if (ArmCondition.NE) goto B60;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B19;
 
-    B60:
+    B61:
         UnresolvedCall();
 
-    B61:
+    B60:
         UnresolvedCall();
 
     B62:
@@ -385,12 +383,12 @@ class TrolleyMobAvatarAimTarget
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -450,31 +448,31 @@ class TrolleyMobAvatarAimTarget
 
     B32:
         UnresolvedCall();
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
 
-    B46:
+    B51:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B49;
+        if (ArmCondition.NE) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B24;
         UnresolvedCall();
 
-    B49:
+    B54:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -500,12 +498,12 @@ class TrolleyMobAvatarAimTarget
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -515,15 +513,10 @@ class TrolleyMobAvatarAimTarget
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B18;
-        if (x9 == 0) goto B14;
-        // cmp w9, #0
-        if (x0 != 0) goto B15;
-        goto B19;
+        if (x9 == 0) goto B31;
 
-    B14:
+    B31:
         if (x0 == 0) goto B19;
-
-    B15:
         UnityEngine.Animations.AimConstraint.set_constraintActive(/* … */);
         goto B4;
 
@@ -579,12 +572,12 @@ class TrolleyMobAvatarAimTarget
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -617,23 +610,23 @@ class TrolleyMobAvatarAimTarget
 
     B18:
         UnresolvedCall();
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
 
-    B24:
+    B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B27:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -654,12 +647,12 @@ class TrolleyMobAvatarAimTarget
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -670,7 +663,8 @@ class TrolleyMobAvatarAimTarget
         UnresolvedCall();
         if (x8 == 0) goto B16;
         if (x9 == 0) goto B4;
-        if (w10 == 0) goto B4;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B4;
         Core.Streaming.TrolleyMobAvatarAimTarget.ChangeMobAvatarAimNearestTrolleyRuntime(/* … */);
         goto B4;
 
@@ -685,20 +679,20 @@ class TrolleyMobAvatarAimTarget
 
     B17:
         UnresolvedCall();
-        goto B20;
-        goto B20;
-        goto B20;
+        goto B26;
+        goto B26;
+        goto B26;
 
-    B20:
+    B26:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();
 
-    B23:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -20,7 +20,7 @@ class CharacterIntroduction
     public void Next()
     {
         // Generated implementations: 4, 588 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,15 +34,15 @@ class CharacterIntroduction
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B10:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         return;
 
-    B4:
-        if (w8 != 0) goto B6;
+    B12:
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         DG.Tweening.DOTween.Sequence(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
@@ -58,11 +58,11 @@ class CharacterIntroduction
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         DG.Tweening.TweenExtensions.Play<object>(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B14;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         UnresolvedCall();
 
-    B8:
+    B14:
         TailCall(Sekai.CharacterIntroduction.StartAutoChange);
     }
 
@@ -99,7 +99,7 @@ class CharacterIntroduction
     public void Prev()
     {
         // Generated implementations: 4, 564 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -113,15 +113,15 @@ class CharacterIntroduction
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B10:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         return;
 
-    B4:
-        if (w8 != 0) goto B6;
+    B12:
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         DG.Tweening.DOTween.Sequence(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
@@ -137,21 +137,21 @@ class CharacterIntroduction
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         DG.Tweening.TweenExtensions.Play<object>(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B14;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         UnresolvedCall();
 
-    B8:
+    B14:
         TailCall(Sekai.CharacterIntroduction.StartAutoChange);
     }
 
     private void ResetAutoChange()
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B5;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.CharacterIntroduction.StartAutoChange);
     }
 
@@ -161,17 +161,17 @@ class CharacterIntroduction
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B7;
+        if (x20 == 0) goto B4;
         CallIndirect(x9);
         CallIndirect(x9);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
-        if (x20 == 0) goto B7;
+    B10:
+        if (x0 == 0) goto B4;
         TailCall(UnityEngine.Material.SetFloat);
 
-    B7:
+    B4:
         UnresolvedCall();
     }
 
@@ -303,17 +303,13 @@ class CharacterIntroduction
         UnityEngine.Material.SetTexture(/* … */);
         UnityEngine.Material.SetTexture(/* … */);
         if (x8 == 0) goto B19;
-        goto B10;
-
-    B8:
-        UnresolvedCall();
-        UnityEngine.Resources.UnloadAsset(/* … */);
+        goto B20;
 
     B9:
         if (x8 == 0) goto B19;
 
-    B10:
-        // cmp x24, x9
+    B20:
+        // cmp x21, x9
         if (ArmCondition.GE) goto B18;
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Equality(/* … */);
@@ -327,14 +323,19 @@ class CharacterIntroduction
 
     B15:
         if (x8 == 0) goto B19;
-        // cmp x24, x9
-        if (ArmCondition.LO) goto B8;
+        // cmp x21, x9
+        if (ArmCondition.HS) goto B24;
         UnresolvedCall();
+        UnityEngine.Resources.UnloadAsset(/* … */);
+        goto B9;
 
     B18:
         return;
 
     B19:
+        UnresolvedCall();
+
+    B24:
         UnresolvedCall();
     }
 

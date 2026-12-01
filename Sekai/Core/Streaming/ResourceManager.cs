@@ -66,20 +66,19 @@ class ResourceManager
         _ = UnityEngine.Component.transform;
         if (x8 == 0) goto B12;
         if (x8 == 0) goto B12;
-        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B13;
         // cmp w12, w11
-        if (ArmCondition.HS) goto B11;
+        if (ArmCondition.HS) goto B15;
 
-    B9:
-        if (x19 == 0) goto B12;
+    B13:
+        if (x0 == 0) goto B12;
 
-    B10:
-        UnresolvedCall();
-        TailCall(Unresolved);
+    B14:
+        TailCall(Sekai.Core.Streaming.MobAvatarManager.SetupCameraObject);
 
-    B11:
+    B15:
         // cmp x10, x9
-        if (x19 != 0) goto B10;
+        if (x0 != 0) goto B14;
 
     B12:
         UnresolvedCall();
@@ -91,13 +90,16 @@ class ResourceManager
         Core.Streaming.StageManager.Release(/* … */);
 
     B15:
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B9;
         Core.Streaming.CharacterManager.Release(/* … */);
 
-    B8:
-        if (x8 == 0) goto B11;
+    B9:
+        if (x0 == 0) goto B20;
+        Core.Streaming.MobAvatarManager.Release(/* … */);
+
+    B20:
         if (x0 == 0) goto B11;
-        Core.Streaming.MobAvatarPenlightController.Dispose(/* … */);
+        Core.Streaming.PlayerActionManager.Release(/* … */);
 
     B11:
         if (x0 == 0) goto B18;
@@ -123,22 +125,18 @@ class ResourceManager
         UnresolvedCall();
         if (x19 == 0) goto B25;
         if (x8 == 0) goto B25;
-        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B44;
         // cmp w12, w11
-        if (ArmCondition.HS) goto B7;
+        if (ArmCondition.HS) goto B59;
 
-    B6:
-        goto B8;
-
-    B7:
-        // cmp x10, x9
-
-    B8:
+    B44:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B26;
+        if (w9 != 0) goto B46;
+
+    B45:
         UnresolvedCall();
 
-    B26:
+    B46:
         Core.Streaming.CharacterManager.Create(/* … */);
         UnresolvedCall();
         if (x21 == 0) goto B25;
@@ -152,35 +150,26 @@ class ResourceManager
         if (x22 == 0) goto B25;
         Core.Streaming.StageManager.Setup(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B28;
+        if (w9 != 0) goto B49;
         UnresolvedCall();
 
-    B28:
+    B49:
         Core.Streaming.MobAvatarManager.Create(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B31;
-        if (x0 != 0) goto B32;
-        goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B51;
+        goto B52;
 
-    B31:
-        // cmp w8, #0
+    B51:
+
+    B52:
         if (x0 == 0) goto B25;
-
-    B32:
         Core.Streaming.MobAvatarManager.Setup(/* … */);
         _ = UnityEngine.Component.transform;
         Core.Streaming.PlayerActionManager.Create(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B25;
-        if (x22 == 0) goto B25;
-        Core.Streaming.PlayerActionManager.SetupStamp(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B33;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B33:
-        UnityEngine.Resources.Load<object>(/* … */);
-        UnresolvedCall();
+        if (x0 == 0) goto B25;
+        Core.Streaming.PlayerActionManager.Setup(/* … */);
         _ = UnityEngine.Component.transform;
         Core.Streaming.StageSoundManager.Create(/* … */);
         UnresolvedCall();
@@ -193,26 +182,32 @@ class ResourceManager
         if (x8 == 0) goto B25;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
 
-    B37:
+    B56:
         goto B39;
 
-    B38:
+    B57:
         UnresolvedCall();
-        // cmp x0, x19
-        if (ArmCondition.EQ) goto B42;
+        // cmp x0, x20
+        if (ArmCondition.EQ) goto B58;
 
     B39:
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B57;
         // cmp x9, x1
-        if (ArmCondition.EQ) goto B38;
+        if (ArmCondition.EQ) goto B57;
         UnresolvedCall();
 
-    B42:
+    B58:
         return;
+
+    B59:
+        // cmp x10, x9
+        _ = UnityEngine.Component.transform;
+        if (w9 != 0) goto B46;
+        goto B45;
 
     B25:
         UnresolvedCall();
@@ -250,21 +245,21 @@ class ResourceManager
         if (x0 == 0) goto B17;
         CallIndirect(x9);
         if (x0 == 0) goto B17;
-        if (x9 == 0) goto B14;
+        if (x9 == 0) goto B19;
 
     B12:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B19:
         UnresolvedCall();
-        goto B16;
+        goto B20;
 
     B15:
 
-    B16:
-        CallIndirect(x8);
+    B20:
+        CallIndirect(x9);
         TailCall(Sekai.Core.Streaming.StreamingLivePerformanceController.SetupShoutTimeClip);
 
     B17:

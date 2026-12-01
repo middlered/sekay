@@ -43,8 +43,6 @@ class EventResultBackground
         CallIndirect(x9);
         CallIndirect(x9);
         UnresolvedCall();
-        // cmp w22, #0
-        // cmp w23, #0
         CallConstructor<UnityEngine.RenderTexture>(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B4;
@@ -72,10 +70,10 @@ class EventResultBackground
         _ = UnityEngine.Object.name;
         if (x23 == 0) goto B23;
         UnityEngine.Object.set_name(/* … */);
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B20:
+    B26:
         UnityEngine.Graphics.Blit(/* … */);
         if (x0 == 0) goto B23;
         _ = UI.UITextureLoader.RawImage;

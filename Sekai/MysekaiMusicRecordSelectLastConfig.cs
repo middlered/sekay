@@ -25,7 +25,7 @@ class MysekaiMusicRecordSelectLastConfig
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B6;
-        if (x20 == 0) goto B5;
+        if (x1 == 0) goto B5;
         TailCall(Unresolved);
 
     B5:
@@ -47,10 +47,10 @@ class MysekaiMusicRecordSelectLastConfig
         UnresolvedCall();
 
     B3:
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B5:
+    B7:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
 

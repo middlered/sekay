@@ -22,19 +22,21 @@ class ColorFader.AreaSpriteRendererColor
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B8;
 
-    B5:
-        if (w8 != 0) goto B10;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B10;
         goto B13;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B15;
 
     B8:
         if (x0 == 0) goto B14;
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
 
     B10:
         _ = UnityEngine.Transform.childCount;

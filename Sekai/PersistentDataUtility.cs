@@ -5,7 +5,7 @@ class PersistentDataUtility
 {
     static PersistentDataUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -17,25 +17,25 @@ class PersistentDataUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = UnityEngine.Application.persistentDataPath;
         System.String.Format(/* … */);
         UnresolvedCall();
         _ = UnityEngine.Application.persistentDataPath;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         System.IO.Path.Combine(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -110,19 +110,15 @@ class PersistentDataUtility
 
     private static void CheckDirectory(string path)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         System.String.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B5;
-
-    B2:
         if (w8 == 0) goto B8;
         TailCall(UnityEngine.Debug.LogError);
-
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        System.String.IsNullOrEmpty(/* … */);
-        if (w0 != 0) goto B2;
 
     B5:
         System.IO.Directory.Exists(/* … */);
@@ -336,26 +332,26 @@ class PersistentDataUtility
 
     B8:
         System.IO.Directory.Exists(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B111;
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
     B11:
         System.IO.Directory.CreateDirectory(/* … */);
 
-    B12:
-        if (x21 == 0) goto B73;
+    B111:
+        if (x19 == 0) goto B73;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B113;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B113:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -364,47 +360,20 @@ class PersistentDataUtility
     B20:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B114;
         UnresolvedCall();
 
-    B22:
-        if ((w8 & (1UL << 0)) != 0) goto B24;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B24:
-        if (x22 == 0) goto B71;
-        CallIndirect(x9);
-        _ = System.Text.Encoding.UTF8;
-        CP.TextUtility.StringToByteArray(/* … */);
-        CP.Base64Utility.UrlSafeEncode(/* … */);
-        if (w8 != 0) goto B27;
-        UnresolvedCall();
-
-    B27:
-        System.String.Format(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B29:
-        CallIndirect(x9);
-        _ = System.Text.Encoding.UTF8;
-        CP.TextUtility.StringToByteArray(/* … */);
-        CP.Base64Utility.UrlSafeEncode(/* … */);
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        System.String.Format(/* … */);
+    B114:
+        PersistentDataUtility.GetFilePathName(/* … */);
+        PersistentDataUtility.GetTempFilePathName(/* … */);
         CP.FileUtility.Copy(/* … */);
         goto B14;
 
     B32:
 
-    B33:
+    B115:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 != 0) goto B74;
+        if (x20 != 0) goto B74;
         if (w8 != 0) goto B36;
         UnresolvedCall();
 
@@ -419,25 +388,25 @@ class PersistentDataUtility
 
     B40:
         System.IO.Directory.Exists(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B44;
+        if ((w0 & (1UL << 0)) != 0) goto B116;
         if (w8 != 0) goto B43;
         UnresolvedCall();
 
     B43:
         System.IO.Directory.CreateDirectory(/* … */);
 
-    B44:
+    B116:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B45:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B63;
-        if ((w9 & (1UL << 0)) != 0) goto B49;
+        if ((w9 & (1UL << 0)) != 0) goto B117;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B50;
         goto B51;
 
-    B49:
+    B117:
         if ((w9 & (1UL << 0)) != 0) goto B51;
 
     B50:
@@ -446,50 +415,23 @@ class PersistentDataUtility
     B51:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B53;
+        if (w8 != 0) goto B118;
         UnresolvedCall();
 
-    B53:
-        if ((w8 & (1UL << 0)) != 0) goto B55;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B55:
-        if (x21 == 0) goto B72;
-        CallIndirect(x9);
-        _ = System.Text.Encoding.UTF8;
-        CP.TextUtility.StringToByteArray(/* … */);
-        CP.Base64Utility.UrlSafeEncode(/* … */);
-        if (w8 != 0) goto B58;
-        UnresolvedCall();
-
-    B58:
-        System.String.Format(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B60;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B60:
-        CallIndirect(x9);
-        _ = System.Text.Encoding.UTF8;
-        CP.TextUtility.StringToByteArray(/* … */);
-        CP.Base64Utility.UrlSafeEncode(/* … */);
-        if (w8 != 0) goto B62;
-        UnresolvedCall();
-
-    B62:
-        System.String.Format(/* … */);
+    B118:
+        PersistentDataUtility.GetTempFilePathName(/* … */);
+        PersistentDataUtility.GetFilePathName(/* … */);
         CP.FileUtility.Copy(/* … */);
         goto B45;
 
     B63:
 
-    B64:
+    B119:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B75;
-        // cmp w21, #7
+        if (x19 != 0) goto B75;
+        // cmp w20, #7
         if (ArmCondition.EQ) goto B67;
-        if (w21 != 0) goto B70;
+        if (w20 != 0) goto B122;
 
     B67:
         if (w8 != 0) goto B69;
@@ -498,16 +440,8 @@ class PersistentDataUtility
     B69:
         PersistentDataUtility.DeleteTemporary(/* … */);
 
-    B70:
+    B122:
         return;
-
-    B71:
-        UnresolvedCall();
-        goto B108;
-
-    B72:
-        UnresolvedCall();
-        goto B108;
 
     B73:
         UnresolvedCall();
@@ -527,43 +461,41 @@ class PersistentDataUtility
         goto B81;
 
     B81:
-        goto B102;
-        goto B93;
-        goto B98;
-        goto B93;
-        goto B93;
-        goto B98;
-        goto B98;
-        goto B93;
-        goto B98;
-        goto B93;
-        goto B98;
-        goto B93;
+        goto B125;
+        goto B123;
+        goto B124;
+        goto B123;
+        goto B123;
+        goto B123;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B123;
+        goto B124;
 
-    B93:
-        // cmp w23, #1
+    B123:
+        // cmp w21, #1
         if (ArmCondition.NE) goto B96;
         UnresolvedCall();
         UnresolvedCall();
-        goto B64;
+        goto B119;
 
     B96:
         UnresolvedCall();
-        goto B102;
-        goto B98;
+        goto B125;
 
-    B98:
-        // cmp w23, #1
+    B124:
+        // cmp w21, #1
         if (ArmCondition.NE) goto B101;
         UnresolvedCall();
         UnresolvedCall();
-        goto B33;
+        goto B115;
 
     B101:
         UnresolvedCall();
 
-    B102:
-        // cmp w23, #1
+    B125:
+        // cmp w21, #1
         if (ArmCondition.NE) goto B109;
         UnresolvedCall();
         UnresolvedCall();
@@ -576,7 +508,7 @@ class PersistentDataUtility
 
     B106:
         CP.LogUtility.LogException(/* … */);
-        goto B70;
+        goto B122;
 
     B107:
         UnresolvedCall();
@@ -762,12 +694,12 @@ class PersistentDataUtility
 
     private static string GetFilePathName(Type type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B6;
+    B9:
+        if (x0 == 0) goto B6;
         CallIndirect(x9);
         _ = System.Text.Encoding.UTF8;
         CP.TextUtility.StringToByteArray(/* … */);
@@ -810,11 +742,11 @@ class PersistentDataUtility
 
     private static string GetFilePathNameCustom(Type type, string pathName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B4;
+    B7:
+        if (x0 == 0) goto B4;
         CallIndirect(x9);
         _ = System.Text.Encoding.UTF8;
         CP.TextUtility.StringToByteArray(/* … */);
@@ -827,12 +759,12 @@ class PersistentDataUtility
 
     private static string GetTempFilePathName(Type type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B6;
+    B9:
+        if (x0 == 0) goto B6;
         CallIndirect(x9);
         _ = System.Text.Encoding.UTF8;
         CP.TextUtility.StringToByteArray(/* … */);
@@ -1183,15 +1115,15 @@ class PersistentDataUtility
         UnresolvedCall();
 
     B3:
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B5:
+    B28:
         PersistentDataUtility.CheckSpecifiedDirectory(/* … */);
         PersistentDataUtility.GetFilePathName(/* … */);
-        // cmp w23, #0
+        // cmp w22, #0
         UnresolvedCall();
-        if ((w23 & (1UL << 31)) != 0) goto B7;
+        if ((w22 & (1UL << 31)) != 0) goto B7;
         goto B8;
 
     B7:

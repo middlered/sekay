@@ -80,18 +80,18 @@ class CharacterArchiveCardCell
         if (x21 == 0) goto B15;
         CallIndirect(x9);
         if (x19 == 0) goto B14;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B17;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         AssetManager.AbortDownload(/* … */);
 
-    B11:
+    B17:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B15;
+        if (x24 == 0) goto B15;
         AssetManager.LoadAssetBundleAndDownload(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B15;

@@ -51,21 +51,21 @@ class ProFlareBatch
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B23;
-        if (x0 == 0) goto B23;
+        if (x20 == 0) goto B24;
+        if (x0 == 0) goto B24;
         _ = UnityEngine.GameObject.scene;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B24;
         _ = UnityEngine.GameObject.scene;
         UnityEngine.SceneManagement.Scene.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B22;
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B24;
 
     B8:
         // cmp w21, w8
         if (ArmCondition.GE) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B24;
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
@@ -73,36 +73,37 @@ class ProFlareBatch
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B22;
         if (x0 != 0) goto B8;
-        goto B23;
+
+    B24:
+        UnresolvedCall();
 
     B15:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B23;
+        if (x21 == 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (w8 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
 
     B18:
         UnresolvedCall();
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B24;
         UnresolvedCall();
-        if (w8 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         Rendering.ProFlareBatch.SetupPixelBasedOcclusion(/* … */);
 
     B21:
 
     B22:
         return;
-
-    B23:
-        UnresolvedCall();
     }
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -111,16 +112,16 @@ class ProFlareBatch
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B40:
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B4:
+    B42:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B6:
+    B44:
         UnityEngine.Object.FindObjectsOfType(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B38;
@@ -191,7 +192,8 @@ class ProFlareBatch
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B38;
         if (x21 == 0) goto B38;
-        if (w9 == 0) goto B19;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B19;
         Rendering.ProFlareBatch.SetupPixelBasedOcclusion(/* … */);
         goto B19;
 
@@ -207,26 +209,26 @@ class ProFlareBatch
 
     private void CreateHelperTransform()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
-        if (x19 == 0) goto B11;
+        if (x20 == 0) goto B11;
         _ = UnityEngine.GameObject.transform;
         UnresolvedCall();
         _ = UnityEngine.Component.transform;
-        if (x21 == 0) goto B11;
+        if (x20 == 0) goto B11;
         UnityEngine.Transform.set_parent(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
         if (x20 == 0) goto B11;
         UnityEngine.Transform.set_localScale(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -239,19 +241,14 @@ class ProFlareBatch
 
     private void CreateMat()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-        goto B5;
-
-    B4:
-
-    B5:
+    B20:
+        // cmp w8, #0
         UnityEngine.Shader.Find(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.Material>(/* … */);
@@ -261,18 +258,18 @@ class ProFlareBatch
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 != 0) goto B10;
-        goto B17;
+        goto B22;
 
     B9:
         UnresolvedCall();
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B22;
 
     B10:
         if (x8 == 0) goto B18;
         if (w8 == 0) goto B16;
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B22;
 
     B13:
         if (x8 == 0) goto B18;
@@ -284,7 +281,7 @@ class ProFlareBatch
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 != 0) goto B13;
 
-    B17:
+    B22:
         return;
 
     B18:
@@ -313,15 +310,15 @@ class ProFlareBatch
 
     public void ForceRefresh()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B23;
+    B25:
+        if (x21 == 0) goto B23;
         UnresolvedCall();
         if (w0 == 0) goto B21;
         // cmp w2, #1
@@ -331,12 +328,12 @@ class ProFlareBatch
     B6:
         if (w8 == 0) goto B22;
 
-    B7:
+    B26:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B9:
+    B28:
         UnityEngine.Object.FindObjectsOfType(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B23;
@@ -344,37 +341,37 @@ class ProFlareBatch
         if (ArmCondition.LT) goto B20;
         goto B13;
 
-    B12:
-        // cmp w24, w8
+    B29:
+        // cmp w22, w8
         if (ArmCondition.GE) goto B20;
 
     B13:
         if (x8 == 0) goto B23;
-        if (w8 == 0) goto B17;
+        if (w9 == 0) goto B32;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B12;
-        goto B18;
+        if (w0 == 0) goto B29;
+        goto B33;
 
-    B17:
+    B32:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B29;
 
-    B18:
-        // cmp w24, w8
+    B33:
+        // cmp w22, w8
         if (ArmCondition.HS) goto B24;
         Rendering.ProFlareBatch.AddFlare(/* … */);
-        goto B12;
+        goto B29;
 
     B20:
         return;
 
     B21:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B26;
 
     B22:
         UnresolvedCall();
-        goto B7;
+        goto B26;
 
     B23:
         UnresolvedCall();
@@ -432,10 +429,10 @@ class ProFlareBatch
     B8:
         if (x0 == 0) goto B23;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B11:
+    B26:
         UnityEngine.Object.Destroy(/* … */);
         UnityEngine.Object.Destroy(/* … */);
         if (w8 != 0) goto B21;
@@ -463,10 +460,10 @@ class ProFlareBatch
     B17:
         if (x0 == 0) goto B23;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B20:
+    B29:
         UnityEngine.Object.DestroyImmediate(/* … */);
         UnityEngine.Object.DestroyImmediate(/* … */);
         if (w8 == 0) goto B22;
@@ -557,22 +554,22 @@ class ProFlareBatch
 
     B7:
         if (x0 == 0) goto B36;
-        goto B10;
+        goto B65;
 
     B9:
         if (x0 == 0) goto B36;
 
-    B10:
-        // cmp w20, w27
-        if (ArmCondition.GE) goto B37;
+    B65:
+        // cmp w20, w26
+        if (ArmCondition.GE) goto B70;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B36;
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B68;
         UnresolvedCall();
 
-    B14:
+    B68:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B37;
+        if ((w0 & (1UL << 0)) != 0) goto B70;
         if (x0 == 0) goto B36;
 
     B17:
@@ -580,7 +577,7 @@ class ProFlareBatch
         if (x8 == 0) goto B36;
         if (x8 == 0) goto B36;
         if (x8 == 0) goto B36;
-        // cmp w22, w8
+        // cmp w26, w8
         if (ArmCondition.GE) goto B9;
         if (x0 == 0) goto B36;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -608,10 +605,10 @@ class ProFlareBatch
     B36:
         UnresolvedCall();
 
-    B37:
+    B70:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w20, w27
+        // cmp w20, w26
         if (ArmCondition.GE) goto B40;
         Rendering.ProFlareBatch.ForceRefresh(/* … */);
         Rendering.ProFlareBatch.ReBuildGeometry(/* … */);
@@ -634,6 +631,11 @@ class ProFlareBatch
         // cmp w20, w8
         if (ArmCondition.GE) goto B39;
         goto B46;
+
+    B61:
+        // cmp w24, w8
+        if (ArmCondition.HS) goto B63;
+        UnresolvedCall();
 
     B45:
         if (x0 == 0) goto B36;
@@ -660,19 +662,11 @@ class ProFlareBatch
         if (x26 == 0) goto B36;
         if (x22 == 0) goto B61;
         UnresolvedCall();
-        if (x0 == 0) goto B64;
-
-    B61:
-        // cmp w24, w8
-        if (ArmCondition.HS) goto B63;
+        if (x0 != 0) goto B61;
         UnresolvedCall();
-        goto B45;
+        UnresolvedCall();
 
     B63:
-        UnresolvedCall();
-
-    B64:
-        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -705,13 +699,13 @@ class ProFlareBatch
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B16;
 
     B4:
         // cmp w21, w8
         if (ArmCondition.GE) goto B14;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B15;
+        if (x8 == 0) goto B16;
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -719,60 +713,44 @@ class ProFlareBatch
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B11;
         if (x0 != 0) goto B4;
-        goto B15;
+
+    B16:
+        UnresolvedCall();
 
     B11:
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
 
     B14:
         return;
-
-    B15:
-        UnresolvedCall();
     }
 
     private void Reset()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
+    B38:
+        if (w8 != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B7;
-
-    B3:
-        if (w8 == 0) goto B8;
-
-    B4:
-        goto B9;
-
-    B5:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B6:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B3;
-
-    B7:
+        if (w0 == 0) goto B42;
         Rendering.ProFlareBatch.CreateHelperTransform(/* … */);
-        if (w8 != 0) goto B4;
 
-    B8:
-
-    B9:
+    B42:
+        // cmp w8, #0
         UnityEngine.Shader.Find(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.Material>(/* … */);
@@ -834,12 +812,12 @@ class ProFlareBatch
     B26:
         if (x0 == 0) goto B35;
         UnityEngine.Renderer.set_material(/* … */);
-        if (w8 == 0) goto B30;
+        if (w9 == 0) goto B45;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B31;
         goto B34;
 
-    B30:
+    B45:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B34;
@@ -868,7 +846,7 @@ class ProFlareBatch
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B97;
+        goto B145;
 
     B4:
         UnresolvedCall();
@@ -883,29 +861,29 @@ class ProFlareBatch
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B97;
+        if ((w0 & (1UL << 0)) != 0) goto B145;
 
     B6:
-        if (x8 == 0) goto B97;
+        if (x8 == 0) goto B145;
         UnresolvedCall();
         CallConstructor<UnityEngine.Mesh>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UnityEngine.Mesh>(/* … */);
         UnresolvedCall();
-        if (x9 == 0) goto B100;
+        if (x9 == 0) goto B125;
         // cmp w8, #1
         if (ArmCondition.LT) goto B17;
         goto B13;
 
     B10:
-        if (x11 == 0) goto B100;
+        if (x11 == 0) goto B125;
 
     B12:
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B104;
 
     B13:
-        if (x11 == 0) goto B100;
+        if (x11 == 0) goto B125;
         // cmp w12, #1
         if (ArmCondition.EQ) goto B10;
         if (w12 != 0) goto B12;
@@ -913,7 +891,7 @@ class ProFlareBatch
 
     B17:
 
-    B18:
+    B104:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -922,171 +900,171 @@ class ProFlareBatch
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B100;
+        if (x8 == 0) goto B125;
         // cmp w12, #4
-        if (ArmCondition.LT) goto B26;
+        if (ArmCondition.LT) goto B106;
 
     B21:
         // cmp x9, x11
-        if (ArmCondition.HS) goto B101;
+        if (ArmCondition.HS) goto B100;
         // cmp x14, x11
-        if (ArmCondition.HS) goto B101;
+        if (ArmCondition.HS) goto B100;
         // cmp x13, x11
-        if (ArmCondition.HS) goto B101;
+        if (ArmCondition.HS) goto B100;
         // cmp x14, x11
-        if (ArmCondition.HS) goto B101;
+        if (ArmCondition.HS) goto B100;
         // cmp x12, x10
         if (ArmCondition.NE) goto B21;
 
-    B26:
-        if (x8 == 0) goto B100;
-        goto B30;
+    B106:
+        if (x8 == 0) goto B125;
+        goto B107;
 
     B28:
 
     B29:
-        if (x8 == 0) goto B100;
+        if (x8 == 0) goto B125;
 
-    B30:
-        // cmp w27, w9
-        if (ArmCondition.GE) goto B58;
-        if (x9 == 0) goto B100;
+    B107:
+        // cmp w21, w9
+        if (ArmCondition.GE) goto B124;
+        if (x9 == 0) goto B125;
         if (w10 == 0) goto B49;
         // cmp w10, #1
         if (ArmCondition.NE) goto B29;
 
-    B35:
-        // cmp w27, w9
-        if (ArmCondition.HS) goto B101;
-        if (x9 == 0) goto B100;
-        if (x10 == 0) goto B100;
-        // cmp x19, w10, sxtw
+    B108:
+        // cmp w21, w9
+        if (ArmCondition.HS) goto B100;
+        if (x9 == 0) goto B125;
+        if (x10 == 0) goto B125;
+        // cmp x25, w10, sxtw
         if (ArmCondition.GE) goto B28;
-        if (x8 == 0) goto B100;
-        if (x0 == 0) goto B100;
+        if (x8 == 0) goto B125;
+        if (x0 == 0) goto B125;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x10 == 0) goto B100;
-        if (x8 == 0) goto B100;
-        // cmp w24, w9
-        if (ArmCondition.HS) goto B101;
-        // cmp w10, w9
-        if (ArmCondition.HS) goto B101;
-        // cmp w10, w9
-        if (ArmCondition.HS) goto B101;
-        // cmp w10, w9
-        if (ArmCondition.HS) goto B101;
-        if (x8 != 0) goto B35;
-        goto B100;
+        if (x9 == 0) goto B125;
+        if (x10 == 0) goto B125;
+        // cmp w24, w8
+        if (ArmCondition.HS) goto B100;
+        // cmp w10, w8
+        if (ArmCondition.HS) goto B100;
+        // cmp w10, w8
+        if (ArmCondition.HS) goto B100;
+        // cmp w10, w8
+        if (ArmCondition.HS) goto B100;
+        if (x8 != 0) goto B108;
+        goto B125;
 
     B49:
-        if (x8 == 0) goto B100;
-        if (x0 == 0) goto B100;
+        if (x8 == 0) goto B125;
+        if (x0 == 0) goto B125;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x10 == 0) goto B100;
-        if (x8 == 0) goto B100;
-        // cmp w11, w9
-        if (ArmCondition.HS) goto B101;
-        // cmp w11, w9
-        if (ArmCondition.HS) goto B101;
-        // cmp w11, w9
-        if (ArmCondition.HS) goto B101;
-        // cmp w10, w9
-        if (ArmCondition.HS) goto B101;
+        if (x9 == 0) goto B125;
+        if (x11 == 0) goto B125;
+        // cmp w12, w8
+        if (ArmCondition.HS) goto B100;
+        // cmp w11, w8
+        if (ArmCondition.HS) goto B100;
+        // cmp w11, w8
+        if (ArmCondition.HS) goto B100;
+        // cmp w10, w8
+        if (ArmCondition.HS) goto B100;
         goto B29;
 
-    B58:
-        if (x11 == 0) goto B100;
+    B124:
+        if (x11 == 0) goto B125;
 
     B60:
         // cmp w12, #0
         // cmp x8, w13, sxtw
-        if (ArmCondition.GE) goto B70;
+        if (ArmCondition.GE) goto B126;
         // cmp x9, x12
-        if (ArmCondition.HS) goto B101;
-        if (x11 == 0) goto B100;
+        if (ArmCondition.HS) goto B100;
+        if (x11 == 0) goto B125;
         // cmp x12, x13
-        if (ArmCondition.HS) goto B101;
-        if (x11 == 0) goto B100;
+        if (ArmCondition.HS) goto B100;
+        if (x11 == 0) goto B125;
         // cmp x12, x13
-        if (ArmCondition.HS) goto B101;
-        if (x11 == 0) goto B100;
+        if (ArmCondition.HS) goto B100;
+        if (x11 == 0) goto B125;
         // cmp x12, x13
-        if (ArmCondition.HS) goto B101;
+        if (ArmCondition.HS) goto B100;
         if (x11 != 0) goto B60;
-        goto B100;
 
-    B70:
-        if (x8 == 0) goto B100;
-        // cmp w12, #6
-        if (ArmCondition.LT) goto B80;
-
-    B73:
-        // cmp x9, x10
-        if (ArmCondition.HS) goto B101;
-        // cmp x2, x10
-        if (ArmCondition.HS) goto B101;
-        // cmp x3, x10
-        if (ArmCondition.HS) goto B101;
-        // cmp x4, x10
-        if (ArmCondition.HS) goto B101;
-        // cmp x3, x10
-        if (ArmCondition.HS) goto B101;
-        // cmp x2, x10
-        if (ArmCondition.HS) goto B101;
-        // cmp x12, x9
-        if (ArmCondition.NE) goto B73;
-
-    B80:
-        if (x0 == 0) goto B100;
-        UnityEngine.Mesh.set_vertices(/* … */);
-        if (x0 == 0) goto B100;
-        UnityEngine.Mesh.set_uv(/* … */);
-        if (x0 == 0) goto B100;
-        UnityEngine.Mesh.set_triangles(/* … */);
-        if (x0 == 0) goto B100;
-        UnityEngine.Mesh.set_colors32(/* … */);
-        if (w8 != 0) goto B86;
+    B125:
         UnresolvedCall();
 
-    B86:
-        if (w8 != 0) goto B88;
+    B126:
+        if (x13 == 0) goto B125;
+        // cmp w11, #6
+        if (ArmCondition.LT) goto B80;
+
+    B129:
+        // cmp x8, x11
+        if (ArmCondition.HS) goto B100;
+        // cmp x2, x11
+        if (ArmCondition.HS) goto B100;
+        // cmp x3, x11
+        if (ArmCondition.HS) goto B100;
+        // cmp x4, x11
+        if (ArmCondition.HS) goto B100;
+        // cmp x3, x11
+        if (ArmCondition.HS) goto B100;
+        // cmp x2, x11
+        if (ArmCondition.HS) goto B100;
+        // cmp x12, x8
+        if (ArmCondition.NE) goto B129;
+
+    B80:
+        if (x0 == 0) goto B125;
+        UnityEngine.Mesh.set_vertices(/* … */);
+        if (x0 == 0) goto B125;
+        UnityEngine.Mesh.set_uv(/* … */);
+        if (x0 == 0) goto B125;
+        UnityEngine.Mesh.set_triangles(/* … */);
+        if (x0 == 0) goto B125;
+        UnityEngine.Mesh.set_colors32(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B137;
+        UnresolvedCall();
+
+    B137:
+        if ((w8 & (1UL << 0)) != 0) goto B88;
         UnresolvedCall();
 
     B88:
-        if (x20 == 0) goto B100;
+        if (x20 == 0) goto B125;
         UnityEngine.Mesh.set_bounds(/* … */);
-        if (x0 == 0) goto B100;
+        if (x0 == 0) goto B125;
         UnityEngine.Mesh.set_vertices(/* … */);
-        if (x0 == 0) goto B100;
+        if (x0 == 0) goto B125;
         UnityEngine.Mesh.set_uv(/* … */);
-        if (x0 == 0) goto B100;
+        if (x0 == 0) goto B125;
         UnityEngine.Mesh.set_triangles(/* … */);
-        if (x0 == 0) goto B100;
+        if (x0 == 0) goto B125;
         UnityEngine.Mesh.set_colors32(/* … */);
-        if (w8 == 0) goto B98;
-        if (w8 == 0) goto B99;
+        if ((w8 & (1UL << 0)) == 0) goto B143;
+        if ((w8 & (1UL << 0)) == 0) goto B144;
 
-    B95:
-        if (x19 == 0) goto B100;
+    B141:
+        if (x19 != 0) goto B96;
+        goto B125;
+
+    B143:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B141;
+
+    B144:
+        UnresolvedCall();
+        if (x19 == 0) goto B125;
 
     B96:
         UnityEngine.Mesh.set_bounds(/* … */);
 
-    B97:
+    B145:
         return;
 
-    B98:
-        UnresolvedCall();
-        if (w8 != 0) goto B95;
-
-    B99:
-        UnresolvedCall();
-        if (x19 != 0) goto B96;
-
     B100:
-        UnresolvedCall();
-
-    B101:
         UnresolvedCall();
     }
 
@@ -1130,11 +1108,11 @@ class ProFlareBatch
         if (x21 == 0) goto B24;
         UnityEngine.Camera.set_fieldOfView(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B12:
-        if (x22 == 0) goto B24;
+    B27:
+        if (x0 == 0) goto B24;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B24;
         UnresolvedCall();
@@ -1267,10 +1245,6 @@ class ProFlareBatch
         if (x0 == 0) goto B31;
         goto B8;
 
-    B5:
-        if (x23 == 0) goto B31;
-        UnityEngine.Transform.set_position(/* … */);
-
     B7:
         if (x0 == 0) goto B31;
 
@@ -1284,7 +1258,8 @@ class ProFlareBatch
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B31;
         if (x27 == 0) goto B31;
-        if (w8 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
         if (x0 == 0) goto B31;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B31;
@@ -1295,7 +1270,8 @@ class ProFlareBatch
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B31;
         if (x8 == 0) goto B31;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x8 == 0) goto B31;
         if (x0 == 0) goto B31;
         _ = UnityEngine.Component.transform;
@@ -1305,9 +1281,13 @@ class ProFlareBatch
         if (x8 == 0) goto B31;
         if (x0 == 0) goto B31;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
-        goto B5;
+
+    B36:
+        if (x0 == 0) goto B31;
+        UnityEngine.Transform.set_position(/* … */);
+        goto B7;
 
     B30:
         return;
@@ -1324,7 +1304,7 @@ class ProFlareBatch
 
     B2:
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 != 0) goto B15;
+        if (w0 != 0) goto B32;
 
     B3:
         if (w8 == 0) goto B19;
@@ -1343,15 +1323,13 @@ class ProFlareBatch
     B7:
         if (x0 == 0) goto B28;
         _ = UnityEngine.Renderer.sharedMaterial;
-        if (w8 == 0) goto B25;
+        if (w9 == 0) goto B34;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B26;
+        if (w0 != 0) goto B35;
 
-    B10:
-        if (w8 == 0) goto B12;
-
-    B11:
-        Rendering.ProFlareBatch.ReBuildGeometry(/* … */);
+    B31:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B36;
 
     B12:
         return;
@@ -1367,8 +1345,8 @@ class ProFlareBatch
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B3;
 
-    B15:
-        if (w8 != 0) goto B17;
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
@@ -1395,18 +1373,23 @@ class ProFlareBatch
         if (x0 == 0) goto B28;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B11;
-        goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
+        goto B36;
 
-    B25:
+    B34:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B31;
 
-    B26:
+    B35:
         Rendering.ProFlareBatch.CreateMat(/* … */);
-        if (w8 != 0) goto B11;
-        goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
+
+    B36:
+        Rendering.ProFlareBatch.ReBuildGeometry(/* … */);
+        return;
 
     B28:
         UnresolvedCall();
@@ -1414,15 +1397,15 @@ class ProFlareBatch
 
     private void Update2()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B89;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B89:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
 
     B3:
         return;
@@ -1433,7 +1416,7 @@ class ProFlareBatch
 
     B6:
 
-    B7:
+    B90:
 
     B8:
         if (x0 == 0) goto B88;
@@ -1460,16 +1443,19 @@ class ProFlareBatch
         if (x0 == 0) goto B88;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B88;
-        if (x27 == 0) goto B88;
-        if (w9 == 0) goto B8;
-        if (w9 != 0) goto B8;
-        if (w8 == 0) goto B36;
         if (x22 == 0) goto B88;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B103;
+        if (x28 == 0) goto B88;
         if (x0 == 0) goto B88;
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B88;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B30;
         if (x0 == 0) goto B88;
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B88;
@@ -1480,18 +1466,14 @@ class ProFlareBatch
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B88;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B38;
+        if ((w8 & (1UL << 0)) == 0) goto B98;
         if (w8 == 0) goto B39;
 
     B34:
-        if (x0 != 0) goto B40;
+        if (x0 != 0) goto B99;
         goto B88;
 
-    B36:
-        if (w8 != 0) goto B50;
-        goto B8;
-
-    B38:
+    B98:
         UnresolvedCall();
         if (w8 != 0) goto B34;
 
@@ -1499,55 +1481,52 @@ class ProFlareBatch
         UnresolvedCall();
         if (x0 == 0) goto B88;
 
-    B40:
+    B99:
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B53;
-        if (w8 == 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        if (w8 != 0) goto B42;
+        UnresolvedCall();
 
     B42:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B44;
+        if (ArmCondition.LE) goto B101;
         goto B47;
 
-    B44:
-        if (w8 != 0) goto B46;
+    B101:
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
 
     B46:
 
     B47:
         UnityEngine.LayerMask.op_Implicit(/* … */);
-        if (w8 != 0) goto B49;
+        if (w8 != 0) goto B102;
         UnresolvedCall();
 
-    B49:
+    B102:
         UnityEngine.Physics.Raycast(/* … */);
         // cmp w0, #0
-        if (w8 == 0) goto B8;
 
-    B50:
+    B103:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (w8 == 0) goto B55;
         _ = UnityEngine.Application.isPlaying;
         if (w0 == 0) goto B8;
-        goto B56;
-
-    B53:
-        UnresolvedCall();
-        if (w8 != 0) goto B42;
-
-    B54:
-        UnresolvedCall();
-        goto B42;
+        goto B105;
 
     B55:
         UnresolvedCall();
         _ = UnityEngine.Application.isPlaying;
         if (w0 == 0) goto B8;
 
-    B56:
-        if (x22 == 0) goto B88;
-        if (x26 == 0) goto B88;
-        if (w8 == 0) goto B64;
+    B105:
+        if (x28 == 0) goto B88;
+        if (x23 == 0) goto B88;
+        if ((w8 & (1UL << 0)) == 0) goto B64;
         if (x0 == 0) goto B88;
         UnityEngine.Texture2D.GetPixel(/* … */);
         // fcmp s3, s14
@@ -1559,45 +1538,51 @@ class ProFlareBatch
 
     B62:
         // fcmp s0, s14
-        if (ArmCondition.LE) goto B7;
+        if (ArmCondition.LE) goto B90;
         goto B6;
 
     B64:
         // fcmp s8, #0.0
-        if (ArmCondition.PL) goto B72;
+        if (ArmCondition.PL) goto B112;
         if (x0 == 0) goto B88;
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B88;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B69;
+        if ((w8 & (1UL << 0)) != 0) goto B111;
         UnresolvedCall();
 
-    B69:
+    B111:
         if (w8 != 0) goto B71;
         UnresolvedCall();
 
     B71:
 
-    B72:
-        if (w8 == 0) goto B78;
-        if (x23 == 0) goto B88;
+    B112:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B115;
+        if (x0 == 0) goto B88;
         UnityEngine.Transform.LookAt(/* … */);
         if (x0 == 0) goto B88;
         _ = UnityEngine.Camera.farClipPlane;
         goto B83;
 
+    B115:
+        if (w9 == 0) goto B118;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B81;
+        goto B83;
+
     B76:
         // fcmp s0, s14
-        if (ArmCondition.LE) goto B7;
+        if (ArmCondition.LE) goto B90;
         goto B6;
 
-    B78:
-        if (w8 != 0) goto B80;
+    B118:
         UnresolvedCall();
-
-    B80:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B83;
+
+    B81:
         if (x0 == 0) goto B88;
         UnityEngine.Transform.LookAt(/* … */);
 
@@ -1611,7 +1596,7 @@ class ProFlareBatch
         UnityEngine.Texture2D.ReadPixels(/* … */);
         if (x0 == 0) goto B88;
         UnityEngine.Texture2D.Apply(/* … */);
-        goto B7;
+        goto B90;
 
     B88:
         UnresolvedCall();
@@ -1636,7 +1621,7 @@ class ProFlareBatch
         UnityEngine.Mesh.set_vertices(/* … */);
         if (x0 == 0) goto B15;
         UnityEngine.Mesh.set_colors32(/* … */);
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B19;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B14;
 
@@ -1654,7 +1639,7 @@ class ProFlareBatch
     B12:
         return;
 
-    B13:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
@@ -1669,7 +1654,7 @@ class ProFlareBatch
 
     private void UpdateGeometry()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B315;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1678,22 +1663,22 @@ class ProFlareBatch
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
+    B315:
+        if (w9 == 0) goto B319;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B7;
+        if (w8 == 0) goto B320;
 
-    B4:
-        if (x20 == 0) goto B313;
+    B317:
+        if (x0 == 0) goto B313;
         TailCall(UnityEngine.Renderer.set_enabled);
 
-    B6:
+    B319:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B4;
+        if (w8 != 0) goto B317;
 
-    B7:
-        if (w8 == 0) goto B11;
+    B320:
+        if (w9 == 0) goto B322;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B12;
 
@@ -1702,7 +1687,7 @@ class ProFlareBatch
         if (x0 != 0) goto B13;
         goto B313;
 
-    B11:
+    B322:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B9;
@@ -1745,91 +1730,84 @@ class ProFlareBatch
         if (x23 == 0) goto B313;
         UnityEngine.Camera.WorldToViewportPoint(/* … */);
         // fcmp s2, #0.0
-        if (ArmCondition.LE) goto B32;
+        if (ArmCondition.LE) goto B326;
         // fcmp s1, #0.0
-        if (ArmCondition.PL) goto B32;
+        if (ArmCondition.PL) goto B326;
         // fcmp s1, #0.0
-        if (ArmCondition.LE) goto B32;
-        // fcmp s0, s13
+        if (ArmCondition.LE) goto B326;
+        // fcmp s0, s1
 
-    B32:
-        // fcmp s15, #0.0
-        // fcmp s15, s2
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B34;
-        // fcmp s16, #0.0
-        if (ArmCondition.MI) goto B35;
+    B326:
+        // fcmp s13, #0.0
+        // fcmp s13, s1
+        // fcmp s15, s1
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B328;
+        if ((w8 & (1UL << 0)) != 0) goto B329;
 
-    B34:
+    B328:
+        // fcmp s13, s9
+        // tst w9, #1
         // fcmp s15, s9
         // tst w8, #1
-        // fcmp s16, s9
-        // fcmp s16, #0.0
         // fcmp s1, s2
-        // fcmp s0, s13
+        // fcmp s0, s4
         // fcmp s0, #0.0
 
-    B35:
-        // fcmp s15, s1
-        if (ArmCondition.LE) goto B39;
-        // fcmp s0, #0.0
-        if (ArmCondition.LE) goto B39;
-        // fcmp s15, s2
-        if (ArmCondition.PL) goto B39;
-        // fcmp s1, s2
+    B329:
+        // fcmp s13, s2
+        if (ArmCondition.LE) goto B333;
+        // fcmp s1, #0.0
+        if (ArmCondition.LE) goto B333;
+        // fcmp s13, s3
+        if (ArmCondition.PL) goto B333;
+        // fcmp s2, s3
 
-    B39:
+    B333:
         // fcmp s15, s3
-        if (ArmCondition.LE) goto B41;
-        // fcmp s15, s0
-        if (ArmCondition.GT) goto B43;
-
-    B41:
-        // fcmp s5, s4
-        if (ArmCondition.GT) goto B44;
-        goto B51;
-
-    B43:
-        // fcmp s16, s0
-        // fcmp s5, s4
-        if (ArmCondition.LE) goto B51;
-
-    B44:
+        // fcmp s13, s4
+        // fcmp s13, s3
+        // fcmp s6, s1
+        if (ArmCondition.LE) goto B339;
         // fcmp s6, s5
-        if (ArmCondition.LE) goto B51;
-        // fcmp s4, s5
-        // ccmp w8, #0, #0, mi
-        if (ArmCondition.NE) goto B51;
-        // fcmp s16, s3
-        // fcmp s16, s5
+        if (ArmCondition.LE) goto B339;
+        // fcmp s6, s5
+        if ((w8 & (1UL << 0)) != 0) goto B339;
         // fcmp s15, s3
+        // fcmp s15, s4
+        // fcmp s13, s3
         if (ArmCondition.MI) goto B48;
-        // fcmp s15, s9
+        // fcmp s13, s9
 
     B48:
-        if (w8 == 0) goto B50;
-        // fcmp s16, s9
+        if (w8 == 0) goto B338;
+        // fcmp s15, s9
 
-    B50:
-        // fcmp s3, s4
+    B338:
+        // fcmp s3, s5
 
-    B51:
+    B339:
         if (x0 == 0) goto B313;
         UnityEngine.AnimationCurve.Evaluate(/* … */);
-        if (w8 == 0) goto B66;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B347;
         if (x0 == 0) goto B313;
         _ = UnityEngine.Transform.forward;
         if (x0 == 0) goto B313;
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B313;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B163;
-        if (w8 == 0) goto B164;
+        if ((w8 & (1UL << 0)) != 0) goto B343;
+        UnresolvedCall();
+
+    B343:
+        if (w8 != 0) goto B58;
+        UnresolvedCall();
 
     B58:
         // fcmp s3, s4
         if (ArmCondition.MI) goto B62;
-        // fcmp s0, s13
+        // fcmp s0, s1
         // fcmp s0, s2
         if (w8 != 0) goto B61;
         UnresolvedCall();
@@ -1841,13 +1819,15 @@ class ProFlareBatch
         // fcmp s4, s0
         // fcmp s4, s1
         // fcmp s1, s0
-        if (ArmCondition.GT) goto B66;
-        if (w8 == 0) goto B66;
+        if (ArmCondition.GT) goto B347;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B347;
         if (x0 == 0) goto B313;
         UnityEngine.AnimationCurve.Evaluate(/* … */);
 
-    B66:
-        if (w8 == 0) goto B72;
+    B347:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B351;
         if (x0 == 0) goto B313;
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B313;
@@ -1855,16 +1835,18 @@ class ProFlareBatch
         if (x0 == 0) goto B313;
         _ = UnityEngine.Transform.forward;
         // fcmp s3, s0
-        if (ArmCondition.PL) goto B72;
+        if (ArmCondition.PL) goto B350;
 
-    B72:
-        if (w8 != 0) goto B75;
+    B350:
+
+    B351:
         if (x25 == 0) goto B75;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         _ = UnityEngine.Time.deltaTime;
-        // fcmp s0, s13
+        // fcmp s0, s8
         // fcmp s0, #0.0
         _ = UnityEngine.Time.deltaTime;
-        // fcmp s0, s13
+        // fcmp s0, s8
         // fcmp s0, #0.0
 
     B75:
@@ -1888,41 +1870,33 @@ class ProFlareBatch
     B82:
         if (x0 == 0) goto B313;
         _ = UnityEngine.Transform.localPosition;
-        if (w8 != 0) goto B85;
+        if ((w8 & (1UL << 0)) != 0) goto B85;
         // cmp w8, #0
 
     B85:
         if (x0 == 0) goto B313;
         goto B90;
 
-    B87:
+    B355:
 
-    B88:
-
-    B89:
+    B356:
         _ = UnityEngine.Time.time;
         if (x0 == 0) goto B313;
 
     B90:
         // cmp w23, w8
-        if (ArmCondition.GE) goto B153;
+        if (ArmCondition.GE) goto B393;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w21 == 0) goto B99;
+        if (w21 == 0) goto B363;
         if (x27 == 0) goto B313;
-        if (w8 == 0) goto B114;
+        if (w8 == 0) goto B368;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B129;
+        if (ArmCondition.NE) goto B379;
         if (x8 == 0) goto B313;
         if (x25 == 0) goto B117;
         // cmp w10, #1
-        if (ArmCondition.LT) goto B118;
-        goto B105;
-
-    B99:
-        if (x27 == 0) goto B313;
-        // cmp w8, #2
-        if (w9 != 0) goto B130;
-        goto B131;
+        if (ArmCondition.LT) goto B374;
+        goto B358;
 
     B102:
 
@@ -1932,90 +1906,124 @@ class ProFlareBatch
         // cmp w13, #0
         // cmp w12, #0
         // cmp w10, w9
-        if (ArmCondition.EQ) goto B118;
+        if (ArmCondition.EQ) goto B374;
 
-    B105:
+    B358:
         if (x11 == 0) goto B313;
-        if (w12 == 0) goto B111;
-        if (w12 == 0) goto B109;
+        // cmp w12, #1
+        if (ArmCondition.NE) goto B361;
+        // cmp w12, #1
+        if (ArmCondition.NE) goto B109;
         goto B110;
 
     B109:
 
     B110:
 
-    B111:
-        if (w12 == 0) goto B104;
-        if (w12 == 0) goto B102;
+    B361:
+        // cmp w12, #1
+        if (ArmCondition.NE) goto B104;
+        // cmp w12, #1
+        if (ArmCondition.NE) goto B102;
         goto B103;
 
-    B114:
-        if (w8 == 0) goto B122;
-        if (w8 == 0) goto B120;
-        goto B121;
+    B363:
+        if (x27 == 0) goto B313;
+        // cmp w8, #2
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B380;
+
+    B365:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B127;
+
+    B366:
+        // cmp w9, #0
+        if (x25 != 0) goto B381;
+        goto B313;
+
+    B368:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B372;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B376;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B377;
+        goto B373;
+
+    B372:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B377;
+
+    B373:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B120;
+        goto B378;
 
     B117:
         // cmp w10, #1
         if (ArmCondition.GE) goto B312;
 
-    B118:
-        if (w9 != 0) goto B130;
-        goto B131;
+    B374:
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B380;
+        goto B365;
+
+    B376:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B373;
+
+    B377:
+        if (x25 != 0) goto B128;
+        goto B313;
 
     B120:
 
-    B121:
+    B378:
+        if (x25 == 0) goto B313;
 
-    B122:
-        if (w8 == 0) goto B127;
-        if (w8 == 0) goto B125;
-        goto B126;
+    B128:
+        // cmp w9, #0
+        // cmp w9, #0
 
-    B125:
+    B379:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B365;
 
-    B126:
+    B380:
+        // cmp w9, #0
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B366;
 
     B127:
         if (x25 == 0) goto B313;
-        // cmp w9, #0
-        // cmp w9, #0
 
-    B129:
-        if (w9 == 0) goto B131;
-
-    B130:
-        // cmp w9, #0
-
-    B131:
-        if (w9 == 0) goto B133;
-        // cmp w9, #0
-
-    B133:
-        if (x25 == 0) goto B313;
+    B381:
         // fcmp s0, #0.0
         // cmp w10, #0
         // cmp w9, #0
-        // cmp w9, #0
-        // cmp w21, #0
-        if (w21 == 0) goto B89;
-        if (w8 == 0) goto B149;
+        // tst w21, w9
+        if (w21 == 0) goto B356;
+        if (w8 == 0) goto B387;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B89;
+        if (ArmCondition.NE) goto B355;
         if (x8 == 0) goto B313;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B88;
-        goto B141;
+        if (ArmCondition.LT) goto B392;
+        goto B383;
 
     B140:
-        if (ArmCondition.EQ) goto B87;
+        if (ArmCondition.EQ) goto B391;
 
-    B141:
-        if (w20 == 0) goto B147;
+    B383:
+        if (w26 == 0) goto B147;
         if (x24 == 0) goto B313;
-        if (w8 == 0) goto B145;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B386;
 
-    B145:
-        if (w8 == 0) goto B140;
+    B386:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B140;
         UnresolvedCall();
         goto B140;
 
@@ -2023,44 +2031,46 @@ class ProFlareBatch
         if (x24 == 0) goto B313;
         goto B140;
 
-    B149:
-        if (w8 == 0) goto B151;
+    B387:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B389;
 
-    B151:
-        if (w8 == 0) goto B89;
+    B389:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B356;
         UnresolvedCall();
-        goto B89;
+        goto B355;
 
-    B153:
-        if (w8 == 0) goto B155;
+    B391:
+
+    B392:
+        goto B356;
+
+    B393:
+        if ((w8 & (1UL << 0)) == 0) goto B394;
         goto B177;
 
-    B155:
-        if (w8 == 0) goto B177;
+    B394:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B177;
         if (x25 == 0) goto B313;
-        if (w8 == 0) goto B165;
-        if (w8 == 0) goto B171;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B165;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B171;
         if (w20 == 0) goto B168;
         // cmp w20, #1
         if (ArmCondition.EQ) goto B169;
         // cmp w20, #3
-        if (ArmCondition.NE) goto B175;
+        if (ArmCondition.NE) goto B397;
         goto B176;
-
-    B163:
-        UnresolvedCall();
-        if (w8 != 0) goto B58;
-
-    B164:
-        UnresolvedCall();
-        goto B58;
 
     B165:
         // cmp w20, #3
         if (ArmCondition.EQ) goto B176;
         // cmp w20, #1
         if (ArmCondition.EQ) goto B169;
-        if (w20 != 0) goto B175;
+        if (w20 != 0) goto B397;
 
     B168:
 
@@ -2068,21 +2078,21 @@ class ProFlareBatch
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, #0.0
         if (ArmCondition.PL) goto B173;
-        goto B175;
+        goto B397;
 
     B171:
         // cmp w20, #3
         if (ArmCondition.NE) goto B174;
-        goto B175;
+        goto B397;
 
     B173:
-        goto B175;
+        goto B397;
 
     B174:
 
-    B175:
+    B397:
         _ = UnityEngine.Time.deltaTime;
-        // fcmp s0, s13
+        // fcmp s0, s1
         // fcmp s0, #0.0
         // cmp w20, #2
 
@@ -2091,12 +2101,12 @@ class ProFlareBatch
     B177:
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B180;
-        if (w8 == 0) goto B180;
-        goto B16;
+        if (ArmCondition.LE) goto B400;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B400;
 
-    B180:
-        if (w8 != 0) goto B16;
+    B400:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         // cmp w9, w8
         if (ArmCondition.LT) goto B16;
         if (w8 != 0) goto B184;
@@ -2120,19 +2130,15 @@ class ProFlareBatch
         if (ArmCondition.GE) goto B310;
         if (x9 == 0) goto B313;
         if (x28 == 0) goto B313;
-        if (w9 == 0) goto B197;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B402;
         if (x0 == 0) goto B313;
         _ = UnityEngine.Transform.localScale;
         if (x8 == 0) goto B313;
-        // cmp w23, w9
-        if (ArmCondition.LO) goto B198;
-        goto B311;
 
-    B197:
+    B402:
         // cmp w23, w9
         if (ArmCondition.HS) goto B311;
-
-    B198:
         if (x9 == 0) goto B313;
         if (w10 == 0) goto B260;
         // cmp w10, #1
@@ -2146,16 +2152,21 @@ class ProFlareBatch
         // cmp x22, w11, sxtw
         if (ArmCondition.GE) goto B187;
         if (x11 == 0) goto B313;
-        if (w12 == 0) goto B220;
-        if (w8 != 0) goto B210;
+        // cmp w12, #1
+        if (ArmCondition.NE) goto B220;
+        if ((w9 & (1UL << 0)) != 0) goto B210;
         UnresolvedCall();
 
     B210:
         if (x22 == 0) goto B313;
         // cmp w28, w8
         if (ArmCondition.HS) goto B311;
-        if (x9 == 0) goto B313;
-        // cmp w10, w11
+        if ((w9 & (1UL << 0)) != 0) goto B408;
+        UnresolvedCall();
+
+    B408:
+        if (x22 == 0) goto B313;
+        // cmp w9, w10
         if (ArmCondition.HS) goto B311;
         if (x9 == 0) goto B313;
         // cmp w10, w11
@@ -2169,12 +2180,12 @@ class ProFlareBatch
     B220:
         if (x10 == 0) goto B313;
         // fcmp s0, #0.0
-        if (ArmCondition.MI) goto B223;
+        if (ArmCondition.MI) goto B410;
         // fcmp s0, #0.0
         if (ArmCondition.PL) goto B226;
 
-    B223:
-        if (w9 != 0) goto B225;
+    B410:
+        if ((w9 & (1UL << 0)) != 0) goto B225;
         UnresolvedCall();
 
     B225:
@@ -2189,20 +2200,22 @@ class ProFlareBatch
         if (ArmCondition.HS) goto B311;
         if (x9 == 0) goto B313;
         UnresolvedCall();
-        if (w8 == 0) goto B237;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B413;
         // cmp w8, w0, lsr #24
-        if (ArmCondition.GT) goto B234;
+        if (ArmCondition.GT) goto B412;
         // cmp w9, w8
-        if (ArmCondition.GE) goto B237;
+        if (ArmCondition.GE) goto B413;
 
-    B234:
-        if (w8 != 0) goto B236;
+    B412:
+        if ((w8 & (1UL << 0)) != 0) goto B236;
         UnresolvedCall();
 
     B236:
 
-    B237:
-        if (w8 == 0) goto B239;
+    B413:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B239;
 
     B239:
         if (x8 == 0) goto B313;
@@ -2210,16 +2223,16 @@ class ProFlareBatch
         if (ArmCondition.HS) goto B311;
         if (x8 == 0) goto B313;
         if (x8 == 0) goto B313;
-        if (w8 != 0) goto B250;
+        if ((w8 & (1UL << 0)) != 0) goto B250;
         UnresolvedCall();
-        if (x8 == 0) goto B313;
-        // cmp w28, w9
+        if (x9 == 0) goto B313;
+        // cmp w28, w8
         if (ArmCondition.HS) goto B311;
-        // cmp w10, w9
+        // cmp w10, w8
         if (ArmCondition.HS) goto B311;
-        // cmp w10, w9
+        // cmp w10, w8
         if (ArmCondition.HS) goto B311;
-        // cmp w10, w9
+        // cmp w10, w8
         if (ArmCondition.HS) goto B311;
 
     B250:
@@ -2240,16 +2253,21 @@ class ProFlareBatch
 
     B260:
         if (x9 == 0) goto B313;
-        if (w9 == 0) goto B273;
-        if (w8 != 0) goto B264;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B273;
+        if ((w9 & (1UL << 0)) != 0) goto B264;
         UnresolvedCall();
 
     B264:
         if (x22 == 0) goto B313;
         // cmp w21, w8
         if (ArmCondition.HS) goto B311;
-        if (x10 == 0) goto B313;
-        // cmp w11, w12
+        if ((w9 & (1UL << 0)) != 0) goto B426;
+        UnresolvedCall();
+
+    B426:
+        if (x22 == 0) goto B313;
+        // cmp w10, w11
         if (ArmCondition.HS) goto B311;
         if (x10 == 0) goto B313;
         // cmp w11, w12
@@ -2264,12 +2282,12 @@ class ProFlareBatch
         if (ArmCondition.HS) goto B311;
         if (x9 == 0) goto B313;
         // fcmp s0, #0.0
-        if (ArmCondition.MI) goto B277;
+        if (ArmCondition.MI) goto B428;
         // fcmp s0, #0.0
         if (ArmCondition.PL) goto B280;
 
-    B277:
-        if (w9 != 0) goto B279;
+    B428:
+        if ((w9 & (1UL << 0)) != 0) goto B279;
         UnresolvedCall();
 
     B279:
@@ -2280,20 +2298,22 @@ class ProFlareBatch
         if (ArmCondition.HS) goto B311;
         if (x8 == 0) goto B313;
         UnresolvedCall();
-        if (w8 == 0) goto B288;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B431;
         // cmp w8, w0, lsr #24
-        if (ArmCondition.GT) goto B285;
+        if (ArmCondition.GT) goto B430;
         // cmp w9, w8
-        if (ArmCondition.GE) goto B288;
+        if (ArmCondition.GE) goto B431;
 
-    B285:
-        if (w8 != 0) goto B287;
+    B430:
+        if ((w8 & (1UL << 0)) != 0) goto B287;
         UnresolvedCall();
 
     B287:
 
-    B288:
-        if (w8 == 0) goto B290;
+    B431:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B290;
 
     B290:
         if (x8 == 0) goto B313;
@@ -2301,7 +2321,7 @@ class ProFlareBatch
         if (ArmCondition.HS) goto B311;
         if (x8 == 0) goto B313;
         if (x8 == 0) goto B313;
-        if (w8 != 0) goto B301;
+        if ((w8 & (1UL << 0)) != 0) goto B301;
         UnresolvedCall();
         if (x8 == 0) goto B313;
         // cmp w21, w9

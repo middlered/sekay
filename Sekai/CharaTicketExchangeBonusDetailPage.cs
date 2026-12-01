@@ -35,12 +35,12 @@ class CharaTicketExchangeBonusDetailPage
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -49,12 +49,12 @@ class CharaTicketExchangeBonusDetailPage
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -65,12 +65,12 @@ class CharaTicketExchangeBonusDetailPage
         UnresolvedCall();
         if (x8 == 0) goto B5;
         if (x8 == 0) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -79,12 +79,12 @@ class CharaTicketExchangeBonusDetailPage
     B23:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -413,10 +413,10 @@ class CharaTicketExchangeBonusDetailPage
 
     public void SetupConfirmTextSize(bool hasCard)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B5;
         // cmp x9, x8

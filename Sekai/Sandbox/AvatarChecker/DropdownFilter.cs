@@ -104,20 +104,20 @@ class DropdownFilter
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B19;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B8:
-        if (x21 != 0) goto B12;
-        if (w9 != 0) goto B11;
+    B20:
+        if (x1 != 0) goto B22;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B11:
+    B21:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B22:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();

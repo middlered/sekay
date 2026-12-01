@@ -52,10 +52,8 @@ class MeshLightGroup
     B16:
         goto B19;
 
-    B17:
-
-    B18:
-        // cmp x24, x27
+    B45:
+        // cmp x24, x28
         if (ArmCondition.EQ) goto B6;
 
     B19:
@@ -72,20 +70,20 @@ class MeshLightGroup
         UnresolvedCall();
         CallIndirect(x8);
         if (x0 != 0) goto B27;
-        goto B18;
+        goto B45;
 
     B26:
         CallIndirect(x8);
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B45;
 
     B27:
         // cmp w11, w10
-        if (ArmCondition.LO) goto B18;
+        if (ArmCondition.LO) goto B45;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B18;
+        if (ArmCondition.NE) goto B45;
         // cmp x24, x8
-        if (ArmCondition.LO) goto B17;
-        UnresolvedCall();
+        if (ArmCondition.HS) goto B51;
+        goto B45;
 
     B31:
 
@@ -93,22 +91,22 @@ class MeshLightGroup
         if (x0 == 0) goto B43;
         Core.ShaderPropertyMetaControlGroup.GetControlGroup(/* … */);
         if (x0 == 0) goto B43;
-        if (x9 == 0) goto B38;
+        if (x9 == 0) goto B49;
 
     B36:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.EQ) goto B50;
         if (ArmCondition.NE) goto B36;
 
-    B38:
+    B49:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w0, #0
         if (ArmCondition.LE) goto B41;
         goto B43;
 
-    B40:
-        CallIndirect(x8);
+    B50:
+        CallIndirect(x9);
         // cmp w0, #0
         if (ArmCondition.GT) goto B43;
 
@@ -120,6 +118,9 @@ class MeshLightGroup
         return;
 
     B43:
+        UnresolvedCall();
+
+    B51:
         UnresolvedCall();
     }
 
@@ -167,10 +168,8 @@ class MeshLightGroup
     B16:
         goto B19;
 
-    B17:
-
-    B18:
-        // cmp x24, x27
+    B45:
+        // cmp x24, x28
         if (ArmCondition.EQ) goto B6;
 
     B19:
@@ -187,20 +186,20 @@ class MeshLightGroup
         UnresolvedCall();
         CallIndirect(x8);
         if (x0 != 0) goto B27;
-        goto B18;
+        goto B45;
 
     B26:
         CallIndirect(x8);
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B45;
 
     B27:
         // cmp w11, w10
-        if (ArmCondition.LO) goto B18;
+        if (ArmCondition.LO) goto B45;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B18;
+        if (ArmCondition.NE) goto B45;
         // cmp x24, x8
-        if (ArmCondition.LO) goto B17;
-        UnresolvedCall();
+        if (ArmCondition.HS) goto B51;
+        goto B45;
 
     B31:
 
@@ -208,22 +207,22 @@ class MeshLightGroup
         if (x0 == 0) goto B43;
         Core.ShaderPropertyMetaControlGroup.GetControlGroup(/* … */);
         if (x0 == 0) goto B43;
-        if (x9 == 0) goto B38;
+        if (x9 == 0) goto B49;
 
     B36:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.EQ) goto B50;
         if (ArmCondition.NE) goto B36;
 
-    B38:
+    B49:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w0, #0
         if (ArmCondition.LE) goto B41;
         goto B43;
 
-    B40:
-        CallIndirect(x8);
+    B50:
+        CallIndirect(x9);
         // cmp w0, #0
         if (ArmCondition.GT) goto B43;
 
@@ -235,6 +234,9 @@ class MeshLightGroup
         return;
 
     B43:
+        UnresolvedCall();
+
+    B51:
         UnresolvedCall();
     }
 

@@ -27,10 +27,10 @@ class MysekaiDeliveryGaugeContents
 
     public void HideAddDeliveryText()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.Hide);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -107,10 +107,10 @@ class MysekaiDeliveryGaugeContents
 
     private void SetupFill(float fillAmount)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -182,8 +182,8 @@ class MysekaiDeliveryGaugeContents
 
     public void UpdateFill(float endValue, float animationTime)
     {
-        // Generated implementations: 3, 104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 92 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -194,11 +194,11 @@ class MysekaiDeliveryGaugeContents
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B26:
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B4:
+    B27:
         // fcmp s0, s1
         // fcmp s0, s1
         // fcmp s1, s0
@@ -206,17 +206,13 @@ class MysekaiDeliveryGaugeContents
         return;
 
     B6:
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B30;
         DG.Tweening.TweenExtensions.Kill(/* … */);
-        if (x8 == 0) goto B11;
-        if (w8 != 0) goto B14;
-        goto B11;
+        if (x8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
 
-    B10:
-
-    B11:
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
+    B29:
+        if (w8 == 0) goto B31;
 
     B13:
         DG.Tweening.DOTween.Sequence(/* … */);
@@ -261,6 +257,13 @@ class MysekaiDeliveryGaugeContents
         DG.Tweening.DOTween.To(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         TailCall(DG.Tweening.TweenSettingsExtensions.Append);
+
+    B30:
+        if (w8 != 0) goto B13;
+
+    B31:
+        UnresolvedCall();
+        goto B13;
 
     B25:
         UnresolvedCall();

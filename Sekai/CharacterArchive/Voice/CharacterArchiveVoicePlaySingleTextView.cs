@@ -10,19 +10,19 @@ class CharacterArchiveVoicePlaySingleTextView
 
     private float GetMarqueeTargetWidth(RectTransform marqueeTarget)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Hide()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

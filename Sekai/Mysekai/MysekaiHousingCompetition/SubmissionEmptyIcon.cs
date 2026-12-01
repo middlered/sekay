@@ -5,11 +5,11 @@ class SubmissionEmptyIcon
 {
     static SubmissionEmptyIcon()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -20,19 +20,19 @@ class SubmissionEmptyIcon
 
     public void Dispose()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UITextureLoader.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnDestroy()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UITextureLoader.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -78,10 +78,10 @@ class SubmissionEmptyIcon
 
     private void UnloadIcon()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UITextureLoader.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

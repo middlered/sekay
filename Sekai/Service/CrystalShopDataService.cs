@@ -5,12 +5,12 @@ class CrystalShopDataService
 {
     public CrystalShopDataService()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.Service.ServiceBase..ctor);
     }
 
     public UniTask<UserShopItemResponse> Load(Action<APICore<EmptyRequest, UserShopItemResponse>> onFinish)
     {
-        // Async MoveNext: 1344 bytes, 71 blocks, 28 conditional branches.
+        // Async MoveNext: 1288 bytes, 68 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -18,17 +18,17 @@ class CrystalShopDataService
         // Async call: Sekai.GetUserCrystalShopAPI..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1456 bytes total.
+        // Generated implementations: 3, 1400 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

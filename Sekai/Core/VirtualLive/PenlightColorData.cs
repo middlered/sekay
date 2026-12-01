@@ -5,12 +5,12 @@ class PenlightColorData
 {
     static PenlightColorData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         MasterPenlightColorModel.CreateDummyModel(/* … */);
         UnresolvedCall();
         MasterSubGameCharacterPenlightColorModel.CreateDummyModel(/* … */);
@@ -155,15 +155,15 @@ class PenlightColorData
         _ = Character2DModel.Exist;
         if ((w0 & (1UL << 0)) == 0) goto B39;
         _ = Character2DModel.CharacterIconAssetBundleName;
-        if (w8 != 0) goto B36;
+        if (w9 != 0) goto B57;
         UnresolvedCall();
 
-    B36:
+    B57:
         AssetBundleNames.GetUIPartsCharacterIconAssetBundleName(/* … */);
-        if (w8 != 0) goto B38;
+        if (w9 != 0) goto B59;
         UnresolvedCall();
 
-    B38:
+    B59:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         UnresolvedCall();
         AssetBundleUtility.LoadAsset<object>(/* … */);
@@ -261,7 +261,7 @@ class PenlightColorData
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
         MasterDataManager.GetSubGameCharacterPenlightColor(/* … */);
-        if (x21 == 0) goto B19;
+        if (x21 == 0) goto B25;
 
     B16:
         if (w8 != 0) goto B18;
@@ -273,7 +273,7 @@ class PenlightColorData
         UnresolvedCall();
         goto B23;
 
-    B19:
+    B25:
         if (x0 == 0) goto B4;
         if (w8 != 0) goto B22;
         UnresolvedCall();

@@ -41,11 +41,8 @@ class GachaWishListCell
         GachaSelectCellThumbnail.Setup(/* … */);
         GachaWishListCell.set_IsSelected(/* … */);
         if (x0 == 0) goto B12;
-        // cmp w8, #0
         GachaSelectCellThumbnail.SetObtainedSymbol(/* … */);
         if (x0 == 0) goto B12;
-        // cmp w8, #0
-        // ccmp w8, #0, #0, ne
         GachaSelectCellThumbnail.SetThumbnailCover(/* … */);
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
@@ -96,20 +93,19 @@ class GachaWishListCell
 
     public void set_CanSelect(bool value)
     {
-        if (x0 == 0) goto B2;
-        // cmp w8, #0
+        if (x0 == 0) goto B5;
         TailCall(Sekai.GachaSelectCellThumbnail.SetThumbnailCover);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsObtained(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.GachaSelectCellThumbnail.SetObtainedSymbol);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

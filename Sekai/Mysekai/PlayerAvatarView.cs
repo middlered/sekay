@@ -23,18 +23,18 @@ class PlayerAvatarView
 
     private UniTask ActivateAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1424 bytes, 89 blocks, 36 conditional branches.
+        // Async MoveNext: 1384 bytes, 86 blocks, 33 conditional branches.
         // Async call: Sekai.Mysekai.PlayerAvatarView.CreatePlayerAvatarAsync x1
         // Async call: UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.AddComponent<object> x1
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1436 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1396 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -45,14 +45,14 @@ class PlayerAvatarView
 
     public void ChangeAdditionalCollisionBox(float x, float z)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiCollisionBox2D>(/* … */);
         TailCall(Unresolved);
@@ -65,7 +65,7 @@ class PlayerAvatarView
 
     B2:
         if (x19 == 0) goto B8;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         if (w8 == 0) goto B9;
         // cmp x8, x19
         if (ArmCondition.EQ) goto B10;
@@ -98,7 +98,7 @@ class PlayerAvatarView
 
     B2:
         if (x20 == 0) goto B8;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         if (w8 == 0) goto B9;
         // cmp x8, x20
         if (ArmCondition.EQ) goto B10;
@@ -145,7 +145,7 @@ class PlayerAvatarView
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B8;
 
-    B3:
+    B9:
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -160,7 +160,7 @@ class PlayerAvatarView
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B9;
 
     B8:
         return;
@@ -191,13 +191,14 @@ class PlayerAvatarView
 
     private UniTask CreatePlayerAvatarAsync(AvatarData data, CancellationToken ct)
     {
-        // Async MoveNext: 1980 bytes, 124 blocks, 46 conditional branches.
-        // Async call: Sekai.Avatar.AvatarBase.ChangeMotion x1
+        // Async MoveNext: 1732 bytes, 103 blocks, 35 conditional branches.
         // Async call: Sekai.Avatar.AvatarBase.SetAnimatorCullingMode x1
-        // Async call: Sekai.Avatar.AvatarBase.SetAvatarAlpha x1
         // Async call: Sekai.Avatar.AvatarBase.SetPlayableUpdateMode x1
-        // Async call: Sekai.Avatar.AvatarBase.set_AnimationSpeed x1
         // Async call: Sekai.Core.VirtualLive.AvatarCameraRoot.set_HeightRoot x1
+        // Async call: Sekai.Mysekai.PlayerAvatarView.ChangeMotion x1
+        // Async call: Sekai.Mysekai.PlayerAvatarView.SetAvatarAlpha x1
+        // Async call: Sekai.Mysekai.PlayerAvatarView.UpdateAnimationSpeed x1
+        // Async call: Sekai.Mysekai.PlayerAvatarView.set_Avatar x1
         // Async call: Sekai.Utility.AvatarUtility.CreateMysekaiPlayerAvatarAsync x1
         // Async call: System.Action..ctor x1
         // Async call: System.Delegate.Combine x1
@@ -205,12 +206,11 @@ class PlayerAvatarView
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.Collider.set_enabled x1
         // Async call: UnityEngine.LayerMask.NameToLayer x1
-        // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1992 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1744 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -222,14 +222,14 @@ class PlayerAvatarView
 
     public UniTask DeleteEmoticon()
     {
-        // Async MoveNext: 536 bytes, 23 blocks, 11 conditional branches.
+        // Async MoveNext: 528 bytes, 23 blocks, 10 conditional branches.
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach x1
-        // Generated implementations: 3, 752 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 748 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -253,10 +253,10 @@ class PlayerAvatarView
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Transform.get_position x1
         // Generated implementations: 2, 1292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -272,7 +272,7 @@ class PlayerAvatarView
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
-        goto B8;
+        goto B12;
 
     B4:
         UnresolvedCall();
@@ -281,19 +281,19 @@ class PlayerAvatarView
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B12;
 
     B6:
         if (x0 == 0) goto B11;
         Mysekai.PlayerAvatar.Dispose(/* … */);
 
-    B8:
+    B12:
         Mysekai.PlayerAvatarView.UnloadStepItemAssetBundle(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B14;
         TailCall(UnityEngine.Object.Destroy);
 
-    B10:
+    B14:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -303,7 +303,8 @@ class PlayerAvatarView
 
     public void ForceSetPosition(Vector3 position)
     {
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B11;
         _ = UnityEngine.AI.NavMeshAgent.updatePosition;
         if (w0 == 0) goto B6;
@@ -330,10 +331,10 @@ class PlayerAvatarView
 
     public float GetAnimationTime(string animationName)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Avatar.AvatarBase.GetAnimationTime);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -369,28 +370,28 @@ class PlayerAvatarView
 
     public float GetCurrentAnimationDuration()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Avatar.AvatarBase.get_AnimationLength);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string GetCurrentAnimationName()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Avatar.AvatarBase.get_CurrentAnimationName);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public float GetDitherValue()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlayerAvatar.GetDitherValue);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -451,6 +452,7 @@ class PlayerAvatarView
 
     private ObstacleAvoidanceType GetNavMeshObstacleAvoidance()
     {
+        // cmp w8, #0
         return Result();
     }
 
@@ -471,20 +473,22 @@ class PlayerAvatarView
 
     private bool IsPlayArrivalSe()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
 
-    B2:
-        if (w8 != 0) goto B6;
+    B14:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B6;
         goto B11;
 
-    B4:
+    B15:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
 
-    B5:
+    B16:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -563,10 +567,10 @@ class PlayerAvatarView
         // Async call: UnityEngine.ParticleSystem.Play x1
         // Async call: UnityEngine.ParticleSystem.Stop x1
         // Generated implementations: 2, 976 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -588,14 +592,15 @@ class PlayerAvatarView
 
     public void SetAvatarAlpha(float alpha)
     {
-        if (w8 == 0) goto B3;
-        if (x0 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.Avatar.AvatarBase.SetAvatarAlpha);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -607,9 +612,8 @@ class PlayerAvatarView
 
     B2:
         if (x8 == 0) goto B13;
-        if (w9 == 0) goto B6;
-        if (x19 != 0) goto B12;
-        goto B13;
+        if ((w9 & (1UL << 0)) == 0) goto B6;
+        goto B17;
 
     B6:
         if (x0 == 0) goto B13;
@@ -623,9 +627,9 @@ class PlayerAvatarView
         UnresolvedCall();
         UnresolvedCall();
         // cmp w22, w8
-        if (x19 == 0) goto B13;
 
-    B12:
+    B17:
+        if (x19 == 0) goto B13;
         TailCall(Sekai.Avatar.AvatarBase.SetVisible);
 
     B13:
@@ -655,6 +659,7 @@ class PlayerAvatarView
 
     B6:
         if (x0 == 0) goto B8;
+        // cmp w8, #0
         TailCall(UnityEngine.AI.NavMeshAgent.set_obstacleAvoidanceType);
 
     B8:
@@ -663,7 +668,8 @@ class PlayerAvatarView
 
     public void SetLeftPenlightColor(PenlightColorData colorData)
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (x0 == 0) goto B4;
         Mysekai.PlayerAvatar.ChangeLeftPenlightColor(/* … */);
 
@@ -715,27 +721,28 @@ class PlayerAvatarView
         UnityEngine.AI.NavMeshAgent.set_radius(/* … */);
         if (x0 == 0) goto B25;
         UnityEngine.AI.NavMeshAgent.set_updateRotation(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B21;
-        if (w8 == 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+        if (w9 == 0) goto B29;
 
-    B19:
+    B27:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
 
     B20:
         return;
 
-    B21:
+    B28:
         UnresolvedCall();
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B27;
 
-    B22:
+    B29:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B20;
 
     B23:
         if (x0 == 0) goto B25;
+        // cmp w8, #0
         TailCall(UnityEngine.AI.NavMeshAgent.set_obstacleAvoidanceType);
 
     B25:
@@ -744,10 +751,10 @@ class PlayerAvatarView
 
     public void SetNavMeshAgentSpeed(float speedWeight)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.AI.NavMeshAgent.set_speed);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -774,6 +781,7 @@ class PlayerAvatarView
 
     B6:
         if (x0 == 0) goto B8;
+        // cmp w8, #0
         TailCall(UnityEngine.AI.NavMeshAgent.set_obstacleAvoidanceType);
 
     B8:
@@ -805,7 +813,8 @@ class PlayerAvatarView
 
     public void SetRightPenlightColor(PenlightColorData colorData)
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (x0 == 0) goto B4;
         Mysekai.PlayerAvatar.ChangeRightPenlightColor(/* … */);
 
@@ -818,14 +827,14 @@ class PlayerAvatarView
 
     private void SetUpAdditionalCollisionBox()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiCollisionBox2D>(/* … */);
         TailCall(Unresolved);
@@ -833,38 +842,41 @@ class PlayerAvatarView
 
     public void SetVisible(bool isVisible)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Avatar.AvatarBase.SetVisible);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask SetupAsync(string uuid, MysekaiAudienceAvatarInfo avatarInfo, CancellationToken ct)
     {
-        // Async MoveNext: 2220 bytes, 131 blocks, 51 conditional branches.
+        // Async MoveNext: 1672 bytes, 111 blocks, 39 conditional branches.
         // Async call: Sekai.Avatar.AvatarInfoBase.get_NickName x1
-        // Async call: Sekai.Extensions.TransformExtensions.FindDeep x3
-        // Async call: Sekai.Mysekai.MysekaiCollisionBox2D..ctor x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetMysekaiAgentTypeId x1
+        // Async call: Sekai.Mysekai.PlayerAvatarView.ActivateAsync x1
         // Async call: Sekai.Mysekai.PlayerAvatarView.CreateHeadTopObject x1
         // Async call: Sekai.Mysekai.PlayerAvatarView.GetArm x1
         // Async call: Sekai.Mysekai.PlayerAvatarView.GetFoot x1
+        // Async call: Sekai.Mysekai.PlayerAvatarView.GetHead x1
+        // Async call: Sekai.Mysekai.PlayerAvatarView.GetHip x1
+        // Async call: Sekai.Mysekai.PlayerAvatarView.GetSpine x1
+        // Async call: Sekai.Mysekai.PlayerAvatarView.SetUpAdditionalCollisionBox x1
         // Async call: System.String.Concat x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.AI.NavMeshAgent.set_agentTypeID x1
         // Async call: UnityEngine.AI.NavMeshAgent.set_height x1
         // Async call: UnityEngine.Component.get_gameObject x3
-        // Async call: UnityEngine.Component.get_transform x4
+        // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.GameObject.AddComponent<object> x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.set_name x1
         // Async call: UnityEngine.TextMesh.set_text x1
-        // Generated implementations: 2, 2232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1684 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -906,7 +918,7 @@ class PlayerAvatarView
 
     public UniTask ShowWarpEffect(bool showsAvatar)
     {
-        // Async MoveNext: 1768 bytes, 105 blocks, 33 conditional branches.
+        // Async MoveNext: 1776 bytes, 105 blocks, 33 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x2
@@ -921,11 +933,11 @@ class PlayerAvatarView
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 1780 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1788 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -935,10 +947,10 @@ class PlayerAvatarView
 
     public void StopSiteMovingEffect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.ParticleSystem.Stop);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -966,12 +978,12 @@ class PlayerAvatarView
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1022,27 +1034,28 @@ class PlayerAvatarView
 
     public void UpdateAnimationSpeed(float speed)
     {
-        if (w8 == 0) goto B3;
-        if (x0 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.Avatar.AvatarBase.set_AnimationSpeed);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     public UniTask UpdateAvatar(AvatarData data)
     {
-        // Async MoveNext: 1112 bytes, 77 blocks, 33 conditional branches.
+        // Async MoveNext: 1076 bytes, 74 blocks, 30 conditional branches.
         // Async call: Sekai.Core.VirtualLive.AvatarCameraRoot.set_HeightRoot x1
         // Async call: Sekai.Mysekai.PlayerAvatar.UpdateAvatarAsync x1
-        // Generated implementations: 2, 1124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1088 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1067,7 +1080,7 @@ class PlayerAvatarView
 
     B5:
         UnresolvedCall();
-        if (w22 != 0) goto B16;
+        if (w22 != 0) goto B24;
         goto B23;
 
     B7:
@@ -1079,7 +1092,7 @@ class PlayerAvatarView
 
     B10:
         UnresolvedCall();
-        if (w22 != 0) goto B21;
+        if (w22 != 0) goto B25;
         goto B23;
 
     B12:
@@ -1096,9 +1109,8 @@ class PlayerAvatarView
         UnresolvedCall();
         if (w22 == 0) goto B23;
 
-    B16:
-        Utility.AvatarUtility.CreateMysekaiAvatarItem(/* … */);
-        goto B22;
+    B24:
+        goto B26;
 
     B17:
         UnresolvedCall();
@@ -1114,10 +1126,10 @@ class PlayerAvatarView
         UnresolvedCall();
         if (w22 == 0) goto B23;
 
-    B21:
-        Utility.AvatarUtility.CreateMysekaiAvatarItem(/* … */);
+    B25:
 
-    B22:
+    B26:
+        Utility.AvatarUtility.CreateMysekaiAvatarItem(/* … */);
         TailCall(Unresolved);
 
     B23:
@@ -1126,10 +1138,10 @@ class PlayerAvatarView
 
     public void UpdateDitherValue(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlayerAvatar.UpdateDitherValue);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1158,7 +1170,7 @@ class PlayerAvatarView
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B30;
 
     B7:
         System.String.Concat(/* … */);
@@ -1186,24 +1198,24 @@ class PlayerAvatarView
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B7;
 
-    B16:
+    B30:
         CP.GameObjectUtility.Instantiate(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B29;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B19:
-        if (x19 == 0) goto B29;
+    B33:
+        if (x0 == 0) goto B29;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B29;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B23:
-        if (x19 == 0) goto B29;
+    B37:
+        if (x0 == 0) goto B29;
         TailCall(UnityEngine.Transform.set_localRotation);
 
     B25:
@@ -1230,10 +1242,10 @@ class PlayerAvatarView
 
     public Animator get_Animator()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlayerAvatar.get_Animator);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1269,24 +1281,24 @@ class PlayerAvatarView
 
     public bool get_IsMine()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsVisible()
     {
-        if (w8 == 0) goto B3;
-        if (x8 == 0) goto B4;
-        // cmp w8, #0
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        if (x8 == 0) goto B7;
         return Result();
 
-    B3:
+    B6:
         return Result();
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 
@@ -1396,10 +1408,10 @@ class PlayerAvatarView
 
     public string get_UserId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1415,10 +1427,10 @@ class PlayerAvatarView
 
     public void set_Avatar(PlayerAvatar value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         if (w8 != 0) goto B4;
         UnresolvedCall();

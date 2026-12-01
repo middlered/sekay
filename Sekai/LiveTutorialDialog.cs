@@ -47,22 +47,22 @@ class LiveTutorialDialog
 
     private UniTask Load()
     {
-        // Async MoveNext: 1936 bytes, 127 blocks, 48 conditional branches.
+        // Async MoveNext: 1900 bytes, 124 blocks, 45 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Sekai.AssetBundleNames.GetTutorialMovieName x1
-        // Async call: Sekai.Common2ButtonDialog.Open x1
         // Async call: Sekai.LiveTutorialCell.LiveTutorialData..ctor x1
+        // Async call: Sekai.LiveTutorialDialog.<>n__0 x1
         // Async call: Sekai.UI.PageChanger.SetPage x1
         // Async call: Sekai.UI.PageChanger.Setup x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.Transform.set_localScale x1
-        // Generated implementations: 2, 1948 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1912 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,26 +72,26 @@ class LiveTutorialDialog
 
     protected override void OnClickCancel()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.PageChanger.Prev);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected override void OnClickOK()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B7;
+    B3:
         if (x8 == 0) goto B7;
-        // cmp w9, w8
-        if (ArmCondition.GE) goto B6;
+        if (x9 == 0) goto B7;
+        // cmp w10, w9
+        if (ArmCondition.GE) goto B13;
         TailCall(Sekai.UI.PageChanger.Next);
 
-    B6:
+    B13:
         TailCall(Sekai.LiveTutorialDialog.OnClose);
 
     B7:
@@ -140,10 +140,10 @@ class LiveTutorialDialog
         UnresolvedCall();
         CP.SystemUtility.SafeCallback(/* … */);
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -153,7 +153,7 @@ class LiveTutorialDialog
 
     private void OnCreateCell(PageChangerCell cell, int index)
     {
-        // Generated implementations: 1, 168 bytes total.
+        // Generated implementations: 1, 164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -187,10 +187,10 @@ class LiveTutorialDialog
         LiveTutorialCell.Setup(/* … */);
         // cmp w8, w9
         if (ArmCondition.EQ) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B14:
+    B24:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -227,17 +227,17 @@ class LiveTutorialDialog
 
     private void OnExecuteBackKeyProcess()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B7;
+    B3:
         if (x8 == 0) goto B7;
-        // cmp w9, w8
-        if (ArmCondition.NE) goto B6;
+        if (x9 == 0) goto B7;
+        // cmp w10, w9
+        if (ArmCondition.NE) goto B13;
         TailCall(Sekai.LiveTutorialDialog.OnClose);
 
-    B6:
+    B13:
         TailCall(Sekai.UI.PageChanger.Next);
 
     B7:
@@ -321,10 +321,10 @@ class LiveTutorialDialog
         UI.CustomTextMesh.SetWordingKey(/* … */);
         if (x0 == 0) goto B16;
         UI.CustomTextMesh.SetWordingKey(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B15:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -337,15 +337,15 @@ class LiveTutorialDialog
 
     protected UniTask Unload()
     {
-        // Async MoveNext: 1512 bytes, 97 blocks, 41 conditional branches.
+        // Async MoveNext: 1472 bytes, 94 blocks, 38 conditional branches.
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 1524 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1484 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

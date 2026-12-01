@@ -10,24 +10,34 @@ class FixtureCharacterEmoticonBehaviour
 
     private FixtureIdleAnimation GetBindingFixtureCharacter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B14:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B5;
+
+    B8:
+
+    B9:
+        return Result();
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
+
+    B16:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B5:
         if (x0 == 0) goto B11;
         UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
         if (x0 == 0) goto B9;
         // cmp w11, w10
         if (ArmCondition.HS) goto B10;
-
-    B9:
         return Result();
 
     B10:
@@ -40,11 +50,11 @@ class FixtureCharacterEmoticonBehaviour
 
     private FixtureView GetFixture()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         Mysekai.Timeline.FixtureCharacterEmoticonBehaviour.GetBindingFixtureCharacter(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -129,10 +139,10 @@ class FixtureCharacterEmoticonBehaviour
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -163,7 +173,7 @@ class FixtureCharacterEmoticonBehaviour
 
     private UniTask ShowEmoticon(Playable playable, bool isPlaySE = true)
     {
-        // Async MoveNext: 1680 bytes, 101 blocks, 40 conditional branches.
+        // Async MoveNext: 1668 bytes, 100 blocks, 39 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: Sekai.Mysekai.FixtureView.ShowEmoticonAsync x1
         // Async call: Sekai.Mysekai.Timeline.FixtureCharacterEmoticonBehaviour.GetFixture x1
@@ -175,11 +185,11 @@ class FixtureCharacterEmoticonBehaviour
         // Async call: UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType> x1
         // Async call: UnityEngine.Playables.PlayableGraph.GetRootPlayable x1
         // Async call: UnityEngine.Timeline.TrackAsset.GetClips x1
-        // Generated implementations: 3, 1724 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1708 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

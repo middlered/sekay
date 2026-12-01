@@ -25,12 +25,12 @@ class PanelMissionDetailDialog
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -70,25 +70,25 @@ class PanelMissionDetailDialog
 
     B21:
         UnresolvedCall();
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
 
-    B29:
+    B34:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B16;
         UnresolvedCall();
 
-    B32:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -128,15 +128,15 @@ class PanelMissionDetailDialog
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B14;
         CallIndirect(x9);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         WordingManager.Get(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x23 == 0) goto B14;
+        if (x22 == 0) goto B14;
         CallIndirect(x9);
         if (x0 == 0) goto B14;
         CallIndirect(x9);

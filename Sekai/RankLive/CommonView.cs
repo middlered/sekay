@@ -18,10 +18,10 @@ class CommonView
 
     public UniTask HideAsync()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B6;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -165,10 +165,10 @@ class CommonView
 
     public UniTask ShowAsync()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B6;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -208,7 +208,7 @@ class CommonView
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B41;
+        if (x23 == 0) goto B82;
         UnresolvedCall();
         // cmp w25, #1
         if (ArmCondition.EQ) goto B72;
@@ -218,78 +218,74 @@ class CommonView
 
     B7:
         WordingManager.Get(/* … */);
-        if (x20 == 0) goto B41;
+        if (x20 == 0) goto B82;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x24 == 0) goto B41;
+        if (x24 == 0) goto B82;
         UI.CustomTextMesh.SetText(/* … */);
         goto B43;
 
     B10:
-        if (x24 == 0) goto B41;
-        if (x8 == 0) goto B41;
+        if (x24 == 0) goto B82;
+        if (x8 == 0) goto B82;
         RankLive.CommonView.NewClassPointPoolViews(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-        if (x9 == 0) goto B41;
-        if (x8 == 0) goto B41;
+        if (x9 == 0) goto B82;
+        if (x8 == 0) goto B82;
 
     B15:
         // cmp w24, w8
         if (ArmCondition.LT) goto B21;
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 != 0) goto B15;
-        goto B41;
+
+    B82:
+        UnresolvedCall();
 
     B21:
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         if (x20 == 0) goto B42;
-        goto B37;
+        goto B84;
 
-    B24:
-        RankLive.TierPointIconView.Deactivate(/* … */);
-        if (x0 != 0) goto B37;
-        goto B41;
+    B83:
+        if (x0 == 0) goto B82;
 
-    B26:
+    B84:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B43;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         _ = UnityEngine.GameObject.activeSelf;
         if ((w0 & (1UL << 0)) != 0) goto B33;
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         UnityEngine.GameObject.SetActive(/* … */);
 
     B33:
         // cmp w8, w24
         if (ArmCondition.LE) goto B39;
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         RankLive.TierPointIconView.Activate(/* … */);
-        if (x0 == 0) goto B41;
-
-    B37:
-        // cmp w24, w8
-        if (ArmCondition.LT) goto B26;
-        goto B43;
+        goto B83;
 
     B39:
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 != 0) goto B24;
-
-    B41:
-        UnresolvedCall();
+        if (x0 == 0) goto B82;
+        RankLive.TierPointIconView.Deactivate(/* … */);
+        goto B83;
 
     B42:
         // cmp w8, #1
@@ -298,18 +294,18 @@ class CommonView
     B43:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B41;
+        if (x22 == 0) goto B82;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B41;
+        if (x8 == 0) goto B82;
         if (w8 != 0) goto B47;
         UnresolvedCall();
 
     B47:
         AssetBundleNames.GetRankLiveGradeIconName(/* … */);
-        if (x23 == 0) goto B41;
+        if (x23 == 0) goto B82;
         AssetManager.LoadAssetBundle<object>(/* … */);
-        if (x22 == 0) goto B41;
+        if (x22 == 0) goto B82;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         RankMatchUtility.IsBestGrade(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B52;
@@ -319,15 +315,15 @@ class CommonView
     B52:
 
     B53:
-        if (x22 == 0) goto B41;
+        if (x22 == 0) goto B82;
         UI.CustomTextMesh.SetText(/* … */);
-        if (x20 == 0) goto B41;
+        if (x20 == 0) goto B82;
         RankMatchUtility.GetUserRankMatchSeasonBonusPoint(/* … */);
-        if (x8 == 0) goto B41;
+        if (x8 == 0) goto B82;
         RankMatchUtility.GetMasterRankMatchTierBonusPoint(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B41;
+        if (x23 == 0) goto B82;
         if (x0 == 0) goto B59;
         UnresolvedCall();
         if (x0 == 0) goto B74;
@@ -350,14 +346,14 @@ class CommonView
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B73;
         UnresolvedCall();
-        if (x22 == 0) goto B41;
+        if (x22 == 0) goto B82;
         UI.CustomTextMesh.SetWordingText(/* … */);
         if (x21 == 0) goto B70;
         if (x0 != 0) goto B71;
-        goto B41;
+        goto B82;
 
     B70:
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
 
     B71:
         CallIndirect(x9);
@@ -374,16 +370,16 @@ class CommonView
 
     B75:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         _ = UnityEngine.GameObject.activeSelf;
-        if ((w0 & (1UL << 0)) != 0) goto B41;
-        if (x0 == 0) goto B41;
+        if ((w0 & (1UL << 0)) != 0) goto B82;
+        if (x0 == 0) goto B82;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B82;
         UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
     }

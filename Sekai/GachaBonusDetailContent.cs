@@ -93,12 +93,12 @@ class GachaBonusDetailContent
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -107,12 +107,12 @@ class GachaBonusDetailContent
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -123,12 +123,12 @@ class GachaBonusDetailContent
         UnresolvedCall();
         if (x8 == 0) goto B5;
         if (x8 == 0) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -137,12 +137,12 @@ class GachaBonusDetailContent
     B23:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -198,7 +198,7 @@ class GachaBonusDetailContent
 
     private ResourceBoxDetail[] GetAvatarAccessoryResourceBoxDetail(int cardId, Dictionary<int, ResourceBoxDetail[]> cardExtraResourceMap)
     {
-        // Generated implementations: 1, 236 bytes total.
+        // Generated implementations: 1, 232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -220,12 +220,12 @@ class GachaBonusDetailContent
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B14:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -273,7 +273,7 @@ class GachaBonusDetailContent
 
     public UniTask OnSelect(MasterGachaDetail detail)
     {
-        // Async MoveNext: 1488 bytes, 85 blocks, 34 conditional branches.
+        // Async MoveNext: 1444 bytes, 82 blocks, 31 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Sekai.GachaBonusDetailCell.Initialize x1
         // Async call: Sekai.GachaBonusDetailContent.CreateCardExtraResourcesMap x1
@@ -283,11 +283,11 @@ class GachaBonusDetailContent
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 2, 1500 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1456 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -298,14 +298,12 @@ class GachaBonusDetailContent
 
     public override UniTask Setup(MasterGacha master)
     {
-        // Async MoveNext: 2156 bytes, 121 blocks, 51 conditional branches.
+        // Async MoveNext: 2024 bytes, 114 blocks, 45 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: Sekai.GachaBonusDetailCell.Initialize x1
         // Async call: Sekai.GachaBonusDetailContent.CreateCardExtraResourcesMap x1
         // Async call: Sekai.GachaBonusDetailContent.GetAvatarAccessoryResourceBoxDetail x1
         // Async call: Sekai.GachaUtility.HasBonus x1
-        // Async call: Sekai.MasterDataManager.GetMasterCard x1
-        // Async call: Sekai.MasterDataManager.GetMasterGameCharacter x1
         // Async call: Sekai.UIPartsGroupCardBonusDetail.Setup x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x3
@@ -314,11 +312,11 @@ class GachaBonusDetailContent
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 2, 2168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2036 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -358,19 +356,19 @@ class GachaBonusDetailContent
 
     public void set_ScrollRectVerticalNormalizedPosition(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.ScrollRect.set_verticalNormalizedPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_ScrollbarValue(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Scrollbar.set_value);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

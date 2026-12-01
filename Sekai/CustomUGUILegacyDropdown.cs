@@ -10,7 +10,7 @@ class CustomUGUILegacyDropdown
 
     private void AddClickObservationEvent()
     {
-        // Generated implementations: 1, 176 bytes total.
+        // Generated implementations: 1, 172 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -94,10 +94,10 @@ class CustomUGUILegacyDropdown
 
     private void OnDropdownClicked()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -143,16 +143,16 @@ class CustomUGUILegacyDropdown
 
     private UniTask WaitSelectDropdownItem()
     {
-        // Async MoveNext: 1164 bytes, 72 blocks, 30 conditional branches.
+        // Async MoveNext: 1108 bytes, 69 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 3, 1356 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1300 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

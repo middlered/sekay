@@ -15,7 +15,7 @@ class StageFactory
 
     public static Dictionary<string, Texture2D> CreateOverrideTextureDict(int id, StageInfo stageInfo)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -25,10 +25,11 @@ class StageFactory
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B51:
         Core.MVDataLoader.CreateOverrideTextureDict(/* … */);
-        if (x9 == 0) goto B45;
-        if (w8 == 0) goto B45;
+        if (x8 == 0) goto B45;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B45;
         // cmp w8, #1
         if (ArmCondition.LT) goto B45;
 
@@ -40,12 +41,12 @@ class StageFactory
     B8:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -54,12 +55,12 @@ class StageFactory
     B14:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -71,12 +72,12 @@ class StageFactory
         if (x19 == 0) goto B35;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B57:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -85,12 +86,12 @@ class StageFactory
     B26:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B58:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -112,17 +113,17 @@ class StageFactory
 
     B35:
         UnresolvedCall();
-        goto B47;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
+        goto B61;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
 
-    B42:
+    B59:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B48;
+        if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -135,9 +136,9 @@ class StageFactory
     B46:
         UnresolvedCall();
 
-    B47:
+    B61:
 
-    B48:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -153,36 +154,31 @@ class StageFactory
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B4:
+    B15:
         AssetBundleNames.GetLivePenlightModelName(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B6:
+    B17:
         AssetBundleUtility.LoadGameObject(/* … */);
-        if (w8 == 0) goto B9;
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
-
-    B8:
-        return Result();
-
-    B9:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
-
-    B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if (w8 != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x0 == 0) goto B14;
         UnityEngine.Object.set_name(/* … */);
+
+    B22:
         return Result();
 
     B14:
@@ -211,26 +207,26 @@ class StageFactory
         if (ArmCondition.LT) goto B13;
         goto B7;
 
-    B6:
+    B23:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnresolvedCall();
         // cmp x23, x8
         if (ArmCondition.GE) goto B13;
 
     B7:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B9:
+    B24:
         AssetBundleNames.GetLiveStageDecorationModelName(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B11:
+    B26:
         AssetBundleUtility.LoadGameObject(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
-        goto B6;
+        goto B23;
 
     B13:
         TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray);
@@ -267,27 +263,27 @@ class StageFactory
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B10;
+        if (x20 == 0) goto B6;
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B5:
+    B13:
         AssetBundleNames.GetVirtualLiveExtensionModelBundleName(/* … */);
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         AssetBundleUtility.LoadGameObject(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B9:
+    B16:
         UnityEngine.Object.Instantiate<object>(/* … */);
         return Result();
 
-    B10:
+    B6:
         UnresolvedCall();
     }
 
@@ -300,31 +296,31 @@ class StageFactory
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B10;
-        if (w8 != 0) goto B5;
+        if (x20 == 0) goto B6;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         AssetBundleNames.GetVirtualLiveMusicExtensionModelBundleName(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B7:
+    B13:
         AssetBundleUtility.LoadGameObject(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B9:
+    B15:
         TailCall(UnityEngine.Object.Instantiate<object>);
 
-    B10:
+    B6:
         UnresolvedCall();
     }
 
     public static Dictionary<string, Texture2D> CreateVirtualLiveOverrideTextures(int musicId, StageInfo stageInfo)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -335,19 +331,20 @@ class StageFactory
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 == 0) goto B10;
-        if (w8 != 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B5:
+    B17:
         AssetBundleNames.GetLiveStageOverrideTextureName(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B7:
+    B19:
         AssetBundleUtility.LoadAssets<object>(/* … */);
         if (w8 == 0) goto B11;
         if (x20 != 0) goto B15;
@@ -384,41 +381,41 @@ class StageFactory
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B10;
+        if (x20 == 0) goto B4;
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B5:
+    B14:
         AssetBundleNames.GetLiveStageModelName(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B7:
+    B16:
         AssetBundleUtility.LoadGameObject(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B9:
+    B18:
         UnityEngine.Object.Instantiate<object>(/* … */);
         return Result();
 
-    B10:
+    B4:
         UnresolvedCall();
     }
 
     public static GameObject LoadBaseStage(StageInfo stageInfo, string stageName, Transform root)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         Core.MVDataLoader.LoadBaseStageObj(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x0 == 0) goto B6;
         UnityEngine.Object.set_name(/* … */);
@@ -430,13 +427,13 @@ class StageFactory
 
     public static GameObject LoadHeightFog(int mvId, bool isCutIn, Camera targetCamera, Transform dirLightTransform, Transform rootTransform)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         Core.MVDataLoader.LoadHeightFog(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -524,22 +521,30 @@ class StageFactory
 
     public static GameObject LoadStageDecoration(int decorationId, string stageName, Transform root, bool worldPositionStays)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         Core.MVDataLoader.LoadStageDecorationObj(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w9 == 0) goto B11;
 
-    B4:
+    B9:
         UnityEngine.Object.Instantiate<object>(/* … */);
-        if (x0 == 0) goto B6;
+        if (x0 == 0) goto B3;
+
+    B5:
         UnityEngine.Object.set_name(/* … */);
         return Result();
 
-    B6:
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        Core.MVDataLoader.LoadStageDecorationObj(/* … */);
+        if (w9 != 0) goto B9;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.Instantiate<object>(/* … */);
+        if (x0 != 0) goto B5;
+
+    B3:
         UnresolvedCall();
     }
 
@@ -559,13 +564,13 @@ class StageFactory
         if (x21 == 0) goto B8;
         if (ArmCondition.LT) goto B9;
 
-    B6:
+    B14:
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         Core.StageFactory.LoadStageDecoration(/* … */);
         UnresolvedCall();
-        // cmp x23, x8
-        if (ArmCondition.LT) goto B6;
+        // cmp x24, x8
+        if (ArmCondition.LT) goto B14;
         goto B9;
 
     B8:
@@ -606,7 +611,7 @@ class StageFactory
 
     public static void OverrideStageTextures(GameObject stage, Dictionary<string, Texture2D> overrideTextureDict, Dictionary<string, Texture2D> defaultTextureDict)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -615,8 +620,8 @@ class StageFactory
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B24;
+    B28:
+        if (x0 == 0) goto B24;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B24;
         // cmp w8, #1
@@ -754,15 +759,15 @@ class StageFactory
         if (x0 == 0) goto B13;
         AssetBundleManager.ExistsBundleFile(/* … */);
         if (w0 == 0) goto B12;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
         AssetBundleUtility.LoadGameObject(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         UnityEngine.Object.Instantiate<object>(/* … */);
 
     B12:
@@ -833,10 +838,10 @@ class StageFactory
     B2:
         if (x19 == 0) goto B7;
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         AssetBundleNames.GetLiveStageModelName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
@@ -887,10 +892,10 @@ class StageFactory
     B2:
         if (x19 == 0) goto B7;
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         AssetBundleNames.GetVirtualLiveExtensionModelBundleName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
@@ -952,10 +957,10 @@ class StageFactory
     B2:
         if (x19 == 0) goto B7;
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         AssetBundleNames.GetLiveStageModelName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;

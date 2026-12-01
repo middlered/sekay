@@ -5,11 +5,11 @@ class DeliveryActionButtonInteraction
 {
     static DeliveryActionButtonInteraction()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -147,11 +147,11 @@ class DeliveryActionButtonInteraction
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B51;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
 
-    B43:
-        if (x19 == 0) goto B51;
+    B54:
+        if (x0 == 0) goto B51;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B51;

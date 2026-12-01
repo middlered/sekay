@@ -98,12 +98,12 @@ class CustomToggle
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -135,21 +135,21 @@ class CustomToggle
 
     B28:
         UnresolvedCall();
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
 
-    B32:
+    B37:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
 
-    B35:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -188,7 +188,7 @@ class CustomToggle
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B14;
         goto B7;
 
     B4:
@@ -202,8 +202,8 @@ class CustomToggle
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
-    B6:
-        if (w8 != 0) goto B13;
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
     B7:
         if (w8 == 0) goto B10;
@@ -351,12 +351,12 @@ class CustomToggle
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:

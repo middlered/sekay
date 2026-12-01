@@ -28,13 +28,13 @@ class OptionVolumeSetting
     B2:
         UnresolvedCall();
         if (x8 == 0) goto B19;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B5:
-        if (x20 == 0) goto B19;
-        UnityEngine.RectTransform.set_anchoredPosition(/* … */);
+    B21:
         if (x21 == 0) goto B19;
+        UnityEngine.RectTransform.set_anchoredPosition(/* … */);
+        if (x20 == 0) goto B19;
         if (x8 == 0) goto B11;
         if (x8 == 0) goto B12;
 
@@ -71,7 +71,7 @@ class OptionVolumeSetting
 
     private void SetupObject(UIPartsSelectCost selectCost, float value, string sound, OptionVolumeSetting.SoundType soundType = (OptionVolumeSetting.SoundType)0)
     {
-        // Generated implementations: 2, 768 bytes total.
+        // Generated implementations: 2, 772 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

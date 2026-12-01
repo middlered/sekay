@@ -11,15 +11,15 @@ class ShaderPreloader
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         AssetBundleNames.GetShaderGroupName(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         TailCall(Sekai.AssetBundleUtility.LoadAsset<object>);
     }
 
@@ -36,7 +36,7 @@ class ShaderPreloader
 
     public static UniTask PreloadShadersInLive()
     {
-        // Async MoveNext: 3876 bytes, 212 blocks, 99 conditional branches.
+        // Async MoveNext: 3792 bytes, 207 blocks, 92 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Core.ShaderPreloader.GetAssetBundleShaderVariantCollection x5
         // Async call: Sekai.Core.ShaderPreloader.TryGetAssetBundleShaderVariantCollection x1
@@ -45,11 +45,11 @@ class ShaderPreloader
         // Async call: UnityEngine.Resources.Load<object> x2
         // Async call: UnityEngine.ShaderVariantCollection.WarmUp x6
         // Async call: UnityEngine.ShaderVariantCollection.get_isWarmedUp x6
-        // Generated implementations: 2, 3888 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3804 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -58,7 +58,7 @@ class ShaderPreloader
 
     private static UniTask ProgressiveWarmupShaderVariant(ShaderVariantCollection s, int variantCount)
     {
-        // Async MoveNext: 1856 bytes, 112 blocks, 49 conditional branches.
+        // Async MoveNext: 1800 bytes, 108 blocks, 45 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Core.ProgressiveShaderPreloader.WarmupShaderVariant x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
@@ -66,11 +66,11 @@ class ShaderPreloader
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Object.Destroy x1
         // Async call: UnityEngine.ShaderVariantCollection.get_isWarmedUp x1
-        // Generated implementations: 3, 1900 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1840 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -80,10 +80,10 @@ class ShaderPreloader
 
     public static void SetupLoadingStatus(ShaderPreloader.PreloadStatus status)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return;
     }
 
@@ -164,10 +164,20 @@ class ShaderPreloader
 
     public static bool get_ShouldWait()
     {
-        if (w8 != 0) goto B2;
-        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
 
-    B2:
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B6;
+
+    B8:
         // cmp w8, #2
         return Result();
     }

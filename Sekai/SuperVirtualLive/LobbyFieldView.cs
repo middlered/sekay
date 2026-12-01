@@ -32,10 +32,11 @@ class LobbyFieldView
         // cmp w20, w10
         if (ArmCondition.GE) goto B31;
         if (x22 == 0) goto B30;
-        if (w9 == 0) goto B6;
-        if (w9 != 0) goto B6;
-        if (w8 == 0) goto B18;
-        if (w8 == 0) goto B19;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B6;
+        if ((w9 & (1UL << 0)) != 0) goto B6;
+        if (w8 == 0) goto B36;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
 
     B15:
         if (w8 == 0) goto B20;
@@ -44,9 +45,9 @@ class LobbyFieldView
         if (x0 != 0) goto B21;
         goto B30;
 
-    B18:
+    B36:
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
 
     B19:
         UnresolvedCall();
@@ -68,10 +69,7 @@ class LobbyFieldView
         if (ArmCondition.HS) goto B32;
         // fcmp s0, s8
         if (ArmCondition.LE) goto B8;
-        if (w8 == 0) goto B29;
-        UnresolvedCall();
-
-    B29:
+        SuperVirtualLive.LobbySwing.StopSwing(/* … */);
         if (x8 != 0) goto B6;
 
     B30:
@@ -168,16 +166,15 @@ class LobbyFieldView
         if (x0 == 0) goto B16;
         SuperVirtualLive.LobbyShineTileAnimation.Stop(/* … */);
         if (x8 != 0) goto B10;
-        goto B16;
+
+    B16:
+        UnresolvedCall();
 
     B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         SoundManager.Stop(/* … */);
         TailCall(UnityEngine.Behaviour.set_enabled);
-
-    B16:
-        UnresolvedCall();
     }
 
     private void PlaySEFountainLoop()
@@ -210,12 +207,13 @@ class LobbyFieldView
         if (x0 == 0) goto B28;
 
     B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B8:
+    B30:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B28;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -249,15 +247,15 @@ class LobbyFieldView
         _ = UnityEngine.Transform.position;
         if (x8 == 0) goto B25;
         if (x8 == 0) goto B25;
-        goto B26;
+        goto B31;
 
     B25:
 
-    B26:
+    B31:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B28;
+        if (x23 == 0) goto B28;
         // cmp w8, w25
         SoundManager.PlayVirtualLive3DSE(/* … */);
         return;
@@ -301,7 +299,7 @@ class LobbyFieldView
 
     public void Setup(VirtualLiveBootData bootData, LobbyCamera camera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -313,7 +311,7 @@ class LobbyFieldView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B51:
         Multiplay.VirtualLiveLobbyFieldView.Setup(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -324,12 +322,13 @@ class LobbyFieldView
         TimeUtility.GetCurrentTimestamp(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B38;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B7:
+    B52:
         UnresolvedCall();
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B38;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -381,27 +380,27 @@ class LobbyFieldView
         // cmp w8, #1
         if (ArmCondition.LT) goto B33;
 
-    B50:
+    B55:
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.LobbyBench>(/* … */);
         if (x28 == 0) goto B38;
-        if (x23 == 0) goto B31;
+        if (x22 == 0) goto B57;
         UnresolvedCall();
         if (x0 == 0) goto B49;
 
-    B31:
-        // cmp x26, x8
+    B57:
+        // cmp x24, x8
         if (ArmCondition.HS) goto B48;
         UnresolvedCall();
-        // cmp x26, x8
-        if (ArmCondition.LT) goto B50;
+        // cmp x24, x8
+        if (ArmCondition.LT) goto B55;
 
     B33:
         if (x8 == 0) goto B38;
 
     B35:
         // cmp w22, w1
-        if (ArmCondition.GE) goto B39;
+        if (ArmCondition.GE) goto B60;
         if (x0 == 0) goto B38;
         SuperVirtualLive.LobbySwing.Setup(/* … */);
         if (x8 != 0) goto B35;
@@ -409,16 +408,16 @@ class LobbyFieldView
     B38:
         UnresolvedCall();
 
-    B39:
+    B60:
         UnresolvedCall();
         UnresolvedCall();
         SuperVirtualLive.LobbyFieldView.SetupCheerfulCarnival(/* … */);
-        if (w8 == 0) goto B42;
+        if (w9 == 0) goto B62;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B43;
         goto B47;
 
-    B42:
+    B62:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B47;
@@ -471,10 +470,10 @@ class LobbyFieldView
         if (x8 == 0) goto B90;
         // cmp w8, #3
         if (ArmCondition.NE) goto B89;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B133;
         UnresolvedCall();
 
-    B9:
+    B133:
         if (x8 == 0) goto B90;
         if (x0 == 0) goto B90;
         _ = SuperVirtualLive.RoomBase.MyPlayerIsPurePrivateRoomMember;
@@ -484,12 +483,12 @@ class LobbyFieldView
         if (w0 == 0) goto B89;
         if (x0 == 0) goto B90;
         EventUtility.GetOwnCheerfulCarnivalTeamId(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B134;
         UnresolvedCall();
 
-    B17:
+    B134:
         UnresolvedCall();
-        if (w8 == 0) goto B44;
+        if ((w8 & (1UL << 0)) == 0) goto B44;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B90;
         MasterDataManager.GetCheerfulCarnivalTeam(/* … */);
@@ -499,12 +498,12 @@ class LobbyFieldView
     B21:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B55;
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B135;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B135:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -514,12 +513,12 @@ class LobbyFieldView
         UnresolvedCall();
         UnresolvedCall();
         if (x27 == 0) goto B91;
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+        if ((w9 & (1UL << 0)) != 0) goto B136;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B32;
         goto B33;
 
-    B31:
+    B136:
         if ((w9 & (1UL << 0)) != 0) goto B33;
 
     B32:
@@ -535,7 +534,7 @@ class LobbyFieldView
         UnresolvedCall();
         // cmp w28, w21
         if (ArmCondition.NE) goto B21;
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         if (w8 != 0) goto B39;
         UnresolvedCall();
 
@@ -575,6 +574,19 @@ class LobbyFieldView
         CP.LogUtility.LogError(/* … */);
         goto B89;
 
+    B81:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B46;
+
+    B82:
+        UnresolvedCall();
+        if (w8 != 0) goto B47;
+
+    B83:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B48;
+        goto B49;
+
     B52:
         System.String.Concat(/* … */);
         UnresolvedCall();
@@ -594,10 +606,10 @@ class LobbyFieldView
         if (x0 == 0) goto B90;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B90;
-        if (w8 != 0) goto B61;
+        if (w9 != 0) goto B141;
         UnresolvedCall();
 
-    B61:
+    B141:
         TimeUtility.IsPassedCurrentTime(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B89;
         if (x8 == 0) goto B90;
@@ -610,12 +622,12 @@ class LobbyFieldView
     B66:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B88;
-        if ((w9 & (1UL << 0)) != 0) goto B70;
+        if ((w9 & (1UL << 0)) != 0) goto B142;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B71;
         goto B72;
 
-    B70:
+    B142:
         if ((w9 & (1UL << 0)) != 0) goto B72;
 
     B71:
@@ -644,19 +656,6 @@ class LobbyFieldView
         _ = UnityEngine.Component.transform;
         CP.GameObjectUtility.Instantiate(/* … */);
         goto B88;
-
-    B81:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B46;
-
-    B82:
-        UnresolvedCall();
-        if (w8 != 0) goto B47;
-
-    B83:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B48;
-        goto B49;
 
     B85:
         System.String.Concat(/* … */);
@@ -778,12 +777,13 @@ class LobbyFieldView
         if (x0 == 0) goto B59;
 
     B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
 
-    B8:
+    B61:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B59;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -799,12 +799,11 @@ class LobbyFieldView
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B62;
         UnresolvedCall();
 
-    B17:
+    B62:
         // cmp w9, w8
-        // cmp w11, #0
         // cmp w10, w11
         if (ArmCondition.EQ) goto B19;
         // cmp w9, w8
@@ -821,7 +820,7 @@ class LobbyFieldView
         SuperVirtualLive.LobbyFieldView.UpdateClockHands(/* … */);
         if (x8 == 0) goto B59;
         if (w9 == 0) goto B60;
-        if (w8 == 0) goto B30;
+        if (w9 == 0) goto B65;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B31;
 
@@ -832,7 +831,7 @@ class LobbyFieldView
         if (x8 != 0) goto B34;
         goto B59;
 
-    B30:
+    B65:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B26;
@@ -856,12 +855,12 @@ class LobbyFieldView
     B38:
         if (x8 == 0) goto B59;
         if (w9 == 0) goto B60;
-        if (w8 == 0) goto B43;
+        if (w9 == 0) goto B68;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B44;
         goto B53;
 
-    B43:
+    B68:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B53;
@@ -978,16 +977,15 @@ class LobbyFieldView
         if (x0 == 0) goto B26;
         UnityEngine.ParticleSystem.Stop(/* … */);
         if (x8 != 0) goto B20;
-        goto B26;
+
+    B26:
+        UnresolvedCall();
 
     B24:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B26;
         SoundManager.Stop(/* … */);
         TailCall(Sekai.SuperVirtualLive.LobbyFieldView.PlaySEFountainLoop);
-
-    B26:
-        UnresolvedCall();
     }
 
     public LobbyBench[] get_Benchs()

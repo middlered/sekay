@@ -28,10 +28,10 @@ class SecretShopItemDetailView
 
     public void DisposePreview()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiBlueprintPreview.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -59,10 +59,10 @@ class SecretShopItemDetailView
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 932 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -163,10 +163,10 @@ class SecretShopItemDetailView
 
     public void Setup()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.SecretShopHeaderView.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -194,10 +194,10 @@ class SecretShopItemDetailView
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 932 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

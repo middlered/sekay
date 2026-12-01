@@ -18,10 +18,10 @@ class MotionCaptureData
 
     B10:
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B12:
+    B14:
         Streaming.Signature.AddSignature(/* … */);
         TailCall(Unresolved);
 
@@ -93,18 +93,18 @@ class MotionCaptureData
 
     public MotionCaptureData Add(int characterId, PoseData src, long timeStamp)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x24 == 0) goto B9;
+    B16:
+        if (x23 == 0) goto B9;
         // cmp w1, w8
         if (ArmCondition.GE) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 != 0) goto B7;
+        if (x24 != 0) goto B7;
         goto B9;
 
     B13:

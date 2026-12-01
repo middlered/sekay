@@ -10,7 +10,7 @@ class CommonButtonTapEffect
 
     private void FadeIn(float duration)
     {
-        // Generated implementations: 3, 128 bytes total.
+        // Generated implementations: 3, 124 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -85,7 +85,7 @@ class CommonButtonTapEffect
 
     private void FadeOut(float duration, Action onComplete)
     {
-        // Generated implementations: 7, 720 bytes total.
+        // Generated implementations: 7, 724 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -191,7 +191,7 @@ class CommonButtonTapEffect
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B11;
         goto B9;
 
     B4:
@@ -205,8 +205,9 @@ class CommonButtonTapEffect
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
 
-    B6:
-        if (w8 == 0) goto B9;
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         System.String.Concat(/* … */);
         if (x0 == 0) goto B10;
         TailCall(Sekai.AtlasImage.set_SpriteName);
@@ -220,11 +221,11 @@ class CommonButtonTapEffect
 
     public void Setup(string buttonTypeName, Color effectButtonColor, Color effectTextColor)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UI.CommonButtonTapEffect.SetGlowImage(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();

@@ -83,24 +83,34 @@ class PlayerEmoticonBehaviour
 
     private PlayerAvatarView GetBindingCharacter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B14:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B5;
+
+    B8:
+
+    B9:
+        return Result();
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
+
+    B16:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B5:
         if (x0 == 0) goto B11;
         UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
         if (x0 == 0) goto B9;
         // cmp w11, w10
         if (ArmCondition.HS) goto B10;
-
-    B9:
         return Result();
 
     B10:
@@ -113,10 +123,10 @@ class PlayerEmoticonBehaviour
 
     private PlayerAvatarView GetPlayerAvatarView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         Mysekai.Timeline.PlayerEmoticonBehaviour.GetBindingCharacter(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -173,14 +183,14 @@ class PlayerEmoticonBehaviour
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B14;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B17;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
 
     B7:
         return;
 
-    B8:
+    B17:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
@@ -188,11 +198,11 @@ class PlayerEmoticonBehaviour
     B9:
         if (x0 == 0) goto B14;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B12:
-        if (x22 == 0) goto B14;
+    B20:
+        if (x0 == 0) goto B14;
         UnityEngine.Transform.set_localRotation(/* … */);
         UnityEngine.Playables.PlayableExtensions.GetGraph<__Il2CppFullySharedGenericStructType>(/* … */);
         UnityEngine.Playables.PlayableGraph.GetRootPlayable(/* … */);
@@ -253,10 +263,10 @@ class PlayerEmoticonBehaviour
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x1
         // Generated implementations: 2, 1168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

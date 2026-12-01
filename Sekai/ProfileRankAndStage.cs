@@ -40,10 +40,10 @@ class ProfileRankAndStage
 
     public int get_CharacterId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

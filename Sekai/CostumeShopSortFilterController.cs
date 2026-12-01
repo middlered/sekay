@@ -10,8 +10,8 @@ class CostumeShopSortFilterController
 
     public List<CostumeShopCell.ViewData> FilterCostumes(List<CostumeShopCell.ViewData> targetCostumes, ScreenLayerCostumeShop.FilterType filterType)
     {
-        // Generated implementations: 3, 164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 100 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,13 +24,24 @@ class CostumeShopSortFilterController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #3
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
-        if (w8 == 0) goto B21;
+    B39:
+        // cmp w20, #1
+        if (ArmCondition.GT) goto B45;
+        if (w20 == 0) goto B48;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B7;
+        if (w8 == 0) goto B29;
         if (x20 != 0) goto B38;
-        goto B22;
+        goto B30;
+
+    B45:
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B15;
+        // cmp w20, #3
+        if (ArmCondition.NE) goto B7;
+        if (w8 == 0) goto B33;
+        if (x20 != 0) goto B38;
+        goto B34;
 
     B7:
         UnresolvedCall();
@@ -48,31 +59,19 @@ class CostumeShopSortFilterController
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B47;
         UnresolvedCall();
 
-    B14:
+    B47:
         CP.LogUtility.LogError(/* … */);
+
+    B48:
         return Result();
-        if (w8 == 0) goto B29;
-        if (x20 != 0) goto B38;
-        goto B30;
-        if (w8 == 0) goto B33;
-        if (x20 != 0) goto B38;
-        goto B34;
 
-    B21:
-        UnresolvedCall();
+    B15:
+        if (w8 == 0) goto B50;
         if (x20 != 0) goto B38;
-
-    B22:
-        if (w9 != 0) goto B24;
-        UnresolvedCall();
-
-    B24:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B37;
+        goto B51;
 
     B25:
         UnresolvedCall();
@@ -105,6 +104,19 @@ class CostumeShopSortFilterController
         if (x20 != 0) goto B38;
 
     B34:
+        if (w9 != 0) goto B49;
+        UnresolvedCall();
+
+    B49:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        goto B37;
+
+    B50:
+        UnresolvedCall();
+        if (x20 != 0) goto B38;
+
+    B51:
         if (w9 != 0) goto B36;
         UnresolvedCall();
 
@@ -122,7 +134,7 @@ class CostumeShopSortFilterController
 
     private List<CostumeShopCell.ViewData> SortCostumeById(List<CostumeShopCell.ViewData> maps, SortOrderBy sortOrder)
     {
-        // Generated implementations: 4, 312 bytes total.
+        // Generated implementations: 4, 128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -149,9 +161,9 @@ class CostumeShopSortFilterController
         goto B19;
 
     B7:
-        if (w8 == 0) goto B25;
-        if (x20 != 0) goto B29;
-        goto B26;
+        if (w8 == 0) goto B36;
+        if (x20 != 0) goto B47;
+        goto B37;
 
     B10:
         UnresolvedCall();
@@ -192,13 +204,13 @@ class CostumeShopSortFilterController
 
     B22:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B36;
+        if (w8 == 0) goto B25;
         if (x20 != 0) goto B40;
-        goto B37;
+        goto B26;
 
     B25:
         UnresolvedCall();
-        if (x20 != 0) goto B29;
+        if (x20 != 0) goto B40;
 
     B26:
         if (w9 != 0) goto B28;
@@ -209,28 +221,13 @@ class CostumeShopSortFilterController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B29:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B41;
-        if (x20 != 0) goto B45;
-        goto B42;
-
-    B32:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-
-    B33:
-        UnresolvedCall();
-        if (w8 != 0) goto B13;
-
-    B34:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+    B40:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        goto B46;
 
     B36:
         UnresolvedCall();
-        if (x20 != 0) goto B40;
+        if (x20 != 0) goto B47;
 
     B37:
         if (w9 != 0) goto B39;
@@ -241,9 +238,11 @@ class CostumeShopSortFilterController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B40:
-        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        goto B46;
+    B47:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B41;
+        if (x20 != 0) goto B45;
+        goto B42;
 
     B41:
         UnresolvedCall();
@@ -263,11 +262,24 @@ class CostumeShopSortFilterController
 
     B46:
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
+
+    B32:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B33:
+        UnresolvedCall();
+        if (w8 != 0) goto B13;
+
+    B34:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        goto B15;
     }
 
     private List<CostumeShopCell.ViewData> SortCostumeByObtainedAt(List<CostumeShopCell.ViewData> maps, SortOrderBy sortOrder)
     {
-        // Generated implementations: 6, 360 bytes total.
+        // Generated implementations: 6, 184 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -299,9 +311,9 @@ class CostumeShopSortFilterController
         goto B19;
 
     B7:
-        if (w8 == 0) goto B25;
-        if (x20 != 0) goto B29;
-        goto B26;
+        if (w8 == 0) goto B61;
+        if (x20 != 0) goto B65;
+        goto B62;
 
     B10:
         UnresolvedCall();
@@ -342,13 +354,13 @@ class CostumeShopSortFilterController
 
     B22:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B36;
+        if (w8 == 0) goto B25;
         if (x20 != 0) goto B40;
-        goto B37;
+        goto B26;
 
     B25:
         UnresolvedCall();
-        if (x20 != 0) goto B29;
+        if (x20 != 0) goto B40;
 
     B26:
         if (w9 != 0) goto B28;
@@ -359,28 +371,15 @@ class CostumeShopSortFilterController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B29:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B43;
-        if (x20 != 0) goto B47;
-        goto B44;
-
-    B32:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-
-    B33:
-        UnresolvedCall();
-        if (w8 != 0) goto B13;
-
-    B34:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+    B40:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B36;
+        if (x20 != 0) goto B54;
+        goto B37;
 
     B36:
         UnresolvedCall();
-        if (x20 != 0) goto B40;
+        if (x20 != 0) goto B54;
 
     B37:
         if (w9 != 0) goto B39;
@@ -391,11 +390,28 @@ class CostumeShopSortFilterController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B40:
+    B54:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B50;
-        if (x20 != 0) goto B54;
-        goto B51;
+        goto B60;
+
+    B61:
+        UnresolvedCall();
+        if (x20 != 0) goto B65;
+
+    B62:
+        if (w9 != 0) goto B64;
+        UnresolvedCall();
+
+    B64:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B65:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B43;
+        if (x20 != 0) goto B47;
+        goto B44;
 
     B43:
         UnresolvedCall();
@@ -412,13 +428,13 @@ class CostumeShopSortFilterController
 
     B47:
         System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B55;
+        if (w8 == 0) goto B50;
         if (x20 != 0) goto B59;
-        goto B56;
+        goto B51;
 
     B50:
         UnresolvedCall();
-        if (x20 != 0) goto B54;
+        if (x20 != 0) goto B59;
 
     B51:
         if (w9 != 0) goto B53;
@@ -429,33 +445,29 @@ class CostumeShopSortFilterController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B54:
-        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        goto B60;
-
-    B55:
-        UnresolvedCall();
-        if (x20 != 0) goto B59;
-
-    B56:
-        if (w9 != 0) goto B58;
-        UnresolvedCall();
-
-    B58:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
     B59:
         System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B60:
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
+
+    B32:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B33:
+        UnresolvedCall();
+        if (w8 != 0) goto B13;
+
+    B34:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        goto B15;
     }
 
     private List<CostumeShopCell.ViewData> SortCostumeByRarity(List<CostumeShopCell.ViewData> maps, SortOrderBy sortOrder)
     {
-        // Generated implementations: 6, 384 bytes total.
+        // Generated implementations: 6, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -487,9 +499,9 @@ class CostumeShopSortFilterController
         goto B19;
 
     B7:
-        if (w8 == 0) goto B25;
-        if (x20 != 0) goto B29;
-        goto B26;
+        if (w8 == 0) goto B61;
+        if (x20 != 0) goto B65;
+        goto B62;
 
     B10:
         UnresolvedCall();
@@ -530,13 +542,13 @@ class CostumeShopSortFilterController
 
     B22:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B36;
+        if (w8 == 0) goto B25;
         if (x20 != 0) goto B40;
-        goto B37;
+        goto B26;
 
     B25:
         UnresolvedCall();
-        if (x20 != 0) goto B29;
+        if (x20 != 0) goto B40;
 
     B26:
         if (w9 != 0) goto B28;
@@ -547,28 +559,15 @@ class CostumeShopSortFilterController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B29:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B43;
-        if (x20 != 0) goto B47;
-        goto B44;
-
-    B32:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-
-    B33:
-        UnresolvedCall();
-        if (w8 != 0) goto B13;
-
-    B34:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+    B40:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B36;
+        if (x20 != 0) goto B54;
+        goto B37;
 
     B36:
         UnresolvedCall();
-        if (x20 != 0) goto B40;
+        if (x20 != 0) goto B54;
 
     B37:
         if (w9 != 0) goto B39;
@@ -579,11 +578,28 @@ class CostumeShopSortFilterController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B40:
+    B54:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B50;
-        if (x20 != 0) goto B54;
-        goto B51;
+        goto B60;
+
+    B61:
+        UnresolvedCall();
+        if (x20 != 0) goto B65;
+
+    B62:
+        if (w9 != 0) goto B64;
+        UnresolvedCall();
+
+    B64:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B65:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B43;
+        if (x20 != 0) goto B47;
+        goto B44;
 
     B43:
         UnresolvedCall();
@@ -600,13 +616,13 @@ class CostumeShopSortFilterController
 
     B47:
         System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B55;
+        if (w8 == 0) goto B50;
         if (x20 != 0) goto B59;
-        goto B56;
+        goto B51;
 
     B50:
         UnresolvedCall();
-        if (x20 != 0) goto B54;
+        if (x20 != 0) goto B59;
 
     B51:
         if (w9 != 0) goto B53;
@@ -617,28 +633,24 @@ class CostumeShopSortFilterController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B54:
-        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        goto B60;
-
-    B55:
-        UnresolvedCall();
-        if (x20 != 0) goto B59;
-
-    B56:
-        if (w9 != 0) goto B58;
-        UnresolvedCall();
-
-    B58:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
     B59:
         System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B60:
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
+
+    B32:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B33:
+        UnresolvedCall();
+        if (w8 != 0) goto B13;
+
+    B34:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        goto B15;
     }
 
     public List<CostumeShopCell.ViewData> SortCostumes(List<CostumeShopCell.ViewData> targetCostumes, CostumeSelectSortDropdown.CostumeSortKey sortKey, SortOrderBy sortOrder)
@@ -651,19 +663,19 @@ class CostumeShopSortFilterController
 
     B2:
         // cmp w21, #2
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B24;
         // cmp w21, #1
-        if (ArmCondition.EQ) goto B7;
-        if (w21 != 0) goto B8;
+        if (ArmCondition.EQ) goto B23;
+        if (w21 != 0) goto B25;
         TailCall(Sekai.CostumeShopSortFilterController.SortCostumeById);
 
-    B6:
-        TailCall(Sekai.CostumeShopSortFilterController.SortCostumeByRarity);
-
-    B7:
+    B23:
         TailCall(Sekai.CostumeShopSortFilterController.SortCostumeByObtainedAt);
 
-    B8:
+    B24:
+        TailCall(Sekai.CostumeShopSortFilterController.SortCostumeByRarity);
+
+    B25:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B16;

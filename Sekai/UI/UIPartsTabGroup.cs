@@ -193,14 +193,14 @@ class UIPartsTabGroup
         // cmp w9, #1
         if (ArmCondition.LT) goto B10;
 
-    B7:
-        if (x13 == 0) goto B21;
+    B25:
+        if (x12 == 0) goto B21;
         // cmp w11, w10
-        if (x14 == 0) goto B21;
-        // cmp w10, w14
+        if (x13 == 0) goto B21;
+        // cmp w10, w13
         // ccmp w11, w10, #4, ne
         // cmp w9, w10
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B25;
 
     B10:
         if (ArmCondition.LT) goto B14;
@@ -367,10 +367,10 @@ class UIPartsTabGroup
 
     public void ShowCover(bool isShow)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

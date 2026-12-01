@@ -20,10 +20,10 @@ class StampSelectCard
         if ((w0 & (1UL << 0)) != 0) goto B7;
         if (x0 == 0) goto B13;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B6:
+    B16:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
 

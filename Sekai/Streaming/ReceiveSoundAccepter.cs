@@ -113,19 +113,19 @@ class ReceiveSoundAccepter
 
     private bool CalcPlayTime(ReceiveSoundAccepter.PlayInfo info, ref double startTime, ref double endTime, double dspTime)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.Streaming.ReceiveSoundAccepter.CalcPlayTime);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private bool CalcPlayTime(SoundData sound, ref double startTime, ref double endTime, double dspTime)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.Streaming.ReceiveSoundAccepter.CalcPlayTime);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -535,7 +535,9 @@ class ReceiveSoundAccepter
         if (x0 == 0) goto B14;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
         if (x0 != 0) goto B4;
-        goto B14;
+
+    B14:
+        UnresolvedCall();
 
     B11:
         if (x0 == 0) goto B14;
@@ -543,9 +545,6 @@ class ReceiveSoundAccepter
         if (x0 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
         return;
-
-    B14:
-        UnresolvedCall();
     }
 
     private void Update()
@@ -652,12 +651,12 @@ class ReceiveSoundAccepter
         _ = UnityEngine.AudioSettings.dspTime;
         if (x19 == 0) goto B5;
         Streaming.ReceiveSoundAccepter.CalcPlayTime(/* … */);
-        if (w0 == 0) goto B4;
+        if (w0 == 0) goto B9;
         Streaming.ReceiveSoundAccepter.GetPlayInfoCache(/* … */);
         if (x0 == 0) goto B5;
         Streaming.ReceiveSoundAccepter.PlayInfo.SetSound(/* … */);
 
-    B4:
+    B9:
         return Result();
 
     B5:
@@ -666,13 +665,13 @@ class ReceiveSoundAccepter
 
     private void UpdateSound()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B17:
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         if (x0 == 0) goto B16;
         TailCall(Sekai.Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.RestoreCacheAll);
 

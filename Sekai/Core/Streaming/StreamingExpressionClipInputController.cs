@@ -10,10 +10,10 @@ class StreamingExpressionClipInputController
 
     public void SetBlendShapeController(BlendShapeController blendShapeController, ExpressionLipSyncExcludeShape lipSyncExcludeShape)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B5;
@@ -52,12 +52,12 @@ class StreamingExpressionClipInputController
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -119,7 +119,7 @@ class StreamingExpressionClipInputController
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B22;
         goto B20;
 
     B4:
@@ -131,13 +131,14 @@ class StreamingExpressionClipInputController
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B20;
 
-    B6:
-        if (w8 == 0) goto B20;
+    B22:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         if (x8 == 0) goto B14;
 
     B9:
         // cmp x20, x9
-        if (ArmCondition.GE) goto B15;
+        if (ArmCondition.GE) goto B23;
         if (x9 == 0) goto B14;
         // cmp x20, x10
         if (ArmCondition.HS) goto B21;
@@ -148,8 +149,8 @@ class StreamingExpressionClipInputController
     B14:
         UnresolvedCall();
 
-    B15:
-        if (w8 == 0) goto B19;
+    B23:
+        if (w9 == 0) goto B25;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B20;
 
@@ -157,7 +158,7 @@ class StreamingExpressionClipInputController
         if (x0 == 0) goto B14;
         TailCall(CPE.Live.ExpressionLipSyncExcludeShape.UpdateExclude);
 
-    B19:
+    B25:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B17;

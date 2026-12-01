@@ -18,7 +18,6 @@ class RenderCharacterRimLight
         // fcmp s0, #0.0
         if (ArmCondition.LS) goto B2;
         // fcmp s0, s1
-        // fcmp s0, #0.0
 
     B2:
         return;
@@ -31,10 +30,10 @@ class RenderCharacterRimLight
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B27;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B3:
+    B31:
         UnityEngine.Gizmos.DrawCube(/* … */);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B27;
@@ -136,10 +135,10 @@ class RenderCharacterRimLight
     private void Update()
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B19;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B18:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 == 0) goto B9;
@@ -153,11 +152,11 @@ class RenderCharacterRimLight
     B6:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B18;
 
-    B7:
+    B19:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -172,7 +171,7 @@ class RenderCharacterRimLight
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
         if (ArmCondition.NE) goto B5;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         if (x21 == 0) goto B17;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B17;

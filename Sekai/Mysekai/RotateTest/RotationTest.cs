@@ -52,12 +52,12 @@ class RotationTest
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B95;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B95:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -67,7 +67,7 @@ class RotationTest
         UnresolvedCall();
         UnresolvedCall();
         if (x28 == 0) goto B45;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
@@ -79,10 +79,10 @@ class RotationTest
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.GameObject.transform;
         Mysekai.ValueObjectConvertExtensions.ToVector3Int(/* … */);
-        if (x22 == 0) goto B48;
+        if (x22 == 0) goto B49;
         UnityEngine.Transform.set_position(/* … */);
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B48;
         UnresolvedCall();
         goto B7;
 
@@ -105,12 +105,12 @@ class RotationTest
     B28:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B97;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
         goto B34;
 
-    B32:
+    B97:
         if ((w9 & (1UL << 0)) != 0) goto B34;
 
     B33:
@@ -120,7 +120,7 @@ class RotationTest
         UnresolvedCall();
         UnresolvedCall();
         if (x23 == 0) goto B46;
-        if (w8 == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
         if (w8 != 0) goto B38;
         UnresolvedCall();
 
@@ -132,10 +132,10 @@ class RotationTest
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.GameObject.transform;
         Mysekai.ValueObjectConvertExtensions.ToVector3Int(/* … */);
-        if (x22 == 0) goto B52;
+        if (x22 == 0) goto B53;
         UnityEngine.Transform.set_position(/* … */);
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B52;
         UnresolvedCall();
         goto B28;
 
@@ -188,60 +188,60 @@ class RotationTest
         UnresolvedCall();
 
     B56:
-        goto B86;
-        goto B90;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B86;
-        goto B90;
-        goto B86;
-        goto B90;
+        goto B99;
+        goto B103;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B103;
+        goto B103;
+        goto B103;
+        goto B103;
+        goto B103;
+        goto B103;
+        goto B103;
+        goto B103;
+        goto B103;
+        goto B103;
+        goto B103;
+        goto B103;
+        goto B99;
+        goto B103;
+        goto B99;
+        goto B103;
 
-    B86:
+    B99:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B89;
+        if (ArmCondition.NE) goto B102;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B44;
         UnresolvedCall();
 
-    B89:
+    B102:
         UnresolvedCall();
         goto B94;
 
-    B90:
+    B103:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B93;
+        if (ArmCondition.NE) goto B88;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
 
-    B93:
+    B88:
         UnresolvedCall();
 
     B94:
@@ -270,12 +270,12 @@ class RotationTest
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B70:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -302,12 +302,12 @@ class RotationTest
     B17:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B71:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -334,12 +334,12 @@ class RotationTest
     B29:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B37;
-        if ((w9 & (1UL << 0)) != 0) goto B33;
+        if ((w9 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B34;
         goto B35;
 
-    B33:
+    B72:
         if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B34:
@@ -463,12 +463,12 @@ class RotationTest
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -500,18 +500,18 @@ class RotationTest
 
     B20:
         UnresolvedCall();
-        goto B21;
+        goto B26;
 
-    B21:
+    B26:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
 
-    B24:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -551,12 +551,12 @@ class RotationTest
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -566,7 +566,7 @@ class RotationTest
         UnresolvedCall();
         UnresolvedCall();
         if (x28 == 0) goto B34;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
@@ -641,32 +641,32 @@ class RotationTest
         UnresolvedCall();
 
     B40:
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B55:
+    B61:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B58;
+        if (ArmCondition.NE) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B23;
         UnresolvedCall();
 
-    B58:
+    B64:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -705,12 +705,12 @@ class RotationTest
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -720,7 +720,7 @@ class RotationTest
         UnresolvedCall();
         UnresolvedCall();
         if (x23 == 0) goto B26;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
@@ -768,32 +768,32 @@ class RotationTest
         UnresolvedCall();
 
     B32:
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
 
-    B47:
+    B53:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B50;
+        if (ArmCondition.NE) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B25;
         UnresolvedCall();
 
-    B50:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

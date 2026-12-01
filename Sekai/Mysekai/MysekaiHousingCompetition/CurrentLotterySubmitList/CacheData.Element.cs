@@ -38,7 +38,7 @@ class CacheData.Element
 
     public bool IsEntered(long ownerId, long submittedAt)
     {
-        // Generated implementations: 1, 68 bytes total.
+        // Generated implementations: 1, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -63,7 +63,7 @@ class CacheData.Element
 
     public bool NeedsEnteredNotice(long ownerId, long submittedAt)
     {
-        // Generated implementations: 1, 68 bytes total.
+        // Generated implementations: 1, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -84,7 +84,7 @@ class CacheData.Element
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B6:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B7:
         UnresolvedCall();
@@ -94,7 +94,7 @@ class CacheData.Element
     B9:
         if ((w9 & (1UL << 0)) == 0) goto B7;
 
-    B10:
+    B14:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -111,7 +111,7 @@ class CacheData.Element
 
     public void SetOffEnteredNotice(long ownerId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -137,7 +137,7 @@ class CacheData.Element
 
     public void UpdateEnteredSubmitData(long ownerId, long submittedAt)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

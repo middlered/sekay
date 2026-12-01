@@ -10,18 +10,18 @@ class VirtualLiveLobbyStarter
 
     private UniTask CreateData(GameObject commandObj, VirtualLiveSelectData.Setting setting, VirtualLiveLobbyStarter.RoomType roomType, VirtualLiveAssetLoader bootedVLAssetLoader)
     {
-        // Async MoveNext: 1996 bytes, 111 blocks, 43 conditional branches.
+        // Async MoveNext: 1964 bytes, 109 blocks, 41 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.VirtualLiveUtility.GetNewestSchedule x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 2, 2008 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1976 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,7 +34,7 @@ class VirtualLiveLobbyStarter
 
     public void Execute(GameObject commandObj, int virtualLiveId, VirtualLiveLobbyStarter.RoomType roomType, VirtualLiveAssetLoader bootedVLAssetLoader)
     {
-        // Async MoveNext: 1684 bytes, 92 blocks, 34 conditional branches.
+        // Async MoveNext: 1648 bytes, 89 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.MasterDataManager.GetMasterVirtualLive x1
@@ -46,11 +46,11 @@ class VirtualLiveLobbyStarter
         // Async call: Sekai.VirtualLiveUtility.GetNewestSchedule x1
         // Async call: System.Action..ctor x2
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1828 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1784 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -62,7 +62,7 @@ class VirtualLiveLobbyStarter
 
     public void ExecuteInviteJoin(GameObject commandObj, int virtualLiveId, int virtualLiveScheduleId, int virtualLiveBeginnerScheduleId, int privateRoomNumber, Action onJoinSuccess, Action<VirtualLiveLobbyStarter.ErrorReason> onJoinFailed)
     {
-        // Async MoveNext: 1880 bytes, 103 blocks, 37 conditional branches.
+        // Async MoveNext: 1828 bytes, 100 blocks, 34 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.MasterDataManager.GetMasterVirtualLive x1
@@ -75,11 +75,11 @@ class VirtualLiveLobbyStarter
         // Async call: Sekai.VirtualLive.VirtualLiveLobbyStarter.PreDownload x1
         // Async call: System.Action..ctor x3
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 2084 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2024 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -131,11 +131,11 @@ class VirtualLiveLobbyStarter
         CallConstructor<System.Action>(/* … */);
         VirtualLiveMatchingSubWindowDialog.Create(/* … */);
         if (x8 == 0) goto B9;
-        if (x8 != 0) goto B5;
+        if (x8 != 0) goto B11;
         if (x8 == 0) goto B9;
 
-    B5:
-        if (x20 == 0) goto B9;
+    B11:
+        if (x0 == 0) goto B9;
         VirtualLiveMatchingSubWindowDialog.SetupPublicMatching(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);

@@ -51,7 +51,7 @@ class MysekaiConvertItemModelBase
         UnresolvedCall();
         CallIndirect(x8);
         if (w0 == 0) goto B18;
-        goto B21;
+        goto B67;
 
     B10:
         if (x19 == 0) goto B66;
@@ -72,7 +72,7 @@ class MysekaiConvertItemModelBase
 
     B17:
         CallIndirect(x8);
-        if (w0 != 0) goto B21;
+        if (w0 != 0) goto B67;
 
     B18:
         return Result();
@@ -85,8 +85,8 @@ class MysekaiConvertItemModelBase
         // cmp w8, #1
         if (ArmCondition.GE) goto B3;
 
-    B21:
-        if (w8 == 0) goto B29;
+    B67:
+        if ((w8 & (1UL << 0)) == 0) goto B29;
 
     B22:
         if (x19 == 0) goto B66;
@@ -115,7 +115,7 @@ class MysekaiConvertItemModelBase
     B34:
         UnresolvedCall();
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B39;
+        if ((w0 & (1UL << 0)) == 0) goto B68;
 
     B35:
         return Result();
@@ -131,8 +131,8 @@ class MysekaiConvertItemModelBase
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) != 0) goto B35;
 
-    B39:
-        if (w8 != 0) goto B22;
+    B68:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
 
     B40:
         _ = Mysekai.MysekaiConvertItemModelBase.EnoughConsumedResources;
@@ -282,13 +282,13 @@ class MysekaiConvertItemModelBase
         if (ArmCondition.LT) goto B20;
         goto B10;
 
-    B9:
-        // cmp w23, w19
+    B22:
+        // cmp w24, w19
         if (ArmCondition.EQ) goto B20;
 
     B10:
         // cmp w8, #1
-        if (ArmCondition.LT) goto B9;
+        if (ArmCondition.LT) goto B22;
 
     B12:
         // cmp w22, w8
@@ -299,7 +299,7 @@ class MysekaiConvertItemModelBase
         if (ArmCondition.LT) goto B19;
         // cmp w22, w8
         if (ArmCondition.LT) goto B12;
-        goto B9;
+        goto B22;
 
     B17:
         // cmp w8, #0
@@ -438,13 +438,13 @@ class MysekaiConvertItemModelBase
         if (w8 == 0) goto B10;
         TailCall(Sekai.Mysekai.MysekaiUtility.GetWeeklyRefreshDateTime);
 
-    B9:
-        UnresolvedCall();
-        TailCall(Sekai.TimeUtility.GetNextMonthFirst);
-
     B10:
         UnresolvedCall();
         TailCall(Sekai.Mysekai.MysekaiUtility.GetWeeklyRefreshDateTime);
+
+    B9:
+        UnresolvedCall();
+        TailCall(Sekai.TimeUtility.GetNextMonthFirst);
 
     B11:
         UnresolvedCall();
@@ -459,11 +459,12 @@ class MysekaiConvertItemModelBase
 
     public bool IsDisplayable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         // cmp x19, #1
         if (ArmCondition.LT) goto B8;
         // cmp x20, #1
@@ -492,11 +493,11 @@ class MysekaiConvertItemModelBase
 
     public bool IsMatch(int tabId)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w8, w1
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -539,7 +540,8 @@ class MysekaiConvertItemModelBase
         Mysekai.MysekaiConvertItemModelBase.GetOnceConvertMinutes(/* … */);
         Mysekai.MysekaiConvertItemModelBase.GetConsumedResourceList(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         // cmp w8, #1
         if (ArmCondition.LT) goto B3;
         _ = Mysekai.MysekaiConvertItemModelBase.EnoughConsumedResources;
@@ -551,16 +553,17 @@ class MysekaiConvertItemModelBase
 
     private void SetupConvertibleCount()
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B9;
+    B22:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         if (x20 == 0) goto B11;
@@ -576,7 +579,14 @@ class MysekaiConvertItemModelBase
     B9:
         Mysekai.MysekaiConvertItemModelBase.EvaluateConvertibleCountWithUserResources(/* … */);
         if (w8 != 0) goto B21;
-        goto B20;
+
+    B23:
+        UnresolvedCall();
+
+    B21:
+        System.Math.Min(/* … */);
+        // cmp w0, #1
+        return;
 
     B11:
         Mysekai.MysekaiConvertItemModelBase.IsRefreshed(/* … */);
@@ -602,14 +612,7 @@ class MysekaiConvertItemModelBase
         System.Math.Min(/* … */);
         Mysekai.MysekaiConvertItemModelBase.EvaluateConvertibleCountWithUserResources(/* … */);
         if (w8 != 0) goto B21;
-
-    B20:
-        UnresolvedCall();
-
-    B21:
-        System.Math.Min(/* … */);
-        // cmp w0, #1
-        return;
+        goto B23;
     }
 
     public void SetupObtainUserResources(UserResource[] userResources)
@@ -656,7 +659,7 @@ class MysekaiConvertItemModelBase
 
     public bool get_EnoughConsumedResources()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -702,11 +705,11 @@ class MysekaiConvertItemModelBase
 
     public bool get_HasMultipleObtainResources()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w8, #1
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

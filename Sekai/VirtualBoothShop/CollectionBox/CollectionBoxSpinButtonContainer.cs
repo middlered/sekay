@@ -141,21 +141,21 @@ class CollectionBoxSpinButtonContainer
 
     B49:
         UnresolvedCall();
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
 
-    B54:
+    B59:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B58;
+        if (ArmCondition.NE) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B30;
         goto B37;
 
-    B58:
+    B61:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

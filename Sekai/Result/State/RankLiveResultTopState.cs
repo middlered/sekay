@@ -50,17 +50,17 @@ class RankLiveResultTopState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 772 bytes, 44 blocks, 13 conditional branches.
+        // Async MoveNext: 768 bytes, 44 blocks, 13 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.RankLive.Result.ScreenLayerRankLiveResult.ChangeStateTo x1
         // Async call: Sekai.Result.RankLiveResultTop.PlayEndAnimation x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 784 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 780 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -79,17 +79,17 @@ class RankLiveResultTopState
 
     protected override UniTask PlayStartAnimationAsync(CancellationToken token)
     {
-        // Async MoveNext: 2068 bytes, 130 blocks, 58 conditional branches.
+        // Async MoveNext: 1984 bytes, 124 blocks, 52 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.Result.RankLiveResultTop.PlayStartAnimation x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 2080 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1996 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -100,15 +100,15 @@ class RankLiveResultTopState
 
     private UniTask WaitForEnableTap()
     {
-        // Async MoveNext: 1080 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 1024 bytes, 63 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1092 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1036 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

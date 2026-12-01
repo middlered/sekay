@@ -5,15 +5,15 @@ class ComponentExtensions
 {
     public static T AddComponent<T>(GameObject self, T other)
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B15;
         UnresolvedCall();
 
-    B3:
-        if (x21 == 0) goto B11;
+    B15:
+        if (x0 == 0) goto B11;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
@@ -184,12 +184,12 @@ class ComponentExtensions
         _ = UnityEngine.Sprite.texture;
         if (x0 == 0) goto B53;
         _ = UnityEngine.Texture2D.format;
-        if (w8 == 0) goto B34;
+        if (w9 == 0) goto B56;
         UnityEngine.Experimental.Rendering.GraphicsFormatUtility.IsCrunchFormat(/* … */);
         if (w0 != 0) goto B35;
         goto B40;
 
-    B34:
+    B56:
         UnresolvedCall();
         UnityEngine.Experimental.Rendering.GraphicsFormatUtility.IsCrunchFormat(/* … */);
         if (w0 == 0) goto B40;

@@ -19,38 +19,22 @@ class LiveCategoryVoicePageController
 
     private CharacterArchiveVoicePlayDialogViewData CreateVoicePlayDialogViewData(VoicePageLiveCellViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
-        _ = CharacterArchive.Voice.Live.VoicePageLiveCellViewData.IsPairVoice;
+    B13:
+        if (x19 == 0) goto B9;
+        System.String.IsNullOrEmpty(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.Voice.CharacterArchiveVoicePlayDialogVoiceConfiguration>(/* … */);
+        if ((w22 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if ((w21 & (1UL << 0)) == 0) goto B4;
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B9;
-        UnresolvedCall();
-        goto B8;
+        CallConstructor<CharacterArchive.Voice.CharacterArchiveVoicePlayDialogVoiceConfiguration>(/* … */);
 
-    B4:
+    B16:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B9;
-        UnresolvedCall();
-
-    B8:
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.Voice.CharacterArchiveVoicePlayDialogViewData>(/* … */);
         return Result();
 
     B9:
@@ -70,7 +54,7 @@ class LiveCategoryVoicePageController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         SoundManager.PlaySE(/* … */);
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         TailCall(Sekai.CharacterArchive.Voice.Live.LiveCategoryVoicePageController.PlayVoice);
 
     B7:
@@ -110,7 +94,7 @@ class LiveCategoryVoicePageController
     private void PlayVoice(VoicePageLiveCellViewData viewData)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -118,21 +102,21 @@ class LiveCategoryVoicePageController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         CharacterArchive.Voice.Live.LiveCategoryVoicePageController.CreateVoicePlayDialogViewData(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B10;
 
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B6:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B12;
+        if (x23 == 0) goto B12;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B12;
@@ -153,10 +137,10 @@ class LiveCategoryVoicePageController
 
     private void Sekai.CharacterArchive.Voice.IVoicePageController.Hide()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CharacterArchive.CharacterArchivePageBase.Hide);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -213,7 +197,7 @@ class LiveCategoryVoicePageController
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B26;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
-        if (x23 == 0) goto B26;
+        if (x22 == 0) goto B26;
         if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
@@ -222,7 +206,7 @@ class LiveCategoryVoicePageController
         if (x0 == 0) goto B26;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B26;
-        if (x25 == 0) goto B26;
+        if (x23 == 0) goto B26;
         if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
@@ -243,9 +227,7 @@ class LiveCategoryVoicePageController
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B26;
-        UnresolvedCall();
-        UnresolvedCall();
-        CharacterArchive.CharacterArchiveVoiceLiveCategoryFilterDialog.InitializeComponent(/* … */);
+        CharacterArchive.CharacterArchiveVoiceLiveCategoryFilterDialog.Setup(/* … */);
         return;
 
     B26:
@@ -278,10 +260,10 @@ class LiveCategoryVoicePageController
 
     private void Sekai.CharacterArchive.Voice.IVoicePageController.Show()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CharacterArchive.CharacterArchivePageBase.Show);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -327,19 +309,19 @@ class LiveCategoryVoicePageController
 
     private bool Sekai.CharacterArchive.Voice.IVoicePageController.get_IsEnabledUnitFilter()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private int Sekai.CharacterArchive.Voice.IVoicePageController.get_PageCount()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -350,10 +332,10 @@ class LiveCategoryVoicePageController
 
     private SortFilterDisplayStatus Sekai.CharacterArchive.Voice.IVoicePageController.get_SortFilterDisplayStatus()
     {
-        if (x9 == 0) goto B2;
+        if (x9 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -64,10 +64,10 @@ class ScreenLayerCollectionGachaResaleShopTopView
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B18:
+    B37:
         CP.LogUtility.LogError(/* … */);
         if (x0 == 0) goto B25;
         _ = UnityEngine.Component.gameObject;

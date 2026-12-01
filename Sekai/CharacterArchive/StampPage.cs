@@ -5,15 +5,23 @@ class StampPage
 {
     public StampPage()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.CharacterArchive.CharacterArchivePageBase..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void Awake()
@@ -96,7 +104,7 @@ class StampPage
 
     public IEnumerator Refresh(List<CharacterArchiveStampCell.ViewData> viewData, int index, Action<int, int> pageAction)
     {
-        // Generated implementations: 6, 936 bytes total.
+        // Generated implementations: 6, 932 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -164,7 +172,7 @@ class StampPage
 
     public override void SetPageInputs()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -188,24 +196,24 @@ class StampPage
         UnresolvedCall();
 
     B9:
-        if (w8 == 0) goto B12;
-        if (x21 != 0) goto B16;
+        if (w8 == 0) goto B18;
+        if (x1 != 0) goto B20;
         goto B13;
 
-    B12:
+    B18:
         UnresolvedCall();
-        if (x21 != 0) goto B16;
+        if (x1 != 0) goto B20;
 
     B13:
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B15:
+    B19:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B20:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);

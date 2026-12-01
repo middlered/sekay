@@ -18,10 +18,10 @@ class FixOpponentView
         // Async call: System.String.Format x1
         // Async call: UnityEngine.Canvas.set_sortingOrder x1
         // Generated implementations: 2, 1584 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

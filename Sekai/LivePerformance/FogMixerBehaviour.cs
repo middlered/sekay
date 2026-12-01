@@ -22,19 +22,19 @@ class FogMixerBehaviour
         UnityEngine.Playables.PlayableExtensions.GetInputCount<__Il2CppFullySharedGenericStructType>(/* … */);
         // cmp w0, #1
         if (ArmCondition.LT) goto B13;
-        goto B5;
+        goto B15;
 
     B4:
         UnityEngine.Playables.PlayableExtensions.GetInputCount<__Il2CppFullySharedGenericStructType>(/* … */);
         // cmp w22, w0
         if (ArmCondition.GE) goto B13;
 
-    B5:
+    B15:
         UnityEngine.Playables.PlayableExtensions.GetInput<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B7:
+    B17:
         UnityEngine.Playables.ScriptPlayable<object>.op_Explicit(/* … */);
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
         if (w8 == 0) goto B10;

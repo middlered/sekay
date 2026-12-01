@@ -11,25 +11,25 @@ class ComboView
     public void Clear()
     {
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        if (x0 == 0) goto B13;
+        UnityEngine.Transform.set_localScale(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B13;
         UnityEngine.Transform.set_localScale(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
         if (x20 == 0) goto B13;
         UnityEngine.Transform.set_localScale(/* … */);
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        if (x20 == 0) goto B13;
-        UnityEngine.Transform.set_localScale(/* … */);
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
@@ -50,35 +50,34 @@ class ComboView
     public void Excute(int combo, bool isApScore)
     {
         // cmp w8, w1
-        if (ArmCondition.NE) goto B2;
+        if (ArmCondition.NE) goto B105;
 
     B1:
         return;
 
-    B2:
+    B105:
         _ = UnityEngine.Component.transform;
-        // cmp w28, #0
-        if (ArmCondition.LE) goto B7;
-        if (w8 != 0) goto B5;
+        // cmp w20, #0
+        if (ArmCondition.LE) goto B109;
+        if ((w8 & (1UL << 0)) != 0) goto B108;
         UnresolvedCall();
 
-    B5:
-        if (x22 != 0) goto B10;
+    B108:
+        if (x0 != 0) goto B112;
         goto B103;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B109:
+        if ((w8 & (1UL << 0)) != 0) goto B111;
         UnresolvedCall();
 
-    B9:
-        if (x22 == 0) goto B103;
+    B111:
+        if (x0 == 0) goto B103;
 
-    B10:
+    B112:
         UnityEngine.Transform.set_localScale(/* … */);
-        // cmp w8, #0
-        if (w8 == 0) goto B12;
+        if (ArmCondition.EQ) goto B114;
 
-    B12:
+    B114:
         if (x0 == 0) goto B103;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B103;
@@ -89,63 +88,62 @@ class ComboView
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B103;
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
-        // cmp w28, #1
+        // cmp w20, #1
         if (ArmCondition.LT) goto B19;
         UnresolvedCall();
-        // fcmp s0, s1
-        goto B20;
+        goto B117;
 
     B19:
 
-    B20:
+    B117:
         goto B23;
 
     B21:
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
 
-    B22:
+    B118:
 
     B23:
         if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
     B25:
-        if (x8 != 0) goto B28;
+        if (x8 != 0) goto B121;
         if (x0 == 0) goto B103;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B103;
 
-    B28:
-        // cmp w26, w8
+    B121:
+        // cmp w28, w8
         if (ArmCondition.GE) goto B1;
-        // cmp w27, w26
-        if (ArmCondition.LE) goto B34;
-        if (w8 != 0) goto B32;
+        // cmp w26, w28
+        if (ArmCondition.LE) goto B127;
+        if ((w8 & (1UL << 0)) != 0) goto B125;
         UnresolvedCall();
 
-    B32:
-        if (w9 != 0) goto B38;
-        goto B37;
+    B125:
+        if ((w9 & (1UL << 0)) == 0) goto B31;
+        goto B38;
 
-    B34:
-        if (w8 != 0) goto B36;
+    B127:
+        if ((w8 & (1UL << 0)) != 0) goto B129;
         UnresolvedCall();
 
-    B36:
-        if (w9 != 0) goto B38;
+    B129:
+        if ((w9 & (1UL << 0)) != 0) goto B38;
 
-    B37:
+    B31:
         UnresolvedCall();
 
     B38:
-        if ((w8 & (1UL << 0)) == 0) goto B41;
-        if (x8 != 0) goto B44;
+        if ((w8 & (1UL << 0)) == 0) goto B130;
+        if (x8 != 0) goto B132;
         goto B42;
 
-    B41:
+    B130:
         UnresolvedCall();
-        if (x8 != 0) goto B44;
+        if (x8 != 0) goto B132;
 
     B42:
         if (x0 == 0) goto B103;
@@ -153,8 +151,8 @@ class ComboView
         UnresolvedCall();
         if (x8 == 0) goto B103;
 
-    B44:
-        // cmp w26, w9
+    B132:
+        // cmp w28, w9
         if (ArmCondition.HS) goto B104;
         if (x0 == 0) goto B103;
         _ = UnityEngine.Component.transform;
@@ -164,14 +162,14 @@ class ComboView
         UnresolvedCall();
 
     B49:
-        if (x8 != 0) goto B52;
+        if (x8 != 0) goto B135;
         if (x0 == 0) goto B103;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B103;
 
-    B52:
-        // cmp w26, w9
+    B135:
+        // cmp w28, w9
         if (ArmCondition.HS) goto B104;
         if (x0 == 0) goto B103;
         _ = UnityEngine.Component.transform;
@@ -181,93 +179,93 @@ class ComboView
         UnresolvedCall();
 
     B57:
-        if (x8 != 0) goto B60;
+        if (x8 != 0) goto B138;
         if (x0 == 0) goto B103;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B103;
 
-    B60:
-        // cmp w26, w9
-        if (ArmCondition.HS) goto B104;
-        if (x11 == 0) goto B103;
+    B138:
         // cmp w28, w9
+        if (ArmCondition.HS) goto B104;
+        if (x23 == 0) goto B103;
+        // cmp w20, w9
         if (ArmCondition.HS) goto B104;
         if (x0 == 0) goto B103;
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
         if (x8 == 0) goto B103;
-        // cmp w26, w9
+        // cmp w28, w9
         if (ArmCondition.GE) goto B90;
-        if ((w9 & (1UL << 0)) != 0) goto B70;
+        if ((w9 & (1UL << 0)) != 0) goto B144;
         UnresolvedCall();
-        if (x8 != 0) goto B70;
+        if (x8 != 0) goto B144;
         if (x0 == 0) goto B103;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B103;
 
-    B70:
-        // cmp w26, w9
+    B144:
+        // cmp w28, w9
         if (ArmCondition.HS) goto B104;
         if (x0 == 0) goto B103;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B103;
         UnityEngine.Transform.set_localScale(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B75;
+        if ((w8 & (1UL << 0)) != 0) goto B145;
         UnresolvedCall();
 
-    B75:
-        if (x8 != 0) goto B78;
+    B145:
+        if (x8 != 0) goto B146;
         if (x0 == 0) goto B103;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B103;
 
-    B78:
-        // cmp w26, w9
+    B146:
+        // cmp w28, w9
         if (ArmCondition.HS) goto B104;
         if (x0 == 0) goto B103;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B103;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B83;
+        if ((w8 & (1UL << 0)) != 0) goto B147;
         UnresolvedCall();
 
-    B83:
-        if (x8 != 0) goto B86;
+    B147:
+        if (x8 != 0) goto B148;
         if (x0 == 0) goto B103;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B103;
 
-    B86:
-        // cmp w26, w9
-        if (ArmCondition.HS) goto B104;
+    B148:
         // cmp w28, w9
+        if (ArmCondition.HS) goto B104;
+        // cmp w20, w9
         if (ArmCondition.HS) goto B104;
         if (x0 == 0) goto B103;
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
 
     B90:
         if (x8 == 0) goto B103;
-        // cmp w26, w9
-        if (ArmCondition.GE) goto B22;
+        // cmp w28, w9
+        if (ArmCondition.GE) goto B118;
         if (x0 == 0) goto B103;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B103;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x8 == 0) goto B103;
-        // cmp w26, w9
+        // cmp w28, w9
         if (ArmCondition.HS) goto B104;
         if (x0 == 0) goto B103;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B103;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x8 == 0) goto B103;
-        // cmp w26, w9
+        // cmp w28, w9
         if (ArmCondition.HS) goto B104;
         if (x9 == 0) goto B103;
-        // cmp w28, w10
+        // cmp w20, w10
         if (ArmCondition.HS) goto B104;
         if (x0 != 0) goto B21;
 
@@ -301,9 +299,9 @@ class ComboView
 
     private void Update()
     {
-        // fcmp s0, s3
+        // fcmp s0, s1
         // fcmp s0, #0.0
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -312,7 +310,7 @@ class ComboView
         // fcmp s1, s3
         // fcmp s1, #0.0
         // fcmp s0, s2
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -331,7 +329,7 @@ class ComboView
 
     B11:
         // cmp w8, #1
-        if (ArmCondition.LT) goto B15;
+        if (ArmCondition.LT) goto B30;
 
     B13:
         if (x0 == 0) goto B27;
@@ -339,9 +337,10 @@ class ComboView
         // cmp w20, w8
         if (ArmCondition.LT) goto B13;
 
-    B15:
-        if (w8 == 0) goto B26;
-        if (w8 != 0) goto B18;
+    B30:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
     B18:

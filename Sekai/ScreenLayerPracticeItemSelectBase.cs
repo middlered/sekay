@@ -41,6 +41,11 @@ class ScreenLayerPracticeItemSelectBase
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B10;
 
+    B90:
+
+    B18:
+        if (w8 == 0) goto B22;
+
     B9:
         // fcmp s1, s0
         // cmp w8, w9
@@ -48,12 +53,12 @@ class ScreenLayerPracticeItemSelectBase
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B91;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B91:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -64,13 +69,9 @@ class ScreenLayerPracticeItemSelectBase
         UnresolvedCall();
         if ((w20 & (1UL << 31)) != 0) goto B23;
         if (x22 == 0) goto B71;
-        if (w8 == 0) goto B21;
-        if (w8 != 0) goto B9;
-        goto B22;
-
-    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        goto B90;
 
     B22:
         UnresolvedCall();
@@ -84,22 +85,24 @@ class ScreenLayerPracticeItemSelectBase
         if (ArmCondition.LE) goto B66;
         System.Linq.Enumerable.Reverse<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B67;
-        if (x9 == 0) goto B30;
+        if (x9 == 0) goto B95;
 
     B28:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B31;
+        if (ArmCondition.EQ) goto B97;
         if (ArmCondition.NE) goto B28;
 
-    B30:
+    B95:
         UnresolvedCall();
-        goto B32;
+        CallIndirect(x9);
+        if (x0 != 0) goto B33;
+        goto B68;
 
-    B31:
-
-    B32:
-        CallIndirect(x8);
+    B97:
+        CallIndirect(x9);
         if (x0 == 0) goto B68;
+
+    B33:
         goto B36;
 
     B34:
@@ -239,7 +242,7 @@ class ScreenLayerPracticeItemSelectBase
 
     protected virtual void CreateData()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -290,7 +293,7 @@ class ScreenLayerPracticeItemSelectBase
 
     protected virtual int GetSelectedItemExpNum()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -486,12 +489,12 @@ class ScreenLayerPracticeItemSelectBase
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -555,10 +558,10 @@ class ScreenLayerPracticeItemSelectBase
         UIPartsSelectNumberItemCell.Setup(/* … */);
         return;
 
-    B7:
+    B8:
         UnresolvedCall();
 
-    B8:
+    B7:
         UnresolvedCall();
     }
 
@@ -574,10 +577,10 @@ class ScreenLayerPracticeItemSelectBase
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardSmallStill.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -597,6 +600,8 @@ class ScreenLayerPracticeItemSelectBase
         if (x19 == 0) goto B14;
         goto B6;
 
+    B20:
+
     B5:
         if (x0 == 0) goto B19;
 
@@ -612,12 +617,14 @@ class ScreenLayerPracticeItemSelectBase
         if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B19;
-        goto B5;
+        if (x8 != 0) goto B20;
+
+    B19:
+        UnresolvedCall();
 
     B14:
         // cmp w8, #1
-        if (ArmCondition.GE) goto B18;
+        if (ArmCondition.GE) goto B22;
 
     B16:
         CallIndirect(x9);
@@ -628,10 +635,8 @@ class ScreenLayerPracticeItemSelectBase
         // cmp w8, w9
         return Result();
 
-    B18:
+    B22:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-
-    B19:
         UnresolvedCall();
     }
 
@@ -670,7 +675,7 @@ class ScreenLayerPracticeItemSelectBase
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
@@ -767,7 +772,7 @@ class ScreenLayerPracticeItemSelectBase
 
     private List<UIPartsSelectNumberItemCell.ViewData> SortCalcAutoExpCellDataList(List<UIPartsSelectNumberItemCell.ViewData> cellDataList)
     {
-        // Generated implementations: 2, 240 bytes total.
+        // Generated implementations: 2, 236 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -848,7 +853,7 @@ class ScreenLayerPracticeItemSelectBase
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -900,7 +905,7 @@ class ScreenLayerPracticeItemSelectBase
 
     protected virtual void UpdateResetButton()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 

@@ -27,45 +27,45 @@ class TypeWriterMixerBehaviour
         if (x10 == 0) goto B26;
         // cmp w0, w11
         if (ArmCondition.HS) goto B27;
-        if (x23 == 0) goto B26;
+        if (x22 == 0) goto B26;
         if (x9 == 0) goto B26;
         // fcmp s0, s1
         // fcmp s0, #0.0
         // fcmp s0, s1
-        if (w8 == 0) goto B17;
+        if (w9 == 0) goto B32;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B18;
-        goto B25;
+        goto B34;
 
     B14:
         if (w8 == 0) goto B21;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B22;
-        goto B25;
+        goto B34;
 
-    B17:
+    B32:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B34;
 
     B18:
         if (x0 == 0) goto B26;
         System.String.Substring(/* … */);
         if (x19 == 0) goto B26;
-        goto B24;
+        goto B33;
 
     B21:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B34;
 
     B22:
         if (x0 == 0) goto B26;
 
-    B24:
+    B33:
         TailCall(TMPro.TMP_Text.SetText);
 
-    B25:
+    B34:
         return;
 
     B26:
@@ -77,7 +77,7 @@ class TypeWriterMixerBehaviour
 
     public void Setup(TextMeshPro bindingText)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

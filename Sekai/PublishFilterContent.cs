@@ -10,28 +10,29 @@ class PublishFilterContent
 
     private void SetFilter(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(PublishedFilteredData filteredData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<PublishedFilteredData>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B9;
         if (x0 == 0) goto B9;
-        UnresolvedCall();
-        if (x8 == 0) goto B9;
+        PublishedFilteredData.SetData(/* … */);
+        if (x0 == 0) goto B9;
+        PublishedFilteredData.SetPublishedAd(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B9;
@@ -99,17 +100,16 @@ class PublishFilterContent
     public PublishedFilteredData get_FilteredData()
     {
         if (x0 == 0) goto B8;
-        // cmp w9, #1
-        if (ArmCondition.NE) goto B4;
+        _ = PublishedFilteredData.IsAD;
+        if (w0 == 0) goto B12;
         if (x8 == 0) goto B8;
-        goto B5;
 
-    B4:
-
-    B5:
+    B12:
+        if (x0 == 0) goto B8;
         if (x9 == 0) goto B8;
         // cmp w8, w10
         if (ArmCondition.HS) goto B9;
+        PublishedFilteredData.SetPublishedAd(/* … */);
         return Result();
 
     B8:

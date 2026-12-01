@@ -103,19 +103,19 @@ class DeckListEditController
 
     public void ChangeDeckBack()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DeckListView.ChangeDeck);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void ChangeDeckNext()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DeckListView.ChangeDeck);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -126,7 +126,7 @@ class DeckListEditController
 
     public bool ContainsCardIdInSupportDeck(HashSet<int> cardIds)
     {
-        // Generated implementations: 2, 152 bytes total.
+        // Generated implementations: 2, 148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -199,12 +199,12 @@ class DeckListEditController
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B32;
 
     B7:
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x8 == 0) goto B28;
-        if (x9 == 0) goto B28;
+        if (x8 == 0) goto B32;
+        if (x9 == 0) goto B32;
         goto B11;
 
     B10:
@@ -214,47 +214,48 @@ class DeckListEditController
         if (ArmCondition.GE) goto B27;
         goto B14;
 
+    B30:
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+
     B13:
-        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B32;
 
     B14:
-        if (x9 == 0) goto B28;
+        if (x9 == 0) goto B32;
         // cmp x24, x10
-        if (ArmCondition.HS) goto B29;
-        if (x10 == 0) goto B28;
-        if (x10 == 0) goto B28;
+        if (ArmCondition.HS) goto B28;
+        if (x10 == 0) goto B32;
+        if (x10 == 0) goto B32;
         // cmp w27, w11
         if (ArmCondition.GE) goto B10;
-        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B32;
         if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
 
     B22:
         if (x23 == 0) goto B13;
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B32;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
-        if (x0 == 0) goto B28;
-        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B13;
+        if (x0 != 0) goto B30;
+
+    B32:
+        UnresolvedCall();
 
     B27:
         return;
 
     B28:
         UnresolvedCall();
-
-    B29:
-        UnresolvedCall();
     }
 
     public PutUserDeckAPI CreatePutUserDeckAPI(PutUserDeckRequest putUserDeckRequest)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Service.DeckEditDataService.CreatePutUserDeckAPI);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -305,12 +306,12 @@ class DeckListEditController
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -371,7 +372,7 @@ class DeckListEditController
 
     public UniTask<bool> ExecuteEditAPI(bool checkChangedMainDeck = true)
     {
-        // Async MoveNext: 2808 bytes, 165 blocks, 55 conditional branches.
+        // Async MoveNext: 2800 bytes, 165 blocks, 55 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.DeckCardOrderLocalSettings.LoadFromStorage x1
@@ -398,17 +399,17 @@ class DeckListEditController
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 2980 bytes total.
+        // Generated implementations: 4, 2968 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -446,7 +447,7 @@ class DeckListEditController
 
     private UniTask HandleDeckMemberSwap(bool shouldSwap, CardDeckCutOutViewDataBase targetMember, CardDeckCutOutViewDataBase sourceMember)
     {
-        // Async MoveNext: 1588 bytes, 126 blocks, 53 conditional branches.
+        // Async MoveNext: 1548 bytes, 123 blocks, 50 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.DeckCardOrderLocalSettings.LoadFromStorage x1
         // Async call: Sekai.DeckCardOrderLocalSettings.SetDeckCardOrderFromMemberData x1
@@ -457,11 +458,11 @@ class DeckListEditController
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>.get_Value x1
-        // Generated implementations: 2, 1600 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1560 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -501,7 +502,7 @@ class DeckListEditController
         UnresolvedCall();
     }
 
-    public void Initialize(bool isAvailableCostumeSelection, Nullable<LivePlayMode> livePlayMode, bool isMVOnlyDeck = false)
+    public void Initialize(bool isAvailableCostumeSelection, Nullable<LivePlayMode> livePlayMode, TotalPowerDataModel totalPowerData, Action<int> onSelectDeck, bool isMVOnlyDeck = false)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -515,7 +516,7 @@ class DeckListEditController
         DeckListView.Initialize(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B14;
 
     B5:
         if (x0 == 0) goto B10;
@@ -528,7 +529,7 @@ class DeckListEditController
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B5;
 
-    B9:
+    B14:
         return;
 
     B10:
@@ -538,9 +539,9 @@ class DeckListEditController
     public bool IsDifferentLeader()
     {
         if (x8 == 0) goto B18;
-        if (x10 == 0) goto B18;
         if (x9 == 0) goto B18;
-        // cmp w11, w10
+        if (x10 == 0) goto B18;
+        // cmp w11, w9
         if (ArmCondition.HS) goto B19;
         if (x11 == 0) goto B18;
         if (x11 == 0) goto B18;
@@ -548,7 +549,7 @@ class DeckListEditController
         if (w12 == 0) goto B19;
         if (x11 == 0) goto B18;
         if (x11 == 0) goto B18;
-        // cmp w8, w10
+        // cmp w8, w9
         if (ArmCondition.HS) goto B19;
         if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
@@ -590,17 +591,17 @@ class DeckListEditController
         if (x0 == 0) goto B34;
         CardViewDataBase.ExistsCard(/* … */);
         if (w0 == 0) goto B25;
-        if (x8 == 0) goto B34;
         if (x9 == 0) goto B34;
-        if (x8 == 0) goto B34;
-        // cmp w9, w10
+        if (x10 == 0) goto B34;
+        if (x9 == 0) goto B34;
+        // cmp w10, w11
         if (ArmCondition.HS) goto B35;
-        if (x8 == 0) goto B34;
-        if (x8 == 0) goto B34;
-        if (w9 == 0) goto B35;
-        if (w8 == 0) goto B27;
         if (x9 == 0) goto B34;
-        if (x9 != 0) goto B31;
+        if (x9 == 0) goto B34;
+        if (w10 == 0) goto B35;
+        if (w9 == 0) goto B49;
+        if (x10 == 0) goto B34;
+        if (x10 != 0) goto B52;
         goto B34;
 
     B25:
@@ -609,17 +610,17 @@ class DeckListEditController
     B26:
         return Result();
 
-    B27:
-        if (x9 == 0) goto B34;
-        if (x9 == 0) goto B34;
+    B49:
         if (x10 == 0) goto B34;
-        // cmp w11, w10
+        if (x10 == 0) goto B34;
+        if (x11 == 0) goto B34;
+        // cmp w12, w11
         if (ArmCondition.NE) goto B33;
 
-    B31:
-        if (x10 == 0) goto B34;
-        // cmp w8, #0
-        // ccmp w9, w10, #0, ne
+    B52:
+        if (x8 == 0) goto B34;
+        // cmp w9, #0
+        // ccmp w10, w8, #0, ne
         return Result();
 
     B33:
@@ -634,7 +635,7 @@ class DeckListEditController
 
     public bool IsValidCurrentDeck()
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -652,39 +653,39 @@ class DeckListEditController
         // cmp w9, w10
         if (ArmCondition.HS) goto B22;
         if (x8 == 0) goto B21;
-        if (w8 == 0) goto B10;
-        if (x21 != 0) goto B14;
+        if (w8 == 0) goto B24;
+        if (x1 != 0) goto B26;
         goto B11;
 
-    B10:
+    B24:
         UnresolvedCall();
-        if (x21 != 0) goto B14;
+        if (x1 != 0) goto B26;
 
     B11:
-        if (w9 != 0) goto B13;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B13:
+    B25:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B26:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B16:
-        if (x21 != 0) goto B20;
-        if (w9 != 0) goto B19;
+    B28:
+        if (x1 != 0) goto B31;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B19:
+    B30:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B20:
+    B31:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToHashSet<__Il2CppFullySharedGenericType>(/* … */);
         DeckListEditController.ContainsCardIdInSupportDeck(/* … */);
@@ -794,7 +795,7 @@ class DeckListEditController
         if (x8 == 0) goto B37;
         if (x0 == 0) goto B37;
         MasterDataManager.GetMasterCard(/* … */);
-        // cmp w25, w26
+        // cmp w24, w25
         if (ArmCondition.NE) goto B26;
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
         if (w0 == 0) goto B22;
@@ -865,16 +866,16 @@ class DeckListEditController
     private void OnClickCard(CardDeckCutOutViewDataBase data)
     {
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B4;
-        if (w8 != 0) goto B7;
-        if (x8 == 0) goto B7;
+        if (ArmCondition.EQ) goto B10;
+        if (w8 != 0) goto B12;
+        if (x8 == 0) goto B12;
         TailJumpIndirect(x3);
 
-    B4:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -882,7 +883,7 @@ class DeckListEditController
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B7:
+    B12:
         return;
     }
 
@@ -1165,7 +1166,7 @@ class DeckListEditController
 
     private UniTask OnSelectedMemberSwap(CardDeckCutOutViewDataBase data)
     {
-        // Async MoveNext: 3744 bytes, 277 blocks, 99 conditional branches.
+        // Async MoveNext: 3660 bytes, 276 blocks, 99 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.DeckListEditController.HandleDeckMemberSwap x2
         // Async call: Sekai.DeckListEditController.ResetSupportDeckData x1
@@ -1182,11 +1183,11 @@ class DeckListEditController
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>.get_Value x14
         // Async call: System.Object..ctor x5
-        // Generated implementations: 4, 3884 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3800 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1197,12 +1198,12 @@ class DeckListEditController
 
     private void OnSuccessSaveDeck()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         DeckCardOrderLocalSettings.LoadFromStorage(/* … */);
         DeckCardOrderLocalSettings.SaveToStorage(/* … */);
         TailCall(Sekai.UserMvDeckData.SaveToStorage);
 
-    B2:
+    B5:
         return;
     }
 
@@ -1217,10 +1218,10 @@ class DeckListEditController
         CallIndirect(x9);
 
     B5:
-        if ((w20 & (1UL << 0)) != 0) goto B7;
+        if ((w20 & (1UL << 0)) != 0) goto B11;
         DeckListEditController.ResetState(/* … */);
 
-    B7:
+    B11:
         return;
 
     B8:
@@ -1317,30 +1318,30 @@ class DeckListEditController
         if (x9 == 0) goto B33;
         // cmp w8, #1
         if (ArmCondition.LT) goto B34;
-        goto B8;
+        goto B36;
 
     B7:
         // cmp x19, x8
         if (ArmCondition.GE) goto B34;
 
-    B8:
-        if (x28 == 0) goto B35;
+    B36:
+        if (x20 == 0) goto B35;
         if (x24 == 0) goto B27;
         // cmp w8, #1
         if (ArmCondition.LT) goto B7;
-        goto B14;
+        goto B39;
 
     B12:
         SupportDeckData.ResetDeckData(/* … */);
 
-    B13:
-        // cmp w20, w8
+    B38:
+        // cmp w21, w8
         if (ArmCondition.GE) goto B7;
 
-    B14:
+    B39:
         if (x8 == 0) goto B35;
         // cmp w9, #5
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B38;
         if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
@@ -1354,28 +1355,28 @@ class DeckListEditController
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B13;
-        if (x9 == 0) goto B35;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B13;
+        if (w0 == 0) goto B38;
+        if (x8 == 0) goto B35;
+        // cmp w9, #1
+        if (ArmCondition.LT) goto B38;
 
     B23:
         if (x10 == 0) goto B35;
-        // cmp w10, w21
+        // cmp w10, w22
         if (ArmCondition.EQ) goto B12;
-        // cmp x8, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B23;
-        goto B13;
+        goto B38;
 
     B27:
         // cmp w8, #1
         if (ArmCondition.LT) goto B7;
 
-    B29:
-        if (x10 == 0) goto B35;
-        // cmp w10, #5
+    B20:
+        if (x9 == 0) goto B35;
+        // cmp w9, #5
         if (ArmCondition.NE) goto B35;
-        if (ArmCondition.NE) goto B29;
+        if (ArmCondition.NE) goto B20;
         goto B7;
 
     B33:
@@ -1437,13 +1438,13 @@ class DeckListEditController
     B10:
 
     B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B13:
+    B28:
         UnresolvedCall();
-        if (w8 == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
@@ -1457,7 +1458,7 @@ class DeckListEditController
         if (x0 == 0) goto B26;
         goto B24;
 
-    B21:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -1482,10 +1483,10 @@ class DeckListEditController
 
     public void ResetSupportDeckListAnchorAll()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.SupportDeckEditView.ResetListAnchorAll);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1540,19 +1541,17 @@ class DeckListEditController
 
     B21:
         if (x8 == 0) goto B26;
-        // cmp x9, #6
+        // cmp w9, #6
         if (ArmCondition.NE) goto B26;
-        // cmp w9, #5
-        if (ArmCondition.LS) goto B33;
         if (x8 == 0) goto B32;
         UnresolvedCall();
         CallConstructor<UserMvDeck>(/* … */);
-        goto B27;
+        goto B37;
 
     B26:
 
-    B27:
-        if (x24 == 0) goto B32;
+    B37:
+        if (x23 == 0) goto B32;
         if (x20 == 0) goto B30;
         UnresolvedCall();
         if (x0 == 0) goto B34;
@@ -1582,7 +1581,12 @@ class DeckListEditController
     B2:
         if (x20 == 0) goto B15;
         DeckView.DeckData.IsEmptyDeck(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B16;
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+
+    B16:
+        return;
+
+    B4:
         DeckView.DeckData.IsEmptyDeck(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         DeckView.DeckData.IsEnoughMemberDeck(/* … */);
@@ -1599,24 +1603,19 @@ class DeckListEditController
         UnresolvedCall();
 
     B10:
-        if (x8 == 0) goto B17;
-        // cmp x9, #6
-        if (ArmCondition.NE) goto B17;
-        // cmp w9, #5
-        if (ArmCondition.LS) goto B22;
+        if (x8 == 0) goto B27;
+        // cmp w9, #6
+        if (ArmCondition.NE) goto B27;
         if (x8 == 0) goto B15;
         UnresolvedCall();
         CallConstructor<UserMvDeck>(/* … */);
-        if (x23 != 0) goto B18;
+        if (x22 != 0) goto B18;
 
     B15:
         UnresolvedCall();
 
-    B16:
-        return;
-
-    B17:
-        if (x23 == 0) goto B15;
+    B27:
+        if (x22 == 0) goto B15;
 
     B18:
         if (x20 == 0) goto B20;
@@ -1741,7 +1740,7 @@ class DeckListEditController
 
     B2:
         DeckUtility.GetMainDeckId(/* … */);
-        if (x21 != 0) goto B6;
+        if (x21 != 0) goto B20;
         goto B19;
 
     B4:
@@ -1753,34 +1752,31 @@ class DeckListEditController
         DeckUtility.GetMainDeckId(/* … */);
         if (x21 == 0) goto B19;
 
-    B6:
-        if (w8 == 0) goto B11;
-        if ((w8 & (1UL << 0)) == 0) goto B15;
-
-    B8:
-        if (w8 == 0) goto B16;
-
-    B9:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B17;
-
-    B10:
-        return;
-
-    B11:
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         if (x0 == 0) goto B19;
         DeckSelector.SetInteractive(/* … */);
         if (x0 == 0) goto B19;
         UI.CustomButton.SetActive(/* … */);
         if (x0 == 0) goto B19;
         UI.CustomButton.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B8;
 
-    B15:
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        if (w9 == 0) goto B25;
+
+    B23:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B17;
+
+    B10:
+        return;
+
+    B24:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B23;
 
-    B16:
+    B25:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
@@ -1809,12 +1805,12 @@ class DeckListEditController
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B58:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1914,26 +1910,26 @@ class DeckListEditController
 
     B45:
         UnresolvedCall();
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
 
-    B54:
+    B59:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B22;
         UnresolvedCall();
 
-    B57:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2079,14 +2075,14 @@ class DeckListEditController
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -2107,7 +2103,7 @@ class DeckListEditController
         if (x23 == 0) goto B22;
         UnresolvedCall();
         if (x0 == 0) goto B24;
-        // cmp w25, w8
+        // cmp w26, w8
         if (ArmCondition.HS) goto B23;
         UnresolvedCall();
         if (x24 == 0) goto B22;
@@ -2172,24 +2168,26 @@ class DeckListEditController
         if (x19 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.LT) goto B11;
-        goto B4;
+        goto B15;
+
+    B14:
 
     B3:
         // cmp w20, w8
         if (ArmCondition.GE) goto B11;
 
-    B4:
+    B15:
         if (x9 == 0) goto B12;
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         // cmp w9, #1
         if (ArmCondition.LT) goto B3;
 
     B8:
         if (x0 == 0) goto B12;
         CardViewDataBase.SetupUserCardData(/* … */);
-        // cmp x22, x8
+        // cmp x23, x8
         if (ArmCondition.LT) goto B8;
-        goto B3;
+        goto B14;
 
     B11:
         return;
@@ -2248,7 +2246,7 @@ class DeckListEditController
 
     public SupportDeckData get_CurrentChapterSupportDeckData()
     {
-        // Generated implementations: 1, 324 bytes total.
+        // Generated implementations: 1, 320 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2298,15 +2296,15 @@ class DeckListEditController
 
     public SupportDeckData get_CurrentSupportDeckData()
     {
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B6;
         // cmp w9, w10
-        if (ArmCondition.HS) goto B4;
+        if (ArmCondition.HS) goto B7;
         return Result();
 
-    B3:
+    B6:
         return Result();
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 

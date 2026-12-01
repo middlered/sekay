@@ -5,65 +5,65 @@ class GridPosition
 {
     static GridPosition()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
+        if ((w8 & (1UL << 0)) != 0) goto B51;
+        UnresolvedCall();
+
+    B51:
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B52;
         UnresolvedCall();
 
-    B8:
-        if (w8 == 0) goto B30;
+    B52:
+        if ((w8 & (1UL << 0)) == 0) goto B30;
         if ((w8 & (1UL << 0)) == 0) goto B31;
 
     B10:
         if (w8 == 0) goto B32;
 
-    B11:
-        if (w8 == 0) goto B33;
+    B53:
+        if ((w8 & (1UL << 0)) == 0) goto B33;
         if ((w8 & (1UL << 0)) == 0) goto B34;
 
     B13:
         if (w8 == 0) goto B35;
 
-    B14:
-        if (w8 == 0) goto B36;
+    B54:
+        if ((w8 & (1UL << 0)) == 0) goto B36;
         if ((w8 & (1UL << 0)) == 0) goto B37;
 
     B16:
         if (w8 == 0) goto B38;
 
-    B17:
-        if (w8 == 0) goto B39;
+    B55:
+        if ((w8 & (1UL << 0)) == 0) goto B39;
         if ((w8 & (1UL << 0)) == 0) goto B40;
 
     B19:
         if (w8 == 0) goto B41;
 
-    B20:
-        if (w8 == 0) goto B42;
+    B56:
+        if ((w8 & (1UL << 0)) == 0) goto B42;
         if ((w8 & (1UL << 0)) == 0) goto B43;
 
     B22:
         if (w8 == 0) goto B44;
 
-    B23:
-        if (w8 == 0) goto B45;
+    B57:
+        if ((w8 & (1UL << 0)) == 0) goto B45;
         if ((w8 & (1UL << 0)) == 0) goto B46;
 
     B25:
         if (w8 == 0) goto B47;
 
-    B26:
-        if (w8 == 0) goto B48;
+    B58:
+        if ((w8 & (1UL << 0)) == 0) goto B48;
         if ((w8 & (1UL << 0)) == 0) goto B49;
 
     B28:
@@ -78,11 +78,11 @@ class GridPosition
 
     B31:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B53;
 
     B32:
         UnresolvedCall();
-        goto B11;
+        goto B53;
 
     B33:
         UnresolvedCall();
@@ -90,11 +90,11 @@ class GridPosition
 
     B34:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B54;
 
     B35:
         UnresolvedCall();
-        goto B14;
+        goto B54;
 
     B36:
         UnresolvedCall();
@@ -102,11 +102,11 @@ class GridPosition
 
     B37:
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B55;
 
     B38:
         UnresolvedCall();
-        goto B17;
+        goto B55;
 
     B39:
         UnresolvedCall();
@@ -114,11 +114,11 @@ class GridPosition
 
     B40:
         UnresolvedCall();
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B56;
 
     B41:
         UnresolvedCall();
-        goto B20;
+        goto B56;
 
     B42:
         UnresolvedCall();
@@ -126,11 +126,11 @@ class GridPosition
 
     B43:
         UnresolvedCall();
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B57;
 
     B44:
         UnresolvedCall();
-        goto B23;
+        goto B57;
 
     B45:
         UnresolvedCall();
@@ -138,11 +138,11 @@ class GridPosition
 
     B46:
         UnresolvedCall();
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B58;
 
     B47:
         UnresolvedCall();
-        goto B26;
+        goto B58;
 
     B48:
         UnresolvedCall();
@@ -229,13 +229,15 @@ class GridPosition
 
     B2:
         if (x20 == 0) goto B4;
-        // cmp x9, x8
-        if (ArmCondition.EQ) goto B5;
+        // cmp x8, x1
+        if (ArmCondition.EQ) goto B9;
 
     B4:
         return Result();
 
-    B5:
+    B9:
+        // cmp x8, x9
+        if (ArmCondition.NE) goto B11;
         UnresolvedCall();
         if (w8 == 0) goto B7;
         TailCall(Sekai.Mysekai.GridPosition.op_Equality);
@@ -243,6 +245,9 @@ class GridPosition
     B7:
         UnresolvedCall();
         TailCall(Sekai.Mysekai.GridPosition.op_Equality);
+
+    B11:
+        UnresolvedCall();
     }
 
     public override int GetHashCode()
@@ -333,25 +338,23 @@ class GridPosition
 
     B2:
         // cmp w9, w8, uxtb
-        if (ArmCondition.NE) goto B12;
+        if (ArmCondition.NE) goto B18;
 
     B3:
         if (w8 == 0) goto B13;
         // cmp w9, w8, uxtb
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B19;
 
     B5:
         if (w8 == 0) goto B15;
         // cmp w8, w19, lsr #24
-        if (ArmCondition.NE) goto B16;
+        if (ArmCondition.NE) goto B20;
 
     B7:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B9:
-        // tst x20, #0xff
-        // tst x19, #0xff
+    B17:
         return Result();
 
     B10:
@@ -363,7 +366,7 @@ class GridPosition
         // cmp w9, w8, uxtb
         if (ArmCondition.EQ) goto B3;
 
-    B12:
+    B18:
         return Result();
 
     B13:
@@ -371,7 +374,7 @@ class GridPosition
         // cmp w9, w8, uxtb
         if (ArmCondition.EQ) goto B5;
 
-    B14:
+    B19:
         return Result();
 
     B15:
@@ -379,7 +382,7 @@ class GridPosition
         // cmp w8, w19, lsr #24
         if (ArmCondition.EQ) goto B7;
 
-    B16:
+    B20:
         return Result();
     }
 

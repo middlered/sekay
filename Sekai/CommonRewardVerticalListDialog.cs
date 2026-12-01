@@ -5,7 +5,7 @@ class CommonRewardVerticalListDialog
 {
     public CommonRewardVerticalListDialog()
     {
-        TailCall(Sekai.Common1ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     protected virtual void OnCreateCell(ListViewItem item, int listIndex)
@@ -48,7 +48,7 @@ class CommonRewardVerticalListDialog
 
     public override void OpenFromChain()
     {
-        Common1ButtonDialog.Open(/* … */);
+        DialogBase.Open(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -62,11 +62,11 @@ class CommonRewardVerticalListDialog
     public void Setup(List<UserResource> resources)
     {
         UnresolvedCall();
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         return;
 
-    B2:
-        Common1ButtonDialog.Open(/* … */);
+    B6:
+        DialogBase.Open(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();

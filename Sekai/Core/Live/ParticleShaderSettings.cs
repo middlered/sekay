@@ -74,16 +74,15 @@ class ParticleShaderSettings
         UnityEngine.ParticleSystem.CustomDataModule.set_enabled(/* … */);
         UnityEngine.ParticleSystem.CustomDataModule.SetMode(/* … */);
         UnityEngine.ParticleSystem.CustomDataModule.SetVectorComponentCount(/* … */);
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B24;
         // cmp w8, #1
         if (ArmCondition.NE) goto B14;
-        CallConstructor<UnityEngine.ParticleSystem.MinMaxCurve>(/* … */);
-        goto B21;
+        goto B25;
 
-    B20:
-        CallConstructor<UnityEngine.ParticleSystem.MinMaxCurve>(/* … */);
+    B24:
 
-    B21:
+    B25:
+        CallConstructor<UnityEngine.ParticleSystem.MinMaxCurve>(/* … */);
         UnityEngine.ParticleSystem.CustomDataModule.SetVector(/* … */);
         return;
 

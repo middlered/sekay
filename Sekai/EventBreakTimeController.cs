@@ -18,15 +18,12 @@ class EventBreakTimeController
         if (x0 == 0) goto B18;
         // cmp w8, #8
         if (ArmCondition.NE) goto B8;
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B8;
-
-    B6:
-        goto B12;
-
-    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+
+    B21:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        goto B12;
 
     B8:
         EventBreakTimeUtility.IsSetEventBreakTimeMaster(/* … */);
@@ -57,16 +54,16 @@ class EventBreakTimeController
 
     private UniTask FetchLatestBreakTimeDataFromServer()
     {
-        // Async MoveNext: 1432 bytes, 90 blocks, 37 conditional branches.
+        // Async MoveNext: 1392 bytes, 87 blocks, 34 conditional branches.
         // Async call: Sekai.EventBreakTimeController.UpdateView x1
         // Async call: Sekai.EventBreakTimeModel.Refresh x1
         // Async call: Sekai.Service.EventBreakTimeDataService..ctor x1
         // Async call: Sekai.Service.EventBreakTimeDataService.LoadEventBreakTimeData x1
-        // Generated implementations: 2, 1444 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1404 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -76,7 +73,8 @@ class EventBreakTimeController
 
     private EventBreakTimeViewData GetLatestViewData()
     {
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B5;
         EventBreakTimeModel.Refresh(/* … */);
         if (x0 == 0) goto B5;
@@ -99,49 +97,53 @@ class EventBreakTimeController
         if (x0 == 0) goto B33;
         // cmp w8, #8
         if (ArmCondition.NE) goto B8;
-        if (w8 == 0) goto B7;
-        if (w8 != 0) goto B32;
-        goto B8;
-
-    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
-        if (w8 != 0) goto B32;
+
+    B36:
+        if ((w8 & (1UL << 0)) != 0) goto B32;
 
     B8:
         if (w8 != 0) goto B32;
         if (x20 == 0) goto B33;
-        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B37;
         EventBreakTimeModel.CalculateDisplayCurrentPoint(/* … */);
         if (x8 == 0) goto B33;
         // cmp w0, w8
 
-    B13:
+    B37:
         // cmp w9, w8
-        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.NE) goto B14;
+
+    B32:
+        return;
+
+    B14:
         if (x8 == 0) goto B33;
-        if (w8 == 0) goto B20;
-        if ((w8 & (1UL << 0)) == 0) goto B24;
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B44;
+        if (w9 == 0) goto B45;
 
-    B18:
+    B40:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B26;
-        goto B32;
+        if (w0 == 0) goto B32;
+        goto B26;
 
-    B20:
-        if ((w8 & (1UL << 0)) == 0) goto B28;
-        if (w8 == 0) goto B29;
+    B16:
+        if ((w8 & (1UL << 0)) == 0) goto B46;
+        if (w9 == 0) goto B47;
 
-    B22:
+    B43:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B30;
-        goto B32;
+        if (w0 == 0) goto B32;
+        goto B30;
 
-    B24:
+    B44:
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B40;
 
-    B25:
+    B45:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B32;
@@ -150,11 +152,11 @@ class EventBreakTimeController
         if (x0 == 0) goto B33;
         TailCall(Sekai.UI.UIPartsEventBreakTimeGauge.Show);
 
-    B28:
+    B46:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if (w9 != 0) goto B43;
 
-    B29:
+    B47:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B32;
@@ -162,9 +164,6 @@ class EventBreakTimeController
     B30:
         if (x0 == 0) goto B33;
         TailCall(Sekai.UI.UIPartsEventBreakTimeGauge.Hide);
-
-    B32:
-        return;
 
     B33:
         UnresolvedCall();
@@ -270,12 +269,11 @@ class EventBreakTimeController
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B13:
+    B20:
         CP.LogUtility.LogError(/* … */);
-        // cmp w8, #0
         return Result();
 
     B14:
@@ -304,15 +302,14 @@ class EventBreakTimeController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         // cmp w8, #8
-        if (ArmCondition.NE) goto B7;
-        if (w8 != 0) goto B6;
+        if (ArmCondition.NE) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B6:
-        // cmp w8, #0
+    B10:
         return Result();
 
-    B7:
+    B11:
         return Result();
 
     B8:
@@ -382,13 +379,11 @@ class EventBreakTimeController
         if (x0 == 0) goto B15;
         // cmp w8, #8
         if (ArmCondition.NE) goto B8;
-        if (w8 == 0) goto B7;
-        if (w8 != 0) goto B14;
-        goto B8;
-
-    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
 
     B8:
         // cmp w8, #1
@@ -441,7 +436,8 @@ class EventBreakTimeController
 
     public void ShowGaugeWithRefresh(bool useAnimation, bool useEffect)
     {
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         EventBreakTimeUtility.IsSetEventBreakTimeMaster(/* … */);
         if (w0 == 0) goto B13;
         if (x0 == 0) goto B14;
@@ -531,7 +527,8 @@ class EventBreakTimeController
 
     private void Update()
     {
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         EventBreakTimeUtility.IsSetEventBreakTimeMaster(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B3;
         EventBreakTimeController.UpdateBreakTimeData(/* … */);
@@ -607,11 +604,12 @@ class EventBreakTimeController
 
     private void UpdateBreakTimeData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B17;
+    B19:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x0 == 0) goto B18;
         EventBreakTimeModel.Refresh(/* … */);
         if (x20 == 0) goto B18;
@@ -627,10 +625,10 @@ class EventBreakTimeController
     B9:
         _ = UnityEngine.Application.internetReachability;
         if (w0 == 0) goto B17;
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B12:
+    B20:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

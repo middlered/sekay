@@ -75,10 +75,10 @@ class GachaCategoryVoicePageController
         TailCall(Sekai.CharacterArchive.State.GachaCategoryVoicePageController.ShowReleaseConditionDialog);
 
     B10:
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B12:
+    B19:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -125,16 +125,16 @@ class GachaCategoryVoicePageController
 
     private UniTask PlayGachaAnimation(VoicePageGachaCellViewData viewData)
     {
-        // Async MoveNext: 1112 bytes, 68 blocks, 30 conditional branches.
+        // Async MoveNext: 1068 bytes, 65 blocks, 27 conditional branches.
         // Async call: Sekai.GachaUtility.TransitionSpinAnimationAsync x1
         // Async call: Sekai.ScreenLayerHeader.ShowScreen x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 1124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -145,7 +145,7 @@ class GachaCategoryVoicePageController
     private void PlayGachaVoice(VoicePageGachaCellViewData viewData)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -153,21 +153,21 @@ class GachaCategoryVoicePageController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         CharacterArchive.State.GachaCategoryVoicePageController.CreateVoicePlayDialogViewData(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B10;
 
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B6:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B12;
+        if (x23 == 0) goto B12;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B12;
@@ -322,10 +322,10 @@ class GachaCategoryVoicePageController
 
     private int Sekai.CharacterArchive.Voice.IVoicePageController.get_PageCount()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -336,10 +336,10 @@ class GachaCategoryVoicePageController
 
     private SortFilterDisplayStatus Sekai.CharacterArchive.Voice.IVoicePageController.get_SortFilterDisplayStatus()
     {
-        if (x9 == 0) goto B2;
+        if (x9 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

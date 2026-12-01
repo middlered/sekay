@@ -142,7 +142,8 @@ class CinemachineDollyCartMixerBehaviour
         // fcmp d8, d9
         if (ArmCondition.HI) goto B34;
         if (x22 == 0) goto B43;
-        if (w8 == 0) goto B41;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B41;
         UnresolvedCall();
 
     B41:

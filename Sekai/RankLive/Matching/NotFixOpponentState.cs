@@ -65,10 +65,10 @@ class NotFixOpponentState
     B21:
         CallIndirect(x8);
         RankLive.Matching.NotFixOpponentState.SafeDisconnect(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B23:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -85,12 +85,12 @@ class NotFixOpponentState
 
     public void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
+    B24:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B21;
         if (x19 == 0) goto B21;
@@ -146,19 +146,19 @@ class NotFixOpponentState
 
     private void OnReceiveDisconnectResponse(ResponseStatus status, Response<MatchMakeDefine.MessageId> response)
     {
-        if (x2 == 0) goto B6;
+        if (x2 == 0) goto B10;
         // cmp w8, #4
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B8;
         // cmp w1, #0xc8
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B9;
 
-    B4:
+    B8:
         return;
 
-    B5:
+    B9:
         TailCall(Sekai.RankLive.Matching.NotFixOpponentState.SafeDisconnect);
 
-    B6:
+    B10:
         UnresolvedCall();
     }
 
@@ -169,19 +169,18 @@ class NotFixOpponentState
 
     private UniTask RecoverToTopState()
     {
-        // Async MoveNext: 1364 bytes, 96 blocks, 39 conditional branches.
+        // Async MoveNext: 1484 bytes, 98 blocks, 39 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
-        // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo x1
-        // Async call: Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.ChangeStateTo x2
-        // Async call: Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.PlayNotFixedOpponentNoticeView x1
+        // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo x2
+        // Async call: Sekai.RankLive.Matching.MatchingState.ChangeTo x1
         // Async call: Sekai.RankMatchUtility.IsCurrentlyPlayableInSession x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1384 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1504 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -191,19 +190,13 @@ class NotFixOpponentState
 
     private void SafeDisconnect()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
-        if ((w8 & (1UL << 0)) == 0) goto B20;
-        if (w8 == 0) goto B21;
-
-    B17:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B22;
-
-    B18:
+    B25:
+        _ = RankLive.Realtime.RankMatchRoomMatchingController.Exist;
+        if ((w0 & (1UL << 0)) == 0) goto B28;
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B13;
         UnresolvedCall();
@@ -218,24 +211,14 @@ class NotFixOpponentState
 
     B9:
         UnresolvedCall();
-        goto B23;
+        goto B29;
 
-    B20:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B17;
-
-    B21:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
-
-    B22:
+    B28:
         return;
 
     B11:
 
-    B23:
+    B29:
         TailJumpIndirect(x4);
 
     B13:

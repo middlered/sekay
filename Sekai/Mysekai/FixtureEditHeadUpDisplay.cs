@@ -5,14 +5,14 @@ class FixtureEditHeadUpDisplay
 {
     public FixtureEditHeadUpDisplay()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -109,14 +109,14 @@ class FixtureEditHeadUpDisplay
     B15:
         _ = Mysekai.FieldCamera.CurrentState;
         // cmp w0, #2
-        if (ArmCondition.NE) goto B19;
+        if (ArmCondition.NE) goto B25;
         if (x0 == 0) goto B24;
         _ = Mysekai.FieldCamera.Pitch;
         if (x20 == 0) goto B24;
         goto B23;
 
-    B19:
-        if (w8 != 0) goto B21;
+    B25:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
@@ -131,22 +131,22 @@ class FixtureEditHeadUpDisplay
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B5;
+        if (x21 == 0) goto B5;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B5;
+        if (x21 == 0) goto B5;
         Mysekai.EventDispatcher.Remove(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -209,7 +209,7 @@ class FixtureEditHeadUpDisplay
     public void Initialize(FieldCamera fieldCamera, Action onRemoveFixture, Action onClickDecideButton, Action onClickEditCancelButton)
     {
         // Generated implementations: 1, 8 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -220,7 +220,7 @@ class FixtureEditHeadUpDisplay
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -228,12 +228,12 @@ class FixtureEditHeadUpDisplay
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         Mysekai.EventDispatcher.Register(/* … */);
         Mysekai.HeadUpDisplayBase.Setup(/* … */);
         UnresolvedCall();
@@ -258,15 +258,15 @@ class FixtureEditHeadUpDisplay
 
     private void LayoutEditAction(EditActionType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.LayoutEditEventData>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B4:
@@ -306,16 +306,16 @@ class FixtureEditHeadUpDisplay
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B17;
 
     B5:
         return;
 
-    B6:
+    B17:
         UnresolvedCall();
         Mysekai.FixtureEditHeadUpDisplay.ActiveLayoutGroup(/* … */);
         // cmp w8, #0
-        CallIndirect(x10);
+        CallIndirect(x8);
         if (x0 == 0) goto B16;
         UI.CustomButton.SetActive(/* … */);
         if (x0 == 0) goto B16;
@@ -325,14 +325,13 @@ class FixtureEditHeadUpDisplay
         if (x0 == 0) goto B16;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B16;
-        // cmp w8, #0
-        // ccmp w8, #0, #4, ne
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B16;
         UI.CustomButton.SetActive(/* … */);
         if (x0 == 0) goto B16;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         CallIndirect(x9);
 
     B15:
@@ -383,11 +382,10 @@ class FixtureEditHeadUpDisplay
 
     private void SetEnableDecideButton(bool enable)
     {
-        if (x0 == 0) goto B2;
-        // cmp w8, #0
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -427,7 +425,7 @@ class FixtureEditHeadUpDisplay
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B11;
         goto B9;
 
     B4:
@@ -440,8 +438,9 @@ class FixtureEditHeadUpDisplay
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
 
-    B6:
-        if (w8 == 0) goto B9;
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B10;
         _ = UnityEngine.Transform.position;
         TailJumpIndirect(x2);
@@ -471,19 +470,19 @@ class FixtureEditHeadUpDisplay
         _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B17;
         UnityEngine.Camera.WorldToScreenPoint(/* … */);
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B20;
         if (x20 != 0) goto B10;
-        goto B11;
+        goto B21;
 
-    B9:
+    B20:
         UnresolvedCall();
-        if (x20 == 0) goto B11;
+        if (x20 == 0) goto B21;
 
     B10:
         // cmp x8, x1
         if (ArmCondition.NE) goto B18;
 
-    B11:
+    B21:
         UnityEngine.RectTransformUtility.ScreenPointToLocalPointInRectangle(/* … */);
         _ = UnityEngine.Screen.width;
         _ = UnityEngine.Screen.height;

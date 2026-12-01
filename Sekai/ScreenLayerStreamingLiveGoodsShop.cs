@@ -18,7 +18,7 @@ class ScreenLayerStreamingLiveGoodsShop
 
     private ScreenLayerStreamingLiveGoodsShop.TabCellData CreateCollectionGachaTabData()
     {
-        // Generated implementations: 3, 124 bytes total.
+        // Generated implementations: 3, 120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -92,7 +92,7 @@ class ScreenLayerStreamingLiveGoodsShop
     B13:
         Utility.CollectionGachaUtility.FindMasterCustomProfileCollectionGachaById(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B19;
+        if (w0 == 0) goto B67;
         if (x24 == 0) goto B66;
         if (x8 == 0) goto B66;
         if (w8 != 0) goto B18;
@@ -109,13 +109,13 @@ class ScreenLayerStreamingLiveGoodsShop
         UnresolvedCall();
         goto B65;
 
-    B19:
+    B67:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B66;
         // cmp w8, #1
         if (ArmCondition.LT) goto B40;
-        goto B24;
+        goto B69;
 
     B22:
 
@@ -123,8 +123,8 @@ class ScreenLayerStreamingLiveGoodsShop
         // cmp w19, w8
         if (ArmCondition.GE) goto B40;
 
-    B24:
-        if ((w21 & (1UL << 0)) != 0) goto B40;
+    B69:
+        if ((w27 & (1UL << 0)) != 0) goto B40;
         if (x8 == 0) goto B66;
         if (x23 == 0) goto B66;
         // cmp w8, #1
@@ -141,21 +141,21 @@ class ScreenLayerStreamingLiveGoodsShop
         _ = CustomProfile.MasterCustomProfileCollectionGacha.CustomProfileGachaCategory;
         // cmp w0, #1
         if (ArmCondition.EQ) goto B29;
-        if (w8 == 0) goto B35;
+        if (w9 == 0) goto B72;
         TimeUtility.IsWithinCurrentTime(/* … */);
         if (w0 == 0) goto B29;
-        goto B36;
+        goto B73;
 
-    B35:
+    B72:
         UnresolvedCall();
         TimeUtility.IsWithinCurrentTime(/* … */);
         if (w0 == 0) goto B29;
 
-    B36:
-        if (w8 != 0) goto B38;
+    B73:
+        if (w9 != 0) goto B75;
         UnresolvedCall();
 
-    B38:
+    B75:
         AssetBundleNames.GetCollectionGachaLogoName(/* … */);
         UnresolvedCall();
         CallConstructor<UI.UIPartsLeftTabListThumbnailCell.ThumbnailViewData>(/* … */);
@@ -170,18 +170,18 @@ class ScreenLayerStreamingLiveGoodsShop
     B40:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B48;
-        if (x8 == 0) goto B45;
+        if (x9 == 0) goto B78;
         if (x8 == 0) goto B66;
         if (w8 != 0) goto B18;
         goto B17;
 
-    B45:
+    B78:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B47;
+        if (w9 != 0) goto B80;
         UnresolvedCall();
 
-    B47:
+    B80:
         UnityEngine.Debug.LogError(/* … */);
 
     B48:
@@ -259,7 +259,7 @@ class ScreenLayerStreamingLiveGoodsShop
 
     private void InitializeTab()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -323,20 +323,20 @@ class ScreenLayerStreamingLiveGoodsShop
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B28;
         UnresolvedCall();
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B21:
-        if (x21 != 0) goto B25;
-        if (w9 != 0) goto B24;
+    B31:
+        if (x1 != 0) goto B33;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B24:
+    B32:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B25:
+    B33:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B28;
@@ -509,7 +509,7 @@ class ScreenLayerStreamingLiveGoodsShop
 
     private void OnSelectTab(UIPartsLeftTabListCellBase.ViewData viewData)
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -524,16 +524,16 @@ class ScreenLayerStreamingLiveGoodsShop
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
-        if (x9 == 0) goto B18;
-        if (w9 == 0) goto B13;
+        if (x8 == 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
         if (x21 == 0) goto B18;
-        // tst w9, #0xfffffffe
+        // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B19;
-        if (x9 == 0) goto B18;
+        if (x8 == 0) goto B18;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B17;
+        if (x20 == 0) goto B27;
         UnresolvedCall();
         if (x9 == 0) goto B18;
         // cmp w13, w12
@@ -542,7 +542,7 @@ class ScreenLayerStreamingLiveGoodsShop
         if (ArmCondition.NE) goto B18;
         goto B15;
 
-    B13:
+    B26:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
@@ -553,7 +553,7 @@ class ScreenLayerStreamingLiveGoodsShop
         if (x0 == 0) goto B18;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
 
-    B17:
+    B27:
         return;
 
     B18:
@@ -571,13 +571,13 @@ class ScreenLayerStreamingLiveGoodsShop
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B5;
+        if (x20 == 0) goto B17;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B5;
+        if (ArmCondition.LO) goto B17;
         // cmp x9, x8
         if (ArmCondition.EQ) goto B6;
 
-    B5:
+    B17:
         return;
 
     B6:
@@ -589,15 +589,15 @@ class ScreenLayerStreamingLiveGoodsShop
         if (ArmCondition.NE) goto B15;
         UnityEngine.RectTransform.set_anchorMin(/* … */);
         UnityEngine.RectTransform.set_anchorMax(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B14:
+    B19:
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         TailCall(UnityEngine.Transform.set_localScale);
 

@@ -55,7 +55,7 @@ class UIPartsBondsHonorSettingCharacter
 
     B2:
         if (x8 != 0) goto B6;
-        goto B8;
+        goto B12;
 
     B4:
         UnresolvedCall();
@@ -63,20 +63,20 @@ class UIPartsBondsHonorSettingCharacter
 
     B5:
         UnresolvedCall();
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B12;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
-    B8:
+    B12:
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B14;
         TailCall(UnityEngine.Object.Destroy);
 
-    B10:
+    B14:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -86,14 +86,14 @@ class UIPartsBondsHonorSettingCharacter
 
     public void SetScale(UIPartsHonorImage.Size sizeType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -142,19 +142,19 @@ class UIPartsBondsHonorSettingCharacter
         AtlasImage.set_SpriteName(/* … */);
         if (x0 == 0) goto B52;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
 
-    B14:
-        if (x21 == 0) goto B52;
+    B60:
+        if (x0 == 0) goto B52;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B52;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
 
-    B18:
-        if (x21 == 0) goto B52;
+    B64:
+        if (x0 == 0) goto B52;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B52;
         _ = UnityEngine.UI.Graphic.rectTransform;
@@ -172,19 +172,19 @@ class UIPartsBondsHonorSettingCharacter
         AtlasImage.set_SpriteName(/* … */);
         if (x0 == 0) goto B52;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
 
-    B29:
-        if (x21 == 0) goto B52;
+    B68:
+        if (x0 == 0) goto B52;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B52;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
 
-    B33:
-        if (x21 == 0) goto B52;
+    B72:
+        if (x0 == 0) goto B52;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B52;
         _ = UnityEngine.UI.Graphic.rectTransform;
@@ -192,11 +192,11 @@ class UIPartsBondsHonorSettingCharacter
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x0 == 0) goto B52;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
 
-    B39:
-        if (x21 == 0) goto B52;
+    B76:
+        if (x0 == 0) goto B52;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x8 != 0) goto B44;
         goto B52;
@@ -303,10 +303,10 @@ class UIPartsBondsHonorSettingCharacter
 
     public bool get_IsSelected()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -332,10 +332,10 @@ class UIPartsBondsHonorSettingCharacter
 
     public void set_IsSelected(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

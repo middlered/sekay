@@ -98,12 +98,12 @@ class FixtureCharacterBehavior
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -146,26 +146,26 @@ class FixtureCharacterBehavior
 
     B25:
         UnresolvedCall();
-        goto B31;
-        goto B31;
-        goto B31;
-        goto B31;
-        goto B31;
-        goto B31;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
 
-    B31:
+    B37:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B34;
+        if (x19 != 0) goto B39;
         goto B20;
 
-    B34:
+    B39:
         UnresolvedCall();
 
-    B35:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -216,45 +216,48 @@ class FixtureCharacterBehavior
         _ = Mysekai.FixtureView.Position;
         if (x19 == 0) goto B17;
         _ = Mysekai.NPCAvatarPresenter.Position;
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
+        if ((w8 & (1UL << 0)) == 0) goto B24;
         if (w8 == 0) goto B12;
-        if (w8 == 0) goto B13;
-
-    B8:
-        if (w8 == 0) goto B14;
-
-    B9:
-        if (w8 == 0) goto B15;
 
     B10:
+        if (w8 == 0) goto B25;
+
+    B20:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+
+    B21:
+        if (w8 == 0) goto B15;
+
+    B22:
         if (w8 == 0) goto B16;
 
-    B11:
+    B23:
         // fcmp s1, s0
         return Result();
 
-    B12:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B13:
-        UnresolvedCall();
-        if (w8 != 0) goto B9;
-
-    B14:
+    B24:
         UnresolvedCall();
         if (w8 != 0) goto B10;
 
+    B12:
+        UnresolvedCall();
+        if (w8 != 0) goto B20;
+
+    B25:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+
+    B14:
+        UnresolvedCall();
+        if (w8 != 0) goto B22;
+
     B15:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B23;
 
     B16:
         UnresolvedCall();
-        goto B11;
+        goto B23;
 
     B17:
         UnresolvedCall();
@@ -288,23 +291,23 @@ class FixtureCharacterBehavior
         _ = Mysekai.FixtureView.Position;
         if (x20 == 0) goto B16;
         _ = Mysekai.NPCAvatarPresenter.Position;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B4:
+    B19:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B8;
+        if (ArmCondition.LE) goto B20;
         goto B11;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
 
     B11:
         if (x0 == 0) goto B16;
@@ -339,22 +342,17 @@ class FixtureCharacterBehavior
 
     public UniTask StartUpdate()
     {
-        // Async MoveNext: 1468 bytes, 95 blocks, 38 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async MoveNext: 1296 bytes, 83 blocks, 34 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
-        // Async call: Sekai.Mysekai.FixtureCharacterBehavior.UpdateRandomActionBehavior x1
-        // Async call: Sekai.Mysekai.FixtureCharacterBehavior.UpdateTalkingBehavior x1
-        // Async call: Sekai.Mysekai.FixtureCharacterBehavior.UpdateTargetingBehavior x1
-        // Async call: Sekai.Mysekai.FixtureCharacterBehavior.UpdateWaitBehavior x1
+        // Async call: Sekai.Mysekai.FixtureCharacterBehavior.UpdateBehavior x1
         // Async call: Sekai.Mysekai.FixtureView.UpdateMouth x1
-        // Async call: Sekai.Mysekai.GameStateManager.get_CurrentType x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1480 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1308 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -369,13 +367,14 @@ class FixtureCharacterBehavior
 
     private void UpdateBehavior()
     {
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B19;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B22;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B23;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B11;
-        TailJumpIndirect(x10);
-        TailCall(Sekai.Mysekai.FixtureCharacterBehavior.UpdateWaitBehavior);
-        TailCall(Sekai.Mysekai.FixtureCharacterBehavior.UpdateRandomActionBehavior);
-        TailCall(Sekai.Mysekai.FixtureCharacterBehavior.UpdateTargetingBehavior);
-        TailCall(Sekai.Mysekai.FixtureCharacterBehavior.UpdateTalkingBehavior);
+        if (ArmCondition.NE) goto B11;
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
@@ -385,9 +384,25 @@ class FixtureCharacterBehavior
         _ = Mysekai.GameStateManager.CurrentType;
         // cmp w0, #2
         if (ArmCondition.EQ) goto B11;
+        goto B11;
+
+    B19:
+        if (w8 == 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        TailCall(Sekai.Mysekai.FixtureCharacterBehavior.UpdateRandomActionBehavior);
 
     B11:
         return;
+
+    B22:
+        TailCall(Sekai.Mysekai.FixtureCharacterBehavior.UpdateTargetingBehavior);
+
+    B23:
+        TailCall(Sekai.Mysekai.FixtureCharacterBehavior.UpdateTalkingBehavior);
+
+    B24:
+        TailCall(Sekai.Mysekai.FixtureCharacterBehavior.UpdateWaitBehavior);
 
     B12:
         UnresolvedCall();
@@ -443,7 +458,7 @@ class FixtureCharacterBehavior
     B11:
         if (x0 == 0) goto B24;
         Mysekai.FixtureView.GetFixtureIdleAnimationController(/* … */);
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B27;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B17;
 
@@ -453,7 +468,7 @@ class FixtureCharacterBehavior
         if (ArmCondition.MI) goto B3;
         return;
 
-    B16:
+    B27:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B14;

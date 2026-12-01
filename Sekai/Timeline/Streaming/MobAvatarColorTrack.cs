@@ -54,22 +54,22 @@ class MobAvatarColorTrack
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B51;
 
-    B9:
-        if (x9 == 0) goto B13;
+    B64:
+        if (x9 == 0) goto B65;
 
     B11:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B14;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B65:
         UnresolvedCall();
-        goto B15;
+        goto B66;
 
     B14:
 
-    B15:
-        CallIndirect(x8);
+    B66:
+        CallIndirect(x9);
 
     B16:
         if (x22 == 0) goto B52;
@@ -159,7 +159,7 @@ class MobAvatarColorTrack
     B50:
         // cmp x9, x8
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (x0 != 0) goto B9;
+        if (x0 != 0) goto B64;
 
     B51:
         UnresolvedCall();
@@ -175,20 +175,20 @@ class MobAvatarColorTrack
 
     B55:
         UnresolvedCall();
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
 
-    B59:
+    B67:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B63;
+        if (ArmCondition.NE) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         if (x23 != 0) goto B33;
         goto B40;
 
-    B63:
+    B69:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

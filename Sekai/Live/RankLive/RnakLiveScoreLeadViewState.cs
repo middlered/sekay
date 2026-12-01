@@ -13,19 +13,19 @@ class RnakLiveScoreLeadViewState
 
     public void OnEnter()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.Live.RankLive.RankLiveFrontView.PlayChangeStateEffect);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void OnExit()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Live.RankLive.RankLiveFrontView.StopDominantEffect);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

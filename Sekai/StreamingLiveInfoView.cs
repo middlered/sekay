@@ -10,7 +10,7 @@ class StreamingLiveInfoView
 
     public void Setup(StreamingLiveInfoViewData viewData)
     {
-        // Generated implementations: 5, 352 bytes total.
+        // Generated implementations: 5, 324 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -50,39 +50,39 @@ class StreamingLiveInfoView
         UI.CustomTextMesh.SetText(/* … */);
         if (x8 == 0) goto B57;
         if (x8 == 0) goto B57;
-        if (w8 == 0) goto B14;
-        if (x23 != 0) goto B18;
+        if (w8 == 0) goto B59;
+        if (x1 != 0) goto B61;
         goto B15;
 
-    B14:
+    B59:
         UnresolvedCall();
-        if (x23 != 0) goto B18;
+        if (x1 != 0) goto B61;
 
     B15:
-        if (w9 != 0) goto B17;
+        if (w9 != 0) goto B60;
         UnresolvedCall();
 
-    B17:
+    B60:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B18:
+    B61:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B63;
         UnresolvedCall();
 
-    B20:
-        if (x23 != 0) goto B24;
-        if (w9 != 0) goto B23;
+    B63:
+        if (x1 != 0) goto B66;
+        if (w9 != 0) goto B65;
         UnresolvedCall();
 
-    B23:
+    B65:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B24:
+    B66:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B26;
@@ -99,10 +99,10 @@ class StreamingLiveInfoView
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B57;
         _ = TMPro.TMP_Text.rectTransform;
-        if (w8 != 0) goto B33;
+        if (w9 != 0) goto B69;
         UnresolvedCall();
 
-    B33:
+    B69:
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         if (x0 == 0) goto B57;
         _ = TMPro.TMP_Text.rectTransform;

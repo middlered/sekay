@@ -49,7 +49,7 @@ class ScreenLayerArchiveEventSelect
 
     private void ChangeBackground(string bundleName, string fileName, Action onFinished)
     {
-        // Generated implementations: 1, 60 bytes total.
+        // Generated implementations: 1, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -62,14 +62,14 @@ class ScreenLayerArchiveEventSelect
         if (x23 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B7;
+        if (x22 == 0) goto B7;
         TailCall(Sekai.ScreenManager.ShowBackground);
 
     B7:
@@ -93,18 +93,18 @@ class ScreenLayerArchiveEventSelect
 
     private UniTask CheckIfNeedShowCompleteReadRewardDialog(UserResource[] rewards)
     {
-        // Async MoveNext: 1284 bytes, 68 blocks, 29 conditional branches.
+        // Async MoveNext: 1256 bytes, 66 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1320 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1292 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -158,12 +158,12 @@ class ScreenLayerArchiveEventSelect
 
     B11:
         if (w20 == 0) goto B25;
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B56;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B16;
         goto B19;
 
-    B15:
+    B56:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B19;
@@ -290,10 +290,10 @@ class ScreenLayerArchiveEventSelect
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -304,7 +304,7 @@ class ScreenLayerArchiveEventSelect
 
     private void CreateEventCellListData()
     {
-        // Generated implementations: 4, 1088 bytes total.
+        // Generated implementations: 4, 1096 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -381,7 +381,7 @@ class ScreenLayerArchiveEventSelect
 
     private void CreateFilteredAndSortedCellDataList()
     {
-        // Generated implementations: 8, 628 bytes total.
+        // Generated implementations: 8, 608 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -486,9 +486,13 @@ class ScreenLayerArchiveEventSelect
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B39;
-        if (x21 != 0) goto B43;
-        goto B40;
+        if (w8 == 0) goto B48;
+        if (x1 == 0) goto B40;
+
+    B47:
+        System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x20 != 0) goto B44;
+        goto B45;
 
     B33:
         UnresolvedCall();
@@ -508,22 +512,22 @@ class ScreenLayerArchiveEventSelect
         if (x19 == 0) goto B45;
         TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange);
 
-    B39:
+    B48:
         UnresolvedCall();
-        if (x21 != 0) goto B43;
+        if (x1 != 0) goto B47;
 
     B40:
-        if (w9 != 0) goto B42;
+        if (w9 != 0) goto B49;
         UnresolvedCall();
 
-    B42:
+    B49:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B43:
         System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B45;
+
+    B44:
         TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange);
 
     B45:
@@ -577,12 +581,12 @@ class ScreenLayerArchiveEventSelect
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -598,12 +602,12 @@ class ScreenLayerArchiveEventSelect
         goto B5;
 
     B14:
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -637,25 +641,25 @@ class ScreenLayerArchiveEventSelect
 
     B27:
         UnresolvedCall();
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
 
-    B35:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
 
-    B38:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -664,11 +668,21 @@ class ScreenLayerArchiveEventSelect
     private List<EventStorySelectCellData> GetFilteredEventCellDataList()
     {
         // Generated implementations: 1, 136 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B11;
-
-    B2:
         if (x8 == 0) goto B12;
         if ((w8 & (1UL << 0)) == 0) goto B13;
 
@@ -688,20 +702,6 @@ class ScreenLayerArchiveEventSelect
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         return Result();
-
-    B10:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 != 0) goto B2;
 
     B11:
         UnresolvedCall();
@@ -757,7 +757,7 @@ class ScreenLayerArchiveEventSelect
 
     private void InitializeUnitLogoTabView()
     {
-        // Generated implementations: 4, 676 bytes total.
+        // Generated implementations: 4, 696 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -805,7 +805,7 @@ class ScreenLayerArchiveEventSelect
 
     B8:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B44;
+        if (x0 != 0) goto B55;
         goto B51;
 
     B10:
@@ -851,13 +851,13 @@ class ScreenLayerArchiveEventSelect
 
     B26:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B29;
-        if (x22 != 0) goto B33;
+        if (w8 == 0) goto B54;
+        if (x21 != 0) goto B33;
         goto B30;
 
-    B29:
+    B54:
         UnresolvedCall();
-        if (x22 != 0) goto B33;
+        if (x21 != 0) goto B33;
 
     B30:
         if (w9 != 0) goto B32;
@@ -904,14 +904,14 @@ class ScreenLayerArchiveEventSelect
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B51;
 
-    B44:
+    B55:
         ScreenManager.InstantiateDialog<object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x0 == 0) goto B51;
         _ = UnityEngine.Component.transform;
-        if (x21 == 0) goto B51;
+        if (x20 == 0) goto B51;
         if (x0 == 0) goto B48;
         // cmp x9, x8
         goto B49;
@@ -1017,29 +1017,29 @@ class ScreenLayerArchiveEventSelect
     B21:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B24;
+        if (x0 != 0) goto B58;
         goto B55;
 
     B23:
         CallIndirect(x8);
         if (x0 == 0) goto B55;
 
-    B24:
-        if (x9 == 0) goto B28;
+    B58:
+        if (x9 == 0) goto B59;
 
     B26:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B29;
         if (ArmCondition.NE) goto B26;
 
-    B28:
+    B59:
         UnresolvedCall();
-        goto B30;
+        goto B60;
 
     B29:
 
-    B30:
-        CallIndirect(x8);
+    B60:
+        CallIndirect(x9);
         ScreenLayerArchiveEventSelect.IsUnReadStory(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
 
@@ -1089,29 +1089,29 @@ class ScreenLayerArchiveEventSelect
         CallIndirect(x8);
         if (x0 == 0) goto B55;
 
-    B49:
-        if (x9 == 0) goto B53;
+    B61:
+        if (x9 == 0) goto B62;
 
     B51:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B56;
         if (ArmCondition.NE) goto B51;
 
-    B53:
+    B62:
         UnresolvedCall();
-        goto B57;
+        goto B63;
 
     B54:
         CallIndirect(x8);
-        if (x0 != 0) goto B49;
+        if (x0 != 0) goto B61;
 
     B55:
         UnresolvedCall();
 
     B56:
 
-    B57:
-        CallIndirect(x8);
+    B63:
+        CallIndirect(x9);
         TailCall(Sekai.ScreenLayerArchiveEventSelect.IsSkipOrFastStory);
     }
 
@@ -1163,36 +1163,31 @@ class ScreenLayerArchiveEventSelect
         UnresolvedCall();
 
     B2:
-        if (w20 == 0) goto B15;
+        if (w20 == 0) goto B33;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B29;
+        if (x0 == 0) goto B27;
         MasterDataManager.GetMasterEventStory(/* … */);
-        if (x0 == 0) goto B14;
-        if (w19 == 0) goto B16;
+        if (x0 == 0) goto B36;
+        if (w20 == 0) goto B36;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B29;
+        if (x0 == 0) goto B27;
         MasterDataManager.GetMasterEvent(/* … */);
         if (x0 == 0) goto B17;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B10:
+    B31:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B33;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x20 == 0) goto B29;
+        if (x20 == 0) goto B27;
         UserDataManager.GetVirtualLiveReward(/* … */);
-        if (x0 == 0) goto B14;
-        // cmp w8, #0
-
-    B14:
+        if (x0 == 0) goto B36;
         return Result();
 
-    B15:
-        return Result();
-
-    B16:
+    B33:
         return Result();
 
     B17:
@@ -1224,14 +1219,16 @@ class ScreenLayerArchiveEventSelect
         UnresolvedCall();
 
     B26:
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B28:
+    B35:
         CP.LogUtility.LogError(/* … */);
+
+    B36:
         return Result();
 
-    B29:
+    B27:
         UnresolvedCall();
     }
 
@@ -1306,24 +1303,24 @@ class ScreenLayerArchiveEventSelect
     B15:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B18;
+        if (x0 != 0) goto B42;
         goto B40;
 
     B17:
         CallIndirect(x8);
         if (x0 == 0) goto B40;
 
-    B18:
-        if (x9 == 0) goto B22;
+    B42:
+        if (x9 == 0) goto B43;
 
     B20:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.EQ) goto B44;
         if (ArmCondition.NE) goto B20;
 
-    B22:
+    B43:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (w0 == 0) goto B26;
 
     B23:
@@ -1331,8 +1328,8 @@ class ScreenLayerArchiveEventSelect
         if (x0 != 0) goto B39;
         goto B40;
 
-    B25:
-        CallIndirect(x8);
+    B44:
+        CallIndirect(x9);
         if (w0 != 0) goto B23;
 
     B26:
@@ -1430,7 +1427,7 @@ class ScreenLayerArchiveEventSelect
 
     private bool IsSkipOrFastStory(int storyId, IMasterStory masterStory, StoryType storyType)
     {
-        // Generated implementations: 8, 892 bytes total.
+        // Generated implementations: 8, 904 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1596,7 +1593,7 @@ class ScreenLayerArchiveEventSelect
 
     private bool IsUnReadStory(int storyId, IMasterStory masterStory, StoryType storyType)
     {
-        // Generated implementations: 5, 384 bytes total.
+        // Generated implementations: 5, 372 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1655,20 +1652,20 @@ class ScreenLayerArchiveEventSelect
         _ = EventStoryEpisode.StoryType;
         // cmp w0, #5
         if (ArmCondition.NE) goto B33;
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B18:
-        if (x20 != 0) goto B22;
-        if (w9 != 0) goto B21;
+    B43:
+        if (x1 != 0) goto B45;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B21:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
+    B45:
         TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
 
     B23:
@@ -1696,9 +1693,9 @@ class ScreenLayerArchiveEventSelect
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B35;
-        if (x22 != 0) goto B39;
-        goto B36;
+        if (w9 == 0) goto B48;
+        if (x1 != 0) goto B52;
+        goto B49;
 
     B32:
         goto B40;
@@ -1709,20 +1706,20 @@ class ScreenLayerArchiveEventSelect
         MasterDataManager.GetMasterEvent(/* … */);
         TailCall(Sekai.EventUtility.HasUnreadEpisode);
 
-    B35:
+    B48:
         UnresolvedCall();
-        if (x22 != 0) goto B39;
+        if (x1 != 0) goto B52;
 
-    B36:
-        if (w9 != 0) goto B38;
+    B49:
+        if (w10 != 0) goto B51;
         UnresolvedCall();
 
-    B38:
+    B51:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B39:
+    B52:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -1742,12 +1739,12 @@ class ScreenLayerArchiveEventSelect
 
     private void LoadCheckedEventStoryIds()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         if (x8 != 0) goto B4;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         UnresolvedCall();
@@ -1770,12 +1767,12 @@ class ScreenLayerArchiveEventSelect
 
     private void LoadCheckedUnitStoryIds()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         if (x8 != 0) goto B4;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         UnresolvedCall();
@@ -1798,7 +1795,7 @@ class ScreenLayerArchiveEventSelect
 
     private UniTask ObtainCompleteReadReward()
     {
-        // Async MoveNext: 2956 bytes, 178 blocks, 74 conditional branches.
+        // Async MoveNext: 2892 bytes, 173 blocks, 69 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -1811,11 +1808,11 @@ class ScreenLayerArchiveEventSelect
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 3196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 3132 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1834,10 +1831,10 @@ class ScreenLayerArchiveEventSelect
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Generated implementations: 2, 484 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1853,7 +1850,7 @@ class ScreenLayerArchiveEventSelect
 
     B2:
         if (x8 == 0) goto B7;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return;
 
     B5:
@@ -1904,14 +1901,14 @@ class ScreenLayerArchiveEventSelect
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B4:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x21 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B14;
@@ -1946,7 +1943,7 @@ class ScreenLayerArchiveEventSelect
         CharacterFilterEventStoryArchiveDialog.GetCurrentSelectVirtualLiveJoinStatusFilterType(/* … */);
         if (x22 == 0) goto B18;
         UnresolvedCall();
-        if (x23 == 0) goto B18;
+        if (x22 == 0) goto B18;
         UnresolvedCall();
         if (x8 == 0) goto B18;
         if (w9 != 0) goto B12;
@@ -1958,11 +1955,11 @@ class ScreenLayerArchiveEventSelect
 
     B13:
         UIPartsFilterButton.set_Filter(/* … */);
-        if (w20 == 0) goto B15;
+        if (w20 == 0) goto B22;
         EventStoryArchiveFilterData.SaveToStorage(/* … */);
         TailCall(Sekai.ScreenLayerArchiveEventSelect.CreateCellDataList);
 
-    B15:
+    B22:
         return;
 
     B16:
@@ -1976,14 +1973,15 @@ class ScreenLayerArchiveEventSelect
 
     private void OnClickHideUnitTabButton()
     {
-        if (x0 == 0) goto B4;
-        if (w8 == 0) goto B3;
+        if (x0 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         TailJumpIndirect(x2);
 
-    B3:
+    B8:
         return;
 
-    B4:
+    B9:
         UnresolvedCall();
     }
 
@@ -2055,10 +2053,10 @@ class ScreenLayerArchiveEventSelect
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B16:
+    B24:
         TailCall(CP.LogUtility.LogError);
 
     B17:
@@ -2096,12 +2094,12 @@ class ScreenLayerArchiveEventSelect
         return;
 
     B5:
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B19;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B9;
         goto B13;
 
-    B8:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B13;
@@ -2157,17 +2155,19 @@ class ScreenLayerArchiveEventSelect
         if ((w8 & (1UL << 0)) == 0) goto B27;
 
     B9:
-        if (w8 == 0) goto B28;
+        if (w8 == 0) goto B74;
 
-    B10:
+    B72:
         if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B11:
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B73;
         UnresolvedCall();
 
-    B14:
+    B73:
         TailCall(CP.LogUtility.LogError);
 
     B15:
@@ -2195,7 +2195,7 @@ class ScreenLayerArchiveEventSelect
     B24:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B30;
+        if (x0 != 0) goto B76;
         goto B71;
 
     B26:
@@ -2204,27 +2204,28 @@ class ScreenLayerArchiveEventSelect
 
     B27:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B72;
 
-    B28:
+    B74:
         UnresolvedCall();
-        goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        goto B12;
 
     B29:
         CallIndirect(x8);
         if (x0 == 0) goto B71;
 
-    B30:
-        if (x9 == 0) goto B34;
+    B76:
+        if (x9 == 0) goto B77;
 
     B32:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B41;
+        if (ArmCondition.EQ) goto B78;
         if (ArmCondition.NE) goto B32;
 
-    B34:
+    B77:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (w0 == 0) goto B42;
 
     B35:
@@ -2238,11 +2239,11 @@ class ScreenLayerArchiveEventSelect
     B39:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B49;
+        if (x0 != 0) goto B79;
         goto B71;
 
-    B41:
-        CallIndirect(x8);
+    B78:
+        CallIndirect(x9);
         if (w0 != 0) goto B35;
 
     B42:
@@ -2259,17 +2260,17 @@ class ScreenLayerArchiveEventSelect
         CallIndirect(x8);
         if (x0 == 0) goto B71;
 
-    B49:
-        if (x9 == 0) goto B53;
+    B79:
+        if (x9 == 0) goto B80;
 
     B51:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B64;
+        if (ArmCondition.EQ) goto B81;
         if (ArmCondition.NE) goto B51;
 
-    B53:
+    B80:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         // cmp w0, #4
         if (ArmCondition.NE) goto B65;
 
@@ -2297,8 +2298,8 @@ class ScreenLayerArchiveEventSelect
         if (x20 != 0) goto B66;
         goto B71;
 
-    B64:
-        CallIndirect(x8);
+    B81:
+        CallIndirect(x9);
         // cmp w0, #4
         if (ArmCondition.EQ) goto B54;
 
@@ -2383,10 +2384,10 @@ class ScreenLayerArchiveEventSelect
 
     protected override void OnFinishStartAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2436,12 +2437,12 @@ class ScreenLayerArchiveEventSelect
     B12:
         ScreenLayerArchiveEventSelect.Initialize(/* … */);
         if (x8 == 0) goto B14;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
 
     B14:
-        if (x8 != 0) goto B21;
+        if (x8 != 0) goto B30;
 
-    B15:
+    B28:
         UnresolvedCall();
         if (x0 == 0) goto B17;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
@@ -2452,10 +2453,10 @@ class ScreenLayerArchiveEventSelect
         UnresolvedCall();
         if (x0 == 0) goto B24;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B20:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2463,7 +2464,7 @@ class ScreenLayerArchiveEventSelect
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B21:
+    B30:
         ScreenLayerArchiveEventSelect.UpdateCompleteReadView(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -2526,7 +2527,7 @@ class ScreenLayerArchiveEventSelect
 
     private IEnumerator OnWillExitCoroutine()
     {
-        // Generated implementations: 6, 248 bytes total.
+        // Generated implementations: 6, 244 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -2561,13 +2562,13 @@ class ScreenLayerArchiveEventSelect
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B90;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B153;
+        if ((w9 & (1UL << 0)) != 0) goto B140;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B140:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -2586,28 +2587,28 @@ class ScreenLayerArchiveEventSelect
 
     B15:
         UnresolvedCall();
-        goto B17;
+        goto B141;
 
     B16:
 
-    B17:
+    B141:
         CallIndirect(x8);
         if (x0 == 0) goto B94;
-        if (x9 == 0) goto B22;
+        if (x9 == 0) goto B142;
 
     B20:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B20;
 
-    B22:
+    B142:
         UnresolvedCall();
-        goto B24;
+        goto B143;
 
     B23:
 
-    B24:
-        CallIndirect(x8);
+    B143:
+        CallIndirect(x9);
         // cmp w0, #4
         if (ArmCondition.NE) goto B31;
         if (x8 == 0) goto B95;
@@ -2620,7 +2621,7 @@ class ScreenLayerArchiveEventSelect
 
     B30:
         UnresolvedCall();
-        goto B44;
+        goto B146;
 
     B31:
         if (x9 == 0) goto B35;
@@ -2632,44 +2633,44 @@ class ScreenLayerArchiveEventSelect
 
     B35:
         UnresolvedCall();
-        goto B37;
+        goto B144;
 
     B36:
 
-    B37:
+    B144:
         CallIndirect(x8);
         if (x0 == 0) goto B96;
-        if (x9 == 0) goto B42;
+        if (x9 == 0) goto B145;
 
     B40:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B50;
         if (ArmCondition.NE) goto B40;
 
-    B42:
+    B145:
         UnresolvedCall();
-        goto B51;
+        goto B148;
 
     B43:
 
-    B44:
+    B146:
         CallIndirect(x8);
         if (x0 == 0) goto B97;
-        if (x9 == 0) goto B49;
+        if (x9 == 0) goto B147;
 
     B47:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B58;
         if (ArmCondition.NE) goto B47;
 
-    B49:
+    B147:
         UnresolvedCall();
-        goto B59;
+        goto B149;
 
     B50:
 
-    B51:
-        CallIndirect(x8);
+    B148:
+        CallIndirect(x9);
         if (w0 != 0) goto B4;
         if (x8 == 0) goto B99;
         if (x9 == 0) goto B57;
@@ -2685,8 +2686,8 @@ class ScreenLayerArchiveEventSelect
 
     B58:
 
-    B59:
-        CallIndirect(x8);
+    B149:
+        CallIndirect(x9);
         if (x21 == 0) goto B98;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
@@ -2700,7 +2701,7 @@ class ScreenLayerArchiveEventSelect
 
     B66:
         UnresolvedCall();
-        goto B77;
+        goto B150;
 
     B67:
 
@@ -2723,24 +2724,24 @@ class ScreenLayerArchiveEventSelect
 
     B76:
 
-    B77:
+    B150:
         CallIndirect(x8);
         if (x0 == 0) goto B103;
-        if (x9 == 0) goto B82;
+        if (x9 == 0) goto B151;
 
     B80:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B83;
         if (ArmCondition.NE) goto B80;
 
-    B82:
+    B151:
         UnresolvedCall();
-        goto B84;
+        goto B152;
 
     B83:
 
-    B84:
-        CallIndirect(x8);
+    B152:
+        CallIndirect(x9);
         if (x21 == 0) goto B104;
         UnresolvedCall();
         goto B89;
@@ -2755,9 +2756,9 @@ class ScreenLayerArchiveEventSelect
     B89:
         goto B4;
 
-    B90:
+    B153:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if ((w24 & (1UL << 0)) == 0) goto B92;
+        if ((w23 & (1UL << 0)) == 0) goto B92;
 
     B91:
         ApplicationLocalSettings.SaveToStorage(/* … */);
@@ -2767,104 +2768,100 @@ class ScreenLayerArchiveEventSelect
 
     B93:
         UnresolvedCall();
-        goto B107;
+        goto B114;
 
     B94:
         UnresolvedCall();
-        goto B107;
+        goto B114;
 
     B95:
         UnresolvedCall();
-        goto B107;
+        goto B114;
 
     B96:
         UnresolvedCall();
-        goto B107;
+        goto B114;
 
     B97:
         UnresolvedCall();
-        goto B107;
+        goto B114;
 
     B98:
         UnresolvedCall();
-        goto B107;
+        goto B114;
 
     B99:
         UnresolvedCall();
-        goto B107;
+        goto B114;
 
     B100:
         UnresolvedCall();
-        goto B107;
+        goto B114;
 
     B101:
         UnresolvedCall();
 
     B102:
         UnresolvedCall();
-        goto B107;
+        goto B114;
 
     B103:
         UnresolvedCall();
-        goto B107;
+        goto B114;
 
     B104:
         UnresolvedCall();
-        goto B107;
+        goto B114;
 
     B105:
         UnresolvedCall();
-        goto B107;
+        goto B114;
 
     B106:
         UnresolvedCall();
 
-    B107:
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-
     B114:
         goto B134;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-
-    B133:
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
 
     B134:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B139;
+        if (ArmCondition.NE) goto B163;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B138;
-        if ((w24 & (1UL << 0)) != 0) goto B91;
+        if (x20 != 0) goto B162;
+        if ((w23 & (1UL << 0)) != 0) goto B91;
         goto B92;
 
-    B138:
+    B162:
         UnresolvedCall();
 
-    B139:
+    B163:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2924,7 +2921,7 @@ class ScreenLayerArchiveEventSelect
 
     private void SetupBySelectedEventStoryCell()
     {
-        // Generated implementations: 4, 808 bytes total.
+        // Generated implementations: 4, 856 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -3051,7 +3048,7 @@ class ScreenLayerArchiveEventSelect
         CallConstructor<System.Action>(/* … */);
         if (x22 == 0) goto B160;
         UI.UITextureLoader.LoadSync(/* … */);
-        if (w8 != 0) goto B48;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
 
     B48:
@@ -3132,10 +3129,10 @@ class ScreenLayerArchiveEventSelect
         if (x22 == 0) goto B160;
         UI.UITextureLoader.Load(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B80;
+        if ((w8 & (1UL << 0)) != 0) goto B162;
         UnresolvedCall();
 
-    B80:
+    B162:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3157,7 +3154,7 @@ class ScreenLayerArchiveEventSelect
     B88:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B95;
+        if (x0 != 0) goto B163;
         goto B160;
 
     B90:
@@ -3177,22 +3174,22 @@ class ScreenLayerArchiveEventSelect
         CallIndirect(x8);
         if (x0 == 0) goto B160;
 
-    B95:
-        if (x9 == 0) goto B99;
+    B163:
+        if (x9 == 0) goto B164;
 
     B97:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B101;
+        if (ArmCondition.EQ) goto B165;
         if (ArmCondition.NE) goto B97;
 
-    B99:
+    B164:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x22 != 0) goto B102;
         goto B160;
 
-    B101:
-        CallIndirect(x8);
+    B165:
+        CallIndirect(x9);
         if (x22 == 0) goto B160;
 
     B102:
@@ -3209,7 +3206,7 @@ class ScreenLayerArchiveEventSelect
     B108:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B118;
+        if (x0 != 0) goto B166;
         goto B160;
 
     B110:
@@ -3224,24 +3221,24 @@ class ScreenLayerArchiveEventSelect
     B115:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B125;
+        if (x0 != 0) goto B168;
         goto B160;
 
     B117:
         CallIndirect(x8);
         if (x0 == 0) goto B160;
 
-    B118:
-        if (x9 == 0) goto B122;
+    B166:
+        if (x9 == 0) goto B167;
 
     B120:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B130;
+        if (ArmCondition.EQ) goto B170;
         if (ArmCondition.NE) goto B120;
 
-    B122:
+    B167:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x22 != 0) goto B131;
         goto B160;
 
@@ -3249,20 +3246,20 @@ class ScreenLayerArchiveEventSelect
         CallIndirect(x8);
         if (x0 == 0) goto B160;
 
-    B125:
-        if (x9 == 0) goto B129;
+    B168:
+        if (x9 == 0) goto B169;
 
     B127:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B142;
         if (ArmCondition.NE) goto B127;
 
-    B129:
+    B169:
         UnresolvedCall();
-        goto B143;
+        goto B171;
 
-    B130:
-        CallIndirect(x8);
+    B170:
+        CallIndirect(x9);
         if (x22 == 0) goto B160;
 
     B131:
@@ -3292,8 +3289,8 @@ class ScreenLayerArchiveEventSelect
 
     B142:
 
-    B143:
-        CallIndirect(x8);
+    B171:
+        CallIndirect(x9);
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B153;
@@ -3309,10 +3306,10 @@ class ScreenLayerArchiveEventSelect
         UnresolvedCall();
 
     B148:
-        if (w8 != 0) goto B150;
+        if (w8 != 0) goto B173;
         UnresolvedCall();
 
-    B150:
+    B173:
         CP.LogUtility.LogError(/* … */);
         if (x8 == 0) goto B160;
         if (x0 == 0) goto B160;
@@ -3386,10 +3383,10 @@ class ScreenLayerArchiveEventSelect
         // Async call: Sekai.ScreenLayerArchiveEventSelect.ChangeBackground x1
         // Async call: Sekai.ScreenLayerArchiveEventSelect.CreateDetailDialogViewData x1
         // Generated implementations: 2, 1120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3399,7 +3396,7 @@ class ScreenLayerArchiveEventSelect
 
     public UniTask ShowFavoriteStatusesViewAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2804 bytes, 159 blocks, 57 conditional branches.
+        // Async MoveNext: 2800 bytes, 159 blocks, 57 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.StoryFavorite.StoryFavoriteCommentStatisticsView.Hide x2
         // Async call: Sekai.StoryFavorite.StoryFavoriteService..ctor x1
@@ -3413,11 +3410,11 @@ class ScreenLayerArchiveEventSelect
         // Async call: System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: System.String.Format x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
-        // Generated implementations: 3, 3016 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3012 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3428,7 +3425,7 @@ class ScreenLayerArchiveEventSelect
 
     private void UpdateCompleteReadView()
     {
-        // Generated implementations: 1, 176 bytes total.
+        // Generated implementations: 1, 172 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -3511,17 +3508,17 @@ class ScreenLayerArchiveEventSelect
 
     private UniTask WaitShowBackground()
     {
-        // Async MoveNext: 1120 bytes, 65 blocks, 28 conditional branches.
+        // Async MoveNext: 1084 bytes, 62 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.ScreenLayerArchiveEventSelect.ChangeControllEnable x1
         // Async call: Sekai.TutorialUtility.IsUnreadRuleSlideTopic x1
         // Async call: Sekai.TutorialUtility.ShowTutorialSlideByType x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

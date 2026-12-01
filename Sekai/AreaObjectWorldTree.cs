@@ -119,10 +119,10 @@ class AreaObjectWorldTree
     private void AwakeProcess()
     {
         AreaObjectBase.Awake(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return;
     }
 
@@ -193,10 +193,10 @@ class AreaObjectWorldTree
     B4:
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
         TailCall(Unresolved);
@@ -236,10 +236,10 @@ class AreaObjectWorldTree
     B4:
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         UnityEngine.Object.DestroyImmediate(/* … */);
         UnresolvedCall();
         TailCall(Unresolved);
@@ -360,15 +360,15 @@ class AreaObjectWorldTree
 
     public void InstantiateObject(WorldTreeCacheData worldTreeCache)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         AreaObjectBase.Awake(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x19 == 0) goto B7;
         if (x0 == 0) goto B7;
@@ -460,10 +460,10 @@ class AreaObjectWorldTree
 
     public void PlayEffect(string assetBundleName, TreeState state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.AreaObjectWorldTreeView.PlayTreeEffect);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -624,19 +624,19 @@ class AreaObjectWorldTree
 
     public ColorFader get_ColorFader()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Transform get_InstantiateParent()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B10;
 
-    B2:
+    B9:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B6;
 
@@ -646,9 +646,9 @@ class AreaObjectWorldTree
     B4:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B9;
 
-    B5:
+    B10:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B3;
@@ -693,19 +693,19 @@ class AreaObjectWorldTree
 
     public override Vector2 get_Size()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return Result();
     }
 
     public Vector2 get_TalkBalloonOffset()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -726,10 +726,10 @@ class AreaObjectWorldTree
 
     public int get_WorldTreeId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

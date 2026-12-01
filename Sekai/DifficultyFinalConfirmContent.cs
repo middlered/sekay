@@ -23,10 +23,10 @@ class DifficultyFinalConfirmContent
         if (x21 == 0) goto B10;
         UI.CustomTextMesh.SetText(/* … */);
         _ = MasterMusicDifficulty.MusicDifficulty;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B8:
+    B13:
         ColorUtility.GetDifficultyColor(/* … */);
         if (x20 == 0) goto B10;
         TailJumpIndirect(x2);

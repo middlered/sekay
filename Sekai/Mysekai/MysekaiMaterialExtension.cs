@@ -104,12 +104,12 @@ class MysekaiMaterialExtension
 
     private static string GetShaderName(Material material)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B9;
+    B12:
+        if (x0 == 0) goto B9;
         _ = UnityEngine.Material.shader;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
@@ -141,16 +141,16 @@ class MysekaiMaterialExtension
     B2:
         if (x19 == 0) goto B14;
         _ = UnityEngine.Material.shader;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B19;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
 
     B5:
 
-    B6:
+    B18:
         return Result();
 
-    B7:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
@@ -161,11 +161,11 @@ class MysekaiMaterialExtension
         _ = UnityEngine.Object.name;
         if (x0 == 0) goto B14;
         System.String.Equals(/* … */);
-        if (w0 == 0) goto B6;
-        if (w8 != 0) goto B13;
+        if (w0 == 0) goto B18;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B13:
+    B20:
         UnityEngine.Material.GetInt(/* … */);
         // cmp w0, #4
         // ccmp w0, #0xd, #4, ne
@@ -586,12 +586,12 @@ class MysekaiMaterialExtension
     B2:
         if (x19 == 0) goto B49;
         _ = UnityEngine.Material.shader;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B52;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
         goto B48;
 
-    B6:
+    B52:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B48;
@@ -792,10 +792,10 @@ class MysekaiMaterialExtension
     {
         if (x0 == 0) goto B4;
         UnityEngine.Material.HasProperty(/* … */);
-        if (w0 == 0) goto B3;
+        if (w0 == 0) goto B7;
         UnityEngine.Material.GetInt(/* … */);
 
-    B3:
+    B7:
         return Result();
 
     B4:
@@ -808,6 +808,7 @@ class MysekaiMaterialExtension
         UnityEngine.Material.HasProperty(/* … */);
         if (w0 == 0) goto B3;
         UnityEngine.Material.GetInt(/* … */);
+        return Result();
 
     B3:
         return Result();
@@ -822,10 +823,10 @@ class MysekaiMaterialExtension
         UnityEngine.Material.HasProperty(/* … */);
         if (w0 == 0) goto B5;
         UnityEngine.Material.GetFloat(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         // fcmp s0, s1
         // fcmp s0, s1
         // fcmp s1, s0
@@ -887,19 +888,19 @@ class MysekaiMaterialExtension
     B2:
         if (x21 == 0) goto B8;
         UnityEngine.Material.GetTexture(/* … */);
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B14;
 
-    B5:
+    B12:
         return;
 
-    B6:
+    B13:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B12;
 
-    B7:
+    B14:
         TailCall(UnityEngine.Material.SetTexture);
 
     B8:

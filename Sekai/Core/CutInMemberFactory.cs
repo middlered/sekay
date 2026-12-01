@@ -27,7 +27,7 @@ class CutInMemberFactory
         // cmp w22, #1
         if (ArmCondition.LT) goto B61;
         if (x19 == 0) goto B63;
-        if (x20 == 0) goto B57;
+        if (x20 == 0) goto B69;
         goto B8;
 
     B6:
@@ -159,11 +159,11 @@ class CutInMemberFactory
         if (x8 != 0) goto B15;
         goto B14;
 
-    B57:
+    B69:
 
     B58:
         if (w8 == 0) goto B62;
-        if (x10 == 0) goto B63;
+        if (x9 == 0) goto B63;
         if (w22 != 0) goto B58;
 
     B61:
@@ -200,11 +200,12 @@ class CutInMemberFactory
         if (x8 == 0) goto B38;
         if (x8 == 0) goto B38;
         if (x9 == 0) goto B38;
-        if (w8 != 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B13;
         // cmp w11, w10
         if (ArmCondition.LO) goto B13;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B37;
+        if (ArmCondition.EQ) goto B43;
 
     B13:
         if (x8 == 0) goto B38;
@@ -225,10 +226,10 @@ class CutInMemberFactory
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B22:
+    B42:
         CP.LogUtility.LogError(/* … */);
 
     B23:
@@ -273,7 +274,7 @@ class CutInMemberFactory
         if ((w8 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B37:
+    B43:
         Core.CutInMemberFactory.GetPartyMembers(/* … */);
         Core.CutInMemberFactory.CreateAnotherCutInMembersMulti(/* … */);
         return Result();
@@ -295,27 +296,27 @@ class CutInMemberFactory
         if (ArmCondition.LT) goto B14;
         if (x0 == 0) goto B17;
 
-    B6:
-        // cmp x22, x8
+    B21:
+        // cmp x23, x8
         if (ArmCondition.HS) goto B18;
         UnresolvedCall();
         CallConstructor<AnotherCutInCharacterData>(/* … */);
-        if (x27 == 0) goto B9;
+        if (x27 == 0) goto B22;
         UnresolvedCall();
         if (x0 == 0) goto B15;
 
-    B9:
-        // cmp x22, x8
+    B22:
+        // cmp x23, x8
         if (ArmCondition.HS) goto B18;
         UnresolvedCall();
-        // cmp x20, x22
-        if (ArmCondition.NE) goto B6;
+        // cmp x22, x23
+        if (ArmCondition.NE) goto B21;
 
     B12:
         // cmp x24, x8
         if (ArmCondition.HS) goto B18;
         Core.CutInMemberFactory.OverrideCharacterOneDeck(/* … */);
-        // cmp x20, x24
+        // cmp x22, x24
         if (ArmCondition.NE) goto B12;
 
     B14:
@@ -342,13 +343,13 @@ class CutInMemberFactory
 
     private static void CreateAnotherCutInMembersMulti(int musicId, MultiLivePartyMember[] partyMembers, MultiLiveFormationData[] formations, MusicVideoData[] cutInMusicVideoDataArray, LiveCharacterModelData[] cutInMembers, LiveCharacterModelData[] mainMembers, int cutInCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x26 == 0) goto B21;
+    B25:
+        if (x27 == 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         // cmp w20, #1
@@ -376,17 +377,17 @@ class CutInMemberFactory
         Core.CutInMemberFactory.CreatePartyToFormationIndex(/* … */);
         // cmp w8, #1
         if (ArmCondition.LT) goto B19;
-        if (x28 == 0) goto B21;
-        if (x22 == 0) goto B21;
+        if (x9 == 0) goto B21;
+        if (x26 == 0) goto B21;
 
-    B16:
+    B31:
         // cmp x20, x8
         if (ArmCondition.GE) goto B23;
         // cmp w5, w8
         if (ArmCondition.HS) goto B23;
         Core.CutInMemberFactory.OverrideCharacterOneMulti(/* … */);
-        // cmp x21, x20
-        if (ArmCondition.NE) goto B16;
+        // cmp x23, x20
+        if (ArmCondition.NE) goto B31;
 
     B19:
         TailCall(Sekai.Core.CutInMemberFactory.CreateAnotherCutInMember);
@@ -399,12 +400,12 @@ class CutInMemberFactory
         UnresolvedCall();
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B33;
 
     B23:
         UnresolvedCall();
 
-    B24:
+    B33:
         UnresolvedCall();
         CallConstructor<AnotherCutInCharacterData>(/* … */);
         UnresolvedCall();
@@ -432,21 +433,21 @@ class CutInMemberFactory
         if (x0 == 0) goto B44;
         if (x20 == 0) goto B42;
 
-    B11:
-        // cmp w25, w8
+    B47:
+        // cmp w26, w8
         if (ArmCondition.HS) goto B45;
         // cmp w8, w9
         if (ArmCondition.HS) goto B45;
-        if (x23 == 0) goto B15;
+        if (x23 == 0) goto B49;
         UnresolvedCall();
         if (x0 == 0) goto B41;
 
-    B15:
-        // cmp w25, w8
+    B49:
+        // cmp w26, w8
         if (ArmCondition.HS) goto B45;
         UnresolvedCall();
-        // cmp w19, w25
-        if (ArmCondition.NE) goto B11;
+        // cmp w19, w26
+        if (ArmCondition.NE) goto B47;
         goto B32;
 
     B18:
@@ -531,43 +532,43 @@ class CutInMemberFactory
 
     private static int[] CreateNormalCutInMembersDeckIndex(CharacterInfo[] characterInfos, MusicVideoData[] cutInMusicVideoDataArray, int cutInCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B2:
+    B36:
         UnresolvedCall();
-        if (x19 == 0) goto B35;
-        if (x20 == 0) goto B18;
-        // cmp w8, #1
+        if (x20 == 0) goto B35;
+        if (x19 == 0) goto B48;
+        // cmp w9, #1
         if (x0 == 0) goto B20;
         if (ArmCondition.LT) goto B19;
-        goto B8;
+        goto B40;
 
-    B7:
-        // cmp x10, x8
+    B39:
+        // cmp x11, x9
         if (ArmCondition.EQ) goto B19;
 
-    B8:
-        if (x11 == 0) goto B35;
+    B40:
         if (x13 == 0) goto B35;
-        if (w11 == 0) goto B34;
-        // cmp w12, #1
-        if (ArmCondition.LT) goto B7;
+        if (x15 == 0) goto B35;
+        if (w13 == 0) goto B34;
+        // cmp w14, #1
+        if (ArmCondition.LT) goto B39;
 
-    B13:
-        // cmp w15, w13
-        if (ArmCondition.EQ) goto B16;
-        // cmp w12, w11
-        if (ArmCondition.NE) goto B13;
-        goto B7;
+    B44:
+        // cmp w17, w15
+        if (ArmCondition.EQ) goto B47;
+        // cmp w14, w13
+        if (ArmCondition.NE) goto B44;
+        goto B39;
 
-    B16:
-        // cmp x10, x12
+    B47:
+        // cmp x11, x14
         if (ArmCondition.HS) goto B34;
-        goto B7;
+        goto B39;
 
-    B18:
-        // cmp w8, #1
+    B48:
+        // cmp w9, #1
         if (ArmCondition.GE) goto B31;
 
     B19:
@@ -575,24 +576,24 @@ class CutInMemberFactory
 
     B20:
         if (ArmCondition.LT) goto B19;
-        goto B23;
+        goto B24;
 
-    B22:
-        // cmp x10, x8
+    B49:
+        // cmp x11, x9
         if (ArmCondition.EQ) goto B19;
 
-    B23:
-        if (x11 == 0) goto B35;
+    B24:
         if (x12 == 0) goto B35;
-        if (w11 == 0) goto B34;
-        // cmp w11, #1
-        if (ArmCondition.LT) goto B22;
+        if (x13 == 0) goto B35;
+        if (w12 == 0) goto B34;
+        // cmp w12, #1
+        if (ArmCondition.LT) goto B49;
 
-    B28:
-        // cmp w14, w12
+    B13:
+        // cmp w15, w13
         if (ArmCondition.EQ) goto B35;
-        if (ArmCondition.NE) goto B28;
-        goto B22;
+        if (ArmCondition.NE) goto B13;
+        goto B49;
 
     B31:
         if (x8 == 0) goto B35;
@@ -621,30 +622,30 @@ class CutInMemberFactory
         // cmp w9, #1
         if (ArmCondition.LT) goto B13;
 
-    B8:
-        // cmp w27, w8
+    B30:
+        // cmp w28, w8
         if (ArmCondition.HS) goto B29;
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
         System.String.Equals(/* … */);
         if (w0 != 0) goto B16;
         // cmp w22, w8
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B30;
 
     B13:
         if (x19 == 0) goto B28;
-        // cmp w27, w8
-        if (ArmCondition.LO) goto B19;
+        // cmp w28, w8
+        if (ArmCondition.LO) goto B34;
         goto B29;
 
     B16:
         if (x19 == 0) goto B28;
-        // cmp w27, w8
+        // cmp w28, w8
         if (ArmCondition.HS) goto B29;
-        // cmp w27, w8
+        // cmp w28, w8
         if (ArmCondition.HS) goto B29;
 
-    B19:
+    B34:
         // cmp w8, w9
         if (ArmCondition.HS) goto B29;
         if (x8 == 0) goto B28;
@@ -853,10 +854,10 @@ class CutInMemberFactory
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B15:
+    B22:
         TailCall(CP.LogUtility.LogError);
 
     B16:
@@ -889,7 +890,7 @@ class CutInMemberFactory
         // cmp w5, w8
         if (ArmCondition.HS) goto B8;
         Core.CutInMemberFactory.OverrideCharacterOneMulti(/* … */);
-        // cmp x26, x25
+        // cmp x28, x25
         if (ArmCondition.NE) goto B4;
 
     B7:
@@ -948,13 +949,10 @@ class CutInMemberFactory
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B32;
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.HS) goto B36;
         if (x8 != 0) goto B28;
         UnresolvedCall();
-        if (x0 == 0) goto B37;
-        // cmp w22, w8
-        if (ArmCondition.HS) goto B36;
         UnresolvedCall();
         goto B28;
 
@@ -978,10 +976,10 @@ class CutInMemberFactory
         UnresolvedCall();
 
     B25:
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B27:
+    B44:
         CP.LogUtility.LogError(/* … */);
 
     B28:
@@ -1009,10 +1007,6 @@ class CutInMemberFactory
 
     B36:
         UnresolvedCall();
-
-    B37:
-        UnresolvedCall();
-        UnresolvedCall();
     }
 
     private static void OverrideCharacterOneMulti(int musicId, MusicVideoData[] cutInMusicVideoDataArray, AnotherCutInCharacterData[] characterDataArray, LiveCharacterModelData[] cutInMembers, LiveCharacterModelData member, int formationIndex)
@@ -1028,11 +1022,11 @@ class CutInMemberFactory
 
     B2:
         if (x22 == 0) goto B37;
-        // cmp w8, w21
+        // cmp w8, w20
         if (ArmCondition.LS) goto B38;
         if (w8 == 0) goto B7;
         DeckUtility.IsMatchCutInCostumeSelect(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B41;
         goto B29;
 
     B7:
@@ -1040,25 +1034,27 @@ class CutInMemberFactory
         DeckUtility.IsMatchCutInCostumeSelect(/* … */);
         if (w0 == 0) goto B29;
 
-    B8:
-        // cmp w8, w21
+    B41:
+        // cmp w8, w20
         if (ArmCondition.LS) goto B38;
         if (x8 == 0) goto B37;
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
+        if (w9 == 0) goto B45;
+        DeckUtility.GetCutInSlotIndex(/* … */);
+        if ((w0 & (1UL << 31)) == 0) goto B13;
+        goto B29;
 
-    B12:
+    B45:
+        UnresolvedCall();
         DeckUtility.GetCutInSlotIndex(/* … */);
         if ((w0 & (1UL << 31)) != 0) goto B29;
+
+    B13:
         if (x19 == 0) goto B37;
         // cmp w0, w8
         if (ArmCondition.GE) goto B20;
-        if (x20 == 0) goto B33;
+        if (x21 == 0) goto B51;
         if (x8 != 0) goto B29;
         UnresolvedCall();
-        if (x0 == 0) goto B39;
-        // cmp w23, w8
-        if (ArmCondition.HS) goto B38;
         TailCall(Unresolved);
 
     B20:
@@ -1081,10 +1077,10 @@ class CutInMemberFactory
         UnresolvedCall();
 
     B26:
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B28:
+    B50:
         CP.LogUtility.LogError(/* … */);
 
     B29:
@@ -1099,9 +1095,9 @@ class CutInMemberFactory
         if ((w8 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B33:
+    B51:
         UnresolvedCall();
-        // cmp w8, w21
+        // cmp w8, w20
         if (ArmCondition.LS) goto B38;
         if (x8 == 0) goto B37;
         UnresolvedCall();
@@ -1113,10 +1109,6 @@ class CutInMemberFactory
         UnresolvedCall();
 
     B38:
-        UnresolvedCall();
-
-    B39:
-        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -1130,7 +1122,7 @@ class CutInMemberFactory
         // cmp x24, x8
         if (ArmCondition.HS) goto B6;
         Core.CutInMemberFactory.OverrideCharacterOneDeck(/* … */);
-        // cmp x25, x24
+        // cmp x26, x24
         if (ArmCondition.NE) goto B3;
 
     B5:

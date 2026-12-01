@@ -34,10 +34,10 @@ class LiveMissionDetailDialog
 
     protected override void OnClickOK()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 
@@ -243,10 +243,10 @@ class LiveMissionDetailDialog
         if (x0 == 0) goto B80;
         // cmp x8, #0
         UI.CustomButton.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B79;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
 
-    B79:
+    B82:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -260,14 +260,14 @@ class LiveMissionDetailDialog
 
     private UniTask SetupScrollRect()
     {
-        // Async MoveNext: 1016 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 960 bytes, 60 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 2, 1028 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

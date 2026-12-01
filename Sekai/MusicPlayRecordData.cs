@@ -34,11 +34,11 @@ class MusicPlayRecordData
 
     B2:
         if (x19 == 0) goto B10;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         return Result();
 
-    B5:
-        if (w8 == 0) goto B7;
+    B12:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         return Result();
 
     B7:
@@ -98,24 +98,21 @@ class MusicPlayRecordData
 
     public bool IsClear(string playType, MusicDifficulty difficulty)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B5;
-
-    B4:
-        return Result();
-
-    B5:
+        if ((w0 & (1UL << 0)) != 0) goto B14;
         if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B4;
+        if (w0 == 0) goto B14;
         if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // cmp w8, #0
+        return Result();
+
+    B14:
         return Result();
 
     B9:
@@ -124,10 +121,10 @@ class MusicPlayRecordData
 
     public void Setup(string playType, int musicId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B4;
@@ -155,24 +152,26 @@ class MusicPlayRecordData
         // cmp w8, #1
         if (x0 == 0) goto B19;
         if (ArmCondition.LT) goto B26;
-        goto B9;
+        goto B30;
 
-    B8:
-        // cmp w23, w8
+    B28:
+
+    B29:
+        // cmp w24, w8
         if (ArmCondition.GE) goto B26;
 
-    B9:
+    B30:
         if (x28 == 0) goto B25;
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
+        if ((w0 & (1UL << 0)) != 0) goto B29;
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
+        if ((w0 & (1UL << 0)) != 0) goto B29;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B29;
         goto B15;
 
     B14:
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B29;
 
     B15:
         if (x10 == 0) goto B25;
@@ -180,7 +179,7 @@ class MusicPlayRecordData
         if (ArmCondition.NE) goto B14;
         // cmp w11, w10
         if (ArmCondition.NE) goto B14;
-        goto B8;
+        goto B28;
 
     B19:
         if (ArmCondition.LT) goto B26;
@@ -252,30 +251,32 @@ class MusicPlayRecordData
         CallIndirect(x8);
         if (x0 == 0) goto B20;
 
-    B14:
-        if (x9 == 0) goto B18;
+    B105:
+        if (x9 == 0) goto B106;
 
     B16:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B21;
+        if (ArmCondition.EQ) goto B108;
         if (ArmCondition.NE) goto B16;
 
-    B18:
+    B106:
         UnresolvedCall();
-        goto B22;
+        CallIndirect(x9);
+        if (x0 != 0) goto B23;
+        goto B77;
 
     B19:
         CallIndirect(x8);
-        if (x0 != 0) goto B14;
+        if (x0 != 0) goto B105;
 
     B20:
         UnresolvedCall();
 
-    B21:
-
-    B22:
-        CallIndirect(x8);
+    B108:
+        CallIndirect(x9);
         if (x0 == 0) goto B77;
+
+    B23:
 
     B24:
         if (x9 == 0) goto B28;
@@ -331,12 +332,12 @@ class MusicPlayRecordData
     B46:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B63;
-        if ((w9 & (1UL << 0)) != 0) goto B50;
+        if ((w9 & (1UL << 0)) != 0) goto B109;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B51;
         goto B52;
 
-    B50:
+    B109:
         if ((w9 & (1UL << 0)) != 0) goto B52;
 
     B51:
@@ -351,11 +352,11 @@ class MusicPlayRecordData
 
     B54:
         if (x24 == 0) goto B67;
-        if (w8 == 0) goto B57;
+        if ((w8 & (1UL << 0)) == 0) goto B111;
         goto B62;
 
-    B57:
-        if (w8 == 0) goto B59;
+    B111:
+        if ((w8 & (1UL << 0)) == 0) goto B59;
         goto B62;
 
     B59:
@@ -383,59 +384,58 @@ class MusicPlayRecordData
 
     B67:
         UnresolvedCall();
-        goto B81;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
+        goto B113;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
 
-    B73:
+    B91:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B75;
+        if (ArmCondition.NE) goto B114;
         UnresolvedCall();
         UnresolvedCall();
         goto B64;
 
-    B75:
-
-    B76:
-        UnresolvedCall();
-        goto B91;
-
     B77:
         UnresolvedCall();
-        goto B81;
+        goto B113;
 
     B78:
         UnresolvedCall();
-        goto B81;
+        goto B113;
 
     B79:
         UnresolvedCall();
-        goto B81;
+        goto B113;
 
     B80:
         UnresolvedCall();
 
-    B81:
-        goto B76;
-        goto B90;
-        goto B90;
+    B113:
+
+    B114:
+        UnresolvedCall();
         goto B86;
         goto B90;
+        goto B90;
+        goto B90;
+        goto B115;
+
+    B115:
 
     B86:
-        goto B90;
+        goto B116;
         goto B90;
         goto B90;
         goto B90;
 
     B90:
 
-    B91:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B104;
+    B116:
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B119;
         UnresolvedCall();
         UnresolvedCall();
 
@@ -458,15 +458,15 @@ class MusicPlayRecordData
         CallIndirect(x8);
 
     B101:
-        if (x0 != 0) goto B103;
+        if (x0 != 0) goto B118;
 
     B102:
         return;
 
-    B103:
+    B118:
         UnresolvedCall();
 
-    B104:
+    B119:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -495,13 +495,7 @@ class MusicPlayRecordData
         // cmp w8, w19
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
-        if (x0 == 0) goto B19;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B15;
-        if (x0 == 0) goto B19;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B17;
+        if ((w0 & (1UL << 0)) == 0) goto B21;
 
     B11:
         return;
@@ -513,16 +507,22 @@ class MusicPlayRecordData
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         return;
 
-    B15:
+    B21:
         if (x0 == 0) goto B19;
-        // cmp w19, #1
-        goto B14;
-
-    B17:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if (x0 == 0) goto B19;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         if (x0 == 0) goto B19;
         // cmp w19, #1
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         return;
+
+    B15:
+        if (x0 == 0) goto B19;
+        // cmp w19, #1
+        goto B14;
 
     B19:
         UnresolvedCall();

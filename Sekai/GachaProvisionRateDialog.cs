@@ -35,7 +35,7 @@ class GachaProvisionRateDialog
 
     private void InitContents()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -49,15 +49,16 @@ class GachaProvisionRateDialog
         if (x0 == 0) goto B41;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
         if (x0 == 0) goto B41;
+        // cmp w8, #3
         _ = MasterGachaModel.GachaBehaviors;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B7;
-        if (x21 != 0) goto B11;
+        if (w8 == 0) goto B45;
+        if (x23 != 0) goto B46;
         goto B8;
 
-    B7:
+    B45:
         UnresolvedCall();
-        if (x21 != 0) goto B11;
+        if (x23 != 0) goto B46;
 
     B8:
         if (w9 != 0) goto B10;
@@ -68,7 +69,7 @@ class GachaProvisionRateDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B46:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B16;
         if (x0 == 0) goto B41;
@@ -89,17 +90,24 @@ class GachaProvisionRateDialog
 
     B20:
         if (x0 == 0) goto B41;
-        if (w8 == 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
         if (x0 == 0) goto B41;
-        goto B27;
+        goto B50;
 
     B24:
         MasterGachaModel.HasSelectedCardBonus(/* … */);
-        if (w0 == 0) goto B39;
+        if (w0 == 0) goto B52;
         if (x0 == 0) goto B41;
 
-    B27:
+    B50:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (x0 != 0) goto B28;
+        goto B41;
+
+    B52:
+        if (x0 == 0) goto B41;
+        UI.CustomIndexToggleGroup.DisableToggle(/* … */);
         if (x0 == 0) goto B41;
 
     B28:
@@ -119,17 +127,14 @@ class GachaProvisionRateDialog
         if (w0 == 0) goto B37;
         if (x0 == 0) goto B41;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        return;
+        goto B57;
 
     B37:
         if (x0 == 0) goto B41;
         UI.CustomIndexToggleGroup.DisableToggle(/* … */);
-        return;
 
-    B39:
-        if (x0 == 0) goto B41;
-        UI.CustomIndexToggleGroup.DisableToggle(/* … */);
-        if (x0 != 0) goto B28;
+    B57:
+        return;
 
     B41:
         UnresolvedCall();
@@ -187,12 +192,12 @@ class GachaProvisionRateDialog
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -201,12 +206,12 @@ class GachaProvisionRateDialog
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -215,12 +220,12 @@ class GachaProvisionRateDialog
     B16:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B42:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -253,24 +258,24 @@ class GachaProvisionRateDialog
 
     B29:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
 
-    B36:
+    B43:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B25;
         UnresolvedCall();
 
-    B39:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

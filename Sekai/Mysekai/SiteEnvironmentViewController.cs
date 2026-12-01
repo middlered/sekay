@@ -33,16 +33,16 @@ class SiteEnvironmentViewController
 
     public void ChangePlainBgTexture(Texture2D texture)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlainBackground.ChangeTexture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask CreateEnvironmentAsync(MysekaiSiteView siteView, string siteName, int phenomenaId)
     {
-        // Async MoveNext: 1652 bytes, 75 blocks, 25 conditional branches.
+        // Async MoveNext: 1668 bytes, 75 blocks, 25 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FieldCameraManager.SetRenderer x1
@@ -57,11 +57,11 @@ class SiteEnvironmentViewController
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshTimeline x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshUniqueEffect x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1664 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1680 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -95,16 +95,16 @@ class SiteEnvironmentViewController
 
     public UniTask CrossFade(EnvironmentCrossFieldParam environmentCrossFieldParam)
     {
-        // Async MoveNext: 1392 bytes, 81 blocks, 33 conditional branches.
+        // Async MoveNext: 1340 bytes, 78 blocks, 30 conditional branches.
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x2
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1404 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1352 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -114,7 +114,7 @@ class SiteEnvironmentViewController
 
     private UniTask CrossFadeCore(EnvironmentCrossFieldParam environmentCrossFieldParam, CancellationToken ct)
     {
-        // Async MoveNext: 3720 bytes, 179 blocks, 68 conditional branches.
+        // Async MoveNext: 3612 bytes, 175 blocks, 64 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask<__Il2CppFullySharedGenericType>.SuppressCancellationThrow x1
@@ -137,11 +137,11 @@ class SiteEnvironmentViewController
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Equality x2
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 2, 3732 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3624 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -152,20 +152,17 @@ class SiteEnvironmentViewController
 
     private UniTask DoCrossFadeAsync(float fadeTime, float startProgress, float endProgress, CancellationToken ct)
     {
-        // Async MoveNext: 1300 bytes, 75 blocks, 30 conditional branches.
+        // Async MoveNext: 1112 bytes, 64 blocks, 23 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
-        // Async call: Sekai.Mysekai.EnvironmentSkyView.set_FadeProgress x1
+        // Async call: Sekai.Mysekai.EnvironmentSkyView.set_FadeProgress x2
         // Async call: System.OperationCanceledException..ctor x1
-        // Async call: UnityEngine.MaterialPropertyBlock.SetFloat x1
-        // Async call: UnityEngine.Object.op_Equality x1
-        // Async call: UnityEngine.Renderer.SetPropertyBlock x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1312 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -176,7 +173,7 @@ class SiteEnvironmentViewController
 
     private UniTask EmitCrossFadeUniqueEffect(EnvironmentCrossFieldParam environmentCrossFieldParam, EnvironmentLoadData data, CancellationToken ct)
     {
-        // Async MoveNext: 1920 bytes, 131 blocks, 54 conditional branches.
+        // Async MoveNext: 1884 bytes, 128 blocks, 51 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x2
@@ -188,11 +185,11 @@ class SiteEnvironmentViewController
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1932 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1896 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -204,10 +201,10 @@ class SiteEnvironmentViewController
 
     public SiteEnvironmentEffector GetGlobalEffector()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -249,21 +246,21 @@ class SiteEnvironmentViewController
 
     private UniTask<EnvironmentLoadData> LoadData(string siteName, int phenomenaId)
     {
-        // Async MoveNext: 1012 bytes, 31 blocks, 9 conditional branches.
+        // Async MoveNext: 1008 bytes, 31 blocks, 9 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.Mysekai.SiteEnvironmentAssetBundleLoader.LoadEnvironmentDataAsync x1
         // Async call: System.String.IsNullOrEmpty x1
-        // Generated implementations: 2, 1104 bytes total.
+        // Generated implementations: 2, 1100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -318,29 +315,28 @@ class SiteEnvironmentViewController
         Mysekai.EnvironmentShaderView.OnUpdate(/* … */);
 
     B18:
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B32;
         Mysekai.EnvironmentSkyView.OnUpdate(/* … */);
 
-    B20:
-        if (w8 == 0) goto B27;
+    B32:
+        if (w9 == 0) goto B36;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B28;
 
-    B22:
-        if (w8 != 0) goto B24;
+    B34:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
     B24:
         if (x22 == 0) goto B31;
-        // cmp w8, #0
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 != 0) goto B29;
         goto B30;
 
-    B27:
+    B36:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B22;
+        if (w0 != 0) goto B34;
 
     B28:
         if (x0 == 0) goto B30;
@@ -403,12 +399,12 @@ class SiteEnvironmentViewController
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B19:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -626,7 +622,7 @@ class SiteEnvironmentViewController
     B12:
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B16;
+        if (w0 != 0) goto B31;
         goto B27;
 
     B15:
@@ -634,31 +630,31 @@ class SiteEnvironmentViewController
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B27;
 
-    B16:
-        if (x0 == 0) goto B30;
-        if (x21 == 0) goto B21;
-        if (w8 == 0) goto B22;
+    B31:
+        if (x8 == 0) goto B30;
+        if (x0 == 0) goto B34;
+        if (w9 == 0) goto B35;
 
-    B19:
+    B33:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B23;
         goto B27;
 
-    B21:
+    B34:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B33;
 
-    B22:
+    B35:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B27;
 
     B23:
         if (x20 == 0) goto B30;
-        if (x1 != 0) goto B26;
+        if (x1 != 0) goto B37;
         _ = UnityEngine.Component.transform;
 
-    B26:
+    B37:
         Mysekai.SiteEnvironmentUtility.EmitEffect(/* … */);
         UnresolvedCall();
 
@@ -765,19 +761,17 @@ class SiteEnvironmentViewController
         if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B5:
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B22;
 
-    B6:
+    B20:
         if ((w8 & (1UL << 0)) != 0) goto B8;
-
-    B7:
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
         TailCall(CP.LogUtility.LogError);
 
     B11:
@@ -802,12 +796,11 @@ class SiteEnvironmentViewController
 
     B16:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B20;
 
-    B17:
+    B22:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
+        goto B20;
 
     B19:
         UnresolvedCall();
@@ -866,19 +859,17 @@ class SiteEnvironmentViewController
         if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B5:
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B22;
 
-    B6:
+    B20:
         if ((w8 & (1UL << 0)) != 0) goto B8;
-
-    B7:
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
         TailCall(CP.LogUtility.LogError);
 
     B11:
@@ -904,12 +895,11 @@ class SiteEnvironmentViewController
 
     B16:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B20;
 
-    B17:
+    B22:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
+        goto B20;
 
     B19:
         UnresolvedCall();
@@ -929,19 +919,17 @@ class SiteEnvironmentViewController
         if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B5:
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B22;
 
-    B6:
+    B20:
         if ((w8 & (1UL << 0)) != 0) goto B8;
-
-    B7:
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
         TailCall(CP.LogUtility.LogError);
 
     B11:
@@ -967,12 +955,11 @@ class SiteEnvironmentViewController
 
     B16:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B20;
 
-    B17:
+    B22:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
+        goto B20;
 
     B19:
         UnresolvedCall();
@@ -1072,10 +1059,10 @@ class SiteEnvironmentViewController
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B19:
+    B27:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -1138,10 +1125,10 @@ class SiteEnvironmentViewController
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B18:
+    B27:
         CP.LogUtility.LogError(/* … */);
 
     B19:
@@ -1235,7 +1222,7 @@ class SiteEnvironmentViewController
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B26;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B24;
+        if (w9 == 0) goto B29;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B25;
 
@@ -1243,7 +1230,7 @@ class SiteEnvironmentViewController
         if (x0 == 0) goto B26;
         TailCall(UnityEngine.Playables.PlayableDirector.set_playableAsset);
 
-    B24:
+    B29:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B22;
@@ -1534,14 +1521,14 @@ class SiteEnvironmentViewController
         if (x21 == 0) goto B32;
         UnityEngine.Camera.WorldToScreenPoint(/* … */);
         if (x8 == 0) goto B32;
-        if (w8 == 0) goto B27;
-        if (w8 == 0) goto B28;
+        if (w8 == 0) goto B35;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
 
     B22:
-        if (w8 == 0) goto B29;
+        if (w8 == 0) goto B36;
 
-    B23:
-        if (w8 == 0) goto B30;
+    B34:
+        if ((w8 & (1UL << 0)) == 0) goto B30;
 
     B24:
         if (w8 == 0) goto B31;
@@ -1551,17 +1538,17 @@ class SiteEnvironmentViewController
     B26:
         return;
 
-    B27:
+    B35:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
 
     B28:
         UnresolvedCall();
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B34;
 
-    B29:
+    B36:
         UnresolvedCall();
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
 
     B30:
         UnresolvedCall();

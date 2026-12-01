@@ -46,14 +46,14 @@ class LobbyController
         if (x0 == 0) goto B16;
         ScreenManager.ExistsDialog(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B15;
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B13:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B16;
+        if (x21 == 0) goto B16;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
 
     B15:
@@ -100,7 +100,7 @@ class LobbyController
 
     private void GoToLive()
     {
-        // Generated implementations: 1, 64 bytes total.
+        // Generated implementations: 1, 68 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -132,24 +132,24 @@ class LobbyController
 
     private void OnGotoLiveFinished(bool isSuccess)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
-        if (w20 == 0) goto B10;
+    B14:
+        if (w19 == 0) goto B10;
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         if (x0 == 0) goto B11;
         VirtualLiveBootData.SetUpColorfulPassItemMaster(/* … */);
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B9:
+    B18:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -169,7 +169,7 @@ class LobbyController
 
     public override UniTask StartLobby()
     {
-        // Async MoveNext: 1876 bytes, 116 blocks, 48 conditional branches.
+        // Async MoveNext: 1840 bytes, 113 blocks, 45 conditional branches.
         // Async call: Sekai.ScreenManager.FadeIn x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.SuperVirtualLive.LobbyController.CreateUIScreen x1
@@ -181,11 +181,11 @@ class LobbyController
         // Async call: Sekai.SuperVirtualLive.MatchingController.get_Exsits x1
         // Async call: Sekai.TutorialUtility.ShowTutorialSlideByType x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1888 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1852 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

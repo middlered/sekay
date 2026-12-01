@@ -75,10 +75,10 @@ class ScreenLayerCheerfulLiveCellPhone
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.CollaborationModeToggle.Dispose);
 
-    B3:
+    B6:
         UnresolvedCall();
     }
 
@@ -210,10 +210,10 @@ class ScreenLayerCheerfulLiveCellPhone
 
     public void SwitchCollaborationToggleContent(bool isTouchable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CollaborationModeToggle.SwitchIsTouchable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -256,73 +256,73 @@ class ScreenLayerCheerfulLiveCellPhone
 
     public void UpdatePlayerTeamLoadingProgress(int index, int progress)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CheerfulLoadingContent.UpdateProgress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UpdateRivalTeamLoadingProgress(int index, int progress)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CheerfulLoadingContent.UpdateProgress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnChangeVocalButton(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickCancel(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickDifficulty(Action<MusicDifficulty> value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickRank(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickReady(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickSetting(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

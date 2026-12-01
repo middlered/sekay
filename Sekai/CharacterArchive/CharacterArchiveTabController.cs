@@ -152,18 +152,18 @@ class CharacterArchiveTabController
         if (ArmCondition.LT) goto B22;
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B19:
+    B25:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B23;
+        if (x25 == 0) goto B23;
         CharacterArchive.CharacterArchiveTab.Setup(/* … */);
         if (x0 == 0) goto B23;
         UnresolvedCall();
-        // cmp x9, x8
+        // cmp x23, x8
         if (ArmCondition.LT) goto B17;
 
     B22:
@@ -195,15 +195,15 @@ class CharacterArchiveTabController
         if (x0 == 0) goto B25;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
-    B4:
+    B34:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -213,33 +213,23 @@ class CharacterArchiveTabController
         UnresolvedCall();
         UnresolvedCall();
         if (x21 == 0) goto B24;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B13:
-        if (w19 == 0) goto B18;
-        if (w8 != 0) goto B16;
+    B38:
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B16:
-        if (x21 != 0) goto B21;
-        goto B24;
-
-    B18:
-        if (w8 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
+    B39:
         if (x21 == 0) goto B24;
-
-    B21:
+        // cmp w19, #0
         CallIndirect(x9);
-        goto B4;
+        goto B34;
 
-    B22:
+    B41:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B23:
+    B42:
         return;
 
     B24:
@@ -247,20 +237,20 @@ class CharacterArchiveTabController
 
     B25:
         UnresolvedCall();
-        goto B28;
-        goto B28;
-        goto B28;
+        goto B43;
+        goto B43;
+        goto B43;
 
-    B28:
+    B43:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B23;
+        if (x19 == 0) goto B42;
         UnresolvedCall();
 
-    B31:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -281,12 +271,12 @@ class CharacterArchiveTabController
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -317,21 +307,21 @@ class CharacterArchiveTabController
 
     B18:
         UnresolvedCall();
-        goto B22;
-        goto B22;
-        goto B22;
-        goto B22;
+        goto B27;
+        goto B27;
+        goto B27;
+        goto B27;
 
-    B22:
+    B27:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B25;
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B25:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

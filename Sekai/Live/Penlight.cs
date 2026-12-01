@@ -18,12 +18,6 @@ class Penlight
         if (ArmCondition.EQ) goto B10;
         // cmp w8, #3
         if (ArmCondition.HI) goto B10;
-        TailJumpIndirect(x10);
-        goto B9;
-        goto B9;
-        goto B9;
-
-    B9:
         Live.Penlight.SetMotion(/* … */);
 
     B10:

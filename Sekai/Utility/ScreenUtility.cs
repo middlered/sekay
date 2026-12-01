@@ -5,7 +5,7 @@ class ScreenUtility
 {
     public static void ToAnotherVocalShop()
     {
-        // Generated implementations: 2, 292 bytes total.
+        // Generated implementations: 2, 288 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -55,46 +55,46 @@ class ScreenUtility
         if (x0 == 0) goto B32;
         MasterDataManager.GetMasterShopMap(/* … */);
         if (x0 == 0) goto B9;
-        if (w8 == 0) goto B16;
-        if (x21 != 0) goto B20;
-        goto B17;
+        if (w9 == 0) goto B35;
+        if (x1 != 0) goto B39;
+        goto B36;
 
-    B16:
+    B35:
         UnresolvedCall();
-        if (x21 != 0) goto B20;
+        if (x1 != 0) goto B39;
 
-    B17:
-        if (w9 != 0) goto B19;
+    B36:
+        if (w10 != 0) goto B38;
         UnresolvedCall();
 
-    B19:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B20:
+    B39:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B23;
-        if (x21 != 0) goto B27;
-        goto B24;
+        if (w9 == 0) goto B41;
+        if (x1 != 0) goto B45;
+        goto B42;
 
-    B23:
+    B41:
         UnresolvedCall();
-        if (x21 != 0) goto B27;
+        if (x1 != 0) goto B45;
 
-    B24:
-        if (w9 != 0) goto B26;
+    B42:
+        if (w10 != 0) goto B44;
         UnresolvedCall();
 
-    B26:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B27:
+    B45:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B9;
-        if (w8 != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
     B30:
@@ -108,7 +108,7 @@ class ScreenUtility
 
     public static void ToCostumeShop()
     {
-        // Generated implementations: 2, 292 bytes total.
+        // Generated implementations: 2, 288 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -129,24 +129,24 @@ class ScreenUtility
         if (x0 == 0) goto B36;
         MasterDataManager.GetMasterShopMap(/* … */);
         if (x0 == 0) goto B25;
-        if (w8 == 0) goto B7;
-        if (x20 != 0) goto B11;
-        goto B8;
+        if (w9 == 0) goto B39;
+        if (x19 != 0) goto B43;
+        goto B40;
 
-    B7:
+    B39:
         UnresolvedCall();
-        if (x20 != 0) goto B11;
+        if (x19 != 0) goto B43;
 
-    B8:
-        if (w9 != 0) goto B10;
+    B40:
+        if (w10 != 0) goto B42;
         UnresolvedCall();
 
-    B10:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B43:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B14;
         if (x20 != 0) goto B18;
@@ -219,7 +219,7 @@ class ScreenUtility
 
     public static void ToMusicShop()
     {
-        // Generated implementations: 2, 292 bytes total.
+        // Generated implementations: 2, 288 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -269,46 +269,46 @@ class ScreenUtility
         if (x0 == 0) goto B32;
         MasterDataManager.GetMasterShopMap(/* … */);
         if (x0 == 0) goto B9;
-        if (w8 == 0) goto B16;
-        if (x21 != 0) goto B20;
-        goto B17;
+        if (w9 == 0) goto B35;
+        if (x1 != 0) goto B39;
+        goto B36;
 
-    B16:
+    B35:
         UnresolvedCall();
-        if (x21 != 0) goto B20;
+        if (x1 != 0) goto B39;
 
-    B17:
-        if (w9 != 0) goto B19;
+    B36:
+        if (w10 != 0) goto B38;
         UnresolvedCall();
 
-    B19:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B20:
+    B39:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B23;
-        if (x21 != 0) goto B27;
-        goto B24;
+        if (w9 == 0) goto B41;
+        if (x1 != 0) goto B45;
+        goto B42;
 
-    B23:
+    B41:
         UnresolvedCall();
-        if (x21 != 0) goto B27;
+        if (x1 != 0) goto B45;
 
-    B24:
-        if (w9 != 0) goto B26;
+    B42:
+        if (w10 != 0) goto B44;
         UnresolvedCall();
 
-    B26:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B27:
+    B45:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B9;
-        if (w8 != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
     B30:

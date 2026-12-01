@@ -45,14 +45,15 @@ class MysekaiConvertNormalItemModel
 
     public override void Setup(int convertCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B2:
+    B19:
         Mysekai.MysekaiConvertItemModelBase.GetOnceConvertMinutes(/* … */);
         Mysekai.MysekaiConvertItemModelBase.GetConsumedResourceList(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         // cmp w8, #1
         if (ArmCondition.LT) goto B6;
         _ = Mysekai.MysekaiConvertItemModelBase.EnoughConsumedResources;

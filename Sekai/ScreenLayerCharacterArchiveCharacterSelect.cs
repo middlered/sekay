@@ -35,12 +35,12 @@ class ScreenLayerCharacterArchiveCharacterSelect
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -124,18 +124,18 @@ class ScreenLayerCharacterArchiveCharacterSelect
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
 
-    B2:
+    B13:
         if (x0 != 0) goto B6;
         goto B10;
 
-    B4:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
-    B5:
+    B15:
         UnresolvedCall();
         if (x0 == 0) goto B10;
 

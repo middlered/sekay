@@ -24,24 +24,24 @@ class CharacterArchiveCostumeCell.ViewData
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B46;
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B45:
+        if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 == 0) goto B29;
+        if (x22 == 0) goto B29;
         _ = MasterCostume3DDataModel.Id;
-        if (x22 == 0) goto B30;
+        if (x21 == 0) goto B30;
         UserDataManager.GetCostume3DStatus(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B5;
@@ -52,25 +52,25 @@ class CharacterArchiveCostumeCell.ViewData
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B16:
-        if (w8 == 0) goto B20;
+    B49:
+        if ((w8 & (1UL << 0)) == 0) goto B51;
         _ = MasterCostume3DDataModel.ArchiveDisplayType;
         // cmp w0, #2
-        if (ArmCondition.NE) goto B19;
+        if (ArmCondition.NE) goto B50;
 
     B18:
 
-    B19:
+    B50:
         return Result();
 
-    B20:
+    B51:
         _ = MasterCostume3DDataModel.ArchivePublishedAt;
-        if (w8 == 0) goto B23;
+        if (w9 == 0) goto B53;
         TimeUtility.IsPassedCurrentTime(/* … */);
         if (w0 == 0) goto B25;
         goto B24;
 
-    B23:
+    B53:
         UnresolvedCall();
         TimeUtility.IsPassedCurrentTime(/* … */);
         if (w0 == 0) goto B25;
@@ -83,14 +83,14 @@ class CharacterArchiveCostumeCell.ViewData
     B25:
         _ = MasterCostume3DDataModel.ArchiveDisplayType;
         // cmp w0, #2
-        if (ArmCondition.NE) goto B19;
+        if (ArmCondition.NE) goto B50;
         goto B18;
 
     B27:
         _ = MasterCostume3DDataModel.ArchiveDisplayType;
         // cmp w0, #2
         if (ArmCondition.EQ) goto B18;
-        goto B19;
+        goto B50;
 
     B29:
         UnresolvedCall();
@@ -103,24 +103,24 @@ class CharacterArchiveCostumeCell.ViewData
 
     B32:
         UnresolvedCall();
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
-        goto B39;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
 
-    B39:
+    B54:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B42;
+        if (ArmCondition.NE) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B16;
+        if (x21 == 0) goto B49;
         UnresolvedCall();
 
-    B42:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

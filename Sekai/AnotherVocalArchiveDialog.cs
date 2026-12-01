@@ -27,10 +27,10 @@ class AnotherVocalArchiveDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         SoundManager.PopBGM(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         if (x0 == 0) goto B8;
         TailCall(Sekai.OutGameController.SetupBeatSync);
 
@@ -54,14 +54,14 @@ class AnotherVocalArchiveDialog
 
     private UniTask RefreshLayoutGroup()
     {
-        // Async MoveNext: 1060 bytes, 67 blocks, 30 conditional branches.
+        // Async MoveNext: 1024 bytes, 64 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 2, 1072 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1036 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -96,10 +96,10 @@ class AnotherVocalArchiveDialog
         AnotherVocalArchiveDialog.UpdateItemInfo(/* … */);
         if (x0 == 0) goto B23;
         _ = MasterMusicVocalModel.AssetBundleName;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B7:
+    B26:
         AssetBundleNames.GetMusicShortName(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B23;
@@ -109,17 +109,17 @@ class AnotherVocalArchiveDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B23;
+        if (x24 == 0) goto B23;
         SoundManager.LoadSoundBundleAsync(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
         MasterDataManager.GetMasterMusicAll(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B12:
+    B28:
         MusicUtility.GetJacketVariableResourceInfo(/* … */);
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B30;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B17;
 
@@ -127,7 +127,7 @@ class AnotherVocalArchiveDialog
         if (x21 != 0) goto B19;
         goto B20;
 
-    B16:
+    B30:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B14;
@@ -161,17 +161,17 @@ class AnotherVocalArchiveDialog
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         CallIndirect(x9);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         MusicUtility.GetVocalOrHyphenText(/* … */);
         if (x20 == 0) goto B11;
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B10:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

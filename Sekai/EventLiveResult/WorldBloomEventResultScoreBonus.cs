@@ -10,7 +10,7 @@ class WorldBloomEventResultScoreBonus
 
     private ValueTuple<float, float> GetBonusRates(int gameCharacterId, int eventId, Dictionary<int, float> deckBonusRatesByCardIds, UserDeck deck)
     {
-        // Generated implementations: 3, 272 bytes total.
+        // Generated implementations: 3, 260 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -81,19 +81,23 @@ class WorldBloomEventResultScoreBonus
     B20:
         System.Decimal.op_Explicit(/* … */);
         System.Decimal.op_Addition(/* … */);
-        if (w8 == 0) goto B31;
-        if (w8 == 0) goto B32;
+        if (w8 == 0) goto B43;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
 
-    B22:
-        if (w8 == 0) goto B33;
+    B21:
+        if (w8 == 0) goto B35;
 
-    B23:
+    B39:
         System.Decimal.Truncate(/* … */);
         System.Decimal.op_Explicit(/* … */);
         System.Decimal.op_Explicit(/* … */);
         System.Decimal.op_Addition(/* … */);
-        if (w8 == 0) goto B34;
-        if (w8 == 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+        UnresolvedCall();
+
+    B41:
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
 
     B25:
         System.Decimal.Truncate(/* … */);
@@ -114,25 +118,17 @@ class WorldBloomEventResultScoreBonus
         if (ArmCondition.NE) goto B37;
         return Result();
 
-    B31:
+    B43:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
-
-    B32:
-        UnresolvedCall();
-        if (w8 != 0) goto B23;
-
-    B33:
-        UnresolvedCall();
-        goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
 
     B34:
         UnresolvedCall();
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B39;
 
     B35:
         UnresolvedCall();
-        goto B25;
+        goto B39;
 
     B36:
         UnresolvedCall();
@@ -168,12 +164,12 @@ class WorldBloomEventResultScoreBonus
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -320,12 +316,12 @@ class WorldBloomEventResultScoreBonus
     B20:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -359,22 +355,22 @@ class WorldBloomEventResultScoreBonus
 
     B35:
         UnresolvedCall();
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
 
-    B40:
+    B45:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B31;
         UnresolvedCall();
 
-    B43:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -382,7 +378,7 @@ class WorldBloomEventResultScoreBonus
 
     public void Setup(MasterEvent masterEvent, UserDeck deck, MasterWorldBloom worldBloom)
     {
-        // Generated implementations: 1, 200 bytes total.
+        // Generated implementations: 1, 196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -402,16 +398,16 @@ class WorldBloomEventResultScoreBonus
 
     B2:
         EventLiveResult.WorldBloomEventResultScoreBonus.SetDeckCardMasterList(/* … */);
-        if (x20 == 0) goto B59;
+        if (x20 == 0) goto B64;
         EventLiveResult.WorldBloomEventResultScoreBonus.GetDeckBonusRatesByCardIds(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 == 0) goto B59;
-        if (x0 == 0) goto B59;
+        if (x23 == 0) goto B64;
+        if (x0 == 0) goto B64;
         MasterDataManager.GetMasterCard(/* … */);
-        if (x22 == 0) goto B59;
+        if (x22 == 0) goto B64;
         // cmp w8, #1
         if (ArmCondition.NE) goto B9;
-        if (x0 == 0) goto B59;
+        if (x0 == 0) goto B64;
         goto B10;
 
     B9:
@@ -420,7 +416,7 @@ class WorldBloomEventResultScoreBonus
         EventLiveResult.WorldBloomEventResultScoreBonus.GetBonusRates(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B13;
-        if (x0 == 0) goto B59;
+        if (x0 == 0) goto B64;
         UnityEngine.GameObject.SetActive(/* … */);
 
     B13:
@@ -428,42 +424,42 @@ class WorldBloomEventResultScoreBonus
         if (ArmCondition.NE) goto B17;
         // fcmp s8, #0.0
         if (ArmCondition.NE) goto B17;
-        if (x0 == 0) goto B59;
+        if (x0 == 0) goto B64;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B17:
-        if (x0 == 0) goto B59;
+        if (x0 == 0) goto B64;
         UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 == 0) goto B59;
+        if (x24 == 0) goto B64;
         if (x0 == 0) goto B21;
         UnresolvedCall();
         if (x0 == 0) goto B61;
 
     B21:
-        if (w8 == 0) goto B60;
+        if (w8 == 0) goto B59;
         UnresolvedCall();
-        if (x23 == 0) goto B59;
+        if (x23 == 0) goto B64;
         UI.CustomTextMesh.SetWordingText(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 == 0) goto B59;
+        if (x24 == 0) goto B64;
         if (x0 == 0) goto B26;
         UnresolvedCall();
         if (x0 == 0) goto B61;
 
     B26:
-        if (w8 == 0) goto B60;
+        if (w8 == 0) goto B59;
         UnresolvedCall();
-        if (x23 == 0) goto B59;
+        if (x23 == 0) goto B64;
         UI.CustomTextMesh.SetWordingText(/* … */);
         EventUtility.GetIconTexture(/* … */);
-        if (x23 == 0) goto B59;
+        if (x23 == 0) goto B64;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         EventUtility.GetIconTexture(/* … */);
-        if (x23 == 0) goto B59;
+        if (x23 == 0) goto B64;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (w8 == 0) goto B33;
         if (x22 != 0) goto B37;
@@ -485,53 +481,57 @@ class WorldBloomEventResultScoreBonus
     B37:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B59;
+        if (x8 == 0) goto B64;
         if (x0 == 0) goto B52;
         goto B41;
 
+    B62:
+        CallIndirect(x9);
+
     B40:
-        if (x8 == 0) goto B59;
+        if (x8 == 0) goto B64;
 
     B41:
         // cmp x22, x9
         if (ArmCondition.GE) goto B53;
-        if (x0 == 0) goto B59;
+        if (x0 == 0) goto B64;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B59;
+        if (x0 == 0) goto B64;
         _ = UnityEngine.Transform.parent;
-        if (x0 == 0) goto B59;
+        if (x0 == 0) goto B64;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B59;
+        if (x0 == 0) goto B64;
         // cmp x22, x23
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp x22, x23
         if (ArmCondition.GE) goto B40;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B59;
+        if (x23 == 0) goto B64;
         UserDataManager.GetCard(/* … */);
-        if (x8 == 0) goto B59;
+        if (x8 == 0) goto B64;
         // cmp x22, x9
-        if (ArmCondition.HS) goto B60;
+        if (ArmCondition.HS) goto B59;
         UnresolvedCall();
         CallConstructor<CardThumbnailViewDataBase>(/* … */);
-        if (x24 == 0) goto B59;
-        CallIndirect(x9);
-        goto B40;
+        if (x24 != 0) goto B62;
+
+    B64:
+        UnresolvedCall();
 
     B52:
         // cmp w8, #0
-        if (ArmCondition.GT) goto B59;
+        if (ArmCondition.GT) goto B64;
 
     B53:
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
         if (w0 == 0) goto B56;
-        if (x20 == 0) goto B59;
+        if (x20 == 0) goto B64;
         _ = UnityEngine.RectTransform.anchoredPosition;
         goto B58;
 
     B56:
-        if (x20 == 0) goto B59;
+        if (x20 == 0) goto B64;
         _ = UnityEngine.RectTransform.anchoredPosition;
 
     B58:
@@ -539,9 +539,6 @@ class WorldBloomEventResultScoreBonus
         return;
 
     B59:
-        UnresolvedCall();
-
-    B60:
         UnresolvedCall();
 
     B61:

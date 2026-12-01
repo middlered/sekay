@@ -10,7 +10,7 @@ class ThumbnailTextureFactory
 
     public static IEnumerator GetCacheOrDownloadThumbnailTexture(string cacheDirectoryPath, string imagePath, string accessUrlPrefix, Action<Texture2D> callback)
     {
-        // Generated implementations: 7, 3260 bytes total.
+        // Generated implementations: 7, 3296 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -10,10 +10,10 @@ class AreaGridCreator
 
     public void AttachGridData(AreaGridData gridData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -62,18 +62,18 @@ class AreaGridCreator
         if (x0 == 0) goto B15;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B8:
-        if (x23 == 0) goto B15;
+    B18:
+        if (x0 == 0) goto B15;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B11:
-        if (x23 == 0) goto B15;
+    B21:
+        if (x0 == 0) goto B15;
         UnityEngine.Transform.set_localRotation(/* … */);
         UnityEngine.GameObject.set_layer(/* … */);
         UnityEngine.Object.set_name(/* … */);
@@ -99,7 +99,7 @@ class AreaGridCreator
 
     public void Create(AreaGridData gridData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -116,7 +116,7 @@ class AreaGridCreator
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B77:
         AreaGridCreator.AttachGridData(/* … */);
         _ = UnityEngine.Component.gameObject;
         UnityEngine.LayerMask.NameToLayer(/* … */);
@@ -179,25 +179,25 @@ class AreaGridCreator
         System.String.Concat(/* … */);
         UnityEngine.Object.set_name(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
 
-    B25:
-        if (x21 == 0) goto B75;
+    B81:
+        if (x0 == 0) goto B75;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B84;
         UnresolvedCall();
 
-    B28:
-        if (x21 == 0) goto B75;
+    B84:
+        if (x0 == 0) goto B75;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B87;
         UnresolvedCall();
 
-    B31:
-        if (x21 == 0) goto B75;
+    B87:
+        if (x0 == 0) goto B75;
         UnityEngine.Transform.set_localRotation(/* … */);
         UnityEngine.GameObject.set_layer(/* … */);
         _ = UnityEngine.GameObject.transform;
@@ -230,30 +230,30 @@ class AreaGridCreator
         if (x23 == 0) goto B75;
         UnityEngine.Transform.set_parent(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B91;
         UnresolvedCall();
 
-    B45:
-        if (x23 == 0) goto B75;
+    B91:
+        if (x0 == 0) goto B75;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B48;
+        if ((w8 & (1UL << 0)) != 0) goto B94;
         UnresolvedCall();
 
-    B48:
-        if (x23 == 0) goto B75;
+    B94:
+        if (x0 == 0) goto B75;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B51;
+        if ((w8 & (1UL << 0)) != 0) goto B97;
         UnresolvedCall();
 
-    B51:
-        if (x23 == 0) goto B75;
+    B97:
+        if (x0 == 0) goto B75;
         UnityEngine.Transform.set_localRotation(/* … */);
         UnityEngine.GameObject.set_layer(/* … */);
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B75;
-        if (x26 == 0) goto B75;
+        if (x25 == 0) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
@@ -273,15 +273,15 @@ class AreaGridCreator
     B58:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         // cmn w8, #4
-        if (ArmCondition.LO) goto B63;
+        if (ArmCondition.LO) goto B103;
         // cmp w8, #9
-        if (ArmCondition.LT) goto B63;
+        if (ArmCondition.LT) goto B103;
         // cmp w8, w9
-        if (ArmCondition.GE) goto B63;
-        if (x23 != 0) goto B64;
-        goto B75;
+        if (ArmCondition.GE) goto B103;
+        if (x23 == 0) goto B75;
+        goto B64;
 
-    B63:
+    B103:
         if (x23 == 0) goto B75;
 
     B64:
@@ -297,7 +297,8 @@ class AreaGridCreator
         if (x8 == 0) goto B75;
         if (x0 == 0) goto B75;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 == 0) goto B35;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B35;
         AreaGridCreator.AttachTextInfo(/* … */);
         goto B35;
 
@@ -365,25 +366,25 @@ class AreaGridCreator
         System.String.Concat(/* … */);
         UnityEngine.Object.set_name(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B10:
-        if (x19 == 0) goto B48;
+    B52:
+        if (x0 == 0) goto B48;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
 
-    B13:
-        if (x19 == 0) goto B48;
+    B55:
+        if (x0 == 0) goto B48;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
 
-    B16:
-        if (x19 == 0) goto B48;
+    B58:
+        if (x0 == 0) goto B48;
         UnityEngine.Transform.set_localRotation(/* … */);
         UnityEngine.GameObject.set_layer(/* … */);
         _ = UnityEngine.GameObject.transform;
@@ -393,8 +394,8 @@ class AreaGridCreator
         if (ArmCondition.LT) goto B5;
         goto B21;
 
-    B20:
-        // cmp x23, x28
+    B60:
+        // cmp x8, x28
         if (ArmCondition.EQ) goto B5;
 
     B21:
@@ -406,25 +407,25 @@ class AreaGridCreator
         if (x21 == 0) goto B48;
         UnityEngine.Transform.set_parent(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
 
-    B25:
-        if (x21 == 0) goto B48;
+    B62:
+        if (x0 == 0) goto B48;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
 
-    B28:
-        if (x21 == 0) goto B48;
+    B65:
+        if (x0 == 0) goto B48;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
 
-    B31:
-        if (x21 == 0) goto B48;
+    B68:
+        if (x0 == 0) goto B48;
         UnityEngine.Transform.set_localRotation(/* … */);
         UnityEngine.GameObject.set_layer(/* … */);
         UnityEngine.GameObject.AddComponent<object>(/* … */);
@@ -448,16 +449,16 @@ class AreaGridCreator
     B37:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         // cmn w8, #4
-        if (ArmCondition.LO) goto B42;
+        if (ArmCondition.LO) goto B73;
         // cmp w8, #9
-        if (ArmCondition.LT) goto B42;
+        if (ArmCondition.LT) goto B73;
         // cmp w8, w9
-        if (ArmCondition.GE) goto B42;
-        if (x26 != 0) goto B43;
-        goto B48;
+        if (ArmCondition.GE) goto B73;
+        if (x25 == 0) goto B48;
+        goto B43;
 
-    B42:
-        if (x26 == 0) goto B48;
+    B73:
+        if (x25 == 0) goto B48;
 
     B43:
         AreaSpriteRenderer.set_BaseColor(/* … */);
@@ -466,9 +467,10 @@ class AreaGridCreator
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B48;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B60;
         AreaGridCreator.AttachTextInfo(/* … */);
-        goto B20;
+        goto B60;
 
     B46:
         return;
@@ -488,10 +490,10 @@ class AreaGridCreator
 
     public void Delete()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
+    B15:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;
         _ = UnityEngine.GameObject.transform;
@@ -501,7 +503,7 @@ class AreaGridCreator
         if (ArmCondition.LT) goto B11;
         goto B7;
 
-    B6:
+    B16:
         UnityEngine.Object.DestroyImmediate(/* … */);
         if (ArmCondition.EQ) goto B11;
 
@@ -511,9 +513,9 @@ class AreaGridCreator
         UnityEngine.Transform.GetChild(/* … */);
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
-        goto B6;
+        goto B16;
 
     B11:
         return;
@@ -531,16 +533,16 @@ class AreaGridCreator
         if (x19 == 0) goto B11;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         // cmn w8, #4
-        if (ArmCondition.LO) goto B8;
+        if (ArmCondition.LO) goto B13;
         // cmp w8, #9
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B13;
         // cmp w8, w9
-        if (ArmCondition.GE) goto B8;
-        if (x20 == 0) goto B11;
+        if (ArmCondition.GE) goto B13;
+        if (x21 == 0) goto B11;
         goto B10;
 
-    B8:
-        if (x20 == 0) goto B11;
+    B13:
+        if (x21 == 0) goto B11;
 
     B10:
         AreaSpriteRenderer.set_BaseColor(/* … */);

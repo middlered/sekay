@@ -10,7 +10,8 @@ class LiveNoteSettingDialog
 
     private void LateUpdate()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.LiveNoteSettingDialog.UpdateNote);
 
     B2:
@@ -19,11 +20,12 @@ class LiveNoteSettingDialog
 
     protected void LiveStart(string soundAssetName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
         SoundManager.PlayIngameBGM(/* … */);
@@ -43,26 +45,26 @@ class LiveNoteSettingDialog
         if ((w8 & (1UL << 0)) == 0) goto B3;
         if (w20 != 0) goto B4;
 
-    B2:
+    B10:
         return;
 
     B3:
         UnresolvedCall();
-        if (w20 == 0) goto B2;
+        if (w20 == 0) goto B10;
 
     B4:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B8:
+    B12:
         UnresolvedCall();
         return;
     }
@@ -117,13 +119,14 @@ class LiveNoteSettingDialog
 
     private void OnDisable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         SoundManager.StopBGM(/* … */);
@@ -177,10 +180,10 @@ class LiveNoteSettingDialog
 
     B2:
         DialogBase.OnFinishOpenAnimation(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -302,10 +305,10 @@ class LiveNoteSettingDialog
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Generated implementations: 3, 1896 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

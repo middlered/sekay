@@ -114,7 +114,7 @@ class SubscribeSSEReceiver
 
     private UniTask BeginWebRequestAsync()
     {
-        // Async MoveNext: 1592 bytes, 93 blocks, 37 conditional branches.
+        // Async MoveNext: 1552 bytes, 90 blocks, 34 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToMainThread x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -122,11 +122,11 @@ class SubscribeSSEReceiver
         // Async call: Sekai.Streaming.SubscribeSSEConnection.EndConnect x1
         // Async call: Sekai.Streaming.SubscribeSSEReceiver.GetTargetAddress x1
         // Async call: Sekai.Streaming.SubscribeSSEReceiver.set_ReconnectFlag x1
-        // Generated implementations: 2, 1604 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1564 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -196,24 +196,18 @@ class SubscribeSSEReceiver
     B13:
         _ = Streaming.SubscribeSSEReceiver.ReconnectFlag;
         if ((w0 & (1UL << 0)) != 0) goto B21;
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B16:
+    B22:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
-        if (w8 == 0) goto B19;
-        TimeUtil.TicksToSec(/* … */);
-        // fcmp s0, s1
-        if (ArmCondition.LT) goto B12;
-        goto B20;
-
-    B19:
+        if (w8 != 0) goto B17;
         UnresolvedCall();
+
+    B17:
         TimeUtil.TicksToSec(/* … */);
         // fcmp s0, s1
         if (ArmCondition.LT) goto B12;
-
-    B20:
         Streaming.SubscribeSSEReceiver.set_ReconnectFlag(/* … */);
 
     B21:
@@ -273,10 +267,10 @@ class SubscribeSSEReceiver
         if (ArmCondition.LT) goto B11;
 
     B13:
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B15:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -290,42 +284,46 @@ class SubscribeSSEReceiver
 
     private string GetTargetAddress()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
+        if ((w0 & (1UL << 0)) == 0) goto B3;
+
+    B21:
+        return Result();
+
+    B3:
         if (x0 == 0) goto B19;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         if (w0 == 0) goto B11;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B17;
+        if (ArmCondition.LT) goto B18;
 
     B7:
         if (x0 == 0) goto B19;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         // cmp w21, w8
         if (ArmCondition.LT) goto B7;
-        goto B17;
+        goto B18;
 
     B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B13:
-        if (w8 == 0) goto B18;
+    B24:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         TailCall(System.String.Concat);
 
     B15:
         // cmn w20, #1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B18;
         Streaming.SubscribeSSEReceiver.GetTargetAddress(/* … */);
-        goto B18;
-
-    B17:
+        return Result();
 
     B18:
         return Result();
@@ -336,32 +334,39 @@ class SubscribeSSEReceiver
 
     private string GetTargetAddress(int subKeyIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         System.String.Format(/* … */);
         System.String.Concat(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B11;
+
+    B9:
+        return Result();
+
+    B10:
         UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
 
-    B4:
-        if (w8 == 0) goto B6;
+    B11:
         System.String.Concat(/* … */);
-
-    B6:
         return Result();
     }
 
     private string GetTargetAddress(string address)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B5:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         TailCall(System.String.Concat);
 
     B4:
@@ -383,15 +388,14 @@ class SubscribeSSEReceiver
 
     public void OnChangedApplicationPause(bool pause)
     {
-        // cmp w8, #0
-        // cmp w8, w1
-        // ccmp w9, #0, #4, ne
-        if (ArmCondition.EQ) goto B3;
-        if (x0 == 0) goto B3;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        if (x8 == 0) goto B8;
         Streaming.SubscribeSSEConnection.EndConnect(/* … */);
         TailCall(Unresolved);
 
-    B3:
+    B8:
         return;
     }
 
@@ -409,10 +413,10 @@ class SubscribeSSEReceiver
     {
         // cmp x8, x1
         // ccmp x8, #0, #4, eq
-        if (ArmCondition.NE) goto B2;
+        if (ArmCondition.NE) goto B5;
         return;
 
-    B2:
+    B5:
         Streaming.SubscribeSSEConnection.EndConnect(/* … */);
         TailCall(Unresolved);
     }
@@ -454,13 +458,14 @@ class SubscribeSSEReceiver
 
     public void SetAddress(string address)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B11;
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         if (x8 == 0) goto B12;
         if ((w8 & (1UL << 0)) == 0) goto B13;
 
@@ -478,7 +483,7 @@ class SubscribeSSEReceiver
     B10:
         TailCall(CP.LogUtility.LogError);
 
-    B11:
+    B18:
         TailCall(Unresolved);
 
     B12:
@@ -510,13 +515,13 @@ class SubscribeSSEReceiver
 
     public bool SetupReceiver(ISubscribeAccepter accepter)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -546,7 +551,7 @@ class SubscribeSSEReceiver
     B13:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B18;
-        goto B19;
+        goto B32;
 
     B15:
         UnresolvedCall();
@@ -561,14 +566,14 @@ class SubscribeSSEReceiver
     B17:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B19;
+        if (w0 != 0) goto B32;
 
     B18:
         System.String.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B22;
 
-    B19:
-        if (w8 != 0) goto B21;
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         Streaming.SubscribeSSEReceiver.set_ReconnectFlag(/* … */);
 
     B21:
@@ -596,13 +601,13 @@ class SubscribeSSEReceiver
 
     private void StartReceive()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        if (x8 == 0) goto B3;
 
     B1:
         return;
 
-    B2:
-        if (x8 != 0) goto B1;
+    B3:
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -617,10 +622,10 @@ class SubscribeSSEReceiver
         if (ArmCondition.LT) goto B7;
 
     B9:
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -644,37 +649,34 @@ class SubscribeSSEReceiver
 
     private void TryReconnect()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
-        if (w8 != 0) goto B3;
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (x0 == 0) goto B15;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B19;
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsValue(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B11:
+    B18:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B3:
         return;
 
-    B12:
-        if (w8 != 0) goto B14;
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         Streaming.SubscribeSSEReceiver.set_ReconnectFlag(/* … */);
 
     B14:
@@ -686,8 +688,8 @@ class SubscribeSSEReceiver
 
     private void Update()
     {
-        if (w8 != 0) goto B2;
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
 
     B2:
         return;
@@ -749,8 +751,8 @@ class SubscribeSSEReceiver
     private bool get_ReconnectFlag()
     {
         System.Threading.Monitor.Enter(/* … */);
-        // cmp w8, #0
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
 
     B1:
         System.Threading.Monitor.Exit(/* … */);
@@ -765,7 +767,8 @@ class SubscribeSSEReceiver
         if (ArmCondition.NE) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B1;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B1;
         goto B2;
 
     B8:
@@ -791,9 +794,8 @@ class SubscribeSSEReceiver
 
     private void set_Aborted(bool value)
     {
-        // cmp w8, #0
-        // ccmp w1, #0, #4, eq
-        if (ArmCondition.EQ) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if (w19 == 0) goto B2;
         Streaming.SubscribeSSEReceiver.set_ReconnectFlag(/* … */);
 
     B2:
@@ -823,20 +825,23 @@ class SubscribeSSEReceiver
     private void set_NetworkConnectionFlag(bool value)
     {
         // cmp w8, w1
-        if (ArmCondition.EQ) goto B4;
-        if ((w19 & (1UL << 0)) != 0) goto B4;
-        if (x0 == 0) goto B4;
+        if (ArmCondition.EQ) goto B10;
+        if ((w1 & (1UL << 0)) != 0) goto B10;
+        if (x8 == 0) goto B9;
         Streaming.SubscribeSSEConnection.EndConnect(/* … */);
         UnresolvedCall();
 
-    B4:
+    B9:
+
+    B10:
         return;
     }
 
     private void set_ReconnectFlag(bool value)
     {
         System.Threading.Monitor.Enter(/* … */);
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
 
     B1:
         System.Threading.Monitor.Exit(/* … */);
@@ -851,7 +856,8 @@ class SubscribeSSEReceiver
         if (ArmCondition.NE) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B1;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B1;
         goto B2;
 
     B8:

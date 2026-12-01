@@ -39,7 +39,7 @@ class GetCostumeListDialog
 
     public void Setup(Dictionary<int, UserResource[]> rankRewardTable)
     {
-        // Generated implementations: 2, 612 bytes total.
+        // Generated implementations: 2, 600 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 

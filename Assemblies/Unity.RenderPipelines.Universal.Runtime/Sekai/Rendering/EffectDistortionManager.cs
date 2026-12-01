@@ -10,11 +10,11 @@ class EffectDistortionManager
 
     public static void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        if (x9 == 0) goto B4;
+    B5:
+        if (x8 == 0) goto B4;
         TailCall(Unresolved);
 
     B4:
@@ -29,7 +29,7 @@ class EffectDistortionManager
     public static EffectDistortionManager get_Instance()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B5;
 
     B2:
         return Result();
@@ -38,7 +38,7 @@ class EffectDistortionManager
         UnresolvedCall();
         if (x8 != 0) goto B2;
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();

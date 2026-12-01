@@ -29,12 +29,12 @@ class AreaShopDetailDialog
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -92,7 +92,7 @@ class AreaShopDetailDialog
 
     private void LoadItems()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B121;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -111,7 +111,7 @@ class AreaShopDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B121:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -119,20 +119,20 @@ class AreaShopDetailDialog
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B67;
         if (x8 == 0) goto B68;
-        if (x23 == 0) goto B69;
+        if (x22 == 0) goto B69;
         // cmp w8, #1
-        if (x21 == 0) goto B14;
+        if (x20 == 0) goto B14;
         if (ArmCondition.LT) goto B44;
-        goto B10;
+        goto B125;
 
     B8:
 
     B9:
         // cmp w24, w8
-        if (ArmCondition.GE) goto B21;
+        if (ArmCondition.GE) goto B129;
 
-    B10:
-        if (x27 == 0) goto B59;
+    B125:
+        if (x26 == 0) goto B59;
         if (x0 == 0) goto B60;
         _ = UserResource.ResourceType;
         if (w0 == 0) goto B8;
@@ -142,41 +142,41 @@ class AreaShopDetailDialog
     B14:
         if (ArmCondition.LT) goto B66;
 
-    B16:
-        if (x25 == 0) goto B59;
+    B127:
+        if (x24 == 0) goto B59;
         if (x0 == 0) goto B60;
         _ = UserResource.ResourceType;
         if (w0 != 0) goto B65;
-        // cmp w22, w8
-        if (ArmCondition.LT) goto B16;
+        // cmp w21, w8
+        if (ArmCondition.LT) goto B127;
 
-    B21:
-        if (x21 == 0) goto B66;
+    B129:
+        if (x20 == 0) goto B66;
         if (x0 == 0) goto B45;
 
-    B23:
+    B130:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B70;
+        if (x22 == 0) goto B70;
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        // cmp w25, #1
+        // cmp w24, #1
         if (ArmCondition.LT) goto B33;
 
     B26:
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B63;
         _ = UnityEngine.Component.transform;
         CP.GameObjectUtility.Instantiate(/* … */);
-        if (x0 == 0) goto B63;
+        if (x0 == 0) goto B64;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x24 == 0) goto B61;
+        if (x23 == 0) goto B61;
         UserResourcePriceCell.Setup(/* … */);
-        if (w8 != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
 
     B31:
-        if (x0 == 0) goto B64;
+        if (x0 == 0) goto B62;
         UnresolvedCall();
-        // cmp w25, w23
+        // cmp w24, w22
         if (ArmCondition.NE) goto B26;
 
     B33:
@@ -185,14 +185,14 @@ class AreaShopDetailDialog
         if (x8 == 0) goto B72;
         if (x8 == 0) goto B73;
         PaletteUtility.GetColorCode(/* … */);
-        if (x22 == 0) goto B41;
+        if (x21 == 0) goto B41;
         // cmp w23, w8
-        if (ArmCondition.GE) goto B39;
+        if (ArmCondition.GE) goto B136;
         PaletteUtility.GetColorCode(/* … */);
 
-    B39:
+    B136:
         System.Int32.ToString(/* … */);
-        if (x21 == 0) goto B75;
+        if (x22 == 0) goto B75;
         CallIndirect(x9);
         goto B56;
 
@@ -202,11 +202,11 @@ class AreaShopDetailDialog
         goto B48;
 
     B44:
-        if (x0 != 0) goto B23;
+        if (x0 != 0) goto B130;
 
     B45:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B46:
         UnresolvedCall();
@@ -243,115 +243,115 @@ class AreaShopDetailDialog
 
     B59:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B60:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B61:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B62:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B63:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B64:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B65:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B66:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B67:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B68:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B69:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B70:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B71:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B72:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B73:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B74:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B75:
         UnresolvedCall();
-        goto B119;
+        goto B140;
 
     B76:
         UnresolvedCall();
-        goto B119;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
+        goto B140;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
 
-    B113:
+    B137:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B120;
+        if (ArmCondition.NE) goto B139;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -365,14 +365,15 @@ class AreaShopDetailDialog
         CP.LogUtility.LogException(/* … */);
         goto B58;
 
+    B139:
+        UnresolvedCall();
+
     B118:
         UnresolvedCall();
         UnresolvedCall();
 
-    B119:
+    B140:
         UnresolvedCall();
-
-    B120:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -430,7 +431,7 @@ class AreaShopDetailDialog
         CallConstructor<PostUserShopAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
-        goto B8;
+        goto B12;
 
     B7:
         UnresolvedCall();
@@ -438,9 +439,9 @@ class AreaShopDetailDialog
         _ = APIExecutor.Instance;
         UnresolvedCall();
 
-    B8:
+    B12:
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B11;
+        if (x22 == 0) goto B11;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B10:
@@ -498,15 +499,15 @@ class AreaShopDetailDialog
 
     private void OnFinishedPutUserShopAPI(APICore<UserShopRequest, UserShopResponse> apiCore)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B8;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         TailCall(Sekai.Common2ButtonDialog.OnClickOK);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

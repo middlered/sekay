@@ -7,16 +7,16 @@ class MovieSettings
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
         CallConstructor<System.Object>(/* … */);
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B15;
 
-    B2:
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B7;
-
-    B3:
+    B12:
         // cmp w8, #1
+        if (ArmCondition.EQ) goto B4;
+
+    B13:
+        // cmp w8, #2
         if (ArmCondition.NE) goto B8;
-        goto B9;
+        goto B17;
 
     B5:
         UnresolvedCall();
@@ -24,23 +24,22 @@ class MovieSettings
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B12;
 
-    B6:
+    B15:
         UnresolvedCall();
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
 
-    B7:
-        UnresolvedCall();
-        goto B10;
+    B4:
+        goto B16;
 
     B8:
 
-    B9:
-        UnresolvedCall();
+    B16:
 
-    B10:
+    B17:
+        UnresolvedCall();
         _ = UnityEngine.Screen.width;
         _ = UnityEngine.Screen.height;
         return Result();

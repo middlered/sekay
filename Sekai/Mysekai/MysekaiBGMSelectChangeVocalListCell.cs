@@ -5,10 +5,10 @@ class MysekaiBGMSelectChangeVocalListCell
 {
     public MysekaiBGMSelectChangeVocalListCell()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(FancyScrollView.FancyScrollRectCell<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -90,7 +90,7 @@ class MysekaiBGMSelectChangeVocalListCell
 
     public override void UpdateContent(MysekaiBGMSelectChangeVocalListCellData cellData)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -106,12 +106,12 @@ class MysekaiBGMSelectChangeVocalListCell
         if (x0 == 0) goto B16;
         UI.CustomTextMesh.SetText(/* … */);
         Mysekai.MysekaiBGMSelectChangeVocalListCell.SetVocalText(/* … */);
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B16;
         UnityEngine.GameObject.SetActive(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        if (x0 != 0) goto B15;
-        goto B16;
+        goto B20;
 
     B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -130,9 +130,9 @@ class MysekaiBGMSelectChangeVocalListCell
         if (x0 == 0) goto B16;
         UnityEngine.GameObject.SetActive(/* … */);
         Extensions.ButtonExtensions.RemoveAllListeners(/* … */);
-        if (x0 == 0) goto B16;
 
-    B15:
+    B20:
+        if (x0 == 0) goto B16;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B16:

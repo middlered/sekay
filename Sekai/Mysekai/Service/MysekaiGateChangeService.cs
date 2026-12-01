@@ -10,7 +10,7 @@ class MysekaiGateChangeService
 
     public UniTask<ValueTuple<bool, UserMysekaiGateCharacterVisitResponse>> ExecuteAsync(MysekaiGateModel mysekaiGateModel, CancellationToken ct)
     {
-        // Async MoveNext: 2064 bytes, 99 blocks, 35 conditional branches.
+        // Async MoveNext: 1992 bytes, 96 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
@@ -24,17 +24,17 @@ class MysekaiGateChangeService
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 2380 bytes total.
+        // Generated implementations: 4, 2304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

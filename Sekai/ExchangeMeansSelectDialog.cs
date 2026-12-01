@@ -101,7 +101,7 @@ class ExchangeMeansSelectDialog
     public void Setup(IExchangeMeansSelectDialogViewData viewData, int selectedIndex, Action<int> onDecideMeans)
     {
         // Generated implementations: 1, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -109,10 +109,10 @@ class ExchangeMeansSelectDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B49:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B47;
+        if (x22 == 0) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -120,7 +120,7 @@ class ExchangeMeansSelectDialog
         UI.CustomIndexToggleGroup.set_SelectedIndex(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B47;
+        if (x21 == 0) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -131,39 +131,40 @@ class ExchangeMeansSelectDialog
         ExchangeMeansSelectDialog.CreateTargetResourceThumbnail(/* … */);
         if (x0 == 0) goto B47;
         UIPartsThumbnail.Stretch(/* … */);
-        if (x21 == 0) goto B47;
-        if (x9 == 0) goto B12;
+        if (x20 == 0) goto B47;
+        if (x9 == 0) goto B53;
 
     B10:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B54;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B53:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x22 != 0) goto B15;
+        if (x21 != 0) goto B15;
         goto B47;
 
-    B14:
+    B54:
         CallIndirect(x8);
-        if (x22 == 0) goto B47;
+        if (x21 == 0) goto B47;
 
     B15:
         CallIndirect(x9);
         if (x8 == 0) goto B47;
-        goto B38;
+        goto B57;
 
-    B17:
-        UIPartsShopExchangeConfirmCell.SetIconAtlasLoader(/* … */);
+    B55:
+        UIPartsShopExchangeConfirmCell.SetIconLoader(/* … */);
 
-    B18:
+    B56:
         UIPartsShopExchangeConfirmCell.Show(/* … */);
-        if (x8 != 0) goto B38;
-        goto B47;
+        if (x8 == 0) goto B47;
 
-    B20:
-        if (x22 == 0) goto B47;
+    B57:
+        // cmp x23, x9
+        if (ArmCondition.GE) goto B46;
+        if (x21 == 0) goto B47;
         if (x9 == 0) goto B25;
 
     B23:
@@ -174,17 +175,17 @@ class ExchangeMeansSelectDialog
     B25:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B28;
+        if (x0 != 0) goto B59;
         goto B47;
 
     B27:
         CallIndirect(x8);
         if (x0 == 0) goto B47;
 
-    B28:
-        // cmp x24, x8
-        if (ArmCondition.GE) goto B36;
-        if (x22 == 0) goto B47;
+    B59:
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B61;
+        if (x21 == 0) goto B47;
         if (x9 == 0) goto B34;
 
     B32:
@@ -195,32 +196,29 @@ class ExchangeMeansSelectDialog
     B34:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B41;
+        if (x0 != 0) goto B63;
         goto B47;
 
-    B36:
-        if (x21 == 0) goto B47;
+    B61:
+        if (x20 == 0) goto B47;
         UIPartsShopExchangeConfirmCell.Hide(/* … */);
-        if (x8 == 0) goto B47;
-
-    B38:
-        // cmp x24, x9
-        if (ArmCondition.LT) goto B20;
-        goto B46;
+        if (x8 != 0) goto B57;
+        goto B47;
 
     B40:
         CallIndirect(x8);
         if (x0 == 0) goto B47;
 
-    B41:
-        // cmp x24, x8
+    B63:
+        // cmp x23, x8
         if (ArmCondition.HS) goto B48;
-        if (x22 == 0) goto B47;
         if (x21 == 0) goto B47;
+        if (x20 == 0) goto B47;
         UIPartsShopExchangeConfirmCell.SetUp(/* … */);
-        if (w8 != 0) goto B17;
-        UIPartsShopExchangeConfirmCell.SetIconLoader(/* … */);
-        goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B55;
+        UIPartsShopExchangeConfirmCell.SetIconAtlasLoader(/* … */);
+        goto B56;
 
     B46:
         return;
@@ -237,7 +235,8 @@ class ExchangeMeansSelectDialog
         if (x2 == 0) goto B5;
         if (x1 == 0) goto B5;
         UIPartsShopExchangeConfirmCell.SetUp(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         TailCall(Sekai.UIPartsShopExchangeConfirmCell.SetIconAtlasLoader);
 
     B4:
@@ -307,10 +306,10 @@ class ExchangeMeansSelectDialog
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B26:
+    B38:
         CP.LogUtility.LogError(/* … */);
         return;
 

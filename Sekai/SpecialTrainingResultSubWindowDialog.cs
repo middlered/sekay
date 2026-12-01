@@ -76,15 +76,15 @@ class SpecialTrainingResultSubWindowDialog
 
     public override UniTask ShowAsync()
     {
-        // Async MoveNext: 1616 bytes, 101 blocks, 46 conditional branches.
+        // Async MoveNext: 1536 bytes, 95 blocks, 40 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.SubWindowDialog.ShowAsync x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1628 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1548 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

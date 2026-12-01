@@ -47,12 +47,12 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -114,21 +114,21 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
 
     B40:
         UnresolvedCall();
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
 
-    B46:
+    B53:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B49;
+        if (ArmCondition.NE) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         goto B28;
 
-    B49:
+    B55:
         UnresolvedCall();
         goto B40;
         if (w1 == 0) goto B40;
@@ -196,12 +196,12 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
     B21:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B36;
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B76:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -307,24 +307,24 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
         UnresolvedCall();
 
     B61:
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
 
     B68:
         UnresolvedCall();
 
-    B69:
+    B77:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B72;
+        if (ArmCondition.NE) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         goto B37;
 
-    B72:
+    B79:
         UnresolvedCall();
         goto B68;
         if (w1 == 0) goto B68;
@@ -397,14 +397,14 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B10;
+        if (x22 == 0) goto B10;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B10;
@@ -513,30 +513,62 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
 
     private void OnTabSelectedIndexChanged(int index)
     {
+        // cmp w1, #3
+        if (ArmCondition.GT) goto B33;
+        // cmp w1, #1
+        if (ArmCondition.GT) goto B36;
+        if (w1 == 0) goto B14;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B27;
+        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B28;
+        goto B26;
+
+    B33:
+        // cmp w1, #5
+        if (ArmCondition.GT) goto B38;
+        // cmp w1, #4
+        if (ArmCondition.EQ) goto B17;
+        // cmp w1, #5
+        if (ArmCondition.NE) goto B27;
+        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B28;
+        goto B26;
+
+    B36:
+        // cmp w1, #2
+        if (ArmCondition.EQ) goto B20;
+        // cmp w1, #3
+        if (ArmCondition.NE) goto B27;
+        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B28;
+        goto B26;
+
+    B38:
+        // cmp w1, #6
+        if (ArmCondition.EQ) goto B23;
         // cmp w1, #7
-        if (ArmCondition.HI) goto B27;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B27;
         if (x8 == 0) goto B28;
         if (x8 == 0) goto B28;
         goto B26;
+
+    B14:
         if (x8 == 0) goto B28;
         if (x8 == 0) goto B28;
         goto B26;
+
+    B17:
         if (x8 == 0) goto B28;
         if (x8 == 0) goto B28;
         goto B26;
+
+    B20:
         if (x8 == 0) goto B28;
         if (x8 == 0) goto B28;
         goto B26;
-        if (x8 == 0) goto B28;
-        if (x8 == 0) goto B28;
-        goto B26;
-        if (x8 == 0) goto B28;
-        if (x8 == 0) goto B28;
-        goto B26;
-        if (x8 == 0) goto B28;
-        if (x8 == 0) goto B28;
-        goto B26;
+
+    B23:
         if (x8 == 0) goto B28;
         if (x8 == 0) goto B28;
 
@@ -562,16 +594,16 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
     protected void RefreshViewData(bool keepScroll = true)
     {
         CallIndirect(x9);
-        if ((w20 & (1UL << 0)) == 0) goto B3;
+        if ((w20 & (1UL << 0)) == 0) goto B12;
         if (x0 == 0) goto B10;
         UI.ListView.GetContentPosition(/* … */);
         goto B6;
 
-    B3:
-        if (w8 != 0) goto B5;
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B5:
+    B13:
 
     B6:
         if (x8 == 0) goto B10;
@@ -586,11 +618,11 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
 
     private void SaveReadHistory()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>.UpdateReadHistory(/* … */);
         TailCall(Sekai.ReadHistoryData.SaveToStorage);
 
-    B2:
+    B5:
         return;
     }
 
@@ -747,12 +779,12 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B54:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -824,24 +856,24 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
 
     B39:
         UnresolvedCall();
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
 
-    B48:
+    B55:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         goto B25;
 
-    B51:
+    B57:
         UnresolvedCall();
         goto B39;
         if (w1 == 0) goto B39;

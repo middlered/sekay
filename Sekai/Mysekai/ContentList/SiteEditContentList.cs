@@ -232,16 +232,16 @@ class SiteEditContentList
 
     private void OnDisable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B4:
@@ -250,16 +250,16 @@ class SiteEditContentList
 
     private void OnEnable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B4:
@@ -337,17 +337,17 @@ class SiteEditContentList
         if (x22 == 0) goto B22;
         CallIndirect(x9);
         if (x20 == 0) goto B22;
-        if (x21 == 0) goto B22;
+        if (x0 == 0) goto B22;
         // cmp w8, #4
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B24;
         if (x8 == 0) goto B22;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B22;
         UI.ListView.OnExcuteAllCell(/* … */);
 
-    B9:
-        if (w8 == 0) goto B16;
+    B24:
+        if (w9 == 0) goto B26;
         Mysekai.MysekaiFixtureUtility.IsHomeFixture(/* … */);
         if (w0 == 0) goto B17;
 
@@ -362,7 +362,7 @@ class SiteEditContentList
     B15:
         TailCall(Sekai.UI.ListView.OnExcuteAllCell);
 
-    B16:
+    B26:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsHomeFixture(/* … */);
         if (w0 != 0) goto B11;
@@ -390,16 +390,16 @@ class SiteEditContentList
 
     private void OnSelectGenre(UIPartsLeftTabListCellBase.ViewData data)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
         if (x21 != 0) goto B6;
         goto B18;
 
-    B4:
+    B20:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         UnresolvedCall();
@@ -410,9 +410,9 @@ class SiteEditContentList
         if (x20 == 0) goto B12;
         // cmp w10, w8
         if (ArmCondition.LO) goto B11;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B11;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B11;
         // cmp x8, x1
         if (ArmCondition.EQ) goto B13;
@@ -427,7 +427,8 @@ class SiteEditContentList
         CallIndirect(x9);
         if (x8 == 0) goto B17;
         CallIndirect(x9);
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x0 == 0) goto B18;
         UI.UIPartsLeftTabListController.SetExpansionOpenDelay(/* … */);
 
@@ -442,7 +443,8 @@ class SiteEditContentList
     {
         if (x8 == 0) goto B4;
         CallIndirect(x9);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B5;
         UI.UIPartsLeftTabListController.SetExpansionOpenDelay(/* … */);
 
@@ -490,7 +492,7 @@ class SiteEditContentList
 
     B5:
         if (x8 == 0) goto B10;
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -503,7 +505,7 @@ class SiteEditContentList
 
     private void ResetListViewContentPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -516,10 +518,10 @@ class SiteEditContentList
 
     public void SetOnCreateCell(Action<int> onCreateCell)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -554,12 +556,12 @@ class SiteEditContentList
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -598,22 +600,22 @@ class SiteEditContentList
 
     B22:
         UnresolvedCall();
-        goto B27;
-        goto B27;
-        goto B27;
-        goto B27;
-        goto B27;
+        goto B32;
+        goto B32;
+        goto B32;
+        goto B32;
+        goto B32;
 
-    B27:
+    B32:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B30;
+        if (ArmCondition.NE) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B18;
         UnresolvedCall();
 
-    B30:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -621,28 +623,22 @@ class SiteEditContentList
 
     private void SetupMissionInfoForSideTab()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B120;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B6;
-        goto B7;
+    B120:
+        if ((w8 & (1UL << 0)) != 0) goto B122;
+        UnresolvedCall();
 
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        if (w8 == 0) goto B7;
-
-    B6:
+    B122:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         _ = Mysekai.MysekaiMenuUIContent.TutorialEnableMission;
         if (w0 == 0) goto B56;
 
@@ -660,12 +656,12 @@ class SiteEditContentList
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B52;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B123;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B123:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -674,18 +670,18 @@ class SiteEditContentList
     B17:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B67;
-        if (x0 == 0) goto B68;
+        if (x21 == 0) goto B70;
+        if (x0 == 0) goto B71;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         // cmp w8, #1
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B69;
-        if (x0 == 0) goto B70;
+        if (x0 == 0) goto B68;
+        if (x8 == 0) goto B69;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B71;
+        if (x22 == 0) goto B67;
         Mysekai.MysekaiMissionRequireData.IsMissionPutMainGenre(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if (x0 == 0) goto B72;
+        if (x0 == 0) goto B73;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Mysekai.MysekaiMissionUtility.AvailableMissionPutFixtureByMainGenre(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
@@ -700,7 +696,7 @@ class SiteEditContentList
     B29:
         _ = UI.UIPartsLeftTabListCellBase.ViewData.HasSubData;
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        if (x26 == 0) goto B73;
+        if (x26 == 0) goto B72;
         // cmp w8, #1
         if (ArmCondition.LT) goto B11;
         goto B35;
@@ -712,31 +708,31 @@ class SiteEditContentList
         if (ArmCondition.GE) goto B10;
 
     B35:
-        if (x22 == 0) goto B40;
+        if (x22 == 0) goto B128;
         // cmp w10, w9
         if (ArmCondition.LO) goto B57;
         // cmp x8, x1
         if (ArmCondition.NE) goto B57;
-        if (w8 != 0) goto B41;
-        goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        goto B41;
 
-    B40:
-        if (w8 == 0) goto B65;
+    B128:
+        if ((w8 & (1UL << 0)) == 0) goto B63;
 
     B41:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B60;
         if (x0 == 0) goto B59;
-        if (x0 == 0) goto B58;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B60;
-        if (x0 == 0) goto B61;
+        if (x22 == 0) goto B61;
+        if (x0 == 0) goto B58;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x23 == 0) goto B62;
         Mysekai.MysekaiMissionRequireData.IsMissionPutSubGenre(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if (x0 == 0) goto B64;
+        if (x0 == 0) goto B65;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B63;
+        if (x0 == 0) goto B64;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Mysekai.MysekaiMissionUtility.AvailableMissionPutFixtureByMainSubGenre(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
@@ -835,54 +831,54 @@ class SiteEditContentList
 
     B77:
         UnresolvedCall();
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
 
-    B114:
+    B129:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B117;
+        if (ArmCondition.NE) goto B132;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B53;
         UnresolvedCall();
 
-    B117:
+    B132:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -898,8 +894,8 @@ class SiteEditContentList
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B18;
-        if (x0 == 0) goto B18;
+        if (x19 == 0) goto B15;
+        if (x0 == 0) goto B15;
         MasterDataManager.GetMysekaiFixtureSubGenre(/* … */);
         if (x0 == 0) goto B13;
         // cmp w8, #4
@@ -908,31 +904,28 @@ class SiteEditContentList
         if (ArmCondition.NE) goto B13;
         // cmp w8, #4
         if (ArmCondition.EQ) goto B13;
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B17;
+
+    B9:
         UnresolvedCall();
-
-    B10:
-        goto B17;
-
-    B11:
-        if (w8 == 0) goto B13;
-        // cmp w8, #3
-        if (ArmCondition.NE) goto B14;
-
-    B13:
-        return;
-
-    B14:
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
 
     B17:
         WordingManager.Get(/* … */);
         TailCall(Unresolved);
 
-    B18:
+    B11:
+        if (w8 == 0) goto B13;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B20;
+
+    B13:
+        return;
+
+    B20:
+        if (w8 != 0) goto B17;
+        goto B9;
+
+    B15:
         UnresolvedCall();
     }
 
@@ -955,10 +948,10 @@ class SiteEditContentList
 
     public override void UpdateCellDataList()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -975,47 +968,69 @@ class SiteEditContentList
         Mysekai.ContentList.ContentListBase.UpdateView(/* … */);
         Mysekai.ContentList.SiteEditContentList.HideContentListAll(/* … */);
         if (x1 == 0) goto B42;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B42;
         if (x0 == 0) goto B42;
         MasterDataManager.GetMysekaiFixtureSubGenre(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B47;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-
-    B8:
-        UnresolvedCall();
-
-    B9:
-        UnresolvedCall();
-        if (w8 == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B18;
-        goto B19;
+        goto B48;
 
     B13:
         if (x0 != 0) goto B25;
         goto B42;
 
-    B15:
-        if ((w8 & (1UL << 0)) == 0) goto B8;
-        goto B9;
+    B47:
 
-    B17:
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+    B48:
+        if ((w8 & (1UL << 0)) != 0) goto B49;
+        UnresolvedCall();
+
+    B49:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B18;
+        goto B51;
+
+    B50:
+        if ((w9 & (1UL << 0)) != 0) goto B51;
 
     B18:
         UnresolvedCall();
 
-    B19:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #6
-        if (ArmCondition.HI) goto B23;
-        TailJumpIndirect(x10);
+        // cmp w8, #3
+        if (ArmCondition.LE) goto B56;
+        // cmp w8, #5
+        if (ArmCondition.GT) goto B59;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B62;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B23;
+        goto B26;
+
+    B56:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B34;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B36;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B23;
         if (x1 == 0) goto B42;
+        goto B26;
+
+    B59:
+        // cmp w8, #6
+        if (ArmCondition.EQ) goto B63;
+        // cmp w8, #7
+        if (ArmCondition.NE) goto B23;
         goto B26;
 
     B23:
@@ -1040,13 +1055,19 @@ class SiteEditContentList
         if (x0 == 0) goto B42;
         CallIndirect(x9);
         return;
+
+    B34:
         if (x1 == 0) goto B42;
         goto B26;
+
+    B62:
+        goto B26;
+
+    B63:
+        goto B26;
+
+    B36:
         if (x1 == 0) goto B42;
-        goto B26;
-        goto B26;
-        goto B26;
-        goto B26;
         goto B26;
 
     B42:

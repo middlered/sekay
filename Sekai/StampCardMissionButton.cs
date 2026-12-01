@@ -32,7 +32,7 @@ class StampCardMissionButton
         if (x0 == 0) goto B31;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B31;
-        goto B23;
+        goto B33;
 
     B13:
         // cmp w20, w21
@@ -53,14 +53,14 @@ class StampCardMissionButton
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B31;
 
-    B23:
+    B33:
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (w8 == 0) goto B26;
+        if (w9 == 0) goto B35;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B27;
         goto B32;
 
-    B26:
+    B35:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B32;
@@ -90,16 +90,16 @@ class StampCardMissionButton
 
     public UniTask PlayAnimation()
     {
-        // Async MoveNext: 1712 bytes, 106 blocks, 48 conditional branches.
+        // Async MoveNext: 1632 bytes, 100 blocks, 42 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: System.Object..ctor x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1724 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1644 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -109,7 +109,7 @@ class StampCardMissionButton
 
     public void Setup(StampMissionData data, PanelMissionCompleteAnimation anim, Action<StampCardMissionButton> callBack)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -145,7 +145,8 @@ class StampCardMissionButton
     public void SetupRewardIcon(AssetBundleLoader loader, string assetBundleName)
     {
         if (x8 == 0) goto B5;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B5;
         TailCall(Sekai.StampCardCompleteMissionIcon.Setup);
 
@@ -191,7 +192,6 @@ class StampCardMissionButton
         if (x8 == 0) goto B19;
         if (x9 == 0) goto B19;
         if (x0 == 0) goto B19;
-        // cmp w8, #0
         TailCall(UnityEngine.GameObject.SetActive);
 
     B19:

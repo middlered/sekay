@@ -57,10 +57,10 @@ class FriendButtonForEachStatus
         if ((w23 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B14:
+    B24:
         UnityEngine.Debug.LogWarning(/* … */);
         if (x1 == 0) goto B19;
         if (x8 == 0) goto B18;
@@ -140,28 +140,28 @@ class FriendButtonForEachStatus
 
     public bool get_Enable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_OnClick()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_Enable(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -42,7 +42,7 @@ class MysekaiPresetService
 
     public UniTask<UserMysekaiHousingEditLayoutResponse> SendApplyPresetCell(List<UserMysekaiHousingEditLayoutRequest> editList, int groupID, int slotID)
     {
-        // Async MoveNext: 2908 bytes, 163 blocks, 64 conditional branches.
+        // Async MoveNext: 2832 bytes, 160 blocks, 59 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -59,17 +59,17 @@ class MysekaiPresetService
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>.get_Value x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 3224 bytes total.
+        // Generated implementations: 4, 3144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

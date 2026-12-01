@@ -5,7 +5,7 @@ class CheerStopClip
 {
     public CheerStopClip()
     {
-        TailCall(UnityEngine.Playables.PlayableAsset..ctor);
+        TailCall(Sekai.MCTimeline.MCTimelineBaseClip..ctor);
     }
 
     public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)

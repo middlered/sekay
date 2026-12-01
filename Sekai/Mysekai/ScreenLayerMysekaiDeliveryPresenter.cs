@@ -40,12 +40,12 @@ class ScreenLayerMysekaiDeliveryPresenter
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B6:
@@ -163,7 +163,7 @@ class ScreenLayerMysekaiDeliveryPresenter
 
     public void Setup(ScreenLayerMysekaiDeliveryView view)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -173,9 +173,9 @@ class ScreenLayerMysekaiDeliveryPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        if (x8 != 0) goto B6;
+        if (x8 != 0) goto B17;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -188,23 +188,23 @@ class ScreenLayerMysekaiDeliveryPresenter
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
 
-    B6:
+    B17:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.SetupDeliveryScreenLayerEventData>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x22 == 0) goto B13;
         Mysekai.EventDispatcher.Publish(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x22 == 0) goto B13;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x22 == 0) goto B13;
         Mysekai.EventDispatcher.Register(/* … */);
         if (x0 == 0) goto B13;
         Mysekai.ScreenLayerMysekaiDeliveryView.SetActiveDeliveryContents(/* … */);
@@ -289,7 +289,8 @@ class ScreenLayerMysekaiDeliveryPresenter
         Mysekai.ScreenLayerMysekaiDeliveryView.UpdateEnableButtons(/* … */);
         if (x0 == 0) goto B33;
         Mysekai.ScreenLayerMysekaiDeliveryModel.UpdateViewData(/* … */);
-        if (w8 == 0) goto B32;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B32;
         if (x0 == 0) goto B33;
         Mysekai.ScreenLayerMysekaiDeliveryModel.GetCharacterCellViewDataList(/* … */);
         if (x20 == 0) goto B33;

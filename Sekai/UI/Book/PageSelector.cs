@@ -10,7 +10,7 @@ class PageSelector
 
     private void Start()
     {
-        // Generated implementations: 1, 184 bytes total.
+        // Generated implementations: 1, 192 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -56,18 +56,12 @@ class PageSelector
     B9:
         if (x21 == 0) goto B35;
         _ = UnityEngine.Component.transform;
-        if (w8 == 0) goto B13;
-        if (x21 == 0) goto B14;
-
-    B12:
-        // cmp x9, x8
-        goto B15;
-
-    B13:
+        if (w9 != 0) goto B39;
         UnresolvedCall();
-        if (x21 != 0) goto B12;
 
-    B14:
+    B39:
+        if (x0 == 0) goto B15;
+        // cmp x9, x8
 
     B15:
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);

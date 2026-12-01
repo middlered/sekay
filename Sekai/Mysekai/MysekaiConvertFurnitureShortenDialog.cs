@@ -67,17 +67,17 @@ class MysekaiConvertFurnitureShortenDialog
         System.Int32.ToString(/* … */);
         if (x20 == 0) goto B40;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
 
-    B22:
+    B43:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B40;
         _ = UserDataManager.CurrentTotalJewel;
         System.Int32.ToString(/* … */);
         if (x20 == 0) goto B40;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
     B26:
@@ -87,18 +87,8 @@ class MysekaiConvertFurnitureShortenDialog
         if (x20 == 0) goto B40;
         UI.CustomTextMesh.SetText(/* … */);
         // cmp w21, w22
-        if (ArmCondition.GT) goto B32;
-        if (w8 != 0) goto B31;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
-
-    B31:
-        goto B35;
-
-    B32:
-        if (w8 != 0) goto B34;
-        UnresolvedCall();
-
-    B34:
 
     B35:
         if (x20 == 0) goto B40;
@@ -119,12 +109,12 @@ class MysekaiConvertFurnitureShortenDialog
 
     public void Setup(MysekaiConvertFurnitureSlotModel slotModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -166,18 +156,26 @@ class MysekaiConvertFurnitureShortenDialog
 
     private void ToJewelShop()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         CallIndirect(x9);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w8 == 0) goto B10;
 
     B4:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B6;
+
+    B5:
         TailCall(Sekai.ScreenManager.PushUIScreen);
+
+    B9:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (w8 != 0) goto B4;
+
+    B10:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B5;
 
     B6:
         UnresolvedCall();

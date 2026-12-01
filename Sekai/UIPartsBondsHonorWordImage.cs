@@ -68,7 +68,7 @@ class UIPartsBondsHonorWordImage
 
     private IEnumerator LoadAsync()
     {
-        // Generated implementations: 7, 860 bytes total.
+        // Generated implementations: 7, 872 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -86,7 +86,7 @@ class UIPartsBondsHonorWordImage
 
     B2:
         if (x8 != 0) goto B6;
-        goto B8;
+        goto B12;
 
     B4:
         UnresolvedCall();
@@ -94,20 +94,20 @@ class UIPartsBondsHonorWordImage
 
     B5:
         UnresolvedCall();
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B12;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
-    B8:
+    B12:
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B14;
         TailCall(UnityEngine.Object.Destroy);
 
-    B10:
+    B14:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -117,15 +117,15 @@ class UIPartsBondsHonorWordImage
 
     public void SetScale(UIPartsHonorImage.Size sizeType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -169,10 +169,10 @@ class UIPartsBondsHonorWordImage
 
     public void Setup(MasterBondsHonorWord bondsHonorWord, HonorSlot honorSlot, int rarity)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;

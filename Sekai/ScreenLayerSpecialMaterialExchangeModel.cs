@@ -5,7 +5,7 @@ class ScreenLayerSpecialMaterialExchangeModel
 {
     public ScreenLayerSpecialMaterialExchangeModel()
     {
-        // Generated implementations: 2, 132 bytes total.
+        // Generated implementations: 2, 128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -125,7 +125,7 @@ class ScreenLayerSpecialMaterialExchangeModel
         if (x19 == 0) goto B9;
         if (x8 == 0) goto B9;
         // cmp w8, #0x199
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B10;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -135,7 +135,7 @@ class ScreenLayerSpecialMaterialExchangeModel
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
         return Result();
 
-    B8:
+    B10:
         return Result();
 
     B9:
@@ -163,7 +163,7 @@ class ScreenLayerSpecialMaterialExchangeModel
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B7;
+        if (x23 == 0) goto B7;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);

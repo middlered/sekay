@@ -24,16 +24,16 @@ class MysekaiPhotoShotEditAvatarState
 
     private UniTask EnterProcessAsync()
     {
-        // Async MoveNext: 1292 bytes, 77 blocks, 34 conditional branches.
+        // Async MoveNext: 1232 bytes, 74 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FieldCamera.ChangeState x1
         // Async call: Sekai.Mysekai.MysekaiUtility.EnableGestureLayer x1
         // Async call: Sekai.Mysekai.MysekaiUtility.EnableJoyStick x1
-        // Generated implementations: 2, 1304 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -43,10 +43,10 @@ class MysekaiPhotoShotEditAvatarState
 
     public void OnEnter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -69,7 +69,7 @@ class MysekaiPhotoShotEditAvatarState
 
     private UniTask PrepareAsyncIfNeeded()
     {
-        // Async MoveNext: 1944 bytes, 129 blocks, 50 conditional branches.
+        // Async MoveNext: 1932 bytes, 128 blocks, 49 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -86,11 +86,11 @@ class MysekaiPhotoShotEditAvatarState
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 3, 2000 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1988 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -127,7 +127,7 @@ class MysekaiPhotoShotEditAvatarState
         if (x0 == 0) goto B16;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         _ = Mysekai.PlayerAvatarPresenter.UserId;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -197,23 +197,23 @@ class MysekaiPhotoShotEditAvatarState
         _ = Mysekai.PlayerAvatarPresenter.UserId;
         _ = Mysekai.PlayerAvatarPresenter.Position;
         if (x19 == 0) goto B15;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B17;
 
     B9:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B13;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B17:
         UnresolvedCall();
-        goto B14;
+        goto B18;
 
     B12:
         return;
 
     B13:
 
-    B14:
+    B18:
         TailJumpIndirect(x4);
 
     B15:

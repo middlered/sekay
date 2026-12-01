@@ -17,23 +17,23 @@ class UIPartsCharacterIconConfigurationFactory
     B2:
         if (x20 == 0) goto B22;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B25;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B24;
         if (w8 != 0) goto B9;
         UnresolvedCall();
         CallConstructor<GameCharacterIconConfiguration>(/* … */);
-        goto B17;
+        return Result();
 
-    B7:
+    B24:
         UnresolvedCall();
         CallConstructor<SubGameCharacterIconConfiguration>(/* … */);
-        goto B17;
+        return Result();
 
-    B8:
+    B25:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        goto B17;
+        return Result();
 
     B9:
         UnresolvedCall();
@@ -51,13 +51,11 @@ class UIPartsCharacterIconConfigurationFactory
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B16:
+    B26:
         CP.LogUtility.LogError(/* … */);
-
-    B17:
         return Result();
 
     B18:
@@ -90,18 +88,19 @@ class UIPartsCharacterIconConfigurationFactory
     B2:
         if (x21 == 0) goto B24;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w23 == 0) goto B15;
+        // cmp w23, #1
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B24;
         MasterDataManager.GetMasterCharacter2D(/* … */);
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B32;
         UnresolvedCall();
         CallConstructor<Character2DModel>(/* … */);
         if (x21 == 0) goto B24;
         _ = Character2DModel.CharacterIconAssetBundleName;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B9:
+    B28:
         AssetBundleNames.GetUIPartsCharacterIconAssetBundleName(/* … */);
         if (x20 == 0) goto B24;
         if (x9 == 0) goto B14;
@@ -118,18 +117,15 @@ class UIPartsCharacterIconConfigurationFactory
     B15:
         if (x0 == 0) goto B24;
         MasterDataManager.GetMasterGameCharacterUnit(/* … */);
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B32;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
         MasterDataManager.GetMasterGameCharacter(/* … */);
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B32;
         _ = MasterGameCharacterUnit.UnitType;
         UnresolvedCall();
         CallConstructor<GameCharacterIconConfiguration>(/* … */);
-        goto B23;
-
-    B20:
-        goto B23;
+        goto B31;
 
     B21:
 
@@ -138,7 +134,9 @@ class UIPartsCharacterIconConfigurationFactory
         UnresolvedCall();
         CallConstructor<SubGameCharacterIconConfiguration>(/* … */);
 
-    B23:
+    B31:
+
+    B32:
         return Result();
 
     B24:

@@ -15,17 +15,17 @@ class PresentCell
 
     private void OnClickAdRewardRecieveButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.AdRewardManager.DisplayAd);
 
     B4:
@@ -34,10 +34,10 @@ class PresentCell
 
     private void OnClickReceiveButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -93,9 +93,9 @@ class PresentCell
         if (x8 == 0) goto B39;
         if (x0 == 0) goto B39;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 == 0) goto B33;
+        if (w9 == 0) goto B42;
         System.TimeSpan.op_Inequality(/* … */);
-        if (w0 != 0) goto B34;
+        if (w0 != 0) goto B43;
 
     B16:
         _ = UserPresentData.ReceiveStatus;
@@ -136,16 +136,16 @@ class PresentCell
         if (x0 == 0) goto B39;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B33:
+    B42:
         UnresolvedCall();
         System.TimeSpan.op_Inequality(/* … */);
         if (w0 == 0) goto B16;
 
-    B34:
-        if (w8 != 0) goto B36;
+    B43:
+        if (w9 != 0) goto B45;
         UnresolvedCall();
 
-    B36:
+    B45:
         Extensions.TimeSpanExtensions.ToDisplayString(/* … */);
         // cmp x0, #0
         _ = UserPresentData.ReceiveStatus;
@@ -257,7 +257,7 @@ class PresentCell
 
     B36:
         _ = System.DateTime.Date;
-        goto B40;
+        goto B52;
 
     B37:
         if (w9 != 0) goto B39;
@@ -267,22 +267,16 @@ class PresentCell
         _ = System.DateTime.Date;
         System.DateTime.AddDays(/* … */);
 
-    B40:
+    B52:
         System.DateTime.AddHours(/* … */);
-        if (w8 != 0) goto B42;
-        UnresolvedCall();
-
-    B42:
+        if (w9 == 0) goto B56;
         System.DateTime.op_Subtraction(/* … */);
-        if (w8 != 0) goto B44;
-        UnresolvedCall();
+        if (w9 == 0) goto B57;
 
-    B44:
+    B54:
         Extensions.TimeSpanExtensions.ToDisplayString(/* … */);
-        if (x19 == 0) goto B51;
-        if (x0 == 0) goto B51;
-        UI.CustomTextMesh.SetText(/* … */);
-        return;
+        if (x19 != 0) goto B58;
+        goto B51;
 
     B47:
         if (x8 == 0) goto B51;
@@ -290,6 +284,21 @@ class PresentCell
         UnityEngine.GameObject.SetActive(/* … */);
         if (w8 != 0) goto B24;
         goto B23;
+
+    B56:
+        UnresolvedCall();
+        System.DateTime.op_Subtraction(/* … */);
+        if (w9 != 0) goto B54;
+
+    B57:
+        UnresolvedCall();
+        Extensions.TimeSpanExtensions.ToDisplayString(/* … */);
+        if (x19 == 0) goto B51;
+
+    B58:
+        if (x0 == 0) goto B51;
+        UI.CustomTextMesh.SetText(/* … */);
+        return;
 
     B51:
         UnresolvedCall();
@@ -331,7 +340,7 @@ class PresentCell
         System.String.op_Equality(/* … */);
         // cmp w0, #0
         UnresolvedCall();
-        // cmp w24, w8
+        // cmp w25, w8
         if (ArmCondition.LT) goto B9;
         goto B26;
 
@@ -344,7 +353,7 @@ class PresentCell
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B43;
         UnresolvedCall();
-        // cmp w24, w8
+        // cmp w25, w8
         if (ArmCondition.LT) goto B15;
         goto B26;
 
@@ -356,7 +365,7 @@ class PresentCell
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
-        // cmp w24, w8
+        // cmp w25, w8
         if (ArmCondition.LT) goto B21;
         goto B26;
 
@@ -373,10 +382,10 @@ class PresentCell
         ScreenManager.CreateChainDialogPlayer(/* … */);
         if (x22 == 0) goto B43;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (w8 != 0) goto B32;
+        if (w9 != 0) goto B53;
         UnresolvedCall();
 
-    B32:
+    B53:
         UIUtility.ShowRewardDialog(/* … */);
         if (x20 == 0) goto B43;
         // cmp w8, #1

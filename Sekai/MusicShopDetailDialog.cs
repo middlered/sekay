@@ -27,10 +27,10 @@ class MusicShopDetailDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         SoundManager.PopBGM(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         if (x0 == 0) goto B9;
         OutGameController.SetupBeatSync(/* … */);
         if (x0 == 0) goto B9;
@@ -42,7 +42,7 @@ class MusicShopDetailDialog
 
     private void LoadItems()
     {
-        // Generated implementations: 3, 188 bytes total.
+        // Generated implementations: 3, 184 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -76,45 +76,45 @@ class MusicShopDetailDialog
     B2:
         if (x0 == 0) goto B108;
         _ = MasterMusicAllModel.MusicDifficulties;
-        if (w8 == 0) goto B7;
-        if (x21 == 0) goto B8;
+        if (w8 == 0) goto B129;
+        if (x1 == 0) goto B130;
 
-    B5:
+    B128:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B132;
         goto B108;
 
-    B7:
+    B129:
         UnresolvedCall();
-        if (x21 != 0) goto B5;
+        if (x1 != 0) goto B128;
 
-    B8:
-        if (w9 != 0) goto B10;
+    B130:
+        if (w9 != 0) goto B131;
         UnresolvedCall();
 
-    B10:
+    B131:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B108;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B132:
+        if (x9 == 0) goto B133;
 
     B13:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B133:
         UnresolvedCall();
-        goto B17;
+        goto B134;
 
     B16:
 
-    B17:
-        CallIndirect(x8);
+    B134:
+        CallIndirect(x9);
 
     B18:
         if (x20 == 0) goto B100;
@@ -150,29 +150,29 @@ class MusicShopDetailDialog
 
     B33:
         CallIndirect(x8);
-        if (x0 == 0) goto B104;
+        if (x0 == 0) goto B103;
         _ = UnityEngine.Component.transform;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x22 == 0) goto B101;
         _ = MasterMusicDifficultyModel.PlayLevel;
         if (x0 == 0) goto B106;
         _ = MasterMusicAllModel.MusicDifficulties;
-        if (x0 == 0) goto B103;
-        if (x9 == 0) goto B41;
+        if (x0 == 0) goto B104;
+        if (x9 == 0) goto B136;
 
     B39:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B42;
         if (ArmCondition.NE) goto B39;
 
-    B41:
+    B136:
         UnresolvedCall();
-        goto B43;
+        goto B137;
 
     B42:
 
-    B43:
-        CallIndirect(x8);
+    B137:
+        CallIndirect(x9);
         if (x20 == 0) goto B105;
         UIPartsMusicLevelUnit.Setup(/* … */);
         goto B18;
@@ -275,10 +275,10 @@ class MusicShopDetailDialog
         UnresolvedCall();
 
     B85:
-        if (w8 != 0) goto B87;
+        if (w8 != 0) goto B139;
         UnresolvedCall();
 
-    B87:
+    B139:
         CP.LogUtility.LogError(/* … */);
 
     B88:
@@ -356,29 +356,29 @@ class MusicShopDetailDialog
 
     B109:
         UnresolvedCall();
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
+        goto B140;
 
-    B122:
+    B140:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B126;
+        if (ArmCondition.NE) goto B142;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B46;
         goto B53;
 
-    B126:
+    B142:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -425,7 +425,7 @@ class MusicShopDetailDialog
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B6;
+        if (x22 == 0) goto B6;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -449,21 +449,22 @@ class MusicShopDetailDialog
 
     private void OnFinishedPostUserShopAPI(APICore<UserShopRequest, UserShopResponse> apiCore)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B8;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         TailCall(Sekai.Common2ButtonDialog.OnClickOK);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     protected override void OnHardwareBackKeyProcess()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.Common2ButtonDialog.OnHardwareBackKeyProcess);
 
     B2:
@@ -486,12 +487,12 @@ class MusicShopDetailDialog
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -539,7 +540,7 @@ class MusicShopDetailDialog
 
     public void Setup(MusicShopCellViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -559,7 +560,7 @@ class MusicShopDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B64:
         UnresolvedCall();
         if (x20 == 0) goto B63;
         UnresolvedCall();
@@ -569,9 +570,9 @@ class MusicShopDetailDialog
         if (x0 == 0) goto B63;
         AdRewardManager.GetDailyCount(/* … */);
         if (w0 == 0) goto B9;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B67;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B13;
+        if (w0 != 0) goto B68;
         goto B19;
 
     B9:
@@ -580,33 +581,33 @@ class MusicShopDetailDialog
         if (x0 == 0) goto B63;
         goto B24;
 
-    B12:
+    B67:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B19;
 
-    B13:
-        // cmn w22, #1
+    B68:
+        // cmn w21, #1
         if (ArmCondition.EQ) goto B61;
         if (x0 == 0) goto B63;
         UIPartsBalloon.set_Enable(/* … */);
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B69;
         UnresolvedCall();
 
-    B17:
+    B69:
         WordingManager.Get(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x23 == 0) goto B63;
+        if (x22 == 0) goto B63;
         UIPartsBalloon.set_MessageText(/* … */);
 
     B19:
         if (x8 == 0) goto B63;
 
-    B20:
+    B70:
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x22 == 0) goto B63;
+        if (x21 == 0) goto B63;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x0 == 0) goto B63;
         _ = UnityEngine.Component.gameObject;
@@ -620,7 +621,7 @@ class MusicShopDetailDialog
         _ = MasterMusicAllModel.Music;
         if (x0 == 0) goto B63;
         _ = MasterMusicModel.Id;
-        if (x22 == 0) goto B63;
+        if (x21 == 0) goto B63;
         UI.Dialog.MusicDetail.MusicInformationPage.Initialize(/* … */);
         if (x0 == 0) goto B63;
         UnityEngine.Behaviour.set_enabled(/* … */);
@@ -628,7 +629,7 @@ class MusicShopDetailDialog
         UI.CustomIndexToggleGroup.set_SelectedIndex(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B63;
+        if (x21 == 0) goto B63;
         UnresolvedCall();
         if (x0 == 0) goto B63;
         _ = UI.CustomIndexToggleGroup.SelectedIndex;
@@ -643,10 +644,10 @@ class MusicShopDetailDialog
         MusicUtility.GetMasterMusicVocal(/* … */);
         if (x0 == 0) goto B63;
         _ = MasterMusicVocalModel.AssetBundleName;
-        if (w8 != 0) goto B37;
+        if (w9 != 0) goto B75;
         UnresolvedCall();
 
-    B37:
+    B75:
         AssetBundleNames.GetMusicShortName(/* … */);
         UnresolvedCall();
         _ = MasterMusicVocalModel.AssetBundleName;
@@ -655,13 +656,13 @@ class MusicShopDetailDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B63;
+        if (x23 == 0) goto B63;
         SoundManager.LoadSoundBundleAsync(/* … */);
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B41;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B42;
+        if (w0 != 0) goto B77;
         goto B53;
 
     B41:
@@ -669,33 +670,33 @@ class MusicShopDetailDialog
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B53;
 
-    B42:
+    B77:
         if (w8 != 0) goto B44;
         UnresolvedCall();
 
     B44:
         MusicUtility.GetJacketResourceInfo(/* … */);
-        if (w8 == 0) goto B49;
-        if (w8 == 0) goto B50;
+        if (w8 == 0) goto B80;
+        if ((w8 & (1UL << 0)) == 0) goto B50;
 
-    B46:
-        if (w8 == 0) goto B51;
+    B45:
+        if (w8 == 0) goto B81;
 
-    B47:
-        if (x23 != 0) goto B52;
+    B79:
+        if (x22 != 0) goto B52;
         goto B63;
 
-    B49:
+    B80:
         UnresolvedCall();
-        if (w8 != 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
 
     B50:
         UnresolvedCall();
-        if (w8 != 0) goto B47;
+        if (w8 != 0) goto B79;
 
-    B51:
+    B81:
         UnresolvedCall();
-        if (x23 == 0) goto B63;
+        if (x22 == 0) goto B63;
 
     B52:
         UI.UITextureLoader.Load(/* … */);
@@ -718,7 +719,7 @@ class MusicShopDetailDialog
     B61:
         if (x0 == 0) goto B63;
         UIPartsBalloon.set_Enable(/* … */);
-        if (x8 != 0) goto B20;
+        if (x8 != 0) goto B70;
 
     B63:
         UnresolvedCall();
@@ -759,22 +760,24 @@ class MusicShopDetailDialog
         if (x0 == 0) goto B63;
         _ = MasterMusicAllModel.MusicVocals;
         if (x0 == 0) goto B63;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B88;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B90;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B88:
         UnresolvedCall();
-        goto B15;
+        CallIndirect(x9);
+        if (x0 != 0) goto B16;
+        goto B54;
 
-    B14:
-
-    B15:
-        CallIndirect(x8);
+    B90:
+        CallIndirect(x9);
         if (x0 == 0) goto B54;
+
+    B16:
         goto B18;
 
     B17:
@@ -799,7 +802,7 @@ class MusicShopDetailDialog
         if ((w0 & (1UL << 0)) == 0) goto B44;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B56;
+        if (x22 == 0) goto B57;
         if (x9 == 0) goto B30;
 
     B28:
@@ -817,7 +820,7 @@ class MusicShopDetailDialog
         CallIndirect(x8);
         if (x21 == 0) goto B55;
         UnresolvedCall();
-        if (x0 == 0) goto B57;
+        if (x0 == 0) goto B56;
         // cmp w8, #3
         if (ArmCondition.EQ) goto B17;
         _ = MasterMusicVocalModel.IsStreamingLiveVersion;
@@ -906,34 +909,34 @@ class MusicShopDetailDialog
 
     B64:
         UnresolvedCall();
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
+        goto B91;
 
-    B82:
+    B91:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B86;
+        if (ArmCondition.NE) goto B93;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B45;
         goto B52;
 
-    B86:
+    B93:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

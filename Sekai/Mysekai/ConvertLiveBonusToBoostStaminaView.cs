@@ -30,7 +30,7 @@ class ConvertLiveBonusToBoostStaminaView
 
     private UIPartsSelectCost.ViewData GetSliderViewData()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -53,45 +53,48 @@ class ConvertLiveBonusToBoostStaminaView
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
         MasterDataManager.GetMasterMysekaiStaminas(/* … */);
-        if (w8 == 0) goto B9;
-        if (x22 != 0) goto B13;
-        goto B10;
+        if (w9 == 0) goto B29;
+        if (x1 == 0) goto B30;
 
-    B9:
+    B28:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B16;
+
+    B14:
+        if (x20 != 0) goto B33;
+        goto B25;
+
+    B29:
         UnresolvedCall();
-        if (x22 != 0) goto B13;
+        if (x1 != 0) goto B28;
 
-    B10:
-        if (w9 != 0) goto B12;
+    B30:
+        if (w10 != 0) goto B32;
         UnresolvedCall();
 
-    B12:
+    B32:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B13:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B16;
-        if (x20 != 0) goto B17;
-        goto B25;
+        if (x8 != 0) goto B14;
 
     B16:
         if (x20 == 0) goto B25;
 
-    B17:
-        if (w8 == 0) goto B23;
+    B33:
+        if ((w8 & (1UL << 0)) == 0) goto B23;
         if (w8 == 0) goto B24;
 
     B19:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
 
-    B20:
-        if (w8 != 0) goto B22;
+    B34:
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B22:
+    B36:
         // fcmp s0, s1
         System.Math.Min(/* … */);
         System.Math.Max(/* … */);
@@ -108,7 +111,7 @@ class ConvertLiveBonusToBoostStaminaView
     B24:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B20;
+        if (x0 != 0) goto B34;
 
     B25:
         UnresolvedCall();
@@ -140,7 +143,7 @@ class ConvertLiveBonusToBoostStaminaView
 
     private void UpdateBoostStaminaViewAfterConversion(int selectLiveBonusCount)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -167,28 +170,31 @@ class ConvertLiveBonusToBoostStaminaView
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B26;
         MasterDataManager.GetMasterMysekaiStaminas(/* … */);
-        if (w8 == 0) goto B10;
-        if (x22 != 0) goto B14;
-        goto B11;
+        if (w9 == 0) goto B30;
+        if (x1 == 0) goto B31;
 
-    B10:
+    B29:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B17;
+
+    B15:
+        if (x0 != 0) goto B18;
+        goto B26;
+
+    B30:
         UnresolvedCall();
-        if (x22 != 0) goto B14;
+        if (x1 != 0) goto B29;
 
-    B11:
-        if (w9 != 0) goto B13;
+    B31:
+        if (w10 != 0) goto B33;
         UnresolvedCall();
 
-    B13:
+    B33:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B14:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B17;
-        if (x0 != 0) goto B18;
-        goto B26;
+        if (x8 != 0) goto B15;
 
     B17:
         if (x0 == 0) goto B26;
@@ -284,10 +290,10 @@ class ConvertLiveBonusToBoostStaminaView
 
     public int get_SelectItemCount()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsSelectCost.get_SliderValue);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -31,10 +31,10 @@ class NPCAvatarModel
 
     public void ChangeNpcAvatarSomeCharacterCommunicationStateType(NPCAvatarSomeCharacterCommunicationStateType type)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B7;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetSomeCharacterCommunicationStateType);
 
-    B2:
+    B7:
         UnresolvedCall();
     }
 
@@ -67,28 +67,28 @@ class NPCAvatarModel
 
     public void DebugForceUpdateFixtureActionObjective(int targetFixtureId)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.DebugChangeFixtureActionObjective);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     public void DebugForceUpdateFixtureNoneTalkActionObjective(int targetFixtureId)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.DebugChangeNoneTalkFixtureActionObjective);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     public void DebugUpdateCommonTalkObjective(int targetTalkId)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.DebugChangeCommonTalkObjective);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
@@ -99,113 +99,113 @@ class NPCAvatarModel
 
     public void ForceUpdateAlreadyReadTalkFixtureTalk()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateAlreadyReadTalkFixtureTalk);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     public void ForceUpdateBirthdayWaitTalk(NPCAvatarPresenter targetNPC)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.UpdateObjectiveBirthdayParty);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     public void ForceUpdateCutSceneObjective()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B7;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateCutSceneObjective);
 
-    B2:
+    B7:
         UnresolvedCall();
     }
 
     public void ForceUpdateFixtureCommonTalkObjective()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.ChangeFixtureCommonTalkObjective);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     public void ForceUpdateFixtureCommonTalkObjective(int targetFixtureId, MasterMysekaiCharacterTalk masterTalk)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.ChangeFixtureCommonTalkObjective);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     public void ForceUpdateGeneralTalkObjective()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateGeneralTalkObjective);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     public bool ForceUpdateNoneTalkObjective()
     {
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B9;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateNoneTalkObjective);
 
-    B4:
+    B9:
         UnresolvedCall();
     }
 
     public void ForceUpdateObjective()
     {
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         return;
 
     B8:
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B13;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateObjective);
 
-    B5:
+    B13:
         UnresolvedCall();
     }
 
     public void ForceUpdateObjectiveImmediatelyTimeline(string timelineAssetBundleName, string timelineAssetName, MysekaiUniqueID fixtureUId, NPCAvatarPresenter mainCharacter, ICollection<NPCAvatarPresenter> npcAvatarPresenters, List<FixtureNpcActionLocateData> fixtureNpcActionLocateDataList)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B7;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateObjectiveByImmediatelyFixtureTimeline);
 
-    B2:
+    B7:
         UnresolvedCall();
     }
 
     public void ForceUpdateRandomWalkBackTalkData()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateRandomWalkBackTalkData);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     public void ForceUpdateSomeCharacterActionFixtureObjective(NPCAvatarAITalkData talkData)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateSomeCharacterActionFixtureObjective);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     public void ForceUpdateYetReadTalkFixtureTalk()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateYetReadTalkFixtureTalk);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
@@ -285,10 +285,10 @@ class NPCAvatarModel
 
     public void ResetMoveRestFlag()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B7;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetRecalcucatePathAndMove);
 
-    B2:
+    B7:
         UnresolvedCall();
     }
 
@@ -319,19 +319,19 @@ class NPCAvatarModel
 
     public void SetPhotoShotMode(bool isPhotoShotMode)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B7;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetPhotoShotMode);
 
-    B2:
+    B7:
         UnresolvedCall();
     }
 
     public void SetSiteChangeObjective(NPCAvatarPresenter npc)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetSiteChangeObjective);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
@@ -393,10 +393,10 @@ class NPCAvatarModel
 
     public void UpdateCurrentSiteType(MysekaiSiteType siteType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B7;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.UpdateCurrentSiteType);
 
-    B2:
+    B7:
         UnresolvedCall();
     }
 
@@ -427,10 +427,10 @@ class NPCAvatarModel
 
     public MysekaiSiteType get_CurrentSiteType()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -46,28 +46,28 @@ class TweenAlpha
         CallIndirect(x8);
         if (x19 == 0) goto B22;
 
-    B16:
-        if (x9 == 0) goto B20;
+    B25:
+        if (x9 == 0) goto B26;
 
     B18:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B26:
         UnresolvedCall();
-        goto B24;
+        goto B27;
 
     B21:
         CallIndirect(x8);
-        if (x19 != 0) goto B16;
+        if (x19 != 0) goto B25;
 
     B22:
         UnresolvedCall();
 
     B23:
 
-    B24:
+    B27:
         TailJumpIndirect(x2);
     }
 
@@ -86,7 +86,7 @@ class TweenAlpha
         // cmp w20, #0
         if (x20 != 0) goto B5;
         CallIndirect(x9);
-        if (x20 == 0) goto B14;
+        if (x20 == 0) goto B12;
 
     B5:
         if (x9 == 0) goto B9;
@@ -108,47 +108,29 @@ class TweenAlpha
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOSetter<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B13:
+    B16:
         DG.Tweening.DOTween.To(/* … */);
         UnresolvedCall();
         TailCall(Sekai.TweenBase.SetTweenOptionCommon);
 
-    B14:
+    B12:
         UnresolvedCall();
     }
 
     public override void SetupTarget()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B6;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B9;
-        goto B8;
+        if (ArmCondition.LS) goto B21;
 
-    B6:
-        goto B8;
-
-    B7:
-
-    B8:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-
-    B9:
+    B19:
         _ = UnityEngine.Component.gameObject;
-        if (x20 == 0) goto B16;
+        if (x19 == 0) goto B16;
+
+    B10:
         if (x9 == 0) goto B14;
 
     B12:
@@ -160,11 +142,26 @@ class TweenAlpha
         UnresolvedCall();
         TailJumpIndirect(x3);
 
-    B15:
-        TailJumpIndirect(x3);
+    B20:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp w8, #2
+        if (ArmCondition.HI) goto B19;
+
+    B21:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (x19 != 0) goto B10;
 
     B16:
         UnresolvedCall();
+
+    B15:
+        TailJumpIndirect(x3);
     }
 
     protected override void ToTween(float normalizeTime)
@@ -196,29 +193,29 @@ class TweenAlpha
         CallIndirect(x8);
         if (x20 == 0) goto B18;
 
-    B12:
-        if (x9 == 0) goto B16;
+    B21:
+        if (x9 == 0) goto B22;
 
     B14:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B22:
         UnresolvedCall();
-        goto B20;
+        goto B23;
 
     B17:
         CallIndirect(x8);
-        if (x20 != 0) goto B12;
+        if (x20 != 0) goto B21;
 
     B18:
         UnresolvedCall();
 
     B19:
 
-    B20:
-        // fcmp s8, s1
+    B23:
+        // fcmp s8, s4
         // fcmp s8, #0.0
         TailJumpIndirect(x2);
     }

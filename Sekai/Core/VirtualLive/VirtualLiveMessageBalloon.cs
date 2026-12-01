@@ -20,18 +20,18 @@ class VirtualLiveMessageBalloon
 
     public void OnClickReportButton()
     {
-        // Generated implementations: 1, 1000 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 1004 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B9;
+    B20:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         CP.TextUtility.StringToLong(/* … */);
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B23;
         CommunityReportUtility.CanReportUserId(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
@@ -51,17 +51,18 @@ class VirtualLiveMessageBalloon
     B9:
         TailCall(Sekai.Core.VirtualLive.VirtualLiveMessageBalloon.PauseTween);
 
-    B10:
+    B23:
         UnresolvedCall();
         CommunityReportUtility.CanReportUserId(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
 
     B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B13:
-        if (w8 == 0) goto B18;
+    B24:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         if (x0 == 0) goto B16;
         DG.Tweening.TweenExtensions.Play<object>(/* … */);
 
@@ -78,37 +79,38 @@ class VirtualLiveMessageBalloon
 
     public void PauseTween()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B10;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         if (x0 == 0) goto B5;
         DG.Tweening.TweenExtensions.Pause<object>(/* … */);
 
     B5:
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B7;
         UnityEngine.GameObject.SetActive(/* … */);
         CP.TextUtility.StringToLong(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B8:
+    B16:
         CommunityReportUtility.CanReportUserId(/* … */);
-        if (x20 == 0) goto B11;
+        if (x20 == 0) goto B7;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B10:
+    B18:
         return;
 
-    B11:
+    B7:
         UnresolvedCall();
     }
 
     private void PlayTween(Vector2 basePos, float displaySec, Action onFinished)
     {
-        // Generated implementations: 1, 192 bytes total.
+        // Generated implementations: 1, 196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -132,15 +134,15 @@ class VirtualLiveMessageBalloon
         // cmp x9, x8
         if (ArmCondition.NE) goto B12;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B9:
+    B15:
         UnityEngine.Transform.set_localScale(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         DG.Tweening.DOTween.Sequence(/* … */);
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         DG.Tweening.TweenSettingsExtensions.Append(/* … */);
@@ -165,11 +167,12 @@ class VirtualLiveMessageBalloon
 
     public void ResumeTween()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B5;
         DG.Tweening.TweenExtensions.Play<object>(/* … */);
 
@@ -261,24 +264,12 @@ class VirtualLiveMessageBalloon
         if (x0 == 0) goto B41;
         UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
-        if ((w24 & (1UL << 0)) == 0) goto B27;
+        if ((w24 & (1UL << 0)) == 0) goto B43;
         if (x0 == 0) goto B41;
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x19 == 0) goto B41;
-        UI.CustomTextMesh.SetText(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B31;
-        goto B32;
-
-    B27:
-        if (x0 == 0) goto B41;
-        UI.CustomTextMesh.SetText(/* … */);
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x19 == 0) goto B41;
-        UI.CustomTextMesh.SetText(/* … */);
-        if (x0 == 0) goto B41;
         UI.CustomTextMesh.SetText(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B32;
 
@@ -293,6 +284,18 @@ class VirtualLiveMessageBalloon
         if (w8 != 0) goto B39;
         if (x0 == 0) goto B41;
         goto B38;
+
+    B43:
+        if (x0 == 0) goto B41;
+        UI.CustomTextMesh.SetText(/* … */);
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x19 == 0) goto B41;
+        UI.CustomTextMesh.SetText(/* … */);
+        if (x0 == 0) goto B41;
+        UI.CustomTextMesh.SetText(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        goto B32;
 
     B36:
         if (x0 == 0) goto B41;

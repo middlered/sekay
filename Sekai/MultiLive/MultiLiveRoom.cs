@@ -35,12 +35,12 @@ class MultiLiveRoom
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -297,10 +297,10 @@ class MultiLiveRoom
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.MultiLive.MultiLiveRoom.SetPlayerStatus x1
         // Generated implementations: 2, 796 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -409,20 +409,16 @@ class MultiLiveRoom
 
     private void OnReceiveRoomInvokeMessage(InvokeMessageType invokeMessageType)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         // cmp w19, #3
         if (ArmCondition.NE) goto B4;
-
-    B2:
         TailCall(Sekai.MultiLive.MultiLiveRoom.HandleInvokeMessageStartLive);
-
-    B3:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        // cmp w19, #3
-        if (ArmCondition.EQ) goto B2;
 
     B4:
         UnresolvedCall();
@@ -526,7 +522,7 @@ class MultiLiveRoom
     B24:
         _ = MultiLive.MultiLiveRoomBase.IsMasterClient;
         if (w0 == 0) goto B9;
-        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
     B9:
         return;
@@ -549,10 +545,10 @@ class MultiLiveRoom
 
     public override void TakeOver(Room source, MonoBehaviour executor)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         CP.Realtime.Room.TakeOver(/* … */);
         if (x19 == 0) goto B6;
         // cmp w11, w10

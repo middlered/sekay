@@ -18,7 +18,7 @@ class VirtualLiveShopPenlightPage
 
     protected override void CreateData()
     {
-        // Generated implementations: 4, 308 bytes total.
+        // Generated implementations: 4, 296 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -70,17 +70,19 @@ class VirtualLiveShopPenlightPage
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B22;
 
-    B13:
-        if (x9 == 0) goto B17;
+    B108:
+        if (x9 == 0) goto B109;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.EQ) goto B111;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B109:
         UnresolvedCall();
-        goto B24;
+        CallIndirect(x9);
+        if (x0 != 0) goto B25;
+        goto B83;
 
     B18:
         UnresolvedCall();
@@ -95,16 +97,16 @@ class VirtualLiveShopPenlightPage
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B108;
 
     B22:
         UnresolvedCall();
 
-    B23:
-
-    B24:
-        CallIndirect(x8);
+    B111:
+        CallIndirect(x9);
         if (x0 == 0) goto B83;
+
+    B25:
         goto B27;
 
     B26:
@@ -127,7 +129,7 @@ class VirtualLiveShopPenlightPage
     B33:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B50;
-        if (x22 == 0) goto B87;
+        if (x22 == 0) goto B86;
         if (x9 == 0) goto B39;
 
     B37:
@@ -145,7 +147,7 @@ class VirtualLiveShopPenlightPage
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x22 == 0) goto B85;
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B87;
         MasterDataManager.GetMasterVirtualShopItem(/* … */);
         if (x0 == 0) goto B84;
         if (w8 != 0) goto B46;
@@ -189,60 +191,60 @@ class VirtualLiveShopPenlightPage
         if (w19 != 0) goto B82;
 
     B61:
-        if (w8 == 0) goto B64;
-        if (x22 != 0) goto B68;
+        if (w8 == 0) goto B114;
+        if (x1 != 0) goto B116;
         goto B65;
 
-    B64:
+    B114:
         UnresolvedCall();
-        if (x22 != 0) goto B68;
+        if (x1 != 0) goto B116;
 
     B65:
-        if (w9 != 0) goto B67;
+        if (w9 != 0) goto B115;
         UnresolvedCall();
 
-    B67:
+    B115:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B68:
+    B116:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B70;
+        if (w8 != 0) goto B118;
         UnresolvedCall();
 
-    B70:
-        if (x22 != 0) goto B74;
-        if (w9 != 0) goto B73;
+    B118:
+        if (x1 != 0) goto B122;
+        if (w9 != 0) goto B121;
         UnresolvedCall();
 
-    B73:
+    B121:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B74:
+    B122:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B77;
-        if (x21 != 0) goto B81;
-        goto B78;
+        if (w8 == 0) goto B125;
+        if (x1 != 0) goto B127;
+        goto B71;
 
-    B77:
+    B125:
         UnresolvedCall();
-        if (x21 != 0) goto B81;
+        if (x1 != 0) goto B127;
 
-    B78:
-        if (w9 != 0) goto B80;
+    B71:
+        if (w9 != 0) goto B126;
         UnresolvedCall();
 
-    B80:
+    B126:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B81:
+    B127:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
 
@@ -276,29 +278,29 @@ class VirtualLiveShopPenlightPage
 
     B90:
         UnresolvedCall();
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
 
-    B103:
+    B128:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B107;
+        if (ArmCondition.NE) goto B130;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B51;
         goto B58;
 
-    B107:
+    B130:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -306,7 +308,8 @@ class VirtualLiveShopPenlightPage
 
     protected override void RefreshList()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         ReadHistoryData.LoadFromStorage(/* … */);
         UnresolvedCall();
         CallIndirect(x9);

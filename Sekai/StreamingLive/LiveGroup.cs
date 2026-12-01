@@ -203,29 +203,29 @@ class LiveGroup
 
     public override void Update()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.StreamingLive.GroupShareUserCounter.Update);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_ShareUserCount()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.StreamingLive.GroupShareUserCounter.get_Count);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_ShareUserCountIsValid()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w8, #1
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -153,23 +153,17 @@ class NPCAvatarTweetState
         if (x0 == 0) goto B28;
         _ = Mysekai.GameStateManager.CurrentType;
         // cmp w0, #2
-        if (ArmCondition.EQ) goto B16;
-        // fcmp s0, s1
-        if (ArmCondition.PL) goto B15;
-        if (w8 == 0) goto B19;
-
-    B14:
-        return;
-
-    B15:
-        if (ArmCondition.LE) goto B14;
+        if (ArmCondition.NE) goto B12;
 
     B16:
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetTweetType);
 
-    B19:
+    B12:
+        // fcmp s0, s1
+        if (ArmCondition.PL) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
         Mysekai.NPCAvatarPresenter.ChangeAnimation(/* … */);
@@ -186,6 +180,12 @@ class NPCAvatarTweetState
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
     B27:
+        return;
+
+    B31:
+        if (ArmCondition.GT) goto B16;
+
+    B14:
         return;
 
     B28:

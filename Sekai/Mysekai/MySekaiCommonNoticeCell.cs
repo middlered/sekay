@@ -47,11 +47,11 @@ class MySekaiCommonNoticeCell
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B58;
         UnresolvedCall();
 
-    B12:
-        goto B51;
+    B58:
+        goto B71;
 
     B13:
         UnresolvedCall();
@@ -63,17 +63,17 @@ class MySekaiCommonNoticeCell
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B35;
 
-    B16:
-        if (w8 == 0) goto B38;
+    B59:
+        if (w9 == 0) goto B66;
 
-    B17:
+    B60:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B39;
 
-    B18:
-        if (w8 == 0) goto B42;
+    B61:
+        if (w9 == 0) goto B68;
 
-    B19:
+    B62:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B43;
 
@@ -86,10 +86,10 @@ class MySekaiCommonNoticeCell
         PaletteUtility.GetColor(/* … */);
         if (x21 == 0) goto B57;
         CallIndirect(x9);
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
 
-    B26:
+    B64:
         // fcmp s0, s1
         if (ArmCondition.MI) goto B52;
         if (x0 == 0) goto B57;
@@ -113,28 +113,28 @@ class MySekaiCommonNoticeCell
     B34:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B59;
 
     B35:
         if (x0 == 0) goto B57;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B57;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B60;
 
-    B38:
+    B66:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B18;
+        if (w0 == 0) goto B61;
 
     B39:
         if (x0 == 0) goto B57;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B57;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B62;
 
-    B42:
+    B68:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B20;
@@ -153,12 +153,12 @@ class MySekaiCommonNoticeCell
         UnresolvedCall();
 
     B48:
-        if (w8 != 0) goto B50;
+        if (w8 != 0) goto B70;
         UnresolvedCall();
 
-    B50:
+    B70:
 
-    B51:
+    B71:
         TailCall(CP.LogUtility.LogError);
 
     B52:
@@ -193,10 +193,10 @@ class MySekaiCommonNoticeCell
         // Async call: UnityEngine.RectTransform.set_sizeDelta x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
         // Generated implementations: 2, 1428 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -230,13 +230,13 @@ class MySekaiCommonNoticeCell
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B5;
+        if (x19 == 0) goto B16;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B5;
+        if (ArmCondition.LO) goto B16;
         // cmp x9, x8
         if (ArmCondition.EQ) goto B6;
 
-    B5:
+    B16:
         return;
 
     B6:
@@ -247,11 +247,11 @@ class MySekaiCommonNoticeCell
         CallIndirect(x9);
         UnresolvedCall();
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B10:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -260,7 +260,7 @@ class MySekaiCommonNoticeCell
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
 
-    B14:
+    B18:
         TailCall(Sekai.Mysekai.MySekaiCommonNoticeCell.LoadFromAtlas);
 
     B11:

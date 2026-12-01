@@ -37,14 +37,14 @@ class MyListEditStateBase
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B16;
 
-    B7:
-        if (w8 == 0) goto B17;
+    B24:
+        if (w9 == 0) goto B27;
         MusicUtility.GetMyList(/* … */);
         if (x0 == 0) goto B18;
 
     B9:
-        if (w8 == 0) goto B19;
-        if (x21 != 0) goto B23;
+        if (w8 == 0) goto B28;
+        if (x1 != 0) goto B30;
         goto B20;
 
     B12:
@@ -60,12 +60,12 @@ class MyListEditStateBase
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x8 != 0) goto B7;
+        if (x8 != 0) goto B24;
 
     B16:
         UnresolvedCall();
 
-    B17:
+    B27:
         UnresolvedCall();
         MusicUtility.GetMyList(/* … */);
         if (x0 != 0) goto B9;
@@ -73,20 +73,20 @@ class MyListEditStateBase
     B18:
         TailCall(System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>);
 
-    B19:
+    B28:
         UnresolvedCall();
-        if (x21 != 0) goto B23;
+        if (x1 != 0) goto B30;
 
     B20:
-        if (w9 != 0) goto B22;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B22:
+    B29:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B23:
+    B30:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.SequenceEqual<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
@@ -262,14 +262,14 @@ class MyListEditStateBase
     B2:
         MyList.State.MyListEditStateBase.IsEdited(/* … */);
         if (w0 == 0) goto B7;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x21 == 0) goto B8;
         TailCall(Unresolved);
 
     B7:
@@ -301,14 +301,14 @@ class MyListEditStateBase
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B16;
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B8:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B16;
+        if (x21 == 0) goto B16;
         UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B16;

@@ -20,7 +20,8 @@ class MasterAreaModel
         if (x1 == 0) goto B21;
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         if (x8 == 0) goto B21;
-        if (w9 == 0) goto B8;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B8;
         AreaUtility.GetGroupAreas(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B8;
@@ -102,10 +103,10 @@ class MasterAreaModel
 
     public string get_AssetBundleName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -125,19 +126,19 @@ class MasterAreaModel
 
     public long get_EndAt()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_GroupId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -149,19 +150,19 @@ class MasterAreaModel
 
     public int get_Id()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsBaseArea()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -185,12 +186,14 @@ class MasterAreaModel
         // cmp w8, #1
         if (ArmCondition.NE) goto B9;
         if (x20 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         if (w8 == 0) goto B6;
+
+    B9:
         return Result();
 
     B6:
@@ -200,25 +203,22 @@ class MasterAreaModel
         // cmp x8, #0
         return Result();
 
-    B9:
-        return Result();
-
     B10:
         UnresolvedCall();
     }
 
     public bool get_IsLimitedArea()
     {
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B8;
         // cmp x9, #1
-        if (ArmCondition.LT) goto B3;
+        if (ArmCondition.LT) goto B7;
         // cmp x8, #0
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -264,37 +264,37 @@ class MasterAreaModel
 
     public string get_Label()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_Name()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_ReleaseConditionId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_Seq()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -322,10 +322,10 @@ class MasterAreaModel
 
     public long get_StartAt()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -336,10 +336,10 @@ class MasterAreaModel
 
     public string get_SubName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -364,10 +364,10 @@ class MasterAreaModel
 
     public string get_areaType()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

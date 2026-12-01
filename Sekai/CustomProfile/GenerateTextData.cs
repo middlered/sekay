@@ -58,17 +58,21 @@ class GenerateTextData
         if (ArmCondition.NE) goto B11;
         // cmp w8, w9
         if (ArmCondition.NE) goto B11;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B5:
+    B16:
         // fcmp s0, s1
         // fcmp s2, s0
         // fcmp s2, s1
         if (ArmCondition.PL) goto B11;
-        // fcmp s3, s4
-        // fcmp s3, s0
-        // fcmp s1, s3
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        // fcmp s1, s2
+        // fcmp s1, s0
+        // fcmp s2, s1
         if (ArmCondition.PL) goto B11;
         // fcmp s3, s4
         // fcmp s3, s0

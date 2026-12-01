@@ -64,7 +64,7 @@ class UIPartsHonorImageViewModel
 
     public string GetAssetBundleName()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -114,7 +114,7 @@ class UIPartsHonorImageViewModel
 
     public HonorRarity GetHonorRarity()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -125,12 +125,12 @@ class UIPartsHonorImageViewModel
     B2:
         if (x0 == 0) goto B15;
         _ = MasterHonor.Rarity;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B5:
+    B17:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         if (x0 == 0) goto B15;
         _ = MasterHonor.Rarity;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -266,10 +266,10 @@ class UIPartsHonorImageViewModel
 
     public string get_MasterHonorAssetBundleName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

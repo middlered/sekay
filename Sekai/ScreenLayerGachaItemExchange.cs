@@ -111,7 +111,7 @@ class ScreenLayerGachaItemExchange
 
     private UniTask CheckUpdateSuiteUser()
     {
-        // Async MoveNext: 2320 bytes, 124 blocks, 50 conditional branches.
+        // Async MoveNext: 2280 bytes, 121 blocks, 47 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -127,11 +127,11 @@ class ScreenLayerGachaItemExchange
         // Async call: System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 6, 2604 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 2564 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -141,7 +141,7 @@ class ScreenLayerGachaItemExchange
 
     private void CreateItemList(MasterGachaCeilExchangeSummary masterSummary)
     {
-        // Generated implementations: 3, 152 bytes total.
+        // Generated implementations: 3, 148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -195,15 +195,15 @@ class ScreenLayerGachaItemExchange
 
     B15:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B51;
         UnresolvedCall();
 
-    B17:
-        if (x21 != 0) goto B21;
-        if (w9 != 0) goto B20;
+    B51:
+        if (x20 != 0) goto B21;
+        if (w9 != 0) goto B53;
         UnresolvedCall();
 
-    B20:
+    B53:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -291,7 +291,7 @@ class ScreenLayerGachaItemExchange
 
     private GachaItemExchangeCell.ViewData CreateViewData(MasterGachaCeilExchange exchange, MasterGachaCeilExchangeSummary summary)
     {
-        // Generated implementations: 8, 716 bytes total.
+        // Generated implementations: 8, 700 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -491,12 +491,12 @@ class ScreenLayerGachaItemExchange
     B67:
 
     B68:
-        if ((w9 & (1UL << 0)) != 0) goto B71;
+        if ((w9 & (1UL << 0)) != 0) goto B90;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B72;
         goto B73;
 
-    B71:
+    B90:
         if ((w9 & (1UL << 0)) != 0) goto B73;
 
     B72:
@@ -527,14 +527,13 @@ class ScreenLayerGachaItemExchange
         if (x0 == 0) goto B88;
         UserDataManager.GetUserMysekaiFixture(/* … */);
         // cmp x0, #0
-        goto B86;
+        goto B91;
 
     B84:
 
     B85:
 
-    B86:
-        // cmp w25, #0
+    B91:
         UnresolvedCall();
         CallConstructor<GachaItemExchangeCell.ViewData>(/* … */);
 
@@ -662,12 +661,12 @@ class ScreenLayerGachaItemExchange
     B9:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -729,25 +728,25 @@ class ScreenLayerGachaItemExchange
 
     B33:
         UnresolvedCall();
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
 
-    B41:
+    B46:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B21;
         UnresolvedCall();
 
-    B44:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -764,7 +763,7 @@ class ScreenLayerGachaItemExchange
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 2708 bytes, 180 blocks, 72 conditional branches.
+        // Async MoveNext: 2616 bytes, 173 blocks, 65 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource..ctor x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource.TrySetResult x1
@@ -779,11 +778,11 @@ class ScreenLayerGachaItemExchange
         // Async call: Sekai.ScreenManager.get_Instance x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2836 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2744 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -794,7 +793,7 @@ class ScreenLayerGachaItemExchange
 
     private void OnClickCell(GachaItemExchangeCell cell)
     {
-        // Async MoveNext: 1720 bytes, 117 blocks, 43 conditional branches.
+        // Async MoveNext: 1712 bytes, 116 blocks, 42 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.GachaItemExchangeConfirmDialog.Setup x1
         // Async call: Sekai.MasterDataManager.GetMasterResourceBox x1
@@ -805,11 +804,11 @@ class ScreenLayerGachaItemExchange
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Action..ctor x2
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 2, 1732 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1724 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -820,7 +819,7 @@ class ScreenLayerGachaItemExchange
 
     private void OnClickDialogOK()
     {
-        // Async MoveNext: 3192 bytes, 218 blocks, 80 conditional branches.
+        // Async MoveNext: 3104 bytes, 211 blocks, 74 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.GachaItemExchangeConfirmDialog.get_SubstituteCostCount x1
@@ -840,11 +839,11 @@ class ScreenLayerGachaItemExchange
         // Async call: System.Action..ctor x1
         // Async call: System.String.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 3, 3380 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3288 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -931,10 +930,10 @@ class ScreenLayerGachaItemExchange
     B10:
         // cmp w0, #0x102
         if (ArmCondition.EQ) goto B15;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         if (x0 == 0) goto B16;
         OutGameController.PlayBgm(/* … */);
 
@@ -947,12 +946,12 @@ class ScreenLayerGachaItemExchange
 
     private UniTask OnFinishedExchangeResultDialog()
     {
-        // Async MoveNext: 1792 bytes, 105 blocks, 48 conditional branches.
-        // Generated implementations: 2, 1804 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1704 bytes, 99 blocks, 42 conditional branches.
+        // Generated implementations: 2, 1716 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -983,7 +982,7 @@ class ScreenLayerGachaItemExchange
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B5;
+        if (x21 == 0) goto B5;
         UserDataManager.add_OnUpdateGachaCeilItem(/* … */);
         UnresolvedCall();
         CallConstructor<Service.GachaItemExchangeDataService>(/* … */);
@@ -1013,10 +1012,10 @@ class ScreenLayerGachaItemExchange
 
     protected override void OnSelectTabCell(GachaExchangeTabCellData tabCellData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         ScreenLayerExchangeBase<object>.OnSelectTabCell(/* … */);
         TailCall(Sekai.ScreenLayerGachaItemExchange.UpdateSelectTabCellDataRelation);
     }
@@ -1073,15 +1072,15 @@ class ScreenLayerGachaItemExchange
         if (x19 == 0) goto B16;
         UnityEngine.RectTransform.set_anchorMin(/* … */);
         UnityEngine.RectTransform.set_anchorMax(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B11:
+    B18:
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B13:
+    B19:
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         TailCall(UnityEngine.Transform.set_localScale);
 
@@ -1099,17 +1098,17 @@ class ScreenLayerGachaItemExchange
 
     public override void OnWillExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         UserDataManager.remove_OnUpdateGachaCeilItem(/* … */);
         TailCall(Sekai.ScreenLayerExchangeBase<object>.OnWillExit);
 
@@ -1133,12 +1132,12 @@ class ScreenLayerGachaItemExchange
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1215,12 +1214,12 @@ class ScreenLayerGachaItemExchange
     B10:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -1256,23 +1255,23 @@ class ScreenLayerGachaItemExchange
 
     B26:
         UnresolvedCall();
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
 
-    B32:
+    B37:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B22;
         UnresolvedCall();
 
-    B35:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1314,7 +1313,7 @@ class ScreenLayerGachaItemExchange
 
     protected override void SetupLeftTab()
     {
-        // Generated implementations: 4, 392 bytes total.
+        // Generated implementations: 4, 384 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1335,7 +1334,7 @@ class ScreenLayerGachaItemExchange
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B20;
+        if (x21 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
         if (x1 != 0) goto B8;
         if (x8 == 0) goto B20;
@@ -1347,24 +1346,24 @@ class ScreenLayerGachaItemExchange
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B20;
         UnresolvedCall();
-        if (w8 == 0) goto B12;
-        if (x23 != 0) goto B16;
+        if (w8 == 0) goto B24;
+        if (x1 != 0) goto B26;
         goto B13;
 
-    B12:
+    B24:
         UnresolvedCall();
-        if (x23 != 0) goto B16;
+        if (x1 != 0) goto B26;
 
     B13:
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B15:
+    B25:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B26:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B20;
@@ -1384,7 +1383,7 @@ class ScreenLayerGachaItemExchange
 
     private UniTask ShowGetAvatarAccessoryDialog()
     {
-        // Async MoveNext: 3452 bytes, 212 blocks, 88 conditional branches.
+        // Async MoveNext: 3368 bytes, 206 blocks, 82 conditional branches.
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x3
         // Async call: Sekai.DialogUtility.ShowGetResourceDialogAsync x3
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
@@ -1396,11 +1395,11 @@ class ScreenLayerGachaItemExchange
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x3
-        // Generated implementations: 2, 3464 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3380 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1410,18 +1409,18 @@ class ScreenLayerGachaItemExchange
 
     private UniTask ShowGetCostumeDialog()
     {
-        // Async MoveNext: 1372 bytes, 82 blocks, 34 conditional branches.
+        // Async MoveNext: 1360 bytes, 81 blocks, 33 conditional branches.
         // Async call: Sekai.CostumeUtility.SortCostumeReward x1
         // Async call: Sekai.DialogUtility.ShowGetCostumeDialog x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x2
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 3, 1472 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1460 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1441,17 +1440,12 @@ class ScreenLayerGachaItemExchange
 
     B2:
         if (x8 == 0) goto B4;
-        if (w9 == 0) goto B5;
-
-    B4:
-        return;
-
-    B5:
+        if ((w9 & (1UL << 0)) != 0) goto B4;
         ScreenLayerGachaItemExchange.CreateItemList(/* … */);
         if (x8 == 0) goto B36;
         if (x0 == 0) goto B37;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -1523,7 +1517,9 @@ class ScreenLayerGachaItemExchange
         UI.CustomTextMesh.SetWordingText(/* … */);
         if (x0 == 0) goto B4;
         ScreenLayerHeader.InitializeExtension(/* … */);
-        goto B4;
+
+    B4:
+        return;
 
     B36:
         UnresolvedCall();

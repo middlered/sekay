@@ -51,7 +51,7 @@ class MusicSelectListView
 
     private void CheckChangedCenterCell()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -139,17 +139,17 @@ class MusicSelectListView
 
     B2:
         MusicSelectListView.InitHighlightListViewItem(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UnityEngine.Object.GetInstanceID(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         DG.Tweening.DOTween.Kill(/* … */);
         UI.ListView.RefreshListViewItemAll(/* … */);
         return;
@@ -157,17 +157,17 @@ class MusicSelectListView
 
     public override UniTask ExecuteShuffleAsync(float power = 100000, CancellationToken ct)
     {
-        // Async MoveNext: 1712 bytes, 130 blocks, 42 conditional branches.
+        // Async MoveNext: 1712 bytes, 132 blocks, 46 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x4
         // Async call: Sekai.UI.ListView.IsHorizontal x1
         // Async call: Sekai.UI.ListView.IsVertical x1
         // Async call: Sekai.UI.ListView.StartSnap x2
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x4
-        // Generated implementations: 5, 7120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 7024 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -176,12 +176,12 @@ class MusicSelectListView
         return Result();
     }
 
-    Cysharp_Threading_Tasks_UniTask_o Sekai_MusicSelectListView__ExecuteShuffleAsync___Il2CppFullySharedGenericType_ (Sekai_MusicSelectListView_o* __this, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o listViewItem, float power, System_Threading_CancellationToken_o ct, const MethodInfo_1CB0178* method) // Native signature
+    Cysharp_Threading_Tasks_UniTask_o Sekai_MusicSelectListView__ExecuteShuffleAsync___Il2CppFullySharedGenericType_ (Sekai_MusicSelectListView_o* __this, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o listViewItem, float power, System_Threading_CancellationToken_o ct, const MethodInfo_43B5338* method) // Native signature
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -227,7 +227,7 @@ class MusicSelectListView
     protected override void ExecuteSnapStartAction()
     {
         UI.RepeatListVew.ExecuteSnapStartAction(/* … */);
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -252,10 +252,10 @@ class MusicSelectListView
 
     private string GetHighlightListViewItemTweenId()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnityEngine.Object.GetInstanceID(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
@@ -271,8 +271,8 @@ class MusicSelectListView
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B19;
 
-    B3:
-        if (x21 == 0) goto B20;
+    B21:
+        if (x20 == 0) goto B20;
         if (x0 == 0) goto B20;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B20;
@@ -305,7 +305,7 @@ class MusicSelectListView
     B18:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B21;
 
     B19:
         return;
@@ -346,10 +346,10 @@ class MusicSelectListView
         if (x0 == 0) goto B23;
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B23;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B13:
+    B11:
         if (w8 != 0) goto B15;
         UnresolvedCall();
 
@@ -360,7 +360,7 @@ class MusicSelectListView
         UnityEngine.Material.SetVector(/* … */);
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B23;
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
     B20:
@@ -386,10 +386,10 @@ class MusicSelectListView
 
     private void OnClickSelectedCell(MusicSelectListCell cell)
     {
-        if (w8 == 0) goto B2;
+        if (w8 == 0) goto B7;
         return;
 
-    B2:
+    B7:
         MusicSelectListView.EndHighlightListViewItem(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -416,8 +416,6 @@ class MusicSelectListView
         if (x19 == 0) goto B8;
         // cmp w10, w9
         if (ArmCondition.LO) goto B7;
-        // cmp x10, x1
-        if (ArmCondition.NE) goto B7;
         // cmp x8, x1
         if (ArmCondition.NE) goto B7;
         TailCall(Unresolved);
@@ -432,7 +430,8 @@ class MusicSelectListView
     public override void OnPointerDown(PointerEventData pointerEventData)
     {
         UI.RepeatListVew.OnPointerDown(/* … */);
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         // cmp w8, #2
         if (ArmCondition.NE) goto B3;
         goto B4;
@@ -455,7 +454,7 @@ class MusicSelectListView
 
     public void ResetScrollVelocity()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -482,12 +481,12 @@ class MusicSelectListView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -564,7 +563,7 @@ class MusicSelectListView
 
     private IEnumerator SnapSelectedCell(MusicSelectListCell cell)
     {
-        // Generated implementations: 6, 1420 bytes total.
+        // Generated implementations: 6, 1416 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -681,8 +680,8 @@ class MusicSelectListView
         if (x0 == 0) goto B62;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B34;
-        // cmp x10, x9
-        // cmp x10, x9
+        // cmp x9, x8
+        // cmp x9, x8
         UnresolvedCall();
         if (x8 != 0) goto B35;
         goto B62;
@@ -905,12 +904,12 @@ class MusicSelectListView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

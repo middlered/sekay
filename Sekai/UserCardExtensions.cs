@@ -27,7 +27,6 @@ class UserCardExtensions
         if (ArmCondition.NE) goto B4;
         UserCardExtensions.UserCardEpisodeFirst(/* … */);
         if (x0 == 0) goto B10;
-        // cmp w8, #0
         goto B5;
 
     B4:
@@ -36,14 +35,12 @@ class UserCardExtensions
         UserCardExtensions.UserCardEpisodeSecond(/* … */);
         if (x0 == 0) goto B10;
         // cmp w8, #3
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B13;
         UserCardExtensions.UserCardEpisodeSecond(/* … */);
         if (x0 == 0) goto B10;
-        // cmp w8, #0
         return Result();
 
-    B9:
-        // cmp w8, #0
+    B13:
         return Result();
 
     B10:
@@ -63,7 +60,7 @@ class UserCardExtensions
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B5:
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B6:
         UnresolvedCall();
@@ -73,7 +70,7 @@ class UserCardExtensions
     B8:
         if ((w9 & (1UL << 0)) == 0) goto B6;
 
-    B9:
+    B19:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -114,7 +111,7 @@ class UserCardExtensions
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B5:
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B6:
         UnresolvedCall();
@@ -124,7 +121,7 @@ class UserCardExtensions
     B8:
         if ((w9 & (1UL << 0)) == 0) goto B6;
 
-    B9:
+    B19:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:

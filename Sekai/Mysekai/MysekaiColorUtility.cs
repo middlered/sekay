@@ -14,12 +14,12 @@ class MysekaiColorUtility
     public static Color Lerp(Color a, Color b, float t)
     {
         _ = UnityEngine.QualitySettings.activeColorSpace;
-        if (w0 == 0) goto B2;
+        if (w0 == 0) goto B4;
         // fcmp s9, s0
         // fcmp s9, #0.0
-        goto B3;
+        goto B5;
 
-    B2:
+    B4:
         UnityEngine.Mathf.GammaToLinearSpace(/* … */);
         UnityEngine.Mathf.GammaToLinearSpace(/* … */);
         UnityEngine.Mathf.GammaToLinearSpace(/* … */);
@@ -32,7 +32,7 @@ class MysekaiColorUtility
         UnityEngine.Mathf.LinearToGammaSpace(/* … */);
         UnityEngine.Mathf.LinearToGammaSpace(/* … */);
 
-    B3:
+    B5:
         return Result();
     }
 

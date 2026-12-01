@@ -44,24 +44,24 @@ class CharacterManager
         if (x21 == 0) goto B31;
         // cmp w8, #1
         if (x19 == 0) goto B21;
-        if (ArmCondition.LT) goto B28;
-        goto B7;
+        if (ArmCondition.LT) goto B40;
+        goto B36;
 
-    B6:
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B28;
+    B35:
+        // cmp w23, w8
+        if (ArmCondition.GE) goto B40;
 
-    B7:
-        if (x24 == 0) goto B31;
+    B36:
+        if (x25 == 0) goto B31;
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B35;
         goto B12;
 
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B35;
 
     B12:
         if (x0 == 0) goto B31;
@@ -70,20 +70,20 @@ class CharacterManager
         _ = UnityEngine.Object.name;
         Core.Streaming.StreamingLivePerformanceController.BindMotionTimeline(/* … */);
         if (x8 == 0) goto B31;
-        if (x24 == 0) goto B6;
+        if (x25 == 0) goto B35;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B35;
 
     B18:
         if (x20 == 0) goto B31;
         _ = UnityEngine.Object.name;
         Core.Streaming.StreamingLivePerformanceController.BindTimeline(/* … */);
-        // cmp w25, w8
+        // cmp w26, w8
         if (ArmCondition.LT) goto B18;
-        goto B6;
+        goto B35;
 
     B21:
-        if (ArmCondition.LT) goto B28;
+        if (ArmCondition.LT) goto B40;
 
     B23:
         if (x24 == 0) goto B31;
@@ -96,7 +96,7 @@ class CharacterManager
         // cmp w20, w8
         if (ArmCondition.LT) goto B23;
 
-    B28:
+    B40:
         return;
 
     B29:
@@ -160,7 +160,7 @@ class CharacterManager
 
     private IEnumerator CreateReservedCharacter(List<CharacterManager.ReservedCharacterData> reservedCharacterList, float preloadReserveFirstCharacterDelay, float preloadReserveCharacterInterval)
     {
-        // Generated implementations: 7, 1900 bytes total.
+        // Generated implementations: 7, 1924 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -337,22 +337,22 @@ class CharacterManager
         UnresolvedCall();
         _ = Core.Streaming.CharacterManager.IsEmptySpawnCharacter;
         if (w0 == 0) goto B70;
-        if (x20 == 0) goto B71;
-        goto B60;
+        if (x0 == 0) goto B71;
+        goto B75;
 
-    B59:
+    B74:
         Live.ModelUtility.UnloadMusicItemModel(/* … */);
-        if (x20 == 0) goto B71;
+        if (x0 == 0) goto B71;
 
-    B60:
-        // cmp w21, w8
-        if (ArmCondition.GE) goto B63;
+    B75:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B77;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B59;
+        if (w8 != 0) goto B74;
         UnresolvedCall();
-        goto B59;
+        goto B74;
 
-    B63:
+    B77:
         UnresolvedCall();
         if (w0 == 0) goto B66;
         // cmp w2, #1
@@ -393,19 +393,19 @@ class CharacterManager
 
     public MotionStreamingCharacterBase GetCharacter(int characterIndex)
     {
-        if (x8 == 0) goto B6;
-        if ((w1 & (1UL << 31)) != 0) goto B5;
+        if (x8 == 0) goto B5;
+        if ((w1 & (1UL << 31)) != 0) goto B9;
         // cmp w9, w1
-        if (ArmCondition.LE) goto B5;
-        if (x8 == 0) goto B7;
+        if (ArmCondition.LE) goto B9;
+        if (x8 == 0) goto B10;
+
+    B9:
+        return Result();
 
     B5:
         return Result();
 
-    B6:
-        return Result();
-
-    B7:
+    B10:
         UnresolvedCall();
     }
 
@@ -513,12 +513,12 @@ class CharacterManager
     B6:
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -668,30 +668,32 @@ class CharacterManager
         if (x8 == 0) goto B15;
         // cmp w9, w1
         if (ArmCondition.LE) goto B15;
-        // cmp w9, w20
+        // cmp w9, w19
         if (ArmCondition.LS) goto B16;
-        if (x22 == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B6;
+        if (x20 == 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if (x8 == 0) goto B15;
 
-    B6:
-        // cmp w9, w20
+    B22:
+        // cmp w9, w19
         if (ArmCondition.LE) goto B15;
         if (ArmCondition.LS) goto B16;
         if (x8 == 0) goto B17;
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B11:
+    B24:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B15;
-        if (x19 == 0) goto B15;
-        if (x0 == 0) goto B15;
-        TailCall(Sekai.Streaming.StreamingLiveData.CharacterCostumeData.IsEqualsCostume);
+        if ((w0 & (1UL << 0)) == 0) goto B25;
 
     B15:
         return Result();
+
+    B25:
+        if (x21 == 0) goto B15;
+        if (x0 == 0) goto B15;
+        TailCall(Sekai.Streaming.StreamingLiveData.CharacterCostumeData.IsEqualsCostume);
 
     B16:
         UnresolvedCall();
@@ -704,13 +706,14 @@ class CharacterManager
     {
         if (x8 == 0) goto B5;
         // cmp w9, w1
-        if (ArmCondition.LE) goto B5;
+        if (ArmCondition.LE) goto B9;
         if (ArmCondition.LS) goto B6;
         if (x8 == 0) goto B7;
-        // cmp w8, #0
-        return Result();
 
     B5:
+        return Result();
+
+    B9:
         return Result();
 
     B6:
@@ -753,50 +756,50 @@ class CharacterManager
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B96;
         System.Array.Copy(/* … */);
-        if (x20 == 0) goto B77;
+        if (x20 == 0) goto B96;
         System.Array.Copy(/* … */);
         if (w21 == 0) goto B48;
-        if (x8 == 0) goto B77;
-        if (x9 == 0) goto B76;
-        if (x10 == 0) goto B76;
+        if (x8 == 0) goto B96;
+        if (x9 == 0) goto B77;
+        if (x10 == 0) goto B77;
         // cmp x9, #1
-        if (ArmCondition.EQ) goto B76;
-        // cmp x10, #2
-        if (ArmCondition.LO) goto B76;
+        if (ArmCondition.EQ) goto B77;
+        // cmp x10, #1
+        if (ArmCondition.EQ) goto B77;
         // cmp x9, #2
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B77;
         // cmp x10, #3
-        if (ArmCondition.LO) goto B76;
+        if (ArmCondition.LO) goto B77;
         // cmp x9, #3
-        if (ArmCondition.EQ) goto B76;
-        // cmp x10, #4
-        if (ArmCondition.LO) goto B76;
+        if (ArmCondition.EQ) goto B77;
+        // cmp x10, #3
+        if (ArmCondition.EQ) goto B77;
         // cmp x9, #4
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B77;
         // cmp x10, #5
-        if (ArmCondition.LO) goto B76;
+        if (ArmCondition.LO) goto B77;
         // cmp x9, #5
-        if (ArmCondition.EQ) goto B76;
-        // cmp x10, #6
-        if (ArmCondition.LO) goto B76;
+        if (ArmCondition.EQ) goto B77;
+        // cmp x10, #5
+        if (ArmCondition.EQ) goto B77;
         // cmp x9, #6
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B77;
         // cmp x10, #7
-        if (ArmCondition.LO) goto B76;
+        if (ArmCondition.LO) goto B77;
         // cmp x9, #7
-        if (ArmCondition.EQ) goto B76;
-        // cmp x10, #8
-        if (ArmCondition.LO) goto B76;
+        if (ArmCondition.EQ) goto B77;
+        // cmp x10, #7
+        if (ArmCondition.EQ) goto B77;
         // cmp x9, #8
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B77;
         // cmp x10, #9
-        if (ArmCondition.LO) goto B76;
+        if (ArmCondition.LO) goto B77;
         // cmp x9, #9
-        if (ArmCondition.EQ) goto B76;
-        // cmp x10, #0xa
-        if (ArmCondition.LO) goto B76;
+        if (ArmCondition.EQ) goto B77;
+        // cmp x10, #9
+        if (ArmCondition.EQ) goto B77;
         // cmp w9, w10
         if (ArmCondition.NE) goto B36;
         // cmp w9, w10
@@ -819,22 +822,22 @@ class CharacterManager
         if (ArmCondition.EQ) goto B75;
 
     B36:
-        if (x1 == 0) goto B62;
+        if (x1 == 0) goto B93;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B62;
-        if (x0 == 0) goto B77;
+        if (x8 == 0) goto B93;
+        if (x0 == 0) goto B96;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B40:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B60;
-        if ((w9 & (1UL << 0)) != 0) goto B44;
+        if ((w9 & (1UL << 0)) != 0) goto B92;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B45;
         goto B46;
 
-    B44:
+    B92:
         if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B45:
@@ -850,26 +853,26 @@ class CharacterManager
 
     B48:
         Core.Streaming.CharacterManager.UnloadReservedCharacter(/* … */);
-        if (x8 == 0) goto B77;
-        if (x9 == 0) goto B76;
+        if (x8 == 0) goto B96;
+        if (x9 == 0) goto B77;
         // cmp x9, #1
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B77;
         // cmp x9, #2
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B77;
         // cmp x9, #3
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B77;
         // cmp x9, #4
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B77;
         // cmp x9, #5
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B77;
         // cmp x9, #6
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B77;
         // cmp x9, #7
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B77;
         // cmp x9, #8
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B77;
         // cmp x9, #9
-        if (ArmCondition.EQ) goto B76;
+        if (ArmCondition.EQ) goto B77;
         goto B75;
 
     B60:
@@ -878,11 +881,14 @@ class CharacterManager
     B61:
         UnresolvedCall();
 
-    B62:
+    B93:
         Core.Streaming.CharacterManager.UnloadReservedCharacter(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         goto B64;
+
+    B94:
+        UnresolvedCall();
 
     B63:
         // cmp x23, #0xa
@@ -890,22 +896,23 @@ class CharacterManager
 
     B64:
         // cmp x23, x8
-        if (ArmCondition.HS) goto B76;
+        if (ArmCondition.HS) goto B77;
         // cmn w24, #1
         if (ArmCondition.EQ) goto B63;
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B96;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B96;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Core.Streaming.CharacterManager.IsSpawnCharacter(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x25 == 0) goto B77;
+        if (x25 == 0) goto B96;
         UnresolvedCall();
-        if (x22 == 0) goto B77;
+        if (x22 != 0) goto B94;
+
+    B96:
         UnresolvedCall();
-        goto B63;
 
     B72:
         if ((w8 & (1UL << 0)) != 0) goto B74;
@@ -921,9 +928,6 @@ class CharacterManager
 
     B75:
         return;
-
-    B76:
-        UnresolvedCall();
 
     B77:
         UnresolvedCall();
@@ -1010,9 +1014,9 @@ class CharacterManager
         if (ArmCondition.GE) goto B25;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B12;
+        if (x23 == 0) goto B12;
         UnresolvedCall();
-        if (x27 == 0) goto B12;
+        if (x25 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.LT) goto B15;
 
@@ -1022,7 +1026,7 @@ class CharacterManager
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B12;
         UnresolvedCall();
-        // cmp x24, x8
+        // cmp x23, x8
         if (ArmCondition.LT) goto B21;
         goto B15;
 
@@ -1033,40 +1037,40 @@ class CharacterManager
         if (x11 == 0) goto B55;
         // cmp x10, #1
         if (ArmCondition.EQ) goto B55;
-        // cmp x11, #2
-        if (ArmCondition.LO) goto B55;
+        // cmp x11, #1
+        if (ArmCondition.EQ) goto B55;
         // cmp x10, #2
         if (ArmCondition.EQ) goto B55;
         // cmp x11, #3
         if (ArmCondition.LO) goto B55;
         // cmp x10, #3
         if (ArmCondition.EQ) goto B55;
-        // cmp x11, #4
-        if (ArmCondition.LO) goto B55;
+        // cmp x11, #3
+        if (ArmCondition.EQ) goto B55;
         // cmp x10, #4
         if (ArmCondition.EQ) goto B55;
         // cmp x11, #5
         if (ArmCondition.LO) goto B55;
         // cmp x10, #5
         if (ArmCondition.EQ) goto B55;
-        // cmp x11, #6
-        if (ArmCondition.LO) goto B55;
+        // cmp x11, #5
+        if (ArmCondition.EQ) goto B55;
         // cmp x10, #6
         if (ArmCondition.EQ) goto B55;
         // cmp x11, #7
         if (ArmCondition.LO) goto B55;
         // cmp x10, #7
         if (ArmCondition.EQ) goto B55;
-        // cmp x11, #8
-        if (ArmCondition.LO) goto B55;
+        // cmp x11, #7
+        if (ArmCondition.EQ) goto B55;
         // cmp x10, #8
         if (ArmCondition.EQ) goto B55;
         // cmp x11, #9
         if (ArmCondition.LO) goto B55;
         // cmp x10, #9
         if (ArmCondition.EQ) goto B55;
-        // cmp x11, #0xa
-        if (ArmCondition.LO) goto B55;
+        // cmp x11, #9
+        if (ArmCondition.EQ) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B59;
@@ -1144,11 +1148,11 @@ class CharacterManager
         if (x22 == 0) goto B33;
         UnresolvedCall();
         Core.Streaming.CharacterManager.GetReservedCharacter(/* … */);
-        if (x0 != 0) goto B17;
+        if (x0 != 0) goto B36;
         Core.Streaming.CharacterManager.InternalSpawnCharacter(/* … */);
         if (x0 == 0) goto B33;
 
-    B17:
+    B36:
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
@@ -1377,12 +1381,12 @@ class CharacterManager
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B49;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B106;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B106:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1476,22 +1480,22 @@ class CharacterManager
         if ((w0 & (1UL << 0)) == 0) goto B67;
         _ = Core.Streaming.CharacterManager.IsEmptyReservedCharacter;
         if (w0 == 0) goto B67;
-        if (x20 == 0) goto B75;
-        goto B55;
+        if (x0 == 0) goto B75;
+        goto B109;
 
-    B54:
+    B108:
         Live.ModelUtility.UnloadMusicItemModel(/* … */);
-        if (x20 == 0) goto B75;
+        if (x0 == 0) goto B75;
 
-    B55:
-        // cmp w21, w8
-        if (ArmCondition.GE) goto B58;
+    B109:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B111;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B54;
+        if (w8 != 0) goto B108;
         UnresolvedCall();
-        goto B54;
+        goto B108;
 
-    B58:
+    B111:
         UnresolvedCall();
         if (w0 == 0) goto B61;
         // cmp w2, #1
@@ -1591,7 +1595,7 @@ class CharacterManager
 
     public bool UnspawnCharacter(int characterIndex, bool useFx)
     {
-        // Generated implementations: 2, 120 bytes total.
+        // Generated implementations: 2, 112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1614,42 +1618,42 @@ class CharacterManager
         if (ArmCondition.LE) goto B18;
         if (ArmCondition.LS) goto B38;
         if (x8 == 0) goto B37;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B41;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B42;
         goto B18;
 
-    B12:
+    B41:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B18;
 
-    B13:
-        if (x8 == 0) goto B37;
-        // cmp w9, w10
-        if (ArmCondition.GE) goto B19;
-        // cmp w9, w10
+    B42:
+        if (x9 == 0) goto B37;
+        // cmp w8, w10
+        if (ArmCondition.GE) goto B47;
+        // cmp w8, w10
         if (ArmCondition.HS) goto B38;
         if (x11 == 0) goto B37;
-        if (w11 == 0) goto B19;
+        if ((w11 & (1UL << 0)) == 0) goto B47;
 
     B18:
         return Result();
 
-    B19:
-        // cmp w9, w10
+    B47:
+        // cmp w8, w10
         if (ArmCondition.HS) goto B38;
-        if (x22 == 0) goto B37;
+        if (x23 == 0) goto B37;
         if (w21 == 0) goto B27;
         if (x0 == 0) goto B37;
         Streaming.MotionStreamingCharacterBase.PlayUnSpawnTween(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
-        if (w8 != 0) goto B25;
+        if (w9 != 0) goto B51;
         UnresolvedCall();
 
-    B25:
+    B51:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B34;
         return Result();
@@ -1657,10 +1661,10 @@ class CharacterManager
     B27:
         if (x0 == 0) goto B37;
         Streaming.MotionStreamingCharacterBase.ResetTween(/* … */);
-        if (w8 != 0) goto B30;
+        if (w9 != 0) goto B54;
         UnresolvedCall();
 
-    B30:
+    B54:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B33;
         if (x0 == 0) goto B37;
@@ -1702,28 +1706,26 @@ class CharacterManager
         if (ArmCondition.LE) goto B73;
         if (ArmCondition.LS) goto B75;
         if (x25 == 0) goto B74;
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B78;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
         goto B73;
 
-    B9:
+    B78:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B73;
 
     B10:
         if (x21 == 0) goto B74;
-        if (w8 == 0) goto B14;
-        if (x8 != 0) goto B16;
-        goto B74;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        goto B82;
 
     B14:
         if (x20 == 0) goto B74;
-        // cmp w8, #0
-        if (x8 == 0) goto B74;
 
-    B16:
+    B82:
+        if (x8 == 0) goto B74;
         UnresolvedCall();
         if (x0 == 0) goto B74;
         Core.VirtualLive.LockOnModule.CheckAndSwapTargetIfSameCharacter(/* … */);
@@ -1812,7 +1814,8 @@ class CharacterManager
         CallIndirect(x9);
         if ((w0 & (1UL << 0)) != 0) goto B67;
         if (x20 == 0) goto B74;
-        if (w8 == 0) goto B67;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B67;
         if (w8 != 0) goto B53;
         UnresolvedCall();
 
@@ -1847,7 +1850,7 @@ class CharacterManager
         CallIndirect(x9);
         if (w0 == 0) goto B71;
         if (x20 == 0) goto B74;
-        if (w8 != 0) goto B71;
+        if ((w8 & (1UL << 0)) != 0) goto B71;
         CallIndirect(x9);
 
     B71:
@@ -1886,12 +1889,12 @@ class CharacterManager
     B6:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1900,12 +1903,12 @@ class CharacterManager
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:

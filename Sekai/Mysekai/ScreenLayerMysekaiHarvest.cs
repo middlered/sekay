@@ -17,31 +17,27 @@ class ScreenLayerMysekaiHarvest
     B2:
         _ = Mysekai.HarvestUserDataManager.Instance;
         if (x0 == 0) goto B16;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         _ = Mysekai.HarvestUserDataManager.Instance;
         if (x0 == 0) goto B16;
-        if (w8 == 0) goto B8;
-        if (w8 != 0) goto B15;
-        goto B9;
-
-    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
-        if (w8 != 0) goto B15;
 
-    B9:
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         EventBreakTimeUtility.IsEventBreakPointOverMaxValueWithTimeDecrease(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B23;
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
     B12:
         UnityEngine.Object.FindObjectOfType<object>(/* … */);
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B23;
         if (x19 == 0) goto B16;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiNotice.NoticeEventBreakTimeMaxPoint);
 
-    B15:
+    B23:
         return;
 
     B16:
@@ -50,16 +46,16 @@ class ScreenLayerMysekaiHarvest
 
     public UniTask ClickHarvestButton(ToolDataModel selectToolData, MysekaiSiteHarvestFixtureType fixtureType, StaminaData staminaData, HarvestToolState harvestToolState = (HarvestToolState)3)
     {
-        // Async MoveNext: 1140 bytes, 72 blocks, 32 conditional branches.
+        // Async MoveNext: 1104 bytes, 69 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ClientConfig.Mysekai.get_BoostStaminaAnimationSpeed x1
         // Async call: Sekai.Mysekai.HarvestUtility.GetHarvestActionTime x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1116 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -96,10 +92,10 @@ class ScreenLayerMysekaiHarvest
 
     private void HideDashButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ActionButton.MysekaiDashActionButton.HideWithAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -131,21 +127,21 @@ class ScreenLayerMysekaiHarvest
         if (x0 == 0) goto B13;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B13;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B15;
 
     B7:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B10;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B15:
         UnresolvedCall();
-        goto B11;
+        goto B16;
 
     B10:
 
-    B11:
-        CallIndirect(x8);
+    B16:
+        CallIndirect(x9);
 
     B12:
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
@@ -211,12 +207,13 @@ class ScreenLayerMysekaiHarvest
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         Mysekai.ScreenLayerMysekaiHarvest.Setup(/* … */);
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
 
-    B2:
-        if (w8 != 0) goto B8;
+    B20:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B8;
 
     B3:
         if (w8 == 0) goto B10;
@@ -226,17 +223,18 @@ class ScreenLayerMysekaiHarvest
         if (x0 != 0) goto B11;
         goto B17;
 
-    B6:
+    B21:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Mysekai.ScreenLayerMysekaiHarvest.Setup(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
 
-    B7:
+    B22:
         UnresolvedCall();
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
 
     B8:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -392,24 +390,24 @@ class ScreenLayerMysekaiHarvest
 
     private void ShowDashButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ActionButton.MysekaiDashActionButton.ShowWithAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask ShowHarvestUI(ToolDataModel toolDataModel, int targetToolCount, MysekaiSiteHarvestFixtureType materialType, CancellationToken ct)
     {
-        // Async MoveNext: 1072 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1016 bytes, 66 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.HarvestActionButton.SetActive x1
         // Async call: Sekai.Mysekai.HarvestActionButton.UpdateToolIcon x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiHarvest.UpdateToolView x1
-        // Generated implementations: 2, 1084 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1028 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

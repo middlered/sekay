@@ -55,10 +55,10 @@ class MultiLiveMusicShuffleListCell
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         if (x0 == 0) goto B31;
         _ = TMPro.TMP_Text.rectTransform;
-        if (w8 != 0) goto B25;
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B25:
+    B34:
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         if (x0 == 0) goto B31;
         UI.UIPartsMarquee.set_EnableMarquee(/* … */);
@@ -128,7 +128,8 @@ class MultiLiveMusicShuffleListCell
 
     B2:
         if (x8 == 0) goto B8;
-        if (w9 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         SoundManager.PlaySEOneShot(/* … */);
@@ -160,10 +161,10 @@ class MultiLiveMusicShuffleListCell
 
     public void SetSelectingReferenceTween(TweenBase reference)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -242,8 +243,7 @@ class MultiLiveMusicShuffleListCell
         System.String.Format(/* … */);
         if (x22 == 0) goto B82;
         UI.UITextureLoader.Load(/* … */);
-        // cmp w23, #0
-        // ccmp w24, #0, #4, eq
+        // cmp w24, #0
         if (x0 == 0) goto B82;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B82;
@@ -255,10 +255,16 @@ class MultiLiveMusicShuffleListCell
         if (x0 == 0) goto B82;
         // cmp w24, #0
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w24 == 0) goto B52;
+        if (w24 == 0) goto B91;
+        if (x0 != 0) goto B33;
+        goto B82;
+
+    B91:
         if (x0 == 0) goto B82;
+
+    B33:
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w22 == 0) goto B54;
+        if (w22 == 0) goto B93;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B82;
         MasterDataManager.GetMasterMusicAll(/* … */);
@@ -292,8 +298,8 @@ class MultiLiveMusicShuffleListCell
 
     B47:
         AssetBundleNames.GetMusicJacketThumbnailName(/* … */);
-        if (w8 == 0) goto B76;
-        if (w8 == 0) goto B77;
+        if (w8 == 0) goto B96;
+        if ((w8 & (1UL << 0)) == 0) goto B77;
 
     B49:
         if (w8 == 0) goto B78;
@@ -302,41 +308,15 @@ class MultiLiveMusicShuffleListCell
         if (x21 != 0) goto B79;
         goto B82;
 
-    B52:
-        if (x0 == 0) goto B82;
-        UnityEngine.GameObject.SetActive(/* … */);
-
-    B54:
-        if (w23 == 0) goto B81;
-        if (w8 == 0) goto B60;
-        if (w8 != 0) goto B58;
+    B93:
+        if ((w8 & (1UL << 0)) == 0) goto B81;
+        if ((w8 & (1UL << 0)) == 0) goto B98;
+        if (w8 != 0) goto B95;
         UnresolvedCall();
 
-    B58:
+    B95:
         WordingManager.Get(/* … */);
-        if (x21 != 0) goto B61;
-        goto B82;
-
-    B60:
-        if (x21 == 0) goto B82;
-
-    B61:
-        CallIndirect(x9);
-        if (w8 == 0) goto B66;
-        if (w8 != 0) goto B64;
-        UnresolvedCall();
-
-    B64:
-        WordingManager.Get(/* … */);
-        if (x19 != 0) goto B67;
-        goto B82;
-
-    B66:
-        if (x19 == 0) goto B82;
-
-    B67:
-        CallIndirect(x9);
-        goto B81;
+        goto B99;
 
     B68:
         UnresolvedCall();
@@ -360,9 +340,9 @@ class MultiLiveMusicShuffleListCell
         UnresolvedCall();
         goto B45;
 
-    B76:
+    B96:
         UnresolvedCall();
-        if (w8 != 0) goto B49;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
 
     B77:
         UnresolvedCall();
@@ -376,6 +356,26 @@ class MultiLiveMusicShuffleListCell
         CallIndirect(x9);
         if (x0 == 0) goto B82;
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        goto B81;
+
+    B98:
+
+    B99:
+        if (x21 == 0) goto B82;
+        CallIndirect(x9);
+        if ((w8 & (1UL << 0)) == 0) goto B104;
+        if (w8 != 0) goto B103;
+        UnresolvedCall();
+
+    B103:
+        WordingManager.Get(/* … */);
+        goto B105;
+
+    B104:
+
+    B105:
+        if (x19 == 0) goto B82;
+        CallIndirect(x9);
 
     B81:
         return;
@@ -393,14 +393,14 @@ class MultiLiveMusicShuffleListCell
 
     private void UpdateTitleFittingShowArea()
     {
-        if (x8 == 0) goto B3;
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B8;
         TailCall(Sekai.UITextUtility.UpdateFittingShowAreaText);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -416,10 +416,10 @@ class MultiLiveMusicShuffleListCell
 
     public bool get_VisibleUnderLine()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

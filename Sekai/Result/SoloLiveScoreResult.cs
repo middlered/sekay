@@ -35,10 +35,10 @@ class SoloLiveScoreResult
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.Transform.get_localPosition x1
         // Generated implementations: 3, 856 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -49,17 +49,17 @@ class SoloLiveScoreResult
 
     public UniTask PlayStartAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1168 bytes, 68 blocks, 31 conditional branches.
+        // Async MoveNext: 1112 bytes, 65 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 2, 1180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -93,12 +93,14 @@ class SoloLiveScoreResult
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B36;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B38;
         if (x0 != 0) goto B17;
         goto B36;
 
-    B15:
-        if (w8 == 0) goto B18;
+    B38:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         if (x0 == 0) goto B36;
 
     B17:
@@ -107,7 +109,7 @@ class SoloLiveScoreResult
     B18:
         // cmp w8, w9
         if (ArmCondition.GE) goto B22;
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         if (x0 == 0) goto B36;
         // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
@@ -120,15 +122,14 @@ class SoloLiveScoreResult
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B36;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B28;
-        if (x0 != 0) goto B29;
-        goto B36;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
+        goto B43;
 
-    B28:
+    B42:
         // cmp w8, #0
-        if (x0 == 0) goto B36;
 
-    B29:
+    B43:
+        if (x0 == 0) goto B36;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B36;
         _ = UnityEngine.Component.gameObject;
@@ -196,7 +197,9 @@ class SoloLiveScoreResult
     B8:
         if (w8 == 0) goto B13;
         if (x0 != 0) goto B12;
-        goto B14;
+
+    B14:
+        UnresolvedCall();
 
     B11:
         if (x0 == 0) goto B14;
@@ -207,9 +210,7 @@ class SoloLiveScoreResult
 
     B13:
         if (x0 != 0) goto B12;
-
-    B14:
-        UnresolvedCall();
+        goto B14;
     }
 
     public void ShowScoreRank(ScoreRank scoreRank)
@@ -225,7 +226,7 @@ class SoloLiveScoreResult
         if (x0 == 0) goto B6;
         System.String.ToLower(/* … */);
         System.String.Concat(/* … */);
-        if (x20 == 0) goto B6;
+        if (x19 == 0) goto B6;
         AtlasImage.set_SpriteName(/* … */);
         return;
 

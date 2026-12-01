@@ -5,18 +5,12 @@ class RankLiveController
 {
     public RankLiveController()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        TailCall(Sekai.Core.BaseController..ctor);
+        TailCall(Sekai.Core.Live.BaseLiveController..ctor);
     }
 
     private LiveResultAnimationType GetLiveResultAnimationType()
@@ -32,9 +26,10 @@ class RankLiveController
         if (ArmCondition.EQ) goto B7;
         // cmp w8, #3
         if (ArmCondition.NE) goto B8;
+        if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
-        _ = Core.Live.LiveLogic.IsAllPerfectCombo;
-        if ((w0 & (1UL << 0)) == 0) goto B16;
+        _ = Core.Live.ScoreLogic.IsAllPerfectCombo;
+        if ((w0 & (1UL << 0)) == 0) goto B25;
         return Result();
 
     B7:
@@ -63,9 +58,10 @@ class RankLiveController
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B16:
+    B25:
+        if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
-        _ = Core.Live.LiveLogic.IsPerfectCombo;
+        _ = Core.Live.ScoreLogic.IsPerfectCombo;
         // cmp w0, #0
         return Result();
 
@@ -88,7 +84,7 @@ class RankLiveController
 
     private IEnumerator MultiLiveReady()
     {
-        // Generated implementations: 6, 1748 bytes total.
+        // Generated implementations: 6, 1884 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -101,8 +97,8 @@ class RankLiveController
 
     protected override void OnAwake()
     {
-        // Generated implementations: 2, 340 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 336 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B89;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -128,7 +124,7 @@ class RankLiveController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B89:
         Core.Live.BaseLiveController.OnAwake(/* … */);
         RankMatchUtility.UpdateLocalCachePenaltyReport(/* … */);
         UnresolvedCall();
@@ -149,7 +145,6 @@ class RankLiveController
         if (x9 == 0) goto B13;
         if (w9 == 0) goto B87;
         if (x8 == 0) goto B86;
-        // cmp w8, #0
         goto B21;
 
     B13:
@@ -164,10 +159,10 @@ class RankLiveController
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B92;
         UnresolvedCall();
 
-    B20:
+    B92:
         CP.LogUtility.LogError(/* … */);
 
     B21:
@@ -285,11 +280,11 @@ class RankLiveController
 
     B69:
         UnresolvedCall();
-        goto B71;
+        goto B94;
 
     B70:
 
-    B71:
+    B94:
         CallIndirect(x8);
         UnresolvedCall();
         CallConstructor<Core.Live.LiveLogic>(/* … */);
@@ -363,15 +358,15 @@ class RankLiveController
 
     B2:
         if (x8 == 0) goto B5;
-        if (x22 == 0) goto B12;
+        if (x21 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.LT) goto B12;
 
     B10:
         if (x0 == 0) goto B5;
-        // cmp w24, #0
+        // cmp w23, #0
         CallIndirect(x9);
-        // cmp x23, x8
+        // cmp x22, x8
         if (ArmCondition.LT) goto B10;
 
     B12:
@@ -405,10 +400,10 @@ class RankLiveController
 
     private void OnDisconnect()
     {
-        // Async MoveNext: 1180 bytes, 73 blocks, 28 conditional branches.
+        // Async MoveNext: 1260 bytes, 82 blocks, 32 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.APIExecutor.get_Instance x1
-        // Async call: Sekai.Core.Live.LiveLogic.remove_OnFinished x1
+        // Async call: Sekai.Core.Live.BaseLiveController.get_currentAudioLatencyMusicTimeMs x1
         // Async call: Sekai.LiveOutUIController.CloseMultiLiveWaitingDialog x1
         // Async call: Sekai.LiveOutUIController.ShowDisconnectDialog x1
         // Async call: Sekai.RankMatchUtility.ExecuteReportPenaltyApiForLive x1
@@ -416,15 +411,16 @@ class RankLiveController
         // Async call: Sekai.SoundManager.PauseIngame x1
         // Async call: Sekai.SoundManager.TryGetAudioSyncedUnityTimer x1
         // Async call: System.Action..ctor x3
+        // Async call: System.Delegate.Remove x1
         // Async call: UnityEngine.Application.get_internetReachability x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 4, 1356 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1436 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -453,24 +449,16 @@ class RankLiveController
         if (x0 == 0) goto B14;
         Movie.MovieManager.FreeAll(/* … */);
         UnityEngine.Screen.set_sleepTimeout(/* … */);
-        if (w8 == 0) goto B10;
-        Live.ScreenConfig.ResetResolution(/* … */);
-        if (w8 == 0) goto B11;
-
-    B8:
-        if (x8 != 0) goto B12;
-        goto B14;
-
-    B10:
+        if (w8 != 0) goto B17;
         UnresolvedCall();
-        Live.ScreenConfig.ResetResolution(/* … */);
-        if (w8 != 0) goto B8;
 
-    B11:
+    B17:
+        Live.ScreenConfig.ResetResolution(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
+
+    B19:
         if (x8 == 0) goto B14;
-
-    B12:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         TailCall(Sekai.SceneManager.RequestScene);
@@ -503,14 +491,13 @@ class RankLiveController
         if (ArmCondition.LT) goto B49;
 
     B51:
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B52;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         UnresolvedCall();
 
-    B4:
-        if (x0 == 0) goto B45;
-        _ = Core.Live.LiveLogic.Score;
+    B52:
         if (x8 == 0) goto B45;
+        if (x9 == 0) goto B45;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B45;
         if (x8 == 0) goto B45;
@@ -576,32 +563,30 @@ class RankLiveController
 
     B33:
         if (x19 == 0) goto B45;
-        if (x9 == 0) goto B38;
+        if (x9 == 0) goto B55;
 
     B36:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B43;
+        if (ArmCondition.EQ) goto B56;
         if (ArmCondition.NE) goto B36;
 
-    B38:
+    B55:
         UnresolvedCall();
+        goto B57;
+
+    B56:
+
+    B57:
         CallIndirect(x8);
-        if (w8 != 0) goto B40;
-
-    B39:
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
 
-    B40:
+    B58:
         if (x8 == 0) goto B45;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B45;
         SceneManager.RequestScene(/* … */);
         return;
-
-    B43:
-        CallIndirect(x8);
-        if (w8 != 0) goto B40;
-        goto B39;
 
     B45:
         UnresolvedCall();
@@ -609,8 +594,7 @@ class RankLiveController
 
     protected override void OnFinished()
     {
-        // cmp x8, #0
-        CallIndirect(x9);
+        Core.Live.BaseLiveController.OnFinished(/* … */);
         if (x0 == 0) goto B2;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         UnresolvedCall();
@@ -630,14 +614,7 @@ class RankLiveController
         LiveOutUIController.CloseMultiLiveWaitingDialog(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        Core.Live.BaseLiveController.MultiLivePrepareToStart(/* … */);
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B6:
@@ -662,10 +639,10 @@ class RankLiveController
         if (ArmCondition.NE) goto B22;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B10:
+    B23:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -677,22 +654,11 @@ class RankLiveController
     B12:
         // cmp x9, x8
         if (ArmCondition.NE) goto B22;
-        if (w8 == 0) goto B18;
-        goto B21;
-
-    B15:
-        if (x8 == 0) goto B22;
-        _ = ClientConfig.RankLive.LiveMaxGaugeScore;
-        // cmp w20, w0
-        if (x0 == 0) goto B11;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-        TailCall(Unresolved);
-
-    B18:
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B20:
+    B26:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -701,6 +667,14 @@ class RankLiveController
 
     B21:
         return;
+
+    B15:
+        if (x8 == 0) goto B22;
+        _ = ClientConfig.RankLive.LiveMaxGaugeScore;
+        // cmp w20, w0
+        if (x0 == 0) goto B11;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+        TailCall(Unresolved);
 
     B22:
         UnresolvedCall();
@@ -731,10 +705,10 @@ class RankLiveController
         if (ArmCondition.NE) goto B7;
         // cmp w8, #6
         if (ArmCondition.NE) goto B7;
-        if (w8 != 0) goto B25;
+        if (w9 != 0) goto B52;
         UnresolvedCall();
 
-    B25:
+    B52:
         System.Math.Max(/* … */);
         TailCall(Sekai.Core.Live.RankLiveController.OnMasterStartLive);
 
@@ -865,51 +839,53 @@ class RankLiveController
 
     protected override void OnUpdate()
     {
-        _ = UnityEngine.Time.realtimeSinceStartupAsDouble;
-        Core.BaseController.OnUpdate(/* … */);
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B21;
-        Core.Live.BaseLiveController.ApplyShaderPerformanceTime(/* … */);
-        _ = UnityEngine.Time.unscaledDeltaTime;
+        Core.Live.BaseLiveController.OnUpdate(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B40;
         CallIndirect(x9);
+        _ = Core.Live.BaseLiveController.currentAudioLatencyMusicTimeMs;
         if (x8 == 0) goto B13;
         if (x8 == 0) goto B13;
         if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
+        if (x20 == 0) goto B13;
         Core.Live.LiveLogic.OnUpdate(/* … */);
         if (x0 == 0) goto B13;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B10;
-        _ = Core.Live.LiveLogic.IsNotesAllFinished;
-        if (w0 == 0) goto B10;
+        if (ArmCondition.NE) goto B36;
+        if (x8 == 0) goto B13;
+        // cmp w9, w8
+        if (ArmCondition.LT) goto B36;
+        if (x8 == 0) goto B13;
+        // cmp w9, w8
+        if (ArmCondition.LT) goto B36;
         CallIndirect(x9);
+        if (x0 == 0) goto B13;
+
+    B36:
+        Core.Live.LiveLogic.OnInput(/* … */);
+        _ = Core.Live.BaseLiveController.currentAudioLatencyMusicTimeMs;
+        if (x20 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B26;
+
+    B5:
+        if (x0 == 0) goto B13;
+        CallIndirect(x9);
+        // cmp x19, x8
+        if (ArmCondition.LT) goto B5;
+        goto B26;
+
+    B40:
+        _ = Core.Live.BaseLiveController.currentAudioLatencyMusicTimeMs;
+        if (x20 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B26;
 
     B10:
         if (x0 == 0) goto B13;
-        Core.Live.LiveLogic.OnInput(/* … */);
-        if (x20 == 0) goto B26;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B26;
-
-    B18:
-        if (x0 == 0) goto B13;
         CallIndirect(x9);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B18;
-        goto B26;
-
-    B21:
-        if (x20 == 0) goto B26;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B26;
-
-    B24:
-        if (x0 == 0) goto B13;
-        CallIndirect(x9);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B24;
+        // cmp x19, x8
+        if (ArmCondition.LT) goto B10;
 
     B26:
         return;
@@ -921,16 +897,16 @@ class RankLiveController
     protected override void PreExit(float delay = 0, float waitTime = 4)
     {
         // Generated implementations: 1, 152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B13:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B10;
+        if (x19 == 0) goto B10;
         UnresolvedCall();
         // cmp w8, #6
         if (ArmCondition.NE) goto B5;
@@ -945,7 +921,25 @@ class RankLiveController
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x21 == 0) goto B10;
-        Core.Live.LiveLogic.remove_OnFinished(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        goto B19;
+
+    B18:
+        UnresolvedCall();
+        // cmp x0, x20
+        if (ArmCondition.EQ) goto B22;
+
+    B19:
+        System.Delegate.Remove(/* … */);
+        if (x0 == 0) goto B18;
+        // cmp x9, x1
+        if (ArmCondition.EQ) goto B18;
+        UnresolvedCall();
+
+    B22:
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         TailCall(DG.Tweening.DOVirtual.DelayedCall);

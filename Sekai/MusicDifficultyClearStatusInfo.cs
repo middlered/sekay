@@ -10,18 +10,18 @@ class MusicDifficultyClearStatusInfo
 
     public void Setup(MasterMusicAllModel musicAll, MusicClearStatus clearStatus)
     {
-        // cmp w22, #6
-        if (ArmCondition.NE) goto B13;
-        if (x21 == 0) goto B9;
+        // cmp w21, #6
+        if (ArmCondition.NE) goto B26;
+        if (x1 == 0) goto B9;
         _ = MasterMusicAllModel.ExistsAppend;
         if (w0 == 0) goto B18;
-        goto B14;
+        goto B27;
 
-    B13:
-        if (x21 == 0) goto B9;
+    B26:
+        if (x1 == 0) goto B9;
 
-    B14:
-        if (x23 == 0) goto B9;
+    B27:
+        if (x22 == 0) goto B9;
         if (x0 == 0) goto B9;
         MasterMusicAll.ExistDifficulty(/* … */);
         UIPartsMusicDifficultyClearStatus.SetClearStatusImage(/* … */);

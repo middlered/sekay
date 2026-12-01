@@ -22,7 +22,8 @@ class RankLiveTierRankUpEffect
         RankMatchUtility.IsBestGrade(/* … */);
         if (x21 == 0) goto B29;
         if (x21 == 0) goto B29;
-        if (w8 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         UnresolvedCall();
         RankMatchUtility.GetMasterRankMatchGrade(/* … */);
         if (x0 == 0) goto B29;
@@ -45,16 +46,15 @@ class RankLiveTierRankUpEffect
         if (ArmCondition.EQ) goto B30;
         UnresolvedCall();
         UI.CustomTextMesh.SetWordingText(/* … */);
-        if (x0 != 0) goto B20;
-        goto B29;
+        goto B38;
 
     B18:
         RankMatchUtility.GetMasterRankMatchGrade(/* … */);
         if (x0 == 0) goto B29;
         CallIndirect(x9);
-        if (x0 == 0) goto B29;
 
-    B20:
+    B38:
+        if (x0 == 0) goto B29;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B29;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -91,7 +91,8 @@ class RankLiveTierRankUpEffect
         RankMatchUtility.IsBestGrade(/* … */);
         if (x21 == 0) goto B22;
         if (x8 == 0) goto B22;
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B22;
         UnityEngine.GameObject.SetActive(/* … */);
         RankMatchUtility.GetMasterRankMatchGrade(/* … */);

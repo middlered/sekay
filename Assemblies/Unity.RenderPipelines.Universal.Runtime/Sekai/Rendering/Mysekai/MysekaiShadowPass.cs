@@ -5,12 +5,12 @@ class MysekaiShadowPass
 {
     static MysekaiShadowPass()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.ProfilingSampler>(/* … */);
         TailCall(Unresolved);
@@ -66,7 +66,8 @@ class MysekaiShadowPass
 
     B6:
         if (x0 == 0) goto B46;
-        if (w8 == 0) goto B43;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B43;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B46;
         _ = UnityEngine.GameObject.activeSelf;
@@ -74,27 +75,27 @@ class MysekaiShadowPass
         if (x0 == 0) goto B46;
         _ = UnityEngine.Behaviour.enabled;
         if (w0 == 0) goto B43;
-        if (w8 == 0) goto B17;
-        if (w8 == 0) goto B18;
+        if (w8 == 0) goto B78;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
 
-    B14:
-        if (w8 == 0) goto B19;
+    B13:
+        if (w8 == 0) goto B79;
 
-    B15:
-        if (w8 != 0) goto B43;
-        goto B20;
+    B77:
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        goto B43;
 
-    B17:
+    B78:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
     B18:
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B77;
 
-    B19:
+    B79:
         UnresolvedCall();
-        if (w8 != 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
 
     B20:
         if (w8 != 0) goto B22;
@@ -226,23 +227,23 @@ class MysekaiShadowPass
     B2:
         if (x20 == 0) goto B9;
         if (x8 == 0) goto B9;
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
 
-    B6:
+    B11:
+        UnresolvedCall();
+
+    B12:
         _ = UnityEngine.SystemInfo.graphicsUVStartsAtTop;
         _ = UnityEngine.SystemInfo.usesReversedZBuffer;
         // cmp w0, #0
         // cmp w20, #0
         return Result();
 
-    B7:
+    B13:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B8:
-        UnresolvedCall();
-        goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        goto B12;
 
     B9:
         UnresolvedCall();
@@ -250,10 +251,10 @@ class MysekaiShadowPass
 
     private static Matrix4x4 GetProjectionMatrix(float viewSizeX, float viewSizeY, float near, float far)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         _ = UnityEngine.SystemInfo.graphicsUVStartsAtTop;
         _ = UnityEngine.SystemInfo.usesReversedZBuffer;
         // cmp w0, #0

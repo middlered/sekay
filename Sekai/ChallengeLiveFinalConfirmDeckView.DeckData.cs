@@ -47,20 +47,19 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
 
     B7:
         if (x8 == 0) goto B19;
-        // cmp x24, x9
-        if (ArmCondition.HS) goto B20;
-        if (x0 == 0) goto B19;
-        CardViewDataBase.ExistsCard(/* … */);
-        if (w0 == 0) goto B15;
-        if (x8 == 0) goto B19;
-        // cmp x24, x9
+        // cmp w24, w9
         if (ArmCondition.HS) goto B20;
         if (x8 == 0) goto B19;
+        if (w8 == 0) goto B25;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        if (x25 != 0) goto B26;
+        goto B19;
 
-    B15:
+    B25:
         if (x25 == 0) goto B19;
-        // cmp x24, x9
+
+    B26:
+        // cmp w24, w9
         if (ArmCondition.HS) goto B20;
         // cmp w9, w8
         if (ArmCondition.LT) goto B7;
@@ -115,10 +114,10 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
     B2:
         if (x19 == 0) goto B7;
         if (w8 == 0) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UnresolvedCall();
         return Result();
 
@@ -145,7 +144,7 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
         if (x0 == 0) goto B13;
         // cmp w8, w9
         if (ArmCondition.NE) goto B49;
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B100;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
@@ -196,7 +195,7 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
     B24:
         goto B48;
 
-    B25:
+    B100:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -205,12 +204,12 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
     B27:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B30;
+        if ((w9 & (1UL << 0)) != 0) goto B101;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B31;
         goto B32;
 
-    B30:
+    B101:
         if ((w9 & (1UL << 0)) != 0) goto B32;
 
     B31:
@@ -224,17 +223,16 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
 
     B34:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B102;
         UnresolvedCall();
 
-    B36:
-        // cmp w25, #0
+    B102:
         UnresolvedCall();
-        // cmp w8, #0
         // cmp w24, w21
         if (ArmCondition.NE) goto B50;
-        if ((w8 & (1UL << 0)) != 0) goto B50;
-        if ((w9 & (1UL << 0)) != 0) goto B51;
+        // cmp w25, w8
+        if (ArmCondition.NE) goto B50;
+        if ((w9 & (1UL << 0)) != 0) goto B104;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B52;
         goto B53;
@@ -266,7 +264,7 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
     B50:
         return Result();
 
-    B51:
+    B104:
         if ((w9 & (1UL << 0)) != 0) goto B53;
 
     B52:
@@ -275,12 +273,12 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
     B53:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B56;
+        if ((w9 & (1UL << 0)) != 0) goto B105;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B57;
         goto B58;
 
-    B56:
+    B105:
         if ((w9 & (1UL << 0)) != 0) goto B58;
 
     B57:
@@ -294,16 +292,15 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
 
     B60:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B62;
+        if ((w8 & (1UL << 0)) != 0) goto B106;
         UnresolvedCall();
 
-    B62:
-        // cmp w25, #0
+    B106:
         UnresolvedCall();
-        // cmp w8, #0
         // cmp w24, w21
         if (ArmCondition.NE) goto B50;
-        if ((w8 & (1UL << 0)) != 0) goto B50;
+        // cmp w25, w8
+        if (ArmCondition.NE) goto B50;
         if ((w9 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
         goto B67;
@@ -335,16 +332,15 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
 
     B76:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B78;
+        if ((w8 & (1UL << 0)) != 0) goto B108;
         UnresolvedCall();
 
-    B78:
-        // cmp w25, #0
+    B108:
         UnresolvedCall();
-        // cmp w8, #0
         // cmp w24, w21
         if (ArmCondition.NE) goto B50;
-        if ((w8 & (1UL << 0)) != 0) goto B50;
+        // cmp w25, w8
+        if (ArmCondition.NE) goto B50;
         if ((w9 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         goto B83;
@@ -376,16 +372,15 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
 
     B92:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B94;
+        if ((w8 & (1UL << 0)) != 0) goto B110;
         UnresolvedCall();
 
-    B94:
-        // cmp w25, #0
+    B110:
         UnresolvedCall();
-        // cmp w8, #0
         // cmp w24, w21
         if (ArmCondition.NE) goto B50;
-        if ((w8 & (1UL << 0)) != 0) goto B50;
+        // cmp w25, w8
+        if (ArmCondition.NE) goto B50;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -461,28 +456,34 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
         if (ArmCondition.LT) goto B26;
 
     B18:
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B20:
+    B30:
         UnresolvedCall();
-        if (w8 == 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B32;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x23 == 0) goto B29;
         UserDataManager.GetCard(/* … */);
         UnresolvedCall();
-        CallConstructor<CardDeckCutOutViewDataBase>(/* … */);
-        if (x20 != 0) goto B25;
-        goto B29;
+        CallConstructor<CardViewDataBase>(/* … */);
+        goto B36;
 
-    B24:
-        CardDeckCutOutViewDataBase.CreateEmptyCardData(/* … */);
-        if (x20 == 0) goto B29;
-
-    B25:
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
-        // cmp x21, x8
+
+    B34:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x23 == 0) goto B29;
+
+    B36:
+        if (x20 == 0) goto B29;
+        UnresolvedCall();
+        // cmp x26, x8
         if (ArmCondition.LT) goto B18;
 
     B26:

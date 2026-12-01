@@ -52,12 +52,12 @@ class TitleModel
     B11:
         if (x20 == 0) goto B39;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B43;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B16;
         goto B18;
 
-    B15:
+    B43:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B18;
@@ -84,12 +84,12 @@ class TitleModel
     B23:
         if (x20 == 0) goto B39;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B27;
+        if (w9 == 0) goto B46;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B28;
         goto B30;
 
-    B27:
+    B46:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B30;
@@ -162,11 +162,11 @@ class TitleModel
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B13;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B10:
+    B18:
         // fcmp s0, s2
         UnresolvedCall();
         if (x8 == 0) goto B16;
@@ -175,7 +175,7 @@ class TitleModel
     B12:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B17;
 
     B13:
         if (x9 == 0) goto B16;
@@ -188,10 +188,10 @@ class TitleModel
 
     public void SetBreathReference(TitleModel targetModel)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -204,12 +204,12 @@ class TitleModel
         UnresolvedCall();
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B18;
+        if (w0 == 0) goto B23;
 
     B4:
         if (x20 == 0) goto B10;
         Live2D.Live2DRenderStudio.ResizeTexture(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
@@ -228,7 +228,7 @@ class TitleModel
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B4;
 
-    B18:
+    B23:
         return;
 
     B10:

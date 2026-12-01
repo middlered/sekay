@@ -10,7 +10,7 @@ class ScreenLayerLiveArchiveShop
 
     private IUIPartsCharacterIconConfiguration[] CreateCharacterIconConfigurations(MasterPaidVirtualLive[] paidVirtualLives)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -21,22 +21,22 @@ class ScreenLayerLiveArchiveShop
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B49:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x25 == 0) goto B47;
+        if (x24 == 0) goto B47;
         if (x21 == 0) goto B23;
         // cmp w8, #1
         if (x22 == 0) goto B32;
         if (ArmCondition.LT) goto B45;
         goto B8;
 
-    B7:
-        // cmp w24, w8
+    B51:
+        // cmp w25, w8
         if (ArmCondition.GE) goto B45;
 
     B8:
@@ -45,22 +45,23 @@ class ScreenLayerLiveArchiveShop
         if (x0 == 0) goto B47;
         MasterDataManager.GetMasterVirtualLive(/* … */);
         if (x0 == 0) goto B47;
-        if (x25 == 0) goto B47;
+        if (x19 == 0) goto B47;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B51;
         goto B15;
 
-    B14:
-        // cmp w19, w8
-        if (ArmCondition.GE) goto B7;
+    B53:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B51;
 
     B15:
         if (x23 == 0) goto B47;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B14;
+        if ((w0 & (1UL << 0)) != 0) goto B53;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B14;
-        if (w8 == 0) goto B20;
+        if ((w0 & (1UL << 0)) != 0) goto B53;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         goto B21;
 
     B20:
@@ -70,23 +71,23 @@ class ScreenLayerLiveArchiveShop
         UIPartsCharacterIconConfigurationFactory.CreateVirtualLiveCharacterIcon(/* … */);
         if (x20 == 0) goto B47;
         UnresolvedCall();
-        goto B14;
+        goto B53;
 
     B23:
         // cmp w8, #1
         if (ArmCondition.LT) goto B45;
 
-    B25:
+    B56:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 == 0) goto B47;
+        if (x22 == 0) goto B47;
         if (x0 == 0) goto B47;
         MasterDataManager.GetMasterVirtualLive(/* … */);
         if (x0 == 0) goto B47;
         if (x8 == 0) goto B47;
-        // cmp w9, #0
-        if (ArmCondition.GT) goto B48;
+        // cmp w9, #1
+        if (ArmCondition.GE) goto B48;
         // cmp w19, w8
-        if (ArmCondition.LT) goto B25;
+        if (ArmCondition.LT) goto B56;
         goto B45;
 
     B32:
@@ -129,7 +130,7 @@ class ScreenLayerLiveArchiveShop
 
     private LiveArchiveShopListItemViewData CreateLiveArchiveShopListItemViewData(MasterPaidVirtualLiveShopItem item, ReadHistoryData readHistory)
     {
-        // Generated implementations: 3, 288 bytes total.
+        // Generated implementations: 3, 284 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -155,39 +156,39 @@ class ScreenLayerLiveArchiveShop
         if (x0 == 0) goto B45;
         MasterDataManager.GetMasterResourceBox(/* … */);
         if (x0 == 0) goto B45;
-        if (w8 == 0) goto B8;
-        if (x23 != 0) goto B12;
+        if (w8 == 0) goto B48;
+        if (x1 != 0) goto B50;
         goto B9;
 
-    B8:
+    B48:
         UnresolvedCall();
-        if (x23 != 0) goto B12;
+        if (x1 != 0) goto B50;
 
     B9:
-        if (w9 != 0) goto B11;
+        if (w9 != 0) goto B49;
         UnresolvedCall();
 
-    B11:
+    B49:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B50:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B52;
         UnresolvedCall();
 
-    B14:
-        if (x23 != 0) goto B18;
-        if (w9 != 0) goto B17;
+    B52:
+        if (x1 != 0) goto B55;
+        if (w9 != 0) goto B54;
         UnresolvedCall();
 
-    B17:
+    B54:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B18:
+    B55:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B45;
@@ -211,24 +212,24 @@ class ScreenLayerLiveArchiveShop
         goto B44;
 
     B29:
-        if (w8 == 0) goto B32;
-        if (x24 != 0) goto B36;
+        if (w8 == 0) goto B57;
+        if (x1 != 0) goto B59;
         goto B33;
 
-    B32:
+    B57:
         UnresolvedCall();
-        if (x24 != 0) goto B36;
+        if (x1 != 0) goto B59;
 
     B33:
-        if (w9 != 0) goto B35;
+        if (w9 != 0) goto B58;
         UnresolvedCall();
 
-    B35:
+    B58:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B36:
+    B59:
         ImprovedLinq.All<__Il2CppFullySharedGenericType>(/* … */);
 
     B37:
@@ -261,7 +262,7 @@ class ScreenLayerLiveArchiveShop
 
     private void CreateViewData()
     {
-        // Generated implementations: 2, 44 bytes total.
+        // Generated implementations: 2, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -279,51 +280,51 @@ class ScreenLayerLiveArchiveShop
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x20 == 0) goto B6;
         UnresolvedCall();
         ReadHistoryData.LoadFromStorage(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B6;
         MasterDataManager.GetMasterPaidVirtualLiveShopItems(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B6;
         _ = AreaShopUnitSelector.CurrentSelectedIndex;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B7:
+    B17:
         PaidVirtualLiveUtility.GetFilteredPaidVirtualLiveShopItems(/* … */);
         PaidVirtualLiveUtility.GetPaidVirtualLiveShopItemsWithRemovedGroupChild(/* … */);
         ScreenLayerLiveArchiveShop.GetSortedPaidVirtualLiveShopItems(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B9:
-        if (x21 != 0) goto B13;
-        if (w9 != 0) goto B12;
+    B19:
+        if (x1 != 0) goto B23;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B12:
+    B22:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B23:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
 
-    B14:
+    B6:
         UnresolvedCall();
     }
 
     private APIErrorHandleActionAssign ErrorHandledShopAPI()
     {
-        // Generated implementations: 1, 148 bytes total.
+        // Generated implementations: 1, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -336,14 +337,14 @@ class ScreenLayerLiveArchiveShop
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B6;
+        if (x22 == 0) goto B6;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
@@ -355,7 +356,7 @@ class ScreenLayerLiveArchiveShop
 
     private void ExecuteUserPaidVirtualLiveShopAPI(LiveArchiveShopListItemViewData data, int paidVirtualLiveShopCostId)
     {
-        // Generated implementations: 2, 112 bytes total.
+        // Generated implementations: 2, 108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -378,7 +379,7 @@ class ScreenLayerLiveArchiveShop
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x22 == 0) goto B7;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -390,7 +391,7 @@ class ScreenLayerLiveArchiveShop
 
     private List<MasterPaidVirtualLiveShopItem> GetSortedPaidVirtualLiveShopItems(List<MasterPaidVirtualLiveShopItem> masterList)
     {
-        // Generated implementations: 6, 1584 bytes total.
+        // Generated implementations: 6, 1576 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -548,16 +549,17 @@ class ScreenLayerLiveArchiveShop
 
     B2:
         if (x19 == 0) goto B9;
-        if (x8 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if (x21 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B6:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         TailCall(Sekai.ScreenLayerLiveArchiveShop.ShowPaidVirtualLiveShopItemSelectDialog);
 
-    B8:
+    B14:
         TailCall(Sekai.ScreenLayerLiveArchiveShop.ShowPaidVirtualLiveBuyConfirmDialog);
 
     B9:
@@ -701,7 +703,7 @@ class ScreenLayerLiveArchiveShop
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B5;
+        if (x22 == 0) goto B5;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         TailCall(Sekai.ScreenLayerLiveArchiveShop.SetupShopItemList);
 
@@ -747,12 +749,12 @@ class ScreenLayerLiveArchiveShop
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         ReadHistoryData.SaveToStorage(/* … */);
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B17;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B11;
         goto B13;
 
-    B10:
+    B17:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
@@ -803,7 +805,7 @@ class ScreenLayerLiveArchiveShop
 
     private void SetupTabList()
     {
-        // Generated implementations: 3, 332 bytes total.
+        // Generated implementations: 3, 324 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -971,18 +973,18 @@ class ScreenLayerLiveArchiveShop
 
     private UniTask ShowGoToTitleDialog()
     {
-        // Async MoveNext: 1680 bytes, 97 blocks, 41 conditional branches.
+        // Async MoveNext: 1628 bytes, 93 blocks, 37 conditional branches.
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.SuperVirtualLive.LobbyControllerBase.TitleExit x1
         // Async call: Sekai.SuperVirtualLive.MultiplayControllerBase.ExitRoom x1
         // Async call: System.Action..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 1780 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1728 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -991,7 +993,7 @@ class ScreenLayerLiveArchiveShop
 
     private void ShowPaidVirtualLiveBuyConfirmDialog(LiveArchiveShopListItemViewData data)
     {
-        // Generated implementations: 5, 912 bytes total.
+        // Generated implementations: 5, 908 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1020,20 +1022,20 @@ class ScreenLayerLiveArchiveShop
         UnresolvedCall();
         if (x8 == 0) goto B39;
         if (x8 == 0) goto B39;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B7:
-        if (x22 != 0) goto B11;
-        if (w9 != 0) goto B10;
+    B42:
+        if (x1 != 0) goto B44;
+        if (w9 != 0) goto B43;
         UnresolvedCall();
 
-    B10:
+    B43:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B44:
         ImprovedLinq.All<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if ((w21 & (1UL << 0)) == 0) goto B16;

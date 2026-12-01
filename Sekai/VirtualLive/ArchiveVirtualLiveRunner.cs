@@ -73,7 +73,7 @@ class ArchiveVirtualLiveRunner
 
     public UniTask Setup(MasterVirtualLive master, VirtualLvePlayMode playMode, Object commandObj)
     {
-        // Async MoveNext: 1672 bytes, 97 blocks, 40 conditional branches.
+        // Async MoveNext: 1624 bytes, 94 blocks, 37 conditional branches.
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.ReleaseNetworkIndicatorScreen x1
@@ -81,11 +81,11 @@ class ArchiveVirtualLiveRunner
         // Async call: Sekai.ScreenManager.get_Instance x4
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 2, 1684 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1636 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -106,10 +106,10 @@ class ArchiveVirtualLiveRunner
         if (x0 == 0) goto B8;
         if (x0 == 0) goto B8;
         VirtualLiveBootData.SetUpColorfulPassItemMaster(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         TailCall(Sekai.SceneManager.RequestScene);
@@ -120,7 +120,7 @@ class ArchiveVirtualLiveRunner
 
     public void TransitionToSoloLive()
     {
-        // Generated implementations: 1, 96 bytes total.
+        // Generated implementations: 1, 92 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

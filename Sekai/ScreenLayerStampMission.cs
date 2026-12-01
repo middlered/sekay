@@ -35,7 +35,7 @@ class ScreenLayerStampMission
         if (x27 == 0) goto B16;
         if (x20 == 0) goto B16;
         UnresolvedCall();
-        // cmp w23, w8
+        // cmp w24, w8
         if (ArmCondition.LT) goto B8;
         goto B13;
 
@@ -78,16 +78,16 @@ class ScreenLayerStampMission
         ScreenLayerStampMission.LoadSheetData(/* … */);
         if (x8 == 0) goto B27;
 
-    B7:
-        // cmp x27, x8
-        if (ArmCondition.GE) goto B28;
+    B33:
+        // cmp x28, x8
+        if (ArmCondition.GE) goto B39;
         if (x8 == 0) goto B20;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B20;
         if (x22 == 0) goto B27;
-        // cmp x27, w8, sxtw
+        // cmp x28, w8, sxtw
         if (ArmCondition.GT) goto B20;
-        // cmp x27, x8
+        // cmp x28, x8
         if (ArmCondition.HS) goto B29;
         if (x8 == 0) goto B20;
         UnresolvedCall();
@@ -95,11 +95,11 @@ class ScreenLayerStampMission
         if (x8 == 0) goto B27;
         if (x9 == 0) goto B27;
         if (x9 == 0) goto B27;
-        // cmp x27, x10
+        // cmp x28, x10
         if (ArmCondition.HS) goto B29;
         if (x23 == 0) goto B27;
         StampCardData.Setup(/* … */);
-        goto B23;
+        goto B37;
 
     B20:
         UnresolvedCall();
@@ -108,19 +108,19 @@ class ScreenLayerStampMission
         if (x23 == 0) goto B27;
         StampCardData.Setup(/* … */);
 
-    B23:
-        if (x28 == 0) goto B27;
+    B37:
+        if (x27 == 0) goto B27;
         UnresolvedCall();
         if (x0 == 0) goto B30;
-        // cmp x27, x8
+        // cmp x28, x8
         if (ArmCondition.HS) goto B29;
         UnresolvedCall();
-        if (x8 != 0) goto B7;
+        if (x8 != 0) goto B33;
 
     B27:
         UnresolvedCall();
 
-    B28:
+    B39:
         return;
 
     B29:
@@ -143,10 +143,10 @@ class ScreenLayerStampMission
     B3:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
@@ -224,19 +224,19 @@ class ScreenLayerStampMission
         UI.PageChanger.SetPage(/* … */);
         if (x0 == 0) goto B23;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B15:
-        if (x20 == 0) goto B23;
+    B26:
+        if (x0 == 0) goto B23;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B23;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B19:
-        if (x20 == 0) goto B23;
+    B30:
+        if (x0 == 0) goto B23;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x8 == 0) goto B23;
         if (x0 == 0) goto B23;
@@ -434,10 +434,10 @@ class ScreenLayerStampMission
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B10;
         // cmp w8, #0
-        if (ArmCondition.LE) goto B9;
+        if (ArmCondition.LE) goto B14;
         return;
 
-    B9:
+    B14:
         TailCall(Sekai.ScreenLayerStampMission.ShowCardSelectLayer);
 
     B10:
@@ -518,12 +518,12 @@ class ScreenLayerStampMission
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -554,14 +554,14 @@ class ScreenLayerStampMission
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B24:
+    B49:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B34;
+        if (x22 == 0) goto B34;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x20 == 0) goto B34;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
@@ -592,27 +592,27 @@ class ScreenLayerStampMission
 
     B34:
         UnresolvedCall();
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
 
-    B44:
+    B50:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B47;
+        if (ArmCondition.NE) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B22;
         UnresolvedCall();
 
-    B47:
+    B53:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -651,19 +651,19 @@ class ScreenLayerStampMission
 
     private void OnClickLeftButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.PageChanger.Prev);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnClickRightButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.PageChanger.Next);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -739,14 +739,14 @@ class ScreenLayerStampMission
     B6:
         ScreenManager.GetNextUIScreenType(/* … */);
         // cmp w0, #0x101
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B13;
         return;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B10:
+    B14:
         if (x0 == 0) goto B12;
         TailCall(Sekai.OutGameController.PlayBgm);
 
@@ -791,7 +791,7 @@ class ScreenLayerStampMission
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B20;
+        if (x22 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         ScreenLayerStampMission.Initialize(/* … */);
         StampMissionSelectCardLocalCacheData.Delete(/* … */);
@@ -829,7 +829,7 @@ class ScreenLayerStampMission
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 2088 bytes, 124 blocks, 50 conditional branches.
+        // Async MoveNext: 2004 bytes, 118 blocks, 44 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AssetBundleNames.GetStampMissionAssetName x1
@@ -840,11 +840,11 @@ class ScreenLayerStampMission
         // Async call: Sekai.StampMissionRuleSlideLocalCacheData.SaveToStorage x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 2124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2040 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -956,16 +956,16 @@ class ScreenLayerStampMission
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B18:
+    B29:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B26;
+        if (x22 == 0) goto B26;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B26;
@@ -1061,15 +1061,15 @@ class ScreenLayerStampMission
         return;
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B10:
+    B15:
         AssetBundleNames.GetStampMissionSoundAssetName(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B12:
+    B16:
         if (x0 == 0) goto B14;
         TailCall(Sekai.OutGameController.PlayMenuBGM);
 
@@ -1290,37 +1290,37 @@ class ScreenLayerStampMission
         UnityEngine.GameObject.SetActive(/* … */);
         if ((w21 & (1UL << 0)) != 0) goto B32;
         if (x8 == 0) goto B35;
-        if (w8 == 0) goto B21;
-        if (x21 != 0) goto B25;
+        if (w8 == 0) goto B37;
+        if (x1 != 0) goto B39;
         goto B22;
 
-    B21:
+    B37:
         UnresolvedCall();
-        if (x21 != 0) goto B25;
+        if (x1 != 0) goto B39;
 
     B22:
-        if (w9 != 0) goto B24;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B24:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B25:
+    B39:
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B35;
         // cmp w0, w9
         if (ArmCondition.NE) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if (x8 == 0) goto B35;
 
-    B29:
-        if (w8 != 0) goto B31;
+    B40:
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B31:
+    B42:
         TimeUtility.IsWithinCurrentTime(/* … */);
         goto B33;
 
@@ -1336,10 +1336,10 @@ class ScreenLayerStampMission
 
     private void SetupEndAtTimeNode()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.StampMissionEndAtNode.UpdateView);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1500,7 +1500,7 @@ class ScreenLayerStampMission
 
     private UniTask ShowTutorialSlide(MasterPanelMissionCampaign masterPanelMissionCampaign)
     {
-        // Async MoveNext: 1768 bytes, 102 blocks, 40 conditional branches.
+        // Async MoveNext: 1732 bytes, 99 blocks, 37 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -1513,11 +1513,11 @@ class ScreenLayerStampMission
         // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x1
         // Async call: System.String.Format x1
-        // Generated implementations: 4, 1800 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1764 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

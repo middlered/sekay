@@ -10,7 +10,7 @@ class ScreenLayerMusicVideoCellPhone
 
     private void ContentsFadeIn()
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -43,10 +43,10 @@ class ScreenLayerMusicVideoCellPhone
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.SoloLiveTransitionEffectContent.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -116,10 +116,10 @@ class ScreenLayerMusicVideoCellPhone
 
     public void PlayButtonEffect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -146,15 +146,15 @@ class ScreenLayerMusicVideoCellPhone
 
     public UniTask PlayTransitionEffect(CancellationToken ct)
     {
-        // Async MoveNext: 1060 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1016 bytes, 66 blocks, 27 conditional branches.
         // Async call: Sekai.SoloLiveTransitionEffectContent.PlayStartEffect x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1072 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1028 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -319,46 +319,46 @@ class ScreenLayerMusicVideoCellPhone
 
     public void StopAllEffect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.SoloLiveTransitionEffectContent.StopAllEffect);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickChangeVocal(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickDecide(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickRandom(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickStart(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

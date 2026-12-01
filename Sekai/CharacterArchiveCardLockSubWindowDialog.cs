@@ -80,10 +80,10 @@ class CharacterArchiveCardLockSubWindowDialog
         CallIndirect(x9);
         if (x0 == 0) goto B28;
         _ = TMPro.TMP_Text.rectTransform;
-        if (w8 != 0) goto B27;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B27:
+    B33:
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         return;
 

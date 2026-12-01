@@ -84,7 +84,7 @@ class CommonWebviewDialog
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<Common1ButtonDialog>(/* … */);
+        CallConstructor<DialogBase>(/* … */);
         return Result();
 
     B5:

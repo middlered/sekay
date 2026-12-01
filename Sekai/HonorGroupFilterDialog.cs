@@ -21,21 +21,21 @@ class HonorGroupFilterDialog
 
     private HonorGroupFilterType GetCurrentSelectedHonorGroupType()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomIndexToggleGroup.get_SelectedIndex);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected override void OnClickOK()
     {
-        if (x20 == 0) goto B3;
+        if (x20 == 0) goto B8;
         if (x0 == 0) goto B4;
         _ = UI.CustomIndexToggleGroup.SelectedIndex;
         CallIndirect(x8);
 
-    B3:
+    B8:
         Common2ButtonDialog.OnClickOK(/* … */);
         return;
 

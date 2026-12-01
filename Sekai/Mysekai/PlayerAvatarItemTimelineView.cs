@@ -54,24 +54,24 @@ class PlayerAvatarItemTimelineView
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
         if (x0 == 0) goto B32;
         CallIndirect(x9);
-        if (w8 == 0) goto B17;
-        if (x22 != 0) goto B21;
-        goto B18;
+        if (w9 == 0) goto B35;
+        if (x21 != 0) goto B39;
+        goto B36;
 
-    B17:
+    B35:
         UnresolvedCall();
-        if (x22 != 0) goto B21;
+        if (x21 != 0) goto B39;
 
-    B18:
-        if (w9 != 0) goto B20;
+    B36:
+        if (w10 != 0) goto B38;
         UnresolvedCall();
 
-    B20:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B39:
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B23;
         UnresolvedCall();
@@ -150,24 +150,24 @@ class PlayerAvatarItemTimelineView
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
         if (x0 == 0) goto B26;
         CallIndirect(x9);
-        if (w8 == 0) goto B17;
-        if (x22 != 0) goto B21;
-        goto B18;
+        if (w9 == 0) goto B29;
+        if (x1 != 0) goto B33;
+        goto B30;
 
-    B17:
+    B29:
         UnresolvedCall();
-        if (x22 != 0) goto B21;
+        if (x1 != 0) goto B33;
 
-    B18:
-        if (w9 != 0) goto B20;
+    B30:
+        if (w10 != 0) goto B32;
         UnresolvedCall();
 
-    B20:
+    B32:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B33:
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B23;
         UnresolvedCall();
@@ -208,20 +208,20 @@ class PlayerAvatarItemTimelineView
         // cmp x8, x1
         if (ArmCondition.NE) goto B40;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B43;
         UnresolvedCall();
 
-    B8:
-        if (x22 != 0) goto B12;
-        if (w9 != 0) goto B11;
+    B43:
+        if (x1 != 0) goto B47;
+        if (w10 != 0) goto B46;
         UnresolvedCall();
 
-    B11:
+    B46:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B47:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Equality(/* … */);
@@ -236,24 +236,24 @@ class PlayerAvatarItemTimelineView
     B16:
         if (x21 == 0) goto B38;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (w8 == 0) goto B20;
-        if (x22 != 0) goto B24;
-        goto B21;
+        if (w9 == 0) goto B50;
+        if (x1 != 0) goto B54;
+        goto B51;
 
-    B20:
+    B50:
         UnresolvedCall();
-        if (x22 != 0) goto B24;
+        if (x1 != 0) goto B54;
 
-    B21:
-        if (w9 != 0) goto B23;
+    B51:
+        if (w10 != 0) goto B53;
         UnresolvedCall();
 
-    B23:
+    B53:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B24:
+    B54:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B30;
         if (x21 == 0) goto B33;
@@ -324,10 +324,10 @@ class PlayerAvatarItemTimelineView
 
     public void Pause()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Playables.PlayableDirector.Pause);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -369,23 +369,23 @@ class PlayerAvatarItemTimelineView
 
     public void Stop()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Playables.PlayableDirector.Stop);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask WaitForTimelineEnd(CancellationToken ct)
     {
-        // Async MoveNext: 1044 bytes, 57 blocks, 26 conditional branches.
+        // Async MoveNext: 1000 bytes, 54 blocks, 23 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1056 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -6,7 +6,7 @@ class MasterGameCharacterUnitModel
     public MasterGameCharacterUnitModel(MasterGameCharacterUnit master)
     {
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B34;
+        if (x20 == 0) goto B36;
         UnresolvedCall();
         if (x0 == 0) goto B8;
         _ = MasterGameCharacterUnit.UnitType;
@@ -19,7 +19,7 @@ class MasterGameCharacterUnitModel
         if (x0 == 0) goto B8;
         _ = MasterGameCharacterUnit.Color;
 
-    B34:
+    B36:
         return Result();
 
     B8:
@@ -90,19 +90,19 @@ class MasterGameCharacterUnitModel
 
     public int get_GameCharacterId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_Id()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -113,10 +113,10 @@ class MasterGameCharacterUnitModel
 
     public string get_SkinColorCode()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

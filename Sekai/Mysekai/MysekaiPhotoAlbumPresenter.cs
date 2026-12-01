@@ -37,12 +37,12 @@ class MysekaiPhotoAlbumPresenter
 
     public UniTask PlayAnimationAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1144 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1096 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -53,16 +53,16 @@ class MysekaiPhotoAlbumPresenter
 
     public UniTask SetupAsync()
     {
-        // Async MoveNext: 1132 bytes, 69 blocks, 29 conditional branches.
+        // Async MoveNext: 1084 bytes, 66 blocks, 26 conditional branches.
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Mysekai.MysekaiPhotoAlbumView.SetupAsync x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1096 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

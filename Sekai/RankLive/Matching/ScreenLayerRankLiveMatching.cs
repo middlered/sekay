@@ -80,7 +80,7 @@ class ScreenLayerRankLiveMatching
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B57;
-        // cmp w9, #1
+        // cmp w10, #1
         if (ArmCondition.LT) goto B60;
         // cmp x9, #8
         if (ArmCondition.HS) goto B6;
@@ -99,10 +99,10 @@ class ScreenLayerRankLiveMatching
         if (ArmCondition.NE) goto B10;
 
     B60:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B72;
         UnresolvedCall();
 
-    B13:
+    B72:
         MusicUtility.GetMasterMusicAllByMusicDifficultyId(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B57;
@@ -111,7 +111,7 @@ class ScreenLayerRankLiveMatching
         if (x8 == 0) goto B57;
         if (x8 == 0) goto B57;
         if (x26 == 0) goto B57;
-        if (x24 == 0) goto B57;
+        if (x19 == 0) goto B57;
         _ = MasterMusicDifficulty.MusicDifficulty;
         System.Enum.ToString(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -157,7 +157,7 @@ class ScreenLayerRankLiveMatching
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<LiveEventData>(/* … */);
-        if (x22 == 0) goto B57;
+        if (x19 == 0) goto B57;
         UnresolvedCall();
         if (w8 != 0) goto B40;
         UnresolvedCall();
@@ -167,8 +167,12 @@ class ScreenLayerRankLiveMatching
         if (x0 == 0) goto B57;
         ScreenManager.AddScreen(/* … */);
         if (x8 == 0) goto B57;
+        if (x19 == 0) goto B57;
         if (x0 == 0) goto B57;
-        RankLive.Matching.FinalConfirmationView.Hide(/* … */);
+        RankLive.Matching.StampOrganizer.Teardown(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B57;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B57;
         RankLive.Matching.MatchingView.HideSearchView(/* … */);
         if (x8 == 0) goto B57;
@@ -180,7 +184,7 @@ class ScreenLayerRankLiveMatching
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B53;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B54;
+        if (w0 != 0) goto B84;
         goto B56;
 
     B53:
@@ -188,10 +192,10 @@ class ScreenLayerRankLiveMatching
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B56;
 
-    B54:
+    B84:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B57;
+        if (x19 == 0) goto B57;
         ScreenLayerRankLiveLoading.add_OnDownloadError(/* … */);
 
     B56:
@@ -203,7 +207,7 @@ class ScreenLayerRankLiveMatching
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 2372 bytes, 135 blocks, 47 conditional branches.
+        // Async MoveNext: 2376 bytes, 135 blocks, 47 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.DeckUtility.GetMainUserDeck x1
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>..ctor x1
@@ -211,7 +215,6 @@ class ScreenLayerRankLiveMatching
         // Async call: Sekai.RankLive.Matching.MatchingState..ctor x1
         // Async call: Sekai.RankLive.Matching.MatchingView.HideSearchView x1
         // Async call: Sekai.RankLive.Matching.OtherScreenState..ctor x2
-        // Async call: Sekai.RankLive.Matching.TopState..ctor x1
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchSeasonImmediatelyBefore x1
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchSeasonInSession x1
         // Async call: Sekai.RankMatchUtility.TryGetPlayableTimeOf x1
@@ -224,7 +227,7 @@ class ScreenLayerRankLiveMatching
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x1
         // Async call: System.Action..ctor x2
         // Async call: System.Delegate.Combine x2
-        // Async call: System.Object..ctor x2
+        // Async call: System.Object..ctor x3
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x2
         // Async call: UnityEngine.Component.get_gameObject x2
@@ -232,11 +235,11 @@ class ScreenLayerRankLiveMatching
         // Async call: UnityEngine.Events.UnityEvent.AddListener x1
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 2464 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2468 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -360,10 +363,10 @@ class ScreenLayerRankLiveMatching
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Generated implementations: 3, 2260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -414,10 +417,10 @@ class ScreenLayerRankLiveMatching
         UnresolvedCall();
         // cmp w8, #3
         if (ArmCondition.EQ) goto B13;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B11:
+    B31:
         if (x0 == 0) goto B29;
         OutGameController.PlayBgm(/* … */);
 
@@ -473,7 +476,7 @@ class ScreenLayerRankLiveMatching
 
     public UniTask PlayNotFixedOpponentNoticeView(NotFixReason notFixReason)
     {
-        // Async MoveNext: 1368 bytes, 84 blocks, 36 conditional branches.
+        // Async MoveNext: 1312 bytes, 81 blocks, 33 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.RankMatchUtility.GetCorrespondWordingKey x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
@@ -481,11 +484,11 @@ class ScreenLayerRankLiveMatching
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1380 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1324 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -620,25 +623,25 @@ class ScreenLayerRankLiveMatching
     public bool TryRemoveCellPhoneScreen()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B12;
 
-    B2:
+    B10:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B13;
 
-    B3:
+    B11:
         return Result();
 
     B4:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B10;
 
-    B5:
+    B12:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B3;
+        if (w0 == 0) goto B11;
 
-    B6:
+    B13:
         if (x0 == 0) goto B9;
         ScreenLayerRankLiveCellPhone.ResetToInitPosition(/* … */);
         if (x0 == 0) goto B9;

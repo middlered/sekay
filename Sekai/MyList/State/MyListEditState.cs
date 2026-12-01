@@ -68,10 +68,10 @@ class MyListEditState
         CallIndirect(x9);
         CallIndirect(x9);
         if (x8 == 0) goto B13;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B11:
+    B17:
         MusicUtility.ExistsMyList(/* … */);
         if (x19 == 0) goto B13;
         TailCall(Sekai.MyList.MusicMyListInfoContent.Setup);

@@ -39,6 +39,8 @@ class VirtualLiveBootData
         // cmp w8, #1
         if (ArmCondition.LT) goto B27;
         goto B7;
+
+    B5:
         UnresolvedCall();
         CallConstructor<MCData>(/* … */);
         if (x20 == 0) goto B26;
@@ -51,11 +53,23 @@ class VirtualLiveBootData
     B7:
         if (x21 == 0) goto B26;
         _ = MasterVirtualLiveSetlist.VirtualLiveSetlistType;
-        // cmp w0, #4
-        if (ArmCondition.HI) goto B12;
-        TailJumpIndirect(x9);
+        // cmp w0, #2
+        if (ArmCondition.GT) goto B34;
+        if (w0 == 0) goto B5;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B12;
         UnresolvedCall();
         CallConstructor<LiveData>(/* … */);
+        if (x20 != 0) goto B6;
+        goto B26;
+
+    B34:
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B36;
+        // cmp w0, #4
+        if (ArmCondition.NE) goto B12;
+        UnresolvedCall();
+        CallConstructor<VirtualMessageData>(/* … */);
         if (x20 != 0) goto B6;
         goto B26;
 
@@ -86,12 +100,10 @@ class VirtualLiveBootData
         // cmp w24, w8
         if (ArmCondition.LT) goto B7;
         goto B27;
+
+    B36:
         UnresolvedCall();
         CallConstructor<MCTimelineData>(/* … */);
-        if (x20 != 0) goto B6;
-        goto B26;
-        UnresolvedCall();
-        CallConstructor<VirtualMessageData>(/* … */);
         if (x20 != 0) goto B6;
 
     B26:
@@ -110,7 +122,7 @@ class VirtualLiveBootData
 
     private IReadOnlyList<MasterMusicVocal> CreateLiveMusicVocals()
     {
-        // Generated implementations: 3, 188 bytes total.
+        // Generated implementations: 3, 184 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -141,12 +153,12 @@ class VirtualLiveBootData
     B6:
         if (x19 == 0) goto B5;
         if (w8 == 0) goto B10;
-        if (x20 != 0) goto B14;
+        if (x20 != 0) goto B29;
         goto B11;
 
     B10:
         UnresolvedCall();
-        if (x20 != 0) goto B14;
+        if (x20 != 0) goto B29;
 
     B11:
         if (w9 != 0) goto B13;
@@ -157,41 +169,51 @@ class VirtualLiveBootData
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B29:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B5;
-        if (w8 != 0) goto B17;
-        UnresolvedCall();
+        if (x0 == 0) goto B44;
+        if (w9 == 0) goto B40;
+        if (x19 == 0) goto B41;
 
-    B17:
-        if (x20 != 0) goto B21;
-        if (w9 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B21:
+    B32:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B5;
-        if (w8 != 0) goto B24;
+        if (x0 == 0) goto B44;
+
+    B33:
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B24:
-        if (x20 != 0) goto B28;
-        if (w9 != 0) goto B27;
+    B35:
+        if (x19 != 0) goto B39;
+        if (w10 != 0) goto B38;
         UnresolvedCall();
 
-    B27:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B28:
+    B39:
         CP.IEnumerableExtensions.Distinct<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
+
+    B40:
+        UnresolvedCall();
+        if (x19 != 0) goto B32;
+
+    B41:
+        if (w10 != 0) goto B43;
+        UnresolvedCall();
+
+    B43:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B33;
+
+    B44:
+        return Result();
     }
 
     private IReadOnlyList<MasterMusicVocal> CreateLobbyMonitorMusicVocals()
@@ -239,7 +261,7 @@ class VirtualLiveBootData
 
     private UniTask<bool> DownloadAssetBundle(List<string> assetBundleList, bool showIndicator = false)
     {
-        // Async MoveNext: 2036 bytes, 104 blocks, 39 conditional branches.
+        // Async MoveNext: 1968 bytes, 100 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AssetBundleUtility.DownLoadAssetBundle x1
@@ -251,17 +273,17 @@ class VirtualLiveBootData
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 5, 2232 bytes total.
+        // Generated implementations: 5, 2164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -349,12 +371,12 @@ class VirtualLiveBootData
     B8:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B48;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B238;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B238:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -375,7 +397,7 @@ class VirtualLiveBootData
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.String.Concat(/* … */);
-        if (x22 == 0) goto B128;
+        if (x22 == 0) goto B129;
         AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B39;
         System.String.Concat(/* … */);
@@ -431,7 +453,7 @@ class VirtualLiveBootData
         if (x8 == 0) goto B123;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
-        if (x8 == 0) goto B129;
+        if (x8 == 0) goto B128;
         if (w8 != 0) goto B47;
         UnresolvedCall();
 
@@ -450,12 +472,12 @@ class VirtualLiveBootData
     B51:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B79;
-        if ((w9 & (1UL << 0)) != 0) goto B55;
+        if ((w9 & (1UL << 0)) != 0) goto B239;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B56;
         goto B57;
 
-    B55:
+    B239:
         if ((w9 & (1UL << 0)) != 0) goto B57;
 
     B56:
@@ -466,17 +488,17 @@ class VirtualLiveBootData
         UnresolvedCall();
         if (x26 == 0) goto B124;
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B60;
+        if (w8 != 0) goto B240;
         UnresolvedCall();
 
-    B60:
+    B240:
         AssetBundleNames.GetLiveStageModelName(/* … */);
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         AssetBundleNames.GetVirtualLiveAvatarMapName(/* … */);
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         AssetBundleNames.GetVirtualLiveNavMeshName(/* … */);
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        if (w8 == 0) goto B64;
+        if ((w8 & (1UL << 0)) == 0) goto B64;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (w8 != 0) goto B63;
         UnresolvedCall();
@@ -546,12 +568,12 @@ class VirtualLiveBootData
     B84:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B92;
-        if ((w9 & (1UL << 0)) != 0) goto B88;
+        if ((w9 & (1UL << 0)) != 0) goto B241;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B89;
         goto B90;
 
-    B88:
+    B241:
         if ((w9 & (1UL << 0)) != 0) goto B90;
 
     B89:
@@ -584,12 +606,12 @@ class VirtualLiveBootData
     B98:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B108;
-        if ((w9 & (1UL << 0)) != 0) goto B102;
+        if ((w9 & (1UL << 0)) != 0) goto B242;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B103;
         goto B104;
 
-    B102:
+    B242:
         if ((w9 & (1UL << 0)) != 0) goto B104;
 
     B103:
@@ -617,23 +639,23 @@ class VirtualLiveBootData
         if (x0 == 0) goto B132;
         MasterDataManager.GetMasterCustomProfileGachaShops(/* … */);
         if (x0 == 0) goto B118;
-        // cmp w8, #1
+        // cmp w9, #1
         if (ArmCondition.LT) goto B118;
-        goto B114;
+        goto B246;
 
-    B113:
+    B245:
         AssetBundleNames.GetCustomProfileCollectionGachaResaleName(/* … */);
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w9, w8
+        // cmp w8, w9
         if (ArmCondition.GE) goto B118;
 
-    B114:
-        // cmp w9, w8
+    B246:
+        // cmp w8, w9
         if (ArmCondition.HS) goto B133;
         if (x8 == 0) goto B132;
-        if (w8 != 0) goto B113;
+        if (w8 != 0) goto B245;
         UnresolvedCall();
-        goto B113;
+        goto B245;
 
     B118:
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
@@ -734,26 +756,26 @@ class VirtualLiveBootData
         goto B224;
         goto B228;
         goto B224;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
-        goto B228;
         goto B224;
         goto B224;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
+        goto B228;
         goto B218;
         goto B218;
         goto B218;
@@ -771,12 +793,12 @@ class VirtualLiveBootData
         goto B224;
         goto B224;
         goto B224;
-        goto B224;
-        goto B224;
-        goto B224;
-        goto B203;
+        goto B248;
 
-    B203:
+    B248:
+        goto B224;
+        goto B224;
+        goto B224;
         goto B224;
         goto B224;
         goto B224;
@@ -908,12 +930,12 @@ class VirtualLiveBootData
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -945,17 +967,17 @@ class VirtualLiveBootData
         if (ArmCondition.LT) goto B31;
         goto B28;
 
-    B27:
+    B45:
         AssetBundleNames.GetCustomProfileCollectionGachaResaleName(/* … */);
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w25, w8
+        // cmp w24, w8
         if (ArmCondition.GE) goto B31;
 
     B28:
         if (x8 == 0) goto B33;
-        if (w8 != 0) goto B27;
+        if (w9 != 0) goto B45;
         UnresolvedCall();
-        goto B27;
+        goto B45;
 
     B31:
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
@@ -966,24 +988,24 @@ class VirtualLiveBootData
 
     B33:
         UnresolvedCall();
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
 
-    B40:
+    B48:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
 
-    B43:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1063,10 +1085,10 @@ class VirtualLiveBootData
         if ((w0 & (1UL << 0)) != 0) goto B36;
         if (x8 == 0) goto B96;
         if (x8 == 0) goto B96;
-        if (w8 != 0) goto B29;
+        if (w9 != 0) goto B112;
         UnresolvedCall();
 
-    B29:
+    B112:
         AssetBundleNames.GetSuperVirtualLiveLobbyBundleName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B96;
@@ -1105,10 +1127,10 @@ class VirtualLiveBootData
         if (ArmCondition.NE) goto B68;
         if (x8 == 0) goto B96;
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B48;
+        if (w9 != 0) goto B115;
         UnresolvedCall();
 
-    B48:
+    B115:
         AssetBundleNames.Get2DModeSekaiMVAssetBundleName(/* … */);
         goto B67;
 
@@ -1134,10 +1156,10 @@ class VirtualLiveBootData
         UnresolvedCall();
 
     B59:
-        if (w8 != 0) goto B61;
+        if (w8 != 0) goto B117;
         UnresolvedCall();
 
-    B61:
+    B117:
         CP.LogUtility.LogError(/* … */);
         if (w8 != 0) goto B38;
         goto B37;
@@ -1145,10 +1167,10 @@ class VirtualLiveBootData
     B63:
         if (x8 == 0) goto B96;
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B66;
+        if (w9 != 0) goto B120;
         UnresolvedCall();
 
-    B66:
+    B120:
         AssetBundleNames.Get2DModeOriginalMVAssetBundleName(/* … */);
 
     B67:
@@ -1188,12 +1210,12 @@ class VirtualLiveBootData
     B82:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B106;
-        if ((w9 & (1UL << 0)) != 0) goto B86;
+        if ((w9 & (1UL << 0)) != 0) goto B121;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B87;
         goto B88;
 
-    B86:
+    B121:
         if ((w9 & (1UL << 0)) != 0) goto B88;
 
     B87:
@@ -1259,7 +1281,7 @@ class VirtualLiveBootData
 
     private List<string> GetPreDownloadAssetBundleNameList()
     {
-        // Generated implementations: 10, 1872 bytes total.
+        // Generated implementations: 10, 1860 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1491,10 +1513,10 @@ class VirtualLiveBootData
 
     private List<string> GetPreDownloadAssetBundleNameListForStreamingLive()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         BootAssetUtility.GetPreDownloadAssetBundleNameList(/* … */);
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
     }
@@ -1533,24 +1555,24 @@ class VirtualLiveBootData
 
     public UniTask<bool> Setup(int virtualLiveId, int startSequenceId = 0, bool showIndicator = false)
     {
-        // Async MoveNext: 1112 bytes, 55 blocks, 16 conditional branches.
+        // Async MoveNext: 1100 bytes, 55 blocks, 16 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterVirtualLive x1
         // Async call: Sekai.VirtualLiveBootData.CreateMusicVocals x1
         // Async call: Sekai.VirtualLiveBootData.SetUpColorfulPassItemMaster x1
         // Async call: Sekai.VirtualLiveBootData.SetupForStreamingLive x1
         // Async call: Sekai.VirtualLiveBootData.SetupForVirtualLive x1
-        // Generated implementations: 2, 1204 bytes total.
+        // Generated implementations: 2, 1192 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1579,10 +1601,10 @@ class VirtualLiveBootData
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1612,17 +1634,17 @@ class VirtualLiveBootData
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
-        // Generated implementations: 8, 3532 bytes total.
+        // Generated implementations: 8, 3512 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1677,28 +1699,19 @@ class VirtualLiveBootData
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B21;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B7:
+        UserDataManager.GetVirtualLiveReward(/* … */);
         if (x0 == 0) goto B13;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B13;
-        if (x0 == 0) goto B15;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B14;
-        if (w9 == 0) goto B14;
-        // cmp w8, #0
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
 
-    B13:
+    B21:
         return Result();
 
-    B14:
+    B13:
         return Result();
 
     B15:

@@ -36,20 +36,20 @@ class ScreenLayerCollectionGachaResaleShopTopModel
         if (x0 == 0) goto B31;
         MasterDataManager.GetMasterCollectionShopTabs(/* … */);
         if (x0 == 0) goto B12;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B6:
-        if (x21 != 0) goto B10;
-        if (w9 != 0) goto B9;
+    B34:
+        if (x20 != 0) goto B38;
+        if (w10 != 0) goto B37;
         UnresolvedCall();
 
-    B9:
+    B37:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B38:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 != 0) goto B13;
@@ -69,20 +69,20 @@ class ScreenLayerCollectionGachaResaleShopTopModel
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B17:
-        if (x21 != 0) goto B21;
-        if (w9 != 0) goto B20;
+    B40:
+        if (x1 != 0) goto B43;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B20:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B43:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 != 0) goto B23;
@@ -95,20 +95,20 @@ class ScreenLayerCollectionGachaResaleShopTopModel
         UnresolvedCall();
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B25:
-        if (x22 != 0) goto B29;
-        if (w9 != 0) goto B28;
+    B44:
+        if (x1 != 0) goto B46;
+        if (w9 != 0) goto B45;
         UnresolvedCall();
 
-    B28:
+    B45:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B29:
+    B46:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
@@ -279,7 +279,7 @@ class ScreenLayerCollectionGachaResaleShopTopModel
 
     private bool IsFilteringTarget(CollectionGachaResaleShopTopListCell.ViewData viewData, CollectionGachaResaleShopSortFilterConfig filterConfig)
     {
-        // Generated implementations: 2, 156 bytes total.
+        // Generated implementations: 2, 152 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
@@ -311,20 +311,20 @@ class ScreenLayerCollectionGachaResaleShopTopModel
         if (x8 == 0) goto B20;
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B14:
-        if (x21 != 0) goto B18;
-        if (w9 != 0) goto B17;
+    B22:
+        if (x1 != 0) goto B24;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B17:
+    B23:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B18:
+    B24:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -395,10 +395,10 @@ class ScreenLayerCollectionGachaResaleShopTopModel
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B16:
+    B29:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -457,7 +457,7 @@ class ScreenLayerCollectionGachaResaleShopTopModel
 
     B2:
         if (x8 == 0) goto B19;
-        if (w8 == 0) goto B13;
+        if (w8 == 0) goto B22;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B16;
@@ -479,7 +479,7 @@ class ScreenLayerCollectionGachaResaleShopTopModel
         if (x8 != 0) goto B14;
         goto B19;
 
-    B13:
+    B22:
         UnresolvedCall();
         if (x8 == 0) goto B19;
 
@@ -573,7 +573,7 @@ class ScreenLayerCollectionGachaResaleShopTopModel
 
     private List<CollectionGachaResaleShopTopListCell.ViewData> SortAndFilterViewDatas(List<CollectionGachaResaleShopTopListCell.ViewData> list, CollectionGachaResaleShopSortFilterConfig filterConfig)
     {
-        // Generated implementations: 3, 104 bytes total.
+        // Generated implementations: 3, 100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
@@ -598,47 +598,47 @@ class ScreenLayerCollectionGachaResaleShopTopModel
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B23;
         if (x8 == 0) goto B23;
-        if (w9 == 0) goto B9;
-        if (w8 == 0) goto B12;
-        if (x20 != 0) goto B16;
-        goto B13;
+        if (w10 == 0) goto B28;
+        if (w9 == 0) goto B30;
+        if (x1 != 0) goto B34;
+        goto B31;
 
-    B9:
-        if (w8 == 0) goto B17;
-        if (x20 != 0) goto B21;
-        goto B18;
+    B28:
+        if (w9 == 0) goto B35;
+        if (x1 != 0) goto B39;
+        goto B36;
 
-    B12:
+    B30:
         UnresolvedCall();
-        if (x20 != 0) goto B16;
+        if (x1 != 0) goto B34;
 
-    B13:
-        if (w9 != 0) goto B15;
+    B31:
+        if (w10 != 0) goto B33;
         UnresolvedCall();
 
-    B15:
+    B33:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B34:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         goto B22;
 
-    B17:
+    B35:
         UnresolvedCall();
-        if (x20 != 0) goto B21;
+        if (x1 != 0) goto B39;
 
-    B18:
-        if (w9 != 0) goto B20;
+    B36:
+        if (w10 != 0) goto B38;
         UnresolvedCall();
 
-    B20:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B39:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B22:
@@ -650,20 +650,16 @@ class ScreenLayerCollectionGachaResaleShopTopModel
 
     public void UpdateCurrentTabData(ScreenLayerCollectionGachaResaleShopTopModel.TabCellData tabData)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B4;
-
-    B2:
         TailCall(Unresolved);
-
-    B3:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B2;
 
     B4:
         System.String.Format(/* … */);

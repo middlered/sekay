@@ -226,8 +226,8 @@ class UIPartsNumericSelector
     B2:
         if (x8 == 0) goto B17;
 
-    B4:
-        // cmp w23, w9
+    B21:
+        // cmp w24, w9
         if (ArmCondition.GE) goto B10;
         if (w8 != 0) goto B7;
         UnresolvedCall();
@@ -239,26 +239,26 @@ class UIPartsNumericSelector
         System.Decimal.op_GreaterThan(/* … */);
         if (x20 == 0) goto B17;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x8 != 0) goto B4;
+        if (x8 != 0) goto B21;
         goto B17;
 
     B10:
         if (x8 == 0) goto B17;
 
-    B12:
-        // cmp w25, w9
+    B22:
+        // cmp w24, w9
         if (ArmCondition.GE) goto B18;
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B15:
+    B25:
         System.Decimal.op_Implicit(/* … */);
         System.Decimal.op_Subtraction(/* … */);
         CallConstructor<System.Decimal>(/* … */);
         System.Decimal.op_GreaterThan(/* … */);
         if (x20 == 0) goto B17;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x8 != 0) goto B12;
+        if (x8 != 0) goto B22;
 
     B17:
         UnresolvedCall();
@@ -286,16 +286,20 @@ class UIPartsNumericSelector
     B4:
         System.Decimal.op_Implicit(/* … */);
         System.Decimal.op_Implicit(/* … */);
-        if (w8 == 0) goto B16;
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
 
     B6:
-        if (w8 == 0) goto B18;
-
-    B7:
-        System.Decimal.Min(/* … */);
-        if (w8 == 0) goto B19;
         if (w8 == 0) goto B20;
+
+    B24:
+        System.Decimal.Min(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
 
     B9:
         System.Decimal.Max(/* … */);
@@ -317,25 +321,17 @@ class UIPartsNumericSelector
         if (ArmCondition.NE) goto B22;
         return;
 
-    B16:
+    B28:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
 
     B17:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
-
-    B18:
-        UnresolvedCall();
-        goto B7;
-
-    B19:
-        UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B24;
 
     B20:
         UnresolvedCall();
-        goto B9;
+        goto B24;
 
     B21:
         UnresolvedCall();

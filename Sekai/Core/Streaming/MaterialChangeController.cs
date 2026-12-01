@@ -255,7 +255,7 @@ class MaterialChangeController
         if (x8 == 0) goto B22;
         // cmp w9, w19
         if (ArmCondition.LS) goto B23;
-        if (w8 == 0) goto B20;
+        if (w9 == 0) goto B27;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B21;
 
@@ -266,7 +266,7 @@ class MaterialChangeController
         if (x0 == 0) goto B22;
         TailCall(Sekai.Core.ShaderProperty.OnUpdate);
 
-    B20:
+    B27:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B16;

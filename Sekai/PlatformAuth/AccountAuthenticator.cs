@@ -39,10 +39,10 @@ class AccountAuthenticator
         // Async MoveNext: 1000 bytes, 52 blocks, 20 conditional branches.
         // Async call: System.String.IsNullOrEmpty x1
         // Generated implementations: 2, 1012 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

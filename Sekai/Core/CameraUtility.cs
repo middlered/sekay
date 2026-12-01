@@ -5,7 +5,7 @@ class CameraUtility
 {
     static CameraUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13,7 +13,7 @@ class CameraUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -78,15 +78,15 @@ class CameraUtility
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         System.String.Concat(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UnityEngine.Resources.Load<object>(/* … */);
         TailCall(CP.GameObjectUtility.Instantiate);
     }
@@ -98,15 +98,15 @@ class CameraUtility
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         System.String.Concat(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         UnityEngine.Resources.Load<object>(/* … */);
         CP.GameObjectUtility.Instantiate(/* … */);
         if (x0 == 0) goto B8;
@@ -146,14 +146,14 @@ class CameraUtility
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.tag;
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B15;
         // cmp w20, w8
         if (ArmCondition.LT) goto B5;
 
     B8:
         return Result();
 
-    B9:
+    B15:
         // cmp w20, w8
         if (ArmCondition.HS) goto B12;
         return Result();
@@ -167,10 +167,10 @@ class CameraUtility
 
     private static GameObject LoadObject(string path, Transform parent, bool worldPoitionStays = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnityEngine.Resources.Load<object>(/* … */);
         TailCall(CP.GameObjectUtility.Instantiate);
     }

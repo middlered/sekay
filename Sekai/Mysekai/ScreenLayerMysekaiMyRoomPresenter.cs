@@ -101,19 +101,19 @@ class ScreenLayerMysekaiMyRoomPresenter
 
     public Action GetAction(PlayerActionButtonType actionButtonType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.GetAction);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MysekaiActionButtonBase GetButtonView(PlayerActionButtonType actionButtonType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.GetButtonView);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -134,10 +134,10 @@ class ScreenLayerMysekaiMyRoomPresenter
 
     public void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         Mysekai.ScreenLayerMysekaiMyRoomPresenter.SetupCollisionAction(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B4;
@@ -170,24 +170,25 @@ class ScreenLayerMysekaiMyRoomPresenter
 
     private void OnEnterCollisionObject(ICollisionObject collisionObject)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.AddShowButtonStack);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnExitCollisionObject(ICollisionObject collisionObject)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B6;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         Mysekai.MysekaiTutorialUtility.NavigationIconReset(/* … */);
 
     B6:
@@ -276,19 +277,19 @@ class ScreenLayerMysekaiMyRoomPresenter
 
     public void RemoveUnusedShowActionButtonStack()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.RemoveUnusedShowButtonStack);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetupCallback(ScreenLayerMysekaiMyRoomBootData bootData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -348,14 +349,14 @@ class ScreenLayerMysekaiMyRoomPresenter
 
     private void SetupView(ScreenLayerMysekaiMyRoomView screenView)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -374,10 +375,10 @@ class ScreenLayerMysekaiMyRoomPresenter
 
     public void Update()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.Update);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

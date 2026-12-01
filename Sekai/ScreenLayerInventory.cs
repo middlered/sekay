@@ -122,16 +122,16 @@ class ScreenLayerInventory
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 1204 bytes, 73 blocks, 29 conditional branches.
+        // Async MoveNext: 1168 bytes, 70 blocks, 26 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Menu.InventoryContent.Initialize x1
         // Async call: Sekai.ScreenManager.ShowBackground x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 1216 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1180 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

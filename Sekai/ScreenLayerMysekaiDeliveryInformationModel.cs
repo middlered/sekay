@@ -123,10 +123,14 @@ class ScreenLayerMysekaiDeliveryInformationModel
     public void SetSelectedIndex(int index)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B9;
 
-    B2:
-        if (w8 == 0) goto B6;
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+
+    B8:
+        UnresolvedCall();
+        UnresolvedCall();
 
     B3:
         // cmp w20, #0
@@ -134,15 +138,11 @@ class ScreenLayerMysekaiDeliveryInformationModel
 
     B4:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B7;
 
-    B5:
+    B9:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
-
-    B6:
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         goto B3;
     }
 

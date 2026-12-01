@@ -20,20 +20,17 @@ class FriendRequestingNoticeState
 
     private UniTask AnimeAsync(CancellationToken cancelToken, int createTaskCount)
     {
-        // Async MoveNext: 6372 bytes, 531 blocks, 190 conditional branches.
+        // Async MoveNext: 6872 bytes, 544 blocks, 196 conditional branches.
         // Async call: CP.Extensions.StringExtensions.ChangeNonBreakingSpace x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.FriendRequestNoticeCell.Refresh x1
-        // Async call: Sekai.FriendRequestNoticeCell.SetEnableButton x3
-        // Async call: Sekai.FriendRequestNoticeCell.get_RequestTextLength x1
-        // Async call: Sekai.InsertNoticeRoot.PlayInAnime x2
-        // Async call: Sekai.InsertNoticeRoot.PlayOutAnime x2
         // Async call: Sekai.ScreenLayerInsertNoti.GotoNextState x1
         // Async call: Sekai.ScreenLayerInsertNoti.RegisterWaitTimeSecAsync x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
+        // Async call: Sekai.UI.CustomTextMesh.get_Text x1
         // Async call: Sekai.UI.UIPartsMarquee.Init x1
         // Async call: Sekai.WordingManager.Get x2
         // Async call: System.Action..ctor x2
@@ -47,14 +44,15 @@ class FriendRequestingNoticeState
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: System.String.Trim x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x4
+        // Async call: UnityEngine.Behaviour.set_enabled x6
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.GameObject.get_activeSelf x2
-        // Generated implementations: 4, 6488 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 6988 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -87,13 +85,13 @@ class FriendRequestingNoticeState
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B47;
+        if (x8 == 0) goto B55;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B47;
-        if (x9 == 0) goto B47;
-        if (x21 == 0) goto B47;
+        if (x8 == 0) goto B55;
+        if (x9 == 0) goto B55;
+        if (x21 == 0) goto B55;
         UnresolvedCall();
         if (w0 == 0) goto B9;
         // cmp w2, #1
@@ -104,16 +102,16 @@ class FriendRequestingNoticeState
     B9:
 
     B10:
-        if (x8 == 0) goto B47;
-        if (x8 == 0) goto B47;
+        if (x8 == 0) goto B55;
+        if (x8 == 0) goto B55;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B47;
-        if (x0 == 0) goto B47;
+        if (x8 == 0) goto B55;
+        if (x0 == 0) goto B55;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-        if (x8 == 0) goto B47;
-        if (x0 == 0) goto B47;
+        if (x8 == 0) goto B55;
+        if (x0 == 0) goto B55;
         UnresolvedCall();
         // cmp w23, #4
         if (ArmCondition.LT) goto B28;
@@ -124,62 +122,62 @@ class FriendRequestingNoticeState
         WordingManager.Get(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B47;
-        if (x8 == 0) goto B47;
-        if (x0 == 0) goto B47;
+        if (x8 == 0) goto B55;
+        if (x8 == 0) goto B55;
+        if (x0 == 0) goto B55;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B47;
+        if (x0 == 0) goto B55;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B47;
-        if (x8 == 0) goto B47;
-        if (x0 == 0) goto B47;
-        OtherNoticeCountCell.Refresh(/* … */);
+        if (x8 == 0) goto B55;
+        if (x8 == 0) goto B55;
+        if (x8 == 0) goto B55;
+        if (x0 == 0) goto B55;
+        UI.CustomTextMesh.SetText(/* … */);
 
     B28:
-        if (x8 == 0) goto B47;
-        if (x8 == 0) goto B47;
-        if (x0 == 0) goto B47;
+        if (x8 == 0) goto B55;
+        if (x8 == 0) goto B55;
+        if (x0 == 0) goto B55;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B47;
+        if (x0 == 0) goto B55;
         _ = UnityEngine.GameObject.activeSelf;
-        if (x8 == 0) goto B47;
+        if (x8 == 0) goto B55;
         // cmp w8, #4
-        if (x8 == 0) goto B47;
+        if (x8 == 0) goto B55;
 
     B35:
-        if (x0 == 0) goto B47;
+        if (x0 == 0) goto B55;
         // cmp w20, w9
         if (ArmCondition.GE) goto B40;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B47;
+        if (x0 == 0) goto B55;
         InsertNoticeRoot.ResetTween(/* … */);
         if (x8 != 0) goto B35;
-        goto B47;
+
+    B55:
+        UnresolvedCall();
 
     B40:
-        if (x0 == 0) goto B47;
+        if (x0 == 0) goto B55;
         InsertNoticeRoot.ResetTween(/* … */);
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B47;
-        if (x8 == 0) goto B47;
-        // cmp w23, w8
-        if (x0 == 0) goto B47;
+        if (x8 == 0) goto B55;
+        if (x8 == 0) goto B55;
+        // cmp w22, w8
+        if (x0 == 0) goto B55;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
 
-    B46:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return;
-
-    B47:
-        UnresolvedCall();
     }
 
     public override void OnExit()
@@ -212,7 +210,9 @@ class FriendRequestingNoticeState
         if (x0 == 0) goto B37;
         InsertNoticeRoot.ResetTween(/* … */);
         if (x8 != 0) goto B6;
-        goto B37;
+
+    B37:
+        UnresolvedCall();
 
     B11:
         if (x0 == 0) goto B37;
@@ -274,9 +274,6 @@ class FriendRequestingNoticeState
     B36:
         UnresolvedCall();
         return;
-
-    B37:
-        UnresolvedCall();
     }
 
     private void OnRejectRequest(CancellationToken cancelToken, int index)
@@ -286,18 +283,12 @@ class FriendRequestingNoticeState
 
     private void OnRequestApproveOrRejectAnime(CancellationToken cancelToken, int index, bool approve)
     {
-        // Async MoveNext: 7704 bytes, 571 blocks, 209 conditional branches.
+        // Async MoveNext: 8492 bytes, 587 blocks, 221 conditional branches.
         // Async call: CP.SystemUtility.SafeCallback x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
-        // Async call: Sekai.FriendRequestNoticeCell.EnableApproveContent x1
-        // Async call: Sekai.FriendRequestNoticeCell.EnableRejectContent x1
-        // Async call: Sekai.FriendRequestNoticeCell.SetEnableButton x1
         // Async call: Sekai.FriendUtility.ApprovalRequestAsync x1
         // Async call: Sekai.FriendUtility.RejectRequestAsync x1
         // Async call: Sekai.FriendUtility.TryFriendAPIErrorProcessAsync<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x2
-        // Async call: Sekai.InsertNoticeRoot.MoveAnime x1
-        // Async call: Sekai.InsertNoticeRoot.PlayInAnime x2
-        // Async call: Sekai.InsertNoticeRoot.PlayOutAnime x2
         // Async call: Sekai.ScreenLayerInsertNoti.CancelFriendNotice x1
         // Async call: Sekai.ScreenLayerInsertNoti.PauseCalcWaitTime x1
         // Async call: Sekai.ScreenLayerInsertNoti.RegisterWaitTimeSecAsync x1
@@ -311,13 +302,15 @@ class FriendRequestingNoticeState
         // Async call: System.Object..ctor x1
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x3
+        // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.Component.get_transform x2
+        // Async call: UnityEngine.GameObject.SetActive x4
         // Async call: UnityEngine.Transform.get_position x2
-        // Generated implementations: 3, 7904 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 8696 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

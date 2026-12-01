@@ -10,16 +10,16 @@ class ScreenLayerFreeLiveCellPhone
 
     public void ConfirmDifficulty(MusicDifficulty difficulty)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DifficultySelectContent.ConfirmDifficulty);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void ContentsFadeIn()
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -37,10 +37,10 @@ class ScreenLayerFreeLiveCellPhone
 
     public void HideShuffleView()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.JacketContent.HideShuffleView);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -65,9 +65,9 @@ class ScreenLayerFreeLiveCellPhone
         if (x19 == 0) goto B8;
         // cmp w10, w8
         if (ArmCondition.LO) goto B10;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B10;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B10;
         // cmp x8, x1
         if (ArmCondition.NE) goto B10;
@@ -112,19 +112,19 @@ class ScreenLayerFreeLiveCellPhone
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B2:
+    B22:
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B20;
         _ = UnityEngine.Transform.position;
-        if (x21 == 0) goto B20;
+        if (x20 == 0) goto B20;
         UnityEngine.Transform.set_position(/* … */);
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
         _ = UnityEngine.Transform.rotation;
-        if (x21 == 0) goto B20;
+        if (x20 == 0) goto B20;
         UnityEngine.Transform.set_rotation(/* … */);
         if (x0 == 0) goto B20;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -133,9 +133,9 @@ class ScreenLayerFreeLiveCellPhone
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B20;
         _ = UnityEngine.RectTransform.rect;
-        if (x21 == 0) goto B20;
+        if (x20 == 0) goto B20;
         _ = UnityEngine.RectTransform.rect;
-        if (x21 == 0) goto B20;
+        if (x20 == 0) goto B20;
         _ = UnityEngine.Transform.localScale;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B20;
@@ -170,10 +170,10 @@ class ScreenLayerFreeLiveCellPhone
 
     public void PlayButtonEffect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -200,15 +200,15 @@ class ScreenLayerFreeLiveCellPhone
 
     public UniTask PlayTransitionEffect(CancellationToken ct)
     {
-        // Async MoveNext: 1060 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1016 bytes, 66 blocks, 27 conditional branches.
         // Async call: Sekai.SoloLiveTransitionEffectContent.PlayStartEffect x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1072 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1028 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -219,19 +219,19 @@ class ScreenLayerFreeLiveCellPhone
 
     public void RefreshDifficultyView(MusicDifficulty difficulty)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DifficultySelectContent.Refresh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SelectDifficulty(MusicDifficulty difficulty)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DifficultySelectContent.SelectDifficulty);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -325,9 +325,29 @@ class ScreenLayerFreeLiveCellPhone
         CellPhoneTournamentContentView.Initialize(/* … */);
         if (x0 == 0) goto B36;
         CollaborationModeToggle.Hide(/* … */);
+        // cmp w22, #1
+        if (ArmCondition.LE) goto B43;
+        // cmp w22, #2
+        if (ArmCondition.EQ) goto B29;
+        // cmp w22, #3
+        if (ArmCondition.EQ) goto B30;
         // cmp w22, #4
-        if (ArmCondition.HI) goto B20;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B20;
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.SetupChallengeLiveClosed);
+
+    B43:
+        if (w22 == 0) goto B19;
+        // cmp w22, #1
+        if (ArmCondition.NE) goto B20;
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.SetupMyListMusicSelect);
+
+    B29:
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.SetupSoloLiveFinalConfirm);
+
+    B30:
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.SetupTournamentLiveFinalConfirm);
+
+    B19:
         TailCall(Sekai.ScreenLayerFreeLiveCellPhone.SetupMusicSelect);
 
     B20:
@@ -352,10 +372,6 @@ class ScreenLayerFreeLiveCellPhone
     B27:
         CP.LogUtility.LogError(/* … */);
         return;
-        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.SetupMyListMusicSelect);
-        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.SetupSoloLiveFinalConfirm);
-        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.SetupTournamentLiveFinalConfirm);
-        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.SetupChallengeLiveClosed);
 
     B32:
         UnresolvedCall();
@@ -506,7 +522,6 @@ class ScreenLayerFreeLiveCellPhone
         if (x0 == 0) goto B23;
         ScoreRankContent.Show(/* … */);
         if (x0 == 0) goto B23;
-        // cmp w23, #0
         ScoreRankContent.SetMusicData(/* … */);
         if (x0 == 0) goto B23;
         _ = MasterMusicAllModel.Id;
@@ -623,10 +638,10 @@ class ScreenLayerFreeLiveCellPhone
 
     public void StopAllEffect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.SoloLiveTransitionEffectContent.StopAllEffect);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -661,64 +676,64 @@ class ScreenLayerFreeLiveCellPhone
 
     public void set_OnClickChangeVocal(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickDecide(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickDifficulty(Action<MusicDifficulty> value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickRandom(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickRank(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickSetting(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickStart(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

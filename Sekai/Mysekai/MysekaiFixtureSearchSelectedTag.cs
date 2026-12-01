@@ -37,12 +37,12 @@ class MysekaiFixtureSearchSelectedTag
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -100,10 +100,10 @@ class MysekaiFixtureSearchSelectedTag
 
     public void Init()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -127,10 +127,13 @@ class MysekaiFixtureSearchSelectedTag
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B28;
+        if (x19 == 0) goto B32;
         // cmp w8, #1
         if (ArmCondition.LT) goto B15;
         goto B6;
+
+    B30:
+        UnresolvedCall();
 
     B5:
         // cmp x26, x8
@@ -140,31 +143,37 @@ class MysekaiFixtureSearchSelectedTag
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         // cmp x26, x8
-        if (ArmCondition.HS) goto B29;
-        if (x22 == 0) goto B28;
+        if (ArmCondition.HS) goto B28;
+        if (x22 == 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B32;
         _ = UnityEngine.GameObject.transform;
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
     B12:
         UnityEngine.Object.Instantiate<object>(/* … */);
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B32;
         UI.UIPartsHashTag.Setup(/* … */);
-        if (x0 == 0) goto B28;
+        if (x0 != 0) goto B30;
+
+    B32:
         UnresolvedCall();
-        goto B5;
 
     B15:
-        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B32;
         // cmp w21, #1
         if (ArmCondition.MI) goto B27;
         goto B19;
+
+    B33:
+        UnityEngine.Object.Destroy(/* … */);
+        if (x0 == 0) goto B32;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
 
     B18:
         // cmp w21, #0
@@ -173,32 +182,24 @@ class MysekaiFixtureSearchSelectedTag
     B19:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B32;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B28;
+        if (x23 == 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B18;
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B32;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B25;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
-
-    B25:
-        UnityEngine.Object.Destroy(/* … */);
-        if (x0 == 0) goto B28;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
-        goto B18;
+        goto B33;
 
     B27:
         return;
 
     B28:
-        UnresolvedCall();
-
-    B29:
         UnresolvedCall();
     }
 

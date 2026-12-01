@@ -11,16 +11,8 @@ class ScreenChangeEffectMixerBehaviour
     private TimelineClip GetCurrentClip(double time)
     {
         if (x20 == 0) goto B2;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
-        if (ArmCondition.GE) goto B4;
-
-    B2:
-
-    B3:
-        return Result();
-
-    B4:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B2;
         goto B6;
 
     B5:
@@ -35,6 +27,11 @@ class ScreenChangeEffectMixerBehaviour
         // fcmp d0, d8
         if (ArmCondition.GE) goto B3;
         goto B5;
+
+    B2:
+
+    B3:
+        return Result();
 
     B10:
         UnresolvedCall();
@@ -201,12 +198,12 @@ class ScreenChangeEffectMixerBehaviour
     B23:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B27:
+    B70:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -239,12 +236,12 @@ class ScreenChangeEffectMixerBehaviour
     B39:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B47;
-        if ((w9 & (1UL << 0)) != 0) goto B43;
+        if ((w9 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B44;
         goto B45;
 
-    B43:
+    B71:
         if ((w9 & (1UL << 0)) != 0) goto B45;
 
     B44:
@@ -327,9 +324,22 @@ class ScreenChangeEffectMixerBehaviour
     B2:
         UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);
         if (x21 == 0) goto B4;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
-        if (ArmCondition.GE) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B4;
+        goto B15;
+
+    B14:
+        // cmp x22, w8, sxtw
+        if (ArmCondition.GE) goto B4;
+
+    B15:
+        if (x20 == 0) goto B24;
+        // fcmp d0, d8
+        if (ArmCondition.HI) goto B14;
+        _ = UnityEngine.Timeline.TimelineClip.end;
+        // fcmp d0, d8
+        if (ArmCondition.GE) goto B5;
+        goto B14;
 
     B4:
 
@@ -356,22 +366,6 @@ class ScreenChangeEffectMixerBehaviour
 
     B12:
         return;
-
-    B13:
-        goto B15;
-
-    B14:
-        // cmp x22, w8, sxtw
-        if (ArmCondition.GE) goto B4;
-
-    B15:
-        if (x20 == 0) goto B24;
-        // fcmp d0, d8
-        if (ArmCondition.HI) goto B14;
-        _ = UnityEngine.Timeline.TimelineClip.end;
-        // fcmp d0, d8
-        if (ArmCondition.GE) goto B5;
-        goto B14;
 
     B19:
         LivePerformance.ScreenChangeEffectMixerBehaviour.StopParticle(/* … */);
@@ -438,7 +432,7 @@ class ScreenChangeEffectMixerBehaviour
         if (x22 == 0) goto B51;
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
+        if ((w0 & (1UL << 0)) == 0) goto B71;
         goto B51;
 
     B15:
@@ -446,8 +440,9 @@ class ScreenChangeEffectMixerBehaviour
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B51;
 
-    B16:
-        if (w8 == 0) goto B29;
+    B71:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B73;
         if (x8 == 0) goto B55;
         if (x22 == 0) goto B55;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -455,12 +450,12 @@ class ScreenChangeEffectMixerBehaviour
     B20:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B72:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -469,7 +464,7 @@ class ScreenChangeEffectMixerBehaviour
     B26:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B52;
+        if (x0 == 0) goto B53;
         _ = UnityEngine.ParticleSystem.main;
         UnityEngine.ParticleSystem.MainModule.set_duration(/* … */);
         goto B20;
@@ -477,8 +472,8 @@ class ScreenChangeEffectMixerBehaviour
     B28:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B29:
-        if (w8 != 0) goto B41;
+    B73:
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnityEngine.Random.Range(/* … */);
         if (x22 == 0) goto B55;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -486,12 +481,12 @@ class ScreenChangeEffectMixerBehaviour
     B32:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B40;
-        if ((w9 & (1UL << 0)) != 0) goto B36;
+        if ((w9 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B37;
         goto B38;
 
-    B36:
+    B74:
         if ((w9 & (1UL << 0)) != 0) goto B38;
 
     B37:
@@ -500,7 +495,7 @@ class ScreenChangeEffectMixerBehaviour
     B38:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B52;
         UnityEngine.ParticleSystem.set_randomSeed(/* … */);
         goto B32;
 
@@ -555,7 +550,7 @@ class ScreenChangeEffectMixerBehaviour
         goto B62;
         goto B66;
         goto B66;
-        goto B66;
+        goto B62;
         goto B66;
 
     B62:
@@ -564,7 +559,7 @@ class ScreenChangeEffectMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 == 0) goto B41;
+        if (x23 == 0) goto B73;
         UnresolvedCall();
 
     B65:
@@ -577,7 +572,7 @@ class ScreenChangeEffectMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x23 == 0) goto B29;
+        if (x22 == 0) goto B41;
         UnresolvedCall();
 
     B69:
@@ -632,12 +627,12 @@ class ScreenChangeEffectMixerBehaviour
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -750,12 +745,12 @@ class ScreenChangeEffectMixerBehaviour
     B19:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:

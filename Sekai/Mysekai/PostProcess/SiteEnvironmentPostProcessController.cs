@@ -10,27 +10,27 @@ class SiteEnvironmentPostProcessController
 
     public void OnUpdate(float deltaTime, FieldCamera fieldCamera)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.DepthOfFieldController.OnUpdate);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetFocus(Transform target)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
-        if (x0 == 0) goto B13;
+    B30:
+        if ((w9 & (1UL << 0)) == 0) goto B31;
+        if (x0 == 0) goto B32;
         TailCall(Sekai.Mysekai.DepthOfFieldController.SetFocus);
 
-    B5:
+    B31:
         if (x8 == 0) goto B22;
         if ((w8 & (1UL << 0)) == 0) goto B23;
 
@@ -44,32 +44,26 @@ class SiteEnvironmentPostProcessController
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B12:
-        goto B21;
+    B21:
+        TailCall(CP.LogUtility.LogError);
 
-    B13:
+    B32:
         if (x8 == 0) goto B26;
         if ((w8 & (1UL << 0)) == 0) goto B27;
 
     B15:
-        if (w8 == 0) goto B28;
+        if (w8 == 0) goto B36;
 
-    B16:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+    B33:
+        if ((w8 & (1UL << 0)) == 0) goto B37;
 
-    B17:
-        UnresolvedCall();
+    B34:
+        if (w8 == 0) goto B38;
 
-    B18:
-        if (w8 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-
-    B21:
+    B35:
         TailCall(CP.LogUtility.LogError);
 
     B22:
@@ -91,28 +85,35 @@ class SiteEnvironmentPostProcessController
 
     B27:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B33;
 
-    B28:
+    B36:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B17;
-        goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+
+    B37:
+        UnresolvedCall();
+        if (w8 != 0) goto B35;
+
+    B38:
+        UnresolvedCall();
+        goto B35;
     }
 
     public void SetFocus(Transform[] targets)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
-        if (x0 == 0) goto B13;
+    B30:
+        if ((w9 & (1UL << 0)) == 0) goto B31;
+        if (x0 == 0) goto B32;
         TailCall(Unresolved);
 
-    B5:
+    B31:
         if (x8 == 0) goto B22;
         if ((w8 & (1UL << 0)) == 0) goto B23;
 
@@ -126,32 +127,26 @@ class SiteEnvironmentPostProcessController
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B12:
-        goto B21;
+    B21:
+        TailCall(CP.LogUtility.LogError);
 
-    B13:
+    B32:
         if (x8 == 0) goto B26;
         if ((w8 & (1UL << 0)) == 0) goto B27;
 
     B15:
-        if (w8 == 0) goto B28;
+        if (w8 == 0) goto B36;
 
-    B16:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+    B33:
+        if ((w8 & (1UL << 0)) == 0) goto B37;
 
-    B17:
-        UnresolvedCall();
+    B34:
+        if (w8 == 0) goto B38;
 
-    B18:
-        if (w8 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-
-    B21:
+    B35:
         TailCall(CP.LogUtility.LogError);
 
     B22:
@@ -173,21 +168,28 @@ class SiteEnvironmentPostProcessController
 
     B27:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B33;
 
-    B28:
+    B36:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B17;
-        goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+
+    B37:
+        UnresolvedCall();
+        if (w8 != 0) goto B35;
+
+    B38:
+        UnresolvedCall();
+        goto B35;
     }
 
     public void Setup(EnvironmentPostProcessingView view)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return;
 
     B4:

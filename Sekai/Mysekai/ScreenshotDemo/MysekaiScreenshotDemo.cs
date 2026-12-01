@@ -44,36 +44,34 @@ class MysekaiScreenshotDemo
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B4:
+    B30:
         Core.Rendering.RenderConfig.ApplyMysekaiRP(/* … */);
-        if (w8 == 0) goto B15;
-        if (w8 != 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
+        if (w8 != 0) goto B33;
+        goto B6;
+
+    B5:
+        if (w8 != 0) goto B33;
 
     B6:
         UnresolvedCall();
 
-    B7:
+    B33:
         Rendering.Mysekai.MysekaiCameraCaptureBridge.SetFilter(/* … */);
-        if (w9 == 0) goto B17;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B17;
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
     B10:
         if (x8 == 0) goto B29;
         if (x9 == 0) goto B29;
-        if (w8 == 0) goto B21;
-
-    B13:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B22;
-        goto B28;
-
-    B15:
-        if (w8 != 0) goto B7;
-        goto B6;
+        if (w8 != 0) goto B13;
+        goto B21;
 
     B17:
         if (w8 != 0) goto B19;
@@ -81,7 +79,12 @@ class MysekaiScreenshotDemo
 
     B19:
         if (x8 == 0) goto B29;
-        if (w8 != 0) goto B13;
+        if (w8 == 0) goto B21;
+
+    B13:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B22;
+        goto B28;
 
     B21:
         UnresolvedCall();

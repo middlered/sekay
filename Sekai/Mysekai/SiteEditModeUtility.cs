@@ -31,46 +31,47 @@ class SiteEditModeUtility
 
     private static int CalculateMaxPlaceableCount(int remainingCost, MasterMysekaiFixture masterFixture, bool isAlreadyPlaced)
     {
-        if (x1 == 0) goto B10;
+        if (x1 == 0) goto B16;
         if (w2 == 0) goto B4;
         // cmp w8, #1
         // ccmp w8, w0, #0, ge
-        if (ArmCondition.LE) goto B6;
+        if (ArmCondition.LE) goto B14;
         return Result();
 
     B4:
         if (ArmCondition.GE) goto B7;
         return Result();
 
-    B6:
+    B14:
         return Result();
 
     B7:
         // cmp w8, #1
         // ccmp w9, w8, #8, ge
-        if (ArmCondition.GE) goto B9;
+        if (ArmCondition.GE) goto B3;
         return Result();
 
-    B9:
+    B3:
         return Result();
 
-    B10:
+    B16:
         UnresolvedCall();
     }
 
     private static int CalculatePlanningCost(MysekaiSiteModel siteModel, int fixtureId, int colorId, int planningCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
+        // cmp w19, #1
         if (ArmCondition.LT) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         MasterDataManager.GetMasterFixture(/* … */);
         if (x0 == 0) goto B7;
         Mysekai.SiteEditModeUtility.IsFixtureAlreadyPlaced(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B13;
 
     B7:
         return Result();
@@ -78,9 +79,8 @@ class SiteEditModeUtility
     B8:
         return Result();
 
-    B9:
-        // cmp w19, #2
-        if (ArmCondition.LO) goto B7;
+    B13:
+        if (ArmCondition.EQ) goto B7;
         return Result();
 
     B11:
@@ -118,21 +118,21 @@ class SiteEditModeUtility
         if (x0 == 0) goto B15;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B15;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B17;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B17:
         UnresolvedCall();
-        goto B10;
+        goto B18;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B18:
+        CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiSiteModel>(/* … */);
         if (x21 == 0) goto B15;
@@ -192,21 +192,21 @@ class SiteEditModeUtility
     B6:
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B16;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B18;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B18:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B14;
         goto B16;
 
-    B13:
-        CallIndirect(x8);
+    B19:
+        CallIndirect(x9);
         if (x0 == 0) goto B16;
 
     B14:
@@ -229,18 +229,18 @@ class SiteEditModeUtility
         if (x0 == 0) goto B10;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B10;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B12;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B13;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B12:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B9:
+    B13:
         TailJumpIndirect(x2);
 
     B10:
@@ -256,7 +256,7 @@ class SiteEditModeUtility
         _ = Mysekai.Site.SiteManager.Instance;
         if (x0 == 0) goto B35;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B37;
         if (x9 == 0) goto B8;
 
     B6:
@@ -267,7 +267,7 @@ class SiteEditModeUtility
     B8:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B37;
 
     B9:
         if (x9 == 0) goto B13;
@@ -287,7 +287,7 @@ class SiteEditModeUtility
         CallIndirect(x8);
         if (x0 != 0) goto B9;
 
-    B16:
+    B37:
         return Result();
 
     B17:
@@ -311,28 +311,29 @@ class SiteEditModeUtility
 
     B24:
         CallIndirect(x8);
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B26:
-        if (ArmCondition.LT) goto B31;
+    B38:
+        // cmp w19, #1
+        if (ArmCondition.LT) goto B32;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B35;
         MasterDataManager.GetMasterFixture(/* … */);
-        if (x0 == 0) goto B31;
+        if (x0 == 0) goto B32;
         Mysekai.SiteEditModeUtility.IsFixtureAlreadyPlaced(/* … */);
-        if (w0 == 0) goto B33;
-        goto B32;
-
-    B31:
+        if (w0 == 0) goto B40;
+        return Result();
 
     B32:
         return Result();
 
-    B33:
-        // cmp w19, #2
-        if (ArmCondition.LO) goto B32;
-        goto B32;
+    B40:
+        if (ArmCondition.NE) goto B41;
+        return Result();
+
+    B41:
+        return Result();
 
     B35:
         UnresolvedCall();
@@ -502,12 +503,12 @@ class SiteEditModeUtility
     B5:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -567,10 +568,10 @@ class SiteEditModeUtility
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Generated implementations: 3, 1400 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -612,27 +613,35 @@ class SiteEditModeUtility
 
     public static void UpdateRemainCount(int fixtureId, int colorId, int planningCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         Mysekai.SiteEditModeUtility.GetFixturePlaceableCount(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w8 == 0) goto B12;
 
     B4:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B13;
+
+    B5:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 == 0) goto B7;
         TailCall(Sekai.Mysekai.ScreenLayerSiteEditMode.UpdatePlanningQuantity);
 
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        Mysekai.SiteEditModeUtility.GetFixturePlaceableCount(/* … */);
+        if (w8 != 0) goto B4;
+
+    B12:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B5;
+
+    B13:
+        UnresolvedCall();
+
     B7:
         return;
-
-    B8:
-        UnresolvedCall();
     }
 
 }

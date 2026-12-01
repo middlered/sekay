@@ -10,8 +10,8 @@ class CharacterUtility
 
     public static int[] CheckedCharacterIdsToUnCheckedCharacterIds(int[] checkedCharacterIds)
     {
-        // Generated implementations: 2, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23,9 +23,9 @@ class CharacterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<CharacterUtility.<>c__DisplayClass29_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B11;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -57,8 +57,8 @@ class CharacterUtility
 
     public static int[] CheckedCharacterUnitIdsToUnCheckedCharacterUnitIds(int[] checkedCharacterUnitIds)
     {
-        // Generated implementations: 2, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -70,9 +70,9 @@ class CharacterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<CharacterUtility.<>c__DisplayClass30_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B11;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -148,10 +148,10 @@ class CharacterUtility
     B7:
         if (w8 == 0) goto B12;
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -413,8 +413,8 @@ class CharacterUtility
 
     public static List<MasterGameCharacter> GetUnitCharacters(UnitType unitType)
     {
-        // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -426,9 +426,9 @@ class CharacterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<CharacterUtility.<>c__DisplayClass22_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
@@ -523,12 +523,12 @@ class CharacterUtility
     B15:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B45;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B68:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -539,12 +539,12 @@ class CharacterUtility
         UnresolvedCall();
 
     B22:
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B69:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -556,12 +556,12 @@ class CharacterUtility
         if (x8 == 0) goto B47;
         // cmp w21, w8
         if (ArmCondition.GE) goto B38;
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
         goto B34;
 
-    B32:
+    B70:
         if ((w9 & (1UL << 0)) != 0) goto B34;
 
     B33:
@@ -578,12 +578,12 @@ class CharacterUtility
         goto B15;
 
     B38:
-        if ((w9 & (1UL << 0)) != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B42;
         goto B43;
 
-    B41:
+    B71:
         if ((w9 & (1UL << 0)) != 0) goto B43;
 
     B42:
@@ -625,27 +625,27 @@ class CharacterUtility
 
     B54:
         UnresolvedCall();
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
 
-    B64:
+    B72:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B67;
+        if (ArmCondition.NE) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B46;
         UnresolvedCall();
 
-    B67:
+    B75:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -872,38 +872,38 @@ class CharacterUtility
 
     public static string LoadSystemVoice(MasterGameCharacter character, MasterCard card)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.CharacterUtility.LoadSystemVoice);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public static string LoadSystemVoice(MasterGameCharacter character, string supportUnit)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B44;
+        if ((w8 & (1UL << 0)) == 0) goto B45;
 
-    B2:
+    B43:
         if (x8 != 0) goto B6;
         goto B20;
 
-    B4:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
 
-    B5:
+    B45:
         UnresolvedCall();
         if (x8 == 0) goto B20;
 
     B6:
         if (x8 == 0) goto B20;
-        if (w8 == 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
         if (x20 == 0) goto B21;
         _ = MasterGameCharacter.SupportUnitType;
         // cmp w0, #1
@@ -1009,24 +1009,24 @@ class CharacterUtility
 
     public static void PlaySystemVoice(MasterGameCharacter character, string unit, string prefix, int no, Action onFinished, Action<CriAtomExOutputAnalyzer> onPlay)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
 
-    B2:
+    B15:
         if (x8 != 0) goto B6;
         goto B13;
 
-    B4:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
 
-    B5:
+    B17:
         UnresolvedCall();
         if (x8 == 0) goto B13;
 
     B6:
         if (x8 == 0) goto B13;
-        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         CharacterUtility.GetVoiceName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;
@@ -1045,33 +1045,33 @@ class CharacterUtility
 
     public static void PlaySystemVoice(string voiceFileName, Action onFinished, Action<CriAtomExOutputAnalyzer> onPlay)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
 
-    B2:
+    B16:
         if (x8 != 0) goto B6;
         goto B13;
 
-    B4:
+    B17:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
 
-    B5:
+    B18:
         UnresolvedCall();
         if (x8 == 0) goto B13;
 
     B6:
         if (x8 == 0) goto B13;
-        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;
         TailCall(Sekai.SoundManager.PlayVoice);
 
     B10:
-        if (x19 == 0) goto B12;
+        if (x19 == 0) goto B22;
         TailJumpIndirect(x2);
 
-    B12:
+    B22:
         return;
 
     B13:
@@ -1080,8 +1080,8 @@ class CharacterUtility
 
     public static int[] UncheckedCharacterIdsToCheckedCharacterIds(int[] uncheckedCharacterIds)
     {
-        // Generated implementations: 2, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1094,9 +1094,9 @@ class CharacterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
-        CallConstructor<CharacterUtility.<>c__DisplayClass27_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1134,8 +1134,8 @@ class CharacterUtility
 
     public static int[] UncheckedCharacterUnitIdsToCheckedCharacterUnitIds(int[] uncheckedCharacterIds)
     {
-        // Generated implementations: 2, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1148,9 +1148,9 @@ class CharacterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
-        CallConstructor<CharacterUtility.<>c__DisplayClass28_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1210,10 +1210,10 @@ class CharacterUtility
     B7:
         if (w8 == 0) goto B12;
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         CP.LogUtility.LogError(/* … */);
         return Result();
 

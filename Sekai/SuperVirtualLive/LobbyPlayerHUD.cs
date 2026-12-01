@@ -10,20 +10,20 @@ class LobbyPlayerHUD
 
     public void Destroy()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
 
-    B2:
+    B17:
         if (x20 != 0) goto B6;
-        goto B12;
+        goto B20;
 
-    B4:
+    B18:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
 
-    B5:
+    B19:
         UnresolvedCall();
-        if (x20 == 0) goto B12;
+        if (x20 == 0) goto B20;
 
     B6:
         if ((w8 & (1UL << 0)) != 0) goto B8;
@@ -33,16 +33,16 @@ class LobbyPlayerHUD
     B8:
         if (x0 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B20;
         if (x0 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
 
-    B12:
+    B20:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B22;
         TailCall(UnityEngine.Object.Destroy);
 
-    B14:
+    B22:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -52,16 +52,16 @@ class LobbyPlayerHUD
 
     public void OnDisable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.UserDataManager.remove_OnUpdateFriend);
 
     B4:
@@ -70,16 +70,16 @@ class LobbyPlayerHUD
 
     public void OnEnable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.UserDataManager.add_OnUpdateFriend);
 
     B4:
@@ -126,10 +126,10 @@ class LobbyPlayerHUD
         SuperVirtualLive.LobbyPlayerHUD.UpdateColor(/* … */);
         // cmp w8, #2
         if (ArmCondition.NE) goto B16;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B11:
+    B20:
         if (x21 == 0) goto B18;
         if (x0 == 0) goto B18;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
@@ -179,15 +179,11 @@ class LobbyPlayerHUD
 
     public void Start()
     {
-        if (w8 == 0) goto B3;
-        if (x20 != 0) goto B4;
-        goto B8;
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
-        if (x20 == 0) goto B8;
 
-    B4:
+    B14:
+        if (x20 == 0) goto B8;
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -210,11 +206,12 @@ class LobbyPlayerHUD
 
     private void UpdateColor()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B9;
+    B48:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -324,12 +321,13 @@ class LobbyPlayerHUD
 
     public void UpdateHud()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B25;
+    B38:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B7;
@@ -345,15 +343,16 @@ class LobbyPlayerHUD
     B7:
         if (x8 == 0) goto B10;
         CallIndirect(x9);
-        if (x8 != 0) goto B11;
+        if (x8 != 0) goto B39;
         goto B12;
 
     B10:
         if (x8 == 0) goto B12;
 
-    B11:
+    B39:
         CallIndirect(x9);
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
 
     B12:
         if (w8 != 0) goto B14;
@@ -373,13 +372,9 @@ class LobbyPlayerHUD
         _ = UnityEngine.Component.gameObject;
         if (w20 == 0) goto B23;
         // cmp w9, #8
-        if (ArmCondition.HS) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B26;
-
-    B21:
-        // cmp w8, #9
-        if (x0 != 0) goto B27;
-        goto B37;
+        if (ArmCondition.HS) goto B42;
+        if ((w9 & (1UL << 0)) == 0) goto B42;
+        goto B43;
 
     B23:
         if (x0 == 0) goto B37;
@@ -388,17 +383,18 @@ class LobbyPlayerHUD
     B25:
         return;
 
-    B26:
-        if (x0 == 0) goto B37;
+    B42:
+        // cmp w8, #9
 
-    B27:
+    B43:
+        if (x0 == 0) goto B37;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B37;
         _ = UnityEngine.Transform.position;
         Multiplay.VirtualLiveLobbyHUD.LobbyToUIPosition(/* … */);
         if (x20 == 0) goto B37;
         UnityEngine.Transform.set_position(/* … */);
-        if (w8 != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
     B31:

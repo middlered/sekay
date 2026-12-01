@@ -27,10 +27,10 @@ class AnotherVocalArchiveLockSubWindowDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         SoundManager.PopBGM(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         if (x0 == 0) goto B8;
         TailCall(Sekai.OutGameController.SetupBeatSync);
 
@@ -58,24 +58,24 @@ class AnotherVocalArchiveLockSubWindowDialog
         if (x0 == 0) goto B14;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B14;
-        if (w8 == 0) goto B8;
-        if (x21 != 0) goto B12;
-        goto B9;
+        if (w9 == 0) goto B20;
+        if (x20 != 0) goto B24;
+        goto B21;
 
-    B8:
+    B20:
         UnresolvedCall();
-        if (x21 != 0) goto B12;
+        if (x20 != 0) goto B24;
 
-    B9:
-        if (w9 != 0) goto B11;
+    B21:
+        if (w10 != 0) goto B23;
         UnresolvedCall();
 
-    B11:
+    B23:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B24:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B14;
         AnotherVocalArchiveLockSubWindowDialog.SetTransitionTypeAreaShop(/* … */);
@@ -168,10 +168,10 @@ class AnotherVocalArchiveLockSubWindowDialog
         AnotherVocalArchiveLockSubWindowDialog.UpdateItemInfo(/* … */);
         if (x0 == 0) goto B19;
         _ = MasterMusicVocalModel.AssetBundleName;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B7:
+    B22:
         AssetBundleNames.GetMusicShortName(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B19;
@@ -181,22 +181,22 @@ class AnotherVocalArchiveLockSubWindowDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B19;
+        if (x24 == 0) goto B19;
         SoundManager.LoadSoundBundleAsync(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         MasterDataManager.GetMasterMusicAll(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B12:
+    B26:
         MusicUtility.GetJacketVariableResourceInfo(/* … */);
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B28;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B16;
         goto B18;
 
-    B15:
+    B28:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B18;
@@ -224,10 +224,10 @@ class AnotherVocalArchiveLockSubWindowDialog
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         CallIndirect(x9);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         MusicUtility.GetVocalOrHyphenText(/* … */);
         if (x20 == 0) goto B9;
         TailJumpIndirect(x3);

@@ -87,14 +87,11 @@ class ConfirmSubmitViewDataModel
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B19:
-
-    B20:
-        CP.LogUtility.LogError(/* … */);
-        return Result();
+    B44:
+        goto B20;
 
     B21:
         UnresolvedCall();
@@ -145,11 +142,14 @@ class ConfirmSubmitViewDataModel
         UnresolvedCall();
 
     B37:
-        if (w8 != 0) goto B39;
+        if (w8 != 0) goto B45;
         UnresolvedCall();
 
-    B39:
-        goto B20;
+    B45:
+
+    B20:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
 
     B40:
         UnresolvedCall();

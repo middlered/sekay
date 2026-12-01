@@ -16,10 +16,10 @@ class LookAtCore
 
     private float CalcStepLookSpeed()
     {
-        // fcmp s9, s10
+        // fcmp s2, s9
         if (ArmCondition.GE) goto B2;
         _ = UnityEngine.Time.deltaTime;
-        // fcmp s0, s10
+        // fcmp s0, s9
         return Result();
 
     B2:
@@ -39,7 +39,7 @@ class LookAtCore
         if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B10;
         UnresolvedCall();
-        return;
+        goto B13;
 
     B6:
         // fcmp s0, s9
@@ -51,6 +51,8 @@ class LookAtCore
     B8:
         if (x0 == 0) goto B10;
         UnresolvedCall();
+
+    B13:
         return;
 
     B10:
@@ -79,14 +81,18 @@ class LookAtCore
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B47;
         _ = UnityEngine.Transform.forward;
-        if (w8 == 0) goto B39;
-        if (w8 == 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
+        UnresolvedCall();
+
+    B50:
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
 
     B10:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B23;
-        if (w8 != 0) goto B27;
-        goto B26;
+        if (ArmCondition.LE) goto B55;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+        goto B27;
 
     B13:
         if (x8 == 0) goto B35;
@@ -102,23 +108,23 @@ class LookAtCore
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B53;
         UnresolvedCall();
 
-    B20:
+    B53:
         CP.LogUtility.LogError(/* … */);
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
 
-    B22:
+    B54:
         goto B46;
 
-    B23:
-        if (w8 != 0) goto B25;
+    B55:
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
 
-    B25:
-        if (w8 != 0) goto B27;
+    B56:
+        if ((w8 & (1UL << 0)) != 0) goto B27;
 
     B26:
         UnresolvedCall();
@@ -129,7 +135,7 @@ class LookAtCore
 
     B29:
         // fcmp s0, #0.0
-        if (ArmCondition.NE) goto B41;
+        if (ArmCondition.NE) goto B57;
         if (x0 == 0) goto B47;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B47;
@@ -153,25 +159,17 @@ class LookAtCore
         if ((w8 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B39:
-        UnresolvedCall();
-        if (w8 != 0) goto B10;
-
-    B40:
-        UnresolvedCall();
-        goto B10;
-
-    B41:
+    B57:
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
         UnityEngine.Quaternion.LookRotation(/* … */);
         if (x0 == 0) goto B47;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B47;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
 
-    B45:
+    B59:
         UnityEngine.Quaternion.op_Multiply(/* … */);
 
     B46:
@@ -183,79 +181,71 @@ class LookAtCore
 
     private Vector3 GetYawPitch(Quaternion q)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         TailCall(Sekai.Ik.LookAtCore.GetYawPitch);
     }
 
     private Vector3 GetYawPitch(Vector3 vec)
     {
-        if (w8 == 0) goto B21;
-        if (w8 == 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        if (w8 != 0) goto B2;
+        UnresolvedCall();
 
     B2:
         // fcmp s3, s1
-        if (ArmCondition.LE) goto B5;
-        if (w8 != 0) goto B8;
+        if (ArmCondition.LE) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         goto B8;
 
-    B5:
-        if (w8 != 0) goto B7;
+    B30:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
 
     B8:
         // fcmp s2, s1
-        if (ArmCondition.MI) goto B10;
+        if (ArmCondition.MI) goto B32;
         UnresolvedCall();
 
-    B10:
+    B32:
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
         UnityEngine.Quaternion.op_Multiply(/* … */);
-        if (w8 == 0) goto B23;
-        if (w8 == 0) goto B24;
-
-    B12:
-        // fcmp s0, s1
-        if (ArmCondition.LE) goto B15;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
-        goto B18;
 
-    B15:
-        if (w8 != 0) goto B17;
+    B34:
+        if (w8 != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        // fcmp s0, s2
+        if (ArmCondition.LE) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+        UnresolvedCall();
+        goto B41;
+
+    B39:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
 
-    B18:
+    B41:
         // fcmp s1, s2
         if (ArmCondition.MI) goto B20;
         UnresolvedCall();
 
     B20:
         return Result();
-
-    B21:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B22:
-        UnresolvedCall();
-        goto B2;
-
-    B23:
-        UnresolvedCall();
-        if (w8 != 0) goto B12;
-
-    B24:
-        UnresolvedCall();
-        goto B12;
     }
 
     public bool IsIdle()
@@ -309,33 +299,35 @@ class LookAtCore
         if (ArmCondition.LT) goto B11;
         if (x20 == 0) goto B17;
         UnityEngine.Animations.Rigging.RigConstraint<__Il2CppFullySharedGenericStructType, __Il2CppFullySharedGenericStructType, object>.set_weight(/* … */);
-        if (w8 == 0) goto B16;
-        if (w8 != 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B7:
-        if (w8 != 0) goto B9;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
         if (x19 == 0) goto B17;
         Core.Model.MotionController.MoveEye(/* … */);
-        goto B16;
+        goto B25;
 
     B11:
         UnityEngine.UIElements.Experimental.Easing.InOutSine(/* … */);
         if (x20 == 0) goto B17;
         UnityEngine.Animations.Rigging.RigConstraint<__Il2CppFullySharedGenericStructType, __Il2CppFullySharedGenericStructType, object>.set_weight(/* … */);
-        if (w8 == 0) goto B16;
-        if (w8 != 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B15:
+    B24:
         UnityEngine.UIElements.Experimental.Easing.InOutSine(/* … */);
         UnityEngine.Quaternion.Slerp(/* … */);
         Ik.LookAtCore.SetEyeMove(/* … */);
 
-    B16:
+    B25:
         // fcmp s8, s9
         return Result();
 
@@ -353,98 +345,111 @@ class LookAtCore
     B2:
         if (x0 == 0) goto B175;
         UnityEngine.Animations.Rigging.RigConstraint<__Il2CppFullySharedGenericStructType, __Il2CppFullySharedGenericStructType, object>.set_weight(/* … */);
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B166;
-        if (w8 != 0) goto B13;
-        if (w8 != 0) goto B12;
-        goto B11;
+        if (w8 != 0) goto B182;
+        if ((w8 & (1UL << 0)) == 0) goto B180;
+        goto B181;
 
     B8:
         if (x0 == 0) goto B175;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.Transform.forward;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B181;
 
-    B11:
+    B180:
         UnresolvedCall();
 
-    B12:
+    B181:
         UnityEngine.Quaternion.LookRotation(/* … */);
 
-    B13:
+    B182:
         if (x0 == 0) goto B175;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B65;
-        if (w8 == 0) goto B66;
+        if ((w8 & (1UL << 0)) != 0) goto B77;
+        UnresolvedCall();
+
+    B77:
+        if (w8 != 0) goto B17;
+        UnresolvedCall();
 
     B17:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B19;
-        goto B22;
+        if (ArmCondition.LE) goto B186;
+        goto B187;
 
-    B19:
-        if (w8 != 0) goto B21;
+    B186:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
 
-    B22:
-        // fcmp s12, s13
-        if (ArmCondition.GE) goto B25;
+    B187:
+        // fcmp s2, s12
+        if (ArmCondition.GE) goto B189;
         _ = UnityEngine.Time.deltaTime;
-        // fcmp s0, s13
-        if (w8 != 0) goto B27;
-        goto B26;
+        // fcmp s0, s12
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+        goto B190;
 
-    B25:
+    B189:
         _ = UnityEngine.Time.deltaTime;
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B190;
 
     B26:
         UnresolvedCall();
 
-    B27:
+    B190:
         UnityEngine.Quaternion.LookRotation(/* … */);
-        if (w8 != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B191;
         UnresolvedCall();
 
-    B29:
+    B191:
         UnityEngine.Quaternion.op_Multiply(/* … */);
-        if (w8 == 0) goto B67;
-        if (w8 == 0) goto B68;
+        if ((w8 & (1UL << 0)) != 0) goto B193;
+        UnresolvedCall();
+
+    B193:
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
 
     B31:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B34;
-        if (w8 != 0) goto B38;
-        goto B37;
+        if (ArmCondition.LE) goto B196;
+        if ((w8 & (1UL << 0)) == 0) goto B199;
+        goto B200;
+
+    B196:
+        if ((w8 & (1UL << 0)) != 0) goto B198;
+        UnresolvedCall();
+
+    B198:
+        if ((w8 & (1UL << 0)) != 0) goto B200;
+
+    B199:
+        UnresolvedCall();
+
+    B200:
+        UnityEngine.Quaternion.op_Multiply(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+        UnresolvedCall();
 
     B34:
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B203;
         UnresolvedCall();
 
-    B36:
-        if (w8 != 0) goto B38;
-
-    B37:
-        UnresolvedCall();
-
-    B38:
-        UnityEngine.Quaternion.op_Multiply(/* … */);
-        if (w8 == 0) goto B69;
-        if (w8 == 0) goto B70;
-
-    B40:
+    B203:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B42;
+        if (ArmCondition.LE) goto B204;
         goto B45;
 
-    B42:
-        if (w8 != 0) goto B44;
+    B204:
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
     B44:
@@ -454,95 +459,67 @@ class LookAtCore
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.Transform.forward;
-        if (w8 == 0) goto B71;
-        if (w8 == 0) goto B72;
+        if ((w8 & (1UL << 0)) != 0) goto B207;
+        UnresolvedCall();
+
+    B207:
+        if (w8 != 0) goto B49;
+        UnresolvedCall();
 
     B49:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B51;
-        goto B54;
+        if (ArmCondition.LE) goto B209;
+        goto B210;
 
-    B51:
-        if (w8 != 0) goto B53;
+    B209:
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
 
     B53:
 
-    B54:
-        if (w27 != 0) goto B56;
+    B210:
+        if (w8 == 0) goto B212;
+        goto B213;
+
+    B212:
+        UnresolvedCall();
+        // cmp w8, #0
+
+    B213:
+        UnresolvedCall();
+        UnresolvedCall();
+        // fcmp s1, s2
+        // fcmp s1, s2
+        if (w27 == 0) goto B215;
         UnresolvedCall();
 
-    B56:
-        UnresolvedCall();
-        UnresolvedCall();
-        // fcmp s1, #0.0
-        // fcmp s1, #0.0
-        if (w27 == 0) goto B73;
+    B215:
         // fcmp d0, d1
-        if (ArmCondition.LE) goto B74;
-
-    B58:
+        if (ArmCondition.LE) goto B218;
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
-        if (w8 != 0) goto B60;
+        if ((w8 & (1UL << 0)) != 0) goto B101;
         UnresolvedCall();
 
-    B60:
+    B101:
         if (w8 != 0) goto B62;
         UnresolvedCall();
 
     B62:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B75;
-        if (w8 != 0) goto B79;
-        goto B78;
+        if (ArmCondition.LE) goto B219;
+        if ((w8 & (1UL << 0)) == 0) goto B78;
+        goto B79;
 
-    B65:
-        UnresolvedCall();
-        if (w8 != 0) goto B17;
-
-    B66:
-        UnresolvedCall();
-        goto B17;
-
-    B67:
-        UnresolvedCall();
-        if (w8 != 0) goto B31;
-
-    B68:
-        UnresolvedCall();
-        goto B31;
-
-    B69:
-        UnresolvedCall();
-        if (w8 != 0) goto B40;
-
-    B70:
-        UnresolvedCall();
-        goto B40;
-
-    B71:
-        UnresolvedCall();
-        if (w8 != 0) goto B49;
-
-    B72:
-        UnresolvedCall();
-        goto B49;
-
-    B73:
-        UnresolvedCall();
-        // fcmp d0, d1
-        if (ArmCondition.GT) goto B58;
-
-    B74:
+    B218:
         goto B80;
 
-    B75:
-        if (w8 != 0) goto B77;
+    B219:
+        if ((w8 & (1UL << 0)) != 0) goto B220;
         UnresolvedCall();
 
-    B77:
-        if (w8 != 0) goto B79;
+    B220:
+        if ((w8 & (1UL << 0)) != 0) goto B79;
 
     B78:
         UnresolvedCall();
@@ -561,31 +538,47 @@ class LookAtCore
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B85;
+        if ((w8 & (1UL << 0)) != 0) goto B224;
         UnresolvedCall();
 
-    B85:
+    B224:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         if (x0 == 0) goto B175;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B113;
-        if (w8 == 0) goto B114;
+        if ((w8 & (1UL << 0)) == 0) goto B229;
+        if (w8 == 0) goto B230;
 
-    B89:
-        if (w8 == 0) goto B115;
+    B227:
+        if ((w8 & (1UL << 0)) == 0) goto B65;
 
-    B90:
-        if (w8 == 0) goto B116;
+    B16:
+        if (w8 == 0) goto B231;
 
-    B91:
+    B228:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B93;
+        if (ArmCondition.LE) goto B232;
         goto B96;
 
-    B93:
-        if (w8 != 0) goto B95;
+    B229:
+        UnresolvedCall();
+        if (w8 != 0) goto B227;
+
+    B230:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+
+    B65:
+        UnresolvedCall();
+        if (w8 != 0) goto B228;
+
+    B231:
+        UnresolvedCall();
+        goto B228;
+
+    B232:
+        if ((w8 & (1UL << 0)) != 0) goto B95;
         UnresolvedCall();
 
     B95:
@@ -595,76 +588,60 @@ class LookAtCore
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.Transform.forward;
-        if (w8 == 0) goto B117;
-        if (w8 == 0) goto B118;
-
-    B100:
-        // fcmp s0, s1
-        if (ArmCondition.LE) goto B103;
-        if (w8 != 0) goto B106;
+        if ((w8 & (1UL << 0)) != 0) goto B103;
         UnresolvedCall();
-        goto B106;
 
     B103:
-        if (w8 != 0) goto B105;
+        if (w8 != 0) goto B237;
         UnresolvedCall();
 
-    B105:
+    B237:
+        // fcmp s3, s1
+        if (ArmCondition.LE) goto B240;
+        if ((w8 & (1UL << 0)) != 0) goto B242;
+        UnresolvedCall();
+        goto B242;
 
-    B106:
+    B240:
+        if ((w8 & (1UL << 0)) != 0) goto B241;
+        UnresolvedCall();
+
+    B241:
+
+    B242:
         // fcmp s0, s1
-        if (ArmCondition.PL) goto B122;
+        if (ArmCondition.PL) goto B252;
         if (x0 == 0) goto B175;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.Transform.forward;
-        if (w8 == 0) goto B171;
-        if (w8 == 0) goto B172;
-
-    B111:
-        // fcmp s0, s1
-        if (ArmCondition.LE) goto B119;
-        goto B122;
-
-    B113:
-        UnresolvedCall();
-        if (w8 != 0) goto B89;
-
-    B114:
-        UnresolvedCall();
-        if (w8 != 0) goto B90;
-
-    B115:
-        UnresolvedCall();
-        if (w8 != 0) goto B91;
-
-    B116:
-        UnresolvedCall();
-        goto B91;
-
-    B117:
-        UnresolvedCall();
-        if (w8 != 0) goto B100;
-
-    B118:
-        UnresolvedCall();
-        goto B100;
-
-    B119:
-        if (w8 != 0) goto B121;
+        if ((w8 & (1UL << 0)) != 0) goto B247;
         UnresolvedCall();
 
-    B121:
-
-    B122:
-        if (w8 != 0) goto B124;
+    B247:
+        if (w8 != 0) goto B249;
         UnresolvedCall();
 
-    B124:
+    B249:
+        // fcmp s3, s1
+        if (ArmCondition.LE) goto B251;
+        goto B252;
+
+    B251:
+        if ((w8 & (1UL << 0)) != 0) goto B105;
+        UnresolvedCall();
+
+    B105:
+
+    B252:
+        if (w8 != 0) goto B254;
+        UnresolvedCall();
+
+    B254:
         UnresolvedCall();
         // fcmp d0, d1
-        if (ArmCondition.LE) goto B132;
-        // fcmp s0, #0.0
+        if (ArmCondition.LE) goto B259;
+        // fcmp s0, s1
         if (x0 == 0) goto B175;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B175;
@@ -675,16 +652,16 @@ class LookAtCore
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B131;
+        if ((w8 & (1UL << 0)) != 0) goto B131;
         UnresolvedCall();
 
     B131:
         UnityEngine.Quaternion.LookRotation(/* … */);
-        goto B133;
+        goto B260;
 
-    B132:
+    B259:
 
-    B133:
+    B260:
         // fcmp s0, s2
         if (ArmCondition.LE) goto B138;
         // fcmp s1, s0
@@ -717,17 +694,17 @@ class LookAtCore
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B145;
+        if ((w8 & (1UL << 0)) != 0) goto B262;
         UnresolvedCall();
 
-    B145:
+    B262:
         UnityEngine.Quaternion.op_Multiply(/* … */);
-        if (x21 == 0) goto B175;
+        if (x22 == 0) goto B175;
         UnityEngine.Transform.set_position(/* … */);
         // cmp w8, #1
         if (ArmCondition.EQ) goto B151;
-        if (w8 != 0) goto B158;
-        if (w8 != 0) goto B150;
+        if (w8 != 0) goto B266;
+        if ((w8 & (1UL << 0)) != 0) goto B150;
         UnresolvedCall();
 
     B150:
@@ -739,18 +716,19 @@ class LookAtCore
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B175;
         _ = UnityEngine.Transform.parent;
-        if (w8 != 0) goto B155;
+        if ((w8 & (1UL << 0)) != 0) goto B265;
         UnresolvedCall();
 
-    B155:
+    B265:
         UnityEngine.Quaternion.op_Multiply(/* … */);
-        if (x21 == 0) goto B175;
+        if (x22 == 0) goto B175;
         UnityEngine.Transform.InverseTransformVector(/* … */);
 
     B157:
 
-    B158:
-        if (w8 == 0) goto B165;
+    B266:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B165;
         if (x0 == 0) goto B175;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B175;
@@ -779,16 +757,8 @@ class LookAtCore
         _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B175;
         UnityEngine.Transform.TransformVector(/* … */);
-        if (w8 != 0) goto B12;
-        goto B11;
-
-    B171:
-        UnresolvedCall();
-        if (w8 != 0) goto B111;
-
-    B172:
-        UnresolvedCall();
-        goto B111;
+        if ((w8 & (1UL << 0)) == 0) goto B180;
+        goto B181;
 
     B173:
         UnityEngine.Quaternion.Slerp(/* … */);
@@ -807,32 +777,32 @@ class LookAtCore
 
     private void SetEyeMove(Quaternion rotation)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B2:
+    B21:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         Ik.LookAtCore.GetYawPitch(/* … */);
         // fcmp s0, s5
         // fcmp s0, s5
         // fcmp s1, s3
         // fcmp s0, s5
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B4:
+    B22:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
         // fcmp s10, s0
         if (ArmCondition.LE) goto B16;
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         if (w8 == 0) goto B12;
 
     B9:
         // fcmp s10, s0
-        if (ArmCondition.LE) goto B13;
+        if (ArmCondition.LE) goto B24;
 
     B10:
         goto B16;
@@ -846,11 +816,11 @@ class LookAtCore
         // fcmp s10, s0
         if (ArmCondition.GT) goto B10;
 
-    B13:
-        if (w8 != 0) goto B15;
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B15:
+    B25:
 
     B16:
         if (x0 == 0) goto B18;
@@ -903,9 +873,9 @@ class LookAtCore
     {
         // cmp w8, #1
         if (ArmCondition.NE) goto B3;
+        if (w20 == 0) goto B3;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B3;
-        if ((w20 & (1UL << 0)) != 0) goto B4;
+        if (ArmCondition.EQ) goto B4;
 
     B3:
 
@@ -1044,16 +1014,20 @@ class LookAtCore
     B8:
         // cmp w8, w19
         if (ArmCondition.EQ) goto B7;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
         if (x21 == 0) goto B15;
         Core.Model.MotionController.MoveEye(/* … */);
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B14:
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
         return;
 
     B15:

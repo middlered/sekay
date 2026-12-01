@@ -32,12 +32,12 @@ class VirtualLiveShopPageBase
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -79,23 +79,23 @@ class VirtualLiveShopPageBase
 
     B23:
         UnresolvedCall();
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
 
-    B29:
+    B34:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B17;
         UnresolvedCall();
 
-    B32:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -110,14 +110,14 @@ class VirtualLiveShopPageBase
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B7;
         VirtualLiveShopExchangeConfirmDialog.SetUp(/* … */);
@@ -152,10 +152,10 @@ class VirtualLiveShopPageBase
 
     public string GetName()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B9;
         TailJumpIndirect(x2);
 
-    B2:
+    B9:
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -184,13 +184,14 @@ class VirtualLiveShopPageBase
 
     public void InitializeData()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         ReadHistoryData.LoadFromStorage(/* … */);
         UnresolvedCall();
         CallIndirect(x9);
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         return;
     }
 
@@ -215,7 +216,7 @@ class VirtualLiveShopPageBase
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -234,7 +235,7 @@ class VirtualLiveShopPageBase
 
     private void OnClickCell(VirtualLiveShopCell cell)
     {
-        // Generated implementations: 1, 132 bytes total.
+        // Generated implementations: 1, 136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -265,7 +266,7 @@ class VirtualLiveShopPageBase
         if (x23 == 0) goto B17;
 
     B14:
-        if (x22 != 0) goto B20;
+        if (x22 != 0) goto B24;
         goto B23;
 
     B16:
@@ -282,9 +283,10 @@ class VirtualLiveShopPageBase
         UnresolvedCall();
         if (x22 == 0) goto B23;
 
-    B20:
+    B24:
         UI.ListView.OnExcuteAllCell(/* … */);
-        VirtualLiveShopCell.set_IsSelected(/* … */);
+        if (x0 == 0) goto B23;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B23;
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
@@ -345,14 +347,15 @@ class VirtualLiveShopPageBase
 
     public void SaveReadHistory()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         ReadHistoryData.LoadFromStorage(/* … */);
         UnresolvedCall();
         VirtualLiveShopPageBase.UpdateReadHistory(/* … */);
         CallIndirect(x9);
         TailCall(Sekai.ReadHistoryData.SaveToStorage);
 
-    B2:
+    B5:
         return;
     }
 
@@ -365,16 +368,15 @@ class VirtualLiveShopPageBase
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B9;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
         if (x20 == 0) goto B9;
         UI.ListView.SetContentPosition(/* … */);
-        if (x8 == 0) goto B8;
-        // cmp w8, #0
+        if (x8 == 0) goto B12;
 
-    B8:
+    B12:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -399,12 +401,12 @@ class VirtualLiveShopPageBase
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -457,26 +459,26 @@ class VirtualLiveShopPageBase
 
     B27:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
 
-    B36:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
 
-    B39:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

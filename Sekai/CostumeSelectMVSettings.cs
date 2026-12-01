@@ -5,10 +5,10 @@ class CostumeSelectMVSettings
 {
     public CostumeSelectMVSettings()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -92,11 +92,11 @@ class CostumeSelectMVSettings
 
     private void SetBackgroundSize()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #2
         TailCall(UnityEngine.RectTransform.set_sizeDelta);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -188,7 +188,7 @@ class CostumeSelectMVSettings
 
     public void Submit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -198,14 +198,16 @@ class CostumeSelectMVSettings
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B50;
+    B53:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B50;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B54;
         goto B50;
 
-    B5:
-        if (w9 == 0) goto B39;
+    B54:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B39;
         MVOnlyDeckCacheData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B51;
         if (x9 == 0) goto B51;
@@ -218,10 +220,10 @@ class CostumeSelectMVSettings
         // cmp x21, x8
         if (ArmCondition.HS) goto B52;
 
-    B13:
+    B57:
         UnresolvedCall();
 
-    B14:
+    B58:
         if (x8 == 0) goto B51;
 
     B15:
@@ -231,26 +233,26 @@ class CostumeSelectMVSettings
         if (x8 == 0) goto B51;
         if (x9 == 0) goto B51;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         CallConstructor<MVOnlyDeckCostumeLocalData>(/* … */);
-        if (x25 == 0) goto B51;
+        if (x24 == 0) goto B51;
         if (x22 == 0) goto B51;
         if (x28 == 0) goto B51;
         UnresolvedCall();
         if (x0 == 0) goto B33;
         // cmp x21, x8
         if (ArmCondition.HS) goto B52;
-        goto B13;
+        goto B57;
 
     B26:
         if (x8 == 0) goto B51;
         if (x9 == 0) goto B51;
         // cmp w10, w9
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B58;
         System.Enum.ToString(/* … */);
         System.String.op_Inequality(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B58;
         UnresolvedCall();
         CallConstructor<MVOnlyDeckCostumeLocalData>(/* … */);
         if (x23 == 0) goto B51;
@@ -261,15 +263,6 @@ class CostumeSelectMVSettings
     B33:
         UnresolvedCall();
         UnresolvedCall();
-
-    B34:
-        if (w9 == 0) goto B44;
-        System.Enum.ToString(/* … */);
-        if (x21 == 0) goto B51;
-        UnresolvedCall();
-        if (x0 == 0) goto B51;
-        if (x8 == 0) goto B51;
-        goto B45;
 
     B39:
         if (w8 == 0) goto B46;
@@ -283,16 +276,16 @@ class CostumeSelectMVSettings
         CallConstructor<PutUserFixCostumeAPI>(/* … */);
         _ = APIExecutor.Instance;
         if (x0 == 0) goto B51;
-        goto B49;
+        goto B63;
 
-    B44:
+    B34:
+        if (w9 == 0) goto B44;
+        System.Enum.ToString(/* … */);
+        if (x21 == 0) goto B51;
         UnresolvedCall();
-        CallConstructor<MVOnlyDeckFixCostumeLocalData>(/* … */);
-        UnresolvedCall();
-
-    B45:
-        MVOnlyDeckCacheData.SaveMVOnlyDeckCacheData(/* … */);
-        goto B50;
+        if (x0 == 0) goto B51;
+        if (x8 == 0) goto B51;
+        goto B64;
 
     B46:
         if (x8 == 0) goto B51;
@@ -301,8 +294,17 @@ class CostumeSelectMVSettings
         _ = APIExecutor.Instance;
         if (x0 == 0) goto B51;
 
-    B49:
+    B63:
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        goto B50;
+
+    B44:
+        UnresolvedCall();
+        CallConstructor<MVOnlyDeckFixCostumeLocalData>(/* … */);
+        UnresolvedCall();
+
+    B64:
+        MVOnlyDeckCacheData.SaveMVOnlyDeckCacheData(/* … */);
 
     B50:
         return;

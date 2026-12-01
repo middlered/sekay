@@ -49,7 +49,7 @@ class VirtualLiveScheduleBaseCell
 
     public void SetupForHasAfterLive(List<VirtualLiveInfoScheduleData.Setting> settings)
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -87,11 +87,8 @@ class VirtualLiveScheduleBaseCell
         CallIndirect(x9);
         if (x21 == 0) goto B21;
         CallIndirect(x9);
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        goto B20;
+        if (w8 != 0) goto B20;
+        goto B18;
 
     B15:
         if (x21 == 0) goto B21;
@@ -100,10 +97,10 @@ class VirtualLiveScheduleBaseCell
         CallIndirect(x9);
         if (x21 == 0) goto B21;
         CallIndirect(x9);
-        if (w8 != 0) goto B19;
-        UnresolvedCall();
+        if (w8 != 0) goto B20;
 
-    B19:
+    B18:
+        UnresolvedCall();
 
     B20:
         WordingManager.Get(/* … */);

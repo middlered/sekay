@@ -86,78 +86,88 @@ class MasterVirtualLiveBeginnerSchedule
 
     public DateTime get_FirstLiveEndTime()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = MasterVirtualLiveBeginnerSchedule.DayOfWeek;
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+        if (w9 == 0) goto B10;
         TimeUtility.GetNearestDayOfWeekFromTutorialEndTime(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B11;
 
-    B6:
+    B9:
+        TailCall(System.DateTime.op_Addition);
+
+    B10:
+        UnresolvedCall();
+        TimeUtility.GetNearestDayOfWeekFromTutorialEndTime(/* … */);
+        if (w9 != 0) goto B9;
+
+    B11:
+        UnresolvedCall();
         TailCall(System.DateTime.op_Addition);
     }
 
     public long get_FirstLiveEndTimeStamp()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = MasterVirtualLiveBeginnerSchedule.FirstLiveEndTime;
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B9;
 
-    B2:
+    B7:
         TailCall(Sekai.TimeUtility.DateTimeToTimestamp);
 
-    B3:
+    B8:
         UnresolvedCall();
         _ = MasterVirtualLiveBeginnerSchedule.FirstLiveEndTime;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B7;
 
-    B4:
+    B9:
         UnresolvedCall();
         TailCall(Sekai.TimeUtility.DateTimeToTimestamp);
     }
 
     public DateTime get_FirstLiveStartTime()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = MasterVirtualLiveBeginnerSchedule.DayOfWeek;
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+        if (w9 == 0) goto B10;
         TimeUtility.GetNearestDayOfWeekFromTutorialEndTime(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B11;
 
-    B6:
+    B9:
+        TailCall(System.DateTime.op_Addition);
+
+    B10:
+        UnresolvedCall();
+        TimeUtility.GetNearestDayOfWeekFromTutorialEndTime(/* … */);
+        if (w9 != 0) goto B9;
+
+    B11:
+        UnresolvedCall();
         TailCall(System.DateTime.op_Addition);
     }
 
     public long get_FirstLiveStartTimeStamp()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = MasterVirtualLiveBeginnerSchedule.FirstLiveStartTime;
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B9;
 
-    B2:
+    B7:
         TailCall(Sekai.TimeUtility.DateTimeToTimestamp);
 
-    B3:
+    B8:
         UnresolvedCall();
         _ = MasterVirtualLiveBeginnerSchedule.FirstLiveStartTime;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B7;
 
-    B4:
+    B9:
         UnresolvedCall();
         TailCall(Sekai.TimeUtility.DateTimeToTimestamp);
     }

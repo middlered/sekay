@@ -90,21 +90,21 @@ class VirtualLiveLogManager
         if (x0 == 0) goto B39;
         CallIndirect(x9);
         if (x0 == 0) goto B39;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B41;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B42;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B41:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x23 != 0) goto B14;
         goto B39;
 
-    B13:
-        CallIndirect(x8);
+    B42:
+        CallIndirect(x9);
         if (x23 == 0) goto B39;
 
     B14:
@@ -112,21 +112,21 @@ class VirtualLiveLogManager
         if (x0 == 0) goto B39;
         CallIndirect(x9);
         if (x0 == 0) goto B39;
-        if (x9 == 0) goto B20;
+        if (x9 == 0) goto B44;
 
     B18:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.EQ) goto B45;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B44:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x24 != 0) goto B23;
         goto B39;
 
-    B22:
-        CallIndirect(x8);
+    B45:
+        CallIndirect(x9);
         if (x24 == 0) goto B39;
 
     B23:
@@ -139,7 +139,7 @@ class VirtualLiveLogManager
         if (ArmCondition.NE) goto B37;
         if (w8 == 0) goto B30;
         StreamingLive.Utility.StreamingLiveUtility.HasLiveTicket(/* … */);
-        if (w0 != 0) goto B31;
+        if (w0 != 0) goto B48;
         goto B37;
 
     B30:
@@ -147,13 +147,13 @@ class VirtualLiveLogManager
         StreamingLive.Utility.StreamingLiveUtility.HasLiveTicket(/* … */);
         if (w0 == 0) goto B37;
 
-    B31:
-        if (w8 == 0) goto B34;
+    B48:
+        if (w9 == 0) goto B50;
         StreamingLive.Utility.StreamingLiveUtility.GetStreamingLiveTicketMaster(/* … */);
         if (x0 != 0) goto B35;
         goto B37;
 
-    B34:
+    B50:
         UnresolvedCall();
         StreamingLive.Utility.StreamingLiveUtility.GetStreamingLiveTicketMaster(/* … */);
         if (x0 == 0) goto B37;
@@ -175,28 +175,28 @@ class VirtualLiveLogManager
 
     public void SetAvatarMotionUsage(int avatarMotionId)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.VirtualLive.VirtualLiveLogManager.Setting.SetAvatarMotionUsage);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetCommentCount()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetJumpCount()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -222,28 +222,28 @@ class VirtualLiveLogManager
 
     public void SetPenlightColorChangeUsage(int penlightColorId)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.VirtualLive.VirtualLiveLogManager.Setting.SetPenlightColorChangeUsage);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetStampUsage(int stampId)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.VirtualLive.VirtualLiveLogManager.Setting.SetStampUsage);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(VirtualLiveController controller)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();

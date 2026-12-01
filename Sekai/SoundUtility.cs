@@ -5,7 +5,7 @@ class SoundUtility
 {
     static SoundUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -17,7 +17,7 @@ class SoundUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -35,50 +35,40 @@ class SoundUtility
 
     public static void FadePlaySe(string input)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B20;
+    B26:
+        if (x0 == 0) goto B19;
         System.String.Split(/* … */);
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B19;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B17;
+        if (ArmCondition.LT) goto B9;
 
     B6:
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B19;
         System.String.Trim(/* … */);
         // cmp w22, w8
-        if (ArmCondition.HS) goto B19;
+        if (ArmCondition.HS) goto B20;
         UnresolvedCall();
         // cmp w22, w8
         if (ArmCondition.LT) goto B6;
-        // cmp w9, #3
-        if (ArmCondition.NE) goto B18;
 
-    B10:
-        if (w8 == 0) goto B19;
+    B9:
+        // cmp w9, #3
+        if (ArmCondition.NE) goto B21;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.LS) goto B20;
         System.Single.TryParse(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B21;
+        if ((w0 & (1UL << 0)) == 0) goto B29;
         // cmp w8, #2
-        if (ArmCondition.LS) goto B19;
+        if (ArmCondition.LS) goto B20;
         System.Single.TryParse(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B19;
         SoundManager.FadePlaySE(/* … */);
         return;
-
-    B17:
-        // cmp w9, #3
-        if (ArmCondition.EQ) goto B10;
-
-    B18:
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B23;
 
     B19:
         UnresolvedCall();
@@ -87,6 +77,11 @@ class SoundUtility
         UnresolvedCall();
 
     B21:
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B23;
+
+    B29:
         UnresolvedCall();
         UnresolvedCall();
         goto B23;
@@ -104,15 +99,15 @@ class SoundUtility
 
     public static void FadeSeVolume(string input)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B18;
+    B25:
+        if (x0 == 0) goto B18;
         System.String.Split(/* … */);
         if (x0 == 0) goto B18;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B16;
+        if (ArmCondition.LT) goto B27;
 
     B6:
         if (x0 == 0) goto B18;
@@ -122,13 +117,12 @@ class SoundUtility
         UnresolvedCall();
         // cmp w22, w8
         if (ArmCondition.LT) goto B6;
-        // cmp w9, #2
-        if (ArmCondition.NE) goto B17;
 
-    B10:
-        if (w8 == 0) goto B19;
+    B27:
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B20;
         System.Single.TryParse(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B20;
+        if ((w0 & (1UL << 0)) == 0) goto B28;
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B19;
         System.Single.TryParse(/* … */);
@@ -138,15 +132,6 @@ class SoundUtility
         SoundManager.FadeSEVolume(/* … */);
         return;
 
-    B16:
-        // cmp w9, #2
-        if (ArmCondition.EQ) goto B10;
-
-    B17:
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B22;
-
     B18:
         UnresolvedCall();
 
@@ -154,6 +139,11 @@ class SoundUtility
         UnresolvedCall();
 
     B20:
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B22;
+
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         goto B22;
@@ -171,15 +161,15 @@ class SoundUtility
 
     public static void FadeStopSe(string input)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B16;
+    B22:
+        if (x0 == 0) goto B16;
         System.String.Split(/* … */);
         if (x0 == 0) goto B16;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B14;
+        if (ArmCondition.LT) goto B24;
 
     B6:
         if (x0 == 0) goto B16;
@@ -189,11 +179,10 @@ class SoundUtility
         UnresolvedCall();
         // cmp w22, w8
         if (ArmCondition.LT) goto B6;
-        // cmp w9, #1
-        if (ArmCondition.NE) goto B15;
 
-    B10:
-        if (w8 == 0) goto B17;
+    B24:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         System.Single.TryParse(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -201,20 +190,16 @@ class SoundUtility
         SoundManager.FadeStopSE(/* … */);
         return;
 
-    B14:
-        // cmp w9, #1
-        if (ArmCondition.EQ) goto B10;
-
-    B15:
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B19;
-
     B16:
         UnresolvedCall();
 
     B17:
         UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B19;
 
     B18:
         UnresolvedCall();
@@ -229,11 +214,11 @@ class SoundUtility
 
     public static uint PlayRandomSe(string input)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B12;
+    B15:
+        if (x0 == 0) goto B12;
         System.String.Split(/* … */);
         if (x0 == 0) goto B12;
         // cmp w1, #1
@@ -242,10 +227,10 @@ class SoundUtility
     B6:
         if (x0 == 0) goto B12;
         System.String.Trim(/* … */);
-        // cmp w21, w8
+        // cmp w22, w8
         if (ArmCondition.HS) goto B13;
         UnresolvedCall();
-        // cmp w21, w1
+        // cmp w22, w1
         if (ArmCondition.LT) goto B6;
 
     B9:
@@ -265,12 +250,12 @@ class SoundUtility
 
     public static uint PlayRandomSe3d(string input, Vector3 position)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B15;
+    B18:
+        if (x0 == 0) goto B15;
         System.String.Split(/* … */);
         if (x0 == 0) goto B15;
         // cmp w1, #1
@@ -279,10 +264,10 @@ class SoundUtility
     B6:
         if (x0 == 0) goto B15;
         System.String.Trim(/* … */);
-        // cmp w21, w8
+        // cmp w22, w8
         if (ArmCondition.HS) goto B16;
         UnresolvedCall();
-        // cmp w21, w1
+        // cmp w22, w1
         if (ArmCondition.LT) goto B6;
 
     B9:
@@ -312,23 +297,23 @@ class SoundUtility
 
     B2:
         // cmp w19, #1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B18;
         if (w19 != 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B6:
-        if (x19 == 0) goto B13;
+    B16:
+        if (x0 == 0) goto B13;
         TailCall(Unresolved);
 
-    B8:
+    B18:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B10:
-        if (x19 == 0) goto B13;
+    B20:
+        if (x0 == 0) goto B13;
         TailCall(Unresolved);
 
     B12:

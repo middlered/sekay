@@ -24,12 +24,12 @@ class InventoryCell
 
     public void Setup(InventoryItemDataBase.Setting data, Action<InventoryItemDataBase.Setting> onClickAction, int lengthBorder = 20)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -48,15 +48,11 @@ class InventoryCell
         UI.CustomTextMesh.set_FontSize(/* … */);
         if (x0 == 0) goto B17;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 == 0) goto B12;
-        // cmp w8, #0
-        if (x0 != 0) goto B13;
-        goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
 
-    B12:
+    B21:
         if (x0 == 0) goto B17;
-
-    B13:
         UI.CustomImage.SetActive(/* … */);
         System.Int32.ToString(/* … */);
         if (x21 == 0) goto B17;

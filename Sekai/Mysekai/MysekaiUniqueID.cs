@@ -5,11 +5,11 @@ class MysekaiUniqueID
 {
     static MysekaiUniqueID()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         System.Guid.NewGuid(/* … */);
@@ -61,8 +61,8 @@ class MysekaiUniqueID
 
     B2:
         // cmp x8, #0
-        if (x20 == 0) goto B7;
-        if (x19 == 0) goto B7;
+        if (x20 == 0) goto B14;
+        if (x19 == 0) goto B14;
         System.Object.GetType(/* … */);
         System.Object.GetType(/* … */);
         if (w8 == 0) goto B8;
@@ -71,7 +71,7 @@ class MysekaiUniqueID
 
     B6:
 
-    B7:
+    B14:
         return Result();
 
     B8:

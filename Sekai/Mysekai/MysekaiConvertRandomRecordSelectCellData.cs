@@ -21,10 +21,10 @@ class MysekaiConvertRandomRecordSelectCellData
 
     public void InvokeOnSelected()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 

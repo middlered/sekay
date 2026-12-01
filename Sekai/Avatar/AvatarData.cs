@@ -30,79 +30,80 @@ class AvatarData
     B2:
         CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B29;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B5:
+    B32:
         UnresolvedCall();
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B35;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x23 == 0) goto B29;
+        if (x22 == 0) goto B29;
         MasterDataManager.GetMasterAvatarCostume(/* … */);
-        if (x19 != 0) goto B10;
-        goto B29;
+        goto B36;
 
-    B9:
+    B35:
+
+    B36:
         if (x19 == 0) goto B29;
-
-    B10:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B12:
+    B38:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x23 == 0) goto B29;
+        if (x22 == 0) goto B29;
         MasterDataManager.GetMasterAvatarAccessory(/* … */);
-        goto B16;
+        goto B40;
 
     B15:
 
-    B16:
+    B40:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
-    B18:
+    B41:
         UnresolvedCall();
-        if (w8 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x23 == 0) goto B29;
+        if (x22 == 0) goto B29;
         MasterDataManager.GetMasterAvatarSkinColor(/* … */);
-        goto B22;
+        goto B43;
 
     B21:
 
-    B22:
+    B43:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
-    B24:
+    B44:
         UnresolvedCall();
-        if (w8 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B47;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x22 == 0) goto B29;
         MasterDataManager.GetMasterAvatarCoordinate(/* … */);
+        goto B48;
+
+    B47:
+
+    B48:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
-
-    B27:
         MasterDataManager.GetMasterPenlight(/* … */);
         UnresolvedCall();
         return Result();
-
-    B28:
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B27;
 
     B29:
         UnresolvedCall();
@@ -398,7 +399,7 @@ class AvatarData
         UnresolvedCall();
         if (x8 == 0) goto B24;
 
-    B8:
+    B25:
         AssetBundleNames.GetVirtualLiveAvatarDecorationBundleName(/* … */);
         UnresolvedCall();
 
@@ -423,7 +424,7 @@ class AvatarData
         AssetBundleNames.GetVirtualLiveAvatarSkinBundleName(/* … */);
         if (x20 == 0) goto B24;
         UnresolvedCall();
-        if (x8 != 0) goto B22;
+        if (x8 != 0) goto B26;
         goto B9;
 
     B20:
@@ -431,10 +432,10 @@ class AvatarData
         UnresolvedCall();
         if (x8 == 0) goto B9;
 
-    B22:
-        if (w8 != 0) goto B8;
+    B26:
+        if (w9 != 0) goto B25;
         UnresolvedCall();
-        goto B8;
+        goto B25;
 
     B24:
         UnresolvedCall();

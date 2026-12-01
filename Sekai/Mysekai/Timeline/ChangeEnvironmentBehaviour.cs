@@ -66,7 +66,7 @@ class ChangeEnvironmentBehaviour
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.Event.ChangeSiteEnvironmentEventData>(/* … */);
-        if (x19 == 0) goto B16;
+        if (x20 == 0) goto B16;
         Mysekai.EventDispatcher.Publish(/* … */);
 
     B15:

@@ -37,22 +37,22 @@ class ScreenLayerFreeLiveCellPhone.MusicSelectData
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B15;
         _ = MasterMusicAllModel.Id;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B14;
         MusicUtility.HasSpecifiedMusic(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B15;
 
     B5:
         if (x0 == 0) goto B9;
         TailCall(Sekai.MasterMusicAllModel.get_ExistsMultipleMusicVocals);
 
-    B7:
+    B14:
         UnresolvedCall();
         MusicUtility.HasSpecifiedMusic(/* … */);
         if (w0 != 0) goto B5;
 
-    B8:
+    B15:
         return Result();
 
     B9:

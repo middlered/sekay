@@ -20,22 +20,22 @@ class DeckEditCardSelectCardListCell
 
     private void SetSelect(bool isSelect)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardThumbnail.set_IsCheck);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override void Setup(CardThumbnailViewDataBase data, Action<CardThumbnailViewDataBase> onClick, Action<CardThumbnailViewDataBase> onLongPress)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UI.CardListCell.Setup(/* … */);
         if (x20 == 0) goto B5;
         // cmp w11, w10

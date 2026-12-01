@@ -18,7 +18,7 @@ class ScreenLayerStampViewer
 
     private Vector2 CalcMoveValue(PointerEventData eventData, bool isInputEnd)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -27,19 +27,19 @@ class ScreenLayerStampViewer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x23 == 0) goto B12;
+    B31:
+        if (x0 == 0) goto B12;
 
     B4:
         // cmp w22, w8
         if (ArmCondition.GE) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -50,31 +50,31 @@ class ScreenLayerStampViewer
         UnresolvedCall();
         // cmp x8, x19
         if (ArmCondition.EQ) goto B19;
-        if (x23 != 0) goto B4;
+        if (x0 != 0) goto B4;
 
     B12:
         UnresolvedCall();
 
     B13:
-        if ((w20 & (1UL << 0)) != 0) goto B16;
+        if ((w20 & (1UL << 0)) != 0) goto B36;
         if (x19 == 0) goto B12;
         CallConstructor<System.Collections.Generic.KeyValuePair<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
-        if (w8 != 0) goto B18;
+    B36:
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B18:
+    B37:
         goto B30;
 
     B19:
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -131,9 +131,9 @@ class ScreenLayerStampViewer
         if (x1 == 0) goto B12;
         // cmp w11, w9
         if (ArmCondition.LO) goto B13;
-        // cmp x11, x8
+        // cmp x10, x8
         if (ArmCondition.NE) goto B13;
-        // cmp w12, w9
+        // cmp w11, w9
         if (ArmCondition.LO) goto B13;
         // cmp x9, x8
         if (ArmCondition.NE) goto B13;
@@ -307,10 +307,10 @@ class ScreenLayerStampViewer
 
     public void TweenKill()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B2:
+    B5:
         TailCall(Sekai.HeaderUtility.ShowBackUIScreen);
     }
 

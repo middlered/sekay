@@ -20,18 +20,18 @@ class UserMysekaiCustomFixturePhotoLayout
         _ = Mysekai.FixtureController.LayoutData;
         if (x0 == 0) goto B12;
         Mysekai.FixtureController.GetGridPosition(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         Mysekai.FieldUtility.ConvertPositionToWallPosition(/* … */);
         Mysekai.ValueObjectConvertExtensions.ToUserMysekaiFixturePosition(/* … */);
         UnresolvedCall();
         _ = Mysekai.FixtureController.FixtureDirection;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B8:
+    B15:
         Mysekai.MysekaiFixtureUtility.DirectionToRotation(/* … */);
         _ = Mysekai.FixtureController.CustomData;
         if (x0 == 0) goto B12;

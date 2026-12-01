@@ -92,7 +92,7 @@ class InValidLayoutFixtureListDialog
     public void Setup(List<InValidLayoutFixtureListDialogCell.InValidFixtureListDialogCellData> dataList)
     {
         UnresolvedCall();
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:

@@ -107,7 +107,8 @@ class EventTopState
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x8 == 0) goto B62;
         if (x0 == 0) goto B62;
-        if (w8 == 0) goto B59;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B59;
         _ = CheerfulCarnival.TeamResultController.NewestResultRewardData;
         if (x0 == 0) goto B62;
         _ = CheerfulCarnival.MasterCheerfulCarnivalResultReward.TermType;
@@ -230,16 +231,16 @@ class EventTopState
 
     private void OnFinishVLTutorialStory()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
         if (x8 != 0) goto B6;
         goto B14;
 
-    B4:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         UnresolvedCall();

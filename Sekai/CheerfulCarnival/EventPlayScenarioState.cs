@@ -27,7 +27,7 @@ class EventPlayScenarioState
     B2:
         if (x8 == 0) goto B23;
         if (x20 == 0) goto B23;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B27;
         if (w9 == 0) goto B24;
         if (x20 == 0) goto B9;
         // cmp w12, w11
@@ -36,46 +36,82 @@ class EventPlayScenarioState
         if (ArmCondition.EQ) goto B20;
 
     B9:
+        if (x8 == 0) goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B11:
+        if (w8 == 0) goto B35;
+
+    B12:
+        if ((w8 & (1UL << 0)) == 0) goto B36;
+
+    B13:
+        if (w8 == 0) goto B37;
+
+    B26:
+        TailCall(CP.LogUtility.LogError);
+
+    B27:
         if (x8 == 0) goto B15;
         if ((w8 & (1UL << 0)) == 0) goto B16;
 
-    B11:
+    B29:
         if (w8 == 0) goto B17;
 
-    B12:
+    B30:
         if ((w8 & (1UL << 0)) == 0) goto B18;
 
-    B13:
+    B31:
         if (w8 == 0) goto B19;
 
-    B14:
+    B32:
         TailCall(CP.LogUtility.LogError);
 
-    B15:
+    B33:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B11;
 
-    B16:
+    B34:
         UnresolvedCall();
         if (w8 != 0) goto B12;
 
-    B17:
+    B35:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B13;
 
+    B36:
+        UnresolvedCall();
+        if (w8 != 0) goto B26;
+
+    B37:
+        UnresolvedCall();
+        goto B26;
+
+    B15:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B30;
+
+    B17:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+
     B18:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B32;
 
     B19:
         UnresolvedCall();
-        goto B14;
+        goto B32;
 
     B20:
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B22:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -93,10 +129,10 @@ class EventPlayScenarioState
 
     public override void OnExit()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -184,7 +220,7 @@ class EventPlayScenarioState
         AssetBundleNames.GetEventScreenBundleName(/* … */);
         if (x20 == 0) goto B33;
         ScreenManager.ShowBackground(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
@@ -240,7 +276,7 @@ class EventPlayScenarioState
 
     private UniTask OnProcessAsync(EventStoryEpisode episode)
     {
-        // Async MoveNext: 2296 bytes, 135 blocks, 48 conditional branches.
+        // Async MoveNext: 2252 bytes, 132 blocks, 45 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -255,11 +291,11 @@ class EventPlayScenarioState
         // Async call: System.Enum.ToString x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 2452 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2408 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

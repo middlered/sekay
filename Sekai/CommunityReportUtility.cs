@@ -5,7 +5,7 @@ class CommunityReportUtility
 {
     static CommunityReportUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -16,7 +16,7 @@ class CommunityReportUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -164,7 +164,7 @@ class CommunityReportUtility
 
     private static APIErrorHandleActionAssign ErrorHandledCommunityReport(UnityWebRequestClient httpInfo, ClientErrorInfomation clientErrorInfo)
     {
-        // Generated implementations: 1, 240 bytes total.
+        // Generated implementations: 1, 236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -266,7 +266,7 @@ class CommunityReportUtility
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B9;
+        if (x22 == 0) goto B9;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -318,7 +318,7 @@ class CommunityReportUtility
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B9;
+        if (x22 == 0) goto B9;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -343,10 +343,10 @@ class CommunityReportUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -370,10 +370,10 @@ class CommunityReportUtility
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -432,7 +432,7 @@ class CommunityReportUtility
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B11;
+        if (x20 == 0) goto B11;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -488,7 +488,7 @@ class CommunityReportUtility
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B9;
+        if (x22 == 0) goto B9;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -545,7 +545,7 @@ class CommunityReportUtility
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B9;
+        if (x22 == 0) goto B9;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -607,7 +607,7 @@ class CommunityReportUtility
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x22 == 0) goto B13;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -620,7 +620,7 @@ class CommunityReportUtility
 
     public static void ExecuteStoryFavoriteCommunityReport(long userId, string storyType, int storyId, CommunityReportUtility.CommunityReportType[] communityReportTypeList, Action onFinish)
     {
-        // Generated implementations: 1, 64 bytes total.
+        // Generated implementations: 1, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -660,7 +660,7 @@ class CommunityReportUtility
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B9;
+        if (x20 == 0) goto B9;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -722,7 +722,7 @@ class CommunityReportUtility
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x22 == 0) goto B13;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -741,9 +741,7 @@ class CommunityReportUtility
     B2:
         _ = ScreenManager.Instance;
         if (x0 != 0) goto B6;
-
-    B3:
-        UnresolvedCall();
+        goto B68;
 
     B4:
         UnresolvedCall();
@@ -753,7 +751,7 @@ class CommunityReportUtility
     B5:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B68;
 
     B6:
         ScreenManager.GetPrevUIScreenType(/* … */);
@@ -796,7 +794,7 @@ class CommunityReportUtility
 
     B23:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B68;
         ScreenManager.IsActiveScreen(/* … */);
         if (w0 == 0) goto B27;
 
@@ -812,7 +810,7 @@ class CommunityReportUtility
 
     B29:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B68;
         ScreenManager.IsActiveScreen(/* … */);
         if (w0 == 0) goto B34;
 
@@ -830,7 +828,7 @@ class CommunityReportUtility
 
     B36:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B68;
         ScreenManager.IsActiveScreen(/* … */);
         if (w0 == 0) goto B42;
 
@@ -852,7 +850,7 @@ class CommunityReportUtility
 
     B44:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B68;
         ScreenManager.IsActiveScreen(/* … */);
         if (w0 != 0) goto B19;
         if (w8 != 0) goto B48;
@@ -860,7 +858,7 @@ class CommunityReportUtility
 
     B48:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B68;
         ScreenManager.IsActiveScreen(/* … */);
         if (w0 == 0) goto B53;
         if (w8 != 0) goto B52;
@@ -875,7 +873,7 @@ class CommunityReportUtility
 
     B55:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B68;
         ScreenManager.IsActiveScreen(/* … */);
         if (w0 == 0) goto B59;
 
@@ -891,7 +889,7 @@ class CommunityReportUtility
 
     B61:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B68;
         ScreenManager.IsActiveScreen(/* … */);
         if (w8 == 0) goto B65;
         if (w9 != 0) goto B58;
@@ -906,6 +904,9 @@ class CommunityReportUtility
     B66:
         UnresolvedCall();
         return Result();
+
+    B68:
+        UnresolvedCall();
     }
 
     public static string GetLocationTypeMysekai()
@@ -1045,18 +1046,18 @@ class CommunityReportUtility
 
     private static UniTask ShowGoToTitleDialog()
     {
-        // Async MoveNext: 1680 bytes, 97 blocks, 41 conditional branches.
+        // Async MoveNext: 1628 bytes, 93 blocks, 37 conditional branches.
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.SuperVirtualLive.LobbyControllerBase.TitleExit x1
         // Async call: Sekai.SuperVirtualLive.MultiplayControllerBase.ExitRoom x1
         // Async call: System.Action..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 1780 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1728 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1099,7 +1100,7 @@ class CommunityReportUtility
 
     public static void UpdateReportedUserIdCache()
     {
-        // Generated implementations: 1, 748 bytes total.
+        // Generated implementations: 1, 736 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

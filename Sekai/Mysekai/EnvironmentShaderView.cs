@@ -54,7 +54,7 @@ class EnvironmentShaderView
         if (x8 == 0) goto B28;
 
     B6:
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B11;
@@ -71,7 +71,7 @@ class EnvironmentShaderView
 
     B13:
         if (x8 != 0) goto B17;
-        goto B273;
+        goto B419;
 
     B15:
         UnresolvedCall();
@@ -79,7 +79,7 @@ class EnvironmentShaderView
 
     B16:
         UnresolvedCall();
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
 
     B17:
         if (w8 == 0) goto B23;
@@ -93,8 +93,8 @@ class EnvironmentShaderView
         if (w8 == 0) goto B61;
 
     B21:
-        if (x8 != 0) goto B62;
-        goto B273;
+        if (x8 != 0) goto B282;
+        goto B419;
 
     B23:
         UnresolvedCall();
@@ -107,7 +107,7 @@ class EnvironmentShaderView
 
     B26:
         if (x8 != 0) goto B38;
-        goto B273;
+        goto B419;
 
     B28:
         if (x8 == 0) goto B274;
@@ -135,32 +135,32 @@ class EnvironmentShaderView
 
     B37:
         UnresolvedCall();
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
 
     B38:
-        if (x8 == 0) goto B273;
-        if (x0 == 0) goto B273;
+        if (x8 == 0) goto B419;
+        if (x0 == 0) goto B419;
         Mysekai.Data.LightSettingsData.GetLightDirection(/* … */);
-        if (w8 == 0) goto B43;
+        if (w9 == 0) goto B281;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B44;
         goto B47;
 
-    B43:
+    B281:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B47;
 
     B44:
-        if (x8 == 0) goto B273;
-        if (x0 == 0) goto B273;
+        if (x8 == 0) goto B419;
+        if (x0 == 0) goto B419;
         Mysekai.Data.LightSettingsData.GetLightDirection(/* … */);
         UnityEngine.Vector3.Slerp(/* … */);
 
     B47:
-        if (x21 == 0) goto B273;
+        if (x21 == 0) goto B419;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B273;
+        if (x0 == 0) goto B419;
         UnityEngine.Transform.set_forward(/* … */);
         if (w8 == 0) goto B54;
         if ((w8 & (1UL << 0)) == 0) goto B55;
@@ -170,7 +170,7 @@ class EnvironmentShaderView
 
     B52:
         if (x8 != 0) goto B57;
-        goto B273;
+        goto B419;
 
     B54:
         UnresolvedCall();
@@ -182,10 +182,10 @@ class EnvironmentShaderView
 
     B56:
         UnresolvedCall();
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
 
     B57:
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
         // cmp w8, #2
         if (ArmCondition.HS) goto B278;
         UnityEngine.Light.set_shadows(/* … */);
@@ -197,44 +197,34 @@ class EnvironmentShaderView
 
     B61:
         UnresolvedCall();
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
 
-    B62:
-        if (w8 == 0) goto B73;
+    B282:
+        if (w9 == 0) goto B288;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B74;
 
-    B64:
-        if (w8 == 0) goto B96;
+    B62:
+        if (w8 == 0) goto B293;
 
-    B65:
+    B284:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B97;
+        if (w8 == 0) goto B300;
+        if (x0 == 0) goto B419;
+        if (w8 == 0) goto B294;
+        if ((w8 & (1UL << 0)) == 0) goto B104;
 
     B66:
-        if (w8 == 0) goto B109;
+        if (w8 == 0) goto B105;
 
-    B67:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B110;
+    B101:
+        if (x8 != 0) goto B295;
+        goto B419;
 
-    B68:
-        if (w8 == 0) goto B120;
-
-    B69:
-        if (w8 == 0) goto B121;
-
-    B70:
-        if (w8 == 0) goto B122;
-
-    B71:
-        if (w8 != 0) goto B145;
-        goto B123;
-
-    B73:
+    B288:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B64;
+        if (w0 == 0) goto B62;
 
     B74:
         if ((w8 & (1UL << 0)) == 0) goto B78;
@@ -242,7 +232,7 @@ class EnvironmentShaderView
 
     B76:
         if (x8 != 0) goto B80;
-        goto B273;
+        goto B419;
 
     B78:
         UnresolvedCall();
@@ -250,27 +240,27 @@ class EnvironmentShaderView
 
     B79:
         UnresolvedCall();
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
 
     B80:
-        if (x8 == 0) goto B273;
-        if (w8 == 0) goto B84;
+        if (x8 == 0) goto B419;
+        if (w9 == 0) goto B291;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B85;
-        goto B87;
+        goto B292;
 
-    B84:
+    B291:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B87;
+        if (w0 == 0) goto B292;
 
     B85:
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
         // cmp x8, #0
 
-    B87:
-        if (x22 == 0) goto B273;
-        if (x21 == 0) goto B273;
+    B292:
+        if (x21 == 0) goto B419;
+        if (x22 == 0) goto B419;
         Mysekai.Environment.Extension.BlendExtension.BlendWith(/* … */);
         if (w8 != 0) goto B91;
         UnresolvedCall();
@@ -287,33 +277,20 @@ class EnvironmentShaderView
         Mysekai.Environment.Extension.BlendExtension.BlendWith(/* … */);
         Mysekai.Environment.Extension.BlendExtension.BlendWith(/* … */);
         Mysekai.Environment.Extension.BlendExtension.BlendWith(/* … */);
-        if (x8 == 0) goto B273;
-        if (x0 == 0) goto B273;
+        if (x8 == 0) goto B419;
+        if (x0 == 0) goto B419;
         Mysekai.SiteTreasureShadowViewModel.Blit(/* … */);
         Mysekai.Environment.Extension.BlendExtension.BlendWith(/* … */);
         Mysekai.Environment.Extension.BlendExtension.BlendWith(/* … */);
-        if (w8 != 0) goto B65;
+        if (w8 != 0) goto B284;
 
-    B96:
+    B293:
         UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B66;
+        goto B284;
 
-    B97:
-        if (x21 == 0) goto B273;
-        if (w8 == 0) goto B103;
-        if (w8 == 0) goto B104;
-
-    B100:
-        if (w8 == 0) goto B105;
-
-    B101:
-        if (x8 != 0) goto B106;
-        goto B273;
-
-    B103:
+    B294:
         UnresolvedCall();
-        if (w8 != 0) goto B100;
+        if ((w8 & (1UL << 0)) != 0) goto B66;
 
     B104:
         UnresolvedCall();
@@ -321,321 +298,348 @@ class EnvironmentShaderView
 
     B105:
         UnresolvedCall();
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
 
-    B106:
-        if (w8 == 0) goto B127;
-        if (w8 == 0) goto B128;
+    B295:
+        if ((w8 & (1UL << 0)) != 0) goto B297;
+        UnresolvedCall();
 
-    B108:
-        if (w8 != 0) goto B67;
+    B297:
+        if (w8 != 0) goto B299;
+        UnresolvedCall();
 
-    B109:
+    B299:
+
+    B300:
+        if (w9 == 0) goto B307;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B110;
+
+    B302:
+        if (w8 == 0) goto B315;
+
+    B303:
+        if ((w8 & (1UL << 0)) == 0) goto B172;
+
+    B304:
+        if (w8 == 0) goto B316;
+
+    B305:
+        if ((w8 & (1UL << 0)) == 0) goto B227;
+        goto B240;
+
+    B307:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B68;
+        if (w0 == 0) goto B302;
 
     B110:
-        if (x8 == 0) goto B273;
-        if (x22 == 0) goto B273;
-        if (w8 == 0) goto B137;
-        if (w8 == 0) goto B138;
+        if (x8 == 0) goto B419;
+        if (x22 == 0) goto B419;
+        if (w8 == 0) goto B335;
+        if ((w8 & (1UL << 0)) == 0) goto B336;
 
-    B114:
-        if (w8 == 0) goto B139;
+    B113:
+        if (w8 == 0) goto B337;
 
-    B115:
-        if (w8 == 0) goto B140;
-        if (w8 == 0) goto B141;
+    B309:
+        if ((w8 & (1UL << 0)) != 0) goto B311;
+        UnresolvedCall();
 
-    B117:
+    B311:
+        if (w8 != 0) goto B313;
+        UnresolvedCall();
+
+    B313:
         Mysekai.Data.MysekaiGraphicsConfig.Object3DPreviewLightSettingsData.GetLightDirection(/* … */);
-        if (w8 == 0) goto B142;
-        if (w8 == 0) goto B143;
+        if ((w8 & (1UL << 0)) != 0) goto B145;
+        UnresolvedCall();
+
+    B145:
+        if (w8 != 0) goto B119;
+        UnresolvedCall();
 
     B119:
-        if (w8 != 0) goto B69;
+        if (w8 != 0) goto B303;
 
-    B120:
+    B315:
         UnresolvedCall();
-        if (w8 != 0) goto B70;
+        if ((w8 & (1UL << 0)) != 0) goto B304;
 
-    B121:
+    B172:
         UnresolvedCall();
-        if (w8 != 0) goto B71;
+        if (w8 != 0) goto B305;
 
-    B122:
+    B316:
         UnresolvedCall();
-        if (w8 != 0) goto B145;
+        if ((w8 & (1UL << 0)) != 0) goto B240;
 
-    B123:
-        if ((w8 & (1UL << 0)) == 0) goto B129;
-        if (w8 == 0) goto B130;
+    B227:
+        if ((w8 & (1UL << 0)) == 0) goto B231;
+        if (w8 == 0) goto B232;
 
-    B125:
-        if (x8 != 0) goto B131;
-        goto B273;
+    B229:
+        if (x8 != 0) goto B233;
+        goto B419;
 
-    B127:
+    B231:
         UnresolvedCall();
-        if (w8 != 0) goto B108;
+        if (w8 != 0) goto B229;
 
-    B128:
+    B232:
         UnresolvedCall();
-        goto B108;
+        if (x8 == 0) goto B419;
 
-    B129:
-        UnresolvedCall();
-        if (w8 != 0) goto B125;
-
-    B130:
-        UnresolvedCall();
-        if (x8 == 0) goto B273;
-
-    B131:
-        if (w8 == 0) goto B144;
+    B233:
+        if (w8 == 0) goto B239;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B145;
+        if (w0 == 0) goto B240;
 
-    B133:
+    B235:
         if ((w8 & (1UL << 0)) == 0) goto B258;
         if (w8 == 0) goto B259;
 
-    B135:
+    B237:
         if (x8 != 0) goto B260;
-        goto B273;
+        goto B419;
 
-    B137:
-        UnresolvedCall();
-        if (w8 != 0) goto B114;
-
-    B138:
-        UnresolvedCall();
-        if (w8 != 0) goto B115;
-
-    B139:
-        UnresolvedCall();
-        goto B115;
-
-    B140:
-        UnresolvedCall();
-        if (w8 != 0) goto B117;
-
-    B141:
-        UnresolvedCall();
-        goto B117;
-
-    B142:
-        UnresolvedCall();
-        if (w8 != 0) goto B119;
-
-    B143:
-        UnresolvedCall();
-        goto B119;
-
-    B144:
+    B239:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B133;
+        if (w0 != 0) goto B235;
 
-    B145:
+    B240:
         if (w8 != 0) goto B147;
         UnresolvedCall();
 
     B147:
         UnityEngine.Shader.SetGlobalFloat(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B149;
+        if ((w8 & (1UL << 0)) != 0) goto B318;
 
-    B148:
+    B317:
         UnresolvedCall();
 
-    B149:
-        if (w8 == 0) goto B152;
-        if (x8 != 0) goto B153;
-        goto B273;
+    B318:
+        if (w8 == 0) goto B320;
+        if (x8 != 0) goto B321;
+        goto B419;
 
-    B152:
+    B320:
         UnresolvedCall();
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
 
-    B153:
-        if (w8 == 0) goto B156;
+    B321:
+        if (w9 == 0) goto B324;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B157;
-        goto B159;
+        if (w0 != 0) goto B325;
+        goto B327;
 
-    B156:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B159;
-
-    B157:
-        if (w8 == 0) goto B167;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B168;
-
-    B159:
-        if (w8 == 0) goto B182;
-
-    B160:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B183;
-
-    B161:
-        if (w8 == 0) goto B188;
-
-    B162:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B189;
-
-    B163:
-        if ((w8 & (1UL << 0)) == 0) goto B194;
-
-    B164:
-        if (w8 == 0) goto B195;
-
-    B165:
-        if (x8 != 0) goto B196;
-        goto B273;
-
-    B167:
+    B324:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B159;
+        if (w0 == 0) goto B327;
 
-    B168:
-        if ((w8 & (1UL << 0)) == 0) goto B172;
-        if (w8 == 0) goto B173;
+    B325:
+        if (w9 == 0) goto B338;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B339;
 
-    B170:
-        if (x8 != 0) goto B174;
-        goto B273;
+    B327:
+        if (w9 == 0) goto B346;
 
-    B172:
+    B328:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B347;
+
+    B329:
+        if (w8 == 0) goto B351;
+
+    B330:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B352;
+
+    B331:
+        if ((w8 & (1UL << 0)) == 0) goto B356;
+
+    B332:
+        if (w8 == 0) goto B357;
+
+    B333:
+        if (x8 != 0) goto B358;
+        goto B419;
+
+    B335:
         UnresolvedCall();
-        if (w8 != 0) goto B170;
+        if ((w8 & (1UL << 0)) != 0) goto B113;
 
-    B173:
+    B336:
         UnresolvedCall();
-        if (x8 == 0) goto B273;
+        if (w8 != 0) goto B309;
 
-    B174:
-        if (x8 == 0) goto B273;
+    B337:
+        UnresolvedCall();
+        goto B309;
+
+    B338:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B327;
+
+    B339:
+        if ((w8 & (1UL << 0)) == 0) goto B266;
+        if (w8 == 0) goto B267;
+
+    B341:
+        if (x8 != 0) goto B268;
+        goto B419;
+
+    B258:
+        UnresolvedCall();
+        if (w8 != 0) goto B237;
+
+    B259:
+        UnresolvedCall();
+        if (x8 == 0) goto B419;
+
+    B260:
+        if (x8 == 0) goto B419;
+        if (w8 != 0) goto B263;
+        UnresolvedCall();
+
+    B263:
+        if (x21 == 0) goto B419;
+        UnityEngine.Shader.SetGlobalTexture(/* … */);
+        Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
+        Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
+        Mysekai.Rendering.MysekaiShaderUtility.SetGlobalVectorSafe(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B317;
+        goto B318;
+
+    B266:
+        UnresolvedCall();
+        if (w8 != 0) goto B341;
+
+    B267:
+        UnresolvedCall();
+        if (x8 == 0) goto B419;
+
+    B268:
+        if (x8 == 0) goto B419;
         if (w8 != 0) goto B177;
         UnresolvedCall();
 
     B177:
-        if (x27 == 0) goto B273;
+        if (x27 == 0) goto B419;
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalColorSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
-        if (x8 == 0) goto B273;
-        if (x27 == 0) goto B273;
+        if (x8 == 0) goto B419;
+        if (x27 == 0) goto B419;
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalColorSafe(/* … */);
-        if (w8 != 0) goto B160;
+        if (w9 != 0) goto B328;
 
-    B182:
+    B346:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B161;
+        if (w0 == 0) goto B329;
 
-    B183:
-        if (x8 == 0) goto B273;
-        if (w8 != 0) goto B186;
+    B347:
+        if (x8 == 0) goto B419;
+        if (w8 != 0) goto B350;
         UnresolvedCall();
 
-    B186:
-        if (x21 == 0) goto B273;
+    B350:
+        if (x21 == 0) goto B419;
         UnityEngine.Shader.SetGlobalTexture(/* … */);
-        if (w8 != 0) goto B162;
+        if (w8 != 0) goto B330;
 
-    B188:
+    B351:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B163;
+        if (w0 == 0) goto B331;
 
-    B189:
-        if (x8 == 0) goto B273;
-        if (w8 != 0) goto B192;
+    B352:
+        if (x8 == 0) goto B419;
+        if (w8 != 0) goto B355;
         UnresolvedCall();
 
-    B192:
-        if (x21 == 0) goto B273;
+    B355:
+        if (x21 == 0) goto B419;
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B164;
+        if ((w8 & (1UL << 0)) != 0) goto B332;
 
-    B194:
+    B356:
         UnresolvedCall();
-        if (w8 != 0) goto B165;
+        if (w8 != 0) goto B333;
 
-    B195:
+    B357:
         UnresolvedCall();
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
 
-    B196:
-        if (w8 == 0) goto B201;
+    B358:
+        if (w9 == 0) goto B363;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B202;
+        if (w0 != 0) goto B364;
 
-    B198:
-        if (w8 == 0) goto B213;
+    B360:
+        if (w9 == 0) goto B375;
 
-    B199:
+    B361:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B214;
-        goto B219;
+        if (w0 != 0) goto B376;
+        goto B379;
 
-    B201:
+    B363:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B198;
+        if (w0 == 0) goto B360;
 
-    B202:
-        if ((w8 & (1UL << 0)) == 0) goto B206;
-        if (w8 == 0) goto B207;
+    B364:
+        if ((w8 & (1UL << 0)) == 0) goto B368;
+        if (w8 == 0) goto B369;
 
-    B204:
-        if (x8 != 0) goto B208;
-        goto B273;
+    B366:
+        if (x8 != 0) goto B370;
+        goto B419;
 
-    B206:
+    B368:
         UnresolvedCall();
-        if (w8 != 0) goto B204;
+        if (w8 != 0) goto B366;
 
-    B207:
+    B369:
         UnresolvedCall();
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
 
-    B208:
-        if (x8 == 0) goto B273;
-        if (w8 != 0) goto B211;
+    B370:
+        if (x8 == 0) goto B419;
+        if (w8 != 0) goto B373;
         UnresolvedCall();
 
-    B211:
-        if (x21 == 0) goto B273;
+    B373:
+        if (x21 == 0) goto B419;
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalColorSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
-        if (w8 != 0) goto B199;
+        if (w9 != 0) goto B361;
 
-    B213:
+    B375:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B219;
+        if (w0 == 0) goto B379;
 
-    B214:
-        if (x8 == 0) goto B273;
-        if (x21 == 0) goto B219;
+    B376:
+        if (x8 == 0) goto B419;
+        if (x21 == 0) goto B379;
         if (w8 != 0) goto B218;
         UnresolvedCall();
 
@@ -645,160 +649,87 @@ class EnvironmentShaderView
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
 
-    B219:
-        if (w8 == 0) goto B224;
-        if (w8 == 0) goto B225;
+    B379:
+        if (w8 == 0) goto B384;
+        if ((w8 & (1UL << 0)) == 0) goto B385;
 
-    B221:
-        if (w8 == 0) goto B226;
+    B381:
+        if (w8 == 0) goto B386;
 
-    B222:
-        if (w8 != 0) goto B240;
-        goto B227;
+    B382:
+        if ((w8 & (1UL << 0)) == 0) goto B387;
+        goto B400;
 
-    B224:
+    B384:
         UnresolvedCall();
-        if (w8 != 0) goto B221;
+        if ((w8 & (1UL << 0)) != 0) goto B381;
 
-    B225:
+    B385:
         UnresolvedCall();
-        if (w8 != 0) goto B222;
+        if (w8 != 0) goto B382;
 
-    B226:
+    B386:
         UnresolvedCall();
-        if (w8 != 0) goto B240;
+        if ((w8 & (1UL << 0)) != 0) goto B400;
 
-    B227:
-        if ((w8 & (1UL << 0)) == 0) goto B231;
-        if (w8 == 0) goto B232;
+    B387:
+        if ((w8 & (1UL << 0)) == 0) goto B391;
+        if (w8 == 0) goto B392;
 
-    B229:
-        if (x8 != 0) goto B233;
-        goto B273;
+    B389:
+        if (x8 != 0) goto B393;
+        goto B419;
 
-    B231:
+    B391:
         UnresolvedCall();
-        if (w8 != 0) goto B229;
+        if (w8 != 0) goto B389;
 
-    B232:
+    B392:
         UnresolvedCall();
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
 
-    B233:
-        if (w8 == 0) goto B239;
+    B393:
+        if (w8 == 0) goto B399;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B240;
+        if (w0 == 0) goto B400;
 
-    B235:
-        if ((w8 & (1UL << 0)) == 0) goto B266;
-        if (w8 == 0) goto B267;
+    B395:
+        if ((w8 & (1UL << 0)) == 0) goto B404;
+        if (w8 == 0) goto B405;
 
-    B237:
-        if (x8 != 0) goto B268;
-        goto B273;
+    B397:
+        if (x8 != 0) goto B406;
+        goto B419;
 
-    B239:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B235;
-
-    B240:
-        if (w8 != 0) goto B242;
-        UnresolvedCall();
-
-    B242:
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        if (x8 == 0) goto B273;
-
-    B243:
-        if (x8 == 0) goto B273;
-        if ((w8 & (1UL << 0)) != 0) goto B247;
-        UnityEngine.Shader.DisableKeyword(/* … */);
-        if (w8 != 0) goto B249;
-        goto B248;
-
-    B247:
-        UnityEngine.Shader.EnableKeyword(/* … */);
-        if (w8 != 0) goto B249;
-
-    B248:
-        UnresolvedCall();
-
-    B249:
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        UnityEngine.Shader.SetGlobalVector(/* … */);
-        UnityEngine.Shader.SetGlobalColor(/* … */);
-        UnityEngine.Shader.SetGlobalColor(/* … */);
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        if (w8 == 0) goto B256;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B257;
-
-    B251:
-        if (x8 == 0) goto B273;
-        if (w8 != 0) goto B254;
-        UnresolvedCall();
-
-    B254:
-        if (x19 == 0) goto B273;
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        UnityEngine.Shader.SetGlobalFloat(/* … */);
-        TailCall(UnityEngine.Shader.SetGlobalFloat);
-
-    B256:
+    B399:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B251;
+        if (w0 != 0) goto B395;
 
-    B257:
-        return;
-
-    B258:
-        UnresolvedCall();
-        if (w8 != 0) goto B135;
-
-    B259:
-        UnresolvedCall();
-        if (x8 == 0) goto B273;
-
-    B260:
-        if (x8 == 0) goto B273;
-        if (w8 != 0) goto B263;
+    B400:
+        if (w8 != 0) goto B402;
         UnresolvedCall();
 
-    B263:
-        if (x21 == 0) goto B273;
-        UnityEngine.Shader.SetGlobalTexture(/* … */);
-        Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
-        Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
-        Mysekai.Rendering.MysekaiShaderUtility.SetGlobalVectorSafe(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B148;
-        goto B149;
+    B402:
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        if (x8 != 0) goto B408;
+        goto B419;
 
-    B266:
+    B404:
         UnresolvedCall();
-        if (w8 != 0) goto B237;
+        if (w8 != 0) goto B397;
 
-    B267:
+    B405:
         UnresolvedCall();
-        if (x8 == 0) goto B273;
+        if (x8 == 0) goto B419;
 
-    B268:
-        if (x8 == 0) goto B273;
+    B406:
+        if (x8 == 0) goto B419;
         if (w8 != 0) goto B271;
         UnresolvedCall();
 
     B271:
-        if (x21 == 0) goto B273;
+        if (x21 == 0) goto B419;
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalColorSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
@@ -808,10 +739,59 @@ class EnvironmentShaderView
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
         UnityEngine.Shader.SetGlobalTexture(/* … */);
-        if (x8 != 0) goto B243;
+        if (x8 == 0) goto B419;
 
-    B273:
+    B408:
+        if (x8 == 0) goto B419;
+        if ((w10 & (1UL << 0)) == 0) goto B412;
+        UnityEngine.Shader.EnableKeyword(/* … */);
+        if (w8 != 0) goto B414;
+        goto B413;
+
+    B412:
+        UnityEngine.Shader.DisableKeyword(/* … */);
+        if (w8 != 0) goto B414;
+
+    B413:
         UnresolvedCall();
+
+    B414:
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        UnityEngine.Shader.SetGlobalVector(/* … */);
+        UnityEngine.Shader.SetGlobalColor(/* … */);
+        UnityEngine.Shader.SetGlobalColor(/* … */);
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        if (w9 == 0) goto B418;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B257;
+
+    B416:
+        if (x8 == 0) goto B419;
+        if (w8 != 0) goto B254;
+        UnresolvedCall();
+
+    B254:
+        if (x19 == 0) goto B419;
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        TailCall(UnityEngine.Shader.SetGlobalFloat);
+
+    B418:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B416;
+
+    B257:
+        return;
 
     B274:
         UnresolvedCall();
@@ -825,6 +805,9 @@ class EnvironmentShaderView
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B32;
         goto B33;
+
+    B419:
+        UnresolvedCall();
 
     B278:
         UnresolvedCall();

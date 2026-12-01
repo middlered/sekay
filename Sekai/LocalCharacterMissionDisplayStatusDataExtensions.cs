@@ -19,15 +19,14 @@ class LocalCharacterMissionDisplayStatusDataExtensions
         if (w0 == 0) goto B11;
         if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w0 == 0) goto B11;
-        // cmp w0, #1
-        if (ArmCondition.EQ) goto B11;
+        // cmp w0, #2
+        if (ArmCondition.LO) goto B11;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         UnityEngine.Debug.LogError(/* … */);
 
     B11:

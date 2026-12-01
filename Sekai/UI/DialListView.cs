@@ -39,6 +39,9 @@ class DialListView
         if (ArmCondition.LT) goto B68;
         goto B8;
 
+    B69:
+        UnityEngine.GameObject.SetActive(/* … */);
+
     B7:
         // cmp w20, w21
         if (ArmCondition.EQ) goto B68;
@@ -55,9 +58,8 @@ class DialListView
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B56;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B56;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B7;
+        if (x0 != 0) goto B69;
+        goto B56;
 
     B16:
         // cmp w20, #1
@@ -191,30 +193,30 @@ class DialListView
     {
         // cmp w8, #0
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         return Result();
     }
 
     private void OnCreateCellCallback(ListViewItem listViewItem, int dataIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
     }
 
     private void OnInstantiateCallback(ListViewItem listViewItem)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>);
     }
 
@@ -249,10 +251,6 @@ class DialListView
         if (x0 == 0) goto B11;
         goto B6;
 
-    B4:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UI.DialListView.SetListViewItem(/* … */);
-
     B5:
         if (x0 == 0) goto B11;
 
@@ -265,13 +263,16 @@ class DialListView
         if (x0 == 0) goto B11;
         _ = UnityEngine.GameObject.activeSelf;
         if (w0 == 0) goto B5;
-        if (x0 != 0) goto B4;
-
-    B11:
-        UnresolvedCall();
+        if (x0 == 0) goto B11;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UI.DialListView.SetListViewItem(/* … */);
+        goto B5;
 
     B12:
         return;
+
+    B11:
+        UnresolvedCall();
     }
 
     private void SetItemPosition(int index, float rate = 1)
@@ -288,10 +289,10 @@ class DialListView
         if (ArmCondition.LE) goto B12;
         // cmp w8, #0
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B7:
+    B16:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         UI.DialListView.SetItemPositionForced(/* … */);
         if (x0 == 0) goto B13;
@@ -340,8 +341,8 @@ class DialListView
 
     B2:
         if (x0 == 0) goto B10;
-        if ((w19 & (1UL << 31)) != 0) goto B9;
-        // cmp w8, w19
+        if ((w1 & (1UL << 31)) != 0) goto B9;
+        // cmp w8, w1
         if (ArmCondition.LE) goto B9;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x19 == 0) goto B10;
@@ -369,17 +370,17 @@ class DialListView
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B5;
         // cmp x9, x8
-        goto B6;
+        goto B13;
 
     B5:
 
-    B6:
+    B13:
         // cmp w8, #0
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B8:
+    B15:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         if (x22 == 0) goto B12;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);

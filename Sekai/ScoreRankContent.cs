@@ -77,10 +77,10 @@ class ScoreRankContent
         System.Enum.ToString(/* … */);
         if (x23 == 0) goto B23;
         MasterDataManager.GetMasterPlayLevelScore(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B11:
+    B26:
         MusicUtility.GetScoreRankStr(/* … */);
         MusicUtility.ScoreRankStrToEnum(/* … */);
         System.Enum.ToString(/* … */);

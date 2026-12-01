@@ -36,16 +36,16 @@ class WorldMapPlayListBG
 
     public void Initialize(WorldMapCamera cam, Transform emitTrans, Camera uiCamera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B30:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
@@ -68,25 +68,25 @@ class WorldMapPlayListBG
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         _ = UnityEngine.SpriteRenderer.sprite;
-        if (w8 == 0) goto B17;
+        if (w9 == 0) goto B33;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B18;
         goto B25;
 
-    B17:
+    B33:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B25;
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B20:
+    B34:
         AssetBundleNames.GetWorldMapAssetBundleLabel(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         AssetBundleNames.GetWorldMapBackgroundName(/* … */);
-        if (x20 == 0) goto B29;
+        if (x21 == 0) goto B29;
         AssetManager.LoadAssetBundle(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B29;

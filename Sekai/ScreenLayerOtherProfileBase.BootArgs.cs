@@ -14,8 +14,8 @@ class ScreenLayerOtherProfileBase.BootArgs
         CallConstructor<ScreenLayer.BootArgBase>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
 
     B4:
         if (w8 == 0) goto B8;
@@ -23,9 +23,9 @@ class ScreenLayerOtherProfileBase.BootArgs
     B5:
         TailCall(Unresolved);
 
-    B6:
+    B10:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
 
     B7:
         UnresolvedCall();

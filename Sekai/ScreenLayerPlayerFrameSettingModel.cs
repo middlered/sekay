@@ -76,19 +76,19 @@ class ScreenLayerPlayerFrameSettingModel
 
     B2:
         ScreenLayerPlayerFrameSettingModel.HasPlayerFrame(/* … */);
-        if (w0 == 0) goto B6;
-        if (w8 == 0) goto B7;
-        if (x20 != 0) goto B11;
+        if (w0 == 0) goto B14;
+        if (w8 == 0) goto B15;
+        if (x20 != 0) goto B16;
         goto B8;
 
-    B6:
+    B14:
         UnresolvedCall();
         CallConstructor<PlayerFrameModel>(/* … */);
         return Result();
 
-    B7:
+    B15:
         UnresolvedCall();
-        if (x20 != 0) goto B11;
+        if (x20 != 0) goto B16;
 
     B8:
         if (w9 != 0) goto B10;
@@ -99,7 +99,7 @@ class ScreenLayerPlayerFrameSettingModel
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B16:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
     }
@@ -192,7 +192,7 @@ class ScreenLayerPlayerFrameSettingModel
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -211,10 +211,10 @@ class ScreenLayerPlayerFrameSettingModel
 
     public void UpdatePlayerCellFrameId(int playerFrameId)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -257,9 +257,9 @@ class ScreenLayerPlayerFrameSettingModel
         if (ArmCondition.LT) goto B24;
         goto B12;
 
-    B11:
+    B29:
         UnresolvedCall();
-        // cmp x27, x8
+        // cmp x28, x8
         if (ArmCondition.GE) goto B15;
 
     B12:
@@ -267,8 +267,8 @@ class ScreenLayerPlayerFrameSettingModel
         CallConstructor<PlayerFrameModel>(/* … */);
         if (x23 == 0) goto B26;
         _ = PlayerFrameModel.IsSetting;
-        if ((w0 & (1UL << 0)) == 0) goto B11;
-        // cmp x27, x8
+        if ((w0 & (1UL << 0)) == 0) goto B29;
+        // cmp x28, x8
         if (ArmCondition.LT) goto B12;
 
     B15:

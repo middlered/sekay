@@ -10,14 +10,15 @@ class RoadGraphicsBufferCache
 
     public void Allocate(int instanceCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B13;
+    B24:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         // cmp w8, w20
         if (ArmCondition.EQ) goto B23;
         if (x0 == 0) goto B6;
@@ -74,7 +75,8 @@ class RoadGraphicsBufferCache
 
     public void Dispose()
     {
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (x0 == 0) goto B3;
         UnityEngine.GraphicsBuffer.Dispose(/* … */);
 
@@ -87,18 +89,18 @@ class RoadGraphicsBufferCache
         UnityEngine.GraphicsBuffer.Dispose(/* … */);
 
     B7:
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B13;
         UnityEngine.GraphicsBuffer.Dispose(/* … */);
 
-    B9:
+    B13:
 
-    B10:
+    B14:
         return;
     }
 
     public void SetData(RoadNativeArrayCache array)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -106,8 +108,8 @@ class RoadGraphicsBufferCache
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B9;
+    B22:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         if (x19 == 0) goto B21;
         if (x0 == 0) goto B21;
         UnityEngine.GraphicsBuffer.SetData<__Il2CppFullySharedGenericStructType>(/* … */);
@@ -123,19 +125,17 @@ class RoadGraphicsBufferCache
         if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B11:
-        if (w8 == 0) goto B19;
+        if (w8 == 0) goto B25;
 
-    B12:
+    B23:
         if ((w8 & (1UL << 0)) != 0) goto B14;
-
-    B13:
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B16:
+    B24:
         TailCall(CP.LogUtility.LogError);
 
     B17:
@@ -144,12 +144,11 @@ class RoadGraphicsBufferCache
 
     B18:
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B23;
 
-    B19:
+    B25:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B13;
-        goto B14;
+        goto B23;
 
     B21:
         UnresolvedCall();
@@ -157,14 +156,14 @@ class RoadGraphicsBufferCache
 
     public void SetToMaterial(MaterialPropertyBlock m)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B20:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -180,19 +179,17 @@ class RoadGraphicsBufferCache
         if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B9:
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B23;
 
-    B10:
+    B21:
         if ((w8 & (1UL << 0)) != 0) goto B12;
-
-    B11:
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B14:
+    B22:
         TailCall(CP.LogUtility.LogError);
 
     B15:
@@ -201,12 +198,11 @@ class RoadGraphicsBufferCache
 
     B16:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B21;
 
-    B17:
+    B23:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B21;
 
     B19:
         UnresolvedCall();

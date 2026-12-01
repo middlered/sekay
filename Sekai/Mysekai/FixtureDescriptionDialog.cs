@@ -40,16 +40,16 @@ class FixtureDescriptionDialog
 
     public void SetHashTagSE(SeType seType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.FixtureDescription.SetHashTagSE);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask Setup(int fixtureId, int cardId, bool isSpecialTraining, MasterMysekaiFixtureGameCharacterGroupPerformanceBonusModel masterFixtureBonus, CancellationToken token, SeType seType = (SeType)5)
     {
-        // Async MoveNext: 1440 bytes, 85 blocks, 35 conditional branches.
+        // Async MoveNext: 1392 bytes, 82 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Mysekai.FixtureDescription.SetHashTagSE x1
         // Async call: Sekai.Mysekai.FixtureDescription.Setup x1
@@ -57,10 +57,10 @@ class FixtureDescriptionDialog
         // Async call: Sekai.UI.CustomIndexToggleGroup.InitializeSelectIndex x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,7 +72,7 @@ class FixtureDescriptionDialog
 
     public UniTask Setup(int fixtureId, int textureId, MasterMysekaiFixtureGameCharacterGroupPerformanceBonusModel masterFixtureBonus, bool isSelectCharacterTab = false, CancellationToken token, SeType seType = (SeType)5)
     {
-        // Async MoveNext: 1416 bytes, 84 blocks, 35 conditional branches.
+        // Async MoveNext: 1380 bytes, 81 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Mysekai.FixtureDescription.SetHashTagSE x1
         // Async call: Sekai.Mysekai.FixtureDescription.Setup x1
@@ -80,10 +80,10 @@ class FixtureDescriptionDialog
         // Async call: Sekai.UI.CustomIndexToggleGroup.InitializeSelectIndex x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -95,7 +95,7 @@ class FixtureDescriptionDialog
 
     public UniTask SetupCanvas(int fixtureId, int textureId, int cardId, string characterName, bool isSpecialTraining, int canvasBonusValue, string cardName, CancellationToken token, SeType seType = (SeType)5)
     {
-        // Async MoveNext: 1476 bytes, 85 blocks, 35 conditional branches.
+        // Async MoveNext: 1452 bytes, 82 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Mysekai.FixtureDescription.SetHashTagSE x1
         // Async call: Sekai.Mysekai.FixtureDescription.SetupCanvas x1
@@ -103,11 +103,11 @@ class FixtureDescriptionDialog
         // Async call: Sekai.UI.CustomIndexToggleGroup.InitializeSelectIndex x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1488 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1464 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

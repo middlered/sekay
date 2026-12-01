@@ -42,7 +42,7 @@ class CostumeSelectReleaseConditionsSubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
-        if (x23 == 0) goto B14;
+        if (x23 == 0) goto B12;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -56,21 +56,21 @@ class CostumeSelectReleaseConditionsSubWindowDialog
 
     B8:
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B12;
         CallIndirect(x9);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B12;
         CallIndirect(x9);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B12;
         _ = TMPro.TMP_Text.rectTransform;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B13:
+    B17:
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         CostumeSelectReleaseConditionsSubWindowDialog.SetupButton(/* … */);
         return;
 
-    B14:
+    B12:
         UnresolvedCall();
     }
 
@@ -121,7 +121,7 @@ class CostumeSelectReleaseConditionsSubWindowDialog
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x21 == 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -134,45 +134,45 @@ class CostumeSelectReleaseConditionsSubWindowDialog
 
     B6:
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B19;
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B19;
         MasterDataManager.GetMasterCardCostume3DList(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B17;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B19;
         MasterDataManager.GetMasterCard(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x20 == 0) goto B21;
-        if (x0 == 0) goto B21;
+        if (x20 == 0) goto B19;
+        if (x0 == 0) goto B19;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (w8 != 0) goto B14;
         UnresolvedCall();
 
     B14:
         WordingManager.Get(/* … */);
-        if (x22 == 0) goto B21;
+        if (x22 == 0) goto B19;
         _ = MasterGameCharacter.FullName;
         System.String.Format(/* … */);
-        if (x21 == 0) goto B21;
+        if (x21 == 0) goto B19;
         CallIndirect(x9);
 
     B17:
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B19;
         _ = TMPro.TMP_Text.rectTransform;
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B20:
+    B24:
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         CostumeSelectReleaseConditionsSubWindowDialog.SetupButton(/* … */);
         return;
 
-    B21:
+    B19:
         UnresolvedCall();
     }
 
@@ -199,24 +199,24 @@ class CostumeSelectReleaseConditionsSubWindowDialog
         if (x0 == 0) goto B19;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B19;
-        if (w8 == 0) goto B8;
-        if (x20 != 0) goto B12;
-        goto B9;
+        if (w9 == 0) goto B33;
+        if (x19 != 0) goto B37;
+        goto B34;
 
-    B8:
+    B33:
         UnresolvedCall();
-        if (x20 != 0) goto B12;
+        if (x19 != 0) goto B37;
 
-    B9:
-        if (w9 != 0) goto B11;
+    B34:
+        if (w10 != 0) goto B36;
         UnresolvedCall();
 
-    B11:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B37:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B19;
         if (w8 != 0) goto B15;

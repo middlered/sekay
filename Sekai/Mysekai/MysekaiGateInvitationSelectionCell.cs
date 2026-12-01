@@ -31,26 +31,23 @@ class MysekaiGateInvitationSelectionCell
     private void RefreshButton()
     {
         if (x8 == 0) goto B10;
-        if (w9 == 0) goto B4;
-        if (x0 != 0) goto B5;
-        goto B10;
+        if ((w9 & (1UL << 0)) == 0) goto B13;
+        goto B14;
 
-    B4:
-        // cmp w8, #0
+    B13:
+
+    B14:
         if (x0 == 0) goto B10;
-
-    B5:
         UnityEngine.UI.Selectable.set_interactable(/* … */);
         if (x8 == 0) goto B10;
-        if (w9 == 0) goto B9;
+        if ((w9 & (1UL << 0)) == 0) goto B18;
+        goto B19;
+
+    B18:
+
+    B19:
         if (x0 == 0) goto B10;
-
-    B8:
         TailCall(UnityEngine.Behaviour.set_enabled);
-
-    B9:
-        // cmp w8, #0
-        if (x0 != 0) goto B8;
 
     B10:
         UnresolvedCall();
@@ -215,8 +212,8 @@ class MysekaiGateInvitationSelectionCell
         if (x0 == 0) goto B14;
         CallIndirect(x9);
         if (x8 == 0) goto B14;
-        if (w9 != 0) goto B11;
-        if (w8 != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         if (w8 != 0) goto B10;
         UnresolvedCall();
 

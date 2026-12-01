@@ -18,7 +18,7 @@ class StampSelectCardContent
 
     B2:
         if (x21 == 0) goto B16;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         if (x0 != 0) goto B7;
         goto B16;
 
@@ -35,11 +35,13 @@ class StampSelectCardContent
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B16;
         StampCardMissionButton.Setup(/* … */);
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B16;
         _ = StampCardData.CardAssetBundleName;
         if (x8 == 0) goto B16;
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B16;
         TailCall(Sekai.StampCardCompleteMissionIcon.Setup);
 
@@ -89,12 +91,12 @@ class StampSelectCardContent
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:

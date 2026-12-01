@@ -20,22 +20,24 @@ class VoiceBehaviour
         if (x19 == 0) goto B46;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B46;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B58;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B60;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B58:
         UnresolvedCall();
-        goto B10;
+        CallIndirect(x9);
+        if (x0 != 0) goto B11;
+        goto B42;
 
-    B9:
-
-    B10:
-        CallIndirect(x8);
+    B60:
+        CallIndirect(x9);
         if (x0 == 0) goto B42;
+
+    B11:
         goto B13;
 
     B12:
@@ -125,21 +127,21 @@ class VoiceBehaviour
 
     B47:
         UnresolvedCall();
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B52:
+    B61:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B56;
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B33;
         goto B40;
 
-    B56:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -151,16 +153,16 @@ class VoiceBehaviour
         if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B2:
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B27;
 
-    B3:
+    B22:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if (x0 == 0) goto B21;
+        Mysekai.Timeline.VoiceTrack.GetBindingCharacter(/* … */);
 
-    B4:
-        if (w8 == 0) goto B12;
-
-    B5:
+    B25:
+        if (w9 == 0) goto B28;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
         goto B16;
@@ -171,19 +173,13 @@ class VoiceBehaviour
 
     B8:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if (w8 != 0) goto B22;
 
-    B9:
+    B27:
         UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B4;
+        goto B22;
 
-    B10:
-        if (x0 == 0) goto B21;
-        Mysekai.Timeline.VoiceTrack.GetBindingCharacter(/* … */);
-        if (w8 != 0) goto B5;
-
-    B12:
+    B28:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
@@ -224,10 +220,10 @@ class VoiceBehaviour
 
     public override void OnBehaviourPause(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
+    B14:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPause(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -306,7 +302,7 @@ class VoiceBehaviour
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B16;
+        if (x24 == 0) goto B16;
         SoundManager.PlayVoiceForMysekai(/* … */);
 
     B15:
@@ -357,17 +353,17 @@ class VoiceBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B28;
         goto B22;
 
     B5:
@@ -375,8 +371,9 @@ class VoiceBehaviour
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B22;
 
-    B6:
-        if (w8 == 0) goto B14;
+    B28:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (x0 == 0) goto B24;
         _ = UnityEngine.Playables.PlayableDirector.state;
         if (w0 != 0) goto B22;

@@ -29,10 +29,10 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberView
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 724 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -42,12 +42,12 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberView
 
     public UniTask PlayInAnimationAsync()
     {
-        // Async MoveNext: 1104 bytes, 69 blocks, 31 conditional branches.
-        // Generated implementations: 2, 1116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1060 bytes, 66 blocks, 28 conditional branches.
+        // Generated implementations: 2, 1072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -57,12 +57,12 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberView
 
     public UniTask PlayListInAnimationAsync()
     {
-        // Async MoveNext: 1104 bytes, 69 blocks, 31 conditional branches.
-        // Generated implementations: 2, 1116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1060 bytes, 66 blocks, 28 conditional branches.
+        // Generated implementations: 2, 1072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,12 +72,12 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberView
 
     public UniTask PlayListOutAnimationAsync()
     {
-        // Async MoveNext: 1104 bytes, 69 blocks, 31 conditional branches.
-        // Generated implementations: 2, 1116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1060 bytes, 66 blocks, 28 conditional branches.
+        // Generated implementations: 2, 1072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -87,12 +87,12 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberView
 
     public UniTask PlayOutAnimationAsync()
     {
-        // Async MoveNext: 1104 bytes, 69 blocks, 31 conditional branches.
-        // Generated implementations: 2, 1116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1060 bytes, 66 blocks, 28 conditional branches.
+        // Generated implementations: 2, 1072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -102,12 +102,12 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberView
 
     public UniTask PlayPageInAnimationAsync()
     {
-        // Async MoveNext: 1104 bytes, 69 blocks, 31 conditional branches.
-        // Generated implementations: 2, 1116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1060 bytes, 66 blocks, 28 conditional branches.
+        // Generated implementations: 2, 1072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -117,12 +117,12 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberView
 
     public UniTask PlayPageOutAnimationAsync()
     {
-        // Async MoveNext: 1104 bytes, 69 blocks, 31 conditional branches.
-        // Generated implementations: 2, 1116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1060 bytes, 66 blocks, 28 conditional branches.
+        // Generated implementations: 2, 1072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -132,19 +132,19 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberView
 
     public void PlaySkipListPageOutAnimation()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionViewBase.PlaySkipPageOutAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void PlaySkipTopPageInAnimation()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionViewBase.PlaySkipPageInAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -198,9 +198,9 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberView
     private void SetCurrentView()
     {
         if (x8 == 0) goto B5;
-        // cmp w9, #2
-        if (ArmCondition.EQ) goto B4;
         // cmp w9, #1
+        if (ArmCondition.EQ) goto B4;
+        // cmp w9, #2
         if (ArmCondition.NE) goto B6;
         TailCall(Unresolved);
 
@@ -224,11 +224,11 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberView
 
     public void Setup(BackNumberViewData viewData, Action<int> onTabIndexChanged, Action<int> onShowListButtonClicked, Action<long> onProfileButtonClicked, Action<SubmitId> onEntryButtonClicked, Action onSearchSubmitButtonClicked)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
         if (x0 == 0) goto B9;
         Mysekai.MysekaiHousingCompetition.BackNumber.BackNumberViewData.LoadResource<object>(/* … */);
@@ -256,10 +256,10 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberView
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 740 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

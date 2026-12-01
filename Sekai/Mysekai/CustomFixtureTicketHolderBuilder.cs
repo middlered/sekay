@@ -11,7 +11,7 @@ class CustomFixtureTicketHolderBuilder
 
     public override UniTask Build(CancellationToken token)
     {
-        // Async MoveNext: 2536 bytes, 150 blocks, 50 conditional branches.
+        // Async MoveNext: 2532 bytes, 150 blocks, 50 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.AssetBundleNames.GetMysekaiCustomFixtureAttachName x1
         // Async call: Sekai.AssetManager.LoadAssetBundle x1
@@ -34,11 +34,11 @@ class CustomFixtureTicketHolderBuilder
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Renderer.get_materials x2
         // Async call: UnityEngine.Renderer.set_materials x1
-        // Generated implementations: 3, 2588 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2580 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

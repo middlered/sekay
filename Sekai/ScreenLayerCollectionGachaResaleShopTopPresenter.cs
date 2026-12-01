@@ -135,7 +135,7 @@ class ScreenLayerCollectionGachaResaleShopTopPresenter
 
     private void OnCreateCell(ListViewItem item, int index)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -331,7 +331,7 @@ class ScreenLayerCollectionGachaResaleShopTopPresenter
 
     public void Setup(ScreenLayerCollectionGachaResaleShopTopView view)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -342,7 +342,7 @@ class ScreenLayerCollectionGachaResaleShopTopPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<ScreenLayerCollectionGachaResaleShopTopModel>(/* … */);

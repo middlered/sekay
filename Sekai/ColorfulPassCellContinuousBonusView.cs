@@ -52,18 +52,18 @@ class ColorfulPassCellContinuousBonusView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B16;
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B17:
         ColorfulPassCellContinuousBonusViewModel.HasAvailableToApplyEvent(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B12:
-        // cmp w19, #0
+    B19:
+        // cmp w0, #0
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B16;
         TailCall(Sekai.UI.CustomTextMesh.SetText);

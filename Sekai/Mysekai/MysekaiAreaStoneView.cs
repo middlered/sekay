@@ -39,16 +39,16 @@ class MysekaiAreaStoneView
         Mysekai.PlayerAvatarPresenter.GetViewTransform(/* … */);
         if (x0 == 0) goto B28;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B12:
+    B30:
         if (w8 != 0) goto B14;
         UnresolvedCall();
 
     B14:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B18;
+        if (ArmCondition.LE) goto B31;
         goto B21;
 
     B16:
@@ -59,11 +59,11 @@ class MysekaiAreaStoneView
     B17:
         return;
 
-    B18:
-        if (w8 != 0) goto B20;
+    B31:
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B20:
+    B32:
 
     B21:
         if (x19 == 0) goto B28;
@@ -105,14 +105,14 @@ class MysekaiAreaStoneView
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B18;
         Mysekai.EffectManager.Emit(/* … */);
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B23;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
 
-    B7:
-        if (w8 == 0) goto B14;
+    B21:
+        if (w9 == 0) goto B25;
 
-    B8:
+    B22:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B15;
 
@@ -122,17 +122,17 @@ class MysekaiAreaStoneView
     B10:
         return Result();
 
-    B11:
+    B23:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B21;
 
     B12:
         if (x0 == 0) goto B18;
         UnityEngine.ParticleSystem.Stop(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B22;
 
-    B14:
+    B25:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B9;
@@ -242,49 +242,60 @@ class MysekaiAreaStoneView
 
     public void PlayDamageNormalEffect(int effectID)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+    B43:
+        // cmp w21, #2
+        if (ArmCondition.LE) goto B47;
+        // cmp w21, #3
+        if (ArmCondition.EQ) goto B12;
+        // cmp w21, #4
+        if (ArmCondition.EQ) goto B12;
+        // cmp w21, #5
+        if (ArmCondition.NE) goto B50;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B42;
-        goto B18;
+        goto B49;
 
-    B7:
-        if (w8 != 0) goto B19;
-        goto B30;
+    B47:
+        // cmp w21, #1
+        if (ArmCondition.EQ) goto B15;
+        // cmp w21, #2
+        if (ArmCondition.NE) goto B50;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B42;
-        goto B18;
+        goto B49;
+
+    B12:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B42;
-        goto B18;
+        goto B49;
+
+    B15:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B42;
 
-    B18:
+    B49:
         Mysekai.EffectManager.Emit(/* … */);
-        if (w8 == 0) goto B30;
 
-    B19:
+    B50:
+        if (w8 == 0) goto B30;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B31;
 
@@ -298,16 +309,16 @@ class MysekaiAreaStoneView
         Mysekai.PlayerAvatarPresenter.GetViewTransform(/* … */);
         if (x0 == 0) goto B42;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B26:
+    B7:
         if (w8 != 0) goto B28;
         UnresolvedCall();
 
     B28:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B32;
+        if (ArmCondition.LE) goto B52;
         goto B35;
 
     B30:
@@ -318,11 +329,11 @@ class MysekaiAreaStoneView
     B31:
         return;
 
-    B32:
-        if (w8 != 0) goto B34;
+    B52:
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
 
-    B34:
+    B53:
 
     B35:
         if (x20 == 0) goto B42;
@@ -572,10 +583,10 @@ class MysekaiAreaStoneView
 
     public override void Setup(MysekaiUniqueID uid, bool isRareFixture, Action<ICollisionObject> onPlayerCollisionEnterFunction, Action<ICollisionObject> onPlayerCollisionExitFunction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B17:
+    B20:
         Mysekai.HarvestBaseView.Setup(/* … */);
         Mysekai.HarvestBaseView.SetupScaleRandom(/* … */);
         if (w8 != 0) goto B4;

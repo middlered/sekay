@@ -5,10 +5,10 @@ class APICore<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
 {
     public APICore(string api, APICoreParam.Method method, A request)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         CallConstructor<APICoreParam>(/* … */);
         // cmp w8, #0
         UnresolvedCall();
@@ -113,10 +113,10 @@ class APICore<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
         TailCall(Unresolved);
 
     B15:
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B17:
+    B24:
         UnresolvedCall();
 
     B18:
@@ -144,30 +144,40 @@ class APICore<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
-        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         // cmp w8, #8
         if (ArmCondition.NE) goto B7;
-
-    B6:
-        System.Enum.ToString(/* … */);
-        return Result();
+        goto B23;
 
     B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         // cmp w8, #4
-        if (ArmCondition.NE) goto B13;
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
+        if (ArmCondition.NE) goto B24;
         // cmp w8, #1
-        if (ArmCondition.HI) goto B13;
-        goto B6;
+        if (ArmCondition.NE) goto B20;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B21;
+        goto B22;
 
-    B13:
+    B20:
+        UnresolvedCall();
+        // cmp w8, #5
+        if (ArmCondition.EQ) goto B22;
+
+    B21:
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B24;
+
+    B22:
+
+    B23:
+        System.Enum.ToString(/* … */);
+        return Result();
+
+    B24:
         return Result();
 
     B14:
@@ -223,10 +233,10 @@ class APICore<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
 
     public void ResetStatus()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CP.UnityWebRequestClient.Reset);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

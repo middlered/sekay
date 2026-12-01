@@ -17,7 +17,7 @@ class ScreenLayerMultiRoomSelect
 
     protected override void ChangeContent(ScreenLayerMultiRoomSelectBase.ContentType type, bool isAnim = true)
     {
-        // Generated implementations: 4, 576 bytes total.
+        // Generated implementations: 4, 564 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -49,14 +49,14 @@ class ScreenLayerMultiRoomSelect
         // cmp w1, #2
         if (ArmCondition.NE) goto B12;
         ScreenLayerMultiRoomSelectBase.SetContentPanelActive(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B10:
+    B33:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 != 0) goto B26;
+        if (x21 != 0) goto B26;
         goto B29;
 
     B12:
@@ -84,14 +84,14 @@ class ScreenLayerMultiRoomSelect
     B32:
         ScreenLayerMultiRoomSelectBase.SetContentPanelActive(/* … */);
         if (w8 == 0) goto B27;
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B25:
+    B34:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B29;
+        if (x21 == 0) goto B29;
 
     B26:
         TailCall(Unresolved);
@@ -108,7 +108,7 @@ class ScreenLayerMultiRoomSelect
 
     private void CreatePrivateRoom(MasterMultiLiveLobby lobby, LiveRuleType liveRuleType = (LiveRuleType)0)
     {
-        // Generated implementations: 4, 1280 bytes total.
+        // Generated implementations: 4, 1292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -128,12 +128,12 @@ class ScreenLayerMultiRoomSelect
         if (ArmCondition.NE) goto B12;
         EventUtility.IsPlayableEvent(/* … */);
         if (w0 == 0) goto B12;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B7:
-        if (x19 != 0) goto B11;
-        if (w9 != 0) goto B10;
+    B27:
+        if (x20 != 0) goto B11;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -191,7 +191,7 @@ class ScreenLayerMultiRoomSelect
 
     private void EnterPrivateRoom()
     {
-        // Generated implementations: 4, 1280 bytes total.
+        // Generated implementations: 4, 1292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -211,8 +211,8 @@ class ScreenLayerMultiRoomSelect
         if (ArmCondition.NE) goto B12;
         EventUtility.IsPlayableEvent(/* … */);
         if (w0 == 0) goto B12;
-        if (w8 == 0) goto B34;
-        if (x19 == 0) goto B8;
+        if (w8 == 0) goto B37;
+        if (x20 == 0) goto B38;
 
     B31:
         TailCall(Sekai.EventUtility.ShowStartCheerfulCarnivalAnnounceDialog);
@@ -261,12 +261,12 @@ class ScreenLayerMultiRoomSelect
         if ((w8 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B34:
+    B37:
         UnresolvedCall();
-        if (x19 != 0) goto B31;
+        if (x20 != 0) goto B31;
 
-    B8:
-        if (w9 != 0) goto B35;
+    B38:
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
     B35:
@@ -303,8 +303,8 @@ class ScreenLayerMultiRoomSelect
         if (ArmCondition.NE) goto B10;
         EventUtility.IsPlayableEvent(/* … */);
         if (w0 == 0) goto B10;
-        if (w8 == 0) goto B13;
-        if (x19 == 0) goto B14;
+        if (w8 == 0) goto B19;
+        if (x20 == 0) goto B20;
 
     B9:
         TailCall(Sekai.EventUtility.ShowStartCheerfulCarnivalAnnounceDialog);
@@ -317,12 +317,12 @@ class ScreenLayerMultiRoomSelect
     B12:
         TailCall(Sekai.ScreenLayerMultiRoomSelect.StartMatching);
 
-    B13:
+    B19:
         UnresolvedCall();
-        if (x19 != 0) goto B9;
+        if (x20 != 0) goto B9;
 
-    B14:
-        if (w9 != 0) goto B16;
+    B20:
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
     B16:

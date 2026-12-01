@@ -34,16 +34,16 @@ class InventoryAreaItemView
 
     private void OnClickAreaItemDetailButton()
     {
-        // Async MoveNext: 1628 bytes, 101 blocks, 44 conditional branches.
+        // Async MoveNext: 1548 bytes, 95 blocks, 38 conditional branches.
         // Async call: Sekai.InventoryAreaItemEffectDialog.Initialize x1
         // Async call: Sekai.InventoryAreaItemEffectDialog.Setup x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 1640 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1560 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -147,7 +147,7 @@ class InventoryAreaItemView
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:

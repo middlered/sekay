@@ -5,7 +5,7 @@ class MysekaiPhotoAlbumPageView
 {
     static MysekaiPhotoAlbumPageView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13,7 +13,7 @@ class MysekaiPhotoAlbumPageView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -65,14 +65,14 @@ class MysekaiPhotoAlbumPageView
 
     public UniTask PlayAddPhotoAnimationAsync(int thumbnailIndex, CancellationToken ct)
     {
-        // Async MoveNext: 1080 bytes, 70 blocks, 31 conditional branches.
+        // Async MoveNext: 1044 bytes, 67 blocks, 28 conditional branches.
         // Async call: Sekai.UIPartsPhotoAlbumThumbnail.PlayAddAnimation x1
         // Async call: Sekai.UIPartsPhotoAlbumThumbnail.Show x1
-        // Generated implementations: 2, 1092 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1056 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -88,10 +88,10 @@ class MysekaiPhotoAlbumPageView
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.UIPartsPhotoAlbumThumbnail.SkipAddAnimationAsync x2
         // Generated implementations: 2, 1080 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -140,7 +140,9 @@ class MysekaiPhotoAlbumPageView
         UIPartsPhotoAlbumThumbnail.Setup(/* … */);
         UIPartsPhotoAlbumThumbnail.Show(/* … */);
         if (x21 != 0) goto B8;
-        goto B15;
+
+    B15:
+        UnresolvedCall();
 
     B13:
         // cmp w8, #0
@@ -148,9 +150,6 @@ class MysekaiPhotoAlbumPageView
 
     B14:
         return;
-
-    B15:
-        UnresolvedCall();
     }
 
     public void RefreshSelectedPhoto()
@@ -193,13 +192,13 @@ class MysekaiPhotoAlbumPageView
 
     public UniTask SetupAsync(AssetBundleLoader assetBundleLoader, CancellationToken ct)
     {
-        // Async MoveNext: 980 bytes, 60 blocks, 27 conditional branches.
+        // Async MoveNext: 936 bytes, 57 blocks, 24 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiPhotoAlbumPageView.SetupImageAsync x1
-        // Generated implementations: 2, 992 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 948 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -211,7 +210,7 @@ class MysekaiPhotoAlbumPageView
 
     private UniTask SetupImageAsync(AssetBundleLoader assetBundleLoader, CancellationToken ct)
     {
-        // Async MoveNext: 4980 bytes, 262 blocks, 88 conditional branches.
+        // Async MoveNext: 4972 bytes, 262 blocks, 87 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.ContinueWith<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x5
@@ -226,11 +225,11 @@ class MysekaiPhotoAlbumPageView
         // Async call: UnityEngine.UI.Image.set_sprite x3
         // Async call: UnityEngine.UI.Image.set_type x1
         // Async call: UnityEngine.UI.RawImage.set_texture x2
-        // Generated implementations: 7, 5192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 5184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -21,42 +21,46 @@ class SupportDeckData
         UnresolvedCall();
         if (x21 == 0) goto B12;
 
-    B5:
-        // cmp x25, x8
-        if (ArmCondition.GE) goto B13;
+    B28:
+        // cmp x27, x8
+        if (ArmCondition.GE) goto B32;
         if (x8 == 0) goto B12;
-        // cmp x25, x9
+        // cmp x27, x9
         if (ArmCondition.HS) goto B25;
         UnresolvedCall();
         CallConstructor<CardDeckCutOutViewDataBase>(/* … */);
-        if (x22 == 0) goto B10;
+        if (x22 == 0) goto B31;
         UnresolvedCall();
         if (x0 == 0) goto B26;
 
-    B10:
-        // cmp x25, x8
+    B31:
+        // cmp x27, x8
         if (ArmCondition.HS) goto B25;
         UnresolvedCall();
-        if (x21 != 0) goto B5;
+        if (x21 != 0) goto B28;
 
     B12:
         UnresolvedCall();
 
-    B13:
-        if (w8 != 0) goto B15;
+    B32:
+        if (w8 == 0) goto B35;
+        if (x1 != 0) goto B37;
+        goto B16;
+
+    B35:
+        UnresolvedCall();
+        if (x1 != 0) goto B37;
+
+    B16:
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B15:
-        if (x20 != 0) goto B19;
-        if (w9 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
+    B37:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B12;
@@ -95,7 +99,7 @@ class SupportDeckData
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B26;
+        if (x21 == 0) goto B36;
         ApiData.UserWorldBloomSupportDeckExtensions.CollectMemberCardIds(/* … */);
         if (x0 == 0) goto B33;
         // cmp w8, #1
@@ -154,8 +158,8 @@ class SupportDeckData
     B25:
         return Result();
 
-    B26:
-        if (x24 == 0) goto B33;
+    B36:
+        if (x23 == 0) goto B33;
 
     B28:
         // cmp x21, x8
@@ -169,7 +173,7 @@ class SupportDeckData
         // cmp x21, x8
         if (ArmCondition.HS) goto B34;
         UnresolvedCall();
-        if (x24 != 0) goto B28;
+        if (x23 != 0) goto B28;
 
     B33:
         UnresolvedCall();
@@ -184,7 +188,7 @@ class SupportDeckData
 
     public bool ContainsCard(int cardId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -209,75 +213,90 @@ class SupportDeckData
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B47;
-        // cmp w8, #0x14
-        if (ArmCondition.NE) goto B47;
+        if (x8 == 0) goto B73;
+        // cmp w8, #0x19
+        if (ArmCondition.NE) goto B73;
         UnresolvedCall();
         CallConstructor<ApiData.UserWorldBloomSupportDeck>(/* … */);
-        if (x19 == 0) goto B49;
-        if (x8 == 0) goto B49;
-        if (w9 == 0) goto B48;
-        if (x10 == 0) goto B49;
+        if (x20 == 0) goto B48;
+        if (x8 == 0) goto B48;
+        if (w9 == 0) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #1
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #2
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #3
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #4
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #5
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #6
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #7
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #8
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #9
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #0xa
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #0xb
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #0xc
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #0xd
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #0xe
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #0xf
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #0x10
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #0x11
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #0x12
-        if (ArmCondition.LS) goto B48;
-        if (x10 == 0) goto B49;
+        if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
         // cmp w9, #0x13
-        if (ArmCondition.LS) goto B48;
-        if (x8 == 0) goto B49;
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
+        // cmp w9, #0x14
+        if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
+        // cmp w9, #0x15
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
+        // cmp w9, #0x16
+        if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
+        // cmp w9, #0x17
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
+        // cmp w9, #0x18
+        if (ArmCondition.LS) goto B49;
+        if (x8 == 0) goto B48;
         return Result();
 
-    B47:
+    B73:
         return Result();
 
     B48:
@@ -339,63 +358,29 @@ class SupportDeckData
     {
         // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B9;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B77;
 
-    B2:
-        if (x21 == 0) goto B11;
+    B73:
+        if (x1 == 0) goto B11;
 
-    B3:
+    B74:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B78;
 
-    B4:
-        if (x9 == 0) goto B8;
+    B75:
+        if (x9 == 0) goto B76;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B79;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B76:
         UnresolvedCall();
-        goto B16;
-
-    B9:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B10:
-        UnresolvedCall();
-        if (x21 != 0) goto B3;
-
-    B11:
-        if (w9 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B4;
-
-    B14:
-        UnresolvedCall();
-
-    B15:
-
-    B16:
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B53;
+
+    B17:
 
     B18:
         if (x9 == 0) goto B22;
@@ -459,6 +444,44 @@ class SupportDeckData
         UnresolvedCall();
         goto B44;
 
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B73;
+
+    B77:
+        UnresolvedCall();
+        if (x1 != 0) goto B74;
+
+    B11:
+        if (w9 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B75;
+
+    B78:
+        UnresolvedCall();
+
+    B79:
+        CallIndirect(x9);
+        if (x0 != 0) goto B17;
+
+    B53:
+        goto B36;
+
     B43:
 
     B44:
@@ -486,9 +509,6 @@ class SupportDeckData
         UnresolvedCall();
         goto B55;
 
-    B53:
-        goto B36;
-
     B54:
         UnresolvedCall();
 
@@ -499,26 +519,24 @@ class SupportDeckData
 
     B57:
         UnresolvedCall();
-        goto B65;
-        goto B65;
-        goto B65;
-        goto B65;
-        goto B65;
-        goto B65;
         goto B66;
-        goto B65;
-
-    B65:
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
 
     B66:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B70;
+        if (ArmCondition.NE) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         if (x25 != 0) goto B38;
         goto B45;
 
-    B70:
+    B82:
         UnresolvedCall();
         goto B57;
         if (w1 == 0) goto B57;
@@ -541,7 +559,7 @@ class SupportDeckData
 
     B2:
         if (x20 == 0) goto B23;
-        // cmp w8, #0x14
+        // cmp w8, #0x19
         if (ArmCondition.NE) goto B7;
         if (w8 == 0) goto B18;
         if (x19 != 0) goto B22;
@@ -614,6 +632,16 @@ class SupportDeckData
         if (x19 == 0) goto B26;
         SupportDeckData.GetConvertedUserWorldBloomSupportDeck(/* … */);
         if (x0 == 0) goto B31;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B51;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B51;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B51;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B51;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B51;
         // cmp w8, w9
         if (ArmCondition.NE) goto B51;
         // cmp w8, w9
@@ -758,15 +786,15 @@ class SupportDeckData
     {
         SupportDeckData.ContainsCard(/* … */);
         if (w0 == 0) goto B7;
-        if (x9 == 0) goto B9;
-        // cmp w8, #1
+        if (x8 == 0) goto B9;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B7;
 
     B4:
         if (x10 == 0) goto B9;
         // cmp w10, w20
         if (ArmCondition.EQ) goto B8;
-        // cmp x8, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B4;
 
     B7:
@@ -805,7 +833,7 @@ class SupportDeckData
 
     public void ResetDeckDataAll()
     {
-        if (x23 == 0) goto B7;
+        if (x22 == 0) goto B7;
 
     B2:
         // cmp x20, x8
@@ -819,7 +847,7 @@ class SupportDeckData
         // cmp x20, x8
         if (ArmCondition.HS) goto B9;
         UnresolvedCall();
-        if (x23 != 0) goto B2;
+        if (x22 != 0) goto B2;
 
     B7:
         UnresolvedCall();
@@ -890,26 +918,25 @@ class SupportDeckData
     {
         if (x8 == 0) goto B14;
         if (x1 == 0) goto B12;
-        goto B10;
+        goto B16;
 
-    B3:
-        if (x0 == 0) goto B14;
-        SupportDeckData.ResetDeckData(/* … */);
-        if (x8 != 0) goto B10;
-        goto B14;
-
-    B6:
-        // cmp x9, x10
-        if (ArmCondition.GE) goto B13;
-        if (x1 == 0) goto B3;
-        if (x0 == 0) goto B14;
-        CardViewDataBase.UpdateUserCard(/* … */);
+    B15:
         if (x8 == 0) goto B14;
 
-    B10:
+    B16:
         // cmp x9, x10
-        if (ArmCondition.LT) goto B6;
-        goto B13;
+        if (ArmCondition.GE) goto B13;
+        // cmp x9, x10
+        if (ArmCondition.GE) goto B13;
+        if (x1 == 0) goto B8;
+        if (x0 == 0) goto B14;
+        CardViewDataBase.UpdateUserCard(/* … */);
+        goto B15;
+
+    B8:
+        if (x0 == 0) goto B14;
+        SupportDeckData.ResetDeckData(/* … */);
+        goto B15;
 
     B12:
         // cmp w8, #0
@@ -924,20 +951,20 @@ class SupportDeckData
 
     private void SwapMember(int sourceIndex, int targetIndex)
     {
-        if (x26 == 0) goto B17;
+        if (x28 == 0) goto B17;
         // cmp w8, w2
         if (ArmCondition.LS) goto B16;
         // cmp w8, w1
         if (ArmCondition.LS) goto B16;
-        if (x23 == 0) goto B6;
+        if (x24 == 0) goto B21;
         UnresolvedCall();
         if (x0 == 0) goto B18;
 
-    B6:
+    B21:
         // cmp w8, w20
         if (ArmCondition.LS) goto B16;
         UnresolvedCall();
-        if (x22 == 0) goto B9;
+        if (x23 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B18;
 
@@ -950,8 +977,8 @@ class SupportDeckData
         if (ArmCondition.LS) goto B16;
         // cmp w9, w19
         if (ArmCondition.LS) goto B16;
-        if (x9 == 0) goto B17;
         if (x8 == 0) goto B17;
+        if (x9 == 0) goto B17;
         return;
 
     B16:

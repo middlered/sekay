@@ -82,21 +82,21 @@ class CrystalUnitPriceContent
     B27:
         UnresolvedCall();
         if (x0 == 0) goto B35;
-        if (x9 == 0) goto B32;
+        if (x9 == 0) goto B117;
 
     B30:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B33;
         if (ArmCondition.NE) goto B30;
 
-    B32:
+    B117:
         UnresolvedCall();
-        goto B34;
+        goto B118;
 
     B33:
 
-    B34:
-        CallIndirect(x8);
+    B118:
+        CallIndirect(x9);
 
     B35:
         if (x21 != 0) goto B92;
@@ -107,17 +107,17 @@ class CrystalUnitPriceContent
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B48;
 
-    B39:
-        if (x9 == 0) goto B43;
+    B119:
+        if (x9 == 0) goto B120;
 
     B41:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B49;
         if (ArmCondition.NE) goto B41;
 
-    B43:
+    B120:
         UnresolvedCall();
-        goto B50;
+        goto B121;
 
     B44:
         UnresolvedCall();
@@ -132,15 +132,15 @@ class CrystalUnitPriceContent
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B39;
+        if (x0 != 0) goto B119;
 
     B48:
         UnresolvedCall();
 
     B49:
 
-    B50:
-        CallIndirect(x8);
+    B121:
+        CallIndirect(x9);
 
     B51:
         if (x21 == 0) goto B84;

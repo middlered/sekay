@@ -23,10 +23,10 @@ class MysekaiGateUnitDetailPreview
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -49,7 +49,7 @@ class MysekaiGateUnitDetailPreview
 
     public UniTask PlayLevelUpEffectAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 2980 bytes, 161 blocks, 55 conditional branches.
+        // Async MoveNext: 2928 bytes, 158 blocks, 52 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.AssetManager.DisposeImmediate x1
@@ -63,11 +63,11 @@ class MysekaiGateUnitDetailPreview
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x2
         // Async call: UnityEngine.Object.Instantiate<object> x2
         // Async call: UnityEngine.Object.op_Equality x4
-        // Generated implementations: 2, 2992 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2940 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -87,10 +87,10 @@ class MysekaiGateUnitDetailPreview
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.RectTransform.set_anchoredPosition x1
         // Generated implementations: 2, 1120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

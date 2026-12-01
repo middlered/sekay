@@ -56,7 +56,7 @@ class MultiScoreView
         if (x8 == 0) goto B17;
         // cmp w20, w9
         if (ArmCondition.HS) goto B27;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         if (w8 == 0) goto B15;
 
     B12:
@@ -89,7 +89,7 @@ class MultiScoreView
         NumberView.Setup(/* … */);
         if (x0 == 0) goto B17;
         NumberView.Setup(/* … */);
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
     B25:
@@ -156,11 +156,11 @@ class MultiScoreView
     B2:
         if (x19 == 0) goto B6;
         _ = UnityEngine.Transform.localPosition;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
-        // fcmp s8, s2
+    B9:
+        // fcmp s8, s4
         // fcmp s8, #0.0
         TailCall(UnityEngine.Transform.set_localPosition);
 
@@ -192,13 +192,13 @@ class MultiScoreView
 
     B2:
         if (x8 == 0) goto B38;
-        // cmp w8, #1
+        // cmp w9, #1
         if (ArmCondition.LT) goto B9;
         if (x10 == 0) goto B38;
 
-    B6:
-        if (x9 == 0) goto B10;
-        if (ArmCondition.NE) goto B6;
+    B57:
+        if (x8 == 0) goto B10;
+        if (ArmCondition.NE) goto B57;
         goto B10;
 
     B9:
@@ -252,40 +252,33 @@ class MultiScoreView
         UnityEngine.SpriteRenderer.set_color(/* … */);
         // cmp w20, #1
         if (ArmCondition.LT) goto B54;
-        if (x21 == 0) goto B38;
+        if (x0 == 0) goto B38;
 
-    B36:
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B39;
+    B59:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B61;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         DG.Tweening.TweenExtensions.Kill(/* … */);
-        if (x21 != 0) goto B36;
+        if (x0 != 0) goto B59;
 
     B38:
         UnresolvedCall();
 
-    B39:
+    B61:
         UnresolvedCall();
-        if (w0 == 0) goto B45;
+        if (w0 == 0) goto B65;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B42;
+        if (ArmCondition.LT) goto B62;
         System.Array.Clear(/* … */);
 
-    B42:
-        if (w8 == 0) goto B46;
+    B62:
+        if ((w8 & (1UL << 0)) != 0) goto B64;
 
-    B43:
-        if (x21 != 0) goto B47;
-        goto B38;
-
-    B45:
-        if (w8 != 0) goto B43;
-
-    B46:
+    B63:
         UnresolvedCall();
-        if (x21 == 0) goto B38;
 
-    B47:
+    B64:
+        if (x21 == 0) goto B38;
         UnityEngine.Transform.set_localScale(/* … */);
         DG.Tweening.ShortcutExtensions.DOLocalMoveX(/* … */);
         if (x21 == 0) goto B38;
@@ -308,6 +301,10 @@ class MultiScoreView
 
     B54:
         return;
+
+    B65:
+        if ((w8 & (1UL << 0)) == 0) goto B63;
+        goto B64;
 
     B55:
         UnresolvedCall();

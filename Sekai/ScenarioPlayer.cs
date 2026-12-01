@@ -5,12 +5,12 @@ class ScenarioPlayer
 {
     static ScenarioPlayer()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         TailCall(Unresolved);
@@ -74,7 +74,7 @@ class ScenarioPlayer
 
     private UniTask AddMusicVideoScene()
     {
-        // Async MoveNext: 1472 bytes, 89 blocks, 38 conditional branches.
+        // Async MoveNext: 1428 bytes, 86 blocks, 35 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: CP.SystemUtility.DelayInboke x1
@@ -84,11 +84,11 @@ class ScenarioPlayer
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 4, 1604 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1560 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -101,9 +101,9 @@ class ScenarioPlayer
         // cmp w1, #1
         if (ArmCondition.LT) goto B26;
         if (x10 == 0) goto B38;
-        if (x8 == 0) goto B38;
-        // cmp w9, w1
-        // cmp w1, w9
+        if (x9 == 0) goto B38;
+        // cmp w8, w1
+        // cmp w1, w8
         if (ArmCondition.HS) goto B39;
         if (x11 == 0) goto B38;
         // cmp w12, #6
@@ -113,7 +113,7 @@ class ScenarioPlayer
         // fcmp s0, #0.0
         if (ArmCondition.LE) goto B26;
         if (ArmCondition.MI) goto B26;
-        goto B29;
+        goto B45;
 
     B10:
         if (x12 == 0) goto B38;
@@ -125,7 +125,7 @@ class ScenarioPlayer
 
     B14:
         if (ArmCondition.MI) goto B27;
-        goto B18;
+        goto B42;
 
     B16:
         // cmp w14, #1
@@ -135,8 +135,8 @@ class ScenarioPlayer
         // cmp w1, #0
         if (ArmCondition.LE) goto B27;
 
-    B18:
-        // cmp w11, w9
+    B42:
+        // cmp w11, w8
         if (ArmCondition.HS) goto B39;
         if (x13 == 0) goto B38;
         // cmp w14, #6
@@ -154,29 +154,25 @@ class ScenarioPlayer
     B27:
         return Result();
 
-    B28:
+    B44:
         // cmp w12, #0
         if (ArmCondition.LE) goto B26;
 
-    B29:
-        // cmp w10, w9
+    B45:
+        // cmp w10, w8
         if (ArmCondition.HS) goto B39;
         if (x13 == 0) goto B38;
-        // cmp w13, #1
-        // ccmp w11, w1, #0, eq
-        if (ArmCondition.GT) goto B28;
+        // cmp w14, #1
+        if (ArmCondition.NE) goto B44;
 
-    B32:
-        // cmp w9, w11
+    B48:
+        // cmp w13, w1
+        if (ArmCondition.GT) goto B44;
+        // cmp w8, w13
         if (ArmCondition.EQ) goto B39;
-        if (x13 == 0) goto B38;
-        // cmp w13, #1
-        if (ArmCondition.EQ) goto B37;
-        // cmp w11, w1
-        if (ArmCondition.LE) goto B32;
-        goto B28;
-
-    B37:
+        if (x14 == 0) goto B38;
+        // cmp w14, #1
+        if (ArmCondition.NE) goto B48;
         return Result();
 
     B38:
@@ -312,34 +308,52 @@ class ScenarioPlayer
 
     public void AttachModelEffect(ScenarioModelView.ModelEffectType effectType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B52:
+        // cmp w20, #1
+        if (ArmCondition.LE) goto B61;
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B20;
+        // cmp w20, #3
+        if (ArmCondition.EQ) goto B28;
         // cmp w20, #4
-        if (ArmCondition.HI) goto B45;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B45;
         if (x0 == 0) goto B46;
         ScenarioLive2dResourceManager.GetAllCharacters(/* … */);
         if (x0 == 0) goto B46;
         // cmp w8, #1
         if (ArmCondition.LT) goto B45;
+        goto B8;
+
+    B58:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B45;
 
     B8:
         if (x0 == 0) goto B46;
-        Live2D.ScenarioModelView.DetachEffect(/* … */);
-        // cmp x20, x8
-        if (ArmCondition.LT) goto B8;
-        goto B45;
+        // cmp w9, #2
+        if (ArmCondition.NE) goto B58;
+        Live2D.ScenarioModelView.AttachEffect<object>(/* … */);
+        goto B58;
+
+    B61:
+        if (w20 == 0) goto B4;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B45;
         if (x0 == 0) goto B46;
         ScenarioLive2dResourceManager.GetAllCharacters(/* … */);
         if (x0 == 0) goto B46;
         // cmp w8, #1
         if (ArmCondition.LT) goto B45;
         goto B16;
+
+    B63:
+        Live2D.Live2DShadeTreeController.SetMaskOffset(/* … */);
 
     B15:
         // cmp w21, w8
@@ -352,9 +366,12 @@ class ScenarioPlayer
         Live2D.ScenarioModelView.AttachEffect<object>(/* … */);
         UnityEngine.Random.Range(/* … */);
         UnityEngine.Random.Range(/* … */);
-        if (x20 == 0) goto B46;
-        Live2D.Live2DShadeTreeController.SetMaskOffset(/* … */);
-        goto B15;
+        if (x20 != 0) goto B63;
+
+    B46:
+        UnresolvedCall();
+
+    B20:
         if (x0 == 0) goto B46;
         ScenarioLive2dResourceManager.GetAllCharacters(/* … */);
         if (x0 == 0) goto B46;
@@ -372,6 +389,8 @@ class ScenarioPlayer
         if (ArmCondition.NE) goto B24;
         Live2D.ScenarioModelView.AttachEffect<object>(/* … */);
         goto B24;
+
+    B28:
         if (x0 == 0) goto B46;
         ScenarioLive2dResourceManager.GetAllCharacters(/* … */);
         if (x0 == 0) goto B46;
@@ -393,29 +412,22 @@ class ScenarioPlayer
         if (x20 == 0) goto B46;
         Live2D.Live2DCloudController.SetOffset(/* … */);
         goto B32;
+
+    B4:
         if (x0 == 0) goto B46;
         ScenarioLive2dResourceManager.GetAllCharacters(/* … */);
         if (x0 == 0) goto B46;
         // cmp w8, #1
         if (ArmCondition.LT) goto B45;
-        goto B42;
-
-    B41:
-        // cmp w20, w8
-        if (ArmCondition.GE) goto B45;
 
     B42:
         if (x0 == 0) goto B46;
-        // cmp w9, #2
-        if (ArmCondition.NE) goto B41;
-        Live2D.ScenarioModelView.AttachEffect<object>(/* … */);
-        goto B41;
+        Live2D.ScenarioModelView.DetachEffect(/* … */);
+        // cmp x20, x8
+        if (ArmCondition.LT) goto B42;
 
     B45:
         return;
-
-    B46:
-        UnresolvedCall();
     }
 
     public void AttachModelEffect(ScenarioModelView.ModelEffectType effectType, int character2dId, float intensity = 1)
@@ -654,20 +666,20 @@ class ScenarioPlayer
         UnresolvedCall();
         if (x0 == 0) goto B16;
         UnresolvedCall();
-        if (x0 != 0) goto B18;
+        if (x0 != 0) goto B44;
 
     B16:
         UnresolvedCall();
 
     B17:
 
-    B18:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
         if (w8 == 0) goto B23;
 
     B20:
@@ -717,7 +729,7 @@ class ScenarioPlayer
 
     private void BgLayerAlphaFade(float target, float duration, Action onFinished)
     {
-        // Generated implementations: 3, 76 bytes total.
+        // Generated implementations: 3, 68 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -759,20 +771,20 @@ class ScenarioPlayer
     public void ChangeCurrentPlayMode()
     {
         if (x8 == 0) goto B9;
-        if (w9 == 0) goto B4;
-        ScenarioPlayer.SetHideUI(/* … */);
-        if (x20 == 0) goto B9;
-        ScenarioPlayer.RefreshTalkWindow(/* … */);
-        ScenarioPlayer.RefreshMenu(/* … */);
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B14;
+        ScenarioPlayer.SwapHideUI(/* … */);
         if (x8 == 0) goto B9;
 
-    B4:
-        if (w9 == 0) goto B6;
+    B14:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B15;
         ScenarioPlayer.OnClickSkipMode(/* … */);
         if (x8 == 0) goto B9;
 
-    B6:
-        if (w8 == 0) goto B8;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         TailCall(Sekai.ScenarioPlayer.OnClickAutoMode);
 
     B8:
@@ -842,10 +854,10 @@ class ScenarioPlayer
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B5:
+    B16:
         UnityEngine.Debug.LogWarning(/* … */);
         if (x19 == 0) goto B13;
         if (x0 == 0) goto B13;
@@ -884,7 +896,7 @@ class ScenarioPlayer
 
     private IEnumerator CharacterMoveToCoroutine(int characterId, ScenarioCharacterLayout.Side targetSide, float offsetX, float duration, Action onFinished)
     {
-        // Generated implementations: 6, 448 bytes total.
+        // Generated implementations: 6, 452 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -902,7 +914,7 @@ class ScenarioPlayer
 
     private void CheckAndChangeCostume(int characterId, string costumeType)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
@@ -973,12 +985,12 @@ class ScenarioPlayer
     B5:
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1222,12 +1234,12 @@ class ScenarioPlayer
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -1327,7 +1339,7 @@ class ScenarioPlayer
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B17;
         goto B15;
 
     B4:
@@ -1343,12 +1355,12 @@ class ScenarioPlayer
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B15;
 
-    B6:
+    B17:
         ScreenManager.InstantiateDialog<object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B15;
+        if (x20 == 0) goto B15;
         TalkLogWindowDialog.Initialize(/* … */);
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -1422,7 +1434,7 @@ class ScenarioPlayer
 
     private IEnumerator CreateFirstLayoutCoroutine(Action onFinished)
     {
-        // Generated implementations: 7, 2080 bytes total.
+        // Generated implementations: 7, 2084 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1457,23 +1469,23 @@ class ScenarioPlayer
 
     public UniTask<Dictionary<int, ScenarioSnippetTalk>> DebugGetTalkDatas()
     {
-        // Async MoveNext: 1508 bytes, 77 blocks, 31 conditional branches.
+        // Async MoveNext: 1452 bytes, 74 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 6, 1840 bytes total.
+        // Generated implementations: 6, 1776 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1499,16 +1511,16 @@ class ScenarioPlayer
         return;
 
     B4:
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B6;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B7:
+    B11:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
-    B8:
+    B6:
         UnresolvedCall();
     }
 
@@ -1528,13 +1540,13 @@ class ScenarioPlayer
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B9;
 
-    B3:
+    B11:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B6:
+    B14:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
@@ -1545,7 +1557,7 @@ class ScenarioPlayer
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B11;
 
     B9:
         return;
@@ -1680,10 +1692,10 @@ class ScenarioPlayer
 
     public void EnabledBookMarkButton(bool enabled)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1765,7 +1777,7 @@ class ScenarioPlayer
 
     B2:
         if (x8 == 0) goto B17;
-        if (w9 != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B8;
         if (x9 == 0) goto B17;
         if (x9 == 0) goto B7;
 
@@ -1844,9 +1856,9 @@ class ScenarioPlayer
     B6:
         if (x8 == 0) goto B21;
         // cmp w9, #2
-        if (ArmCondition.EQ) goto B15;
-        // cmp w9, #1
         if (ArmCondition.EQ) goto B17;
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B15;
         if (w9 != 0) goto B20;
         if (x0 == 0) goto B21;
         goto B23;
@@ -1909,26 +1921,25 @@ class ScenarioPlayer
         if (x9 == 0) goto B14;
         if (x8 == 0) goto B15;
         if (x11 == 0) goto B15;
-        // cmp w0, w10
-        if (ArmCondition.GE) goto B14;
-        goto B6;
+        if (ArmCondition.LE) goto B14;
+        // cmp x0, x12
+        goto B20;
 
-    B5:
-        // cmn w10, w9
+    B19:
         if (ArmCondition.EQ) goto B14;
 
-    B6:
-        // cmn w12, w9
+    B20:
+        // cmp w12, w10
         if (ArmCondition.EQ) goto B16;
         if (x13 == 0) goto B15;
         // cmp w14, #6
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B19;
         if (x14 == 0) goto B15;
         // cmp w13, w15
         if (ArmCondition.HS) goto B16;
         if (x13 == 0) goto B15;
         // cmp w13, w1
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B19;
 
     B14:
         return Result();
@@ -1944,19 +1955,61 @@ class ScenarioPlayer
     {
         if (x0 == 0) goto B19;
         ScenarioCharacterLayoutMap.FindBy(/* … */);
-        // cmp w8, #0xb
-        if (ArmCondition.HI) goto B17;
-        TailJumpIndirect(x10);
+        // cmp w21, #6
+        if (ArmCondition.GT) goto B39;
+        // cmp w21, #3
+        if (ArmCondition.GT) goto B43;
+        // cmp w21, #1
+        if (ArmCondition.EQ) goto B3;
+        // cmp w21, #2
+        if (ArmCondition.EQ) goto B5;
+        // cmp w21, #3
+        if (ArmCondition.EQ) goto B3;
+        goto B32;
+
+    B39:
+        // cmp w21, #9
+        if (ArmCondition.GT) goto B47;
+        // cmp w21, #7
+        if (ArmCondition.EQ) goto B24;
+        // cmp w21, #8
+        if (ArmCondition.EQ) goto B3;
+        // cmp w21, #9
+        if (ArmCondition.NE) goto B32;
+
+    B3:
         if (x0 == 0) goto B19;
         ScenarioCharacterLayoutMap.FindBy(/* … */);
         // cmp w8, #4
         if (ArmCondition.LS) goto B29;
         goto B32;
+
+    B43:
+        // cmp w21, #4
+        if (ArmCondition.EQ) goto B27;
+        // cmp w21, #5
+        if (ArmCondition.EQ) goto B24;
+        // cmp w21, #6
+        if (ArmCondition.NE) goto B32;
+        if (x0 == 0) goto B19;
+        goto B50;
+
+    B47:
+        // cmp w21, #0xa
+        if (ArmCondition.EQ) goto B27;
+        // cmp w21, #0xb
+        if (ArmCondition.EQ) goto B24;
+        // cmp w21, #0xc
+        if (ArmCondition.NE) goto B32;
+
+    B24:
         if (x0 == 0) goto B19;
         ScenarioCharacterLayoutMap.FindBy(/* … */);
         // cmp w8, #4
         if (ArmCondition.LS) goto B29;
         goto B32;
+
+    B27:
         if (x0 == 0) goto B19;
         ScenarioCharacterLayoutMap.FindBy(/* … */);
         // cmp w8, #4
@@ -1966,14 +2019,12 @@ class ScenarioPlayer
         if (x0 == 0) goto B19;
         ScenarioCharacterLayoutMap.FindBy(/* … */);
         goto B32;
-        if (x0 == 0) goto B19;
-        goto B31;
+
+    B5:
         if (x0 == 0) goto B19;
 
-    B31:
+    B50:
         ScenarioCharacterLayoutMap.FindBy(/* … */);
-
-    B17:
 
     B32:
         return Result();
@@ -2017,10 +2068,10 @@ class ScenarioPlayer
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B11;
 
-    B6:
-        if (w8 == 0) goto B13;
+    B16:
+        if (w9 == 0) goto B19;
 
-    B7:
+    B17:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B14;
 
@@ -2031,14 +2082,14 @@ class ScenarioPlayer
     B10:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B16;
 
     B11:
         if (x0 == 0) goto B15;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B17;
 
-    B13:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B8;
@@ -2298,7 +2349,7 @@ class ScenarioPlayer
 
     B27:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B44;
+        if (w0 != 0) goto B84;
         goto B46;
 
     B29:
@@ -2350,7 +2401,7 @@ class ScenarioPlayer
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B46;
 
-    B44:
+    B84:
         if (x0 == 0) goto B77;
         CallIndirect(x9);
         UnresolvedCall();
@@ -2363,12 +2414,12 @@ class ScenarioPlayer
     B48:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B55;
-        if ((w9 & (1UL << 0)) != 0) goto B52;
+        if ((w9 & (1UL << 0)) != 0) goto B85;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B53;
         goto B54;
 
-    B52:
+    B85:
         if ((w9 & (1UL << 0)) != 0) goto B54;
 
     B53:
@@ -2401,11 +2452,11 @@ class ScenarioPlayer
     B63:
         if (x0 == 0) goto B77;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B66;
+        if ((w8 & (1UL << 0)) != 0) goto B88;
         UnresolvedCall();
 
-    B66:
-        if (x20 == 0) goto B77;
+    B88:
+        if (x0 == 0) goto B77;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x8 == 0) goto B77;
         if (x0 == 0) goto B77;
@@ -2500,14 +2551,14 @@ class ScenarioPlayer
 
     private void InitCharacterIfNoneApper(ScenarioModelView chara)
     {
-        if (x1 == 0) goto B4;
-        if (w8 == 0) goto B3;
+        if (x1 == 0) goto B8;
+        if (w8 == 0) goto B7;
         return;
 
-    B3:
+    B7:
         TailCall(Sekai.Live2D.ScenarioModelView.set_CurrentDisplayStatus);
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -2685,10 +2736,10 @@ class ScenarioPlayer
 
     public bool IsAllSkip()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2755,7 +2806,7 @@ class ScenarioPlayer
 
     private UniTask JumpBookMark(UserStoryEpisodeBookmark userStoryEpisodeBookmark)
     {
-        // Async MoveNext: 1716 bytes, 114 blocks, 37 conditional branches.
+        // Async MoveNext: 1712 bytes, 114 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x1
         // Async call: Sekai.ApplicationLocalSettings.SaveToStorage x1
@@ -2769,11 +2820,11 @@ class ScenarioPlayer
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.StoryReadConfirmDialog.SetupAsync x1
-        // Generated implementations: 2, 1728 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1724 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2812,10 +2863,10 @@ class ScenarioPlayer
         if (x0 == 0) goto B14;
         ScreenManager.SetScreenCoverDirect(/* … */);
         if (x8 == 0) goto B14;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
         AssetBundleNames.GetScenarioBackgroundName(/* … */);
         if (x8 == 0) goto B14;
         UnresolvedCall();
@@ -2828,7 +2879,7 @@ class ScenarioPlayer
 
     private List<ScenarioModelView> LoadLayoutCharacter(ScenarioCueData cueData)
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B223;
         UnresolvedCall();
         UnresolvedCall();
@@ -2865,48 +2916,50 @@ class ScenarioPlayer
         if (x21 == 0) goto B16;
         if (x0 == 0) goto B16;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 == 0) goto B12;
-        if (x22 == 0) goto B13;
+        if (w8 == 0) goto B268;
+        if (x21 == 0) goto B269;
 
     B6:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B16;
 
-    B7:
-        if (x9 == 0) goto B11;
+    B265:
+        if (x9 == 0) goto B266;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B271;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B266:
         UnresolvedCall();
-        goto B18;
+        CallIndirect(x9);
+        if (x0 != 0) goto B224;
+        goto B166;
 
-    B12:
+    B268:
         UnresolvedCall();
-        if (x22 != 0) goto B6;
+        if (x21 != 0) goto B6;
 
-    B13:
-        if (w9 != 0) goto B15;
+    B269:
+        if (w9 != 0) goto B270;
         UnresolvedCall();
 
-    B15:
+    B270:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B7;
+        if (x0 != 0) goto B265;
 
     B16:
         UnresolvedCall();
 
-    B17:
-
-    B18:
-        CallIndirect(x8);
+    B271:
+        CallIndirect(x9);
         if (x0 == 0) goto B166;
+
+    B224:
         goto B226;
 
     B225:
@@ -2990,12 +3043,12 @@ class ScenarioPlayer
     B241:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B98;
-        if ((w9 & (1UL << 0)) != 0) goto B55;
+        if ((w9 & (1UL << 0)) != 0) goto B272;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B56;
         goto B243;
 
-    B55:
+    B272:
         if ((w9 & (1UL << 0)) != 0) goto B243;
 
     B56:
@@ -3004,26 +3057,26 @@ class ScenarioPlayer
     B243:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B112;
+        if (x21 == 0) goto B115;
         ScenarioPlayer.CheckAndChangeCostume(/* … */);
-        if (x0 == 0) goto B113;
+        if (x0 == 0) goto B116;
         ScenarioLive2dResourceManager.LoadCharacter(/* … */);
+        if (x0 == 0) goto B113;
         if (x0 == 0) goto B114;
-        if (x0 == 0) goto B115;
         Live2D.Live2DModel.set_IsRender(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B64;
-        if (x0 == 0) goto B118;
+        if (x0 == 0) goto B119;
         Live2D.ScenarioModel.ChangeMotionForce(/* … */);
 
     B64:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B67;
-        if (x0 == 0) goto B119;
+        if (x0 == 0) goto B118;
         CallIndirect(x9);
 
     B67:
-        if (x8 == 0) goto B116;
+        if (x8 == 0) goto B112;
         if (x8 == 0) goto B241;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B83;
@@ -3049,9 +3102,9 @@ class ScenarioPlayer
         if (x8 == 0) goto B121;
         if (x4 == 0) goto B122;
         if (x9 == 0) goto B123;
-        if (x9 == 0) goto B124;
+        if (x9 == 0) goto B125;
         // cmp w8, w10
-        if (ArmCondition.HS) goto B125;
+        if (ArmCondition.HS) goto B124;
         ScenarioPlayer.AttachScenarioEffectToCharacter(/* … */);
         goto B241;
 
@@ -3403,7 +3456,7 @@ class ScenarioPlayer
 
     B17:
         if (x21 == 0) goto B83;
-        goto B24;
+        goto B96;
 
     B19:
         // cmp w8, #2
@@ -3414,7 +3467,7 @@ class ScenarioPlayer
     B22:
         if (x21 == 0) goto B83;
 
-    B24:
+    B96:
         ColorFader.Set(/* … */);
 
     B25:
@@ -3437,12 +3490,12 @@ class ScenarioPlayer
     B33:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B44;
-        if ((w9 & (1UL << 0)) != 0) goto B37;
+        if ((w9 & (1UL << 0)) != 0) goto B98;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B38;
         goto B39;
 
-    B37:
+    B98:
         if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B38:
@@ -3464,10 +3517,10 @@ class ScenarioPlayer
 
     B45:
         if (x8 == 0) goto B83;
-        if (w9 != 0) goto B48;
+        if ((w9 & (1UL << 0)) != 0) goto B100;
         UnresolvedCall();
 
-    B48:
+    B100:
         // fcmp s0, s1
         if (ArmCondition.MI) goto B63;
         if (x8 == 0) goto B83;
@@ -3477,65 +3530,68 @@ class ScenarioPlayer
         if (x0 == 0) goto B83;
         _ = UnityEngine.Transform.localPosition;
         if (x8 == 0) goto B83;
-        if (w8 == 0) goto B58;
-        if (x22 == 0) goto B59;
+        if (w8 == 0) goto B102;
+        if (x22 == 0) goto B103;
 
     B56:
-        if (x21 != 0) goto B62;
+        if (x21 != 0) goto B105;
         goto B83;
 
-    B58:
+    B102:
         UnresolvedCall();
         if (x22 != 0) goto B56;
 
-    B59:
-        if (w9 != 0) goto B61;
+    B103:
+        if (w9 != 0) goto B104;
         UnresolvedCall();
 
-    B61:
+    B104:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         if (x21 == 0) goto B83;
 
-    B62:
+    B105:
         ScenarioStudioCamera.CameraMove(/* … */);
 
     B63:
         if (x8 == 0) goto B83;
         // fcmp s8, s0
-        if (ArmCondition.EQ) goto B74;
+        if (ArmCondition.EQ) goto B113;
         if (x0 == 0) goto B83;
         _ = UnityEngine.Component.transform;
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
-        if (w8 == 0) goto B69;
-        if (x22 != 0) goto B73;
-        goto B70;
+        if (w9 == 0) goto B109;
+        if (x1 == 0) goto B110;
 
-    B69:
+    B108:
+        DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
+        if (x8 != 0) goto B113;
+        goto B83;
+
+    B109:
         UnresolvedCall();
-        if (x22 != 0) goto B73;
+        if (x1 != 0) goto B108;
 
-    B70:
-        if (w9 != 0) goto B72;
+    B110:
+        if (w10 != 0) goto B112;
         UnresolvedCall();
 
-    B72:
+    B112:
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         UnresolvedCall();
-
-    B73:
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         if (x8 == 0) goto B83;
 
-    B74:
-        if (w8 == 0) goto B77;
+    B113:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B115;
         UnityEngine.Resources.Load<object>(/* … */);
         if (x19 == 0) goto B83;
         CallIndirect(x9);
 
-    B77:
+    B115:
         return;
 
     B78:
@@ -3557,23 +3613,23 @@ class ScenarioPlayer
 
     B83:
         UnresolvedCall();
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
+        goto B116;
+        goto B116;
+        goto B116;
+        goto B116;
+        goto B116;
+        goto B116;
 
-    B89:
+    B116:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B92;
+        if (ArmCondition.NE) goto B119;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B45;
         UnresolvedCall();
 
-    B92:
+    B119:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3581,7 +3637,7 @@ class ScenarioPlayer
 
     private IEnumerator LoadLayoutFrom(ScenarioCueData cueData)
     {
-        // Generated implementations: 6, 1256 bytes total.
+        // Generated implementations: 6, 1252 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -3674,12 +3730,12 @@ class ScenarioPlayer
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -3692,9 +3748,10 @@ class ScenarioPlayer
         if (x8 == 0) goto B30;
         if (x9 == 0) goto B19;
         if (x10 == 0) goto B19;
-        if (w11 == 0) goto B19;
-        if (w10 == 0) goto B32;
-        if (x9 == 0) goto B33;
+        // cmp w11, #1
+        if (ArmCondition.NE) goto B19;
+        if (w10 == 0) goto B33;
+        if (x9 == 0) goto B32;
 
     B19:
         if (x9 == 0) goto B27;
@@ -3746,26 +3803,26 @@ class ScenarioPlayer
 
     B35:
         UnresolvedCall();
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
 
-    B44:
+    B50:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B47;
+        if (ArmCondition.NE) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B25;
         UnresolvedCall();
 
-    B47:
+    B53:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3773,7 +3830,7 @@ class ScenarioPlayer
 
     public IEnumerator LoadMovie()
     {
-        // Generated implementations: 6, 824 bytes total.
+        // Generated implementations: 6, 820 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -3790,7 +3847,7 @@ class ScenarioPlayer
 
     private bool LoadSimpleBg(AssetBundleLoader loader, float duration)
     {
-        // Generated implementations: 1, 156 bytes total.
+        // Generated implementations: 1, 160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
@@ -3840,17 +3897,17 @@ class ScenarioPlayer
         if (x8 == 0) goto B30;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B26;
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B32;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B20:
+    B32:
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         UnresolvedCall();
-        goto B29;
+        goto B28;
 
     B21:
         if (x20 == 0) goto B30;
@@ -3859,22 +3916,22 @@ class ScenarioPlayer
         if (x22 == 0) goto B30;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x8 == 0) goto B30;
-        if (w8 == 0) goto B27;
+        if (w9 == 0) goto B35;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B28;
 
     B26:
         ScenarioPlayer.OnBgLoadError(/* … */);
-        goto B29;
+        goto B36;
 
-    B27:
+    B35:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B26;
 
     B28:
 
-    B29:
+    B36:
         return Result();
 
     B30:
@@ -3917,42 +3974,42 @@ class ScenarioPlayer
 
     B12:
         // cmp w21, #1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B36;
         // cmp w21, #2
         if (ArmCondition.NE) goto B27;
-        if (w8 == 0) goto B20;
+        if (w9 == 0) goto B38;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B21;
         goto B28;
 
-    B17:
-        if (w8 == 0) goto B22;
+    B36:
+        if (w9 == 0) goto B39;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B23;
         goto B28;
 
-    B20:
+    B38:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B28;
 
     B21:
-        goto B24;
+        goto B40;
 
-    B22:
+    B39:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B28;
 
     B23:
 
-    B24:
+    B40:
         System.Enum.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B26;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B26:
+    B42:
         UnityEngine.Debug.LogWarning(/* … */);
 
     B27:
@@ -3967,7 +4024,7 @@ class ScenarioPlayer
 
     private IEnumerator MonitoringMovieTexture(UIMovieTexture movieTexture)
     {
-        // Generated implementations: 6, 496 bytes total.
+        // Generated implementations: 6, 492 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -3985,7 +4042,7 @@ class ScenarioPlayer
 
     private ScenarioSnippet NextSnippet(int index)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -4041,7 +4098,7 @@ class ScenarioPlayer
 
     private void OnCharacterMotionShakeFinished(ScenarioModelView chara)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -4082,16 +4139,19 @@ class ScenarioPlayer
         if (x0 == 0) goto B28;
         ApplicationLocalSettings.SaveToStorage(/* … */);
         if (x8 == 0) goto B28;
-        if (w9 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B31;
         ScenarioPlayer.OnClickAutoMode(/* … */);
         if (x8 == 0) goto B28;
 
-    B7:
-        if (w8 == 0) goto B9;
+    B31:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B32;
         ScenarioPlayer.OnClickSkipMode(/* … */);
 
-    B9:
-        if (w8 == 0) goto B15;
+    B32:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B35;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -4113,27 +4173,27 @@ class ScenarioPlayer
         ScreenManager.ShowMultiButtonDialog<object>(/* … */);
         goto B19;
 
-    B15:
-        if (w8 != 0) goto B17;
+    B35:
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B17:
+    B36:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B28;
+        if (x22 == 0) goto B28;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
 
     B19:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B25;
-        if (w8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B40;
+        if (w9 == 0) goto B41;
 
-    B21:
+    B38:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B27;
+        if (w0 == 0) goto B42;
 
     B22:
         if (x0 == 0) goto B28;
@@ -4142,16 +4202,16 @@ class ScenarioPlayer
         if (x0 == 0) goto B28;
         TailCall(Sekai.SoundManager.Pause);
 
-    B25:
+    B40:
         UnresolvedCall();
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B38;
 
-    B26:
+    B41:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B22;
 
-    B27:
+    B42:
         return;
 
     B28:
@@ -4271,10 +4331,10 @@ class ScenarioPlayer
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
 
-    B5:
-        if (w8 == 0) goto B20;
+    B24:
+        if (w9 == 0) goto B27;
 
-    B19:
+    B25:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B21;
         goto B22;
@@ -4282,15 +4342,15 @@ class ScenarioPlayer
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B24;
 
     B9:
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         TalkWindow.SetAutoMode(/* … */);
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B25;
 
-    B20:
+    B27:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B22;
@@ -4311,7 +4371,7 @@ class ScenarioPlayer
 
     private void OnClickBookMark()
     {
-        // Generated implementations: 3, 388 bytes total.
+        // Generated implementations: 3, 392 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
@@ -4340,17 +4400,20 @@ class ScenarioPlayer
 
     B7:
         if (x1 == 0) goto B15;
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B37;
         ScenarioPlayer.OnClickAutoMode(/* … */);
         if (x1 == 0) goto B28;
 
-    B10:
-        if (w8 == 0) goto B12;
+    B37:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B38;
         ScenarioPlayer.OnClickSkipMode(/* … */);
         if (x1 == 0) goto B28;
 
-    B12:
-        if (w8 == 0) goto B15;
+    B38:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x21 == 0) goto B28;
         if (x0 == 0) goto B28;
         UnresolvedCall();
@@ -4444,27 +4507,28 @@ class ScenarioPlayer
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
-        goto B12;
+        goto B26;
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B26;
 
     B7:
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B21;
         TalkWindow.SetSkipMode(/* … */);
         if (x8 == 0) goto B21;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
 
-    B12:
-        if (w8 == 0) goto B15;
+    B26:
+        if (w9 == 0) goto B28;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B16;
         goto B22;
 
-    B15:
+    B28:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B22;
@@ -4487,12 +4551,14 @@ class ScenarioPlayer
     private void OnClickTalkWindowStopAuto()
     {
         if (x8 == 0) goto B6;
-        if (w9 == 0) goto B3;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B9;
         ScenarioPlayer.OnClickAutoMode(/* … */);
         if (x8 == 0) goto B6;
 
-    B3:
-        if (w8 == 0) goto B5;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         TailCall(Sekai.ScenarioPlayer.OnClickSkipMode);
 
     B5:
@@ -4518,12 +4584,12 @@ class ScenarioPlayer
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -4647,7 +4713,7 @@ class ScenarioPlayer
     B6:
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B52;
         goto B50;
 
     B9:
@@ -4655,8 +4721,9 @@ class ScenarioPlayer
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B50;
 
-    B10:
-        if (w8 == 0) goto B17;
+    B52:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if ((w8 & (1UL << 0)) == 0) goto B15;
         if (w8 == 0) goto B16;
 
@@ -4710,7 +4777,7 @@ class ScenarioPlayer
         ScreenManager.IsActiveDialog<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B50;
         if (x8 == 0) goto B51;
-        if (w8 != 0) goto B50;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         if (x0 == 0) goto B51;
         _ = UnityEngine.Behaviour.isActiveAndEnabled;
         if ((w0 & (1UL << 0)) != 0) goto B50;
@@ -4726,16 +4793,16 @@ class ScenarioPlayer
     B42:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B50;
-        if (w8 != 0) goto B45;
+        if (w9 != 0) goto B56;
         UnresolvedCall();
 
-    B45:
+    B56:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B50;
-        if (w8 != 0) goto B48;
+        if (w9 != 0) goto B59;
         UnresolvedCall();
 
-    B48:
+    B59:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B50;
         TailCall(Sekai.ScenarioPlayer.OnClickAllSkip);
@@ -4857,10 +4924,10 @@ class ScenarioPlayer
         if ((w0 & (1UL << 0)) == 0) goto B39;
         if (x21 == 0) goto B52;
         ScenarioBackgroundMovie.Initialize(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B99;
+        if ((w8 & (1UL << 0)) != 0) goto B100;
         UnresolvedCall();
 
-    B99:
+    B100:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4997,7 +5064,7 @@ class ScenarioPlayer
 
     private void OnFinishShakeCharacter(ScenarioModelView chara)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -5013,13 +5080,13 @@ class ScenarioPlayer
     {
         if (x0 == 0) goto B8;
         _ = UnityEngine.Transform.parent;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B3:
-        if (x21 == 0) goto B8;
+    B11:
+        if (x0 == 0) goto B8;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -5033,11 +5100,12 @@ class ScenarioPlayer
 
     private void OnFinishShakeWindow(ScenarioSnippet snippet)
     {
-        if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        if (x8 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B3:
+    B7:
         TailCall(Sekai.ScenarioPlayer.FinishSnippet);
     }
 
@@ -5054,11 +5122,12 @@ class ScenarioPlayer
     B2:
         CP.SystemUtility.StopCoroutine(/* … */);
         if (x0 == 0) goto B30;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         ScenarioPlaceInfo.Hide(/* … */);
 
     B5:
-        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B42;
         if (x0 == 0) goto B30;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Keys;
         if (x0 == 0) goto B30;
@@ -5067,12 +5136,12 @@ class ScenarioPlayer
     B9:
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -5096,11 +5165,11 @@ class ScenarioPlayer
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
     B22:
-        if (x1 == 0) goto B24;
+        if (x1 == 0) goto B41;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
-    B24:
-        if (w8 == 0) goto B27;
+    B41:
+        if ((w8 & (1UL << 0)) == 0) goto B27;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B30;
         SoundManager.StopVoiceAll(/* … */);
@@ -5109,7 +5178,7 @@ class ScenarioPlayer
         ScenarioPlayer.FinishSnippet(/* … */);
         UnresolvedCall();
 
-    B28:
+    B42:
         return;
 
     B29:
@@ -5127,7 +5196,7 @@ class ScenarioPlayer
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B20;
+        if (x20 == 0) goto B20;
         UnresolvedCall();
 
     B36:
@@ -5143,16 +5212,16 @@ class ScenarioPlayer
 
     private void OnFinishVoice()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnPoppedMusicVideoScene(ScenarioSnippet snippet)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
@@ -5190,7 +5259,7 @@ class ScenarioPlayer
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B19;
+        if (x21 == 0) goto B19;
         ScreenManager.FadeIn(/* … */);
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B19;
@@ -5285,7 +5354,7 @@ class ScenarioPlayer
         if (ArmCondition.LT) goto B85;
         goto B12;
 
-    B10:
+    B87:
         Live2D.Live2DVoice.Reset(/* … */);
 
     B71:
@@ -5295,22 +5364,22 @@ class ScenarioPlayer
     B12:
         // cmp w8, #2
         if (ArmCondition.EQ) goto B71;
-        if (x21 == 0) goto B66;
-        // cmp w23, w27
+        if (x19 == 0) goto B66;
+        // cmp w23, w28
         if (ArmCondition.NE) goto B75;
         if (x22 == 0) goto B66;
         ScenarioLive2dResourceManager.GetAllCharacters(/* … */);
         if (x0 == 0) goto B66;
+        if (w9 == 0) goto B103;
         // cmp w8, #1
-        if (w19 == 0) goto B46;
         if (ArmCondition.LT) goto B61;
         goto B22;
 
     B20:
         Live2D.Live2DVoice.Reset(/* … */);
 
-    B74:
-        // cmp w21, w8
+    B93:
+        // cmp w19, w8
         if (ArmCondition.GE) goto B61;
 
     B22:
@@ -5318,10 +5387,10 @@ class ScenarioPlayer
         if (x9 == 0) goto B66;
         if (x0 == 0) goto B66;
         // cmp w9, #1
-        if (ArmCondition.NE) goto B74;
+        if (ArmCondition.NE) goto B93;
         if (w9 == 0) goto B20;
-        if (w9 != 0) goto B74;
-        goto B20;
+        if ((w9 & (1UL << 0)) == 0) goto B20;
+        goto B93;
 
     B75:
         if (x22 == 0) goto B66;
@@ -5336,15 +5405,15 @@ class ScenarioPlayer
         ScenarioLive2dResourceManager.LoadCharacter(/* … */);
         if (x0 == 0) goto B66;
         if (x8 == 0) goto B66;
-        if (x0 == 0) goto B66;
-        // cmp w8, #1
+        if (x8 == 0) goto B66;
+        // cmp w9, #1
         if (ArmCondition.NE) goto B71;
-        if (w8 == 0) goto B38;
-        if (w8 != 0) goto B71;
+        if (w9 == 0) goto B100;
+        if ((w9 & (1UL << 0)) != 0) goto B71;
 
-    B38:
-        if (w19 != 0) goto B10;
-        if (w8 != 0) goto B41;
+    B100:
+        if (w9 != 0) goto B87;
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
     B41:
@@ -5356,12 +5425,13 @@ class ScenarioPlayer
         Live2D.Live2DVoice.SetValue(/* … */);
         goto B71;
 
-    B46:
+    B103:
+        // cmp w8, #1
         if (ArmCondition.LT) goto B61;
         goto B50;
 
-    B81:
-        // cmp w21, w8
+    B105:
+        // cmp w19, w8
         if (ArmCondition.GE) goto B61;
 
     B50:
@@ -5369,9 +5439,9 @@ class ScenarioPlayer
         if (x9 == 0) goto B66;
         if (x23 == 0) goto B66;
         // cmp w9, #1
-        if (ArmCondition.NE) goto B81;
+        if (ArmCondition.NE) goto B105;
         if (w9 == 0) goto B56;
-        if (w9 != 0) goto B81;
+        if ((w9 & (1UL << 0)) != 0) goto B105;
 
     B56:
         if (w8 != 0) goto B58;
@@ -5382,7 +5452,7 @@ class ScenarioPlayer
         // cmp w9, w10
         if (ArmCondition.HS) goto B67;
         Live2D.Live2DVoice.SetValue(/* … */);
-        goto B81;
+        goto B105;
 
     B61:
         if (w8 != 0) goto B63;
@@ -5448,25 +5518,25 @@ class ScenarioPlayer
 
     public void Play(Action onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         if (x1 == 0) goto B4;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
         UnresolvedCall();
 
     B4:
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         UnresolvedCall();
         CallConstructor<ScenarioPlayer.<PlayCore>d__346>(/* … */);
-        if (x22 == 0) goto B10;
+        if (x21 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5512,7 +5582,7 @@ class ScenarioPlayer
 
     private IEnumerator PlayCore(Action onFinished)
     {
-        // Generated implementations: 6, 1600 bytes total.
+        // Generated implementations: 6, 1672 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -5530,7 +5600,7 @@ class ScenarioPlayer
 
     private UniTask PlayFullScreenText(ScenarioSnippet snippet, ScenarioSnippetSpecialEffect sEff)
     {
-        // Async MoveNext: 2420 bytes, 183 blocks, 72 conditional branches.
+        // Async MoveNext: 2384 bytes, 180 blocks, 69 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.ScenarioFullScreenTextDialog.Play x1
         // Async call: Sekai.ScenarioPlayer.FinishSnippet x1
@@ -5545,11 +5615,11 @@ class ScenarioPlayer
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 4, 2688 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2652 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5561,7 +5631,7 @@ class ScenarioPlayer
 
     private UniTask PlayMovie(bool fadeOutStart, ScenarioSnippet snippet, ScenarioSnippetSpecialEffect specialEff)
     {
-        // Async MoveNext: 3164 bytes, 205 blocks, 83 conditional branches.
+        // Async MoveNext: 3056 bytes, 197 blocks, 75 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AssetBundleNames.GetScenarioMovieName x1
         // Async call: Sekai.ColorFader.Play x2
@@ -5578,11 +5648,11 @@ class ScenarioPlayer
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
-        // Generated implementations: 3, 3216 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5594,7 +5664,7 @@ class ScenarioPlayer
 
     private void PlayMusicVideo(ScenarioSnippet snippet, ScenarioSnippetSpecialEffect specialEff)
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 76 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
@@ -5639,14 +5709,14 @@ class ScenarioPlayer
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B22;
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B15:
+    B25:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B22;
+        if (x22 == 0) goto B22;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -5793,11 +5863,12 @@ class ScenarioPlayer
 
     public void PlaySkipAt(int restartSequenceId, Action onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B10:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         SoundManager.StopVoiceAll(/* … */);
@@ -5821,7 +5892,7 @@ class ScenarioPlayer
 
     private IEnumerator PlaySnippetUntil(int startSequenceId, Action onFinished)
     {
-        // Generated implementations: 6, 636 bytes total.
+        // Generated implementations: 6, 640 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -5923,25 +5994,25 @@ class ScenarioPlayer
 
     B2:
         if (x8 == 0) goto B17;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return;
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B7:
+    B21:
         UnityEngine.Object.op_Equality(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w23 == 0) goto B11;
+        if (w22 == 0) goto B24;
         if (x20 == 0) goto B17;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x22 == 0) goto B17;
         TailCall(Sekai.SoundManager.PlayVoice);
 
-    B11:
-        if (x22 == 0) goto B17;
+    B24:
+        if (x0 == 0) goto B17;
         SoundManager.StopVoiceAll(/* … */);
         if (x21 == 0) goto B17;
         if (x8 == 0) goto B17;
@@ -5957,16 +6028,16 @@ class ScenarioPlayer
 
     public void PreloadLive2dModels(ScenarioSceneData useScenario)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.ScenarioLive2dResourceManager.PreLoadCharacters);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     private ScenarioSnippet PrevSnippet(int index)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -6108,10 +6179,10 @@ class ScenarioPlayer
         CallIndirect(x9);
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B13:
+    B21:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
@@ -6193,24 +6264,27 @@ class ScenarioPlayer
 
     private void SafeStopShakeEffect()
     {
-        if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        if (x0 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B3:
+    B9:
         UnresolvedCall();
-        if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        if (x8 == 0) goto B12;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B12;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B6:
+    B12:
         TailCall(Unresolved);
     }
 
     private void SafeStopWindowShakeEffect()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         TailCall(DG.Tweening.TweenExtensions.Kill);
 
     B3:
@@ -6239,14 +6313,14 @@ class ScenarioPlayer
     public void SetAmbientColor(ScenarioSnippetSpecialEffect.SpecialEffectType specialEffectType)
     {
         // cmp w1, #2
-        if (ArmCondition.HI) goto B3;
-        if (x0 == 0) goto B4;
+        if (ArmCondition.HI) goto B8;
+        if (x0 == 0) goto B9;
         TailCall(Sekai.ScenarioLive2dResourceManager.SetAmbientColor);
 
-    B3:
+    B8:
         return;
 
-    B4:
+    B9:
         UnresolvedCall();
     }
 
@@ -6264,7 +6338,7 @@ class ScenarioPlayer
 
     private UniTask SetBgmBlockIndex(int targetIdx)
     {
-        // Async MoveNext: 2452 bytes, 159 blocks, 61 conditional branches.
+        // Async MoveNext: 2396 bytes, 155 blocks, 57 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: CriWare.CriAtomExPlayback.GetCurrentBlockIndex x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
@@ -6275,11 +6349,11 @@ class ScenarioPlayer
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 4, 2716 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2660 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6347,16 +6421,16 @@ class ScenarioPlayer
     B17:
         UnityEngine.Object.op_Equality(/* … */);
         // cmp w20, #2
-        if (ArmCondition.NE) goto B21;
-        if (w0 == 0) goto B21;
+        if (ArmCondition.NE) goto B35;
+        if (w0 == 0) goto B35;
         if (x19 != 0) goto B6;
         goto B30;
 
-    B21:
-        if (w8 != 0) goto B23;
+    B35:
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B23:
+    B37:
         UnityEngine.Object.op_Equality(/* … */);
         // cmp w20, #1
         if (ArmCondition.NE) goto B27;
@@ -6392,7 +6466,7 @@ class ScenarioPlayer
         if (x0 == 0) goto B18;
         ScenarioLive2dResourceManager.LoadCharacter(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -6489,7 +6563,8 @@ class ScenarioPlayer
         if (ArmCondition.EQ) goto B25;
         // cmp w8, #1
         if (ArmCondition.NE) goto B16;
-        if (w9 == 0) goto B28;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B28;
         if (x8 == 0) goto B31;
         if (x8 == 0) goto B31;
 
@@ -6530,9 +6605,9 @@ class ScenarioPlayer
     private void SetupCharaLayoutDepth(ScenarioSnippetCharacterLayout.LayoutDepthType depthType, ScenarioModelView view, int character2dId)
     {
         // cmp w1, #1
-        if (ArmCondition.EQ) goto B4;
-        // cmp w1, #2
         if (ArmCondition.EQ) goto B5;
+        // cmp w1, #2
+        if (ArmCondition.EQ) goto B4;
         // cmp w1, #3
         if (ArmCondition.NE) goto B6;
         TailCall(Sekai.ScenarioPlayer.ResetCharacterDepth);
@@ -6587,7 +6662,7 @@ class ScenarioPlayer
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
 
-    B3:
+    B11:
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B10;
@@ -6606,7 +6681,7 @@ class ScenarioPlayer
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B11;
 
     B9:
         return;
@@ -6617,7 +6692,7 @@ class ScenarioPlayer
 
     public void ShowBackground(ScenarioPlayer.BgType backgroundType, string bundleName, string fileName, Action onFinished, float duration = 0)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -6631,16 +6706,16 @@ class ScenarioPlayer
         UnresolvedCall();
         UnresolvedCall();
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B10;
         TailCall(CP.SystemUtility.SafeCallback);
 
-    B5:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         TailCall(Sekai.AssetManager.LoadAssetBundleAsync);
 
     B7:
@@ -6723,7 +6798,7 @@ class ScenarioPlayer
 
     private void ShowMenuButton(bool immediately = false)
     {
-        // Generated implementations: 2, 84 bytes total.
+        // Generated implementations: 2, 80 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -6801,7 +6876,7 @@ class ScenarioPlayer
 
     private void ShowSkipMovieDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6813,18 +6888,19 @@ class ScenarioPlayer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B14;
-        if (w8 != 0) goto B5;
+    B16:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B5:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x22 == 0) goto B15;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B12;
@@ -6859,7 +6935,8 @@ class ScenarioPlayer
 
     private void ShowUI()
     {
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -6885,7 +6962,7 @@ class ScenarioPlayer
 
     B9:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B20;
 
     B10:
         return;
@@ -6899,16 +6976,8 @@ class ScenarioPlayer
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
 
-    B13:
-        if (x8 == 0) goto B16;
-        // cmp w8, #0
-        ScenarioPlayer.SetHideUI(/* … */);
-        if (x20 == 0) goto B16;
-        ScenarioPlayer.RefreshTalkWindow(/* … */);
-        TailCall(Sekai.ScenarioPlayer.RefreshMenu);
-
-    B16:
-        UnresolvedCall();
+    B20:
+        TailCall(Sekai.ScenarioPlayer.SwapHideUI);
     }
 
     private IEnumerator SnippetActionChangeMotion(ScenarioSnippet snippet)
@@ -6931,7 +7000,7 @@ class ScenarioPlayer
 
     private IEnumerator SnippetActionCharacterLayout(ScenarioSnippet snippet)
     {
-        // Generated implementations: 10, 3924 bytes total.
+        // Generated implementations: 10, 3996 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -6967,7 +7036,7 @@ class ScenarioPlayer
 
     private IEnumerator SnippetActionInputName(ScenarioSnippet snippet)
     {
-        // Generated implementations: 7, 644 bytes total.
+        // Generated implementations: 7, 652 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -7003,7 +7072,7 @@ class ScenarioPlayer
 
     private IEnumerator SnippetActionSound(ScenarioSnippet snippet)
     {
-        // Generated implementations: 9, 3544 bytes total.
+        // Generated implementations: 9, 3564 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -7021,7 +7090,7 @@ class ScenarioPlayer
 
     private IEnumerator SnippetActionSpecialEffect(ScenarioSnippet snippet)
     {
-        // Generated implementations: 32, 7716 bytes total.
+        // Generated implementations: 32, 7656 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -7039,7 +7108,7 @@ class ScenarioPlayer
 
     private IEnumerator SnippetActionTalk(ScenarioSnippet snippet)
     {
-        // Generated implementations: 7, 3464 bytes total.
+        // Generated implementations: 7, 3476 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -7057,7 +7126,7 @@ class ScenarioPlayer
 
     private IEnumerator SpecialEffectChangeCharacterShader(ScenarioSnippet snippet, ScenarioSnippetSpecialEffect specialEff)
     {
-        // Generated implementations: 6, 1240 bytes total.
+        // Generated implementations: 6, 1236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -7113,7 +7182,7 @@ class ScenarioPlayer
         if (x21 == 0) goto B37;
         CallIndirect(x9);
         ScenarioPlaceInfo.Reset(/* … */);
-        if (w8 == 0) goto B21;
+        if (w9 == 0) goto B44;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B22;
 
@@ -7136,15 +7205,15 @@ class ScenarioPlayer
 
     B18:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B20;
+        if (w0 != 0) goto B43;
         return;
 
-    B20:
+    B43:
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         UnresolvedCall();
         return;
 
-    B21:
+    B44:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B13;
@@ -7161,11 +7230,11 @@ class ScenarioPlayer
         TalkWindow.Init(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B37;
+        if (x21 == 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<TalkWindow.CheckAutoModeTalkNextHandler>(/* … */);
-        if (x23 == 0) goto B37;
+        if (x21 == 0) goto B37;
         UnresolvedCall();
         if (x0 == 0) goto B37;
         _ = UnityEngine.Component.transform;
@@ -7201,22 +7270,24 @@ class ScenarioPlayer
 
     public void Stop()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B5;
-        if (w8 == 0) goto B5;
+    B30:
+        if (x0 == 0) goto B32;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B32;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B5:
+    B32:
         UnresolvedCall();
         if (x0 == 0) goto B8;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B8:
@@ -7229,12 +7300,12 @@ class ScenarioPlayer
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -7416,30 +7487,30 @@ class ScenarioPlayer
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
         if (x8 == 0) goto B53;
-        if (w9 == 0) goto B6;
+        if ((w9 & (1UL << 0)) == 0) goto B6;
         CallIndirect(x9);
         goto B7;
 
     B35:
 
-    B36:
+    B88:
         UnresolvedCall();
         if (x0 == 0) goto B44;
-        if (x9 == 0) goto B41;
+        if (x9 == 0) goto B89;
 
     B39:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B42;
         if (ArmCondition.NE) goto B39;
 
-    B41:
+    B89:
         UnresolvedCall();
-        goto B43;
+        goto B90;
 
     B42:
 
-    B43:
-        CallIndirect(x8);
+    B90:
+        CallIndirect(x9);
 
     B44:
         if (x19 != 0) goto B56;
@@ -7493,10 +7564,10 @@ class ScenarioPlayer
         goto B61;
         goto B61;
         goto B61;
-        goto B75;
 
     B61:
         goto B79;
+        goto B75;
         goto B75;
         goto B75;
         goto B75;
@@ -7516,7 +7587,7 @@ class ScenarioPlayer
         if (ArmCondition.NE) goto B78;
         UnresolvedCall();
         UnresolvedCall();
-        goto B36;
+        goto B88;
 
     B78:
         UnresolvedCall();
@@ -7622,30 +7693,30 @@ class ScenarioPlayer
         if (ArmCondition.NE) goto B7;
         if ((w19 & (1UL << 0)) != 0) goto B6;
         if (x8 == 0) goto B50;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         CallIndirect(x9);
         goto B7;
 
     B34:
 
-    B35:
+    B82:
         UnresolvedCall();
         if (x0 == 0) goto B43;
-        if (x9 == 0) goto B40;
+        if (x9 == 0) goto B83;
 
     B38:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B41;
         if (ArmCondition.NE) goto B38;
 
-    B40:
+    B83:
         UnresolvedCall();
-        goto B42;
+        goto B84;
 
     B41:
 
-    B42:
-        CallIndirect(x8);
+    B84:
+        CallIndirect(x9);
 
     B43:
         if (x19 != 0) goto B53;
@@ -7711,7 +7782,7 @@ class ScenarioPlayer
         if (ArmCondition.NE) goto B72;
         UnresolvedCall();
         UnresolvedCall();
-        goto B35;
+        goto B82;
 
     B72:
         UnresolvedCall();
@@ -7761,8 +7832,18 @@ class ScenarioPlayer
     private void SwapHideUI()
     {
         if (x8 == 0) goto B3;
-        // cmp w8, #0
-        ScenarioPlayer.SetHideUI(/* … */);
+        if (w9 == 0) goto B9;
+        ScenarioPlayer.ShowMenuButton(/* … */);
+        if (x8 != 0) goto B10;
+        goto B3;
+
+    B9:
+        ScenarioPlayer.HideMenuAndMenuButton(/* … */);
+        if (x8 == 0) goto B3;
+
+    B10:
+        if (x0 == 0) goto B3;
+        UI.CustomButton.SetActive(/* … */);
         if (x20 == 0) goto B3;
         ScenarioPlayer.RefreshTalkWindow(/* … */);
         TailCall(Sekai.ScenarioPlayer.RefreshMenu);
@@ -7818,12 +7899,12 @@ class ScenarioPlayer
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B112;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B112:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -7853,12 +7934,12 @@ class ScenarioPlayer
     B21:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B113;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B113:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -8065,10 +8146,10 @@ class ScenarioPlayer
 
     public void UseConsecutivePlayButton(bool enable)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -8159,7 +8240,7 @@ class ScenarioPlayer
 
     private IEnumerator WaitDelaySnippet(ScenarioSnippet snippet, bool enableTapSkip = false)
     {
-        // Generated implementations: 7, 976 bytes total.
+        // Generated implementations: 7, 1004 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -8300,7 +8381,8 @@ class ScenarioPlayer
 
     private bool get_IsSkipEnablePlayingMovie()
     {
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -8311,7 +8393,7 @@ class ScenarioPlayer
     B5:
         TailCall(UnityEngine.Object.op_Inequality);
 
-    B6:
+    B10:
         return Result();
     }
 
@@ -8332,7 +8414,7 @@ class ScenarioPlayer
 
     private IEnumerator onFinishAnswerDialog(ScenarioSnippet snippet)
     {
-        // Generated implementations: 6, 336 bytes total.
+        // Generated implementations: 6, 340 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -8350,10 +8432,10 @@ class ScenarioPlayer
 
     public void set_ActionSetPlayer(ActionSetPlayer value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -8379,10 +8461,10 @@ class ScenarioPlayer
 
     public void set_IsConsecutiveScenarioPlay(bool value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -8408,10 +8490,10 @@ class ScenarioPlayer
 
     public void set_PlayScenarioType(ScreenLayerScenario.PlayScenarioType value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

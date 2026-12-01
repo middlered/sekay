@@ -26,12 +26,12 @@ class UIBackgroundImageAdjustor
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B18;
+        if (w0 == 0) goto B34;
 
     B3:
         if (x0 == 0) goto B32;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -64,13 +64,13 @@ class UIBackgroundImageAdjustor
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B3;
 
-    B18:
+    B34:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B20:
-        if (x20 == 0) goto B32;
+    B36:
+        if (x0 == 0) goto B32;
         UnityEngine.Transform.set_localScale(/* … */);
         if (w8 != 0) goto B23;
         UnresolvedCall();

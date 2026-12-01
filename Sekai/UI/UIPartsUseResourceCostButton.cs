@@ -29,8 +29,16 @@ class UIPartsUseResourceCostButton
         UI.ResourceIconLoader.Load(/* … */);
         if (x0 == 0) goto B13;
         UI.CustomTextMesh.SetText(/* … */);
-        if (x0 == 0) goto B13;
-        UI.UIPartsCommonButton.SetImage(/* … */);
+        if (x22 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
+        if (x21 == 0) goto B13;
+        UI.UIPartsCommonButton.GetSpriteName(/* … */);
+        SpriteAtlasUtility.GetSprite(/* … */);
+        UnityEngine.UI.Image.set_sprite(/* … */);
+
+    B19:
+        UI.UIPartsCommonButton.SetGlowCoverColor(/* … */);
         // cmp w19, #7
         if (ArmCondition.NE) goto B6;
         if (x8 != 0) goto B7;
@@ -59,10 +67,10 @@ class UIPartsUseResourceCostButton
 
     public Button.ButtonClickedEvent get_OnClick()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

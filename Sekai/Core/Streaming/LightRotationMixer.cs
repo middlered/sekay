@@ -10,15 +10,15 @@ class LightRotationMixer
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B97;
+        if (w9 == 0) goto B98;
 
-    B2:
+    B96:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B79;
 
-    B4:
+    B97:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -26,9 +26,9 @@ class LightRotationMixer
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B96;
 
-    B5:
+    B98:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B79;
@@ -71,10 +71,10 @@ class LightRotationMixer
         // fcmp s0, #0.0
         if (ArmCondition.LS) goto B19;
         UnityEngine.Playables.PlayableExtensions.GetInput<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (w8 != 0) goto B24;
+        if (w9 != 0) goto B101;
         UnresolvedCall();
 
-    B24:
+    B101:
         UnityEngine.Playables.ScriptPlayable<object>.op_Explicit(/* … */);
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
         UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);
@@ -121,19 +121,19 @@ class LightRotationMixer
         if (x8 == 0) goto B83;
         // cmp x21, x9
         if (ArmCondition.HS) goto B82;
-        if ((w8 & (1UL << 0)) == 0) goto B49;
-        if (w8 == 0) goto B50;
+        if ((w8 & (1UL << 0)) == 0) goto B103;
+        if (w9 == 0) goto B104;
 
-    B47:
+    B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B51;
         goto B57;
 
-    B49:
+    B103:
         UnresolvedCall();
-        if (w8 != 0) goto B47;
+        if (w9 != 0) goto B2;
 
-    B50:
+    B104:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B57;
@@ -215,15 +215,15 @@ class LightRotationMixer
 
     private void ResetArrayValue(float[] array)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B7;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B3;
+        if (ArmCondition.LT) goto B6;
         TailCall(Unresolved);
 
-    B3:
+    B6:
         return;
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 

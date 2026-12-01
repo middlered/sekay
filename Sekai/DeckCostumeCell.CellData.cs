@@ -27,10 +27,10 @@ class DeckCostumeCell.CellData
 
     public void InvokeOnClick(CostumePartType costumePartType)
     {
-        if (x9 == 0) goto B2;
+        if (x9 == 0) goto B5;
         CallIndirect(x10);
 
-    B2:
+    B5:
         return;
     }
 

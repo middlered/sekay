@@ -5,12 +5,12 @@ class EditorAssetBundleManager
 {
     static EditorAssetBundleManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -62,17 +62,17 @@ class EditorAssetBundleManager
         // cmp w8, #1
         if (ArmCondition.LT) goto B26;
 
-    B10:
+    B30:
         if (x0 == 0) goto B27;
         _ = UnityEngine.Renderer.sharedMaterials;
         if (x0 == 0) goto B27;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B23;
+        if (ArmCondition.LT) goto B31;
         goto B15;
 
     B14:
         // cmp x25, x8
-        if (ArmCondition.GE) goto B23;
+        if (ArmCondition.GE) goto B31;
 
     B15:
         if (w8 == 0) goto B18;
@@ -96,13 +96,13 @@ class EditorAssetBundleManager
         UnityEngine.Material.set_shader(/* … */);
         goto B14;
 
-    B23:
-        // cmp w23, w8
+    B31:
+        // cmp w21, w8
         if (ArmCondition.HS) goto B28;
         if (x0 == 0) goto B27;
         UnityEngine.Renderer.set_sharedMaterials(/* … */);
-        // cmp w23, w8
-        if (ArmCondition.LT) goto B10;
+        // cmp w24, w8
+        if (ArmCondition.LT) goto B30;
 
     B26:
         return;
@@ -116,7 +116,7 @@ class EditorAssetBundleManager
 
     public bool ExistsBundleFile(string bundleName)
     {
-        if (x20 == 0) goto B6;
+        if (x19 == 0) goto B6;
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -134,19 +134,19 @@ class EditorAssetBundleManager
 
     public void Init()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Sandbox.EditorCore.EditorAssetBundleLoader.LoadClientAssetBundleInfo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public T LoadAsset<T>(string bundleName, string resourceName)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         Sandbox.EditorCore.EditorAssetBundleManager.LoadAssetBundle(/* … */);
         if (x0 == 0) goto B5;
         if (x0 == 0) goto B5;
@@ -169,7 +169,7 @@ class EditorAssetBundleManager
         UnresolvedCall();
 
     B4:
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B34;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
         if (w8 != 0) goto B8;
@@ -185,21 +185,9 @@ class EditorAssetBundleManager
         if (x0 == 0) goto B38;
         Sandbox.EditorCore.EditorAssetBundleLoader.ExistsDependencies(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if (x21 == 0) goto B40;
-        if ((w8 & (1UL << 0)) != 0) goto B16;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B16:
-        if (x8 == 0) goto B34;
-        if (x0 == 0) goto B34;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B39;
-        if (x8 == 0) goto B34;
-        if (x0 == 0) goto B34;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B34;
-        if (x21 == 0) goto B39;
+        if (x0 == 0) goto B39;
+        Sandbox.EditorCore.EditorAssetBundleLoader.GetDependencies(/* … */);
+        if (x0 == 0) goto B40;
         // cmp w8, #1
         if (ArmCondition.LT) goto B26;
 
@@ -221,10 +209,6 @@ class EditorAssetBundleManager
 
     B32:
         return Result();
-
-    B33:
-        UnresolvedCall();
-        goto B58;
 
     B34:
         UnresolvedCall();
@@ -291,10 +275,10 @@ class EditorAssetBundleManager
 
     public GameObject LoadGameObject(string bundleName, string resourceName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         Sandbox.EditorCore.EditorAssetBundleManager.LoadAssetBundle(/* … */);
         if (x0 == 0) goto B5;
         if (x0 == 0) goto B5;
@@ -306,10 +290,10 @@ class EditorAssetBundleManager
 
     public GameObject LoadGameObject(string bundleName, string targetResourceName, string defaultResourceName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
+    B17:
         Sandbox.EditorCore.EditorAssetBundleManager.LoadAssetBundle(/* … */);
         if (x22 == 0) goto B11;
         if ((w8 & (1UL << 0)) != 0) goto B5;
@@ -405,12 +389,12 @@ class EditorAssetBundleManager
     B8:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:

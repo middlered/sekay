@@ -80,8 +80,8 @@ class VirtualLiveShopSkinPage
 
     protected override void CheckReadHistory()
     {
-        // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 24 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B128;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -100,9 +100,9 @@ class VirtualLiveShopSkinPage
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x9 == 0) goto B81;
-        // cmp w8, #1
+    B128:
+        if (x8 == 0) goto B81;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B7;
 
     B5:
@@ -116,12 +116,12 @@ class VirtualLiveShopSkinPage
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B130;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B130:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -130,10 +130,10 @@ class VirtualLiveShopSkinPage
     B15:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B69;
-        if (x8 == 0) goto B70;
-        if (x9 == 0) goto B71;
-        if (x0 == 0) goto B72;
+        if (x20 == 0) goto B71;
+        if (x8 == 0) goto B72;
+        if (x9 == 0) goto B69;
+        if (x0 == 0) goto B70;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
         if (x8 == 0) goto B83;
@@ -152,12 +152,12 @@ class VirtualLiveShopSkinPage
     B27:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B42;
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+        if ((w9 & (1UL << 0)) != 0) goto B131;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B32;
         goto B33;
 
-    B31:
+    B131:
         if ((w9 & (1UL << 0)) != 0) goto B33;
 
     B32:
@@ -166,10 +166,10 @@ class VirtualLiveShopSkinPage
     B33:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B74;
-        if (x8 == 0) goto B75;
+        if (x20 == 0) goto B75;
+        if (x8 == 0) goto B76;
         if (x9 == 0) goto B73;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B74;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B27;
         if (x8 == 0) goto B86;
@@ -188,12 +188,12 @@ class VirtualLiveShopSkinPage
     B45:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B60;
-        if ((w9 & (1UL << 0)) != 0) goto B49;
+        if ((w9 & (1UL << 0)) != 0) goto B132;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B50;
         goto B51;
 
-    B49:
+    B132:
         if ((w9 & (1UL << 0)) != 0) goto B51;
 
     B50:
@@ -202,10 +202,10 @@ class VirtualLiveShopSkinPage
     B51:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B78;
-        if (x8 == 0) goto B79;
+        if (x20 == 0) goto B79;
+        if (x8 == 0) goto B80;
         if (x9 == 0) goto B77;
-        if (x0 == 0) goto B80;
+        if (x0 == 0) goto B78;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B45;
         if (x8 == 0) goto B89;
@@ -397,8 +397,8 @@ class VirtualLiveShopSkinPage
 
     protected override void CreateData()
     {
-        // Generated implementations: 7, 408 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 392 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B190;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -442,9 +442,9 @@ class VirtualLiveShopSkinPage
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x9 == 0) goto B37;
-        // cmp w8, #1
+    B190:
+        if (x8 == 0) goto B37;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B7;
 
     B5:
@@ -499,41 +499,43 @@ class VirtualLiveShopSkinPage
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B37;
 
-    B28:
-        if (x9 == 0) goto B32;
+    B192:
+        if (x9 == 0) goto B193;
 
     B30:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B38;
+        if (ArmCondition.EQ) goto B197;
         if (ArmCondition.NE) goto B30;
 
-    B32:
+    B193:
         UnresolvedCall();
-        goto B39;
+        CallIndirect(x9);
+        if (x0 != 0) goto B40;
+        goto B138;
 
     B33:
         UnresolvedCall();
         if (x25 != 0) goto B27;
 
     B34:
-        if (w9 != 0) goto B36;
+        if (w9 != 0) goto B196;
         UnresolvedCall();
 
-    B36:
+    B196:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B28;
+        if (x0 != 0) goto B192;
 
     B37:
         UnresolvedCall();
 
-    B38:
-
-    B39:
-        CallIndirect(x8);
+    B197:
+        CallIndirect(x9);
         if (x0 == 0) goto B138;
+
+    B40:
         goto B43;
 
     B41:
@@ -557,8 +559,8 @@ class VirtualLiveShopSkinPage
 
     B49:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B86;
-        if (x24 == 0) goto B141;
+        if ((w0 & (1UL << 0)) == 0) goto B204;
+        if (x24 == 0) goto B142;
         if (x9 == 0) goto B55;
 
     B53:
@@ -576,7 +578,7 @@ class VirtualLiveShopSkinPage
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x24 == 0) goto B140;
-        if (x0 == 0) goto B142;
+        if (x0 == 0) goto B141;
         MasterDataManager.GetMasterVirtualShopItem(/* … */);
         if (x0 == 0) goto B139;
         if (w8 != 0) goto B62;
@@ -589,39 +591,39 @@ class VirtualLiveShopSkinPage
         if (x0 == 0) goto B143;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B80;
+        if (ArmCondition.EQ) goto B202;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B74;
+        if (ArmCondition.EQ) goto B200;
         // cmp w8, #3
         if (ArmCondition.NE) goto B42;
         UnresolvedCall();
         CallConstructor<VirtualLiveShopCell.CoordinateViewData>(/* … */);
         if (x0 == 0) goto B147;
         UnresolvedCall();
-        if ((w25 & (1UL << 0)) != 0) goto B42;
-        if (x8 == 0) goto B151;
+        if ((w26 & (1UL << 0)) != 0) goto B42;
+        if (x8 == 0) goto B149;
         if (w9 == 0) goto B152;
         if (x8 != 0) goto B41;
-        goto B149;
+        goto B150;
 
-    B74:
+    B200:
         UnresolvedCall();
         CallConstructor<VirtualLiveShopCell.CostumeViewData>(/* … */);
         if (x0 == 0) goto B145;
         UnresolvedCall();
-        if ((w25 & (1UL << 0)) != 0) goto B42;
-        if (x8 == 0) goto B150;
+        if ((w26 & (1UL << 0)) != 0) goto B42;
+        if (x8 == 0) goto B151;
         // tst w9, #0xfffffffe
         if (ArmCondition.EQ) goto B148;
         if (x8 != 0) goto B41;
         goto B154;
 
-    B80:
+    B202:
         UnresolvedCall();
         CallConstructor<VirtualLiveShopCell.AccessoryViewData>(/* … */);
         if (x0 == 0) goto B146;
         UnresolvedCall();
-        if ((w25 & (1UL << 0)) != 0) goto B42;
+        if ((w26 & (1UL << 0)) != 0) goto B42;
         if (x8 == 0) goto B153;
         // cmp w9, #2
         if (ArmCondition.LS) goto B155;
@@ -629,7 +631,7 @@ class VirtualLiveShopSkinPage
         UnresolvedCall();
         goto B156;
 
-    B86:
+    B204:
         if (x23 == 0) goto B94;
 
     B87:
@@ -656,111 +658,111 @@ class VirtualLiveShopSkinPage
         if (w19 != 0) goto B137;
 
     B97:
-        if (w8 == 0) goto B100;
-        if (x23 != 0) goto B104;
+        if (w8 == 0) goto B207;
+        if (x1 != 0) goto B211;
+        goto B208;
+
+    B207:
+        UnresolvedCall();
+        if (x1 != 0) goto B211;
+
+    B208:
+        if (w9 != 0) goto B210;
+        UnresolvedCall();
+
+    B210:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B211:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B213;
+        UnresolvedCall();
+
+    B213:
+        if (x1 != 0) goto B217;
+        if (w9 != 0) goto B216;
+        UnresolvedCall();
+
+    B216:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B217:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        if (w8 == 0) goto B220;
+        if (x1 != 0) goto B222;
         goto B101;
 
-    B100:
+    B220:
         UnresolvedCall();
-        if (x23 != 0) goto B104;
+        if (x1 != 0) goto B222;
 
     B101:
-        if (w9 != 0) goto B103;
+        if (w9 != 0) goto B221;
         UnresolvedCall();
 
-    B103:
+    B221:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B104:
+    B222:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B106;
+        if (w8 != 0) goto B224;
         UnresolvedCall();
 
-    B106:
-        if (x23 != 0) goto B110;
-        if (w9 != 0) goto B109;
+    B224:
+        if (x1 != 0) goto B228;
+        if (w9 != 0) goto B227;
         UnresolvedCall();
 
-    B109:
+    B227:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B110:
+    B228:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B113;
-        if (x22 != 0) goto B117;
+        if (w8 == 0) goto B230;
+        if (x1 != 0) goto B232;
         goto B114;
 
-    B113:
+    B230:
         UnresolvedCall();
-        if (x22 != 0) goto B117;
+        if (x1 != 0) goto B232;
 
     B114:
-        if (w9 != 0) goto B116;
+        if (w9 != 0) goto B231;
         UnresolvedCall();
 
-    B116:
+    B231:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B117:
+    B232:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B119;
+        if (w8 != 0) goto B234;
         UnresolvedCall();
 
-    B119:
-        if (x22 != 0) goto B123;
-        if (w9 != 0) goto B122;
+    B234:
+        if (x1 != 0) goto B237;
+        if (w9 != 0) goto B236;
         UnresolvedCall();
 
-    B122:
+    B236:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B123:
-        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        if (w8 == 0) goto B126;
-        if (x21 != 0) goto B130;
-        goto B127;
-
-    B126:
-        UnresolvedCall();
-        if (x21 != 0) goto B130;
-
-    B127:
-        if (w9 != 0) goto B129;
-        UnresolvedCall();
-
-    B129:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B130:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B132;
-        UnresolvedCall();
-
-    B132:
-        if (x21 != 0) goto B136;
-        if (w9 != 0) goto B135;
-        UnresolvedCall();
-
-    B135:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B136:
+    B237:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -843,44 +845,44 @@ class VirtualLiveShopSkinPage
 
     B157:
         UnresolvedCall();
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
-        goto B185;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
+        goto B238;
 
-    B185:
+    B238:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B189;
+        if (ArmCondition.NE) goto B240;
         UnresolvedCall();
         UnresolvedCall();
         if (x23 != 0) goto B87;
         goto B94;
 
-    B189:
+    B240:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -912,7 +914,7 @@ class VirtualLiveShopSkinPage
 
     private void OnTabSelectIndexChanged(int index)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -929,7 +931,8 @@ class VirtualLiveShopSkinPage
     B2:
         // cmp w8, w20
         if (ArmCondition.EQ) goto B5;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         ReadHistoryData.LoadFromStorage(/* … */);
         UnresolvedCall();
         VirtualLiveShopPageBase.UpdateReadHistory(/* … */);
@@ -991,10 +994,10 @@ class VirtualLiveShopSkinPage
         UnresolvedCall();
 
     B28:
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B45;
         UnresolvedCall();
 
-    B30:
+    B45:
         CP.LogUtility.LogError(/* … */);
         if (w8 != 0) goto B21;
 
@@ -1014,10 +1017,9 @@ class VirtualLiveShopSkinPage
     B35:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B37;
-        // cmp w8, #0
+        if (x8 == 0) goto B47;
 
-    B37:
+    B47:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         CallIndirect(x9);
         VirtualLiveShopPageBase.InitializeList(/* … */);
@@ -1043,7 +1045,8 @@ class VirtualLiveShopSkinPage
 
     protected override void RefreshList()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         ReadHistoryData.LoadFromStorage(/* … */);
         UnresolvedCall();
         CallIndirect(x9);
@@ -1076,7 +1079,8 @@ class VirtualLiveShopSkinPage
 
     public override void Setup()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         ReadHistoryData.LoadFromStorage(/* … */);
         UnresolvedCall();
         CallIndirect(x9);
@@ -1088,10 +1092,10 @@ class VirtualLiveShopSkinPage
 
     private void UpdateTabBadge()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsTabGroup.Refresh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -149,7 +149,7 @@ class UserDataUtility
         CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B70;
         // cmp w20, #0x29
-        if (ArmCondition.LE) goto B10;
+        if (ArmCondition.LE) goto B154;
         // cmp w20, #0x2a
         if (ArmCondition.NE) goto B69;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -163,35 +163,61 @@ class UserDataUtility
     B9:
         return Result();
 
-    B10:
-        // cmp w20, #0x29
-        if (ArmCondition.HI) goto B9;
-        TailJumpIndirect(x10);
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
+    B154:
+        // cmp w20, #9
+        if (ArmCondition.GT) goto B159;
+        // cmp w20, #1
+        if (ArmCondition.LE) goto B167;
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B45;
+        // cmp w20, #6
+        if (ArmCondition.EQ) goto B50;
+        // cmp w20, #7
+        if (ArmCondition.NE) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B72;
-        if (x8 == 0) goto B72;
-        if (x8 == 0) goto B72;
+        if (x0 == 0) goto B76;
+        if (x8 == 0) goto B82;
+        if (x8 == 0) goto B85;
         return Result();
+
+    B159:
+        // cmp w20, #0xc
+        if (ArmCondition.LE) goto B170;
+        // cmp w20, #0xd
+        if (ArmCondition.EQ) goto B174;
+        // cmp w20, #0xf
+        if (ArmCondition.EQ) goto B62;
+        // cmp w20, #0x29
+        if (ArmCondition.NE) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B73;
-        if (x8 == 0) goto B69;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B77;
+        if (x20 == 0) goto B69;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B69;
         return Result();
+
+    B167:
+        if (w20 == 0) goto B12;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B9;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B73;
+        if (x8 == 0) goto B83;
+        if (x8 == 0) goto B86;
+        return Result();
+
+    B170:
+        // cmp w20, #0xa
+        if (ArmCondition.EQ) goto B36;
+        // cmp w20, #0xb
+        if (ArmCondition.NE) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B74;
         if (x8 == 0) goto B69;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B89;
+        if (x0 == 0) goto B88;
         if (x8 == 0) goto B93;
         if (x8 == 0) goto B69;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -203,16 +229,24 @@ class UserDataUtility
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B69;
         return Result();
+
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B72;
+        if (x8 == 0) goto B72;
+        if (x8 == 0) goto B72;
+        return Result();
+
+    B36:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B75;
-        if (x8 == 0) goto B82;
-        if (x8 == 0) goto B85;
-        return Result();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B76;
         if (x8 == 0) goto B69;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B90;
+        if (x0 == 0) goto B89;
         if (x8 == 0) goto B94;
         if (x8 == 0) goto B69;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -224,8 +258,23 @@ class UserDataUtility
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B69;
         return Result();
+
+    B45:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
+        if (x8 == 0) goto B69;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B90;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B69;
+        return Result();
+
+    B174:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B79;
         if (x8 == 0) goto B69;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B91;
@@ -234,24 +283,15 @@ class UserDataUtility
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B69;
         return Result();
+
+    B50:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B78;
-        if (x8 == 0) goto B83;
-        if (x8 == 0) goto B86;
-        return Result();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B80;
         if (x8 == 0) goto B84;
         if (x8 == 0) goto B87;
         return Result();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B80;
-        if (x20 == 0) goto B69;
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B69;
-        return Result();
+
+    B62:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B81;
         if (x8 == 0) goto B69;

@@ -41,10 +41,10 @@ class ScreenLayerSiteEditMode
 
     B5:
         _ = ScreenManager.Instance;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B10;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
@@ -211,10 +211,10 @@ class ScreenLayerSiteEditMode
         UnityEngine.Camera.WorldToScreenPoint(/* … */);
         UnityEngine.Camera.WorldToScreenPoint(/* … */);
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B14:
+    B29:
         UnityEngine.RectTransformUtility.ScreenPointToLocalPointInRectangle(/* … */);
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnityEngine.RectTransformUtility.ScreenPointToLocalPointInRectangle(/* … */);
@@ -341,66 +341,82 @@ class ScreenLayerSiteEditMode
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B90;
+        if (x0 == 0) goto B127;
         _ = Mysekai.ContentList.ContentListSelector.SelectTagGroupType;
-        // cmp w0, #0x13
-        if (ArmCondition.HI) goto B28;
-        TailJumpIndirect(x10);
-        if (x0 == 0) goto B90;
+        // cmp w0, #2
+        if (ArmCondition.GT) goto B93;
+        // cmp w8, #2
+        if (ArmCondition.HS) goto B104;
+        if (x0 == 0) goto B127;
         _ = Mysekai.EditTargetIcon.FixtureId;
-        if (x0 == 0) goto B90;
+        if (x0 == 0) goto B127;
         _ = Mysekai.EditTargetIcon.TextureId;
         goto B79;
+
+    B93:
+        // cmp w0, #0x13
+        if (ArmCondition.EQ) goto B29;
+        // cmp w0, #4
+        if (ArmCondition.EQ) goto B105;
+        // cmp w0, #3
+        if (ArmCondition.NE) goto B28;
+        _ = Mysekai.Site.SiteManager.Instance;
+        if (x0 == 0) goto B127;
+        Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
+        if (x0 == 0) goto B44;
+        if (x9 == 0) goto B102;
+
+    B100:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B114;
+        if (ArmCondition.NE) goto B100;
+
+    B102:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x0 != 0) goto B42;
+        goto B44;
+
+    B104:
+        if (w0 != 0) goto B28;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B90;
+        if (x0 == 0) goto B127;
         Mysekai.FixtureManager.GetHomeFixture(/* … */);
         if (x0 == 0) goto B37;
         _ = Mysekai.FixtureController.FixtureId;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 != 0) goto B38;
-        goto B90;
-        _ = Mysekai.Site.SiteManager.Instance;
-        if (x0 == 0) goto B90;
-        Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
-        if (x0 == 0) goto B44;
-        if (x9 == 0) goto B18;
+        goto B127;
 
-    B16:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B41;
-        if (ArmCondition.NE) goto B16;
-
-    B18:
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B42;
-        goto B44;
-        _ = Mysekai.Site.SiteManager.Instance;
-        if (x0 == 0) goto B90;
-        Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
-        if (x0 == 0) goto B61;
-        if (x9 == 0) goto B26;
-
-    B24:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B58;
-        if (ArmCondition.NE) goto B24;
-
-    B26:
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B59;
-        goto B61;
-
-    B28:
-        goto B36;
-        if (x8 == 0) goto B90;
-        if ((w9 & (1UL << 0)) != 0) goto B33;
+    B29:
+        if (x8 == 0) goto B127;
+        if ((w9 & (1UL << 0)) != 0) goto B113;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B34;
         goto B35;
 
-    B33:
+    B28:
+        goto B36;
+
+    B105:
+        _ = Mysekai.Site.SiteManager.Instance;
+        if (x0 == 0) goto B127;
+        Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
+        if (x0 == 0) goto B61;
+        if (x9 == 0) goto B111;
+
+    B109:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B118;
+        if (ArmCondition.NE) goto B109;
+
+    B111:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x0 != 0) goto B59;
+        goto B61;
+
+    B113:
         if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B34:
@@ -415,7 +431,7 @@ class ScreenLayerSiteEditMode
 
     B37:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B90;
+        if (x0 == 0) goto B127;
 
     B38:
         Mysekai.FixtureManager.GetHomeFixture(/* … */);
@@ -425,8 +441,8 @@ class ScreenLayerSiteEditMode
     B40:
         goto B79;
 
-    B41:
-        CallIndirect(x8);
+    B114:
+        CallIndirect(x9);
         if (x0 == 0) goto B44;
 
     B42:
@@ -438,12 +454,12 @@ class ScreenLayerSiteEditMode
     B44:
 
     B45:
-        if ((w9 & (1UL << 0)) != 0) goto B48;
+        if ((w9 & (1UL << 0)) != 0) goto B115;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B49;
         goto B50;
 
-    B48:
+    B115:
         if ((w9 & (1UL << 0)) != 0) goto B50;
 
     B49:
@@ -453,25 +469,25 @@ class ScreenLayerSiteEditMode
         UnresolvedCall();
         UnresolvedCall();
         _ = Mysekai.Site.SiteManager.Instance;
-        if (x0 == 0) goto B90;
+        if (x0 == 0) goto B127;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         // cmp x0, #0
         if (x0 == 0) goto B75;
-        if (x9 == 0) goto B56;
+        if (x9 == 0) goto B117;
 
     B54:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B80;
+        if (ArmCondition.EQ) goto B124;
         if (ArmCondition.NE) goto B54;
 
-    B56:
+    B117:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B81;
         goto B87;
 
-    B58:
-        CallIndirect(x8);
+    B118:
+        CallIndirect(x9);
         if (x0 == 0) goto B61;
 
     B59:
@@ -483,12 +499,12 @@ class ScreenLayerSiteEditMode
     B61:
 
     B62:
-        if ((w9 & (1UL << 0)) != 0) goto B65;
+        if ((w9 & (1UL << 0)) != 0) goto B119;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B66;
         goto B67;
 
-    B65:
+    B119:
         if ((w9 & (1UL << 0)) != 0) goto B67;
 
     B66:
@@ -498,30 +514,60 @@ class ScreenLayerSiteEditMode
         UnresolvedCall();
         UnresolvedCall();
         _ = Mysekai.Site.SiteManager.Instance;
-        if (x0 == 0) goto B90;
+        if (x0 == 0) goto B127;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         // cmp x0, #0
         if (x0 == 0) goto B75;
-        if (x9 == 0) goto B73;
+        if (x9 == 0) goto B121;
 
     B71:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B83;
+        if (ArmCondition.EQ) goto B125;
         if (ArmCondition.NE) goto B71;
 
-    B73:
+    B121:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B84;
         goto B87;
 
     B75:
-        if ((w9 & (1UL << 0)) == 0) goto B88;
+        if ((w9 & (1UL << 0)) == 0) goto B126;
 
-    B76:
+    B122:
+        if ((w9 & (1UL << 0)) != 0) goto B78;
+        goto B90;
+
+    B124:
+        CallIndirect(x9);
+        if (x0 == 0) goto B87;
+
+    B81:
+        _ = Mysekai.MysekaiSiteModel.SurfaceAppearanceFloorData;
+        if (x0 != 0) goto B85;
+        goto B87;
+
+    B125:
+        CallIndirect(x9);
+        if (x0 == 0) goto B87;
+
+    B84:
+        _ = Mysekai.MysekaiSiteModel.SurfaceAppearanceWallData;
+        if (x0 == 0) goto B87;
+
+    B85:
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        if ((w9 & (1UL << 0)) == 0) goto B126;
+        goto B122;
+
+    B87:
+        if ((w9 & (1UL << 0)) != 0) goto B122;
+
+    B126:
+        UnresolvedCall();
         if ((w9 & (1UL << 0)) != 0) goto B78;
 
-    B77:
+    B90:
         UnresolvedCall();
 
     B78:
@@ -532,46 +578,16 @@ class ScreenLayerSiteEditMode
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         return Result();
 
-    B80:
-        CallIndirect(x8);
-        if (x0 == 0) goto B87;
-
-    B81:
-        _ = Mysekai.MysekaiSiteModel.SurfaceAppearanceFloorData;
-        if (x0 != 0) goto B85;
-        goto B87;
-
-    B83:
-        CallIndirect(x8);
-        if (x0 == 0) goto B87;
-
-    B84:
-        _ = Mysekai.MysekaiSiteModel.SurfaceAppearanceWallData;
-        if (x0 == 0) goto B87;
-
-    B85:
-        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w9 & (1UL << 0)) == 0) goto B88;
-        goto B76;
-
-    B87:
-        if ((w9 & (1UL << 0)) != 0) goto B76;
-
-    B88:
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B77;
-        goto B78;
-
-    B90:
+    B127:
         UnresolvedCall();
     }
 
     public void HideLongTouchGauge()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.LongTouchGauge.Hide);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -579,11 +595,11 @@ class ScreenLayerSiteEditMode
     {
         if (x0 == 0) goto B5;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B3:
-        if (x19 == 0) goto B5;
+    B8:
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.set_sizeDelta);
 
     B5:
@@ -592,7 +608,7 @@ class ScreenLayerSiteEditMode
 
     private void InitializeSelectContent()
     {
-        // Generated implementations: 1, 444 bytes total.
+        // Generated implementations: 1, 440 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -683,10 +699,10 @@ class ScreenLayerSiteEditMode
         // Async call: Sekai.ScreenManager.PushUIScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Generated implementations: 2, 1056 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -696,7 +712,7 @@ class ScreenLayerSiteEditMode
 
     private void MoveToPresetWithValidation(bool shouldValidateCutsceneArea = true)
     {
-        // Generated implementations: 2, 184 bytes total.
+        // Generated implementations: 2, 180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -713,14 +729,14 @@ class ScreenLayerSiteEditMode
         // cmp w0, #3
         if (ArmCondition.EQ) goto B9;
         if (w0 != 0) goto B11;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B7:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -760,32 +776,32 @@ class ScreenLayerSiteEditMode
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         Mysekai.EventDispatcher.Register(/* … */);
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
@@ -882,10 +898,10 @@ class ScreenLayerSiteEditMode
 
     private void OnClickFixtureSelectCell(FixtureSelectorEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -925,20 +941,17 @@ class ScreenLayerSiteEditMode
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B33;
         Mysekai.SiteLayoutEditor.Finish(/* … */);
 
-    B4:
+    B33:
         Mysekai.MysekaiFixtureFilteredData.SaveToStorage(/* … */);
-        if (w8 == 0) goto B7;
-        if (w8 != 0) goto B8;
-        goto B18;
-
-    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
-        if (w8 == 0) goto B18;
 
-    B8:
+    B35:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B36;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B32;
         if (w8 == 0) goto B13;
@@ -965,36 +978,36 @@ class ScreenLayerSiteEditMode
     B17:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
 
-    B18:
+    B36:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B32;
+        if (x21 == 0) goto B32;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B32;
+        if (x21 == 0) goto B32;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B32;
+        if (x21 == 0) goto B32;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B32;
+        if (x21 == 0) goto B32;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B32;
+        if (x21 == 0) goto B32;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B32;
+        if (x21 == 0) goto B32;
         Mysekai.EventDispatcher.Remove(/* … */);
         if (w8 != 0) goto B26;
         UnresolvedCall();
@@ -1048,11 +1061,11 @@ class ScreenLayerSiteEditMode
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B31;
         Mysekai.GameStateManager.ChangeState(/* … */);
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B7:
-        if (w8 != 0) goto B11;
+    B33:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1064,21 +1077,21 @@ class ScreenLayerSiteEditMode
         if (x0 == 0) goto B31;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B31;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B35;
 
     B15:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B18;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B35:
         UnresolvedCall();
-        goto B19;
+        goto B36;
 
     B18:
 
-    B19:
-        CallIndirect(x8);
+    B36:
+        CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = Mysekai.Site.SiteManager.Instance;
         if (x0 == 0) goto B31;
@@ -1245,21 +1258,31 @@ class ScreenLayerSiteEditMode
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B16;
 
     B5:
         return;
 
-    B6:
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B15;
-        TailJumpIndirect(x10);
+    B16:
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B19;
+        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B14;
         TailCall(Sekai.Mysekai.ExpansionContentListSelector.HideSelector);
-        if (x0 == 0) goto B14;
-        TailCall(Sekai.Mysekai.ExpansionContentListSelector.ShowSelector);
+
+    B19:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B10;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B14;
         TailCall(Sekai.Mysekai.ExpansionContentListSelector.ShowMaxSelector);
+
+    B10:
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.Mysekai.ExpansionContentListSelector.ShowSelector);
 
     B14:
         UnresolvedCall();
@@ -1413,26 +1436,26 @@ class ScreenLayerSiteEditMode
         if (w9 == 0) goto B10;
         if (w8 == 0) goto B13;
         if (x0 == 0) goto B21;
-        goto B15;
+        goto B25;
 
     B10:
         if (w8 == 0) goto B17;
         if (x0 == 0) goto B21;
-        goto B19;
+        goto B27;
 
     B13:
         if (x0 == 0) goto B21;
 
-    B15:
-        CallIndirect(x8);
+    B25:
+        CallIndirect(x9);
         if (x0 != 0) goto B20;
         goto B21;
 
     B17:
         if (x0 == 0) goto B21;
 
-    B19:
-        CallIndirect(x8);
+    B27:
+        CallIndirect(x9);
         if (x0 == 0) goto B21;
 
     B20:
@@ -1542,14 +1565,14 @@ class ScreenLayerSiteEditMode
     B10:
         Mysekai.MysekaiMultiplayPlayerController.ShowDisableSiteEditModeDialogIfNeeded(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B15;
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B13:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B16;
+        if (x21 == 0) goto B16;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
 
     B15:
@@ -1601,7 +1624,7 @@ class ScreenLayerSiteEditMode
         if (x21 == 0) goto B8;
 
     B5:
-        if (x20 != 0) goto B11;
+        if (x20 != 0) goto B19;
         goto B18;
 
     B7:
@@ -1618,20 +1641,17 @@ class ScreenLayerSiteEditMode
         UnresolvedCall();
         if (x20 == 0) goto B18;
 
-    B11:
+    B19:
         CallIndirect(x9);
         Mysekai.ScreenLayerSiteEditMode.SetupGroundEditTargetIcon(/* … */);
         Mysekai.ScreenLayerSiteEditMode.SwitchViewEditMode(/* … */);
         Mysekai.ScreenLayerSiteEditMode.SwitchListInnerBottomInfo(/* … */);
-        if (w8 == 0) goto B14;
-        if (w8 == 0) goto B15;
-
-    B13:
-        return;
-
-    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+
+    B21:
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        return;
 
     B15:
         if (x0 == 0) goto B18;
@@ -1716,45 +1736,37 @@ class ScreenLayerSiteEditMode
         MasterDataManager.GetMysekaiFixtureMainGenre(/* … */);
         if (x0 == 0) goto B12;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.EQ) goto B93;
         // cmp w8, #1
         if (ArmCondition.NE) goto B12;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        UnresolvedCall();
-        CallConstructor<Mysekai.ChangeSiteEditStateEventData>(/* … */);
-        if (x21 == 0) goto B61;
-        Mysekai.EventDispatcher.Publish(/* … */);
-        Mysekai.ScreenLayerSiteEditMode.SetupGroundEditTargetIcon(/* … */);
-        if (w8 == 0) goto B39;
-        if (w8 != 0) goto B12;
-        goto B40;
-
-    B35:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.ChangeSiteEditStateEventData>(/* … */);
         if (x21 == 0) goto B62;
         Mysekai.EventDispatcher.Publish(/* … */);
         Mysekai.ScreenLayerSiteEditMode.SetupGroundEditTargetIcon(/* … */);
-        if (w8 == 0) goto B42;
-        if (w8 != 0) goto B12;
-        goto B43;
-
-    B39:
+        if ((w8 & (1UL << 0)) != 0) goto B92;
         UnresolvedCall();
-        if (w8 != 0) goto B12;
 
-    B40:
-        if (x0 == 0) goto B63;
+    B92:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if (x0 == 0) goto B64;
         UIPartsToggleBase.ToggleOff(/* … */);
         goto B12;
 
-    B42:
+    B93:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        CallConstructor<Mysekai.ChangeSiteEditStateEventData>(/* … */);
+        if (x21 == 0) goto B61;
+        Mysekai.EventDispatcher.Publish(/* … */);
+        Mysekai.ScreenLayerSiteEditMode.SetupGroundEditTargetIcon(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B96;
+        UnresolvedCall();
 
-    B43:
-        if (x0 == 0) goto B64;
+    B96:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if (x0 == 0) goto B63;
         UIPartsToggleBase.ToggleOff(/* … */);
         goto B12;
 
@@ -1825,34 +1837,34 @@ class ScreenLayerSiteEditMode
 
     B67:
         UnresolvedCall();
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
-        goto B85;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
 
-    B85:
+    B97:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B89;
+        if (ArmCondition.NE) goto B99;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B46;
         goto B53;
 
-    B89:
+    B99:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1876,15 +1888,15 @@ class ScreenLayerSiteEditMode
 
     private void OnSwitchEditModeToggleOff()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.ChangeSubEditTypeEventData>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         Mysekai.EventDispatcher.Publish(/* … */);
         Mysekai.ScreenLayerSiteEditMode.SetupGroundEditTargetIcon(/* … */);
         TailCall(Sekai.Mysekai.ScreenLayerSiteEditMode.InitializeSelectContent);
@@ -1895,15 +1907,15 @@ class ScreenLayerSiteEditMode
 
     private void OnSwitchEditModeToggleOn()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.ChangeSubEditTypeEventData>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         Mysekai.EventDispatcher.Publish(/* … */);
         Mysekai.ScreenLayerSiteEditMode.SetupGroundEditTargetIcon(/* … */);
         TailCall(Sekai.Mysekai.ScreenLayerSiteEditMode.InitializeSelectContent);
@@ -1947,12 +1959,12 @@ class ScreenLayerSiteEditMode
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -1989,21 +2001,21 @@ class ScreenLayerSiteEditMode
         if (x0 == 0) goto B33;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B33;
-        if (x9 == 0) goto B29;
+        if (x9 == 0) goto B42;
 
     B27:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B30;
         if (ArmCondition.NE) goto B27;
 
-    B29:
+    B42:
         UnresolvedCall();
-        goto B31;
+        goto B43;
 
     B30:
 
-    B31:
-        CallIndirect(x8);
+    B43:
+        CallIndirect(x9);
         return;
 
     B32:
@@ -2101,16 +2113,16 @@ class ScreenLayerSiteEditMode
 
     public void RefreshWithPlanning(ContentListType contentListType, int fixtureId, int colorId, int planningCount)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ContentList.SiteEditFixtureLayoutCountInfo.RefreshWithPlanning);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private UniTask SelectFixtureProcessAsync(FixtureSelectorEventData eventData)
     {
-        // Async MoveNext: 1672 bytes, 110 blocks, 48 conditional branches.
+        // Async MoveNext: 1624 bytes, 105 blocks, 45 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.Mysekai.ContentList.SiteEditFixtureLayoutCountInfo.Refresh x1
@@ -2119,11 +2131,11 @@ class ScreenLayerSiteEditMode
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Generated implementations: 2, 1684 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1636 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2221,7 +2233,7 @@ class ScreenLayerSiteEditMode
         _ = Mysekai.ContentList.ContentListSelector.SelectList;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B15;
+        if (x21 == 0) goto B15;
         TailJumpIndirect(x4);
 
     B13:
@@ -2275,6 +2287,9 @@ class ScreenLayerSiteEditMode
         if (x22 == 0) goto B21;
         goto B7;
 
+    B23:
+        Mysekai.MysekaiMissionRequireData.IsPutGround(/* … */);
+
     B5:
         Mysekai.ExpansionContentListSelector.SetMissionTarget(/* … */);
 
@@ -2285,23 +2300,32 @@ class ScreenLayerSiteEditMode
         if (x8 == 0) goto B21;
         // cmp x21, x9
         if (ArmCondition.GE) goto B20;
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B30;
+        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B21;
+        if (x0 != 0) goto B23;
+        goto B21;
+
+    B30:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B11;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x9);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
-        if (x0 == 0) goto B21;
-        Mysekai.MysekaiMissionRequireData.IsPutFloor(/* … */);
-        goto B5;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
-        if (x0 == 0) goto B21;
-        Mysekai.MysekaiMissionRequireData.IsPutGround(/* … */);
-        goto B5;
+        if (ArmCondition.NE) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
         if (x0 == 0) goto B21;
         Mysekai.MysekaiMissionRequireData.IsPutWall(/* … */);
+        goto B5;
+
+    B11:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B21;
+        Mysekai.MysekaiMissionRequireData.IsPutFloor(/* … */);
         goto B5;
 
     B20:
@@ -2324,20 +2348,28 @@ class ScreenLayerSiteEditMode
     private void SetupShowFixtureToggle()
     {
         // Generated implementations: 2, 304 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B27:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
 
-    B4:
-        if (w8 == 0) goto B7;
+    B5:
         if (x0 == 0) goto B24;
         TailCall(Sekai.UIPartsToggleBase.ToggleDisable);
+
+    B28:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+
+    B29:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B5;
 
     B7:
         if (x0 == 0) goto B24;
@@ -2394,19 +2426,27 @@ class ScreenLayerSiteEditMode
 
     private void SetupSwitchGroundEditModeToggle()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B14:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
 
-    B4:
-        if (w8 == 0) goto B7;
+    B5:
         if (x0 == 0) goto B11;
         TailCall(Sekai.UIPartsToggleBase.ToggleDisable);
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+
+    B16:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B5;
 
     B7:
         if (x0 == 0) goto B11;
@@ -2483,48 +2523,50 @@ class ScreenLayerSiteEditMode
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         Mysekai.FixtureManager.GetAllFixture(/* … */);
-        if (w8 == 0) goto B11;
-        if (x20 == 0) goto B12;
+        if (w8 == 0) goto B70;
+        if (x1 == 0) goto B71;
 
-    B5:
+    B66:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B15;
 
-    B6:
-        if (x9 == 0) goto B10;
+    B67:
+        if (x9 == 0) goto B68;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B73;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B68:
         UnresolvedCall();
-        goto B17;
+        CallIndirect(x9);
+        if (x0 != 0) goto B18;
+        goto B49;
 
-    B11:
+    B70:
         UnresolvedCall();
-        if (x20 != 0) goto B5;
+        if (x1 != 0) goto B66;
 
-    B12:
-        if (w9 != 0) goto B14;
+    B71:
+        if (w9 != 0) goto B72;
         UnresolvedCall();
 
-    B14:
+    B72:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B67;
 
     B15:
         UnresolvedCall();
 
-    B16:
-
-    B17:
-        CallIndirect(x8);
+    B73:
+        CallIndirect(x9);
         if (x0 == 0) goto B49;
+
+    B18:
         goto B20;
 
     B19:
@@ -2613,23 +2655,23 @@ class ScreenLayerSiteEditMode
 
     B53:
         UnresolvedCall();
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
 
-    B60:
+    B74:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B64;
+        if (ArmCondition.NE) goto B76;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B40;
         goto B47;
 
-    B64:
+    B76:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2665,10 +2707,10 @@ class ScreenLayerSiteEditMode
 
     public void SwitchRectangleSprite(bool isShow)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomImage.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2705,22 +2747,24 @@ class ScreenLayerSiteEditMode
 
     private void TutorialNavigationSetup(bool isVisible)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
 
-    B2:
-        if (w8 != 0) goto B6;
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B6;
         goto B11;
 
-    B4:
+    B18:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
 
-    B5:
+    B19:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
 
     B6:
         if (w8 != 0) goto B8;
@@ -2752,10 +2796,10 @@ class ScreenLayerSiteEditMode
 
     public void UpdatePlanningQuantity(int quantity)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.EditTargetIcon.UpdatePlanningQuantity);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2770,18 +2814,19 @@ class ScreenLayerSiteEditMode
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B4:
+    B25:
         UnresolvedCall();
-        if (w8 == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -2796,7 +2841,7 @@ class ScreenLayerSiteEditMode
     B12:
         UnresolvedCall();
         if (w20 != 0) goto B18;
-        if (w8 == 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B14:
         if (w8 != 0) goto B16;
@@ -2805,7 +2850,12 @@ class ScreenLayerSiteEditMode
     B16:
         WordingManager.Get(/* … */);
         if (x19 == 0) goto B24;
-        goto B22;
+
+    B22:
+        CallIndirect(x9);
+
+    B23:
+        return;
 
     B18:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -2814,12 +2864,7 @@ class ScreenLayerSiteEditMode
         MasterDataManager.GetMysekaiPhenomena(/* … */);
         if (x0 == 0) goto B23;
         if (x0 == 0) goto B24;
-
-    B22:
-        CallIndirect(x9);
-
-    B23:
-        return;
+        goto B22;
 
     B24:
         UnresolvedCall();
@@ -2827,19 +2872,19 @@ class ScreenLayerSiteEditMode
 
     public CustomButton get_DecideButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public CustomButton get_SaveButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

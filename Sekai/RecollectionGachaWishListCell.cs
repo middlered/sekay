@@ -80,15 +80,12 @@ class RecollectionGachaWishListCell
         RecollectionGachaSelectCellThumbnail.Setup(/* … */);
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
-        // cmp w8, #0
         UIPartsCardThumbnail.set_IsCheck(/* … */);
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;

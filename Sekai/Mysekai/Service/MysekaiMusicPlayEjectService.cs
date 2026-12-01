@@ -10,7 +10,7 @@ class MysekaiMusicPlayEjectService
 
     public UniTask Execute(int mysekaiSiteId, int musicPlayFixtureId, int musicPlayFixtureColorId)
     {
-        // Async MoveNext: 1456 bytes, 80 blocks, 32 conditional branches.
+        // Async MoveNext: 1400 bytes, 77 blocks, 29 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -20,11 +20,11 @@ class MysekaiMusicPlayEjectService
         // Async call: Sekai.ApiData.UserMysekaiMusicPlayEjectRequest..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1488 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1432 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

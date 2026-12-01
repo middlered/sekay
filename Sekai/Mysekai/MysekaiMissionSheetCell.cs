@@ -97,6 +97,12 @@ class MysekaiMissionSheetCell
         if (x22 == 0) goto B46;
         goto B32;
 
+    B29:
+        Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
+        if (x22 == 0) goto B46;
+        if (x0 == 0) goto B46;
+        goto B32;
+
     B25:
         if (x0 == 0) goto B46;
         _ = UnityEngine.Component.transform;
@@ -104,12 +110,6 @@ class MysekaiMissionSheetCell
         if (x22 == 0) goto B46;
         Mysekai.MysekaiResourceUtility.GetPlayerStatusWord(/* … */);
         if (x23 == 0) goto B46;
-        goto B32;
-
-    B29:
-        Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
-        if (x22 == 0) goto B46;
-        if (x0 == 0) goto B46;
 
     B32:
         UI.CustomTextMesh.SetText(/* … */);

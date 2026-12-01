@@ -32,12 +32,12 @@ class SekaiManaResolver
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -90,44 +90,40 @@ class SekaiManaResolver
     B2:
         // cmp w23, #1
         if (ArmCondition.EQ) goto B7;
-        if (w23 != 0) goto B18;
-        if (w8 != 0) goto B6;
+        if (w23 != 0) goto B40;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B6:
-        goto B16;
+    B32:
+
+    B33:
+        System.String.Concat(/* … */);
+        if (x0 != 0) goto B41;
+        goto B44;
 
     B7:
         if ((w22 & (1UL << 31)) != 0) goto B20;
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B44;
         // cmp w9, w22
         if (ArmCondition.LE) goto B20;
-        if (x23 == 0) goto B19;
+        if (x22 == 0) goto B44;
         _ = UnityEngine.Object.name;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         _ = UnityEngine.GameObject.gameObject;
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B44;
         _ = UnityEngine.GameObject.activeSelf;
-        if ((w0 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         LivePerformance.SekaiManaResolver.GetCurrentActiveDecorationIndex(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
+        goto B33;
 
-    B15:
+    B40:
+        if (x0 == 0) goto B44;
 
-    B16:
-        System.String.Concat(/* … */);
-        if (x0 == 0) goto B19;
-
-    B17:
+    B41:
         LivePerformance.ManaMeshInfoContainer.GetMeshInfo(/* … */);
         return Result();
-
-    B18:
-        if (x0 != 0) goto B17;
-
-    B19:
-        UnresolvedCall();
 
     B20:
         UnresolvedCall();
@@ -145,10 +141,10 @@ class SekaiManaResolver
         UnresolvedCall();
 
     B25:
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B27:
+    B43:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -164,6 +160,9 @@ class SekaiManaResolver
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B24;
         goto B25;
+
+    B44:
+        UnresolvedCall();
     }
 
     public ManaMeshInfo CreateMeshInfo(string targetName, Transform stage)
@@ -183,19 +182,19 @@ class SekaiManaResolver
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
 
-    B5:
+    B17:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B7:
+    B19:
         UnityEngine.Debug.LogWarning(/* … */);
-        goto B14;
+        return Result();
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B17;
 
     B9:
         if (x20 == 0) goto B15;
@@ -204,16 +203,10 @@ class SekaiManaResolver
         if (x19 == 0) goto B15;
         _ = UnityEngine.Renderer.sharedMaterial;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.ManaMeshInfo>(/* … */);
+        if (x21 == 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-
-    B14:
         return Result();
 
     B15:
@@ -232,61 +225,63 @@ class SekaiManaResolver
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B4;
+        if ((w0 & (1UL << 0)) == 0) goto B30;
 
-    B3:
+    B29:
         return Result();
 
-    B4:
-        if (x19 == 0) goto B27;
+    B30:
+        if (x28 == 0) goto B27;
         // cmp w8, #1
         if (x22 == 0) goto B17;
-        if (ArmCondition.LT) goto B3;
-        goto B10;
+        if (ArmCondition.LT) goto B29;
+        goto B35;
 
-    B8:
+    B33:
 
-    B9:
-        // cmp w23, w8
-        if (ArmCondition.GE) goto B3;
+    B34:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B29;
 
-    B10:
-        if (x25 == 0) goto B27;
+    B35:
         if (x26 == 0) goto B27;
+        if (x27 == 0) goto B27;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B9;
+        if (ArmCondition.LT) goto B34;
         goto B15;
 
-    B14:
-        // cmp x27, x8
-        if (ArmCondition.GE) goto B8;
+    B38:
+        // cmp x28, x8
+        if (ArmCondition.GE) goto B33;
 
     B15:
         LivePerformance.SekaiManaResolver.CreateMeshInfo(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B38;
         UnresolvedCall();
-        goto B14;
+        goto B38;
 
     B17:
-        if (ArmCondition.LT) goto B3;
-        goto B20;
+        if (ArmCondition.LT) goto B29;
+        goto B21;
 
-    B19:
-        // cmp w23, w8
-        if (ArmCondition.GE) goto B3;
+    B8:
 
-    B20:
-        if (x24 == 0) goto B27;
+    B39:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B29;
+
+    B21:
         if (x25 == 0) goto B27;
+        if (x26 == 0) goto B27;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B19;
+        if (ArmCondition.LT) goto B39;
 
     B24:
         LivePerformance.SekaiManaResolver.CreateMeshInfo(/* … */);
         if (x0 != 0) goto B27;
-        // cmp x26, x8
+        // cmp x19, x8
         if (ArmCondition.LT) goto B24;
-        goto B19;
+        goto B8;
 
     B27:
         UnresolvedCall();
@@ -335,11 +330,11 @@ class SekaiManaResolver
 
     public string GetFilePath(string budnelName, MovieType movieType)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
         return Result();
 
-    B2:
+    B5:
         return Result();
     }
 

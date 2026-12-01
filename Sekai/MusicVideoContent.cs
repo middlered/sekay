@@ -151,20 +151,20 @@ class MusicVideoContent
 
     public void Initialize()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
 
-    B2:
+    B25:
         if (x8 != 0) goto B6;
         goto B23;
 
-    B4:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
 
-    B5:
+    B27:
         UnresolvedCall();
         if (x8 == 0) goto B23;
 
@@ -275,7 +275,7 @@ class MusicVideoContent
 
     private void InitializeTab()
     {
-        // Generated implementations: 3, 88 bytes total.
+        // Generated implementations: 3, 84 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -300,17 +300,17 @@ class MusicVideoContent
         if (x21 == 0) goto B28;
         if (w8 == 0) goto B58;
 
-    B4:
-        if (x22 != 0) goto B8;
-        if (w9 != 0) goto B7;
+    B62:
+        if (x1 != 0) goto B64;
+        if (w9 != 0) goto B63;
         UnresolvedCall();
 
-    B7:
+    B63:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B8:
+    B64:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B59;
@@ -446,11 +446,11 @@ class MusicVideoContent
         CallConstructor<LastSelectedMusicConfig>(/* … */);
         if (x21 == 0) goto B59;
         if (x8 == 0) goto B59;
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B62;
 
     B58:
         UnresolvedCall();
-        goto B4;
+        goto B62;
 
     B59:
         UnresolvedCall();
@@ -506,20 +506,20 @@ class MusicVideoContent
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x21 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B7:
+    B11:
         TailCall(UnityEngine.Object.op_Equality);
 
     B8:
@@ -533,13 +533,15 @@ class MusicVideoContent
 
     private void OnDecideCallBack(MusicItemData data)
     {
-        if (x1 == 0) goto B2;
-        // cmp w8, #0
-
-    B2:
+        if (x1 == 0) goto B7;
         if (x0 == 0) goto B4;
+
+    B6:
         UnityEngine.Behaviour.set_enabled(/* … */);
         TailCall(Unresolved);
+
+    B7:
+        if (x0 != 0) goto B6;
 
     B4:
         UnresolvedCall();
@@ -569,7 +571,7 @@ class MusicVideoContent
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B19;
         MusicVideoFilterDialog.GetUnCheckedMVTypes(/* … */);
-        if (x21 == 0) goto B19;
+        if (x20 == 0) goto B19;
         UnresolvedCall();
         ApplicationLocalSettings.SaveToStorage(/* … */);
         if (w8 == 0) goto B11;
@@ -613,14 +615,14 @@ class MusicVideoContent
 
     public void UnLoad(bool ret)
     {
-        if ((w1 & (1UL << 0)) == 0) goto B2;
+        if ((w1 & (1UL << 0)) == 0) goto B7;
         return;
 
-    B2:
-        if (w8 != 0) goto B4;
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         if (x0 == 0) goto B6;
         TailCall(Sekai.OutGameController.PlayBgm);
 

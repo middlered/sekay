@@ -26,10 +26,10 @@ class StageStatus
 
     public StageStatus Copy(StageStatus src)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -302,13 +302,14 @@ class StageStatus
         CP.Serialize.SerializableValueSet.WriteSingle(/* … */);
         CP.Serialize.SerializableValueSet.WriteInt(/* … */);
         CP.Serialize.SerializableValueSet.WriteSingle(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
 
-    B5:
+    B60:
         UnresolvedCall();
-        if (w8 == 0) goto B9;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
@@ -316,7 +317,7 @@ class StageStatus
     B9:
         goto B13;
 
-    B10:
+    B62:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -328,21 +329,22 @@ class StageStatus
 
     B13:
         CP.Serialize.SerializableValueSet.WriteInt(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
 
-    B15:
+    B63:
         UnresolvedCall();
-        if (w8 == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
     B19:
-        goto B23;
+        goto B66;
 
-    B20:
+    B65:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -352,16 +354,17 @@ class StageStatus
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
+    B66:
         CP.Serialize.SerializableValueSet.WriteInt(/* … */);
         CP.Serialize.SerializableValueSet.WriteLong(/* … */);
         CP.Serialize.SerializableValueSet.WriteSingle(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
 
-    B25:
+    B67:
         UnresolvedCall();
-        if (w8 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         goto B28;
 
@@ -373,13 +376,14 @@ class StageStatus
         CP.Serialize.SerializableValueSet.WriteLong(/* … */);
         CP.Serialize.SerializableValueSet.WriteByte(/* … */);
         CP.Serialize.SerializableValueSet.WriteByte(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
 
-    B30:
+    B68:
         UnresolvedCall();
-        if (w8 == 0) goto B34;
-        if ((w9 & (1UL << 0)) != 0) goto B35;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
+        if ((w9 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B36;
         goto B37;
@@ -387,7 +391,7 @@ class StageStatus
     B34:
         goto B38;
 
-    B35:
+    B70:
         if ((w9 & (1UL << 0)) != 0) goto B37;
 
     B36:

@@ -41,12 +41,12 @@ class LipSyncExcludeShape
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -72,20 +72,20 @@ class LipSyncExcludeShape
 
     B16:
         UnresolvedCall();
-        goto B19;
-        goto B19;
-        goto B19;
+        goto B24;
+        goto B24;
+        goto B24;
 
-    B19:
+    B24:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B22;
+        if (ArmCondition.NE) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B22:
+    B27:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -136,6 +136,9 @@ class LipSyncExcludeShape
         if (ArmCondition.LT) goto B22;
         goto B17;
 
+    B24:
+        UnresolvedCall();
+
     B16:
         // cmp x23, x8
         if (ArmCondition.GE) goto B22;
@@ -146,18 +149,16 @@ class LipSyncExcludeShape
         UnityEngine.Mesh.GetBlendShapeIndex(/* … */);
         // cmn w0, #1
         if (ArmCondition.EQ) goto B16;
-        if (x8 == 0) goto B23;
+        if (x8 != 0) goto B24;
+
+    B23:
         UnresolvedCall();
-        goto B16;
 
     B21:
         if (ArmCondition.GE) goto B23;
 
     B22:
         return;
-
-    B23:
-        UnresolvedCall();
     }
 
     public void UpdateExclude()
@@ -178,12 +179,12 @@ class LipSyncExcludeShape
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:

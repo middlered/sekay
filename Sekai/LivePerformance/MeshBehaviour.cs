@@ -5,10 +5,10 @@ class MeshBehaviour
 {
     public MeshBehaviour()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.Playables.PlayableBehaviour..ctor);
     }
 
@@ -20,30 +20,37 @@ class MeshBehaviour
         UnresolvedCall();
 
     B2:
-        if ((w19 & (1UL << 31)) != 0) goto B13;
+        if ((w19 & (1UL << 31)) != 0) goto B21;
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         UnityEngine.GameObject.Find(/* … */);
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+        if (w8 == 0) goto B18;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B21;
+
+    B18:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B21;
+
+    B6:
         if (x19 == 0) goto B14;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
+        if (w8 == 0) goto B22;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        if (x19 == 0) goto B14;
+        if ((w0 & (1UL << 0)) == 0) goto B10;
 
-    B12:
+    B21:
         return Result();
 
-    B13:
+    B22:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B21;
+
+    B10:
+        if (x19 == 0) goto B14;
         return Result();
 
     B14:
@@ -57,7 +64,7 @@ class MeshBehaviour
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         goto B17;
 
     B4:
@@ -69,8 +76,9 @@ class MeshBehaviour
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B17;
 
-    B6:
-        if (w8 == 0) goto B17;
+    B24:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x0 == 0) goto B23;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B23;
@@ -79,26 +87,26 @@ class MeshBehaviour
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B23;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B13:
+    B26:
         if (w8 != 0) goto B15;
         UnresolvedCall();
 
     B15:
         // fcmp s2, s0
-        if (ArmCondition.LE) goto B18;
+        if (ArmCondition.LE) goto B27;
         goto B21;
 
     B17:
         return;
 
-    B18:
-        if (w8 != 0) goto B20;
+    B27:
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B20:
+    B28:
 
     B21:
         if (x19 == 0) goto B23;
@@ -110,10 +118,10 @@ class MeshBehaviour
 
     public override void OnBehaviourPause(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPause(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -138,10 +146,10 @@ class MeshBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B2:
+    B20:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -165,8 +173,8 @@ class MeshBehaviour
     B9:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B15;
-        if (x9 == 0) goto B17;
-        // cmp w8, #1
+        if (x8 == 0) goto B17;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B15;
 
     B13:
@@ -184,11 +192,11 @@ class MeshBehaviour
 
     public override void OnGraphStart(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnityEngine.Playables.PlayableBehaviour.OnGraphStart(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -220,12 +228,12 @@ class MeshBehaviour
 
     public override void OnPlayableCreate(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnityEngine.Playables.PlayableBehaviour.OnPlayableCreate(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -275,11 +283,11 @@ class MeshBehaviour
 
     public override void OnPlayableDestroy(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnityEngine.Playables.PlayableBehaviour.OnPlayableDestroy(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -320,7 +328,7 @@ class MeshBehaviour
     B6:
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
 
     B8:
         return;
@@ -330,9 +338,9 @@ class MeshBehaviour
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
 
-    B10:
+    B24:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         if (x0 == 0) goto B23;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B23;
@@ -341,19 +349,19 @@ class MeshBehaviour
     B14:
         if (x0 == 0) goto B23;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B17:
-        if (x20 == 0) goto B23;
+    B27:
+        if (x0 == 0) goto B23;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B23;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B21:
-        if (x19 == 0) goto B23;
+    B31:
+        if (x0 == 0) goto B23;
         TailCall(UnityEngine.Transform.set_localRotation);
 
     B23:
@@ -391,7 +399,7 @@ class MeshBehaviour
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B8;
+        goto B27;
 
     B4:
         UnresolvedCall();
@@ -400,16 +408,16 @@ class MeshBehaviour
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
+        if ((w0 & (1UL << 0)) != 0) goto B27;
 
     B6:
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B28;
 
-    B8:
+    B27:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -418,11 +426,12 @@ class MeshBehaviour
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B27;
 
-    B12:
+    B28:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B26;
         _ = UnityEngine.GameObject.transform;
         TailCall(Sekai.LivePerformance.MeshBehaviour.SetTransform);
@@ -434,19 +443,19 @@ class MeshBehaviour
         UnityEngine.Transform.SetParent(/* … */);
         if (x0 == 0) goto B26;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B20:
-        if (x20 == 0) goto B26;
+    B31:
+        if (x0 == 0) goto B26;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B26;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B24:
-        if (x19 == 0) goto B26;
+    B35:
+        if (x0 == 0) goto B26;
         TailCall(UnityEngine.Transform.set_localRotation);
 
     B26:
@@ -455,21 +464,19 @@ class MeshBehaviour
 
     private void SetTransform(Transform transform, Vector3 targetPosition, Vector3 targetScale)
     {
-        if (w8 == 0) goto B3;
-        if (x19 == 0) goto B10;
-        goto B9;
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         if (x19 == 0) goto B10;
         _ = UnityEngine.Transform.parent;
-        if (w8 == 0) goto B6;
-        goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+
+    B13:
+        if (x19 != 0) goto B9;
+        goto B10;
 
     B6:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Transform.lossyScale;
-
-    B8:
+        if (x19 == 0) goto B10;
 
     B9:
         UnityEngine.Transform.set_localScale(/* … */);

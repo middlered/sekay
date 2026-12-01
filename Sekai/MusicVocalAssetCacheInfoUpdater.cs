@@ -80,10 +80,10 @@ class MusicVocalAssetCacheInfoUpdater
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B88;
         UnresolvedCall();
 
-    B15:
+    B88:
         CP.LogUtility.WriteLog(/* … */);
 
     B16:

@@ -29,7 +29,7 @@ class MysekaiActionButtonsView
 
     public MysekaiActionButtonBase GetView(PlayerActionButtonType actionButtonType)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -51,26 +51,26 @@ class MysekaiActionButtonsView
 
     public void HideActionButtonIgnoreAddButtons(List<PlayerActionButtonType> addButtonTypes)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B13;
+    B14:
+        if (x22 == 0) goto B13;
         // cmp w8, #1
         if (x19 == 0) goto B10;
         if (ArmCondition.LT) goto B11;
         goto B7;
 
-    B6:
-        // cmp w22, w8
+    B17:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B11;
 
     B7:
         if (x20 == 0) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B17;
         CallIndirect(x9);
-        goto B6;
+        goto B17;
 
     B10:
         if (ArmCondition.GE) goto B12;
@@ -180,11 +180,11 @@ class MysekaiActionButtonsView
 
     public void ShowAddButtonOnly(List<PlayerActionButtonType> modelAddButtonTypes)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B12;
+    B13:
+        if (x22 == 0) goto B12;
         // cmp w8, #1
         if (x19 == 0) goto B9;
         if (ArmCondition.LT) goto B10;
@@ -193,7 +193,7 @@ class MysekaiActionButtonsView
         if (x20 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         CallIndirect(x9);
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B6;
         goto B10;
 
@@ -231,26 +231,26 @@ class MysekaiActionButtonsView
 
     public void UpdateAddButtons(List<PlayerActionButtonType> addButtonTypes)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B13;
+    B14:
+        if (x22 == 0) goto B13;
         // cmp w8, #1
         if (x19 == 0) goto B10;
         if (ArmCondition.LT) goto B11;
         goto B7;
 
-    B6:
-        // cmp w22, w8
+    B17:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B11;
 
     B7:
         if (x20 == 0) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B17;
         CallIndirect(x9);
-        goto B6;
+        goto B17;
 
     B10:
         if (ArmCondition.GE) goto B12;

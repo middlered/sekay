@@ -3,7 +3,7 @@ namespace Sekai.Extensions;
 
 class GameObjectExtensions
 {
-    Il2CppObject* Sekai_Extensions_GameObjectExtensions__GetComponentOrAdd_object_ (UnityEngine_GameObject_o* obj, System_Type_o* type, const MethodInfo_1C74D8C* method) // Native signature
+    Il2CppObject* Sekai_Extensions_GameObjectExtensions__GetComponentOrAdd_object_ (UnityEngine_GameObject_o* obj, System_Type_o* type, const MethodInfo_4379D04* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -68,7 +68,7 @@ class GameObjectExtensions
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_Extensions_GameObjectExtensions__GetComponentOrAdd_object_ (UnityEngine_GameObject_o* obj, const MethodInfo_1C74CB4* method) // Native signature
+    Il2CppObject* Sekai_Extensions_GameObjectExtensions__GetComponentOrAdd_object_ (UnityEngine_GameObject_o* obj, const MethodInfo_4379C2C* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -99,13 +99,13 @@ class GameObjectExtensions
 
     public static void RemoveComponentIfExists<T>(GameObject obj)
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B15;
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B15;
         UnresolvedCall();
 
-    B3:
-        if (x19 == 0) goto B11;
+    B15:
+        if (x0 == 0) goto B11;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -209,21 +209,21 @@ class GameObjectExtensions
     B30:
         UnresolvedCall();
         if (x0 == 0) goto B38;
-        if (x9 == 0) goto B35;
+        if (x9 == 0) goto B57;
 
     B33:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B36;
         if (ArmCondition.NE) goto B33;
 
-    B35:
+    B57:
         UnresolvedCall();
-        goto B37;
+        goto B58;
 
     B36:
 
-    B37:
-        CallIndirect(x8);
+    B58:
+        CallIndirect(x9);
 
     B38:
         if (x19 != 0) goto B46;

@@ -20,7 +20,7 @@ class CheerfulResultTop
 
     public UniTask PlayResultAnimation(CancellationToken ctx)
     {
-        // Async MoveNext: 1480 bytes, 73 blocks, 22 conditional branches.
+        // Async MoveNext: 1472 bytes, 73 blocks, 22 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x3
@@ -30,11 +30,11 @@ class CheerfulResultTop
         // Async call: Sekai.Result.ResultScreenBase.SetActive x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x4
-        // Generated implementations: 2, 1492 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1484 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -45,7 +45,7 @@ class CheerfulResultTop
 
     public UniTask PlayResultTopOutAnimation(CancellationToken ctx)
     {
-        // Async MoveNext: 1356 bytes, 89 blocks, 35 conditional branches.
+        // Async MoveNext: 1300 bytes, 86 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.CheerfulCarnival.CheerfulCarnivalLiveResultGaugeView.PlayTeamResultGaugeOutAnimation x1
@@ -53,11 +53,11 @@ class CheerfulResultTop
         // Async call: Sekai.Result.ResultScreenBase.SetActive x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 2, 1368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1312 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -75,11 +75,11 @@ class CheerfulResultTop
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 3, 1032 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1028 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -90,15 +90,15 @@ class CheerfulResultTop
 
     private UniTask PlayTeamResultAnimation(CancellationToken ctx)
     {
-        // Async MoveNext: 1088 bytes, 72 blocks, 31 conditional branches.
+        // Async MoveNext: 1044 bytes, 69 blocks, 28 conditional branches.
         // Async call: Sekai.CheerfulCarnival.CheerfulCarnivalLiveResultGaugeView.PlayOneShotAsync x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1056 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

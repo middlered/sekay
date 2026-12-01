@@ -11,10 +11,10 @@ class LimitedTitleLocalCacheData
 
     public static void DeleteCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -38,12 +38,12 @@ class LimitedTitleLocalCacheData
 
     B6:
         PersistentDataUtility.Load<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B8;
+        if (x19 != 0) goto B9;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
         return Result();
     }
@@ -56,10 +56,10 @@ class LimitedTitleLocalCacheData
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }

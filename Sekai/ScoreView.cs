@@ -10,10 +10,10 @@ class ScoreView
 
     public float CalculateGaugeProgress(LiveScore score)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Live.ScoreGaugeCalculator.CalculateGaugeProgress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -76,14 +76,14 @@ class ScoreView
         UnresolvedCall();
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B24:
+    B29:
         ColorUtility.Create(/* … */);
         ColorUtility.Create(/* … */);
         NumberView.Setup(/* … */);
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
     B26:
@@ -108,7 +108,7 @@ class ScoreView
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<CP.TweenMove>(/* … */);
-        if (x21 == 0) goto B16;
+        if (x22 == 0) goto B16;
         CP.TweenMove.Move(/* … */);
         if (x20 == 0) goto B16;
         if (x0 == 0) goto B7;
@@ -120,7 +120,7 @@ class ScoreView
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<CP.TweenFloat>(/* … */);
-        if (x21 == 0) goto B16;
+        if (x22 == 0) goto B16;
         CP.Tween.SetEasing(/* … */);
         if (x0 == 0) goto B11;
         UnresolvedCall();
@@ -217,14 +217,14 @@ class ScoreView
     private void UpdateAddNumberAlpha(float alpha)
     {
         if (x0 == 0) goto B25;
-        // fcmp s8, s1
-        // fcmp s8, #0.0
-        // fcmp s1, s0
+        // fcmp s0, s2
+        // fcmp s0, #0.0
+        // fcmp s2, s1
         if (ArmCondition.EQ) goto B12;
-        if (x8 == 0) goto B25;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B11;
-        // cmp x9, #2
+        if (x9 == 0) goto B25;
+        // cmp w10, #1
+        if (ArmCondition.LT) goto B30;
+        // cmp x8, #2
         if (ArmCondition.HS) goto B6;
         goto B9;
 
@@ -232,27 +232,27 @@ class ScoreView
 
     B7:
         if (ArmCondition.NE) goto B7;
-        if (x11 == 0) goto B11;
+        if (x11 == 0) goto B30;
 
     B9:
 
     B10:
         if (ArmCondition.NE) goto B10;
 
-    B11:
+    B30:
         NumberView.UpdateColor(/* … */);
 
     B12:
         if (x0 == 0) goto B25;
-        // fcmp s8, s1
-        // fcmp s8, #0.0
+        // fcmp s0, s2
+        // fcmp s0, #0.0
         // fcmp s1, s0
         if (ArmCondition.NE) goto B15;
         return;
 
     B15:
         if (x8 == 0) goto B25;
-        // cmp w9, #1
+        // cmp w10, #1
         if (ArmCondition.LT) goto B24;
         // cmp x9, #2
         if (ArmCondition.HS) goto B19;
@@ -315,13 +315,14 @@ class ScoreView
     B17:
         // cmp w19, #1
         if (ArmCondition.LT) goto B34;
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
     B20:
         if (x21 == 0) goto B30;
         UnityEngine.Transform.set_localScale(/* … */);
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if (x0 == 0) goto B30;
         _ = UnityEngine.Transform.localScale;
         if (x0 == 0) goto B30;

@@ -18,7 +18,7 @@ class MCData
     public override List<string> GetDownloadAssetBundleNameList()
     {
         // Generated implementations: 7, 552 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B433;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -69,26 +69,22 @@ class MCData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B433:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 == 0) goto B5;
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B6;
+        if (w8 != 0) goto B434;
+        UnresolvedCall();
 
-    B4:
+    B434:
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B436;
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
 
-    B5:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B4;
-
-    B6:
-        if (w8 != 0) goto B8;
+    B436:
+        if (w8 != 0) goto B438;
         UnresolvedCall();
 
-    B8:
+    B438:
         AssetBundleNames.GetVirtualLivePerformerSeBundleName(/* … */);
         if (x19 == 0) goto B341;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
@@ -104,21 +100,21 @@ class MCData
         Core.VirtualLive.MasterOfCeremonyData.GetEventArray(/* … */);
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B341;
-        if (x9 == 0) goto B18;
+        if (x9 == 0) goto B440;
 
     B16:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B16;
 
-    B18:
+    B440:
         UnresolvedCall();
-        goto B20;
+        goto B441;
 
     B19:
 
-    B20:
-        CallIndirect(x8);
+    B441:
+        CallIndirect(x9);
 
     B21:
         if (x21 == 0) goto B327;
@@ -186,46 +182,50 @@ class MCData
     B48:
         if (x21 != 0) goto B346;
         // cmp w23, #6
-        if (ArmCondition.EQ) goto B51;
+        if (ArmCondition.EQ) goto B442;
         if (w23 != 0) goto B326;
 
-    B51:
+    B442:
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B54;
-        if (x22 != 0) goto B58;
-        goto B55;
+        if (w9 == 0) goto B445;
+        if (x21 == 0) goto B446;
 
-    B54:
+    B444:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B449;
+        goto B341;
+
+    B445:
         UnresolvedCall();
-        if (x22 != 0) goto B58;
+        if (x21 != 0) goto B444;
 
-    B55:
-        if (w9 != 0) goto B57;
+    B446:
+        if (w10 != 0) goto B448;
         UnresolvedCall();
 
-    B57:
+    B448:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B58:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B341;
-        if (x9 == 0) goto B63;
+
+    B449:
+        if (x9 == 0) goto B450;
 
     B61:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B64;
         if (ArmCondition.NE) goto B61;
 
-    B63:
+    B450:
         UnresolvedCall();
-        goto B65;
+        goto B451;
 
     B64:
 
-    B65:
-        CallIndirect(x8);
+    B451:
+        CallIndirect(x9);
 
     B66:
         if (x21 == 0) goto B330;
@@ -318,21 +318,21 @@ class MCData
     B103:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B341;
-        if (x9 == 0) goto B108;
+        if (x9 == 0) goto B453;
 
     B106:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B109;
         if (ArmCondition.NE) goto B106;
 
-    B108:
+    B453:
         UnresolvedCall();
-        goto B110;
+        goto B454;
 
     B109:
 
-    B110:
-        CallIndirect(x8);
+    B454:
+        CallIndirect(x9);
 
     B111:
         if (x21 == 0) goto B333;
@@ -421,21 +421,21 @@ class MCData
     B147:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B341;
-        if (x9 == 0) goto B152;
+        if (x9 == 0) goto B456;
 
     B150:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B153;
         if (ArmCondition.NE) goto B150;
 
-    B152:
+    B456:
         UnresolvedCall();
-        goto B154;
+        goto B457;
 
     B153:
 
-    B154:
-        CallIndirect(x8);
+    B457:
+        CallIndirect(x9);
 
     B155:
         if (x21 == 0) goto B336;
@@ -503,43 +503,53 @@ class MCData
     B182:
         if (x21 != 0) goto B346;
         // cmp w23, #0x12
-        if (ArmCondition.EQ) goto B185;
+        if (ArmCondition.EQ) goto B458;
         if (w23 != 0) goto B326;
 
-    B185:
+    B458:
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B187;
+        if (w8 == 0) goto B462;
+        if (x1 == 0) goto B463;
+
+    B460:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B465;
+        goto B341;
+
+    B462:
+        UnresolvedCall();
+        if (x1 != 0) goto B460;
+
+    B463:
+        if (w9 != 0) goto B464;
         UnresolvedCall();
 
-    B187:
-        if (x22 != 0) goto B191;
-        if (w9 != 0) goto B190;
-        UnresolvedCall();
-
-    B190:
+    B464:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B191:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B341;
-        if (x9 == 0) goto B196;
+
+    B465:
+        if (x9 == 0) goto B466;
 
     B194:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B197;
+        if (ArmCondition.EQ) goto B468;
         if (ArmCondition.NE) goto B194;
 
-    B196:
+    B466:
         UnresolvedCall();
-        goto B198;
+        CallIndirect(x9);
+        if (x0 != 0) goto B199;
+        goto B218;
 
-    B197:
-
-    B198:
-        CallIndirect(x8);
+    B468:
+        CallIndirect(x9);
         if (x0 == 0) goto B218;
+
+    B199:
 
     B200:
         if (x9 == 0) goto B204;
@@ -558,7 +568,7 @@ class MCData
     B206:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B219;
-        if (x21 == 0) goto B340;
+        if (x21 == 0) goto B339;
         if (x9 == 0) goto B212;
 
     B210:
@@ -574,7 +584,7 @@ class MCData
 
     B214:
         CallIndirect(x8);
-        if (x0 == 0) goto B339;
+        if (x0 == 0) goto B340;
         if (w8 != 0) goto B217;
         UnresolvedCall();
 
@@ -631,21 +641,21 @@ class MCData
     B236:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B341;
-        if (x9 == 0) goto B241;
+        if (x9 == 0) goto B470;
 
     B239:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B242;
         if (ArmCondition.NE) goto B239;
 
-    B241:
+    B470:
         UnresolvedCall();
-        goto B243;
+        goto B471;
 
     B242:
 
-    B243:
-        CallIndirect(x8);
+    B471:
+        CallIndirect(x9);
 
     B244:
         if (x21 == 0) goto B342;
@@ -749,21 +759,21 @@ class MCData
     B286:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B341;
-        if (x9 == 0) goto B291;
+        if (x9 == 0) goto B473;
 
     B289:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B292;
         if (ArmCondition.NE) goto B289;
 
-    B291:
+    B473:
         UnresolvedCall();
-        goto B293;
+        goto B474;
 
     B292:
 
-    B293:
-        CallIndirect(x8);
+    B474:
+        CallIndirect(x9);
 
     B294:
         if (x20 == 0) goto B345;
@@ -993,7 +1003,7 @@ class MCData
     B391:
         UnresolvedCall();
         goto B432;
-        goto B427;
+        goto B475;
         goto B410;
         goto B410;
         goto B410;
@@ -1030,11 +1040,11 @@ class MCData
     B414:
         UnresolvedCall();
         goto B432;
-        goto B427;
-        goto B427;
-        goto B427;
-        goto B427;
-        goto B427;
+        goto B475;
+        goto B475;
+        goto B475;
+        goto B475;
+        goto B475;
         goto B421;
 
     B421:
@@ -1048,17 +1058,17 @@ class MCData
     B425:
         UnresolvedCall();
         goto B432;
-        goto B427;
+        goto B475;
 
-    B427:
+    B475:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B431;
+        if (ArmCondition.NE) goto B477;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B41;
         goto B48;
 
-    B431:
+    B477:
         UnresolvedCall();
 
     B432:
@@ -1068,7 +1078,7 @@ class MCData
 
     public override void Setup()
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1101,10 +1111,10 @@ class MCData
     B5:
         AssetBundleNames.GetVirtualLivePerformerScenarioBundleName(/* … */);
         if (x8 == 0) goto B29;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B8:
+    B32:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B12;
@@ -1124,43 +1134,43 @@ class MCData
     B13:
         if (x0 == 0) goto B29;
         Core.VirtualLive.MasterOfCeremonyData.GetEventArray(/* … */);
-        if (w8 == 0) goto B17;
-        if (x21 != 0) goto B21;
-        goto B18;
+        if (w9 == 0) goto B35;
+        if (x1 != 0) goto B39;
+        goto B36;
 
-    B17:
+    B35:
         UnresolvedCall();
-        if (x21 != 0) goto B21;
+        if (x1 != 0) goto B39;
 
-    B18:
-        if (w9 != 0) goto B20;
+    B36:
+        if (w10 != 0) goto B38;
         UnresolvedCall();
 
-    B20:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B39:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B24;
-        if (x21 != 0) goto B28;
-        goto B25;
+        if (w8 == 0) goto B42;
+        if (x1 != 0) goto B45;
+        goto B43;
 
-    B24:
+    B42:
         UnresolvedCall();
-        if (x21 != 0) goto B28;
+        if (x1 != 0) goto B45;
 
-    B25:
-        if (w9 != 0) goto B27;
+    B43:
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B27:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B28:
+    B45:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);

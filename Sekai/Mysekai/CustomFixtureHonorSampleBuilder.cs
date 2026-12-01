@@ -10,7 +10,7 @@ class CustomFixtureHonorSampleBuilder
 
     public override UniTask Build(CancellationToken token)
     {
-        // Async MoveNext: 1876 bytes, 96 blocks, 32 conditional branches.
+        // Async MoveNext: 1872 bytes, 96 blocks, 32 conditional branches.
         // Async call: Sekai.AssetBundleNames.GetMysekaiCustomFixtureAttachName x2
         // Async call: Sekai.Mysekai.CustomFixtureBuilderBase.GetWallRotateTransform x1
         // Async call: Sekai.Mysekai.CustomFixtureBuilderBase.InstantiateAttachModel x2
@@ -20,11 +20,11 @@ class CustomFixtureHonorSampleBuilder
         // Async call: Sekai.Mysekai.FixtureController.SetupCustomFixtureView x1
         // Async call: System.String.Concat x2
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 2, 1888 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1884 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -30,11 +30,12 @@ class ActionSetAreaItem
     public bool IsSame(int categoryId, string animatonName, bool isLoop)
     {
         // cmp w8, w1
-        if (ArmCondition.NE) goto B2;
+        if (ArmCondition.NE) goto B6;
         System.String.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B3;
+        return Result();
 
-    B2:
+    B6:
         return Result();
 
     B3:

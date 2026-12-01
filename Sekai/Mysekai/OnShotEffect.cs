@@ -27,7 +27,8 @@ class OnShotEffect
 
     private void Update()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (x0 == 0) goto B9;
         _ = UnityEngine.ParticleSystem.isPlaying;
         if ((w0 & (1UL << 0)) == 0) goto B4;

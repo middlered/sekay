@@ -5,8 +5,7 @@ class MultiEventResultState
 {
     public MultiEventResultState(ScreenLayerMultiLiveResult result)
     {
-        CallConstructor<System.Object>(/* … */);
-        TailCall(Unresolved);
+        TailCall(Sekai.Result.State.MultiResultBaseState..ctor);
     }
 
     public override void Dispose()
@@ -22,13 +21,16 @@ class MultiEventResultState
         ScreenLayerLiveResultBase.SetActiveOverlayButton(/* … */);
         if (x0 == 0) goto B7;
         ScreenLayerLiveResultBase.SetActiveMusicAchievementButton(/* … */);
-        if (x0 == 0) goto B7;
-        if (w8 == 0) goto B10;
+        if (x8 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B14;
         DialogUtility.ShowLiveResultEventMaintenanceDialog(/* … */);
-        if (x0 == 0) goto B7;
+        if (x8 == 0) goto B7;
 
-    B10:
-        Result.ScreenLayerMultiLiveResult.ShowEventBreakTimeGauge(/* … */);
+    B14:
+        if (x9 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        EventBreakTimeController.ShowGaugeWithRefresh(/* … */);
         TailCall(Sekai.Result.State.MultiResultBaseState.OnEnter);
 
     B7:
@@ -37,26 +39,26 @@ class MultiEventResultState
 
     public override void OnExit()
     {
-        CallIndirect(x9);
-        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+        TailCall(Sekai.Result.State.MultiResultBaseState.OnExit);
     }
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1784 bytes, 117 blocks, 49 conditional branches.
+        // Async MoveNext: 1628 bytes, 111 blocks, 44 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
-        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.SetActiveToEventTopButton x1
-        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.ShowDialogIfEventBreakPointMaxed x1
+        // Async call: Sekai.Result.State.MultiResultBaseState.OnFinishStartAnimationAsync x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveProgressButton x1
+        // Async call: Sekai.ScreenLayerLiveResultBase.ShowDialogIfEventBreakPointMaxed x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowInheritLimitStartDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowRewardDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.UpdateProgressButtonText x1
-        // Generated implementations: 2, 1796 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: Sekai.UI.CustomButton.SetActive x1
+        // Generated implementations: 2, 1640 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -65,10 +67,10 @@ class MultiEventResultState
 
     protected override void OnNextProgress()
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.Result.ScreenLayerMultiLiveResult.OnEventResultEnd);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.Result.ScreenLayerMultiLiveResult.CheckPrivateRoom);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -79,15 +81,15 @@ class MultiEventResultState
 
     protected override UniTaskVoid PlayStartAnimationAsync(CancellationToken token)
     {
-        // Async MoveNext: 1188 bytes, 78 blocks, 34 conditional branches.
+        // Async MoveNext: 1152 bytes, 75 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.Result.EventResult.PlayStartAnimation x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
-        // Generated implementations: 2, 1200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

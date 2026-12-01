@@ -65,31 +65,31 @@ class TrainingCategoryVoicePageModel
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B13;
+        if (x19 == 0) goto B11;
         _ = MasterCharacterArchiveVoiceModel.GameCharacterId;
-        if (x20 == 0) goto B13;
+        if (x20 == 0) goto B11;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         _ = MasterCharacterArchiveVoiceModel.ExistsUnitType;
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B8;
+        goto B14;
 
     B6:
-        if (x20 == 0) goto B13;
+        if (x20 == 0) goto B11;
 
-    B8:
+    B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = MasterCharacterArchiveVoiceModel.GameCharacterId;
         System.Enum.ToString(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B11;
         MasterDataManager.GetMasterCharacter2D(/* … */);
         UnresolvedCall();
         CallConstructor<Character2DModel>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x21 == 0) goto B11;
         _ = Character2DModel.AssetName;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B12:
+    B17:
         AssetBundleNames.GetSystemVoiceBundleName(/* … */);
         _ = MasterCharacterArchiveVoiceModel.AssetName;
         UnresolvedCall();
@@ -105,7 +105,7 @@ class TrainingCategoryVoicePageModel
         UnresolvedCall();
         return Result();
 
-    B13:
+    B11:
         UnresolvedCall();
     }
 
@@ -158,14 +158,14 @@ class TrainingCategoryVoicePageModel
 
     private VoicePageTrainingCellViewData CreateViewData(MasterCharacterArchiveVoiceModel voiceModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B17;
+    B20:
+        if (x1 == 0) goto B17;
         // cmp w8, #6
         if (ArmCondition.NE) goto B5;
         TailCall(Sekai.CharacterArchive.State.TrainingCategoryVoicePageModel.CreatePracticeViewData);
@@ -212,7 +212,7 @@ class TrainingCategoryVoicePageModel
 
     private IReadOnlyList<VoicePageTrainingCellViewData> CreateViewDataList(IReadOnlyList<MasterCharacterArchiveVoiceModel> voiceModels)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -262,27 +262,23 @@ class TrainingCategoryVoicePageModel
 
     B7:
         UnresolvedCall();
-        goto B9;
+        goto B17;
 
     B8:
 
-    B9:
+    B17:
         CallIndirect(x8);
-        if (w8 == 0) goto B12;
-        if (w8 != 0) goto B15;
-        goto B13;
-
-    B12:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
-
-    B13:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B15:
-        // fcmp s1, s0
+    B10:
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        // fcmp s0, s1
         // cmp w8, #0
         TailCall(System.Math.Max);
 
@@ -424,17 +420,18 @@ class TrainingCategoryVoicePageModel
 
     private bool IsMatchUnitTypeFilter(VoicePageTrainingCellViewData viewData)
     {
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x1 == 0) goto B9;
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
         if (x8 == 0) goto B9;
-        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B9;
-        // cmp w20, w8
+        // cmp w19, w8
         return Result();
 
     B8:

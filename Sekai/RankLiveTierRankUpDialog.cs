@@ -75,11 +75,11 @@ class RankLiveTierRankUpDialog
         DialogBase.OpenPreprocess(/* … */);
         if (x0 == 0) goto B20;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B5:
-        if (x20 == 0) goto B20;
+    B24:
+        if (x0 == 0) goto B20;
         UnityEngine.Transform.set_localScale(/* … */);
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Inequality(/* … */);

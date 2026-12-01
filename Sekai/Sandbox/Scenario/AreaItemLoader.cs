@@ -10,7 +10,7 @@ class AreaItemLoader
 
     private Dictionary<int, UserArea> CreateAreaItemMap(int areaId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -164,24 +164,24 @@ class AreaItemLoader
 
     B51:
         UnresolvedCall();
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
 
-    B59:
+    B64:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B63;
+        if (ArmCondition.NE) goto B66;
         UnresolvedCall();
         UnresolvedCall();
         if (x23 != 0) goto B32;
         goto B39;
 
-    B63:
+    B66:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -219,12 +219,12 @@ class AreaItemLoader
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B49;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B77:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -233,12 +233,12 @@ class AreaItemLoader
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B78:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -357,33 +357,33 @@ class AreaItemLoader
 
     B57:
         UnresolvedCall();
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
 
-    B73:
+    B79:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B76;
+        if (ArmCondition.NE) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B50;
         UnresolvedCall();
 
-    B76:
+    B82:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -391,10 +391,10 @@ class AreaItemLoader
 
     public void Unload()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.AreaItemController.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

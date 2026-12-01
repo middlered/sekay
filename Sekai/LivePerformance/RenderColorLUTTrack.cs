@@ -38,21 +38,21 @@ class RenderColorLUTTrack
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B50;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B61;
 
     B5:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B8;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B61:
         UnresolvedCall();
-        goto B9;
+        goto B62;
 
     B8:
 
-    B9:
-        CallIndirect(x8);
+    B62:
+        CallIndirect(x9);
 
     B10:
         if (x24 == 0) goto B47;
@@ -161,20 +161,20 @@ class RenderColorLUTTrack
 
     B51:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
 
-    B55:
+    B63:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         if (x25 != 0) goto B27;
         goto B34;
 
-    B59:
+    B65:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

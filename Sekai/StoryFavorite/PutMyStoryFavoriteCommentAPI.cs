@@ -20,7 +20,7 @@ class PutMyStoryFavoriteCommentAPI
 
     public override string Execute(APICore<A, B>.OnAPIEventHandler onCallBackResponse)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -28,8 +28,8 @@ class PutMyStoryFavoriteCommentAPI
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B4;
+    B10:
+        if (x1 == 0) goto B4;
         CallIndirect(x9);
 
     B4:

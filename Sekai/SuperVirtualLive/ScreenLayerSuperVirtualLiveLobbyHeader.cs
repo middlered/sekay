@@ -90,16 +90,6 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         if (ArmCondition.NE) goto B16;
         SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.ChangeToShopHeader(/* … */);
         _ = SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.IsCheerfulCarnivalAnnounceButtonVisible;
-        if (w0 != 0) goto B18;
-
-    B15:
-        return;
-
-    B16:
-        SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.IsShowPrivateRoomContent(/* … */);
-        if (x20 == 0) goto B21;
-        UnityEngine.GameObject.SetActive(/* … */);
-        _ = SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.IsCheerfulCarnivalAnnounceButtonVisible;
         if (w0 == 0) goto B15;
 
     B18:
@@ -107,6 +97,16 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B21;
         TailCall(UnityEngine.GameObject.SetActive);
+
+    B16:
+        SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.IsShowPrivateRoomContent(/* … */);
+        if (x20 == 0) goto B21;
+        UnityEngine.GameObject.SetActive(/* … */);
+        _ = SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.IsCheerfulCarnivalAnnounceButtonVisible;
+        if (w0 != 0) goto B18;
+
+    B15:
+        return;
 
     B21:
         UnresolvedCall();
@@ -180,10 +180,10 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         TweenBase.Refresh(/* … */);
         if (x8 == 0) goto B15;
         if (x9 == 0) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B14:
+    B16:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -197,81 +197,56 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
 
     private bool IsShowPrivateRoomContent()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B24;
-        if ((w8 & (1UL << 0)) == 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B21:
+    B38:
+        _ = SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.IsPrivateRoom;
+        if (w0 == 0) goto B41;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B30;
+        ScreenManager.GetCurrentUIScreenType(/* … */);
+        // cmp w0, #0xca
+        if (ArmCondition.NE) goto B42;
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B30;
+        ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B15;
-
-    B22:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B26;
+        if ((w0 & (1UL << 0)) == 0) goto B16;
 
     B12:
 
-    B23:
+    B41:
         return Result();
 
-    B24:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B21;
-
-    B25:
-        UnresolvedCall();
-        if (w8 != 0) goto B22;
+    B42:
+        // cmn w8, #2
+        // cmp w0, #0x59
+        // ccmp w0, w9, #4, ne
+        // cmp w0, #0x5f
+        return Result();
 
     B15:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
 
-    B26:
-        if (x8 == 0) goto B18;
-        if (x0 == 0) goto B23;
-        _ = SuperVirtualLive.RoomBase.MyPlayerIsPurePrivateRoomMember;
-        if (w0 == 0) goto B23;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B18;
-        ScreenManager.GetCurrentUIScreenType(/* … */);
-        // cmp w0, #0xca
-        if (ArmCondition.NE) goto B32;
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B18;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
-        return Result();
-
-    B32:
-        // cmp w0, #0x5f
-        if (ArmCondition.LE) goto B35;
-        // cmn w8, #2
-        return Result();
-
     B16:
-        if (x19 == 0) goto B18;
+        if (x19 == 0) goto B30;
         TailCall(Sekai.ScreenLayerCollectionGachaSpinAnimation.IsShowPrivateRoomContent);
 
-    B35:
-        // cmp w0, #0x59
-        // ccmp w0, w8, #4, ne
-        return Result();
-
-    B18:
+    B30:
         UnresolvedCall();
     }
 
@@ -326,7 +301,6 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
     B2:
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B14;
-        // cmp w21, #0
         ApplicationLocalSettings.SaveToStorage(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -334,20 +308,19 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
 
     B5:
         if (x0 == 0) goto B14;
-        // cmp w21, #0
+        // cmp w20, #0
         AtlasImage.set_SpriteName(/* … */);
         if (x8 == 0) goto B14;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B20;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
 
     B9:
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
-        // cmp w21, #0
         TailCall(Sekai.ScreenLayerCheerfulCarnivalAnnounce.UpdateVisible);
 
-    B12:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
@@ -388,7 +361,7 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
 
     private void OnChangeUserAvatar()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -548,7 +521,7 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         if (x8 == 0) goto B39;
         if (x9 == 0) goto B39;
         // cmp w9, #4
-        if (ArmCondition.NE) goto B22;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         CallConstructor<UserInvitationOptionVirtualLive>(/* … */);
         if (x8 == 0) goto B39;
@@ -566,18 +539,16 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
     B21:
         return;
 
-    B22:
+    B44:
         UnresolvedCall();
         CallConstructor<UserInvitationOptionVirtualLive>(/* … */);
-        if (w22 == 0) goto B30;
+        if ((w22 & (1UL << 0)) == 0) goto B30;
         if (x8 == 0) goto B39;
         if (x0 == 0) goto B39;
         if (x8 == 0) goto B39;
         if (x21 == 0) goto B39;
         if (x8 == 0) goto B39;
-        SuperVirtualLive.RoomBase.GetPrivateRoomNumber(/* … */);
-        if (x8 != 0) goto B36;
-        goto B39;
+        goto B47;
 
     B30:
         if (x8 == 0) goto B39;
@@ -585,10 +556,10 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         if (x8 == 0) goto B39;
         if (x21 == 0) goto B39;
         if (x8 == 0) goto B39;
+
+    B47:
         SuperVirtualLive.RoomBase.GetPrivateRoomNumber(/* … */);
         if (x8 == 0) goto B39;
-
-    B36:
         if (x8 == 0) goto B39;
         InvitationUtility.SerializeInviteOptionData<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B39;
@@ -643,14 +614,14 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -670,10 +641,10 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
 
     private void OnExitSetting()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -709,19 +680,19 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         UnresolvedCall();
         if (x0 == 0) goto B9;
         UnresolvedCall();
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B14;
 
     B9:
         UnresolvedCall();
 
     B10:
 
-    B11:
+    B14:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         TailCall(Sekai.UserDataManager.remove_OnUpdateUserInformation);
 
     B13:
@@ -758,7 +729,7 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         UserDataManager.add_OnUpdateUserInformation(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -865,7 +836,8 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         if (x0 == 0) goto B14;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B14;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         SuperVirtualLive.LobbyRoomBase.PublishRoom(/* … */);
@@ -881,10 +853,10 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
 
     public void SetActivePrivateRoomContent(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -931,7 +903,7 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         // cmp w21, #0
         AtlasImage.set_SpriteName(/* … */);
         if (x8 == 0) goto B27;
-        if (w8 == 0) goto B18;
+        if (w9 == 0) goto B30;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B19;
         goto B22;
@@ -945,7 +917,7 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         if (x0 == 0) goto B27;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B18:
+    B30:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B22;
@@ -953,7 +925,6 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
     B19:
         if (x8 == 0) goto B27;
         if (x0 == 0) goto B27;
-        // cmp w8, #0
         ScreenLayerCheerfulCarnivalAnnounce.UpdateVisible(/* … */);
 
     B22:
@@ -988,10 +959,10 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         if (x8 == 0) goto B36;
         if (x0 == 0) goto B36;
         SuperVirtualLive.RoomBase.GetPrivateRoomNumber(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
-    B9:
+    B41:
         VirtualLiveUtility.PrivateNumberToString(/* … */);
         if (x20 == 0) goto B36;
         CallIndirect(x9);
@@ -999,7 +970,8 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         if (x0 == 0) goto B36;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B36;
-        if (w8 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         if (x8 == 0) goto B36;
         if (x0 == 0) goto B36;
         _ = SuperVirtualLive.RoomBase.IsPrivateRoomPublished;
@@ -1108,17 +1080,17 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
 
     private UniTask StartSecondTextAnimation(float textWidth)
     {
-        // Async MoveNext: 1256 bytes, 77 blocks, 32 conditional branches.
+        // Async MoveNext: 1200 bytes, 74 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.TweenBase.Refresh x1
         // Async call: Sekai.UI.CustomTextMesh.SetActive x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1348 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1292 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1162,19 +1134,19 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
 
     public bool get_EnableAvaterSettings()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_EnableScreenShot()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenShotCameraController.get_EnableScreenShot);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1185,8 +1157,8 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
-        goto B18;
+        if ((w0 & (1UL << 0)) == 0) goto B24;
+        goto B11;
 
     B4:
         UnresolvedCall();
@@ -1195,38 +1167,15 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
-
-    B13:
-        if (x20 == 0) goto B12;
-        if (x8 == 0) goto B18;
-        if (x8 == 0) goto B12;
-        // cmp w8, #3
-        if (ArmCondition.NE) goto B18;
-        if ((w8 & (1UL << 0)) == 0) goto B19;
-        if (w8 == 0) goto B20;
-
-    B16:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B21;
-        goto B11;
-
-    B18:
-        return Result();
-
-    B19:
-        UnresolvedCall();
-        if (w8 != 0) goto B16;
-
-    B20:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
 
-    B21:
+    B24:
         if (x8 == 0) goto B12;
-        if (x0 == 0) goto B11;
-        _ = SuperVirtualLive.RoomBase.MyPlayerIsPurePrivateRoomMember;
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B12;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B11;
+        _ = SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.IsPrivateRoom;
         return Result();
 
     B11:
@@ -1244,7 +1193,7 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B17;
+        goto B24;
 
     B4:
         UnresolvedCall();
@@ -1253,14 +1202,25 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
+        if ((w0 & (1UL << 0)) != 0) goto B24;
 
     B6:
         if (x8 == 0) goto B14;
-        if (x0 == 0) goto B17;
-        TailCall(Sekai.SuperVirtualLive.RoomBase.get_MyPlayerIsPurePrivateRoomMember);
+        if (x19 == 0) goto B24;
+        _ = CP.Realtime.Room.MyPlayer;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B17:
+    B22:
+        if (x20 == 0) goto B24;
+        if (x0 == 0) goto B14;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w9, #1
+        // ccmp w8, #1, #0, eq
+        return Result();
+
+    B24:
         return Result();
 
     B14:
@@ -1309,28 +1269,28 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
 
     public void set_EnableAvaterSettings(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_EnablePaidJewelIcon(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_EnableScreenShot(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenShotCameraController.set_EnableScreenShot);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

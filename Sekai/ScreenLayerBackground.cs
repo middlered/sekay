@@ -84,30 +84,50 @@ class ScreenLayerBackground
 
     public void HideBackground(Action<CrossFader.FinishedStatus> onFinished)
     {
-        // cmp w8, #6
-        if (ArmCondition.HI) goto B12;
-        TailJumpIndirect(x10);
+        // cmp w8, #3
+        if (ArmCondition.GT) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B8;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B24;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B12;
         if (x0 != 0) goto B15;
         goto B16;
+
+    B21:
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B10;
+        // cmp w8, #5
+        if (ArmCondition.EQ) goto B14;
+        // cmp w8, #7
+        if (ArmCondition.NE) goto B12;
         if (x0 != 0) goto B15;
         goto B16;
+
+    B8:
         if (x0 != 0) goto B15;
         goto B16;
-        if (x0 != 0) goto B15;
-        goto B16;
+
+    B10:
         if (x0 != 0) goto B15;
         goto B16;
 
     B12:
         if (x0 == 0) goto B16;
         TailCall(Sekai.CrossFader.Hide);
+
+    B24:
+        if (x0 != 0) goto B15;
+
+    B16:
+        UnresolvedCall();
+
+    B14:
         if (x0 == 0) goto B16;
 
     B15:
         TailCall(Sekai.CommonBackground.Hide);
-
-    B16:
-        UnresolvedCall();
     }
 
     private void HideBackgroundAll()
@@ -193,10 +213,10 @@ class ScreenLayerBackground
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B7;
         TailCall(Sekai.CrossFader.Initialize);
 
-    B2:
+    B7:
         UnresolvedCall();
     }
 
@@ -394,28 +414,55 @@ class ScreenLayerBackground
     private bool TryShowBackground(ScreenLayerBackground.BackgroundType type, Action<CrossFader.FinishedStatus> onFinished)
     {
         ScreenLayerBackground.HideBackgroundAll(/* … */);
-        // cmp w8, #6
-        if (ArmCondition.HI) goto B4;
-        TailJumpIndirect(x10);
-        if (x0 != 0) goto B16;
+        // cmp w21, #3
+        if (ArmCondition.LE) goto B24;
+        // cmp w21, #5
+        if (ArmCondition.GT) goto B29;
+        // cmp w21, #4
+        if (ArmCondition.EQ) goto B31;
+        // cmp w21, #5
+        if (ArmCondition.NE) goto B4;
+        if (x0 != 0) goto B14;
+        goto B19;
+
+    B24:
+        // cmp w21, #1
+        if (ArmCondition.EQ) goto B7;
+        // cmp w21, #2
+        if (ArmCondition.EQ) goto B15;
+        // cmp w21, #3
+        if (ArmCondition.NE) goto B4;
+        if (x0 != 0) goto B14;
+        goto B19;
+
+    B29:
+        // cmp w21, #6
+        if (ArmCondition.EQ) goto B9;
+        // cmp w21, #7
+        if (ArmCondition.NE) goto B4;
+        if (x0 != 0) goto B14;
+        goto B19;
+
+    B7:
+        if (x0 != 0) goto B14;
         goto B19;
 
     B4:
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         return Result();
-        if (x0 != 0) goto B14;
-        goto B19;
-        if (x0 != 0) goto B16;
-        goto B19;
-        if (x0 != 0) goto B16;
-        goto B19;
-        if (x0 != 0) goto B16;
-        goto B19;
+
+    B31:
         if (x0 == 0) goto B19;
 
     B14:
         goto B17;
+
+    B9:
+        if (x0 != 0) goto B16;
+        goto B19;
+
+    B15:
         if (x0 == 0) goto B19;
 
     B16:

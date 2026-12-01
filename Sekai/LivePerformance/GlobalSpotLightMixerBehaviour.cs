@@ -123,21 +123,21 @@ class GlobalSpotLightMixerBehaviour
 
     B46:
         UnresolvedCall();
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
 
-    B51:
+    B56:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B55;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B32;
         goto B39;
 
-    B55:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -181,10 +181,10 @@ class GlobalSpotLightMixerBehaviour
         if (ArmCondition.LO) goto B3;
         // cmp x10, x9
         if (ArmCondition.NE) goto B3;
-        // cmp x9, x20
+        // cmp x9, x0
         if (ArmCondition.EQ) goto B3;
         if (x8 == 0) goto B21;
-        if (x22 == 0) goto B21;
+        if (x21 == 0) goto B21;
         if (x0 == 0) goto B21;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B21;

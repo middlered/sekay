@@ -20,23 +20,23 @@ class RankExpTrackingBullet
         UnityEngine.Random.Range(/* … */);
         if (x0 == 0) goto B17;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B6:
+    B19:
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
     B8:
         // fcmp s2, s0
-        if (ArmCondition.LE) goto B10;
+        if (ArmCondition.LE) goto B20;
         goto B13;
 
-    B10:
-        if (w8 != 0) goto B12;
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B12:
+    B21:
 
     B13:
         UnityEngine.Quaternion.LookRotation(/* … */);
@@ -62,13 +62,14 @@ class RankExpTrackingBullet
     private void Update()
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B41;
+    B43:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B41;
         if (x8 == 0) goto B42;
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -91,20 +92,20 @@ class RankExpTrackingBullet
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B15:
+    B45:
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B19;
+        if (ArmCondition.LE) goto B46;
         goto B22;
 
-    B19:
-        if (w8 != 0) goto B21;
+    B46:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
@@ -122,10 +123,10 @@ class RankExpTrackingBullet
         if (x0 == 0) goto B42;
         UnityEngine.AnimationCurve.Evaluate(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
 
-    B27:
+    B48:
         _ = UnityEngine.Time.deltaTime;
         if (x20 == 0) goto B42;
         UnityEngine.Transform.Translate(/* … */);

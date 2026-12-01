@@ -10,12 +10,12 @@ class CharacterReflectionOffAllMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         if (x8 == 0) goto B17;
         // cmp w8, #1
@@ -65,12 +65,12 @@ class CharacterReflectionOffAllMixerBehaviour
 
     public void Setup(TimelineClip[] clips)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnresolvedCall();
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);

@@ -19,7 +19,7 @@ class MysekaiMultiplayPlayerController
 
     public UniTask<bool> CreatePlayerAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2060 bytes, 119 blocks, 39 conditional branches.
+        // Async MoveNext: 2064 bytes, 119 blocks, 39 conditional branches.
         // Async call: CP.Realtime.Room.get_MyPlayer x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x8
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
@@ -35,17 +35,17 @@ class MysekaiMultiplayPlayerController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.op_Equality x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 3, 2236 bytes total.
+        // Generated implementations: 3, 2240 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -67,21 +67,21 @@ class MysekaiMultiplayPlayerController
         if (x0 == 0) goto B14;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B14;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B16;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B16:
         UnresolvedCall();
-        goto B10;
+        goto B17;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B17:
+        CallIndirect(x9);
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -134,10 +134,10 @@ class MysekaiMultiplayPlayerController
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B4:
+    B43:
         UnityEngine.Physics.RaycastAll(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B23;
@@ -153,12 +153,12 @@ class MysekaiMultiplayPlayerController
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -213,25 +213,25 @@ class MysekaiMultiplayPlayerController
         UnresolvedCall();
 
     B30:
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
-        goto B38;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
 
-    B38:
+    B45:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B41;
+        if (ArmCondition.NE) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B22;
         UnresolvedCall();
 
-    B41:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -276,7 +276,7 @@ class MysekaiMultiplayPlayerController
 
     public void HideOtherPlayersFromPlace(MysekaiSiteType place)
     {
-        // Generated implementations: 1, 548 bytes total.
+        // Generated implementations: 1, 552 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -372,7 +372,7 @@ class MysekaiMultiplayPlayerController
 
     private UniTaskVoid InstantiatePlayer(NetworkObject nobj, GameObject gameObject)
     {
-        // Async MoveNext: 4292 bytes, 279 blocks, 101 conditional branches.
+        // Async MoveNext: 4240 bytes, 276 blocks, 98 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.get_IsConnected x1
         // Async call: CP.Realtime.Room.GetPlayer x1
         // Async call: CP.Realtime.Room.get_MyPlayer x1
@@ -408,11 +408,11 @@ class MysekaiMultiplayPlayerController
         // Async call: System.String.op_Inequality x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x2
-        // Generated implementations: 3, 4332 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 4276 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -456,19 +456,19 @@ class MysekaiMultiplayPlayerController
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B10;
+        if (x20 == 0) goto B10;
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         SuperVirtualLive.PlayerNotifyProperty<__Il2CppFullySharedGenericType>.Set(/* … */);
         if (x8 == 0) goto B15;
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B19;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
 
     B10:
         return;
 
-    B11:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
@@ -505,7 +505,7 @@ class MysekaiMultiplayPlayerController
         _ = Mysekai.FieldCameraManager.View;
         _ = UnityEngine.Screen.width;
         _ = UnityEngine.Screen.height;
-        if (x20 == 0) goto B17;
+        if (x21 == 0) goto B17;
         UnityEngine.Camera.ViewportPointToRay(/* … */);
         Mysekai.MysekaiMultiplayPlayerController.GetTouchPlayer(/* … */);
         if (w8 != 0) goto B11;
@@ -559,10 +559,10 @@ class MysekaiMultiplayPlayerController
 
     public void OnInstantiatePlayer(NetworkObject nobj, GameObject gameObject)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -587,16 +587,16 @@ class MysekaiMultiplayPlayerController
 
     B2:
         // cmp w19, #0
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         WordingManager.Get(/* … */);
         System.String.Format(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         // cmp w19, #0
         TailCall(Sekai.Mysekai.MysekaiUtility.DefaultNotice);
     }
@@ -614,18 +614,18 @@ class MysekaiMultiplayPlayerController
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         WordingManager.Get(/* … */);
         _ = ClientConfig.Mysekai.GuestLeaveTimer;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         Mysekai.MysekaiUtility.DefaultNotice(/* … */);
         return;
     }
@@ -728,21 +728,21 @@ class MysekaiMultiplayPlayerController
         if (x0 == 0) goto B42;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B42;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B51;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B52;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B51:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (w0 != 0) goto B16;
         goto B41;
 
-    B15:
-        CallIndirect(x8);
+    B52:
+        CallIndirect(x9);
         if (w0 == 0) goto B41;
 
     B16:
@@ -758,21 +758,21 @@ class MysekaiMultiplayPlayerController
         if (x0 == 0) goto B42;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B42;
-        if (x9 == 0) goto B26;
+        if (x9 == 0) goto B54;
 
     B24:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B27;
         if (ArmCondition.NE) goto B24;
 
-    B26:
+    B54:
         UnresolvedCall();
-        goto B28;
+        goto B55;
 
     B27:
 
-    B28:
-        CallIndirect(x8);
+    B55:
+        CallIndirect(x9);
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B41;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -783,12 +783,12 @@ class MysekaiMultiplayPlayerController
     B32:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B40;
-        if ((w9 & (1UL << 0)) != 0) goto B36;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B37;
         goto B38;
 
-    B36:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B38;
 
     B37:
@@ -869,7 +869,7 @@ class MysekaiMultiplayPlayerController
         Mysekai.AvatarDataStore.FindPlayer(/* … */);
         if (x0 == 0) goto B20;
         if (x8 == 0) goto B22;
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
@@ -897,32 +897,33 @@ class MysekaiMultiplayPlayerController
 
     public void OnReceiveMysekaiPhotoModeTripodSyncData(MysekaiPhotoModeTripodSyncData syncData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B14:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;
         Mysekai.AvatarDataStore.FindPlayer(/* … */);
         if (x0 == 0) goto B7;
         if (x8 == 0) goto B13;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B7:
         return;
 
-    B8:
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B13;
-        TailCall(Sekai.Mysekai.TripodManager.RemoveTripod);
-
-    B11:
+    B16:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;
         TailCall(Sekai.Mysekai.TripodManager.AddTripod);
+
+    B9:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B13;
+        TailCall(Sekai.Mysekai.TripodManager.RemoveTripod);
 
     B13:
         UnresolvedCall();
@@ -951,24 +952,24 @@ class MysekaiMultiplayPlayerController
         Mysekai.FixtureManager.GetFixture(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x28 == 0) goto B23;
+        if (x27 == 0) goto B23;
         if (x25 == 0) goto B14;
         // cmp w8, #1
-        if (x26 == 0) goto B17;
+        if (x21 == 0) goto B17;
         if (ArmCondition.LT) goto B18;
 
-    B10:
+    B29:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Int32.Parse(/* … */);
-        if (x22 == 0) goto B23;
+        if (x23 == 0) goto B23;
         Mysekai.AvatarDataStore.FindNPC(/* … */);
         _ = Mysekai.FixtureController.UId;
         if (x22 == 0) goto B23;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         Mysekai.NPCAvatarPresenter.UpdateNpcAvatarFixtureTimelineData(/* … */);
         UnresolvedCall();
-        // cmp x27, x8
-        if (ArmCondition.LT) goto B10;
+        // cmp x20, x8
+        if (ArmCondition.LT) goto B29;
         goto B18;
 
     B14:
@@ -981,7 +982,7 @@ class MysekaiMultiplayPlayerController
         UnresolvedCall();
 
     B17:
-        if (ArmCondition.GE) goto B21;
+        if (ArmCondition.GE) goto B32;
 
     B18:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
@@ -993,7 +994,7 @@ class MysekaiMultiplayPlayerController
     B20:
         return;
 
-    B21:
+    B32:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Int32.Parse(/* … */);
         if (x21 == 0) goto B23;
@@ -1070,14 +1071,15 @@ class MysekaiMultiplayPlayerController
 
     public void OnReceivePlayerFixtureTimelineEndOccured(PlayerFixtureTimelineOccuredPayload payload)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B19;
+    B21:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         Mysekai.AvatarDataStore.FindPlayer(/* … */);
@@ -1122,13 +1124,14 @@ class MysekaiMultiplayPlayerController
 
     public void OnReceivePlayerFixtureTimelineOccured(PlayerFixtureTimelineOccuredPayload payload, bool startedFixtureTimelineOccured = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B8;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -1180,7 +1183,7 @@ class MysekaiMultiplayPlayerController
         Mysekai.AvatarDataStore.FindPlayer(/* … */);
         if (x0 == 0) goto B11;
         if (x8 == 0) goto B17;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
         if ((w8 & (1UL << 0)) != 0) goto B9;
@@ -1275,45 +1278,44 @@ class MysekaiMultiplayPlayerController
         if (x0 == 0) goto B52;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B52;
-        if (x9 == 0) goto B27;
+        if (x9 == 0) goto B54;
 
     B25:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B28;
         if (ArmCondition.NE) goto B25;
 
-    B27:
+    B54:
         UnresolvedCall();
-        goto B29;
+        goto B55;
 
     B28:
 
-    B29:
-        CallIndirect(x8);
+    B55:
+        CallIndirect(x9);
         // cmp w25, w26
-        // ccmp w22, #2, #4, eq
-        // ccmp w27, #0, #4, ne
+        // cmp w22, #2
         Mysekai.PlayerAvatarPresenter.SetVisible(/* … */);
         if (x8 == 0) goto B52;
-        if (w8 != 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B52;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B52;
-        if (x9 == 0) goto B37;
+        if (x9 == 0) goto B58;
 
     B35:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B38;
         if (ArmCondition.NE) goto B35;
 
-    B37:
+    B58:
         UnresolvedCall();
-        goto B39;
+        goto B59;
 
     B38:
 
-    B39:
+    B59:
         CallIndirect(x9);
         // cmp x8, #0
         // ccmp x9, #0, #4, ne
@@ -1328,20 +1330,20 @@ class MysekaiMultiplayPlayerController
         if (x0 == 0) goto B52;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B52;
-        if (x9 == 0) goto B48;
+        if (x9 == 0) goto B61;
 
     B46:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B49;
         if (ArmCondition.NE) goto B46;
 
-    B48:
+    B61:
         UnresolvedCall();
-        goto B50;
+        goto B62;
 
     B49:
 
-    B50:
+    B62:
         CallIndirect(x9);
         Mysekai.MysekaiMultiplayPlayerController.OnReceiveMysekaiPhotoModeTripodSyncData(/* … */);
 
@@ -1481,7 +1483,7 @@ class MysekaiMultiplayPlayerController
 
     public void RegisterPlayerHandler(MysekaiAudienceAvatarInfo info, PlayerAvatarView player)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1596,14 +1598,14 @@ class MysekaiMultiplayPlayerController
         SuperVirtualLive.PlayerNotifyProperty<__Il2CppFullySharedGenericType>.Set(/* … */);
         if (x19 == 0) goto B15;
         if (x8 == 0) goto B15;
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B18;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
 
     B10:
         return;
 
-    B11:
+    B18:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
@@ -1647,23 +1649,26 @@ class MysekaiMultiplayPlayerController
         if (x0 == 0) goto B18;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B18;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B20;
 
     B10:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B20:
         UnresolvedCall();
-        goto B14;
+        CallIndirect(x9);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B15;
+        goto B18;
 
-    B13:
-
-    B14:
-        CallIndirect(x8);
+    B22:
+        CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
+
+    B15:
         if (x1 == 0) goto B18;
         if (x20 == 0) goto B18;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHUD.ShowChatBalloon);
@@ -1686,23 +1691,26 @@ class MysekaiMultiplayPlayerController
         if (x0 == 0) goto B17;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B17;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B19;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B21;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B19:
         UnresolvedCall();
-        goto B10;
+        CallIndirect(x9);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B11;
+        goto B17;
 
-    B9:
-
-    B10:
-        CallIndirect(x8);
+    B21:
+        CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
+
+    B11:
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -1815,7 +1823,7 @@ class MysekaiMultiplayPlayerController
         Mysekai.AvatarDataStore.FindPlayer(/* … */);
         if (x0 == 0) goto B10;
         if (x8 == 0) goto B13;
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
 
     B10:
         return;
@@ -2182,11 +2190,11 @@ class MysekaiMultiplayPlayerController
 
     B32:
         UnresolvedCall();
-        goto B34;
+        goto B61;
 
     B33:
 
-    B34:
+    B61:
         CallIndirect(x9);
         Mysekai.MysekaiMultiplayPlayerController.OnReceiveMysekaiPhotoModeTripodSyncData(/* … */);
         if (x21 != 0) goto B13;
@@ -2233,22 +2241,22 @@ class MysekaiMultiplayPlayerController
 
     B50:
         UnresolvedCall();
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
 
-    B56:
+    B62:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B60;
+        if (ArmCondition.NE) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B37;
         goto B44;
 
-    B60:
+    B64:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2256,7 +2264,7 @@ class MysekaiMultiplayPlayerController
 
     public void SyncOtherPlayerFixtureTimelineOccured()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B105;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2267,7 +2275,7 @@ class MysekaiMultiplayPlayerController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B105:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B66;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
@@ -2330,7 +2338,7 @@ class MysekaiMultiplayPlayerController
         CallIndirect(x8);
         if (x0 == 0) goto B62;
         if (x8 == 0) goto B63;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         if (x20 == 0) goto B65;
         if (x9 == 0) goto B36;
 
@@ -2354,7 +2362,13 @@ class MysekaiMultiplayPlayerController
         _ = Mysekai.PlayerAvatarPresenter.CurrentState;
         // cmp w0, #0x1c
         if (ArmCondition.NE) goto B13;
-        if ((w27 & (1UL << 0)) != 0) goto B48;
+        if ((w27 & (1UL << 0)) == 0) goto B42;
+        _ = UnityEngine.Component.transform;
+        if (x21 == 0) goto B70;
+        Mysekai.PlayerAvatarView.SetParent(/* … */);
+        goto B13;
+
+    B42:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (w8 != 0) goto B44;
         UnresolvedCall();
@@ -2367,12 +2381,6 @@ class MysekaiMultiplayPlayerController
         Mysekai.FixtureController.IsUsingActionSlotFromLocateIndex(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
         Mysekai.MysekaiMultiplayPlayerController.OnReceivePlayerFixtureTimelineOccured(/* … */);
-        goto B13;
-
-    B48:
-        _ = UnityEngine.Component.transform;
-        if (x21 == 0) goto B70;
-        Mysekai.PlayerAvatarView.SetParent(/* … */);
         goto B13;
 
     B50:
@@ -2438,18 +2446,18 @@ class MysekaiMultiplayPlayerController
     B70:
         UnresolvedCall();
         goto B83;
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
-        goto B79;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
 
-    B79:
-        // cmp w20, #1
-        if (ArmCondition.NE) goto B98;
+    B110:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B115;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2463,35 +2471,35 @@ class MysekaiMultiplayPlayerController
         UnresolvedCall();
 
     B83:
-        goto B97;
-        goto B97;
+        goto B115;
+        goto B114;
         UnresolvedCall();
-        goto B98;
+
+    B114:
+        goto B115;
 
     B87:
         UnresolvedCall();
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
 
-    B97:
-
-    B98:
-        // cmp w20, #1
-        if (ArmCondition.NE) goto B102;
+    B115:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B117;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B51;
         goto B58;
 
-    B102:
+    B117:
         UnresolvedCall();
         goto B87;
         if (w1 == 0) goto B87;
@@ -2500,10 +2508,10 @@ class MysekaiMultiplayPlayerController
 
     public void UnregisterPlayerHandler(PlayerAvatarView player)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2546,31 +2554,32 @@ class MysekaiMultiplayPlayerController
 
     private bool get_ShowsJoinNotice()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B10;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B12;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B15;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B15:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
     B10:
         return Result();
 
-    B11:
+    B16:
         TailJumpIndirect(x2);
 
     B12:

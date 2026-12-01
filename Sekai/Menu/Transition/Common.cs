@@ -35,7 +35,7 @@ class Common
 
     private void OnClickPlayStoryButton(ValueTuple<int, int> result)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -66,27 +66,27 @@ class Common
         if (x0 == 0) goto B17;
         MasterDataManager.GetPublishingMasterSpecialStoryEpisode(/* … */);
         if (x21 == 0) goto B13;
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B11:
+    B18:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B17;
+        if (x24 == 0) goto B17;
         TailCall(Sekai.ScreenManager.ShowConfirmPlayLoginStoryDialog);
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B15:
+    B19:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B17;
+        if (x21 == 0) goto B17;
         TailCall(Sekai.ScreenManager.ShowOutOfPeriodPlayLoginStoryDialog);
 
     B17:
@@ -110,14 +110,14 @@ class Common
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B7;
+        if (x22 == 0) goto B7;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         _ = NewsUtility.ValidateData;
         if (x21 == 0) goto B7;
@@ -132,7 +132,7 @@ class Common
 
     public UniTask Transtion(Object ownerObject, MenuSettingData.MenuTransitionType type, MenuSettingData.Setting.Argument argument)
     {
-        // Async MoveNext: 3160 bytes, 227 blocks, 84 conditional branches.
+        // Async MoveNext: 3116 bytes, 224 blocks, 81 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.InheritTopDialog.Setup x1
         // Async call: Sekai.Menu.Transition.Common.IsCheckActiveScreen x10
@@ -147,11 +147,11 @@ class Common
         // Async call: Sekai.ScreenManager.get_Instance x15
         // Async call: Sekai.SupportDialog.Setup x1
         // Async call: System.Action..ctor x4
-        // Generated implementations: 2, 3172 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3128 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

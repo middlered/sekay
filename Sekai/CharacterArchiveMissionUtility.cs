@@ -5,7 +5,7 @@ class CharacterArchiveMissionUtility
 {
     private static UserCharacterMissionV2Status[] CollectCharacterMissionStatuses(int characterId, CharacterMissionType missionType)
     {
-        // Generated implementations: 2, 172 bytes total.
+        // Generated implementations: 2, 168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -36,7 +36,7 @@ class CharacterArchiveMissionUtility
 
     public static MasterCharacterMissionV2 GetCharacterMission(int characterId, CharacterMissionType type)
     {
-        // Generated implementations: 1, 68 bytes total.
+        // Generated implementations: 1, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -67,7 +67,7 @@ class CharacterArchiveMissionUtility
 
     public static MasterCharacterMissionV2[] GetCharacterMissions(int characterId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -100,7 +100,7 @@ class CharacterArchiveMissionUtility
 
     public static IEnumerable<MasterCharacterMissionV2> GetCharacterMissionsEnumerable(int characterId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -131,27 +131,15 @@ class CharacterArchiveMissionUtility
 
     public static Color GetGaugeColor(bool isExMission)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if ((w19 & (1UL << 0)) == 0) goto B6;
-
-    B2:
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
-        goto B9;
-
-    B5:
-        UnresolvedCall();
-        if ((w19 & (1UL << 0)) != 0) goto B2;
-
-    B6:
-        if (w8 != 0) goto B8;
+    B12:
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B8:
-
-    B9:
+    B13:
+        // cmp w19, #0
         return Result();
     }
 
@@ -174,7 +162,7 @@ class CharacterArchiveMissionUtility
 
     public static MasterCharacterMissionV2ParameterGroup GetNearestParameterGroupIfExMission(MasterCharacterMissionV2 master, int seq)
     {
-        // Generated implementations: 3, 108 bytes total.
+        // Generated implementations: 3, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -193,76 +181,68 @@ class CharacterArchiveMissionUtility
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B19;
-        if (x20 == 0) goto B19;
+        if (x19 == 0) goto B16;
+        if (x20 == 0) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w21 == 0) goto B13;
-        if (x0 == 0) goto B19;
+        if ((w21 & (1UL << 0)) == 0) goto B13;
+        if (x0 == 0) goto B16;
         MasterDataManager.GetCharacterMissionV2ParameterGroup(/* … */);
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        if (x21 != 0) goto B12;
-        if (w9 != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B12:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        System.Linq.Enumerable.Last<__Il2CppFullySharedGenericType>(/* … */);
-        goto B18;
+        if (w9 == 0) goto B28;
+        if (x1 != 0) goto B32;
+        goto B29;
 
     B13:
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B16;
         MasterDataManager.GetCharacterMissionV2ParameterGroup(/* … */);
         ImprovedLinq.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B19;
-        if (w8 != 0) goto B17;
+        if (x8 == 0) goto B16;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B17:
+    B27:
         System.Math.Min(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
+        goto B33;
 
-    B18:
+    B28:
+        UnresolvedCall();
+        if (x1 != 0) goto B32;
+
+    B29:
+        if (w10 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B32:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Last<__Il2CppFullySharedGenericType>(/* … */);
+
+    B33:
         return Result();
 
-    B19:
+    B16:
         UnresolvedCall();
     }
 
     public static Color GetProgressTextColor(bool isExMission)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if ((w19 & (1UL << 0)) == 0) goto B6;
-
-    B2:
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
-        goto B9;
-
-    B5:
-        UnresolvedCall();
-        if ((w19 & (1UL << 0)) != 0) goto B2;
-
-    B6:
-        if (w8 != 0) goto B8;
+    B12:
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B8:
-
-    B9:
+    B13:
+        // cmp w19, #0
         return Result();
     }
 
@@ -279,11 +259,12 @@ class CharacterArchiveMissionUtility
         // cmp w19, #1
         if (ArmCondition.LT) goto B5;
         if (x21 == 0) goto B7;
-        UnresolvedCall();
-        return Result();
+        goto B10;
 
     B5:
         if (x21 == 0) goto B7;
+
+    B10:
         UnresolvedCall();
         return Result();
 
@@ -396,13 +377,13 @@ class CharacterArchiveMissionUtility
         return Result();
 
     B4:
-        if (w8 == 0) goto B7;
-        if (x20 != 0) goto B11;
+        if (w8 == 0) goto B15;
+        if (x20 != 0) goto B16;
         goto B8;
 
-    B7:
+    B15:
         UnresolvedCall();
-        if (x20 != 0) goto B11;
+        if (x20 != 0) goto B16;
 
     B8:
         if (w9 != 0) goto B10;
@@ -413,7 +394,7 @@ class CharacterArchiveMissionUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B16:
         TailCall(ImprovedLinq.All<__Il2CppFullySharedGenericType>);
     }
 
@@ -435,11 +416,11 @@ class CharacterArchiveMissionUtility
 
     public static bool IsExMissionByMissionType(string missionType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B4;
+    B7:
+        if (x0 == 0) goto B4;
         TailCall(System.String.EndsWith);
 
     B4:

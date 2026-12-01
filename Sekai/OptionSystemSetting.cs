@@ -39,25 +39,21 @@ class OptionSystemSetting
 
     private UniTask DeleteExtraMusicVocalAssetBundle(MusicCacheNumType musicCacheNumType)
     {
-        // Async MoveNext: 1460 bytes, 88 blocks, 36 conditional branches.
+        // Async MoveNext: 1316 bytes, 84 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
-        // Async call: Sekai.CacheMusicVocalAssetDeleter.CreateCacheTargetMusicVocalIds x1
-        // Async call: Sekai.CacheMusicVocalAssetDeleter.CreateDeleteTargetMusicVocals x1
         // Async call: Sekai.CacheMusicVocalAssetDeleter.DeleteExtraMusicVocalAssetBundle x1
-        // Async call: Sekai.CacheMusicVocalAssetDeleter.GetTotalDeleteAssetBundleSize x1
-        // Async call: Sekai.CacheMusicVocalAssetDeleter.UpdateCachedMusicVocalAssets x1
+        // Async call: Sekai.CacheMusicVocalAssetDeleter.SetCacheNumType x1
+        // Async call: Sekai.CacheMusicVocalAssetDeleter.SetMusicCacheSetting x1
         // Async call: Sekai.MusicCacheSettingData.SaveToStorage x1
         // Async call: Sekai.MusicCacheSettingDataModel..ctor x1
-        // Async call: Sekai.MusicCacheSettingDataModel.get_CacheNumType x1
-        // Async call: Sekai.MusicCacheSettingDataModel.get_CachedMusicIds x1
         // Async call: Sekai.OptionSystemSetting.HideNetworkIndicator x1
         // Async call: Sekai.OptionSystemSetting.ShowNetworkIndicator x1
         // Async call: Sekai.OptionSystemSetting.UpdateMusicBulkDownloadButton x1
-        // Generated implementations: 2, 1472 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1328 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -88,7 +84,7 @@ class OptionSystemSetting
     private List<string> GetUserMusicLongMusicAssetBundleNameList()
     {
         // Generated implementations: 5, 732 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B117;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -119,12 +115,12 @@ class OptionSystemSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B117:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<OptionSystemSetting.<>c__DisplayClass28_0>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B93;
+        if (x19 == 0) goto B93;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B93;
@@ -139,98 +135,95 @@ class OptionSystemSetting
         if (x0 == 0) goto B93;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B93;
-        if (x19 == 0) goto B93;
+        if (x27 == 0) goto B93;
         // cmp w8, #1
         if (ArmCondition.LT) goto B30;
-        goto B14;
+        goto B123;
 
-    B12:
+    B121:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
 
-    B13:
-        // cmp w28, w8
+    B122:
+        // cmp w20, w8
         if (ArmCondition.GE) goto B30;
 
-    B14:
+    B123:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x24 == 0) goto B93;
+        if (x23 == 0) goto B93;
         if (x0 == 0) goto B93;
         MasterDataManager.GetMasterShopItem(/* … */);
         if (x0 == 0) goto B93;
-        if (w8 != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
+        if (w8 == 0) goto B127;
         TimeUtility.IsWithinTime(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B122;
+        goto B128;
+
+    B127:
+        UnresolvedCall();
+        TimeUtility.IsWithinTime(/* … */);
+        if (w0 == 0) goto B122;
+
+    B128:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B93;
         MasterDataManager.GetMasterResourceBox(/* … */);
         if (x0 == 0) goto B93;
         MasterResourceBox.IsExistDetails(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B122;
         if (x8 == 0) goto B93;
         if (w9 == 0) goto B100;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x24 == 0) goto B93;
+        if (x23 == 0) goto B93;
         if (x0 == 0) goto B93;
         MasterDataManager.GetMasterMusicAll(/* … */);
         if (x0 == 0) goto B93;
-        if (x25 != 0) goto B12;
+        if (x1 != 0) goto B121;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        goto B12;
+        goto B121;
 
     B30:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B93;
-        if (w8 == 0) goto B35;
-        if (x22 == 0) goto B36;
-
-    B33:
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B39;
-        goto B93;
-
-    B35:
-        UnresolvedCall();
-        if (x22 != 0) goto B33;
-
-    B36:
-        if (w9 != 0) goto B38;
+        if (w8 != 0) goto B133;
         UnresolvedCall();
 
-    B38:
+    B133:
+        if (x22 != 0) goto B135;
+        if (w9 != 0) goto B134;
+        UnresolvedCall();
+
+    B134:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+
+    B135:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B93;
-
-    B39:
-        if (x9 == 0) goto B43;
+        if (x9 == 0) goto B137;
 
     B41:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B44;
         if (ArmCondition.NE) goto B41;
 
-    B43:
+    B137:
         UnresolvedCall();
-        goto B45;
+        goto B138;
 
     B44:
 
-    B45:
-        CallIndirect(x8);
-        goto B47;
+    B138:
+        CallIndirect(x9);
+        goto B140;
 
-    B46:
+    B139:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
 
-    B47:
-        if (x22 == 0) goto B94;
+    B140:
+        if (x21 == 0) goto B94;
         if (x9 == 0) goto B52;
 
     B50:
@@ -247,7 +240,7 @@ class OptionSystemSetting
     B54:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B67;
-        if (x22 == 0) goto B96;
+        if (x21 == 0) goto B95;
         if (x9 == 0) goto B60;
 
     B58:
@@ -257,27 +250,27 @@ class OptionSystemSetting
 
     B60:
         UnresolvedCall();
-        goto B62;
+        goto B142;
 
     B61:
 
-    B62:
+    B142:
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B97;
-        if (x0 == 0) goto B95;
+        if (x21 == 0) goto B97;
+        if (x0 == 0) goto B96;
         MasterDataManager.GetMasterMusicAll(/* … */);
         if (x0 == 0) goto B98;
-        if (x23 != 0) goto B46;
+        if (x22 != 0) goto B139;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        goto B46;
+        goto B139;
 
     B67:
         if (x22 == 0) goto B75;
 
-    B68:
+    B144:
         if (x9 == 0) goto B72;
 
     B70:
@@ -296,9 +289,9 @@ class OptionSystemSetting
 
     B75:
         if (x21 != 0) goto B101;
-        // cmp w19, #0xa
+        // cmp w20, #0xa
         if (ArmCondition.EQ) goto B78;
-        if (w19 != 0) goto B92;
+        if (w20 != 0) goto B92;
 
     B78:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -310,32 +303,32 @@ class OptionSystemSetting
         if (x0 == 0) goto B93;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 == 0) goto B93;
+        if (x20 == 0) goto B93;
         // cmp w8, #1
         if (ArmCondition.LT) goto B91;
-        goto B86;
+        goto B151;
 
-    B85:
+    B150:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
-        // cmp x20, x8
+        // cmp x24, x8
         if (ArmCondition.GE) goto B91;
 
-    B86:
+    B151:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        // cmp x20, x8
+        CallConstructor<OptionSystemSetting.<>c__DisplayClass28_1>(/* … */);
+        // cmp x24, x8
         if (ArmCondition.HS) goto B100;
-        if (x23 == 0) goto B93;
+        if (x22 == 0) goto B93;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B93;
-        if (x24 != 0) goto B85;
+        if (x23 != 0) goto B150;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        goto B85;
+        goto B150;
 
     B91:
         System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
@@ -373,27 +366,31 @@ class OptionSystemSetting
 
     B101:
         UnresolvedCall();
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
+        goto B155;
+        goto B155;
+        goto B11;
+        goto B11;
+        goto B11;
+        goto B155;
+        goto B155;
+        goto B11;
+        goto B155;
 
-    B112:
+    B11:
+        goto B156;
+        goto B155;
+
+    B155:
+
+    B156:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B116;
+        if (ArmCondition.NE) goto B158;
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 != 0) goto B68;
+        if (x22 != 0) goto B144;
         goto B75;
 
-    B116:
+    B158:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -401,7 +398,7 @@ class OptionSystemSetting
 
     private List<string> GetUserMusicMVAssetBundleNameList()
     {
-        // Generated implementations: 5, 1388 bytes total.
+        // Generated implementations: 5, 1396 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -432,7 +429,7 @@ class OptionSystemSetting
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B121;
         MasterDataManager.GetMasterMusicShopId(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -440,17 +437,14 @@ class OptionSystemSetting
     B5:
         TimeUtility.GetCurrentTimestamp(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B27;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B121;
+        if (x0 == 0) goto B121;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B27;
-        if (x27 == 0) goto B27;
+        if (x8 == 0) goto B121;
+        if (x27 == 0) goto B121;
         // cmp w8, #1
         if (ArmCondition.LT) goto B28;
         goto B13;
-
-    B11:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
 
     B12:
         // cmp w26, w8
@@ -458,10 +452,10 @@ class OptionSystemSetting
 
     B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B27;
-        if (x0 == 0) goto B27;
+        if (x22 == 0) goto B121;
+        if (x0 == 0) goto B121;
         MasterDataManager.GetMasterShopItem(/* … */);
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B121;
         if (w8 != 0) goto B18;
         UnresolvedCall();
 
@@ -469,26 +463,25 @@ class OptionSystemSetting
         TimeUtility.IsWithinTime(/* … */);
         if (w0 == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B121;
         MasterDataManager.GetMasterResourceBox(/* … */);
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B121;
         MasterResourceBox.IsExistDetails(/* … */);
         if (w0 == 0) goto B12;
-        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B121;
         if (w9 == 0) goto B93;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B27;
-        if (x0 == 0) goto B27;
+        if (x22 == 0) goto B121;
+        if (x0 == 0) goto B121;
         MasterDataManager.GetMasterMusicAll(/* … */);
         OptionSystemSetting.<GetUserMusicMVAssetBundleNameList>g__GetMVBundleNameList|27_0(/* … */);
-        if (x19 != 0) goto B11;
-
-    B27:
-        UnresolvedCall();
+        if (x19 == 0) goto B121;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
+        goto B12;
 
     B28:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B121;
         if (w8 != 0) goto B31;
         UnresolvedCall();
 
@@ -504,22 +497,22 @@ class OptionSystemSetting
 
     B35:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B27;
-        if (x9 == 0) goto B40;
+        if (x0 == 0) goto B121;
+        if (x9 == 0) goto B113;
 
     B38:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B41;
         if (ArmCondition.NE) goto B38;
 
-    B40:
+    B113:
         UnresolvedCall();
-        goto B42;
+        goto B114;
 
     B41:
 
-    B42:
-        CallIndirect(x8);
+    B114:
+        CallIndirect(x9);
 
     B43:
         if (x20 == 0) goto B85;
@@ -587,37 +580,37 @@ class OptionSystemSetting
     B70:
         if (x20 != 0) goto B91;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B27;
-        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B121;
+        if (x8 == 0) goto B121;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B121;
         MasterDataManager.GetMasterMusicAllMap(/* … */);
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B121;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B27;
+        if (x23 == 0) goto B121;
         // cmp w8, #1
         if (x19 == 0) goto B83;
         if (ArmCondition.LT) goto B84;
 
-    B79:
+    B117:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        // cmp x25, x8
+        CallConstructor<OptionSystemSetting.<>c__DisplayClass27_1>(/* … */);
+        // cmp x26, x8
         if (ArmCondition.HS) goto B93;
-        if (x21 == 0) goto B27;
+        if (x21 == 0) goto B121;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         OptionSystemSetting.<GetUserMusicMVAssetBundleNameList>g__GetMVBundleNameList|27_0(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-        // cmp x25, x8
-        if (ArmCondition.LT) goto B79;
+        // cmp x26, x8
+        if (ArmCondition.LT) goto B117;
         goto B84;
 
     B83:
-        if (ArmCondition.GE) goto B92;
+        if (ArmCondition.GE) goto B119;
 
     B84:
         System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
@@ -648,45 +641,48 @@ class OptionSystemSetting
     B91:
         UnresolvedCall();
 
-    B92:
+    B119:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B94;
+        CallConstructor<OptionSystemSetting.<>c__DisplayClass27_1>(/* … */);
+        if (w8 != 0) goto B120;
 
     B93:
         UnresolvedCall();
 
-    B94:
-        if (x19 == 0) goto B27;
+    B120:
+        if (x19 != 0) goto B95;
+
+    B121:
+        UnresolvedCall();
+
+    B95:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         OptionSystemSetting.<GetUserMusicMVAssetBundleNameList>g__GetMVBundleNameList|27_0(/* … */);
         UnresolvedCall();
-        goto B104;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B104;
-
-    B101:
+        goto B122;
         goto B105;
-        goto B104;
-        goto B104;
+        goto B122;
+        goto B122;
+        goto B122;
+        goto B105;
 
-    B104:
+    B122:
+        goto B105;
+        goto B105;
+        goto B105;
 
     B105:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B109;
+        if (ArmCondition.NE) goto B124;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B63;
         goto B70;
 
-    B109:
+    B124:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -777,15 +773,10 @@ class OptionSystemSetting
         if (x0 == 0) goto B9;
         _ = UI.CustomIndexToggleGroup.SelectedIndex;
         // cmp w0, #0
-        if (w8 == 0) goto B5;
-        return Result();
-
-    B5:
+        if ((w9 & (1UL << 0)) != 0) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         if (x8 == 0) goto B8;
-        // cmp w8, #0
-        return Result();
 
     B8:
         return Result();
@@ -812,7 +803,7 @@ class OptionSystemSetting
 
     private void OnClickMVBulkDownload()
     {
-        // Generated implementations: 2, 708 bytes total.
+        // Generated implementations: 2, 704 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -884,7 +875,7 @@ class OptionSystemSetting
 
     private void OnClickMusicBulkDownload()
     {
-        // Generated implementations: 2, 820 bytes total.
+        // Generated implementations: 2, 740 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -934,14 +925,14 @@ class OptionSystemSetting
 
     B2:
         OptionSystemSetting.InitVoiceBundleList(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B10;
+        if (x21 == 0) goto B10;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
@@ -962,10 +953,10 @@ class OptionSystemSetting
 
     private void OnDecidedMusicSaveNum(MusicCacheNumType musicCacheNumType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -976,16 +967,16 @@ class OptionSystemSetting
 
     private void OnDownloadError(AssetBundleManager.DownloadInfo downloadInfo)
     {
-        // Generated implementations: 1, 180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<OptionSystemSetting.<>c__DisplayClass46_0>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -1026,7 +1017,7 @@ class OptionSystemSetting
 
     public void Setup(ApplicationLocalSettings settings, bool canAssetsSetting)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1041,20 +1032,20 @@ class OptionSystemSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B46:
         UnresolvedCall();
         CallConstructor<OptionSystemSettingModel>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B45;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
         if (x22 == 0) goto B45;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x20 == 0) goto B45;
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B48;
         if (w8 == 0) goto B12;
 
     B9:
@@ -1062,7 +1053,7 @@ class OptionSystemSetting
         if (x0 != 0) goto B13;
         goto B45;
 
-    B11:
+    B48:
         ApplicationLocalSettings.SetupMVCacheSettingData(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B9;
@@ -1093,7 +1084,6 @@ class OptionSystemSetting
     B20:
         if (x8 == 0) goto B45;
         if (x0 == 0) goto B45;
-        // cmp w25, #0
         // cmp w24, #0
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x8 == 0) goto B45;
@@ -1111,7 +1101,6 @@ class OptionSystemSetting
         if (x8 == 0) goto B45;
         if (x0 == 0) goto B45;
         // cmp w22, #0
-        // ccmp w25, #0, #4, gt
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x8 == 0) goto B45;
         UnresolvedCall();
@@ -1122,10 +1111,10 @@ class OptionSystemSetting
         UI.UIPartsCommonButton.SetWordingKey(/* … */);
         OptionSystemSetting.GetUserMusicLongMusicAssetBundleNameList(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B31:
+    B52:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B45;
         AssetBundleManager.InitBundleListDownloadInfo(/* … */);
@@ -1146,21 +1135,17 @@ class OptionSystemSetting
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B45;
-        // cmp w23, #0
         UnresolvedCall();
         UI.CustomIndexToggleGroup.InitializeSelectIndex(/* … */);
         if (x21 == 0) goto B45;
-        // cmp w8, #0
         UnresolvedCall();
         UI.CustomIndexToggleGroup.InitializeSelectIndex(/* … */);
         if (x21 == 0) goto B45;
-        // cmp w8, #0
         UnresolvedCall();
         UI.CustomIndexToggleGroup.InitializeSelectIndex(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B45;
         if (x8 == 0) goto B44;
-        // cmp w8, #0
         if (x20 == 0) goto B45;
 
     B43:
@@ -1198,8 +1183,8 @@ class OptionSystemSetting
 
     private void ShowMVSaveNumSettingConfirmDialog(int cacheSettingToggleIndexBy3DMV, int cacheSettingToggleIndexBy2DMV, int cacheSettingToggleIndexByOriginalMV, double deleteTotalMVSize)
     {
-        // Generated implementations: 1, 160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 68 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1210,21 +1195,21 @@ class OptionSystemSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<OptionSystemSetting.<>c__DisplayClass31_0>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x23 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.MVSaveSettingConfirmDialog.Setup);
@@ -1235,8 +1220,8 @@ class OptionSystemSetting
 
     private void ShowMusicSaveNumSettingConfirmDialog(MusicCacheNumType cacheNumType)
     {
-        // Generated implementations: 2, 344 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1248,21 +1233,21 @@ class OptionSystemSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<OptionSystemSetting.<>c__DisplayClass37_0>(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B5:
+    B20:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B18;
+        if (x23 == 0) goto B18;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
@@ -1294,8 +1279,8 @@ class OptionSystemSetting
 
     private void ShowMusicSaveNumSettingDialog()
     {
-        // Generated implementations: 2, 276 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1308,9 +1293,9 @@ class OptionSystemSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<OptionSystemSetting.<>c__DisplayClass36_0>(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -1398,14 +1383,18 @@ class OptionSystemSetting
     private IEnumerator UpdateMVToggleIndexLocalData(int cacheSettingToggleIndexBy3DMV, int cacheSettingToggleIndexBy2DMV, int cacheSettingToggleIndexByOriginalMV)
     {
         // Generated implementations: 6, 728 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<OptionSystemSetting.<UpdateMVToggleIndexLocalData>d__32>(/* … */);
+        if (x23 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void UpdateMusicBulkDownloadButton()

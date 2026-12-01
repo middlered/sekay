@@ -25,10 +25,10 @@ class LobbyFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -55,10 +55,10 @@ class LobbyFactory
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -86,10 +86,10 @@ class LobbyFactory
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
         if (x8 == 0) goto B31;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B8:
+    B34:
         AssetBundleNames.GetSuperVirtualLiveLobbyBundleName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B31;
@@ -130,10 +130,10 @@ class LobbyFactory
         UnresolvedCall();
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B25:
+    B36:
         CP.LogUtility.LogError(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (w8 != 0) goto B14;
@@ -158,11 +158,11 @@ class LobbyFactory
 
     public static void UnloadSvlLobby(MasterVirtualLive masterVirtualLive)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         Multiplay.LobbyFactory.GetLobbyAssetBundleNameFrom(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (w8 != 0) goto B4;

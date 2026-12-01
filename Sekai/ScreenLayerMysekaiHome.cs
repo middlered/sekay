@@ -10,37 +10,37 @@ class ScreenLayerMysekaiHome
 
     public Action GetAction(PlayerActionButtonType actionButtonType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomePresenter.GetAction);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MysekaiActionButtonBase GetButtonView(PlayerActionButtonType actionButtonType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomePresenter.GetButtonView);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public ValueTuple<PlayerActionButtonType, MysekaiUniqueID> GetCurrentActionButtonType()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomePresenter.GetCurrentActionButtonType);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void HideUI()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomeView.HideUI);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -66,10 +66,10 @@ class ScreenLayerMysekaiHome
 
     protected override void OnExitScene()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomePresenter.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -80,24 +80,21 @@ class ScreenLayerMysekaiHome
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomePresenter.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected override void OnFinishStartAnimation()
     {
-        if (w8 == 0) goto B3;
-        if (w8 == 0) goto B4;
-
-    B2:
-        return;
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        return;
 
     B4:
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
@@ -112,10 +109,10 @@ class ScreenLayerMysekaiHome
 
     protected override void OnScreenStart()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomePresenter.Initialize);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -126,46 +123,46 @@ class ScreenLayerMysekaiHome
 
     public void RegisterBackKeyProcess()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomePresenter.RegisterBackKeyProcess);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void RemoveUnusedShowActionButtonStack()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomePresenter.RemoveUnusedShowActionButtonStack);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void ResetHUDFollowTarget()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomePresenter.ResetHUDFollowTarget);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetOnClickBackButton(Action backButtonAction)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomeView.SetOnClickBackButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetOnClickEndBirthdayPartyButton(Action action)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomeView.SetOnClickEndBirthdayPartyButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -202,21 +199,21 @@ class ScreenLayerMysekaiHome
         if (x0 == 0) goto B17;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B17;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B19;
 
     B10:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B13;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B19:
         UnresolvedCall();
-        goto B14;
+        goto B20;
 
     B13:
 
-    B14:
-        CallIndirect(x8);
+    B20:
+        CallIndirect(x9);
         if (w8 == 0) goto B16;
         TailCall(Sekai.Mysekai.MysekaiUtility.ShowMysekaiMultiplayUI);
 
@@ -249,19 +246,19 @@ class ScreenLayerMysekaiHome
 
     public MysekaiCustomButton get_EditButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomeView.get_EditButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MysekaiCustomButton get_MapButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiHomeView.get_MapButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

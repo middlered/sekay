@@ -10,10 +10,10 @@ class SekaiAtomMixerBehaviour
 
     public override void OnGraphStop(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UnityEngine.Playables.PlayableBehaviour.OnGraphStop(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -38,7 +38,7 @@ class SekaiAtomMixerBehaviour
 
     public override void OnPlayableCreate(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -46,7 +46,7 @@ class SekaiAtomMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnityEngine.Playables.PlayableBehaviour.OnPlayableCreate(/* … */);
         System.Guid.NewGuid(/* … */);
         return;
@@ -79,20 +79,20 @@ class SekaiAtomMixerBehaviour
         _ = UnityEngine.Playables.PlayableDirector.time;
         // fcmp d0, d1
         if (ArmCondition.PL) goto B11;
-        if (x0 != 0) goto B12;
+        if (x0 != 0) goto B71;
         goto B70;
 
     B11:
         if (x0 == 0) goto B70;
 
-    B12:
+    B71:
         _ = UnityEngine.Playables.PlayableDirector.time;
-        if (x23 == 0) goto B70;
+        if (x28 == 0) goto B70;
         // cmp w8, #1
         if (ArmCondition.LT) goto B69;
-        goto B18;
+        goto B74;
 
-    B15:
+    B73:
         CriWare.CriAtomExPlayback.StopWithoutReleaseTime(/* … */);
 
     B16:
@@ -101,37 +101,35 @@ class SekaiAtomMixerBehaviour
         // cmp w22, w8
         if (ArmCondition.GE) goto B69;
 
-    B18:
+    B74:
         UnityEngine.Playables.PlayableExtensions.GetInput<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B76;
         UnresolvedCall();
 
-    B20:
+    B76:
         UnityEngine.Playables.ScriptPlayable<object>.op_Explicit(/* … */);
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
-        if (x25 == 0) goto B70;
-        if (x28 == 0) goto B70;
+        if (x24 == 0) goto B70;
+        if (x27 == 0) goto B70;
         // cmp w11, w10
         if (ArmCondition.LO) goto B70;
         // cmp x9, x8
         if (ArmCondition.NE) goto B70;
-        if (w8 == 0) goto B27;
-        if (x24 != 0) goto B28;
-        goto B17;
-
-    B27:
+        if ((w8 & (1UL << 0)) != 0) goto B80;
         UnityEngine.Playables.PlayableExtensions.GetInputWeight<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (x24 == 0) goto B17;
 
-    B28:
-        // tst w27, w8
+    B80:
+        if (x23 == 0) goto B17;
+        // tst w26, w8
         if (ArmCondition.EQ) goto B34;
-        if (w8 == 0) goto B34;
-        if (w8 == 0) goto B32;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B85;
         CriWare.CriAtomExPlayback.StopWithoutReleaseTime(/* … */);
         goto B33;
 
-    B32:
+    B85:
         CriWare.CriAtomExPlayback.Stop(/* … */);
 
     B33:
@@ -141,12 +139,12 @@ class SekaiAtomMixerBehaviour
         _ = UnityEngine.Playables.PlayableDirector.time;
         _ = UnityEngine.Timeline.TimelineClip.end;
         // fcmp d9, d0
-        if (ArmCondition.GE) goto B49;
+        if (ArmCondition.GE) goto B92;
         if (x0 == 0) goto B70;
         _ = UnityEngine.Playables.PlayableDirector.time;
         // fcmp d0, d1
-        if (ArmCondition.LS) goto B49;
-        if (w8 != 0) goto B17;
+        if (ArmCondition.LS) goto B92;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         if (x0 == 0) goto B70;
         _ = UnityEngine.Playables.PlayableDirector.time;
         if (x0 == 0) goto B70;
@@ -155,10 +153,13 @@ class SekaiAtomMixerBehaviour
         _ = UnityEngine.Timeline.TimelineClip.timeScale;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B52;
-        if (w8 == 0) goto B54;
+        if ((w8 & (1UL << 0)) == 0) goto B95;
+        if (w8 != 0) goto B91;
+        UnresolvedCall();
+
+    B91:
         _ = System.DateTime.Now;
-        if (x25 == 0) goto B53;
+        if (x24 == 0) goto B53;
 
     B44:
         if (x9 == 0) goto B48;
@@ -172,24 +173,20 @@ class SekaiAtomMixerBehaviour
         UnresolvedCall();
         goto B57;
 
-    B49:
-        if (w8 == 0) goto B17;
-        if (w8 != 0) goto B15;
+    B92:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B73;
         CriWare.CriAtomExPlayback.Stop(/* … */);
         goto B16;
 
-    B52:
+    B95:
         LivePerformance.SekaiAtomBehaviour.Play(/* … */);
-        if (x25 != 0) goto B44;
+        if (x24 != 0) goto B44;
 
     B53:
         goto B58;
-
-    B54:
-        UnresolvedCall();
-        _ = System.DateTime.Now;
-        if (x25 != 0) goto B44;
-        goto B53;
 
     B56:
 

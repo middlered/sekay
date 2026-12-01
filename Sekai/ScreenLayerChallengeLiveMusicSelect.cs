@@ -133,15 +133,12 @@ class ScreenLayerChallengeLiveMusicSelect
 
     public override void OnClickDecide()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-        return;
-
-    B4:
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         if (w8 != 0) goto B6;
         UnresolvedCall();
@@ -155,6 +152,8 @@ class ScreenLayerChallengeLiveMusicSelect
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 == 0) goto B10;
         UnresolvedCall();
+
+    B3:
         return;
 
     B10:
@@ -199,7 +198,7 @@ class ScreenLayerChallengeLiveMusicSelect
         if (ArmCondition.EQ) goto B13;
         // cmp w0, #0x102
         if (ArmCondition.EQ) goto B13;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B17;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
 
@@ -207,7 +206,7 @@ class ScreenLayerChallengeLiveMusicSelect
         if (x0 == 0) goto B14;
         TailCall(Sekai.ScreenLayerLiveCellPhoneBase.RemoveScreen);
 
-    B12:
+    B17:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;

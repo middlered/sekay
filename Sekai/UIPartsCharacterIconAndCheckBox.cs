@@ -250,6 +250,48 @@ class UIPartsCharacterIconAndCheckBox
         return Result();
     }
 
+    public bool get_IsCheckBoxEnabled()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B6;
+        goto B13;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B13;
+
+    B6:
+        if (x8 == 0) goto B14;
+        if (w8 == 0) goto B12;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B13;
+
+    B9:
+        if (x8 == 0) goto B14;
+        if (x0 == 0) goto B14;
+        TailCall(UnityEngine.Behaviour.get_enabled);
+
+    B12:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B9;
+
+    B13:
+        return Result();
+
+    B14:
+        UnresolvedCall();
+    }
+
     public Action get_OnPointerClickAction()
     {
         if (x8 == 0) goto B3;

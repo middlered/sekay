@@ -57,8 +57,8 @@ class MeshMixerBehaviour
     B21:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
-        if (x9 == 0) goto B31;
-        // cmp w8, #1
+        if (x8 == 0) goto B31;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B5;
 
     B25:

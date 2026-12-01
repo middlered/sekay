@@ -64,21 +64,21 @@ class MysekaiPhotoAlbumPreview
 
     public void Hide()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void MoveTarget(Vector2 delta)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         // fcmp s9, s0
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B11;
         if (x0 == 0) goto B7;
         _ = UnityEngine.UI.Graphic.rectTransform;
         if (x0 == 0) goto B7;
@@ -86,7 +86,7 @@ class MysekaiPhotoAlbumPreview
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         TailCall(Sekai.Mysekai.MysekaiPhotoAlbumPreview.FitTargetPositionInScreen);
 
-    B6:
+    B11:
         return;
 
     B7:
@@ -95,27 +95,26 @@ class MysekaiPhotoAlbumPreview
 
     private void OnDrag(PointerEventData eventData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiPhotoAlbumPreview.MoveTarget);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnPinchScale(PointerGestureData gestureData)
     {
         if (x1 == 0) goto B6;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B3:
-        // fcmp s8, #0.0
-        // fcmp s0, s1
+    B9:
+        // fcmp s0, s2
         // fcmp s1, s0
-        if (ArmCondition.PL) goto B5;
+        if (ArmCondition.PL) goto B10;
         return;
 
-    B5:
+    B10:
         TailCall(Sekai.Mysekai.MysekaiPhotoAlbumPreview.UpdateTargetScale);
 
     B6:
@@ -139,10 +138,10 @@ class MysekaiPhotoAlbumPreview
         // Async call: UnityEngine.Transform.set_localScale x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x2
         // Generated implementations: 2, 1808 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -152,10 +151,10 @@ class MysekaiPhotoAlbumPreview
 
     public void Show()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -195,10 +194,10 @@ class MysekaiPhotoAlbumPreview
 
     private RectTransform get_TargetRectTransform()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Graphic.get_rectTransform);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

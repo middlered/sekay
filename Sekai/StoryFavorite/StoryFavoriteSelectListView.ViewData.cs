@@ -35,25 +35,25 @@ class StoryFavoriteSelectListView.ViewData
         if (ArmCondition.LO) goto B16;
         // cmp x9, x8
         if (ArmCondition.NE) goto B16;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B7:
-        if (w8 == 0) goto B12;
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B48;
         System.Enum.ToString(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        goto B49;
+
+    B48:
+        System.Enum.ToString(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B49;
 
     B9:
         UnresolvedCall();
 
-    B10:
-        if (w8 == 0) goto B14;
+    B49:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         goto B15;
-
-    B12:
-        System.Enum.ToString(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B9;
-        goto B10;
 
     B14:
 
@@ -66,22 +66,22 @@ class StoryFavoriteSelectListView.ViewData
         return Result();
 
     B17:
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
 
-    B19:
-        if (w8 == 0) goto B26;
-        if (x8 == 0) goto B27;
+    B50:
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+        if (x8 == 0) goto B52;
 
     B21:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
 
     B22:
         UnresolvedCall();
 
-    B23:
-        if (w8 == 0) goto B29;
+    B51:
+        if ((w8 & (1UL << 0)) == 0) goto B29;
         if (x8 == 0) goto B30;
 
     B25:
@@ -91,9 +91,9 @@ class StoryFavoriteSelectListView.ViewData
     B26:
         if (x8 != 0) goto B21;
 
-    B27:
+    B52:
         if ((w8 & (1UL << 0)) == 0) goto B22;
-        goto B23;
+        goto B51;
 
     B29:
         if (x8 != 0) goto B25;
@@ -132,24 +132,23 @@ class StoryFavoriteSelectListView.ViewData
 
     B43:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
 
-    B45:
-        // cmp w22, #0
+    B53:
         UnresolvedCall();
-        // cmp w8, #0
         // cmp w20, w19
+        // ccmp w21, w8, #0, eq
         return Result();
     }
 
     public Nullable<int> GetStoryId()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         if (x8 == 0) goto B6;
 
     B4:
@@ -165,11 +164,11 @@ class StoryFavoriteSelectListView.ViewData
 
     public string GetStoryType()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
-        if (w9 == 0) goto B4;
+    B6:
+        if ((w9 & (1UL << 0)) == 0) goto B4;
         goto B5;
 
     B4:
@@ -209,7 +208,7 @@ class StoryFavoriteSelectListView.ViewData
 
     private void SetupCharaList()
     {
-        // Generated implementations: 5, 468 bytes total.
+        // Generated implementations: 5, 464 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

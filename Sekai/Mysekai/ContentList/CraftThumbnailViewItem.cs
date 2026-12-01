@@ -21,25 +21,25 @@ class CraftThumbnailViewItem
 
     private void SetDisableCover(bool isSetDisableCover)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsThumbnail.SetDisableCover);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetSelected(bool isSelected)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(UserResource userResource, Action<UserResource> onClick, bool isSetDisableCover, bool isMission, Action<AssetManager.BundleElement> onSuccess, Action<AssetManager.BundleElement> onError)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -67,10 +67,10 @@ class CraftThumbnailViewItem
 
     public void SwitchMissionLabel(bool isMission)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

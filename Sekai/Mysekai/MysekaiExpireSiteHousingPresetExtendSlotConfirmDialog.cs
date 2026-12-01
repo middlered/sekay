@@ -16,16 +16,16 @@ class MysekaiExpireSiteHousingPresetExtendSlotConfirmDialog
 
     private UniTask DeleteProcessAsync()
     {
-        // Async MoveNext: 1544 bytes, 97 blocks, 40 conditional branches.
+        // Async MoveNext: 1508 bytes, 94 blocks, 37 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.Mysekai.Service.MysekaiHousingPresetExpireExtendedSlotDeleteService..ctor x1
         // Async call: Sekai.Mysekai.Service.MysekaiHousingPresetExpireExtendedSlotDeleteService.ExecuteAsync x1
-        // Generated implementations: 2, 1556 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1520 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35,10 +35,10 @@ class MysekaiExpireSiteHousingPresetExtendSlotConfirmDialog
 
     private void OnCancel()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         CallIndirect(x9);
         return;
     }
@@ -90,13 +90,13 @@ class MysekaiExpireSiteHousingPresetExtendSlotConfirmDialog
 
     public void Setup(Action<bool> onConfirmed)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         Mysekai.MysekaiExpireSiteHousingPresetExtendSlotConfirmDialog.SetupMessage(/* … */);
         UnresolvedCall();
@@ -140,7 +140,7 @@ class MysekaiExpireSiteHousingPresetExtendSlotConfirmDialog
 
     private void ShowConfirmDeleteDialog()
     {
-        // Generated implementations: 1, 176 bytes total.
+        // Generated implementations: 1, 172 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -151,14 +151,14 @@ class MysekaiExpireSiteHousingPresetExtendSlotConfirmDialog
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 

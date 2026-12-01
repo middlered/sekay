@@ -10,19 +10,19 @@ class MultiPraiseTextView
 
     public void Clear()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Live.SkillTextViewAnimation.Clear);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Execute()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Live.SkillTextViewAnimation.Execute);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -30,9 +30,8 @@ class MultiPraiseTextView
     {
         if (x0 == 0) goto B4;
         Core.Live.SkillTextViewThumbnail.Initialize(/* … */);
-        if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        TailCall(UnityEngine.SpriteRenderer.set_color);
+        TailCall(Sekai.Core.Live.SkillTextViewThumbnail.SetFrameColor);
 
     B4:
         UnresolvedCall();

@@ -23,7 +23,7 @@ class MysekaiAnimationCommand
         Mysekai.AvatarDataStore.FindPlayer(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.AvatarItemUseAnimationEventData>(/* … */);
-        if (x19 == 0) goto B5;
+        if (x21 == 0) goto B5;
         Mysekai.PlayerAvatarPresenter.OnAvatarItemUseEvent(/* … */);
         return;
 
@@ -46,7 +46,7 @@ class MysekaiAnimationCommand
         Mysekai.AvatarDataStore.FindPlayer(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.AvatarItemUseAnimationEventData>(/* … */);
-        if (x19 == 0) goto B5;
+        if (x21 == 0) goto B5;
         Mysekai.PlayerAvatarPresenter.OnAvatarItemUseEvent(/* … */);
         return;
 
@@ -56,15 +56,15 @@ class MysekaiAnimationCommand
 
     public void PublishCurrentFixtureEffectEnd()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.FixtureEffectEventData>(/* … */);
-        if (x19 == 0) goto B4;
+        if (x20 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B4:
@@ -73,15 +73,15 @@ class MysekaiAnimationCommand
 
     public void PublishCurrentFixtureEffectPlay()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.FixtureEffectEventData>(/* … */);
-        if (x19 == 0) goto B4;
+        if (x20 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B4:
@@ -90,15 +90,15 @@ class MysekaiAnimationCommand
 
     public void PublishFlyingEffectEnd()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.PlayerEffectEventData>(/* … */);
-        if (x19 == 0) goto B4;
+        if (x20 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B4:
@@ -107,15 +107,15 @@ class MysekaiAnimationCommand
 
     public void PublishFlyingEffectPlay()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.PlayerEffectEventData>(/* … */);
-        if (x19 == 0) goto B4;
+        if (x20 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B4:
@@ -140,15 +140,15 @@ class MysekaiAnimationCommand
 
     public void PublishHarvestAction()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.HarvestAnimationEventData>(/* … */);
-        if (x19 == 0) goto B4;
+        if (x20 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B4:
@@ -173,7 +173,7 @@ class MysekaiAnimationCommand
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.HarvestAnimationEventData>(/* … */);
-        if (x19 == 0) goto B8;
+        if (x20 == 0) goto B8;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B7:
@@ -201,7 +201,7 @@ class MysekaiAnimationCommand
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.HarvestAnimationEventData>(/* … */);
-        if (x19 == 0) goto B8;
+        if (x20 == 0) goto B8;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B7:
@@ -213,15 +213,15 @@ class MysekaiAnimationCommand
 
     public void PublishHarvestActionObject()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.HarvestAnimationEventData>(/* … */);
-        if (x19 == 0) goto B4;
+        if (x20 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B4:

@@ -40,7 +40,7 @@ class HashTagListView
 
     public UniTask Setup(UIPartsHashTagViewModel[] viewModels)
     {
-        // Async MoveNext: 2188 bytes, 143 blocks, 55 conditional branches.
+        // Async MoveNext: 2152 bytes, 140 blocks, 52 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.FlowLayoutGroup.ForceUpdateLayoutImmediately x1
@@ -57,11 +57,11 @@ class HashTagListView
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.Instantiate<object> x1
-        // Generated implementations: 2, 2200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

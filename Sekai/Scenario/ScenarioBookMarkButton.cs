@@ -39,28 +39,19 @@ class ScenarioBookMarkButton
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B17;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if ((w20 & (1UL << 0)) == 0) goto B8;
-        if (w8 != 0) goto B7;
+        // cmp w20, #0
+        if (w8 != 0) goto B11;
         UnresolvedCall();
-
-    B7:
-        goto B11;
-
-    B8:
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
 
     B11:
         if (x19 == 0) goto B17;
-        // cmp w12, #1
+        // cmp w8, #1
         if (ArmCondition.LT) goto B16;
 
     B14:
         if (x0 == 0) goto B17;
         CallIndirect(x9);
-        // cmp w20, w8
+        // cmp w21, w8
         if (ArmCondition.LT) goto B14;
 
     B16:

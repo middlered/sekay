@@ -10,7 +10,7 @@ class BackNumberListService
 
     public UniTask<IReadOnlyList<UserMysekaiHousingCompetitionBackNumber>> ExecuteAsync(int mysekaiHousingCompetitionId)
     {
-        // Async MoveNext: 1692 bytes, 84 blocks, 31 conditional branches.
+        // Async MoveNext: 1636 bytes, 81 blocks, 28 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -22,17 +22,17 @@ class BackNumberListService
         // Async call: System.Action..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1804 bytes total.
+        // Generated implementations: 3, 1748 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

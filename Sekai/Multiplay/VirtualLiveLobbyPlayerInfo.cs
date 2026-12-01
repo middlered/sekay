@@ -82,12 +82,11 @@ class VirtualLiveLobbyPlayerInfo
 
     B11:
         UnresolvedCall();
-        goto B13;
+        goto B15;
 
     B12:
 
-    B13:
-        // cmp w20, #0
+    B15:
         TailJumpIndirect(x4);
 
     B14:
@@ -163,10 +162,10 @@ class VirtualLiveLobbyPlayerInfo
     B2:
         // cmp w8, #2
         if (ArmCondition.NE) goto B10;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B5:
+    B13:
         if (x20 == 0) goto B11;
         if (x0 == 0) goto B11;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
@@ -206,7 +205,7 @@ class VirtualLiveLobbyPlayerInfo
         UnresolvedCall();
         if (x8 == 0) goto B16;
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
@@ -384,7 +383,7 @@ class VirtualLiveLobbyPlayerInfo
         if (x8 == 0) goto B82;
         CP.TextUtility.StringToLong(/* … */);
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B39;
+        if ((w0 & (1UL << 0)) == 0) goto B140;
         if (w8 != 0) goto B38;
         UnresolvedCall();
 
@@ -392,9 +391,23 @@ class VirtualLiveLobbyPlayerInfo
         WordingManager.Get(/* … */);
         goto B41;
 
-    B39:
-        if (x0 == 0) goto B94;
-        _ = Avatar.AvatarInfoBase.NickName;
+    B140:
+        if (x25 == 0) goto B94;
+        if ((w8 & (1UL << 0)) != 0) goto B143;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B143:
+        Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
+        if (w0 == 0) goto B147;
+        if (w8 != 0) goto B146;
+        UnresolvedCall();
+
+    B146:
+        WordingManager.Get(/* … */);
+        goto B41;
+
+    B147:
 
     B41:
         if (x24 == 0) goto B80;
@@ -657,10 +670,10 @@ class VirtualLiveLobbyPlayerInfo
         UnresolvedCall();
         CallConstructor<UserProfileHonor>(/* … */);
         if (x8 == 0) goto B39;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B8:
+    B42:
         HonorUtility.Instantiate(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B13;
@@ -684,20 +697,20 @@ class VirtualLiveLobbyPlayerInfo
         if (x8 == 0) goto B39;
         if (w9 == 0) goto B40;
         if (x8 == 0) goto B39;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B21:
+    B44:
         HonorUtility.Instantiate(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B26;
         goto B39;
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B25:
+    B46:
         HonorUtility.InstantiateEmpty(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B39;
@@ -713,18 +726,18 @@ class VirtualLiveLobbyPlayerInfo
         // tst w9, #0xfffffffe
         if (ArmCondition.EQ) goto B40;
         if (x8 == 0) goto B39;
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B34:
+    B48:
         HonorUtility.Instantiate(/* … */);
         goto B38;
 
     B35:
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B37:
+    B50:
         HonorUtility.InstantiateEmpty(/* … */);
 
     B38:

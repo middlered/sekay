@@ -77,13 +77,13 @@ class PostEffectTrackBase<object, __Il2CppFullySharedGenericType, __Il2CppFullyS
 
     public string GetDisplayLabel()
     {
-        if ((w9 & (1UL << 0)) != 0) goto B2;
+        if ((w10 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
-        goto B3;
+        goto B10;
 
     B2:
 
-    B3:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -152,7 +152,7 @@ class PostEffectTrackBase<object, __Il2CppFullySharedGenericType, __Il2CppFullyS
         UnresolvedCall();
     }
 
-    void Sekai_Core_Live_PostEffectTrackBase_object____Il2CppFullySharedGenericType____Il2CppFullySharedGenericStructType___SetParamTypeForClip (Sekai_Core_Live_PostEffectTrackBase_TMixerBehaviour__TClip__TParamType__o* __this, UnityEngine_Timeline_TimelineClip_o* clip, const MethodInfo_1F3A47C* method) // Native signature
+    void Sekai_Core_Live_PostEffectTrackBase_object____Il2CppFullySharedGenericType____Il2CppFullySharedGenericStructType___SetParamTypeForClip (Sekai_Core_Live_PostEffectTrackBase_TMixerBehaviour__TClip__TParamType__o* __this, UnityEngine_Timeline_TimelineClip_o* clip, const MethodInfo_464DC24* method) // Native signature
     {
         if ((w9 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -208,7 +208,7 @@ class PostEffectTrackBase<object, __Il2CppFullySharedGenericType, __Il2CppFullyS
         UnresolvedCall();
     }
 
-    void Sekai_Core_Live_PostEffectTrackBase_object____Il2CppFullySharedGenericType____Il2CppFullySharedGenericStructType___SetParamTypeForClip (Sekai_Core_Live_PostEffectTrackBase_TMixerBehaviour__TClip__TParamType__o* __this, const MethodInfo_1F3A3F8* method) // Native signature
+    void Sekai_Core_Live_PostEffectTrackBase_object____Il2CppFullySharedGenericType____Il2CppFullySharedGenericStructType___SetParamTypeForClip (Sekai_Core_Live_PostEffectTrackBase_TMixerBehaviour__TClip__TParamType__o* __this, const MethodInfo_464DBA0* method) // Native signature
     {
         if (x0 == 0) goto B6;
         _ = UnityEngine.Timeline.TrackAsset.clips;

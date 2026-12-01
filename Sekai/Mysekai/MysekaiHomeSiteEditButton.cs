@@ -32,16 +32,16 @@ class MysekaiHomeSiteEditButton
 
     private void OnDisable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B4:
@@ -50,16 +50,16 @@ class MysekaiHomeSiteEditButton
 
     private void OnEnable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B4:
@@ -78,10 +78,10 @@ class MysekaiHomeSiteEditButton
 
     private void SetEnable(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomImage.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -93,18 +93,16 @@ class MysekaiHomeSiteEditButton
     B2:
         if (x0 == 0) goto B15;
         Mysekai.MysekaiCustomButton.RemoveAllAndAddListener(/* … */);
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
 
-    B5:
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         _ = Mysekai.MysekaiMenuUIContent.TutorialEnableEdit;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B15;
         TailCall(UnityEngine.GameObject.SetActive);
-
-    B7:
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
 
     B8:
         _ = CP.SingletonMonoBehaviour<object>.Instance;

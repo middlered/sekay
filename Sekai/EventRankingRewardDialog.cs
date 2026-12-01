@@ -79,7 +79,7 @@ class EventRankingRewardDialog
         if (ArmCondition.NE) goto B14;
         if (x0 == 0) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         if (x0 != 0) goto B12;
         goto B13;
 
@@ -129,7 +129,7 @@ class EventRankingRewardDialog
 
     private void ResetListViewContentPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -149,10 +149,10 @@ class EventRankingRewardDialog
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Generated implementations: 2, 1012 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -183,7 +183,7 @@ class EventRankingRewardDialog
 
     public UniTask SetupAsync(int eventId, int rank, EventRankingCellType type, EventRankingRewardData eventRankingRewardData, Nullable<int> gameCharacterId)
     {
-        // Async MoveNext: 2832 bytes, 173 blocks, 84 conditional branches.
+        // Async MoveNext: 2736 bytes, 167 blocks, 78 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.EventRanking.Data.EventRankingRewardData.Create x1
@@ -194,11 +194,11 @@ class EventRankingRewardDialog
         // Async call: Sekai.ScreenManager.ShowNetworkIndicatorScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2852 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2756 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -220,12 +220,13 @@ class EventRankingRewardDialog
         MasterDataManager.GetMasterEvent(/* … */);
         WorldBloomChapterUtility.IsOpenWorldBloomEvent(/* … */);
         if (w0 == 0) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B6:
+    B18:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
         if (w0 == 0) goto B12;
 

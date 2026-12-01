@@ -33,7 +33,7 @@ class ScreenLayerVirtualLiveLobbyShrineOffice
 
     private void InitializeTab()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -105,20 +105,20 @@ class ScreenLayerVirtualLiveLobbyShrineOffice
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B23;
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B16:
-        if (x22 != 0) goto B20;
-        if (w9 != 0) goto B19;
+    B24:
+        if (x1 != 0) goto B26;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B19:
+    B25:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B20:
+    B26:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B23;
@@ -252,7 +252,7 @@ class ScreenLayerVirtualLiveLobbyShrineOffice
 
     private void OnSelectTab(UIPartsLeftTabListCellBase.ViewData viewData)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

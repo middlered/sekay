@@ -10,7 +10,7 @@ class UIPartsSwitchFadeController
 
     private void OnFinishFadeOut()
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -91,8 +91,7 @@ class UIPartsSwitchFadeController
 
     B2:
         if (w21 == 0) goto B5;
-        if (w8 == 0) goto B5;
-        return;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
 
     B5:
         if (x21 == 0) goto B13;
@@ -109,6 +108,8 @@ class UIPartsSwitchFadeController
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         if (x0 == 0) goto B27;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
+
+    B4:
         return;
 
     B13:
@@ -124,15 +125,13 @@ class UIPartsSwitchFadeController
         if ((w8 & (1UL << 0)) == 0) goto B24;
 
     B17:
-        if (w8 == 0) goto B25;
+        if (w8 == 0) goto B33;
 
-    B18:
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-
-    B19:
+    B31:
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B20:
+    B32:
         if (w8 != 0) goto B22;
         UnresolvedCall();
 
@@ -146,12 +145,11 @@ class UIPartsSwitchFadeController
 
     B24:
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B31;
 
-    B25:
+    B33:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B19;
-        goto B20;
+        goto B31;
 
     B27:
         UnresolvedCall();
@@ -162,8 +160,8 @@ class UIPartsSwitchFadeController
 
     public void Update()
     {
-        // Generated implementations: 2, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 56 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -173,8 +171,9 @@ class UIPartsSwitchFadeController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.LT) goto B7;

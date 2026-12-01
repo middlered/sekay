@@ -29,9 +29,9 @@ class CostumeSelectSortOrder
 
     B2:
         // cmp w23, #1
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B24;
         // cmp w23, #3
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B7;
         // cmp w23, #2
         if (ArmCondition.NE) goto B11;
         if (x20 == 0) goto B23;
@@ -39,14 +39,14 @@ class CostumeSelectSortOrder
 
     B7:
         if (x20 == 0) goto B23;
-        TailCall(Sekai.CostumeSelectCell.ViewData.GetHeadSortValue);
-
-    B9:
-        if (x20 == 0) goto B23;
         CostumeSelectCell.ViewData.IsSettingCostume(/* … */);
         CostumeSelectCell.ViewData.GetSeriesSortValueHair(/* … */);
         // cmp w22, #0
         return Result();
+
+    B24:
+        if (x20 == 0) goto B23;
+        TailCall(Sekai.CostumeSelectCell.ViewData.GetHeadSortValue);
 
     B11:
         UnresolvedCall();
@@ -90,7 +90,7 @@ class CostumeSelectSortOrder
 
     private List<CostumeSelectCell.ViewData> SortCostumeById(Dictionary<int, CostumeSelectCell.ViewData> maps, CostumePartType partType, SortOrderBy sortOrder, int costume3dId, MasterCostume3DDataModel costume1, MasterCostume3DDataModel costume2)
     {
-        // Generated implementations: 3, 228 bytes total.
+        // Generated implementations: 3, 220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -153,10 +153,10 @@ class CostumeSelectSortOrder
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B17:
+    B25:
         CP.LogUtility.LogError(/* … */);
         if (x19 == 0) goto B23;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
@@ -182,7 +182,7 @@ class CostumeSelectSortOrder
 
     private List<CostumeSelectCell.ViewData> SortCostumeByObtainedAt(Dictionary<int, CostumeSelectCell.ViewData> maps, CostumePartType partType, SortOrderBy sortOrder, int costume3dId, MasterCostume3DDataModel costume1, MasterCostume3DDataModel costume2)
     {
-        // Generated implementations: 5, 300 bytes total.
+        // Generated implementations: 5, 292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -250,15 +250,28 @@ class CostumeSelectSortOrder
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B20:
+    B39:
         CP.LogUtility.LogError(/* … */);
         if (x19 == 0) goto B37;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B16;
+
+    B35:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        goto B18;
 
     B22:
         UnresolvedCall();
@@ -298,19 +311,6 @@ class CostumeSelectSortOrder
 
     B32:
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
-
-    B33:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-
-    B34:
-        UnresolvedCall();
-        if (w8 != 0) goto B16;
-
-    B35:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B17;
-        goto B18;
 
     B37:
         UnresolvedCall();
@@ -318,7 +318,7 @@ class CostumeSelectSortOrder
 
     private List<CostumeSelectCell.ViewData> SortCostumeByRarity(Dictionary<int, CostumeSelectCell.ViewData> maps, CostumePartType partType, SortOrderBy sortOrder, int costume3dId, MasterCostume3DDataModel costume1, MasterCostume3DDataModel costume2)
     {
-        // Generated implementations: 5, 300 bytes total.
+        // Generated implementations: 5, 292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -386,15 +386,28 @@ class CostumeSelectSortOrder
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B20:
+    B39:
         CP.LogUtility.LogError(/* … */);
         if (x19 == 0) goto B37;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B16;
+
+    B35:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        goto B18;
 
     B22:
         UnresolvedCall();
@@ -434,19 +447,6 @@ class CostumeSelectSortOrder
 
     B32:
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
-
-    B33:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-
-    B34:
-        UnresolvedCall();
-        if (w8 != 0) goto B16;
-
-    B35:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B17;
-        goto B18;
 
     B37:
         UnresolvedCall();
@@ -462,19 +462,19 @@ class CostumeSelectSortOrder
 
     B2:
         // cmp w26, #2
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B24;
         // cmp w26, #1
-        if (ArmCondition.EQ) goto B7;
-        if (w26 != 0) goto B8;
+        if (ArmCondition.EQ) goto B23;
+        if (w26 != 0) goto B25;
         TailCall(Sekai.CostumeSelectSortOrder.SortCostumeById);
 
-    B6:
-        TailCall(Sekai.CostumeSelectSortOrder.SortCostumeByRarity);
-
-    B7:
+    B23:
         TailCall(Sekai.CostumeSelectSortOrder.SortCostumeByObtainedAt);
 
-    B8:
+    B24:
+        TailCall(Sekai.CostumeSelectSortOrder.SortCostumeByRarity);
+
+    B25:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B16;

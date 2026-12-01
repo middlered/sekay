@@ -116,13 +116,12 @@ class CheerfulCarnivalResultTeamView
 
     B30:
         if (x8 == 0) goto B26;
-        if (x8 == 0) goto B26;
-        if (w9 == 0) goto B37;
-        CheerfulCarnival.CheerfulCarnivalResultTeamView.LoadCardImage(/* … */);
-        UnresolvedCall();
+        goto B35;
 
     B34:
         if (x8 == 0) goto B26;
+
+    B35:
         if (x8 == 0) goto B26;
         if (w9 != 0) goto B38;
 
@@ -160,10 +159,10 @@ class CheerfulCarnivalResultTeamView
         AssetManager.LoadAssetBundle(/* … */);
         System.String.op_Equality(/* … */);
         // cmp w0, #0
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B9:
+    B15:
         AssetBundleNames.GetMemberCutoutFileName(/* … */);
         if (x22 == 0) goto B12;
         AssetBundleLoader.LoadResourceMultipleSprite(/* … */);
@@ -192,17 +191,17 @@ class CheerfulCarnivalResultTeamView
 
     public UniTask PlaySlideOutAnimation(CancellationToken ctx)
     {
-        // Async MoveNext: 1192 bytes, 67 blocks, 29 conditional branches.
+        // Async MoveNext: 1148 bytes, 64 blocks, 26 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Animator.Play x1
-        // Generated implementations: 3, 1300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1256 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

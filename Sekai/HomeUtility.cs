@@ -145,30 +145,34 @@ class HomeUtility
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
-        if (w8 == 0) goto B6;
-        if (x21 != 0) goto B10;
-        goto B7;
+        if (w8 == 0) goto B17;
+        if (x21 == 0) goto B7;
 
-    B6:
+    B16:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 != 0) goto B11;
+
+    B13:
+        return;
+
+    B17:
         UnresolvedCall();
-        if (x21 != 0) goto B10;
+        if (x21 != 0) goto B16;
 
     B7:
-        if (w9 != 0) goto B9;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B9:
+    B18:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B10:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B13;
+
+    B11:
         if (x19 == 0) goto B14;
         UnresolvedCall();
-
-    B13:
         return;
 
     B14:
@@ -192,11 +196,6 @@ class HomeUtility
         if (ArmCondition.LT) goto B17;
         goto B9;
 
-    B6:
-        TimeUtility.GetCurrentTimestamp(/* … */);
-        TimeUtility.IsPassedTime(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B15;
-
     B8:
         // cmp w22, w8
         if (ArmCondition.GE) goto B17;
@@ -211,7 +210,12 @@ class HomeUtility
         if (x0 == 0) goto B17;
         if (w8 != 0) goto B6;
         UnresolvedCall();
-        goto B6;
+
+    B6:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        TimeUtility.IsPassedTime(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B15;
+        goto B8;
 
     B15:
         if (x19 == 0) goto B18;
@@ -243,28 +247,39 @@ class HomeUtility
         if (x19 == 0) goto B18;
         UnresolvedCall();
         HomeUtility.AddFriendInvitationMissionReward(/* … */);
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B21:
         HomeUtility.AddAutoExchangeMusicVocal(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B8:
-        if (x8 == 0) goto B18;
-        if (w8 == 0) goto B12;
-        UnresolvedCall();
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
+    B22:
+        if (x9 == 0) goto B18;
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
 
-    B12:
+    B25:
+        if (x8 != 0) goto B29;
+        goto B18;
+
+    B27:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+
+    B28:
+        UnresolvedCall();
         if (x8 == 0) goto B18;
-        if (w8 != 0) goto B17;
+
+    B29:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
@@ -279,7 +294,7 @@ class HomeUtility
 
     public static UniTask<APICore<UserHomeRefreshRequest, UserHomeRefreshResponse>> GetUserHomeRefreshRequestAsync(List<RefreshableType> refreshableTypes)
     {
-        // Async MoveNext: 1516 bytes, 75 blocks, 28 conditional branches.
+        // Async MoveNext: 1476 bytes, 72 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -289,17 +304,17 @@ class HomeUtility
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 1736 bytes total.
+        // Generated implementations: 5, 1696 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

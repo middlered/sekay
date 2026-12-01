@@ -10,7 +10,7 @@ class LiveMissionItemThumbnail
 
     public UniTask ChangeThumbnailAnimation(MasterLiveMissionModel targetMission)
     {
-        // Async MoveNext: 2032 bytes, 105 blocks, 36 conditional branches.
+        // Async MoveNext: 1996 bytes, 102 blocks, 33 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: DG.Tweening.DOTween.Sequence x1
@@ -24,11 +24,11 @@ class LiveMissionItemThumbnail
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 2244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2204 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -166,24 +166,24 @@ class LiveMissionItemThumbnail
         LiveMissionItemThumbnail.SetupNextItemThumbnail(/* … */);
         if (x0 == 0) goto B20;
         UIPartsItemThumbnail.set_Interactable(/* … */);
-        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B21;
         if (x0 == 0) goto B20;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B21;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         if (x21 == 0) goto B20;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
 
-    B14:
-        if (w8 == 0) goto B17;
+    B21:
+        if (w9 == 0) goto B23;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B18;
 
     B16:
         return;
 
-    B17:
+    B23:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B16;

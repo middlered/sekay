@@ -5,12 +5,12 @@ class StampUtility
 {
     static StampUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -18,7 +18,7 @@ class StampUtility
 
     public static List<UserStamp> AddUserStampHistory(List<UserStamp> userStampHistoryList, int id)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B9;
         if (w8 == 0) goto B10;
 
@@ -35,8 +35,8 @@ class StampUtility
 
     B6:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Insert(/* … */);
-        if (w8 == 0) goto B31;
-        if (x20 != 0) goto B35;
+        if (w8 == 0) goto B43;
+        if (x1 != 0) goto B45;
         goto B32;
 
     B9:
@@ -69,23 +69,33 @@ class StampUtility
         if ((w8 & (1UL << 0)) == 0) goto B28;
 
     B13:
-        if (w8 == 0) goto B29;
+        if (w8 == 0) goto B42;
 
-    B14:
+    B40:
         if ((w8 & (1UL << 0)) != 0) goto B16;
-
-    B15:
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B18:
+    B41:
         CP.LogUtility.LogError(/* … */);
 
     B19:
         return Result();
+
+    B27:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B28:
+        UnresolvedCall();
+        if (w8 != 0) goto B40;
+
+    B42:
+        UnresolvedCall();
+        goto B40;
 
     B20:
         UnresolvedCall();
@@ -104,33 +114,20 @@ class StampUtility
         UnresolvedCall();
         return Result();
 
-    B27:
+    B43:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B13;
-
-    B28:
-        UnresolvedCall();
-        if (w8 != 0) goto B14;
-
-    B29:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B15;
-        goto B16;
-
-    B31:
-        UnresolvedCall();
-        if (x20 != 0) goto B35;
+        if (x1 != 0) goto B45;
 
     B32:
-        if (w9 != 0) goto B34;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B34:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B35:
+    B45:
         CP.IEnumerableExtensions.Distinct<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B38;
@@ -253,17 +250,17 @@ class StampUtility
         if (x0 == 0) goto B13;
         UserDataManager.GetFavoriteStamps(/* … */);
         if (x21 == 0) goto B14;
-        goto B8;
+        goto B19;
 
     B6:
 
     B7:
         UnresolvedCall();
         // cmp w8, #0x14
-        if (ArmCondition.GE) goto B12;
+        if (ArmCondition.GE) goto B20;
 
-    B8:
-        if (x23 != 0) goto B10;
+    B19:
+        if (x22 != 0) goto B10;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -273,7 +270,7 @@ class StampUtility
         if (x8 != 0) goto B6;
         goto B7;
 
-    B12:
+    B20:
         return Result();
 
     B13:
@@ -296,7 +293,7 @@ class StampUtility
         if (w8 == 0) goto B5;
 
     B2:
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B9;
         goto B8;
 
     B4:
@@ -311,7 +308,7 @@ class StampUtility
         UnresolvedCall();
         if (x0 == 0) goto B8;
 
-    B6:
+    B9:
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B8;
@@ -331,7 +328,7 @@ class StampUtility
 
     public static List<UserStamp> SortAndOrderStampList(StampUtility.StampSortMode currentSortMode, SortOrderBy currentOrder, List<UserStamp> userStampList)
     {
-        // Generated implementations: 6, 520 bytes total.
+        // Generated implementations: 6, 512 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -372,15 +369,15 @@ class StampUtility
 
     B12:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B51;
         UnresolvedCall();
 
-    B14:
-        if (x20 != 0) goto B18;
-        if (w9 != 0) goto B17;
+    B51:
+        if (x19 != 0) goto B18;
+        if (w9 != 0) goto B53;
         UnresolvedCall();
 
-    B17:
+    B53:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();

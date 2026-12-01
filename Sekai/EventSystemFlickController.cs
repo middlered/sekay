@@ -5,10 +5,10 @@ class EventSystemFlickController
 {
     public EventSystemFlickController()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -37,7 +37,8 @@ class EventSystemFlickController
     B4:
         // fcmp s0, s2
         if (ArmCondition.LT) goto B13;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x8 != 0) goto B20;
         goto B21;
 
@@ -48,21 +49,24 @@ class EventSystemFlickController
     B9:
         // fcmp s0, s2
         if (ArmCondition.LT) goto B17;
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x8 != 0) goto B20;
         goto B21;
 
     B13:
         // fcmp s0, s1
         if (ArmCondition.HI) goto B21;
-        if (w8 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         if (x8 != 0) goto B20;
         goto B21;
 
     B17:
         // fcmp s0, s1
         if (ArmCondition.HI) goto B21;
-        if (w8 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         if (x8 == 0) goto B21;
 
     B20:

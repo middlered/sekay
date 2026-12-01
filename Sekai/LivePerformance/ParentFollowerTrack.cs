@@ -49,16 +49,16 @@ class ParentFollowerTrack
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
-        goto B58;
+        goto B83;
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B58;
+        if (w0 != 0) goto B83;
 
     B9:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B83;
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
@@ -175,11 +175,11 @@ class ParentFollowerTrack
     B57:
         LivePerformance.ParentFollowerTrack.UpdateCharacterBinding(/* … */);
 
-    B58:
-        if (w8 != 0) goto B60;
+    B83:
+        if (w9 != 0) goto B85;
         UnresolvedCall();
 
-    B60:
+    B85:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
 
     B61:
@@ -273,24 +273,34 @@ class ParentFollowerTrack
 
     public Transform GetBindingChildTransform()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B14:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B5;
+
+    B8:
+
+    B9:
+        return Result();
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
+
+    B16:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B5:
         if (x0 == 0) goto B11;
         UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
         if (x0 == 0) goto B9;
         // cmp w11, w10
         if (ArmCondition.HS) goto B10;
-
-    B9:
         return Result();
 
     B10:
@@ -351,27 +361,27 @@ class ParentFollowerTrack
         if (x0 == 0) goto B19;
         UnityEngine.Component.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 != 0) goto B11;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
 
     B9:
-        if (x20 != 0) goto B15;
+        if (x20 != 0) goto B22;
         goto B19;
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B13:
+    B21:
         UnityEngine.Object.Destroy(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
 
     B14:
         UnresolvedCall();
         if (x20 == 0) goto B19;
 
-    B15:
+    B22:
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
@@ -386,10 +396,10 @@ class ParentFollowerTrack
     private void OnValidate()
     {
         // cmp w8, w9
-        if (ArmCondition.NE) goto B2;
+        if (ArmCondition.NE) goto B5;
         return;
 
-    B2:
+    B5:
         LivePerformance.ParentFollowerTrack.InActivePlayerParentFollower(/* … */);
         TailCall(Sekai.LivePerformance.ParentFollowerTrack.UpdateCharacterBinding);
     }
@@ -410,7 +420,7 @@ class ParentFollowerTrack
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
 
-    B5:
+    B24:
         return Result();
 
     B6:
@@ -430,20 +440,20 @@ class ParentFollowerTrack
     B9:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B24;
 
     B10:
         if (w8 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
 
-    B12:
+    B25:
         return Result();
 
     B13:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B25;
 
     B14:
         LivePerformance.ParentFollowerTrack.FindCharacter(/* … */);

@@ -32,21 +32,21 @@ class MCTimelineCharacterRotateTrack
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B45;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B60;
 
     B5:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B8;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B60:
         UnresolvedCall();
-        goto B9;
+        goto B61;
 
     B8:
 
-    B9:
-        CallIndirect(x8);
+    B61:
+        CallIndirect(x9);
 
     B10:
         if (x24 == 0) goto B41;
@@ -140,24 +140,24 @@ class MCTimelineCharacterRotateTrack
 
     B46:
         UnresolvedCall();
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
 
-    B54:
+    B62:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B58;
+        if (ArmCondition.NE) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         if (x25 != 0) goto B31;
         goto B38;
 
-    B58:
+    B64:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

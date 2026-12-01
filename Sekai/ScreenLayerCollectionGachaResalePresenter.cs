@@ -15,19 +15,19 @@ class ScreenLayerCollectionGachaResalePresenter
 
     public int GetCollectionGachaShopId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int GetCurrentTabIndex()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerCollectionGachaResaleModel.GetCurrentTabIndex);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -59,12 +59,12 @@ class ScreenLayerCollectionGachaResalePresenter
 
     public void Setup(ScreenLayerCollectionGachaResaleView view, ScreenLayerCollectionGachaResale.BootArgs bootArgs)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         if (x20 == 0) goto B5;
         UnresolvedCall();
@@ -81,7 +81,7 @@ class ScreenLayerCollectionGachaResalePresenter
 
     public UniTask Warmup(Action onFinish)
     {
-        // Async MoveNext: 2556 bytes, 151 blocks, 59 conditional branches.
+        // Async MoveNext: 2476 bytes, 145 blocks, 53 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.AssetBundleNames.GetCollectionGachaLogoName x1
@@ -91,11 +91,11 @@ class ScreenLayerCollectionGachaResalePresenter
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
-        // Generated implementations: 6, 2608 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 2528 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -43,21 +43,21 @@ class AmbientLightTrack
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B73;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B84;
 
     B5:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B8;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B84:
         UnresolvedCall();
-        goto B9;
+        goto B85;
 
     B8:
 
-    B9:
-        CallIndirect(x8);
+    B85:
+        CallIndirect(x9);
 
     B10:
         if (x24 == 0) goto B70;
@@ -226,20 +226,20 @@ class AmbientLightTrack
 
     B74:
         UnresolvedCall();
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
 
-    B78:
+    B86:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B82;
+        if (ArmCondition.NE) goto B88;
         UnresolvedCall();
         UnresolvedCall();
         if (x25 != 0) goto B27;
         goto B34;
 
-    B82:
+    B88:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -162,16 +162,16 @@ class StoryFavoriteCommentSettingDialog
 
     public void ResetVerticalNormalizedPosition()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.ScrollRect.set_verticalNormalizedPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(StoryFavoriteCommentSettingDialog.ViewData viewData)
     {
-        // Generated implementations: 3, 188 bytes total.
+        // Generated implementations: 3, 184 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -191,7 +191,6 @@ class StoryFavoriteCommentSettingDialog
         if (x0 == 0) goto B18;
         StoryFavorite.StoryFavoriteListCell.HideOptions(/* … */);
         if (x0 == 0) goto B18;
-        // cmp w8, #0
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -239,10 +238,10 @@ class StoryFavoriteCommentSettingDialog
 
     public string get_Comment()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

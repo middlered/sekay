@@ -35,7 +35,7 @@ class PutUserAuthIgnoreRuleAgreementAPI
 
     public override string Execute(APICore<A, B>.OnAPIEventHandler onCallBackResponse)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -44,8 +44,8 @@ class PutUserAuthIgnoreRuleAgreementAPI
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
+    B15:
+        if (x1 == 0) goto B9;
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();
@@ -135,7 +135,7 @@ class PutUserAuthIgnoreRuleAgreementAPI
         _ = EnvironmentConfig.VersionData;
         UnresolvedCall();
         CallConstructor<AppVersionResponse>(/* … */);
-        if (x21 == 0) goto B29;
+        if (x22 == 0) goto B29;
         UnresolvedCall();
         _ = EnvironmentConfig.VersionData;
         if (x0 == 0) goto B29;

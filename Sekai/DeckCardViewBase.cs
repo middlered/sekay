@@ -145,55 +145,54 @@ class DeckCardViewBase
         if (x0 == 0) goto B28;
         _ = UnityEngine.GameObject.activeSelf;
         // cmp w21, w0
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B29;
         if (x0 == 0) goto B28;
         UnityEngine.GameObject.SetActive(/* … */);
 
-    B11:
-        if (w8 == 0) goto B19;
+    B29:
+        if (w9 == 0) goto B36;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B20;
 
-    B13:
-        if (w8 == 0) goto B22;
+    B31:
+        if (w9 == 0) goto B38;
 
-    B14:
+    B32:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B23;
 
-    B15:
-        if (w8 == 0) goto B26;
+    B33:
+        if (w9 == 0) goto B40;
 
-    B16:
+    B34:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B27;
 
     B17:
         if (x0 == 0) goto B28;
-        // cmp w8, #0
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B19:
+    B36:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B31;
 
     B20:
         if (x8 == 0) goto B28;
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B32;
 
-    B22:
+    B38:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B33;
 
     B23:
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B34;
 
-    B26:
+    B40:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B17;
@@ -306,19 +305,19 @@ class DeckCardViewBase
 
     public bool get_VisibleLock()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_VisiblePlus()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -384,10 +383,10 @@ class DeckCardViewBase
 
     public void set_VisiblePlus(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

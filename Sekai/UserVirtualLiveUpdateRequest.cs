@@ -31,7 +31,7 @@ class UserVirtualLiveUpdateRequest
 
     B2:
         UnresolvedCall();
-        if (x20 == 0) goto B48;
+        if (x20 == 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -54,84 +54,86 @@ class UserVirtualLiveUpdateRequest
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B13;
+        if (x8 != 0) goto B28;
         goto B27;
 
     B12:
         UnresolvedCall();
         if (x8 == 0) goto B27;
 
-    B13:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
-        if (x28 == 0) goto B48;
+        if (x27 == 0) goto B53;
 
     B15:
         // cmp w25, w8
         if (ArmCondition.GE) goto B27;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x8 == 0) goto B48;
+        if (x8 == 0) goto B53;
         // cmp w25, w9
-        if (ArmCondition.HS) goto B49;
-        if (x8 == 0) goto B48;
-        if (x24 == 0) goto B48;
+        if (ArmCondition.HS) goto B48;
+        if (x8 == 0) goto B53;
+        if (x24 == 0) goto B53;
         UnresolvedCall();
-        if (x8 == 0) goto B48;
+        if (x8 == 0) goto B53;
         // cmp w25, w9
-        if (ArmCondition.HS) goto B49;
-        if (x8 == 0) goto B48;
+        if (ArmCondition.HS) goto B48;
+        if (x8 == 0) goto B53;
         UnresolvedCall();
         if (x0 == 0) goto B50;
         // cmp w25, w8
-        if (ArmCondition.HS) goto B49;
+        if (ArmCondition.HS) goto B48;
         UnresolvedCall();
-        if (x28 != 0) goto B15;
-        goto B48;
+        if (x27 != 0) goto B15;
+        goto B53;
 
     B27:
         if (x8 == 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
-        if (x27 == 0) goto B48;
+        if (x26 == 0) goto B53;
 
     B30:
         // cmp w24, w8
         if (ArmCondition.GE) goto B39;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x8 == 0) goto B48;
+        if (x8 == 0) goto B53;
         // cmp w24, w9
-        if (ArmCondition.HS) goto B49;
-        if (x8 == 0) goto B48;
-        if (x23 == 0) goto B48;
+        if (ArmCondition.HS) goto B48;
+        if (x8 == 0) goto B53;
+        if (x23 == 0) goto B53;
         UnresolvedCall();
         if (x0 == 0) goto B50;
         // cmp w24, w8
-        if (ArmCondition.HS) goto B49;
+        if (ArmCondition.HS) goto B48;
         UnresolvedCall();
-        if (x27 != 0) goto B30;
-        goto B48;
+        if (x26 != 0) goto B30;
+
+    B53:
+        UnresolvedCall();
 
     B39:
         if (x8 == 0) goto B47;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B48;
-        if (x22 == 0) goto B48;
+        if (x8 == 0) goto B53;
+        if (x22 == 0) goto B53;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B48;
+        if (x8 == 0) goto B53;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B48;
+        if (x22 == 0) goto B53;
         UnresolvedCall();
-        if (x8 == 0) goto B48;
+        if (x8 == 0) goto B53;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B48;
+        if (x21 == 0) goto B53;
         UnresolvedCall();
 
     B47:
@@ -141,9 +143,6 @@ class UserVirtualLiveUpdateRequest
         return;
 
     B48:
-        UnresolvedCall();
-
-    B49:
         UnresolvedCall();
 
     B50:

@@ -218,7 +218,7 @@ class ScreenshotCaptureModel
 
     public UniTask RestoreAsync()
     {
-        // Async MoveNext: 2664 bytes, 169 blocks, 74 conditional branches.
+        // Async MoveNext: 2576 bytes, 163 blocks, 68 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.Mysekai.EffectManager.RemoveIgnoreEmit x1
         // Async call: Sekai.Mysekai.GameStateManager.RemoveContext x1
@@ -227,11 +227,11 @@ class ScreenshotCaptureModel
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteType x1
         // Async call: Sekai.Mysekai.Site.SiteManager.ChangeCurrentSiteOnlyData x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
-        // Generated implementations: 2, 2676 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2588 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -241,17 +241,17 @@ class ScreenshotCaptureModel
 
     private UniTask RestoreEnvironmentAsync()
     {
-        // Async MoveNext: 1668 bytes, 112 blocks, 46 conditional branches.
+        // Async MoveNext: 1612 bytes, 109 blocks, 43 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.EnvironmentCrossFieldParam..ctor x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x2
         // Async call: Sekai.Mysekai.SiteEnvironmentManager.CrossFade x1
         // Async call: Sekai.Mysekai.SiteEnvironmentUtility.GetSiteEnvironmentId x2
-        // Generated implementations: 2, 1680 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1624 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -261,7 +261,7 @@ class ScreenshotCaptureModel
 
     private UniTask RestoreNpcAsync()
     {
-        // Async MoveNext: 2076 bytes, 122 blocks, 49 conditional branches.
+        // Async MoveNext: 2040 bytes, 120 blocks, 46 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.TimeoutController..ctor x1
@@ -273,11 +273,11 @@ class ScreenshotCaptureModel
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 2088 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2052 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -291,7 +291,7 @@ class ScreenshotCaptureModel
 
     public UniTask<bool> SetupAsync()
     {
-        // Async MoveNext: 2860 bytes, 173 blocks, 67 conditional branches.
+        // Async MoveNext: 2816 bytes, 170 blocks, 64 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Sekai.Mysekai.EffectManager.AddIgnoreEmit x1
@@ -305,17 +305,17 @@ class ScreenshotCaptureModel
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x2
         // Async call: System.String.Concat x1
-        // Generated implementations: 2, 2952 bytes total.
+        // Generated implementations: 2, 2908 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -326,17 +326,17 @@ class ScreenshotCaptureModel
 
     private UniTask SetupEnvironmentAsync()
     {
-        // Async MoveNext: 1668 bytes, 112 blocks, 46 conditional branches.
+        // Async MoveNext: 1612 bytes, 109 blocks, 43 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.EnvironmentCrossFieldParam..ctor x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x2
         // Async call: Sekai.Mysekai.SiteEnvironmentManager.CrossFade x1
         // Async call: Sekai.Mysekai.SiteEnvironmentUtility.GetSiteEnvironmentId x2
-        // Generated implementations: 2, 1680 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1624 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

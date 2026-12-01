@@ -7,38 +7,36 @@ class ScreenLayerPlayerProfile.BootArgs
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
         CallConstructor<System.Object>(/* … */);
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B12;
 
-    B2:
+    B10:
         _ = CustomProfile.CustomProfileUtility.IsSetToCustomProfile;
-        if (w0 == 0) goto B8;
-
-    B3:
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        CustomProfile.CustomProfileUtility.GetClientUserProfileData(/* … */);
-        _ = CustomProfile.CustomProfileUtility.SettingProfileId;
-        CustomProfile.CustomProfileUtility.GetCardGroupData(/* … */);
-        UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileViewer.BootArgs>(/* … */);
-        goto B9;
+        if (w0 != 0) goto B3;
+        goto B14;
 
     B6:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B10;
 
-    B7:
+    B12:
         UnresolvedCall();
         _ = CustomProfile.CustomProfileUtility.IsSetToCustomProfile;
-        if (w0 != 0) goto B3;
+        if (w0 == 0) goto B14;
 
-    B8:
+    B3:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
 
-    B9:
+    B13:
+        CustomProfile.CustomProfileUtility.GetClientUserProfileData(/* … */);
+        _ = CustomProfile.CustomProfileUtility.SettingProfileId;
+        CustomProfile.CustomProfileUtility.GetCardGroupData(/* … */);
+        UnresolvedCall();
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileViewer.BootArgs>(/* … */);
+
+    B14:
         UnresolvedCall();
         return Result();
     }
@@ -77,11 +75,10 @@ class ScreenLayerPlayerProfile.BootArgs
 
     public bool get_WantUpdateOnStackData()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return Result();
 
-    B2:
-        // cmp w8, #0
+    B5:
         return Result();
     }
 

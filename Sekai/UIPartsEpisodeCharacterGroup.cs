@@ -53,15 +53,15 @@ class UIPartsEpisodeCharacterGroup
 
     B9:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B75;
         UnresolvedCall();
 
-    B11:
-        if (x20 != 0) goto B15;
-        if (w9 != 0) goto B14;
+    B75:
+        if (x19 != 0) goto B15;
+        if (w9 != 0) goto B77;
         UnresolvedCall();
 
-    B14:
+    B77:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -105,7 +105,7 @@ class UIPartsEpisodeCharacterGroup
     B30:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B42;
-        if (x20 == 0) goto B54;
+        if (x20 == 0) goto B53;
         if (x9 == 0) goto B36;
 
     B34:
@@ -126,7 +126,7 @@ class UIPartsEpisodeCharacterGroup
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B55;
         _ = CharacterIconAtlasAssetBundleInfo.AtlasFileName;
-        if (x21 == 0) goto B53;
+        if (x21 == 0) goto B54;
         AssetManager.LoadAssetBundle<object>(/* … */);
         if (x19 == 0) goto B56;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
@@ -332,17 +332,17 @@ class UIPartsEpisodeCharacterGroup
 
     public UniTask Setup(List<MasterCharacter2D> characters, CancellationTokenSource cancellationTokenSource)
     {
-        // Async MoveNext: 1444 bytes, 75 blocks, 32 conditional branches.
+        // Async MoveNext: 1384 bytes, 72 blocks, 29 conditional branches.
         // Async call: Sekai.UIPartsEpisodeCharacterGroup.CreateCharacterIconAtlases x1
         // Async call: Sekai.UIPartsEpisodeCharacterGroup.LoadCharacters x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 3, 1560 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1500 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -354,16 +354,16 @@ class UIPartsEpisodeCharacterGroup
 
     private UniTask UpdateCharacters(CancellationTokenSource cancellationTokenSource)
     {
-        // Async MoveNext: 1448 bytes, 100 blocks, 43 conditional branches.
+        // Async MoveNext: 1388 bytes, 96 blocks, 39 conditional branches.
         // Async call: CP.SystemUtility.WaitForSeconds x1
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.UIPartsEpisodeCharacterGroup.LoadCharacters x1
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x2
-        // Generated implementations: 2, 1460 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1400 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -5,10 +5,10 @@ class CharacterHeelOffsetOffMixerBehaviour
 {
     public CharacterHeelOffsetOffMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.CharacterMixerBehaviour<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -72,10 +72,10 @@ class CharacterHeelOffsetOffMixerBehaviour
 
     public void Initialize(CharacterTrackAsset<TClip>.State state, CharacterModel characterModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

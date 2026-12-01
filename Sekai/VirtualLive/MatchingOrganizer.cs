@@ -274,7 +274,7 @@ class MatchingOrganizer
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B5;
+        if (x23 == 0) goto B5;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -377,7 +377,7 @@ class MatchingOrganizer
     public void OnSuccessReserveRoom(string roomId)
     {
         // Generated implementations: 2, 284 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -385,7 +385,7 @@ class MatchingOrganizer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
@@ -393,7 +393,7 @@ class MatchingOrganizer
     B4:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B8;
-        goto B10;
+        goto B16;
 
     B6:
         UnresolvedCall();
@@ -402,13 +402,13 @@ class MatchingOrganizer
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B16;
 
     B8:
         if (x0 == 0) goto B12;
         SuperVirtualLive.MatchingController.Disconnect(/* … */);
 
-    B10:
+    B16:
         VirtualLive.MatchingOrganizer.Destroy(/* … */);
         UnresolvedCall();
         CallConstructor<PostPrivateLiveRoomNumberAPI>(/* … */);
@@ -417,7 +417,7 @@ class MatchingOrganizer
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x23 == 0) goto B12;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -434,15 +434,15 @@ class MatchingOrganizer
 
     public UniTask StartComeback(Action<Nullable<int>> onJoinComplete, Action onMatchingFailed)
     {
-        // Async MoveNext: 1176 bytes, 66 blocks, 28 conditional branches.
+        // Async MoveNext: 1132 bytes, 63 blocks, 25 conditional branches.
         // Async call: Sekai.SuperVirtualLive.MatchingController.StartComeback x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1144 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -86,19 +86,19 @@ class ScreenLayerAutoLiveFront
         AutoLiveUtility.FinishConsecutiveAutoLive(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 == 0) goto B26;
-        if (x21 == 0) goto B27;
+        if (w8 == 0) goto B33;
+        if (x1 == 0) goto B27;
 
-    B24:
+    B32:
         AutoLiveUtility.ShowConsecutiveAutoLivePauseDialog(/* … */);
         if (x19 == 0) goto B30;
 
     B25:
         TailCall(Unresolved);
 
-    B26:
+    B33:
         UnresolvedCall();
-        if (x21 != 0) goto B24;
+        if (x1 != 0) goto B32;
 
     B27:
         if (w9 != 0) goto B29;

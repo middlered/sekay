@@ -17,12 +17,12 @@ class SlideNoticeContoller<__Il2CppFullySharedGenericType, object>
     B2:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B6;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B7;
         goto B8;
 
-    B6:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B8;
 
     B7:
@@ -40,7 +40,7 @@ class SlideNoticeContoller<__Il2CppFullySharedGenericType, object>
 
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B18;
+        if (x19 != 0) goto B23;
 
     B12:
         return;
@@ -50,21 +50,21 @@ class SlideNoticeContoller<__Il2CppFullySharedGenericType, object>
 
     B14:
         UnresolvedCall();
-        goto B16;
-        goto B16;
+        goto B21;
+        goto B21;
 
-    B16:
+    B21:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B19;
+        if (ArmCondition.NE) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B12;
 
-    B18:
+    B23:
         UnresolvedCall();
 
-    B19:
+    B24:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -115,25 +115,20 @@ class SlideNoticeContoller<__Il2CppFullySharedGenericType, object>
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
-        goto B10;
+        goto B45;
 
     B9:
 
-    B10:
+    B45:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B13;
-        // cmp w22, #1
-        if (ArmCondition.GE) goto B14;
-        goto B41;
-
-    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
-        // cmp w22, #1
-        if (ArmCondition.LT) goto B41;
 
-    B14:
+    B47:
+        // cmp w21, #1
+        if (ArmCondition.LT) goto B41;
         if (x24 == 0) goto B43;
         goto B17;
 
@@ -236,12 +231,12 @@ class SlideNoticeContoller<__Il2CppFullySharedGenericType, object>
     B2:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
-        if ((w9 & (1UL << 0)) != 0) goto B6;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B7;
         goto B8;
 
-    B6:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B8;
 
     B7:

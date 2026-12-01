@@ -10,7 +10,8 @@ class MusicSelectCellBase.ViewData
 
     public bool IsPreliminaryTournamentMusic()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (x0 == 0) goto B4;
         _ = MusicViewDataBase.MusicId;
         TailCall(Sekai.PreliminaryTournamentUtility.IsSpecifiedMusic);

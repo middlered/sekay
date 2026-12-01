@@ -10,16 +10,16 @@ class CharaTicketExchangeMemberDetailPage
 
     private void OnClickChangeCardType()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardHorizontal.UpdateCard);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask Setup(TicketExchangeCell.ViewData data)
     {
-        // Async MoveNext: 1740 bytes, 117 blocks, 48 conditional branches.
+        // Async MoveNext: 1704 bytes, 114 blocks, 45 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.CardSkillInfo.Setup x1
         // Async call: Sekai.CardUtility.CanDoSpecialTraining x1
@@ -31,11 +31,11 @@ class CharaTicketExchangeMemberDetailPage
         // Async call: Sekai.UIPartsCardHorizontal.Setup x1
         // Async call: System.Action..ctor x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 2, 1752 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1716 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

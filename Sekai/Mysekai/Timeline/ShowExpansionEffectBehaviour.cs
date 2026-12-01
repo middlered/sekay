@@ -10,10 +10,10 @@ class ShowExpansionEffectBehaviour
 
     public override void OnGraphStop(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnityEngine.Playables.PlayableBehaviour.OnGraphStop(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B4;
@@ -25,14 +25,14 @@ class ShowExpansionEffectBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B8;
@@ -47,7 +47,7 @@ class ShowExpansionEffectBehaviour
         if (x0 == 0) goto B9;
         // fcmp s1, s2
         // fcmp s1, #0.0
-        // fcmp s15, #0.0
+        // fcmp s14, #0.0
         Mysekai.SiteEnvironmentViewManager.SetSiteExtension(/* … */);
 
     B8:

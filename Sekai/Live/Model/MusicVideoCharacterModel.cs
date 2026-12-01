@@ -79,10 +79,10 @@ class MusicVideoCharacterModel
         if (x8 == 0) goto B10;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
@@ -132,10 +132,10 @@ class MusicVideoCharacterModel
         if (x8 == 0) goto B21;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B18:
+    B24:
         UnityEngine.Debug.LogError(/* … */);
 
     B19:
@@ -151,21 +151,20 @@ class MusicVideoCharacterModel
     public bool TryGetCharacter(int characterNumber, bool isInsert, out CharacterInfo outCharacterInfo)
     {
         if (x8 == 0) goto B17;
-        // cmp w11, #1
+        // cmp w10, #1
         if (ArmCondition.LT) goto B8;
-        goto B5;
+        goto B20;
 
-    B4:
-        // cmp x9, x12
-        // cmp x11, x9
+    B19:
+        // cmp x11, x10
         if (ArmCondition.EQ) goto B14;
 
-    B5:
-        // cmp w21, #0
-        if ((w13 & (1UL << 0)) != 0) goto B4;
-        // cmp w10, w1
-        if (ArmCondition.EQ) goto B16;
-        goto B4;
+    B20:
+        // cmp w13, w2
+        if (ArmCondition.NE) goto B19;
+        // cmp w9, w1
+        if (ArmCondition.EQ) goto B22;
+        goto B19;
 
     B8:
 
@@ -176,7 +175,7 @@ class MusicVideoCharacterModel
     B15:
         return Result();
 
-    B16:
+    B22:
         UnresolvedCall();
         UnresolvedCall();
         // cmp x9, x8

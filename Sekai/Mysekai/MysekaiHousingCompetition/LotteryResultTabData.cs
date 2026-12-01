@@ -5,14 +5,14 @@ class LotteryResultTabData
 {
     static LotteryResultTabData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -87,28 +87,40 @@ class LotteryResultTabData
 
     private string GetIconFileName()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B16;
-        TailJumpIndirect(x10);
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B20;
+        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
         return Result();
+
+    B20:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B13;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B16;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
     B9:
         return Result();
+
+    B10:
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
     B12:
         return Result();
+
+    B13:
         if (w8 != 0) goto B15;
         UnresolvedCall();
 
@@ -129,19 +141,31 @@ class LotteryResultTabData
 
     private string GetTitleName()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B13;
-        TailJumpIndirect(x10);
+    B14:
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B19;
+        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (w8 != 0) goto B8;
         goto B7;
+
+    B19:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B9;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B13;
+        if (w8 != 0) goto B8;
+        goto B7;
+
+    B6:
         if (w8 != 0) goto B8;
 
     B7:
@@ -149,8 +173,8 @@ class LotteryResultTabData
 
     B8:
         TailCall(Sekai.WordingManager.Get);
-        if (w8 != 0) goto B8;
-        goto B7;
+
+    B9:
         if (w8 != 0) goto B8;
         goto B7;
 
@@ -173,24 +197,15 @@ class LotteryResultTabData
 
     public Color get_BaseImageColor()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w9 == 0) goto B6;
-        if (w8 != 0) goto B5;
+    B10:
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
-        goto B9;
-
-    B6:
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-
-    B9:
+    B11:
+        // cmp w19, #0
         return Result();
     }
 

@@ -11,29 +11,38 @@ class ScreenLayerLiveTop
     private void GoToRankLiveTopWithPenaltyCheck()
     {
         // Generated implementations: 1, 132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         RankMatchUtility.GetCurrentPenaltyType(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.LE) goto B28;
+        // cmp w0, #2
+        if (ArmCondition.EQ) goto B32;
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B32;
         // cmp w0, #4
-        if (ArmCondition.HI) goto B23;
-        TailJumpIndirect(x10);
-        RankMatchUtility.ResetLocalCachePenaltyCount(/* … */);
-        goto B15;
+        if (ArmCondition.NE) goto B23;
+        TailCall(Sekai.RankMatchUtility.ShowBannedPlayDialog);
+
+    B28:
+        if (w0 == 0) goto B33;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B23;
         RankMatchUtility.GetLiveTopDialogReportType(/* … */);
         RankMatchUtility.NeedToShowWarnPopup(/* … */);
         if (w0 == 0) goto B15;
         if (w19 == 0) goto B15;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B9:
-        if (x19 != 0) goto B13;
-        if (w9 != 0) goto B12;
+    B30:
+        if (x20 != 0) goto B13;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
     B12:
@@ -44,8 +53,14 @@ class ScreenLayerLiveTop
     B13:
         RankMatchUtility.ShowWarnPenaltyDialog(/* … */);
         TailCall(Sekai.RankMatchUtility.UpdateLiveTopDialogReportType);
+
+    B32:
         RankMatchUtility.NeedToShowWarnPopup(/* … */);
-        if (w0 != 0) goto B20;
+        if (w0 == 0) goto B15;
+        TailCall(Sekai.RankMatchUtility.ShowPlayLimitedByTimeDialog);
+
+    B33:
+        RankMatchUtility.ResetLocalCachePenaltyCount(/* … */);
 
     B15:
         if (w8 != 0) goto B17;
@@ -55,12 +70,6 @@ class ScreenLayerLiveTop
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B22;
         TailCall(Sekai.ScreenManager.PushUIScreen);
-        RankMatchUtility.NeedToShowWarnPopup(/* … */);
-        if (w0 == 0) goto B15;
-
-    B20:
-        TailCall(Sekai.RankMatchUtility.ShowPlayLimitedByTimeDialog);
-        TailCall(Sekai.RankMatchUtility.ShowBannedPlayDialog);
 
     B22:
         UnresolvedCall();
@@ -117,27 +126,27 @@ class ScreenLayerLiveTop
         if (x0 == 0) goto B22;
         UserDataManager.GetUnreadRuleSlideTopics(/* … */);
         if (x0 == 0) goto B7;
-        if (w8 == 0) goto B8;
-        if (x21 != 0) goto B12;
-        goto B9;
+        if (w9 == 0) goto B25;
+        if (x20 != 0) goto B29;
+        goto B26;
 
     B7:
         goto B13;
 
-    B8:
+    B25:
         UnresolvedCall();
-        if (x21 != 0) goto B12;
+        if (x20 != 0) goto B29;
 
-    B9:
-        if (w9 != 0) goto B11;
+    B26:
+        if (w10 != 0) goto B28;
         UnresolvedCall();
 
-    B11:
+    B28:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B29:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
 
     B13:
@@ -192,7 +201,7 @@ class ScreenLayerLiveTop
 
     public void OnClickCheerfulCarnivalLive()
     {
-        // Async MoveNext: 1552 bytes, 96 blocks, 38 conditional branches.
+        // Async MoveNext: 1524 bytes, 94 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.EventUtility.GetMasterEventInSession x1
         // Async call: Sekai.EventUtility.IsCheerfulCarnival x1
@@ -204,11 +213,11 @@ class ScreenLayerLiveTop
         // Async call: Sekai.ScreenLayerLiveTop.OnFinishCheerfulCarnivalTutorialStory x1
         // Async call: System.Action..ctor x2
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1744 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1712 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -326,8 +335,8 @@ class ScreenLayerLiveTop
         if (ArmCondition.NE) goto B8;
         EventUtility.IsPlayableEvent(/* … */);
         if (w0 == 0) goto B8;
-        if (w8 == 0) goto B14;
-        if (x19 == 0) goto B15;
+        if (w8 == 0) goto B20;
+        if (x20 == 0) goto B21;
 
     B7:
         TailCall(Sekai.EventUtility.ShowStartCheerfulCarnivalAnnounceDialog);
@@ -346,12 +355,12 @@ class ScreenLayerLiveTop
         if (x0 == 0) goto B18;
         TailCall(Sekai.ScreenManager.PushUIScreen);
 
-    B14:
+    B20:
         UnresolvedCall();
-        if (x19 != 0) goto B7;
+        if (x20 != 0) goto B7;
 
-    B15:
-        if (w9 != 0) goto B17;
+    B21:
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
@@ -430,7 +439,7 @@ class ScreenLayerLiveTop
 
     private void OnFinishCheerfulCarnivalTutorialStory(MasterEvent eventInSession)
     {
-        // Generated implementations: 4, 904 bytes total.
+        // Generated implementations: 4, 900 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -484,13 +493,14 @@ class ScreenLayerLiveTop
     protected override void OnFinishStartAnimation()
     {
         // Generated implementations: 1, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B11;
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (x0 == 0) goto B17;
         CallIndirect(x9);
         if (x0 == 0) goto B17;
@@ -595,10 +605,10 @@ class ScreenLayerLiveTop
         ApplicationLocalSettings.SaveToStorage(/* … */);
 
     B26:
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
 
-    B28:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -917,7 +927,7 @@ class ScreenLayerLiveTop
 
     private UniTask SetupVirtualLiveIntroduction()
     {
-        // Async MoveNext: 4460 bytes, 250 blocks, 99 conditional branches.
+        // Async MoveNext: 4384 bytes, 245 blocks, 94 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x2
         // Async call: Sekai.StreamingLive.Utility.StreamingLiveUtility.LoadScheduleStatus x1
@@ -941,11 +951,11 @@ class ScreenLayerLiveTop
         // Async call: System.TimeSpan.op_LessThanOrEqual x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 5, 4740 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 4652 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

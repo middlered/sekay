@@ -35,10 +35,10 @@ class ScreenLayerMysekaiDeliveryView
 
     public void EnableDeliveryButton(bool isEnable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -54,19 +54,19 @@ class ScreenLayerMysekaiDeliveryView
 
     public void EnableMenuButton(bool isEnable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiMenuUIContent.EnableMenuButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void EnableSiteMap(bool isEnable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiMenuUIContent.EnableSiteMap);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -82,46 +82,46 @@ class ScreenLayerMysekaiDeliveryView
 
     private void HideDashButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ActionButton.MysekaiDashActionButton.HideWithAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void RegisterCharacterChangeAction(Action<int> action)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiDeliveryCharacterCellGroup.RegisterCharacterChangeAction);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void RegisterDeliveryEndAction(Action onTapEnd)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.DeliveryActionButton.RegisterDeliveryEndAction);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void RegisterDeliveryStartAction(Action onTapStart)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.DeliveryActionButton.RegisterDeliveryStartAction);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void RemoveAllAndAddInformationListener(Action action)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -146,19 +146,19 @@ class ScreenLayerMysekaiDeliveryView
 
     public void SetActiveInformationButton(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetEnabledCharacterCellGroup(bool isEnabled)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiDeliveryCharacterCellGroup.SetEnabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -205,10 +205,10 @@ class ScreenLayerMysekaiDeliveryView
 
     public void SetupCellGroup(List<MysekaiDeliveryCharacterCell.ViewData> cellViewDataList)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiDeliveryCharacterCellGroup.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -229,37 +229,37 @@ class ScreenLayerMysekaiDeliveryView
 
     public void SetupDeliveryGaugeContents(float currentGaugeFill, int remainingCount, int memberBonus)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiDeliveryGaugeContents.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void ShowDashButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ActionButton.MysekaiDashActionButton.ShowWithAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void UnregisterAllButtonsAction()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.DeliveryActionButton.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UpdateCellGroup(List<MysekaiDeliveryCharacterCell.ViewData> cellViewDataList)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiDeliveryCharacterCellGroup.UpdateView);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

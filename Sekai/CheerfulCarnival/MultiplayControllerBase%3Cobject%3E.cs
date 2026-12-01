@@ -84,32 +84,32 @@ class MultiplayControllerBase<object>
 
     public void DestroyObject()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B8;
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         CallIndirect(x9);
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B15;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B8;
 
-    B5:
+    B13:
         CallIndirect(x9);
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B16;
         TailCall(UnityEngine.Object.Destroy);
 
-    B7:
+    B15:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B13;
 
     B8:
         return;
 
-    B9:
+    B16:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }

@@ -62,10 +62,10 @@ class ScreenLayerVirtualLiveLobbyHUD
 
     public void Initialize(VirtualLiveLobbyCamera lobbyCamera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         if (w8 != 0) goto B4;
@@ -163,8 +163,8 @@ class ScreenLayerVirtualLiveLobbyHUD
 
     public LobbyPlayerHUD SetupPlayerName(PlayerView player)
     {
-        // Generated implementations: 2, 72 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        // Generated implementations: 2, 68 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -174,9 +174,9 @@ class ScreenLayerVirtualLiveLobbyHUD
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B22:
         UnresolvedCall();
-        CallConstructor<Multiplay.ScreenLayerVirtualLiveLobbyHUD.<>c__DisplayClass23_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B20;
         UnresolvedCall();
         if (x8 == 0) goto B20;
@@ -194,8 +194,24 @@ class ScreenLayerVirtualLiveLobbyHUD
 
     B9:
         if (x8 == 0) goto B20;
-        if (x0 == 0) goto B20;
-        _ = Avatar.AvatarInfoBase.NickName;
+        if (x23 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B26:
+        Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
+        if (w0 == 0) goto B30;
+        if (w8 != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        WordingManager.Get(/* … */);
+        goto B31;
+
+    B30:
+
+    B31:
         if (x8 == 0) goto B20;
         if (x9 == 0) goto B20;
         if (x0 == 0) goto B20;
@@ -205,7 +221,6 @@ class ScreenLayerVirtualLiveLobbyHUD
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         if (x19 == 0) goto B20;
-        // cmp w23, #0
         SuperVirtualLive.LobbyPlayerHUD.Setup(/* … */);
         if (x8 == 0) goto B20;
         if (x8 == 0) goto B20;
@@ -225,12 +240,12 @@ class ScreenLayerVirtualLiveLobbyHUD
     {
         // Generated implementations: 1, 164 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B37;
 
-    B2:
+    B36:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B34;
+        goto B39;
 
     B4:
         UnresolvedCall();
@@ -241,18 +256,23 @@ class ScreenLayerVirtualLiveLobbyHUD
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B36;
 
-    B5:
+    B37:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B34;
+        if ((w0 & (1UL << 0)) != 0) goto B39;
 
     B6:
         if (x21 == 0) goto B35;
         if (x8 == 0) goto B35;
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B34;
+        if ((w0 & (1UL << 0)) == 0) goto B9;
+
+    B39:
+        goto B34;
+
+    B9:
         if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
@@ -315,8 +335,8 @@ class ScreenLayerVirtualLiveLobbyHUD
 
     public VirtualLiveLobbyPlayerInfo ShowPlayerInfo(PlayerView player)
     {
-        // Generated implementations: 1, 108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B35;
+        // Generated implementations: 1, 104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -324,9 +344,9 @@ class ScreenLayerVirtualLiveLobbyHUD
         UnresolvedCall();
         UnresolvedCall();
 
-    B35:
+    B36:
         UnresolvedCall();
-        CallConstructor<Multiplay.ScreenLayerVirtualLiveLobbyHUD.<>c__DisplayClass24_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
@@ -334,42 +354,42 @@ class ScreenLayerVirtualLiveLobbyHUD
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B9;
 
-    B5:
-        if (w8 == 0) goto B12;
+    B37:
+        if (w9 == 0) goto B40;
 
-    B6:
+    B38:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B13;
+        if (w0 != 0) goto B41;
         goto B30;
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B37;
 
     B9:
         if (x8 == 0) goto B34;
         if (x8 == 0) goto B34;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B38;
 
-    B12:
+    B40:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B30;
 
-    B13:
-        if (w8 != 0) goto B15;
+    B41:
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
-    B15:
+    B42:
         if (x8 == 0) goto B34;
         if (x9 == 0) goto B34;
         if (x9 == 0) goto B34;
         if (x0 == 0) goto B34;
         CP.Realtime.Room.GetPlayer(/* … */);
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
@@ -383,8 +403,8 @@ class ScreenLayerVirtualLiveLobbyHUD
         UnresolvedCall();
         if (x0 == 0) goto B34;
         CallIndirect(x9);
-        if (w8 == 0) goto B31;
-        if (w8 == 0) goto B32;
+        if (w8 == 0) goto B45;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
 
     B27:
         if (w8 == 0) goto B33;
@@ -398,9 +418,9 @@ class ScreenLayerVirtualLiveLobbyHUD
     B30:
         return Result();
 
-    B31:
+    B45:
         UnresolvedCall();
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
 
     B32:
         UnresolvedCall();

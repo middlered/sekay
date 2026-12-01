@@ -11,7 +11,7 @@ class StreamingLiveSuperChatBotInformationView
     public void ShowConnectingGroupsLogMessage(string message, bool isClear = false)
     {
         if (w2 == 0) goto B3;
-        if (x19 != 0) goto B5;
+        if (x19 != 0) goto B9;
         goto B6;
 
     B3:
@@ -19,7 +19,7 @@ class StreamingLiveSuperChatBotInformationView
         CallIndirect(x9);
         System.String.Concat(/* … */);
 
-    B5:
+    B9:
         TailJumpIndirect(x3);
 
     B6:
@@ -40,7 +40,7 @@ class StreamingLiveSuperChatBotInformationView
     public void ShowProcessLogMessage(string message, bool isClear = false)
     {
         if (w2 == 0) goto B3;
-        if (x19 != 0) goto B5;
+        if (x19 != 0) goto B9;
         goto B6;
 
     B3:
@@ -48,7 +48,7 @@ class StreamingLiveSuperChatBotInformationView
         CallIndirect(x9);
         System.String.Concat(/* … */);
 
-    B5:
+    B9:
         TailJumpIndirect(x3);
 
     B6:

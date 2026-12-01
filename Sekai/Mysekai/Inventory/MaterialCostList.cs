@@ -63,10 +63,10 @@ class MaterialCostList
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B21:
+    B28:
         TailCall(CP.LogUtility.LogError);
 
     B22:
@@ -178,8 +178,8 @@ class MaterialCostList
         if (x0 == 0) goto B56;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B56;
-        if (w8 == 0) goto B26;
-        // cmp w24, w8
+        if (w8 == 0) goto B60;
+        // cmp w23, w8
         if (ArmCondition.NE) goto B27;
 
     B18:
@@ -198,30 +198,30 @@ class MaterialCostList
         if (x0 != 0) goto B6;
         goto B56;
 
-    B26:
+    B60:
         UnresolvedCall();
-        // cmp w24, w8
+        // cmp w23, w8
         if (ArmCondition.EQ) goto B18;
 
     B27:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B56;
-        if (x25 != 0) goto B30;
+        if (x1 != 0) goto B63;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B30:
+    B63:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x24 != 0) goto B35;
+        if (x23 != 0) goto B65;
         UnresolvedCall();
         CallConstructor<ApiData.UserMysekaiMaterial>(/* … */);
         if (x0 == 0) goto B56;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B56;
-        if (x24 == 0) goto B56;
+        if (x23 == 0) goto B56;
 
-    B35:
+    B65:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B56;
         MasterDataManager.GetMasterMysekaiMaterial(/* … */);
@@ -234,7 +234,7 @@ class MaterialCostList
         if (x0 == 0) goto B56;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B56;
-        if (x25 == 0) goto B56;
+        if (x24 == 0) goto B56;
         Mysekai.Inventory.MaterialCostCell.Setup(/* … */);
         goto B7;
 
@@ -254,10 +254,10 @@ class MaterialCostList
         UnresolvedCall();
 
     B48:
-        if (w8 != 0) goto B50;
+        if (w8 != 0) goto B67;
         UnresolvedCall();
 
-    B50:
+    B67:
         CP.LogUtility.LogError(/* … */);
 
     B51:

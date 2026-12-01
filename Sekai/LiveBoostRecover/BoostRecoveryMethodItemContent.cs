@@ -10,7 +10,7 @@ class BoostRecoveryMethodItemContent
 
     protected virtual void CreateData()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -46,31 +46,35 @@ class BoostRecoveryMethodItemContent
     B8:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
-        if (x20 == 0) goto B27;
+        if (x19 == 0) goto B27;
         // cmp w8, #1
         if (ArmCondition.LT) goto B20;
-        goto B13;
+        goto B31;
 
-    B12:
-        // cmp w28, w8
+    B29:
+        UnresolvedCall();
+
+    B30:
+        // cmp w27, w8
         if (ArmCondition.GE) goto B20;
 
-    B13:
+    B31:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B27;
+        if (x28 == 0) goto B27;
         if (x0 == 0) goto B27;
         MasterDataManager.GetMasterBoostItem(/* … */);
-        if (x0 == 0) goto B12;
-        if (w22 == 0) goto B12;
+        if (x0 == 0) goto B30;
+        if (w21 == 0) goto B30;
         UnresolvedCall();
         CallConstructor<UI.LiveBoostRecoverListCell.ViewData>(/* … */);
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         if (x20 == 0) goto B27;
         UnresolvedCall();
-        if (x0 == 0) goto B27;
+        if (x0 != 0) goto B29;
+
+    B27:
         UnresolvedCall();
-        goto B12;
 
     B20:
         if (w8 != 0) goto B22;
@@ -90,9 +94,6 @@ class BoostRecoveryMethodItemContent
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
-
-    B27:
-        UnresolvedCall();
     }
 
     public int GetSelectedItemValue()
@@ -142,12 +143,12 @@ class BoostRecoveryMethodItemContent
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -227,29 +228,29 @@ class BoostRecoveryMethodItemContent
         if (x0 == 0) goto B28;
         UIPartsNumberChanger.SetUp(/* … */);
         System.Int32.ToString(/* … */);
-        if (x21 == 0) goto B28;
+        if (x22 == 0) goto B28;
         UI.CustomTextMesh.SetText(/* … */);
         if (x8 == 0) goto B28;
-        if (x20 == 0) goto B28;
-        if (x9 == 0) goto B12;
+        if (x21 == 0) goto B28;
+        if (x9 == 0) goto B32;
 
     B9:
 
     B10:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B33;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B32:
         UnresolvedCall();
         CallIndirect(x8);
-        // cmp w21, w0
+        // cmp w22, w0
         if (ArmCondition.LT) goto B15;
         goto B25;
 
-    B14:
+    B33:
         CallIndirect(x8);
-        // cmp w21, w0
+        // cmp w22, w0
         if (ArmCondition.GE) goto B25;
 
     B15:
@@ -275,7 +276,7 @@ class BoostRecoveryMethodItemContent
         if (x0 == 0) goto B28;
         UI.LiveBoostRecoverListCell.SetSlider(/* … */);
         if (x9 != 0) goto B9;
-        goto B12;
+        goto B32;
 
     B25:
         if (x8 == 0) goto B27;
@@ -304,12 +305,12 @@ class BoostRecoveryMethodItemContent
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:

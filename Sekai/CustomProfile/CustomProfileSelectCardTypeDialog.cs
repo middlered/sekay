@@ -10,7 +10,7 @@ class CustomProfileSelectCardTypeDialog
 
     protected override void Awake()
     {
-        // Generated implementations: 4, 752 bytes total.
+        // Generated implementations: 4, 768 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -104,18 +104,18 @@ class CustomProfileSelectCardTypeDialog
 
     private void OnToggleValueChanged(CustomToggle toggle, bool value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B16;
+    B17:
+        if (x21 == 0) goto B16;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
 
-    B5:
-        if (x23 == 0) goto B16;
+    B2:
+        if (x22 == 0) goto B16;
         UnityEngine.UI.Toggle.set_isOn(/* … */);
         if (x0 != 0) goto B13;
         goto B16;
@@ -123,7 +123,7 @@ class CustomProfileSelectCardTypeDialog
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B2;
 
     B9:
         if (w8 == 0) goto B14;

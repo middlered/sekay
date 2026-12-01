@@ -108,10 +108,10 @@ class ScreenLayerMysekaiGateInvitationView
 
     private void DisposePost()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiGateInvitationPostView.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -126,10 +126,10 @@ class ScreenLayerMysekaiGateInvitationView
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 808 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -148,10 +148,10 @@ class ScreenLayerMysekaiGateInvitationView
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 808 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -161,10 +161,10 @@ class ScreenLayerMysekaiGateInvitationView
 
     private void OnSelectCharacter(int gameCharacterUnitId)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerMysekaiGateInvitationViewModel.InvokeOnSelectCharacter);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -206,50 +206,51 @@ class ScreenLayerMysekaiGateInvitationView
 
     private void RefreshCharacterSelectCells()
     {
-        if (x20 == 0) goto B20;
+        if (x20 == 0) goto B24;
         // cmp w8, #1
         if (ArmCondition.LT) goto B5;
 
     B3:
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B24;
         Mysekai.MysekaiGateInvitationSelectionCell.Hide(/* … */);
         // cmp w21, w8
         if (ArmCondition.LT) goto B3;
 
     B5:
-        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B24;
         goto B8;
 
+    B22:
+        Mysekai.MysekaiGateInvitationSelectionCell.Show(/* … */);
+
     B7:
-        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B24;
 
     B8:
-        if (x9 == 0) goto B20;
+        if (x9 == 0) goto B24;
         // cmp x20, x10
         if (ArmCondition.GE) goto B19;
-        if (x10 == 0) goto B20;
+        if (x10 == 0) goto B24;
         // cmp x20, x10
         if (ArmCondition.GE) goto B7;
         Mysekai.ScreenLayerMysekaiGateInvitationView.CreateCharacterSelectCellViewData(/* … */);
-        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B24;
         // cmp x20, x9
-        if (ArmCondition.HS) goto B21;
-        if (x0 == 0) goto B20;
+        if (ArmCondition.HS) goto B20;
+        if (x0 == 0) goto B24;
         Mysekai.MysekaiGateInvitationSelectionCell.Setup(/* … */);
-        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B24;
         // cmp x20, x9
-        if (ArmCondition.HS) goto B21;
-        if (x0 == 0) goto B20;
-        Mysekai.MysekaiGateInvitationSelectionCell.Show(/* … */);
-        goto B7;
+        if (ArmCondition.HS) goto B20;
+        if (x0 != 0) goto B22;
+
+    B24:
+        UnresolvedCall();
 
     B19:
         return;
 
     B20:
-        UnresolvedCall();
-
-    B21:
         UnresolvedCall();
     }
 
@@ -287,27 +288,32 @@ class ScreenLayerMysekaiGateInvitationView
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B6;
         _ = ScreenLayerMysekaiGateInvitationViewModel.IsWaitingToReserve;
-        if (x20 == 0) goto B11;
+        if (x20 == 0) goto B6;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B11;
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
+        if (x8 == 0) goto B6;
+        if (w8 == 0) goto B15;
         _ = System.TimeSpan.TotalSeconds;
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
+        if (w8 == 0) goto B16;
 
-    B9:
-        // fcmp d8, d0
+    B14:
+        // fcmp d0, d1
         TimeUtility.SecToTimeString(/* … */);
-        if (x19 == 0) goto B11;
+        if (x19 == 0) goto B6;
         UI.CustomTextMesh.SetText(/* … */);
         return;
 
-    B11:
+    B15:
+        UnresolvedCall();
+        _ = System.TimeSpan.TotalSeconds;
+        if (w8 != 0) goto B14;
+
+    B16:
+        UnresolvedCall();
+        goto B14;
+
+    B6:
         UnresolvedCall();
     }
 
@@ -365,20 +371,20 @@ class ScreenLayerMysekaiGateInvitationView
 
     public void SetEnableViewAnimator(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(ScreenLayerMysekaiGateInvitationViewModel viewModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
@@ -399,10 +405,10 @@ class ScreenLayerMysekaiGateInvitationView
 
     public void SetupAnimation()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiGateInvitationPostView.RefreshAnimation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -472,7 +478,7 @@ class ScreenLayerMysekaiGateInvitationView
     B16:
         if (x23 == 0) goto B31;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B22;
+        if (ArmCondition.LT) goto B32;
 
     B19:
         if (x21 == 0) goto B31;
@@ -484,26 +490,26 @@ class ScreenLayerMysekaiGateInvitationView
         // cmp w24, w8
         if (ArmCondition.LT) goto B19;
 
-    B22:
-        if (x22 == 0) goto B31;
+    B32:
+        if (x21 == 0) goto B31;
         // cmp w8, #1
         if (ArmCondition.LT) goto B30;
         goto B26;
 
-    B25:
+    B33:
         UnitUtility.GetUnitColor(/* … */);
         CallIndirect(x9);
         Extensions.GraphicExtensions.SetOpacity(/* … */);
-        // cmp w23, w8
+        // cmp w22, w8
         if (ArmCondition.GE) goto B30;
 
     B26:
         if (x20 == 0) goto B31;
         CallIndirect(x9);
         if (x8 == 0) goto B31;
-        if (w8 != 0) goto B25;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
-        goto B25;
+        goto B33;
 
     B30:
         return;

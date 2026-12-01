@@ -21,7 +21,7 @@ class StreamingLiveArchiveInfoDialog
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B17;
+        if (x20 == 0) goto B16;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -38,7 +38,7 @@ class StreamingLiveArchiveInfoDialog
     B9:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B16;
         // cmp w8, #1
         if (ArmCondition.LT) goto B15;
 
@@ -47,8 +47,8 @@ class StreamingLiveArchiveInfoDialog
         System.String.Concat(/* … */);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         // cmp w8, w9
-        if (ArmCondition.HS) goto B16;
-        if (x0 == 0) goto B17;
+        if (ArmCondition.HS) goto B17;
+        if (x0 == 0) goto B16;
         UIPartsCharacterIcon.Setup(/* … */);
         // cmp w8, w9
         if (ArmCondition.LT) goto B12;
@@ -70,7 +70,7 @@ class StreamingLiveArchiveInfoDialog
 
     B2:
         StreamingLive.Utility.StreamingLiveUtility.GetDownloadStreamingLiveAssetBundleList(/* … */);
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B20;
         goto B14;
 
     B4:
@@ -87,13 +87,13 @@ class StreamingLiveArchiveInfoDialog
         StreamingLive.Utility.StreamingLiveUtility.GetDownloadStreamingLiveAssetBundleList(/* … */);
         if (x0 == 0) goto B14;
 
-    B6:
-        if (w8 == 0) goto B15;
+    B20:
+        if (w9 == 0) goto B24;
         StreamingLive.Utility.StreamingLiveUtility.GetDownloadSizeStreamingLiveArchiveAssets(/* … */);
         if (x0 == 0) goto B16;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B22:
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -113,10 +113,10 @@ class StreamingLiveArchiveInfoDialog
     B14:
         return;
 
-    B15:
+    B24:
         UnresolvedCall();
         StreamingLive.Utility.StreamingLiveUtility.GetDownloadSizeStreamingLiveArchiveAssets(/* … */);
-        if (x0 != 0) goto B8;
+        if (x0 != 0) goto B22;
 
     B16:
         if (w8 != 0) goto B18;

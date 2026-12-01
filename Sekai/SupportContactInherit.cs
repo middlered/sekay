@@ -63,7 +63,7 @@ class SupportContactInherit
 
     public void Initialize(Action<string, string> onSucceededValidation)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -80,16 +80,13 @@ class SupportContactInherit
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-        return;
-
-    B4:
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B6:
+    B20:
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B15;
         UI.CustomTextMesh.SetText(/* … */);
@@ -122,6 +119,8 @@ class SupportContactInherit
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+
+    B3:
         return;
 
     B15:
@@ -130,7 +129,7 @@ class SupportContactInherit
 
     private void OnClickSend()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -141,19 +140,19 @@ class SupportContactInherit
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B70:
         if (x0 == 0) goto B41;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B72:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -163,26 +162,26 @@ class SupportContactInherit
         UnresolvedCall();
         UnresolvedCall();
         if (x22 == 0) goto B32;
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B75;
         SupportContactItemParts.GetContents(/* … */);
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B28;
+        if ((w0 & (1UL << 0)) != 0) goto B79;
 
-    B13:
+    B75:
         UnresolvedCall();
         if (x0 == 0) goto B35;
-        if (w8 == 0) goto B34;
+        if (w8 == 0) goto B38;
         UnresolvedCall();
         _ = SupportContactItemParts.Title;
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B33;
         System.String.Replace(/* … */);
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B34;
         System.String.Replace(/* … */);
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B37;
+        if (ArmCondition.EQ) goto B36;
         UnresolvedCall();
         // cmp w8, #2
-        if (ArmCondition.LS) goto B33;
+        if (ArmCondition.LS) goto B37;
         UnresolvedCall();
         SupportContactItemParts.GetContents(/* … */);
         // tst w8, #0xfffffffc
@@ -197,7 +196,7 @@ class SupportContactInherit
     B22:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B23:
+    B77:
         if (x0 == 0) goto B41;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B41;
@@ -208,7 +207,7 @@ class SupportContactInherit
         CallIndirect(x8);
         goto B31;
 
-    B28:
+    B79:
         if (x0 == 0) goto B42;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B43;
@@ -294,7 +293,7 @@ class SupportContactInherit
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B23;
+        if (x21 == 0) goto B77;
         UnresolvedCall();
 
     B69:

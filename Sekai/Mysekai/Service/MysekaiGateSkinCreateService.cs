@@ -10,7 +10,7 @@ class MysekaiGateSkinCreateService
 
     public UniTask Execute(MysekaiGateSkinModel mysekaiGateSkinModel)
     {
-        // Async MoveNext: 1404 bytes, 79 blocks, 32 conditional branches.
+        // Async MoveNext: 1348 bytes, 76 blocks, 29 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -19,11 +19,11 @@ class MysekaiGateSkinCreateService
         // Async call: Sekai.Api.PostUserMysekaiGateSkinCreateApi..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1436 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1380 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -10,7 +10,7 @@ class GachaProvisionBonusRewardItemContent
 
     public override UniTask Setup(MasterGacha master)
     {
-        // Generated implementations: 4, 304 bytes total.
+        // Generated implementations: 4, 292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

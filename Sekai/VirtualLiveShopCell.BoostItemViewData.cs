@@ -5,7 +5,7 @@ class VirtualLiveShopCell.BoostItemViewData
 {
     public BoostItemViewData(UserVirtualShopItem user, MasterVirtualShopItem master)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15,7 +15,7 @@ class VirtualLiveShopCell.BoostItemViewData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B30:
         CallConstructor<VirtualLiveShopCell.ViewData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
@@ -65,10 +65,10 @@ class VirtualLiveShopCell.BoostItemViewData
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B21:
+    B32:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -185,10 +185,10 @@ class VirtualLiveShopCell.BoostItemViewData
 
     public override string GetName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

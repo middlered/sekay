@@ -56,29 +56,30 @@ class CharacterArchiveMemberFilterDialog
         if (x21 == 0) goto B19;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B19;
+        if (x22 == 0) goto B19;
         // cmp w8, #1
         if (x20 == 0) goto B11;
         if (ArmCondition.LT) goto B17;
         goto B8;
 
-    B7:
-        // cmp w22, w8
+    B23:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B16;
 
     B8:
         if (x9 == 0) goto B19;
-        if (w9 != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
-        goto B7;
+        goto B23;
 
     B11:
         if (ArmCondition.LT) goto B19;
 
-    B13:
-        if (x10 == 0) goto B19;
-        if (w10 == 0) goto B19;
-        if (ArmCondition.NE) goto B13;
+    B25:
+        if (x9 == 0) goto B19;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B19;
+        if (ArmCondition.NE) goto B25;
 
     B16:
         if (x20 == 0) goto B19;
@@ -95,10 +96,10 @@ class CharacterArchiveMemberFilterDialog
 
     private void OnFilterReleasedSelectedIndexChanged(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

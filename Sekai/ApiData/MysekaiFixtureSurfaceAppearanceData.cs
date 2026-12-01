@@ -28,11 +28,11 @@ class MysekaiFixtureSurfaceAppearanceData
 
     public MysekaiFixtureSurfaceAppearanceData Clone()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         MessagePack.MessagePackSerializer.Serialize<__Il2CppFullySharedGenericType>(/* … */);
         MessagePack.MessagePackSerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         return Result();

@@ -36,14 +36,14 @@ class MysekaiAreaJunkView
 
     public override UniTask ChangeAfterObject()
     {
-        // Async MoveNext: 1028 bytes, 64 blocks, 29 conditional branches.
+        // Async MoveNext: 984 bytes, 61 blocks, 26 conditional branches.
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.ParticleSystem.Stop x1
-        // Generated implementations: 2, 1040 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 996 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

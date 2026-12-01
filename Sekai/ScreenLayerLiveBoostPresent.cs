@@ -76,7 +76,7 @@ class ScreenLayerLiveBoostPresent
 
     private void CreateLiveBoostList()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -101,12 +101,12 @@ class ScreenLayerLiveBoostPresent
         if (x0 == 0) goto B56;
         MasterDataManager.GetMasterBoostPresentsAll(/* … */);
         if (w8 == 0) goto B6;
-        if (x21 != 0) goto B10;
+        if (x21 != 0) goto B96;
         goto B7;
 
     B6:
         UnresolvedCall();
-        if (x21 != 0) goto B10;
+        if (x21 != 0) goto B96;
 
     B7:
         if (w9 != 0) goto B9;
@@ -117,24 +117,24 @@ class ScreenLayerLiveBoostPresent
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B96:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B57;
-        if (x9 == 0) goto B15;
+        if (x9 == 0) goto B97;
 
     B13:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B97:
         UnresolvedCall();
-        goto B17;
+        goto B98;
 
     B16:
 
-    B17:
-        CallIndirect(x8);
+    B98:
+        CallIndirect(x9);
 
     B18:
         if (x20 == 0) goto B49;
@@ -154,7 +154,7 @@ class ScreenLayerLiveBoostPresent
     B25:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B39;
-        if (x20 == 0) goto B51;
+        if (x20 == 0) goto B50;
         if (x9 == 0) goto B31;
 
     B29:
@@ -175,7 +175,7 @@ class ScreenLayerLiveBoostPresent
         if (x20 == 0) goto B53;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B50;
+        if (x21 == 0) goto B51;
         if (x0 == 0) goto B54;
         MasterDataManager.GetMasterBoostPresentCost(/* … */);
         UnresolvedCall();
@@ -328,15 +328,15 @@ class ScreenLayerLiveBoostPresent
 
     public void OnClickButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B7;
         return;
 
-    B2:
-        if (w8 == 0) goto B4;
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         CP.SystemUtility.SafeCallback(/* … */);
         TailCall(Sekai.ScreenLayerLiveBoostPresent.CloseCore);
 
-    B4:
+    B9:
         TailCall(Sekai.ScreenLayerLiveBoostPresent.Open);
     }
 

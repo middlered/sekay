@@ -270,7 +270,7 @@ class MatchingPlayerCellLiveBoostOverlay
 
     B7:
         if (x8 == 0) goto B12;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
         MasterDataManager.GetMasterConfigToInt(/* … */);
@@ -286,51 +286,50 @@ class MatchingPlayerCellLiveBoostOverlay
         if (x22 == 0) goto B36;
         CallIndirect(x9);
         // cmp w8, w21
-        if (ArmCondition.GE) goto B19;
-        if (w8 == 0) goto B21;
+        if (ArmCondition.GE) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B44;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B36;
         _ = UnityEngine.GameObject.activeSelf;
-        if (x21 != 0) goto B22;
+        if (x21 != 0) goto B45;
         goto B36;
 
-    B19:
-        if (x21 != 0) goto B22;
+    B42:
+        if (x0 != 0) goto B45;
         goto B36;
 
-    B21:
-        if (x21 == 0) goto B36;
-
-    B22:
-        UnityEngine.GameObject.SetActive(/* … */);
+    B44:
         if (x0 == 0) goto B36;
-        // cmp w8, #0
+
+    B45:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B36;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B28;
+        if (x0 == 0) goto B36;
+        UnityEngine.GameObject.SetActive(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B49;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B36;
         _ = UnityEngine.GameObject.activeSelf;
-        if (x21 != 0) goto B29;
-        goto B36;
+        goto B50;
 
-    B28:
+    B49:
+
+    B50:
         if (x21 == 0) goto B36;
-
-    B29:
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B33;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B53;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B36;
         _ = UnityEngine.GameObject.activeSelf;
-        if (x21 != 0) goto B34;
-        goto B36;
+        goto B54;
 
-    B33:
+    B53:
+
+    B54:
         if (x21 == 0) goto B36;
-
-    B34:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B36;
         UIPartsBalloon.set_Enable(/* … */);

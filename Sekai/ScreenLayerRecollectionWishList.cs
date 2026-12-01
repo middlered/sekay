@@ -127,10 +127,10 @@ class ScreenLayerRecollectionWishList
 
     protected override void OnExited()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

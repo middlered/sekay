@@ -47,7 +47,7 @@ class CraftContentListGetSortComparer
     B10:
 
     B11:
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
@@ -55,7 +55,7 @@ class CraftContentListGetSortComparer
     B14:
         goto B41;
 
-    B15:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -77,12 +77,12 @@ class CraftContentListGetSortComparer
     B21:
 
     B22:
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -93,7 +93,7 @@ class CraftContentListGetSortComparer
         UnresolvedCall();
         // cmp x26, x1
         if (ArmCondition.NE) goto B31;
-        if (w8 == 0) goto B32;
+        if (w9 == 0) goto B47;
         Mysekai.MysekaiFixtureUtility.IsCustomFixture(/* … */);
         if (w0 != 0) goto B33;
         goto B39;
@@ -102,7 +102,7 @@ class CraftContentListGetSortComparer
         System.Int64.CompareTo(/* … */);
         goto B41;
 
-    B32:
+    B47:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsCustomFixture(/* … */);
         if (w0 == 0) goto B39;

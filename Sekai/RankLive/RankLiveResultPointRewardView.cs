@@ -45,14 +45,19 @@ class RankLiveResultPointRewardView
         if (x20 == 0) goto B8;
         System.String.ToUpper(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+        if (w9 == 0) goto B11;
         WordingManager.Get(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
+
+    B6:
         return Result();
+
+    B11:
+        UnresolvedCall();
+        WordingManager.Get(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
 
     B7:
         UnresolvedCall();
@@ -89,10 +94,10 @@ class RankLiveResultPointRewardView
 
     public void DeactiveAllClassView()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.RankLive.RankIconView.DeactiveAllClassView);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
@@ -109,7 +114,7 @@ class RankLiveResultPointRewardView
     B2:
         goto B4;
 
-    B3:
+    B21:
         UnityEngine.Object.Destroy(/* … */);
 
     B4:
@@ -117,12 +122,12 @@ class RankLiveResultPointRewardView
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B6:
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -138,14 +143,14 @@ class RankLiveResultPointRewardView
         UnresolvedCall();
         // cmp w20, w21
         if (ArmCondition.GE) goto B19;
-        if (w8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
         if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B20;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B3;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
-        goto B3;
+        goto B21;
 
     B19:
         return;
@@ -179,7 +184,7 @@ class RankLiveResultPointRewardView
         if (x20 == 0) goto B20;
         // cmp w8, #1
         if (ArmCondition.LT) goto B16;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
@@ -249,7 +254,7 @@ class RankLiveResultPointRewardView
         UnresolvedCall();
         CallConstructor<System.Text.StringBuilder>(/* … */);
         // cmp w8, #1
-        if (ArmCondition.LT) goto B26;
+        if (ArmCondition.LT) goto B64;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B58;
         if (x0 == 0) goto B58;
@@ -266,7 +271,7 @@ class RankLiveResultPointRewardView
         if (x8 == 0) goto B58;
         RankLive.RankLiveResultPointRewardView.BonusPointValueText(/* … */);
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B29;
+        if ((w0 & (1UL << 0)) == 0) goto B62;
         System.String.Concat(/* … */);
         if (x8 == 0) goto B54;
         if ((w8 & (1UL << 0)) == 0) goto B55;
@@ -281,33 +286,18 @@ class RankLiveResultPointRewardView
         UnresolvedCall();
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B59;
         UnresolvedCall();
 
-    B25:
+    B59:
         CP.LogUtility.LogError(/* … */);
         // cmp w8, #2
-        if (ArmCondition.GE) goto B31;
-
-    B26:
-        if (x20 == 0) goto B58;
-
-    B27:
-        CallIndirect(x9);
-        if (x0 == 0) goto B58;
-        System.String.TrimEnd(/* … */);
-        return Result();
-
-    B29:
-        if (x20 == 0) goto B58;
-        System.Text.StringBuilder.AppendFormat(/* … */);
-        // cmp w8, #2
-        if (ArmCondition.LT) goto B26;
+        if (ArmCondition.LT) goto B64;
 
     B31:
         goto B33;
 
-    B32:
+    B60:
         CP.LogUtility.LogError(/* … */);
         // cmp w22, w8
         if (ArmCondition.GE) goto B27;
@@ -343,8 +333,8 @@ class RankLiveResultPointRewardView
         if ((w8 & (1UL << 0)) == 0) goto B52;
 
     B45:
-        if (w8 != 0) goto B32;
-        goto B53;
+        if (w8 != 0) goto B60;
+        goto B61;
 
     B47:
         System.Text.StringBuilder.AppendFormat(/* … */);
@@ -366,11 +356,26 @@ class RankLiveResultPointRewardView
 
     B52:
         UnresolvedCall();
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B60;
 
-    B53:
+    B61:
         UnresolvedCall();
-        goto B32;
+        goto B60;
+
+    B62:
+        if (x20 == 0) goto B58;
+        System.Text.StringBuilder.AppendFormat(/* … */);
+        // cmp w8, #2
+        if (ArmCondition.GE) goto B31;
+
+    B64:
+        if (x20 == 0) goto B58;
+
+    B27:
+        CallIndirect(x9);
+        if (x0 == 0) goto B58;
+        System.String.TrimEnd(/* … */);
+        return Result();
 
     B54:
         UnresolvedCall();
@@ -451,10 +456,10 @@ class RankLiveResultPointRewardView
         // Async call: UnityEngine.RectTransform.set_sizeDelta x1
         // Async call: UnityEngine.Time.get_deltaTime x1
         // Generated implementations: 2, 1580 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -473,10 +478,10 @@ class RankLiveResultPointRewardView
         // Async call: DG.Tweening.ShortcutExtensions.DOScaleY x2
         // Async call: System.TimeSpan.FromSeconds x1
         // Generated implementations: 2, 1048 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -487,14 +492,14 @@ class RankLiveResultPointRewardView
 
     public UniTask PlayGaugeEffectAsync(CancellationToken ctx)
     {
-        // Async MoveNext: 1016 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 972 bytes, 60 blocks, 25 conditional branches.
         // Async call: Coffee.UIExtensions.UIParticle.Play x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
-        // Generated implementations: 2, 1028 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 984 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -505,14 +510,14 @@ class RankLiveResultPointRewardView
 
     public UniTask PlayTierDownAsync(MasterRankMatchTier nextTier, bool changeRank, CancellationToken ctx)
     {
-        // Async MoveNext: 1592 bytes, 107 blocks, 48 conditional branches.
+        // Async MoveNext: 1528 bytes, 102 blocks, 43 conditional branches.
         // Async call: Sekai.RankLive.RankIconView.PlayRankDownAnimation x1
         // Async call: Sekai.RankLive.RankIconView.PlaySubtractionClassAnimation x1
-        // Generated implementations: 2, 1604 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1540 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -524,29 +529,26 @@ class RankLiveResultPointRewardView
 
     public UniTask PlayTierPointAnimationAsync(bool isBestGrade, int current, int next, float delaySec, CancellationToken ctx)
     {
-        // Async MoveNext: 5972 bytes, 394 blocks, 169 conditional branches.
+        // Async MoveNext: 5228 bytes, 361 blocks, 144 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
-        // Async call: Sekai.RankLive.RankLiveResultPointRewardView.UpdateBestGradeTierPoint x1
+        // Async call: Sekai.RankLive.RankLiveResultPointRewardView.UpdateBestGradeTierPoint x2
         // Async call: Sekai.RankLive.TierPointIconView.Activate x2
         // Async call: Sekai.RankLive.TierPointIconView.Deactivate x1
+        // Async call: Sekai.RankLive.TierPointIconView.PlayAddtiveAnimation x1
+        // Async call: Sekai.RankLive.TierPointIconView.PlaySubtractionAnimation x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x2
-        // Async call: Sekai.WordingManager.Get x1
-        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x9
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x7
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x2
-        // Async call: System.String.Format x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x5
-        // Async call: UnityEngine.Animator.SetBool x2
-        // Async call: UnityEngine.Behaviour.set_enabled x2
-        // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 4, 6040 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 5296 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -557,14 +559,14 @@ class RankLiveResultPointRewardView
 
     public UniTask PlayTierUpAsync(MasterRankMatchTier nextTier, bool changeRank, CancellationToken ctx)
     {
-        // Async MoveNext: 1592 bytes, 107 blocks, 48 conditional branches.
+        // Async MoveNext: 1528 bytes, 102 blocks, 43 conditional branches.
         // Async call: Sekai.RankLive.RankIconView.PlayAdditiveClassAnimationAsync x1
         // Async call: Sekai.RankLive.RankIconView.PlayRankUpAnimation x1
-        // Generated implementations: 2, 1604 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1540 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -624,10 +626,10 @@ class RankLiveResultPointRewardView
 
     public void SetActiveNoRankDemotion(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -635,13 +637,13 @@ class RankLiveResultPointRewardView
     {
         DG.Tweening.ShortcutExtensions.DOKill(/* … */);
         DG.Tweening.ShortcutExtensions.DOKill(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B7;
         UnityEngine.Transform.set_localScale(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -791,19 +793,19 @@ class RankLiveResultPointRewardView
         RankMatchUtility.GetMasterRankMatchGrade(/* … */);
         RankMatchUtility.GetMasterRankMatchClass(/* … */);
         RankMatchUtility.IsBestGrade(/* … */);
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         UnityEngine.GameObject.SetActive(/* … */);
         if (w22 == 0) goto B14;
         if (w8 != 0) goto B12;
@@ -813,7 +815,7 @@ class RankLiveResultPointRewardView
         WordingManager.Get(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Format(/* … */);
-        if (x19 == 0) goto B44;
+        if (x19 == 0) goto B50;
         CallIndirect(x9);
         goto B43;
 
@@ -826,34 +828,34 @@ class RankLiveResultPointRewardView
         TailCall(Sekai.RankLive.RankLiveResultPointRewardView.UpdateBestGradeTierPoint);
 
     B17:
-        if (x21 == 0) goto B44;
+        if (x21 == 0) goto B50;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (w23 != 0) goto B16;
 
     B19:
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x21 == 0) goto B44;
+        if (x21 == 0) goto B50;
         // cmp w8, #1
         if (ArmCondition.LT) goto B40;
         goto B25;
 
-    B45:
+    B48:
         RankLive.TierPointIconView.Deactivate(/* … */);
         // cmp w23, w8
         if (ArmCondition.GE) goto B40;
 
     B25:
-        if (x24 == 0) goto B44;
+        if (x24 == 0) goto B50;
         // cmp w23, w8
         if (ArmCondition.LT) goto B32;
-        if (x25 == 0) goto B44;
+        if (x25 == 0) goto B50;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         _ = UnityEngine.Transform.parent;
         if (w8 != 0) goto B31;
         UnresolvedCall();
@@ -865,31 +867,30 @@ class RankLiveResultPointRewardView
     B32:
         // cmp w23, w19
         if (ArmCondition.GE) goto B37;
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         RankLive.TierPointIconView.Activate(/* … */);
         // cmp w23, w8
         if (ArmCondition.LT) goto B25;
         goto B40;
 
     B37:
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 != 0) goto B45;
-        goto B44;
+        if (x0 != 0) goto B48;
+
+    B50:
+        UnresolvedCall();
 
     B40:
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B50;
         UnityEngine.GameObject.SetActive(/* … */);
 
     B43:
         return;
-
-    B44:
-        UnresolvedCall();
     }
 
 }

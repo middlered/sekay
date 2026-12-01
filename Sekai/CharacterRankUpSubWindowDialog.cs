@@ -11,7 +11,7 @@ class CharacterRankUpSubWindowDialog
     public override void Close()
     {
         if (x8 == 0) goto B5;
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
         TailCall(Sekai.SubWindowDialog.Close);
 
     B3:
@@ -56,18 +56,18 @@ class CharacterRankUpSubWindowDialog
 
     public static UniTask ShowRankUpDialog(int characterId, int beforeRank, int currentRank)
     {
-        // Async MoveNext: 1256 bytes, 71 blocks, 30 conditional branches.
+        // Async MoveNext: 1212 bytes, 68 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.CharacterRankUpSubWindowDialog.Setup x1
         // Async call: Sekai.ScreenManager.ShowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1332 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

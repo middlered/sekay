@@ -92,10 +92,10 @@ class SubGameCharacterIconConfiguration
 
     private bool Sekai.IUIPartsCharacterIconConfiguration.get_UseAssetBundle()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Character2DModel.get_IsUseCharacterIconAssetBundle);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

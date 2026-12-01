@@ -22,7 +22,7 @@ class ContentListSelectorCell
 
     protected override Color GetTextColor(bool isSelected)
     {
-        // tst w1, #1
+        // cmp w1, #0
         return Result();
     }
 
@@ -53,39 +53,39 @@ class ContentListSelectorCell
         if (ArmCondition.EQ) goto B7;
 
     B5:
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B21;
         TailCall(Sekai.UI.CustomImage.SetActive);
 
     B7:
         if ((w20 & (1UL << 0)) == 0) goto B10;
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B21;
         goto B12;
 
     B10:
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B21;
 
     B12:
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B21;
         UnityEngine.UI.Image.set_sprite(/* … */);
-        if ((w20 & (1UL << 0)) == 0) goto B16;
-        if (x11 == 0) goto B23;
+        if ((w20 & (1UL << 0)) == 0) goto B25;
+        if (x8 == 0) goto B21;
         goto B18;
 
-    B16:
-        if (x11 == 0) goto B23;
+    B25:
+        if (x8 == 0) goto B21;
 
     B18:
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B21;
         CallIndirect(x9);
-        if (x19 == 0) goto B23;
-        if (w8 != 0) goto B22;
+        if (x19 == 0) goto B21;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B22:
+    B28:
         UnityEngine.Object.op_Inequality(/* … */);
         TailCall(Sekai.UI.CustomImage.SetActive);
 
-    B23:
+    B21:
         UnresolvedCall();
     }
 

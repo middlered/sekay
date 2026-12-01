@@ -21,12 +21,12 @@ class MysekaiGateUnitDetailLevelUpMaterialView
     public void Setup(MysekaiGateLevelUpMaterialCell.ViewData[] viewDataArray)
     {
         // Generated implementations: 1, 8 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         if (x8 == 0) goto B7;
         UnresolvedCall();

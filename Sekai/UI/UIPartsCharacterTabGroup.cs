@@ -5,20 +5,20 @@ class UIPartsCharacterTabGroup
 {
     public UIPartsCharacterTabGroup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.UI.UIPartsFlexibleTabGroup<object>..ctor);
     }
 
     public Nullable<int> GetCurrentCharacterId()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UI.UIPartsFlexibleTabGroup<object>.GetCurrentCell(/* … */);
         if (x0 == 0) goto B5;
         if (x8 == 0) goto B6;

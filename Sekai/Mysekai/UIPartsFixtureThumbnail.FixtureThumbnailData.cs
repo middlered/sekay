@@ -15,40 +15,40 @@ class UIPartsFixtureThumbnail.FixtureThumbnailData
     B2:
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x20 == 0) goto B12;
-        if (x0 == 0) goto B12;
+        if (x20 == 0) goto B10;
+        if (x0 == 0) goto B10;
         MasterDataManager.GetMasterFixture(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B10;
         MasterDataManager.GetMasterFixtureAnotherColor(/* … */);
         UnresolvedCall();
         Mysekai.FixtureColorDataFactory.Create(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
         MasterDataManager.GetMysekaiFixtureMainGenre(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
         MasterDataManager.GetMysekaiFixtureSubGenre(/* … */);
         UnresolvedCall();
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B11:
+    B15:
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailAssetBundleName(/* … */);
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailFileName(/* … */);
         UnresolvedCall();
         return Result();
 
-    B12:
+    B10:
         UnresolvedCall();
     }
 
@@ -60,37 +60,37 @@ class UIPartsFixtureThumbnail.FixtureThumbnailData
 
     B2:
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B12;
+        if (x20 == 0) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B10;
         MasterDataManager.GetMasterFixture(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B10;
         MasterDataManager.GetMasterFixtureAnotherColor(/* … */);
         UnresolvedCall();
         Mysekai.FixtureColorDataFactory.Create(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
         MasterDataManager.GetMysekaiFixtureMainGenre(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
         MasterDataManager.GetMysekaiFixtureSubGenre(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B11:
+    B15:
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailAssetBundleName(/* … */);
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailFileName(/* … */);
         TailCall(Unresolved);
 
-    B12:
+    B10:
         UnresolvedCall();
     }
 
@@ -103,32 +103,32 @@ class UIPartsFixtureThumbnail.FixtureThumbnailData
     B2:
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B8;
         MasterDataManager.GetMasterFixture(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         Mysekai.FixtureColorDataFactory.Create(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B10;
-        if (x0 == 0) goto B10;
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
         MasterDataManager.GetMysekaiFixtureMainGenre(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B10;
-        if (x0 == 0) goto B10;
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
         MasterDataManager.GetMysekaiFixtureSubGenre(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailAssetBundleName(/* … */);
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailFileName(/* … */);
         TailCall(Unresolved);
 
-    B10:
+    B8:
         UnresolvedCall();
     }
 
@@ -143,38 +143,38 @@ class UIPartsFixtureThumbnail.FixtureThumbnailData
     B2:
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         MasterDataManager.GetMasterFixture(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         MasterDataManager.GetMasterFixtureAnotherColor(/* … */);
         UnresolvedCall();
         Mysekai.FixtureColorDataFactory.Create(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
         MasterDataManager.GetMysekaiFixtureMainGenre(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
         MasterDataManager.GetMysekaiFixtureSubGenre(/* … */);
         UnresolvedCall();
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B10:
+    B14:
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailAssetBundleName(/* … */);
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailFileName(/* … */);
         UnresolvedCall();
         return Result();
 
-    B11:
+    B9:
         UnresolvedCall();
     }
 
@@ -187,35 +187,35 @@ class UIPartsFixtureThumbnail.FixtureThumbnailData
     B2:
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         MasterDataManager.GetMasterFixture(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         MasterDataManager.GetMasterFixtureAnotherColor(/* … */);
         UnresolvedCall();
         Mysekai.FixtureColorDataFactory.Create(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
         MasterDataManager.GetMysekaiFixtureMainGenre(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
         MasterDataManager.GetMysekaiFixtureSubGenre(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B10:
+    B14:
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailAssetBundleName(/* … */);
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailFileName(/* … */);
         TailCall(Unresolved);
 
-    B11:
+    B9:
         UnresolvedCall();
     }
 

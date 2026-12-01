@@ -59,9 +59,8 @@ class SiteEnvironmentBuilder
 
     B17:
         if (x20 == 0) goto B28;
-        if (w21 == 0) goto B26;
-        // cmp w21, #1
-        if (ArmCondition.EQ) goto B26;
+        // cmp w21, #2
+        if (ArmCondition.LO) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -103,13 +102,13 @@ class SiteEnvironmentBuilder
 
     public static UniTask SetupSiteEnvironment(SiteEnvironmentViewController viewController, SiteEnvironmentViewManager manager, MysekaiSiteView siteView, string siteName, int phenomenaId, Camera camera)
     {
-        // Async MoveNext: 1000 bytes, 61 blocks, 27 conditional branches.
+        // Async MoveNext: 956 bytes, 58 blocks, 24 conditional branches.
         // Async call: Sekai.Mysekai.SiteEnvironmentBuilder.SetupSiteEnvironment x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewManager.CreateEnvironmentAsync x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -123,14 +122,14 @@ class SiteEnvironmentBuilder
 
     public static UniTask SetupSiteEnvironment(SiteEnvironmentViewController viewController, SiteEnvironmentViewManager manager, MysekaiSiteView siteView, string siteName, int phenomenaId, Camera camera, CancellationToken ct)
     {
-        // Async MoveNext: 1544 bytes, 71 blocks, 30 conditional branches.
+        // Async MoveNext: 1508 bytes, 68 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.SiteEnvironmentAssetBundleLoader.LoadEnvironmentDataAsync x1
         // Async call: Sekai.Mysekai.SiteEnvironmentBuilder.SetupRenderer x1
         // Async call: Sekai.Mysekai.SiteEnvironmentBuilder.SetupSiteEnvironment x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

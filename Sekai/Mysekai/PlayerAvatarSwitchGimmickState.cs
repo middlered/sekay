@@ -27,10 +27,10 @@ class PlayerAvatarSwitchGimmickState
         if (x0 == 0) goto B9;
         Mysekai.PlayerAvatarView.SetNavMeshAgentActive(/* … */);
         if (x19 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B8:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -102,23 +102,23 @@ class PlayerAvatarSwitchGimmickState
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
         // fcmp s8, s0
-        if (ArmCondition.MI) goto B5;
+        if (ArmCondition.MI) goto B23;
 
-    B2:
+    B22:
         Mysekai.PlayerAvatarSwitchGimmickState.LookAt(/* … */);
-        if (w8 != 0) goto B8;
-        goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+        goto B8;
 
     B4:
         UnresolvedCall();
         UnresolvedCall();
         // fcmp s8, s0
-        if (ArmCondition.PL) goto B2;
+        if (ArmCondition.PL) goto B22;
 
-    B5:
+    B23:
         _ = UnityEngine.Time.deltaTime;
         Mysekai.PlayerAvatarSwitchGimmickState.LookAt(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B6:
         // fcmp s0, s1
@@ -139,20 +139,18 @@ class PlayerAvatarSwitchGimmickState
         if (x0 == 0) goto B21;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B21;
-        if (x9 == 0) goto B18;
+        if (x9 == 0) goto B25;
 
     B16:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B26;
         if (ArmCondition.NE) goto B16;
 
-    B18:
+    B25:
         UnresolvedCall();
-        goto B20;
+        TailJumpIndirect(x3);
 
-    B19:
-
-    B20:
+    B26:
         TailJumpIndirect(x3);
 
     B21:

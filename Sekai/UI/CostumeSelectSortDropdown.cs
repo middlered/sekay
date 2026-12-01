@@ -10,7 +10,7 @@ class CostumeSelectSortDropdown
 
     public void Setup(CostumeSelectSortDropdown.CostumeSortKey sortKey, Action<CostumeSelectSortDropdown.CostumeSortKey> onCallback)
     {
-        // Generated implementations: 3, 600 bytes total.
+        // Generated implementations: 3, 592 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -37,20 +37,20 @@ class CostumeSelectSortDropdown
         if (x0 == 0) goto B18;
         TMPro.TMP_Dropdown.ClearOptions(/* … */);
         _ = UI.CostumeSelectSortDropdown.SortWordDictionary;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B8:
-        if (x22 != 0) goto B12;
-        if (w9 != 0) goto B11;
+    B20:
+        if (x1 != 0) goto B23;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B11:
+    B22:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B23:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B18;
@@ -59,7 +59,7 @@ class CostumeSelectSortDropdown
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B18;
+        if (x23 == 0) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         if (x21 == 0) goto B18;
         TMPro.TMP_Dropdown.set_value(/* … */);

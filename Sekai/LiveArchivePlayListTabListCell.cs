@@ -50,10 +50,10 @@ class LiveArchivePlayListTabListCell
 
     public void EnabledLock(bool enabled)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -64,17 +64,17 @@ class LiveArchivePlayListTabListCell
 
     public override void Setup(UIPartsTabListCellBase.ViewData data, Action<UIPartsTabListCellBase.ViewData> onSelect)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UIPartsTabListCellBase.Setup(/* … */);
-        if (x0 == 0) goto B7;
+        if (x0 == 0) goto B8;
         // cmp w10, w9
-        if (ArmCondition.LO) goto B8;
+        if (ArmCondition.LO) goto B7;
         // cmp x8, x1
-        if (ArmCondition.NE) goto B8;
-        if (x8 == 0) goto B7;
+        if (ArmCondition.NE) goto B7;
+        if (x8 == 0) goto B8;
         TailJumpIndirect(x3);
 
     B7:
@@ -86,28 +86,28 @@ class LiveArchivePlayListTabListCell
 
     public bool get_ButtonInteractable()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_ButtonInteractable(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Selectable.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_Lock(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

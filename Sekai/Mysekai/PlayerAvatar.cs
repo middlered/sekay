@@ -62,17 +62,17 @@ class PlayerAvatar
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B6;
+        if (x19 == 0) goto B4;
         _ = UnityEngine.SkinnedMeshRenderer.sharedMesh;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         UnityEngine.Object.Destroy(/* … */);
         _ = UnityEngine.Renderer.sharedMaterial;
         TailCall(UnityEngine.Object.Destroy);
 
-    B6:
+    B4:
         UnresolvedCall();
     }
 
@@ -133,14 +133,14 @@ class PlayerAvatar
     B6:
         if (x0 == 0) goto B13;
         _ = UnityEngine.Renderer.sharedMaterial;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B16;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
     B9:
         return Result();
 
-    B10:
+    B16:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
@@ -292,10 +292,10 @@ class PlayerAvatar
         if (x0 == 0) goto B21;
         CP.PlayableAnimator.SetLayerWeight(/* … */);
         AssetBundleNames.GetVirtualLiveAvatarMotionBundleName(/* … */);
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B19:
+    B24:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B21;
         CP.PlayableAnimator.SetLayerMask(/* … */);
@@ -307,23 +307,22 @@ class PlayerAvatar
 
     public UniTask UpdateAvatarAsync(AvatarData data)
     {
-        // Async MoveNext: 1316 bytes, 77 blocks, 27 conditional branches.
+        // Async MoveNext: 1212 bytes, 71 blocks, 24 conditional branches.
+        // Async call: Sekai.Mysekai.PlayerAvatar.DestroyAsset x1
         // Async call: Sekai.Utility.AvatarUtility.CreateMysekaiAssetAsync x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Async call: UnityEngine.Object.Destroy x3
-        // Async call: UnityEngine.Renderer.get_sharedMaterial x1
+        // Async call: UnityEngine.Object.Destroy x1
         // Async call: UnityEngine.Renderer.set_enabled x2
         // Async call: UnityEngine.Renderer.set_sharedMaterial x1
-        // Async call: UnityEngine.SkinnedMeshRenderer.get_sharedMesh x1
         // Async call: UnityEngine.SkinnedMeshRenderer.set_bones x1
         // Async call: UnityEngine.SkinnedMeshRenderer.set_sharedMesh x1
         // Async call: UnityEngine.Transform.GetChild x1
         // Async call: UnityEngine.Transform.get_childCount x1
-        // Generated implementations: 2, 1328 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1224 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -354,14 +353,14 @@ class PlayerAvatar
     B6:
         if (x0 == 0) goto B13;
         _ = UnityEngine.Renderer.sharedMaterial;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B16;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
     B9:
         return;
 
-    B10:
+    B16:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;

@@ -27,37 +27,37 @@ class FrictionFlickNote
 
     private void AddInputResult(ref LiveTouch touch, ref bool isUpdatedDelta, ref bool isTrueDirection)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B13;
+    B15:
+        if (x24 == 0) goto B13;
         // cmp w8, #1
         if (ArmCondition.LT) goto B8;
 
     B5:
         // tst x11, x10
-        if (ArmCondition.EQ) goto B9;
-        // cmp w12, w11
+        if (ArmCondition.EQ) goto B19;
+        // cmp w9, w11
         if (ArmCondition.EQ) goto B10;
-        // cmp w8, w23
+        // cmp w8, w22
         if (ArmCondition.NE) goto B5;
 
     B8:
         return;
 
-    B9:
-        // cmp w9, #0
+    B19:
+        // cmp w8, #0
         // cmp w10, #0
-        goto B11;
+        goto B20;
 
     B10:
         // cmp w8, #0
         // cmp w9, #0
 
-    B11:
+    B20:
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        // cmp w23, w8
+        // cmp w22, w8
         if (ArmCondition.HS) goto B14;
         return;
 
@@ -85,7 +85,7 @@ class FrictionFlickNote
     public override void Excute(MusicScoreInfo currentFrameInfo, float offsetTime)
     {
         Live.NoteBase.Excute(/* … */);
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
 
     B8:
         Live.NoteBase.CalcProgress(/* … */);
@@ -123,8 +123,8 @@ class FrictionFlickNote
         CallIndirect(x9);
         // cmp w0, #3
         if (ArmCondition.NE) goto B11;
-        if (x9 == 0) goto B19;
-        // cmp w8, #1
+        if (x8 == 0) goto B19;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B11;
 
     B9:
@@ -166,8 +166,8 @@ class FrictionFlickNote
         CallIndirect(x9);
         // cmp w0, #3
         if (ArmCondition.NE) goto B8;
-        if (x9 == 0) goto B9;
-        // cmp w8, #1
+        if (x8 == 0) goto B9;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B8;
         goto B5;
 
@@ -203,15 +203,17 @@ class FrictionFlickNote
         // cmp w0, #3
         if (ArmCondition.NE) goto B9;
         Live.FrictionFlickNote.UpdateDelta(/* … */);
-        if (w21 == 0) goto B6;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B11;
         Live.FrictionFlickNote.AddInputResult(/* … */);
 
-    B6:
+    B11:
         _ = UnityEngine.Time.frameCount;
-        if (w21 == 0) goto B9;
         // fcmp s1, s2
-        // ccmp w8, #0, #4, le
+        // ccmp w21, #0, #4, le
         if (ArmCondition.EQ) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         TailCall(Sekai.Live.FrictionFlickNote.JudgmentFlick);
 
     B9:
@@ -227,165 +229,156 @@ class FrictionFlickNote
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
-        if (x10 == 0) goto B19;
-        // cmp w8, #1
+        if (x8 == 0) goto B17;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B11;
 
-    B6:
-        // cmp x14, #0
-        // ccmp x15, #0, #4, ne
-        // ccmp x13, #0, #4, ne
-        if (ArmCondition.NE) goto B12;
-        if (ArmCondition.NE) goto B6;
+    B22:
+        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.NE) goto B22;
+        goto B25;
 
-    B9:
-        // cmp x12, #0
-        // ccmp x13, #0, #4, ne
-        if (ArmCondition.NE) goto B16;
-        if (ArmCondition.NE) goto B9;
+    B24:
+        if (ArmCondition.EQ) goto B11;
+
+    B25:
+        if ((x21 & (1UL << 32)) == 0) goto B24;
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        goto B30;
 
     B11:
         return Result();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B14:
-        Live.LiveConfig.CalculateFrictionFlickNoteResult(/* … */);
-        if (x20 == 0) goto B19;
+    B29:
 
-    B15:
+    B30:
+        Live.LiveConfig.CalculateFrictionFlickNoteResult(/* … */);
+        if (x20 == 0) goto B17;
         CallIndirect(x8);
         CallIndirect(x9);
         return Result();
 
-    B16:
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        // cmp x21, #0
-        Live.LiveConfig.CalculateFrictionFlickNoteResult(/* … */);
-        if (x20 != 0) goto B15;
-
-    B19:
+    B17:
         UnresolvedCall();
     }
 
     private void UpdateDelta(Vector2 touchDelta, ref bool isUpdatedDelta, ref bool isTrueDirection)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B45;
 
-    B2:
-        // fcmp s0, s9
-        if (ArmCondition.EQ) goto B6;
-        goto B7;
+    B44:
+        // fcmp s0, s1
+        if (ArmCondition.EQ) goto B46;
+        goto B47;
 
     B4:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B44;
 
-    B5:
+    B45:
         UnresolvedCall();
-        // fcmp s0, s9
-        if (ArmCondition.NE) goto B7;
+        // fcmp s0, s1
+        if (ArmCondition.NE) goto B47;
 
-    B6:
-        // fcmp s0, s8
-        if (ArmCondition.EQ) goto B43;
+    B46:
+        // fcmp s0, s1
+        if (ArmCondition.EQ) goto B68;
 
-    B7:
+    B47:
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, #0.0
-        // fcmp s12, s13
+        // fcmp s10, s11
         if (ArmCondition.LE) goto B14;
-        if (w8 == 0) goto B15;
-        if (w8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
+        UnresolvedCall();
 
-    B10:
+    B50:
+        if (w8 == 0) goto B54;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B52;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B22;
-        if (w8 != 0) goto B24;
-        goto B23;
+        if (ArmCondition.NE) goto B69;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+        goto B33;
 
     B14:
-        goto B43;
+        goto B68;
 
-    B15:
-        UnresolvedCall();
-        if (w8 != 0) goto B10;
+    B52:
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+        goto B33;
 
-    B16:
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        if (w8 != 0) goto B24;
-        goto B23;
-
-    B20:
-        if (w8 != 0) goto B24;
-        goto B23;
-
-    B22:
-        if (w8 != 0) goto B24;
-
-    B23:
+    B54:
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
 
-    B24:
-        if (w8 != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-        // fcmp s0, s1
-        if (ArmCondition.LE) goto B29;
-        if (w8 != 0) goto B33;
-        goto B32;
-
-    B29:
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        if (w8 != 0) goto B33;
+    B55:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
 
     B32:
         UnresolvedCall();
 
     B33:
-        if (w8 != 0) goto B35;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B35:
-        // fcmp s1, s0
-        if (ArmCondition.LE) goto B38;
+    B26:
+        // fcmp s0, s1
+        if (ArmCondition.LE) goto B58;
+        if ((w8 & (1UL << 0)) == 0) goto B61;
+        goto B62;
+
+    B58:
+        if ((w8 & (1UL << 0)) != 0) goto B60;
+        UnresolvedCall();
+
+    B60:
+        if ((w8 & (1UL << 0)) != 0) goto B62;
+
+    B61:
+        UnresolvedCall();
+
+    B62:
+        if (w8 != 0) goto B64;
+        UnresolvedCall();
+
+    B64:
+        // fcmp s0, s1
+        if (ArmCondition.LE) goto B66;
         // fcmp s0, #0.0
         if (ArmCondition.LT) goto B41;
 
     B37:
         goto B42;
 
-    B38:
-        if (w8 != 0) goto B40;
+    B66:
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
 
-    B40:
+    B67:
         // fcmp s0, #0.0
         if (ArmCondition.GE) goto B37;
 
     B41:
         // cmp w8, #0
-        if (w8 != 0) goto B43;
+        if (w8 != 0) goto B68;
 
     B42:
 
-    B43:
+    B68:
         return;
+
+    B69:
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+        goto B33;
     }
 
     public override NoteState get_State()

@@ -70,10 +70,10 @@ class ExchangeTabPageBase
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B20:
+    B27:
         CP.LogUtility.LogError(/* … */);
         return Result();
 

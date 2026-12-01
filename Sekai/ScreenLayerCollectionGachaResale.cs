@@ -52,11 +52,11 @@ class ScreenLayerCollectionGachaResale
         ScreenLayerCollectionGachaResalePresenter.Setup(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B31;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if (x20 == 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
 
-    B14:
+    B34:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

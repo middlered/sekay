@@ -32,12 +32,12 @@ class LoopFlagBehaviour
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -64,22 +64,22 @@ class LoopFlagBehaviour
 
     B16:
         UnresolvedCall();
-        goto B21;
-        goto B21;
-        goto B21;
-        goto B21;
-        goto B21;
+        goto B26;
+        goto B26;
+        goto B26;
+        goto B26;
+        goto B26;
 
-    B21:
+    B26:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B24:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -87,19 +87,20 @@ class LoopFlagBehaviour
 
     public override void OnBehaviourPause(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPause(/* … */);
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B21;
         goto B10;
 
     B6:
@@ -107,18 +108,18 @@ class LoopFlagBehaviour
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
 
-    B7:
-        if (w8 == 0) goto B11;
+    B21:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         if (x19 == 0) goto B19;
         _ = UnityEngine.Playables.PlayableDirector.time;
         UnityEngine.Playables.PlayableExtensions.GetDuration<__Il2CppFullySharedGenericStructType>(/* … */);
         UnityEngine.Playables.PlayableDirector.set_time(/* … */);
+        goto B10;
 
-    B10:
-        return;
-
-    B11:
-        if (w8 == 0) goto B10;
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (w8 != 0) goto B14;
         UnresolvedCall();
 
@@ -130,12 +131,14 @@ class LoopFlagBehaviour
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.Event.UpdateTalkActionButtonStateEventData>(/* … */);
-        if (x20 == 0) goto B19;
+        if (x21 == 0) goto B19;
         Mysekai.EventDispatcher.Publish(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         if (x8 == 0) goto B10;
         CallIndirect(x9);
-        goto B10;
+
+    B10:
+        return;
 
     B19:
         UnresolvedCall();
@@ -143,18 +146,19 @@ class LoopFlagBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (w8 == 0) goto B6;
         _ = UnityEngine.Application.isPlaying;
-        if (w0 != 0) goto B7;
+        if (w0 != 0) goto B21;
         goto B14;
 
     B6:
@@ -162,8 +166,8 @@ class LoopFlagBehaviour
         _ = UnityEngine.Application.isPlaying;
         if (w0 == 0) goto B14;
 
-    B7:
-        if (w8 != 0) goto B10;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         if (x8 == 0) goto B10;
         CallIndirect(x9);
 
@@ -172,21 +176,22 @@ class LoopFlagBehaviour
         Mysekai.Timeline.LoopFlagBehaviour.SetNPCEnableTalk(/* … */);
         Mysekai.Timeline.LoopFlagBehaviour.SetNPCIsFixtureActionAndTimelineLoop(/* … */);
         Mysekai.Timeline.LoopFlagBehaviour.CheckIsTalkingNPC(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B22;
         Mysekai.Timeline.LoopFlagBehaviour.SetNPCChangeFixtureActionIdleState(/* … */);
 
-    B12:
+    B22:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.Event.UpdateTalkActionButtonStateEventData>(/* … */);
-        if (x22 == 0) goto B19;
+        if (x23 == 0) goto B19;
         Mysekai.EventDispatcher.Publish(/* … */);
 
     B14:
         if (x0 == 0) goto B19;
         _ = UnityEngine.Playables.PlayableDirector.time;
         UnityEngine.Playables.PlayableExtensions.GetDuration<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (w8 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         if (x0 == 0) goto B19;
         UnityEngine.Playables.PlayableDirector.set_time(/* … */);
 
@@ -199,10 +204,10 @@ class LoopFlagBehaviour
 
     public override void PrepareFrame(Playable playable, FrameData info)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -222,12 +227,12 @@ class LoopFlagBehaviour
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -291,12 +296,12 @@ class LoopFlagBehaviour
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -323,22 +328,22 @@ class LoopFlagBehaviour
 
     B16:
         UnresolvedCall();
-        goto B21;
-        goto B21;
-        goto B21;
-        goto B21;
-        goto B21;
+        goto B26;
+        goto B26;
+        goto B26;
+        goto B26;
+        goto B26;
 
-    B21:
+    B26:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B24:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -360,12 +365,12 @@ class LoopFlagBehaviour
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -392,22 +397,22 @@ class LoopFlagBehaviour
 
     B16:
         UnresolvedCall();
-        goto B21;
-        goto B21;
-        goto B21;
-        goto B21;
-        goto B21;
+        goto B26;
+        goto B26;
+        goto B26;
+        goto B26;
+        goto B26;
 
-    B21:
+    B26:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B24:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -429,12 +434,12 @@ class LoopFlagBehaviour
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -481,7 +486,7 @@ class LoopFlagBehaviour
 
     private bool TryCacheNPCList()
     {
-        // Generated implementations: 1, 148 bytes total.
+        // Generated implementations: 1, 176 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -524,22 +529,24 @@ class LoopFlagBehaviour
     B11:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B96;
-        if (x9 == 0) goto B16;
+        if (x9 == 0) goto B122;
 
     B14:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B124;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B122:
         UnresolvedCall();
-        goto B18;
+        CallIndirect(x9);
+        if (x0 != 0) goto B19;
+        goto B90;
 
-    B17:
-
-    B18:
-        CallIndirect(x8);
+    B124:
+        CallIndirect(x9);
         if (x0 == 0) goto B90;
+
+    B19:
 
     B20:
         if (x9 == 0) goto B24;
@@ -617,7 +624,7 @@ class LoopFlagBehaviour
     B51:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B64;
-        if (x20 == 0) goto B75;
+        if (x20 == 0) goto B76;
         if (x9 == 0) goto B57;
 
     B55:
@@ -633,7 +640,7 @@ class LoopFlagBehaviour
 
     B59:
         CallIndirect(x8);
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B75;
         if (x0 == 0) goto B77;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if (w0 != 0) goto B44;

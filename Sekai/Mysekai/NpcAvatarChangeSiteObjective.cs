@@ -20,10 +20,10 @@ class NpcAvatarChangeSiteObjective
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Generated implementations: 2, 2608 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -92,21 +92,21 @@ class NpcAvatarChangeSiteObjective
 
     private UniTask<bool> TryWaitForFirstVisitRoom(NPCBehaviourReferences reference, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1032 bytes, 53 blocks, 22 conditional branches.
+        // Async MoveNext: 988 bytes, 50 blocks, 19 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1172 bytes total.
+        // Generated implementations: 3, 1128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

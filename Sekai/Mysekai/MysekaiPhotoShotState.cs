@@ -71,10 +71,10 @@ class MysekaiPhotoShotState
 
     private void HidePlayerHUD()
     {
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.Mysekai.MysekaiPhotoShotView.SwitchPlayerHeadUpDisplay);
 
-    B3:
+    B8:
         UnresolvedCall();
     }
 
@@ -94,10 +94,10 @@ class MysekaiPhotoShotState
 
     public void OnExit()
     {
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B10;
         TailCall(Sekai.Mysekai.MysekaiPhotoShotView.Hide);
 
-    B5:
+    B10:
         UnresolvedCall();
     }
 
@@ -168,23 +168,21 @@ class MysekaiPhotoShotState
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B11;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B18;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B14;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B18:
         UnresolvedCall();
-        goto B14;
+        TailJumpIndirect(x2);
 
     B11:
         if (x0 == 0) goto B15;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
         return;
-
-    B13:
 
     B14:
         TailJumpIndirect(x2);
@@ -238,19 +236,19 @@ class MysekaiPhotoShotState
 
     public void ShowCallCharacterTutorialGuide()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.MysekaiPhotoShotView.ShowCallCharacterTutorialGuide);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     private void ShowPlayerHUD()
     {
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.Mysekai.MysekaiPhotoShotView.SwitchPlayerHeadUpDisplay);
 
-    B3:
+    B8:
         UnresolvedCall();
     }
 

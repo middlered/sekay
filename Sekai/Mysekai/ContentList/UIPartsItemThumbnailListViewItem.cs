@@ -50,12 +50,12 @@ class UIPartsItemThumbnailListViewItem
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -113,19 +113,19 @@ class UIPartsItemThumbnailListViewItem
 
     public void SetClickSe(string seName)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsItemThumbnail.SetSeName);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetSelected(bool isSelected)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -228,10 +228,10 @@ class UIPartsItemThumbnailListViewItem
 
     public void Unload()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsThumbnail.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

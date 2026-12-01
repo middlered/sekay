@@ -17,10 +17,10 @@ class UnitFilterDialog
     private UnitType ConvertFilterTypeToUnitType(UnitFilterDialog.FilterType filterUnitType)
     {
         // cmp w1, #8
-        if (ArmCondition.HS) goto B2;
+        if (ArmCondition.HS) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,10 +34,10 @@ class UnitFilterDialog
     private UnitFilterDialog.FilterType ConvertUnitTypeToFilterType(UnitType unitType)
     {
         // cmp w1, #8
-        if (ArmCondition.HS) goto B2;
+        if (ArmCondition.HS) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -65,13 +65,13 @@ class UnitFilterDialog
 
     protected override void OnClickOK()
     {
-        if (x20 == 0) goto B3;
+        if (x20 == 0) goto B8;
         if (x0 == 0) goto B4;
         _ = UI.CustomIndexToggleGroup.SelectedIndex;
         UnitFilterDialog.ConvertFilterTypeToUnitType(/* … */);
         CallIndirect(x8);
 
-    B3:
+    B8:
         Common2ButtonDialog.OnClickOK(/* … */);
         return;
 

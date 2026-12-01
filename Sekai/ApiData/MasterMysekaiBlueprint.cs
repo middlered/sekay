@@ -17,7 +17,7 @@ class MasterMysekaiBlueprint
 
     public MysekaiCraftType get_MysekaiCraftType()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         if ((w8 & (1UL << 0)) == 0) goto B10;
 
     B2:
@@ -28,12 +28,12 @@ class MasterMysekaiBlueprint
 
     B4:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
@@ -41,7 +41,7 @@ class MasterMysekaiBlueprint
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         return Result();
 
-    B9:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

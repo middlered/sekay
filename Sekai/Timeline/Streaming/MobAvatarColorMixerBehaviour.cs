@@ -10,12 +10,12 @@ class MobAvatarColorMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         if (x8 == 0) goto B29;
         goto B7;
@@ -25,14 +25,14 @@ class MobAvatarColorMixerBehaviour
 
     B5:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B14;
+        if ((w0 & (1UL << 0)) != 0) goto B33;
 
     B6:
         if (x8 == 0) goto B29;
 
     B7:
         // cmp x23, x9
-        if (ArmCondition.GE) goto B14;
+        if (ArmCondition.GE) goto B33;
         UnityEngine.Playables.PlayableExtensions.GetInputWeight<__Il2CppFullySharedGenericStructType>(/* … */);
         // fcmp s0, #0.0
         if (ArmCondition.LE) goto B6;
@@ -48,13 +48,13 @@ class MobAvatarColorMixerBehaviour
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
-    B14:
-        if (w8 == 0) goto B17;
+    B33:
+        if (w9 == 0) goto B35;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
         goto B28;
 
-    B17:
+    B35:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B28;

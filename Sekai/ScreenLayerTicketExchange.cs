@@ -63,10 +63,10 @@ class ScreenLayerTicketExchange
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B18:
+    B25:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -114,17 +114,17 @@ class ScreenLayerTicketExchange
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B6;
-        if (x21 == 0) goto B7;
+        if (w8 == 0) goto B27;
+        if (x1 == 0) goto B7;
 
-    B4:
+    B26:
         System.Array.Sort<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 != 0) goto B10;
+        if (x20 != 0) goto B28;
         goto B23;
 
-    B6:
+    B27:
         UnresolvedCall();
-        if (x21 != 0) goto B4;
+        if (x1 != 0) goto B26;
 
     B7:
         if (w9 != 0) goto B9;
@@ -137,26 +137,26 @@ class ScreenLayerTicketExchange
         System.Array.Sort<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B23;
 
-    B10:
+    B28:
         // cmp w8, #1
         if (x19 == 0) goto B17;
         if (ArmCondition.LT) goto B22;
         goto B14;
 
-    B13:
-        // cmp w24, w8
+    B30:
+        // cmp w25, w8
         if (ArmCondition.GE) goto B22;
 
     B14:
         if (x23 == 0) goto B23;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         CallConstructor<UI.UIPartsLeftTabListTextCell.TextViewData>(/* … */);
         UnresolvedCall();
         CallConstructor<CharaTicketExchange.Data.TicketExchangeShopTabCellData>(/* … */);
         UnresolvedCall();
-        goto B13;
+        goto B30;
 
     B17:
         if (ArmCondition.LT) goto B22;
@@ -307,16 +307,7 @@ class ScreenLayerTicketExchange
         if (x0 == 0) goto B23;
         _ = MasterMaterialExchangeSummary.ExchangeCategoryType;
         // cmp w8, #3
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x10);
-        goto B10;
-
-    B6:
-        goto B11;
-        goto B10;
-        goto B10;
-
-    B10:
+        if (ArmCondition.HI) goto B11;
 
     B11:
         if (x0 == 0) goto B23;
@@ -381,25 +372,38 @@ class ScreenLayerTicketExchange
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x21 == 0) goto B20;
         _ = MasterMaterialExchangeSummary.ExchangeCategoryType;
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B11;
-        TailJumpIndirect(x10);
+        // cmp w0, #4
+        if (ArmCondition.GT) goto B25;
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B9;
+        // cmp w0, #4
+        if (ArmCondition.NE) goto B11;
+        if (x19 == 0) goto B20;
+        TailCall(Sekai.ScreenLayerHeader.HidePlayerInfo);
+
+    B25:
+        // cmp w0, #5
+        if (ArmCondition.EQ) goto B14;
+        // cmp w0, #6
+        if (ArmCondition.NE) goto B11;
         if (x19 == 0) goto B20;
         ScreenLayerHeader.SetScreenSubName(/* … */);
-        goto B16;
+        UnresolvedCall();
+        goto B19;
 
     B11:
         return;
+
+    B9:
         if (x19 == 0) goto B20;
-        TailCall(Sekai.ScreenLayerHeader.HidePlayerInfo);
+        ScreenLayerHeader.SetScreenSubName(/* … */);
+        goto B29;
+
+    B14:
         if (x19 == 0) goto B20;
         ScreenLayerHeader.SetScreenSubName(/* … */);
 
-    B16:
-        UnresolvedCall();
-        goto B19;
-        if (x19 == 0) goto B20;
-        ScreenLayerHeader.SetScreenSubName(/* … */);
+    B29:
         UnresolvedCall();
 
     B19:

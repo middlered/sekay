@@ -21,7 +21,7 @@ class HomeSiteObstacleController
 
     private void AddObstacle(AssetBundleLoader loader)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -51,19 +51,19 @@ class HomeSiteObstacleController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B39;
         _ = MasterDataManager.MasterMysekaiRanks;
-        if (w8 == 0) goto B11;
-        if (x22 != 0) goto B40;
-        goto B12;
+        if (w8 == 0) goto B44;
+        if (x21 != 0) goto B40;
+        goto B45;
 
-    B11:
+    B44:
         UnresolvedCall();
-        if (x22 != 0) goto B40;
+        if (x21 != 0) goto B40;
 
-    B12:
-        if (w9 != 0) goto B14;
+    B45:
+        if (w9 != 0) goto B46;
         UnresolvedCall();
 
-    B14:
+    B46:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -232,12 +232,12 @@ class HomeSiteObstacleController
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B70:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -249,19 +249,19 @@ class HomeSiteObstacleController
         if (x8 == 0) goto B41;
         // cmp w9, w19
         if (ArmCondition.GE) goto B4;
-        if (x0 == 0) goto B42;
-        _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B43;
-        UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B44;
+        UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B42;
         // fcmp s8, s9
         if (ArmCondition.PL) goto B25;
         // cmp w8, #1
         if (ArmCondition.LT) goto B4;
         goto B19;
 
-    B18:
-        // cmp w26, w8
+    B73:
+        // cmp w27, w8
         if (ArmCondition.GE) goto B4;
 
     B19:
@@ -269,20 +269,20 @@ class HomeSiteObstacleController
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B37;
         UnityEngine.GameObject.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B18;
+        if (w0 == 0) goto B73;
         if (x0 == 0) goto B40;
         Mysekai.Site.SiteObjectView.SetDitherActive(/* … */);
         if (x0 == 0) goto B38;
         Mysekai.Site.SiteObjectView.SetDitherAlpha(/* … */);
-        goto B18;
+        goto B73;
 
     B25:
         // cmp w8, #1
         if (ArmCondition.LT) goto B4;
         goto B28;
 
-    B27:
-        // cmp w26, w8
+    B75:
+        // cmp w27, w8
         if (ArmCondition.GE) goto B4;
 
     B28:
@@ -290,12 +290,12 @@ class HomeSiteObstacleController
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B37;
         UnityEngine.GameObject.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B27;
+        if ((w0 & (1UL << 0)) == 0) goto B75;
         if (x0 == 0) goto B39;
         Mysekai.Site.SiteObjectView.SetDitherActive(/* … */);
         if (x0 == 0) goto B38;
         Mysekai.Site.SiteObjectView.SetDitherAlpha(/* … */);
-        goto B27;
+        goto B75;
 
     B34:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -342,37 +342,37 @@ class HomeSiteObstacleController
 
     B46:
         UnresolvedCall();
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
 
-    B66:
+    B76:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B69;
+        if (ArmCondition.NE) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B35;
         UnresolvedCall();
 
-    B69:
+    B79:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -380,7 +380,7 @@ class HomeSiteObstacleController
 
     public UniTask Setup()
     {
-        // Async MoveNext: 1224 bytes, 76 blocks, 31 conditional branches.
+        // Async MoveNext: 1168 bytes, 73 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.HomeSiteObstacleController.LoadObstacle x1
         // Async call: Sekai.Mysekai.HomeSiteObstacleController.UpdateView x1
@@ -388,11 +388,11 @@ class HomeSiteObstacleController
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteType x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetMysekaiSiteUnlockedLevel x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1188 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -417,12 +417,12 @@ class HomeSiteObstacleController
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B62:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -431,19 +431,19 @@ class HomeSiteObstacleController
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B31;
-        if (x0 == 0) goto B32;
+        if (x20 == 0) goto B32;
+        if (x0 == 0) goto B33;
         // cmp w8, w19
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B31;
         _ = UnityEngine.GameObject.transform;
         Mysekai.HomeSiteObstacleController.AttachSiteObjectView(/* … */);
         if (x0 == 0) goto B34;
         _ = UnityEngine.GameObject.activeSelf;
         if ((w0 & (1UL << 0)) == 0) goto B4;
-        if (x0 == 0) goto B35;
-        _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B36;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B35;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B37;
         // cmp w8, #1
@@ -513,36 +513,36 @@ class HomeSiteObstacleController
 
     B39:
         UnresolvedCall();
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
 
-    B58:
+    B63:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B61;
+        if (ArmCondition.NE) goto B66;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B27;
         UnresolvedCall();
 
-    B61:
+    B66:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

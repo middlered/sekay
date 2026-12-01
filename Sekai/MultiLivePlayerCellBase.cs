@@ -20,19 +20,19 @@ class MultiLivePlayerCellBase
 
     public void HideSelectDifficulty()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsMultiLiveDifficulty.Hide);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected void OnDestroy()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.PlayerFrameCell.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

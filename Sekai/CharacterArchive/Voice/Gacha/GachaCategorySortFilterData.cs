@@ -5,26 +5,38 @@ class GachaCategorySortFilterData
 {
     public GachaCategorySortFilterData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B12:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B17;
 
-    B6:
+    B13:
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B7;
+        goto B9;
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+
+    B16:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B13;
+
+    B17:
+        UnresolvedCall();
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B9;
+
+    B7:
         _ = System.Array.Length;
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -48,11 +60,11 @@ class GachaCategorySortFilterData
 
     public void SetSortOrder(SortOrderBy orderBy)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

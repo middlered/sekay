@@ -263,14 +263,14 @@ class BaseMatchingOrganizer<object, object>
     public void OnSuccessReserveRoom(string roomId, LiveRuleType liveRuleType)
     {
         // Generated implementations: 2, 316 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         CallIndirect(x9);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
@@ -281,7 +281,7 @@ class BaseMatchingOrganizer<object, object>
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B4;
+        if (x24 == 0) goto B4;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 

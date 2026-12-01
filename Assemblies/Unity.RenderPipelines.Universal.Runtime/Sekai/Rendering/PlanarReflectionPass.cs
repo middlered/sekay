@@ -37,39 +37,36 @@ class PlanarReflectionPass
     {
         UnityEngine.Matrix4x4.MultiplyPoint(/* … */);
         UnityEngine.Matrix4x4.MultiplyVector(/* … */);
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (w8 != 0) goto B2;
+        UnresolvedCall();
 
     B2:
         // fcmp s2, s0
-        if (ArmCondition.LE) goto B4;
+        if (ArmCondition.LE) goto B13;
         goto B7;
 
-    B4:
-        if (w8 != 0) goto B6;
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B6:
+    B14:
 
     B7:
         return Result();
-
-    B8:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B9:
-        UnresolvedCall();
-        goto B2;
     }
 
     public override void Configure(CommandBuffer cmd, RenderTextureDescriptor cameraTextureDescriptor)
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         UnityEngine.Rendering.Universal.ScriptableRenderPass.ConfigureTarget(/* … */);
         TailCall(UnityEngine.Rendering.Universal.ScriptableRenderPass.ConfigureClear);
 
-    B2:
+    B5:
         return;
     }
 
@@ -88,7 +85,7 @@ class PlanarReflectionPass
 
     public override void Execute(ScriptableRenderContext context, ref RenderingData renderingData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B123;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -99,13 +96,13 @@ class PlanarReflectionPass
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B123:
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B60;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B124;
         goto B60;
 
     B6:
@@ -113,12 +110,13 @@ class PlanarReflectionPass
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B60;
 
-    B7:
-        if (w8 == 0) goto B60;
-        if (w8 != 0) goto B10;
+    B124:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B60;
+        if (w8 != 0) goto B125;
         UnresolvedCall();
 
-    B10:
+    B125:
         UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
         CallConstructor<UnityEngine.Rendering.ProfilingScope>(/* … */);
         if (x0 == 0) goto B65;
@@ -127,12 +125,12 @@ class PlanarReflectionPass
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B127;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B127:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -168,22 +166,24 @@ class PlanarReflectionPass
 
     B30:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
-        if (x19 == 0) goto B68;
+        if (x19 == 0) goto B137;
         UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
-        if (w8 == 0) goto B43;
-        if (w8 == 0) goto B44;
-
-    B33:
-        if (x23 == 0) goto B45;
-
-    B34:
-        _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B130;
         UnresolvedCall();
 
-    B36:
+    B130:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        if (x23 == 0) goto B68;
+        _ = UnityEngine.Transform.position;
+        if ((w8 & (1UL << 0)) != 0) goto B133;
+        UnresolvedCall();
+
+    B133:
         _ = UnityEngine.Transform.up;
-        if (w8 != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
     B38:
@@ -192,10 +192,10 @@ class PlanarReflectionPass
         if (x22 == 0) goto B69;
         _ = UnityEngine.Camera.worldToCameraMatrix;
         UnityEngine.Matrix4x4.op_Multiply(/* … */);
-        if (w8 != 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B135;
         UnresolvedCall();
 
-    B41:
+    B135:
         Rendering.PlanarReflectionPass.CameraSpacePlane(/* … */);
         UnityEngine.Camera.CalculateObliqueMatrix(/* … */);
         UnityEngine.Matrix4x4.op_Multiply(/* … */);
@@ -203,29 +203,17 @@ class PlanarReflectionPass
         UnityEngine.Camera.TryGetCullingParameters(/* … */);
         UnityEngine.Camera.ResetCullingMatrix(/* … */);
         UnityEngine.Rendering.ScriptableRenderContext.Cull(/* … */);
-        if (w8 == 0) goto B46;
+        if ((w8 & (1UL << 0)) == 0) goto B46;
         goto B47;
-
-    B43:
-        UnresolvedCall();
-        if (w8 != 0) goto B33;
-
-    B44:
-        UnresolvedCall();
-        if (x23 != 0) goto B34;
-
-    B45:
-        UnresolvedCall();
-        goto B70;
 
     B46:
 
     B47:
         UnityEngine.Rendering.Universal.ScriptableRenderPass.CreateDrawingSettings(/* … */);
-        if (w8 != 0) goto B49;
+        if (w8 != 0) goto B136;
         UnresolvedCall();
 
-    B49:
+    B136:
         _ = UnityEngine.Rendering.RenderQueueRange.all;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<UnityEngine.Rendering.FilteringSettings>(/* … */);
@@ -286,6 +274,10 @@ class PlanarReflectionPass
         goto B70;
 
     B67:
+        UnresolvedCall();
+        goto B70;
+
+    B137:
         UnresolvedCall();
         goto B70;
 
@@ -371,14 +363,15 @@ class PlanarReflectionPass
 
     public void SetPass(Material drawStencilMaterial, PlanarReflectionInfo info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         // cmp w21, #2
         // cmp w9, #2
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -420,7 +413,7 @@ class PlanarReflectionPass
     public static PlanarReflectionPass get_Instance()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B5;
 
     B2:
         return Result();
@@ -429,7 +422,7 @@ class PlanarReflectionPass
         UnresolvedCall();
         if (x8 != 0) goto B2;
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<Rendering.PlanarReflectionPass>(/* … */);
         UnresolvedCall();

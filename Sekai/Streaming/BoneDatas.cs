@@ -203,16 +203,16 @@ class BoneDatas
         if (x8 == 0) goto B10;
         if (ArmCondition.LE) goto B9;
 
-    B5:
+    B11:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B10;
         UnresolvedCall();
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B11;
 
     B9:
         return;

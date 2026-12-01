@@ -10,10 +10,10 @@ class SkillTextView
 
     public void Clear()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Live.SkillTextViewAnimation.Clear);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -66,15 +66,38 @@ class SkillTextView
     B2:
         if (x19 == 0) goto B29;
         CallIndirect(x9);
-        // cmp w0, #8
-        if (ArmCondition.HI) goto B9;
-        TailJumpIndirect(x10);
+        // cmp w0, #2
+        if (ArmCondition.LE) goto B33;
+        // cmp w8, #6
+        if (ArmCondition.HS) goto B9;
+
+    B5:
         if (x8 == 0) goto B29;
         // cmp w8, #1
         if (ArmCondition.NE) goto B8;
         CallIndirect(x9);
 
     B8:
+        return Result();
+
+    B33:
+        if (w0 == 0) goto B37;
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B5;
+        // cmp w0, #2
+        if (ArmCondition.NE) goto B9;
+        if (x8 == 0) goto B29;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B8;
+        return Result();
+
+    B37:
+        if (x8 == 0) goto B29;
+        if (w8 != 0) goto B8;
+        // cmp w10, w9
+        if (ArmCondition.LO) goto B30;
+        // cmp x8, x1
+        if (ArmCondition.NE) goto B30;
         return Result();
 
     B9:
@@ -99,17 +122,6 @@ class SkillTextView
 
     B16:
         CP.LogUtility.LogError(/* … */);
-        return Result();
-        if (x8 == 0) goto B29;
-        if (w8 != 0) goto B8;
-        // cmp w10, w9
-        if (ArmCondition.LO) goto B30;
-        // cmp x8, x1
-        if (ArmCondition.NE) goto B30;
-        return Result();
-        if (x8 == 0) goto B29;
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B8;
         return Result();
 
     B25:
@@ -153,24 +165,24 @@ class SkillTextView
         UnresolvedCall();
 
     B2:
-        if (w20 == 0) goto B15;
+        if (w20 == 0) goto B55;
         // cmp w20, #1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B54;
         // cmp w20, #2
         if (ArmCondition.NE) goto B20;
-        if (w8 == 0) goto B27;
-        if (w8 == 0) goto B28;
+        if (w8 == 0) goto B56;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
 
     B7:
         if (w8 == 0) goto B29;
 
     B8:
         System.Math.Round(/* … */);
-        if (x19 != 0) goto B30;
+        if (x19 != 0) goto B57;
         goto B52;
 
-    B10:
-        if (w8 == 0) goto B22;
+    B54:
+        if ((w8 & (1UL << 0)) == 0) goto B22;
         if (w8 == 0) goto B23;
 
     B12:
@@ -183,8 +195,8 @@ class SkillTextView
         if (ArmCondition.NE) goto B36;
         goto B26;
 
-    B15:
-        if (w8 == 0) goto B31;
+    B55:
+        if ((w8 & (1UL << 0)) == 0) goto B31;
         if (w8 == 0) goto B32;
 
     B17:
@@ -219,22 +231,6 @@ class SkillTextView
         // tst x8, #1
         goto B38;
 
-    B27:
-        UnresolvedCall();
-        if (w8 != 0) goto B7;
-
-    B28:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B29:
-        UnresolvedCall();
-        System.Math.Round(/* … */);
-        if (x19 == 0) goto B52;
-
-    B30:
-        goto B50;
-
     B31:
         UnresolvedCall();
         if (w8 != 0) goto B17;
@@ -253,6 +249,22 @@ class SkillTextView
         // tst x8, #1
         goto B48;
 
+    B56:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+
+    B28:
+        UnresolvedCall();
+        if (w8 != 0) goto B8;
+
+    B29:
+        UnresolvedCall();
+        System.Math.Round(/* … */);
+        if (x19 == 0) goto B52;
+
+    B57:
+        goto B50;
+
     B36:
         goto B38;
 
@@ -262,7 +274,7 @@ class SkillTextView
         // fcmp d0, d1
         // fcmp s0, s1
         if (ArmCondition.MI) goto B44;
-        if (w8 != 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
     B41:
@@ -296,24 +308,21 @@ class SkillTextView
 
     public void SetThumbnail(Sprite sprite, CardRarityType rarityTpe, float sizeRatio)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B4;
         TailCall(Sekai.Core.Live.SkillTextViewThumbnail.Initialize);
 
-    B2:
+    B4:
         UnresolvedCall();
     }
 
     public void SetThumbnailFrameColor(Color color)
     {
-        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        UnityEngine.SpriteRenderer.set_color(/* … */);
-        if (x8 == 0) goto B7;
+        Core.Live.SkillTextViewThumbnail.SetFrameColor(/* … */);
         if (x0 == 0) goto B7;
-        UnityEngine.SpriteRenderer.set_color(/* … */);
-        if (x8 == 0) goto B7;
+        Core.Live.SkillTextViewThumbnail.SetFrameColor(/* … */);
         if (x0 == 0) goto B7;
-        TailCall(UnityEngine.SpriteRenderer.set_color);
+        TailCall(Sekai.Core.Live.SkillTextViewThumbnail.SetFrameColor);
 
     B7:
         UnresolvedCall();
@@ -385,12 +394,11 @@ class SkillTextView
         if (w0 == 0) goto B32;
 
     B25:
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B27:
+    B38:
         UnresolvedCall();
-        // cmp w8, #0
         goto B33;
 
     B28:

@@ -191,22 +191,22 @@ class PreciousGachaGiftSelectDialog
 
     B54:
         UnresolvedCall();
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
 
-    B60:
+    B65:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B64;
+        if (ArmCondition.NE) goto B67;
         UnresolvedCall();
         UnresolvedCall();
         if (x24 != 0) goto B30;
         goto B37;
 
-    B64:
+    B67:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -214,7 +214,7 @@ class PreciousGachaGiftSelectDialog
 
     public void SetUp(List<MasterResourceBox> masterResourceBoxList, Nullable<int> selectedId, Action onClickCancel, Action<Nullable<int>> onClickOK)
     {
-        // Generated implementations: 2, 776 bytes total.
+        // Generated implementations: 2, 768 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -111,7 +111,7 @@ class ConsecutiveScenarioPlayer
 
     private UniTask<bool> ExecuteEpisodeAPI(StoryType storyType, int episodeId)
     {
-        // Async MoveNext: 1424 bytes, 66 blocks, 25 conditional branches.
+        // Async MoveNext: 1364 bytes, 63 blocks, 22 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -120,17 +120,17 @@ class ConsecutiveScenarioPlayer
         // Async call: System.Enum.ToString x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1856 bytes total.
+        // Generated implementations: 4, 1796 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -141,19 +141,23 @@ class ConsecutiveScenarioPlayer
 
     public UniTask Play(StoryType storyType, IMasterStoryEpisode startEpisode, bool isPlayVoice, bool isConsecutive, bool isForceOpenEpisode, Action<int, StoryType> StorySkipCallBack, int bookmarkSeaquenceId = 0)
     {
-        // Async MoveNext: 13948 bytes, 899 blocks, 360 conditional branches.
+        // Async MoveNext: 12472 bytes, 832 blocks, 315 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x6
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x2
         // Async call: Sekai.BookMarkService..ctor x2
         // Async call: Sekai.BookMarkService.ExecuteGetBookMarkAsync x1
+        // Async call: Sekai.ConsecutiveScenarioPlayer.CheckCanReadNextStory x2
+        // Async call: Sekai.ConsecutiveScenarioPlayer.ExecuteEpisodeAPI x1
         // Async call: Sekai.ConsecutiveScenarioPlayer.ShowFriendInvitationCampaignMissionReward x1
+        // Async call: Sekai.ConsecutiveScenarioPlayer.ShowReadAllEpisodeRewardsDialog x1
+        // Async call: Sekai.ConsecutiveScenarioPlayer.ShowWarningLeaveCharacterDialogIfNeeded x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x2
         // Async call: Sekai.MasterDataManager.GetMasterUnitStory x2
         // Async call: Sekai.MasterDataManager.GetMasterUnitStoryEpisodeGroup x2
         // Async call: Sekai.MasterUnitStoryEpisodeGroup.get_UnitEpisodeCategoryType x1
         // Async call: Sekai.MasterUnitStoryEpisodeGroup.get_UnitType x1
-        // Async call: Sekai.ReleaseConditionUtility.IsClear x3
+        // Async call: Sekai.ReleaseConditionUtility.IsClear x1
         // Async call: Sekai.ScenarioUtility.GetBookMarkEpisodeInfo x1
         // Async call: Sekai.ScenarioUtility.GetEpisodeInfo x3
         // Async call: Sekai.ScenarioUtility.PlayScenario x1
@@ -172,23 +176,22 @@ class ConsecutiveScenarioPlayer
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x2
         // Async call: Sekai.ScreenManager.IsInstantiatedScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x3
-        // Async call: Sekai.StoryUtility.IsLimitedTimeReleaseEpisode x3
+        // Async call: Sekai.StoryUtility.IsLimitedTimeReleaseEpisode x1
         // Async call: Sekai.TutorialManager.get_IsTutorial x1
-        // Async call: Sekai.UIUtility.ShowRewardDialog x2
+        // Async call: Sekai.UIUtility.ShowRewardDialog x1
         // Async call: Sekai.UserDataManager.GetUnreadTopics x1
-        // Async call: System.Action..ctor x6
+        // Async call: System.Action..ctor x5
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x6
-        // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x4
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 17, 15528 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 17, 14036 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -200,7 +203,7 @@ class ConsecutiveScenarioPlayer
 
     private UniTask RefreshActionSetIfNeeded(int episodeId)
     {
-        // Async MoveNext: 1964 bytes, 119 blocks, 45 conditional branches.
+        // Async MoveNext: 1780 bytes, 105 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AreaController.RefreshActionSet x1
@@ -218,11 +221,11 @@ class ConsecutiveScenarioPlayer
         // Async call: System.Linq.Enumerable.LastOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 6, 2744 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 2572 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -257,7 +260,7 @@ class ConsecutiveScenarioPlayer
 
     private void ShowReadAllEpisodeRewardsDialog()
     {
-        // Generated implementations: 1, 164 bytes total.
+        // Generated implementations: 1, 148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -277,7 +280,7 @@ class ConsecutiveScenarioPlayer
 
     private UniTask<bool> ShowWarningLeaveCharacterDialogIfNeeded(ScenarioUtility.EpisodeInfo episodeInfo)
     {
-        // Async MoveNext: 2704 bytes, 156 blocks, 61 conditional branches.
+        // Async MoveNext: 2648 bytes, 152 blocks, 57 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -292,17 +295,17 @@ class ConsecutiveScenarioPlayer
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 5, 2856 bytes total.
+        // Generated implementations: 5, 2796 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

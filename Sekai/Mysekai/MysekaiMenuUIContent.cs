@@ -10,10 +10,10 @@ class MysekaiMenuUIContent
 
     public static void CacheHomeButtonEvent(TutorialSetupHomeButtonEventData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -153,17 +153,17 @@ class MysekaiMenuUIContent
 
     private UniTask OnClickMission()
     {
-        // Async MoveNext: 1084 bytes, 68 blocks, 30 conditional branches.
+        // Async MoveNext: 1040 bytes, 65 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.HarvestUserDataManager.WaitHarvestSync x1
         // Async call: Sekai.Mysekai.HarvestUserDataManager.get_Instance x1
         // Async call: Sekai.Mysekai.MysekaiMenuUIContent.CloseMultiplayUIAllSelectorAndShowButtonList x1
         // Async call: Sekai.ScreenManager.PushUIScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 1096 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1052 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -263,11 +263,12 @@ class MysekaiMenuUIContent
 
     private void OnClickUIDisableButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
-        if (w9 == 0) goto B8;
+    B14:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B8;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -297,7 +298,7 @@ class MysekaiMenuUIContent
 
     private void OnDisable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -306,21 +307,21 @@ class MysekaiMenuUIContent
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         UserDataManager.RemoveMysekaiMissionHandler(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B6:
@@ -329,7 +330,7 @@ class MysekaiMenuUIContent
 
     private void OnEnable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -338,21 +339,21 @@ class MysekaiMenuUIContent
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         UserDataManager.AddMysekaiMissionHandler(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B6:
@@ -411,17 +412,18 @@ class MysekaiMenuUIContent
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B11;
 
     B5:
         return;
 
-    B6:
-        if (w8 == 0) goto B10;
-        if (w8 != 0) goto B9;
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         UnresolvedCall();
 
     B10:
@@ -473,57 +475,49 @@ class MysekaiMenuUIContent
         CallConstructor<DG.Tweening.TweenCallback<__Il2CppFullySharedGenericType>>(/* … */);
         DG.Tweening.DOVirtual.Float(/* … */);
         DG.Tweening.TweenSettingsExtensions.Append(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B40;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B35;
         // cmp x9, x8
-        if (w8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
 
     B16:
         if (x0 != 0) goto B20;
-        goto B30;
+        goto B40;
 
-    B18:
-        if (w8 != 0) goto B16;
+    B35:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
 
     B19:
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B40;
 
     B20:
         _ = UnityEngine.RectTransform.anchoredPosition;
         DG.Tweening.ShortcutExtensions46.DOAnchorPos(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B40;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B38;
         // cmp x9, x8
-        if (w8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B39;
 
     B23:
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B40;
 
-    B24:
+    B37:
         _ = UnityEngine.RectTransform.anchoredPosition;
         DG.Tweening.ShortcutExtensions46.DOAnchorPos(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
         Mysekai.MysekaiMenuUIContent.SetCallbackOnScreenShotOnlyMode(/* … */);
-        if (w9 == 0) goto B31;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B31;
         if (w8 != 0) goto B27;
         UnresolvedCall();
 
     B27:
         TailCall(Sekai.Mysekai.MysekaiUtility.ShowMysekaiMultiplayUI);
-
-    B28:
-        if (w8 != 0) goto B23;
-
-    B29:
-        if (x0 != 0) goto B24;
-
-    B30:
-        UnresolvedCall();
 
     B31:
         if (w8 != 0) goto B33;
@@ -531,6 +525,15 @@ class MysekaiMenuUIContent
 
     B33:
         TailCall(Sekai.Mysekai.MysekaiUtility.HideMysekaiOwnerProfileButton);
+
+    B38:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+
+    B39:
+        if (x0 != 0) goto B37;
+
+    B40:
+        UnresolvedCall();
     }
 
     public void RefreshMissionContent()
@@ -644,10 +647,10 @@ class MysekaiMenuUIContent
 
     public static void ResetCachedButtonEvent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -669,7 +672,7 @@ class MysekaiMenuUIContent
     private void SetCallbackOnScreenShotOnlyMode()
     {
         // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -679,24 +682,25 @@ class MysekaiMenuUIContent
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B8;
-        if (x0 == 0) goto B5;
+    B16:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if (x0 == 0) goto B17;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B5:
+    B17:
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.AppendCallback(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B8:
@@ -704,10 +708,10 @@ class MysekaiMenuUIContent
         UnityEngine.CanvasGroup.set_ignoreParentGroups(/* … */);
         if (x0 == 0) goto B15;
         UnityEngine.CanvasGroup.set_ignoreParentGroups(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B12:
+    B19:
         DG.Tweening.DOTween.Sequence(/* … */);
         UnresolvedCall();
         DG.Tweening.TweenSettingsExtensions.SetDelay<object>(/* … */);
@@ -715,12 +719,12 @@ class MysekaiMenuUIContent
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B15:
@@ -794,8 +798,8 @@ class MysekaiMenuUIContent
 
     public void Setup(MysekaiMenuUIContent.ContentData contentData)
     {
-        // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -805,21 +809,20 @@ class MysekaiMenuUIContent
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B43:
         UnresolvedCall();
         Mysekai.MysekaiMenuUIContent.RefreshMissionContent(/* … */);
         if (x0 == 0) goto B33;
         _ = UnityEngine.Component.gameObject;
         if (x8 == 0) goto B33;
-        if (w9 == 0) goto B7;
-        // cmp w8, #0
-        if (x0 != 0) goto B8;
-        goto B33;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B46;
+        goto B47;
 
-    B7:
+    B46:
+
+    B47:
         if (x0 == 0) goto B33;
-
-    B8:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B33;
         _ = UnityEngine.Component.gameObject;
@@ -829,15 +832,14 @@ class MysekaiMenuUIContent
         if (x0 == 0) goto B33;
         _ = UnityEngine.Component.gameObject;
         if (x8 == 0) goto B33;
-        if (w9 == 0) goto B16;
-        // cmp w8, #0
-        if (x0 != 0) goto B17;
-        goto B33;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B51;
+        goto B52;
 
-    B16:
+    B51:
+
+    B52:
         if (x0 == 0) goto B33;
-
-    B17:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B33;
         _ = UnityEngine.Component.gameObject;
@@ -900,38 +902,38 @@ class MysekaiMenuUIContent
 
     private void SetupUseTutorialUIParts()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B14;
-        if (w8 == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
 
-    B2:
-        if (w8 == 0) goto B16;
+    B24:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
 
     B3:
         if (x8 == 0) goto B17;
-        if (w9 == 0) goto B17;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B17;
         if (x0 == 0) goto B22;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B22;
-        // cmp w21, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B22;
         if (x9 == 0) goto B22;
         if (x0 == 0) goto B22;
-        // cmp w8, #0
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x8 == 0) goto B22;
         if (x9 == 0) goto B22;
         if (x0 == 0) goto B22;
-        // cmp w8, #0
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B14:
+    B29:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
 
-    B15:
+    B30:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B3;
 
     B16:
         return;
@@ -1075,7 +1077,8 @@ class MysekaiMenuUIContent
 
     B2:
         if (x8 == 0) goto B5;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B5;
         return Result();
 
     B5:
@@ -1089,7 +1092,8 @@ class MysekaiMenuUIContent
 
     B2:
         if (x8 == 0) goto B5;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B5;
         return Result();
 
     B5:
@@ -1103,7 +1107,8 @@ class MysekaiMenuUIContent
 
     B2:
         if (x8 == 0) goto B5;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B5;
         return Result();
 
     B5:

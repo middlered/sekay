@@ -27,7 +27,7 @@ class CraftFixtureBonusViewData
         _ = MasterMysekaiFixtureGameCharacterGroupPerformanceBonusModel.Exist;
         if ((w0 & (1UL << 0)) == 0) goto B18;
         if (x8 == 0) goto B34;
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B37;
         if (x8 == 0) goto B30;
         if ((w8 & (1UL << 0)) == 0) goto B31;
 
@@ -41,18 +41,18 @@ class CraftFixtureBonusViewData
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B14:
+    B36:
         CP.LogUtility.LogError(/* … */);
         if (x8 == 0) goto B34;
 
-    B15:
-        if (w8 != 0) goto B17;
+    B37:
+        if (w9 != 0) goto B39;
         UnresolvedCall();
 
-    B17:
+    B39:
         CardUtility.GetFixtureBonusRateSum(/* … */);
         return Result();
 
@@ -116,28 +116,28 @@ class CraftFixtureBonusViewData
 
     public bool get_Exist()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MasterMysekaiFixtureGameCharacterGroupPerformanceBonusModel.get_Exist);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_TargetCharacter2dId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_TargetGameCharacterId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

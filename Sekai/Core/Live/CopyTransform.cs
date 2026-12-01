@@ -15,7 +15,7 @@ class CopyTransform
 
     B2:
         _ = UnityEngine.Application.isPlaying;
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B13;
         goto B7;
 
     B4:
@@ -27,8 +27,9 @@ class CopyTransform
         _ = UnityEngine.Application.isPlaying;
         if (w0 == 0) goto B7;
 
-    B6:
-        if (w8 == 0) goto B11;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
 
     B7:
         _ = UnityEngine.Component.transform;

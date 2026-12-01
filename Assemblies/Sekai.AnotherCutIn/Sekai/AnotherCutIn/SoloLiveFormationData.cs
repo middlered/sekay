@@ -16,15 +16,12 @@ class SoloLiveFormationData
         UnresolvedCall();
         if (x20 == 0) goto B22;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B13;
+        if (ArmCondition.LT) goto B26;
         goto B7;
-
-    B5:
-        UnresolvedCall();
 
     B6:
         // cmp w23, w8
-        if (ArmCondition.GE) goto B13;
+        if (ArmCondition.GE) goto B26;
 
     B7:
         if (x9 == 0) goto B22;
@@ -35,30 +32,29 @@ class SoloLiveFormationData
         UnresolvedCall();
         if (x0 == 0) goto B23;
         // cmp w26, w8
-        if (ArmCondition.LO) goto B5;
-
-    B12:
+        if (ArmCondition.HS) goto B31;
         UnresolvedCall();
+        goto B6;
 
-    B13:
-        if (x23 == 0) goto B22;
-        goto B16;
+    B26:
+        if (x21 == 0) goto B22;
+        goto B28;
 
-    B15:
-        if (x23 == 0) goto B22;
+    B27:
+        if (x21 == 0) goto B22;
 
-    B16:
-        // cmp x21, x8
+    B28:
+        // cmp x23, x8
         if (ArmCondition.GE) goto B21;
-        if (x8 != 0) goto B15;
+        if (x8 != 0) goto B27;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B23;
-        // cmp x21, x8
-        if (ArmCondition.HS) goto B12;
+        // cmp x23, x8
+        if (ArmCondition.HS) goto B31;
         UnresolvedCall();
-        goto B15;
+        goto B27;
 
     B21:
         return Result();
@@ -68,6 +64,9 @@ class SoloLiveFormationData
 
     B23:
         UnresolvedCall();
+        UnresolvedCall();
+
+    B31:
         UnresolvedCall();
     }
 

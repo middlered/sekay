@@ -117,29 +117,29 @@ class ConstraintUtility
     B11:
         if (x20 == 0) goto B23;
         _ = UnityEngine.Animations.ParentConstraint.sourceCount;
-        if (ArmCondition.MI) goto B14;
+        if (ArmCondition.MI) goto B24;
 
     B13:
         UnityEngine.Animations.ParentConstraint.RemoveSource(/* … */);
         // cmn w21, #1
         if (ArmCondition.NE) goto B13;
 
-    B14:
+    B24:
         UnityEngine.Animations.ParentConstraint.set_constraintActive(/* … */);
         UnityEngine.Behaviour.set_enabled(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B16:
-        if (x21 == 0) goto B23;
+    B26:
+        if (x0 == 0) goto B23;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B19:
-        if (x19 == 0) goto B23;
+    B29:
+        if (x0 == 0) goto B23;
         UnityEngine.Transform.set_localRotation(/* … */);
         if (w8 != 0) goto B22;
         UnresolvedCall();

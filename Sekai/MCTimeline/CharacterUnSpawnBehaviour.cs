@@ -18,7 +18,8 @@ class CharacterUnSpawnBehaviour
     B2:
         if (x0 == 0) goto B8;
         Core.VirtualLive.PerformerModel.OnUnspawn(/* … */);
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         // fcmp s8, #0.0
         if (ArmCondition.LE) goto B7;
         UnresolvedCall();

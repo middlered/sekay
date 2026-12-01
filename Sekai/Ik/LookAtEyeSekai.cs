@@ -5,30 +5,22 @@ class LookAtEyeSekai
 {
     public LookAtEyeSekai()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private Quaternion CalcEyeRotation(Vector3 vec)
     {
         Ik.LookAtEyeSekai.GetYawPitch(/* … */);
-        // fcmp s0, s4
-        // fcmp s0, s6
-        // fcmp s1, s4
-        // fcmp s0, s6
         CallIndirect(x9);
         CallIndirect(x9);
         CallIndirect(x9);
-        // fcmp s1, s0
-        // fcmp s1, s2
         CallIndirect(x9);
         CallIndirect(x9);
         CallIndirect(x9);
-        // fcmp s0, s1
-        // fcmp s0, s2
         TailCall(UnityEngine.Quaternion.Internal_FromEulerRad);
     }
 
@@ -37,10 +29,10 @@ class LookAtEyeSekai
         CallIndirect(x9);
         CallIndirect(x9);
         CallIndirect(x9);
-        // fcmp s11, s12
+        // fcmp s0, s11
         if (ArmCondition.GE) goto B2;
         _ = UnityEngine.Time.deltaTime;
-        // fcmp s0, s12
+        // fcmp s0, s11
         return Result();
 
     B2:
@@ -53,19 +45,19 @@ class LookAtEyeSekai
         // cmp w8, #2
         if (ArmCondition.EQ) goto B3;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B11;
         CallIndirect(x9);
         CallIndirect(x9);
-        goto B5;
+        goto B10;
 
     B3:
         // fcmp s1, s0
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B11;
         CallIndirect(x9);
 
-    B5:
+    B10:
 
-    B6:
+    B11:
         TailJumpIndirect(x3);
     }
 
@@ -89,15 +81,15 @@ class LookAtEyeSekai
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B10:
+    B17:
         CP.LogUtility.LogError(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
         return Result();
 
     B13:
@@ -118,79 +110,71 @@ class LookAtEyeSekai
 
     private Vector3 GetYawPitch(Quaternion q)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         TailCall(Sekai.Ik.LookAtEyeSekai.GetYawPitch);
     }
 
     private Vector3 GetYawPitch(Vector3 vec)
     {
-        if (w8 == 0) goto B21;
-        if (w8 == 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        if (w8 != 0) goto B2;
+        UnresolvedCall();
 
     B2:
         // fcmp s3, s1
-        if (ArmCondition.LE) goto B5;
-        if (w8 != 0) goto B8;
+        if (ArmCondition.LE) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         goto B8;
 
-    B5:
-        if (w8 != 0) goto B7;
+    B30:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
 
     B8:
         // fcmp s2, s1
-        if (ArmCondition.MI) goto B10;
+        if (ArmCondition.MI) goto B32;
         UnresolvedCall();
 
-    B10:
+    B32:
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
         UnityEngine.Quaternion.op_Multiply(/* … */);
-        if (w8 == 0) goto B23;
-        if (w8 == 0) goto B24;
-
-    B12:
-        // fcmp s0, s1
-        if (ArmCondition.LE) goto B15;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
-        goto B18;
 
-    B15:
-        if (w8 != 0) goto B17;
+    B34:
+        if (w8 != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        // fcmp s0, s2
+        if (ArmCondition.LE) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+        UnresolvedCall();
+        goto B41;
+
+    B39:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
 
-    B18:
+    B41:
         // fcmp s1, s2
         if (ArmCondition.MI) goto B20;
         UnresolvedCall();
 
     B20:
         return Result();
-
-    B21:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B22:
-        UnresolvedCall();
-        goto B2;
-
-    B23:
-        UnresolvedCall();
-        if (w8 != 0) goto B12;
-
-    B24:
-        UnresolvedCall();
-        goto B12;
     }
 
     public bool IsIdle()
@@ -215,19 +199,19 @@ class LookAtEyeSekai
         if (x0 == 0) goto B15;
         goto B12;
 
-    B5:
-        Ik.LookAtEyeSekai.LookEndImpl(/* … */);
-        if (w0 == 0) goto B10;
-        goto B10;
-
     B7:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B16;
         Ik.LookAtEyeSekai.UpdateGameObjectMode(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
 
-    B9:
+    B16:
         Ik.LookAtEyeSekai.GetLookTargetPosition(/* … */);
         Ik.LookAtEyeSekai.LookUpdateImpl(/* … */);
+        goto B10;
+
+    B5:
+        Ik.LookAtEyeSekai.LookEndImpl(/* … */);
+        if (w0 == 0) goto B10;
 
     B10:
         if (x0 == 0) goto B15;
@@ -250,29 +234,29 @@ class LookAtEyeSekai
     {
         _ = UnityEngine.Time.deltaTime;
         // fcmp s8, s9
-        if (ArmCondition.LT) goto B7;
-        if (w8 != 0) goto B3;
+        if (ArmCondition.LT) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B3:
-        if (w8 != 0) goto B5;
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
         if (x19 == 0) goto B11;
         Core.Streaming.EyeController.MoveEye(/* … */);
-        goto B10;
+        goto B17;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B9:
+    B16:
         UnityEngine.UIElements.Experimental.Easing.InOutSine(/* … */);
         UnityEngine.Quaternion.Slerp(/* … */);
         Ik.LookAtEyeSekai.SetEyeMove(/* … */);
 
-    B10:
+    B17:
         // fcmp s8, s9
         return Result();
 
@@ -289,20 +273,12 @@ class LookAtEyeSekai
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
         UnityEngine.Quaternion.op_Multiply(/* … */);
         Ik.LookAtEyeSekai.GetYawPitch(/* … */);
-        // fcmp s0, s4
-        // fcmp s0, s6
-        // fcmp s1, s4
-        // fcmp s0, s6
         CallIndirect(x9);
         CallIndirect(x9);
         CallIndirect(x9);
-        // fcmp s1, s0
-        // fcmp s1, s2
         CallIndirect(x9);
         CallIndirect(x9);
         CallIndirect(x9);
-        // fcmp s0, s1
-        // fcmp s0, s2
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
         _ = UnityEngine.Time.deltaTime;
         CallIndirect(x9);
@@ -332,32 +308,32 @@ class LookAtEyeSekai
 
     private void SetEyeMove(Quaternion rotation)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B2:
+    B21:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         Ik.LookAtEyeSekai.GetYawPitch(/* … */);
         // fcmp s0, s5
         // fcmp s0, s5
         // fcmp s1, s3
         // fcmp s0, s5
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B4:
+    B22:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
         // fcmp s10, s0
         if (ArmCondition.LE) goto B16;
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         if (w8 == 0) goto B12;
 
     B9:
         // fcmp s10, s0
-        if (ArmCondition.LE) goto B13;
+        if (ArmCondition.LE) goto B24;
 
     B10:
         goto B16;
@@ -371,11 +347,11 @@ class LookAtEyeSekai
         // fcmp s10, s0
         if (ArmCondition.GT) goto B10;
 
-    B13:
-        if (w8 != 0) goto B15;
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B15:
+    B25:
 
     B16:
         if (x0 == 0) goto B18;
@@ -400,8 +376,8 @@ class LookAtEyeSekai
     {
         // cmp w8, #1
         if (ArmCondition.NE) goto B3;
-        if (w8 != 0) goto B3;
-        if ((w20 & (1UL << 0)) != 0) goto B4;
+        if (w20 == 0) goto B3;
+        if (w8 == 0) goto B4;
 
     B3:
 
@@ -550,16 +526,20 @@ class LookAtEyeSekai
     B8:
         // cmp w8, w19
         if (ArmCondition.EQ) goto B7;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
         if (x21 == 0) goto B15;
         Core.Streaming.EyeController.MoveEye(/* … */);
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B14:
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
         return;
 
     B15:

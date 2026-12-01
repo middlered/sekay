@@ -35,17 +35,17 @@ class PierceRaycastExecutor
         if (x22 == 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B7:
+    B22:
         _ = UnityEngine.EventSystems.EventSystem.current;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B24;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
         goto B18;
 
-    B10:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B18;
@@ -66,11 +66,12 @@ class PierceRaycastExecutor
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B18;
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B17:
+    B28:
         UnityEngine.EventSystems.ExecuteEvents.Execute<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
 
     B18:
         return Result();

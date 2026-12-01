@@ -141,9 +141,29 @@ class MysekaiMissionHomePanel
         if (x8 == 0) goto B41;
         if (x0 == 0) goto B41;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 == 0) goto B16;
-        if (w8 != 0) goto B19;
-        goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
+        if ((w8 & (1UL << 0)) != 0) goto B47;
+        if (w9 == 0) goto B50;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B25;
+
+    B47:
+        if (w9 == 0) goto B53;
+
+    B48:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B35;
+
+    B21:
+        if (w20 == 0) goto B38;
+
+    B49:
+        if (x0 == 0) goto B41;
+        _ = UnityEngine.GameObject.activeSelf;
+        goto B39;
 
     B13:
         UnresolvedCall();
@@ -159,41 +179,18 @@ class MysekaiMissionHomePanel
         if (w0 != 0) goto B3;
         goto B4;
 
-    B16:
-        UnresolvedCall();
-        if (w8 != 0) goto B19;
-
-    B17:
-        if (w8 == 0) goto B24;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B25;
-
-    B19:
-        if (w8 == 0) goto B34;
-
-    B20:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B35;
-
-    B21:
-        if (w20 == 0) goto B38;
-
-    B22:
-        if (x0 == 0) goto B41;
-        _ = UnityEngine.GameObject.activeSelf;
-        goto B39;
-
-    B24:
+    B50:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B19;
+        if (w0 == 0) goto B47;
 
     B25:
         if (x0 == 0) goto B41;
         _ = UnityEngine.GameObject.activeSelf;
         if ((w0 & (1UL << 0)) != 0) goto B31;
         if (x8 == 0) goto B41;
-        if (w9 == 0) goto B32;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B32;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B41;
         SoundManager.PlaySEOneShot(/* … */);
@@ -204,9 +201,9 @@ class MysekaiMissionHomePanel
     B32:
         if (x0 == 0) goto B41;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B48;
 
-    B34:
+    B53:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B21;
@@ -215,7 +212,7 @@ class MysekaiMissionHomePanel
         if (x8 == 0) goto B41;
         if (x0 == 0) goto B41;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w20 != 0) goto B22;
+        if (w20 != 0) goto B49;
 
     B38:
 

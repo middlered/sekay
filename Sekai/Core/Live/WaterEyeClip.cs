@@ -22,20 +22,20 @@ class WaterEyeClip
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B7;
 
-    B4:
+    B9:
         System.String.Concat(/* … */);
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B11;
         TailCall(UnityEngine.Debug.LogError);
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B4;
+        if (w0 != 0) goto B9;
 
     B7:
         return;
 
-    B8:
+    B11:
         UnresolvedCall();
         TailCall(UnityEngine.Debug.LogError);
     }

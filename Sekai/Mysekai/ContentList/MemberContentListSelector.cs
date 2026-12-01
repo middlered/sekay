@@ -18,10 +18,10 @@ class MemberContentListSelector
 
     public void SelectFirstItem()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         Mysekai.ContentList.ContentListSelector.GetContentList<object>(/* … */);
         if (x0 == 0) goto B5;
         if (x0 == 0) goto B5;

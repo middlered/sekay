@@ -41,9 +41,20 @@ class UIPartsMusicDifficultyClearStatus
 
     B5:
         if ((w22 & (1UL << 0)) == 0) goto B10;
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B10;
-        TailJumpIndirect(x10);
+        // cmp w21, #2
+        if (ArmCondition.GT) goto B26;
+        // cmp w21, #1
+        if (ArmCondition.EQ) goto B14;
+        // cmp w21, #2
+        if (ArmCondition.NE) goto B10;
+        if (x20 == 0) goto B20;
+        goto B12;
+
+    B26:
+        // cmp w21, #3
+        if (ArmCondition.EQ) goto B16;
+        // cmp w21, #4
+        if (ArmCondition.NE) goto B10;
         if (x20 == 0) goto B20;
         goto B12;
 
@@ -55,10 +66,12 @@ class UIPartsMusicDifficultyClearStatus
         CallIndirect(x9);
         if (x19 == 0) goto B20;
         TailCall(Sekai.AtlasImage.set_SpriteName);
+
+    B14:
         if (x20 == 0) goto B20;
         goto B12;
-        if (x20 == 0) goto B20;
-        goto B12;
+
+    B16:
         if (x20 == 0) goto B20;
         goto B12;
 

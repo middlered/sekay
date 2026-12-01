@@ -43,12 +43,12 @@ class EmoticonTrack
         if (ArmCondition.HS) goto B9;
 
     B8:
-        goto B10;
+        goto B13;
 
     B9:
         // cmp x10, x9
 
-    B10:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
@@ -84,24 +84,34 @@ class EmoticonTrack
 
     public NPCAvatarView GetBindingCharacter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B14:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B5;
+
+    B8:
+
+    B9:
+        return Result();
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
+
+    B16:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B5:
         if (x0 == 0) goto B11;
         UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
         if (x0 == 0) goto B9;
         // cmp w11, w10
         if (ArmCondition.HS) goto B10;
-
-    B9:
         return Result();
 
     B10:
@@ -114,10 +124,10 @@ class EmoticonTrack
 
     private NPCAvatarView GetNPCAvatarView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         Mysekai.Timeline.EmoticonTrack.GetBindingCharacter(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();

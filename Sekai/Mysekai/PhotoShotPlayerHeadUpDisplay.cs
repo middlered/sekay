@@ -5,10 +5,10 @@ class PhotoShotPlayerHeadUpDisplay
 {
     public PhotoShotPlayerHeadUpDisplay()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -52,11 +52,10 @@ class PhotoShotPlayerHeadUpDisplay
         UnityEngine.Camera.WorldToScreenPoint(/* … */);
         // fcmp s2, #0.0
         if (ArmCondition.PL) goto B14;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B13:
-        // fcmp s14, #0.0
+    B28:
         // fcmp s0, s2
         // fcmp s1, s0
 

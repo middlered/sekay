@@ -5,7 +5,7 @@ class ColorUtility
 {
     static ColorUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,7 +72,7 @@ class ColorUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         PaletteUtility.GetColorCode(/* … */);
         UnresolvedCall();
         PaletteUtility.GetColorCode(/* … */);
@@ -234,10 +234,10 @@ class ColorUtility
 
     public static Color ColorCodeToColor(string colorCode)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         UnityEngine.ColorUtility.TryParseHtmlString(/* … */);
         if (w0 == 0) goto B4;
         return Result();
@@ -355,29 +355,27 @@ class ColorUtility
 
     public static Color GetChangedValueTextColor(float current, float changed, Color defaultColor)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         // fcmp s13, s12
         if (ArmCondition.PL) goto B6;
         if (w8 != 0) goto B5;
+
+    B4:
         UnresolvedCall();
 
     B5:
-        goto B10;
+        goto B17;
 
     B6:
         // fcmp s12, s13
-        if (ArmCondition.PL) goto B11;
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
+        if (ArmCondition.PL) goto B17;
+        if (w8 != 0) goto B5;
+        goto B4;
 
-    B9:
-
-    B10:
-
-    B11:
+    B17:
         return Result();
     }
 
@@ -402,13 +400,13 @@ class ColorUtility
 
     B2:
         // cmp w19, w20
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B15;
         if (ArmCondition.GE) goto B7;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
-        goto B12;
+        goto B15;
 
     B7:
         // cmp w20, w19
@@ -417,13 +415,13 @@ class ColorUtility
         UnresolvedCall();
 
     B10:
-        goto B12;
+        goto B15;
 
     B11:
         UnresolvedCall();
         <PrivateImplementationDetails>.ThrowSwitchExpressionException(/* … */);
 
-    B12:
+    B15:
         return Result();
     }
 
@@ -454,20 +452,27 @@ class ColorUtility
 
     public static Color GetDifficultyColor(MusicDifficulty difficulty)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if (w8 == 0) goto B12;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B9:
         MusicUtility.GetDifficultyString(/* … */);
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B13;
+
+    B10:
         TailCall(Sekai.ColorUtility.GetDifficultyColor);
 
-    B6:
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B12:
+        UnresolvedCall();
+        MusicUtility.GetDifficultyString(/* … */);
+        if (w9 != 0) goto B10;
+
+    B13:
         UnresolvedCall();
         TailCall(Sekai.ColorUtility.GetDifficultyColor);
     }
@@ -492,9 +497,9 @@ class ColorUtility
         // cmp w0, w8
         if (ArmCondition.HI) goto B10;
         // cmp w0, w8
-        if (ArmCondition.EQ) goto B19;
-        // cmp w0, w8
         if (ArmCondition.EQ) goto B21;
+        // cmp w0, w8
+        if (ArmCondition.EQ) goto B19;
         // cmp w0, w8
         if (ArmCondition.NE) goto B27;
         System.String.op_Equality(/* … */);
@@ -550,27 +555,15 @@ class ColorUtility
 
     public static Color GetExchangeTextColor(bool canExchange)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if ((w19 & (1UL << 0)) == 0) goto B6;
-
-    B2:
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
-        goto B9;
-
-    B5:
-        UnresolvedCall();
-        if ((w19 & (1UL << 0)) != 0) goto B2;
-
-    B6:
-        if (w8 != 0) goto B8;
+    B12:
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B8:
-
-    B9:
+    B13:
+        // cmp w19, #0
         return Result();
     }
 
@@ -580,18 +573,14 @@ class ColorUtility
         if (w8 == 0) goto B8;
 
     B2:
-        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
 
-    B3:
+    B14:
+        if (w8 == 0) goto B17;
+
+    B15:
         // cmp w20, w19
-        if (ArmCondition.GE) goto B10;
-
-    B4:
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        goto B13;
+        return Result();
 
     B7:
         UnresolvedCall();
@@ -599,32 +588,26 @@ class ColorUtility
 
     B8:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
 
-    B9:
+    B16:
         UnresolvedCall();
-        // cmp w20, w19
-        if (ArmCondition.LT) goto B4;
+        if (w8 != 0) goto B15;
 
-    B10:
-        if (w8 != 0) goto B12;
+    B17:
         UnresolvedCall();
-
-    B12:
-
-    B13:
-        return Result();
+        goto B15;
     }
 
     public static Color GetMultiLivePanelPlayerColor(MultiLivePartyMember member)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B14;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -633,7 +616,7 @@ class ColorUtility
         if (x0 == 0) goto B11;
         TailCall(Sekai.PaletteUtility.GetColor);
 
-    B7:
+    B14:
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -687,13 +670,13 @@ class ColorUtility
 
     public static Color GetMultiLiveThumbnailPlayerColor(MultiLivePartyMember member)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B14;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -702,7 +685,7 @@ class ColorUtility
         if (x0 == 0) goto B11;
         TailCall(Sekai.PaletteUtility.GetColor);
 
-    B7:
+    B14:
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -823,64 +806,64 @@ class ColorUtility
 
     public static Color GetScoreRankColor(int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B2:
+    B22:
+        // cmp w19, #1
+        if (ArmCondition.LE) goto B28;
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B32;
+        // cmp w19, #3
+        if (ArmCondition.EQ) goto B35;
         // cmp w19, #4
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        goto B20;
-
-    B7:
-        return Result();
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        goto B20;
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        goto B20;
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        goto B20;
+        if (ArmCondition.NE) goto B34;
         if (w8 != 0) goto B19;
+        goto B33;
+
+    B28:
+        if (w19 == 0) goto B37;
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B34;
+        if (w8 != 0) goto B19;
+        goto B33;
+
+    B32:
+        if (w8 != 0) goto B19;
+
+    B33:
         UnresolvedCall();
 
     B19:
 
-    B20:
+    B34:
         return Result();
+
+    B35:
+        if (w8 != 0) goto B19;
+        goto B33;
+
+    B37:
+        if (w8 != 0) goto B19;
+        goto B33;
     }
 
     public static Color SetColor(Color color, ColorUtility.RGBA rgba, float value)
     {
         // cmp w0, #3
-        if (ArmCondition.HI) goto B3;
-        TailJumpIndirect(x10);
-        return Result();
-
-    B3:
-        return Result();
-        return Result();
+        // cmp w0, #2
+        // cmp w0, #1
+        // cmp w0, #0
+        // cmp w0, #1
         return Result();
     }
 
     public static string ToColorCode(Color color)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnityEngine.ColorUtility.ToHtmlStringRGBA(/* … */);
         TailCall(System.String.Concat);
     }

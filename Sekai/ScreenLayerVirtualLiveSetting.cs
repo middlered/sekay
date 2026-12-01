@@ -20,13 +20,13 @@ class ScreenLayerVirtualLiveSetting
 
     protected override void OnExited()
     {
-        // Async MoveNext: 896 bytes, 56 blocks, 24 conditional branches.
+        // Async MoveNext: 852 bytes, 53 blocks, 21 conditional branches.
         // Async call: Sekai.AvatarSettingView.DestroyAvatarViewer x1
-        // Generated implementations: 2, 908 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 864 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -36,10 +36,10 @@ class ScreenLayerVirtualLiveSetting
 
     protected override void OnFinishStartAnimation()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.AvatarSettingView.SetupAvatar);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -81,12 +81,12 @@ class ScreenLayerVirtualLiveSetting
         if (x0 == 0) goto B23;
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B18;
+        if (w9 == 0) goto B26;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B19;
         goto B21;
 
-    B18:
+    B26:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B21;

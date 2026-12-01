@@ -10,7 +10,7 @@ class NewsTag
 
     public void Setup(NewsTag.TagType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23,16 +23,49 @@ class NewsTag
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #6
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+    B38:
+        // cmp w20, #3
+        if (ArmCondition.LE) goto B45;
+        // cmp w20, #5
+        if (ArmCondition.GT) goto B51;
+        // cmp w20, #4
+        if (ArmCondition.EQ) goto B58;
+        // cmp w20, #5
+        if (ArmCondition.NE) goto B57;
         if (x0 == 0) goto B35;
         CallIndirect(x9);
         if (x0 == 0) goto B35;
         goto B34;
 
-    B7:
+    B45:
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B54;
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B60;
+        // cmp w20, #3
+        if (ArmCondition.NE) goto B57;
+        if (x0 == 0) goto B35;
+        CallIndirect(x9);
+        if (x0 == 0) goto B35;
+        goto B34;
+
+    B51:
+        // cmp w20, #6
+        if (ArmCondition.EQ) goto B59;
+        // cmp w20, #7
+        if (ArmCondition.NE) goto B57;
+        if (x0 == 0) goto B35;
+        CallIndirect(x9);
+        if (x0 == 0) goto B35;
+        goto B34;
+
+    B54:
+        if (x0 == 0) goto B35;
+        CallIndirect(x9);
+        if (x0 == 0) goto B35;
+        goto B34;
+
+    B57:
         if (x0 == 0) goto B35;
         CallIndirect(x9);
         if (x0 == 0) goto B35;
@@ -53,26 +86,20 @@ class NewsTag
     B15:
         CP.LogUtility.LogError(/* … */);
         return;
+
+    B58:
         if (x0 == 0) goto B35;
         CallIndirect(x9);
         if (x0 == 0) goto B35;
         goto B34;
+
+    B59:
         if (x0 == 0) goto B35;
         CallIndirect(x9);
         if (x0 == 0) goto B35;
         goto B34;
-        if (x0 == 0) goto B35;
-        CallIndirect(x9);
-        if (x0 == 0) goto B35;
-        goto B34;
-        if (x0 == 0) goto B35;
-        CallIndirect(x9);
-        if (x0 == 0) goto B35;
-        goto B34;
-        if (x0 == 0) goto B35;
-        CallIndirect(x9);
-        if (x0 == 0) goto B35;
-        goto B34;
+
+    B60:
         if (x0 == 0) goto B35;
         CallIndirect(x9);
         if (x0 == 0) goto B35;

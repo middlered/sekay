@@ -21,19 +21,9 @@ class MaterialCostCell
         System.Int32.ToString(/* … */);
         if (x21 == 0) goto B17;
         CallIndirect(x9);
-        // cmp w9, w10
-        if (ArmCondition.GE) goto B9;
-        if (w8 != 0) goto B8;
+        // cmp w8, w9
+        if (w9 != 0) goto B12;
         UnresolvedCall();
-
-    B8:
-        goto B12;
-
-    B9:
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
 
     B12:
         if (x21 == 0) goto B17;

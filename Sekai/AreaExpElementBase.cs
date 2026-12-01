@@ -15,7 +15,7 @@ class AreaExpElementBase
 
     public void CloseExp(Action onFinish)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -109,7 +109,7 @@ class AreaExpElementBase
 
     protected void OpenExp(Action onFinish)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -123,10 +123,10 @@ class AreaExpElementBase
 
     B2:
         // fcmp s0, #0.0
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B12;
         TailCall(Sekai.AreaExpElementBase.CloseExpForce);
 
-    B4:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);

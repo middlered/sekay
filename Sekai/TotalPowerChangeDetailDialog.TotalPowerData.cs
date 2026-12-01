@@ -3,13 +3,18 @@ namespace Sekai;
 
 class TotalPowerChangeDetailDialog.TotalPowerData
 {
-    public TotalPowerData(bool isEmpty, int cardBaseTotalPower, int areItemBonus, int divaRankBonus, int awardBonus, int fixtureBonus, int gateBonus)
+    public TotalPowerData(bool isEmpty, int cardBaseTotalPower, int areItemBonus, int divaRankBonus, int awardBonus, int fixtureBonus, int gateBonus, TotalPowerDataModel totalPowerDataModel)
     {
         CallConstructor<System.Object>(/* … */);
-        return Result();
+        UnresolvedCall();
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.TotalPowerDataModel.UpdateTotalPower);
+
+    B3:
+        UnresolvedCall();
     }
 
-    public int GetFinalTotalPower()
+    private int GetFinalTotalPower()
     {
         return Result();
     }
@@ -45,6 +50,11 @@ class TotalPowerChangeDetailDialog.TotalPowerData
     }
 
     public bool get_IsEmpty()
+    {
+        return Result();
+    }
+
+    public TotalPowerDataModel get_TotalPowerDataModel()
     {
         return Result();
     }

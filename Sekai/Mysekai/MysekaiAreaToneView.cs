@@ -27,10 +27,10 @@ class MysekaiAreaToneView
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.ParticleSystem.Stop x1
         // Generated implementations: 2, 1168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -47,10 +47,10 @@ class MysekaiAreaToneView
 
     public override void ForceChangeAfterObject()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.ParticleSystem.Stop);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -111,10 +111,10 @@ class MysekaiAreaToneView
 
     public void PlayDamageEffect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.ParticleSystem.Stop);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -142,22 +142,22 @@ class MysekaiAreaToneView
 
     public override void Setup(MysekaiUniqueID uid, bool isRareFixture, Action<ICollisionObject> onPlayerCollisionEnterFunction, Action<ICollisionObject> onPlayerCollisionExitFunction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         Mysekai.HarvestBaseView.Setup(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B9:
-        if (x21 != 0) goto B11;
+    B16:
+        if (x0 != 0) goto B17;
         UnresolvedCall();
         CallConstructor<Mysekai.HarvestObjectDataManager>(/* … */);
         UnresolvedCall();
         if (x21 == 0) goto B6;
 
-    B11:
+    B17:
         Mysekai.HarvestObjectDataManager.GetHarvestObjectPresenter(/* … */);
         if (x0 == 0) goto B5;
         if (x8 == 0) goto B5;

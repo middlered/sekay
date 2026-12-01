@@ -54,23 +54,25 @@ class MobAvatarStampTrack
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B60;
 
-    B9:
-        if (x9 == 0) goto B13;
+    B75:
+        if (x9 == 0) goto B76;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B78;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B76:
         UnresolvedCall();
-        goto B15;
+        CallIndirect(x9);
+        if (x0 != 0) goto B16;
+        goto B62;
 
-    B14:
-
-    B15:
-        CallIndirect(x8);
+    B78:
+        CallIndirect(x9);
         if (x0 == 0) goto B62;
+
+    B16:
         goto B18;
 
     B17:
@@ -175,7 +177,7 @@ class MobAvatarStampTrack
     B59:
         // cmp x9, x8
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (x0 != 0) goto B9;
+        if (x0 != 0) goto B75;
 
     B60:
         UnresolvedCall();
@@ -195,21 +197,21 @@ class MobAvatarStampTrack
 
     B65:
         UnresolvedCall();
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
 
-    B70:
+    B79:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B74;
+        if (ArmCondition.NE) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         if (x23 != 0) goto B42;
         goto B49;
 
-    B74:
+    B81:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -74,18 +74,18 @@ class MCTimelineUtil
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B46;
-        if (w8 == 0) goto B51;
+        if (w8 == 0) goto B59;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B24:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B29;
         goto B30;
 
-    B28:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B29:
@@ -108,13 +108,13 @@ class MCTimelineUtil
         if (x0 == 0) goto B44;
         // cmp w8, w20
         if (ArmCondition.NE) goto B24;
-        goto B39;
+        goto B58;
 
     B38:
 
-    B39:
+    B58:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        goto B52;
+        return Result();
 
     B40:
         UnresolvedCall();
@@ -148,9 +148,7 @@ class MCTimelineUtil
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 != 0) goto B53;
 
-    B51:
-
-    B52:
+    B59:
         return Result();
 
     B53:
@@ -240,12 +238,12 @@ class MCTimelineUtil
     B26:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B41;
-        if ((w9 & (1UL << 0)) != 0) goto B30;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B31;
         goto B32;
 
-    B30:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B32;
 
     B31:
@@ -305,22 +303,22 @@ class MCTimelineUtil
 
     B51:
         UnresolvedCall();
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B56:
+    B61:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B43;
         UnresolvedCall();
 
-    B59:
+    B64:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -363,22 +361,24 @@ class MCTimelineUtil
         if (ArmCondition.NE) goto B52;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B60;
-        if (x9 == 0) goto B14;
+        if (x9 == 0) goto B77;
 
     B12:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B79;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B77:
         UnresolvedCall();
-        goto B16;
+        CallIndirect(x9);
+        if (x0 != 0) goto B17;
+        goto B53;
 
-    B15:
-
-    B16:
-        CallIndirect(x8);
+    B79:
+        CallIndirect(x9);
         if (x0 == 0) goto B53;
+
+    B17:
         goto B19;
 
     B18:
@@ -401,7 +401,7 @@ class MCTimelineUtil
     B25:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if (x21 == 0) goto B56;
+        if (x21 == 0) goto B57;
         if (x9 == 0) goto B31;
 
     B29:
@@ -427,7 +427,7 @@ class MCTimelineUtil
         UnresolvedCall();
 
     B38:
-        if (x21 == 0) goto B57;
+        if (x21 == 0) goto B56;
         UnresolvedCall();
         if (x0 == 0) goto B54;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
@@ -546,7 +546,7 @@ class MCTimelineUtil
 
     B4:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B24;
+        if (w0 == 0) goto B151;
         if (x23 == 0) goto B111;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
@@ -556,12 +556,12 @@ class MCTimelineUtil
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B149;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B149:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -591,14 +591,19 @@ class MCTimelineUtil
     B22:
         if (x19 == 0) goto B111;
 
-    B24:
+    B151:
         Core.VirtualLive.MCTimelineUtil.GetCharacterTrack<object>(/* … */);
-        if (w8 != 0) goto B26;
-        UnresolvedCall();
+        if (w8 == 0) goto B154;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B27;
+        goto B53;
 
-    B26:
+    B154:
+        UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B53;
+
+    B27:
         if (x23 == 0) goto B111;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
@@ -610,21 +615,21 @@ class MCTimelineUtil
     B31:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B44;
-        if ((w9 & (1UL << 0)) != 0) goto B35;
+        if ((w9 & (1UL << 0)) != 0) goto B155;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B36;
-        goto B37;
+        goto B156;
 
-    B35:
-        if ((w9 & (1UL << 0)) != 0) goto B37;
+    B155:
+        if ((w9 & (1UL << 0)) != 0) goto B156;
 
     B36:
         UnresolvedCall();
 
-    B37:
+    B156:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B110;
+        if (x24 == 0) goto B110;
         _ = UnityEngine.Timeline.TimelineClip.end;
         // fcmp d0, d8
         if (ArmCondition.HI) goto B31;
@@ -648,7 +653,7 @@ class MCTimelineUtil
     B45:
         if (w8 == 0) goto B50;
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B51;
+        if ((w0 & (1UL << 0)) != 0) goto B157;
         goto B53;
 
     B48:
@@ -664,8 +669,8 @@ class MCTimelineUtil
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B53;
 
-    B51:
-        if (x20 == 0) goto B111;
+    B157:
+        if (x23 == 0) goto B111;
 
     B53:
         Core.VirtualLive.MCTimelineUtil.GetCharacterTracks<object>(/* … */);
@@ -675,12 +680,12 @@ class MCTimelineUtil
     B55:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B99;
-        if ((w9 & (1UL << 0)) != 0) goto B59;
+        if ((w9 & (1UL << 0)) != 0) goto B158;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B60;
         goto B61;
 
-    B59:
+    B158:
         if ((w9 & (1UL << 0)) != 0) goto B61;
 
     B60:
@@ -700,12 +705,12 @@ class MCTimelineUtil
     B65:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B79;
-        if ((w9 & (1UL << 0)) != 0) goto B69;
+        if ((w9 & (1UL << 0)) != 0) goto B159;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B70;
         goto B71;
 
-    B69:
+    B159:
         if ((w9 & (1UL << 0)) != 0) goto B71;
 
     B70:
@@ -740,9 +745,9 @@ class MCTimelineUtil
     B80:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 != 0) goto B108;
-        // cmp w27, #0xf
+        // cmp w20, #0xf
         if (ArmCondition.EQ) goto B83;
-        if (w27 != 0) goto B100;
+        if (w20 != 0) goto B100;
 
     B83:
         if (w8 != 0) goto B85;
@@ -762,16 +767,16 @@ class MCTimelineUtil
 
     B91:
         UnresolvedCall();
-        goto B113;
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
+        goto B166;
+        goto B162;
+        goto B162;
+        goto B162;
+        goto B162;
+        goto B162;
 
-    B97:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B114;
+    B162:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B167;
         UnresolvedCall();
         UnresolvedCall();
         goto B80;
@@ -780,12 +785,12 @@ class MCTimelineUtil
 
     B100:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 != 0) goto B146;
+        if (x21 != 0) goto B147;
 
-    B101:
-        // cmp w27, #0x14
+    B164:
+        // cmp w20, #0x14
         if (ArmCondition.EQ) goto B103;
-        if (w27 != 0) goto B105;
+        if (w20 != 0) goto B105;
 
     B103:
 
@@ -797,23 +802,23 @@ class MCTimelineUtil
 
     B106:
         UnresolvedCall();
-        goto B113;
+        goto B166;
 
     B107:
         UnresolvedCall();
-        goto B113;
+        goto B166;
 
     B108:
         UnresolvedCall();
-        goto B113;
+        goto B166;
 
     B109:
         UnresolvedCall();
-        goto B113;
+        goto B166;
 
     B110:
         UnresolvedCall();
-        goto B113;
+        goto B166;
 
     B111:
         UnresolvedCall();
@@ -821,31 +826,35 @@ class MCTimelineUtil
     B112:
         UnresolvedCall();
 
-    B113:
+    B166:
 
-    B114:
+    B167:
         UnresolvedCall();
-        goto B144;
+        goto B169;
         goto B135;
-        goto B143;
-        goto B143;
-        goto B143;
-        goto B143;
+        goto B171;
+        goto B171;
+        goto B171;
+        goto B171;
         goto B135;
         goto B135;
         goto B135;
-        goto B143;
+        goto B171;
         goto B139;
         goto B139;
-        goto B143;
-        goto B143;
-        goto B143;
-        goto B143;
-        goto B143;
-        goto B143;
-        goto B143;
+        goto B168;
+        goto B171;
+        goto B171;
+        goto B171;
+        goto B171;
+
+    B168:
+
+    B169:
+        goto B171;
+        goto B171;
         goto B139;
-        goto B143;
+        goto B171;
 
     B135:
         // cmp w1, #1
@@ -853,7 +862,7 @@ class MCTimelineUtil
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x23 == 0) goto B45;
+        if (x24 == 0) goto B45;
         UnresolvedCall();
 
     B138:
@@ -873,20 +882,18 @@ class MCTimelineUtil
         UnresolvedCall();
         goto B148;
 
-    B143:
-
-    B144:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B147;
+    B171:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B146;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B101;
-
-    B146:
-        UnresolvedCall();
+        if (x21 == 0) goto B164;
 
     B147:
+        UnresolvedCall();
+
+    B146:
         UnresolvedCall();
 
     B148:
@@ -896,7 +903,7 @@ class MCTimelineUtil
 
     public static Vector3 GetLastPosition(int characterId, double time, TimelineAsset timeline)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -908,11 +915,11 @@ class MCTimelineUtil
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B75:
+        if ((w8 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
 
-    B4:
+    B76:
         Core.VirtualLive.MCTimelineUtil.GetCharacterTrack<object>(/* … */);
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -934,12 +941,12 @@ class MCTimelineUtil
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B77:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -964,7 +971,7 @@ class MCTimelineUtil
     B23:
         if (w8 == 0) goto B49;
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B50;
+        if ((w0 & (1UL << 0)) == 0) goto B79;
 
     B25:
         if (x21 == 0) goto B60;
@@ -992,12 +999,12 @@ class MCTimelineUtil
     B34:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B45;
-        if ((w9 & (1UL << 0)) != 0) goto B38;
+        if ((w9 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B39;
         goto B40;
 
-    B38:
+    B78:
         if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B39:
@@ -1030,8 +1037,8 @@ class MCTimelineUtil
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B25;
 
-    B50:
-        if (w8 != 0) goto B52;
+    B79:
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
     B52:
@@ -1118,12 +1125,12 @@ class MCTimelineUtil
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
-        goto B25;
+        goto B121;
 
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B121;
 
     B6:
         if (x21 == 0) goto B93;
@@ -1135,12 +1142,12 @@ class MCTimelineUtil
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B119;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B119:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -1165,14 +1172,14 @@ class MCTimelineUtil
     B21:
         if (w8 == 0) goto B50;
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B51;
+        if ((w0 & (1UL << 0)) == 0) goto B123;
 
     B23:
         if (x21 == 0) goto B93;
         MCTimeline.CharacterSpawnClip.GetPosition(/* … */);
         Core.VirtualLive.MCTimelineUtil.GetRotation(/* … */);
 
-    B25:
+    B121:
         Core.VirtualLive.MCTimelineUtil.GetCharacterTrack<object>(/* … */);
         if (w8 == 0) goto B28;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -1196,12 +1203,12 @@ class MCTimelineUtil
     B33:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B46;
-        if ((w9 & (1UL << 0)) != 0) goto B37;
+        if ((w9 & (1UL << 0)) != 0) goto B122;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B38;
         goto B39;
 
-    B37:
+    B122:
         if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B38:
@@ -1242,12 +1249,12 @@ class MCTimelineUtil
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B23;
 
-    B51:
-        if (w8 != 0) goto B53;
+    B123:
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
 
     B53:
-        goto B88;
+        goto B129;
 
     B54:
         UnresolvedCall();
@@ -1264,12 +1271,12 @@ class MCTimelineUtil
         if (w8 == 0) goto B60;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B61;
-        goto B85;
+        goto B127;
 
     B60:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B85;
+        if (w0 == 0) goto B127;
 
     B61:
         if (x19 == 0) goto B93;
@@ -1281,12 +1288,12 @@ class MCTimelineUtil
     B64:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B78;
-        if ((w9 & (1UL << 0)) != 0) goto B68;
+        if ((w9 & (1UL << 0)) != 0) goto B124;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B69;
         goto B70;
 
-    B68:
+    B124:
         if ((w9 & (1UL << 0)) != 0) goto B70;
 
     B69:
@@ -1300,7 +1307,7 @@ class MCTimelineUtil
         // fcmp d0, d11
         if (ArmCondition.HI) goto B64;
         _ = UnityEngine.Timeline.TimelineClip.end;
-        // fcmp d0, d13
+        // fcmp d0, d12
         if (ArmCondition.LE) goto B64;
         if (x8 == 0) goto B75;
         // cmp w12, w11
@@ -1322,28 +1329,28 @@ class MCTimelineUtil
     B79:
         if (w8 == 0) goto B84;
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B85;
+        if ((w0 & (1UL << 0)) == 0) goto B127;
 
     B81:
         if (x19 == 0) goto B93;
         Core.VirtualLive.MCTimelineUtil.GetRotation(/* … */);
-        if (w8 != 0) goto B87;
-        goto B86;
+        if ((w8 & (1UL << 0)) == 0) goto B86;
+        goto B128;
 
     B84:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B81;
 
-    B85:
-        if (w8 != 0) goto B87;
+    B127:
+        if ((w8 & (1UL << 0)) != 0) goto B128;
 
     B86:
         UnresolvedCall();
 
-    B87:
+    B128:
 
-    B88:
+    B129:
         return Result();
 
     B89:
@@ -1456,22 +1463,24 @@ class MCTimelineUtil
         if (ArmCondition.NE) goto B52;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B60;
-        if (x9 == 0) goto B14;
+        if (x9 == 0) goto B77;
 
     B12:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B79;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B77:
         UnresolvedCall();
-        goto B16;
+        CallIndirect(x9);
+        if (x0 != 0) goto B17;
+        goto B53;
 
-    B15:
-
-    B16:
-        CallIndirect(x8);
+    B79:
+        CallIndirect(x9);
         if (x0 == 0) goto B53;
+
+    B17:
         goto B19;
 
     B18:
@@ -1494,7 +1503,7 @@ class MCTimelineUtil
     B25:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if (x21 == 0) goto B56;
+        if (x21 == 0) goto B57;
         if (x9 == 0) goto B31;
 
     B29:
@@ -1520,7 +1529,7 @@ class MCTimelineUtil
         UnresolvedCall();
 
     B38:
-        if (x21 == 0) goto B57;
+        if (x21 == 0) goto B56;
         UnresolvedCall();
         if (x0 == 0) goto B54;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
@@ -1646,22 +1655,24 @@ class MCTimelineUtil
         if (ArmCondition.NE) goto B51;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B59;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B78;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B80;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B78:
         UnresolvedCall();
-        goto B15;
+        CallIndirect(x9);
+        if (x0 != 0) goto B16;
+        goto B53;
 
-    B14:
-
-    B15:
-        CallIndirect(x8);
+    B80:
+        CallIndirect(x9);
         if (x0 == 0) goto B53;
+
+    B16:
         goto B18;
 
     B17:
@@ -1806,7 +1817,7 @@ class MCTimelineUtil
     public static TimelineClip GetPenlightColorSetting(TimelineAsset timeline, double time)
     {
         // Generated implementations: 1, 164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B112;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1822,55 +1833,34 @@ class MCTimelineUtil
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B15;
+    B112:
+        if (x0 == 0) goto B122;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
-        if (w8 == 0) goto B11;
-        if (x20 == 0) goto B12;
+        if (w8 == 0) goto B119;
+        if (x19 == 0) goto B120;
 
     B5:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B122;
 
-    B6:
-        if (x9 == 0) goto B10;
+    B115:
+        if (x9 == 0) goto B116;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B123;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B116:
         UnresolvedCall();
-        goto B17;
+        CallIndirect(x9);
+        if (x0 == 0) goto B124;
 
-    B11:
-        UnresolvedCall();
-        if (x20 != 0) goto B5;
-
-    B12:
-        if (w9 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B6;
-
-    B15:
-        UnresolvedCall();
-
-    B16:
-
-    B17:
-        CallIndirect(x8);
-        if (x0 == 0) goto B81;
+    B18:
         goto B20;
 
     B19:
-        if (x20 == 0) goto B82;
+        if (x20 == 0) goto B77;
 
     B20:
         if (x9 == 0) goto B24;
@@ -1889,7 +1879,7 @@ class MCTimelineUtil
     B26:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B98;
-        if (x20 == 0) goto B79;
+        if (x20 == 0) goto B125;
         if (x9 == 0) goto B32;
 
     B30:
@@ -1905,14 +1895,14 @@ class MCTimelineUtil
 
     B34:
         CallIndirect(x8);
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B78;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B77;
+        if (ArmCondition.LO) goto B78;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B77;
+        if (ArmCondition.NE) goto B78;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B79;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B39:
@@ -1921,12 +1911,12 @@ class MCTimelineUtil
     B40:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B59;
-        if ((w9 & (1UL << 0)) != 0) goto B44;
+        if ((w9 & (1UL << 0)) != 0) goto B117;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B45;
         goto B46;
 
-    B44:
+    B117:
         if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B45:
@@ -1946,12 +1936,12 @@ class MCTimelineUtil
     B50:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 == 0) goto B61;
-        if ((w9 & (1UL << 0)) != 0) goto B54;
+        if ((w9 & (1UL << 0)) != 0) goto B118;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B55;
         goto B56;
 
-    B54:
+    B118:
         if ((w9 & (1UL << 0)) != 0) goto B56;
 
     B55:
@@ -1975,7 +1965,7 @@ class MCTimelineUtil
 
     B62:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B80;
+        if (x20 != 0) goto B126;
         // cmp w25, #3
         if (ArmCondition.EQ) goto B19;
         if (w25 == 0) goto B19;
@@ -2004,6 +1994,30 @@ class MCTimelineUtil
         UnresolvedCall();
         goto B60;
 
+    B119:
+        UnresolvedCall();
+        if (x19 != 0) goto B5;
+
+    B120:
+        if (w9 != 0) goto B121;
+        UnresolvedCall();
+
+    B121:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B115;
+
+    B122:
+        UnresolvedCall();
+
+    B123:
+        CallIndirect(x9);
+        if (x0 != 0) goto B18;
+
+    B124:
+
     B77:
         UnresolvedCall();
         goto B83;
@@ -2016,13 +2030,11 @@ class MCTimelineUtil
         UnresolvedCall();
         goto B83;
 
-    B80:
+    B125:
         UnresolvedCall();
         goto B83;
 
-    B81:
-
-    B82:
+    B126:
         UnresolvedCall();
 
     B83:
@@ -2030,14 +2042,12 @@ class MCTimelineUtil
     B84:
         UnresolvedCall();
         goto B96;
-        goto B90;
         goto B95;
         goto B95;
         goto B95;
         goto B95;
-
-    B90:
-        goto B96;
+        goto B95;
+        goto B95;
         goto B95;
         goto B95;
         goto B95;
@@ -2091,13 +2101,13 @@ class MCTimelineUtil
     B2:
         System.String.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B9;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B5:
+    B19:
+        if ((w9 & (1UL << 0)) != 0) goto B8;
 
-    B6:
-        if (w9 != 0) goto B8;
+    B7:
         UnresolvedCall();
 
     B8:
@@ -2119,11 +2129,12 @@ class MCTimelineUtil
     B13:
         if (x19 == 0) goto B17;
         VirtualLive.VirtualLivePerformerBundleBuildData.GetPosition(/* … */);
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B16:
-        goto B6;
+    B21:
+        if ((w9 & (1UL << 0)) == 0) goto B7;
+        goto B8;
 
     B17:
         UnresolvedCall();
@@ -2163,12 +2174,12 @@ class MCTimelineUtil
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -2211,12 +2222,12 @@ class MCTimelineUtil
     B26:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B30;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B31;
         goto B32;
 
-    B30:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B32;
 
     B31:
@@ -2333,17 +2344,19 @@ class MCTimelineUtil
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B15;
 
-    B6:
-        if (x9 == 0) goto B10;
+    B282:
+        if (x9 == 0) goto B283;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B285;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B283:
         UnresolvedCall();
-        goto B17;
+        CallIndirect(x9);
+        if (x0 != 0) goto B18;
+        goto B217;
 
     B11:
         UnresolvedCall();
@@ -2358,16 +2371,16 @@ class MCTimelineUtil
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B282;
 
     B15:
         UnresolvedCall();
 
-    B16:
-
-    B17:
-        CallIndirect(x8);
+    B285:
+        CallIndirect(x9);
         if (x0 == 0) goto B217;
+
+    B18:
         goto B20;
 
     B19:
@@ -2419,12 +2432,12 @@ class MCTimelineUtil
     B39:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B54;
-        if ((w9 & (1UL << 0)) != 0) goto B43;
+        if ((w9 & (1UL << 0)) != 0) goto B286;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B44;
         goto B45;
 
-    B43:
+    B286:
         if ((w9 & (1UL << 0)) != 0) goto B45;
 
     B44:
@@ -2462,7 +2475,7 @@ class MCTimelineUtil
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B77;
         if (x25 == 0) goto B227;
-        if (x0 == 0) goto B224;
+        if (x0 == 0) goto B225;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B223;
         if (x8 == 0) goto B229;
@@ -2505,8 +2518,8 @@ class MCTimelineUtil
     B79:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B89;
-        if (x24 == 0) goto B225;
-        if (x20 == 0) goto B226;
+        if (x24 == 0) goto B226;
+        if (x20 == 0) goto B224;
         if (x9 == 0) goto B86;
 
     B84:
@@ -2526,12 +2539,12 @@ class MCTimelineUtil
     B89:
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B92;
-        if (x23 != 0) goto B96;
+        if (x23 != 0) goto B287;
         goto B93;
 
     B92:
         UnresolvedCall();
-        if (x23 != 0) goto B96;
+        if (x23 != 0) goto B287;
 
     B93:
         if (w9 != 0) goto B95;
@@ -2542,24 +2555,24 @@ class MCTimelineUtil
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B96:
+    B287:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B221;
-        if (x9 == 0) goto B101;
+        if (x9 == 0) goto B288;
 
     B99:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B102;
         if (ArmCondition.NE) goto B99;
 
-    B101:
+    B288:
         UnresolvedCall();
-        goto B103;
+        goto B289;
 
     B102:
 
-    B103:
-        CallIndirect(x8);
+    B289:
+        CallIndirect(x9);
         if (x0 != 0) goto B108;
 
     B104:
@@ -2621,12 +2634,12 @@ class MCTimelineUtil
     B127:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B144;
-        if ((w9 & (1UL << 0)) != 0) goto B131;
+        if ((w9 & (1UL << 0)) != 0) goto B290;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B132;
         goto B133;
 
-    B131:
+    B290:
         if ((w9 & (1UL << 0)) != 0) goto B133;
 
     B132:
@@ -2667,7 +2680,7 @@ class MCTimelineUtil
     B147:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B107;
-        if (x20 == 0) goto B183;
+        if (x20 == 0) goto B184;
         if (x9 == 0) goto B153;
 
     B151:
@@ -2683,8 +2696,8 @@ class MCTimelineUtil
 
     B155:
         CallIndirect(x8);
-        if (x0 == 0) goto B184;
-        if (x24 == 0) goto B185;
+        if (x0 == 0) goto B185;
+        if (x24 == 0) goto B183;
         if (x9 == 0) goto B105;
 
     B159:
@@ -3015,12 +3028,12 @@ class MCTimelineUtil
     B13:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B131;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B131:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -3043,7 +3056,7 @@ class MCTimelineUtil
     B22:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B23:
+    B132:
         Core.VirtualLive.MCTimelineUtil.GetCharacterTrack<object>(/* … */);
         if (w8 == 0) goto B28;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -3073,12 +3086,12 @@ class MCTimelineUtil
     B32:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B40;
-        if ((w9 & (1UL << 0)) != 0) goto B36;
+        if ((w9 & (1UL << 0)) != 0) goto B133;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B37;
         goto B128;
 
-    B36:
+    B133:
         if ((w9 & (1UL << 0)) != 0) goto B128;
 
     B37:
@@ -3105,12 +3118,12 @@ class MCTimelineUtil
     B44:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B52;
-        if ((w9 & (1UL << 0)) != 0) goto B48;
+        if ((w9 & (1UL << 0)) != 0) goto B134;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B49;
         goto B129;
 
-    B48:
+    B134:
         if ((w9 & (1UL << 0)) != 0) goto B129;
 
     B49:
@@ -3136,12 +3149,12 @@ class MCTimelineUtil
     B55:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B63;
-        if ((w9 & (1UL << 0)) != 0) goto B59;
+        if ((w9 & (1UL << 0)) != 0) goto B135;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B60;
         goto B130;
 
-    B59:
+    B135:
         if ((w9 & (1UL << 0)) != 0) goto B130;
 
     B60:
@@ -3227,40 +3240,40 @@ class MCTimelineUtil
         UnresolvedCall();
 
     B88:
-        goto B111;
-        goto B111;
+        goto B136;
+        goto B136;
         goto B115;
         goto B119;
         goto B123;
         goto B115;
         goto B119;
         goto B123;
-        goto B111;
+        goto B136;
         goto B115;
         goto B119;
         goto B123;
-        goto B111;
-        goto B111;
+        goto B136;
+        goto B136;
         goto B115;
         goto B119;
         goto B123;
-        goto B111;
+        goto B136;
         goto B115;
         goto B119;
         goto B123;
-        goto B111;
-        goto B111;
+        goto B136;
+        goto B136;
 
-    B111:
+    B136:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B114;
+        if (ArmCondition.NE) goto B138;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x25 == 0) goto B23;
+        if (x25 == 0) goto B132;
         UnresolvedCall();
 
-    B114:
+    B138:
         UnresolvedCall();
         goto B127;
 

@@ -123,46 +123,42 @@ class PinchGesture
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B21;
-        if (x0 == 0) goto B21;
+        if (x20 == 0) goto B28;
+        if (x0 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B28;
         UnresolvedCall();
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B28;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B28;
         _ = System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         // cmp w0, #2
-        if (ArmCondition.NE) goto B18;
-        if (x0 == 0) goto B21;
+        if (ArmCondition.NE) goto B27;
+        if (x0 == 0) goto B28;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B18;
+        if (ArmCondition.NE) goto B27;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B21;
+        if (x20 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B28;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B21;
+        if (x20 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x21 == 0) goto B21;
-        if (x8 == 0) goto B21;
-        if (w8 == 0) goto B19;
-        if (w8 == 0) goto B20;
+        if (x21 == 0) goto B28;
+        if (x8 == 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
 
-    B17:
+    B25:
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
 
-    B18:
+    B26:
+
+    B27:
         return;
 
-    B19:
-        UnresolvedCall();
-        if (w8 != 0) goto B17;
-
-    B20:
-        UnresolvedCall();
-        goto B17;
-
-    B21:
+    B28:
         UnresolvedCall();
     }
 
@@ -194,8 +190,12 @@ class PinchGesture
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x21 == 0) goto B20;
         if (x8 == 0) goto B20;
-        if (w8 == 0) goto B18;
-        if (w8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
 
     B14:
         if (x8 == 0) goto B16;
@@ -205,14 +205,6 @@ class PinchGesture
 
     B17:
         return;
-
-    B18:
-        UnresolvedCall();
-        if (w8 != 0) goto B14;
-
-    B19:
-        UnresolvedCall();
-        goto B14;
 
     B20:
         UnresolvedCall();

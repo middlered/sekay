@@ -78,19 +78,19 @@ class AreaObjectStatic
 
     B19:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.EQ) goto B60;
         if (w8 != 0) goto B51;
-        if (w8 != 0) goto B23;
+        if (w9 != 0) goto B58;
         UnresolvedCall();
 
-    B23:
+    B58:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B36;
         if (w20 == 0) goto B36;
         AreaObjectBase.ViewToCalcPosition(/* … */);
         AreaObjectBase.ConvertCalcToCellPosition(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
     B27:
@@ -102,14 +102,14 @@ class AreaObjectStatic
     B30:
         // fcmp s0, s2
         // fcmp s1, s2
-        if (w9 != 0) goto B37;
-        goto B37;
+        if (w9 != 0) goto B63;
+        goto B63;
 
-    B32:
-        if (w8 != 0) goto B34;
+    B60:
+        if (w9 != 0) goto B62;
         UnresolvedCall();
 
-    B34:
+    B62:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B51;
         AreaObjectBase.ViewToCalcPosition(/* … */);
@@ -120,14 +120,14 @@ class AreaObjectStatic
     B36:
         if (x8 == 0) goto B55;
 
-    B37:
+    B63:
         AreaObjectBase.ConvertCellToCalcPosition(/* … */);
         AreaObjectBase.UpdateCellPosition(/* … */);
         AreaObjectBase.UpdateViewPosition(/* … */);
-        if (w8 != 0) goto B39;
+        if (w9 != 0) goto B65;
         UnresolvedCall();
 
-    B39:
+    B65:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B51;
 
@@ -176,10 +176,10 @@ class AreaObjectStatic
     private void AwakeProcess()
     {
         AreaObjectBase.Awake(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         if (x20 == 0) goto B11;
         if (x0 == 0) goto B11;
         _ = UnityEngine.GameObject.transform;

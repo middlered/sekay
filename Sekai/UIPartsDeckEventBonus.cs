@@ -33,28 +33,28 @@ class UIPartsDeckEventBonus
 
     private void Awake()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void DisableDeckTypeSwitchButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsWorldBloomEventBonusValueGroup.DisableDeckTypeSwitchButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void EnableDeckTypeSwitchButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsWorldBloomEventBonusValueGroup.EnableDeckTypeSwitchButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -84,18 +84,22 @@ class UIPartsDeckEventBonus
         if (x24 != 0) goto B16;
 
     B8:
-        if (w8 == 0) goto B19;
+        if (w8 == 0) goto B30;
+
+    B25:
+        if ((w8 & (1UL << 0)) == 0) goto B20;
 
     B9:
-        if (w8 == 0) goto B20;
-
-    B10:
         if (w8 == 0) goto B21;
 
-    B11:
+    B26:
         System.Decimal.Truncate(/* … */);
-        if (w8 == 0) goto B22;
-        if (w8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
 
     B13:
         System.Decimal.Truncate(/* … */);
@@ -115,27 +119,19 @@ class UIPartsDeckEventBonus
     B18:
         System.Decimal.op_Addition(/* … */);
         System.Decimal.op_Addition(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B25;
 
-    B19:
+    B30:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B26;
 
     B21:
         UnresolvedCall();
-        goto B11;
-
-    B22:
-        UnresolvedCall();
-        if (w8 != 0) goto B13;
-
-    B23:
-        UnresolvedCall();
-        goto B13;
+        goto B26;
 
     B24:
         UnresolvedCall();
@@ -178,19 +174,19 @@ class UIPartsDeckEventBonus
 
     public void SetOnClickBonusInfoButton(Action onClick)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsWorldBloomEventBonusValueGroup.SetOnClickInfoButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetOnClickChangeDeckTypeButton(Action onClick)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsWorldBloomEventBonusValueGroup.SetOnClickChangeDeckTypeButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -199,6 +195,8 @@ class UIPartsDeckEventBonus
         if (x0 == 0) goto B6;
         MasterEvent.IsWorldBloomEvent(/* … */);
         if (w0 == 0) goto B5;
+        if (x0 == 0) goto B6;
+        UnresolvedCall();
         if (x0 == 0) goto B6;
         UnresolvedCall();
         if (x0 == 0) goto B6;
@@ -223,6 +221,8 @@ class UIPartsDeckEventBonus
         UI.UIPartsWorldBloomTypeBonusTargetGroup.SetActive(/* … */);
         if (x0 == 0) goto B16;
         UI.UIPartsWorldBloomSupportBonusTargetGroup.SetActive(/* … */);
+        if (x0 == 0) goto B16;
+        UI.UIPartsWorldBloomTypeBonusTargetSwitchGroup.SetActive(/* … */);
         if (x0 == 0) goto B16;
         UI.UIPartsCommonEventBonusValue.Hide(/* … */);
         if (x0 == 0) goto B16;
@@ -252,7 +252,7 @@ class UIPartsDeckEventBonus
 
     private void SetupCommonEvent(MasterEvent masterEvent, DeckView.DeckData deckData)
     {
-        // Generated implementations: 2, 276 bytes total.
+        // Generated implementations: 2, 272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -418,8 +418,14 @@ class UIPartsDeckEventBonus
 
     private void SetupMainDeckInWorldBloom(MasterEvent masterEvent, DeckView.DeckData deckData, SupportDeckData supportDeckData)
     {
-        // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 140 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -429,10 +435,10 @@ class UIPartsDeckEventBonus
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
         UIPartsDeckEventBonus.GetBonusRates(/* … */);
         EventUtility.GetIconSprite(/* … */);
-        if (x22 == 0) goto B4;
+        if (x21 == 0) goto B4;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         goto B5;
 
@@ -442,50 +448,90 @@ class UIPartsDeckEventBonus
         EventUtility.GetIconSprite(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x23 == 0) goto B26;
+        if (x23 == 0) goto B27;
         UI.UIPartsWorldBloomEventBonusValueGroup.Setup(/* … */);
-        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B27;
         UI.UIPartsWorldBloomEventBonusValueGroup.Show(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x20 == 0) goto B26;
-        if (x0 == 0) goto B26;
+        if (x20 == 0) goto B27;
+        if (x0 == 0) goto B27;
         MasterDataManager.GetMasterEventDeckBonusList(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B11:
-        if (x22 != 0) goto B15;
-        if (w9 != 0) goto B14;
+    B33:
+        if (x1 != 0) goto B37;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B14:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B15:
+    B37:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B27;
+        if (x8 == 0) goto B52;
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B17;
-        goto B22;
+        if ((w0 & (1UL << 0)) == 0) goto B42;
+        if (x0 != 0) goto B23;
+        goto B27;
 
-    B17:
+    B42:
+        if (w8 == 0) goto B45;
+        if (x1 != 0) goto B47;
+        goto B12;
+
+    B45:
+        UnresolvedCall();
+        if (x1 != 0) goto B47;
+
+    B12:
+        if (w9 != 0) goto B46;
+        UnresolvedCall();
+
+    B46:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B47:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B27;
+        // cmp w8, #2
+        if (ArmCondition.GE) goto B22;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B26;
         if (w8 == 0) goto B28;
-        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B27;
         MasterDataManager.GetMasterGameCharacter(/* … */);
-        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B27;
+
+    B23:
+        UI.UIPartsWorldBloomTypeBonusTargetGroup.Setup(/* … */);
+        if (x0 == 0) goto B27;
+        UI.UIPartsWorldBloomTypeBonusTargetGroup.SetActive(/* … */);
+
+    B52:
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B26;
+
+    B25:
+        return;
 
     B22:
-        if (x0 == 0) goto B26;
-        UI.UIPartsWorldBloomTypeBonusTargetGroup.Setup(/* … */);
-        if (x0 == 0) goto B26;
-        UI.UIPartsWorldBloomTypeBonusTargetGroup.SetActive(/* … */);
+        if (x0 == 0) goto B27;
+        UI.UIPartsWorldBloomTypeBonusTargetSwitchGroup.SetActive(/* … */);
+        System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x19 == 0) goto B27;
+        UI.UIPartsWorldBloomTypeBonusTargetSwitchGroup.Setup(/* … */);
         // cmp x9, x8
-        if (ArmCondition.NE) goto B27;
-        return;
+        if (ArmCondition.EQ) goto B25;
 
     B26:
         UnresolvedCall();
@@ -543,7 +589,7 @@ class UIPartsDeckEventBonus
 
     public void UpdateBonusRateText(MasterEvent masterEvent, List<MasterCard> masterCards, int leaderId, int cardId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -559,28 +605,28 @@ class UIPartsDeckEventBonus
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x23 == 0) goto B28;
+    B37:
+        if (x22 == 0) goto B28;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         // cmp w8, #1
-        if (ArmCondition.LT) goto B9;
-        if (x25 == 0) goto B29;
-        goto B7;
+        if (ArmCondition.LT) goto B42;
+        if (x24 == 0) goto B29;
+        goto B40;
 
-    B6:
+    B39:
         CardUtility.GetUserCard(/* … */);
         UnresolvedCall();
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B9;
+        // cmp w25, w8
+        if (ArmCondition.GE) goto B42;
 
-    B7:
+    B40:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B39;
         UnresolvedCall();
-        goto B6;
+        goto B39;
 
-    B9:
+    B42:
         EventLiveResult.EventResultScoreBonusCalculator.CalcDeckBonusRatesByCardIds(/* … */);
         if (x0 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -588,12 +634,12 @@ class UIPartsDeckEventBonus
     B11:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -602,12 +648,12 @@ class UIPartsDeckEventBonus
     B17:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -645,19 +691,19 @@ class UIPartsDeckEventBonus
     B31:
         CardUtility.GetUserCard(/* … */);
         UnresolvedCall();
-        goto B33;
-        goto B33;
+        goto B47;
+        goto B47;
 
-    B33:
+    B47:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B36;
+        if (ArmCondition.NE) goto B50;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x23 == 0) goto B24;
+        if (x22 == 0) goto B24;
         UnresolvedCall();
 
-    B36:
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -665,11 +711,11 @@ class UIPartsDeckEventBonus
 
     public void set_Visible(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

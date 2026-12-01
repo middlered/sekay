@@ -17,7 +17,7 @@ class UIPartsLeftTabListUnitLogoCell
 
     B2:
         if (x8 == 0) goto B16;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -29,23 +29,23 @@ class UIPartsLeftTabListUnitLogoCell
         UnresolvedCall();
 
     B9:
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B20;
         // cmp w12, w11
-        if (ArmCondition.LO) goto B12;
+        if (ArmCondition.LO) goto B20;
         // cmp x10, x9
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B22;
 
-    B12:
-        if (x20 == 0) goto B16;
+    B20:
+        if (x0 == 0) goto B16;
 
-    B13:
+    B21:
         TailCall(Sekai.ReleaseConditionsDialog.Setup);
 
     B14:
         TailCall(Sekai.UI.UIPartsLeftTabListCellBase.OnClick);
 
-    B15:
-        if (x20 != 0) goto B13;
+    B22:
+        if (x0 != 0) goto B21;
 
     B16:
         UnresolvedCall();

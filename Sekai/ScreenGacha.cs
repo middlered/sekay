@@ -8,6 +8,84 @@ class ScreenGacha
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    private void ApplyCharacterSelectGachaContent()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B34;
+        MasterGachaModel.SelectedCharacter(/* … */);
+        if (w0 == 0) goto B7;
+        ScreenGacha.ApplyNormalGachaContent(/* … */);
+        if (x0 == 0) goto B34;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B34;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B7:
+        if (x0 == 0) goto B34;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B34;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B34;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B34;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B34;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B34;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B34;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B34;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B34;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B34;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B34;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B34;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B34;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B34;
+        UI.UIPartsCommonButton.SetWordingKey(/* … */);
+        if (x0 == 0) goto B34;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B34;
+        MasterGachaModel.SelectedCharacter(/* … */);
+        if (x20 == 0) goto B34;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B34;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B34;
+        CallIndirect(x9);
+        if (x0 == 0) goto B34;
+        UIPartsBalloon.set_Enable(/* … */);
+        ScreenGacha.UpdateWishListBalloon(/* … */);
+        if (x0 == 0) goto B34;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B34;
+        CallIndirect(x9);
+        if (x0 == 0) goto B34;
+        UIPartsBalloon.set_Enable(/* … */);
+        ScreenGacha.UpdateColorfulSelectWishListBalloon(/* … */);
+        if (x0 == 0) goto B34;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B34;
+        CallIndirect(x9);
+        if (x0 == 0) goto B34;
+        UIPartsBalloon.set_Enable(/* … */);
+        return;
+
+    B34:
+        UnresolvedCall();
+    }
+
     private void ApplyColorfulWishListContent()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -47,6 +125,10 @@ class ScreenGacha
         if (x0 == 0) goto B24;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B24;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B24;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B24;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B24;
         UI.UIPartsCommonButton.SetWordingKey(/* … */);
@@ -58,6 +140,18 @@ class ScreenGacha
         if (x0 == 0) goto B24;
         UIPartsBalloon.set_Enable(/* … */);
         ScreenGacha.UpdateWishListBalloon(/* … */);
+        if (x0 == 0) goto B24;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B24;
+        CallIndirect(x9);
+        if (x0 == 0) goto B24;
+        UIPartsBalloon.set_Enable(/* … */);
+        if (x0 == 0) goto B24;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B24;
+        MasterGachaModel.SelectedCharacter(/* … */);
+        if (x20 == 0) goto B24;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B24;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B24;
@@ -96,8 +190,24 @@ class ScreenGacha
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B19;
         UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B19;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B19;
+        UnityEngine.GameObject.SetActive(/* … */);
         ScreenGacha.UpdateWishListBalloon(/* … */);
         ScreenGacha.UpdateColorfulSelectWishListBalloon(/* … */);
+        if (x0 == 0) goto B19;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B19;
+        MasterGachaModel.SelectedCharacter(/* … */);
+        if (x20 == 0) goto B19;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B19;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B19;
+        CallIndirect(x9);
+        if (x0 == 0) goto B19;
+        UIPartsBalloon.set_Enable(/* … */);
         if (x0 == 0) goto B19;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B19;
@@ -113,6 +223,74 @@ class ScreenGacha
         return;
 
     B19:
+        UnresolvedCall();
+    }
+
+    private void ApplyRateChoiceGachaContent()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B29;
+        if (x9 == 0) goto B29;
+        // cmp w9, #3
+        if (ArmCondition.NE) goto B7;
+        if (x8 == 0) goto B8;
+        if (w8 == 0) goto B8;
+
+    B7:
+        TailCall(Sekai.ScreenGacha.ApplyNormalGachaContent);
+
+    B8:
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B29;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B29;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B29;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B29;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B29;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B29;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B29;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B29;
+        UI.UIPartsCommonButton.SetWordingKey(/* … */);
+        ScreenGacha.UpdateColorfulSelectWishListBalloon(/* … */);
+        if (x0 == 0) goto B29;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B29;
+        CallIndirect(x9);
+        if (x0 == 0) goto B29;
+        UIPartsBalloon.set_Enable(/* … */);
+        ScreenGacha.UpdateWishListBalloon(/* … */);
+        if (x0 == 0) goto B29;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B29;
+        CallIndirect(x9);
+        if (x0 == 0) goto B29;
+        UIPartsBalloon.set_Enable(/* … */);
+        ScreenGacha.ExecuteRateChoiceGachaTutorialSlideProcess(/* … */);
+        return;
+
+    B29:
         UnresolvedCall();
     }
 
@@ -142,6 +320,10 @@ class ScreenGacha
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B19;
         UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B19;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B19;
+        UnityEngine.GameObject.SetActive(/* … */);
         ScreenGacha.UpdateWishListBalloon(/* … */);
         ScreenGacha.UpdateColorfulSelectWishListBalloon(/* … */);
         if (x0 == 0) goto B19;
@@ -150,6 +332,18 @@ class ScreenGacha
         CallIndirect(x9);
         if (x0 == 0) goto B19;
         UIPartsBalloon.set_Enable(/* … */);
+        if (x0 == 0) goto B19;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B19;
+        CallIndirect(x9);
+        if (x0 == 0) goto B19;
+        UIPartsBalloon.set_Enable(/* … */);
+        if (x0 == 0) goto B19;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B19;
+        MasterGachaModel.SelectedCharacter(/* … */);
+        if (x20 == 0) goto B19;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B19;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B19;
@@ -193,6 +387,10 @@ class ScreenGacha
         if (x0 == 0) goto B21;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B21;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B21;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B21;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B21;
         UI.UIPartsCommonButton.SetWordingKey(/* … */);
@@ -204,6 +402,18 @@ class ScreenGacha
         if (x0 == 0) goto B21;
         UIPartsBalloon.set_Enable(/* … */);
         ScreenGacha.UpdateColorfulSelectWishListBalloon(/* … */);
+        if (x0 == 0) goto B21;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B21;
+        CallIndirect(x9);
+        if (x0 == 0) goto B21;
+        UIPartsBalloon.set_Enable(/* … */);
+        if (x0 == 0) goto B21;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B21;
+        MasterGachaModel.SelectedCharacter(/* … */);
+        if (x20 == 0) goto B21;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B21;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B21;
@@ -222,8 +432,14 @@ class ScreenGacha
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
+        if (x8 == 0) goto B7;
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
+        if (x20 == 0) goto B7;
+        UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x8 == 0) goto B7;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
@@ -242,23 +458,212 @@ class ScreenGacha
     private void ChangeActiveWishListContent()
     {
         if (x8 == 0) goto B9;
+        // cmp w9, #4
+        if (ArmCondition.EQ) goto B15;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B14;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B3;
+        if (ArmCondition.NE) goto B16;
         TailCall(Sekai.ScreenGacha.ApplyColorfulWishListContent);
 
-    B3:
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B5;
+    B14:
         TailCall(Sekai.ScreenGacha.ApplyWishListContent);
 
-    B5:
-        if (x0 == 0) goto B9;
+    B15:
+        TailCall(Sekai.ScreenGacha.ApplyCharacterSelectGachaContent);
+
+    B16:
         MasterGachaModel.HasSelectedCardBonus(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B17;
         TailCall(Sekai.ScreenGacha.ApplyRecollectionGachaContent);
 
-    B8:
+    B17:
+        if (x8 == 0) goto B9;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B20;
+        TailCall(Sekai.ScreenGacha.ApplyRateChoiceGachaContent);
+
+    B20:
         TailCall(Sekai.ScreenGacha.ApplyNormalGachaContent);
+
+    B9:
+        UnresolvedCall();
+    }
+
+    private ValueTuple<List<UnitType>, Dictionary<int, HashSet<int>>> CreateCharacterSelectGachaData()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x8 == 0) goto B33;
+        if (x0 == 0) goto B33;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B5:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B10;
+        goto B11;
+
+    B9:
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B27;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B28;
+        MasterDataManager.GetMasterCard(/* … */);
+        if (x0 == 0) goto B25;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B26;
+        MasterDataManager.GetMasterGameCharacter(/* … */);
+        if (x0 == 0) goto B24;
+        if (x19 == 0) goto B29;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        if (x0 == 0) goto B31;
+        UnresolvedCall();
+
+    B20:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B30;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B5;
+
+    B22:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B23:
+        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        return Result();
+
+    B24:
+        UnresolvedCall();
+        goto B32;
+
+    B25:
+        UnresolvedCall();
+        goto B32;
+
+    B26:
+        UnresolvedCall();
+        goto B32;
+
+    B27:
+        UnresolvedCall();
+        goto B32;
+
+    B28:
+        UnresolvedCall();
+        goto B32;
+
+    B29:
+        UnresolvedCall();
+        goto B32;
+
+    B30:
+        UnresolvedCall();
+        goto B32;
+
+    B31:
+        UnresolvedCall();
+
+    B32:
+
+    B33:
+        UnresolvedCall();
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B51;
+        goto B51;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B50;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+
+    B50:
+        goto B52;
+
+    B51:
+
+    B52:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B55;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x21 == 0) goto B23;
+        UnresolvedCall();
+
+    B55:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private void ExecuteRateChoiceGachaTutorialSlideProcess()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B9;
+        UserDataManager.GetUnreadRuleSlideTopics(/* … */);
+        if (x0 == 0) goto B7;
+        if (x8 == 0) goto B7;
+        ScreenGacha.IsUnreadRuleSlideTopic(/* … */);
+        ScreenGacha.IsUnreadRuleSlideTopic(/* … */);
+        if ((w20 & (1UL << 0)) != 0) goto B8;
+        if (w2 != 0) goto B8;
+
+    B7:
+        return;
+
+    B8:
+        TailCall(Sekai.ScreenGacha.ShowRateChoiceGachaTutorialSlide);
 
     B9:
         UnresolvedCall();
@@ -266,7 +671,7 @@ class ScreenGacha
 
     public void ExecuteSpinGacha(int gachaBehaviorId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
@@ -329,7 +734,7 @@ class ScreenGacha
 
     private string GetEndAtText(MasterGacha masterGacha)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -457,10 +862,30 @@ class ScreenGacha
         UnresolvedCall();
     }
 
-    private bool IsColorfulSelectGacha()
+    private bool IsCharacterSelectGacha()
     {
         if (x8 == 0) goto B2;
-        // cmp w8, #0
+        // cmp w8, #4
+        return Result();
+
+    B2:
+        UnresolvedCall();
+    }
+
+    private bool IsColorfulSelectGacha()
+    {
+        if (x8 == 0) goto B5;
+        // cmp w8, #1
+        return Result();
+
+    B5:
+        UnresolvedCall();
+    }
+
+    private bool IsRateChoiceGacha()
+    {
+        if (x8 == 0) goto B2;
+        // cmp w8, #3
         return Result();
 
     B2:
@@ -469,14 +894,31 @@ class ScreenGacha
 
     private bool IsSelectGacha()
     {
-        if (x8 == 0) goto B4;
-        // cmp w9, #0
-        if (ArmCondition.LE) goto B3;
+        if (x8 == 0) goto B7;
+        // cmp w8, #2
         return Result();
 
-    B3:
-        // cmp w8, #0
-        return Result();
+    B7:
+        UnresolvedCall();
+    }
+
+    private bool IsUnreadRuleSlideTopic(MasterTopic[] unreadTopics, string slideType)
+    {
+        // Generated implementations: 1, 144 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B4;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
 
     B4:
         UnresolvedCall();
@@ -485,7 +927,7 @@ class ScreenGacha
     private bool IsWishListSelected()
     {
         // Generated implementations: 2, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -498,10 +940,12 @@ class ScreenGacha
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x9 == 0) goto B16;
-        // cmp w10, #1
-        if (ArmCondition.LT) goto B9;
+    B18:
+        if (x8 == 0) goto B16;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         UnresolvedCall();
@@ -511,12 +955,10 @@ class ScreenGacha
         if (x0 == 0) goto B16;
         if (x8 == 0) goto B16;
         // cmp w9, w8
-        if (ArmCondition.GE) goto B15;
+        if (ArmCondition.GE) goto B25;
         return Result();
 
-    B9:
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B15;
+    B23:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         UnresolvedCall();
@@ -526,10 +968,10 @@ class ScreenGacha
         if (x0 == 0) goto B16;
         if (x8 == 0) goto B16;
         // cmp w9, w8
-        if (ArmCondition.GE) goto B15;
+        if (ArmCondition.GE) goto B25;
         return Result();
 
-    B15:
+    B25:
         return Result();
 
     B16:
@@ -538,7 +980,7 @@ class ScreenGacha
 
     private void OnCallBackResponcePutUserGachaAPI(APICore<UserGachaRequest, UserGachaResponse> param)
     {
-        // Async MoveNext: 2316 bytes, 138 blocks, 53 conditional branches.
+        // Async MoveNext: 2288 bytes, 136 blocks, 51 conditional branches.
         // Async call: AdjustManager.TrackEvent x1
         // Async call: CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: CP.LogUtility.LogException x1
@@ -551,11 +993,11 @@ class ScreenGacha
         // Async call: Sekai.ScreenGacha.UpdateUserDataDisplay x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Int32.ToString x2
-        // Generated implementations: 4, 2504 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2476 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -564,7 +1006,155 @@ class ScreenGacha
         return;
     }
 
+    private void OnCancelFavoriteCharacterSelectDialog()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        UserDataManager.GetUserGachaSelectCharacterByGachaId(/* … */);
+        if (x0 == 0) goto B6;
+        return;
+
+    B6:
+        TailCall(Sekai.ScreenGacha.ShowCharacterUndecidedConfirmDialog);
+
+    B7:
+        UnresolvedCall();
+    }
+
+    private void OnCharacterSelected(int characterId)
+    {
+        // Generated implementations: 1, 188 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B10;
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x24 == 0) goto B10;
+        ScreenManager.Show2ButtonDialog<object>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B10;
+        MasterDataManager.GetMasterGameCharacter(/* … */);
+        if (x0 == 0) goto B10;
+        _ = MasterGameCharacter.FullName;
+        if (x19 == 0) goto B10;
+        TailCall(Sekai.UI.Dialog.FavoriteCharacterSelectGachaConfirmDialog.Setup);
+
+    B10:
+        UnresolvedCall();
+    }
+
+    private UniTaskVoid OnCharacterSelectedConfirmed(int characterId)
+    {
+        // Async MoveNext: 1484 bytes, 89 blocks, 34 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
+        // Async call: Sekai.ApiData.UserGachaSelectCharacterRequest..ctor x1
+        // Async call: Sekai.MasterGachaModel.SelectedCharacter x1
+        // Async call: Sekai.ScreenGacha.ApplyCharacterSelectGachaContent x1
+        // Async call: Sekai.ScreenGacha.UpdateUserDataDisplay x1
+        // Async call: Sekai.Service.PostUserGachaCharacterService..ctor x1
+        // Async call: Sekai.Service.PostUserGachaCharacterService.ExecuteAsync x1
+        // Async call: Sekai.Service.PostUserGachaCharacterService.get_IsSuccess x1
+        // Async call: System.String.Concat x1
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.Debug.LogWarning x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 2, 1496 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+    }
+
     private void OnClickColorfulSelectWishList()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B14:
+        if (x8 == 0) goto B11;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
+        TailCall(Sekai.ScreenGacha.OnClickColorfulSelectWishListButton);
+
+    B18:
+        TailCall(Sekai.ScreenGacha.OnClickRateChoiceGachaWishListButton);
+
+    B19:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+
+    B21:
+        if (w8 == 0) goto B29;
+
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+
+    B23:
+        UnresolvedCall();
+
+    B24:
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        CP.LogUtility.LogError(/* … */);
+        return;
+
+    B27:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+
+    B28:
+        UnresolvedCall();
+        if (w8 != 0) goto B22;
+
+    B29:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        goto B24;
+
+    B11:
+        UnresolvedCall();
+    }
+
+    private void OnClickColorfulSelectWishListButton()
     {
         // Generated implementations: 1, 44 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -601,7 +1191,7 @@ class ScreenGacha
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         ScreenLayerColorfulWishList.RegistrationOnFinishAPICallback(/* … */);
         return;
 
@@ -609,17 +1199,53 @@ class ScreenGacha
         UnresolvedCall();
     }
 
-    public void OnClickMemberDetailButton()
+    private void OnClickFavoriteCharacterSelectButton()
     {
-        // Async MoveNext: 984 bytes, 60 blocks, 25 conditional branches.
-        // Async call: Sekai.GachaMemberDetailDialog.Setup x1
-        // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
-        // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 996 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
     B2:
+        ScreenGacha.CreateCharacterSelectGachaData(/* … */);
+        if (x0 == 0) goto B8;
+        // cmp w9, #3
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x24 == 0) goto B8;
+        ScreenManager.Show2ButtonDialog<object>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x23 == 0) goto B8;
+        TailCall(Sekai.FavoriteCharacterSelectGachaDialog.Setup);
+
+    B8:
+        UnresolvedCall();
+    }
+
+    public void OnClickMemberDetailButton()
+    {
+        // Async MoveNext: 940 bytes, 57 blocks, 22 conditional branches.
+        // Async call: Sekai.GachaMemberDetailDialog.Setup x1
+        // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
+        // Async call: Sekai.ScreenManager.get_Instance x1
+        // Generated implementations: 2, 952 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -678,14 +1304,14 @@ class ScreenGacha
 
     private void OnClickOKUseCurrencyDialog(bool isPaidFirstUse, MasterGachaBehavior master)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B14;
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         if (x0 == 0) goto B26;
         _ = MasterGacha.Type;
         // cmp w8, #2
@@ -723,18 +1349,6 @@ class ScreenGacha
         if (x0 != 0) goto B24;
         goto B26;
 
-    B18:
-        if (x0 == 0) goto B26;
-        if (w8 != 0) goto B7;
-
-    B20:
-        UnresolvedCall();
-        TimeUtility.IsWithinCurrentTime(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
-
-    B21:
-        TailCall(Sekai.ScreenGacha.ShowGachaExpiredDialog);
-
     B22:
         UnresolvedCall();
         if (w8 != 0) goto B16;
@@ -747,10 +1361,43 @@ class ScreenGacha
     B24:
         TailCall(Sekai.ScreenManager.PushUIScreen);
 
+    B18:
+        if (x0 == 0) goto B26;
+        if (w8 != 0) goto B7;
+
+    B20:
+        UnresolvedCall();
+        TimeUtility.IsWithinCurrentTime(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B21:
+        TailCall(Sekai.ScreenGacha.ShowGachaExpiredDialog);
+
     B25:
         TailCall(Sekai.ScreenGacha.ShowColorfulPassGachaExpiredDialog);
 
     B26:
+        UnresolvedCall();
+    }
+
+    private void OnClickRateChoiceGachaWishListButton()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<ScreenLayerRateChoiceGachaCardSelect.BootData>(/* … */);
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.ScreenManager.PushUIScreen);
+
+    B6:
         UnresolvedCall();
     }
 
@@ -839,30 +1486,27 @@ class ScreenGacha
     B14:
         if (x0 == 0) goto B24;
         MasterDataManager.GetMasterGiftGachaExchangesByGachaId(/* … */);
-        if (w8 == 0) goto B17;
-        goto B18;
-
-    B17:
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B18:
-        if (x23 != 0) goto B22;
-        if (w9 != 0) goto B21;
+    B27:
+        if (x22 != 0) goto B29;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B21:
+    B28:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
+    B29:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x28 == 0) goto B24;
+        if (x20 == 0) goto B24;
         PreciousGachaGiftSelectDialog.SetUp(/* … */);
         return;
 
@@ -872,7 +1516,7 @@ class ScreenGacha
 
     private void OnClickSpinButtonCell(MasterGachaBehavior master)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -882,13 +1526,16 @@ class ScreenGacha
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+
+    B19:
+        if (x8 == 0) goto B18;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B2;
+        ScreenGacha.IsWishListSelected(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B17;
 
     B2:
         if (x0 == 0) goto B18;
-        // cmp w8, #0
-        if (ArmCondition.LE) goto B9;
-
-    B4:
         _ = MasterGacha.Type;
         // cmp w0, #3
         if (ArmCondition.NE) goto B8;
@@ -901,28 +1548,20 @@ class ScreenGacha
     B8:
         TailCall(Sekai.ScreenGacha.ShowUseCurrencyDialog);
 
-    B9:
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B4;
-        ScreenGacha.IsWishListSelected(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B17;
-        if (x0 != 0) goto B4;
-        goto B18;
+    B17:
+        TailCall(Sekai.ScreenGacha.ShowRemindWishListDialog);
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B15:
+    B21:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B18;
+        if (x21 == 0) goto B18;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
-
-    B17:
-        TailCall(Sekai.ScreenGacha.ShowRemindWishListDialog);
 
     B18:
         UnresolvedCall();
@@ -964,7 +1603,7 @@ class ScreenGacha
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         ScreenLayerWishList.RegistrationOnFinishAPICallback(/* … */);
         return;
 
@@ -979,16 +1618,16 @@ class ScreenGacha
 
     public void SetContentIndex(int index)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.PageCarousel.ChangeCell);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetUp(MasterGachaModel model, GachaAssetMeta meta, int contentIndex)
     {
-        // Async MoveNext: 1800 bytes, 143 blocks, 47 conditional branches.
+        // Async MoveNext: 1868 bytes, 145 blocks, 46 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.AssetBundleNames.GetGachaLogoName x1
@@ -996,6 +1635,7 @@ class ScreenGacha
         // Async call: Sekai.GachaBonusItemReceivableDoubleGauge.Setup x1
         // Async call: Sekai.MasterGachaModel.HasSelectedCardBonus x1
         // Async call: Sekai.MasterGachaModel.get_Id x1
+        // Async call: Sekai.RateChoiceGachaViewData..ctor x1
         // Async call: Sekai.ScreenGacha.ChangeActiveWishListContent x1
         // Async call: Sekai.ScreenGacha.GetEndAtText x1
         // Async call: Sekai.ScreenGacha.SetupGachaCeilItem x1
@@ -1010,11 +1650,11 @@ class ScreenGacha
         // Async call: UnityEngine.Transform.set_localScale x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x2
         // Async call: UnityEngine.UI.RawImage.set_texture x1
-        // Generated implementations: 2, 1812 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1880 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1098,15 +1738,6 @@ class ScreenGacha
         // cmp x0, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B27;
-        _ = UnityEngine.Component.gameObject;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B27;
-        if (x0 == 0) goto B27;
-        UserDataManager.GetUserGiftGachaWishByGachaId(/* … */);
-        if (x20 == 0) goto B27;
-        // cmp x0, #0
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B27;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B27;
         CallIndirect(x9);
@@ -1125,6 +1756,76 @@ class ScreenGacha
         TailCall(UnityEngine.GameObject.SetActive);
 
     B27:
+        UnresolvedCall();
+    }
+
+    private bool ShouldShowSpinButton()
+    {
+        if (x8 == 0) goto B13;
+        // cmp w9, #4
+        if (ArmCondition.EQ) goto B11;
+        // cmp w9, #3
+        if (ArmCondition.EQ) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B10;
+        TailCall(Sekai.ScreenGacha.IsWishListSelected);
+
+    B5:
+        if (x8 == 0) goto B13;
+        if (x9 == 0) goto B13;
+        // cmp w9, #3
+        if (ArmCondition.NE) goto B10;
+        if (x8 == 0) goto B12;
+        // cmp w8, #0
+        return Result();
+
+    B10:
+        return Result();
+
+    B11:
+        TailCall(Sekai.MasterGachaModel.SelectedCharacter);
+
+    B12:
+        return Result();
+
+    B13:
+        UnresolvedCall();
+    }
+
+    private void ShowCharacterUndecidedConfirmDialog()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x22 == 0) goto B10;
+        ScreenManager.Show2ButtonDialog<object>(/* … */);
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        WordingManager.Get(/* … */);
+        if (x8 == 0) goto B10;
+        System.String.Format(/* … */);
+        if (x20 == 0) goto B10;
+        TailCall(Sekai.Common2ButtonDialog.SetMessageBodyText);
+
+    B10:
         UnresolvedCall();
     }
 
@@ -1305,7 +2006,7 @@ class ScreenGacha
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x21 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -1315,7 +2016,7 @@ class ScreenGacha
 
     private void ShowGiftSelectConfirmationDialog(Nullable<int> selectResourceBoxId)
     {
-        // Generated implementations: 3, 640 bytes total.
+        // Generated implementations: 3, 644 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
@@ -1353,12 +2054,13 @@ class ScreenGacha
         if (x0 == 0) goto B27;
         ScreenManager.GetActiveDialog<object>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B8:
+    B31:
         UnresolvedCall();
-        if (w8 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B35;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B27;
@@ -1377,20 +2079,27 @@ class ScreenGacha
         if (x20 == 0) goto B27;
         MasterDataManager.GetMasterResourceBox(/* … */);
         if (x0 == 0) goto B27;
-        if (w8 != 0) goto B17;
+        if (w8 == 0) goto B36;
+        if (x1 != 0) goto B38;
+        goto B18;
+
+    B35:
+        TailCall(Sekai.ScreenGacha.ShowGiftNotSelectConfirmDialog);
+
+    B36:
+        UnresolvedCall();
+        if (x1 != 0) goto B38;
+
+    B18:
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B17:
-        if (x21 != 0) goto B21;
-        if (w9 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
+    B37:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B38:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B23;
@@ -1408,11 +2117,57 @@ class ScreenGacha
         CallIndirect(x9);
         return;
 
-    B26:
-        TailCall(Sekai.ScreenGacha.ShowGiftNotSelectConfirmDialog);
-
     B27:
         UnresolvedCall();
+    }
+
+    private void ShowRateChoiceGachaTutorialSlide(bool isUnreadRateChoiceGachaSlide, bool isUnreadGachaBonusSlide)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w21 == 0) goto B7;
+        if (x8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        if (w20 == 0) goto B11;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        goto B12;
+
+    B7:
+        if (w20 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        TailCall(Sekai.TutorialUtility.ShowTutorialSlideByType);
+
+    B11:
+
+    B12:
+        TutorialUtility.ShowTutorialSlideByType(/* … */);
+        if (x20 == 0) goto B15;
+        if ((w0 & (1UL << 0)) != 0) goto B15;
+        TailJumpIndirect(x2);
+
+    B15:
+        return;
+
+    B16:
+        UnresolvedCall();
+    }
+
+    private void ShowRateChoiceTutorialSlide()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        TailCall(Sekai.TutorialUtility.ShowTutorialSlideByType);
     }
 
     private void ShowRemindWishListDialog()
@@ -1428,14 +2183,14 @@ class ScreenGacha
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B6;
+        if (x23 == 0) goto B6;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -1456,12 +2211,12 @@ class ScreenGacha
     B2:
         UnresolvedCall();
         if (x19 == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B6;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B7;
         goto B8;
 
-    B6:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B8;
 
     B7:
@@ -1483,32 +2238,32 @@ class ScreenGacha
     B11:
         if (x0 == 0) goto B16;
         // cmp w8, w9
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B39;
         GachaUtility.TryGetSpinLimitText(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B39;
         // cmp w8, w9
-        if (ArmCondition.GE) goto B17;
+        if (ArmCondition.GE) goto B39;
         GachaUtility.GetLowerCostThen(/* … */);
-        if (x21 != 0) goto B11;
+        if (x8 != 0) goto B11;
 
     B16:
         UnresolvedCall();
 
-    B17:
+    B39:
         // cmp w8, w9
         if (ArmCondition.NE) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
     B21:
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B24:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -1520,7 +2275,7 @@ class ScreenGacha
         // cmp w8, #1
         goto B30;
 
-    B27:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -1536,7 +2291,7 @@ class ScreenGacha
         _ = MasterGachaBehavior.CostResourceType;
         // cmp w0, #0x3e8
         if (ArmCondition.NE) goto B34;
-        if (w22 != 0) goto B34;
+        if (w23 != 0) goto B34;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         GachaUtility.ShowFreeGachaConfirmDialog(/* … */);
@@ -1576,11 +2331,11 @@ class ScreenGacha
 
     private UniTask Unload(MasterGacha master)
     {
-        // Async MoveNext: 208 bytes, 10 blocks, 6 conditional branches.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 200 bytes, 10 blocks, 5 conditional branches.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1589,16 +2344,29 @@ class ScreenGacha
 
     public UniTask Unload()
     {
-        // Async MoveNext: 1076 bytes, 62 blocks, 28 conditional branches.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1028 bytes, 59 blocks, 25 conditional branches.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+    }
+
+    private void UpdateCharacterSelectBalloon()
+    {
+        if (x0 == 0) goto B4;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B4;
+        MasterGachaModel.SelectedCharacter(/* … */);
+        if (x19 == 0) goto B4;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B4:
+        UnresolvedCall();
     }
 
     private void UpdateColorfulSelectWishListBalloon()
@@ -1674,15 +2442,10 @@ class ScreenGacha
         // cmp w8, #1
         if (ArmCondition.LT) goto B30;
 
-    B9:
-        if (x9 == 0) goto B37;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B13;
-        ScreenGacha.IsWishListSelected(/* … */);
+    B42:
+        ScreenGacha.ShouldShowSpinButton(/* … */);
         if (w0 == 0) goto B34;
-
-    B13:
-        // cmp x27, w8, uxtw
+        // cmp x27, x8
         if (ArmCondition.HS) goto B38;
         GachaUtility.ExistSpinLimit(/* … */);
         if (w0 == 0) goto B20;
@@ -1694,7 +2457,7 @@ class ScreenGacha
         // cmp w8, #2
         if (ArmCondition.LT) goto B20;
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B28;
+        if ((w0 & (1UL << 0)) != 0) goto B44;
 
     B20:
         if (x0 == 0) goto B37;
@@ -1717,9 +2480,9 @@ class ScreenGacha
         if (x0 == 0) goto B37;
         GachaSpinButtonCell.SetUp(/* … */);
 
-    B28:
-        // cmp x27, w8, sxtw
-        if (ArmCondition.LT) goto B9;
+    B44:
+        // cmp x27, x8
+        if (ArmCondition.LT) goto B42;
         goto B34;
 
     B30:

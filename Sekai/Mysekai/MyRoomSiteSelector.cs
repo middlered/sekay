@@ -86,11 +86,11 @@ class MyRoomSiteSelector
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B36;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B15:
-        if (x20 == 0) goto B36;
+    B39:
+        if (x0 == 0) goto B36;
         UnityEngine.Transform.set_localPosition(/* … */);
 
     B17:
@@ -103,11 +103,11 @@ class MyRoomSiteSelector
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B36;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
 
-    B24:
-        if (x20 == 0) goto B36;
+    B43:
+        if (x0 == 0) goto B36;
         UnityEngine.Transform.set_localPosition(/* … */);
 
     B26:
@@ -120,11 +120,11 @@ class MyRoomSiteSelector
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B36;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
 
-    B33:
-        if (x19 == 0) goto B36;
+    B47:
+        if (x0 == 0) goto B36;
         TailCall(UnityEngine.Transform.set_localPosition);
 
     B35:
@@ -170,51 +170,51 @@ class MyRoomSiteSelector
         if (x0 == 0) goto B25;
         if (x8 == 0) goto B25;
         _ = UnityEngine.Component.gameObject;
-        // cmp w21, #1
-        if (ArmCondition.NE) goto B6;
-        goto B9;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B27;
+        goto B29;
 
-    B6:
-        if (w8 != 0) goto B8;
+    B27:
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B8:
+    B28:
         Mysekai.MysekaiUtility.IsReleasedSiteType(/* … */);
 
-    B9:
-        if (x20 == 0) goto B25;
+    B29:
+        if (x0 == 0) goto B25;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B25;
         _ = UnityEngine.Component.gameObject;
-        // cmp w21, #2
-        if (ArmCondition.NE) goto B13;
-        goto B16;
+        // cmp w20, #2
+        if (ArmCondition.NE) goto B32;
+        goto B34;
 
-    B13:
-        if (w8 != 0) goto B15;
+    B32:
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B15:
+    B33:
         Mysekai.MysekaiUtility.IsReleasedSiteType(/* … */);
 
-    B16:
-        if (x20 == 0) goto B25;
+    B34:
+        if (x0 == 0) goto B25;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B25;
         _ = UnityEngine.Component.gameObject;
-        // cmp w21, #3
-        if (ArmCondition.NE) goto B20;
-        goto B23;
+        // cmp w20, #3
+        if (ArmCondition.NE) goto B37;
+        goto B39;
 
-    B20:
-        if (w8 != 0) goto B22;
+    B37:
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B22:
+    B38:
         Mysekai.MysekaiUtility.IsReleasedSiteType(/* … */);
 
-    B23:
-        if (x19 == 0) goto B25;
+    B39:
+        if (x0 == 0) goto B25;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B25:

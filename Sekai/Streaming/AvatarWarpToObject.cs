@@ -87,35 +87,35 @@ class AvatarWarpToObject
         if (x0 == 0) goto B34;
         CallIndirect(x9);
         if (x0 == 0) goto B34;
-        if (x9 == 0) goto B14;
+        if (x9 == 0) goto B36;
 
     B12:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.EQ) goto B39;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B36:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B23;
 
     B15:
         if (x0 == 0) goto B34;
         CallIndirect(x9);
         if (x0 == 0) goto B34;
-        if (x9 == 0) goto B21;
+        if (x9 == 0) goto B38;
 
     B19:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B24;
         if (ArmCondition.NE) goto B19;
 
-    B21:
+    B38:
         UnresolvedCall();
-        goto B25;
+        goto B40;
 
-    B22:
-        CallIndirect(x8);
+    B39:
+        CallIndirect(x9);
         if (x0 != 0) goto B15;
 
     B23:
@@ -123,26 +123,26 @@ class AvatarWarpToObject
 
     B24:
 
-    B25:
-        CallIndirect(x8);
+    B40:
+        CallIndirect(x9);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B34;
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B34;
-        if (x9 == 0) goto B31;
+        if (x9 == 0) goto B42;
 
     B29:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B29;
 
-    B31:
+    B42:
         UnresolvedCall();
-        goto B33;
+        goto B43;
 
     B32:
 
-    B33:
+    B43:
         TailJumpIndirect(x2);
 
     B34:

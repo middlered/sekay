@@ -10,10 +10,10 @@ class AnimatorExtensions
         // Async call: Sekai.Extensions.AnimatorExtensions.WaitUntilEndStateAsync x1
         // Async call: UnityEngine.Animator.CrossFadeInFixedTime x1
         // Generated implementations: 2, 824 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -62,16 +62,16 @@ class AnimatorExtensions
 
     public static UniTask PlayAsync(Animator self, string stateName, CancellationToken ctx, bool skipAnimationOnCancel = false)
     {
-        // Async MoveNext: 1224 bytes, 73 blocks, 32 conditional branches.
+        // Async MoveNext: 1192 bytes, 70 blocks, 29 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlaySkip x1
         // Async call: Sekai.Extensions.AnimatorExtensions.WaitUntilEndStateAsync x1
         // Async call: UnityEngine.Animator.Play x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1236 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1204 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -89,10 +89,10 @@ class AnimatorExtensions
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Animator.Play x2
         // Generated implementations: 2, 928 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -124,7 +124,7 @@ class AnimatorExtensions
 
     private static UniTask WaitUntilEndStateAsync(Animator self, string stateName, CancellationToken ctx)
     {
-        // Async MoveNext: 2100 bytes, 134 blocks, 55 conditional branches.
+        // Async MoveNext: 2020 bytes, 128 blocks, 49 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
@@ -133,11 +133,11 @@ class AnimatorExtensions
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Animator.Update x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 4, 2600 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2504 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

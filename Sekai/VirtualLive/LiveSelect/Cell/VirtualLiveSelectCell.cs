@@ -15,22 +15,22 @@ class VirtualLiveSelectCell
 
     protected void OnLongPress()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public override void Setup(VirtualLiveSelectData.Setting setting, PhotonCCUStatus photonCcuStatus, Action<VirtualLiveSelectData.Setting> clickAction, Action<VirtualLiveSelectData.Setting> infoAction, Action<VirtualLiveSelectData.Setting> createRoomAction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -41,7 +41,8 @@ class VirtualLiveSelectCell
 
     B4:
         if (x8 == 0) goto B7;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         System.String.Concat(/* … */);
         goto B8;
 
@@ -74,18 +75,18 @@ class VirtualLiveSelectCell
         if (x0 == 0) goto B36;
         UI.CustomTextMesh.SetActive(/* … */);
         if (x21 == 0) goto B36;
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B20:
+    B39:
         VirtualLiveUtility.GetUntilTimeText(/* … */);
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 == 0) goto B23;
+        if (w9 == 0) goto B41;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B24;
         goto B27;
 
-    B23:
+    B41:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B27;

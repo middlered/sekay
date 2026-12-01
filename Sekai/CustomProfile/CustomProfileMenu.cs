@@ -10,7 +10,7 @@ class CustomProfileMenu
 
     private void Close()
     {
-        // Generated implementations: 7, 212 bytes total.
+        // Generated implementations: 7, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -85,7 +85,7 @@ class CustomProfileMenu
 
     private void Open()
     {
-        // Generated implementations: 7, 216 bytes total.
+        // Generated implementations: 7, 204 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -209,7 +209,7 @@ class CustomProfileMenu
 
     public void Setup()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -228,28 +228,28 @@ class CustomProfileMenu
 
     public Button.ButtonClickedEvent get_CleanButtonEvent()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_ExportImageButtonEvent()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_PreviewButtonEvent()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

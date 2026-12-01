@@ -32,10 +32,10 @@ class StampMissionEndAtNode
         if (x0 == 0) goto B30;
         UI.CustomTextMesh.SetDefaultFontEB(/* … */);
         // cmp w21, #0
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B9:
+    B35:
         TimeUtility.TimestampToDateTime(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B11;

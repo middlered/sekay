@@ -71,13 +71,13 @@ class Bloom.BloomTextureInfo
         // cmp w10, #4
         if (ArmCondition.LS) goto B163;
         // cmp w13, #1
-        if (ArmCondition.LS) goto B163;
-        // cmp w10, #5
-        if (ArmCondition.LS) goto B163;
-        // cmp w10, #6
         if (ArmCondition.EQ) goto B163;
-        // cmp w10, #7
+        // cmp w10, #5
+        if (ArmCondition.EQ) goto B163;
+        // cmp w10, #6
         if (ArmCondition.LS) goto B163;
+        // cmp w10, #7
+        if (ArmCondition.EQ) goto B163;
         // cmp w12, #4
         if (ArmCondition.LS) goto B163;
         // cmp w12, #5
@@ -187,11 +187,11 @@ class Bloom.BloomTextureInfo
         if (x9 == 0) goto B164;
         // cmp w10, #1
         if (ArmCondition.LT) goto B162;
-        if (x8 == 0) goto B164;
-        // cmp x13, x11
-        // cmp x15, x17
+        if (x13 == 0) goto B164;
+        // cmp x14, x11
+        // cmp x16, x0
         if (ArmCondition.LO) goto B96;
-        // cmp x15, #0x20
+        // cmp x16, #0x20
         if (ArmCondition.LO) goto B96;
 
     B95:
@@ -199,157 +199,112 @@ class Bloom.BloomTextureInfo
 
     B96:
 
-    B97:
-        if (x14 == 0) goto B163;
-        if (x15 != 0) goto B97;
-        // cmp x15, x13
+    B176:
+        if (x15 == 0) goto B163;
+        if (x16 != 0) goto B176;
+        // cmp x15, x14
         // cmp x16, #0xc
-        if (ArmCondition.LO) goto B105;
-        // cmp w15, w10
-        if (ArmCondition.LT) goto B105;
-        // cmp x14, #0x20
-        if (ArmCondition.HS) goto B103;
-        goto B105;
+        if (ArmCondition.HS) goto B218;
 
-    B103:
+    B179:
 
-    B104:
-        if (ArmCondition.NE) goto B104;
+    B180:
 
-    B105:
-        // cmp x12, x11
+    B181:
+        if (x15 == 0) goto B163;
+        if (ArmCondition.NE) goto B181;
+        // cmp x16, x14
+        // cmp x0, #0xc
+        if (ArmCondition.LO) goto B185;
+        // cmp w1, w17
+        if (ArmCondition.LT) goto B185;
+        // cmp x17, #0x20
+        if (ArmCondition.HS) goto B224;
 
-    B106:
-        if (x14 == 0) goto B163;
-        if (ArmCondition.NE) goto B106;
-        // cmp x15, x13
-        // cmp x17, #0x10
-        if (ArmCondition.LO) goto B114;
-        // cmp w0, w16
-        if (ArmCondition.LT) goto B111;
+    B185:
+
+    B186:
+        // cmp x15, x11
+
+    B187:
+        if (x15 == 0) goto B163;
+        if (ArmCondition.NE) goto B187;
+        // cmp x16, x14
+        // cmp x16, #0xc
+        if (ArmCondition.LO) goto B191;
+        // cmp w0, w17
+        if (ArmCondition.LT) goto B191;
+        // cmp x0, #0x20
+        if (ArmCondition.HS) goto B227;
+
+    B191:
+
+    B192:
+        // cmp x15, x11
+
+    B193:
+        if (x15 == 0) goto B163;
+        if (ArmCondition.NE) goto B193;
+        // cmp x16, x14
+        // cmp x0, #0xc
+        if (ArmCondition.LO) goto B197;
+        // cmp w1, w17
+        if (ArmCondition.LT) goto B197;
+        // cmp x17, #0x20
+        if (ArmCondition.HS) goto B230;
+
+    B197:
+
+    B198:
+        // cmp x15, x11
+
+    B199:
+        if (x15 == 0) goto B163;
+        if (ArmCondition.NE) goto B199;
+        // cmp x16, x14
+        // cmp x16, #0xc
+        if (ArmCondition.LO) goto B203;
+        // cmp w0, w17
+        if (ArmCondition.LT) goto B203;
+        // cmp x0, #0x20
+        if (ArmCondition.HS) goto B233;
+
+    B203:
+
+    B204:
+        // cmp x15, x11
+
+    B205:
+        if (x15 == 0) goto B163;
+        if (ArmCondition.NE) goto B205;
+        // cmp x16, x14
+        // cmp x0, #0xc
+        if (ArmCondition.LO) goto B209;
+        // cmp w17, w16
+        if (ArmCondition.LT) goto B209;
         // cmp x16, #0x20
-        if (ArmCondition.HS) goto B112;
-
-    B111:
-        goto B114;
-
-    B112:
-
-    B113:
-        if (ArmCondition.NE) goto B113;
-
-    B114:
-        // cmp x14, x11
-
-    B115:
-        if (x14 == 0) goto B163;
-        if (ArmCondition.NE) goto B115;
-        // cmp x16, x13
-        // cmp x17, #0x10
-        if (ArmCondition.LO) goto B123;
-        // cmp w16, w15
-        if (ArmCondition.LT) goto B120;
-        // cmp x15, #0x20
-        if (ArmCondition.HS) goto B121;
-
-    B120:
-        goto B123;
-
-    B121:
-
-    B122:
-        if (ArmCondition.NE) goto B122;
-
-    B123:
-        // cmp x14, x11
-
-    B124:
-        if (x14 == 0) goto B163;
-        if (ArmCondition.NE) goto B124;
-        // cmp x15, x13
-        // cmp x17, #0x10
-        if (ArmCondition.LO) goto B132;
-        // cmp w0, w16
-        if (ArmCondition.LT) goto B129;
-        // cmp x16, #0x20
-        if (ArmCondition.HS) goto B130;
-
-    B129:
-        goto B132;
-
-    B130:
-
-    B131:
-        if (ArmCondition.NE) goto B131;
-
-    B132:
-        // cmp x14, x11
-
-    B133:
-        if (x14 == 0) goto B163;
-        if (ArmCondition.NE) goto B133;
-        // cmp x16, x13
-        // cmp x17, #0x10
-        if (ArmCondition.LO) goto B141;
-        // cmp w16, w15
-        if (ArmCondition.LT) goto B138;
-        // cmp x15, #0x20
-        if (ArmCondition.HS) goto B139;
-
-    B138:
-        goto B141;
-
-    B139:
-
-    B140:
-        if (ArmCondition.NE) goto B140;
-
-    B141:
-        // cmp x14, x11
-
-    B142:
-        if (x14 == 0) goto B163;
-        if (ArmCondition.NE) goto B142;
-        // cmp x16, x13
-        // cmp x17, #0x10
-        if (ArmCondition.LO) goto B150;
-        // cmp w16, w15
-        if (ArmCondition.LT) goto B147;
-        // cmp x15, #0x20
         if (ArmCondition.HS) goto B148;
 
-    B147:
-        goto B150;
+    B209:
 
-    B148:
+    B210:
+        // cmp x15, x11
 
-    B149:
-        if (ArmCondition.NE) goto B149;
+    B211:
+        if (x15 == 0) goto B163;
+        if (x17 != 0) goto B211;
+        // cmp x16, x14
+        // cmp x16, #0xc
+        if (ArmCondition.LO) goto B216;
+        // cmp w17, w14
+        if (ArmCondition.LT) goto B216;
+        // cmp x13, #0x20
+        if (ArmCondition.HS) goto B238;
 
-    B150:
-        // cmp x14, x11
+    B216:
 
-    B151:
-        if (x14 == 0) goto B163;
-        if (x16 != 0) goto B151;
-        // cmp x16, x13
-        // cmp x16, #0x10
-        if (ArmCondition.LO) goto B159;
-        // cmp w15, w13
-        if (ArmCondition.LT) goto B156;
-        // cmp x15, #0x20
-        if (ArmCondition.HS) goto B157;
-
-    B156:
-        goto B159;
-
-    B157:
-
-    B158:
-        if (ArmCondition.NE) goto B158;
-
-    B159:
-        // cmp x14, x11
+    B217:
+        // cmp x15, x11
 
     B160:
         if (x11 == 0) goto B163;
@@ -357,6 +312,53 @@ class Bloom.BloomTextureInfo
 
     B162:
         return Result();
+
+    B218:
+        // cmp w17, w10
+        if (ArmCondition.LT) goto B180;
+        if (x17 != 0) goto B180;
+        // cmp x15, #0x20
+        if (ArmCondition.LO) goto B179;
+
+    B222:
+        if (ArmCondition.NE) goto B222;
+        goto B180;
+
+    B224:
+
+    B225:
+        if (ArmCondition.NE) goto B225;
+        goto B186;
+
+    B227:
+
+    B228:
+        if (ArmCondition.NE) goto B228;
+        goto B192;
+
+    B230:
+
+    B231:
+        if (ArmCondition.NE) goto B231;
+        goto B198;
+
+    B233:
+
+    B234:
+        if (ArmCondition.NE) goto B234;
+        goto B204;
+
+    B148:
+
+    B236:
+        if (ArmCondition.NE) goto B236;
+        goto B210;
+
+    B238:
+
+    B239:
+        if (ArmCondition.NE) goto B239;
+        goto B217;
 
     B163:
         UnresolvedCall();

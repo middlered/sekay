@@ -112,7 +112,6 @@ class MusicVideoSelectListCell
         MusicSelectListCell.Setup(/* … */);
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B8;
-        // cmp w8, #0
         UIPartsMusicCollaborationRibbon.set_Lock(/* … */);
         return;
 

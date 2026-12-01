@@ -21,10 +21,10 @@ class ScreenLayerCustomProfileViewer
         // Async call: UnityEngine.Object.Destroy x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Generated implementations: 2, 1652 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -226,7 +226,7 @@ class ScreenLayerCustomProfileViewer
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B70;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B75;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
 
     B75:
@@ -236,8 +236,8 @@ class ScreenLayerCustomProfileViewer
         if (x0 == 0) goto B70;
         _ = UnityEngine.RectTransform.rect;
         // fcmp s2, s0
-        if (ArmCondition.PL) goto B83;
-        if (w8 != 0) goto B125;
+        if (ArmCondition.PL) goto B132;
+        if ((w8 & (1UL << 0)) != 0) goto B125;
         UnresolvedCall();
 
     B125:
@@ -248,8 +248,8 @@ class ScreenLayerCustomProfileViewer
         _ = UnityEngine.RectTransform.rect;
         goto B88;
 
-    B83:
-        if (w8 != 0) goto B85;
+    B132:
+        if ((w8 & (1UL << 0)) != 0) goto B85;
         UnresolvedCall();
 
     B85:
@@ -341,7 +341,7 @@ class ScreenLayerCustomProfileViewer
 
     private IEnumerator OnBuildCoroutine(ProfileCardGroup source)
     {
-        // Generated implementations: 6, 1848 bytes total.
+        // Generated implementations: 6, 1892 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -355,7 +355,7 @@ class ScreenLayerCustomProfileViewer
 
     private IEnumerator OnBuiltCardUnitCoroutine(int index, ProfileCardData profileCard)
     {
-        // Generated implementations: 8, 2476 bytes total.
+        // Generated implementations: 8, 2508 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -387,7 +387,7 @@ class ScreenLayerCustomProfileViewer
 
     protected override void OnExited()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -403,25 +403,25 @@ class ScreenLayerCustomProfileViewer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B57:
         UnityEngine.MonoBehaviour.StopAllCoroutines(/* … */);
-        if (x20 == 0) goto B48;
-        goto B5;
+        if (x0 == 0) goto B48;
+        goto B59;
 
-    B4:
+    B58:
         UnityEngine.Object.Destroy(/* … */);
-        if (x20 == 0) goto B48;
+        if (x0 == 0) goto B48;
 
-    B5:
-        // cmp w21, w8
-        if (ArmCondition.GE) goto B9;
+    B59:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B61;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B48;
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B58;
         UnresolvedCall();
-        goto B4;
+        goto B58;
 
-    B9:
+    B61:
         UnresolvedCall();
         if (w0 == 0) goto B12;
         // cmp w2, #1
@@ -435,20 +435,20 @@ class ScreenLayerCustomProfileViewer
         if (x0 == 0) goto B48;
         DynamicAtlasStudio.Release(/* … */);
         if (x8 == 0) goto B48;
-        goto B17;
+        goto B63;
 
-    B16:
+    B62:
         UnityEngine.Object.Destroy(/* … */);
         if (x8 == 0) goto B48;
 
-    B17:
-        // cmp w21, w9
+    B63:
+        // cmp w20, w9
         if (ArmCondition.GE) goto B21;
         if (x0 == 0) goto B48;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B62;
         UnresolvedCall();
-        goto B16;
+        goto B62;
 
     B21:
         if (x0 == 0) goto B48;
@@ -461,12 +461,12 @@ class ScreenLayerCustomProfileViewer
     B24:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B29;
         goto B30;
 
-    B28:
+    B66:
         if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B29:
@@ -475,12 +475,12 @@ class ScreenLayerCustomProfileViewer
     B30:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B33;
+        if ((w9 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B34;
         goto B35;
 
-    B33:
+    B67:
         if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B34:
@@ -511,10 +511,10 @@ class ScreenLayerCustomProfileViewer
         UnresolvedCall();
         UnresolvedCall();
         if (x8 != 0) goto B46;
-        if ((w8 & (1UL << 0)) != 0) goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
 
-    B45:
+    B69:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -531,21 +531,21 @@ class ScreenLayerCustomProfileViewer
 
     B49:
         UnresolvedCall();
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
 
-    B53:
+    B70:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B56;
+        if (ArmCondition.NE) goto B73;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B39;
         UnresolvedCall();
 
-    B56:
+    B73:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -574,7 +574,7 @@ class ScreenLayerCustomProfileViewer
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 8, 1128 bytes total.
+        // Generated implementations: 8, 1132 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -740,12 +740,12 @@ class ScreenLayerCustomProfileViewer
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B23;
         _ = UnityEngine.Transform.parent;
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B26;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B15;
         goto B18;
 
-    B14:
+    B26:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B18;
@@ -759,11 +759,11 @@ class ScreenLayerCustomProfileViewer
     B18:
         if (x0 == 0) goto B23;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B21:
-        if (x19 == 0) goto B23;
+    B29:
+        if (x0 == 0) goto B23;
         UnityEngine.Transform.set_localScale(/* … */);
         return Result();
 
@@ -821,17 +821,20 @@ class ScreenLayerCustomProfileViewer
     B2:
         if (x8 == 0) goto B20;
         // cmp w9, w20
-        if (ArmCondition.LS) goto B22;
+        if (ArmCondition.LS) goto B21;
         if (x9 == 0) goto B20;
         goto B7;
 
+    B23:
+        UnityEngine.GameObject.SetActive(/* … */);
+
     B6:
-        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B25;
 
     B7:
         // cmp w9, w20
-        if (ArmCondition.LS) goto B22;
-        if (x0 == 0) goto B21;
+        if (ArmCondition.LS) goto B21;
+        if (x0 == 0) goto B25;
         // cmp w22, w8
         if (ArmCondition.GE) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -846,24 +849,22 @@ class ScreenLayerCustomProfileViewer
         if ((w0 & (1UL << 0)) != 0) goto B6;
 
     B14:
-        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B25;
         // cmp w9, w20
-        if (ArmCondition.LS) goto B22;
-        if (x0 == 0) goto B21;
+        if (ArmCondition.LS) goto B21;
+        if (x0 == 0) goto B25;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B25;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B21;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B6;
+        if (x0 != 0) goto B23;
+
+    B25:
+        UnresolvedCall();
 
     B20:
         return;
 
     B21:
-        UnresolvedCall();
-
-    B22:
         UnresolvedCall();
     }
 

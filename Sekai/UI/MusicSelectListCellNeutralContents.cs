@@ -67,20 +67,20 @@ class MusicSelectListCellNeutralContents
 
     private void LoadMusicJacket(MysekaiMusicRecordModel data)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.UI.MusicSelectListCellNeutralContents.LoadMusicJacket);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void LoadMusicJacket(string assetBundleName, string fileName)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B12;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B11:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 == 0) goto B9;
@@ -93,11 +93,11 @@ class MusicSelectListCellNeutralContents
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B11;
 
-    B7:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -113,22 +113,13 @@ class MusicSelectListCellNeutralContents
 
     private void Lock(bool isLock)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B2:
-        if ((w19 & (1UL << 0)) == 0) goto B6;
-        if (w8 != 0) goto B5;
+    B19:
+        // cmp w19, #0
+        if (w9 != 0) goto B9;
         UnresolvedCall();
-
-    B5:
-        goto B9;
-
-    B6:
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
 
     B9:
         if (x21 == 0) goto B17;
@@ -216,7 +207,8 @@ class MusicSelectListCellNeutralContents
     public override void Setup(MusicSelectCellBase.ViewData viewData, MusicDifficulty difficulty, MusicSelect.CellViewMode cellViewMode = (MusicSelect.CellViewMode)0)
     {
         UI.MusicSelectListCellContentsBase.Setup(/* … */);
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;
@@ -248,10 +240,10 @@ class MusicSelectListCellNeutralContents
 
     public void UpdateViewData(MusicSelectCellBase.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
         if (x8 == 0) goto B14;
         UnresolvedCall();

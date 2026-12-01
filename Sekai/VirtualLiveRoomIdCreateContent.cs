@@ -86,17 +86,21 @@ class VirtualLiveRoomIdCreateContent
 
     private void OnCancelConnectDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B13;
+
+    B11:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
         goto B8;
 
-    B5:
+    B12:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B11;
+
+    B13:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B8;
@@ -143,10 +147,10 @@ class VirtualLiveRoomIdCreateContent
         RoomIDCopyCompleteSubWindowDialog.Create(/* … */);
         if (x0 == 0) goto B8;
         CallIndirect(x9);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         UnityEngine.GUIUtility.set_systemCopyBuffer(/* … */);
         if (x0 == 0) goto B8;
         CallIndirect(x9);
@@ -159,7 +163,7 @@ class VirtualLiveRoomIdCreateContent
 
     private void OnClickCreate()
     {
-        // Generated implementations: 1, 304 bytes total.
+        // Generated implementations: 1, 296 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -367,14 +371,14 @@ class VirtualLiveRoomIdCreateContent
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B12:
+    B28:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B27;
+        if (x21 == 0) goto B27;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B19;
         if ((w8 & (1UL << 0)) == 0) goto B20;
@@ -531,10 +535,7 @@ class VirtualLiveRoomIdCreateContent
         CallConstructor<VirtualLive.MatchingOrganizer>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B38;
-        if (x25 == 0) goto B27;
-        goto B29;
-
-    B27:
+        if (x25 != 0) goto B29;
         if (x24 == 0) goto B41;
 
     B29:

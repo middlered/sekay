@@ -11,7 +11,7 @@ class LightBehaviour
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B17;
         if (w8 != 0) goto B11;
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -29,7 +29,7 @@ class LightBehaviour
         UnresolvedCall();
         goto B13;
 
-    B10:
+    B17:
         TailCall(Sekai.MCTimeline.LightBehaviour.UpdateCharacterLight);
 
     B11:

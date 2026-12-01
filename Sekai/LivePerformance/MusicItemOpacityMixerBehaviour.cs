@@ -10,18 +10,18 @@ class MusicItemOpacityMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B30;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B23;
 
-    B5:
+    B30:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B23;
@@ -75,12 +75,12 @@ class MusicItemOpacityMixerBehaviour
 
     public void Setup(MusicItemModel musicItemModel, PlayableDirector director, TimelineClip[] clips)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

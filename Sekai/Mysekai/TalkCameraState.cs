@@ -43,7 +43,7 @@ class TalkCameraState
 
     private Vector3 CalcCenterPos(Transform[] targets)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -82,12 +82,12 @@ class TalkCameraState
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -120,23 +120,23 @@ class TalkCameraState
 
     B18:
         UnresolvedCall();
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
 
-    B24:
+    B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B27:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -168,16 +168,16 @@ class TalkCameraState
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B29;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B13:
-        if (w8 != 0) goto B15;
+    B31:
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B15:
+    B32:
         // fcmp s0, s2
-        if (ArmCondition.MI) goto B19;
+        if (ArmCondition.MI) goto B33;
         // fcmp s0, s1
         // fcmp s0, s2
         if (w8 != 0) goto B18;
@@ -186,8 +186,8 @@ class TalkCameraState
     B18:
         UnresolvedCall();
 
-    B19:
-        // fcmp s11, #0.0
+    B33:
+        // fcmp s9, s11
         if (x8 == 0) goto B29;
         if (x8 == 0) goto B29;
         // fcmp s8, #0.0
@@ -213,14 +213,15 @@ class TalkCameraState
 
     public override void OnDrag(Vector2 pos, Vector2 delta)
     {
-        if (w8 == 0) goto B3;
-        if (x0 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.Mysekai.FieldCamera.UpdateAngle);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -243,7 +244,7 @@ class TalkCameraState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B7:
@@ -267,7 +268,7 @@ class TalkCameraState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B6:
@@ -276,11 +277,12 @@ class TalkCameraState
 
     public override void OnPinch(float distance)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B15;
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
         Mysekai.FieldCameraStateBase.AddDistance(/* … */);
         if (x8 == 0) goto B16;
         if (x8 == 0) goto B16;
@@ -309,7 +311,7 @@ class TalkCameraState
 
     B14:
 
-    B15:
+    B19:
         return;
 
     B16:
@@ -323,11 +325,12 @@ class TalkCameraState
 
     public void OnUpdate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B13;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x0 == 0) goto B14;
         Mysekai.FieldCamera.UpdatePosition(/* … */);
         if (x8 == 0) goto B14;
@@ -373,12 +376,12 @@ class TalkCameraState
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -496,12 +499,16 @@ class TalkCameraState
         if (ArmCondition.HS) goto B47;
         if (x0 == 0) goto B46;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B33;
-        if (w8 == 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
+        UnresolvedCall();
+
+    B52:
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
 
     B26:
         // fcmp s0, s1
-        if (ArmCondition.MI) goto B30;
+        if (ArmCondition.MI) goto B54;
         // fcmp s0, s1
         // fcmp s0, s2
         if (w8 != 0) goto B29;
@@ -510,21 +517,13 @@ class TalkCameraState
     B29:
         UnresolvedCall();
 
-    B30:
-        // fcmp s0, #0.0
+    B54:
+        // fcmp s0, s1
         // fcmp s1, s2
         if (ArmCondition.MI) goto B14;
         // fcmp s1, s2
         if (ArmCondition.GT) goto B14;
         goto B16;
-
-    B33:
-        UnresolvedCall();
-        if (w8 != 0) goto B26;
-
-    B34:
-        UnresolvedCall();
-        goto B26;
 
     B35:
         UnresolvedCall();
@@ -562,7 +561,7 @@ class TalkCameraState
 
     private void ShowTalkCamera(MysekaiEventDataBase mysekaiEventDataBase)
     {
-        // Generated implementations: 2, 160 bytes total.
+        // Generated implementations: 2, 156 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -597,12 +596,12 @@ class TalkCameraState
         // cmp x9, x8
         UnresolvedCall();
         if (x8 != 0) goto B12;
-        goto B64;
+        goto B82;
 
     B8:
         UnresolvedCall();
         if (x8 != 0) goto B12;
-        goto B64;
+        goto B82;
 
     B10:
         // cmp x10, x8
@@ -611,7 +610,7 @@ class TalkCameraState
 
     B11:
         UnresolvedCall();
-        if (x8 == 0) goto B64;
+        if (x8 == 0) goto B82;
 
     B12:
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
@@ -651,7 +650,7 @@ class TalkCameraState
         UnresolvedCall();
         CallIndirect(x8);
         // cmp w0, #3
-        if (ArmCondition.GE) goto B36;
+        if (ArmCondition.GE) goto B71;
 
     B29:
         if (x9 == 0) goto B33;
@@ -673,12 +672,26 @@ class TalkCameraState
         // cmp w0, #3
         if (ArmCondition.LT) goto B29;
 
-    B36:
+    B71:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        Mysekai.TalkCameraState.CalcCenterPos(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B73;
+        UnresolvedCall();
+
+    B73:
+        if (x21 == 0) goto B69;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B78;
+
+    B76:
+        if (x0 == 0) goto B69;
+        _ = UnityEngine.Transform.position;
+        // cmp x22, w8, sxtw
+        if (ArmCondition.LT) goto B76;
+
+    B78:
         goto B40;
 
     B37:
@@ -700,16 +713,16 @@ class TalkCameraState
         if (x21 == 0) goto B69;
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B50;
-        if (x9 == 0) goto B48;
+        if (x9 == 0) goto B80;
 
     B46:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B59;
+        if (ArmCondition.EQ) goto B81;
         if (ArmCondition.NE) goto B46;
 
-    B48:
+    B80:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B60;
         goto B69;
 
@@ -736,10 +749,10 @@ class TalkCameraState
 
     B58:
         CP.LogUtility.LogError(/* … */);
-        goto B64;
+        goto B82;
 
-    B59:
-        CallIndirect(x8);
+    B81:
+        CallIndirect(x9);
         if (x0 == 0) goto B69;
 
     B60:
@@ -751,7 +764,7 @@ class TalkCameraState
         CallConstructor<System.Action>(/* … */);
         Mysekai.FieldCameraStateBase.DoTweenCameraSetting(/* … */);
 
-    B64:
+    B82:
         return;
 
     B65:
@@ -802,25 +815,25 @@ class TalkCameraState
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B64;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        // fcmp s0, s1
-        if (ArmCondition.LE) goto B18;
-        if (w8 != 0) goto B22;
-        goto B21;
-
-    B18:
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B68;
+        UnresolvedCall();
+
+    B68:
+        // fcmp s0, s1
+        if (ArmCondition.LE) goto B71;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        goto B22;
+
+    B71:
+        if ((w8 & (1UL << 0)) != 0) goto B73;
+        UnresolvedCall();
+
+    B73:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
 
     B21:
         UnresolvedCall();
@@ -831,14 +844,14 @@ class TalkCameraState
 
     B24:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B26;
+        if (ArmCondition.LE) goto B74;
         goto B29;
 
-    B26:
-        if (w8 != 0) goto B28;
+    B74:
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
 
-    B28:
+    B75:
 
     B29:
         UnresolvedCall();
@@ -852,7 +865,7 @@ class TalkCameraState
         if (x21 == 0) goto B64;
         // cmp w8, #1
         if (ArmCondition.LT) goto B65;
-        goto B37;
+        goto B76;
 
     B35:
         UnresolvedCall();
@@ -861,14 +874,14 @@ class TalkCameraState
         // cmp x23, x8
         if (ArmCondition.GE) goto B65;
 
-    B37:
+    B76:
         _ = UnityEngine.RaycastHit.collider;
-        if (w8 == 0) goto B40;
+        if (w9 == 0) goto B78;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B36;
         goto B41;
 
-    B40:
+    B78:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B36;
@@ -908,7 +921,7 @@ class TalkCameraState
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B64;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B59;
+        if ((w8 & (1UL << 0)) == 0) goto B59;
         if (w8 == 0) goto B60;
 
     B57:

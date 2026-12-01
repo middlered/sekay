@@ -48,12 +48,12 @@ class MysekaiHousingCompetitionScreenShotService
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -62,12 +62,12 @@ class MysekaiHousingCompetitionScreenShotService
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B54:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -86,12 +86,12 @@ class MysekaiHousingCompetitionScreenShotService
     B18:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -178,7 +178,7 @@ class MysekaiHousingCompetitionScreenShotService
 
     public UniTask<Dictionary<MysekaiSiteType, List<Texture2D>>> CreateScreenShotList(CancellationToken token)
     {
-        // Async MoveNext: 6228 bytes, 373 blocks, 145 conditional branches.
+        // Async MoveNext: 6068 bytes, 364 blocks, 136 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x8
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x2
@@ -206,17 +206,17 @@ class MysekaiHousingCompetitionScreenShotService
         // Async call: System.OperationCanceledException..ctor x1
         // Async call: System.String.Format x2
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 2, 6320 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 6160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -250,12 +250,12 @@ class MysekaiHousingCompetitionScreenShotService
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -272,12 +272,12 @@ class MysekaiHousingCompetitionScreenShotService
         goto B6;
 
     B15:
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -453,23 +453,23 @@ class MysekaiHousingCompetitionScreenShotService
 
     B46:
         UnresolvedCall();
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
 
-    B53:
+    B58:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B60;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B32;
         goto B39;
 
-    B57:
+    B60:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -485,18 +485,18 @@ class MysekaiHousingCompetitionScreenShotService
         if (x0 == 0) goto B10;
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B10;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B12;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B13;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B12:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B9:
+    B13:
         TailJumpIndirect(x2);
 
     B10:
@@ -523,12 +523,12 @@ class MysekaiHousingCompetitionScreenShotService
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -659,7 +659,7 @@ class MysekaiHousingCompetitionScreenShotService
     B19:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if (x20 == 0) goto B44;
+        if (x20 == 0) goto B43;
         if (x9 == 0) goto B25;
 
     B23:
@@ -677,7 +677,7 @@ class MysekaiHousingCompetitionScreenShotService
         CallIndirect(x8);
         if (x0 == 0) goto B42;
         _ = Mysekai.PlayerAvatarPresenter.UserId;
-        if (x19 == 0) goto B43;
+        if (x19 == 0) goto B44;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
         Mysekai.PlayerAvatarPresenter.SetVisible(/* … */);
@@ -729,24 +729,24 @@ class MysekaiHousingCompetitionScreenShotService
 
     B47:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
 
-    B55:
+    B60:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B32;
         goto B39;
 
-    B59:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -754,16 +754,16 @@ class MysekaiHousingCompetitionScreenShotService
 
     private UniTask RestoreSiteAsync(int currentSiteId, int currentPhenomenaId, int prevSiteId, int prevPhenomenaId)
     {
-        // Async MoveNext: 1116 bytes, 70 blocks, 31 conditional branches.
+        // Async MoveNext: 1060 bytes, 67 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.Service.MysekaiHousingCompetitionScreenShotService.ShowSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: Sekai.Mysekai.SiteEnvironmentManager.CrossFade x1
-        // Generated implementations: 2, 1128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -791,12 +791,12 @@ class MysekaiHousingCompetitionScreenShotService
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -927,7 +927,7 @@ class MysekaiHousingCompetitionScreenShotService
     B19:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if (x20 == 0) goto B44;
+        if (x20 == 0) goto B43;
         if (x9 == 0) goto B25;
 
     B23:
@@ -945,7 +945,7 @@ class MysekaiHousingCompetitionScreenShotService
         CallIndirect(x8);
         if (x0 == 0) goto B42;
         _ = Mysekai.PlayerAvatarPresenter.UserId;
-        if (x19 == 0) goto B43;
+        if (x19 == 0) goto B44;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
         Mysekai.PlayerAvatarPresenter.SetVisible(/* … */);
@@ -997,24 +997,24 @@ class MysekaiHousingCompetitionScreenShotService
 
     B47:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
 
-    B55:
+    B60:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B32;
         goto B39;
 
-    B59:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1030,18 +1030,18 @@ class MysekaiHousingCompetitionScreenShotService
         if (x0 == 0) goto B10;
         Mysekai.Site.SiteManager.GetSite(/* … */);
         if (x0 == 0) goto B10;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B12;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B13;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B12:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B9:
+    B13:
         TailJumpIndirect(x2);
 
     B10:
@@ -1065,7 +1065,7 @@ class MysekaiHousingCompetitionScreenShotService
 
     private UniTask TakeScreenShotAsync(Camera camera, Dictionary<MysekaiSiteType, List<Texture2D>> siteTypeToScreenShotDic, int prevSiteId, int prevPhenomenaId, CancellationToken token, int currentPhenomenaId, int currentSiteId, HashSet<string> visibleUserIdList, HashSet<MysekaiUniqueID> visibleNpcUniqueIDList, MysekaiSiteType siteType)
     {
-        // Async MoveNext: 2480 bytes, 135 blocks, 45 conditional branches.
+        // Async MoveNext: 2468 bytes, 134 blocks, 44 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
@@ -1090,11 +1090,11 @@ class MysekaiHousingCompetitionScreenShotService
         // Async call: UnityEngine.Camera.set_renderingPath x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 2, 2492 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2480 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -55,7 +55,7 @@ class GeneralTalkCategoryMysekaiPageModel
 
     private GeneralTalkCategoryMysekaiPageCellData[] CreateCellDataArray(IEnumerable<CharacterArchiveMysekaiCharacterTalkData> characterTalks, IReadOnlyDictionary<int, Character2DModel> character2DModels)
     {
-        // Generated implementations: 2, 148 bytes total.
+        // Generated implementations: 2, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -195,84 +195,84 @@ class GeneralTalkCategoryMysekaiPageModel
         if (x8 == 0) goto B40;
         // cmp w9, #1
         if (ArmCondition.NE) goto B12;
-        if (w8 == 0) goto B15;
-        if (x20 != 0) goto B19;
+        if (w8 == 0) goto B43;
+        if (x1 != 0) goto B45;
         goto B16;
 
     B12:
-        if (w8 == 0) goto B22;
-        if (x20 != 0) goto B26;
+        if (w8 == 0) goto B47;
+        if (x1 != 0) goto B49;
         goto B23;
 
-    B15:
+    B43:
         UnresolvedCall();
-        if (x20 != 0) goto B19;
+        if (x1 != 0) goto B45;
 
     B16:
-        if (w9 != 0) goto B18;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B18:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
+    B45:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B29;
-        if (x20 != 0) goto B33;
-        goto B30;
+        if (w8 == 0) goto B51;
+        if (x1 != 0) goto B54;
+        goto B52;
 
-    B22:
+    B47:
         UnresolvedCall();
-        if (x20 != 0) goto B26;
+        if (x1 != 0) goto B49;
 
     B23:
-        if (w9 != 0) goto B25;
+        if (w9 != 0) goto B48;
         UnresolvedCall();
 
-    B25:
+    B48:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B26:
+    B49:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B34;
-        if (x20 != 0) goto B38;
-        goto B35;
+        if (w8 == 0) goto B55;
+        if (x1 != 0) goto B58;
+        goto B56;
 
-    B29:
+    B51:
         UnresolvedCall();
-        if (x20 != 0) goto B33;
+        if (x1 != 0) goto B54;
 
-    B30:
-        if (w9 != 0) goto B32;
+    B52:
+        if (w9 != 0) goto B53;
         UnresolvedCall();
 
-    B32:
+    B53:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B33:
+    B54:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         goto B39;
 
-    B34:
+    B55:
         UnresolvedCall();
-        if (x20 != 0) goto B38;
+        if (x1 != 0) goto B58;
 
-    B35:
-        if (w9 != 0) goto B37;
+    B56:
+        if (w9 != 0) goto B57;
         UnresolvedCall();
 
-    B37:
+    B57:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B38:
+    B58:
         System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B39:
@@ -428,27 +428,23 @@ class GeneralTalkCategoryMysekaiPageModel
 
     B7:
         UnresolvedCall();
-        goto B9;
+        goto B17;
 
     B8:
 
-    B9:
+    B17:
         CallIndirect(x8);
-        if (w8 == 0) goto B12;
-        if (w8 != 0) goto B15;
-        goto B13;
-
-    B12:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
-
-    B13:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B15:
-        // fcmp s1, s0
+    B10:
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        // fcmp s0, s1
         // cmp w8, #0
         TailCall(System.Math.Max);
 
@@ -490,7 +486,7 @@ class GeneralTalkCategoryMysekaiPageModel
 
     private bool IsMatchCharacterFilter(GeneralTalkCategoryMysekaiPageCellData cellData)
     {
-        // Generated implementations: 4, 308 bytes total.
+        // Generated implementations: 4, 304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -535,8 +531,7 @@ class GeneralTalkCategoryMysekaiPageModel
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B19;
         if (x19 == 0) goto B24;
-        UnresolvedCall();
-        goto B23;
+        goto B27;
 
     B19:
         UnresolvedCall();
@@ -547,15 +542,15 @@ class GeneralTalkCategoryMysekaiPageModel
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B22;
+        if ((w0 & (1UL << 0)) == 0) goto B26;
 
     B21:
         return Result();
 
-    B22:
-        UnresolvedCall();
+    B26:
 
-    B23:
+    B27:
+        UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.All<__Il2CppFullySharedGenericType>(/* … */);
         return Result();

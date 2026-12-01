@@ -130,7 +130,7 @@ class UIPartsRankLiveSeasonLogo
 
     B2:
         if (x8 != 0) goto B6;
-        goto B8;
+        goto B12;
 
     B4:
         UnresolvedCall();
@@ -138,20 +138,20 @@ class UIPartsRankLiveSeasonLogo
 
     B5:
         UnresolvedCall();
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B12;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
-    B8:
+    B12:
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B14;
         TailCall(UnityEngine.Object.Destroy);
 
-    B10:
+    B14:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 

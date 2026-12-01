@@ -5,7 +5,7 @@ class MysekaiState
 {
     public MysekaiState(ScreenLayerCharacterArchive owner, int pageCharacterId, CharacterArchiveMysekaiPageContainer pageContainer, CharacterArchiveTabController categoryTabController, CharacterArchiveUnitTabController unitTabController, Action<bool> setActiveInfoButton, Action<SortFilterDisplayStatus> onSelectCategoryTab, Action onStartTalk, Action onFinishTalk, Action onStartCreationTalkData, Action onFinishCreationTalkData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B83;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23,22 +23,31 @@ class MysekaiState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B83:
         CallConstructor<CharacterArchive.State.BaseCharacterArchivePageState>(/* … */);
         UnresolvedCall();
         CharacterArchive.Mysekai.MysekaiState.CreatePagePresenters(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+        if (w9 == 0) goto B87;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B88;
 
-    B6:
+    B85:
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B7;
+        goto B66;
+
+    B87:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B85;
+
+    B88:
+        UnresolvedCall();
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B66;
+
+    B7:
         System.Array.GetEnumerator(/* … */);
         if (x0 == 0) goto B60;
         goto B12;
@@ -69,7 +78,7 @@ class MysekaiState
     B18:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B46;
-        if (x24 == 0) goto B63;
+        if (x24 == 0) goto B62;
         if (x9 == 0) goto B24;
 
     B22:
@@ -89,7 +98,7 @@ class MysekaiState
         // cmp x8, x9
         if (ArmCondition.NE) goto B64;
         UnresolvedCall();
-        if (x24 == 0) goto B62;
+        if (x24 == 0) goto B63;
         if (x9 == 0) goto B33;
 
     B31:
@@ -138,21 +147,21 @@ class MysekaiState
     B47:
         UnresolvedCall();
         if (x0 == 0) goto B55;
-        if (x9 == 0) goto B52;
+        if (x9 == 0) goto B90;
 
     B50:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B53;
         if (ArmCondition.NE) goto B50;
 
-    B52:
+    B90:
         UnresolvedCall();
-        goto B54;
+        goto B91;
 
     B53:
 
-    B54:
-        CallIndirect(x8);
+    B91:
+        CallIndirect(x9);
 
     B55:
         if (x23 != 0) goto B67;
@@ -171,10 +180,10 @@ class MysekaiState
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B59;
+        if ((w8 & (1UL << 0)) != 0) goto B93;
         UnresolvedCall();
 
-    B59:
+    B93:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -208,25 +217,25 @@ class MysekaiState
 
     B67:
         UnresolvedCall();
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
 
-    B77:
+    B94:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B80;
+        if (ArmCondition.NE) goto B96;
         UnresolvedCall();
         UnresolvedCall();
         goto B47;
 
-    B80:
+    B96:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -304,8 +313,8 @@ class MysekaiState
 
     private int ConvertCategoryTabTypeToIndex(MysekaiState.CategoryTabType tabType)
     {
-        // Generated implementations: 2, 456 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 448 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -318,9 +327,9 @@ class MysekaiState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.Mysekai.MysekaiState.<>c__DisplayClass35_0>(/* … */);
         if (x21 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -352,12 +361,12 @@ class MysekaiState
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -431,17 +440,17 @@ class MysekaiState
 
     private UniTask CreateTalkData(int pageCharacterId, CharacterArchiveMysekaiCharacterTalkDataCache talkDataCache)
     {
-        // Async MoveNext: 1176 bytes, 54 blocks, 19 conditional branches.
+        // Async MoveNext: 1180 bytes, 54 blocks, 19 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.CreateTalkDataAsync x1
         // Async call: Sekai.MasterDataManager.GetAllMasterMysekaiCharacterTalk x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -485,7 +494,7 @@ class MysekaiState
 
     private UniTask<IReadOnlyList<CharacterArchiveMysekaiCharacterTalkData>> CreateTalkDataAsync(int pageCharacterId, IReadOnlyList<IGrouping<int, MasterMysekaiCharacterTalk>> groupingCharacterTalks, CharacterArchiveMysekaiCharacterTalkDataCache talkDataCache)
     {
-        // Async MoveNext: 3056 bytes, 154 blocks, 59 conditional branches.
+        // Async MoveNext: 2988 bytes, 152 blocks, 56 conditional branches.
         // Async call: CP.LogUtility.WriteLog x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
@@ -506,17 +515,17 @@ class MysekaiState
         // Async call: System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 4, 3184 bytes total.
+        // Generated implementations: 4, 3112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -564,36 +573,36 @@ class MysekaiState
         CallIndirect(x8);
         if (x0 == 0) goto B14;
 
-    B8:
-        if (x9 == 0) goto B12;
+    B64:
+        if (x9 == 0) goto B65;
 
     B10:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B65:
         UnresolvedCall();
-        goto B16;
+        goto B66;
 
     B13:
         CallIndirect(x8);
-        if (x0 != 0) goto B8;
+        if (x0 != 0) goto B64;
 
     B14:
         UnresolvedCall();
 
     B15:
 
-    B16:
-        CallIndirect(x8);
+    B66:
+        CallIndirect(x9);
         goto B19;
 
-    B17:
+    B67:
         UnresolvedCall();
 
-    B18:
-        CallIndirect(x8);
+    B68:
+        CallIndirect(x9);
 
     B19:
         if (x19 == 0) goto B51;
@@ -623,23 +632,23 @@ class MysekaiState
 
     B32:
         UnresolvedCall();
-        goto B34;
+        goto B69;
 
     B33:
 
-    B34:
+    B69:
         CallIndirect(x8);
         if (x0 == 0) goto B53;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B67;
 
     B37:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B40;
         if (ArmCondition.NE) goto B37;
-        goto B17;
+        goto B67;
 
     B40:
-        goto B18;
+        goto B68;
 
     B41:
         if (x20 == 0) goto B49;
@@ -680,20 +689,20 @@ class MysekaiState
 
     B55:
         UnresolvedCall();
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
 
-    B59:
+    B70:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B63;
+        if (ArmCondition.NE) goto B72;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B42;
         goto B49;
 
-    B63:
+    B72:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -701,7 +710,7 @@ class MysekaiState
 
     private IReadOnlyList<CharacterArchiveMysekaiCharacterTalkData> GetLocalTalkData(int pageCharacterId, CharacterArchiveMysekaiCharacterTalkDataCache talkDataCache)
     {
-        // Generated implementations: 2, 36 bytes total.
+        // Generated implementations: 2, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -783,17 +792,18 @@ class MysekaiState
         if (ArmCondition.LT) goto B53;
         goto B23;
 
-    B21:
+    B60:
         CP.LogUtility.LogError(/* … */);
 
-    B22:
-        // cmp w22, w8
+    B61:
+        // cmp w20, w8
         if (ArmCondition.GE) goto B53;
 
     B23:
         if (x25 == 0) goto B54;
         CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkData.SetupUserData(/* … */);
-        if (w8 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B61;
         UnresolvedCall();
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B35;
@@ -801,24 +811,24 @@ class MysekaiState
         if (x0 == 0) goto B54;
         // cmp w8, #1
         if (x24 == 0) goto B42;
-        if (ArmCondition.LT) goto B22;
+        if (ArmCondition.LT) goto B61;
         goto B31;
 
-    B30:
-        // cmp x23, x8
-        if (ArmCondition.GE) goto B22;
+    B63:
+        // cmp x21, x8
+        if (ArmCondition.GE) goto B61;
 
     B31:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B30;
+        if ((w0 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         CharacterUtility.ConvertGameCharacterUnitToCharacter2D(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B63;
         UnresolvedCall();
         CallConstructor<Character2DModel>(/* … */);
         if (x27 == 0) goto B54;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B30;
+        goto B63;
 
     B35:
         if (x8 == 0) goto B44;
@@ -834,12 +844,12 @@ class MysekaiState
         UnresolvedCall();
 
     B40:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B60;
         UnresolvedCall();
-        goto B21;
+        goto B60;
 
     B42:
-        if (ArmCondition.LT) goto B22;
+        if (ArmCondition.LT) goto B61;
         goto B54;
 
     B44:
@@ -858,12 +868,12 @@ class MysekaiState
     B48:
         if (ArmCondition.LT) goto B53;
 
-    B50:
+    B66:
         if (x19 == 0) goto B54;
         CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkData.SetupUserData(/* … */);
-        if (w8 != 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         // cmp w20, w8
-        if (ArmCondition.LT) goto B50;
+        if (ArmCondition.LT) goto B66;
 
     B53:
         return Result();
@@ -874,7 +884,7 @@ class MysekaiState
 
     private MasterMysekaiCharacterTalk[] GetMasterMysekaiCharacterTalks(MasterCharacterArchiveMysekaiCharacterTalkGroup talkGroup, IReadOnlyList<IGrouping<int, MasterMysekaiCharacterTalk>> groupingCharacterTalks)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -882,7 +892,7 @@ class MysekaiState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B63:
         if (x20 == 0) goto B45;
         if (x9 == 0) goto B7;
 
@@ -894,6 +904,9 @@ class MysekaiState
     B7:
         UnresolvedCall();
         goto B9;
+
+    B45:
+        return Result();
 
     B8:
 
@@ -917,7 +930,7 @@ class MysekaiState
 
     B17:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B36;
+        if ((w0 & (1UL << 0)) == 0) goto B65;
         if (x20 == 0) goto B48;
         if (x9 == 0) goto B23;
 
@@ -954,33 +967,31 @@ class MysekaiState
         // cmp w0, w8
         if (ArmCondition.NE) goto B10;
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 != 0) goto B37;
+        if (x20 != 0) goto B37;
         goto B44;
 
-    B36:
-        if (x21 == 0) goto B44;
+    B65:
+        if (x20 == 0) goto B44;
 
     B37:
-        if (x9 == 0) goto B41;
+        if (x9 == 0) goto B66;
 
     B39:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B42;
+        if (ArmCondition.EQ) goto B67;
         if (ArmCondition.NE) goto B39;
 
-    B41:
+    B66:
         UnresolvedCall();
-        goto B43;
+        goto B68;
 
-    B42:
+    B67:
 
-    B43:
+    B68:
         CallIndirect(x8);
 
     B44:
         if (x19 != 0) goto B51;
-
-    B45:
         return Result();
 
     B46:
@@ -1015,7 +1026,7 @@ class MysekaiState
         if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 != 0) goto B37;
+        if (x20 != 0) goto B37;
         goto B44;
 
     B62:
@@ -1026,18 +1037,19 @@ class MysekaiState
 
     private UniTask InitializeTalkDataList(int pageCharacterId)
     {
-        // Async MoveNext: 1496 bytes, 93 blocks, 40 conditional branches.
+        // Async MoveNext: 1192 bytes, 78 blocks, 30 conditional branches.
+        // Async call: Sekai.CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkDataCache.ExistsTalkData x1
+        // Async call: Sekai.CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkDataCache.IsSameDataVersion x1
         // Async call: Sekai.CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkDataCache.LoadFromStorage x1
+        // Async call: Sekai.CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkDataCache.UpdateMasterDataVersion x1
+        // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.CreateTalkData x1
         // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.GetLocalTalkData x1
         // Async call: Sekai.EnvironmentConfig.get_VersionData x2
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey x1
-        // Async call: System.String.op_Equality x1
-        // Generated implementations: 2, 1508 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1204 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1075,29 +1087,29 @@ class MysekaiState
         CallIndirect(x8);
         if (x0 == 0) goto B17;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B20:
+        if (x9 == 0) goto B21;
 
     B13:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B18;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B21:
         UnresolvedCall();
-        goto B19;
+        goto B22;
 
     B16:
         CallIndirect(x8);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B20;
 
     B17:
         UnresolvedCall();
 
     B18:
 
-    B19:
-        CallIndirect(x8);
+    B22:
+        CallIndirect(x9);
         TailCall(Sekai.CharacterArchive.Mysekai.MysekaiState.UpdateEnableCellContentButtons);
     }
 
@@ -1131,28 +1143,26 @@ class MysekaiState
         CallIndirect(x8);
         if (x0 == 0) goto B17;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B20:
+        if (x9 == 0) goto B21;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B21:
         UnresolvedCall();
-        goto B19;
+        TailJumpIndirect(x3);
 
     B16:
         CallIndirect(x8);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B20;
 
     B17:
         UnresolvedCall();
 
-    B18:
-
-    B19:
+    B22:
         TailJumpIndirect(x3);
     }
 
@@ -1279,29 +1289,29 @@ class MysekaiState
         CallIndirect(x8);
         if (x0 == 0) goto B17;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B20:
+        if (x9 == 0) goto B21;
 
     B13:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B18;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B21:
         UnresolvedCall();
-        goto B19;
+        goto B22;
 
     B16:
         CallIndirect(x8);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B20;
 
     B17:
         UnresolvedCall();
 
     B18:
 
-    B19:
-        CallIndirect(x8);
+    B22:
+        CallIndirect(x9);
         TailCall(Sekai.CharacterArchive.Mysekai.MysekaiState.RefreshPage);
     }
 
@@ -1335,29 +1345,29 @@ class MysekaiState
         CallIndirect(x8);
         if (x0 == 0) goto B17;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B20:
+        if (x9 == 0) goto B21;
 
     B13:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B18;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B21:
         UnresolvedCall();
-        goto B19;
+        goto B22;
 
     B16:
         CallIndirect(x8);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B20;
 
     B17:
         UnresolvedCall();
 
     B18:
 
-    B19:
-        CallIndirect(x8);
+    B22:
+        CallIndirect(x9);
         TailCall(Sekai.CharacterArchive.Mysekai.MysekaiState.RefreshPage);
     }
 
@@ -1368,16 +1378,16 @@ class MysekaiState
 
     public override void OpenFilerDialog(Action<SortFilterDisplayStatus> onUpdateSortFilter)
     {
-        // Generated implementations: 1, 120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.Mysekai.MysekaiState.<>c__DisplayClass28_0>(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
@@ -1450,24 +1460,24 @@ class MysekaiState
     B10:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B54;
         goto B53;
 
     B12:
         CallIndirect(x8);
         if (x0 == 0) goto B53;
 
-    B13:
-        if (x9 == 0) goto B17;
+    B54:
+        if (x9 == 0) goto B55;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B56;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B55:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if ((w8 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -1485,11 +1495,11 @@ class MysekaiState
     B24:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B29;
+        if (x0 != 0) goto B57;
         goto B53;
 
-    B26:
-        CallIndirect(x8);
+    B56:
+        CallIndirect(x9);
         if ((w8 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
@@ -1497,22 +1507,22 @@ class MysekaiState
         CallIndirect(x8);
         if (x0 == 0) goto B53;
 
-    B29:
-        if (x9 == 0) goto B33;
+    B57:
+        if (x9 == 0) goto B58;
 
     B31:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B34;
         if (ArmCondition.NE) goto B31;
 
-    B33:
+    B58:
         UnresolvedCall();
-        goto B35;
+        goto B59;
 
     B34:
 
-    B35:
-        CallIndirect(x8);
+    B59:
+        CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1534,31 +1544,31 @@ class MysekaiState
     B43:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B46;
+        if (x0 != 0) goto B60;
         goto B53;
 
     B45:
         CallIndirect(x8);
         if (x0 == 0) goto B53;
 
-    B46:
-        if (x9 == 0) goto B50;
+    B60:
+        if (x9 == 0) goto B61;
 
     B48:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B52;
+        if (ArmCondition.EQ) goto B62;
         if (ArmCondition.NE) goto B48;
 
-    B50:
+    B61:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x20 == 0) goto B53;
 
     B51:
         TailCall(Sekai.CharacterArchive.ScreenLayerCharacterArchive.SetActiveNoContentsMessage);
 
-    B52:
-        CallIndirect(x8);
+    B62:
+        CallIndirect(x9);
         if (x20 != 0) goto B51;
 
     B53:
@@ -1638,7 +1648,7 @@ class MysekaiState
 
     private void SetupPage()
     {
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         if (x0 == 0) goto B7;
         CharacterArchive.CharacterArchiveUnitTabController.EnableClickTabs(/* … */);
         if (x0 == 0) goto B7;
@@ -1647,10 +1657,10 @@ class MysekaiState
         TailCall(Sekai.CharacterArchive.Mysekai.MysekaiState.RefreshPage);
 
     B4:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1692,29 +1702,29 @@ class MysekaiState
         CallIndirect(x8);
         if (x0 == 0) goto B17;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B20:
+        if (x9 == 0) goto B21;
 
     B13:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B18;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B21:
         UnresolvedCall();
-        goto B19;
+        goto B22;
 
     B16:
         CallIndirect(x8);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B20;
 
     B17:
         UnresolvedCall();
 
     B18:
 
-    B19:
-        CallIndirect(x8);
+    B22:
+        CallIndirect(x9);
         TailCall(Sekai.CharacterArchive.State.BaseCharacterArchivePageState.SetRefreshCoroutine);
     }
 
@@ -1795,10 +1805,10 @@ class MysekaiState
         UnresolvedCall();
 
     B30:
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B32:
+    B39:
         CP.LogUtility.LogError(/* … */);
 
     B33:
@@ -1848,24 +1858,24 @@ class MysekaiState
     B10:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B41;
         goto B40;
 
     B12:
         CallIndirect(x8);
         if (x0 == 0) goto B40;
 
-    B13:
-        if (x9 == 0) goto B17;
+    B41:
+        if (x9 == 0) goto B42;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B27;
+        if (ArmCondition.EQ) goto B43;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B42:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (w0 == 0) goto B28;
 
     B18:
@@ -1884,11 +1894,11 @@ class MysekaiState
     B25:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B31;
+        if (x0 != 0) goto B44;
         goto B40;
 
-    B27:
-        CallIndirect(x8);
+    B43:
+        CallIndirect(x9);
         if (w0 != 0) goto B18;
 
     B28:
@@ -1899,22 +1909,22 @@ class MysekaiState
         CallIndirect(x8);
         if (x0 == 0) goto B40;
 
-    B31:
-        if (x9 == 0) goto B35;
+    B44:
+        if (x9 == 0) goto B45;
 
     B33:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B37;
+        if (ArmCondition.EQ) goto B46;
         if (ArmCondition.NE) goto B33;
 
-    B35:
+    B45:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x20 != 0) goto B38;
         goto B40;
 
-    B37:
-        CallIndirect(x8);
+    B46:
+        CallIndirect(x9);
         if (x20 == 0) goto B40;
 
     B38:
@@ -1928,7 +1938,7 @@ class MysekaiState
 
     private UniTask WaitCreationTalkData()
     {
-        // Async MoveNext: 2092 bytes, 128 blocks, 52 conditional branches.
+        // Async MoveNext: 1904 bytes, 116 blocks, 44 conditional branches.
         // Async call: CP.LogUtility.WriteLog x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.CharacterArchive.CharacterArchiveTabController.DisableClickTabs x1
@@ -1937,17 +1947,18 @@ class MysekaiState
         // Async call: Sekai.CharacterArchive.CharacterArchiveUnitTabController.EnableClickTabs x1
         // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.CreateTalkData x1
         // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.RefreshPage x1
+        // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.get_currentPagePresenter x1
         // Async call: Sekai.CharacterArchive.PageController.RefreshPage x1
         // Async call: Sekai.CharacterArchive.ScreenLayerCharacterArchive.ChangeEnableToggle x2
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 4, 2484 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2312 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1985,30 +1996,27 @@ class MysekaiState
         CallIndirect(x8);
         if (x0 == 0) goto B17;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B21:
+        if (x9 == 0) goto B22;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B22:
         UnresolvedCall();
-        goto B19;
+        TailJumpIndirect(x2);
 
     B16:
         CallIndirect(x8);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B21;
 
     B17:
         UnresolvedCall();
 
-    B18:
-
-    B19:
-        CallIndirect(x9);
-        return Result();
+    B23:
+        TailJumpIndirect(x2);
     }
 
     private IMysekaiPagePresenter get_currentPagePresenter()

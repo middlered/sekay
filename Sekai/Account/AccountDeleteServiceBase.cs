@@ -35,19 +35,19 @@ class AccountDeleteServiceBase
 
     private void DeleteUser(APICore<EmptyRequest, UserInheritResponse> param)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<PostUserDeactivateAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B4;
+        if (x22 == 0) goto B4;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -57,21 +57,21 @@ class AccountDeleteServiceBase
 
     private APIErrorHandleActionAssign ErrorHandledPlatformGamedata(UnityWebRequestClient httpInfo, ClientErrorInfomation clientErrorInfo)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B7;
+    B10:
+        if (x19 == 0) goto B7;
         if (x8 == 0) goto B7;
         // cmp w8, #1
-        if (ArmCondition.HI) goto B6;
+        if (ArmCondition.HI) goto B12;
         Account.AccountDeleteServiceBase.DeleteUser(/* … */);
         UnresolvedCall();
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
         return Result();
 
-    B6:
+    B12:
         return Result();
 
     B7:
@@ -95,17 +95,17 @@ class AccountDeleteServiceBase
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x22 == 0) goto B8;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
         TailCall(CP.API.APIUtility.SetErrorHandlingMessageChangeHandler);
 
     B5:
-        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B13;
         TailJumpIndirect(x2);
 
-    B7:
+    B13:
         return;
 
     B8:
@@ -130,7 +130,7 @@ class AccountDeleteServiceBase
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x22 == 0) goto B8;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B7:

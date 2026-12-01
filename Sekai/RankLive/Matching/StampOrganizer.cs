@@ -53,14 +53,14 @@ class StampOrganizer
 
     public void SetStampPointData(IEnumerable<ValueTuple<string, RectTransform>> stampPoints)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B54:
         if (x20 == 0) goto B39;
         if (x9 == 0) goto B7;
 
@@ -163,21 +163,21 @@ class StampOrganizer
 
     B44:
         UnresolvedCall();
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
 
-    B49:
+    B55:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B53;
+        if (ArmCondition.NE) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B28;
         goto B35;
 
-    B53:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -240,12 +240,12 @@ class StampOrganizer
     B20:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -254,12 +254,12 @@ class StampOrganizer
     B26:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -268,12 +268,12 @@ class StampOrganizer
     B31:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B34;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B35;
         goto B36;
 
-    B34:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B36;
 
     B35:
@@ -300,21 +300,21 @@ class StampOrganizer
 
     B43:
         UnresolvedCall();
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
 
-    B47:
+    B54:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B50;
+        if (ArmCondition.NE) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B39;
         UnresolvedCall();
 
-    B50:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

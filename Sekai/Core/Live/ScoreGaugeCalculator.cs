@@ -34,12 +34,12 @@ class ScoreGaugeCalculator
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B47;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -55,7 +55,7 @@ class ScoreGaugeCalculator
         if (ArmCondition.NE) goto B3;
 
     B14:
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
@@ -63,7 +63,7 @@ class ScoreGaugeCalculator
     B17:
         goto B46;
 
-    B18:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -72,12 +72,12 @@ class ScoreGaugeCalculator
     B20:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -86,12 +86,12 @@ class ScoreGaugeCalculator
     B25:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B29;
         goto B30;
 
-    B28:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B29:
@@ -100,12 +100,12 @@ class ScoreGaugeCalculator
     B30:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B33;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B34;
         goto B35;
 
-    B33:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B34:
@@ -127,12 +127,12 @@ class ScoreGaugeCalculator
     B40:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B43;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B44;
         goto B45;
 
-    B43:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B45;
 
     B44:
@@ -159,59 +159,59 @@ class ScoreGaugeCalculator
     B2:
         if (x20 == 0) goto B33;
         UnresolvedCall();
-        // cmp w8, #1
+        // cmp w9, #1
         if (ArmCondition.LT) goto B6;
         // cmp x8, #2
         if (ArmCondition.HS) goto B7;
         goto B10;
 
     B6:
-        goto B12;
+        goto B35;
 
     B7:
 
     B8:
         if (ArmCondition.NE) goto B8;
-        if (x10 == 0) goto B12;
+        if (x10 == 0) goto B35;
 
     B10:
 
     B11:
         if (ArmCondition.NE) goto B11;
 
-    B12:
+    B35:
         Core.Live.ScoreGaugeCalculator.CalculateGaugeProgress(/* … */);
-        // cmp w8, #1
+        // cmp w9, #1
         if (ArmCondition.LT) goto B31;
         // cmp w22, #0
         if (ArmCondition.LE) goto B17;
         if (x19 == 0) goto B33;
-        // cmp x10, x9
+        // cmp x10, x8
         // cmp x10, #2
-        if (ArmCondition.HS) goto B20;
+        if (ArmCondition.HS) goto B39;
         goto B22;
 
     B17:
         // fcmp s0, s2
         // fcmp s0, #0.0
         if (x19 == 0) goto B33;
-        // cmp x10, x9
+        // cmp x10, x8
         // cmp x10, #8
         if (ArmCondition.HS) goto B26;
         goto B28;
 
-    B20:
+    B39:
 
     B21:
         if (ArmCondition.NE) goto B21;
 
     B22:
 
-    B23:
-        if (x9 == 0) goto B32;
+    B40:
+        if (x8 == 0) goto B32;
         // fcmp s4, s2
         // fcmp s4, #0.0
-        if (x8 != 0) goto B23;
+        if (x9 != 0) goto B40;
         goto B31;
 
     B26:
@@ -221,9 +221,9 @@ class ScoreGaugeCalculator
 
     B28:
 
-    B29:
-        if (x9 == 0) goto B32;
-        if (x8 != 0) goto B29;
+    B42:
+        if (x8 == 0) goto B32;
+        if (x9 != 0) goto B42;
 
     B31:
         return Result();
@@ -243,34 +243,34 @@ class ScoreGaugeCalculator
     B2:
         if (x20 == 0) goto B33;
         UnresolvedCall();
-        // cmp w8, #1
+        // cmp w9, #1
         if (ArmCondition.LT) goto B6;
         // cmp x8, #8
         if (ArmCondition.HS) goto B7;
         goto B10;
 
     B6:
-        goto B12;
+        goto B35;
 
     B7:
 
     B8:
         if (ArmCondition.NE) goto B8;
-        if (x10 == 0) goto B12;
+        if (x10 == 0) goto B35;
 
     B10:
 
     B11:
         if (ArmCondition.NE) goto B11;
 
-    B12:
+    B35:
         Core.Live.ScoreGaugeCalculator.CalculateGaugeProgress(/* … */);
-        // cmp w8, #1
+        // cmp w9, #1
         if (ArmCondition.LT) goto B31;
         // cmp w22, #0
         if (ArmCondition.LE) goto B17;
         if (x19 == 0) goto B33;
-        // cmp x10, x9
+        // cmp x10, x8
         // cmp x10, #8
         if (ArmCondition.HS) goto B20;
         goto B22;
@@ -279,7 +279,7 @@ class ScoreGaugeCalculator
         // fcmp s0, s2
         // fcmp s0, #0.0
         if (x19 == 0) goto B33;
-        // cmp x10, x9
+        // cmp x10, x8
         // cmp x10, #8
         if (ArmCondition.HS) goto B26;
         goto B28;
@@ -291,11 +291,11 @@ class ScoreGaugeCalculator
 
     B22:
 
-    B23:
-        if (x9 == 0) goto B32;
+    B39:
+        if (x8 == 0) goto B32;
         // fcmp s4, s2
         // fcmp s4, #0.0
-        if (x8 != 0) goto B23;
+        if (x9 != 0) goto B39;
         goto B31;
 
     B26:
@@ -305,9 +305,9 @@ class ScoreGaugeCalculator
 
     B28:
 
-    B29:
-        if (x9 == 0) goto B32;
-        if (x8 != 0) goto B29;
+    B41:
+        if (x8 == 0) goto B32;
+        if (x9 != 0) goto B41;
 
     B31:
         return Result();
@@ -396,63 +396,54 @@ class ScoreGaugeCalculator
 
     public static ScoreGaugeCalculator Create(int totalScore)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        if (w8 != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if (w9 == 0) goto B34;
+
+    B31:
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B1:
+        if (w8 == 0) goto B35;
 
-    B3:
-        if (w8 == 0) goto B9;
+    B32:
+        goto B10;
 
-    B4:
-        if (w8 != 0) goto B11;
-        goto B14;
+    B33:
+        UnresolvedCall();
+        if (w9 != 0) goto B31;
+
+    B34:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B1;
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B32;
 
-    B7:
+    B35:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
-
-    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
-        if (w8 != 0) goto B4;
 
-    B9:
+    B10:
+        if (w8 == 0) goto B38;
+        goto B20;
+
+    B38:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
-        if (w8 == 0) goto B14;
-
-    B11:
-        if (w8 != 0) goto B16;
-        goto B19;
-
-    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
-        if (w8 != 0) goto B11;
 
-    B14:
-        UnresolvedCall();
-        if (w8 == 0) goto B18;
-        if (w8 == 0) goto B19;
-
-    B16:
+    B20:
         if (w8 != 0) goto B22;
-        goto B21;
-
-    B18:
-        UnresolvedCall();
-        if (w8 != 0) goto B16;
-
-    B19:
-        UnresolvedCall();
-        if (w8 == 0) goto B23;
-        if (w8 != 0) goto B22;
-
-    B21:
         UnresolvedCall();
 
     B22:
@@ -461,35 +452,30 @@ class ScoreGaugeCalculator
         // fcmp s0, s2
         // fcmp s0, s2
         TailCall(Sekai.Core.Live.ScoreGaugeCalculator.Create);
-
-    B23:
-        UnresolvedCall();
-        if (w8 != 0) goto B22;
-        goto B21;
     }
 
     public static ScoreRank GetScoreRank(MasterPlayLevelScore masterPlayLevelScore, int score)
     {
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B14;
         // cmp w8, w1
-        if (ArmCondition.LE) goto B5;
+        if (ArmCondition.LE) goto B11;
         // cmp w8, w1
-        if (ArmCondition.LE) goto B6;
+        if (ArmCondition.LE) goto B12;
         // cmp w8, w1
-        if (ArmCondition.LE) goto B7;
+        if (ArmCondition.LE) goto B13;
         // cmp w8, w1
         return Result();
 
-    B5:
+    B11:
         return Result();
 
-    B6:
+    B12:
         return Result();
 
-    B7:
+    B13:
         return Result();
 
-    B8:
+    B14:
         UnresolvedCall();
     }
 

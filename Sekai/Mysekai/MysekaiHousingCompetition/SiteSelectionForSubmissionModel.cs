@@ -72,38 +72,40 @@ class SiteSelectionForSubmissionModel
 
     private MysekaiHousingCompetitionSubmissionScope ConvertToSubmissionScope(SiteSelectionForSubmissionModel.DisplaySubmissionScope displaySubmissionScope)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        // cmp w19, #2
+        if (ArmCondition.HS) goto B4;
 
-    B2:
-        if (w19 == 0) goto B12;
-        // cmp w19, #1
-        if (ArmCondition.EQ) goto B12;
+    B19:
+        return Result();
+
+    B20:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp w19, #2
+        if (ArmCondition.LO) goto B19;
+
+    B4:
         System.Enum.ToString(/* … */);
         System.String.Concat(/* … */);
         if (x8 == 0) goto B13;
         if ((w8 & (1UL << 0)) == 0) goto B14;
 
     B6:
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B24;
 
-    B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-
-    B8:
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B9:
-        if (w8 != 0) goto B11;
+    B22:
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B11:
+    B23:
         CP.LogUtility.LogError(/* … */);
-
-    B12:
         return Result();
 
     B13:
@@ -112,12 +114,11 @@ class SiteSelectionForSubmissionModel
 
     B14:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B21;
 
-    B15:
+    B24:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B8;
-        goto B9;
+        goto B21;
     }
 
     public SiteSelectionForSubmissionResult CreateFailureResult()
@@ -148,17 +149,17 @@ class SiteSelectionForSubmissionModel
     private string GetRestrictSubmissionScopeTitle()
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B17;
 
-    B2:
+    B15:
         Mysekai.MysekaiUtility.IsReleasedSiteType(/* … */);
         if (w0 == 0) goto B8;
 
     B3:
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B5:
+    B16:
         TailCall(Sekai.WordingManager.Get);
 
     B6:
@@ -167,9 +168,9 @@ class SiteSelectionForSubmissionModel
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B7:
+    B17:
         UnresolvedCall();
         Mysekai.MysekaiUtility.IsReleasedSiteType(/* … */);
         if (w0 != 0) goto B3;
@@ -179,7 +180,7 @@ class SiteSelectionForSubmissionModel
         Mysekai.MysekaiUtility.IsReleasedSiteType(/* … */);
         if (w0 == 0) goto B14;
 
-    B10:
+    B18:
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
@@ -189,7 +190,7 @@ class SiteSelectionForSubmissionModel
     B13:
         UnresolvedCall();
         Mysekai.MysekaiUtility.IsReleasedSiteType(/* … */);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B18;
 
     B14:
         return Result();
@@ -207,23 +208,23 @@ class SiteSelectionForSubmissionModel
 
     public bool IsSelectableSiteType(int displayIndex)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         Mysekai.MysekaiHousingCompetition.SiteSelectionForSubmissionModel.ConvertToSiteType(/* … */);
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B12;
 
-    B2:
+    B10:
         Mysekai.MysekaiUtility.IsReleasedSiteType(/* … */);
         if (w0 != 0) goto B6;
 
     B3:
         return Result();
 
-    B4:
+    B11:
         UnresolvedCall();
         Mysekai.MysekaiHousingCompetition.SiteSelectionForSubmissionModel.ConvertToSiteType(/* … */);
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B10;
 
-    B5:
+    B12:
         UnresolvedCall();
         Mysekai.MysekaiUtility.IsReleasedSiteType(/* … */);
         if (w0 == 0) goto B3;
@@ -242,19 +243,19 @@ class SiteSelectionForSubmissionModel
 
     public bool IsValidSiteType(int displayIndex)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         Mysekai.MysekaiHousingCompetition.SiteSelectionForSubmissionModel.ConvertToSiteType(/* … */);
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B9;
 
-    B2:
+    B7:
         TailCall(Sekai.Mysekai.MysekaiUtility.IsReleasedSiteType);
 
-    B3:
+    B8:
         UnresolvedCall();
         Mysekai.MysekaiHousingCompetition.SiteSelectionForSubmissionModel.ConvertToSiteType(/* … */);
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B7;
 
-    B4:
+    B9:
         UnresolvedCall();
         TailCall(Sekai.Mysekai.MysekaiUtility.IsReleasedSiteType);
     }

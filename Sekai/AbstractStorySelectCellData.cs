@@ -81,10 +81,10 @@ class AbstractStorySelectCellData
 
     public override int GetHashCode()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -149,8 +149,7 @@ class AbstractStorySelectCellData
 
     public virtual bool IsFiltered(UnitType unitType)
     {
-        // cmp w1, #0
-        // ccmp w1, #7, #4, ne
+        // cmp w1, #7
         return Result();
     }
 

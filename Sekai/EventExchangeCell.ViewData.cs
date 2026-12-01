@@ -10,22 +10,22 @@ class EventExchangeCell.ViewData
 
     public bool get_IsSoldOut()
     {
-        // cmp w9, #0
-        // ccmp w8, #0, #0, ne
-        if (ArmCondition.EQ) goto B3;
+        // cmp w9, #1
+        // ccmp w8, #0, #0, eq
+        if (ArmCondition.EQ) goto B9;
         // cmp w8, #0
         if (ArmCondition.LE) goto B4;
         return Result();
 
-    B3:
+    B9:
         return Result();
 
     B4:
-        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B11;
         // cmp w8, #0
         return Result();
 
-    B6:
+    B11:
         UnresolvedCall();
     }
 

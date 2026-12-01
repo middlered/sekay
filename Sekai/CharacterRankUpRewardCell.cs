@@ -13,15 +13,15 @@ class CharacterRankUpRewardCell
         if (x1 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.LT) goto B11;
-        goto B4;
+        goto B14;
 
     B3:
         // cmp w24, w8
         if (ArmCondition.GE) goto B11;
 
-    B4:
+    B14:
         if (x8 == 0) goto B12;
-        if (x25 == 0) goto B12;
+        if (x26 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.LT) goto B3;
 
@@ -30,7 +30,7 @@ class CharacterRankUpRewardCell
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
         if (x22 == 0) goto B12;
         CallIndirect(x9);
-        // cmp x26, x8
+        // cmp x27, x8
         if (ArmCondition.LT) goto B8;
         goto B3;
 

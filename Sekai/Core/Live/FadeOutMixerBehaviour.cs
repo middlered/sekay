@@ -5,22 +5,24 @@ class FadeOutMixerBehaviour
 {
     public FadeOutMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.PostEffectMixerBehaviourBase<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericStructType>..ctor);
     }
 
     protected override void DisablePostEffect(IPostEffect target, FadeOutParamType paramType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #3
-        if (ArmCondition.HI) goto B16;
-        TailJumpIndirect(x10);
+    B37:
+        // cmp w20, #1
+        if (ArmCondition.GT) goto B40;
+        if (w20 == 0) goto B17;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B16;
         if (x19 == 0) goto B36;
         if (x9 == 0) goto B9;
 
@@ -31,6 +33,12 @@ class FadeOutMixerBehaviour
 
     B9:
         goto B29;
+
+    B40:
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B23;
+        // cmp w20, #3
+        if (ArmCondition.NE) goto B16;
         if (x19 == 0) goto B36;
         if (x9 == 0) goto B15;
 
@@ -44,6 +52,8 @@ class FadeOutMixerBehaviour
 
     B16:
         return;
+
+    B17:
         if (x19 == 0) goto B36;
         if (x9 == 0) goto B22;
 
@@ -54,6 +64,8 @@ class FadeOutMixerBehaviour
 
     B22:
         goto B29;
+
+    B23:
         if (x19 == 0) goto B36;
         if (x9 == 0) goto B28;
 
@@ -90,7 +102,7 @@ class FadeOutMixerBehaviour
 
     protected override void OnSetupClip(TimelineClip[] clips)
     {
-        // Generated implementations: 5, 140 bytes total.
+        // Generated implementations: 5, 120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -226,9 +238,30 @@ class FadeOutMixerBehaviour
         if (x8 == 0) goto B46;
         // cmp w9, w21
         if (ArmCondition.LS) goto B47;
+        // cmp w20, #1
+        if (ArmCondition.GT) goto B59;
+        if (w20 == 0) goto B14;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B45;
+        if (x8 == 0) goto B46;
+        if (x0 == 0) goto B46;
+        Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
+        if (x19 == 0) goto B46;
+        if (x9 == 0) goto B58;
+
+    B56:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B39;
+        if (ArmCondition.NE) goto B56;
+
+    B58:
+        goto B38;
+
+    B59:
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B22;
         // cmp w20, #3
-        if (ArmCondition.HI) goto B45;
-        TailJumpIndirect(x11);
+        if (ArmCondition.NE) goto B45;
         if (x8 == 0) goto B46;
         if (x0 == 0) goto B46;
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
@@ -237,11 +270,13 @@ class FadeOutMixerBehaviour
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B39;
+        if (ArmCondition.EQ) goto B40;
         if (ArmCondition.NE) goto B11;
 
     B13:
         goto B38;
+
+    B14:
         if (x8 == 0) goto B46;
         if (x0 == 0) goto B46;
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
@@ -250,24 +285,13 @@ class FadeOutMixerBehaviour
 
     B19:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.EQ) goto B41;
         if (ArmCondition.NE) goto B19;
 
     B21:
         goto B38;
-        if (x8 == 0) goto B46;
-        if (x0 == 0) goto B46;
-        Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
-        if (x19 == 0) goto B46;
-        if (x9 == 0) goto B29;
 
-    B27:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B41;
-        if (ArmCondition.NE) goto B27;
-
-    B29:
-        goto B38;
+    B22:
         if (x8 == 0) goto B46;
         if (x0 == 0) goto B46;
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);

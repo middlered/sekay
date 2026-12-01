@@ -105,10 +105,10 @@ class TutorialUnitSelectSekaiBg
     B11:
         if (x0 == 0) goto B18;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B14:
+    B22:
         ColorUtility.Create(/* … */);
         if (x0 == 0) goto B18;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);

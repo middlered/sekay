@@ -18,10 +18,10 @@ class FarBaseAvatar
 
     public void BakeMesh()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.SkinnedMeshRenderer.BakeMesh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -41,15 +41,15 @@ class FarBaseAvatar
         if (x0 == 0) goto B15;
         CP.PlayableAnimator.ExistsAnimation(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B8:
+    B16:
         AssetBundleNames.GetVirtualLiveAvatarMotionBundleName(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B10:
+    B18:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B15;
         CP.PlayableAnimator.RegisterAnimationClip(/* … */);
@@ -244,12 +244,12 @@ class FarBaseAvatar
         CP.PlayableAnimator.GetCurrentAnimationName(/* … */);
         if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x8 == 0) goto B11;
         if (x19 == 0) goto B10;
-        if (w8 == 0) goto B10;
-        if (x22 == 0) goto B11;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if (x0 == 0) goto B11;
         CP.PlayableAnimator.SetAnimationNormalizeTime(/* … */);
 
     B10:
@@ -269,12 +269,12 @@ class FarBaseAvatar
         CP.PlayableAnimator.GetCurrentAnimationName(/* … */);
         if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x8 == 0) goto B11;
         if (x19 == 0) goto B10;
-        if (w8 == 0) goto B10;
-        if (x22 == 0) goto B11;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if (x0 == 0) goto B11;
         CP.PlayableAnimator.SetAnimationNormalizeTime(/* … */);
 
     B10:

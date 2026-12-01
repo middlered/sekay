@@ -10,18 +10,25 @@ class SceneEntryPoint
 
     protected virtual void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        if (w8 == 0) goto B25;
+
+    B17:
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+
+    B18:
+        if (w8 == 0) goto B27;
+
+    B19:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B21:
+        WordingManager.ForceInit(/* … */);
 
-    B4:
-        WordingManager.Init(/* … */);
+    B22:
         CP.SingletonManager.CreateInstance<object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
@@ -37,7 +44,7 @@ class SceneEntryPoint
     B9:
         UnresolvedCall();
         // cmp x0, x19
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B23;
 
     B10:
         System.Delegate.Combine(/* … */);
@@ -46,8 +53,27 @@ class SceneEntryPoint
         if (ArmCondition.EQ) goto B9;
         UnresolvedCall();
 
-    B13:
+    B23:
         return;
+
+    B24:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B17;
+
+    B25:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+
+    B26:
+        UnresolvedCall();
+        if (w8 != 0) goto B19;
+
+    B27:
+        UnresolvedCall();
+        goto B19;
 
     B14:
         UnresolvedCall();

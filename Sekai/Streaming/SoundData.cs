@@ -18,10 +18,10 @@ class SoundData
 
     B5:
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B7:
+    B11:
         Streaming.Signature.AddSignature(/* … */);
         TailCall(Unresolved);
 
@@ -81,7 +81,7 @@ class SoundData
 
     B10:
         if (x8 == 0) goto B24;
-        if (x21 == 0) goto B24;
+        if (x0 == 0) goto B24;
         CP.TExpandableBuffer<__Il2CppFullySharedGenericType>.CopyFrom(/* … */);
 
     B13:
@@ -100,7 +100,7 @@ class SoundData
 
     B20:
         if (x8 == 0) goto B24;
-        if (x21 == 0) goto B24;
+        if (x0 == 0) goto B24;
         CP.TExpandableBuffer<__Il2CppFullySharedGenericType>.CopyFrom(/* … */);
 
     B23:

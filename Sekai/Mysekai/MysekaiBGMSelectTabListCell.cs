@@ -5,10 +5,10 @@ class MysekaiBGMSelectTabListCell
 {
     public MysekaiBGMSelectTabListCell()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(FancyScrollView.FancyScrollRectCell<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -61,7 +61,7 @@ class MysekaiBGMSelectTabListCell
         Mysekai.MysekaiBGMSelectTabListCell.SetupIconImage(/* … */);
         if (x8 == 0) goto B18;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if (w0 == 0) goto B7;
         if (x8 == 0) goto B18;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
@@ -73,23 +73,14 @@ class MysekaiBGMSelectTabListCell
 
     B9:
         if (x19 == 0) goto B18;
-        if (w9 == 0) goto B15;
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B13:
+    B22:
         if (x21 == 0) goto B18;
-
-    B14:
+        // cmp w22, #0
         CallIndirect(x9);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
-
-    B15:
-        if (w8 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        if (x21 != 0) goto B14;
 
     B18:
         UnresolvedCall();
@@ -99,7 +90,7 @@ class MysekaiBGMSelectTabListCell
     {
         if (x8 == 0) goto B8;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B5;
+        if (w0 == 0) goto B5;
         if (x8 == 0) goto B8;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B7;

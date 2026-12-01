@@ -5,10 +5,10 @@ class MysekaiBGMSelectGridView
 {
     public MysekaiBGMSelectGridView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -78,13 +78,13 @@ class MysekaiBGMSelectGridView
 
     protected override void SetupScroll(int itemCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         Mysekai.MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>.SetupScroll(/* … */);
         _ = Mysekai.MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>.Scrollable;
         if (w0 == 0) goto B4;
@@ -96,10 +96,10 @@ class MysekaiBGMSelectGridView
 
     protected override GameObject get_CellPrefab()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Component.get_gameObject);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -10,7 +10,7 @@ class HonorRewardSubWindowDialog
 
     private int GetLiveMasterHonorMissionProgress(MasterHonor masterHonor, int level)
     {
-        // Generated implementations: 3, 112 bytes total.
+        // Generated implementations: 3, 104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -41,24 +41,24 @@ class HonorRewardSubWindowDialog
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B10;
-        if (x21 != 0) goto B14;
-        goto B11;
+        if (w9 == 0) goto B20;
+        if (x1 != 0) goto B24;
+        goto B21;
 
-    B10:
+    B20:
         UnresolvedCall();
-        if (x21 != 0) goto B14;
+        if (x1 != 0) goto B24;
 
-    B11:
-        if (w9 != 0) goto B13;
+    B21:
+        if (w10 != 0) goto B23;
         UnresolvedCall();
 
-    B13:
+    B23:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B24:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -127,12 +127,12 @@ class HonorRewardSubWindowDialog
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         HonorRewardSubWindowDialog.GetLiveMasterHonorMissionProgress(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         HonorUtility.CreateHonorImage(/* … */);
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B7:
         return;
@@ -155,7 +155,7 @@ class HonorRewardSubWindowDialog
         if (x0 == 0) goto B7;
         MasterDataManager.GetMasterHonor(/* … */);
         HonorRewardSubWindowDialog.Setup(/* … */);
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         return;
 
     B6:

@@ -10,7 +10,7 @@ class MVSaveSettingDialog
 
     public void Setup(Action<int, int, int, double> onOk, int toggleIndexBy3DMV, int toggleIndexBy2DMV, int toggleIndexByOriginalMV)
     {
-        // Generated implementations: 4, 484 bytes total.
+        // Generated implementations: 4, 472 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

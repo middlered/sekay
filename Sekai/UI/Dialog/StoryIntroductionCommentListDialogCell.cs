@@ -51,7 +51,7 @@ class StoryIntroductionCommentListDialogCell
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         if (x20 == 0) goto B14;
         _ = UnityEngine.RectTransform.sizeDelta;
-        // fcmp s1, s0
+        // fcmp s1, s2
         if (ArmCondition.LE) goto B10;
         if (x0 == 0) goto B14;
         UnityEngine.Behaviour.set_enabled(/* … */);
@@ -101,10 +101,11 @@ class StoryIntroductionCommentListDialogCell
     protected override void SetCommentToggle(bool isOpen)
     {
         if (w1 != 0) goto B5;
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
-    B2:
-        if (w8 == 0) goto B7;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
 
     B3:
 
@@ -113,11 +114,12 @@ class StoryIntroductionCommentListDialogCell
 
     B5:
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
 
-    B6:
+    B10:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B3;
 
     B7:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
@@ -129,19 +131,19 @@ class StoryIntroductionCommentListDialogCell
 
     public void SetCommunityReportButtonText(string text)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetWordingKey);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetEnableCommunityReportButton(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -173,7 +175,7 @@ class StoryIntroductionCommentListDialogCell
 
     protected override void SetupToggle(Nullable<bool> toggleArrowStatus)
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:

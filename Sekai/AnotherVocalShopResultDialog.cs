@@ -82,12 +82,12 @@ class AnotherVocalShopResultDialog
     B13:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -120,22 +120,22 @@ class AnotherVocalShopResultDialog
 
     B27:
         UnresolvedCall();
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
 
-    B32:
+    B37:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B23;
         UnresolvedCall();
 
-    B35:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

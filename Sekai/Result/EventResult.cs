@@ -30,16 +30,16 @@ class EventResult
 
     public UniTask PlayStartAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1112 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 1068 bytes, 60 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.Result.ResultScreenBase.SetActive x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
-        // Generated implementations: 2, 1124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -68,10 +68,10 @@ class EventResult
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B18;
         if (x8 == 0) goto B18;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B8:
+    B25:
         AssetBundleNames.GetEventLogoBundleName(/* … */);
         if (x21 == 0) goto B18;
         AssetManager.LoadAssetBundle(/* … */);
@@ -129,22 +129,16 @@ class EventResult
         if (x8 == 0) goto B31;
         if (x0 == 0) goto B31;
         MasterDataManager.GetMasterEventStoryFromEventId(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B7:
+    B35:
         UnresolvedCall();
-        // cmp w8, #0
-        // ccmp x21, #0, #4, eq
-        if (ArmCondition.NE) goto B11;
-        if (x0 == 0) goto B31;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B31;
-        TailCall(UnityEngine.GameObject.SetActive);
-
-    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B39;
+        if (x21 == 0) goto B39;
         EventUtility.GetNextEpisodeTextFrom(/* … */);
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if (x20 == 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
@@ -171,8 +165,13 @@ class EventResult
         UI.CustomTextMesh.SetWordingText(/* … */);
         if (x0 == 0) goto B31;
         UI.CustomTextMesh.SetText(/* … */);
-        if (x0 != 0) goto B29;
-        goto B31;
+        goto B42;
+
+    B39:
+        if (x0 == 0) goto B31;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B31;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B25:
         if (x20 == 0) goto B31;
@@ -181,9 +180,9 @@ class EventResult
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B31;
         UI.CustomTextMesh.SetWordingText(/* … */);
-        if (x0 == 0) goto B31;
 
-    B29:
+    B42:
+        if (x0 == 0) goto B31;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B31;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -202,7 +201,7 @@ class EventResult
 
     private void SetupRewardPanel(EventResult.Data data)
     {
-        // Generated implementations: 1, 332 bytes total.
+        // Generated implementations: 1, 328 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -223,13 +222,14 @@ class EventResult
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B25;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B25;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if (x22 == 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B10:
+    B31:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x8 == 0) goto B25;
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
@@ -265,7 +265,7 @@ class EventResult
 
     private void SetupScoreBonusView(EventResult.Data data)
     {
-        // Generated implementations: 1, 332 bytes total.
+        // Generated implementations: 1, 328 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -286,14 +286,15 @@ class EventResult
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B26;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B26;
-        if (x9 == 0) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if (x22 == 0) goto B26;
+        if (x8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B11:
+    B30:
         UnresolvedCall();
-        if (w8 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         if (x8 == 0) goto B26;
         if (x8 == 0) goto B26;
         WorldBloomChapterUtility.CollectWorldBloomMaster(/* … */);

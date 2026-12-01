@@ -39,20 +39,18 @@ class JoinMysekaiActionState
         if (x0 == 0) goto B18;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B18;
-        if (x9 == 0) goto B15;
+        if (x9 == 0) goto B20;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B21;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B20:
         UnresolvedCall();
-        goto B17;
+        TailJumpIndirect(x3);
 
-    B16:
-
-    B17:
+    B21:
         TailJumpIndirect(x3);
 
     B18:
@@ -61,17 +59,17 @@ class JoinMysekaiActionState
 
     private UniTask HideSiteEnvironment()
     {
-        // Async MoveNext: 612 bytes, 35 blocks, 14 conditional branches.
+        // Async MoveNext: 604 bytes, 35 blocks, 13 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiNotice.HideSiteEnvironmentInfo x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 624 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 616 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -87,27 +85,27 @@ class JoinMysekaiActionState
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B6;
         Mysekai.MysekaiTopicsManager.HasTopic(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B5;
+        if ((w0 & (1UL << 0)) == 0) goto B10;
         return Result();
 
-    B5:
+    B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
-        if (x19 == 0) goto B9;
+    B12:
+        if (x0 == 0) goto B6;
         TailCall(Sekai.UserDataManager.ContainsTemporaryCache);
 
-    B9:
+    B6:
         UnresolvedCall();
     }
 
     private UniTask JoinMysekaiActionCore(CancellationToken token)
     {
-        // Async MoveNext: 2840 bytes, 172 blocks, 71 conditional branches.
+        // Async MoveNext: 2788 bytes, 168 blocks, 67 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
@@ -122,11 +120,11 @@ class JoinMysekaiActionState
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 2852 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2800 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -137,7 +135,7 @@ class JoinMysekaiActionState
 
     public UniTask JoinMysekaiEndAction(CancellationToken token)
     {
-        // Async MoveNext: 1988 bytes, 125 blocks, 53 conditional branches.
+        // Async MoveNext: 1920 bytes, 120 blocks, 48 conditional branches.
         // Async call: CP.SystemUtility.DelayCall x1
         // Async call: Sekai.Mysekai.JoinMysekaiActionState.IsRefresh x1
         // Async call: Sekai.Mysekai.JoinMysekaiActionState.Refresh x1
@@ -146,11 +144,11 @@ class JoinMysekaiActionState
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
-        // Generated implementations: 3, 2144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -185,14 +183,14 @@ class JoinMysekaiActionState
 
     public UniTask OnJoinMysekaiActionCore(CancellationToken token)
     {
-        // Async MoveNext: 1544 bytes, 100 blocks, 45 conditional branches.
+        // Async MoveNext: 1504 bytes, 97 blocks, 42 conditional branches.
         // Async call: Sekai.Mysekai.JoinMysekaiActionState.JoinMysekaiActionCore x1
         // Async call: Sekai.Mysekai.JoinMysekaiActionState.ReturnMysekaiAction x1
-        // Generated implementations: 2, 1556 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1516 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -203,15 +201,15 @@ class JoinMysekaiActionState
 
     public UniTask OnJoinMysekaiPreAction(CancellationToken token)
     {
-        // Async MoveNext: 1276 bytes, 79 blocks, 35 conditional branches.
+        // Async MoveNext: 1232 bytes, 76 blocks, 32 conditional branches.
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
-        // Generated implementations: 2, 1288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -221,7 +219,7 @@ class JoinMysekaiActionState
 
     private UniTask PlayExitMyRoomAction(PlayerAvatarPresenter player, CancellationToken token)
     {
-        // Async MoveNext: 1552 bytes, 99 blocks, 40 conditional branches.
+        // Async MoveNext: 1508 bytes, 96 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Mysekai.FixtureController.get_UId x1
@@ -234,11 +232,11 @@ class JoinMysekaiActionState
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.get_UserId x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1564 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1520 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -261,10 +259,10 @@ class JoinMysekaiActionState
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -276,7 +274,7 @@ class JoinMysekaiActionState
 
     private UniTask Refresh()
     {
-        // Async MoveNext: 2064 bytes, 135 blocks, 49 conditional branches.
+        // Async MoveNext: 2008 bytes, 132 blocks, 46 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
@@ -294,11 +292,11 @@ class JoinMysekaiActionState
         // Async call: Sekai.UserDataManager.RemoveTemporaryCache x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
-        // Generated implementations: 3, 2120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2064 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -308,15 +306,15 @@ class JoinMysekaiActionState
 
     private UniTask RefreshStaminaOnJoin(HarvestPlayerHeadUpDisplay staminaView, CancellationToken token)
     {
-        // Async MoveNext: 1624 bytes, 104 blocks, 47 conditional branches.
+        // Async MoveNext: 1544 bytes, 98 blocks, 41 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.Mysekai.HarvestPlayerHeadUpDisplay.Init x1
         // Async call: Sekai.Mysekai.HarvestPlayerHeadUpDisplay.RefreshStaminaViewAsync x1
-        // Generated implementations: 2, 1636 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1556 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -327,7 +325,7 @@ class JoinMysekaiActionState
 
     private UniTask ReturnMysekaiAction(CancellationToken token)
     {
-        // Async MoveNext: 1988 bytes, 117 blocks, 44 conditional branches.
+        // Async MoveNext: 1960 bytes, 115 blocks, 42 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.LiveTransitioner.SafeFinish x1
@@ -347,11 +345,11 @@ class JoinMysekaiActionState
         // Async call: Sekai.Mysekai.PlayerAvatarView.SetVisible x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 2, 2000 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -362,17 +360,17 @@ class JoinMysekaiActionState
 
     private UniTask ShowSiteEnvironment()
     {
-        // Async MoveNext: 620 bytes, 35 blocks, 14 conditional branches.
+        // Async MoveNext: 612 bytes, 35 blocks, 13 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiNotice.ShowSiteEnvironmentInfo x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 632 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 624 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -381,17 +379,17 @@ class JoinMysekaiActionState
 
     private UniTask StartMysekaiTransition(CancellationToken token)
     {
-        // Async MoveNext: 1108 bytes, 62 blocks, 28 conditional branches.
+        // Async MoveNext: 1064 bytes, 59 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.LiveTransitioner.SafeFinish x1
         // Async call: Sekai.Mysekai.MysekaiTransitioner.SafeFinish x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1076 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -5,13 +5,13 @@ class ApplicationLogger
 {
     static ApplicationLogger()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         UnresolvedCall();
@@ -22,10 +22,10 @@ class ApplicationLogger
 
     public ApplicationLogger()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(CP.SingletonMonoBehaviour<object>..ctor);
     }
 
@@ -87,48 +87,50 @@ class ApplicationLogger
 
     B7:
         CP.FileUtility.GetFilePaths(/* … */);
-        if (w8 == 0) goto B15;
-        if (x22 == 0) goto B16;
+        if (w8 == 0) goto B142;
+        if (x21 == 0) goto B143;
 
     B9:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B19;
 
-    B10:
-        if (x9 == 0) goto B14;
+    B139:
+        if (x9 == 0) goto B140;
 
     B12:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B145;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B140:
         UnresolvedCall();
-        goto B21;
+        CallIndirect(x9);
+        if (x0 != 0) goto B22;
+        goto B107;
 
-    B15:
+    B142:
         UnresolvedCall();
-        if (x22 != 0) goto B9;
+        if (x21 != 0) goto B9;
 
-    B16:
-        if (w9 != 0) goto B18;
+    B143:
+        if (w9 != 0) goto B144;
         UnresolvedCall();
 
-    B18:
+    B144:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B10;
+        if (x0 != 0) goto B139;
 
     B19:
         UnresolvedCall();
 
-    B20:
-
-    B21:
-        CallIndirect(x8);
+    B145:
+        CallIndirect(x9);
         if (x0 == 0) goto B107;
+
+    B22:
 
     B23:
         if (x9 == 0) goto B27;
@@ -371,8 +373,8 @@ class ApplicationLogger
         goto B135;
         goto B135;
         goto B135;
-        goto B129;
         goto B135;
+        goto B129;
         goto B135;
 
     B129:
@@ -750,10 +752,10 @@ class ApplicationLogger
 
     private bool IsMatchDate(DateTime date)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 

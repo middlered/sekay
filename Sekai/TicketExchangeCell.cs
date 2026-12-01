@@ -19,19 +19,19 @@ class TicketExchangeCell
 
     private void SetItemName(string displayName)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetThumbnailSize(Vector3 size)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_localScale);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -64,25 +64,24 @@ class TicketExchangeCell
         TicketExchangeCell.SetupByRemainNum(/* … */);
         TicketExchangeCell.SetupCost(/* … */);
         if (x8 == 0) goto B25;
-        if (w9 == 0) goto B19;
-        // cmp w8, #0
-        if (x0 != 0) goto B20;
-        goto B25;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B29;
+        goto B30;
 
     B18:
         return;
 
-    B19:
-        if (x0 == 0) goto B25;
+    B29:
 
-    B20:
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B25;
+    B30:
         if (x0 == 0) goto B25;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
-        // cmp x8, #0
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B25;
+        _ = TicketExchangeCell.ViewData.HasFreebie;
+        if (x20 == 0) goto B25;
         UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -246,18 +245,18 @@ class TicketExchangeCell
     B7:
         if (x0 == 0) goto B24;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B27;
         UnityEngine.Object.Destroy(/* … */);
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
     B10:
         if (x0 != 0) goto B14;
         goto B24;
 
-    B12:
+    B27:
         UnresolvedCall();
         UnityEngine.Object.Destroy(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
 
     B13:
         UnresolvedCall();

@@ -11,12 +11,12 @@ class ScreenLayerNormalLoginBonus
     protected override void EndScreen()
     {
         // Generated implementations: 1, 4 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return;
 
     B4:
@@ -139,7 +139,7 @@ class ScreenLayerNormalLoginBonus
     B7:
         // cmp w8, #2
         if (ArmCondition.HS) goto B9;
-        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
     B9:
         return;
@@ -255,14 +255,14 @@ class ScreenLayerNormalLoginBonus
         LoginBonusCell.Setup(/* … */);
         LoginBonusCell.SetNum(/* … */);
         // cmp w21, w23
-        if (ArmCondition.LT) goto B15;
-        // cmp w27, w25
+        if (ArmCondition.LT) goto B20;
+        // cmp w28, w25
         if (ArmCondition.NE) goto B8;
         goto B16;
 
-    B15:
+    B20:
         LoginBonusCell.SetReceive(/* … */);
-        // cmp w27, w25
+        // cmp w28, w25
         if (ArmCondition.NE) goto B8;
 
     B16:

@@ -97,51 +97,53 @@ class AnotherCutInUtility
 
     B2:
         if (x19 == 0) goto B13;
-        if (x8 == 0) goto B24;
-        if (w8 == 0) goto B15;
-        if (x8 == 0) goto B24;
-        if (x8 == 0) goto B24;
-        if (w8 != 0) goto B9;
+        if (x8 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
+        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B11:
+    B29:
         DeckUtility.CollectValidAnotherCutInSettingsDeck(/* … */);
-        if (w8 == 0) goto B22;
+        if (w9 != 0) goto B12;
+        goto B35;
+
+    B13:
+        if (w8 == 0) goto B36;
+        TailCall(Sekai.Core.Live.CutInFlags.SetDisableAll);
+
+    B15:
+        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
+        if (w8 != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
+        DeckUtility.CollectValidAnotherCutInSettingsMulti(/* … */);
+        if (w9 == 0) goto B35;
 
     B12:
         TailCall(Sekai.Core.Live.CutInFlags.SetFlag);
 
-    B13:
-        if (w8 == 0) goto B23;
-        TailCall(Sekai.Core.Live.CutInFlags.SetDisableAll);
-
-    B15:
-        if (x8 == 0) goto B24;
-        if (x8 == 0) goto B24;
-        if (w8 != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        if (w8 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        DeckUtility.CollectValidAnotherCutInSettingsMulti(/* … */);
-        if (w8 != 0) goto B12;
-
-    B22:
+    B35:
         UnresolvedCall();
         TailCall(Sekai.Core.Live.CutInFlags.SetFlag);
 
-    B23:
+    B36:
         UnresolvedCall();
         TailCall(Sekai.Core.Live.CutInFlags.SetDisableAll);
 
-    B24:
+    B20:
         UnresolvedCall();
     }
 
@@ -202,29 +204,29 @@ class AnotherCutInUtility
         if (ArmCondition.EQ) goto B30;
 
     B17:
-        if (w8 == 0) goto B19;
+        if (w8 == 0) goto B36;
         TailCall(Sekai.Core.Live.CutInFlags.SetDisableAll);
 
-    B19:
+    B36:
         UnresolvedCall();
         TailCall(Sekai.Core.Live.CutInFlags.SetDisableAll);
 
     B20:
         if (x8 == 0) goto B33;
         if (x8 == 0) goto B33;
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B24:
-        if (w8 != 0) goto B26;
+    B38:
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B26:
+    B40:
         DeckUtility.CollectValidAnotherCutInSettingsDeck(/* … */);
-        if (w8 == 0) goto B28;
+        if (w9 == 0) goto B41;
         TailCall(Sekai.Core.Live.CutInFlags.SetFlag);
 
-    B28:
+    B41:
         UnresolvedCall();
         TailCall(Sekai.Core.Live.CutInFlags.SetFlag);
 
@@ -232,10 +234,10 @@ class AnotherCutInUtility
 
     B30:
         // cmp w8, w12
-        if (ArmCondition.HS) goto B32;
+        if (ArmCondition.HS) goto B43;
         TailCall(Sekai.AnotherCutInUtility.SetMulti);
 
-    B32:
+    B43:
         // cmp x8, x11
         TailCall(Sekai.AnotherCutInUtility.SetMulti);
 

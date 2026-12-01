@@ -39,14 +39,14 @@ class MysekaObjectHeadUpDisplayController
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B14;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B10:
+    B17:
         UnityEngine.Object.Destroy(/* … */);
         if (x0 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
-        // cmp x23, x8
+        // cmp x22, x8
         if (ArmCondition.LT) goto B6;
 
     B12:
@@ -113,12 +113,12 @@ class MysekaObjectHeadUpDisplayController
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -219,12 +219,12 @@ class MysekaObjectHeadUpDisplayController
     B10:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -303,10 +303,10 @@ class MysekaObjectHeadUpDisplayController
         CallIndirect(x9);
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B8:
+    B14:
         UnityEngine.Object.Destroy(/* … */);
         if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);

@@ -53,11 +53,11 @@ class UIPartsPhotoAlbumThumbnail
 
     private void OnSelected()
     {
-        if (x8 == 0) goto B3;
-        if (x9 == 0) goto B3;
+        if (x8 == 0) goto B6;
+        if (x9 == 0) goto B6;
         CallIndirect(x8);
 
-    B3:
+    B6:
         return;
     }
 
@@ -69,10 +69,10 @@ class UIPartsPhotoAlbumThumbnail
         // Async call: System.Enum.ToString x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Generated implementations: 2, 960 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -173,10 +173,10 @@ class UIPartsPhotoAlbumThumbnail
         if (x20 == 0) goto B23;
 
     B10:
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B12:
+    B25:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -205,12 +205,12 @@ class UIPartsPhotoAlbumThumbnail
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B23;
         // cmp w8, #0
-        goto B22;
+        goto B26;
 
     B21:
         if (x0 == 0) goto B23;
 
-    B22:
+    B26:
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         return;
 
@@ -220,13 +220,13 @@ class UIPartsPhotoAlbumThumbnail
 
     private void SetupFrame(string frameAssetBundleName, string frameAssetBundleFileName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B33:
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B11;
         if (x8 == 0) goto B23;
@@ -242,10 +242,10 @@ class UIPartsPhotoAlbumThumbnail
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B10:
+    B35:
         goto B20;
 
     B11:
@@ -255,19 +255,15 @@ class UIPartsPhotoAlbumThumbnail
         if ((w8 & (1UL << 0)) == 0) goto B28;
 
     B14:
-        if (w8 == 0) goto B29;
+        if (w8 == 0) goto B41;
 
-    B15:
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+    B37:
+        if ((w8 & (1UL << 0)) == 0) goto B42;
 
-    B16:
-        UnresolvedCall();
+    B38:
+        if (w8 == 0) goto B43;
 
-    B17:
-        if (w8 != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
+    B39:
 
     B20:
         TailCall(CP.LogUtility.LogError);
@@ -295,12 +291,19 @@ class UIPartsPhotoAlbumThumbnail
 
     B28:
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B37;
 
-    B29:
+    B41:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B16;
-        goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
+
+    B42:
+        UnresolvedCall();
+        if (w8 != 0) goto B39;
+
+    B43:
+        UnresolvedCall();
+        goto B39;
 
     B31:
         UnresolvedCall();
@@ -308,7 +311,7 @@ class UIPartsPhotoAlbumThumbnail
 
     private UniTask SetupPhotoAsync(string photoThumbnailImagePath)
     {
-        // Async MoveNext: 1592 bytes, 92 blocks, 34 conditional branches.
+        // Async MoveNext: 1568 bytes, 89 blocks, 33 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -318,11 +321,11 @@ class UIPartsPhotoAlbumThumbnail
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.UI.RawImage.set_texture x2
-        // Generated implementations: 2, 1604 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1580 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -365,10 +368,10 @@ class UIPartsPhotoAlbumThumbnail
         // Async call: System.Enum.ToString x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Generated implementations: 2, 972 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

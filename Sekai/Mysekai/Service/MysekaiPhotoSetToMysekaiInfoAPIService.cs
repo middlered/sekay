@@ -10,7 +10,7 @@ class MysekaiPhotoSetToMysekaiInfoAPIService
 
     private UniTask ExecuteCoreAsync(Nullable<int> userMysekaiPhotoSeq)
     {
-        // Async MoveNext: 1520 bytes, 81 blocks, 32 conditional branches.
+        // Async MoveNext: 1464 bytes, 78 blocks, 29 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -21,11 +21,11 @@ class MysekaiPhotoSetToMysekaiInfoAPIService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1552 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1496 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35,12 +35,12 @@ class MysekaiPhotoSetToMysekaiInfoAPIService
 
     public UniTask ExecuteReleaseAsync()
     {
-        // Async MoveNext: 1104 bytes, 62 blocks, 28 conditional branches.
-        // Generated implementations: 2, 1116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1056 bytes, 59 blocks, 25 conditional branches.
+        // Generated implementations: 2, 1068 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -50,13 +50,13 @@ class MysekaiPhotoSetToMysekaiInfoAPIService
 
     public UniTask ExecuteSettingAsync(int userMysekaiPhotoSeq)
     {
-        // Async MoveNext: 1156 bytes, 62 blocks, 28 conditional branches.
+        // Async MoveNext: 1108 bytes, 59 blocks, 25 conditional branches.
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
-        // Generated implementations: 2, 1168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1120 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -15,10 +15,10 @@ class CharacterArchiveGachaCategoryReleaseConditionDialog
 
     public void Initialize(int cardId, string cardNamePrefix, string characterName, string releaseCondition)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         CharacterArchiveGachaCategoryReleaseConditionDialog.InitializeCardThumbnail(/* … */);
         System.String.Concat(/* … */);
         if (x23 == 0) goto B5;

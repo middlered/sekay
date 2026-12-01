@@ -10,18 +10,18 @@ class LearnSiteEnvironmentGameState
 
     public void OnEnter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
-        if (x20 == 0) goto B12;
+        if (x21 == 0) goto B12;
         Mysekai.EventDispatcher.Publish(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();

@@ -14,10 +14,10 @@ class NPCAvatarPhotoShotObjective
         // Async call: Sekai.Mysekai.NPCAvatarPhotoShotObjective.TryWaitForExitPhotoShotMode x1
         // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x1
         // Generated implementations: 2, 800 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -37,7 +37,7 @@ class NPCAvatarPhotoShotObjective
 
     private UniTask<bool> TryWaitForExitPhotoShotMode(NPCBehaviourReferences reference, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1396 bytes, 91 blocks, 35 conditional branches.
+        // Async MoveNext: 1340 bytes, 88 blocks, 32 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
@@ -47,17 +47,17 @@ class NPCAvatarPhotoShotObjective
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1584 bytes total.
+        // Generated implementations: 3, 1528 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

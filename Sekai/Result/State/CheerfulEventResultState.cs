@@ -28,7 +28,8 @@ class CheerfulEventResultState
         if (x0 == 0) goto B10;
         CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.HideStamp(/* … */);
         if (x0 == 0) goto B10;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         DialogUtility.ShowLiveResultEventMaintenanceDialog(/* … */);
         if (x0 == 0) goto B10;
 
@@ -48,7 +49,7 @@ class CheerfulEventResultState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1844 bytes, 124 blocks, 51 conditional branches.
+        // Async MoveNext: 1760 bytes, 118 blocks, 45 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.SetActivePublicRoomOnceAgainButton x1
         // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.SetActiveToEventTopButton x1
@@ -58,11 +59,11 @@ class CheerfulEventResultState
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowInheritLimitStartDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowRewardDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.UpdateProgressButtonText x1
-        // Generated implementations: 2, 1856 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1772 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -71,10 +72,10 @@ class CheerfulEventResultState
 
     protected override void OnNextProgress()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.OnEventResultEnd);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -85,15 +86,15 @@ class CheerfulEventResultState
 
     protected override UniTaskVoid PlayStartAnimationAsync(CancellationToken token)
     {
-        // Async MoveNext: 1188 bytes, 78 blocks, 34 conditional branches.
+        // Async MoveNext: 1152 bytes, 75 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.Result.EventResult.PlayStartAnimation x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
-        // Generated implementations: 2, 1200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

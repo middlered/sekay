@@ -26,19 +26,19 @@ class StreamingLiveEnterWithTicketOrWithoutTicketDialog
         if (x21 == 0) goto B14;
         UI.CustomTextMesh.SetText(/* … */);
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B6:
+    B17:
         AssetBundleNames.GetStreamingLiveTicketName(/* … */);
         // cmp w20, #0
         if (x21 == 0) goto B14;
         UI.UITextureLoader.Load(/* … */);
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B9:
+    B20:
         AssetBundleNames.GetStreamingLiveTicketName(/* … */);
         if (x20 == 0) goto B14;
         UI.UITextureLoader.Load(/* … */);

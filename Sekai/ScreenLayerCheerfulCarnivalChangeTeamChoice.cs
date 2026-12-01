@@ -19,10 +19,10 @@ class ScreenLayerCheerfulCarnivalChangeTeamChoice
         // Async call: Sekai.ScreenManager.get_Instance x3
         // Async call: Sekai.TimeUtility.IsPassedCurrentTime x1
         // Generated implementations: 2, 1404 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -276,10 +276,10 @@ class ScreenLayerCheerfulCarnivalChangeTeamChoice
         UnresolvedCall();
 
     B42:
-        if (w8 != 0) goto B44;
+        if (w8 != 0) goto B58;
         UnresolvedCall();
 
-    B44:
+    B58:
         CP.LogUtility.LogError(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B48;
         if (w8 == 0) goto B49;
@@ -439,7 +439,7 @@ class ScreenLayerCheerfulCarnivalChangeTeamChoice
 
     private void ShowSecondChoiceDialog()
     {
-        // Generated implementations: 1, 308 bytes total.
+        // Generated implementations: 1, 304 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 

@@ -62,37 +62,37 @@ class UserCard
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B5;
-        goto B6;
+        goto B20;
 
     B5:
 
-    B6:
+    B20:
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 == 0) goto B15;
+        if (x25 == 0) goto B15;
 
-    B8:
-        // cmp x27, x8
-        if (ArmCondition.GE) goto B16;
+    B21:
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B26;
         if (x8 == 0) goto B15;
-        // cmp x27, x9
+        // cmp x23, x9
         if (ArmCondition.HS) goto B17;
         UnresolvedCall();
         CallConstructor<UserCardEpisode>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x21 == 0) goto B24;
         UnresolvedCall();
         if (x0 == 0) goto B18;
 
-    B13:
-        // cmp x27, x8
+    B24:
+        // cmp x23, x8
         if (ArmCondition.HS) goto B17;
         UnresolvedCall();
-        if (x24 != 0) goto B8;
+        if (x25 != 0) goto B21;
 
     B15:
         UnresolvedCall();
 
-    B16:
+    B26:
         return Result();
 
     B17:

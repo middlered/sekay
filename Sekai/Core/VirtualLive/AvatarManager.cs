@@ -5,28 +5,18 @@ class AvatarManager
 {
     public AvatarManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if (w8 == 0) goto B14;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B11:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B15;
 
-    B6:
+    B12:
         System.Enum.GetValues(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B3;
+
+    B7:
         _ = System.Array.Length;
         UnresolvedCall();
         UnresolvedCall();
@@ -38,16 +28,37 @@ class AvatarManager
         UnresolvedCall();
         TailCall(System.Object..ctor);
 
-    B8:
+    B13:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B14:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B12;
+
+    B15:
+        UnresolvedCall();
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B7;
+
+    B3:
         UnresolvedCall();
     }
 
     public void ChangeOtherAvatarMotion(MasterAvatarMotion motion)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.VirtualLive.FarAvatarGroup.ChangeMotion);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -79,10 +90,10 @@ class AvatarManager
 
     public void ChangeOtherPenlightRandomColor(UnitType unitType, float start, float end, float offset)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.VirtualLive.FarAvatarGroup.ChangePenlightRandomColor);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -100,10 +111,10 @@ class AvatarManager
         // Async call: UnityEngine.ParticleSystem.get_main x1
         // Async call: UnityEngine.ParticleSystem.MainModule.set_loop x1
         // Generated implementations: 3, 1504 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -172,10 +183,10 @@ class AvatarManager
 
     public void EndAdjustRhythm()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.VirtualLive.FarAvatarGroup.EndAdjustRhythm);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -189,47 +200,47 @@ class AvatarManager
         if (x0 == 0) goto B15;
         CallIndirect(x9);
         if (x0 == 0) goto B15;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B18;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B21;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B18:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B15;
 
-    B9:
-        if (x9 == 0) goto B13;
+    B19:
+        if (x9 == 0) goto B20;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B20:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B14:
-        CallIndirect(x8);
-        if (x0 != 0) goto B9;
+    B21:
+        CallIndirect(x9);
+        if (x0 != 0) goto B19;
 
     B15:
         UnresolvedCall();
 
-    B16:
+    B22:
         TailJumpIndirect(x2);
     }
 
     private void FinishFarAvatarJumpMode()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.VirtualLive.FarAvatarGroup.FinishJumpMode);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -244,18 +255,18 @@ class AvatarManager
         if (x0 == 0) goto B11;
         CallIndirect(x9);
         if (x0 == 0) goto B11;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B13;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B14;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B13:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B10:
+    B14:
         TailJumpIndirect(x2);
 
     B11:
@@ -272,38 +283,38 @@ class AvatarManager
         if (x0 == 0) goto B15;
         CallIndirect(x9);
         if (x0 == 0) goto B15;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B18;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B21;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B18:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B15;
 
-    B9:
-        if (x9 == 0) goto B13;
+    B19:
+        if (x9 == 0) goto B20;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B20:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B14:
-        CallIndirect(x8);
-        if (x0 != 0) goto B9;
+    B21:
+        CallIndirect(x9);
+        if (x0 != 0) goto B19;
 
     B15:
         UnresolvedCall();
 
-    B16:
+    B22:
         TailJumpIndirect(x2);
     }
 
@@ -317,38 +328,38 @@ class AvatarManager
         if (x0 == 0) goto B15;
         CallIndirect(x9);
         if (x0 == 0) goto B15;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B18;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B21;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B18:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B15;
 
-    B9:
-        if (x9 == 0) goto B13;
+    B19:
+        if (x9 == 0) goto B20;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B20:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B14:
-        CallIndirect(x8);
-        if (x0 != 0) goto B9;
+    B21:
+        CallIndirect(x9);
+        if (x0 != 0) goto B19;
 
     B15:
         UnresolvedCall();
 
-    B16:
+    B22:
         TailJumpIndirect(x2);
     }
 
@@ -381,12 +392,11 @@ class AvatarManager
 
     public void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         _ = UnityEngine.AI.NavMeshDataInstance.valid;
         if (w0 != 0) goto B7;
+
+    B3:
         if (w8 == 0) goto B8;
 
     B4:
@@ -396,6 +406,11 @@ class AvatarManager
     B5:
         if (x0 == 0) goto B10;
         TailCall(UnityEngine.Behaviour.set_enabled);
+
+    B13:
+        UnresolvedCall();
+        _ = UnityEngine.AI.NavMeshDataInstance.valid;
+        if (w0 == 0) goto B3;
 
     B7:
         UnityEngine.AI.NavMeshDataInstance.Remove(/* … */);
@@ -445,44 +460,45 @@ class AvatarManager
         if (x0 == 0) goto B65;
         CallIndirect(x9);
         if (x0 == 0) goto B65;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B70;
+
+    B68:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B72;
+        if (ArmCondition.NE) goto B68;
+
+    B70:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x0 != 0) goto B6;
+        goto B65;
+
+    B72:
+        CallIndirect(x9);
+        if (x0 == 0) goto B65;
+
+    B6:
+        if (x9 == 0) goto B73;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B74;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B73:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B13;
-        goto B65;
-
-    B12:
-        CallIndirect(x8);
-        if (x0 == 0) goto B65;
-
-    B13:
-        if (x9 == 0) goto B17;
-
-    B15:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B19;
-        if (ArmCondition.NE) goto B15;
-
-    B17:
-        UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x8 != 0) goto B20;
         goto B65;
 
-    B19:
-        CallIndirect(x8);
+    B74:
+        CallIndirect(x9);
         if (x8 == 0) goto B65;
 
     B20:
         if (x8 == 0) goto B65;
-        if (w8 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B65;
         if (x9 == 0) goto B65;
@@ -605,21 +621,21 @@ class AvatarManager
     B14:
         CallIndirect(x9);
         if (x0 == 0) goto B22;
-        if (x9 == 0) goto B19;
+        if (x9 == 0) goto B31;
 
     B17:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B20;
         if (ArmCondition.NE) goto B17;
 
-    B19:
+    B31:
         UnresolvedCall();
-        goto B21;
+        goto B32;
 
     B20:
 
-    B21:
-        CallIndirect(x8);
+    B32:
+        CallIndirect(x9);
 
     B22:
         if (w20 == 0) goto B25;
@@ -650,7 +666,7 @@ class AvatarManager
 
     public void RelayoutStage(int stageId, bool isInit = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -664,19 +680,20 @@ class AvatarManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B78:
+        if ((w8 & (1UL << 0)) != 0) goto B79;
         UnresolvedCall();
 
-    B4:
+    B79:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B83;
+        if ((w9 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B80:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -685,24 +702,24 @@ class AvatarManager
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
 
-    B12:
+    B81:
         UnresolvedCall();
-        // cmp w23, w21
+        // cmp w22, w21
         if (ArmCondition.NE) goto B14;
-        if (w8 != 0) goto B76;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
 
     B14:
 
-    B15:
+    B83:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B85;
         UnresolvedCall();
 
-    B17:
+    B85:
         AssetBundleNames.GetVirtualLiveAvatarMapName(/* … */);
         System.Int32.ToString(/* … */);
         if (w8 != 0) goto B19;
@@ -717,7 +734,7 @@ class AvatarManager
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (w8 == 0) goto B23;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B24;
+        if (w0 != 0) goto B86;
         goto B70;
 
     B23:
@@ -725,7 +742,7 @@ class AvatarManager
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B70;
 
-    B24:
+    B86:
         _ = UnityEngine.AI.NavMeshDataInstance.valid;
         if (w0 == 0) goto B26;
         UnityEngine.AI.NavMeshDataInstance.Remove(/* … */);
@@ -735,21 +752,21 @@ class AvatarManager
         if (x0 == 0) goto B77;
         CallIndirect(x9);
         if (x0 == 0) goto B77;
-        if (x9 == 0) goto B32;
+        if (x9 == 0) goto B88;
 
     B30:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B34;
+        if (ArmCondition.EQ) goto B89;
         if (ArmCondition.NE) goto B30;
 
-    B32:
+    B88:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x21 != 0) goto B35;
         goto B77;
 
-    B34:
-        CallIndirect(x8);
+    B89:
+        CallIndirect(x9);
         if (x21 == 0) goto B77;
 
     B35:
@@ -773,21 +790,21 @@ class AvatarManager
         if (x0 == 0) goto B77;
         CallIndirect(x9);
         if (x0 == 0) goto B77;
-        if (x9 == 0) goto B48;
+        if (x9 == 0) goto B91;
 
     B46:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B50;
+        if (ArmCondition.EQ) goto B92;
         if (ArmCondition.NE) goto B46;
 
-    B48:
+    B91:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (w20 != 0) goto B51;
         goto B70;
 
-    B50:
-        CallIndirect(x8);
+    B92:
+        CallIndirect(x9);
         if (w20 == 0) goto B70;
 
     B51:
@@ -853,7 +870,7 @@ class AvatarManager
     public void Setup(VirtualLiveController controller, Transform parent)
     {
         // Generated implementations: 1, 104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -863,7 +880,7 @@ class AvatarManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
@@ -874,20 +891,20 @@ class AvatarManager
         UnityEngine.Transform.SetParent(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B7:
-        if (x21 != 0) goto B11;
-        if (w9 != 0) goto B10;
+    B16:
+        if (x1 != 0) goto B18;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B10:
+    B17:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B18:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
@@ -927,7 +944,7 @@ class AvatarManager
 
     private UniTask SpawnItemAsync(MasterVirtualItem virtualItem, Vector3 position, bool isMine)
     {
-        // Async MoveNext: 2524 bytes, 162 blocks, 57 conditional branches.
+        // Async MoveNext: 2520 bytes, 162 blocks, 56 conditional branches.
         // Async call: CP.CRI.CriCore<object>.ExistsCueName x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -946,11 +963,11 @@ class AvatarManager
         // Async call: UnityEngine.Transform.set_localRotation x1
         // Async call: UnityEngine.Transform.set_localScale x1
         // Async call: UnityEngine.Transform.set_position x1
-        // Generated implementations: 2, 2536 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2532 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -969,39 +986,37 @@ class AvatarManager
         if (x0 == 0) goto B19;
         CallIndirect(x9);
         if (x0 == 0) goto B19;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B24;
+
+    B22:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.NE) goto B22;
+
+    B24:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x19 != 0) goto B26;
+        goto B19;
+
+    B25:
+        CallIndirect(x9);
+        if (x19 == 0) goto B19;
+
+    B26:
+        if (x0 == 0) goto B19;
+        if (x9 == 0) goto B27;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B28;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B27:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x19 != 0) goto B11;
-        goto B19;
+        TailJumpIndirect(x3);
 
-    B10:
-        CallIndirect(x8);
-        if (x19 == 0) goto B19;
-
-    B11:
-        if (x0 == 0) goto B19;
-        if (x9 == 0) goto B16;
-
-    B14:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
-        if (ArmCondition.NE) goto B14;
-
-    B16:
-        UnresolvedCall();
-        goto B18;
-
-    B17:
-
-    B18:
+    B28:
         TailJumpIndirect(x3);
 
     B19:
@@ -1018,39 +1033,37 @@ class AvatarManager
         if (x0 == 0) goto B19;
         CallIndirect(x9);
         if (x0 == 0) goto B19;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B24;
+
+    B22:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.NE) goto B22;
+
+    B24:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x19 != 0) goto B26;
+        goto B19;
+
+    B25:
+        CallIndirect(x9);
+        if (x19 == 0) goto B19;
+
+    B26:
+        if (x0 == 0) goto B19;
+        if (x9 == 0) goto B27;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B28;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B27:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x19 != 0) goto B11;
-        goto B19;
+        TailJumpIndirect(x3);
 
-    B10:
-        CallIndirect(x8);
-        if (x19 == 0) goto B19;
-
-    B11:
-        if (x0 == 0) goto B19;
-        if (x9 == 0) goto B16;
-
-    B14:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
-        if (ArmCondition.NE) goto B14;
-
-    B16:
-        UnresolvedCall();
-        goto B18;
-
-    B17:
-
-    B18:
+    B28:
         TailJumpIndirect(x3);
 
     B19:
@@ -1059,19 +1072,19 @@ class AvatarManager
 
     public void StartAdjustRhythm()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.VirtualLive.FarAvatarGroup.StartAdjustRhythm);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void StartFarAvatarJumpMode(float maxHeight, float powerMin, float powerMax, float gravity, bool isInfinite, float cpuRandomTimeMin, float cpuRandomTimeMax, float autoJumpRandomness)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.VirtualLive.FarAvatarGroup.StartJumpMode);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1087,20 +1100,18 @@ class AvatarManager
         if (x0 == 0) goto B13;
         CallIndirect(x9);
         if (x0 == 0) goto B13;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B15;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B15:
         UnresolvedCall();
-        goto B12;
+        TailJumpIndirect(x3);
 
-    B11:
-
-    B12:
+    B16:
         TailJumpIndirect(x3);
 
     B13:
@@ -1119,20 +1130,18 @@ class AvatarManager
         if (x0 == 0) goto B13;
         CallIndirect(x9);
         if (x0 == 0) goto B13;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B15;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B15:
         UnresolvedCall();
-        goto B12;
+        TailJumpIndirect(x3);
 
-    B11:
-
-    B12:
+    B16:
         TailJumpIndirect(x3);
 
     B13:
@@ -1149,39 +1158,37 @@ class AvatarManager
         if (x0 == 0) goto B19;
         CallIndirect(x9);
         if (x0 == 0) goto B19;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B24;
+
+    B22:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.NE) goto B22;
+
+    B24:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x19 != 0) goto B26;
+        goto B19;
+
+    B25:
+        CallIndirect(x9);
+        if (x19 == 0) goto B19;
+
+    B26:
+        if (x0 == 0) goto B19;
+        if (x9 == 0) goto B27;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B28;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B27:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x19 != 0) goto B11;
-        goto B19;
+        TailJumpIndirect(x3);
 
-    B10:
-        CallIndirect(x8);
-        if (x19 == 0) goto B19;
-
-    B11:
-        if (x0 == 0) goto B19;
-        if (x9 == 0) goto B16;
-
-    B14:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
-        if (ArmCondition.NE) goto B14;
-
-    B16:
-        UnresolvedCall();
-        goto B18;
-
-    B17:
-
-    B18:
+    B28:
         TailJumpIndirect(x3);
 
     B19:
@@ -1198,39 +1205,37 @@ class AvatarManager
         if (x0 == 0) goto B19;
         CallIndirect(x9);
         if (x0 == 0) goto B19;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B24;
+
+    B22:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.NE) goto B22;
+
+    B24:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x19 != 0) goto B26;
+        goto B19;
+
+    B25:
+        CallIndirect(x9);
+        if (x19 == 0) goto B19;
+
+    B26:
+        if (x0 == 0) goto B19;
+        if (x9 == 0) goto B27;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B28;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B27:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x19 != 0) goto B11;
-        goto B19;
+        TailJumpIndirect(x3);
 
-    B10:
-        CallIndirect(x8);
-        if (x19 == 0) goto B19;
-
-    B11:
-        if (x0 == 0) goto B19;
-        if (x9 == 0) goto B16;
-
-    B14:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
-        if (ArmCondition.NE) goto B14;
-
-    B16:
-        UnresolvedCall();
-        goto B18;
-
-    B17:
-
-    B18:
+    B28:
         TailJumpIndirect(x3);
 
     B19:
@@ -1247,46 +1252,44 @@ class AvatarManager
         if (x0 == 0) goto B15;
         CallIndirect(x9);
         if (x0 == 0) goto B15;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B19;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B19:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B15;
 
-    B9:
-        if (x9 == 0) goto B13;
+    B20:
+        if (x9 == 0) goto B21;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B21:
         UnresolvedCall();
-        goto B17;
+        TailJumpIndirect(x3);
 
-    B14:
-        CallIndirect(x8);
-        if (x0 != 0) goto B9;
+    B22:
+        CallIndirect(x9);
+        if (x0 != 0) goto B20;
 
     B15:
         UnresolvedCall();
 
-    B16:
-
-    B17:
+    B23:
         TailJumpIndirect(x3);
     }
 
     private void ThrowItem(MasterVirtualItem virtualItem, Vector3 throwPosition, Vector3 spawnPosition, bool isMine)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1297,12 +1300,12 @@ class AvatarManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B4:
+    B17:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x0 == 0) goto B14;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -1469,21 +1472,21 @@ class AvatarManager
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B14;
-        if (x22 == 0) goto B15;
-        // cmp w21, w8
+        if (x21 == 0) goto B15;
+        // cmp w22, w8
         if (ArmCondition.HS) goto B16;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B20;
         DG.Tweening.TweenExtensions.Kill(/* … */);
-        if (x22 == 0) goto B15;
+        if (x21 == 0) goto B15;
 
-    B11:
-        // cmp w21, w8
+    B20:
+        // cmp w22, w8
         if (ArmCondition.HS) goto B16;
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback<__Il2CppFullySharedGenericType>>(/* … */);
         DG.Tweening.DOVirtual.Float(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
-        // cmp w21, w8
+        // cmp w22, w8
         if (ArmCondition.HS) goto B16;
         UnresolvedCall();
 
@@ -1542,19 +1545,19 @@ class AvatarManager
         if (x1 == 0) goto B8;
         _ = MasterVirtualItem.EffectExpressionType;
         // cmp w0, #1
-        if (ArmCondition.EQ) goto B4;
-        if (w0 != 0) goto B7;
+        if (ArmCondition.EQ) goto B11;
+        if (w0 != 0) goto B13;
         TailCall(Sekai.Core.VirtualLive.AvatarManager.ThrowItem);
 
-    B4:
-        if (w8 != 0) goto B6;
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B6:
+    B12:
         Core.VirtualLive.AvatarManager.SpawnItemAsync(/* … */);
         TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
 
-    B7:
+    B13:
         return;
 
     B8:

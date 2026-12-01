@@ -74,12 +74,12 @@ class MotionStreamingMusicItemProp
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -154,12 +154,12 @@ class MotionStreamingMusicItemProp
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -248,7 +248,8 @@ class MotionStreamingMusicItemProp
 
     private void OnEnable()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.Streaming.MotionStreamingMusicItemProp.InitializeRenderers);
 
     B2:
@@ -257,7 +258,7 @@ class MotionStreamingMusicItemProp
 
     public UniTask<Tween> PlaySpawnTweenAsync()
     {
-        // Async MoveNext: 1780 bytes, 96 blocks, 38 conditional branches.
+        // Async MoveNext: 1720 bytes, 93 blocks, 35 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: DG.Tweening.DOTween.Sequence x1
         // Async call: DG.Tweening.DOVirtual.Float x2
@@ -270,17 +271,17 @@ class MotionStreamingMusicItemProp
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 5, 2228 bytes total.
+        // Generated implementations: 5, 2164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -368,17 +369,54 @@ class MotionStreamingMusicItemProp
         if (x10 == 0) goto B50;
         // cmp w9, w10
         // cmp w8, w9
-        // cmp w28, #1
+        // cmp w27, #1
         if (ArmCondition.LT) goto B48;
         // fcmp s8, s0
         // fcmp s8, #0.0
-        goto B35;
+        goto B61;
+
+    B60:
+        // cmp x27, x24
+        if (ArmCondition.EQ) goto B48;
+
+    B61:
+        if (x8 == 0) goto B50;
+        // cmp x24, x9
+        if (ArmCondition.HS) goto B51;
+        if ((w25 & (1UL << 31)) != 0) goto B60;
+        if (x8 == 0) goto B50;
+        // cmp w25, w9
+        if (ArmCondition.GE) goto B60;
+        // cmp x24, x9
+        if (ArmCondition.GE) goto B60;
+        // cmp x24, x9
+        if (ArmCondition.GE) goto B60;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x28 == 0) goto B60;
+        if (x26 == 0) goto B60;
+        if (x23 == 0) goto B50;
+        UnityEngine.Transform.set_position(/* … */);
+        UnityEngine.Quaternion.Lerp(/* … */);
+        UnityEngine.Transform.set_rotation(/* … */);
+        // cmp w8, w25
+        if (ArmCondition.NE) goto B60;
+        _ = UnityEngine.Component.transform;
+        if ((w8 & (1UL << 0)) != 0) goto B70;
+        UnresolvedCall();
+
+    B70:
+        if (x0 == 0) goto B50;
+        UnityEngine.Transform.set_position(/* … */);
+        UnityEngine.Quaternion.Lerp(/* … */);
+        UnityEngine.Transform.SetPositionAndRotation(/* … */);
+        goto B60;
 
     B56:
         if (x8 == 0) goto B50;
         if (x9 == 0) goto B50;
         // cmp w8, w9
-        // cmp w26, #1
+        // cmp w25, #1
         if (ArmCondition.LT) goto B48;
         goto B16;
 
@@ -386,79 +424,42 @@ class MotionStreamingMusicItemProp
         UnityEngine.Transform.set_localPosition(/* … */);
         UnityEngine.Transform.set_localRotation(/* … */);
 
-    B15:
-        // cmp x26, x22
+    B73:
+        // cmp x25, x22
         if (ArmCondition.EQ) goto B48;
 
     B16:
         if (x8 == 0) goto B50;
         // cmp x22, x9
         if (ArmCondition.HS) goto B51;
-        if ((w25 & (1UL << 31)) != 0) goto B15;
+        if ((w27 & (1UL << 31)) != 0) goto B73;
         if (x8 == 0) goto B50;
-        // cmp w25, w8
-        if (ArmCondition.GE) goto B15;
+        // cmp w27, w8
+        if (ArmCondition.GE) goto B73;
         // cmp x22, x8
-        if (ArmCondition.GE) goto B15;
+        if (ArmCondition.GE) goto B73;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x28 == 0) goto B15;
+        if (x28 == 0) goto B73;
         if (x8 == 0) goto B50;
-        // cmp w25, w9
+        // cmp w27, w9
         if (ArmCondition.HS) goto B51;
         if (x24 == 0) goto B50;
         UnityEngine.Transform.set_position(/* … */);
         UnityEngine.Transform.set_rotation(/* … */);
-        // cmp w8, w25
-        if (ArmCondition.NE) goto B15;
+        // cmp w8, w27
+        if (ArmCondition.NE) goto B73;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B79;
         UnresolvedCall();
 
-    B29:
-        if (x25 == 0) goto B50;
+    B79:
+        if (x0 == 0) goto B50;
         UnityEngine.Transform.set_position(/* … */);
         _ = UnityEngine.Transform.lossyScale;
         // fcmp s0, #0.0
         if (ArmCondition.EQ) goto B14;
         _ = UnityEngine.Transform.lossyScale;
         goto B14;
-
-    B32:
-        if (x27 == 0) goto B50;
-        UnityEngine.Transform.set_position(/* … */);
-        UnityEngine.Quaternion.Lerp(/* … */);
-        UnityEngine.Transform.SetPositionAndRotation(/* … */);
-
-    B34:
-        // cmp x28, x24
-        if (ArmCondition.EQ) goto B48;
-
-    B35:
-        if (x8 == 0) goto B50;
-        // cmp x24, x9
-        if (ArmCondition.HS) goto B51;
-        if ((w27 & (1UL << 31)) != 0) goto B34;
-        if (x8 == 0) goto B50;
-        // cmp w27, w9
-        if (ArmCondition.GE) goto B34;
-        // cmp x24, x9
-        if (ArmCondition.GE) goto B34;
-        // cmp x24, x9
-        if (ArmCondition.GE) goto B34;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x25 == 0) goto B34;
-        if (x26 == 0) goto B34;
-        if (x23 == 0) goto B50;
-        UnityEngine.Transform.set_position(/* … */);
-        UnityEngine.Quaternion.Lerp(/* … */);
-        UnityEngine.Transform.set_rotation(/* … */);
-        // cmp w8, w27
-        if (ArmCondition.NE) goto B34;
-        _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B32;
-        UnresolvedCall();
-        goto B32;
 
     B48:
 

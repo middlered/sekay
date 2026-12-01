@@ -62,10 +62,10 @@ class LiveArchiveShopListItem
         if (x8 == 0) goto B63;
         if (w9 == 0) goto B64;
         if (x8 == 0) goto B63;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B67;
         UnresolvedCall();
 
-    B12:
+    B67:
         AssetBundleNames.GetPaidVirtualLiveThumbnail(/* … */);
         if (x8 == 0) goto B63;
         if (x8 == 0) goto B63;
@@ -79,13 +79,14 @@ class LiveArchiveShopListItem
         if (x0 == 0) goto B63;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B63;
-        if (x8 == 0) goto B63;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if (x23 == 0) goto B63;
+        if ((w8 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
 
-    B23:
+    B70:
         UnresolvedCall();
-        if (w8 == 0) goto B37;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B37;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B63;
         if (x8 == 0) goto B63;
@@ -101,15 +102,14 @@ class LiveArchiveShopListItem
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x20 == 0) goto B63;
-        if (w8 == 0) goto B58;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B58;
 
     B33:
         if (x0 == 0) goto B63;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B63;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 != 0) goto B61;
-        goto B63;
+        goto B79;
 
     B37:
         if (x8 == 0) goto B63;
@@ -118,26 +118,30 @@ class LiveArchiveShopListItem
         UI.CustomTextMesh.SetText(/* … */);
         if (x20 == 0) goto B63;
         if (x8 == 0) goto B63;
-        if (w8 == 0) goto B45;
-        if (x24 != 0) goto B49;
-        goto B46;
+        if (w8 == 0) goto B75;
+        if (x1 == 0) goto B46;
 
-    B45:
+    B74:
+        ImprovedLinq.All<__Il2CppFullySharedGenericType>(/* … */);
+        if (x22 != 0) goto B50;
+        goto B63;
+
+    B75:
         UnresolvedCall();
-        if (x24 != 0) goto B49;
+        if (x1 != 0) goto B74;
 
     B46:
-        if (w9 != 0) goto B48;
+        if (w9 != 0) goto B76;
         UnresolvedCall();
 
-    B48:
+    B76:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B49:
         ImprovedLinq.All<__Il2CppFullySharedGenericType>(/* … */);
         if (x22 == 0) goto B63;
+
+    B50:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B63;
         if (x8 == 0) goto B63;
@@ -151,16 +155,17 @@ class LiveArchiveShopListItem
         if (x21 == 0) goto B63;
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (w8 != 0) goto B33;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B33;
 
     B58:
         if (x0 == 0) goto B63;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B63;
+
+    B79:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B63;
-
-    B61:
         if (x0 == 0) goto B63;
         UnityEngine.GameObject.SetActive(/* … */);
         return;

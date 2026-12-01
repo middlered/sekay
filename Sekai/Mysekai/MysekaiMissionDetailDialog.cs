@@ -35,10 +35,10 @@ class MysekaiMissionDetailDialog
 
     protected override void OnClickOK()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 
@@ -86,17 +86,17 @@ class MysekaiMissionDetailDialog
 
     private UniTask SetupContentElement(int baseHeight, int rewardCount)
     {
-        // Async MoveNext: 1272 bytes, 88 blocks, 36 conditional branches.
+        // Async MoveNext: 1216 bytes, 85 blocks, 33 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.UI.ListView.SetContentFirstIndex x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1284 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1228 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -106,14 +106,14 @@ class MysekaiMissionDetailDialog
 
     public void SetupInformation(MysekaiMissionViewData viewData, MasterMysekaiNormalMissionSheet sheet)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         UnresolvedCall();
         if (x0 == 0) goto B27;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -126,12 +126,12 @@ class MysekaiMissionDetailDialog
         if (x8 == 0) goto B27;
         if (x0 == 0) goto B27;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B10:
+    B31:
         WordingManager.Get(/* … */);
-        if (x22 == 0) goto B27;
+        if (x21 == 0) goto B27;
         CallIndirect(x9);
         if (x0 == 0) goto B27;
         CallIndirect(x9);
@@ -139,16 +139,16 @@ class MysekaiMissionDetailDialog
         _ = TMPro.TMP_Text.rectTransform;
         if (x0 == 0) goto B27;
         _ = UnityEngine.RectTransform.sizeDelta;
-        if (x22 == 0) goto B27;
+        if (x21 == 0) goto B27;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x20 == 0) goto B27;
         if (x0 == 0) goto B27;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B27;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B20:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -176,7 +176,7 @@ class MysekaiMissionDetailDialog
 
     public void SetupProgress(MysekaiMissionViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -185,7 +185,7 @@ class MysekaiMissionDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
         UnresolvedCall();
         if (x0 == 0) goto B28;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -196,24 +196,24 @@ class MysekaiMissionDetailDialog
         UnresolvedCall();
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
-        // cmp w9, w22
+        // cmp w9, w21
         // cmp w9, #0
         CallIndirect(x9);
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x21 == 0) goto B28;
+        if (x20 == 0) goto B28;
         UI.CustomTextMesh.SetText(/* … */);
         if (x8 == 0) goto B28;
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B13:
+    B34:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B28;
+        if (x20 == 0) goto B28;
         CallIndirect(x9);
         if (x0 == 0) goto B28;
         CallIndirect(x9);
@@ -221,13 +221,13 @@ class MysekaiMissionDetailDialog
         _ = TMPro.TMP_Text.rectTransform;
         if (x0 == 0) goto B28;
         _ = UnityEngine.RectTransform.sizeDelta;
-        if (x21 == 0) goto B28;
+        if (x20 == 0) goto B28;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x8 == 0) goto B28;
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B21:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

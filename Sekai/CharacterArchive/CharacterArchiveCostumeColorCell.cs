@@ -10,13 +10,13 @@ class CharacterArchiveCostumeColorCell
 
     private UniTask CreateThumbnail(UserResource ur)
     {
-        // Async MoveNext: 420 bytes, 19 blocks, 9 conditional branches.
+        // Async MoveNext: 412 bytes, 19 blocks, 8 conditional branches.
         // Async call: Sekai.UserResourceFactory.CreateThumbnail x1
-        // Generated implementations: 2, 432 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 424 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -58,11 +58,11 @@ class CharacterArchiveCostumeColorCell
     B2:
         if (x0 == 0) goto B4;
         CallIndirect(x9);
-        if ((w0 & (1UL << 0)) != 0) goto B23;
+        if ((w0 & (1UL << 0)) != 0) goto B27;
 
     B4:
         UnresolvedCall();
-        if (x19 == 0) goto B23;
+        if (x19 == 0) goto B27;
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B12;
@@ -72,10 +72,10 @@ class CharacterArchiveCostumeColorCell
         _ = MasterCostume3DDataModel.Id;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B10:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -115,7 +115,7 @@ class CharacterArchiveCostumeColorCell
         // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
 
-    B23:
+    B27:
         return;
 
     B24:

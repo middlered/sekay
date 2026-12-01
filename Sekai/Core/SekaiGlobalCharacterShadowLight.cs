@@ -10,10 +10,10 @@ class SekaiGlobalCharacterShadowLight
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B4;
         TailCall(UnityEngine.Object.set_name);

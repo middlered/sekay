@@ -56,20 +56,20 @@ class ConsecutiveAutoLiveView
 
     public void Pause()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     public void Setup(Action onClickButton, Action onClickDialogResume, Action onClickDialogCancel, Camera baseCamera)
     {
-        // Generated implementations: 3, 764 bytes total.
+        // Generated implementations: 3, 768 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

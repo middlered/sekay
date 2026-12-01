@@ -29,7 +29,7 @@ class SuperVirtualLiveController
 
     private void ExitAfterTransition()
     {
-        // Generated implementations: 2, 568 bytes total.
+        // Generated implementations: 2, 500 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -70,7 +70,7 @@ class SuperVirtualLiveController
     B9:
         // cmp w8, #2
         if (ArmCondition.EQ) goto B19;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B31;
@@ -94,31 +94,23 @@ class SuperVirtualLiveController
         if (x20 == 0) goto B31;
         TailCall(Sekai.Core.VirtualLive.PaidVirtualLivePlayController.LeaveLive);
 
-    B21:
-        if (w8 == 0) goto B25;
-        Live.ScreenConfig.ResetResolution(/* … */);
-        if (w8 == 0) goto B26;
-
-    B23:
-        if (x8 != 0) goto B27;
-        goto B31;
-
-    B25:
+    B40:
+        if (w8 != 0) goto B42;
         UnresolvedCall();
-        Live.ScreenConfig.ResetResolution(/* … */);
-        if (w8 != 0) goto B23;
 
-    B26:
+    B42:
+        Live.ScreenConfig.ResetResolution(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
+
+    B44:
         if (x8 == 0) goto B31;
-
-    B27:
         if (x8 == 0) goto B31;
         // cmp w8, #1
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B30:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -245,16 +237,16 @@ class SuperVirtualLiveController
 
     private bool IsReachedVirtualLiveStartTime(MasterVirtualLive virtualLive)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B8;
+    B12:
+        if (x19 == 0) goto B8;
         // cmp w8, #6
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B13;
         return Result();
 
-    B5:
+    B13:
         CallIndirect(x9);
         if (w8 != 0) goto B7;
         UnresolvedCall();
@@ -269,7 +261,7 @@ class SuperVirtualLiveController
 
     private UniTask LeavePaidLive()
     {
-        // Async MoveNext: 5236 bytes, 282 blocks, 114 conditional branches.
+        // Async MoveNext: 5112 bytes, 275 blocks, 107 conditional branches.
         // Async call: CP.API.APIUtility.ExecuteGetModuleMaintenance x1
         // Async call: CP.Realtime.MultiplayCore<object>.get_InRoom x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
@@ -290,11 +282,11 @@ class SuperVirtualLiveController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 9, 6196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 9, 6100 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -309,25 +301,25 @@ class SuperVirtualLiveController
 
     private void OnDestroyedPlayer(NetworkObject nobj)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.SuperVirtualLive.PlayerManager.OnDestroyedPlayer);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected override void OnDisconnectExit()
     {
         SuperVirtualLive.SuperVirtualLiveController.ExitProcess(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         if (x8 == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -372,10 +364,10 @@ class SuperVirtualLiveController
     protected override void OnErrorExit()
     {
         SuperVirtualLive.SuperVirtualLiveController.ExitProcess(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -444,10 +436,10 @@ class SuperVirtualLiveController
         if (w0 == 0) goto B14;
 
     B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B13:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -475,7 +467,8 @@ class SuperVirtualLiveController
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B20;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x24 == 0) goto B20;
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
@@ -515,10 +508,10 @@ class SuperVirtualLiveController
 
     private void OnItemAction(int itemId, VirtualLiveCurrencyType currencyType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.VirtualLive.AvatarManager.OnItemAction);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -552,7 +545,7 @@ class SuperVirtualLiveController
 
     protected override void OnLoad()
     {
-        // Generated implementations: 12, 2820 bytes total.
+        // Generated implementations: 12, 2824 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -618,9 +611,31 @@ class SuperVirtualLiveController
         if (x0 == 0) goto B119;
         UnresolvedCall();
         if (x8 == 0) goto B119;
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B135;
+        if (w8 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B49;
+        if (x20 == 0) goto B119;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        if (x8 == 0) goto B134;
+        // cmp w12, w11
+        if (ArmCondition.HS) goto B50;
+
+    B134:
+        goto B51;
+
+    B135:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B36;
         // cmp w8, #3
-        if (ArmCondition.HI) goto B49;
-        TailJumpIndirect(x10);
+        if (ArmCondition.EQ) goto B139;
+        goto B49;
+
+    B20:
         UnresolvedCall();
         CallConstructor<Core.VirtualLive.VirtualLiveAPIManager>(/* … */);
         UnresolvedCall();
@@ -643,28 +658,21 @@ class SuperVirtualLiveController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         if (x0 == 0) goto B119;
         _ = System.Threading.CancellationTokenSource.Token;
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B138;
         UnresolvedCall();
 
-    B28:
+    B138:
         Cysharp.Threading.Tasks.UniTask.WaitUntil(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.ContinueWith(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B139:
         if (x0 == 0) goto B119;
         TailCall(Sekai.Core.VirtualLive.LivePerformanceManager.StartLive);
-        if (x20 == 0) goto B119;
-        if ((w8 & (1UL << 0)) != 0) goto B33;
-        UnresolvedCall();
 
-    B33:
-        if (x8 == 0) goto B35;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B50;
-
-    B35:
-        goto B51;
+    B36:
         UnresolvedCall();
         CallConstructor<Core.VirtualLive.VirtualLiveAPIManager>(/* … */);
         UnresolvedCall();
@@ -876,10 +884,10 @@ class SuperVirtualLiveController
 
     private void OnMessageAction(int quantity, string message, bool isAnonymous, VirtualLiveCurrencyType currencyType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.VirtualLive.AvatarManager.OnMessageAction);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1030,10 +1038,10 @@ class SuperVirtualLiveController
 
     private void OnStartLive(long time)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.VirtualLive.LivePerformanceManager.StartLive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1048,7 +1056,7 @@ class SuperVirtualLiveController
         UnresolvedCall();
 
     B2:
-        if (w20 == 0) goto B6;
+        if (w20 == 0) goto B18;
         _ = UnityEngine.Time.realtimeSinceStartup;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x0 == 0) goto B5;
@@ -1057,27 +1065,31 @@ class SuperVirtualLiveController
     B5:
         return;
 
-    B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B8:
+    B19:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         _ = UnityEngine.Time.realtimeSinceStartup;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (w8 == 0) goto B13;
         // fcmp s1, s0
         if (ArmCondition.GT) goto B14;
 
-    B11:
-        if (x0 != 0) goto B16;
-        goto B5;
+    B20:
+        if (x0 == 0) goto B5;
+
+    B16:
+        Core.VirtualLive.LivePerformanceManager.OnResume(/* … */);
+        return;
 
     B13:
         UnresolvedCall();
         // fcmp s1, s0
-        if (ArmCondition.LE) goto B11;
+        if (ArmCondition.LE) goto B20;
 
     B14:
         System.Guid.NewGuid(/* … */);
@@ -1085,11 +1097,8 @@ class SuperVirtualLiveController
         System.String.Format(/* … */);
         if (x20 == 0) goto B17;
         UnresolvedCall();
-        if (x0 == 0) goto B5;
-
-    B16:
-        Core.VirtualLive.LivePerformanceManager.OnResume(/* … */);
-        return;
+        if (x0 != 0) goto B16;
+        goto B5;
 
     B17:
         UnresolvedCall();
@@ -1110,10 +1119,10 @@ class SuperVirtualLiveController
         if (x20 == 0) goto B17;
         Core.LiveMonitorManager.SetTime(/* … */);
         _ = UnityEngine.Time.realtimeSinceStartup;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B6:
+    B20:
         Core.SekaiGlobalFlipBookProjector.SetTime(/* … */);
         _ = UnityEngine.Time.realtimeSinceStartup;
         Core.CharacterModel.set_MusicTime(/* … */);
@@ -1161,12 +1170,12 @@ class SuperVirtualLiveController
         if (x21 == 0) goto B13;
         SuperVirtualLive.PlayerManager.UpdateAllNameLabel(/* … */);
         if (x8 == 0) goto B13;
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B16;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
         goto B12;
 
-    B8:
+    B16:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
@@ -1207,25 +1216,25 @@ class SuperVirtualLiveController
         // cmp w8, #1
         if (ArmCondition.NE) goto B24;
         if (x21 == 0) goto B96;
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B104;
         UnresolvedCall();
 
-    B12:
-        if (x9 == 0) goto B96;
-        // cmp w12, w10
+    B104:
+        if (x10 == 0) goto B96;
+        // cmp w12, w9
         if (ArmCondition.LO) goto B96;
-        // cmp x12, x8
+        // cmp x11, x8
         if (ArmCondition.NE) goto B96;
-        if (x12 == 0) goto B30;
-        if (x9 == 0) goto B96;
-        if (x9 == 0) goto B96;
-        // cmp w13, w10
+        if (x11 == 0) goto B114;
+        if (x10 == 0) goto B96;
+        if (x10 == 0) goto B96;
+        // cmp w12, w9
         if (ArmCondition.LO) goto B96;
-        // cmp x10, x8
+        // cmp x9, x8
         if (ArmCondition.NE) goto B96;
         if (x8 == 0) goto B96;
-        if (w8 == 0) goto B27;
-        if (x8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+        if (x8 != 0) goto B113;
         goto B96;
 
     B24:
@@ -1239,12 +1248,12 @@ class SuperVirtualLiveController
     B27:
         if (x8 == 0) goto B96;
 
-    B28:
+    B113:
         if (x0 == 0) goto B96;
         Core.VirtualLive.VirtualLiveLogManager.SendLog(/* … */);
 
-    B30:
-        if (x9 == 0) goto B96;
+    B114:
+        if (x10 == 0) goto B96;
         if (x0 == 0) goto B96;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
         if (w0 == 0) goto B40;
@@ -1363,15 +1372,15 @@ class SuperVirtualLiveController
 
     protected UniTask RequestSceneAsync(SceneManager.Scene nextScene)
     {
-        // Async MoveNext: 1068 bytes, 64 blocks, 28 conditional branches.
+        // Async MoveNext: 1024 bytes, 61 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.APIManager.WaitAllAPIFinished x1
         // Async call: Sekai.SceneManager.RequestScene x1
-        // Generated implementations: 2, 1080 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1036 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1450,8 +1459,8 @@ class SuperVirtualLiveController
         if (x0 == 0) goto B213;
         _ = ApplicationLocalSettings.VirtualLiveQuality;
         WaterEyePresetLoader.LoadPresetTable(/* … */);
-        if (w8 == 0) goto B36;
-        if (w8 == 0) goto B37;
+        if (w8 == 0) goto B221;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
 
     B5:
         if (w8 == 0) goto B38;
@@ -1515,10 +1524,10 @@ class SuperVirtualLiveController
         if (x0 == 0) goto B213;
         Core.VirtualLive.SoloPlayController.Setup(/* … */);
         if (x8 == 0) goto B213;
-        if (w8 != 0) goto B31;
+        if (w9 != 0) goto B220;
         UnresolvedCall();
 
-    B31:
+    B220:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B33;
 
@@ -1534,9 +1543,9 @@ class SuperVirtualLiveController
         SuperVirtualLive.PlayerManager.CreateOfflinePlayer(/* … */);
         goto B130;
 
-    B36:
+    B221:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B37:
         UnresolvedCall();
@@ -1918,13 +1927,13 @@ class SuperVirtualLiveController
         Core.VirtualLive.VirtualLiveLogManager.Setup(/* … */);
         if (x0 == 0) goto B213;
         LoginStatusKeeper.Run(/* … */);
-        if (w8 != 0) goto B177;
+        if (w8 != 0) goto B222;
         UnresolvedCall();
 
-    B177:
+    B222:
         SekaiCharacterReflectionOffSettings.Clear(/* … */);
         LiveTransitioner.SafeFinish(/* … */);
-        if (w8 == 0) goto B186;
+        if (w9 == 0) goto B224;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B187;
 
@@ -1939,7 +1948,7 @@ class SuperVirtualLiveController
         SuperVirtualLive.MultiplayControllerBase.CheckConnectionStatus(/* … */);
         goto B192;
 
-    B186:
+    B224:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B179;
@@ -1985,10 +1994,10 @@ class SuperVirtualLiveController
         UnresolvedCall();
 
     B202:
-        if (w8 != 0) goto B204;
+        if (w8 != 0) goto B225;
         UnresolvedCall();
 
-    B204:
+    B225:
         TemporaryCacheDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B207;
@@ -2036,11 +2045,11 @@ class SuperVirtualLiveController
 
     private void UpdateQuality(VLQuality quality)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
-        // cmp w8, w20
+    B13:
+        // cmp w8, w1
         if (ArmCondition.NE) goto B4;
         return;
 
@@ -2061,15 +2070,15 @@ class SuperVirtualLiveController
 
     private UniTask WaitCoreConnectingAsync(Action endAction)
     {
-        // Async MoveNext: 1148 bytes, 68 blocks, 30 conditional branches.
+        // Async MoveNext: 1112 bytes, 65 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 3, 1288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1252 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2099,7 +2108,7 @@ class SuperVirtualLiveController
         // cmp x9, x8
         if (ArmCondition.NE) goto B19;
         _ = SuperVirtualLive.LiveRoomBase.LiveElapsedTime;
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
     B15:
@@ -2131,10 +2140,10 @@ class SuperVirtualLiveController
 
     public LiveRoom get_MultiplayRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         CallIndirect(x9);
         if (x0 == 0) goto B5;
         // cmp w11, w10

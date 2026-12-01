@@ -10,10 +10,10 @@ class VirtualLiveInfoView
 
     public void EnabledPlayButton(bool enabled)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -38,11 +38,11 @@ class VirtualLiveInfoView
         // Async call: System.Math.Round x1
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x2
-        // Generated implementations: 4, 2736 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2724 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -52,7 +52,7 @@ class VirtualLiveInfoView
 
     public void Setup(MasterVirtualLive masterVirtualLive, bool hasPaidVirtualLive)
     {
-        // Generated implementations: 4, 236 bytes total.
+        // Generated implementations: 4, 232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -128,7 +128,7 @@ class VirtualLiveInfoView
         if (w8 == 0) goto B61;
         if (x0 == 0) goto B60;
         _ = MasterVirtualLiveBeginnerSchedule.FirstLiveStartTimeStamp;
-        if (w8 != 0) goto B28;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
     B28:
@@ -149,10 +149,10 @@ class VirtualLiveInfoView
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B60;
         _ = TMPro.TMP_Text.rectTransform;
-        if (w8 != 0) goto B39;
+        if (w9 != 0) goto B66;
         UnresolvedCall();
 
-    B39:
+    B66:
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         if (x0 == 0) goto B60;
         _ = TMPro.TMP_Text.rectTransform;
@@ -165,10 +165,10 @@ class VirtualLiveInfoView
         UI.UIPartsMarquee.Init(/* … */);
         if (x0 == 0) goto B60;
         UI.UIPartsMarquee.Init(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
 
-    B46:
+    B67:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

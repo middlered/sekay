@@ -56,7 +56,7 @@ class EventResultContent
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
         UnresolvedCall();
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x24 == 0) goto B12;
         AssetBundleManager.StartBundleListDownload(/* … */);
 
     B11:
@@ -155,7 +155,8 @@ class EventResultContent
     public void OnClickProgressButton()
     {
         if (x8 == 0) goto B5;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B5;
         TailCall(CP.SystemUtility.SafeCallback);
 
@@ -168,10 +169,10 @@ class EventResultContent
 
     public void OnClickRetryLiveButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(CP.SystemUtility.SafeCallback);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -414,10 +415,10 @@ class EventResultContent
 
     private void OnProgress()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(CP.SystemUtility.SafeCallback);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -440,7 +441,7 @@ class EventResultContent
 
     private IEnumerator PlayCore()
     {
-        // Generated implementations: 8, 1460 bytes total.
+        // Generated implementations: 8, 1544 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -630,15 +631,15 @@ class EventResultContent
 
     private bool get_IsBoost()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         // cmp w8, #0
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

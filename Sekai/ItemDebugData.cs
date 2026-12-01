@@ -41,7 +41,7 @@ class ItemDebugData
         UnresolvedCall();
         System.String.Format(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B7;
         goto B11;
 
@@ -111,12 +111,12 @@ class ItemDebugData
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -197,7 +197,7 @@ class ItemDebugData
         UnresolvedCall();
         System.String.Format(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B7;
         goto B11;
 
@@ -245,7 +245,7 @@ class ItemDebugData
         UnresolvedCall();
         System.String.Format(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B7;
         goto B11;
 
@@ -296,12 +296,12 @@ class ItemDebugData
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B56;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B102;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B102:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -311,12 +311,12 @@ class ItemDebugData
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B103;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B103:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -325,12 +325,12 @@ class ItemDebugData
     B16:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B60;
-        if (x20 == 0) goto B61;
+        if (x8 == 0) goto B61;
+        if (x20 == 0) goto B62;
         MasterDataManager.GetMasterHonorGroup(/* … */);
         UnresolvedCall();
         if (x21 == 0) goto B59;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B60;
         if (x21 == 0) goto B22;
         UnresolvedCall();
         if (x0 == 0) goto B71;
@@ -338,12 +338,12 @@ class ItemDebugData
     B22:
         if (w8 == 0) goto B58;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B104;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B104:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -352,21 +352,21 @@ class ItemDebugData
     B28:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B64;
+        if (x8 == 0) goto B66;
         if (x21 == 0) goto B31;
         UnresolvedCall();
         if (x0 == 0) goto B70;
 
     B31:
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B65;
+        if (ArmCondition.EQ) goto B64;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B35;
+        if ((w9 & (1UL << 0)) != 0) goto B105;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B36;
         goto B37;
 
-    B35:
+    B105:
         if ((w9 & (1UL << 0)) != 0) goto B37;
 
     B36:
@@ -384,12 +384,12 @@ class ItemDebugData
         // cmp w8, #2
         if (ArmCondition.LS) goto B68;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B44;
+        if ((w9 & (1UL << 0)) != 0) goto B106;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B45;
         goto B46;
 
-    B44:
+    B106:
         if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B45:
@@ -405,15 +405,15 @@ class ItemDebugData
 
     B48:
         // tst w8, #0xfffffffc
-        if (ArmCondition.EQ) goto B66;
+        if (ArmCondition.EQ) goto B65;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B52;
+        if ((w9 & (1UL << 0)) != 0) goto B107;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B53;
         goto B54;
 
-    B52:
+    B107:
         if ((w9 & (1UL << 0)) != 0) goto B54;
 
     B53:
@@ -499,41 +499,41 @@ class ItemDebugData
 
     B74:
         UnresolvedCall();
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
 
-    B98:
+    B108:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B101;
+        if (ArmCondition.NE) goto B111;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B57;
         UnresolvedCall();
 
-    B101:
+    B111:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -556,12 +556,12 @@ class ItemDebugData
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -570,12 +570,12 @@ class ItemDebugData
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -695,7 +695,7 @@ class ItemDebugData
         if (ArmCondition.LT) goto B29;
         goto B9;
 
-    B8:
+    B32:
         CP.LogUtility.LogError(/* … */);
         // cmp x25, x8
         if (ArmCondition.GE) goto B29;
@@ -737,9 +737,9 @@ class ItemDebugData
         UnresolvedCall();
 
     B23:
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
-        goto B8;
+        goto B32;
 
     B25:
         UnresolvedCall();
@@ -766,7 +766,7 @@ class ItemDebugData
 
     private Dictionary<string, int> GetMasterAvatarAccessoriesAll()
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -826,7 +826,7 @@ class ItemDebugData
 
     private Dictionary<string, int> GetMasterAvatarCoordinateAll()
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -906,7 +906,7 @@ class ItemDebugData
     B7:
         if (x8 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w21, w8
+        // cmp w22, w8
         if (ArmCondition.LT) goto B7;
         goto B11;
 
@@ -947,12 +947,12 @@ class ItemDebugData
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1026,7 +1026,7 @@ class ItemDebugData
 
     private Dictionary<string, int> GetMasterAvatarSkinColorAll()
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1125,12 +1125,12 @@ class ItemDebugData
     B7:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B63;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B95;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B95:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -1140,12 +1140,12 @@ class ItemDebugData
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B96;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B96:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -1158,18 +1158,18 @@ class ItemDebugData
         if (x20 == 0) goto B66;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x0 == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B97;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
     B24:
-        if ((w9 & (1UL << 0)) != 0) goto B38;
+        if ((w9 & (1UL << 0)) != 0) goto B98;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B39;
         goto B40;
 
-    B27:
+    B97:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -1190,12 +1190,12 @@ class ItemDebugData
         goto B56;
 
     B35:
-        if ((w9 & (1UL << 0)) != 0) goto B44;
+        if ((w9 & (1UL << 0)) != 0) goto B99;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B45;
         goto B46;
 
-    B38:
+    B98:
         if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B39:
@@ -1211,7 +1211,7 @@ class ItemDebugData
         if ((w8 & (1UL << 0)) == 0) goto B48;
         goto B49;
 
-    B44:
+    B99:
         if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B45:
@@ -1351,16 +1351,16 @@ class ItemDebugData
         if (ArmCondition.LT) goto B16;
         goto B8;
 
-    B7:
-        // cmp w21, w8
+    B20:
+        // cmp w22, w8
         if (ArmCondition.GE) goto B16;
 
     B8:
         if (x24 == 0) goto B17;
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B20;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B7;
+        goto B20;
 
     B11:
         if (ArmCondition.LT) goto B16;
@@ -1369,7 +1369,7 @@ class ItemDebugData
         if (x8 == 0) goto B17;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        // cmp w21, w8
+        // cmp w22, w8
         if (ArmCondition.LT) goto B13;
 
     B16:
@@ -1399,16 +1399,16 @@ class ItemDebugData
         if (ArmCondition.LT) goto B16;
         goto B8;
 
-    B7:
-        // cmp w21, w8
+    B20:
+        // cmp w22, w8
         if (ArmCondition.GE) goto B16;
 
     B8:
         if (x24 == 0) goto B17;
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B20;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B7;
+        goto B20;
 
     B11:
         if (ArmCondition.LT) goto B16;
@@ -1417,7 +1417,7 @@ class ItemDebugData
         if (x8 == 0) goto B17;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        // cmp w21, w8
+        // cmp w22, w8
         if (ArmCondition.LT) goto B13;
 
     B16:
@@ -1452,12 +1452,12 @@ class ItemDebugData
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1466,12 +1466,12 @@ class ItemDebugData
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -1481,12 +1481,12 @@ class ItemDebugData
         UnresolvedCall();
         UnresolvedCall();
         System.Int32.ToString(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -1510,22 +1510,22 @@ class ItemDebugData
 
     B26:
         UnresolvedCall();
-        goto B31;
-        goto B31;
-        goto B31;
-        goto B31;
-        goto B31;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
 
-    B31:
+    B38:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B34;
+        if (ArmCondition.NE) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B24;
         UnresolvedCall();
 
-    B34:
+    B41:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1533,7 +1533,7 @@ class ItemDebugData
 
     private Dictionary<string, int> GetMasterEventItemAll()
     {
-        // Generated implementations: 2, 412 bytes total.
+        // Generated implementations: 2, 408 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1572,7 +1572,7 @@ class ItemDebugData
         if (ArmCondition.LT) goto B38;
         goto B9;
 
-    B7:
+    B41:
         CP.LogUtility.LogError(/* … */);
 
     B8:
@@ -1591,12 +1591,13 @@ class ItemDebugData
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x26 == 0) goto B22;
         if (x24 == 0) goto B39;
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
-    B15:
+    B42:
         UnresolvedCall();
-        if (w8 == 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B30;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B39;
         MasterDataManager.GetMasterWorldBloomAll(/* … */);
@@ -1631,9 +1632,9 @@ class ItemDebugData
         UnresolvedCall();
 
     B28:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
-        goto B7;
+        goto B41;
 
     B30:
         if (x8 == 0) goto B39;
@@ -1693,7 +1694,7 @@ class ItemDebugData
         UnresolvedCall();
         System.String.Format(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B7;
         goto B11;
 
@@ -1742,12 +1743,12 @@ class ItemDebugData
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1756,12 +1757,12 @@ class ItemDebugData
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -1775,12 +1776,12 @@ class ItemDebugData
         if (x19 == 0) goto B35;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B57:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -1791,12 +1792,12 @@ class ItemDebugData
         UnresolvedCall();
         if (x8 == 0) goto B39;
         if (x8 == 0) goto B38;
-        if ((w9 & (1UL << 0)) != 0) goto B30;
+        if ((w9 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B31;
         goto B32;
 
-    B30:
+    B58:
         if ((w9 & (1UL << 0)) != 0) goto B32;
 
     B31:
@@ -1974,7 +1975,7 @@ class ItemDebugData
         UnresolvedCall();
         System.String.Format(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B7;
 
     B9:
@@ -2016,7 +2017,7 @@ class ItemDebugData
         UnresolvedCall();
         System.String.Format(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B7;
         goto B11;
 
@@ -2064,7 +2065,7 @@ class ItemDebugData
         UnresolvedCall();
         System.String.Format(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B7;
         goto B11;
 
@@ -2112,7 +2113,7 @@ class ItemDebugData
         UnresolvedCall();
         System.String.Format(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B7;
         goto B11;
 
@@ -2160,12 +2161,12 @@ class ItemDebugData
         if (x25 == 0) goto B14;
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiMusicRecordModel>(/* … */);
-        if (x21 == 0) goto B14;
+        if (x22 == 0) goto B14;
         _ = Mysekai.MysekaiMusicRecordModel.RecordTitle;
         UnresolvedCall();
         System.String.Format(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w23, w8
+        // cmp w24, w8
         if (ArmCondition.LT) goto B7;
 
     B10:
@@ -2210,7 +2211,7 @@ class ItemDebugData
         UnresolvedCall();
         System.String.Format(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B7;
         goto B11;
 
@@ -2287,12 +2288,12 @@ class ItemDebugData
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -2301,12 +2302,12 @@ class ItemDebugData
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -2316,12 +2317,12 @@ class ItemDebugData
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -2333,12 +2334,12 @@ class ItemDebugData
         if (x8 == 0) goto B34;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -2372,26 +2373,26 @@ class ItemDebugData
 
     B36:
         UnresolvedCall();
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
 
-    B45:
+    B53:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B48;
+        if (ArmCondition.NE) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B31;
         UnresolvedCall();
 
-    B48:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2425,12 +2426,12 @@ class ItemDebugData
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -2439,12 +2440,12 @@ class ItemDebugData
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -2454,12 +2455,12 @@ class ItemDebugData
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -2471,12 +2472,12 @@ class ItemDebugData
         if (x8 == 0) goto B34;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -2510,26 +2511,26 @@ class ItemDebugData
 
     B36:
         UnresolvedCall();
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
 
-    B45:
+    B53:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B48;
+        if (ArmCondition.NE) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B31;
         UnresolvedCall();
 
-    B48:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2570,7 +2571,7 @@ class ItemDebugData
         UnresolvedCall();
         System.String.Format(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w24, w8
+        // cmp w25, w8
         if (ArmCondition.LT) goto B7;
         goto B15;
 
@@ -2624,12 +2625,12 @@ class ItemDebugData
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -2638,12 +2639,12 @@ class ItemDebugData
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -2653,12 +2654,12 @@ class ItemDebugData
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -2688,22 +2689,22 @@ class ItemDebugData
 
     B29:
         UnresolvedCall();
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
 
-    B34:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B25;
         UnresolvedCall();
 
-    B37:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2767,7 +2768,7 @@ class ItemDebugData
         UnresolvedCall();
         System.String.Format(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B7;
         goto B11;
 
@@ -2815,12 +2816,12 @@ class ItemDebugData
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -2829,12 +2830,12 @@ class ItemDebugData
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -2844,12 +2845,12 @@ class ItemDebugData
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -2879,22 +2880,22 @@ class ItemDebugData
 
     B29:
         UnresolvedCall();
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
 
-    B34:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B25;
         UnresolvedCall();
 
-    B37:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2928,12 +2929,12 @@ class ItemDebugData
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -2942,12 +2943,12 @@ class ItemDebugData
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -2957,12 +2958,12 @@ class ItemDebugData
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -2974,12 +2975,12 @@ class ItemDebugData
         if (x8 == 0) goto B34;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -3013,26 +3014,26 @@ class ItemDebugData
 
     B36:
         UnresolvedCall();
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
 
-    B45:
+    B53:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B48;
+        if (ArmCondition.NE) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B31;
         UnresolvedCall();
 
-    B48:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3085,12 +3086,12 @@ class ItemDebugData
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -3197,12 +3198,12 @@ class ItemDebugData
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -3211,12 +3212,12 @@ class ItemDebugData
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B57:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -3294,30 +3295,30 @@ class ItemDebugData
         UnresolvedCall();
 
     B39:
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
 
-    B52:
+    B58:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B55;
+        if (ArmCondition.NE) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B26;
         UnresolvedCall();
 
-    B55:
+    B61:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3369,12 +3370,12 @@ class ItemDebugData
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -3559,12 +3560,12 @@ class ItemDebugData
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B107;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B107:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -3597,12 +3598,12 @@ class ItemDebugData
     B18:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B108;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B108:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -3630,12 +3631,12 @@ class ItemDebugData
     B31:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B51;
-        if ((w9 & (1UL << 0)) != 0) goto B35;
+        if ((w9 & (1UL << 0)) != 0) goto B109;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B36;
         goto B37;
 
-    B35:
+    B109:
         if ((w9 & (1UL << 0)) != 0) goto B37;
 
     B36:
@@ -3644,12 +3645,12 @@ class ItemDebugData
     B37:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B40;
+        if ((w9 & (1UL << 0)) != 0) goto B110;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B41;
         goto B42;
 
-    B40:
+    B110:
         if ((w9 & (1UL << 0)) != 0) goto B42;
 
     B41:
@@ -3661,12 +3662,12 @@ class ItemDebugData
         if (x0 == 0) goto B68;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         if (w0 != 0) goto B31;
-        if ((w9 & (1UL << 0)) != 0) goto B47;
+        if ((w9 & (1UL << 0)) != 0) goto B111;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B48;
         goto B49;
 
-    B47:
+    B111:
         if ((w9 & (1UL << 0)) != 0) goto B49;
 
     B48:
@@ -3759,9 +3760,9 @@ class ItemDebugData
         goto B98;
         goto B102;
         goto B93;
-        goto B81;
-        goto B81;
         goto B93;
+        goto B81;
+        goto B81;
 
     B81:
         goto B93;
@@ -3871,7 +3872,7 @@ class ItemDebugData
 
     private void InitializeResourceNameData()
     {
-        // Generated implementations: 1, 200 bytes total.
+        // Generated implementations: 1, 196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -4175,7 +4176,7 @@ class ItemDebugData
 
     public void UpdateDataAll()
     {
-        // Generated implementations: 1, 200 bytes total.
+        // Generated implementations: 1, 196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -4195,20 +4196,20 @@ class ItemDebugData
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B8:
-        if (x21 != 0) goto B12;
-        if (w9 != 0) goto B11;
+    B14:
+        if (x1 != 0) goto B16;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B16:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -4419,12 +4420,12 @@ class ItemDebugData
     B8:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -4433,12 +4434,12 @@ class ItemDebugData
     B14:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -4451,13 +4452,13 @@ class ItemDebugData
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        goto B33;
+        goto B40;
 
     B22:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B23:
-        goto B33;
+        goto B40;
 
     B24:
         UnresolvedCall();
@@ -4481,7 +4482,7 @@ class ItemDebugData
         if (x0 == 0) goto B34;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
 
-    B33:
+    B40:
         return Result();
 
     B34:

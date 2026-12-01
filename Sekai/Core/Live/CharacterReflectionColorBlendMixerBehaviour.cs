@@ -5,51 +5,48 @@ class CharacterReflectionColorBlendMixerBehaviour
 {
     public CharacterReflectionColorBlendMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.CharacterMixerBehaviour<__Il2CppFullySharedGenericType>..ctor);
     }
 
     public override void DisableProcess()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B4;
+        if (w0 == 0) goto B23;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
 
-    B4:
-        if (w8 == 0) goto B6;
-
-    B5:
-        return;
-
-    B6:
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
 
-    B7:
+    B25:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
 
-    B8:
+    B26:
+
+    B5:
         return;
 
     B9:
         if (x8 == 0) goto B20;
 
-    B11:
-        // cmp w20, w9
-        if (ArmCondition.GE) goto B7;
+    B27:
+        // cmp w21, w9
+        if (ArmCondition.GE) goto B25;
         if (x0 == 0) goto B20;
         Core.CharacterModel.UpdateReflectionColorBlend(/* … */);
-        if (x8 != 0) goto B11;
+        if (x8 != 0) goto B27;
         goto B20;
 
     B15:
@@ -57,7 +54,7 @@ class CharacterReflectionColorBlendMixerBehaviour
 
     B17:
         // cmp w20, w9
-        if (ArmCondition.GE) goto B8;
+        if (ArmCondition.GE) goto B26;
         if (x0 == 0) goto B20;
         Core.MusicItemModel.UpdateReflectionColorBlend(/* … */);
         if (x8 != 0) goto B17;
@@ -77,7 +74,7 @@ class CharacterReflectionColorBlendMixerBehaviour
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B4;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B31;
 
     B4:
         if (x0 == 0) goto B25;
@@ -88,22 +85,22 @@ class CharacterReflectionColorBlendMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B25;
-        // cmp w8, w20
-        if (ArmCondition.NE) goto B10;
+        // cmp w9, w20
+        if (ArmCondition.NE) goto B29;
         // fcmp s0, s1
-        if (ArmCondition.MI) goto B13;
+        if (ArmCondition.MI) goto B31;
 
-    B10:
+    B29:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
 
-    B11:
+    B10:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
 
-    B12:
+    B30:
 
-    B13:
+    B31:
         return;
 
     B14:
@@ -111,7 +108,7 @@ class CharacterReflectionColorBlendMixerBehaviour
 
     B16:
         // cmp w21, w9
-        if (ArmCondition.GE) goto B11;
+        if (ArmCondition.GE) goto B10;
         if (x0 == 0) goto B25;
         Core.CharacterModel.UpdateReflectionColorBlend(/* … */);
         if (x8 != 0) goto B16;
@@ -122,7 +119,7 @@ class CharacterReflectionColorBlendMixerBehaviour
 
     B22:
         // cmp w21, w9
-        if (ArmCondition.GE) goto B12;
+        if (ArmCondition.GE) goto B30;
         if (x0 == 0) goto B25;
         Core.MusicItemModel.UpdateReflectionColorBlend(/* … */);
         if (x8 != 0) goto B22;
@@ -133,12 +130,12 @@ class CharacterReflectionColorBlendMixerBehaviour
 
     public void Initialize(CharacterTrackAsset<TClip>.State state, List<CharacterModel> characterModelList, List<MusicItemModel> musicItemModelList)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
         if (x21 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);

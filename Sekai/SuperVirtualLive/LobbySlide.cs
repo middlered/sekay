@@ -25,10 +25,10 @@ class LobbySlide
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B18;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B4:
+    B20:
         // fcmp s14, s1
         if (ArmCondition.MI) goto B7;
         // fcmp s14, s0
@@ -40,19 +40,19 @@ class LobbySlide
         // fcmp s0, #0.0
         // fcmp s0, s2
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B9;
+        if (ArmCondition.LE) goto B21;
 
     B7:
 
     B8:
         return Result();
 
-    B9:
+    B21:
         _ = UnityEngine.Transform.forward;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B11:
+    B22:
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -78,30 +78,30 @@ class LobbySlide
 
     private void DrawWireCircle(Vector3 center, float radius)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
         UnityEngine.Quaternion.op_Multiply(/* … */);
-        goto B6;
+        goto B12;
 
-    B5:
+    B11:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         UnityEngine.Gizmos.DrawLine(/* … */);
-        // cmp w24, #0x41
-        if (ArmCondition.EQ) goto B8;
+        // cmp w22, #0x41
+        if (ArmCondition.EQ) goto B13;
 
-    B6:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
-        goto B5;
+        goto B11;
 
-    B8:
+    B13:
         return;
     }
 
@@ -111,10 +111,10 @@ class LobbySlide
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B19;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B3:
+    B21:
         SuperVirtualLive.LobbySlide.DrawWireCircle(/* … */);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B19;
@@ -129,7 +129,7 @@ class LobbySlide
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B19;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -140,20 +140,20 @@ class LobbySlide
         if (x0 == 0) goto B19;
         _ = UnityEngine.Transform.forward;
         UnityEngine.Gizmos.DrawLine(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B13:
+    B24:
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B15:
+    B26:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B19;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
     B18:
@@ -174,10 +174,10 @@ class LobbySlide
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B4;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B3:
+    B7:
         return Result();
 
     B4:

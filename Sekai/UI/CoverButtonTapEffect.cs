@@ -14,14 +14,15 @@ class CoverButtonTapEffect
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UI.GraphicButtonTapEffect.SetDefaultColor(/* … */);
         PaletteUtility.GetColor(/* … */);
         CallIndirect(x9);
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
     B6:
         return;
@@ -91,7 +92,16 @@ class CoverButtonTapEffect
     B9:
         if (w8 == 0) goto B18;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B19;
+        if (w0 != 0) goto B24;
+        goto B20;
+
+    B18:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B20;
+
+    B24:
+        Extensions.ComponentExtensions.CopyFrom<object>(/* … */);
         goto B20;
 
     B12:
@@ -105,20 +115,11 @@ class CoverButtonTapEffect
         UnityEngine.Transform.SetParent(/* … */);
         UnityEngine.Transform.SetAsFirstSibling(/* … */);
         Extensions.RectTransformExtensions.Stretch(/* … */);
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B17:
+    B26:
         UnityEngine.Transform.set_localScale(/* … */);
-        goto B20;
-
-    B18:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B20;
-
-    B19:
-        Extensions.ComponentExtensions.CopyFrom<object>(/* … */);
 
     B20:
         UnityEngine.Resources.Load<object>(/* … */);

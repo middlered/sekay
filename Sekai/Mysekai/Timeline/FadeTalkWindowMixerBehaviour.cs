@@ -29,10 +29,10 @@ class FadeTalkWindowMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B2:
+    B16:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         if (x8 == 0) goto B13;
         UnresolvedCall();

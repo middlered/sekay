@@ -26,12 +26,12 @@ class WindVolumeOneSelfMixerBehaviour
         if (w0 != 0) goto B8;
 
     B3:
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B24;
 
-    B4:
+    B23:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
-        goto B21;
+        if ((w0 & (1UL << 0)) != 0) goto B20;
+        goto B10;
 
     B6:
         UnresolvedCall();
@@ -47,12 +47,17 @@ class WindVolumeOneSelfMixerBehaviour
     B8:
         LivePerformance.WindVolumeOneSelfMixerBehaviour.GetCharacterRoot(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B23;
 
-    B9:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B21;
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+
+    B20:
+
+    B21:
+        return Result();
 
     B10:
         UnresolvedCall();
@@ -78,11 +83,6 @@ class WindVolumeOneSelfMixerBehaviour
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
         goto B21;
-
-    B20:
-
-    B21:
-        return Result();
 
     B22:
         UnresolvedCall();
@@ -114,11 +114,11 @@ class WindVolumeOneSelfMixerBehaviour
 
     private SpringManager GetSpringManagerFromCharacterId(int characterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         LivePerformance.WindVolumeOneSelfMixerBehaviour.FindCharacter(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -282,12 +282,12 @@ class WindVolumeOneSelfMixerBehaviour
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -386,12 +386,12 @@ class WindVolumeOneSelfMixerBehaviour
     B17:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -477,12 +477,12 @@ class WindVolumeOneSelfMixerBehaviour
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -521,25 +521,25 @@ class WindVolumeOneSelfMixerBehaviour
 
     B22:
         UnresolvedCall();
-        goto B30;
-        goto B30;
-        goto B30;
-        goto B30;
-        goto B30;
-        goto B30;
-        goto B30;
-        goto B30;
+        goto B35;
+        goto B35;
+        goto B35;
+        goto B35;
+        goto B35;
+        goto B35;
+        goto B35;
+        goto B35;
 
-    B30:
+    B35:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B33;
+        if (ArmCondition.NE) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B18;
         UnresolvedCall();
 
-    B33:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

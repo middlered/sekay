@@ -43,7 +43,7 @@ class EditUserNameContentView
 
     private void OnEndEditNameAsync(string newName)
     {
-        // Async MoveNext: 2152 bytes, 137 blocks, 47 conditional branches.
+        // Async MoveNext: 2124 bytes, 135 blocks, 45 conditional branches.
         // Async call: CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -65,11 +65,11 @@ class EditUserNameContentView
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: TMPro.TMP_InputField.set_text x4
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 4, 2188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -162,10 +162,10 @@ class EditUserNameContentView
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B16:
+    B20:
         System.Text.RegularExpressions.Regex.Replace(/* … */);
         if (x20 == 0) goto B18;
         TailCall(TMPro.TMP_InputField.set_text);
@@ -190,19 +190,19 @@ class EditUserNameContentView
 
     public string get_Value()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_Value(string value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(TMPro.TMP_InputField.set_text);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

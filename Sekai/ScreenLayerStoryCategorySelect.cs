@@ -10,7 +10,7 @@ class ScreenLayerStoryCategorySelect
 
     private void OnApiCallBack(APICore<EmptyRequest, UserStoryRecommendResponse> apiCore)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -52,12 +52,15 @@ class ScreenLayerStoryCategorySelect
         if (x0 == 0) goto B29;
         goto B24;
 
-    B15:
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 != 0) goto B24;
-        goto B28;
+    B23:
+        StoryRecommendButton.Setup(/* … */);
+        if (x8 == 0) goto B28;
 
-    B17:
+    B24:
+        // cmp x22, x9
+        if (ArmCondition.GE) goto B30;
+        // cmp x22, x9
+        if (ArmCondition.GE) goto B26;
         if (x0 == 0) goto B28;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B28;
@@ -71,18 +74,15 @@ class ScreenLayerStoryCategorySelect
         _ = UserStoryRecommendResponse.UserStoryRecommend.Category;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B28;
-        StoryRecommendButton.Setup(/* … */);
-        if (x8 == 0) goto B28;
+        if (x22 != 0) goto B23;
+        goto B28;
 
-    B24:
-        // cmp x22, x9
-        if (ArmCondition.GE) goto B30;
-        // cmp x22, x9
-        if (ArmCondition.LT) goto B17;
+    B26:
         if (x0 == 0) goto B28;
         _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B15;
+        if (x0 == 0) goto B28;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 != 0) goto B24;
 
     B28:
         UnresolvedCall();
@@ -100,32 +100,32 @@ class ScreenLayerStoryCategorySelect
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Generated implementations: 1, 332 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        // Generated implementations: 1, 336 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
-    B2:
-        if (x0 != 0) goto B6;
+    B19:
+        if (x0 != 0) goto B22;
         goto B16;
 
-    B4:
+    B20:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
 
-    B5:
+    B21:
         UnresolvedCall();
         if (x0 == 0) goto B16;
 
-    B6:
+    B22:
         OutGameController.PlayBgm(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B16;
+        if (x21 == 0) goto B16;
         AssetManager.LoadAssetBundleAsync(/* … */);
         if (w8 != 0) goto B9;
         UnresolvedCall();
@@ -136,18 +136,19 @@ class ScreenLayerStoryCategorySelect
         ScreenManager.GetPrevUIScreenType(/* … */);
         // cmp w0, #2
         if (ArmCondition.EQ) goto B13;
-        if (w8 == 0) goto B13;
-        return;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
 
     B13:
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B15:
+    B24:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+
+    B25:
         return;
 
     B16:
@@ -206,7 +207,7 @@ class ScreenLayerStoryCategorySelect
 
     private void OnGetUserStoryRecommendAsync()
     {
-        // Async MoveNext: 1196 bytes, 58 blocks, 23 conditional branches.
+        // Async MoveNext: 1140 bytes, 55 blocks, 20 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -214,11 +215,11 @@ class ScreenLayerStoryCategorySelect
         // Async call: Sekai.GetUserStoryRecommendAPI..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1316 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1260 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -249,7 +250,7 @@ class ScreenLayerStoryCategorySelect
         UnityEngine.UI.RawImage.set_texture(/* … */);
         StoryUtility.CheckUnreadUnitStory(/* … */);
         EventUtility.CheckNewArchiveEvent(/* … */);
-        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B9;
         UnityEngine.GameObject.SetActive(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
@@ -281,7 +282,8 @@ class ScreenLayerStoryCategorySelect
         if (x21 == 0) goto B14;
         LinkClickLogService.PostRecommendStoryLinkClickLog(/* … */);
         if (x8 == 0) goto B14;
-        if (w9 == 0) goto B12;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B12;
         ScreenLayerStoryCategorySelect.PushUnitScreen(/* … */);
 
     B11:
@@ -366,7 +368,7 @@ class ScreenLayerStoryCategorySelect
     {
         StoryUtility.CheckUnreadUnitStory(/* … */);
         EventUtility.CheckNewArchiveEvent(/* … */);
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B2;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B2:

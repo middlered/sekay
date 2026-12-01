@@ -10,12 +10,12 @@ class UIPartsDiscountableBuyButton
 
     public void Initialize(Action onClickButton, int beforePrice, int afterPrice, string label)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();

@@ -18,18 +18,18 @@ class PracticeResultCountUpEffectBase
 
     public override UniTask Play()
     {
-        // Async MoveNext: 2196 bytes, 138 blocks, 60 conditional branches.
+        // Async MoveNext: 2412 bytes, 150 blocks, 73 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask x1
         // Async call: Sekai.PracticeResultEffectBase.PlayAnimator x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 2208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2424 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -86,12 +86,12 @@ class PracticeResultCountUpEffectBase
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -124,7 +124,8 @@ class PracticeResultCountUpEffectBase
         // cmp w9, w1
         if (ArmCondition.GE) goto B22;
         CallIndirect(x9);
-        if (w8 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
 
     B22:
         return;
@@ -213,7 +214,7 @@ class PracticeResultCountUpEffectBase
 
     protected virtual void UpdateDisplay(int exp)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -224,12 +225,12 @@ class PracticeResultCountUpEffectBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         CallIndirect(x9);
-        // cmp w24, w0
-        if (ArmCondition.GE) goto B14;
+        // cmp w8, w0
+        if (ArmCondition.GE) goto B30;
         // cmp w8, w21
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B29;
         if (x0 == 0) goto B27;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B27;
@@ -247,15 +248,14 @@ class PracticeResultCountUpEffectBase
         if (x0 == 0) goto B27;
         SoundManager.PlaySEOneShot(/* … */);
 
-    B13:
-        goto B15;
+    B29:
+        goto B31;
 
-    B14:
+    B30:
 
-    B15:
+    B31:
         CallIndirect(x9);
         PaletteUtility.GetColorCode(/* … */);
-        // cmp w24, w21
         if (x8 == 0) goto B27;
         if (w8 != 0) goto B18;
         UnresolvedCall();

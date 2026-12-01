@@ -10,11 +10,11 @@ class LobbyCutscene
 
     public void BindInternal()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.StreamingLive.LobbyCutscene.BindTimeline<object>);
     }
 
@@ -47,16 +47,16 @@ class LobbyCutscene
         if (x22 == 0) goto B54;
         CallIndirect(x9);
         if (x0 == 0) goto B54;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B73;
 
     B11:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B73:
         UnresolvedCall();
-        goto B18;
+        goto B74;
 
     B14:
         // cmp x9, x8
@@ -72,8 +72,8 @@ class LobbyCutscene
 
     B17:
 
-    B18:
-        CallIndirect(x8);
+    B74:
+        CallIndirect(x9);
 
     B19:
 
@@ -198,18 +198,18 @@ class LobbyCutscene
 
     public UniTask PlayAsync(CancellationToken token)
     {
-        // Async MoveNext: 1200 bytes, 84 blocks, 35 conditional branches.
+        // Async MoveNext: 1168 bytes, 81 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.StreamingLive.LobbyCutscene.SetupEffectClip x1
         // Async call: UnityEngine.Playables.PlayableDirector.Play x1
         // Async call: UnityEngine.Playables.PlayableDirector.get_duration x1
         // Async call: UnityEngine.Playables.PlayableDirector.get_state x1
         // Async call: UnityEngine.Playables.PlayableDirector.get_time x1
-        // Generated implementations: 2, 1212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1180 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -246,7 +246,7 @@ class LobbyCutscene
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B84;
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
         if (x0 == 0) goto B5;
         // cmp w11, w10
@@ -270,44 +270,52 @@ class LobbyCutscene
         if ((w0 & (1UL << 0)) != 0) goto B56;
 
     B10:
-        if (x19 == 0) goto B62;
+        if (x19 == 0) goto B84;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
-        if (w8 == 0) goto B14;
-        if (x20 != 0) goto B18;
-        goto B15;
+        if (w9 == 0) goto B80;
+        if (x1 == 0) goto B81;
 
-    B14:
-        UnresolvedCall();
-        if (x20 != 0) goto B18;
-
-    B15:
-        if (w9 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B18:
+    B76:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B62;
-        if (x9 == 0) goto B23;
+        if (x0 == 0) goto B84;
+
+    B77:
+        if (x9 == 0) goto B78;
 
     B21:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B85;
         if (ArmCondition.NE) goto B21;
 
-    B23:
+    B78:
         UnresolvedCall();
-        goto B25;
+        CallIndirect(x9);
+        if (x0 != 0) goto B26;
+        goto B57;
 
-    B24:
+    B80:
+        UnresolvedCall();
+        if (x1 != 0) goto B76;
 
-    B25:
-        CallIndirect(x8);
+    B81:
+        if (w10 != 0) goto B83;
+        UnresolvedCall();
+
+    B83:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B77;
+
+    B84:
+        UnresolvedCall();
+
+    B85:
+        CallIndirect(x9);
         if (x0 == 0) goto B57;
+
+    B26:
         goto B28;
 
     B27:
@@ -347,7 +355,7 @@ class LobbyCutscene
     B42:
         CallIndirect(x8);
         if (x0 == 0) goto B58;
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         // cmp w11, w10
         if (ArmCondition.LO) goto B60;
         // cmp x9, x8
@@ -398,9 +406,6 @@ class LobbyCutscene
 
     B61:
 
-    B62:
-        UnresolvedCall();
-
     B63:
         UnresolvedCall();
         goto B69;
@@ -426,11 +431,11 @@ class LobbyCutscene
 
     public void Setup(Transform root, Transform cameraTransform)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
@@ -481,7 +486,7 @@ class LobbyCutscene
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B114;
+        if (x0 == 0) goto B154;
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
         if (x0 == 0) goto B5;
         // cmp w11, w10
@@ -505,43 +510,49 @@ class LobbyCutscene
         if ((w0 & (1UL << 0)) != 0) goto B142;
 
     B10:
-        if (x21 == 0) goto B114;
+        if (x21 == 0) goto B154;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
-        if (w8 == 0) goto B14;
-        if (x22 != 0) goto B18;
-        goto B15;
+        if (w9 == 0) goto B150;
+        if (x21 == 0) goto B151;
 
-    B14:
-        UnresolvedCall();
-        if (x22 != 0) goto B18;
-
-    B15:
-        if (w9 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B18:
+    B147:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B114;
-        if (x9 == 0) goto B23;
+        if (x0 == 0) goto B154;
+
+    B148:
+        if (x9 == 0) goto B149;
 
     B21:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B24;
         if (ArmCondition.NE) goto B21;
 
-    B23:
+    B149:
         UnresolvedCall();
-        goto B25;
+        goto B155;
+
+    B150:
+        UnresolvedCall();
+        if (x21 != 0) goto B147;
+
+    B151:
+        if (w10 != 0) goto B153;
+        UnresolvedCall();
+
+    B153:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B148;
+
+    B154:
+        UnresolvedCall();
 
     B24:
 
-    B25:
-        CallIndirect(x8);
+    B155:
+        CallIndirect(x9);
         goto B29;
 
     B26:
@@ -588,43 +599,43 @@ class LobbyCutscene
     B44:
         CallIndirect(x8);
         if (x0 == 0) goto B110;
-        if (w8 != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (w8 == 0) goto B49;
-        if (x22 != 0) goto B53;
+        if (x22 != 0) goto B158;
         goto B50;
 
     B49:
         UnresolvedCall();
-        if (x22 != 0) goto B53;
+        if (x22 != 0) goto B158;
 
     B50:
-        if (w9 != 0) goto B52;
+        if (w9 != 0) goto B157;
         UnresolvedCall();
 
-    B52:
+    B157:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B53:
+    B158:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B111;
-        if (x9 == 0) goto B58;
+        if (x9 == 0) goto B160;
 
     B56:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B59;
         if (ArmCondition.NE) goto B56;
 
-    B58:
+    B160:
         UnresolvedCall();
-        goto B60;
+        goto B161;
 
     B59:
 
-    B60:
-        CallIndirect(x8);
+    B161:
+        CallIndirect(x9);
         if (x0 != 0) goto B64;
 
     B61:
@@ -654,7 +665,7 @@ class LobbyCutscene
     B70:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B86;
-        if (x21 == 0) goto B94;
+        if (x21 == 0) goto B95;
         if (x9 == 0) goto B76;
 
     B74:
@@ -670,7 +681,7 @@ class LobbyCutscene
 
     B78:
         CallIndirect(x8);
-        if (x0 == 0) goto B95;
+        if (x0 == 0) goto B94;
         if (x8 == 0) goto B93;
         // cmp w12, w11
         if (ArmCondition.LO) goto B93;
@@ -686,7 +697,7 @@ class LobbyCutscene
     B86:
         if (x22 == 0) goto B28;
 
-    B87:
+    B164:
         if (x9 == 0) goto B26;
 
     B89:
@@ -713,21 +724,21 @@ class LobbyCutscene
     B96:
         UnresolvedCall();
         goto B113;
-        goto B105;
-        goto B105;
-        goto B105;
-        goto B105;
-        goto B105;
-        goto B105;
-        goto B105;
-        goto B105;
+        goto B165;
+        goto B165;
+        goto B165;
+        goto B165;
+        goto B165;
+        goto B165;
+        goto B165;
+        goto B165;
 
-    B105:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B115;
+    B165:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B167;
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 != 0) goto B87;
+        if (x22 != 0) goto B164;
         goto B28;
 
     B108:
@@ -751,35 +762,30 @@ class LobbyCutscene
 
     B113:
 
-    B114:
+    B167:
         UnresolvedCall();
 
-    B115:
-        UnresolvedCall();
-        goto B130;
+    B168:
+        goto B170;
+        goto B170;
+        goto B170;
+        goto B170;
+        goto B170;
         goto B123;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
+        goto B170;
 
     B123:
-        goto B131;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
+        goto B168;
+        goto B170;
+        goto B170;
+        goto B170;
+        goto B170;
+        goto B170;
+        goto B170;
 
-    B129:
-
-    B130:
-
-    B131:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B144;
+    B170:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B174;
         UnresolvedCall();
         UnresolvedCall();
 
@@ -802,15 +808,15 @@ class LobbyCutscene
         CallIndirect(x8);
 
     B141:
-        if (x0 != 0) goto B143;
+        if (x0 != 0) goto B173;
 
     B142:
         return;
 
-    B143:
+    B173:
         UnresolvedCall();
 
-    B144:
+    B174:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -823,10 +829,10 @@ class LobbyCutscene
 
     public void Stop()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Playables.PlayableDirector.Stop);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

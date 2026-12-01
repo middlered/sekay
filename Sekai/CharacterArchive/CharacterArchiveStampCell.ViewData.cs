@@ -27,7 +27,7 @@ class CharacterArchiveStampCell.ViewData
     B5:
         if (x0 == 0) goto B19;
         _ = MasterStampModel.ArchivePublishedAt;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B22;
         TimeUtility.IsPassedCurrentTime(/* … */);
         if (w0 == 0) goto B11;
 
@@ -36,7 +36,7 @@ class CharacterArchiveStampCell.ViewData
         // cmp w8, #1
         goto B12;
 
-    B10:
+    B22:
         UnresolvedCall();
         TimeUtility.IsPassedCurrentTime(/* … */);
         if (w0 != 0) goto B8;
@@ -46,14 +46,14 @@ class CharacterArchiveStampCell.ViewData
     B12:
         if (x0 == 0) goto B19;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B15;
+        if (ArmCondition.NE) goto B23;
 
-    B15:
+    B23:
         _ = MasterStampModel.AssetBundleName;
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B17:
+    B25:
         AssetBundleNames.GetStampBundleName(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B19;

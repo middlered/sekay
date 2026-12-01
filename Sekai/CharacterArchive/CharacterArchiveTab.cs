@@ -10,44 +10,41 @@ class CharacterArchiveTab
 
     public void DisableClick()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Selectable.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void EnableClick()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Selectable.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveIndexImage(bool active)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        if ((w20 & (1UL << 0)) == 0) goto B6;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        goto B9;
-
-    B6:
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if (w8 == 0) goto B16;
 
     B9:
         if (x19 == 0) goto B11;
+
+    B14:
+        // cmp w20, #0
         TailJumpIndirect(x2);
+
+    B15:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B16:
+        UnresolvedCall();
+        if (x19 != 0) goto B14;
 
     B11:
         UnresolvedCall();

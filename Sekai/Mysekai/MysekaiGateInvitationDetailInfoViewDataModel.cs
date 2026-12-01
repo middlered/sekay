@@ -11,9 +11,10 @@ class MysekaiGateInvitationDetailInfoViewDataModel
         UnresolvedCall();
         UnresolvedCall();
         // cmp x24, #0
-        if (x24 == 0) goto B2;
-        // cmp w8, #0
-        return Result();
+        if (x24 == 0) goto B4;
+        goto B2;
+
+    B4:
 
     B2:
         return Result();

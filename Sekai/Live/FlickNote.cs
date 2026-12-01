@@ -27,37 +27,37 @@ class FlickNote
 
     private void AddInputResult(ref LiveTouch touch, ref bool isUpdatedDelta, ref bool isTrueDirection)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B13;
+    B15:
+        if (x24 == 0) goto B13;
         // cmp w8, #1
         if (ArmCondition.LT) goto B8;
 
     B5:
         // tst x11, x10
-        if (ArmCondition.EQ) goto B9;
-        // cmp w12, w11
+        if (ArmCondition.EQ) goto B19;
+        // cmp w9, w11
         if (ArmCondition.EQ) goto B10;
-        // cmp w8, w23
+        // cmp w8, w22
         if (ArmCondition.NE) goto B5;
 
     B8:
         return;
 
-    B9:
-        // cmp w9, #0
+    B19:
+        // cmp w8, #0
         // cmp w10, #0
-        goto B11;
+        goto B20;
 
     B10:
         // cmp w8, #0
         // cmp w9, #0
 
-    B11:
+    B20:
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        // cmp w23, w8
+        // cmp w22, w8
         if (ArmCondition.HS) goto B14;
         return;
 
@@ -117,8 +117,8 @@ class FlickNote
         CallIndirect(x9);
         // cmp w0, #3
         if (ArmCondition.NE) goto B11;
-        if (x9 == 0) goto B21;
-        // cmp w8, #1
+        if (x8 == 0) goto B21;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B11;
 
     B9:
@@ -167,8 +167,8 @@ class FlickNote
         CallIndirect(x9);
         // cmp w0, #3
         if (ArmCondition.NE) goto B8;
-        if (x9 == 0) goto B9;
-        // cmp w8, #1
+        if (x8 == 0) goto B9;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B8;
         goto B5;
 
@@ -205,26 +205,31 @@ class FlickNote
         if (ArmCondition.NE) goto B19;
         if (x8 == 0) goto B9;
         Live.FlickNote.UpdateDelta(/* … */);
-        if (w21 == 0) goto B7;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B22;
         Live.FlickNote.AddInputResult(/* … */);
 
-    B7:
+    B22:
         _ = UnityEngine.Time.frameCount;
-        // fcmp s1, s2
-        // ccmp w8, #0, #4, le
-        // ccmp w21, #0, #4, ne
-        if (ArmCondition.EQ) goto B19;
-        TailCall(Sekai.Live.FlickNote.JudgmentFlick);
+        // fcmp s0, s1
+        if (ArmCondition.GT) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+
+    B24:
+        if (w21 != 0) goto B30;
+
+    B19:
+        return Result();
 
     B9:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B26;
         Live.FlickNote.AddInputResult(/* … */);
-        goto B19;
+        return Result();
 
-    B11:
-        if (x9 == 0) goto B20;
-        // cmp w8, #1
+    B26:
+        if (x8 == 0) goto B20;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B19;
         goto B15;
 
@@ -237,12 +242,12 @@ class FlickNote
         // cmp w12, w11
         if (ArmCondition.NE) goto B14;
         Live.FlickNote.UpdateDelta(/* … */);
-        if (w8 == 0) goto B19;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B24;
         Live.FlickNote.AddInputResult(/* … */);
-        TailCall(Sekai.Live.FlickNote.JudgmentFlick);
 
-    B19:
-        return Result();
+    B30:
+        TailCall(Sekai.Live.FlickNote.JudgmentFlick);
 
     B20:
         UnresolvedCall();
@@ -257,22 +262,27 @@ class FlickNote
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
-        if (x10 == 0) goto B29;
-        // cmp w8, #1
+        if (x8 == 0) goto B29;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B11;
 
-    B6:
-        // cmp x14, #0
-        // ccmp x15, #0, #4, ne
-        // ccmp x13, #0, #4, ne
-        if (ArmCondition.NE) goto B12;
-        if (ArmCondition.NE) goto B6;
+    B32:
+        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.NE) goto B32;
+        goto B35;
 
-    B9:
-        // cmp x12, #0
-        // ccmp x13, #0, #4, ne
-        if (ArmCondition.NE) goto B17;
-        if (ArmCondition.NE) goto B9;
+    B34:
+        if (ArmCondition.EQ) goto B11;
+
+    B35:
+        if ((x21 & (1UL << 32)) == 0) goto B34;
+        if (x9 == 0) goto B26;
+        if (w8 != 0) goto B39;
+        UnresolvedCall();
+
+    B39:
+        Live.LiveConfig.CalculateLongEndFlickNoteResult(/* … */);
+        goto B41;
 
     B11:
         return Result();
@@ -291,17 +301,6 @@ class FlickNote
         CallIndirect(x9);
         return Result();
 
-    B17:
-        if (x9 == 0) goto B26;
-        if (w8 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        // cmp x21, #0
-        Live.LiveConfig.CalculateLongEndFlickNoteResult(/* … */);
-        if (x20 != 0) goto B16;
-        goto B29;
-
     B22:
         if (w8 != 0) goto B24;
         UnresolvedCall();
@@ -312,12 +311,13 @@ class FlickNote
         goto B29;
 
     B26:
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B28:
-        // cmp x21, #0
+    B40:
         Live.LiveConfig.CalculateFlickNoteResult(/* … */);
+
+    B41:
         if (x20 != 0) goto B16;
 
     B29:
@@ -345,73 +345,67 @@ class FlickNote
 
     B6:
         // fcmp s0, s8
-        if (ArmCondition.EQ) goto B47;
+        if (ArmCondition.EQ) goto B63;
 
     B7:
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, #0.0
         // fcmp s10, s11
         if (ArmCondition.LE) goto B16;
-        if (w8 == 0) goto B17;
-        if (w9 == 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
+        UnresolvedCall();
 
-    B10:
+    B51:
+        if (w9 == 0) goto B54;
         // cmp w9, #1
         if (ArmCondition.EQ) goto B22;
         // cmp w9, #2
-        if (ArmCondition.NE) goto B26;
-        if (w8 != 0) goto B14;
+        if (ArmCondition.NE) goto B56;
+        if (w8 != 0) goto B52;
         UnresolvedCall();
 
-    B14:
-        if (w8 != 0) goto B28;
-        goto B27;
+    B52:
+        goto B57;
 
     B16:
         goto B46;
 
-    B17:
-        UnresolvedCall();
-        if (w9 != 0) goto B10;
-
-    B18:
-        if (w9 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        if (w8 != 0) goto B28;
-        goto B27;
-
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B53;
         UnresolvedCall();
 
-    B24:
-        if (w8 != 0) goto B28;
-        goto B27;
+    B53:
+        goto B57;
 
-    B26:
-        if (w8 != 0) goto B28;
-
-    B27:
+    B54:
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
 
-    B28:
+    B55:
+        goto B57;
+
+    B56:
+
+    B57:
+        if ((w8 & (1UL << 0)) != 0) goto B58;
+        UnresolvedCall();
+
+    B58:
         if (w8 != 0) goto B30;
         UnresolvedCall();
 
     B30:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B33;
-        if (w8 != 0) goto B37;
-        goto B36;
+        if (ArmCondition.LE) goto B60;
+        if ((w8 & (1UL << 0)) == 0) goto B36;
+        goto B37;
 
-    B33:
-        if (w8 != 0) goto B35;
+    B60:
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
 
-    B35:
-        if (w8 != 0) goto B37;
+    B61:
+        if ((w8 & (1UL << 0)) != 0) goto B37;
 
     B36:
         UnresolvedCall();
@@ -422,15 +416,15 @@ class FlickNote
 
     B39:
         // fcmp s1, s0
-        if (ArmCondition.LE) goto B42;
+        if (ArmCondition.LE) goto B62;
         // fcmp s0, #0.0
         if (ArmCondition.LT) goto B45;
 
     B41:
         goto B46;
 
-    B42:
-        if (w8 != 0) goto B44;
+    B62:
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
     B44:
@@ -442,7 +436,7 @@ class FlickNote
 
     B46:
 
-    B47:
+    B63:
         return;
     }
 

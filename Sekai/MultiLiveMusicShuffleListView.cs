@@ -10,7 +10,7 @@ class MultiLiveMusicShuffleListView
 
     private void CheckChangedCenterCell()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -112,21 +112,21 @@ class MultiLiveMusicShuffleListView
     B5:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B46;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B57;
 
     B8:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B11;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B57:
         UnresolvedCall();
-        goto B12;
+        goto B58;
 
     B11:
 
-    B12:
-        CallIndirect(x8);
+    B58:
+        CallIndirect(x9);
 
     B13:
         if (x19 == 0) goto B43;
@@ -212,20 +212,20 @@ class MultiLiveMusicShuffleListView
 
     B47:
         UnresolvedCall();
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
 
-    B51:
+    B59:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B55;
+        if (ArmCondition.NE) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B33;
         goto B40;
 
-    B55:
+    B61:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -238,17 +238,17 @@ class MultiLiveMusicShuffleListView
 
     B2:
         MultiLiveMusicShuffleListView.InitHighlightListViewItem(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UnityEngine.Object.GetInstanceID(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         DG.Tweening.DOTween.Kill(/* … */);
         UI.ListView.RefreshListViewItemAll(/* … */);
         return;
@@ -263,7 +263,7 @@ class MultiLiveMusicShuffleListView
     protected override void ExecuteSnapStartAction()
     {
         UI.RepeatListVew.ExecuteSnapStartAction(/* … */);
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -278,10 +278,10 @@ class MultiLiveMusicShuffleListView
 
     private string GetHighlightListViewItemTweenId()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnityEngine.Object.GetInstanceID(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
@@ -360,7 +360,7 @@ class MultiLiveMusicShuffleListView
 
     private IEnumerator SnapSelectedCell(MultiLiveMusicShuffleListCell cell)
     {
-        // Generated implementations: 6, 1404 bytes total.
+        // Generated implementations: 6, 1400 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -477,8 +477,8 @@ class MultiLiveMusicShuffleListView
         if (x0 == 0) goto B59;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B34;
-        // cmp x10, x9
-        // cmp x10, x9
+        // cmp x9, x8
+        // cmp x9, x8
         UnresolvedCall();
         if (x8 != 0) goto B35;
         goto B59;
@@ -506,21 +506,23 @@ class MultiLiveMusicShuffleListView
         CallIndirect(x9);
         if (x0 == 0) goto B59;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B42;
+        if (x8 == 0) goto B62;
         // cmp w12, w10
         if (ArmCondition.HS) goto B50;
         // cmp w12, w10
-        if (ArmCondition.LO) goto B51;
+        if (ArmCondition.LO) goto B63;
 
-    B40:
+    B61:
         // cmp x10, x9
         UnresolvedCall();
-        if (w8 != 0) goto B43;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B43;
         goto B52;
 
-    B42:
+    B62:
         UnresolvedCall();
-        if (w8 == 0) goto B52;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B52;
 
     B43:
         MultiLiveMusicShuffleListView.UpdateHighlightTween(/* … */);
@@ -539,11 +541,12 @@ class MultiLiveMusicShuffleListView
     B50:
         // cmp x11, x9
         // cmp w12, w10
-        if (ArmCondition.HS) goto B40;
+        if (ArmCondition.HS) goto B61;
 
-    B51:
+    B63:
         UnresolvedCall();
-        if (w8 != 0) goto B43;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B43;
 
     B52:
         UnresolvedCall();

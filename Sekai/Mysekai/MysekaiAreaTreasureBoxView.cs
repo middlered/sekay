@@ -43,10 +43,10 @@ class MysekaiAreaTreasureBoxView
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.ParticleSystem.Stop x1
         // Generated implementations: 2, 988 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -103,15 +103,15 @@ class MysekaiAreaTreasureBoxView
 
     public override UniTask OnPlayerActionStart(float animationSpeed)
     {
-        // Async MoveNext: 504 bytes, 26 blocks, 12 conditional branches.
+        // Async MoveNext: 496 bytes, 26 blocks, 11 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: UnityEngine.Animator.set_speed x1
-        // Generated implementations: 2, 516 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 508 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -121,20 +121,24 @@ class MysekaiAreaTreasureBoxView
 
     public void PlayDamageEffect()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         _ = UnityEngine.Component.transform;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B16;
+
+    B14:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B4:
         return;
 
-    B5:
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = UnityEngine.Component.transform;
+        if (w9 != 0) goto B14;
+
+    B16:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
@@ -160,7 +164,7 @@ class MysekaiAreaTreasureBoxView
 
     public UniTask PostStartAction()
     {
-        // Async MoveNext: 1068 bytes, 62 blocks, 22 conditional branches.
+        // Async MoveNext: 1044 bytes, 61 blocks, 21 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: DG.Tweening.ShortcutExtensions.DORotate x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.get_Position x1
@@ -169,11 +173,11 @@ class MysekaiAreaTreasureBoxView
         // Async call: UnityEngine.Component.get_transform x3
         // Async call: UnityEngine.Transform.get_eulerAngles x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 1080 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1056 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

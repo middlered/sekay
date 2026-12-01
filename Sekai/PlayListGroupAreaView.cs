@@ -10,12 +10,12 @@ class PlayListGroupAreaView
 
     public UniTask PlayReleaseAnimationIfNeeded()
     {
-        // Async MoveNext: 1820 bytes, 111 blocks, 50 conditional branches.
-        // Generated implementations: 2, 1832 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1744 bytes, 105 blocks, 44 conditional branches.
+        // Generated implementations: 2, 1756 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -48,12 +48,11 @@ class PlayListGroupAreaView
     public bool get_IsPlayingReleaseAnimation()
     {
         if (x8 == 0) goto B5;
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
         return Result();
 
     B3:
         if (x8 == 0) goto B5;
-        // cmp w8, #0
         return Result();
 
     B5:

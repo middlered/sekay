@@ -11,15 +11,30 @@ class LightIntensityBehaviour
     private float GetAnimationDuration()
     {
         if (x8 == 0) goto B8;
+        // cmp w9, #1
+        if (ArmCondition.LE) goto B14;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B5;
+        // cmp w9, #3
+        if (ArmCondition.EQ) goto B7;
         // cmp w9, #4
-        if (ArmCondition.HI) goto B3;
-        TailJumpIndirect(x11);
+        if (ArmCondition.NE) goto B3;
+        return Result();
+
+    B14:
+        if (w9 == 0) goto B3;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B3;
+        return Result();
 
     B3:
         return Result();
-        return Result();
+
+    B5:
         if (x8 == 0) goto B8;
         return Result();
+
+    B7:
         Core.Streaming.LightIntensityBehaviour.GetGroupCurveDuration(/* … */);
         return Result();
 
@@ -29,14 +44,14 @@ class LightIntensityBehaviour
 
     private float GetAnimationSpeed()
     {
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B6;
 
-    B3:
+    B6:
         return Result();
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 
@@ -85,7 +100,8 @@ class LightIntensityBehaviour
 
     public float GetIntensityValue(int allLightCount, int lightIndex, double clipTime)
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         Core.Streaming.LightIntensityBehaviour.IsOverrideIndex(/* … */);
         if (w0 == 0) goto B3;
         TailCall(Sekai.Core.Streaming.LightIntensityBehaviour.GetOverrideIntensityValue);
@@ -112,28 +128,49 @@ class LightIntensityBehaviour
 
     public float GetLoopDuration(double clipTimeScale)
     {
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         if (x8 == 0) goto B14;
+        // cmp w9, #1
+        if (ArmCondition.LE) goto B22;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B7;
+        // cmp w9, #3
+        if (ArmCondition.EQ) goto B29;
         // cmp w9, #4
-        if (ArmCondition.HI) goto B4;
-        TailJumpIndirect(x11);
+        if (ArmCondition.EQ) goto B12;
+        goto B26;
 
-    B4:
-        goto B10;
-
-    B5:
+    B21:
         TailCall(Sekai.Core.Streaming.LightIntensityBehaviour.GetGroupCurveDuration);
-        goto B10;
-        if (x9 == 0) goto B14;
-        goto B10;
-        Core.Streaming.LightIntensityBehaviour.GetGroupCurveDuration(/* … */);
-        if (x8 == 0) goto B14;
 
-    B10:
+    B22:
+        if (w9 == 0) goto B26;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B26;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B11;
+        goto B12;
+
+    B26:
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B11;
+        goto B12;
+
+    B7:
+        if (x9 == 0) goto B14;
         // cmp w8, #4
         if (ArmCondition.EQ) goto B12;
+
+    B11:
         // cmp w8, #2
         return Result();
+
+    B29:
+        Core.Streaming.LightIntensityBehaviour.GetGroupCurveDuration(/* … */);
+        if (x8 == 0) goto B14;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B11;
 
     B12:
         if (x8 == 0) goto B14;
@@ -152,18 +189,12 @@ class LightIntensityBehaviour
     B2:
         if (x8 == 0) goto B12;
         if (x8 == 0) goto B12;
-        if (ArmCondition.MI) goto B30;
+        if (ArmCondition.MI) goto B36;
         goto B6;
-
-    B15:
-
-    B16:
-        // cmp x8, x9
-        if (ArmCondition.LT) goto B10;
 
     B17:
         // cmp w21, #0
-        if (ArmCondition.LE) goto B30;
+        if (ArmCondition.LE) goto B36;
 
     B6:
         if (x8 == 0) goto B12;
@@ -171,30 +202,32 @@ class LightIntensityBehaviour
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B12;
         // cmp w9, #2
-        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.EQ) goto B31;
         // cmp w9, #1
         if (ArmCondition.NE) goto B10;
         // cmp w10, w8
         if (ArmCondition.LE) goto B17;
         goto B10;
 
-    B23:
-        if (x12 == 0) goto B12;
+    B31:
+        if (x11 == 0) goto B12;
         // cmp w9, #1
         if (ArmCondition.LT) goto B17;
         // cmp w8, w19
         if (ArmCondition.EQ) goto B10;
 
-    B27:
-        // cmp x11, x8
-        if (ArmCondition.EQ) goto B15;
-        // cmp w13, w19
-        if (ArmCondition.NE) goto B27;
-        goto B16;
-
-    B30:
+    B33:
+        // cmp x10, x8
+        if (ArmCondition.EQ) goto B17;
+        // cmp w12, w19
+        if (ArmCondition.NE) goto B33;
+        // cmp x8, x9
+        if (ArmCondition.HS) goto B17;
 
     B10:
+        return Result();
+
+    B36:
         return Result();
 
     B12:
@@ -222,22 +255,22 @@ class LightIntensityBehaviour
 
     B22:
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B46;
         // cmp w8, #1
         if (ArmCondition.NE) goto B31;
         // cmp w9, #2
         if (ArmCondition.NE) goto B32;
         goto B35;
 
-    B26:
-        if (x11 == 0) goto B20;
-        // cmp w10, #1
+    B46:
+        if (x10 == 0) goto B20;
+        // cmp w11, #1
         if (ArmCondition.LT) goto B31;
 
     B29:
         // cmp w12, w20
         if (ArmCondition.EQ) goto B34;
-        // cmp x10, x9
+        // cmp x11, x9
         if (ArmCondition.NE) goto B29;
 
     B31:
@@ -247,7 +280,7 @@ class LightIntensityBehaviour
     B32:
         // cmp w9, #1
         if (ArmCondition.NE) goto B42;
-        goto B41;
+        goto B49;
 
     B34:
         // cmp w9, #2
@@ -265,33 +298,46 @@ class LightIntensityBehaviour
 
     B40:
 
-    B41:
-        UnresolvedCall();
+    B49:
 
     B42:
         if (x8 == 0) goto B20;
+        // cmp w9, #1
+        if (ArmCondition.LE) goto B56;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B14;
+        // cmp w9, #3
+        if (ArmCondition.EQ) goto B60;
         // cmp w9, #4
-        if (ArmCondition.HI) goto B12;
-        TailJumpIndirect(x11);
+        if (ArmCondition.NE) goto B12;
+        if (x0 != 0) goto B59;
+        goto B20;
+
+    B56:
+        if (w9 == 0) goto B12;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B12;
+        goto B58;
 
     B12:
-        goto B16;
-        goto B16;
+        goto B58;
+
+    B14:
         if (x9 == 0) goto B20;
 
-    B16:
-        // fcmp s0, s2
+    B58:
+        if (x0 == 0) goto B20;
 
-    B44:
-        if (x19 == 0) goto B20;
+    B59:
         // cmp w8, #4
-        UnresolvedCall();
-        // cmp w20, #0
+        // cmp w9, #0
         UnityEngine.AnimationCurve.Evaluate(/* … */);
         return Result();
+
+    B60:
         Core.Streaming.LightIntensityBehaviour.GetGroupCurveDuration(/* … */);
-        // fcmp s0, s2
-        if (x8 != 0) goto B44;
+        if (x8 == 0) goto B20;
+        if (x0 != 0) goto B59;
 
     B20:
         UnresolvedCall();
@@ -311,12 +357,6 @@ class LightIntensityBehaviour
     B2:
         if (x8 == 0) goto B9;
         goto B4;
-
-    B12:
-
-    B13:
-        // cmp x8, x9
-        if (ArmCondition.LT) goto B10;
 
     B14:
         if (x8 == 0) goto B9;
@@ -342,12 +382,13 @@ class LightIntensityBehaviour
         // cmp w8, w19
         if (ArmCondition.EQ) goto B10;
 
-    B24:
-        // cmp x12, x8
-        if (ArmCondition.EQ) goto B12;
-        // cmp w13, w19
-        if (ArmCondition.NE) goto B24;
-        goto B13;
+    B28:
+        // cmp x10, x8
+        if (ArmCondition.EQ) goto B14;
+        // cmp w12, w19
+        if (ArmCondition.NE) goto B28;
+        // cmp x8, x9
+        if (ArmCondition.HS) goto B14;
 
     B10:
         // cmp w21, w23

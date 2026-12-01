@@ -26,23 +26,14 @@ class MysekaiConvertFurnitureConsumedResourceCell
         System.Int32.ToString(/* … */);
         if (x21 == 0) goto B16;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w9 == 0) goto B13;
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B11:
+    B18:
         if (x20 == 0) goto B16;
-
-    B12:
+        // cmp w19, #0
         CallIndirect(x9);
         return;
-
-    B13:
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        if (x20 != 0) goto B12;
 
     B16:
         UnresolvedCall();

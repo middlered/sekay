@@ -22,7 +22,7 @@ class MysekaiInventoryUtility
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B7;
+        if (x19 == 0) goto B8;
         // cmp w9, w11
         if (ArmCondition.LO) goto B5;
         // cmp x11, x10
@@ -30,11 +30,9 @@ class MysekaiInventoryUtility
 
     B5:
         // cmp w9, w11
-        if (ArmCondition.LO) goto B7;
+        if (ArmCondition.LO) goto B8;
         // cmp x8, x10
         if (ArmCondition.EQ) goto B13;
-
-    B7:
 
     B8:
         return Result();
@@ -48,12 +46,12 @@ class MysekaiInventoryUtility
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        goto B28;
+        goto B36;
 
     B13:
         _ = UserResource.ResourceType;
         // cmp w0, #0x29
-        if (ArmCondition.NE) goto B20;
+        if (ArmCondition.NE) goto B34;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -68,9 +66,9 @@ class MysekaiInventoryUtility
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B30;
         if (x9 == 0) goto B29;
-        goto B27;
+        goto B35;
 
-    B20:
+    B34:
         _ = UserResource.ResourceType;
         // cmp w0, #0x2b
         if (ArmCondition.NE) goto B8;
@@ -89,13 +87,13 @@ class MysekaiInventoryUtility
         if (x8 == 0) goto B31;
         if (x9 == 0) goto B29;
 
-    B27:
+    B35:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
 
-    B28:
-        goto B8;
+    B36:
+        return Result();
 
     B29:
         UnresolvedCall();
@@ -167,7 +165,7 @@ class MysekaiInventoryUtility
         CallConstructor<Mysekai.MysekaiInventoryUtility.<>c__DisplayClass7_0<object, __Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B62;
         UnresolvedCall();
-        if (x21 == 0) goto B62;
+        if (x22 == 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -188,30 +186,32 @@ class MysekaiInventoryUtility
         if (ArmCondition.NE) goto B48;
         UnresolvedCall();
         UnresolvedCall();
-        if (x9 == 0) goto B16;
+        if (x9 == 0) goto B13;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B16;
+        if (ArmCondition.LO) goto B13;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B47;
+        if (ArmCondition.EQ) goto B71;
 
-    B16:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B22;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B21;
-        goto B22;
+        if (x9 == 0) goto B73;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B73;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B73;
+        goto B72;
 
     B19:
         UnresolvedCall();
         if (x24 != 0) goto B23;
         goto B48;
 
-    B21:
-        // cmp x10, x9
+    B71:
 
-    B22:
-        // cmp x8, #0
+    B72:
+
+    B73:
         UnresolvedCall();
         if (x24 == 0) goto B48;
 
@@ -224,6 +224,44 @@ class MysekaiInventoryUtility
         UserDataManager.UpdateAll(/* … */);
         goto B39;
 
+    B48:
+        if (x8 == 0) goto B81;
+        if ((w8 & (1UL << 0)) == 0) goto B82;
+
+    B75:
+        if (w8 == 0) goto B83;
+
+    B76:
+        if ((w8 & (1UL << 0)) != 0) goto B78;
+
+    B77:
+        UnresolvedCall();
+
+    B78:
+        if (w8 != 0) goto B80;
+        UnresolvedCall();
+
+    B80:
+        CP.LogUtility.LogError(/* … */);
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B52;
+
+    B57:
+        return;
+
+    B81:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B75;
+
+    B82:
+        UnresolvedCall();
+        if (w8 != 0) goto B76;
+
+    B83:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B77;
+        goto B78;
+
     B27:
         if (x8 == 0) goto B62;
         if (x8 == 0) goto B62;
@@ -231,11 +269,11 @@ class MysekaiInventoryUtility
         if (x8 == 0) goto B62;
         if (x8 == 0) goto B62;
         System.String.Concat(/* … */);
-        if (x8 == 0) goto B43;
-        if ((w8 & (1UL << 0)) == 0) goto B44;
+        if (x8 == 0) goto B58;
+        if ((w8 & (1UL << 0)) == 0) goto B59;
 
     B33:
-        if (w8 == 0) goto B45;
+        if (w8 == 0) goto B60;
 
     B34:
         if ((w8 & (1UL << 0)) != 0) goto B36;
@@ -257,85 +295,44 @@ class MysekaiInventoryUtility
         UserDataManager.GetUnreadTopics(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B42;
+        if (w8 != 0) goto B85;
         UnresolvedCall();
 
-    B42:
+    B85:
         UIUtility.ShowRewardDialog(/* … */);
-        goto B56;
-
-    B43:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B33;
-
-    B44:
-        UnresolvedCall();
-        if (w8 != 0) goto B34;
-
-    B45:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B35;
-        goto B36;
-
-    B47:
-        UnresolvedCall();
-        if (x24 != 0) goto B23;
-
-    B48:
-        if (x8 == 0) goto B58;
-        if ((w8 & (1UL << 0)) == 0) goto B59;
-
-    B50:
-        if (w8 == 0) goto B60;
-
-    B51:
-        if ((w8 & (1UL << 0)) != 0) goto B53;
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B57;
 
     B52:
         UnresolvedCall();
 
-    B53:
-        if (w8 != 0) goto B55;
-        UnresolvedCall();
-
-    B55:
-        CP.LogUtility.LogError(/* … */);
-
-    B56:
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B63;
-        return;
-
     B58:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B50;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
 
     B59:
         UnresolvedCall();
-        if (w8 != 0) goto B51;
+        if (w8 != 0) goto B34;
 
     B60:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B52;
-        goto B53;
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+        goto B36;
 
     B62:
-        UnresolvedCall();
-
-    B63:
         UnresolvedCall();
     }
 
     public static UniTask SendDisassembleApi(object selectedObj, ContentListType contentListType, Action onCallback)
     {
-        // Async MoveNext: 1036 bytes, 61 blocks, 27 conditional branches.
+        // Async MoveNext: 992 bytes, 58 blocks, 24 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiInventoryService..ctor x1
         // Async call: Sekai.Mysekai.MysekaiInventoryService.SendDisassembleApi x1
-        // Generated implementations: 2, 1048 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1004 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -346,10 +343,10 @@ class MysekaiInventoryUtility
 
     public static void SetSelectedNum(int num)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return;
     }
 

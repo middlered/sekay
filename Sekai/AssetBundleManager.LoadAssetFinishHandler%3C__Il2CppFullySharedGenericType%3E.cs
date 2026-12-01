@@ -13,35 +13,36 @@ class AssetBundleManager.LoadAssetFinishHandler<__Il2CppFullySharedGenericType>
         goto B16;
 
     B3:
-        if (w22 == 0) goto B7;
+        if (w22 == 0) goto B18;
         if (x21 == 0) goto B17;
         goto B16;
 
     B6:
         goto B16;
 
-    B7:
-        if (w8 == 0) goto B11;
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         if (w21 == 0) goto B12;
         if (w0 == 0) goto B14;
         goto B16;
 
-    B11:
-        goto B16;
+    B15:
+
+    B16:
+        return Result();
 
     B12:
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B19;
         goto B16;
 
     B14:
         goto B16;
 
-    B15:
-
-    B16:
-        return Result();
+    B19:
+        goto B16;
 
     B17:
         UnresolvedCall();

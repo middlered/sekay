@@ -88,7 +88,7 @@ class BaseNoteView
         UnresolvedCall();
         CallIndirect(x8);
         // fcmp s0, #0.0
-        if (ArmCondition.LS) goto B15;
+        if (ArmCondition.LS) goto B59;
 
     B8:
         if (x20 == 0) goto B58;
@@ -101,41 +101,41 @@ class BaseNoteView
 
     B13:
         UnresolvedCall();
-        goto B20;
+        goto B63;
 
     B14:
         CallIndirect(x8);
         // fcmp s0, #0.0
         if (ArmCondition.HI) goto B8;
 
-    B15:
+    B59:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
 
-    B17:
-        if (x19 == 0) goto B58;
+    B61:
+        if (x0 == 0) goto B58;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B19:
 
-    B20:
+    B63:
         CallIndirect(x8);
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B65;
         UnresolvedCall();
 
-    B22:
+    B65:
         Live.LiveConfig.GetNoteViewProgress(/* … */);
         _ = UnityEngine.Component.transform;
         CallIndirect(x9);
         if (x20 == 0) goto B58;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
 
-    B25:
-        if (x20 == 0) goto B58;
+    B68:
+        if (x0 == 0) goto B58;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x20 == 0) goto B58;
         if (x9 == 0) goto B31;
@@ -222,18 +222,18 @@ class BaseNoteView
 
     public virtual void Setup(Vector2 spawnPosition, Vector2[] judgmentPositions, float noteShowRate)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B4:
-        if (x20 == 0) goto B13;
+    B18:
+        if (x0 == 0) goto B13;
         UnityEngine.Transform.set_localScale(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
@@ -354,11 +354,11 @@ class BaseNoteView
         if (x0 == 0) goto B5;
         UnityEngine.GameObject.SetActive(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B3:
-        if (x19 == 0) goto B5;
+    B8:
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B5:

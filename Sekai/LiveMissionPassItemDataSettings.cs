@@ -5,7 +5,7 @@ class LiveMissionPassItemDataSettings
 {
     public LiveMissionPassItemDataSettings(List<ShopBaseItemData.Setting> data)
     {
-        // Generated implementations: 9, 292 bytes total.
+        // Generated implementations: 9, 256 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         CallConstructor<System.Object>(/* … */);
         if (w8 == 0) goto B6;

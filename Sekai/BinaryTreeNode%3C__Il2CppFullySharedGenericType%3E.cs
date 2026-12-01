@@ -9,12 +9,12 @@ class BinaryTreeNode<__Il2CppFullySharedGenericType>
         // cmp w26, #0
         UnresolvedCall();
         if ((w26 & (1UL << 31)) != 0) goto B2;
-        goto B3;
+        goto B6;
 
     B2:
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

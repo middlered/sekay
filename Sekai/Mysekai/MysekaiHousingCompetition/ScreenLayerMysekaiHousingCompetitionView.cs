@@ -53,10 +53,10 @@ class ScreenLayerMysekaiHousingCompetitionView
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 724 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -66,12 +66,12 @@ class ScreenLayerMysekaiHousingCompetitionView
 
     public UniTask HideLotteryResultAsync()
     {
-        // Async MoveNext: 1116 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1068 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -81,12 +81,12 @@ class ScreenLayerMysekaiHousingCompetitionView
 
     public UniTask PlayInAnimationAsync()
     {
-        // Async MoveNext: 1116 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1068 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -96,12 +96,12 @@ class ScreenLayerMysekaiHousingCompetitionView
 
     public UniTask PlayOutAnimationAsync()
     {
-        // Async MoveNext: 1116 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1068 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -111,12 +111,12 @@ class ScreenLayerMysekaiHousingCompetitionView
 
     public UniTask PlayStampAnimationIfNeededAsync()
     {
-        // Async MoveNext: 1116 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1068 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -198,10 +198,10 @@ class ScreenLayerMysekaiHousingCompetitionView
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 740 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -211,12 +211,12 @@ class ScreenLayerMysekaiHousingCompetitionView
 
     public UniTask ShowLotteryResultAsync()
     {
-        // Async MoveNext: 1116 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1068 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

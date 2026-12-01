@@ -34,39 +34,41 @@ class MCTimelineStateBase
         if (x0 == 0) goto B21;
         CallIndirect(x9);
         if (x0 == 0) goto B21;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B23;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B25;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B23:
         UnresolvedCall();
-        goto B10;
+        CallIndirect(x9);
+        if (x0 != 0) goto B11;
+        goto B21;
 
-    B9:
-
-    B10:
-        CallIndirect(x8);
-        if (x0 == 0) goto B21;
+    B25:
         CallIndirect(x9);
         if (x0 == 0) goto B21;
-        if (x9 == 0) goto B16;
+
+    B11:
+        CallIndirect(x9);
+        if (x0 == 0) goto B21;
+        if (x9 == 0) goto B27;
 
     B14:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B27:
         UnresolvedCall();
-        goto B18;
+        goto B28;
 
     B17:
 
-    B18:
-        CallIndirect(x8);
+    B28:
+        CallIndirect(x9);
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B21;
         TailJumpIndirect(x2);
@@ -84,23 +86,24 @@ class MCTimelineStateBase
         if (x0 == 0) goto B12;
         CallIndirect(x9);
         if (x0 == 0) goto B12;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B14;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B14:
         UnresolvedCall();
-        goto B10;
-
-    B9:
-
-    B10:
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B12;
+
+    B11:
         TailCall(Sekai.Core.VirtualLive.LivePerformanceManager.TryChangeSekai);
+
+    B15:
+        CallIndirect(x9);
+        if (x0 != 0) goto B11;
 
     B12:
         UnresolvedCall();
@@ -120,60 +123,60 @@ class MCTimelineStateBase
         if (x0 == 0) goto B54;
         CallIndirect(x9);
         if (x0 == 0) goto B54;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B59;
+
+    B57:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B60;
+        if (ArmCondition.NE) goto B57;
+
+    B59:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x0 != 0) goto B61;
+        goto B54;
+
+    B60:
+        CallIndirect(x9);
+        if (x0 == 0) goto B54;
+
+    B61:
+        CallIndirect(x9);
+        if (x8 == 0) goto B54;
+        if (x0 == 0) goto B54;
+        if (x9 == 0) goto B63;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B64;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B63:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B14;
-        goto B54;
+        goto B65;
 
-    B13:
-        CallIndirect(x8);
-        if (x0 == 0) goto B54;
+    B64:
 
-    B14:
+    B65:
         CallIndirect(x9);
-        if (x8 == 0) goto B54;
-        if (x0 == 0) goto B54;
-        if (x9 == 0) goto B20;
-
-    B18:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B21;
-        if (ArmCondition.NE) goto B18;
-
-    B20:
-        UnresolvedCall();
-        goto B22;
-
-    B21:
-
-    B22:
-        CallIndirect(x8);
         if (x0 == 0) goto B54;
         CallIndirect(x9);
         if (x8 == 0) goto B54;
         if (x0 == 0) goto B54;
-        if (x9 == 0) goto B29;
+        if (x9 == 0) goto B67;
 
     B27:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B30;
         if (ArmCondition.NE) goto B27;
 
-    B29:
+    B67:
         UnresolvedCall();
-        goto B31;
+        goto B68;
 
     B30:
 
-    B31:
+    B68:
         CallIndirect(x9);
         if (x8 == 0) goto B54;
         if (x9 == 0) goto B54;
@@ -265,12 +268,12 @@ class MCTimelineStateBase
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B58:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -322,25 +325,25 @@ class MCTimelineStateBase
         UnresolvedCall();
 
     B40:
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
 
-    B54:
+    B59:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B28;
         UnresolvedCall();
 
-    B57:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -380,22 +383,22 @@ class MCTimelineStateBase
         if (x0 == 0) goto B23;
         CallIndirect(x9);
         if (x0 == 0) goto B23;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B39;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B40;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B39:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 != 0) goto B13;
         goto B23;
 
-    B12:
-        CallIndirect(x8);
+    B40:
+        CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
 
@@ -407,21 +410,21 @@ class MCTimelineStateBase
         if (x0 == 0) goto B23;
         CallIndirect(x9);
         if (x0 == 0) goto B23;
-        if (x9 == 0) goto B24;
+        if (x9 == 0) goto B42;
 
     B19:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B43;
         if (ArmCondition.NE) goto B19;
 
-    B24:
+    B42:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x8 != 0) goto B27;
         goto B23;
 
-    B26:
-        CallIndirect(x8);
+    B43:
+        CallIndirect(x9);
         if (x8 == 0) goto B23;
 
     B27:
@@ -431,23 +434,23 @@ class MCTimelineStateBase
         if (x0 == 0) goto B23;
         CallIndirect(x9);
         if (x0 == 0) goto B23;
-        if (x9 == 0) goto B35;
+        if (x9 == 0) goto B45;
 
     B33:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B37;
+        if (ArmCondition.EQ) goto B46;
         if (ArmCondition.NE) goto B33;
 
-    B35:
+    B45:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B23;
 
     B36:
         TailCall(Sekai.SekaiGlobalSpotLight.Reset);
 
-    B37:
-        CallIndirect(x8);
+    B46:
+        CallIndirect(x9);
         if (x0 != 0) goto B36;
 
     B23:

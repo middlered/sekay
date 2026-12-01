@@ -22,7 +22,7 @@ class LiveGroupBase
 
     public UniTask Connect(CancellationToken token)
     {
-        // Async MoveNext: 2608 bytes, 182 blocks, 74 conditional branches.
+        // Async MoveNext: 2540 bytes, 177 blocks, 69 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.Realtime.Room.GetPlayer x1
         // Async call: CP.Realtime.Room.get_MyPlayer x2
@@ -39,11 +39,11 @@ class LiveGroupBase
         // Async call: System.String.op_Equality x1
         // Async call: System.String.op_Inequality x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 3, 2660 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2592 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -54,7 +54,7 @@ class LiveGroupBase
 
     protected void CreateChatChannelName(Action<string> callback)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -65,51 +65,41 @@ class LiveGroupBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B53:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B21;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        if (x8 == 0) goto B21;
-        if (x0 == 0) goto B22;
+        if (x8 == 0) goto B22;
+        if (x0 == 0) goto B23;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
         CallIndirect(x9);
-        if (x8 == 0) goto B23;
-        if (x9 == 0) goto B24;
-        if (x9 == 0) goto B15;
-        goto B17;
-
-    B11:
-        if (x8 == 0) goto B19;
-        CallIndirect(x9);
-        goto B19;
-
-    B13:
-        if (x8 == 0) goto B19;
-        CallIndirect(x9);
-        goto B19;
-
-    B15:
-        if (x8 == 0) goto B26;
-
-    B17:
+        if (x0 == 0) goto B24;
+        if (x8 == 0) goto B25;
+        SuperVirtualLive.RoomBase.GetScheduleId(/* … */);
         UnresolvedCall();
         CallConstructor<GetUserVirtualLiveChannelAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B25;
+        if (x22 == 0) goto B26;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
-    B19:
+    B57:
         return;
 
-    B20:
-        UnresolvedCall();
-        goto B49;
+    B11:
+        if (x8 == 0) goto B57;
+        CallIndirect(x9);
+        goto B57;
+
+    B13:
+        if (x8 == 0) goto B57;
+        CallIndirect(x9);
+        goto B57;
 
     B21:
         UnresolvedCall();
@@ -164,9 +154,9 @@ class LiveGroupBase
 
     B46:
         CP.LogUtility.LogException(/* … */);
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B57;
         CallIndirect(x9);
-        goto B19;
+        return;
 
     B48:
         UnresolvedCall();
@@ -218,7 +208,7 @@ class LiveGroupBase
 
     protected Player GetChatCandidatePlayer()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -243,20 +233,20 @@ class LiveGroupBase
         if (x8 == 0) goto B32;
         if (x0 == 0) goto B32;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B9:
-        if (x20 != 0) goto B13;
-        if (w9 != 0) goto B12;
+    B41:
+        if (x1 != 0) goto B44;
+        if (w9 != 0) goto B43;
         UnresolvedCall();
 
-    B12:
+    B43:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B44:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B32;
@@ -265,12 +255,12 @@ class LiveGroupBase
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -388,12 +378,12 @@ class LiveGroupBase
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -570,11 +560,18 @@ class LiveGroupBase
     protected override void OnVerifyGroupJoin(JoinVerifyPayload data)
     {
         CP.Realtime.Group.OnVerifyGroupJoin(/* … */);
-        if (w8 == 0) goto B2;
+        if (w8 == 0) goto B10;
         return;
 
-    B2:
-        if ((w21 & (1UL << 0)) != 0) goto B7;
+    B10:
+        if ((w21 & (1UL << 0)) == 0) goto B3;
+        CallIndirect(x9);
+        UnresolvedCall();
+        CP.Realtime.Group.RegisterChannel(/* … */);
+        CP.Realtime.Group.InvokeJoinGroup(/* … */);
+        return;
+
+    B3:
         if (x0 == 0) goto B8;
         SuperVirtualLive.LiveRoomBase.ClearChatChannel(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B6;
@@ -585,13 +582,6 @@ class LiveGroupBase
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Sekai.SuperVirtualLive.LiveGroupBase.CreateChatChannelName);
-
-    B7:
-        CallIndirect(x9);
-        UnresolvedCall();
-        CP.Realtime.Group.RegisterChannel(/* … */);
-        CP.Realtime.Group.InvokeJoinGroup(/* … */);
-        return;
 
     B8:
         UnresolvedCall();
@@ -621,10 +611,10 @@ class LiveGroupBase
 
     public virtual void Setup(LiveRoomBase roomBase)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

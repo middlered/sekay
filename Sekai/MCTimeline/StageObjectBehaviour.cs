@@ -24,12 +24,12 @@ class StageObjectBehaviour
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -61,21 +61,21 @@ class StageObjectBehaviour
 
     B18:
         UnresolvedCall();
-        goto B22;
-        goto B22;
-        goto B22;
-        goto B22;
+        goto B27;
+        goto B27;
+        goto B27;
+        goto B27;
 
-    B22:
+    B27:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B25;
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B25:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -111,28 +111,25 @@ class StageObjectBehaviour
         if (x0 == 0) goto B21;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B14:
-        if (x22 == 0) goto B21;
+    B24:
+        if (x0 == 0) goto B21;
         UnityEngine.Transform.set_localEulerAngles(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 == 0) goto B19;
-        if (x19 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
 
-    B17:
-        if (x20 == 0) goto B21;
+    B16:
+        if (x19 == 0) goto B29;
+        if (x0 == 0) goto B21;
 
-    B18:
+    B28:
         TailCall(UnityEngine.Transform.set_localScale);
 
-    B19:
-        UnresolvedCall();
-        if (x19 != 0) goto B17;
-
-    B20:
-        if (x20 != 0) goto B18;
+    B29:
+        if (x0 != 0) goto B28;
 
     B21:
         UnresolvedCall();

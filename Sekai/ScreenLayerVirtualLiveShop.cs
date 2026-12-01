@@ -45,9 +45,9 @@ class ScreenLayerVirtualLiveShop
 
     B2:
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B17;
-        // cmp w8, #1
         if (ArmCondition.EQ) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B17;
         if (w8 != 0) goto B30;
         if (x20 == 0) goto B49;
         if (x21 == 0) goto B23;
@@ -55,7 +55,7 @@ class ScreenLayerVirtualLiveShop
         if (ArmCondition.LO) goto B49;
         // cmp x9, x8
         if (ArmCondition.NE) goto B49;
-        if (w8 == 0) goto B40;
+        if (w8 == 0) goto B53;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B44;
         // cmp w8, #1
@@ -71,7 +71,17 @@ class ScreenLayerVirtualLiveShop
 
     B17:
         if (x20 == 0) goto B49;
-        if (x8 == 0) goto B37;
+        if (x8 == 0) goto B23;
+        // cmp w12, w11
+        if (ArmCondition.LO) goto B49;
+        // cmp x10, x9
+        if (ArmCondition.NE) goto B49;
+        if (x0 == 0) goto B49;
+        TailCall(Sekai.UIParts3DAvatarViewer.ChangePenlight);
+
+    B24:
+        if (x20 == 0) goto B49;
+        if (x8 == 0) goto B52;
         // cmp w12, w11
         if (ArmCondition.LO) goto B49;
         // cmp x10, x9
@@ -81,16 +91,6 @@ class ScreenLayerVirtualLiveShop
 
     B23:
         return;
-
-    B24:
-        if (x20 == 0) goto B49;
-        if (x8 == 0) goto B23;
-        // cmp w12, w11
-        if (ArmCondition.LO) goto B49;
-        // cmp x10, x9
-        if (ArmCondition.NE) goto B49;
-        if (x0 == 0) goto B49;
-        TailCall(Sekai.UIParts3DAvatarViewer.ChangePenlight);
 
     B30:
         UnresolvedCall();
@@ -110,19 +110,11 @@ class ScreenLayerVirtualLiveShop
         CP.LogUtility.LogError(/* … */);
         return;
 
-    B37:
-        if (w8 != 0) goto B23;
+    B52:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         if (x0 == 0) goto B49;
         UIParts3DAvatarViewer.PlayIdle(/* … */);
         return;
-
-    B40:
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B49;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B49;
-        if (x0 == 0) goto B49;
-        TailCall(Sekai.UIParts3DAvatarViewer.ChangeCoordinate);
 
     B44:
         if (x0 == 0) goto B49;
@@ -133,6 +125,14 @@ class ScreenLayerVirtualLiveShop
         if (ArmCondition.NE) goto B49;
         if (x0 == 0) goto B49;
         TailCall(Sekai.UIParts3DAvatarViewer.ChangeAccessory);
+
+    B53:
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B49;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B49;
+        if (x0 == 0) goto B49;
+        TailCall(Sekai.UIParts3DAvatarViewer.ChangeCoordinate);
 
     B49:
         UnresolvedCall();
@@ -147,7 +147,7 @@ class ScreenLayerVirtualLiveShop
 
     private void CreateTab()
     {
-        // Generated implementations: 4, 360 bytes total.
+        // Generated implementations: 4, 348 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -213,12 +213,12 @@ class ScreenLayerVirtualLiveShop
     B13:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B132;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B132:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -350,12 +350,12 @@ class ScreenLayerVirtualLiveShop
     B54:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B79;
-        if ((w9 & (1UL << 0)) != 0) goto B58;
+        if ((w9 & (1UL << 0)) != 0) goto B133;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B59;
         goto B60;
 
-    B58:
+    B133:
         if ((w9 & (1UL << 0)) != 0) goto B60;
 
     B59:
@@ -364,12 +364,12 @@ class ScreenLayerVirtualLiveShop
     B60:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B63;
+        if ((w9 & (1UL << 0)) != 0) goto B134;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B64;
         goto B65;
 
-    B63:
+    B134:
         if ((w9 & (1UL << 0)) != 0) goto B65;
 
     B64:
@@ -379,12 +379,12 @@ class ScreenLayerVirtualLiveShop
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B99;
-        if ((w9 & (1UL << 0)) != 0) goto B69;
+        if ((w9 & (1UL << 0)) != 0) goto B135;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B70;
         goto B71;
 
-    B69:
+    B135:
         if ((w9 & (1UL << 0)) != 0) goto B71;
 
     B70:
@@ -395,12 +395,12 @@ class ScreenLayerVirtualLiveShop
         UnresolvedCall();
         if (x0 == 0) goto B100;
         VirtualLiveShopPageBase.InitializeData(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B75;
+        if ((w9 & (1UL << 0)) != 0) goto B136;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B76;
         goto B77;
 
-    B75:
+    B136:
         if ((w9 & (1UL << 0)) != 0) goto B77;
 
     B76:
@@ -423,12 +423,12 @@ class ScreenLayerVirtualLiveShop
     B82:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B95;
-        if ((w9 & (1UL << 0)) != 0) goto B86;
+        if ((w9 & (1UL << 0)) != 0) goto B137;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B87;
         goto B88;
 
-    B86:
+    B137:
         if ((w9 & (1UL << 0)) != 0) goto B88;
 
     B87:
@@ -437,12 +437,12 @@ class ScreenLayerVirtualLiveShop
     B88:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B91;
+        if ((w9 & (1UL << 0)) != 0) goto B138;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B92;
         goto B93;
 
-    B91:
+    B138:
         if ((w9 & (1UL << 0)) != 0) goto B93;
 
     B92:
@@ -483,59 +483,59 @@ class ScreenLayerVirtualLiveShop
 
     B103:
         UnresolvedCall();
-        goto B115;
-        goto B115;
-        goto B115;
-        goto B115;
-        goto B127;
-        goto B127;
-        goto B127;
-        goto B123;
-        goto B127;
-        goto B123;
-        goto B115;
-        goto B115;
+        goto B139;
+        goto B139;
+        goto B139;
+        goto B139;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B143;
+        goto B147;
+        goto B143;
+        goto B139;
+        goto B139;
 
-    B115:
+    B139:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B118;
+        if (ArmCondition.NE) goto B142;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B22;
         UnresolvedCall();
 
-    B118:
+    B142:
         UnresolvedCall();
         goto B131;
-        goto B127;
-        goto B127;
-        goto B127;
-        goto B123;
+        goto B147;
+        goto B147;
+        goto B147;
+        goto B143;
 
-    B123:
+    B143:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B126;
+        if (ArmCondition.NE) goto B146;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B96;
         UnresolvedCall();
 
-    B126:
+    B146:
         UnresolvedCall();
         goto B131;
 
-    B127:
+    B147:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B130;
+        if (ArmCondition.NE) goto B125;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B80;
         UnresolvedCall();
 
-    B130:
+    B125:
         UnresolvedCall();
 
     B131:
@@ -585,10 +585,10 @@ class ScreenLayerVirtualLiveShop
 
     private void OnExchanged()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -604,15 +604,15 @@ class ScreenLayerVirtualLiveShop
 
     protected override void OnExited()
     {
-        // Async MoveNext: 956 bytes, 59 blocks, 25 conditional branches.
+        // Async MoveNext: 920 bytes, 56 blocks, 22 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.ChangeToNormalHeader x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 968 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 932 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -669,14 +669,14 @@ class ScreenLayerVirtualLiveShop
         if (x0 == 0) goto B21;
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B18;
+        if (w9 == 0) goto B24;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B19;
 
     B17:
         return;
 
-    B18:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
@@ -716,12 +716,12 @@ class ScreenLayerVirtualLiveShop
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B37;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -730,12 +730,12 @@ class ScreenLayerVirtualLiveShop
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -746,18 +746,18 @@ class ScreenLayerVirtualLiveShop
         UnresolvedCall();
         // cmp w26, w8
         if (ArmCondition.NE) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
     B20:
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B23:
+    B57:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -768,12 +768,12 @@ class ScreenLayerVirtualLiveShop
         UnresolvedCall();
         if (x0 == 0) goto B39;
         CallIndirect(x9);
-        if ((w9 & (1UL << 0)) != 0) goto B33;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B34;
         goto B35;
 
-    B29:
+    B58:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -786,7 +786,7 @@ class ScreenLayerVirtualLiveShop
         VirtualLiveShopPageBase.Hide(/* … */);
         goto B5;
 
-    B33:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B34:
@@ -886,12 +886,12 @@ class ScreenLayerVirtualLiveShop
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -900,12 +900,12 @@ class ScreenLayerVirtualLiveShop
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -916,12 +916,12 @@ class ScreenLayerVirtualLiveShop
         UnresolvedCall();
         // cmp w26, w8
         if (ArmCondition.NE) goto B4;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -945,21 +945,21 @@ class ScreenLayerVirtualLiveShop
 
     B26:
         UnresolvedCall();
-        goto B30;
-        goto B30;
-        goto B30;
-        goto B30;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
 
-    B30:
+    B37:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B33;
+        if (ArmCondition.NE) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
 
-    B33:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -980,21 +980,16 @@ class ScreenLayerVirtualLiveShop
 
     private void SetupAvatar()
     {
-        // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 24 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1021,9 +1016,11 @@ class ScreenLayerVirtualLiveShop
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         UIParts3DAvatarViewer.SetupCurrentAvatar(/* … */);
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (x0 == 0) goto B18;
         UIParts3DAvatarViewer.PlayIdle(/* … */);
+
+    B3:
         return;
 
     B18:
@@ -1046,12 +1043,12 @@ class ScreenLayerVirtualLiveShop
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

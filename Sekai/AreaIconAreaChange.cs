@@ -253,19 +253,19 @@ class AreaIconAreaChange
     B4:
         UnityEngine.Component.GetComponentInParent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B20:
         System.Enum.ToString(/* … */);
         System.String.Format(/* … */);
         CallIndirect(x9);
         CallIndirect(x9);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B8:
+    B21:
         AreaIconBase.AddTapEvent(/* … */);
         // cmp w8, #4
         if (ArmCondition.NE) goto B18;
@@ -277,10 +277,10 @@ class AreaIconAreaChange
 
     B12:
         // cmp x10, x9
-        goto B16;
+        goto B23;
 
     B13:
-        goto B16;
+        goto B23;
 
     B14:
         // cmp x11, x9
@@ -289,7 +289,7 @@ class AreaIconAreaChange
 
     B15:
 
-    B16:
+    B23:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);

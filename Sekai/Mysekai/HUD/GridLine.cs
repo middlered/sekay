@@ -21,14 +21,14 @@ class GridLine
 
     private void CalculateMesh(Mesh mesh, GridLineMeshSettings settings)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B65:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -47,25 +47,24 @@ class GridLine
         UnresolvedCall();
         if (w0 == 0) goto B11;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B12;
+        if (ArmCondition.LT) goto B66;
         System.Array.Clear(/* … */);
-        goto B12;
+        goto B66;
 
     B11:
 
-    B12:
+    B66:
         if (ArmCondition.LT) goto B35;
-        if (x22 == 0) goto B64;
-        goto B16;
+        if (x21 == 0) goto B64;
+        goto B69;
 
     B15:
         UnresolvedCall();
         // cmp w8, w19
         if (ArmCondition.EQ) goto B36;
 
-    B16:
+    B69:
         // fcmp s0, s1
-        // fcmp s0, #0.0
         // cmp w27, w11
         if (ArmCondition.HS) goto B63;
         // cmp w24, w11
@@ -73,15 +72,6 @@ class GridLine
         // cmp w21, w11
         if (ArmCondition.HS) goto B63;
         // cmp w28, w11
-        if (ArmCondition.HS) goto B63;
-        if (x23 == 0) goto B64;
-        // cmp w27, w12
-        if (ArmCondition.HS) goto B63;
-        // cmp w24, w12
-        if (ArmCondition.HS) goto B63;
-        // cmp w21, w12
-        if (ArmCondition.HS) goto B63;
-        // cmp w28, w12
         if (ArmCondition.HS) goto B63;
         if (x25 == 0) goto B64;
         // cmp w27, w12
@@ -92,8 +82,17 @@ class GridLine
         if (ArmCondition.HS) goto B63;
         // cmp w28, w12
         if (ArmCondition.HS) goto B63;
+        if (x15 == 0) goto B64;
+        // cmp w27, w12
+        if (ArmCondition.HS) goto B63;
+        // cmp w24, w12
+        if (ArmCondition.HS) goto B63;
+        // cmp w21, w12
+        if (ArmCondition.HS) goto B63;
+        // cmp w28, w12
+        if (ArmCondition.HS) goto B63;
         // cmp w8, #0
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
         if (x25 == 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
@@ -115,52 +114,51 @@ class GridLine
 
     B36:
         if (ArmCondition.LT) goto B59;
-        if (x22 == 0) goto B64;
-        goto B40;
+        if (x21 == 0) goto B64;
+        goto B76;
 
-    B39:
+    B75:
         UnresolvedCall();
         // cmp w8, w19
         if (ArmCondition.EQ) goto B59;
 
-    B40:
+    B76:
         // fcmp s0, s1
-        // fcmp s0, #0.0
-        // cmp w27, w9
+        // cmp w27, w11
         if (ArmCondition.HS) goto B63;
-        // cmp w24, w9
+        // cmp w24, w11
         if (ArmCondition.HS) goto B63;
-        // cmp w21, w9
+        // cmp w21, w11
         if (ArmCondition.HS) goto B63;
-        // cmp w28, w9
-        if (ArmCondition.HS) goto B63;
-        if (x23 == 0) goto B64;
-        // cmp w27, w9
-        if (ArmCondition.HS) goto B63;
-        // cmp w24, w9
-        if (ArmCondition.HS) goto B63;
-        // cmp w21, w9
-        if (ArmCondition.HS) goto B63;
-        // cmp w28, w9
+        // cmp w28, w11
         if (ArmCondition.HS) goto B63;
         if (x25 == 0) goto B64;
-        // cmp w27, w9
+        // cmp w27, w12
         if (ArmCondition.HS) goto B63;
-        // cmp w24, w9
+        // cmp w24, w12
         if (ArmCondition.HS) goto B63;
-        // cmp w21, w9
+        // cmp w21, w12
         if (ArmCondition.HS) goto B63;
-        // cmp w28, w9
+        // cmp w28, w12
+        if (ArmCondition.HS) goto B63;
+        if (x15 == 0) goto B64;
+        // cmp w27, w12
+        if (ArmCondition.HS) goto B63;
+        // cmp w24, w12
+        if (ArmCondition.HS) goto B63;
+        // cmp w21, w12
+        if (ArmCondition.HS) goto B63;
+        // cmp w28, w12
         if (ArmCondition.HS) goto B63;
         // cmp w8, #0
-        if ((w8 & (1UL << 0)) != 0) goto B57;
+        if ((w8 & (1UL << 0)) == 0) goto B57;
         if (x25 == 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        goto B39;
+        goto B75;
 
     B57:
         if (x25 == 0) goto B64;
@@ -169,7 +167,7 @@ class GridLine
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        goto B39;
+        goto B75;
 
     B59:
         if (x20 == 0) goto B64;

@@ -36,10 +36,10 @@ class MultiLiveLoadingPlayerCell
 
     public void SetNameText(string name)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -94,22 +94,12 @@ class MultiLiveLoadingPlayerCell
         System.String.Format(/* … */);
         if (x20 == 0) goto B15;
         CallIndirect(x9);
-        // fcmp s8, s0
-        if (ArmCondition.GE) goto B10;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
-
-    B9:
-        goto B13;
-
-    B10:
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
 
     B13:
         if (x19 == 0) goto B15;
+        // fcmp s8, s0
         CallIndirect(x9);
         return;
 
@@ -124,10 +114,10 @@ class MultiLiveLoadingPlayerCell
 
     public float get_Progress()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

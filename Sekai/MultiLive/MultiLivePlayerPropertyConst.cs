@@ -5,7 +5,7 @@ class MultiLivePlayerPropertyConst
 {
     public MultiLivePlayerPropertyConst()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.MultiLive.PlayerPropertyConstCommon..ctor);
     }
 
 }

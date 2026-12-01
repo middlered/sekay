@@ -14,24 +14,24 @@ class LiveModelData
         UnresolvedCall();
         UnresolvedCall();
         // cmp w20, #1
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B37;
 
-    B5:
-        // cmp x25, x8
+    B32:
+        // cmp x24, x8
         if (ArmCondition.HS) goto B12;
-        if (x26 == 0) goto B13;
-        if (x23 == 0) goto B9;
+        if (x27 == 0) goto B13;
+        if (x23 == 0) goto B35;
         UnresolvedCall();
         if (x0 == 0) goto B14;
 
-    B9:
-        // cmp x25, x8
+    B35:
+        // cmp x24, x8
         if (ArmCondition.HS) goto B12;
         UnresolvedCall();
-        // cmp x25, x24
-        if (ArmCondition.NE) goto B5;
+        // cmp x24, x26
+        if (ArmCondition.NE) goto B32;
 
-    B11:
+    B37:
         return Result();
 
     B12:
@@ -67,7 +67,7 @@ class LiveModelData
         UnresolvedCall();
         UnresolvedCall();
         // cmp w20, #1
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B37;
 
     B23:
         UnresolvedCall();
@@ -76,9 +76,9 @@ class LiveModelData
         if (x22 == 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
-        // cmp x24, x20
+        // cmp x24, x21
         if (ArmCondition.NE) goto B23;
-        goto B11;
+        goto B37;
 
     B26:
         UnresolvedCall();
@@ -143,48 +143,48 @@ class LiveModelData
 
     B20:
         UnresolvedCall();
-        goto B46;
+        goto B52;
 
     B21:
         UnresolvedCall();
-        goto B46;
+        goto B52;
 
     B22:
         UnresolvedCall();
-        goto B46;
+        goto B52;
 
     B23:
         UnresolvedCall();
-        goto B46;
+        goto B52;
 
     B24:
         UnresolvedCall();
-        goto B46;
+        goto B52;
 
     B25:
         UnresolvedCall();
-        goto B46;
+        goto B52;
 
     B26:
         UnresolvedCall();
-        goto B46;
+        goto B52;
 
     B27:
         UnresolvedCall();
         UnresolvedCall();
-        goto B46;
+        goto B52;
         goto B35;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
 
-    B34:
+    B49:
 
     B35:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B47;
+        if (ArmCondition.NE) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -216,14 +216,15 @@ class LiveModelData
     B44:
         UnresolvedCall();
 
+    B51:
+        UnresolvedCall();
+
     B45:
         UnresolvedCall();
         UnresolvedCall();
 
-    B46:
+    B52:
         UnresolvedCall();
-
-    B47:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -271,33 +272,33 @@ class LiveModelData
 
     B15:
         UnresolvedCall();
-        goto B35;
+        goto B41;
 
     B16:
         UnresolvedCall();
-        goto B35;
+        goto B41;
 
     B17:
         UnresolvedCall();
-        goto B35;
+        goto B41;
 
     B18:
         UnresolvedCall();
-        goto B35;
+        goto B41;
 
     B19:
         UnresolvedCall();
         UnresolvedCall();
-        goto B35;
+        goto B41;
         goto B24;
-        goto B23;
-        goto B23;
+        goto B38;
+        goto B38;
 
-    B23:
+    B38:
 
     B24:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B36;
+        if (ArmCondition.NE) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -329,14 +330,15 @@ class LiveModelData
     B33:
         UnresolvedCall();
 
+    B40:
+        UnresolvedCall();
+
     B34:
         UnresolvedCall();
         UnresolvedCall();
 
-    B35:
+    B41:
         UnresolvedCall();
-
-    B36:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -358,93 +360,83 @@ class LiveModelData
         CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B38;
         if (x8 == 0) goto B38;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B6:
+    B42:
         System.Math.Min(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #1
+        // cmp w22, #1
         if (ArmCondition.LT) goto B19;
 
-    B8:
-        // cmp x19, x8
+    B44:
+        // cmp x27, x8
         if (ArmCondition.HS) goto B24;
-        // cmp x19, x8
+        // cmp x27, x8
         if (ArmCondition.HS) goto B23;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B12:
-        CallConstructor<System.Object>(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B20;
-        MasterDataManager.GetMasterGameCharacter(/* … */);
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        CostumeUtility.GetWearingCostumeFromCard(/* … */);
-        LiveCharacterModelData.SetCostumeParts(/* … */);
-        if (x22 == 0) goto B20;
+        CallConstructor<LiveCharacterModelData>(/* … */);
+        if (x22 == 0) goto B22;
+        if (x24 == 0) goto B48;
         UnresolvedCall();
         if (x0 == 0) goto B21;
-        // cmp x19, x8
-        if (ArmCondition.HS) goto B22;
+
+    B48:
+        // cmp x27, x8
+        if (ArmCondition.HS) goto B50;
         UnresolvedCall();
-        // cmp x21, x19
-        if (ArmCondition.NE) goto B8;
+        // cmp x21, x27
+        if (ArmCondition.NE) goto B44;
 
     B19:
         return Result();
 
-    B20:
+    B22:
         UnresolvedCall();
-        goto B40;
+        goto B57;
+
+    B23:
+        UnresolvedCall();
+        goto B57;
+
+    B24:
+        UnresolvedCall();
+        goto B57;
+
+    B50:
+        UnresolvedCall();
+        goto B57;
 
     B21:
         UnresolvedCall();
         UnresolvedCall();
-        goto B40;
+        goto B57;
+        goto B52;
+        goto B51;
+        goto B51;
+        goto B51;
 
-    B22:
-        UnresolvedCall();
-        goto B40;
+    B51:
 
-    B23:
-        UnresolvedCall();
-        goto B40;
-
-    B24:
-        UnresolvedCall();
-        goto B40;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-
-    B29:
+    B52:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B41;
+        if (ArmCondition.NE) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         if (w0 == 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B33;
+        if (w8 != 0) goto B54;
         UnresolvedCall();
 
-    B33:
+    B54:
         CP.LogUtility.LogException(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w20, #1
+        // cmp w22, #1
         if (ArmCondition.LT) goto B19;
 
     B35:
@@ -461,14 +453,15 @@ class LiveModelData
     B38:
         UnresolvedCall();
 
+    B56:
+        UnresolvedCall();
+
     B39:
         UnresolvedCall();
         UnresolvedCall();
 
-    B40:
+    B57:
         UnresolvedCall();
-
-    B41:
         UnresolvedCall();
         UnresolvedCall();
     }

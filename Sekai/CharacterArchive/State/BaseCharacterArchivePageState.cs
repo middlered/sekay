@@ -42,12 +42,12 @@ class BaseCharacterArchivePageState
     B6:
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -150,7 +150,7 @@ class BaseCharacterArchivePageState
 
     B4:
         System.Enum.ToString(/* … */);
-        if (x0 == 0) goto B24;
+        if (x0 == 0) goto B33;
 
     B5:
         _ = CharacterArchive.ScreenLayerCharacterArchive.CharacterId;
@@ -181,6 +181,13 @@ class BaseCharacterArchivePageState
         CP.LogUtility.LogError(/* … */);
         return Result();
 
+    B23:
+        System.Enum.ToString(/* … */);
+        if (x0 != 0) goto B5;
+
+    B33:
+        UnresolvedCall();
+
     B15:
         UnresolvedCall();
         System.String.Format(/* … */);
@@ -203,13 +210,6 @@ class BaseCharacterArchivePageState
     B22:
         CP.LogUtility.LogError(/* … */);
         goto B4;
-
-    B23:
-        System.Enum.ToString(/* … */);
-        if (x0 != 0) goto B5;
-
-    B24:
-        UnresolvedCall();
 
     B25:
         UnresolvedCall();
@@ -240,7 +240,7 @@ class BaseCharacterArchivePageState
 
     protected CharacterArchiveSortFilterData LoadLocalData(ScreenLayerCharacterArchive.PageType pageType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -250,7 +250,7 @@ class BaseCharacterArchivePageState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B53:
         CharacterArchive.State.BaseCharacterArchivePageState.GetFilterDataKey(/* … */);
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B46;

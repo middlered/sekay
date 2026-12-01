@@ -5,23 +5,24 @@ class UIPartsBalloon
 {
     public UIPartsBalloon()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void Awake()
     {
-        if (w8 == 0) goto B3;
-        if (x0 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -132,11 +133,11 @@ class UIPartsBalloon
     B2:
         if (x0 == 0) goto B8;
         _ = TMPro.TMP_Text.transform;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B5:
-        if (x19 == 0) goto B8;
+    B11:
+        if (x0 == 0) goto B8;
         // cmp x9, x8
         if (ArmCondition.NE) goto B8;
         TailCall(UnityEngine.RectTransform.set_anchoredPosition);
@@ -147,29 +148,29 @@ class UIPartsBalloon
 
     public string get_Message()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_MessageText()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_Enable(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

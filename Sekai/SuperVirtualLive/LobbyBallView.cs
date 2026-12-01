@@ -10,17 +10,17 @@ class LobbyBallView
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B6:
         if (w8 == 0) goto B10;
@@ -28,9 +28,9 @@ class LobbyBallView
     B7:
         TailCall(Unresolved);
 
-    B8:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
 
     B9:
         UnresolvedCall();
@@ -69,7 +69,8 @@ class LobbyBallView
         if (x0 == 0) goto B13;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B13;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
         SuperVirtualLive.LobbyRoomBase.UpdateRoomBall(/* … */);
@@ -157,12 +158,13 @@ class LobbyBallView
         if (x8 == 0) goto B23;
         if (x0 == 0) goto B23;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B13:
+    B24:
         UnresolvedCall();
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         _ = UnityEngine.Component.transform;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x20 == 0) goto B23;
@@ -173,12 +175,13 @@ class LobbyBallView
         if (x8 == 0) goto B23;
         if (x0 == 0) goto B23;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B21:
+    B25:
         UnresolvedCall();
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         return;
 
@@ -232,27 +235,28 @@ class LobbyBallView
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B51;
+        if (x8 == 0) goto B33;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
-        goto B29;
+        goto B78;
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B29;
+        if ((w0 & (1UL << 0)) != 0) goto B78;
 
     B7:
-        if (x20 == 0) goto B51;
-        if (x0 == 0) goto B51;
+        if (x20 == 0) goto B33;
+        if (x0 == 0) goto B33;
         _ = UnityEngine.Transform.position;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
 
-    B11:
+    B53:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         _ = UnityEngine.Time.deltaTime;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
@@ -260,94 +264,88 @@ class LobbyBallView
     B13:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B51;
+        if (x0 == 0) goto B33;
         _ = UnityEngine.Transform.position;
         // fcmp s0, s1
-        if (ArmCondition.HI) goto B16;
-        if (w8 == 0) goto B32;
-
-    B16:
-        if (w8 == 0) goto B30;
-        if (w8 == 0) goto B31;
-
-    B18:
-        // fcmp s0, s1
-        if (ArmCondition.LE) goto B20;
-        goto B23;
-
-    B20:
-        if (w8 != 0) goto B22;
+        if (ArmCondition.HI) goto B72;
+        if ((w8 & (1UL << 0)) != 0) goto B72;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
 
-    B22:
-
-    B23:
-        _ = UnityEngine.Time.deltaTime;
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B51;
-        _ = UnityEngine.Transform.position;
-        _ = UnityEngine.Time.deltaTime;
-        if (x0 == 0) goto B51;
-        UnityEngine.AI.NavMeshAgent.Move(/* … */);
-        // fcmp d0, d1
-        if (ArmCondition.LE) goto B29;
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B51;
-        _ = UnityEngine.Transform.position;
-        // fcmp s0, s1
-        if (ArmCondition.PL) goto B29;
-
-    B29:
-        return;
-
-    B30:
+    B58:
         UnresolvedCall();
-        if (w8 != 0) goto B18;
-
-    B31:
-        UnresolvedCall();
-        goto B18;
-
-    B32:
-        if ((w8 & (1UL << 0)) != 0) goto B34;
-        UnresolvedCall();
-
-    B34:
-        UnresolvedCall();
-        if (w8 == 0) goto B16;
-        if (x8 == 0) goto B51;
-        if (x0 == 0) goto B51;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B72;
+        if (x8 == 0) goto B33;
+        if (x0 == 0) goto B33;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
-        if (w0 == 0) goto B16;
-        if (x8 == 0) goto B51;
+        if (w0 == 0) goto B72;
+        if (x8 == 0) goto B33;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B51;
+        if (x0 == 0) goto B33;
         _ = UnityEngine.Transform.position;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 != 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
 
-    B42:
+    B64:
         if (w8 != 0) goto B44;
         UnresolvedCall();
 
     B44:
         // fcmp s2, s0
-        if (ArmCondition.LE) goto B46;
-        goto B49;
+        if (ArmCondition.LE) goto B67;
+        goto B70;
 
-    B46:
-        if (w8 != 0) goto B48;
+    B67:
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
 
-    B48:
+    B69:
 
-    B49:
-        if (x20 == 0) goto B51;
+    B70:
+        if (x20 == 0) goto B33;
         SuperVirtualLive.LobbyRoomBase.SendBallCollision(/* … */);
-        goto B16;
 
-    B51:
+    B72:
+        if ((w8 & (1UL << 0)) != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        // fcmp s0, s1
+        if (ArmCondition.LE) goto B76;
+        goto B23;
+
+    B76:
+        if ((w8 & (1UL << 0)) != 0) goto B77;
+        UnresolvedCall();
+
+    B77:
+
+    B23:
+        _ = UnityEngine.Time.deltaTime;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B33;
+        _ = UnityEngine.Transform.position;
+        _ = UnityEngine.Time.deltaTime;
+        if (x0 == 0) goto B33;
+        UnityEngine.AI.NavMeshAgent.Move(/* … */);
+        // fcmp d0, d1
+        if (ArmCondition.LE) goto B78;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B33;
+        _ = UnityEngine.Transform.position;
+        // fcmp s0, s1
+        if (ArmCondition.PL) goto B78;
+
+    B78:
+        return;
+
+    B33:
         UnresolvedCall();
     }
 

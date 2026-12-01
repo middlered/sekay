@@ -5,23 +5,23 @@ class SiteEnvironmentViewManager
 {
     public SiteEnvironmentViewManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiSingletonMonoBehaviour<object>..ctor);
     }
 
     public void CancelClossFade()
     {
-        if (x8 == 0) goto B2;
-        if (x0 == 0) goto B6;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B9;
         TailCall(System.Threading.CancellationTokenSource.Cancel);
 
-    B6:
+    B9:
         return;
 
-    B2:
+    B10:
         UnresolvedCall();
     }
 
@@ -37,7 +37,7 @@ class SiteEnvironmentViewManager
 
     public UniTask CreateEnvironmentAsync(MysekaiSiteView siteView, string siteName, int phenomenaId)
     {
-        // Async MoveNext: 1848 bytes, 124 blocks, 52 conditional branches.
+        // Async MoveNext: 1820 bytes, 122 blocks, 50 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.MysekaiPhenomenaSEManager.PlaySitePhenomenaSE x1
@@ -49,11 +49,11 @@ class SiteEnvironmentViewManager
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.CreateEnvironmentAsync x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1860 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1832 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -65,12 +65,12 @@ class SiteEnvironmentViewManager
 
     public UniTask CrossFade(EnvironmentCrossFieldParam environmentCrossFieldParam)
     {
-        // Async MoveNext: 1152 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1104 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1116 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -80,10 +80,10 @@ class SiteEnvironmentViewManager
 
     public void DisableFog(bool disableFog)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return;
     }
 
@@ -99,10 +99,10 @@ class SiteEnvironmentViewManager
 
     public SiteUniqueEffectController GetSiteUniqueEffectController(MysekaiSiteView siteView)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.SiteEnvironmentViewController.GetSiteUniqueEffectController);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
@@ -154,28 +154,28 @@ class SiteEnvironmentViewManager
 
     public void SetSiteExtension(EnvironmentSiteExtensionData data)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetTreasureShadowIntensity(int treasureIndex, float intensity)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.SiteEnvironmentViewController.SetTreasureShadowIntensity);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     public void SetTreasureShadowPosition(int treasureIndex, Vector3 treasurePosition)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.SiteEnvironmentViewController.SetTreasureShadowPosition);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
@@ -283,8 +283,9 @@ class SiteEnvironmentViewManager
 
     B23:
         if (x8 == 0) goto B77;
-        if (w8 == 0) goto B27;
-        if (w8 == 0) goto B31;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
+        if (w9 == 0) goto B83;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B32;
 
@@ -295,10 +296,10 @@ class SiteEnvironmentViewManager
         if (w8 == 0) goto B48;
 
     B29:
-        if (x8 != 0) goto B49;
+        if (x8 != 0) goto B84;
         goto B77;
 
-    B31:
+    B83:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B27;
@@ -350,13 +351,13 @@ class SiteEnvironmentViewManager
         UnresolvedCall();
         if (x8 == 0) goto B77;
 
-    B49:
-        if (w8 == 0) goto B52;
+    B84:
+        if (w9 == 0) goto B86;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B53;
         goto B65;
 
-    B52:
+    B86:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B65;
@@ -379,7 +380,8 @@ class SiteEnvironmentViewManager
 
     B59:
         if (x8 == 0) goto B77;
-        if (w8 == 0) goto B65;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B65;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if ((w8 & (1UL << 0)) == 0) goto B66;
         if (w8 == 0) goto B67;
@@ -478,10 +480,10 @@ class SiteEnvironmentViewManager
 
     public Transform get_ViewControllerTransform()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Component.get_transform);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

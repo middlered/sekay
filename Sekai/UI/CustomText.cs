@@ -32,11 +32,11 @@ class CustomText
 
     public void SetText(string value, bool breakSpace = false)
     {
-        if ((w2 & (1UL << 0)) != 0) goto B2;
+        if ((w2 & (1UL << 0)) != 0) goto B7;
         UITextUtility.ChangeNonBreakingSpace(/* … */);
 
-    B2:
-        if (x19 == 0) goto B4;
+    B7:
+        if (x0 == 0) goto B4;
         TailJumpIndirect(x3);
 
     B4:
@@ -77,12 +77,13 @@ class CustomText
 
     public void UpdateWordingText()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B8;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         System.String.op_Inequality(/* … */);
         if (w0 == 0) goto B8;
         if (x9 == 0) goto B9;

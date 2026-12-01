@@ -5,10 +5,10 @@ class SnapScroll
 {
     public SnapScroll()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -106,17 +106,17 @@ class SnapScroll
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B25;
         _ = UnityEngine.GameObject.activeSelf;
-        if ((w0 & (1UL << 0)) != 0) goto B21;
+        if ((w0 & (1UL << 0)) != 0) goto B28;
         if (x0 == 0) goto B25;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B25;
         UnityEngine.GameObject.SetActive(/* … */);
 
-    B21:
-        if (w8 != 0) goto B23;
+    B28:
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B23:
+    B30:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B25;
@@ -152,7 +152,7 @@ class SnapScroll
     B5:
         if (x0 == 0) goto B17;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B23;
         TailCall(UnityEngine.Object.Destroy);
 
     B8:
@@ -167,10 +167,10 @@ class SnapScroll
     B10:
         if (x0 == 0) goto B17;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B13:
+    B22:
         UnityEngine.Object.Destroy(/* … */);
         if (w8 != 0) goto B4;
 
@@ -182,7 +182,7 @@ class SnapScroll
     B15:
         return;
 
-    B16:
+    B23:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -251,16 +251,16 @@ class SnapScroll
         if (x1 == 0) goto B21;
         // cmp w8, w9
         if (ArmCondition.NE) goto B7;
-        if ((w8 & (1UL << 2)) != 0) goto B8;
+        if ((w8 & (1UL << 2)) != 0) goto B24;
         if ((w8 & (1UL << 3)) == 0) goto B7;
 
     B7:
         return;
 
-    B8:
+    B24:
         if (x0 == 0) goto B21;
         _ = UnityEngine.RectTransform.anchoredPosition;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
@@ -304,18 +304,18 @@ class SnapScroll
         if (x1 == 0) goto B27;
         // cmp w8, w9
         if (ArmCondition.NE) goto B9;
-        if ((w8 & (1UL << 2)) != 0) goto B10;
+        if ((w8 & (1UL << 2)) != 0) goto B29;
         if ((w8 & (1UL << 3)) == 0) goto B25;
         // fcmp s2, s3
-        if (ArmCondition.LT) goto B22;
+        if (ArmCondition.LT) goto B16;
         // fcmp s0, #0.0
-        if (ArmCondition.LS) goto B16;
-        goto B22;
+        if (ArmCondition.LS) goto B31;
+        goto B16;
 
     B9:
         return;
 
-    B10:
+    B29:
         if (x0 == 0) goto B27;
         _ = UnityEngine.RectTransform.rect;
         if (x0 == 0) goto B27;
@@ -328,6 +328,8 @@ class SnapScroll
 
     B15:
         goto B21;
+
+    B31:
 
     B16:
         goto B22;
@@ -345,10 +347,10 @@ class SnapScroll
         if (x8 != 0) goto B25;
 
     B22:
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B24:
+    B32:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -382,7 +384,7 @@ class SnapScroll
 
     private IEnumerator ScrollCore(int index)
     {
-        // Generated implementations: 6, 936 bytes total.
+        // Generated implementations: 6, 932 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -517,27 +519,27 @@ class SnapScroll
 
     private void UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown(PointerEventData eventData)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B7;
         // cmp w9, #1
-        if (ArmCondition.HI) goto B3;
+        if (ArmCondition.HI) goto B6;
 
-    B3:
+    B6:
         return;
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 
     private void UnityEngine.EventSystems.IPointerUpHandler.OnPointerUp(PointerEventData eventData)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B7;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B6;
 
-    B3:
+    B6:
         return;
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 
@@ -545,14 +547,14 @@ class SnapScroll
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (x8 != 0) goto B3;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B3:
 
     B4:
         return;
 
-    B5:
+    B9:
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.LT) goto B4;
@@ -562,14 +564,14 @@ class SnapScroll
     private void UpdateAutoInterval()
     {
         if (x8 != 0) goto B2;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B2:
 
     B3:
         return;
 
-    B4:
+    B8:
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.LT) goto B3;

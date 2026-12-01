@@ -63,14 +63,14 @@ class MysekaiMaterialUtility
     B6:
         if (x19 == 0) goto B12;
         _ = UnityEngine.Material.shader;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B15;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
     B9:
         return;
 
-    B10:
+    B15:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
@@ -86,7 +86,7 @@ class MysekaiMaterialUtility
 
     public static void SetupFor3DPreview(GameObject fixtureObject, bool duplicateMaterial = false, bool editorOverrideShader = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -94,15 +94,15 @@ class MysekaiMaterialUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B40;
+    B59:
+        if (x0 == 0) goto B40;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B40;
         // cmp w8, #1
         if (ArmCondition.LT) goto B39;
         goto B7;
 
-    B43:
+    B63:
         // cmp x25, x8
         if (ArmCondition.GE) goto B39;
 
@@ -119,12 +119,12 @@ class MysekaiMaterialUtility
     B12:
         if (x0 == 0) goto B40;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B43;
+        if (ArmCondition.LT) goto B63;
         goto B16;
 
     B44:
         // cmp x19, x8
-        if (ArmCondition.GE) goto B43;
+        if (ArmCondition.GE) goto B63;
 
     B16:
         if (w8 == 0) goto B19;
@@ -140,12 +140,12 @@ class MysekaiMaterialUtility
     B45:
         if (x23 == 0) goto B40;
         _ = UnityEngine.Material.shader;
-        if (w8 == 0) goto B24;
+        if (w9 == 0) goto B66;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B44;
         goto B25;
 
-    B24:
+    B66:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B44;
@@ -207,7 +207,7 @@ class MysekaiMaterialUtility
 
     public static void SetupForFixtureIcon(GameObject fixtureObject, bool duplicateMaterial = false, bool editorOverrideShader = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -215,15 +215,15 @@ class MysekaiMaterialUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B40;
+    B59:
+        if (x0 == 0) goto B40;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B40;
         // cmp w8, #1
         if (ArmCondition.LT) goto B39;
         goto B7;
 
-    B43:
+    B63:
         // cmp x25, x8
         if (ArmCondition.GE) goto B39;
 
@@ -240,12 +240,12 @@ class MysekaiMaterialUtility
     B12:
         if (x0 == 0) goto B40;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B43;
+        if (ArmCondition.LT) goto B63;
         goto B16;
 
     B44:
         // cmp x19, x8
-        if (ArmCondition.GE) goto B43;
+        if (ArmCondition.GE) goto B63;
 
     B16:
         if (w8 == 0) goto B19;
@@ -261,12 +261,12 @@ class MysekaiMaterialUtility
     B45:
         if (x23 == 0) goto B40;
         _ = UnityEngine.Material.shader;
-        if (w8 == 0) goto B24;
+        if (w9 == 0) goto B66;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B44;
         goto B25;
 
-    B24:
+    B66:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B44;
@@ -334,7 +334,7 @@ class MysekaiMaterialUtility
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B30;
+        goto B39;
 
     B4:
         UnresolvedCall();
@@ -345,18 +345,18 @@ class MysekaiMaterialUtility
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B30;
+        if ((w0 & (1UL << 0)) != 0) goto B39;
 
     B6:
-        if (x20 == 0) goto B10;
+        if (x20 == 0) goto B33;
         if (w8 == 0) goto B11;
 
     B8:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        goto B30;
+        goto B39;
 
-    B10:
+    B33:
         Mysekai.MysekaiGraphicsConfigLoader.LoadFromResource(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B8;
@@ -364,21 +364,21 @@ class MysekaiMaterialUtility
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B30;
+        if ((w0 & (1UL << 0)) != 0) goto B39;
 
     B12:
         if (x19 == 0) goto B29;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B29;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B30;
-        goto B17;
+        if (ArmCondition.LT) goto B39;
+        goto B35;
 
     B16:
         // cmp w24, w8
-        if (ArmCondition.GE) goto B30;
+        if (ArmCondition.GE) goto B39;
 
-    B17:
+    B35:
         if (x0 == 0) goto B29;
         _ = UnityEngine.Renderer.sharedMaterials;
         if (x0 == 0) goto B29;
@@ -386,33 +386,32 @@ class MysekaiMaterialUtility
         if (ArmCondition.LT) goto B16;
         goto B23;
 
-    B31:
-        Mysekai.MysekaiMaterialExtension.SetDitherAlpha(/* … */);
-
-    B22:
-        // cmp x25, x8
+    B36:
+        // cmp x26, x8
         if (ArmCondition.GE) goto B16;
 
     B23:
         if (w8 == 0) goto B26;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B22;
+        if ((w0 & (1UL << 0)) != 0) goto B36;
         goto B27;
 
     B26:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B22;
+        if ((w0 & (1UL << 0)) != 0) goto B36;
 
     B27:
         if (x8 == 0) goto B29;
-        if (x8 != 0) goto B31;
+        if (x8 == 0) goto B29;
+        Mysekai.MysekaiMaterialExtension.SetDitherAlpha(/* … */);
+        goto B36;
+
+    B39:
+        return;
 
     B29:
         UnresolvedCall();
-
-    B30:
-        return;
     }
 
 }

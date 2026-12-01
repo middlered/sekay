@@ -17,8 +17,12 @@ class NumberView
 
     B2:
         if (w20 == 0) goto B24;
-        if (w8 == 0) goto B25;
-        if (w8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
 
     B5:
         // cmp w20, #0
@@ -54,27 +58,18 @@ class NumberView
 
     B18:
         if (ArmCondition.MI) goto B23;
-        if (x10 == 0) goto B32;
+        if (x11 == 0) goto B32;
 
-    B21:
-        // cmp w8, w9
-        if (ArmCondition.HS) goto B31;
-        // cmp w12, #0
-        if (ArmCondition.GT) goto B21;
+    B38:
+        // cmp x9, x8
+        if (ArmCondition.LS) goto B31;
+        if (ArmCondition.GT) goto B38;
 
     B23:
         return Result();
 
     B24:
         return Result();
-
-    B25:
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
-
-    B26:
-        UnresolvedCall();
-        goto B5;
 
     B27:
         UnresolvedCall();
@@ -134,29 +129,29 @@ class NumberView
         UnresolvedCall();
         if (x8 == 0) goto B26;
 
-    B13:
-        // cmp w26, w1
+    B29:
+        // cmp w25, w1
         if (ArmCondition.GE) goto B27;
         // cmp w9, #0
         if (x0 == 0) goto B26;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B17:
-        if (x23 == 0) goto B26;
+    B32:
+        if (x0 == 0) goto B26;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x8 == 0) goto B26;
-        // cmp w26, w9
+        // cmp w25, w9
         if (ArmCondition.HS) goto B28;
         if (x9 == 0) goto B26;
         if (w10 == 0) goto B28;
         if (x0 == 0) goto B26;
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
         if (x8 == 0) goto B26;
-        // cmp w26, w9
+        // cmp w25, w9
         if (ArmCondition.HS) goto B28;
-        if (x8 != 0) goto B13;
+        if (x8 != 0) goto B29;
 
     B26:
         UnresolvedCall();
@@ -195,7 +190,7 @@ class NumberView
 
     B2:
         if (x8 == 0) goto B12;
-        // cmp w9, #1
+        // cmp w10, #1
         if (ArmCondition.LT) goto B11;
         // cmp x9, #2
         if (ArmCondition.HS) goto B6;
@@ -235,7 +230,8 @@ class NumberView
         if (x9 == 0) goto B13;
         // cmp x20, x10
         if (ArmCondition.HS) goto B11;
-        if (w10 == 0) goto B3;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B3;
         if (x0 == 0) goto B13;
         // cmp w8, #0
         UnityEngine.SpriteRenderer.set_color(/* … */);
@@ -255,15 +251,16 @@ class NumberView
 
     public void UpdateNumber(int number)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
 
-    B2:
+    B77:
         NumberView.CalculateDigit(/* … */);
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         // cmp w8, #0
-        // cmp w23, #1
-        if (ArmCondition.LT) goto B63;
+        // cmp w24, #1
+        if (ArmCondition.LT) goto B99;
         if (x8 == 0) goto B75;
         // cmp w22, w9
         if (ArmCondition.HS) goto B76;
@@ -282,25 +279,25 @@ class NumberView
         // cmp w22, w9
         if (ArmCondition.HS) goto B76;
 
-    B13:
-        if (w10 == 0) goto B15;
+    B79:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B15;
 
     B15:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B18;
-        // cmp w23, #0
-        // ccmp w8, #0, #4, ne
-        if (ArmCondition.GE) goto B19;
+        if (ArmCondition.NE) goto B82;
+        // cmp w24, #0
+        if (ArmCondition.GE) goto B83;
         goto B43;
 
-    B18:
+    B82:
         if (ArmCondition.LT) goto B43;
 
-    B19:
+    B83:
         goto B21;
 
-    B20:
-        // cmp x26, x24
+    B84:
+        // cmp x26, x25
         if (ArmCondition.EQ) goto B43;
 
     B21:
@@ -309,45 +306,45 @@ class NumberView
         // cmp w11, w9
         if (ArmCondition.HS) goto B76;
         if (x9 == 0) goto B75;
-        // cmp x20, w10, sxtw
+        // cmp x22, w10, sxtw
         if (ArmCondition.GE) goto B37;
-        if ((w21 & (1UL << 31)) != 0) goto B37;
+        if ((w20 & (1UL << 31)) != 0) goto B37;
         if (x11 == 0) goto B75;
-        // cmp w21, w12
+        // cmp w20, w12
         if (ArmCondition.GE) goto B38;
         if (x8 == 0) goto B75;
-        // cmp x20, w12, sxtw
-        if (ArmCondition.GE) goto B39;
-        // cmp x20, x12
+        // cmp x22, w12, sxtw
+        if (ArmCondition.GE) goto B93;
+        // cmp x22, x12
         if (ArmCondition.HS) goto B76;
-        // cmp w12, w21
-        if (ArmCondition.EQ) goto B39;
-        // cmp x20, x10
+        // cmp w12, w20
+        if (ArmCondition.EQ) goto B93;
+        // cmp x22, x10
         if (ArmCondition.HS) goto B76;
         if (x0 == 0) goto B75;
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
         if (x8 == 0) goto B75;
-        // cmp x20, x9
+        // cmp x22, x9
         if (ArmCondition.HS) goto B76;
-        goto B39;
+        goto B93;
 
     B37:
 
     B38:
         if (x8 == 0) goto B75;
 
-    B39:
-        // cmp x20, w9, sxtw
-        if (ArmCondition.GE) goto B20;
-        // cmp x20, x9
+    B93:
+        // cmp x22, w9, sxtw
+        if (ArmCondition.GE) goto B84;
+        // cmp x22, x9
         if (ArmCondition.HS) goto B76;
-        if (w9 == 0) goto B20;
-        goto B20;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B84;
+        goto B84;
 
     B43:
         if (x8 == 0) goto B75;
         // cmp w9, #0
-        // ccmp w9, #0, #4, ne
         goto B46;
 
     B45:
@@ -377,14 +374,14 @@ class NumberView
         if (ArmCondition.GE) goto B45;
         // cmp w20, w10
         if (ArmCondition.HS) goto B76;
-        if (w10 != 0) goto B45;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         goto B45;
 
     B62:
         TailCall(Sekai.NumberView.UpdateColor);
 
-    B63:
-        if ((w23 & (1UL << 31)) != 0) goto B71;
+    B99:
+        if ((w24 & (1UL << 31)) != 0) goto B71;
         if (x8 == 0) goto B75;
         // cmp w22, w9
         if (ArmCondition.HS) goto B76;
@@ -394,7 +391,7 @@ class NumberView
         // cmp w22, w9
         if (ArmCondition.HS) goto B76;
         // cmp w22, w9
-        if (ArmCondition.LO) goto B13;
+        if (ArmCondition.LO) goto B79;
         goto B76;
 
     B71:

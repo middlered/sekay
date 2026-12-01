@@ -29,14 +29,14 @@ class ScreenLayerVirtualLiveSelect
 
     private void CheckRuleSlide()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -81,89 +81,96 @@ class ScreenLayerVirtualLiveSelect
 
     private void DestroySVLControllers()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B52:
+        if ((w8 & (1UL << 0)) == 0) goto B66;
         if (w8 == 0) goto B23;
+
+    B5:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B24;
+        if (w0 != 0) goto B67;
 
-    B6:
+    B54:
         _ = SuperVirtualLive.LobbyMultiplayController.Instance;
-        if (w8 == 0) goto B31;
+        if (w9 == 0) goto B70;
 
-    B7:
+    B55:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B32;
 
-    B8:
-        if (w8 == 0) goto B35;
+    B56:
+        if ((w8 & (1UL << 0)) == 0) goto B72;
 
-    B9:
-        if (w8 == 0) goto B36;
+    B57:
+        if (w9 == 0) goto B73;
+
+    B58:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B37;
+        if (w0 != 0) goto B74;
 
-    B11:
+    B59:
         _ = StreamingLive.LobbyMultiplayController.Instance;
-        if (w8 == 0) goto B44;
+        if (w9 == 0) goto B77;
 
-    B12:
+    B60:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B45;
 
-    B13:
-        if (w8 == 0) goto B48;
+    B61:
+        if ((w8 & (1UL << 0)) == 0) goto B79;
 
-    B14:
-        if (w8 == 0) goto B49;
+    B62:
+        if (w9 == 0) goto B80;
+
+    B63:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B50;
 
-    B16:
-        if (w8 != 0) goto B18;
+    B64:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
     B18:
         if (x0 == 0) goto B51;
         CallIndirect(x9);
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
         if (x0 == 0) goto B51;
         TailJumpIndirect(x3);
 
+    B66:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
+
     B23:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B54;
 
-    B24:
-        if (w8 != 0) goto B26;
+    B67:
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
     B26:
         if (x0 == 0) goto B51;
         SuperVirtualLive.MatchingController.Disconnect(/* … */);
-        if (w8 != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
     B29:
         if (x0 == 0) goto B51;
         SuperVirtualLive.MatchingController.Destroy(/* … */);
         _ = SuperVirtualLive.LobbyMultiplayController.Instance;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B55;
 
-    B31:
+    B70:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B56;
 
     B32:
         _ = SuperVirtualLive.LobbyMultiplayController.Instance;
@@ -172,37 +179,37 @@ class ScreenLayerVirtualLiveSelect
         _ = SuperVirtualLive.LobbyMultiplayController.Instance;
         if (x0 == 0) goto B51;
         CallIndirect(x9);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
 
-    B35:
+    B72:
         UnresolvedCall();
-        goto B9;
+        if (w9 != 0) goto B58;
 
-    B36:
+    B73:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B59;
 
-    B37:
-        if (w8 != 0) goto B39;
+    B74:
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
     B39:
         if (x0 == 0) goto B51;
         CallIndirect(x9);
-        if (w8 != 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
     B42:
         if (x0 == 0) goto B51;
         CallIndirect(x9);
         _ = StreamingLive.LobbyMultiplayController.Instance;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B60;
 
-    B44:
+    B77:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B61;
 
     B45:
         _ = StreamingLive.LobbyMultiplayController.Instance;
@@ -211,16 +218,16 @@ class ScreenLayerVirtualLiveSelect
         _ = StreamingLive.LobbyMultiplayController.Instance;
         if (x0 == 0) goto B51;
         CallIndirect(x9);
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
 
-    B48:
+    B79:
         UnresolvedCall();
-        goto B14;
+        if (w9 != 0) goto B63;
 
-    B49:
+    B80:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B16;
+        if (w0 != 0) goto B64;
 
     B50:
         return;
@@ -339,7 +346,7 @@ class ScreenLayerVirtualLiveSelect
 
     private void FilterPublishedLives()
     {
-        // Generated implementations: 3, 796 bytes total.
+        // Generated implementations: 3, 776 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -441,8 +448,8 @@ class ScreenLayerVirtualLiveSelect
 
     B2:
         if (x19 == 0) goto B27;
-        if (x8 == 0) goto B12;
-        if (x9 == 0) goto B12;
+        if (x8 == 0) goto B30;
+        if (x9 == 0) goto B30;
         if (w9 == 0) goto B28;
         if (x8 == 0) goto B27;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -454,12 +461,51 @@ class ScreenLayerVirtualLiveSelect
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x0 != 0) goto B20;
         UnresolvedCall();
-        goto B13;
+        System.String.Format(/* … */);
+        if (x8 != 0) goto B15;
+        goto B14;
 
-    B12:
+    B30:
         UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B36;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
 
-    B13:
+    B32:
+        if (w8 == 0) goto B38;
+
+    B33:
+        if ((w8 & (1UL << 0)) == 0) goto B39;
+
+    B34:
+        if (w8 == 0) goto B24;
+
+    B35:
+        goto B41;
+
+    B36:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+
+    B37:
+        UnresolvedCall();
+        if (w8 != 0) goto B33;
+
+    B38:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+
+    B39:
+        UnresolvedCall();
+        if (w8 != 0) goto B35;
+
+    B24:
+        UnresolvedCall();
+        goto B35;
+
+    B25:
+        UnresolvedCall();
+        UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 != 0) goto B15;
 
@@ -474,9 +520,11 @@ class ScreenLayerVirtualLiveSelect
         if ((w8 & (1UL << 0)) == 0) goto B23;
 
     B18:
-        if (w8 == 0) goto B24;
+        if (w8 == 0) goto B42;
 
-    B19:
+    B40:
+
+    B41:
         CP.LogUtility.LogError(/* … */);
 
     B20:
@@ -492,18 +540,11 @@ class ScreenLayerVirtualLiveSelect
 
     B23:
         UnresolvedCall();
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B40;
 
-    B24:
+    B42:
         UnresolvedCall();
-        goto B19;
-
-    B25:
-        UnresolvedCall();
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x8 != 0) goto B15;
-        goto B14;
+        goto B40;
 
     B27:
         UnresolvedCall();
@@ -529,11 +570,11 @@ class ScreenLayerVirtualLiveSelect
         if (x0 == 0) goto B19;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B6:
-        if (x20 == 0) goto B19;
+    B23:
+        if (x0 == 0) goto B19;
         UserDataManager.RemoveTemporaryCache(/* … */);
         ScreenLayer.ScreenBootDone(/* … */);
         if (w8 != 0) goto B9;
@@ -572,17 +613,17 @@ class ScreenLayerVirtualLiveSelect
 
     private void OnClickCell(VirtualLiveSelectData.Setting setting)
     {
-        // Async MoveNext: 796 bytes, 34 blocks, 11 conditional branches.
+        // Async MoveNext: 780 bytes, 34 blocks, 11 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.ScreenLayerVirtualLiveSelect.OnClickGroupingVirtualLiveCell x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.VirtualLive.LiveSelect.Data.VirtualLiveSelectData.Setting.get_IsGroupedVirtualLive x1
-        // Generated implementations: 2, 808 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 792 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -630,10 +671,10 @@ class ScreenLayerVirtualLiveSelect
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -800,7 +841,7 @@ class ScreenLayerVirtualLiveSelect
 
     public UniTaskVoid OnClickPredownload()
     {
-        // Async MoveNext: 1324 bytes, 81 blocks, 31 conditional branches.
+        // Async MoveNext: 1288 bytes, 78 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -811,11 +852,11 @@ class ScreenLayerVirtualLiveSelect
         // Async call: Sekai.VirtualLive.VirtualLiveAssetLoader.Download x1
         // Async call: Sekai.VirtualLive.VirtualLiveAssetLoader.SetupBootData x1
         // Async call: System.Action..ctor x1
-        // Generated implementations: 3, 1444 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1408 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -824,7 +865,7 @@ class ScreenLayerVirtualLiveSelect
 
     private UniTask OnDecideVirtualMessageCharacter(MasterGameCharacter gameCharacter, VirtualLiveSelectData.Setting setting)
     {
-        // Async MoveNext: 2332 bytes, 128 blocks, 54 conditional branches.
+        // Async MoveNext: 2252 bytes, 122 blocks, 48 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ScreenLayerVirtualLiveSelect.ExitCharacterSelectScreen x1
@@ -832,11 +873,11 @@ class ScreenLayerVirtualLiveSelect
         // Async call: Sekai.VirtualLiveUtility.GoToVirtualLiveScene x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 2516 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2436 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -938,7 +979,7 @@ class ScreenLayerVirtualLiveSelect
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 1, 204 bytes total.
+        // Generated implementations: 1, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -951,7 +992,8 @@ class ScreenLayerVirtualLiveSelect
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
@@ -998,10 +1040,10 @@ class ScreenLayerVirtualLiveSelect
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TutorialUtility.ShowTutorialSlideByType(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B21:
+    B25:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1075,14 +1117,14 @@ class ScreenLayerVirtualLiveSelect
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B5:
+    B13:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (w8 != 0) goto B8;
         UnresolvedCall();
@@ -1295,7 +1337,7 @@ class ScreenLayerVirtualLiveSelect
 
     private void PreDownload(bool isCheck = true)
     {
-        // Generated implementations: 3, 556 bytes total.
+        // Generated implementations: 3, 560 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1340,7 +1382,7 @@ class ScreenLayerVirtualLiveSelect
 
     private UniTaskVoid PreDownloadSpecificVirtualLive(MasterVirtualLive master)
     {
-        // Async MoveNext: 1320 bytes, 82 blocks, 34 conditional branches.
+        // Async MoveNext: 1280 bytes, 79 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.ScreenLayerVirtualLiveSelect.PreDownload x1
@@ -1348,11 +1390,11 @@ class ScreenLayerVirtualLiveSelect
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: Sekai.VirtualLive.VirtualLiveAssetLoader.SetupBootData x1
-        // Generated implementations: 2, 1332 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1292 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1363,10 +1405,10 @@ class ScreenLayerVirtualLiveSelect
     private void ReloadPublishedLivesAndInitializeAsync()
     {
         ScreenLayerVirtualLiveSelect.FilterPublishedLives(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1397,16 +1439,16 @@ class ScreenLayerVirtualLiveSelect
 
     private UniTask Setup()
     {
-        // Async MoveNext: 1564 bytes, 94 blocks, 37 conditional branches.
+        // Async MoveNext: 1504 bytes, 91 blocks, 34 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.VirtualLiveSelectView.Initialize x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: UnityEngine.Behaviour.set_enabled x2
-        // Generated implementations: 2, 1576 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1516 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1416,7 +1458,7 @@ class ScreenLayerVirtualLiveSelect
 
     private void ShowMatchingMenu()
     {
-        // Generated implementations: 3, 308 bytes total.
+        // Generated implementations: 3, 300 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1456,7 +1498,7 @@ class ScreenLayerVirtualLiveSelect
     B11:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B20;
-        TailCall(Unresolved);
+        goto B12;
 
     B13:
         UnresolvedCall();
@@ -1469,14 +1511,16 @@ class ScreenLayerVirtualLiveSelect
         if (w9 == 0) goto B9;
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B18:
+    B22:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B20;
+        if (x21 == 0) goto B20;
+
+    B12:
         TailCall(Unresolved);
 
     B20:
@@ -1505,14 +1549,14 @@ class ScreenLayerVirtualLiveSelect
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B14;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B5:
+    B15:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x23 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         ScreenLayerVirtualLiveSelect.GetVirtualMessageCharacter(/* … */);
         // cmp w19, #0
@@ -1542,7 +1586,7 @@ class ScreenLayerVirtualLiveSelect
 
     private UniTask WaitInitializeProcess()
     {
-        // Async MoveNext: 3312 bytes, 203 blocks, 84 conditional branches.
+        // Async MoveNext: 3216 bytes, 196 blocks, 77 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.EventUtility.GetMasterEventInSession x1
@@ -1562,11 +1606,11 @@ class ScreenLayerVirtualLiveSelect
         // Async call: Sekai.VirtualLive.VirtualLiveAssetLoader.SetupBootData x1
         // Async call: System.Action..ctor x3
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 4, 3628 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3524 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

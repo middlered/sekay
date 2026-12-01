@@ -35,7 +35,7 @@ class ScreenLayerLiveLoadingBase
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

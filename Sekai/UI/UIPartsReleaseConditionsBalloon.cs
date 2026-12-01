@@ -5,7 +5,7 @@ class UIPartsReleaseConditionsBalloon
 {
     public UIPartsReleaseConditionsBalloon()
     {
-        TailCall(Sekai.UI.UIPartsCommonBalloon..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     protected override void AdjustSize(RectOffset padding)
@@ -15,35 +15,38 @@ class UIPartsReleaseConditionsBalloon
 
     B2:
         if (x8 == 0) goto B17;
-        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B27;
         if (x0 == 0) goto B17;
         _ = UnityEngine.RectTransform.rect;
-        if (x20 == 0) goto B17;
         // fcmp s2, s0
+        if (x20 == 0) goto B17;
         _ = UnityEngine.RectOffset.left;
         _ = UnityEngine.RectOffset.right;
         _ = UnityEngine.RectOffset.top;
         _ = UnityEngine.RectOffset.bottom;
         UnresolvedCall();
         CallConstructor<UnityEngine.RectOffset>(/* … */);
-        _ = UI.UIPartsCommonBalloon.MainTextRt;
-        Extensions.RectTransformExtensions.SetAnchor(/* … */);
-        _ = UI.UIPartsCommonBalloon.MainTextRt;
         if (x0 == 0) goto B17;
-        // cmp w25, #0
-        goto B21;
-
-    B20:
-        _ = UI.UIPartsCommonBalloon.MainTextRt;
+        _ = TMPro.TMP_Text.rectTransform;
         Extensions.RectTransformExtensions.SetAnchor(/* … */);
-        _ = UI.UIPartsCommonBalloon.MainTextRt;
-        if (w8 != 0) goto B14;
+        if (x0 == 0) goto B17;
+        _ = TMPro.TMP_Text.rectTransform;
+        if (x0 == 0) goto B17;
+        goto B32;
+
+    B27:
+        if (x0 == 0) goto B17;
+        _ = TMPro.TMP_Text.rectTransform;
+        Extensions.RectTransformExtensions.SetAnchor(/* … */);
+        if (x0 == 0) goto B17;
+        _ = TMPro.TMP_Text.rectTransform;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B14:
-        if (x21 == 0) goto B17;
+    B31:
+        if (x0 == 0) goto B17;
 
-    B21:
+    B32:
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         TailCall(Sekai.UI.UIPartsCommonBalloon.AdjustSize);
 
@@ -53,14 +56,14 @@ class UIPartsReleaseConditionsBalloon
 
     private void OnTransition()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -70,7 +73,22 @@ class UIPartsReleaseConditionsBalloon
         UI.UIPartsReleaseConditionsBalloon.SetupTransitionButton(/* … */);
         if (x20 == 0) goto B9;
         if (x8 == 0) goto B9;
-        TailCall(Sekai.UI.UIPartsCommonBalloon.Setup);
+        if (x0 == 0) goto B9;
+        UI.CustomTextMesh.SetText(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
+        CallIndirect(x9);
+
+    B14:
+        UI.UIPartsCommonBalloon.SetCanvas(/* … */);
+        if (x0 == 0) goto B9;
+        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
+        if (x0 == 0) goto B17;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B17:
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        TailCall(Unresolved);
 
     B9:
         UnresolvedCall();

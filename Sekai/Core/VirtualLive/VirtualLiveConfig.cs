@@ -5,7 +5,7 @@ class VirtualLiveConfig
 {
     static VirtualLiveConfig()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -17,7 +17,7 @@ class VirtualLiveConfig
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

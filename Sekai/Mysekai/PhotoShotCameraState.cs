@@ -5,11 +5,14 @@ class PhotoShotCameraState
 {
     public PhotoShotCameraState(FieldCamera camera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
-        CallConstructor<Mysekai.FieldCameraStateBase>(/* … */);
+    B6:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        _ = ClientConfig.Mysekai.FieldCameraConfigAddDistanceRatio;
+        _ = ClientConfig.Mysekai.FieldCameraConfigMoveLookAtRatio;
         if (x20 == 0) goto B5;
         UnresolvedCall();
         CallConstructor<Mysekai.FieldCameraModel>(/* … */);
@@ -65,7 +68,7 @@ class PhotoShotCameraState
 
     B2:
         if (x8 == 0) goto B16;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return;
 
     B5:
@@ -75,8 +78,11 @@ class PhotoShotCameraState
         // fcmp s0, s3
         // fcmp s0, s1
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
+        if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
-        Mysekai.FieldCamera.UpdateRotation(/* … */);
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B16;
+        UnityEngine.Transform.set_rotation(/* … */);
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.transform;
@@ -87,7 +93,8 @@ class PhotoShotCameraState
         _ = UnityEngine.Transform.position;
         if (x21 == 0) goto B16;
         _ = UnityEngine.Transform.eulerAngles;
-        Mysekai.FieldCameraStateBase.SetRotate(/* … */);
+        if (x8 == 0) goto B16;
+        if (x8 == 0) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -111,83 +118,93 @@ class PhotoShotCameraState
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B18;
         Mysekai.PhotoShotCameraState.GetFocusTarget(/* … */);
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B18;
         Mysekai.PlayerAvatarPresenter.SetVisible(/* … */);
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B18;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B18;
         _ = UnityEngine.Transform.rotation;
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
-        if (x21 == 0) goto B39;
-        if (x0 == 0) goto B39;
+        if (x21 == 0) goto B18;
+        if (x0 == 0) goto B18;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B18;
         _ = UnityEngine.Transform.forward;
         _ = Mysekai.PlayerAvatarPresenter.Position;
-        if (x21 == 0) goto B39;
-        if (x8 == 0) goto B39;
-        if (w8 != 0) goto B13;
+        if (x21 == 0) goto B18;
+        if (x8 == 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
-        if (x21 == 0) goto B39;
-        if (x0 == 0) goto B39;
-        if (x8 == 0) goto B39;
-        if (x9 == 0) goto B39;
-        Mysekai.FieldCamera.UpdateFOV(/* … */);
-        if (w8 != 0) goto B19;
+        if (x21 == 0) goto B18;
+        if (x8 == 0) goto B18;
+        if (x9 == 0) goto B18;
+        if (x10 == 0) goto B18;
+        if (x0 == 0) goto B18;
+        UnityEngine.Camera.set_fieldOfView(/* … */);
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B19:
-        if (x21 == 0) goto B39;
-        Mysekai.FieldCamera.SetNearClipPlane(/* … */);
-        if (x8 == 0) goto B39;
+    B49:
+        if (x21 == 0) goto B18;
+        if (x8 == 0) goto B18;
+        UnityEngine.Camera.set_nearClipPlane(/* … */);
+        if (x8 == 0) goto B18;
         _ = Mysekai.PlayerAvatarPresenter.Position;
         _ = Mysekai.PlayerAvatarPresenter.Position;
-        if (x8 == 0) goto B39;
-        if (x0 == 0) goto B39;
-        if (x9 == 0) goto B39;
-        Mysekai.FieldCamera.GetPosition(/* … */);
+        if (x8 == 0) goto B18;
+        if (x9 == 0) goto B18;
+        if (x9 == 0) goto B18;
+        UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
+        UnityEngine.Quaternion.op_Multiply(/* … */);
         UnityEngine.AI.NavMesh.Raycast(/* … */);
-        if (w0 == 0) goto B32;
+        if (w0 == 0) goto B15;
         _ = UnityEngine.AI.NavMeshHit.position;
-        if (w8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B57;
         if (w8 == 0) goto B30;
 
     B27:
         if (x20 != 0) goto B31;
-        goto B39;
+        goto B18;
 
-    B29:
+    B57:
         UnresolvedCall();
         if (w8 != 0) goto B27;
 
     B30:
         UnresolvedCall();
-        if (x20 == 0) goto B39;
+        if (x20 == 0) goto B18;
 
     B31:
 
-    B32:
-        if (x0 == 0) goto B39;
-        _ = Mysekai.FieldCamera.PrevState;
-        // cmp w0, #0xf
-        if (x8 == 0) goto B39;
-        if (x9 == 0) goto B39;
-        if (x9 == 0) goto B39;
+    B15:
+        if (x8 == 0) goto B18;
+        if (x9 == 0) goto B18;
+        // cmp w9, #0xf
+        if (x9 == 0) goto B18;
+        if (x8 == 0) goto B18;
         Mysekai.FieldCameraStateBase.DoTweenCameraSetting(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B18;
         Mysekai.FixtureManager.HideObstacleListIfNeeded(/* … */);
-        Mysekai.FieldCameraStateBase.ResetHouseDither(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B63;
+        UnresolvedCall();
+
+    B63:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B18;
+        Mysekai.FixtureManager.GetHouseView(/* … */);
+        if (x0 == 0) goto B18;
+        Mysekai.HouseView.ResetHouseDither(/* … */);
         return;
 
-    B39:
+    B18:
         UnresolvedCall();
     }
 
@@ -199,12 +216,13 @@ class PhotoShotCameraState
 
     B2:
         Mysekai.PhotoShotCameraState.GetFocusTarget(/* … */);
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B9;
         Mysekai.PlayerAvatarPresenter.SetVisible(/* … */);
 
-    B4:
+    B9:
+        if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
-        Mysekai.FieldCamera.ResetNearClipPlane(/* … */);
+        UnityEngine.Camera.set_nearClipPlane(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         Mysekai.Site.SiteObjectManager.ShowAll(/* … */);
@@ -238,7 +256,7 @@ class PhotoShotCameraState
 
     B2:
         Mysekai.MysekaiUtility.GetPlayerPos(/* … */);
-        if (x20 != 0) goto B6;
+        if (x20 != 0) goto B10;
         goto B8;
 
     B4:
@@ -250,10 +268,18 @@ class PhotoShotCameraState
         Mysekai.MysekaiUtility.GetPlayerPos(/* … */);
         if (x20 == 0) goto B8;
 
-    B6:
-        Mysekai.FieldCamera.UpdatePositionFixedY(/* … */);
+    B10:
+        Mysekai.FieldCamera.UpdatePosition(/* … */);
         if (x0 == 0) goto B8;
-        TailCall(Sekai.Mysekai.FieldCamera.UpdateLookAt);
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B8;
+        _ = UnityEngine.Transform.position;
+        UnityEngine.Transform.set_position(/* … */);
+        if (x19 == 0) goto B8;
+        _ = UnityEngine.Component.transform;
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        TailCall(UnityEngine.Transform.LookAt);
 
     B8:
         UnresolvedCall();

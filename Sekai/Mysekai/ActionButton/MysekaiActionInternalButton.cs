@@ -15,10 +15,10 @@ class MysekaiActionInternalButton
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -108,12 +108,12 @@ class MysekaiActionInternalButton
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -145,21 +145,21 @@ class MysekaiActionInternalButton
 
     B28:
         UnresolvedCall();
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
 
-    B32:
+    B37:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
 
-    B35:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -168,7 +168,8 @@ class MysekaiActionInternalButton
     protected virtual void KillPressTween()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         TailCall(DG.Tweening.TweenExtensions.Kill);
 
     B3:
@@ -177,7 +178,7 @@ class MysekaiActionInternalButton
 
     private IEnumerator LongPressCoroutine()
     {
-        // Generated implementations: 6, 616 bytes total.
+        // Generated implementations: 6, 624 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -296,11 +297,12 @@ class MysekaiActionInternalButton
 
     private void OnHoldPress()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -314,12 +316,13 @@ class MysekaiActionInternalButton
 
     private void OnLongPress()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
         SoundManager.PlaySEOneShot(/* … */);
@@ -340,8 +343,9 @@ class MysekaiActionInternalButton
     B2:
         // cmp w8, #2
         if (ArmCondition.NE) goto B15;
-        if (w8 == 0) goto B11;
-        if (w8 != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -380,15 +384,16 @@ class MysekaiActionInternalButton
 
     B4:
         if (x8 == 0) goto B6;
-        goto B13;
+        goto B17;
 
     B6:
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
-    B8:
-        if (w8 == 0) goto B14;
+    B16:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
 
     B9:
         TailCall(Sekai.Mysekai.ActionButton.MysekaiActionInternalButton.StartLongPressCoroutine);
@@ -396,14 +401,15 @@ class MysekaiActionInternalButton
     B10:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
+        if ((w0 & (1UL << 0)) != 0) goto B16;
 
     B11:
         if (x0 == 0) goto B15;
 
-    B13:
+    B17:
         CallIndirect(x9);
-        if (w8 != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B9;
 
     B14:
         return;
@@ -418,7 +424,8 @@ class MysekaiActionInternalButton
         // cmp w8, #1
         if (ArmCondition.NE) goto B4;
         Mysekai.ActionButton.MysekaiActionInternalButton.OnFinishedControlSelectable(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x1 == 0) goto B4;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
         TailCall(Unresolved);
@@ -580,14 +587,14 @@ class MysekaiActionInternalButton
     B2:
         // cmp w8, #1
         if (ArmCondition.NE) goto B5;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B49;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
 
     B5:
         return;
 
-    B6:
+    B49:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
@@ -618,12 +625,12 @@ class MysekaiActionInternalButton
     B19:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -708,11 +715,11 @@ class MysekaiActionInternalButton
 
     private void StopLongPressCoroutine()
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
         TailCall(Unresolved);
 
-    B2:
+    B5:
         return;
     }
 

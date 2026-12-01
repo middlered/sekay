@@ -143,7 +143,7 @@ class MysekaiFixtureFilteredData
         if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B6;
-        goto B8;
+        return Result();
 
     B6:
         UnresolvedCall();
@@ -153,8 +153,6 @@ class MysekaiFixtureFilteredData
         ApplicationLocalSettings.SaveToStorage(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiFixtureFilteredData>(/* … */);
-
-    B8:
         return Result();
 
     B9:
@@ -295,8 +293,8 @@ class MysekaiFixtureFilteredData
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B7;
 
-    B3:
-        if (w8 == 0) goto B8;
+    B9:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         return Result();
 
     B5:
@@ -306,7 +304,7 @@ class MysekaiFixtureFilteredData
     B6:
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B9;
 
     B7:
         return Result();

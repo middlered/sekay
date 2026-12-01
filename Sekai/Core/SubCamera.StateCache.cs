@@ -10,20 +10,20 @@ class SubCamera.StateCache
 
     public void Copy(SubCamera.StateCache stateCache)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool HasSameValue(SubCamera.StateCache stateCache)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         // cmp w8, w9
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -5,11 +5,14 @@ class PreSiteMoveActionCameraState
 {
     public PreSiteMoveActionCameraState(FieldCamera camera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        CallConstructor<Mysekai.FieldCameraStateBase>(/* … */);
+    B8:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        _ = ClientConfig.Mysekai.FieldCameraConfigAddDistanceRatio;
+        _ = ClientConfig.Mysekai.FieldCameraConfigMoveLookAtRatio;
         if (x20 == 0) goto B7;
         UnresolvedCall();
         CallConstructor<Mysekai.FieldCameraModel>(/* … */);
@@ -100,11 +103,11 @@ class PreSiteMoveActionCameraState
         if (x0 == 0) goto B14;
         if (x8 == 0) goto B14;
         // fcmp s2, s3
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B15;
         // fcmp s1, s2
         // fcmp s1, #0.0
 
-    B13:
+    B15:
         // fcmp s1, #0.0
         // fcmp s3, s2
         // fcmp s3, s1

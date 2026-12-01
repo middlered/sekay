@@ -10,28 +10,28 @@ class CharacterArchiveSortFilterDialogBase
 
     public CardRarityFilterType[] GetFilterRarity()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public CharacterArchiveSortFilterData.FilterReadStatus GetFilterReadStatus()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public CharacterArchiveSortFilterData.FilterReleaseStatus GetFilterReleaseStatus()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -42,41 +42,41 @@ class CharacterArchiveSortFilterDialogBase
 
     public CharacterArchiveSortFilterData.OrderBy GetOrderBy()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public CharacterArchiveSortFilterData.SortMember GetSortMember()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int[] GetUnCheckedCharacterIds()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(CharacterArchiveSortFilterData setting, int ownerCharacterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.CharacterArchiveSortFilterData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B28;
         if (x1 != 0) goto B10;
         if (x8 == 0) goto B20;

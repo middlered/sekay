@@ -25,15 +25,17 @@ class FrontMusicInfoDebugView
     B2:
         Core.Live.LiveViewBase.OnUpdate(/* … */);
         Core.Live.FrontMusicInfoDebugView.OnUpdateMusicInfo(/* … */);
-        if (w8 == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
     B4:
         TailCall(Sekai.Core.Live.FrontMusicInfoDebugView.OnUpdateModelInfo);
 
-    B5:
+    B8:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B4;
 
     B6:
         return;
@@ -41,18 +43,25 @@ class FrontMusicInfoDebugView
 
     private void OnUpdateModelInfo()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B21:
+        if (x22 != 0) goto B5;
+        goto B9;
 
-    B4:
+    B23:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+
+    B24:
+        UnresolvedCall();
         if (x22 == 0) goto B9;
+
+    B5:
         if (x8 == 0) goto B9;
         if (x8 == 0) goto B9;
         if (w8 == 0) goto B11;
@@ -91,14 +100,14 @@ class FrontMusicInfoDebugView
     B2:
         if (x0 == 0) goto B16;
         CP.StatsParameter.SetValue(/* … */);
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         if (w8 == 0) goto B8;
 
     B5:
         if (x0 != 0) goto B9;
         goto B16;
 
-    B7:
+    B20:
         UnresolvedCall();
         if (w8 != 0) goto B5;
 
@@ -109,18 +118,20 @@ class FrontMusicInfoDebugView
     B9:
         // fcmp s0, s1
         CP.StatsParameter.SetValue(/* … */);
-        if (w8 == 0) goto B12;
-        if (w8 != 0) goto B13;
+        if (w8 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B13;
 
-    B11:
+    B22:
         return;
 
-    B12:
+    B23:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
 
     B13:
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B22;
         CallIndirect(x9);
         if (x19 == 0) goto B16;
         CP.StatsParameter.SetValue(/* … */);
@@ -146,33 +157,35 @@ class FrontMusicInfoDebugView
     B2:
         Core.Live.LiveViewBase.Setup(/* … */);
         Core.Live.FrontMusicInfoDebugView.SetupMusicInfo(/* … */);
-        if (w8 == 0) goto B9;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B35;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
 
     B4:
         if (x0 == 0) goto B31;
         CP.StatsParameter.set_IsActive(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B12;
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B36;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
 
-    B7:
+    B34:
         if (x8 != 0) goto B14;
         goto B15;
 
-    B9:
+    B35:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B4;
 
     B10:
         if (x0 == 0) goto B31;
         CP.StatsParameter.set_IsActive(/* … */);
         goto B17;
 
-    B12:
+    B36:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
 
-    B13:
+    B37:
         UnresolvedCall();
         if (x8 == 0) goto B15;
 
@@ -191,9 +204,10 @@ class FrontMusicInfoDebugView
     B19:
         if (x0 == 0) goto B31;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B25;
-        if (w8 != 0) goto B26;
-        goto B28;
+        if (w9 == 0) goto B40;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B41;
+        goto B26;
 
     B23:
         UnresolvedCall();
@@ -203,24 +217,25 @@ class FrontMusicInfoDebugView
     B24:
         return;
 
-    B25:
+    B40:
         UnresolvedCall();
-        if (w8 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B41;
 
     B26:
-        if (x19 == 0) goto B28;
+        if (x19 == 0) goto B41;
         // cmp w11, w10
-        if (ArmCondition.HS) goto B30;
+        if (ArmCondition.HS) goto B43;
 
-    B28:
-        if (x20 == 0) goto B31;
+    B41:
+        if (x0 == 0) goto B31;
 
-    B29:
+    B42:
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B30:
+    B43:
         // cmp x9, x8
-        if (x20 != 0) goto B29;
+        if (x0 != 0) goto B42;
 
     B31:
         UnresolvedCall();
@@ -228,18 +243,18 @@ class FrontMusicInfoDebugView
 
     private void SetupModelInfo()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
 
-    B2:
+    B13:
         if (x8 != 0) goto B6;
         goto B8;
 
-    B4:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
-    B5:
+    B15:
         UnresolvedCall();
         if (x8 == 0) goto B8;
 
@@ -310,39 +325,39 @@ class FrontMusicInfoDebugView
     private void Update()
     {
         if ((w8 & (1UL << 0)) == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B37;
+
+    B35:
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
     B2:
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B38;
 
-    B3:
-        if (w8 == 0) goto B11;
-
-    B4:
-        if (w8 == 0) goto B12;
+    B36:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B5:
         if (w8 == 0) goto B13;
 
     B6:
-        if (x21 != 0) goto B14;
+        if (x21 != 0) goto B39;
         goto B34;
 
     B8:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B35;
 
-    B9:
+    B37:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B10:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B36;
 
-    B11:
+    B38:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B12:
         UnresolvedCall();
@@ -352,30 +367,28 @@ class FrontMusicInfoDebugView
         UnresolvedCall();
         if (x21 == 0) goto B34;
 
-    B14:
-        // cmp w23, #0
-        // ccmp w8, #0, #4, ne
+    B39:
         CP.StatsParameter.set_IsActive(/* … */);
-        if (w8 == 0) goto B20;
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if (w8 == 0) goto B41;
 
-    B16:
-        if (w8 == 0) goto B22;
+    B40:
+        if ((w8 & (1UL << 0)) == 0) goto B22;
 
     B17:
         if (w8 == 0) goto B23;
 
     B18:
-        if (x21 != 0) goto B24;
+        if (x21 != 0) goto B42;
         goto B34;
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B40;
 
-    B21:
+    B41:
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
 
     B22:
         UnresolvedCall();
@@ -385,15 +398,13 @@ class FrontMusicInfoDebugView
         UnresolvedCall();
         if (x21 == 0) goto B34;
 
-    B24:
-        // cmp w23, #0
-        // ccmp w8, #0, #4, ne
+    B42:
         CP.StatsParameter.set_IsActive(/* … */);
-        if (w8 == 0) goto B30;
-        if (w8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
+        if (w8 == 0) goto B45;
 
-    B26:
-        if (w8 == 0) goto B32;
+    B43:
+        if ((w8 & (1UL << 0)) == 0) goto B32;
 
     B27:
         if (w8 == 0) goto B33;
@@ -401,18 +412,16 @@ class FrontMusicInfoDebugView
     B28:
         if (x20 == 0) goto B34;
 
-    B29:
-        // cmp w21, #0
-        // ccmp w8, #0, #4, ne
+    B44:
         TailCall(CP.StatsParameter.set_IsActive);
 
     B30:
         UnresolvedCall();
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B43;
 
-    B31:
+    B45:
         UnresolvedCall();
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
 
     B32:
         UnresolvedCall();
@@ -420,7 +429,7 @@ class FrontMusicInfoDebugView
 
     B33:
         UnresolvedCall();
-        if (x20 != 0) goto B29;
+        if (x20 != 0) goto B44;
 
     B34:
         UnresolvedCall();

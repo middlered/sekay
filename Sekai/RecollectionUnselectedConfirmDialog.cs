@@ -10,10 +10,10 @@ class RecollectionUnselectedConfirmDialog
 
     public void ChangeSubText(string key)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetWordingText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

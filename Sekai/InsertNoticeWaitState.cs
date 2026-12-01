@@ -26,15 +26,14 @@ class InsertNoticeWaitState
         if (x0 == 0) goto B11;
         InsertNoticeRoot.Refresh(/* … */);
         if (x8 != 0) goto B4;
-        goto B11;
+
+    B11:
+        UnresolvedCall();
 
     B9:
         if (x0 == 0) goto B11;
         InsertNoticeRoot.Refresh(/* … */);
         return;
-
-    B11:
-        UnresolvedCall();
     }
 
     public override void OnExit()

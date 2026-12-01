@@ -35,19 +35,19 @@ class ManaMeshInfoContainer
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
 
-    B5:
+    B20:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B7:
+    B22:
         UnityEngine.Debug.LogWarning(/* … */);
         goto B18;
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B20;
 
     B9:
         if (x21 == 0) goto B19;

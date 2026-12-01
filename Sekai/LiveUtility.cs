@@ -5,10 +5,10 @@ class LiveUtility
 {
     static LiveUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         return Result();
     }
 
@@ -539,12 +539,12 @@ class LiveUtility
     B8:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -553,12 +553,12 @@ class LiveUtility
     B14:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -569,12 +569,12 @@ class LiveUtility
         UnresolvedCall();
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -584,12 +584,12 @@ class LiveUtility
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B29;
         goto B30;
 
-    B28:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B29:
@@ -648,24 +648,24 @@ class LiveUtility
 
     B5:
         if (ArmCondition.MI) goto B14;
-        // cmp w21, w8
+        // cmp w22, w9
         if (ArmCondition.HS) goto B20;
         // fcmp s0, s10
         if (ArmCondition.PL) goto B5;
-        goto B10;
+        goto B27;
 
-    B9:
-        // cmp w21, w8
+    B26:
+        // cmp w22, w8
         if (ArmCondition.HS) goto B20;
 
-    B10:
-        // cmp w21, #0
+    B27:
+        // cmp w22, #0
         if (ArmCondition.LE) goto B15;
         // fcmp s12, s8
         if (ArmCondition.GT) goto B16;
-        if (w9 != 0) goto B9;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
-        goto B9;
+        goto B26;
 
     B14:
         goto B19;
@@ -710,162 +710,145 @@ class LiveUtility
 
     B7:
         UnresolvedCall();
-        goto B9;
+        goto B133;
 
     B8:
 
-    B9:
+    B133:
         CallIndirect(x8);
-        // cmp w8, #8
-        if (ArmCondition.HI) goto B62;
-        TailJumpIndirect(x10);
+        // cmp w8, #3
+        if (ArmCondition.GT) goto B142;
+        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B21;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B62;
+        if (x9 == 0) goto B141;
+
+    B139:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B68;
+        if (ArmCondition.NE) goto B139;
+
+    B141:
+        UnresolvedCall();
+        goto B69;
+
+    B142:
+        // cmp w9, #2
+        if (ArmCondition.LO) goto B26;
+        // cmp w9, #2
+        if (ArmCondition.HS) goto B144;
         if (x9 == 0) goto B15;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B41;
+        if (ArmCondition.EQ) goto B106;
         if (ArmCondition.NE) goto B13;
 
     B15:
         UnresolvedCall();
-        goto B42;
+        goto B107;
+
+    B16:
         if (x9 == 0) goto B20;
 
     B18:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B53;
+        if (ArmCondition.EQ) goto B41;
         if (ArmCondition.NE) goto B18;
 
     B20:
         UnresolvedCall();
-        goto B54;
+        goto B42;
+
+    B21:
         if (x9 == 0) goto B25;
 
     B23:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B68;
+        if (ArmCondition.EQ) goto B80;
         if (ArmCondition.NE) goto B23;
 
     B25:
         UnresolvedCall();
-        goto B69;
+        goto B81;
+
+    B26:
         if (x9 == 0) goto B30;
 
     B28:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B80;
+        if (ArmCondition.EQ) goto B94;
         if (ArmCondition.NE) goto B28;
 
     B30:
         UnresolvedCall();
-        goto B81;
-        if (x9 == 0) goto B35;
-
-    B33:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B94;
-        if (ArmCondition.NE) goto B33;
-
-    B35:
-        UnresolvedCall();
         goto B95;
+
+    B144:
+        // cmp w8, #8
+        if (ArmCondition.NE) goto B62;
         if (x9 == 0) goto B40;
 
     B38:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B106;
+        if (ArmCondition.EQ) goto B150;
         if (ArmCondition.NE) goto B38;
 
     B40:
         UnresolvedCall();
-        goto B107;
+        goto B151;
 
     B41:
 
     B42:
         CallIndirect(x8);
-        if (x0 == 0) goto B48;
-        if (w9 == 0) goto B59;
+        if (x0 == 0) goto B63;
+        if (w9 == 0) goto B86;
 
     B45:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B60;
+        if (ArmCondition.EQ) goto B87;
         if (ArmCondition.NE) goto B45;
-        goto B59;
-
-    B48:
-        if (w9 == 0) goto B52;
-
-    B50:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B120;
-        if (ArmCondition.NE) goto B50;
-
-    B52:
-        UnresolvedCall();
-        goto B121;
-
-    B53:
-
-    B54:
-        CallIndirect(x8);
-        if (x0 == 0) goto B63;
-        if (w9 == 0) goto B59;
-
-    B57:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B60;
-        if (ArmCondition.NE) goto B57;
-
-    B59:
-        UnresolvedCall();
-        goto B61;
-
-    B60:
-
-    B61:
-        CallIndirect(x8);
-        // cmp w0, #0
-
-    B62:
-        return Result();
+        goto B86;
 
     B63:
         if (w9 == 0) goto B67;
 
     B65:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B122;
+        if (ArmCondition.EQ) goto B120;
         if (ArmCondition.NE) goto B65;
 
     B67:
         UnresolvedCall();
-        goto B123;
+        goto B121;
 
     B68:
 
     B69:
         CallIndirect(x8);
         if (x0 == 0) goto B75;
-        if (w9 == 0) goto B86;
+        if (w9 == 0) goto B156;
 
     B72:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B87;
+        if (ArmCondition.EQ) goto B157;
         if (ArmCondition.NE) goto B72;
-        goto B86;
+        goto B156;
 
     B75:
         if (w9 == 0) goto B79;
 
     B77:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B124;
+        if (ArmCondition.EQ) goto B122;
         if (ArmCondition.NE) goto B77;
 
     B79:
         UnresolvedCall();
-        goto B125;
+        goto B127;
 
     B80:
 
@@ -895,12 +878,12 @@ class LiveUtility
 
     B91:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B126;
+        if (ArmCondition.EQ) goto B128;
         if (ArmCondition.NE) goto B91;
 
     B93:
         UnresolvedCall();
-        goto B127;
+        goto B129;
 
     B94:
 
@@ -920,18 +903,18 @@ class LiveUtility
 
     B103:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B128;
+        if (ArmCondition.EQ) goto B130;
         if (ArmCondition.NE) goto B103;
 
     B105:
         UnresolvedCall();
-        goto B129;
+        goto B131;
 
     B106:
 
     B107:
         CallIndirect(x8);
-        if (x0 == 0) goto B115;
+        if (x0 == 0) goto B145;
         if (w9 == 0) goto B112;
 
     B110:
@@ -941,9 +924,46 @@ class LiveUtility
 
     B112:
         UnresolvedCall();
-        goto B114;
+        goto B61;
 
     B113:
+
+    B61:
+        CallIndirect(x8);
+        // cmp w0, #0
+
+    B62:
+        return Result();
+
+    B145:
+        if (w9 == 0) goto B149;
+
+    B147:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B158;
+        if (ArmCondition.NE) goto B147;
+
+    B149:
+        UnresolvedCall();
+        goto B159;
+
+    B150:
+
+    B151:
+        CallIndirect(x8);
+        if (x0 == 0) goto B115;
+        if (w9 == 0) goto B156;
+
+    B154:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B157;
+        if (ArmCondition.NE) goto B154;
+
+    B156:
+        UnresolvedCall();
+        goto B114;
+
+    B157:
 
     B114:
         CallIndirect(x8);
@@ -955,12 +975,12 @@ class LiveUtility
 
     B117:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B130;
+        if (ArmCondition.EQ) goto B160;
         if (ArmCondition.NE) goto B117;
 
     B119:
         UnresolvedCall();
-        goto B131;
+        goto B161;
 
     B120:
 
@@ -970,20 +990,6 @@ class LiveUtility
         return Result();
 
     B122:
-
-    B123:
-        CallIndirect(x8);
-        // cmp w0, #0
-        return Result();
-
-    B124:
-
-    B125:
-        CallIndirect(x8);
-        // cmp w0, #0
-        return Result();
-
-    B126:
 
     B127:
         CallIndirect(x8);
@@ -1004,22 +1010,63 @@ class LiveUtility
         // cmp w0, #0
         return Result();
 
+    B158:
+
+    B159:
+        CallIndirect(x8);
+        // cmp w0, #0
+        return Result();
+
+    B160:
+
+    B161:
+        CallIndirect(x8);
+        // cmp w0, #0
+        return Result();
+
     B132:
         UnresolvedCall();
     }
 
     public static float GetLaneOffset(NoteCategory category, LiveBundleBuildData bundleBuildData)
     {
+        // cmp w0, #3
+        if (ArmCondition.LE) goto B15;
         // cmp w0, #0xf
-        if (ArmCondition.HI) goto B10;
-        TailJumpIndirect(x10);
+        if (ArmCondition.HI) goto B21;
+        // tst w8, w9
+        if (ArmCondition.NE) goto B2;
+        // tst w8, #0xe00
+        if (ArmCondition.EQ) goto B19;
+        return Result();
+
+    B15:
+        // cmp w8, #2
+        if (ArmCondition.LO) goto B2;
+        if (w0 == 0) goto B4;
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B20;
+        goto B10;
+
+    B2:
         if (x1 == 0) goto B9;
         TailCall(Sekai.Live.LiveBundleBuildData.get_LongNoteOffsetX);
-        if (x1 == 0) goto B9;
-        TailCall(Sekai.Live.LiveBundleBuildData.get_NormalNoteOffsetX);
-        return Result();
+
+    B19:
+        // cmp w0, #8
+        if (ArmCondition.NE) goto B21;
+
+    B20:
         if (x1 == 0) goto B9;
         TailCall(Sekai.Live.LiveBundleBuildData.get_FlickNoteOffsetX);
+
+    B21:
+        // cmp w8, #2
+        if (ArmCondition.HS) goto B10;
+
+    B4:
+        if (x1 == 0) goto B9;
+        TailCall(Sekai.Live.LiveBundleBuildData.get_NormalNoteOffsetX);
 
     B9:
         UnresolvedCall();
@@ -1131,30 +1178,34 @@ class LiveUtility
     public static bool GreaterEqual(int bar, float barProgress, ref MusicScoreInfo b)
     {
         // cmp w8, w0
-        if (ArmCondition.GT) goto B4;
-        if (ArmCondition.NE) goto B3;
-        // fcmp s1, s0
-        if (ArmCondition.GE) goto B4;
+        if (ArmCondition.LE) goto B1;
 
-    B3:
+    B6:
         return Result();
 
-    B4:
+    B1:
+        if (ArmCondition.NE) goto B3;
+        // fcmp s1, s0
+        if (ArmCondition.GE) goto B6;
+
+    B3:
         return Result();
     }
 
     public static bool GreaterEqual(ref MusicScoreInfo a, ref MusicScoreInfo b)
     {
         // cmp w8, w9
-        if (ArmCondition.LT) goto B4;
-        if (ArmCondition.NE) goto B3;
-        // fcmp s0, s1
-        if (ArmCondition.LS) goto B4;
+        if (ArmCondition.GE) goto B1;
 
-    B3:
+    B6:
         return Result();
 
-    B4:
+    B1:
+        if (ArmCondition.NE) goto B3;
+        // fcmp s0, s1
+        if (ArmCondition.LS) goto B6;
+
+    B3:
         return Result();
     }
 
@@ -1166,10 +1217,9 @@ class LiveUtility
     B2:
         if (x0 == 0) goto B6;
 
-    B3:
+    B7:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // fcmp s0, s8
-        // fcmp s0, s8
+        // fcmp s1, s8
         return Result();
 
     B4:
@@ -1179,7 +1229,7 @@ class LiveUtility
 
     B5:
         UnresolvedCall();
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B7;
 
     B6:
         UnresolvedCall();
@@ -1239,14 +1289,14 @@ class LiveUtility
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B7;
+        if (x21 == 0) goto B7;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         return;
 

@@ -37,21 +37,21 @@ class MeshTrack
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B43;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B54;
 
     B5:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B8;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B54:
         UnresolvedCall();
-        goto B9;
+        goto B55;
 
     B8:
 
-    B9:
-        CallIndirect(x8);
+    B55:
+        CallIndirect(x9);
 
     B10:
         if (x24 == 0) goto B40;
@@ -142,20 +142,20 @@ class MeshTrack
 
     B44:
         UnresolvedCall();
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
 
-    B48:
+    B56:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B52;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         if (x25 != 0) goto B27;
         goto B34;
 
-    B52:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -178,7 +178,7 @@ class MeshTrack
         // cmp x10, x9
         if (ArmCondition.NE) goto B17;
         if (x21 == 0) goto B13;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B20;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
 
@@ -190,7 +190,7 @@ class MeshTrack
         System.String.Format(/* … */);
         goto B16;
 
-    B12:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;

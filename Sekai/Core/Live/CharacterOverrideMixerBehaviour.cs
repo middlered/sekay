@@ -38,22 +38,24 @@ class CharacterOverrideMixerBehaviour
         if (x0 == 0) goto B133;
         CallIndirect(x9);
         if (x0 == 0) goto B133;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B215;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B217;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B215:
         UnresolvedCall();
-        goto B15;
+        CallIndirect(x9);
+        if (x0 != 0) goto B16;
+        goto B113;
 
-    B14:
-
-    B15:
-        CallIndirect(x8);
+    B217:
+        CallIndirect(x9);
         if (x0 == 0) goto B113;
+
+    B16:
         goto B18;
 
     B17:
@@ -220,7 +222,7 @@ class CharacterOverrideMixerBehaviour
 
     B89:
         _ = UnityEngine.Playables.PlayableBinding.streamName;
-        if (x8 == 0) goto B120;
+        if (x8 == 0) goto B121;
         Core.Setup3DUtility.TimelineTrackNames.GetSpringBoneSlowTrackName(/* … */);
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B95;
@@ -238,7 +240,7 @@ class CharacterOverrideMixerBehaviour
 
     B97:
         _ = UnityEngine.Playables.PlayableBinding.streamName;
-        if (x8 == 0) goto B121;
+        if (x8 == 0) goto B120;
         Core.Setup3DUtility.TimelineTrackNames.GetCharacterPartsAmbientLight(/* … */);
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
@@ -359,91 +361,91 @@ class CharacterOverrideMixerBehaviour
 
     B134:
         UnresolvedCall();
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
-        goto B209;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
 
-    B209:
+    B218:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B213;
+        if (ArmCondition.NE) goto B220;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B104;
         goto B111;
 
-    B213:
+    B220:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -464,12 +466,12 @@ class CharacterOverrideMixerBehaviour
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -523,10 +525,10 @@ class CharacterOverrideMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         if (x8 == 0) goto B6;
         if (x9 == 0) goto B6;
         if (x0 == 0) goto B6;
@@ -539,25 +541,22 @@ class CharacterOverrideMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B75:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
-        if (w8 == 0) goto B5;
-        if (x8 != 0) goto B6;
-        goto B69;
-
-    B5:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B77;
         UnresolvedCall();
-        if (x8 == 0) goto B69;
 
-    B6:
-        if (x20 == 0) goto B70;
+    B77:
+        if (x8 == 0) goto B69;
+        if (x21 == 0) goto B70;
         if (x9 == 0) goto B70;
         if (x8 == 0) goto B70;
         // cmp w9, w10
@@ -580,12 +579,12 @@ class CharacterOverrideMixerBehaviour
         UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);
         Core.Live.CharacterOverrideMixerBehaviour.GetClip(/* … */);
         if (x0 == 0) goto B43;
-        if (x26 == 0) goto B62;
+        if (x26 == 0) goto B88;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B62;
+        if (ArmCondition.LO) goto B88;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B62;
-        if ((w1 & (1UL << 31)) != 0) goto B62;
+        if (ArmCondition.NE) goto B88;
+        if ((w1 & (1UL << 31)) != 0) goto B88;
         Live.Model.MusicVideoCharacterModel.GetCharacter(/* … */);
         if (x8 == 0) goto B70;
         if (w8 != 0) goto B24;
@@ -621,7 +620,7 @@ class CharacterOverrideMixerBehaviour
 
     B37:
         if (x8 == 0) goto B70;
-        if (x20 == 0) goto B70;
+        if (x21 == 0) goto B70;
         if (x23 == 0) goto B41;
         UnresolvedCall();
         if (x0 == 0) goto B72;
@@ -636,40 +635,40 @@ class CharacterOverrideMixerBehaviour
         if (w8 == 0) goto B46;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B47;
-        goto B54;
+        goto B84;
 
     B46:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B54;
+        if ((w0 & (1UL << 0)) != 0) goto B84;
 
     B47:
-        if (w8 == 0) goto B50;
+        if (w8 == 0) goto B82;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B51;
         goto B60;
 
-    B50:
+    B82:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B60;
 
     B51:
         if (x22 == 0) goto B70;
-        if (x21 == 0) goto B70;
+        if (x1 == 0) goto B70;
         // cmp w8, w9
         if (ArmCondition.EQ) goto B60;
 
-    B54:
+    B84:
         Core.Live.CharacterOverrideMixerBehaviour.BindCharacter(/* … */);
         if (x8 == 0) goto B70;
-        if (x21 == 0) goto B70;
-        if (x20 == 0) goto B58;
+        if (x22 == 0) goto B70;
+        if (x21 == 0) goto B87;
         UnresolvedCall();
         if (x0 == 0) goto B72;
 
-    B58:
-        // cmp w22, w8
+    B87:
+        // cmp w23, w8
         if (ArmCondition.HS) goto B71;
         UnresolvedCall();
 
@@ -678,8 +677,8 @@ class CharacterOverrideMixerBehaviour
     B61:
         UnresolvedCall();
 
-    B62:
-        if (w8 != 0) goto B64;
+    B88:
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
 
     B64:

@@ -100,7 +100,7 @@ class RenderGlobalSettingsMixerBehaviour
 
     B33:
         if (x20 == 0) goto B41;
-        if (w8 == 0) goto B37;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
         if (x19 != 0) goto B39;
         goto B41;
 

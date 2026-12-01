@@ -115,12 +115,13 @@ class GroupShareUserCounter
 
     public void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B14;
+    B16:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         _ = UnityEngine.Time.realtimeSinceStartup;
         // fcmp s0, s2
         if (ArmCondition.LT) goto B14;
@@ -168,12 +169,12 @@ class GroupShareUserCounter
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B19:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:

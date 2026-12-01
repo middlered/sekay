@@ -25,9 +25,6 @@ class DebugRoomInformationView
         if (x20 == 0) goto B30;
         goto B7;
 
-    B5:
-        CallIndirect(x9);
-
     B6:
         if (x8 == 0) goto B33;
 
@@ -91,8 +88,9 @@ class DebugRoomInformationView
         if (ArmCondition.LS) goto B32;
         UnresolvedCall();
         System.String.Concat(/* … */);
-        if (x25 != 0) goto B5;
-        goto B33;
+        if (x25 == 0) goto B33;
+        CallIndirect(x9);
+        goto B6;
 
     B30:
         // cmp w8, #0
@@ -205,12 +203,6 @@ class DebugRoomInformationView
         if (x8 == 0) goto B29;
         goto B10;
 
-    B6:
-
-    B7:
-        System.String.Concat(/* … */);
-        if (x24 == 0) goto B29;
-
     B9:
         CallIndirect(x9);
         if (x8 == 0) goto B29;
@@ -223,20 +215,27 @@ class DebugRoomInformationView
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         // cmp x8, #0
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B30:
         System.String.IsNullOrEmpty(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 == 0) goto B15;
+        goto B7;
+
+    B17:
+        if (x24 == 0) goto B29;
+        goto B9;
+
+    B15:
         if (x26 == 0) goto B29;
         // cmp w8, #0xa
         System.String.Substring(/* … */);
         System.String.Concat(/* … */);
-        goto B7;
 
-    B17:
+    B7:
+        System.String.Concat(/* … */);
         if (x24 == 0) goto B29;
         goto B9;
 
@@ -309,13 +308,13 @@ class DebugRoomInformationView
 
     public void ShowRoomStep(string currentRoomStep)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         System.String.Concat(/* … */);
-        if (x20 == 0) goto B4;
+        if (x19 == 0) goto B4;
         TailJumpIndirect(x3);
 
     B4:

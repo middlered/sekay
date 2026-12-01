@@ -13,10 +13,10 @@ class NPCAvatarRandomWalkObjective
         // Async MoveNext: 800 bytes, 38 blocks, 14 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarMoveExecutor.MoveAsync x1
         // Generated implementations: 2, 812 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

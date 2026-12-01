@@ -10,17 +10,17 @@ class VirtualCameraAnimationData
 
     private float FocalLengthToVerticalFOV(float focalLength, Vector2 sensorSize, bool isAdjustAspectRate)
     {
-        // fcmp s8, s0
-        if (ArmCondition.PL) goto B2;
+        // fcmp s0, s1
+        if (ArmCondition.PL) goto B8;
         return Result();
 
-    B2:
+    B8:
         if (w1 == 0) goto B5;
         _ = UnityEngine.Screen.currentResolution;
         _ = UnityEngine.Resolution.width;
         _ = UnityEngine.Screen.currentResolution;
         _ = UnityEngine.Resolution.height;
-        // fcmp s0, s1
+        // fcmp s1, s3
         if (ArmCondition.GE) goto B5;
 
     B5:
@@ -31,11 +31,12 @@ class VirtualCameraAnimationData
     public float GetFov()
     {
         // fcmp s8, s0
-        if (ArmCondition.PL) goto B2;
+        if (ArmCondition.PL) goto B6;
         return Result();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B6:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         _ = UnityEngine.Screen.currentResolution;
         _ = UnityEngine.Resolution.width;
         _ = UnityEngine.Screen.currentResolution;
@@ -89,14 +90,32 @@ class VirtualCameraAnimationData
 
     B2:
         // cmp w21, #3
-        if (ArmCondition.NE) goto B6;
-        GameViewEditor.VirtualCameraAnimationData.GetFov(/* … */);
-        if (w8 != 0) goto B5;
+        if (ArmCondition.NE) goto B16;
+        // fcmp s9, s0
+        if (ArmCondition.PL) goto B11;
+        if (w8 != 0) goto B15;
+        goto B4;
+
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
+        _ = UnityEngine.Screen.currentResolution;
+        _ = UnityEngine.Resolution.width;
+        _ = UnityEngine.Screen.currentResolution;
+        _ = UnityEngine.Resolution.height;
+        // fcmp s0, s1
+        if (ArmCondition.GE) goto B14;
+
+    B14:
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
+
+    B4:
         UnresolvedCall();
 
-    B5:
+    B15:
 
-    B6:
+    B16:
         return;
     }
 

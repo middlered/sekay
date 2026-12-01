@@ -10,10 +10,10 @@ class MainCamera
 
     public void Reset()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Graphics.PostEffectV2.Reset);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

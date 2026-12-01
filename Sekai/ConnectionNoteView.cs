@@ -24,20 +24,20 @@ class ConnectionNoteView
 
     B7:
         UnresolvedCall();
-        goto B9;
+        goto B73;
 
     B8:
 
-    B9:
+    B73:
         CallIndirect(x8);
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B75;
         if (w8 == 0) goto B14;
 
     B11:
         if (x25 != 0) goto B15;
         goto B71;
 
-    B13:
+    B75:
         UnresolvedCall();
         if (w8 != 0) goto B11;
 
@@ -59,13 +59,13 @@ class ConnectionNoteView
 
     B21:
         UnresolvedCall();
-        goto B23;
+        goto B76;
 
     B22:
 
-    B23:
+    B76:
         CallIndirect(x8);
-        if (w8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
         if (w8 == 0) goto B28;
 
     B25:
@@ -103,32 +103,25 @@ class ConnectionNoteView
         if (x21 == 0) goto B71;
 
     B38:
-        if (x9 == 0) goto B42;
+        if (x9 == 0) goto B77;
 
     B40:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B46;
+        if (ArmCondition.EQ) goto B82;
         if (ArmCondition.NE) goto B40;
 
-    B42:
+    B77:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w8 == 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+
+    B78:
+        UnresolvedCall();
 
     B43:
         if (w8 == 0) goto B48;
-
-    B44:
         if (x26 != 0) goto B49;
         goto B71;
-
-    B46:
-        CallIndirect(x8);
-        if (w8 != 0) goto B43;
-
-    B47:
-        UnresolvedCall();
-        if (w8 != 0) goto B44;
 
     B48:
         UnresolvedCall();
@@ -139,32 +132,25 @@ class ConnectionNoteView
         // cmp w8, w9
         if (ArmCondition.HS) goto B72;
         if (x21 == 0) goto B71;
-        if (x9 == 0) goto B55;
+        if (x9 == 0) goto B79;
 
     B53:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B59;
+        if (ArmCondition.EQ) goto B84;
         if (ArmCondition.NE) goto B53;
 
-    B55:
+    B79:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w8 == 0) goto B60;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
+
+    B80:
+        UnresolvedCall();
 
     B56:
         if (w8 == 0) goto B61;
-
-    B57:
         if (x24 != 0) goto B62;
         goto B71;
-
-    B59:
-        CallIndirect(x8);
-        if (w8 != 0) goto B56;
-
-    B60:
-        UnresolvedCall();
-        if (w8 != 0) goto B57;
 
     B61:
         UnresolvedCall();
@@ -175,26 +161,34 @@ class ConnectionNoteView
         // cmp w8, w9
         if (ArmCondition.HS) goto B72;
         if (x21 == 0) goto B71;
-        if (x9 == 0) goto B68;
+        if (x9 == 0) goto B81;
 
     B66:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B69;
         if (ArmCondition.NE) goto B66;
 
-    B68:
+    B81:
         UnresolvedCall();
-        goto B70;
+        goto B86;
+
+    B82:
+        CallIndirect(x8);
+        if ((w8 & (1UL << 0)) == 0) goto B78;
+        goto B43;
+
+    B84:
+        CallIndirect(x8);
+        if ((w8 & (1UL << 0)) == 0) goto B80;
+        goto B56;
 
     B69:
 
-    B70:
-        UnresolvedCall();
-        // fcmp s0, s13
+    B86:
+        // fcmp s0, s12
         // fcmp s0, #0.0
         CallIndirect(x8);
-        UnresolvedCall();
-        // fcmp s0, s13
+        // fcmp s0, s12
         // fcmp s0, #0.0
         return Result();
 
@@ -225,7 +219,7 @@ class ConnectionNoteView
         UnresolvedCall();
         CallIndirect(x8);
         // fcmp s0, #0.0
-        if (ArmCondition.LS) goto B15;
+        if (ArmCondition.LS) goto B101;
 
     B8:
         if (x20 == 0) goto B100;
@@ -238,37 +232,37 @@ class ConnectionNoteView
 
     B13:
         UnresolvedCall();
-        goto B20;
+        goto B105;
 
     B14:
         CallIndirect(x8);
         // fcmp s0, #0.0
         if (ArmCondition.HI) goto B8;
 
-    B15:
+    B101:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B103;
         UnresolvedCall();
 
-    B17:
-        if (x19 == 0) goto B100;
+    B103:
+        if (x0 == 0) goto B100;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B19:
 
-    B20:
+    B105:
         CallIndirect(x8);
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B107;
         UnresolvedCall();
 
-    B22:
+    B107:
         Live.LiveConfig.GetNoteViewProgress(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B109;
         UnresolvedCall();
 
-    B24:
-        if (x20 == 0) goto B100;
+    B109:
+        if (x0 == 0) goto B100;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.Component.transform;
         CallIndirect(x9);
@@ -442,11 +436,11 @@ class ConnectionNoteView
 
     B93:
         UnresolvedCall();
-        goto B95;
+        goto B112;
 
     B94:
 
-    B95:
+    B112:
         CallIndirect(x8);
         if (w8 != 0) goto B97;
         UnresolvedCall();

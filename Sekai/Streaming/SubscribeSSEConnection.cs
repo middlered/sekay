@@ -39,7 +39,8 @@ class SubscribeSSEConnection
         CP.TExpandableBuffer<__Il2CppFullySharedGenericType>.Rewind(/* … */);
         if (x0 == 0) goto B8;
         SSEMessageDecoder.StartWait(/* … */);
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         Streaming.SubscribeSSEConnection.InitializeZlib(/* … */);
 
     B7:
@@ -51,24 +52,24 @@ class SubscribeSSEConnection
 
     public void AcceptReceiveData(byte[] data, int length, string id)
     {
-        if (w8 != 0) goto B3;
-        if (x8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if (x8 == 0) goto B9;
         // cmp x9, x0
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B8;
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         TailCall(Sekai.Streaming.SubscribeSSEReceiver.AcceptReceiveData);
 
-    B5:
+    B9:
         UnresolvedCall();
     }
 
     public UniTask BeginWebRequest(string targetAddress)
     {
-        // Async MoveNext: 1448 bytes, 87 blocks, 36 conditional branches.
+        // Async MoveNext: 1392 bytes, 82 blocks, 33 conditional branches.
         // Async call: Sekai.Streaming.RealTimeLiveTimeManager.get_Ticks x1
         // Async call: Sekai.Streaming.SubscribeSSEConnection.EndConnect x6
         // Async call: Sekai.Streaming.SubscribeSSEConnection.FailedToConnect x2
@@ -76,11 +77,11 @@ class SubscribeSSEConnection
         // Async call: System.Net.WebRequest.Create x1
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: UnityEngine.Debug.LogError x1
-        // Generated implementations: 3, 2212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2132 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -96,19 +97,19 @@ class SubscribeSSEConnection
 
     private void ConnectionDied(Stream stream)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B11;
         CallIndirect(x9);
 
-    B2:
-        if (w8 == 0) goto B4;
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if (x19 == 0) goto B10;
+        // cmp x8, x20
+        if (ArmCondition.EQ) goto B6;
 
     B3:
         return;
 
-    B4:
-        if (x19 == 0) goto B10;
-        // cmp x8, x20
-        if (ArmCondition.NE) goto B3;
+    B6:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
@@ -153,11 +154,11 @@ class SubscribeSSEConnection
 
     private void EndRead(Stream stream)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B7;
         CallIndirect(x9);
 
-    B2:
-        if (w8 == 0) goto B4;
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return;
 
     B4:
@@ -170,14 +171,14 @@ class SubscribeSSEConnection
 
     private void FailedToConnect()
     {
-        if (x20 == 0) goto B4;
+        if (x19 == 0) goto B4;
         // cmp x8, x0
         // ccmp x8, #0, #4, eq
-        if (ArmCondition.EQ) goto B3;
+        if (ArmCondition.EQ) goto B8;
         Streaming.SubscribeSSEConnection.EndConnect(/* … */);
         UnresolvedCall();
 
-    B3:
+    B8:
         TailCall(Sekai.Streaming.SubscribeSSEConnection.EndConnect);
 
     B4:
@@ -315,7 +316,7 @@ class SubscribeSSEConnection
         if (x8 == 0) goto B7;
 
     B3:
-        if (x0 != 0) goto B8;
+        if (x0 != 0) goto B14;
         goto B13;
 
     B5:
@@ -335,18 +336,18 @@ class SubscribeSSEConnection
         UnresolvedCall();
         if (x0 == 0) goto B13;
 
-    B8:
+    B14:
         Ionic.Zlib.ZlibCodec.InitializeInflate(/* … */);
-        if (w0 == 0) goto B10;
-        // cmp w20, #0
+        if (w0 == 0) goto B16;
+        // cmp w0, #0
         return Result();
 
-    B10:
+    B16:
         if (x0 == 0) goto B13;
         CP.TExpandableBuffer<__Il2CppFullySharedGenericType>.Rewind(/* … */);
         if (x0 == 0) goto B13;
         CP.TExpandableBuffer<__Il2CppFullySharedGenericType>.Rewind(/* … */);
-        // cmp w20, #0
+        // cmp w0, #0
         return Result();
 
     B13:
@@ -355,11 +356,11 @@ class SubscribeSSEConnection
 
     public bool IsAlreadyReceived(string id)
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         return Result();
 
-    B2:
-        if (x20 == 0) goto B7;
+    B9:
+        if (x19 == 0) goto B7;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -373,7 +374,7 @@ class SubscribeSSEConnection
 
     private UniTask ReadAsync(Stream stream)
     {
-        // Async MoveNext: 2100 bytes, 162 blocks, 74 conditional branches.
+        // Async MoveNext: 2096 bytes, 161 blocks, 73 conditional branches.
         // Async call: Sekai.Streaming.RealTimeLiveTimeManager.get_Ticks x1
         // Async call: Sekai.Streaming.SubscribeSSEConnection.ConnectionDied x1
         // Async call: Sekai.Streaming.SubscribeSSEConnection.EndRead x3
@@ -383,11 +384,11 @@ class SubscribeSSEConnection
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item x1
         // Async call: System.IO.Stream.ReadAsync x1
         // Async call: System.String.Contains x1
-        // Generated implementations: 2, 2112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -398,10 +399,10 @@ class SubscribeSSEConnection
 
     private void SetDeflatedReadData(byte[] readBuffer, int bufferLength)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         Streaming.SubscribeSSEConnection.InflateBuffer(/* … */);
         // cmp w0, #1
         if (ArmCondition.LT) goto B5;
@@ -485,45 +486,43 @@ class SubscribeSSEConnection
 
     public long get_CurrentTime()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_RetryInterval()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_CurrentTime(long value)
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if (x8 == 0) goto B8;
+
+    B7:
         return;
 
-    B2:
-        if (x8 == 0) goto B4;
-        return;
-
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     public void set_RetryInterval(int value)
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if (x8 == 0) goto B8;
+
+    B7:
         return;
 
-    B2:
-        if (x8 == 0) goto B4;
-        return;
-
-    B4:
+    B8:
         UnresolvedCall();
     }
 

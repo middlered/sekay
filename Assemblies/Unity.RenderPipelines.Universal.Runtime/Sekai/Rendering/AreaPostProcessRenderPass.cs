@@ -5,11 +5,11 @@ class AreaPostProcessRenderPass
 {
     static AreaPostProcessRenderPass()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -75,52 +75,52 @@ class AreaPostProcessRenderPass
 
     private void AllocBloomSamplingHandles(RenderTextureDescriptor cameraColorDesc, bool requireReAlloc)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x8 != 0) goto B4;
+    B30:
+        if (x8 != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B31:
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
-        if ((w21 & (1UL << 0)) == 0) goto B15;
+        if ((w20 & (1UL << 0)) == 0) goto B15;
 
-    B6:
-        // cmp w8, #4
-        // ccmp w9, #4, #8, ge
+    B32:
+        // cmp w9, #2
+        // ccmp w8, #2, #8, ge
         if (ArmCondition.LT) goto B26;
-        if (x25 == 0) goto B27;
+        if (x24 == 0) goto B27;
         if (x8 == 0) goto B27;
-        // cmp x26, x9
+        // cmp x25, x9
         if (ArmCondition.HS) goto B28;
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B12:
-        // cmp x26, x8
+    B35:
+        // cmp x25, x8
         if (ArmCondition.HS) goto B28;
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
         // cmp x23, #0x60
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B32;
         goto B26;
 
     B15:
 
-    B16:
-        // cmp w8, #4
-        // ccmp w9, #4, #8, ge
+    B36:
+        // cmp w9, #2
+        // ccmp w8, #2, #8, ge
         if (ArmCondition.LT) goto B26;
         if (x8 == 0) goto B27;
         // cmp x24, x9
         if (ArmCondition.HS) goto B28;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B21:
+    B38:
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
         if (x25 == 0) goto B27;
         if (x0 == 0) goto B24;
@@ -131,8 +131,8 @@ class AreaPostProcessRenderPass
         // cmp x24, x8
         if (ArmCondition.HS) goto B28;
         UnresolvedCall();
-        // cmp x22, #0x60
-        if (ArmCondition.NE) goto B16;
+        // cmp x23, #0x60
+        if (ArmCondition.NE) goto B36;
 
     B26:
         return;
@@ -160,12 +160,12 @@ class AreaPostProcessRenderPass
 
     B2:
         UnityEngine.Rendering.CoreUtils.Destroy(/* … */);
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B51;
 
     B3:
         UnityEngine.Rendering.RTHandle.Release(/* … */);
 
-    B4:
+    B51:
         if (x0 == 0) goto B45;
         if (w8 == 0) goto B49;
         if (x8 == 0) goto B8;
@@ -265,7 +265,7 @@ class AreaPostProcessRenderPass
         UnresolvedCall();
         UnityEngine.Rendering.CoreUtils.Destroy(/* … */);
         if (x0 != 0) goto B3;
-        goto B4;
+        goto B51;
 
     B49:
         UnresolvedCall();
@@ -300,10 +300,10 @@ class AreaPostProcessRenderPass
         if (x0 == 0) goto B27;
         _ = UnityEngine.Rendering.Universal.ScriptableRenderer.cameraColorTargetHandle;
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B9:
+    B29:
         UnityEngine.Rendering.CommandBuffer.SetViewProjectionMatrices(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B21;
         if (w8 == 0) goto B22;
@@ -402,8 +402,8 @@ class AreaPostProcessRenderPass
 
     private void RenderBloom(CommandBuffer cmd, RenderTextureDescriptor desc)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B45;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
 
     B2:
         if (w8 == 0) goto B7;
@@ -412,11 +412,11 @@ class AreaPostProcessRenderPass
         if (x8 != 0) goto B8;
         goto B42;
 
-    B5:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B6:
         UnresolvedCall();
@@ -448,7 +448,7 @@ class AreaPostProcessRenderPass
         Rendering.AreaPostProcessRenderPass.AllocBloomSamplingHandles(/* … */);
         goto B21;
 
-    B20:
+    B48:
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
 
     B21:
@@ -457,26 +457,27 @@ class AreaPostProcessRenderPass
 
     B23:
         if (x8 == 0) goto B42;
-        // cmp x26, x9
-        // ccmp w28, #4, #8, lt
-        // ccmp w25, #4, #8, ge
+        // cmp x28, x9
+        // ccmp w26, #2, #8, lt
+        // ccmp w27, #2, #8, ge
         if (ArmCondition.LT) goto B29;
         if (x8 == 0) goto B42;
-        // cmp x26, x9
+        // cmp x28, x9
         if (ArmCondition.HS) goto B43;
-        // cmp x26, #0
-        if (w8 != 0) goto B20;
+        // cmp x28, #0
+        if (w8 != 0) goto B48;
         UnresolvedCall();
-        goto B20;
+        goto B48;
 
     B29:
-        if (w9 != 0) goto B31;
+        if (w9 != 0) goto B53;
         UnresolvedCall();
         if (x8 == 0) goto B42;
 
-    B31:
-        if (w8 == 0) goto B33;
-        if ((w24 & (1UL << 31)) == 0) goto B38;
+    B53:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B33;
+        if ((w26 & (1UL << 31)) == 0) goto B38;
 
     B33:
 
@@ -493,7 +494,7 @@ class AreaPostProcessRenderPass
 
     B38:
         if (x8 == 0) goto B42;
-        // cmp x24, x9
+        // cmp x26, x9
         if (ArmCondition.HS) goto B43;
         if (w8 != 0) goto B37;
         UnresolvedCall();
@@ -566,9 +567,9 @@ class AreaPostProcessRenderPass
         if (x8 == 0) goto B30;
         if (x0 == 0) goto B30;
         UnityEngine.Material.SetColor(/* … */);
-        if (w8 == 0) goto B28;
+        if (w8 == 0) goto B32;
         _ = UnityEngine.Rendering.Universal.RenderingUtils.fullscreenMesh;
-        if (w8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
 
     B25:
         if (x19 == 0) goto B30;
@@ -579,10 +580,10 @@ class AreaPostProcessRenderPass
     B27:
         return;
 
-    B28:
+    B32:
         UnresolvedCall();
         _ = UnityEngine.Rendering.Universal.RenderingUtils.fullscreenMesh;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
 
     B29:
         UnresolvedCall();
@@ -594,15 +595,12 @@ class AreaPostProcessRenderPass
 
     public void Setup(RTHandle targetHandle)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-        return;
-
-    B4:
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         if (x20 == 0) goto B12;
         if (x0 == 0) goto B12;
@@ -621,6 +619,8 @@ class AreaPostProcessRenderPass
         if (x0 == 0) goto B12;
         _ = UnityEngine.RenderTexture.descriptor;
         Rendering.AreaPostProcessRenderPass.AllocBloomSamplingHandles(/* … */);
+
+    B3:
         return;
 
     B12:

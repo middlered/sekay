@@ -23,17 +23,16 @@ class SekaiRenderPipelineInstance
 
     protected override void Dispose(bool disposing)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #0
-        // ccmp w20, #0, #4, eq
-        if (ArmCondition.EQ) goto B15;
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if (w20 == 0) goto B15;
         if (x0 == 0) goto B17;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B17;
@@ -42,12 +41,12 @@ class SekaiRenderPipelineInstance
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -118,8 +117,19 @@ class SekaiRenderPipelineInstance
 
     B10:
         if (x8 == 0) goto B28;
-        if (x24 == 0) goto B13;
-        if (w8 == 0) goto B17;
+        if (x23 == 0) goto B13;
+        if (w8 != 0) goto B13;
+        if (w8 == 0) goto B34;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B13;
+
+    B21:
+        goto B14;
+
+    B34:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B21;
 
     B13:
 
@@ -131,23 +141,6 @@ class SekaiRenderPipelineInstance
         UnityEngine.Rendering.RenderPipeline.EndCameraRendering(/* … */);
         // cmp x26, x8
         if (ArmCondition.LT) goto B6;
-        goto B22;
-
-    B17:
-        if (w8 == 0) goto B20;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B14;
-        goto B21;
-
-    B20:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B14;
-
-    B21:
-        goto B14;
-
-    B22:
         if ((w8 & (1UL << 0)) == 0) goto B25;
         if (x0 == 0) goto B28;
         UnityEngine.RenderTexture.Release(/* … */);
@@ -191,17 +184,17 @@ class SekaiRenderPipelineInstance
         if (x8 == 0) goto B14;
         UnityEngine.Shader.SetGlobalColor(/* … */);
         if (x19 == 0) goto B11;
-        if (w8 == 0) goto B11;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if (w8 != 0) goto B18;
         goto B12;
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B18;
 
     B12:
         UnresolvedCall();
 
-    B13:
+    B18:
         UnityEngine.Shader.SetGlobalFloat(/* … */);
         UnityEngine.Shader.SetGlobalFloat(/* … */);
         return;
@@ -222,8 +215,14 @@ class SekaiRenderPipelineInstance
         if (x8 == 0) goto B53;
         UnityEngine.Shader.set_globalMaximumLOD(/* … */);
         if (x8 == 0) goto B53;
-        if (w8 == 0) goto B35;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B56;
         UnityEngine.Shader.EnableKeyword(/* … */);
+        if (w8 != 0) goto B7;
+        goto B6;
+
+    B56:
+        UnityEngine.Shader.DisableKeyword(/* … */);
         if (w8 != 0) goto B7;
 
     B6:
@@ -289,11 +288,6 @@ class SekaiRenderPipelineInstance
     B34:
         TailCall(UnityEngine.Shader.EnableKeyword);
 
-    B35:
-        UnityEngine.Shader.DisableKeyword(/* … */);
-        if (w8 != 0) goto B7;
-        goto B6;
-
     B37:
         UnresolvedCall();
         UnityEngine.Object.op_Implicit(/* … */);
@@ -312,10 +306,10 @@ class SekaiRenderPipelineInstance
         CallIndirect(x9);
         UnityEngine.Shader.SetGlobalFloat(/* … */);
         UnityEngine.Shader.SetGlobalVector(/* … */);
-        if (w8 != 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
 
-    B43:
+    B60:
         if (w8 != 0) goto B45;
         UnresolvedCall();
 

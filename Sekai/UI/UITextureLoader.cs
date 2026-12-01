@@ -89,7 +89,7 @@ class UITextureLoader
         if (w0 != 0) goto B17;
 
     B8:
-        if (x22 == 0) goto B19;
+        if (x22 == 0) goto B23;
 
     B9:
         UI.UITextureLoader.LoadWithLruCache(/* … */);
@@ -126,13 +126,11 @@ class UITextureLoader
         UnityEngine.GameObject.SetActive(/* … */);
         if (x22 != 0) goto B9;
 
-    B19:
+    B23:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B22;
-        // cmp w25, #0
-        // cmp w24, #0
+        if (x25 == 0) goto B22;
         AssetManager.LoadAssetBundleAndDownload(/* … */);
 
     B21:
@@ -228,7 +226,7 @@ class UITextureLoader
 
     public UniTask<ValueTuple<bool, AssetManager.BundleElement>> LoadAsync(string assetBundleName, string targetFile, LruAssetCacheGeneral<Object> lruCache, CancellationToken ctx)
     {
-        // Async MoveNext: 1976 bytes, 126 blocks, 44 conditional branches.
+        // Async MoveNext: 1936 bytes, 123 blocks, 41 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.UI.UITextureLoader.Load x1
         // Async call: Sekai.UI.UITextureLoader.ResetLoadingObject x1
@@ -241,17 +239,17 @@ class UITextureLoader
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Inequality x4
-        // Generated implementations: 5, 2444 bytes total.
+        // Generated implementations: 5, 2388 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -344,7 +342,7 @@ class UITextureLoader
         // cmp w9, w11
         if (ArmCondition.LO) goto B23;
         // cmp x11, x10
-        if (ArmCondition.EQ) goto B33;
+        if (ArmCondition.EQ) goto B55;
 
     B23:
         // cmp w9, w11
@@ -371,7 +369,7 @@ class UITextureLoader
         if (x21 != 0) goto B40;
         goto B41;
 
-    B33:
+    B55:
         if (w8 != 0) goto B35;
         UnresolvedCall();
 
@@ -433,18 +431,18 @@ class UITextureLoader
 
     private UniTaskVoid LoadWithLruCache(string assetBundleName, string fileName, LruAssetCacheGeneral<Object> lruCache)
     {
-        // Async MoveNext: 1144 bytes, 43 blocks, 12 conditional branches.
+        // Async MoveNext: 1136 bytes, 43 blocks, 12 conditional branches.
         // Async call: CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.AssetManager.BundleElement..ctor x1
         // Async call: Sekai.LruAssetCache<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetHandle x1
         // Async call: Sekai.LruAssetCacheHandle<__Il2CppFullySharedGenericType>.GetResultAsync x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1148 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -456,7 +454,8 @@ class UITextureLoader
 
     private void OnDisable()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.UI.UITextureLoader.Unload);
 
     B2:
@@ -465,7 +464,7 @@ class UITextureLoader
 
     private void OnLoadFinished(AssetManager.BundleElement element)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -473,8 +472,9 @@ class UITextureLoader
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B52:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         UI.UITextureLoader.Load(/* … */);
         TailCall(Unresolved);
 
@@ -494,7 +494,7 @@ class UITextureLoader
         if (w0 != 0) goto B19;
 
     B10:
-        if (x8 != 0) goto B21;
+        if (x8 != 0) goto B53;
         goto B22;
 
     B12:
@@ -527,9 +527,10 @@ class UITextureLoader
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x8 == 0) goto B22;
 
-    B21:
+    B53:
         CallIndirect(x9);
-        if (w8 == 0) goto B44;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B44;
 
     B22:
         if (x21 == 0) goto B44;
@@ -671,13 +672,13 @@ class UITextureLoader
 
     public void Unload()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         LruAssetCacheHandle<__Il2CppFullySharedGenericType>.IsValid(/* … */);
         if (w0 == 0) goto B4;
         LruAssetCacheHandle<__Il2CppFullySharedGenericType>.Dispose(/* … */);

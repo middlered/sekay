@@ -5,21 +5,21 @@ class CharacterMissionReceivedMissionDialog
 {
     public CharacterMissionReceivedMissionDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common1ButtonDialog..ctor);
     }
 
     public void Setup(UserCharacterMissionV2Status[] reportedMissions)
     {
         // Generated implementations: 1, 184 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if (w9 == 0) goto B34;
 
-    B2:
+    B32:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B9;
 
-    B4:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,9 +31,9 @@ class CharacterMissionReceivedMissionDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B32;
 
-    B5:
+    B34:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
@@ -41,14 +41,14 @@ class CharacterMissionReceivedMissionDialog
     B6:
         if (x0 == 0) goto B30;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B37;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
     B9:
         return;
 
-    B10:
+    B37:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
@@ -70,7 +70,8 @@ class CharacterMissionReceivedMissionDialog
         MasterDataManager.GetCharacterMissionV2(/* … */);
         CharacterArchiveMissionUtility.GetNearestParameterGroupIfExMission(/* … */);
         if (x22 == 0) goto B30;
-        if (w8 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         goto B21;
 
     B20:

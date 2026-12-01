@@ -32,7 +32,7 @@ class HarvestGameState
 
     B6:
         ScreenManager.IsActiveScreen(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B15;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -43,11 +43,11 @@ class HarvestGameState
         if (x0 == 0) goto B14;
         Mysekai.ScreenLayerMysekaiCommon.SetClickDetectorActive(/* … */);
 
-    B12:
+    B15:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
-        if (x19 == 0) goto B14;
+        if (x20 == 0) goto B14;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B14:

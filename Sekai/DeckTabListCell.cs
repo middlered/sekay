@@ -62,11 +62,9 @@ class DeckTabListCell
     B16:
         if (x0 == 0) goto B21;
         _ = UnityEngine.GameObject.activeSelf;
-        // cmp w8, #0
-        // cmp w0, w9
+        // cmp w0, w1
         if (ArmCondition.EQ) goto B20;
         if (x0 == 0) goto B21;
-        // cmp w8, #0
         TailCall(UnityEngine.GameObject.SetActive);
 
     B20:

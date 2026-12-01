@@ -11,7 +11,7 @@ class CombinationPartyNameLottery
 
     public PartyNameLotteryResult Get(PartyNameLotteryResult current)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -30,7 +30,7 @@ class CombinationPartyNameLottery
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B17;
         UnresolvedCall();
-        if (x20 == 0) goto B10;
+        if (x20 == 0) goto B21;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -38,20 +38,16 @@ class CombinationPartyNameLottery
         if (x19 == 0) goto B17;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         UnityEngine.Random.Range(/* … */);
-        // cmp w0, w21
-        if (ArmCondition.NE) goto B12;
+        // cmp w0, w20
+        if (ArmCondition.NE) goto B11;
 
     B7:
         // cmp w8, #1
-        if (ArmCondition.LE) goto B11;
+        if (ArmCondition.LE) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
         UnityEngine.Random.Range(/* … */);
-        // cmp w0, w21
+        // cmp w0, w20
         if (ArmCondition.EQ) goto B7;
-        goto B12;
-
-    B10:
-        goto B16;
 
     B11:
 
@@ -65,6 +61,9 @@ class CombinationPartyNameLottery
         UnresolvedCall();
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B17;
+        goto B16;
+
+    B21:
 
     B16:
         UnresolvedCall();

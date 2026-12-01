@@ -17,10 +17,10 @@ class SoloLiveScoreSummary
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Generated implementations: 3, 784 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,13 +31,13 @@ class SoloLiveScoreSummary
 
     public UniTask PlayGaugeAnimation(CancellationToken ct)
     {
-        // Async MoveNext: 1032 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 988 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.Result.SoloLiveResultScoreGauge.EaseToTotalScore x1
-        // Generated implementations: 2, 1044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1000 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -48,15 +48,15 @@ class SoloLiveScoreSummary
 
     public UniTask PlayStartAnimation(CancellationToken ct)
     {
-        // Async MoveNext: 1044 bytes, 61 blocks, 28 conditional branches.
+        // Async MoveNext: 1000 bytes, 58 blocks, 25 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1056 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1012 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

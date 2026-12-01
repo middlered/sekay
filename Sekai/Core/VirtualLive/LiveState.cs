@@ -5,13 +5,13 @@ class LiveState
 {
     static LiveState()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
@@ -19,16 +19,16 @@ class LiveState
 
     public LiveState(LiveData liveData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.VirtualLive.StateBase>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B5;
         if (x8 == 0) goto B5;
@@ -41,7 +41,7 @@ class LiveState
 
     private void BindingAction(List<PlayableDirector> playableDirectors)
     {
-        // Generated implementations: 26, 3364 bytes total.
+        // Generated implementations: 26, 3368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -120,12 +120,12 @@ class LiveState
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B927;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B1153;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B1153:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -134,7 +134,7 @@ class LiveState
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B931;
+        if (x0 == 0) goto B933;
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
         if (x0 == 0) goto B930;
         // cmp w11, w10
@@ -143,12 +143,12 @@ class LiveState
         if (ArmCondition.NE) goto B930;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B17;
-        if (x22 != 0) goto B21;
+        if (x22 != 0) goto B1154;
         goto B18;
 
     B17:
         UnresolvedCall();
-        if (x22 != 0) goto B21;
+        if (x22 != 0) goto B1154;
 
     B18:
         if (w9 != 0) goto B20;
@@ -159,24 +159,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B1154:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B932;
-        if (x9 == 0) goto B26;
+        if (x0 == 0) goto B931;
+        if (x9 == 0) goto B1155;
 
     B24:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B27;
         if (ArmCondition.NE) goto B24;
 
-    B26:
+    B1155:
         UnresolvedCall();
-        goto B28;
+        goto B1156;
 
     B27:
 
-    B28:
-        CallIndirect(x8);
+    B1156:
+        CallIndirect(x9);
         if (x0 != 0) goto B31;
 
     B29:
@@ -222,12 +222,12 @@ class LiveState
         if (x0 == 0) goto B768;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (w8 == 0) goto B49;
-        if (x22 != 0) goto B53;
+        if (x22 != 0) goto B1157;
         goto B50;
 
     B49:
         UnresolvedCall();
-        if (x22 != 0) goto B53;
+        if (x22 != 0) goto B1157;
 
     B50:
         if (w9 != 0) goto B52;
@@ -238,24 +238,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B53:
+    B1157:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B766;
-        if (x9 == 0) goto B58;
+        if (x9 == 0) goto B1158;
 
     B56:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B59;
         if (ArmCondition.NE) goto B56;
 
-    B58:
+    B1158:
         UnresolvedCall();
-        goto B60;
+        goto B1159;
 
     B59:
 
-    B60:
-        CallIndirect(x8);
+    B1159:
+        CallIndirect(x9);
         if (x0 == 0) goto B81;
 
     B61:
@@ -275,7 +275,7 @@ class LiveState
     B67:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B82;
-        if (x21 == 0) goto B95;
+        if (x21 == 0) goto B97;
         if (x9 == 0) goto B73;
 
     B71:
@@ -291,7 +291,7 @@ class LiveState
 
     B75:
         CallIndirect(x8);
-        if (x0 == 0) goto B96;
+        if (x0 == 0) goto B95;
         if (x8 == 0) goto B94;
         // cmp w12, w11
         if (ArmCondition.LO) goto B94;
@@ -301,7 +301,7 @@ class LiveState
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B97;
+        if (x21 == 0) goto B96;
         LivePerformance.JumpTimeBehaviour.Setup(/* … */);
         if (x21 != 0) goto B61;
 
@@ -391,7 +391,7 @@ class LiveState
         CallIndirect(x8);
 
     B118:
-        if (x0 != 0) goto B933;
+        if (x0 != 0) goto B932;
         // cmp w22, #0xa
         if (ArmCondition.EQ) goto B121;
         if (w22 != 0) goto B927;
@@ -399,12 +399,12 @@ class LiveState
     B121:
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B124;
-        if (x22 != 0) goto B128;
+        if (x22 != 0) goto B1160;
         goto B125;
 
     B124:
         UnresolvedCall();
-        if (x22 != 0) goto B128;
+        if (x22 != 0) goto B1160;
 
     B125:
         if (w9 != 0) goto B127;
@@ -415,24 +415,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B128:
+    B1160:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B934;
-        if (x9 == 0) goto B133;
+        if (x0 == 0) goto B935;
+        if (x9 == 0) goto B1161;
 
     B131:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B134;
         if (ArmCondition.NE) goto B131;
 
-    B133:
+    B1161:
         UnresolvedCall();
-        goto B135;
+        goto B1162;
 
     B134:
 
-    B135:
-        CallIndirect(x8);
+    B1162:
+        CallIndirect(x9);
         if (x0 != 0) goto B138;
 
     B136:
@@ -478,12 +478,12 @@ class LiveState
         if (x0 == 0) goto B772;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (w8 == 0) goto B156;
-        if (x22 != 0) goto B160;
+        if (x22 != 0) goto B1163;
         goto B157;
 
     B156:
         UnresolvedCall();
-        if (x22 != 0) goto B160;
+        if (x22 != 0) goto B1163;
 
     B157:
         if (w9 != 0) goto B159;
@@ -494,24 +494,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B160:
+    B1163:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B770;
-        if (x9 == 0) goto B165;
+        if (x9 == 0) goto B1164;
 
     B163:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B166;
         if (ArmCondition.NE) goto B163;
 
-    B165:
+    B1164:
         UnresolvedCall();
-        goto B167;
+        goto B1165;
 
     B166:
 
-    B167:
-        CallIndirect(x8);
+    B1165:
+        CallIndirect(x9);
         if (x0 == 0) goto B188;
 
     B168:
@@ -531,7 +531,7 @@ class LiveState
     B174:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B189;
-        if (x21 == 0) goto B202;
+        if (x21 == 0) goto B203;
         if (x9 == 0) goto B180;
 
     B178:
@@ -547,7 +547,7 @@ class LiveState
 
     B182:
         CallIndirect(x8);
-        if (x0 == 0) goto B203;
+        if (x0 == 0) goto B202;
         if (x8 == 0) goto B201;
         // cmp w12, w11
         if (ArmCondition.LO) goto B201;
@@ -647,7 +647,7 @@ class LiveState
         CallIndirect(x8);
 
     B225:
-        if (x0 != 0) goto B935;
+        if (x0 != 0) goto B934;
         // cmp w22, #0x11
         if (ArmCondition.EQ) goto B228;
         if (w22 != 0) goto B927;
@@ -655,12 +655,12 @@ class LiveState
     B228:
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B231;
-        if (x22 != 0) goto B235;
+        if (x22 != 0) goto B1166;
         goto B232;
 
     B231:
         UnresolvedCall();
-        if (x22 != 0) goto B235;
+        if (x22 != 0) goto B1166;
 
     B232:
         if (w9 != 0) goto B234;
@@ -671,24 +671,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B235:
+    B1166:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B936;
-        if (x9 == 0) goto B240;
+        if (x9 == 0) goto B1167;
 
     B238:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B241;
         if (ArmCondition.NE) goto B238;
 
-    B240:
+    B1167:
         UnresolvedCall();
-        goto B242;
+        goto B1168;
 
     B241:
 
-    B242:
-        CallIndirect(x8);
+    B1168:
+        CallIndirect(x9);
         if (x0 != 0) goto B245;
 
     B243:
@@ -734,12 +734,12 @@ class LiveState
         if (x0 == 0) goto B776;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (w8 == 0) goto B263;
-        if (x22 != 0) goto B267;
+        if (x22 != 0) goto B1169;
         goto B264;
 
     B263:
         UnresolvedCall();
-        if (x22 != 0) goto B267;
+        if (x22 != 0) goto B1169;
 
     B264:
         if (w9 != 0) goto B266;
@@ -750,24 +750,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B267:
+    B1169:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B774;
-        if (x9 == 0) goto B272;
+        if (x9 == 0) goto B1170;
 
     B270:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B273;
         if (ArmCondition.NE) goto B270;
 
-    B272:
+    B1170:
         UnresolvedCall();
-        goto B274;
+        goto B1171;
 
     B273:
 
-    B274:
-        CallIndirect(x8);
+    B1171:
+        CallIndirect(x9);
         if (x0 == 0) goto B295;
 
     B275:
@@ -787,7 +787,7 @@ class LiveState
     B281:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B296;
-        if (x21 == 0) goto B309;
+        if (x21 == 0) goto B310;
         if (x9 == 0) goto B287;
 
     B285:
@@ -803,7 +803,7 @@ class LiveState
 
     B289:
         CallIndirect(x8);
-        if (x0 == 0) goto B310;
+        if (x0 == 0) goto B309;
         if (x8 == 0) goto B308;
         // cmp w12, w11
         if (ArmCondition.LO) goto B308;
@@ -911,12 +911,12 @@ class LiveState
     B335:
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B338;
-        if (x22 != 0) goto B342;
+        if (x22 != 0) goto B1172;
         goto B339;
 
     B338:
         UnresolvedCall();
-        if (x22 != 0) goto B342;
+        if (x22 != 0) goto B1172;
 
     B339:
         if (w9 != 0) goto B341;
@@ -927,24 +927,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B342:
+    B1172:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B938;
-        if (x9 == 0) goto B347;
+        if (x9 == 0) goto B1173;
 
     B345:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B348;
         if (ArmCondition.NE) goto B345;
 
-    B347:
+    B1173:
         UnresolvedCall();
-        goto B349;
+        goto B1174;
 
     B348:
 
-    B349:
-        CallIndirect(x8);
+    B1174:
+        CallIndirect(x9);
         if (x0 != 0) goto B352;
 
     B350:
@@ -990,12 +990,12 @@ class LiveState
         if (x0 == 0) goto B780;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (w8 == 0) goto B370;
-        if (x22 != 0) goto B374;
+        if (x22 != 0) goto B1175;
         goto B371;
 
     B370:
         UnresolvedCall();
-        if (x22 != 0) goto B374;
+        if (x22 != 0) goto B1175;
 
     B371:
         if (w9 != 0) goto B373;
@@ -1006,24 +1006,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B374:
+    B1175:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B778;
-        if (x9 == 0) goto B379;
+        if (x9 == 0) goto B1176;
 
     B377:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B380;
         if (ArmCondition.NE) goto B377;
 
-    B379:
+    B1176:
         UnresolvedCall();
-        goto B381;
+        goto B1177;
 
     B380:
 
-    B381:
-        CallIndirect(x8);
+    B1177:
+        CallIndirect(x9);
         if (x0 == 0) goto B402;
 
     B382:
@@ -1043,7 +1043,7 @@ class LiveState
     B388:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B403;
-        if (x21 == 0) goto B416;
+        if (x21 == 0) goto B417;
         if (x9 == 0) goto B394;
 
     B392:
@@ -1059,7 +1059,7 @@ class LiveState
 
     B396:
         CallIndirect(x8);
-        if (x0 == 0) goto B417;
+        if (x0 == 0) goto B416;
         if (x8 == 0) goto B415;
         // cmp w12, w11
         if (ArmCondition.LO) goto B415;
@@ -1167,12 +1167,12 @@ class LiveState
     B442:
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B445;
-        if (x22 != 0) goto B449;
+        if (x22 != 0) goto B1178;
         goto B446;
 
     B445:
         UnresolvedCall();
-        if (x22 != 0) goto B449;
+        if (x22 != 0) goto B1178;
 
     B446:
         if (w9 != 0) goto B448;
@@ -1183,24 +1183,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B449:
+    B1178:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B940;
-        if (x9 == 0) goto B454;
+        if (x0 == 0) goto B941;
+        if (x9 == 0) goto B1179;
 
     B452:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B455;
         if (ArmCondition.NE) goto B452;
 
-    B454:
+    B1179:
         UnresolvedCall();
-        goto B456;
+        goto B1180;
 
     B455:
 
-    B456:
-        CallIndirect(x8);
+    B1180:
+        CallIndirect(x9);
         if (x0 != 0) goto B459;
 
     B457:
@@ -1246,12 +1246,12 @@ class LiveState
         if (x0 == 0) goto B783;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (w8 == 0) goto B477;
-        if (x22 != 0) goto B481;
+        if (x22 != 0) goto B1181;
         goto B478;
 
     B477:
         UnresolvedCall();
-        if (x22 != 0) goto B481;
+        if (x22 != 0) goto B1181;
 
     B478:
         if (w9 != 0) goto B480;
@@ -1262,24 +1262,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B481:
+    B1181:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B784;
-        if (x9 == 0) goto B486;
+        if (x9 == 0) goto B1182;
 
     B484:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B487;
         if (ArmCondition.NE) goto B484;
 
-    B486:
+    B1182:
         UnresolvedCall();
-        goto B488;
+        goto B1183;
 
     B487:
 
-    B488:
-        CallIndirect(x8);
+    B1183:
+        CallIndirect(x9);
         if (x0 == 0) goto B509;
 
     B489:
@@ -1299,7 +1299,7 @@ class LiveState
     B495:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B510;
-        if (x21 == 0) goto B523;
+        if (x21 == 0) goto B524;
         if (x9 == 0) goto B501;
 
     B499:
@@ -1315,7 +1315,7 @@ class LiveState
 
     B503:
         CallIndirect(x8);
-        if (x0 == 0) goto B524;
+        if (x0 == 0) goto B523;
         if (x8 == 0) goto B522;
         // cmp w12, w11
         if (ArmCondition.LO) goto B522;
@@ -1412,7 +1412,7 @@ class LiveState
         CallIndirect(x8);
 
     B545:
-        if (x0 != 0) goto B941;
+        if (x0 != 0) goto B940;
         // cmp w22, #0x26
         if (ArmCondition.EQ) goto B548;
         if (w22 != 0) goto B927;
@@ -1420,12 +1420,12 @@ class LiveState
     B548:
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B551;
-        if (x22 != 0) goto B555;
+        if (x22 != 0) goto B1184;
         goto B552;
 
     B551:
         UnresolvedCall();
-        if (x22 != 0) goto B555;
+        if (x22 != 0) goto B1184;
 
     B552:
         if (w9 != 0) goto B554;
@@ -1436,24 +1436,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B555:
+    B1184:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B942;
-        if (x9 == 0) goto B560;
+        if (x9 == 0) goto B1185;
 
     B558:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B561;
         if (ArmCondition.NE) goto B558;
 
-    B560:
+    B1185:
         UnresolvedCall();
-        goto B562;
+        goto B1186;
 
     B561:
 
-    B562:
-        CallIndirect(x8);
+    B1186:
+        CallIndirect(x9);
         if (x0 != 0) goto B565;
 
     B563:
@@ -1499,12 +1499,12 @@ class LiveState
         if (x0 == 0) goto B787;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (w8 == 0) goto B583;
-        if (x22 != 0) goto B587;
+        if (x22 != 0) goto B1187;
         goto B584;
 
     B583:
         UnresolvedCall();
-        if (x22 != 0) goto B587;
+        if (x22 != 0) goto B1187;
 
     B584:
         if (w9 != 0) goto B586;
@@ -1515,24 +1515,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B587:
+    B1187:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B788;
-        if (x9 == 0) goto B592;
+        if (x9 == 0) goto B1188;
 
     B590:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B593;
         if (ArmCondition.NE) goto B590;
 
-    B592:
+    B1188:
         UnresolvedCall();
-        goto B594;
+        goto B1189;
 
     B593:
 
-    B594:
-        CallIndirect(x8);
+    B1189:
+        CallIndirect(x9);
         if (x0 == 0) goto B615;
 
     B595:
@@ -1552,7 +1552,7 @@ class LiveState
     B601:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B616;
-        if (x21 == 0) goto B629;
+        if (x21 == 0) goto B630;
         if (x9 == 0) goto B607;
 
     B605:
@@ -1568,7 +1568,7 @@ class LiveState
 
     B609:
         CallIndirect(x8);
-        if (x0 == 0) goto B630;
+        if (x0 == 0) goto B629;
         if (x8 == 0) goto B628;
         // cmp w12, w11
         if (ArmCondition.LO) goto B628;
@@ -1673,12 +1673,12 @@ class LiveState
     B654:
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B1034;
-        if (x22 != 0) goto B661;
+        if (x22 != 0) goto B1190;
         goto B658;
 
     B1034:
         UnresolvedCall();
-        if (x22 != 0) goto B661;
+        if (x22 != 0) goto B1190;
 
     B658:
         if (w9 != 0) goto B660;
@@ -1689,24 +1689,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B661:
+    B1190:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B944;
-        if (x9 == 0) goto B666;
+        if (x9 == 0) goto B1191;
 
     B664:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B667;
         if (ArmCondition.NE) goto B664;
 
-    B666:
+    B1191:
         UnresolvedCall();
-        goto B668;
+        goto B1192;
 
     B667:
 
-    B668:
-        CallIndirect(x8);
+    B1192:
+        CallIndirect(x9);
         if (x0 != 0) goto B671;
 
     B669:
@@ -1752,12 +1752,12 @@ class LiveState
         if (x0 == 0) goto B791;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (w8 == 0) goto B1039;
-        if (x22 != 0) goto B1043;
+        if (x22 != 0) goto B1193;
         goto B1040;
 
     B1039:
         UnresolvedCall();
-        if (x22 != 0) goto B1043;
+        if (x22 != 0) goto B1193;
 
     B1040:
         if (w9 != 0) goto B1042;
@@ -1768,24 +1768,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B1043:
+    B1193:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B792;
-        if (x9 == 0) goto B1048;
+        if (x9 == 0) goto B1194;
 
     B1046:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B1049;
         if (ArmCondition.NE) goto B1046;
 
-    B1048:
+    B1194:
         UnresolvedCall();
-        goto B1050;
+        goto B1195;
 
     B1049:
 
-    B1050:
-        CallIndirect(x8);
+    B1195:
+        CallIndirect(x9);
         if (x0 == 0) goto B1072;
 
     B1051:
@@ -1815,17 +1815,17 @@ class LiveState
 
     B1063:
         UnresolvedCall();
-        goto B1065;
+        goto B1196;
 
     B1064:
 
-    B1065:
+    B1196:
         CallIndirect(x8);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B1087;
+        CallConstructor<Core.VirtualLive.LiveState.<>c__DisplayClass22_0>(/* … */);
+        if (x21 == 0) goto B1088;
         UnresolvedCall();
-        if (x22 == 0) goto B1088;
+        if (x22 == 0) goto B1087;
         if (x8 == 0) goto B1085;
         // cmp w12, w11
         if (ArmCondition.LO) goto B1085;
@@ -1939,12 +1939,12 @@ class LiveState
     B1116:
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B689;
-        if (x21 != 0) goto B693;
+        if (x21 != 0) goto B1197;
         goto B690;
 
     B689:
         UnresolvedCall();
-        if (x21 != 0) goto B693;
+        if (x21 != 0) goto B1197;
 
     B690:
         if (w9 != 0) goto B692;
@@ -1955,24 +1955,24 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B693:
+    B1197:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B945;
-        if (x9 == 0) goto B698;
+        if (x9 == 0) goto B1198;
 
     B696:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B699;
         if (ArmCondition.NE) goto B696;
 
-    B698:
+    B1198:
         UnresolvedCall();
-        goto B700;
+        goto B1199;
 
     B699:
 
-    B700:
-        CallIndirect(x8);
+    B1199:
+        CallIndirect(x9);
         if (x0 == 0) goto B1123;
 
     B701:
@@ -2610,37 +2610,37 @@ class LiveState
     B11:
         Core.VirtualLive.LiveState.ExecutePerformance(/* … */);
         if (x8 == 0) goto B28;
-        if (w9 == 0) goto B17;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B17;
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
         Core.VirtualLive.AvatarManager.UpdateRhythm(/* … */);
-        if (x0 != 0) goto B20;
-        goto B28;
+        goto B32;
 
     B17:
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
         Core.VirtualLive.AvatarManager.UpdateRhythm(/* … */);
-        if (x0 == 0) goto B28;
 
-    B20:
+    B32:
+        if (x0 == 0) goto B28;
         CallIndirect(x9);
         if (x0 == 0) goto B28;
-        if (x9 == 0) goto B25;
+        if (x9 == 0) goto B34;
 
     B23:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B26;
         if (ArmCondition.NE) goto B23;
 
-    B25:
+    B34:
         UnresolvedCall();
-        goto B27;
+        goto B35;
 
     B26:
 
-    B27:
-        CallIndirect(x8);
+    B35:
+        CallIndirect(x9);
         return;
 
     B28:
@@ -2649,49 +2649,49 @@ class LiveState
 
     private void ExecuteAmbientLightEvent(AmbientLightEvent ambientLightEvent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B22;
-        if ((w8 & (1UL << 31)) != 0) goto B11;
+    B23:
+        if (x20 == 0) goto B22;
+        if ((w8 & (1UL << 31)) != 0) goto B25;
         if (x0 == 0) goto B22;
         CallIndirect(x9);
         if (x0 == 0) goto B22;
-        if (x9 == 0) goto B10;
-
-    B8:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
-        if (ArmCondition.NE) goto B8;
-
-    B10:
-        UnresolvedCall();
-        goto B19;
-
-    B11:
-        if (x0 == 0) goto B22;
-        CallIndirect(x9);
-        if (x0 == 0) goto B22;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B24;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B18;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B24:
         UnresolvedCall();
-        goto B21;
+        goto B32;
+
+    B25:
+        if (x0 == 0) goto B22;
+        CallIndirect(x9);
+        if (x0 == 0) goto B22;
+        if (x9 == 0) goto B31;
+
+    B29:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.NE) goto B29;
+
+    B31:
+        UnresolvedCall();
+        goto B33;
 
     B18:
 
-    B19:
+    B32:
         TailJumpIndirect(x3);
 
     B20:
 
-    B21:
+    B33:
         TailJumpIndirect(x2);
 
     B22:
@@ -2745,44 +2745,44 @@ class LiveState
         Core.VirtualLive.LiveState.GetEventDurationTime(/* … */);
         Core.VirtualLive.LiveState.GetEventOffsetTime(/* … */);
         if (x19 == 0) goto B22;
-        if ((w8 & (1UL << 31)) != 0) goto B11;
+        if ((w8 & (1UL << 31)) != 0) goto B24;
         if (x0 == 0) goto B22;
         CallIndirect(x9);
         if (x0 == 0) goto B22;
-        if (x9 == 0) goto B10;
-
-    B8:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
-        if (ArmCondition.NE) goto B8;
-
-    B10:
-        UnresolvedCall();
-        goto B19;
-
-    B11:
-        if (x0 == 0) goto B22;
-        CallIndirect(x9);
-        if (x0 == 0) goto B22;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B23;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B18;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B23:
         UnresolvedCall();
-        goto B21;
+        goto B31;
+
+    B24:
+        if (x0 == 0) goto B22;
+        CallIndirect(x9);
+        if (x0 == 0) goto B22;
+        if (x9 == 0) goto B30;
+
+    B28:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.NE) goto B28;
+
+    B30:
+        UnresolvedCall();
+        goto B32;
 
     B18:
 
-    B19:
+    B31:
         TailJumpIndirect(x4);
 
     B20:
 
-    B21:
+    B32:
         TailJumpIndirect(x3);
 
     B22:
@@ -2798,20 +2798,20 @@ class LiveState
         if (x0 == 0) goto B11;
         CallIndirect(x9);
         if (x0 == 0) goto B11;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B13;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B13:
         UnresolvedCall();
-        goto B10;
+        goto B14;
 
     B9:
 
-    B10:
+    B14:
         TailJumpIndirect(x4);
 
     B11:
@@ -2826,22 +2826,22 @@ class LiveState
     B2:
         if (x0 == 0) goto B12;
         CallIndirect(x9);
-        if (x20 == 0) goto B12;
+        if (x19 == 0) goto B12;
         if (x0 == 0) goto B12;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B15;
 
     B7:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B10;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B15:
         UnresolvedCall();
-        goto B11;
+        goto B16;
 
     B10:
 
-    B11:
+    B16:
         TailJumpIndirect(x2);
 
     B12:
@@ -2887,7 +2887,7 @@ class LiveState
 
     B2:
         if (x8 == 0) goto B47;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B4:
         return;
@@ -3073,42 +3073,42 @@ class LiveState
 
     B2:
         if (x19 == 0) goto B30;
-        if ((w8 & (1UL << 31)) != 0) goto B13;
+        if ((w8 & (1UL << 31)) != 0) goto B32;
         if (x0 == 0) goto B30;
         CallIndirect(x9);
         if (x0 == 0) goto B30;
         CallIndirect(x9);
         if (x0 == 0) goto B30;
-        if (x9 == 0) goto B11;
-
-    B9:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B20;
-        if (ArmCondition.NE) goto B9;
-
-    B11:
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x20 != 0) goto B21;
-        goto B30;
-
-    B13:
-        if (x0 == 0) goto B30;
-        CallIndirect(x9);
-        if (x0 == 0) goto B30;
-        if (x9 == 0) goto B19;
+        if (x9 == 0) goto B31;
 
     B17:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B28;
+        if (ArmCondition.EQ) goto B39;
         if (ArmCondition.NE) goto B17;
 
-    B19:
+    B31:
         UnresolvedCall();
-        goto B29;
+        CallIndirect(x9);
+        if (x20 != 0) goto B21;
+        goto B30;
 
-    B20:
-        CallIndirect(x8);
+    B32:
+        if (x0 == 0) goto B30;
+        CallIndirect(x9);
+        if (x0 == 0) goto B30;
+        if (x9 == 0) goto B38;
+
+    B36:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B28;
+        if (ArmCondition.NE) goto B36;
+
+    B38:
+        UnresolvedCall();
+        goto B40;
+
+    B39:
+        CallIndirect(x9);
         if (x20 == 0) goto B30;
 
     B21:
@@ -3130,7 +3130,7 @@ class LiveState
 
     B28:
 
-    B29:
+    B40:
         TailJumpIndirect(x4);
 
     B30:
@@ -3157,39 +3157,41 @@ class LiveState
         if (x0 == 0) goto B29;
         CallIndirect(x9);
         if (x0 == 0) goto B29;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B31;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B33;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B31:
         UnresolvedCall();
-        goto B10;
+        CallIndirect(x9);
+        if (x0 != 0) goto B11;
+        goto B29;
 
-    B9:
-
-    B10:
-        CallIndirect(x8);
-        if (x0 == 0) goto B29;
+    B33:
         CallIndirect(x9);
         if (x0 == 0) goto B29;
-        if (x9 == 0) goto B16;
+
+    B11:
+        CallIndirect(x9);
+        if (x0 == 0) goto B29;
+        if (x9 == 0) goto B35;
 
     B14:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B35:
         UnresolvedCall();
-        goto B18;
+        goto B36;
 
     B17:
 
-    B18:
-        CallIndirect(x8);
+    B36:
+        CallIndirect(x9);
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         Core.VirtualLive.AvatarManager.UpdateVirtualLiveGayaNormal(/* … */);
@@ -3219,23 +3221,24 @@ class LiveState
         if (x0 == 0) goto B12;
         CallIndirect(x9);
         if (x0 == 0) goto B12;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B14;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B14:
         UnresolvedCall();
-        goto B10;
-
-    B9:
-
-    B10:
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B12;
+
+    B11:
         TailCall(Sekai.Core.VirtualLive.LivePerformanceManager.TryChangeSekai);
+
+    B15:
+        CallIndirect(x9);
+        if (x0 != 0) goto B11;
 
     B12:
         UnresolvedCall();
@@ -3339,15 +3342,14 @@ class LiveState
         CallIndirect(x8);
         if (x20 == 0) goto B41;
 
-    B39:
+    B42:
         // fcmp s9, s1
-        UnresolvedCall();
         Live.MusicScore.GetTimeFromBar(/* … */);
         return Result();
 
     B40:
         CallIndirect(x8);
-        if (x20 != 0) goto B39;
+        if (x20 != 0) goto B42;
 
     B41:
         UnresolvedCall();
@@ -3405,7 +3407,7 @@ class LiveState
 
     public void Init(long timeMs, LivePerformanceManager livePerformanceManager)
     {
-        // Generated implementations: 9, 284 bytes total.
+        // Generated implementations: 9, 248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -3453,101 +3455,97 @@ class LiveState
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B234;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
     B5:
         TimeUtility.GetCurrentTimestamp(/* … */);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B234;
         CallIndirect(x9);
-        if (x0 == 0) goto B58;
-        if (x9 == 0) goto B11;
+        if (x0 == 0) goto B234;
+        if (x9 == 0) goto B245;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B246;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B245:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x8 != 0) goto B14;
-        goto B58;
+        CallIndirect(x9);
+        if (x8 != 0) goto B247;
+        goto B234;
 
-    B13:
-        CallIndirect(x8);
-        if (x8 == 0) goto B58;
+    B246:
+        CallIndirect(x9);
+        if (x8 == 0) goto B234;
 
-    B14:
-        if (w9 != 0) goto B17;
-        if (x0 == 0) goto B58;
+    B247:
+        if ((w9 & (1UL << 0)) != 0) goto B248;
+        if (x0 == 0) goto B234;
         Core.VirtualLive.LivePerformanceData.GetPerformanceArray(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B234;
 
-    B17:
+    B248:
 
     B18:
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B234;
         // cmp w24, w8
         if (ArmCondition.GE) goto B59;
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
-        if (x20 == 0) goto B58;
+        if (x20 == 0) goto B234;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
-        if (x8 == 0) goto B58;
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B234;
+        if (x8 == 0) goto B234;
         // cmp w24, w9
-        if (ArmCondition.HS) goto B234;
+        if (ArmCondition.HS) goto B304;
         if (w8 != 0) goto B26;
         UnresolvedCall();
 
     B26:
-        if (x21 == 0) goto B58;
+        if (x21 == 0) goto B234;
         System.String.EndsWith(/* … */);
         if (w0 == 0) goto B39;
-        if (x8 == 0) goto B58;
-        if (x9 == 0) goto B58;
-        if (x8 == 0) goto B58;
-        if (w8 != 0) goto B33;
-        UnresolvedCall();
-
-    B33:
+        if (x8 == 0) goto B234;
+        if (x9 == 0) goto B234;
+        if (x8 == 0) goto B234;
+        if (w9 == 0) goto B259;
         AssetBundleNames.GetVirtualLiveTimelinelName(/* … */);
-        if (w8 != 0) goto B35;
+        if (w9 == 0) goto B260;
+
+    B252:
+        if (w9 != 0) goto B254;
         UnresolvedCall();
 
-    B35:
-        if (w8 != 0) goto B37;
-        UnresolvedCall();
-
-    B37:
+    B254:
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x20 == 0) goto B58;
+        if (x20 == 0) goto B234;
         UnityEngine.Playables.PlayableDirector.set_playableAsset(/* … */);
-        goto B40;
+        goto B255;
 
     B39:
-        if (x20 == 0) goto B58;
+        if (x20 == 0) goto B234;
 
-    B40:
+    B255:
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
-        if (w8 == 0) goto B43;
+        if (w9 == 0) goto B257;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B44;
         goto B52;
 
-    B43:
+    B257:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B52;
 
     B44:
-        if (x8 == 0) goto B58;
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B234;
+        if (x8 == 0) goto B234;
         // cmp w24, w9
-        if (ArmCondition.HS) goto B234;
+        if (ArmCondition.HS) goto B304;
         if (w8 != 0) goto B49;
         UnresolvedCall();
 
@@ -3561,84 +3559,91 @@ class LiveState
 
     B52:
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B234;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B234;
         Live.LiveEffectTimelineManager.Setup(/* … */);
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B234;
         _ = UnityEngine.Component.transform;
-        if (x21 == 0) goto B58;
+        if (x21 == 0) goto B234;
         UnityEngine.Transform.SetParent(/* … */);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B234;
         UnresolvedCall();
         if (x8 != 0) goto B18;
+        goto B234;
 
-    B58:
+    B259:
         UnresolvedCall();
+        AssetBundleNames.GetVirtualLiveTimelinelName(/* … */);
+        if (w9 != 0) goto B252;
+
+    B260:
+        UnresolvedCall();
+        goto B252;
 
     B59:
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B234;
         CallIndirect(x9);
-        if (x8 == 0) goto B58;
-        if (x9 == 0) goto B58;
-        if (x0 == 0) goto B58;
-        if (x9 == 0) goto B67;
+        if (x8 == 0) goto B234;
+        if (x9 == 0) goto B234;
+        if (x0 == 0) goto B234;
+        if (x9 == 0) goto B262;
 
     B65:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B68;
         if (ArmCondition.NE) goto B65;
 
-    B67:
+    B262:
         UnresolvedCall();
-        goto B69;
+        goto B263;
 
     B68:
 
-    B69:
-        CallIndirect(x8);
-        if (x9 == 0) goto B58;
-        if (x8 == 0) goto B58;
-        if (x0 == 0) goto B58;
+    B263:
+        CallIndirect(x9);
+        if (x9 == 0) goto B234;
+        if (x8 == 0) goto B234;
+        if (x0 == 0) goto B234;
         Core.VirtualLive.MusicVideoManager.BindObjects(/* … */);
-        if (x8 == 0) goto B58;
-        if (w8 != 0) goto B178;
-        if (x0 == 0) goto B58;
+        if (x8 == 0) goto B234;
+        if ((w8 & (1UL << 0)) != 0) goto B178;
+        if (x0 == 0) goto B234;
         CallIndirect(x9);
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B78;
-        if (x22 != 0) goto B82;
-        goto B79;
+        if (w9 == 0) goto B267;
+        if (x21 != 0) goto B271;
+        goto B268;
 
-    B78:
+    B267:
         UnresolvedCall();
-        if (x22 != 0) goto B82;
+        if (x21 != 0) goto B271;
 
-    B79:
-        if (w9 != 0) goto B81;
+    B268:
+        if (w10 != 0) goto B270;
         UnresolvedCall();
 
-    B81:
+    B270:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B82:
+    B271:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B85;
-        if (x22 != 0) goto B89;
-        goto B86;
+        if (w8 == 0) goto B274;
+        if (x21 != 0) goto B89;
+        goto B275;
 
-    B85:
+    B274:
         UnresolvedCall();
-        if (x22 != 0) goto B89;
+        if (x21 != 0) goto B89;
 
-    B86:
-        if (w9 != 0) goto B88;
+    B275:
+        if (w9 != 0) goto B276;
         UnresolvedCall();
 
-    B88:
+    B276:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -3646,7 +3651,7 @@ class LiveState
     B89:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B58;
+        if (x20 == 0) goto B234;
         if (x9 == 0) goto B94;
 
     B92:
@@ -3662,7 +3667,7 @@ class LiveState
 
     B96:
         CallIndirect(x8);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B234;
         CallIndirect(x9);
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B100;
@@ -3704,7 +3709,7 @@ class LiveState
     B111:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B58;
+        if (x20 == 0) goto B234;
         if (x9 == 0) goto B116;
 
     B114:
@@ -3720,49 +3725,49 @@ class LiveState
 
     B118:
         CallIndirect(x8);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B234;
         CallIndirect(x9);
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B122;
-        if (x22 != 0) goto B126;
-        goto B123;
+        if (w8 == 0) goto B278;
+        if (x1 != 0) goto B281;
+        goto B279;
 
-    B122:
+    B278:
         UnresolvedCall();
-        if (x22 != 0) goto B126;
+        if (x1 != 0) goto B281;
 
-    B123:
-        if (w9 != 0) goto B125;
+    B279:
+        if (w9 != 0) goto B280;
         UnresolvedCall();
 
-    B125:
+    B280:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B126:
+    B281:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B129;
-        if (x22 != 0) goto B133;
-        goto B130;
+        if (w8 == 0) goto B283;
+        if (x1 != 0) goto B286;
+        goto B284;
 
-    B129:
+    B283:
         UnresolvedCall();
-        if (x22 != 0) goto B133;
+        if (x1 != 0) goto B286;
 
-    B130:
-        if (w9 != 0) goto B132;
+    B284:
+        if (w9 != 0) goto B285;
         UnresolvedCall();
 
-    B132:
+    B285:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B133:
+    B286:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B58;
+        if (x20 == 0) goto B234;
         if (x9 == 0) goto B138;
 
     B136:
@@ -3778,49 +3783,49 @@ class LiveState
 
     B140:
         CallIndirect(x8);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B234;
         CallIndirect(x9);
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B144;
-        if (x22 != 0) goto B148;
-        goto B145;
+        if (w8 == 0) goto B288;
+        if (x1 != 0) goto B291;
+        goto B289;
 
-    B144:
+    B288:
         UnresolvedCall();
-        if (x22 != 0) goto B148;
+        if (x1 != 0) goto B291;
 
-    B145:
-        if (w9 != 0) goto B147;
+    B289:
+        if (w9 != 0) goto B290;
         UnresolvedCall();
 
-    B147:
+    B290:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B148:
+    B291:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B151;
-        if (x22 != 0) goto B155;
-        goto B152;
+        if (w8 == 0) goto B293;
+        if (x1 != 0) goto B296;
+        goto B294;
 
-    B151:
+    B293:
         UnresolvedCall();
-        if (x22 != 0) goto B155;
+        if (x1 != 0) goto B296;
 
-    B152:
-        if (w9 != 0) goto B154;
+    B294:
+        if (w9 != 0) goto B295;
         UnresolvedCall();
 
-    B154:
+    B295:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B155:
+    B296:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B58;
+        if (x20 == 0) goto B234;
         if (x9 == 0) goto B160;
 
     B158:
@@ -3836,22 +3841,22 @@ class LiveState
 
     B162:
         CallIndirect(x8);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B234;
         CallIndirect(x9);
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B166;
-        if (x22 != 0) goto B170;
-        goto B167;
+        if (w8 == 0) goto B298;
+        if (x21 != 0) goto B170;
+        goto B299;
 
-    B166:
+    B298:
         UnresolvedCall();
-        if (x22 != 0) goto B170;
+        if (x21 != 0) goto B170;
 
-    B167:
-        if (w9 != 0) goto B169;
+    B299:
+        if (w9 != 0) goto B300;
         UnresolvedCall();
 
-    B169:
+    B300:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -3859,7 +3864,7 @@ class LiveState
     B170:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B58;
+        if (x20 == 0) goto B234;
         if (x9 == 0) goto B175;
 
     B173:
@@ -3877,22 +3882,22 @@ class LiveState
         CallIndirect(x8);
 
     B178:
-        if (x8 == 0) goto B58;
-        if (x9 == 0) goto B58;
-        if (x9 == 0) goto B58;
-        if (x0 == 0) goto B58;
+        if (x8 == 0) goto B234;
+        if (x9 == 0) goto B234;
+        if (x9 == 0) goto B234;
+        if (x0 == 0) goto B234;
         Core.VirtualLive.AvatarManager.RelayoutStage(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B58;
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B234;
+        if (x8 == 0) goto B234;
         System.String.Concat(/* … */);
-        if (x20 == 0) goto B58;
+        if (x20 == 0) goto B234;
         SoundManager.PlayVRBGM(/* … */);
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B234;
         if (x8 == 0) goto B191;
-        if (x9 == 0) goto B58;
-        if (x9 == 0) goto B58;
-        if (x0 == 0) goto B58;
+        if (x9 == 0) goto B234;
+        if (x9 == 0) goto B234;
+        if (x0 == 0) goto B234;
         Core.VirtualLive.MusicPlayStack.Add(/* … */);
 
     B191:
@@ -3902,12 +3907,12 @@ class LiveState
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B194:
-        if ((w9 & (1UL << 0)) != 0) goto B197;
+        if ((w9 & (1UL << 0)) != 0) goto B302;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B198;
         goto B199;
 
-    B197:
+    B302:
         if ((w9 & (1UL << 0)) != 0) goto B199;
 
     B198:
@@ -3916,27 +3921,27 @@ class LiveState
     B199:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B58;
+        if (x20 == 0) goto B234;
         MasterDataManager.GetMasterVirtualLiveBackgroundMusic(/* … */);
         if (x0 == 0) goto B205;
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B234;
         if (x8 == 0) goto B205;
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B234;
         Core.VirtualLive.MusicPlayStack.Add(/* … */);
 
     B205:
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B234;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B207:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B215;
-        if ((w9 & (1UL << 0)) != 0) goto B211;
+        if ((w9 & (1UL << 0)) != 0) goto B303;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B212;
         goto B213;
 
-    B211:
+    B303:
         if ((w9 & (1UL << 0)) != 0) goto B213;
 
     B212:
@@ -3945,7 +3950,7 @@ class LiveState
     B213:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B235;
+        if (x20 == 0) goto B305;
         UnityEngine.Playables.PlayableDirector.set_time(/* … */);
         UnityEngine.Playables.PlayableDirector.Play(/* … */);
         goto B207;
@@ -3954,12 +3959,12 @@ class LiveState
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B216:
-        if (x8 == 0) goto B58;
-        if (x0 == 0) goto B58;
+        if (x8 == 0) goto B234;
+        if (x0 == 0) goto B234;
         Core.VirtualLive.MusicVideoManager.BindClipObjects(/* … */);
         Core.VirtualLive.LiveState.BindingAction(/* … */);
-        if (x8 == 0) goto B58;
-        if (x0 == 0) goto B58;
+        if (x8 == 0) goto B234;
+        if (x0 == 0) goto B234;
         Core.VirtualLive.AvatarManager.StartAdjustRhythm(/* … */);
         if (w8 != 0) goto B222;
         UnresolvedCall();
@@ -3967,20 +3972,20 @@ class LiveState
     B222:
         AssetBundleNames.GetVirtualLivePerformerSeBundleName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B234;
         SoundManager.IsLoadedSoundBundle(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B226;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B234;
         SoundManager.LoadSoundBundle(/* … */);
 
     B226:
-        if (x8 == 0) goto B58;
-        if (x0 == 0) goto B58;
+        if (x8 == 0) goto B234;
+        if (x0 == 0) goto B234;
         ScreenLayerVirtualLiveFrontView.SetActiveItemSelector(/* … */);
-        if (x8 == 0) goto B58;
-        if (x8 == 0) goto B58;
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B234;
+        if (x8 == 0) goto B234;
+        if (x8 == 0) goto B234;
         if (x0 == 0) goto B233;
         Core.VirtualLive.AutoOtherRoomAction.SetPlay(/* … */);
 
@@ -3990,24 +3995,25 @@ class LiveState
     B234:
         UnresolvedCall();
 
-    B235:
+    B304:
+        UnresolvedCall();
+
+    B305:
         UnresolvedCall();
         goto B239;
-        goto B238;
-        goto B238;
-
-    B238:
+        goto B239;
+        goto B239;
 
     B239:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B242;
+        if (ArmCondition.NE) goto B308;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B216;
         UnresolvedCall();
 
-    B242:
+    B308:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4032,12 +4038,12 @@ class LiveState
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -4061,19 +4067,19 @@ class LiveState
 
     B16:
         UnresolvedCall();
-        goto B18;
-        goto B18;
+        goto B23;
+        goto B23;
 
-    B18:
+    B23:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B21:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4081,7 +4087,7 @@ class LiveState
 
     public override void PreLoad(int index, LivePerformanceManager manager)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4092,16 +4098,14 @@ class LiveState
         UnresolvedCall();
         UnresolvedCall();
 
-    B42:
-        UnresolvedCall();
-        if (x20 == 0) goto B41;
-        UnresolvedCall();
+    B46:
+        Core.VirtualLive.StateBase.PreLoad(/* … */);
         if (x8 == 0) goto B41;
         if (x8 == 0) goto B41;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B49;
         UnresolvedCall();
 
-    B6:
+    B49:
         AssetBundleNames.GetLiveMusicName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B41;
@@ -4122,9 +4126,6 @@ class LiveState
         if (ArmCondition.LT) goto B23;
         goto B18;
 
-    B16:
-        // fcmp s0, s1
-
     B17:
         // cmp x22, x8
         if (ArmCondition.GE) goto B23;
@@ -4135,8 +4136,9 @@ class LiveState
         System.String.Concat(/* … */);
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B17;
-        if (x8 != 0) goto B16;
-        goto B41;
+        if (x8 == 0) goto B41;
+        // fcmp s0, s1
+        goto B17;
 
     B23:
         // cmp x9, #0
@@ -4212,12 +4214,12 @@ class LiveState
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -4242,20 +4244,20 @@ class LiveState
 
     B19:
         UnresolvedCall();
-        goto B22;
-        goto B22;
-        goto B22;
+        goto B27;
+        goto B27;
+        goto B27;
 
-    B22:
+    B27:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B25;
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B17;
         UnresolvedCall();
 
-    B25:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4276,12 +4278,12 @@ class LiveState
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -4353,12 +4355,12 @@ class LiveState
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B80:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -4384,21 +4386,21 @@ class LiveState
         if (x0 == 0) goto B56;
         CallIndirect(x9);
         if (x0 == 0) goto B56;
-        if (x9 == 0) goto B26;
+        if (x9 == 0) goto B82;
 
     B24:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B28;
+        if (ArmCondition.EQ) goto B83;
         if (ArmCondition.NE) goto B24;
 
-    B26:
+    B82:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x9 != 0) goto B29;
         goto B56;
 
-    B28:
-        CallIndirect(x8);
+    B83:
+        CallIndirect(x9);
         if (x9 == 0) goto B56;
 
     B29:
@@ -4408,41 +4410,41 @@ class LiveState
         if (x0 == 0) goto B56;
         CallIndirect(x9);
         if (x0 == 0) goto B56;
-        if (x9 == 0) goto B37;
+        if (x9 == 0) goto B85;
 
     B35:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B39;
+        if (ArmCondition.EQ) goto B86;
         if (ArmCondition.NE) goto B35;
 
-    B37:
+    B85:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B40;
         goto B56;
 
-    B39:
-        CallIndirect(x8);
+    B86:
+        CallIndirect(x9);
         if (x0 == 0) goto B56;
 
     B40:
         CallIndirect(x9);
         if (x0 == 0) goto B56;
-        if (x9 == 0) goto B45;
+        if (x9 == 0) goto B88;
 
     B43:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B47;
+        if (ArmCondition.EQ) goto B89;
         if (ArmCondition.NE) goto B43;
 
-    B45:
+    B88:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x8 != 0) goto B48;
         goto B56;
 
-    B47:
-        CallIndirect(x8);
+    B89:
+        CallIndirect(x9);
         if (x8 == 0) goto B56;
 
     B48:
@@ -4472,21 +4474,21 @@ class LiveState
         if (x0 == 0) goto B56;
         CallIndirect(x9);
         if (x0 == 0) goto B56;
-        if (x9 == 0) goto B76;
+        if (x9 == 0) goto B91;
 
     B74:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B78;
+        if (ArmCondition.EQ) goto B92;
         if (ArmCondition.NE) goto B74;
 
-    B76:
+    B91:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B79;
         goto B56;
 
-    B78:
-        CallIndirect(x8);
+    B92:
+        CallIndirect(x9);
         if (x0 == 0) goto B56;
 
     B79:
@@ -4498,21 +4500,21 @@ class LiveState
 
     B59:
         UnresolvedCall();
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
 
-    B63:
+    B93:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B66;
+        if (ArmCondition.NE) goto B96;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
 
-    B66:
+    B96:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

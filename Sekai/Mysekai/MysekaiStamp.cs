@@ -14,15 +14,15 @@ class MysekaiStamp
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
         CallIndirect(x9);
 
-    B4:
+    B7:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B9;
         TailCall(UnityEngine.Object.Destroy);
 
-    B6:
+    B9:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
@@ -55,7 +55,7 @@ class MysekaiStamp
 
     private void SetToFollowPosition()
     {
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
         if (x0 != 0) goto B4;
         goto B6;
 
@@ -76,7 +76,7 @@ class MysekaiStamp
 
     public void Setup(Transform normalfollowTarget, Transform useTimelineFixtureFollowTarget, string userId, int stampId, Camera lobbyCamera, Camera uiCamera, bool useTimelineFixture)
     {
-        // Generated implementations: 1, 116 bytes total.
+        // Generated implementations: 1, 120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -104,22 +104,22 @@ class MysekaiStamp
     B7:
         if (w8 == 0) goto B16;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B38;
 
     B9:
         if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
-        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B35;
         CallIndirect(x9);
 
-    B13:
+    B35:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B15:
+    B37:
         TailCall(UnityEngine.Object.Destroy);
 
     B16:
@@ -127,17 +127,17 @@ class MysekaiStamp
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B9;
 
-    B17:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Multiplay.VirtualLiveLobbyHUD.Setup(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B19:
-        if (x22 == 0) goto B34;
+    B40:
+        if (x0 == 0) goto B34;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B34;
         CallIndirect(x9);
@@ -161,17 +161,17 @@ class MysekaiStamp
         UI.UITextureLoader.Load(/* … */);
         _ = MasterStampModel.IsIllustration;
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        goto B30;
+        goto B42;
 
     B29:
         _ = MasterStampModel.IsNoCharacterIllustration;
 
-    B30:
+    B42:
         _ = MasterStampModel.AssetBundleName;
-        if (w8 != 0) goto B32;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B32:
+    B44:
         AssetBundleNames.GetStampBundleName(/* … */);
         _ = MasterStampModel.AssetBundleName;
         UnresolvedCall();
@@ -197,15 +197,12 @@ class MysekaiStamp
         UnresolvedCall();
 
     B5:
-        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B16;
         CallIndirect(x9);
 
-    B7:
+    B16:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
+        if (w9 == 0) goto B18;
         TailCall(UnityEngine.Object.Destroy);
 
     B10:
@@ -230,6 +227,10 @@ class MysekaiStamp
 
     B14:
         return;
+
+    B18:
+        UnresolvedCall();
+        TailCall(UnityEngine.Object.Destroy);
 
     B15:
         _ = UnityEngine.Component.transform;

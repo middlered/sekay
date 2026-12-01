@@ -5,12 +5,12 @@ class LegacyLut
 {
     public LegacyLut()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.TextureParameter>(/* … */);
         UnresolvedCall();
@@ -23,28 +23,28 @@ class LegacyLut
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.FloatParameter>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.Vector2Parameter>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.Vector2Parameter>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B8:
+    B14:
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.Vector2Parameter>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -62,12 +62,12 @@ class LegacyLut
     B2:
         if (x0 == 0) goto B18;
         CallIndirect(x9);
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B21;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
         goto B11;
 
-    B6:
+    B21:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B11;
@@ -84,12 +84,12 @@ class LegacyLut
     B11:
         if (x0 == 0) goto B18;
         CallIndirect(x9);
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B24;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
         goto B16;
 
-    B15:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;

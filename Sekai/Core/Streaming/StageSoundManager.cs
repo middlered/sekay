@@ -126,17 +126,17 @@ class StageSoundManager
 
     B2:
         if (x8 == 0) goto B7;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B10;
         Core.Streaming.StageSoundManager.StopBGM(/* … */);
         Core.Streaming.StageSoundManager.GetCurrentBGM(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B7;
+        if (x23 == 0) goto B7;
         SoundManager.PlayIngameBGM(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
-    B6:
+    B10:
         return;
 
     B7:
@@ -156,9 +156,14 @@ class StageSoundManager
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if ((w22 & (1UL << 0)) != 0) goto B10;
+        if ((w22 & (1UL << 0)) == 0) goto B10;
         if (x0 == 0) goto B14;
-        SoundManager.PlayVirtualLiveSEOneShot(/* … */);
+        SoundManager.IsFadingVirtualLiveLoop(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B14;
+        SoundManager.PlayVirtualLiveLoopSE(/* … */);
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B8:
         return;
@@ -168,12 +173,7 @@ class StageSoundManager
 
     B10:
         if (x0 == 0) goto B14;
-        SoundManager.IsFadingVirtualLiveLoop(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B14;
-        SoundManager.PlayVirtualLiveLoopSE(/* … */);
-        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        SoundManager.PlayVirtualLiveSEOneShot(/* … */);
         return;
 
     B14:
@@ -244,19 +244,20 @@ class StageSoundManager
     public void ResetUIVolume(bool isFade, float fadeTime = 0.8)
     {
         // Generated implementations: 1, 124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B15;
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (w20 == 0) goto B7;
-        if (w8 == 0) goto B9;
-        if (x20 != 0) goto B13;
-        goto B10;
+        if (w8 == 0) goto B19;
+        if (x21 != 0) goto B13;
+        goto B20;
 
     B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -264,12 +265,12 @@ class StageSoundManager
         SoundManager.SetCategoryVolume(/* … */);
         goto B14;
 
-    B9:
+    B19:
         UnresolvedCall();
-        if (x20 != 0) goto B13;
+        if (x21 != 0) goto B13;
 
-    B10:
-        if (w9 != 0) goto B12;
+    B20:
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
     B12:
@@ -346,12 +347,12 @@ class StageSoundManager
     B7:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -361,12 +362,12 @@ class StageSoundManager
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -390,21 +391,21 @@ class StageSoundManager
 
     B23:
         UnresolvedCall();
-        goto B27;
-        goto B27;
-        goto B27;
-        goto B27;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
 
-    B27:
+    B33:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B30;
+        if (ArmCondition.NE) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
 
-    B30:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -431,7 +432,7 @@ class StageSoundManager
         if (w0 == 0) goto B6;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        TailCall(Unresolved);
+        goto B20;
 
     B6:
         if (w8 == 0) goto B11;
@@ -474,6 +475,8 @@ class StageSoundManager
     B19:
         System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B21;
+
+    B20:
         TailCall(Unresolved);
 
     B21:
@@ -482,18 +485,18 @@ class StageSoundManager
 
     private void SetupSoundBundle(string streamingLiveId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B4:
+    B20:
         AssetBundleNames.GetStreamingLiveSeName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
@@ -577,18 +580,19 @@ class StageSoundManager
 
     public void StopBGM()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x20 == 0) goto B8;
@@ -620,22 +624,23 @@ class StageSoundManager
 
     private void StopLoopSe()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         UnresolvedCall();
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x21 == 0) goto B11;
+        if (x20 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B10;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -654,10 +659,10 @@ class StageSoundManager
 
     private void Update()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Streaming.SoundVolumeDucker.AnalyzeVolume);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -697,13 +702,13 @@ class StageSoundManager
 
     public void UpdateSeVolume(float volume)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // fcmp s8, s2
+    B6:
+        // fcmp s8, s0
         // fcmp s8, #0.0
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;

@@ -10,7 +10,7 @@ class CharacterLookAtBehaviour
 
     public override void OnBehaviourPause(Playable playable, FrameData info)
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -24,38 +24,51 @@ class CharacterLookAtBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
+    B22:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B21;
         Core.VirtualLive.PerformerLookAt.EndLookAt(/* … */);
 
-    B6:
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B11;
-        TailJumpIndirect(x10);
-        if (x8 == 0) goto B21;
-        if (x0 == 0) goto B21;
-        Core.VirtualLive.PerformerLookAt.StartLookAt(/* … */);
-
-    B11:
-        return;
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B28;
+        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B21;
         Core.VirtualLive.PerformerLookAt.StartLookAtByAngle(/* … */);
+
+    B11:
         return;
-        if (x8 == 0) goto B21;
-        if (x0 == 0) goto B21;
-        TailCall(Sekai.Core.VirtualLive.PerformerLookAt.StartLookAtByPerformer);
+
+    B28:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B15;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B11;
         if (x8 == 0) goto B21;
         UnresolvedCall();
         CallConstructor<System.WeakReference<object>>(/* … */);
         if (x20 == 0) goto B21;
         TailCall(Sekai.Core.VirtualLive.PerformerLookAt.StartLookAtByGameObject);
+
+    B8:
+        if (x8 == 0) goto B21;
+        if (x0 == 0) goto B21;
+        Core.VirtualLive.PerformerLookAt.StartLookAt(/* … */);
+        return;
+
+    B15:
+        if (x8 == 0) goto B21;
+        if (x0 == 0) goto B21;
+        TailCall(Sekai.Core.VirtualLive.PerformerLookAt.StartLookAtByPerformer);
 
     B21:
         UnresolvedCall();

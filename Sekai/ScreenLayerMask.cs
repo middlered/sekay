@@ -34,10 +34,10 @@ class ScreenLayerMask
 
     public void UpdateMaterial(Material material)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -55,16 +55,16 @@ class ScreenLayerMask
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B7;
+        if (x0 == 0) goto B4;
         CallIndirect(x9);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
-        if (x20 == 0) goto B7;
+    B10:
+        if (x0 == 0) goto B4;
         TailCall(UnityEngine.Material.SetFloat);
 
-    B7:
+    B4:
         UnresolvedCall();
     }
 

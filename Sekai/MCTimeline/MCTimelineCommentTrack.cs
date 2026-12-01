@@ -152,19 +152,19 @@ class MCTimelineCommentTrack
         UnresolvedCall();
 
     B48:
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
 
-    B57:
+    B71:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B70;
+        if (ArmCondition.NE) goto B74;
         UnresolvedCall();
         UnresolvedCall();
 
@@ -187,14 +187,14 @@ class MCTimelineCommentTrack
         CallIndirect(x8);
 
     B67:
-        if (x0 != 0) goto B69;
+        if (x0 != 0) goto B73;
         UnityEngine.Timeline.TrackAsset.CreateTrackMixer(/* … */);
         return Result();
 
-    B69:
+    B73:
         UnresolvedCall();
 
-    B70:
+    B74:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

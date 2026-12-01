@@ -33,10 +33,10 @@ class SupportDeckEditCardSelectView
         if (x27 == 0) goto B23;
         SupportDeckData.GetSupportDeckBonus(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B5:
+    B39:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -53,38 +53,45 @@ class SupportDeckEditCardSelectView
         SupportDeckData.SetMember(/* … */);
         SupportDeckData.GetSupportDeckBonus(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (w8 == 0) goto B29;
-        if (w8 == 0) goto B30;
+        if (w8 == 0) goto B52;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
 
     B11:
         if (w8 == 0) goto B31;
 
-    B12:
+    B41:
         System.Decimal.Truncate(/* … */);
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
+        if (w9 == 0) goto B53;
         System.Decimal.op_Explicit(/* … */);
-        if (w8 == 0) goto B32;
-        if (w8 == 0) goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B36;
+
+    B15:
+        if (w8 == 0) goto B37;
 
     B16:
         System.Decimal.Truncate(/* … */);
         System.Decimal.op_Explicit(/* … */);
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B18:
+    B43:
         ColorUtility.GetChangedValueTextColor(/* … */);
-        if (w8 == 0) goto B34;
-        if (w8 == 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
+        UnresolvedCall();
 
-    B20:
+    B45:
+        if (w8 != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
         System.Decimal.Truncate(/* … */);
         System.Decimal.op_Explicit(/* … */);
-        if (w8 == 0) goto B36;
-        if (w8 == 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
+        UnresolvedCall();
+
+    B49:
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
 
     B22:
         System.Decimal.Truncate(/* … */);
@@ -99,10 +106,10 @@ class SupportDeckEditCardSelectView
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B51;
         UnresolvedCall();
 
-    B26:
+    B51:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -114,41 +121,30 @@ class SupportDeckEditCardSelectView
         if (ArmCondition.NE) goto B38;
         return;
 
-    B29:
+    B52:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
 
     B30:
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B41;
 
     B31:
         UnresolvedCall();
-        goto B12;
+        goto B41;
 
-    B32:
+    B53:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
-
-    B33:
-        UnresolvedCall();
-        goto B16;
-
-    B34:
-        UnresolvedCall();
-        if (w8 != 0) goto B20;
-
-    B35:
-        UnresolvedCall();
-        goto B20;
+        System.Decimal.op_Explicit(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B15;
 
     B36:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B16;
 
     B37:
         UnresolvedCall();
-        goto B22;
+        goto B16;
 
     B38:
         UnresolvedCall();

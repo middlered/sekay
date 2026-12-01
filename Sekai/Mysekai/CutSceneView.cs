@@ -70,22 +70,24 @@ class CutSceneView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B49;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B64;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B66;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B64:
         UnresolvedCall();
-        goto B15;
+        CallIndirect(x9);
+        if (x0 != 0) goto B16;
+        goto B35;
 
-    B14:
-
-    B15:
-        CallIndirect(x8);
+    B66:
+        CallIndirect(x9);
         if (x0 == 0) goto B35;
+
+    B16:
 
     B17:
         if (x9 == 0) goto B21;
@@ -173,23 +175,23 @@ class CutSceneView
 
     B50:
         UnresolvedCall();
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
 
-    B57:
+    B67:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B61;
+        if (ArmCondition.NE) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B37;
         goto B44;
 
-    B61:
+    B69:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -242,17 +244,19 @@ class CutSceneView
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B23;
 
-    B14:
-        if (x9 == 0) goto B18;
+    B71:
+        if (x9 == 0) goto B72;
 
     B16:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B74;
         if (ArmCondition.NE) goto B16;
 
-    B18:
+    B72:
         UnresolvedCall();
-        goto B25;
+        CallIndirect(x9);
+        if (x0 != 0) goto B26;
+        goto B45;
 
     B19:
         UnresolvedCall();
@@ -267,16 +271,16 @@ class CutSceneView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B14;
+        if (x0 != 0) goto B71;
 
     B23:
         UnresolvedCall();
 
-    B24:
-
-    B25:
-        CallIndirect(x8);
+    B74:
+        CallIndirect(x9);
         if (x0 == 0) goto B45;
+
+    B26:
 
     B27:
         if (x9 == 0) goto B31;
@@ -359,23 +363,23 @@ class CutSceneView
 
     B59:
         UnresolvedCall();
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
+        goto B75;
+        goto B75;
+        goto B75;
+        goto B75;
+        goto B75;
+        goto B75;
+        goto B75;
 
-    B66:
+    B75:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B70;
+        if (ArmCondition.NE) goto B77;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B47;
         goto B54;
 
-    B70:
+    B77:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -419,22 +423,24 @@ class CutSceneView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B52;
-        if (x9 == 0) goto B16;
+        if (x9 == 0) goto B66;
 
     B14:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B68;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B66:
         UnresolvedCall();
-        goto B18;
+        CallIndirect(x9);
+        if (x0 != 0) goto B19;
+        goto B38;
 
-    B17:
-
-    B18:
-        CallIndirect(x8);
+    B68:
+        CallIndirect(x9);
         if (x0 == 0) goto B38;
+
+    B19:
 
     B20:
         if (x9 == 0) goto B24;
@@ -522,23 +528,23 @@ class CutSceneView
 
     B53:
         UnresolvedCall();
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
+        goto B69;
 
-    B60:
+    B69:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B64;
+        if (ArmCondition.NE) goto B71;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B40;
         goto B47;
 
-    B64:
+    B71:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -653,22 +659,24 @@ class CutSceneView
     B15:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B56;
-        if (x9 == 0) goto B20;
+        if (x9 == 0) goto B70;
 
     B18:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B21;
+        if (ArmCondition.EQ) goto B72;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B70:
         UnresolvedCall();
-        goto B22;
+        CallIndirect(x9);
+        if (x0 != 0) goto B23;
+        goto B42;
 
-    B21:
-
-    B22:
-        CallIndirect(x8);
+    B72:
+        CallIndirect(x9);
         if (x0 == 0) goto B42;
+
+    B23:
 
     B24:
         if (x9 == 0) goto B28;
@@ -756,23 +764,23 @@ class CutSceneView
 
     B57:
         UnresolvedCall();
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
 
-    B64:
+    B73:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B68;
+        if (ArmCondition.NE) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B44;
         goto B51;
 
-    B68:
+    B75:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -804,22 +812,24 @@ class CutSceneView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B48;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B64;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B66;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B64:
         UnresolvedCall();
-        goto B12;
+        CallIndirect(x9);
+        if (x0 != 0) goto B13;
+        goto B33;
 
-    B11:
-
-    B12:
-        CallIndirect(x8);
+    B66:
+        CallIndirect(x9);
         if (x0 == 0) goto B33;
+
+    B13:
 
     B14:
         if (x9 == 0) goto B18;
@@ -911,24 +921,24 @@ class CutSceneView
 
     B49:
         UnresolvedCall();
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
 
-    B57:
+    B67:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B61;
+        if (ArmCondition.NE) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B35;
         goto B42;
 
-    B61:
+    B69:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -988,22 +998,24 @@ class CutSceneView
     B15:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B56;
-        if (x9 == 0) goto B20;
+        if (x9 == 0) goto B70;
 
     B18:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B21;
+        if (ArmCondition.EQ) goto B72;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B70:
         UnresolvedCall();
-        goto B22;
+        CallIndirect(x9);
+        if (x0 != 0) goto B23;
+        goto B42;
 
-    B21:
-
-    B22:
-        CallIndirect(x8);
+    B72:
+        CallIndirect(x9);
         if (x0 == 0) goto B42;
+
+    B23:
 
     B24:
         if (x9 == 0) goto B28;
@@ -1091,23 +1103,23 @@ class CutSceneView
 
     B57:
         UnresolvedCall();
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
 
-    B64:
+    B73:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B68;
+        if (ArmCondition.NE) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B44;
         goto B51;
 
-    B68:
+    B75:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1170,17 +1182,19 @@ class CutSceneView
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B25;
 
-    B16:
-        if (x9 == 0) goto B20;
+    B89:
+        if (x9 == 0) goto B90;
 
     B18:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B92;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B90:
         UnresolvedCall();
-        goto B27;
+        CallIndirect(x9);
+        if (x0 != 0) goto B28;
+        goto B62;
 
     B21:
         UnresolvedCall();
@@ -1195,16 +1209,16 @@ class CutSceneView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B16;
+        if (x0 != 0) goto B89;
 
     B25:
         UnresolvedCall();
 
-    B26:
-
-    B27:
-        CallIndirect(x8);
+    B92:
+        CallIndirect(x9);
         if (x0 == 0) goto B62;
+
+    B28:
         goto B30;
 
     B29:
@@ -1317,29 +1331,29 @@ class CutSceneView
 
     B70:
         UnresolvedCall();
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
 
-    B83:
+    B93:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B87;
+        if (ArmCondition.NE) goto B95;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B53;
         goto B60;
 
-    B87:
+    B95:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1371,17 +1385,19 @@ class CutSceneView
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B16;
 
-    B7:
-        if (x9 == 0) goto B11;
+    B64:
+        if (x9 == 0) goto B65;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B67;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B65:
         UnresolvedCall();
-        goto B18;
+        CallIndirect(x9);
+        if (x0 != 0) goto B19;
+        goto B38;
 
     B12:
         UnresolvedCall();
@@ -1396,16 +1412,16 @@ class CutSceneView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B7;
+        if (x0 != 0) goto B64;
 
     B16:
         UnresolvedCall();
 
-    B17:
-
-    B18:
-        CallIndirect(x8);
+    B67:
+        CallIndirect(x9);
         if (x0 == 0) goto B38;
+
+    B19:
 
     B20:
         if (x9 == 0) goto B24;
@@ -1488,23 +1504,23 @@ class CutSceneView
 
     B52:
         UnresolvedCall();
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
 
-    B59:
+    B68:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B63;
+        if (ArmCondition.NE) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B40;
         goto B47;
 
-    B63:
+    B70:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1537,17 +1553,19 @@ class CutSceneView
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B16;
 
-    B7:
-        if (x9 == 0) goto B11;
+    B73:
+        if (x9 == 0) goto B74;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B76;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B74:
         UnresolvedCall();
-        goto B18;
+        CallIndirect(x9);
+        if (x0 != 0) goto B19;
+        goto B45;
 
     B12:
         UnresolvedCall();
@@ -1562,16 +1580,16 @@ class CutSceneView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B7;
+        if (x0 != 0) goto B73;
 
     B16:
         UnresolvedCall();
 
-    B17:
-
-    B18:
-        CallIndirect(x8);
+    B76:
+        CallIndirect(x9);
         if (x0 == 0) goto B45;
+
+    B19:
 
     B20:
         if (x9 == 0) goto B24;
@@ -1590,7 +1608,7 @@ class CutSceneView
     B26:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B46;
-        if (x21 == 0) goto B58;
+        if (x21 == 0) goto B57;
         if (x9 == 0) goto B32;
 
     B30:
@@ -1627,7 +1645,7 @@ class CutSceneView
 
     B43:
         CallIndirect(x8);
-        if (x21 == 0) goto B57;
+        if (x21 == 0) goto B58;
         UnityEngine.Playables.PlayableDirector.SetGenericBinding(/* … */);
         if (x21 != 0) goto B20;
 
@@ -1674,24 +1692,24 @@ class CutSceneView
 
     B60:
         UnresolvedCall();
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
 
-    B68:
+    B77:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B72;
+        if (ArmCondition.NE) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B47;
         goto B54;
 
-    B72:
+    B79:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1763,22 +1781,24 @@ class CutSceneView
     B22:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B68;
-        if (x9 == 0) goto B27;
+        if (x9 == 0) goto B83;
 
     B25:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B28;
+        if (ArmCondition.EQ) goto B85;
         if (ArmCondition.NE) goto B25;
 
-    B27:
+    B83:
         UnresolvedCall();
-        goto B29;
+        CallIndirect(x9);
+        if (x0 != 0) goto B30;
+        goto B50;
 
-    B28:
-
-    B29:
-        CallIndirect(x8);
+    B85:
+        CallIndirect(x9);
         if (x0 == 0) goto B50;
+
+    B30:
 
     B31:
         if (x9 == 0) goto B35;
@@ -1879,24 +1899,24 @@ class CutSceneView
 
     B69:
         UnresolvedCall();
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
 
-    B77:
+    B86:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B81;
+        if (ArmCondition.NE) goto B88;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B52;
         goto B59;
 
-    B81:
+    B88:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1968,22 +1988,24 @@ class CutSceneView
     B22:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B66;
-        if (x9 == 0) goto B27;
+        if (x9 == 0) goto B80;
 
     B25:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B28;
+        if (ArmCondition.EQ) goto B82;
         if (ArmCondition.NE) goto B25;
 
-    B27:
+    B80:
         UnresolvedCall();
-        goto B29;
+        CallIndirect(x9);
+        if (x0 != 0) goto B30;
+        goto B49;
 
-    B28:
-
-    B29:
-        CallIndirect(x8);
+    B82:
+        CallIndirect(x9);
         if (x0 == 0) goto B49;
+
+    B30:
 
     B31:
         if (x9 == 0) goto B35;
@@ -2078,23 +2100,23 @@ class CutSceneView
 
     B67:
         UnresolvedCall();
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
 
-    B74:
+    B83:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B78;
+        if (ArmCondition.NE) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B51;
         goto B58;
 
-    B78:
+    B85:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2127,17 +2149,19 @@ class CutSceneView
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B16;
 
-    B7:
-        if (x9 == 0) goto B11;
+    B73:
+        if (x9 == 0) goto B74;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B76;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B74:
         UnresolvedCall();
-        goto B18;
+        CallIndirect(x9);
+        if (x0 != 0) goto B19;
+        goto B45;
 
     B12:
         UnresolvedCall();
@@ -2152,16 +2176,16 @@ class CutSceneView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B7;
+        if (x0 != 0) goto B73;
 
     B16:
         UnresolvedCall();
 
-    B17:
-
-    B18:
-        CallIndirect(x8);
+    B76:
+        CallIndirect(x9);
         if (x0 == 0) goto B45;
+
+    B19:
 
     B20:
         if (x9 == 0) goto B24;
@@ -2180,7 +2204,7 @@ class CutSceneView
     B26:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B46;
-        if (x21 == 0) goto B58;
+        if (x21 == 0) goto B57;
         if (x9 == 0) goto B32;
 
     B30:
@@ -2217,7 +2241,7 @@ class CutSceneView
 
     B43:
         CallIndirect(x8);
-        if (x21 == 0) goto B57;
+        if (x21 == 0) goto B58;
         UnityEngine.Playables.PlayableDirector.SetGenericBinding(/* … */);
         if (x21 != 0) goto B20;
 
@@ -2264,24 +2288,24 @@ class CutSceneView
 
     B60:
         UnresolvedCall();
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
 
-    B68:
+    B77:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B72;
+        if (ArmCondition.NE) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B47;
         goto B54;
 
-    B72:
+    B79:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2342,21 +2366,21 @@ class CutSceneView
         if (x20 == 0) goto B61;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B61;
-        if (x9 == 0) goto B22;
+        if (x9 == 0) goto B75;
 
     B20:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B20;
 
-    B22:
+    B75:
         UnresolvedCall();
-        goto B24;
+        goto B76;
 
     B23:
 
-    B24:
-        CallIndirect(x8);
+    B76:
+        CallIndirect(x9);
 
     B25:
         if (x20 == 0) goto B56;
@@ -2456,22 +2480,22 @@ class CutSceneView
 
     B63:
         UnresolvedCall();
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
 
-    B69:
+    B77:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B73;
+        if (ArmCondition.NE) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B46;
         goto B53;
 
-    B73:
+    B79:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2549,16 +2573,18 @@ class CutSceneView
         if (x20 == 0) goto B116;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (x0 == 0) goto B116;
-        if (x9 == 0) goto B20;
+        if (x9 == 0) goto B144;
 
     B18:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B28;
+        if (ArmCondition.EQ) goto B146;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B144:
         UnresolvedCall();
-        goto B29;
+        CallIndirect(x9);
+        if (x0 != 0) goto B30;
+        goto B110;
 
     B21:
         UnresolvedCall();
@@ -2581,11 +2607,11 @@ class CutSceneView
         CP.LogUtility.LogError(/* … */);
         goto B140;
 
-    B28:
-
-    B29:
-        CallIndirect(x8);
+    B146:
+        CallIndirect(x9);
         if (x0 == 0) goto B110;
+
+    B30:
         goto B32;
 
     B31:
@@ -2627,21 +2653,21 @@ class CutSceneView
         if (x0 == 0) goto B112;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B113;
-        if (x9 == 0) goto B52;
+        if (x9 == 0) goto B148;
 
     B50:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B53;
         if (ArmCondition.NE) goto B50;
 
-    B52:
+    B148:
         UnresolvedCall();
-        goto B54;
+        goto B149;
 
     B53:
 
-    B54:
-        CallIndirect(x8);
+    B149:
+        CallIndirect(x9);
         if (x0 != 0) goto B57;
 
     B55:
@@ -2668,7 +2694,7 @@ class CutSceneView
     B63:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B82;
-        if (x20 == 0) goto B94;
+        if (x20 == 0) goto B95;
         if (x9 == 0) goto B69;
 
     B67:
@@ -2684,7 +2710,7 @@ class CutSceneView
 
     B71:
         CallIndirect(x8);
-        if (x0 == 0) goto B95;
+        if (x0 == 0) goto B94;
         if (x8 == 0) goto B74;
         // cmp w12, w11
         if (ArmCondition.HS) goto B76;
@@ -2852,27 +2878,31 @@ class CutSceneView
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B9;
+
+    B7:
         TailCall(UnityEngine.Object.Destroy);
 
-    B4:
+    B8:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B7;
+
+    B9:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
 
     private static int GetCharacterUnitId(string name)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B6;
+    B10:
+        if (x0 == 0) goto B6;
         System.String.Split(/* … */);
         if (x0 == 0) goto B6;
         // cmp w8, #2
@@ -2918,22 +2948,24 @@ class CutSceneView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B57;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B81;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B83;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B81:
         UnresolvedCall();
-        goto B12;
+        CallIndirect(x9);
+        if (x0 != 0) goto B13;
+        goto B48;
 
-    B11:
-
-    B12:
-        CallIndirect(x8);
+    B83:
+        CallIndirect(x9);
         if (x0 == 0) goto B48;
+
+    B13:
         goto B15;
 
     B14:
@@ -2988,7 +3020,8 @@ class CutSceneView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x1 == 0) goto B14;
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (x0 == 0) goto B55;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B14;
@@ -3057,32 +3090,32 @@ class CutSceneView
 
     B58:
         UnresolvedCall();
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
 
-    B74:
+    B85:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B78;
+        if (ArmCondition.NE) goto B87;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B39;
         goto B46;
 
-    B78:
+    B87:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3095,17 +3128,17 @@ class CutSceneView
 
     public UniTask PlayAsync(CancellationToken ct, Action onSkip)
     {
-        // Async MoveNext: 1148 bytes, 67 blocks, 29 conditional branches.
+        // Async MoveNext: 1104 bytes, 64 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Playables.PlayableDirector.set_extrapolationMode x1
-        // Generated implementations: 3, 1244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1200 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3117,10 +3150,10 @@ class CutSceneView
 
     public void ResetTime()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Playables.PlayableDirector.set_time);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -3143,12 +3176,12 @@ class CutSceneView
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -3167,12 +3200,12 @@ class CutSceneView
         if ((w0 & (1UL << 0)) == 0) goto B4;
         if (x20 == 0) goto B32;
         _ = UnityEngine.Object.name;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B54:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -3185,12 +3218,12 @@ class CutSceneView
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B4;
         _ = UnityEngine.Component.gameObject;
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -3200,7 +3233,6 @@ class CutSceneView
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B34;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
         goto B4;
 
@@ -3229,30 +3261,30 @@ class CutSceneView
 
     B36:
         UnresolvedCall();
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
 
-    B49:
+    B57:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B52;
+        if (ArmCondition.NE) goto B60;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B30;
         UnresolvedCall();
 
-    B52:
+    B60:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3336,19 +3368,19 @@ class CutSceneView
 
     public double get_CurrentTime()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Playables.PlayableDirector.get_time);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public double get_Duration()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Playables.PlayableDirector.get_duration);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

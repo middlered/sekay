@@ -21,12 +21,13 @@ class RoadNativeArrayCache
 
     B2:
         if (w20 == 0) goto B11;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         System.Math.Max(/* … */);
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         // cmp w20, w8
         if (ArmCondition.LE) goto B10;
         UnityEngine.Rendering.ArrayExtensions.ResizeArray<__Il2CppFullySharedGenericStructType>(/* … */);
@@ -51,13 +52,13 @@ class RoadNativeArrayCache
 
     public void CopyFromRoad(int roadCellIndex, RoadCell cell, int materialIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B10;
+    B37:
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         // cmp w8, w22
         if (ArmCondition.LE) goto B35;
         if (x21 == 0) goto B30;
@@ -85,19 +86,17 @@ class RoadNativeArrayCache
         if ((w8 & (1UL << 0)) == 0) goto B19;
 
     B12:
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B40;
 
-    B13:
+    B38:
         if ((w8 & (1UL << 0)) != 0) goto B15;
-
-    B14:
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B36:
+    B39:
         TailCall(CP.LogUtility.LogError);
 
     B18:
@@ -106,12 +105,11 @@ class RoadNativeArrayCache
 
     B19:
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B38;
 
-    B20:
+    B40:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+        goto B38;
 
     B30:
         UnresolvedCall();
@@ -119,19 +117,25 @@ class RoadNativeArrayCache
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        if (w8 == 0) goto B4;
-        Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>.Dispose(/* … */);
-        Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>.Dispose(/* … */);
-        Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>.Dispose(/* … */);
-        Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>.Dispose(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B8;
 
     B4:
+        return;
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+
+    B8:
+        Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>.Dispose(/* … */);
+        Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>.Dispose(/* … */);
+        Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>.Dispose(/* … */);
+        Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>.Dispose(/* … */);
         return;
     }
 

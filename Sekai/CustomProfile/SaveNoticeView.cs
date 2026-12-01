@@ -10,7 +10,7 @@ class SaveNoticeView
 
     private void Awake()
     {
-        // Generated implementations: 2, 196 bytes total.
+        // Generated implementations: 2, 192 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

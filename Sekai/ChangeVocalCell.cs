@@ -58,7 +58,7 @@ class ChangeVocalCell
 
     public void Setup(ChangeVocalCell.ViewData viewData)
     {
-        // Generated implementations: 2, 124 bytes total.
+        // Generated implementations: 2, 120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -90,10 +90,10 @@ class ChangeVocalCell
         _ = MasterMusicVocalModel.Caption;
         if (x21 == 0) goto B23;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B12:
+    B26:
         MusicUtility.GetVocalOrHyphenText(/* … */);
         ChangeVocalCell.ConvertNamesTextToMultiLineText(/* … */);
         if (x0 == 0) goto B23;
@@ -235,10 +235,10 @@ class ChangeVocalCell
 
     public bool get_IsOn()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -254,10 +254,10 @@ class ChangeVocalCell
 
     public void set_IsOn(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Toggle.set_isOn);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

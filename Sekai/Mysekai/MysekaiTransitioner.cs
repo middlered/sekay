@@ -10,18 +10,18 @@ class MysekaiTransitioner
 
     protected override void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         SubScreenStudio.Awake(/* … */);
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B7;
         TailCall(UnityEngine.Object.DontDestroyOnLoad);
 
-    B4:
+    B7:
         UnresolvedCall();
         TailCall(UnityEngine.Object.DontDestroyOnLoad);
     }
@@ -33,7 +33,7 @@ class MysekaiTransitioner
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B15;
         goto B13;
 
     B4:
@@ -46,38 +46,38 @@ class MysekaiTransitioner
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
 
-    B6:
+    B15:
         UnresolvedCall();
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B16;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
 
-    B8:
+    B16:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B20;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
 
-    B10:
+    B18:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B21;
         TailCall(UnityEngine.Object.Destroy);
 
-    B12:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B18;
 
     B13:
         return;
 
-    B14:
+    B21:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
 
     private UniTask DestroyMySelf(float delay)
     {
-        // Async MoveNext: 1716 bytes, 109 blocks, 45 conditional branches.
+        // Async MoveNext: 1676 bytes, 106 blocks, 42 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
@@ -86,11 +86,11 @@ class MysekaiTransitioner
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.Object.Destroy x1
-        // Generated implementations: 2, 1728 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1688 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -160,10 +160,10 @@ class MysekaiTransitioner
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B13;
         ColorFader.Play(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B12:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -177,28 +177,31 @@ class MysekaiTransitioner
 
     public static void SafeFinish(Action onFinish, float delay = 1)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         if (w8 == 0) goto B7;
+
+    B5:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B16;
 
     B6:
         return;
+
+    B15:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:

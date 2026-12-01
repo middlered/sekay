@@ -54,7 +54,7 @@ class AreaObjectBase
     B11:
         if (x0 == 0) goto B21;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (w8 == 0) goto B19;
+        if (w9 == 0) goto B24;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B20;
 
@@ -70,7 +70,7 @@ class AreaObjectBase
         if (x20 == 0) goto B21;
         TailCall(UnityEngine.Events.UnityEvent.AddListener);
 
-    B19:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B14;
@@ -102,8 +102,8 @@ class AreaObjectBase
         CallIndirect(x9);
         if (x20 == 0) goto B20;
         UnityEngine.Collider2D.set_offset(/* … */);
-        if (w8 != 0) goto B12;
-        goto B14;
+        if (w9 != 0) goto B23;
+        goto B24;
 
     B8:
         UnresolvedCall();
@@ -120,14 +120,14 @@ class AreaObjectBase
     B10:
         if (x0 == 0) goto B20;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B24;
 
-    B12:
+    B23:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B15;
         goto B17;
 
-    B14:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B17;
@@ -151,8 +151,8 @@ class AreaObjectBase
 
     protected void AdjustCellPosition()
     {
-        if (w8 == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
         if (x8 == 0) goto B6;
@@ -163,9 +163,9 @@ class AreaObjectBase
         AreaObjectBase.ConvertCellToCalcPosition(/* … */);
         return;
 
-    B4:
+    B9:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         UnresolvedCall();
@@ -183,34 +183,34 @@ class AreaObjectBase
 
     protected virtual void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B8;
+    B10:
+        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+
+    B12:
+        UnresolvedCall();
 
     B6:
         UnityEngine.Matrix4x4.SetTRS(/* … */);
         return;
 
-    B7:
+    B13:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B8:
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         goto B6;
     }
 
     protected Vector2Int ConvertCalcToCellPosition(Vector3 calcpos)
     {
-        if (w8 == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
         if (x8 == 0) goto B6;
@@ -220,9 +220,9 @@ class AreaObjectBase
         // fcmp s0, s2
         return Result();
 
-    B4:
+    B9:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         UnresolvedCall();
@@ -234,18 +234,13 @@ class AreaObjectBase
 
     protected Vector3 ConvertCellToCalcPosition(float x, float y, float cellOffsetX, float cellOffsetY)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B45;
+        if ((w8 & (1UL << 0)) == 0) goto B46;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B44:
         if (x8 == 0) goto B21;
+
+    B5:
         // fcmp s10, s0
         // fcmp s9, s0
         if (x9 == 0) goto B22;
@@ -283,6 +278,17 @@ class AreaObjectBase
 
     B20:
         return Result();
+
+    B45:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+
+    B46:
+        UnresolvedCall();
+        if (x8 != 0) goto B5;
 
     B21:
         UnresolvedCall();
@@ -365,11 +371,11 @@ class AreaObjectBase
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B3:
-        if (w9 != 0) goto B5;
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -456,14 +462,14 @@ class AreaObjectBase
     B9:
         if (x0 == 0) goto B19;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B22;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B14;
 
     B12:
         return;
 
-    B13:
+    B22:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B12;
@@ -556,7 +562,7 @@ class AreaObjectBase
 
     protected void UpdateCellPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -569,7 +575,7 @@ class AreaObjectBase
 
     protected void UpdateCellPosition(float cellOffsetX, float cellOffsetY)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -590,22 +596,22 @@ class AreaObjectBase
         if (x0 == 0) goto B11;
         _ = UnityEngine.Transform.localToWorldMatrix;
         UnityEngine.Matrix4x4.op_Multiply(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B5:
+    B14:
         UnityEngine.Matrix4x4.MultiplyPoint(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
 
-    B7:
+    B15:
         return;
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B15;
 
     B9:
         if (x0 == 0) goto B11;
@@ -701,10 +707,10 @@ class AreaObjectBase
 
     public virtual Vector2 get_Size()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return Result();
     }
 

@@ -29,14 +29,14 @@ class MasterMysekaiFixture
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B4:
+    B19:
         Mysekai.FieldUtility.GridSizeToVector3Int(/* … */);
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (x26 != 0) goto B14;
+        if (x1 != 0) goto B22;
         if (x8 == 0) goto B15;
         if ((w8 & (1UL << 0)) == 0) goto B16;
 
@@ -50,16 +50,16 @@ class MasterMysekaiFixture
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B12:
+    B20:
         CP.LogUtility.LogError(/* … */);
-        if (x26 != 0) goto B14;
+        if (x1 != 0) goto B22;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
 
-    B14:
+    B22:
         UnresolvedCall();
         CP.TextUtility.Intern(/* … */);
         CP.TextUtility.Intern(/* … */);
@@ -116,10 +116,10 @@ class MasterMysekaiFixture
 
     public int[] get_FixtureTagIds()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ApiData.MasterMysekaiFixtureTagGroup.GetFixtureTagIds);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

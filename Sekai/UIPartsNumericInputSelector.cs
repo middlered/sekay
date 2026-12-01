@@ -65,7 +65,7 @@ class UIPartsNumericInputSelector
 
     private void SetupButton(int i, int variationValue)
     {
-        // Generated implementations: 2, 88 bytes total.
+        // Generated implementations: 2, 80 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -149,7 +149,7 @@ class UIPartsNumericInputSelector
 
     private void SetupParams(int value, int minValue, int maxValue, string format = "", string stringFormat = "", Action<int> onUpdateAction)
     {
-        // Generated implementations: 1, 456 bytes total.
+        // Generated implementations: 1, 460 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

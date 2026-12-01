@@ -97,7 +97,7 @@ class InputManager
 
     private IEnumerator FlareRegularIntervalOnHoldPress()
     {
-        // Generated implementations: 6, 332 bytes total.
+        // Generated implementations: 6, 340 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -121,22 +121,23 @@ class InputManager
 
     public bool IsPassedLongPressTime()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         _ = UnityEngine.Time.realtimeSinceStartup;
         // fcmp s0, s1
         return Result();
 
-    B2:
+    B5:
         return Result();
     }
 
     public void RegisterTouchControl(Object source, PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B5;
+    B8:
+        if (x19 == 0) goto B5;
         if (x0 == 0) goto B5;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         return;
@@ -193,7 +194,7 @@ class InputManager
 
     private IEnumerator UpdateLongPressCheck()
     {
-        // Generated implementations: 6, 524 bytes total.
+        // Generated implementations: 6, 532 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

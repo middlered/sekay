@@ -132,7 +132,7 @@ class RecollectionGachaWishList
 
     private void SetSelectingSymbol(int dataIndex, bool isSelecting)
     {
-        // Generated implementations: 1, 196 bytes total.
+        // Generated implementations: 1, 188 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -153,17 +153,17 @@ class RecollectionGachaWishList
 
     public void UpdateListView(IEnumerable<RecollectionGachaWishListViewData> cards)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
         if (x21 != 0) goto B6;
         goto B11;
 
-    B4:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         UnresolvedCall();

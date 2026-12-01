@@ -28,7 +28,7 @@ class HarvestPlayerModel
     public void DecreaseCountAndResetDurability()
     {
         if (x8 == 0) goto B8;
-        if (x20 == 0) goto B4;
+        if (x19 == 0) goto B4;
         if (w8 == 0) goto B5;
         if ((w8 & (1UL << 31)) != 0) goto B9;
 
@@ -58,16 +58,16 @@ class HarvestPlayerModel
 
     private int DecreaseHarvestObjectHp(int decreaseHp)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (x21 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        if (x0 == 0) goto B5;
 
     B2:
         if (x8 != 0) goto B6;
         goto B14;
 
-    B4:
+    B16:
         UnresolvedCall();
-        if (x21 != 0) goto B2;
+        if (x0 != 0) goto B2;
 
     B5:
         UnresolvedCall();
@@ -76,20 +76,21 @@ class HarvestPlayerModel
         if (x8 == 0) goto B14;
 
     B6:
-        if (x8 == 0) goto B13;
-        if (x21 == 0) goto B14;
+        if (x8 == 0) goto B20;
+        if (x0 == 0) goto B14;
 
-    B8:
+    B18:
         Mysekai.HarvestObjectDataManager.GetHarvestObjectPresenter(/* … */);
         if (x0 == 0) goto B12;
         if (x8 == 0) goto B12;
-        if (w9 == 0) goto B12;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B12;
 
     B12:
         return Result();
 
-    B13:
-        if (x21 != 0) goto B8;
+    B20:
+        if (x0 != 0) goto B18;
 
     B14:
         UnresolvedCall();
@@ -169,14 +170,14 @@ class HarvestPlayerModel
 
     public int GetTargetToolDamage(ToolDataModel toolDataModel)
     {
-        if (x1 == 0) goto B3;
-        if (x8 == 0) goto B4;
+        if (x1 == 0) goto B7;
+        if (x8 == 0) goto B8;
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -263,12 +264,12 @@ class HarvestPlayerModel
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B42:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -277,12 +278,12 @@ class HarvestPlayerModel
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -291,12 +292,12 @@ class HarvestPlayerModel
     B16:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -504,28 +505,28 @@ class HarvestPlayerModel
 
     B54:
         UnresolvedCall();
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
 
-    B66:
+    B71:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B70;
+        if (ArmCondition.NE) goto B73;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B37;
         goto B44;
 
-    B70:
+    B73:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -533,7 +534,7 @@ class HarvestPlayerModel
 
     public void RefreshUsedTool(Dictionary<MysekaiToolType, int> usedTools, UserMysekaiTool[] userMysekaiTools, MasterMysekaiTool[] masterMysekaiTools)
     {
-        // Generated implementations: 3, 720 bytes total.
+        // Generated implementations: 3, 696 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -565,12 +566,12 @@ class HarvestPlayerModel
         if ((w0 & (1UL << 0)) == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -590,12 +591,12 @@ class HarvestPlayerModel
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -637,32 +638,32 @@ class HarvestPlayerModel
 
     B30:
         UnresolvedCall();
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
 
-    B45:
+    B51:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B48;
+        if (ArmCondition.NE) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
 
-    B48:
+    B54:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -687,7 +688,7 @@ class HarvestPlayerModel
 
     public void SetAppropriateToolData(MysekaiSiteHarvestFixtureType targetObjectType)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -715,28 +716,28 @@ class HarvestPlayerModel
         Mysekai.HarvestPlayerModel.GetTargetTools(/* … */);
         if (x0 == 0) goto B30;
         if (w8 == 0) goto B27;
-        if (w8 == 0) goto B17;
-        if (x22 != 0) goto B21;
-        goto B18;
+        if (w9 == 0) goto B34;
+        if (x1 != 0) goto B38;
+        goto B35;
 
     B15:
         if (x0 == 0) goto B30;
         TailCall(Unresolved);
 
-    B17:
+    B34:
         UnresolvedCall();
-        if (x22 != 0) goto B21;
+        if (x1 != 0) goto B38;
 
-    B18:
-        if (w9 != 0) goto B20;
+    B35:
+        if (w10 != 0) goto B37;
         UnresolvedCall();
 
-    B20:
+    B37:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B38:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B27;
         if (w8 == 0) goto B27;
@@ -795,10 +796,10 @@ class HarvestPlayerModel
 
     public void SetTargetHarvestBaseView(HarvestBaseView harvestBaseView)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -852,23 +853,23 @@ class HarvestPlayerModel
 
     public ToolDataModel get_SelectToolDataModel()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MysekaiUniqueID get_TargetHarvestUid()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

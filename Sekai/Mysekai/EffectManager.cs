@@ -87,7 +87,7 @@ class EffectManager
 
     private UniTask CreateAssetsPool()
     {
-        // Async MoveNext: 3436 bytes, 192 blocks, 69 conditional branches.
+        // Async MoveNext: 3416 bytes, 192 blocks, 69 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: CP.LogUtility.LogError x4
@@ -113,11 +113,11 @@ class EffectManager
         // Async call: UnityEngine.Object.Instantiate<object> x2
         // Async call: UnityEngine.Object.op_Equality x2
         // Async call: UnityEngine.Resources.Load<object> x2
-        // Generated implementations: 2, 3448 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3428 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -160,10 +160,10 @@ class EffectManager
         if (x21 == 0) goto B14;
         if (x0 == 0) goto B14;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B13;
         if (x0 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B13;
         if (x0 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B14;
@@ -173,9 +173,7 @@ class EffectManager
         if (x0 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         Mysekai.EffectManager.AddPoolList(/* … */);
-        goto B13;
-
-    B12:
+        return Result();
 
     B13:
         return Result();
@@ -214,11 +212,11 @@ class EffectManager
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         Mysekai.EffectManager.AddPoolList(/* … */);
-        goto B14;
+        goto B18;
 
     B13:
 
-    B14:
+    B18:
         return Result();
 
     B15:
@@ -254,11 +252,11 @@ class EffectManager
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         Mysekai.EffectManager.AddPoolList(/* … */);
-        goto B14;
+        goto B18;
 
     B13:
 
-    B14:
+    B18:
         return Result();
 
     B15:
@@ -293,11 +291,11 @@ class EffectManager
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         Mysekai.EffectManager.AddPoolList(/* … */);
-        goto B14;
+        goto B18;
 
     B13:
 
-    B14:
+    B18:
         return Result();
 
     B15:
@@ -333,11 +331,11 @@ class EffectManager
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         Mysekai.EffectManager.AddPoolList(/* … */);
-        goto B14;
+        goto B18;
 
     B13:
 
-    B14:
+    B18:
         return Result();
 
     B15:
@@ -406,12 +404,12 @@ class EffectManager
     B13:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -503,12 +501,12 @@ class EffectManager
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B67:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -517,12 +515,12 @@ class EffectManager
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B68:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -533,12 +531,12 @@ class EffectManager
         UnresolvedCall();
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B4;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B69:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -547,18 +545,18 @@ class EffectManager
     B21:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B72;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B23:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B27:
+    B70:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -579,7 +577,7 @@ class EffectManager
     B33:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B4;
-        goto B49;
+        goto B71;
 
     B35:
         UnresolvedCall();
@@ -613,11 +611,11 @@ class EffectManager
         UnresolvedCall();
         goto B62;
 
-    B48:
+    B71:
         UnresolvedCall();
         goto B50;
 
-    B49:
+    B72:
         UnresolvedCall();
 
     B50:
@@ -675,10 +673,10 @@ class EffectManager
     public void Setup()
     {
         Mysekai.EffectManager.CreateEffectModelPool(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -736,12 +734,12 @@ class EffectManager
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B70:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -750,12 +748,12 @@ class EffectManager
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B71:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -766,12 +764,12 @@ class EffectManager
         UnresolvedCall();
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B4;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B72:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -786,12 +784,12 @@ class EffectManager
     B23:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B27:
+    B73:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:

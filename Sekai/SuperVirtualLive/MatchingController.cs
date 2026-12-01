@@ -102,10 +102,10 @@ class MatchingController
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Generated implementations: 2, 1336 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -124,10 +124,10 @@ class MatchingController
         // Async call: Sekai.SuperVirtualLive.MatchingRoom.SetupCreatePrivateRoom x1
         // Async call: System.Action..ctor x1
         // Generated implementations: 2, 1004 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -140,74 +140,75 @@ class MatchingController
 
     public void Destroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B8;
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B15;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B8;
 
-    B5:
+    B13:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B16;
         TailCall(UnityEngine.Object.Destroy);
 
-    B7:
+    B15:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B13;
 
     B8:
         return;
 
-    B9:
+    B16:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
 
     public void Disconnect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public static MatchingController GetOrCreateInstance()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B22:
+        if ((w8 & (1UL << 0)) == 0) goto B24;
         if (w8 == 0) goto B7;
+
+    B5:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B25;
         goto B12;
+
+    B24:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
 
-    B8:
-        if (w8 == 0) goto B11;
-        if (x8 != 0) goto B18;
-        goto B12;
-
-    B11:
+    B25:
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
-        if (x8 != 0) goto B18;
+
+    B27:
+        if (x9 != 0) goto B32;
 
     B12:
         UnresolvedCall();
@@ -218,26 +219,23 @@ class MatchingController
         UnityEngine.Transform.SetParent(/* … */);
         UnityEngine.Object.set_name(/* … */);
         UnityEngine.GameObject.AddComponent<object>(/* … */);
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B16:
+    B29:
         UnresolvedCall();
-        if (w8 == 0) goto B19;
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
         UnityEngine.Object.DontDestroyOnLoad(/* … */);
-        if (w8 == 0) goto B20;
+
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
 
     B18:
         return Result();
-
-    B19:
-        UnresolvedCall();
-        UnityEngine.Object.DontDestroyOnLoad(/* … */);
-        if (w8 != 0) goto B18;
-
-    B20:
-        UnresolvedCall();
-        goto B18;
 
     B21:
         UnresolvedCall();
@@ -279,10 +277,10 @@ class MatchingController
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Generated implementations: 2, 1364 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -315,7 +313,7 @@ class MatchingController
 
     protected void OnConnected()
     {
-        if (w8 == 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B17:
         return;
@@ -332,16 +330,16 @@ class MatchingController
         if (w8 != 0) goto B17;
         TailCall(Sekai.SuperVirtualLive.MatchingRoom.JoinOrCreatePublicRoom);
 
-    B25:
-        SuperVirtualLive.MatchingRoom.CreateRoomOption(/* … */);
-        TailCall(Sekai.SuperVirtualLive.RoomBase.Create);
-
     B26:
         SuperVirtualLive.ConnectionStorageCache.LoadFromStorage(/* … */);
         if (x0 == 0) goto B15;
 
     B28:
         TailJumpIndirect(x4);
+
+    B25:
+        SuperVirtualLive.MatchingRoom.CreateRoomOption(/* … */);
+        TailCall(Sekai.SuperVirtualLive.RoomBase.Create);
 
     B29:
         // cmp w8, #1
@@ -395,31 +393,31 @@ class MatchingController
 
     protected void OnOffline()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private UniTask<bool> ReadyConnection()
     {
-        // Async MoveNext: 1112 bytes, 63 blocks, 26 conditional branches.
+        // Async MoveNext: 1076 bytes, 60 blocks, 23 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.get_IsConnected x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Application.get_internetReachability x1
-        // Generated implementations: 3, 1296 bytes total.
+        // Generated implementations: 3, 1260 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -443,10 +441,10 @@ class MatchingController
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Generated implementations: 2, 1328 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -472,10 +470,10 @@ class MatchingController
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Generated implementations: 2, 1320 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -498,10 +496,10 @@ class MatchingController
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Generated implementations: 2, 1356 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -524,19 +522,18 @@ class MatchingController
 
     public static bool get_Exsits()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B6;
-        TailCall(UnityEngine.Object.op_Inequality);
-
-    B6:
+    B9:
+        if (w8 != 0) goto B11;
         UnresolvedCall();
+
+    B11:
         TailCall(UnityEngine.Object.op_Inequality);
     }
 
@@ -571,10 +568,10 @@ class MatchingController
 
     protected static void set_Instance(MatchingController value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 

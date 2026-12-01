@@ -41,7 +41,7 @@ class FrictionFlickNoteView
         UnresolvedCall();
         CallIndirect(x8);
         // fcmp s0, #0.0
-        if (ArmCondition.LS) goto B15;
+        if (ArmCondition.LS) goto B66;
 
     B8:
         if (x20 == 0) goto B65;
@@ -54,41 +54,41 @@ class FrictionFlickNoteView
 
     B13:
         UnresolvedCall();
-        goto B20;
+        goto B70;
 
     B14:
         CallIndirect(x8);
         // fcmp s0, #0.0
         if (ArmCondition.HI) goto B8;
 
-    B15:
+    B66:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
 
-    B17:
-        if (x19 == 0) goto B65;
+    B68:
+        if (x0 == 0) goto B65;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B19:
 
-    B20:
+    B70:
         CallIndirect(x8);
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B72;
         UnresolvedCall();
 
-    B22:
+    B72:
         Live.LiveConfig.GetNoteViewProgress(/* … */);
         _ = UnityEngine.Component.transform;
         CallIndirect(x9);
         if (x20 == 0) goto B65;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
 
-    B25:
-        if (x20 == 0) goto B65;
+    B75:
+        if (x0 == 0) goto B65;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x20 == 0) goto B65;
         if (x9 == 0) goto B31;
@@ -169,13 +169,12 @@ class FrictionFlickNoteView
         UnityEngine.SpriteRenderer.set_color(/* … */);
         if (x0 == 0) goto B65;
         UnityEngine.SpriteRenderer.set_color(/* … */);
-        if (w8 != 0) goto B60;
+        if (w8 != 0) goto B77;
         UnresolvedCall();
 
-    B60:
-        UnresolvedCall();
+    B77:
         // fcmp s0, #0.0
-        if (w8 != 0) goto B62;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
 
     B62:

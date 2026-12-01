@@ -82,11 +82,12 @@ class CommentListDialogCellBase
 
     protected virtual void SetCommentToggle(bool isOpen)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
 
     B4:
         return;
@@ -208,60 +209,51 @@ class CommentListDialogCellBase
         if ((w0 & (1UL << 0)) != 0) goto B8;
 
     B10:
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B12:
+    B32:
         UnresolvedCall();
-        if (w8 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.gameObject;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x20 == 0) goto B31;
-        // cmp w8, #0
+        if (x20 == 0) goto B22;
         UnityEngine.GameObject.SetActive(/* … */);
 
     B16:
         if (x0 == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x19 == 0) goto B31;
-        // cmp w8, #0
+        if (x19 == 0) goto B22;
         UnityEngine.GameObject.SetActive(/* … */);
         return;
 
     B19:
-        if (x0 == 0) goto B31;
+        if (x0 == 0) goto B22;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B36;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B23;
 
-    B22:
+    B36:
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B23:
+    B38:
         UnityEngine.Object.Destroy(/* … */);
-        if (x0 == 0) goto B29;
+        if (x0 == 0) goto B40;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B26;
 
-    B25:
+    B40:
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B26:
+    B42:
         UnityEngine.Object.Destroy(/* … */);
         return;
 
-    B27:
-        if (w8 != 0) goto B23;
-        goto B22;
-
-    B29:
-        if (w8 != 0) goto B26;
-        goto B25;
-
-    B31:
+    B22:
         UnresolvedCall();
     }
 

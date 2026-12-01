@@ -22,7 +22,7 @@ class PenlightTrack
 
     public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,24 +31,24 @@ class PenlightTrack
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B53:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B41;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B55;
 
     B5:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B8;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B55:
         UnresolvedCall();
-        goto B9;
+        goto B56;
 
     B8:
 
-    B9:
-        CallIndirect(x8);
+    B56:
+        CallIndirect(x9);
 
     B10:
         if (x22 == 0) goto B38;
@@ -131,20 +131,20 @@ class PenlightTrack
 
     B42:
         UnresolvedCall();
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
 
-    B46:
+    B57:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B50;
+        if (ArmCondition.NE) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         if (x23 != 0) goto B27;
         goto B34;
 
-    B50:
+    B59:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

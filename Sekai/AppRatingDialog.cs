@@ -106,10 +106,10 @@ class AppRatingDialog
         System.String.Concat(/* … */);
         if (x0 == 0) goto B18;
         System.String.Replace(/* … */);
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B16:
+    B21:
         UnityEngine.Application.OpenURL(/* … */);
         AppRatingDialog.OpenFeedbackSendCompleteDialog(/* … */);
         return;
@@ -134,14 +134,14 @@ class AppRatingDialog
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 

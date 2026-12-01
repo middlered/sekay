@@ -19,12 +19,10 @@ class StorySelectEventCell
 
     B2:
         if (x21 == 0) goto B31;
-        if (w8 == 0) goto B5;
-        return;
-
-    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         if (x8 == 0) goto B31;
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x20 == 0) goto B10;
         // cmp w11, w10
         if (ArmCondition.LO) goto B10;
@@ -59,6 +57,8 @@ class StorySelectEventCell
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B31;
         UnityEngine.Behaviour.set_enabled(/* … */);
+
+    B4:
         return;
 
     B22:
@@ -110,23 +110,23 @@ class StorySelectEventCell
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         StorySelectEventCell.SetupAsVirtualLiveCell(/* … */);
-        if (x8 != 0) goto B9;
-        goto B18;
+        goto B9;
 
-    B8:
+    B21:
         StorySelectEventCell.SetupAsEventStoryCell(/* … */);
-        if (x8 == 0) goto B18;
 
     B9:
         if (x8 == 0) goto B18;
-        // cmp w21, #1
+        if (x8 == 0) goto B18;
+        // cmp w0, #1
         if (ArmCondition.LT) goto B16;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B13:
+    B26:
         ColorUtility.GetCharacterColor(/* … */);
         if (x20 == 0) goto B18;
         CallIndirect(x9);
@@ -290,10 +290,10 @@ class StorySelectEventCell
         CallIndirect(x9);
         if (x8 == 0) goto B15;
         if (x8 == 0) goto B15;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B9:
+    B18:
         AssetBundleNames.GetVirtualLiveBannerBundleName(/* … */);
         if (x8 == 0) goto B15;
         if (x8 == 0) goto B15;

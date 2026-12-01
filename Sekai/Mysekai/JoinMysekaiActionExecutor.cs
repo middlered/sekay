@@ -10,15 +10,15 @@ class JoinMysekaiActionExecutor
 
     private static UniTask ChangeSiteCore(IJoinMysekaiActionState actionState, CancellationToken token)
     {
-        // Async MoveNext: 2960 bytes, 184 blocks, 79 conditional branches.
+        // Async MoveNext: 2832 bytes, 178 blocks, 74 conditional branches.
         // Async call: Sekai.Mysekai.Site.SiteManager.ChangeSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x3
-        // Generated implementations: 2, 2972 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2844 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,7 +34,7 @@ class JoinMysekaiActionExecutor
 
     B11:
         Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B19;
 
     B12:
         UnresolvedCall();
@@ -53,18 +53,16 @@ class JoinMysekaiActionExecutor
         Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
         if (w0 != 0) goto B12;
 
-    B14:
-        if (w8 == 0) goto B17;
-        if (w8 == 0) goto B18;
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
 
-    B16:
+    B21:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         UnresolvedCall();
         CallConstructor<Mysekai.JoinMysekaiTutorialActionState>(/* … */);
         return Result();
-
-    B17:
-        UnresolvedCall();
-        if (w8 != 0) goto B16;
 
     B18:
         UnresolvedCall();
@@ -74,14 +72,14 @@ class JoinMysekaiActionExecutor
 
     public static UniTask JoinMysekai()
     {
-        // Async MoveNext: 1320 bytes, 70 blocks, 31 conditional branches.
+        // Async MoveNext: 1276 bytes, 67 blocks, 28 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Mysekai.JoinMysekaiActionExecutor.GetActionState x1
-        // Generated implementations: 2, 1332 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1288 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

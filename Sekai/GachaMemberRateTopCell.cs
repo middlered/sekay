@@ -96,7 +96,7 @@ class GachaMemberRateTopCell
 
     private List<string> GetExtraIconNames(MasterCard masterCard, bool hasCostume, bool hasAnotherCutIn)
     {
-        // Generated implementations: 2, 88 bytes total.
+        // Generated implementations: 2, 80 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -177,9 +177,30 @@ class GachaMemberRateTopCell
         UnresolvedCall();
     }
 
+    public void HideLastCellLine()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B7;
+        if (w8 == 0) goto B7;
+        ImprovedLinq.Last<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        UnityEngine.GameObject.SetActive(/* … */);
+
+    B7:
+        return;
+
+    B8:
+        UnresolvedCall();
+    }
+
     public UniTask Setup(List<MasterGachaDetail> details, CardRarityType rarity, float rarityRate, int wishListCount)
     {
-        // Async MoveNext: 1852 bytes, 121 blocks, 48 conditional branches.
+        // Async MoveNext: 1812 bytes, 118 blocks, 45 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Sekai.GachaMemberRateCell.Setup x2
         // Async call: Sekai.GachaMemberRateTopCell.SetupCell x1
@@ -189,10 +210,10 @@ class GachaMemberRateTopCell
         // Async call: System.String.Concat x1
         // Async call: UnityEngine.GameObject.SetActive x3
         // Async call: UnityEngine.GameObject.get_gameObject x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -203,16 +224,16 @@ class GachaMemberRateTopCell
 
     public UniTask Setup(List<MasterGachaDetail> details, CardRarityType rarity, int weightSum, float rarityRate)
     {
-        // Async MoveNext: 1696 bytes, 115 blocks, 47 conditional branches.
+        // Async MoveNext: 1644 bytes, 112 blocks, 44 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Sekai.GachaMemberRateTopCell.SetupCell x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x5
         // Async call: UnityEngine.GameObject.SetActive x3
         // Async call: UnityEngine.GameObject.get_gameObject x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -223,7 +244,7 @@ class GachaMemberRateTopCell
 
     public UniTask Setup(List<MasterGachaDetail> details, float rarityRate)
     {
-        // Async MoveNext: 2796 bytes, 166 blocks, 65 conditional branches.
+        // Async MoveNext: 2744 bytes, 168 blocks, 64 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: ImprovedLinq.Count<__Il2CppFullySharedGenericType> x2
@@ -234,10 +255,10 @@ class GachaMemberRateTopCell
         // Async call: System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType> x2
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.GameObject.SetActive x2
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -248,7 +269,7 @@ class GachaMemberRateTopCell
 
     public UniTask Setup(MasterGacha master, List<MasterGachaDetail> allList, float rate, int selectedCount)
     {
-        // Async MoveNext: 2000 bytes, 130 blocks, 51 conditional branches.
+        // Async MoveNext: 1960 bytes, 127 blocks, 48 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Sekai.GachaMemberRateTopCell.SetupCell x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetRange x1
@@ -258,10 +279,10 @@ class GachaMemberRateTopCell
         // Async call: System.Linq.Enumerable.Sum x1
         // Async call: UnityEngine.GameObject.SetActive x3
         // Async call: UnityEngine.GameObject.get_gameObject x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -273,7 +294,7 @@ class GachaMemberRateTopCell
 
     public UniTask Setup(MasterGacha master, List<MasterGachaDetail> wishList, CardRarityType rarity)
     {
-        // Async MoveNext: 1868 bytes, 125 blocks, 49 conditional branches.
+        // Async MoveNext: 1824 bytes, 122 blocks, 46 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Sekai.GachaMemberRateCell.Setup x1
         // Async call: Sekai.GachaMemberRateTopCell.SetupCell x1
@@ -284,10 +305,10 @@ class GachaMemberRateTopCell
         // Async call: System.String.Concat x1
         // Async call: UnityEngine.GameObject.SetActive x3
         // Async call: UnityEngine.GameObject.get_gameObject x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -319,7 +340,9 @@ class GachaMemberRateTopCell
         if (x0 == 0) goto B27;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B4;
-        goto B27;
+
+    B27:
+        UnresolvedCall();
 
     B8:
         if (x22 == 0) goto B27;
@@ -339,9 +362,11 @@ class GachaMemberRateTopCell
         if (ArmCondition.LE) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
-        if ((w19 & (1UL << 0)) != 0) goto B20;
+        if ((w19 & (1UL << 0)) == 0) goto B33;
 
-    B17:
+    B30:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B27;
         goto B22;
 
     B18:
@@ -349,11 +374,9 @@ class GachaMemberRateTopCell
         UnresolvedCall();
         if (x0 == 0) goto B27;
         UnresolvedCall();
-        if ((w19 & (1UL << 0)) == 0) goto B17;
+        if ((w19 & (1UL << 0)) != 0) goto B30;
 
-    B20:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B27;
+    B33:
 
     B22:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -367,9 +390,6 @@ class GachaMemberRateTopCell
         if (x0 == 0) goto B27;
         UnityEngine.GameObject.SetActive(/* … */);
         return;
-
-    B27:
-        UnresolvedCall();
     }
 
     private void SetupCell(int cardId, int weight, int weightSum, float rarityRate, bool isObtained = false)
@@ -410,6 +430,92 @@ class GachaMemberRateTopCell
 
     B11:
         UnresolvedCall();
+    }
+
+    private void SetupCellWithDashRate(int cardId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        MasterDataManager.GetMasterCard(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x20 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        MasterDataManager.GetMasterGameCharacter(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        MasterDataManager.GetMasterCardCostume3DList(/* … */);
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        MasterDataManager.GetAnother3DMVCutInsByCardId(/* … */);
+        System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
+        GachaMemberRateTopCell.GetExtraIconNames(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        AssetManager.LoadResource<object>(/* … */);
+        if (x21 == 0) goto B11;
+        _ = MasterGameCharacter.FullName;
+        if (x24 == 0) goto B11;
+        TailCall(Sekai.GachaMemberRateCell.SetupWithDashRate);
+
+    B11:
+        UnresolvedCall();
+    }
+
+    public UniTask SetupForSelectCharacterGacha(List<MasterGachaDetail> details, CardRarityType rarity, int weightSum, float rarityRate, bool useDashRate)
+    {
+        // Async MoveNext: 1736 bytes, 123 blocks, 47 conditional branches.
+        // Async call: CP.GameObjectUtility.Instantiate<object> x1
+        // Async call: Sekai.GachaMemberRateTopCell.SetupCell x1
+        // Async call: Sekai.GachaMemberRateTopCell.SetupCellWithDashRate x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x6
+        // Async call: UnityEngine.GameObject.SetActive x3
+        // Async call: UnityEngine.GameObject.get_gameObject x1
+        // Generated implementations: 2, 1748 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask SetupRateChoiceGacha(List<MasterGachaDetail> details, CardRarityType rarity, float rarityRate, int wishListCount)
+    {
+        // Async MoveNext: 1632 bytes, 104 blocks, 40 conditional branches.
+        // Async call: CP.GameObjectUtility.Instantiate<object> x1
+        // Async call: Sekai.GachaMemberRateCell.Setup x1
+        // Async call: Sekai.GachaMemberRateTopCell.SetupCell x1
+        // Async call: Sekai.WordingManager.Get x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x2
+        // Async call: System.Int32.ToString x1
+        // Async call: System.String.Concat x1
+        // Async call: UnityEngine.GameObject.SetActive x2
+        // Async call: UnityEngine.GameObject.get_gameObject x1
+        // Generated implementations: 2, 1644 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     // Generated implementations without a unique parent method: 16.

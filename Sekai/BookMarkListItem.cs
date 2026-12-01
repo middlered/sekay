@@ -83,15 +83,15 @@ class BookMarkListItem
 
     private UniTask SetMarqueeWaitForReady()
     {
-        // Async MoveNext: 1084 bytes, 64 blocks, 28 conditional branches.
+        // Async MoveNext: 1028 bytes, 61 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.UI.UIPartsMarquee.Init x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1076 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -128,10 +128,10 @@ class BookMarkListItem
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         BookMarkUtility.GetCacheOrDownloadThumbnailTexture(/* … */);
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B8:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

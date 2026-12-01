@@ -10,12 +10,12 @@ class ScreenLayerNetworkIndicator
 
     protected override void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         ScreenLayer.Awake(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -23,10 +23,10 @@ class ScreenLayerNetworkIndicator
         UnresolvedCall();
         CallConstructor<System.Text.StringBuilder>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         if (x0 == 0) goto B7;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B7;
@@ -53,15 +53,15 @@ class ScreenLayerNetworkIndicator
 
     protected virtual UniTask ExitScreen(CancellationToken cancel)
     {
-        // Async MoveNext: 1060 bytes, 66 blocks, 30 conditional branches.
+        // Async MoveNext: 1024 bytes, 63 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ScreenManager.RemoveScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 1072 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1036 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,17 +72,17 @@ class ScreenLayerNetworkIndicator
 
     public void ForceRelease()
     {
-        // Async MoveNext: 1280 bytes, 75 blocks, 30 conditional branches.
+        // Async MoveNext: 1232 bytes, 72 blocks, 27 conditional branches.
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Debug.Log x1
-        // Generated implementations: 2, 1292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -173,7 +173,7 @@ class ScreenLayerNetworkIndicator
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B6;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
@@ -196,7 +196,7 @@ class ScreenLayerNetworkIndicator
 
     public void Release(Object holdObject)
     {
-        // Async MoveNext: 1376 bytes, 84 blocks, 32 conditional branches.
+        // Async MoveNext: 1364 bytes, 83 blocks, 31 conditional branches.
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Count x1
@@ -204,11 +204,11 @@ class ScreenLayerNetworkIndicator
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Debug.Log x1
-        // Generated implementations: 2, 1388 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1376 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -278,11 +278,10 @@ class ScreenLayerNetworkIndicator
 
     public void UpdateDisplayType()
     {
-        if (w8 == 0) goto B2;
-        return;
-
-    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B1;
         UnresolvedCall();
+
+    B1:
         return;
     }
 
@@ -307,15 +306,15 @@ class ScreenLayerNetworkIndicator
         if (ArmCondition.EQ) goto B3;
         // fcmp s0, s1
         // fcmp s0, #0.0
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B7;
 
-    B2:
+    B6:
         TailJumpIndirect(x2);
 
     B3:
-        if (x0 != 0) goto B2;
+        if (x0 != 0) goto B6;
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 

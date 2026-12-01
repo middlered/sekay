@@ -16,7 +16,7 @@ class NPCAvatarStateMachine
 
     B2:
         if (x8 == 0) goto B19;
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         // cmp w8, w20
         // ccmp w8, #8, #4, ne
         if (ArmCondition.EQ) goto B19;
@@ -165,25 +165,25 @@ class NPCAvatarStateMachine
 
     private void SendNPCStateChangesData()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
 
-    B2:
-        if (w8 == 0) goto B6;
+    B31:
+        if ((w8 & (1UL << 0)) == 0) goto B6;
 
     B3:
         return;
 
-    B4:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
 
-    B5:
+    B33:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -193,21 +193,21 @@ class NPCAvatarStateMachine
         if (x0 == 0) goto B29;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B29;
-        if (x9 == 0) goto B14;
+        if (x9 == 0) goto B35;
 
     B12:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B35:
         UnresolvedCall();
-        goto B16;
+        goto B36;
 
     B15:
 
-    B16:
-        CallIndirect(x8);
+    B36:
+        CallIndirect(x9);
         System.Int64.ToString(/* … */);
         System.String.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
@@ -298,10 +298,16 @@ class NPCAvatarStateMachine
         UnresolvedCall();
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarWalkState>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarWalkState>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);

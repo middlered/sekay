@@ -24,11 +24,11 @@ class Common1ButtonDialog
 
     B7:
         UnresolvedCall();
-        goto B9;
+        goto B11;
 
     B8:
 
-    B9:
+    B11:
         CallIndirect(x8);
         TailCall(Sekai.DialogBase.ChangeWindowSize);
 
@@ -127,7 +127,9 @@ class Common1ButtonDialog
 
     public void Initialize(string messageBodyKey, string okButtonLabelKey, Action onClickOK, DialogSize dialogSize = (DialogSize)3, bool allowCloseExternal = true)
     {
-        DialogBase.Initialize(/* … */);
+        DialogBase.SetupDialogSize(/* … */);
+        DialogBase.SetActiveBackground(/* … */);
+        DialogBase.SetCloseExternal(/* … */);
         TailCall(Sekai.Common1ButtonDialog.Initialize);
     }
 
@@ -145,7 +147,6 @@ class Common1ButtonDialog
 
     protected override void OnCloseExternal()
     {
-        DialogBase.OnCloseExternal(/* … */);
         TailJumpIndirect(x2);
     }
 
@@ -161,26 +162,24 @@ class Common1ButtonDialog
 
     private void SetMessageBodyText()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if (w8 == 0) goto B15;
 
-    B2:
+    B12:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B16;
+        goto B8;
 
-    B3:
-        TailCall(Unresolved);
-
-    B4:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B12;
 
-    B5:
+    B15:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B8;
 
-    B6:
+    B16:
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
@@ -313,37 +312,37 @@ class Common1ButtonDialog
 
     public string get_TitleKey()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DialogHeader.get_TitleKey);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_TitleText()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DialogHeader.get_TitleText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_TitleKey(string value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DialogHeader.set_TitleKey);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_TitleText(string value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DialogHeader.set_TitleText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

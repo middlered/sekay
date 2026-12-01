@@ -27,8 +27,12 @@ class CharacterMoveBehaviour
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B13;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
 
     B8:
         // cmp w8, #2
@@ -40,14 +44,6 @@ class CharacterMoveBehaviour
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         TailCall(DG.Tweening.DOVirtual.DelayedCall);
-
-    B11:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B12:
-        UnresolvedCall();
-        goto B8;
 
     B13:
         UnresolvedCall();

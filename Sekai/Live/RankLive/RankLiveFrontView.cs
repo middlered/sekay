@@ -5,16 +5,16 @@ class RankLiveFrontView
 {
     public RankLiveFrontView()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.LiveViewBase..ctor);
     }
 
     private static Vector2 CalcSafeAreaOffset(float screenWidth, float screenHeight, Rect safeArea, float cameraSize)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -34,10 +34,10 @@ class RankLiveFrontView
 
     public override void CreateNotePool(Dictionary<ValueTuple<NoteCategory, NoteType>, int> notePoolCount)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Live.NotesViewManager.CreateNotePool);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
@@ -61,7 +61,7 @@ class RankLiveFrontView
 
     private void FadeOut()
     {
-        // Generated implementations: 1, 76 bytes total.
+        // Generated implementations: 1, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -138,7 +138,8 @@ class RankLiveFrontView
 
     private void LateUpdate()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         _ = Scripts.Live.CutIn.CutInTransition.Instance;
         if (x0 == 0) goto B4;
         TailCall(Sekai.Scripts.Live.CutIn.CutInTransition.ApplyMaterialProperty);
@@ -218,11 +219,11 @@ class RankLiveFrontView
         // cmp w8, #1
         if (ArmCondition.NE) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
-        if (x19 == 0) goto B8;
+    B11:
+        if (x0 == 0) goto B8;
         TailCall(Sekai.SoundManager.PlayIngameVoiceOneShot);
 
     B7:
@@ -242,8 +243,27 @@ class RankLiveFrontView
     {
         if (x0 == 0) goto B7;
         TapEffectView.Dispose(/* … */);
-        if (x0 == 0) goto B7;
-        Live.LiveResultView.Unload(/* … */);
+        if (x8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 == 0) goto B19;
+
+    B16:
+        if (x0 != 0) goto B20;
+        goto B7;
+
+    B18:
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B16;
+
+    B19:
+        UnresolvedCall();
+        if (x21 == 0) goto B7;
+
+    B20:
+        AssetManager.Dispose(/* … */);
         if (x0 == 0) goto B7;
         TailCall(Sekai.Core.Live.CollaborationComboVoicePlayer.Dispose);
 
@@ -274,15 +294,15 @@ class RankLiveFrontView
 
     public void PlayChangeStateEffect(ScoreLeadType leadType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B44:
         // cmp w20, #1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B46;
         // cmp w20, #2
-        if (ArmCondition.NE) goto B16;
+        if (ArmCondition.NE) goto B47;
         if (x0 == 0) goto B43;
 
     B6:
@@ -294,7 +314,7 @@ class RankLiveFrontView
         if (x0 != 0) goto B6;
         goto B43;
 
-    B10:
+    B46:
         if (x0 == 0) goto B43;
 
     B12:
@@ -306,7 +326,7 @@ class RankLiveFrontView
         if (x0 != 0) goto B12;
         goto B43;
 
-    B16:
+    B47:
         if (x0 == 0) goto B43;
 
     B18:
@@ -352,7 +372,9 @@ class RankLiveFrontView
         if (x0 == 0) goto B43;
         UnityEngine.ParticleSystem.Stop(/* … */);
         if (x0 != 0) goto B36;
-        goto B43;
+
+    B43:
+        UnresolvedCall();
 
     B40:
         if (x0 == 0) goto B43;
@@ -360,9 +382,6 @@ class RankLiveFrontView
 
     B42:
         return;
-
-    B43:
-        UnresolvedCall();
     }
 
     public void PlayDominantEffect(ScoreLeadType leadType)
@@ -407,10 +426,10 @@ class RankLiveFrontView
 
     public override void Result(LiveResultAnimationType animationType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Live.LiveResultView.Execute);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
@@ -421,10 +440,10 @@ class RankLiveFrontView
 
     public override void RhythmGameStart()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.LifeView.CalculateButtonBounds);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -483,7 +502,7 @@ class RankLiveFrontView
         _ = UnityEngine.Component.transform;
         _ = UnityEngine.Screen.width;
         _ = UnityEngine.Screen.height;
-        if (x21 == 0) goto B62;
+        if (x22 == 0) goto B62;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B62;
         _ = UnityEngine.Renderer.material;
@@ -508,22 +527,22 @@ class RankLiveFrontView
         if (x0 == 0) goto B62;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B42;
-        if (x22 == 0) goto B43;
+        if (x22 == 0) goto B90;
 
     B27:
         if (w8 == 0) goto B46;
 
-    B28:
-        if (x23 != 0) goto B32;
-        if (w9 != 0) goto B31;
+    B80:
+        if (x2 != 0) goto B82;
+        if (w9 != 0) goto B81;
         UnresolvedCall();
 
-    B31:
+    B81:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B32:
+    B82:
         System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         // cmp w11, w10
@@ -531,10 +550,10 @@ class RankLiveFrontView
         // cmp x9, x8
         if (ArmCondition.NE) goto B62;
         System.Int64.ToString(/* … */);
-        if (w8 != 0) goto B36;
+        if (w9 != 0) goto B85;
         UnresolvedCall();
 
-    B36:
+    B85:
         ColorUtility.GetRankLiveThumbnailPlayerColor(/* … */);
         if (x21 == 0) goto B62;
         Core.Live.MultiThumbnailView.Setup(/* … */);
@@ -551,31 +570,13 @@ class RankLiveFrontView
         _ = Core.Live.RankLiveController.OpponentInfo;
         if (x21 == 0) goto B62;
         RankLive.PlayerInfoView.Refresh(/* … */);
-        if (w8 == 0) goto B47;
-        goto B48;
-
-    B42:
-        UnresolvedCall();
-        if (x22 != 0) goto B27;
-
-    B43:
-        if (w9 != 0) goto B45;
-        UnresolvedCall();
-
-    B45:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        if (w8 != 0) goto B28;
-
-    B46:
-        UnresolvedCall();
-        goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B47;
+        goto B87;
 
     B47:
         UnresolvedCall();
 
-    B48:
+    B87:
         UnresolvedCall();
         CallConstructor<FSM.StateMachine<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -583,19 +584,19 @@ class RankLiveFrontView
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         _ = ClientConfig.RankLive.LiveSuperLeadEffectRatio;
-        if (x22 == 0) goto B62;
+        if (x21 == 0) goto B62;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         _ = ClientConfig.RankLive.LiveSuperLeadEffectRatio;
-        if (x22 == 0) goto B62;
+        if (x21 == 0) goto B62;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         _ = ClientConfig.RankLive.LiveSuperLeadEffectRatio;
-        if (x22 == 0) goto B62;
+        if (x21 == 0) goto B62;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B62;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
@@ -629,6 +630,24 @@ class RankLiveFrontView
         if (x8 == 0) goto B62;
         // cmp w9, #1
         return;
+
+    B42:
+        UnresolvedCall();
+        if (x22 != 0) goto B27;
+
+    B90:
+        if (w9 != 0) goto B45;
+        UnresolvedCall();
+
+    B45:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B80;
+
+    B46:
+        UnresolvedCall();
+        goto B80;
 
     B62:
         UnresolvedCall();
@@ -664,10 +683,10 @@ class RankLiveFrontView
         if (x0 == 0) goto B27;
         TapEffectView.Setup(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B7:
+    B32:
         System.Type.GetTypeFromHandle(/* … */);
         if (x20 == 0) goto B27;
         if (x0 == 0) goto B10;
@@ -697,10 +716,10 @@ class RankLiveFrontView
         UnityEngine.Transform.set_position(/* … */);
         if (x20 == 0) goto B27;
         _ = UnityEngine.Camera.fieldOfView;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B21:
+    B35:
         Core.SekaiCameraAspect.CalculateVerticalFov(/* … */);
         UnityEngine.Camera.set_fieldOfView(/* … */);
         if (w8 != 0) goto B23;
@@ -785,10 +804,10 @@ class RankLiveFrontView
 
     public override void Unpicked(int lane, ref LiveTouch touch)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.TapEffectView.Unpicked);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -841,11 +860,11 @@ class RankLiveFrontView
         TMPro.TMP_Text.set_alpha(/* … */);
         if (x0 == 0) goto B10;
         CallIndirect(x9);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B7:
-        if (x20 == 0) goto B10;
+    B13:
+        if (x0 == 0) goto B10;
         UnityEngine.Material.SetColor(/* … */);
         if (x0 == 0) goto B10;
         TailJumpIndirect(x2);
@@ -858,33 +877,32 @@ class RankLiveFrontView
     {
         if (w2 == 0) goto B5;
         UnresolvedCall();
-        // fcmp s0, s1
         // cmp w20, #1
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B22;
 
     B2:
         // cmp w20, #2
         if (ArmCondition.NE) goto B11;
-        // cmp w10, w11
-        if (ArmCondition.GT) goto B7;
+        // cmp w14, w11
+        if (ArmCondition.GT) goto B23;
         goto B11;
 
     B5:
         // cmp w20, #1
         if (ArmCondition.NE) goto B2;
 
-    B6:
-        // cmp w10, w11
+    B22:
+        // cmp w14, w11
         if (ArmCondition.LE) goto B11;
 
-    B7:
-        if (x12 == 0) goto B19;
+    B23:
+        if (x10 == 0) goto B19;
 
-    B9:
-        // cmp x10, x9
+    B24:
+        // cmp x14, x10
         if (ArmCondition.HS) goto B18;
-        // cmp x10, x11
-        if (ArmCondition.GT) goto B9;
+        // cmp x14, x11
+        if (ArmCondition.GT) goto B24;
 
     B11:
         if (w20 == 0) goto B14;
@@ -910,20 +928,20 @@ class RankLiveFrontView
 
     public void UpdateGauge(ScoreLeadType scoreLeadType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // fcmp s4, s5
-        // fcmp s4, #0.0
+    B37:
+        // fcmp s0, s1
+        // fcmp s0, #0.0
         // cmp w20, #2
         if (ArmCondition.EQ) goto B8;
         // cmp w20, #1
         if (x20 == 0) goto B34;
         _ = UnityEngine.SpriteRenderer.size;
         UnityEngine.SpriteRenderer.set_size(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -934,7 +952,7 @@ class RankLiveFrontView
         if (x20 == 0) goto B34;
         _ = UnityEngine.SpriteRenderer.size;
         UnityEngine.SpriteRenderer.set_size(/* … */);
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
@@ -949,7 +967,7 @@ class RankLiveFrontView
     B15:
         // cmp w21, w8
         if (ArmCondition.GE) goto B24;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
     B18:
@@ -969,8 +987,8 @@ class RankLiveFrontView
 
     B26:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B35;
-        if (w8 != 0) goto B29;
+        if (ArmCondition.GE) goto B48;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
     B29:
@@ -987,16 +1005,16 @@ class RankLiveFrontView
     B34:
         UnresolvedCall();
 
-    B35:
+    B48:
         return;
     }
 
     public override void UpdateLife(int life)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.LifeView.Excute);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1013,7 +1031,7 @@ class RankLiveFrontView
         if (x0 == 0) goto B25;
         Core.Live.MultiThumbnailView.UpdateRankLiveScore(/* … */);
         if (w22 == 0) goto B35;
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B41;
         if (w8 == 0) goto B22;
 
     B7:
@@ -1039,23 +1057,21 @@ class RankLiveFrontView
         UnresolvedCall();
         UnresolvedCall();
         // cmp w21, w8
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B39;
         if (x0 == 0) goto B25;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
 
-    B15:
-        if (w21 == 0) goto B26;
-        // cmp w21, #2
-        if (ArmCondition.EQ) goto B29;
+    B39:
+        if (w21 == 0) goto B42;
         // cmp w21, #1
-        if (ArmCondition.NE) goto B34;
+        if (ArmCondition.NE) goto B43;
         if (w8 != 0) goto B20;
         UnresolvedCall();
 
     B20:
         goto B32;
 
-    B21:
+    B41:
         UnresolvedCall();
         if (w8 != 0) goto B7;
 
@@ -1071,14 +1087,14 @@ class RankLiveFrontView
     B25:
         UnresolvedCall();
 
-    B26:
+    B42:
         if (w8 != 0) goto B28;
         UnresolvedCall();
 
     B28:
-        goto B33;
+        goto B44;
 
-    B29:
+    B43:
         if (w8 != 0) goto B31;
         UnresolvedCall();
 
@@ -1087,10 +1103,8 @@ class RankLiveFrontView
     B32:
         ColorUtility.GetRankLiveThumbnailPlayerColor(/* … */);
 
-    B33:
+    B44:
         Live.RankLive.RankLiveFrontView.UpdateDiffScoreColor(/* … */);
-
-    B34:
         Live.RankLive.RankLiveFrontView.UpdateDiffScoreText(/* … */);
 
     B35:
@@ -1142,12 +1156,12 @@ class RankLiveFrontView
     B8:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -1156,12 +1170,12 @@ class RankLiveFrontView
     B14:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -1172,12 +1186,12 @@ class RankLiveFrontView
         UnresolvedCall();
         if (x0 == 0) goto B34;
         _ = UnityEngine.SpriteRenderer.color;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -1186,12 +1200,12 @@ class RankLiveFrontView
     B25:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B29;
         goto B30;
 
-    B28:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B29:
@@ -1247,10 +1261,10 @@ class RankLiveFrontView
 
     public bool get_IsPlayingDominantEffect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.ParticleSystem.get_isPlaying);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

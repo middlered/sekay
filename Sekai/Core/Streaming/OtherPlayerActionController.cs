@@ -29,24 +29,24 @@ class OtherPlayerActionController
 
     B6:
         CallIndirect(x9);
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B27;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B22;
+        if (ArmCondition.LO) goto B27;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B22;
+        if (ArmCondition.NE) goto B27;
         SuperVirtualLive.PlayerManager.TryGetPlayer(/* … */);
-        if (w0 == 0) goto B22;
+        if (w0 == 0) goto B27;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B23;
         _ = ApplicationLocalSettings.VirtualLiveOtherPlayerItem;
-        if (w0 == 0) goto B22;
+        if (w0 == 0) goto B27;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
         MasterDataManager.GetMasterVirtualItem(/* … */);
         if (x8 == 0) goto B23;
         if (x0 == 0) goto B23;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
@@ -57,7 +57,7 @@ class OtherPlayerActionController
         if (x0 == 0) goto B23;
         Core.Streaming.ResourceAdapter.UseOtherPlayerItem(/* … */);
 
-    B22:
+    B27:
         return;
 
     B23:
@@ -192,9 +192,9 @@ class OtherPlayerActionController
         if (ArmCondition.NE) goto B15;
         SuperVirtualLive.PlayerManager.TryGetPlayer(/* … */);
         if (w0 == 0) goto B15;
-        if (w25 == 0) goto B12;
+        if (w25 == 0) goto B17;
 
-    B12:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -217,9 +217,9 @@ class OtherPlayerActionController
         if (x0 == 0) goto B9;
         _ = ApplicationLocalSettings.VirtualLiveOtherRoomMessage;
         if (w0 == 0) goto B8;
-        if (w25 == 0) goto B5;
+        if (w25 == 0) goto B10;
 
-    B5:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -364,11 +364,11 @@ class OtherPlayerActionController
 
     public void Setup(StreamingLiveController controller)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         if (w8 != 0) goto B4;
         UnresolvedCall();

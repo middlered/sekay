@@ -5,10 +5,10 @@ class AchieveState
 {
     public AchieveState(ScreenLayerCharacterArchive owner, CharacterArchivePageBase targetPage, Action<bool> setActiveInfoButton)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
         CallConstructor<CharacterArchive.State.BaseCharacterArchivePageState>(/* … */);
         if (x20 == 0) goto B6;
         // cmp w11, w9
@@ -39,7 +39,7 @@ class AchieveState
 
     private List<CharacterArchiveAchieveCell.ViewData> CreateViewData()
     {
-        // Generated implementations: 3, 220 bytes total.
+        // Generated implementations: 3, 212 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -142,12 +142,12 @@ class AchieveState
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -221,29 +221,29 @@ class AchieveState
 
     B36:
         UnresolvedCall();
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
 
-    B48:
+    B54:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B31;
         UnresolvedCall();
 
-    B51:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -362,7 +362,7 @@ class AchieveState
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B10;
+        if (x22 == 0) goto B10;
         ExMissionAdditionPointDialog.Setup(/* … */);
 
     B9:
@@ -374,7 +374,7 @@ class AchieveState
 
     private void OnClickPositiveButton(int characterId, CharacterMissionType characterMissionType, int addProgress)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -399,7 +399,7 @@ class AchieveState
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B6;
+        if (x21 == 0) goto B6;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -409,7 +409,7 @@ class AchieveState
 
     public override void OnEnter()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -426,10 +426,10 @@ class AchieveState
         CharacterArchive.MissionNotice.Hide(/* … */);
         CharacterArchive.State.AchieveState.CreateViewData(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B11;
-        if (x21 == 0) goto B12;
+        if (w8 == 0) goto B19;
+        if (x1 == 0) goto B12;
 
-    B8:
+    B18:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B10;
 
@@ -440,9 +440,9 @@ class AchieveState
         CharacterArchive.State.AchieveState.RefreshAllPage(/* … */);
         return;
 
-    B11:
+    B19:
         UnresolvedCall();
-        if (x21 != 0) goto B8;
+        if (x1 != 0) goto B18;
 
     B12:
         if (w9 != 0) goto B14;
@@ -462,7 +462,7 @@ class AchieveState
 
     private void OnFinishedCharacterMissionAddProgressToExAPI(APICore<CharacterMissionAddProgressToExRequest, UserCharacterMissionV2Response> apiCore, CharacterMissionType characterMissionType, int addProgress)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -470,8 +470,8 @@ class AchieveState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B13;
+    B16:
+        if (x21 == 0) goto B13;
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B12;
         CallIndirect(x9);
@@ -514,10 +514,10 @@ class AchieveState
         // Async call: Sekai.SoundManager.PlaySE x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Generated implementations: 2, 616 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -552,14 +552,14 @@ class AchieveState
 
     B2:
         if (x8 == 0) goto B12;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         if (w8 == 0) goto B8;
 
     B5:
         if (x0 != 0) goto B9;
         goto B12;
 
-    B7:
+    B15:
         UnresolvedCall();
         if (w8 != 0) goto B5;
 

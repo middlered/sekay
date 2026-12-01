@@ -64,10 +64,10 @@ class FirebaseAuthenticator
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -125,10 +125,10 @@ class FirebaseAuthenticator
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -140,10 +140,10 @@ class FirebaseAuthenticator
 
     public void SignOut()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Firebase.Auth.FirebaseAuth.SignOut);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

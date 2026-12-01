@@ -18,18 +18,18 @@ class GachaFixedBonusRarityRate
 
     B2:
         if (x0 == 0) goto B15;
-        goto B13;
+        goto B16;
 
-    B4:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B15;
+    B12:
+        // fcmp s9, #0.0
         GachaRarityRateUnit.SetActive(/* … */);
-        if (x0 != 0) goto B13;
-        goto B15;
+        if (x0 == 0) goto B15;
 
-    B7:
+    B16:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B14;
         // cmp w21, #2
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B11;
         GachaUtility.TryGetRarityRateOf(/* … */);
         // cmp w0, #0
         GachaUtility.TryGetRarityRateOf(/* … */);
@@ -44,18 +44,20 @@ class GachaFixedBonusRarityRate
         GachaRarityRateUnit.set_Text(/* … */);
         if (x0 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B15;
-        // fcmp s9, #0.0
-        GachaRarityRateUnit.SetActive(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 != 0) goto B12;
+        goto B15;
 
-    B13:
-        // cmp w21, w8
-        if (ArmCondition.LT) goto B7;
-        return;
+    B11:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B15;
+        GachaRarityRateUnit.SetActive(/* … */);
+        if (x0 != 0) goto B16;
 
     B15:
         UnresolvedCall();
+
+    B14:
+        return;
     }
 
 }

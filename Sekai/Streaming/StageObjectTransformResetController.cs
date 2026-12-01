@@ -10,19 +10,22 @@ class StageObjectTransformResetController
 
     public void Reset()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B10;
         UnityEngine.Transform.set_localPosition(/* … */);
 
-    B3:
-        if (w8 == 0) goto B6;
+    B12:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B10;
         UnityEngine.Transform.set_localEulerAngles(/* … */);
 
-    B6:
-        if (w8 == 0) goto B9;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B10;
         TailCall(UnityEngine.Transform.set_localScale);

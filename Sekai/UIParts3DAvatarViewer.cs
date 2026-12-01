@@ -5,7 +5,7 @@ class UIParts3DAvatarViewer
 {
     public UIParts3DAvatarViewer()
     {
-        TailCall(Sekai.UIParts3DViewerBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void ChangeAccessory(MasterAvatarAccessory accessory)
@@ -60,18 +60,18 @@ class UIParts3DAvatarViewer
 
     public void ChangeCoordinate(MasterAvatarCoordinate coordinate)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B7;
+    B16:
+        if (x1 == 0) goto B7;
         if (x0 == 0) goto B13;
-        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B17;
         // cmp w8, w9
         if (ArmCondition.EQ) goto B12;
 
-    B6:
+    B17:
         goto B10;
 
     B7:
@@ -95,15 +95,15 @@ class UIParts3DAvatarViewer
     public void ChangePenlight(MasterPenlight penlight)
     {
         if (x1 == 0) goto B4;
-        if (x0 == 0) goto B6;
-        if (x8 == 0) goto B5;
-        // cmp w8, w9
-        if (ArmCondition.NE) goto B5;
+        if (x8 == 0) goto B6;
+        if (x9 == 0) goto B9;
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B9;
 
     B4:
         return;
 
-    B5:
+    B9:
         UnresolvedCall();
         TailCall(Sekai.UIParts3DAvatarViewer.CheckLoading);
 
@@ -114,15 +114,15 @@ class UIParts3DAvatarViewer
     public void ChangeSkinColor(MasterAvatarSkinColor skinColor)
     {
         if (x1 == 0) goto B4;
-        if (x0 == 0) goto B6;
-        if (x8 == 0) goto B5;
-        // cmp w8, w9
-        if (ArmCondition.NE) goto B5;
+        if (x8 == 0) goto B6;
+        if (x9 == 0) goto B9;
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B9;
 
     B4:
         return;
 
-    B5:
+    B9:
         UnresolvedCall();
         TailCall(Sekai.UIParts3DAvatarViewer.CheckLoading);
 
@@ -140,7 +140,7 @@ class UIParts3DAvatarViewer
 
     B2:
         // cmp w9, #2
-        if (ArmCondition.LO) goto B8;
+        if (ArmCondition.LO) goto B12;
         // cmp w8, #2
         // ccmp w8, #4, #4, ne
         if (ArmCondition.NE) goto B9;
@@ -151,7 +151,7 @@ class UIParts3DAvatarViewer
         UnresolvedCall();
         goto B9;
 
-    B8:
+    B12:
         UIParts3DViewerBase.StartDownload(/* … */);
 
     B9:
@@ -165,7 +165,7 @@ class UIParts3DAvatarViewer
 
     public override IEnumerator Destroy()
     {
-        // Generated implementations: 6, 268 bytes total.
+        // Generated implementations: 6, 344 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -178,16 +178,16 @@ class UIParts3DAvatarViewer
 
     protected override List<string> GetDownloadBundles()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Avatar.AvatarData.GetAssetBundleNames);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected override bool InitializeStudio()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -200,14 +200,15 @@ class UIParts3DAvatarViewer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B36:
         UnresolvedCall();
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 == 0) goto B12;
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B13;
-
-    B4:
         if (x8 == 0) goto B24;
         if ((w8 & (1UL << 0)) == 0) goto B25;
 
@@ -221,16 +222,11 @@ class UIParts3DAvatarViewer
         UnresolvedCall();
 
     B9:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B11:
-        goto B23;
-
-    B12:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B4;
+    B40:
+        goto B45;
 
     B13:
         CP.GameObjectUtility.Instantiate<object>(/* … */);
@@ -239,26 +235,22 @@ class UIParts3DAvatarViewer
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B29;
 
-    B15:
+    B41:
         if (x8 == 0) goto B31;
         if ((w8 & (1UL << 0)) == 0) goto B32;
 
     B17:
-        if (w8 == 0) goto B33;
+        if (w8 == 0) goto B46;
 
-    B18:
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+    B42:
+        if ((w8 & (1UL << 0)) == 0) goto B47;
 
-    B19:
-        UnresolvedCall();
+    B43:
+        if (w8 == 0) goto B48;
 
-    B20:
-        if (w8 != 0) goto B22;
-        UnresolvedCall();
+    B44:
 
-    B22:
-
-    B23:
+    B45:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -278,7 +270,7 @@ class UIParts3DAvatarViewer
     B28:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B15;
+        if (w0 != 0) goto B41;
 
     B29:
         if (x0 == 0) goto B35;
@@ -295,12 +287,19 @@ class UIParts3DAvatarViewer
 
     B32:
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B42;
 
-    B33:
+    B46:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B19;
-        goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+
+    B47:
+        UnresolvedCall();
+        if (w8 != 0) goto B44;
+
+    B48:
+        UnresolvedCall();
+        goto B44;
 
     B35:
         UnresolvedCall();
@@ -332,7 +331,7 @@ class UIParts3DAvatarViewer
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B17;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B21;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B14;
 
@@ -344,7 +343,7 @@ class UIParts3DAvatarViewer
     B12:
         goto B16;
 
-    B13:
+    B21:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;
@@ -372,7 +371,7 @@ class UIParts3DAvatarViewer
     B2:
         if (x0 == 0) goto B7;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B9;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B7;
@@ -380,7 +379,7 @@ class UIParts3DAvatarViewer
         UIParts3DViewerBase.StartDownload(/* … */);
         return;
 
-    B6:
+    B9:
         TailCall(Sekai.UIParts3DViewerBase.StartDownload);
 
     B7:
@@ -401,7 +400,7 @@ class UIParts3DAvatarViewer
     B2:
         if (x0 == 0) goto B24;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B26;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B24;
@@ -411,8 +410,9 @@ class UIParts3DAvatarViewer
     B6:
         return;
 
-    B7:
-        if (w9 == 0) goto B16;
+    B26:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B16;
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
@@ -555,7 +555,7 @@ class UIParts3DAvatarViewer
 
     B8:
         // cmp w8, #2
-        if (ArmCondition.NE) goto B12;
+        if (ArmCondition.NE) goto B16;
 
     B9:
         if (x0 == 0) goto B15;
@@ -565,7 +565,7 @@ class UIParts3DAvatarViewer
     B11:
         return;
 
-    B12:
+    B16:
         TailCall(Sekai.UIParts3DViewerBase.StartDownload);
 
     B13:

@@ -34,8 +34,8 @@ class MysekaiBootData
 
     public void AddGateCharacters(IEnumerable<UserMysekaiGateCharacter> charactersToAdd)
     {
-        // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 24 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -49,7 +49,7 @@ class MysekaiBootData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B67:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -106,7 +106,7 @@ class MysekaiBootData
     B24:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B37;
-        if (x21 == 0) goto B50;
+        if (x21 == 0) goto B49;
         if (x9 == 0) goto B30;
 
     B28:
@@ -123,7 +123,7 @@ class MysekaiBootData
     B32:
         CallIndirect(x8);
         if (x0 == 0) goto B48;
-        if (x20 == 0) goto B49;
+        if (x20 == 0) goto B50;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
         if (x0 == 0) goto B51;
@@ -180,24 +180,24 @@ class MysekaiBootData
 
     B54:
         UnresolvedCall();
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
 
-    B62:
+    B68:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B66;
+        if (ArmCondition.NE) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B38;
         goto B45;
 
-    B66:
+    B70:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

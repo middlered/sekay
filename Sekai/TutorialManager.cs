@@ -37,17 +37,17 @@ class TutorialManager
         CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B13;
         UnresolvedCall();
-        if (w21 == 0) goto B5;
+        if (w21 == 0) goto B14;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         TutorialManager.ExecuteTurorialAPI(/* … */);
         goto B9;
 
-    B5:
-        if (w8 != 0) goto B7;
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         if (x8 == 0) goto B9;
         CallIndirect(x9);
 
@@ -67,7 +67,7 @@ class TutorialManager
 
     public UniTask CreateBootScreen()
     {
-        // Async MoveNext: 3328 bytes, 197 blocks, 72 conditional branches.
+        // Async MoveNext: 3368 bytes, 205 blocks, 78 conditional branches.
         // Async call: AdjustManager.TrackEvent x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -85,11 +85,11 @@ class TutorialManager
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 7, 3976 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 4008 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -117,10 +117,10 @@ class TutorialManager
     B3:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
@@ -232,20 +232,20 @@ class TutorialManager
 
     private void ExecuteEpisodeAPI(int episodeId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<PostUserStoryAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x22 == 0) goto B4;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -268,10 +268,10 @@ class TutorialManager
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         // cmp w8, #0xb
         if (ArmCondition.EQ) goto B8;
         UnresolvedCall();
@@ -279,7 +279,7 @@ class TutorialManager
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B9;
+        if (x22 == 0) goto B9;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B8:
@@ -301,10 +301,10 @@ class TutorialManager
     B3:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         UnityEngine.Object.Destroy(/* … */);
         TailCall(Unresolved);
 
@@ -371,23 +371,29 @@ class TutorialManager
 
     public static void Initialize(TutorialManager.Status status)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B16:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
 
-    B4:
-        if (w8 == 0) goto B7;
+    B5:
         // cmp w19, #0xb
         if (ArmCondition.NE) goto B8;
 
     B6:
         return;
+
+    B17:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+
+    B18:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B7:
         UnresolvedCall();
@@ -466,12 +472,12 @@ class TutorialManager
     B6:
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -497,12 +503,12 @@ class TutorialManager
     B17:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -663,10 +669,10 @@ class TutorialManager
         if (x20 == 0) goto B11;
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B10;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B9;
         UnresolvedCall();
@@ -697,34 +703,34 @@ class TutorialManager
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B11;
         MasterDataManager.GetMasterUnitStoryEpisode(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
         MasterDataManager.GetMasterUnitStoryEpisodeGroup(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B13;
-        if (x0 == 0) goto B13;
+        if (x22 == 0) goto B11;
+        if (x0 == 0) goto B11;
         MasterDataManager.GetMasterUnitStory(/* … */);
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B11;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B13;
-        if (x9 == 0) goto B13;
-        if (w8 != 0) goto B12;
+        if (x8 == 0) goto B11;
+        if (x9 == 0) goto B11;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B12:
+    B16:
         AssetBundleNames.GetUnitStoryScenarioBundleName(/* … */);
         AssetBundleNames.GetUnitStoryVoiceBundleName(/* … */);
         TutorialManager.PlayScenario(/* … */);
         return;
 
-    B13:
+    B11:
         UnresolvedCall();
     }
 
@@ -795,12 +801,20 @@ class TutorialManager
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
         // cmp w8, #1
-        if (ArmCondition.HI) goto B23;
+        if (ArmCondition.NE) goto B28;
+        if (w8 != 0) goto B29;
+        goto B22;
+
+    B28:
+        UnresolvedCall();
+        if (w8 == 0) goto B22;
+
+    B29:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
+
+    B22:
         TailCall(Sekai.ScreenLayerScenario.SetMovieSkipEnable);
 
     B23:
@@ -893,8 +907,8 @@ class TutorialManager
         if (ArmCondition.LT) goto B27;
         goto B9;
 
-    B8:
-        // cmp x25, x8
+    B34:
+        // cmp x26, x8
         if (ArmCondition.GE) goto B27;
 
     B9:
@@ -903,31 +917,31 @@ class TutorialManager
         MasterDataManager.GetMasterResourceBox(/* … */);
         if (x0 == 0) goto B32;
         MasterResourceBox.IsExistDetails(/* … */);
-        if (w0 == 0) goto B8;
-        if (x20 == 0) goto B32;
+        if (w0 == 0) goto B34;
+        if (x27 == 0) goto B32;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B34;
 
-    B15:
+    B36:
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         UnresolvedCall();
-        // cmp x26, x8
-        if (ArmCondition.LT) goto B15;
-        goto B8;
+        // cmp x28, x8
+        if (ArmCondition.LT) goto B36;
+        goto B34;
 
     B17:
         return;
 
     B18:
         if (ArmCondition.LT) goto B32;
-        goto B21;
+        goto B38;
 
     B20:
         // cmp x19, x8
         if (ArmCondition.GE) goto B27;
 
-    B21:
+    B38:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B32;
         MasterDataManager.GetMasterResourceBox(/* … */);
@@ -935,8 +949,8 @@ class TutorialManager
         MasterResourceBox.IsExistDetails(/* … */);
         if (w0 == 0) goto B20;
         if (x8 == 0) goto B32;
-        // cmp w9, #0
-        if (ArmCondition.LE) goto B20;
+        // cmp w9, #1
+        if (ArmCondition.LT) goto B20;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         UnresolvedCall();
@@ -1016,38 +1030,45 @@ class TutorialManager
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B18;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        // cmp w9, #0xb
-        if (ArmCondition.NE) goto B7;
-
-    B6:
-        return;
-
-    B7:
-        // cmp w8, w9
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
+        // cmp w8, #0xb
+        if (ArmCondition.EQ) goto B6;
+        // cmp w20, w8
         if (ArmCondition.LE) goto B15;
-        // cmp w9, w8
-        if (ArmCondition.GT) goto B6;
 
-    B10:
+    B22:
+        // cmp w8, w9
+        if (ArmCondition.GE) goto B6;
+
+    B23:
         // cmp w10, #4
-        // cmp w9, #5
+        // cmp w8, #5
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 != 0) goto B12;
+        if (x21 != 0) goto B25;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
 
-    B12:
-        if (x22 == 0) goto B18;
+    B25:
+        if (x0 == 0) goto B18;
         TutorialManager.ChangeStatus(/* … */);
-        // cmp w21, #5
-        // cmp w9, w8
-        if (ArmCondition.LE) goto B10;
+        // cmp w20, #5
+        // cmp w8, w9
+        if (ArmCondition.LE) goto B23;
         goto B6;
+
+    B27:
+        UnresolvedCall();
+        // cmp w8, #0xb
+        if (ArmCondition.NE) goto B28;
+
+    B6:
+        return;
+
+    B28:
+        // cmp w20, w8
+        if (ArmCondition.GT) goto B22;
 
     B15:
         if (w8 != 0) goto B17;
@@ -1102,10 +1123,10 @@ class TutorialManager
         if (x0 == 0) goto B21;
         if (x0 == 0) goto B21;
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B17:
+    B25:
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
@@ -1142,20 +1163,20 @@ class TutorialManager
 
     public static bool get_IsRequireDownloadSelect()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         // cmp w8, #5
         return Result();
     }
 
     public static bool get_IsTutorial()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         // cmp w8, #0xb
         return Result();
     }

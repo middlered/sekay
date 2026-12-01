@@ -86,26 +86,26 @@ class ScreenLayerChallengeLiveStageUp
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B8;
-        // cmp w10, w8
-        if (ArmCondition.LO) goto B7;
-        // cmp x10, x1
-        if (ArmCondition.NE) goto B7;
-        // cmp w11, w8
-        if (ArmCondition.LO) goto B7;
-        // cmp x8, x1
-        if (ArmCondition.EQ) goto B9;
+    B12:
+        if (x1 == 0) goto B8;
+        // cmp w11, w9
+        if (ArmCondition.LO) goto B17;
+        // cmp x10, x8
+        if (ArmCondition.NE) goto B17;
+        // cmp w11, w9
+        if (ArmCondition.LO) goto B17;
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B18;
 
-    B7:
+    B17:
         UnresolvedCall();
 
     B8:
 
-    B9:
+    B18:
         UnresolvedCall();
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
     }
@@ -236,10 +236,10 @@ class ScreenLayerChallengeLiveStageUp
 
     B2:
         ScreenLayerChallengeLiveStageUp.CreateFillCover(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B4:
+    B14:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -319,10 +319,10 @@ class ScreenLayerChallengeLiveStageUp
         // Async call: Sekai.RankUp.RankUpStage.Setup x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Generated implementations: 2, 392 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

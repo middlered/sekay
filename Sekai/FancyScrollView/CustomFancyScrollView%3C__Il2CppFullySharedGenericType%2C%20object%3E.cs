@@ -10,18 +10,39 @@ class CustomFancyScrollView<__Il2CppFullySharedGenericType, object>
 
     private int GetFixedIndex(int index)
     {
-        if (w8 == 0) goto B11;
-        if (x22 == 0) goto B33;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B38;
+        if (x20 == 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
+        UnresolvedCall();
+        if (x9 != 0) goto B40;
+        goto B8;
+
+    B38:
+        if (x20 == 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B4:
+    B14:
+        if (x9 == 0) goto B18;
+
+    B16:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B43;
+        if (ArmCondition.NE) goto B16;
+
+    B18:
+        UnresolvedCall();
+        goto B30;
+
+    B39:
         if (x9 == 0) goto B8;
 
-    B6:
+    B40:
+
+    B41:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B19;
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B41;
 
     B8:
         UnresolvedCall();
@@ -34,22 +55,13 @@ class CustomFancyScrollView<__Il2CppFullySharedGenericType, object>
     B10:
         return Result();
 
-    B11:
-        if (x21 == 0) goto B33;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
+    B43:
 
-    B14:
-        if (x9 == 0) goto B18;
-
-    B16:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B29;
-        if (ArmCondition.NE) goto B16;
-
-    B18:
-        UnresolvedCall();
-        goto B30;
+    B30:
+        CallIndirect(x8);
+        // cmp w19, w8
+        // cmp w19, #0
+        return Result();
 
     B19:
         CallIndirect(x8);
@@ -67,7 +79,7 @@ class CustomFancyScrollView<__Il2CppFullySharedGenericType, object>
 
     B26:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B31;
+        if (ArmCondition.EQ) goto B29;
         if (ArmCondition.NE) goto B26;
 
     B28:
@@ -75,14 +87,6 @@ class CustomFancyScrollView<__Il2CppFullySharedGenericType, object>
         goto B32;
 
     B29:
-
-    B30:
-        CallIndirect(x8);
-        // cmp w19, w8
-        // cmp w19, #0
-        return Result();
-
-    B31:
 
     B32:
         CallIndirect(x8);
@@ -204,12 +208,11 @@ class CustomFancyScrollView<__Il2CppFullySharedGenericType, object>
         if (x0 == 0) goto B29;
         FancyScrollView.Scroller.ScrollTo(/* … */);
         if (x0 == 0) goto B29;
-        // cmp w8, #0
+        // cmp w20, #0
         UI.CustomButton.SetActive(/* … */);
         // cmp w9, #0
-        if (w9 == 0) goto B17;
-        if (x8 != 0) goto B27;
-        goto B29;
+        if ((w9 & (1UL << 0)) == 0) goto B17;
+        goto B33;
 
     B17:
         if (x23 == 0) goto B29;
@@ -226,16 +229,16 @@ class CustomFancyScrollView<__Il2CppFullySharedGenericType, object>
 
     B24:
         UnresolvedCall();
-        goto B26;
+        goto B32;
 
     B25:
 
-    B26:
+    B32:
         CallIndirect(x8);
         // cmp w8, w20
-        if (x22 == 0) goto B29;
 
-    B27:
+    B33:
+        if (x22 == 0) goto B29;
         UI.CustomButton.SetActive(/* … */);
         if (x8 == 0) goto B10;
         CallIndirect(x9);
@@ -280,12 +283,11 @@ class CustomFancyScrollView<__Il2CppFullySharedGenericType, object>
         if (x0 == 0) goto B29;
         FancyScrollView.Scroller.ScrollTo(/* … */);
         if (x0 == 0) goto B29;
-        // cmp w8, #0
+        // cmp w20, #0
         UI.CustomButton.SetActive(/* … */);
         // cmp w9, #0
-        if (w9 == 0) goto B17;
-        if (x8 != 0) goto B27;
-        goto B29;
+        if ((w9 & (1UL << 0)) == 0) goto B17;
+        goto B33;
 
     B17:
         if (x23 == 0) goto B29;
@@ -302,16 +304,16 @@ class CustomFancyScrollView<__Il2CppFullySharedGenericType, object>
 
     B24:
         UnresolvedCall();
-        goto B26;
+        goto B32;
 
     B25:
 
-    B26:
+    B32:
         CallIndirect(x8);
         // cmp w8, w20
-        if (x22 == 0) goto B29;
 
-    B27:
+    B33:
+        if (x22 == 0) goto B29;
         UI.CustomButton.SetActive(/* … */);
         if (x8 == 0) goto B10;
         CallIndirect(x9);
@@ -334,10 +336,10 @@ class CustomFancyScrollView<__Il2CppFullySharedGenericType, object>
 
     public void SetDraggable(bool enable)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -381,14 +383,14 @@ class CustomFancyScrollView<__Il2CppFullySharedGenericType, object>
     private void UpdateSelection(int index)
     {
         // cmp w8, w1
-        if (ArmCondition.EQ) goto B4;
-        if (x8 == 0) goto B3;
+        if (ArmCondition.EQ) goto B8;
+        if (x9 == 0) goto B2;
+        CallIndirect(x10);
+
+    B2:
         CallIndirect(x9);
 
-    B3:
-        CallIndirect(x9);
-
-    B4:
+    B8:
         return;
     }
 

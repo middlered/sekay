@@ -113,14 +113,14 @@ class NPCAvatarGreetingState
 
     private bool IsMatchCharacterVisitCount(MasterMysekaiCharacterTalkTweetGreetingCondition condition, int visitCount)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         // cmp w9, w2
         // cmp w8, w2
         // ccmp w9, w2, #0, gt
         // cmp w8, #0
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -281,10 +281,10 @@ class NPCAvatarGreetingState
         UnresolvedCall();
 
     B32:
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B56;
         UnresolvedCall();
 
-    B34:
+    B56:
         TailCall(CP.LogUtility.LogError);
 
     B35:
@@ -346,7 +346,7 @@ class NPCAvatarGreetingState
 
     protected override void OnUpdateState()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -356,8 +356,9 @@ class NPCAvatarGreetingState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B39;
+    B63:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B39;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B62;
         if (x0 == 0) goto B8;
@@ -394,7 +395,7 @@ class NPCAvatarGreetingState
         // cmp w8, #2
         if (ArmCondition.NE) goto B39;
         if (x8 == 0) goto B40;
-        if (w9 != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         if (x0 == 0) goto B62;
         Mysekai.NPCAvatarPresenter.ChangeAnimation(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
@@ -422,10 +423,10 @@ class NPCAvatarGreetingState
         if (x8 == 0) goto B62;
         if (x0 == 0) goto B62;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
 
-    B36:
+    B66:
         if (w8 != 0) goto B38;
         UnresolvedCall();
 
@@ -450,10 +451,10 @@ class NPCAvatarGreetingState
         UnresolvedCall();
 
     B45:
-        if (w8 != 0) goto B47;
+        if (w8 != 0) goto B68;
         UnresolvedCall();
 
-    B47:
+    B68:
         CP.LogUtility.LogError(/* … */);
         if (x8 == 0) goto B62;
         if (x0 == 0) goto B62;
@@ -466,7 +467,8 @@ class NPCAvatarGreetingState
     B52:
         // fcmp s8, s0
         if (ArmCondition.LE) goto B57;
-        if (w8 == 0) goto B57;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B57;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B62;
         _ = Mysekai.NPCAvatarModel.CurrentSiteType;
@@ -497,7 +499,7 @@ class NPCAvatarGreetingState
 
     private MasterMysekaiCharacterTalkTweetGreeting SelectTweetGreeting(int visitCount)
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -659,10 +661,10 @@ class NPCAvatarGreetingState
 
     private void SetGreetingsTweetId(int visitCont)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         Mysekai.NPCAvatarGreetingState.SelectTweetGreeting(/* … */);
         if (x0 == 0) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;

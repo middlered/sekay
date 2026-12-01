@@ -10,7 +10,7 @@ class RecoverStamina
 
     public UniTask Execute(PostUserMysekaiBoostStaminaRecoveryApi postUserMysekaiHarvestApi)
     {
-        // Async MoveNext: 1492 bytes, 88 blocks, 35 conditional branches.
+        // Async MoveNext: 1436 bytes, 85 blocks, 32 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -18,11 +18,11 @@ class RecoverStamina
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: Sekai.Mysekai.StaminaData..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1524 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1468 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -54,7 +54,7 @@ class RecoverStamina
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateHarvestUserEventData>(/* … */);
-        if (x19 == 0) goto B11;
+        if (x20 == 0) goto B11;
         Mysekai.EventDispatcher.Publish(/* … */);
         TailCall(Sekai.Mysekai.RecoverStamina.ShowCompleteRecoverBoostDialog);
 

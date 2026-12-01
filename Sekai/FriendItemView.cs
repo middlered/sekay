@@ -10,10 +10,10 @@ class FriendItemView
 
     public void Dispose()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.PlayerFrameListCell.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -46,7 +46,7 @@ class FriendItemView
     B10:
         if (x0 == 0) goto B102;
         UnityEngine.UI.Selectable.set_interactable(/* … */);
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B105;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B17;
 
@@ -57,7 +57,7 @@ class FriendItemView
         if (x8 != 0) goto B23;
         goto B21;
 
-    B16:
+    B105:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
@@ -80,9 +80,6 @@ class FriendItemView
 
     B23:
         goto B26;
-
-    B24:
-        UnresolvedCall();
 
     B25:
         if (x8 == 0) goto B102;
@@ -110,7 +107,7 @@ class FriendItemView
 
     B35:
         // cmp x23, x9
-        if (ArmCondition.HS) goto B45;
+        if (ArmCondition.HS) goto B118;
         if (x22 == 0) goto B102;
         if (x9 == 0) goto B41;
 
@@ -122,41 +119,35 @@ class FriendItemView
     B41:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x8 != 0) goto B44;
+        if (x8 != 0) goto B106;
         goto B102;
 
     B43:
         CallIndirect(x8);
         if (x8 == 0) goto B102;
 
-    B44:
+    B106:
         // cmp x23, x9
-        if (ArmCondition.LO) goto B24;
-
-    B45:
+        if (ArmCondition.HS) goto B118;
         UnresolvedCall();
+        goto B25;
 
     B46:
         if (x8 == 0) goto B102;
         goto B51;
-
-    B48:
-        // cmp w28, w8
-        if (ArmCondition.HS) goto B45;
-        UnresolvedCall();
 
     B50:
         if (x8 == 0) goto B102;
 
     B51:
         // cmp w27, w9
-        if (ArmCondition.GE) goto B69;
+        if (ArmCondition.GE) goto B110;
         if (x0 == 0) goto B102;
         _ = Honor.HonorInfo.IsValid;
         if (w0 == 0) goto B50;
         if (x8 == 0) goto B102;
         // cmp w27, w9
-        if (ArmCondition.HS) goto B45;
+        if (ArmCondition.HS) goto B118;
         if (x8 == 0) goto B102;
         if (x22 == 0) goto B102;
         if (x8 == 0) goto B61;
@@ -168,7 +159,7 @@ class FriendItemView
 
     B62:
         // cmp w28, w9
-        if (ArmCondition.HS) goto B45;
+        if (ArmCondition.HS) goto B118;
         if (w8 != 0) goto B65;
         UnresolvedCall();
 
@@ -177,32 +168,37 @@ class FriendItemView
         if (x26 == 0) goto B102;
         if (x0 == 0) goto B48;
         UnresolvedCall();
-        if (x0 != 0) goto B48;
-        goto B82;
+        if (x0 == 0) goto B82;
 
-    B69:
-        if (x24 == 0) goto B102;
-        goto B74;
+    B48:
+        // cmp w28, w8
+        if (ArmCondition.HS) goto B118;
+        UnresolvedCall();
+        goto B50;
+
+    B110:
+        if (x25 == 0) goto B102;
+        goto B113;
 
     B71:
         // cmp x27, x8
-        if (ArmCondition.HS) goto B45;
+        if (ArmCondition.HS) goto B118;
         UnresolvedCall();
 
-    B73:
-        if (x24 == 0) goto B102;
+    B112:
+        if (x25 == 0) goto B102;
 
-    B74:
-        // cmp x27, x8
+    B113:
+        // cmp x22, x8
         if (ArmCondition.GE) goto B83;
-        if (x8 != 0) goto B73;
+        if (x8 != 0) goto B112;
         if (x8 == 0) goto B102;
         // cmp x27, x9
-        if (ArmCondition.HS) goto B45;
-        if (w8 != 0) goto B80;
+        if (ArmCondition.HS) goto B118;
+        if (w8 != 0) goto B117;
         UnresolvedCall();
 
-    B80:
+    B117:
         HonorUtility.InstantiateEmpty(/* … */);
         if (x0 == 0) goto B71;
         UnresolvedCall();
@@ -228,7 +224,7 @@ class FriendItemView
         // cmp w8, w9
         if (ArmCondition.GE) goto B93;
         // cmp w8, w9
-        if (ArmCondition.HS) goto B45;
+        if (ArmCondition.HS) goto B118;
         if (x0 == 0) goto B102;
         UnityEngine.GameObject.SetActive(/* … */);
 
@@ -250,6 +246,9 @@ class FriendItemView
         TailCall(UnityEngine.GameObject.SetActive);
 
     B102:
+        UnresolvedCall();
+
+    B118:
         UnresolvedCall();
     }
 

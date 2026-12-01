@@ -47,13 +47,13 @@ class MissionCellView
 
     public void SetProgress(int current, int max)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w21, w20
-        // cmp w21, #0
+    B12:
+        // cmp w20, w2
+        // cmp w20, #0
         if (x0 == 0) goto B9;
         CallIndirect(x9);
         if (w8 == 0) goto B6;

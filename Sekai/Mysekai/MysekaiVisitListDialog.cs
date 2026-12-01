@@ -28,27 +28,27 @@ class MysekaiVisitListDialog
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B7;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B7;
         _ = FriendViewData.UserId;
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B7;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B9;
-        if (w8 != 0) goto B8;
+        if (x8 == 0) goto B7;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B8:
+    B11:
         Mysekai.MysekaiUtility.ShowJoinOtherPlayerMysekaiVisitDialog(/* … */);
         return;
 
-    B9:
+    B7:
         UnresolvedCall();
     }
 
     private UniTask OnFinishFriendAPI(APICore<EmptyRequest, SuiteUser> core)
     {
-        // Async MoveNext: 1812 bytes, 114 blocks, 45 conditional branches.
+        // Async MoveNext: 1776 bytes, 111 blocks, 42 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.FixedSizeReuseScroller.Refresh x1
         // Async call: Sekai.FriendUtility.GetValidateFriends x1
@@ -61,11 +61,11 @@ class MysekaiVisitListDialog
         // Async call: UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.AddListener x1
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 3, 2292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2256 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -99,7 +99,7 @@ class MysekaiVisitListDialog
 
     public void Setup()
     {
-        // Generated implementations: 2, 420 bytes total.
+        // Generated implementations: 2, 388 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -117,7 +117,7 @@ class MysekaiVisitListDialog
 
     private static List<FriendViewData> Sort(List<FriendViewData> data)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

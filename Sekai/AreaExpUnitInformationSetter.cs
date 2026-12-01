@@ -33,10 +33,10 @@ class AreaExpUnitInformationSetter
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
 
-    B8:
-        if (w8 == 0) goto B14;
+    B22:
+        if (w9 == 0) goto B25;
 
-    B9:
+    B23:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B15;
         goto B20;
@@ -44,7 +44,7 @@ class AreaExpUnitInformationSetter
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B22;
 
     B12:
         LevelUtility.GetLvMax(/* … */);
@@ -54,9 +54,9 @@ class AreaExpUnitInformationSetter
         LevelUtility.GetNeedsLvUpExp(/* … */);
         if (x23 == 0) goto B21;
         UIPartsGaugeExp.Setup(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B23;
 
-    B14:
+    B25:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B20;
@@ -83,7 +83,7 @@ class AreaExpUnitInformationSetter
 
     public void SetupStatus(UnitType unitType, int rank, int totalExp)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -113,10 +113,10 @@ class AreaExpUnitInformationSetter
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
 
-    B8:
-        if (w8 == 0) goto B14;
+    B30:
+        if (w9 == 0) goto B33;
 
-    B9:
+    B31:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B15;
         goto B28;
@@ -124,7 +124,7 @@ class AreaExpUnitInformationSetter
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B30;
 
     B12:
         LevelUtility.GetLvMax(/* … */);
@@ -134,9 +134,9 @@ class AreaExpUnitInformationSetter
         LevelUtility.GetNeedsLvUpExp(/* … */);
         if (x23 == 0) goto B29;
         UIPartsGaugeExp.Setup(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B31;
 
-    B14:
+    B33:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B28;
@@ -145,24 +145,24 @@ class AreaExpUnitInformationSetter
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
         MasterDataManager.GetMasterLevel(/* … */);
-        if (w8 == 0) goto B19;
-        if (x22 != 0) goto B23;
-        goto B20;
+        if (w9 == 0) goto B36;
+        if (x1 != 0) goto B40;
+        goto B37;
 
-    B19:
+    B36:
         UnresolvedCall();
-        if (x22 != 0) goto B23;
+        if (x1 != 0) goto B40;
 
-    B20:
-        if (w9 != 0) goto B22;
+    B37:
+        if (w10 != 0) goto B39;
         UnresolvedCall();
 
-    B22:
+    B39:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B23:
+    B40:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B29;

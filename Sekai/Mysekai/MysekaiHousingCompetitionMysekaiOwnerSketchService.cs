@@ -11,7 +11,7 @@ class MysekaiHousingCompetitionMysekaiOwnerSketchService
 
     public UniTask<SketchRequestResultType> ExecuteAsync(int fixtureID)
     {
-        // Async MoveNext: 2820 bytes, 154 blocks, 57 conditional branches.
+        // Async MoveNext: 2780 bytes, 151 blocks, 54 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.LogUtility.LogException x1
@@ -37,17 +37,17 @@ class MysekaiHousingCompetitionMysekaiOwnerSketchService
         // Async call: System.Int32.ToString x1
         // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 4, 2996 bytes total.
+        // Generated implementations: 4, 2948 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

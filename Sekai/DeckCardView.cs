@@ -5,7 +5,7 @@ class DeckCardView
 {
     public DeckCardView()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.DeckCardViewBase..ctor);
     }
 
     private void OnClickCostumeSelect(MasterGameCharacter masterGameCharacter, CostumePartType partType, bool isMVOnlyDeck)
@@ -29,10 +29,10 @@ class DeckCardView
 
     B8:
         if (x8 == 0) goto B19;
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B11:
+    B21:
         CostumeUtility.GetWearingCostumeFromCard(/* … */);
         if (x0 == 0) goto B19;
         _ = UserCharacterCostume3D.UnitType;
@@ -88,19 +88,19 @@ class DeckCardView
 
     public void SetActiveAttribute(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveAttribute);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveCostume(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveCostume);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -166,19 +166,19 @@ class DeckCardView
 
     public void SetActiveLv(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveParamText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveMasterLv(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveMasterLv);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -201,10 +201,10 @@ class DeckCardView
 
     public void SetActiveSelectFrame(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveFrame);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -216,7 +216,7 @@ class DeckCardView
         UIPartsCardInfoView.SetActiveMasterLv(/* … */);
         if (x0 == 0) goto B5;
         CardViewDataBase.ExistsCard(/* … */);
-        if (x0 == 0) goto B5;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveCostume);
 
     B5:
@@ -225,18 +225,15 @@ class DeckCardView
 
     public override void Setup(CardDeckCutOutViewDataBase data, Action<CardDeckCutOutViewDataBase> onClick, Action<CardDeckCutOutViewDataBase> onLongPress)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        DeckCardViewBase.SetView(/* … */);
+    B30:
+        DeckCardViewBase.Setup(/* … */);
         if (x0 == 0) goto B25;
         CardViewDataBase.ExistsCard(/* … */);
         if (w0 == 0) goto B24;
@@ -264,7 +261,7 @@ class DeckCardView
         UnresolvedCall();
         if (x8 == 0) goto B25;
         UnresolvedCall();
-        if (x19 == 0) goto B25;
+        if (x20 == 0) goto B25;
         if (x0 == 0) goto B20;
         UnresolvedCall();
         if (x0 == 0) goto B27;
@@ -314,26 +311,26 @@ class DeckCardView
         AssetManager.LoadAssetBundle(/* … */);
         if (x0 == 0) goto B14;
         if (x8 == 0) goto B20;
-        if (x21 == 0) goto B11;
-        if (w9 == 0) goto B15;
+        if (x0 == 0) goto B23;
+        if ((w9 & (1UL << 0)) == 0) goto B26;
 
-    B11:
+    B23:
         // cmp w8, #0
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B13:
+    B25:
         AssetBundleNames.GetMemberCutoutFileName(/* … */);
         goto B18;
 
     B14:
         return;
 
-    B15:
-        if (w8 != 0) goto B17;
+    B26:
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B17:
+    B28:
         AssetBundleNames.GetMemberCutoutFileName(/* … */);
 
     B18:
@@ -347,7 +344,7 @@ class DeckCardView
 
     public void SetupCostumeInfo(bool isMVOnlyDeck)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -362,19 +359,16 @@ class DeckCardView
         MVOnlyDeckCacheData.LoadFromStorage(/* … */);
         UnresolvedCall();
         CallConstructor<DeckCostumeCell.CellData>(/* … */);
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         if (x22 == 0) goto B14;
         if (x9 == 0) goto B14;
         if (x8 == 0) goto B14;
         // cmp w9, w10
         if (ArmCondition.HS) goto B15;
-        if (x21 != 0) goto B11;
-        goto B14;
 
-    B10:
+    B18:
         if (x21 == 0) goto B14;
-
-    B11:
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B14;

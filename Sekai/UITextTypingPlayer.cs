@@ -108,7 +108,7 @@ class UITextTypingPlayer
 
     public IEnumerator PlayCore(string text, Action onFinished)
     {
-        // Generated implementations: 6, 808 bytes total.
+        // Generated implementations: 6, 856 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

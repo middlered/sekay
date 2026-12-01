@@ -38,10 +38,10 @@ class PlayerActionSensor
 
     public Vector3 get_Dir()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.get_forward);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -58,10 +58,10 @@ class PlayerActionSensor
     B2:
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         return Result();
 
     B6:

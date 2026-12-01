@@ -69,7 +69,7 @@ class ScreenLayerSerialCodeStampRallyPresenter
 
     public UniTask ExecuteReceiveProcess()
     {
-        // Async MoveNext: 5044 bytes, 340 blocks, 145 conditional branches.
+        // Async MoveNext: 4876 bytes, 331 blocks, 137 conditional branches.
         // Async call: CP.LogUtility.WriteLog x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
@@ -83,11 +83,11 @@ class ScreenLayerSerialCodeStampRallyPresenter
         // Async call: System.Delegate.Combine x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x6
-        // Generated implementations: 3, 5116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 4940 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -102,7 +102,7 @@ class ScreenLayerSerialCodeStampRallyPresenter
 
     public UniTask PrepareDisplay()
     {
-        // Async MoveNext: 1964 bytes, 124 blocks, 47 conditional branches.
+        // Async MoveNext: 1916 bytes, 121 blocks, 44 conditional branches.
         // Async call: CP.LogUtility.WriteLog x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.ScreenLayerSerialCodeStampRallyView.SetTexture x1
@@ -111,11 +111,11 @@ class ScreenLayerSerialCodeStampRallyPresenter
         // Async call: Sekai.ScreenManager.ReleaseNetworkIndicatorScreen x2
         // Async call: Sekai.ScreenManager.ShowNetworkIndicatorScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x5
-        // Generated implementations: 2, 1976 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1928 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -125,14 +125,14 @@ class ScreenLayerSerialCodeStampRallyPresenter
 
     private UniTask PrepareSerialCodeThumbnailsAsync()
     {
-        // Async MoveNext: 1236 bytes, 82 blocks, 35 conditional branches.
+        // Async MoveNext: 1176 bytes, 79 blocks, 32 conditional branches.
         // Async call: Sekai.ScreenLayerSerialCodeStampRallyView.CreateSerialCodeThumbnails x1
         // Async call: Sekai.ScreenLayerSerialCodeStampRallyView.ShowReceivedEffect x1
-        // Generated implementations: 2, 1248 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1188 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -142,13 +142,13 @@ class ScreenLayerSerialCodeStampRallyPresenter
 
     private UniTask PrepareTextureAsync()
     {
-        // Async MoveNext: 1184 bytes, 74 blocks, 32 conditional branches.
+        // Async MoveNext: 1124 bytes, 71 blocks, 29 conditional branches.
         // Async call: Sekai.ScreenLayerSerialCodeStampRallyView.SetTexture x1
-        // Generated implementations: 2, 1196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -159,7 +159,7 @@ class ScreenLayerSerialCodeStampRallyPresenter
     public void Setup(ScreenLayerSerialCodeStampRallyView view, ScreenLayerSerialCodeStampRallyBootData bootArg)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -167,7 +167,7 @@ class ScreenLayerSerialCodeStampRallyPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnresolvedCall();
         if (x0 == 0) goto B24;
         _ = UnityEngine.Component.gameObject;
@@ -241,14 +241,14 @@ class ScreenLayerSerialCodeStampRallyPresenter
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         return;
 
@@ -264,8 +264,6 @@ class ScreenLayerSerialCodeStampRallyPresenter
     public bool get_ShouldRefreshArea()
     {
         if (x8 == 0) goto B2;
-        // cmp w8, #0
-        return Result();
 
     B2:
         return Result();

@@ -5,12 +5,12 @@ class MatchingRoom
 {
     public MatchingRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
-        TailCall(Sekai.CheerfulCarnival.CarnivalRoomBase..ctor);
+        TailCall(Sekai.MultiLive.MultiLiveRoomBase..ctor);
     }
 
     private void AddMatchmakeCondition()
@@ -49,10 +49,10 @@ class MatchingRoom
 
     public void CancelPartyReady()
     {
-        CheerfulCarnival.CarnivalRoomBase.GetRoomStep(/* … */);
+        MultiLive.MultiLiveRoomBase.GetRoomStepAsPrimitiveInt(/* … */);
         // cmp w0, #3
         if (ArmCondition.GT) goto B2;
-        TailCall(Sekai.CheerfulCarnival.CarnivalRoomBase.SetPlayerStatus);
+        TailCall(Sekai.MultiLive.MultiLiveRoomBase.SendPlayerProperty);
 
     B2:
         return;
@@ -60,13 +60,22 @@ class MatchingRoom
 
     public void CancelReadyFinal()
     {
-        CheerfulCarnival.CarnivalRoomBase.GetVersusRoomStep(/* … */);
-        // cmp w0, #2
-        if (ArmCondition.GT) goto B9;
-        TailCall(Sekai.CheerfulCarnival.CarnivalRoomBase.SetPlayerStatus);
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B9:
+    B12:
+        if (x0 == 0) goto B16;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B15;
+        MultiLive.MultiLiveRoomBase.SendPlayerProperty(/* … */);
+
+    B15:
         return;
+
+    B16:
+        UnresolvedCall();
     }
 
     private void CheckAllReadyFinal()
@@ -78,21 +87,32 @@ class MatchingRoom
     B2:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B16;
-        if (w8 == 0) goto B22;
-        CheerfulCarnival.CarnivalRoomBase.GetVersusRoomStep(/* … */);
-        // cmp w0, #2
-        if (ArmCondition.NE) goto B22;
-        CheerfulCarnival.CarnivalRoomBase.CheckAllPlayerStatus(/* … */);
-        if (w0 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B27:
+        if (x0 == 0) goto B16;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        MultiLive.MultiLiveRoomBase.CheckAllPlayerPropertyValue(/* … */);
+        if (w0 == 0) goto B34;
         if (x0 == 0) goto B16;
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
         if (x0 == 0) goto B16;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         if (x0 == 0) goto B16;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
-        TailJumpIndirect(x4);
+        CallIndirect(x9);
 
-    B22:
+    B34:
         return;
 
     B16:
@@ -109,13 +129,18 @@ class MatchingRoom
     B2:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B14;
-        if (w8 == 0) goto B17;
-        CheerfulCarnival.CarnivalRoomBase.CheckAllPlayerStatus(/* … */);
-        if (w0 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        MultiLive.MultiLiveRoomBase.CheckAllPlayerPropertyValue(/* … */);
+        if (w0 == 0) goto B23;
         if (x0 == 0) goto B14;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, #3
-        if (ArmCondition.NE) goto B17;
+        if (ArmCondition.NE) goto B23;
         if (x0 == 0) goto B14;
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
         if (x0 == 0) goto B14;
@@ -124,7 +149,7 @@ class MatchingRoom
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         CallIndirect(x9);
 
-    B17:
+    B23:
         return;
 
     B14:
@@ -141,13 +166,18 @@ class MatchingRoom
     B2:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B14;
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         if (x0 == 0) goto B14;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, #6
-        if (ArmCondition.NE) goto B17;
-        CheerfulCarnival.CarnivalRoomBase.CheckAllPlayerStatus(/* … */);
-        if (w0 == 0) goto B17;
+        if (ArmCondition.NE) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        MultiLive.MultiLiveRoomBase.CheckAllPlayerPropertyValue(/* … */);
+        if (w0 == 0) goto B23;
         if (x0 == 0) goto B14;
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
         if (x0 == 0) goto B14;
@@ -156,7 +186,7 @@ class MatchingRoom
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         CallIndirect(x9);
 
-    B17:
+    B23:
         return;
 
     B14:
@@ -175,12 +205,13 @@ class MatchingRoom
     B2:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B18;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B18;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         if (w8 == 0) goto B8;
         // cmp w20, w8
-        if (ArmCondition.GE) goto B19;
+        if (ArmCondition.GE) goto B21;
 
     B7:
         return;
@@ -190,8 +221,12 @@ class MatchingRoom
         // cmp w20, w8
         if (ArmCondition.LT) goto B7;
 
-    B19:
-        CheerfulCarnival.CarnivalRoomBase.CheckAllPlayerStatus(/* … */);
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        MultiLive.MultiLiveRoomBase.CheckAllPlayerPropertyValue(/* … */);
         if (w0 == 0) goto B7;
         if (x0 == 0) goto B18;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
@@ -212,8 +247,8 @@ class MatchingRoom
 
     private void CheckPartyFixed()
     {
-        // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B115;
+        // Generated implementations: 2, 64 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B120;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -239,19 +274,20 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B115:
+    B120:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingRoom.<>c__DisplayClass179_0>(/* … */);
         if (x20 == 0) goto B95;
         UnresolvedCall();
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B95;
-        if (w8 == 0) goto B92;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B92;
         if (x0 == 0) goto B95;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         if (w8 == 0) goto B9;
         // cmp w21, w8
-        if (ArmCondition.GE) goto B116;
+        if (ArmCondition.GE) goto B122;
         goto B92;
 
     B9:
@@ -259,8 +295,12 @@ class MatchingRoom
         // cmp w21, w8
         if (ArmCondition.LT) goto B92;
 
-    B116:
-        CheerfulCarnival.CarnivalRoomBase.CheckAllPlayerStatus(/* … */);
+    B122:
+        if ((w8 & (1UL << 0)) != 0) goto B124;
+        UnresolvedCall();
+
+    B124:
+        MultiLive.MultiLiveRoomBase.CheckAllPlayerPropertyValue(/* … */);
         if (w0 == 0) goto B92;
         if (x0 == 0) goto B95;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
@@ -293,38 +333,43 @@ class MatchingRoom
         UnresolvedCall();
         if (x0 == 0) goto B95;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 != 0) goto B27;
+        if (w9 == 0) goto B129;
+        if (x23 == 0) goto B130;
+
+    B127:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B133;
+        goto B95;
+
+    B129:
+        UnresolvedCall();
+        if (x23 != 0) goto B127;
+
+    B130:
+        if (w10 != 0) goto B132;
         UnresolvedCall();
 
-    B27:
-        if (x24 != 0) goto B31;
-        if (w9 != 0) goto B30;
-        UnresolvedCall();
-
-    B30:
+    B132:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B31:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B95;
-        if (x9 == 0) goto B36;
+
+    B133:
+        if (x9 == 0) goto B134;
 
     B34:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B37;
+        if (ArmCondition.EQ) goto B138;
         if (ArmCondition.NE) goto B34;
 
-    B36:
+    B134:
         UnresolvedCall();
-        goto B38;
+        CallIndirect(x9);
+        if (x0 == 0) goto B139;
 
-    B37:
-
-    B38:
-        CallIndirect(x8);
-        if (x0 == 0) goto B102;
+    B135:
 
     B40:
         if (x9 == 0) goto B44;
@@ -342,7 +387,7 @@ class MatchingRoom
 
     B46:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B59;
+        if ((w0 & (1UL << 0)) == 0) goto B137;
         if (x23 == 0) goto B99;
         if (x9 == 0) goto B52;
 
@@ -370,7 +415,7 @@ class MatchingRoom
         UnresolvedCall();
         goto B100;
 
-    B59:
+    B137:
         if (x24 == 0) goto B67;
 
     B60:
@@ -385,6 +430,13 @@ class MatchingRoom
         UnresolvedCall();
         goto B66;
 
+    B138:
+        CallIndirect(x9);
+        if (x0 != 0) goto B135;
+
+    B139:
+        goto B58;
+
     B65:
 
     B66:
@@ -392,9 +444,9 @@ class MatchingRoom
 
     B67:
         if (x23 != 0) goto B103;
-        // cmp w27, #0xa
+        // cmp w26, #0xa
         if (ArmCondition.EQ) goto B70;
-        if (w27 != 0) goto B92;
+        if (w26 != 0) goto B92;
 
     B70:
         // cmp w25, #4
@@ -403,18 +455,18 @@ class MatchingRoom
         // cmp x9, x10
         // cmp x12, #0x14
         // ccmp w9, w12, #0, hs
-        if (ArmCondition.LO) goto B75;
+        if (ArmCondition.LO) goto B142;
 
     B74:
         if (ArmCondition.NE) goto B74;
 
-    B75:
+    B142:
 
-    B76:
-        // cmp w12, w8
+    B143:
+        // cmp w9, w8
         if (ArmCondition.HS) goto B101;
-        // cmp w12, #4
-        if (ArmCondition.NE) goto B76;
+        // cmp w9, #5
+        if (ArmCondition.NE) goto B143;
 
     B78:
         if (x8 == 0) goto B95;
@@ -425,7 +477,7 @@ class MatchingRoom
         if (x8 == 0) goto B95;
         UnresolvedCall();
         CallConstructor<CheerfulCarnival.PostUserPartyAPI>(/* … */);
-        goto B88;
+        goto B147;
 
     B83:
         if (w9 != 0) goto B85;
@@ -439,13 +491,13 @@ class MatchingRoom
         UnresolvedCall();
         CallConstructor<CheerfulCarnival.PostUserPartyAPI>(/* … */);
 
-    B88:
+    B147:
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B95;
+        if (x23 == 0) goto B95;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B95;
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
@@ -462,7 +514,7 @@ class MatchingRoom
         MultiLive.MultiLiveRoomBase.UserIdToLong(/* … */);
         UnresolvedCall();
         CallConstructor<CheerfulCarnival.PostUserPartyAPI>(/* … */);
-        goto B88;
+        goto B147;
 
     B95:
         UnresolvedCall();
@@ -487,13 +539,10 @@ class MatchingRoom
     B101:
         UnresolvedCall();
 
-    B102:
-        goto B58;
-
     B103:
         UnresolvedCall();
-        goto B108;
         goto B109;
+        goto B108;
         goto B109;
         goto B109;
         goto B108;
@@ -537,27 +586,32 @@ class MatchingRoom
     B2:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B24;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B24;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B24;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        if (w8 == 0) goto B9;
-        // cmp w20, w8
-        if (ArmCondition.GE) goto B25;
+        if (w9 == 0) goto B31;
+        // cmp w0, w8
+        if (ArmCondition.GE) goto B32;
 
     B8:
         return;
 
-    B9:
+    B31:
         UnresolvedCall();
-        // cmp w20, w8
+        // cmp w0, w8
         if (ArmCondition.LT) goto B8;
 
-    B25:
-        CheerfulCarnival.CarnivalRoomBase.CheckAllPlayerStatus(/* … */);
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
+        MultiLive.MultiLiveRoomBase.CheckAllPlayerPropertyValue(/* … */);
         if (w0 == 0) goto B8;
-        // cmp w22, #1
+        // cmp w21, #1
         if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B24;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
@@ -573,7 +627,7 @@ class MatchingRoom
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         CallIndirect(x9);
         UnresolvedCall();
-        CallConstructor<CheerfulCarnival.PostUserLiveRequest>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B24;
         MultiLive.MultiLiveRoomBase.UserIdToLong(/* … */);
@@ -586,7 +640,7 @@ class MatchingRoom
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B24;
+        if (x23 == 0) goto B24;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -596,7 +650,9 @@ class MatchingRoom
 
     public override void ClearEvents()
     {
-        CheerfulCarnival.CarnivalRoomBase.ClearEvents(/* … */);
+        MultiLive.MultiLiveRoomBase.ClearEvents(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -613,27 +669,35 @@ class MatchingRoom
     private IEnumerator CountDownMoveTimeout()
     {
         // Generated implementations: 6, 884 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingRoom.<CountDownMoveTimeout>d__153>(/* … */);
+        if (x20 == 0) goto B8;
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     private IEnumerator CountDownVersusFixTimeout()
     {
         // Generated implementations: 6, 644 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingRoom.<CountDownVersusFixTimeout>d__155>(/* … */);
+        if (x20 == 0) goto B8;
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     private void Create(Room.RoomSyncType syncType)
@@ -852,26 +916,30 @@ class MatchingRoom
     B7:
         if (x0 == 0) goto B20;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B11;
-        if (x23 != 0) goto B15;
-        goto B12;
+        if (w8 == 0) goto B23;
+        if (x1 == 0) goto B12;
 
-    B11:
+    B22:
+        ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B16;
+        goto B20;
+
+    B23:
         UnresolvedCall();
-        if (x23 != 0) goto B15;
+        if (x1 != 0) goto B22;
 
     B12:
-        if (w9 != 0) goto B14;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B14:
+    B24:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B15:
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B20;
+
+    B16:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x21 == 0) goto B20;
         CP.Realtime.SyncProperty.PackToObject(/* … */);
@@ -892,7 +960,7 @@ class MatchingRoom
 
     protected override byte[] CreateSearchRandomJoinData(SearchMatchmakeConditionPayload searchCondition, RoomProperty roomProp, PlayerProperty playerProp)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -900,7 +968,7 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
         if (x0 == 0) goto B16;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
@@ -1012,7 +1080,7 @@ class MatchingRoom
     private void ExecuteLiveResultAPI(Action onSuccessed)
     {
         // Generated implementations: 1, 320 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B49;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1034,9 +1102,9 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B49:
+    B52:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingRoom.<>c__DisplayClass187_0>(/* … */);
         if (x20 == 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
@@ -1051,12 +1119,12 @@ class MatchingRoom
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -1072,12 +1140,12 @@ class MatchingRoom
         goto B7;
 
     B16:
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B54:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -1102,8 +1170,14 @@ class MatchingRoom
         if (x0 == 0) goto B37;
         if (x21 == 0) goto B37;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        CheerfulCarnival.CarnivalRoomBase.GetLiveId(/* … */);
-        if (x24 == 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B57:
+        if (x0 == 0) goto B37;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        if (x22 == 0) goto B37;
         if (x8 == 0) goto B37;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -1113,7 +1187,7 @@ class MatchingRoom
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B37;
+        if (x23 == 0) goto B37;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -1299,12 +1373,12 @@ class MatchingRoom
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B46;
 
-    B10:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B11:
@@ -1339,22 +1413,22 @@ class MatchingRoom
 
     B25:
         UnresolvedCall();
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
 
-    B48:
+    B53:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B21;
         UnresolvedCall();
 
-    B51:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1446,45 +1520,50 @@ class MatchingRoom
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B24;
+        goto B29;
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+    B28:
+        if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B10:
         UnresolvedCall();
 
-    B24:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
-        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
-        // cmp w0, #0xe
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B31:
+        MultiLive.MultiLiveRoomBase.GetPlayerProperty<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #0xe
         goto B5;
 
     B14:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B25:
+    B32:
         return Result();
 
     B16:
         UnresolvedCall();
-        goto B18;
-        goto B18;
+        goto B33;
+        goto B33;
 
-    B18:
+    B33:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B25;
+        if (x19 == 0) goto B32;
         UnresolvedCall();
 
-    B21:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1492,7 +1571,7 @@ class MatchingRoom
 
     public override void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1502,7 +1581,7 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         CheerfulCarnival.CarnivalRoomBase.Initialize(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -1568,15 +1647,25 @@ class MatchingRoom
 
     public bool IsPartyReady(Player player)
     {
-        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
-        // cmp w0, #3
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
+        MultiLive.MultiLiveRoomBase.GetPlayerProperty<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #3
         return Result();
     }
 
     public bool IsReadyFinal(Player player)
     {
-        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
-        // cmp w0, #8
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
+        MultiLive.MultiLiveRoomBase.GetPlayerProperty<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #8
         return Result();
     }
 
@@ -1633,7 +1722,7 @@ class MatchingRoom
 
     private void JoinComplete()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
         if (w8 == 0) goto B8;
 
     B2:
@@ -1649,7 +1738,7 @@ class MatchingRoom
         if (x0 == 0) goto B32;
         TailJumpIndirect(x2);
 
-    B7:
+    B42:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1668,21 +1757,32 @@ class MatchingRoom
         MultiLive.MultiLiveRoomBase.SendLobbyIdAndTotalPowerLimit(/* … */);
 
     B11:
-        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B43;
         CallIndirect(x9);
 
-    B35:
+    B43:
         MultiLive.MultiLiveRoomBase.SetupMasterLobbyFromRoom(/* … */);
-        CheerfulCarnival.CarnivalRoomBase.GetJoinedRoomType(/* … */);
-        _ = MultiLive.MultiLiveRoomBase.IsPrivateRoomPublished;
-        if (w20 != 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
+        UnresolvedCall();
         UnresolvedCall();
 
-    B36:
+    B45:
+        if (x0 == 0) goto B32;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        _ = MultiLive.MultiLiveRoomBase.IsPrivateRoomPublished;
+        if (w20 != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
         _ = CP.Realtime.Room.MyPlayer;
-        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
-        // cmp w0, #1
-        if (ArmCondition.HI) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B49:
+        MultiLive.MultiLiveRoomBase.GetPlayerProperty<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.HI) goto B52;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B32;
         if (x0 == 0) goto B32;
@@ -1701,10 +1801,11 @@ class MatchingRoom
         CP.Realtime.Room.SendPlayerProperty(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B32;
-        if (w8 == 0) goto B38;
-        TailCall(Sekai.CheerfulCarnival.MatchingRoom.RestartMatchingRoom);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B52;
+        CheerfulCarnival.MatchingRoom.RestartMatchingRoom(/* … */);
 
-    B38:
+    B52:
         return;
 
     B32:
@@ -1853,7 +1954,7 @@ class MatchingRoom
     private APIErrorHandleActionAssign LiveFinishAlreadyEndErrorHandler()
     {
         // Generated implementations: 2, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1863,7 +1964,7 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<GetSuiteUserAPI>(/* … */);
         _ = APIExecutor.Instance;
@@ -1871,7 +1972,7 @@ class MatchingRoom
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B4;
+        if (x23 == 0) goto B4;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
@@ -1899,14 +2000,14 @@ class MatchingRoom
     B2:
         MultiLive.MultiLiveRoomBase.UpdateMyPlayerBasicInfo(/* … */);
         Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
@@ -1919,16 +2020,23 @@ class MatchingRoom
     public void MatchingLanded()
     {
         _ = CP.Realtime.Room.MyPlayer;
-        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
-        // cmp w0, #0xf
-        if (ArmCondition.NE) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B12:
+        MultiLive.MultiLiveRoomBase.GetPlayerProperty<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #0xf
+        if (ArmCondition.NE) goto B14;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B7;
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         CheerfulCarnival.MatchingRoom.RestartMatchingRoom(/* … */);
 
-    B9:
-        TailCall(Sekai.CheerfulCarnival.CarnivalRoomBase.SetPlayerStatus);
+    B14:
+        MultiLive.MultiLiveRoomBase.SendPlayerProperty(/* … */);
+        return;
 
     B7:
         UnresolvedCall();
@@ -1936,10 +2044,11 @@ class MatchingRoom
 
     public void MatchingLandedRestart()
     {
-        CheerfulCarnival.CarnivalRoomBase.SetPlayerStatus(/* … */);
+        MultiLive.MultiLiveRoomBase.SendPlayerProperty(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B4;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         TailCall(Sekai.CheerfulCarnival.MatchingRoom.RestartMatchingRoom);
 
     B3:
@@ -2032,13 +2141,29 @@ class MatchingRoom
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B22;
         MultiplayCore.CreateMatchingId(/* … */);
-        _ = CheerfulCarnival.CarnivalRoomBase.UniqueTeamId;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B30:
+        _ = CP.Realtime.Room.MyPlayer;
+        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B22;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         CheerfulCarnival.CarnivalRoomBase.GetPartyTotalPower(/* … */);
         if (x22 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        _ = CheerfulCarnival.CarnivalRoomBase.UniqueTeamId;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B35:
+        _ = CP.Realtime.Room.MyPlayer;
+        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B22;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         CheerfulCarnival.CarnivalRoomBase.GetPartyTotalPower(/* … */);
         if (x22 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
@@ -2048,12 +2173,12 @@ class MatchingRoom
         CallConstructor<CP.Realtime.SearchMatchmakeConditionPayload>(/* … */);
         if (w20 == 0) goto B20;
         CP.Realtime.Room.MatchingMoveOrCreate(/* … */);
-        goto B26;
+        goto B38;
 
     B20:
         CP.Realtime.Room.MatchingMove(/* … */);
 
-    B26:
+    B38:
         return;
 
     B22:
@@ -2130,7 +2255,7 @@ class MatchingRoom
 
     B2:
         // cmp w8, #5
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B11;
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
         CheerfulCarnival.MatchingRoom.SetupMoveRoomPlayerProperty(/* … */);
@@ -2141,13 +2266,13 @@ class MatchingRoom
         UnresolvedCall();
         TailJumpIndirect(x5);
 
-    B6:
+    B12:
         System.Enum.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B8:
+    B14:
         UnityEngine.Debug.LogError(/* … */);
         if (x8 == 0) goto B10;
         CallIndirect(x9);
@@ -2161,20 +2286,16 @@ class MatchingRoom
 
     protected void MoveVersusRoom(string roomId)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         // cmp w8, #5
         if (ArmCondition.NE) goto B4;
-
-    B2:
         CheerfulCarnival.MatchingRoom.JoinedVersusRoom(/* … */);
         TailCall(Sekai.CheerfulCarnival.MatchingRoom.Move);
-
-    B3:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        // cmp w8, #5
-        if (ArmCondition.EQ) goto B2;
 
     B4:
         if (x8 == 0) goto B6;
@@ -2213,41 +2334,37 @@ class MatchingRoom
 
     protected void OnAPIErrorExit()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B9;
-        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B11;
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B0;
+        UnresolvedCall();
 
-    B3:
+    B0:
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         if (w8 == 0) goto B12;
+
+    B4:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
 
-    B5:
-        if (w8 != 0) goto B7;
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
         if (x0 == 0) goto B14;
         TailCall(Sekai.CheerfulCarnival.MultiplayControllerBase<object>.InvokeDisconnectError);
 
-    B9:
+    B21:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-
-    B10:
-        UnresolvedCall();
-        if (w8 != 0) goto B3;
-
-    B11:
-        UnresolvedCall();
-        goto B3;
+        if (w8 != 0) goto B4;
 
     B12:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B20;
 
     B13:
         return;
@@ -2258,33 +2375,48 @@ class MatchingRoom
 
     protected override void OnAnnounceMoveRoom(string userId, string roomId)
     {
-        CheerfulCarnival.CarnivalRoomBase.GetJoinedRoomType(/* … */);
-        // cmp w0, #1
-        if (ArmCondition.EQ) goto B21;
-        if (w0 != 0) goto B23;
-        CheerfulCarnival.CarnivalRoomBase.GetRoomStep(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B26:
+        if (x0 == 0) goto B36;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B31;
+        if (w8 != 0) goto B30;
+        MultiLive.MultiLiveRoomBase.GetRoomStepAsPrimitiveInt(/* … */);
         // cmp w8, #4
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B30;
         // cmp w8, #5
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B30;
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B22;
-        goto B23;
+        if ((w0 & (1UL << 0)) != 0) goto B35;
 
-    B21:
-        CheerfulCarnival.CarnivalRoomBase.GetVersusRoomStep(/* … */);
-        if (w0 != 0) goto B23;
-        // cmp w8, #5
-        if (ArmCondition.NE) goto B23;
-        System.String.op_Inequality(/* … */);
-        if (w0 == 0) goto B23;
-
-    B22:
-        CheerfulCarnival.MatchingRoom.MoveVersusRoom(/* … */);
-        TailCall(Sekai.CheerfulCarnival.MatchingRoom.StartMoveTimeoutCount);
-
-    B23:
+    B30:
         return;
+
+    B31:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B33:
+        if (x0 == 0) goto B36;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B30;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B30;
+        System.String.op_Inequality(/* … */);
+        if (w0 == 0) goto B30;
+
+    B35:
+        CheerfulCarnival.MatchingRoom.MoveVersusRoom(/* … */);
+        CheerfulCarnival.MatchingRoom.StartMoveTimeoutCount(/* … */);
+        return;
+
+    B36:
+        UnresolvedCall();
     }
 
     protected override void OnAnnounceRecreateRoom(string userId, string roomId)
@@ -2331,49 +2463,55 @@ class MatchingRoom
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B48;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B66;
-        CheerfulCarnival.CarnivalRoomBase.GetJoinedRoomType(/* … */);
-        // cmp w0, #1
+        if ((w0 & (1UL << 0)) != 0) goto B93;
+        if ((w8 & (1UL << 0)) != 0) goto B70;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B70:
+        if (x0 == 0) goto B48;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w23, #1
         if (ArmCondition.EQ) goto B14;
-        if (w21 != 0) goto B61;
+        if (w23 != 0) goto B83;
         // cmp w8, #5
-        if (ArmCondition.NE) goto B61;
+        if (ArmCondition.NE) goto B83;
         if (x0 == 0) goto B48;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        if (w8 == 0) goto B58;
-        // cmp w22, w8
+        if (w9 == 0) goto B80;
+        // cmp w0, w8
         if (ArmCondition.GT) goto B25;
-        goto B61;
+        goto B83;
 
     B14:
         if (x0 == 0) goto B48;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        if (w8 == 0) goto B56;
-        // cmp w22, w8
+        if (w8 == 0) goto B76;
+        // cmp w21, w8
         if (ArmCondition.LT) goto B19;
-        goto B61;
+        goto B83;
 
-    B56:
+    B76:
         UnresolvedCall();
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B61;
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B83;
 
     B19:
         if (x0 == 0) goto B48;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        if (w8 != 0) goto B57;
+        if (w9 != 0) goto B79;
         UnresolvedCall();
 
-    B57:
-        // cmp w22, w8
-        if (ArmCondition.LE) goto B61;
+    B79:
+        // cmp w0, w8
+        if (ArmCondition.LE) goto B83;
         CheerfulCarnival.MatchingRoom.StartVersusFixTimeoutCount(/* … */);
-        goto B61;
+        goto B83;
 
-    B58:
+    B80:
         UnresolvedCall();
-        // cmp w22, w8
-        if (ArmCondition.LE) goto B61;
+        // cmp w0, w8
+        if (ArmCondition.LE) goto B83;
 
     B25:
         UnresolvedCall();
@@ -2388,36 +2526,48 @@ class MatchingRoom
     B29:
         if (w8 == 0) goto B49;
         UnresolvedCall();
-        if (w8 != 0) goto B59;
+        if (w8 != 0) goto B81;
         UnresolvedCall();
 
-    B59:
+    B81:
         CP.LogUtility.LogError(/* … */);
-        if (x8 == 0) goto B66;
-        CallIndirect(x9);
-        goto B66;
+        if (x8 != 0) goto B92;
+        goto B93;
 
-    B61:
-        if (x22 == 0) goto B62;
+    B83:
+        if (x21 == 0) goto B84;
         MultiLive.MultiLiveRoomBase.GetPartyMembers(/* … */);
         CallIndirect(x8);
 
-    B62:
+    B84:
         CP.Realtime.Room.GetPlayer(/* … */);
-        // cmp w21, #1
+        // cmp w23, #1
         if (ArmCondition.HI) goto B45;
-        CheerfulCarnival.CarnivalRoomBase.GetVersusRoomStep(/* … */);
-        if (w0 != 0) goto B45;
-        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
-        // cmp w0, #6
+        if ((w8 & (1UL << 0)) != 0) goto B87;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B87:
+        if (x0 == 0) goto B48;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B91;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B91:
+        MultiLive.MultiLiveRoomBase.GetPlayerProperty<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #6
         if (ArmCondition.NE) goto B45;
         CheerfulCarnival.MatchingRoom.CheckVersusFixed(/* … */);
 
     B45:
-        if (x8 == 0) goto B66;
-        TailJumpIndirect(x2);
+        if (x8 == 0) goto B93;
 
-    B66:
+    B92:
+        CallIndirect(x9);
+
+    B93:
         return;
 
     B48:
@@ -2554,16 +2704,22 @@ class MatchingRoom
 
     protected override void OnLeavePlayer(string userId)
     {
-        if (x20 == 0) goto B26;
+        if (x20 == 0) goto B35;
         MultiLive.MultiLiveRoomBase.GetPartyMembers(/* … */);
         CallIndirect(x8);
 
-    B26:
-        CheerfulCarnival.CarnivalRoomBase.GetJoinedRoomType(/* … */);
-        // cmp w0, #1
-        if (ArmCondition.EQ) goto B29;
-        if (w0 != 0) goto B21;
-        CheerfulCarnival.CarnivalRoomBase.GetRoomStep(/* … */);
+    B35:
+        if ((w8 & (1UL << 0)) != 0) goto B37;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B37:
+        if (x0 == 0) goto B49;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B41;
+        if (w8 != 0) goto B21;
+        MultiLive.MultiLiveRoomBase.GetRoomStepAsPrimitiveInt(/* … */);
         // cmp w0, #6
         if (ArmCondition.HI) goto B19;
         // tst w8, w9
@@ -2572,12 +2728,18 @@ class MatchingRoom
         if (ArmCondition.NE) goto B18;
         goto B19;
 
-    B29:
-        CheerfulCarnival.CarnivalRoomBase.GetVersusRoomStep(/* … */);
-        if (w0 == 0) goto B18;
-        // cmp w0, #7
+    B41:
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B43:
+        if (x0 == 0) goto B49;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B18;
+        // cmp w8, #7
         if (ArmCondition.EQ) goto B21;
-        // cmp w0, #6
+        // cmp w8, #6
         if (ArmCondition.NE) goto B19;
         CheerfulCarnival.MatchingRoom.CheckAllResultReady(/* … */);
         goto B21;
@@ -2591,11 +2753,14 @@ class MatchingRoom
         CallIndirect(x9);
 
     B21:
-        if (x8 == 0) goto B33;
-        TailJumpIndirect(x2);
+        if (x8 == 0) goto B48;
+        CallIndirect(x9);
 
-    B33:
+    B48:
         return;
+
+    B49:
+        UnresolvedCall();
     }
 
     protected override void OnMatchingMoveOrScaleUp(bool isMoved)
@@ -2636,30 +2801,42 @@ class MatchingRoom
         // cmp w21, #0x64
         if (ArmCondition.NE) goto B19;
         if ((w20 & (1UL << 0)) != 0) goto B19;
-        CheerfulCarnival.CarnivalRoomBase.GetJoinedRoomType(/* … */);
-        // cmp w0, #1
-        if (ArmCondition.EQ) goto B32;
-        if (w0 != 0) goto B19;
-        CheerfulCarnival.CarnivalRoomBase.GetRoomStep(/* … */);
-        // cmp w0, #1
-        if (ArmCondition.NE) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B9:
         if (x0 == 0) goto B26;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.EQ) goto B39;
+        if (w8 != 0) goto B19;
+        MultiLive.MultiLiveRoomBase.GetRoomStepAsPrimitiveInt(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B19;
+        if (x0 == 0) goto B26;
+        goto B45;
+
+    B39:
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B41:
+        if (x0 == 0) goto B26;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B43;
 
     B19:
         return;
 
-    B32:
-        CheerfulCarnival.CarnivalRoomBase.GetVersusRoomStep(/* … */);
-        if (w0 != 0) goto B19;
+    B43:
         if (x0 == 0) goto B26;
+
+    B45:
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, #1
         if (ArmCondition.EQ) goto B19;
-
-    B23:
         if (x0 == 0) goto B26;
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
         if (x0 == 0) goto B26;
@@ -2673,29 +2850,49 @@ class MatchingRoom
 
     protected override void OnMoveRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B24:
+    B30:
         CP.SystemUtility.StopCoroutine(/* … */);
         CP.SystemUtility.StopCoroutine(/* … */);
-        CheerfulCarnival.CarnivalRoomBase.GetJoinedRoomType(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B32:
+        if (x0 == 0) goto B22;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
-        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
-        // cmp w20, #1
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B35:
+        MultiLive.MultiLiveRoomBase.GetPlayerProperty<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w21, #1
         if (ArmCondition.NE) goto B19;
         // cmp w8, #1
         if (ArmCondition.HI) goto B19;
-        CheerfulCarnival.CarnivalRoomBase.SetPlayerStatus(/* … */);
+        MultiLive.MultiLiveRoomBase.SendPlayerProperty(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B22;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         CheerfulCarnival.MatchingRoom.StartVersusMatchingBackgroundProcess(/* … */);
 
     B12:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B18;
-        _ = CheerfulCarnival.CarnivalRoomBase.UniqueTeamId;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B41:
+        _ = CP.Realtime.Room.MyPlayer;
+        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B22;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CP.Realtime.Room.SendMessage<__Il2CppFullySharedGenericType>(/* … */);
@@ -2704,11 +2901,11 @@ class MatchingRoom
         CheerfulCarnival.MatchingRoom.StartMoveTimeoutCount(/* … */);
 
     B19:
-        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B44;
         CallIndirect(x9);
         UnresolvedCall();
 
-    B28:
+    B44:
         return;
 
     B22:
@@ -2720,21 +2917,21 @@ class MatchingRoom
         if (x8 == 0) goto B3;
         CallIndirect(x9);
         UnresolvedCall();
-
-    B2:
         return;
 
     B3:
         // cmp w1, #3
-        if (ArmCondition.NE) goto B6;
-        if (x8 != 0) goto B7;
-        goto B2;
+        if (ArmCondition.NE) goto B4;
+        if (x8 == 0) goto B12;
 
-    B6:
-        if (x8 == 0) goto B2;
-
-    B7:
+    B11:
         TailJumpIndirect(x2);
+
+    B4:
+        if (x8 != 0) goto B11;
+
+    B12:
+        return;
     }
 
     protected override void OnPlayerPropertyChanged(Player target, HashSet<string> changeProps)
@@ -2751,37 +2948,32 @@ class MatchingRoom
         if (x21 == 0) goto B37;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if (w0 == 0) goto B31;
-        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
-        // cmp w8, #0xd
-        if (ArmCondition.HI) goto B31;
-        TailJumpIndirect(x10);
-        if (x8 == 0) goto B11;
-        if (x19 == 0) goto B37;
-        CallIndirect(x9);
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B11:
-        CheerfulCarnival.MatchingRoom.CheckPartyFixed(/* … */);
-        goto B31;
+    B41:
+        MultiLive.MultiLiveRoomBase.GetPlayerProperty<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #7
+        if (ArmCondition.GT) goto B45;
+        // cmp w8, #3
+        if (ArmCondition.GT) goto B48;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B53;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B31;
         if (x8 == 0) goto B31;
         if (x19 == 0) goto B37;
         CallIndirect(x9);
         goto B31;
-        if (x8 == 0) goto B18;
-        if (x19 == 0) goto B37;
-        CallIndirect(x9);
 
-    B18:
-        CheerfulCarnival.MatchingRoom.CheckAllReadyVersusMatching(/* … */);
-        goto B31;
-        CheerfulCarnival.MatchingRoom.CheckVersusFixed(/* … */);
-        goto B31;
-        if (x24 == 0) goto B31;
-        if (x19 == 0) goto B37;
-        if (x0 == 0) goto B37;
-        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        MultiLive.MultiLiveRoomBase.GetSelectedDifficulty(/* … */);
-        CallIndirect(x8);
-        goto B31;
+    B45:
+        // cmp w8, #0xa
+        if (ArmCondition.GT) goto B50;
+        // cmp w8, #8
+        if (ArmCondition.EQ) goto B55;
+        // cmp w8, #9
+        if (ArmCondition.NE) goto B31;
         if (x24 == 0) goto B28;
         if (x19 == 0) goto B37;
         if (x0 == 0) goto B37;
@@ -2792,9 +2984,52 @@ class MatchingRoom
     B28:
         CheerfulCarnival.MatchingRoom.CheckAllReadyFinal(/* … */);
         goto B31;
-        CheerfulCarnival.MatchingRoom.CheckLoadCompleted(/* … */);
+
+    B48:
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B58;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B31;
+        CheerfulCarnival.MatchingRoom.CheckVersusFixed(/* … */);
         goto B31;
+
+    B50:
+        // cmp w8, #0xb
+        if (ArmCondition.EQ) goto B60;
+        // cmp w8, #0xe
+        if (ArmCondition.NE) goto B31;
         CheerfulCarnival.MatchingRoom.CheckAllResultReady(/* … */);
+        goto B31;
+
+    B53:
+        if (x8 == 0) goto B11;
+        if (x19 == 0) goto B37;
+        CallIndirect(x9);
+
+    B11:
+        CheerfulCarnival.MatchingRoom.CheckPartyFixed(/* … */);
+        goto B31;
+
+    B55:
+        if (x24 == 0) goto B31;
+        if (x19 == 0) goto B37;
+        if (x0 == 0) goto B37;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        MultiLive.MultiLiveRoomBase.GetSelectedDifficulty(/* … */);
+        CallIndirect(x8);
+        goto B31;
+
+    B58:
+        if (x8 == 0) goto B18;
+        if (x19 == 0) goto B37;
+        CallIndirect(x9);
+
+    B18:
+        CheerfulCarnival.MatchingRoom.CheckAllReadyVersusMatching(/* … */);
+        goto B31;
+
+    B60:
+        CheerfulCarnival.MatchingRoom.CheckLoadCompleted(/* … */);
 
     B31:
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
@@ -2814,12 +3049,12 @@ class MatchingRoom
 
     protected override void OnPush(uint ver, uint cmd, byte[] payload, bool reliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B75:
         MultiLive.MultiLiveRoomBase.OnPush(/* … */);
         // cmp w21, #0xfd2
         if (ArmCondition.HI) goto B6;
@@ -3042,11 +3277,17 @@ class MatchingRoom
 
     B2:
         // cmp w8, #4
-        if (ArmCondition.EQ) goto B83;
-        CheerfulCarnival.CarnivalRoomBase.GetJoinedRoomType(/* … */);
-        // cmp w0, #1
+        if (ArmCondition.EQ) goto B126;
+        if ((w8 & (1UL << 0)) != 0) goto B94;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B94:
+        if (x0 == 0) goto B73;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #1
         if (ArmCondition.EQ) goto B40;
-        if (w0 != 0) goto B83;
+        if (w8 != 0) goto B126;
         if (x20 == 0) goto B73;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if (w0 == 0) goto B15;
@@ -3070,7 +3311,13 @@ class MatchingRoom
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if (w0 == 0) goto B24;
         if (x21 == 0) goto B24;
-        CheerfulCarnival.CarnivalRoomBase.GetTeamNameData(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B101;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B101:
+        if (x0 == 0) goto B73;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         CallIndirect(x8);
 
     B24:
@@ -3078,7 +3325,8 @@ class MatchingRoom
         if (w0 == 0) goto B30;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B73;
-        if (w8 == 0) goto B29;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B29;
         _ = MultiLive.MultiLiveRoomBase.IsPrivateRoomPublished;
         if (w0 == 0) goto B29;
         UnresolvedCall();
@@ -3090,29 +3338,27 @@ class MatchingRoom
 
     B30:
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w0 == 0) goto B83;
+        if (w0 == 0) goto B126;
         if (x0 == 0) goto B73;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B47;
+        if (ArmCondition.EQ) goto B119;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B87;
+        if (ArmCondition.EQ) goto B117;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B83;
-        if (x8 == 0) goto B81;
+        if (ArmCondition.NE) goto B126;
+        if (x8 == 0) goto B105;
         CallIndirect(x9);
 
-    B81:
-        CheerfulCarnival.CarnivalRoomBase.SetPlayerStatus(/* … */);
+    B105:
+        MultiLive.MultiLiveRoomBase.SendPlayerProperty(/* … */);
         Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus(/* … */);
-        if (w8 != 0) goto B82;
+        if (w8 != 0) goto B106;
         UnresolvedCall();
 
-    B82:
+    B106:
         TimeUtility.GetCurrentTimestamp(/* … */);
-
-    B83:
-        return;
+        goto B126;
 
     B40:
         if (x20 == 0) goto B73;
@@ -3120,40 +3366,63 @@ class MatchingRoom
         if (w0 == 0) goto B62;
         if (x0 == 0) goto B73;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        // cmp w8, #7
-        if (ArmCondition.HI) goto B62;
-        TailJumpIndirect(x10);
-        CheerfulCarnival.CarnivalRoomBase.GetVersusTeamId(/* … */);
+        // cmp w8, #4
+        if (ArmCondition.GT) goto B112;
+        if (w8 == 0) goto B121;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B55;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B62;
         if (x8 != 0) goto B61;
         goto B62;
 
-    B47:
-        if (x8 == 0) goto B83;
-        CallIndirect(x9);
-        return;
+    B112:
+        // cmp w8, #5
+        if (ArmCondition.EQ) goto B59;
+        // cmp w8, #6
+        if (ArmCondition.EQ) goto B60;
+        // cmp w8, #7
+        if (ArmCondition.NE) goto B62;
+        if (x8 != 0) goto B61;
+        goto B62;
 
-    B87:
-        CheerfulCarnival.CarnivalRoomBase.SetPlayerStatus(/* … */);
+    B117:
+        MultiLive.MultiLiveRoomBase.SendPlayerProperty(/* … */);
         if (x8 == 0) goto B51;
         CallIndirect(x9);
 
     B51:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B73;
-        if (w8 == 0) goto B68;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B68;
         if (x0 == 0) goto B73;
         UnresolvedCall();
         UnresolvedCall();
         CheerfulCarnival.MatchingRoom.MatchingVersusRoom(/* … */);
-        goto B89;
+        goto B124;
+
+    B119:
+        if (x8 == 0) goto B126;
+        CallIndirect(x9);
+        goto B126;
+
+    B121:
+        CheerfulCarnival.CarnivalRoomBase.GetVersusTeamId(/* … */);
         if (x8 != 0) goto B61;
         goto B62;
-        if (x8 != 0) goto B61;
-        goto B62;
+
+    B59:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         CheerfulCarnival.MatchingRoom.ExecuteLiveResultAPI(/* … */);
         goto B62;
+
+    B55:
+        if (x8 != 0) goto B61;
+        goto B62;
+
+    B60:
         if (x8 == 0) goto B62;
 
     B61:
@@ -3161,26 +3430,26 @@ class MatchingRoom
 
     B62:
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w0 == 0) goto B83;
+        if (w0 == 0) goto B126;
         if (x0 == 0) goto B73;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B83;
+        if ((w0 & (1UL << 0)) != 0) goto B126;
         Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus(/* … */);
-        return;
-        if (x8 != 0) goto B61;
-        goto B62;
+        goto B126;
 
     B68:
         UnresolvedCall();
 
-    B89:
+    B124:
         CheerfulCarnival.CarnivalRoomBase.PartySaveToLocal(/* … */);
-        if (w8 != 0) goto B90;
+        if (w8 != 0) goto B125;
         UnresolvedCall();
 
-    B90:
+    B125:
         TimeUtility.GetCurrentTimestamp(/* … */);
+
+    B126:
         return;
 
     B73:
@@ -3195,49 +3464,69 @@ class MatchingRoom
 
     B2:
         // cmp w8, #4
-        if (ArmCondition.EQ) goto B53;
+        if (ArmCondition.EQ) goto B67;
         MultiLive.MultiLiveRoomBase.OnSwitchMasterClient(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
-        if (x0 == 0) goto B27;
-        if (w8 == 0) goto B53;
-        CheerfulCarnival.CarnivalRoomBase.GetJoinedRoomType(/* … */);
-        if (w0 == 0) goto B50;
-        // cmp w0, #1
-        if (ArmCondition.NE) goto B53;
-        CheerfulCarnival.CarnivalRoomBase.GetVersusRoomStep(/* … */);
-        // cmp w0, #6
-        if (ArmCondition.NE) goto B53;
-        CheerfulCarnival.MatchingRoom.CheckAllResultReady(/* … */);
-        goto B53;
+        if (x0 == 0) goto B71;
+        if ((w8 & (1UL << 0)) == 0) goto B67;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B50:
-        CheerfulCarnival.CarnivalRoomBase.GetRoomStep(/* … */);
+    B59:
+        if (x0 == 0) goto B72;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B68;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B67;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B64:
+        if (x0 == 0) goto B27;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B67;
+        CheerfulCarnival.MatchingRoom.CheckAllResultReady(/* … */);
+
+    B67:
+        return;
+
+    B68:
+        MultiLive.MultiLiveRoomBase.GetRoomStepAsPrimitiveInt(/* … */);
         // cmp w0, #1
-        if (ArmCondition.EQ) goto B52;
+        if (ArmCondition.EQ) goto B70;
         // cmp w0, #2
         if (ArmCondition.EQ) goto B22;
         // cmp w0, #6
-        if (ArmCondition.NE) goto B53;
+        if (ArmCondition.NE) goto B67;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B28;
         CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
         // cmp w0, #1
-        if (ArmCondition.NE) goto B53;
+        if (ArmCondition.NE) goto B67;
         CheerfulCarnival.MatchingRoom.RestartMatchingRoom(/* … */);
-        goto B53;
+        goto B67;
 
     B22:
-        if (x8 == 0) goto B53;
+        if (x8 == 0) goto B67;
         CallIndirect(x9);
-        goto B53;
+        goto B67;
 
-    B52:
+    B70:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         MultiLive.MultiLiveRoomBase.StartMatchingBackgroundProcess(/* … */);
+        goto B67;
 
-    B53:
-        return;
+    B71:
+        UnresolvedCall();
+        goto B43;
+
+    B72:
+        UnresolvedCall();
+        goto B43;
 
     B27:
         UnresolvedCall();
@@ -3264,11 +3553,12 @@ class MatchingRoom
         if (w0 == 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B54;
+        if (w8 != 0) goto B73;
         UnresolvedCall();
 
-    B54:
-        TailCall(CP.LogUtility.LogException);
+    B73:
+        CP.LogUtility.LogException(/* … */);
+        return;
 
     B42:
         UnresolvedCall();
@@ -3326,10 +3616,10 @@ class MatchingRoom
 
     public void PartyReady()
     {
-        CheerfulCarnival.CarnivalRoomBase.GetRoomStep(/* … */);
+        MultiLive.MultiLiveRoomBase.GetRoomStepAsPrimitiveInt(/* … */);
         // cmp w0, #3
         if (ArmCondition.GT) goto B2;
-        TailCall(Sekai.CheerfulCarnival.CarnivalRoomBase.SetPlayerStatus);
+        TailCall(Sekai.MultiLive.MultiLiveRoomBase.SendPlayerProperty);
 
     B2:
         return;
@@ -3337,7 +3627,7 @@ class MatchingRoom
 
     public void PublishRoom(int lobbyId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3349,12 +3639,17 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B33:
-        _ = CheerfulCarnival.CarnivalRoomBase.IsTeamOwner;
+    B34:
+        CheerfulCarnival.CarnivalRoomBase.GetTeamOwner(/* … */);
+        if (x0 == 0) goto B32;
+        _ = CP.Realtime.Room.MyPlayer;
+        if (x0 == 0) goto B32;
+        System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B32;
-        if (w8 == 0) goto B31;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B31;
 
     B7:
         if (x0 == 0) goto B32;
@@ -3422,14 +3717,27 @@ class MatchingRoom
 
     public void ReadyFinal(string difficultyType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B18;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
 
-    B18:
-        CheerfulCarnival.CarnivalRoomBase.GetVersusRoomStep(/* … */);
-        // cmp w0, #2
-        if (ArmCondition.GT) goto B20;
+    B23:
+        if (x0 != 0) goto B27;
+        goto B15;
+
+    B25:
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+
+    B26:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B15;
+
+    B27:
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B29;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B15;
         if (x0 == 0) goto B15;
@@ -3443,9 +3751,9 @@ class MatchingRoom
         if (x0 == 0) goto B15;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
-        TailCall(CP.Realtime.Room.SendPlayerProperty);
+        CP.Realtime.Room.SendPlayerProperty(/* … */);
 
-    B20:
+    B29:
         return;
 
     B15:
@@ -3621,8 +3929,8 @@ class MatchingRoom
 
     public void ResultReady(CheerfulCarnivalLiveBootData bootData, CheerfulCarnivalLiveResultData resultData)
     {
-        // Generated implementations: 1, 188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B79;
+        // Generated implementations: 1, 192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B86;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3642,62 +3950,66 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B79:
+    B86:
         UnresolvedCall();
-        CheerfulCarnival.CarnivalRoomBase.GetLiveId(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B88;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B88:
+        if (x0 == 0) goto B34;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B35;
         if (x8 == 0) goto B36;
-        if (x23 == 0) goto B37;
+        if (x21 == 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B38;
-        if (x27 == 0) goto B39;
+        if (x20 == 0) goto B38;
+        if (x25 == 0) goto B39;
         // cmp w8, #1
         if (ArmCondition.LT) goto B22;
         goto B13;
 
-    B82:
-        // cmp x28, x8
+    B93:
+        // cmp x26, x8
         if (ArmCondition.GE) goto B22;
 
     B13:
-        if (x21 == 0) goto B82;
+        if (x21 == 0) goto B93;
         CP.Realtime.Room.GetPlayer(/* … */);
         if (x0 == 0) goto B17;
         System.Int64.TryParse(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B82;
+        if ((w0 & (1UL << 0)) == 0) goto B93;
         UnresolvedCall();
-        goto B82;
+        goto B93;
 
     B17:
         _ = CP.Realtime.Room.MyPlayer;
-        if (x0 == 0) goto B33;
-        if (w8 == 0) goto B82;
+        if (x0 == 0) goto B32;
+        if ((w8 & (1UL << 0)) == 0) goto B93;
         System.Int64.TryParse(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B82;
+        if ((w0 & (1UL << 0)) == 0) goto B93;
         UnresolvedCall();
-        CallConstructor<CheerfulCarnival.PutUserFinishLiveRequest.UserCheerfulCarnivalLiveDisconnect>(/* … */);
-        if (x24 == 0) goto B34;
+        CallConstructor<System.Object>(/* … */);
+        if (x24 == 0) goto B33;
         UnresolvedCall();
-        goto B82;
+        goto B93;
 
     B22:
         if (x24 == 0) goto B40;
         // cmp w8, #1
         if (ArmCondition.LT) goto B30;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (x8 == 0) goto B32;
+        if (x8 == 0) goto B97;
 
-    B84:
-        if (x26 == 0) goto B41;
+    B7:
+        if (x23 == 0) goto B41;
         if (x9 == 0) goto B42;
         UnresolvedCall();
-        // cmp w27, #0
-        // cmp w28, #0
         CallConstructor<CheerfulCarnival.PutUserFinishLiveAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
@@ -3714,7 +4026,11 @@ class MatchingRoom
         return;
 
     B30:
-        if (x8 != 0) goto B84;
+        if (x8 != 0) goto B7;
+
+    B97:
+        UnresolvedCall();
+        goto B77;
 
     B32:
         UnresolvedCall();
@@ -3822,7 +4138,7 @@ class MatchingRoom
 
     public UniTask ReturnPartyRoom(PlayerPropertyConst.Status enterStatus, Action<bool> callback)
     {
-        // Async MoveNext: 1704 bytes, 106 blocks, 36 conditional branches.
+        // Async MoveNext: 1708 bytes, 106 blocks, 36 conditional branches.
         // Async call: CP.Realtime.Room.get_MyPlayer x1
         // Async call: CP.Realtime.SyncProperty.AddSendData x10
         // Async call: CP.Realtime.SyncProperty.ClearSendData x3
@@ -3833,11 +4149,11 @@ class MatchingRoom
         // Async call: System.Enum.ToString x1
         // Async call: System.String.Concat x1
         // Async call: UnityEngine.Debug.LogError x1
-        // Generated implementations: 2, 1716 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1720 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3854,12 +4170,17 @@ class MatchingRoom
     B2:
         MultiLive.MultiLiveRoomBase.SendLoadingProgress(/* … */);
         // fcmp s8, s0
-        if (ArmCondition.LT) goto B17;
+        if (ArmCondition.LT) goto B23;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B13;
-        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B21:
+        MultiLive.MultiLiveRoomBase.GetPlayerProperty<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, #2
-        if (ArmCondition.HI) goto B17;
+        if (ArmCondition.HI) goto B23;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B13;
         if (x0 == 0) goto B13;
@@ -3869,9 +4190,9 @@ class MatchingRoom
         if (x0 == 0) goto B13;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
-        TailCall(CP.Realtime.Room.SendPlayerProperty);
+        CP.Realtime.Room.SendPlayerProperty(/* … */);
 
-    B17:
+    B23:
         return;
 
     B13:
@@ -4044,7 +4365,7 @@ class MatchingRoom
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
         MasterDataManager.GetMasterEvent(/* … */);
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B32;
         EventUtility.TryGetCheerfulCarnivalTeams(/* … */);
         if (w0 == 0) goto B25;
         if (x0 == 0) goto B21;
@@ -4053,12 +4374,12 @@ class MatchingRoom
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -4081,13 +4402,11 @@ class MatchingRoom
         CheerfulCarnival.MatchingRoom.CreatePlayerPropaties(/* … */);
         return Result();
 
-    B17:
+    B32:
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
-
-    B19:
         goto B28;
 
     B20:
@@ -4170,18 +4489,18 @@ class MatchingRoom
     B2:
         if (w25 != 0) goto B4;
         MultiLive.MultiLiveRoomBase.SetupMasterLobby(/* … */);
-        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B8;
 
     B4:
         TailCall(Sekai.CheerfulCarnival.MatchingRoom.SetupPartySettingCommon);
 
-    B5:
+    B8:
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
     }
@@ -4300,12 +4619,13 @@ class MatchingRoom
     private void StartMoveTimeoutCount()
     {
         CP.SystemUtility.StopCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B7:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingRoom.<CountDownMoveTimeout>d__153>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B5;
@@ -4321,10 +4641,10 @@ class MatchingRoom
         CallIndirect(x9);
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4336,12 +4656,13 @@ class MatchingRoom
     private void StartVersusFixTimeoutCount()
     {
         CP.SystemUtility.StopCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B7:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingRoom.<CountDownVersusFixTimeout>d__155>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B5;
@@ -4354,23 +4675,25 @@ class MatchingRoom
     private void StartVersusMatchingBackgroundProcess()
     {
         CP.SystemUtility.StopCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingRoom.<VersusMatchingBackgroundProcess>d__201>(/* … */);
+        if (x20 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B9;
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         CP.SystemUtility.StopCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingRoom.<VersusSameTeamMatchingBackgroundProcess>d__202>(/* … */);
+        if (x20 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B9;
@@ -4448,20 +4771,24 @@ class MatchingRoom
 
     private IEnumerator VersusMatchingBackgroundProcess()
     {
-        // Generated implementations: 6, 968 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // Generated implementations: 6, 988 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingRoom.<VersusMatchingBackgroundProcess>d__201>(/* … */);
+        if (x20 == 0) goto B8;
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     public void VersusRoomToVersusRoom(int count, bool isFellow)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4469,7 +4796,7 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
+    B27:
         CheerfulCarnival.MatchingRoom.SetupMoveRoomPlayerProperty(/* … */);
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B21;
@@ -4478,7 +4805,15 @@ class MatchingRoom
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B21;
         UnresolvedCall();
-        _ = CheerfulCarnival.CarnivalRoomBase.UniqueTeamId;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B30:
+        _ = CP.Realtime.Room.MyPlayer;
+        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B21;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         CheerfulCarnival.CarnivalRoomBase.GetPartyTotalPower(/* … */);
         if (x21 == 0) goto B21;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
@@ -4488,9 +4823,25 @@ class MatchingRoom
         if (x0 == 0) goto B21;
         MultiplayCore.CreateMatchingId(/* … */);
         UnresolvedCall();
-        _ = CheerfulCarnival.CarnivalRoomBase.UniqueTeamId;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B35:
+        _ = CP.Realtime.Room.MyPlayer;
+        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B21;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         CheerfulCarnival.CarnivalRoomBase.GetPartyTotalPower(/* … */);
-        _ = CheerfulCarnival.CarnivalRoomBase.UniqueTeamId;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B39:
+        _ = CP.Realtime.Room.MyPlayer;
+        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B21;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         CheerfulCarnival.CarnivalRoomBase.GetVerususRoomPartyMeta(/* … */);
         UnresolvedCall();
         CheerfulCarnival.MatchingRoom.MatchingMoveOrScaleUp(/* … */);
@@ -4503,14 +4854,18 @@ class MatchingRoom
     private IEnumerator VersusSameTeamMatchingBackgroundProcess()
     {
         // Generated implementations: 6, 496 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingRoom.<VersusSameTeamMatchingBackgroundProcess>d__202>(/* … */);
+        if (x20 == 0) goto B8;
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     public bool get_IsPartyRoomFull()

@@ -42,7 +42,7 @@ class RoadCell
 
     B7:
         if ((w8 & (1UL << 0)) == 0) goto B11;
-        if (x1 == 0) goto B12;
+        if (x1 == 0) goto B26;
 
     B9:
         if (x24 != 0) goto B13;
@@ -53,7 +53,7 @@ class RoadCell
         UnresolvedCall();
         if (x1 != 0) goto B9;
 
-    B12:
+    B26:
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
         UnresolvedCall();
@@ -62,14 +62,14 @@ class RoadCell
     B13:
         UnityEngine.Renderer.GetPropertyBlock(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B19;
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B27;
 
     B15:
         Mysekai.MysekaiMaterialExtension.SetLocalMapping(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B21;
 
     B16:
-        if (x1 == 0) goto B22;
+        if (x1 == 0) goto B28;
 
     B17:
         if (x24 != 0) goto B23;
@@ -80,7 +80,7 @@ class RoadCell
         UnresolvedCall();
         if (x0 != 0) goto B15;
 
-    B20:
+    B27:
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
         UnresolvedCall();
@@ -92,7 +92,7 @@ class RoadCell
         UnresolvedCall();
         if (x1 != 0) goto B17;
 
-    B22:
+    B28:
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
         UnresolvedCall();
@@ -129,7 +129,7 @@ class RoadCell
 
     B6:
         if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (x1 == 0) goto B11;
+        if (x1 == 0) goto B35;
 
     B8:
         if (x24 != 0) goto B12;
@@ -140,7 +140,7 @@ class RoadCell
         UnresolvedCall();
         if (x1 != 0) goto B8;
 
-    B11:
+    B35:
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
         UnresolvedCall();
@@ -149,7 +149,7 @@ class RoadCell
     B12:
         UnityEngine.Renderer.GetPropertyBlock(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B20;
-        if (x24 == 0) goto B21;
+        if (x24 == 0) goto B36;
 
     B14:
         if (w8 == 0) goto B22;
@@ -172,7 +172,7 @@ class RoadCell
         UnresolvedCall();
         if (x24 != 0) goto B14;
 
-    B21:
+    B36:
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
         UnresolvedCall();
@@ -197,7 +197,7 @@ class RoadCell
     B26:
         UnityEngine.MaterialPropertyBlock.SetVector(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B30;
-        if (x1 == 0) goto B31;
+        if (x1 == 0) goto B37;
 
     B28:
         if (x24 != 0) goto B32;
@@ -208,7 +208,7 @@ class RoadCell
         UnresolvedCall();
         if (x1 != 0) goto B28;
 
-    B31:
+    B37:
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
         UnresolvedCall();
@@ -228,49 +228,50 @@ class RoadCell
 
     public Vector4 GetAlphaTilingOffset(int materialIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #3
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x10);
-        if (w8 != 0) goto B13;
+    B14:
+        // cmp w20, #1
+        if (ArmCondition.GT) goto B17;
+        if (w20 == 0) goto B9;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B20;
+        if (w8 != 0) goto B19;
         goto B12;
 
-    B6:
-        return Result();
-        if (w8 != 0) goto B13;
+    B17:
+        // cmp w20, #3
+        if (ArmCondition.EQ) goto B11;
+        // cmp w20, #2
+        if (ArmCondition.NE) goto B20;
+        if (w8 != 0) goto B19;
         goto B12;
-        if (w8 != 0) goto B13;
+
+    B9:
+        if (w8 != 0) goto B19;
         goto B12;
-        if (w8 != 0) goto B13;
+
+    B11:
+        if (w8 != 0) goto B19;
 
     B12:
         UnresolvedCall();
 
-    B13:
-        // cmp w19, #0
-        // cmp w20, #0
+    B19:
         Mysekai.TextureTilingOffsetLibrary.Get(/* … */);
+
+    B20:
         return Result();
     }
 
     public bool IsAlphaClipOn(int materialIndex)
     {
         // cmp w1, #3
-        if (ArmCondition.HI) goto B3;
-        TailJumpIndirect(x10);
-        // tst w8, w10
+        if (ArmCondition.HI) goto B8;
         return Result();
 
-    B3:
-        return Result();
-        // tst w8, w10
-        return Result();
-        // tst w8, w10
-        return Result();
-        // tst w8, w10
+    B8:
         return Result();
     }
 
@@ -376,32 +377,35 @@ class RoadCell
 
     private void UpdateRoadConnection(RoadCell.NeighbourData neighbourData)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B116;
+        if (w9 == 0) goto B117;
 
-    B2:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B112;
-
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
+    B115:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B112;
+        goto B118;
 
-    B6:
+    B116:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w9 != 0) goto B115;
+
+    B117:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B118;
+
+    B112:
+        return;
+
+    B118:
 
     B7:
         if ((w8 & (1UL << 0)) == 0) goto B11;
-        if (x1 == 0) goto B12;
+        if (x1 == 0) goto B119;
 
     B9:
-        if (x27 != 0) goto B13;
+        if (x27 != 0) goto B120;
         goto B113;
 
     B11:
@@ -409,52 +413,64 @@ class RoadCell
         UnresolvedCall();
         if (x1 != 0) goto B9;
 
-    B12:
+    B119:
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
         UnresolvedCall();
         if (x27 == 0) goto B113;
 
-    B13:
+    B120:
         UnityEngine.Renderer.GetPropertyBlock(/* … */);
-        // cmp w20, #3
-        if (ArmCondition.HI) goto B94;
-        TailJumpIndirect(x8);
+        // cmp w21, #1
+        if (ArmCondition.GT) goto B123;
+        if (w21 == 0) goto B25;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B147;
         if ((w8 & (1UL << 0)) == 0) goto B35;
-        if (x27 == 0) goto B36;
+        if (x27 == 0) goto B125;
 
     B17:
-        if (w8 == 0) goto B37;
+        if (w8 == 0) goto B126;
 
     B18:
-        if (x27 != 0) goto B38;
+        if (x27 != 0) goto B127;
         goto B113;
-        if ((w8 & (1UL << 0)) == 0) goto B48;
-        if (x27 == 0) goto B49;
+
+    B123:
+        // cmp w21, #3
+        if (ArmCondition.EQ) goto B30;
+        // cmp w21, #2
+        if (ArmCondition.NE) goto B147;
+        if ((w8 & (1UL << 0)) == 0) goto B139;
+        if (x27 == 0) goto B140;
 
     B22:
-        if (w8 == 0) goto B50;
+        if (w8 == 0) goto B37;
 
     B23:
-        if (x27 != 0) goto B51;
+        if (x27 != 0) goto B38;
         goto B113;
-        if ((w8 & (1UL << 0)) == 0) goto B64;
-        if (x27 == 0) goto B65;
+
+    B25:
+        if ((w8 & (1UL << 0)) == 0) goto B48;
+        if (x27 == 0) goto B159;
 
     B27:
-        if (w8 == 0) goto B66;
+        if (w8 == 0) goto B50;
 
     B28:
-        if (x27 != 0) goto B67;
+        if (x27 != 0) goto B51;
         goto B113;
-        if ((w8 & (1UL << 0)) == 0) goto B77;
-        if (x27 == 0) goto B78;
+
+    B30:
+        if ((w8 & (1UL << 0)) == 0) goto B164;
+        if (x27 == 0) goto B165;
 
     B32:
-        if (w8 == 0) goto B79;
+        if (w8 == 0) goto B166;
 
     B33:
-        if (x27 != 0) goto B80;
+        if (x27 != 0) goto B167;
         goto B113;
 
     B35:
@@ -462,11 +478,70 @@ class RoadCell
         UnresolvedCall();
         if (x27 != 0) goto B17;
 
-    B36:
+    B125:
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B18;
+
+    B126:
+        UnresolvedCall();
+        if (x27 == 0) goto B113;
+
+    B127:
+        UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B129;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B129:
+        if (x0 != 0) goto B131;
+        UnresolvedCall();
+        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B113;
+
+    B131:
+        UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B133;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B133:
+        if (x0 != 0) goto B135;
+        UnresolvedCall();
+        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B113;
+
+    B135:
+        UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B137;
+
+    B136:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B137:
+        if (x0 != 0) goto B63;
+        UnresolvedCall();
+        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B113;
+
+    B63:
+        goto B93;
+
+    B139:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x27 != 0) goto B22;
+
+    B140:
+        UnresolvedCall();
+        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
 
     B37:
         UnresolvedCall();
@@ -492,27 +567,92 @@ class RoadCell
         UnresolvedCall();
 
     B44:
-        if (x0 != 0) goto B46;
+        if (x0 != 0) goto B143;
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B113;
 
-    B46:
+    B143:
         UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B60;
-        goto B61;
+        if ((w8 & (1UL << 0)) != 0) goto B145;
+
+    B144:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B145:
+        if (x0 != 0) goto B92;
+        UnresolvedCall();
+        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B113;
+
+    B92:
+
+    B93:
+        UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
+
+    B147:
+        if ((w8 & (1UL << 0)) == 0) goto B99;
+        if (x0 == 0) goto B151;
+
+    B148:
+        // cmp w21, #3
+        if (ArmCondition.HI) goto B152;
+
+    B149:
+        Mysekai.MysekaiMaterialExtension.EnableAlphaClip(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B153;
+        goto B154;
+
+    B99:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 != 0) goto B148;
+
+    B151:
+        UnresolvedCall();
+        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
+        UnresolvedCall();
+        // cmp w21, #3
+        if (ArmCondition.LS) goto B149;
+
+    B152:
+        Mysekai.MysekaiMaterialExtension.EnableAlphaClip(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B154;
+
+    B153:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B154:
+        if (x1 == 0) goto B157;
+        if (x27 != 0) goto B158;
+        goto B113;
+
+    B157:
+        UnresolvedCall();
+        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
+        UnresolvedCall();
+        if (x27 == 0) goto B113;
+
+    B158:
+        UnityEngine.Renderer.SetPropertyBlock(/* … */);
+        // cmp w21, #4
+        if (ArmCondition.NE) goto B7;
+        goto B112;
 
     B48:
         UnresolvedCall();
         UnresolvedCall();
-        if (x27 != 0) goto B22;
+        if (x27 != 0) goto B27;
 
-    B49:
+    B159:
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B28;
 
     B50:
         UnresolvedCall();
@@ -538,6 +678,39 @@ class RoadCell
         UnresolvedCall();
 
     B57:
+        if (x0 != 0) goto B162;
+        UnresolvedCall();
+        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B113;
+
+    B162:
+        UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B136;
+        goto B137;
+
+    B164:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x27 != 0) goto B32;
+
+    B165:
+        UnresolvedCall();
+        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B33;
+
+    B166:
+        UnresolvedCall();
+        if (x27 == 0) goto B113;
+
+    B167:
+        UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B169;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B169:
         if (x0 != 0) goto B59;
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
@@ -547,56 +720,10 @@ class RoadCell
     B59:
         UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B61;
-
-    B60:
         UnresolvedCall();
         UnresolvedCall();
 
     B61:
-        if (x0 != 0) goto B63;
-        UnresolvedCall();
-        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B113;
-
-    B63:
-        goto B93;
-
-    B64:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x27 != 0) goto B27;
-
-    B65:
-        UnresolvedCall();
-        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
-        UnresolvedCall();
-        if (w8 != 0) goto B28;
-
-    B66:
-        UnresolvedCall();
-        if (x27 == 0) goto B113;
-
-    B67:
-        UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B69;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B69:
-        if (x0 != 0) goto B71;
-        UnresolvedCall();
-        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B113;
-
-    B71:
-        UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B73;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B73:
         if (x0 != 0) goto B75;
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
@@ -605,127 +732,8 @@ class RoadCell
 
     B75:
         UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B89;
-        goto B90;
-
-    B77:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x27 != 0) goto B32;
-
-    B78:
-        UnresolvedCall();
-        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
-        UnresolvedCall();
-        if (w8 != 0) goto B33;
-
-    B79:
-        UnresolvedCall();
-        if (x27 == 0) goto B113;
-
-    B80:
-        UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B82;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B82:
-        if (x0 != 0) goto B84;
-        UnresolvedCall();
-        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B113;
-
-    B84:
-        UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B86;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B86:
-        if (x0 != 0) goto B88;
-        UnresolvedCall();
-        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B113;
-
-    B88:
-        UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B90;
-
-    B89:
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B90:
-        if (x0 != 0) goto B92;
-        UnresolvedCall();
-        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B113;
-
-    B92:
-
-    B93:
-        UnityEngine.MaterialPropertyBlock.SetInt(/* … */);
-
-    B94:
-        if ((w8 & (1UL << 0)) == 0) goto B99;
-        if (x0 == 0) goto B100;
-
-    B96:
-        // cmp w20, #3
-        if (ArmCondition.HI) goto B101;
-
-    B97:
-        TailJumpIndirect(x11);
-        goto B105;
-
-    B99:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x0 != 0) goto B96;
-
-    B100:
-        UnresolvedCall();
-        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
-        UnresolvedCall();
-        // cmp w20, #3
-        if (ArmCondition.LS) goto B97;
-
-    B101:
-        Mysekai.MysekaiMaterialExtension.EnableAlphaClip(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B106;
-        goto B107;
-        goto B105;
-
-    B105:
-        // tst w8, w10
-        Mysekai.MysekaiMaterialExtension.EnableAlphaClip(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B107;
-
-    B106:
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B107:
-        if (x1 == 0) goto B110;
-        if (x27 != 0) goto B111;
-        goto B113;
-
-    B110:
-        UnresolvedCall();
-        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
-        UnresolvedCall();
-        if (x27 == 0) goto B113;
-
-    B111:
-        UnityEngine.Renderer.SetPropertyBlock(/* … */);
-        // cmp w20, #4
-        if (ArmCondition.NE) goto B7;
-
-    B112:
-        return;
+        if ((w8 & (1UL << 0)) == 0) goto B144;
+        goto B145;
 
     B113:
         UnresolvedCall();
@@ -765,7 +773,7 @@ class RoadCell
     public static MaterialPropertyBlock get_MaterialPropertyBlock()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B5;
 
     B2:
         return Result();
@@ -775,7 +783,7 @@ class RoadCell
         UnresolvedCall();
         if (x0 != 0) goto B2;
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
         UnresolvedCall();

@@ -25,10 +25,10 @@ class AdLoadingIndicator
 
     private void OnDestroy()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 

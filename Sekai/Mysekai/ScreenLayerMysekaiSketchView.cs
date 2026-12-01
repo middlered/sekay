@@ -15,24 +15,24 @@ class ScreenLayerMysekaiSketchView
         Mysekai.SketchUtility.IsFixtureCanSketch(/* … */);
         if (x8 == 0) goto B4;
         Mysekai.SketchUtility.HasTargetBluePrint(/* … */);
-        if (x0 != 0) goto B5;
+        if (x0 != 0) goto B12;
         goto B11;
 
     B4:
         Mysekai.SketchUtility.HasTargetBluePrint(/* … */);
         if (x0 == 0) goto B11;
 
-    B5:
+    B12:
         Mysekai.MysekaiSketchFixtureSelectorIcon.SetFixtureThumbnailIcon(/* … */);
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         // cmp w8, #0
-        if (x0 != 0) goto B9;
-        goto B11;
+        goto B15;
 
-    B8:
+    B14:
+
+    B15:
         if (x0 == 0) goto B11;
-
-    B9:
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B11;
         UI.CustomButton.SetActive(/* … */);
@@ -193,19 +193,19 @@ class ScreenLayerMysekaiSketchView
 
     public void SetActiveChangeTargetButton(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiSketchFixtureSelectorIcon.SetActiveChangeTargetButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveScreenButton(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -265,24 +265,24 @@ class ScreenLayerMysekaiSketchView
         UI.CustomButton.SetActive(/* … */);
         if (x0 == 0) goto B17;
         CallIndirect(x9);
-        if (w8 == 0) goto B12;
-        if (x20 != 0) goto B16;
+        if (w8 == 0) goto B19;
+        if (x1 != 0) goto B21;
         goto B13;
 
-    B12:
+    B19:
         UnresolvedCall();
-        if (x20 != 0) goto B16;
+        if (x1 != 0) goto B21;
 
     B13:
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B15:
+    B20:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B21:
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
 
     B17:

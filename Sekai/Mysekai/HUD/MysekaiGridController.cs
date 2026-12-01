@@ -114,10 +114,10 @@ class MysekaiGridController
 
     public void ReAllocate(GridBound bound)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<Mysekai.HUD.GridModel>(/* … */);
         TailCall(Unresolved);
@@ -131,26 +131,27 @@ class MysekaiGridController
         if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
         Mysekai.HUD.FloorGridController.RefreshTileView(/* … */);
-        if (w20 == 0) goto B40;
+        if (w20 == 0) goto B47;
         if (x0 == 0) goto B35;
         Mysekai.HUD.FloorGridController.RefreshLineView(/* … */);
         if (x20 == 0) goto B35;
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
-    B27:
-        if (w8 == 0) goto B40;
-        if (w8 == 0) goto B31;
+    B44:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B47;
+        if (w9 == 0) goto B48;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B32;
 
-    B40:
+    B47:
         return;
 
-    B31:
+    B48:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B40;
+        if (w0 == 0) goto B47;
 
     B32:
         if (x0 == 0) goto B35;
@@ -163,10 +164,10 @@ class MysekaiGridController
 
     public void ResetFill()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.HUD.GridModel.ResetFill);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
@@ -221,7 +222,7 @@ class MysekaiGridController
         if (x21 == 0) goto B22;
         if (x0 == 0) goto B22;
         _ = Mysekai.MysekaiSiteModel.SiteType;
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B37;
         Mysekai.MysekaiFixtureUtility.GetUnderFixture(/* … */);
         if (x0 == 0) goto B15;
 
@@ -239,7 +240,7 @@ class MysekaiGridController
         if (x0 == 0) goto B22;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B14:
+    B37:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.GetUnderFixture(/* … */);
         if (x0 != 0) goto B8;
@@ -353,14 +354,14 @@ class MysekaiGridController
 
     private void SetUp(MysekaiSiteType siteType, GridBound bound)
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B11:
+    B20:
         UnresolvedCall();
         CallConstructor<Mysekai.HUD.GridModel>(/* … */);
         UnresolvedCall();

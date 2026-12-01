@@ -19,7 +19,7 @@ class CostumeShopColorSelectView
 
     private UniTaskVoid CheckTapAsync(CancellationToken token)
     {
-        // Async MoveNext: 2164 bytes, 153 blocks, 61 conditional branches.
+        // Async MoveNext: 2084 bytes, 147 blocks, 55 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
@@ -35,11 +35,11 @@ class CostumeShopColorSelectView
         // Async call: UnityEngine.RaycastHit2D.get_collider x2
         // Async call: UnityEngine.Time.get_deltaTime x1
         // Async call: UnityEngine.Touch.get_position x1
-        // Generated implementations: 2, 2176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2096 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -82,7 +82,7 @@ class CostumeShopColorSelectView
         if (x23 == 0) goto B9;
 
     B6:
-        if (x22 != 0) goto B12;
+        if (x22 != 0) goto B17;
         goto B16;
 
     B8:
@@ -99,7 +99,7 @@ class CostumeShopColorSelectView
         UnresolvedCall();
         if (x22 == 0) goto B16;
 
-    B12:
+    B17:
         UI.ListView.OnExcuteAllCell(/* … */);
         CostumeShopColorCell.set_IsSelected(/* … */);
         UnresolvedCall();
@@ -140,7 +140,7 @@ class CostumeShopColorSelectView
     public override void OnInit(MasterGameCharacter masterCharacter, UnitType selectUnitType, CostumeSelectSortDropdown.CostumeSortKey sortKey, SortOrderBy sortOrderBy, ScreenLayerCostumeShop.FilterType filterType, Action<int> onFinishCreateViewList)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -148,7 +148,7 @@ class CostumeShopColorSelectView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -164,7 +164,7 @@ class CostumeShopColorSelectView
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B18;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -237,16 +237,16 @@ class CostumeShopColorSelectView
 
     public override void OnStart()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         HeaderUtility.HideHeader(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         DG.Tweening.ShortcutExtensions46.DOAnchorPos(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         if (x0 == 0) goto B10;
@@ -258,10 +258,10 @@ class CostumeShopColorSelectView
         UnresolvedCall();
         if (x0 == 0) goto B10;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -314,10 +314,10 @@ class CostumeShopColorSelectView
 
     public void SetContentPosition(Vector2 pos)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.SetContentPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

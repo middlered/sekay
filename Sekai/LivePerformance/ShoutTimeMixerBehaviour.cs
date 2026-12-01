@@ -18,14 +18,14 @@ class ShoutTimeMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B36:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         _ = UnityEngine.Playables.FrameData.deltaTime;
         LivePerformance.ShoutTimeMixerBehaviour.UpdateMobAvatarStampEvent(/* … */);
@@ -37,14 +37,14 @@ class ShoutTimeMixerBehaviour
 
     B5:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B14;
+        if ((w0 & (1UL << 0)) != 0) goto B37;
 
     B6:
         if (x8 == 0) goto B33;
 
     B7:
         // cmp x23, x9
-        if (ArmCondition.GE) goto B14;
+        if (ArmCondition.GE) goto B37;
         UnityEngine.Playables.PlayableExtensions.GetInputWeight<__Il2CppFullySharedGenericStructType>(/* … */);
         // fcmp s0, #0.0
         if (ArmCondition.LE) goto B6;
@@ -60,13 +60,13 @@ class ShoutTimeMixerBehaviour
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
-    B14:
-        if (w8 == 0) goto B17;
+    B37:
+        if (w9 == 0) goto B39;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
         goto B32;
 
-    B17:
+    B39:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B32;
@@ -86,7 +86,8 @@ class ShoutTimeMixerBehaviour
         if (x20 == 0) goto B33;
         if (x8 == 0) goto B33;
         if (x8 == 0) goto B33;
-        if (w8 == 0) goto B31;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B31;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B33;
@@ -108,7 +109,7 @@ class ShoutTimeMixerBehaviour
 
     private void UpdateMobAvatarStampEvent(float deltaTime)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -129,12 +130,12 @@ class ShoutTimeMixerBehaviour
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:

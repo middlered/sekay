@@ -30,7 +30,8 @@ class MysekaiHousingCompetitionCommunityReportDialog
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
         if (x9 == 0) goto B17;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B5;
         UnresolvedCall();
         goto B5;
 
@@ -40,7 +41,7 @@ class MysekaiHousingCompetitionCommunityReportDialog
 
     B12:
         if (x11 == 0) goto B17;
-        if (w11 != 0) goto B17;
+        if ((w11 & (1UL << 0)) != 0) goto B17;
         // cmp w10, w9
         if (ArmCondition.LT) goto B12;
 
@@ -71,7 +72,7 @@ class MysekaiHousingCompetitionCommunityReportDialog
 
     public void Refresh()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -113,11 +114,11 @@ class MysekaiHousingCompetitionCommunityReportDialog
 
     public void Setup(Action<UserMysekaiHousingCompetitionReportPartType[]> onReported)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         if (x22 == 0) goto B8;
         // cmp w8, #1
@@ -141,7 +142,7 @@ class MysekaiHousingCompetitionCommunityReportDialog
 
     public static UniTask<UserMysekaiHousingCompetitionReportPartType[]> ShowAsync(Action onCancel)
     {
-        // Async MoveNext: 1576 bytes, 79 blocks, 32 conditional branches.
+        // Async MoveNext: 1528 bytes, 76 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.DialogBase.add_OnClose x1
         // Async call: Sekai.Mysekai.CommunityReport.MysekaiHousingCompetitionCommunityReportDialog.Refresh x1
@@ -152,17 +153,17 @@ class MysekaiHousingCompetitionCommunityReportDialog
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 1696 bytes total.
+        // Generated implementations: 5, 1648 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

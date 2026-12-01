@@ -65,31 +65,52 @@ class MobAvatarManager.MobAvatarStateChange
 
     public void Process(MobAvatar avatar)
     {
-        // cmp w8, #5
-        if (ArmCondition.HI) goto B13;
-        TailJumpIndirect(x10);
-        if (x19 == 0) goto B18;
-        TailCall(Sekai.Core.Streaming.MobAvatar.ChangeDirection);
-        if (x19 == 0) goto B18;
-        Core.Streaming.MobAvatar.SetHideBackState(/* … */);
-        if (w8 == 0) goto B16;
-        goto B17;
-        if (x19 == 0) goto B18;
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B25;
+        if (w8 == 0) goto B29;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B31;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B13;
+        if (x1 == 0) goto B18;
         Core.Streaming.MobAvatar.ChangeSpeed(/* … */);
         UnityEngine.Random.Range(/* … */);
         TailCall(Sekai.Core.Streaming.MobAvatar.ForcePlay);
-        if (x19 == 0) goto B18;
-        TailCall(Sekai.Core.Streaming.MobAvatar.ChangeSpeed);
-        if (x19 == 0) goto B18;
+
+    B25:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B30;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B33;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B13;
+        if (x1 == 0) goto B18;
 
     B13:
         return;
-        if (x19 == 0) goto B18;
+
+    B29:
+        if (x1 == 0) goto B18;
+        TailCall(Sekai.Core.Streaming.MobAvatar.ChangeDirection);
+
+    B30:
+        if (x1 == 0) goto B18;
+        TailCall(Sekai.Core.Streaming.MobAvatar.ChangeSpeed);
+
+    B31:
+        if (x1 == 0) goto B18;
+        Core.Streaming.MobAvatar.SetHideBackState(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
+        goto B34;
+
+    B33:
+        if (x1 == 0) goto B18;
         return;
 
     B16:
 
-    B17:
+    B34:
         TailCall(Sekai.Core.Streaming.MobAvatar.ChangeState);
 
     B18:

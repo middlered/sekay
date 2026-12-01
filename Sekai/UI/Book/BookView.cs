@@ -136,12 +136,12 @@ class BookView
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -201,28 +201,29 @@ class BookView
     {
         System.Single.Equals(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B14;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B15;
         _ = UnityEngine.Transform.childCount;
         // fcmp s0, s8
-        if (ArmCondition.LS) goto B8;
+        if (ArmCondition.HI) goto B22;
 
-    B4:
-        // fcmp s8, #0.0
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
+        if (x0 == 0) goto B15;
+        _ = UnityEngine.Transform.childCount;
         if (x8 != 0) goto B11;
         goto B14;
 
     B6:
         if (x0 == 0) goto B15;
         _ = UnityEngine.Transform.childCount;
-        // cmp w8, #0
         // fcmp s0, s8
-        if (ArmCondition.HI) goto B4;
+        if (ArmCondition.LS) goto B18;
 
-    B8:
-        if (w8 == 0) goto B12;
-        if (x0 == 0) goto B15;
-        _ = UnityEngine.Transform.childCount;
+    B22:
+        // fcmp s8, #0.0
         if (x8 == 0) goto B14;
 
     B11:
@@ -231,7 +232,6 @@ class BookView
     B12:
         if (x0 == 0) goto B15;
         _ = UnityEngine.Transform.childCount;
-        // cmp w8, #0
         if (x8 != 0) goto B11;
 
     B14:
@@ -249,23 +249,23 @@ class BookView
 
     public void SetPageAnim(float value)
     {
-        if (w8 == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B9;
         _ = UnityEngine.Transform.childCount;
-        goto B7;
+        goto B14;
 
     B4:
-        goto B8;
+        goto B15;
 
     B5:
         if (x0 == 0) goto B9;
         _ = UnityEngine.Transform.childCount;
-        // cmp w8, #0
 
-    B7:
+    B14:
 
-    B8:
+    B15:
         UI.Book.BookView.SetChangeValue(/* … */);
         return;
 
@@ -301,21 +301,21 @@ class BookView
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         SRF.SRFTransformExtensions.GetChildren(/* … */);
         if (x0 == 0) goto B77;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B96;
 
     B5:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B8;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B96:
         UnresolvedCall();
-        goto B9;
+        goto B97;
 
     B8:
 
-    B9:
-        CallIndirect(x8);
+    B97:
+        CallIndirect(x9);
         goto B11;
 
     B10:
@@ -386,7 +386,7 @@ class BookView
 
     B38:
         if (x23 != 0) goto B83;
-        if (x24 == 0) goto B77;
+        if (x22 == 0) goto B77;
         // cmp w8, #1
         if (ArmCondition.LT) goto B50;
 
@@ -399,11 +399,11 @@ class BookView
         if (x0 == 0) goto B77;
         UnityEngine.Transform.set_parent(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B101;
         UnresolvedCall();
 
-    B46:
-        if (x25 == 0) goto B77;
+    B101:
+        if (x0 == 0) goto B77;
         UnityEngine.Transform.set_localScale(/* … */);
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnityEngine.GameObject.AddComponent<object>(/* … */);
@@ -412,7 +412,7 @@ class BookView
         UnityEngine.UI.RawImage.set_texture(/* … */);
         CallIndirect(x9);
         CallIndirect(x9);
-        if (x20 == 0) goto B77;
+        if (x0 == 0) goto B77;
         UnresolvedCall();
         // cmp w8, w9
         if (ArmCondition.LT) goto B42;
@@ -509,23 +509,23 @@ class BookView
 
     B83:
         UnresolvedCall();
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B90;
-        goto B90;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
+        goto B105;
 
-    B90:
+    B105:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B94;
+        if (ArmCondition.NE) goto B107;
         UnresolvedCall();
         UnresolvedCall();
         if (x24 != 0) goto B31;
         goto B38;
 
-    B94:
+    B107:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -591,8 +591,9 @@ class BookView
 
     public float get_CurrentPosition()
     {
-        if (w8 == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B7;
         _ = UnityEngine.Transform.childCount;
         return Result();
@@ -603,7 +604,6 @@ class BookView
     B5:
         if (x0 == 0) goto B7;
         _ = UnityEngine.Transform.childCount;
-        // cmp w8, #0
         return Result();
 
     B7:
@@ -612,18 +612,18 @@ class BookView
 
     public Vector2 get_Resolution()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UI.Book.BookView.CalcResolution(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
@@ -634,7 +634,8 @@ class BookView
 
     public int get_ViewCount()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         if (x0 == 0) goto B5;
         _ = UnityEngine.Transform.childCount;
         return Result();
@@ -642,7 +643,6 @@ class BookView
     B3:
         if (x0 == 0) goto B5;
         _ = UnityEngine.Transform.childCount;
-        // cmp w8, #0
         return Result();
 
     B5:
@@ -687,44 +687,48 @@ class BookView
 
     private void set_CurrentPosition(float value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B47:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B46;
         _ = UnityEngine.Transform.childCount;
         // fcmp s0, s1
-        if (ArmCondition.GE) goto B9;
+        if (ArmCondition.GE) goto B50;
 
-    B5:
-        if (w8 != 0) goto B15;
+    B48:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B53;
         goto B21;
 
     B7:
         if (x0 == 0) goto B46;
         _ = UnityEngine.Transform.childCount;
-        // cmp w8, #0
         // fcmp s0, s1
-        if (ArmCondition.LT) goto B5;
+        if (ArmCondition.LT) goto B48;
 
-    B9:
-        if (w8 == 0) goto B13;
+    B50:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x0 == 0) goto B46;
         _ = UnityEngine.Transform.childCount;
-        if (w8 != 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B53;
         goto B21;
 
     B13:
         if (x0 == 0) goto B46;
         _ = UnityEngine.Transform.childCount;
-        // cmp w8, #0
-        if (w8 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
 
-    B15:
-        if (w8 == 0) goto B18;
+    B53:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         if (x0 == 0) goto B46;
         _ = UnityEngine.Transform.childCount;
         goto B20;
@@ -732,7 +736,6 @@ class BookView
     B18:
         if (x0 == 0) goto B46;
         _ = UnityEngine.Transform.childCount;
-        // cmp w8, #0
 
     B20:
 
@@ -741,16 +744,15 @@ class BookView
         if (x0 == 0) goto B46;
         UnityEngine.Material.SetFloat(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B24;
+        if ((w0 & (1UL << 0)) == 0) goto B55;
 
     B23:
         return;
 
-    B24:
-        // fcmp s1, s3
-        if (w8 == 0) goto B32;
-        UnresolvedCall();
-        // fcmp s0, s1
+    B55:
+        // fcmp s0, s3
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+        // fcmp s1, s2
         if (ArmCondition.PL) goto B41;
         if (x0 == 0) goto B46;
 
@@ -759,7 +761,6 @@ class BookView
         if (ArmCondition.GE) goto B23;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B46;
-        // fcmp s8, s0
         // fcmp s9, s0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B28;
@@ -793,7 +794,6 @@ class BookView
         if (ArmCondition.GE) goto B23;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B46;
-        // fcmp s8, s0
         // fcmp s9, s0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B43;

@@ -45,13 +45,13 @@ class UIPartsCircle
         if (x21 == 0) goto B15;
         // cmp w8, #1
         if (ArmCondition.LT) goto B3;
-        goto B8;
+        goto B17;
 
     B7:
         // cmp w22, w8
         if (ArmCondition.GE) goto B3;
 
-    B8:
+    B17:
         if (x0 == 0) goto B15;
         _ = UnityEngine.Renderer.materials;
         if (x0 == 0) goto B15;
@@ -61,7 +61,7 @@ class UIPartsCircle
     B12:
         if (x0 == 0) goto B15;
         UnityEngine.Material.SetColor(/* … */);
-        // cmp w24, w8
+        // cmp w25, w8
         if (ArmCondition.LT) goto B12;
         goto B7;
 

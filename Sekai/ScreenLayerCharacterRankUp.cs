@@ -123,19 +123,19 @@ class ScreenLayerCharacterRankUp
 
     protected override void OnExited()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(CP.SystemUtility.SafeCallback);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected override void OnFinishStartAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -264,18 +264,18 @@ class ScreenLayerCharacterRankUp
 
     private UniTask StartEffect()
     {
-        // Async MoveNext: 712 bytes, 46 blocks, 18 conditional branches.
+        // Async MoveNext: 704 bytes, 46 blocks, 17 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.CardUtility.GetCharacterRankRate x1
         // Async call: Sekai.RankUp.RankUpCharacter.Setup x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 724 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 716 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

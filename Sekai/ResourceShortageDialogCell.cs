@@ -18,8 +18,12 @@ class ResourceShortageDialogCell
         Utility.UserResourceUtility.GetResourceName(/* … */);
         if (x21 == 0) goto B10;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
 
     B6:
         // cmp w19, #0
@@ -27,14 +31,6 @@ class ResourceShortageDialogCell
         if (x20 == 0) goto B10;
         UI.CustomTextMesh.SetText(/* … */);
         return;
-
-    B8:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B9:
-        UnresolvedCall();
-        goto B6;
 
     B10:
         UnresolvedCall();

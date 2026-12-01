@@ -10,19 +10,19 @@ class MusicMyListInfoContent
 
     public string GetCurrentMyListName()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnChangeToggle(bool isOn)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -71,10 +71,10 @@ class MusicMyListInfoContent
 
     private void SetEnabledResetMyListButton(bool existsMyList)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

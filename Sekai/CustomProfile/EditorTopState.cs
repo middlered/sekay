@@ -5,20 +5,20 @@ class EditorTopState
 {
     public EditorTopState(ScreenLayerCustomProfileCardEditor owner)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
     }
 
     public void OnEnter()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.ScreenLayerCustomProfileCardEditor.RemoveScreenEditParameterIfActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -62,14 +62,14 @@ class EditorTopState
     B15:
         _ = NativeInput.Touches;
         if (x0 == 0) goto B34;
-        // cmp x22, x8
+        // cmp x22, x9
         if (ArmCondition.HS) goto B35;
         UnresolvedCall();
         _ = UnityEngine.Touch.phase;
         // cmp w0, #3
-        if (ArmCondition.EQ) goto B21;
-        // cmp w0, #1
         if (ArmCondition.EQ) goto B27;
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B21;
         if (w0 != 0) goto B7;
         _ = UnityEngine.Touch.position;
         goto B8;
@@ -78,11 +78,8 @@ class EditorTopState
         _ = UnityEngine.Touch.position;
         if (x20 == 0) goto B34;
         CustomProfile.ScreenLayerCustomProfileCardEditor.TryGetRaycastHitAllContent(/* … */);
-        if (w0 == 0) goto B8;
-        if (w8 != 0) goto B8;
-        _ = UnityEngine.Touch.position;
-        // fcmp s0, s1
-        if (ArmCondition.PL) goto B7;
+        if (w0 == 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         if (x0 != 0) goto B31;
         goto B34;
 
@@ -90,8 +87,11 @@ class EditorTopState
         _ = UnityEngine.Touch.position;
         if (x20 == 0) goto B34;
         CustomProfile.ScreenLayerCustomProfileCardEditor.TryGetRaycastHitAllContent(/* … */);
-        if (w0 == 0) goto B8;
-        if (w8 != 0) goto B8;
+        if (w0 == 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        _ = UnityEngine.Touch.position;
+        // fcmp s0, s1
+        if (ArmCondition.PL) goto B7;
         if (x0 == 0) goto B34;
 
     B31:

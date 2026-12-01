@@ -175,26 +175,27 @@ class SiteEnvironmentUtility
         if (ArmCondition.HS) goto B8;
         Mysekai.SiteEnvironmentUtility.GetFixedHomesitePhenomenaId(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w20 == 0) goto B12;
-        if (x19 == 0) goto B15;
+        if (w19 == 0) goto B21;
+        if (x0 == 0) goto B15;
         TailCall(Sekai.MasterDataManager.GetMysekaiPhenomena);
 
     B8:
         if (ArmCondition.NE) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B13;
+        if (x0 == 0) goto B15;
+        if (x19 != 0) goto B14;
         goto B15;
 
     B11:
         return Result();
 
-    B12:
+    B21:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
-
-    B13:
         if (x19 == 0) goto B15;
+
+    B14:
         TailCall(Sekai.MasterDataManager.GetMysekaiPhenomena);
 
     B15:
@@ -203,10 +204,10 @@ class SiteEnvironmentUtility
 
     public static int GetSiteEnvironmentId(int siteId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         Mysekai.SiteEnvironmentUtility.GetSiteEnvironment(/* … */);
         if (x0 == 0) goto B4;
         return Result();

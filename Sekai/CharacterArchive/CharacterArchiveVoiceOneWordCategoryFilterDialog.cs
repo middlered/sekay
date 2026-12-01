@@ -21,17 +21,15 @@ class CharacterArchiveVoiceOneWordCategoryFilterDialog
 
     B2:
         if ((w19 & (1UL << 31)) != 0) goto B9;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+        if (w8 == 0) goto B25;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
+        if (w9 == 0) goto B26;
 
-    B7:
+    B24:
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B21;
+
+    B8:
         _ = System.Array.Length;
         // cmp w0, w19
         if (ArmCondition.GT) goto B17;
@@ -71,16 +69,26 @@ class CharacterArchiveVoiceOneWordCategoryFilterDialog
         UnresolvedCall();
         goto B12;
 
+    B25:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B24;
+
+    B26:
+        UnresolvedCall();
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B8;
+
     B21:
         UnresolvedCall();
     }
 
     protected override void OnClickOK()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         Common2ButtonDialog.OnClickOK(/* … */);
         return;
     }

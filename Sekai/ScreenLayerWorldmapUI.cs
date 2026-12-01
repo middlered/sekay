@@ -115,9 +115,11 @@ class ScreenLayerWorldmapUI
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
-    B3:
+    B9:
+        if (x19 == 0) goto B8;
+        ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B8;
-        TailCall(Sekai.ScreenLayerWorldmap.SaveAreaTimeType);
+        TailCall(Sekai.ApplicationLocalSettings.SaveToStorage);
 
     B5:
         UnresolvedCall();
@@ -126,7 +128,7 @@ class ScreenLayerWorldmapUI
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B9;
 
     B7:
         return;
@@ -173,7 +175,7 @@ class ScreenLayerWorldmapUI
 
     B9:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B16;
+        if (x0 != 0) goto B28;
         goto B27;
 
     B11:
@@ -192,30 +194,30 @@ class ScreenLayerWorldmapUI
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B27;
 
-    B16:
+    B28:
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B19;
+        if (w9 == 0) goto B30;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B20;
-        goto B23;
+        goto B32;
 
-    B19:
+    B30:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B32;
 
     B20:
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B23;
+        if ((w0 & (1UL << 0)) != 0) goto B32;
         if (x0 == 0) goto B27;
         ScreenLayerWorldmap.SetAreaType(/* … */);
 
-    B23:
-        if (w8 != 0) goto B25;
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B25:
+    B33:
         if (x0 == 0) goto B27;
         TailCall(Sekai.OutGameController.PlayBgm);
 

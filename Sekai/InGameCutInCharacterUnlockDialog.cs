@@ -57,14 +57,17 @@ class InGameCutInCharacterUnlockDialog
         SubWindowDialog.SetMessageBodyText(/* … */);
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B16:
+    B38:
         AssetBundleNames.GetCommonMaterialThumbnailName(/* … */);
         AssetBundleNames.GetInGameVoiceFileName(/* … */);
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
-        if (w8 == 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B39:
+        DialogBase.Open(/* … */);
 
     B17:
         return;
@@ -92,16 +95,13 @@ class InGameCutInCharacterUnlockDialog
         if (w0 == 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B33;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B33:
+    B40:
         CP.LogUtility.LogException(/* … */);
-        if (w8 != 0) goto B17;
-
-    B34:
-        DialogBase.Open(/* … */);
-        return;
+        if ((w8 & (1UL << 0)) == 0) goto B39;
+        goto B17;
 
     B35:
         UnresolvedCall();

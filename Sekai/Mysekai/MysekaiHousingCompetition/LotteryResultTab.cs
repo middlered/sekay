@@ -10,10 +10,10 @@ class LotteryResultTab
 
     public void Dispose()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.RawImage.set_texture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -29,39 +29,36 @@ class LotteryResultTab
 
     private void OnDestroy()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.RawImage.set_texture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Refresh()
     {
         if (x22 == 0) goto B25;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B29;
+        if (w8 == 0) goto B30;
 
-    B3:
-        if (w9 == 0) goto B8;
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        if (x20 != 0) goto B11;
+    B28:
+        if (x20 != 0) goto B31;
         goto B25;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B29:
         UnresolvedCall();
+        if (w8 != 0) goto B28;
 
-    B10:
+    B30:
+        UnresolvedCall();
         if (x20 == 0) goto B25;
 
-    B11:
+    B31:
+        // cmp w22, #0
         UI.GraphicButtonTapEffect.SetDefaultColor(/* … */);
         if (x8 == 0) goto B25;
-        if (w8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
         if (w8 == 0) goto B17;
 
     B14:
@@ -79,7 +76,7 @@ class LotteryResultTab
     B18:
         CallIndirect(x9);
         if (x8 == 0) goto B25;
-        if (w8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
         if (w8 == 0) goto B24;
 
     B21:

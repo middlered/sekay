@@ -99,20 +99,21 @@ class MysekaiActionButtonBase
 
     private bool IsResetJoyStick()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return Result();
 
     B4:
         // cmp w8, #0x1a
         if (ArmCondition.HS) goto B6;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) == 0) goto B6;
+        return Result();
 
     B6:
         UnresolvedCall();
@@ -130,10 +131,10 @@ class MysekaiActionButtonBase
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B13:
+    B22:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -149,9 +150,6 @@ class MysekaiActionButtonBase
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B10;
         goto B11;
-
-    B18:
-        return Result();
     }
 
     private void OnDestroy()
@@ -183,11 +181,11 @@ class MysekaiActionButtonBase
 
     public virtual void Setup(List<ValueTuple<PlayerActionButtonType, MysekaiUniqueID>> onShowButtonStack, Action onAction, CancellationToken cancellationToken)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
         if (w8 != 0) goto B4;
         UnresolvedCall();

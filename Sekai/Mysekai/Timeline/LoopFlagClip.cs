@@ -75,11 +75,11 @@ class LoopFlagClip
     B2:
         if (x0 == 0) goto B7;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B12;
         if (x8 == 0) goto B7;
-        // cmp w8, #0
+        return Result();
 
-    B6:
+    B12:
         return Result();
 
     B7:

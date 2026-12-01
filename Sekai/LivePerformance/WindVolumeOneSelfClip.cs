@@ -50,18 +50,18 @@ class WindVolumeOneSelfClip
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B28;
 
-    B8:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+    B27:
+        if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B9:
         UnresolvedCall();
 
-    B10:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -88,22 +88,22 @@ class WindVolumeOneSelfClip
 
     B18:
         UnresolvedCall();
-        goto B23;
-        goto B23;
-        goto B23;
-        goto B23;
-        goto B23;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
 
-    B23:
+    B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B26;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
 
-    B26:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -134,12 +134,12 @@ class TextMeshProUtility
     B20:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B70:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -181,12 +181,12 @@ class TextMeshProUtility
     B38:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B45;
-        if ((w9 & (1UL << 0)) != 0) goto B42;
+        if ((w9 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B43;
         goto B44;
 
-    B42:
+    B71:
         if ((w9 & (1UL << 0)) != 0) goto B44;
 
     B43:

@@ -174,10 +174,10 @@ class ScreenLayerMemberTop
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -229,10 +229,10 @@ class ScreenLayerMemberTop
         // Async call: Sekai.Extensions.Mixin.CharacterRankExtentions.SaveHistory x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Generated implementations: 2, 1004 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -44,16 +44,19 @@ class PlayerAvatarDashState
 
     B6:
         if (x20 == 0) goto B24;
+        if (x21 == 0) goto B24;
+        if (x0 == 0) goto B24;
+        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
+        if (x0 == 0) goto B24;
+        Avatar.AvatarBase.ChangeMotion(/* … */);
         if (x8 == 0) goto B24;
-        Mysekai.PlayerAvatarView.PlayAnimation(/* … */);
         if (x8 == 0) goto B24;
-        if (x8 == 0) goto B24;
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B32;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
         goto B18;
 
-    B13:
+    B32:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B18;
@@ -90,7 +93,7 @@ class PlayerAvatarDashState
         if (x8 == 0) goto B49;
         if (x0 == 0) goto B49;
         _ = UnityEngine.AI.NavMeshAgent.isOnNavMesh;
-        if (w0 == 0) goto B29;
+        if (w0 == 0) goto B55;
         if (x8 == 0) goto B49;
         UnresolvedCall();
         if (x8 == 0) goto B49;
@@ -124,9 +127,14 @@ class PlayerAvatarDashState
         // fcmp s0, s1
         // fcmp s0, s2
         if (x8 == 0) goto B49;
+        if (x9 == 0) goto B49;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B22;
         if (x0 == 0) goto B49;
-        Mysekai.PlayerAvatarView.UpdateAnimationSpeed(/* … */);
+        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
         if (x8 == 0) goto B49;
+
+    B22:
         if (x0 == 0) goto B49;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B49;
@@ -140,7 +148,7 @@ class PlayerAvatarDashState
         // cmp w0, #2
         if (ArmCondition.NE) goto B30;
 
-    B29:
+    B55:
         return;
 
     B30:
@@ -152,23 +160,23 @@ class PlayerAvatarDashState
         if (x8 == 0) goto B49;
         if (x20 == 0) goto B49;
         _ = UnityEngine.AI.NavMeshAgent.steeringTarget;
-        if (w8 != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
 
-    B38:
+    B57:
         if (w8 != 0) goto B40;
         UnresolvedCall();
 
     B40:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B42;
+        if (ArmCondition.LE) goto B58;
         goto B45;
 
-    B42:
-        if (w8 != 0) goto B44;
+    B58:
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
 
-    B44:
+    B59:
 
     B45:
         if (x8 == 0) goto B49;

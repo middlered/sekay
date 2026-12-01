@@ -10,13 +10,13 @@ class ScenarioBackgroundMovie
 
     private UniTask Destroy()
     {
-        // Async MoveNext: 1196 bytes, 71 blocks, 31 conditional branches.
+        // Async MoveNext: 1156 bytes, 68 blocks, 28 conditional branches.
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -74,10 +74,10 @@ class ScenarioBackgroundMovie
         if (x8 == 0) goto B20;
         // cmp w8, #1
         if (ArmCondition.HI) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B18:
+    B21:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -94,12 +94,12 @@ class ScenarioBackgroundMovie
 
     private UniTask Load()
     {
-        // Async MoveNext: 1008 bytes, 63 blocks, 28 conditional branches.
-        // Generated implementations: 2, 1020 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 964 bytes, 60 blocks, 25 conditional branches.
+        // Generated implementations: 2, 976 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -109,10 +109,10 @@ class ScenarioBackgroundMovie
 
     private void OnDestroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -123,17 +123,17 @@ class ScenarioBackgroundMovie
 
     public UniTask Play()
     {
-        // Async MoveNext: 3348 bytes, 224 blocks, 98 conditional branches.
+        // Async MoveNext: 3268 bytes, 218 blocks, 91 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.ColorFader.Play x1
         // Async call: Sekai.UIMovieTextureBase.IsMoviePreloaded x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: UnityEngine.UI.RawImage.set_texture x1
-        // Generated implementations: 4, 3440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3352 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -143,13 +143,13 @@ class ScenarioBackgroundMovie
 
     private UniTask Stop()
     {
-        // Async MoveNext: 1672 bytes, 111 blocks, 49 conditional branches.
+        // Async MoveNext: 1604 bytes, 106 blocks, 44 conditional branches.
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1684 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1616 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -187,11 +187,11 @@ class ScenarioBackgroundMovie
         _ = UIMovieTextureBase.TotalTime;
         // fcmp s8, s0
         if (ArmCondition.LT) goto B3;
-        if (w8 != 0) goto B3;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B13:
+    B16:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

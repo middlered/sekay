@@ -26,10 +26,10 @@ class CellPhoneLoader
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
 
-    B5:
-        if (w8 == 0) goto B12;
+    B17:
+        if (w9 == 0) goto B20;
 
-    B6:
+    B18:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B13;
 
@@ -39,7 +39,7 @@ class CellPhoneLoader
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B17;
 
     B9:
         System.Enum.ToString(/* … */);
@@ -48,9 +48,9 @@ class CellPhoneLoader
         CallIndirect(x8);
         if (x21 == 0) goto B16;
         UnityEngine.UI.Image.set_sprite(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B18;
 
-    B12:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;

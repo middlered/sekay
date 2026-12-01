@@ -67,14 +67,14 @@ class AmbientLightBehaviour
     B2:
         UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);
         // fcmp s1, s0
-        if (ArmCondition.PL) goto B4;
-        goto B5;
+        if (ArmCondition.PL) goto B7;
+        goto B8;
 
-    B4:
+    B7:
         // fcmp s0, s1
         // fcmp s0, #0.0
 
-    B5:
+    B8:
         LivePerformance.AmbientLightBehaviour.SetParameter(/* … */);
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         return;
@@ -92,7 +92,7 @@ class AmbientLightBehaviour
     B3:
         if (x8 == 0) goto B10;
 
-    B4:
+    B13:
         goto B12;
 
     B5:
@@ -110,7 +110,7 @@ class AmbientLightBehaviour
         if (w0 == 0) goto B12;
 
     B9:
-        if (x8 != 0) goto B4;
+        if (x8 != 0) goto B13;
 
     B10:
         UnresolvedCall();

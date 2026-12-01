@@ -101,14 +101,12 @@ class SiteEnvironmentValueMixer
         _ = UnityEngine.Playables.PlayableDirector.time;
         if (x21 == 0) goto B39;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B19;
+        if (ArmCondition.LT) goto B43;
         goto B12;
-
-    B10:
 
     B11:
         // cmp x23, w8, sxtw
-        if (ArmCondition.GE) goto B19;
+        if (ArmCondition.GE) goto B43;
 
     B12:
         if (x20 == 0) goto B39;
@@ -116,26 +114,16 @@ class SiteEnvironmentValueMixer
         if (ArmCondition.GT) goto B11;
         _ = UnityEngine.Timeline.TimelineClip.end;
         // fcmp d0, d8
-        if (ArmCondition.MI) goto B10;
-        if (x8 == 0) goto B17;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B22;
+        if (ArmCondition.PL) goto B15;
+        goto B11;
 
-    B17:
-        if (w8 != 0) goto B20;
-        goto B23;
+    B43:
 
-    B19:
+    B44:
         if (w8 == 0) goto B23;
-
-    B20:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
         goto B38;
-
-    B22:
-        // cmp x10, x9
-        if (w8 != 0) goto B20;
 
     B23:
         UnresolvedCall();
@@ -162,6 +150,14 @@ class SiteEnvironmentValueMixer
         if (w8 != 0) goto B37;
         goto B36;
 
+    B15:
+        if (x8 == 0) goto B45;
+        // cmp w12, w11
+        if (ArmCondition.HS) goto B46;
+
+    B45:
+        goto B44;
+
     B35:
         if (w8 != 0) goto B37;
 
@@ -172,6 +168,10 @@ class SiteEnvironmentValueMixer
 
     B38:
         return;
+
+    B46:
+        // cmp x10, x9
+        goto B44;
 
     B39:
         UnresolvedCall();
@@ -228,12 +228,14 @@ class SiteEnvironmentValueMixer
     {
         if (x20 == 0) goto B10;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B12;
         goto B4;
+
+    B8:
 
     B3:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B8;
+        if (ArmCondition.GE) goto B12;
 
     B4:
         if (x19 == 0) goto B10;
@@ -241,12 +243,10 @@ class SiteEnvironmentValueMixer
         if (ArmCondition.GT) goto B3;
         _ = UnityEngine.Timeline.TimelineClip.end;
         // fcmp d0, d8
-        if (ArmCondition.PL) goto B9;
-        goto B3;
+        if (ArmCondition.MI) goto B8;
+        return Result();
 
-    B8:
-
-    B9:
+    B12:
         return Result();
 
     B10:
@@ -255,7 +255,7 @@ class SiteEnvironmentValueMixer
 
     private static T GetSubTrack<T>(SiteEnvironmentValueTrack parent)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B72;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -263,49 +263,40 @@ class SiteEnvironmentValueMixer
         UnresolvedCall();
         if (x8 == 0) goto B5;
 
-    B2:
-        if (w8 == 0) goto B6;
+    B72:
+        if (w8 != 0) goto B74;
 
-    B3:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
-        goto B53;
-
-    B5:
+    B73:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
 
-    B6:
-        UnresolvedCall();
+    B74:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B53;
-
-    B7:
-        if (x21 == 0) goto B56;
+        if ((w8 & (1UL << 0)) != 0) goto B88;
+        if (x20 == 0) goto B56;
         UnityEngine.Timeline.TrackAsset.GetChildTracks(/* … */);
         if (x0 == 0) goto B56;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B77;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B79;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B77:
         UnresolvedCall();
-        goto B15;
+        CallIndirect(x9);
+        if (x0 != 0) goto B16;
+        goto B54;
 
-    B14:
-
-    B15:
-        CallIndirect(x8);
+    B79:
+        CallIndirect(x9);
         if (x0 == 0) goto B54;
+
+    B16:
         goto B20;
 
-    B17:
-
-    B18:
-        if (x21 != 0) goto B43;
+    B80:
+        if (x20 != 0) goto B43;
 
     B19:
         if (x20 == 0) goto B54;
@@ -326,7 +317,7 @@ class SiteEnvironmentValueMixer
 
     B26:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B41;
+        if ((w0 & (1UL << 0)) == 0) goto B82;
         if (x20 == 0) goto B55;
         if (x9 == 0) goto B32;
 
@@ -354,40 +345,45 @@ class SiteEnvironmentValueMixer
 
     B39:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
-        goto B17;
+        goto B80;
 
-    B41:
-        if (x21 != 0) goto B45;
+    B82:
+        if (x20 != 0) goto B45;
         goto B52;
 
     B43:
         UnresolvedCall();
         if (x0 == 0) goto B58;
-        if (x21 == 0) goto B52;
+        if (x20 == 0) goto B52;
 
     B45:
-        if (x9 == 0) goto B49;
+        if (x9 == 0) goto B84;
 
     B47:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B50;
+        if (ArmCondition.EQ) goto B86;
         if (ArmCondition.NE) goto B47;
 
-    B49:
+    B84:
         UnresolvedCall();
-        goto B51;
+        goto B87;
 
-    B50:
+    B5:
+        UnresolvedCall();
+        if (w8 != 0) goto B74;
+        goto B73;
 
-    B51:
+    B86:
+
+    B87:
         CallIndirect(x8);
 
     B52:
         if (x19 != 0) goto B57;
 
-    B53:
+    B88:
         return Result();
 
     B54:
@@ -421,7 +417,7 @@ class SiteEnvironmentValueMixer
         if (ArmCondition.NE) goto B70;
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 != 0) goto B45;
+        if (x20 != 0) goto B45;
         goto B52;
 
     B70:

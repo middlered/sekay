@@ -107,31 +107,29 @@ class TransformUtility
         goto B30;
 
     B14:
-        if (ArmCondition.MI) goto B21;
+        if (ArmCondition.MI) goto B19;
 
-    B16:
-        // cmp w26, w8
+    B37:
+        // cmp x26, x8
         if (ArmCondition.HS) goto B31;
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B24;
-        // cmp w26, #0
-        if (ArmCondition.GT) goto B16;
-        if (w8 != 0) goto B22;
-        goto B25;
+        if (w0 == 0) goto B40;
+        // cmp x26, #0
+        if (ArmCondition.GT) goto B37;
 
-    B21:
+    B40:
         if (w8 == 0) goto B25;
 
     B22:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B26;
+        if (w0 == 0) goto B41;
 
     B23:
         UnityEngine.Transform.IsChildOf(/* … */);
         // cmp w0, #0
         goto B30;
 
-    B24:
+    B19:
         if (w8 != 0) goto B22;
 
     B25:
@@ -139,7 +137,7 @@ class TransformUtility
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B23;
 
-    B26:
+    B41:
         if (ArmCondition.LO) goto B31;
         if (x23 == 0) goto B33;
         UnityEngine.Transform.GetSiblingIndex(/* … */);

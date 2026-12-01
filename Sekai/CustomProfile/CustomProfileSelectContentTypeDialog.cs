@@ -52,28 +52,28 @@ class CustomProfileSelectContentTypeDialog
 
     B2:
         UnresolvedCall();
-        if (w8 == 0) goto B10;
-        if (x21 == 0) goto B11;
+        if (w8 == 0) goto B64;
+        if (x1 == 0) goto B11;
 
-    B4:
+    B61:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B14;
 
-    B5:
-        if (x9 == 0) goto B9;
+    B62:
+        if (x9 == 0) goto B63;
 
     B7:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B63:
         UnresolvedCall();
-        goto B16;
+        goto B65;
 
-    B10:
+    B64:
         UnresolvedCall();
-        if (x21 != 0) goto B4;
+        if (x1 != 0) goto B61;
 
     B11:
         if (w9 != 0) goto B13;
@@ -84,15 +84,15 @@ class CustomProfileSelectContentTypeDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B5;
+        if (x0 != 0) goto B62;
 
     B14:
         UnresolvedCall();
 
     B15:
 
-    B16:
-        CallIndirect(x8);
+    B65:
+        CallIndirect(x9);
 
     B17:
         if (x20 == 0) goto B47;
@@ -175,21 +175,21 @@ class CustomProfileSelectContentTypeDialog
 
     B50:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
 
-    B55:
+    B66:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B68;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B37;
         goto B44;
 
-    B59:
+    B68:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -197,7 +197,7 @@ class CustomProfileSelectContentTypeDialog
 
     public void Setup(MasterResource[] masterResources)
     {
-        // Generated implementations: 2, 156 bytes total.
+        // Generated implementations: 2, 152 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -206,7 +206,7 @@ class CustomProfileSelectContentTypeDialog
 
     B3:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B10;
+        if (x0 != 0) goto B78;
         goto B59;
 
     B5:
@@ -238,22 +238,22 @@ class CustomProfileSelectContentTypeDialog
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B59;
 
-    B10:
-        if (x9 == 0) goto B14;
+    B78:
+        if (x9 == 0) goto B79;
 
     B12:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B79:
         UnresolvedCall();
-        goto B16;
+        goto B80;
 
     B15:
 
-    B16:
-        CallIndirect(x8);
+    B80:
+        CallIndirect(x9);
 
     B17:
         if (x21 == 0) goto B52;
@@ -294,9 +294,9 @@ class CustomProfileSelectContentTypeDialog
     B33:
         CallIndirect(x8);
         UnresolvedCall();
-        if (x8 == 0) goto B54;
+        if (x8 == 0) goto B53;
         // cmp w1, w9
-        if (ArmCondition.HS) goto B53;
+        if (ArmCondition.HS) goto B54;
         if (x22 == 0) goto B57;
         CustomProfile.CustomProfileSelectContentView.Setup(/* … */);
         UnresolvedCall();
@@ -371,28 +371,28 @@ class CustomProfileSelectContentTypeDialog
 
     B61:
         UnresolvedCall();
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
 
-    B73:
+    B81:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B77;
+        if (ArmCondition.NE) goto B83;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B38;
         goto B45;
 
-    B77:
+    B83:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

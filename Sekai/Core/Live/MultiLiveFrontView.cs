@@ -15,10 +15,10 @@ class MultiLiveFrontView
 
     public override void CreateNotePool(Dictionary<ValueTuple<NoteCategory, NoteType>, int> notePoolCount)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Live.NotesViewManager.CreateNotePool);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -42,10 +42,10 @@ class MultiLiveFrontView
 
     public override void EndMultiLiveFeverMode()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Live.MultiFeverView.EndFeverMode);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -64,7 +64,7 @@ class MultiLiveFrontView
 
     private void FadeOut()
     {
-        // Generated implementations: 1, 76 bytes total.
+        // Generated implementations: 1, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -137,7 +137,8 @@ class MultiLiveFrontView
 
     private void LateUpdate()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         _ = Scripts.Live.CutIn.CutInTransition.Instance;
         if (x0 == 0) goto B4;
         TailCall(Sekai.Scripts.Live.CutIn.CutInTransition.ApplyMaterialProperty);
@@ -172,11 +173,11 @@ class MultiLiveFrontView
         // cmp w8, #1
         if (ArmCondition.NE) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
-        if (x19 == 0) goto B8;
+    B11:
+        if (x0 == 0) goto B8;
         TailCall(Sekai.SoundManager.PlayIngameVoiceOneShot);
 
     B7:
@@ -238,10 +239,10 @@ class MultiLiveFrontView
 
     public override void Result(LiveResultAnimationType animationType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Live.LiveResultView.Execute);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -285,23 +286,27 @@ class MultiLiveFrontView
         // cmp x9, x8
         if (ArmCondition.NE) goto B63;
         UnresolvedCall();
-        if (w8 == 0) goto B10;
-        if (w8 != 0) goto B11;
+        if (w8 == 0) goto B77;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B11;
 
-    B8:
-        if (w8 != 0) goto B14;
+    B76:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B14;
         goto B19;
 
-    B10:
+    B77:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B76;
 
     B11:
         if (x0 == 0) goto B63;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B63;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
 
     B14:
         if (x0 == 0) goto B63;
@@ -340,7 +345,7 @@ class MultiLiveFrontView
         _ = UnityEngine.Component.transform;
         _ = UnityEngine.Screen.width;
         _ = UnityEngine.Screen.height;
-        if (x22 == 0) goto B63;
+        if (x23 == 0) goto B63;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B63;
         _ = UnityEngine.Renderer.material;
@@ -450,10 +455,10 @@ class MultiLiveFrontView
         if (x0 == 0) goto B27;
         TapEffectView.Setup(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B7:
+    B32:
         System.Type.GetTypeFromHandle(/* … */);
         if (x20 == 0) goto B27;
         if (x0 == 0) goto B10;
@@ -483,10 +488,10 @@ class MultiLiveFrontView
         UnityEngine.Transform.set_position(/* … */);
         if (x20 == 0) goto B27;
         _ = UnityEngine.Camera.fieldOfView;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B21:
+    B35:
         Core.SekaiCameraAspect.CalculateVerticalFov(/* … */);
         UnityEngine.Camera.set_fieldOfView(/* … */);
         if (w8 != 0) goto B23;
@@ -542,10 +547,10 @@ class MultiLiveFrontView
 
     public override void StartMultiLiveFeverCharge()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Live.MultiFeverView.StartProgress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -553,29 +558,19 @@ class MultiLiveFrontView
     {
         if (x0 == 0) goto B3;
         Core.Live.MultiFeverView.StartFeverMode(/* … */);
-        if (x19 == 0) goto B3;
-        if (x8 == 0) goto B3;
-
-    B7:
-        // cmp x20, x9
-        if (ArmCondition.GE) goto B10;
         if (x0 == 0) goto B3;
-        Core.Live.MultiThumbnailView.StartMultiLiveFeverTime(/* … */);
-        if (x8 != 0) goto B7;
+        TailCall(Sekai.Core.Live.MultiThumbnailViewGroup.StartFeverTime);
 
     B3:
         UnresolvedCall();
-
-    B10:
-        return;
     }
 
     public override void Unpicked(int lane, ref LiveTouch touch)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.TapEffectView.Unpicked);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -640,10 +635,10 @@ class MultiLiveFrontView
 
     public override void UpdateMultiLiveFeverCharge(float progress, FeverMode mode)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Live.MultiFeverView.UpdateProgress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -655,15 +650,8 @@ class MultiLiveFrontView
         if (ArmCondition.LS) goto B8;
         if (x0 == 0) goto B7;
         Core.Live.MultiCutinManager.PlayOutstanding(/* … */);
-        if (x8 == 0) goto B7;
-        if (x8 == 0) goto B7;
-        // cmp w20, w9
-        if (ArmCondition.GE) goto B16;
-        if (ArmCondition.HS) goto B8;
         if (x0 == 0) goto B7;
-        Core.Live.MultiThumbnailView.PlayPraiseAction(/* … */);
-
-    B16:
+        Core.Live.MultiThumbnailViewGroup.PlayPraiseAction(/* … */);
         // cmp x9, x8
         if (ArmCondition.NE) goto B9;
         return;
@@ -680,30 +668,8 @@ class MultiLiveFrontView
 
     public override void UpdateMultiLiveScore(LiveScore[] multiScores, ScoreRank rank, int addScore)
     {
-        if (x24 == 0) goto B3;
-        if (x8 == 0) goto B3;
-        if (x1 == 0) goto B14;
-        goto B10;
-
-    B8:
-        Core.Live.MultiThumbnailView.UpdateScore(/* … */);
-
-    B9:
-        if (x8 == 0) goto B3;
-
-    B10:
-        // cmp x25, x9
-        if (ArmCondition.GE) goto B15;
-        // cmp x25, x9
-        if (ArmCondition.GE) goto B9;
-        if (x0 != 0) goto B8;
-        goto B3;
-
-    B14:
-        // cmp w8, #0
-        if (ArmCondition.GT) goto B3;
-
-    B15:
+        if (x0 == 0) goto B3;
+        Core.Live.MultiThumbnailViewGroup.UpdateScore(/* … */);
         if (x0 == 0) goto B3;
         Core.Live.MultiScoreView.UpdateScore(/* … */);
         return;
@@ -749,12 +715,12 @@ class MultiLiveFrontView
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -763,12 +729,12 @@ class MultiLiveFrontView
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -779,12 +745,12 @@ class MultiLiveFrontView
         UnresolvedCall();
         if (x0 == 0) goto B30;
         _ = UnityEngine.SpriteRenderer.color;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -793,12 +759,12 @@ class MultiLiveFrontView
     B21:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:

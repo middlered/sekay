@@ -5,89 +5,65 @@ class CutInControlUtility
 {
     public static bool CheckCutInSupported(BootDataBase bootData, int[] childIds)
     {
-        if (x1 == 0) goto B2;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
-        if (ArmCondition.GE) goto B3;
+        CutInControlUtility.GetAllEqualCutInKinds(/* … */);
+        // cmp w0, #2
+        if (ArmCondition.EQ) goto B19;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B20;
+        TailCall(Sekai.AnotherCutInUtility.GetAnotherCutInSupported);
 
-    B2:
+    B19:
+        TailCall(Sekai.NormalCutInUtility.GetNormalCutInSupported);
+
+    B20:
         return Result();
-
-    B3:
-        goto B7;
-
-    B4:
-        if (x21 == 0) goto B6;
-
-    B5:
-        // cmp w24, w8
-        if (ArmCondition.NE) goto B2;
-
-    B6:
-        // cmp x21, x9
-        if (ArmCondition.GE) goto B11;
-
-    B7:
-        System.Int32.ToString(/* … */);
-        if (x0 == 0) goto B15;
-        // cmp w8, #6
-        if (ArmCondition.NE) goto B4;
-        _ = System.String.Chars;
-        // cmp w0, #0x32
-        // cmp w0, #0x31
-        if (x21 != 0) goto B5;
-        goto B6;
-
-    B11:
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B14;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B2;
-        AnotherCutInUtility.GetAnotherCutInSupported(/* … */);
-        return Result();
-
-    B14:
-        NormalCutInUtility.GetNormalCutInSupported(/* … */);
-        return Result();
-
-    B15:
-        UnresolvedCall();
     }
 
     private static CutInKinds GetAllEqualCutInKinds(int[] childIds)
     {
-        if (x0 == 0) goto B3;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
-        if (ArmCondition.GE) goto B4;
-
-    B3:
-        return Result();
-
-    B4:
-        goto B6;
-
-    B5:
-        // cmp x20, x8
-        if (ArmCondition.GE) goto B3;
-
-    B6:
+        if (x0 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B2;
         System.Int32.ToString(/* … */);
         if (x0 == 0) goto B13;
         // cmp w8, #6
-        if (ArmCondition.NE) goto B10;
+        if (ArmCondition.NE) goto B16;
         _ = System.String.Chars;
         // cmp w0, #0x32
         // cmp w0, #0x31
-        if (x20 != 0) goto B11;
-        goto B5;
+        // cmp w8, #2
+        if (ArmCondition.GE) goto B17;
+        goto B12;
 
-    B10:
-        if (x20 == 0) goto B5;
+    B16:
+        // cmp w8, #2
+        if (ArmCondition.LT) goto B12;
 
-    B11:
-        // cmp w23, w0
-        if (ArmCondition.EQ) goto B5;
+    B17:
+        goto B20;
+
+    B18:
+        // cmp w20, w8
+        if (ArmCondition.NE) goto B2;
+
+    B19:
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B12;
+
+    B20:
+        System.Int32.ToString(/* … */);
+        if (x0 == 0) goto B13;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B18;
+        _ = System.String.Chars;
+        // cmp w0, #0x32
+        // cmp w0, #0x31
+        // cmp w20, w8
+        if (ArmCondition.EQ) goto B19;
+
+    B2:
+
+    B12:
         return Result();
 
     B13:
@@ -122,37 +98,13 @@ class CutInControlUtility
 
     B2:
         if (x19 == 0) goto B16;
-        if (w8 != 0) goto B24;
-        if (x20 == 0) goto B15;
-        if (x8 == 0) goto B15;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B15;
-        goto B9;
-
-    B8:
-        // cmp x21, x9
-        if (ArmCondition.GE) goto B31;
-
-    B9:
-        System.Int32.ToString(/* … */);
-        if (x0 == 0) goto B35;
-        // cmp w8, #6
-        if (ArmCondition.NE) goto B13;
-        _ = System.String.Chars;
-        // cmp w0, #0x32
-        // cmp w0, #0x31
-        if (x21 != 0) goto B14;
-        goto B8;
-
-    B13:
-        if (x21 == 0) goto B8;
-
-    B14:
-        // cmp w24, w8
-        if (ArmCondition.EQ) goto B8;
-
-    B15:
-        return;
+        if (w8 != 0) goto B40;
+        CutInControlUtility.GetAllEqualCutInKinds(/* … */);
+        // cmp w0, #2
+        if (ArmCondition.EQ) goto B43;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B44;
+        TailCall(Sekai.AnotherCutInUtility.SetupCutInFlag);
 
     B16:
         if (x8 == 0) goto B27;
@@ -174,11 +126,12 @@ class CutInControlUtility
     B23:
         CP.LogUtility.LogError(/* … */);
 
-    B24:
-        if (w8 != 0) goto B26;
-        UnresolvedCall();
+    B40:
+        if (w8 == 0) goto B42;
+        TailCall(Sekai.Core.Live.CutInFlags.SetDisableAll);
 
-    B26:
+    B42:
+        UnresolvedCall();
         TailCall(Sekai.Core.Live.CutInFlags.SetDisableAll);
 
     B27:
@@ -194,20 +147,11 @@ class CutInControlUtility
         if ((w8 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B31:
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B34;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B15;
-        AnotherCutInUtility.SetupCutInFlag(/* … */);
-        return;
+    B43:
+        TailCall(Sekai.NormalCutInUtility.SetupCutInFlag);
 
-    B34:
-        NormalCutInUtility.SetupCutInFlag(/* … */);
+    B44:
         return;
-
-    B35:
-        UnresolvedCall();
     }
 
 }

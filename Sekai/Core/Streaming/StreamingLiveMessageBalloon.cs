@@ -12,7 +12,7 @@ class StreamingLiveMessageBalloon
     {
         // fcmp s0, s1
         // fcmp s0, #0.0
-        // fcmp s0, #0.0
+        // fcmp s1, #0.0
         return Result();
     }
 
@@ -20,7 +20,7 @@ class StreamingLiveMessageBalloon
     {
         // fcmp s0, s1
         // fcmp s0, #0.0
-        // fcmp s0, #0.0
+        // fcmp s1, #0.0
         return Result();
     }
 
@@ -64,17 +64,17 @@ class StreamingLiveMessageBalloon
     public void OnClick()
     {
         // Generated implementations: 1, 732 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B9;
+    B18:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         CP.TextUtility.StringToLong(/* … */);
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B21;
         CommunityReportUtility.CanReportUserId(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
@@ -94,7 +94,7 @@ class StreamingLiveMessageBalloon
     B9:
         TailCall(Sekai.Core.Streaming.StreamingLiveMessageBalloon.PauseTween);
 
-    B10:
+    B21:
         UnresolvedCall();
         CommunityReportUtility.CanReportUserId(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
@@ -143,7 +143,7 @@ class StreamingLiveMessageBalloon
     B8:
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B29;
         goto B27;
 
     B11:
@@ -151,21 +151,21 @@ class StreamingLiveMessageBalloon
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B27;
 
-    B12:
-        if (w8 != 0) goto B27;
+    B29:
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         if (x0 == 0) goto B28;
         _ = UnityEngine.Transform.position;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B28;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
         if (w8 == 0) goto B20;
 
     B17:
         if (x8 != 0) goto B21;
         goto B28;
 
-    B19:
+    B32:
         UnresolvedCall();
         if (w8 != 0) goto B17;
 
@@ -178,14 +178,14 @@ class StreamingLiveMessageBalloon
         if (x8 == 0) goto B28;
         CallIndirect(x9);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B24:
-        if (x20 == 0) goto B28;
+    B35:
+        if (x0 == 0) goto B28;
         // fcmp s2, s3
         // fcmp s2, #0.0
-        // fcmp s2, #0.0
+        // fcmp s3, #0.0
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B28;
@@ -220,20 +220,20 @@ class StreamingLiveMessageBalloon
     B6:
         if (x0 == 0) goto B30;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B9:
+    B32:
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
     B11:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B13;
+        if (ArmCondition.LE) goto B33;
         goto B16;
 
-    B13:
-        if (w8 != 0) goto B15;
+    B33:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
     B15:
@@ -243,15 +243,15 @@ class StreamingLiveMessageBalloon
         CallIndirect(x9);
         // fcmp s0, s1
         // fcmp s0, #0.0
+        // fcmp s1, #0.0
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B30;
-        // fcmp s9, #0.0
         UnityEngine.Transform.set_position(/* … */);
-        if (w8 == 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
         if (w8 == 0) goto B23;
 
     B20:
-        if (x8 != 0) goto B24;
+        if (x8 != 0) goto B36;
         goto B30;
 
     B22:
@@ -262,15 +262,14 @@ class StreamingLiveMessageBalloon
         UnresolvedCall();
         if (x8 == 0) goto B30;
 
-    B24:
+    B36:
         CallIndirect(x9);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B26:
-        if (x20 == 0) goto B30;
-        // fcmp s9, #0.0
+    B38:
+        if (x0 == 0) goto B30;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B30;
@@ -297,10 +296,10 @@ class StreamingLiveMessageBalloon
         if (x0 == 0) goto B9;
         UnityEngine.GameObject.SetActive(/* … */);
         CP.TextUtility.StringToLong(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         CommunityReportUtility.CanReportUserId(/* … */);
         if (x20 == 0) goto B9;
         TailCall(UnityEngine.GameObject.SetActive);
@@ -311,8 +310,8 @@ class StreamingLiveMessageBalloon
 
     private void PlayTween(Vector3 stageCenterPosition, Vector3 displayPosition, float displaySec, Action onFinished)
     {
-        // Generated implementations: 2, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        // Generated implementations: 2, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -321,23 +320,23 @@ class StreamingLiveMessageBalloon
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.StreamingLiveMessageBalloon.<>c__DisplayClass52_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B17;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B5:
-        if (w8 != 0) goto B7;
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
         if (x0 == 0) goto B14;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -374,8 +373,8 @@ class StreamingLiveMessageBalloon
 
     private void PlayTweenOtherPlayer(Vector3 displayPosition, float displaySec, CancellationToken ct)
     {
-        // Generated implementations: 2, 260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        // Generated implementations: 2, 248 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -384,9 +383,9 @@ class StreamingLiveMessageBalloon
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
+    B17:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.StreamingLiveMessageBalloon.<>c__DisplayClass53_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
@@ -397,13 +396,13 @@ class StreamingLiveMessageBalloon
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B15;
         UnityEngine.Transform.set_position(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
         if (x0 == 0) goto B15;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
@@ -494,14 +493,12 @@ class StreamingLiveMessageBalloon
 
     private UniTask SetupAsOtherPlayerMessageAsync(MasterVirtualLiveCheerMessage master, string userName, string userId, VirtualLiveCurrencyType currencyType, int quantity, string message, StreamingLiveBalloonGrid balloonGrid, Transform playerTransform, float worldPositionScale, Vector3 stagePositionOffset, Vector3 displayPositionOffset, float displayDelayTime, Func<float> balloonZoomScaleFunc, Func<float> playerDistanceFunc, CancellationToken ct)
     {
-        // Async MoveNext: 2616 bytes, 189 blocks, 66 conditional branches.
+        // Async MoveNext: 2636 bytes, 193 blocks, 67 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.AssetBundleNames.GetVirtualLiveCheerMessageBalloonBundleName x1
         // Async call: Sekai.AssetBundleUtility.LoadAsset<object> x1
-        // Async call: Sekai.Core.Streaming.StreamingLiveBalloonGrid.SetReserve x2
-        // Async call: Sekai.Core.Streaming.StreamingLiveBalloonGrid.Use x1
+        // Async call: Sekai.AtlasImage.set_SpriteName x1
         // Async call: Sekai.Core.Streaming.StreamingLiveMessageBalloon.PlayTweenOtherPlayer x1
-        // Async call: Sekai.Core.Streaming.StreamingLiveMessageBalloon.SetCurrencyImage x1
         // Async call: System.Int32.ToString x2
         // Async call: System.String.Concat x1
         // Async call: System.String.IsNullOrEmpty x1
@@ -519,11 +516,11 @@ class StreamingLiveMessageBalloon
         // Async call: UnityEngine.Transform.SetAsLastSibling x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
         // Async call: UnityEngine.UI.Image.set_sprite x1
-        // Generated implementations: 2, 2628 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2648 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -589,22 +586,11 @@ class StreamingLiveMessageBalloon
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B42;
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w24 & (1UL << 0)) == 0) goto B27;
+        if ((w24 & (1UL << 0)) == 0) goto B44;
         if (x0 == 0) goto B42;
         CallIndirect(x9);
         System.Int32.ToString(/* … */);
         if (x25 == 0) goto B42;
-        CallIndirect(x9);
-        if ((w8 & (1UL << 0)) == 0) goto B31;
-        goto B32;
-
-    B27:
-        if (x0 == 0) goto B42;
-        CallIndirect(x9);
-        System.Int32.ToString(/* … */);
-        if (x26 == 0) goto B42;
-        CallIndirect(x9);
-        if (x0 == 0) goto B42;
         CallIndirect(x9);
         if ((w8 & (1UL << 0)) != 0) goto B32;
 
@@ -619,6 +605,17 @@ class StreamingLiveMessageBalloon
         if (w8 != 0) goto B39;
         if (x0 == 0) goto B42;
         goto B38;
+
+    B44:
+        if (x0 == 0) goto B42;
+        CallIndirect(x9);
+        System.Int32.ToString(/* … */);
+        if (x26 == 0) goto B42;
+        CallIndirect(x9);
+        if (x0 == 0) goto B42;
+        CallIndirect(x9);
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        goto B32;
 
     B36:
         if (x0 == 0) goto B42;

@@ -5,10 +5,10 @@ class MetaIntensityMixerBehaviour
 {
     public MetaIntensityMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Timeline.Common.ShaderProperty.ShaderPropertyMetaControlGroupMixerBehaviourBase<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -124,36 +124,36 @@ class MetaIntensityMixerBehaviour
     B21:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B24;
+        if (x0 != 0) goto B65;
         goto B15;
 
     B23:
         CallIndirect(x8);
         if (x0 == 0) goto B15;
 
-    B24:
-        if (x9 == 0) goto B28;
+    B65:
+        if (x9 == 0) goto B66;
 
     B26:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B30;
+        if (ArmCondition.EQ) goto B67;
         if (ArmCondition.NE) goto B26;
 
-    B28:
+    B66:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B31;
         goto B15;
 
-    B30:
-        CallIndirect(x8);
+    B67:
+        CallIndirect(x9);
         if (x0 == 0) goto B15;
 
     B31:
         // cmp w19, #2
-        if (ArmCondition.EQ) goto B39;
-        // cmp w19, #1
         if (ArmCondition.EQ) goto B44;
+        // cmp w19, #1
+        if (ArmCondition.EQ) goto B39;
         if (w19 != 0) goto B15;
         if (x9 == 0) goto B38;
 
@@ -190,9 +190,6 @@ class MetaIntensityMixerBehaviour
         UnresolvedCall();
         goto B57;
 
-    B49:
-        goto B14;
-
     B50:
 
     B51:
@@ -218,6 +215,9 @@ class MetaIntensityMixerBehaviour
         goto B13;
 
     B62:
+        goto B14;
+
+    B49:
         goto B14;
 
     B63:

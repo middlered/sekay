@@ -5,7 +5,10 @@ class NPCAvatarWalkState
 {
     public NPCAvatarWalkState(NPCAvatarPresenter presenter, NPCAvatarModel model, CancellationToken ct)
     {
-        TailCall(Sekai.Mysekai.NPCAvatarStateBase..ctor);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        TailCall(Unresolved);
     }
 
     protected override void OnEnd()

@@ -69,45 +69,45 @@ class ResourceAdapter
 
     private Vector3 CalcCrossPoint(Vector3 startPosition, Vector3 forward, Vector3 center, float r)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        // fcmp s1, s0
-        if (ArmCondition.HI) goto B6;
+        // fcmp s2, s1
+        if (ArmCondition.HI) goto B9;
         UnresolvedCall();
-        // fcmp s9, #0.0
+        // fcmp s8, #0.0
         if (ArmCondition.LE) goto B5;
 
     B5:
 
-    B6:
+    B9:
         UnresolvedCall();
         return Result();
     }
 
     private Vector3 CalcItemTargetPosition(Vector3 startPosition, float minAngle, float maxAngle)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
     B4:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B6;
-        goto B9;
+        if (ArmCondition.LE) goto B12;
+        goto B14;
 
-    B6:
-        if (w8 != 0) goto B8;
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B8:
+    B13:
 
-    B9:
+    B14:
         UnityEngine.Random.Range(/* … */);
         UnityEngine.Random.Range(/* … */);
         UnityEngine.Random.Range(/* … */);
@@ -119,66 +119,80 @@ class ResourceAdapter
 
     public Nullable<Vector3> CalcItemTargetPosition(Vector3 stageCenterPosition, Vector3 startPosition, Vector3 forward)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B35:
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B4:
-        if (w8 != 0) goto B6;
+    B36:
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B6:
+    B37:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B8:
+    B38:
         UnresolvedCall();
-        // fcmp s10, s0
-        if (ArmCondition.PL) goto B10;
+        // fcmp s0, s1
+        if (ArmCondition.LE) goto B39;
         goto B22;
 
-    B10:
-        // fcmp s1, s0
-        if (ArmCondition.GT) goto B15;
-        if (w8 == 0) goto B33;
+    B39:
+        // fcmp s0, s1
+        if (ArmCondition.GT) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B55;
 
-    B12:
+    B41:
         if (w8 == 0) goto B34;
 
     B13:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B18;
-        goto B21;
+        if (ArmCondition.LE) goto B44;
+        goto B45;
 
-    B15:
-        // fcmp s10, #0.0
-        if (ArmCondition.NE) goto B23;
-        if (w8 != 0) goto B12;
-        goto B33;
+    B42:
+        // fcmp s8, #0.0
+        if (ArmCondition.NE) goto B52;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+        goto B55;
 
-    B18:
-        if (w8 != 0) goto B20;
+    B44:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
     B20:
 
-    B21:
+    B45:
         UnityEngine.Random.Range(/* … */);
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
         UnityEngine.Quaternion.op_Multiply(/* … */);
         UnityEngine.Random.Range(/* … */);
-        Core.Streaming.ResourceAdapter.CalcCrossPoint(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
+        UnresolvedCall();
+        // fcmp s2, s1
+        if (ArmCondition.HI) goto B51;
+        UnresolvedCall();
+        // fcmp s9, #0.0
+        if (ArmCondition.LE) goto B50;
+
+    B50:
+
+    B51:
+        UnresolvedCall();
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B22:
         return Result();
 
-    B23:
-        if (w8 != 0) goto B25;
+    B52:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
     B25:
@@ -187,22 +201,22 @@ class ResourceAdapter
 
     B27:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B29;
-        goto B32;
+        if (ArmCondition.LE) goto B53;
+        goto B54;
 
-    B29:
-        if (w8 != 0) goto B31;
+    B53:
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
     B31:
 
-    B32:
-        // fcmp s10, #0.0
+    B54:
+        // fcmp s8, #0.0
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
         UnityEngine.Quaternion.op_Multiply(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
 
-    B33:
+    B55:
         UnresolvedCall();
         if (w8 != 0) goto B13;
 
@@ -214,10 +228,10 @@ class ResourceAdapter
     public Vector3 CalcItemTargetPositionOtherPlayer()
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B20;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 == 0) goto B9;
@@ -229,11 +243,11 @@ class ResourceAdapter
     B6:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B19;
 
-    B7:
+    B20:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -276,56 +290,32 @@ class ResourceAdapter
 
     B2:
         if (w20 == 0) goto B17;
-        if (x21 == 0) goto B25;
-        if ((w8 & (1UL << 0)) == 0) goto B8;
-        if (w8 == 0) goto B9;
-
-    B6:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
-        goto B25;
-
-    B8:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B9:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B25;
-
-    B10:
-        if (x8 == 0) goto B25;
-        if (x20 == 0) goto B25;
-        if (x9 == 0) goto B16;
+        if (x0 == 0) goto B25;
+        _ = Core.Streaming.ResourceManager.MusicManipulator;
+        if (x0 == 0) goto B25;
+        if (x9 == 0) goto B29;
 
     B14:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B30;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B29:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if ((w0 & (1UL << 0)) == 0) goto B19;
 
     B17:
         return;
 
-    B18:
-        CallIndirect(x8);
+    B30:
+        CallIndirect(x9);
         if ((w0 & (1UL << 0)) != 0) goto B17;
 
     B19:
         if (x8 == 0) goto B25;
-        if (x19 == 0) goto B25;
-        if ((w8 & (1UL << 0)) != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+        if (x0 == 0) goto B25;
+        TailCall(Sekai.Core.Streaming.StageManager.UnloadUnusedAssets);
 
     B25:
         UnresolvedCall();
@@ -349,21 +339,22 @@ class ResourceAdapter
     B2:
         if (x19 == 0) goto B10;
         _ = Core.Streaming.StreamingLivePerformanceController.PerformancePlayableTimelineAsset;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B14;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B7;
-        goto B9;
+        if (w0 == 0) goto B15;
+        goto B17;
 
-    B6:
+    B14:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B9;
+        if (w0 != 0) goto B17;
 
-    B7:
-        if (w8 == 0) goto B9;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         TailCall(Sekai.Core.Streaming.StreamingLivePerformanceController.get_PerformancePlayableTimelineAsset);
 
-    B9:
+    B17:
         TailCall(Sekai.Core.Streaming.StreamingLivePerformanceController.get_McPlayableTimelineAsset);
 
     B10:
@@ -385,7 +376,7 @@ class ResourceAdapter
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        TailCall(Sekai.Core.Streaming.MobAvatarPenlightController.PauseLivePenlightColor);
+        TailCall(Sekai.Core.Streaming.MobAvatarPenlightController.ResetLivePenlightColor);
 
     B4:
         UnresolvedCall();
@@ -406,7 +397,12 @@ class ResourceAdapter
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        TailCall(Sekai.Core.Streaming.MobAvatarPenlightController.ResumeLivePenlightColor);
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if (x1 == 0) goto B8;
+        TailCall(Sekai.Core.Streaming.MobAvatarPenlightController.ChangeLivePenlightColorByMap);
+
+    B8:
+        return;
 
     B4:
         UnresolvedCall();
@@ -420,12 +416,12 @@ class ResourceAdapter
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B4:
+    B30:
         UnresolvedCall();
-        if (w9 == 0) goto B17;
+        if ((w9 & (1UL << 0)) == 0) goto B17;
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         Core.Streaming.StageManager.StopTimeline(/* … */);
@@ -440,8 +436,10 @@ class ResourceAdapter
         Core.Streaming.ResourceManager.SetupTimelineBehaviour(/* … */);
         if (x8 == 0) goto B29;
         if (x8 == 0) goto B29;
-        if (x0 == 0) goto B29;
-        Core.Streaming.MobAvatarPenlightController.StartLivePenlightColor(/* … */);
+        if (x19 == 0) goto B29;
+        Core.Streaming.MobAvatarPenlightController.RebuildMcPenlightCts(/* … */);
+        Core.Streaming.MobAvatarPenlightController.RebuildPenlightTalkCts(/* … */);
+        UnresolvedCall();
 
     B16:
         return;
@@ -450,24 +448,25 @@ class ResourceAdapter
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         Core.Streaming.StageManager.StopMusic(/* … */);
-        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B38;
         CallIndirect(x9);
 
-    B21:
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+    B38:
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B23:
+    B39:
         UnresolvedCall();
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (x8 == 0) goto B29;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x21 == 0) goto B29;
+        if (x20 == 0) goto B29;
         Core.Streaming.MobAvatarManager.SetPenlightColorMaps(/* … */);
         if (x8 == 0) goto B29;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x21 == 0) goto B29;
+        if (x20 == 0) goto B29;
         Core.Streaming.StageManager.PlayTimeline(/* … */);
         return;
 
@@ -482,12 +481,13 @@ class ResourceAdapter
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x8 == 0) goto B9;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x19 == 0) goto B9;
@@ -507,21 +507,19 @@ class ResourceAdapter
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B4:
+    B16:
         UnresolvedCall();
-        if (w8 == 0) goto B6;
-        return;
-
-    B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B8:
+    B17:
         UnresolvedCall();
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x8 == 0) goto B15;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x22 == 0) goto B15;
@@ -531,6 +529,8 @@ class ResourceAdapter
         if (x2 == 0) goto B15;
         if (x0 == 0) goto B15;
         Core.Streaming.StageManager.PlayTimeline(/* … */);
+
+    B5:
         return;
 
     B15:
@@ -547,12 +547,13 @@ class ResourceAdapter
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x8 == 0) goto B9;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         UnresolvedCall();
@@ -564,7 +565,7 @@ class ResourceAdapter
         if (x20 == 0) goto B9;
         Core.Streaming.StageManager.PreLoadMusic(/* … */);
 
-    B8:
+    B13:
         return;
 
     B9:
@@ -578,33 +579,34 @@ class ResourceAdapter
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B4:
+    B18:
         UnresolvedCall();
-        if (w8 == 0) goto B12;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B7:
+    B20:
         UnresolvedCall();
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        // cmp w20, w8
+        // cmp w21, w8
         if (ArmCondition.EQ) goto B16;
 
-    B9:
-        if (x8 == 0) goto B17;
-        if (x0 != 0) goto B15;
+    B22:
+        if (x2 == 0) goto B17;
+        if (x0 != 0) goto B24;
         goto B17;
 
-    B12:
-        if (x8 == 0) goto B17;
+    B23:
+        if (x2 == 0) goto B17;
         if (x0 == 0) goto B17;
 
-    B15:
+    B24:
         Core.Streaming.StageManager.PrepareTimeline(/* … */);
 
     B16:
@@ -689,7 +691,7 @@ class ResourceAdapter
         if (x3 == 0) goto B7;
         if (x0 == 0) goto B7;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
@@ -712,7 +714,7 @@ class ResourceAdapter
         if (x20 == 0) goto B9;
         if (x0 == 0) goto B9;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -729,7 +731,7 @@ class ResourceAdapter
         if (x4 == 0) goto B7;
         if (x0 == 0) goto B7;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
@@ -743,16 +745,16 @@ class ResourceAdapter
 
     public void SpawnRandomOtherPlayerStamp(int stampId, Transform cameraTransform, GyroCamera gyroCamera)
     {
-        // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 28 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.ResourceAdapter.<>c__DisplayClass64_0>(/* … */);
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         Core.Streaming.MobAvatarManager.GetRandomNonStampMobAvatar(/* … */);
@@ -764,7 +766,7 @@ class ResourceAdapter
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -786,8 +788,12 @@ class ResourceAdapter
     {
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B4;
-        if (x0 == 0) goto B4;
-        TailCall(Sekai.Core.Streaming.MobAvatarPenlightController.StartPenlightTalk);
+        if (x19 == 0) goto B4;
+        Core.Streaming.MobAvatarPenlightController.ResetLivePenlightColor(/* … */);
+        UnresolvedCall();
+        Core.Streaming.MobAvatarPenlightController.RebuildMcPenlightCts(/* … */);
+        Core.Streaming.MobAvatarPenlightController.RebuildPenlightTalkCts(/* … */);
+        return;
 
     B4:
         UnresolvedCall();
@@ -803,8 +809,9 @@ class ResourceAdapter
         Core.Streaming.MobAvatarManager.StopTimelineControl(/* … */);
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B10;
-        if (x0 == 0) goto B10;
-        Core.Streaming.MobAvatarPenlightController.StopLivePenlightColor(/* … */);
+        if (x20 == 0) goto B10;
+        Core.Streaming.MobAvatarPenlightController.ResetLivePenlightColor(/* … */);
+        UnresolvedCall();
         if (x8 == 0) goto B9;
         TailJumpIndirect(x2);
 
@@ -829,14 +836,8 @@ class ResourceAdapter
     public void StopSe()
     {
         if (x8 == 0) goto B3;
-        if (x19 == 0) goto B3;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B8:
-        TailCall(Sekai.Core.Streaming.StageSoundManager.StopLoopSe);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Core.Streaming.StageSoundManager.PlaySe);
 
     B3:
         UnresolvedCall();
@@ -853,8 +854,8 @@ class ResourceAdapter
         if (x8 == 0) goto B40;
         if (x0 == 0) goto B40;
         Core.Streaming.MobAvatarManager.OnUpdate(/* … */);
-        if (w8 == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B45;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
 
     B6:
         if (w8 == 0) goto B12;
@@ -867,9 +868,9 @@ class ResourceAdapter
         if ((w0 & (1UL << 0)) == 0) goto B14;
         goto B20;
 
-    B10:
+    B45:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
 
     B11:
         UnresolvedCall();
@@ -885,8 +886,8 @@ class ResourceAdapter
         if ((w0 & (1UL << 0)) != 0) goto B20;
 
     B14:
-        if (w8 == 0) goto B21;
-        if (w8 == 0) goto B22;
+        if (w8 == 0) goto B47;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
 
     B16:
         if (w8 == 0) goto B23;
@@ -904,9 +905,9 @@ class ResourceAdapter
     B20:
         return;
 
-    B21:
+    B47:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
 
     B22:
         UnresolvedCall();
@@ -925,8 +926,8 @@ class ResourceAdapter
         if ((w0 & (1UL << 0)) != 0) goto B20;
 
     B26:
-        if (w8 == 0) goto B31;
-        if (w8 == 0) goto B32;
+        if (w8 == 0) goto B49;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
 
     B28:
         if (w8 == 0) goto B33;
@@ -935,9 +936,9 @@ class ResourceAdapter
         if (x8 != 0) goto B34;
         goto B40;
 
-    B31:
+    B49:
         UnresolvedCall();
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
 
     B32:
         UnresolvedCall();
@@ -981,9 +982,9 @@ class ResourceAdapter
 
     B2:
         if (x22 == 0) goto B40;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x21 == 0) goto B40;
-        // cmp w8, #0
         if (x8 != 0) goto B9;
         goto B12;
 
@@ -1002,7 +1003,6 @@ class ResourceAdapter
         if (x8 == 0) goto B40;
         // cmp w9, w20
         if (ArmCondition.LS) goto B41;
-        // cmp w24, #0
         Core.Streaming.ResourceAdapter.UpdateCharacterState(/* … */);
         if (x8 == 0) goto B40;
         // cmp w9, w20
@@ -1014,10 +1014,10 @@ class ResourceAdapter
         if (x0 == 0) goto B40;
         Core.Streaming.CharacterManager.UpdateCharacter(/* … */);
         if (x8 == 0) goto B40;
-        if (x9 == 0) goto B40;
-        if (x9 == 0) goto B40;
-        // cmp w9, w20
-        if (ArmCondition.NE) goto B29;
+        if (x0 == 0) goto B40;
+        Core.Streaming.StageManager.IsSpotlightTargetCharacter(/* … */);
+        if (w0 == 0) goto B29;
+        if (x8 == 0) goto B40;
         if (x0 == 0) goto B40;
         Core.Streaming.CharacterManager.TryGetCharacter(/* … */);
         if (w0 == 0) goto B29;
@@ -1045,8 +1045,7 @@ class ResourceAdapter
         if (x0 == 0) goto B40;
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B40;
-        if (x0 == 0) goto B40;
-        Streaming.StageCharacterSpotlight.UpdateLightPosition(/* … */);
+        Core.Streaming.StageManager.UpdateCharacterSpotlightPosition(/* … */);
         if (x8 != 0) goto B30;
         goto B31;
 
@@ -1059,28 +1058,28 @@ class ResourceAdapter
 
     public void UpdateCharacterEyeLookAtAngleLimit(Vector2 angleLimit)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void UpdateCharacterEyeLookAtTargetPositionOffset(Vector3 position)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void UpdateCharacterEyeLookAtUvLimit(Quaternion uvLimit)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -1091,12 +1090,12 @@ class ResourceAdapter
         UnresolvedCall();
 
     B2:
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B6;
         goto B7;
 
-    B5:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B7;
 
     B6:
@@ -1105,12 +1104,12 @@ class ResourceAdapter
     B7:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1124,16 +1123,15 @@ class ResourceAdapter
 
     B14:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B16:
-        // cmp w24, #0
+    B23:
         UnresolvedCall();
-        // cmp w8, #0
         // cmp w22, w21
         if (ArmCondition.NE) goto B19;
-        if (w8 != 0) goto B19;
+        // cmp w24, w8
+        if (ArmCondition.NE) goto B19;
 
     B18:
         return;
@@ -1147,9 +1145,8 @@ class ResourceAdapter
     public void UpdateCharacterSpotlight(int index, float intensity)
     {
         if (x8 == 0) goto B4;
-        if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        TailCall(Sekai.Streaming.StageCharacterSpotlight.UpdateParameter);
+        TailCall(Sekai.Core.Streaming.StageManager.UpdateCharacterSpotlight);
 
     B4:
         UnresolvedCall();
@@ -1171,15 +1168,45 @@ class ResourceAdapter
 
     B6:
         if (x8 == 0) goto B30;
-        if (x0 == 0) goto B30;
-        Core.Streaming.CharacterManager.IsSpawnCharacter(/* … */);
+        if (x21 == 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        if (x8 == 0) goto B51;
+        // cmp w9, w1
+        if (ArmCondition.LE) goto B51;
+        if (ArmCondition.LS) goto B61;
         if (x8 == 0) goto B30;
-        if (x0 == 0) goto B30;
-        Core.Streaming.CharacterManager.IsUnspawningCharacter(/* … */);
-        if (w23 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if (w9 != 0) goto B49;
+        UnresolvedCall();
+
+    B49:
+        UnityEngine.Object.op_Equality(/* … */);
+        if (x8 != 0) goto B52;
+        goto B30;
+
+    B51:
         if (x8 == 0) goto B30;
-        if (x0 == 0) goto B30;
+
+    B52:
+        if (x8 == 0) goto B30;
+        if (x9 == 0) goto B58;
+        // cmp w10, w1
+        if (ArmCondition.LE) goto B59;
+        if (ArmCondition.LS) goto B61;
+        if (x9 == 0) goto B30;
+
+    B58:
+        if ((w9 & (1UL << 0)) == 0) goto B60;
+
+    B26:
+        return Result();
+
+    B59:
+        if ((w9 & (1UL << 0)) != 0) goto B26;
+
+    B60:
         Core.Streaming.CharacterManager.UnspawnCharacter(/* … */);
         // cmp w0, #0
         // ccmp w20, #0, #4, ne
@@ -1189,10 +1216,10 @@ class ResourceAdapter
         Core.Streaming.ResourceAdapter.BindCharacter(/* … */);
         return Result();
 
-    B26:
-        return Result();
-
     B30:
+        UnresolvedCall();
+
+    B61:
         UnresolvedCall();
     }
 
@@ -1210,7 +1237,6 @@ class ResourceAdapter
         if (ArmCondition.HS) goto B11;
         // cmp x23, x8
         if (ArmCondition.HS) goto B11;
-        // cmp w8, #0
         Core.Streaming.ResourceAdapter.UpdateCharacterState(/* … */);
         // cmp x23, x8
         if (ArmCondition.LT) goto B5;
@@ -1242,16 +1268,16 @@ class ResourceAdapter
         // cmp w8, #1
         if (ArmCondition.LT) goto B12;
         if (x9 == 0) goto B12;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B15;
 
     B8:
         CallIndirect(x8);
 
-    B9:
-        // cmp x9, w8, sxtw
+    B15:
+        // cmp x22, w8, sxtw
         if (ArmCondition.GE) goto B12;
         if (x9 != 0) goto B8;
-        goto B9;
+        goto B15;
 
     B12:
         return;
@@ -1262,27 +1288,18 @@ class ResourceAdapter
 
     public void UpdateCharacterVisible(bool characterVisible)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void UpdateCheerVolume(float volume)
     {
         if (x8 == 0) goto B5;
-        if (x8 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B10:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;
-        // fcmp s8, s0
-        // fcmp s8, #0.0
-        SoundManager.UpdateVirtualLiveAisacSe(/* … */);
+        Core.Streaming.StageSoundManager.UpdateCheerVolume(/* … */);
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Streaming.MobAvatarManager.UpdateCheerVolume);
@@ -1294,17 +1311,8 @@ class ResourceAdapter
     public void UpdateGayaVolume(float volume)
     {
         if (x8 == 0) goto B5;
-        if (x8 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B10:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;
-        // fcmp s8, s0
-        // fcmp s8, #0.0
-        SoundManager.UpdateVirtualLiveAisacSe(/* … */);
+        Core.Streaming.StageSoundManager.UpdateGayaVolume(/* … */);
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Streaming.MobAvatarManager.UpdateGayaVolume);
@@ -1315,15 +1323,16 @@ class ResourceAdapter
 
     public void UpdatePlayerAvatarStartPosition(Vector3 position)
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         // fcmp s3, s4
-        if (ArmCondition.MI) goto B4;
+        if (ArmCondition.MI) goto B7;
 
     B2:
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
         CallIndirect(x9);
 
-    B4:
+    B7:
         return;
     }
 
@@ -1354,22 +1363,23 @@ class ResourceAdapter
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B4:
+    B21:
         UnresolvedCall();
-        if (w9 == 0) goto B14;
+        if ((w9 & (1UL << 0)) == 0) goto B14;
         if (x8 == 0) goto B20;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x20 == 0) goto B20;
         Core.Streaming.StageManager.ShowStageDecoration(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B9:
+    B22:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         Core.Streaming.ResourceAdapter.PlayTimeline(/* … */);
         if (x8 == 0) goto B20;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -1381,14 +1391,9 @@ class ResourceAdapter
 
     B14:
         if (x8 == 0) goto B20;
-        if (x19 == 0) goto B20;
-        if (x8 == 0) goto B20;
-
-    B18:
-        // cmp w20, w8
-        if (ArmCondition.GE) goto B13;
-        Core.Streaming.StageManager.SetActiveStageDecoration(/* … */);
-        if (x8 != 0) goto B18;
+        if (x0 == 0) goto B20;
+        Core.Streaming.StageManager.HideStageDecoration(/* … */);
+        return;
 
     B20:
         UnresolvedCall();
@@ -1396,15 +1401,16 @@ class ResourceAdapter
 
     public void UpdateStageCenterPosition(Vector3 stageCenterPosition)
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         // fcmp s3, s4
-        if (ArmCondition.MI) goto B4;
+        if (ArmCondition.MI) goto B7;
 
     B2:
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
         CallIndirect(x9);
 
-    B4:
+    B7:
         return;
     }
 
@@ -1454,10 +1460,10 @@ class ResourceAdapter
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
         Core.Streaming.MobAvatarManager.GetRandomNonStampMobAvatar(/* … */);
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B15;
         if (x0 == 0) goto B13;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
 
     B5:
         UnresolvedCall();
@@ -1468,13 +1474,13 @@ class ResourceAdapter
         if (x0 == 0) goto B13;
         TailCall(Sekai.Core.Streaming.PlayerActionManager.UseItem);
 
-    B9:
-        if (w8 != 0) goto B11;
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B11:
-        if (w8 != 0) goto B6;
-        goto B5;
+    B16:
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        goto B6;
 
     B13:
         UnresolvedCall();

@@ -10,13 +10,13 @@ class MysekaiGateDetailInfoViewController
 
     public UniTask PlayLevelUpEffectAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1348 bytes, 75 blocks, 32 conditional branches.
+        // Async MoveNext: 1296 bytes, 72 blocks, 29 conditional branches.
         // Async call: CP.LogUtility.LogException x1
-        // Generated implementations: 2, 1360 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1308 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -60,11 +60,11 @@ class MysekaiGateDetailInfoViewController
         CallIndirect(x8);
         goto B13;
 
-    B11:
+    B58:
         UnresolvedCall();
 
-    B12:
-        CallIndirect(x8);
+    B59:
+        CallIndirect(x9);
 
     B13:
         if (x19 == 0) goto B45;
@@ -94,23 +94,23 @@ class MysekaiGateDetailInfoViewController
 
     B26:
         UnresolvedCall();
-        goto B28;
+        goto B60;
 
     B27:
 
-    B28:
+    B60:
         CallIndirect(x8);
         if (x0 == 0) goto B47;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B58;
 
     B31:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B34;
         if (ArmCondition.NE) goto B31;
-        goto B11;
+        goto B58;
 
     B34:
-        goto B12;
+        goto B59;
 
     B35:
         if (x20 == 0) goto B43;
@@ -151,20 +151,20 @@ class MysekaiGateDetailInfoViewController
 
     B49:
         UnresolvedCall();
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B53:
+    B61:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B36;
         goto B43;
 
-    B57:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -172,28 +172,28 @@ class MysekaiGateDetailInfoViewController
 
     public void Setup(MysekaiGateInvitationDetailInfoViewDataModel viewDataModel)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(MysekaiGateSkinDetailInfoViewDataModel viewDataModel)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(MysekaiGateUnitDetailInfoViewDataModel viewDataModel)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -232,11 +232,11 @@ class MysekaiGateDetailInfoViewController
         CallIndirect(x8);
         goto B13;
 
-    B11:
+    B68:
         UnresolvedCall();
 
-    B12:
-        CallIndirect(x8);
+    B69:
+        CallIndirect(x9);
 
     B13:
         if (x21 == 0) goto B53;
@@ -266,23 +266,23 @@ class MysekaiGateDetailInfoViewController
 
     B26:
         UnresolvedCall();
-        goto B28;
+        goto B70;
 
     B27:
 
-    B28:
+    B70:
         CallIndirect(x8);
         if (x0 == 0) goto B55;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B68;
 
     B31:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B34;
         if (ArmCondition.NE) goto B31;
-        goto B11;
+        goto B68;
 
     B34:
-        goto B12;
+        goto B69;
 
     B35:
         if (x22 == 0) goto B43;
@@ -351,20 +351,20 @@ class MysekaiGateDetailInfoViewController
 
     B59:
         UnresolvedCall();
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
 
-    B63:
+    B71:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B67;
+        if (ArmCondition.NE) goto B73;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B36;
         goto B43;
 
-    B67:
+    B73:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -372,7 +372,7 @@ class MysekaiGateDetailInfoViewController
 
     private IEnumerable<IMysekaiGateDetailInfoView> get_DetailInfoViews()
     {
-        // Generated implementations: 8, 512 bytes total.
+        // Generated implementations: 8, 504 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

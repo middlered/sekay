@@ -61,16 +61,16 @@ class EasyColorData
 
     B15:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B40;
-        if (x22 == 0) goto B45;
+        if (ArmCondition.GE) goto B63;
+        if (x0 == 0) goto B45;
         // cmp w21, w8
-        if (ArmCondition.LT) goto B19;
+        if (ArmCondition.LT) goto B62;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B45;
+        if (x0 == 0) goto B45;
 
-    B19:
+    B62:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B45;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -103,15 +103,15 @@ class EasyColorData
         if (x8 != 0) goto B15;
         goto B45;
 
-    B40:
-        if (x22 == 0) goto B45;
+    B63:
+        if (x0 == 0) goto B45;
 
     B42:
         if (x9 == 0) goto B45;
         // cmp w8, w9
         if (ArmCondition.LE) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
-        if (x22 != 0) goto B42;
+        if (x0 != 0) goto B42;
 
     B45:
         UnresolvedCall();

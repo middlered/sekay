@@ -21,7 +21,7 @@ class MobAvatar.ResourceGroup
 
     public void Setup()
     {
-        // Generated implementations: 4, 648 bytes total.
+        // Generated implementations: 4, 640 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -51,15 +51,15 @@ class MobAvatar.ResourceGroup
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B72;
         UnresolvedCall();
 
-    B4:
+    B72:
         AssetBundleNames.GetAvatarName(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B74;
         UnresolvedCall();
 
-    B6:
+    B74:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B71;
@@ -138,15 +138,15 @@ class MobAvatar.ResourceGroup
         UnityEngine.Material.SetFloat(/* … */);
         if (x0 == 0) goto B71;
         UnityEngine.Material.SetInt(/* … */);
-        if (w8 != 0) goto B42;
+        if (w8 != 0) goto B75;
         UnresolvedCall();
 
-    B42:
+    B75:
         AssetBundleNames.GetAvatarName(/* … */);
-        if (w8 != 0) goto B44;
+        if (w9 != 0) goto B77;
         UnresolvedCall();
 
-    B44:
+    B77:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B71;
         UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);

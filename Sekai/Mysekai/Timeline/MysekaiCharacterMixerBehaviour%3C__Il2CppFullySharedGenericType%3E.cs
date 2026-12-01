@@ -147,7 +147,8 @@ class MysekaiCharacterMixerBehaviour<__Il2CppFullySharedGenericType>
     {
         if (x0 == 0) goto B7;
         UnresolvedCall();
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 != 0) goto B5;
         goto B7;
 

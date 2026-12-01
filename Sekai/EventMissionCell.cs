@@ -5,12 +5,16 @@ class EventMissionCell
 {
     public EventMissionCell()
     {
-        TailCall(Sekai.MissionCellBase..ctor);
+        TailCall(Sekai.UI.ListViewItem..ctor);
     }
 
     public void SetAllProgress(int currentProgress, int maxProgress)
     {
-        TailCall(Sekai.MissionCellBase.SetProgress);
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.MissionCellView.SetProgress);
+
+    B6:
+        UnresolvedCall();
     }
 
     public void Setup(EventMissionCellViewData viewData)
@@ -33,25 +37,31 @@ class EventMissionCell
         _ = MasterEventMissionModel.Requirement1;
         if (x0 == 0) goto B18;
         _ = MasterEventMissionModel.Sentence;
-        if (x8 == 0) goto B22;
+        if (x8 == 0) goto B26;
         if (x0 == 0) goto B18;
         _ = MasterEventMissionModel.Requirement1;
-        // cmp w24, w0
+        // cmp w22, w0
+        EventMissionCell.SetupColorfulPass(/* … */);
+        if (x8 != 0) goto B27;
+        goto B18;
+
+    B26:
         EventMissionCell.SetupColorfulPass(/* … */);
         if (x8 == 0) goto B18;
 
-    B21:
+    B27:
         EventMissionCell.SetupView(/* … */);
-        MissionCellBase.SetProgress(/* … */);
-        MissionCellBase.SetMissionContent(/* … */);
-        MissionCellBase.SetCompleteLabel(/* … */);
+        if (x0 == 0) goto B18;
+        MissionCellView.SetProgress(/* … */);
+        if (x8 == 0) goto B18;
+        CP.Extensions.StringExtensions.ChangeNonBreakingSpace(/* … */);
+        if (x20 == 0) goto B18;
+        CallIndirect(x9);
+        if (x0 == 0) goto B18;
+        MissionCellView.SetCompleteLabel(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
-
-    B22:
-        EventMissionCell.SetupColorfulPass(/* … */);
-        if (x8 != 0) goto B21;
 
     B18:
         UnresolvedCall();
@@ -130,31 +140,31 @@ class EventMissionCell
         if (x0 == 0) goto B19;
         _ = UnityEngine.Component.gameObject;
         if (x8 == 0) goto B19;
-        if (x0 == 0) goto B12;
+        if (x8 == 0) goto B22;
         _ = UserMissionStatus.MissionStatus;
-        // cmp w0, #0
-        if (x20 != 0) goto B13;
+        // cmp w8, #0
+        if (x20 != 0) goto B23;
         goto B19;
 
-    B12:
-        if (x20 == 0) goto B19;
+    B22:
+        if (x0 == 0) goto B19;
 
-    B13:
+    B23:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B19;
         _ = UnityEngine.Component.gameObject;
         if (x8 == 0) goto B19;
-        if (x0 == 0) goto B18;
+        if (x8 == 0) goto B27;
         _ = UserMissionStatus.MissionStatus;
-        // cmp w0, #0
-        if (x20 == 0) goto B19;
+        // cmp w8, #0
+        if (x19 == 0) goto B19;
 
-    B17:
+    B26:
         UnityEngine.GameObject.SetActive(/* … */);
         return;
 
-    B18:
-        if (x20 != 0) goto B17;
+    B27:
+        if (x0 != 0) goto B26;
 
     B19:
         UnresolvedCall();
@@ -272,13 +282,13 @@ class EventMissionCell
         if (x0 == 0) goto B86;
         // cmp w8, #1
         if (ArmCondition.LT) goto B61;
-        goto B42;
+        goto B101;
 
     B41:
         // cmp w23, w8
         if (ArmCondition.GE) goto B62;
 
-    B42:
+    B101:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x21 == 0) goto B86;
         if (x0 == 0) goto B86;
@@ -306,16 +316,16 @@ class EventMissionCell
     B55:
         UnresolvedCall();
         if (x0 == 0) goto B65;
-        if (x9 == 0) goto B60;
+        if (x9 == 0) goto B103;
 
     B58:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B63;
         if (ArmCondition.NE) goto B58;
 
-    B60:
+    B103:
         UnresolvedCall();
-        goto B64;
+        goto B104;
 
     B61:
 
@@ -330,8 +340,8 @@ class EventMissionCell
 
     B63:
 
-    B64:
-        CallIndirect(x8);
+    B104:
+        CallIndirect(x9);
 
     B65:
         if (x20 != 0) goto B92;
@@ -346,7 +356,7 @@ class EventMissionCell
         if (x0 == 0) goto B86;
         // cmp w8, #1
         if (ArmCondition.LT) goto B85;
-        goto B75;
+        goto B106;
 
     B73:
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
@@ -355,7 +365,7 @@ class EventMissionCell
         // cmp w24, w8
         if (ArmCondition.GE) goto B85;
 
-    B75:
+    B106:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x22 == 0) goto B86;
         if (x0 == 0) goto B86;
@@ -365,16 +375,18 @@ class EventMissionCell
         if (w0 == 0) goto B74;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B73;
-        if (x27 == 0) goto B86;
+        if (x26 == 0) goto B86;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B74;
+        if (ArmCondition.LT) goto B110;
 
-    B83:
+    B108:
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
-        // cmp x25, x8
-        if (ArmCondition.LT) goto B83;
+        // cmp x27, x8
+        if (ArmCondition.LT) goto B108;
+
+    B110:
         goto B74;
 
     B85:

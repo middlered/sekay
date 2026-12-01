@@ -48,12 +48,12 @@ class GachaItemExchangeCell
         if (w0 == 0) goto B43;
         if (x8 == 0) goto B93;
         if (w9 == 0) goto B103;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B136;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B13;
         goto B17;
 
-    B12:
+    B136:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
@@ -61,16 +61,16 @@ class GachaItemExchangeCell
     B13:
         if (x0 == 0) goto B93;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B139;
         UnresolvedCall();
 
-    B16:
+    B139:
         UnityEngine.Object.Destroy(/* … */);
 
     B17:
         if (x27 == 0) goto B93;
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B140;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B93;
         MasterDataManager.GetMasterCard(/* … */);
@@ -84,10 +84,14 @@ class GachaItemExchangeCell
         if (x8 != 0) goto B28;
         goto B93;
 
-    B25:
+    B140:
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B27;
+        if (w0 == 0) goto B143;
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
+        if (x8 != 0) goto B28;
+        goto B93;
+
+    B143:
 
     B27:
         if (x8 == 0) goto B93;
@@ -169,11 +173,12 @@ class GachaItemExchangeCell
         if (x22 == 0) goto B93;
 
     B62:
-        if ((w8 & (1UL << 0)) != 0) goto B64;
+        if ((w8 & (1UL << 0)) != 0) goto B144;
         UnresolvedCall();
 
-    B64:
-        if (w8 == 0) goto B66;
+    B144:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B66;
         _ = GachaItemExchangeCell.ViewData.Costume3DList;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B68;

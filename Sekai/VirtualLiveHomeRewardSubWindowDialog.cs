@@ -10,14 +10,14 @@ class VirtualLiveHomeRewardSubWindowDialog
 
     public void Setup(UserResource[] resources, string virtualLiveName, long cheerPoint, bool isStreamingLive = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         // cmp w20, #0
         CommonRewardSubWindowDialog.Setup(/* … */);
         UnresolvedCall();

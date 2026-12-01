@@ -27,15 +27,16 @@ class MysekaiWeatherDialog
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B41;
         if (x0 == 0) goto B39;
-        goto B28;
+        goto B44;
 
     B6:
         if (x21 == 0) goto B41;
         CallIndirect(x9);
-        if (x8 != 0) goto B28;
-        goto B41;
+        if (x8 == 0) goto B41;
 
-    B9:
+    B44:
+        // cmp x21, x8
+        if (ArmCondition.GE) goto B40;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B41;
         CallConstructor<System.TimeSpan>(/* … */);
@@ -72,12 +73,8 @@ class MysekaiWeatherDialog
         _ = UnityEngine.Transform.localPosition;
         if (x22 == 0) goto B41;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (x8 == 0) goto B41;
-
-    B28:
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B9;
-        goto B40;
+        if (x8 != 0) goto B44;
+        goto B41;
 
     B30:
         if (x8 == 0) goto B41;
@@ -156,10 +153,10 @@ class MysekaiWeatherDialog
         Mysekai.MysekaiWeatherUtility.GetOrderWeatherList(/* … */);
         ImprovedLinq.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B18;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B5:
+    B36:
         TimeUtility.TimestampToDateTime(/* … */);
         if (w8 != 0) goto B7;
         UnresolvedCall();
@@ -210,10 +207,10 @@ class MysekaiWeatherDialog
         UnresolvedCall();
 
     B26:
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B28:
+    B38:
         CP.LogUtility.LogError(/* … */);
         return;
 

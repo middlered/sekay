@@ -37,24 +37,43 @@ class LiveViewFactory
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B30;
-        // cmp w8, #5
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+        // cmp w9, #4
+        if (ArmCondition.GT) goto B37;
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B41;
+        // cmp w9, #4
+        if (ArmCondition.NE) goto B40;
         if ((w8 & (1UL << 0)) == 0) goto B12;
-        goto B13;
+        goto B43;
 
-    B7:
+    B37:
+        // cmp w9, #5
+        if (ArmCondition.EQ) goto B42;
+        // cmp w9, #6
+        if (ArmCondition.NE) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B44;
+
+    B40:
         if ((w8 & (1UL << 0)) == 0) goto B12;
-        goto B13;
+        goto B43;
+
+    B41:
         if ((w8 & (1UL << 0)) == 0) goto B12;
-        goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        goto B43;
+
+    B42:
+        if ((w8 & (1UL << 0)) != 0) goto B43;
 
     B12:
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B43:
+
+    B44:
         UnityEngine.Resources.Load<object>(/* … */);
         CP.GameObjectUtility.Instantiate(/* … */);
         if (x0 == 0) goto B30;
@@ -72,8 +91,6 @@ class LiveViewFactory
         UnityEngine.Resources.Load<object>(/* … */);
         CP.GameObjectUtility.Instantiate(/* … */);
         if (x0 == 0) goto B30;
-
-    B19:
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
@@ -82,44 +99,18 @@ class LiveViewFactory
     B20:
         if ((w8 & (1UL << 0)) == 0) goto B17;
         goto B18;
-        if ((w8 & (1UL << 0)) != 0) goto B24;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B24:
-        UnityEngine.Resources.Load<object>(/* … */);
-        CP.GameObjectUtility.Instantiate(/* … */);
-        if (x0 == 0) goto B30;
-        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 == 0) goto B30;
-        UnresolvedCall();
-        if (w9 == 0) goto B31;
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-
-    B28:
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B29:
-        UnityEngine.Resources.Load<object>(/* … */);
-        CP.GameObjectUtility.Instantiate(/* … */);
-        if (x0 != 0) goto B19;
 
     B30:
         UnresolvedCall();
-
-    B31:
-        if ((w8 & (1UL << 0)) == 0) goto B28;
-        goto B29;
     }
 
     private static LiveViewBase LoadLiveView(string path, Transform root)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnityEngine.Resources.Load<object>(/* … */);
         CP.GameObjectUtility.Instantiate(/* … */);
         if (x0 == 0) goto B4;

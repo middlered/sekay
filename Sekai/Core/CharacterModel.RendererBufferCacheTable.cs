@@ -73,10 +73,10 @@ class CharacterModel.RendererBufferCacheTable
 
     public void Release()
     {
-        if (x22 == 0) goto B34;
+        if (x22 == 0) goto B42;
         // cmp w8, #1
         if (ArmCondition.LT) goto B12;
-        goto B5;
+        goto B38;
 
     B3:
         UnresolvedCall();
@@ -85,17 +85,17 @@ class CharacterModel.RendererBufferCacheTable
         // cmp w23, w8
         if (ArmCondition.GE) goto B12;
 
-    B5:
+    B38:
         if (x21 == 0) goto B35;
         UnresolvedCall();
-        if (x24 == 0) goto B4;
+        if (x25 == 0) goto B4;
         // cmp w8, #1
         if (ArmCondition.LT) goto B3;
 
     B9:
         if (x0 == 0) goto B35;
         UnresolvedCall();
-        // cmp x25, x8
+        // cmp x26, x8
         if (ArmCondition.LT) goto B9;
         goto B3;
 
@@ -133,9 +133,9 @@ class CharacterModel.RendererBufferCacheTable
         UnresolvedCall();
 
     B26:
-        if (x22 == 0) goto B33;
+        if (x22 == 0) goto B41;
         UnresolvedCall();
-        if (x23 == 0) goto B33;
+        if (x23 == 0) goto B41;
         // cmp w8, #1
         if (ArmCondition.LT) goto B32;
 
@@ -148,12 +148,12 @@ class CharacterModel.RendererBufferCacheTable
     B32:
         UnresolvedCall();
 
-    B33:
+    B41:
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
 
-    B34:
+    B42:
         return;
 
     B35:

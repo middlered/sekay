@@ -32,14 +32,14 @@ class AssetBundleElement
         UnresolvedCall();
         if (x8 == 0) goto B11;
 
-    B7:
-        // cmp x9, x10
+    B14:
+        // cmp x22, x9
         if (ArmCondition.GE) goto B12;
-        if (x10 == 0) goto B11;
-        // cmp x9, x11
+        if (x9 == 0) goto B11;
+        // cmp x22, x10
         if (ArmCondition.HS) goto B13;
         UnresolvedCall();
-        if (x8 != 0) goto B7;
+        if (x8 != 0) goto B14;
 
     B11:
         UnresolvedCall();

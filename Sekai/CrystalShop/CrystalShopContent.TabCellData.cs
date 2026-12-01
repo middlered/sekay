@@ -5,7 +5,7 @@ class CrystalShopContent.TabCellData
 {
     public TabCellData(CrystalShopContent.PageType pageType, string text, int seq, CrystalShopContent.TabCellData[] subTabData, bool isSub = false)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -85,7 +85,7 @@ class CrystalShopContent.TabCellData
         UnresolvedCall();
 
     B12:
-        if (x20 != 0) goto B16;
+        if (x20 != 0) goto B19;
         if (w9 != 0) goto B15;
         UnresolvedCall();
 
@@ -94,7 +94,7 @@ class CrystalShopContent.TabCellData
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B19:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B18;

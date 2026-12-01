@@ -10,7 +10,7 @@ class ScreenLayerFriend
 
     protected override void Awake()
     {
-        // Generated implementations: 2, 304 bytes total.
+        // Generated implementations: 2, 300 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -275,20 +275,19 @@ class ScreenLayerFriend
 
     protected override void OnExited()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-        return;
-
-    B4:
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (x0 == 0) goto B7;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Exit(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
+
+    B3:
         return;
 
     B7:
@@ -378,17 +377,17 @@ class ScreenLayerFriend
 
     protected override void OnFinishStartAnimation()
     {
-        // Async MoveNext: 1172 bytes, 69 blocks, 29 conditional branches.
+        // Async MoveNext: 1136 bytes, 66 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.ScreenManager.BackUIScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.TutorialUtility.ShowTutorialSlideByType x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1308 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1272 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -416,7 +415,7 @@ class ScreenLayerFriend
 
     protected override void OnScreenStart()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -430,7 +429,8 @@ class ScreenLayerFriend
         if (x0 == 0) goto B24;
         // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w9 == 0) goto B10;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B10;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -539,7 +539,7 @@ class ScreenLayerFriend
 
     private void SetupTabs()
     {
-        // Generated implementations: 2, 68 bytes total.
+        // Generated implementations: 2, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -613,20 +613,20 @@ class ScreenLayerFriend
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x24 == 0) goto B26;
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B20:
-        if (x22 != 0) goto B24;
-        if (w9 != 0) goto B23;
+    B30:
+        if (x1 != 0) goto B32;
+        if (w9 != 0) goto B31;
         UnresolvedCall();
 
-    B23:
+    B31:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B24:
+    B32:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B29;

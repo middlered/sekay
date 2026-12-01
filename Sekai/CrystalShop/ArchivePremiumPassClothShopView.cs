@@ -52,12 +52,12 @@ class ArchivePremiumPassClothShopView
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -116,24 +116,16 @@ class ArchivePremiumPassClothShopView
 
     public void CreateData(UserShopItemResponse response)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.ShopBaseItemData>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B15;
         CallIndirect(x9);
@@ -142,7 +134,6 @@ class ArchivePremiumPassClothShopView
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B15;
-        // cmp w22, #0
         UIPartsSortOrder.Setup(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
@@ -232,7 +223,7 @@ class ArchivePremiumPassClothShopView
 
     protected virtual List<ShopBaseItemData.Setting> GetFilteredCellDataList(List<ShopBaseItemData.Setting> cellDatas)
     {
-        // Generated implementations: 5, 1492 bytes total.
+        // Generated implementations: 5, 1488 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -283,13 +274,13 @@ class ArchivePremiumPassClothShopView
 
     private void OnCancel(Action onCancel)
     {
-        // Async MoveNext: 860 bytes, 49 blocks, 22 conditional branches.
+        // Async MoveNext: 816 bytes, 46 blocks, 19 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
-        // Generated implementations: 2, 872 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 828 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -321,14 +312,14 @@ class ArchivePremiumPassClothShopView
         // cmp w8, #3
         if (ArmCondition.NE) goto B12;
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B13;
+        if (x25 == 0) goto B13;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B13;
@@ -394,14 +385,14 @@ class ArchivePremiumPassClothShopView
         if (x20 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x23 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B8;
@@ -444,7 +435,7 @@ class ArchivePremiumPassClothShopView
 
     private void OpenValueShopBuyConfirmDialog(ShopBaseItemData.Setting data, Action onCancel)
     {
-        // Generated implementations: 2, 276 bytes total.
+        // Generated implementations: 2, 268 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -466,16 +457,16 @@ class ArchivePremiumPassClothShopView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B11;
+        if (x25 == 0) goto B11;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B11;
@@ -547,7 +538,7 @@ class ArchivePremiumPassClothShopView
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
     B16:
@@ -650,7 +641,7 @@ class ArchivePremiumPassClothShopView
         UnresolvedCall();
 
     B4:
-        if (x21 != 0) goto B8;
+        if (x21 != 0) goto B12;
         if (w9 != 0) goto B7;
         UnresolvedCall();
 
@@ -659,11 +650,11 @@ class ArchivePremiumPassClothShopView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B8:
+    B12:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (w23 == 0) goto B10;
+        if ((w23 & (1UL << 0)) == 0) goto B10;
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         goto B11;
 
@@ -723,12 +714,12 @@ class ArchivePremiumPassClothShopView
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -776,25 +767,25 @@ class ArchivePremiumPassClothShopView
 
     B26:
         UnresolvedCall();
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
+        goto B39;
+        goto B39;
+        goto B39;
+        goto B39;
+        goto B39;
+        goto B39;
+        goto B39;
+        goto B39;
 
-    B34:
+    B39:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.NE) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
 
-    B37:
+    B42:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

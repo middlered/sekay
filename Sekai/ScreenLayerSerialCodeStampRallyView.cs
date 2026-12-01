@@ -46,7 +46,7 @@ class ScreenLayerSerialCodeStampRallyView
         if (x0 == 0) goto B14;
         SerialCodeStampRallyStampThumbnail.Initialize(/* … */);
         UnresolvedCall();
-        // cmp x24, x8
+        // cmp x25, x8
         if (ArmCondition.LT) goto B6;
         goto B11;
 
@@ -247,10 +247,10 @@ class ScreenLayerSerialCodeStampRallyView
 
     public void HideCloseButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -308,7 +308,9 @@ class ScreenLayerSerialCodeStampRallyView
     B19:
         SerialCodeStampRallyStampThumbnail.SetConnectionLineImage(/* … */);
         if (x21 != 0) goto B4;
-        goto B40;
+
+    B40:
+        UnresolvedCall();
 
     B21:
         if (x20 == 0) goto B40;
@@ -359,14 +361,11 @@ class ScreenLayerSerialCodeStampRallyView
 
     B39:
         return;
-
-    B40:
-        UnresolvedCall();
     }
 
     public UniTask PlaySerialCodeReceiveAnimation(int startIndex, int playCount, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 3628 bytes, 239 blocks, 101 conditional branches.
+        // Async MoveNext: 3536 bytes, 232 blocks, 94 conditional branches.
         // Async call: CP.LogUtility.LogError x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -378,11 +377,11 @@ class ScreenLayerSerialCodeStampRallyView
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x3
-        // Generated implementations: 4, 3660 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3568 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -402,17 +401,9 @@ class ScreenLayerSerialCodeStampRallyView
 
     B4:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B15;
         if (x0 == 0) goto B18;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (w8 != 0) goto B12;
-        goto B11;
-
-    B8:
-        if (x0 == 0) goto B18;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B18;
-        UnityEngine.GameObject.SetActive(/* … */);
         if (w8 != 0) goto B12;
 
     B11:
@@ -420,11 +411,19 @@ class ScreenLayerSerialCodeStampRallyView
 
     B12:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B19;
         if (x0 == 0) goto B18;
         TailCall(UnityEngine.UI.RawImage.set_texture);
 
     B15:
+        if (x0 == 0) goto B18;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B18;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w8 != 0) goto B12;
+        goto B11;
+
+    B19:
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B18;
@@ -436,11 +435,11 @@ class ScreenLayerSerialCodeStampRallyView
 
     public void Setup(SerialCodeStampRallyStampThumbnailData[] stampFrameDataList, Action onTapScreen)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         UnityEngine.Resources.Load<object>(/* … */);
         UnresolvedCall();
@@ -476,14 +475,14 @@ class ScreenLayerSerialCodeStampRallyView
     public void ShowReceivedEffect(int showCount)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         System.Linq.Enumerable.Take<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B5;
         if (x20 != 0) goto B9;

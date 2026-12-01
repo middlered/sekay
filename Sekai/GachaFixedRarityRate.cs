@@ -77,10 +77,6 @@ class GachaFixedRarityRate
         if (x0 == 0) goto B35;
         goto B28;
 
-    B52:
-        // fcmp s9, #0.0
-        UnityEngine.GameObject.SetActive(/* … */);
-
     B53:
         if (x0 == 0) goto B35;
 
@@ -118,13 +114,16 @@ class GachaFixedRarityRate
         // cmp w26, w0
         if (ArmCondition.EQ) goto B53;
         _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B52;
-
-    B35:
-        UnresolvedCall();
+        if (x0 == 0) goto B35;
+        // fcmp s9, #0.0
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B53;
 
     B36:
         return;
+
+    B35:
+        UnresolvedCall();
     }
 
 }

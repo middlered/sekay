@@ -5,10 +5,10 @@ class CharacterPartsAmbientLightTrack
 {
     public CharacterPartsAmbientLightTrack()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         TailCall(Sekai.Core.Live.CharacterTrackAsset<__Il2CppFullySharedGenericType>..ctor);
     }
 

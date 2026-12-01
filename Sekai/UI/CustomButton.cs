@@ -15,10 +15,10 @@ class CustomButton
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -41,10 +41,10 @@ class CustomButton
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B6;
         _ = UnityEngine.Transform.localScale;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B10;
         TailCall(Sekai.UI.CustomSelectableDefine.SetDefalutValue);
 
-    B8:
+    B10:
         UnresolvedCall();
         TailCall(Sekai.UI.CustomSelectableDefine.SetDefalutValue);
 
@@ -108,12 +108,12 @@ class CustomButton
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -145,21 +145,21 @@ class CustomButton
 
     B28:
         UnresolvedCall();
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
 
-    B32:
+    B37:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
 
-    B35:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -168,7 +168,8 @@ class CustomButton
     protected virtual void KillPressTween()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         TailCall(DG.Tweening.TweenExtensions.Kill);
 
     B3:
@@ -286,15 +287,16 @@ class CustomButton
 
     private void OnHoldPress()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
-        if (w8 != 0) goto B7;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B7:
+    B9:
         UI.CustomSelectableDefine.PlaySE(/* … */);
         TailCall(CP.SystemUtility.SafeCallback);
 
@@ -304,12 +306,13 @@ class CustomButton
 
     private void OnLongPress()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
         SoundManager.PlaySEOneShot(/* … */);
@@ -330,25 +333,27 @@ class CustomButton
 
     B2:
         // cmp w8, #2
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B25;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         InputManager.EnableTouchControl(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
 
-    B5:
-        if (w8 == 0) goto B19;
+    B25:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         InputManager.ReleaseTouchControl(/* … */);
-        if (w8 == 0) goto B22;
-        if (w8 != 0) goto B13;
-        if (w8 != 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B21:
+    B28:
         UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
         if (w0 == 0) goto B13;
         UnityEngine.UI.Button.OnPointerClick(/* … */);
@@ -358,14 +363,18 @@ class CustomButton
         if (x0 == 0) goto B20;
         TailCall(Sekai.InputManager.CancelLongPressCheck);
 
-    B22:
-        if (w8 != 0) goto B24;
-        UnresolvedCall();
-
-    B24:
+    B29:
+        if (w8 == 0) goto B31;
         UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
         if (w0 == 0) goto B19;
+
+    B17:
         TailCall(UnityEngine.UI.Button.OnPointerClick);
+
+    B31:
+        UnresolvedCall();
+        UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
+        if (w0 != 0) goto B17;
 
     B19:
         return;
@@ -389,14 +398,15 @@ class CustomButton
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
         InputManager.EnableControledTouchCount(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B28;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
         _ = InputManager.ControledSelectable;
         if (w0 == 0) goto B8;
 
-    B7:
-        if (w8 == 0) goto B15;
+    B28:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
 
     B8:
         UnityEngine.UI.Selectable.OnPointerDown(/* … */);
@@ -408,32 +418,33 @@ class CustomButton
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B27;
+        if (x21 == 0) goto B27;
         InputManager.StartControlSelectable(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
-        if (x8 == 0) goto B16;
+        if (x8 == 0) goto B30;
         goto B21;
 
     B15:
         goto B26;
 
-    B16:
-        if (w8 != 0) goto B18;
+    B30:
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B18:
+    B32:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B22;
+        if ((w0 & (1UL << 0)) != 0) goto B33;
         if (x0 == 0) goto B27;
 
     B21:
         CallIndirect(x9);
 
-    B22:
-        if (w8 == 0) goto B26;
+    B33:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
         InputManager.CancelLongPressCheck(/* … */);
@@ -442,7 +453,7 @@ class CustomButton
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B27;
+        if (x22 == 0) goto B27;
         // cmp x8, #0
         TailCall(Sekai.InputManager.StartLongPressCheck);
 
@@ -466,7 +477,8 @@ class CustomButton
         if (x0 == 0) goto B12;
         InputManager.EnableTouchControl(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -475,7 +487,8 @@ class CustomButton
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         InputManager.FinishControlSelectable(/* … */);
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         TailCall(Sekai.InputManager.CancelLongPressCheck);
@@ -499,7 +512,8 @@ class CustomButton
         if (x0 == 0) goto B10;
         InputManager.EnableTouchControl(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
 
     B6:
         UnityEngine.UI.Selectable.OnPointerUp(/* … */);
@@ -616,12 +630,11 @@ class CustomButton
 
     public void SetActive(bool isActive)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B13;
+
+    B11:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
@@ -630,7 +643,12 @@ class CustomButton
         if (x0 == 0) goto B8;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B6:
+    B12:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B11;
+
+    B13:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B4;
@@ -671,14 +689,14 @@ class CustomButton
     B2:
         // cmp w8, #1
         if (ArmCondition.NE) goto B5;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B49;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
 
     B5:
         return;
 
-    B6:
+    B49:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
@@ -709,12 +727,12 @@ class CustomButton
     B19:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:

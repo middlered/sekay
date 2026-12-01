@@ -16,7 +16,7 @@ class VirtualLiveSelectBaseCell
 
     B2:
         AssetBundleNames.GetVirtualLiveBannerBundleName(/* … */);
-        if (x22 != 0) goto B6;
+        if (x22 != 0) goto B15;
         goto B14;
 
     B4:
@@ -31,19 +31,19 @@ class VirtualLiveSelectBaseCell
         AssetBundleNames.GetVirtualLiveBannerBundleName(/* … */);
         if (x22 == 0) goto B14;
 
-    B6:
+    B15:
         AssetManager.LoadAssetBundle(/* … */);
         UnresolvedCall();
-        if (x21 == 0) goto B14;
+        if (x22 == 0) goto B14;
         // cmp w8, #3
         if (ArmCondition.NE) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         AssetBundleNames.GetVirtualLiveBannerBundleName(/* … */);
-        if (x20 == 0) goto B14;
+        if (x21 == 0) goto B14;
         AssetManager.LoadAssetBundle(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B14;
@@ -60,28 +60,28 @@ class VirtualLiveSelectBaseCell
 
     public void OnClickButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void OnClickCreateRoomButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void OnClickInfoButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 

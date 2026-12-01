@@ -31,15 +31,15 @@ class EditShapeParameterViewController
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         ColorUtility.ToColorCode(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B6:
+    B15:
         CustomProfile.CustomProfileUtility.GetMasterColorFromColorCode(/* … */);
         if (x0 == 0) goto B12;
         CallIndirect(x9);
@@ -62,15 +62,15 @@ class EditShapeParameterViewController
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         ColorUtility.ToColorCode(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B6:
+    B15:
         CustomProfile.CustomProfileUtility.GetMasterColorFromColorCode(/* … */);
         if (x0 == 0) goto B12;
         CallIndirect(x9);
@@ -129,7 +129,7 @@ class EditShapeParameterViewController
 
     private void Sekai.CustomProfile.IEditParameterViewController.Setup(ScreenLayerCustomProfileCardEditor editor, CustomProfileEditParameterSubWindow parent)
     {
-        // Generated implementations: 7, 1216 bytes total.
+        // Generated implementations: 7, 1224 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
@@ -221,10 +221,10 @@ class EditShapeParameterViewController
         if (x21 == 0) goto B41;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
         if (x8 == 0) goto B41;
-        if (w8 != 0) goto B33;
+        if (w9 != 0) goto B45;
         UnresolvedCall();
 
-    B33:
+    B45:
         CustomProfile.CustomProfileUtility.GetColorFromColorId(/* … */);
         if (x21 == 0) goto B41;
         CallIndirect(x9);

@@ -92,9 +92,24 @@ class FriendInviteListItem
         // cmp w8, #0
         // ccmn w9, #2, #2, ne
         UnityEngine.Behaviour.set_enabled(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B21;
+        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
+        TailCall(Sekai.FriendInviteListItem.Inviting);
+
+    B21:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B14;
         // cmp w8, #3
-        if (ArmCondition.HI) goto B16;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B16;
+        TailCall(Sekai.FriendInviteListItem.InviteFailed);
+
+    B16:
+        return;
+
+    B7:
         if (x0 == 0) goto B17;
         _ = UnityEngine.Behaviour.enabled;
         if (x0 == 0) goto B17;
@@ -106,12 +121,9 @@ class FriendInviteListItem
         UI.CustomTextMesh.SetWordingText(/* … */);
         if (x0 == 0) goto B17;
         TailCall(UnityEngine.GameObject.SetActive);
-        TailCall(Sekai.FriendInviteListItem.Inviting);
-        TailCall(Sekai.FriendInviteListItem.InviteSuccess);
-        TailCall(Sekai.FriendInviteListItem.InviteFailed);
 
-    B16:
-        return;
+    B14:
+        TailCall(Sekai.FriendInviteListItem.InviteSuccess);
 
     B17:
         UnresolvedCall();

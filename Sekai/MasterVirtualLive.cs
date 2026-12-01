@@ -43,7 +43,7 @@ class MasterVirtualLive
 
     private void MessagePack.IMessagePackSerializationCallbackReceiver.OnAfterDeserialize()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -106,7 +106,7 @@ class MasterVirtualLive
 
     public bool get_HasAfterEvent()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 

@@ -85,21 +85,21 @@ class EffectTrack
         LivePerformance.EffectTrack.DestroyEffects(/* … */);
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B47;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B60;
 
     B5:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B8;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B60:
         UnresolvedCall();
-        goto B9;
+        goto B61;
 
     B8:
 
-    B9:
-        CallIndirect(x8);
+    B61:
+        CallIndirect(x9);
         goto B12;
 
     B10:
@@ -197,22 +197,22 @@ class EffectTrack
 
     B48:
         UnresolvedCall();
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
 
-    B54:
+    B62:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B58;
+        if (ArmCondition.NE) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         if (x23 != 0) goto B32;
         goto B39;
 
-    B58:
+    B64:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -240,12 +240,12 @@ class EffectTrack
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -254,12 +254,12 @@ class EffectTrack
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -317,7 +317,7 @@ class EffectTrack
         // cmp x10, x9
         if (ArmCondition.NE) goto B16;
         if (x21 == 0) goto B13;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B19;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
 
@@ -330,7 +330,7 @@ class EffectTrack
         UnresolvedCall();
         return;
 
-    B12:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;

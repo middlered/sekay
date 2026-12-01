@@ -20,10 +20,10 @@ class MasterBillingShopItemGroup
 
     public MasterBillingShopItem[] get_GetMasterBillingShopItems()
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         Utility.CrystalShopUtility.GetMasterBillingShopItems(/* … */);
         UnresolvedCall();
         return Result();

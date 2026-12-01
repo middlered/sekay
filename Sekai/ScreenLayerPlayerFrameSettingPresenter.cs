@@ -176,10 +176,10 @@ class ScreenLayerPlayerFrameSettingPresenter
 
     private void ViewUpdate()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.ScreenLayerPlayerFrameSettingView.RefreshView);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

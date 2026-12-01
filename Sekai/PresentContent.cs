@@ -21,15 +21,15 @@ class PresentContent
 
     private UniTask Execute()
     {
-        // Async MoveNext: 1676 bytes, 88 blocks, 36 conditional branches.
+        // Async MoveNext: 1628 bytes, 85 blocks, 33 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Service.PresentDataService.Load x1
         // Async call: Sekai.UserPresent..ctor x1
-        // Generated implementations: 2, 1688 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1640 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39,14 +39,14 @@ class PresentContent
 
     public UniTask Initialize(Action<bool> onAction)
     {
-        // Async MoveNext: 1160 bytes, 65 blocks, 28 conditional branches.
+        // Async MoveNext: 1112 bytes, 62 blocks, 25 conditional branches.
         // Async call: Sekai.PresentContent.InitializeTab x1
         // Async call: Sekai.PresentContent.InitializeView x1
-        // Generated implementations: 2, 1172 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -57,7 +57,7 @@ class PresentContent
 
     private void InitializeTab()
     {
-        // Generated implementations: 2, 240 bytes total.
+        // Generated implementations: 2, 220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -116,20 +116,20 @@ class PresentContent
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B27;
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B18:
-        if (x22 != 0) goto B22;
-        if (w9 != 0) goto B21;
+    B30:
+        if (x1 != 0) goto B32;
+        if (w9 != 0) goto B31;
         UnresolvedCall();
 
-    B21:
+    B31:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
+    B32:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B27;
@@ -171,7 +171,7 @@ class PresentContent
 
     private void OnClickPresentAllReceiveButton()
     {
-        // Async MoveNext: 2268 bytes, 118 blocks, 45 conditional branches.
+        // Async MoveNext: 2220 bytes, 115 blocks, 42 conditional branches.
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.Service.PresentDataService.Receive x1
@@ -180,11 +180,11 @@ class PresentContent
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 5, 2528 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2472 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -194,7 +194,7 @@ class PresentContent
 
     private UniTask OnClickReceive(string presentId, int indexNum)
     {
-        // Async MoveNext: 1872 bytes, 90 blocks, 33 conditional branches.
+        // Async MoveNext: 1848 bytes, 90 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Service.PresentDataService.Receive x1
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
@@ -203,11 +203,11 @@ class PresentContent
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
-        // Generated implementations: 3, 2060 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2032 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -218,13 +218,13 @@ class PresentContent
 
     private UniTask OnClickReceiveCallBack()
     {
-        // Async MoveNext: 1160 bytes, 69 blocks, 31 conditional branches.
+        // Async MoveNext: 1100 bytes, 66 blocks, 28 conditional branches.
         // Async call: Sekai.UI.ListView.SetContentFirstIndex x1
-        // Generated implementations: 2, 1172 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -234,15 +234,15 @@ class PresentContent
 
     private UniTask OnSelectCellTabList(UIPartsLeftTabListCellBase.ViewData data)
     {
-        // Async MoveNext: 1404 bytes, 78 blocks, 33 conditional branches.
+        // Async MoveNext: 1344 bytes, 75 blocks, 30 conditional branches.
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1456 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1392 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -253,14 +253,14 @@ class PresentContent
 
     private UniTask Show()
     {
-        // Async MoveNext: 1108 bytes, 69 blocks, 28 conditional branches.
+        // Async MoveNext: 1084 bytes, 69 blocks, 26 conditional branches.
         // Async call: Sekai.UI.UIPartsLeftTabListBase.Refresh x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1336 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1308 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -270,10 +270,10 @@ class PresentContent
 
     private void set_Block(bool value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 

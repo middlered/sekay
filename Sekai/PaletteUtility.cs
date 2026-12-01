@@ -16,23 +16,23 @@ class PaletteUtility
         if (x20 == 0) goto B12;
         uPalette.Runtime.Core.Model.Palette<__Il2CppFullySharedGenericType>.GetActiveValue(/* … */);
         if (x0 == 0) goto B10;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B14;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B14:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         return Result();
 
     B10:
         return Result();
 
-    B11:
-        CallIndirect(x8);
+    B15:
+        CallIndirect(x9);
         return Result();
 
     B12:
@@ -41,10 +41,10 @@ class PaletteUtility
 
     public static string GetColorCode(ColorEntry entry)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         PaletteUtility.GetColor(/* … */);
         UnityEngine.ColorUtility.ToHtmlStringRGBA(/* … */);
         TailCall(System.String.Concat);

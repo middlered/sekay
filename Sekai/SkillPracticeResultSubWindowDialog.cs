@@ -35,10 +35,10 @@ class SkillPracticeResultSubWindowDialog
         if (x8 == 0) goto B20;
         if (x9 == 0) goto B20;
         if (x9 == 0) goto B20;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B10:
+    B23:
         CardUtility.GetSkillLvFromExp(/* … */);
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;

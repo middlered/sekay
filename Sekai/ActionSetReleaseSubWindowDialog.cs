@@ -32,25 +32,22 @@ class ActionSetReleaseSubWindowDialog
 
     public static UniTask Show(ReleasedActionSets[] releasedActionSets, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 2592 bytes, 150 blocks, 65 conditional branches.
+        // Async MoveNext: 2424 bytes, 141 blocks, 58 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.ActionSetReleaseSubWindowDialog.Setup x1
         // Async call: Sekai.MasterAreaModel.get_Name x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Async call: Sekai.UI.CustomTextMesh.SetText x1
-        // Async call: Sekai.UIPartsActionSetThumbnail.Setup x1
-        // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Async call: System.String.Format x1
-        // Generated implementations: 5, 2688 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2500 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

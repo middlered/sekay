@@ -42,10 +42,10 @@ class PlayListWorldCell
 
     public void ChangeActiveHereIcon(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -61,14 +61,14 @@ class PlayListWorldCell
 
     public void Hide(float duration, float delay)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<PlayListWorldCell.<>c__DisplayClass53_0>(/* … */);
         if (x20 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -90,10 +90,10 @@ class PlayListWorldCell
 
     public void OnClickGroupAreaButton(int toMoveGroupAreaId)
     {
-        if (x9 == 0) goto B2;
+        if (x9 == 0) goto B5;
         CallIndirect(x10);
 
-    B2:
+    B5:
         return;
     }
 
@@ -110,10 +110,10 @@ class PlayListWorldCell
         UnresolvedCall();
         if (x0 == 0) goto B7;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -128,20 +128,21 @@ class PlayListWorldCell
 
     private UniTask SetActiveAreaGroupAsync(bool isActive, CancellationToken ct)
     {
-        // Async MoveNext: 2172 bytes, 136 blocks, 59 conditional branches.
+        // Async MoveNext: 1928 bytes, 129 blocks, 51 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x2
+        // Async call: Sekai.PlayListGroupAreaView.PlayReleaseAnimationIfNeeded x1
+        // Async call: Sekai.PlayListGroupAreaView.SetActiveAreaGroup x2
         // Async call: UnityEngine.Animator.GetNextAnimatorStateInfo x1
         // Async call: UnityEngine.Animator.Play x1
         // Async call: UnityEngine.AnimatorStateInfo.IsName x1
-        // Async call: UnityEngine.Component.get_gameObject x3
-        // Async call: UnityEngine.GameObject.SetActive x2
+        // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.get_activeInHierarchy x1
-        // Generated implementations: 2, 2184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1940 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -152,10 +153,9 @@ class PlayListWorldCell
 
     private void SetActiveLimitedAreaView()
     {
-        if (x8 == 0) goto B39;
         if (x0 == 0) goto B39;
-        _ = MasterAreaModel.IsOutOfRing;
-        if (w0 == 0) goto B12;
+        _ = PlayListWorldCell.Data.IsOutOfRing;
+        if (w0 == 0) goto B13;
         if (x0 == 0) goto B39;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B39;
@@ -173,10 +173,9 @@ class PlayListWorldCell
         if (x0 == 0) goto B39;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B12:
-        if (x8 == 0) goto B39;
+    B13:
         if (x0 == 0) goto B39;
-        _ = MasterAreaModel.IsCollaborationRealityWorld;
+        _ = PlayListWorldCell.Data.IsCollaborationRealityWorld;
         if (w0 == 0) goto B26;
         if (x0 == 0) goto B39;
         _ = UnityEngine.Component.gameObject;
@@ -207,20 +206,16 @@ class PlayListWorldCell
         if (x0 == 0) goto B39;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B39;
-        // cmp w20, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B39;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B39;
-        // cmp w20, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B39;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B39;
-        // cmp w20, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B39;
-        // cmp w20, #0
         UI.CustomTextMesh.SetActive(/* … */);
         if (x8 == 0) goto B39;
         if (x0 == 0) goto B39;
@@ -324,12 +319,12 @@ class PlayListWorldCell
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -370,27 +365,27 @@ class PlayListWorldCell
 
     B23:
         UnresolvedCall();
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
 
-    B33:
+    B38:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B36;
+        if (ArmCondition.NE) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B18;
         UnresolvedCall();
 
-    B36:
+    B41:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -430,24 +425,11 @@ class PlayListWorldCell
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B70;
         _ = UnityEngine.Component.gameObject;
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        if (x8 == 0) goto B16;
-        if (x8 == 0) goto B16;
-        System.String.op_Equality(/* … */);
-        if (x22 != 0) goto B17;
-        goto B70;
-
-    B16:
-        System.String.op_Equality(/* … */);
+        _ = PlayListWorldCell.Data.IsAreaReleased;
         if (x22 == 0) goto B70;
-
-    B17:
         UnityEngine.GameObject.SetActive(/* … */);
-        CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B22;
+        _ = PlayListWorldCell.Data.ExistsEffectImageFile;
+        if (w0 == 0) goto B73;
         if (x21 == 0) goto B70;
         UnresolvedCall();
         CallIndirect(x8);
@@ -456,26 +438,13 @@ class PlayListWorldCell
         if (x0 == 0) goto B70;
         CallIndirect(x9);
 
-    B22:
-        if ((w8 & (1UL << 0)) != 0) goto B24;
-        UnresolvedCall();
-
-    B24:
-        if (x8 == 0) goto B29;
-        if (x8 == 0) goto B29;
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B30;
-
-    B27:
-        if (x0 == 0) goto B70;
-        _ = MasterAreaModel.IsOutOfRing;
+    B73:
+        _ = PlayListWorldCell.Data.IsAreaReleased;
+        if ((w0 & (1UL << 0)) == 0) goto B75;
         goto B31;
 
-    B29:
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B27;
-
-    B30:
+    B75:
+        _ = PlayListWorldCell.Data.IsOutOfRing;
 
     B31:
         if (x22 == 0) goto B70;
@@ -488,7 +457,7 @@ class PlayListWorldCell
         if (x0 == 0) goto B70;
         CallIndirect(x9);
         PlayListWorldCell.SetActiveLimitedAreaView(/* … */);
-        if (w8 == 0) goto B49;
+        if ((w8 & (1UL << 0)) == 0) goto B83;
 
     B36:
         PlayListWorldCell.UpdateWorldNameBase(/* … */);
@@ -501,10 +470,10 @@ class PlayListWorldCell
         if (ArmCondition.GT) goto B42;
         UnresolvedCall();
         CallIndirect(x8);
-        if (w8 != 0) goto B41;
+        if (w9 != 0) goto B79;
         UnresolvedCall();
 
-    B41:
+    B79:
         UnityEngine.Object.Instantiate<object>(/* … */);
 
     B42:
@@ -514,10 +483,10 @@ class PlayListWorldCell
         if (ArmCondition.GT) goto B53;
         UnresolvedCall();
         CallIndirect(x8);
-        if (w8 != 0) goto B46;
+        if (w9 != 0) goto B82;
         UnresolvedCall();
 
-    B46:
+    B82:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B53;
@@ -526,11 +495,10 @@ class PlayListWorldCell
         UnresolvedCall();
         goto B53;
 
-    B49:
-        if (x0 == 0) goto B70;
-        _ = MasterAreaModel.IsOutOfRing;
+    B83:
+        _ = PlayListWorldCell.Data.IsOutOfRing;
         if (w0 == 0) goto B53;
-        if (w8 != 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         goto B37;
 
     B53:
@@ -582,87 +550,89 @@ class PlayListWorldCell
 
     B2:
         if (x8 == 0) goto B50;
-        if (x8 == 0) goto B62;
+        if (x8 == 0) goto B64;
 
     B5:
         // cmp w21, w9
         if (ArmCondition.GE) goto B11;
-        if (x9 == 0) goto B62;
-        if (x0 == 0) goto B62;
+        if (x9 == 0) goto B64;
+        if (x0 == 0) goto B64;
         _ = MasterAreaModel.Name;
-        if (x20 == 0) goto B62;
+        if (x20 == 0) goto B64;
         CallIndirect(x9);
         if (x8 != 0) goto B5;
-        goto B62;
+        goto B64;
 
     B11:
 
     B12:
         // cmp w22, w9
         if (ArmCondition.GE) goto B32;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B64;
         _ = TMPro.TMP_Text.rectTransform;
-        if (x8 == 0) goto B62;
+        if (x8 == 0) goto B64;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B63;
-        if (x0 == 0) goto B62;
+        if (ArmCondition.HS) goto B62;
+        if (x0 == 0) goto B64;
         _ = TMPro.TMP_Text.rectTransform;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B64;
         _ = UnityEngine.RectTransform.rect;
-        if (x8 == 0) goto B62;
+        if (x8 == 0) goto B64;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B63;
-        if (x0 == 0) goto B62;
+        if (ArmCondition.HS) goto B62;
+        if (x0 == 0) goto B64;
         CallIndirect(x9);
-        if (x8 == 0) goto B62;
+        if (x8 == 0) goto B64;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B63;
-        if (x0 == 0) goto B62;
+        if (ArmCondition.HS) goto B62;
+        if (x0 == 0) goto B64;
         _ = TMPro.TMP_Text.rectTransform;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B64;
         _ = UnityEngine.RectTransform.rect;
-        if (x8 == 0) goto B62;
+        if (x8 == 0) goto B64;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B63;
-        if (x0 == 0) goto B62;
+        if (ArmCondition.HS) goto B62;
+        if (x0 == 0) goto B64;
         _ = TMPro.TMP_Text.rectTransform;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B64;
         _ = UnityEngine.RectTransform.rect;
-        if (x20 == 0) goto B62;
+        if (x20 == 0) goto B64;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x8 != 0) goto B12;
-        goto B62;
+
+    B64:
+        UnresolvedCall();
 
     B32:
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B64;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (x8 == 0) goto B62;
-        if (w9 == 0) goto B63;
-        if (x0 == 0) goto B62;
+        if (x8 == 0) goto B64;
+        if (w9 == 0) goto B62;
+        if (x0 == 0) goto B64;
         _ = TMPro.TMP_Text.rectTransform;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B64;
         _ = UnityEngine.RectTransform.rect;
-        if (x8 == 0) goto B62;
-        if (w9 == 0) goto B63;
-        if (x0 == 0) goto B62;
+        if (x8 == 0) goto B64;
+        if (w9 == 0) goto B62;
+        if (x0 == 0) goto B64;
         _ = TMPro.TMP_Text.rectTransform;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B64;
         _ = UnityEngine.RectTransform.rect;
-        if (x20 == 0) goto B62;
+        if (x20 == 0) goto B64;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (x8 == 0) goto B62;
-        if (w9 == 0) goto B63;
-        if (x0 == 0) goto B62;
+        if (x8 == 0) goto B64;
+        if (w9 == 0) goto B62;
+        if (x0 == 0) goto B64;
         CallIndirect(x9);
         // fcmp s0, s1
         // fcmp s0, s2
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B64;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B64;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B64;
         _ = UnityEngine.RectTransform.sizeDelta;
-        if (x20 == 0) goto B62;
+        if (x20 == 0) goto B64;
         TailCall(UnityEngine.RectTransform.set_sizeDelta);
 
     B50:
@@ -700,40 +670,32 @@ class PlayListWorldCell
 
     B62:
         UnresolvedCall();
-
-    B63:
-        UnresolvedCall();
     }
 
     public void SetupBalloon()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B38;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B9;
-        if (x8 == 0) goto B38;
+    B7:
         if (x0 == 0) goto B38;
-        _ = MasterAreaModel.IsOutOfRing;
+        _ = PlayListWorldCell.Data.HasBalloon;
+        if (w0 == 0) goto B9;
+        if (x0 == 0) goto B38;
+        _ = PlayListWorldCell.Data.IsOutOfRing;
         if ((w0 & (1UL << 0)) == 0) goto B16;
 
     B9:
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B13;
-        goto B37;
+        goto B49;
 
     B12:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B37;
+        if (w0 == 0) goto B49;
 
     B13:
         if (x0 == 0) goto B38;
@@ -764,36 +726,20 @@ class PlayListWorldCell
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B38;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x21 == 0) goto B38;
-        if ((w8 & (1UL << 0)) != 0) goto B26;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B26:
         if (x0 == 0) goto B38;
-        // cmp w1, w8
-        if (ArmCondition.GE) goto B38;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B38;
-        if (x21 == 0) goto B38;
-        if ((w8 & (1UL << 0)) != 0) goto B32;
-        UnresolvedCall();
-
-    B32:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        _ = PlayListWorldCell.Data.CurrentBalloonData;
+        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B38;
+        WorldMapBalloon.Setup(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x8 == 0) goto B38;
         if (x0 == 0) goto B38;
         _ = MasterAreaModel.IsCollaborationRealityWorld;
-        if (w0 == 0) goto B37;
+        if (w0 == 0) goto B49;
         if (x0 == 0) goto B38;
-        WorldMapBalloon.SetupRealityCollaboWorldView(/* … */);
+        TailCall(Sekai.WorldMapBalloon.SetupRealityCollaboWorldView);
 
-    B37:
+    B49:
         return;
 
     B38:
@@ -802,15 +748,15 @@ class PlayListWorldCell
 
     public void Show(float duration, float delay)
     {
-        // Generated implementations: 2, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<PlayListWorldCell.<>c__DisplayClass51_0>(/* … */);
         if (x20 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -831,11 +777,11 @@ class PlayListWorldCell
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B9;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B6:
-        if (x20 == 0) goto B9;
+    B12:
+        if (x0 == 0) goto B9;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B9;
         _ = UnityEngine.GameObject.transform;
@@ -848,41 +794,18 @@ class PlayListWorldCell
 
     public void SwitchBalloon()
     {
-        if (x21 == 0) goto B21;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
-
-    B3:
-        if (x8 == 0) goto B21;
-        // cmp w8, #2
-        if (ArmCondition.LT) goto B20;
-        if (x21 == 0) goto B21;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        if (x8 == 0) goto B21;
-        // cmp w8, #2
-        if (ArmCondition.LT) goto B12;
-
-    B12:
-        if (x20 == 0) goto B21;
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B15:
         if (x0 == 0) goto B21;
-        // cmp w1, w8
-        if (ArmCondition.GE) goto B21;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B21;
+        _ = PlayListWorldCell.Data.EnableSwitchBalloon;
+        if (w0 == 0) goto B28;
         if (x0 == 0) goto B21;
-        WorldMapBalloon.ChangeTo(/* … */);
+        PlayListWorldCell.Data.SwitchBalloon(/* … */);
+        if (x0 == 0) goto B21;
+        _ = PlayListWorldCell.Data.CurrentBalloonData;
+        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B21;
+        TailCall(Sekai.WorldMapBalloon.ChangeTo);
 
-    B20:
+    B28:
         return;
 
     B21:
@@ -891,9 +814,8 @@ class PlayListWorldCell
 
     private void Update()
     {
-        if (x8 == 0) goto B11;
-        if (x0 == 0) goto B12;
-        _ = MasterAreaModel.IsOutOfRing;
+        if (x0 == 0) goto B11;
+        _ = PlayListWorldCell.Data.IsOutOfRing;
         if ((w0 & (1UL << 0)) != 0) goto B11;
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
@@ -928,18 +850,32 @@ class PlayListWorldCell
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B26;
+        if (x20 == 0) goto B30;
         _ = MasterAreaModel.AdditionalAreaType;
         // cmn w0, #1
-        if (ArmCondition.EQ) goto B8;
-        if (w0 == 0) goto B17;
+        if (ArmCondition.EQ) goto B28;
+        if (w0 == 0) goto B8;
         // cmp w0, #1
-        if (ArmCondition.NE) goto B20;
-        if (x0 == 0) goto B26;
+        if (ArmCondition.NE) goto B27;
+        if (x0 == 0) goto B30;
         goto B19;
 
     B8:
-        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B30;
+        // cmp w9, #1
+
+    B19:
+        AtlasImage.set_SpriteName(/* … */);
+
+    B27:
+        if (x0 == 0) goto B30;
+
+    B21:
+        CallIndirect(x9);
+        return;
+
+    B28:
+        if (x0 == 0) goto B30;
         UI.CustomImage.SetActive(/* … */);
         _ = MasterAreaModel.AdditionalAreaType;
         UnresolvedCall();
@@ -957,24 +893,15 @@ class PlayListWorldCell
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B16:
+    B29:
         CP.LogUtility.LogError(/* … */);
-        goto B20;
+        if (x0 != 0) goto B21;
 
-    B17:
-        if (x0 == 0) goto B26;
-        // cmp w9, #1
-
-    B19:
-        AtlasImage.set_SpriteName(/* … */);
-
-    B20:
-        if (x0 == 0) goto B26;
-        CallIndirect(x9);
-        return;
+    B30:
+        UnresolvedCall();
 
     B22:
         UnresolvedCall();
@@ -988,9 +915,6 @@ class PlayListWorldCell
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B13;
         goto B14;
-
-    B26:
-        UnresolvedCall();
     }
 
     private void UpdateWorldNameLabel(MasterAreaModel areaModel)
@@ -1057,12 +981,11 @@ class PlayListWorldCell
     {
         if (x8 == 0) goto B6;
         if (x9 == 0) goto B6;
-        if (w9 == 0) goto B4;
+        if ((w9 & (1UL << 0)) == 0) goto B4;
         return Result();
 
     B4:
         if (x8 == 0) goto B6;
-        // cmp w8, #0
         return Result();
 
     B6:

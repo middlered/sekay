@@ -93,19 +93,28 @@ class LiveMultiplayControllerBase
 
     public void ExecuteCheerMessageAPI(VirtualLiveCurrencyType currencyType, int messageId, int quantity, Action onSuccess, Action onFailed, string requestId)
     {
-        if (x26 == 0) goto B12;
+        if (x0 == 0) goto B12;
         _ = CP.Realtime.Room.MyPlayer;
-        SuperVirtualLive.RoomBase.CheckPlayerFlag(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B21:
+        if (x26 == 0) goto B9;
+        if (x0 == 0) goto B12;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        Multiplay.MultiplayUtility.IsFlagValid(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
-        TailCall(Sekai.Core.VirtualLive.VirtualLiveAPIManager.ExecuteCheerMessageAPI);
+        Core.VirtualLive.VirtualLiveAPIManager.ExecuteCheerMessageAPI(/* … */);
+        goto B26;
 
     B9:
-        if (x19 == 0) goto B17;
-        TailJumpIndirect(x2);
+        if (x19 == 0) goto B26;
+        CallIndirect(x8);
 
-    B17:
+    B26:
         return;
 
     B12:
@@ -114,13 +123,32 @@ class LiveMultiplayControllerBase
 
     public void ExecuteCheerPointAPI(bool isForce = false)
     {
+        if (x0 == 0) goto B20;
+        _ = CP.Realtime.Room.MyPlayer;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B30:
+        if (x20 == 0) goto B41;
+        if (x0 == 0) goto B20;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        Multiplay.MultiplayUtility.IsFlagValid(/* … */);
+        if (w0 == 0) goto B41;
         if (x20 == 0) goto B20;
         _ = CP.Realtime.Room.MyPlayer;
-        SuperVirtualLive.RoomBase.CheckPlayerFlag(/* … */);
-        if (w0 == 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B35:
+        if (x21 == 0) goto B15;
         if (x0 == 0) goto B20;
-        _ = SuperVirtualLive.RoomBase.MyPlayerIsPurePrivateRoomMember;
-        if (w0 == 0) goto B15;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (x0 == 0) goto B20;
         SuperVirtualLive.RoomBase.GetPrivateMemberCountInLive(/* … */);
         goto B16;
@@ -129,10 +157,10 @@ class LiveMultiplayControllerBase
 
     B16:
         if (x8 == 0) goto B20;
-        if (x0 == 0) goto B26;
-        TailCall(Sekai.Core.VirtualLive.VirtualLiveAPIManager.ExecuteCheerPointAPI);
+        if (x0 == 0) goto B41;
+        Core.VirtualLive.VirtualLiveAPIManager.ExecuteCheerPointAPI(/* … */);
 
-    B26:
+    B41:
         return;
 
     B20:
@@ -147,14 +175,14 @@ class LiveMultiplayControllerBase
     protected override void OnConnected()
     {
         // cmp w8, #2
-        if (ArmCondition.NE) goto B3;
-        if (x0 == 0) goto B4;
+        if (ArmCondition.NE) goto B7;
+        if (x0 == 0) goto B8;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -262,7 +290,7 @@ class LiveMultiplayControllerBase
 
     protected IEnumerator SendGroupActionScheduler()
     {
-        // Generated implementations: 6, 1052 bytes total.
+        // Generated implementations: 6, 1048 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -275,10 +303,10 @@ class LiveMultiplayControllerBase
 
     public void SendMessageItem(VirtualLiveCurrencyType currencyType, int quantity, string message, bool isAnonymous)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.SuperVirtualLive.LiveRoomBase.SendMessageItem);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -330,10 +358,10 @@ class LiveMultiplayControllerBase
 
     public string get_RoomId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

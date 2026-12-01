@@ -104,7 +104,7 @@ class CharacterArchiveVoicePlayDialog
 
     private UniTask InitializeAsset(IReadOnlyList<string> assetBundleNames, Action onFailed)
     {
-        // Async MoveNext: 3204 bytes, 221 blocks, 90 conditional branches.
+        // Async MoveNext: 3180 bytes, 218 blocks, 87 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AssetManager.DownloadAssetBundle x1
@@ -119,11 +119,11 @@ class CharacterArchiveVoicePlayDialog
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 5, 3364 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 3336 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -216,10 +216,10 @@ class CharacterArchiveVoicePlayDialog
         TailCall(Sekai.UI.CustomButton.SetActive);
 
     B8:
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B10:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -301,18 +301,18 @@ class CharacterArchiveVoicePlayDialog
 
     protected override void OnFinishOpenAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -335,7 +335,7 @@ class CharacterArchiveVoicePlayDialog
 
     private UniTask PlayPairVoice()
     {
-        // Async MoveNext: 2416 bytes, 151 blocks, 63 conditional branches.
+        // Async MoveNext: 2336 bytes, 145 blocks, 57 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.SoundManager.PlayVoice x2
@@ -344,11 +344,11 @@ class CharacterArchiveVoicePlayDialog
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 6, 2476 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 2396 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -358,7 +358,7 @@ class CharacterArchiveVoicePlayDialog
 
     private UniTask PlaySingleVoice()
     {
-        // Async MoveNext: 1448 bytes, 88 blocks, 37 conditional branches.
+        // Async MoveNext: 1392 bytes, 85 blocks, 34 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.SoundManager.PlayVoice x1
@@ -367,11 +367,11 @@ class CharacterArchiveVoicePlayDialog
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 4, 1484 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1428 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -381,17 +381,17 @@ class CharacterArchiveVoicePlayDialog
 
     private UniTask PlayVoice()
     {
-        // Async MoveNext: 2584 bytes, 156 blocks, 72 conditional branches.
+        // Async MoveNext: 2456 bytes, 147 blocks, 63 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.CharacterArchive.Voice.CharacterArchiveVoicePlayDialogViewData.get_IsPair x1
         // Async call: Sekai.UI.CustomButton.SetActive x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 3, 2612 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2484 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -457,10 +457,10 @@ class CharacterArchiveVoicePlayDialog
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B19:
+    B26:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -512,7 +512,7 @@ class CharacterArchiveVoicePlayDialog
     B2:
         UnityEngine.Input.GetMouseButtonDown(/* … */);
         if (w0 == 0) goto B18;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnityEngine.Input.GetTouch(/* … */);
         _ = UnityEngine.Touch.position;
         _ = UnityEngine.Camera.main;
@@ -526,12 +526,12 @@ class CharacterArchiveVoicePlayDialog
         UnityEngine.RaycastHit2D.op_Implicit(/* … */);
         if (w0 == 0) goto B17;
         _ = UnityEngine.RaycastHit2D.collider;
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B23;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
         goto B17;
 
-    B11:
+    B23:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
@@ -574,11 +574,11 @@ class CharacterArchiveVoicePlayDialog
 
     public void UpdateVoice(CharacterArchiveVoicePlayDialogViewData dialogViewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         CharacterArchiveVoicePlayDialog.SetupView(/* … */);
         UnresolvedCall();
@@ -587,18 +587,18 @@ class CharacterArchiveVoicePlayDialog
         CallConstructor<System.Action>(/* … */);
         CharacterArchiveVoicePlayDialog.InitializeAsset(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -610,16 +610,16 @@ class CharacterArchiveVoicePlayDialog
 
     private UniTask WaitInitialize(UniTask voicePlayTask)
     {
-        // Async MoveNext: 1888 bytes, 115 blocks, 52 conditional branches.
+        // Async MoveNext: 1804 bytes, 109 blocks, 46 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 3, 2096 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2012 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

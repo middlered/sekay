@@ -10,7 +10,7 @@ class PreciousGachaGiftItem
 
     public void SetUp(MasterResourceBox resourceBox, bool hasSelect, Action onClick)
     {
-        // Generated implementations: 3, 636 bytes total.
+        // Generated implementations: 3, 648 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -38,18 +38,18 @@ class PreciousGachaGiftItem
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x0 == 0) goto B24;
         UIPartsItemThumbnail.Setup(/* … */);
-        if (x0 != 0) goto B15;
-        goto B24;
+        goto B29;
 
     B13:
         if (x0 == 0) goto B24;
         UIPartsItemThumbnail.Setup(/* … */);
-        if (x0 == 0) goto B24;
 
-    B15:
+    B29:
+        if (x0 == 0) goto B24;
         UIPartsItemThumbnail.set_Interactable(/* … */);
         if (x0 == 0) goto B24;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -78,19 +78,19 @@ class PreciousGachaGiftItem
 
     public bool get_IsCursor()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsCursor(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

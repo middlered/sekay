@@ -111,10 +111,10 @@ class VirtualLiveItemCell
         if (x8 == 0) goto B34;
         if (x21 == 0) goto B19;
         _ = ClientConfig.VirtualLive.VirtualLiveItemSendTempLimitTime;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B11:
+    B37:
         TimeUtility.SecToTimestamp(/* … */);
         TimeUtility.GetCurrentTimestamp(/* … */);
         // cmp x8, x0
@@ -208,10 +208,10 @@ class VirtualLiveItemCell
         if (x8 == 0) goto B31;
         if (x21 == 0) goto B31;
         _ = ClientConfig.VirtualLive.VirtualLiveItemSendTempLimitTime;
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B56;
         UnresolvedCall();
 
-    B18:
+    B56:
         TimeUtility.SecToTimestamp(/* … */);
         TimeUtility.GetCurrentTimestamp(/* … */);
         // cmp x8, x0
@@ -296,10 +296,10 @@ class VirtualLiveItemCell
 
     public bool get_IsActive()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

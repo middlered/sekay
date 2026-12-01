@@ -111,9 +111,9 @@ class MatchingPlayerStatusHandler
         if ((w0 & (1UL << 0)) == 0) goto B35;
         if (x20 == 0) goto B57;
         // cmp w8, #4
-        if (ArmCondition.EQ) goto B37;
-        // cmp w8, #3
         if (ArmCondition.EQ) goto B39;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B37;
         // cmp w8, #1
         if (ArmCondition.NE) goto B41;
         if (x9 == 0) goto B34;

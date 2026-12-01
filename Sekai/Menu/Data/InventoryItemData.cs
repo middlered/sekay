@@ -59,51 +59,52 @@ class InventoryItemData
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
-        if (x25 == 0) goto B21;
+        if (x0 == 0) goto B32;
+        if (x25 == 0) goto B32;
         // cmp w8, #1
         if (ArmCondition.LT) goto B20;
-        goto B7;
+        goto B26;
 
-    B6:
-        // cmp w26, w8
+    B24:
+        UnresolvedCall();
+
+    B25:
+        // cmp w8, w9
         if (ArmCondition.GE) goto B20;
 
-    B7:
-        if (x8 == 0) goto B21;
-        if (w8 == 0) goto B6;
+    B26:
+        if (x9 == 0) goto B32;
+        if (w8 == 0) goto B25;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B22;
-        if (x8 == 0) goto B21;
-        if (x0 == 0) goto B21;
+        // cmp w27, w8
+        if (ArmCondition.HS) goto B21;
+        if (x8 == 0) goto B32;
+        if (x0 == 0) goto B32;
         MasterDataManager.GetMasterBoostItem(/* … */);
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B22;
-        if (x8 == 0) goto B21;
+        // cmp w27, w8
+        if (ArmCondition.HS) goto B21;
+        if (x8 == 0) goto B32;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x21 == 0) goto B21;
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if (x21 == 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B17:
+    B30:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B22;
-        if (x8 == 0) goto B21;
+        // cmp w27, w8
+        if (ArmCondition.HS) goto B21;
+        if (x8 != 0) goto B24;
+
+    B32:
         UnresolvedCall();
-        goto B6;
 
     B20:
         return;
 
     B21:
-        UnresolvedCall();
-
-    B22:
         UnresolvedCall();
     }
 
@@ -180,20 +181,20 @@ class InventoryItemData
         if (x20 == 0) goto B27;
         // cmp w8, #1
         if (ArmCondition.LT) goto B28;
-        goto B16;
+        goto B32;
 
     B14:
         UnresolvedCall();
 
-    B15:
-        // cmp w25, w8
+    B31:
+        // cmp w8, w9
         if (ArmCondition.GE) goto B28;
 
-    B16:
-        if (x8 == 0) goto B27;
-        if (w8 == 0) goto B15;
+    B32:
+        if (x9 == 0) goto B27;
+        if (w8 == 0) goto B31;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        // cmp w25, w8
+        // cmp w19, w8
         if (ArmCondition.HS) goto B29;
         if (x8 == 0) goto B27;
         if (x0 == 0) goto B27;
@@ -202,13 +203,13 @@ class InventoryItemData
         _ = MasterMaterial.MaterialType;
         // cmp w0, #0xb
         // ccmp w8, #0, #4, ls
-        if (ArmCondition.NE) goto B15;
-        // cmp w25, w8
+        if (ArmCondition.NE) goto B31;
+        // cmp w19, w8
         if (ArmCondition.HS) goto B29;
         if (x8 == 0) goto B27;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        // cmp w25, w8
+        // cmp w19, w8
         if (ArmCondition.HS) goto B29;
         if (x8 != 0) goto B14;
 
@@ -231,52 +232,53 @@ class InventoryItemData
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B22;
-        if (x8 == 0) goto B22;
-        if (x25 == 0) goto B22;
+        if (x0 == 0) goto B33;
+        if (x8 == 0) goto B33;
+        if (x25 == 0) goto B33;
         // cmp w8, #1
         if (ArmCondition.LT) goto B21;
-        goto B8;
+        goto B27;
 
-    B7:
-        // cmp w26, w8
+    B25:
+        UnresolvedCall();
+
+    B26:
+        // cmp w8, w9
         if (ArmCondition.GE) goto B21;
 
-    B8:
-        if (x8 == 0) goto B22;
-        if (w8 == 0) goto B7;
+    B27:
+        if (x9 == 0) goto B33;
+        if (w8 == 0) goto B26;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B23;
-        if (x8 == 0) goto B22;
-        if (x0 == 0) goto B22;
+        // cmp w27, w8
+        if (ArmCondition.HS) goto B22;
+        if (x8 == 0) goto B33;
+        if (x0 == 0) goto B33;
         MasterDataManager.GetMasterPracticeTicket(/* … */);
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B23;
-        if (x8 == 0) goto B22;
+        // cmp w27, w8
+        if (ArmCondition.HS) goto B22;
+        if (x8 == 0) goto B33;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x21 == 0) goto B22;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if (x21 == 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B18:
+    B31:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B23;
-        if (x8 == 0) goto B22;
+        // cmp w27, w8
+        if (ArmCondition.HS) goto B22;
+        if (x8 != 0) goto B25;
+
+    B33:
         UnresolvedCall();
-        goto B7;
 
     B21:
         return;
 
     B22:
-        UnresolvedCall();
-
-    B23:
         UnresolvedCall();
     }
 
@@ -289,52 +291,53 @@ class InventoryItemData
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B22;
-        if (x8 == 0) goto B22;
-        if (x25 == 0) goto B22;
+        if (x0 == 0) goto B33;
+        if (x8 == 0) goto B33;
+        if (x25 == 0) goto B33;
         // cmp w8, #1
         if (ArmCondition.LT) goto B21;
-        goto B8;
+        goto B27;
 
-    B7:
-        // cmp w26, w8
+    B25:
+        UnresolvedCall();
+
+    B26:
+        // cmp w8, w9
         if (ArmCondition.GE) goto B21;
 
-    B8:
-        if (x8 == 0) goto B22;
-        if (w8 == 0) goto B7;
+    B27:
+        if (x9 == 0) goto B33;
+        if (w8 == 0) goto B26;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B23;
-        if (x8 == 0) goto B22;
-        if (x0 == 0) goto B22;
+        // cmp w27, w8
+        if (ArmCondition.HS) goto B22;
+        if (x8 == 0) goto B33;
+        if (x0 == 0) goto B33;
         MasterDataManager.GetMasterSkillPracticeTicket(/* … */);
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B23;
-        if (x8 == 0) goto B22;
+        // cmp w27, w8
+        if (ArmCondition.HS) goto B22;
+        if (x8 == 0) goto B33;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x21 == 0) goto B22;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if (x21 == 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B18:
+    B31:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B23;
-        if (x8 == 0) goto B22;
+        // cmp w27, w8
+        if (ArmCondition.HS) goto B22;
+        if (x8 != 0) goto B25;
+
+    B33:
         UnresolvedCall();
-        goto B7;
 
     B21:
         return;
 
     B22:
-        UnresolvedCall();
-
-    B23:
         UnresolvedCall();
     }
 

@@ -22,7 +22,7 @@ class GetMultiLiveComboCutinAPI
 
     public override string Execute(APICore<A, B>.OnAPIEventHandler onCallBackResponse)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,8 +31,8 @@ class GetMultiLiveComboCutinAPI
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
+    B18:
+        if (x1 == 0) goto B9;
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();
@@ -97,7 +97,7 @@ class GetMultiLiveComboCutinAPI
 
     public void Setup(List<PlayerInfo> members)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -107,11 +107,16 @@ class GetMultiLiveComboCutinAPI
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B23;
+    B25:
+        if (x20 == 0) goto B23;
         // cmp w8, #1
         if (ArmCondition.LT) goto B19;
         goto B6;
+
+    B27:
+        UnresolvedCall();
+        System.String.Concat(/* … */);
+        UnresolvedCall();
 
     B5:
         // cmp w21, w8
@@ -130,27 +135,26 @@ class GetMultiLiveComboCutinAPI
         if (w0 == 0) goto B5;
         UnresolvedCall();
         if (x0 == 0) goto B23;
-        if (w8 == 0) goto B24;
+        if (w8 == 0) goto B29;
         UnresolvedCall();
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B29;
         UnresolvedCall();
         System.Int32.ToString(/* … */);
         // cmp w8, #2
-        if (ArmCondition.LS) goto B24;
+        if (ArmCondition.LS) goto B29;
         UnresolvedCall();
         // tst w8, #0xfffffffc
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B29;
         UnresolvedCall();
         // cmp w8, #4
-        if (ArmCondition.LS) goto B24;
+        if (ArmCondition.LS) goto B29;
         UnresolvedCall();
         // cmp w8, #5
-        if (ArmCondition.LS) goto B24;
+        if (ArmCondition.HI) goto B27;
+
+    B29:
         UnresolvedCall();
-        System.String.Concat(/* … */);
-        UnresolvedCall();
-        goto B5;
 
     B19:
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
@@ -165,9 +169,6 @@ class GetMultiLiveComboCutinAPI
         return;
 
     B23:
-        UnresolvedCall();
-
-    B24:
         UnresolvedCall();
     }
 

@@ -10,17 +10,17 @@ class GachaItemExchangeHeaderExtension
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         UserDataManager.add_OnUpdateGachaCeilItem(/* … */);
         UnresolvedCall();
         CallConstructor<Service.GachaItemExchangeDataService>(/* … */);
@@ -32,7 +32,7 @@ class GachaItemExchangeHeaderExtension
 
     private void ExecuteExchange()
     {
-        // Async MoveNext: 1660 bytes, 106 blocks, 38 conditional branches.
+        // Async MoveNext: 1608 bytes, 103 blocks, 35 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.ExchangeShopUtility.UpdateGachaCielCount x1
@@ -44,11 +44,11 @@ class GachaItemExchangeHeaderExtension
         // Async call: Sekai.UserGachaCeilExchangeRequest..ctor x1
         // Async call: Sekai.UserGachaCeilItemExchangeRequest..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1672 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1620 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -65,14 +65,14 @@ class GachaItemExchangeHeaderExtension
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B7;
@@ -84,10 +84,10 @@ class GachaItemExchangeHeaderExtension
 
     private void OnClickDialogOK()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -109,7 +109,7 @@ class GachaItemExchangeHeaderExtension
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         TailCall(Sekai.UserDataManager.remove_OnUpdateGachaCeilItem);
 
     B5:
@@ -188,10 +188,10 @@ class GachaItemExchangeHeaderExtension
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B47;
         UnresolvedCall();
 
-    B26:
+    B47:
         CP.LogUtility.LogError(/* … */);
         if (x0 == 0) goto B45;
 

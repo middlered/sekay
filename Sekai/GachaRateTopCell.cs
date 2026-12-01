@@ -18,14 +18,14 @@ class GachaRateTopCell
 
     public void Setup(GachaRateTopCell.CellData[] cellDatas)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B38;
 
-    B2:
-        if (x21 == 0) goto B7;
+    B36:
+        if (x1 == 0) goto B7;
 
-    B3:
+    B37:
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 != 0) goto B10;
         goto B33;
@@ -43,11 +43,11 @@ class GachaRateTopCell
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B36;
 
-    B6:
+    B38:
         UnresolvedCall();
-        if (x21 != 0) goto B3;
+        if (x1 != 0) goto B37;
 
     B7:
         if (w9 != 0) goto B9;
@@ -106,9 +106,8 @@ class GachaRateTopCell
     B29:
         if (x0 == 0) goto B33;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
-        UnityEngine.GameObject.SetActive(/* … */);
+        GachaRateCell.SetLineActive(/* … */);
         return;
 
     B33:

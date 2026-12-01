@@ -23,8 +23,8 @@ class MysekaiPlayerInfo
     B2:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B4;
-        // cmp x10, x9
-        // cmp x10, x9
+        // cmp x9, x8
+        // cmp x9, x8
         UnresolvedCall();
         return;
 
@@ -136,8 +136,11 @@ class MysekaiPlayerInfo
     B4:
         _ = ScreenManager.Instance;
         System.Int64.Parse(/* … */);
-        if (w8 == 0) goto B15;
-        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+
+    B21:
+        UnresolvedCall();
 
     B6:
         if (w8 != 0) goto B8;
@@ -167,12 +170,9 @@ class MysekaiPlayerInfo
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
 
-    B15:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B16:
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         goto B6;
 
     B17:
@@ -209,23 +209,23 @@ class MysekaiPlayerInfo
         if (w0 == 0) goto B12;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B15;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B17;
 
     B9:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B13;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B17:
         UnresolvedCall();
-        goto B14;
+        goto B18;
 
     B12:
         return;
 
     B13:
 
-    B14:
+    B18:
         TailJumpIndirect(x5);
 
     B15:
@@ -256,7 +256,7 @@ class MysekaiPlayerInfo
         if (x19 == 0) goto B24;
         _ = Mysekai.PlayerAvatarPresenter.UserId;
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
@@ -269,21 +269,21 @@ class MysekaiPlayerInfo
         if (x0 == 0) goto B26;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B27;
-        if (x9 == 0) goto B18;
+        if (x9 == 0) goto B52;
 
     B16:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B16;
 
-    B18:
+    B52:
         UnresolvedCall();
-        goto B20;
+        goto B53;
 
     B19:
 
-    B20:
-        CallIndirect(x8);
+    B53:
+        CallIndirect(x9);
         Mysekai.MysekaiPlayerInfo.Setup(/* … */);
 
     B21:
@@ -371,7 +371,7 @@ class MysekaiPlayerInfo
 
     public void Setup(PlayerAvatarPresenter player, PlayerInfoData data)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -774,10 +774,10 @@ class MysekaiPlayerInfo
         UnresolvedCall();
         CallConstructor<UserProfileHonor>(/* … */);
         if (x8 == 0) goto B39;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B8:
+    B42:
         HonorUtility.Instantiate(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B13;
@@ -801,20 +801,20 @@ class MysekaiPlayerInfo
         if (x8 == 0) goto B39;
         if (w9 == 0) goto B40;
         if (x8 == 0) goto B39;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B21:
+    B44:
         HonorUtility.Instantiate(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B26;
         goto B39;
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B25:
+    B46:
         HonorUtility.InstantiateEmpty(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B39;
@@ -830,18 +830,18 @@ class MysekaiPlayerInfo
         // tst w9, #0xfffffffe
         if (ArmCondition.EQ) goto B40;
         if (x8 == 0) goto B39;
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B34:
+    B48:
         HonorUtility.Instantiate(/* … */);
         goto B38;
 
     B35:
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B37:
+    B50:
         HonorUtility.InstantiateEmpty(/* … */);
 
     B38:

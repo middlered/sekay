@@ -35,7 +35,7 @@ class PlayerNotifyProperty<__Il2CppFullySharedGenericType>
     B6:
         // cmp w8, #0
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         if ((w8 & (1UL << 0)) == 0) goto B15;
 
     B8:
@@ -57,7 +57,7 @@ class PlayerNotifyProperty<__Il2CppFullySharedGenericType>
         if (ArmCondition.NE) goto B19;
         return Result();
 
-    B14:
+    B20:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B8;
 

@@ -57,10 +57,10 @@ class LightIntensityMixer
         // fcmp s0, #0.0
         if (ArmCondition.LS) goto B12;
         UnityEngine.Playables.PlayableExtensions.GetInput<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B63;
         UnresolvedCall();
 
-    B17:
+    B63:
         UnityEngine.Playables.ScriptPlayable<object>.op_Explicit(/* … */);
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
         UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);
@@ -78,7 +78,8 @@ class LightIntensityMixer
         // cmp x26, x9
         if (ArmCondition.GE) goto B12;
         if (x9 == 0) goto B45;
-        if (w8 == 0) goto B35;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B35;
         if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
@@ -86,12 +87,6 @@ class LightIntensityMixer
     B27:
         if (x8 == 0) goto B45;
         goto B29;
-
-    B28:
-
-    B47:
-        // cmp x8, x9
-        if (ArmCondition.LT) goto B20;
 
     B48:
         if (x8 == 0) goto B45;
@@ -117,12 +112,14 @@ class LightIntensityMixer
         // cmp x26, x8
         if (ArmCondition.EQ) goto B20;
 
-    B58:
-        // cmp x12, x8
-        if (ArmCondition.EQ) goto B28;
-        // cmp x26, x13
-        if (ArmCondition.NE) goto B58;
-        goto B47;
+    B66:
+        // cmp x10, x8
+        if (ArmCondition.EQ) goto B48;
+        // cmp x26, x12
+        if (ArmCondition.NE) goto B66;
+        // cmp x8, x9
+        if (ArmCondition.HS) goto B48;
+        goto B20;
 
     B35:
         if (x8 == 0) goto B45;

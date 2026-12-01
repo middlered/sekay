@@ -22,12 +22,13 @@ class NPCAvatarAIController
         if (x1 == 0) goto B7;
         if (x8 == 0) goto B7;
         if (x8 == 0) goto B7;
-        if (x9 == 0) goto B6;
+        if (x9 == 0) goto B9;
         if (x8 == 0) goto B6;
-        // cmp w8, #0
-        return Result();
 
     B6:
+        return Result();
+
+    B9:
         return Result();
 
     B7:
@@ -44,15 +45,13 @@ class NPCAvatarAIController
 
     B4:
         if (x8 == 0) goto B10;
-        if (w9 == 0) goto B7;
-
-    B6:
+        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B12;
+        // cmp w8, #0xe
         return Result();
 
-    B7:
-        if (x8 == 0) goto B10;
-        if (x8 == 0) goto B6;
-        // cmp w8, #0xe
+    B12:
         return Result();
 
     B10:
@@ -82,13 +81,65 @@ class NPCAvatarAIController
         if (x8 == 0) goto B36;
         if (x8 == 0) goto B36;
         if (x8 == 0) goto B36;
-        // cmp w9, #0x10
-        if (ArmCondition.HI) goto B15;
-        TailJumpIndirect(x11);
+        // cmp w8, #8
+        if (ArmCondition.GT) goto B45;
+        // cmp w8, #5
+        if (ArmCondition.LE) goto B50;
+        // cmp w8, #6
+        if (ArmCondition.EQ) goto B8;
+        // cmp w8, #7
+        if (ArmCondition.EQ) goto B10;
+        // cmp w8, #8
+        if (ArmCondition.NE) goto B15;
         UnresolvedCall();
-        goto B30;
+        goto B59;
+
+    B45:
+        // cmp w8, #0xc
+        if (ArmCondition.LE) goto B53;
+        // cmp w8, #0xd
+        if (ArmCondition.EQ) goto B37;
+        // cmp w8, #0xe
+        if (ArmCondition.EQ) goto B57;
+        // cmp w8, #0x14
+        if (ArmCondition.NE) goto B15;
         UnresolvedCall();
-        goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
+        UnresolvedCall();
+
+    B49:
+        UnresolvedCall();
+        goto B59;
+
+    B50:
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B29;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B15;
+        UnresolvedCall();
+        goto B59;
+
+    B53:
+        // cmp w8, #9
+        if (ArmCondition.EQ) goto B56;
+        // cmp w8, #0xc
+        if (ArmCondition.NE) goto B15;
+        UnresolvedCall();
+        goto B59;
+
+    B56:
+        UnresolvedCall();
+        goto B59;
+
+    B8:
+        UnresolvedCall();
+        goto B59;
+
+    B37:
+        UnresolvedCall();
+        goto B59;
+
+    B10:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
@@ -98,13 +149,11 @@ class NPCAvatarAIController
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        goto B30;
+        goto B59;
+
+    B57:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarSubSomeCharacterCommunicationObjective>(/* … */);
-        goto B31;
-        UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarSubSomeCharacterFixtureActionCommunicationWhileDoingWait>(/* … */);
-        goto B31;
+        goto B59;
 
     B15:
         System.Enum.ToString(/* … */);
@@ -129,26 +178,12 @@ class NPCAvatarAIController
         CP.LogUtility.LogError(/* … */);
         if (x0 == 0) goto B36;
         Mysekai.NPCAvatarModel.ForceUpdateObjective(/* … */);
-        UnresolvedCall();
-        CallConstructor<Mysekai.NpcAvatarTalkObjective>(/* … */);
-        goto B31;
-        UnresolvedCall();
-        goto B30;
-        UnresolvedCall();
-        goto B30;
-        UnresolvedCall();
-        goto B30;
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
 
     B29:
         UnresolvedCall();
 
-    B30:
+    B59:
         CallConstructor<Mysekai.NPCObjectiveBase>(/* … */);
-
-    B31:
         return Result();
 
     B32:
@@ -186,35 +221,37 @@ class NPCAvatarAIController
         if (x19 == 0) goto B40;
         if (x0 == 0) goto B40;
         if (x8 == 0) goto B40;
-        if (x9 == 0) goto B8;
-        if (w10 == 0) goto B9;
+        if (x9 == 0) goto B46;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B9;
+        UnresolvedCall();
+        goto B12;
+
+    B46:
+        Mysekai.NPCAvatarModel.ForceUpdateObjective(/* … */);
+        UnresolvedCall();
+        goto B12;
+
+    B9:
+        // cmp w9, #8
+        if (ArmCondition.EQ) goto B11;
+        // cmp w9, #0xd
+        if (ArmCondition.NE) goto B14;
+        UnresolvedCall();
+        CallConstructor<Mysekai.NPCAvatarAfterEditLayoutHighPriorityTalkReactionObjective>(/* … */);
+        return Result();
+
+    B11:
         UnresolvedCall();
 
     B12:
         CallConstructor<Mysekai.NPCObjectiveBase>(/* … */);
         return Result();
 
-    B8:
-        Mysekai.NPCAvatarModel.ForceUpdateObjective(/* … */);
-        UnresolvedCall();
-        CallConstructor<Mysekai.NpcAvatarTalkObjective>(/* … */);
-        return Result();
-
-    B9:
-        // cmp w9, #8
-        if (ArmCondition.EQ) goto B42;
-        // cmp w9, #0xd
-        if (ArmCondition.NE) goto B14;
-        UnresolvedCall();
-        goto B12;
-
-    B42:
-        UnresolvedCall();
-        goto B12;
-
     B14:
         if (x9 == 0) goto B19;
-        if (w9 == 0) goto B19;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B19;
         Mysekai.NPCAvatarAIController.CreateInterruptTalkObjective(/* … */);
         if (x8 == 0) goto B40;
         if (x0 == 0) goto B40;
@@ -239,7 +276,8 @@ class NPCAvatarAIController
         Mysekai.NPCAvatarAIController.IsAfterEditLayoutReaction(/* … */);
         if (w0 == 0) goto B26;
         UnresolvedCall();
-        goto B12;
+        CallConstructor<Mysekai.NPCAvatarAfterEditLayoutReactionObjective>(/* … */);
+        return Result();
 
     B26:
         if (x8 == 0) goto B40;
@@ -247,14 +285,13 @@ class NPCAvatarAIController
         if (x9 == 0) goto B40;
         // cmp w9, #0xb
         if (ArmCondition.NE) goto B31;
-        if (w8 == 0) goto B39;
+        if ((w8 & (1UL << 0)) == 0) goto B39;
 
     B31:
         Mysekai.NPCAvatarAIController.IsAlreadySetSubSomeCharacterWhileDoingWait(/* … */);
         if (w0 == 0) goto B33;
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarSubSomeCharacterFixtureActionCommunicationWhileDoingWait>(/* … */);
-        return Result();
+        goto B12;
 
     B33:
         if (x8 == 0) goto B40;
@@ -284,14 +321,14 @@ class NPCAvatarAIController
 
     private UniTask ExecuteObjectiveAsync(NPCBehaviourReferences reference)
     {
-        // Async MoveNext: 1416 bytes, 92 blocks, 40 conditional branches.
+        // Async MoveNext: 1380 bytes, 89 blocks, 37 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarAIController.TryCancelAndDisposeCurrentObjective x1
         // Async call: Sekai.Mysekai.NPCObjectiveBase.Dispose x1
-        // Generated implementations: 2, 1428 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1392 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -402,7 +439,7 @@ class NPCAvatarAIController
 
     private bool IsSelectableObjective(NPCAvatarAITalkType type, NPCBehaviourReferences references)
     {
-        // Generated implementations: 6, 564 bytes total.
+        // Generated implementations: 6, 560 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -508,24 +545,21 @@ class NPCAvatarAIController
 
     private bool IsTutorialFreeWalkingObjective(NPCBehaviourReferences reference)
     {
-        if (w8 == 0) goto B3;
-        if (w8 != 0) goto B4;
-        goto B10;
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
-        if (w8 == 0) goto B10;
 
-    B4:
+    B14:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x19 == 0) goto B11;
         if (x8 == 0) goto B11;
         if (x8 == 0) goto B11;
         if (x8 == 0) goto B11;
         // cmp w8, #9
-        if (ArmCondition.HI) goto B10;
+        if (ArmCondition.HI) goto B9;
         return Result();
 
-    B10:
+    B9:
         return Result();
 
     B11:
@@ -534,18 +568,18 @@ class NPCAvatarAIController
 
     private UniTask PlayTutorialObjective(NPCBehaviourReferences reference)
     {
-        // Async MoveNext: 4508 bytes, 311 blocks, 121 conditional branches.
+        // Async MoveNext: 4540 bytes, 318 blocks, 129 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarAIController.IsHighPriorityTalkObjective x2
         // Async call: Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateTutorialRandomWalkObjective x1
+        // Async call: Sekai.Mysekai.NPCAvatarAfterEditLayoutHighPriorityTalkReactionObjective..ctor x2
         // Async call: Sekai.Mysekai.NPCAvatarCutSceneObjective..ctor x1
         // Async call: Sekai.Mysekai.NPCAvatarTutorialWaitingObjective..ctor x3
         // Async call: Sekai.Mysekai.NPCObjectiveBase..ctor x2
-        // Async call: Sekai.Mysekai.NpcAvatarTalkObjective..ctor x2
-        // Generated implementations: 2, 4520 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4552 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -556,13 +590,13 @@ class NPCAvatarAIController
 
     private UniTask RestAsync(NPCBehaviourReferences reference)
     {
-        // Async MoveNext: 1080 bytes, 64 blocks, 28 conditional branches.
+        // Async MoveNext: 1036 bytes, 61 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.NPCObjectiveBase..ctor x1
-        // Generated implementations: 2, 1092 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1048 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -585,7 +619,7 @@ class NPCAvatarAIController
         if (x19 == 0) goto B15;
         if (x0 == 0) goto B15;
         Mysekai.NPCAvatarModel.ForceUpdateNoneTalkObjective(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B14;
+        if ((w0 & (1UL << 0)) == 0) goto B17;
         UnresolvedCall();
         CallConstructor<Mysekai.NPCObjectiveBase>(/* … */);
         return Result();
@@ -598,16 +632,16 @@ class NPCAvatarAIController
         if (x19 == 0) goto B15;
         if (x0 == 0) goto B15;
         Mysekai.NPCAvatarModel.ForceUpdateAlreadyReadTalkFixtureTalk(/* … */);
-        goto B14;
+        goto B17;
 
     B11:
         if (x19 == 0) goto B15;
         if (x0 == 0) goto B15;
         Mysekai.NPCAvatarModel.ForceUpdateFixtureCommonTalkObjective(/* … */);
 
-    B14:
+    B17:
         UnresolvedCall();
-        CallConstructor<Mysekai.NpcAvatarTalkObjective>(/* … */);
+        CallConstructor<Mysekai.NPCObjectiveBase>(/* … */);
         return Result();
 
     B15:
@@ -616,7 +650,7 @@ class NPCAvatarAIController
 
     private NPCObjectiveBase SelectObjective(NPCBehaviourReferences npcBehaviourReferences)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -644,7 +678,7 @@ class NPCAvatarAIController
         if (x19 == 0) goto B21;
         if (x0 == 0) goto B21;
         Mysekai.NPCAvatarModel.ForceUpdateGeneralTalkObjective(/* … */);
-        goto B19;
+        goto B22;
 
     B11:
         UnresolvedCall();
@@ -666,9 +700,9 @@ class NPCAvatarAIController
         if (x0 == 0) goto B21;
         Mysekai.NPCAvatarModel.ForceUpdateYetReadTalkFixtureTalk(/* … */);
 
-    B19:
+    B22:
         UnresolvedCall();
-        CallConstructor<Mysekai.NpcAvatarTalkObjective>(/* … */);
+        CallConstructor<Mysekai.NPCObjectiveBase>(/* … */);
         return Result();
 
     B20:
@@ -710,18 +744,18 @@ class NPCAvatarAIController
 
     public UniTaskVoid StartAIAsync(NPCBehaviourReferences reference, CancellationToken disposeCancellationToken)
     {
-        // Async MoveNext: 4476 bytes, 287 blocks, 127 conditional branches.
+        // Async MoveNext: 4128 bytes, 277 blocks, 119 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.NPCAvatarAIController.DecideObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarAIController.SetUp x1
         // Async call: Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateTutorialRandomWalkObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarModel.ForceUpdateObjective x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 2, 4488 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4140 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -739,7 +773,8 @@ class NPCAvatarAIController
     {
         if (x2 == 0) goto B2;
         CallIndirect(x8);
-        if (w8 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
 
     B2:
         if (x8 == 0) goto B7;
@@ -806,13 +841,13 @@ class NPCAvatarAIController
 
     private UniTask TryRest(NPCBehaviourReferences reference)
     {
-        // Async MoveNext: 1400 bytes, 92 blocks, 40 conditional branches.
+        // Async MoveNext: 1356 bytes, 90 blocks, 37 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarAIModel.SetImmediatelyExecuteNextObjective x2
-        // Generated implementations: 2, 1412 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1368 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -823,23 +858,23 @@ class NPCAvatarAIController
 
     private bool WithInTutorial()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return Result();
     }
 
     public string get_CurrentObjectiveName()
     {
-        if (x8 == 0) goto B4;
-        if (x0 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B7;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

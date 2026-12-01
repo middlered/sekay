@@ -60,7 +60,7 @@ class ScreenLayerCustomProfileSelectTemplateLayout
     B2:
         _ = ScreenManager.Instance;
         if (x0 != 0) goto B6;
-        goto B67;
+        goto B74;
 
     B4:
         UnresolvedCall();
@@ -87,7 +87,7 @@ class ScreenLayerCustomProfileSelectTemplateLayout
     B5:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B74;
 
     B6:
         if (x8 == 0) goto B11;
@@ -107,27 +107,27 @@ class ScreenLayerCustomProfileSelectTemplateLayout
         if (x8 == 0) goto B54;
 
     B12:
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B74;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B74;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B67;
-        if (x8 == 0) goto B67;
+        if (x8 == 0) goto B74;
+        if (x8 == 0) goto B74;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x23 == 0) goto B67;
+        if (x23 == 0) goto B74;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B74;
         _ = UnityEngine.Transform.parent;
         if (w8 != 0) goto B20;
         UnresolvedCall();
 
     B20:
         UnityEngine.Object.Instantiate<object>(/* … */);
-        if (x22 == 0) goto B67;
+        if (x22 == 0) goto B74;
         UnresolvedCall();
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B74;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (w8 != 0) goto B24;
         UnresolvedCall();
@@ -135,24 +135,24 @@ class ScreenLayerCustomProfileSelectTemplateLayout
     B24:
         WordingManager.Get(/* … */);
         CustomProfile.ScreenLayerCustomProfileSelectTemplateLayout.GetTemplateLayoutTexture(/* … */);
-        if (x22 == 0) goto B67;
+        if (x22 == 0) goto B74;
         CustomProfile.TemplateLayoutButton.Refresh(/* … */);
-        if (x8 == 0) goto B67;
+        if (x8 == 0) goto B74;
 
     B27:
-        if (x8 == 0) goto B67;
+        if (x8 == 0) goto B74;
         // cmp w27, w8
         if (ArmCondition.GE) goto B40;
-        if (x23 == 0) goto B67;
+        if (x23 == 0) goto B74;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B74;
         _ = UnityEngine.Transform.parent;
         if (w8 != 0) goto B33;
         UnresolvedCall();
 
     B33:
         UnityEngine.Object.Instantiate<object>(/* … */);
-        if (x22 == 0) goto B67;
+        if (x22 == 0) goto B74;
         UnresolvedCall();
         if (w8 != 0) goto B36;
         UnresolvedCall();
@@ -161,39 +161,41 @@ class ScreenLayerCustomProfileSelectTemplateLayout
         WordingManager.Get(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B74;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         CustomProfile.ScreenLayerCustomProfileSelectTemplateLayout.GetTemplateLayoutTexture(/* … */);
-        if (x24 == 0) goto B67;
+        if (x24 == 0) goto B74;
         CustomProfile.TemplateLayoutButton.Refresh(/* … */);
         if (x8 != 0) goto B27;
-        goto B67;
+        goto B74;
 
     B40:
-        if (x22 == 0) goto B67;
+        if (x22 == 0) goto B74;
 
     B42:
         // cmp w21, w8
         if (ArmCondition.GE) goto B49;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B67;
+        if (x22 == 0) goto B74;
         UnresolvedCall();
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B74;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B67;
-        if (x8 == 0) goto B67;
+        if (x8 == 0) goto B74;
+        if (x8 == 0) goto B74;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x23 == 0) goto B67;
+        if (x23 == 0) goto B74;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x22 != 0) goto B42;
-        goto B67;
+
+    B74:
+        UnresolvedCall();
 
     B49:
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B74;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B74;
         UnityEngine.GameObject.SetActive(/* … */);
         goto B62;
 
@@ -242,9 +244,6 @@ class ScreenLayerCustomProfileSelectTemplateLayout
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B58;
         goto B59;
-
-    B67:
-        UnresolvedCall();
     }
 
     protected override void OnExitScene()
@@ -268,7 +267,7 @@ class ScreenLayerCustomProfileSelectTemplateLayout
         if (x0 == 0) goto B10;
         goto B5;
 
-    B4:
+    B11:
         UnityEngine.Object.Destroy(/* … */);
         if (x0 == 0) goto B10;
 
@@ -278,9 +277,9 @@ class ScreenLayerCustomProfileSelectTemplateLayout
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
-        goto B4;
+        goto B11;
 
     B9:
         return;

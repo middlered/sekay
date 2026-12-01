@@ -36,9 +36,6 @@ class ContentListBase
         if (ArmCondition.LT) goto B34;
         goto B10;
 
-    B8:
-        UnresolvedCall();
-
     B9:
         // cmp w23, w8
         if (ArmCondition.GE) goto B34;
@@ -66,39 +63,40 @@ class ContentListBase
         if (x0 == 0) goto B9;
         UnresolvedCall();
         CallConstructor<Mysekai.ContentList.ContentTabViewData>(/* … */);
-        if (x28 != 0) goto B8;
-        goto B33;
+        if (x28 == 0) goto B33;
+        UnresolvedCall();
+        goto B9;
 
     B21:
         // cmp w8, #1
         if (ArmCondition.LT) goto B34;
         goto B24;
 
-    B23:
-        // cmp w22, w8
+    B39:
+        // cmp w25, w8
         if (ArmCondition.GE) goto B34;
 
     B24:
         if (x23 == 0) goto B33;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B39;
         if (w8 == 0) goto B29;
         Mysekai.MysekaiUtility.MatchContentListTypeFixtureTabViewType(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B39;
         goto B30;
 
     B29:
         UnresolvedCall();
         Mysekai.MysekaiUtility.MatchContentListTypeFixtureTabViewType(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B39;
 
     B30:
         _ = ApiData.MasterMysekaiFixtureTabView.HasSubGenre;
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B39;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B33;
         MasterDataManager.GetMysekaiFixtureSubGenre(/* … */);
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B39;
 
     B33:
         UnresolvedCall();
@@ -109,7 +107,7 @@ class ContentListBase
 
     private List<ContentTabViewData> GenerateFixtureTabCellDataList(ContentListType contentListType)
     {
-        // Generated implementations: 3, 276 bytes total.
+        // Generated implementations: 3, 268 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -132,7 +130,7 @@ class ContentListBase
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B35;
         MasterDataManager.GetMysekaiFixtureTabViews(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -150,10 +148,13 @@ class ContentListBase
     B9:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B35;
         // cmp w8, #1
         if (ArmCondition.LT) goto B27;
         goto B13;
+
+    B30:
+        UnresolvedCall();
 
     B12:
         // cmp x28, x8
@@ -163,20 +164,20 @@ class ContentListBase
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         // cmp x28, x8
-        if (ArmCondition.HS) goto B29;
-        if (x23 == 0) goto B28;
+        if (ArmCondition.HS) goto B28;
+        if (x23 == 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
-        if (x8 == 0) goto B28;
-        if (w8 == 0) goto B20;
+        if (x8 == 0) goto B35;
+        if (w9 == 0) goto B33;
         Mysekai.MysekaiUtility.MatchContentListTypeFixtureTabViewType(/* … */);
         if (w0 == 0) goto B12;
         goto B21;
 
-    B20:
+    B33:
         UnresolvedCall();
         Mysekai.MysekaiUtility.MatchContentListTypeFixtureTabViewType(/* … */);
         if (w0 == 0) goto B12;
@@ -184,25 +185,23 @@ class ContentListBase
     B21:
         Mysekai.ContentList.ContentListBase.GenerateFixtureSubTabCellDataList(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B28;
-        if (x0 == 0) goto B28;
+        if (x8 == 0) goto B35;
+        if (x0 == 0) goto B35;
         MasterDataManager.GetMysekaiFixtureMainGenre(/* … */);
-        if (x0 == 0) goto B28;
-        if (x23 == 0) goto B28;
+        if (x0 == 0) goto B35;
+        if (x23 == 0) goto B35;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.ContentList.ContentTabViewData>(/* … */);
-        if (x20 == 0) goto B28;
+        if (x20 != 0) goto B30;
+
+    B35:
         UnresolvedCall();
-        goto B12;
 
     B27:
         return Result();
 
     B28:
-        UnresolvedCall();
-
-    B29:
         UnresolvedCall();
     }
 
@@ -228,7 +227,7 @@ class ContentListBase
         // cmp w8, #1
         if (ArmCondition.LT) goto B17;
 
-    B6:
+    B20:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B18;
@@ -237,7 +236,7 @@ class ContentListBase
 
     B10:
         // cmp x23, x9
-        if (ArmCondition.GE) goto B15;
+        if (ArmCondition.GE) goto B21;
         UnresolvedCall();
         if (x8 != 0) goto B10;
         goto B18;
@@ -247,7 +246,7 @@ class ContentListBase
         // cmp w8, #0
         if (ArmCondition.GT) goto B18;
 
-    B15:
+    B21:
         UnresolvedCall();
         CallConstructor<UI.UIPartsLeftTabListCellBase.ViewData>(/* … */);
         UnresolvedCall();
@@ -257,7 +256,7 @@ class ContentListBase
         if (x19 == 0) goto B18;
         UnresolvedCall();
         // cmp w25, w8
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B20;
 
     B17:
         return Result();
@@ -286,12 +285,13 @@ class ContentListBase
         MasterDataManager.GetMysekaiMaterialTabs(/* … */);
         if (x0 == 0) goto B11;
         // cmp w8, #1
+        if (x19 == 0) goto B18;
         if (ArmCondition.LT) goto B10;
 
-    B6:
+    B15:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B11;
+        if (x23 == 0) goto B11;
         if (x21 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
@@ -300,13 +300,29 @@ class ContentListBase
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x19 == 0) goto B11;
         UnresolvedCall();
-        // cmp w25, w8
-        if (ArmCondition.LT) goto B6;
+        // cmp w26, w8
+        if (ArmCondition.LT) goto B15;
+        goto B10;
+
+    B18:
+        if (ArmCondition.GE) goto B19;
 
     B10:
         return Result();
+
+    B19:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B11;
+        if (x19 == 0) goto B11;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<UI.UIPartsLeftTabListCellBase.ViewData>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B11:
         UnresolvedCall();
@@ -314,17 +330,43 @@ class ContentListBase
 
     protected List<ContentTabViewData> GenerateTabCellDataList(ContentListType contentListType)
     {
+        // cmp w1, #7
+        if (ArmCondition.GT) goto B0;
+        // cmp w1, #5
+        if (ArmCondition.LO) goto B2;
+        // cmp w1, #6
+        if (ArmCondition.EQ) goto B2;
+        // cmp w1, #7
+        if (ArmCondition.NE) goto B3;
+        TailCall(Sekai.Mysekai.ContentList.ContentListBase.GenerateMaterialTabCellDataList);
+
+    B0:
         // cmp w1, #0x15
-        if (ArmCondition.HI) goto B3;
-        TailJumpIndirect(x10);
+        if (ArmCondition.HI) goto B15;
+        // tst w8, #0x3c00
+        if (ArmCondition.NE) goto B2;
+        // tst w8, w9
+        if (ArmCondition.EQ) goto B14;
+
+    B2:
         TailCall(Sekai.Mysekai.ContentList.ContentListBase.GenerateFixtureTabCellDataList);
+
+    B14:
+        // cmp w1, #0xf
+        if (ArmCondition.EQ) goto B2;
+
+    B15:
+        // cmp w1, #8
+        if (ArmCondition.EQ) goto B4;
+        // cmp w1, #9
+        if (ArmCondition.NE) goto B3;
+        TailCall(Sekai.Mysekai.ContentList.ContentListBase.GenerateToolTabCellDataList);
 
     B3:
         return Result();
+
+    B4:
         TailCall(Sekai.Mysekai.ContentList.ContentListBase.GenerateItemTabCellDataList);
-        TailCall(Sekai.Mysekai.ContentList.ContentListBase.GenerateToolTabCellDataList);
-        TailCall(Sekai.Mysekai.ContentList.ContentListBase.GenerateFixtureTabCellDataList);
-        TailCall(Sekai.Mysekai.ContentList.ContentListBase.GenerateMaterialTabCellDataList);
     }
 
     private List<ContentTabViewData> GenerateToolTabCellDataList()
@@ -347,12 +389,13 @@ class ContentListBase
         MasterDataManager.GetMysekaiToolTabs(/* … */);
         if (x0 == 0) goto B11;
         // cmp w8, #1
+        if (x19 == 0) goto B18;
         if (ArmCondition.LT) goto B10;
 
-    B6:
+    B15:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B11;
+        if (x23 == 0) goto B11;
         if (x21 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
@@ -361,13 +404,29 @@ class ContentListBase
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x19 == 0) goto B11;
         UnresolvedCall();
-        // cmp w25, w8
-        if (ArmCondition.LT) goto B6;
+        // cmp w26, w8
+        if (ArmCondition.LT) goto B15;
+        goto B10;
+
+    B18:
+        if (ArmCondition.GE) goto B19;
 
     B10:
         return Result();
+
+    B19:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B11;
+        if (x19 == 0) goto B11;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<UI.UIPartsLeftTabListCellBase.ViewData>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B11:
         UnresolvedCall();
@@ -385,10 +444,10 @@ class ContentListBase
 
     public virtual float GetHorizontalSpacing()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -447,42 +506,42 @@ class ContentListBase
 
     protected virtual void OnCreateCell(ListViewItem item, int listIndex)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public virtual void OnExcuteAllCell(Action<ListViewItem, int> onExcuteAllCell, bool isSetFirstIndex = true)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.OnExcuteAllCell);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public virtual void OnExcutePickCell(int index, Action<ListViewItem, int> onExcutePickCell)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.OnExcutePickCell);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public virtual void ReCreateViewItem(int columCount)
     {
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         // cmp w8, w1
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         return;
 
-    B3:
+    B7:
         TailCall(Sekai.UI.ListView.CreateViewItem);
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

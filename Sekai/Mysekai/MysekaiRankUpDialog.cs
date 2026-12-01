@@ -5,13 +5,13 @@ class MysekaiRankUpDialog
 {
     static MysekaiRankUpDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
@@ -30,10 +30,10 @@ class MysekaiRankUpDialog
 
     private void DisableCloseButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -75,29 +75,29 @@ class MysekaiRankUpDialog
 
     private void EnableCloseButton()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void HideFxRoot()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected override void OnFinishOpenAnimation()
     {
         DialogBase.OnFinishOpenAnimation(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -108,7 +108,7 @@ class MysekaiRankUpDialog
 
     private UniTask PlayAnimationAsync()
     {
-        // Async MoveNext: 2232 bytes, 135 blocks, 57 conditional branches.
+        // Async MoveNext: 2192 bytes, 133 blocks, 54 conditional branches.
         // Async call: Coffee.UIExtensions.UIParticle.Play x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
@@ -118,11 +118,11 @@ class MysekaiRankUpDialog
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
-        // Generated implementations: 2, 2244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2204 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -363,10 +363,10 @@ class MysekaiRankUpDialog
 
     private void ShowFxRoot()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

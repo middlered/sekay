@@ -86,14 +86,14 @@ class ScreenLayerFriendInvite
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
         UnresolvedCall();
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
-        if (x21 == 0) goto B24;
+        if (x23 == 0) goto B24;
         TailCall(Sekai.AssetBundleManager.StartBundleListDownload);
 
     B21:
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B23:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -182,10 +182,10 @@ class ScreenLayerFriendInvite
         if (x20 == 0) goto B13;
         // cmp w8, #1
         if (ArmCondition.NE) goto B12;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B11:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -243,7 +243,7 @@ class ScreenLayerFriendInvite
 
     private UniTask SetupContent()
     {
-        // Async MoveNext: 1920 bytes, 117 blocks, 43 conditional branches.
+        // Async MoveNext: 1884 bytes, 114 blocks, 40 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AssetBundleLoader.GetFullAssetName x1
@@ -262,11 +262,11 @@ class ScreenLayerFriendInvite
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.Instantiate<object> x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 4, 1956 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1920 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -10,24 +10,21 @@ class HonorFilterDialog.FilterData
 
     public bool IsChanged(HonorFilterDialog.FilterData target)
     {
-        // cmp w8, #0
-        // tst x1, #0xff
-        if ((w8 & (1UL << 0)) == 0) goto B2;
+        // cmp w9, w8
+        if (ArmCondition.EQ) goto B5;
         return Result();
 
-    B2:
-        // cmp w8, #0
-        // tst x1, #0xff00
+    B5:
         return Result();
     }
 
     public bool IsFiltering()
     {
-        if (w8 == 0) goto B2;
-        // cmp w8, #0
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         return Result();
 
-    B2:
+    B5:
         return Result();
     }
 

@@ -16,22 +16,22 @@ class LobbyMonitor
 
     private void LoopPlay(float soundLength)
     {
-        // Async MoveNext: 1388 bytes, 87 blocks, 32 conditional branches.
+        // Async MoveNext: 1356 bytes, 86 blocks, 30 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.Movie.MovieManager.Play x1
         // Async call: Sekai.Movie.MovieManager.SetSeekPosition x1
         // Async call: Sekai.Movie.MovieManager.Stop x1
         // Async call: Sekai.SoundDefine.GetLobbyScreenMusicCueName x1
         // Async call: Sekai.SoundManager.PlayVirtualLive3DBGM x1
-        // Async call: System.Object..ctor x1
+        // Async call: Sekai.SuperVirtualLive.LobbyMonitor.<LoopWait>d__13..ctor x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 1400 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1368 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -41,15 +41,19 @@ class LobbyMonitor
 
     private IEnumerator LoopWait(float soundLength, float startTime = 0)
     {
-        // Generated implementations: 6, 508 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 360 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SuperVirtualLive.LobbyMonitor.<LoopWait>d__13>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void OnApplicationPause(bool pause)
@@ -96,7 +100,7 @@ class LobbyMonitor
 
     public void Setup(LobbyMonitorData monitorData, LobbyCamera camera)
     {
-        // Async MoveNext: 6040 bytes, 380 blocks, 133 conditional branches.
+        // Async MoveNext: 5824 bytes, 369 blocks, 126 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x12
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -114,12 +118,13 @@ class LobbyMonitor
         // Async call: Sekai.SoundManager.GetCueLength x1
         // Async call: Sekai.SoundManager.LoadSoundBundle x1
         // Async call: Sekai.SoundManager.PlayVirtualLive3DBGM x1
+        // Async call: Sekai.SuperVirtualLive.LobbyMonitor.LoopWait x1
+        // Async call: Sekai.SuperVirtualLive.LobbyMonitor.<>c__DisplayClass12_0..ctor x1
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x2
         // Async call: Sekai.TimeUtility.TimestampToSec x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Int32.ToString x2
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>.get_Value x1
-        // Async call: System.Object..ctor x2
         // Async call: System.String.Format x1
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType> x1
@@ -137,11 +142,11 @@ class LobbyMonitor
         // Async call: UnityEngine.Resources.Load<object> x1
         // Async call: UnityEngine.Shader.Find x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 3, 6084 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 5864 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -153,14 +158,15 @@ class LobbyMonitor
 
     private void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B38;
-        if (w8 == 0) goto B9;
-        if (w8 == 0) goto B10;
+    B40:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B38;
+        if (w8 == 0) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
     B5:
         if (w8 == 0) goto B11;
@@ -173,9 +179,9 @@ class LobbyMonitor
         if (w0 != 0) goto B13;
         goto B38;
 
-    B9:
+    B42:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B10:
         UnresolvedCall();
@@ -191,8 +197,8 @@ class LobbyMonitor
         if (w0 == 0) goto B38;
 
     B13:
-        if (w8 == 0) goto B18;
-        if (w8 == 0) goto B19;
+        if (w8 == 0) goto B44;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
 
     B15:
         if (w8 == 0) goto B20;
@@ -201,9 +207,9 @@ class LobbyMonitor
         if (x8 != 0) goto B21;
         goto B39;
 
-    B18:
+    B44:
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
 
     B19:
         UnresolvedCall();
@@ -225,8 +231,8 @@ class LobbyMonitor
         if (w0 == 0) goto B38;
 
     B25:
-        if (w8 == 0) goto B30;
-        if (w8 == 0) goto B31;
+        if (w8 == 0) goto B46;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
 
     B27:
         if (w8 == 0) goto B32;
@@ -235,9 +241,9 @@ class LobbyMonitor
         if (x8 != 0) goto B33;
         goto B39;
 
-    B30:
+    B46:
         UnresolvedCall();
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
 
     B31:
         UnresolvedCall();

@@ -108,7 +108,7 @@ class UIPartsGroupCardBonusDetail
 
     private void SetupAvatarAccessoryUIParts(ResourceBoxDetail[] cardExtraResources)
     {
-        // Generated implementations: 1, 60 bytes total.
+        // Generated implementations: 1, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -171,7 +171,7 @@ class UIPartsGroupCardBonusDetail
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B27;
         UnityEngine.GameObject.SetActive(/* … */);
-        // cmp w23, w22
+        // cmp w24, w22
         if (ArmCondition.NE) goto B20;
 
     B26:

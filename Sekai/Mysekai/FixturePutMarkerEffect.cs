@@ -122,11 +122,11 @@ class FixturePutMarkerEffect
         UnityEngine.Transform.set_position(/* … */);
         if (x0 == 0) goto B13;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B8:
-        if (x22 == 0) goto B13;
+    B16:
+        if (x0 == 0) goto B13;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B13;
         _ = UnityEngine.GameObject.transform;
@@ -153,10 +153,10 @@ class FixturePutMarkerEffect
         // Async call: UnityEngine.Object.Instantiate<object> x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Generated implementations: 2, 1584 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -167,12 +167,12 @@ class FixturePutMarkerEffect
 
     public UniTask ShowEffect(Vector3Int gridSize, Vector3 position, string effectName)
     {
-        // Async MoveNext: 1236 bytes, 68 blocks, 30 conditional branches.
+        // Async MoveNext: 1196 bytes, 65 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.FixturePutMarkerEffect.SetEffect x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

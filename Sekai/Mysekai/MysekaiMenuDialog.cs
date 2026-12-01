@@ -15,11 +15,11 @@ class MysekaiMenuDialog
 
     protected override void CloseProcess()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         CallIndirect(x9);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -107,22 +107,19 @@ class MysekaiMenuDialog
         if (x0 == 0) goto B20;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B20;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B22;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B22:
         UnresolvedCall();
-        goto B15;
-
-    B14:
-
-    B15:
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (w8 != 0) goto B17;
+
+    B16:
         UnresolvedCall();
 
     B17:
@@ -132,6 +129,11 @@ class MysekaiMenuDialog
 
     B19:
         TailJumpIndirect(x2);
+
+    B23:
+        CallIndirect(x9);
+        if (w8 != 0) goto B17;
+        goto B16;
 
     B20:
         UnresolvedCall();
@@ -165,22 +167,19 @@ class MysekaiMenuDialog
         if (x0 == 0) goto B20;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B20;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B22;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B22:
         UnresolvedCall();
-        goto B15;
-
-    B14:
-
-    B15:
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (w8 != 0) goto B17;
+
+    B16:
         UnresolvedCall();
 
     B17:
@@ -190,6 +189,11 @@ class MysekaiMenuDialog
 
     B19:
         TailJumpIndirect(x2);
+
+    B23:
+        CallIndirect(x9);
+        if (w8 != 0) goto B17;
+        goto B16;
 
     B20:
         UnresolvedCall();
@@ -295,21 +299,21 @@ class MysekaiMenuDialog
         if (x0 == 0) goto B13;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B13;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B15;
 
     B7:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B10;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B15:
         UnresolvedCall();
-        goto B11;
+        goto B16;
 
     B10:
 
-    B11:
-        CallIndirect(x8);
+    B16:
+        CallIndirect(x9);
 
     B12:
         TailJumpIndirect(x2);
@@ -352,21 +356,21 @@ class MysekaiMenuDialog
         if (x0 == 0) goto B15;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B15;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B17;
 
     B9:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B12;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B17:
         UnresolvedCall();
-        goto B13;
+        goto B18;
 
     B12:
 
-    B13:
-        CallIndirect(x8);
+    B18:
+        CallIndirect(x9);
 
     B14:
         TailJumpIndirect(x2);
@@ -399,21 +403,21 @@ class MysekaiMenuDialog
         if (x0 == 0) goto B41;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B41;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B43;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B44;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B43:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x20 != 0) goto B13;
         goto B41;
 
-    B12:
-        CallIndirect(x8);
+    B44:
+        CallIndirect(x9);
         if (x20 == 0) goto B41;
 
     B13:
@@ -460,21 +464,21 @@ class MysekaiMenuDialog
         if (x0 == 0) goto B41;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B41;
-        if (x9 == 0) goto B37;
+        if (x9 == 0) goto B46;
 
     B35:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B38;
         if (ArmCondition.NE) goto B35;
 
-    B37:
+    B46:
         UnresolvedCall();
-        goto B39;
+        goto B47;
 
     B38:
 
-    B39:
-        CallIndirect(x8);
+    B47:
+        CallIndirect(x9);
 
     B40:
         TailJumpIndirect(x2);
@@ -490,7 +494,7 @@ class MysekaiMenuDialog
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B9;
         goto B8;
 
     B4:
@@ -505,11 +509,11 @@ class MysekaiMenuDialog
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
 
-    B6:
+    B9:
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x21 == 0) goto B8;
         Mysekai.MysekaiRecoverBoostStaminaDialog.Setup(/* … */);
         TailJumpIndirect(x2);
 
@@ -519,97 +523,97 @@ class MysekaiMenuDialog
 
     private void SetAvatarChangeButtonState(bool state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetChestButtonImage(bool state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetChestButtonState(bool state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetCrystalShopButtonState(bool state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetExchangeButtonState(bool state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetMysekaiButtonState(bool state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetPhotoAlbumButtonState(bool state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetPhotoButtonState(bool state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetSettingButtonState(bool state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetSketchButtonState(bool state)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask Setup(MysekaiMenuDialog.ViewData viewData)
     {
-        // Async MoveNext: 1716 bytes, 99 blocks, 36 conditional branches.
+        // Async MoveNext: 1632 bytes, 95 blocks, 32 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x4
         // Async call: Sekai.Mysekai.GameStateManager.HasContext x1
@@ -630,11 +634,11 @@ class MysekaiMenuDialog
         // Async call: Sekai.Mysekai.MysekaiMenuDialog.UpdateStaminaGateView x1
         // Async call: System.Action..ctor x4
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 2, 1728 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1644 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -839,7 +843,7 @@ class MysekaiMenuDialog
 
     private void SetupRawImage()
     {
-        // Generated implementations: 9, 288 bytes total.
+        // Generated implementations: 9, 252 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -908,12 +912,12 @@ class MysekaiMenuDialog
     B7:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -922,12 +926,12 @@ class MysekaiMenuDialog
     B13:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -945,12 +949,12 @@ class MysekaiMenuDialog
     B21:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B61:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -1013,26 +1017,26 @@ class MysekaiMenuDialog
 
     B46:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
 
-    B55:
+    B62:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B58;
+        if (ArmCondition.NE) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B30;
         UnresolvedCall();
 
-    B58:
+    B65:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1085,7 +1089,7 @@ class MysekaiMenuDialog
 
     private void TransitionToOutGame()
     {
-        // Generated implementations: 1, 172 bytes total.
+        // Generated implementations: 1, 168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1097,7 +1101,7 @@ class MysekaiMenuDialog
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return;
 
     B5:
@@ -1136,17 +1140,21 @@ class MysekaiMenuDialog
 
     private void UpdateStaminaGateView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B16;
+
+    B14:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B10;
 
-    B5:
+    B15:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B14;
+
+    B16:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;

@@ -6,9 +6,9 @@ class MysekaiBirthdayPartyUtility
     public static bool IsFixtureBirthdayCutSceneActive(int fixtureId)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B12;
 
-    B2:
+    B11:
         Mysekai.MysekaiFixtureUtility.IsBirthDayCutSceneFixture(/* … */);
         if (w0 != 0) goto B6;
         goto B9;
@@ -16,9 +16,9 @@ class MysekaiBirthdayPartyUtility
     B4:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B11;
 
-    B5:
+    B12:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsBirthDayCutSceneFixture(/* … */);
         if (w0 == 0) goto B9;
@@ -142,9 +142,9 @@ class MysekaiBirthdayPartyUtility
     public static bool IsWithinBirthdayTimeByFixtureId(int fixtureId)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B16;
 
-    B2:
+    B15:
         Mysekai.MysekaiFixtureUtility.IsBirthDayCutSceneFixture(/* … */);
         if (w0 != 0) goto B6;
         goto B13;
@@ -153,9 +153,9 @@ class MysekaiBirthdayPartyUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B5:
+    B16:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsBirthDayCutSceneFixture(/* … */);
         if (w0 == 0) goto B13;

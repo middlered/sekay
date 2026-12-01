@@ -20,10 +20,10 @@ class SwipeTrail
 
     private void Update()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_position);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

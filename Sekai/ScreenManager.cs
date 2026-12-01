@@ -39,7 +39,7 @@ class ScreenManager
 
     public ScreenManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -52,11 +52,11 @@ class ScreenManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -109,9 +109,21 @@ class ScreenManager
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B22;
         _ = UnityEngine.GameObject.activeSelf;
-        if ((w0 & (1UL << 0)) == 0) goto B17;
+        if ((w0 & (1UL << 0)) != 0) goto B25;
+        ScreenLayerArea.Play(/* … */);
+
+    B25:
         ScreenManager.IsActiveScreen(/* … */);
-        if (w0 != 0) goto B18;
+        if (w0 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        UnresolvedCall();
+        CallConstructor<ScreenManager.<RemoveScreenCore>d__128>(/* … */);
+        if (x23 == 0) goto B22;
+        UnresolvedCall();
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
 
     B11:
         if (w20 == 0) goto B16;
@@ -128,30 +140,13 @@ class ScreenManager
     B16:
         return;
 
-    B17:
-        ScreenLayerArea.Play(/* … */);
-        ScreenManager.IsActiveScreen(/* … */);
-        if (w0 == 0) goto B11;
-
-    B18:
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
-        if (w20 != 0) goto B12;
-        goto B16;
-
     B22:
         UnresolvedCall();
     }
 
     public void AddEffectOverlayLayer()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         ScreenManager.GetUICamera(/* … */);
         if (w8 == 0) goto B5;
 
@@ -163,7 +158,7 @@ class ScreenManager
         _ = UnityEngine.Camera.cullingMask;
         TailCall(UnityEngine.Camera.set_cullingMask);
 
-    B4:
+    B9:
         UnresolvedCall();
         ScreenManager.GetUICamera(/* … */);
         if (w8 != 0) goto B2;
@@ -268,14 +263,14 @@ class ScreenManager
 
     public UniTask AddScreenWithoutHeaderSetting(MenuScreenType screenType, ScreenLayer.BootArgBase bootArg, CancellationToken ct)
     {
-        // Async MoveNext: 1112 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 1068 bytes, 60 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 2, 1124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -305,16 +300,16 @@ class ScreenManager
 
     public void AddToUICameraStack(Camera camera, int priority)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenCameraStack.AddToStack);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B109;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -350,13 +345,13 @@ class ScreenManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B109:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B110;
         UnresolvedCall();
 
-    B4:
+    B110:
         ScreenManager.LoadEntryScreenLayers(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -399,15 +394,15 @@ class ScreenManager
     B11:
         if (x0 == 0) goto B86;
         APIExecutor.SetupInstance(/* … */);
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B113;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B16;
-        goto B30;
+        goto B120;
 
-    B15:
+    B113:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B30;
+        if (w0 == 0) goto B120;
 
     B16:
         if (x8 == 0) goto B86;
@@ -418,46 +413,53 @@ class ScreenManager
 
     B19:
         if (x0 == 0) goto B86;
-        // cmp w23, w8
-        if (ArmCondition.GE) goto B30;
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B120;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (w8 == 0) goto B24;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B18;
-        goto B25;
+        goto B116;
 
     B24:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B18;
 
-    B25:
-        if (x24 == 0) goto B86;
+    B116:
+        if (x22 == 0) goto B86;
         if (x0 == 0) goto B86;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<ScreenLayerState>(/* … */);
+        if (x23 == 0) goto B86;
         UnresolvedCall();
         if (x0 == 0) goto B86;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B18;
 
-    B30:
-        if (w8 != 0) goto B32;
-        UnresolvedCall();
-
-    B32:
+    B120:
+        if (w9 == 0) goto B124;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B34;
-        UnresolvedCall();
+        if (w9 == 0) goto B125;
 
-    B34:
+    B122:
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B35;
+        goto B86;
+
+    B124:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B122;
+
+    B125:
+        UnresolvedCall();
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B86;
+
+    B35:
         System.Array.GetEnumerator(/* … */);
         if (x0 == 0) goto B87;
         goto B38;
@@ -522,29 +524,29 @@ class ScreenManager
     B61:
         UnresolvedCall();
         if (x0 == 0) goto B69;
-        if (x9 == 0) goto B66;
+        if (x9 == 0) goto B127;
 
     B64:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B67;
         if (ArmCondition.NE) goto B64;
 
-    B66:
+    B127:
         UnresolvedCall();
-        goto B68;
+        goto B128;
 
     B67:
 
-    B68:
-        CallIndirect(x8);
+    B128:
+        CallIndirect(x9);
 
     B69:
         if (x21 != 0) goto B94;
-        // cmp w20, #9
-        if (ArmCondition.EQ) goto B72;
-        if (w20 != 0) goto B85;
+        // cmp w23, #9
+        if (ArmCondition.EQ) goto B131;
+        if (w23 != 0) goto B85;
 
-    B72:
+    B131:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B86;
@@ -557,18 +559,18 @@ class ScreenManager
         if (w8 == 0) goto B76;
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B77;
-        goto B79;
+        goto B132;
 
     B76:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B79;
+        if ((w0 & (1UL << 0)) == 0) goto B132;
 
     B77:
         if (x0 == 0) goto B86;
         ScreenCameraStack.SetBaseCamera(/* … */);
 
-    B79:
+    B132:
         UnresolvedCall();
         CallConstructor<CP.LimitedStack<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -624,26 +626,26 @@ class ScreenManager
 
     B94:
         UnresolvedCall();
-        goto B105;
-        goto B105;
-        goto B105;
-        goto B105;
-        goto B105;
-        goto B105;
-        goto B105;
-        goto B105;
-        goto B105;
-        goto B105;
-        goto B105;
+        goto B133;
+        goto B133;
+        goto B133;
+        goto B133;
+        goto B133;
+        goto B133;
+        goto B133;
+        goto B133;
+        goto B133;
+        goto B133;
+        goto B133;
 
-    B105:
+    B133:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B108;
+        if (ArmCondition.NE) goto B135;
         UnresolvedCall();
         UnresolvedCall();
         goto B61;
 
-    B108:
+    B135:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -737,13 +739,11 @@ class ScreenManager
 
     public bool CanTapByDisplayLayerType(DisplayLayerType layer)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         ScreenManager.GetLayerObject(/* … */);
         if (w8 == 0) goto B6;
+
+    B3:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
 
@@ -751,6 +751,12 @@ class ScreenManager
 
     B5:
         return Result();
+
+    B17:
+        UnresolvedCall();
+        UnresolvedCall();
+        ScreenManager.GetLayerObject(/* … */);
+        if (w8 != 0) goto B3;
 
     B6:
         UnresolvedCall();
@@ -828,7 +834,7 @@ class ScreenManager
         if (x8 != 0) goto B19;
         if (x8 == 0) goto B15;
         if (x8 == 0) goto B24;
-        // cmp w8, w23
+        // cmp w8, w21
         if (ArmCondition.NE) goto B16;
         System.Enum.ToString(/* … */);
         System.String.Concat(/* … */);
@@ -857,10 +863,10 @@ class ScreenManager
     B16:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B18:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -926,11 +932,11 @@ class ScreenManager
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1037,12 +1043,12 @@ class ScreenManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1054,42 +1060,20 @@ class ScreenManager
         if (x20 == 0) goto B26;
         if (w8 != 0) goto B4;
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B19;
-        goto B20;
+        goto B38;
 
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B15:
+    B36:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B17:
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
+        CallConstructor<ChainDialogPlayer>(/* … */);
         if (x0 == 0) goto B27;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if (x20 == 0) goto B27;
 
-    B19:
-        UnresolvedCall();
-
-    B20:
-        if (x19 == 0) goto B27;
-        UnresolvedCall();
-        if (w0 == 0) goto B24;
-        // cmp w2, #1
-        if (ArmCondition.LT) goto B25;
-        System.Array.Clear(/* … */);
-        goto B25;
-
-    B24:
-
-    B25:
+    B38:
+        ChainDialogPlayer.Initialize(/* … */);
         return Result();
 
     B26:
@@ -1106,7 +1090,7 @@ class ScreenManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B15;
+        if (x20 == 0) goto B36;
         UnresolvedCall();
 
     B32:
@@ -1129,17 +1113,17 @@ class ScreenManager
 
     private UniTask DequeueBlur()
     {
-        // Async MoveNext: 1412 bytes, 82 blocks, 34 conditional branches.
+        // Async MoveNext: 1344 bytes, 78 blocks, 31 conditional branches.
         // Async call: System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue x1
         // Async call: System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Peek x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
-        // Generated implementations: 2, 1424 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1356 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1175,10 +1159,10 @@ class ScreenManager
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
     B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1189,16 +1173,16 @@ class ScreenManager
 
     private UniTask DisableBlurAsync()
     {
-        // Async MoveNext: 1200 bytes, 82 blocks, 37 conditional branches.
+        // Async MoveNext: 1040 bytes, 71 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitForEndOfFrame x1
         // Async call: Sekai.ScreenManager.EnableRenderArea x1
         // Async call: Sekai.ScreenManager.SetUICameraCullingMask x1
-        // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 2, 1212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: Sekai.UIBlurLayerManager.Disable x1
+        // Generated implementations: 2, 1052 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1425,10 +1409,10 @@ class ScreenManager
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B29;
         if (x8 == 0) goto B26;
         // cmp w8, #0
-        if (ArmCondition.GT) goto B25;
+        if (ArmCondition.GT) goto B29;
         if (x19 == 0) goto B26;
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
@@ -1446,11 +1430,11 @@ class ScreenManager
         UnresolvedCall();
         CallIndirect(x8);
         if (w0 != 0) goto B16;
-        goto B25;
+        goto B29;
 
     B15:
         CallIndirect(x8);
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B29;
 
     B16:
         if (w8 != 0) goto B18;
@@ -1465,17 +1449,17 @@ class ScreenManager
     B21:
 
     B22:
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B24:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B25:
+    B29:
         ScreenManager.EnableBlur(/* … */);
         return;
 
@@ -1485,11 +1469,11 @@ class ScreenManager
 
     public void EnableRenderArea(bool isRendering)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -1582,13 +1566,13 @@ class ScreenManager
 
     private void EnableTapScreenCore(string key, CanvasGroup canvasGroup, Object commandObject)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         ScreenManager.GetDisableCommandMap(/* … */);
         if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
@@ -1649,19 +1633,23 @@ class ScreenManager
 
     public void EnableTapScreenForce(DisplayLayerType layer)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         ScreenManager.GetLayerObject(/* … */);
         if (w8 == 0) goto B5;
+
+    B3:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B4:
         return;
+
+    B17:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        ScreenManager.GetLayerObject(/* … */);
+        if (w8 != 0) goto B3;
 
     B5:
         UnresolvedCall();
@@ -1706,10 +1694,10 @@ class ScreenManager
         if (x8 == 0) goto B9;
         // cmp w8, #1
         if (ArmCondition.NE) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1725,18 +1713,22 @@ class ScreenManager
 
     public bool ExistsDialog(DisplayLayerType layerType = (DisplayLayerType)4)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         ScreenManager.GetLayerObject(/* … */);
         if (w8 == 0) goto B5;
+
+    B3:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B4:
         return Result();
+
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        ScreenManager.GetLayerObject(/* … */);
+        if (w8 != 0) goto B3;
 
     B5:
         UnresolvedCall();
@@ -1778,12 +1770,12 @@ class ScreenManager
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1844,7 +1836,7 @@ class ScreenManager
 
     private IEnumerator ExitScreen(ScreenLayerState layer, bool executeOnWillExit, bool isForward = true, bool isClearBootDataOnExitCancel = false)
     {
-        // Generated implementations: 6, 680 bytes total.
+        // Generated implementations: 6, 688 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1858,25 +1850,25 @@ class ScreenManager
 
     public void FadeIn(Color color, float delay, float duration, Action onFinish)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ColorFader.Play);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void FadeIn(float delay, float duration, Action onFinish)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ColorFader.Play);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void FadeInLayer(DisplayLayerType layer, float delay, float duration, Action onFinish)
     {
-        // Generated implementations: 3, 76 bytes total.
+        // Generated implementations: 3, 68 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1967,7 +1959,7 @@ class ScreenManager
 
     public UniTask FadeOutAsync(float duration, CancellationToken token)
     {
-        // Async MoveNext: 2020 bytes, 128 blocks, 54 conditional branches.
+        // Async MoveNext: 1972 bytes, 125 blocks, 50 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.ColorFader.Set x1
@@ -1977,11 +1969,11 @@ class ScreenManager
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 2032 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1984 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1992,7 +1984,7 @@ class ScreenManager
 
     public void FadeOutLayer(DisplayLayerType layer, float delay, float duration, Action onFinish)
     {
-        // Generated implementations: 3, 76 bytes total.
+        // Generated implementations: 3, 68 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2196,46 +2188,60 @@ class ScreenManager
 
     public DialogBase GetActiveDialog(string dialogName, DisplayLayerType layerType = (DisplayLayerType)4)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B18;
         ScreenManager.GetLayerObject(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w8 == 0) goto B19;
 
-    B4:
+    B16:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        if (x20 == 0) goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B5;
+        goto B22;
+
+    B18:
+        UnresolvedCall();
+        UnresolvedCall();
+        ScreenManager.GetLayerObject(/* … */);
+        if (w8 != 0) goto B16;
+
+    B19:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B22;
+
+    B5:
+        if (x20 == 0) goto B8;
         _ = UnityEngine.GameObject.transform;
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B8;
         UnityEngine.Transform.Find(/* … */);
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
+        if (w8 == 0) goto B23;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        if (x19 == 0) goto B13;
-        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
 
-    B12:
+    B22:
         return Result();
 
-    B13:
+    B23:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B22;
+
+    B10:
+        if (x19 == 0) goto B8;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+
+    B8:
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__GetActiveDialog_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, const MethodInfo_1CCEEF4* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__GetActiveDialog_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, const MethodInfo_43D4C24* method) // Native signature
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B15;
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B15;
         UnresolvedCall();
 
-    B3:
+    B15:
         ScreenManager.GetLayerObject(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -2261,18 +2267,22 @@ class ScreenManager
 
     public DialogBase[] GetActiveDialogs(DisplayLayerType layerType = (DisplayLayerType)4)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         ScreenManager.GetLayerObject(/* … */);
         if (w8 == 0) goto B5;
+
+    B3:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B4:
         return Result();
+
+    B12:
+        UnresolvedCall();
+        UnresolvedCall();
+        ScreenManager.GetLayerObject(/* … */);
+        if (w8 != 0) goto B3;
 
     B5:
         UnresolvedCall();
@@ -2289,14 +2299,14 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    System_Object_array* Sekai_ScreenManager__GetActiveDialogs_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, const MethodInfo_1CCEFDC* method) // Native signature
+    System_Object_array* Sekai_ScreenManager__GetActiveDialogs_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, const MethodInfo_43D4D18* method) // Native signature
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B13;
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B13;
         UnresolvedCall();
 
-    B3:
+    B13:
         ScreenManager.GetLayerObject(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
@@ -2390,10 +2400,10 @@ class ScreenManager
         if (x0 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Object.GetType(/* … */);
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B13:
+    B26:
         System.Type.GetTypeFromHandle(/* … */);
         System.Type.op_Equality(/* … */);
         if (w0 == 0) goto B20;
@@ -2443,14 +2453,14 @@ class ScreenManager
 
     public MenuScreenType GetCurrentUIScreenType()
     {
-        if (x8 == 0) goto B3;
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B8;
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -2628,11 +2638,11 @@ class ScreenManager
 
     public int GetLoadingScreenHoldingCount()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -2656,11 +2666,11 @@ class ScreenManager
 
     public ScreenLayerLoading.DownloadStatus GetLoadingScreenState()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -2684,14 +2694,14 @@ class ScreenManager
 
     public MenuScreenType GetNextUIScreenType()
     {
-        if (x8 == 0) goto B3;
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B8;
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -2720,14 +2730,14 @@ class ScreenManager
 
     public MenuScreenType GetPrevUIScreenType()
     {
-        if (x8 == 0) goto B3;
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B8;
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -2835,7 +2845,7 @@ class ScreenManager
 
     public void HideBackground(Action<CrossFader.FinishedStatus> onFinished, bool isPlayArea = true)
     {
-        // Generated implementations: 1, 244 bytes total.
+        // Generated implementations: 1, 248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2854,7 +2864,7 @@ class ScreenManager
         ScreenManager.HideBackgroundDisableBlur(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B9;
+        if (x23 == 0) goto B9;
         ScreenLayerBackground.HideBackground(/* … */);
 
     B6:
@@ -2890,11 +2900,11 @@ class ScreenManager
 
     private void HideCommonBgParticle()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -2916,7 +2926,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__InstantiateDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, UnityEngine_Transform_o* parent, const MethodInfo_1CCF820* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__InstantiateDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, UnityEngine_Transform_o* parent, const MethodInfo_43D5598* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -2934,38 +2944,50 @@ class ScreenManager
         UnityEngine.Resources.Load(/* … */);
         if (x0 == 0) goto B5;
         // cmp x8, x1
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B16;
 
     B5:
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
+        if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B9;
+        goto B11;
+
+    B8:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B11;
+
+    B9:
         CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
+        if (w8 == 0) goto B12;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+
+    B11:
+        goto B15;
+
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B15;
-        DialogBase.add_OnOpen(/* … */);
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B11;
 
     B13:
-        return Result();
-
-    B14:
         UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B17;
+        DialogBase.add_OnOpen(/* … */);
 
     B15:
+        return Result();
+
+    B16:
+        UnresolvedCall();
+
+    B17:
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__InstantiateDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, int32_t layerType, const MethodInfo_1CCF54C* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__InstantiateDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, int32_t layerType, const MethodInfo_43D529C* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -2974,7 +2996,7 @@ class ScreenManager
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B21;
 
     B2:
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -2985,58 +3007,70 @@ class ScreenManager
     B4:
         UnresolvedCall();
         CallConstructor<ScreenManager.<>c__DisplayClass180_0<object>>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x21 == 0) goto B23;
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         System.String.Concat(/* … */);
         UnityEngine.Resources.Load(/* … */);
         if (x0 == 0) goto B7;
         // cmp x8, x1
-        if (ArmCondition.NE) goto B22;
+        if (ArmCondition.NE) goto B24;
 
     B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
+        if (w8 == 0) goto B10;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w0 & (1UL << 0)) == 0) goto B11;
+        goto B14;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B14;
+
+    B11:
         ScreenManager.GetLayerObject(/* … */);
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B23;
         _ = UnityEngine.GameObject.transform;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
+        if (w9 == 0) goto B15;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w0 & (1UL << 0)) == 0) goto B16;
+
+    B14:
+        goto B20;
+
+    B15:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B14;
+
+    B16:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B21;
+        if (x23 == 0) goto B23;
         DialogBase.add_OnOpenPreprocess(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B21;
+        if (x23 == 0) goto B23;
         DialogBase.add_OnOpen(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B21;
+        if (x20 == 0) goto B23;
         DialogBase.add_OnClose(/* … */);
 
-    B18:
+    B20:
         return Result();
 
-    B19:
+    B21:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B3;
         goto B4;
 
-    B21:
+    B23:
         UnresolvedCall();
 
-    B22:
+    B24:
         UnresolvedCall();
     }
 
@@ -3078,18 +3112,18 @@ class ScreenManager
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x0 == 0) goto B47;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
 
-    B16:
-        if (x22 == 0) goto B47;
+    B50:
+        if (x0 == 0) goto B47;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
 
-    B19:
-        if (x22 == 0) goto B47;
+    B53:
+        if (x0 == 0) goto B47;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B47;
         _ = UnityEngine.Object.name;
@@ -3116,10 +3150,10 @@ class ScreenManager
         UnresolvedCall();
 
     B28:
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B56;
         UnresolvedCall();
 
-    B30:
+    B56:
         CP.LogUtility.LogError(/* … */);
         goto B46;
 
@@ -3138,7 +3172,8 @@ class ScreenManager
 
     B35:
         if (x8 == 0) goto B47;
-        if (w8 == 0) goto B45;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B45;
         if (x8 == 0) goto B47;
         if (w8 == 0) goto B41;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -3206,17 +3241,21 @@ class ScreenManager
 
     public bool IsActiveDialog(string dialogName, DisplayLayerType layerType = (DisplayLayerType)4)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         ScreenManager.GetLayerObject(/* … */);
         if (w8 == 0) goto B5;
+
+    B3:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B4:
         return Result();
+
+    B14:
+        UnresolvedCall();
+        ScreenManager.GetLayerObject(/* … */);
+        if (w8 != 0) goto B3;
 
     B5:
         UnresolvedCall();
@@ -3224,32 +3263,32 @@ class ScreenManager
         if ((w0 & (1UL << 0)) != 0) goto B4;
 
     B6:
-        if (x20 == 0) goto B11;
+        if (x20 == 0) goto B9;
         _ = UnityEngine.GameObject.transform;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         UnityEngine.Transform.Find(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B10:
+    B17:
         UnityEngine.Object.op_Equality(/* … */);
         return Result();
 
-    B11:
+    B9:
         UnresolvedCall();
     }
 
-    bool Sekai_ScreenManager__IsActiveDialog_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, const MethodInfo_1CCF9EC* method) // Native signature
+    bool Sekai_ScreenManager__IsActiveDialog_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, const MethodInfo_43D5788* method) // Native signature
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B63;
         UnresolvedCall();
 
-    B3:
+    B63:
         ScreenManager.GetLayerObject(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
@@ -3324,21 +3363,21 @@ class ScreenManager
     B34:
         UnresolvedCall();
         if (x0 == 0) goto B42;
-        if (x9 == 0) goto B39;
+        if (x9 == 0) goto B65;
 
     B37:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B40;
         if (ArmCondition.NE) goto B37;
 
-    B39:
+    B65:
         UnresolvedCall();
-        goto B41;
+        goto B66;
 
     B40:
 
-    B41:
-        CallIndirect(x8);
+    B66:
+        CallIndirect(x9);
 
     B42:
         if (x19 != 0) goto B50;
@@ -3453,10 +3492,10 @@ class ScreenManager
         if (x0 == 0) goto B10;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B10;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B8:
+    B13:
         UnityEngine.Object.op_Equality(/* … */);
 
     B9:
@@ -3490,7 +3529,7 @@ class ScreenManager
 
     private static ScreenLayerDataList LoadEntryScreenLayers()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3502,19 +3541,20 @@ class ScreenManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B40:
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 == 0) goto B13;
+        if (w8 != 0) goto B42;
+        UnresolvedCall();
+
+    B42:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-
-    B4:
         System.String.Concat(/* … */);
-        if (x8 == 0) goto B35;
-        if ((w8 & (1UL << 0)) == 0) goto B36;
+        if (x8 == 0) goto B49;
+        if ((w8 & (1UL << 0)) == 0) goto B50;
 
     B6:
-        if (w8 == 0) goto B37;
+        if (w8 == 0) goto B51;
 
     B7:
         if ((w8 & (1UL << 0)) != 0) goto B9;
@@ -3531,11 +3571,6 @@ class ScreenManager
 
     B12:
         return Result();
-
-    B13:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B4;
 
     B14:
         if (x20 == 0) goto B39;
@@ -3555,58 +3590,55 @@ class ScreenManager
         if (w8 == 0) goto B23;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B18;
-        goto B24;
+        goto B45;
 
     B23:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B18;
 
-    B24:
+    B45:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B30;
-        if ((w8 & (1UL << 0)) == 0) goto B31;
+        if (x8 == 0) goto B35;
+        if ((w8 & (1UL << 0)) == 0) goto B36;
 
     B26:
-        if (w8 == 0) goto B32;
+        if (w8 == 0) goto B37;
 
-    B27:
-        if ((w8 & (1UL << 0)) == 0) goto B33;
+    B46:
+        if ((w8 & (1UL << 0)) != 0) goto B48;
 
-    B28:
+    B47:
+        UnresolvedCall();
+
+    B48:
         if (w8 != 0) goto B17;
-        goto B34;
-
-    B30:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B26;
-
-    B31:
-        UnresolvedCall();
-        if (w8 != 0) goto B27;
-
-    B32:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B28;
-
-    B33:
-        UnresolvedCall();
-        if (w8 != 0) goto B17;
-
-    B34:
         UnresolvedCall();
         goto B17;
 
     B35:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
 
     B36:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B46;
 
     B37:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B47;
+        goto B48;
+
+    B49:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+
+    B50:
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+
+    B51:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B8;
         goto B9;
@@ -3663,10 +3695,10 @@ class ScreenManager
 
     private void OnDestroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         if (x0 == 0) goto B4;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
 
@@ -3693,30 +3725,32 @@ class ScreenManager
     private void OnOpenedDialog()
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B5;
-        // cmn w21, #1
-        if (ArmCondition.EQ) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if (ArmCondition.NE) goto B11;
+        // cmn w19, #1
+        if (ArmCondition.EQ) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B5:
+    B10:
+
+    B11:
         return;
     }
 
     public void PauseArea()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -3744,11 +3778,11 @@ class ScreenManager
 
     public void PlayArea()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -3802,7 +3836,7 @@ class ScreenManager
 
     private IEnumerator PopUIScreen(bool isWaitExitAnimation = true)
     {
-        // Generated implementations: 6, 1476 bytes total.
+        // Generated implementations: 6, 1604 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -3966,10 +4000,13 @@ class ScreenManager
         if (x22 == 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 != 0) goto B19;
+        if (x8 == 0) goto B4;
+        return;
+
+    B4:
         if (x8 == 0) goto B15;
         if (x8 == 0) goto B24;
-        // cmp w8, w23
+        // cmp w8, w21
         if (ArmCondition.NE) goto B16;
         if (x8 == 0) goto B20;
         if ((w8 & (1UL << 0)) == 0) goto B21;
@@ -3984,10 +4021,10 @@ class ScreenManager
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B14:
+    B29:
         TailCall(CP.LogUtility.LogError);
 
     B15:
@@ -3995,18 +4032,16 @@ class ScreenManager
     B16:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B18:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-
-    B19:
         return;
 
     B20:
@@ -4071,7 +4106,7 @@ class ScreenManager
 
     private IEnumerator RebuildUIScreenCore(MenuScreenType screenType, Action<ScreenLayer> onFinished, bool isFoward = true, bool isClearBootDataOnExitCancel = false)
     {
-        // Generated implementations: 6, 1004 bytes total.
+        // Generated implementations: 6, 1012 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -4085,11 +4120,11 @@ class ScreenManager
 
     public void ReleaseAssetRemovingScreen(Object holdObject)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -4113,11 +4148,11 @@ class ScreenManager
 
     public void ReleaseLoadingScreen(Object holdObject)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -4141,11 +4176,11 @@ class ScreenManager
 
     public void ReleaseLoadingScreenForce()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -4169,11 +4204,11 @@ class ScreenManager
 
     public void ReleaseNetworkIndicatorScreen(Object holdObject)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -4197,11 +4232,11 @@ class ScreenManager
 
     public void ReleaseNetworkIndicatorScreenForce()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -4324,7 +4359,7 @@ class ScreenManager
 
     public void RemoveEffectOverlayLayer()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
         ScreenManager.GetUICamera(/* … */);
         if (w8 == 0) goto B5;
 
@@ -4336,7 +4371,7 @@ class ScreenManager
         _ = UnityEngine.Camera.cullingMask;
         TailCall(UnityEngine.Camera.set_cullingMask);
 
-    B4:
+    B9:
         UnresolvedCall();
         ScreenManager.GetUICamera(/* … */);
         if (w8 != 0) goto B2;
@@ -4352,26 +4387,30 @@ class ScreenManager
 
     public void RemoveScreen(MenuScreenType screenType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenManager.<RemoveScreenCore>d__128>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B5:
+        UnresolvedCall();
     }
 
     public UniTask RemoveScreenAsync(MenuScreenType screenType, CancellationToken ct)
     {
-        // Async MoveNext: 1084 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 1052 bytes, 62 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask x1
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 2, 1096 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: Sekai.ScreenManager.<RemoveScreenCoroutine>d__102..ctor x1
+        // Generated implementations: 2, 1064 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4382,28 +4421,36 @@ class ScreenManager
 
     private IEnumerator RemoveScreenCore(MenuScreenType screenType, bool isForward = true, bool isClearBootDataOnExitCancel = false)
     {
-        // Generated implementations: 6, 836 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 764 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenManager.<RemoveScreenCore>d__128>(/* … */);
+        if (x23 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public IEnumerator RemoveScreenCoroutine(MenuScreenType screenType)
     {
-        // Generated implementations: 6, 356 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 280 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenManager.<RemoveScreenCoroutine>d__102>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void RemoveTarget(ScreenManager.BlurLayerTarget target)
@@ -4445,7 +4492,7 @@ class ScreenManager
 
     private void SetAllLayerCanvasGroup(bool interactable, bool blockRaycasts = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4453,18 +4500,16 @@ class ScreenManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B52:
+        if (w8 == 0) goto B57;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B58;
 
-    B6:
+    B54:
         System.Enum.GetValues(/* … */);
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B59;
+
+    B7:
         System.Array.GetEnumerator(/* … */);
 
     B8:
@@ -4512,22 +4557,35 @@ class ScreenManager
         UnresolvedCall();
         if (x0 == 0) goto B34;
 
-    B27:
-        if (x9 == 0) goto B31;
+    B55:
+        if (x9 == 0) goto B56;
 
     B29:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B29;
 
-    B31:
+    B56:
         UnresolvedCall();
-        goto B33;
+        goto B60;
+
+    B57:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B54;
+
+    B58:
+        UnresolvedCall();
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B7;
+
+    B59:
+        UnresolvedCall();
 
     B32:
 
-    B33:
-        CallIndirect(x8);
+    B60:
+        CallIndirect(x9);
 
     B34:
         if (x19 != 0) goto B42;
@@ -4550,27 +4608,24 @@ class ScreenManager
 
     B40:
 
-    B41:
-        UnresolvedCall();
-
     B42:
         UnresolvedCall();
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B47:
+    B61:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B27;
+        if (x0 != 0) goto B55;
         goto B34;
 
-    B51:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4586,33 +4641,31 @@ class ScreenManager
         if (x8 == 0) goto B15;
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B17;
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B7:
+    B16:
         UnityEngine.Object.op_Inequality(/* … */);
-        // cmp w0, #0
-        goto B10;
+        if (x0 == 0) goto B15;
+        ScreenCameraStack.SetBaseCamera(/* … */);
+        if (w22 == 0) goto B12;
+        if (x0 == 0) goto B15;
+        TailCall(Sekai.ScreenCameraStack.AddToStack);
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B5;
 
-    B9:
-
-    B10:
+    B17:
         if (x0 == 0) goto B15;
-        ScreenCameraStack.SetBaseCamera(/* … */);
-        if (w22 == 0) goto B13;
+        TailCall(Sekai.ScreenCameraStack.SetBaseCamera);
+
+    B12:
         return;
-
-    B13:
-        if (x0 == 0) goto B15;
-        TailCall(Sekai.ScreenCameraStack.AddToStack);
 
     B15:
         UnresolvedCall();
@@ -4620,7 +4673,7 @@ class ScreenManager
 
     private UniTask SetBlur(ScreenManager.BlurLayerTarget target, CancellationTokenSource cts, ScreenManager.BlurStackDirection dir = (ScreenManager.BlurStackDirection)0)
     {
-        // Async MoveNext: 3068 bytes, 213 blocks, 87 conditional branches.
+        // Async MoveNext: 2864 bytes, 206 blocks, 81 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AreaController.get_IsRenderArea x1
@@ -4631,11 +4684,11 @@ class ScreenManager
         // Async call: System.Threading.CancellationTokenSource.get_Token x4
         // Async call: UnityEngine.Behaviour.get_enabled x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 3120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2912 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4647,7 +4700,7 @@ class ScreenManager
     private void SetBlurCore(ScreenManager.BlurLayerTarget target, ScreenManager.BlurStackDirection dir = (ScreenManager.BlurStackDirection)0)
     {
         // Generated implementations: 3, 452 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B144;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4668,10 +4721,10 @@ class ScreenManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B144:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B123;
+        if (x22 == 0) goto B123;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -4703,7 +4756,7 @@ class ScreenManager
     B17:
         UnresolvedCall();
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B29;
+        if ((w0 & (1UL << 0)) == 0) goto B150;
 
     B18:
         if (x23 == 0) goto B36;
@@ -4712,33 +4765,29 @@ class ScreenManager
         ScreenManager.GetLayerObject(/* … */);
         if (x0 == 0) goto B123;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x25 == 0) goto B123;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if (x0 == 0) goto B123;
+        UIBlurLayerManager.SetCanvas(/* … */);
+        if (w8 != 0) goto B147;
         UnresolvedCall();
 
-    B23:
-        Extensions.ComponentExtensions.CopyFrom<object>(/* … */);
-        if (w8 != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
+    B147:
         ScreenManager.SetLayer(/* … */);
         ScreenManager.EnableBlur(/* … */);
-        // cmp w22, #1
+        // cmp w21, #1
         if (ArmCondition.NE) goto B52;
-        if (x20 == 0) goto B123;
-        goto B54;
+        if (x20 != 0) goto B153;
+        goto B123;
 
     B28:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) != 0) goto B18;
 
-    B29:
+    B150:
         if (w8 != 0) goto B31;
         UnresolvedCall();
 
     B31:
-        if (x24 != 0) goto B35;
+        if (x24 != 0) goto B151;
         if (w9 != 0) goto B34;
         UnresolvedCall();
 
@@ -4747,7 +4796,7 @@ class ScreenManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B35:
+    B151:
         ImprovedLinq.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x23 != 0) goto B19;
 
@@ -4758,12 +4807,12 @@ class ScreenManager
     B38:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B48;
-        if ((w9 & (1UL << 0)) != 0) goto B42;
+        if ((w9 & (1UL << 0)) != 0) goto B152;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B43;
         goto B44;
 
-    B42:
+    B152:
         if ((w9 & (1UL << 0)) != 0) goto B44;
 
     B43:
@@ -4797,18 +4846,18 @@ class ScreenManager
     B52:
         if (x20 == 0) goto B123;
 
-    B54:
+    B153:
         UnresolvedCall();
         if (x8 == 0) goto B123;
         ScreenManager.GetLayerObject(/* … */);
         if (x0 == 0) goto B123;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x22 == 0) goto B123;
-        if ((w8 & (1UL << 0)) != 0) goto B59;
+        if ((w8 & (1UL << 0)) != 0) goto B155;
         UnresolvedCall();
 
-    B59:
-        if (x22 == 0) goto B123;
+    B155:
+        if (x23 == 0) goto B123;
         if (x9 == 0) goto B64;
 
     B62:
@@ -4819,15 +4868,15 @@ class ScreenManager
     B64:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w0 != 0) goto B67;
+        if (w0 != 0) goto B157;
         goto B107;
 
     B66:
         CallIndirect(x8);
         if (w0 == 0) goto B107;
 
-    B67:
-        if (x23 != 0) goto B69;
+    B157:
+        if (x24 != 0) goto B69;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -4835,24 +4884,24 @@ class ScreenManager
     B69:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B123;
-        if (x9 == 0) goto B74;
+        if (x9 == 0) goto B159;
 
     B72:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B75;
         if (ArmCondition.NE) goto B72;
 
-    B74:
+    B159:
         UnresolvedCall();
-        goto B76;
+        goto B160;
 
     B75:
 
-    B76:
-        CallIndirect(x8);
+    B160:
+        CallIndirect(x9);
 
-    B77:
-        if (x24 == 0) goto B124;
+    B161:
+        if (x25 == 0) goto B124;
         if (x9 == 0) goto B82;
 
     B80:
@@ -4868,8 +4917,8 @@ class ScreenManager
 
     B84:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B96;
-        if (x24 == 0) goto B125;
+        if ((w0 & (1UL << 0)) == 0) goto B163;
+        if (x25 == 0) goto B125;
         if (x9 == 0) goto B90;
 
     B88:
@@ -4893,12 +4942,12 @@ class ScreenManager
     B95:
         Extensions.GameObjectExtensions.RemoveComponentIfExists<object>(/* … */);
         Extensions.GameObjectExtensions.RemoveComponentIfExists<object>(/* … */);
-        goto B77;
+        goto B161;
 
-    B96:
-        if (x23 == 0) goto B104;
+    B163:
 
-    B97:
+    B164:
+        if (x24 == 0) goto B165;
         if (x9 == 0) goto B101;
 
     B99:
@@ -4915,11 +4964,11 @@ class ScreenManager
     B103:
         CallIndirect(x8);
 
-    B104:
-        if (x22 != 0) goto B128;
-        // cmp w24, #0x11
+    B165:
+        if (x23 != 0) goto B128;
+        // cmp w22, #0x11
         if (ArmCondition.EQ) goto B112;
-        if (w24 != 0) goto B121;
+        if (w22 != 0) goto B121;
 
     B107:
         UnresolvedCall();
@@ -4992,8 +5041,7 @@ class ScreenManager
         if (ArmCondition.NE) goto B138;
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 != 0) goto B97;
-        goto B104;
+        goto B164;
 
     B138:
         UnresolvedCall();
@@ -5080,18 +5128,22 @@ class ScreenManager
 
     public void SetLayerCanvasGroup(DisplayLayerType layer, bool interactable, bool blockRaycasts = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B16;
         ScreenManager.GetLayerObject(/* … */);
         if (w8 == 0) goto B5;
+
+    B3:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B4:
         return;
+
+    B16:
+        UnresolvedCall();
+        UnresolvedCall();
+        ScreenManager.GetLayerObject(/* … */);
+        if (w8 != 0) goto B3;
 
     B5:
         UnresolvedCall();
@@ -5123,22 +5175,23 @@ class ScreenManager
 
     public void SetScreenCoverDirect(Color color)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ColorFader.Set);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask SetUIBlurCaptureMode(UIBlurLayerManager.Mode mode)
     {
-        // Async MoveNext: 1204 bytes, 71 blocks, 31 conditional branches.
+        // Async MoveNext: 1040 bytes, 66 blocks, 27 conditional branches.
+        // Async call: Sekai.ScreenManager.SetUIBlurCaptureModeCore x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1216 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1052 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5148,7 +5201,7 @@ class ScreenManager
 
     private UniTask SetUIBlurCaptureModeCore(UIBlurLayerManager.Mode mode)
     {
-        // Async MoveNext: 1800 bytes, 122 blocks, 54 conditional branches.
+        // Async MoveNext: 1760 bytes, 118 blocks, 50 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitForEndOfFrame x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ScreenManager.EnableRenderArea x2
@@ -5156,11 +5209,11 @@ class ScreenManager
         // Async call: Sekai.UIBlurLayerManager.Enable x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Behaviour.get_enabled x2
-        // Generated implementations: 3, 1956 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1812 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5208,7 +5261,7 @@ class ScreenManager
     B11:
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B15;
+        if ((w0 & (1UL << 0)) == 0) goto B17;
 
     B13:
         return;
@@ -5218,7 +5271,7 @@ class ScreenManager
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
 
-    B15:
+    B17:
         _ = UnityEngine.Component.transform;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         TailCall(Unresolved);
@@ -5307,7 +5360,7 @@ class ScreenManager
         TailCall(Unresolved);
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show1ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_1CCFD64* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show1ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_43D5B0C* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5334,7 +5387,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show1ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_1CCFE7C* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show1ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_43D5C30* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5360,7 +5413,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show1ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* titleKey, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_1CCFF88* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show1ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* titleKey, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_43D5D48* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5386,7 +5439,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_Action_o* onClickOK, System_Action_o* onClickCancel, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_1CD01AC* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_Action_o* onClickOK, System_Action_o* onClickCancel, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_43D5F84* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5413,7 +5466,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_String_o* cancelButtonLabelKey, System_Action_o* onClickOK, System_Action_o* onClickCancel, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_1CD02E4* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_String_o* cancelButtonLabelKey, System_Action_o* onClickOK, System_Action_o* onClickCancel, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_43D60C8* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5439,7 +5492,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* titleKey, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_String_o* cancelButtonLabelKey, System_Action_o* onClickOK, System_Action_o* onClickCancel, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_1CD040C* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* titleKey, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_String_o* cancelButtonLabelKey, System_Action_o* onClickOK, System_Action_o* onClickCancel, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_43D61FC* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5465,7 +5518,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, const MethodInfo_1CD0098* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, const MethodInfo_43D5E64* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5732,11 +5785,11 @@ class ScreenManager
 
     private void ShowCommonBgParticle()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -5760,7 +5813,7 @@ class ScreenManager
 
     public void ShowConfirmPlayLoginStoryDialog(MasterSpecialStoryEpisode masterSpecialStoryEpisode, int lastOpenedSpecialStoryCellViewDataId, Action<MasterSpecialStoryEpisode> setMasterSpecialStoryEpisodeCallback, Action<int> showNewsDialogCallback)
     {
-        // Generated implementations: 2, 108 bytes total.
+        // Generated implementations: 2, 104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -5790,12 +5843,12 @@ class ScreenManager
 
     public T ShowDialog<T>(DialogType dialogType, DisplayLayerType layerType = (DisplayLayerType)4, DialogSize dialogSize = (DialogSize)3, bool allowCloseExternal = true)
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B13;
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B13;
         UnresolvedCall();
 
-    B3:
+    B13:
         ScreenManager.InstantiateDialog<object>(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -5930,7 +5983,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__ShowMultiButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_Collections_Generic_Dictionary_string__Action__o* actionDic, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_1CD0624* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__ShowMultiButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_Collections_Generic_Dictionary_string__Action__o* actionDic, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_43D6430* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5956,7 +6009,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__ShowMultiButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* messageBodyKey, System_Collections_Generic_Dictionary_string__string__o* labelKeyDic, System_Collections_Generic_Dictionary_string__Action__o* actionDic, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_1CD0720* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__ShowMultiButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* messageBodyKey, System_Collections_Generic_Dictionary_string__string__o* labelKeyDic, System_Collections_Generic_Dictionary_string__Action__o* actionDic, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_43D6538* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -6018,23 +6071,23 @@ class ScreenManager
 
     public void ShowOutOfPeriodPlayLoginStoryDialog(Action onClickOKCallback)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         return;
     }
 
     public T ShowSubWindowDialog<T>(string messageBody, Action onClose, bool allowCloseExternal = true, DialogType dialogType = (DialogType)242, DisplayLayerType layerType = (DisplayLayerType)4)
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B13;
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B13;
         UnresolvedCall();
 
-    B3:
+    B13:
         ScreenManager.InstantiateDialog<object>(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -6065,14 +6118,14 @@ class ScreenManager
 
     public void SwitchNetworkIndicatorDisplayType(ScreenLayerNetworkIndicator.DisplayType displayType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         ScreenManager.IsActiveScreen(/* … */);
         if (w0 == 0) goto B7;
         ScreenManager.GetLayerComponent<object>(/* … */);
@@ -6086,7 +6139,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    bool Sekai_ScreenManager__TryGetActiveDialog_object_ (Sekai_ScreenManager_o* __this, Il2CppObject** dialog, const MethodInfo_1CD0928* method) // Native signature
+    bool Sekai_ScreenManager__TryGetActiveDialog_object_ (Sekai_ScreenManager_o* __this, Il2CppObject** dialog, const MethodInfo_43D6754* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -6103,7 +6156,7 @@ class ScreenManager
         TailCall(UnityEngine.Object.op_Inequality);
     }
 
-    bool Sekai_ScreenManager__TryGetActiveDialog_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, Il2CppObject** dialog, const MethodInfo_1CD09C4* method) // Native signature
+    bool Sekai_ScreenManager__TryGetActiveDialog_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, Il2CppObject** dialog, const MethodInfo_43D67F8* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -6216,13 +6269,13 @@ class ScreenManager
         if (w0 != 0) goto B11;
 
     B3:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B5:
+    B20:
         UnresolvedCall();
-        if (w8 == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
@@ -6247,12 +6300,12 @@ class ScreenManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B21:
         _ = UnityEngine.Device.Screen.width;
         _ = UnityEngine.Device.Screen.height;
         goto B16;
 
-    B13:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -6398,10 +6451,10 @@ class ScreenManager
 
     public bool get_IsPlayFading()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ColorFader.get_IsPlayFading);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -6418,10 +6471,10 @@ class ScreenManager
 
     public Camera get_RenderCamera()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Canvas.get_worldCamera);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

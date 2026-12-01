@@ -5,10 +5,10 @@ class RenderColorLUTMixer
 {
     static RenderColorLUTMixer()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         return Result();
     }
 
@@ -19,22 +19,22 @@ class RenderColorLUTMixer
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B46;
+        if (w9 == 0) goto B47;
 
-    B2:
+    B45:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B42;
 
-    B4:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B45;
 
-    B5:
+    B47:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B42;
@@ -69,7 +69,7 @@ class RenderColorLUTMixer
         if ((w0 & (1UL << 0)) != 0) goto B10;
         UnityEngine.Playables.PlayableExtensions.GetInputWeight<__Il2CppFullySharedGenericStructType>(/* … */);
         if (x23 == 0) goto B43;
-        // fcmp s0, #0.0
+        // fcmp s1, #0.0
         if (ArmCondition.HI) goto B10;
         // cmp w28, #1
         if (ArmCondition.EQ) goto B32;
@@ -78,7 +78,8 @@ class RenderColorLUTMixer
         if (x0 == 0) goto B43;
         UnresolvedCall();
         if (x26 == 0) goto B43;
-        if (w8 == 0) goto B35;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B35;
         if (w8 != 0) goto B28;
         UnresolvedCall();
 

@@ -83,9 +83,9 @@ class CharacterSelectCellTapEffect
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B11;
 
-    B3:
+    B10:
         return;
 
     B4:
@@ -98,13 +98,13 @@ class CharacterSelectCellTapEffect
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B10;
 
-    B6:
-        if (x0 == 0) goto B8;
+    B11:
+        if (x0 == 0) goto B12;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B8:
+    B12:
         CallIndirect(x9);
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         UnresolvedCall();

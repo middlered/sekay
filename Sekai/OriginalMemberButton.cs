@@ -74,22 +74,22 @@ class OriginalMemberButton
         UnresolvedCall();
         if (x0 == 0) goto B34;
 
-    B27:
-        if (x9 == 0) goto B31;
+    B52:
+        if (x9 == 0) goto B53;
 
     B29:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B29;
 
-    B31:
+    B53:
         UnresolvedCall();
-        goto B33;
+        goto B54;
 
     B32:
 
-    B33:
-        CallIndirect(x8);
+    B54:
+        CallIndirect(x9);
 
     B34:
         if (x19 != 0) goto B42;
@@ -117,22 +117,22 @@ class OriginalMemberButton
 
     B42:
         UnresolvedCall();
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
 
-    B47:
+    B55:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B27;
+        if (x0 != 0) goto B52;
         goto B34;
 
-    B51:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -178,12 +178,12 @@ class OriginalMemberButton
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -234,26 +234,26 @@ class OriginalMemberButton
 
     B31:
         UnresolvedCall();
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
 
-    B40:
+    B45:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B22;
         UnresolvedCall();
 
-    B43:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

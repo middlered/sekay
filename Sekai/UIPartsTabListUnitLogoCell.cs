@@ -44,19 +44,19 @@ class UIPartsTabListUnitLogoCell
         UnityEngine.GameObject.SetActive(/* … */);
 
     B7:
-        if ((w8 & (1UL << 0)) == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+        if (w9 == 0) goto B27;
 
-    B9:
+    B25:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
         goto B18;
 
-    B11:
+    B26:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B25;
 
-    B12:
+    B27:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B18;
@@ -65,21 +65,21 @@ class UIPartsTabListUnitLogoCell
         if (x0 == 0) goto B23;
         _ = UnityEngine.GameObject.activeSelf;
         if (w0 == 0) goto B18;
-        if ((w8 & (1UL << 0)) == 0) goto B19;
-        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
+        if (w9 == 0) goto B31;
 
-    B17:
+    B29:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
 
     B18:
         return;
 
-    B19:
+    B30:
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B29;
 
-    B20:
+    B31:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B18;
@@ -94,10 +94,10 @@ class UIPartsTabListUnitLogoCell
 
     public void ChangeTouchEnable(bool isEnable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Selectable.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -141,7 +141,7 @@ class UIPartsTabListUnitLogoCell
     public void SetLock(int releaseConditionId)
     {
         ReleaseConditionUtility.IsClear(/* … */);
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B2;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B2:
@@ -150,11 +150,11 @@ class UIPartsTabListUnitLogoCell
 
     public override void Setup(UIPartsTabListCellBase.ViewData data, Action<UIPartsTabListCellBase.ViewData> onSelect)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
         UIPartsTabListCellBase.Setup(/* … */);
         if (x20 == 0) goto B30;
         // cmp w10, w9
@@ -216,7 +216,6 @@ class UIPartsTabListUnitLogoCell
 
     B28:
         if (x0 == 0) goto B30;
-        // cmp w21, #0
         TailCall(UnityEngine.GameObject.SetActive);
 
     B30:
@@ -228,10 +227,10 @@ class UIPartsTabListUnitLogoCell
 
     public bool get_IsLock()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

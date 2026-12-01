@@ -14,16 +14,16 @@ class CameraFOVUpdater
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B6;
+        if (x19 == 0) goto B4;
         _ = UnityEngine.Camera.fieldOfView;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         Core.SekaiCameraAspect.CalculateVerticalFov(/* … */);
         TailCall(UnityEngine.Camera.set_fieldOfView);
 
-    B6:
+    B4:
         UnresolvedCall();
     }
 
@@ -33,16 +33,16 @@ class CameraFOVUpdater
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B6;
+        if (x19 == 0) goto B4;
         _ = UnityEngine.Camera.fieldOfView;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         Core.SekaiCameraAspect.CalculateVerticalFov(/* … */);
         TailCall(UnityEngine.Camera.set_fieldOfView);
 
-    B6:
+    B4:
         UnresolvedCall();
     }
 

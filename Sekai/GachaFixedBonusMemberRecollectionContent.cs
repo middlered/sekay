@@ -10,7 +10,7 @@ class GachaFixedBonusMemberRecollectionContent
 
     protected override UniTask CaseNormalGacha()
     {
-        // Async MoveNext: 2832 bytes, 161 blocks, 67 conditional branches.
+        // Async MoveNext: 2800 bytes, 159 blocks, 65 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: ImprovedLinq.All<__Il2CppFullySharedGenericType> x1
@@ -21,11 +21,11 @@ class GachaFixedBonusMemberRecollectionContent
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.String.Format x1
-        // Generated implementations: 5, 3004 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35,15 +35,14 @@ class GachaFixedBonusMemberRecollectionContent
 
     private UniTask CreateMemberCell()
     {
-        // Async MoveNext: 1280 bytes, 74 blocks, 34 conditional branches.
-        // Async call: <PrivateImplementationDetails>.ThrowSwitchExpressionException x1
-        // Async call: Sekai.ApiData.MasterGachaBonusItemReceivableRewardGroup.get_GachaBonusRewardType x1
+        // Async MoveNext: 1100 bytes, 61 blocks, 25 conditional branches.
+        // Async call: Sekai.GachaFixedBonusMemberRecollectionContent.GetContentType x1
         // Async call: Sekai.GachaUtility.GetFixedRarityRate x1
-        // Generated implementations: 2, 1292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -53,13 +52,14 @@ class GachaFixedBonusMemberRecollectionContent
 
     private UniTask CreateRecollectionRandomGachaCells()
     {
-        // Async MoveNext: 1168 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 1000 bytes, 61 blocks, 25 conditional branches.
+        // Async call: Sekai.GachaFixedBonusMemberRecollectionContent.CreateMemberCell x1
         // Async call: Sekai.GachaMemberContent.CreateWordCell x2
-        // Generated implementations: 2, 1180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1012 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -69,13 +69,14 @@ class GachaFixedBonusMemberRecollectionContent
 
     private UniTask CreateRecollectionSelectableGachaCells()
     {
-        // Async MoveNext: 1132 bytes, 63 blocks, 28 conditional branches.
+        // Async MoveNext: 976 bytes, 58 blocks, 24 conditional branches.
+        // Async call: Sekai.GachaFixedBonusMemberRecollectionContent.CreateMemberCell x1
         // Async call: Sekai.GachaMemberContent.CreateWordCell x1
-        // Generated implementations: 2, 1144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 988 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -194,7 +195,7 @@ class GachaFixedBonusMemberRecollectionContent
 
     private List<MasterGachaDetail> GetTargetListCaseRecollectionSelectableGacha(List<MasterGachaDetail> origin)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

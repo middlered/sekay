@@ -10,7 +10,7 @@ class TextContentView
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B137;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -29,8 +29,8 @@ class TextContentView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B73;
+    B137:
+        if ((w8 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -43,12 +43,12 @@ class TextContentView
     B6:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B69;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B138;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B138:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -57,12 +57,12 @@ class TextContentView
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B139;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B139:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -71,23 +71,23 @@ class TextContentView
     B17:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B75;
+        if (x23 == 0) goto B77;
         _ = TMPro.TMP_Text.transform;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B78;
         _ = UnityEngine.Transform.parent;
         if (w8 != 0) goto B21;
         UnresolvedCall();
 
     B21:
         UnityEngine.Object.Instantiate<object>(/* … */);
-        if (x22 == 0) goto B77;
+        if (x22 == 0) goto B75;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B140;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B140:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -96,16 +96,16 @@ class TextContentView
     B27:
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B78;
+        if (x22 == 0) goto B76;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B74;
         _ = UnityEngine.Component.gameObject;
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B141;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
         goto B34;
 
-    B32:
+    B141:
         if ((w9 & (1UL << 0)) != 0) goto B34;
 
     B33:
@@ -115,15 +115,15 @@ class TextContentView
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B82;
-        if (x22 == 0) goto B83;
+        if (x8 == 0) goto B84;
+        if (x22 == 0) goto B82;
         UnityEngine.Object.set_name(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B39;
+        if ((w9 & (1UL << 0)) != 0) goto B142;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B40;
         goto B41;
 
-    B39:
+    B142:
         if ((w9 & (1UL << 0)) != 0) goto B41;
 
     B40:
@@ -135,12 +135,12 @@ class TextContentView
         if (x22 == 0) goto B81;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if ((w9 & (1UL << 0)) != 0) goto B45;
+        if ((w9 & (1UL << 0)) != 0) goto B143;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B46;
         goto B47;
 
-    B45:
+    B143:
         if ((w9 & (1UL << 0)) != 0) goto B47;
 
     B46:
@@ -150,17 +150,17 @@ class TextContentView
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B84;
+        if (x8 == 0) goto B83;
         if (x23 == 0) goto B85;
         AssetManager.LoadAssetBundle<object>(/* … */);
-        if (x22 == 0) goto B79;
+        if (x22 == 0) goto B80;
         TMPro.TMP_Text.set_font(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B53;
+        if ((w9 & (1UL << 0)) != 0) goto B144;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B54;
         goto B55;
 
-    B53:
+    B144:
         if ((w9 & (1UL << 0)) != 0) goto B55;
 
     B54:
@@ -169,9 +169,9 @@ class TextContentView
     B55:
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B80;
+        if (x22 == 0) goto B79;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B87;
         _ = TMPro.TMP_Text.fontMaterial;
         if (w8 != 0) goto B59;
         UnresolvedCall();
@@ -179,12 +179,12 @@ class TextContentView
     B59:
         if (x22 == 0) goto B88;
         UnityEngine.Material.EnableKeyword(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B63;
+        if ((w9 & (1UL << 0)) != 0) goto B145;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B64;
         goto B65;
 
-    B63:
+    B145:
         if ((w9 & (1UL << 0)) != 0) goto B65;
 
     B64:
@@ -193,7 +193,7 @@ class TextContentView
     B65:
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B87;
+        if (x22 == 0) goto B86;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B89;
         _ = UnityEngine.Component.gameObject;
@@ -284,58 +284,58 @@ class TextContentView
 
     B92:
         UnresolvedCall();
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
-        goto B133;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
+        goto B146;
 
-    B133:
+    B146:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B136;
+        if (ArmCondition.NE) goto B149;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B70;
         UnresolvedCall();
 
-    B136:
+    B149:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -343,21 +343,21 @@ class TextContentView
 
     private void LateUpdate()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
         _ = CustomProfile.TextContentView.ActivateTextMesh;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B24;
 
-    B2:
+    B22:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B9;
 
-    B4:
+    B23:
         UnresolvedCall();
         _ = CustomProfile.TextContentView.ActivateTextMesh;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B22;
 
-    B5:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
@@ -366,14 +366,14 @@ class TextContentView
         _ = CustomProfile.TextContentView.ActivateTextMesh;
         if (x0 == 0) goto B19;
         CallIndirect(x9);
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B27;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
     B9:
         return;
 
-    B10:
+    B27:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
@@ -385,10 +385,10 @@ class TextContentView
         _ = CustomProfile.TextContentView.ActivateTextMesh;
         if (x0 == 0) goto B19;
         CallIndirect(x9);
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B20:
+    B29:
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
         _ = CustomProfile.TextContentView.ActivateTextMesh;
         if (x0 == 0) goto B19;
@@ -404,7 +404,7 @@ class TextContentView
 
     public void Refresh(GenerateTextData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B139;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -413,8 +413,8 @@ class TextContentView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B139:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         CustomProfile.TextContentView.Awake(/* … */);
 
     B4:
@@ -427,12 +427,12 @@ class TextContentView
     B7:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B140;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B140:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -441,12 +441,12 @@ class TextContentView
     B13:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B141;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B141:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -470,12 +470,12 @@ class TextContentView
     B24:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B67;
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B142;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B29;
         goto B30;
 
-    B28:
+    B142:
         if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B29:
@@ -486,12 +486,12 @@ class TextContentView
         UnresolvedCall();
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B78;
-        if ((w9 & (1UL << 0)) != 0) goto B34;
+        if ((w9 & (1UL << 0)) != 0) goto B143;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B35;
         goto B36;
 
-    B34:
+    B143:
         if ((w9 & (1UL << 0)) != 0) goto B36;
 
     B35:
@@ -504,12 +504,12 @@ class TextContentView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B76;
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B144;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B42;
         goto B43;
 
-    B41:
+    B144:
         if ((w9 & (1UL << 0)) != 0) goto B43;
 
     B42:
@@ -522,12 +522,12 @@ class TextContentView
         if (x0 == 0) goto B75;
         _ = UnityEngine.Object.name;
         System.String.op_Equality(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B48;
+        if ((w9 & (1UL << 0)) != 0) goto B145;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B49;
         goto B50;
 
-    B48:
+    B145:
         if ((w9 & (1UL << 0)) != 0) goto B50;
 
     B49:
@@ -542,12 +542,12 @@ class TextContentView
         _ = UnityEngine.GameObject.activeSelf;
         // cmp w22, w0
         if (ArmCondition.EQ) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B56;
+        if ((w9 & (1UL << 0)) != 0) goto B146;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B57;
         goto B58;
 
-    B56:
+    B146:
         if ((w9 & (1UL << 0)) != 0) goto B58;
 
     B57:
@@ -560,12 +560,12 @@ class TextContentView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B83;
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B63;
+        if ((w9 & (1UL << 0)) != 0) goto B147;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B64;
         goto B65;
 
-    B63:
+    B147:
         if ((w9 & (1UL << 0)) != 0) goto B65;
 
     B64:
@@ -784,16 +784,16 @@ class TextContentView
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B7;
+        if (x19 == 0) goto B4;
         _ = TMPro.TMP_Text.fontMaterial;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
-        if (x19 == 0) goto B7;
+    B10:
+        if (x0 == 0) goto B4;
         TailCall(UnityEngine.Material.SetFloat);
 
-    B7:
+    B4:
         UnresolvedCall();
     }
 
@@ -816,10 +816,10 @@ class TextContentView
     B6:
         CustomProfile.CustomProfileUtility.GetMasterColorFromColorId(/* … */);
         if (x0 == 0) goto B27;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B9:
+    B30:
         ColorUtility.Create(/* … */);
         if (x22 == 0) goto B27;
         CallIndirect(x9);
@@ -829,8 +829,12 @@ class TextContentView
         if (x8 == 0) goto B27;
         UnresolvedCall();
         _ = UnityEngine.TextCore.FaceInfo.scale;
-        if (w8 == 0) goto B25;
-        if (w8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
 
     B15:
         TMPro.TMP_Text.set_lineSpacing(/* … */);
@@ -841,11 +845,11 @@ class TextContentView
     B17:
         if (x22 == 0) goto B27;
         _ = TMPro.TMP_Text.fontMaterial;
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B20:
-        if (x22 == 0) goto B27;
+    B37:
+        if (x0 == 0) goto B27;
         UnityEngine.Material.SetFloat(/* … */);
         if (x0 == 0) goto B27;
         CallIndirect(x9);
@@ -856,14 +860,6 @@ class TextContentView
         UnityEngine.Object.set_name(/* … */);
         UnresolvedCall();
         return;
-
-    B25:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
-
-    B26:
-        UnresolvedCall();
-        goto B15;
 
     B27:
         UnresolvedCall();
@@ -885,12 +881,12 @@ class TextContentView
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -899,12 +895,12 @@ class TextContentView
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -974,10 +970,10 @@ class TextContentView
 
     public override float get_Alpha()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -988,10 +984,10 @@ class TextContentView
 
     public override bool get_Editable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_blocksRaycasts);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1023,12 +1019,12 @@ class TextContentView
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1049,12 +1045,12 @@ class TextContentView
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
         _ = MasterDataManager.CustomProfileFont;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -1072,7 +1068,7 @@ class TextContentView
         _ = UnityEngine.Object.name;
         System.String.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
@@ -1080,7 +1076,7 @@ class TextContentView
     B28:
         goto B32;
 
-    B29:
+    B61:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -1119,32 +1115,32 @@ class TextContentView
 
     B40:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
 
-    B55:
+    B62:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B58;
+        if (ArmCondition.NE) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B33;
         UnresolvedCall();
 
-    B58:
+    B65:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1173,8 +1169,8 @@ class TextContentView
         if (x8 == 0) goto B12;
         UnresolvedCall();
         _ = UnityEngine.TextCore.FaceInfo.scale;
-        if (w8 == 0) goto B9;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
     B7:
         if (w8 == 0) goto B11;
@@ -1182,9 +1178,9 @@ class TextContentView
     B8:
         return Result();
 
-    B9:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
 
     B10:
         UnresolvedCall();
@@ -1214,10 +1210,10 @@ class TextContentView
 
     public float get_OutlineSize()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1248,25 +1244,25 @@ class TextContentView
 
     public override void set_Alpha(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override void set_Editable(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_FontColorId(int value)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         _ = CustomProfile.TextContentView.ActivateTextMesh;
         if (w8 == 0) goto B5;
 
@@ -1275,7 +1271,7 @@ class TextContentView
         if (x0 != 0) goto B6;
         goto B10;
 
-    B4:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         _ = CustomProfile.TextContentView.ActivateTextMesh;
@@ -1319,12 +1315,12 @@ class TextContentView
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1381,30 +1377,30 @@ class TextContentView
 
     B27:
         UnresolvedCall();
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
 
-    B40:
+    B45:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
 
-    B43:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1450,20 +1446,20 @@ class TextContentView
     public void set_OutlineSize(float value)
     {
         _ = CustomProfile.TextContentView.ActivateTextMesh;
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B7;
+    B10:
+        if (x0 == 0) goto B4;
         _ = TMPro.TMP_Text.fontMaterial;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B5:
-        if (x19 == 0) goto B7;
+    B13:
+        if (x0 == 0) goto B4;
         TailCall(UnityEngine.Material.SetFloat);
 
-    B7:
+    B4:
         UnresolvedCall();
     }
 

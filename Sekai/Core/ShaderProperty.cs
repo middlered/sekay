@@ -13,12 +13,12 @@ class ShaderProperty
 
     B2:
         if (w8 == 0) goto B5;
-        if (x20 != 0) goto B9;
+        if (x20 != 0) goto B12;
         goto B6;
 
     B5:
         UnresolvedCall();
-        if (x20 != 0) goto B9;
+        if (x20 != 0) goto B12;
 
     B6:
         if (w9 != 0) goto B8;
@@ -29,12 +29,12 @@ class ShaderProperty
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         UnresolvedCall();
 
-    B9:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B11:
+    B13:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -60,12 +60,7 @@ class ShaderProperty
         if (x0 == 0) goto B13;
         UnityEngine.GameObject.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B6;
-        if (w8 == 0) goto B7;
-
-    B6:
-        return;
-
-    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         System.Delegate.Combine(/* … */);
@@ -73,15 +68,17 @@ class ShaderProperty
         // cmp x9, x1
         if (ArmCondition.NE) goto B10;
         // cmp x9, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B15;
 
     B10:
         UnresolvedCall();
 
     B11:
 
-    B12:
+    B15:
         UnresolvedCall();
+
+    B6:
         return;
 
     B13:
@@ -208,7 +205,6 @@ class ShaderProperty
     B11:
         if (x0 == 0) goto B15;
         // fcmp s8, s0
-        // ccmp w8, #0, #4, le
         UnityEngine.Renderer.set_enabled(/* … */);
         if (x8 == 0) goto B14;
         TailJumpIndirect(x2);

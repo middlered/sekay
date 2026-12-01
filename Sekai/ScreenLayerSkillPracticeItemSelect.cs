@@ -5,12 +5,12 @@ class ScreenLayerSkillPracticeItemSelect
 {
     public ScreenLayerSkillPracticeItemSelect()
     {
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(Sekai.ScreenLayerPracticeItemSelectBase..ctor);
     }
 
     private void CreateCellData()
     {
-        // Generated implementations: 5, 392 bytes total.
+        // Generated implementations: 5, 384 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -51,28 +51,28 @@ class ScreenLayerSkillPracticeItemSelect
         if (x8 == 0) goto B145;
         if (x20 == 0) goto B145;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B19;
-        goto B8;
+        if (ArmCondition.LT) goto B129;
+        goto B182;
 
-    B7:
-        // cmp w28, w8
-        if (ArmCondition.GE) goto B19;
+    B181:
+        // cmp w27, w8
+        if (ArmCondition.GE) goto B129;
 
-    B8:
-        if (x27 == 0) goto B145;
+    B182:
+        if (x28 == 0) goto B145;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B181;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B145;
         MasterDataManager.GetMasterSkillPracticeTicket(/* … */);
         if (x0 == 0) goto B145;
-        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B184;
         if (x9 == 0) goto B145;
         if (x9 == 0) goto B145;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B181;
 
-    B16:
+    B184:
         UnresolvedCall();
         CallConstructor<PracticeSelectNumberItemCellViewData>(/* … */);
         UnresolvedCall();
@@ -83,50 +83,50 @@ class ScreenLayerSkillPracticeItemSelect
         CallIndirect(x9);
         if (x0 == 0) goto B145;
         UnresolvedCall();
-        goto B7;
+        goto B181;
 
-    B19:
-        if (w8 == 0) goto B22;
-        if (x22 != 0) goto B26;
+    B129:
+        if (w8 == 0) goto B185;
+        if (x21 != 0) goto B26;
         goto B23;
 
-    B22:
+    B185:
         UnresolvedCall();
-        if (x22 != 0) goto B26;
+        if (x21 != 0) goto B26;
 
     B23:
-        if (w9 != 0) goto B25;
+        if (w9 != 0) goto B186;
         UnresolvedCall();
 
-    B25:
+    B186:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B26:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B188;
         UnresolvedCall();
 
-    B28:
-        if (x22 != 0) goto B32;
-        if (w9 != 0) goto B31;
+    B188:
+        if (x20 != 0) goto B191;
+        if (w9 != 0) goto B190;
         UnresolvedCall();
 
-    B31:
+    B190:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B32:
+    B191:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (x21 != 0) goto B34;
+        if (x20 != 0) goto B34;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x21 == 0) goto B145;
+        if (x20 == 0) goto B145;
 
     B34:
         UnresolvedCall();
@@ -151,23 +151,23 @@ class ScreenLayerSkillPracticeItemSelect
     B42:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B126;
-        if ((w9 & (1UL << 0)) != 0) goto B46;
+        if ((w9 & (1UL << 0)) != 0) goto B194;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B47;
-        goto B48;
+        goto B195;
 
-    B46:
-        if ((w9 & (1UL << 0)) != 0) goto B48;
+    B194:
+        if ((w9 & (1UL << 0)) != 0) goto B195;
 
     B47:
         UnresolvedCall();
 
-    B48:
+    B195:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<ScreenLayerSkillPracticeItemSelect.<>c__DisplayClass14_0>(/* … */);
-        if (x21 == 0) goto B146;
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B146;
         if (w8 == 0) goto B53;
         if (x9 == 0) goto B148;
         if (x9 == 0) goto B147;
@@ -175,25 +175,60 @@ class ScreenLayerSkillPracticeItemSelect
         if (ArmCondition.NE) goto B42;
 
     B53:
-        if (w8 == 0) goto B57;
-        if (x9 == 0) goto B153;
+        if (w8 == 0) goto B196;
         if (x9 == 0) goto B154;
+        if (x9 == 0) goto B153;
         // cmp w8, w9
         if (ArmCondition.NE) goto B42;
 
-    B57:
-        if (x22 == 0) goto B149;
+    B196:
+        if (x21 == 0) goto B149;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B150;
-        if (x24 != 0) goto B61;
+        if (x23 != 0) goto B198;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B61:
+    B198:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B151;
+        if (x9 == 0) goto B203;
+
+    B201:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B204;
+        if (ArmCondition.NE) goto B201;
+
+    B203:
+        UnresolvedCall();
+        goto B205;
+
+    B204:
+
+    B205:
+        CallIndirect(x9);
+
+    B206:
+        if (x21 == 0) goto B102;
+        if (x9 == 0) goto B211;
+
+    B209:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B212;
+        if (ArmCondition.NE) goto B209;
+
+    B211:
+        UnresolvedCall();
+        goto B76;
+
+    B212:
+
+    B76:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B216;
+        if (x21 == 0) goto B104;
         if (x9 == 0) goto B66;
 
     B64:
@@ -203,66 +238,31 @@ class ScreenLayerSkillPracticeItemSelect
 
     B66:
         UnresolvedCall();
-        goto B68;
+        goto B214;
 
     B67:
 
-    B68:
-        CallIndirect(x8);
-
-    B69:
-        if (x22 == 0) goto B102;
-        if (x9 == 0) goto B74;
-
-    B72:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B75;
-        if (ArmCondition.NE) goto B72;
-
-    B74:
-        UnresolvedCall();
-        goto B76;
-
-    B75:
-
-    B76:
-        CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B90;
-        if (x22 == 0) goto B103;
-        if (x9 == 0) goto B82;
-
-    B80:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B83;
-        if (ArmCondition.NE) goto B80;
-
-    B82:
-        UnresolvedCall();
-        goto B84;
-
-    B83:
-
-    B84:
+    B214:
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 == 0) goto B104;
-        if (x0 == 0) goto B105;
+        if (x22 == 0) goto B105;
+        if (x0 == 0) goto B103;
         MasterDataManager.GetMasterMaterial(/* … */);
-        if (x0 == 0) goto B106;
+        if (x0 == 0) goto B107;
         UnresolvedCall();
         CallConstructor<PracticeSelectNumberItemCellViewData>(/* … */);
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x22 == 0) goto B107;
+        if (x21 == 0) goto B106;
         UnresolvedCall();
         CallIndirect(x9);
         CallIndirect(x9);
         if (x0 == 0) goto B108;
         UnresolvedCall();
-        goto B69;
+        goto B206;
 
-    B90:
-        if (x22 == 0) goto B98;
+    B216:
+        if (x21 == 0) goto B217;
 
     B91:
         if (x9 == 0) goto B95;
@@ -281,11 +281,11 @@ class ScreenLayerSkillPracticeItemSelect
     B97:
         CallIndirect(x8);
 
-    B98:
-        if (x21 != 0) goto B152;
-        // cmp w23, #9
+    B217:
+        if (x20 != 0) goto B152;
+        // cmp w22, #9
         if (ArmCondition.EQ) goto B42;
-        if (w23 == 0) goto B42;
+        if (w22 == 0) goto B42;
         goto B127;
 
     B102:
@@ -315,28 +315,28 @@ class ScreenLayerSkillPracticeItemSelect
     B108:
         UnresolvedCall();
         goto B155;
-        goto B123;
-        goto B123;
-        goto B123;
-        goto B123;
-        goto B123;
-        goto B123;
-        goto B123;
-        goto B123;
-        goto B123;
-        goto B123;
-        goto B123;
-        goto B123;
-        goto B123;
-        goto B123;
+        goto B220;
+        goto B220;
+        goto B220;
+        goto B220;
+        goto B220;
+        goto B220;
+        goto B220;
+        goto B220;
+        goto B220;
+        goto B220;
+        goto B220;
+        goto B220;
+        goto B220;
+        goto B220;
 
-    B123:
-        // cmp w21, #1
+    B220:
+        // cmp w20, #1
         if (ArmCondition.NE) goto B157;
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 != 0) goto B91;
-        goto B98;
+        if (x21 != 0) goto B91;
+        goto B217;
 
     B126:
 
@@ -345,43 +345,43 @@ class ScreenLayerSkillPracticeItemSelect
         if (x0 != 0) goto B156;
         // cmp w8, #0x10
         if (ArmCondition.NE) goto B144;
-        if (w8 == 0) goto B132;
-        if (x21 != 0) goto B136;
+        if (w8 == 0) goto B224;
+        if (x21 != 0) goto B226;
         goto B133;
 
-    B132:
+    B224:
         UnresolvedCall();
-        if (x21 != 0) goto B136;
+        if (x21 != 0) goto B226;
 
     B133:
-        if (w9 != 0) goto B135;
+        if (w9 != 0) goto B225;
         UnresolvedCall();
 
-    B135:
+    B225:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B136:
+    B226:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B139;
-        if (x21 != 0) goto B143;
+        if (w8 == 0) goto B228;
+        if (x21 != 0) goto B230;
         goto B140;
 
-    B139:
+    B228:
         UnresolvedCall();
-        if (x21 != 0) goto B143;
+        if (x21 != 0) goto B230;
 
     B140:
-        if (w9 != 0) goto B142;
+        if (w9 != 0) goto B229;
         UnresolvedCall();
 
-    B142:
+    B229:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B143:
+    B230:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -434,7 +434,7 @@ class ScreenLayerSkillPracticeItemSelect
 
     B157:
         UnresolvedCall();
-        goto B177;
+        goto B231;
         goto B176;
         goto B176;
         goto B176;
@@ -456,8 +456,8 @@ class ScreenLayerSkillPracticeItemSelect
 
     B176:
 
-    B177:
-        // cmp w21, #1
+    B231:
+        // cmp w20, #1
         if (ArmCondition.NE) goto B180;
         UnresolvedCall();
         UnresolvedCall();
@@ -477,8 +477,8 @@ class ScreenLayerSkillPracticeItemSelect
 
     private void ExecuteDefaultImageAPI(Action onFinished)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -488,9 +488,9 @@ class ScreenLayerSkillPracticeItemSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<ScreenLayerSkillPracticeItemSelect.<>c__DisplayClass40_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -506,7 +506,7 @@ class ScreenLayerSkillPracticeItemSelect
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x22 == 0) goto B8;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -649,7 +649,7 @@ class ScreenLayerSkillPracticeItemSelect
 
     private int GetSelectedMaterialExpNum()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -683,7 +683,7 @@ class ScreenLayerSkillPracticeItemSelect
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        TailCall(Sekai.ScreenLayer.ScreenBootDone);
+        TailCall(Sekai.ScreenLayerPracticeItemSelectBase.OnBoot);
     }
 
     private void OnChangeSelectedItem()
@@ -693,18 +693,19 @@ class ScreenLayerSkillPracticeItemSelect
 
     protected override void OnClickAuto()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B10:
+        ScreenLayerPracticeItemSelectBase.OnClickAuto(/* … */);
+        if (w8 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.NE) goto B8;
         ScreenLayerPracticeItemSelectBase.CalcAutoExp(/* … */);
         goto B6;
 
-    B5:
+    B12:
         ScreenLayerPracticeItemSelectBase.CalcAutoExp(/* … */);
 
     B6:
@@ -722,7 +723,7 @@ class ScreenLayerSkillPracticeItemSelect
 
     protected override void OnClickDecide()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -737,15 +738,16 @@ class ScreenLayerSkillPracticeItemSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B16:
+        ScreenLayerPracticeItemSelectBase.OnClickDecide(/* … */);
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B4:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x22 == 0) goto B13;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (w8 != 0) goto B7;
         UnresolvedCall();
@@ -789,13 +791,13 @@ class ScreenLayerSkillPracticeItemSelect
 
     protected override void OnClickReset()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         ScreenLayerPracticeItemSelectBase.OnClickReset(/* … */);
         if (x0 == 0) goto B10;
 
@@ -805,7 +807,9 @@ class ScreenLayerSkillPracticeItemSelect
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B10;
         if (x0 != 0) goto B4;
-        goto B10;
+
+    B10:
+        UnresolvedCall();
 
     B8:
         UnresolvedCall();
@@ -814,9 +818,6 @@ class ScreenLayerSkillPracticeItemSelect
         UI.ListView.OnExcuteAllCell(/* … */);
         CallIndirect(x9);
         return;
-
-    B10:
-        UnresolvedCall();
     }
 
     private void OnCreateCell(ListViewItem item, int listIndex)
@@ -836,16 +837,16 @@ class ScreenLayerSkillPracticeItemSelect
         UIPartsSelectNumberItemCell.Setup(/* … */);
         return;
 
-    B7:
+    B8:
         UnresolvedCall();
 
-    B8:
+    B7:
         UnresolvedCall();
     }
 
     private void OnExecutePractice()
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -881,11 +882,11 @@ class ScreenLayerSkillPracticeItemSelect
         if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         CallConstructor<UserCardSkillPracticeTicketRequest>(/* … */);
-        if (w8 == 0) goto B22;
-        if (x22 == 0) goto B23;
+        if (w8 == 0) goto B30;
+        if (x22 == 0) goto B31;
 
     B8:
-        if (x21 != 0) goto B26;
+        if (x21 != 0) goto B34;
         goto B62;
 
     B10:
@@ -910,16 +911,16 @@ class ScreenLayerSkillPracticeItemSelect
     B18:
         UnresolvedCall();
         CallConstructor<UserCardSkillPracticeMaterialRequest>(/* … */);
-        if (w8 == 0) goto B30;
-        if (x22 == 0) goto B31;
+        if (w8 == 0) goto B22;
+        if (x22 == 0) goto B23;
 
-    B20:
-        if (x20 != 0) goto B34;
+    B64:
+        if (x21 != 0) goto B26;
         goto B62;
 
     B22:
         UnresolvedCall();
-        if (x22 != 0) goto B8;
+        if (x22 != 0) goto B64;
 
     B23:
         if (w9 != 0) goto B25;
@@ -935,68 +936,68 @@ class ScreenLayerSkillPracticeItemSelect
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindAll(/* … */);
         if (x0 == 0) goto B62;
         UnresolvedCall();
-        if (x19 == 0) goto B62;
+        if (x20 == 0) goto B62;
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.GE) goto B37;
+        if (ArmCondition.GE) goto B69;
         goto B52;
 
     B30:
         UnresolvedCall();
-        if (x22 != 0) goto B20;
+        if (x22 != 0) goto B8;
 
     B31:
-        if (w9 != 0) goto B33;
+        if (w9 != 0) goto B66;
         UnresolvedCall();
 
-    B33:
+    B66:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B62;
+        if (x21 == 0) goto B62;
 
     B34:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindAll(/* … */);
         if (x0 == 0) goto B62;
         UnresolvedCall();
-        if (x21 == 0) goto B62;
+        if (x20 == 0) goto B62;
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.LT) goto B52;
 
-    B37:
-        goto B40;
+    B69:
+        goto B71;
 
     B38:
         UnresolvedCall();
 
-    B39:
-        // cmp x23, x8
+    B70:
+        // cmp x20, x8
         if (ArmCondition.GE) goto B52;
 
-    B40:
+    B71:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         if (x19 == 0) goto B62;
         if (x24 == 0) goto B62;
-        if (w8 == 0) goto B47;
+        if (w8 == 0) goto B73;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B70;
         UnresolvedCall();
-        if (x8 == 0) goto B62;
+        if (x22 == 0) goto B62;
         if (x19 != 0) goto B49;
         goto B62;
 
-    B47:
+    B73:
         UnresolvedCall();
-        if (x21 == 0) goto B62;
+        if (x23 == 0) goto B62;
         if (x19 == 0) goto B62;
 
     B49:
         UnresolvedCall();
         if (x0 == 0) goto B63;
-        // cmp x23, x8
+        // cmp x20, x8
         if (ArmCondition.LO) goto B38;
 
     B51:
@@ -1012,8 +1013,8 @@ class ScreenLayerSkillPracticeItemSelect
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B62;
-        goto B60;
+        if (x22 == 0) goto B62;
+        goto B79;
 
     B57:
         if (x8 == 0) goto B62;
@@ -1022,9 +1023,9 @@ class ScreenLayerSkillPracticeItemSelect
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B62;
+        if (x22 == 0) goto B62;
 
-    B60:
+    B79:
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B61:
@@ -1104,21 +1105,17 @@ class ScreenLayerSkillPracticeItemSelect
 
     protected override void OnExitScene()
     {
-        return;
+        TailCall(Sekai.ScreenLayerPracticeItemSelectBase.OnExitScene);
     }
 
     protected override void OnExitStart()
     {
-        return;
+        TailCall(Sekai.ScreenLayerPracticeItemSelectBase.OnExitStart);
     }
 
     protected override void OnExited()
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.UIPartsCardSmallStill.Unload);
-
-    B2:
-        UnresolvedCall();
+        TailCall(Sekai.ScreenLayerPracticeItemSelectBase.OnExited);
     }
 
     private void OnExitedPracticeResultCallBack()
@@ -1138,13 +1135,14 @@ class ScreenLayerSkillPracticeItemSelect
         // cmp w9, #0x12
         if (ArmCondition.NE) goto B7;
         if (x8 == 0) goto B14;
-        goto B8;
+        goto B15;
 
     B7:
         if (x8 == 0) goto B14;
 
-    B8:
-        if (w9 == 0) goto B11;
+    B15:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B11;
         if (x0 == 0) goto B14;
         goto B13;
 
@@ -1161,7 +1159,7 @@ class ScreenLayerSkillPracticeItemSelect
 
     protected override void OnFinishStartAnimation()
     {
-        return;
+        TailCall(Sekai.ScreenLayerPracticeItemSelectBase.OnFinishStartAnimation);
     }
 
     private int OnGetItemSelectNumMax(UIPartsSelectNumberItemCell.ViewData data)
@@ -1174,6 +1172,8 @@ class ScreenLayerSkillPracticeItemSelect
         if (x0 == 0) goto B19;
         if (x19 == 0) goto B14;
         goto B6;
+
+    B20:
 
     B5:
         if (x0 == 0) goto B19;
@@ -1190,12 +1190,14 @@ class ScreenLayerSkillPracticeItemSelect
         if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B19;
-        goto B5;
+        if (x8 != 0) goto B20;
+
+    B19:
+        UnresolvedCall();
 
     B14:
         // cmp w8, #1
-        if (ArmCondition.GE) goto B18;
+        if (ArmCondition.GE) goto B22;
 
     B16:
         CallIndirect(x9);
@@ -1206,16 +1208,14 @@ class ScreenLayerSkillPracticeItemSelect
         // cmp w8, w9
         return Result();
 
-    B18:
+    B22:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-
-    B19:
         UnresolvedCall();
     }
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1224,7 +1224,7 @@ class ScreenLayerSkillPracticeItemSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         ScreenLayerPracticeItemSelectBase.OnInitComponent(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1237,7 +1237,7 @@ class ScreenLayerSkillPracticeItemSelect
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -1289,7 +1289,7 @@ class ScreenLayerSkillPracticeItemSelect
 
     protected override void OnScreenStart()
     {
-        return;
+        TailCall(Sekai.ScreenLayerPracticeItemSelectBase.OnScreenStart);
     }
 
     private void OnTabSelectIndexChanged(int index)
@@ -1318,16 +1318,14 @@ class ScreenLayerSkillPracticeItemSelect
 
     B2:
         if (x8 == 0) goto B6;
-        // cmp w9, #0
-        // cmp w8, #0
         // cmp w9, w8
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.NE) goto B4;
+        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+
+    B4:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.ScreenLayerSkillPracticeItemSelect.ExecuteDefaultImageAPI);
-
-    B5:
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
 
     B6:
         UnresolvedCall();
@@ -1335,11 +1333,11 @@ class ScreenLayerSkillPracticeItemSelect
 
     protected override void SetButtonCallback()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         ScreenLayerPracticeItemSelectBase.SetButtonCallback(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -1412,14 +1410,14 @@ class ScreenLayerSkillPracticeItemSelect
         UnresolvedCall();
         if (x8 == 0) goto B15;
         if (x9 == 0) goto B15;
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B12:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B15;
+        if (x22 == 0) goto B15;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (x0 == 0) goto B15;
         TailCall(Sekai.PracticeResultDialogBase<object>.Setup);
@@ -1438,19 +1436,19 @@ class ScreenLayerSkillPracticeItemSelect
 
     B2:
         // cmp w21, w20
-        if (ArmCondition.GE) goto B15;
+        if (ArmCondition.GE) goto B28;
         if (x0 == 0) goto B36;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1463,12 +1461,10 @@ class ScreenLayerSkillPracticeItemSelect
         // cmp w8, #1
         if (ArmCondition.LT) goto B5;
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x0 != 0) goto B32;
-        goto B36;
+        goto B54;
 
-    B15:
-        if (x0 != 0) goto B32;
-        goto B36;
+    B28:
+        goto B54;
 
     B17:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -1477,15 +1473,15 @@ class ScreenLayerSkillPracticeItemSelect
         if (x0 == 0) goto B36;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
-    B20:
+    B52:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w0 & (1UL << 0)) == 0) goto B30;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -1496,19 +1492,13 @@ class ScreenLayerSkillPracticeItemSelect
         UnresolvedCall();
         if (x8 == 0) goto B34;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B20;
-        goto B30;
-
-    B29:
+        if (ArmCondition.LT) goto B52;
 
     B30:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B31:
-        // cmp w20, #0
+    B54:
         if (x0 == 0) goto B36;
-
-    B32:
         UnityEngine.Behaviour.set_enabled(/* … */);
         return;
 
@@ -1533,7 +1523,7 @@ class ScreenLayerSkillPracticeItemSelect
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B31;
+        if (x20 == 0) goto B54;
         goto B47;
 
     B43:
@@ -1607,7 +1597,7 @@ class ScreenLayerSkillPracticeItemSelect
     protected override void UpdateDisplay()
     {
         // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B86;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1630,46 +1620,46 @@ class ScreenLayerSkillPracticeItemSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        CallIndirect(x9);
-        if (x20 == 0) goto B75;
-        // cmp w0, #0
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        CallIndirect(x9);
+    B86:
+        ScreenLayerPracticeItemSelectBase.UpdateDisplay(/* … */);
         // cmp w8, #1
         if (ArmCondition.NE) goto B26;
-        if (w8 == 0) goto B7;
-        if (x21 != 0) goto B11;
-        goto B8;
+        if (w8 == 0) goto B89;
+        if (x21 == 0) goto B8;
 
-    B7:
+    B88:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 != 0) goto B12;
+        goto B26;
+
+    B89:
         UnresolvedCall();
-        if (x21 != 0) goto B11;
+        if (x21 != 0) goto B88;
 
     B8:
-        if (w9 != 0) goto B10;
+        if (w9 != 0) goto B90;
         UnresolvedCall();
 
-    B10:
+    B90:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B11:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B26;
+
+    B12:
         if (x0 == 0) goto B75;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B91;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B91:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -1697,11 +1687,11 @@ class ScreenLayerSkillPracticeItemSelect
     B26:
         if (x8 == 0) goto B75;
         if (x9 == 0) goto B52;
-        if (x20 == 0) goto B60;
-        if (w8 != 0) goto B31;
+        if (x0 == 0) goto B60;
+        if (w9 != 0) goto B95;
         UnresolvedCall();
 
-    B31:
+    B95:
         CardUtility.GetSkillLvMax(/* … */);
         if (x8 == 0) goto B75;
         if (x8 == 0) goto B75;
@@ -1749,7 +1739,6 @@ class ScreenLayerSkillPracticeItemSelect
         _ = MasterCard.HasSpecialTrainingSkill;
         if (w0 == 0) goto B69;
         if (x8 == 0) goto B75;
-        // cmp w8, #0
         goto B70;
 
     B52:
@@ -1838,17 +1827,17 @@ class ScreenLayerSkillPracticeItemSelect
 
     protected override void UpdateExecutedAPIAfter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         ScreenLayerPracticeItemSelectBase.UpdateExecutedAPIAfter(/* … */);
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -1870,7 +1859,7 @@ class ScreenLayerSkillPracticeItemSelect
 
     protected override void UpdateResetButton()
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -1946,10 +1935,10 @@ class ScreenLayerSkillPracticeItemSelect
         _ = CardViewDataBase.CurrentMasterSkill;
         if (x0 == 0) goto B9;
         if (x8 == 0) goto B9;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
         CardUtility.GetDisplaySkillDescriptionFromTo(/* … */);
         CP.Extensions.StringExtensions.ChangeNonBreakingSpace(/* … */);
         if (x21 == 0) goto B9;

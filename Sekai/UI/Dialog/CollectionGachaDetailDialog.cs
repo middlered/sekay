@@ -68,7 +68,7 @@ class CollectionGachaDetailDialog
         if (x23 == 0) goto B35;
         // cmp w8, #1
         if (ArmCondition.LT) goto B17;
-        goto B9;
+        goto B47;
 
     B6:
         UnresolvedCall();
@@ -80,7 +80,7 @@ class CollectionGachaDetailDialog
         // cmp w24, w8
         if (ArmCondition.GE) goto B17;
 
-    B9:
+    B47:
         if (x0 == 0) goto B35;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x22 == 0) goto B8;
@@ -102,12 +102,12 @@ class CollectionGachaDetailDialog
     B19:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -147,22 +147,22 @@ class CollectionGachaDetailDialog
 
     B37:
         UnresolvedCall();
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
 
-    B42:
+    B49:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B45;
+        if (ArmCondition.NE) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B30;
         UnresolvedCall();
 
-    B45:
+    B52:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

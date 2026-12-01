@@ -5,7 +5,9 @@ class FixtureView
 {
     public FixtureView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -26,7 +28,7 @@ class FixtureView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,6 +36,9 @@ class FixtureView
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -109,6 +114,9 @@ class FixtureView
         if (ArmCondition.LT) goto B24;
         goto B11;
 
+    B27:
+        UnresolvedCall();
+
     B10:
         // cmp w25, w8
         if (ArmCondition.GE) goto B24;
@@ -142,9 +150,8 @@ class FixtureView
         _ = UnityEngine.Component.gameObject;
         UnresolvedCall();
         CallConstructor<Mysekai.FixtureAttachPoint>(/* … */);
-        if (x23 == 0) goto B25;
-        UnresolvedCall();
-        goto B10;
+        if (x23 != 0) goto B27;
+        goto B25;
 
     B22:
         if (w8 != 0) goto B19;
@@ -223,10 +230,10 @@ class FixtureView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B37;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B40;
         UnresolvedCall();
 
-    B13:
+    B40:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
         _ = UnityEngine.Component.gameObject;
@@ -307,10 +314,10 @@ class FixtureView
     B2:
         if (x1 == 0) goto B6;
         // cmp w8, #0
-        if (ArmCondition.LE) goto B5;
+        if (ArmCondition.LE) goto B9;
         return;
 
-    B5:
+    B9:
         TailCall(Sekai.Mysekai.FixtureView.CollectRenderersAndMaterials);
 
     B6:
@@ -450,7 +457,10 @@ class FixtureView
 
     private void CollectRenderersAndMaterials(List<Material> rendererMaterials, bool destroyMeshRenderer = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B131;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -467,25 +477,36 @@ class FixtureView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B131:
+        if (x28 == 0) goto B93;
+        UnresolvedCall();
+        if (w0 == 0) goto B135;
+        // cmp w2, #1
+        if (ArmCondition.LT) goto B136;
+        System.Array.Clear(/* … */);
+        goto B136;
+
+    B135:
+
+    B136:
         if (x20 == 0) goto B93;
         UnresolvedCall();
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B140;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B138;
         System.Array.Clear(/* … */);
 
-    B6:
-        if (x8 == 0) goto B10;
+    B138:
+        if (x8 == 0) goto B141;
 
-    B7:
+    B139:
         if (x22 != 0) goto B11;
         goto B93;
 
-    B9:
-        if (x8 != 0) goto B7;
+    B140:
+        if (x8 != 0) goto B139;
 
-    B10:
+    B141:
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiMaterialBuilder>(/* … */);
         UnresolvedCall();
@@ -505,7 +526,7 @@ class FixtureView
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x22 == 0) goto B93;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-        if (w21 == 0) goto B34;
+        if (w21 == 0) goto B147;
         if (x0 == 0) goto B93;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B20;
@@ -516,12 +537,12 @@ class FixtureView
     B20:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B145;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B145:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -537,41 +558,41 @@ class FixtureView
     B28:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B29:
-        if (x19 == 0) goto B93;
+    B146:
+        if (x21 == 0) goto B93;
         UnresolvedCall();
         if (w0 == 0) goto B33;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B34;
+        if (ArmCondition.LT) goto B147;
         System.Array.Clear(/* … */);
-        goto B34;
+        goto B147;
 
     B33:
 
-    B34:
-        if (x19 == 0) goto B93;
+    B147:
+        if (x20 == 0) goto B93;
         UnresolvedCall();
         if (w0 == 0) goto B38;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B39;
+        if (ArmCondition.LT) goto B149;
         System.Array.Clear(/* … */);
-        goto B39;
+        goto B149;
 
     B38:
 
-    B39:
+    B149:
         if (x0 == 0) goto B93;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B41:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B50;
-        if ((w9 & (1UL << 0)) != 0) goto B45;
+        if ((w9 & (1UL << 0)) != 0) goto B151;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B46;
         goto B47;
 
-    B45:
+    B151:
         if ((w9 & (1UL << 0)) != 0) goto B47;
 
     B46:
@@ -589,39 +610,39 @@ class FixtureView
     B50:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B51:
+    B153:
         if (x0 == 0) goto B93;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B53:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B82;
-        if ((w9 & (1UL << 0)) != 0) goto B57;
+        if ((w0 & (1UL << 0)) == 0) goto B174;
+        if ((w9 & (1UL << 0)) != 0) goto B154;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B58;
-        goto B59;
+        goto B155;
 
-    B57:
-        if ((w9 & (1UL << 0)) != 0) goto B59;
+    B154:
+        if ((w9 & (1UL << 0)) != 0) goto B155;
 
     B58:
         UnresolvedCall();
 
-    B59:
+    B155:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B62;
-        if (x21 == 0) goto B89;
+        if ((w8 & (1UL << 0)) == 0) goto B156;
+        if (x21 == 0) goto B90;
         UnityEngine.Renderer.set_shadowCastingMode(/* … */);
 
-    B62:
-        if (w8 == 0) goto B65;
-        if (x21 == 0) goto B90;
+    B156:
+        if ((w8 & (1UL << 0)) == 0) goto B65;
+        if (x21 == 0) goto B91;
         _ = UnityEngine.Renderer.sharedMaterials;
         goto B67;
 
     B65:
-        if (x21 == 0) goto B91;
+        if (x21 == 0) goto B89;
         _ = UnityEngine.Renderer.materials;
 
     B67:
@@ -630,8 +651,8 @@ class FixtureView
         if (ArmCondition.LT) goto B53;
         goto B71;
 
-    B70:
-        // cmp x26, x8
+    B157:
+        // cmp x27, x8
         if (ArmCondition.GE) goto B53;
 
     B71:
@@ -640,31 +661,81 @@ class FixtureView
 
     B73:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B70;
-        if (x22 == 0) goto B84;
+        if ((w0 & (1UL << 0)) != 0) goto B157;
+        if (x22 == 0) goto B179;
         _ = UnityEngine.Material.shader;
         if (w8 != 0) goto B77;
         UnresolvedCall();
 
     B77:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B70;
-        if (x0 == 0) goto B85;
+        if ((w0 & (1UL << 0)) != 0) goto B157;
+        if (x0 == 0) goto B181;
         Mysekai.MysekaiMaterialBuilder.SetRenderQueue(/* … */);
-        if (w8 != 0) goto B81;
+        if (w8 != 0) goto B161;
         UnresolvedCall();
 
-    B81:
+    B161:
         UnityEngine.Material.SetColor(/* … */);
         UnresolvedCall();
-        goto B70;
+        if (w8 != 0) goto B162;
+        UnresolvedCall();
 
-    B82:
+    B162:
+        UnityEngine.Material.GetTexture(/* … */);
+        if (w8 != 0) goto B164;
+        UnresolvedCall();
+
+    B164:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B171;
+        if (x23 == 0) goto B84;
+        _ = UnityEngine.Object.name;
+        if (x0 == 0) goto B85;
+        System.String.LastIndexOf(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B172;
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B172;
+        System.String.Substring(/* … */);
+        System.Int32.TryParse(/* … */);
+        if (w0 == 0) goto B172;
+        System.String.Substring(/* … */);
+        goto B172;
+
+    B171:
+
+    B172:
+        if (x22 == 0) goto B180;
+        UnresolvedCall();
+        goto B157;
+
+    B174:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 != 0) goto B198;
 
-    B83:
+    B175:
+        // cmp w21, #0x14
+        if (ArmCondition.EQ) goto B177;
+        if (w21 != 0) goto B178;
+
+    B177:
         Mysekai.FixtureView.SetupTreeFixtureView(/* … */);
+
+    B178:
         return;
+
+    B179:
+        UnresolvedCall();
+        goto B92;
+
+    B180:
+        UnresolvedCall();
+        goto B92;
+
+    B181:
+        UnresolvedCall();
+        goto B92;
 
     B84:
         UnresolvedCall();
@@ -701,18 +772,18 @@ class FixtureView
 
     B93:
         UnresolvedCall();
-        goto B125;
-        goto B125;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
         goto B105;
-        goto B125;
-        goto B125;
-        goto B125;
-        goto B125;
-        goto B125;
-        goto B113;
-        goto B113;
-        goto B125;
-        goto B113;
+        goto B197;
+        goto B185;
+        goto B185;
+        goto B197;
+        goto B185;
 
     B105:
         // cmp w1, #1
@@ -720,49 +791,61 @@ class FixtureView
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B29;
-        goto B115;
+        if (x21 == 0) goto B146;
+        goto B187;
 
     B109:
         UnresolvedCall();
         goto B129;
-        goto B125;
-        goto B125;
-        goto B113;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B185;
 
-    B113:
+    B185:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B116;
+        if (ArmCondition.NE) goto B188;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B51;
+        if (x21 == 0) goto B153;
 
-    B115:
+    B187:
         UnresolvedCall();
 
-    B116:
+    B188:
         UnresolvedCall();
         goto B129;
-        goto B125;
-        goto B125;
-        goto B125;
-        goto B125;
-        goto B125;
-        goto B125;
-        goto B125;
-        goto B125;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
+        goto B197;
 
-    B125:
+    B197:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B128;
+        if (ArmCondition.NE) goto B127;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B83;
+        if (x20 == 0) goto B175;
+
+    B198:
         UnresolvedCall();
 
-    B128:
+    B127:
         UnresolvedCall();
 
     B129:
@@ -799,10 +882,10 @@ class FixtureView
 
     public void DisableGuideCollider()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B8;
         // cmp w8, #1
@@ -835,7 +918,7 @@ class FixtureView
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B24;
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         if (x0 == 0) goto B26;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B8;
@@ -849,12 +932,12 @@ class FixtureView
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -932,10 +1015,10 @@ class FixtureView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -956,10 +1039,10 @@ class FixtureView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -980,10 +1063,10 @@ class FixtureView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1044,10 +1127,10 @@ class FixtureView
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B15:
+    B27:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -1195,15 +1278,15 @@ class FixtureView
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B10:
+    B22:
         CP.LogUtility.LogError(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B12:
+    B23:
         return Result();
 
     B13:
@@ -1255,19 +1338,17 @@ class FixtureView
         if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B5:
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B22;
 
-    B6:
+    B20:
         if ((w8 & (1UL << 0)) != 0) goto B8;
-
-    B7:
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -1293,12 +1374,11 @@ class FixtureView
 
     B16:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B20;
 
-    B17:
+    B22:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
+        goto B20;
 
     B19:
         UnresolvedCall();
@@ -1318,19 +1398,17 @@ class FixtureView
         if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B5:
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B22;
 
-    B6:
+    B20:
         if ((w8 & (1UL << 0)) != 0) goto B8;
-
-    B7:
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -1356,12 +1434,11 @@ class FixtureView
 
     B16:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B20;
 
-    B17:
+    B22:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
+        goto B20;
 
     B19:
         UnresolvedCall();
@@ -1369,10 +1446,10 @@ class FixtureView
 
     public void HideFixtureEffect(string effectName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
+    B17:
         Mysekai.FixtureView.FindOrCacheEffect(/* … */);
         if (w0 == 0) goto B11;
         if (w8 == 0) goto B6;
@@ -1488,7 +1565,7 @@ class FixtureView
 
     public void LookAtToNpc(int npcCharacterUnitId, float deltaTime)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1669,7 +1746,7 @@ class FixtureView
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B4:
         return;
@@ -1677,9 +1754,6 @@ class FixtureView
     B5:
         if (x8 == 0) goto B14;
         goto B9;
-
-    B7:
-        UnityEngine.GameObject.SetActive(/* … */);
 
     B8:
         UnityEngine.ParticleSystem.Play(/* … */);
@@ -1694,7 +1768,9 @@ class FixtureView
         _ = UnityEngine.GameObject.activeSelf;
         if ((w0 & (1UL << 0)) != 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B7;
+        if (x0 == 0) goto B14;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B8;
 
     B14:
         UnresolvedCall();
@@ -1812,15 +1888,15 @@ class FixtureView
 
     B5:
         if (w22 != 0) goto B12;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B8:
+    B16:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B10:
+    B18:
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B15;
         _ = System.Array.Length;
@@ -1868,12 +1944,12 @@ class FixtureView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1931,16 +2007,16 @@ class FixtureView
 
     public void SetAnimationTrigger(string trigger)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Animator.SetTrigger);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetColor(FixtureColorData colorData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B115;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1958,13 +2034,13 @@ class FixtureView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
-        if (x19 == 0) goto B74;
-        if (w8 == 0) goto B15;
+    B115:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if (x19 == 0) goto B80;
+        if (w8 == 0) goto B117;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
-        goto B63;
+        if ((w0 & (1UL << 0)) != 0) goto B63;
+        goto B118;
 
     B7:
         if (x8 == 0) goto B64;
@@ -1986,119 +2062,6 @@ class FixtureView
     B14:
         TailCall(CP.LogUtility.LogError);
 
-    B15:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B63;
-
-    B16:
-        if (x0 == 0) goto B74;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-
-    B18:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B62;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B23;
-        goto B24;
-
-    B22:
-        if ((w9 & (1UL << 0)) != 0) goto B24;
-
-    B23:
-        UnresolvedCall();
-
-    B24:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
-        if (w8 != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
-        if (x20 == 0) goto B71;
-        UnityEngine.Material.SetTexture(/* … */);
-        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
-        if (x0 == 0) goto B72;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        // cmp x0, #0
-        if ((w8 & (1UL << 0)) == 0) goto B40;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B35;
-        UnresolvedCall();
-
-    B35:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B40;
-        if (w8 != 0) goto B38;
-        UnresolvedCall();
-
-    B38:
-        if (x8 == 0) goto B80;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UnityEngine.Material.SetTexture(/* … */);
-
-    B40:
-        if (x0 == 0) goto B73;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        // cmp x8, #0
-        if ((w9 & (1UL << 0)) == 0) goto B18;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B18;
-        UnresolvedCall();
-        if (w8 != 0) goto B45;
-        UnresolvedCall();
-
-    B45:
-        if (x21 == 0) goto B76;
-        if (w1 == 0) goto B77;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B75;
-        // cmp w1, #2
-        if (ArmCondition.LS) goto B79;
-        if (x8 == 0) goto B78;
-        if (w8 != 0) goto B52;
-        UnresolvedCall();
-
-    B52:
-        System.Math.Min(/* … */);
-        // cmp w0, #1
-        if (ArmCondition.LT) goto B18;
-        goto B55;
-
-    B54:
-        // cmp x26, x22
-        if (ArmCondition.EQ) goto B18;
-
-    B55:
-        if (x0 == 0) goto B68;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B58;
-        UnresolvedCall();
-
-    B58:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B54;
-        // cmp x22, x8
-        if (ArmCondition.HS) goto B70;
-        if (x0 == 0) goto B69;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UnityEngine.Material.SetTexture(/* … */);
-        goto B54;
-
-    B62:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-
-    B63:
-        return;
-
     B64:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B9;
@@ -2112,100 +2075,150 @@ class FixtureView
         if ((w8 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B68:
+    B117:
         UnresolvedCall();
-        goto B81;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B118;
 
-    B69:
-        UnresolvedCall();
-        goto B81;
+    B63:
+        return;
 
-    B70:
-        UnresolvedCall();
-        goto B81;
+    B118:
+        if (x0 == 0) goto B80;
+        goto B120;
 
-    B71:
-        UnresolvedCall();
-        goto B81;
+    B119:
+        if (x0 == 0) goto B80;
 
-    B72:
-        UnresolvedCall();
-        goto B81;
+    B120:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B63;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (w8 == 0) goto B15;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B119;
+        goto B124;
 
-    B73:
+    B15:
         UnresolvedCall();
-        goto B81;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B119;
 
-    B74:
+    B124:
+        if (x22 == 0) goto B80;
+        UnityEngine.Material.IsKeywordEnabled(/* … */);
+        if (w0 == 0) goto B136;
+        if (x0 == 0) goto B80;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x23 == 0) goto B136;
+        if (x0 == 0) goto B80;
+        _ = UnityEngine.Object.name;
+        if (x0 == 0) goto B80;
+        System.String.LastIndexOf(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B135;
+        // cmp w0, w8
+        if (ArmCondition.GE) goto B135;
+        System.String.Substring(/* … */);
+        System.Int32.TryParse(/* … */);
+        if (w0 == 0) goto B134;
+        System.String.Substring(/* … */);
+
+    B134:
+
+    B135:
+        System.String.Equals(/* … */);
+        if (w0 == 0) goto B119;
+
+    B136:
+        if (w8 != 0) goto B138;
         UnresolvedCall();
 
-    B75:
-        UnresolvedCall();
-        goto B81;
+    B138:
+        UnityEngine.Material.SetTexture(/* … */);
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B119;
+        if (x0 == 0) goto B80;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B149;
+        if (x0 == 0) goto B149;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (w8 == 0) goto B145;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B146;
+        goto B149;
 
-    B76:
+    B145:
         UnresolvedCall();
-        goto B81;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B149;
 
-    B77:
+    B146:
+        if (w8 != 0) goto B147;
         UnresolvedCall();
-        goto B81;
 
-    B78:
-        UnresolvedCall();
-        goto B81;
+    B147:
+        if (x0 == 0) goto B80;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnityEngine.Material.SetTexture(/* … */);
 
-    B79:
+    B149:
+        if (x0 == 0) goto B80;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B119;
+        if (x8 == 0) goto B119;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B119;
         UnresolvedCall();
-        goto B81;
+        if (w8 != 0) goto B152;
+        UnresolvedCall();
+
+    B152:
+        if (x27 == 0) goto B80;
+        if (w1 == 0) goto B167;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B167;
+        // cmp w1, #2
+        if (ArmCondition.LS) goto B167;
+        if (x8 == 0) goto B80;
+        if (w9 != 0) goto B156;
+        UnresolvedCall();
+
+    B156:
+        System.Math.Min(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B119;
+        goto B159;
+
+    B158:
+        // cmp x28, x24
+        if (ArmCondition.EQ) goto B119;
+
+    B159:
+        if (x0 == 0) goto B80;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (w8 == 0) goto B163;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B158;
+        goto B164;
+
+    B163:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B158;
+
+    B164:
+        // cmp x24, x8
+        if (ArmCondition.HS) goto B167;
+        if (x0 == 0) goto B80;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnityEngine.Material.SetTexture(/* … */);
+        goto B158;
 
     B80:
         UnresolvedCall();
 
-    B81:
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-        goto B111;
-
-    B111:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B114;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B63;
-        UnresolvedCall();
-
-    B114:
-        UnresolvedCall();
-        UnresolvedCall();
+    B167:
         UnresolvedCall();
     }
 
@@ -2233,12 +2246,12 @@ class FixtureView
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -2267,22 +2280,22 @@ class FixtureView
 
     B19:
         UnresolvedCall();
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
-        goto B24;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
 
-    B24:
+    B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B18;
         UnresolvedCall();
 
-    B27:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2290,10 +2303,10 @@ class FixtureView
 
     public void SetCustomFixtureRotation(Quaternion rotation)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_localRotation);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2342,12 +2355,12 @@ class FixtureView
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -2437,7 +2450,7 @@ class FixtureView
 
     public void SetIsUsingNPC(bool isUsing, int talkCharacterCharacterUnitId, NPCAvatarAITalkType type)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2496,12 +2509,12 @@ class FixtureView
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -2667,7 +2680,8 @@ class FixtureView
     B10:
         if (x0 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x22 == 0) goto B15;
         UnityEngine.Renderer.set_enabled(/* … */);
         goto B4;
@@ -2717,12 +2731,12 @@ class FixtureView
 
     public void Setup(MysekaiUniqueID uid, Vector3Int gridSize, MysekaiSettableLayoutType layoutType, Action onFinishOneShotGimmick)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -2765,31 +2779,27 @@ class FixtureView
 
     public void SetupCollisionBox2D(Vector3Int gridSize)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if (w0 == 0) goto B4;
-
-    B2:
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiCollisionBox2D>(/* … */);
         goto B9;
 
-    B3:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        CP.GameObjectUtility.IsNull<object>(/* … */);
-        if (w0 != 0) goto B2;
-
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B6:
-        if (w8 != 0) goto B8;
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B8:
+    B13:
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiCollisionBox2D>(/* … */);
 
@@ -2806,11 +2816,11 @@ class FixtureView
 
     public void SetupFixtureIdleAnimation(int fixtureId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CP.GameObjectUtility.IsNull<object>(/* … */);
@@ -2828,11 +2838,11 @@ class FixtureView
 
     public void SetupForHomeFixture(MysekaiUniqueID uid, Vector3Int gridSize, Vector3 collisionCenter, Vector2 collisionSize, MysekaiSettableLayoutType layoutType, Action onFinishOneShotGimmick)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -2899,12 +2909,12 @@ class FixtureView
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -2920,7 +2930,7 @@ class FixtureView
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
         Mysekai.MysekaiMaterialExtension.SetPhenomenaLighting(/* … */);
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         if (x20 == 0) goto B18;
         UnityEngine.Material.SetShaderPassEnabled(/* … */);
         goto B4;
@@ -2936,23 +2946,23 @@ class FixtureView
 
     B19:
         UnresolvedCall();
-        goto B25;
-        goto B25;
-        goto B25;
-        goto B25;
-        goto B25;
-        goto B25;
+        goto B31;
+        goto B31;
+        goto B31;
+        goto B31;
+        goto B31;
+        goto B31;
 
-    B25:
+    B31:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B17;
         UnresolvedCall();
 
-    B28:
+    B34:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2981,12 +2991,12 @@ class FixtureView
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -3038,30 +3048,30 @@ class FixtureView
 
     B27:
         UnresolvedCall();
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
 
-    B40:
+    B45:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B22;
         UnresolvedCall();
 
-    B43:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3109,11 +3119,11 @@ class FixtureView
         if (x25 == 0) goto B21;
         UnityEngine.Transform.SetParent(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B13:
-        if (x25 == 0) goto B21;
+    B24:
+        if (x0 == 0) goto B21;
         UnityEngine.Transform.set_localPosition(/* … */);
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnresolvedCall();
@@ -3141,17 +3151,17 @@ class FixtureView
 
     public void SetupTreeFixtureView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B17;
         goto B9;
 
     B5:
@@ -3159,8 +3169,9 @@ class FixtureView
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
 
-    B6:
-        if (w8 == 0) goto B9;
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B15;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
@@ -3190,14 +3201,14 @@ class FixtureView
 
     public UniTask ShowEmoticonAsync(string emoticonName, bool isPlaySe, Camera camera)
     {
-        // Async MoveNext: 1052 bytes, 65 blocks, 29 conditional branches.
+        // Async MoveNext: 1016 bytes, 62 blocks, 26 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.ShowEmoticonAsync x1
-        // Generated implementations: 2, 1064 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1028 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3209,10 +3220,10 @@ class FixtureView
 
     public void ShowFixtureEffect(string effectName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B2:
+    B20:
         Mysekai.FixtureView.FindOrCacheEffect(/* … */);
         if (w0 == 0) goto B12;
         if (w8 == 0) goto B6;
@@ -3280,19 +3291,17 @@ class FixtureView
         if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B5:
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B22;
 
-    B6:
+    B20:
         if ((w8 & (1UL << 0)) != 0) goto B8;
-
-    B7:
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
         TailCall(CP.LogUtility.LogError);
 
     B11:
@@ -3317,12 +3326,11 @@ class FixtureView
 
     B16:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B20;
 
-    B17:
+    B22:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
+        goto B20;
 
     B19:
         UnresolvedCall();
@@ -3336,7 +3344,7 @@ class FixtureView
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         if (w21 == 0) goto B13;
 
     B5:
@@ -3394,6 +3402,26 @@ class FixtureView
         UnresolvedCall();
     }
 
+    private string StripColorIdSuffix(string textureName)
+    {
+        if (x1 == 0) goto B6;
+        System.String.LastIndexOf(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B5;
+        // cmp w0, w8
+        if (ArmCondition.GE) goto B5;
+        System.String.Substring(/* … */);
+        System.Int32.TryParse(/* … */);
+        if (w0 == 0) goto B5;
+        System.String.Substring(/* … */);
+
+    B5:
+        return Result();
+
+    B6:
+        UnresolvedCall();
+    }
+
     public void SwitchGimmickFixtureAnimation(GimmickFixtureStateType nextState)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -3430,12 +3458,12 @@ class FixtureView
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

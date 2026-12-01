@@ -173,39 +173,37 @@ class TileDataDictionary
 
     private void Allocate(Vector3Int tileCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B57:
         // cmp w8, w23
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B59;
         // cmp w9, w22
-        // ccmp w8, w20, #0, eq
+        // ccmp x8, #0, #0, eq
         if (ArmCondition.EQ) goto B50;
 
-    B4:
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B6;
-        goto B7;
-
-    B6:
-        // cmp w23, #0
-
-    B7:
-        // cmp w22, #0
+    B59:
         // cmp w9, #1
-        if (w8 != 0) goto B9;
+        if (ArmCondition.NE) goto B60;
+        goto B61;
+
+    B60:
+
+    B61:
+        // cmp w10, #1
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
 
-    B9:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x26 == 0) goto B51;
+        if (x27 == 0) goto B51;
         if (x8 == 0) goto B50;
-        if (x28 == 0) goto B51;
+        if (x9 == 0) goto B51;
         if (x8 == 0) goto B50;
         // cmp w8, #1
         if (ArmCondition.LT) goto B50;
@@ -213,56 +211,55 @@ class TileDataDictionary
         if (ArmCondition.LT) goto B50;
         // cmp w8, #1
         if (ArmCondition.LT) goto B50;
-        goto B18;
+        goto B68;
 
-    B17:
+    B67:
         // cmp x9, x8
         if (ArmCondition.EQ) goto B50;
 
-    B18:
-        goto B20;
+    B68:
+        goto B70;
 
-    B19:
-        // cmp x10, x8
-        if (ArmCondition.EQ) goto B17;
+    B69:
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B67;
 
-    B20:
+    B70:
 
-    B21:
+    B71:
         CallConstructor<Mysekai.GridPosition>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
 
-    B23:
+    B73:
         if (w8 == 0) goto B36;
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
 
-    B25:
+    B75:
         UnresolvedCall();
 
-    B26:
-        if (w8 != 0) goto B28;
+    B76:
+        if (w8 != 0) goto B77;
         UnresolvedCall();
 
-    B28:
-        // cmp w27, w8
+    B77:
+        // cmp w25, w8
         if (ArmCondition.HS) goto B38;
-        if (x10 == 0) goto B40;
-        // cmp w24, w8
+        if (x9 == 0) goto B40;
+        // cmp w28, w8
         if (ArmCondition.HS) goto B38;
-        // cmp w27, w10
+        // cmp w25, w9
         if (ArmCondition.HS) goto B39;
-        if (x10 == 0) goto B41;
-        // cmp w24, w11
+        if (x9 == 0) goto B41;
+        // cmp w28, w10
         if (ArmCondition.HS) goto B39;
-        // cmp x8, x21
-        if (ArmCondition.NE) goto B21;
-        goto B19;
+        if (ArmCondition.NE) goto B71;
+        goto B69;
 
     B36:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B25;
-        goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B75;
+        goto B76;
 
     B38:
         UnresolvedCall();
@@ -279,11 +276,11 @@ class TileDataDictionary
     B41:
         UnresolvedCall();
         goto B53;
-        goto B43;
+        goto B84;
 
-    B43:
+    B84:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B55;
+        if (ArmCondition.NE) goto B89;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -293,7 +290,7 @@ class TileDataDictionary
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B51;
+        if (x27 == 0) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -329,14 +326,13 @@ class TileDataDictionary
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B48;
+        if (w8 != 0) goto B88;
         UnresolvedCall();
 
-    B48:
+    B88:
         CP.LogUtility.LogError(/* … */);
-        // cmp x8, x21
-        if (ArmCondition.NE) goto B21;
-        goto B19;
+        if (ArmCondition.NE) goto B71;
+        goto B69;
 
     B50:
         return;
@@ -344,17 +340,18 @@ class TileDataDictionary
     B51:
         UnresolvedCall();
 
+    B89:
+        UnresolvedCall();
+
     B52:
         UnresolvedCall();
         UnresolvedCall();
 
     B53:
-        goto B54;
+        goto B90;
 
-    B54:
+    B90:
         UnresolvedCall();
-
-    B55:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -363,7 +360,7 @@ class TileDataDictionary
     {
         Mysekai.TileDataDictionary.IsOutside(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B2;
-        return Result();
+        goto B1;
 
     B2:
         if ((w8 & (1UL << 0)) == 0) goto B7;
@@ -375,7 +372,8 @@ class TileDataDictionary
     B5:
         // cmp w9, w10
         if (ArmCondition.HS) goto B10;
-        // cmp w8, #0
+
+    B1:
         return Result();
 
     B7:
@@ -395,7 +393,7 @@ class TileDataDictionary
 
     public IEnumerator<KeyValuePair<GridPosition, TileData>> GetEnumerator()
     {
-        // Generated implementations: 6, 688 bytes total.
+        // Generated implementations: 6, 692 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -449,7 +447,7 @@ class TileDataDictionary
         if (ArmCondition.LT) goto B15;
         goto B7;
 
-    B5:
+    B18:
 
     B6:
         // cmp w21, w9
@@ -460,19 +458,20 @@ class TileDataDictionary
         if (ArmCondition.LT) goto B6;
         goto B10;
 
-    B9:
+    B19:
         // cmp w23, w8
-        if (ArmCondition.GE) goto B5;
+        if (ArmCondition.GE) goto B18;
 
     B10:
         if (x9 == 0) goto B16;
-        // cmp w10, w11
+        // cmp w20, w10
         if (ArmCondition.HS) goto B17;
-        if (w9 == 0) goto B9;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B19;
         CallConstructor<Mysekai.GridPosition>(/* … */);
         if (x0 == 0) goto B16;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B9;
+        goto B19;
 
     B15:
         return Result();
@@ -497,8 +496,6 @@ class TileDataDictionary
         if (ArmCondition.LT) goto B15;
         goto B7;
 
-    B5:
-
     B6:
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
@@ -508,19 +505,20 @@ class TileDataDictionary
         if (ArmCondition.LT) goto B6;
         goto B10;
 
-    B9:
+    B18:
         // cmp w23, w8
-        if (ArmCondition.GE) goto B5;
+        if (ArmCondition.GE) goto B6;
 
     B10:
         if (x9 == 0) goto B16;
-        // cmp w10, w11
+        // cmp w20, w10
         if (ArmCondition.HS) goto B17;
-        if (w9 == 0) goto B9;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B18;
         CallConstructor<Mysekai.GridPosition>(/* … */);
         if (x0 == 0) goto B16;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B9;
+        goto B18;
 
     B15:
         return Result();
@@ -552,7 +550,7 @@ class TileDataDictionary
     B6:
         // cmp w9, w10
         if (ArmCondition.HS) goto B12;
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         if (x8 == 0) goto B11;
         // cmp w9, w11
         if (ArmCondition.HS) goto B12;
@@ -669,7 +667,7 @@ class TileDataDictionary
 
     B4:
         // cmp x20, x8
-        if (ArmCondition.HS) goto B14;
+        if (ArmCondition.HS) goto B15;
         Mysekai.TileData.Clear(/* … */);
 
     B6:
@@ -677,11 +675,12 @@ class TileDataDictionary
         if (ArmCondition.GE) goto B13;
 
     B7:
-        if (x9 == 0) goto B15;
+        if (x9 == 0) goto B14;
         // cmp x20, x10
-        if (ArmCondition.HS) goto B14;
-        if (w9 == 0) goto B6;
-        if (x23 == 0) goto B15;
+        if (ArmCondition.HS) goto B15;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B6;
+        if (x23 == 0) goto B14;
         if (w8 != 0) goto B4;
         UnresolvedCall();
         goto B4;
@@ -722,7 +721,8 @@ class TileDataDictionary
     B9:
         // cmp w21, w9
         if (ArmCondition.HS) goto B18;
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (x20 == 0) goto B17;
         if (w8 != 0) goto B14;
         UnresolvedCall();
@@ -753,52 +753,53 @@ class TileDataDictionary
         if (ArmCondition.LT) goto B26;
         goto B5;
 
-    B4:
-        // cmp x22, x8
+    B29:
+        // cmp x21, x8
+        if (ArmCondition.HS) goto B27;
+        Mysekai.TileData.Clear(/* … */);
+
+    B31:
+        // cmp x21, x8
         if (ArmCondition.GE) goto B26;
 
     B5:
-        if (x8 == 0) goto B27;
-        // cmp x22, x9
-        if (ArmCondition.HS) goto B28;
-        if (w8 == 0) goto B4;
-        if (x21 == 0) goto B27;
-        if (w8 != 0) goto B11;
+        if (x8 == 0) goto B28;
+        // cmp x21, x9
+        if (ArmCondition.HS) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B31;
+        if (x25 == 0) goto B28;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B11:
-        // cmp x22, x8
-        if (ArmCondition.HS) goto B28;
+    B35:
+        // cmp x21, x8
+        if (ArmCondition.HS) goto B27;
         _ = Mysekai.TileData.IsExists;
-        if (w0 == 0) goto B4;
-        if (x21 == 0) goto B27;
-        if (w8 != 0) goto B16;
+        if (w0 == 0) goto B31;
+        if (x25 == 0) goto B28;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B16:
-        // cmp x22, x8
-        if (ArmCondition.HS) goto B28;
+    B37:
+        // cmp x21, x8
+        if (ArmCondition.HS) goto B27;
         _ = Mysekai.TileData.UId;
-        if (w8 == 0) goto B20;
+        if (w9 == 0) goto B40;
         Mysekai.MysekaiUniqueID.op_Equality(/* … */);
-        if (w0 == 0) goto B4;
-        goto B21;
+        if (w0 == 0) goto B31;
+        goto B41;
 
-    B20:
+    B40:
         UnresolvedCall();
         Mysekai.MysekaiUniqueID.op_Equality(/* … */);
-        if (w0 == 0) goto B4;
+        if (w0 == 0) goto B31;
 
-    B21:
-        if (x21 == 0) goto B27;
-        if (w8 != 0) goto B24;
+    B41:
+        if (x25 == 0) goto B28;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
-
-    B24:
-        // cmp x22, x8
-        if (ArmCondition.HS) goto B28;
-        Mysekai.TileData.Clear(/* … */);
-        goto B4;
+        goto B29;
 
     B26:
         return;
@@ -854,6 +855,11 @@ class TileDataDictionary
     B18:
         goto B22;
 
+    B65:
+        // cmp w20, w8
+        if (ArmCondition.HS) goto B49;
+        Mysekai.TileData.Clear(/* … */);
+
     B21:
 
     B22:
@@ -869,7 +875,7 @@ class TileDataDictionary
 
     B27:
         if (x8 != 0) goto B52;
-        goto B49;
+        goto B50;
 
     B29:
         UnresolvedCall();
@@ -877,49 +883,45 @@ class TileDataDictionary
 
     B30:
         UnresolvedCall();
-        if (x8 == 0) goto B49;
+        if (x8 == 0) goto B50;
 
     B52:
         // cmp w20, w9
-        if (ArmCondition.HS) goto B50;
-        if (w8 == 0) goto B21;
-        if (x26 == 0) goto B49;
+        if (ArmCondition.HS) goto B49;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
+        if (x26 == 0) goto B50;
         if (w8 != 0) goto B54;
         UnresolvedCall();
 
     B54:
         // cmp w20, w8
-        if (ArmCondition.HS) goto B50;
+        if (ArmCondition.HS) goto B49;
         _ = Mysekai.TileData.IsExists;
         if (w0 == 0) goto B21;
-        if (x26 == 0) goto B49;
+        if (x26 == 0) goto B50;
         if (w8 != 0) goto B56;
         UnresolvedCall();
 
     B56:
         // cmp w20, w8
-        if (ArmCondition.HS) goto B50;
+        if (ArmCondition.HS) goto B49;
         _ = Mysekai.TileData.UId;
-        if (w8 == 0) goto B60;
+        if (w9 == 0) goto B70;
         Mysekai.MysekaiUniqueID.op_Equality(/* … */);
         if (w0 == 0) goto B21;
         goto B61;
 
-    B60:
+    B70:
         UnresolvedCall();
         Mysekai.MysekaiUniqueID.op_Equality(/* … */);
         if (w0 == 0) goto B21;
 
     B61:
-        if (x26 == 0) goto B49;
-        if (w8 != 0) goto B63;
+        if (x26 == 0) goto B50;
+        if (w8 != 0) goto B65;
         UnresolvedCall();
-
-    B63:
-        // cmp w20, w8
-        if (ArmCondition.HS) goto B50;
-        Mysekai.TileData.Clear(/* … */);
-        goto B21;
+        goto B65;
 
     B48:
         return;
@@ -957,13 +959,13 @@ class TileDataDictionary
 
     B5:
         UnresolvedCall();
-        if (x20 == 0) goto B54;
+        if (x20 == 0) goto B52;
         if (x0 == 0) goto B8;
         UnresolvedCall();
         if (x0 == 0) goto B53;
 
     B8:
-        if (w8 == 0) goto B52;
+        if (w8 == 0) goto B67;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B11;
@@ -972,7 +974,7 @@ class TileDataDictionary
 
     B11:
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B52;
+        if (ArmCondition.EQ) goto B67;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B14;
@@ -981,7 +983,7 @@ class TileDataDictionary
 
     B14:
         // cmp w8, #2
-        if (ArmCondition.LS) goto B52;
+        if (ArmCondition.LS) goto B67;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B17;
@@ -990,7 +992,7 @@ class TileDataDictionary
 
     B17:
         // tst w8, #0xfffffffc
-        if (ArmCondition.EQ) goto B52;
+        if (ArmCondition.EQ) goto B67;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B20;
@@ -999,7 +1001,7 @@ class TileDataDictionary
 
     B20:
         // cmp w8, #4
-        if (ArmCondition.LS) goto B52;
+        if (ArmCondition.LS) goto B67;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B23;
@@ -1008,7 +1010,7 @@ class TileDataDictionary
 
     B23:
         // cmp w8, #5
-        if (ArmCondition.LS) goto B52;
+        if (ArmCondition.LS) goto B67;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B48;
@@ -1037,7 +1039,7 @@ class TileDataDictionary
 
     B34:
         if (x8 != 0) goto B38;
-        goto B54;
+        goto B52;
 
     B36:
         UnresolvedCall();
@@ -1045,27 +1047,26 @@ class TileDataDictionary
 
     B37:
         UnresolvedCall();
-        if (x8 == 0) goto B54;
+        if (x8 == 0) goto B52;
 
     B38:
         // cmp w20, w9
-        if (ArmCondition.HS) goto B52;
-        if (x22 == 0) goto B54;
+        if (ArmCondition.HS) goto B67;
+        if (x23 == 0) goto B52;
         if (w8 != 0) goto B42;
         UnresolvedCall();
 
     B42:
         // cmp w20, w8
-        if (ArmCondition.HS) goto B52;
+        if (ArmCondition.HS) goto B67;
         _ = Mysekai.TileData.IsNull;
         if (w0 == 0) goto B47;
-        Mysekai.TileDataFactory.Create(/* … */);
-        if (x19 == 0) goto B54;
-        // cmp w20, w8
-        if (ArmCondition.HS) goto B52;
+        if ((w8 & (1UL << 0)) == 0) goto B60;
+        if ((w8 & (1UL << 0)) == 0) goto B61;
 
-    B47:
-        return;
+    B58:
+        if (x8 != 0) goto B62;
+        goto B52;
 
     B48:
         UnresolvedCall();
@@ -1080,14 +1081,35 @@ class TileDataDictionary
         if ((w8 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
+    B60:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B58;
+
+    B61:
+        UnresolvedCall();
+        if (x8 == 0) goto B52;
+
+    B62:
+        if (w8 != 0) goto B64;
+        UnresolvedCall();
+
+    B64:
+        Mysekai.TileData.Allocate(/* … */);
+        if (x19 == 0) goto B52;
+        // cmp w20, w8
+        if (ArmCondition.HS) goto B67;
+
+    B47:
+        return;
+
+    B67:
+        UnresolvedCall();
+
     B52:
         UnresolvedCall();
 
     B53:
         UnresolvedCall();
-        UnresolvedCall();
-
-    B54:
         UnresolvedCall();
     }
 
@@ -1179,12 +1201,12 @@ class TileDataDictionary
         UnresolvedCall();
 
     B29:
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B59;
         UnresolvedCall();
 
-    B31:
+    B59:
         CP.LogUtility.LogError(/* … */);
-        return;
+        goto B75;
 
     B32:
         if ((w8 & (1UL << 0)) == 0) goto B36;
@@ -1214,20 +1236,12 @@ class TileDataDictionary
         if (ArmCondition.HS) goto B56;
         _ = Mysekai.TileData.IsNull;
         if (w0 == 0) goto B47;
-        Mysekai.TileDataFactory.Create(/* … */);
-        if (x20 == 0) goto B57;
-        // cmp w23, w8
-        if (ArmCondition.HS) goto B56;
+        if ((w8 & (1UL << 0)) == 0) goto B64;
+        if ((w8 & (1UL << 0)) == 0) goto B65;
 
-    B47:
-        if (x19 == 0) goto B57;
-        if (w8 != 0) goto B50;
-        UnresolvedCall();
-
-    B50:
-        // cmp w23, w8
-        if (ArmCondition.HS) goto B56;
-        TailCall(Sekai.Mysekai.TileData.Set);
+    B62:
+        if (x8 != 0) goto B66;
+        goto B57;
 
     B52:
         UnresolvedCall();
@@ -1241,6 +1255,37 @@ class TileDataDictionary
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B28;
         goto B29;
+
+    B64:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B62;
+
+    B65:
+        UnresolvedCall();
+        if (x8 == 0) goto B57;
+
+    B66:
+        if (w8 != 0) goto B68;
+        UnresolvedCall();
+
+    B68:
+        Mysekai.TileData.Allocate(/* … */);
+        if (x26 == 0) goto B57;
+        // cmp w23, w8
+        if (ArmCondition.HS) goto B56;
+
+    B47:
+        if (x19 == 0) goto B57;
+        if (w8 != 0) goto B73;
+        UnresolvedCall();
+
+    B73:
+        // cmp w23, w8
+        if (ArmCondition.HS) goto B56;
+        Mysekai.TileData.Set(/* … */);
+
+    B75:
+        return;
 
     B56:
         UnresolvedCall();
@@ -1285,12 +1330,12 @@ class TileDataDictionary
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B12:
+    B38:
         CP.LogUtility.LogError(/* … */);
-        return;
+        goto B50;
 
     B13:
         if ((w8 & (1UL << 0)) == 0) goto B17;
@@ -1320,20 +1365,12 @@ class TileDataDictionary
         if (ArmCondition.HS) goto B37;
         _ = Mysekai.TileData.IsNull;
         if (w0 == 0) goto B28;
-        Mysekai.TileDataFactory.Create(/* … */);
-        if (x24 == 0) goto B36;
-        // cmp w21, w8
-        if (ArmCondition.HS) goto B37;
+        if ((w8 & (1UL << 0)) == 0) goto B43;
+        if ((w8 & (1UL << 0)) == 0) goto B44;
 
-    B28:
-        if (x20 == 0) goto B36;
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        // cmp w21, w8
-        if (ArmCondition.HS) goto B37;
-        TailCall(Sekai.Mysekai.TileData.SetJointData);
+    B41:
+        if (x8 != 0) goto B45;
+        goto B36;
 
     B33:
         UnresolvedCall();
@@ -1346,6 +1383,37 @@ class TileDataDictionary
     B35:
         UnresolvedCall();
         goto B8;
+
+    B43:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+
+    B44:
+        UnresolvedCall();
+        if (x8 == 0) goto B36;
+
+    B45:
+        if (w8 != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
+        Mysekai.TileData.Allocate(/* … */);
+        if (x24 == 0) goto B36;
+        // cmp w21, w8
+        if (ArmCondition.HS) goto B37;
+
+    B28:
+        if (x20 == 0) goto B36;
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        // cmp w21, w8
+        if (ArmCondition.HS) goto B37;
+        Mysekai.TileData.SetJointData(/* … */);
+
+    B50:
+        return;
 
     B36:
         UnresolvedCall();
@@ -1380,7 +1448,7 @@ class TileDataDictionary
     B9:
         // cmp w9, w10
         if (ArmCondition.HS) goto B19;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         if (x8 == 0) goto B18;
         // cmp w9, w11
         if (ArmCondition.HS) goto B19;

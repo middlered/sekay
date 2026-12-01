@@ -162,12 +162,12 @@ class ScreenLayerMission
         if ((w0 & (1UL << 0)) == 0) goto B39;
         UnresolvedCall();
         CallConstructor<ScreenLayerMission.<>c__DisplayClass57_0>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B165;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B165:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -520,15 +520,8 @@ class ScreenLayerMission
         CallConstructor<ScreenLayerMission.TabCellData>(/* … */);
         if (x19 == 0) goto B23;
         if (w8 != 0) goto B10;
-        goto B9;
 
-    B25:
-        UnresolvedCall();
-        CallConstructor<ScreenLayerMission.TabCellData>(/* … */);
-        if (x19 == 0) goto B23;
-        if (w8 != 0) goto B10;
-
-    B9:
+    B26:
         UnresolvedCall();
 
     B10:
@@ -537,6 +530,13 @@ class ScreenLayerMission
         CallConstructor<UI.UIPartsLeftTabListTextCell.TextViewData>(/* … */);
         UnresolvedCall();
         return Result();
+
+    B25:
+        UnresolvedCall();
+        CallConstructor<ScreenLayerMission.TabCellData>(/* … */);
+        if (x19 == 0) goto B23;
+        if (w8 != 0) goto B10;
+        goto B26;
 
     B11:
         UnresolvedCall();
@@ -580,19 +580,19 @@ class ScreenLayerMission
 
     private void CreateEventMissionList()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.EventMissionView.CreateMissionList);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void CreateHonorMissionList()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.HonorMissionView.CreateMissionList);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -621,31 +621,51 @@ class ScreenLayerMission
 
     private void CreateMissionList(ScreenLayerMission.PageType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #5
-        if (ArmCondition.HI) goto B30;
-        TailJumpIndirect(x10);
-        if (x0 == 0) goto B31;
-        TailCall(Sekai.UI.BeginnerMissionV2View.CreateMissionList);
-        if (x0 == 0) goto B31;
-        TailCall(Sekai.UI.BeginnerMissionView.CreateMissionList);
+    B32:
+        // cmp w20, #2
+        if (ArmCondition.GT) goto B36;
+        if (w20 == 0) goto B4;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B42;
+        // cmp w20, #2
+        if (ArmCondition.NE) goto B30;
         TailCall(Sekai.ScreenLayerMission.CreateLiveMissionList);
-        if (x0 == 0) goto B31;
-        TailCall(Sekai.UI.EventMissionView.CreateMissionList);
-        if (x0 == 0) goto B31;
-        UI.NormalMissionView.CreateMissionList(/* … */);
-        if (x0 == 0) goto B31;
-        _ = UI.NormalMissionView.HasMission;
-        if ((w8 & (1UL << 0)) == 0) goto B23;
-        if (x0 == 0) goto B31;
-        goto B21;
+
+    B36:
+        // cmp w20, #3
+        if (ArmCondition.EQ) goto B6;
+        // cmp w20, #4
+        if (ArmCondition.EQ) goto B11;
+        // cmp w20, #5
+        if (ArmCondition.NE) goto B30;
         if (x0 == 0) goto B31;
         UI.HonorMissionView.CreateMissionList(/* … */);
         if (x0 == 0) goto B31;
         _ = UI.HonorMissionView.HasMission;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        if (x0 == 0) goto B31;
+        goto B21;
+
+    B4:
+        if (x0 == 0) goto B31;
+        TailCall(Sekai.UI.BeginnerMissionV2View.CreateMissionList);
+
+    B6:
+        if (x0 == 0) goto B31;
+        TailCall(Sekai.UI.EventMissionView.CreateMissionList);
+
+    B42:
+        if (x0 == 0) goto B31;
+        TailCall(Sekai.UI.BeginnerMissionView.CreateMissionList);
+
+    B11:
+        if (x0 == 0) goto B31;
+        UI.NormalMissionView.CreateMissionList(/* … */);
+        if (x0 == 0) goto B31;
+        _ = UI.NormalMissionView.HasMission;
         if ((w8 & (1UL << 0)) == 0) goto B25;
         if (x0 == 0) goto B31;
 
@@ -815,7 +835,7 @@ class ScreenLayerMission
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x22 == 0) goto B6;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -871,7 +891,6 @@ class ScreenLayerMission
         UI.LiveMissionView.Initialize(/* … */);
         if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
-        // cmp w8, #0
         UI.LiveMissionView.SetActive(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -919,9 +938,41 @@ class ScreenLayerMission
         ScreenLayerMission.CreateMissionList(/* … */);
         if (x0 == 0) goto B37;
         UI.UIPartsLeftTabListBase.Refresh(/* … */);
+        // cmp w21, #2
+        if (ArmCondition.GT) goto B44;
+        if (w21 == 0) goto B5;
+        // cmp w21, #1
+        if (ArmCondition.EQ) goto B13;
+        // cmp w21, #2
+        if (ArmCondition.NE) goto B12;
+        TutorialUtility.ShowTutorialSlideByType(/* … */);
+        if (x0 == 0) goto B37;
+        UI.LiveMissionView.Refresh(/* … */);
+        if (w20 == 0) goto B43;
+        if (x0 == 0) goto B37;
+        UI.LiveMissionView.SetContentFirstIndex(/* … */);
+
+    B43:
+        if (x0 == 0) goto B37;
+        UI.LiveMissionView.SetupMissionScreen(/* … */);
+        if (x0 == 0) goto B37;
+
+    B11:
+        TailCall(UnityEngine.Behaviour.set_enabled);
+
+    B44:
+        // cmp w21, #3
+        if (ArmCondition.EQ) goto B50;
+        // cmp w21, #4
+        if (ArmCondition.EQ) goto B30;
         // cmp w21, #5
-        if (ArmCondition.HI) goto B12;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B12;
+        if (x0 == 0) goto B37;
+        UI.HonorMissionView.Refresh(/* … */);
+        if (x0 == 0) goto B37;
+        TailCall(UnityEngine.Behaviour.set_enabled);
+
+    B5:
         if (x0 == 0) goto B37;
         UI.BeginnerMissionV2View.Refresh(/* … */);
         if (w1 == 0) goto B9;
@@ -931,12 +982,21 @@ class ScreenLayerMission
 
     B9:
         if (x0 == 0) goto B37;
-
-    B11:
         TailCall(UnityEngine.Behaviour.set_enabled);
+
+    B50:
+        if (x0 == 0) goto B37;
+        UI.EventMissionView.Refresh(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B36;
+        // cmp w8, #0
+        if (x0 != 0) goto B11;
+        goto B37;
 
     B12:
         return;
+
+    B13:
         if (x0 == 0) goto B37;
         UI.BeginnerMissionView.Refresh(/* … */);
         if (w1 == 0) goto B17;
@@ -947,30 +1007,10 @@ class ScreenLayerMission
     B17:
         if (x0 == 0) goto B37;
         TailCall(UnityEngine.Behaviour.set_enabled);
-        TutorialUtility.ShowTutorialSlideByType(/* … */);
-        if (x0 == 0) goto B37;
-        UI.LiveMissionView.Refresh(/* … */);
-        if (w20 == 0) goto B23;
-        if (x0 == 0) goto B37;
-        UI.LiveMissionView.SetContentFirstIndex(/* … */);
 
-    B23:
-        if (x0 == 0) goto B37;
-        UI.LiveMissionView.SetupMissionScreen(/* … */);
-        if (x0 == 0) goto B37;
-        TailCall(UnityEngine.Behaviour.set_enabled);
-        if (x0 == 0) goto B37;
-        UI.EventMissionView.Refresh(/* … */);
-        if (w8 == 0) goto B36;
-        // cmp w8, #0
-        if (x0 != 0) goto B11;
-        goto B37;
+    B30:
         if (x0 == 0) goto B37;
         UI.NormalMissionView.Refresh(/* … */);
-        if (x0 == 0) goto B37;
-        TailCall(UnityEngine.Behaviour.set_enabled);
-        if (x0 == 0) goto B37;
-        UI.HonorMissionView.Refresh(/* … */);
         if (x0 == 0) goto B37;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
@@ -1044,18 +1084,18 @@ class ScreenLayerMission
 
     private void OnClickAdReward()
     {
-        // Generated implementations: 1, 640 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 636 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.AdRewardManager.DisplayAd);
 
     B4:
@@ -1160,7 +1200,8 @@ class ScreenLayerMission
 
     B7:
         if (x19 == 0) goto B23;
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
@@ -1174,11 +1215,11 @@ class ScreenLayerMission
         if (x0 != 0) goto B19;
         goto B23;
 
-    B16:
-        TailCall(Sekai.ScreenLayerMission.BonusMissionAchieved);
-
     B17:
         TailCall(Sekai.ScreenLayerMission.SetupOldBonusMissionDetailDialog);
+
+    B16:
+        TailCall(Sekai.ScreenLayerMission.BonusMissionAchieved);
 
     B18:
         _ = MasterEventMissionModel.Requirement1;
@@ -1436,9 +1477,41 @@ class ScreenLayerMission
 
     private void OnClickReceiveAll()
     {
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B38;
+        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B8;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        if (x0 == 0) goto B29;
+        UI.LiveMissionView.GetReceivableMissionAll(/* … */);
+        if (x0 == 0) goto B29;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
+        TailCall(Sekai.ScreenLayerMission.ExecuteApi);
+
+    B38:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B18;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B13;
         // cmp w8, #5
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+        UnresolvedCall();
+
+    B43:
+        if (x0 == 0) goto B29;
+        UI.HonorMissionView.GetReceivableMissionAll(/* … */);
+        if (x0 == 0) goto B29;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
+        TailCall(Sekai.ScreenLayerMission.ExecuteApi);
+
+    B2:
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1449,8 +1522,13 @@ class ScreenLayerMission
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         TailCall(Sekai.ScreenLayerMission.ExecuteApi);
 
+    B18:
+        TailCall(Sekai.ScreenLayerMission.ReceiveAllEventMission);
+
     B7:
         return;
+
+    B8:
         if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
@@ -1460,31 +1538,14 @@ class ScreenLayerMission
         if (x0 == 0) goto B29;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         TailCall(Sekai.ScreenLayerMission.ExecuteApi);
+
+    B13:
         if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
     B15:
         if (x0 == 0) goto B29;
-        UI.LiveMissionView.GetReceivableMissionAll(/* … */);
-        if (x0 == 0) goto B29;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        TailCall(Sekai.ScreenLayerMission.ExecuteApi);
-        TailCall(Sekai.ScreenLayerMission.ReceiveAllEventMission);
-        if ((w8 & (1UL << 0)) != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        if (x0 == 0) goto B29;
         UI.NormalMissionView.GetReceivableMissionAll(/* … */);
-        if (x0 == 0) goto B29;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        TailCall(Sekai.ScreenLayerMission.ExecuteApi);
-        if ((w8 & (1UL << 0)) != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-        if (x0 == 0) goto B29;
-        UI.HonorMissionView.GetReceivableMissionAll(/* … */);
         if (x0 == 0) goto B29;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         TailCall(Sekai.ScreenLayerMission.ExecuteApi);
@@ -1527,12 +1588,12 @@ class ScreenLayerMission
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B72:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -1561,12 +1622,12 @@ class ScreenLayerMission
     B22:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B73:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -1589,10 +1650,12 @@ class ScreenLayerMission
     B33:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B34:
-        if (w8 == 0) goto B40;
+    B74:
+        if ((w8 & (1UL << 0)) == 0) goto B76;
         MissionUtility.HasBeginnerMissions(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B42;
+
+    B76:
         if (w8 == 0) goto B43;
 
     B37:
@@ -1602,10 +1665,6 @@ class ScreenLayerMission
         System.Delegate.Combine(/* … */);
         if (x0 != 0) goto B47;
         goto B48;
-
-    B40:
-        if (w8 != 0) goto B37;
-        goto B43;
 
     B42:
         UnresolvedCall();
@@ -1661,27 +1720,27 @@ class ScreenLayerMission
 
     B58:
         UnresolvedCall();
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
 
-    B68:
+    B77:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B71;
+        if (ArmCondition.NE) goto B80;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B34;
+        if (x21 == 0) goto B74;
         UnresolvedCall();
 
-    B71:
+    B80:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1740,7 +1799,7 @@ class ScreenLayerMission
         if (x22 == 0) goto B24;
         MasterDataManager.GetMasterEvent(/* … */);
         if (x0 == 0) goto B24;
-        if (w8 == 0) goto B22;
+        if (w9 == 0) goto B28;
         TimeUtility.IsWithinCurrentTime(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
 
@@ -1764,7 +1823,7 @@ class ScreenLayerMission
         if (w8 == 0) goto B25;
         TailCall(Sekai.ScreenLayerMission.ExecuteApi);
 
-    B22:
+    B28:
         UnresolvedCall();
         TimeUtility.IsWithinCurrentTime(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
@@ -1788,32 +1847,52 @@ class ScreenLayerMission
     {
         UnresolvedCall();
         if (x20 == 0) goto B17;
-        // cmp w8, #5
-        if (ArmCondition.HI) goto B15;
-        TailJumpIndirect(x10);
-        ScreenLayerMission.SetActiveView(/* … */);
-        if (x0 == 0) goto B17;
-        UI.BeginnerMissionV2View.SetActive(/* … */);
-        goto B15;
-        ScreenLayerMission.SetActiveView(/* … */);
-        if (x0 == 0) goto B17;
-        UI.BeginnerMissionView.SetActive(/* … */);
-        goto B15;
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B23;
+        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B28;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B15;
         ScreenLayerMission.SetActiveView(/* … */);
         if (x0 == 0) goto B17;
         UI.LiveMissionView.SetActive(/* … */);
         goto B15;
+
+    B23:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B5;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B7;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B15;
+        ScreenLayerMission.SetActiveView(/* … */);
+        if (x0 == 0) goto B17;
+        UI.HonorMissionView.SetActive(/* … */);
+        goto B15;
+
+    B3:
+        ScreenLayerMission.SetActiveView(/* … */);
+        if (x0 == 0) goto B17;
+        UI.BeginnerMissionV2View.SetActive(/* … */);
+        goto B15;
+
+    B5:
         ScreenLayerMission.SetActiveView(/* … */);
         if (x0 == 0) goto B17;
         UI.EventMissionView.SetActive(/* … */);
         goto B15;
+
+    B28:
+        ScreenLayerMission.SetActiveView(/* … */);
+        if (x0 == 0) goto B17;
+        UI.BeginnerMissionView.SetActive(/* … */);
+        goto B15;
+
+    B7:
         ScreenLayerMission.SetActiveView(/* … */);
         if (x0 == 0) goto B17;
         UI.NormalMissionView.SetActive(/* … */);
-        goto B15;
-        ScreenLayerMission.SetActiveView(/* … */);
-        if (x0 == 0) goto B17;
-        UI.HonorMissionView.SetActive(/* … */);
 
     B15:
         if (x0 == 0) goto B17;
@@ -1946,12 +2025,12 @@ class ScreenLayerMission
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -2069,7 +2148,7 @@ class ScreenLayerMission
 
     private void SetTab()
     {
-        // Generated implementations: 4, 372 bytes total.
+        // Generated implementations: 4, 360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2127,19 +2206,19 @@ class ScreenLayerMission
 
     private void SetupBeginnerScreen()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetupBeginnerV2Screen()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2147,15 +2226,16 @@ class ScreenLayerMission
     {
         if (x0 == 0) goto B5;
         UI.EventMissionView.Refresh(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         // cmp w8, #0
+        goto B9;
+
+    B8:
+
+    B9:
         if (x0 == 0) goto B5;
-
-    B3:
         TailCall(UnityEngine.Behaviour.set_enabled);
-
-    B4:
-        if (x0 != 0) goto B3;
 
     B5:
         UnresolvedCall();
@@ -2168,10 +2248,10 @@ class ScreenLayerMission
 
     private void SetupHonorScreen()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

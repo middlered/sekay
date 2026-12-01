@@ -42,12 +42,12 @@ class ScreenLayerCostumeShopCharacterSelect
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -147,10 +147,10 @@ class ScreenLayerCostumeShopCharacterSelect
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         ScreenLayerCharacterSelectBase.OnInitComponent(/* … */);
         TailCall(Sekai.TutorialUtility.ShowTutorialSlideByType);
     }
@@ -205,12 +205,12 @@ class ScreenLayerCostumeShopCharacterSelect
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B47;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B75:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -219,22 +219,22 @@ class ScreenLayerCostumeShopCharacterSelect
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B53;
-        if (x8 == 0) goto B54;
-        if (x0 == 0) goto B55;
-        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        if (x21 == 0) goto B55;
+        if (x8 == 0) goto B53;
         if (x0 == 0) goto B56;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        if (x0 == 0) goto B54;
         System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B17:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B76:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -247,8 +247,8 @@ class ScreenLayerCostumeShopCharacterSelect
         if (x9 == 0) goto B17;
         // cmp w25, w9
         if (ArmCondition.NE) goto B17;
-        if (x8 == 0) goto B36;
-        if (x20 == 0) goto B37;
+        if (x8 == 0) goto B37;
+        if (x20 == 0) goto B36;
         if (x0 == 0) goto B38;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B17;
@@ -278,16 +278,16 @@ class ScreenLayerCostumeShopCharacterSelect
     B38:
         UnresolvedCall();
         goto B57;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
-        goto B45;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
+        goto B77;
 
-    B45:
+    B77:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B50;
+        if (ArmCondition.NE) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         goto B31;
@@ -296,16 +296,10 @@ class ScreenLayerCostumeShopCharacterSelect
 
     B48:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B59;
+        if (x19 != 0) goto B79;
 
     B49:
         return;
-
-    B50:
-
-    B51:
-        UnresolvedCall();
-        goto B71;
 
     B52:
         UnresolvedCall();
@@ -331,32 +325,35 @@ class ScreenLayerCostumeShopCharacterSelect
     B58:
         UnresolvedCall();
 
+    B79:
+        UnresolvedCall();
+
     B59:
         UnresolvedCall();
-        goto B51;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B67;
-        goto B70;
+        goto B81;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B80;
+        goto B71;
 
-    B67:
-        goto B70;
-        goto B70;
-        goto B70;
+    B80:
 
-    B70:
+    B81:
+        goto B71;
+        goto B71;
 
     B71:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B74;
+        if (ArmCondition.NE) goto B83;
         UnresolvedCall();
         UnresolvedCall();
         goto B48;
 
-    B74:
+    B83:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -364,7 +361,7 @@ class ScreenLayerCostumeShopCharacterSelect
 
     private IEnumerator UpdateReadHistory()
     {
-        // Generated implementations: 6, 360 bytes total.
+        // Generated implementations: 6, 364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -377,7 +374,7 @@ class ScreenLayerCostumeShopCharacterSelect
 
     private IEnumerator UpdateTabReadHistory()
     {
-        // Generated implementations: 12, 5680 bytes total.
+        // Generated implementations: 12, 5652 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

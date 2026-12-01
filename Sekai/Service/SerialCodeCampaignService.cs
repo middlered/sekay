@@ -39,7 +39,7 @@ class SerialCodeCampaignService
 
     private int[] CreateReleasedActionSetIds(MasterSerialCodeCampaignRewardModel[] rewards)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -97,7 +97,7 @@ class SerialCodeCampaignService
 
     private SerialCodeCampaignService.Response CreateResponse(int campaignId, UserSerialCodeProcessResponse response, long currentTime)
     {
-        // Generated implementations: 3, 148 bytes total.
+        // Generated implementations: 3, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -119,18 +119,56 @@ class SerialCodeCampaignService
         if (x19 == 0) goto B51;
         Service.SerialCodeCampaignService.GetReceivedRewards(/* … */);
         if (x0 == 0) goto B7;
-        if (w8 == 0) goto B8;
-        if (x21 != 0) goto B12;
-        goto B9;
+        if (w8 == 0) goto B56;
+        if (x1 != 0) goto B60;
+        goto B57;
 
     B7:
-        goto B13;
+        goto B61;
 
-    B8:
+    B56:
         UnresolvedCall();
-        if (x21 != 0) goto B12;
+        if (x1 != 0) goto B60;
 
-    B9:
+    B57:
+        if (w9 != 0) goto B59;
+        UnresolvedCall();
+
+    B59:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B60:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+
+    B61:
+        Service.SerialCodeCampaignService.CreateReleasedActionSetIds(/* … */);
+        ReleasedActionSets.CreateReleasedActionSets(/* … */);
+        if (w8 == 0) goto B64;
+        if (x1 != 0) goto B68;
+        goto B65;
+
+    B64:
+        UnresolvedCall();
+        if (x1 != 0) goto B68;
+
+    B65:
+        if (w9 != 0) goto B67;
+        UnresolvedCall();
+
+    B67:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B68:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B69;
+        UnresolvedCall();
+
+    B69:
+        if (x23 != 0) goto B70;
         if (w9 != 0) goto B11;
         UnresolvedCall();
 
@@ -139,54 +177,16 @@ class SerialCodeCampaignService
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
-        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-
-    B13:
-        Service.SerialCodeCampaignService.CreateReleasedActionSetIds(/* … */);
-        ReleasedActionSets.CreateReleasedActionSets(/* … */);
-        if (w8 == 0) goto B16;
-        if (x24 != 0) goto B20;
-        goto B17;
-
-    B16:
-        UnresolvedCall();
-        if (x24 != 0) goto B20;
-
-    B17:
-        if (w9 != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B20:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
-        if (x24 != 0) goto B26;
-        if (w9 != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B26:
+    B70:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B51;
+        if (x24 == 0) goto B51;
         // cmp w8, #1
-        if (x24 == 0) goto B34;
+        if (x23 == 0) goto B34;
         if (x25 == 0) goto B41;
         if (ArmCondition.LT) goto B48;
 
@@ -247,7 +247,7 @@ class SerialCodeCampaignService
 
     public UniTask<SerialCodeCampaignService.Response> ExecuteReceiveAPI(int campaignId, CancellationToken ct)
     {
-        // Async MoveNext: 1404 bytes, 76 blocks, 28 conditional branches.
+        // Async MoveNext: 1348 bytes, 73 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -257,17 +257,17 @@ class SerialCodeCampaignService
         // Async call: Sekai.ApiData.UserSerialCodeProcessRequest..ctor x1
         // Async call: Sekai.Service.SerialCodeCampaignService.CreateResponse x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1516 bytes total.
+        // Generated implementations: 3, 1460 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -280,7 +280,7 @@ class SerialCodeCampaignService
     private MasterSerialCodeCampaignRewardModel[] GetReceivedRewards(int campaignId, IReadOnlyList<int> serialCodeCampaignRewardIds)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B103;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -301,7 +301,7 @@ class SerialCodeCampaignService
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B103:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B78;
         MasterDataManager.GetSerialCodeCampaign(/* … */);
@@ -356,7 +356,7 @@ class SerialCodeCampaignService
         if ((w0 & (1UL << 0)) == 0) goto B58;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B75;
+        if (x22 == 0) goto B74;
         if (x9 == 0) goto B27;
 
     B25:
@@ -373,7 +373,7 @@ class SerialCodeCampaignService
     B29:
         CallIndirect(x8);
         if (x21 == 0) goto B73;
-        if (x20 == 0) goto B74;
+        if (x20 == 0) goto B75;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
@@ -506,35 +506,35 @@ class SerialCodeCampaignService
 
     B79:
         UnresolvedCall();
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
 
-    B98:
+    B104:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B102;
+        if (ArmCondition.NE) goto B106;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B59;
         goto B66;
 
-    B102:
+    B106:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

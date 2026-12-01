@@ -11,7 +11,7 @@ class EditGameState
     public void OnEnter()
     {
         // Generated implementations: 2, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -26,45 +26,50 @@ class EditGameState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
-        if (x19 == 0) goto B27;
+        if (x20 == 0) goto B27;
         Mysekai.EventDispatcher.Publish(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.ShowGridEventData>(/* … */);
-        if (x19 == 0) goto B27;
+        if (x20 == 0) goto B27;
         Mysekai.EventDispatcher.Publish(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
-        if (w8 == 0) goto B8;
-        if (x20 != 0) goto B12;
-        goto B9;
+        if (w8 == 0) goto B32;
+        if (x1 == 0) goto B9;
 
-    B8:
+    B31:
+        Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B13;
+        goto B27;
+
+    B32:
         UnresolvedCall();
-        if (x20 != 0) goto B12;
+        if (x1 != 0) goto B31;
 
     B9:
-        if (w9 != 0) goto B11;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B11:
+    B33:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B12:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
+
+    B13:
         if (w8 == 0) goto B17;
         if (x20 == 0) goto B18;
 
     B15:
-        if (x19 != 0) goto B21;
+        if (x19 != 0) goto B34;
         goto B27;
 
     B17:
@@ -81,21 +86,21 @@ class EditGameState
         UnresolvedCall();
         if (x19 == 0) goto B27;
 
-    B21:
+    B34:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.HideTweetsEvent>(/* … */);
-        if (x19 == 0) goto B27;
+        if (x20 == 0) goto B27;
         Mysekai.EventDispatcher.Publish(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
         if (x0 == 0) goto B27;
         Mysekai.FieldCamera.ChangeState(/* … */);
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B26:
+    B36:
         return;
 
     B27:
@@ -105,7 +110,7 @@ class EditGameState
     public void OnExit()
     {
         // Generated implementations: 2, 576 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -120,15 +125,15 @@ class EditGameState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B4:
-        if (x20 == 0) goto B24;
+    B27:
+        if (x0 == 0) goto B24;
         Mysekai.EventDispatcher.Publish(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
@@ -147,7 +152,7 @@ class EditGameState
         if (x20 == 0) goto B15;
 
     B12:
-        if (x19 != 0) goto B18;
+        if (x19 != 0) goto B29;
         goto B24;
 
     B14:
@@ -164,20 +169,20 @@ class EditGameState
         UnresolvedCall();
         if (x19 == 0) goto B24;
 
-    B18:
+    B29:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.ShowTweetsEvent>(/* … */);
-        if (x19 == 0) goto B24;
+        if (x20 == 0) goto B24;
         Mysekai.EventDispatcher.Publish(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
         Mysekai.Site.SiteObjectManager.ShowAll(/* … */);
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B22:
+    B31:
 
     B23:
         return;

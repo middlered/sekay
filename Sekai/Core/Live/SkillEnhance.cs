@@ -38,7 +38,7 @@ class SkillEnhance
         if (x0 == 0) goto B37;
         MasterDataManager.GetMasterCard(/* … */);
         if (x22 == 0) goto B37;
-        if (x22 == 0) goto B37;
+        if (x23 == 0) goto B37;
         if (x0 == 0) goto B20;
         if (x20 == 0) goto B26;
         // cmp w8, #1
@@ -47,14 +47,14 @@ class SkillEnhance
 
     B9:
 
-    B10:
-        // cmp w24, w8
-        if (ArmCondition.GE) goto B22;
+    B42:
+        // cmp w25, w8
+        if (ArmCondition.GE) goto B43;
 
     B11:
         if (x26 == 0) goto B37;
         // cmp w8, w9
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B42;
         if (x8 == 0) goto B37;
         if (x0 == 0) goto B37;
         _ = MasterSkillEnhanceCondition.UnitType;
@@ -65,14 +65,14 @@ class SkillEnhance
         _ = MasterSkillEnhanceCondition.UnitType;
         // cmp w26, w0
         if (ArmCondition.EQ) goto B9;
-        goto B10;
+        goto B42;
 
     B20:
         // cmp w8, #1
         if (ArmCondition.GE) goto B38;
 
-    B22:
-        // cmp w23, #3
+    B43:
+        // cmp w24, #3
         if (x20 == 0) goto B37;
 
     B23:
@@ -88,12 +88,12 @@ class SkillEnhance
         // cmp w8, #1
         if (ArmCondition.LT) goto B37;
 
-    B28:
-        if (x10 == 0) goto B37;
-        // cmp w11, w12
+    B44:
+        if (x9 == 0) goto B37;
+        // cmp w10, w11
         if (ArmCondition.NE) goto B36;
-        if (ArmCondition.NE) goto B28;
-        // cmp w23, #3
+        if (ArmCondition.NE) goto B44;
+        // cmp w24, #3
         if (x20 != 0) goto B23;
         goto B37;
 

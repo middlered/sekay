@@ -5,7 +5,7 @@ class HarvestUserDataManager
 {
     private HarvestUserDataManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -19,15 +19,15 @@ class HarvestUserDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B9:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B8:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Mysekai.HarvestService>(/* … */);
@@ -92,6 +92,8 @@ class HarvestUserDataManager
         if (x0 == 0) goto B20;
         goto B5;
 
+    B21:
+
     B4:
         if (x0 == 0) goto B20;
 
@@ -126,17 +128,16 @@ class HarvestUserDataManager
         // cmp w12, w11
         if (ArmCondition.LO) goto B20;
         // cmp x10, x9
-        if (ArmCondition.NE) goto B20;
-        goto B4;
+        if (ArmCondition.EQ) goto B21;
+
+    B20:
+        UnresolvedCall();
 
     B19:
         MysekaiUserDataUtility.GetFixtureTotalCount(/* … */);
         MysekaiUserDataUtility.GetFixtureMaxCount(/* … */);
         // cmp w8, w0
         return Result();
-
-    B20:
-        UnresolvedCall();
     }
 
     public bool CanCollectMaterial(int resourceId, int quantity)
@@ -155,6 +156,8 @@ class HarvestUserDataManager
     B4:
         if (x0 == 0) goto B23;
         goto B7;
+
+    B24:
 
     B6:
         if (x0 == 0) goto B23;
@@ -190,8 +193,10 @@ class HarvestUserDataManager
         // cmp w12, w11
         if (ArmCondition.LO) goto B23;
         // cmp x10, x9
-        if (ArmCondition.NE) goto B23;
-        goto B6;
+        if (ArmCondition.EQ) goto B24;
+
+    B23:
+        UnresolvedCall();
 
     B21:
         MysekaiUserDataUtility.GetTotalMaterialPossession(/* … */);
@@ -200,41 +205,38 @@ class HarvestUserDataManager
 
     B22:
         return Result();
-
-    B23:
-        UnresolvedCall();
     }
 
     public bool CanCollectResource(MysekaiDropItemModel dropItemModel)
     {
-        if (x1 == 0) goto B9;
+        if (x1 == 0) goto B15;
         // cmp w8, #0x2c
-        if (ArmCondition.HI) goto B8;
+        if (ArmCondition.HI) goto B13;
         // tst x9, x10
         if (ArmCondition.EQ) goto B4;
         return Result();
 
     B4:
         // cmp x8, #0x27
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B14;
         // cmp x8, #0x29
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B13;
         TailCall(Sekai.Mysekai.HarvestUserDataManager.CanCollectMaterial);
 
-    B7:
-        TailCall(Sekai.Mysekai.HarvestUserDataManager.CanCollectFixture);
-
-    B8:
+    B13:
         return Result();
 
-    B9:
+    B14:
+        TailCall(Sekai.Mysekai.HarvestUserDataManager.CanCollectFixture);
+
+    B15:
         UnresolvedCall();
     }
 
     public bool CanCollectResource(int resourceId, ResourceType resourceType, int quantity)
     {
         // cmp w2, #0x2c
-        if (ArmCondition.HI) goto B7;
+        if (ArmCondition.HI) goto B8;
         // tst x9, x10
         if (ArmCondition.EQ) goto B3;
         return Result();
@@ -243,14 +245,14 @@ class HarvestUserDataManager
         // cmp x8, #0x27
         if (ArmCondition.EQ) goto B6;
         // cmp x8, #0x29
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B8;
         TailCall(Sekai.Mysekai.HarvestUserDataManager.CanCollectMaterial);
+
+    B8:
+        return Result();
 
     B6:
         TailCall(Sekai.Mysekai.HarvestUserDataManager.CanCollectFixture);
-
-    B7:
-        return Result();
     }
 
     public void Dispose()
@@ -274,7 +276,7 @@ class HarvestUserDataManager
 
     public UniTask ExecuteHarvestLogData()
     {
-        // Async MoveNext: 5800 bytes, 379 blocks, 156 conditional branches.
+        // Async MoveNext: 5608 bytes, 369 blocks, 147 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Api.PostUserMysekaiGatherApi..ctor x1
         // Async call: Sekai.Api.PostUserMysekaiTutorialGatherApi..ctor x1
@@ -296,11 +298,11 @@ class HarvestUserDataManager
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x4
-        // Generated implementations: 4, 5884 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 4, 5684 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -317,27 +319,26 @@ class HarvestUserDataManager
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
-        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         if (x20 == 0) goto B16;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B14;
+        if (ArmCondition.LT) goto B15;
         goto B9;
+
+    B17:
 
     B8:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B14;
+        if (ArmCondition.GE) goto B15;
 
     B9:
         if (x9 == 0) goto B16;
         if (w10 != 0) goto B8;
         if (x0 == 0) goto B16;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w0 == 0) goto B15;
-        goto B8;
-
-    B14:
+        if (w0 != 0) goto B17;
         return Result();
 
     B15:
@@ -371,7 +372,7 @@ class HarvestUserDataManager
 
     public int GetLocalBreakTimePointIncrease()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -550,22 +551,19 @@ class HarvestUserDataManager
     B2:
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B41;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B53;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B54;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B53:
         UnresolvedCall();
-        goto B9;
-
-    B8:
-
-    B9:
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B42;
+
+    B10:
 
     B11:
         if (x9 == 0) goto B15;
@@ -622,6 +620,13 @@ class HarvestUserDataManager
         UnresolvedCall();
         goto B35;
 
+    B54:
+        CallIndirect(x9);
+        if (x0 != 0) goto B10;
+
+    B42:
+        goto B27;
+
     B34:
 
     B35:
@@ -643,25 +648,22 @@ class HarvestUserDataManager
     B41:
         UnresolvedCall();
 
-    B42:
-        goto B27;
-
     B43:
         UnresolvedCall();
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
 
-    B47:
+    B55:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B29;
         goto B36;
 
-    B51:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -669,7 +671,7 @@ class HarvestUserDataManager
 
     public int GetUnreflectedBreakTimeIncrease(long serverLastIncreaseAt)
     {
-        // Generated implementations: 2, 68 bytes total.
+        // Generated implementations: 2, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -713,7 +715,7 @@ class HarvestUserDataManager
 
     public IEnumerable<UserMysekaiTreasureBox> GetUnspawnTresureBoxes()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -929,9 +931,9 @@ class HarvestUserDataManager
         if ((w8 & (1UL << 0)) == 0) goto B73;
 
     B61:
-        if (w8 == 0) goto B74;
+        if (w8 == 0) goto B85;
 
-    B62:
+    B83:
         CP.LogUtility.LogError(/* … */);
         goto B69;
 
@@ -946,9 +948,9 @@ class HarvestUserDataManager
         if ((w8 & (1UL << 0)) == 0) goto B78;
 
     B67:
-        if (w8 == 0) goto B79;
+        if (w8 == 0) goto B86;
 
-    B68:
+    B84:
         CP.LogUtility.WriteLog(/* … */);
 
     B69:
@@ -968,11 +970,11 @@ class HarvestUserDataManager
 
     B73:
         UnresolvedCall();
-        if (w8 != 0) goto B62;
+        if (w8 != 0) goto B83;
 
-    B74:
+    B85:
         UnresolvedCall();
-        goto B62;
+        goto B83;
 
     B75:
         UnresolvedCall();
@@ -988,11 +990,11 @@ class HarvestUserDataManager
 
     B78:
         UnresolvedCall();
-        if (w8 != 0) goto B68;
+        if (w8 != 0) goto B84;
 
-    B79:
+    B86:
         UnresolvedCall();
-        goto B68;
+        goto B84;
 
     B80:
         UnresolvedCall();
@@ -1071,12 +1073,12 @@ class HarvestUserDataManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1104,20 +1106,20 @@ class HarvestUserDataManager
 
     B17:
         UnresolvedCall();
-        goto B20;
-        goto B20;
-        goto B20;
+        goto B25;
+        goto B25;
+        goto B25;
 
-    B20:
+    B25:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();
 
-    B23:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1138,12 +1140,12 @@ class HarvestUserDataManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1171,20 +1173,20 @@ class HarvestUserDataManager
 
     B17:
         UnresolvedCall();
-        goto B20;
-        goto B20;
-        goto B20;
+        goto B25;
+        goto B25;
+        goto B25;
 
-    B20:
+    B25:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();
 
-    B23:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1192,7 +1194,7 @@ class HarvestUserDataManager
 
     public void RemoveReflectedBreakTimeStacks(int currentServerPoint, long apiStartTimestamp)
     {
-        // Generated implementations: 1, 52 bytes total.
+        // Generated implementations: 1, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1241,18 +1243,18 @@ class HarvestUserDataManager
 
     private UniTask ScheduleExecuteHarvestLogData()
     {
-        // Async MoveNext: 1888 bytes, 122 blocks, 52 conditional branches.
+        // Async MoveNext: 1776 bytes, 116 blocks, 46 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ClientConfig.Mysekai.get_HarvestAPIInterval x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1900 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1788 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1267,10 +1269,10 @@ class HarvestUserDataManager
 
     public void StartProcess()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1302,7 +1304,7 @@ class HarvestUserDataManager
 
     public UniTask<bool> SyncTresureBoxSpawned(int siteId, int seq, MysekaiSiteHarvestRefreshType mysekaiSiteHarvestRefreshType, float x, float z)
     {
-        // Async MoveNext: 2048 bytes, 117 blocks, 42 conditional branches.
+        // Async MoveNext: 2004 bytes, 114 blocks, 39 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Api.PatchUserMysekaiSpawnApi..ctor x1
         // Async call: Sekai.ApiData.UserMysekaiHarvestSpawnRequest..ctor x1
@@ -1313,17 +1315,17 @@ class HarvestUserDataManager
         // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Remove x2
         // Async call: System.Enum.ToString x1
         // Async call: System.String.ToLower x1
-        // Generated implementations: 2, 2140 bytes total.
+        // Generated implementations: 2, 2096 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1339,10 +1341,10 @@ class HarvestUserDataManager
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: UnityEngine.Time.get_deltaTime x1
         // Generated implementations: 2, 944 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1430,10 +1432,10 @@ class HarvestUserDataManager
 
     private static void set_Instance(HarvestUserDataManager value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 

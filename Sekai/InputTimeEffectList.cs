@@ -65,8 +65,8 @@ class InputTimeEffectList
     B11:
         goto B15;
 
-    B12:
-        if (x23 == 0) goto B52;
+    B54:
+        if (x0 == 0) goto B52;
         SoundManager.PlaySEOneShot(/* … */);
 
     B14:
@@ -91,12 +91,12 @@ class InputTimeEffectList
         UnresolvedCall();
         CallConstructor<UnityEngine.EventSystems.PointerEventData>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B56;
         UnresolvedCall();
 
-    B21:
+    B56:
         _ = UnityEngine.InputSystem.EnhancedTouch.Touch.screenPosition;
-        if (x23 == 0) goto B52;
+        if (x22 == 0) goto B52;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x0 == 0) goto B52;
@@ -122,22 +122,22 @@ class InputTimeEffectList
 
     B31:
         _ = UnityEngine.InputSystem.EnhancedTouch.Touch.time;
-        if (w8 != 0) goto B33;
+        if (w8 != 0) goto B57;
         UnresolvedCall();
 
-    B33:
-        if (x23 == 0) goto B52;
+    B57:
+        if (x22 == 0) goto B52;
         InputTimeEffect.SetEffect(/* … */);
         if (w8 != 0) goto B41;
         goto B40;
 
     B36:
-        if (w8 != 0) goto B38;
+        if (w8 != 0) goto B58;
         UnresolvedCall();
 
-    B38:
+    B58:
         _ = UnityEngine.InputSystem.EnhancedTouch.Touch.time;
-        if (x23 == 0) goto B52;
+        if (x22 == 0) goto B52;
         InputTimeEffect.SetEffect(/* … */);
         if (w8 != 0) goto B41;
 
@@ -147,16 +147,16 @@ class InputTimeEffectList
     B41:
         Live.LiveConfig.GetNoteViewProgress(/* … */);
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B43;
+        if (x0 == 0) goto B59;
         // cmp x8, x1
         if (ArmCondition.NE) goto B53;
 
-    B43:
-        if (w8 != 0) goto B45;
+    B59:
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
 
-    B45:
-        if (x23 == 0) goto B52;
+    B61:
+        if (x22 == 0) goto B52;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B52;
         _ = UnityEngine.Transform.localPosition;
@@ -166,9 +166,9 @@ class InputTimeEffectList
         _ = UnityEngine.Transform.localPosition;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B54;
         UnresolvedCall();
-        goto B12;
+        goto B54;
 
     B51:
         return;
@@ -182,7 +182,7 @@ class InputTimeEffectList
 
     private InputTimeEffect GetEffect()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -212,7 +212,7 @@ class InputTimeEffectList
 
     public void Setup(GraphicRaycaster raycaster, RectTransform start, RectTransform judgment, Sprite sprite)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -221,7 +221,7 @@ class InputTimeEffectList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B42:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

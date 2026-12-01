@@ -62,13 +62,13 @@ class LensFlareSettings
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B9;
         _ = UnityEngine.Transform.forward;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B10;
         if (x8 == 0) goto B8;
 
     B6:
         return;
 
-    B7:
+    B10:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -93,32 +93,34 @@ class LensFlareSettings
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B18;
-        if (x19 == 0) goto B18;
+        if (x20 == 0) goto B22;
+        if (x19 == 0) goto B22;
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
-        goto B18;
+        goto B22;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
+        if ((w0 & (1UL << 0)) != 0) goto B22;
 
     B8:
         if (x23 == 0) goto B19;
         UnityEngine.Camera.WorldToViewportPoint(/* … */);
         // fcmp s2, #0.0
-        if (ArmCondition.LE) goto B18;
-        // fcmp s3, #0.0
-        if (ArmCondition.PL) goto B18;
-        // fcmp s2, #0.0
-        if (ArmCondition.PL) goto B18;
+        if (ArmCondition.LE) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+
+    B22:
+        return;
+
+    B23:
         Rendering.LensFlareSettings.getTotalFallOffRate(/* … */);
-        // fcmp s9, s0
-        if (ArmCondition.MI) goto B18;
+        // fcmp s8, s0
+        if (ArmCondition.MI) goto B22;
         // fcmp s1, s0
-        if (ArmCondition.MI) goto B18;
+        if (ArmCondition.MI) goto B22;
         Rendering.LensFlareSettings.calcDynamicBoostCenter(/* … */);
         Rendering.LensFlareSettings.calcDynamicBoostEdge(/* … */);
         _ = UnityEngine.Component.transform;
@@ -127,12 +129,10 @@ class LensFlareSettings
         Rendering.LensFlareSettings.createTotalElements(/* … */);
         if (x0 == 0) goto B19;
         // cmp w8, w22
-        if (ArmCondition.GE) goto B18;
+        if (ArmCondition.GE) goto B22;
         UnresolvedCall();
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-
-    B18:
-        return;
+        goto B22;
 
     B19:
         UnresolvedCall();
@@ -218,7 +218,7 @@ class LensFlareSettings
 
     private void Start()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -227,35 +227,35 @@ class LensFlareSettings
 
     private float calcAngleFallOff(Vector3 cameraPosition)
     {
-        if (w8 == 0) goto B13;
-        if (w8 != 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B3:
-        if (w8 != 0) goto B5;
+    B17:
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B5:
-        // fcmp s0, s1
-        if (ArmCondition.MI) goto B9;
+    B18:
+        // fcmp s1, s2
+        if (ArmCondition.MI) goto B20;
         // fcmp s0, s1
         // fcmp s0, s2
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B8:
+    B19:
         UnresolvedCall();
 
-    B9:
-        // fcmp s1, s0
-        // fcmp s1, s2
-        // fcmp s1, s0
+    B20:
+        // fcmp s2, s1
+        // fcmp s2, s3
+        // fcmp s2, s1
         if (ArmCondition.HI) goto B14;
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (x0 == 0) goto B14;
         TailCall(UnityEngine.AnimationCurve.Evaluate);
-
-    B13:
 
     B14:
         return Result();
@@ -263,8 +263,8 @@ class LensFlareSettings
 
     private float calcDistanceFallOff(Vector3 cameraPosition, Vector3 cameraForward)
     {
-        if (w8 == 0) goto B2;
-        return Result();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
 
     B2:
         return Result();
@@ -285,27 +285,22 @@ class LensFlareSettings
     private float calcDynamicBoostEdge(Vector3 lensPosition)
     {
         // fcmp s0, s5
-        if (ArmCondition.LE) goto B2;
-        // fcmp s0, s7
-        if (ArmCondition.GT) goto B4;
-
-    B2:
-        // fcmp s7, s6
-        if (ArmCondition.GT) goto B5;
+        if (ArmCondition.LE) goto B16;
+        // fcmp s1, s5
+        // fcmp s0, s6
+        // fcmp s6, s4
+        if (ArmCondition.GT) goto B17;
         goto B12;
 
-    B4:
-        // fcmp s1, s7
-        // fcmp s7, s6
+    B16:
+        // fcmp s6, s4
         if (ArmCondition.LE) goto B12;
 
-    B5:
-        // fcmp s16, s7
+    B17:
+        // fcmp s7, s6
         if (ArmCondition.LE) goto B12;
-        // fcmp s6, s7
-        // ccmp w8, #0, #0, mi
-        if (ArmCondition.NE) goto B12;
-        // fcmp s1, s5
+        // fcmp s7, s6
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         // fcmp s1, s7
         // fcmp s0, s5
         if (ArmCondition.MI) goto B9;
@@ -331,35 +326,33 @@ class LensFlareSettings
         if (x2 == 0) goto B4;
         if (x19 == 0) goto B5;
 
-    B2:
-        if (w8 == 0) goto B6;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         UnresolvedCall();
-        goto B7;
-
-    B4:
-        if (x19 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-
-    B6:
 
     B7:
         return Result();
+
+    B4:
+        if (x19 != 0) goto B8;
+
+    B5:
+        UnresolvedCall();
     }
 
     private Color calcElementColor(ProFlareElement element, SubElement subElement, float boostBrightness, float fadeRate)
     {
         if (x2 == 0) goto B2;
-        goto B4;
+        goto B7;
 
     B2:
-        if (x1 == 0) goto B5;
+        if (x1 == 0) goto B8;
 
-    B4:
+    B7:
         return Result();
 
-    B5:
+    B8:
         UnresolvedCall();
     }
 
@@ -367,7 +360,7 @@ class LensFlareSettings
     {
         if (x2 == 0) goto B4;
         if (x1 == 0) goto B8;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         goto B6;
 
     B4:
@@ -390,15 +383,15 @@ class LensFlareSettings
 
     B2:
         // fcmp s0, #0.0
-        if (ArmCondition.LS) goto B4;
+        if (ArmCondition.LS) goto B10;
         // fcmp s1, #0.0
         if (ArmCondition.HI) goto B7;
 
-    B4:
-        if (w8 != 0) goto B6;
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
 
     B7:
         return Result();
@@ -414,28 +407,19 @@ class LensFlareSettings
     {
         // fcmp s0, #0.0
         // fcmp s0, s2
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B3;
-        // fcmp s1, #0.0
-        if (ArmCondition.PL) goto B3;
+        // fcmp s1, s2
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         return Result();
 
-    B3:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        // fcmp s0, s3
-
-    B5:
-        // fcmp s1, #0.0
-        if (ArmCondition.LE) goto B7;
-        // fcmp s1, s4
-        if (ArmCondition.MI) goto B8;
-
-    B7:
-        // fcmp s1, s2
-
-    B8:
-        // fcmp s3, s2
+    B11:
+        // fcmp s0, s5
+        // tst w9, #1
+        // fcmp s1, s5
+        // tst w8, #1
         // fcmp s0, s1
+        // fcmp s0, s4
         // fcmp s0, #0.0
         return Result();
     }
@@ -443,31 +427,31 @@ class LensFlareSettings
     private FlareElementData createElementData(uint flareIndex, Vector4 uvRect, Vector3 viewFlarePosition, float boostBrightness, float fadeRate, float baseScale, ProFlareElement element, SubElement subElement)
     {
         if (x3 == 0) goto B2;
-        goto B4;
+        goto B24;
 
     B2:
         if (x20 == 0) goto B15;
 
-    B4:
+    B24:
         UnresolvedCall();
         if (x22 == 0) goto B14;
         if (x20 == 0) goto B15;
 
     B6:
         // fcmp s13, #0.0
-        if (ArmCondition.LS) goto B8;
+        if (ArmCondition.LS) goto B25;
         // fcmp s14, #0.0
         if (ArmCondition.HI) goto B11;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B25:
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B10:
+    B26:
 
     B11:
         if (x22 == 0) goto B16;
-        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         goto B17;
 
     B14:
@@ -479,21 +463,21 @@ class LensFlareSettings
     B16:
 
     B17:
-        if (x22 != 0) goto B21;
-        if (w8 != 0) goto B22;
-
-    B19:
-        goto B23;
+        if (x22 != 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B22;
+        goto B31;
 
     B20:
 
-    B21:
-        if (w8 == 0) goto B19;
+    B30:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B31;
 
     B22:
         UnresolvedCall();
 
-    B23:
+    B31:
         return Result();
     }
 
@@ -507,38 +491,39 @@ class LensFlareSettings
 
     B2:
         if (x19 == 0) goto B12;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         // cmp w8, #1
         if (ArmCondition.HI) goto B12;
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B38;
         // cmp w8, #0
         // cmp w8, #0
-        if (w8 == 0) goto B8;
-
-    B7:
-        // cmp w8, #0
-        // cmp w8, #0
-
-    B8:
-        if (w8 == 0) goto B16;
-        if (x0 == 0) goto B34;
-        _ = UnityEngine.Transform.localScale;
-        if (x8 != 0) goto B17;
-        goto B34;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B7;
+        goto B39;
 
     B12:
 
     B13:
         return Result();
 
-    B14:
-        if (w8 != 0) goto B7;
-        goto B8;
+    B38:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B39;
 
-    B16:
+    B7:
+        // cmp w8, #0
+        // cmp w8, #0
+
+    B39:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B42;
+        if (x0 == 0) goto B34;
+        _ = UnityEngine.Transform.localScale;
+
+    B42:
         if (x8 == 0) goto B34;
-
-    B17:
         if (x0 == 0) goto B34;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B34;
@@ -614,12 +599,12 @@ class LensFlareSettings
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -647,21 +632,21 @@ class LensFlareSettings
 
     B22:
         UnresolvedCall();
-        goto B26;
-        goto B26;
-        goto B26;
-        goto B26;
+        goto B31;
+        goto B31;
+        goto B31;
+        goto B31;
 
-    B26:
+    B31:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B29;
+        if (ArmCondition.NE) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
 
-    B29:
+    B34:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -669,38 +654,30 @@ class LensFlareSettings
 
     private ValueTuple<float, float> getTotalFallOffRate(Vector3 lensPosition, Vector3 cameraPosition, Vector3 cameraForward)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         // fcmp s12, #0.0
         // fcmp s12, s13
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B4;
-        // fcmp s11, #0.0
-        if (ArmCondition.MI) goto B10;
+        // fcmp s11, s13
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
 
-    B4:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        // fcmp s12, s1
-
-    B6:
-        // fcmp s11, #0.0
-        if (ArmCondition.LE) goto B8;
+    B15:
+        // fcmp s12, s3
+        // tst w9, #1
         // fcmp s11, s3
-        if (ArmCondition.MI) goto B9;
+        // tst w8, #1
+        // fcmp s5, s3
+        // fcmp s1, s2
+        // fcmp s1, #0.0
 
-    B8:
-        // fcmp s11, s0
-
-    B9:
-        // fcmp s1, s0
-        // fcmp s0, s1
-        // fcmp s0, #0.0
-
-    B10:
+    B16:
         Rendering.LensFlareSettings.calcAngleFallOff(/* … */);
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
 
     B12:
         // cmp w8, #0
@@ -728,20 +705,17 @@ class LensFlareSettings
 
     private void initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if (w8 == 0) goto B7;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
 
     B3:
         return;
-
-    B4:
-        if (w8 == 0) goto B7;
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
-        goto B8;
 
     B7:
         UnresolvedCall();

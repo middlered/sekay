@@ -29,12 +29,12 @@ class AppealUtility
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -110,7 +110,7 @@ class AppealUtility
 
     public static List<MasterAppeal> GetAppealListByTargetType(MasterAppeal.TargetType type)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -138,8 +138,8 @@ class AppealUtility
         if (x19 != 0) goto B9;
         goto B18;
 
-    B8:
-        // cmp x25, x8
+    B38:
+        // cmp x26, x8
         if (ArmCondition.GE) goto B26;
 
     B9:
@@ -149,23 +149,23 @@ class AppealUtility
         if (x0 == 0) goto B37;
         if (w8 == 0) goto B14;
         TimeUtility.IsWithinCurrentTime(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B38;
         goto B15;
 
     B14:
         UnresolvedCall();
         TimeUtility.IsWithinCurrentTime(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B38;
 
     B15:
         _ = MasterAppeal.GetTargetType;
         // cmp w0, w20
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B38;
         UnresolvedCall();
-        goto B8;
+        goto B38;
 
-    B17:
-        // cmp x25, x8
+    B39:
+        // cmp x26, x8
         if (ArmCondition.GE) goto B26;
 
     B18:
@@ -175,18 +175,18 @@ class AppealUtility
         if (x0 == 0) goto B37;
         if (w8 == 0) goto B23;
         TimeUtility.IsWithinCurrentTime(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B39;
         goto B24;
 
     B23:
         UnresolvedCall();
         TimeUtility.IsWithinCurrentTime(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B39;
 
     B24:
         _ = MasterAppeal.GetTargetType;
         // cmp w0, w20
-        if (ArmCondition.NE) goto B17;
+        if (ArmCondition.NE) goto B39;
         goto B37;
 
     B26:
@@ -243,12 +243,12 @@ class AppealUtility
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -326,7 +326,7 @@ class AppealUtility
 
     public static UniTask<APICore<UserAppealRequest, SuiteUserCommonResponse>> GetUserAppealRequestAsync(int[] ids)
     {
-        // Async MoveNext: 1484 bytes, 73 blocks, 29 conditional branches.
+        // Async MoveNext: 1444 bytes, 70 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -335,17 +335,17 @@ class AppealUtility
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 1704 bytes total.
+        // Generated implementations: 5, 1664 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

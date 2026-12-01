@@ -5,14 +5,14 @@ class SekaiFlareLight.Parameter
 {
     static Parameter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
-        if (w9 != 0) goto B4;
+    B6:
+        if ((w9 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         return Result();
     }
 

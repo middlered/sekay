@@ -22,7 +22,7 @@ class StageSwitchTrack
 
     public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,7 +34,7 @@ class StageSwitchTrack
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B55:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B43;
         if (x9 == 0) goto B7;
@@ -141,20 +141,20 @@ class StageSwitchTrack
 
     B44:
         UnresolvedCall();
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
 
-    B48:
+    B56:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B52;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         if (x25 != 0) goto B27;
         goto B34;
 
-    B52:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

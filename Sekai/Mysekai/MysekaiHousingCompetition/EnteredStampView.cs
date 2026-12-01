@@ -5,14 +5,14 @@ class EnteredStampView
 {
     static EnteredStampView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -86,16 +86,16 @@ class EnteredStampView
 
     public UniTask PlayAnimationAsync()
     {
-        // Async MoveNext: 1404 bytes, 92 blocks, 41 conditional branches.
+        // Async MoveNext: 1356 bytes, 89 blocks, 38 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Animator.Play x1
-        // Generated implementations: 2, 1416 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1368 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -137,10 +137,10 @@ class EnteredStampView
         _ = UnityEngine.RectTransform.sizeDelta;
         if (x20 == 0) goto B20;
         CallIndirect(x9);
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B15:
+    B27:
         CallIndirect(x9);
         if (x0 == 0) goto B20;
         _ = UnityEngine.UI.Graphic.rectTransform;
@@ -196,14 +196,14 @@ class EnteredStampView
         System.String.Equals(/* … */);
         if (w0 == 0) goto B10;
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B21;
         System.String.Equals(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
 
     B8:
         return;
 
-    B9:
+    B21:
         UnresolvedCall();
         System.String.Equals(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;

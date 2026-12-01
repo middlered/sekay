@@ -17,34 +17,31 @@ class InheritIPassExecuteDialog
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B14;
-        if (x8 == 0) goto B14;
+        if (x19 == 0) goto B10;
+        if (x8 == 0) goto B10;
         // cmp w8, #0x194
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B18;
         // cmp w8, #0x193
-        if (ArmCondition.NE) goto B13;
-        if (w8 != 0) goto B8;
+        if (ArmCondition.NE) goto B20;
+        if (w8 != 0) goto B17;
+
+    B7:
         UnresolvedCall();
 
-    B8:
-        goto B12;
-
-    B9:
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-
-    B12:
+    B17:
         WordingManager.Get(/* … */);
         UnresolvedCall();
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
         return Result();
 
-    B13:
+    B18:
+        if (w8 != 0) goto B17;
+        goto B7;
+
+    B20:
         return Result();
 
-    B14:
+    B10:
         UnresolvedCall();
     }
 
@@ -66,7 +63,7 @@ class InheritIPassExecuteDialog
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B6;
+        if (x22 == 0) goto B6;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -95,14 +92,14 @@ class InheritIPassExecuteDialog
         if (x8 == 0) goto B14;
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B13;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B14;
+        if (x22 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B14;
         if (x9 == 0) goto B14;

@@ -153,26 +153,21 @@ class DebugOptionBase<object>
 
     public DebugOptionBase()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         TailCall(Sekai.ThirdPartyExtentions.DebugOptionBase<object>.InitProperty);
     }
 
-    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ExportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, System_String_o* name, const MethodInfo_1E69310* method) // Native signature
+    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ExportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, System_String_o* name, const MethodInfo_457DF88* method) // Native signature
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -180,15 +175,10 @@ class DebugOptionBase<object>
         UnresolvedCall();
 
     B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         if (x0 == 0) goto B29;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B3;
+        if (w0 == 0) goto B28;
         System.String.Concat(/* … */);
         if (x0 == 0) goto B29;
         System.Reflection.PropertyInfo.GetValue(/* … */);
@@ -196,58 +186,60 @@ class DebugOptionBase<object>
         CallIndirect(x9);
         if (x0 == 0) goto B29;
         CallIndirect(x9);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B12;
         if (x21 == 0) goto B29;
         // cmp x8, x9
         if (ArmCondition.NE) goto B30;
         UnresolvedCall();
-        goto B22;
+        goto B21;
 
-    B13:
+    B12:
         if (x0 == 0) goto B29;
         CallIndirect(x9);
         if (x0 == 0) goto B29;
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) == 0) goto B23;
-        if (w8 == 0) goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if (w8 == 0) goto B23;
+
+    B16:
+        if ((w8 & (1UL << 0)) == 0) goto B24;
 
     B17:
-        if ((w8 & (1UL << 0)) == 0) goto B25;
+        // cmp w22, w8
+        if (ArmCondition.NE) goto B25;
 
     B18:
-        // cmp w22, w8
-        if (ArmCondition.NE) goto B26;
-
-    B19:
         if (x21 == 0) goto B29;
         // cmp x8, x9
         if (ArmCondition.NE) goto B30;
         UnresolvedCall();
 
-    B22:
+    B21:
         System.Int32.ToString(/* … */);
-        goto B28;
+        goto B27;
+
+    B22:
+        UnresolvedCall();
+        if (w8 != 0) goto B16;
 
     B23:
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
 
     B24:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        // cmp w22, w8
+        if (ArmCondition.EQ) goto B18;
 
     B25:
-        UnresolvedCall();
-        // cmp w22, w8
-        if (ArmCondition.EQ) goto B19;
-
-    B26:
         if (x21 == 0) goto B29;
         CallIndirect(x9);
 
-    B28:
+    B27:
         UnityEngine.PlayerPrefs.SetString(/* … */);
         UnityEngine.PlayerPrefs.Save(/* … */);
+
+    B28:
         return;
 
     B29:
@@ -257,7 +249,7 @@ class DebugOptionBase<object>
         UnresolvedCall();
     }
 
-    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ExportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, const MethodInfo_1E69240* method) // Native signature
+    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ExportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, const MethodInfo_457DEB8* method) // Native signature
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -279,13 +271,13 @@ class DebugOptionBase<object>
         return;
     }
 
-    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ImportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, System_String_o* name, const MethodInfo_1E68868* method) // Native signature
+    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ImportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, System_String_o* name, const MethodInfo_457D550* method) // Native signature
     {
         ThirdPartyExtentions.DebugOptionBase<object>.ImportPropertyValue(/* … */);
         return;
     }
 
-    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ImportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, const MethodInfo_1E68780* method) // Native signature
+    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ImportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, const MethodInfo_457D468* method) // Native signature
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -342,13 +334,13 @@ class DebugOptionBase<object>
         if (w0 == 0) goto B109;
         if (x0 == 0) goto B115;
         CallIndirect(x9);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B118;
         UnresolvedCall();
 
-    B12:
+    B118:
         System.Enum.ToObject(/* … */);
         if (x0 == 0) goto B109;
-        if (x0 != 0) goto B107;
+        if (x0 != 0) goto B126;
         goto B115;
 
     B15:
@@ -371,9 +363,7 @@ class DebugOptionBase<object>
     B21:
         System.Byte.TryParse(/* … */);
         if (w0 == 0) goto B109;
-        UnresolvedCall();
-        if (x20 != 0) goto B106;
-        goto B115;
+        goto B124;
 
     B24:
         if (w8 == 0) goto B19;
@@ -402,9 +392,7 @@ class DebugOptionBase<object>
     B31:
         System.Int32.TryParse(/* … */);
         if (w0 == 0) goto B109;
-        UnresolvedCall();
-        if (x20 != 0) goto B106;
-        goto B115;
+        goto B124;
 
     B34:
         if (w8 == 0) goto B29;
@@ -433,9 +421,7 @@ class DebugOptionBase<object>
     B41:
         System.UInt32.TryParse(/* … */);
         if (w0 == 0) goto B109;
-        UnresolvedCall();
-        if (x20 != 0) goto B106;
-        goto B115;
+        goto B124;
 
     B44:
         if (w8 == 0) goto B39;
@@ -464,9 +450,7 @@ class DebugOptionBase<object>
     B51:
         System.Int64.TryParse(/* … */);
         if (w0 == 0) goto B109;
-        UnresolvedCall();
-        if (x20 != 0) goto B106;
-        goto B115;
+        goto B124;
 
     B54:
         if (w8 == 0) goto B49;
@@ -495,9 +479,20 @@ class DebugOptionBase<object>
     B61:
         System.UInt64.TryParse(/* … */);
         if (w0 == 0) goto B109;
+
+    B124:
+
+    B125:
         UnresolvedCall();
-        if (x20 != 0) goto B106;
-        goto B115;
+        if (x20 == 0) goto B115;
+
+    B126:
+
+    B108:
+        System.Reflection.PropertyInfo.SetValue(/* … */);
+
+    B109:
+        return;
 
     B64:
         if (w8 == 0) goto B59;
@@ -530,9 +525,7 @@ class DebugOptionBase<object>
     B73:
         System.Boolean.TryParse(/* … */);
         if (w0 == 0) goto B109;
-        UnresolvedCall();
-        if (x20 != 0) goto B106;
-        goto B115;
+        goto B125;
 
     B76:
         if (w8 == 0) goto B69;
@@ -561,9 +554,7 @@ class DebugOptionBase<object>
     B83:
         System.Single.TryParse(/* … */);
         if (w0 == 0) goto B109;
-        UnresolvedCall();
-        if (x20 != 0) goto B106;
-        goto B115;
+        goto B124;
 
     B86:
         if (w8 == 0) goto B81;
@@ -592,9 +583,7 @@ class DebugOptionBase<object>
     B93:
         System.Double.TryParse(/* … */);
         if (w0 == 0) goto B109;
-        UnresolvedCall();
-        if (x20 != 0) goto B106;
-        goto B115;
+        goto B124;
 
     B96:
         if (w8 == 0) goto B91;
@@ -629,18 +618,7 @@ class DebugOptionBase<object>
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        UnresolvedCall();
-        if (x20 == 0) goto B115;
-
-    B106:
-
-    B107:
-
-    B108:
-        System.Reflection.PropertyInfo.SetValue(/* … */);
-
-    B109:
-        return;
+        goto B125;
 
     B110:
         if (w8 == 0) goto B101;
@@ -679,24 +657,15 @@ class DebugOptionBase<object>
 
     B5:
         System.Type.GetTypeFromHandle(/* … */);
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B23;
         CallIndirect(x9);
         System.String.Concat(/* … */);
         UnresolvedCall();
-        if (x24 == 0) goto B16;
-        // cmp w23, #1
-        if (ArmCondition.LT) goto B10;
-        if (x0 == 0) goto B16;
-        System.Array.Clear(/* … */);
-        System.Array.Clear(/* … */);
-
-    B10:
+        if (x0 == 0) goto B23;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
         // cmp w8, #1
         if (ArmCondition.LT) goto B17;
         goto B14;
-
-    B12:
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
     B13:
         // cmp w23, w8
@@ -708,16 +677,18 @@ class DebugOptionBase<object>
         System.Reflection.PropertyInfo.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x25 != 0) goto B12;
-
-    B16:
-        UnresolvedCall();
+        if (x25 == 0) goto B23;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B13;
 
     B17:
         ThirdPartyExtentions.DebugOptionBase<object>.ImportProperty(/* … */);
 
     B18:
         return;
+
+    B23:
+        UnresolvedCall();
     }
 
     protected virtual void ResetProperty()

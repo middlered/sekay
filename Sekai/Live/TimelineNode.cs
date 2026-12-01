@@ -46,21 +46,21 @@ class TimelineNode
         if (ArmCondition.NE) goto B64;
         CallIndirect(x9);
         if (x0 == 0) goto B64;
-        if (x9 == 0) goto B15;
+        if (x9 == 0) goto B70;
 
     B13:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B70:
         UnresolvedCall();
-        goto B17;
+        goto B71;
 
     B16:
 
-    B17:
-        CallIndirect(x8);
+    B71:
+        CallIndirect(x9);
         if (x0 == 0) goto B36;
 
     B18:
@@ -80,7 +80,7 @@ class TimelineNode
     B24:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B37;
-        if (x21 == 0) goto B49;
+        if (x21 == 0) goto B50;
         if (x9 == 0) goto B30;
 
     B28:
@@ -102,7 +102,7 @@ class TimelineNode
 
     B34:
         _ = UnityEngine.Playables.PlayableBinding.streamName;
-        if (x21 == 0) goto B50;
+        if (x21 == 0) goto B49;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         _ = UnityEngine.Playables.PlayableBinding.sourceObject;
         UnityEngine.Playables.PlayableDirector.SetGenericBinding(/* … */);
@@ -110,7 +110,7 @@ class TimelineNode
 
     B36:
         UnresolvedCall();
-        goto B66;
+        goto B74;
 
     B37:
         if (x22 == 0) goto B45;
@@ -141,24 +141,24 @@ class TimelineNode
 
     B49:
         UnresolvedCall();
-        goto B66;
+        goto B74;
 
     B50:
         UnresolvedCall();
-        goto B66;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
+        goto B74;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
 
-    B60:
+    B72:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B67;
+        if (ArmCondition.NE) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B38;
@@ -173,9 +173,9 @@ class TimelineNode
     B65:
         UnresolvedCall();
 
-    B66:
+    B74:
 
-    B67:
+    B75:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -216,26 +216,34 @@ class TimelineNode
 
     public override void Initialize(Dictionary<string, Object> timelineBindingObj, Transform root)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B30;
         NodeBase.Initialize(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w8 == 0) goto B31;
 
-    B4:
+    B28:
+        if (x8 != 0) goto B5;
+        goto B23;
+
+    B30:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        NodeBase.Initialize(/* … */);
+        if (w8 != 0) goto B28;
+
+    B31:
+        UnresolvedCall();
         if (x8 == 0) goto B23;
+
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         if (x24 == 0) goto B23;
         // cmp w8, #1
         if (ArmCondition.LT) goto B22;
 
-    B8:
+    B33:
         if (w8 == 0) goto B20;
         if ((w8 & (1UL << 0)) != 0) goto B11;
 
@@ -263,7 +271,7 @@ class TimelineNode
         if (ArmCondition.HS) goto B24;
         UnresolvedCall();
         // cmp x25, x8
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B33;
         goto B22;
 
     B20:
@@ -314,9 +322,9 @@ class TimelineNode
     B6:
         if (x9 == 0) goto B80;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B100;
+        if (ArmCondition.LT) goto B121;
 
-    B9:
+    B105:
         Core.MVDataLoader.LoadTimelineAsset(/* … */);
         if (x8 == 0) goto B94;
         // cmp w10, w9
@@ -324,7 +332,7 @@ class TimelineNode
         if (x0 == 0) goto B94;
         UnityEngine.Playables.PlayableDirector.set_playableAsset(/* … */);
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B19;
+        if (w0 == 0) goto B108;
         if (x8 == 0) goto B94;
         // cmp w10, w9
         if (ArmCondition.HS) goto B95;
@@ -335,8 +343,8 @@ class TimelineNode
         UnresolvedCall();
         if (x8 == 0) goto B94;
 
-    B19:
-        if (x26 == 0) goto B94;
+    B108:
+        if (x25 == 0) goto B94;
         CallIndirect(x9);
         // fcmp d8, d0
         if (ArmCondition.PL) goto B22;
@@ -345,21 +353,21 @@ class TimelineNode
     B22:
         CallIndirect(x9);
         if (x0 == 0) goto B94;
-        if (x9 == 0) goto B27;
+        if (x9 == 0) goto B110;
 
     B25:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B28;
         if (ArmCondition.NE) goto B25;
 
-    B27:
+    B110:
         UnresolvedCall();
-        goto B29;
+        goto B111;
 
     B28:
 
-    B29:
-        CallIndirect(x8);
+    B111:
+        CallIndirect(x9);
         if (x0 == 0) goto B56;
 
     B30:
@@ -378,8 +386,8 @@ class TimelineNode
 
     B36:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B57;
-        if (x26 == 0) goto B69;
+        if ((w0 & (1UL << 0)) == 0) goto B116;
+        if (x25 == 0) goto B69;
         if (x9 == 0) goto B42;
 
     B40:
@@ -407,27 +415,27 @@ class TimelineNode
 
     B48:
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B53;
+        if (w0 == 0) goto B113;
         if (w8 != 0) goto B51;
         UnresolvedCall();
 
     B51:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B53;
+        if (w0 != 0) goto B113;
 
-    B53:
-        if (x28 == 0) goto B68;
+    B113:
+        if (x27 == 0) goto B68;
         _ = UnityEngine.Component.gameObject;
-        if (x26 == 0) goto B68;
+        if (x25 == 0) goto B68;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (x26 != 0) goto B30;
+        if (x25 != 0) goto B30;
 
     B56:
         UnresolvedCall();
-        goto B98;
+        goto B127;
 
-    B57:
-        if (x26 == 0) goto B65;
+    B116:
+        if (x25 == 0) goto B117;
 
     B58:
         if (x9 == 0) goto B62;
@@ -446,58 +454,58 @@ class TimelineNode
     B64:
         CallIndirect(x8);
 
-    B65:
-        if (x25 != 0) goto B96;
-        // cmp w19, w8
-        if (ArmCondition.LT) goto B9;
-        goto B100;
+    B117:
+        if (x24 != 0) goto B96;
+        // cmp w26, w8
+        if (ArmCondition.LT) goto B105;
+        goto B121;
 
     B68:
         UnresolvedCall();
-        goto B98;
+        goto B127;
 
     B69:
         UnresolvedCall();
-        goto B98;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
+        goto B127;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
 
-    B77:
+    B119:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B99;
+        if (ArmCondition.NE) goto B128;
         UnresolvedCall();
         UnresolvedCall();
-        if (x26 != 0) goto B58;
-        goto B65;
+        if (x25 != 0) goto B58;
+        goto B117;
 
     B80:
         // cmp w8, #1
         if (ArmCondition.GE) goto B94;
 
-    B100:
+    B121:
         UnresolvedCall();
         CallConstructor<Live.Model.MusicVideoTimelineModel>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B86;
-        if (w8 != 0) goto B84;
+        if ((w9 & (1UL << 0)) == 0) goto B124;
+        if ((w8 & (1UL << 0)) != 0) goto B84;
         UnresolvedCall();
 
     B84:
         if (x0 == 0) goto B94;
-        Live.Model.MusicVideoModel.RegisterMainTimelineModel(/* … */);
+        Live.Model.MusicVideoModel.RegisterCutInTimelineModel(/* … */);
         goto B104;
 
-    B86:
-        if (w8 != 0) goto B102;
+    B124:
+        if ((w8 & (1UL << 0)) != 0) goto B125;
         UnresolvedCall();
 
-    B102:
+    B125:
         if (x0 == 0) goto B94;
-        Live.Model.MusicVideoModel.RegisterCutInTimelineModel(/* … */);
+        Live.Model.MusicVideoModel.RegisterMainTimelineModel(/* … */);
 
     B104:
         return;
@@ -511,9 +519,9 @@ class TimelineNode
     B96:
         UnresolvedCall();
 
-    B98:
+    B127:
 
-    B99:
+    B128:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -594,7 +602,7 @@ class TimelineNode
         if (x21 == 0) goto B67;
         // cmp w8, #1
         if (ArmCondition.LT) goto B66;
-        goto B9;
+        goto B71;
 
     B5:
         UnresolvedCall();
@@ -609,7 +617,7 @@ class TimelineNode
         // cmp w22, w8
         if (ArmCondition.GE) goto B66;
 
-    B9:
+    B71:
         if (x0 == 0) goto B67;
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
         if (x0 == 0) goto B12;
@@ -628,16 +636,16 @@ class TimelineNode
         if (x19 == 0) goto B67;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (x0 == 0) goto B67;
-        if (x9 == 0) goto B21;
+        if (x9 == 0) goto B73;
 
     B19:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B24;
         if (ArmCondition.NE) goto B19;
 
-    B21:
+    B73:
         UnresolvedCall();
-        goto B25;
+        goto B74;
 
     B22:
         // cmp x9, x8
@@ -646,19 +654,19 @@ class TimelineNode
 
     B24:
 
-    B25:
-        CallIndirect(x8);
+    B74:
+        CallIndirect(x9);
         if (x0 != 0) goto B30;
 
     B26:
         UnresolvedCall();
-        goto B69;
+        goto B80;
 
-    B27:
+    B75:
         UnresolvedCall();
 
-    B28:
-        CallIndirect(x8);
+    B76:
+        CallIndirect(x9);
 
     B29:
         if (x19 == 0) goto B26;
@@ -690,24 +698,24 @@ class TimelineNode
 
     B42:
         UnresolvedCall();
-        goto B44;
+        goto B77;
 
     B43:
 
-    B44:
+    B77:
         CallIndirect(x8);
         UnresolvedCall();
         if (x0 == 0) goto B29;
-        if (x9 == 0) goto B27;
+        if (x9 == 0) goto B75;
 
     B47:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B50;
         if (ArmCondition.NE) goto B47;
-        goto B27;
+        goto B75;
 
     B50:
-        goto B28;
+        goto B76;
 
     B51:
         if (x20 == 0) goto B7;
@@ -726,15 +734,15 @@ class TimelineNode
 
     B58:
         UnresolvedCall();
-        goto B69;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
+        goto B80;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
 
-    B63:
+    B78:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B70;
+        if (ArmCondition.NE) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B52;
@@ -749,9 +757,9 @@ class TimelineNode
     B68:
         UnresolvedCall();
 
-    B69:
+    B80:
 
-    B70:
+    B81:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -765,12 +773,9 @@ class TimelineNode
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B7;
         if (w19 == 0) goto B5;
-        if (w9 == 0) goto B6;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
 
     B5:
-        return;
-
-    B6:
         return;
 
     B7:

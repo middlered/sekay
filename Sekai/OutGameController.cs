@@ -36,10 +36,10 @@ class OutGameController
         UnresolvedCall();
 
     B6:
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B8:
+    B33:
         CP.LogUtility.WriteLog(/* … */);
         SceneEntryPoint.Awake(/* … */);
         CP.FramerateUtility.SetFrameRate(/* … */);
@@ -49,8 +49,8 @@ class OutGameController
         CallConstructor<OutGameBGMController>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B16;
-        if (x8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        if (x8 == 0) goto B34;
 
     B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -92,10 +92,10 @@ class OutGameController
         UnresolvedCall();
         if (x8 != 0) goto B10;
 
-    B17:
+    B34:
         UnresolvedCall();
         CallConstructor<OutGameBootData>(/* … */);
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
     B19:
@@ -132,7 +132,7 @@ class OutGameController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B32;
+        if (x21 == 0) goto B32;
         UserDataManager.add_OnUpdateUserMusic(/* … */);
         if (w8 != 0) goto B31;
         UnresolvedCall();
@@ -147,27 +147,32 @@ class OutGameController
 
     private void CreateScreen()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
-        if (x8 == 0) goto B9;
-        if (w9 == 0) goto B7;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+    B11:
+        if (x9 == 0) goto B9;
+        if (w10 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
     B5:
         UnresolvedCall();
 
-    B6:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return;
 
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+        if (x9 == 0) goto B9;
+
     B7:
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        goto B6;
+        goto B13;
 
     B9:
         UnresolvedCall();
@@ -175,7 +180,7 @@ class OutGameController
 
     private UniTask CreateScreenCore()
     {
-        // Async MoveNext: 8780 bytes, 574 blocks, 231 conditional branches.
+        // Async MoveNext: 8596 bytes, 570 blocks, 227 conditional branches.
         // Async call: CP.API.APIUtility.ExecuteGetModuleMaintenance x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
@@ -194,7 +199,6 @@ class OutGameController
         // Async call: Sekai.MusicCacheSettingDataModel.get_CacheNumType x2
         // Async call: Sekai.MusicUtility.ExcuteMusicVideoAPI x1
         // Async call: Sekai.OutGameController.PlayBgm x2
-        // Async call: Sekai.OutGameController.SuperVirtualLiveComeBackForceComplete x1
         // Async call: Sekai.OutGameController.SuperVirtualLiveComeBackProcess x1
         // Async call: Sekai.ScreenLayerEventStorySelect.BootData..ctor x1
         // Async call: Sekai.ScreenLayerInventory.BootArg..ctor x1
@@ -207,6 +211,7 @@ class OutGameController
         // Async call: Sekai.ScreenManager.PushScreenStack x7
         // Async call: Sekai.ScreenManager.ReleaseLoadingScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x20
+        // Async call: Sekai.SuperVirtualLive.ConnectionStorageCache.Delete x1
         // Async call: Sekai.SuperVirtualLive.ConnectionStorageCache.get_Exists x1
         // Async call: Sekai.TutorialManager.CreateBootScreen x1
         // Async call: Sekai.TutorialManager.get_IsTutorial x1
@@ -216,11 +221,11 @@ class OutGameController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 5, 9040 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 8852 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -230,7 +235,7 @@ class OutGameController
 
     private UniTask DeleteMusicVocalAssets(Action onFinish)
     {
-        // Async MoveNext: 2608 bytes, 159 blocks, 64 conditional branches.
+        // Async MoveNext: 2540 bytes, 154 blocks, 59 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.CacheMusicVocalAssetDeleter..ctor x1
@@ -248,11 +253,11 @@ class OutGameController
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2780 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2708 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -263,7 +268,7 @@ class OutGameController
 
     private UniTask DownloadStartApp()
     {
-        // Async MoveNext: 4548 bytes, 276 blocks, 98 conditional branches.
+        // Async MoveNext: 4604 bytes, 281 blocks, 100 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AdditionalDownloadConfirmDialog.Setup x1
@@ -275,7 +280,6 @@ class OutGameController
         // Async call: Sekai.LimitedTitleLocalCacheData.DeleteCache x1
         // Async call: Sekai.LimitedTitleLocalCacheData.LoadFromStorage x1
         // Async call: Sekai.LimitedTitleLocalCacheData.SaveToStorage x1
-        // Async call: Sekai.OutGameController.IsTutorialDL x2
         // Async call: Sekai.OutGameController.ProcessAfterDownload x1
         // Async call: Sekai.PersistentDataUtility.Delete<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ScreenLayerLoading.SetupCategoryDownload x1
@@ -287,7 +291,7 @@ class OutGameController
         // Async call: Sekai.TitleUtility.GetDownloadRequireLimitedTitles x1
         // Async call: Sekai.TutorialManager.ShowDownloadDialog x1
         // Async call: Sekai.TutorialManager.get_IsRequireDownloadSelect x1
-        // Async call: Sekai.TutorialManager.get_IsTutorial x2
+        // Async call: Sekai.TutorialManager.get_IsTutorial x4
         // Async call: System.Action..ctor x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
@@ -299,11 +303,11 @@ class OutGameController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Math.Round x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 7, 5180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 5236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -379,10 +383,10 @@ class OutGameController
     {
         _ = TutorialManager.IsTutorial;
         if (w0 == 0) goto B4;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         // cmp w8, #0xa
 
     B4:
@@ -411,17 +415,17 @@ class OutGameController
 
     private void OnDestroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B5;
+        if (x21 == 0) goto B5;
         UserDataManager.remove_OnUpdateUserMusic(/* … */);
         if (x0 == 0) goto B5;
         MusicViewDataCache.Dispose(/* … */);
@@ -434,15 +438,15 @@ class OutGameController
     private void OnErrorDownload(AssetBundleManager.DownloadInfo info)
     {
         // Generated implementations: 1, 148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<OutGameController.<>c__DisplayClass44_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -459,10 +463,10 @@ class OutGameController
 
     private void OnFinishDownload(AssetBundleManager.DownloadInfo info)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         if (x8 == 0) goto B4;
         TailCall(Sekai.OutGameController.ProcessAfterDownload);
 
@@ -487,10 +491,10 @@ class OutGameController
         if (x20 == 0) goto B18;
         // cmp w8, #2
         if (ArmCondition.NE) goto B7;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B6:
+    B19:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -530,29 +534,30 @@ class OutGameController
 
     private void OnFinishOutGameStartSystemAPI(APICore<EmptyRequest, SystemResponse> apiCore)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
 
-    B2:
-        if (x8 != 0) goto B6;
+    B12:
+        if (x8 != 0) goto B15;
         goto B10;
 
-    B4:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
 
-    B5:
+    B14:
         UnresolvedCall();
         if (x8 == 0) goto B10;
 
-    B6:
-        if (w8 == 0) goto B9;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<AssetBundleManager.DownloadResourceResultHandler>(/* … */);
-        if (x20 == 0) goto B10;
+        if (x21 == 0) goto B10;
         TailCall(Sekai.AssetBundleManager.DownloadResourceList);
 
     B9:
@@ -597,10 +602,10 @@ class OutGameController
     B4:
         _ = LiveTransitioner.Exists;
         if (w0 == 0) goto B9;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B7:
+    B13:
         if (x0 == 0) goto B11;
         LiveTransitioner.Finish(/* … */);
 
@@ -618,14 +623,14 @@ class OutGameController
 
     private void OnStartedOutGame()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B7;
         CallIndirect(x9);
 
-    B2:
-        if (w8 != 0) goto B4;
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         if (x8 == 0) goto B6;
         return;
 
@@ -709,7 +714,7 @@ class OutGameController
     public void PlayBgm(OutGameController.OutGameBgmType type)
     {
         // Generated implementations: 2, 224 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B87;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -745,26 +750,73 @@ class OutGameController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B87:
         UnresolvedCall();
-        CallConstructor<OutGameController.<>c__DisplayClass60_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B86;
         SoundManager.GetCurrentBGMName(/* … */);
-        // cmp w22, #0xa
-        if (ArmCondition.HI) goto B11;
-        TailJumpIndirect(x10);
-        if (w8 != 0) goto B7;
+        // cmp w22, #4
+        if (ArmCondition.LE) goto B95;
+        // cmp w22, #7
+        if (ArmCondition.GT) goto B103;
+        // cmp w22, #5
+        if (ArmCondition.EQ) goto B33;
+        // cmp w22, #6
+        if (ArmCondition.EQ) goto B21;
+        // cmp w22, #7
+        if (ArmCondition.NE) goto B120;
+        if (w8 != 0) goto B93;
         UnresolvedCall();
 
-    B7:
-        _ = ScreenManager.Instance;
+    B93:
+        AssetBundleNames.GetMenuBGMName(/* … */);
         if (x0 == 0) goto B86;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 == 0) goto B75;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B58;
-        goto B76;
+        goto B57;
+
+    B95:
+        // cmp w22, #1
+        if (ArmCondition.LE) goto B110;
+        // cmp w22, #2
+        if (ArmCondition.EQ) goto B29;
+        // cmp w22, #3
+        if (ArmCondition.EQ) goto B17;
+        // cmp w22, #4
+        if (ArmCondition.NE) goto B120;
+        if (w8 != 0) goto B101;
+        UnresolvedCall();
+
+    B101:
+        AssetBundleNames.GetMenuBGMName(/* … */);
+        if (x0 == 0) goto B86;
+        goto B57;
+
+    B103:
+        // cmp w22, #8
+        if (ArmCondition.EQ) goto B37;
+        // cmp w22, #9
+        if (ArmCondition.EQ) goto B25;
+        // cmp w22, #0xa
+        if (ArmCondition.NE) goto B120;
+        if (w8 != 0) goto B108;
+        UnresolvedCall();
+
+    B108:
+        AssetBundleNames.GetMenuBGMName(/* … */);
+        if (x0 == 0) goto B86;
+        goto B57;
+
+    B110:
+        if (w22 == 0) goto B11;
+        // cmp w22, #1
+        if (ArmCondition.NE) goto B120;
+        if (w8 != 0) goto B114;
+        UnresolvedCall();
+
+    B114:
+        AssetBundleNames.GetMenuBGMName(/* … */);
+        if (x0 == 0) goto B86;
+        goto B57;
 
     B11:
         if (w8 != 0) goto B13;
@@ -774,10 +826,12 @@ class OutGameController
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B86;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 == 0) goto B81;
+        if (w8 == 0) goto B75;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B58;
-        goto B82;
+        goto B76;
+
+    B17:
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
@@ -785,6 +839,8 @@ class OutGameController
         AssetBundleNames.GetMenuBGMName(/* … */);
         if (x0 == 0) goto B86;
         goto B57;
+
+    B21:
         if (w8 != 0) goto B23;
         UnresolvedCall();
 
@@ -792,6 +848,8 @@ class OutGameController
         AssetBundleNames.GetMenuBGMName(/* … */);
         if (x0 == 0) goto B86;
         goto B57;
+
+    B25:
         if (w8 != 0) goto B27;
         UnresolvedCall();
 
@@ -799,6 +857,8 @@ class OutGameController
         AssetBundleNames.GetMenuBGMName(/* … */);
         if (x0 == 0) goto B86;
         goto B57;
+
+    B29:
         if (w8 != 0) goto B31;
         UnresolvedCall();
 
@@ -806,6 +866,8 @@ class OutGameController
         AssetBundleNames.GetMenuBGMName(/* … */);
         if (x0 == 0) goto B86;
         goto B57;
+
+    B33:
         if (w8 != 0) goto B35;
         UnresolvedCall();
 
@@ -813,38 +875,12 @@ class OutGameController
         AssetBundleNames.GetMenuBGMName(/* … */);
         if (x0 == 0) goto B86;
         goto B57;
+
+    B37:
         if (w8 != 0) goto B39;
         UnresolvedCall();
 
     B39:
-        AssetBundleNames.GetMenuBGMName(/* … */);
-        if (x0 == 0) goto B86;
-        goto B57;
-        if (w8 != 0) goto B43;
-        UnresolvedCall();
-
-    B43:
-        AssetBundleNames.GetMenuBGMName(/* … */);
-        if (x0 == 0) goto B86;
-        goto B57;
-        if (w8 != 0) goto B47;
-        UnresolvedCall();
-
-    B47:
-        AssetBundleNames.GetMenuBGMName(/* … */);
-        if (x0 == 0) goto B86;
-        goto B57;
-        if (w8 != 0) goto B51;
-        UnresolvedCall();
-
-    B51:
-        AssetBundleNames.GetMenuBGMName(/* … */);
-        if (x0 == 0) goto B86;
-        goto B57;
-        if (w8 != 0) goto B55;
-        UnresolvedCall();
-
-    B55:
         AssetBundleNames.GetMenuBGMName(/* … */);
         if (x0 == 0) goto B86;
 
@@ -856,11 +892,11 @@ class OutGameController
         if (x20 == 0) goto B86;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B61;
+        if (w9 != 0) goto B118;
         UnresolvedCall();
 
-    B61:
-        if (x23 == 0) goto B86;
+    B118:
+        if (x0 == 0) goto B86;
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B65;
         System.String.op_Equality(/* … */);
@@ -878,6 +914,24 @@ class OutGameController
 
     B69:
         return;
+
+    B120:
+        if (w8 != 0) goto B122;
+        UnresolvedCall();
+
+    B122:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B86;
+        ScreenManager.GetLayerComponent<object>(/* … */);
+        if (w8 != 0) goto B125;
+        UnresolvedCall();
+
+    B125:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B58;
+        if (x22 == 0) goto B86;
+        if (x8 == 0) goto B86;
+        goto B85;
 
     B70:
         UnresolvedCall();
@@ -906,16 +960,6 @@ class OutGameController
         if (x8 == 0) goto B86;
         if (x0 == 0) goto B86;
         MasterDataManager.GetMasterAreaPlaylistByAreaId(/* … */);
-        if (x8 == 0) goto B86;
-        goto B85;
-
-    B81:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B58;
-
-    B82:
-        if (x22 == 0) goto B86;
         if (x8 == 0) goto B86;
 
     B85:
@@ -954,19 +998,19 @@ class OutGameController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         AssetManager.LoadAssetBundle(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B6:
+    B20:
         if (x8 == 0) goto B17;
         // cmp w8, #2
         if (ArmCondition.NE) goto B11;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1044,19 +1088,19 @@ class OutGameController
         if (x8 == 0) goto B52;
         if (x0 == 0) goto B52;
         SoundManager.SetupVolume(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B53;
         UnresolvedCall();
 
-    B10:
+    B53:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<OutGameBgmPlayer>(/* … */);
-        if (x20 == 0) goto B52;
+        if (x21 == 0) goto B52;
         UnresolvedCall();
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<OutGameBackgroundPlayer>(/* … */);
-        if (x20 == 0) goto B52;
+        if (x21 == 0) goto B52;
         UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B52;
@@ -1074,16 +1118,64 @@ class OutGameController
         if (x0 == 0) goto B52;
         ScreenManager.ShowLoadingScreen(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
 
-    B19:
-        if (x8 == 0) goto B52;
-        if (w9 == 0) goto B35;
+    B56:
+        if (x9 == 0) goto B52;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B58;
+        if (x0 == 0) goto B52;
+        goto B60;
+
+    B58:
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+        if (x9 == 0) goto B52;
+
+    B35:
+        // cmp w8, #0x34
+        if (ArmCondition.LE) goto B41;
+        // cmp w8, #0x4b
+        if (ArmCondition.EQ) goto B46;
+        // cmp w8, #0xfb
+        if (ArmCondition.EQ) goto B49;
+        // cmp w8, #0x7a
+        if (ArmCondition.EQ) goto B43;
+
+    B39:
         if (x0 == 0) goto B52;
 
-    B23:
+    B60:
         ScreenLayerLoading.SetupLoading(/* … */);
+        goto B24;
+
+    B41:
+        // cmp w8, #0x1c
+        if (ArmCondition.EQ) goto B46;
+        // cmp w8, #0x34
+        if (ArmCondition.NE) goto B39;
+
+    B43:
+        if (x0 == 0) goto B52;
+        ScreenLayerLoading.SetupLoading(/* … */);
+        if (x0 != 0) goto B61;
+        goto B52;
+
+    B46:
+        if (x0 == 0) goto B52;
+        ScreenLayerLoading.SetupLoading(/* … */);
+        if (x0 == 0) goto B52;
+        ScreenLayerLoading.SetupLiveBackground(/* … */);
+        goto B24;
+
+    B49:
+        if (x0 == 0) goto B52;
+        ScreenLayerLoading.SetupLoading(/* … */);
+        if (x0 == 0) goto B52;
+
+    B61:
+        ScreenLayerLoading.SetMultiLiveResultText(/* … */);
 
     B24:
         UnresolvedCall();
@@ -1092,10 +1184,10 @@ class OutGameController
         UnresolvedCall();
         _ = TutorialManager.IsTutorial;
         if (w0 == 0) goto B33;
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
 
-    B28:
+    B64:
         // cmp w8, #2
         if (ArmCondition.NE) goto B33;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1113,48 +1205,6 @@ class OutGameController
         MusicViewDataCache.CreateCacheAsync(/* … */);
         TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
 
-    B35:
-        // cmp w8, #0x34
-        if (ArmCondition.LE) goto B41;
-        // cmp w8, #0x4b
-        if (ArmCondition.EQ) goto B46;
-        // cmp w8, #0xfb
-        if (ArmCondition.EQ) goto B49;
-        // cmp w8, #0x7a
-        if (ArmCondition.EQ) goto B43;
-
-    B39:
-        if (x0 == 0) goto B52;
-        goto B23;
-
-    B41:
-        // cmp w8, #0x1c
-        if (ArmCondition.EQ) goto B46;
-        // cmp w8, #0x34
-        if (ArmCondition.NE) goto B39;
-
-    B43:
-        if (x0 == 0) goto B52;
-        ScreenLayerLoading.SetupLoading(/* … */);
-        if (x0 != 0) goto B51;
-        goto B52;
-
-    B46:
-        if (x0 == 0) goto B52;
-        ScreenLayerLoading.SetupLoading(/* … */);
-        if (x0 == 0) goto B52;
-        ScreenLayerLoading.SetupLiveBackground(/* … */);
-        goto B24;
-
-    B49:
-        if (x0 == 0) goto B52;
-        ScreenLayerLoading.SetupLoading(/* … */);
-        if (x0 == 0) goto B52;
-
-    B51:
-        ScreenLayerLoading.SetMultiLiveResultText(/* … */);
-        goto B24;
-
     B52:
         UnresolvedCall();
     }
@@ -1166,7 +1216,7 @@ class OutGameController
 
     private UniTask<bool> SuperVirtualLiveComeBackProcess()
     {
-        // Async MoveNext: 5508 bytes, 300 blocks, 115 conditional branches.
+        // Async MoveNext: 5376 bytes, 294 blocks, 110 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.get_InRoom x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x3
@@ -1192,17 +1242,17 @@ class OutGameController
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Object..ctor x2
-        // Generated implementations: 8, 5980 bytes total.
+        // Generated implementations: 8, 5864 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

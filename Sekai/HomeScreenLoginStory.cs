@@ -25,7 +25,7 @@ class HomeScreenLoginStory
 
     public static HomeScreenLoginStory[] CreateHomeScreenLoginStories(bool isReplayEpisode)
     {
-        // Generated implementations: 6, 324 bytes total.
+        // Generated implementations: 6, 316 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -59,24 +59,24 @@ class HomeScreenLoginStory
         if (x0 == 0) goto B41;
         MasterDataManager.GetPublishingMasterSpecialStories(/* … */);
         if (x0 == 0) goto B40;
-        if (w8 == 0) goto B8;
-        if (x21 != 0) goto B12;
-        goto B9;
+        if (w9 == 0) goto B44;
+        if (x20 != 0) goto B48;
+        goto B45;
 
-    B8:
+    B44:
         UnresolvedCall();
-        if (x21 != 0) goto B12;
+        if (x20 != 0) goto B48;
 
-    B9:
-        if (w9 != 0) goto B11;
+    B45:
+        if (w10 != 0) goto B47;
         UnresolvedCall();
 
-    B11:
+    B47:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B48:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B15;
         if (x21 != 0) goto B19;
@@ -162,11 +162,11 @@ class HomeScreenLoginStory
 
     public bool get_IsAlreadyRead()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w8, #3
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

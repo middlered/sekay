@@ -84,17 +84,17 @@ class LotteryResultView
 
     public override UniTask PlayListInAnimationAsync()
     {
-        // Async MoveNext: 1228 bytes, 67 blocks, 29 conditional branches.
+        // Async MoveNext: 1184 bytes, 64 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.UI.ListView.OnExcuteAllCell x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1456 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1412 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -104,17 +104,17 @@ class LotteryResultView
 
     public override UniTask PlayListOutAnimationAsync()
     {
-        // Async MoveNext: 1228 bytes, 67 blocks, 29 conditional branches.
+        // Async MoveNext: 1184 bytes, 64 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.UI.ListView.OnExcuteAllCell x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1456 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1412 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -124,17 +124,17 @@ class LotteryResultView
 
     public UniTask PlayStampAnimationIfNeededAsync()
     {
-        // Async MoveNext: 1228 bytes, 67 blocks, 29 conditional branches.
+        // Async MoveNext: 1184 bytes, 64 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.UI.ListView.OnExcuteAllCell x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1432 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1388 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -167,18 +167,18 @@ class LotteryResultView
         if (x0 == 0) goto B20;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x8 == 0) goto B20;
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (x0 == 0) goto B20;
         Mysekai.MysekaiHousingCompetition.ForceLotteryButton.SetEnabled(/* … */);
-        if (x8 != 0) goto B18;
-        goto B20;
+        goto B24;
 
     B16:
         if (x0 == 0) goto B20;
         Mysekai.MysekaiHousingCompetition.ForceLotteryButton.SetDisabled(/* … */);
-        if (x8 == 0) goto B20;
 
-    B18:
+    B24:
+        if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.SubmissionInfoView.Refresh);
 
@@ -189,7 +189,8 @@ class LotteryResultView
     public void RefreshForceLotteryButton()
     {
         if (x8 == 0) goto B6;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.ForceLotteryButton.SetEnabled);
 
@@ -262,19 +263,19 @@ class LotteryResultView
 
     private void SetForceLotteryButtonDisabled()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.ForceLotteryButton.SetDisabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetForceLotteryButtonEnabled()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.ForceLotteryButton.SetEnabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -467,14 +468,15 @@ class LotteryResultView
         if (x8 == 0) goto B38;
 
     B10:
-        goto B29;
+        goto B40;
 
-    B11:
+    B39:
         CP.LogUtility.LogError(/* … */);
-        if (x8 != 0) goto B29;
-        goto B38;
+        if (x8 == 0) goto B38;
 
-    B13:
+    B40:
+        // cmp x22, x9
+        if (ArmCondition.GE) goto B37;
         if (x9 == 0) goto B38;
         if (x9 == 0) goto B38;
         // cmp x22, x10
@@ -499,7 +501,7 @@ class LotteryResultView
         if ((w8 & (1UL << 0)) == 0) goto B33;
 
     B23:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B39;
         goto B34;
 
     B25:
@@ -512,12 +514,8 @@ class LotteryResultView
         if (x20 == 0) goto B38;
         Mysekai.MysekaiHousingCompetition.LotteryResultTab.Setup(/* … */);
         Mysekai.MysekaiHousingCompetition.LotteryResultTab.Show(/* … */);
-        if (x8 == 0) goto B38;
-
-    B29:
-        // cmp x22, x9
-        if (ArmCondition.LT) goto B13;
-        goto B37;
+        if (x8 != 0) goto B40;
+        goto B38;
 
     B31:
         UnresolvedCall();
@@ -529,11 +527,11 @@ class LotteryResultView
 
     B33:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B39;
 
     B34:
         UnresolvedCall();
-        goto B11;
+        goto B39;
 
     B35:
         UnresolvedCall();

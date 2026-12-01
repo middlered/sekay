@@ -67,22 +67,22 @@ class ScreenLayerMultiLiveCellPhone
         UnresolvedCall();
         if (x0 == 0) goto B32;
 
-    B25:
-        if (x9 == 0) goto B29;
+    B52:
+        if (x9 == 0) goto B53;
 
     B27:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B30;
         if (ArmCondition.NE) goto B27;
 
-    B29:
+    B53:
         UnresolvedCall();
-        goto B31;
+        goto B54;
 
     B30:
 
-    B31:
-        CallIndirect(x8);
+    B54:
+        CallIndirect(x9);
 
     B32:
         if (x19 != 0) goto B41;
@@ -114,23 +114,23 @@ class ScreenLayerMultiLiveCellPhone
 
     B41:
         UnresolvedCall();
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
 
-    B47:
+    B55:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B25;
+        if (x0 != 0) goto B52;
         goto B32;
 
-    B51:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -157,10 +157,10 @@ class ScreenLayerMultiLiveCellPhone
 
     public void InitializeJacketLiveType(LiveType liveType)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -212,17 +212,17 @@ class ScreenLayerMultiLiveCellPhone
 
     public UniTask PlayTransitionEffect(CancellationToken ct)
     {
-        // Async MoveNext: 1140 bytes, 72 blocks, 31 conditional branches.
+        // Async MoveNext: 1096 bytes, 69 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.SoloLiveTransitionEffectContent.PlayStartEffect x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -233,10 +233,10 @@ class ScreenLayerMultiLiveCellPhone
 
     public void SelectDifficulty(MusicDifficulty difficulty)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.DifficultySelectContent.SelectDifficulty);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -460,19 +460,19 @@ class ScreenLayerMultiLiveCellPhone
 
     public void SetupTransitionEffect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.SoloLiveTransitionEffectContent.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SwitchCollaborationToggleContent(bool isTouchable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CollaborationModeToggle.SwitchIsTouchable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -534,82 +534,82 @@ class ScreenLayerMultiLiveCellPhone
 
     public void UpdateLoadingProgress(int index, float progress)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MultiLoadingContent.UpdateProgress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UpdateMusicData(MasterMusicAll musicAll, int vocalId)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MusicInfoContent.SetMusicData);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickCancel(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickChangeVocal(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickDecide(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickDifficulty(Action<MusicDifficulty> value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickRandom(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickReady(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_OnClickSetting(Action value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

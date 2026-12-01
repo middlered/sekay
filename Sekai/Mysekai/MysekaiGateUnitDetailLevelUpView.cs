@@ -15,26 +15,24 @@ class MysekaiGateUnitDetailLevelUpView
         if (x22 == 0) goto B14;
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B14;
-        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B14;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B14;
-        // cmp w8, #0
         UI.CustomButton.SetActive(/* … */);
         if (x0 == 0) goto B14;
         UIPartsBalloon.set_Enable(/* … */);
-        if (w8 == 0) goto B8;
-        return;
-
-    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         System.Int32.ToString(/* … */);
         if (x22 == 0) goto B14;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B14;
         UnityEngine.Behaviour.set_enabled(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+
+    B7:
         return;
 
     B12:
@@ -49,7 +47,8 @@ class MysekaiGateUnitDetailLevelUpView
     private void SetupLevelUpButton(MysekaiGateModel mysekaiGateModel, Action onLevelUp)
     {
         if (x1 == 0) goto B6;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B6;
         UnityEngine.Behaviour.set_enabled(/* … */);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);

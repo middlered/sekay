@@ -19,15 +19,19 @@ class TutorialGuide
 
     public void Kill()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B9;
+
+    B7:
         TailCall(UnityEngine.Object.Destroy);
 
-    B4:
+    B8:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B7;
+
+    B9:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
@@ -162,9 +166,9 @@ class TutorialGuide
         _ = UnityEngine.Transform.position;
         if (x24 == 0) goto B26;
         UnityEngine.Transform.set_position(/* … */);
-        if (w22 == 0) goto B15;
+        if (w22 == 0) goto B28;
         // cmp w22, #1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B15;
         // cmp w22, #2
         if (ArmCondition.NE) goto B20;
         if (x0 == 0) goto B26;
@@ -173,14 +177,14 @@ class TutorialGuide
 
     B15:
         if (x0 == 0) goto B26;
+        UIPartsTutorialCursor.SetupBalloon(/* … */);
+        goto B20;
+
+    B28:
+        if (x0 == 0) goto B26;
         UIPartsTutorialCursor.SetupArrow(/* … */);
         if (x0 == 0) goto B26;
         UIPartsTutorialCursor.SetArrowParent(/* … */);
-        goto B20;
-
-    B18:
-        if (x0 == 0) goto B26;
-        UIPartsTutorialCursor.SetupBalloon(/* … */);
 
     B20:
         if (x0 == 0) goto B26;

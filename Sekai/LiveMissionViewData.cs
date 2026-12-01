@@ -35,9 +35,9 @@ class LiveMissionViewData
 
     B2:
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B10;
-        // cmp w8, #1
         if (ArmCondition.EQ) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B10;
         if (w8 == 0) goto B15;
         UnresolvedCall();
         System.String.Format(/* … */);
@@ -55,13 +55,13 @@ class LiveMissionViewData
 
     B10:
         if (x0 == 0) goto B17;
-        _ = UserLiveMissionModel.IsPurchasedMysekaiPass;
+        _ = UserLiveMissionModel.IsPurchasedPremiumPass;
         if (w0 != 0) goto B15;
         goto B17;
 
     B13:
         if (x0 == 0) goto B17;
-        _ = UserLiveMissionModel.IsPurchasedPremiumPass;
+        _ = UserLiveMissionModel.IsPurchasedMysekaiPass;
         if (w0 == 0) goto B17;
 
     B15:
@@ -100,12 +100,12 @@ class LiveMissionViewData
 
     private LiveMissionCellComponent.CellState GetFreeCellStatus()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         _ = UserMissionStatus.MissionStatus;
         // cmp w0, #1
         // cmp w0, #0
 
-    B2:
+    B5:
         return Result();
     }
 
@@ -145,11 +145,11 @@ class LiveMissionViewData
 
     public bool get_CanReceiveReward()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         _ = UserMissionStatus.MissionStatus;
         // cmp w0, #0
 
-    B2:
+    B5:
         return Result();
     }
 
@@ -165,11 +165,11 @@ class LiveMissionViewData
 
     public bool get_IsReceivedReward()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         _ = UserMissionStatus.MissionStatus;
         // cmp w0, #1
 
-    B2:
+    B5:
         return Result();
     }
 

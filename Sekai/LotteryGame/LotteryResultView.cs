@@ -144,9 +144,7 @@ class LotteryResultView
         UnitUtility.GetUnitColor(/* … */);
         if (x22 == 0) goto B69;
 
-    B50:
-
-    B51:
+    B86:
         CallIndirect(x9);
 
     B52:
@@ -178,8 +176,8 @@ class LotteryResultView
         if (x8 == 0) goto B69;
         // cmp x23, x9
         if (ArmCondition.HS) goto B70;
-        if (x0 == 0) goto B69;
-        goto B51;
+        if (x22 == 0) goto B69;
+        goto B86;
 
     B64:
         if (x8 == 0) goto B69;
@@ -192,7 +190,7 @@ class LotteryResultView
     B84:
         UnresolvedCall();
         UnitUtility.GetUnitColor(/* … */);
-        if (x22 != 0) goto B50;
+        if (x22 != 0) goto B86;
 
     B69:
         UnresolvedCall();

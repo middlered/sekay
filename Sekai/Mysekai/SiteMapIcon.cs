@@ -40,10 +40,10 @@ class SiteMapIcon
         if ((w0 & (1UL << 0)) != 0) goto B11;
         if (x0 == 0) goto B30;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B10:
+    B34:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
 
@@ -168,10 +168,10 @@ class SiteMapIcon
 
     private void OnClickButtonFeedback()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -183,7 +183,7 @@ class SiteMapIcon
 
     public override UniTask OpenSiteAsync(CancellationToken ct)
     {
-        // Async MoveNext: 3224 bytes, 214 blocks, 81 conditional branches.
+        // Async MoveNext: 3172 bytes, 213 blocks, 78 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.GameObjectUtility.IsNull<object> x3
         // Async call: CP.LogUtility.LogError x1
@@ -209,11 +209,11 @@ class SiteMapIcon
         // Async call: UnityEngine.Object.op_Implicit x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_localPosition x1
-        // Generated implementations: 2, 3236 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -233,10 +233,10 @@ class SiteMapIcon
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Component.get_transform x1
         // Generated implementations: 2, 884 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -258,11 +258,11 @@ class SiteMapIcon
     B4:
         if (x21 == 0) goto B9;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B7:
-        if (x22 == 0) goto B9;
+    B12:
+        if (x0 == 0) goto B9;
         UnityEngine.Transform.set_localPosition(/* … */);
         DG.Tweening.ShortcutExtensions.DOLocalMove(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetLoops<object>(/* … */);
@@ -286,10 +286,10 @@ class SiteMapIcon
     B2:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -386,10 +386,10 @@ class SiteMapIcon
 
     private void SetHereIcon(bool isHere)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -417,12 +417,12 @@ class SiteMapIcon
         CallIndirect(x8);
         if (x21 == 0) goto B14;
         UnityEngine.UI.Image.set_sprite(/* … */);
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B17;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;
         goto B12;
 
-    B9:
+    B17:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
@@ -487,14 +487,14 @@ class SiteMapIcon
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B44;
         AssetManager.LoadAssetBundle(/* … */);
-        if (w8 == 0) goto B22;
+        if (w9 == 0) goto B52;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B23;
+        if (w0 != 0) goto B53;
 
-    B11:
-        if (w8 == 0) goto B24;
+    B50:
+        if (w9 == 0) goto B54;
 
-    B12:
+    B51:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B25;
 
@@ -522,16 +522,16 @@ class SiteMapIcon
         CP.LogUtility.LogError(/* … */);
         return;
 
-    B22:
+    B52:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B50;
 
-    B23:
+    B53:
         Mysekai.SiteMapIcon.SetupSekaiEffect(/* … */);
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B51;
 
-    B24:
+    B54:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B13;
@@ -549,7 +549,7 @@ class SiteMapIcon
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B44;
         _ = UnityEngine.Transform.localPosition;
-        if (x22 == 0) goto B44;
+        if (x21 == 0) goto B44;
         UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B44;
         _ = UnityEngine.Component.transform;
@@ -561,10 +561,10 @@ class SiteMapIcon
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         if (x0 == 0) goto B44;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
 
-    B36:
+    B58:
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         if (x8 == 0) goto B44;
@@ -576,7 +576,8 @@ class SiteMapIcon
         UnresolvedCall();
         if (x21 == 0) goto B44;
         UnresolvedCall();
-        if (w8 == 0) goto B42;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B42;
         Mysekai.UIPartsReleaseSiteBalloon.SetupTransitionButton(/* … */);
 
     B42:
@@ -607,7 +608,7 @@ class SiteMapIcon
     B2:
         if (x20 == 0) goto B25;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B29;
 
     B5:
         if (x0 == 0) goto B25;
@@ -617,43 +618,43 @@ class SiteMapIcon
         // cmp w21, w8
         if (ArmCondition.LT) goto B5;
 
-    B8:
+    B29:
         Mysekai.SiteMapIcon.GetMasterBirthdayPartiesByPlant(/* … */);
         UnresolvedCall();
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B26;
-        if (x24 == 0) goto B25;
+        if (w0 == 0) goto B36;
+        if (x23 == 0) goto B25;
 
-    B11:
-        if (x25 == 0) goto B25;
-        if (w8 != 0) goto B14;
+    B9:
+        if (x24 == 0) goto B25;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B14:
+    B31:
         System.Math.Min(/* … */);
-        // cmp w23, w0
-        if (ArmCondition.GE) goto B26;
+        // cmp w22, w0
+        if (ArmCondition.GE) goto B36;
         if (x8 == 0) goto B25;
-        // cmp w23, w9
+        // cmp w22, w9
         if (ArmCondition.HS) goto B27;
         if (x9 == 0) goto B25;
-        // cmp w23, w10
+        // cmp w22, w10
         if (ArmCondition.HS) goto B27;
         if (x0 == 0) goto B25;
         Mysekai.SiteMapBirthdayPlantIconCell.Setup(/* … */);
         if (x8 == 0) goto B25;
-        // cmp w23, w9
+        // cmp w22, w9
         if (ArmCondition.HS) goto B27;
         if (x0 == 0) goto B25;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B25;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x24 != 0) goto B11;
+        if (x23 != 0) goto B9;
 
     B25:
         UnresolvedCall();
 
-    B26:
+    B36:
         return;
 
     B27:
@@ -826,7 +827,7 @@ class SiteMapIcon
 
     public override void SiteIconIn(MysekaiSiteType currentSiteType, MasterMysekaiRankRelease[] currentRankRelease, bool isSiteReleaseTopic, Vector3 movePosition)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -888,10 +889,10 @@ class SiteMapIcon
 
     public CustomButton get_ButtonObject()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

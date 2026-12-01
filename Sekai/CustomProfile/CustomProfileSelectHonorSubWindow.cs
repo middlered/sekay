@@ -29,7 +29,7 @@ class CustomProfileSelectHonorSubWindow
 
     private IEnumerator CreateAssetCacheCoroutine(CustomProfileSelectHonorSubWindow.TabIndex tab)
     {
-        // Generated implementations: 13, 3556 bytes total.
+        // Generated implementations: 13, 3656 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -78,12 +78,12 @@ class CustomProfileSelectHonorSubWindow
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B119;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B119:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -92,12 +92,12 @@ class CustomProfileSelectHonorSubWindow
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B120;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B120:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -147,12 +147,12 @@ class CustomProfileSelectHonorSubWindow
     B28:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B73;
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B121;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
         goto B34;
 
-    B32:
+    B121:
         if ((w9 & (1UL << 0)) != 0) goto B34;
 
     B33:
@@ -161,12 +161,12 @@ class CustomProfileSelectHonorSubWindow
     B34:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B37;
+        if ((w9 & (1UL << 0)) != 0) goto B122;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B38;
         goto B39;
 
-    B37:
+    B122:
         if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B38:
@@ -178,7 +178,7 @@ class CustomProfileSelectHonorSubWindow
         if (x8 == 0) goto B76;
         // cmp w8, #1
         if (ArmCondition.LT) goto B44;
-        if ((w9 & (1UL << 0)) != 0) goto B47;
+        if ((w9 & (1UL << 0)) != 0) goto B123;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B48;
         goto B49;
@@ -188,7 +188,7 @@ class CustomProfileSelectHonorSubWindow
         if ((w8 & (1UL << 0)) == 0) goto B67;
         goto B68;
 
-    B47:
+    B123:
         if ((w9 & (1UL << 0)) != 0) goto B49;
 
     B48:
@@ -199,7 +199,7 @@ class CustomProfileSelectHonorSubWindow
         UnresolvedCall();
         if (x0 == 0) goto B77;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B78;
+        if (x23 == 0) goto B79;
         BondsUtility.FindMasterBondsHonorWordsHasUser(/* … */);
         if (w8 == 0) goto B54;
         if (x21 != 0) goto B58;
@@ -219,7 +219,7 @@ class CustomProfileSelectHonorSubWindow
         UnresolvedCall();
 
     B58:
-        if (x20 == 0) goto B79;
+        if (x20 == 0) goto B80;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
         // cmp w8, #0
         if (x24 == 0) goto B81;
@@ -235,7 +235,7 @@ class CustomProfileSelectHonorSubWindow
         UnresolvedCall();
         CallConstructor<CustomProfile.ProfileHonorButton.ViewData>(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B80;
+        if (x19 == 0) goto B78;
         UnresolvedCall();
         goto B28;
 
@@ -397,12 +397,12 @@ class CustomProfileSelectHonorSubWindow
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B81:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -532,37 +532,37 @@ class CustomProfileSelectHonorSubWindow
         UnresolvedCall();
 
     B57:
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
 
-    B77:
+    B82:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B80;
+        if (ArmCondition.NE) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B39;
         UnresolvedCall();
 
-    B80:
+    B85:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -594,34 +594,45 @@ class CustomProfileSelectHonorSubWindow
         if (x0 == 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B9;
-        TailJumpIndirect(x10);
-        goto B14;
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B33;
+        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B36;
+        CustomProfile.CustomProfileSelectHonorSubWindow.CreateBondsViewData(/* … */);
+        goto B38;
 
-    B9:
+    B33:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B13;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B36;
+        CustomProfile.CustomProfileSelectHonorSubWindow.CreateHonorViewDataBy(/* … */);
+        CustomProfile.CustomProfileSelectHonorSubWindow.CreateHonorViewDataBy(/* … */);
+        if (x20 == 0) goto B28;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
+        CustomProfile.CustomProfileSelectHonorSubWindow.CreateHonorViewDataBy(/* … */);
+        if (x20 == 0) goto B28;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
+        goto B39;
+
+    B36:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x0 != 0) goto B19;
-        goto B28;
-        CustomProfile.CustomProfileSelectHonorSubWindow.CreateBondsViewData(/* … */);
-        if (x0 != 0) goto B19;
-        goto B28;
+        goto B39;
 
-    B14:
+    B8:
+        goto B37;
+
+    B13:
+
+    B37:
         CustomProfile.CustomProfileSelectHonorSubWindow.CreateHonorViewDataBy(/* … */);
-        if (x0 != 0) goto B19;
-        goto B28;
-        CustomProfile.CustomProfileSelectHonorSubWindow.CreateHonorViewDataBy(/* … */);
-        CustomProfile.CustomProfileSelectHonorSubWindow.CreateHonorViewDataBy(/* … */);
-        if (x20 == 0) goto B28;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-        CustomProfile.CustomProfileSelectHonorSubWindow.CreateHonorViewDataBy(/* … */);
-        if (x20 == 0) goto B28;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
+
+    B38:
+
+    B39:
         if (x0 == 0) goto B28;
-
-    B19:
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B28;
@@ -697,20 +708,20 @@ class CustomProfileSelectHonorSubWindow
 
     public UniTask<bool> RefreshItemAsync(int dataIndex, ProfileHonorButton.ViewData viewData, ProfileHonorButton instance)
     {
-        // Async MoveNext: 1012 bytes, 61 blocks, 26 conditional branches.
+        // Async MoveNext: 976 bytes, 58 blocks, 23 conditional branches.
         // Async call: Sekai.CustomProfile.ProfileHonorButton.RefreshAsync x1
         // Async call: Sekai.CustomProfile.ProfileHonorButton.SetShowLoadIndicator x1
-        // Generated implementations: 2, 1104 bytes total.
+        // Generated implementations: 2, 1068 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -811,46 +822,46 @@ class CustomProfileSelectHonorSubWindow
         UnresolvedCall();
         if (w8 == 0) goto B6;
         CustomProfile.CustomProfileUtility.GetSelectableUserHonor(/* … */);
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B82;
 
-    B4:
-        if (x21 != 0) goto B11;
-        goto B8;
+    B81:
+        if (x1 != 0) goto B85;
+        goto B83;
 
     B6:
         UnresolvedCall();
         CustomProfile.CustomProfileUtility.GetSelectableUserHonor(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B81;
 
-    B7:
+    B82:
         UnresolvedCall();
-        if (x21 != 0) goto B11;
+        if (x1 != 0) goto B85;
 
-    B8:
-        if (w9 != 0) goto B10;
+    B83:
+        if (w9 != 0) goto B84;
         UnresolvedCall();
 
-    B10:
+    B84:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B85:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B87;
         UnresolvedCall();
 
-    B13:
-        if (x21 != 0) goto B17;
-        if (w9 != 0) goto B16;
+    B87:
+        if (x1 != 0) goto B90;
+        if (w9 != 0) goto B89;
         UnresolvedCall();
 
-    B16:
+    B89:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B90:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B52;
@@ -862,12 +873,12 @@ class CustomProfileSelectHonorSubWindow
     B20:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B35;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B92;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B92:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:

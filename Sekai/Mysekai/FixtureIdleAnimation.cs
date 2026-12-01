@@ -135,10 +135,10 @@ class FixtureIdleAnimation
         Scripts.FixtureIdleAnimationController.Stop(/* … */);
         if (x0 == 0) goto B23;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B21:
+    B27:
         UnityEngine.Object.Destroy(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B4;
         goto B5;
@@ -280,16 +280,16 @@ class FixtureIdleAnimation
 
     private UniTask ChangeMouthTextureRandomTime(int index, int rangeS, int rangeE)
     {
-        // Async MoveNext: 1080 bytes, 68 blocks, 29 conditional branches.
+        // Async MoveNext: 1024 bytes, 65 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.ChangeMouthOffset x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Random.Range x1
-        // Generated implementations: 2, 1092 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1036 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -432,7 +432,7 @@ class FixtureIdleAnimation
         if ((w0 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B28;
+        if (x21 == 0) goto B28;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B7;
 
@@ -445,12 +445,12 @@ class FixtureIdleAnimation
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -523,7 +523,7 @@ class FixtureIdleAnimation
     B3:
         if (x8 == 0) goto B13;
 
-    B4:
+    B17:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
@@ -545,17 +545,17 @@ class FixtureIdleAnimation
         Scripts.FixtureIdleAnimationController.Stop(/* … */);
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B20;
         UnityEngine.Object.Destroy(/* … */);
-        if (x8 != 0) goto B4;
+        if (x8 != 0) goto B17;
 
     B13:
         return;
 
-    B14:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.Destroy(/* … */);
-        if (x8 != 0) goto B4;
+        if (x8 != 0) goto B17;
         goto B13;
 
     B16:
@@ -564,17 +564,17 @@ class FixtureIdleAnimation
 
     public UniTask Initialize(int fixtureId)
     {
-        // Async MoveNext: 1108 bytes, 66 blocks, 28 conditional branches.
+        // Async MoveNext: 1052 bytes, 63 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.ChangeInitializeAnimation x1
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.LoadAssetBundle x1
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.LoadMasterData x1
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.SetupMaterial x1
         // Async call: UnityEngine.Component.GetComponentInChildren<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1064 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -602,7 +602,7 @@ class FixtureIdleAnimation
 
     private UniTask LipSync()
     {
-        // Async MoveNext: 2668 bytes, 186 blocks, 82 conditional branches.
+        // Async MoveNext: 2576 bytes, 179 blocks, 75 conditional branches.
         // Async call: CriWare.CriAtomExOutputAnalyzer.GetRms x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
@@ -610,11 +610,11 @@ class FixtureIdleAnimation
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.ChangeMouthTextureRandomTime x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Async call: UnityEngine.Random.Range x1
-        // Generated implementations: 2, 2680 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2588 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -631,10 +631,10 @@ class FixtureIdleAnimation
         // Async call: System.String.Concat x1
         // Async call: UnityEngine.MonoBehaviour.get_destroyCancellationToken x1
         // Generated implementations: 2, 1268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -644,7 +644,7 @@ class FixtureIdleAnimation
 
     public void LoadMasterData()
     {
-        // Generated implementations: 3, 132 bytes total.
+        // Generated implementations: 3, 116 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -777,7 +777,7 @@ class FixtureIdleAnimation
 
     private MasterMysekaiFixtureIdleTimeline LotteryRandomAction()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -787,10 +787,10 @@ class FixtureIdleAnimation
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B32;
+        if (x23 == 0) goto B32;
         if (x20 == 0) goto B11;
         // cmp w8, #1
         if (ArmCondition.LT) goto B18;
@@ -800,13 +800,13 @@ class FixtureIdleAnimation
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B7:
-        // cmp x23, w8, sxtw
+    B43:
+        // cmp x24, w8, sxtw
         if (ArmCondition.GE) goto B16;
 
     B8:
         // cmp x1, x9
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B43;
         if (x1 != 0) goto B6;
         goto B32;
 
@@ -833,12 +833,12 @@ class FixtureIdleAnimation
     B20:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -913,20 +913,20 @@ class FixtureIdleAnimation
         _ = UnityEngine.Component.gameObject;
         if (x20 == 0) goto B15;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B18;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B10;
-        if (w8 != 0) goto B8;
+        if (ArmCondition.EQ) goto B19;
+        if (w8 != 0) goto B18;
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
         goto B12;
 
-    B8:
+    B18:
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
         goto B12;
 
-    B10:
+    B19:
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
 
@@ -968,7 +968,7 @@ class FixtureIdleAnimation
         if (ArmCondition.LT) goto B5;
         goto B12;
 
-    B10:
+    B41:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
 
@@ -1004,12 +1004,12 @@ class FixtureIdleAnimation
         if (w8 == 0) goto B25;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B26;
-        goto B32;
+        goto B42;
 
     B25:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B32;
+        if (w0 == 0) goto B42;
 
     B26:
         if ((w8 & (1UL << 0)) != 0) goto B28;
@@ -1020,24 +1020,24 @@ class FixtureIdleAnimation
         _ = UnityEngine.Object.name;
         if (x0 == 0) goto B39;
         System.String.Contains(/* … */);
-        if (w0 == 0) goto B32;
+        if (w0 == 0) goto B42;
         UnresolvedCall();
 
-    B32:
-        if (w8 == 0) goto B35;
+    B42:
+        if (w9 == 0) goto B44;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B11;
-        goto B36;
+        goto B45;
 
-    B35:
+    B44:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B11;
 
-    B36:
-        if (w8 != 0) goto B10;
+    B45:
+        if (w9 != 0) goto B41;
         UnresolvedCall();
-        goto B10;
+        goto B41;
 
     B38:
         return;
@@ -1055,10 +1055,10 @@ class FixtureIdleAnimation
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.ShowEmoticonSprite x1
         // Async call: System.String.Concat x1
         // Generated implementations: 2, 1232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1110,11 +1110,11 @@ class FixtureIdleAnimation
         if (x21 == 0) goto B17;
         UnityEngine.Transform.SetParent(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B15:
-        if (x21 == 0) goto B17;
+    B20:
+        if (x0 == 0) goto B17;
         UnityEngine.Transform.set_localPosition(/* … */);
         TailCall(Sekai.Mysekai.FixtureIdleAnimation.SetParentEmoticon);
 
@@ -1196,10 +1196,10 @@ class FixtureIdleAnimation
         _ = UnityEngine.Object.name;
         if (x0 == 0) goto B7;
         System.String.Contains(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         return Result();
 
     B7:
@@ -1216,10 +1216,10 @@ class FixtureIdleAnimation
         _ = UnityEngine.Object.name;
         if (x0 == 0) goto B7;
         System.String.Contains(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         return Result();
 
     B7:
@@ -1228,19 +1228,18 @@ class FixtureIdleAnimation
 
     public void UpdateMouth()
     {
-        if (w8 == 0) goto B2;
-        return;
-
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B8:
         return;
     }
 

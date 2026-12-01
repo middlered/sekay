@@ -14,10 +14,10 @@ class WallEditCameraState
         UnresolvedCall();
         CallConstructor<Mysekai.FieldCameraModel>(/* … */);
         if (x20 == 0) goto B7;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         TailCall(Unresolved);
 
     B7:
@@ -35,7 +35,7 @@ class WallEditCameraState
         if (ArmCondition.NE) goto B9;
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B10;
-        // fcmp s0, s2
+        // fcmp s0, s1
         return Result();
 
     B7:
@@ -162,8 +162,7 @@ class WallEditCameraState
         if (ArmCondition.NE) goto B22;
         if (x9 == 0) goto B40;
         if (x9 == 0) goto B40;
-        // fcmp s1, s2
-        if (ArmCondition.LE) goto B23;
+        // fcmp s0, s1
         goto B23;
 
     B20:
@@ -189,21 +188,21 @@ class WallEditCameraState
         if (x0 == 0) goto B40;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B40;
-        if (x9 == 0) goto B32;
+        if (x9 == 0) goto B43;
 
     B30:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B33;
         if (ArmCondition.NE) goto B30;
 
-    B32:
+    B43:
         UnresolvedCall();
-        goto B34;
+        goto B44;
 
     B33:
 
-    B34:
-        CallIndirect(x8);
+    B44:
+        CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
@@ -228,11 +227,11 @@ class WallEditCameraState
     public override void OnDrag(Vector2 pos, Vector2 delta)
     {
         if (x8 == 0) goto B6;
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         return;
 
-    B3:
-        if (w8 != 0) goto B5;
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -262,7 +261,7 @@ class WallEditCameraState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B7:
@@ -271,16 +270,16 @@ class WallEditCameraState
 
     public void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B4:

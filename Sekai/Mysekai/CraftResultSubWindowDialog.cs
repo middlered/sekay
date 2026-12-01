@@ -30,11 +30,11 @@ class CraftResultSubWindowDialog
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
 
-    B3:
-        if (w8 != 0) goto B5;
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B5:
+    B13:
         return Result();
 
     B6:
@@ -44,7 +44,7 @@ class CraftResultSubWindowDialog
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B12;
 
     B8:
         if (x0 == 0) goto B11;
@@ -154,10 +154,10 @@ class CraftResultSubWindowDialog
 
     private void OnDestroy()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.RawImage.set_texture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -165,11 +165,12 @@ class CraftResultSubWindowDialog
     {
         DialogBase.OnFinishOpenAnimation(/* … */);
         if (x8 == 0) goto B6;
-        if (w8 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -201,14 +202,14 @@ class CraftResultSubWindowDialog
 
     private UniTask PlayMysekaiRankGaugeAsync()
     {
-        // Async MoveNext: 1052 bytes, 67 blocks, 29 conditional branches.
+        // Async MoveNext: 1008 bytes, 64 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.Mysekai.UIPartsMysekaiRankGauge.SetupAsync x1
-        // Generated implementations: 2, 1064 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1020 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -308,16 +309,17 @@ class CraftResultSubWindowDialog
         if (x20 == 0) goto B18;
         if (x0 == 0) goto B18;
         UIPartsBalloon.set_Enable(/* … */);
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
         MasterDataManager.GetMasterMysekaiRankObtainedExp(/* … */);
         if (x0 == 0) goto B8;
-        goto B9;
+        goto B24;
 
     B8:
 
-    B9:
+    B24:
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B18;
@@ -328,15 +330,15 @@ class CraftResultSubWindowDialog
     B12:
         if (w8 == 0) goto B19;
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B15:
+    B26:
         WordingManager.GetFormat(/* … */);
         if (x19 == 0) goto B18;
         UIPartsBalloon.set_MessageText(/* … */);
 
-    B17:
+    B27:
         return;
 
     B18:
@@ -398,7 +400,8 @@ class CraftResultSubWindowDialog
 
     B2:
         if (x8 == 0) goto B12;
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;

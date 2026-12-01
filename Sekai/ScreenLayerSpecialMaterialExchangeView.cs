@@ -115,17 +115,17 @@ class ScreenLayerSpecialMaterialExchangeView
         if (x8 == 0) goto B31;
         if (x0 == 0) goto B31;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
         if (x21 == 0) goto B31;
         UI.ListView.SetContentPosition(/* … */);
         if (x8 == 0) goto B31;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B11:
+    B37:
         TimeUtility.TimestampToDateTime(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B13;

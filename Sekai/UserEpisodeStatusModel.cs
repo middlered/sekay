@@ -57,8 +57,6 @@ class UserEpisodeStatusModel
     public bool get_IsNotSkipped()
     {
         if (x8 == 0) goto B2;
-        // cmp w8, #0
-        return Result();
 
     B2:
         return Result();

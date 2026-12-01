@@ -80,7 +80,7 @@ class IOSSocialController
 
     public override void Login(Action<bool> onFinished)
     {
-        // Generated implementations: 2, 1316 bytes total.
+        // Generated implementations: 2, 1300 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

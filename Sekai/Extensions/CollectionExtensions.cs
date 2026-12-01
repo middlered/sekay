@@ -27,7 +27,7 @@ class CollectionExtensions
         UnresolvedCall();
     }
 
-    void Sekai_Extensions_CollectionExtensions__ForEach___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* ie, System_Action_T__int__o* action, const MethodInfo_1C4BFC0* method) // Native signature
+    void Sekai_Extensions_CollectionExtensions__ForEach___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* ie, System_Action_T__int__o* action, const MethodInfo_43513A4* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -131,7 +131,7 @@ class CollectionExtensions
     B38:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B54;
-        if (x22 == 0) goto B71;
+        if (x22 == 0) goto B70;
         if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
@@ -156,7 +156,7 @@ class CollectionExtensions
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B70;
+        if (x20 == 0) goto B71;
         if ((w8 & (1UL << 31)) != 0) goto B52;
 
     B52:
@@ -238,20 +238,20 @@ class CollectionExtensions
 
     B82:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B86;
+        if (ArmCondition.NE) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B55;
         goto B62;
 
-    B86:
+    B85:
         UnresolvedCall();
         goto B75;
         if (w1 == 0) goto B75;
         UnresolvedCall();
     }
 
-    void Sekai_Extensions_CollectionExtensions__ForEach___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* ie, System_Action_T__o* action, const MethodInfo_1C4BED4* method) // Native signature
+    void Sekai_Extensions_CollectionExtensions__ForEach___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* ie, System_Action_T__o* action, const MethodInfo_43512B8* method) // Native signature
     {
         if (x8 == 0) goto B6;
         if ((w8 & (1UL << 0)) == 0) goto B7;
@@ -285,7 +285,7 @@ class CollectionExtensions
         UnresolvedCall();
     }
 
-    bool Sekai_Extensions_CollectionExtensions__IsNullOrEmpty___Il2CppFullySharedGenericType_ (System_Collections_Generic_ICollection_T__o* ie, const MethodInfo_1C4C554* method) // Native signature
+    bool Sekai_Extensions_CollectionExtensions__IsNullOrEmpty___Il2CppFullySharedGenericType_ (System_Collections_Generic_ICollection_T__o* ie, const MethodInfo_4351930* method) // Native signature
     {
         if (x8 == 0) goto B9;
         if (x19 == 0) goto B10;
@@ -321,10 +321,10 @@ class CollectionExtensions
         return Result();
     }
 
-    bool Sekai_Extensions_CollectionExtensions__IsNullOrEmpty___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* ie, const MethodInfo_1C4C618* method) // Native signature
+    bool Sekai_Extensions_CollectionExtensions__IsNullOrEmpty___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* ie, const MethodInfo_43519F8* method) // Native signature
     {
         if (x8 == 0) goto B3;
-        if (x19 == 0) goto B4;
+        if (x0 == 0) goto B4;
 
     B2:
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
@@ -332,13 +332,13 @@ class CollectionExtensions
 
     B3:
         UnresolvedCall();
-        if (x19 != 0) goto B2;
+        if (x20 != 0) goto B2;
 
     B4:
         return Result();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_Extensions_CollectionExtensions__RandomPick___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* source, const MethodInfo_1C4C674* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_Extensions_CollectionExtensions__RandomPick___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* source, const MethodInfo_4351A54* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -372,7 +372,7 @@ class CollectionExtensions
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_Extensions_CollectionExtensions__RandomPick___Il2CppFullySharedGenericType_ (System_Collections_Generic_List_T__o* ie, const MethodInfo_1C4C7D0* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_Extensions_CollectionExtensions__RandomPick___Il2CppFullySharedGenericType_ (System_Collections_Generic_List_T__o* ie, const MethodInfo_4351BB0* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -424,7 +424,7 @@ class CollectionExtensions
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_Extensions_CollectionExtensions__RandomPick___Il2CppFullySharedGenericType_ (Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_array* ie, const MethodInfo_1C4C97C* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_Extensions_CollectionExtensions__RandomPick___Il2CppFullySharedGenericType_ (Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_array* ie, const MethodInfo_4351D5C* method) // Native signature
     {
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B5;

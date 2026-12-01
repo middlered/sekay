@@ -5,14 +5,18 @@ class MultiInputState
 {
     public MultiInputState(EditContentState parent)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
         CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
     }
@@ -103,13 +107,13 @@ class MultiInputState
         if (ArmCondition.LT) goto B75;
 
     B77:
-        goto B80;
+        goto B92;
 
     B78:
         // cmp w24, w8
         if (ArmCondition.HS) goto B33;
 
-    B80:
+    B92:
         _ = UnityEngine.Touch.position;
         if (x8 == 0) goto B45;
         if (x22 == 0) goto B45;

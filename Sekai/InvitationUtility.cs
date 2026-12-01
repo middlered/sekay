@@ -74,10 +74,10 @@ class InvitationUtility
 
     public static T DeserializeInviteOptionData<T>(string optionData)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         CP.JsonSerializer.FromJson<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         // cmp x9, x8
@@ -117,7 +117,7 @@ class InvitationUtility
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
-        if (x19 == 0) goto B5;
+        if (x0 == 0) goto B5;
         return Result();
 
     B5:
@@ -186,7 +186,7 @@ class InvitationUtility
 
     public static void ShowInviteJoinFailedDialog(InvitationType invitationType, InvitationJoinOrganizer.ErrorReason reason, Action onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -202,60 +202,81 @@ class InvitationUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
+        // cmp w20, #4
+        // cmp w21, #3
+        if (ArmCondition.GT) goto B39;
+        // cmp w21, #1
+        if (ArmCondition.EQ) goto B4;
+        // cmp w21, #2
+        if (ArmCondition.EQ) goto B10;
+        // cmp w21, #3
+        if (ArmCondition.NE) goto B23;
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B19;
+        goto B46;
+
+    B39:
         // cmp w21, #4
-        // cmp w8, #5
-        if (ArmCondition.HI) goto B23;
-        TailJumpIndirect(x10);
+        if (ArmCondition.EQ) goto B6;
+        // cmp w21, #5
+        if (ArmCondition.EQ) goto B14;
+        // cmp w21, #6
+        if (ArmCondition.NE) goto B23;
+        if (w8 != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B19;
+        ScreenManager.ShowSubWindowDialog<object>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B19;
+        _ = UserDataManager.MultiLivePenaltyEndAt;
+        if (x19 == 0) goto B19;
+
+    B23:
+        return;
+
+    B4:
         if (x19 == 0) goto B23;
         TailJumpIndirect(x2);
+
+    B6:
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
     B8:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B30;
-        goto B22;
+        if (x0 == 0) goto B19;
+        goto B46;
+
+    B10:
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
     B12:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B30;
-        goto B22;
+        if (x0 == 0) goto B19;
+        goto B46;
+
+    B14:
         if (w8 != 0) goto B16;
         UnresolvedCall();
 
     B16:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B30;
-        goto B22;
-        if (w8 != 0) goto B20;
-        UnresolvedCall();
+        if (x0 == 0) goto B19;
 
-    B20:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B30;
-
-    B22:
+    B46:
         ScreenManager.Show1ButtonDialog<object>(/* … */);
-
-    B23:
-        return;
-        if (w8 != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B30;
-        ScreenManager.ShowSubWindowDialog<object>(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B30;
-        _ = UserDataManager.MultiLivePenaltyEndAt;
-        if (x19 == 0) goto B30;
         return;
 
-    B30:
+    B19:
         UnresolvedCall();
     }
 

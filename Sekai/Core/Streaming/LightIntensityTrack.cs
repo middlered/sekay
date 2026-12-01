@@ -40,21 +40,21 @@ class LightIntensityTrack
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B63;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B79;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B80;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B79:
         UnresolvedCall();
-        goto B9;
+        goto B81;
 
-    B8:
+    B80:
 
-    B9:
-        CallIndirect(x8);
+    B81:
+        CallIndirect(x9);
         goto B11;
 
     B10:
@@ -197,26 +197,26 @@ class LightIntensityTrack
 
     B64:
         UnresolvedCall();
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
 
-    B74:
+    B83:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B78;
+        if (ArmCondition.NE) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         if (x25 != 0) goto B36;
         goto B43;
 
-    B78:
+    B85:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -224,12 +224,12 @@ class LightIntensityTrack
 
     protected override void OnCreateClip(TimelineClip clip)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnityEngine.Timeline.TrackAsset.OnCreateClip(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -238,12 +238,11 @@ class LightIntensityTrack
         _ = System.DateTime.Now;
         System.DateTime.ToString(/* … */);
         if (x19 == 0) goto B9;
-        if (x8 == 0) goto B9;
-        // cmp w12, w11
+        if (x0 == 0) goto B9;
+        // cmp w11, w10
         if (ArmCondition.LO) goto B9;
-        // cmp x12, x9
+        // cmp x9, x8
         if (ArmCondition.NE) goto B9;
-        // cmp x10, x9
         UnresolvedCall();
         return;
 

@@ -5,10 +5,10 @@ class LutMixerBehaviour
 {
     static LutMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         return Result();
     }
 
@@ -34,7 +34,7 @@ class LutMixerBehaviour
         if (x8 == 0) goto B126;
         goto B7;
 
-    B6:
+    B154:
         if (x8 == 0) goto B126;
 
     B7:
@@ -53,11 +53,11 @@ class LutMixerBehaviour
 
     B13:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B154;
         UnityEngine.Playables.PlayableExtensions.GetInputWeight<__Il2CppFullySharedGenericStructType>(/* … */);
         if (x25 == 0) goto B126;
         // fcmp s0, #0.0
-        if (ArmCondition.HI) goto B6;
+        if (ArmCondition.HI) goto B154;
         // cmp w24, #1
         if (ArmCondition.EQ) goto B26;
         if (w24 != 0) goto B125;
@@ -84,12 +84,12 @@ class LutMixerBehaviour
 
     B29:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B38;
+        if (ArmCondition.EQ) goto B59;
         if (ArmCondition.NE) goto B29;
 
     B31:
         UnresolvedCall();
-        goto B39;
+        goto B60;
 
     B32:
 
@@ -99,33 +99,27 @@ class LutMixerBehaviour
 
     B35:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B47;
+        if (ArmCondition.EQ) goto B38;
         if (ArmCondition.NE) goto B35;
 
     B37:
         UnresolvedCall();
-        goto B48;
+        goto B39;
 
     B38:
 
     B39:
         CallIndirect(x8);
-        if (x9 == 0) goto B43;
+        if (x9 == 0) goto B155;
 
     B41:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B53;
+        if (ArmCondition.EQ) goto B47;
         if (ArmCondition.NE) goto B41;
 
-    B43:
+    B155:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (w8 == 0) goto B54;
-
-    B44:
-        if (w8 == 0) goto B78;
-        if (x9 != 0) goto B79;
-        goto B82;
+        goto B48;
 
     B47:
 
@@ -135,76 +129,82 @@ class LutMixerBehaviour
 
     B50:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B59;
+        if (ArmCondition.EQ) goto B156;
         if (ArmCondition.NE) goto B50;
 
     B52:
         UnresolvedCall();
-        goto B60;
+        goto B157;
 
-    B53:
+    B156:
+
+    B157:
         CallIndirect(x8);
-        if (w8 != 0) goto B44;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B54;
+        if (w8 != 0) goto B158;
+        UnresolvedCall();
+
+    B158:
+        if (x9 == 0) goto B162;
+
+    B160:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B83;
+        if (ArmCondition.NE) goto B160;
+
+    B162:
+        UnresolvedCall();
+        goto B84;
 
     B54:
         if (x9 == 0) goto B58;
 
     B56:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B95;
+        if (ArmCondition.EQ) goto B89;
         if (ArmCondition.NE) goto B56;
 
     B58:
         UnresolvedCall();
-        goto B96;
+        goto B102;
 
     B59:
 
     B60:
         CallIndirect(x8);
-        if (x9 == 0) goto B64;
+        if (x9 == 0) goto B71;
 
     B62:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B72;
+        if (ArmCondition.EQ) goto B163;
         if (ArmCondition.NE) goto B62;
-
-    B64:
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (w8 == 0) goto B73;
-
-    B65:
-        if (w8 != 0) goto B67;
-        UnresolvedCall();
-
-    B67:
-        if (x9 == 0) goto B71;
-
-    B69:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B83;
-        if (ArmCondition.NE) goto B69;
 
     B71:
         UnresolvedCall();
-        goto B84;
+        goto B164;
 
-    B72:
+    B163:
+
+    B164:
         CallIndirect(x8);
-        if (w8 != 0) goto B65;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B73;
+        if (w8 == 0) goto B78;
+        if (x9 != 0) goto B79;
+        goto B82;
 
     B73:
         if (x9 == 0) goto B77;
 
     B75:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B101;
+        if (ArmCondition.EQ) goto B95;
         if (ArmCondition.NE) goto B75;
 
     B77:
         UnresolvedCall();
-        goto B102;
+        goto B96;
 
     B78:
         UnresolvedCall();
@@ -214,105 +214,105 @@ class LutMixerBehaviour
 
     B80:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B89;
+        if (ArmCondition.EQ) goto B101;
         if (ArmCondition.NE) goto B80;
 
     B82:
         UnresolvedCall();
-        goto B90;
+        goto B182;
 
     B83:
 
     B84:
         CallIndirect(x8);
-        if (x9 == 0) goto B106;
+        if (x9 == 0) goto B169;
 
     B86:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B107;
+        if (ArmCondition.EQ) goto B170;
         if (ArmCondition.NE) goto B86;
-        goto B106;
+        goto B169;
 
     B89:
 
-    B90:
+    B102:
         CallIndirect(x8);
-        if (x9 == 0) goto B122;
+        if (x9 == 0) goto B169;
+
+    B167:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B170;
+        if (ArmCondition.NE) goto B167;
+
+    B169:
+        UnresolvedCall();
+        goto B171;
+
+    B170:
+
+    B171:
+        CallIndirect(x8);
+        if ((w8 & (1UL << 0)) != 0) goto B173;
+        UnresolvedCall();
+
+    B173:
+        if (x9 == 0) goto B177;
+
+    B175:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B178;
+        if (ArmCondition.NE) goto B175;
+
+    B177:
+        UnresolvedCall();
+        goto B179;
+
+    B178:
+
+    B179:
+        CallIndirect(x8);
+        if ((w8 & (1UL << 0)) != 0) goto B181;
+        UnresolvedCall();
+
+    B181:
+        if (x9 == 0) goto B183;
 
     B92:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B123;
+        if (ArmCondition.EQ) goto B107;
         if (ArmCondition.NE) goto B92;
-        goto B122;
+        goto B183;
 
     B95:
 
     B96:
         CallIndirect(x8);
-        if (x9 == 0) goto B122;
+        if (x9 == 0) goto B183;
 
     B98:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B123;
+        if (ArmCondition.EQ) goto B107;
         if (ArmCondition.NE) goto B98;
-        goto B122;
+        goto B183;
 
     B101:
 
-    B102:
+    B182:
         CallIndirect(x8);
-        if (x9 == 0) goto B106;
+        if (x9 == 0) goto B183;
 
     B104:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B107;
         if (ArmCondition.NE) goto B104;
 
-    B106:
+    B183:
         UnresolvedCall();
-        goto B108;
+        goto B184;
 
     B107:
 
-    B108:
-        CallIndirect(x8);
-        if (w8 != 0) goto B110;
-        UnresolvedCall();
-
-    B110:
-        if (x9 == 0) goto B114;
-
-    B112:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B115;
-        if (ArmCondition.NE) goto B112;
-
-    B114:
-        UnresolvedCall();
-        goto B116;
-
-    B115:
-
-    B116:
-        CallIndirect(x8);
-        if (w8 != 0) goto B118;
-        UnresolvedCall();
-
-    B118:
-        if (x9 == 0) goto B122;
-
-    B120:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B123;
-        if (ArmCondition.NE) goto B120;
-
-    B122:
-        UnresolvedCall();
-        goto B124;
-
-    B123:
-
-    B124:
+    B184:
         CallIndirect(x8);
 
     B125:

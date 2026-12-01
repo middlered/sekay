@@ -126,7 +126,7 @@ class ResultCharacter3D
 
     public void Play()
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B2;
         UIParts3DCharacterViewer.PlayMotion(/* … */);
         TailCall(Sekai.Result.ResultCharacter3D.PlayResultVoice);
 
@@ -136,10 +136,10 @@ class ResultCharacter3D
 
     private void PlayLeaderResultMotion()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIParts3DCharacterViewer.PlayMotion);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -241,10 +241,10 @@ class ResultCharacter3D
         if (x0 == 0) goto B23;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B9:
+    B28:
         CostumeUtility.GetWearingCostumeFromCard(/* … */);
         if (x8 == 0) goto B23;
         if (w0 != 0) goto B13;

@@ -160,24 +160,28 @@ class NormalNote
     {
         CallIndirect(x9);
         // cmp w20, #6
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B10;
         // cmp w0, #6
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B10;
         if (x0 == 0) goto B4;
         CallIndirect(x9);
 
     B4:
-        goto B8;
+        goto B12;
 
-    B5:
-        // cmp w20, #6
-        if (ArmCondition.EQ) goto B8;
+    B10:
         // cmp w20, #1
+        if (ArmCondition.EQ) goto B14;
+        // cmp w20, #6
         if (ArmCondition.NE) goto B9;
+
+    B12:
+
+    B13:
         TailJumpIndirect(x2);
 
-    B8:
-        TailJumpIndirect(x2);
+    B14:
+        goto B13;
 
     B9:
         return;

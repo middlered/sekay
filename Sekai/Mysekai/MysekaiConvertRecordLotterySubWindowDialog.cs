@@ -10,7 +10,7 @@ class MysekaiConvertRecordLotterySubWindowDialog
 
     protected override void SetupImages(IEnumerable<CustomRawImage> rawImages)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -19,7 +19,7 @@ class MysekaiConvertRecordLotterySubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B68:
         if (x20 == 0) goto B49;
         if (x9 == 0) goto B7;
 
@@ -59,7 +59,7 @@ class MysekaiConvertRecordLotterySubWindowDialog
     B18:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if (x20 == 0) goto B47;
+        if (x20 == 0) goto B46;
         if (x9 == 0) goto B24;
 
     B22:
@@ -77,12 +77,12 @@ class MysekaiConvertRecordLotterySubWindowDialog
         CallIndirect(x8);
         if (x0 == 0) goto B45;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B46;
+        if (x0 == 0) goto B47;
         _ = UnityEngine.Object.name;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
         // cmp w8, #0
-        CallIndirect(x10);
+        CallIndirect(x8);
         Mysekai.MysekaiConvertLotterySubWindowDialogBase.SetupRawImage(/* … */);
         goto B11;
 
@@ -90,7 +90,7 @@ class MysekaiConvertRecordLotterySubWindowDialog
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
         // cmp w8, #0
-        CallIndirect(x10);
+        CallIndirect(x8);
         Mysekai.MysekaiConvertLotterySubWindowDialogBase.SetupRawImage(/* … */);
         goto B11;
 
@@ -98,7 +98,7 @@ class MysekaiConvertRecordLotterySubWindowDialog
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
         // cmp w8, #0
-        CallIndirect(x10);
+        CallIndirect(x8);
         Mysekai.MysekaiConvertLotterySubWindowDialogBase.SetupRawImage(/* … */);
         goto B11;
 
@@ -148,29 +148,29 @@ class MysekaiConvertRecordLotterySubWindowDialog
 
     B50:
         UnresolvedCall();
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
 
-    B63:
+    B72:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B67;
+        if (ArmCondition.NE) goto B74;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B35;
         goto B42;
 
-    B67:
+    B74:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -10,10 +10,10 @@ class NormalMissionDetailDialog
 
     protected override void OnClickOK()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 
@@ -187,19 +187,19 @@ class NormalMissionDetailDialog
 
     B41:
         // cmp w0, w8
-        if (ArmCondition.EQ) goto B104;
+        if (ArmCondition.EQ) goto B130;
         // cmp w0, w8
         if (ArmCondition.EQ) goto B112;
         // cmp w0, w8
         if (ArmCondition.NE) goto B153;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B153;
-        if (w8 != 0) goto B47;
+        if (w8 != 0) goto B156;
         UnresolvedCall();
 
-    B47:
+    B156:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B154;
+        if (x22 == 0) goto B154;
         UI.CustomTextMesh.SetText(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B154;
@@ -226,19 +226,19 @@ class NormalMissionDetailDialog
 
     B57:
         // cmp w0, w8
-        if (ArmCondition.EQ) goto B120;
+        if (ArmCondition.EQ) goto B136;
         // cmp w0, w8
-        if (ArmCondition.EQ) goto B125;
+        if (ArmCondition.EQ) goto B120;
         // cmp w0, w8
         if (ArmCondition.NE) goto B153;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B153;
-        if (w8 != 0) goto B63;
+        if (w8 != 0) goto B157;
         UnresolvedCall();
 
-    B63:
+    B157:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B154;
+        if (x22 == 0) goto B154;
         UI.CustomTextMesh.SetText(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B154;
@@ -265,9 +265,9 @@ class NormalMissionDetailDialog
 
     B73:
         // cmp w0, w8
-        if (ArmCondition.EQ) goto B130;
+        if (ArmCondition.EQ) goto B159;
         // cmp w0, w8
-        if (ArmCondition.EQ) goto B136;
+        if (ArmCondition.EQ) goto B125;
         // cmp w0, w8
         if (ArmCondition.NE) goto B153;
         System.String.op_Equality(/* … */);
@@ -324,11 +324,6 @@ class NormalMissionDetailDialog
         UnresolvedCall();
         goto B141;
 
-    B97:
-
-    B98:
-        TailCall(System.String.op_Equality);
-
     B99:
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B153;
@@ -341,27 +336,6 @@ class NormalMissionDetailDialog
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
         goto B141;
-
-    B104:
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B153;
-        if (w8 != 0) goto B107;
-        UnresolvedCall();
-
-    B107:
-        WordingManager.Get(/* … */);
-        if (x21 == 0) goto B154;
-        UI.CustomTextMesh.SetText(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        if (w8 != 0) goto B110;
-        UnresolvedCall();
-
-    B110:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B154;
-        TailCall(Sekai.ScreenManager.ShowBackground);
 
     B112:
         System.String.op_Equality(/* … */);
@@ -412,6 +386,11 @@ class NormalMissionDetailDialog
         UnresolvedCall();
         goto B141;
 
+    B97:
+
+    B98:
+        TailCall(System.String.op_Equality);
+
     B130:
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B153;
@@ -425,9 +404,13 @@ class NormalMissionDetailDialog
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        FacilityUtility.CheckReleased(/* … */);
-        if (w0 != 0) goto B118;
-        goto B119;
+        if (w8 != 0) goto B110;
+        UnresolvedCall();
+
+    B110:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B154;
+        TailCall(Sekai.ScreenManager.ShowBackground);
 
     B136:
         System.String.op_Equality(/* … */);
@@ -446,6 +429,23 @@ class NormalMissionDetailDialog
 
     B142:
         TailCall(Unresolved);
+
+    B159:
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B153;
+        if (w8 != 0) goto B162;
+        UnresolvedCall();
+
+    B162:
+        WordingManager.Get(/* … */);
+        if (x21 == 0) goto B154;
+        UI.CustomTextMesh.SetText(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        FacilityUtility.CheckReleased(/* … */);
+        if (w0 != 0) goto B118;
+        goto B119;
 
     B143:
 
@@ -566,16 +566,17 @@ class NormalMissionDetailDialog
         if (x23 == 0) goto B33;
         // cmp w8, #1
         if (ArmCondition.LT) goto B30;
-        goto B15;
+        goto B37;
 
-    B13:
-        UI.CustomTextMesh.SetText(/* … */);
+    B35:
+
+    B36:
 
     B14:
         // cmp w24, w8
         if (ArmCondition.GE) goto B30;
 
-    B15:
+    B37:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x21 == 0) goto B33;
         if (x0 == 0) goto B33;
@@ -585,9 +586,9 @@ class NormalMissionDetailDialog
         if (w0 == 0) goto B14;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B27;
-        if (x27 == 0) goto B33;
+        if (x25 == 0) goto B33;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B14;
+        if (ArmCondition.LT) goto B36;
 
     B23:
         UnresolvedCall();
@@ -598,16 +599,17 @@ class NormalMissionDetailDialog
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
         if (x22 == 0) goto B33;
         UI.CustomTextMesh.SetText(/* … */);
-        // cmp x25, x8
+        // cmp x26, x8
         if (ArmCondition.LT) goto B23;
-        goto B14;
+        goto B35;
 
     B27:
         if (x0 == 0) goto B33;
         _ = UnityEngine.GameObject.transform;
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
-        if (x0 != 0) goto B13;
-        goto B33;
+        if (x0 == 0) goto B33;
+        UI.CustomTextMesh.SetText(/* … */);
+        goto B14;
 
     B30:
         NormalMissionDetailDialog.SetTransition(/* … */);

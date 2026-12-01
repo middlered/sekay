@@ -5,10 +5,10 @@ class WorldMapBalloon
 {
     public WorldMapBalloon()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -19,8 +19,8 @@ class WorldMapBalloon
 
     public void ChangeTo(int[] characterIds, bool isNew)
     {
-        // Generated implementations: 2, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 56 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -30,7 +30,7 @@ class WorldMapBalloon
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
@@ -48,7 +48,7 @@ class WorldMapBalloon
 
     private UniTask<List<IUIPartsCharacterIconConfiguration>> CreateSubGameCharacterIconConfigurations(int[] areaCharacterIds)
     {
-        // Async MoveNext: 1584 bytes, 72 blocks, 25 conditional branches.
+        // Async MoveNext: 1580 bytes, 72 blocks, 25 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.AssetBundleNames.GetUIPartsCharacterIconAssetBundleName x1
         // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsset_Old<object> x1
@@ -58,17 +58,17 @@ class WorldMapBalloon
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Concat x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1676 bytes total.
+        // Generated implementations: 2, 1672 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -108,19 +108,19 @@ class WorldMapBalloon
 
     private void OnFinishFadeOut()
     {
-        // Generated implementations: 2, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 56 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -141,7 +141,7 @@ class WorldMapBalloon
 
     public UniTask Setup(int[] areaCharacterIds, bool isNew)
     {
-        // Async MoveNext: 3008 bytes, 181 blocks, 63 conditional branches.
+        // Async MoveNext: 3004 bytes, 181 blocks, 63 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.UIPartsCharacterIcon.Setup x1
@@ -161,11 +161,11 @@ class WorldMapBalloon
         // Async call: UnityEngine.RectTransform.set_sizeDelta x3
         // Async call: UnityEngine.Transform.SetParent x2
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
-        // Generated implementations: 6, 3196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 3188 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -52,10 +52,10 @@ class LiveDeckMember
     {
         if (x0 == 0) goto B4;
         _ = MasterCard.HasSpecialTrainingSkill;
-        if (w0 == 0) goto B3;
-        // cmp w8, #0
+        if (w0 == 0) goto B6;
+        return Result();
 
-    B3:
+    B6:
         return Result();
 
     B4:

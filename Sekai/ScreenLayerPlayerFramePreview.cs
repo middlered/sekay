@@ -158,7 +158,7 @@ class ScreenLayerPlayerFramePreview
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B11;
         goto B10;
 
     B4:
@@ -171,7 +171,7 @@ class ScreenLayerPlayerFramePreview
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B10;
 
-    B6:
+    B11:
         UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B10;

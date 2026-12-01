@@ -23,8 +23,8 @@ class SekaiXRManager
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B75;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B4:
         if (w8 == 0) goto B10;
@@ -37,9 +37,9 @@ class SekaiXRManager
         if ((w0 & (1UL << 0)) == 0) goto B12;
         goto B56;
 
-    B8:
+    B75:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
 
     B9:
         UnresolvedCall();
@@ -59,22 +59,24 @@ class SekaiXRManager
         if (x8 == 0) goto B61;
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B61;
-        if (x9 == 0) goto B19;
+        if (x9 == 0) goto B77;
 
     B17:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B79;
         if (ArmCondition.NE) goto B17;
 
-    B19:
+    B77:
         UnresolvedCall();
-        goto B21;
+        CallIndirect(x9);
+        if (x0 != 0) goto B22;
+        goto B46;
 
-    B20:
-
-    B21:
-        CallIndirect(x8);
+    B79:
+        CallIndirect(x9);
         if (x0 == 0) goto B46;
+
+    B22:
 
     B23:
         if (x9 == 0) goto B27;
@@ -93,7 +95,7 @@ class SekaiXRManager
     B29:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B47;
-        if (x20 == 0) goto B59;
+        if (x20 == 0) goto B58;
         if (x9 == 0) goto B35;
 
     B33:
@@ -125,7 +127,7 @@ class SekaiXRManager
 
     B44:
         CallIndirect(x8);
-        if (x21 == 0) goto B58;
+        if (x21 == 0) goto B59;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (x20 != 0) goto B23;
 
@@ -177,23 +179,23 @@ class SekaiXRManager
 
     B62:
         UnresolvedCall();
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
-        goto B69;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
 
-    B69:
+    B80:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B73;
+        if (ArmCondition.NE) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B48;
         goto B55;
 
-    B73:
+    B82:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -218,7 +220,7 @@ class SekaiXRManager
 
     B2:
         if (x20 != 0) goto B7;
-        goto B6;
+        goto B47;
 
     B4:
         UnresolvedCall();
@@ -233,7 +235,7 @@ class SekaiXRManager
         UnresolvedCall();
         if (x20 != 0) goto B7;
 
-    B6:
+    B47:
         UnresolvedCall();
         CallConstructor<Core.XR.SekaiXRManager>(/* … */);
         UnresolvedCall();
@@ -242,7 +244,7 @@ class SekaiXRManager
     B7:
         if (x0 == 0) goto B46;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B28;
+        if ((w0 & (1UL << 0)) == 0) goto B51;
         Core.XR.SekaiXRManager.Unload(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
@@ -290,13 +292,13 @@ class SekaiXRManager
         UnresolvedCall();
         goto B33;
 
-    B28:
+    B51:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B30;
+        if (w9 != 0) goto B53;
         UnresolvedCall();
 
-    B30:
+    B53:
         UnityEngine.Debug.LogWarning(/* … */);
 
     B31:
@@ -348,7 +350,7 @@ class SekaiXRManager
 
     B2:
         if (x19 != 0) goto B7;
-        goto B6;
+        goto B33;
 
     B4:
         UnresolvedCall();
@@ -358,7 +360,7 @@ class SekaiXRManager
         UnresolvedCall();
         if (x19 != 0) goto B7;
 
-    B6:
+    B33:
         UnresolvedCall();
         CallConstructor<Core.XR.SekaiXRManager>(/* … */);
         UnresolvedCall();
@@ -412,17 +414,17 @@ class SekaiXRManager
         CallIndirect(x8);
 
     B27:
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B29:
-        if (x19 != 0) goto B31;
+    B35:
+        if (x0 != 0) goto B36;
         UnresolvedCall();
         CallConstructor<Core.XR.SekaiXRManager>(/* … */);
         UnresolvedCall();
         if (x19 == 0) goto B32;
 
-    B31:
+    B36:
         TailCall(Unresolved);
 
     B32:
@@ -432,7 +434,7 @@ class SekaiXRManager
     private static SekaiXRManager get_Instance()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (x19 == 0) goto B4;
+        if (x19 == 0) goto B5;
 
     B2:
         return Result();
@@ -441,7 +443,7 @@ class SekaiXRManager
         UnresolvedCall();
         if (x19 != 0) goto B2;
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<Core.XR.SekaiXRManager>(/* … */);
         UnresolvedCall();

@@ -5,14 +5,14 @@ class LobbyInputHandler
 {
     public LobbyInputHandler()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour..ctor);
@@ -20,37 +20,46 @@ class LobbyInputHandler
 
     public void CleanUpListener()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.EventSystemGestureListener.CleanUpGestureHandler);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Initialize(VirtualLiveLobbyCamera camera, FixedFloatingJoystick joyStick)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if (w8 == 0) goto B26;
 
-    B2:
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B23:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B5;
+        goto B20;
 
-    B4:
+    B25:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
+
+    B26:
+        UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B20;
+
+    B5:
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B20;
@@ -126,7 +135,8 @@ class LobbyInputHandler
         if (x1 == 0) goto B6;
         if (x0 == 0) goto B6;
         CallIndirect(x9);
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B6;
         CallIndirect(x9);
 
@@ -149,10 +159,10 @@ class LobbyInputHandler
         if (x0 == 0) goto B9;
         _ = EventSystemGestureListener.TouchCount;
         // cmp w0, #1
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B12;
         if (x20 == 0) goto B9;
 
-    B8:
+    B12:
         return;
 
     B9:
@@ -161,36 +171,34 @@ class LobbyInputHandler
 
     private void OnPointerUpGround(PointerEventData eventData)
     {
-        if (w8 == 0) goto B2;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if (x9 == 0) goto B12;
+        CallIndirect(x10);
 
-    B2:
-        return;
+    B12:
 
-    B3:
-        if (w8 != 0) goto B2;
-        if (x8 == 0) goto B6;
-        CallIndirect(x9);
-
-    B6:
+    B13:
         return;
     }
 
     private void OnTapPlayer(PlayerView player)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Multiplay.ScreenLayerVirtualLiveLobbyHUD.ShowPlayerInfo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void RegisterHandler(EventSystemGestureHandler handler)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.EventSystemGestureListener.AddGestureHandler);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -214,19 +222,19 @@ class LobbyInputHandler
 
     private void TapGround(Vector3 tapPosition)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void UnRegisterHandler(EventSystemGestureHandler handler)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.EventSystemGestureListener.RemoveGestureHandler);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -243,10 +251,10 @@ class LobbyInputHandler
 
     public bool get_Enabled()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

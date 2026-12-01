@@ -53,12 +53,12 @@ class VirtualLiveSelectorBase
 
     public void OnClickCover()
     {
-        if (x0 == 0) goto B3;
+        if (x8 == 0) goto B6;
         DG.Tweening.TweenExtensions.IsPlaying(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         return;
 
-    B3:
+    B6:
         TailJumpIndirect(x2);
     }
 
@@ -102,7 +102,7 @@ class VirtualLiveSelectorBase
         CallIndirect(x9);
         if (x20 == 0) goto B5;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
     B3:

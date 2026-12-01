@@ -14,10 +14,10 @@ class ColorSelector
 
     public ColorSelector()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.FancyScrollView.CustomFancyScrollView<__Il2CppFullySharedGenericType, object>..ctor);
     }
 
@@ -74,8 +74,12 @@ class ColorSelector
         FancyScrollView.FancyScrollView<__Il2CppFullySharedGenericType, object>.UpdatePosition(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
-        if (w8 == 0) goto B14;
-        if (w8 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
 
     B5:
         // fcmp s0, s1
@@ -100,14 +104,6 @@ class ColorSelector
 
     B13:
         return;
-
-    B14:
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
-
-    B15:
-        UnresolvedCall();
-        goto B5;
 
     B16:
         CallIndirect(x8);

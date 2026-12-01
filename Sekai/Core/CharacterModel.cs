@@ -54,23 +54,23 @@ class CharacterModel
         if (x21 == 0) goto B18;
         // cmp w8, #1
         if (ArmCondition.LT) goto B17;
-        goto B12;
+        goto B20;
 
     B11:
         // cmp w22, w8
         if (ArmCondition.GE) goto B17;
 
-    B12:
+    B20:
         if (x20 == 0) goto B18;
         UTJ.SpringManager.FindSpringBones(/* … */);
         UTJ.SpringManager.UpdateForceProviders(/* … */);
         // cmp w8, #1
         if (ArmCondition.LT) goto B11;
 
-    B15:
+    B21:
         UTJ.SpringManager.UpdateDynamics(/* … */);
-        // cmp w23, w8
-        if (ArmCondition.LT) goto B15;
+        // cmp w24, w8
+        if (ArmCondition.LT) goto B21;
         goto B11;
 
     B17:
@@ -128,12 +128,12 @@ class CharacterModel
 
     B10:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x1 != 0) goto B12;
+        if (x1 != 0) goto B52;
         _ = UnityEngine.Component.transform;
 
-    B12:
+    B52:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
     B14:
@@ -172,31 +172,31 @@ class CharacterModel
     B24:
         UnresolvedCall();
         Core.CharacterModel.SetupRenderQueueAndStencil(/* … */);
-        if (x21 == 0) goto B28;
+        if (x21 == 0) goto B53;
         if (x0 == 0) goto B50;
         _ = UnityEngine.Component.transform;
         UnresolvedCall();
         if (x8 == 0) goto B50;
         UnresolvedCall();
 
-    B28:
-        if (w8 == 0) goto B31;
+    B53:
+        if (w9 == 0) goto B55;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B32;
+        if (w0 != 0) goto B56;
         goto B43;
 
-    B31:
+    B55:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B43;
 
-    B32:
-        if (w8 == 0) goto B35;
+    B56:
+        if (w9 == 0) goto B58;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B36;
         goto B43;
 
-    B35:
+    B58:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B43;
@@ -263,7 +263,6 @@ class CharacterModel
         if ((w21 & (1UL << 31)) != 0) goto B9;
         // cmp w21, w8
         if (ArmCondition.GE) goto B9;
-        // cmp w8, #0
         return Result();
 
     B9:
@@ -335,36 +334,36 @@ class CharacterModel
 
     private void OnDestroy()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.CharacterModel.RendererBufferCacheTable.Release);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void OverrideRendererFormationId(int rendererFormationId, int stencilFormationId)
     {
-        if (x8 == 0) goto B31;
-        if (x9 == 0) goto B31;
+        if (x8 == 0) goto B52;
+        if (x9 == 0) goto B52;
         // cmp w8, #1
         if (ArmCondition.LT) goto B30;
         goto B5;
 
-    B4:
+    B32:
         // cmp w10, w8
         if (ArmCondition.GE) goto B30;
 
     B5:
-        if (x8 == 0) goto B31;
-        if (x25 == 0) goto B31;
+        if (x8 == 0) goto B52;
+        if (x9 == 0) goto B52;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B4;
+        if (ArmCondition.LT) goto B32;
         goto B11;
 
-    B9:
+    B34:
         if (w8 == 0) goto B20;
 
-    B10:
+    B35:
         UnityEngine.Material.SetInt(/* … */);
         UnityEngine.Material.SetInt(/* … */);
         UnityEngine.Material.SetInt(/* … */);
@@ -372,36 +371,55 @@ class CharacterModel
         UnityEngine.Material.SetInt(/* … */);
         UnityEngine.Material.SetInt(/* … */);
         UnityEngine.Material.SetInt(/* … */);
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B4;
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B32;
 
     B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B13:
-        if (x20 == 0) goto B31;
+    B36:
+        if (x28 == 0) goto B52;
         if (w8 != 0) goto B16;
         UnresolvedCall();
 
     B16:
-        if (x19 == 0) goto B31;
+        if (x19 == 0) goto B52;
         UnityEngine.Material.SetInt(/* … */);
         // cmp w9, #0
-        // cmp w10, #8
-        if (ArmCondition.HI) goto B21;
-        TailJumpIndirect(x11);
-        goto B23;
+        // cmp w9, #8
+        if (ArmCondition.HI) goto B46;
+        // tst w10, w11
+        if (ArmCondition.EQ) goto B41;
+        if (x28 != 0) goto B24;
+        goto B52;
 
     B20:
         UnresolvedCall();
-        goto B10;
+        goto B35;
 
-    B21:
-        goto B23;
+    B41:
+        // tst w10, #0xc
+        if (ArmCondition.EQ) goto B43;
+        goto B49;
 
-    B23:
-        if (x24 == 0) goto B31;
+    B43:
+        // cmp w9, #5
+        if (ArmCondition.NE) goto B46;
+        if (x28 != 0) goto B24;
+        goto B52;
+
+    B46:
+        if (w9 == 0) goto B50;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B51;
+
+    B49:
+
+    B50:
+        if (x28 == 0) goto B52;
+
+    B24:
         UnityEngine.Material.set_renderQueue(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
@@ -418,15 +436,18 @@ class CharacterModel
         UnityEngine.Material.SetInt(/* … */);
         UnityEngine.Material.SetInt(/* … */);
         UnityEngine.Material.SetInt(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
-        goto B9;
+        goto B34;
+
+    B51:
+        if (x28 != 0) goto B24;
+
+    B52:
+        UnresolvedCall();
 
     B30:
         return;
-
-    B31:
-        UnresolvedCall();
     }
 
     public void PauseSpringBone(bool isPaused)
@@ -612,20 +633,42 @@ class CharacterModel
     {
         if (x1 == 0) goto B8;
         // cmp w8, #0
-        // cmp w10, #8
-        if (ArmCondition.HI) goto B4;
-        TailJumpIndirect(x12);
-        goto B6;
+        // cmp w9, #8
+        if (ArmCondition.HI) goto B18;
+        // tst w10, w11
+        if (ArmCondition.EQ) goto B13;
 
-    B4:
-        goto B6;
+    B11:
+        if (x19 != 0) goto B22;
+        goto B8;
 
-    B6:
+    B13:
+        // tst w10, #0xc
+        if (ArmCondition.EQ) goto B15;
+        goto B21;
+
+    B15:
+        // cmp w9, #5
+        if (ArmCondition.NE) goto B18;
+        if (x19 != 0) goto B22;
+        goto B8;
+
+    B18:
+        if (w9 == 0) goto B11;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B23;
+
+    B21:
         if (x19 == 0) goto B8;
+
+    B22:
         UnityEngine.Material.set_renderQueue(/* … */);
         Core.CharacterModel.SetBaseStencil(/* … */);
         Core.CharacterModel.SetOverlayStencil(/* … */);
         return;
+
+    B23:
+        if (x19 != 0) goto B22;
 
     B8:
         UnresolvedCall();
@@ -670,7 +713,7 @@ class CharacterModel
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -707,19 +750,20 @@ class CharacterModel
 
     B17:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x1 != 0) goto B19;
+        if (x1 != 0) goto B105;
         _ = UnityEngine.Component.transform;
 
-    B19:
+    B105:
         UnresolvedCall();
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
         if (x23 == 0) goto B102;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x22 == 0) goto B102;
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         Core.CharacterModel.SetupHeelOffset(/* … */);
 
     B25:
@@ -757,12 +801,12 @@ class CharacterModel
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
         UTJ.GameObjectExtensions.GameObjectUtil.FindChildByName(/* … */);
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B107;
         _ = UnityEngine.Component.gameObject;
 
-    B36:
+    B107:
         UnresolvedCall();
-        if (w8 == 0) goto B43;
+        if (w9 == 0) goto B109;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B44;
 
@@ -777,7 +821,7 @@ class CharacterModel
         System.String.Contains(/* … */);
         goto B45;
 
-    B43:
+    B109:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B38;
@@ -788,31 +832,31 @@ class CharacterModel
         Core.CharacterModel.ValidateAnimator(/* … */);
         Core.CharacterModel.RebuildMaterialCache(/* … */);
         Core.CharacterModel.SetupRenderQueueAndStencil(/* … */);
-        if (x21 == 0) goto B49;
+        if (x21 == 0) goto B110;
         if (x0 == 0) goto B102;
         _ = UnityEngine.Component.transform;
         UnresolvedCall();
         if (x8 == 0) goto B102;
         UnresolvedCall();
 
-    B49:
-        if (w8 == 0) goto B52;
+    B110:
+        if (w9 == 0) goto B112;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B53;
+        if (w0 != 0) goto B113;
         goto B64;
 
-    B52:
+    B112:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B64;
 
-    B53:
-        if (w8 == 0) goto B56;
+    B113:
+        if (w9 == 0) goto B115;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B57;
         goto B64;
 
-    B56:
+    B115:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B64;
@@ -870,20 +914,20 @@ class CharacterModel
     B74:
         if (x21 == 0) goto B102;
         _ = UnityEngine.SkinnedMeshRenderer.bones;
-        if (w8 != 0) goto B77;
+        if (w9 != 0) goto B119;
         UnresolvedCall();
 
-    B77:
-        if (x23 != 0) goto B81;
-        if (w9 != 0) goto B80;
+    B119:
+        if (x22 != 0) goto B123;
+        if (w10 != 0) goto B122;
         UnresolvedCall();
 
-    B80:
+    B122:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B81:
+    B123:
         System.Array.Find<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B84;
         UnityEngine.Object.op_Equality(/* … */);
@@ -1035,7 +1079,7 @@ class CharacterModel
         if (w0 != 0) goto B16;
 
     B13:
-        if (x21 != 0) goto B19;
+        if (x21 != 0) goto B48;
         goto B47;
 
     B15:
@@ -1052,9 +1096,9 @@ class CharacterModel
         UnityEngine.Debug.LogError(/* … */);
         if (x21 == 0) goto B47;
 
-    B19:
+    B48:
         _ = UnityEngine.SkinnedMeshRenderer.sharedMesh;
-        if (w8 == 0) goto B24;
+        if (w9 == 0) goto B50;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B25;
 
@@ -1068,7 +1112,7 @@ class CharacterModel
     B23:
         return;
 
-    B24:
+    B50:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B21;
@@ -1111,10 +1155,10 @@ class CharacterModel
         CallConstructor<Core.CharacterModel.BlendShapeIndexTable>(/* … */);
         _ = Live.Model.MusicVideoModel.IsExistInstance;
         if (w0 == 0) goto B44;
-        if (w8 != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B38:
+    B52:
         if (x8 == 0) goto B47;
         goto B45;
 
@@ -1153,18 +1197,18 @@ class CharacterModel
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B16;
-        if (x8 == 0) goto B16;
+        if (x19 == 0) goto B22;
+        if (x8 == 0) goto B22;
         UnityEngine.Resources.Load<object>(/* … */);
         // cmp w8, #1
-        if (ArmCondition.LT) goto B16;
-        goto B7;
+        if (ArmCondition.LT) goto B22;
+        goto B20;
 
     B6:
         // cmp w23, w8
-        if (ArmCondition.GE) goto B16;
+        if (ArmCondition.GE) goto B22;
 
-    B7:
+    B20:
         if (x0 == 0) goto B17;
         _ = UnityEngine.Renderer.sharedMaterials;
         if (x0 == 0) goto B17;
@@ -1178,11 +1222,11 @@ class CharacterModel
     B13:
         if (x22 == 0) goto B17;
         UnityEngine.Material.SetTexture(/* … */);
-        // cmp w25, w8
+        // cmp w26, w8
         if (ArmCondition.LT) goto B11;
         goto B6;
 
-    B16:
+    B22:
         return;
 
     B17:
@@ -1208,7 +1252,7 @@ class CharacterModel
 
     private void SetupFaceShadowAction()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1224,19 +1268,23 @@ class CharacterModel
     B2:
         if (x0 == 0) goto B38;
         _ = UnityEngine.Transform.up;
-        if (w8 == 0) goto B30;
-        if (w8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B102;
+        UnresolvedCall();
+
+    B102:
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
 
     B5:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B7;
+        if (ArmCondition.LE) goto B104;
         goto B10;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B104:
+        if ((w8 & (1UL << 0)) != 0) goto B105;
         UnresolvedCall();
 
-    B9:
+    B105:
 
     B10:
         if (x0 == 0) goto B38;
@@ -1245,16 +1293,20 @@ class CharacterModel
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         if (x0 == 0) goto B38;
         _ = UnityEngine.Transform.forward;
-        if (w8 == 0) goto B32;
-        if (w8 == 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B108;
+        UnresolvedCall();
+
+    B108:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
 
     B14:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B16;
+        if (ArmCondition.LE) goto B110;
         goto B19;
 
-    B16:
-        if (w8 != 0) goto B18;
+    B110:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
     B18:
@@ -1266,44 +1318,28 @@ class CharacterModel
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         if (x8 == 0) goto B38;
         if (x8 == 0) goto B38;
-        if (w8 == 0) goto B34;
-        if (x21 == 0) goto B35;
+        if (w8 == 0) goto B115;
+        if (x1 == 0) goto B35;
 
-    B24:
+    B112:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B38;
 
-    B25:
-        if (x9 == 0) goto B29;
+    B113:
+        if (x9 == 0) goto B114;
 
     B27:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B39;
         if (ArmCondition.NE) goto B27;
 
-    B29:
+    B114:
         UnresolvedCall();
-        goto B40;
+        goto B116;
 
-    B30:
+    B115:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
-
-    B31:
-        UnresolvedCall();
-        goto B5;
-
-    B32:
-        UnresolvedCall();
-        if (w8 != 0) goto B14;
-
-    B33:
-        UnresolvedCall();
-        goto B14;
-
-    B34:
-        UnresolvedCall();
-        if (x21 != 0) goto B24;
+        if (x1 != 0) goto B112;
 
     B35:
         if (w9 != 0) goto B37;
@@ -1314,15 +1350,15 @@ class CharacterModel
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B25;
+        if (x0 != 0) goto B113;
 
     B38:
         UnresolvedCall();
 
     B39:
 
-    B40:
-        CallIndirect(x8);
+    B116:
+        CallIndirect(x9);
 
     B41:
         if (x20 == 0) goto B76;
@@ -1342,7 +1378,7 @@ class CharacterModel
     B48:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B66;
-        if (x20 == 0) goto B78;
+        if (x20 == 0) goto B77;
         if (x9 == 0) goto B54;
 
     B52:
@@ -1359,7 +1395,7 @@ class CharacterModel
     B56:
         CallIndirect(x8);
         if (x8 == 0) goto B79;
-        if (w8 == 0) goto B60;
+        if ((w8 & (1UL << 0)) == 0) goto B60;
         if (x20 == 0) goto B80;
         UnityEngine.Material.EnableKeyword(/* … */);
         goto B62;
@@ -1373,7 +1409,7 @@ class CharacterModel
         UnresolvedCall();
 
     B64:
-        if (x8 == 0) goto B77;
+        if (x8 == 0) goto B78;
         UnityEngine.Material.SetFloat(/* … */);
         UnityEngine.Material.SetVector(/* … */);
         goto B41;
@@ -1429,28 +1465,28 @@ class CharacterModel
 
     B83:
         UnresolvedCall();
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
-        goto B95;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
+        goto B118;
 
-    B95:
+    B118:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B99;
+        if (ArmCondition.NE) goto B120;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B67;
         goto B74;
 
-    B99:
+    B120:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1484,10 +1520,10 @@ class CharacterModel
         if (x0 == 0) goto B24;
         _ = UnityEngine.Object.name;
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B8:
+    B27:
         UnityEngine.Debug.LogWarning(/* … */);
 
     B9:
@@ -1505,7 +1541,7 @@ class CharacterModel
 
     B13:
         if (w20 == 0) goto B9;
-        goto B18;
+        goto B28;
 
     B15:
         UnresolvedCall();
@@ -1517,7 +1553,7 @@ class CharacterModel
         Rendering.SekaiCharacterHair.Setup(/* … */);
         if (w20 == 0) goto B9;
 
-    B18:
+    B28:
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         System.Delegate.Combine(/* … */);
@@ -1654,7 +1690,7 @@ class CharacterModel
 
     private void SetupMaterial(CharacterModel.RendererBufferCacheTable bufferCacheTable, int formationId)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1698,21 +1734,21 @@ class CharacterModel
     B15:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B60;
-        if (x9 == 0) goto B20;
+        if (x9 == 0) goto B66;
 
     B18:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B21;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B66:
         UnresolvedCall();
-        goto B22;
+        goto B67;
 
     B21:
 
-    B22:
-        CallIndirect(x8);
+    B67:
+        CallIndirect(x9);
         if (x0 == 0) goto B38;
 
     B23:
@@ -1753,7 +1789,7 @@ class CharacterModel
 
     B38:
         UnresolvedCall();
-        goto B62;
+        goto B70;
 
     B39:
         if (x23 == 0) goto B47;
@@ -1784,15 +1820,15 @@ class CharacterModel
 
     B51:
         UnresolvedCall();
-        goto B62;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
+        goto B70;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
 
-    B56:
+    B68:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B63;
+        if (ArmCondition.NE) goto B71;
         UnresolvedCall();
         UnresolvedCall();
         if (x23 != 0) goto B40;
@@ -1807,9 +1843,9 @@ class CharacterModel
     B61:
         UnresolvedCall();
 
-    B62:
+    B70:
 
-    B63:
+    B71:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1817,13 +1853,13 @@ class CharacterModel
 
     public void SetupOriginalSpringParams(bool useSpringBoneController)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w19 == 0) goto B17;
+    B20:
+        if (w20 == 0) goto B17;
         if (x0 == 0) goto B18;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B18;
@@ -1874,21 +1910,21 @@ class CharacterModel
         if (ArmCondition.LT) goto B25;
         goto B5;
 
-    B4:
+    B28:
         // cmp w10, w8
         if (ArmCondition.GE) goto B25;
 
     B5:
         if (x8 == 0) goto B26;
-        if (x14 == 0) goto B26;
+        if (x13 == 0) goto B26;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B4;
+        if (ArmCondition.LT) goto B28;
         goto B11;
 
     B9:
         if (w8 == 0) goto B15;
 
-    B10:
+    B30:
         UnityEngine.Material.SetInt(/* … */);
         UnityEngine.Material.SetInt(/* … */);
         UnityEngine.Material.SetInt(/* … */);
@@ -1896,26 +1932,45 @@ class CharacterModel
         UnityEngine.Material.SetInt(/* … */);
         UnityEngine.Material.SetInt(/* … */);
         UnityEngine.Material.SetInt(/* … */);
-        // cmp w23, w8
-        if (ArmCondition.GE) goto B4;
+        // cmp w19, w8
+        if (ArmCondition.GE) goto B28;
 
     B11:
         if (x8 == 0) goto B26;
-        // cmp w8, #0
+        // cmp w9, #0
         // cmp w10, #8
-        if (ArmCondition.HI) goto B16;
-        TailJumpIndirect(x11);
-        goto B18;
+        if (ArmCondition.HI) goto B40;
+        // tst w11, w12
+        if (ArmCondition.EQ) goto B35;
+        if (x26 != 0) goto B19;
+        goto B26;
 
     B15:
         UnresolvedCall();
-        goto B10;
+        goto B30;
 
-    B16:
-        goto B18;
+    B35:
+        // tst w11, #0xc
+        if (ArmCondition.EQ) goto B37;
+        goto B43;
 
-    B18:
-        if (x22 == 0) goto B26;
+    B37:
+        // cmp w10, #5
+        if (ArmCondition.NE) goto B40;
+        if (x26 != 0) goto B19;
+        goto B26;
+
+    B40:
+        if (w10 == 0) goto B44;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B45;
+
+    B43:
+
+    B44:
+        if (x26 == 0) goto B26;
+
+    B19:
         UnityEngine.Material.set_renderQueue(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
@@ -1936,11 +1991,14 @@ class CharacterModel
         UnresolvedCall();
         goto B9;
 
-    B25:
-        return;
+    B45:
+        if (x26 != 0) goto B19;
 
     B26:
         UnresolvedCall();
+
+    B25:
+        return;
     }
 
     public void SetupRenderQueueAndStencil()
@@ -1985,17 +2043,17 @@ class CharacterModel
 
     B5:
         // cmp w8, #1
-        if (ArmCondition.LT) goto B15;
-        goto B8;
+        if (ArmCondition.LT) goto B22;
+        goto B20;
 
     B7:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UTJ.SpringManager.UpdateBoneIsAnimatedStates(/* … */);
         // cmp w22, w8
-        if (ArmCondition.GE) goto B15;
+        if (ArmCondition.GE) goto B22;
 
-    B8:
+    B20:
         if (x19 == 0) goto B16;
         UTJ.SpringManager.FindSpringBones(/* … */);
         if (x20 == 0) goto B16;
@@ -2005,11 +2063,11 @@ class CharacterModel
     B12:
         if (x0 == 0) goto B16;
         UTJ.SpringBone.Initialize(/* … */);
-        // cmp w25, w8
+        // cmp w26, w8
         if (ArmCondition.LT) goto B12;
         goto B7;
 
-    B15:
+    B22:
         return;
 
     B16:
@@ -2035,12 +2093,12 @@ class CharacterModel
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -2098,53 +2156,55 @@ class CharacterModel
 
     private void UpdateAmbientColor(CharacterModel.MaterialData[] materialDatas, bool[] flags, Color color)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B21;
+    B23:
+        if (x20 == 0) goto B29;
         // cmp w8, #1
-        if (x20 == 0) goto B17;
-        if (ArmCondition.LT) goto B18;
+        if (x19 == 0) goto B17;
+        if (ArmCondition.LT) goto B30;
         goto B8;
 
-    B6:
-        if (x21 == 0) goto B21;
+    B25:
+        if (w8 == 0) goto B28;
+        if (x21 == 0) goto B29;
 
-    B7:
+    B26:
         UnityEngine.Material.SetColor(/* … */);
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B18;
+        // cmp w23, w8
+        if (ArmCondition.GE) goto B30;
 
     B8:
-        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B29;
         // cmp w9, w10
         if (ArmCondition.HS) goto B19;
-        if (w9 == 0) goto B13;
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-        goto B6;
-
-    B13:
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B25;
         if (w8 != 0) goto B15;
         UnresolvedCall();
 
     B15:
-        if (x21 == 0) goto B21;
-        goto B7;
+        if (x21 == 0) goto B29;
+        goto B26;
+
+    B28:
+        UnresolvedCall();
+        if (x21 != 0) goto B26;
+
+    B29:
+        UnresolvedCall();
 
     B17:
-        if (ArmCondition.GE) goto B20;
+        if (ArmCondition.GE) goto B31;
 
-    B18:
+    B30:
         return;
 
     B19:
         UnresolvedCall();
 
-    B20:
-
-    B21:
+    B31:
         UnresolvedCall();
     }
 
@@ -2213,7 +2273,7 @@ class CharacterModel
 
     private void UpdateCharacterMaterialParameters()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2242,13 +2302,13 @@ class CharacterModel
         if (x23 == 0) goto B66;
         // cmp w8, #1
         if (ArmCondition.LT) goto B65;
-        goto B12;
+        goto B70;
 
     B11:
         // cmp w24, w8
         if (ArmCondition.GE) goto B65;
 
-    B12:
+    B70:
         if (x8 == 0) goto B66;
         if (w8 == 0) goto B16;
         if (x21 != 0) goto B20;
@@ -2270,21 +2330,21 @@ class CharacterModel
     B20:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B66;
-        if (x9 == 0) goto B25;
+        if (x9 == 0) goto B72;
 
     B23:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B26;
         if (ArmCondition.NE) goto B23;
 
-    B25:
+    B72:
         UnresolvedCall();
-        goto B27;
+        goto B73;
 
     B26:
 
-    B27:
-        CallIndirect(x8);
+    B73:
+        CallIndirect(x9);
         if (x0 == 0) goto B43;
 
     B28:
@@ -2326,7 +2386,7 @@ class CharacterModel
 
     B43:
         UnresolvedCall();
-        goto B68;
+        goto B76;
 
     B44:
         if (x21 == 0) goto B52;
@@ -2357,16 +2417,16 @@ class CharacterModel
 
     B56:
         UnresolvedCall();
-        goto B68;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
+        goto B76;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
 
-    B62:
+    B74:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B69;
+        if (ArmCondition.NE) goto B77;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B45;
@@ -2381,9 +2441,9 @@ class CharacterModel
     B67:
         UnresolvedCall();
 
-    B68:
+    B76:
 
-    B69:
+    B77:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2449,7 +2509,7 @@ class CharacterModel
 
     private void UpdateEyelashData()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -2477,47 +2537,53 @@ class CharacterModel
         if ((w0 & (1UL << 0)) != 0) goto B54;
 
     B6:
-        if (x8 == 0) goto B59;
+        if (x8 == 0) goto B76;
         if (x8 == 0) goto B54;
-        if (x0 == 0) goto B59;
+        if (x0 == 0) goto B76;
         _ = UnityEngine.Transform.forward;
-        if (x8 == 0) goto B59;
-        if (x8 == 0) goto B59;
-        if (w8 == 0) goto B14;
-        if (x20 != 0) goto B18;
-        goto B15;
+        if (x8 == 0) goto B76;
+        if (x8 == 0) goto B76;
+        if (w8 == 0) goto B74;
+        if (x1 == 0) goto B15;
 
-    B14:
-        UnresolvedCall();
-        if (x20 != 0) goto B18;
-
-    B15:
-        if (w9 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B18:
+    B71:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B59;
-        if (x9 == 0) goto B23;
+        if (x0 == 0) goto B76;
+
+    B72:
+        if (x9 == 0) goto B73;
 
     B21:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B24;
         if (ArmCondition.NE) goto B21;
 
-    B23:
+    B73:
         UnresolvedCall();
-        goto B25;
+        goto B77;
+
+    B74:
+        UnresolvedCall();
+        if (x1 != 0) goto B71;
+
+    B15:
+        if (w9 != 0) goto B75;
+        UnresolvedCall();
+
+    B75:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B72;
+
+    B76:
+        UnresolvedCall();
 
     B24:
 
-    B25:
-        CallIndirect(x8);
+    B77:
+        CallIndirect(x9);
 
     B26:
         if (x19 == 0) goto B55;
@@ -2600,9 +2666,6 @@ class CharacterModel
 
     B58:
 
-    B59:
-        UnresolvedCall();
-
     B60:
         UnresolvedCall();
         goto B65;
@@ -2650,45 +2713,45 @@ class CharacterModel
 
     B8:
         if (x8 == 0) goto B66;
-        if (w8 == 0) goto B13;
-        if (x21 == 0) goto B14;
+        if (w8 == 0) goto B73;
+        if (x1 == 0) goto B14;
 
-    B11:
+    B72:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B17;
+        if (x0 != 0) goto B75;
         goto B66;
 
-    B13:
+    B73:
         UnresolvedCall();
-        if (x21 != 0) goto B11;
+        if (x1 != 0) goto B72;
 
     B14:
-        if (w9 != 0) goto B16;
+        if (w9 != 0) goto B74;
         UnresolvedCall();
 
-    B16:
+    B74:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B66;
 
-    B17:
-        if (x9 == 0) goto B21;
+    B75:
+        if (x9 == 0) goto B76;
 
     B19:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B19;
 
-    B21:
+    B76:
         UnresolvedCall();
-        goto B23;
+        goto B77;
 
     B22:
 
-    B23:
-        CallIndirect(x8);
+    B77:
+        CallIndirect(x9);
         if (x0 == 0) goto B42;
 
     B24:
@@ -2708,7 +2771,7 @@ class CharacterModel
     B30:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if (x20 == 0) goto B54;
+        if (x20 == 0) goto B55;
         if (x9 == 0) goto B36;
 
     B34:
@@ -2728,13 +2791,13 @@ class CharacterModel
         UnresolvedCall();
 
     B40:
-        if (x20 == 0) goto B55;
+        if (x20 == 0) goto B54;
         UnityEngine.Material.SetInt(/* … */);
         if (x20 != 0) goto B24;
 
     B42:
         UnresolvedCall();
-        goto B68;
+        goto B80;
 
     B43:
         if (x21 == 0) goto B51;
@@ -2764,20 +2827,20 @@ class CharacterModel
 
     B54:
         UnresolvedCall();
-        goto B68;
+        goto B80;
 
     B55:
         UnresolvedCall();
-        goto B68;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
+        goto B80;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
 
-    B61:
+    B78:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B69;
+        if (ArmCondition.NE) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B44;
@@ -2795,9 +2858,9 @@ class CharacterModel
     B67:
         UnresolvedCall();
 
-    B68:
+    B80:
 
-    B69:
+    B81:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2829,7 +2892,8 @@ class CharacterModel
 
     B2:
         if (x8 == 0) goto B16;
-        if (w9 == 0) goto B11;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B21;
         UnresolvedCall();
         if (w8 != 0) goto B6;
         UnresolvedCall();
@@ -2845,7 +2909,7 @@ class CharacterModel
         if (x8 == 0) goto B16;
         goto B15;
 
-    B11:
+    B21:
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -2875,9 +2939,14 @@ class CharacterModel
         if (x21 == 0) goto B30;
         // cmp w9, w1
         if (ArmCondition.EQ) goto B30;
+        // cmp w19, #1
+        if (ArmCondition.LE) goto B36;
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B16;
+        // cmp w19, #3
+        if (ArmCondition.EQ) goto B11;
         // cmp w19, #4
-        if (ArmCondition.HI) goto B29;
-        TailJumpIndirect(x11);
+        if (ArmCondition.NE) goto B29;
         // cmp w8, #1
         if (ArmCondition.LT) goto B14;
 
@@ -2888,21 +2957,32 @@ class CharacterModel
         // cmp w22, w8
         if (ArmCondition.LT) goto B7;
         goto B14;
+
+    B36:
+        if (w19 == 0) goto B21;
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B29;
         if (x8 == 0) goto B31;
+        if (x0 == 0) goto B31;
+        UnityEngine.Renderer.set_enabled(/* … */);
+        goto B26;
+
+    B16:
+        if (x8 != 0) goto B12;
+        goto B31;
+
+    B11:
+        if (x8 == 0) goto B31;
+
+    B12:
         if (x0 == 0) goto B31;
         UnityEngine.Renderer.set_enabled(/* … */);
 
     B14:
         if (x0 == 0) goto B31;
         goto B28;
-        if (x8 != 0) goto B19;
-        goto B31;
-        if (x8 == 0) goto B31;
 
-    B19:
-        if (x0 == 0) goto B31;
-        UnityEngine.Renderer.set_enabled(/* … */);
-        goto B26;
+    B21:
         // cmp w8, #1
         if (ArmCondition.LT) goto B26;
 
@@ -2956,19 +3036,19 @@ class CharacterModel
     public void UpdateMeshViewCutIn(CharacterMeshOffClip.MeshOffState meshOffState)
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B4;
-        if (x8 == 0) goto B6;
-        if (x8 == 0) goto B4;
+        if (ArmCondition.NE) goto B8;
+        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B8;
         // cmp w8, w1
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B9;
 
-    B4:
+    B8:
         return;
 
-    B5:
+    B9:
         TailCall(Sekai.Core.CharacterModel.UpdateMeshView);
 
-    B6:
+    B10:
         UnresolvedCall();
     }
 
@@ -2976,17 +3056,17 @@ class CharacterModel
     {
         if (w8 == 0) goto B2;
 
-    B1:
+    B8:
         return;
 
     B2:
-        if (x8 == 0) goto B6;
-        if (x8 == 0) goto B1;
+        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B8;
         // cmp w8, w1
-        if (ArmCondition.EQ) goto B1;
+        if (ArmCondition.EQ) goto B8;
         TailCall(Sekai.Core.CharacterModel.UpdateMeshView);
 
-    B6:
+    B10:
         UnresolvedCall();
     }
 
@@ -3007,7 +3087,7 @@ class CharacterModel
 
     public void UpdateReflection()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -3024,14 +3104,14 @@ class CharacterModel
         if (x8 == 0) goto B72;
         if (x24 == 0) goto B72;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B63;
-        goto B8;
+        if (ArmCondition.LT) goto B85;
+        goto B78;
 
-    B7:
+    B77:
         // cmp w25, w8
-        if (ArmCondition.GE) goto B63;
+        if (ArmCondition.GE) goto B85;
 
-    B8:
+    B78:
         if (x8 == 0) goto B72;
         if (w8 == 0) goto B12;
         if (x22 != 0) goto B16;
@@ -3042,10 +3122,10 @@ class CharacterModel
         if (x22 != 0) goto B16;
 
     B13:
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B79;
         UnresolvedCall();
 
-    B15:
+    B79:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -3053,21 +3133,21 @@ class CharacterModel
     B16:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B72;
-        if (x9 == 0) goto B21;
+        if (x9 == 0) goto B81;
 
     B19:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B19;
 
-    B21:
+    B81:
         UnresolvedCall();
-        goto B23;
+        goto B82;
 
     B22:
 
-    B23:
-        CallIndirect(x8);
+    B82:
+        CallIndirect(x9);
         if (x0 == 0) goto B40;
 
     B24:
@@ -3087,7 +3167,7 @@ class CharacterModel
     B30:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B41;
-        if (x21 == 0) goto B53;
+        if (x21 == 0) goto B54;
         if (x9 == 0) goto B36;
 
     B34:
@@ -3103,13 +3183,13 @@ class CharacterModel
 
     B38:
         CallIndirect(x8);
-        if (x0 == 0) goto B54;
+        if (x0 == 0) goto B53;
         UnityEngine.Material.SetInt(/* … */);
         if (x21 != 0) goto B24;
 
     B40:
         UnresolvedCall();
-        goto B74;
+        goto B86;
 
     B41:
         if (x22 == 0) goto B49;
@@ -3134,33 +3214,34 @@ class CharacterModel
     B49:
         if (x21 != 0) goto B73;
         // cmp w23, #0xa
-        if (ArmCondition.EQ) goto B7;
-        if (w23 == 0) goto B7;
+        if (ArmCondition.EQ) goto B77;
+        if (w23 == 0) goto B77;
         goto B71;
 
     B53:
         UnresolvedCall();
-        goto B74;
+        goto B86;
 
     B54:
         UnresolvedCall();
-        goto B74;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B60;
+        goto B86;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
 
-    B60:
+    B83:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B75;
+        if (ArmCondition.NE) goto B87;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B42;
         goto B49;
 
-    B63:
-        if (w9 == 0) goto B67;
+    B85:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B67;
         if (w8 != 0) goto B66;
         UnresolvedCall();
 
@@ -3186,9 +3267,9 @@ class CharacterModel
     B73:
         UnresolvedCall();
 
-    B74:
+    B86:
 
-    B75:
+    B87:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3280,16 +3361,28 @@ class CharacterModel
         if (w0 == 0) goto B12;
 
     B34:
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B51;
         UnresolvedCall();
 
-    B36:
+    B51:
         UnityEngine.Material.SetInt(/* … */);
-        // cmp w23, #3
-        if (ArmCondition.HI) goto B38;
-        TailJumpIndirect(x9);
+        // cmp w23, #1
+        if (ArmCondition.GT) goto B56;
+        if (w23 == 0) goto B60;
+        // cmp w23, #1
+        if (ArmCondition.NE) goto B60;
+        if (w8 != 0) goto B40;
+        goto B39;
 
-    B38:
+    B56:
+        // cmp w23, #2
+        if (ArmCondition.EQ) goto B61;
+        // cmp w23, #3
+        if (ArmCondition.NE) goto B60;
+        if (w8 != 0) goto B40;
+        goto B39;
+
+    B60:
         if (w8 != 0) goto B40;
 
     B39:
@@ -3302,10 +3395,8 @@ class CharacterModel
         if (w8 != 0) goto B11;
         UnresolvedCall();
         goto B11;
-        if (w8 != 0) goto B40;
-        goto B39;
-        if (w8 != 0) goto B40;
-        goto B39;
+
+    B61:
         if (w8 != 0) goto B40;
         goto B39;
 
@@ -3342,7 +3433,8 @@ class CharacterModel
         if (x19 == 0) goto B16;
         UnityEngine.Material.SetFloat(/* … */);
         if (x8 == 0) goto B16;
-        if (w10 == 0) goto B13;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B13;
         if (w9 != 0) goto B11;
         UnresolvedCall();
         if (x8 == 0) goto B16;
@@ -3365,7 +3457,7 @@ class CharacterModel
 
     private void UpdateSkinColor()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -3389,45 +3481,45 @@ class CharacterModel
 
     B8:
         if (x8 == 0) goto B68;
-        if (w8 == 0) goto B13;
-        if (x21 == 0) goto B14;
+        if (w8 == 0) goto B75;
+        if (x1 == 0) goto B14;
 
-    B11:
+    B74:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B17;
+        if (x0 != 0) goto B77;
         goto B68;
 
-    B13:
+    B75:
         UnresolvedCall();
-        if (x21 != 0) goto B11;
+        if (x1 != 0) goto B74;
 
     B14:
-        if (w9 != 0) goto B16;
+        if (w9 != 0) goto B76;
         UnresolvedCall();
 
-    B16:
+    B76:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B68;
 
-    B17:
-        if (x9 == 0) goto B21;
+    B77:
+        if (x9 == 0) goto B78;
 
     B19:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B19;
 
-    B21:
+    B78:
         UnresolvedCall();
-        goto B23;
+        goto B79;
 
     B22:
 
-    B23:
-        CallIndirect(x8);
+    B79:
+        CallIndirect(x9);
         if (x0 == 0) goto B42;
 
     B24:
@@ -3447,7 +3539,7 @@ class CharacterModel
     B30:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if (x20 == 0) goto B54;
+        if (x20 == 0) goto B55;
         if (x9 == 0) goto B36;
 
     B34:
@@ -3467,7 +3559,7 @@ class CharacterModel
         UnresolvedCall();
 
     B40:
-        if (x20 == 0) goto B55;
+        if (x20 == 0) goto B54;
         UnityEngine.Material.SetColor(/* … */);
         UnityEngine.Material.SetColor(/* … */);
         UnityEngine.Material.SetColor(/* … */);
@@ -3475,7 +3567,7 @@ class CharacterModel
 
     B42:
         UnresolvedCall();
-        goto B70;
+        goto B82;
 
     B43:
         if (x21 == 0) goto B51;
@@ -3505,23 +3597,23 @@ class CharacterModel
 
     B54:
         UnresolvedCall();
-        goto B70;
+        goto B82;
 
     B55:
         UnresolvedCall();
-        goto B70;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
+        goto B82;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
 
-    B64:
+    B80:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B71;
+        if (ArmCondition.NE) goto B83;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B44;
@@ -3536,9 +3628,9 @@ class CharacterModel
     B69:
         UnresolvedCall();
 
-    B70:
+    B82:
 
-    B71:
+    B83:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3637,10 +3729,10 @@ class CharacterModel
 
     private void ValidateMaterial(Renderer renderer, Material material)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.CharacterModel.MaterialValidator.Validate);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -20,33 +20,30 @@ class LiveBoostRecoverListCell
 
     protected virtual int GetValueChangeNum(float num)
     {
-        if (w8 == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
 
-    B2:
+    B7:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
         // fcmp s0, s1
         CallIndirect(x9);
         // cmp w20, w0
         // cmp w20, #0
         return Result();
-
-    B3:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B4:
-        UnresolvedCall();
-        goto B2;
     }
 
     private void OnEndEditField(string text)
     {
         System.Int32.TryParse(/* … */);
         if (w0 == 0) goto B5;
-        if (x0 == 0) goto B7;
-        _ = UI.UIPartsSelectCost.SliderMaxValue;
-        // cmp w20, w0
-        // cmp w20, #0
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B7;
+        // fcmp s0, s1
+        // cmp w9, w8
+        // cmp w9, #0
         if (x9 == 0) goto B7;
         goto B6;
 
@@ -85,11 +82,13 @@ class LiveBoostRecoverListCell
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<UI.UIPartsSelectCost.ViewData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if (x0 == 0) goto B8;
         UI.UIPartsSelectCost.Setup(/* … */);
+        if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
-        TailCall(Sekai.UI.UIPartsSelectCost.SetEnabledIncrementButton);
+        TailCall(UnityEngine.Behaviour.set_enabled);
 
     B7:
         return;
@@ -117,10 +116,10 @@ class LiveBoostRecoverListCell
 
     protected void UpdateItemSelectNum(int num)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(CP.SystemUtility.SafeCallback);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

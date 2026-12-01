@@ -41,11 +41,11 @@ class CustomProfileCollectionCell
 
     public void Setup(CustomProfileCollectionCell.ViewData viewData, TweenRotation masterBadgeTween)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Inequality(/* … */);

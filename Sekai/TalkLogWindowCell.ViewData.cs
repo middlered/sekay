@@ -14,21 +14,23 @@ class TalkLogWindowCell.ViewData
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w21 == 0) goto B7;
+        if (w21 == 0) goto B10;
         UnresolvedCall();
         CallConstructor<Character2DModel>(/* … */);
         if (x20 == 0) goto B8;
         _ = Character2DModel.IsUseCharacterIconAssetBundle;
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B9;
         TalkLogWindowCell.ViewData.LoadCharacterIconAtlas(/* … */);
 
-    B6:
+    B9:
         UIPartsCharacterIconConfigurationFactory.Create(/* … */);
-        TailCall(Unresolved);
+        goto B11;
 
-    B7:
+    B10:
         UnresolvedCall();
         CallConstructor<MobCharacterIconConfiguration>(/* … */);
+
+    B11:
         TailCall(Unresolved);
 
     B8:

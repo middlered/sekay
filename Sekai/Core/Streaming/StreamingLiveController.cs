@@ -94,23 +94,30 @@ class StreamingLiveController
 
     private bool CanShowPenlightTalkSelector()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+        if (w9 == 0) goto B12;
 
-    B4:
-        if (x20 == 0) goto B6;
+    B9:
+        if (x0 == 0) goto B3;
+
+    B10:
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, w9
         return Result();
 
-    B6:
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B9;
+
+    B12:
+        UnresolvedCall();
+        if (x21 != 0) goto B10;
+
+    B3:
         UnresolvedCall();
     }
 
@@ -119,7 +126,7 @@ class StreamingLiveController
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Core.Streaming.MobAvatarManager.ChangeState(/* … */);
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return;
 
     B4:
@@ -159,7 +166,8 @@ class StreamingLiveController
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Core.Streaming.MobAvatarManager.ChangeState(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         TailCall(Sekai.Core.Streaming.StreamingLiveController.LeaveAfterEventByStateChange);
 
     B4:
@@ -174,7 +182,8 @@ class StreamingLiveController
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         Core.Streaming.MobAvatarManager.ChangeState(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         TailCall(Sekai.Core.Streaming.StreamingLiveController.LeaveAfterEventByStateChange);
 
     B4:
@@ -340,15 +349,15 @@ class StreamingLiveController
 
     private void EndFreeViewingTime()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B9:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return;
 
     B4:
@@ -367,7 +376,7 @@ class StreamingLiveController
 
     private void EnterAfterEventByStateChange()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B108;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -381,24 +390,23 @@ class StreamingLiveController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B77;
+    B108:
+        if ((w8 & (1UL << 0)) != 0) goto B77;
         if (x8 == 0) goto B85;
-        if (x20 == 0) goto B85;
-        Core.Streaming.MobAvatarManager.ClearMobAvatar(/* … */);
-        Core.Streaming.MobAvatarManager.SetupMobAvatar(/* … */);
+        if (x0 == 0) goto B85;
+        Core.Streaming.MobAvatarManager.RefreshMobAvatar(/* … */);
         if (x0 == 0) goto B85;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B7:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B47;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B111;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B111:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -407,12 +415,12 @@ class StreamingLiveController
     B13:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B112;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B112:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -422,12 +430,12 @@ class StreamingLiveController
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B78;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B113;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B113:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -438,12 +446,13 @@ class StreamingLiveController
         UnresolvedCall();
         if (x23 == 0) goto B79;
         Core.Streaming.MobAvatarManager.GetReplaceMobAvatar(/* … */);
-        if (x0 == 0) goto B35;
-        if (w8 != 0) goto B28;
-        if (w11 == 0) goto B31;
+        if (x0 == 0) goto B120;
+        if ((w8 & (1UL << 0)) != 0) goto B117;
+        // cmp w11, #1
+        if (ArmCondition.NE) goto B31;
 
-    B28:
-        if (w8 != 0) goto B30;
+    B117:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
     B30:
@@ -451,37 +460,33 @@ class StreamingLiveController
     B31:
         if (x0 == 0) goto B82;
         _ = UnityEngine.Transform.position;
-        if (w8 == 0) goto B37;
-        if (w8 != 0) goto B39;
-        goto B38;
-
-    B35:
-        if (x24 == 0) goto B83;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B7;
-
-    B37:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
-        if (w8 != 0) goto B39;
 
-    B38:
+    B33:
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
     B39:
         // fcmp s3, s4
-        if (ArmCondition.LE) goto B41;
+        if (ArmCondition.LE) goto B121;
         goto B44;
 
-    B41:
-        if (w8 != 0) goto B43;
+    B120:
+        if (x24 == 0) goto B83;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B7;
+
+    B121:
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
 
     B43:
 
     B44:
-        if (x24 == 0) goto B80;
+        if (x24 == 0) goto B81;
         UnityEngine.Transform.set_forward(/* … */);
-        if (x22 == 0) goto B81;
+        if (x22 == 0) goto B80;
         SuperVirtualLive.PlayerView.SetFixedPosition(/* … */);
         goto B7;
 
@@ -502,21 +507,21 @@ class StreamingLiveController
         Core.VirtualLive.VirtualLiveJoystick.EndDrag(/* … */);
         CallIndirect(x9);
         if (x0 == 0) goto B85;
-        if (x9 == 0) goto B59;
+        if (x9 == 0) goto B123;
 
     B57:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B61;
+        if (ArmCondition.EQ) goto B124;
         if (ArmCondition.NE) goto B57;
 
-    B59:
+    B123:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B62;
         goto B65;
 
-    B61:
-        CallIndirect(x8);
+    B124:
+        CallIndirect(x9);
         if (x0 == 0) goto B65;
 
     B62:
@@ -531,20 +536,20 @@ class StreamingLiveController
         UnresolvedCall();
 
     B67:
-        if (x20 == 0) goto B71;
+        if (x20 == 0) goto B125;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B71;
+        if (ArmCondition.LO) goto B125;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B71;
+        if (ArmCondition.NE) goto B125;
         Core.Streaming.ScreenLayerStreamingLiveFrontView.SetVisibleActionButton(/* … */);
         ScreenLayerVirtualLiveFrontView.SetActiveActionSelector(/* … */);
 
-    B71:
+    B125:
         Core.Streaming.StreamingLiveController.SetPlayerAvatarStartPosition(/* … */);
-        if (w8 != 0) goto B73;
+        if (w9 != 0) goto B127;
         UnresolvedCall();
 
-    B73:
+    B127:
         WordingManager.Get(/* … */);
         if (w8 != 0) goto B75;
         UnresolvedCall();
@@ -584,33 +589,33 @@ class StreamingLiveController
 
     B85:
         UnresolvedCall();
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
-        goto B101;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
+        goto B128;
 
-    B101:
+    B128:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B104;
+        if (ArmCondition.NE) goto B131;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B48;
         UnresolvedCall();
 
-    B104:
+    B131:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -618,7 +623,7 @@ class StreamingLiveController
 
     private void ExitAfterTransition()
     {
-        // Generated implementations: 1, 180 bytes total.
+        // Generated implementations: 1, 176 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -665,7 +670,7 @@ class StreamingLiveController
 
     private int[] GetCharacterIds(StreamingLiveData.CharacterData[] characterDatas)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -676,47 +681,47 @@ class StreamingLiveController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x25 == 0) goto B28;
+        if (x24 == 0) goto B28;
         if (x21 == 0) goto B20;
         // cmp w8, #1
         if (ArmCondition.LT) goto B25;
-        goto B7;
+        goto B31;
 
     B6:
         // cmp w23, w8
         if (ArmCondition.GE) goto B25;
 
-    B7:
-        if (x19 == 0) goto B28;
+    B31:
+        if (x24 == 0) goto B28;
         // cmp w8, #1
         if (ArmCondition.LT) goto B6;
         goto B11;
 
-    B10:
-        // cmp w27, w8
+    B32:
+        // cmp w28, w8
         if (ArmCondition.GE) goto B6;
 
     B11:
         if (x22 == 0) goto B28;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if (x0 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B32;
         if (x0 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x22 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B32;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
-        goto B10;
+        goto B32;
 
     B20:
         // cmp w8, #1
@@ -724,8 +729,8 @@ class StreamingLiveController
 
     B22:
         if (x10 == 0) goto B28;
-        // cmp w11, #0
-        if (ArmCondition.GT) goto B27;
+        // cmp w11, #1
+        if (ArmCondition.GE) goto B27;
         if (ArmCondition.NE) goto B22;
 
     B25:
@@ -761,40 +766,42 @@ class StreamingLiveController
         if (x8 == 0) goto B50;
         CallIndirect(x9);
         if (x0 == 0) goto B50;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B52;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B53;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B52:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B11;
+        CallIndirect(x9);
+        if (x0 != 0) goto B54;
         goto B50;
 
-    B10:
-        CallIndirect(x8);
+    B53:
+        CallIndirect(x9);
         if (x0 == 0) goto B50;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B54:
+        if (x9 == 0) goto B55;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B57;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B55:
         UnresolvedCall();
-        goto B17;
+        CallIndirect(x9);
+        if (x23 != 0) goto B18;
+        goto B50;
 
-    B16:
-
-    B17:
-        CallIndirect(x8);
+    B57:
+        CallIndirect(x9);
         if (x23 == 0) goto B50;
+
+    B18:
         if ((w8 & (1UL << 0)) == 0) goto B25;
         CallIndirect(x9);
         if (x0 == 0) goto B25;
@@ -842,16 +849,16 @@ class StreamingLiveController
     B40:
         CallIndirect(x9);
         if (x0 == 0) goto B50;
-        if (x9 == 0) goto B45;
+        if (x9 == 0) goto B59;
 
     B43:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B48;
+        if (ArmCondition.EQ) goto B60;
         if (ArmCondition.NE) goto B43;
 
-    B45:
+    B59:
         UnresolvedCall();
-        goto B49;
+        TailJumpIndirect(x2);
 
     B46:
         CallIndirect(x8);
@@ -860,9 +867,7 @@ class StreamingLiveController
     B47:
         return;
 
-    B48:
-
-    B49:
+    B60:
         TailJumpIndirect(x2);
 
     B50:
@@ -871,7 +876,7 @@ class StreamingLiveController
 
     private void LeaveAfterEventByStateChange()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -880,20 +885,20 @@ class StreamingLiveController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B41;
+    B61:
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         if (x0 == 0) goto B46;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B62:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -902,12 +907,12 @@ class StreamingLiveController
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B63:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -917,12 +922,12 @@ class StreamingLiveController
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B43;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B64:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -944,9 +949,8 @@ class StreamingLiveController
 
     B27:
         if (x8 == 0) goto B46;
-        if (x20 == 0) goto B46;
-        Core.Streaming.MobAvatarManager.ClearMobAvatar(/* … */);
-        Core.Streaming.MobAvatarManager.SetupMobAvatar(/* … */);
+        if (x0 == 0) goto B46;
+        Core.Streaming.MobAvatarManager.RefreshMobAvatar(/* … */);
         if (x8 == 0) goto B46;
         // cmp w12, w11
         if (ArmCondition.LO) goto B46;
@@ -988,25 +992,25 @@ class StreamingLiveController
 
     B46:
         UnresolvedCall();
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
 
-    B54:
+    B68:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B71;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B27;
         UnresolvedCall();
 
-    B57:
+    B71:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1014,7 +1018,7 @@ class StreamingLiveController
 
     private UniTask LeavePaidLive()
     {
-        // Async MoveNext: 4128 bytes, 228 blocks, 95 conditional branches.
+        // Async MoveNext: 4004 bytes, 219 blocks, 86 conditional branches.
         // Async call: CP.API.APIUtility.ExecuteGetModuleMaintenance x1
         // Async call: CP.Realtime.MultiplayCore<object>.get_InRoom x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
@@ -1034,11 +1038,11 @@ class StreamingLiveController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 9, 4892 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 9, 4784 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1048,32 +1052,44 @@ class StreamingLiveController
 
     public void OnChangeLiveState(LiveState state)
     {
-        if (x8 == 0) goto B17;
+        if (x0 == 0) goto B18;
+        Core.Streaming.ResourceAdapter.UpdateState(/* … */);
+        // cmp w19, #1
+        if (ArmCondition.GT) goto B41;
+        if (w19 == 0) goto B11;
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B16;
         if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
-        Core.Streaming.StageSoundManager.StopBGM(/* … */);
-        // cmp w19, #3
-        if (ArmCondition.HI) goto B16;
-        TailJumpIndirect(x10);
-        if (x8 == 0) goto B18;
-        if (x0 == 0) goto B18;
         Core.Streaming.MobAvatarManager.ChangeState(/* … */);
-        goto B14;
-        Core.Streaming.StreamingLiveController.ChangeStateFinish(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B45;
         goto B16;
-        if (x8 == 0) goto B18;
-        if (x0 == 0) goto B18;
+
+    B41:
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B46;
+        // cmp w19, #3
+        if (ArmCondition.NE) goto B16;
+        if (x8 == 0) goto B17;
+        if (x0 == 0) goto B17;
         Core.Streaming.MobAvatarManager.ChangeState(/* … */);
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         Core.Streaming.StreamingLiveController.EnterAfterEventByStateChange(/* … */);
         goto B16;
-        if (x8 == 0) goto B18;
-        if (x0 == 0) goto B18;
-        Core.Streaming.MobAvatarManager.ChangeState(/* … */);
 
-    B14:
-        if (w8 == 0) goto B16;
+    B11:
+        if (x8 == 0) goto B17;
+        if (x0 == 0) goto B17;
+        Core.Streaming.MobAvatarManager.ChangeState(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+
+    B45:
         Core.Streaming.StreamingLiveController.LeaveAfterEventByStateChange(/* … */);
+        goto B16;
+
+    B46:
+        Core.Streaming.StreamingLiveController.ChangeStateFinish(/* … */);
 
     B16:
         return;
@@ -1116,13 +1132,14 @@ class StreamingLiveController
 
     private void OnDestroyedPlayer(NetworkObject nobj)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        if (w8 == 0) goto B7;
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
 
     B4:
         if (x8 == 0) goto B13;
@@ -1242,21 +1259,21 @@ class StreamingLiveController
         if (x0 == 0) goto B24;
         CallIndirect(x9);
         if (x0 == 0) goto B25;
-        if (x9 == 0) goto B21;
+        if (x9 == 0) goto B27;
 
     B19:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B19;
 
-    B21:
+    B27:
         UnresolvedCall();
-        goto B23;
+        goto B28;
 
     B22:
 
-    B23:
-        CallIndirect(x8);
+    B28:
+        CallIndirect(x9);
 
     B24:
         TailCall(Sekai.Core.Streaming.StreamingLiveController.OnExitAction);
@@ -1300,7 +1317,7 @@ class StreamingLiveController
         Core.Streaming.StreamingLiveController.DisableTapScreen(/* … */);
         if (x8 == 0) goto B30;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B31;
         // cmp w8, #1
         if (ArmCondition.NE) goto B19;
         UnresolvedCall();
@@ -1308,8 +1325,9 @@ class StreamingLiveController
         if (x20 == 0) goto B30;
         TailCall(Sekai.StreamingLive.LiveMultiplayController.ReturnToLobby);
 
-    B13:
-        if (w8 == 0) goto B23;
+    B31:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         if (x8 == 0) goto B30;
         if (x0 == 0) goto B30;
         Streaming.SubscribeManager.GetAccepter<__Il2CppFullySharedGenericType>(/* … */);
@@ -1455,7 +1473,8 @@ class StreamingLiveController
         if (x24 == 0) goto B47;
         SuperVirtualLive.PlayerManager.OnInstantiatedPlayer(/* … */);
         if (x23 == 0) goto B47;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x21 == 0) goto B47;
         if (x8 == 0) goto B47;
         if (x0 == 0) goto B47;
@@ -1471,44 +1490,51 @@ class StreamingLiveController
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x23 == 0) goto B47;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (w8 != 0) goto B16;
-        if (w8 == 0) goto B36;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B36;
 
     B16:
         if (x8 == 0) goto B47;
         if (x0 == 0) goto B47;
         Core.Streaming.MobAvatarManager.GetReplaceMobAvatar(/* … */);
         if (x0 == 0) goto B30;
-        if (w8 != 0) goto B21;
-        if (w8 == 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B58;
 
-    B21:
-        if (w8 != 0) goto B23;
+    B55:
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
 
-    B23:
-        if (x0 == 0) goto B47;
-
-    B24:
-        _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-        if (w8 != 0) goto B28;
-        UnresolvedCall();
-
-    B28:
-        // fcmp s2, s0
-        if (ArmCondition.LE) goto B31;
-        goto B34;
+    B56:
+        if (x0 != 0) goto B59;
+        goto B47;
 
     B30:
         UnityEngine.GameObject.SetActive(/* … */);
         goto B36;
 
-    B31:
-        if (w8 != 0) goto B33;
+    B58:
+        if (x23 == 0) goto B47;
+
+    B59:
+        _ = UnityEngine.Transform.position;
+        if ((w8 & (1UL << 0)) != 0) goto B60;
+        UnresolvedCall();
+
+    B60:
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        // fcmp s2, s0
+        if (ArmCondition.LE) goto B61;
+        goto B34;
+
+    B61:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
     B33:
@@ -1542,9 +1568,6 @@ class StreamingLiveController
     B45:
         return;
 
-    B46:
-        if (x23 != 0) goto B24;
-
     B47:
         UnresolvedCall();
     }
@@ -1564,25 +1587,27 @@ class StreamingLiveController
 
     B2:
         if (x8 == 0) goto B34;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B5:
+    B36:
         UnresolvedCall();
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x8 == 0) goto B34;
         if (x8 == 0) goto B34;
         if (x9 == 0) goto B34;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x22 == 0) goto B34;
+        if (x21 == 0) goto B34;
 
     B10:
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B12:
+    B38:
         UnresolvedCall();
-        if (w8 == 0) goto B31;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B31;
         if (x8 == 0) goto B34;
         if (x8 == 0) goto B34;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -1607,7 +1632,8 @@ class StreamingLiveController
         if (x8 == 0) goto B34;
         // cmp w9, w8
         if (ArmCondition.LT) goto B30;
-        if (w8 == 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        Core.Streaming.StreamingLiveController.EndFreeViewingTime(/* … */);
 
     B30:
         return;
@@ -1615,10 +1641,6 @@ class StreamingLiveController
     B31:
         if (x0 == 0) goto B34;
         Core.VirtualLive.VirtualLiveLogManager.SetMusic(/* … */);
-        return;
-
-    B33:
-        Core.Streaming.StreamingLiveController.EndFreeViewingTime(/* … */);
         return;
 
     B34:
@@ -1689,28 +1711,28 @@ class StreamingLiveController
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B8;
         _ = StreamingLive.LiveMultiplayController.Room;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B8;
         // cmp w20, #1
         if (ArmCondition.NE) goto B6;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
     B6:
         return;
 
-    B7:
+    B13:
         Core.Streaming.StreamingLiveController.SetStreamingPause(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B9:
-        if (x20 == 0) goto B11;
+    B15:
+        if (x0 == 0) goto B8;
         UserDataManager.AddTemporaryCache(/* … */);
         TailJumpIndirect(x2);
 
-    B11:
+    B8:
         UnresolvedCall();
     }
 
@@ -1740,40 +1762,57 @@ class StreamingLiveController
 
     private void OnReceiveEmergency(uint noticeNo, NoticeGroup.EmergencyType emergencyType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #3
-        if (ArmCondition.HI) goto B5;
-        TailJumpIndirect(x10);
-        Core.Streaming.StreamingLiveController.SetStreamingPause(/* … */);
-
-    B5:
-        return;
+    B26:
+        // cmp w20, #1
+        if (ArmCondition.GT) goto B35;
+        if (w20 == 0) goto B40;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B10:
-        if (x20 == 0) goto B25;
+    B33:
+        if (x0 == 0) goto B25;
         UserDataManager.AddTemporaryCache(/* … */);
         CallIndirect(x9);
         if ((w8 & (1UL << 0)) == 0) goto B17;
         goto B18;
+
+    B35:
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B41;
+        // cmp w20, #3
+        if (ArmCondition.NE) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B15;
+        if (x0 == 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        Core.Streaming.StreamingLiveController.SetStreamingPause(/* … */);
+
+    B5:
+        return;
+
+    B40:
+        Core.Streaming.StreamingLiveController.SetStreamingPause(/* … */);
+        return;
+
+    B41:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B43;
         UnresolvedCall();
 
-    B15:
-        if (x20 == 0) goto B25;
+    B43:
+        if (x0 == 0) goto B25;
         UserDataManager.AddTemporaryCache(/* … */);
         CallIndirect(x9);
         if ((w8 & (1UL << 0)) != 0) goto B18;
@@ -1789,11 +1828,6 @@ class StreamingLiveController
         if (ArmCondition.NE) goto B5;
         Streaming.GyroFrontView.UpdateLoadingView(/* … */);
         TailCall(Sekai.Streaming.GyroFrontView.SetActiveScreenShot);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B25;
-        if (w8 != 0) goto B5;
-        Core.Streaming.StreamingLiveController.SetStreamingPause(/* … */);
-        return;
 
     B25:
         UnresolvedCall();
@@ -1818,18 +1852,15 @@ class StreamingLiveController
 
     private void OnReceivePenlightTalkEnd(OperationNoticePenlightTalkPayload data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
-        if (x8 == 0) goto B11;
-        if (x8 == 0) goto B11;
-        if (x8 == 0) goto B11;
+    B2:
         if (x0 == 0) goto B11;
-        Core.Streaming.MobAvatarPenlightController.StopPenlightTalk(/* … */);
+        Core.Streaming.ResourceAdapter.StopPenlightTalk(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -1875,11 +1906,8 @@ class StreamingLiveController
         if (x20 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.LT) goto B12;
-        if (x8 == 0) goto B17;
-        if (x8 == 0) goto B17;
-        if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
-        Core.Streaming.MobAvatarPenlightController.ApplyPenlightTalkAggregationResultsImmediately(/* … */);
+        Core.Streaming.ResourceAdapter.SetPenlightTalkAggregationResultsImmediately(/* … */);
 
     B12:
         if (x20 == 0) goto B15;
@@ -1914,7 +1942,7 @@ class StreamingLiveController
         _ = StreamingLive.LiveMultiplayController.Room;
         if (x0 == 0) goto B24;
         SuperVirtualLive.LiveRoomBase.IsRoomLinkUser(/* … */);
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B9;
         if (x0 == 0) goto B7;
         StreamingLive.Live.PenlightTalk.RoomPenlightAggregator.Dispose(/* … */);
 
@@ -1924,20 +1952,14 @@ class StreamingLiveController
         if (x0 == 0) goto B24;
         StreamingLive.Live.PenlightTalk.RoomPenlightAggregator.Run(/* … */);
 
-    B25:
-        if (x8 == 0) goto B24;
-        if (x8 == 0) goto B24;
-        if (x8 == 0) goto B24;
+    B9:
         if (x0 == 0) goto B24;
-        Core.Streaming.MobAvatarPenlightController.StartPenlightTalk(/* … */);
+        Core.Streaming.ResourceAdapter.StartPenlightTalk(/* … */);
         if (x22 == 0) goto B14;
         // cmp w8, #1
         if (ArmCondition.LT) goto B14;
-        if (x8 == 0) goto B24;
-        if (x8 == 0) goto B24;
-        if (x8 == 0) goto B24;
         if (x0 == 0) goto B24;
-        Core.Streaming.MobAvatarPenlightController.ApplyPenlightTalkAggregationResultsImmediately(/* … */);
+        Core.Streaming.ResourceAdapter.SetPenlightTalkAggregationResultsImmediately(/* … */);
 
     B14:
         if (x22 == 0) goto B23;
@@ -2050,10 +2072,13 @@ class StreamingLiveController
 
     protected override void OnSystemPause(bool pause)
     {
-        if (x8 == 0) goto B5;
-        if (x8 == 0) goto B5;
+        if (w1 == 0) goto B13;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.Core.Streaming.StageSoundManager.StopBGM);
+        TailCall(Sekai.Core.Streaming.ResourceAdapter.OnPause);
+
+    B13:
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.Core.Streaming.ResourceAdapter.OnResume);
 
     B5:
         UnresolvedCall();
@@ -2100,40 +2125,32 @@ class StreamingLiveController
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Transform.forward;
-        if (w8 == 0) goto B24;
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
+        UnresolvedCall();
+
+    B48:
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
 
     B19:
         UnresolvedCall();
         if (x8 == 0) goto B42;
         if (x0 == 0) goto B42;
         Core.Streaming.StageManager.set_CameraPitch(/* … */);
-        if (w8 == 0) goto B26;
+        if (w9 == 0) goto B52;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B27;
+        if (w0 != 0) goto B53;
         goto B28;
 
-    B24:
-        UnresolvedCall();
-        if (w8 != 0) goto B19;
-
-    B25:
-        UnresolvedCall();
-        goto B19;
-
-    B26:
+    B52:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B28;
 
-    B27:
-        if (w8 == 0) goto B29;
-
-    B28:
-        return;
-
-    B29:
-        if (w8 == 0) goto B28;
+    B53:
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
         if (x8 == 0) goto B42;
         if (x8 == 0) goto B42;
         if (x8 == 0) goto B28;
@@ -2141,7 +2158,8 @@ class StreamingLiveController
         if (ArmCondition.LO) goto B28;
         // cmp x10, x9
         if (ArmCondition.NE) goto B28;
-        if (w8 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
         if (x8 == 0) goto B42;
         if (x8 == 0) goto B39;
         PaidLiveSuspendedCacheData.RemoveData(/* … */);
@@ -2154,6 +2172,9 @@ class StreamingLiveController
 
     B41:
         TailCall(Sekai.UIUtility.PlayLiveTransition);
+
+    B28:
+        return;
 
     B42:
         UnresolvedCall();
@@ -2200,7 +2221,7 @@ class StreamingLiveController
 
     private void OnUpdatePlayerAvatarStartPosition(Vector3 playerAvatarStartPosition)
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -2222,19 +2243,15 @@ class StreamingLiveController
         Core.Streaming.StreamingLiveController.UpdateAvatarCameraSettings(/* … */);
         _ = ApplicationLocalSettings.VirtualLiveQuality;
         // cmp w8, w0
-        if (ArmCondition.NE) goto B3;
-        if (x8 != 0) goto B5;
-        goto B12;
-
-    B3:
+        if (ArmCondition.EQ) goto B22;
         if (x0 == 0) goto B12;
         Core.VirtualLive.VirtualLiveCameraManager.OnUpdateRenderQualityStreaming(/* … */);
         if (x8 == 0) goto B12;
-        if (x9 == 0) goto B12;
-        // cmp w21, #2
-        if (ArmCondition.HI) goto B5;
+        if (x0 == 0) goto B12;
+        Core.Streaming.MobAvatarManager.UpdateQualitySettings(/* … */);
 
-    B5:
+    B22:
+        if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         Core.Streaming.MobAvatarManager.UpdateViewPattern(/* … */);
         _ = ApplicationLocalSettings.StreamingLiveEnableSe;
@@ -2281,7 +2298,7 @@ class StreamingLiveController
         if (x8 == 0) goto B21;
         if (x9 == 0) goto B21;
         if (x8 == 0) goto B21;
-        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         return;
 
     B20:
@@ -2298,7 +2315,7 @@ class StreamingLiveController
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B61;
         goto B13;
 
     B4:
@@ -2313,8 +2330,9 @@ class StreamingLiveController
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
 
-    B6:
-        if (w8 == 0) goto B13;
+    B61:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x8 == 0) goto B48;
         if (x8 == 0) goto B48;
         if (x0 == 0) goto B13;
@@ -2341,13 +2359,16 @@ class StreamingLiveController
         Core.Streaming.StageManager.Release(/* … */);
 
     B54:
-        if (x0 == 0) goto B56;
+        if (x0 == 0) goto B57;
         Core.Streaming.CharacterManager.Release(/* … */);
 
-    B56:
-        if (x8 == 0) goto B59;
+    B57:
+        if (x0 == 0) goto B63;
+        Core.Streaming.MobAvatarManager.Release(/* … */);
+
+    B63:
         if (x0 == 0) goto B59;
-        Core.Streaming.MobAvatarPenlightController.Dispose(/* … */);
+        Core.Streaming.PlayerActionManager.Release(/* … */);
 
     B59:
         if (x0 == 0) goto B15;
@@ -2360,26 +2381,26 @@ class StreamingLiveController
     B17:
         CP.FramerateUtility.SetFrameRate(/* … */);
         if (x8 == 0) goto B48;
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B65;
         StreamingLive.Live.PenlightTalk.RoomPenlightAggregator.Dispose(/* … */);
 
-    B20:
-        if (w8 == 0) goto B29;
+    B65:
+        if (w9 == 0) goto B69;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B30;
 
-    B22:
-        if (w8 == 0) goto B41;
+    B67:
+        if (w9 == 0) goto B71;
 
-    B23:
+    B68:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B42;
         goto B45;
 
-    B29:
+    B69:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B22;
+        if (w0 == 0) goto B67;
 
     B30:
         if (x8 == 0) goto B48;
@@ -2399,9 +2420,9 @@ class StreamingLiveController
         if (x8 == 0) goto B48;
         if (x0 == 0) goto B48;
         StreamingLive.NoticeGroup.Exit(/* … */);
-        if (w8 != 0) goto B23;
+        if (w9 != 0) goto B68;
 
-    B41:
+    B71:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B45;
@@ -2439,21 +2460,21 @@ class StreamingLiveController
         StreamingLive.LiveMultiplayController.SendPenlightTalkSelection(/* … */);
         CallIndirect(x9);
         if (x0 == 0) goto B18;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B20;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B20:
         UnresolvedCall();
-        goto B10;
+        goto B21;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B21:
+        CallIndirect(x9);
         if (x0 == 0) goto B14;
         // cmp w11, w10
         if (ArmCondition.LO) goto B14;
@@ -2521,39 +2542,39 @@ class StreamingLiveController
     B2:
         CallIndirect(x9);
         if (x0 == 0) goto B25;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B27;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B28;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B27:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B10;
+        CallIndirect(x9);
+        if (x0 != 0) goto B29;
         goto B25;
 
-    B9:
-        CallIndirect(x8);
+    B28:
+        CallIndirect(x9);
         if (x0 == 0) goto B25;
 
-    B10:
-        if (x9 == 0) goto B14;
+    B29:
+        if (x9 == 0) goto B30;
 
     B12:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B30:
         UnresolvedCall();
-        goto B16;
+        goto B31;
 
     B15:
 
-    B16:
-        CallIndirect(x8);
+    B31:
+        CallIndirect(x9);
         if (x8 == 0) goto B25;
         if (x19 == 0) goto B25;
         if (x9 == 0) goto B22;
@@ -2706,7 +2727,7 @@ class StreamingLiveController
         _ = VirtualLiveBootData.IsArchivePlay;
         _ = StreamingLive.LobbyMultiplayController.Exsits;
         if (w0 == 0) goto B12;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         _ = StreamingLive.LobbyMultiplayController.Instance;
         if (x0 == 0) goto B85;
         _ = StreamingLive.LobbyMultiplayController.Room;
@@ -2715,26 +2736,22 @@ class StreamingLiveController
 
     B12:
         if (x9 == 0) goto B85;
-        if (w9 == 0) goto B15;
-        goto B16;
+        if ((w9 & (1UL << 0)) == 0) goto B15;
+        goto B91;
 
     B15:
 
-    B16:
+    B91:
         UnityEngine.Resources.Load(/* … */);
-        if (w8 == 0) goto B19;
-        if (x20 != 0) goto B20;
-        goto B21;
-
-    B19:
+        if (w9 != 0) goto B93;
         UnresolvedCall();
-        if (x20 == 0) goto B21;
 
-    B20:
+    B93:
+        if (x0 == 0) goto B95;
         // cmp w11, w10
         if (ArmCondition.HS) goto B70;
 
-    B21:
+    B95:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B71;
 
@@ -2812,15 +2829,13 @@ class StreamingLiveController
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B85;
         UnresolvedCall();
-        if (w9 == 0) goto B42;
-        if (x8 != 0) goto B43;
-        goto B85;
+        if ((w9 & (1UL << 0)) == 0) goto B99;
+        goto B100;
 
-    B42:
-        // cmp w9, #0
+    B99:
+
+    B100:
         if (x8 == 0) goto B85;
-
-    B43:
         UnresolvedCall();
         UnresolvedCall();
         if (x21 == 0) goto B85;
@@ -2851,20 +2866,21 @@ class StreamingLiveController
         ScreenLayerVirtualLiveFrontView.OnChangeAppearanceCharacters(/* … */);
 
     B56:
-        if ((w8 & (1UL << 0)) != 0) goto B58;
+        if ((w8 & (1UL << 0)) != 0) goto B102;
         UnresolvedCall();
 
-    B58:
+    B102:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        if (w8 == 0) goto B69;
-        if (w8 != 0) goto B61;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B69;
+        if (w9 != 0) goto B105;
         UnresolvedCall();
 
-    B61:
+    B105:
         WordingManager.Get(/* … */);
         if (w8 != 0) goto B63;
         UnresolvedCall();
@@ -2892,20 +2908,7 @@ class StreamingLiveController
         if (w0 == 0) goto B22;
 
     B71:
-        if (x8 == 0) goto B76;
-        if ((w8 & (1UL << 0)) != 0) goto B77;
-
-    B73:
-        UnresolvedCall();
-        if (w8 != 0) goto B78;
-
-    B74:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B79;
-        goto B80;
-
-    B76:
-        UnresolvedCall();
+        if (x8 == 0) goto B109;
         if ((w8 & (1UL << 0)) == 0) goto B73;
 
     B77:
@@ -2918,16 +2921,29 @@ class StreamingLiveController
         UnresolvedCall();
 
     B80:
-        if (w8 != 0) goto B82;
+        if (w8 != 0) goto B108;
         UnresolvedCall();
 
-    B82:
+    B108:
         CP.LogUtility.LogError(/* … */);
         if (w8 != 0) goto B87;
 
     B83:
         UnresolvedCall();
         goto B87;
+
+    B109:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B77;
+
+    B73:
+        UnresolvedCall();
+        if (w8 != 0) goto B78;
+
+    B74:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B79;
+        goto B80;
 
     B84:
         Core.Streaming.ScreenLayerStreamingLiveFrontView.SetVisibleActionButton(/* … */);
@@ -2943,7 +2959,7 @@ class StreamingLiveController
 
     private UniTask SetupAsync()
     {
-        // Async MoveNext: 2624 bytes, 155 blocks, 53 conditional branches.
+        // Async MoveNext: 2608 bytes, 155 blocks, 53 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Core.Streaming.StreamingLiveController.OnReceiveEmergency x1
@@ -2963,11 +2979,11 @@ class StreamingLiveController
         // Async call: UnityEngine.Object.op_Inequality x3
         // Async call: UnityEngine.SystemInfo.get_deviceModel x1
         // Async call: UnityEngine.SystemInfo.get_operatingSystem x1
-        // Generated implementations: 4, 3376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3380 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3008,7 +3024,7 @@ class StreamingLiveController
 
     private UniTask<bool> SetupPlayer()
     {
-        // Async MoveNext: 9264 bytes, 526 blocks, 167 conditional branches.
+        // Async MoveNext: 9224 bytes, 525 blocks, 164 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x3
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
@@ -3058,17 +3074,17 @@ class StreamingLiveController
         // Async call: UnityEngine.Resources.Load<object> x3
         // Async call: UnityEngine.Transform.get_position x3
         // Async call: UnityEngine.Transform.set_position x3
-        // Generated implementations: 6, 9876 bytes total.
+        // Generated implementations: 6, 9836 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3146,24 +3162,23 @@ class StreamingLiveController
         if (ArmCondition.NE) goto B53;
         Streaming.GyroFrontView.SetTargetCamera(/* … */);
         CallIndirect(x9);
-        if (w8 == 0) goto B12;
-        if (x0 != 0) goto B13;
-        goto B53;
+        if ((w8 & (1UL << 0)) == 0) goto B56;
+        goto B57;
 
-    B12:
-        // cmp w8, #0
+    B56:
+
+    B57:
         if (x0 == 0) goto B53;
-
-    B13:
         Core.VirtualLive.GestureManager.set_EnablePlayerMove(/* … */);
-        if (w8 == 0) goto B20;
-        if (w8 == 0) goto B21;
+        if (w8 == 0) goto B60;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
-    B15:
-        if (w8 == 0) goto B22;
+    B14:
+        if (w8 == 0) goto B61;
 
-    B16:
-        if (w8 != 0) goto B23;
+    B59:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B23;
 
     B17:
         if (w8 == 0) goto B29;
@@ -3173,17 +3188,18 @@ class StreamingLiveController
         if (x0 != 0) goto B30;
         goto B53;
 
-    B20:
+    B60:
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
 
     B21:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B59;
 
-    B22:
+    B61:
         UnresolvedCall();
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
 
     B23:
         if (x22 == 0) goto B53;
@@ -3300,10 +3316,17 @@ class StreamingLiveController
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
-        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
 
     B8:
         if (x0 == 0) goto B24;
+        goto B10;
+
+    B27:
+        if (x8 == 0) goto B24;
+        if (x8 == 0) goto B24;
+        if (x0 == 0) goto B24;
+        // cmp w8, #0
 
     B10:
         ScreenLayerVirtualLiveFrontView.SetActiveItemSelector(/* … */);
@@ -3311,31 +3334,22 @@ class StreamingLiveController
         if (x0 == 0) goto B17;
         CallIndirect(x9);
         if (x0 == 0) goto B24;
-        if (x9 == 0) goto B16;
+        if (x9 == 0) goto B32;
 
     B14:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B33;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B32:
         UnresolvedCall();
-        goto B19;
+        TailJumpIndirect(x3);
 
     B17:
         return;
 
-    B18:
-
-    B19:
+    B33:
         TailJumpIndirect(x3);
-
-    B20:
-        if (x8 == 0) goto B24;
-        if (x8 == 0) goto B24;
-        if (x0 == 0) goto B24;
-        // cmp w8, #0
-        goto B10;
 
     B24:
         UnresolvedCall();
@@ -3344,7 +3358,7 @@ class StreamingLiveController
     private void TakeOverPenlightTalkProgress()
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B16;
         if (x0 == 0) goto B12;
         _ = StreamingLive.LiveMultiplayController.Room;
         if (x0 == 0) goto B12;
@@ -3353,7 +3367,7 @@ class StreamingLiveController
         _ = StreamingLive.LiveMultiplayController.Room;
         if (x0 == 0) goto B12;
         SuperVirtualLive.LiveRoomBase.IsRoomLinkUser(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B16;
         if (x0 == 0) goto B8;
         StreamingLive.Live.PenlightTalk.RoomPenlightAggregator.Dispose(/* … */);
 
@@ -3365,7 +3379,7 @@ class StreamingLiveController
         if (x0 == 0) goto B12;
         TailCall(Sekai.StreamingLive.Live.PenlightTalk.RoomPenlightAggregator.Run);
 
-    B11:
+    B16:
         return;
 
     B12:
@@ -3374,32 +3388,21 @@ class StreamingLiveController
 
     private void TransitionScene(MenuScreenType outgameBootScreen, SceneManager.Scene nextScene)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
+    B13:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
         Live.ScreenConfig.ResetResolution(/* … */);
-        if (w8 == 0) goto B7;
-
-    B3:
-        if (x8 != 0) goto B8;
-        goto B10;
-
-    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
 
-    B6:
-        UnresolvedCall();
-        Live.ScreenConfig.ResetResolution(/* … */);
-        if (w8 != 0) goto B3;
-
-    B7:
-        UnresolvedCall();
+    B17:
         if (x8 == 0) goto B10;
-
-    B8:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
         TailCall(Sekai.SceneManager.RequestScene);
@@ -3439,16 +3442,15 @@ class StreamingLiveController
     private void UpdateQuality(VLQuality quality)
     {
         // cmp w8, w1
-        if (ArmCondition.EQ) goto B1;
+        if (ArmCondition.NE) goto B12;
+        return;
+
+    B12:
         if (x0 == 0) goto B6;
         Core.VirtualLive.VirtualLiveCameraManager.OnUpdateRenderQualityStreaming(/* … */);
         if (x8 == 0) goto B6;
-        if (x8 == 0) goto B6;
-        // cmp w19, #2
-        if (ArmCondition.HI) goto B1;
-
-    B1:
-        return;
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.Core.Streaming.MobAvatarManager.UpdateQualitySettings);
 
     B6:
         UnresolvedCall();
@@ -3475,10 +3477,10 @@ class StreamingLiveController
 
     public void add_OnCompleteSetupHandler(Action value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         goto B4;
 
     B3:
@@ -3509,10 +3511,10 @@ class StreamingLiveController
 
     public CharacterManager get_CharacterManager()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -3533,11 +3535,10 @@ class StreamingLiveController
 
     public bool get_IsAfterEvent()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return Result();
 
-    B2:
-        // cmp w8, #0
+    B5:
         return Result();
     }
 
@@ -3559,11 +3560,16 @@ class StreamingLiveController
 
     private bool get_IsRecieveInitialState()
     {
-        if (w8 == 0) goto B6;
-        if (w8 == 0) goto B6;
-        if (w8 == 0) goto B6;
-        if (w8 == 0) goto B5;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
     B5:
         return Result();
@@ -3574,19 +3580,19 @@ class StreamingLiveController
 
     public MobAvatarManager get_MobAvatarManager()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public LiveRoom get_MultiplayRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         CallIndirect(x9);
         if (x0 == 0) goto B5;
         // cmp w11, w10
@@ -3611,33 +3617,51 @@ class StreamingLiveController
 
     public IMusicManipulator get_MusicManipulator()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+        if (w8 == 0) goto B28;
 
-    B11:
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
+    B25:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B21;
-        if (x20 == 0) goto B22;
-        if ((w8 & (1UL << 0)) != 0) goto B16;
-        UnresolvedCall();
+        if ((w0 & (1UL << 0)) == 0) goto B13;
 
-    B16:
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B21;
-        if (x8 == 0) goto B22;
-
-    B21:
+    B26:
         return Result();
 
-    B22:
+    B27:
+        UnresolvedCall();
+        if (w8 != 0) goto B25;
+
+    B28:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B26;
+
+    B13:
+        if (x20 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if (w8 == 0) goto B34;
+
+    B31:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B19;
+
+    B32:
+        return Result();
+
+    B33:
+        UnresolvedCall();
+        if (w8 != 0) goto B31;
+
+    B34:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B32;
+
+    B19:
+        if (x8 == 0) goto B8;
+        return Result();
+
+    B8:
         UnresolvedCall();
     }
 
@@ -3668,14 +3692,15 @@ class StreamingLiveController
 
     public Vector3 get_StageCenterPosition()
     {
-        if (w8 != 0) goto B2;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         return Result();
 
     B5:
@@ -3689,10 +3714,10 @@ class StreamingLiveController
 
     public void remove_OnCompleteSetupHandler(Action value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         goto B4;
 
     B3:

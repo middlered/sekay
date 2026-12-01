@@ -5,13 +5,13 @@ class CharacterArchiveUtility
 {
     static CharacterArchiveUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
@@ -61,7 +61,7 @@ class CharacterArchiveUtility
     B2:
         if (x19 == 0) goto B6;
 
-    B3:
+    B8:
         UnityEngine.Material.SetMatrix(/* … */);
         _ = UnityEngine.Matrix4x4.inverse;
         UnityEngine.Material.SetMatrix(/* … */);
@@ -74,7 +74,7 @@ class CharacterArchiveUtility
 
     B5:
         UnresolvedCall();
-        if (x19 != 0) goto B3;
+        if (x19 != 0) goto B8;
 
     B6:
         UnresolvedCall();

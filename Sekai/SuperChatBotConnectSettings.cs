@@ -15,7 +15,7 @@ class SuperChatBotConnectSettings
 
     private void InitializeVlTypeDropDown()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -29,18 +29,27 @@ class SuperChatBotConnectSettings
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B65:
+        if (w9 == 0) goto B69;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B70;
 
-    B6:
+    B67:
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B7;
+        goto B53;
+
+    B69:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B67;
+
+    B70:
+        UnresolvedCall();
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B53;
+
+    B7:
         _ = System.Array.Length;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -64,7 +73,7 @@ class SuperChatBotConnectSettings
     B15:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if (x21 == 0) goto B50;
+        if (x21 == 0) goto B49;
         if (x9 == 0) goto B21;
 
     B19:
@@ -82,12 +91,12 @@ class SuperChatBotConnectSettings
         CallIndirect(x8);
         if (x0 == 0) goto B48;
         // cmp x8, x9
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B50;
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.UI.Dropdown.OptionData>(/* … */);
-        if (x20 == 0) goto B49;
+        if (x20 == 0) goto B51;
         UnresolvedCall();
         if (x21 != 0) goto B9;
 
@@ -100,21 +109,21 @@ class SuperChatBotConnectSettings
     B29:
         UnresolvedCall();
         if (x0 == 0) goto B37;
-        if (x9 == 0) goto B34;
+        if (x9 == 0) goto B72;
 
     B32:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B35;
         if (ArmCondition.NE) goto B32;
 
-    B34:
+    B72:
         UnresolvedCall();
-        goto B36;
+        goto B73;
 
     B35:
 
-    B36:
-        CallIndirect(x8);
+    B73:
+        CallIndirect(x9);
 
     B37:
         if (x21 != 0) goto B54;
@@ -161,22 +170,22 @@ class SuperChatBotConnectSettings
 
     B54:
         UnresolvedCall();
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
+        goto B74;
 
-    B61:
+    B74:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B64;
+        if (ArmCondition.NE) goto B76;
         UnresolvedCall();
         UnresolvedCall();
         goto B29;
 
-    B64:
+    B76:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -184,19 +193,19 @@ class SuperChatBotConnectSettings
 
     public bool get_IncludePaidUser()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_MatchingName()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = SuperChatBotConnectSettings.VlType;
         // cmp w0, #2
         if (ArmCondition.HS) goto B4;

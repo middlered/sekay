@@ -34,7 +34,7 @@ class TutorialUnitQuestionIcon
 
     private UniTask DesideCore(Vector3 targetPosition, Action<TutorialUnitQuestionIcon> onFinish)
     {
-        // Async MoveNext: 2196 bytes, 139 blocks, 54 conditional branches.
+        // Async MoveNext: 2116 bytes, 133 blocks, 48 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: DG.Tweening.ShortcutExtensions.DOMove x1
@@ -49,11 +49,11 @@ class TutorialUnitQuestionIcon
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Component.get_transform x4
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 3, 2240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -165,7 +165,7 @@ class TutorialUnitQuestionIcon
 
     public void FadeQuestion(float target, float duration, float dellay = 0)
     {
-        // Generated implementations: 2, 68 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -221,19 +221,19 @@ class TutorialUnitQuestionIcon
         UnityEngine.LineRenderer.set_endWidth(/* … */);
         if (x0 == 0) goto B25;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B18:
-        if (x20 == 0) goto B25;
+    B28:
+        if (x0 == 0) goto B25;
         UnityEngine.Transform.set_position(/* … */);
         if (x0 == 0) goto B25;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B22:
-        if (x20 == 0) goto B25;
+    B32:
+        if (x0 == 0) goto B25;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B25;
         TailJumpIndirect(x2);
@@ -253,10 +253,10 @@ class TutorialUnitQuestionIcon
 
     private void OnFinishShowQuestion()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -303,18 +303,11 @@ class TutorialUnitQuestionIcon
         TutorialUnitQuestionIcon.SetIconNote(/* … */);
         // cmp w8, #4
         if (ArmCondition.HI) goto B5;
-        TailJumpIndirect(x10);
-        goto B10;
+        UnityEngine.Resources.Load<object>(/* … */);
+        TailCall(Unresolved);
 
     B5:
         return;
-        goto B10;
-        goto B10;
-        goto B10;
-
-    B10:
-        UnityEngine.Resources.Load<object>(/* … */);
-        TailCall(Unresolved);
     }
 
     private IEnumerator ShowCore(ScreenLayerTutorialUnitQuestion.QuestionData data)
@@ -352,10 +345,10 @@ class TutorialUnitQuestionIcon
 
     public void StartImageSwing()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -373,7 +366,7 @@ class TutorialUnitQuestionIcon
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B10;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -392,10 +385,10 @@ class TutorialUnitQuestionIcon
 
     public bool get_TapEnable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -411,10 +404,10 @@ class TutorialUnitQuestionIcon
 
     public void set_TapEnable(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

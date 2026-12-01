@@ -65,29 +65,29 @@ class UIPartsToggleBase
     public void ToggleDisable()
     {
         // cmp w8, #2
-        if (ArmCondition.NE) goto B3;
-        if (x8 == 0) goto B3;
-        CallIndirect(x9);
+        if (ArmCondition.NE) goto B7;
+        if (x9 == 0) goto B7;
+        CallIndirect(x10);
 
-    B3:
+    B7:
         TailJumpIndirect(x3);
     }
 
     public void ToggleOff()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x3);
     }
 
     public void ToggleOn()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x3);
     }
 

@@ -5,7 +5,11 @@ class WaitingRoomCardList
 {
     public WaitingRoomCardList()
     {
-        TailCall(Sekai.CardList..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
 }

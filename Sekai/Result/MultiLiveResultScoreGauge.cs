@@ -42,7 +42,9 @@ class MultiLiveResultScoreGauge
         if (x0 == 0) goto B11;
         CallIndirect(x9);
         if (x8 != 0) goto B4;
-        goto B11;
+
+    B11:
+        UnresolvedCall();
 
     B9:
         // cmp w8, #0
@@ -50,9 +52,6 @@ class MultiLiveResultScoreGauge
 
     B10:
         return;
-
-    B11:
-        UnresolvedCall();
     }
 
     private void Setup(int scoreS, int scoreA, int scoreB, int scoreC)
@@ -87,10 +86,10 @@ class MultiLiveResultScoreGauge
 
     public void Setup(MultiLiveScoreData scoreInfo)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.Result.MultiLiveResultScoreGauge.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

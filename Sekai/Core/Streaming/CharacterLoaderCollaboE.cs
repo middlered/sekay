@@ -89,12 +89,12 @@ class CharacterLoaderCollaboE
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B18;
 
-    B12:
+    B79:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B81;
         UnresolvedCall();
 
-    B14:
+    B81:
         UnityEngine.Debug.LogError(/* … */);
 
     B15:
@@ -105,7 +105,7 @@ class CharacterLoaderCollaboE
     B17:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B12;
+        if (w0 != 0) goto B79;
 
     B18:
         if (w8 != 0) goto B20;
@@ -118,28 +118,25 @@ class CharacterLoaderCollaboE
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B75;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
-        if (w8 == 0) goto B26;
-        if (x28 == 0) goto B27;
+        if (w8 == 0) goto B84;
+        if (x28 != 0) goto B69;
+        goto B27;
 
-    B24:
-        if (x27 != 0) goto B77;
-        goto B75;
-
-    B26:
+    B84:
         UnresolvedCall();
-        if (x28 != 0) goto B24;
+        if (x28 != 0) goto B69;
 
     B27:
-        if (w9 != 0) goto B29;
+        if (w9 != 0) goto B85;
         UnresolvedCall();
 
-    B29:
+    B85:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x27 == 0) goto B75;
 
-    B77:
+    B69:
+        if (x27 == 0) goto B75;
         Streaming.BlendShapeController.Setup(/* … */);
         UnresolvedCall();
         CallConstructor<Live.CharacterSetupSignals>(/* … */);
@@ -152,20 +149,20 @@ class CharacterLoaderCollaboE
         if (ArmCondition.LS) goto B76;
         UnresolvedCall();
         CallConstructor<Core.CharacterModel.AnotherCharacterSetup>(/* … */);
-        if (x24 == 0) goto B75;
+        if (x21 == 0) goto B75;
         Core.CharacterModel.Setup(/* … */);
         if (x0 == 0) goto B75;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B75;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B49;
-        goto B40;
+        if (ArmCondition.LT) goto B93;
+        goto B91;
 
     B39:
         // cmp w27, w8
-        if (ArmCondition.GE) goto B49;
+        if (ArmCondition.GE) goto B93;
 
-    B40:
+    B91:
         if (x0 == 0) goto B75;
         _ = UnityEngine.Renderer.materials;
         if (x0 == 0) goto B75;
@@ -179,11 +176,11 @@ class CharacterLoaderCollaboE
     B46:
         if (x20 == 0) goto B75;
         UnityEngine.Material.SetInt(/* … */);
-        // cmp w23, w8
+        // cmp w24, w8
         if (ArmCondition.LT) goto B44;
         goto B39;
 
-    B49:
+    B93:
         Core.Streaming.CharacterLoaderCollaboE.RemoveComponentsInChildren<object>(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B75;
@@ -229,20 +226,20 @@ class CharacterLoaderCollaboE
         if (ArmCondition.LT) goto B16;
         goto B68;
 
-    B67:
-        // cmp x24, x8
+    B95:
+        // cmp x23, x8
         if (ArmCondition.GE) goto B74;
 
     B68:
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B67;
-        if (x27 == 0) goto B75;
+        if (w0 == 0) goto B95;
+        if (x26 == 0) goto B75;
         if (x0 == 0) goto B75;
         _ = UnityEngine.Object.name;
         if (x0 == 0) goto B75;
         System.String.Contains(/* … */);
-        if (w0 == 0) goto B67;
-        goto B67;
+        if (w0 == 0) goto B95;
+        goto B95;
 
     B74:
         goto B16;
@@ -300,12 +297,12 @@ class CharacterLoaderCollaboE
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B52;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B119;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B119:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -367,9 +364,9 @@ class CharacterLoaderCollaboE
     B34:
 
     B35:
-        if (x0 == 0) goto B68;
-        UnresolvedCall();
         if (x0 == 0) goto B69;
+        UnresolvedCall();
+        if (x0 == 0) goto B68;
         UnresolvedCall();
 
     B38:
@@ -412,7 +409,7 @@ class CharacterLoaderCollaboE
 
     B52:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B117;
+        if (x20 != 0) goto B123;
 
     B53:
         // cmp w19, #0xd
@@ -469,67 +466,65 @@ class CharacterLoaderCollaboE
         UnresolvedCall();
 
     B70:
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B114;
-        goto B114;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B114;
-        goto B113;
-        goto B113;
-        goto B114;
-        goto B114;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B114;
-        goto B114;
-        goto B113;
-        goto B114;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B114;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B113;
-        goto B114;
-        goto B113;
-        goto B113;
-        goto B113;
-
-    B113:
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B121;
+        goto B121;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B121;
+        goto B115;
+        goto B115;
+        goto B121;
+        goto B121;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B121;
+        goto B115;
+        goto B121;
+        goto B121;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B121;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B121;
+        goto B115;
+        goto B115;
+        goto B115;
         goto B115;
 
-    B114:
+    B121:
 
     B115:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B118;
+        if (ArmCondition.NE) goto B124;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B53;
 
-    B117:
+    B123:
         UnresolvedCall();
 
-    B118:
+    B124:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -578,14 +573,14 @@ class CharacterLoaderCollaboE
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B17;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B16;
-        goto B7;
+        if (ArmCondition.LT) goto B22;
+        goto B20;
 
     B6:
         // cmp w23, w8
-        if (ArmCondition.GE) goto B16;
+        if (ArmCondition.GE) goto B22;
 
-    B7:
+    B20:
         if (x0 == 0) goto B17;
         _ = UnityEngine.Renderer.materials;
         if (x0 == 0) goto B17;
@@ -599,11 +594,11 @@ class CharacterLoaderCollaboE
     B13:
         if (x22 == 0) goto B17;
         UnityEngine.Material.SetInt(/* … */);
-        // cmp w25, w8
+        // cmp w26, w8
         if (ArmCondition.LT) goto B11;
         goto B6;
 
-    B16:
+    B22:
         return;
 
     B17:

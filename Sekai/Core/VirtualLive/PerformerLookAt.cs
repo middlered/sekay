@@ -219,26 +219,26 @@ class PerformerLookAt
         if (x0 == 0) goto B27;
         System.WeakReference<object>.TryGetTarget(/* … */);
         if (w0 == 0) goto B26;
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B17:
+    B30:
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B26;
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B20:
+    B33:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
         return Result();
 
-    B22:
+    B24:
         // fcmp s0, s1
         if (ArmCondition.PL) goto B26;
         return Result();
 
-    B24:
+    B22:
         // fcmp s0, s1
         if (ArmCondition.PL) goto B26;
         return Result();
@@ -338,21 +338,22 @@ class PerformerLookAt
 
     public void StartLookAtByUnspawn(in Vector3 pos, float addTime = 0)
     {
-        if (x9 == 0) goto B2;
+        if (x9 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B12;
+    B45:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -362,7 +363,7 @@ class PerformerLookAt
         if (x21 == 0) goto B44;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         // cmp w8, #1
-        if (ArmCondition.LT) goto B13;
+        if (ArmCondition.LT) goto B46;
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
@@ -373,44 +374,36 @@ class PerformerLookAt
     B12:
         return;
 
-    B13:
-        if (w8 == 0) goto B22;
-        if (w8 == 0) goto B23;
+    B46:
+        if ((w8 & (1UL << 0)) != 0) goto B48;
 
-    B15:
+    B48:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         if (x0 == 0) goto B44;
         Ik.LookAtCore.EndLookAt(/* … */);
-
-    B17:
-        if (w8 == 0) goto B21;
-        if (x0 == 0) goto B44;
-        Ik.LookAtCore.IsIdle(/* … */);
-        if (w0 == 0) goto B21;
-
-    B21:
-        return;
-
-    B22:
-        if (w8 != 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B42;
+        goto B21;
 
     B23:
         Core.VirtualLive.PerformerLookAt.IsSameTarget(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if (w8 == 0) goto B30;
-        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B53;
+        if (w8 != 0) goto B52;
         UnresolvedCall();
 
-    B27:
-        if (w8 != 0) goto B33;
-        goto B31;
+    B52:
+        if ((w8 & (1UL << 0)) == 0) goto B54;
+        goto B33;
 
     B29:
 
-    B30:
-        if (w8 != 0) goto B33;
+    B53:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
 
-    B31:
-        if (w8 == 0) goto B33;
+    B54:
+        if ((w8 & (1UL << 0)) == 0) goto B33;
         goto B35;
 
     B33:
@@ -419,23 +412,38 @@ class PerformerLookAt
 
     B35:
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.EQ) goto B60;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B42;
-        if (w8 != 0) goto B17;
+        if (ArmCondition.EQ) goto B40;
+        if (w8 != 0) goto B58;
         if (x0 == 0) goto B44;
         Ik.LookAtCore.StartLookAt(/* … */);
-        goto B17;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B42;
+        goto B21;
 
     B40:
         if (x0 == 0) goto B44;
-        Ik.LookAtCore.StartLookAtByGameObject(/* … */);
-        goto B17;
+        Ik.LookAtCore.StartLookAtByAngle(/* … */);
+
+    B58:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
 
     B42:
         if (x0 == 0) goto B44;
-        Ik.LookAtCore.StartLookAtByAngle(/* … */);
-        goto B17;
+        Ik.LookAtCore.IsIdle(/* … */);
+        if (w0 == 0) goto B21;
+        goto B21;
+
+    B60:
+        if (x0 == 0) goto B44;
+        Ik.LookAtCore.StartLookAtByGameObject(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B42;
+
+    B21:
+        return;
 
     B44:
         UnresolvedCall();

@@ -37,19 +37,19 @@ class TextCommand
 
     public override void Redo()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.TextContentView.Refresh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override void Undo()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.TextContentView.Refresh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

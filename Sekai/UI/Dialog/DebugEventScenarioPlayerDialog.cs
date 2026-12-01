@@ -178,12 +178,12 @@ class DebugEventScenarioPlayerDialog
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -212,20 +212,20 @@ class DebugEventScenarioPlayerDialog
 
     B22:
         UnresolvedCall();
-        goto B25;
-        goto B25;
-        goto B25;
+        goto B30;
+        goto B30;
+        goto B30;
 
-    B25:
+    B30:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B19;
         UnresolvedCall();
 
-    B28:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -245,17 +245,17 @@ class DebugEventScenarioPlayerDialog
         if (x8 == 0) goto B15;
         // cmp w20, w9
         if (ArmCondition.HS) goto B16;
-        if (x21 == 0) goto B15;
+        if (x22 == 0) goto B15;
         if (x0 == 0) goto B15;
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B11:
+    B20:
         AssetBundleNames.GetEventStoryVoiceBundleName(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();
-        if (x22 == 0) goto B15;
+        if (x21 == 0) goto B15;
         AssetBundleNames.GetEventStoryScenarioName(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();

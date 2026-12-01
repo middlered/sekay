@@ -155,40 +155,48 @@ class DeckView
         UnresolvedCall();
     }
 
-    public void SetTotalPower(int totalPower)
+    public void SetTotalPowerData(TotalPowerDataModel totalPowerData)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if (w8 == 0) goto B7;
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B8;
 
     B3:
-        return;
+        if (x0 == 0) goto B11;
 
     B4:
+        if (x19 == 0) goto B12;
+        TailCall(Sekai.TotalPowerDataModel.UpdateTotalPower);
+
+    B6:
         UnresolvedCall();
         if (w8 != 0) goto B2;
 
-    B5:
+    B7:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
 
-    B6:
-        System.Int32.ToString(/* … */);
-        if (x19 == 0) goto B8;
-        UI.CustomTextMesh.SetText(/* … */);
+    B8:
+        if (x19 == 0) goto B12;
+        TotalPowerDataModel.CreateTotalPowerViewData(/* … */);
+        if (x21 == 0) goto B12;
+        DeckTotalPowerView.Setup(/* … */);
+        if (x0 != 0) goto B4;
+
+    B11:
         return;
 
-    B8:
+    B12:
         UnresolvedCall();
     }
 
     public void Setup(DeckView.DeckData data, Action<CardDeckCutOutViewDataBase> onClick, Action<CardDeckCutOutViewDataBase> onLongPress, bool isAvailableCostumeSelection = false, bool isSelfData = true, bool isMusicVideo = false, bool isMVOnlyDeck = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B89;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -200,8 +208,8 @@ class DeckView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w27 & (1UL << 0)) == 0) goto B19;
+    B89:
+        if ((w21 & (1UL << 0)) == 0) goto B19;
         if (x20 == 0) goto B39;
         if (x8 == 0) goto B39;
         if (x9 == 0) goto B39;
@@ -268,65 +276,66 @@ class DeckView
 
     B29:
 
-    B30:
-        // cmp x21, x9
+    B90:
+        // cmp x22, x9
         if (ArmCondition.GE) goto B34;
         if (x0 == 0) goto B39;
         UnresolvedCall();
-        if (x8 != 0) goto B30;
+        if (x8 != 0) goto B90;
         goto B39;
 
     B34:
-        if (w25 == 0) goto B40;
+        if (w25 == 0) goto B92;
 
-    B36:
-        // cmp x21, x9
-        if (ArmCondition.GE) goto B40;
+    B91:
+        // cmp x22, x9
+        if (ArmCondition.GE) goto B92;
         if (x0 == 0) goto B39;
         CardViewDataBase.SetupUserCardData(/* … */);
-        if (x8 != 0) goto B36;
+        if (x8 != 0) goto B91;
 
     B39:
         UnresolvedCall();
 
-    B40:
+    B92:
         UnresolvedCall();
         if (x0 == 0) goto B39;
         CallIndirect(x9);
         MVOnlyDeckCacheData.LoadFromStorage(/* … */);
         if (x8 == 0) goto B39;
-        goto B45;
+        goto B95;
 
-    B43:
+    B94:
         System.Enum.ToString(/* … */);
         UnresolvedCall();
 
     B44:
         if (x8 == 0) goto B39;
 
-    B45:
-        // cmp w28, w9
+    B95:
+        // cmp w22, w9
         if (ArmCondition.GE) goto B74;
         if (x9 == 0) goto B39;
-        // cmp w28, w10
+        // cmp w22, w10
         if (ArmCondition.HS) goto B87;
         if (x0 == 0) goto B39;
         CallIndirect(x9);
         if (x8 == 0) goto B39;
-        // cmp w28, w9
+        // cmp w22, w9
         if (ArmCondition.HS) goto B87;
         if (x0 == 0) goto B39;
         DeckCardViewBase.UpdateLeaderDisplay(/* … */);
-        if (w8 == 0) goto B44;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B44;
         if (x8 == 0) goto B39;
-        // cmp w28, w9
+        // cmp w22, w9
         if (ArmCondition.HS) goto B87;
         if (x0 == 0) goto B39;
         CardViewDataBase.ExistsCard(/* … */);
         if (w0 == 0) goto B44;
         if (x25 == 0) goto B39;
         if (x8 == 0) goto B39;
-        // cmp w28, w9
+        // cmp w22, w9
         if (ArmCondition.HS) goto B87;
         if (x27 == 0) goto B39;
         if (w8 == 0) goto B63;
@@ -334,13 +343,13 @@ class DeckView
 
     B63:
         if (x8 == 0) goto B39;
-        // cmp w28, w9
+        // cmp w22, w9
         if (ArmCondition.HS) goto B87;
         if (x8 == 0) goto B39;
         MVOnlyDeckCacheData.GetMVOnlyDeckFixCostumeUnitType(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B39;
-        // cmp w28, w9
+        // cmp w22, w9
         if (ArmCondition.HS) goto B87;
         if (x8 == 0) goto B39;
         if (x8 == 0) goto B39;
@@ -348,41 +357,60 @@ class DeckView
         UserDataManager.GetCharacterCostume3D(/* … */);
         if (x0 == 0) goto B39;
         _ = UserCharacterCostume3D.UnitType;
-        if ((w8 & (1UL << 0)) != 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B94;
         UnresolvedCall();
-        goto B43;
+        goto B94;
 
     B74:
         DeckView.DeckData.GetTotalPower(/* … */);
         DeckView.DeckData.GetAreaItemPower(/* … */);
         DeckView.DeckData.GetCharacterRankBonusPower(/* … */);
-        if (w8 != 0) goto B76;
+        if (w8 != 0) goto B104;
         UnresolvedCall();
 
-    B76:
+    B104:
         HonorUtility.GetTotalPowerBuff(/* … */);
         DeckView.DeckData.GetGateBonusPower(/* … */);
         DeckView.DeckData.GetFixtureBonusPower(/* … */);
-        DeckView.SetTotalPower(/* … */);
         DeckView.SetDisplayThumbnailsType(/* … */);
-        if (x24 == 0) goto B39;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B82;
-
-    B79:
         if (x23 == 0) goto B39;
-        if (x0 == 0) goto B39;
-        UIPartsCardInfoView.SetActiveAttribute(/* … */);
-        DeckCardView.SetActiveFrame(/* … */);
-        // cmp x25, x8
-        if (ArmCondition.LT) goto B79;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B108;
 
-    B82:
+    B106:
+        if (x22 == 0) goto B39;
+        DeckCardView.SetActiveAttribute(/* … */);
+        DeckCardView.SetActiveFrame(/* … */);
+        // cmp x24, x8
+        if (ArmCondition.LT) goto B106;
+
+    B108:
         if (x8 == 0) goto B39;
         if (w9 == 0) goto B87;
         if (x8 == 0) goto B39;
         // cmp w8, #0
         DeckView.SetupOpenBondRankDialogButton(/* … */);
+        if (x0 == 0) goto B39;
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
+        if (w8 == 0) goto B115;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B80;
+        goto B118;
+
+    B115:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B118;
+
+    B80:
+        if (x0 == 0) goto B39;
+        TotalPowerDataModel.CreateTotalPowerViewData(/* … */);
+        if (x20 == 0) goto B39;
+        DeckTotalPowerView.Setup(/* … */);
+
+    B118:
+        if (x0 == 0) goto B39;
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
         UnresolvedCall();
         CallConstructor<TotalPowerDetailDialog.ViewData>(/* … */);
         UnresolvedCall();
@@ -419,7 +447,7 @@ class DeckView
 
     public void SetupOpenBondRankDialogButton(bool isActive, bool isEnabled, DeckView.DeckData data)
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -459,6 +487,13 @@ class DeckView
         UnresolvedCall();
     }
 
+    public void SetupTotalPowerData(TotalPowerDataModel totalPowerData)
+    {
+        UnresolvedCall();
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
+        TailCall(Unresolved);
+    }
+
     private void ShowCardAttribute(bool showsCardAttribute)
     {
         if (x21 == 0) goto B7;
@@ -467,8 +502,7 @@ class DeckView
 
     B3:
         if (x20 == 0) goto B7;
-        if (x0 == 0) goto B7;
-        UIPartsCardInfoView.SetActiveAttribute(/* … */);
+        DeckCardView.SetActiveAttribute(/* … */);
         DeckCardView.SetActiveFrame(/* … */);
         // cmp w22, w8
         if (ArmCondition.LT) goto B3;
@@ -487,15 +521,15 @@ class DeckView
 
     public DeckCardView get_MvDeckCardView()
     {
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B8;
         // cmp w9, #6
-        if (ArmCondition.GE) goto B3;
+        if (ArmCondition.GE) goto B7;
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -503,9 +537,6 @@ class DeckView
     {
         if (x8 == 0) goto B13;
         goto B4;
-
-    B2:
-        UnityEngine.Behaviour.set_enabled(/* … */);
 
     B3:
         if (x8 == 0) goto B13;
@@ -520,7 +551,7 @@ class DeckView
     B8:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
-        goto B12;
+        goto B15;
 
     B10:
         UnresolvedCall();
@@ -531,14 +562,16 @@ class DeckView
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
 
-    B12:
-        if (x0 != 0) goto B2;
-
-    B13:
-        UnresolvedCall();
+    B15:
+        if (x0 == 0) goto B13;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B3;
 
     B14:
         return;
+
+    B13:
+        UnresolvedCall();
     }
 
 }

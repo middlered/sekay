@@ -71,12 +71,12 @@ class ScreenLayerCharacterArchive
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -100,20 +100,20 @@ class ScreenLayerCharacterArchive
 
     B16:
         UnresolvedCall();
-        goto B19;
-        goto B19;
-        goto B19;
+        goto B24;
+        goto B24;
+        goto B24;
 
-    B19:
+    B24:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B22;
+        if (ArmCondition.NE) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
 
-    B22:
+    B27:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -136,12 +136,12 @@ class ScreenLayerCharacterArchive
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -150,11 +150,15 @@ class ScreenLayerCharacterArchive
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B20;
-        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B21;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x9 == 0) goto B40;
+        if (x8 == 0) goto B40;
+        // cmp w10, w11
+        if (ArmCondition.HS) goto B20;
+        if (x0 == 0) goto B40;
         // cmp w19, #0
-        CharacterArchive.CharacterArchiveTabCategoryTab.SelectTab(/* … */);
+        UnityEngine.UI.Image.set_sprite(/* … */);
         goto B5;
 
     B17:
@@ -162,6 +166,10 @@ class ScreenLayerCharacterArchive
 
     B18:
         return;
+
+    B40:
+        UnresolvedCall();
+        goto B22;
 
     B20:
         UnresolvedCall();
@@ -174,22 +182,22 @@ class ScreenLayerCharacterArchive
 
     B23:
         UnresolvedCall();
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
 
-    B28:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B18;
         UnresolvedCall();
 
-    B31:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -219,7 +227,7 @@ class ScreenLayerCharacterArchive
 
     private BaseCharacterArchivePageState CreateMysekaiState()
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -576,12 +584,12 @@ class ScreenLayerCharacterArchive
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -722,19 +730,19 @@ class ScreenLayerCharacterArchive
 
     private void SetActiveInfoButton(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetActiveNoContentsMessage(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -772,7 +780,7 @@ class ScreenLayerCharacterArchive
 
     private void SetupSortFilterButton()
     {
-        // Generated implementations: 2, 196 bytes total.
+        // Generated implementations: 2, 192 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -815,10 +823,10 @@ class ScreenLayerCharacterArchive
 
     private void ShowScreen()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -829,7 +837,7 @@ class ScreenLayerCharacterArchive
 
     private UniTask ShowScreenInternal()
     {
-        // Async MoveNext: 1368 bytes, 77 blocks, 33 conditional branches.
+        // Async MoveNext: 1312 bytes, 74 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
         // Async call: Sekai.CharacterUtility.GetMasterGameCharacter x1
@@ -841,11 +849,11 @@ class ScreenLayerCharacterArchive
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1400 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1344 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -875,10 +883,10 @@ class ScreenLayerCharacterArchive
 
     public int get_CharacterId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

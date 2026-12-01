@@ -5,10 +5,10 @@ class ChromaticAberrationMixerBehaviour
 {
     public ChromaticAberrationMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.PostEffectMixerBehaviourBase<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericStructType>..ctor);
     }
 
@@ -20,7 +20,7 @@ class ChromaticAberrationMixerBehaviour
     B2:
         // cmp w20, #1
         if (ArmCondition.EQ) goto B10;
-        if (w20 != 0) goto B16;
+        if (w20 != 0) goto B55;
         if (x19 == 0) goto B53;
         if (x9 == 0) goto B9;
 
@@ -31,7 +31,7 @@ class ChromaticAberrationMixerBehaviour
 
     B9:
         UnresolvedCall();
-        goto B18;
+        goto B56;
 
     B10:
         if (x19 == 0) goto B53;
@@ -39,59 +39,59 @@ class ChromaticAberrationMixerBehaviour
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.EQ) goto B43;
         if (ArmCondition.NE) goto B13;
 
     B15:
         UnresolvedCall();
-        goto B26;
+        goto B62;
 
-    B16:
+    B55:
         return;
 
     B17:
 
-    B18:
+    B56:
         CallIndirect(x8);
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
 
-    B20:
+    B57:
         if (x9 == 0) goto B24;
 
     B22:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B33;
+        if (ArmCondition.EQ) goto B25;
         if (ArmCondition.NE) goto B22;
 
     B24:
         UnresolvedCall();
-        goto B34;
+        goto B58;
 
     B25:
 
-    B26:
+    B58:
         CallIndirect(x8);
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
 
-    B28:
+    B60:
         if (x9 == 0) goto B32;
 
     B30:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B41;
+        if (ArmCondition.EQ) goto B33;
         if (ArmCondition.NE) goto B30;
 
     B32:
         UnresolvedCall();
-        goto B42;
+        goto B61;
 
     B33:
 
-    B34:
+    B61:
         CallIndirect(x8);
-        if (w8 != 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
     B36:
@@ -99,12 +99,12 @@ class ChromaticAberrationMixerBehaviour
 
     B38:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B43;
+        if (ArmCondition.EQ) goto B41;
         if (ArmCondition.NE) goto B38;
 
     B40:
         UnresolvedCall();
-        goto B44;
+        goto B42;
 
     B41:
 
@@ -113,12 +113,12 @@ class ChromaticAberrationMixerBehaviour
 
     B43:
 
-    B44:
+    B62:
         CallIndirect(x8);
-        if (w8 != 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
 
-    B46:
+    B63:
         if (x9 == 0) goto B50;
 
     B48:
@@ -128,11 +128,11 @@ class ChromaticAberrationMixerBehaviour
 
     B50:
         UnresolvedCall();
-        goto B52;
+        goto B64;
 
     B51:
 
-    B52:
+    B64:
         TailJumpIndirect(x2);
 
     B53:
@@ -141,7 +141,7 @@ class ChromaticAberrationMixerBehaviour
 
     protected override void OnSetupClip(TimelineClip[] clips)
     {
-        // Generated implementations: 7, 196 bytes total.
+        // Generated implementations: 7, 168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -315,13 +315,13 @@ class ChromaticAberrationMixerBehaviour
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B85;
+        if (x8 == 0) goto B97;
         // cmp w9, w21
-        if (ArmCondition.LS) goto B86;
+        if (ArmCondition.LS) goto B85;
         // cmp w20, #1
         if (ArmCondition.EQ) goto B13;
         if (w20 != 0) goto B84;
-        if (x19 == 0) goto B85;
+        if (x19 == 0) goto B97;
         if (x9 == 0) goto B11;
 
     B9:
@@ -333,10 +333,10 @@ class ChromaticAberrationMixerBehaviour
         UnresolvedCall();
         CallIndirect(x8);
         if (x21 != 0) goto B20;
-        goto B85;
+        goto B97;
 
     B13:
-        if (x19 == 0) goto B85;
+        if (x19 == 0) goto B97;
         if (x9 == 0) goto B18;
 
     B16:
@@ -346,34 +346,36 @@ class ChromaticAberrationMixerBehaviour
 
     B18:
         UnresolvedCall();
-        goto B27;
+        goto B89;
 
     B19:
         CallIndirect(x8);
-        if (x21 == 0) goto B85;
+        if (x21 == 0) goto B97;
 
     B20:
-        if (x0 == 0) goto B85;
+        if (x0 == 0) goto B97;
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
-        if (x9 == 0) goto B25;
+        if (x9 == 0) goto B87;
 
     B23:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B60;
+        if (ArmCondition.EQ) goto B93;
         if (ArmCondition.NE) goto B23;
 
-    B25:
+    B87:
         UnresolvedCall();
-        goto B61;
+        CallIndirect(x8);
+        if (x0 != 0) goto B62;
+        goto B97;
 
     B26:
 
-    B27:
+    B89:
         CallIndirect(x8);
-        if (w8 != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B90;
         UnresolvedCall();
 
-    B29:
+    B90:
         if (x9 == 0) goto B33;
 
     B31:
@@ -383,13 +385,13 @@ class ChromaticAberrationMixerBehaviour
 
     B33:
         UnresolvedCall();
-        goto B35;
+        goto B91;
 
     B34:
 
-    B35:
+    B91:
         CallIndirect(x8);
-        if (w8 != 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
     B37:
@@ -402,13 +404,13 @@ class ChromaticAberrationMixerBehaviour
 
     B41:
         UnresolvedCall();
-        goto B43;
+        goto B92;
 
     B42:
 
-    B43:
+    B92:
         CallIndirect(x8);
-        if (w8 != 0) goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
     B45:
@@ -423,18 +425,18 @@ class ChromaticAberrationMixerBehaviour
         UnresolvedCall();
         CallIndirect(x8);
         if (x21 != 0) goto B52;
-        goto B85;
+        goto B97;
 
     B51:
         CallIndirect(x8);
-        if (x21 == 0) goto B85;
+        if (x21 == 0) goto B97;
 
     B52:
-        if (x0 == 0) goto B85;
+        if (x0 == 0) goto B97;
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
-        if (x0 == 0) goto B85;
+        if (x0 == 0) goto B97;
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
-        if (x0 == 0) goto B85;
+        if (x0 == 0) goto B97;
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
         if (x9 == 0) goto B81;
 
@@ -444,48 +446,52 @@ class ChromaticAberrationMixerBehaviour
         if (ArmCondition.NE) goto B57;
         goto B81;
 
-    B60:
-
-    B61:
+    B93:
         CallIndirect(x8);
-        if (x0 == 0) goto B85;
+        if (x0 == 0) goto B97;
+
+    B62:
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
-        if (x9 == 0) goto B66;
+        if (x9 == 0) goto B94;
 
     B64:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B67;
+        if (ArmCondition.EQ) goto B96;
         if (ArmCondition.NE) goto B64;
 
-    B66:
+    B94:
         UnresolvedCall();
-        goto B68;
-
-    B67:
-
-    B68:
         CallIndirect(x8);
-        if (x0 == 0) goto B85;
+        if (x0 == 0) goto B97;
+
+    B69:
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
-        if (x9 == 0) goto B73;
+        if (x9 == 0) goto B95;
 
     B71:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B74;
         if (ArmCondition.NE) goto B71;
 
-    B73:
+    B95:
         UnresolvedCall();
-        goto B75;
+        goto B98;
+
+    B96:
+        CallIndirect(x8);
+        if (x0 != 0) goto B69;
+
+    B97:
+        UnresolvedCall();
 
     B74:
 
-    B75:
+    B98:
         CallIndirect(x8);
-        if (w8 != 0) goto B77;
+        if ((w8 & (1UL << 0)) != 0) goto B99;
         UnresolvedCall();
 
-    B77:
+    B99:
         if (x9 == 0) goto B81;
 
     B79:
@@ -506,9 +512,6 @@ class ChromaticAberrationMixerBehaviour
         return;
 
     B85:
-        UnresolvedCall();
-
-    B86:
         UnresolvedCall();
     }
 

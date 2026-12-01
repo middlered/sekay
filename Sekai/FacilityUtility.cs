@@ -135,11 +135,11 @@ class FacilityUtility
 
     public static string GetReleaseConditionsText(string facilityType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         FacilityUtility.GetReleaseCondition(/* … */);
         UnresolvedCall();
         CallConstructor<System.Text.StringBuilder>(/* … */);
@@ -149,22 +149,22 @@ class FacilityUtility
         if (ArmCondition.LT) goto B14;
         goto B7;
 
-    B6:
-        // cmp x21, w8, sxtw
+    B22:
+        // cmp x22, w8, sxtw
         if (ArmCondition.GE) goto B13;
 
     B7:
-        if (x9 == 0) goto B6;
+        if (x9 == 0) goto B22;
         System.String.Concat(/* … */);
         System.Text.StringBuilder.Append(/* … */);
-        goto B6;
+        goto B22;
 
     B9:
         if (ArmCondition.LT) goto B16;
 
-    B11:
-        if (x10 != 0) goto B15;
-        if (ArmCondition.NE) goto B11;
+    B23:
+        if (x9 != 0) goto B15;
+        if (ArmCondition.NE) goto B23;
 
     B13:
         if (x19 == 0) goto B16;

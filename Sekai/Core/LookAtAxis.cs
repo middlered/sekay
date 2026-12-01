@@ -97,20 +97,20 @@ class LookAtAxis
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B29;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B19:
+    B31:
         UnityEngine.Quaternion.LookRotation(/* … */);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B29;
         _ = UnityEngine.Transform.parent;
-        if (w8 == 0) goto B23;
+        if (w9 == 0) goto B34;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
         goto B27;
 
-    B23:
+    B34:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B27;

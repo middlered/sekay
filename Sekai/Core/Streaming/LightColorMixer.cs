@@ -10,15 +10,15 @@ class LightColorMixer
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
+        if (w9 == 0) goto B38;
 
-    B2:
+    B36:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B32;
 
-    B4:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -26,26 +26,31 @@ class LightColorMixer
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B36;
 
-    B5:
+    B38:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B32;
 
     B6:
         if (x8 == 0) goto B29;
-        // cmp w9, #1
+        // cmp w11, #1
         if (ArmCondition.LT) goto B15;
-        // cmp x10, #8
-        if (ArmCondition.HS) goto B10;
-        goto B13;
-
-    B10:
+        // cmp x10, #0x1c
+        if (ArmCondition.LO) goto B44;
+        // cmp x14, x12
+        // ccmp x1, x0, #0, hs
+        // ccmp x15, x13, #0, hs
+        // ccmp x17, x16, #0, hs
+        if (ArmCondition.LO) goto B44;
 
     B11:
         if (ArmCondition.NE) goto B11;
-        if (x12 == 0) goto B15;
+        if (x12 != 0) goto B13;
+        goto B15;
+
+    B44:
 
     B13:
 
@@ -70,10 +75,10 @@ class LightColorMixer
         // fcmp s0, #0.0
         if (ArmCondition.LS) goto B18;
         UnityEngine.Playables.PlayableExtensions.GetInput<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (w8 != 0) goto B23;
+        if (w9 != 0) goto B47;
         UnresolvedCall();
 
-    B23:
+    B47:
         UnityEngine.Playables.ScriptPlayable<object>.op_Explicit(/* … */);
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
         UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);

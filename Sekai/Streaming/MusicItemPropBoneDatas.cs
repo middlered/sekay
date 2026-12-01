@@ -138,7 +138,7 @@ class MusicItemPropBoneDatas
     B8:
         if (x0 == 0) goto B24;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B25;
         if (x25 == 0) goto B24;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x24 == 0) goto B24;
@@ -146,13 +146,13 @@ class MusicItemPropBoneDatas
         if (w0 != 0) goto B20;
         goto B23;
 
-    B14:
+    B25:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B16:
-        if (w8 != 0) goto B18;
+    B26:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
     B18:
@@ -201,20 +201,20 @@ class MusicItemPropBoneDatas
         if (x8 == 0) goto B12;
         if (ArmCondition.LE) goto B11;
 
-    B5:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B7:
-        if (w8 != 0) goto B9;
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
         CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B12;
         UnresolvedCall();
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B14;
 
     B11:
         return;

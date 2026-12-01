@@ -5,20 +5,20 @@ class EditContentState
 {
     public EditContentState(ScreenLayerCustomProfileCardEditor owner)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
     }
 
     public void BackTopState()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.ScreenLayerCustomProfileCardEditor.ChangeStateTo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -65,91 +65,93 @@ class EditContentState
     private bool CanSnapMove(Vector3 delta)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B19;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B20;
 
-    B3:
-        if (w8 == 0) goto B9;
+    B16:
+        if (w9 == 0) goto B21;
 
-    B4:
-        if (w8 != 0) goto B12;
-        goto B11;
+    B17:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
-    B6:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B7:
-        UnresolvedCall();
-        if (w8 != 0) goto B3;
-
-    B8:
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-
-    B9:
-        UnresolvedCall();
-        if (w8 == 0) goto B13;
-        if (w8 != 0) goto B12;
-
-    B11:
-        UnresolvedCall();
+    B18:
+        if (w8 == 0) goto B22;
 
     B12:
         // fcmp s0, s1
         return Result();
 
+    B6:
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
+
+    B19:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+
+    B20:
+        UnresolvedCall();
+        if (w9 != 0) goto B17;
+
+    B21:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+
     B13:
         UnresolvedCall();
         if (w8 != 0) goto B12;
-        goto B11;
+
+    B22:
+        UnresolvedCall();
+        goto B12;
     }
 
     private bool CanSnapRotation(float sqrDeltaAngle)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B19;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B20;
 
-    B3:
-        if (w8 == 0) goto B9;
+    B16:
+        if (w9 == 0) goto B21;
 
-    B4:
-        if (w8 != 0) goto B12;
-        goto B11;
+    B17:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
-    B6:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B7:
-        UnresolvedCall();
-        if (w8 != 0) goto B3;
-
-    B8:
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-
-    B9:
-        UnresolvedCall();
-        if (w8 == 0) goto B13;
-        if (w8 != 0) goto B12;
-
-    B11:
-        UnresolvedCall();
+    B18:
+        if (w8 == 0) goto B22;
 
     B12:
         // fcmp s0, s8
         return Result();
 
+    B6:
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
+
+    B19:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+
+    B20:
+        UnresolvedCall();
+        if (w9 != 0) goto B17;
+
+    B21:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+
     B13:
         UnresolvedCall();
         if (w8 != 0) goto B12;
-        goto B11;
+
+    B22:
+        UnresolvedCall();
+        goto B12;
     }
 
     public void ChangeEditTargetTo(ProfileContentViewBase content)
@@ -233,7 +235,7 @@ class EditContentState
 
     public void ExecuteEditCommandBy(EditCommandType command)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B129;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -254,63 +256,158 @@ class EditContentState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #0xa
-        if (ArmCondition.HI) goto B73;
-        TailJumpIndirect(x10);
-        if (x19 == 0) goto B127;
-        UnresolvedCall();
-        CallConstructor<CustomProfile.MoveCommand>(/* … */);
-        goto B65;
+    B129:
+        if (ArmCondition.LE) goto B142;
+        // cmp w20, #8
+        if (ArmCondition.GT) goto B154;
+        // cmp w20, #6
+        if (ArmCondition.EQ) goto B31;
+        // cmp w20, #7
+        if (ArmCondition.EQ) goto B168;
+        // cmp w20, #8
+        if (ArmCondition.NE) goto B181;
+        if (x0 == 0) goto B127;
+        CustomProfile.ScreenLayerCustomProfileCardEditor.GetSortedAllValidContents(/* … */);
+        if (x0 == 0) goto B127;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B43;
+        if (x8 == 0) goto B127;
+        if (x0 == 0) goto B127;
+        _ = CustomProfile.ProfileContentViewBase.Layer;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B127;
+        _ = CustomProfile.ProfileContentViewBase.Layer;
+        // cmp w21, w0
+        if (ArmCondition.EQ) goto B43;
+        if (x21 == 0) goto B127;
+        goto B61;
+
+    B142:
+        // cmp w20, #2
+        if (ArmCondition.LE) goto B159;
+        // cmp w20, #3
+        if (ArmCondition.EQ) goto B13;
+        // cmp w20, #4
+        if (ArmCondition.EQ) goto B6;
+        // cmp w20, #5
+        if (ArmCondition.NE) goto B181;
+        if (x8 == 0) goto B127;
+        if (x0 == 0) goto B127;
+        _ = CustomProfile.ProfileContentViewBase.Layer;
+
+    B149:
+        if (x0 == 0) goto B127;
+        _ = CustomProfile.ScreenLayerCustomProfileCardEditor.PlacedContentCount;
+        // cmp w21, w0
+        if (ArmCondition.GE) goto B179;
+        if (x0 == 0) goto B127;
+        CustomProfile.ScreenLayerCustomProfileCardEditor.GetPlacedContentOf(/* … */);
+        if (x0 == 0) goto B127;
+        _ = CustomProfile.ProfileContentViewBase.IsValid;
+        if (w0 == 0) goto B149;
+        goto B38;
+
+    B154:
+        // cmp w20, #9
+        if (ArmCondition.EQ) goto B63;
+        // cmp w20, #0xa
+        if (ArmCondition.EQ) goto B176;
+        // cmp w20, #0xb
+        if (ArmCondition.NE) goto B181;
+        if (w8 == 0) goto B183;
+        if ((w8 & (1UL << 0)) == 0) goto B84;
+
+    B157:
+        if (w8 == 0) goto B85;
+
+    B77:
+        if (x8 != 0) goto B86;
+        goto B127;
+
+    B159:
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B4;
+        // cmp w20, #2
+        if (ArmCondition.NE) goto B181;
         if (x8 == 0) goto B127;
         if (x0 == 0) goto B127;
         CallIndirect(x9);
         // cmp w0, #7
         if (ArmCondition.NE) goto B79;
         if (x20 == 0) goto B127;
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B167;
         // cmp w12, w11
         if (ArmCondition.HS) goto B110;
 
-    B12:
+    B167:
         goto B111;
+
+    B4:
         if (x19 == 0) goto B127;
         UnresolvedCall();
-        CallConstructor<CustomProfile.RotationCommand>(/* … */);
+        CallConstructor<CustomProfile.MoveCommand>(/* … */);
         goto B65;
+
+    B6:
         if (x8 == 0) goto B127;
         if (x0 == 0) goto B127;
         CallIndirect(x9);
         // cmp w0, #7
         if (ArmCondition.NE) goto B81;
         if (x20 == 0) goto B127;
-        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B12;
         // cmp w12, w11
         if (ArmCondition.HS) goto B112;
 
-    B21:
-        goto B113;
+    B12:
+        goto B186;
+
+    B168:
+        if (x0 == 0) goto B127;
+        CustomProfile.ScreenLayerCustomProfileCardEditor.GetSortedAllValidContents(/* … */);
+        if (x0 == 0) goto B127;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B43;
         if (x8 == 0) goto B127;
         if (x0 == 0) goto B127;
         _ = CustomProfile.ProfileContentViewBase.Layer;
-
-    B25:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B127;
-        _ = CustomProfile.ScreenLayerCustomProfileCardEditor.PlacedContentCount;
+        _ = CustomProfile.ProfileContentViewBase.Layer;
         // cmp w21, w0
-        if (ArmCondition.GE) goto B40;
+        if (ArmCondition.EQ) goto B43;
+        if (x21 == 0) goto B127;
+
+    B61:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B127;
-        CustomProfile.ScreenLayerCustomProfileCardEditor.GetPlacedContentOf(/* … */);
+        _ = CustomProfile.ProfileContentViewBase.Layer;
+        UnresolvedCall();
+        CallConstructor<CustomProfile.ChangeLayerCommand>(/* … */);
+        CustomProfile.ScreenLayerCustomProfileCardEditor.ExecuteControlCommand(/* … */);
+        goto B43;
+
+    B176:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B127;
-        _ = CustomProfile.ProfileContentViewBase.IsValid;
-        if (w0 == 0) goto B25;
-        goto B38;
+        SoundManager.PlaySEOneShot(/* … */);
+        if (x0 == 0) goto B127;
+        CustomProfile.ScreenLayerCustomProfileCardEditor.DestroyContentInCard(/* … */);
+        goto B43;
+
+    B13:
+        if (x19 == 0) goto B127;
+        UnresolvedCall();
+        CallConstructor<CustomProfile.RotationCommand>(/* … */);
+        goto B65;
+
+    B31:
         if (x8 == 0) goto B127;
         if (x0 == 0) goto B127;
         _ = CustomProfile.ProfileContentViewBase.Layer;
 
     B34:
-        if (ArmCondition.MI) goto B40;
+        if (ArmCondition.MI) goto B179;
         if (x0 == 0) goto B127;
         CustomProfile.ScreenLayerCustomProfileCardEditor.GetPlacedContentOf(/* … */);
         if (x0 == 0) goto B127;
@@ -323,50 +420,20 @@ class EditContentState
         CallConstructor<CustomProfile.ChangeLayerCommand>(/* … */);
         CustomProfile.ScreenLayerCustomProfileCardEditor.ExecuteControlCommand(/* … */);
 
-    B40:
-        // cmp w8, #4
-        if (ArmCondition.LO) goto B71;
+    B179:
+        // cmp w25, #4
+        if (ArmCondition.LO) goto B43;
         // cmp w20, #0xa
-        if (ArmCondition.EQ) goto B71;
-        goto B73;
-        if (x0 == 0) goto B127;
-        CustomProfile.ScreenLayerCustomProfileCardEditor.GetSortedAllValidContents(/* … */);
-        if (x0 == 0) goto B127;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B71;
-        if (x8 == 0) goto B127;
-        if (x0 == 0) goto B127;
-        _ = CustomProfile.ProfileContentViewBase.Layer;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B127;
-        _ = CustomProfile.ProfileContentViewBase.Layer;
-        // cmp w21, w0
-        if (ArmCondition.EQ) goto B71;
-        if (x21 == 0) goto B127;
-        goto B61;
-        if (x0 == 0) goto B127;
-        CustomProfile.ScreenLayerCustomProfileCardEditor.GetSortedAllValidContents(/* … */);
-        if (x0 == 0) goto B127;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B71;
-        if (x8 == 0) goto B127;
-        if (x0 == 0) goto B127;
-        _ = CustomProfile.ProfileContentViewBase.Layer;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B127;
-        _ = CustomProfile.ProfileContentViewBase.Layer;
-        // cmp w21, w0
-        if (ArmCondition.EQ) goto B71;
-        if (x21 == 0) goto B127;
+        if (ArmCondition.NE) goto B181;
 
-    B61:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+    B43:
         if (x0 == 0) goto B127;
-        _ = CustomProfile.ProfileContentViewBase.Layer;
-        UnresolvedCall();
-        CallConstructor<CustomProfile.ChangeLayerCommand>(/* … */);
-        CustomProfile.ScreenLayerCustomProfileCardEditor.ExecuteControlCommand(/* … */);
-        goto B71;
+        CustomProfile.ScreenLayerCustomProfileCardEditor.UpdateHierarchy(/* … */);
+
+    B181:
+        return;
+
+    B63:
         if (x19 == 0) goto B127;
         UnresolvedCall();
         CallConstructor<CustomProfile.InverseCommand>(/* … */);
@@ -375,29 +442,8 @@ class EditContentState
 
     B66:
 
-    B67:
+    B182:
         TailCall(Sekai.CustomProfile.ScreenLayerCustomProfileCardEditor.ExecuteControlCommand);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B127;
-        SoundManager.PlaySEOneShot(/* … */);
-        if (x0 == 0) goto B127;
-        CustomProfile.ScreenLayerCustomProfileCardEditor.DestroyContentInCard(/* … */);
-
-    B71:
-        if (x0 == 0) goto B127;
-        CustomProfile.ScreenLayerCustomProfileCardEditor.UpdateHierarchy(/* … */);
-
-    B73:
-        return;
-        if (w8 == 0) goto B83;
-        if (w8 == 0) goto B84;
-
-    B76:
-        if (w8 == 0) goto B85;
-
-    B77:
-        if (x8 != 0) goto B86;
-        goto B127;
 
     B79:
         if (x20 == 0) goto B127;
@@ -411,9 +457,9 @@ class EditContentState
         CallConstructor<CustomProfile.ScaleAndRotationCommand>(/* … */);
         goto B66;
 
-    B83:
+    B183:
         UnresolvedCall();
-        if (w8 != 0) goto B76;
+        if ((w8 & (1UL << 0)) != 0) goto B157;
 
     B84:
         UnresolvedCall();
@@ -436,7 +482,7 @@ class EditContentState
         if (x8 == 0) goto B127;
         if (x0 == 0) goto B127;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B73;
+        if (w0 == 0) goto B181;
         if (x0 == 0) goto B127;
         CustomProfile.ScreenLayerCustomProfileCardEditor.GetAllValidateContents(/* … */);
         if (w8 != 0) goto B97;
@@ -461,10 +507,10 @@ class EditContentState
         goto B117;
 
     B104:
-        if (w8 != 0) goto B106;
+        if (w8 != 0) goto B184;
         UnresolvedCall();
 
-    B106:
+    B184:
         TailCall(Sekai.CustomProfile.CustomProfileUtility.OpneMaxPlaceContentCountDialog);
 
     B107:
@@ -480,12 +526,12 @@ class EditContentState
     B111:
         UnresolvedCall();
         CallConstructor<CustomProfile.TextScaleCommand>(/* … */);
-        goto B67;
+        goto B182;
 
     B112:
         // cmp x10, x9
 
-    B113:
+    B186:
         UnresolvedCall();
         CallConstructor<CustomProfile.TextScaleAndRotationCommand>(/* … */);
         CustomProfile.ScreenLayerCustomProfileCardEditor.ExecuteControlCommand(/* … */);
@@ -500,7 +546,7 @@ class EditContentState
     B117:
         if (x0 == 0) goto B127;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B73;
+        if (w0 == 0) goto B181;
         if (x8 == 0) goto B127;
         // cmp w8, #1
         if (ArmCondition.LT) goto B124;
@@ -509,7 +555,7 @@ class EditContentState
         SoundManager.PlaySEOneShot(/* … */);
         if (x0 == 0) goto B127;
         CustomProfile.ScreenLayerCustomProfileCardEditor.DuplicateContentToCard(/* … */);
-        goto B73;
+        goto B181;
 
     B124:
         if (w8 != 0) goto B126;
@@ -517,7 +563,7 @@ class EditContentState
 
     B126:
         CustomProfile.CustomProfileUtility.OpenCollectionUseLimitDialog(/* … */);
-        goto B73;
+        goto B181;
 
     B127:
         UnresolvedCall();
@@ -525,10 +571,10 @@ class EditContentState
 
     public ProfileContentViewBase GetPlacedContentInCardOf(int index)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.ScreenLayerCustomProfileCardEditor.GetPlacedContentOf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -558,28 +604,28 @@ class EditContentState
     B7:
         if (x8 == 0) goto B22;
         // cmp x22, x9
-        if (ArmCondition.HS) goto B13;
+        if (ArmCondition.HS) goto B28;
         _ = UnityEngine.Touch.position;
         if (x21 == 0) goto B22;
         CustomProfile.ScreenLayerCustomProfileCardEditor.TryGetRaycastHitAllContent(/* … */);
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (x8 == 0) goto B22;
         // cmp x22, x9
         if (ArmCondition.LO) goto B5;
-
-    B13:
-        UnresolvedCall();
+        goto B28;
 
     B14:
 
     B15:
         if (x8 == 0) goto B22;
         // cmp x23, x9
-        if (ArmCondition.HS) goto B13;
+        if (ArmCondition.HS) goto B28;
         _ = UnityEngine.Touch.position;
         if (x21 == 0) goto B22;
         CustomProfile.ScreenLayerCustomProfileCardEditor.TryGetRaycastHitAllContent(/* … */);
-        if (w8 != 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B21;
         // cmp x23, x8
         if (ArmCondition.LT) goto B15;
 
@@ -594,8 +640,11 @@ class EditContentState
 
     B23:
         // cmp w23, w9
-        if (ArmCondition.HS) goto B13;
+        if (ArmCondition.HS) goto B28;
         _ = UnityEngine.Touch.fingerId;
+        UnresolvedCall();
+
+    B28:
         UnresolvedCall();
     }
 
@@ -630,10 +679,10 @@ class EditContentState
     private bool IsSnapMoveCandidate(float delta)
     {
         if ((w8 & (1UL << 0)) == 0) goto B9;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B19;
 
-    B2:
-        if (w8 == 0) goto B11;
+    B17:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
 
     B3:
         if (w8 == 0) goto B12;
@@ -643,8 +692,8 @@ class EditContentState
         if (ArmCondition.LE) goto B13;
 
     B5:
-        if (w8 == 0) goto B14;
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
 
     B7:
         if (w8 == 0) goto B16;
@@ -655,11 +704,11 @@ class EditContentState
 
     B9:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B17;
 
-    B10:
+    B19:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B11:
         UnresolvedCall();
@@ -673,9 +722,9 @@ class EditContentState
     B13:
         return Result();
 
-    B14:
+    B20:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
 
     B15:
         UnresolvedCall();
@@ -695,68 +744,66 @@ class EditContentState
         // fcmp s8, s0
         if (ArmCondition.LE) goto B5;
 
-    B4:
-        // fcmp s8, s0
-        if (ArmCondition.GT) goto B4;
+    B22:
+        // fcmp s8, s1
+        if (ArmCondition.GT) goto B22;
 
     B5:
-        if (w8 == 0) goto B13;
-        if (w8 == 0) goto B14;
+        if (w8 == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
 
-    B7:
-        if (w8 == 0) goto B15;
+    B6:
+        if (w8 == 0) goto B30;
 
-    B8:
-        if (w8 == 0) goto B16;
+    B24:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if (w8 == 0) goto B27;
 
-    B9:
-        if (w8 == 0) goto B17;
+    B25:
+        if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B10:
-        if (w8 == 0) goto B18;
-
-    B11:
         if (w8 == 0) goto B19;
 
-    B12:
+    B26:
         UnresolvedCall();
         // fcmp s0, s3
         // fcmp s2, s0
         return Result();
 
-    B13:
-        UnresolvedCall();
-        if (w8 != 0) goto B7;
-
     B14:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B25;
 
-    B15:
+    B27:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
-
-    B16:
-        UnresolvedCall();
-        if (w8 != 0) goto B10;
-
-    B17:
-        UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
 
     B18:
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B26;
 
     B19:
         UnresolvedCall();
-        goto B12;
+        goto B26;
+
+    B28:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+
+    B29:
+        UnresolvedCall();
+        if (w8 != 0) goto B24;
+
+    B30:
+        UnresolvedCall();
+        goto B24;
     }
 
     public void OnEnter()
     {
-        // Generated implementations: 5, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 76 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B99;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -782,67 +829,67 @@ class EditContentState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B99:
+        if ((w8 & (1UL << 0)) != 0) goto B100;
         UnresolvedCall();
 
-    B4:
+    B100:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B108;
+        if (x0 == 0) goto B108;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B108;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B108;
+        if (x0 == 0) goto B108;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B108;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B86;
-        if (w8 == 0) goto B14;
+        if (x8 == 0) goto B108;
+        if (w9 == 0) goto B103;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B15;
         goto B17;
 
-    B14:
+    B103:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
 
     B15:
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B108;
         CustomProfile.EditContentState.UpdateFrameViewLayout(/* … */);
 
     B17:
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B108;
+        if (x0 == 0) goto B108;
         _ = CustomProfile.ProfileContentViewBase.IsSelectable;
-        if ((w0 & (1UL << 0)) == 0) goto B23;
-        if (w8 != 0) goto B22;
+        if ((w0 & (1UL << 0)) == 0) goto B105;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
     B22:
         goto B26;
 
-    B23:
-        if (w8 != 0) goto B25;
+    B105:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
     B25:
 
     B26:
-        if (x11 == 0) goto B86;
-        if (x0 == 0) goto B86;
+        if (x11 == 0) goto B108;
+        if (x0 == 0) goto B108;
         CustomProfile.FrameViewController.SetForceButtonScale(/* … */);
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B108;
+        if (x0 == 0) goto B108;
         _ = CustomProfile.ProfileContentViewBase.IsSelectable;
-        if (x20 == 0) goto B86;
+        if (x20 == 0) goto B108;
         CustomProfile.EditTargetUtilityButtonGroup.SetForceShowStatus(/* … */);
         UnresolvedCall();
         CallConstructor<FSM.StateMachine<__Il2CppFullySharedGenericType>>(/* … */);
@@ -850,16 +897,16 @@ class EditContentState
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        if (x21 == 0) goto B86;
+        if (x21 == 0) goto B108;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        if (x21 == 0) goto B86;
+        if (x21 == 0) goto B108;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<CustomProfile.MultiInputState>(/* … */);
-        if (x21 == 0) goto B86;
+        if (x21 == 0) goto B108;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -873,7 +920,7 @@ class EditContentState
 
     B38:
         _ = NativeInput.Touches;
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B108;
         // cmp w24, w8
         // cmp w8, #1
         if (ArmCondition.LT) goto B48;
@@ -884,95 +931,94 @@ class EditContentState
 
     B43:
         _ = NativeInput.Touches;
-        if (x0 == 0) goto B86;
-        // cmp x24, x8
-        if (ArmCondition.HS) goto B87;
-        if (x27 == 0) goto B86;
-        // cmp x24, x8
-        if (ArmCondition.HS) goto B87;
+        if (x0 == 0) goto B108;
+        // cmp x24, x9
+        if (ArmCondition.HS) goto B86;
+        if (x27 == 0) goto B108;
+        // cmp x24, x9
+        if (ArmCondition.HS) goto B86;
         UnresolvedCall();
         // cmp x24, x8
         if (ArmCondition.LT) goto B41;
 
     B48:
         CustomProfile.EditContentState.UpdateValidateFingers(/* … */);
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B108;
         // cmp w8, #1
         if (ArmCondition.LT) goto B63;
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B108;
 
     B52:
         // cmp x24, x10
         if (ArmCondition.GE) goto B58;
         // cmp x24, x10
         if (ArmCondition.GE) goto B58;
-        if (x10 == 0) goto B86;
+        if (x10 == 0) goto B108;
         // cmp x24, x11
-        if (ArmCondition.HS) goto B87;
+        if (ArmCondition.HS) goto B86;
         UnresolvedCall();
         if (x8 != 0) goto B52;
-        goto B86;
+
+    B108:
+        UnresolvedCall();
 
     B58:
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B108;
         // cmp w8, #2
         if (ArmCondition.GE) goto B66;
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B108;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
         if (x8 != 0) goto B91;
-        goto B86;
+        goto B108;
 
     B63:
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B108;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
         if (x8 != 0) goto B91;
-        goto B86;
+        goto B108;
 
     B66:
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B108;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B108;
 
     B91:
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B108;
         _ = CustomProfile.EditTargetUtilityButtonGroup.OnSelectedLayerUp;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B86;
+        if (x21 == 0) goto B108;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B108;
+        if (x0 == 0) goto B108;
         _ = CustomProfile.EditTargetUtilityButtonGroup.OnSelectedLayerDown;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B86;
+        if (x21 == 0) goto B108;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B108;
+        if (x0 == 0) goto B108;
         _ = CustomProfile.EditTargetUtilityButtonGroup.OnSelectedLayerFront;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B86;
+        if (x21 == 0) goto B108;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B108;
+        if (x0 == 0) goto B108;
         _ = CustomProfile.EditTargetUtilityButtonGroup.OnSelectedLayerBack;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B86;
+        if (x21 == 0) goto B108;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B108;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B86;
+        if (x20 == 0) goto B108;
         UnresolvedCall();
         CustomProfile.EditContentState.UpdateSubEditUIPosition(/* … */);
         return;
 
     B86:
-        UnresolvedCall();
-
-    B87:
         UnresolvedCall();
     }
 
@@ -1026,7 +1072,9 @@ class EditContentState
         // cmp x8, x11
         if (ArmCondition.GE) goto B32;
         if (x9 != 0) goto B29;
-        goto B53;
+
+    B53:
+        UnresolvedCall();
 
     B32:
         if (x8 == 0) goto B53;
@@ -1038,10 +1086,10 @@ class EditContentState
         if (x8 == 0) goto B53;
         if (x0 == 0) goto B53;
         CustomProfile.ProfileCardWorkSpaceView.DisableRotationLine(/* … */);
-        if (w8 != 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
 
-    B40:
+    B59:
         UnresolvedCall();
         if (x23 == 0) goto B53;
         UnresolvedCall();
@@ -1059,22 +1107,19 @@ class EditContentState
         UnresolvedCall();
         if (w0 == 0) goto B49;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B50;
+        if (ArmCondition.LT) goto B60;
         System.Array.Clear(/* … */);
-        goto B50;
+        goto B60;
 
     B49:
 
-    B50:
+    B60:
         UnresolvedCall();
-        if (w8 != 0) goto B52;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
 
-    B52:
+    B61:
         return;
-
-    B53:
-        UnresolvedCall();
     }
 
     public void OnUpdate()
@@ -1089,18 +1134,20 @@ class EditContentState
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B78;
+        if (x8 == 0) goto B80;
 
     B4:
         // cmp x21, x10
         // ccmp x21, x11, #0, lt
         if (ArmCondition.GE) goto B9;
-        if (x10 == 0) goto B78;
+        if (x10 == 0) goto B80;
         // cmp x21, x11
-        if (ArmCondition.HS) goto B79;
+        if (ArmCondition.HS) goto B78;
         UnresolvedCall();
         if (x8 != 0) goto B4;
-        goto B78;
+
+    B80:
+        UnresolvedCall();
 
     B9:
         if (w8 != 0) goto B11;
@@ -1108,7 +1155,7 @@ class EditContentState
 
     B11:
         _ = NativeInput.Touches;
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
         // cmp w23, w8
         // cmp w8, #1
         if (ArmCondition.LT) goto B21;
@@ -1119,48 +1166,48 @@ class EditContentState
 
     B16:
         _ = NativeInput.Touches;
-        if (x0 == 0) goto B78;
-        // cmp x21, x8
-        if (ArmCondition.HS) goto B79;
-        if (x24 == 0) goto B78;
-        // cmp x21, x8
-        if (ArmCondition.HS) goto B79;
+        if (x0 == 0) goto B80;
+        // cmp x21, x9
+        if (ArmCondition.HS) goto B78;
+        if (x24 == 0) goto B80;
+        // cmp x21, x9
+        if (ArmCondition.HS) goto B78;
         UnresolvedCall();
         // cmp x21, x8
         if (ArmCondition.LT) goto B14;
 
     B21:
         CustomProfile.EditContentState.UpdateValidateFingers(/* … */);
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
         // cmp w8, #1
         if (ArmCondition.NE) goto B26;
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.NE) goto B33;
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
 
     B26:
         // cmp w8, #1
         if (ArmCondition.LE) goto B30;
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #2
         if (ArmCondition.NE) goto B40;
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
 
     B30:
         // cmp w8, #1
         if (ArmCondition.GE) goto B70;
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
         goto B63;
 
     B33:
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B78;
+        if (x23 == 0) goto B80;
         // cmp w8, #1
         if (ArmCondition.LT) goto B39;
 
@@ -1172,10 +1219,10 @@ class EditContentState
         if (ArmCondition.LT) goto B37;
 
     B39:
-        goto B60;
+        goto B84;
 
     B40:
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
         goto B44;
 
     B42:
@@ -1183,13 +1230,13 @@ class EditContentState
     B43:
         _ = UnityEngine.Touch.phase;
         // cmp w0, #0
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
 
     B44:
         // cmp w20, w8
         if (ArmCondition.GE) goto B53;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x26 == 0) goto B78;
+        if (x26 == 0) goto B80;
         // cmp w8, #1
         if (ArmCondition.LT) goto B42;
 
@@ -1203,36 +1250,36 @@ class EditContentState
 
     B51:
         // cmp w27, w8
-        if (ArmCondition.HS) goto B79;
+        if (ArmCondition.HS) goto B78;
         goto B43;
 
     B53:
         if ((w24 & (1UL << 0)) == 0) goto B56;
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
         goto B68;
 
     B56:
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
         goto B63;
 
     B58:
         // cmp w24, w8
-        if (ArmCondition.HS) goto B79;
+        if (ArmCondition.HS) goto B78;
 
-    B60:
+    B84:
         _ = UnityEngine.Touch.phase;
         if (w8 == 0) goto B66;
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
 
     B63:
         UnresolvedCall();
         UnresolvedCall();
         if (w8 == 0) goto B70;
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
         goto B69;
 
     B66:
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
 
     B68:
 
@@ -1240,7 +1287,7 @@ class EditContentState
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
 
     B70:
-        if (x8 == 0) goto B78;
+        if (x8 == 0) goto B80;
         if (w8 == 0) goto B74;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B75;
@@ -1252,7 +1299,7 @@ class EditContentState
         if (w0 == 0) goto B77;
 
     B75:
-        if (x0 == 0) goto B78;
+        if (x0 == 0) goto B80;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Update(/* … */);
 
     B77:
@@ -1260,9 +1307,6 @@ class EditContentState
         return;
 
     B78:
-        UnresolvedCall();
-
-    B79:
         UnresolvedCall();
     }
 
@@ -1274,7 +1318,7 @@ class EditContentState
     B2:
         _ = ScreenManager.Instance;
         if (x0 != 0) goto B6;
-        goto B10;
+        goto B8;
 
     B4:
         UnresolvedCall();
@@ -1284,19 +1328,19 @@ class EditContentState
     B5:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B8;
 
     B6:
         _ = ScreenManager.RenderCamera;
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B8;
         _ = CustomProfile.ScreenLayerCustomProfileCardEditor.ProfileCardRectTransform;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         TailCall(UnityEngine.RectTransformUtility.ScreenPointToLocalPointInRectangle);
 
-    B10:
+    B8:
         UnresolvedCall();
     }
 
@@ -1309,26 +1353,24 @@ class EditContentState
 
     private Quaternion SnapedRotation(Quaternion rotation)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B2:
+    B19:
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
-        if (w8 == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
 
-    B4:
-        if (w8 == 0) goto B12;
+    B3:
+        if (w8 == 0) goto B26;
 
-    B5:
-        if (w8 == 0) goto B13;
+    B21:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if (w8 == 0) goto B23;
 
-    B6:
-        if (w8 == 0) goto B14;
-
-    B7:
-        if (w8 == 0) goto B15;
+    B22:
+        if ((w8 & (1UL << 0)) == 0) goto B15;
 
     B8:
         if (w8 == 0) goto B16;
@@ -1337,25 +1379,13 @@ class EditContentState
         // fcmp s0, s3
         TailCall(UnityEngine.Quaternion.Internal_FromEulerRad);
 
-    B10:
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-
     B11:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B22;
 
-    B12:
+    B23:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B13:
-        UnresolvedCall();
-        if (w8 != 0) goto B7;
-
-    B14:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B15:
         UnresolvedCall();
@@ -1364,6 +1394,18 @@ class EditContentState
     B16:
         UnresolvedCall();
         goto B9;
+
+    B24:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+
+    B25:
+        UnresolvedCall();
+        if (w8 != 0) goto B21;
+
+    B26:
+        UnresolvedCall();
+        goto B21;
     }
 
     public void UpdateCachedFontSizeIfEditTargetIsText()
@@ -1480,7 +1522,7 @@ class EditContentState
         if (x0 == 0) goto B27;
         CustomProfile.ScreenLayerCustomProfileCardEditor.TryGetRaycastHitAllContent(/* … */);
         if (w0 == 0) goto B12;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         if (x8 == 0) goto B27;
         if (x0 == 0) goto B27;
         _ = CustomProfile.FrameViewController.IsSelectedAnythingIgnoreLock;
@@ -1498,16 +1540,17 @@ class EditContentState
 
     B16:
         if (x8 == 0) goto B27;
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B27;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B21:
+    B32:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B14;
         if (x0 == 0) goto B27;
@@ -1536,74 +1579,55 @@ class EditContentState
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B219;
+        if (x0 == 0) goto B221;
         // cmp w8, #5
-        if (ArmCondition.LT) goto B5;
+        if (ArmCondition.LT) goto B220;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
-        if (x0 == 0) goto B219;
+        if (x0 == 0) goto B221;
 
-    B5:
+    B220:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
-        if (x0 == 0) goto B219;
+        if (x0 == 0) goto B221;
 
     B9:
         // cmp w20, w23
         if (ArmCondition.GE) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 != 0) goto B9;
-        goto B219;
+
+    B221:
+        UnresolvedCall();
 
     B12:
-        if (x0 == 0) goto B219;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ScreenLayerCustomProfileCardEditor.UseSnaoControl;
-        if (w0 == 0) goto B20;
+        if (w0 == 0) goto B233;
         CustomProfile.EditContentState.CanSnapMove(/* … */);
-        if (w0 == 0) goto B20;
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (w0 == 0) goto B233;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B219;
+        if (x0 == 0) goto B221;
         _ = UnityEngine.Transform.localPosition;
-        if (x0 == 0) goto B219;
+        if (x0 == 0) goto B221;
         goto B31;
 
-    B20:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
-        _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B219;
-        _ = UnityEngine.Transform.localPosition;
-        UnityEngine.Transform.set_localPosition(/* … */);
-        if (x8 == 0) goto B219;
-
-    B24:
-        if (x0 == 0) goto B219;
-        CustomProfile.ProfileCardWorkSpaceView.SetActiveVerticalLine(/* … */);
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
-        CustomProfile.ProfileCardWorkSpaceView.SetActiveHorizontalLine(/* … */);
-
-    B28:
-        return;
-
-    B29:
-
     B30:
-        if (x0 == 0) goto B219;
+        if (x0 == 0) goto B221;
 
     B31:
         _ = CustomProfile.ScreenLayerCustomProfileCardEditor.PlacedContentCount;
         // cmp w0, #2
-        if (ArmCondition.LT) goto B65;
-        if (x0 == 0) goto B219;
+        if (ArmCondition.LT) goto B239;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ScreenLayerCustomProfileCardEditor.PlacedContentCount;
         // cmp w23, w0
-        if (ArmCondition.GE) goto B65;
-        if (x0 == 0) goto B219;
+        if (ArmCondition.GE) goto B239;
+        if (x0 == 0) goto B221;
         CustomProfile.ScreenLayerCustomProfileCardEditor.GetPlacedContentOf(/* … */);
         if (w8 == 0) goto B38;
         UnityEngine.Object.op_Equality(/* … */);
@@ -1616,7 +1640,7 @@ class EditContentState
         if ((w0 & (1UL << 0)) != 0) goto B30;
 
     B39:
-        if (x24 == 0) goto B219;
+        if (x24 == 0) goto B221;
         _ = CustomProfile.ProfileContentViewBase.IsValid;
         if (w0 == 0) goto B30;
         _ = CustomProfile.ProfileContentViewBase.Visible;
@@ -1633,44 +1657,44 @@ class EditContentState
         if ((w0 & (1UL << 0)) != 0) goto B30;
 
     B46:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (w8 != 0) goto B50;
+        if (w9 != 0) goto B223;
         UnresolvedCall();
 
-    B50:
+    B223:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B30;
-        if (x24 == 0) goto B219;
+        if (x24 == 0) goto B221;
         _ = UnityEngine.Transform.localPosition;
-        if (w8 != 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B225;
         UnresolvedCall();
 
-    B54:
+    B225:
         // tst w21, #0xff
-        if (ArmCondition.EQ) goto B58;
+        if (ArmCondition.EQ) goto B228;
         CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
-        if (w0 == 0) goto B59;
+        if (w0 == 0) goto B229;
 
-    B56:
-        // fcmp s9, s0
-        // fcmp s11, s1
-        // fcmp s13, s0
-        // fcmp s12, s1
-        if (w8 != 0) goto B61;
-        goto B60;
+    B227:
+        // fcmp s15, s0
+        // fcmp s2, s1
+        // fcmp s12, s0
+        // fcmp s0, s1
+        if ((w8 & (1UL << 0)) == 0) goto B230;
+        goto B61;
 
-    B58:
+    B228:
         CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
         // cmp w0, #0
         CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
-        if (w0 != 0) goto B56;
+        if (w0 != 0) goto B227;
 
-    B59:
-        if (w8 != 0) goto B61;
+    B229:
+        if ((w8 & (1UL << 0)) != 0) goto B61;
 
-    B60:
+    B230:
         UnresolvedCall();
 
     B61:
@@ -1681,228 +1705,269 @@ class EditContentState
 
     B63:
         CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
-        if (w0 == 0) goto B29;
-        goto B29;
+        if (w0 == 0) goto B30;
+        goto B30;
 
-    B65:
-        // tst w21, #0xff
-        if (ArmCondition.EQ) goto B69;
-        // tst w20, #0xff
-        if (ArmCondition.EQ) goto B69;
-        // tst w21, #0xff
-        if (ArmCondition.NE) goto B72;
-        goto B73;
-
-    B69:
-        // tst w21, #0xff
-        if (ArmCondition.EQ) goto B83;
-        // tst w20, #0xff
-        if (ArmCondition.EQ) goto B92;
-
-    B71:
-        // tst w21, #0xff
-        if (ArmCondition.EQ) goto B73;
-
-    B72:
-        // tst w20, #0xff
-        if (ArmCondition.NE) goto B110;
-
-    B73:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+    B233:
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B219;
-        _ = UnityEngine.RectTransform.sizeDelta;
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
-        _ = CustomProfile.ProfileContentViewBase.IgnoreInverseScale;
-        if (x0 == 0) goto B219;
-        _ = CustomProfile.ScreenLayerCustomProfileCardEditor.ProfileCardRect;
-        if (x0 == 0) goto B219;
-        _ = CustomProfile.ScreenLayerCustomProfileCardEditor.ProfileCardRect;
-        if (w22 == 0) goto B87;
-        // tst w20, #0xff
-        if (ArmCondition.NE) goto B110;
-        goto B102;
+        if (x0 == 0) goto B221;
+        _ = UnityEngine.Transform.localPosition;
+        UnityEngine.Transform.set_localPosition(/* … */);
+        if (x8 == 0) goto B221;
 
-    B83:
-        if (w8 != 0) goto B85;
+    B236:
+        if (x0 == 0) goto B221;
+        CustomProfile.ProfileCardWorkSpaceView.SetActiveVerticalLine(/* … */);
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
+        CustomProfile.ProfileCardWorkSpaceView.SetActiveHorizontalLine(/* … */);
+
+    B28:
+        return;
+
+    B239:
+        if ((w21 & (1UL << 0)) == 0) goto B243;
+        if ((w20 & (1UL << 0)) != 0) goto B242;
+        if ((w20 & (1UL << 0)) == 0) goto B250;
+
+    B242:
+        if ((w21 & (1UL << 0)) != 0) goto B255;
+        goto B256;
+
+    B243:
+        if ((w8 & (1UL << 0)) != 0) goto B245;
         UnresolvedCall();
 
-    B85:
-        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
-        // cmp w0, #0
-        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
-        if (w0 == 0) goto B90;
-        // fcmp s11, s0
-        // fcmp s12, s1
-        // fcmp s14, s0
-        // fcmp s12, s1
-        goto B91;
-
-    B87:
-        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
-        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
-        // fcmp s12, s0
-        // fcmp s11, s0
-        // cmp w0, #0
-        if ((w21 & (1UL << 0)) == 0) goto B98;
-        // tst w20, #0xff
-        if (ArmCondition.NE) goto B110;
-        goto B102;
-
-    B90:
-
-    B91:
-        // tst w20, #0xff
-        if (ArmCondition.NE) goto B71;
-
-    B92:
-        if (w8 != 0) goto B94;
-        UnresolvedCall();
-
-    B94:
-        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
-        // cmp w0, #0
-        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
-        if (w0 == 0) goto B96;
-
-    B96:
+    B245:
         // tst w21, #0xff
-        if (ArmCondition.NE) goto B72;
-        goto B73;
-
-    B98:
+        if (ArmCondition.NE) goto B247;
         CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
         // cmp w0, #0
-        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
-        if (w0 == 0) goto B101;
-        // fcmp s11, s0
-        // fcmp s14, s0
-        // tst w20, #0xff
-        if (ArmCondition.NE) goto B110;
-        goto B102;
 
-    B101:
-        // tst w20, #0xff
-        if (ArmCondition.NE) goto B110;
+    B247:
+        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
+        if (w0 == 0) goto B249;
+        // fcmp s15, s0
+        // fcmp s2, s1
+        // fcmp s12, s0
+        // fcmp s0, s1
 
-    B102:
+    B249:
+        if ((w20 & (1UL << 0)) != 0) goto B242;
+
+    B250:
+        if ((w8 & (1UL << 0)) != 0) goto B251;
+        UnresolvedCall();
+
+    B251:
+        // tst w20, #0xff
+        if (ArmCondition.NE) goto B253;
         CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
+        // cmp w0, #0
+
+    B253:
         CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
-        if (w0 == 0) goto B104;
+        if (w0 == 0) goto B254;
+
+    B254:
+        if ((w21 & (1UL << 0)) == 0) goto B256;
+
+    B255:
+        if ((w20 & (1UL << 0)) != 0) goto B110;
+
+    B256:
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
+        _ = CustomProfile.ProfileContentViewBase.RectTransform;
+        if (x0 == 0) goto B221;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
+        _ = CustomProfile.ProfileContentViewBase.IgnoreInverseScale;
+        if (x0 == 0) goto B221;
+        _ = CustomProfile.ScreenLayerCustomProfileCardEditor.ProfileCardRect;
+        if (x0 == 0) goto B221;
+        _ = CustomProfile.ScreenLayerCustomProfileCardEditor.ProfileCardRect;
+        if ((w21 & (1UL << 0)) != 0) goto B265;
+        // tst w21, #0xff
+        if (ArmCondition.NE) goto B262;
+        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
+        // cmp w0, #0
+
+    B262:
+        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
+        if (w0 == 0) goto B264;
+        // fcmp s15, s0
+        // fcmp s12, s0
+
+    B264:
+
+    B265:
+        if ((w21 & (1UL << 0)) == 0) goto B267;
+        if ((w20 & (1UL << 0)) != 0) goto B104;
+        goto B272;
+
+    B267:
+        // tst w21, #0xff
+        if (ArmCondition.EQ) goto B270;
+        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
+        if (w0 != 0) goto B271;
+
+    B269:
+        if ((w20 & (1UL << 0)) == 0) goto B272;
 
     B104:
-        if ((w20 & (1UL << 0)) == 0) goto B106;
+        if ((w20 & (1UL << 0)) == 0) goto B276;
         goto B110;
 
-    B106:
+    B270:
         CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
         // cmp w0, #0
         CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
+        if (w0 == 0) goto B269;
+
+    B271:
+        // fcmp s15, s0
+        // fcmp s12, s0
+        if ((w20 & (1UL << 0)) != 0) goto B104;
+
+    B272:
+        // tst w20, #0xff
+        if (ArmCondition.NE) goto B274;
+        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
+        // cmp w0, #0
+
+    B274:
+        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
+        if (w0 == 0) goto B275;
+
+    B275:
+        if ((w20 & (1UL << 0)) != 0) goto B110;
+
+    B276:
+        // tst w20, #0xff
+        if (ArmCondition.NE) goto B278;
+        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
+        // cmp w0, #0
+
+    B278:
+        CustomProfile.EditContentState.IsSnapMoveCandidate(/* … */);
         if (w0 == 0) goto B108;
-        goto B109;
 
     B108:
 
-    B109:
-
     B110:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapHorizontalLine;
         // cmp w0, w20, uxtb
         if (ArmCondition.NE) goto B129;
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapVerticalLine;
         // cmp w0, w21, uxtb
         if (ArmCondition.NE) goto B129;
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapHorizontalLine;
         if ((w0 & (1UL << 0)) != 0) goto B122;
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapVerticalLine;
         if (w0 == 0) goto B163;
 
     B122:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapVerticalLine;
         if (w0 == 0) goto B162;
-        if (w8 == 0) goto B168;
-        if (w8 == 0) goto B169;
+        if (w8 == 0) goto B309;
+        if ((w8 & (1UL << 0)) == 0) goto B310;
 
-    B127:
-        if (w8 == 0) goto B170;
+    B281:
+        if (w9 == 0) goto B311;
 
-    B128:
-        goto B172;
+    B282:
+        if ((w8 & (1UL << 0)) == 0) goto B312;
+
+    B283:
+        if (w8 == 0) goto B313;
+
+    B284:
+        // fcmp s1, s0
+        if (ArmCondition.LE) goto B175;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
+        _ = CustomProfile.ProfileContentViewBase.RectTransform;
+        if (x0 == 0) goto B221;
+        _ = UnityEngine.Transform.localPosition;
+        UnresolvedCall();
+        UnityEngine.Transform.set_localPosition(/* … */);
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
+        CustomProfile.ProfileCardWorkSpaceView.SetActiveVerticalLine(/* … */);
+        goto B188;
 
     B129:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
-        // tst w20, #0xff
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         CustomProfile.ProfileCardWorkSpaceView.SetActiveHorizontalLine(/* … */);
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
-        // tst w21, #0xff
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         CustomProfile.ProfileCardWorkSpaceView.SetActiveVerticalLine(/* … */);
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapHorizontalLine;
         if ((w0 & (1UL << 0)) != 0) goto B139;
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapVerticalLine;
-        if (w0 == 0) goto B152;
+        if (w0 == 0) goto B295;
 
     B139:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapHorizontalLine;
         // cmp w0, w20, uxtb
         if (ArmCondition.EQ) goto B143;
 
     B143:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapVerticalLine;
         // cmp w0, w21, uxtb
         if (ArmCondition.EQ) goto B147;
 
     B147:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B219;
+        if (x0 == 0) goto B221;
         UnityEngine.Transform.set_localPosition(/* … */);
-        // tst w21, #0xff
-        if (ArmCondition.NE) goto B155;
-        goto B158;
+        if ((w21 & (1UL << 0)) != 0) goto B155;
 
-    B152:
-        if (w8 != 0) goto B154;
+    B294:
+        if ((w20 & (1UL << 0)) == 0) goto B28;
+        goto B159;
+
+    B295:
+        if ((w8 & (1UL << 0)) != 0) goto B296;
         UnresolvedCall();
 
-    B154:
-        // tst w21, #0xff
-        if (ArmCondition.EQ) goto B158;
+    B296:
+        if ((w21 & (1UL << 0)) == 0) goto B294;
 
     B155:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         CustomProfile.ProfileCardWorkSpaceView.UpdateVericalLine(/* … */);
-
-    B158:
-        // tst w20, #0xff
-        if (ArmCondition.EQ) goto B28;
+        if ((w20 & (1UL << 0)) == 0) goto B28;
 
     B159:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         CustomProfile.ProfileCardWorkSpaceView.UpdateHorizontalLine(/* … */);
         goto B28;
 
@@ -1910,130 +1975,121 @@ class EditContentState
         goto B191;
 
     B163:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B219;
+        if (x0 == 0) goto B221;
         _ = UnityEngine.Transform.localPosition;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (x8 != 0) goto B24;
-        goto B219;
+        if (x8 != 0) goto B236;
+        goto B221;
 
-    B168:
-        UnresolvedCall();
-        if (w8 != 0) goto B127;
-
-    B169:
-        UnresolvedCall();
-        if (w8 != 0) goto B128;
-
-    B170:
-        UnresolvedCall();
-        if (w8 != 0) goto B172;
-        UnresolvedCall();
-
-    B172:
-        if (w8 != 0) goto B174;
-        UnresolvedCall();
-
-    B174:
-        // fcmp s1, s0
-        if (ArmCondition.LE) goto B181;
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
-        _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B219;
-        _ = UnityEngine.Transform.localPosition;
-        UnresolvedCall();
-        UnityEngine.Transform.set_localPosition(/* … */);
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
-        CustomProfile.ProfileCardWorkSpaceView.SetActiveVerticalLine(/* … */);
-        goto B188;
-
-    B181:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+    B175:
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapHorizontalLine;
         if ((w0 & (1UL << 0)) != 0) goto B188;
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B219;
+        if (x0 == 0) goto B221;
         _ = UnityEngine.Transform.localPosition;
         UnresolvedCall();
         UnityEngine.Transform.set_localPosition(/* … */);
 
     B188:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         CustomProfile.ProfileCardWorkSpaceView.UpdateVericalLine(/* … */);
 
     B191:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapHorizontalLine;
-        if (w0 == 0) goto B198;
-        if (w8 == 0) goto B199;
-        if (w8 == 0) goto B200;
+        if (w0 == 0) goto B307;
+        if (w8 == 0) goto B314;
+        if ((w8 & (1UL << 0)) == 0) goto B315;
 
-    B196:
-        if (w8 == 0) goto B201;
+    B302:
+        if (w9 == 0) goto B316;
 
-    B197:
-        goto B203;
+    B303:
+        if ((w8 & (1UL << 0)) == 0) goto B317;
 
-    B198:
-        goto B28;
-
-    B199:
-        UnresolvedCall();
-        if (w8 != 0) goto B196;
-
-    B200:
-        UnresolvedCall();
-        if (w8 != 0) goto B197;
-
-    B201:
-        UnresolvedCall();
-        if (w8 != 0) goto B203;
-        UnresolvedCall();
-
-    B203:
-        if (w8 != 0) goto B205;
-        UnresolvedCall();
+    B304:
+        if (w8 == 0) goto B318;
 
     B205:
         // fcmp s1, s0
         if (ArmCondition.LE) goto B212;
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B219;
+        if (x0 == 0) goto B221;
         _ = UnityEngine.Transform.localPosition;
         UnresolvedCall();
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         CustomProfile.ProfileCardWorkSpaceView.SetActiveHorizontalLine(/* … */);
         goto B159;
 
+    B307:
+        goto B28;
+
     B212:
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapVerticalLine;
         if ((w0 & (1UL << 0)) != 0) goto B159;
-        if (x8 == 0) goto B219;
-        if (x0 == 0) goto B219;
+        if (x8 == 0) goto B221;
+        if (x0 == 0) goto B221;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B219;
+        if (x0 == 0) goto B221;
         _ = UnityEngine.Transform.localPosition;
         UnresolvedCall();
         UnityEngine.Transform.set_localPosition(/* … */);
         goto B159;
 
-    B219:
+    B309:
         UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B281;
+
+    B310:
+        UnresolvedCall();
+        if (w9 != 0) goto B282;
+
+    B311:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B283;
+
+    B312:
+        UnresolvedCall();
+        if (w8 != 0) goto B284;
+
+    B313:
+        UnresolvedCall();
+        goto B284;
+
+    B314:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B302;
+
+    B315:
+        UnresolvedCall();
+        if (w9 != 0) goto B303;
+
+    B316:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B304;
+
+    B317:
+        UnresolvedCall();
+        if (w8 != 0) goto B205;
+
+    B318:
+        UnresolvedCall();
+        goto B205;
     }
 
     public void UpdatePrevInputInfo()
@@ -2076,70 +2132,72 @@ class EditContentState
 
     B4:
         CustomProfile.CustomProfileUtility.CalcDeltaRotationValueFrom(/* … */);
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B61;
         // cmp w8, #5
         if (ArmCondition.LT) goto B7;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B61;
 
     B7:
         UnresolvedCall();
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B61;
 
     B9:
         // cmp w21, w24
         if (ArmCondition.GE) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B61;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 != 0) goto B9;
-        goto B60;
+
+    B61:
+        UnresolvedCall();
 
     B13:
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B61;
         _ = CustomProfile.ScreenLayerCustomProfileCardEditor.UseSnaoControl;
         if (w0 == 0) goto B30;
         CustomProfile.EditContentState.CanSnapRotation(/* … */);
         if (w0 == 0) goto B30;
-        if (x19 == 0) goto B60;
+        if (x19 == 0) goto B61;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B61;
         _ = UnityEngine.Transform.rotation;
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         CustomProfile.EditContentState.IsSnappingRotation(/* … */);
         if (w0 == 0) goto B37;
-        if (x8 == 0) goto B60;
-        if (x0 == 0) goto B60;
+        if (x8 == 0) goto B61;
+        if (x0 == 0) goto B61;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapRotationLine;
         if ((w0 & (1UL << 0)) != 0) goto B25;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B61;
         _ = UnityEngine.Transform.rotation;
         CustomProfile.EditContentState.SnapedRotation(/* … */);
-        if (x21 == 0) goto B60;
+        if (x21 == 0) goto B61;
         UnityEngine.Transform.set_rotation(/* … */);
 
     B25:
-        if (x8 == 0) goto B60;
+        if (x8 == 0) goto B61;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B61;
         _ = UnityEngine.Transform.localPosition;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B61;
         _ = UnityEngine.Transform.rotation;
-        if (x21 == 0) goto B60;
+        if (x21 == 0) goto B61;
         CustomProfile.ProfileCardWorkSpaceView.EnableRotationLine(/* … */);
         goto B45;
 
     B30:
-        if (x8 == 0) goto B60;
-        if (x0 == 0) goto B60;
+        if (x8 == 0) goto B61;
+        if (x0 == 0) goto B61;
         CustomProfile.ProfileCardWorkSpaceView.DisableRotationLine(/* … */);
-        if (x19 == 0) goto B60;
+        if (x19 == 0) goto B61;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B61;
 
     B35:
         UnityEngine.Transform.Rotate(/* … */);
@@ -2149,27 +2207,27 @@ class EditContentState
         return;
 
     B37:
-        if (x8 == 0) goto B60;
-        if (x0 == 0) goto B60;
+        if (x8 == 0) goto B61;
+        if (x0 == 0) goto B61;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapRotationLine;
         if (w0 == 0) goto B41;
         goto B45;
 
     B41:
-        if (x8 == 0) goto B60;
-        if (x0 == 0) goto B60;
+        if (x8 == 0) goto B61;
+        if (x0 == 0) goto B61;
         CustomProfile.ProfileCardWorkSpaceView.DisableRotationLine(/* … */);
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B61;
         UnityEngine.Transform.Rotate(/* … */);
 
     B45:
-        if (x8 == 0) goto B60;
-        if (x0 == 0) goto B60;
+        if (x8 == 0) goto B61;
+        if (x0 == 0) goto B61;
         _ = CustomProfile.ProfileCardWorkSpaceView.IsActiveSnapRotationLine;
         if (w0 == 0) goto B36;
-        if (w8 == 0) goto B53;
-        if (w8 == 0) goto B54;
+        if (w8 == 0) goto B63;
+        if ((w8 & (1UL << 0)) == 0) goto B54;
 
     B50:
         if (w8 == 0) goto B55;
@@ -2179,9 +2237,9 @@ class EditContentState
         if (ArmCondition.LE) goto B36;
         goto B56;
 
-    B53:
+    B63:
         UnresolvedCall();
-        if (w8 != 0) goto B50;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
 
     B54:
         UnresolvedCall();
@@ -2193,15 +2251,12 @@ class EditContentState
         if (ArmCondition.LE) goto B36;
 
     B56:
-        if (x8 == 0) goto B60;
-        if (x0 == 0) goto B60;
+        if (x8 == 0) goto B61;
+        if (x0 == 0) goto B61;
         CustomProfile.ProfileCardWorkSpaceView.DisableRotationLine(/* … */);
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (x0 == 0) goto B60;
+        if (x0 == 0) goto B61;
         goto B35;
-
-    B60:
-        UnresolvedCall();
     }
 
     public void UpdateScale(ProfileContentViewBase target, Vector3 currentVector, Vector3 prevVector, bool isGesture)
@@ -2234,8 +2289,8 @@ class EditContentState
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
         if (x0 == 0) goto B43;
         _ = UnityEngine.RectTransform.rect;
-        if (w8 == 0) goto B44;
-        if (w8 == 0) goto B45;
+        if (w8 == 0) goto B89;
+        if ((w8 & (1UL << 0)) == 0) goto B45;
 
     B13:
         if (w8 == 0) goto B46;
@@ -2250,49 +2305,51 @@ class EditContentState
         // cmp x9, x8
         if (ArmCondition.NE) goto B43;
         _ = CustomProfile.TextContentView.FontSize;
-        if (w8 == 0) goto B52;
-        if (w8 == 0) goto B53;
+        if (w8 == 0) goto B93;
+        if ((w8 & (1UL << 0)) == 0) goto B94;
 
-    B20:
-        if (w8 == 0) goto B54;
+    B19:
+        if (w8 == 0) goto B95;
 
-    B21:
-        if (w8 == 0) goto B55;
+    B76:
+        if ((w8 & (1UL << 0)) == 0) goto B96;
 
-    B22:
-        if (w8 == 0) goto B56;
+    B77:
+        if (w8 == 0) goto B97;
 
-    B23:
-        if (w8 == 0) goto B57;
+    B78:
+        if ((w8 & (1UL << 0)) == 0) goto B98;
 
-    B24:
-        if (w8 == 0) goto B58;
+    B79:
+        if (w8 == 0) goto B99;
 
-    B25:
-        if (w8 == 0) goto B59;
+    B80:
+        if ((w8 & (1UL << 0)) != 0) goto B82;
+        UnresolvedCall();
 
-    B26:
-        if (w8 == 0) goto B60;
+    B82:
+        if (w8 != 0) goto B84;
+        UnresolvedCall();
 
-    B27:
+    B84:
         // fcmp s8, #0.0
-        if (w8 == 0) goto B61;
-        if (w8 == 0) goto B62;
+        if ((w8 & (1UL << 0)) == 0) goto B53;
+        if (w8 == 0) goto B91;
 
-    B29:
-        if (w8 == 0) goto B63;
+    B85:
+        if ((w8 & (1UL << 0)) == 0) goto B63;
 
-    B30:
+    B86:
         if (w8 == 0) goto B64;
 
-    B31:
+    B87:
         // fcmp s0, s1
         // fcmp s0, #0.0
-        if (w8 == 0) goto B65;
-        if (w8 == 0) goto B66;
+        if ((w8 & (1UL << 0)) == 0) goto B65;
+        if (w8 == 0) goto B92;
 
-    B33:
-        if (w8 == 0) goto B67;
+    B88:
+        if ((w8 & (1UL << 0)) == 0) goto B67;
 
     B34:
         if (w8 == 0) goto B68;
@@ -2300,7 +2357,7 @@ class EditContentState
     B71:
         // fcmp s8, #0.0
         CustomProfile.TextContentView.set_FontSize(/* … */);
-        goto B72;
+        goto B90;
 
     B39:
         CallIndirect(x9);
@@ -2317,9 +2374,9 @@ class EditContentState
     B43:
         UnresolvedCall();
 
-    B44:
+    B89:
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
     B45:
         UnresolvedCall();
@@ -2340,68 +2397,32 @@ class EditContentState
     B50:
         UnityEngine.Transform.set_localScale(/* … */);
 
-    B72:
+    B90:
         TailCall(Sekai.CustomProfile.EditContentState.UpdateScreenEditParametersIfActive);
-
-    B52:
-        UnresolvedCall();
-        if (w8 != 0) goto B20;
 
     B53:
         UnresolvedCall();
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B85;
 
-    B54:
+    B91:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
-
-    B55:
-        UnresolvedCall();
-        if (w8 != 0) goto B23;
-
-    B56:
-        UnresolvedCall();
-        if (w8 != 0) goto B24;
-
-    B57:
-        UnresolvedCall();
-        if (w8 != 0) goto B25;
-
-    B58:
-        UnresolvedCall();
-        if (w8 != 0) goto B26;
-
-    B59:
-        UnresolvedCall();
-        if (w8 != 0) goto B27;
-
-    B60:
-        UnresolvedCall();
-        goto B27;
-
-    B61:
-        UnresolvedCall();
-        if (w8 != 0) goto B29;
-
-    B62:
-        UnresolvedCall();
-        if (w8 != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B86;
 
     B63:
         UnresolvedCall();
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B87;
 
     B64:
         UnresolvedCall();
-        goto B31;
+        goto B87;
 
     B65:
         UnresolvedCall();
-        if (w8 != 0) goto B33;
+        if (w8 != 0) goto B88;
 
-    B66:
+    B92:
         UnresolvedCall();
-        if (w8 != 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
 
     B67:
         UnresolvedCall();
@@ -2410,6 +2431,34 @@ class EditContentState
     B68:
         UnresolvedCall();
         goto B71;
+
+    B93:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+
+    B94:
+        UnresolvedCall();
+        if (w8 != 0) goto B76;
+
+    B95:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B77;
+
+    B96:
+        UnresolvedCall();
+        if (w8 != 0) goto B78;
+
+    B97:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B79;
+
+    B98:
+        UnresolvedCall();
+        if (w8 != 0) goto B80;
+
+    B99:
+        UnresolvedCall();
+        goto B80;
     }
 
     public void UpdateScreenEditParametersIfActive()
@@ -2447,10 +2496,10 @@ class EditContentState
 
     public void UpdateSelectStatus()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.ScreenLayerCustomProfileCardEditor.UpdateSelectContentStatus);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2465,13 +2514,13 @@ class EditContentState
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
 
-    B5:
+    B58:
         return;
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B58;
 
     B7:
         if (x8 == 0) goto B54;
@@ -2495,17 +2544,12 @@ class EditContentState
         if (x0 == 0) goto B54;
         _ = UnityEngine.RectTransform.rect;
         if (x8 == 0) goto B54;
-        if (w8 == 0) goto B24;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B32;
-        goto B25;
-
-    B24:
+        if (w9 != 0) goto B61;
         UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B32;
 
-    B25:
+    B61:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B41;
         if (x8 == 0) goto B54;
         if (x0 == 0) goto B54;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
@@ -2519,9 +2563,7 @@ class EditContentState
         _ = UnityEngine.RectTransform.anchorMin;
         _ = UnityEngine.Screen.width;
         // fcmp s0, s1
-        if (ArmCondition.GE) goto B41;
-
-    B32:
+        if (ArmCondition.GE) goto B71;
         if (x8 == 0) goto B54;
         if (x0 == 0) goto B54;
         CustomProfile.EditTargetUtilityButtonGroup.ChangePlaceType(/* … */);
@@ -2529,12 +2571,11 @@ class EditContentState
         if (x8 == 0) goto B54;
         if (x0 == 0) goto B54;
         _ = UnityEngine.Transform.localPosition;
-        if (w8 != 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
 
-    B39:
-        if (x11 != 0) goto B49;
-        goto B54;
+    B65:
+        goto B69;
 
     B41:
         if (x8 == 0) goto B54;
@@ -2544,18 +2585,39 @@ class EditContentState
         if (x8 == 0) goto B54;
         if (x0 == 0) goto B54;
         _ = UnityEngine.Transform.localPosition;
-        if (w8 != 0) goto B48;
+        if ((w8 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
 
-    B48:
-        if (x11 == 0) goto B54;
+    B68:
 
-    B49:
-        if (x11 == 0) goto B54;
-        if (w8 != 0) goto B52;
+    B69:
+        if ((w8 & (1UL << 0)) != 0) goto B81;
+        goto B80;
+
+    B71:
+        if (x8 == 0) goto B54;
+        if (x0 == 0) goto B54;
+        CustomProfile.EditTargetUtilityButtonGroup.ChangePlaceType(/* … */);
+        if (x8 == 0) goto B54;
+        if (x8 == 0) goto B54;
+        if (x0 == 0) goto B54;
+        _ = UnityEngine.Transform.localPosition;
+        if ((w8 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
 
-    B52:
+    B78:
+        if ((w8 & (1UL << 0)) != 0) goto B81;
+
+    B80:
+        UnresolvedCall();
+
+    B81:
+        if (x8 == 0) goto B54;
+        if (x8 == 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B85;
+        UnresolvedCall();
+
+    B85:
         CustomProfile.EditContentState.ClampPositionInProfileCard(/* … */);
         if (x20 == 0) goto B54;
         TailCall(UnityEngine.Transform.set_localPosition);
@@ -2573,7 +2635,7 @@ class EditContentState
 
     B2:
         CustomProfile.EditContentState.GetPressMenuTagFingerSet(/* … */);
-        if (x21 == 0) goto B21;
+        if (x21 == 0) goto B27;
         UnresolvedCall();
         if (w0 == 0) goto B8;
         // cmp w2, #1
@@ -2590,38 +2652,37 @@ class EditContentState
         if (ArmCondition.LT) goto B19;
 
     B9:
-        if (x20 == 0) goto B20;
+        if (x20 == 0) goto B28;
         goto B12;
+
+    B25:
+        UnresolvedCall();
 
     B11:
         // cmp x22, x8
         if (ArmCondition.GE) goto B19;
 
     B12:
-        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B27;
         // cmp x22, x9
         if (ArmCondition.HS) goto B23;
         _ = UnityEngine.Touch.fingerId;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
-        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B27;
         // cmp x22, x9
         if (ArmCondition.HS) goto B23;
         _ = UnityEngine.Touch.fingerId;
-        if (x21 == 0) goto B21;
+        if (x21 != 0) goto B25;
+
+    B27:
         UnresolvedCall();
-        goto B11;
 
     B19:
         return;
 
-    B20:
-        if (x8 != 0) goto B22;
-
-    B21:
-        UnresolvedCall();
-
-    B22:
+    B28:
+        if (x8 == 0) goto B27;
         if (w9 != 0) goto B24;
 
     B23:
@@ -2639,28 +2700,28 @@ class EditContentState
 
     public EditTargetUtilityButtonGroup get_EditButtonGroup()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public ProfileContentViewBase get_EditTarget()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public FrameViewController get_FrameViewController()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2681,10 +2742,10 @@ class EditContentState
 
     public int get_PlacedContentCount()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.ScreenLayerCustomProfileCardEditor.get_PlacedContentCount);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2705,10 +2766,10 @@ class EditContentState
 
     public bool get_UseSnapControl()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CustomProfile.ScreenLayerCustomProfileCardEditor.get_UseSnaoControl);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2719,10 +2780,10 @@ class EditContentState
 
     public ProfileCardWorkSpaceView get_WorkSpaceView()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

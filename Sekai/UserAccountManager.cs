@@ -19,7 +19,7 @@ class UserAccountManager
 
     public void Authentication(Action<bool, bool, string, UserBanInfo, string[]> onFinished, bool receiveUserData, AuthTriggerType authTriggerType, bool firstExecute = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,15 +31,15 @@ class UserAccountManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         if (x9 == 0) goto B12;
         if (x9 == 0) goto B5;
-        goto B6;
+        goto B17;
 
     B5:
 
-    B6:
+    B17:
         System.Enum.ToString(/* … */);
         UnresolvedCall();
         CallConstructor<PutUserAuthAPI>(/* … */);
@@ -48,7 +48,7 @@ class UserAccountManager
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if ((w20 & (1UL << 0)) == 0) goto B9;
         if (x21 == 0) goto B12;
         APIExecutor.ExecuteFirst<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         goto B11;
@@ -69,7 +69,7 @@ class UserAccountManager
 
     public void AuthenticationIgnoreRuleAgreement(Action<bool, bool, string, UserBanInfo, string[]> onFinished, bool receiveUserData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -79,15 +79,15 @@ class UserAccountManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         if (x9 == 0) goto B8;
         if (x9 == 0) goto B5;
-        goto B6;
+        goto B12;
 
     B5:
 
-    B6:
+    B12:
         UnresolvedCall();
         CallConstructor<PutUserAuthIgnoreRuleAgreementAPI>(/* … */);
         _ = APIExecutor.Instance;
@@ -95,7 +95,7 @@ class UserAccountManager
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x23 == 0) goto B8;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -119,17 +119,12 @@ class UserAccountManager
 
     public bool Create(UserRegistration apiResponse, string credential)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<UserAccountData>(/* … */);
         UnresolvedCall();
         if (x21 == 0) goto B7;
         if (x0 == 0) goto B8;
@@ -178,17 +173,12 @@ class UserAccountManager
 
     public bool Create(long userId, string credential)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<UserAccountData>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B6;
         UnresolvedCall();
@@ -351,7 +341,7 @@ class UserAccountManager
 
     private APIErrorHandleActionAssign ErrorHandledAuthentication(UnityWebRequestClient httpInfo, ClientErrorInfomation clientErrorInfo)
     {
-        // Generated implementations: 5, 1456 bytes total.
+        // Generated implementations: 5, 1472 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -378,25 +368,12 @@ class UserAccountManager
     B2:
         if (x20 == 0) goto B45;
         if (x8 == 0) goto B45;
-        // cmp w8, #0x17
-        if (ArmCondition.HI) goto B44;
-        TailJumpIndirect(x10);
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        _ = ScreenManager.Instance;
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        WordingManager.Get(/* … */);
-        if (w8 == 0) goto B32;
-        if (x21 == 0) goto B33;
-
-    B12:
-        if (x19 != 0) goto B36;
-        goto B45;
+        // cmp w8, #0x194
+        if (ArmCondition.GT) goto B50;
+        // cmp w8, #0x193
+        if (ArmCondition.EQ) goto B55;
+        // cmp w8, #0x194
+        if (ArmCondition.NE) goto B44;
         if (w8 != 0) goto B16;
         UnresolvedCall();
 
@@ -418,8 +395,43 @@ class UserAccountManager
     B22:
         if (x19 == 0) goto B45;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
+        goto B62;
+
+    B50:
+        // cmp w8, #0x195
+        if (ArmCondition.EQ) goto B24;
+        // cmp w8, #0x1aa
+        if (ArmCondition.NE) goto B44;
+        if (w8 != 0) goto B54;
         UnresolvedCall();
-        goto B43;
+
+    B54:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x21 == 0) goto B45;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+        goto B61;
+
+    B55:
+        if (w8 != 0) goto B57;
+        UnresolvedCall();
+
+    B57:
+        _ = ScreenManager.Instance;
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        WordingManager.Get(/* … */);
+        if (w8 == 0) goto B32;
+        if (x21 == 0) goto B33;
+
+    B12:
+        if (x19 != 0) goto B36;
+        goto B45;
+
+    B24:
         UnresolvedCall();
         CallConstructor<GetUserInheritLimitEventEndAPI>(/* … */);
         _ = APIExecutor.Instance;
@@ -429,16 +441,6 @@ class UserAccountManager
     B26:
         if (x20 != 0) goto B41;
         goto B45;
-        if (w8 != 0) goto B30;
-        UnresolvedCall();
-
-    B30:
-        _ = ScreenManager.Instance;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B45;
-        ScreenManager.Show1ButtonDialog<object>(/* … */);
-        goto B42;
 
     B32:
         UnresolvedCall();
@@ -456,7 +458,7 @@ class UserAccountManager
 
     B36:
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
-        goto B42;
+        goto B61;
 
     B37:
         UnresolvedCall();
@@ -475,10 +477,10 @@ class UserAccountManager
     B41:
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
-    B42:
-        UnresolvedCall();
+    B61:
 
-    B43:
+    B62:
+        UnresolvedCall();
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
 
     B44:
@@ -491,16 +493,16 @@ class UserAccountManager
     public void ExecuteGetUserGameData(Action<bool> onFinished)
     {
         // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UserAccountManager.<>c__DisplayClass63_0>(/* … */);
         if (x20 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -508,7 +510,7 @@ class UserAccountManager
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B5;
+        if (x22 == 0) goto B5;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -518,18 +520,18 @@ class UserAccountManager
 
     private UniTask ExecuteIntegrityAPI()
     {
-        // Async MoveNext: 1892 bytes, 106 blocks, 43 conditional branches.
+        // Async MoveNext: 1836 bytes, 103 blocks, 39 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: PlayIntegrityService..ctor x1
         // Async call: PlayIntegrityService.GetIntegrityAPITokenAsync x1
         // Async call: Sekai.ACLocalCacheData.LoadFromStorage x1
         // Async call: Sekai.ACLocalCacheData.SaveToStorage x1
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x1
-        // Generated implementations: 2, 1904 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1848 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -567,29 +569,29 @@ class UserAccountManager
 
     B2:
         UnityEngine.PlayerPrefs.HasKey(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B17;
         UnityEngine.PlayerPrefs.GetString(/* … */);
         UnityEngine.PlayerPrefs.GetString(/* … */);
         System.Int64.TryParse(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B6:
+    B14:
         _ = System.DateTime.Now;
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B16;
         TimeUtility.DateTimeToTimestamp(/* … */);
         // cmp x0, x8
         if (ArmCondition.GT) goto B10;
 
-    B8:
+    B15:
         return Result();
 
-    B9:
+    B16:
         UnresolvedCall();
         TimeUtility.DateTimeToTimestamp(/* … */);
         // cmp x0, x8
-        if (ArmCondition.LE) goto B8;
+        if (ArmCondition.LE) goto B15;
 
     B10:
         if ((w8 & (1UL << 0)) != 0) goto B12;
@@ -601,14 +603,14 @@ class UserAccountManager
         UnityEngine.PlayerPrefs.DeleteKey(/* … */);
         UnityEngine.PlayerPrefs.Save(/* … */);
 
-    B13:
+    B17:
         return Result();
     }
 
     public void GetSignedCookieSigunature(Action<bool> onFinished, bool showErrorDialog = true)
     {
-        // Generated implementations: 3, 816 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 828 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -617,9 +619,9 @@ class UserAccountManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UserAccountManager.<>c__DisplayClass51_0>(/* … */);
         if (x19 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -633,7 +635,7 @@ class UserAccountManager
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B9;
+        if (x23 == 0) goto B9;
         // cmp w8, #0
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
@@ -714,52 +716,47 @@ class UserAccountManager
 
     public void Load()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<UserAccountData>(/* … */);
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
         UnityEngine.PlayerPrefs.HasKey(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B36;
         UnityEngine.PlayerPrefs.GetString(/* … */);
         goto B9;
 
-    B8:
+    B36:
 
     B9:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B37;
 
     B11:
         System.Int64.TryParse(/* … */);
 
-    B12:
-        if (x24 == 0) goto B22;
+    B37:
+        if (x23 == 0) goto B22;
         if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
     B15:
         UnityEngine.PlayerPrefs.HasKey(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B38;
         UnityEngine.PlayerPrefs.GetString(/* … */);
         goto B18;
 
-    B17:
+    B38:
 
     B18:
         if (x20 == 0) goto B23;
@@ -977,14 +974,14 @@ class UserAccountManager
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         return;
 
@@ -1230,7 +1227,7 @@ class UserAccountManager
 
     public void RegisterUser(Action<bool> onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1238,14 +1235,14 @@ class UserAccountManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<PostUserAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B4;
+        if (x22 == 0) goto B4;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -1320,11 +1317,10 @@ class UserAccountManager
 
     public void SendParam()
     {
-        if (w8 == 0) goto B2;
-        return;
-
-    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         ACUtility.SendStatus(/* … */);
+
+    B5:
         return;
     }
 
@@ -1449,19 +1445,18 @@ class UserAccountManager
 
     public UniTask<APICore<RuleAgreementRequest, SuiteUserCommonResponse>> UserRuleAgreementAsync(AgreementRuleType[] ruleTypes)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
         CallConstructor<Service.RuleAgreementService>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B4;
-        Service.RuleAgreementService.PutUserRuleAgreementsAsync(/* … */);
-        return Result();
+        if (x23 == 0) goto B4;
+        TailCall(Sekai.Service.RuleAgreementService.PutUserRuleAgreementsAsync);
 
     B4:
         UnresolvedCall();
@@ -1505,8 +1500,6 @@ class UserAccountManager
     {
         if (x8 == 0) goto B3;
         if (x8 == 0) goto B3;
-        // cmp w8, #0
-        return Result();
 
     B3:
         return Result();

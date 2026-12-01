@@ -5,7 +5,7 @@ class TrolleyBindingSetup
 {
     static TrolleyBindingSetup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -17,7 +17,7 @@ class TrolleyBindingSetup
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -64,11 +64,11 @@ class TrolleyBindingSetup
         _ = UnityEngine.Object.name;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        goto B13;
+        goto B106;
 
     B10:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B106;
 
     B11:
         if (x0 == 0) goto B66;
@@ -76,27 +76,27 @@ class TrolleyBindingSetup
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B14;
 
-    B13:
+    B106:
         LivePerformance.CinemachineDollyCartTrack.SetDollyCart(/* … */);
 
     B14:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B73;
-        if (x9 == 0) goto B19;
+        if (x9 == 0) goto B108;
 
     B17:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B20;
         if (ArmCondition.NE) goto B17;
 
-    B19:
+    B108:
         UnresolvedCall();
-        goto B21;
+        goto B109;
 
     B20:
 
-    B21:
-        CallIndirect(x8);
+    B109:
+        CallIndirect(x9);
         goto B23;
 
     B22:
@@ -205,7 +205,7 @@ class TrolleyBindingSetup
 
     B66:
         System.String.op_Equality(/* … */);
-        if (w0 != 0) goto B13;
+        if (w0 != 0) goto B106;
         goto B14;
 
     B68:
@@ -227,29 +227,29 @@ class TrolleyBindingSetup
 
     B73:
         UnresolvedCall();
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
+        goto B110;
 
-    B92:
+    B110:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B105;
+        if (ArmCondition.NE) goto B113;
         UnresolvedCall();
         UnresolvedCall();
 
@@ -272,15 +272,15 @@ class TrolleyBindingSetup
         CallIndirect(x8);
 
     B102:
-        if (x0 != 0) goto B104;
+        if (x0 != 0) goto B112;
 
     B103:
         return;
 
-    B104:
+    B112:
         UnresolvedCall();
 
-    B105:
+    B113:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -288,7 +288,7 @@ class TrolleyBindingSetup
 
     private void Initialize()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -338,22 +338,24 @@ class TrolleyBindingSetup
         if (x20 == 0) goto B64;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B64;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B86;
 
     B10:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B88;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B86:
         UnresolvedCall();
-        goto B14;
+        CallIndirect(x9);
+        if (x0 != 0) goto B15;
+        goto B58;
 
-    B13:
-
-    B14:
-        CallIndirect(x8);
+    B88:
+        CallIndirect(x9);
         if (x0 == 0) goto B58;
+
+    B15:
         goto B17;
 
     B16:
@@ -376,7 +378,7 @@ class TrolleyBindingSetup
     B23:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B48;
-        if (x20 == 0) goto B61;
+        if (x20 == 0) goto B60;
         if (x9 == 0) goto B29;
 
     B27:
@@ -395,7 +397,7 @@ class TrolleyBindingSetup
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B59;
-        if (x20 == 0) goto B60;
+        if (x20 == 0) goto B61;
         if (x8 == 0) goto B37;
         // cmp w12, w10
         if (ArmCondition.HS) goto B38;
@@ -489,31 +491,31 @@ class TrolleyBindingSetup
 
     B65:
         UnresolvedCall();
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
-        goto B80;
+        goto B89;
+        goto B89;
+        goto B89;
+        goto B89;
+        goto B89;
+        goto B89;
+        goto B89;
+        goto B89;
+        goto B89;
+        goto B89;
+        goto B89;
+        goto B89;
+        goto B89;
+        goto B89;
+        goto B89;
 
-    B80:
+    B89:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B84;
+        if (ArmCondition.NE) goto B91;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B49;
         goto B56;
 
-    B84:
+    B91:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -555,10 +557,10 @@ class TrolleyBindingSetup
         if (ArmCondition.LO) goto B66;
         // cmp x9, x8
         if (ArmCondition.NE) goto B66;
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B69;
         UnresolvedCall();
 
-    B12:
+    B69:
         Core.Streaming.StreamingLivePerformanceController.GetTimelineTrack<object>(/* … */);
         if (w8 != 0) goto B14;
         UnresolvedCall();
@@ -693,7 +695,7 @@ class TrolleyBindingSetup
 
     private void Update()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:

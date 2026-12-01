@@ -62,12 +62,12 @@ class StoryUtility
     B8:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B53:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -78,12 +78,12 @@ class StoryUtility
         UnresolvedCall();
 
     B15:
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B54:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -96,12 +96,12 @@ class StoryUtility
         if (x8 == 0) goto B35;
         // cmp x24, x8
         if (ArmCondition.GE) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
         goto B28;
 
-    B26:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B27:
@@ -146,26 +146,26 @@ class StoryUtility
 
     B40:
         UnresolvedCall();
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
-        goto B49;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
 
-    B49:
+    B56:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B52;
+        if (ArmCondition.NE) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B33;
         UnresolvedCall();
 
-    B52:
+    B59:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -173,24 +173,42 @@ class StoryUtility
 
     public static string GetKeyStoryLabelName(UnitType unitType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B5;
-        TailJumpIndirect(x10);
-        return Result();
+    B10:
+        // cmp w19, #3
+        if (ArmCondition.LE) goto B15;
+        // cmp w19, #4
+        if (ArmCondition.EQ) goto B18;
+        // cmp w19, #5
+        if (ArmCondition.EQ) goto B19;
+        // cmp w19, #6
+        if (ArmCondition.NE) goto B22;
+        goto B21;
 
-    B5:
-        return Result();
-        return Result();
-        return Result();
-        return Result();
+    B15:
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B20;
+        // cmp w19, #3
+        if (ArmCondition.NE) goto B22;
+        goto B21;
+
+    B18:
+        goto B21;
+
+    B19:
+        goto B21;
+
+    B20:
+
+    B21:
+
+    B22:
         return Result();
     }
 
@@ -230,12 +248,12 @@ class StoryUtility
     B13:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B61:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -346,7 +364,7 @@ class StoryUtility
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B18;
+        if (x19 == 0) goto B16;
         if (x9 == 0) goto B7;
 
     B5:
@@ -371,19 +389,52 @@ class StoryUtility
 
     B13:
         UnresolvedCall();
-        goto B15;
+        goto B20;
 
     B14:
 
-    B15:
+    B20:
         CallIndirect(x8);
-        if (w8 != 0) goto B17;
+        if (w8 == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
+
+    B22:
+        if (w8 == 0) goto B30;
+
+    B23:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        System.Int64.Equals(/* … */);
+        if (w0 == 0) goto B26;
+        System.Int64.Equals(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B31;
+        return Result();
+
+    B26:
+        // cmp x21, x20
+        if (ArmCondition.GE) goto B32;
+        return Result();
+
+    B28:
         UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B22;
 
-    B17:
-        TailCall(Sekai.TimeUtility.IsWithinCurrentTime);
+    B29:
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
 
-    B18:
+    B30:
+        UnresolvedCall();
+        goto B23;
+
+    B31:
+        // cmp x8, x21
+        return Result();
+
+    B32:
+        // cmp x8, x21
+        return Result();
+
+    B16:
         UnresolvedCall();
     }
 
@@ -394,12 +445,44 @@ class StoryUtility
 
     B2:
         if (x19 == 0) goto B6;
-        if (w8 == 0) goto B5;
-        TailCall(Sekai.TimeUtility.IsWithinCurrentTime);
+        if (w8 == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
 
-    B5:
+    B9:
+        if (w8 == 0) goto B17;
+
+    B10:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        System.Int64.Equals(/* … */);
+        if (w0 == 0) goto B13;
+        System.Int64.Equals(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B18;
+        return Result();
+
+    B13:
+        // cmp x19, x20
+        if (ArmCondition.GE) goto B19;
+        return Result();
+
+    B15:
         UnresolvedCall();
-        TailCall(Sekai.TimeUtility.IsWithinCurrentTime);
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+
+    B17:
+        UnresolvedCall();
+        goto B10;
+
+    B18:
+        // cmp x8, x19
+        return Result();
+
+    B19:
+        // cmp x8, x19
+        return Result();
 
     B6:
         UnresolvedCall();
@@ -415,21 +498,12 @@ class StoryUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
         ReleaseConditionUtility.IsClear(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
-        if (x19 != 0) goto B11;
-        goto B29;
-
-    B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+        StoryUtility.IsLimitedTimeReleaseEpisode(/* … */);
+        if (w0 == 0) goto B16;
 
     B8:
         if (x19 == 0) goto B29;
-        if (w8 == 0) goto B22;
-        TimeUtility.IsWithinCurrentTime(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B23;
-
-    B11:
         if (x20 == 0) goto B29;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B17;
@@ -444,32 +518,8 @@ class StoryUtility
     B17:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B28;
-        if ((w8 & (1UL << 0)) == 0) goto B24;
-        if (w8 == 0) goto B25;
-
-    B20:
-        TimeUtility.IsWithinCurrentTime(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B26;
-        goto B28;
-
-    B22:
-        UnresolvedCall();
-        TimeUtility.IsWithinCurrentTime(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
-
-    B23:
-        return Result();
-
-    B24:
-        UnresolvedCall();
-        if (w8 != 0) goto B20;
-
-    B25:
-        UnresolvedCall();
-        TimeUtility.IsWithinCurrentTime(/* … */);
+        StoryUtility.IsLimitedTimeReleaseEpisode(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B28;
-
-    B26:
         if (x0 == 0) goto B29;
         _ = UserEpisodeStatus.Status;
         if (w0 == 0) goto B16;

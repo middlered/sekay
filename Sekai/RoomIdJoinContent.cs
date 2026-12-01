@@ -144,10 +144,10 @@ class RoomIdJoinContent
 
     private void OnFailed(ErrorReason errorReason)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -226,11 +226,6 @@ class RoomIdJoinContent
         CallConstructor<MultiLive.MultiLivePrivateRoomJoiner>(/* … */);
         goto B23;
 
-    B6:
-        UnresolvedCall();
-        CallConstructor<SuperVirtualLive.VirtualLivePrivateRoomJoiner>(/* … */);
-        goto B23;
-
     B7:
         UnresolvedCall();
         CallConstructor<CheerfulCarnival.CheerfulCarnivalPrivateRoomJoiner>(/* … */);
@@ -240,6 +235,11 @@ class RoomIdJoinContent
     B9:
         if (x20 != 0) goto B15;
         goto B37;
+
+    B6:
+        UnresolvedCall();
+        CallConstructor<SuperVirtualLive.VirtualLivePrivateRoomJoiner>(/* … */);
+        goto B23;
 
     B11:
         UnresolvedCall();

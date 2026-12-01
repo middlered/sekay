@@ -47,10 +47,10 @@ class MysekaiBirthdayDeliveryViewData
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B6;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         UnityEngine.Debug.LogWarning(/* … */);
         return Result();
 
@@ -113,10 +113,10 @@ class MysekaiBirthdayDeliveryViewData
 
     public void UpdateMaterialQuantity(int materialQuantity)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -124,10 +124,11 @@ class MysekaiBirthdayDeliveryViewData
     {
         if (x1 == 0) goto B7;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B8;
 
-    B3:
-        if (w8 == 0) goto B6;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (x9 == 0) goto B7;
 
     B6:
@@ -164,10 +165,10 @@ class MysekaiBirthdayDeliveryViewData
 
     public int get_BirthdayDeliveryId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -184,10 +185,10 @@ class MysekaiBirthdayDeliveryViewData
 
     public int get_CharacterUnitId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -198,10 +199,10 @@ class MysekaiBirthdayDeliveryViewData
 
     public int get_MaterialItemId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -157,7 +157,7 @@ class HeaderUtility
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B66;
 
     B9:
         return;
@@ -167,89 +167,148 @@ class HeaderUtility
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
 
-    B11:
+    B66:
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B69;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B21;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B72;
+        if (x20 == 0) goto B65;
+        ScreenLayerHeader.ShowScreen(/* … */);
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B71;
+        goto B72;
+
+    B69:
         // cmp w8, #3
-        if (ArmCondition.HI) goto B24;
-        TailJumpIndirect(x10);
-        if (x20 == 0) goto B65;
-        ScreenLayerHeader.ShowScreen(/* … */);
-        // cmp w8, #5
-        if (ArmCondition.NE) goto B18;
-        goto B24;
-        if (x20 == 0) goto B65;
-        ScreenLayerHeader.ShowScreen(/* … */);
-        // cmp w8, #5
-        if (ArmCondition.EQ) goto B24;
-
-    B18:
-        ScreenLayerHeader.SetActivePlayerInfoHeader(/* … */);
-        goto B24;
-        if (x20 == 0) goto B65;
-        goto B23;
-        if (x20 == 0) goto B65;
-
-    B23:
-        ScreenLayerHeader.HideScreen(/* … */);
-
-    B24:
+        if (ArmCondition.EQ) goto B79;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B37;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B72;
         if (x20 == 0) goto B65;
-        goto B30;
+        goto B80;
+
+    B21:
+        if (x20 == 0) goto B65;
+        ScreenLayerHeader.ShowScreen(/* … */);
+        // cmp w8, #5
+        if (ArmCondition.EQ) goto B72;
+
+    B71:
+        ScreenLayerHeader.SetActivePlayerInfoHeader(/* … */);
+
+    B72:
+        // cmp w8, #2
+        if (ArmCondition.LE) goto B81;
+
+    B73:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B32;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B34;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B83;
+        if (x20 == 0) goto B65;
+        ScreenLayerHeader.HeaderSwap(/* … */);
+        // cmp w8, #2
+        if (ArmCondition.LE) goto B84;
+        goto B87;
+
+    B79:
         if (x20 == 0) goto B65;
 
-    B30:
-        ScreenLayerHeader.ShowCurrentHeaderType(/* … */);
-        // cmp w8, #3
-        if (ArmCondition.LS) goto B38;
-        goto B51;
+    B80:
+        ScreenLayerHeader.HideScreen(/* … */);
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B73;
+
+    B81:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B44;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B83;
+        if (x20 == 0) goto B65;
+        goto B86;
+
+    B32:
         if (x20 == 0) goto B65;
         goto B36;
+
+    B34:
         if (x20 == 0) goto B65;
 
     B36:
         ScreenLayerHeader.HidePlayerInfo(/* … */);
 
-    B37:
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B51;
+    B83:
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B87;
 
-    B38:
-        TailJumpIndirect(x10);
+    B84:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B41;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B90;
         if (x20 == 0) goto B65;
         goto B43;
+
+    B41:
         if (x20 == 0) goto B65;
 
     B43:
         ScreenLayerHeader.ShowBackUIScreen(/* … */);
-        goto B52;
-        if (x20 == 0) goto B65;
-        goto B48;
+        goto B93;
+
+    B44:
         if (x20 == 0) goto B65;
 
-    B48:
+    B86:
+        ScreenLayerHeader.ShowCurrentHeaderType(/* … */);
+        // cmp w8, #2
+        if (ArmCondition.LE) goto B84;
+
+    B87:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B46;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B90;
+        if (x20 == 0) goto B65;
+        goto B92;
+
+    B90:
+        if (x20 != 0) goto B93;
+        goto B65;
+
+    B46:
+        if (x20 == 0) goto B65;
+
+    B92:
         ScreenLayerHeader.HideBackUIScreen(/* … */);
-        goto B52;
-        if (x20 == 0) goto B65;
-        ScreenLayerHeader.HeaderSwap(/* … */);
-        // cmp w8, #3
-        if (ArmCondition.LS) goto B38;
 
-    B51:
-        if (x20 == 0) goto B65;
-
-    B52:
+    B93:
         ScreenLayerHeader.set_EnableBackUIScreen(/* … */);
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B60;
-        TailJumpIndirect(x10);
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B97;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B55;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B60;
         goto B56;
+
+    B97:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B58;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B60;
+        goto B59;
+
+    B55:
 
     B56:
         ScreenLayerHeader.ShowScreenName(/* … */);
         goto B60;
-        goto B59;
+
+    B58:
 
     B59:
         ScreenLayerHeader.HideScreenName(/* … */);

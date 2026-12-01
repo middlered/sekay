@@ -5,10 +5,10 @@ class UIPartsCharacterSelectorCell.ViewData
 {
     public ViewData(int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.UI.UIPartsSelectorCellBase.ViewDataBase<object>..ctor);
     }
 
@@ -29,13 +29,14 @@ class UIPartsCharacterSelectorCell.ViewData
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B4:
+    B14:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
@@ -43,7 +44,7 @@ class UIPartsCharacterSelectorCell.ViewData
     B8:
         return Result();
 
-    B9:
+    B15:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -52,13 +53,12 @@ class UIPartsCharacterSelectorCell.ViewData
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B13:
+    B16:
         UnresolvedCall();
         // cmp w19, #1
-        // ccmp w8, #0, #4, eq
         return Result();
     }
 

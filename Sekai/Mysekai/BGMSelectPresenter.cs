@@ -57,12 +57,12 @@ class BGMSelectPresenter
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -96,20 +96,20 @@ class BGMSelectPresenter
 
     B23:
         UnresolvedCall();
-        goto B26;
-        goto B26;
-        goto B26;
+        goto B32;
+        goto B32;
+        goto B32;
 
-    B26:
+    B32:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B29;
+        if (ArmCondition.NE) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B19;
         UnresolvedCall();
 
-    B29:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -255,14 +255,14 @@ class BGMSelectPresenter
 
     public UniTask ExecuteMysekaiMusicPlaySetApiIfNeeded()
     {
-        // Async MoveNext: 1536 bytes, 97 blocks, 44 conditional branches.
+        // Async MoveNext: 1496 bytes, 94 blocks, 41 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiBGMSelectUtility.ExecuteMysekaiMusicPlayEjectApiIfNeeded x1
         // Async call: Sekai.Mysekai.MysekaiBGMSelectUtility.ExecuteMysekaiMusicPlaySetApiIfNeeded x1
-        // Generated implementations: 2, 1548 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1508 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -390,23 +390,23 @@ class BGMSelectPresenter
 
     B46:
         UnresolvedCall();
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
 
-    B53:
+    B58:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B60;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B32;
         goto B39;
 
-    B57:
+    B60:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -450,7 +450,7 @@ class BGMSelectPresenter
 
     private static bool IsCharacterExist(MysekaiMusicRecordModel musicRecordModel, BGMFilterData filterData)
     {
-        // Generated implementations: 5, 172 bytes total.
+        // Generated implementations: 5, 160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -524,64 +524,76 @@ class BGMSelectPresenter
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B46;
-        if (w8 == 0) goto B31;
-        if (w8 == 0) goto B25;
-        if (x21 != 0) goto B29;
-        goto B26;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B31;
+        if (w8 == 0) goto B51;
+        if (x1 == 0) goto B26;
 
-    B25:
+    B49:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B31;
+
+    B50:
+        return Result();
+
+    B51:
         UnresolvedCall();
-        if (x21 != 0) goto B29;
+        if (x1 != 0) goto B49;
 
     B26:
-        if (w9 != 0) goto B28;
+        if (w9 != 0) goto B52;
         UnresolvedCall();
 
-    B28:
+    B52:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B29:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B31;
-        return Result();
+        if ((w0 & (1UL << 0)) != 0) goto B50;
 
     B31:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B33;
+        if ((w0 & (1UL << 0)) == 0) goto B53;
         return Result();
 
-    B33:
-        if (w8 != 0) goto B35;
+    B53:
+        if (w8 == 0) goto B56;
+        if (x1 != 0) goto B58;
+        goto B36;
+
+    B56:
+        UnresolvedCall();
+        if (x1 != 0) goto B58;
+
+    B36:
+        if (w9 != 0) goto B57;
         UnresolvedCall();
 
-    B35:
-        if (x21 != 0) goto B39;
-        if (w9 != 0) goto B38;
-        UnresolvedCall();
-
-    B38:
+    B57:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B39:
+    B58:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B41;
+        if (w8 == 0) goto B61;
+        if (x1 != 0) goto B63;
+        goto B42;
+
+    B61:
+        UnresolvedCall();
+        if (x1 != 0) goto B63;
+
+    B42:
+        if (w9 != 0) goto B62;
         UnresolvedCall();
 
-    B41:
-        if (x21 != 0) goto B45;
-        if (w9 != 0) goto B44;
-        UnresolvedCall();
-
-    B44:
+    B62:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B45:
+    B63:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
@@ -623,21 +635,22 @@ class BGMSelectPresenter
     B12:
 
     B13:
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
-        goto B18;
+        goto B30;
 
-    B16:
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+    B29:
+        if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B17:
         UnresolvedCall();
 
-    B18:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
 
     B19:
         // cmp w21, #5
@@ -667,7 +680,7 @@ class BGMSelectPresenter
 
     private bool IsTabFilterExist(CategoryTabType categoryTabType, MysekaiMusicRecordModel data)
     {
-        // Generated implementations: 2, 124 bytes total.
+        // Generated implementations: 2, 120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -751,20 +764,26 @@ class BGMSelectPresenter
         if (x8 == 0) goto B43;
         if (x0 == 0) goto B43;
         _ = MasterMusicAllModel.MusicVocals;
-        if (w8 != 0) goto B37;
+        if (w9 == 0) goto B48;
+        if (x1 == 0) goto B49;
+
+    B46:
+        System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B14;
+        goto B17;
+
+    B48:
+        UnresolvedCall();
+        if (x1 != 0) goto B46;
+
+    B49:
+        if (w10 != 0) goto B51;
         UnresolvedCall();
 
-    B37:
-        if (x20 != 0) goto B41;
-        if (w9 != 0) goto B40;
-        UnresolvedCall();
-
-    B40:
+    B51:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B41:
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
         goto B17;
@@ -805,14 +824,14 @@ class BGMSelectPresenter
         UnresolvedCall();
         if (x8 == 0) goto B17;
         Mysekai.MysekaiBGMSelectUtility.GetDefaultSelectedData(/* … */);
-        if ((w20 & (1UL << 0)) != 0) goto B12;
-        if (x0 == 0) goto B17;
-        goto B14;
+        if ((w20 & (1UL << 0)) == 0) goto B10;
+        if (x0 != 0) goto B22;
+        goto B17;
 
-    B12:
+    B10:
         if (x0 == 0) goto B17;
 
-    B14:
+    B22:
         UnresolvedCall();
         if (x0 == 0) goto B17;
         UnresolvedCall();
@@ -871,12 +890,12 @@ class BGMSelectPresenter
 
     B13:
         _ = MusicViewDataBase.MusicId;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -892,7 +911,7 @@ class BGMSelectPresenter
         UnresolvedCall();
         // cmp w22, w21
         if (ArmCondition.NE) goto B24;
-        if (w8 == 0) goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
         if (x0 == 0) goto B32;
         UnresolvedCall();
 
@@ -910,10 +929,10 @@ class BGMSelectPresenter
         return;
 
     B29:
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B31:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -935,26 +954,26 @@ class BGMSelectPresenter
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
 
-    B7:
+    B14:
         return;
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B14;
 
     B9:
         if (x19 == 0) goto B11;
@@ -984,7 +1003,8 @@ class BGMSelectPresenter
         Mysekai.BGMSelectPresenter.UpdateSettingBGMData(/* … */);
         Mysekai.BGMSelectPresenter.SetupBGMPlayerView(/* … */);
         if (x8 == 0) goto B8;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
         TailCall(Sekai.Mysekai.MysekaiBGMPlayerView.SetPlaying);
@@ -1098,14 +1118,14 @@ class BGMSelectPresenter
 
     public UniTask PlayOutAsync(CancellationToken token)
     {
-        // Async MoveNext: 1648 bytes, 113 blocks, 50 conditional branches.
+        // Async MoveNext: 1568 bytes, 107 blocks, 44 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiBGMPlayerView.PlayOutAsync x1
         // Async call: Sekai.Mysekai.MysekaiBGMPlayerView.PlayPauseAsync x1
-        // Generated implementations: 2, 1660 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1580 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1312,7 +1332,8 @@ class BGMSelectPresenter
     {
         Mysekai.BGMSelectPresenter.SetupBGMPlayerView(/* … */);
         if (x8 == 0) goto B7;
-        if (w9 == 0) goto B6;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B6;
         if ((w9 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         if (x8 == 0) goto B7;
@@ -1354,7 +1375,8 @@ class BGMSelectPresenter
 
     B7:
         if (x8 == 0) goto B32;
-        if (w9 == 0) goto B12;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B12;
         if (x9 == 0) goto B12;
         if (x10 == 0) goto B12;
         // cmp w9, w10
@@ -1384,11 +1406,11 @@ class BGMSelectPresenter
 
     B21:
         if (x9 == 0) goto B32;
-        if (x8 == 0) goto B24;
+        if (x8 == 0) goto B34;
         // cmp x10, x9
         Mysekai.BGMSelectPresenter.PlayBgm(/* … */);
 
-    B24:
+    B34:
         Extensions.CancellationTokenSourceExtensions.SafeCreate(/* … */);
         if (x8 == 0) goto B32;
         if (x0 == 0) goto B32;
@@ -1401,10 +1423,10 @@ class BGMSelectPresenter
         Extensions.CancellationTokenSourceExtensions.SafeCreate(/* … */);
         if (x0 == 0) goto B32;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B31:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1470,12 +1492,13 @@ class BGMSelectPresenter
         if (x21 == 0) goto B14;
         // cmp x9, x8
         if (ArmCondition.NE) goto B14;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
@@ -1497,7 +1520,7 @@ class BGMSelectPresenter
 
     private List<MysekaiMusicRecordModel> SortDisplayDataList(List<MysekaiMusicRecordModel> cellDatas, MusicVideoSortKey musicSelectSortType)
     {
-        // Generated implementations: 6, 168 bytes total.
+        // Generated implementations: 6, 148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1517,18 +1540,18 @@ class BGMSelectPresenter
 
     B2:
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B8;
-        // cmp w20, #1
         if (ArmCondition.EQ) goto B11;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B8;
         if (w20 != 0) goto B49;
+        if (w8 == 0) goto B39;
+        if (x20 != 0) goto B52;
+        goto B40;
+
+    B8:
         if (w8 == 0) goto B14;
         if (x20 != 0) goto B18;
         goto B15;
-
-    B8:
-        if (w8 == 0) goto B21;
-        if (x20 != 0) goto B25;
-        goto B22;
 
     B11:
         if (w8 == 0) goto B28;
@@ -1550,28 +1573,22 @@ class BGMSelectPresenter
 
     B18:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B35;
+        if (w8 == 0) goto B21;
         if (x20 != 0) goto B48;
-        goto B36;
+        goto B22;
 
     B21:
         UnresolvedCall();
-        if (x20 != 0) goto B25;
+        if (x20 != 0) goto B48;
 
     B22:
-        if (w9 != 0) goto B24;
+        if (w9 != 0) goto B50;
         UnresolvedCall();
 
-    B24:
+    B50:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B25:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B39;
-        if (x20 != 0) goto B48;
-        goto B40;
+        goto B47;
 
     B28:
         UnresolvedCall();
@@ -1588,9 +1605,9 @@ class BGMSelectPresenter
 
     B32:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B43;
+        if (w8 == 0) goto B35;
         if (x20 != 0) goto B48;
-        goto B44;
+        goto B36;
 
     B35:
         UnresolvedCall();
@@ -1607,16 +1624,22 @@ class BGMSelectPresenter
 
     B39:
         UnresolvedCall();
-        if (x20 != 0) goto B48;
+        if (x20 != 0) goto B52;
 
     B40:
-        if (w9 != 0) goto B42;
+        if (w9 != 0) goto B51;
         UnresolvedCall();
 
-    B42:
+    B51:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B47;
+        UnresolvedCall();
+
+    B52:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B43;
+        if (x20 != 0) goto B48;
+        goto B44;
 
     B43:
         UnresolvedCall();
@@ -1643,21 +1666,23 @@ class BGMSelectPresenter
     private void SwitchBGMStatus()
     {
         if (x0 == 0) goto B10;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B12;
         // cmp x1, x10
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B12;
         UnresolvedCall();
         Mysekai.BGMSelectPresenter.UpdateBGMStatus(/* … */);
         if (x8 != 0) goto B8;
         goto B10;
 
-    B5:
+    B12:
+        if ((w9 & (1UL << 0)) == 0) goto B14;
         UnresolvedCall();
         Mysekai.BGMSelectPresenter.UpdateBGMStatus(/* … */);
         if (x8 != 0) goto B8;
         goto B10;
 
-    B7:
+    B14:
         UnresolvedCall();
         Mysekai.BGMSelectPresenter.UpdateBGMStatus(/* … */);
         if (x8 == 0) goto B10;
@@ -1682,8 +1707,8 @@ class BGMSelectPresenter
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         AssetManager.DisposeImmediate(/* … */);
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B5:
         if (w8 == 0) goto B10;
@@ -1694,9 +1719,9 @@ class BGMSelectPresenter
     B7:
         TailCall(Sekai.LruAssetCache<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear);
 
-    B8:
+    B13:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B9:
         UnresolvedCall();
@@ -1714,13 +1739,14 @@ class BGMSelectPresenter
     {
         if (x8 == 0) goto B11;
         Extensions.CancellationTokenSourceExtensions.SafeCreate(/* … */);
-        if (w21 == 0) goto B6;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B6;
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         _ = System.Threading.CancellationTokenSource.Token;
         if (x20 == 0) goto B11;
         Mysekai.MysekaiBGMPlayerView.PlayResumeAsync(/* … */);
-        goto B10;
+        goto B14;
 
     B6:
         if (x8 == 0) goto B11;
@@ -1729,7 +1755,7 @@ class BGMSelectPresenter
         if (x20 == 0) goto B11;
         Mysekai.MysekaiBGMPlayerView.PlayPauseAsync(/* … */);
 
-    B10:
+    B14:
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         Mysekai.BGMSelectPresenter.UpdateSettingBGMData(/* … */);
         TailCall(Sekai.Mysekai.BGMSelectPresenter.SetupBGMPlayerView);
@@ -1792,7 +1818,7 @@ class BGMSelectPresenter
 
     private void UpdateHighlightedCellData(bool changeCategory = false)
     {
-        // Generated implementations: 2, 160 bytes total.
+        // Generated implementations: 2, 156 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1905,9 +1931,9 @@ class BGMSelectPresenter
         if (x0 == 0) goto B63;
         if (x8 == 0) goto B27;
         if (x8 == 0) goto B27;
-        if (x0 == 0) goto B64;
-        _ = MasterMusicAllModel.Id;
         if (x0 == 0) goto B65;
+        _ = MasterMusicAllModel.Id;
+        if (x0 == 0) goto B64;
         _ = MasterMusicAllModel.Id;
         // cmp w23, w0
         if (ArmCondition.NE) goto B27;
@@ -2070,7 +2096,7 @@ class BGMSelectPresenter
         goto B17;
 
     B15:
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B49;
         // cmp w8, w21
         if (x20 == 0) goto B35;
 
@@ -2108,8 +2134,8 @@ class BGMSelectPresenter
     B31:
         CallIndirect(x8);
         if (x8 == 0) goto B46;
-        if (w8 != 0) goto B15;
-        if (x0 == 0) goto B49;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if (x0 == 0) goto B48;
         if (x20 != 0) goto B17;
 
     B35:
@@ -2159,22 +2185,22 @@ class BGMSelectPresenter
 
     B51:
         UnresolvedCall();
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
 
-    B57:
+    B63:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B61;
+        if (ArmCondition.NE) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B37;
         goto B44;
 
-    B61:
+    B65:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

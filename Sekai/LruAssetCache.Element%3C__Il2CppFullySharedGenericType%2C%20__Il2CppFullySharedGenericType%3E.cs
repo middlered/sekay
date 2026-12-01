@@ -54,7 +54,7 @@ class LruAssetCache.Element<__Il2CppFullySharedGenericType, __Il2CppFullySharedG
     public void IncrementReference()
     {
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if (w8 != 0) goto B6;
         LruAssetCache.Element<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.RemoveFromPendingUnloadList(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B4;
@@ -64,7 +64,7 @@ class LruAssetCache.Element<__Il2CppFullySharedGenericType, __Il2CppFullySharedG
         LruAssetCache.Element<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.UpdateLoad(/* … */);
         Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
 
-    B3:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -95,8 +95,8 @@ class LruAssetCache.Element<__Il2CppFullySharedGenericType, __Il2CppFullySharedG
         UnresolvedCall();
         // cmp x21, x20
         // ccmp x24, x20, #0, eq
-        // cmp x22, #0
-        // ccmp x23, #0, #0, eq
+        // cmp x23, #0
+        // ccmp x22, #0, #0, eq
         if (ArmCondition.NE) goto B6;
         if ((w8 & (1UL << 0)) != 0) goto B6;
         // cmp x21, x20
@@ -110,12 +110,12 @@ class LruAssetCache.Element<__Il2CppFullySharedGenericType, __Il2CppFullySharedG
         // cmp x24, x20
         if (ArmCondition.EQ) goto B13;
 
-    B8:
-        if (x22 != 0) goto B15;
-
     B9:
-        if (x23 != 0) goto B17;
-        goto B19;
+        if (x23 != 0) goto B15;
+
+    B8:
+        if (x22 != 0) goto B17;
+        goto B29;
 
     B11:
         UnresolvedCall();
@@ -123,14 +123,14 @@ class LruAssetCache.Element<__Il2CppFullySharedGenericType, __Il2CppFullySharedG
         if (x21 == 0) goto B21;
         UnresolvedCall();
         // cmp x24, x20
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B9;
 
     B13:
         UnresolvedCall();
         UnresolvedCall();
         if (x21 == 0) goto B21;
         UnresolvedCall();
-        if (x22 == 0) goto B9;
+        if (x23 == 0) goto B8;
 
     B15:
         UnresolvedCall();
@@ -139,7 +139,7 @@ class LruAssetCache.Element<__Il2CppFullySharedGenericType, __Il2CppFullySharedG
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B19;
+        if (x22 == 0) goto B29;
 
     B17:
         UnresolvedCall();
@@ -149,7 +149,7 @@ class LruAssetCache.Element<__Il2CppFullySharedGenericType, __Il2CppFullySharedG
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -184,17 +184,15 @@ class LruAssetCache.Element<__Il2CppFullySharedGenericType, __Il2CppFullySharedG
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B11;
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B8;
+        goto B16;
 
     B6:
         if (x0 == 0) goto B11;
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
 
-    B8:
+    B16:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B11;

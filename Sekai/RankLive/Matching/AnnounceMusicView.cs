@@ -10,9 +10,10 @@ class AnnounceMusicView
 
     public UniTask SetupViewAsync(AnnounceMusicView.ViewData viewData, CancellationToken ctx)
     {
-        // Async MoveNext: 1772 bytes, 91 blocks, 32 conditional branches.
+        // Async MoveNext: 1608 bytes, 85 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ColorUtility.GetDifficultyColor x1
+        // Async call: Sekai.RankLive.Matching.ParticleColorController.SetColor x1
         // Async call: Sekai.UI.CustomImage.SetActive x1
         // Async call: Sekai.UI.CustomTextMesh.SetText x2
         // Async call: Sekai.UI.UITextureLoader.LoadAsync x2
@@ -21,14 +22,11 @@ class AnnounceMusicView
         // Async call: System.Action..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Canvas.set_sortingOrder x1
-        // Async call: UnityEngine.ParticleSystem.get_main x1
-        // Async call: UnityEngine.ParticleSystem.MainModule.set_startColor x1
-        // Async call: UnityEngine.ParticleSystem.MinMaxGradient.op_Implicit x1
-        // Generated implementations: 3, 2108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1944 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

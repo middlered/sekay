@@ -48,7 +48,7 @@ class AreaShopResultSubWindowDialog
         UnityEngine.UI.RawImage.set_texture(/* … */);
         // cmp w21, #1
         if (ArmCondition.EQ) goto B10;
-        if (w21 != 0) goto B20;
+        if (w21 != 0) goto B24;
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
         if (w8 != 0) goto B9;
@@ -80,8 +80,8 @@ class AreaShopResultSubWindowDialog
         if (x20 == 0) goto B23;
         CallIndirect(x9);
 
-    B20:
-        if (w8 != 0) goto B22;
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         DialogBase.Open(/* … */);
 
     B22:

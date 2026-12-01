@@ -93,13 +93,13 @@ class BirthdayPartySiteData
 
     public void AddDropItem(MysekaiDropItemModel itemModel, bool isSynchronized)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B6;
-        if (w21 == 0) goto B7;
-        if (x0 != 0) goto B8;
+    B11:
+        if (x1 == 0) goto B6;
+        if (w20 == 0) goto B7;
+        if (x0 != 0) goto B13;
 
     B5:
         UnresolvedCall();
@@ -110,7 +110,7 @@ class BirthdayPartySiteData
     B7:
         if (x0 == 0) goto B5;
 
-    B8:
+    B13:
         TailCall(Unresolved);
     }
 
@@ -118,8 +118,8 @@ class BirthdayPartySiteData
     {
         // cmp w1, w8
         // cmp w8, #1
-        if (ArmCondition.LT) goto B14;
-        if (w8 == 0) goto B6;
+        if (ArmCondition.LT) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
         if (w8 == 0) goto B7;
 
     B3:
@@ -132,7 +132,7 @@ class BirthdayPartySiteData
         if (ArmCondition.NE) goto B11;
         goto B10;
 
-    B6:
+    B18:
         UnresolvedCall();
         if (w8 != 0) goto B3;
 
@@ -148,26 +148,26 @@ class BirthdayPartySiteData
 
     B10:
         // tst x8, #1
-        goto B13;
+        goto B19;
 
     B11:
-        goto B13;
+        goto B19;
 
     B12:
 
-    B13:
+    B19:
         // fcmp d0, d1
 
-    B14:
+    B20:
         return;
     }
 
     public void ChangeDropItemRangeData(float baseAngle)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.Mysekai.BirthdayPartySiteData.UpdateDropItemRangeData);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -344,10 +344,10 @@ class BirthdayPartySiteData
 
     public int get_BirthdayDeliveryId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

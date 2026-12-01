@@ -15,10 +15,10 @@ class MusicSelectListCellHighLightContents
 
     private float GetMarqueeTargetWidthOverwrite(RectTransform marqueeTarget)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -66,20 +66,20 @@ class MusicSelectListCellHighLightContents
 
     private void LoadMusicJacket(MysekaiMusicRecordModel data)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.UI.MusicSelectListCellHighLightContents.LoadMusicJacket);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void LoadMusicJacket(string assetBundleName, string fileName)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B12;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B11:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 == 0) goto B9;
@@ -92,11 +92,11 @@ class MusicSelectListCellHighLightContents
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B11;
 
-    B7:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -121,26 +121,26 @@ class MusicSelectListCellHighLightContents
         if (x0 == 0) goto B14;
         MusicViewDataBase.GetMasterReleaseCondition(/* … */);
         if (x0 == 0) goto B10;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         MasterDataManager.GetMasterReleaseCondition(/* … */);
         if (x0 == 0) goto B14;
         UnresolvedCall();
         CallConstructor<UI.UIPartsReleaseConditionsBalloon.ViewData>(/* … */);
-        if (x0 != 0) goto B13;
-        goto B14;
+        goto B19;
 
     B10:
         if (x0 == 0) goto B14;
         TailCall(Sekai.UI.UIPartsCommonBalloon.Hide);
 
-    B12:
+    B18:
         UnresolvedCall();
         CallConstructor<UI.UIPartsReleaseConditionsBalloon.ViewData>(/* … */);
-        if (x0 == 0) goto B14;
 
-    B13:
+    B19:
+        if (x0 == 0) goto B14;
         TailCall(Sekai.UI.UIPartsReleaseConditionsBalloon.Setup);
 
     B14:
@@ -332,10 +332,10 @@ class MusicSelectListCellHighLightContents
 
     B10:
         if (x8 == 0) goto B15;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         MusicUtility.GetVocalText(/* … */);
         if (x19 == 0) goto B15;
         TailJumpIndirect(x3);

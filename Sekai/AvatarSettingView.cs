@@ -10,7 +10,7 @@ class AvatarSettingView
 
     private void ChangeModel(VirtualLiveSettingPageBase page)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23,38 +23,12 @@ class AvatarSettingView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B10;
-        TailJumpIndirect(x10);
-        if (x20 == 0) goto B55;
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B55;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B55;
-        if (x8 == 0) goto B55;
-        if (x0 == 0) goto B55;
-        TailCall(Sekai.UIParts3DAvatarViewer.ChangeSkinColor);
-
-    B10:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x20 == 0) goto B55;
-        if (x0 == 0) goto B13;
-        UnresolvedCall();
-        if (x0 == 0) goto B57;
-
-    B13:
-        if (w8 == 0) goto B56;
-        UnresolvedCall();
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        CP.LogUtility.LogError(/* … */);
-
-    B17:
-        return;
+    B58:
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B61;
+        if (w8 == 0) goto B73;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x20 == 0) goto B55;
         // cmp w11, w10
         if (ArmCondition.LO) goto B55;
@@ -63,7 +37,7 @@ class AvatarSettingView
         if (x21 == 0) goto B17;
         VirtualLiveSettingSkinPage.IsOnlyDefault(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B17;
-        if (w8 == 0) goto B46;
+        if (w8 == 0) goto B79;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B50;
         // cmp w8, #1
@@ -76,6 +50,53 @@ class AvatarSettingView
         if (ArmCondition.NE) goto B55;
         if (x0 == 0) goto B55;
         TailCall(Sekai.UIParts3DAvatarViewer.ChangeConstume);
+
+    B61:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B31;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B10;
+        if (x20 == 0) goto B55;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B55;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B55;
+        if (x8 == 0) goto B78;
+        if (x0 == 0) goto B55;
+        UIParts3DAvatarViewer.PlayMotion(/* … */);
+
+    B17:
+        return;
+
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B55;
+        if (x0 == 0) goto B70;
+        UnresolvedCall();
+        if (x0 == 0) goto B57;
+
+    B70:
+        if (w8 == 0) goto B56;
+        UnresolvedCall();
+        if (w8 != 0) goto B72;
+        UnresolvedCall();
+
+    B72:
+        CP.LogUtility.LogError(/* … */);
+        return;
+
+    B73:
+        if (x20 == 0) goto B55;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B55;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B55;
+        if (x8 == 0) goto B55;
+        if (x0 == 0) goto B55;
+        TailCall(Sekai.UIParts3DAvatarViewer.ChangeSkinColor);
+
+    B31:
         if (x20 == 0) goto B55;
         // cmp w11, w10
         if (ArmCondition.LO) goto B55;
@@ -84,29 +105,12 @@ class AvatarSettingView
         if (x8 == 0) goto B55;
         if (x0 == 0) goto B55;
         TailCall(Sekai.UIParts3DAvatarViewer.ChangePenlight);
-        if (x20 == 0) goto B55;
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B55;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B55;
-        if (x8 == 0) goto B43;
-        if (x0 == 0) goto B55;
-        UIParts3DAvatarViewer.PlayMotion(/* … */);
-        return;
 
-    B43:
-        if (w8 != 0) goto B17;
+    B78:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         if (x0 == 0) goto B55;
         UIParts3DAvatarViewer.PlayIdle(/* … */);
         return;
-
-    B46:
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B55;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B55;
-        if (x0 == 0) goto B55;
-        TailCall(Sekai.UIParts3DAvatarViewer.ChangeCoordinate);
 
     B50:
         if (x0 == 0) goto B55;
@@ -117,6 +121,14 @@ class AvatarSettingView
         if (ArmCondition.NE) goto B55;
         if (x0 == 0) goto B55;
         TailCall(Sekai.UIParts3DAvatarViewer.ChangeAccessory);
+
+    B79:
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B55;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B55;
+        if (x0 == 0) goto B55;
+        TailCall(Sekai.UIParts3DAvatarViewer.ChangeCoordinate);
 
     B55:
         UnresolvedCall();
@@ -131,7 +143,7 @@ class AvatarSettingView
 
     private void CreateTab()
     {
-        // Generated implementations: 4, 360 bytes total.
+        // Generated implementations: 4, 348 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -197,12 +209,12 @@ class AvatarSettingView
     B15:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B143;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B143:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -351,12 +363,12 @@ class AvatarSettingView
     B64:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B89;
-        if ((w9 & (1UL << 0)) != 0) goto B68;
+        if ((w9 & (1UL << 0)) != 0) goto B144;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B69;
         goto B70;
 
-    B68:
+    B144:
         if ((w9 & (1UL << 0)) != 0) goto B70;
 
     B69:
@@ -365,12 +377,12 @@ class AvatarSettingView
     B70:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B73;
+        if ((w9 & (1UL << 0)) != 0) goto B145;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B74;
         goto B75;
 
-    B73:
+    B145:
         if ((w9 & (1UL << 0)) != 0) goto B75;
 
     B74:
@@ -380,12 +392,12 @@ class AvatarSettingView
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B109;
-        if ((w9 & (1UL << 0)) != 0) goto B79;
+        if ((w9 & (1UL << 0)) != 0) goto B146;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B80;
         goto B81;
 
-    B79:
+    B146:
         if ((w9 & (1UL << 0)) != 0) goto B81;
 
     B80:
@@ -396,12 +408,12 @@ class AvatarSettingView
         UnresolvedCall();
         if (x0 == 0) goto B110;
         CallIndirect(x9);
-        if ((w9 & (1UL << 0)) != 0) goto B85;
+        if ((w9 & (1UL << 0)) != 0) goto B147;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B86;
         goto B87;
 
-    B85:
+    B147:
         if ((w9 & (1UL << 0)) != 0) goto B87;
 
     B86:
@@ -424,12 +436,12 @@ class AvatarSettingView
     B92:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B105;
-        if ((w9 & (1UL << 0)) != 0) goto B96;
+        if ((w9 & (1UL << 0)) != 0) goto B148;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B97;
         goto B98;
 
-    B96:
+    B148:
         if ((w9 & (1UL << 0)) != 0) goto B98;
 
     B97:
@@ -438,12 +450,12 @@ class AvatarSettingView
     B98:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B101;
+        if ((w9 & (1UL << 0)) != 0) goto B149;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B102;
         goto B103;
 
-    B101:
+    B149:
         if ((w9 & (1UL << 0)) != 0) goto B103;
 
     B102:
@@ -491,58 +503,58 @@ class AvatarSettingView
     B115:
         UnresolvedCall();
         UnresolvedCall();
-        goto B126;
-        goto B126;
-        goto B126;
-        goto B138;
-        goto B138;
-        goto B138;
-        goto B134;
-        goto B138;
-        goto B134;
-        goto B126;
-        goto B126;
+        goto B150;
+        goto B150;
+        goto B150;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B154;
+        goto B158;
+        goto B154;
+        goto B150;
+        goto B150;
 
-    B126:
+    B150:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B129;
+        if (ArmCondition.NE) goto B153;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B24;
         UnresolvedCall();
 
-    B129:
+    B153:
         UnresolvedCall();
         goto B142;
-        goto B138;
-        goto B138;
-        goto B138;
-        goto B134;
+        goto B158;
+        goto B158;
+        goto B158;
+        goto B154;
 
-    B134:
+    B154:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B137;
+        if (ArmCondition.NE) goto B157;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B106;
         UnresolvedCall();
 
-    B137:
+    B157:
         UnresolvedCall();
         goto B142;
 
-    B138:
+    B158:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B141;
+        if (ArmCondition.NE) goto B136;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B90;
         UnresolvedCall();
 
-    B141:
+    B136:
         UnresolvedCall();
 
     B142:
@@ -552,13 +564,13 @@ class AvatarSettingView
 
     public UniTask DestroyAvatarViewer()
     {
-        // Async MoveNext: 1000 bytes, 60 blocks, 28 conditional branches.
+        // Async MoveNext: 952 bytes, 57 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1012 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 964 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -638,12 +650,12 @@ class AvatarSettingView
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B37;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -652,12 +664,12 @@ class AvatarSettingView
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -668,18 +680,18 @@ class AvatarSettingView
         UnresolvedCall();
         // cmp w26, w8
         if (ArmCondition.NE) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
     B20:
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B23:
+    B57:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -690,12 +702,12 @@ class AvatarSettingView
         UnresolvedCall();
         if (x0 == 0) goto B39;
         CallIndirect(x9);
-        if ((w9 & (1UL << 0)) != 0) goto B33;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B34;
         goto B35;
 
-    B29:
+    B58:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -708,7 +720,7 @@ class AvatarSettingView
         CallIndirect(x9);
         goto B5;
 
-    B33:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B34:
@@ -742,25 +754,25 @@ class AvatarSettingView
 
     B43:
         UnresolvedCall();
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
 
-    B51:
+    B60:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B54;
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B38;
         UnresolvedCall();
 
-    B54:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -813,19 +825,19 @@ class AvatarSettingView
 
     public void SetAvatarModelLayer(int layer)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetCameraCullingMask(LayerMask layer)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIParts3DViewerBase.SetCameraCullingMask);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -844,21 +856,16 @@ class AvatarSettingView
 
     public void SetupAvatar()
     {
-        // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 24 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -885,9 +892,11 @@ class AvatarSettingView
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         UIParts3DAvatarViewer.SetupCurrentAvatar(/* … */);
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (x0 == 0) goto B18;
         UIParts3DAvatarViewer.PlayIdle(/* … */);
+
+    B3:
         return;
 
     B18:

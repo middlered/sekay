@@ -16,17 +16,17 @@ class SkipNextMixerBehaviour
 
     public override void OnBehaviourPause(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPause(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         Mysekai.EventDispatcher.Remove(/* … */);
         return;
 
@@ -36,16 +36,16 @@ class SkipNextMixerBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B5;
+        if (x24 == 0) goto B5;
         Mysekai.EventDispatcher.Register(/* … */);
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
         if (x0 == 0) goto B5;
@@ -88,15 +88,15 @@ class SkipNextMixerBehaviour
         if (x0 == 0) goto B30;
         Mysekai.Timeline.SkipNextTrack.GetCurrentClip(/* … */);
         if (x0 == 0) goto B25;
-        if (x21 == 0) goto B17;
-        if (x9 == 0) goto B10;
+        if (x20 == 0) goto B33;
+        if (x9 == 0) goto B32;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B34;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B32:
         UnresolvedCall();
         CallIndirect(x8);
         if (w0 == 0) goto B19;
@@ -116,11 +116,11 @@ class SkipNextMixerBehaviour
         UnresolvedCall();
         goto B27;
 
-    B17:
+    B33:
         _ = UnityEngine.Timeline.TimelineClip.end;
         TailCall(Sekai.Mysekai.Timeline.SkipNextMixerBehaviour.ToNextSituation);
 
-    B18:
+    B34:
         CallIndirect(x8);
         if (w0 != 0) goto B11;
 

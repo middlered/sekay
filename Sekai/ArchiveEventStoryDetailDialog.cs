@@ -107,12 +107,12 @@ class ArchiveEventStoryDetailDialog
     B16:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -137,21 +137,21 @@ class ArchiveEventStoryDetailDialog
 
     B27:
         UnresolvedCall();
-        goto B31;
-        goto B31;
-        goto B31;
-        goto B31;
+        goto B36;
+        goto B36;
+        goto B36;
+        goto B36;
 
-    B31:
+    B36:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B34;
+        if (ArmCondition.NE) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B25;
         UnresolvedCall();
 
-    B34:
+    B39:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

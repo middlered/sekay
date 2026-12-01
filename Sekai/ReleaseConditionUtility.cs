@@ -5,7 +5,7 @@ class ReleaseConditionUtility
 {
     public static MasterIngameCutinCharacters GetMasterInGameCutInCharacter(int releaseConditionId)
     {
-        // Generated implementations: 1, 240 bytes total.
+        // Generated implementations: 1, 236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -24,12 +24,12 @@ class ReleaseConditionUtility
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B11:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -136,12 +136,12 @@ class ReleaseConditionUtility
     B8:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -159,18 +159,18 @@ class ReleaseConditionUtility
         _ = MasterReleaseCondition.ReleaseConditionType;
         // cmp w0, #0x15
         if (ArmCondition.NE) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
-        goto B24;
+        goto B62;
 
-    B22:
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+    B61:
+        if ((w9 & (1UL << 0)) != 0) goto B62;
 
     B23:
         UnresolvedCall();
 
-    B24:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         WorldBloomChapterUtility.GetChapterByEventIdAndGameCharacterId(/* … */);

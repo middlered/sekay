@@ -15,19 +15,19 @@ class LiveFrontView
 
     public override void Countdown()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CountdownView.StartCountdown);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override void CreateNotePool(Dictionary<ValueTuple<NoteCategory, NoteType>, int> notePoolCount)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.Live.NotesViewManager.CreateNotePool);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -51,7 +51,7 @@ class LiveFrontView
 
     private void FadeIn()
     {
-        // Generated implementations: 1, 96 bytes total.
+        // Generated implementations: 1, 100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -78,7 +78,7 @@ class LiveFrontView
 
     private void FadeOut()
     {
-        // Generated implementations: 1, 76 bytes total.
+        // Generated implementations: 1, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -159,7 +159,8 @@ class LiveFrontView
 
     private void LateUpdate()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         _ = Scripts.Live.CutIn.CutInTransition.Instance;
         if (x0 == 0) goto B4;
         TailCall(Sekai.Scripts.Live.CutIn.CutInTransition.ApplyMaterialProperty);
@@ -173,7 +174,7 @@ class LiveFrontView
 
     public override void MusicStart(float time)
     {
-        // Generated implementations: 2, 340 bytes total.
+        // Generated implementations: 2, 364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -325,27 +326,8 @@ class LiveFrontView
     {
         if (x0 == 0) goto B16;
         TapEffectView.Dispose(/* … */);
-        if (x8 == 0) goto B16;
-        if ((w8 & (1UL << 0)) == 0) goto B12;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B13;
-
-    B10:
-        if (x20 != 0) goto B14;
-        goto B16;
-
-    B12:
-        UnresolvedCall();
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B10;
-
-    B13:
-        UnresolvedCall();
-        if (x20 == 0) goto B16;
-
-    B14:
-        AssetManager.Dispose(/* … */);
+        if (x0 == 0) goto B16;
+        Live.LiveResultView.Unload(/* … */);
         if (x0 == 0) goto B16;
         Live.SkillView.Unload(/* … */);
         if (x0 == 0) goto B16;
@@ -388,19 +370,19 @@ class LiveFrontView
     B2:
         // cmp w8, #1
         if (ArmCondition.NE) goto B6;
-        if (w8 == 0) goto B7;
-        if (x20 != 0) goto B11;
-        goto B8;
+        if (w8 == 0) goto B13;
+        if (x21 != 0) goto B11;
+        goto B14;
 
     B6:
         return;
 
-    B7:
+    B13:
         UnresolvedCall();
-        if (x20 != 0) goto B11;
+        if (x21 != 0) goto B11;
 
-    B8:
-        if (w9 != 0) goto B10;
+    B14:
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -414,10 +396,10 @@ class LiveFrontView
 
     public override void Result(LiveResultAnimationType animationType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B4;
         TailCall(Sekai.Live.LiveResultView.Execute);
 
-    B2:
+    B4:
         UnresolvedCall();
     }
 
@@ -538,7 +520,7 @@ class LiveFrontView
         _ = UnityEngine.Component.transform;
         _ = UnityEngine.Screen.width;
         _ = UnityEngine.Screen.height;
-        if (x21 == 0) goto B61;
+        if (x22 == 0) goto B61;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B61;
         _ = UnityEngine.Renderer.material;
@@ -589,10 +571,10 @@ class LiveFrontView
         if (x22 == 0) goto B50;
 
     B46:
-        if (w8 == 0) goto B53;
+        if (w8 == 0) goto B73;
 
-    B47:
-        if (x23 != 0) goto B65;
+    B72:
+        if (x2 != 0) goto B75;
         goto B54;
 
     B49:
@@ -607,22 +589,22 @@ class LiveFrontView
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B47;
+        if (w8 != 0) goto B72;
 
-    B53:
+    B73:
         UnresolvedCall();
-        if (x23 != 0) goto B65;
+        if (x2 != 0) goto B75;
 
     B54:
-        if (w9 != 0) goto B56;
+        if (w9 != 0) goto B74;
         UnresolvedCall();
 
-    B56:
+    B74:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B65:
+    B75:
         System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         Live.LiveFrontView.UpdateSpriteAlpha(/* … */);
@@ -630,8 +612,7 @@ class LiveFrontView
         if (x20 == 0) goto B69;
         AnotherCutInUtility.IsCutInEnable(/* … */);
         if (x8 == 0) goto B61;
-        // cmp w9, #0
-        // ccmp w8, #1, #0, eq
+        // cmp w8, #1
         if (x9 == 0) goto B61;
 
     B68:
@@ -679,10 +660,10 @@ class LiveFrontView
         if (x0 == 0) goto B27;
         TapEffectView.Setup(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B7:
+    B32:
         System.Type.GetTypeFromHandle(/* … */);
         if (x20 == 0) goto B27;
         if (x0 == 0) goto B10;
@@ -712,10 +693,10 @@ class LiveFrontView
         UnityEngine.Transform.set_position(/* … */);
         if (x20 == 0) goto B27;
         _ = UnityEngine.Camera.fieldOfView;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B21:
+    B35:
         Core.SekaiCameraAspect.CalculateVerticalFov(/* … */);
         UnityEngine.Camera.set_fieldOfView(/* … */);
         if (w8 != 0) goto B23;
@@ -771,10 +752,10 @@ class LiveFrontView
 
     public override void Unpicked(int lane, ref LiveTouch touch)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.TapEffectView.Unpicked);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -839,10 +820,10 @@ class LiveFrontView
 
     public override void UpdateScore(ref LiveScore score, int addScore)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScoreView.UpdateScore);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -890,12 +871,12 @@ class LiveFrontView
     B8:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -904,12 +885,12 @@ class LiveFrontView
     B14:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -920,12 +901,12 @@ class LiveFrontView
         UnresolvedCall();
         if (x0 == 0) goto B34;
         _ = UnityEngine.SpriteRenderer.color;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -934,12 +915,12 @@ class LiveFrontView
     B25:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B29;
         goto B30;
 
-    B28:
+    B52:
         if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B29:

@@ -10,12 +10,12 @@ class LiveMissionPathView
 
     public override UniTask Cache()
     {
-        // Async MoveNext: 948 bytes, 54 blocks, 26 conditional branches.
-        // Generated implementations: 2, 960 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 904 bytes, 51 blocks, 23 conditional branches.
+        // Generated implementations: 2, 916 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -30,20 +30,12 @@ class LiveMissionPathView
 
     public void CreateData(UserShopItemResponse response)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.LiveMissionPathItemData>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B6;
         CallIndirect(x9);
@@ -63,12 +55,30 @@ class LiveMissionPathView
 
     B2:
         if (x21 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B27;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B6;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B17;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B8;
-        TailJumpIndirect(x10);
-        TailCall(Sekai.CrystalShop.LiveMissionPathView.ShowPurchaseConfirmDialog);
-        TailCall(Sekai.CrystalShop.LiveMissionPathView.ShowAnotherMissionPassPaymentPurchaseLockDialog);
+        if (ArmCondition.NE) goto B8;
         TailCall(Sekai.CrystalShop.LiveMissionPathView.ShowAnotherMissionPassPaymentReflectionAwaitingDialog);
+
+    B27:
+        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        TailCall(Sekai.CrystalShop.ShopBaseView.ShowWebPaymentPurchaseLockDialog);
+
+    B6:
+        TailCall(Sekai.CrystalShop.LiveMissionPathView.ShowAnotherMissionPassPaymentPurchaseLockDialog);
+
+    B17:
+        TailCall(Sekai.CrystalShop.ShopBaseView.ShowWebPaymentReflectionAwaitingDialog);
+
+    B5:
+        TailCall(Sekai.CrystalShop.LiveMissionPathView.ShowPurchaseConfirmDialog);
 
     B8:
         UnresolvedCall();
@@ -92,8 +102,6 @@ class LiveMissionPathView
     B15:
         CP.LogUtility.LogError(/* … */);
         return;
-        TailCall(Sekai.CrystalShop.ShopBaseView.ShowWebPaymentPurchaseLockDialog);
-        TailCall(Sekai.CrystalShop.ShopBaseView.ShowWebPaymentReflectionAwaitingDialog);
 
     B18:
         UnresolvedCall();
@@ -275,7 +283,7 @@ class LiveMissionPathView
 
     public override UniTask PreLoad(UserShopItemResponse response)
     {
-        // Async MoveNext: 2120 bytes, 118 blocks, 49 conditional branches.
+        // Async MoveNext: 2076 bytes, 115 blocks, 46 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterBillingShopItem x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
@@ -284,11 +292,11 @@ class LiveMissionPathView
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 3, 2168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2120 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -318,7 +326,7 @@ class LiveMissionPathView
         UnresolvedCall();
         if (x0 == 0) goto B11;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -331,10 +339,10 @@ class LiveMissionPathView
 
     public override void Show(UserShopItemResponse response, bool isForce = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         CrystalShop.LiveMissionPathView.CreateData(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         CrystalShop.LiveMissionPathView.SetCellData(/* … */);
@@ -471,12 +479,12 @@ class LiveMissionPathView
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B76:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:

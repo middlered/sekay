@@ -54,13 +54,13 @@ class MatchingRoom
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
-        if (x8 != 0) goto B12;
+        if (x8 != 0) goto B34;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B6:
-        if (x20 == 0) goto B29;
+    B32:
+        if (x0 == 0) goto B29;
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -70,15 +70,15 @@ class MatchingRoom
         if (x20 == 0) goto B29;
         UnresolvedCall();
 
-    B12:
+    B34:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B36;
 
-    B13:
+    B35:
         UnresolvedCall();
 
-    B14:
-        if (x19 == 0) goto B29;
+    B36:
+        if (x0 == 0) goto B29;
         UserDataManager.RemoveTemporaryCache(/* … */);
         return;
 
@@ -96,14 +96,14 @@ class MatchingRoom
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B23:
+    B38:
         CP.LogUtility.LogError(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B14;
-        goto B13;
+        if (w9 != 0) goto B36;
+        goto B35;
 
     B25:
         UnresolvedCall();
@@ -124,7 +124,7 @@ class MatchingRoom
 
     public static bool CreatePlayerPropaties(Player player, PlayerPropertyConst.JoinRoute joinRoute)
     {
-        // Generated implementations: 2, 68 bytes total.
+        // Generated implementations: 2, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -340,8 +340,8 @@ class MatchingRoom
         if (ArmCondition.LT) goto B88;
         goto B73;
 
-    B72:
-        // cmp x27, x8
+    B311:
+        // cmp x19, x8
         if (ArmCondition.GE) goto B88;
 
     B73:
@@ -361,29 +361,29 @@ class MatchingRoom
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.RoomUserHonorInfo>(/* … */);
         if (x28 == 0) goto B143;
-        if (x24 == 0) goto B81;
+        if (x24 == 0) goto B312;
         UnresolvedCall();
         if (x0 == 0) goto B147;
 
-    B81:
-        // cmp x27, x8
+    B312:
+        // cmp x19, x8
         if (ArmCondition.HS) goto B141;
         UnresolvedCall();
-        goto B72;
+        goto B311;
 
     B83:
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.RoomUserHonorInfo>(/* … */);
         if (x25 == 0) goto B146;
-        if (x24 == 0) goto B86;
+        if (x24 == 0) goto B313;
         UnresolvedCall();
         if (x0 == 0) goto B148;
 
-    B86:
-        // cmp x27, x8
+    B313:
+        // cmp x19, x8
         if (ArmCondition.HS) goto B142;
         UnresolvedCall();
-        goto B72;
+        goto B311;
 
     B88:
         if (x0 == 0) goto B174;
@@ -399,12 +399,12 @@ class MatchingRoom
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B180;
         if (w8 == 0) goto B98;
-        if (x21 != 0) goto B102;
+        if (x21 != 0) goto B314;
         goto B99;
 
     B98:
         UnresolvedCall();
-        if (x21 != 0) goto B102;
+        if (x21 != 0) goto B314;
 
     B99:
         if (w9 != 0) goto B101;
@@ -415,68 +415,68 @@ class MatchingRoom
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B102:
+    B314:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x25 == 0) goto B181;
+        if (x24 == 0) goto B181;
         if (x0 == 0) goto B182;
         MasterDataManager.GetMasterPenlight(/* … */);
-        if (x24 == 0) goto B183;
-        if ((w8 & (1UL << 0)) != 0) goto B107;
+        if (x23 == 0) goto B183;
+        if ((w8 & (1UL << 0)) != 0) goto B316;
         UnresolvedCall();
 
-    B107:
+    B316:
         UnresolvedCall();
-        if (w8 == 0) goto B110;
+        if ((w8 & (1UL << 0)) == 0) goto B318;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x21 != 0) goto B111;
-        goto B137;
+        goto B319;
 
-    B110:
-        if (x21 == 0) goto B137;
+    B318:
 
-    B111:
+    B319:
+        if (x21 == 0) goto B332;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B113;
+        if ((w8 & (1UL << 0)) != 0) goto B320;
         UnresolvedCall();
 
-    B113:
+    B320:
         UnresolvedCall();
-        if (w8 == 0) goto B116;
+        if ((w8 & (1UL << 0)) == 0) goto B322;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x21 != 0) goto B117;
-        goto B137;
+        goto B323;
 
-    B116:
-        if (x21 == 0) goto B137;
+    B322:
 
-    B117:
+    B323:
+        if (x21 == 0) goto B332;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B119;
+        if ((w8 & (1UL << 0)) != 0) goto B324;
         UnresolvedCall();
 
-    B119:
+    B324:
         UnresolvedCall();
-        if (w8 == 0) goto B122;
+        if ((w8 & (1UL << 0)) == 0) goto B326;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x21 != 0) goto B123;
-        goto B137;
+        goto B327;
 
-    B122:
-        if (x21 == 0) goto B137;
+    B326:
 
-    B123:
+    B327:
+        if (x21 == 0) goto B332;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B125;
+        if ((w8 & (1UL << 0)) != 0) goto B328;
         UnresolvedCall();
 
-    B125:
+    B328:
         UnresolvedCall();
-        if (w8 == 0) goto B136;
+        if ((w8 & (1UL << 0)) == 0) goto B330;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x21 == 0) goto B137;
+        goto B331;
 
-    B127:
+    B330:
+
+    B331:
+        if (x21 == 0) goto B332;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         if (x0 == 0) goto B184;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
@@ -494,13 +494,6 @@ class MatchingRoom
 
     B135:
         return Result();
-
-    B136:
-        if (x21 != 0) goto B127;
-
-    B137:
-        UnresolvedCall();
-        goto B305;
 
     B138:
         UnresolvedCall();
@@ -549,6 +542,10 @@ class MatchingRoom
 
     B149:
         UnresolvedCall();
+
+    B332:
+        UnresolvedCall();
+        goto B305;
 
     B150:
         UnresolvedCall();
@@ -929,10 +926,10 @@ class MatchingRoom
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         if (x0 == 0) goto B25;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
-        if (x8 != 0) goto B10;
+        if (x8 != 0) goto B26;
         if (x8 == 0) goto B25;
 
-    B10:
+    B26:
         if (x0 == 0) goto B25;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         if (x8 == 0) goto B25;
@@ -1028,19 +1025,19 @@ class MatchingRoom
 
     private void JoinComplete()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B39;
+        if (w8 == 0) goto B40;
 
-    B2:
+    B36:
         _ = System.Threading.CancellationToken.IsCancellationRequested;
         if (w0 == 0) goto B7;
 
-    B3:
+    B37:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B33;
         TailJumpIndirect(x2);
 
-    B5:
+    B39:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1052,12 +1049,12 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B36;
 
-    B6:
+    B40:
         UnresolvedCall();
         _ = System.Threading.CancellationToken.IsCancellationRequested;
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B37;
 
     B7:
         if (x0 == 0) goto B33;
@@ -1066,7 +1063,7 @@ class MatchingRoom
         if (x0 == 0) goto B33;
         MasterDataManager.GetMasterVirtualLive(/* … */);
         CP.Realtime.Room.StopSync(/* … */);
-        if (w8 == 0) goto B21;
+        if (w8 == 0) goto B42;
 
     B10:
         // cmp w8, #1
@@ -1081,7 +1078,7 @@ class MatchingRoom
 
     B16:
         VirtualLiveUtility.GetDisplayedBeginnerSchedule(/* … */);
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B48;
 
     B17:
         UnresolvedCall();
@@ -1089,19 +1086,17 @@ class MatchingRoom
         if (x0 == 0) goto B33;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         SuperVirtualLive.MatchingRoom.CheckTemporaryVirtualLiveBootData(/* … */);
-        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B47;
         CallIndirect(x9);
+        goto B47;
 
-    B20:
-        return;
-
-    B21:
+    B42:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B23;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B23:
-        if (x22 == 0) goto B33;
+    B44:
+        if (x0 == 0) goto B33;
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B27;
         if (x0 == 0) goto B33;
@@ -1109,20 +1104,22 @@ class MatchingRoom
         if ((w0 & (1UL << 0)) != 0) goto B10;
 
     B27:
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B29:
+    B3:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B33;
         CallIndirect(x9);
-        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B47;
         CallIndirect(x9);
+
+    B47:
         return;
 
-    B32:
+    B48:
         SuperVirtualLive.MatchingRoom.RejectAfterJoin(/* … */);
-        return;
+        goto B47;
 
     B33:
         UnresolvedCall();
@@ -1338,11 +1335,11 @@ class MatchingRoom
 
     protected override void OnPush(uint ver, uint cmd, byte[] payload, bool reliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         SuperVirtualLive.RoomBase.OnPush(/* … */);
         // cmp w8, #0x15
         if (ArmCondition.HI) goto B9;
@@ -1414,12 +1411,12 @@ class MatchingRoom
 
     protected override void OnResponse(uint ver, uint cmd, uint status, byte[] payload, bool reliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         SuperVirtualLive.RoomBase.OnResponse(/* … */);
         // cmp w8, #0x6d8
         if (ArmCondition.HI) goto B6;
@@ -1471,7 +1468,8 @@ class MatchingRoom
 
     protected override void OnRoomSyncComplete()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.SuperVirtualLive.MatchingRoom.JoinComplete);
 
     B2:
@@ -1515,18 +1513,18 @@ class MatchingRoom
 
     protected override void ResponseJoinPostProcess(uint cmd, uint status, byte[] payload)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B6;
-        // cmp w20, w8
-        if (ArmCondition.EQ) goto B5;
-        // cmp w20, w8
-        if (ArmCondition.NE) goto B7;
+    B10:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B14;
+        // cmp w19, w8
+        if (ArmCondition.EQ) goto B13;
+        // cmp w19, w8
+        if (ArmCondition.NE) goto B15;
 
-    B5:
+    B13:
         CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         CP.Realtime.Room.SetupBasicData(/* … */);
         UnresolvedCall();
@@ -1541,10 +1539,10 @@ class MatchingRoom
         CP.Realtime.Room.CallJoinPatternProcessInternal(/* … */);
         return;
 
-    B6:
+    B14:
         TailCall(CP.Realtime.Room.InvokeJoinError);
 
-    B7:
+    B15:
         TailCall(Sekai.SuperVirtualLive.RoomBase.ResponseJoinPostProcess);
     }
 
@@ -1644,11 +1642,11 @@ class MatchingRoom
 
     public void SetupCreatePrivateRoom(int virtualLiveId, int virtualLiveScheduleId, Action onError)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         SuperVirtualLive.RoomBase.SetupMasterData(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
         if (x0 == 0) goto B8;

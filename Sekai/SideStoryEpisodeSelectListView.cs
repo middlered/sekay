@@ -28,19 +28,18 @@ class SideStoryEpisodeSelectListView
     B2:
         if (x8 == 0) goto B27;
         if (x21 == 0) goto B7;
+        if (w20 == 0) goto B31;
         // cmp w20, #1
-        if (ArmCondition.EQ) goto B8;
-        if (w20 != 0) goto B10;
-        UnresolvedCall();
-        goto B9;
+        if (ArmCondition.NE) goto B10;
+        goto B32;
 
     B7:
         return;
 
-    B8:
-        UnresolvedCall();
+    B31:
 
-    B9:
+    B32:
+        UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
@@ -75,17 +74,17 @@ class SideStoryEpisodeSelectListView
     B22:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x20 != 0) goto B25;
+        if (x20 != 0) goto B34;
         goto B27;
 
     B24:
         CallIndirect(x8);
         if (x20 == 0) goto B27;
 
-    B25:
+    B34:
         FixedSizeReuseScroller.Refresh(/* … */);
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B27;
+        if (x8 == 0) goto B27;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B27:

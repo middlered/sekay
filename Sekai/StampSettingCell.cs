@@ -30,16 +30,16 @@ class StampSettingCell
 
     private void OnLoadSuccess(AssetManager.BundleElement _)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(StampSettingCell.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -47,7 +47,7 @@ class StampSettingCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B16;
@@ -55,10 +55,10 @@ class StampSettingCell
         MasterDataManager.GetMasterStamp(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B16;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B7:
+    B22:
         AssetBundleNames.GetStampBundleName(/* … */);
         if (x8 == 0) goto B16;
         UnresolvedCall();
@@ -83,13 +83,13 @@ class StampSettingCell
 
     public void UpdateCell(StampSettingCell.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B10;
@@ -97,10 +97,10 @@ class StampSettingCell
         MasterDataManager.GetMasterStamp(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B10;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B7:
+    B16:
         AssetBundleNames.GetStampBundleName(/* … */);
         if (x8 == 0) goto B10;
         UnresolvedCall();

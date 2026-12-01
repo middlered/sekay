@@ -84,7 +84,7 @@ class ProfileCardView
         if (ArmCondition.MI) goto B15;
         goto B11;
 
-    B10:
+    B17:
         UnityEngine.Object.Destroy(/* … */);
         // cmp w20, #0
         if (ArmCondition.LE) goto B15;
@@ -95,9 +95,9 @@ class ProfileCardView
         UnityEngine.Transform.GetChild(/* … */);
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
-        goto B10;
+        goto B17;
 
     B15:
         return;
@@ -126,7 +126,9 @@ class ProfileCardView
         // cmp w0, w20
         if (ArmCondition.EQ) goto B11;
         if (x0 != 0) goto B4;
-        goto B13;
+
+    B13:
+        UnresolvedCall();
 
     B10:
         return Result();
@@ -135,9 +137,6 @@ class ProfileCardView
         if (x0 == 0) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         return Result();
-
-    B13:
-        UnresolvedCall();
     }
 
     public ProfileContentViewBase GetContentOf(int index)
@@ -156,20 +155,18 @@ class ProfileCardView
 
     private void OnTransformChildrenChanged()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B40;
+    B41:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B40;
         if (x8 == 0) goto B39;
         if (ArmCondition.MI) goto B40;
         goto B8;
-
-    B6:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
 
     B7:
         if (ArmCondition.LT) goto B40;
@@ -189,7 +186,7 @@ class ProfileCardView
         if (w0 != 0) goto B17;
 
     B13:
-        if (x0 != 0) goto B21;
+        if (x0 != 0) goto B43;
         goto B39;
 
     B15:
@@ -208,17 +205,17 @@ class ProfileCardView
         // cmp x9, x8
         // cmp x9, x8
         UnresolvedCall();
-        if (x0 != 0) goto B21;
+        if (x0 != 0) goto B43;
         goto B39;
 
     B20:
         UnresolvedCall();
         if (x0 == 0) goto B39;
 
-    B21:
+    B43:
         _ = UnityEngine.Transform.childCount;
-        // cmp w24, w0
-        if ((w8 & (1UL << 0)) != 0) goto B37;
+        // cmp w23, w0
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         if ((w8 & (1UL << 0)) == 0) goto B27;
         if (w8 == 0) goto B28;
 
@@ -263,15 +260,17 @@ class ProfileCardView
         UnresolvedCall();
         goto B9;
 
-    B37:
-        if ((w25 & (1UL << 0)) != 0) goto B7;
-        if (x0 != 0) goto B6;
-
-    B39:
-        UnresolvedCall();
+    B45:
+        if ((w24 & (1UL << 0)) != 0) goto B7;
+        if (x0 == 0) goto B39;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
+        goto B7;
 
     B40:
         return;
+
+    B39:
+        UnresolvedCall();
     }
 
     public void RebuildContentData()
@@ -297,6 +296,9 @@ class ProfileCardView
         if (x0 == 0) goto B19;
         goto B10;
 
+    B20:
+        UnresolvedCall();
+
     B9:
         _ = CustomProfile.ProfileCardView.RectTransform;
         if (x0 == 0) goto B19;
@@ -315,15 +317,13 @@ class ProfileCardView
         if (x21 == 0) goto B19;
         _ = CustomProfile.ProfileContentViewBase.IsValid;
         if (w0 == 0) goto B9;
-        if (x0 == 0) goto B19;
-        UnresolvedCall();
-        goto B9;
-
-    B18:
-        return;
+        if (x0 != 0) goto B20;
 
     B19:
         UnresolvedCall();
+
+    B18:
+        return;
     }
 
     private void Sekai.UI.ICreateTextureTarget.OnPreCreateTexture()
@@ -413,10 +413,10 @@ class ProfileCardView
 
     public bool get_EnableMask()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -505,10 +505,10 @@ class ProfileCardView
 
     public void set_EnableMask(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

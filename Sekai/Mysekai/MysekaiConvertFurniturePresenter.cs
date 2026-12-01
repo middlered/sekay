@@ -10,7 +10,7 @@ class MysekaiConvertFurniturePresenter
 
     private UserResource[] CalculateSameResourcesQuantity(UserResource[] userResources)
     {
-        // Generated implementations: 3, 612 bytes total.
+        // Generated implementations: 3, 604 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -127,7 +127,7 @@ class MysekaiConvertFurniturePresenter
 
     private void ConfirmConvertStart(int convertSlotId, IMysekaiConvertItemModel convertItemModel)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -142,18 +142,18 @@ class MysekaiConvertFurniturePresenter
         if (x22 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B8;
+        if (x20 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiConvertStartConfirmViewModel>(/* … */);
-        if (x19 == 0) goto B8;
+        if (x20 == 0) goto B8;
         TailCall(Sekai.Mysekai.MysekaiConvertStartConfirmDialog.Setup);
 
     B8:
@@ -162,7 +162,7 @@ class MysekaiConvertFurniturePresenter
 
     private UniTask ConvertReceiveProcessAsync(MysekaiConvertFurnitureSlotModel slotModel)
     {
-        // Async MoveNext: 4240 bytes, 262 blocks, 108 conditional branches.
+        // Async MoveNext: 4164 bytes, 260 blocks, 107 conditional branches.
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.MysekaiConvertFurniturePresenter.ShowConvertSlotLockExpiredPassDialog x1
         // Async call: Sekai.Mysekai.MysekaiConvertFurnitureSlotModel..ctor x1
@@ -175,11 +175,11 @@ class MysekaiConvertFurniturePresenter
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Generated implementations: 2, 4252 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -198,7 +198,7 @@ class MysekaiConvertFurniturePresenter
         if ((w0 & (1UL << 0)) == 0) goto B11;
         Mysekai.MysekaiConvertUtility.GetOnceConvertibleCount(/* … */);
         // cmp w0, #0
-        if (ArmCondition.LE) goto B14;
+        if (ArmCondition.LE) goto B24;
         if (x19 == 0) goto B20;
         if (x9 == 0) goto B9;
 
@@ -213,38 +213,39 @@ class MysekaiConvertFurniturePresenter
         // cmp w22, w0
         if (ArmCondition.GE) goto B16;
 
-    B10:
+    B22:
         TailCall(Sekai.Mysekai.MysekaiConvertFurniturePresenter.ShowConvertUpperLimitPassDialog);
 
     B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B13:
+    B23:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        goto B19;
+        UnresolvedCall();
+        goto B26;
 
-    B14:
+    B24:
         TailCall(Sekai.Mysekai.MysekaiConvertFurniturePresenter.ShowConvertNotExpiredPassDialog);
 
     B15:
         CallIndirect(x8);
         // cmp w22, w0
-        if (ArmCondition.LT) goto B10;
+        if (ArmCondition.LT) goto B22;
 
     B16:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B18:
+    B25:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
-        UnresolvedCall();
+    B26:
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
@@ -255,17 +256,17 @@ class MysekaiConvertFurniturePresenter
 
     private UniTask ConvertStartProcessAsync(int convertSlotId, IMysekaiConvertItemModel convertItemModel)
     {
-        // Async MoveNext: 1552 bytes, 91 blocks, 38 conditional branches.
+        // Async MoveNext: 1516 bytes, 88 blocks, 35 conditional branches.
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo x1
         // Async call: Sekai.Mysekai.MysekaiConvertFurniturePresenter.ClearOnBackUIScreenOverride x1
         // Async call: Sekai.Mysekai.MysekaiConvertFurnitureSlotStatusState.PlayConvertStartAsync x1
         // Async call: Sekai.Mysekai.MysekaiConvertFurnitureSlotStatusState.SetNeedsUpdateSlot x2
         // Async call: Sekai.Mysekai.MysekaiConvertUtility.ExecuteMysekaiConvertStartAPIAsync x1
-        // Generated implementations: 2, 1564 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1528 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -345,11 +346,11 @@ class MysekaiConvertFurniturePresenter
     {
         if (x1 == 0) goto B6;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if (ArmCondition.NE) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -357,7 +358,7 @@ class MysekaiConvertFurniturePresenter
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B5:
+    B11:
         return;
 
     B6:
@@ -376,17 +377,17 @@ class MysekaiConvertFurniturePresenter
         if (ArmCondition.LO) goto B8;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B18;
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B17;
         TailCall(Sekai.Mysekai.MysekaiConvertFurnitureSlotView.ShowUnlockSlotBalloon);
 
     B8:
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B10:
+    B22:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -394,7 +395,7 @@ class MysekaiConvertFurniturePresenter
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B11:
+    B23:
         return;
 
     B18:
@@ -408,7 +409,7 @@ class MysekaiConvertFurniturePresenter
 
     private void OnShortenSlot(MysekaiConvertFurnitureSlotModel slotModel)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -422,14 +423,14 @@ class MysekaiConvertFurniturePresenter
         if (x21 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x22 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.Mysekai.MysekaiConvertFurnitureShortenDialog.Setup);
@@ -453,10 +454,10 @@ class MysekaiConvertFurniturePresenter
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -480,10 +481,10 @@ class MysekaiConvertFurniturePresenter
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -587,18 +588,18 @@ class MysekaiConvertFurniturePresenter
 
     private UniTask ShortenSlotProcessAsync(MysekaiConvertFurnitureSlotModel slotModel)
     {
-        // Async MoveNext: 1620 bytes, 109 blocks, 43 conditional branches.
+        // Async MoveNext: 1584 bytes, 106 blocks, 40 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiConvertFurnitureSlotStatusState.PlayShortenAsync x1
         // Async call: Sekai.Mysekai.MysekaiConvertFurnitureSlotStatusState.SetNeedsUpdateSlot x2
         // Async call: Sekai.Mysekai.MysekaiConvertUtility.ExecuteMysekaiConvertShortenAPIAsync x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Generated implementations: 2, 1632 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1596 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -619,14 +620,14 @@ class MysekaiConvertFurniturePresenter
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         return;
 
@@ -728,10 +729,10 @@ class MysekaiConvertFurniturePresenter
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1520 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

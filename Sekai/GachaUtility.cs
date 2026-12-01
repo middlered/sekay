@@ -32,10 +32,10 @@ class GachaUtility
     public static bool CanExecute(MasterGachaBehavior behavior, MasterColorfulPass colorfulPass)
     {
         if (x0 == 0) goto B11;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B3:
+    B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         UserDataManager.GetGacha(/* … */);
@@ -60,10 +60,10 @@ class GachaUtility
     public static bool CanExecute(MasterGachaBehavior behavior, MasterColorfulPassV2 colorfulPassV2)
     {
         if (x0 == 0) goto B11;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B3:
+    B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         UserDataManager.GetGacha(/* … */);
@@ -98,7 +98,7 @@ class GachaUtility
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B28;
+        if (x20 == 0) goto B26;
         // cmp w8, #1
         if (ArmCondition.NE) goto B23;
         // cmp w8, #3
@@ -110,64 +110,64 @@ class GachaUtility
 
     B8:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B26;
         _ = UserDataManager.UserColorfulPassV2;
         if (x0 == 0) goto B7;
         _ = UserColorfulPassV2.HasColorfulPass;
         if (w0 == 0) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B26;
         MasterDataManager.GetMasterColorfulPassV2(/* … */);
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B26;
         // cmp w8, #1
         if (ArmCondition.LT) goto B23;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B28;
-        if (w8 != 0) goto B17;
+        if (x0 == 0) goto B26;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B17:
-        if (x20 != 0) goto B21;
-        if (w9 != 0) goto B20;
+    B29:
+        if (x1 != 0) goto B31;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B20:
+    B30:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B31:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B24;
-        goto B25;
+        goto B32;
 
     B23:
         return Result();
 
     B24:
 
-    B25:
-        if (w8 != 0) goto B27;
+    B32:
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B27:
+    B34:
         TimeUtility.IsDateChange(/* … */);
         return Result();
 
-    B28:
+    B26:
         UnresolvedCall();
     }
 
     public static bool CanExecuteColorfulPassGacha(MasterGachaBehavior behavior, MasterColorfulPassV2 masterColorfulPassV2)
     {
-        if (x0 == 0) goto B4;
-        if (w8 == 0) goto B3;
+        if (x0 == 0) goto B8;
+        if (w8 == 0) goto B7;
         return Result();
 
-    B3:
+    B7:
         TailCall(Sekai.MasterGachaBehavior.IsAvailable);
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -195,7 +195,7 @@ class GachaUtility
 
     public static bool CanSpinColorfulPassOrDailyFreeGacha(MasterGacha master)
     {
-        // Generated implementations: 2, 96 bytes total.
+        // Generated implementations: 2, 88 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -249,7 +249,7 @@ class GachaUtility
 
     public static MasterGachaBehavior CheckReSpinGachaBehavior(MasterGacha masterGacha, MasterGachaBehavior spinMasterGachaBehavior)
     {
-        // Generated implementations: 3, 164 bytes total.
+        // Generated implementations: 3, 160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -280,13 +280,14 @@ class GachaUtility
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B52;
         if (x8 == 0) goto B54;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
 
-    B11:
+    B55:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
@@ -294,7 +295,7 @@ class GachaUtility
     B15:
         goto B19;
 
-    B16:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -306,12 +307,12 @@ class GachaUtility
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B19:
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B57:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -320,65 +321,65 @@ class GachaUtility
     B24:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
 
-    B26:
+    B58:
         UnresolvedCall();
         // cmp w25, w22
-        // ccmp w8, #0, #4, lt
-        if (ArmCondition.EQ) goto B52;
+        if (ArmCondition.GE) goto B52;
+        if ((w8 & (1UL << 0)) == 0) goto B52;
         if (x20 == 0) goto B54;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B31;
-        if (x21 != 0) goto B35;
-        goto B32;
+        if (w9 == 0) goto B62;
+        if (x20 != 0) goto B66;
+        goto B63;
 
-    B31:
+    B62:
         UnresolvedCall();
-        if (x21 != 0) goto B35;
+        if (x20 != 0) goto B66;
 
-    B32:
-        if (w9 != 0) goto B34;
+    B63:
+        if (w10 != 0) goto B65;
         UnresolvedCall();
 
-    B34:
+    B65:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B35:
+    B66:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B38;
-        if (x21 != 0) goto B42;
-        goto B39;
+        if (w9 == 0) goto B68;
+        if (x20 != 0) goto B72;
+        goto B69;
 
-    B38:
+    B68:
         UnresolvedCall();
-        if (x21 != 0) goto B42;
+        if (x20 != 0) goto B72;
 
-    B39:
-        if (w9 != 0) goto B41;
+    B69:
+        if (w10 != 0) goto B71;
         UnresolvedCall();
 
-    B41:
+    B71:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B42:
+    B72:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B52;
         _ = MasterGachaBehavior.CostResourceType;
         GachaUtility.GetHaveGachaResourceQuantity(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B46;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B47;
         goto B48;
 
-    B46:
+    B73:
         if ((w9 & (1UL << 0)) != 0) goto B48;
 
     B47:
@@ -394,11 +395,11 @@ class GachaUtility
         UnresolvedCall();
         // cmp w21, w22
         if (ArmCondition.LT) goto B52;
-        if (w8 != 0) goto B53;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
 
     B52:
 
-    B53:
+    B75:
         return Result();
 
     B54:
@@ -601,7 +602,7 @@ class GachaUtility
 
     public static APICoreParam ExecuteSpinSelectedCardAPI(int gachaId, MasterGachaBehavior behavior, bool isPaidFirstUse, APICore<A, B>.OnAPIEventHandler onFinished)
     {
-        // Generated implementations: 2, 160 bytes total.
+        // Generated implementations: 2, 152 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -675,9 +676,7 @@ class GachaUtility
         CallConstructor<PutUserGachaSelectedCardSpecifySpinCountAPI>(/* … */);
         _ = APIExecutor.Instance;
         if (x0 == 0) goto B32;
-        APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        goto B31;
+        goto B37;
 
     B29:
         UnresolvedCall();
@@ -686,10 +685,10 @@ class GachaUtility
         CallConstructor<PutUserGachaSelectedCardAPI>(/* … */);
         _ = APIExecutor.Instance;
         if (x0 == 0) goto B32;
+
+    B37:
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-
-    B31:
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
         CP.API.APIUtility.SetErrorHandlingMessageChangeHandler(/* … */);
         return Result();
@@ -740,22 +739,22 @@ class GachaUtility
         // cmp w25, w8
         if (ArmCondition.GE) goto B28;
         if (x24 == 0) goto B33;
-        if (x26 == 0) goto B33;
+        if (x27 == 0) goto B33;
         // cmp w8, #1
         if (ArmCondition.LT) goto B25;
         goto B19;
 
-    B18:
-        // cmp w27, w8
+    B37:
+        // cmp w28, w8
         if (ArmCondition.GE) goto B25;
 
     B19:
         if (x9 == 0) goto B33;
         // cmp w25, w10
-        if (ArmCondition.LT) goto B18;
+        if (ArmCondition.LT) goto B37;
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
-        // cmp w27, w8
+        if ((w0 & (1UL << 0)) != 0) goto B37;
+        // cmp w28, w8
         if (ArmCondition.HS) goto B34;
         if (x8 == 0) goto B33;
 
@@ -768,9 +767,7 @@ class GachaUtility
         CallConstructor<PutUserGachaSelectedItemSpecifySpinCountAPI>(/* … */);
         _ = APIExecutor.Instance;
         if (x0 == 0) goto B33;
-        APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        goto B32;
+        goto B44;
 
     B28:
         ApplicationLocalSettings.LoadFromStorage(/* … */);
@@ -782,10 +779,10 @@ class GachaUtility
         CallConstructor<PutUserGachaSelectedItemAPI>(/* … */);
         _ = APIExecutor.Instance;
         if (x0 == 0) goto B33;
+
+    B44:
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-
-    B32:
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
         CP.API.APIUtility.SetErrorHandlingMessageChangeHandler(/* … */);
         return Result();
@@ -799,11 +796,11 @@ class GachaUtility
 
     public static bool ExistExecuteLimit(MasterGachaBehavior behavior)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #0
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -875,23 +872,23 @@ class GachaUtility
 
     B2:
         // cmp w19, #0xf
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B14;
         // cmp w19, #7
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B13;
         // cmp w19, #6
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B15;
 
-    B5:
+    B12:
         TailCall(Sekai.WordingManager.Get);
 
-    B6:
-        if (w8 != 0) goto B5;
-        goto B9;
+    B13:
+        if (w8 != 0) goto B12;
+        goto B15;
 
-    B8:
-        if (w8 != 0) goto B5;
+    B14:
+        if (w8 != 0) goto B12;
 
-    B9:
+    B15:
         UnresolvedCall();
         TailCall(Sekai.WordingManager.Get);
     }
@@ -907,9 +904,9 @@ class GachaUtility
         // cmp w21, #1
         if (ArmCondition.NE) goto B6;
         // cmp w20, #5
-        if (ArmCondition.EQ) goto B8;
-        // cmp w20, #4
         if (ArmCondition.EQ) goto B9;
+        // cmp w20, #4
+        if (ArmCondition.EQ) goto B8;
         // cmp w20, #3
         if (ArmCondition.NE) goto B6;
         return Result();
@@ -930,7 +927,7 @@ class GachaUtility
 
     public static int GetHaveGachaResourceQuantity(ResourceType resourceType, int resourceId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1006,12 +1003,8 @@ class GachaUtility
         // cmp w22, w9
         if (ArmCondition.GE) goto B34;
         if (x8 == 0) goto B35;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B14;
-        goto B15;
-
-    B13:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -1020,12 +1013,8 @@ class GachaUtility
     B15:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B19;
-        goto B20;
-
-    B18:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -1046,9 +1035,7 @@ class GachaUtility
         UnresolvedCall();
         // cmp w25, w21
         if (ArmCondition.LT) goto B26;
-        // cmp w26, #0
-        // ccmp w9, #0, #4, ne
-        if (ArmCondition.NE) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B7;
 
     B26:
         if (x8 == 0) goto B35;
@@ -1059,6 +1046,17 @@ class GachaUtility
         if (ArmCondition.NE) goto B7;
         System.String.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
+        goto B31;
+
+    B41:
+        if ((w9 & (1UL << 0)) == 0) goto B14;
+        goto B15;
+
+    B43:
+        if ((w9 & (1UL << 0)) == 0) goto B19;
+        goto B20;
+
+    B31:
         if (x8 == 0) goto B35;
         // cmp w22, w9
         if (ArmCondition.HS) goto B36;
@@ -1075,7 +1073,7 @@ class GachaUtility
 
     public static MasterGachaCeilExchange GetMasterGachaCeilExchangeByCeilItemId(int masterCeilItemId)
     {
-        // Generated implementations: 2, 228 bytes total.
+        // Generated implementations: 2, 224 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1097,15 +1095,15 @@ class GachaUtility
         MasterDataManager.GetMasterGachaCeilExchangeSummaryMap(/* … */);
         if (x0 == 0) goto B12;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B7:
-        if (x21 != 0) goto B11;
-        if (w9 != 0) goto B10;
+    B14:
+        if (x20 != 0) goto B11;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1162,7 +1160,7 @@ class GachaUtility
 
     public static MasterGachaBonusItemReceivableRewardGroup GetNextGachaBonusSelectReward(MasterGacha master, GachaBonusRewardType targetType)
     {
-        // Generated implementations: 3, 356 bytes total.
+        // Generated implementations: 3, 352 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1193,24 +1191,24 @@ class GachaUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         MasterDataManager.GetMasterGachaBonusItemReceivableRewardGroupMap(/* … */);
-        if (w8 == 0) goto B11;
-        if (x21 != 0) goto B15;
-        goto B12;
+        if (w9 == 0) goto B20;
+        if (x1 != 0) goto B24;
+        goto B21;
 
-    B11:
+    B20:
         UnresolvedCall();
-        if (x21 != 0) goto B15;
+        if (x1 != 0) goto B24;
 
-    B12:
-        if (w9 != 0) goto B14;
+    B21:
+        if (w10 != 0) goto B23;
         UnresolvedCall();
 
-    B14:
+    B23:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B15:
+    B24:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -1256,12 +1254,12 @@ class GachaUtility
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -1347,12 +1345,12 @@ class GachaUtility
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B58:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -1459,7 +1457,7 @@ class GachaUtility
 
     public static float GetPredictedGachaBonusPoint(MasterGacha masterGacha, MasterGachaBehavior behavior, bool isPaidFirstUse)
     {
-        // Generated implementations: 3, 120 bytes total.
+        // Generated implementations: 3, 116 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1496,16 +1494,36 @@ class GachaUtility
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B11;
-        if (x22 != 0) goto B15;
-        goto B12;
+        if (w9 == 0) goto B58;
+        if (x1 != 0) goto B62;
+        goto B59;
 
-    B11:
+    B58:
         UnresolvedCall();
-        if (x22 != 0) goto B15;
+        if (x1 != 0) goto B62;
 
-    B12:
-        if (w9 != 0) goto B14;
+    B59:
+        if (w10 != 0) goto B61;
+        UnresolvedCall();
+
+    B61:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B62:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (w9 == 0) goto B65;
+        if (x1 != 0) goto B68;
+        goto B66;
+
+    B65:
+        UnresolvedCall();
+        if (x1 != 0) goto B68;
+
+    B66:
+        if (w10 != 0) goto B14;
         UnresolvedCall();
 
     B14:
@@ -1513,27 +1531,7 @@ class GachaUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B15:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B18;
-        if (x22 != 0) goto B22;
-        goto B19;
-
-    B18:
-        UnresolvedCall();
-        if (x22 != 0) goto B22;
-
-    B19:
-        if (w9 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B22:
+    B68:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         // cmp x8, #0
 
@@ -1547,9 +1545,12 @@ class GachaUtility
         // cmp w0, #6
         if (ArmCondition.EQ) goto B27;
         // cmp w0, #0xf
-        if (ArmCondition.EQ) goto B37;
+        if (ArmCondition.EQ) goto B26;
         // cmp w0, #7
         if (ArmCondition.NE) goto B38;
+        goto B54;
+
+    B26:
         goto B54;
 
     B27:
@@ -1568,9 +1569,6 @@ class GachaUtility
     B36:
         System.Math.Min(/* … */);
         goto B46;
-
-    B37:
-        goto B54;
 
     B38:
         _ = MasterGachaBehavior.CostResourceType;
@@ -1612,10 +1610,10 @@ class GachaUtility
         UnresolvedCall();
 
     B51:
-        if (w8 != 0) goto B53;
+        if (w8 != 0) goto B71;
         UnresolvedCall();
 
-    B53:
+    B71:
         CP.LogUtility.LogError(/* … */);
 
     B54:
@@ -1627,7 +1625,7 @@ class GachaUtility
 
     public static int GetRarityTotalWeight(MasterGacha gacha, CardRarityType rarity, bool useFixedBonusWeight)
     {
-        // Generated implementations: 2, 168 bytes total.
+        // Generated implementations: 2, 172 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1644,24 +1642,16 @@ class GachaUtility
         if (x19 == 0) goto B13;
         UnresolvedCall();
         if (x8 == 0) goto B12;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B17;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
         MasterDataManager.GetMasterGachaBonus(/* … */);
-        // cmp w8, #0
-        // ccmp x0, #0, #4, ne
-        if (ArmCondition.NE) goto B10;
+        if ((w9 & (1UL << 0)) == 0) goto B17;
+        if (x0 == 0) goto B17;
 
-    B8:
-        if (x8 != 0) goto B11;
-        goto B13;
-
-    B10:
-        // cmp w8, #0
-        if (x8 == 0) goto B13;
-
-    B11:
+    B17:
+        if (x9 == 0) goto B13;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
@@ -1748,7 +1738,7 @@ class GachaUtility
 
     public static bool HasRarity4Behaviour(MasterGacha gacha)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1866,34 +1856,34 @@ class GachaUtility
 
     public static bool IsColorfulPassGacha(MasterGachaBehavior masterGachaBehavior)
     {
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B9;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B3;
-        if (w8 == 0) goto B4;
+        if (ArmCondition.NE) goto B7;
+        if (w8 == 0) goto B8;
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         // cmp w8, #4
         return Result();
 
-    B5:
+    B9:
         UnresolvedCall();
     }
 
     public static bool IsDailyFreeSpinGacha(MasterGachaBehavior masterGachaBehavior)
     {
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         // cmp w8, #3
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -1997,31 +1987,28 @@ class GachaUtility
         if (ArmCondition.LT) goto B4;
 
     B8:
-        if (w8 == 0) goto B11;
-        if (x21 != 0) goto B15;
-        goto B12;
+        if (w8 == 0) goto B34;
+        if (x1 == 0) goto B12;
 
-    B11:
+    B33:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B18;
+        goto B16;
+
+    B34:
         UnresolvedCall();
-        if (x21 != 0) goto B15;
+        if (x1 != 0) goto B33;
 
     B12:
-        if (w9 != 0) goto B14;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B14:
+    B35:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B15:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B18;
-
-    B16:
-
-    B17:
-        return Result();
+        if ((w0 & (1UL << 0)) != 0) goto B16;
 
     B18:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -2054,7 +2041,11 @@ class GachaUtility
         if (x8 == 0) goto B22;
         // cmp w8, #0
         if (ArmCondition.LE) goto B22;
-        goto B16;
+
+    B16:
+
+    B17:
+        return Result();
 
     B31:
         UnresolvedCall();
@@ -2067,61 +2058,67 @@ class GachaUtility
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B16;
+        if (x20 == 0) goto B12;
         _ = MasterGacha.Type;
         // cmp w0, #2
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B16;
-        if (x8 == 0) goto B16;
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
+        if (x0 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        if (w9 == 0) goto B20;
         TimeUtility.IsWithinTime(/* … */);
         // cmp w8, #1
-        if (ArmCondition.LT) goto B15;
-        GachaUtility.GetBeginnerGachaEndTime(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B16;
-        if (x8 == 0) goto B16;
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
+        if (ArmCondition.GE) goto B21;
 
-    B13:
-        TimeUtility.IsWithinTime(/* … */);
-        goto B15;
-
-    B14:
+    B19:
+        return Result();
 
     B15:
         return Result();
 
-    B16:
+    B20:
+        UnresolvedCall();
+        TimeUtility.IsWithinTime(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B19;
+
+    B21:
+        GachaUtility.GetBeginnerGachaEndTime(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        TimeUtility.IsWithinTime(/* … */);
+        return Result();
+
+    B12:
         UnresolvedCall();
     }
 
     public static bool IsRequiredColorfulPassV2Gacha(MasterGachaBehavior masterGachaBehavior)
     {
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         // cmp w8, #0
         // ccmp w9, #4, #0, eq
         // ccmp w9, #3, #4, ne
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     public static void ResetGachaBonusSelectedItem(MasterGacha masterGacha)
     {
         ApplicationLocalSettings.LoadFromStorage(/* … */);
-        if (x20 == 0) goto B3;
+        if (x19 == 0) goto B3;
         if (x0 == 0) goto B3;
         ApplicationLocalSettings.SetGachaBonusSelectedItemId(/* … */);
         TailCall(Sekai.Extensions.ApplicationLocalSettingsExtensions.SaveToStorage);
@@ -2133,7 +2130,7 @@ class GachaUtility
     public static void ResetRecollectionGachaSelectedCard(MasterGacha masterGacha)
     {
         ApplicationLocalSettings.LoadFromStorage(/* … */);
-        if (x20 == 0) goto B3;
+        if (x19 == 0) goto B3;
         if (x0 == 0) goto B3;
         ApplicationLocalSettings.SetRecollectionGachaSelectedCardId(/* … */);
         TailCall(Sekai.Extensions.ApplicationLocalSettingsExtensions.SaveToStorage);
@@ -2144,11 +2141,11 @@ class GachaUtility
 
     public static bool ShouldShowRemainSpinCountView(MasterGacha gacha)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #0
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2159,7 +2156,7 @@ class GachaUtility
 
     public static void ShowGachaBonusRewardItemSelectDialog(MasterGacha masterGacha, MasterGachaBehavior masterBehavor, Action<bool, bool, MasterGachaBehavior> onClickOK)
     {
-        // Generated implementations: 2, 128 bytes total.
+        // Generated implementations: 2, 116 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2179,19 +2176,19 @@ class GachaUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x21 == 0) goto B8;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         GachaUtility.GetNextGachaBonusSelectReward(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x23 == 0) goto B8;
         TailCall(Sekai.GachaBonusRewardItemSelectDialog.Setup);
 
     B8:
@@ -2312,7 +2309,7 @@ class GachaUtility
         if (x0 == 0) goto B47;
         MasterDataManager.GetGachaTicket(/* … */);
         if (x0 == 0) goto B47;
-        if ((w9 & (1UL << 0)) != 0) goto B44;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B45;
         goto B46;
@@ -2320,7 +2317,7 @@ class GachaUtility
     B43:
         goto B12;
 
-    B44:
+    B51:
         if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B45:
@@ -2430,7 +2427,7 @@ class GachaUtility
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x21 == 0) goto B8;
         TailCall(Sekai.ScreenManager.WhiteOut);
 
     B8:
@@ -2439,7 +2436,7 @@ class GachaUtility
 
     public static UniTask TransitionSpinAnimationAsync(MasterCard card, bool hasCard, ScreenLayerBackground.BackgroundType backgroundType = (ScreenLayerBackground.BackgroundType)1)
     {
-        // Async MoveNext: 2596 bytes, 140 blocks, 58 conditional branches.
+        // Async MoveNext: 2476 bytes, 133 blocks, 51 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x2
         // Async call: Sekai.OutGameController.PlayBgm x1
@@ -2454,11 +2451,11 @@ class GachaUtility
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.WaitUntil..ctor x2
-        // Generated implementations: 5, 3288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 3164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2478,10 +2475,10 @@ class GachaUtility
     B2:
         UnresolvedCall();
         if (x20 == 0) goto B19;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B5:
+    B21:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         UserDataManager.GetGacha(/* … */);
@@ -2559,24 +2556,24 @@ class GachaUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B10;
-        if (x21 != 0) goto B14;
+        if (w8 == 0) goto B54;
+        if (x1 != 0) goto B56;
         goto B11;
 
-    B10:
+    B54:
         UnresolvedCall();
-        if (x21 != 0) goto B14;
+        if (x1 != 0) goto B56;
 
     B11:
-        if (w9 != 0) goto B13;
+        if (w9 != 0) goto B55;
         UnresolvedCall();
 
-    B13:
+    B55:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B56:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B27;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -2588,16 +2585,16 @@ class GachaUtility
         if (x8 == 0) goto B52;
         if (x0 == 0) goto B52;
         _ = ChargedCurrency.Total;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
 
-    B23:
+    B57:
         UnresolvedCall();
-        if (w8 == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B30;
-        goto B31;
+        goto B60;
 
     B27:
         goto B51;
@@ -2605,10 +2602,10 @@ class GachaUtility
     B28:
         goto B32;
 
-    B29:
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+    B59:
 
-    B30:
+    B60:
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
     B31:
@@ -2617,12 +2614,12 @@ class GachaUtility
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B32:
-        if ((w9 & (1UL << 0)) != 0) goto B35;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B36;
         goto B37;
 
-    B35:
+    B61:
         if ((w9 & (1UL << 0)) != 0) goto B37;
 
     B36:
@@ -2638,7 +2635,7 @@ class GachaUtility
         UnresolvedCall();
         // cmp w24, w22
         if (ArmCondition.LT) goto B51;
-        if (w8 == 0) goto B51;
+        if ((w8 & (1UL << 0)) == 0) goto B51;
         if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         goto B44;
@@ -2659,7 +2656,7 @@ class GachaUtility
         UnresolvedCall();
         // cmp w21, w22
         if (ArmCondition.LT) goto B51;
-        if (w8 == 0) goto B51;
+        if ((w8 & (1UL << 0)) == 0) goto B51;
         UnresolvedCall();
 
     B51:
@@ -2669,9 +2666,9 @@ class GachaUtility
         UnresolvedCall();
     }
 
-    public static bool TryGetRarityRateOf(MasterGacha gacha, CardRarityType rarity, out float rate, LotteryType lotteryType = (LotteryType)2)
+    public static bool TryGetRarityRateOf(MasterGacha gacha, CardRarityType rarity, out float rate, LotteryType lotteryType = (LotteryType)4)
     {
-        // Generated implementations: 3, 148 bytes total.
+        // Generated implementations: 3, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2698,7 +2695,7 @@ class GachaUtility
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B18;
-        // cmp w8, #2
+        // cmp w8, #4
         if (ArmCondition.NE) goto B9;
         if (w8 == 0) goto B12;
         if (x21 != 0) goto B16;
@@ -2745,11 +2742,11 @@ class GachaUtility
     {
         if (x0 == 0) goto B10;
         // cmp w23, #1
-        if (ArmCondition.LT) goto B9;
-        if (w8 != 0) goto B4;
+        if (ArmCondition.LT) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
         UserDataManager.GetGacha(/* … */);
@@ -2760,7 +2757,7 @@ class GachaUtility
 
     B8:
 
-    B9:
+    B14:
         // cmp w23, #0
         return Result();
 
@@ -2773,29 +2770,33 @@ class GachaUtility
         if (x0 == 0) goto B18;
         // cmp w8, #1
         if (ArmCondition.LT) goto B17;
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B24;
         goto B5;
 
+    B21:
+
     B4:
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B24;
 
     B5:
         // cmp w25, w9
         if (ArmCondition.GE) goto B15;
-        if (x8 == 0) goto B19;
-        if (w8 != 0) goto B9;
+        if (x8 == 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B24;
         UserDataManager.GetGacha(/* … */);
         if (x0 == 0) goto B4;
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B24;
         // cmp w25, w9
-        if (ArmCondition.HS) goto B20;
-        if (x9 == 0) goto B19;
-        goto B4;
+        if (ArmCondition.HS) goto B19;
+        if (x9 != 0) goto B21;
+
+    B24:
+        UnresolvedCall();
 
     B15:
         // cmp w8, #1
@@ -2809,20 +2810,17 @@ class GachaUtility
 
     B19:
         UnresolvedCall();
-
-    B20:
-        UnresolvedCall();
     }
 
     public static bool TryGetRemainSpinCount(MasterGachaBehavior behavior, out int remainCount)
     {
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B32;
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
     B3:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B32;
         MasterDataManager.GetMasterGacha(/* … */);
         if (x0 == 0) goto B26;
         // cmp w8, #1
@@ -2832,32 +2830,36 @@ class GachaUtility
 
     B8:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B32;
         MasterDataManager.GetMasterGacha(/* … */);
-        if (x0 == 0) goto B27;
-        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B32;
+        if (x8 == 0) goto B32;
         goto B13;
 
+    B29:
+
     B12:
-        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B32;
 
     B13:
         // cmp w25, w9
         if (ArmCondition.GE) goto B23;
-        if (x8 == 0) goto B27;
-        if (w8 != 0) goto B17;
+        if (x8 == 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B32;
         UserDataManager.GetGacha(/* … */);
         if (x0 == 0) goto B12;
-        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B32;
         // cmp w25, w9
-        if (ArmCondition.HS) goto B28;
-        if (x9 == 0) goto B27;
-        goto B12;
+        if (ArmCondition.HS) goto B27;
+        if (x9 != 0) goto B29;
+
+    B32:
+        UnresolvedCall();
 
     B23:
         // cmp w8, #1
@@ -2870,9 +2872,6 @@ class GachaUtility
         return Result();
 
     B27:
-        UnresolvedCall();
-
-    B28:
         UnresolvedCall();
     }
 

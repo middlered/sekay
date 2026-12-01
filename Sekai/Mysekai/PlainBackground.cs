@@ -285,19 +285,17 @@ class PlainBackground
         if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B11:
-        if (w8 == 0) goto B19;
+        if (w8 == 0) goto B24;
 
-    B12:
+    B22:
         if ((w8 & (1UL << 0)) != 0) goto B14;
-
-    B13:
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B16:
+    B23:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -307,12 +305,11 @@ class PlainBackground
 
     B18:
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B22;
 
-    B19:
+    B24:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B13;
-        goto B14;
+        goto B22;
 
     B21:
         UnresolvedCall();

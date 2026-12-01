@@ -10,15 +10,15 @@ class ReceiveFriendInviteListItem
 
     private void Approve()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
 
     B2:
         return;
 
-    B3:
+    B6:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B4:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
@@ -50,15 +50,15 @@ class ReceiveFriendInviteListItem
 
     private void Expire()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
 
     B2:
         return;
 
-    B3:
+    B6:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B4:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
@@ -96,10 +96,10 @@ class ReceiveFriendInviteListItem
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         MasterDataManager.GetMasterConfigToFloat(/* … */);
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         TimeUtility.GeAvailableTimeRemain(/* … */);
         ReceiveFriendInviteListItem.UpdateRestTextView(/* … */);
         if (x0 == 0) goto B15;
@@ -111,15 +111,15 @@ class ReceiveFriendInviteListItem
 
     private void Reject()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
 
     B2:
         return;
 
-    B3:
+    B6:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B4:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
@@ -151,17 +151,14 @@ class ReceiveFriendInviteListItem
         ReceiveFriendInviteListItem.UpdateRestTextView(/* … */);
         // fcmp s8, #0.0
         if (ArmCondition.HI) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
-        if (w8 == 0) goto B9;
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
 
     B8:
-        return;
-
-    B9:
-        CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         return;
     }
 

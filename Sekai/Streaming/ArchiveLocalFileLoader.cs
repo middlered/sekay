@@ -33,9 +33,6 @@ class ArchiveLocalFileLoader
         if ((x0 & (1UL << 63)) != 0) goto B32;
         goto B7;
 
-    B5:
-        CallIndirect(x9);
-
     B6:
         CallIndirect(x9);
         if ((x0 & (1UL << 63)) != 0) goto B26;
@@ -53,16 +50,21 @@ class ArchiveLocalFileLoader
         if (x0 == 0) goto B33;
         ReplayFrameData.Read(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if (x8 != 0) goto B5;
+        if (x8 == 0) goto B14;
+        CallIndirect(x9);
+        goto B6;
+
+    B14:
         if ((w8 & (1UL << 0)) == 0) goto B19;
         if (w8 == 0) goto B20;
 
     B16:
-        if ((w8 & (1UL << 0)) == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
 
-    B17:
-        if (w8 != 0) goto B22;
-        goto B6;
+    B36:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        goto B22;
 
     B19:
         UnresolvedCall();
@@ -70,12 +72,13 @@ class ArchiveLocalFileLoader
 
     B20:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
 
-    B21:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
     B22:
         if (w8 != 0) goto B24;
@@ -240,20 +243,18 @@ class ArchiveLocalFileLoader
 
     private ArchiveHeader LoadHeader(string path)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
         System.IO.File.Exists(/* … */);
-        if (w8 == 0) goto B5;
+        if (w0 == 0) goto B9;
         _ = System.Text.Encoding.UTF8;
         System.IO.File.ReadAllText(/* … */);
         System.String.IsNullOrEmpty(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B9;
         UnityEngine.JsonUtility.FromJson<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B9;
-
-    B5:
         return Result();
         // cmp w1, #1
         if (ArmCondition.NE) goto B11;

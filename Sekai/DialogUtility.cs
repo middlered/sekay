@@ -5,16 +5,16 @@ class DialogUtility
 {
     public static UniTask CheckRankUp(int characterId, int beforeRank, int currentRank)
     {
-        // Async MoveNext: 1092 bytes, 67 blocks, 30 conditional branches.
+        // Async MoveNext: 1056 bytes, 64 blocks, 27 conditional branches.
         // Async call: Sekai.CharacterRankUpSubWindowDialog.ShowRankUpDialog x1
         // Async call: Sekai.ScreenLayerInsertNoti.Execute x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 1104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1068 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -157,7 +157,7 @@ class DialogUtility
 
     public static UniTask ShowChallengeLivePlayDayRewardDialogIfNeeded()
     {
-        // Async MoveNext: 2084 bytes, 115 blocks, 45 conditional branches.
+        // Async MoveNext: 2044 bytes, 112 blocks, 42 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.DialogUtility.ShowRewardSelectDialog x1
@@ -167,11 +167,11 @@ class DialogUtility
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
         // Async call: Sekai.UserDataManager.GetChallengeLivePlayDay x1
         // Async call: System.String.op_Inequality x1
-        // Generated implementations: 2, 2096 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2056 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -233,7 +233,7 @@ class DialogUtility
 
     public static UniTask ShowGetCostumeDialog(IEnumerable<IEnumerable<UserResource>> userResourcesList)
     {
-        // Async MoveNext: 2572 bytes, 139 blocks, 59 conditional branches.
+        // Async MoveNext: 2524 bytes, 136 blocks, 56 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.CommonRewardSubWindowDialog.Setup x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
@@ -244,10 +244,10 @@ class DialogUtility
         // Async call: System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -257,7 +257,7 @@ class DialogUtility
 
     public static UniTask ShowGetCostumeDialog(UserResource[] userResourcesList, CancellationToken ct)
     {
-        // Async MoveNext: 1660 bytes, 84 blocks, 34 conditional branches.
+        // Async MoveNext: 1616 bytes, 81 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.CommonRewardSubWindowDialog.Setup x1
@@ -268,10 +268,10 @@ class DialogUtility
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -282,7 +282,7 @@ class DialogUtility
 
     public static UniTask ShowGetResourceDialogAsync(UserResource[] userResourcesList, string mainText, DialogBase.OpenSE se = (DialogBase.OpenSE)0, CancellationToken ct)
     {
-        // Async MoveNext: 1424 bytes, 74 blocks, 30 conditional branches.
+        // Async MoveNext: 1380 bytes, 71 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.CommonRewardSubWindowDialog.Setup x1
         // Async call: Sekai.CommonRewardSubWindowDialog.UpdateMessageText x1
@@ -292,11 +292,11 @@ class DialogUtility
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1456 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1412 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -363,7 +363,7 @@ class DialogUtility
 
     private static void ShowMissionRewardDialog(UserCharacterMissionV2Status[] missionV2Statuses, Action onComplete)
     {
-        // Generated implementations: 4, 344 bytes total.
+        // Generated implementations: 4, 340 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -468,10 +468,10 @@ class DialogUtility
     B32:
         if (x20 == 0) goto B37;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (w8 != 0) goto B35;
+        if (w9 != 0) goto B40;
         UnresolvedCall();
 
-    B35:
+    B40:
         TailCall(Sekai.UIUtility.ShowRewardDialog);
 
     B36:
@@ -483,7 +483,7 @@ class DialogUtility
 
     public static UniTask ShowMysekaiMenu(Action onChangeSite)
     {
-        // Async MoveNext: 2420 bytes, 161 blocks, 63 conditional branches.
+        // Async MoveNext: 2364 bytes, 157 blocks, 59 conditional branches.
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
         // Async call: Sekai.Mysekai.MysekaiMenuDialog.Setup x2
         // Async call: Sekai.Mysekai.MysekaiMenuDialog.ViewData..ctor x1
@@ -496,11 +496,11 @@ class DialogUtility
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 2, 2432 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2376 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -588,7 +588,7 @@ class DialogUtility
 
     private static void ShowRewardDialog(int characterId, int beforeRank, int currentRank, Action onFinish)
     {
-        // Generated implementations: 3, 140 bytes total.
+        // Generated implementations: 3, 124 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -628,20 +628,20 @@ class DialogUtility
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B7:
-        if (x23 != 0) goto B11;
-        if (w9 != 0) goto B10;
+    B36:
+        if (x1 != 0) goto B39;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B10:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B39:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B34;
@@ -650,16 +650,16 @@ class DialogUtility
         if (ArmCondition.LT) goto B29;
         goto B17;
 
-    B15:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B43:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-        // cmp w27, w8
+        // cmp w28, w8
         if (ArmCondition.GE) goto B29;
 
     B17:
@@ -679,18 +679,18 @@ class DialogUtility
 
     B22:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-        if (w8 == 0) goto B25;
-        if (x24 != 0) goto B16;
+        if (w8 == 0) goto B45;
+        if (x1 != 0) goto B43;
         goto B26;
 
-    B25:
+    B45:
         UnresolvedCall();
-        if (x24 != 0) goto B16;
+        if (x1 != 0) goto B43;
 
     B26:
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
-        goto B15;
+        goto B42;
 
     B28:
         if (ArmCondition.GE) goto B33;
@@ -698,10 +698,10 @@ class DialogUtility
     B29:
         if (x20 == 0) goto B34;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (w8 != 0) goto B32;
+        if (w9 != 0) goto B48;
         UnresolvedCall();
 
-    B32:
+    B48:
         UIUtility.ShowRewardDialog(/* … */);
         return;
 
@@ -713,7 +713,7 @@ class DialogUtility
 
     public static UniTask ShowRewardDialogs(int characterId, int beforeRank, int currentRank, UserCharacterMissionV2Status[] prevStatusMissions)
     {
-        // Async MoveNext: 3000 bytes, 160 blocks, 67 conditional branches.
+        // Async MoveNext: 2880 bytes, 151 blocks, 58 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x3
         // Async call: Sekai.DialogUtility.ShowMissionRewardDialog x1
@@ -726,11 +726,11 @@ class DialogUtility
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 10, 3412 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 10, 3292 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -740,7 +740,7 @@ class DialogUtility
 
     private static UniTask<MasterChallengeLivePlayDayReward> ShowRewardSelectDialog(MasterChallengeLivePlayDayRewardPeriod currentChallengeLivePlayDayRewardPeriod)
     {
-        // Async MoveNext: 2184 bytes, 110 blocks, 40 conditional branches.
+        // Async MoveNext: 2140 bytes, 107 blocks, 37 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ChallengeLivePlayDayRewardSelectDialog.Setup x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
@@ -755,17 +755,17 @@ class DialogUtility
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 7, 2428 bytes total.
+        // Generated implementations: 7, 2372 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

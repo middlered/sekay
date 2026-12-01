@@ -10,10 +10,10 @@ class TutorialUnitConfirmDialog
 
     public void Setup(UnitType unitType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UnitLogoLoader.Load);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

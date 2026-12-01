@@ -10,16 +10,16 @@ class InsertNoticeRoot
 
     public UniTask MoveAnime(Vector3 from, Vector3 to)
     {
-        // Async MoveNext: 1112 bytes, 66 blocks, 28 conditional branches.
+        // Async MoveNext: 1068 bytes, 63 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: DG.Tweening.ShortcutExtensions.DOMove x1
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.Transform.set_position x1
-        // Generated implementations: 2, 1124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -29,14 +29,14 @@ class InsertNoticeRoot
 
     public UniTask PlayInAnime()
     {
-        // Async MoveNext: 1296 bytes, 82 blocks, 35 conditional branches.
+        // Async MoveNext: 1248 bytes, 79 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.InsertNoticeRoot.RefreshHorizontalTweener x1
-        // Generated implementations: 2, 1308 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1260 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -46,14 +46,14 @@ class InsertNoticeRoot
 
     public UniTask PlayOutAnime()
     {
-        // Async MoveNext: 1296 bytes, 82 blocks, 35 conditional branches.
+        // Async MoveNext: 1248 bytes, 79 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.InsertNoticeRoot.RefreshHorizontalTweener x1
-        // Generated implementations: 2, 1308 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1260 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -18,24 +18,24 @@ class InventoryContent
 
     private void Execute()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask Initialize()
     {
-        // Async MoveNext: 1044 bytes, 64 blocks, 28 conditional branches.
+        // Async MoveNext: 1000 bytes, 61 blocks, 25 conditional branches.
         // Async call: Sekai.Menu.InventoryContent.InitializeTab x1
         // Async call: Sekai.Menu.InventoryContent.InitializeViews x1
         // Async call: Sekai.Menu.InventoryContent.SelectedViews x1
-        // Generated implementations: 2, 1056 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1012 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -170,7 +170,7 @@ class InventoryContent
 
     private void OnSelectCellTabList(UIPartsLeftTabListCellBase.ViewData data)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -185,9 +185,9 @@ class InventoryContent
         if (x20 == 0) goto B9;
         // cmp w10, w8
         if (ArmCondition.LO) goto B8;
-        // cmp x10, x1
+        // cmp x9, x1
         if (ArmCondition.NE) goto B8;
-        // cmp w11, w8
+        // cmp w10, w8
         if (ArmCondition.LO) goto B8;
         // cmp x8, x1
         if (ArmCondition.EQ) goto B10;
@@ -219,7 +219,7 @@ class InventoryContent
 
     private void RefreshTabList()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -301,12 +301,12 @@ class InventoryContent
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -315,12 +315,12 @@ class InventoryContent
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -329,12 +329,12 @@ class InventoryContent
     B16:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B42:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -367,24 +367,24 @@ class InventoryContent
 
     B29:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
 
-    B36:
+    B43:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B25;
         UnresolvedCall();
 
-    B39:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

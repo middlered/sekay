@@ -40,13 +40,13 @@ class VirtualLiveSettingMotionPage
 
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B47;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B70;
+        if ((w9 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B68:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -62,12 +62,12 @@ class VirtualLiveSettingMotionPage
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B69:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -96,7 +96,7 @@ class VirtualLiveSettingMotionPage
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 != 0) goto B53;
         // cmp w8, #8
-        if (ArmCondition.NE) goto B50;
+        if (ArmCondition.NE) goto B71;
         if ((w27 & (1UL << 0)) != 0) goto B6;
         goto B49;
 
@@ -130,23 +130,19 @@ class VirtualLiveSettingMotionPage
         goto B29;
 
     B46:
-        goto B52;
+        goto B72;
 
-    B47:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B51;
-        goto B66;
+    B70:
+        goto B71;
 
     B49:
 
-    B50:
+    B71:
+        // cmp w28, #7
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 != 0) goto B66;
 
-    B51:
-        // cmp w28, #7
-
-    B52:
+    B72:
         return Result();
 
     B53:
@@ -178,7 +174,7 @@ class VirtualLiveSettingMotionPage
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B51;
+        if (x19 == 0) goto B72;
 
     B66:
         UnresolvedCall();
@@ -191,7 +187,7 @@ class VirtualLiveSettingMotionPage
 
     private void CreateData()
     {
-        // Generated implementations: 6, 216 bytes total.
+        // Generated implementations: 6, 204 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -251,17 +247,17 @@ class VirtualLiveSettingMotionPage
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B112;
-        if (w8 == 0) goto B14;
-        if (x23 == 0) goto B15;
+        if (w8 == 0) goto B136;
+        if (x1 == 0) goto B15;
 
-    B12:
+    B135:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B18;
+        if (x0 != 0) goto B137;
         goto B112;
 
-    B14:
+    B136:
         UnresolvedCall();
-        if (x23 != 0) goto B12;
+        if (x1 != 0) goto B135;
 
     B15:
         if (w9 != 0) goto B17;
@@ -274,23 +270,25 @@ class VirtualLiveSettingMotionPage
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B112;
 
-    B18:
-        if (x9 == 0) goto B22;
+    B137:
+        if (x9 == 0) goto B138;
 
     B20:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.EQ) goto B140;
         if (ArmCondition.NE) goto B20;
 
-    B22:
+    B138:
         UnresolvedCall();
-        goto B24;
+        CallIndirect(x9);
+        if (x0 != 0) goto B25;
+        goto B43;
 
-    B23:
-
-    B24:
-        CallIndirect(x8);
+    B140:
+        CallIndirect(x9);
         if (x0 == 0) goto B43;
+
+    B25:
 
     B26:
         if (x9 == 0) goto B30;
@@ -309,7 +307,7 @@ class VirtualLiveSettingMotionPage
     B32:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B44;
-        if (x22 == 0) goto B115;
+        if (x22 == 0) goto B114;
         if (x9 == 0) goto B38;
 
     B36:
@@ -328,7 +326,7 @@ class VirtualLiveSettingMotionPage
         UnresolvedCall();
         CallConstructor<AvatarMotionCell.ViewData>(/* … */);
         if (x22 == 0) goto B113;
-        if (x0 == 0) goto B114;
+        if (x0 == 0) goto B115;
         UnresolvedCall();
         System.Linq.Enumerable.Min(/* … */);
         System.Linq.Enumerable.Max(/* … */);
@@ -478,7 +476,7 @@ class VirtualLiveSettingMotionPage
 
     B98:
         if (w8 == 0) goto B103;
-        if (x23 != 0) goto B107;
+        if (x23 != 0) goto B141;
         goto B104;
 
     B101:
@@ -488,7 +486,7 @@ class VirtualLiveSettingMotionPage
 
     B103:
         UnresolvedCall();
-        if (x23 != 0) goto B107;
+        if (x23 != 0) goto B141;
 
     B104:
         if (w9 != 0) goto B106;
@@ -499,7 +497,7 @@ class VirtualLiveSettingMotionPage
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B107:
+    B141:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -542,26 +540,26 @@ class VirtualLiveSettingMotionPage
     B119:
         UnresolvedCall();
         UnresolvedCall();
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
+        goto B142;
+        goto B142;
+        goto B142;
+        goto B142;
+        goto B142;
+        goto B142;
+        goto B142;
+        goto B142;
+        goto B142;
+        goto B142;
 
-    B129:
+    B142:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B133;
+        if (ArmCondition.NE) goto B144;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B45;
         goto B52;
 
-    B133:
+    B144:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -620,7 +618,7 @@ class VirtualLiveSettingMotionPage
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x22 == 0) goto B9;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -678,7 +676,8 @@ class VirtualLiveSettingMotionPage
 
     public override void InitializeData()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.VirtualLiveSettingMotionPage.CreateData);
 
     B2:
@@ -706,7 +705,7 @@ class VirtualLiveSettingMotionPage
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -1035,12 +1034,12 @@ class VirtualLiveSettingMotionPage
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -1078,23 +1077,23 @@ class VirtualLiveSettingMotionPage
 
     B25:
         UnresolvedCall();
-        goto B31;
-        goto B31;
-        goto B31;
-        goto B31;
-        goto B31;
-        goto B31;
+        goto B36;
+        goto B36;
+        goto B36;
+        goto B36;
+        goto B36;
+        goto B36;
 
-    B31:
+    B36:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B34;
+        if (ArmCondition.NE) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
 
-    B34:
+    B39:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1116,7 +1115,7 @@ class VirtualLiveSettingMotionPage
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B7;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:

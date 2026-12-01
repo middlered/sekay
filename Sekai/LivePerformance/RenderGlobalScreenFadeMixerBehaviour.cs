@@ -10,10 +10,10 @@ class RenderGlobalScreenFadeMixerBehaviour
 
     public override void OnBehaviourPause(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPause(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -38,10 +38,10 @@ class RenderGlobalScreenFadeMixerBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -89,13 +89,13 @@ class RenderGlobalScreenFadeMixerBehaviour
 
     B7:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B32;
+        if ((w0 & (1UL << 0)) != 0) goto B39;
         goto B10;
 
     B9:
         // cmp x9, x8
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B32;
+        if ((w0 & (1UL << 0)) != 0) goto B39;
 
     B10:
         if (x0 == 0) goto B33;
@@ -138,18 +138,18 @@ class RenderGlobalScreenFadeMixerBehaviour
         if (w8 == 0) goto B29;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        goto B32;
+        goto B39;
 
     B29:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B32;
+        if ((w0 & (1UL << 0)) != 0) goto B39;
 
     B30:
         if (x0 == 0) goto B33;
         Core.Streaming.StageManager.UpdateScreenFadeFromTimeline(/* … */);
 
-    B32:
+    B39:
         return;
 
     B33:

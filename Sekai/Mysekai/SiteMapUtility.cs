@@ -100,7 +100,7 @@ class SiteMapUtility
 
     public static MasterMysekaiRankRelease GetReleasedHarvestSite(int currentMysekaiRank)
     {
-        // Generated implementations: 2, 88 bytes total.
+        // Generated implementations: 2, 76 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -171,7 +171,7 @@ class SiteMapUtility
     B20:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B37;
-        if (x21 == 0) goto B57;
+        if (x21 == 0) goto B56;
         if (x9 == 0) goto B26;
 
     B24:
@@ -189,7 +189,7 @@ class SiteMapUtility
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x21 == 0) goto B55;
-        if (x0 == 0) goto B56;
+        if (x0 == 0) goto B57;
         MasterDataManager.GetMasterMysekaiSiteLevel(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x22 == 0) goto B54;
@@ -282,30 +282,30 @@ class SiteMapUtility
 
     B63:
         UnresolvedCall();
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
 
-    B77:
+    B82:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B81;
+        if (ArmCondition.NE) goto B84;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B38;
         goto B45;
 
-    B81:
+    B84:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -313,7 +313,7 @@ class SiteMapUtility
 
     public static bool IsReleasedMysekaiSite(MysekaiSiteType currentSiteType)
     {
-        // Generated implementations: 1, 60 bytes total.
+        // Generated implementations: 1, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -340,22 +340,24 @@ class SiteMapUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B57;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B76;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B78;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B76:
         UnresolvedCall();
-        goto B13;
+        CallIndirect(x9);
+        if (x0 != 0) goto B14;
+        goto B49;
 
-    B12:
-
-    B13:
-        CallIndirect(x8);
+    B78:
+        CallIndirect(x9);
         if (x0 == 0) goto B49;
+
+    B14:
         goto B16;
 
     B15:
@@ -468,28 +470,28 @@ class SiteMapUtility
 
     B58:
         UnresolvedCall();
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
 
-    B70:
+    B79:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B74;
+        if (ArmCondition.NE) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B40;
         goto B47;
 
-    B74:
+    B81:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -497,7 +499,7 @@ class SiteMapUtility
 
     public static bool IsReleasedMysekaiSiteOnNow(MysekaiSiteType currentSiteType)
     {
-        // Generated implementations: 1, 60 bytes total.
+        // Generated implementations: 1, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -524,22 +526,24 @@ class SiteMapUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B57;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B76;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B78;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B76:
         UnresolvedCall();
-        goto B13;
+        CallIndirect(x9);
+        if (x0 != 0) goto B14;
+        goto B49;
 
-    B12:
-
-    B13:
-        CallIndirect(x8);
+    B78:
+        CallIndirect(x9);
         if (x0 == 0) goto B49;
+
+    B14:
         goto B16;
 
     B15:
@@ -652,28 +656,28 @@ class SiteMapUtility
 
     B58:
         UnresolvedCall();
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
-        goto B70;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
 
-    B70:
+    B79:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B74;
+        if (ArmCondition.NE) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B40;
         goto B47;
 
-    B74:
+    B81:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -693,30 +697,30 @@ class SiteMapUtility
 
     B2:
         _ = Mysekai.Site.SiteManager.Instance;
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B18;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
-        if (x0 == 0) goto B20;
-        if (x9 == 0) goto B8;
+        if (x0 == 0) goto B18;
+        if (x9 == 0) goto B22;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B22:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B11;
-        goto B20;
+        goto B18;
 
-    B10:
-        CallIndirect(x8);
-        if (x0 == 0) goto B20;
+    B23:
+        CallIndirect(x9);
+        if (x0 == 0) goto B18;
 
     B11:
         _ = Mysekai.MysekaiSiteModel.SiteId;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B18;
         MasterDataManager.GetMasterMysekaiSite(/* … */);
         if (x0 == 0) goto B14;
         goto B15;
@@ -724,19 +728,19 @@ class SiteMapUtility
     B14:
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B17:
+    B24:
         WordingManager.Get(/* … */);
         System.String.Format(/* … */);
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B19:
+    B26:
         TailCall(Sekai.Mysekai.MysekaiUtility.DefaultNotice);
 
-    B20:
+    B18:
         UnresolvedCall();
     }
 
@@ -751,15 +755,15 @@ class SiteMapUtility
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         WordingManager.Get(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         TailCall(Sekai.Mysekai.MysekaiUtility.DefaultNotice);
     }
 

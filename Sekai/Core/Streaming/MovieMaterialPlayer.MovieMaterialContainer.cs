@@ -88,16 +88,16 @@ class MovieMaterialPlayer.MovieMaterialContainer
 
     public void SetAssetName(int id, string assetName)
     {
-        if ((w1 & (1UL << 31)) != 0) goto B4;
-        if (x8 == 0) goto B5;
+        if ((w1 & (1UL << 31)) != 0) goto B8;
+        if (x8 == 0) goto B9;
         // cmp w9, w1
-        if (ArmCondition.LE) goto B4;
+        if (ArmCondition.LE) goto B8;
         TailCall(Unresolved);
 
-    B4:
+    B8:
         return;
 
-    B5:
+    B9:
         UnresolvedCall();
     }
 
@@ -128,59 +128,59 @@ class MovieMaterialPlayer.MovieMaterialContainer
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x27 == 0) goto B28;
+        if (x26 == 0) goto B28;
 
-    B5:
-        // cmp w28, w8
+    B34:
+        // cmp w27, w8
         if (ArmCondition.GE) goto B29;
         UnresolvedCall();
         System.String.Format(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
-        // cmp w28, w8
+        // cmp w27, w8
         if (ArmCondition.HS) goto B30;
         UnresolvedCall();
         if (x8 == 0) goto B28;
-        // cmp w28, w9
+        // cmp w27, w9
         if (ArmCondition.HS) goto B30;
         if (x0 == 0) goto B28;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
-        if (x26 == 0) goto B28;
-        if (x0 == 0) goto B13;
+        if (x25 == 0) goto B28;
+        if (x0 == 0) goto B38;
         UnresolvedCall();
         if (x0 == 0) goto B31;
 
-    B13:
-        // cmp w28, w8
+    B38:
+        // cmp w27, w8
         if (ArmCondition.HS) goto B30;
         UnresolvedCall();
         if (x8 == 0) goto B28;
-        // cmp w28, w9
+        // cmp w27, w9
         if (ArmCondition.HS) goto B30;
         UnresolvedCall();
         CallConstructor<UnityEngine.Material>(/* … */);
-        if (x25 == 0) goto B28;
+        if (x24 == 0) goto B28;
         CriWare.CriManaMovieMaterialBase.set_material(/* … */);
         if (x8 == 0) goto B28;
-        // cmp w28, w9
+        // cmp w27, w9
         if (ArmCondition.HS) goto B30;
         if (x8 == 0) goto B28;
-        if (x26 != 0) goto B22;
+        if (x25 != 0) goto B43;
         UnresolvedCall();
         CallConstructor<CriWare.CriMana.Player.ShaderDispatchCallback>(/* … */);
         UnresolvedCall();
 
-    B22:
-        if (x25 == 0) goto B28;
+    B43:
+        if (x24 == 0) goto B28;
         UnresolvedCall();
         if (x8 == 0) goto B28;
-        // cmp w28, w9
+        // cmp w27, w9
         if (ArmCondition.HS) goto B30;
         if (x0 == 0) goto B28;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B28;
         UnityEngine.Transform.set_parent(/* … */);
-        if (x27 != 0) goto B5;
+        if (x26 != 0) goto B34;
 
     B28:
         UnresolvedCall();
@@ -285,18 +285,17 @@ class MovieMaterialPlayer.MovieMaterialContainer
         if (ArmCondition.LT) goto B28;
         goto B14;
 
-    B13:
-        // cmp x22, x21
+    B30:
         if (ArmCondition.EQ) goto B28;
 
     B14:
         if (x8 == 0) goto B7;
-        // cmp x21, x9
+        // cmp x20, x9
         if (ArmCondition.HS) goto B29;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B30;
         if (x8 == 0) goto B7;
-        // cmp x21, x9
+        // cmp x20, x9
         if (ArmCondition.HS) goto B29;
         if (w8 != 0) goto B21;
         UnresolvedCall();
@@ -308,11 +307,11 @@ class MovieMaterialPlayer.MovieMaterialContainer
         if (x0 == 0) goto B9;
         _ = CriWare.CriMana.Player.status;
         // cmp w0, #4
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B30;
         if (x0 == 0) goto B7;
         _ = CriWare.CriMana.Player.status;
         // cmp w0, #9
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B30;
 
     B27:
         return Result();

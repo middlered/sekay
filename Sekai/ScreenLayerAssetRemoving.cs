@@ -111,8 +111,8 @@ class ScreenLayerAssetRemoving
     {
         // fcmp s0, s8
         if (ArmCondition.HI) goto B3;
-        if (x0 == 0) goto B4;
-        CallIndirect(x9);
+        if (x8 == 0) goto B4;
+        CallIndirect(x10);
 
     B3:
         return;

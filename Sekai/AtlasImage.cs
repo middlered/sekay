@@ -91,35 +91,36 @@ class AtlasImage
 
     public void set_SpriteName(string value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B9;
 
-    B4:
-        if (w8 == 0) goto B10;
-        if (w8 != 0) goto B7;
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B7:
+    B20:
         UIUtility.GetSharedSprite(/* … */);
         goto B12;
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B4;
+        if (w0 != 0) goto B17;
 
     B9:
         return;
 
-    B10:
-        if (x21 == 0) goto B13;
+    B21:
+        if (x0 == 0) goto B13;
         UnityEngine.U2D.SpriteAtlas.GetSprite(/* … */);
 
     B12:

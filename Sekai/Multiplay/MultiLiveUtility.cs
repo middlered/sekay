@@ -11,8 +11,8 @@ class MultiLiveUtility
 
     public static int CalcComboCountWhileFeverBegin(NoteBase[] noteBases, EventBase[] eventBases)
     {
-        // Generated implementations: 1, 44 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 40 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -20,68 +20,68 @@ class MultiLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B28;
-        if (x20 == 0) goto B22;
-        // cmp w8, #1
+    B31:
+        if (x24 == 0) goto B28;
+        if (x20 == 0) goto B40;
+        // cmp w9, #1
         if (ArmCondition.LT) goto B29;
-        goto B7;
+        goto B36;
 
-    B6:
-        // cmp x25, x8
+    B35:
+        // cmp x26, x8
         if (ArmCondition.GE) goto B30;
 
-    B7:
-        if (x8 == 0) goto B6;
+    B36:
+        if (x8 == 0) goto B35;
         // cmp w12, w11
-        if (ArmCondition.LO) goto B6;
+        if (ArmCondition.LO) goto B35;
         // cmp x10, x9
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B35;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B35;
         goto B14;
 
-    B12:
+    B37:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B38:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
-        // cmp w27, w8
-        if (ArmCondition.GE) goto B6;
+        // cmp w19, w8
+        if (ArmCondition.GE) goto B35;
 
     B14:
         if (x8 == 0) goto B28;
         // fcmp s0, s8
-        if (ArmCondition.GE) goto B6;
+        if (ArmCondition.GE) goto B35;
         if (w8 == 0) goto B19;
-        if (x23 != 0) goto B13;
-        goto B20;
+        if (x23 != 0) goto B38;
+        goto B39;
 
     B19:
         UnresolvedCall();
-        if (x23 != 0) goto B13;
+        if (x23 != 0) goto B38;
 
-    B20:
-        if (w9 != 0) goto B12;
+    B39:
+        if (w9 != 0) goto B37;
         UnresolvedCall();
-        goto B12;
+        goto B37;
 
-    B22:
-        // cmp w8, #1
+    B40:
+        // cmp w9, #1
         if (ArmCondition.LT) goto B29;
-        goto B25;
+        goto B41;
 
     B24:
         if (ArmCondition.EQ) goto B29;
 
-    B25:
-        if (x11 == 0) goto B24;
-        // cmp w13, w12
+    B41:
+        if (x10 == 0) goto B24;
+        // cmp w12, w11
         if (ArmCondition.LO) goto B24;
-        // cmp x11, x9
+        // cmp x10, x8
         if (ArmCondition.NE) goto B24;
 
     B28:
@@ -110,16 +110,17 @@ class MultiLiveUtility
         if (x19 == 0) goto B8;
         UnresolvedCall();
         if (x8 == 0) goto B8;
-        if (w9 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B12;
         UnresolvedCall();
         CallConstructor<PostUserMultiLivePenaltyAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x22 == 0) goto B8;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
-    B7:
+    B12:
         return;
 
     B8:
@@ -357,9 +358,9 @@ class MultiLiveUtility
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B8;
         _ = ApplicationLocalSettings.DefaultMusicType;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B298;
 
-    B5:
+    B297:
         MusicUtility.TryGetMusicVideoCharactersFrom(/* … */);
         if (w0 == 0) goto B10;
 
@@ -368,9 +369,9 @@ class MultiLiveUtility
         goto B11;
 
     B8:
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B297;
 
-    B9:
+    B298:
         UnresolvedCall();
         MusicUtility.TryGetMusicVideoCharactersFrom(/* … */);
         if (w0 != 0) goto B6;
@@ -387,15 +388,15 @@ class MultiLiveUtility
     B15:
         UnresolvedCall();
         CallConstructor<MultiLiveFormationData>(/* … */);
-        if (x25 == 0) goto B17;
+        if (x25 == 0) goto B300;
         UnresolvedCall();
         if (x0 == 0) goto B141;
 
-    B17:
-        // cmp x20, x8
+    B300:
+        // cmp x23, x8
         if (ArmCondition.HS) goto B140;
         UnresolvedCall();
-        // cmp x20, x8
+        // cmp x23, x8
         if (ArmCondition.LT) goto B15;
 
     B19:
@@ -414,31 +415,31 @@ class MultiLiveUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B29;
+        if ((w0 & (1UL << 0)) == 0) goto B304;
         if (x8 == 0) goto B35;
         if ((w8 & (1UL << 0)) == 0) goto B36;
         goto B37;
 
-    B29:
+    B304:
         UnresolvedCall();
         CallConstructor<System.Random>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         // cmp w8, w24
-        // cmp w23, #1
-        if (ArmCondition.LT) goto B46;
-        if (x8 == 0) goto B44;
-        goto B33;
+        // cmp w24, #1
+        if (ArmCondition.LT) goto B309;
+        if (x8 == 0) goto B307;
+        goto B306;
 
-    B32:
-        // cmp w23, w20
-        if (ArmCondition.EQ) goto B46;
+    B305:
+        // cmp w24, w21
+        if (ArmCondition.EQ) goto B309;
 
-    B33:
-        // cmp w26, w20
-        if (ArmCondition.EQ) goto B32;
+    B306:
+        // cmp w23, w21
+        if (ArmCondition.EQ) goto B305;
         UnresolvedCall();
-        goto B32;
+        goto B305;
 
     B35:
         UnresolvedCall();
@@ -463,69 +464,69 @@ class MultiLiveUtility
         CP.LogUtility.LogError(/* … */);
         goto B111;
 
-    B44:
-        if (w26 != 0) goto B173;
-        // cmp w8, w23
+    B307:
+        if (w23 != 0) goto B173;
+        // cmp w8, w24
         if (ArmCondition.NE) goto B173;
 
-    B46:
+    B309:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x8 == 0) goto B159;
+        if (x20 == 0) goto B159;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B54;
-        goto B50;
+        if (ArmCondition.LT) goto B315;
+        goto B312;
 
-    B49:
+    B311:
         // cmp w27, w8
-        if (ArmCondition.GE) goto B53;
+        if (ArmCondition.GE) goto B314;
 
-    B50:
+    B312:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B49;
+        if ((w0 & (1UL << 0)) != 0) goto B311;
         if (x24 == 0) goto B142;
         UnresolvedCall();
-        goto B49;
+        goto B311;
 
-    B53:
+    B314:
 
-    B54:
+    B315:
         if (x24 == 0) goto B160;
         // cmp w9, w8
         if (ArmCondition.NE) goto B101;
         Multiplay.MultiLiveUtility.CreateFormationData(/* … */);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B318;
         UnresolvedCall();
         if (x0 == 0) goto B166;
 
-    B58:
-        // cmp w26, w8
+    B318:
+        // cmp w23, w8
         if (ArmCondition.HS) goto B163;
         UnresolvedCall();
         // cmp w8, #2
         if (ArmCondition.LT) goto B68;
-        if (x21 == 0) goto B169;
-        if (x22 == 0) goto B170;
+        if (x22 == 0) goto B169;
+        if (x21 == 0) goto B170;
 
-    B63:
+    B322:
         CallIndirect(x9);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         CallIndirect(x9);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Multiplay.MultiLiveUtility.CreateFormationData(/* … */);
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B323;
         UnresolvedCall();
         if (x0 == 0) goto B145;
 
-    B65:
-        // cmp w27, w8
+    B323:
+        // cmp w28, w8
         if (ArmCondition.HS) goto B144;
         UnresolvedCall();
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
-        // cmp w26, w8
-        if (ArmCondition.LT) goto B63;
+        // cmp w23, w8
+        if (ArmCondition.LT) goto B322;
 
     B68:
         // cmp w9, w8
@@ -537,7 +538,7 @@ class MultiLiveUtility
         UnresolvedCall();
 
     B73:
-        if (x24 != 0) goto B77;
+        if (x24 != 0) goto B326;
         if (w9 != 0) goto B76;
         UnresolvedCall();
 
@@ -546,9 +547,9 @@ class MultiLiveUtility
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B77:
+    B326:
         System.Array.Find<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B120;
+        if (x28 == 0) goto B120;
         UnresolvedCall();
         if (x0 == 0) goto B174;
         if (w1 == 0) goto B175;
@@ -562,36 +563,36 @@ class MultiLiveUtility
         if (ArmCondition.LS) goto B179;
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.LT) goto B92;
+        if (ArmCondition.LT) goto B332;
         if (x23 == 0) goto B181;
 
-    B87:
+    B329:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        // cmp x20, x8
+        // cmp x21, x8
         if (ArmCondition.HS) goto B182;
         if (x0 == 0) goto B192;
         MasterDataManager.GetMasterCard(/* … */);
         if (x0 == 0) goto B194;
-        // cmp x20, x8
+        // cmp x21, x8
         if (ArmCondition.HS) goto B146;
-        // cmp x20, x8
-        if (ArmCondition.LT) goto B87;
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B329;
 
-    B92:
+    B332:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         // cmp w8, #1
         if (ArmCondition.LT) goto B112;
-        goto B95;
+        goto B334;
 
-    B94:
+    B333:
         // cmp w24, w8
         if (ArmCondition.GE) goto B112;
 
-    B95:
+    B334:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B94;
+        if ((w0 & (1UL << 0)) != 0) goto B333;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B154;
@@ -600,7 +601,7 @@ class MultiLiveUtility
         if (x0 == 0) goto B155;
         if (x25 == 0) goto B157;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B94;
+        goto B333;
 
     B101:
         UnresolvedCall();
@@ -640,16 +641,16 @@ class MultiLiveUtility
         if (ArmCondition.LT) goto B128;
         goto B117;
 
-    B116:
-        // cmp x20, x8
+    B337:
+        // cmp x21, x8
         if (ArmCondition.GE) goto B128;
 
     B117:
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B116;
+        if ((w0 & (1UL << 0)) != 0) goto B337;
         if (x24 == 0) goto B161;
         UnresolvedCall();
-        goto B116;
+        goto B337;
 
     B120:
         UnresolvedCall();
@@ -673,9 +674,9 @@ class MultiLiveUtility
 
     B128:
         if (ArmCondition.LE) goto B111;
-        if (x8 == 0) goto B187;
+        if (x22 == 0) goto B187;
         if (x21 == 0) goto B188;
-        if (x24 == 0) goto B189;
+        if (x24 == 0) goto B340;
 
     B133:
         CallIndirect(x9);
@@ -900,7 +901,7 @@ class MultiLiveUtility
         UnresolvedCall();
         goto B294;
 
-    B189:
+    B340:
         CallIndirect(x9);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
@@ -1051,7 +1052,7 @@ class MultiLiveUtility
 
     public static RoomUserBasicInfo CreateMyBasicInfo()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1101,24 +1102,24 @@ class MultiLiveUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B151;
+        if (x25 == 0) goto B151;
         if (x0 == 0) goto B152;
         UserDataManager.GetCard(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x26 == 0) goto B153;
+        if (x28 == 0) goto B153;
         if (x0 == 0) goto B154;
         MasterDataManager.GetMasterCard(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B155;
         if (x0 == 0) goto B156;
         MasterDataManager.GetMasterGameCharacter(/* … */);
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B365;
         UnresolvedCall();
 
-    B16:
+    B365:
         CostumeUtility.GetWearingCostumeFromCard(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x24 == 0) goto B157;
+        if (x26 == 0) goto B157;
         if (x0 == 0) goto B158;
         MasterDataManager.GetMasterCostume3D(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1127,6 +1128,7 @@ class MultiLiveUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B160;
         MasterDataManager.GetMasterCostume3D(/* … */);
+        EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B161;
         if (x8 == 0) goto B162;
@@ -1134,70 +1136,73 @@ class MultiLiveUtility
         UnresolvedCall();
         CallConstructor<LiveDeckData>(/* … */);
         if (x20 == 0) goto B164;
+        if (x21 == 0) goto B165;
+        TotalPowerDataModel.UpdateTotalPower(/* … */);
+        _ = TotalPowerDataModel.TotalPower;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B165;
-        if (x8 == 0) goto B166;
+        if (x0 == 0) goto B166;
+        if (x8 == 0) goto B167;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B35;
+        if (x22 == 0) goto B372;
 
-    B28:
+    B370:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B125;
         if (x8 == 0) goto B126;
         // cmp w21, w8
-        if (ArmCondition.GE) goto B38;
+        if (ArmCondition.GE) goto B373;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B199;
         if (x0 == 0) goto B203;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x2 == 0) goto B205;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B28;
+        goto B370;
 
-    B35:
+    B372:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B125;
         if (x8 == 0) goto B126;
         // cmp w8, #1
-        if (ArmCondition.GE) goto B198;
+        if (ArmCondition.GE) goto B410;
 
-    B38:
-        if (x23 == 0) goto B167;
+    B373:
+        if (x23 == 0) goto B168;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         // cmp w8, w9
         if (ArmCondition.EQ) goto B42;
-        if (x26 == 0) goto B191;
+        if (x27 == 0) goto B191;
         UnresolvedCall();
 
     B42:
         // cmp w9, w8
         if (ArmCondition.EQ) goto B45;
-        if (x26 == 0) goto B192;
+        if (x27 == 0) goto B192;
         UnresolvedCall();
 
     B45:
         // cmp w9, w8
         if (ArmCondition.EQ) goto B48;
-        if (x26 == 0) goto B193;
+        if (x27 == 0) goto B193;
         UnresolvedCall();
 
     B48:
         // cmp w9, w8
-        if (ArmCondition.EQ) goto B51;
-        if (x26 == 0) goto B194;
+        if (ArmCondition.EQ) goto B379;
+        if (x27 == 0) goto B194;
         UnresolvedCall();
 
-    B51:
+    B379:
         // cmp w9, w8
-        if (ArmCondition.NE) goto B54;
-        if (x26 != 0) goto B56;
+        if (ArmCondition.NE) goto B381;
+        if (x27 != 0) goto B56;
         UnresolvedCall();
         goto B360;
 
-    B54:
-        if (x26 == 0) goto B195;
+    B381:
+        if (x27 == 0) goto B195;
         UnresolvedCall();
 
     B56:
@@ -1205,37 +1210,37 @@ class MultiLiveUtility
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.LT) goto B67;
-        if (x28 == 0) goto B184;
-        if (x27 == 0) goto B185;
-        if (x21 == 0) goto B189;
+        if (ArmCondition.LT) goto B390;
+        if (x21 == 0) goto B184;
+        if (x28 == 0) goto B185;
+        if (x22 == 0) goto B189;
 
-    B61:
+    B386:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // cmp x22, x8
+        // cmp x23, x8
         if (ArmCondition.HS) goto B190;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x20 == 0) goto B201;
         UserDataManager.GetCard(/* … */);
         if (x0 == 0) goto B207;
-        // cmp x22, x8
+        // cmp x23, x8
         if (ArmCondition.HS) goto B210;
-        // cmp x22, x8
+        // cmp x23, x8
         if (ArmCondition.HS) goto B127;
         UnresolvedCall();
-        // cmp x22, x8
-        if (ArmCondition.LT) goto B61;
+        // cmp x23, x8
+        if (ArmCondition.LT) goto B386;
 
-    B67:
+    B390:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         System.String.op_Equality(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B168;
+        if (x20 == 0) goto B169;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B74;
+        if ((w0 & (1UL << 0)) == 0) goto B393;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B196;
         UserDataManager.GetHonorMissionMap(/* … */);
@@ -1252,34 +1257,34 @@ class MultiLiveUtility
         UnresolvedCall();
         goto B75;
 
-    B74:
+    B393:
         UnresolvedCall();
         CallConstructor<MultiLive.RoomUserHonorInfo>(/* … */);
         UnresolvedCall();
 
     B75:
         UnresolvedCall();
-        if (x0 == 0) goto B169;
-        if (w1 == 0) goto B170;
+        if (x0 == 0) goto B170;
+        if (w1 == 0) goto B171;
         // cmp w1, #1
-        if (ArmCondition.EQ) goto B171;
+        if (ArmCondition.EQ) goto B172;
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.LT) goto B96;
+        if (ArmCondition.LT) goto B399;
         goto B81;
 
-    B80:
-        // cmp x27, x8
-        if (ArmCondition.GE) goto B96;
+    B396:
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B399;
 
     B81:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B91;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B139;
-        UserDataManager.GetHonorMissionMap(/* … */);
         if (x0 == 0) goto B140;
+        UserDataManager.GetHonorMissionMap(/* … */);
+        if (x0 == 0) goto B141;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B86;
@@ -1289,65 +1294,65 @@ class MultiLiveUtility
         HonorUtility.TryFindUserHonorMission(/* … */);
         UnresolvedCall();
         CallConstructor<MultiLive.RoomUserHonorInfo>(/* … */);
-        if (x19 == 0) goto B141;
-        if (x21 == 0) goto B89;
+        if (x19 == 0) goto B139;
+        if (x21 == 0) goto B397;
         UnresolvedCall();
         if (x0 == 0) goto B143;
 
-    B89:
-        // cmp x27, x8
+    B397:
+        // cmp x23, x8
         if (ArmCondition.HS) goto B137;
         UnresolvedCall();
-        goto B80;
+        goto B396;
 
     B91:
         UnresolvedCall();
         CallConstructor<MultiLive.RoomUserHonorInfo>(/* … */);
         if (x19 == 0) goto B142;
-        if (x21 == 0) goto B94;
+        if (x21 == 0) goto B398;
         UnresolvedCall();
         if (x0 == 0) goto B144;
 
-    B94:
-        // cmp x27, x8
+    B398:
+        // cmp x23, x8
         if (ArmCondition.HS) goto B138;
         UnresolvedCall();
-        goto B80;
+        goto B396;
 
-    B96:
+    B399:
         _ = UserCharacterCostume3D.UnitType;
-        if (x8 == 0) goto B172;
-        if (x9 == 0) goto B173;
-        if (x10 == 0) goto B174;
+        if (x8 == 0) goto B173;
+        if (x8 == 0) goto B174;
+        if (x9 == 0) goto B175;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B175;
         if (x0 == 0) goto B176;
+        if (x0 == 0) goto B177;
         _ = UserConfig.FriendRequestStatus;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B177;
-        if (w8 == 0) goto B178;
+        if (x0 == 0) goto B178;
+        if (w8 == 0) goto B179;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B179;
+        if (ArmCondition.EQ) goto B180;
         // cmp w8, #2
-        if (ArmCondition.LS) goto B180;
+        if (ArmCondition.LS) goto B181;
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B181;
+        if (ArmCondition.EQ) goto B182;
         // cmp w8, #4
-        if (ArmCondition.LS) goto B182;
+        if (ArmCondition.LS) goto B183;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B119;
+        if (ArmCondition.LT) goto B408;
 
     B109:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B132;
+        if (x0 == 0) goto B134;
         MasterDataManager.GetMasterCard(/* … */);
-        if (x0 == 0) goto B133;
-        if (x8 == 0) goto B134;
+        if (x0 == 0) goto B135;
+        if (x8 == 0) goto B132;
         // cmp x24, x9
         if (ArmCondition.HS) goto B130;
-        if (x19 == 0) goto B135;
+        if (x25 == 0) goto B133;
         // cmp x24, x8
         if (ArmCondition.HS) goto B129;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1359,9 +1364,9 @@ class MultiLiveUtility
         // cmp x24, x8
         if (ArmCondition.LT) goto B109;
 
-    B119:
+    B408:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B183;
+        if (x0 == 0) goto B409;
         UserDataManager.GetUserPlayerFrame(/* … */);
         if (x0 == 0) goto B122;
         goto B123;
@@ -1611,6 +1616,10 @@ class MultiLiveUtility
         UnresolvedCall();
         goto B360;
 
+    B409:
+        UnresolvedCall();
+        goto B360;
+
     B184:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
@@ -1663,7 +1672,7 @@ class MultiLiveUtility
         UnresolvedCall();
         goto B360;
 
-    B198:
+    B410:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 != 0) goto B202;
 
@@ -1859,6 +1868,10 @@ class MultiLiveUtility
         goto B354;
         goto B354;
         goto B354;
+        goto B354;
+        goto B354;
+        goto B354;
+        goto B354;
 
     B354:
         // cmp w1, #1
@@ -1890,7 +1903,7 @@ class MultiLiveUtility
 
     private static ValueTuple<int, string> DeterminePublishLobbyCore(MultiliveLobbyType lobbyType, MultiLiveRoomBase room, string freeKey, string veteranKey)
     {
-        // Generated implementations: 3, 128 bytes total.
+        // Generated implementations: 3, 124 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1968,12 +1981,13 @@ class MultiLiveUtility
 
     B20:
         _ = MultiLive.MultiLiveRoomBase.TotalPowerLowerLimit;
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
 
-    B22:
+    B70:
         UnresolvedCall();
-        if (w8 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         _ = MultiLive.MultiLiveRoomBase.TotalPowerLowerLimit;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x26 == 0) goto B45;
@@ -1993,12 +2007,12 @@ class MultiLiveUtility
     B30:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B42;
-        if ((w9 & (1UL << 0)) != 0) goto B34;
+        if ((w9 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B35;
         goto B36;
 
-    B34:
+    B71:
         if ((w9 & (1UL << 0)) != 0) goto B36;
 
     B35:
@@ -2146,7 +2160,7 @@ class MultiLiveUtility
         UnresolvedCall();
 
     B2:
-        if (x22 == 0) goto B14;
+        if (x22 == 0) goto B15;
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
@@ -2159,19 +2173,18 @@ class MultiLiveUtility
         if (ArmCondition.LO) goto B10;
         // cmp x11, x10
         if (ArmCondition.NE) goto B10;
-        if (w10 == 0) goto B10;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B10;
         Core.Live.LiveViewExt.StartMultiLiveFeverMode(/* … */);
 
     B10:
         // cmp w9, w11
-        if (ArmCondition.LO) goto B15;
+        if (ArmCondition.LO) goto B22;
         // cmp x8, x10
-        if (ArmCondition.NE) goto B15;
-        if (w8 == 0) goto B15;
-        Core.Live.LiveViewExt.EndMultiLiveFeverMode(/* … */);
-        goto B15;
+        if (ArmCondition.EQ) goto B23;
 
-    B14:
+    B22:
+        return Result();
 
     B15:
         return Result();
@@ -2181,6 +2194,12 @@ class MultiLiveUtility
         if (ArmCondition.GE) goto B18;
         Core.Live.LiveViewExt.StartMultiLiveFeverCharge(/* … */);
         goto B6;
+
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
+        Core.Live.LiveViewExt.EndMultiLiveFeverMode(/* … */);
+        return Result();
 
     B18:
         goto B6;
@@ -2215,17 +2234,37 @@ class MultiLiveUtility
 
     public static string GetCurrentMusicBundleName(MasterMusicAllModel masterMusicAll)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         ApplicationLocalSettings.LoadFromStorage(/* … */);
-        Multiplay.MultiLiveUtility.GetLiveTypeEnum(/* … */);
-        if (x21 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B9:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B6;
+        if (x8 == 0) goto B12;
+        // cmp w12, w11
+        if (ArmCondition.HS) goto B13;
+
+    B12:
+        goto B15;
+
+    B13:
+        // cmp x10, x9
+        if (ArmCondition.NE) goto B15;
+        // cmp w8, #1
+
+    B15:
+        if (x20 == 0) goto B6;
         _ = ApplicationLocalSettings.DefaultMusicType;
         UnresolvedCall();
         CallConstructor<MusicViewDataBase>(/* … */);
-        if (x21 == 0) goto B6;
+        if (x20 == 0) goto B6;
         if (x0 == 0) goto B6;
         TailCall(Sekai.MasterMusicVocalModel.get_AssetBundleName);
 
@@ -2270,7 +2309,32 @@ class MultiLiveUtility
 
     public static LiveType GetLiveType()
     {
-        TailCall(Sekai.Multiplay.MultiLiveUtility.GetLiveTypeEnum);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        if (x8 == 0) goto B8;
+        // cmp w12, w11
+        if (ArmCondition.HS) goto B9;
+
+    B7:
+        return Result();
+
+    B8:
+        return Result();
+
+    B9:
+        // cmp x10, x9
+        if (ArmCondition.NE) goto B7;
+        // cmp w8, #1
+        return Result();
+
+    B11:
+        UnresolvedCall();
     }
 
     public static LiveType GetLiveTypeEnum()
@@ -2312,7 +2376,7 @@ class MultiLiveUtility
 
     public static int[] GetValidMusicIdArray(MusicDifficulty[] allowedDifficulties)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2342,20 +2406,20 @@ class MultiLiveUtility
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B7:
-        if (x20 != 0) goto B11;
-        if (w9 != 0) goto B10;
+    B18:
+        if (x1 != 0) goto B21;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B10:
+    B20:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B21:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
 
@@ -2365,7 +2429,7 @@ class MultiLiveUtility
 
     private static string GetWordingKeyByErrorCode(ErrorReason errorReason)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2376,27 +2440,19 @@ class MultiLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w19, #0xc8
-        if (ArmCondition.LE) goto B4;
+    B11:
         // cmp w19, #0x192
         // cmp w19, #0x193
         // cmp w19, #0x190
         // cmp w19, #0x12e
         // cmp w19, #0x191
-        return Result();
-
-    B4:
-        // cmp w9, #4
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x11);
-        return Result();
-
-    B7:
         // cmp w19, #0xc8
-        return Result();
-        return Result();
-        return Result();
+        // cmp w19, #0x69
+        // cmp w19, #0x67
+        // cmp w19, #0x66
+        // cmp w19, #0x65
+        // cmp w19, #0x66
+        // cmp w19, #0xc8
         return Result();
     }
 
@@ -2587,7 +2643,7 @@ class MultiLiveUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         _ = UserDataManager.IsMultiLivePenalty;
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B16;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -2598,9 +2654,9 @@ class MultiLiveUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         _ = UserDataManager.MultiLivePenaltyEndAt;
-        if (x20 == 0) goto B11;
+        if (x19 == 0) goto B11;
 
-    B10:
+    B16:
         return Result();
 
     B11:
@@ -2616,7 +2672,7 @@ class MultiLiveUtility
 
     private static bool IsValidRandomMusic(int musicId, MusicDifficulty[] allowedDifficulties, long currentTime)
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2961,7 +3017,7 @@ class MultiLiveUtility
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B18;
+        if (x22 == 0) goto B18;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         if (w8 == 0) goto B16;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -3032,7 +3088,7 @@ class MultiLiveUtility
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B18;
+        if (x24 == 0) goto B18;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (w8 == 0) goto B16;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -3093,25 +3149,25 @@ class MultiLiveUtility
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B22;
         ScreenManager.GetActiveDialog(/* … */);
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B25;
         UnityEngine.Object.op_Implicit(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
         goto B21;
 
-    B11:
+    B25:
         UnresolvedCall();
         UnityEngine.Object.op_Implicit(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B21;
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B14:
+    B26:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B22;
+        if (x21 == 0) goto B22;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         if (w8 == 0) goto B20;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -3171,12 +3227,12 @@ class MultiLiveUtility
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B28;
         ScreenManager.GetActiveDialog(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B30;
         // cmp w11, w10
-        if (ArmCondition.HS) goto B26;
+        if (ArmCondition.HS) goto B32;
 
-    B12:
-        goto B27;
+    B30:
+        return Result();
 
     B13:
         // cmp w19, #0x190
@@ -3215,12 +3271,10 @@ class MultiLiveUtility
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B28;
         UnityEngine.Object.set_name(/* … */);
-        goto B27;
+        return Result();
 
-    B26:
+    B32:
         // cmp x9, x8
-
-    B27:
         return Result();
 
     B28:
@@ -3266,21 +3320,21 @@ class MultiLiveUtility
         ScreenManager.EnableTapScreenForce(/* … */);
         if (w21 == 0) goto B13;
         Multiplay.MultiLiveUtility.CheckStatusAndReportOwn(/* … */);
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B25;
         goto B14;
 
     B13:
         Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus(/* … */);
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B25;
 
     B14:
         UnresolvedCall();
 
-    B15:
+    B25:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B24;
+        if (x23 == 0) goto B24;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         if (w8 == 0) goto B19;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -3341,14 +3395,14 @@ class MultiLiveUtility
         Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus(/* … */);
 
     B9:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B11:
+    B21:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B20;
+        if (x22 == 0) goto B20;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Inequality(/* … */);

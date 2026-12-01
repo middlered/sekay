@@ -205,7 +205,7 @@ class ScreenLayerEventExchange
         if (x19 == 0) goto B9;
         if (x8 == 0) goto B9;
         // cmp w8, #0x199
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B10;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -215,7 +215,7 @@ class ScreenLayerEventExchange
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
         return Result();
 
-    B8:
+    B10:
         return Result();
 
     B9:
@@ -285,12 +285,12 @@ class ScreenLayerEventExchange
     B9:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B58:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -321,24 +321,24 @@ class ScreenLayerEventExchange
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B23:
-        if (w8 == 0) goto B26;
-        if (x21 != 0) goto B30;
+        if (w8 == 0) goto B60;
+        if (x1 != 0) goto B62;
         goto B27;
 
-    B26:
+    B60:
         UnresolvedCall();
-        if (x21 != 0) goto B30;
+        if (x1 != 0) goto B62;
 
     B27:
-        if (w9 != 0) goto B29;
+        if (w9 != 0) goto B61;
         UnresolvedCall();
 
-    B29:
+    B61:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B30:
+    B62:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
@@ -376,29 +376,29 @@ class ScreenLayerEventExchange
 
     B42:
         UnresolvedCall();
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
-        goto B54;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
 
-    B54:
+    B63:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B66;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B23;
         UnresolvedCall();
 
-    B57:
+    B66:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -415,7 +415,7 @@ class ScreenLayerEventExchange
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 1996 bytes, 137 blocks, 51 conditional branches.
+        // Async MoveNext: 1976 bytes, 133 blocks, 47 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource..ctor x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource.TrySetResult x1
@@ -430,11 +430,11 @@ class ScreenLayerEventExchange
         // Async call: Sekai.ScreenManager.get_Instance x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -445,7 +445,7 @@ class ScreenLayerEventExchange
 
     private void OnClickCell(EventExchangeCell cell)
     {
-        // Async MoveNext: 1792 bytes, 113 blocks, 40 conditional branches.
+        // Async MoveNext: 1780 bytes, 112 blocks, 39 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.AdRewardManager.DisplayAd x1
         // Async call: Sekai.EventExchangeCardConfirmDialog.Setup x1
@@ -458,11 +458,11 @@ class ScreenLayerEventExchange
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 3, 2108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2096 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -483,14 +483,14 @@ class ScreenLayerEventExchange
         if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         ScreenLayerEventExchange.RefreshListView(/* … */);
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B14;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
 
     B7:
         return;
 
-    B8:
+    B14:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
@@ -539,7 +539,7 @@ class ScreenLayerEventExchange
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -614,10 +614,10 @@ class ScreenLayerEventExchange
         if (x8 == 0) goto B11;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         UIUtility.ShowRewardDialog(/* … */);
         TailCall(Sekai.ScreenLayerEventExchange.UpdateSelectTabCellDataRelation);
 
@@ -635,7 +635,7 @@ class ScreenLayerEventExchange
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 1, 516 bytes total.
+        // Generated implementations: 1, 492 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -747,10 +747,10 @@ class ScreenLayerEventExchange
 
     protected override void OnSelectTabCell(EventExchangeTabCellData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         ScreenLayerExchangeBase<object>.OnSelectTabCell(/* … */);
         TailCall(Sekai.ScreenLayerEventExchange.UpdateSelectTabCellDataRelation);
     }
@@ -807,15 +807,15 @@ class ScreenLayerEventExchange
         if (x19 == 0) goto B16;
         UnityEngine.RectTransform.set_anchorMin(/* … */);
         UnityEngine.RectTransform.set_anchorMax(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B11:
+    B18:
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B13:
+    B19:
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         TailCall(UnityEngine.Transform.set_localScale);
 
@@ -842,12 +842,12 @@ class ScreenLayerEventExchange
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -927,12 +927,12 @@ class ScreenLayerEventExchange
     B8:
         if (x8 == 0) goto B54;
         if (x8 == 0) goto B54;
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B57;
         TimeUtility.IsWithinCurrentTime(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B27;
         goto B46;
 
-    B13:
+    B57:
         UnresolvedCall();
         TimeUtility.IsWithinCurrentTime(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B27;
@@ -940,20 +940,20 @@ class ScreenLayerEventExchange
 
     B15:
         WorldBloomChapterUtility.GetOpenMasterWorldBloom(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
 
-    B17:
+    B58:
         UnresolvedCall();
-        // cmp w8, #0
-        // ccmp x21, #0, #4, ne
+        // cmp w8, #1
+        // ccmp x21, #0, #4, eq
         if (ArmCondition.EQ) goto B46;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -969,7 +969,7 @@ class ScreenLayerEventExchange
         UnresolvedCall();
         // cmp w21, w23
         if (ArmCondition.NE) goto B46;
-        if (w8 == 0) goto B46;
+        if ((w8 & (1UL << 0)) == 0) goto B46;
 
     B27:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1029,7 +1029,7 @@ class ScreenLayerEventExchange
         if (x8 == 0) goto B54;
         if (x0 == 0) goto B54;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B50;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
 
     B50:
@@ -1079,12 +1079,12 @@ class ScreenLayerEventExchange
     B10:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -1120,23 +1120,23 @@ class ScreenLayerEventExchange
 
     B26:
         UnresolvedCall();
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
 
-    B32:
+    B37:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B22;
         UnresolvedCall();
 
-    B35:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1525,10 +1525,15 @@ class ScreenLayerEventExchange
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         MasterEvent.IsWorldBloomEvent(/* … */);
-        if (w8 == 0) goto B17;
+        if (w0 == 0) goto B22;
         if (x8 == 0) goto B18;
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+
+    B22:
+        return Result();
+
+    B7:
         if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
@@ -1546,8 +1551,6 @@ class ScreenLayerEventExchange
         // cmp w8, w9
         if (ArmCondition.HS) goto B19;
         if (x8 == 0) goto B18;
-
-    B17:
         return Result();
 
     B18:

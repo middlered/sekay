@@ -32,24 +32,24 @@ class DeckListView.DeckListData
         return Result();
 
     B7:
-        if (w8 == 0) goto B10;
-        if (x20 != 0) goto B14;
+        if (w8 == 0) goto B18;
+        if (x1 != 0) goto B20;
         goto B11;
 
-    B10:
+    B18:
         UnresolvedCall();
-        if (x20 != 0) goto B14;
+        if (x1 != 0) goto B20;
 
     B11:
-        if (w9 != 0) goto B13;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B13:
+    B19:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B20:
         TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
 
     B15:
@@ -79,7 +79,7 @@ class DeckListView.DeckListData
 
     private void Setup()
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -114,10 +114,10 @@ class DeckListView.DeckListData
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B24;
-        if (x9 == 0) goto B24;
+        if (x8 == 0) goto B24;
 
-    B12:
-        // cmp w8, w9
+    B57:
+        // cmp w9, w8
         if (ArmCondition.GE) goto B36;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
@@ -145,7 +145,7 @@ class DeckListView.DeckListData
         // cmp w21, w8
         if (ArmCondition.HS) goto B54;
         UnresolvedCall();
-        if (x9 != 0) goto B12;
+        if (x8 != 0) goto B57;
 
     B24:
         UnresolvedCall();

@@ -5,14 +5,14 @@ class ReorderableElement
 {
     public ReorderableElement()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -32,7 +32,8 @@ class ReorderableElement
 
     public void OnBeginDrag(PointerEventData eventData)
     {
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x22 == 0) goto B27;
         if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
@@ -69,16 +70,13 @@ class ReorderableElement
         // cmp w8, w9
         if (ArmCondition.NE) goto B10;
         if (x8 == 0) goto B27;
-        if (w9 == 0) goto B18;
-        if (w8 != 0) goto B20;
-        goto B26;
-
-    B18:
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         if (x0 == 0) goto B27;
         CallIndirect(x9);
-        if (w8 == 0) goto B26;
 
-    B20:
+    B31:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
         if (x0 == 0) goto B27;
         UI.ReorderableList.ScreenPointToLocalPoint(/* … */);
         if (w0 == 0) goto B24;
@@ -102,7 +100,8 @@ class ReorderableElement
 
     public void OnDrag(PointerEventData eventData)
     {
-        if (w8 == 0) goto B32;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B32;
         if (x22 == 0) goto B33;
         if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
@@ -137,8 +136,10 @@ class ReorderableElement
         // cmp w8, w9
         if (ArmCondition.NE) goto B32;
         if (x0 == 0) goto B33;
-        if (w8 == 0) goto B23;
-        if (w8 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         UI.ReorderableList.ScreenPointToLocalPoint(/* … */);
         if (w0 == 0) goto B31;
         _ = UI.ReorderableElement.RectTransform;
@@ -146,29 +147,19 @@ class ReorderableElement
         _ = UnityEngine.Transform.localPosition;
         if (x8 == 0) goto B33;
         if (x8 == 0) goto B33;
-        if (w9 == 0) goto B25;
-        goto B26;
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B42;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B43;
+
+    B39:
+        _ = UI.ReorderableElement.RectTransform;
+        if (x0 != 0) goto B44;
+        goto B33;
 
     B23:
         if (x0 == 0) goto B33;
         CallIndirect(x9);
-        goto B31;
-
-    B25:
-
-    B26:
-        if (w8 == 0) goto B28;
-
-    B28:
-        _ = UI.ReorderableElement.RectTransform;
-        if (x0 == 0) goto B33;
-        _ = UnityEngine.Transform.localPosition;
-        // fcmp s0, s1
-        // ccmp w8, #0, #0, le
-        UnresolvedCall();
-        _ = UI.ReorderableElement.RectTransform;
-        if (x0 == 0) goto B33;
-        UnityEngine.Transform.set_localPosition(/* … */);
 
     B31:
         UnresolvedCall();
@@ -176,13 +167,31 @@ class ReorderableElement
     B32:
         return;
 
+    B42:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B39;
+
+    B43:
+        _ = UI.ReorderableElement.RectTransform;
+        if (x0 == 0) goto B33;
+
+    B44:
+        _ = UnityEngine.Transform.localPosition;
+        // fcmp s0, s1
+        UnresolvedCall();
+        _ = UI.ReorderableElement.RectTransform;
+        if (x0 == 0) goto B33;
+        UnityEngine.Transform.set_localPosition(/* … */);
+        goto B31;
+
     B33:
         UnresolvedCall();
     }
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x22 == 0) goto B19;
         if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
@@ -216,8 +225,10 @@ class ReorderableElement
 
     B12:
         if (x0 == 0) goto B19;
-        if (w8 == 0) goto B16;
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         UI.ReorderableList.EndOrder(/* … */);
         goto B18;
 
@@ -235,7 +246,8 @@ class ReorderableElement
 
     public void OnPointerClick(PointerEventData eventData)
     {
-        if (w8 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
         if (x22 == 0) goto B20;
         if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
@@ -270,8 +282,8 @@ class ReorderableElement
         // cmp w8, w9
         if (ArmCondition.NE) goto B19;
         if (x0 == 0) goto B20;
-        if (w8 != 0) goto B18;
-        if (w8 != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UI.ReorderableList.SelectTo(/* … */);
 
     B18:
@@ -286,7 +298,8 @@ class ReorderableElement
 
     public void OnPointerDown(PointerEventData eventData)
     {
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x22 == 0) goto B18;
         if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
@@ -294,7 +307,7 @@ class ReorderableElement
     B4:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
-        goto B10;
+        goto B20;
 
     B6:
         UnresolvedCall();
@@ -303,16 +316,16 @@ class ReorderableElement
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) != 0) goto B20;
 
     B8:
         if (w8 == 0) goto B16;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B17;
 
-    B10:
-        if (w8 != 0) goto B15;
-        if (w8 != 0) goto B15;
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         if (x19 == 0) goto B18;
         // cmp w9, #1
         if (ArmCondition.HI) goto B15;
@@ -323,7 +336,7 @@ class ReorderableElement
     B16:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B20;
 
     B17:
         return;
@@ -334,11 +347,12 @@ class ReorderableElement
 
     public void OnPointerUp(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B25;
+    B28:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
         if (x22 == 0) goto B27;
         if ((w8 & (1UL << 0)) == 0) goto B8;
         if (w8 == 0) goto B9;
@@ -346,7 +360,7 @@ class ReorderableElement
     B6:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
-        goto B14;
+        goto B29;
 
     B8:
         UnresolvedCall();
@@ -355,12 +369,12 @@ class ReorderableElement
     B9:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B14;
+        if ((w0 & (1UL << 0)) != 0) goto B29;
 
     B10:
         if (w8 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B14;
+        if (w0 != 0) goto B29;
         goto B25;
 
     B13:
@@ -368,25 +382,26 @@ class ReorderableElement
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B25;
 
-    B14:
-        if (w8 != 0) goto B19;
+    B29:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         if (x20 == 0) goto B27;
         if (x0 == 0) goto B27;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B19;
+        if ((w0 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B19:
+    B30:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B21:
-        if (x20 == 0) goto B27;
+    B32:
+        if (x0 == 0) goto B27;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B27;
-        if (w8 == 0) goto B25;
-        if (w8 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
 
     B25:
         return;
@@ -400,7 +415,8 @@ class ReorderableElement
 
     private void Update()
     {
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x21 == 0) goto B20;
         if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
@@ -408,7 +424,7 @@ class ReorderableElement
     B4:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
-        goto B12;
+        goto B22;
 
     B6:
         UnresolvedCall();
@@ -417,12 +433,12 @@ class ReorderableElement
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B22;
 
     B8:
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B12;
+        if (w0 != 0) goto B22;
 
     B10:
         return;
@@ -432,11 +448,13 @@ class ReorderableElement
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B10;
 
-    B12:
-        if (w8 == 0) goto B10;
+    B22:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (x0 == 0) goto B20;
-        if (w8 != 0) goto B10;
-        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         // fcmp s8, s0
         if (ArmCondition.LE) goto B19;
         UI.ReorderableList.BeginOrder(/* … */);

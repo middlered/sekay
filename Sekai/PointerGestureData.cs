@@ -5,32 +5,40 @@ class PointerGestureData
 {
     public PointerGestureData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
+    B17:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
         if (x24 == 0) goto B15;
-        if (w8 == 0) goto B16;
-        if (x9 == 0) goto B15;
-        // tst w10, #0xfffffffe
+        if (w9 == 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        if (x21 == 0) goto B15;
+        // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B16;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        if (x23 == 0) goto B15;
+        if (w9 == 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
         if (x21 == 0) goto B15;
-        if (w8 == 0) goto B16;
-        if (x9 == 0) goto B15;
-        // tst w10, #0xfffffffe
+        // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B16;
         TailCall(Unresolved);
 

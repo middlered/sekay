@@ -19,12 +19,12 @@ class EventRankingPage
         if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B13;
         UI.UIPartsCharacterTabGroup.GetCurrentCharacterId(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B6:
+    B14:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x19 == 0) goto B13;
         EventRankingPageViewModel.ExistsWorldBloomRankings(/* … */);
@@ -101,12 +101,13 @@ class EventRankingPage
     B7:
         if (x0 == 0) goto B16;
         UI.UIPartsCharacterTabGroup.GetCurrentCharacterId(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B10:
+    B17:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B16;
         UI.UIPartsCharacterTabGroup.GetCurrentCharacterId(/* … */);
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -166,12 +167,12 @@ class EventRankingPage
         if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B13;
         UI.UIPartsCharacterTabGroup.GetCurrentCharacterId(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B6:
+    B14:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x19 == 0) goto B13;
         EventRankingPageViewModel.IsAggregateWorldBloomChapter(/* … */);
@@ -179,12 +180,10 @@ class EventRankingPage
 
     B9:
         if (x8 == 0) goto B13;
-        // cmp w8, #0
         return Result();
 
     B11:
         if (x19 == 0) goto B13;
-        // cmp w8, #0
         return Result();
 
     B13:
@@ -198,40 +197,36 @@ class EventRankingPage
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B5;
+        if (x19 == 0) goto B23;
         // cmp w10, w9
         if (ArmCondition.LO) goto B21;
         // cmp x8, x1
         if (ArmCondition.NE) goto B21;
 
-    B5:
-        if (w8 == 0) goto B12;
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B13;
+    B23:
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
 
-    B7:
-        if (x21 == 0) goto B20;
-        if (x19 == 0) goto B20;
+    B25:
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w8 == 0) goto B28;
         if (x0 == 0) goto B20;
-        // cmp w8, w9
+        if (x19 == 0) goto B20;
+        if (x8 == 0) goto B20;
+        // cmp w9, w10
         if (ArmCondition.LO) goto B19;
         goto B22;
 
-    B12:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B7;
-
-    B13:
+    B28:
         if (x0 == 0) goto B20;
         UI.UIPartsCharacterTabGroup.GetCurrentCharacterId(/* … */);
         if (x21 == 0) goto B20;
         EventRankingPageViewModel.GetUserRankings(/* … */);
         if (x19 == 0) goto B20;
         if (x0 == 0) goto B20;
-        // cmp w8, w9
+        // cmp w9, w10
         if (ArmCondition.HS) goto B22;
-        if (x21 == 0) goto B20;
+        if (x0 == 0) goto B20;
 
     B19:
         _ = EventRankingPageViewModel.ShouldShowOwnFrame;
@@ -258,28 +253,7 @@ class EventRankingPage
         if (ArmCondition.LO) goto B13;
         // cmp x8, x1
         if (ArmCondition.NE) goto B13;
-        if ((w8 & (1UL << 0)) == 0) goto B9;
-        if (w8 == 0) goto B10;
-
-    B7:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
-
-    B8:
-        return;
-
-    B9:
-        UnresolvedCall();
-        if (w8 != 0) goto B7;
-
-    B10:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
-
-    B11:
-        if (x0 == 0) goto B14;
-        TailCall(Sekai.UIPartsCardThumbnail.SetReferenceTween);
+        TailCall(Sekai.EventRanking.EventRankingCell.SetReferenceTween);
 
     B13:
         UnresolvedCall();
@@ -313,12 +287,13 @@ class EventRankingPage
         UI.ListView.CreateViewItem(/* … */);
         if (x0 == 0) goto B33;
         UI.UIPartsCharacterTabGroup.GetCurrentCharacterId(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
 
-    B11:
+    B34:
         UnresolvedCall();
-        if (w8 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         EventRanking.EventRankingPage.GetCurrentChapterOwnScore(/* … */);
         if (x0 == 0) goto B33;
         UI.UIPartsCharacterTabGroup.GetCurrentCharacterId(/* … */);
@@ -328,7 +303,8 @@ class EventRankingPage
         if (x0 == 0) goto B33;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         EventRanking.EventRankingPage.SetNoneRankingText(/* … */);
-        if (w8 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
         EventRanking.EventRankingPage.SetupCounting(/* … */);
         EventRanking.EventRankingPage.SetOwnPointTitleText(/* … */);
         if (x8 != 0) goto B25;
@@ -408,11 +384,11 @@ class EventRankingPage
         // cmp w22, #1
         if (ArmCondition.NE) goto B8;
         // cmp w21, #3
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B20;
         goto B19;
 
     B6:
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B20;
         goto B19;
 
     B8:
@@ -421,22 +397,22 @@ class EventRankingPage
         if (w0 == 0) goto B12;
 
     B10:
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B20;
         goto B19;
 
     B12:
         if (x0 == 0) goto B19;
 
-    B13:
+    B20:
         _ = UnityEngine.Component.gameObject;
-        if ((w20 & (1UL << 0)) == 0) goto B15;
-        goto B16;
+        if ((w20 & (1UL << 0)) == 0) goto B21;
+        goto B22;
 
-    B15:
+    B21:
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
 
-    B16:
-        if (x22 == 0) goto B19;
+    B22:
+        if (x0 == 0) goto B19;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B19;
         TailCall(Sekai.UI.CustomTextMesh.SetWordingText);
@@ -464,7 +440,7 @@ class EventRankingPage
 
     B4:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B29;
         MasterDataManager.GetMasterEvent(/* … */);
         // cmp w20, #4
         if (ArmCondition.NE) goto B7;
@@ -477,57 +453,58 @@ class EventRankingPage
 
     B9:
         WordingManager.Get(/* … */);
-        if (x19 == 0) goto B26;
+        if (x19 == 0) goto B29;
         TailJumpIndirect(x3);
 
     B11:
-        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B29;
         UI.UIPartsCharacterTabGroup.GetCurrentCharacterId(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B14:
+    B27:
         UnresolvedCall();
-        if (w8 == 0) goto B23;
-        if (x0 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
+        if (x0 == 0) goto B29;
         UI.UIPartsCharacterTabGroup.GetCurrentCharacterId(/* … */);
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x20 == 0) goto B26;
+        if (x20 == 0) goto B29;
         EventRankingPageViewModel.GetWorldBloomRankingByCharacterId(/* … */);
-        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B29;
         WorldBloomChapterUtility.GetChapterByEventIdAndGameCharacterId(/* … */);
         if (w8 != 0) goto B20;
         UnresolvedCall();
 
     B20:
         WordingManager.Get(/* … */);
-        if (x20 == 0) goto B26;
+        if (x20 == 0) goto B29;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x19 == 0) goto B26;
+        if (x19 != 0) goto B22;
+
+    B29:
+        UnresolvedCall();
+
+    B23:
+        if (w8 != 0) goto B30;
+        UnresolvedCall();
+
+    B30:
+        WordingManager.Get(/* … */);
+        if (x19 == 0) goto B29;
 
     B22:
         CallIndirect(x9);
         return;
-
-    B23:
-        if (w8 != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
-        WordingManager.Get(/* … */);
-        if (x19 != 0) goto B22;
-
-    B26:
-        UnresolvedCall();
     }
 
     public void SetPosition(int firstIndex)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.SetContentFirstIndex);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -585,7 +562,7 @@ class EventRankingPage
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B80;
         EventRankingPageViewModel.GetUserRankings(/* … */);
-        if (x8 == 0) goto B32;
+        if (x8 == 0) goto B82;
         if (x0 != 0) goto B33;
         goto B80;
 
@@ -596,12 +573,13 @@ class EventRankingPage
         UI.ListView.CreateViewItem(/* … */);
         if (x0 == 0) goto B80;
         UI.UIPartsCharacterTabGroup.GetCurrentCharacterId(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
 
-    B26:
+    B81:
         UnresolvedCall();
-        if (w8 == 0) goto B34;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
         if (x0 == 0) goto B80;
         UI.UIPartsCharacterTabGroup.GetCurrentCharacterId(/* … */);
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -614,14 +592,7 @@ class EventRankingPage
         System.Int32.ToString(/* … */);
         if (x20 == 0) goto B80;
         UI.CustomTextMesh.SetText(/* … */);
-        goto B46;
-
-    B32:
-        if (x0 == 0) goto B80;
-
-    B33:
-        UI.ListView.CreateViewItem(/* … */);
-        goto B46;
+        goto B83;
 
     B34:
         if (x21 == 0) goto B80;
@@ -630,6 +601,13 @@ class EventRankingPage
         if (x8 == 0) goto B39;
         if (x0 != 0) goto B40;
         goto B80;
+
+    B82:
+        if (x0 == 0) goto B80;
+
+    B33:
+        UI.ListView.CreateViewItem(/* … */);
+        goto B83;
 
     B39:
         if (x0 == 0) goto B80;
@@ -647,14 +625,14 @@ class EventRankingPage
         if (x0 == 0) goto B80;
         UI.ListView.Show(/* … */);
 
-    B46:
+    B83:
         RankMatchUtility.GetUserRankMatchSeasonInSession(/* … */);
-        if (w8 == 0) goto B49;
+        if (w9 == 0) goto B85;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B50;
         goto B79;
 
-    B49:
+    B85:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B79;
@@ -732,8 +710,8 @@ class EventRankingPage
 
     public void SetupCharacterTabGroup(List<UIPartsCharacterSelectorCell.ViewData> viewDataList, Action onSelectCharacterTab, bool initialize)
     {
-        // Generated implementations: 1, 576 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        // Generated implementations: 1, 552 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -748,9 +726,9 @@ class EventRankingPage
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<EventRanking.EventRankingPage.<>c__DisplayClass36_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
@@ -795,10 +773,10 @@ class EventRankingPage
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B29;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
-        if (w8 != 0) goto B22;
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B22:
+    B34:
         System.Math.Max(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         if (x22 != 0) goto B27;
@@ -913,10 +891,10 @@ class EventRankingPage
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B18;
 
-    B8:
-        if (w8 == 0) goto B20;
+    B25:
+        if (w9 == 0) goto B28;
 
-    B9:
+    B26:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B21;
         goto B23;
@@ -946,15 +924,15 @@ class EventRankingPage
     B17:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B25;
 
     B18:
         if (x20 == 0) goto B24;
         _ = UnityEngine.RectTransform.offsetMax;
         UnityEngine.RectTransform.set_offsetMax(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B26;
 
-    B20:
+    B28:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B23;
@@ -982,11 +960,11 @@ class EventRankingPage
     B2:
         if (x8 == 0) goto B19;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B23;
         if (w8 != 0) goto B7;
         TailCall(Sekai.EventRanking.EventRankingPage.UpdateListView);
 
-    B6:
+    B23:
         TailCall(Sekai.EventRanking.EventRankingPage.UpdateListView);
 
     B7:
@@ -1005,10 +983,10 @@ class EventRankingPage
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B14:
+    B25:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -1054,17 +1032,17 @@ class EventRankingPage
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B22;
 
-    B8:
-        if (w8 == 0) goto B24;
+    B31:
+        if (w9 == 0) goto B36;
 
-    B9:
+    B32:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B25;
 
-    B10:
-        if (w8 == 0) goto B28;
+    B33:
+        if (w9 == 0) goto B38;
 
-    B11:
+    B34:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B29;
 
@@ -1099,28 +1077,28 @@ class EventRankingPage
     B21:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B31;
 
     B22:
         if (x21 == 0) goto B30;
         _ = UnityEngine.Transform.localPosition;
         // cmp w19, #0
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B32;
 
-    B24:
+    B36:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B33;
 
     B25:
         if (x0 == 0) goto B30;
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B30;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B34;
 
-    B28:
+    B38:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;

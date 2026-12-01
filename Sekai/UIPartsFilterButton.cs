@@ -10,19 +10,24 @@ class UIPartsFilterButton
 
     public void DisableClick()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Selectable.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
+    }
+
+    public void Dispose()
+    {
+        TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllListeners);
     }
 
     public void EnableClick()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Selectable.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -43,21 +48,21 @@ class UIPartsFilterButton
 
     private void OnClick()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetCallback(Action onClick)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B4;
@@ -108,26 +113,42 @@ class UIPartsFilterButton
         TailCall(Sekai.UIPartsFilterButton.UpdateImage);
     }
 
-    public void Setup(bool filter, Action onClick)
+    public void SetEnabled(bool enabled)
     {
-        if (w1 == 0) goto B3;
-        if (x0 == 0) goto B7;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B3:
-        if (x0 == 0) goto B7;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-
-    B5:
-        if (x0 == 0) goto B7;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        UIPartsFilterButton.SetCallback(/* … */);
         return;
 
-    B7:
+    B4:
         UnresolvedCall();
-        goto B15;
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B9;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B9;
+        TailCall(UnityEngine.UI.Selectable.set_interactable);
+
+    B9:
+        UnresolvedCall();
+    }
+
+    public void Setup(bool filter, Action onClick)
+    {
+        UIPartsFilterButton.UpdateImage(/* … */);
+        UIPartsFilterButton.SetCallback(/* … */);
+        return;
         goto B9;
 
     B9:
@@ -136,20 +157,18 @@ class UIPartsFilterButton
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         TailCall(CP.LogUtility.LogException);
 
-    B14:
+    B19:
         UnresolvedCall();
         UnresolvedCall();
-
-    B15:
         UnresolvedCall();
 
     B16:
@@ -169,7 +188,8 @@ class UIPartsFilterButton
 
     private void UpdateImage()
     {
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B7;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B7;

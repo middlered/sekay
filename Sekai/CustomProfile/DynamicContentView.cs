@@ -46,13 +46,13 @@ class DynamicContentView
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x0 == 0) goto B10;
         UnityEngine.UI.RawImage.set_uvRect(/* … */);
-        // fcmp s9, s10
+        // fcmp s0, s1
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B4:
-        if (x20 == 0) goto B10;
+    B15:
+        if (x0 == 0) goto B10;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
@@ -84,10 +84,10 @@ class DynamicContentView
 
     public override bool get_Editable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -114,10 +114,10 @@ class DynamicContentView
 
     public override void set_Editable(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

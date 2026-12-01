@@ -120,27 +120,33 @@ class VirtualLiveLobbyFieldView
 
     public override void UpdateStatus(LiveScheduleStatus status)
     {
-        // cmp w1, #4
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x9);
-        if (x8 == 0) goto B16;
-        goto B6;
-        if (x8 == 0) goto B16;
-
-    B6:
-
-    B7:
+        Multiplay.VirtualLiveLobbyFieldViewBase.UpdateStatus(/* … */);
         Multiplay.VirtualLiveLobbyFieldView.UpdateRingDisplay(/* … */);
+        // cmp w20, #1
+        if (ArmCondition.LE) goto B22;
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B11;
+        // cmp w20, #3
+        if (ArmCondition.EQ) goto B11;
         // cmp w20, #4
-        if (ArmCondition.HI) goto B13;
-        TailJumpIndirect(x9);
+        if (ArmCondition.EQ) goto B9;
+        goto B25;
+
+    B22:
+        if (w20 == 0) goto B9;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B25;
+
+    B9:
         if (x0 == 0) goto B16;
         TailCall(UnityEngine.ParticleSystem.Stop);
+
+    B11:
         if (x0 == 0) goto B16;
         _ = UnityEngine.ParticleSystem.isPlaying;
         if ((w0 & (1UL << 0)) == 0) goto B14;
 
-    B13:
+    B25:
         return;
 
     B14:

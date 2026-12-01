@@ -85,7 +85,7 @@ class FastDof
 
     B2:
         if (x21 != 0) goto B6;
-        goto B12;
+        goto B10;
 
     B4:
         UnresolvedCall();
@@ -94,26 +94,26 @@ class FastDof
 
     B5:
         UnresolvedCall();
-        if (x21 == 0) goto B12;
+        if (x21 == 0) goto B10;
 
     B6:
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B10;
         CallIndirect(x10);
-        if (x19 == 0) goto B12;
+        if (x19 == 0) goto B10;
         UnityEngine.Rendering.CommandBuffer.SetGlobalFloat(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B10;
         CallIndirect(x9);
         UnityEngine.Rendering.CommandBuffer.SetGlobalFloat(/* … */);
         UnityEngine.Rendering.RTHandle.op_Implicit(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B11:
+    B14:
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
         return;
 
-    B12:
+    B10:
         UnresolvedCall();
     }
 
@@ -206,10 +206,10 @@ class FastDof
         if (x0 == 0) goto B18;
         CallIndirect(x9);
         UnityEngine.Rendering.CommandBuffer.SetGlobalFloat(/* … */);
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B17:
+    B21:
         UnityEngine.Rendering.CommandBuffer.DrawProcedural(/* … */);
         UnityEngine.Rendering.RTHandle.op_Implicit(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
@@ -232,31 +232,31 @@ class FastDof
         UnresolvedCall();
 
     B2:
-        if (x21 == 0) goto B13;
-        if (x0 == 0) goto B13;
+        if (x21 == 0) goto B11;
+        if (x0 == 0) goto B11;
         CallIndirect(x9);
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B11;
         CallIndirect(x9);
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B11;
         CallIndirect(x9);
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B11;
         CallIndirect(x9);
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
     B9:
-        if (x19 == 0) goto B13;
+        if (x19 == 0) goto B11;
         UnityEngine.Rendering.CommandBuffer.SetGlobalVector(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B12:
+    B16:
         UnityEngine.Rendering.Blitter.BlitCameraTexture(/* … */);
         UnityEngine.Rendering.RTHandle.op_Implicit(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
         return;
 
-    B13:
+    B11:
         UnresolvedCall();
     }
 

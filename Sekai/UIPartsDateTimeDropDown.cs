@@ -10,7 +10,7 @@ class UIPartsDateTimeDropDown
 
     private void InitializeDayDropDown()
     {
-        // Generated implementations: 2, 152 bytes total.
+        // Generated implementations: 2, 148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -41,14 +41,14 @@ class UIPartsDateTimeDropDown
     public void Setup(DateTime currentDateTime)
     {
         // Generated implementations: 1, 112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         UIPartsDateTimeDropDown.SetupYear(/* … */);
         UIPartsDateTimeDropDown.SetupMonth(/* … */);
         UIPartsDateTimeDropDown.SetupDay(/* … */);
@@ -106,7 +106,7 @@ class UIPartsDateTimeDropDown
 
     private void SetupDateTime()
     {
-        // Generated implementations: 2, 152 bytes total.
+        // Generated implementations: 2, 148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -204,7 +204,7 @@ class UIPartsDateTimeDropDown
 
     private void SetupMonth()
     {
-        // Generated implementations: 2, 152 bytes total.
+        // Generated implementations: 2, 148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -255,7 +255,7 @@ class UIPartsDateTimeDropDown
 
     private void SetupYear(DateTime currentDateTime)
     {
-        // Generated implementations: 2, 152 bytes total.
+        // Generated implementations: 2, 148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -374,10 +374,10 @@ class UIPartsDateTimeDropDown
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B12;
         UI.CustomDropdown.Contains(/* … */);
         if (w0 == 0) goto B6;
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B12;
         _ = UnityEngine.Behaviour.isActiveAndEnabled;
         if (w0 == 0) goto B7;
 
@@ -385,21 +385,21 @@ class UIPartsDateTimeDropDown
         return Result();
 
     B7:
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B12;
         _ = TMPro.TMP_Dropdown.options;
-        if (x8 == 0) goto B14;
-        if (x0 == 0) goto B14;
+        if (x8 == 0) goto B12;
+        if (x0 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B14;
-        if (w8 != 0) goto B13;
+        if (x8 == 0) goto B12;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B13:
+    B17:
         System.Convert.ToInt32(/* … */);
         System.Int32.ToString(/* … */);
         return Result();
 
-    B14:
+    B12:
         UnresolvedCall();
     }
 
@@ -419,10 +419,10 @@ class UIPartsDateTimeDropDown
         if (x0 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B12;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B10:
+    B15:
         System.Convert.ToInt32(/* … */);
 
     B11:
@@ -440,10 +440,10 @@ class UIPartsDateTimeDropDown
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B12;
         UI.CustomDropdown.Contains(/* … */);
         if (w0 == 0) goto B6;
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B12;
         _ = UnityEngine.Behaviour.isActiveAndEnabled;
         if (w0 == 0) goto B7;
 
@@ -451,21 +451,21 @@ class UIPartsDateTimeDropDown
         return Result();
 
     B7:
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B12;
         _ = TMPro.TMP_Dropdown.options;
-        if (x8 == 0) goto B14;
-        if (x0 == 0) goto B14;
+        if (x8 == 0) goto B12;
+        if (x0 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B14;
-        if (w8 != 0) goto B13;
+        if (x8 == 0) goto B12;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B13:
+    B17:
         System.Convert.ToInt32(/* … */);
         System.Int32.ToString(/* … */);
         return Result();
 
-    B14:
+    B12:
         UnresolvedCall();
     }
 
@@ -485,10 +485,10 @@ class UIPartsDateTimeDropDown
         if (x0 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B12;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B10:
+    B15:
         System.Convert.ToInt32(/* … */);
 
     B11:
@@ -506,10 +506,10 @@ class UIPartsDateTimeDropDown
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B12;
         UI.CustomDropdown.Contains(/* … */);
         if (w0 == 0) goto B6;
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B12;
         _ = UnityEngine.Behaviour.isActiveAndEnabled;
         if (w0 == 0) goto B7;
 
@@ -517,21 +517,21 @@ class UIPartsDateTimeDropDown
         return Result();
 
     B7:
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B12;
         _ = TMPro.TMP_Dropdown.options;
-        if (x8 == 0) goto B14;
-        if (x0 == 0) goto B14;
+        if (x8 == 0) goto B12;
+        if (x0 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B14;
-        if (w8 != 0) goto B13;
+        if (x8 == 0) goto B12;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B13:
+    B17:
         System.Convert.ToInt32(/* … */);
         System.Int32.ToString(/* … */);
         return Result();
 
-    B14:
+    B12:
         UnresolvedCall();
     }
 

@@ -13,22 +13,22 @@ class SecretShopPurchaseConfirmViewModel
     B2:
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B13;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B5:
+    B14:
         WordingManager.Get(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         _ = UserDataManager.CurrentTotalJewel;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:

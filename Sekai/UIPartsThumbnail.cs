@@ -10,10 +10,10 @@ class UIPartsThumbnail
 
     public void ClearTexture()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UITextureLoader.ClearTexture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -59,14 +59,14 @@ class UIPartsThumbnail
 
     public virtual UniTask LoadAsync(string bundleName, string fileName, CancellationToken ct, Action<AssetManager.BundleElement> onSuccess, Action<AssetManager.BundleElement> onError, LruAssetCacheGeneral<Object> lruCache)
     {
-        // Async MoveNext: 892 bytes, 48 blocks, 18 conditional branches.
+        // Async MoveNext: 896 bytes, 48 blocks, 18 conditional branches.
         // Async call: Sekai.UI.UITextureLoader.LoadAsync x1
         // Async call: Sekai.UIPartsThumbnail.OnLoadSuccess x1
-        // Generated implementations: 2, 904 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 908 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -82,7 +82,7 @@ class UIPartsThumbnail
 
     protected void OnLoadSuccess(AssetManager.BundleElement element)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -92,12 +92,13 @@ class UIPartsThumbnail
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B34;
+    B37:
+        if (x1 == 0) goto B30;
         // cmp w8, #8
-        if (ArmCondition.NE) goto B33;
-        if (w8 == 0) goto B33;
-        if (x8 == 0) goto B16;
+        if (ArmCondition.NE) goto B46;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B46;
+        if (x8 == 0) goto B40;
         // cmp x10, x9
         if (w8 == 0) goto B17;
 
@@ -125,7 +126,7 @@ class UIPartsThumbnail
     B15:
         TailCall(CP.LogUtility.LogError);
 
-    B16:
+    B40:
         if (w8 != 0) goto B7;
 
     B17:
@@ -134,12 +135,12 @@ class UIPartsThumbnail
         if (w0 != 0) goto B8;
 
     B18:
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B30;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B26;
         // cmp x9, x8
-        if (x0 != 0) goto B27;
-        goto B34;
+        if (x0 != 0) goto B41;
+        goto B30;
 
     B22:
         UnresolvedCall();
@@ -155,46 +156,46 @@ class UIPartsThumbnail
         goto B13;
 
     B26:
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B30;
 
-    B27:
+    B41:
         _ = UnityEngine.Component.transform;
-        if (x23 == 0) goto B34;
+        if (x22 == 0) goto B30;
         _ = UnityEngine.RectTransform.rect;
         _ = UnityEngine.RectTransform.rect;
-        if (x21 == 0) goto B34;
+        if (x20 == 0) goto B30;
         CallIndirect(x9);
         CallIndirect(x9);
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B31:
+    B44:
         UIUtility.GetHoldedAspectScaleSize(/* … */);
-        if (x22 == 0) goto B34;
+        if (x21 == 0) goto B30;
         UnityEngine.Transform.set_localScale(/* … */);
 
-    B33:
+    B46:
         TailCall(CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>);
 
-    B34:
+    B30:
         UnresolvedCall();
     }
 
     public void ResetLoadingObject()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UITextureLoader.ResetLoadingObject);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetAlpha(float alpha)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -234,7 +235,7 @@ class UIPartsThumbnail
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B19;
 
     B3:
         return;
@@ -250,15 +251,15 @@ class UIPartsThumbnail
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
+    B19:
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B21;
         // cmp w20, #1
-        if (ArmCondition.NE) goto B15;
+        if (ArmCondition.NE) goto B22;
         if (x0 == 0) goto B18;
         goto B12;
 
-    B10:
+    B21:
         if (x0 == 0) goto B18;
 
     B12:
@@ -268,7 +269,7 @@ class UIPartsThumbnail
         if (x0 == 0) goto B18;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B15:
+    B22:
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B18;
@@ -280,10 +281,10 @@ class UIPartsThumbnail
 
     public void SetNativeSize()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -306,11 +307,11 @@ class UIPartsThumbnail
 
     public void SetQuantityWithColor(int quantity, Color numberColor)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnityEngine.ColorUtility.ToHtmlStringRGB(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
@@ -324,36 +325,68 @@ class UIPartsThumbnail
 
     public void SetSize(UIPartsThumbnail.Size size)
     {
+        // cmp w1, #3
+        if (ArmCondition.GT) goto B26;
+        // cmp w1, #1
+        if (ArmCondition.GT) goto B31;
+        if (w1 == 0) goto B39;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B10;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B19;
+        TailCall(UnityEngine.Transform.set_localScale);
+
+    B26:
+        // cmp w1, #5
+        if (ArmCondition.GT) goto B35;
+        // cmp w1, #4
+        if (ArmCondition.EQ) goto B41;
+        // cmp w1, #5
+        if (ArmCondition.NE) goto B10;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B19;
+        TailCall(UnityEngine.Transform.set_localScale);
+
+    B31:
+        // cmp w1, #2
+        if (ArmCondition.EQ) goto B2;
+        // cmp w1, #3
+        if (ArmCondition.NE) goto B10;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B19;
+        TailCall(UnityEngine.Transform.set_localScale);
+
+    B35:
+        // cmp w1, #6
+        if (ArmCondition.EQ) goto B4;
         // cmp w1, #7
-        if (ArmCondition.HI) goto B10;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B10;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B19;
         TailCall(UnityEngine.Transform.set_localScale);
+
+    B39:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B19;
         TailCall(UnityEngine.Transform.set_localScale);
+
+    B41:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B19;
         TailCall(UnityEngine.Transform.set_localScale);
+
+    B2:
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B19;
+        TailCall(UnityEngine.Transform.set_localScale);
+
+    B4:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B19;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B10:
         return;
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B19;
-        TailCall(UnityEngine.Transform.set_localScale);
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B19;
-        TailCall(UnityEngine.Transform.set_localScale);
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B19;
-        TailCall(UnityEngine.Transform.set_localScale);
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B19;
-        TailCall(UnityEngine.Transform.set_localScale);
 
     B19:
         UnresolvedCall();
@@ -361,10 +394,10 @@ class UIPartsThumbnail
 
     public void SetSizeDelta(Vector2 size)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B5;
         // cmp x9, x8
@@ -390,7 +423,7 @@ class UIPartsThumbnail
 
     public Sequence ShowThumbnailWithEase(float duration, float delay, float startSizeMultiply = 1.2, UIPartsThumbnail.Size size = (UIPartsThumbnail.Size)4, Action onFinished)
     {
-        // Generated implementations: 2, 168 bytes total.
+        // Generated implementations: 2, 172 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -451,10 +484,10 @@ class UIPartsThumbnail
 
     public void Stretch()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B4;
         // cmp x9, x8
@@ -469,10 +502,10 @@ class UIPartsThumbnail
 
     public void Unload()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UITextureLoader.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -518,19 +551,19 @@ class UIPartsThumbnail
 
     public AssetManager.BundleElementLoadStatus get_LoadStatus()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public LruAssetCacheLoadingState get_LruCacheState()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UITextureLoader.get_LruCacheState);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

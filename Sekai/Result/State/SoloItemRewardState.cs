@@ -5,7 +5,8 @@ class SoloItemRewardState
 {
     public SoloItemRewardState(ScreenLayerFreeLiveResult result)
     {
-        TailCall(Sekai.Result.State.SoloResultBaseState..ctor);
+        CallConstructor<System.Object>(/* … */);
+        TailCall(Unresolved);
     }
 
     public override void OnEnter()
@@ -26,15 +27,16 @@ class SoloItemRewardState
 
     public override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
-        Result.State.SoloResultBaseState.OnExit(/* … */);
+        CallIndirect(x9);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
         _ = System.Threading.CancellationTokenSource.Token;
@@ -50,19 +52,18 @@ class SoloItemRewardState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1044 bytes, 70 blocks, 28 conditional branches.
+        // Async MoveNext: 1096 bytes, 69 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
-        // Async call: Sekai.Result.State.SoloResultBaseState.OnFinishStartAnimationAsync x1
-        // Async call: Sekai.Result.State.SoloResultBaseState.get_IsAutoLive x1
+        // Async call: Sekai.AutoLiveUtility.IsRunningConsecutiveAutoLive x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveMusicAchievementButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveProgressButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowRankUpSubWindow x1
-        // Generated implementations: 2, 1056 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -71,10 +72,10 @@ class SoloItemRewardState
 
     protected override void OnNextProgress()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Result.ScreenLayerFreeLiveResult.ChangeStateTo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -85,16 +86,16 @@ class SoloItemRewardState
 
     protected override UniTask PlayStartAnimationAsync(CancellationToken token)
     {
-        // Async MoveNext: 1824 bytes, 124 blocks, 59 conditional branches.
+        // Async MoveNext: 1788 bytes, 121 blocks, 56 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.Result.LiveReward.PlayStartAnimation x1
         // Async call: Sekai.Result.ResultCharacter3D.MovePosition x2
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
-        // Generated implementations: 2, 1836 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1800 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

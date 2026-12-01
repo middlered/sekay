@@ -24,7 +24,7 @@ class CustomProfileSelectGeneralSubWindow
 
     private UniTaskVoid OnSelectedItemAsync(int dataIndex)
     {
-        // Async MoveNext: 1664 bytes, 99 blocks, 35 conditional branches.
+        // Async MoveNext: 1636 bytes, 97 blocks, 33 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource..ctor x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource.get_Task x1
         // Async call: Sekai.CustomProfile.CustomProfileSelectContentTypeDialog.Create x1
@@ -36,11 +36,11 @@ class CustomProfileSelectGeneralSubWindow
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 4, 1756 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1724 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -49,7 +49,7 @@ class CustomProfileSelectGeneralSubWindow
 
     public override void Setup(CustomProfileSubWindowData data)
     {
-        // Generated implementations: 4, 716 bytes total.
+        // Generated implementations: 4, 700 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -132,12 +132,12 @@ class CustomProfileSelectGeneralSubWindow
     B18:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B76:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -192,10 +192,10 @@ class CustomProfileSelectGeneralSubWindow
         if (x8 == 0) goto B56;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B37;
-        if (w8 != 0) goto B45;
+        if (w9 != 0) goto B82;
         UnresolvedCall();
 
-    B45:
+    B82:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x27 == 0) goto B56;
         UnresolvedCall();
@@ -251,23 +251,25 @@ class CustomProfileSelectGeneralSubWindow
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
+        goto B90;
+        goto B89;
+        goto B90;
 
-    B71:
+    B89:
+        goto B90;
+        goto B90;
+        goto B90;
+
+    B90:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B74;
+        if (ArmCondition.NE) goto B93;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 == 0) goto B31;
         UnresolvedCall();
 
-    B74:
+    B93:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

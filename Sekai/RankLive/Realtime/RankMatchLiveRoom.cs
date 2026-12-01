@@ -35,11 +35,11 @@ class RankMatchLiveRoom
 
     B2:
         RankLive.Realtime.RankMatchLiveRoom.IsAllPlayerStep(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B18;
         if (x0 == 0) goto B15;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, #6
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B18;
         if (x0 == 0) goto B10;
         _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
         if ((w0 & (1UL << 0)) != 0) goto B10;
@@ -55,10 +55,10 @@ class RankMatchLiveRoom
         UnresolvedCall();
         if (x0 == 0) goto B15;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B13:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -66,7 +66,7 @@ class RankMatchLiveRoom
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B14:
+    B18:
         return;
 
     B15:
@@ -122,12 +122,12 @@ class RankMatchLiveRoom
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -392,10 +392,10 @@ class RankMatchLiveRoom
         if (w0 == 0) goto B8;
         if (x0 == 0) goto B9;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -411,7 +411,7 @@ class RankMatchLiveRoom
 
     private UniTask OnUpdateRoomStep(RoomStep newRoomStep)
     {
-        // Async MoveNext: 1976 bytes, 109 blocks, 42 conditional branches.
+        // Async MoveNext: 1916 bytes, 106 blocks, 39 conditional branches.
         // Async call: CP.Realtime.ServerTimestamp.get_CurrentTime x1
         // Async call: CP.Realtime.ServerTimestamp.get_IsValid x1
         // Async call: CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType> x1
@@ -421,11 +421,11 @@ class RankMatchLiveRoom
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item x3
         // Async call: System.Int64.ToString x3
-        // Generated implementations: 2, 1988 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1928 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -435,14 +435,14 @@ class RankMatchLiveRoom
 
     private void Sekai.RankLive.Interface.ILiveScoreSendable.Send(in RankLiveScoreInfo rankLiveScoreInfo, bool reliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w20 == 0) goto B4;
+    B8:
+        if (w19 == 0) goto B10;
         goto B5;
 
-    B4:
+    B10:
 
     B5:
         CP.Realtime.Room.SendMessage<__Il2CppFullySharedGenericType>(/* … */);
@@ -451,14 +451,14 @@ class RankMatchLiveRoom
 
     public void Send(in RankLiveScoreInfo rankLiveScoreInfo, bool reliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w20 == 0) goto B4;
+    B8:
+        if (w19 == 0) goto B10;
         goto B5;
 
-    B4:
+    B10:
 
     B5:
         CP.Realtime.Room.SendMessage<__Il2CppFullySharedGenericType>(/* … */);
@@ -612,10 +612,10 @@ class RankMatchLiveRoom
 
     public override void TakeOver(Room source, MonoBehaviour coroutineExecutor)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         CP.Realtime.Room.TakeOver(/* … */);
         if (x20 == 0) goto B4;
         // cmp x9, x8
@@ -630,17 +630,17 @@ class RankMatchLiveRoom
 
     private UniTask UpdateDiarkisTimeStampAsync()
     {
-        // Async MoveNext: 1156 bytes, 79 blocks, 33 conditional branches.
+        // Async MoveNext: 1120 bytes, 76 blocks, 30 conditional branches.
         // Async call: CP.Realtime.Room.RequestTimestamp x2
         // Async call: CP.Realtime.ServerTimestamp.get_IsValid x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.ClientConfig.Diarkis.get_RequestTimeStampCount x1
         // Async call: Sekai.ClientConfig.Diarkis.get_WaitFrameCountPerTimeStampRequest x1
-        // Generated implementations: 2, 1168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1132 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -671,7 +671,7 @@ class RankMatchLiveRoom
 
     private UniTask UpdateRoomStep(RoomStep roomStep, CancellationToken ctx)
     {
-        // Async MoveNext: 1508 bytes, 99 blocks, 40 conditional branches.
+        // Async MoveNext: 1468 bytes, 96 blocks, 37 conditional branches.
         // Async call: CP.Realtime.Room.get_MyPlayer x1
         // Async call: CP.Realtime.ServerTimestamp.get_CurrentTime x1
         // Async call: CP.Realtime.ServerTimestamp.get_IsValid x1
@@ -679,11 +679,11 @@ class RankMatchLiveRoom
         // Async call: CP.Realtime.SyncProperty.ClearSendData x1
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 2, 1520 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1480 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

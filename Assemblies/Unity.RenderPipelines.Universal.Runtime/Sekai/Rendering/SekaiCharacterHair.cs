@@ -127,11 +127,11 @@ class SekaiCharacterHair
 
     public void Setup(Transform headTrans, bool useHairShadow)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -150,7 +150,7 @@ class SekaiCharacterHair
         if (x19 == 0) goto B17;
         UnityEngine.Material.EnableKeyword(/* … */);
         UnityEngine.Material.EnableKeyword(/* … */);
-        // cmp w21, w8
+        // cmp w22, w8
         if (ArmCondition.LT) goto B9;
         goto B16;
 
@@ -161,7 +161,7 @@ class SekaiCharacterHair
         if (x19 == 0) goto B17;
         UnityEngine.Material.DisableKeyword(/* … */);
         UnityEngine.Material.DisableKeyword(/* … */);
-        // cmp w21, w8
+        // cmp w22, w8
         if (ArmCondition.LT) goto B14;
 
     B16:

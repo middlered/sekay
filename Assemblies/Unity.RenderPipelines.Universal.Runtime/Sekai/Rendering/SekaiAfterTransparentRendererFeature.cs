@@ -23,7 +23,8 @@ class SekaiAfterTransparentRendererFeature
         if (x8 == 0) goto B9;
         _ = Rendering.EffectDistortionManager.Instance;
         if (x0 == 0) goto B20;
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass(/* … */);
         TailCall(UnityEngine.Rendering.Universal.ScriptableRenderer.EnqueuePass);
 

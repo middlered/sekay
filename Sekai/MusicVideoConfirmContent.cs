@@ -78,10 +78,10 @@ class MusicVideoConfirmContent
 
     public void ExitStart()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
 
-    B2:
+    B13:
         if (x20 == 0) goto B9;
 
     B3:
@@ -97,12 +97,12 @@ class MusicVideoConfirmContent
     B6:
         UnresolvedCall();
 
-    B7:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
-    B8:
+    B15:
         UnresolvedCall();
         if (x20 != 0) goto B3;
 
@@ -117,12 +117,12 @@ class MusicVideoConfirmContent
 
     public void Initialize(MusicVideoConfirmContent.ContentData contentData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
         MusicVideoConfirmContent.InitializeFormation(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -132,10 +132,10 @@ class MusicVideoConfirmContent
         MasterDataManager.GetMasterMusicAll(/* … */);
         if (x0 == 0) goto B15;
         LiveModeButton.Setup(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B8:
+    B20:
         if (x20 == 0) goto B15;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -256,12 +256,12 @@ class MusicVideoConfirmContent
         MasterDataManager.GetMasterMusicAll(/* … */);
         UnresolvedCall();
         CallConstructor<MasterMusicAllModel>(/* … */);
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B30;
         MusicUtility.CheckDifferentDefaultMusic(/* … */);
         if (w0 != 0) goto B9;
         goto B23;
 
-    B8:
+    B30:
         UnresolvedCall();
         MusicUtility.CheckDifferentDefaultMusic(/* … */);
         if (w0 == 0) goto B23;
@@ -269,12 +269,12 @@ class MusicVideoConfirmContent
     B9:
         if (x8 == 0) goto B26;
         if (x8 == 0) goto B26;
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B33;
         MusicUtility.CheckChangedVocal(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
         goto B22;
 
-    B14:
+    B33:
         UnresolvedCall();
         MusicUtility.CheckChangedVocal(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B22;
@@ -327,14 +327,14 @@ class MusicVideoConfirmContent
 
     public void OnClickDecide()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -358,10 +358,10 @@ class MusicVideoConfirmContent
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         _ = MasterMusicVocalModel.AssetBundleName;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         if (x8 == 0) goto B12;
         if (w8 != 0) goto B10;
         UnresolvedCall();
@@ -455,13 +455,13 @@ class MusicVideoConfirmContent
 
     public void StartLive(bool deckRet, int currentDeckIndex, int currentDeckId)
     {
-        // Async MoveNext: 248 bytes, 15 blocks, 5 conditional branches.
+        // Async MoveNext: 252 bytes, 15 blocks, 5 conditional branches.
         // Async call: Sekai.MusicVideoConfirmContent.TransitionLive x1
-        // Generated implementations: 2, 260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 264 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -474,10 +474,10 @@ class MusicVideoConfirmContent
         // Async MoveNext: 212 bytes, 9 blocks, 3 conditional branches.
         // Async call: Sekai.MusicVideoConfirmContent.TransitionLiveForMVOnlyDeck x1
         // Generated implementations: 2, 224 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -487,7 +487,7 @@ class MusicVideoConfirmContent
 
     private void TransitionLive(int currentDeckIndex, int currentDeckId)
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -563,10 +563,10 @@ class MusicVideoConfirmContent
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B80;
         Extensions.ApplicationLocalSettingsExtensions.SaveToStorage(/* … */);
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B84;
         UnresolvedCall();
 
-    B25:
+    B84:
         if (x0 == 0) goto B80;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B80;
@@ -593,7 +593,7 @@ class MusicVideoConfirmContent
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B80;
+        if (x22 == 0) goto B80;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<LastSelectedMusicConfig>(/* … */);
@@ -664,10 +664,10 @@ class MusicVideoConfirmContent
         UnresolvedCall();
 
     B72:
-        if (w8 != 0) goto B74;
+        if (w8 != 0) goto B89;
         UnresolvedCall();
 
-    B74:
+    B89:
         CP.LogUtility.LogError(/* … */);
 
     B75:
@@ -745,10 +745,10 @@ class MusicVideoConfirmContent
         if (x8 == 0) goto B61;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         Extensions.ApplicationLocalSettingsExtensions.SaveToStorage(/* … */);
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
 
-    B19:
+    B63:
         if (x0 == 0) goto B61;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B61;
@@ -775,7 +775,7 @@ class MusicVideoConfirmContent
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B61;
+        if (x21 == 0) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<LastSelectedMusicConfig>(/* … */);
@@ -897,51 +897,52 @@ class MusicVideoConfirmContent
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B23;
-        if (x8 == 0) goto B23;
-        if (x9 == 0) goto B23;
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B27;
+        if (x9 == 0) goto B27;
+        if (x8 == 0) goto B27;
         if (x19 == 0) goto B21;
         goto B9;
 
+    B25:
+        DeckDanceFormationCell.SetFormationPoint(/* … */);
+
     B8:
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B27;
 
     B9:
         // cmp w22, w8
         if (ArmCondition.GE) goto B22;
         DeckView.DeckData.ConvertDeckIndexToDeckId(/* … */);
-        if (x21 == 0) goto B23;
+        if (x21 == 0) goto B27;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B27;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B24;
-        if (x9 == 0) goto B23;
+        if (ArmCondition.HS) goto B23;
+        if (x9 == 0) goto B27;
         // cmp w22, w10
-        if (ArmCondition.HS) goto B24;
-        if (x0 == 0) goto B23;
+        if (ArmCondition.HS) goto B23;
+        if (x0 == 0) goto B27;
         // cmp w21, w24
         DeckDanceFormationCell.SetJoin(/* … */);
         // cmp w21, w24
         if (ArmCondition.GE) goto B8;
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B27;
         // cmp w22, w9
-        if (ArmCondition.HS) goto B24;
-        if (x0 == 0) goto B23;
-        DeckDanceFormationCell.SetFormationPoint(/* … */);
-        goto B8;
+        if (ArmCondition.HS) goto B23;
+        if (x0 != 0) goto B25;
+
+    B27:
+        UnresolvedCall();
 
     B21:
         // cmp w8, #1
-        if (ArmCondition.GE) goto B23;
+        if (ArmCondition.GE) goto B27;
 
     B22:
         return;
 
     B23:
-        UnresolvedCall();
-
-    B24:
         UnresolvedCall();
     }
 
@@ -954,10 +955,10 @@ class MusicVideoConfirmContent
     B2:
         if (x0 == 0) goto B12;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B5:
+    B16:
         if (x20 == 0) goto B12;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -992,19 +993,19 @@ class MusicVideoConfirmContent
 
     private MusicItemData get_ItemData()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public LiveSettingData.LiveModeType get_LiveMode()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.LiveModeButton.Get);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

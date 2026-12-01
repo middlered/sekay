@@ -26,22 +26,12 @@ class CharacterProfileUnitBaseView
         UnitUtility.GetUnitNameForProfile(/* … */);
         if (x0 == 0) goto B16;
         UI.CustomTextMesh.SetText(/* … */);
-        // cmp w9, #1
-        if (ArmCondition.NE) goto B11;
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
-
-    B10:
-        goto B14;
-
-    B11:
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
 
     B14:
         if (x19 == 0) goto B16;
+        // cmp w20, #1
         TailJumpIndirect(x2);
 
     B16:

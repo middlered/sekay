@@ -42,7 +42,7 @@ class SpringManagerActiveMixerBehaviour
     B8:
         if (x10 == 0) goto B37;
         if (x11 == 0) goto B37;
-        if (w11 != 0) goto B27;
+        if ((w11 & (1UL << 0)) != 0) goto B27;
         // fcmp d2, #0.0
         if (ArmCondition.LS) goto B7;
         // fcmp s2, #0.0
@@ -50,13 +50,13 @@ class SpringManagerActiveMixerBehaviour
         if (x21 == 0) goto B37;
         // cmp w8, #1
         if (ArmCondition.LT) goto B38;
-        goto B17;
+        goto B41;
 
     B16:
         // cmp x22, x8
         if (ArmCondition.GE) goto B38;
 
-    B17:
+    B41:
         if (w8 == 0) goto B20;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
@@ -87,10 +87,6 @@ class SpringManagerActiveMixerBehaviour
         if (ArmCondition.LT) goto B38;
         goto B32;
 
-    B30:
-        _ = UnityEngine.Behaviour.enabled;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-
     B31:
         // cmp x21, x8
         if (ArmCondition.GE) goto B38;
@@ -99,44 +95,47 @@ class SpringManagerActiveMixerBehaviour
         if (w8 == 0) goto B35;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B31;
-        goto B36;
+        goto B42;
 
     B35:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B31;
 
-    B36:
-        if (x19 != 0) goto B30;
-
-    B37:
-        UnresolvedCall();
+    B42:
+        if (x19 == 0) goto B37;
+        _ = UnityEngine.Behaviour.enabled;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B31;
 
     B38:
         return;
+
+    B37:
+        UnresolvedCall();
     }
 
     public void Setup(GameObject go)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B12;
 
-    B2:
+    B10:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B6;
 
-    B3:
+    B11:
         TailCall(Unresolved);
 
     B4:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B10;
 
-    B5:
+    B12:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B11;
 
     B6:
         if (x20 == 0) goto B9;

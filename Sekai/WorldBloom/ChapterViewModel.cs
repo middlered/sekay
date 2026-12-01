@@ -125,10 +125,10 @@ class ChapterViewModel
 
     public string GetCharacterName()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MasterGameCharacter.get_FullName);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

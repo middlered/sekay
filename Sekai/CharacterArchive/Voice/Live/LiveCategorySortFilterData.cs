@@ -32,19 +32,19 @@ class LiveCategorySortFilterData
 
     public bool get_IsEnabledFilter()
     {
-        if (w8 == 0) goto B2;
+        if (w8 == 0) goto B8;
         return Result();
 
-    B2:
+    B8:
         if (w8 == 0) goto B4;
         return Result();
 
     B4:
-        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B11;
         // cmp w8, #0
         return Result();
 
-    B6:
+    B11:
         UnresolvedCall();
     }
 

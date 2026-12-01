@@ -47,12 +47,12 @@ class GatheringActionLogToAPIConverter
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -185,12 +185,12 @@ class GatheringActionLogToAPIConverter
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B82;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B269;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B269:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -199,10 +199,10 @@ class GatheringActionLogToAPIConverter
     B16:
         UnresolvedCall();
         UnresolvedCall();
-        if (x25 == 0) goto B121;
-        if (x8 == 0) goto B122;
+        if (x25 == 0) goto B122;
+        if (x8 == 0) goto B123;
         MysekaiUserDataUtility.GetHarvestSiteFixture(/* … */);
-        if (x0 == 0) goto B123;
+        if (x0 == 0) goto B121;
         if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
@@ -238,7 +238,7 @@ class GatheringActionLogToAPIConverter
         UnresolvedCall();
 
     B32:
-        if (x22 == 0) goto B150;
+        if (x22 == 0) goto B158;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B35;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
@@ -246,7 +246,7 @@ class GatheringActionLogToAPIConverter
     B35:
         UnresolvedCall();
         CallConstructor<ApiData.MysekaiSiteHarvestFixtureTarget>(/* … */);
-        if (x24 == 0) goto B151;
+        if (x24 == 0) goto B155;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -257,14 +257,14 @@ class GatheringActionLogToAPIConverter
         System.Enum.ToString(/* … */);
         if (x27 == 0) goto B152;
         UnresolvedCall();
-        if (x24 == 0) goto B153;
+        if (x24 == 0) goto B157;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<ApiData.MysekaiStaminaUsed>(/* … */);
         System.Enum.ToString(/* … */);
-        if (x27 == 0) goto B154;
+        if (x27 == 0) goto B150;
         UnresolvedCall();
-        if (x24 == 0) goto B155;
+        if (x24 == 0) goto B151;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<ApiData.MysekaiStaminaUsed>(/* … */);
@@ -275,27 +275,27 @@ class GatheringActionLogToAPIConverter
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x0 == 0) goto B157;
+        if (x0 == 0) goto B154;
         UnresolvedCall();
-        if (x0 == 0) goto B158;
+        if (x0 == 0) goto B153;
         UnresolvedCall();
 
     B45:
         if (x27 == 0) goto B124;
         UnresolvedCall();
-        if (x23 == 0) goto B134;
+        if (x23 == 0) goto B137;
         if (x19 == 0) goto B135;
         if (w8 != 0) goto B50;
         UnresolvedCall();
 
     B50:
         System.Math.Max(/* … */);
-        if (x8 == 0) goto B127;
-        if (x22 == 0) goto B136;
+        if (x8 == 0) goto B128;
+        if (x22 == 0) goto B134;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (x8 == 0) goto B138;
         if (x10 == 0) goto B61;
-        if (ArmCondition.MI) goto B58;
+        if ((w9 & (1UL << 31)) != 0) goto B58;
         if (x8 == 0) goto B163;
         if (x0 != 0) goto B60;
         goto B159;
@@ -308,7 +308,7 @@ class GatheringActionLogToAPIConverter
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
     B61:
-        if (x0 == 0) goto B128;
+        if (x0 == 0) goto B127;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B139;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -319,7 +319,7 @@ class GatheringActionLogToAPIConverter
     B66:
         System.Math.Max(/* … */);
         if (x19 == 0) goto B140;
-        if (x0 == 0) goto B137;
+        if (x0 == 0) goto B136;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B125;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -330,42 +330,42 @@ class GatheringActionLogToAPIConverter
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B142;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B130;
+        if (x8 == 0) goto B131;
         System.Math.Max(/* … */);
-        if (x19 == 0) goto B131;
+        if (x19 == 0) goto B130;
         if (x0 == 0) goto B132;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B143;
-        if (x0 == 0) goto B146;
+        if (x0 == 0) goto B147;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B145;
-        if (x0 == 0) goto B147;
+        if (x0 == 0) goto B146;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B144;
         goto B10;
 
     B82:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B264;
+        if (x20 != 0) goto B289;
 
     B83:
         // cmp w19, #0xb
-        if (ArmCondition.EQ) goto B85;
-        if (w19 != 0) goto B120;
+        if (ArmCondition.EQ) goto B271;
+        if (w19 != 0) goto B285;
 
-    B85:
+    B271:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B87;
+        if ((w8 & (1UL << 0)) != 0) goto B272;
         UnresolvedCall();
 
-    B87:
-        if (w8 == 0) goto B97;
+    B272:
+        if ((w8 & (1UL << 0)) == 0) goto B97;
         if (x9 == 0) goto B169;
-        if (x10 == 0) goto B106;
+        if (x8 == 0) goto B280;
         // cmp w8, #1
-        if (x20 == 0) goto B110;
-        if (ArmCondition.LT) goto B120;
+        if (x20 == 0) goto B281;
+        if (ArmCondition.LT) goto B285;
 
     B93:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -378,16 +378,16 @@ class GatheringActionLogToAPIConverter
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w23, w8
+        // cmp w21, w8
         if (ArmCondition.LT) goto B93;
-        goto B120;
+        goto B285;
 
     B97:
         if (x9 == 0) goto B169;
         if (x8 == 0) goto B114;
         // cmp w8, #1
         if (x20 == 0) goto B118;
-        if (ArmCondition.LT) goto B120;
+        if (ArmCondition.LT) goto B285;
 
     B102:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -400,13 +400,13 @@ class GatheringActionLogToAPIConverter
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w22, w8
+        // cmp w21, w8
         if (ArmCondition.LT) goto B102;
-        goto B120;
+        goto B285;
 
-    B106:
+    B280:
         // cmp w8, #1
-        if (ArmCondition.LT) goto B120;
+        if (ArmCondition.LT) goto B285;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B169;
         if (x8 == 0) goto B169;
@@ -416,7 +416,19 @@ class GatheringActionLogToAPIConverter
         UnresolvedCall();
         UnresolvedCall();
 
-    B110:
+    B114:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B285;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B169;
+        if (x8 == 0) goto B169;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnresolvedCall();
+        CallConstructor<Api.PostUserMysekaiHarvestApi>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B281:
         if (ArmCondition.LT) goto B119;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B169;
@@ -429,24 +441,12 @@ class GatheringActionLogToAPIConverter
         UnresolvedCall();
         UnresolvedCall();
 
-    B114:
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B120;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B169;
-        if (x8 == 0) goto B169;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UnresolvedCall();
-        CallConstructor<Api.PostUserMysekaiHarvestApi>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-
     B118:
         if (ArmCondition.GE) goto B167;
 
     B119:
 
-    B120:
+    B285:
         return Result();
 
     B121:
@@ -633,12 +633,12 @@ class GatheringActionLogToAPIConverter
     B167:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B169;
-        if (x8 != 0) goto B170;
+        if (x8 != 0) goto B286;
 
     B169:
         UnresolvedCall();
 
-    B170:
+    B286:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<Api.PostUserMysekaiHarvestApi>(/* … */);
@@ -646,111 +646,111 @@ class GatheringActionLogToAPIConverter
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
-        goto B262;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
+        goto B287;
 
-    B262:
+    B287:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B265;
+        if (ArmCondition.NE) goto B290;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B83;
 
-    B264:
+    B289:
         UnresolvedCall();
 
-    B265:
+    B290:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -771,7 +771,7 @@ class GatheringActionLogToAPIConverter
 
     private static UserMysekaiSiteHarvestResourceDrop GetUserDropItemInfo(int positionX, int positionZ, int seq, int siteId)
     {
-        // Generated implementations: 2, 124 bytes total.
+        // Generated implementations: 2, 112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

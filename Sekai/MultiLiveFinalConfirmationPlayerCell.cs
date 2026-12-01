@@ -116,10 +116,10 @@ class MultiLiveFinalConfirmationPlayerCell
 
     public void SetPreparingReferenceTween(TweenBase reference)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -138,13 +138,13 @@ class MultiLiveFinalConfirmationPlayerCell
         MultiLive.PlayerInfo.PlayerEquals(/* … */);
         if (w0 == 0) goto B7;
         System.String.IsNullOrEmpty(/* … */);
-        if (w0 == 0) goto B30;
+        if (w0 == 0) goto B39;
 
     B7:
         if (x0 == 0) goto B21;
         MultiLivePlayerCellCommonInfo.Setup(/* … */);
 
-    B30:
+    B39:
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B11;

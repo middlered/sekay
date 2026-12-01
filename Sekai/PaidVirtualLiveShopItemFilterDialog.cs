@@ -10,22 +10,22 @@ class PaidVirtualLiveShopItemFilterDialog
 
     private void OnFilterJoinedStatusSelectedIndexChanged(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(PaidVirtualLiveShopItemFilterData setting, bool enabledVSCheckBox, Action onClickOK)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         CallConstructor<PaidVirtualLiveShopItemFilterData>(/* … */);
         UnresolvedCall();
@@ -33,7 +33,7 @@ class PaidVirtualLiveShopItemFilterDialog
         if (x0 == 0) goto B12;
         UnresolvedCall();
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B12;
+        if (x22 == 0) goto B12;
         UnresolvedCall();
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;

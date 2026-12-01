@@ -48,12 +48,12 @@ class CharacterOverrideTrack
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -98,20 +98,20 @@ class CharacterOverrideTrack
 
     B27:
         UnresolvedCall();
-        goto B30;
-        goto B30;
-        goto B30;
+        goto B35;
+        goto B35;
+        goto B35;
 
-    B30:
+    B35:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B33;
+        if (ArmCondition.NE) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x24 == 0) goto B21;
         UnresolvedCall();
 
-    B33:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -80,20 +80,19 @@ class StampView
         _ = UnityEngine.Transform.position;
         // fcmp s0, s12
         if (ArmCondition.GT) goto B16;
-        if (w8 == 0) goto B18;
-        if (w8 == 0) goto B19;
+        if ((w22 & (1UL << 0)) == 0) goto B35;
+        if (w8 == 0) goto B36;
 
-    B11:
+    B34:
         UnresolvedCall();
-        if (w22 == 0) goto B13;
-
-    B12:
-        UnresolvedCall();
+        if ((w22 & (1UL << 0)) == 0) goto B37;
 
     B13:
         if (w8 == 0) goto B21;
+
+    B14:
         // fcmp s0, s1
-        if (ArmCondition.PL) goto B22;
+        if (ArmCondition.PL) goto B38;
 
     B15:
         goto B17;
@@ -103,24 +102,26 @@ class StampView
     B17:
         return Result();
 
-    B18:
+    B35:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B34;
 
-    B19:
+    B36:
         UnresolvedCall();
-        // cmp w8, #0
         UnresolvedCall();
-        if (w22 != 0) goto B12;
-        goto B13;
+        if ((w22 & (1UL << 0)) != 0) goto B13;
+
+    B37:
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
 
     B21:
         UnresolvedCall();
         // fcmp s0, s1
         if (ArmCondition.MI) goto B15;
 
-    B22:
-        if (w8 != 0) goto B24;
+    B38:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
     B24:
@@ -223,15 +224,15 @@ class StampView
         UnresolvedCall();
         UnresolvedCall();
         Core.Live.LiveAssetBundleUtility.GetStampBalloonNameFromCache(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B5:
+    B32:
         AssetBundleNames.GetStampBalloonBundleName(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B7:
+    B34:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x21 == 0) goto B31;
         UnityEngine.UI.RawImage.set_texture(/* … */);
@@ -243,11 +244,11 @@ class StampView
         UnityEngine.GameObject.SetActive(/* … */);
         if (w8 == 0) goto B14;
         if (x8 != 0) goto B15;
-        goto B22;
+        goto B35;
 
     B14:
         UnresolvedCall();
-        if (x8 == 0) goto B22;
+        if (x8 == 0) goto B35;
 
     B15:
         if (w9 != 0) goto B17;
@@ -256,7 +257,7 @@ class StampView
 
     B17:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B22;
+        if (w0 == 0) goto B35;
         if (x0 == 0) goto B31;
         AtlasImage.set_SpriteName(/* … */);
         if (x0 == 0) goto B31;
@@ -264,13 +265,13 @@ class StampView
         if (x0 == 0) goto B31;
         UnityEngine.GameObject.SetActive(/* … */);
 
-    B22:
+    B35:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B24:
-        if (x20 == 0) goto B31;
+    B37:
+        if (x0 == 0) goto B31;
         UnityEngine.Transform.set_localScale(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
@@ -374,8 +375,8 @@ class StampView
 
     B6:
         Core.Streaming.StampView.IsNecessaryAlphaCorrection(/* … */);
-        if (w0 == 0) goto B13;
-        if (w8 == 0) goto B13;
+        if (w0 == 0) goto B21;
+        if (w8 == 0) goto B21;
         if (x0 == 0) goto B10;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
@@ -390,8 +391,7 @@ class StampView
     B12:
         goto B19;
 
-    B13:
-        // cmp w8, #0
+    B21:
         if ((w8 & (1UL << 0)) != 0) goto B20;
         if (x0 == 0) goto B16;
         DG.Tweening.TweenExtensions.Kill(/* … */);
@@ -423,7 +423,7 @@ class StampView
         if (x0 == 0) goto B5;
         _ = UnityEngine.Transform.localScale;
         if (x19 == 0) goto B5;
-        // fcmp s8, s5
+        // fcmp s8, s3
         // fcmp s8, #0.0
         TailCall(UnityEngine.Transform.set_localScale);
 

@@ -20,7 +20,7 @@ class ShaderPropertyControlGroup
         if (x21 == 0) goto B23;
         // cmp w8, #1
         if (ArmCondition.LT) goto B22;
-        goto B9;
+        goto B25;
 
     B6:
         UnresolvedCall();
@@ -32,7 +32,7 @@ class ShaderPropertyControlGroup
         // cmp x22, x8
         if (ArmCondition.GE) goto B22;
 
-    B9:
+    B25:
         if (x20 == 0) goto B8;
         if (x9 == 0) goto B14;
 

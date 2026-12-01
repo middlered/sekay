@@ -38,10 +38,10 @@ class VirtualLivePenlightSelector
     public float CalcCellAngle(int index)
     {
         // cmp w8, #0
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.DialListView.CalcAngle);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -75,14 +75,11 @@ class VirtualLivePenlightSelector
         if (w20 == 0) goto B10;
         if (x8 == 0) goto B10;
         CallIndirect(x9);
-        if (w8 == 0) goto B11;
-
-    B10:
-        return;
-
-    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         if (x8 == 0) goto B13;
         CP.SystemUtility.SafeCallback(/* … */);
+
+    B10:
         return;
 
     B13:
@@ -163,8 +160,8 @@ class VirtualLivePenlightSelector
 
     private void CreateNormalCharacterDialCellList()
     {
-        // Generated implementations: 3, 324 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 320 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -181,7 +178,7 @@ class VirtualLivePenlightSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -239,7 +236,7 @@ class VirtualLivePenlightSelector
 
     private List<VirtualLivePenlightSelectorUnitIconConfiguration> CreateNormalUnitCellList()
     {
-        // Generated implementations: 3, 304 bytes total.
+        // Generated implementations: 3, 300 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -276,58 +273,58 @@ class VirtualLivePenlightSelector
         MasterDataManager.GetMasterPenlightColorMap(/* … */);
         if (x0 == 0) goto B28;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 == 0) goto B10;
-        if (x21 != 0) goto B14;
-        goto B11;
+        if (w8 == 0) goto B30;
+        if (x1 != 0) goto B33;
+        goto B31;
 
-    B10:
+    B30:
         UnresolvedCall();
-        if (x21 != 0) goto B14;
+        if (x1 != 0) goto B33;
 
-    B11:
-        if (w9 != 0) goto B13;
+    B31:
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B13:
+    B32:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B33:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B17;
-        if (x21 != 0) goto B21;
-        goto B18;
+        if (w8 == 0) goto B35;
+        if (x1 != 0) goto B38;
+        goto B36;
 
-    B17:
+    B35:
         UnresolvedCall();
-        if (x21 != 0) goto B21;
+        if (x1 != 0) goto B38;
 
-    B18:
-        if (w9 != 0) goto B20;
+    B36:
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B20:
+    B37:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B38:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B23:
-        if (x21 != 0) goto B27;
-        if (w9 != 0) goto B26;
+    B40:
+        if (x1 != 0) goto B43;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B26:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B27:
+    B43:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         return Result();
@@ -339,7 +336,7 @@ class VirtualLivePenlightSelector
     private void CreateSubGameCharacterDialCellList()
     {
         // Generated implementations: 4, 288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -361,7 +358,7 @@ class VirtualLivePenlightSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -370,27 +367,27 @@ class VirtualLivePenlightSelector
         if (x0 == 0) goto B30;
         MasterDataManager.GetMasterSubGameCharacterPenlightColors(/* … */);
         if (x0 == 0) goto B14;
-        if (w8 == 0) goto B9;
-        if (x22 != 0) goto B13;
-        goto B10;
+        if (w9 == 0) goto B34;
+        if (x20 != 0) goto B38;
+        goto B35;
 
     B8:
         return;
 
-    B9:
+    B34:
         UnresolvedCall();
-        if (x22 != 0) goto B13;
+        if (x20 != 0) goto B38;
 
-    B10:
-        if (w9 != 0) goto B12;
+    B35:
+        if (w10 != 0) goto B37;
         UnresolvedCall();
 
-    B12:
+    B37:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B38:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 != 0) goto B15;
@@ -400,11 +397,11 @@ class VirtualLivePenlightSelector
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B17:
-        if (x22 != 0) goto B21;
+    B39:
+        if (x21 != 0) goto B21;
         if (w9 != 0) goto B20;
         UnresolvedCall();
 
@@ -446,7 +443,7 @@ class VirtualLivePenlightSelector
 
     private List<VirtualLivePenlightSelectorUnitIconConfiguration> CreateSubGameCharacterUnitCellList()
     {
-        // Generated implementations: 5, 380 bytes total.
+        // Generated implementations: 5, 368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -586,21 +583,21 @@ class VirtualLivePenlightSelector
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         // cmp w20, #1
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B22;
         if (w20 != 0) goto B8;
         VirtualLivePenlightSelector.CreateNormalUnitCellList(/* … */);
-        if (x19 != 0) goto B7;
-
-    B5:
-        UnresolvedCall();
-
-    B6:
-        VirtualLivePenlightSelector.CreateSubGameCharacterUnitCellList(/* … */);
         if (x19 == 0) goto B5;
 
     B7:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         goto B16;
+
+    B22:
+        VirtualLivePenlightSelector.CreateSubGameCharacterUnitCellList(/* … */);
+        if (x19 != 0) goto B7;
+
+    B5:
+        UnresolvedCall();
 
     B8:
         UnresolvedCall();
@@ -643,7 +640,7 @@ class VirtualLivePenlightSelector
 
     public override void Drop(int index)
     {
-        // Generated implementations: 2, 100 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
@@ -668,8 +665,8 @@ class VirtualLivePenlightSelector
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B8;
-        // cmp x10, x9
-        // cmp x10, x9
+        // cmp x9, x8
+        // cmp x9, x8
         goto B9;
 
     B8:
@@ -680,10 +677,10 @@ class VirtualLivePenlightSelector
         if (x0 == 0) goto B16;
         UI.DialListView.CalcAngle(/* … */);
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B12:
+    B22:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         // cmp w8, #0
         if (x8 == 0) goto B16;
@@ -768,7 +765,7 @@ class VirtualLivePenlightSelector
 
     private int GetCurrentSelectedNormalUnitId()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         if (w8 == 0) goto B6;
 
     B2:
@@ -779,7 +776,7 @@ class VirtualLivePenlightSelector
         if (w8 == 0) goto B8;
         TailCall(Sekai.VirtualLivePenlightSelector.GetUnitIdByColor);
 
-    B5:
+    B10:
         UnresolvedCall();
         if (w8 != 0) goto B2;
 
@@ -798,7 +795,7 @@ class VirtualLivePenlightSelector
 
     private int GetCurrentSelectedSubGameUnitId()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         if (w8 == 0) goto B6;
 
     B2:
@@ -809,7 +806,7 @@ class VirtualLivePenlightSelector
         if (w8 == 0) goto B8;
         TailCall(Sekai.VirtualLivePenlightSelector.GetSubGameUnitIdByColor);
 
-    B5:
+    B10:
         UnresolvedCall();
         if (w8 != 0) goto B2;
 
@@ -858,15 +855,15 @@ class VirtualLivePenlightSelector
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B9:
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B25:
         UnresolvedCall();
-        if (w8 == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
@@ -874,15 +871,15 @@ class VirtualLivePenlightSelector
     B15:
         TailCall(Sekai.MasterSubGameCharacterPenlightColorModel.get_Id);
 
-    B16:
-        if ((w8 & (1UL << 0)) == 0) goto B10;
-        goto B11;
-
     B18:
         _ = MasterSubGameCharacterPenlightColorModel.Id;
         return Result();
 
-    B19:
+    B16:
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+        goto B25;
+
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -999,10 +996,10 @@ class VirtualLivePenlightSelector
         DG.Tweening.TweenSettingsExtensions.Append(/* … */);
         if (x0 == 0) goto B32;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B20:
+    B37:
         DG.Tweening.ShortcutExtensions.DOLocalMove(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
@@ -1013,10 +1010,10 @@ class VirtualLivePenlightSelector
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
         if (x0 == 0) goto B32;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B24:
+    B40:
         DG.Tweening.ShortcutExtensions.DOLocalMove(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
@@ -1038,7 +1035,7 @@ class VirtualLivePenlightSelector
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         DG.Tweening.TweenExtensions.Play<object>(/* … */);
-        if (w8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
         return;
 
     B31:
@@ -1082,10 +1079,10 @@ class VirtualLivePenlightSelector
         _ = UnityEngine.Transform.localScale;
         // fcmp s0, s1
         if (ArmCondition.MI) goto B13;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B9:
+    B30:
         UIUtility.GetBelongedCanvas(/* … */);
         if (x0 == 0) goto B27;
         _ = UnityEngine.Component.transform;
@@ -1114,7 +1111,7 @@ class VirtualLivePenlightSelector
         _ = UnityEngine.Transform.position;
         if (x20 == 0) goto B27;
         UnityEngine.Transform.InverseTransformPoint(/* … */);
-        if (w8 == 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
         if (w8 == 0) goto B23;
 
     B20:
@@ -1122,7 +1119,7 @@ class VirtualLivePenlightSelector
         if (x0 != 0) goto B24;
         goto B27;
 
-    B22:
+    B33:
         UnresolvedCall();
         if (w8 != 0) goto B20;
 
@@ -1242,20 +1239,15 @@ class VirtualLivePenlightSelector
     B2:
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B22;
         // cmp w9, #0
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B6:
-        // cmp w21, #0
-        if (x20 != 0) goto B9;
-        goto B16;
+    B21:
 
-    B8:
-        if (x20 == 0) goto B16;
-
-    B9:
+    B22:
+        if (x0 == 0) goto B16;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B16;
         UI.CustomButton.SetActive(/* … */);
@@ -1266,14 +1258,11 @@ class VirtualLivePenlightSelector
         SoundManager.PlaySEOneShot(/* … */);
         if (x8 == 0) goto B13;
         CallIndirect(x9);
-        if (w8 == 0) goto B14;
-
-    B13:
-        return;
-
-    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         if (x0 == 0) goto B16;
         VirtualLivePenlightSelector.Close(/* … */);
+
+    B13:
         return;
 
     B16:
@@ -1311,17 +1300,17 @@ class VirtualLivePenlightSelector
 
     B9:
         VirtualLivePenlightSelector.GetUnitIdByColor(/* … */);
-        if (w21 != 0) goto B33;
+        if (w21 != 0) goto B85;
 
     B10:
-        if (w8 == 0) goto B43;
+        if (w8 == 0) goto B99;
 
-    B11:
-        if (w8 != 0) goto B69;
-        goto B44;
+    B82:
+        if ((w8 & (1UL << 0)) == 0) goto B100;
+        goto B114;
 
     B13:
-        if ((w8 & (1UL << 0)) == 0) goto B51;
+        if ((w8 & (1UL << 0)) == 0) goto B89;
         if (w8 == 0) goto B52;
 
     B15:
@@ -1334,14 +1323,14 @@ class VirtualLivePenlightSelector
 
     B18:
         VirtualLivePenlightSelector.GetSubGameUnitIdByColor(/* … */);
-        if (w21 != 0) goto B54;
+        if (w21 != 0) goto B90;
 
     B19:
-        if (w8 == 0) goto B64;
+        if (w8 == 0) goto B109;
 
-    B20:
-        if (w8 != 0) goto B69;
-        goto B65;
+    B84:
+        if ((w8 & (1UL << 0)) == 0) goto B110;
+        goto B114;
 
     B22:
         UnresolvedCall();
@@ -1364,7 +1353,7 @@ class VirtualLivePenlightSelector
 
     B29:
         CP.LogUtility.LogError(/* … */);
-        goto B69;
+        goto B114;
 
     B30:
         UnresolvedCall();
@@ -1378,44 +1367,17 @@ class VirtualLivePenlightSelector
     B32:
         if (w21 == 0) goto B10;
 
-    B33:
-        if (w8 != 0) goto B35;
-        UnresolvedCall();
+    B85:
+        if (w8 == 0) goto B94;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B95;
 
-    B35:
-        if (w8 == 0) goto B39;
-        if (w8 != 0) goto B38;
-        UnresolvedCall();
-
-    B38:
-        VirtualLivePenlightSelector.GetUnitIdByColor(/* … */);
-
-    B39:
+    B87:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B75;
-        MasterDataManager.GetMasterPenlightColor(/* … */);
-        UnresolvedCall();
-        CallConstructor<MasterPenlightColorModel>(/* … */);
-        CallConstructor<Core.VirtualLive.PenlightColorData>(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B75;
-        UnitIconFancyScroll.Open(/* … */);
-        if (x0 == 0) goto B75;
-        UI.CustomButton.SetActive(/* … */);
-        if (w8 != 0) goto B11;
+        if (x0 != 0) goto B40;
+        goto B116;
 
-    B43:
-        UnresolvedCall();
-        if (w8 != 0) goto B69;
-
-    B44:
-        if (x0 == 0) goto B75;
-        UnitIconFancyScroll.FindIndex(/* … */);
-        if (x0 == 0) goto B75;
-        UnitIconFancyScroll.ScrollImmediate(/* … */);
-        goto B68;
-
-    B51:
+    B89:
         UnresolvedCall();
         if (w8 != 0) goto B15;
 
@@ -1427,50 +1389,15 @@ class VirtualLivePenlightSelector
     B53:
         if (w21 == 0) goto B19;
 
-    B54:
-        if (w8 != 0) goto B56;
-        UnresolvedCall();
+    B90:
+        if (w8 == 0) goto B103;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B104;
 
-    B56:
-        if (w8 == 0) goto B60;
-        if (w8 != 0) goto B59;
-        UnresolvedCall();
-
-    B59:
-        VirtualLivePenlightSelector.GetSubGameUnitIdByColor(/* … */);
-
-    B60:
+    B92:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B75;
-        MasterDataManager.GetSubGameCharacterPenlightColor(/* … */);
-        UnresolvedCall();
-        CallConstructor<MasterSubGameCharacterPenlightColorModel>(/* … */);
-        CallConstructor<Core.VirtualLive.PenlightColorData>(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B75;
-        UnitIconFancyScroll.Open(/* … */);
-        if (x0 == 0) goto B75;
-        UI.CustomButton.SetActive(/* … */);
-        if (w8 != 0) goto B20;
-
-    B64:
-        UnresolvedCall();
-        if (w8 != 0) goto B69;
-
-    B65:
-        if (x0 == 0) goto B75;
-        UnitIconFancyScroll.FindIndex(/* … */);
-        if (x0 == 0) goto B75;
-        CallIndirect(x9);
-
-    B68:
-        VirtualLivePenlightSelector.SetColor(/* … */);
-
-    B69:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B75;
-        SoundManager.PlaySEOneShot(/* … */);
-        return;
+        if (x0 != 0) goto B61;
+        goto B116;
 
     B71:
         UnresolvedCall();
@@ -1485,13 +1412,95 @@ class VirtualLivePenlightSelector
         if ((w8 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B75:
+    B94:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B87;
+
+    B95:
+        if (w8 != 0) goto B96;
+        UnresolvedCall();
+
+    B96:
+        VirtualLivePenlightSelector.GetUnitIdByColor(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B116;
+
+    B40:
+        MasterDataManager.GetMasterPenlightColor(/* … */);
+        UnresolvedCall();
+        CallConstructor<MasterPenlightColorModel>(/* … */);
+        CallConstructor<Core.VirtualLive.PenlightColorData>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B116;
+        UnitIconFancyScroll.Open(/* … */);
+        if (x0 == 0) goto B116;
+        UI.CustomButton.SetActive(/* … */);
+        if (w8 != 0) goto B82;
+
+    B99:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B114;
+
+    B100:
+        if (x0 == 0) goto B116;
+        UnitIconFancyScroll.FindIndex(/* … */);
+        if (x0 == 0) goto B116;
+        UnitIconFancyScroll.ScrollImmediate(/* … */);
+        goto B113;
+
+    B103:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B92;
+
+    B104:
+        if (w8 != 0) goto B106;
+        UnresolvedCall();
+
+    B106:
+        VirtualLivePenlightSelector.GetSubGameUnitIdByColor(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B116;
+
+    B61:
+        MasterDataManager.GetSubGameCharacterPenlightColor(/* … */);
+        UnresolvedCall();
+        CallConstructor<MasterSubGameCharacterPenlightColorModel>(/* … */);
+        CallConstructor<Core.VirtualLive.PenlightColorData>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B116;
+        UnitIconFancyScroll.Open(/* … */);
+        if (x0 == 0) goto B116;
+        UI.CustomButton.SetActive(/* … */);
+        if (w8 != 0) goto B84;
+
+    B109:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B114;
+
+    B110:
+        if (x0 == 0) goto B116;
+        UnitIconFancyScroll.FindIndex(/* … */);
+        if (x0 == 0) goto B116;
+        CallIndirect(x9);
+
+    B113:
+        VirtualLivePenlightSelector.SetColor(/* … */);
+
+    B114:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B116;
+        SoundManager.PlaySEOneShot(/* … */);
+        return;
+
+    B116:
         UnresolvedCall();
     }
 
     public override void Pickup(int index, float offsetRadius = 50)
     {
-        // Generated implementations: 2, 100 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
@@ -1516,8 +1525,8 @@ class VirtualLivePenlightSelector
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B8;
-        // cmp x10, x9
-        // cmp x10, x9
+        // cmp x9, x8
+        // cmp x9, x8
         goto B9;
 
     B8:
@@ -1528,10 +1537,10 @@ class VirtualLivePenlightSelector
         if (x0 == 0) goto B16;
         UI.DialListView.CalcAngle(/* … */);
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B12:
+    B22:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         // cmp w8, #0
         if (x8 == 0) goto B16;
@@ -1603,13 +1612,15 @@ class VirtualLivePenlightSelector
         // cmp w8, #1
         if (ArmCondition.EQ) goto B12;
         if (w8 != 0) goto B15;
-        if (w8 == 0) goto B20;
-        if (w8 != 0) goto B21;
+        if (w8 == 0) goto B73;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B21;
         goto B39;
 
     B12:
-        if (w8 == 0) goto B25;
-        if (w8 != 0) goto B26;
+        if (w8 == 0) goto B75;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B26;
         goto B45;
 
     B15:
@@ -1627,26 +1638,30 @@ class VirtualLivePenlightSelector
         if ((w8 & (1UL << 0)) == 0) goto B33;
         goto B34;
 
-    B20:
+    B73:
         UnresolvedCall();
-        if (w8 == 0) goto B39;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B39;
 
     B21:
-        if (w8 == 0) goto B37;
-        if (w8 == 0) goto B38;
+        if (w8 == 0) goto B77;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B38;
 
     B23:
         if (x0 == 0) goto B69;
         UnityEngine.UI.Image.set_sprite(/* … */);
         goto B39;
 
-    B25:
+    B75:
         UnresolvedCall();
-        if (w8 == 0) goto B45;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B45;
 
     B26:
-        if (w8 == 0) goto B43;
-        if (w8 == 0) goto B44;
+        if (w8 == 0) goto B78;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B79;
 
     B28:
         if (x0 == 0) goto B69;
@@ -1674,9 +1689,10 @@ class VirtualLivePenlightSelector
         CP.LogUtility.LogError(/* … */);
         goto B50;
 
-    B37:
+    B77:
         UnresolvedCall();
-        if (w8 != 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B23;
 
     B38:
         UnresolvedCall();
@@ -1690,11 +1706,12 @@ class VirtualLivePenlightSelector
         if (x8 != 0) goto B48;
         goto B69;
 
-    B43:
+    B78:
         UnresolvedCall();
-        if (w8 != 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B28;
 
-    B44:
+    B79:
         UnresolvedCall();
 
     B45:
@@ -1719,35 +1736,40 @@ class VirtualLivePenlightSelector
         VirtualLivePenlightSelector.SetPenlightIcon(/* … */);
         if (x0 == 0) goto B69;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B62;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B86;
         if (x0 == 0) goto B69;
         _ = UnityEngine.CanvasGroup.alpha;
         // fcmp s0, #0.0
-        if (ArmCondition.LE) goto B62;
-        if (w8 == 0) goto B62;
+        if (ArmCondition.LE) goto B90;
+        if (w8 == 0) goto B87;
         // cmp w8, #0
-        if (w8 != 0) goto B60;
+        if (w9 != 0) goto B85;
         UnresolvedCall();
 
-    B60:
-        // cmp w23, #0
-        if (x22 != 0) goto B63;
+    B85:
+        if (x0 != 0) goto B63;
         goto B69;
 
-    B62:
-        if (x22 == 0) goto B69;
+    B86:
+
+    B87:
+        if (x0 == 0) goto B69;
 
     B63:
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w21 & (1UL << 0)) != 0) goto B68;
-        if (x8 == 0) goto B68;
+        if ((w21 & (1UL << 0)) != 0) goto B89;
+        if (x8 == 0) goto B89;
         CallIndirect(x9);
-        if (w8 != 0) goto B68;
+        if ((w8 & (1UL << 0)) != 0) goto B89;
         if (x0 == 0) goto B69;
         VirtualLivePenlightSelector.SetColor(/* … */);
 
-    B68:
+    B89:
         return;
+
+    B90:
+        if (x22 != 0) goto B63;
 
     B69:
         UnresolvedCall();
@@ -1763,7 +1785,7 @@ class VirtualLivePenlightSelector
     B2:
         // cmp w8, #0
         if (x0 == 0) goto B9;
-        // cmp w8, w20
+        // cmp w8, w1
         if (ArmCondition.LE) goto B5;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         goto B8;
@@ -1804,11 +1826,11 @@ class VirtualLivePenlightSelector
 
     public void SetMultiMode(bool isMulti)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         TailCall(UnityEngine.UI.Image.set_sprite);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2060,52 +2082,49 @@ class VirtualLivePenlightSelector
 
     private void SetUnitTypeNormalGameCharacter(MasterPenlightColorModel color, bool shouldPlayShowAnimation = true, bool isForce = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B2:
+    B31:
         if (x22 == 0) goto B29;
         // cmp w9, w8
         // ccmp w23, #0, #0, eq
-        if (ArmCondition.EQ) goto B28;
+        if (ArmCondition.EQ) goto B40;
         CallIndirect(x9);
         if (w20 == 0) goto B6;
         VirtualLivePenlightSelector.Show(/* … */);
 
     B6:
         if ((w23 & (1UL << 0)) == 0) goto B8;
-        goto B9;
+        goto B33;
 
     B8:
         CallConstructor<Core.VirtualLive.PenlightColorData>(/* … */);
 
-    B9:
+    B33:
         VirtualLivePenlightSelector.SetColor(/* … */);
-        if (w23 != 0) goto B13;
-        if (w8 == 0) goto B14;
-
-    B11:
-        if (x8 != 0) goto B15;
-        goto B29;
-
-    B13:
+        if (w23 == 0) goto B34;
         CallConstructor<Core.VirtualLive.PenlightColorData>(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B36;
+        goto B35;
 
-    B14:
+    B34:
+        if (w8 != 0) goto B36;
+
+    B35:
         UnresolvedCall();
-        if (x8 == 0) goto B29;
 
-    B15:
+    B36:
+        if (x8 == 0) goto B29;
         UnresolvedCall();
         if (x0 == 0) goto B29;
         AtlasImage.set_SpriteName(/* … */);
-        if (x28 == 0) goto B29;
+        if (x25 == 0) goto B29;
         if (x0 == 0) goto B29;
         CallIndirect(x9);
-        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B40;
         CallIndirect(x9);
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         if (x8 == 0) goto B29;
         UnresolvedCall();
         if (w8 != 0) goto B23;
@@ -2116,11 +2135,11 @@ class VirtualLivePenlightSelector
         VirtualLivePenlightSelector.SetUnitType(/* … */);
         if (x0 == 0) goto B29;
         VirtualLivePenlightSelector.SetColor(/* … */);
-        if (w20 == 0) goto B28;
+        if (w20 == 0) goto B40;
         if (x0 == 0) goto B29;
         VirtualLivePenlightSelector.Hide(/* … */);
 
-    B28:
+    B40:
         return;
 
     B29:
@@ -2136,11 +2155,11 @@ class VirtualLivePenlightSelector
         if (x22 == 0) goto B31;
         // cmp w8, #0
         // ccmp w23, #0, #0, ne
-        if (ArmCondition.EQ) goto B30;
+        if (ArmCondition.EQ) goto B42;
         _ = MasterSubGameCharacterPenlightColorModel.PenlightColorDisplayPositionTypeId;
         // cmp w21, w0
         if (ArmCondition.NE) goto B6;
-        if (w23 == 0) goto B30;
+        if (w23 == 0) goto B42;
 
     B6:
         _ = MasterSubGameCharacterPenlightColorModel.PenlightColorDisplayPositionTypeId;
@@ -2149,39 +2168,36 @@ class VirtualLivePenlightSelector
         VirtualLivePenlightSelector.Show(/* … */);
 
     B8:
-        if ((w23 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        if ((w23 & (1UL << 0)) == 0) goto B34;
+        goto B35;
 
-    B10:
+    B34:
         CallConstructor<Core.VirtualLive.PenlightColorData>(/* … */);
 
-    B11:
+    B35:
         VirtualLivePenlightSelector.SetColor(/* … */);
-        if (w23 != 0) goto B15;
-        if (w8 == 0) goto B16;
-
-    B13:
-        if (x8 != 0) goto B17;
-        goto B31;
-
-    B15:
+        if (w23 == 0) goto B36;
         CallConstructor<Core.VirtualLive.PenlightColorData>(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B38;
+        goto B37;
 
-    B16:
+    B36:
+        if (w8 != 0) goto B38;
+
+    B37:
         UnresolvedCall();
-        if (x8 == 0) goto B31;
 
-    B17:
+    B38:
+        if (x8 == 0) goto B31;
         UnresolvedCall();
         if (x0 == 0) goto B31;
         AtlasImage.set_SpriteName(/* … */);
-        if (x21 == 0) goto B31;
+        if (x26 == 0) goto B31;
         if (x0 == 0) goto B31;
         CallIndirect(x9);
-        if (x8 == 0) goto B30;
+        if (x8 == 0) goto B42;
         CallIndirect(x9);
-        if (w8 != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         if (x8 == 0) goto B31;
         UnresolvedCall();
         if (w8 != 0) goto B25;
@@ -2192,11 +2208,11 @@ class VirtualLivePenlightSelector
         VirtualLivePenlightSelector.SetUnitType(/* … */);
         if (x0 == 0) goto B31;
         VirtualLivePenlightSelector.SetColor(/* … */);
-        if (w20 == 0) goto B30;
+        if (w20 == 0) goto B42;
         if (x0 == 0) goto B31;
         VirtualLivePenlightSelector.Hide(/* … */);
 
-    B30:
+    B42:
         return;
 
     B31:
@@ -2219,27 +2235,27 @@ class VirtualLivePenlightSelector
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         if (x0 == 0) goto B22;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B7:
-        if (x20 == 0) goto B22;
+    B25:
+        if (x0 == 0) goto B22;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B22;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B11:
-        if (x20 == 0) goto B22;
+    B29:
+        if (x0 == 0) goto B22;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B22;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B15:
-        if (x20 == 0) goto B22;
+    B33:
+        if (x0 == 0) goto B22;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B22;
         _ = UnityEngine.UI.Selectable.image;
@@ -2309,11 +2325,11 @@ class VirtualLivePenlightSelector
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x0 == 0) goto B24;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B17:
-        if (x20 == 0) goto B24;
+    B29:
+        if (x0 == 0) goto B24;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B24;
         UI.CustomButton.SetActive(/* … */);
@@ -2363,24 +2379,23 @@ class VirtualLivePenlightSelector
     B12:
         if (x0 == 0) goto B35;
         CallIndirect(x9);
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B41;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B17;
         goto B19;
 
-    B16:
+    B41:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B19;
 
     B17:
         if (x0 == 0) goto B35;
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        CallIndirect(x9);
 
     B19:
-        if ((w8 & (1UL << 0)) == 0) goto B26;
-
-    B20:
+        if ((w8 & (1UL << 0)) == 0) goto B45;
         if (w8 == 0) goto B27;
 
     B21:
@@ -2395,11 +2410,7 @@ class VirtualLivePenlightSelector
         VirtualLivePenlightSelector.GetUnitIdByColor(/* … */);
         goto B29;
 
-    B25:
-        CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-
-    B26:
+    B45:
         UnresolvedCall();
         if (w8 != 0) goto B21;
 
@@ -2497,24 +2508,23 @@ class VirtualLivePenlightSelector
     B12:
         if (x0 == 0) goto B35;
         CallIndirect(x9);
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B41;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B17;
         goto B19;
 
-    B16:
+    B41:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B19;
 
     B17:
         if (x0 == 0) goto B35;
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        CallIndirect(x9);
 
     B19:
-        if ((w8 & (1UL << 0)) == 0) goto B26;
-
-    B20:
+        if ((w8 & (1UL << 0)) == 0) goto B45;
         if (w8 == 0) goto B27;
 
     B21:
@@ -2529,11 +2539,7 @@ class VirtualLivePenlightSelector
         VirtualLivePenlightSelector.GetSubGameUnitIdByColor(/* … */);
         goto B29;
 
-    B25:
-        CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-
-    B26:
+    B45:
         UnresolvedCall();
         if (w8 != 0) goto B21;
 
@@ -2662,19 +2668,19 @@ class VirtualLivePenlightSelector
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B6;
         UnresolvedCall();
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B6;
         UnresolvedCall();
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B6;
         // cmp w10, #0
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B7:
+    B11:
         TailCall(Sekai.VirtualLivePenlightSelector.SetUnitType);
 
-    B8:
+    B6:
         UnresolvedCall();
     }
 

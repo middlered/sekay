@@ -37,11 +37,10 @@ class BGMFilterData
         return Result();
 
     B3:
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B8;
         return Result();
 
-    B5:
-        // cmp w8, #0
+    B8:
         return Result();
     }
 

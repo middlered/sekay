@@ -84,17 +84,17 @@ class AudienceAvatar
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B6;
+        if (x19 == 0) goto B4;
         _ = UnityEngine.SkinnedMeshRenderer.sharedMesh;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         UnityEngine.Object.Destroy(/* … */);
         _ = UnityEngine.Renderer.sharedMaterial;
         TailCall(UnityEngine.Object.Destroy);
 
-    B6:
+    B4:
         UnresolvedCall();
     }
 
@@ -152,17 +152,17 @@ class AudienceAvatar
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
     B6:
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
         TailCall(Unresolved);
 
-    B10:
+    B8:
         UnresolvedCall();
     }
 
@@ -173,18 +173,18 @@ class AudienceAvatar
 
     public GameObject GetCloneAvatar(Transform root)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         UnityEngine.Object.Instantiate<object>(/* … */);
         Avatar.AudienceAvatar.DestroyComponents<object>(/* … */);
         Avatar.AudienceAvatar.DestroyComponents<object>(/* … */);
@@ -240,17 +240,17 @@ class AudienceAvatar
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B7;
+        if (x0 == 0) goto B4;
         _ = UnityEngine.Renderer.sharedMaterial;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
-        if (x20 == 0) goto B7;
+    B10:
+        if (x0 == 0) goto B4;
         // cmp w19, #0
         TailCall(UnityEngine.Material.SetFloat);
 
-    B7:
+    B4:
         UnresolvedCall();
     }
 
@@ -366,10 +366,10 @@ class AudienceAvatar
         if (x0 == 0) goto B20;
         CP.PlayableAnimator.SetLayerWeight(/* … */);
         AssetBundleNames.GetVirtualLiveAvatarMotionBundleName(/* … */);
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B18:
+    B25:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B20;
         CP.PlayableAnimator.SetLayerMask(/* … */);
@@ -414,10 +414,10 @@ class AudienceAvatar
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -434,12 +434,12 @@ class AudienceAvatar
 
     public UniTask UpdateAvatarAsync(AvatarData data)
     {
-        // Async MoveNext: 2328 bytes, 152 blocks, 54 conditional branches.
+        // Async MoveNext: 1820 bytes, 118 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Sekai.Avatar.AvatarBase.SetLeftPenlightColor x1
-        // Async call: Sekai.Avatar.AvatarBase.SetRightPenlightColor x1
+        // Async call: Sekai.Avatar.AudienceAvatar.ChangeLeftPenlightColor x1
+        // Async call: Sekai.Avatar.AudienceAvatar.ChangeRightPenlightColor x1
+        // Async call: Sekai.Avatar.AudienceAvatar.DestroyAsset x1
         // Async call: Sekai.Core.VirtualLive.PenlightColorData..ctor x1
-        // Async call: Sekai.Core.VirtualLive.PenlightColorData.get_ExistMasterPenlightColor x2
         // Async call: Sekai.MasterDataManager.GetMasterPenlightColor x1
         // Async call: Sekai.MasterPenlightColorModel..ctor x1
         // Async call: Sekai.Utility.AvatarUtility.CreateAssetAsync x1
@@ -447,20 +447,19 @@ class AudienceAvatar
         // Async call: UnityEngine.Material.SetColor x2
         // Async call: UnityEngine.Material.SetFloat x1
         // Async call: UnityEngine.Material.SetTexture x1
-        // Async call: UnityEngine.Object.Destroy x3
-        // Async call: UnityEngine.Renderer.get_sharedMaterial x5
+        // Async call: UnityEngine.Object.Destroy x1
+        // Async call: UnityEngine.Renderer.get_sharedMaterial x4
         // Async call: UnityEngine.Renderer.set_enabled x2
         // Async call: UnityEngine.Renderer.set_sharedMaterial x1
-        // Async call: UnityEngine.SkinnedMeshRenderer.get_sharedMesh x1
         // Async call: UnityEngine.SkinnedMeshRenderer.set_bones x1
         // Async call: UnityEngine.SkinnedMeshRenderer.set_sharedMesh x1
         // Async call: UnityEngine.Transform.GetChild x1
         // Async call: UnityEngine.Transform.get_childCount x1
-        // Generated implementations: 2, 2340 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1832 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -553,12 +552,12 @@ class AudienceAvatar
     B6:
         if (x0 == 0) goto B30;
         _ = UnityEngine.Renderer.sharedMaterial;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B33;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
         goto B17;
 
-    B10:
+    B33:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B17;
@@ -598,11 +597,11 @@ class AudienceAvatar
         _ = UnityEngine.Transform.lossyScale;
         if (x0 == 0) goto B30;
         _ = UnityEngine.Renderer.sharedMaterial;
-        if (w8 != 0) goto B26;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B26:
-        if (x20 == 0) goto B30;
+    B36:
+        if (x0 == 0) goto B30;
         UnityEngine.Material.SetVector(/* … */);
         if (x0 == 0) goto B30;
         _ = UnityEngine.Renderer.sharedMaterial;
@@ -629,8 +628,8 @@ class AudienceAvatar
         _ = CP.PlayableAnimator.UpdateMode;
         if (w0 == 0) goto B46;
         // cmp w8, #1
-        if (ArmCondition.LE) goto B10;
-        if (w8 == 0) goto B11;
+        if (ArmCondition.LE) goto B56;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         if (x0 == 0) goto B47;
         _ = UnityEngine.Transform.position;
         // fcmp s8, s2
@@ -638,8 +637,10 @@ class AudienceAvatar
         if (x0 == 0) goto B47;
         goto B13;
 
-    B10:
-        goto B46;
+    B56:
+
+    B46:
+        return;
 
     B11:
         if (x0 == 0) goto B47;
@@ -660,12 +661,12 @@ class AudienceAvatar
     B19:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -674,12 +675,12 @@ class AudienceAvatar
     B25:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B29;
         goto B30;
 
-    B28:
+    B60:
         if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B29:
@@ -690,12 +691,12 @@ class AudienceAvatar
         UnresolvedCall();
         // fcmp s8, s0
         if (ArmCondition.MI) goto B37;
-        if ((w9 & (1UL << 0)) != 0) goto B34;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B35;
         goto B36;
 
-    B34:
+    B61:
         if ((w9 & (1UL << 0)) != 0) goto B36;
 
     B35:
@@ -707,15 +708,14 @@ class AudienceAvatar
         goto B19;
 
     B37:
-        if ((w9 & (1UL << 0)) != 0) goto B40;
+        if ((w9 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B41;
-        goto B42;
+        goto B64;
 
-    B40:
+    B63:
+
+    B64:
         if ((w9 & (1UL << 0)) != 0) goto B42;
-
-    B41:
         UnresolvedCall();
 
     B42:
@@ -728,9 +728,7 @@ class AudienceAvatar
     B44:
         if (x0 == 0) goto B47;
         CP.PlayableAnimator.SetManualUpdateLevel(/* … */);
-
-    B46:
-        return;
+        goto B46;
 
     B47:
         UnresolvedCall();
@@ -756,11 +754,12 @@ class AudienceAvatar
 
     public void UpdateRhythm(MusicScoreInfo info, AvatarEvent performanceEvent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B10;
+    B12:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B10;
         if (x0 == 0) goto B11;
@@ -769,8 +768,7 @@ class AudienceAvatar
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x19 == 0) goto B10;
         if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (x22 == 0) goto B11;
-        UnresolvedCall();
+        if (x0 == 0) goto B11;
         CP.PlayableAnimator.SetAnimationNormalizeTime(/* … */);
 
     B10:

@@ -35,10 +35,10 @@ class MasterLessonResultSubWindowDialog
         if (x8 == 0) goto B13;
         if (x8 == 0) goto B13;
         if (x8 == 0) goto B13;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         AssetBundleNames.GetMemberCutOutName(/* … */);
         if (x20 == 0) goto B13;
         AssetManager.Dispose(/* … */);

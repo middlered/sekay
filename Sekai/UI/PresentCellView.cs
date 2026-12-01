@@ -10,37 +10,37 @@ class PresentCellView
 
     public void SetCountText(string count)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetEnableAdIcon(bool enabled)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetEnableCount(bool enabled)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetExplanation(string explanation)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -61,19 +61,19 @@ class PresentCellView
 
     public void SetName(string name)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetReceiveDate(string receiveDate)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -99,10 +99,10 @@ class PresentCellView
     B6:
         if (x0 == 0) goto B13;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B9:
+    B16:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
 
@@ -141,10 +141,10 @@ class PresentCellView
     B6:
         if (x0 == 0) goto B13;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B9:
+    B16:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
 

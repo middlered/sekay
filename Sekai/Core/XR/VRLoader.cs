@@ -5,14 +5,14 @@ class VRLoader
 {
     static VRLoader()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -39,10 +39,10 @@ class VRLoader
         _ = UnityEngine.Screen.safeArea;
         _ = UnityEngine.Screen.safeArea;
         _ = UnityEngine.Screen.safeArea;
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         // fcmp s8, s0
         // fcmp s9, s0
         // fcmp s10, s0
@@ -54,10 +54,10 @@ class VRLoader
         _ = Google.XR.Cardboard.Widget.GearButtonRenderRect;
         _ = Google.XR.Cardboard.Widget.AlignmentRect;
         UnresolvedCall();
-        if (x24 == 0) goto B8;
+        if (x26 == 0) goto B8;
         UnityEngine.Texture.GetNativeTexturePtr(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B8;
+        if (x21 == 0) goto B8;
         UnityEngine.Texture.GetNativeTexturePtr(/* … */);
         UnresolvedCall();
         _ = UnityEngine.Texture2D.whiteTexture;
@@ -71,11 +71,11 @@ class VRLoader
 
     private static void CardboardUnity_initializeAndroid(IntPtr context)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x8);
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
         CallIndirect(x8);
         return;
@@ -111,21 +111,20 @@ class VRLoader
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         Core.XR.VRLoader.CardboardSDKInitialize(/* … */);
         UnityEngine.XR.Management.XRLoaderHelper.CreateSubsystem<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B6;
-        return Result();
-
-    B6:
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B8:
+    B11:
         UnityEngine.XR.Management.XRLoaderHelper.CreateSubsystem<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+
+    B5:
         return Result();
     }
 

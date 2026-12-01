@@ -64,17 +64,17 @@ class CostumeShopCell.ViewData
 
     B2:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B6;
-        if (w8 == 0) goto B7;
-        if (x20 != 0) goto B11;
+        if (w0 == 0) goto B14;
+        if (w8 == 0) goto B15;
+        if (x20 != 0) goto B16;
         goto B8;
 
-    B6:
+    B14:
         return Result();
 
-    B7:
+    B15:
         UnresolvedCall();
-        if (x20 != 0) goto B11;
+        if (x20 != 0) goto B16;
 
     B8:
         if (w9 != 0) goto B10;
@@ -85,7 +85,7 @@ class CostumeShopCell.ViewData
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B16:
         TailCall(ImprovedLinq.All<__Il2CppFullySharedGenericType>);
     }
 
@@ -103,8 +103,8 @@ class CostumeShopCell.ViewData
         if (w0 == 0) goto B12;
 
     B4:
-        if (w8 == 0) goto B13;
-        if (x20 != 0) goto B17;
+        if (w8 == 0) goto B19;
+        if (x20 != 0) goto B20;
         goto B14;
 
     B7:
@@ -134,9 +134,9 @@ class CostumeShopCell.ViewData
     B12:
         return Result();
 
-    B13:
+    B19:
         UnresolvedCall();
-        if (x20 != 0) goto B17;
+        if (x20 != 0) goto B20;
 
     B14:
         if (w9 != 0) goto B16;
@@ -147,7 +147,7 @@ class CostumeShopCell.ViewData
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B20:
         TailCall(ImprovedLinq.All<__Il2CppFullySharedGenericType>);
     }
 
@@ -201,12 +201,12 @@ class CostumeShopCell.ViewData
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -234,7 +234,7 @@ class CostumeShopCell.ViewData
         if (ArmCondition.GE) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B21;
-        if (w8 != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         if (x0 != 0) goto B17;
 
     B21:
@@ -284,12 +284,12 @@ class CostumeShopCell.ViewData
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -387,7 +387,7 @@ class CostumeShopCell.ViewData
         if (ArmCondition.GE) goto B9;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B8;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         if (x0 != 0) goto B4;
 
     B8:

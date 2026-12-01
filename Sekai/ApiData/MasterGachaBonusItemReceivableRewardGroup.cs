@@ -17,15 +17,15 @@ class MasterGachaBonusItemReceivableRewardGroup
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         System.Enum.Parse(/* … */);
         if (x0 == 0) goto B9;
         // cmp x8, x9

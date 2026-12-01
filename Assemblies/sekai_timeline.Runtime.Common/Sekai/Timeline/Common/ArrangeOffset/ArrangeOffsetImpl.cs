@@ -5,19 +5,19 @@ class ArrangeOffsetImpl
 {
     public static void CalcOffsets(IArrangeOffset arrangeOffset, int groupCount, List<int> rangeIndexes, List<float> arrangeOffsets)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B13;
+    B3:
         // cmp w21, #1
         if (ArmCondition.LT) goto B13;
         if (x20 == 0) goto B13;
-        if (x19 == 0) goto B13;
+        if (x22 == 0) goto B13;
         // cmp w8, #1
         if (ArmCondition.LT) goto B13;
+        if (x19 == 0) goto B13;
 
     B8:
         UnresolvedCall();
@@ -35,12 +35,12 @@ class ArrangeOffsetImpl
     B13:
         return;
 
-    B14:
-        Timeline.Common.ArrangeOffset.ArrangeOffsetImpl.CalcOffsetsArrangedByDivide(/* … */);
-        return;
-
     B15:
         Timeline.Common.ArrangeOffset.ArrangeOffsetImpl.CalcOffsetsArrangedByRange(/* … */);
+        return;
+
+    B14:
+        Timeline.Common.ArrangeOffset.ArrangeOffsetImpl.CalcOffsetsArrangedByDivide(/* … */);
         return;
     }
 

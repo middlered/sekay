@@ -5,12 +5,20 @@ class CompleteReadRewardDetailDialog
 {
     public CompleteReadRewardDetailDialog()
     {
-        TailCall(Sekai.CommonPhaseRewardDetailDialog..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public void Setup()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -44,7 +52,7 @@ class CompleteReadRewardDetailDialog
 
     B7:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B81;
         goto B62;
 
     B9:
@@ -62,23 +70,25 @@ class CompleteReadRewardDetailDialog
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B62;
 
-    B13:
-        if (x9 == 0) goto B17;
+    B81:
+        if (x9 == 0) goto B82;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B84;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B82:
         UnresolvedCall();
-        goto B19;
+        CallIndirect(x9);
+        if (x0 != 0) goto B20;
+        goto B40;
 
-    B18:
-
-    B19:
-        CallIndirect(x8);
+    B84:
+        CallIndirect(x9);
         if (x0 == 0) goto B40;
+
+    B20:
 
     B21:
         if (x9 == 0) goto B25;
@@ -97,7 +107,7 @@ class CompleteReadRewardDetailDialog
     B27:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B41;
-        if (x21 == 0) goto B58;
+        if (x21 == 0) goto B59;
         if (x9 == 0) goto B33;
 
     B31:
@@ -116,7 +126,7 @@ class CompleteReadRewardDetailDialog
         if (x0 == 0) goto B57;
         _ = UnityEngine.Component.gameObject;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x21 == 0) goto B59;
+        if (x21 == 0) goto B58;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x22 == 0) goto B56;
@@ -192,29 +202,29 @@ class CompleteReadRewardDetailDialog
 
     B63:
         UnresolvedCall();
-        goto B76;
-        goto B76;
-        goto B76;
-        goto B76;
-        goto B76;
-        goto B76;
-        goto B76;
-        goto B76;
-        goto B76;
-        goto B76;
-        goto B76;
-        goto B76;
-        goto B76;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
+        goto B86;
 
-    B76:
+    B86:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B80;
+        if (ArmCondition.NE) goto B88;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B42;
         goto B49;
 
-    B80:
+    B88:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -132,24 +132,24 @@ class CustomProfileSelectMemberSubWindow
 
     public void SetupFilterSortData(CustomProfileSelectMemberSubWindow.FilterSortData filterSortData, Action<CustomProfileSelectMemberSubWindow.FilterSortData> onUpdateFilterSort)
     {
-        // Generated implementations: 2, 76 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 68 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B11;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B11;
+        if (x20 == 0) goto B11;
         UIPartsSortOrder.Setup(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B11;
+        if (x20 == 0) goto B11;
         UIPartsSortFilterButton.Setup(/* … */);
         if (x8 == 0) goto B11;
         CustomProfile.CustomProfileSelectMemberSubWindow.OnUpdateSortOption(/* … */);
@@ -172,7 +172,7 @@ class CustomProfileSelectMemberSubWindow
 
     private void ShowFilterDialog()
     {
-        // Generated implementations: 2, 956 bytes total.
+        // Generated implementations: 2, 952 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -270,10 +270,10 @@ class CustomProfileSelectMemberSubWindow
         UnresolvedCall();
 
     B33:
-        if (w8 != 0) goto B35;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B35:
+    B42:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -390,10 +390,10 @@ class CustomProfileSelectMemberSubWindow
 
     public List<int> get_CharacterIdFilter()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -404,46 +404,46 @@ class CustomProfileSelectMemberSubWindow
 
     public CardRarityFilterType[] get_RarityFilter()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public SortOrderBy get_SortOrderBy()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public CustomProfileUtility.SortType get_SortType()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public List<int> get_StandImageCharacterIdFilter()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_ActiveEmpty(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

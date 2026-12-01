@@ -21,17 +21,15 @@ class CharacterArchiveVoiceGachaCategoryFilterDialog
 
     B2:
         if ((w19 & (1UL << 31)) != 0) goto B9;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+        if (w8 == 0) goto B25;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
+        if (w9 == 0) goto B26;
 
-    B7:
+    B24:
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B21;
+
+    B8:
         _ = System.Array.Length;
         // cmp w0, w19
         if (ArmCondition.GT) goto B17;
@@ -71,14 +69,24 @@ class CharacterArchiveVoiceGachaCategoryFilterDialog
         UnresolvedCall();
         goto B12;
 
+    B25:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B24;
+
+    B26:
+        UnresolvedCall();
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B8;
+
     B21:
         UnresolvedCall();
     }
 
     private void InitializeRarityTypeCheckBoxes()
     {
-        // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -94,18 +102,27 @@ class CharacterArchiveVoiceGachaCategoryFilterDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B85:
+        if (w8 == 0) goto B89;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B90;
 
-    B6:
+    B87:
+        System.Enum.GetValues(/* … */);
+        if (x21 != 0) goto B7;
+        goto B67;
+
+    B89:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B87;
+
+    B90:
+        UnresolvedCall();
         System.Enum.GetValues(/* … */);
         if (x21 == 0) goto B67;
+
+    B7:
         if (x0 == 0) goto B67;
         _ = System.Array.Length;
         // cmp w0, w8
@@ -154,12 +171,12 @@ class CharacterArchiveVoiceGachaCategoryFilterDialog
         // cmp x8, x9
         if (ArmCondition.NE) goto B60;
         UnresolvedCall();
-        if (x9 == 0) goto B63;
+        if (x9 == 0) goto B64;
         // cmp w8, w10
-        if (ArmCondition.HS) goto B64;
+        if (ArmCondition.HS) goto B62;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B62;
+        if (x21 == 0) goto B63;
         UnresolvedCall();
         if (x0 == 0) goto B65;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
@@ -197,16 +214,16 @@ class CharacterArchiveVoiceGachaCategoryFilterDialog
     B43:
         UnresolvedCall();
         if (x0 == 0) goto B55;
-        if (x9 == 0) goto B48;
+        if (x9 == 0) goto B92;
 
     B46:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B53;
         if (ArmCondition.NE) goto B46;
 
-    B48:
+    B92:
         UnresolvedCall();
-        goto B54;
+        goto B93;
 
     B49:
         UnresolvedCall();
@@ -223,8 +240,8 @@ class CharacterArchiveVoiceGachaCategoryFilterDialog
 
     B53:
 
-    B54:
-        CallIndirect(x8);
+    B93:
+        CallIndirect(x9);
 
     B55:
         if (x19 != 0) goto B68;
@@ -274,28 +291,28 @@ class CharacterArchiveVoiceGachaCategoryFilterDialog
 
     B68:
         UnresolvedCall();
-        goto B81;
-        goto B81;
-        goto B81;
-        goto B81;
-        goto B81;
-        goto B81;
-        goto B81;
-        goto B81;
-        goto B81;
-        goto B81;
-        goto B81;
-        goto B81;
-        goto B81;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
+        goto B94;
 
-    B81:
+    B94:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B84;
+        if (ArmCondition.NE) goto B96;
         UnresolvedCall();
         UnresolvedCall();
         goto B43;
 
-    B84:
+    B96:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -333,10 +350,10 @@ class CharacterArchiveVoiceGachaCategoryFilterDialog
 
     protected override void OnClickOK()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         Common2ButtonDialog.OnClickOK(/* … */);
         return;
     }
@@ -349,11 +366,11 @@ class CharacterArchiveVoiceGachaCategoryFilterDialog
 
     public void Setup(List<GachaCategorySortFilterData.RarityType> rarityType, GachaCategorySortFilterData.AcquisitionStatus acquisitionStatus, Action<List<GachaCategorySortFilterData.RarityType>, GachaCategorySortFilterData.AcquisitionStatus> onDecideFilter)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         CharacterArchive.CharacterArchiveVoiceGachaCategoryFilterDialog.InitializeRarityTypeCheckBoxes(/* … */);

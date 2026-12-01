@@ -11,13 +11,13 @@ class ScreenLayerBeginnerLoginBonus
     protected override void EndScreen()
     {
         // Generated implementations: 1, 128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return;
 
     B4:
@@ -144,13 +144,13 @@ class ScreenLayerBeginnerLoginBonus
 
     B2:
         if (x19 == 0) goto B4;
-        goto B5;
+        goto B22;
 
     B4:
 
-    B5:
+    B22:
         CallIndirect(x9);
-        if (x25 == 0) goto B20;
+        if (x24 == 0) goto B20;
         if (x19 == 0) goto B18;
         // cmp w8, #1
         if (ArmCondition.LT) goto B19;
@@ -158,25 +158,25 @@ class ScreenLayerBeginnerLoginBonus
 
     B9:
 
-    B10:
-        // cmp x26, x8
+    B23:
+        // cmp x25, x8
         if (ArmCondition.GE) goto B19;
 
     B11:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         MasterDataManager.GetBeginnerLoginBonusFromDay(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B23;
         if (x22 == 0) goto B20;
         LoginBonusCell.Setup(/* … */);
         LoginBonusCell.SetNum(/* … */);
         LoginBonusCell.SetFrameVisible(/* … */);
-        // cmp w21, w24
-        if (ArmCondition.GE) goto B16;
+        // cmp w21, w23
+        if (ArmCondition.GE) goto B25;
         LoginBonusCell.SetReceive(/* … */);
 
-    B16:
-        // cmp w21, w24
+    B25:
+        // cmp w21, w23
         if (ArmCondition.NE) goto B9;
         goto B9;
 

@@ -54,7 +54,7 @@ class CharacterRankExpRewardDialog
 
     private void Finish()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -63,11 +63,12 @@ class CharacterRankExpRewardDialog
 
     protected override void OnClickOK()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         CP.SystemUtility.SafeCallback(/* … */);
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         return;
     }
 
@@ -75,14 +76,14 @@ class CharacterRankExpRewardDialog
     {
         if (x0 == 0) goto B8;
         CharacterRankExpLayout.IsPlay(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B9;
         if (x0 == 0) goto B8;
         CharacterRankExpLayout.Stop(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.CharacterRankExpLayout.Setup);
 
-    B5:
-        if (w8 == 0) goto B7;
+    B9:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         return;
 
     B7:
@@ -94,7 +95,7 @@ class CharacterRankExpRewardDialog
 
     private void OnFinishedAnimation()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -199,7 +200,25 @@ class CharacterRankExpRewardDialog
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        DialogBase.add_OnOpen(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        goto B18;
+
+    B17:
+        UnresolvedCall();
+        // cmp x0, x21
+        if (ArmCondition.EQ) goto B21;
+
+    B18:
+        System.Delegate.Combine(/* … */);
+        if (x0 == 0) goto B17;
+        // cmp x9, x1
+        if (ArmCondition.EQ) goto B17;
+        UnresolvedCall();
+
+    B21:
         return;
 
     B11:
@@ -215,7 +234,7 @@ class CharacterRankExpRewardDialog
 
     public static UniTask ShowCharacterRankExpRewardDialog(int characterId, UserCharacter beforeCharacter, UserCharacter currentCharacter)
     {
-        // Async MoveNext: 1456 bytes, 86 blocks, 35 conditional branches.
+        // Async MoveNext: 1420 bytes, 83 blocks, 32 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.CharacterRankExpRewardDialog.Setup x1
@@ -225,11 +244,11 @@ class CharacterRankExpRewardDialog
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1576 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1540 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -240,7 +259,7 @@ class CharacterRankExpRewardDialog
 
     protected override void Update()
     {
-        TailCall(Sekai.DialogBase.Update);
+        return;
     }
 
 }

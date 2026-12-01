@@ -10,7 +10,7 @@ class UIPartsCardHorizontal
 
     private UniTask CardAsyncLoad()
     {
-        // Async MoveNext: 2184 bytes, 132 blocks, 53 conditional branches.
+        // Async MoveNext: 2104 bytes, 126 blocks, 47 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -22,11 +22,11 @@ class UIPartsCardHorizontal
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2344 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2264 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -36,17 +36,17 @@ class UIPartsCardHorizontal
 
     private UniTask Initialize()
     {
-        // Async MoveNext: 1348 bytes, 83 blocks, 35 conditional branches.
+        // Async MoveNext: 1288 bytes, 80 blocks, 32 conditional branches.
         // Async call: Sekai.UIPartsCardInfoView.Refresh x1
         // Async call: Sekai.UIPartsCardInfoView.SetActiveRarity x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.UI.RawImage.set_texture x1
-        // Generated implementations: 2, 1360 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1300 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -56,16 +56,16 @@ class UIPartsCardHorizontal
 
     private UniTask Load(CardTrainingType type, AssetLoader loader, string cardName)
     {
-        // Async MoveNext: 1292 bytes, 71 blocks, 30 conditional branches.
+        // Async MoveNext: 1236 bytes, 68 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1352 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1296 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -77,14 +77,14 @@ class UIPartsCardHorizontal
 
     private UniTask Setup(int cardId, CardTrainingType trainingType, bool isRarity)
     {
-        // Async MoveNext: 1268 bytes, 67 blocks, 29 conditional branches.
+        // Async MoveNext: 1220 bytes, 64 blocks, 26 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterCard x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -94,12 +94,12 @@ class UIPartsCardHorizontal
 
     public UniTask Setup(UserCard userCard)
     {
-        // Async MoveNext: 1200 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1152 bytes, 66 blocks, 27 conditional branches.
         // Async call: System.String.op_Equality x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -110,11 +110,11 @@ class UIPartsCardHorizontal
 
     public UniTask Setup(int cardId, bool isRarity = false, CardTrainingType trainingType = (CardTrainingType)0)
     {
-        // Async MoveNext: 1104 bytes, 62 blocks, 28 conditional branches.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1056 bytes, 59 blocks, 25 conditional branches.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

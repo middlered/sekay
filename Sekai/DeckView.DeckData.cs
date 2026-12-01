@@ -26,11 +26,11 @@ class DeckView.DeckData
         if (x8 == 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
-        if (x26 == 0) goto B13;
+        if (x27 == 0) goto B13;
 
-    B6:
+    B34:
         // cmp x23, x8
-        if (ArmCondition.GE) goto B14;
+        if (ArmCondition.GE) goto B37;
         if (x8 == 0) goto B13;
         // cmp x23, x9
         if (ArmCondition.HS) goto B29;
@@ -44,12 +44,12 @@ class DeckView.DeckData
         // cmp x23, x8
         if (ArmCondition.HS) goto B29;
         UnresolvedCall();
-        if (x26 != 0) goto B6;
+        if (x27 != 0) goto B34;
 
     B13:
         UnresolvedCall();
 
-    B14:
+    B37:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B13;
@@ -60,7 +60,7 @@ class DeckView.DeckData
     B18:
         if (x8 == 0) goto B13;
         UnresolvedCall();
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B18;
         if (x8 == 0) goto B13;
 
@@ -164,7 +164,7 @@ class DeckView.DeckData
     B27:
         if (x8 == 0) goto B41;
         UnresolvedCall();
-        // cmp w20, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B27;
         if (x8 == 0) goto B41;
 
@@ -375,7 +375,7 @@ class DeckView.DeckData
     B67:
         if (x8 == 0) goto B85;
         UnresolvedCall();
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B67;
         if (x8 == 0) goto B85;
 
@@ -621,7 +621,7 @@ class DeckView.DeckData
     B67:
         if (x8 == 0) goto B85;
         UnresolvedCall();
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B67;
         if (x8 == 0) goto B85;
 
@@ -867,7 +867,7 @@ class DeckView.DeckData
     B67:
         if (x8 == 0) goto B85;
         UnresolvedCall();
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B67;
         if (x8 == 0) goto B85;
 
@@ -919,23 +919,23 @@ class DeckView.DeckData
     {
         if (x8 == 0) goto B22;
 
-    B2:
-        // cmp w22, w9
+    B26:
+        // cmp w23, w9
         if (ArmCondition.GE) goto B23;
         if (x0 == 0) goto B22;
         CardViewDataBase.ExistsCard(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B26;
         goto B22;
 
     B7:
         if (x24 == 0) goto B22;
-        if (x21 == 0) goto B10;
+        if (x21 == 0) goto B27;
         UnresolvedCall();
         if (x0 == 0) goto B25;
 
-    B10:
-        // cmp w22, w8
+    B27:
+        // cmp w23, w8
         if (ArmCondition.HS) goto B24;
         UnresolvedCall();
         if (w20 == 0) goto B23;
@@ -1162,7 +1162,7 @@ class DeckView.DeckData
 
     public static DeckView.DeckData CreateEmptyDeckData(int deckIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1170,10 +1170,10 @@ class DeckView.DeckData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B12;
+        if (x20 == 0) goto B12;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (w8 != 0) goto B5;
@@ -1237,7 +1237,7 @@ class DeckView.DeckData
 
     public int GetAreaItemPower(int mvCardId = 0)
     {
-        // Generated implementations: 2, 100 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1282,7 +1282,7 @@ class DeckView.DeckData
 
     public int GetCharacterRankBonusPower(int mvCardId = 0)
     {
-        // Generated implementations: 2, 100 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1361,7 +1361,7 @@ class DeckView.DeckData
         if (ArmCondition.LS) goto B24;
         if (x10 == 0) goto B23;
         // cmp w9, #3
-        if (ArmCondition.LS) goto B24;
+        if (ArmCondition.EQ) goto B24;
         if (x10 == 0) goto B23;
         // cmp w9, #4
         if (ArmCondition.LS) goto B24;
@@ -1384,29 +1384,24 @@ class DeckView.DeckData
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B7;
-        // cmp x9, #6
-        if (ArmCondition.NE) goto B7;
-        // cmp w9, #5
-        if (ArmCondition.LS) goto B8;
-        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B12;
+        // cmp w9, #6
+        if (ArmCondition.NE) goto B12;
+        if (x8 == 0) goto B8;
         UnresolvedCall();
         CallConstructor<UserMvDeck>(/* … */);
         return Result();
 
-    B7:
+    B12:
         return Result();
 
     B8:
-        UnresolvedCall();
-
-    B9:
         UnresolvedCall();
     }
 
     public int GetFixtureBonusPower(int mvCardId = 0)
     {
-        // Generated implementations: 2, 100 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1451,7 +1446,7 @@ class DeckView.DeckData
 
     public int GetGateBonusPower(int mvCardId = 0)
     {
-        // Generated implementations: 2, 100 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1527,7 +1522,7 @@ class DeckView.DeckData
     B6:
         if (x8 == 0) goto B11;
         UnresolvedCall();
-        // cmp w21, w8
+        // cmp w22, w8
         if (ArmCondition.LT) goto B6;
 
     B8:
@@ -1556,14 +1551,12 @@ class DeckView.DeckData
         UnresolvedCall();
         if (x0 == 0) goto B10;
         CardViewDataBase.ExistsCard(/* … */);
-        if (w8 == 0) goto B8;
+        if (w0 == 0) goto B9;
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B9;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-
-    B8:
         return Result();
 
     B9:
@@ -1575,7 +1568,7 @@ class DeckView.DeckData
 
     public int GetTotalPower(int mvCardId = 0)
     {
-        // Generated implementations: 2, 100 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1620,7 +1613,7 @@ class DeckView.DeckData
 
     public int GetTotalPowerIncludeBuff(int mvCardId = 0)
     {
-        // Generated implementations: 2, 100 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1827,17 +1820,17 @@ class DeckView.DeckData
         if (ArmCondition.NE) goto B38;
         System.String.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B38;
-        // cmp w8, w9
+        // cmp w9, w10
         if (ArmCondition.NE) goto B38;
-        // cmp w8, w9
+        // cmp w9, w10
         if (ArmCondition.NE) goto B38;
-        // cmp w8, w9
+        // cmp w9, w10
         if (ArmCondition.NE) goto B38;
-        // cmp w8, w9
+        // cmp w9, w10
         if (ArmCondition.NE) goto B38;
-        // cmp w8, w9
+        // cmp w9, w10
         if (ArmCondition.NE) goto B38;
-        // cmp w8, w9
+        // cmp w9, w10
         if (ArmCondition.NE) goto B38;
         // cmp w8, w9
         return Result();
@@ -1929,11 +1922,9 @@ class DeckView.DeckData
 
     B5:
         if (x8 == 0) goto B12;
-        // cmp x9, #6
+        // cmp w9, #6
         if (ArmCondition.NE) goto B12;
-        // cmp w9, #5
-        if (ArmCondition.LS) goto B37;
-        if (x8 == 0) goto B38;
+        if (x8 == 0) goto B37;
         UnresolvedCall();
         CallConstructor<UserMvDeck>(/* … */);
         if (x20 == 0) goto B12;
@@ -2018,9 +2009,6 @@ class DeckView.DeckData
         return Result();
 
     B37:
-        UnresolvedCall();
-
-    B38:
         UnresolvedCall();
     }
 
@@ -2232,7 +2220,7 @@ class DeckView.DeckData
 
     public void ResetSelected()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -2266,20 +2254,20 @@ class DeckView.DeckData
 
     public void SwapMember(int sourceIndex, int targetIndex)
     {
-        if (x26 == 0) goto B17;
+        if (x28 == 0) goto B17;
         // cmp w8, w2
         if (ArmCondition.LS) goto B16;
         // cmp w8, w1
         if (ArmCondition.LS) goto B16;
-        if (x23 == 0) goto B6;
+        if (x24 == 0) goto B21;
         UnresolvedCall();
         if (x0 == 0) goto B18;
 
-    B6:
+    B21:
         // cmp w8, w20
         if (ArmCondition.LS) goto B16;
         UnresolvedCall();
-        if (x22 == 0) goto B9;
+        if (x23 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B18;
 
@@ -2292,8 +2280,8 @@ class DeckView.DeckData
         if (ArmCondition.LS) goto B16;
         // cmp w9, w19
         if (ArmCondition.LS) goto B16;
-        if (x9 == 0) goto B17;
         if (x8 == 0) goto B17;
+        if (x9 == 0) goto B17;
         return;
 
     B16:
@@ -2366,11 +2354,11 @@ class DeckView.DeckData
 
     public bool get_IsExistMv6thMember()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w8, #5
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

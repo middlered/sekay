@@ -29,10 +29,10 @@ class UIPartsHashTag
 
     public float GetWidth()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B4;
         // cmp x9, x8
@@ -58,10 +58,10 @@ class UIPartsHashTag
 
     public void SetSE(SeType seType)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -98,22 +98,13 @@ class UIPartsHashTag
 
     B2:
         if (x8 == 0) goto B11;
-        if (w9 == 0) goto B8;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B6:
+    B14:
         if (x19 == 0) goto B11;
-
-    B7:
+        // cmp w20, #0
         TailJumpIndirect(x2);
-
-    B8:
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        if (x19 != 0) goto B7;
 
     B11:
         UnresolvedCall();

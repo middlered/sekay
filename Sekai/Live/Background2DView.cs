@@ -160,24 +160,24 @@ class Background2DView
     B8:
         UnityEngine.Camera.set_targetTexture(/* … */);
         if (x20 == 0) goto B17;
-        if (w8 == 0) goto B12;
-        if (x21 != 0) goto B16;
+        if (w8 == 0) goto B23;
+        if (x1 != 0) goto B25;
         goto B13;
 
-    B12:
+    B23:
         UnresolvedCall();
-        if (x21 != 0) goto B16;
+        if (x1 != 0) goto B25;
 
     B13:
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B15:
+    B24:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B25:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
 
     B17:
@@ -207,15 +207,15 @@ class Background2DView
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B4:
+    B44:
         AssetBundleNames.GetLive2dModeBackGroundAssetBundleName(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B46;
         UnresolvedCall();
 
-    B6:
+    B46:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x0 == 0) goto B42;
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
@@ -308,7 +308,7 @@ class Background2DView
 
     private void SetupMovie(LiveMusicData musicData, MusicCategory category)
     {
-        // Async MoveNext: 1996 bytes, 137 blocks, 50 conditional branches.
+        // Async MoveNext: 1960 bytes, 134 blocks, 47 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.AssetBundleNames.Get2DModeOriginalMVAssetBundleName x1
         // Async call: Sekai.AssetBundleNames.Get2DModeSekaiMVAssetBundleNameByMusicData x1
@@ -320,11 +320,11 @@ class Background2DView
         // Async call: UnityEngine.Component.get_gameObject x4
         // Async call: UnityEngine.GameObject.SetActive x4
         // Async call: UnityEngine.Shader.Find x1
-        // Generated implementations: 2, 2008 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

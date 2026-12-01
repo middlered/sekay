@@ -63,10 +63,10 @@ class MyListShowState
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B14;
         if (x8 == 0) goto B15;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B8:
+    B23:
         MusicUtility.GetMyList(/* … */);
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
@@ -119,14 +119,14 @@ class MyListShowState
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B11;
         if (w8 != 0) goto B8;
@@ -159,10 +159,10 @@ class MyListShowState
         CallIndirect(x9);
         CallIndirect(x9);
         if (x8 == 0) goto B15;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B7:
+    B19:
         MusicUtility.ExistsMyList(/* … */);
         if (x20 == 0) goto B15;
         MyList.MusicMyListInfoContent.Setup(/* … */);

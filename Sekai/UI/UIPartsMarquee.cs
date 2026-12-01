@@ -11,10 +11,11 @@ class UIPartsMarquee
     private void Awake()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B8;
 
-    B2:
-        if (w8 == 0) goto B6;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
     B3:
         TailCall(Sekai.UI.UIPartsMarquee.Init);
@@ -22,13 +23,14 @@ class UIPartsMarquee
     B4:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B7;
 
-    B5:
+    B8:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B3;
 
     B6:
         return;
@@ -46,20 +48,23 @@ class UIPartsMarquee
 
     private void End()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         goto B8;
 
     B2:
         UI.UIPartsMarquee.NeedsMarqueeMoveWidth(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
 
     B4:
         if (x0 == 0) goto B11;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B11;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
 
     B8:
         if (x8 == 0) goto B10;
@@ -84,31 +89,32 @@ class UIPartsMarquee
         if (x8 == 0) goto B9;
         CallIndirect(x9);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
 
     B4:
         UnresolvedCall();
 
-    B5:
+    B20:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B9:
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        goto B5;
-
     B11:
         if ((w9 & (1UL << 0)) == 0) goto B17;
 
-    B12:
+    B21:
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B14:
+    B9:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        goto B20;
+
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -118,7 +124,7 @@ class UIPartsMarquee
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B17:
         UnresolvedCall();
@@ -146,31 +152,32 @@ class UIPartsMarquee
         if (x8 == 0) goto B10;
         CallIndirect(x9);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
 
     B5:
         UnresolvedCall();
 
-    B6:
+    B22:
         UnresolvedCall();
-        if (w8 == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B10:
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        goto B6;
-
     B12:
         if ((w9 & (1UL << 0)) == 0) goto B18;
 
-    B13:
+    B23:
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B15:
+    B10:
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        goto B22;
+
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -180,7 +187,7 @@ class UIPartsMarquee
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B18:
         UnresolvedCall();
@@ -263,28 +270,33 @@ class UIPartsMarquee
     public void Init()
     {
         UI.UIPartsMarquee.NeedsMarqueeMoveWidth(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B2;
-        if (w8 == 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
 
-    B2:
+    B18:
         UI.UIPartsMarquee.GetInitPositionX(/* … */);
         UI.UIPartsMarquee.GetInitPositionX(/* … */);
         UI.UIPartsMarquee.GetMaskRect(/* … */);
         UI.UIPartsMarquee.GetEndPositionX(/* … */);
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
 
-    B4:
-        if (w8 == 0) goto B13;
+    B19:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         UI.UIPartsMarquee.NeedsMarqueeMoveWidth(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
 
     B7:
         if (x0 == 0) goto B16;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B16;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
 
     B11:
         return;
@@ -316,12 +328,12 @@ class UIPartsMarquee
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B4:
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B12:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -330,19 +342,19 @@ class UIPartsMarquee
     B9:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B11:
+    B13:
         UnresolvedCall();
         // fcmp s8, s9
-        // ccmp w8, #0, #4, mi
         return Result();
     }
 
     private void OnEnable()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.UI.UIPartsMarquee.Init);
 
     B2:
@@ -353,14 +365,16 @@ class UIPartsMarquee
     {
         UI.UIPartsMarquee.NeedsMarqueeMoveWidth(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B2;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
     B2:
         if (x0 == 0) goto B7;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B7;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
     B6:
         return;
@@ -432,7 +446,8 @@ class UIPartsMarquee
 
     private void Update()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.UI.UIPartsMarquee.UpdateMarquee);
 
     B2:
@@ -442,17 +457,21 @@ class UIPartsMarquee
     private void UpdateMarquee()
     {
         UI.UIPartsMarquee.NeedsMarqueeMoveWidth(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B2;
-        if (w8 == 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
 
-    B2:
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B9;
+    B20:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.GE) goto B8;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B7:
         return;
@@ -463,7 +482,7 @@ class UIPartsMarquee
         if (x0 == 0) goto B18;
         _ = UnityEngine.RectTransform.anchoredPosition;
         // fcmp s0, #0.0
-        // cmp w8, #0
+        // tst w9, w8
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.PL) goto B13;

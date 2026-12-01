@@ -39,21 +39,21 @@ class VirtualLiveDebugSelectDialog
         UnresolvedCall();
         _ = VirtualLiveDebugSelectDialog.FilteredMasterMusicAll;
         if (x0 == 0) goto B49;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B62;
 
     B11:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B14;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B62:
         UnresolvedCall();
-        goto B15;
+        goto B63;
 
     B14:
 
-    B15:
-        CallIndirect(x8);
+    B63:
+        CallIndirect(x9);
 
     B16:
         if (x20 == 0) goto B44;
@@ -73,7 +73,7 @@ class VirtualLiveDebugSelectDialog
     B23:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if (x20 == 0) goto B46;
+        if (x20 == 0) goto B45;
         if (x9 == 0) goto B29;
 
     B27:
@@ -90,7 +90,7 @@ class VirtualLiveDebugSelectDialog
     B31:
         CallIndirect(x8);
         if (x0 == 0) goto B47;
-        if (x8 == 0) goto B45;
+        if (x8 == 0) goto B46;
         UnresolvedCall();
         CallConstructor<UnityEngine.UI.Dropdown.OptionData>(/* … */);
         UnresolvedCall();
@@ -142,22 +142,22 @@ class VirtualLiveDebugSelectDialog
 
     B50:
         UnresolvedCall();
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
-        goto B56;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
+        goto B64;
 
-    B56:
+    B64:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B60;
+        if (ArmCondition.NE) goto B66;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B35;
         goto B42;
 
-    B60:
+    B66:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -230,16 +230,16 @@ class VirtualLiveDebugSelectDialog
 
     private void OnVirtualLiveDropDownValueChanged(int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = VirtualLiveDebugSelectDialog.FilteredMasterVirtualLives;
         System.Linq.Enumerable.ElementAt<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         UnresolvedCall();
         return;
     }
@@ -252,7 +252,7 @@ class VirtualLiveDebugSelectDialog
 
     public void Setup(MasterVirtualLive[] master, MasterMusicAll[] musicAll)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -264,7 +264,7 @@ class VirtualLiveDebugSelectDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B23;
@@ -324,7 +324,7 @@ class VirtualLiveDebugSelectDialog
 
     private void VirtualLiveSelectionRefresh()
     {
-        // Generated implementations: 1, 424 bytes total.
+        // Generated implementations: 1, 420 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -392,10 +392,10 @@ class VirtualLiveDebugSelectDialog
         UnityEngine.UI.Dropdown.set_value(/* … */);
         if ((w21 & (1UL << 31)) == 0) goto B25;
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B24:
+    B29:
         UnresolvedCall();
 
     B25:
@@ -409,7 +409,7 @@ class VirtualLiveDebugSelectDialog
 
     private IEnumerable<MasterMusicAll> get_FilteredMasterMusicAll()
     {
-        // Generated implementations: 3, 112 bytes total.
+        // Generated implementations: 3, 104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -473,7 +473,7 @@ class VirtualLiveDebugSelectDialog
 
     private IEnumerable<MasterVirtualLive> get_FilteredMasterVirtualLives()
     {
-        // Generated implementations: 5, 872 bytes total.
+        // Generated implementations: 5, 864 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -534,10 +534,10 @@ class VirtualLiveDebugSelectDialog
 
     private static void set_SelectedVirtualLive(MasterVirtualLive value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 

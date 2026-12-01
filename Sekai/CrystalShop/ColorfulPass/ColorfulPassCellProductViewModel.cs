@@ -57,7 +57,7 @@ class ColorfulPassCellProductViewModel
 
     private int GetColorfulPassId(MasterBillingShopItem masterBillingShopItem)
     {
-        // Generated implementations: 1, 64 bytes total.
+        // Generated implementations: 1, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -105,18 +105,55 @@ class ColorfulPassCellProductViewModel
 
     B6:
         TimeUtility.GetCurrentTime(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B8:
+    B42:
         System.DateTime.op_Subtraction(/* … */);
-        if (w8 == 0) goto B20;
+        if (w9 == 0) goto B52;
         Extensions.TimeSpanExtensions.ToDisplayTypeInt(/* … */);
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B21;
+        // cmp w0, #2
+        if (ArmCondition.GT) goto B53;
 
-    B10:
-        TailJumpIndirect(x10);
+    B44:
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B11;
+        // cmp w0, #2
+        if (ArmCondition.NE) goto B21;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B39;
+        if (x0 == 0) goto B48;
+        UnresolvedCall();
+        if (x0 == 0) goto B41;
+
+    B48:
+        if (w8 == 0) goto B40;
+        UnresolvedCall();
+        if (w8 != 0) goto B51;
+        UnresolvedCall();
+
+    B51:
+        goto B38;
+
+    B52:
+        UnresolvedCall();
+        Extensions.TimeSpanExtensions.ToDisplayTypeInt(/* … */);
+        // cmp w0, #2
+        if (ArmCondition.LE) goto B44;
+
+    B53:
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B56;
+        // cmp w0, #4
+        if (ArmCondition.NE) goto B21;
+        UnresolvedCall();
+        goto B31;
+
+    B21:
+        return Result();
+
+    B11:
         UnresolvedCall();
         if (w8 != 0) goto B13;
         UnresolvedCall();
@@ -138,31 +175,7 @@ class ColorfulPassCellProductViewModel
     B19:
         goto B38;
 
-    B20:
-        UnresolvedCall();
-        Extensions.TimeSpanExtensions.ToDisplayTypeInt(/* … */);
-        // cmp w8, #3
-        if (ArmCondition.LS) goto B10;
-
-    B21:
-        return Result();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x19 == 0) goto B39;
-        if (x0 == 0) goto B25;
-        UnresolvedCall();
-        if (x0 == 0) goto B41;
-
-    B25:
-        if (w8 == 0) goto B40;
-        UnresolvedCall();
-        if (w8 != 0) goto B28;
-        UnresolvedCall();
-
-    B28:
-        goto B38;
-        UnresolvedCall();
-        goto B31;
+    B56:
         UnresolvedCall();
 
     B31:
@@ -223,7 +236,7 @@ class ColorfulPassCellProductViewModel
 
     public Nullable<int> GetLimitedFirstBonusJewelCount()
     {
-        // Generated implementations: 1, 64 bytes total.
+        // Generated implementations: 1, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

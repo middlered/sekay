@@ -15,11 +15,11 @@ class PointerHandle
 
     public void OnPointerDown(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B6;
+    B9:
+        if (x1 == 0) goto B6;
         // cmp w9, #1
         if (ArmCondition.HI) goto B5;
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
@@ -33,16 +33,16 @@ class PointerHandle
 
     public void OnPointerExit(PointerEventData eventData)
     {
-        if (x1 == 0) goto B5;
+        if (x1 == 0) goto B8;
         // cmp w9, #1
-        if (ArmCondition.HI) goto B4;
+        if (ArmCondition.HI) goto B7;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B7;
 
-    B4:
+    B7:
         return;
 
-    B5:
+    B8:
         UnresolvedCall();
     }
 
@@ -57,7 +57,8 @@ class PointerHandle
         if (ArmCondition.HI) goto B8;
         // cmp w9, w8
         if (ArmCondition.NE) goto B8;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B7:
@@ -86,10 +87,10 @@ class PointerHandle
 
     public RectTransform get_RectTransform()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B4;
         // cmp x9, x8

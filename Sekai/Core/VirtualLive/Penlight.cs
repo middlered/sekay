@@ -50,17 +50,24 @@ class Penlight
 
     public void ChangeColor(PenlightColorData colorData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B65;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B47;
-        UnresolvedCall();
+        if (w9 == 0) goto B66;
 
-    B47:
+    B63:
+        if (x0 != 0) goto B67;
+        goto B44;
+
+    B65:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B63;
+
+    B66:
+        UnresolvedCall();
         if (x21 == 0) goto B44;
-        // cmp w8, #0
+
+    B67:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B44;
         goto B49;
@@ -118,7 +125,6 @@ class Penlight
 
     B58:
         if (x20 == 0) goto B44;
-        // cmp w8, #0
         UnityEngine.Renderer.set_enabled(/* … */);
         // cmp w22, w8
         if (ArmCondition.LT) goto B39;
@@ -157,9 +163,6 @@ class Penlight
         if (x8 == 0) goto B9;
         goto B6;
 
-    B4:
-        UnityEngine.Material.SetTexture(/* … */);
-
     B5:
         if (x8 == 0) goto B9;
 
@@ -168,13 +171,15 @@ class Penlight
         if (ArmCondition.GE) goto B10;
         if (x0 == 0) goto B5;
         _ = UnityEngine.Renderer.sharedMaterial;
-        if (x0 != 0) goto B4;
-
-    B9:
-        UnresolvedCall();
+        if (x0 == 0) goto B9;
+        UnityEngine.Material.SetTexture(/* … */);
+        goto B5;
 
     B10:
         return;
+
+    B9:
+        UnresolvedCall();
     }
 
     public void Setup(GameObject penlightModelPrefab)
@@ -211,10 +216,10 @@ class Penlight
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B9:
+    B10:
         Core.VirtualLive.Penlight.ChangeColor(/* … */);
         Core.VirtualLive.Penlight.ChangeAlpha(/* … */);
         return;

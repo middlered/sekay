@@ -5,10 +5,10 @@ class FlowLayoutGroup
 {
     public FlowLayoutGroup()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.UI.LayoutGroup..ctor);
     }
 
@@ -20,14 +20,14 @@ class FlowLayoutGroup
     B2:
         UnityEngine.UI.LayoutGroup.CalculateLayoutInputHorizontal(/* … */);
         if (x8 == 0) goto B11;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         if (w8 == 0) goto B8;
 
     B5:
         if (x0 != 0) goto B9;
         goto B11;
 
-    B7:
+    B14:
         UnresolvedCall();
         if (w8 != 0) goto B5;
 
@@ -52,23 +52,23 @@ class FlowLayoutGroup
         _ = UnityEngine.RectTransform.rect;
         if (x0 == 0) goto B8;
         _ = UnityEngine.RectOffset.horizontal;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         if (w8 == 0) goto B7;
 
     B4:
         if (x0 == 0) goto B8;
 
-    B5:
+    B12:
         _ = UnityEngine.RectOffset.vertical;
         TailCall(UnityEngine.UI.LayoutGroup.SetLayoutInputForAxis);
 
-    B6:
+    B13:
         UnresolvedCall();
         if (w8 != 0) goto B4;
 
     B7:
         UnresolvedCall();
-        if (x0 != 0) goto B5;
+        if (x0 != 0) goto B12;
 
     B8:
         UnresolvedCall();
@@ -100,8 +100,12 @@ class FlowLayoutGroup
         if (ArmCondition.LS) goto B10;
         if (x0 == 0) goto B50;
         _ = UnityEngine.RectOffset.horizontal;
-        if (w8 == 0) goto B46;
-        if (w8 == 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
+        UnresolvedCall();
+
+    B53:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
 
     B8:
         // cmp w8, #1
@@ -119,8 +123,12 @@ class FlowLayoutGroup
     B11:
         if (x0 == 0) goto B50;
         _ = UnityEngine.RectOffset.vertical;
-        if (w8 == 0) goto B48;
-        if (w8 == 0) goto B49;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
+        UnresolvedCall();
+
+    B57:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
 
     B14:
         // cmp w8, #1
@@ -129,15 +137,19 @@ class FlowLayoutGroup
     B15:
         if (x8 == 0) goto B50;
         // cmp w21, w8
-        if (w8 == 0) goto B44;
-        if (w8 == 0) goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
+        UnresolvedCall();
 
-    B18:
+    B61:
+        if (w8 != 0) goto B63;
+        UnresolvedCall();
+
+    B63:
         // fcmp s0, s1
         // cmp w22, w8
         UnityEngine.UI.LayoutGroup.GetStartOffset(/* … */);
         UnityEngine.UI.LayoutGroup.GetStartOffset(/* … */);
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
     B20:
@@ -195,30 +207,6 @@ class FlowLayoutGroup
         FlowLayoutGroup.UpdateLayoutElement(/* … */);
         return;
 
-    B44:
-        UnresolvedCall();
-        if (w8 != 0) goto B18;
-
-    B45:
-        UnresolvedCall();
-        goto B18;
-
-    B46:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B47:
-        UnresolvedCall();
-        goto B8;
-
-    B48:
-        UnresolvedCall();
-        if (w8 != 0) goto B14;
-
-    B49:
-        UnresolvedCall();
-        goto B14;
-
     B50:
         UnresolvedCall();
     }
@@ -269,14 +257,14 @@ class FlowLayoutGroup
         if (ArmCondition.EQ) goto B13;
         if (x0 == 0) goto B19;
         CallIndirect(x9);
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B22;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
 
     B13:
         return;
 
-    B14:
+    B22:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
@@ -305,20 +293,20 @@ class FlowLayoutGroup
 
     public void set_cellSize(Vector2 value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnityEngine.UI.LayoutGroup.SetProperty<__Il2CppFullySharedGenericType>(/* … */);
         return;
     }
 
     public void set_spacing(Vector2 value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnityEngine.UI.LayoutGroup.SetProperty<__Il2CppFullySharedGenericType>(/* … */);
         return;
     }

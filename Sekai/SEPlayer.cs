@@ -284,10 +284,10 @@ class SEPlayer
 
     public bool IsFadingVirtualLiveLoop()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExPlayer.IsFading);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -308,19 +308,19 @@ class SEPlayer
 
     public void PauseIngame()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExPlayer.Pause);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void PauseVirtualLive()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExPlayer.Pause);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -576,28 +576,28 @@ class SEPlayer
 
     public void ResumeIngame()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExPlayer.Resume);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void ResumePreparedPlaybackIngame()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExPlayer.Resume);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void ResumeVirtualLive()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExPlayer.Resume);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -659,9 +659,6 @@ class SEPlayer
         if (x8 == 0) goto B20;
         goto B4;
 
-    B2:
-        CriWare.CriAtomExPlayback.Stop(/* … */);
-
     B3:
         if (x8 == 0) goto B20;
 
@@ -673,10 +670,9 @@ class SEPlayer
         if (ArmCondition.EQ) goto B3;
         if (x8 == 0) goto B20;
         // cmp x20, x9
-        if (ArmCondition.LO) goto B2;
-
-    B8:
-        UnresolvedCall();
+        if (ArmCondition.HS) goto B23;
+        CriWare.CriAtomExPlayback.Stop(/* … */);
+        goto B3;
 
     B9:
         if (x8 == 0) goto B20;
@@ -693,7 +689,7 @@ class SEPlayer
         if (w0 == 0) goto B11;
         if (x8 == 0) goto B20;
         // cmp w20, w9
-        if (ArmCondition.HS) goto B8;
+        if (ArmCondition.HS) goto B23;
         if (x0 == 0) goto B20;
         CriWare.CriAtomExPlayer.Stop(/* … */);
         goto B11;
@@ -702,6 +698,9 @@ class SEPlayer
         return;
 
     B20:
+        UnresolvedCall();
+
+    B23:
         UnresolvedCall();
     }
 

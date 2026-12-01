@@ -10,12 +10,13 @@ class ScreenMaskInOut
 
     public override void Destory()
     {
-        if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        if (x8 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         TailCall(Unresolved);
 
-    B3:
+    B7:
         return;
     }
 
@@ -33,8 +34,8 @@ class ScreenMaskInOut
 
     public override void Play(Action callback)
     {
-        // Generated implementations: 2, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 52 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -45,7 +46,7 @@ class ScreenMaskInOut
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         if (x0 == 0) goto B7;
         UnityEngine.Behaviour.set_enabled(/* … */);
@@ -82,7 +83,7 @@ class ScreenMaskInOut
 
     public void Setup(GameObject obj, Texture2D maskTexture, Rect uv)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -95,7 +96,7 @@ class ScreenMaskInOut
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B48:
         UnresolvedCall();
         if (x0 == 0) goto B40;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -121,12 +122,12 @@ class ScreenMaskInOut
         if (x0 == 0) goto B40;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B14;
+        if (w9 == 0) goto B51;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B15;
         goto B17;
 
-    B14:
+    B51:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B17;
@@ -143,22 +144,22 @@ class ScreenMaskInOut
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x0 == 0) goto B40;
         UnityEngine.UI.RawImage.set_uvRect(/* … */);
-        if (w8 == 0) goto B23;
+        if (w9 == 0) goto B54;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B24;
+        if (w0 != 0) goto B55;
         goto B30;
 
-    B23:
+    B54:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B30;
 
-    B24:
+    B55:
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 != 0) goto B26;
+        if (w9 != 0) goto B57;
         UnresolvedCall();
 
-    B26:
+    B57:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;

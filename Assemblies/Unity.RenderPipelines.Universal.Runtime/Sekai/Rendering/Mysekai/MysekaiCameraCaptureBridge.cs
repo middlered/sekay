@@ -182,45 +182,41 @@ class MysekaiCameraCaptureBridge
     public static void SetFilter(MysekaCameraCaptureFilterType filterType)
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B18;
+
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B2:
-        if (w8 == 0) goto B9;
-
-    B3:
         if (w8 == 0) goto B10;
 
-    B4:
+    B14:
         Rendering.Mysekai.MysekaCameraCaptureFilterDataLoader.LoadFromResource(/* … */);
-        if (w8 == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
 
     B6:
         TailCall(Unresolved);
 
     B7:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B13;
 
-    B8:
+    B18:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B9:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B14;
 
     B10:
         UnresolvedCall();
-        goto B4;
-
-    B11:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B12:
-        UnresolvedCall();
-        goto B6;
+        goto B14;
     }
 
     public static void StartCapture(Camera camera, RenderTexture renderTexture)
@@ -228,12 +224,9 @@ class MysekaiCameraCaptureBridge
         if ((w8 & (1UL << 0)) == 0) goto B15;
         if (w8 == 0) goto B16;
 
-    B2:
+    B34:
         Rendering.Mysekai.MysekaiCameraCaptureBridge.AddCamera(/* … */);
-        if (w8 != 0) goto B4;
-
-    B3:
-        UnresolvedCall();
+        if (w8 == 0) goto B38;
 
     B4:
         UnityEngine.Object.op_Equality(/* … */);
@@ -241,10 +234,10 @@ class MysekaiCameraCaptureBridge
         if (w8 == 0) goto B21;
 
     B6:
-        if (w8 == 0) goto B22;
+        if (w8 == 0) goto B41;
 
-    B7:
-        if (w8 == 0) goto B23;
+    B35:
+        if ((w8 & (1UL << 0)) == 0) goto B23;
 
     B8:
         if (w8 == 0) goto B24;
@@ -253,14 +246,11 @@ class MysekaiCameraCaptureBridge
         if (x8 == 0) goto B25;
 
     B10:
-        if (w8 == 0) goto B18;
-        if (w8 == 0) goto B19;
+        if (w8 == 0) goto B39;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
 
-    B12:
-        if (w8 != 0) goto B14;
-
-    B13:
-        UnresolvedCall();
+    B37:
+        if (w8 == 0) goto B40;
 
     B14:
         TailCall(UnityEngine.Rendering.RTHandleExtension.SetRenderTexture);
@@ -270,30 +260,36 @@ class MysekaiCameraCaptureBridge
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B34;
 
     B16:
         UnresolvedCall();
         Rendering.Mysekai.MysekaiCameraCaptureBridge.AddCamera(/* … */);
         if (w8 != 0) goto B4;
-        goto B3;
 
-    B18:
+    B38:
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        goto B4;
+
+    B39:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B37;
 
     B19:
         UnresolvedCall();
         if (w8 != 0) goto B14;
-        goto B13;
+
+    B40:
+        UnresolvedCall();
+        goto B14;
 
     B21:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B35;
 
-    B22:
+    B41:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B23:
         UnresolvedCall();
@@ -309,26 +305,26 @@ class MysekaiCameraCaptureBridge
 
     B27:
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
-        if (w8 == 0) goto B31;
-        if (w8 == 0) goto B32;
+        if (w8 == 0) goto B44;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
 
-    B29:
+    B28:
         if (w8 == 0) goto B33;
 
-    B30:
+    B43:
         TailCall(Unresolved);
 
-    B31:
+    B44:
         UnresolvedCall();
-        if (w8 != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
 
     B32:
         UnresolvedCall();
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B43;
 
     B33:
         UnresolvedCall();
-        goto B30;
+        goto B43;
     }
 
     public static float get_DofIntensity()
@@ -408,10 +404,10 @@ class MysekaiCameraCaptureBridge
     public static RenderTexture get_TargetRenderTexture()
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B12;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B11:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 == 0) goto B9;
@@ -424,11 +420,11 @@ class MysekaiCameraCaptureBridge
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B11;
 
-    B7:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -501,10 +497,10 @@ class MysekaiCameraCaptureBridge
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         TailCall(Unresolved);
     }
 

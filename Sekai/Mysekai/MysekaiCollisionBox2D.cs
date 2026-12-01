@@ -6,10 +6,10 @@ class MysekaiCollisionBox2D
     public MysekaiCollisionBox2D()
     {
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return Result();
     }
 
@@ -28,18 +28,10 @@ class MysekaiCollisionBox2D
     private LineSegment2D GetOrientedRectangleEdge(Direction dir)
     {
         // cmp w1, #3
-        if (ArmCondition.HI) goto B3;
-        TailJumpIndirect(x10);
-        goto B8;
-
-    B3:
-        goto B7;
-        goto B8;
-        goto B8;
-
-    B7:
-
-    B8:
+        // cmp w1, #2
+        // cmp w1, #1
+        // cmp w1, #0
+        // cmp w1, #1
         UnresolvedCall();
         return Result();
     }
@@ -92,7 +84,6 @@ class MysekaiCollisionBox2D
 
     private bool IsOverlapping(ValueTuple<float, float> axisRange, ValueTuple<float, float> rProjection)
     {
-        // fcmp s1, s2
         // fcmp s3, s0
         return Result();
     }
@@ -105,26 +96,26 @@ class MysekaiCollisionBox2D
     B2:
         if (x19 == 0) goto B10;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         // fcmp s0, s1
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B7:
+    B12:
+        // fcmp s13, s0
+        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        // fcmp s0, s13
+        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         // fcmp s12, s0
-        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        // fcmp s0, s12
-        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        // fcmp s10, s0
-        // fcmp s13, s1
+        // fcmp s11, s1
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         // fcmp s2, s0
         // fcmp s1, s14

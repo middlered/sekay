@@ -16,11 +16,11 @@ class UserFriendAPI
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B11;
+        if (x19 == 0) goto B25;
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B6;
 
-    B5:
+    B24:
         return Result();
 
     B6:
@@ -33,7 +33,7 @@ class UserFriendAPI
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
 
-    B11:
+    B25:
         return Result();
 
     B12:
@@ -53,18 +53,18 @@ class UserFriendAPI
 
     B18:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B20;
+        if ((w0 & (1UL << 0)) != 0) goto B29;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B21;
+        if ((w0 & (1UL << 0)) == 0) goto B30;
 
-    B20:
+    B29:
         return Result();
 
-    B21:
+    B30:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         System.String.op_Equality(/* … */);
-        // cmp w0, #0
+        // cmp w8, #0
         return Result();
 
     B23:

@@ -25,17 +25,17 @@ class DeckUtility
         if (x8 == 0) goto B16;
         System.String.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
-        // tst w8, #0xfffffffe
+        // tst w9, #0xfffffffe
         if (ArmCondition.EQ) goto B17;
         if (x8 == 0) goto B16;
         System.String.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
-        // cmp x8, #3
+        // cmp x9, #3
         if (ArmCondition.LO) goto B17;
         if (x8 == 0) goto B16;
         System.String.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
-        // tst w8, #0xfffffffc
+        // tst w9, #0xfffffffc
         if (ArmCondition.EQ) goto B17;
         if (x8 == 0) goto B16;
         System.String.op_Inequality(/* … */);
@@ -178,7 +178,7 @@ class DeckUtility
         if (x21 == 0) goto B22;
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.LT) goto B14;
+        if (ArmCondition.LT) goto B30;
         if (x22 == 0) goto B20;
 
     B6:
@@ -192,24 +192,24 @@ class DeckUtility
         DeckUtility.GetCutInSlotIndex(/* … */);
         UnresolvedCall();
         CallConstructor<AnotherCutIn.SoloLiveAnotherCutInCardData>(/* … */);
-        if (x24 == 0) goto B12;
+        if (x24 == 0) goto B28;
         UnresolvedCall();
         if (x0 == 0) goto B19;
 
-    B12:
-        // cmp w27, w8
+    B28:
+        // cmp w28, w8
         if (ArmCondition.HS) goto B18;
         UnresolvedCall();
-        // cmp w27, w8
+        // cmp w28, w8
         if (ArmCondition.LT) goto B6;
 
-    B14:
+    B30:
         UnresolvedCall();
         CallConstructor<AnotherCutIn.SoloLiveFormationData>(/* … */);
         _ = ClientConfig.Live.AnotherCutInUnlockMasterRank;
         UnresolvedCall();
         CallConstructor<AnotherCutIn.AnotherCutInCollector>(/* … */);
-        if (x20 == 0) goto B22;
+        if (x21 == 0) goto B22;
         AnotherCutIn.AnotherCutInCollector.CollectSinglePlay(/* … */);
         if (x0 == 0) goto B22;
         if (x8 == 0) goto B22;
@@ -254,22 +254,24 @@ class DeckUtility
 
     B2:
         UnresolvedCall();
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B52;
         DeckUtility.LoadCutInMusicVideoDataArray(/* … */);
-        if (w8 != 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B6;
         goto B31;
 
-    B5:
+    B52:
         UnresolvedCall();
         DeckUtility.LoadCutInMusicVideoDataArray(/* … */);
-        if (w8 == 0) goto B31;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B31;
 
     B6:
         if (x22 == 0) goto B18;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B54;
         UnresolvedCall();
 
-    B9:
+    B54:
         DeckUtility.CollectCutInSinglePlay(/* … */);
         if (x0 == 0) goto B17;
         if (x19 == 0) goto B26;
@@ -384,8 +386,8 @@ class DeckUtility
 
     public static bool[] CollectValidAnotherCutInSettingsMulti(int musicId, MultiLiveFormationData[] multiLiveFormationDatas, LiveDeckData deck, PlayMode playMode)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -400,21 +402,17 @@ class DeckUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B78:
         UnresolvedCall();
-        if (w8 == 0) goto B5;
+        if (w8 != 0) goto B80;
+        UnresolvedCall();
+
+    B80:
         DeckUtility.LoadCutInMusicVideoDataArray(/* … */);
-        if (w8 != 0) goto B6;
-        goto B69;
-
-    B5:
-        UnresolvedCall();
-        DeckUtility.LoadCutInMusicVideoDataArray(/* … */);
-        if (w8 == 0) goto B69;
-
-    B6:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B69;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B84;
         if (x8 == 0) goto B35;
         if ((w8 & (1UL << 0)) == 0) goto B36;
 
@@ -428,18 +426,18 @@ class DeckUtility
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B83;
         UnresolvedCall();
 
-    B14:
+    B83:
         CP.LogUtility.LogError(/* … */);
         goto B69;
 
-    B15:
+    B84:
         _ = ClientConfig.Live.AnotherCutInUnlockMasterRank;
         UnresolvedCall();
         CallConstructor<AnotherCutIn.AnotherCutInCollector>(/* … */);
-        if (x20 == 0) goto B72;
+        if (x21 == 0) goto B72;
         UnresolvedCall();
         if (w8 != 0) goto B18;
         UnresolvedCall();
@@ -462,24 +460,24 @@ class DeckUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B29;
-        if (w8 != 0) goto B28;
+        if (w9 != 0) goto B90;
         UnresolvedCall();
 
-    B28:
+    B90:
         DeckUtility.GetCutInSlotIndex(/* … */);
-        goto B30;
+        goto B91;
 
     B29:
 
-    B30:
+    B91:
         UnresolvedCall();
         CallConstructor<AnotherCutIn.MultiLiveFormationData>(/* … */);
-        if (x21 == 0) goto B32;
+        if (x20 == 0) goto B92;
         UnresolvedCall();
         if (x0 == 0) goto B70;
 
-    B32:
-        // cmp w22, w8
+    B92:
+        // cmp w23, w8
         if (ArmCondition.HS) goto B59;
         UnresolvedCall();
         // cmp w19, w8
@@ -507,22 +505,11 @@ class DeckUtility
         AnotherCutIn.AnotherCutInCollector.CollectMultiPlay(/* … */);
         // cmp w8, #1
         if (ArmCondition.LT) goto B66;
-        if (x0 == 0) goto B60;
-        if (x27 != 0) goto B52;
+        if (x0 == 0) goto B100;
+        if (x23 == 0) goto B61;
+        goto B52;
 
-    B44:
-        if (x8 == 0) goto B72;
-        if (w8 != 0) goto B47;
-        UnresolvedCall();
-
-    B47:
-        DeckUtility.GetCutInSlotIndex(/* … */);
-        if ((w0 & (1UL << 31)) == 0) goto B71;
-        // cmp w25, w8
-        if (ArmCondition.LT) goto B44;
-        goto B66;
-
-    B50:
+    B97:
 
     B51:
         // cmp w25, w8
@@ -544,13 +531,11 @@ class DeckUtility
         AnotherCutIn.MultiLiveAnotherCutInCollectResultCollection.GetResult(/* … */);
         if (x0 == 0) goto B72;
         AnotherCutIn.AnotherCutInCollectResult.IsUnlockCutIn(/* … */);
-        // cmp w21, w8
-        if (ArmCondition.LO) goto B50;
+        // cmp w20, w8
+        if (ArmCondition.LO) goto B97;
 
     B59:
         UnresolvedCall();
-
-    B60:
 
     B61:
         if (x8 == 0) goto B72;
@@ -559,9 +544,23 @@ class DeckUtility
 
     B64:
         DeckUtility.GetCutInSlotIndex(/* … */);
+        if ((w0 & (1UL << 31)) == 0) goto B71;
+        // cmp w25, w8
+        if (ArmCondition.LT) goto B61;
+        goto B66;
+
+    B100:
+
+    B101:
+        if (x8 == 0) goto B72;
+        if (w9 != 0) goto B104;
+        UnresolvedCall();
+
+    B104:
+        DeckUtility.GetCutInSlotIndex(/* … */);
         if ((w0 & (1UL << 31)) == 0) goto B72;
         // cmp w19, w8
-        if (ArmCondition.LT) goto B61;
+        if (ArmCondition.LT) goto B101;
 
     B66:
         if (w8 != 0) goto B68;
@@ -618,8 +617,8 @@ class DeckUtility
         if (ArmCondition.HS) goto B38;
         UnresolvedCall();
 
-    B9:
-        // cmp w28, w8
+    B46:
+        // cmp w27, w8
         if (ArmCondition.GE) goto B27;
 
     B10:
@@ -627,12 +626,12 @@ class DeckUtility
         if (w8 == 0) goto B14;
         DeckUtility.GetCutInSlotIndex(/* … */);
         if ((w0 & (1UL << 31)) == 0) goto B15;
-        goto B9;
+        goto B46;
 
     B14:
         UnresolvedCall();
         DeckUtility.GetCutInSlotIndex(/* … */);
-        if ((w0 & (1UL << 31)) != 0) goto B9;
+        if ((w0 & (1UL << 31)) != 0) goto B46;
 
     B15:
         if (w8 != 0) goto B17;
@@ -653,26 +652,26 @@ class DeckUtility
     B20:
         if (ArmCondition.LT) goto B37;
 
-    B22:
-        if (x28 == 0) goto B37;
-        if (w8 != 0) goto B25;
+    B48:
+        if (x26 == 0) goto B37;
+        if (w9 != 0) goto B51;
         UnresolvedCall();
 
-    B25:
+    B51:
         DeckUtility.GetCutInSlotIndex(/* … */);
-        if ((w0 & (1UL << 31)) == 0) goto B39;
-        // cmp w26, w8
-        if (ArmCondition.LT) goto B22;
+        if ((w0 & (1UL << 31)) == 0) goto B54;
+        // cmp w25, w8
+        if (ArmCondition.LT) goto B48;
 
     B27:
         if (x19 == 0) goto B37;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B36;
+        if (ArmCondition.LT) goto B53;
         goto B31;
 
     B30:
         // cmp x22, w8, sxtw
-        if (ArmCondition.GE) goto B36;
+        if (ArmCondition.GE) goto B53;
 
     B31:
         if (x9 != 0) goto B30;
@@ -688,7 +687,7 @@ class DeckUtility
         UnresolvedCall();
         goto B30;
 
-    B36:
+    B53:
         return Result();
 
     B37:
@@ -697,7 +696,7 @@ class DeckUtility
     B38:
         UnresolvedCall();
 
-    B39:
+    B54:
         if (w8 != 0) goto B41;
         UnresolvedCall();
 
@@ -724,14 +723,14 @@ class DeckUtility
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B33;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B21;
-        if (x10 == 0) goto B21;
+        if (x8 == 0) goto B21;
         // cmp w8, #1
         if (ArmCondition.LT) goto B21;
-        goto B9;
+        goto B27;
 
     B7:
 
@@ -739,49 +738,50 @@ class DeckUtility
         // cmp w24, w8
         if (ArmCondition.GE) goto B21;
 
-    B9:
-        if (x9 == 0) goto B22;
-        if (x25 == 0) goto B8;
+    B27:
+        if (x9 == 0) goto B33;
+        if (x26 == 0) goto B8;
         // cmp w9, #1
         if (ArmCondition.LT) goto B8;
-        goto B14;
+        goto B31;
 
-    B13:
-        // cmp x26, x8
+    B29:
+        UnresolvedCall();
+
+    B30:
+        // cmp x27, x8
         if (ArmCondition.GE) goto B7;
 
-    B14:
+    B31:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        // cmp x26, x8
-        if (ArmCondition.HS) goto B23;
-        if (x20 == 0) goto B22;
+        // cmp x27, x8
+        if (ArmCondition.HS) goto B22;
+        if (x20 == 0) goto B33;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B22;
-        if (x0 == 0) goto B22;
+        if (x8 == 0) goto B33;
+        if (x0 == 0) goto B33;
         MasterDataManager.GetMasterAreaItemLevel(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x1 == 0) goto B13;
-        if (x19 == 0) goto B22;
+        if (x1 == 0) goto B30;
+        if (x19 != 0) goto B29;
+
+    B33:
         UnresolvedCall();
-        goto B13;
 
     B21:
         return Result();
 
     B22:
         UnresolvedCall();
-
-    B23:
-        UnresolvedCall();
     }
 
     public static int GetCardIdByGameCharacter(int deckId, int characterId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1023,14 +1023,14 @@ class DeckUtility
         if (x8 == 0) goto B31;
         if (x8 == 0) goto B31;
         if (w9 == 0) goto B32;
-        // cmp w22, w20
+        // cmp w0, w20
         if (ArmCondition.EQ) goto B7;
-        if (w8 == 0) goto B23;
+        if (w9 == 0) goto B36;
         DeckUtility.IsMikuCharacterId(/* … */);
         if (w0 == 0) goto B8;
         goto B24;
 
-    B23:
+    B36:
         UnresolvedCall();
         DeckUtility.IsMikuCharacterId(/* … */);
         if (w0 == 0) goto B8;
@@ -1061,7 +1061,7 @@ class DeckUtility
 
     public static float GetDeckEventBonus(MasterEvent masterEvent, DeckView.DeckData deckData)
     {
-        // Generated implementations: 4, 484 bytes total.
+        // Generated implementations: 4, 480 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1103,37 +1103,37 @@ class DeckUtility
 
     B11:
         if (x8 == 0) goto B37;
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B14:
-        if (x24 != 0) goto B18;
-        if (w9 != 0) goto B17;
+    B38:
+        if (x1 != 0) goto B40;
+        if (w9 != 0) goto B39;
         UnresolvedCall();
 
-    B17:
+    B39:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B18:
+    B40:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B37;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B21:
-        if (x24 != 0) goto B25;
-        if (w9 != 0) goto B24;
+    B41:
+        if (x1 != 0) goto B43;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B24:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B25:
+    B43:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B37;
@@ -1145,24 +1145,24 @@ class DeckUtility
         if (x0 == 0) goto B37;
         MasterEvent.IsWorldBloomEvent(/* … */);
         if (w0 == 0) goto B36;
-        if (w8 == 0) goto B31;
-        if (x19 != 0) goto B35;
+        if (w8 == 0) goto B45;
+        if (x1 != 0) goto B47;
         goto B32;
 
-    B31:
+    B45:
         UnresolvedCall();
-        if (x19 != 0) goto B35;
+        if (x1 != 0) goto B47;
 
     B32:
-        if (w9 != 0) goto B34;
+        if (w9 != 0) goto B46;
         UnresolvedCall();
 
-    B34:
+    B46:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B35:
+    B47:
         System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         WorldBloomChapterUtility.GetDifferentTypeBonusRateByTypeCount(/* … */);
@@ -1568,7 +1568,7 @@ class DeckUtility
 
     public static int GetTotalPowerByDeckId(int deckId, bool includeBuff = true)
     {
-        // Generated implementations: 1, 60 bytes total.
+        // Generated implementations: 1, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1619,31 +1619,38 @@ class DeckUtility
 
     private static bool IsMikuCharacterId(int characterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if (w9 == 0) goto B19;
 
-    B2:
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B16:
+        if (x0 == 0) goto B12;
 
-    B4:
-        if (x20 == 0) goto B13;
-        if (w9 == 0) goto B12;
+    B5:
+        if (w9 == 0) goto B13;
         // cmp w9, #1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B13;
         // cmp w9, #2
-        if (ArmCondition.LS) goto B12;
+        if (ArmCondition.LS) goto B13;
         // cmp w9, #3
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B13;
         // cmp w9, #4
-        if (ArmCondition.LS) goto B12;
+        if (ArmCondition.LS) goto B13;
         // cmp w9, #5
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B13;
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
+
+    B18:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w9 != 0) goto B16;
+
+    B19:
+        UnresolvedCall();
+        if (x21 != 0) goto B5;
 
     B12:
         UnresolvedCall();
@@ -1669,15 +1676,15 @@ class DeckUtility
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B62;
         UnresolvedCall();
 
-    B4:
+    B62:
         AssetBundleNames.GetMusicVideoDataBundleName(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B64;
         UnresolvedCall();
 
-    B6:
+    B64:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (w8 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
@@ -1705,48 +1712,48 @@ class DeckUtility
         if (x20 == 0) goto B60;
         if (x8 == 0) goto B55;
         UnresolvedCall();
-        // cmp w22, #1
+        // cmp w23, #1
         if (ArmCondition.LT) goto B56;
         if (x8 == 0) goto B56;
-        if (x8 != 0) goto B21;
-        goto B48;
+        if (x8 != 0) goto B67;
+        goto B79;
 
-    B20:
-        if (x8 == 0) goto B48;
+    B66:
+        if (x8 == 0) goto B79;
 
-    B21:
-        // cmp x25, x9
+    B67:
+        // cmp x28, x9
         if (ArmCondition.HS) goto B59;
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B69;
         UnresolvedCall();
 
-    B24:
+    B69:
         AssetBundleNames.GetMusicVideoDataBundleName(/* … */);
-        if (w8 != 0) goto B26;
+        if (w9 != 0) goto B71;
         UnresolvedCall();
 
-    B26:
+    B71:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x21 == 0) goto B60;
-        if (x0 == 0) goto B29;
+        if (x0 == 0) goto B72;
         UnresolvedCall();
         if (x0 == 0) goto B61;
 
-    B29:
-        // cmp x25, x8
+    B72:
+        // cmp x28, x8
         if (ArmCondition.HS) goto B59;
         UnresolvedCall();
-        // cmp x25, x8
+        // cmp x28, x8
         if (ArmCondition.HS) goto B59;
-        if (w8 == 0) goto B34;
+        if (w9 == 0) goto B76;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B35;
-        goto B48;
+        goto B79;
 
-    B34:
+    B76:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B48;
+        if (w0 == 0) goto B79;
 
     B35:
         UnresolvedCall();
@@ -1777,18 +1784,16 @@ class DeckUtility
         UnresolvedCall();
 
     B44:
-        if (w8 != 0) goto B46;
+        if (w8 != 0) goto B78;
         UnresolvedCall();
 
-    B46:
+    B78:
         CP.LogUtility.LogError(/* … */);
-        // cmp x26, x25
-        if (ArmCondition.NE) goto B20;
+        if (x25 != 0) goto B66;
         goto B49;
 
-    B48:
-        // cmp x26, x25
-        if (ArmCondition.NE) goto B20;
+    B79:
+        if (x25 != 0) goto B66;
 
     B49:
         goto B57;
@@ -1862,8 +1867,8 @@ class DeckUtility
         if (ArmCondition.LT) goto B11;
         if (w10 == 0) goto B16;
         // cmp w9, w8
-        // cmp w9, #0x20
-        if (ArmCondition.HS) goto B22;
+        // cmp w9, #2
+        if (ArmCondition.HS) goto B30;
         goto B24;
 
     B16:
@@ -1879,7 +1884,7 @@ class DeckUtility
         if (ArmCondition.LT) goto B17;
         goto B11;
 
-    B22:
+    B30:
 
     B23:
         if (ArmCondition.NE) goto B23;

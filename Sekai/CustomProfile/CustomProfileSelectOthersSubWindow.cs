@@ -165,12 +165,12 @@ class CustomProfileSelectOthersSubWindow
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -252,23 +252,23 @@ class CustomProfileSelectOthersSubWindow
         UnresolvedCall();
 
     B45:
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
 
-    B51:
+    B56:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B54;
+        if (ArmCondition.NE) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B24;
         UnresolvedCall();
 
-    B54:
+    B59:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

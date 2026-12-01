@@ -81,12 +81,12 @@ class ScreenLayerCharacterSelectBase
     B8:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B123;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B123:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -120,27 +120,27 @@ class ScreenLayerCharacterSelectBase
     B22:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B41;
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B125;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
-        goto B28;
+        goto B126;
 
-    B26:
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+    B125:
+        if ((w9 & (1UL << 0)) != 0) goto B126;
 
     B27:
         UnresolvedCall();
 
-    B28:
+    B126:
         UnresolvedCall();
         UnresolvedCall();
-        if (x25 == 0) goto B68;
+        if (x24 == 0) goto B68;
         if (x0 == 0) goto B69;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B37;
         if (x0 == 0) goto B72;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B73;
+        if (x0 == 0) goto B75;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B76;
         UnityEngine.Transform.SetParent(/* … */);
@@ -158,7 +158,7 @@ class ScreenLayerCharacterSelectBase
         CallIndirect(x9);
         CallIndirect(x9);
         UnresolvedCall();
-        if (x0 == 0) goto B75;
+        if (x0 == 0) goto B73;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B70;
         UnresolvedCall();
@@ -203,12 +203,12 @@ class ScreenLayerCharacterSelectBase
     B55:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B63;
-        if ((w9 & (1UL << 0)) != 0) goto B59;
+        if ((w9 & (1UL << 0)) != 0) goto B130;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B60;
         goto B61;
 
-    B59:
+    B130:
         if ((w9 & (1UL << 0)) != 0) goto B61;
 
     B60:
@@ -282,74 +282,74 @@ class ScreenLayerCharacterSelectBase
 
     B79:
         UnresolvedCall();
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B110;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B114;
-        goto B118;
-        goto B110;
-        goto B114;
-        goto B118;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B135;
+        goto B135;
+        goto B135;
+        goto B135;
+        goto B139;
+        goto B131;
+        goto B135;
+        goto B139;
 
-    B110:
+    B131:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B113;
+        if (ArmCondition.NE) goto B134;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B42;
         UnresolvedCall();
 
-    B113:
+    B134:
         UnresolvedCall();
         goto B122;
 
-    B114:
+    B135:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B117;
+        if (ArmCondition.NE) goto B138;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B18;
         UnresolvedCall();
 
-    B117:
+    B138:
         UnresolvedCall();
         goto B122;
 
-    B118:
+    B139:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B121;
+        if (ArmCondition.NE) goto B112;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B64;
         UnresolvedCall();
 
-    B121:
+    B112:
         UnresolvedCall();
 
     B122:
@@ -485,12 +485,12 @@ class ScreenLayerCharacterSelectBase
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -611,29 +611,29 @@ class ScreenLayerCharacterSelectBase
 
     protected virtual void OnSelectedTab(UIPartsLeftTabListCellBase.ViewData tab)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B6;
+    B11:
+        if (x19 == 0) goto B8;
         // cmp w11, w9
         if (ArmCondition.HS) goto B7;
         // cmp w11, w9
-        if (ArmCondition.LO) goto B8;
+        if (ArmCondition.LO) goto B13;
 
-    B5:
+    B12:
         // cmp x9, x8
         TailCall(Unresolved);
 
-    B6:
+    B8:
         TailCall(Unresolved);
 
     B7:
         // cmp x10, x8
         // cmp w11, w9
-        if (ArmCondition.HS) goto B5;
+        if (ArmCondition.HS) goto B12;
 
-    B8:
+    B13:
         TailCall(Unresolved);
     }
 

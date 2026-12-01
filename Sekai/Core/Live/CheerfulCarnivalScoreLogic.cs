@@ -101,7 +101,8 @@ class CheerfulCarnivalScoreLogic
     protected override float CalculateAddScore(INote note, bool dropOut = false)
     {
         Core.Live.ScoreLogic.CalculateAddScore(/* … */);
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.Multiplay.MultiLiveUtility.CalcAddScore);
 
     B2:
@@ -111,25 +112,20 @@ class CheerfulCarnivalScoreLogic
     public override void CalculateScore(INote note, bool dropOut = false)
     {
         CallIndirect(x9);
-        if (w8 == 0) goto B4;
-        if (w8 == 0) goto B5;
-
-    B2:
-        // fcmp s0, s1
-        if (w8 != 0) goto B8;
-        goto B7;
-
-    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
-        if (w8 != 0) goto B2;
 
-    B5:
+    B19:
+        if (w9 != 0) goto B21;
         UnresolvedCall();
-        // fcmp s0, s1
-        if (w8 == 0) goto B14;
-        if (w8 != 0) goto B8;
 
-    B7:
+    B21:
+        // fcmp s0, s1
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -147,11 +143,6 @@ class CheerfulCarnivalScoreLogic
 
     B13:
         return;
-
-    B14:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-        goto B7;
 
     B16:
         UnresolvedCall();
@@ -176,7 +167,7 @@ class CheerfulCarnivalScoreLogic
     B2:
         if (x0 == 0) goto B6;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x21 == 0) goto B6;
+        if (x20 == 0) goto B6;
         // cmp w8, w9
         if (ArmCondition.HS) goto B7;
         return Result();
@@ -196,7 +187,7 @@ class CheerfulCarnivalScoreLogic
     B2:
         if (x0 == 0) goto B6;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x21 == 0) goto B6;
+        if (x20 == 0) goto B6;
         // cmp w8, w9
         if (ArmCondition.HS) goto B7;
         return Result();
@@ -257,9 +248,6 @@ class CheerfulCarnivalScoreLogic
         if (x8 == 0) goto B31;
         goto B16;
 
-    B14:
-        UnresolvedCall();
-
     B15:
         if (x8 == 0) goto B31;
 
@@ -274,8 +262,9 @@ class CheerfulCarnivalScoreLogic
     B20:
         // fcmp s1, s0
         if (ArmCondition.PL) goto B15;
-        if (x0 != 0) goto B14;
-        goto B31;
+        if (x0 == 0) goto B31;
+        UnresolvedCall();
+        goto B15;
 
     B23:
         if (x8 == 0) goto B31;
@@ -301,11 +290,16 @@ class CheerfulCarnivalScoreLogic
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
         if (x0 == 0) goto B31;
         UnresolvedCall();
-        if (w8 == 0) goto B44;
-        if (w8 == 0) goto B45;
+        if (w8 != 0) goto B51;
+        UnresolvedCall();
 
-    B37:
-        if (w8 == 0) goto B46;
+    B51:
+        if ((w8 & (1UL << 0)) != 0) goto B53;
+        UnresolvedCall();
+
+    B53:
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
 
     B38:
         // fcmp s0, s1
@@ -318,18 +312,6 @@ class CheerfulCarnivalScoreLogic
 
     B43:
         return;
-
-    B44:
-        UnresolvedCall();
-        if (w8 != 0) goto B37;
-
-    B45:
-        UnresolvedCall();
-        if (w8 != 0) goto B38;
-
-    B46:
-        UnresolvedCall();
-        goto B38;
 
     B47:
         UnresolvedCall();
@@ -345,14 +327,11 @@ class CheerfulCarnivalScoreLogic
         if (x0 == 0) goto B8;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B5;
-        if (w8 == 0) goto B6;
-
-    B5:
-        return;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         if (x0 == 0) goto B8;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+
+    B5:
         return;
 
     B8:
@@ -361,7 +340,7 @@ class CheerfulCarnivalScoreLogic
 
     public override void Setup(LiveBootDataBase bootData, NoteBase[] noteBases, EventBase[] eventBases, SkillLogic skillLogic, LiveViewBase[] liveViews)
     {
-        // Generated implementations: 7, 968 bytes total.
+        // Generated implementations: 7, 952 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -388,12 +367,12 @@ class CheerfulCarnivalScoreLogic
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B64;
-        if (x8 == 0) goto B64;
-        if (x8 == 0) goto B64;
+        if (x0 == 0) goto B76;
+        if (x8 == 0) goto B76;
+        if (x8 == 0) goto B76;
         System.Int64.ToString(/* … */);
         UnresolvedCall();
-        if (x27 == 0) goto B10;
+        if (x24 == 0) goto B10;
         // cmp w11, w9
         if (ArmCondition.HS) goto B12;
         // cmp w11, w9
@@ -403,12 +382,12 @@ class CheerfulCarnivalScoreLogic
         // cmp x9, x8
         UnresolvedCall();
         if (x8 != 0) goto B14;
-        goto B64;
+        goto B76;
 
     B10:
         UnresolvedCall();
         if (x8 != 0) goto B14;
-        goto B64;
+        goto B76;
 
     B12:
         // cmp x10, x8
@@ -417,139 +396,140 @@ class CheerfulCarnivalScoreLogic
 
     B13:
         UnresolvedCall();
-        if (x8 == 0) goto B64;
+        if (x8 == 0) goto B76;
 
     B14:
-        if (x8 == 0) goto B64;
-        if (x8 == 0) goto B64;
+        if (x8 == 0) goto B76;
+        if (x8 == 0) goto B76;
         Core.Live.CheerfulCarnivalScoreLogic.BuildLiveScores(/* … */);
         UnresolvedCall();
         CheerfulCarnival.LiveMultiplayController.GetOrCreateInstance(/* … */);
-        if (x20 == 0) goto B64;
+        if (x27 == 0) goto B76;
         // cmp w8, #1
         if (x0 == 0) goto B28;
         if (ArmCondition.LT) goto B33;
         goto B21;
+
+    B74:
+        // cmp x8, #0
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
     B20:
         // cmp x28, x8
         if (ArmCondition.GE) goto B33;
 
     B21:
-        if (x0 == 0) goto B64;
+        if (x0 == 0) goto B76;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B20;
         // cmp x28, x8
-        if (ArmCondition.HS) goto B65;
-        if (x0 == 0) goto B64;
+        if (ArmCondition.HS) goto B64;
+        if (x0 == 0) goto B76;
         CP.Realtime.Room.GetPlayer(/* … */);
         // cmp x28, x9
-        if (ArmCondition.HS) goto B65;
-        if (x0 == 0) goto B64;
-        // cmp x8, #0
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B20;
+        if (ArmCondition.HS) goto B64;
+        if (x0 != 0) goto B74;
+
+    B76:
+        UnresolvedCall();
 
     B28:
         if (ArmCondition.LT) goto B33;
 
     B30:
-        if (x0 == 0) goto B64;
+        if (x0 == 0) goto B76;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B64;
-        // cmp x21, x8
+        if ((w0 & (1UL << 0)) == 0) goto B76;
+        // cmp x20, x8
         if (ArmCondition.LT) goto B30;
 
     B33:
-        if (x8 == 0) goto B64;
-        if (x8 == 0) goto B64;
-        if (x8 == 0) goto B64;
+        if (x8 == 0) goto B76;
+        if (x8 == 0) goto B76;
+        if (x8 == 0) goto B76;
         Core.Live.CheerfulCarnivalScoreLogic.BuildLiveScores(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B39;
-        if (x26 != 0) goto B43;
+        if (w8 == 0) goto B79;
+        if (x1 != 0) goto B81;
         goto B40;
 
-    B39:
+    B79:
         UnresolvedCall();
-        if (x26 != 0) goto B43;
+        if (x1 != 0) goto B81;
 
     B40:
-        if (w9 != 0) goto B42;
+        if (w9 != 0) goto B80;
         UnresolvedCall();
 
-    B42:
+    B80:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B43:
+    B81:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B45;
+        if (w8 != 0) goto B83;
         UnresolvedCall();
 
-    B45:
-        if (x27 != 0) goto B67;
-        if (w9 != 0) goto B48;
+    B83:
+        if (x1 != 0) goto B87;
+        if (w9 != 0) goto B86;
         UnresolvedCall();
 
-    B48:
+    B86:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B67:
+    B87:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         Multiplay.MultiLiveUtility.CalcComboCountWhileFeverBegin(/* … */);
-        if (w8 != 0) goto B68;
+        if (w8 != 0) goto B88;
         UnresolvedCall();
 
-    B68:
-        if (x27 != 0) goto B55;
-        if (w9 != 0) goto B54;
+    B88:
+        if (x1 != 0) goto B90;
+        if (w9 != 0) goto B89;
         UnresolvedCall();
 
-    B54:
+    B89:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B55:
+    B90:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B69;
+        if (w8 != 0) goto B91;
         UnresolvedCall();
 
-    B69:
-        if (x25 != 0) goto B61;
-        if (w9 != 0) goto B60;
+    B91:
+        if (x1 != 0) goto B93;
+        if (w9 != 0) goto B92;
         UnresolvedCall();
 
-    B60:
+    B92:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B61:
+    B93:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Max(/* … */);
         System.Linq.Enumerable.Min(/* … */);
-        if (w8 != 0) goto B70;
+        if (w8 != 0) goto B95;
         UnresolvedCall();
 
-    B70:
+    B95:
         Core.Live.ScoreLogic.Setup(/* … */);
         Core.Live.CheerfulCarnivalScoreLogic.UpdateLiveScore(/* … */);
         return;
 
     B64:
-        UnresolvedCall();
-
-    B65:
         UnresolvedCall();
     }
 
@@ -572,11 +552,12 @@ class CheerfulCarnivalScoreLogic
 
     private void UpdateFever()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B26;
+    B29:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
         if (x8 == 0) goto B27;
         if (x0 == 0) goto B27;
         _ = Multiplay.MultiLivePartyInfo.MemberCount;
@@ -585,6 +566,8 @@ class CheerfulCarnivalScoreLogic
         if (x8 == 0) goto B27;
         if (x24 == 0) goto B19;
         goto B11;
+
+    B30:
 
     B10:
         if (x8 == 0) goto B27;
@@ -596,13 +579,14 @@ class CheerfulCarnivalScoreLogic
         if (ArmCondition.HS) goto B28;
         if (x0 == 0) goto B27;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        // cmp w0, #0
-        // ccmp w9, #0, #4, ne
-        if (ArmCondition.EQ) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B30;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B10;
         if (x8 == 0) goto B27;
         // cmp x26, x9
         if (ArmCondition.HS) goto B28;
-        if (w10 == 0) goto B10;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B10;
         goto B10;
 
     B19:
@@ -670,7 +654,7 @@ class CheerfulCarnivalScoreLogic
         Core.Live.ScoreLogic.UpdateNoteResult(/* … */);
         if (x20 == 0) goto B6;
         if (x8 == 0) goto B6;
-        // cmp w10, w11
+        // cmp w9, w10
         if (ArmCondition.NE) goto B5;
         System.Single.Equals(/* … */);
         if (w0 == 0) goto B5;
@@ -712,10 +696,10 @@ class CheerfulCarnivalScoreLogic
         // cmp w11, w12
         // cmp w10, w9
         if (ArmCondition.HS) goto B28;
-        if (w11 == 0) goto B25;
+        if ((w9 & (1UL << 0)) == 0) goto B32;
 
     B13:
-        goto B26;
+        goto B33;
 
     B14:
         if (x0 == 0) goto B29;
@@ -741,12 +725,12 @@ class CheerfulCarnivalScoreLogic
         // cmp w11, w12
         // cmp w10, w9
         if (ArmCondition.HS) goto B28;
-        if (w11 != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B13;
 
-    B25:
-        // cmp w11, #1
+    B32:
+        // cmp w9, #1
 
-    B26:
+    B33:
 
     B27:
         Core.Live.CheerfulCarnivalScoreLogic.UpdateLiveScore(/* … */);
@@ -804,7 +788,7 @@ class CheerfulCarnivalScoreLogic
     protected override void UpdateScoreRank()
     {
         if (x8 == 0) goto B21;
-        // cmp w9, #1
+        // cmp w11, #1
         if (ArmCondition.LT) goto B4;
         // cmp x10, #2
         if (ArmCondition.HS) goto B5;

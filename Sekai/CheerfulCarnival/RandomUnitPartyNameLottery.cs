@@ -11,11 +11,11 @@ class RandomUnitPartyNameLottery
 
     public string Combinaiton(int gameCharacterUnitId1, int gameCharacterUnitId2, out int masterDataId1, out int masterDataId2)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        // cmp w24, #1
+    B12:
+        // cmp w1, #1
         if (ArmCondition.LT) goto B4;
         CheerfulCarnival.RandomUnitPartyNameLottery.GetPartyUnitNameInMasterOf(/* … */);
 
@@ -56,7 +56,7 @@ class RandomUnitPartyNameLottery
     B2:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B40;
+        if (x22 == 0) goto B39;
 
     B4:
         // cmp w8, w1
@@ -73,7 +73,7 @@ class RandomUnitPartyNameLottery
         CheerfulCarnival.RandomUnitPartyNameLottery.GetPartyUnitNameInMasterOf(/* … */);
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B29;
-        if (w21 == 0) goto B29;
+        if (w25 == 0) goto B29;
         System.String.Concat(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
@@ -81,7 +81,7 @@ class RandomUnitPartyNameLottery
 
     B13:
         UnresolvedCall();
-        if (x0 == 0) goto B40;
+        if (x0 == 0) goto B39;
         // cmp w8, #0
         if (ArmCondition.LE) goto B16;
         UnresolvedCall();
@@ -95,21 +95,21 @@ class RandomUnitPartyNameLottery
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B20;
         // cmp x21, x8
-        if (ArmCondition.HS) goto B39;
+        if (ArmCondition.HS) goto B40;
 
     B20:
         // cmp x21, x8
         if (ArmCondition.LT) goto B17;
         _ = UnityEngine.Time.frameCount;
         CP.ArrayUtility.Shuffle<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B40;
-        if (w8 == 0) goto B39;
+        if (x0 == 0) goto B39;
+        if (w8 == 0) goto B40;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B39;
+        if (ArmCondition.EQ) goto B40;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         CheerfulCarnival.RandomUnitPartyNameLottery.Combinaiton(/* … */);
-        if (w8 == 0) goto B39;
+        if (w8 == 0) goto B40;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
@@ -126,10 +126,10 @@ class RandomUnitPartyNameLottery
         if ((w0 & (1UL << 0)) != 0) goto B33;
 
     B30:
-        if (x19 == 0) goto B40;
+        if (x19 == 0) goto B39;
         System.String.Contains(/* … */);
         if (w0 == 0) goto B33;
-        // cmp w27, #0xff
+        // cmp w28, #0xff
         if (ArmCondition.LO) goto B4;
 
     B33:
@@ -142,7 +142,7 @@ class RandomUnitPartyNameLottery
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<CheerfulCarnival.PutUserUpdatePartyNameRequest>(/* … */);
-        if (x19 == 0) goto B40;
+        if (x19 == 0) goto B39;
         UnresolvedCall();
         goto B38;
 
@@ -187,12 +187,12 @@ class RandomUnitPartyNameLottery
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -201,12 +201,12 @@ class RandomUnitPartyNameLottery
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -218,12 +218,12 @@ class RandomUnitPartyNameLottery
         if (x8 == 0) goto B32;
         // cmp w8, w21
         if (ArmCondition.NE) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -264,22 +264,22 @@ class RandomUnitPartyNameLottery
 
     B35:
         UnresolvedCall();
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
 
-    B40:
+    B47:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B50;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B26;
         UnresolvedCall();
 
-    B43:
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

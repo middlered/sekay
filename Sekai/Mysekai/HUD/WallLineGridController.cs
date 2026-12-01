@@ -19,7 +19,7 @@ class WallLineGridController
 
     public void CreateLineMesh(GridBound bound)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B50;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -27,19 +27,19 @@ class WallLineGridController
         UnresolvedCall();
         UnresolvedCall();
 
-    B50:
+    B59:
         Mysekai.ValueObjectConvertExtensions.GetLocation(/* … */);
         Mysekai.ValueObjectConvertExtensions.GetLocation(/* … */);
         _ = Mysekai.HUD.MysekaiGridManager.Settings;
         if (x0 == 0) goto B47;
-        if (w8 == 0) goto B5;
-        goto B6;
+        if (w9 == 0) goto B61;
+        goto B62;
 
-    B5:
+    B61:
         UnresolvedCall();
 
-    B6:
-        if (x8 == 0) goto B40;
+    B62:
+        if (x8 == 0) goto B65;
 
     B51:
         _ = Mysekai.HUD.MysekaiGridManager.Settings;
@@ -96,25 +96,25 @@ class WallLineGridController
         UnityEngine.Object.set_name(/* … */);
         return;
 
-    B40:
+    B65:
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 == 0) goto B47;
+        if (x25 == 0) goto B47;
 
-    B42:
-        // cmp x27, x8
+    B66:
+        // cmp x28, x8
         if (ArmCondition.GE) goto B51;
         _ = UnityEngine.Component.transform;
         Mysekai.HUD.GridFactory.CreateGridLine(/* … */);
-        if (x0 == 0) goto B45;
+        if (x0 == 0) goto B67;
         UnresolvedCall();
         if (x0 == 0) goto B49;
 
-    B45:
-        // cmp x27, x8
+    B67:
+        // cmp x28, x8
         if (ArmCondition.HS) goto B48;
         UnresolvedCall();
-        if (x24 != 0) goto B42;
+        if (x25 != 0) goto B66;
 
     B47:
         UnresolvedCall();

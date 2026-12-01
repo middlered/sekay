@@ -34,10 +34,10 @@ class TweenBase
 
     public void ClearCallback()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Events.UnityEventBase.RemoveAllListeners);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -77,7 +77,7 @@ class TweenBase
 
     protected virtual void OnDisable()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -106,7 +106,8 @@ class TweenBase
 
     B2:
         if (x0 == 0) goto B5;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         TailCall(DG.Tweening.TweenExtensions.Pause<object>);
 
     B5:
@@ -206,7 +207,7 @@ class TweenBase
     protected void SetTweenOptionCommon()
     {
         // Generated implementations: 1, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -214,7 +215,7 @@ class TweenBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         // cmp w8, #0
         // cmp w9, #0
         // cmp w9, #1
@@ -225,7 +226,8 @@ class TweenBase
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         // cmp w8, #2
         _ = UnityEngine.Time.realtimeSinceStartup;
         UnresolvedCall();
@@ -243,15 +245,15 @@ class TweenBase
 
     public virtual void SetupTarget()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B15:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.EQ) goto B5;
+        if (w8 != 0) goto B17;
         goto B6;
 
     B5:
@@ -261,9 +263,9 @@ class TweenBase
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
 
-    B7:
+    B17:
         _ = UnityEngine.Component.gameObject;
-        if (x20 == 0) goto B14;
+        if (x19 == 0) goto B14;
         if (x9 == 0) goto B12;
 
     B10:
@@ -299,7 +301,8 @@ class TweenBase
 
     protected void SyncGameTime()
     {
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         // cmp w8, #2
         _ = UnityEngine.Time.realtimeSinceStartup;
         UnresolvedCall();
@@ -311,7 +314,7 @@ class TweenBase
     B3:
         TailCall(DG.Tweening.TweenExtensions.Goto);
 
-    B4:
+    B7:
         return;
     }
 
@@ -358,7 +361,7 @@ class TweenBase
     public bool get_IsActive()
     {
         if (x8 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
         return Result();
 
     B3:

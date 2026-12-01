@@ -5,10 +5,10 @@ class LobbyChatLogCell
 {
     public LobbyChatLogCell()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.UI.ListViewItem..ctor);
     }
 
@@ -28,7 +28,8 @@ class LobbyChatLogCell
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B28;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x0 == 0) goto B28;
         _ = TMPro.TMP_Text.rectTransform;
         if (x0 == 0) goto B28;
@@ -151,11 +152,12 @@ class LobbyChatLogCell
 
     private void SetupColor()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B2:
-        if (w9 == 0) goto B9;
+    B16:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B9;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -163,9 +165,7 @@ class LobbyChatLogCell
         if (x20 == 0) goto B15;
         CallIndirect(x9);
         if (x0 == 0) goto B15;
-        CallIndirect(x9);
-        if (x0 != 0) goto B14;
-        goto B15;
+        goto B19;
 
     B9:
         if (w8 != 0) goto B11;
@@ -175,10 +175,10 @@ class LobbyChatLogCell
         if (x20 == 0) goto B15;
         CallIndirect(x9);
         if (x0 == 0) goto B15;
+
+    B19:
         CallIndirect(x9);
         if (x0 == 0) goto B15;
-
-    B14:
         TailJumpIndirect(x2);
 
     B15:
@@ -266,10 +266,10 @@ class LobbyChatLogCell
 
     public Vector3 get_ButtonRootPosition()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.get_position);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

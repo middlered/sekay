@@ -71,7 +71,7 @@ class CacheData
 
     public CacheData.Element GetElement(int mysekaiHousingCompetitionId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -93,11 +93,11 @@ class CacheData
 
     public CacheData.Element GetOrAddElement(int mysekaiHousingCompetitionId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.GetElement(/* … */);
         if (x0 == 0) goto B4;
         return Result();
@@ -140,7 +140,7 @@ class CacheData
 
     public void RemoveElement(int mysekaiHousingCompetitionId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -267,20 +267,20 @@ class CacheData
 
     B40:
         UnresolvedCall();
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
 
-    B44:
+    B49:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B48;
+        if (ArmCondition.NE) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B27;
         goto B34;
 
-    B48:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

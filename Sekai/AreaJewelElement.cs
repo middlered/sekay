@@ -74,7 +74,7 @@ class AreaJewelElement
         if (ArmCondition.LT) goto B20;
         AreaExpElementBase.SetupExp(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B21;
         goto B18;
 
     B20:
@@ -82,12 +82,12 @@ class AreaJewelElement
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B18;
 
-    B6:
+    B21:
         UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:

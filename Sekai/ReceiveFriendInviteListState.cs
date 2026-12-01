@@ -55,8 +55,8 @@ class ReceiveFriendInviteListState
 
     private void OnApprove(int dataIndex)
     {
-        // Generated implementations: 2, 376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        // Generated implementations: 2, 400 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -66,9 +66,9 @@ class ReceiveFriendInviteListState
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
+    B17:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ReceiveFriendInviteListState.<>c__DisplayClass9_0>(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
         if (x0 == 0) goto B14;
@@ -89,7 +89,7 @@ class ReceiveFriendInviteListState
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B14;
+        if (x24 == 0) goto B14;
         InvitationJoinOrganizer.Join(/* … */);
         if (x8 == 0) goto B14;
         ReceiveFriendInviteListState.FinishNotice(/* … */);
@@ -230,7 +230,7 @@ class ReceiveFriendInviteListState
 
     private void RefreshInvitationList()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -254,14 +254,14 @@ class ReceiveFriendInviteListState
         // cmp w8, #1
         if (ArmCondition.LT) goto B7;
 
-    B16:
+    B17:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<ReceiveFriendInviteViewData>(/* … */);
         if (x23 == 0) goto B15;
         UnresolvedCall();
         // cmp w22, w8
-        if (ArmCondition.LT) goto B16;
+        if (ArmCondition.LT) goto B17;
 
     B7:
         if (w8 == 0) goto B14;

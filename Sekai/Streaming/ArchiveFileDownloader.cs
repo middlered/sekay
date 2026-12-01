@@ -16,7 +16,7 @@ class ArchiveFileDownloader
 
     public IEnumerator GetFrames(string fileName)
     {
-        // Generated implementations: 8, 1836 bytes total.
+        // Generated implementations: 8, 1852 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -30,7 +30,7 @@ class ArchiveFileDownloader
 
     public IEnumerator GetHeader()
     {
-        // Generated implementations: 8, 1736 bytes total.
+        // Generated implementations: 8, 1752 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -60,15 +60,17 @@ class ArchiveFileDownloader
         CallIndirect(x9);
         CallIndirect(x9);
         if ((x0 & (1UL << 63)) != 0) goto B25;
-        goto B18;
+        goto B28;
 
-    B5:
+    B27:
         CallIndirect(x9);
         CallIndirect(x9);
-        if ((x0 & (1UL << 63)) == 0) goto B18;
-        goto B19;
+        if ((x0 & (1UL << 63)) != 0) goto B19;
 
-    B7:
+    B28:
+        CallIndirect(x9);
+        // cmp x0, x23
+        if (ArmCondition.GE) goto B19;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -78,23 +80,18 @@ class ArchiveFileDownloader
         if (x0 == 0) goto B26;
         ReplayFrameData.Read(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if (x8 != 0) goto B5;
+        if (x8 != 0) goto B27;
         if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B17:
+    B29:
         Streaming.ReplayFrameDataCache.RestoreCache(/* … */);
         CallIndirect(x9);
-        if ((x0 & (1UL << 63)) != 0) goto B19;
-
-    B18:
-        CallIndirect(x9);
-        // cmp x0, x23
-        if (ArmCondition.LT) goto B7;
+        if ((x0 & (1UL << 63)) == 0) goto B28;
 
     B19:
         goto B25;
@@ -119,31 +116,31 @@ class ArchiveFileDownloader
 
     private bool LoadFrames(byte[] data, int dataLength)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
         CallConstructor<System.IO.MemoryStream>(/* … */);
         Streaming.ArchiveFileDownloader.Load(/* … */);
-        if (x21 == 0) goto B10;
+        if (x20 == 0) goto B10;
 
     B3:
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B18;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B18:
         UnresolvedCall();
-        goto B9;
+        goto B20;
 
-    B8:
+    B19:
 
-    B9:
+    B20:
         CallIndirect(x8);
 
     B10:
@@ -156,7 +153,7 @@ class ArchiveFileDownloader
         if (ArmCondition.NE) goto B16;
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 != 0) goto B3;
+        if (x20 != 0) goto B3;
         goto B10;
 
     B16:
@@ -203,15 +200,15 @@ class ArchiveFileDownloader
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         _ = UnityEngine.Application.persistentDataPath;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B6:
+    B15:
         System.IO.Path.Combine(/* … */);
         System.IO.Directory.Exists(/* … */);
         if (w0 == 0) goto B11;

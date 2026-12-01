@@ -10,27 +10,26 @@ class ResourceContainer
 
     public Object GetResource(int index)
     {
-        if ((w1 & (1UL << 31)) != 0) goto B6;
-        if (x8 == 0) goto B6;
+        if ((w1 & (1UL << 31)) != 0) goto B9;
+        if (x8 == 0) goto B9;
         // cmp w9, w1
         if (ArmCondition.GE) goto B4;
         return Result();
 
     B4:
-        if (ArmCondition.LS) goto B7;
+        if (ArmCondition.LS) goto B10;
 
-    B6:
+    B9:
         return Result();
 
-    B7:
+    B10:
         UnresolvedCall();
     }
 
     public Object GetResource(string resourceName)
     {
         if (x21 == 0) goto B6;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
+        // cmp w8, #1
         if (ArmCondition.LT) goto B6;
 
     B3:
@@ -62,14 +61,8 @@ class ResourceContainer
 
     B2:
         if (x21 == 0) goto B4;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
-        if (ArmCondition.GE) goto B5;
-
-    B4:
-        TailCall(Unresolved);
-
-    B5:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B4;
         goto B7;
 
     B6:
@@ -97,12 +90,14 @@ class ResourceContainer
         if (w0 == 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B17:
+    B21:
         CP.LogUtility.LogException(/* … */);
-        goto B4;
+
+    B4:
+        TailCall(Unresolved);
 
     B18:
         UnresolvedCall();

@@ -71,11 +71,11 @@ class UIPartsSubTabList
 
     public void Initialize(UIPartsTabListCellBase.ViewData[] data, UIPartsTabListCellBase.ViewData parentCellData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B10;
@@ -87,7 +87,7 @@ class UIPartsSubTabList
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -134,10 +134,10 @@ class UIPartsSubTabList
 
     public void OnExcuteAllCell(Action<ListViewItem, int> onExcuteAllCell)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.OnExcuteAllCell);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

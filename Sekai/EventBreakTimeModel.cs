@@ -78,8 +78,12 @@ class EventBreakTimeModel
         // cmp x0, #1
         if (ArmCondition.LT) goto B11;
         if (x8 == 0) goto B14;
-        if (w8 == 0) goto B12;
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
 
     B10:
         // fcmp s0, s1
@@ -87,14 +91,6 @@ class EventBreakTimeModel
 
     B11:
         return Result();
-
-    B12:
-        UnresolvedCall();
-        if (w8 != 0) goto B10;
-
-    B13:
-        UnresolvedCall();
-        goto B10;
 
     B14:
         UnresolvedCall();
@@ -137,8 +133,8 @@ class EventBreakTimeModel
 
     private float CalculateTimeUntilFullRecovery()
     {
-        if (x8 == 0) goto B17;
-        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B25;
+        if (x8 == 0) goto B25;
         _ = Mysekai.HarvestUserDataManager.Instance;
         if (x0 == 0) goto B5;
         _ = Mysekai.HarvestUserDataManager.Instance;
@@ -150,8 +146,8 @@ class EventBreakTimeModel
         if (x9 == 0) goto B22;
         // cmp w20, #1
         // ccmp w21, #1, #8, ge
-        if (ArmCondition.LT) goto B17;
-        if (w8 == 0) goto B18;
+        if (ArmCondition.LT) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
         if (w8 == 0) goto B19;
 
     B10:
@@ -174,10 +170,10 @@ class EventBreakTimeModel
         // fcmp s1, s2
         // fcmp s0, #0.0
 
-    B17:
+    B25:
         return Result();
 
-    B18:
+    B26:
         UnresolvedCall();
         if (w8 != 0) goto B10;
 
@@ -246,13 +242,13 @@ class EventBreakTimeModel
         if (x8 == 0) goto B15;
         if (x9 == 0) goto B15;
         // cmp w8, w9
-        goto B16;
+        goto B18;
 
     B15:
 
-    B16:
+    B18:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventBreakTimeViewData>(/* … */);
         return Result();
 
     B17:
@@ -395,13 +391,14 @@ class EventBreakTimeModel
         if (x0 == 0) goto B16;
         MasterDataManager.GetMasterEvent(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if (x22 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B9:
+    B19:
         UnresolvedCall();
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B16;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -433,22 +430,22 @@ class EventBreakTimeModel
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B26;
-        if (x8 == 0) goto B26;
+        if (x8 == 0) goto B36;
+        if (x8 == 0) goto B36;
         if (x19 == 0) goto B27;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B7:
+    B30:
         UnresolvedCall();
-        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         // cmp x21, x8
         if (ArmCondition.LE) goto B19;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B11:
+    B32:
         if (x0 == 0) goto B24;
         Mysekai.HarvestUserDataManager.GetUnreflectedBreakTimeIncrease(/* … */);
         if (x8 == 0) goto B25;
@@ -463,21 +460,21 @@ class EventBreakTimeModel
     B16:
         if (x8 == 0) goto B27;
         // cmp w10, w9
-        if (ArmCondition.GE) goto B26;
+        if (ArmCondition.GE) goto B36;
         // cmp x9, x8
         return Result();
 
     B19:
-        if (ArmCondition.NE) goto B23;
+        if (ArmCondition.NE) goto B35;
 
     B20:
-        if (x9 == 0) goto B22;
+        if (x9 == 0) goto B34;
 
-    B22:
+    B34:
         // cmp w8, w9
         return Result();
 
-    B23:
+    B35:
         return Result();
 
     B24:
@@ -487,7 +484,7 @@ class EventBreakTimeModel
         // cmn w22, w21
         if (ArmCondition.MI) goto B27;
 
-    B26:
+    B36:
         return Result();
 
     B27:
@@ -531,13 +528,14 @@ class EventBreakTimeModel
         EventBreakTimeModel.IsNewerData(/* … */);
         if (w0 == 0) goto B11;
         UnresolvedCall();
-        if (x8 == 0) goto B12;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if (x21 == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B8:
+    B15:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (x8 == 0) goto B12;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
 
@@ -559,14 +557,14 @@ class EventBreakTimeModel
         // cmp w19, #1
         if (ArmCondition.LT) goto B12;
         if (x8 == 0) goto B12;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         TimeUtility.GetCurrentTimestamp(/* … */);
-        if (x22 == 0) goto B13;
+        if (x21 == 0) goto B13;
         if (x8 == 0) goto B13;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
     B11:

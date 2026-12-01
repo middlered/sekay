@@ -79,35 +79,35 @@ class CharacterArchiveMysekaiCharacterTalkDataCache
 
     public bool IsSameDataVersion(ApplicationLocalVersionData versionData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(System.String.op_Equality);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public static CharacterArchiveMysekaiCharacterTalkDataCache LoadFromStorage()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B9;
 
-    B2:
+    B7:
         PersistentDataUtility.Load<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 == 0) goto B6;
+        if (x0 == 0) goto B6;
 
-    B3:
+    B8:
         return Result();
 
     B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B7;
 
-    B5:
+    B9:
         UnresolvedCall();
         PersistentDataUtility.Load<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B3;
+        if (x0 != 0) goto B8;
 
     B6:
         UnresolvedCall();

@@ -10,7 +10,7 @@ class MysekaiCraftService
 
     public UniTask Execute(int blueprintId, Nullable<int> quantity, Nullable<int> textureId, Nullable<int> cardId, Nullable<bool> isSpecialTraining, Action onSuccess)
     {
-        // Async MoveNext: 2172 bytes, 121 blocks, 46 conditional branches.
+        // Async MoveNext: 2104 bytes, 118 blocks, 43 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
@@ -21,11 +21,11 @@ class MysekaiCraftService
         // Async call: Sekai.ApiData.UserMysekaiCraftRequest..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -31,7 +31,7 @@ class UnitLogoTabSubWindowDialog
     {
         if (x0 == 0) goto B5;
         UnityEngine.Transform.SetParent(/* … */);
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
     B3:
@@ -46,7 +46,7 @@ class UnitLogoTabSubWindowDialog
 
     public int GetTabIdByUnitName(UnitType unitType)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -89,9 +89,29 @@ class UnitLogoTabSubWindowDialog
     {
         if (x8 == 0) goto B4;
         CallIndirect(x9);
-        if (x19 == 0) goto B4;
+        if (x20 == 0) goto B4;
+        if (w8 == 0) goto B13;
         if (x0 == 0) goto B4;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B4;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B4;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B4;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B4;
+        // cmp w8, #7
         TailCall(Sekai.UIPartsLogoThumbnail.Setup);
+
+    B13:
+        if (x0 == 0) goto B4;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B4;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B4;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B4;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B4:
         UnresolvedCall();
@@ -107,7 +127,7 @@ class UnitLogoTabSubWindowDialog
     {
         if (x0 == 0) goto B5;
         UnityEngine.Transform.SetParent(/* … */);
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
     B3:
@@ -142,7 +162,7 @@ class UnitLogoTabSubWindowDialog
         UnresolvedCall();
         if (x0 == 0) goto B6;
         UnityEngine.Transform.SetParent(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
@@ -180,35 +200,43 @@ class UnitLogoTabSubWindowDialog
     B2:
         if (x9 == 0) goto B84;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B88;
 
     B5:
         if (x10 == 0) goto B84;
         if (x10 == 0) goto B84;
         if (ArmCondition.NE) goto B5;
 
-    B8:
+    B88:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B79;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Enum.ToString(/* … */);
         if (x21 == 0) goto B84;
         UserDataManager.GetArchiveEventEpisodeIdByStatus(/* … */);
-        if (x20 == 0) goto B84;
+        if (x10 == 0) goto B84;
         if (x9 == 0) goto B70;
         // cmp w8, #1
         if (ArmCondition.LT) goto B72;
-        goto B15;
 
-    B14:
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B73;
-
-    B15:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
+    B93:
         if (x24 == 0) goto B84;
+        // cmp w22, #7
+        if (ArmCondition.EQ) goto B98;
+        if (w22 != 0) goto B99;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B84;
+        MasterDataManager.GetMasterEventStoryIdsByUnitRelation(/* … */);
+        goto B101;
+
+    B98:
+
+    B99:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B84;
         MasterDataManager.GetMasterEventStoryIdsByUnit(/* … */);
+
+    B101:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B19;
 
@@ -217,13 +245,13 @@ class UnitLogoTabSubWindowDialog
 
     B19:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B40;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w0 & (1UL << 0)) == 0) goto B107;
+        if ((w9 & (1UL << 0)) != 0) goto B102;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B102:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -233,14 +261,14 @@ class UnitLogoTabSubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x20 == 0) goto B45;
-        if (x0 == 0) goto B46;
+        if (x20 == 0) goto B47;
+        if (x0 == 0) goto B48;
         MasterDataManager.GetMasterEventStory(/* … */);
-        if (x0 == 0) goto B47;
-        if (x22 == 0) goto B48;
+        if (x0 == 0) goto B45;
+        if (x22 == 0) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if (x23 == 0) goto B49;
+        if (x26 == 0) goto B49;
         // cmp w8, #1
         if (x21 == 0) goto B18;
         if (ArmCondition.LT) goto B19;
@@ -249,7 +277,7 @@ class UnitLogoTabSubWindowDialog
         if (x8 == 0) goto B51;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        // cmp w25, w8
+        // cmp w20, w8
         if (ArmCondition.LT) goto B34;
         goto B19;
 
@@ -257,82 +285,79 @@ class UnitLogoTabSubWindowDialog
         if (x8 == 0) goto B52;
         goto B19;
 
-    B40:
+    B107:
 
-    B41:
+    B108:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 != 0) goto B80;
-        // cmp w20, #0xc
-        if (ArmCondition.EQ) goto B14;
-        if (w20 == 0) goto B14;
-        goto B79;
+        // cmp w9, w8
+        if (ArmCondition.LT) goto B93;
+        goto B116;
 
     B45:
         UnresolvedCall();
-        goto B86;
+        goto B123;
 
     B46:
         UnresolvedCall();
-        goto B86;
+        goto B123;
 
     B47:
         UnresolvedCall();
-        goto B86;
+        goto B123;
 
     B48:
         UnresolvedCall();
-        goto B86;
+        goto B123;
 
     B49:
         UnresolvedCall();
-        goto B86;
+        goto B123;
 
     B50:
         if (x8 != 0) goto B53;
 
     B51:
         UnresolvedCall();
-        goto B86;
+        goto B123;
 
     B52:
         UnresolvedCall();
-        goto B86;
+        goto B123;
 
     B53:
         UnresolvedCall();
-        goto B86;
-        goto B67;
-        goto B67;
-        goto B67;
+        goto B123;
         goto B68;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-        goto B67;
-
-    B67:
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
 
     B68:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B87;
+        if (ArmCondition.NE) goto B124;
         UnresolvedCall();
         UnresolvedCall();
-        goto B41;
+        goto B108;
 
     B70:
         // cmp w8, #1
-        if (ArmCondition.GE) goto B82;
+        if (ArmCondition.GE) goto B73;
         goto B74;
 
     B72:
 
-    B73:
-        if (x20 == 0) goto B84;
+    B116:
+        if (x10 == 0) goto B84;
 
     B74:
         if (w8 == 0) goto B81;
@@ -350,9 +375,20 @@ class UnitLogoTabSubWindowDialog
     B81:
         UnresolvedCall();
 
-    B82:
+    B73:
+        if (x20 == 0) goto B84;
+        // cmp w19, #7
+        if (ArmCondition.EQ) goto B121;
+        if (w19 != 0) goto B122;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B84;
+        if (x0 == 0) goto B84;
+        MasterDataManager.GetMasterEventStoryIdsByUnitRelation(/* … */);
+        UnresolvedCall();
+
+    B121:
+
+    B122:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 != 0) goto B85;
 
     B84:
@@ -362,9 +398,9 @@ class UnitLogoTabSubWindowDialog
         MasterDataManager.GetMasterEventStoryIdsByUnit(/* … */);
         UnresolvedCall();
 
-    B86:
+    B123:
 
-    B87:
+    B124:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -372,7 +408,7 @@ class UnitLogoTabSubWindowDialog
 
     public void Setup(Action<UnitLogoTabSubWindowDialog.TabCellData> onSelectTab, UnitLogoTabSubWindowDialog.TabCellData[] tabCellData, UIPartsLeftTabListCellBase.ViewData[] logoData, UnitLogoTabSubWindowDialog.TabCellData currentTabData, RectTransform storyListRectTransform)
     {
-        // Generated implementations: 2, 352 bytes total.
+        // Generated implementations: 2, 300 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -396,15 +432,11 @@ class UnitLogoTabSubWindowDialog
         if (x0 == 0) goto B11;
         CallIndirect(x9);
         UnresolvedCall();
-        if (x8 == 0) goto B11;
-        CallIndirect(x9);
-        if (x0 == 0) goto B11;
-        UIPartsLogoThumbnail.Setup(/* … */);
+        UnitLogoTabSubWindowDialog.OnTabSelected(/* … */);
         if (x0 == 0) goto B11;
         // cmp w20, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B11;
-        // cmp w20, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B11;
         // cmp w1, #0

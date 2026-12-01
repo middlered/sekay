@@ -15,16 +15,16 @@ class GridPoleController
         _ = Mysekai.HUD.MysekaiGridManager.Settings;
         if (x0 == 0) goto B10;
         if (x20 == 0) goto B10;
-        if (w8 == 0) goto B7;
-        if (x9 == 0) goto B10;
-        if (x20 != 0) goto B15;
-        goto B10;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B25;
+        if (x8 == 0) goto B10;
+        goto B27;
 
-    B7:
-        if (x9 == 0) goto B10;
+    B25:
+        if (x8 == 0) goto B10;
+
+    B27:
         if (x20 == 0) goto B10;
-
-    B15:
         if (x0 == 0) goto B10;
         UnityEngine.Renderer.set_sharedMaterial(/* … */);
         if (x20 == 0) goto B10;

@@ -21,7 +21,7 @@ class PutUserMissionReceiveAPI
 
     public override string Execute(APICore<A, B>.OnAPIEventHandler onCallBackResponse)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -30,8 +30,8 @@ class PutUserMissionReceiveAPI
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
+    B15:
+        if (x1 == 0) goto B9;
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();
@@ -194,14 +194,14 @@ class PutUserMissionReceiveAPI
     B2:
         if (x8 == 0) goto B19;
         if (x20 == 0) goto B20;
-        // cmp w10, #4
-        if (ArmCondition.HI) goto B20;
-        TailJumpIndirect(x12);
-        goto B9;
-        goto B9;
-
-    B9:
-        TailCall(Sekai.PutUserMissionReceiveAPI.SetupTrackEvent);
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B27;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B30;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B31;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B20;
         // cmp w8, #1
         if (ArmCondition.LT) goto B20;
         goto B14;
@@ -233,8 +233,25 @@ class PutUserMissionReceiveAPI
     B19:
         UnresolvedCall();
 
+    B27:
+        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
+        goto B32;
+
     B20:
         return;
+
+    B30:
+        goto B32;
+
+    B31:
+        goto B32;
+
+    B8:
+
+    B32:
+        TailCall(Sekai.PutUserMissionReceiveAPI.SetupTrackEvent);
     }
 
 }

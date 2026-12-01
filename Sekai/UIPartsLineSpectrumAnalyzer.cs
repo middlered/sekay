@@ -63,7 +63,7 @@ class UIPartsLineSpectrumAnalyzer
         _ = UnityEngine.LineRenderer.positionCount;
         // cmp w20, w0
         if (ArmCondition.GE) goto B8;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -86,7 +86,7 @@ class UIPartsLineSpectrumAnalyzer
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B43;
+        goto B102;
 
     B4:
         UnresolvedCall();
@@ -97,13 +97,13 @@ class UIPartsLineSpectrumAnalyzer
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B43;
+        if ((w0 & (1UL << 0)) != 0) goto B102;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B54;
         _ = SoundManager.IsPlayingBGM;
-        if ((w0 & (1UL << 0)) == 0) goto B19;
+        if ((w0 & (1UL << 0)) == 0) goto B97;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B55;
         if (x0 == 0) goto B56;
@@ -113,7 +113,7 @@ class UIPartsLineSpectrumAnalyzer
         if (x0 == 0) goto B42;
         _ = UnityEngine.LineRenderer.positionCount;
         // cmp w0, #1
-        if (ArmCondition.LT) goto B43;
+        if (ArmCondition.LT) goto B102;
         if (x0 == 0) goto B45;
         UnityEngine.LineRenderer.GetPosition(/* … */);
         if (x0 == 0) goto B46;
@@ -125,7 +125,7 @@ class UIPartsLineSpectrumAnalyzer
         _ = UnityEngine.LineRenderer.positionCount;
         goto B22;
 
-    B19:
+    B97:
         TailCall(Sekai.UIPartsLineSpectrumAnalyzer.Reset);
 
     B20:
@@ -137,15 +137,15 @@ class UIPartsLineSpectrumAnalyzer
         UnityEngine.LineRenderer.SetPosition(/* … */);
         if (x0 == 0) goto B42;
 
-    B25:
+    B98:
         _ = UnityEngine.LineRenderer.positionCount;
-        // cmp w21, w0
-        if (ArmCondition.GE) goto B43;
+        // cmp w20, w0
+        if (ArmCondition.GE) goto B102;
         if (x0 == 0) goto B45;
         UnityEngine.LineRenderer.GetPosition(/* … */);
         if (x0 == 0) goto B47;
         _ = UnityEngine.LineRenderer.positionCount;
-        // cmp w21, w8
+        // cmp w20, w8
         if (ArmCondition.GE) goto B33;
         if (x8 == 0) goto B53;
         // cmp w9, w10
@@ -155,12 +155,12 @@ class UIPartsLineSpectrumAnalyzer
         // fcmp s0, s2
         if (x0 == 0) goto B52;
         _ = UnityEngine.RectTransform.sizeDelta;
-        // tst w25, #1
+        // tst w24, #1
 
     B33:
         if (x0 == 0) goto B46;
         _ = UnityEngine.LineRenderer.positionCount;
-        // cmp w21, w8
+        // cmp w20, w8
         if (ArmCondition.NE) goto B37;
         if (x0 == 0) goto B50;
         _ = UnityEngine.RectTransform.sizeDelta;
@@ -175,13 +175,13 @@ class UIPartsLineSpectrumAnalyzer
     B40:
         if (x0 == 0) goto B44;
         UnityEngine.LineRenderer.SetPosition(/* … */);
-        if (x0 != 0) goto B25;
+        if (x0 != 0) goto B98;
 
     B42:
         UnresolvedCall();
         goto B93;
 
-    B43:
+    B102:
         return;
 
     B44:
@@ -277,10 +277,10 @@ class UIPartsLineSpectrumAnalyzer
         if (w0 == 0) goto B92;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B91;
+        if (w8 != 0) goto B103;
         UnresolvedCall();
 
-    B91:
+    B103:
         CP.LogUtility.LogException(/* … */);
         TailCall(UnityEngine.Behaviour.set_enabled);
 

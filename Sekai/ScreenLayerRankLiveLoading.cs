@@ -188,14 +188,14 @@ class ScreenLayerRankLiveLoading
 
     private void OnFinishTransition()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
         TailCall(Sekai.SceneManager.RequestScene);
@@ -311,12 +311,12 @@ class ScreenLayerRankLiveLoading
 
     private void OnPreDownloadProgress(AssetBundleManager.DownloadInfo info)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         // fcmp s0, s1
         // fcmp s0, #0.0
         TailCall(Sekai.ScreenLayerRankLiveLoading.SendMyDownloadProgress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -455,7 +455,7 @@ class ScreenLayerRankLiveLoading
         if (x0 == 0) goto B46;
         _ = RankLiveLoadingContent.Progress;
         // fcmp s0, s8
-        if (ArmCondition.GE) goto B15;
+        if (ArmCondition.GE) goto B49;
         // fcmp s8, s0
         if (ArmCondition.GE) goto B16;
         if ((w8 & (1UL << 0)) != 0) goto B8;
@@ -471,14 +471,14 @@ class ScreenLayerRankLiveLoading
     B10:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B46;
-        if ((w8 & (1UL << 0)) == 0) goto B25;
-        if (x21 == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B50;
+        if (x22 == 0) goto B26;
 
     B13:
         if (x20 != 0) goto B27;
         goto B46;
 
-    B15:
+    B49:
         return;
 
     B16:
@@ -502,9 +502,9 @@ class ScreenLayerRankLiveLoading
         if (x20 != 0) goto B34;
         goto B46;
 
-    B25:
+    B50:
         UnresolvedCall();
-        if (x21 != 0) goto B13;
+        if (x22 != 0) goto B13;
 
     B26:
         UnresolvedCall();
@@ -571,10 +571,10 @@ class ScreenLayerRankLiveLoading
     {
         _ = UnityEngine.Component.gameObject;
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -585,7 +585,7 @@ class ScreenLayerRankLiveLoading
 
     private UniTaskVoid StartDownloadAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2880 bytes, 151 blocks, 56 conditional branches.
+        // Async MoveNext: 2784 bytes, 145 blocks, 50 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.AssetBundleManager.StartBundleListDownload x2
@@ -599,11 +599,11 @@ class ScreenLayerRankLiveLoading
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
-        // Generated implementations: 8, 3044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 2932 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -613,7 +613,7 @@ class ScreenLayerRankLiveLoading
 
     private void StartMainDownload()
     {
-        // Generated implementations: 3, 88 bytes total.
+        // Generated implementations: 3, 84 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -650,7 +650,7 @@ class ScreenLayerRankLiveLoading
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
         UnresolvedCall();
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x24 == 0) goto B13;
         TailCall(Sekai.AssetBundleManager.StartBundleListDownload);
 
     B12:
@@ -686,15 +686,15 @@ class ScreenLayerRankLiveLoading
 
     private AssetDownloadProgressRequest get_AssetDownloadProgressRequest()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (x20 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if (x0 == 0) goto B4;
 
-    B2:
+    B6:
         return Result();
 
-    B3:
+    B7:
         UnresolvedCall();
-        if (x20 != 0) goto B2;
+        if (x0 != 0) goto B6;
 
     B4:
         UnresolvedCall();

@@ -42,12 +42,13 @@ class CostumeSelectInfoView
 
     private void Cancel()
     {
-        if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        if (x8 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         TailCall(Unresolved);
 
-    B3:
+    B7:
         return;
     }
 
@@ -137,7 +138,8 @@ class CostumeSelectInfoView
 
     B2:
         if (x0 == 0) goto B5;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         UnresolvedCall();
 
@@ -147,21 +149,21 @@ class CostumeSelectInfoView
         // cmp x9, x8
         if ((w21 & (1UL << 0)) == 0) goto B11;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B9:
-        goto B13;
+    B18:
+        goto B19;
 
     B10:
-        if ((w21 & (1UL << 0)) != 0) goto B7;
+        if ((w21 & (1UL << 0)) != 0) goto B17;
 
     B11:
         if (x0 == 0) goto B14;
         _ = UnityEngine.RectTransform.rect;
 
-    B13:
+    B19:
         DG.Tweening.ShortcutExtensions46.DOAnchorPos(/* … */);
         UnresolvedCall();
         TailCall(DG.Tweening.TweenSettingsExtensions.SetEase<object>);
@@ -323,10 +325,10 @@ class CostumeSelectInfoView
 
     private Vector2 get_ShowPos()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return Result();
     }
 

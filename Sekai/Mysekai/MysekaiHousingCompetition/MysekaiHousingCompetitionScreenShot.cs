@@ -96,10 +96,10 @@ class MysekaiHousingCompetitionScreenShot
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B14:
+    B21:
         CP.LogUtility.LogError(/* … */);
 
     B15:

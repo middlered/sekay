@@ -72,22 +72,22 @@ class VirtualLiveInfoScheduleContent
         UnresolvedCall();
         if (x0 == 0) goto B33;
 
-    B26:
-        if (x9 == 0) goto B30;
+    B51:
+        if (x9 == 0) goto B52;
 
     B28:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B31;
         if (ArmCondition.NE) goto B28;
 
-    B30:
+    B52:
         UnresolvedCall();
-        goto B32;
+        goto B53;
 
     B31:
 
-    B32:
-        CallIndirect(x8);
+    B53:
+        CallIndirect(x9);
 
     B33:
         if (x20 != 0) goto B41;
@@ -115,22 +115,22 @@ class VirtualLiveInfoScheduleContent
 
     B41:
         UnresolvedCall();
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
 
-    B46:
+    B54:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B50;
+        if (ArmCondition.NE) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B26;
+        if (x0 != 0) goto B51;
         goto B33;
 
-    B50:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -138,12 +138,11 @@ class VirtualLiveInfoScheduleContent
 
     public override UniTask Setup(MasterVirtualLive master)
     {
-        // Async MoveNext: 3556 bytes, 205 blocks, 81 conditional branches.
+        // Async MoveNext: 3432 bytes, 200 blocks, 77 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x4
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x2
-        // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MasterVirtualLive.get_HasAfterEvent x2
-        // Async call: Sekai.VirtualLive.Info.Cell.VirtualLiveScheduleBaseCell.SetupCore x1
+        // Async call: Sekai.VirtualLive.Info.Cell.VirtualLiveScheduleBaseCell.Setup x1
         // Async call: Sekai.VirtualLive.Info.Cell.VirtualLiveScheduleBaseCell.SetupForHasAfterLive x2
         // Async call: Sekai.VirtualLive.Info.Data.VirtualLiveInfoScheduleData.Create x1
         // Async call: Sekai.WordingManager.Get x1
@@ -156,11 +155,11 @@ class VirtualLiveInfoScheduleContent
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x2
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 9, 4204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 9, 4072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

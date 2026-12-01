@@ -26,10 +26,10 @@ class MatchingHealthCheckResponse
 
     public override string ToString()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(CP.SystemUtility.ToDebugString<__Il2CppFullySharedGenericType>);
     }
 

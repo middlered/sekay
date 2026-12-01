@@ -44,7 +44,7 @@ class VirtualLiveDialSelectorBase
 
     public virtual void Drop(int index)
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 76 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -68,23 +68,23 @@ class VirtualLiveDialSelectorBase
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B9;
-        // cmp x10, x9
-        // cmp x10, x9
+        // cmp x9, x8
+        // cmp x9, x8
         UnresolvedCall();
-        if (x0 != 0) goto B10;
+        if (x0 != 0) goto B18;
         goto B16;
 
     B9:
         UnresolvedCall();
         if (x0 == 0) goto B16;
 
-    B10:
+    B18:
         UI.DialListView.CalcAngle(/* … */);
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B12:
+    B20:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         if (x8 == 0) goto B16;
         if (w8 != 0) goto B15;
@@ -173,12 +173,12 @@ class VirtualLiveDialSelectorBase
 
     public void OnClickCover()
     {
-        if (x0 == 0) goto B3;
+        if (x8 == 0) goto B6;
         DG.Tweening.TweenExtensions.IsPlaying(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         return;
 
-    B3:
+    B6:
         TailJumpIndirect(x2);
     }
 
@@ -218,7 +218,7 @@ class VirtualLiveDialSelectorBase
 
     public virtual void Pickup(int index, float offsetRadius = 50)
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 76 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -242,23 +242,23 @@ class VirtualLiveDialSelectorBase
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B9;
-        // cmp x10, x9
-        // cmp x10, x9
+        // cmp x9, x8
+        // cmp x9, x8
         UnresolvedCall();
-        if (x0 != 0) goto B10;
+        if (x0 != 0) goto B18;
         goto B16;
 
     B9:
         UnresolvedCall();
         if (x0 == 0) goto B16;
 
-    B10:
+    B18:
         UI.DialListView.CalcAngle(/* … */);
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B12:
+    B20:
         UnityEngine.Quaternion.op_Multiply(/* … */);
         if (x8 == 0) goto B16;
         if (w8 != 0) goto B15;

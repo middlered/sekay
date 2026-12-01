@@ -60,20 +60,17 @@ class MysekaiFogPass
         if (x0 == 0) goto B45;
         CallIndirect(x9);
         if (w0 == 0) goto B15;
-        if (w8 == 0) goto B11;
-        if (w9 != 0) goto B15;
-        goto B12;
-
-    B11:
-        UnresolvedCall();
-        if (w9 != 0) goto B15;
-
-    B12:
-        if (w9 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
 
-    B14:
-        if (w8 == 0) goto B43;
+    B48:
+        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
+        UnresolvedCall();
+
+    B50:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B43;
 
     B15:
         if (x19 == 0) goto B45;
@@ -99,10 +96,10 @@ class MysekaiFogPass
         if (x0 == 0) goto B45;
         CallIndirect(x9);
         // cmp w22, #0
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B52;
         UnresolvedCall();
 
-    B30:
+    B52:
         UnityEngine.Rendering.CommandBuffer.SetGlobalColor(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalColor(/* … */);
         if (x8 == 0) goto B45;

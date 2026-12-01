@@ -23,11 +23,11 @@ class HarvestObjectDataManager
 
     public void AddHarvestObjectPresenter(HarvestObjectPresenter harvestObjectPresenter)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B5;
+    B9:
+        if (x1 == 0) goto B5;
         if (x0 == 0) goto B6;
         TailCall(Unresolved);
 
@@ -68,12 +68,12 @@ class HarvestObjectDataManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -94,13 +94,13 @@ class HarvestObjectDataManager
         UnresolvedCall();
         if (w0 == 0) goto B17;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B18;
+        if (ArmCondition.LT) goto B27;
         System.Array.Clear(/* … */);
-        goto B18;
+        goto B27;
 
     B17:
 
-    B18:
+    B27:
         UnresolvedCall();
         return;
 
@@ -154,12 +154,12 @@ class HarvestObjectDataManager
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -229,12 +229,12 @@ class HarvestObjectDataManager
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -347,12 +347,12 @@ class HarvestObjectDataManager
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -441,7 +441,7 @@ class HarvestObjectDataManager
     public static HarvestObjectDataManager get_Instance()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (x19 == 0) goto B4;
+        if (x19 == 0) goto B5;
 
     B2:
         return Result();
@@ -450,7 +450,7 @@ class HarvestObjectDataManager
         UnresolvedCall();
         if (x19 != 0) goto B2;
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<Mysekai.HarvestObjectDataManager>(/* … */);
         UnresolvedCall();

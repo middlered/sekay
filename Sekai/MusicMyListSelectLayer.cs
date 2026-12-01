@@ -35,7 +35,7 @@ class MusicMyListSelectLayer
         WordingManager.Get(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<UnityEngine.MonoBehaviour>(/* … */);
+        CallConstructor<BaseMusicSelectLayer>(/* … */);
         return Result();
 
     B6:
@@ -113,51 +113,66 @@ class MusicMyListSelectLayer
 
     private void InitializeFilterConfig()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B29:
+    B34:
         UnresolvedCall();
         CallConstructor<MyListSelectSortFilterConfig>(/* … */);
         UnresolvedCall();
-        CallConstructor<MusicSelectSortFilterData>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B8;
-        goto B23;
+        goto B42;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B42;
 
     B8:
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B13;
-        goto B23;
+        if (w0 != 0) goto B37;
+        goto B42;
 
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B42;
 
-    B13:
+    B37:
+        if (x20 == 0) goto B27;
         if (x0 == 0) goto B27;
-        MusicSelectSortFilterData.IsFiltered(/* … */);
+        MusicSelectSortFilterConfigBase.IsFiltered(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B40;
+        goto B41;
+
+    B40:
+        System.String.IsNullOrEmpty(/* … */);
+
+    B41:
         if (x0 == 0) goto B27;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B27;
         UnityEngine.Behaviour.set_enabled(/* … */);
 
-    B23:
+    B42:
+        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B27;
         if (x0 == 0) goto B27;
-        _ = MusicSelectSortFilterData.SortType;
-        if (x21 == 0) goto B27;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x20 == 0) goto B27;
         CallIndirect(x9);
@@ -316,16 +331,16 @@ class MusicMyListSelectLayer
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x22 == 0) goto B11;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B8;
@@ -364,21 +379,21 @@ class MusicMyListSelectLayer
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B4:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x22 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B18;
 
     B7:
         return;
@@ -388,10 +403,11 @@ class MusicMyListSelectLayer
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
 
-    B12:
+    B18:
+        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
-        _ = MusicSelectSortFilterData.SortType;
-        if (x19 == 0) goto B14;
         TailCall(Sekai.MusicSelectSortDialog.Setup);
 
     B14:
@@ -411,9 +427,7 @@ class MusicMyListSelectLayer
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-
-    B29:
-        return;
+        goto B52;
 
     B4:
         UnresolvedCall();
@@ -422,41 +436,57 @@ class MusicMyListSelectLayer
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B29;
+        if ((w0 & (1UL << 0)) != 0) goto B52;
 
     B6:
-        if (x8 == 0) goto B27;
-        if (x0 == 0) goto B27;
-        MusicSelectSortFilterData.SetFilterType(/* … */);
+        if (x8 == 0) goto B34;
+        if (x9 == 0) goto B34;
+        if (x0 == 0) goto B34;
+        MusicSelectSortFilterConfigBase.SetFilterType(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B27;
-        MusicSelectSortFilterData.Save(/* … */);
-        if (w8 == 0) goto B14;
+        if (x8 == 0) goto B34;
+        if (x0 == 0) goto B34;
+        CallIndirect(x9);
+        if (w9 == 0) goto B44;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B29;
-        goto B33;
+        if (w0 != 0) goto B45;
+        goto B52;
 
-    B14:
+    B44:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B29;
+        if (w0 == 0) goto B52;
 
-    B33:
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
+    B45:
+        if (w9 == 0) goto B51;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B29;
-        if (x0 == 0) goto B27;
-        MusicSelectSortFilterData.IsFiltered(/* … */);
-        if (x0 == 0) goto B27;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B27;
-        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (w0 == 0) goto B52;
+
+    B47:
+        if (x20 == 0) goto B34;
+        if (x0 == 0) goto B34;
+        MusicSelectSortFilterConfigBase.IsFiltered(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B53;
+        goto B54;
+
+    B51:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B47;
+
+    B52:
         return;
 
-    B27:
+    B53:
+        System.String.IsNullOrEmpty(/* … */);
+
+    B54:
+        if (x0 == 0) goto B34;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B34;
+        TailCall(UnityEngine.Behaviour.set_enabled);
+
+    B34:
         UnresolvedCall();
     }
 
@@ -494,17 +524,20 @@ class MusicMyListSelectLayer
 
     B6:
         if (x8 == 0) goto B17;
+        if (x9 == 0) goto B17;
         if (x0 == 0) goto B17;
-        MusicSelectSortFilterData.SetSortType(/* … */);
+        MusicSelectSortFilterConfigBase.SetSortType(/* … */);
+        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
-        _ = MusicSelectSortFilterData.SortType;
-        if (x22 == 0) goto B17;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x21 == 0) goto B17;
         CallIndirect(x9);
         UnresolvedCall();
+        if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
-        MusicSelectSortFilterData.Save(/* … */);
+        CallIndirect(x9);
         return;
 
     B17:
@@ -523,8 +556,9 @@ class MusicMyListSelectLayer
 
     private void SaveSortFilterConfig()
     {
+        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(Sekai.MusicSelectSortFilterData.Save);
+        TailJumpIndirect(x2);
 
     B3:
         UnresolvedCall();
@@ -547,10 +581,10 @@ class MusicMyListSelectLayer
         if (x8 == 0) goto B14;
         MusicMyListSelectLayer.InitializeFilterConfig(/* … */);
         MusicMyListSelectLayer.SetupComponent(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B7:
+    B17:
         MusicUtility.GetMyList(/* … */);
         if (x0 == 0) goto B14;
         if (x0 == 0) goto B14;

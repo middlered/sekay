@@ -5,12 +5,12 @@ class AreaSpriteRenderer
 {
     static AreaSpriteRenderer()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -190,25 +190,25 @@ class AreaSpriteRenderer
 
     public void SetOrderInLayerOfGroup(int orderInLayer)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if (w9 == 0) goto B19;
 
-    B2:
+    B17:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B7;
 
     B3:
-        if (x0 != 0) goto B8;
+        if (x0 != 0) goto B20;
         goto B14;
 
-    B5:
+    B18:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B17;
 
-    B6:
+    B19:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B3;
@@ -218,7 +218,7 @@ class AreaSpriteRenderer
         UnresolvedCall();
         if (x0 == 0) goto B14;
 
-    B8:
+    B20:
         UnityEngine.Renderer.set_sortingOrder(/* … */);
         if (x0 == 0) goto B15;
         // cmp w8, #1
@@ -241,10 +241,10 @@ class AreaSpriteRenderer
 
     public void SetSortingLayerNameOfGroup(string sortingLayerName)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if (w9 == 0) goto B21;
 
-    B2:
+    B19:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B7;
 
@@ -252,14 +252,14 @@ class AreaSpriteRenderer
         if (x0 != 0) goto B8;
         goto B15;
 
-    B5:
+    B20:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B19;
 
-    B6:
+    B21:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B3;
@@ -271,13 +271,13 @@ class AreaSpriteRenderer
 
     B8:
         UnityEngine.Renderer.set_sortingLayerName(/* … */);
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B22;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B16;
+        if (ArmCondition.LT) goto B22;
 
     B11:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B16;
+        if (ArmCondition.GE) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
@@ -287,7 +287,7 @@ class AreaSpriteRenderer
     B15:
         UnresolvedCall();
 
-    B16:
+    B22:
         return;
     }
 
@@ -315,12 +315,12 @@ class AreaSpriteRenderer
     B6:
         if (x0 == 0) goto B17;
         _ = UnityEngine.SpriteRenderer.sprite;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B20;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
         goto B11;
 
-    B10:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
@@ -372,10 +372,10 @@ class AreaSpriteRenderer
 
     public void UpdateOrder()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Renderer.set_sortingOrder);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -401,12 +401,12 @@ class AreaSpriteRenderer
     B6:
         if (x0 == 0) goto B20;
         _ = UnityEngine.SpriteRenderer.sprite;
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B23;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
         goto B19;
 
-    B10:
+    B23:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B19;
@@ -417,7 +417,7 @@ class AreaSpriteRenderer
         _ = UnityEngine.SpriteRenderer.sprite;
         if (x0 == 0) goto B20;
         _ = UnityEngine.Sprite.bounds;
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
     B16:
@@ -476,10 +476,10 @@ class AreaSpriteRenderer
 
     public string get_SortingLayerName()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Renderer.get_sortingLayerName);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -570,10 +570,10 @@ class AreaSpriteRenderer
 
     public void set_SortingLayerName(string value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Renderer.set_sortingLayerName);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

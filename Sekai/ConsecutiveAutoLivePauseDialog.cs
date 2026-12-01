@@ -5,7 +5,7 @@ class ConsecutiveAutoLivePauseDialog
 {
     public ConsecutiveAutoLivePauseDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     protected override void OnCloseExternal()

@@ -10,10 +10,10 @@ class MeshFlareParaMixerBehaviour
 
     private void Disable(int order)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         if (x0 == 0) goto B9;
         Core.MeshFlareParaController.ResetPositionAndScale(/* … */);
         if (x0 == 0) goto B9;
@@ -33,7 +33,7 @@ class MeshFlareParaMixerBehaviour
 
     private void OnSetupClip(TimelineClip[] clips)
     {
-        // Generated implementations: 6, 168 bytes total.
+        // Generated implementations: 6, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -120,7 +120,7 @@ class MeshFlareParaMixerBehaviour
         UnresolvedCall();
 
     B24:
-        if (x24 != 0) goto B28;
+        if (x24 != 0) goto B44;
         if (w9 != 0) goto B27;
         UnresolvedCall();
 
@@ -129,7 +129,7 @@ class MeshFlareParaMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B28:
+    B44:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B30;
@@ -182,11 +182,11 @@ class MeshFlareParaMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -209,9 +209,9 @@ class MeshFlareParaMixerBehaviour
         if (ArmCondition.EQ) goto B20;
 
     B10:
-        if (x8 == 0) goto B31;
+        if (x8 == 0) goto B30;
         // cmp x22, x9
-        if (ArmCondition.HS) goto B30;
+        if (ArmCondition.HS) goto B31;
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
@@ -226,7 +226,7 @@ class MeshFlareParaMixerBehaviour
         UnityEngine.Playables.PlayableExtensions.GetInputWeight<__Il2CppFullySharedGenericStructType>(/* … */);
         // fcmp s0, #0.0
         if (ArmCondition.LE) goto B9;
-        if (x8 == 0) goto B31;
+        if (x8 == 0) goto B30;
         Core.Live.MeshFlareParaMixerBehaviour.UpdateClipParam(/* … */);
         // cmp x26, x22
         if (ArmCondition.NE) goto B10;
@@ -234,16 +234,16 @@ class MeshFlareParaMixerBehaviour
 
     B20:
         if ((w28 & (1UL << 0)) != 0) goto B29;
-        if (x8 == 0) goto B31;
-        if (x0 == 0) goto B31;
+        if (x8 == 0) goto B30;
+        if (x0 == 0) goto B30;
         Core.MeshFlareParaController.GetIsActiveObj(/* … */);
         if (w0 == 0) goto B26;
-        if (x8 == 0) goto B31;
+        if (x8 == 0) goto B30;
         Core.Live.MeshFlareParaMixerBehaviour.Disable(/* … */);
 
     B26:
-        if (x8 == 0) goto B31;
-        if (x0 == 0) goto B31;
+        if (x8 == 0) goto B30;
+        if (x0 == 0) goto B30;
         Core.MeshFlareParaController.SetActiveObj(/* … */);
 
     B29:
@@ -258,8 +258,8 @@ class MeshFlareParaMixerBehaviour
 
     public void Setup(PlayableDirector director, MeshFlareParaController meshFlareParaController, TimelineClip[] clips, MeshFlareParaTrack meshFlareParaTrack)
     {
-        // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 24 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -268,26 +268,22 @@ class MeshFlareParaMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B4;
+        if ((w0 & (1UL << 0)) == 0) goto B15;
         return;
 
-    B4:
-        if (w8 == 0) goto B7;
-        if (x22 != 0) goto B11;
-        goto B8;
-
-    B7:
+    B15:
+        if (w8 != 0) goto B17;
         UnresolvedCall();
-        if (x22 != 0) goto B11;
 
-    B8:
+    B17:
+        if (x22 != 0) goto B18;
         if (w9 != 0) goto B10;
         UnresolvedCall();
 
@@ -296,7 +292,7 @@ class MeshFlareParaMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B18:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
@@ -361,7 +357,6 @@ class MeshFlareParaMixerBehaviour
         // cmp w8, w22
         if (ArmCondition.EQ) goto B24;
         if (x0 == 0) goto B41;
-        // cmp w22, #0
         Core.MeshFlareParaController.SetZTest(/* … */);
 
     B24:

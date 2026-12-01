@@ -5,7 +5,7 @@ class MasterLessonUtility
 {
     public static string GetConfirmationText(Dictionary<int, IEnumerable<MasterLessonCost>> costDictionary, IReadOnlyList<int> selectedCostIds)
     {
-        // Generated implementations: 3, 436 bytes total.
+        // Generated implementations: 3, 432 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -44,22 +44,22 @@ class MasterLessonUtility
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B97;
+        if (x20 == 0) goto B135;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B97;
+        if (x21 == 0) goto B135;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B143;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B143:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -68,21 +68,21 @@ class MasterLessonUtility
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B144;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
-        goto B16;
+        goto B145;
 
-    B14:
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+    B144:
+        if ((w9 & (1UL << 0)) != 0) goto B145;
 
     B15:
         UnresolvedCall();
 
-    B16:
+    B145:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 != 0) goto B18;
+        if (x22 != 0) goto B18;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -91,25 +91,25 @@ class MasterLessonUtility
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w0, #1
         if (ArmCondition.LT) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B146;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
-        goto B24;
+        goto B147;
 
-    B22:
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+    B146:
+        if ((w9 & (1UL << 0)) != 0) goto B147;
 
     B23:
         UnresolvedCall();
 
-    B24:
+    B147:
         UnresolvedCall();
         UnresolvedCall();
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B95;
+        if (x22 == 0) goto B95;
         _ = MasterLessonCost.ResourceType;
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
-        if (x19 == 0) goto B96;
+        if (x19 == 0) goto B97;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B5;
 
@@ -136,27 +136,24 @@ class MasterLessonUtility
 
     B35:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B97;
-        if (x9 == 0) goto B40;
+        if (x0 == 0) goto B135;
+        if (x9 == 0) goto B149;
 
     B38:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B41;
+        if (ArmCondition.EQ) goto B152;
         if (ArmCondition.NE) goto B38;
 
-    B40:
+    B149:
         UnresolvedCall();
-        goto B42;
+        CallIndirect(x9);
+        if (x0 == 0) goto B153;
 
-    B41:
-
-    B42:
-        CallIndirect(x8);
-        if (x0 == 0) goto B98;
+    B43:
         goto B45;
 
     B44:
-        if (x21 == 0) goto B99;
+        if (x21 == 0) goto B154;
 
     B45:
         if (x9 == 0) goto B49;
@@ -194,12 +191,12 @@ class MasterLessonUtility
         if (x0 == 0) goto B93;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B63;
+        if ((w9 & (1UL << 0)) != 0) goto B150;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B64;
         goto B65;
 
-    B63:
+    B150:
         if ((w9 & (1UL << 0)) != 0) goto B65;
 
     B64:
@@ -210,12 +207,12 @@ class MasterLessonUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B68;
+        if ((w9 & (1UL << 0)) != 0) goto B151;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B69;
         goto B70;
 
-    B68:
+    B151:
         if ((w9 & (1UL << 0)) != 0) goto B70;
 
     B69:
@@ -261,13 +258,23 @@ class MasterLessonUtility
         UnresolvedCall();
         goto B84;
 
+    B152:
+        CallIndirect(x9);
+        if (x0 != 0) goto B43;
+
+    B153:
+
+    B154:
+        UnresolvedCall();
+        goto B98;
+
     B83:
 
     B84:
         CallIndirect(x8);
 
     B85:
-        if (x0 != 0) goto B140;
+        if (x0 != 0) goto B169;
         // cmp w21, #9
         if (ArmCondition.EQ) goto B88;
         if (w21 != 0) goto B91;
@@ -285,93 +292,83 @@ class MasterLessonUtility
 
     B92:
         UnresolvedCall();
-        goto B100;
+        goto B98;
 
     B93:
         UnresolvedCall();
-        goto B100;
+        goto B98;
 
     B94:
         UnresolvedCall();
-        goto B100;
+        goto B98;
 
     B95:
         UnresolvedCall();
-        goto B100;
-
-    B96:
-        UnresolvedCall();
-        goto B100;
+        goto B98;
 
     B97:
         UnresolvedCall();
 
     B98:
 
-    B99:
+    B135:
         UnresolvedCall();
-
-    B100:
-        goto B124;
-        goto B130;
-        goto B137;
-        goto B124;
-        goto B124;
-        goto B137;
-        goto B137;
-        goto B137;
-        goto B137;
-        goto B137;
-        goto B137;
-        goto B137;
-        goto B124;
-        goto B124;
-        goto B130;
-        goto B130;
-        goto B130;
-        goto B130;
-        goto B130;
-        goto B124;
-        goto B130;
-        goto B130;
-        goto B130;
-        goto B137;
-
-    B124:
         goto B131;
-        goto B137;
-        goto B137;
-        goto B130;
-        goto B130;
-        goto B130;
-
-    B130:
+        goto B131;
+        goto B167;
+        goto B131;
+        goto B131;
+        goto B167;
+        goto B167;
+        goto B167;
+        goto B167;
+        goto B167;
+        goto B167;
+        goto B167;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B167;
+        goto B131;
+        goto B167;
+        goto B167;
+        goto B131;
+        goto B131;
+        goto B131;
 
     B131:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B135;
+        if (ArmCondition.NE) goto B166;
         UnresolvedCall();
         UnresolvedCall();
         if (x19 != 0) goto B78;
         goto B85;
 
-    B135:
+    B166:
         UnresolvedCall();
         goto B142;
-        goto B137;
+        goto B167;
 
-    B137:
+    B167:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B141;
+        if (ArmCondition.NE) goto B170;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B28;
 
-    B140:
+    B169:
         UnresolvedCall();
 
-    B141:
+    B170:
         UnresolvedCall();
 
     B142:
@@ -381,7 +378,7 @@ class MasterLessonUtility
 
     public static Dictionary<int, int> GetCostQuantityTable(IReadOnlyList<MasterLessonCost> masterLessonCostList)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -390,7 +387,7 @@ class MasterLessonUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B55:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B43;
@@ -428,7 +425,7 @@ class MasterLessonUtility
     B17:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if (x20 == 0) goto B41;
+        if (x20 == 0) goto B40;
         if (x9 == 0) goto B23;
 
     B21:
@@ -445,7 +442,7 @@ class MasterLessonUtility
     B25:
         CallIndirect(x8);
         if (x0 == 0) goto B39;
-        if (x19 == 0) goto B40;
+        if (x19 == 0) goto B41;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x20 != 0) goto B11;
 
@@ -495,22 +492,22 @@ class MasterLessonUtility
 
     B44:
         UnresolvedCall();
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
 
-    B50:
+    B56:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B54;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B30;
         goto B37;
 
-    B54:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -555,20 +552,20 @@ class MasterLessonUtility
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B12:
-        if (x20 != 0) goto B16;
-        if (w9 != 0) goto B15;
+    B21:
+        if (x1 != 0) goto B24;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B15:
+    B23:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B24:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B18;
@@ -622,20 +619,20 @@ class MasterLessonUtility
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B12:
-        if (x21 != 0) goto B16;
-        if (w9 != 0) goto B15;
+    B27:
+        if (x1 != 0) goto B30;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B15:
+    B29:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B30:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
@@ -644,12 +641,12 @@ class MasterLessonUtility
 
     B18:
         System.Linq.Enumerable.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -668,7 +665,7 @@ class MasterLessonUtility
 
     public static int GetMasterLessonCostCount(IReadOnlyDictionary<int, int> costQuantityTable, int value)
     {
-        // Generated implementations: 1, 228 bytes total.
+        // Generated implementations: 1, 224 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -689,7 +686,7 @@ class MasterLessonUtility
 
     public static IEnumerable<int> GetMasterLessonCostIds(IReadOnlyDictionary<int, int> costQuantityTable, int value)
     {
-        // Generated implementations: 2, 428 bytes total.
+        // Generated implementations: 2, 420 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -733,7 +730,7 @@ class MasterLessonUtility
 
     public static int GetMaxCostCount(IReadOnlyDictionary<int, int> costQuantityTable, int value)
     {
-        // Generated implementations: 1, 228 bytes total.
+        // Generated implementations: 1, 224 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -754,7 +751,7 @@ class MasterLessonUtility
 
     public static int GetNearestCost(IReadOnlyDictionary<int, int> costQuantityTable, int value)
     {
-        // Generated implementations: 1, 204 bytes total.
+        // Generated implementations: 1, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -791,20 +788,20 @@ class MasterLessonUtility
 
     public static int GetTotalCost(IReadOnlyDictionary<int, int> costQuantityTable, int count)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         System.Linq.Enumerable.Take<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B6;
         goto B7;
 
-    B5:
+    B11:
         if ((w9 & (1UL << 0)) != 0) goto B7;
 
     B6:

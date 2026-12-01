@@ -53,7 +53,7 @@ class GachaAnotherColorDialog
         MasterDataManager.GetMasterMasterLessonReward(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B17;
+        if (x21 == 0) goto B17;
         TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach);
 
     B17:

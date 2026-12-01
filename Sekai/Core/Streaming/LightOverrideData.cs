@@ -23,16 +23,16 @@ class LightOverrideData
         // cmp w8, #2
         if (ArmCondition.EQ) goto B4;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B3;
-
-    B3:
+        if (ArmCondition.NE) goto B9;
         return Result();
 
     B4:
-        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B10;
+
+    B9:
         return Result();
 
-    B6:
+    B10:
         UnresolvedCall();
     }
 
@@ -61,22 +61,22 @@ class LightOverrideData
     public int GetIndexInGroup(int indexInAllGroup)
     {
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B12;
         // cmp w8, #1
         if (ArmCondition.NE) goto B3;
 
     B3:
         return Result();
 
-    B4:
-        if (x10 == 0) goto B11;
-        // cmp w9, #1
+    B12:
+        if (x9 == 0) goto B11;
+        // cmp w10, #1
         if (ArmCondition.LT) goto B3;
 
     B7:
         // cmp w11, w1
         if (ArmCondition.EQ) goto B10;
-        // cmp x9, x8
+        // cmp x10, x8
         if (ArmCondition.NE) goto B7;
         goto B3;
 
@@ -97,8 +97,8 @@ class LightOverrideData
         // cmp w8, #2
         if (ArmCondition.EQ) goto B3;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B10;
-        goto B9;
+        if (ArmCondition.NE) goto B14;
+        goto B13;
 
     B3:
         // cmp w8, #2
@@ -108,25 +108,25 @@ class LightOverrideData
         goto B8;
 
     B6:
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B9;
 
     B8:
 
-    B9:
-        UnresolvedCall();
+    B13:
 
-    B10:
+    B14:
         return Result();
 
-    B11:
+    B9:
         UnresolvedCall();
     }
 
     private bool IsInCustomGroup(int indexInAllGroup)
     {
-        if (x10 == 0) goto B9;
+        if (x9 == 0) goto B9;
+        // cmp w8, #1
         if (ArmCondition.LT) goto B4;
-        // cmp w11, w1
+        // cmp w10, w1
         if (ArmCondition.NE) goto B5;
         return Result();
 
@@ -135,14 +135,14 @@ class LightOverrideData
 
     B5:
 
-    B6:
-        // cmp w9, w12
-        if (ArmCondition.EQ) goto B8;
-        // cmp w13, w1
-        if (ArmCondition.NE) goto B6;
+    B13:
+        // cmp w8, w11
+        if (ArmCondition.EQ) goto B15;
+        // cmp w12, w1
+        if (ArmCondition.NE) goto B13;
 
-    B8:
-        // cmp w9, w8
+    B15:
+        // cmp w10, w8
         return Result();
 
     B9:
@@ -152,18 +152,18 @@ class LightOverrideData
     public bool IsInGroup(int indexInAllGroup)
     {
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B3;
+        if (ArmCondition.EQ) goto B13;
         // cmp w8, #1
         if (ArmCondition.NE) goto B6;
         // cmp w9, w8
         return Result();
 
-    B3:
-        if (x10 == 0) goto B12;
+    B13:
+        if (x9 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.LT) goto B7;
-        // cmp w9, w1
-        if (ArmCondition.NE) goto B8;
+        // cmp w10, w1
+        if (ArmCondition.NE) goto B15;
 
     B6:
         return Result();
@@ -171,16 +171,16 @@ class LightOverrideData
     B7:
         return Result();
 
-    B8:
+    B15:
 
-    B9:
-        // cmp x9, x11
-        if (ArmCondition.EQ) goto B11;
-        // cmp w13, w1
-        if (ArmCondition.NE) goto B9;
+    B16:
+        // cmp x8, x11
+        if (ArmCondition.EQ) goto B18;
+        // cmp w12, w1
+        if (ArmCondition.NE) goto B16;
 
-    B11:
-        // cmp x9, x8
+    B18:
+        // cmp x10, x8
         return Result();
 
     B12:

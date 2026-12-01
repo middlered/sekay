@@ -67,11 +67,11 @@ class ShaderPropertyMetaControlGroupMixerBehaviourBase<__Il2CppFullySharedGeneri
     B8:
         goto B12;
 
-    B9:
+    B30:
         UnresolvedCall();
 
-    B10:
-        CallIndirect(x8);
+    B31:
+        CallIndirect(x9);
         // cmp w20, w0
 
     B11:
@@ -90,24 +90,24 @@ class ShaderPropertyMetaControlGroupMixerBehaviourBase<__Il2CppFullySharedGeneri
     B17:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B20;
+        if (x0 != 0) goto B32;
         goto B11;
 
     B19:
         CallIndirect(x8);
         if (x0 == 0) goto B11;
 
-    B20:
-        if (x9 == 0) goto B9;
+    B32:
+        if (x9 == 0) goto B30;
 
     B22:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B25;
         if (ArmCondition.NE) goto B22;
-        goto B9;
+        goto B30;
 
     B25:
-        goto B10;
+        goto B31;
 
     B26:
         CallIndirect(x8);

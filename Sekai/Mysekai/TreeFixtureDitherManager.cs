@@ -5,10 +5,10 @@ class TreeFixtureDitherManager
 {
     public TreeFixtureDitherManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiSingletonMonoBehaviour<object>..ctor);
     }
 
@@ -19,12 +19,14 @@ class TreeFixtureDitherManager
 
     B2:
         if (x19 == 0) goto B17;
-        if (w8 == 0) goto B12;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         if (x8 == 0) goto B17;
         // fcmp s9, s0
-        // ccmp w9, #0, #4, mi
-        if (ArmCondition.EQ) goto B16;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         if ((w8 & (1UL << 0)) != 0) goto B10;
@@ -56,11 +58,11 @@ class TreeFixtureDitherManager
 
     private bool IsDitherActive(TreeFixtureView treeFixtureView, float siteObjectDepth, float avatarDepth, bool isIntersect)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // fcmp s0, s1
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -119,23 +121,23 @@ class TreeFixtureDitherManager
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B10;
-        if (x0 == 0) goto B10;
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B8;
         UnresolvedCall();
         Mysekai.MysekaiGraphicsConfigLoader.LoadFromResource(/* … */);
-        if (x20 == 0) goto B10;
+        if (x20 == 0) goto B8;
         UnresolvedCall();
-        if (x8 == 0) goto B10;
-        if (w8 != 0) goto B9;
+        if (x8 == 0) goto B8;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         UnityEngine.Object.op_Inequality(/* … */);
         return;
 
-    B10:
+    B8:
         UnresolvedCall();
     }
 
@@ -155,7 +157,7 @@ class TreeFixtureDitherManager
 
     private void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -165,11 +167,11 @@ class TreeFixtureDitherManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B8;
+    B71:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B52;
-        if (x9 == 0) goto B19;
+        if (x8 == 0) goto B75;
         if (w8 == 0) goto B20;
 
     B6:
@@ -187,12 +189,12 @@ class TreeFixtureDitherManager
     B11:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B48;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B74:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -205,7 +207,7 @@ class TreeFixtureDitherManager
         Mysekai.TreeFixtureView.SetDitherActive(/* … */);
         goto B11;
 
-    B19:
+    B75:
         if (w8 != 0) goto B6;
 
     B20:
@@ -233,12 +235,12 @@ class TreeFixtureDitherManager
     B30:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B48;
-        if ((w9 & (1UL << 0)) != 0) goto B34;
+        if ((w9 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B35;
         goto B36;
 
-    B34:
+    B76:
         if ((w9 & (1UL << 0)) != 0) goto B36;
 
     B35:
@@ -259,12 +261,12 @@ class TreeFixtureDitherManager
     B41:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B48;
-        if ((w9 & (1UL << 0)) != 0) goto B45;
+        if ((w9 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B46;
         goto B47;
 
-    B45:
+    B77:
         if ((w9 & (1UL << 0)) != 0) goto B47;
 
     B46:
@@ -354,19 +356,19 @@ class TreeFixtureDitherManager
 
     private FieldCamera get_FieldCamera()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private MysekaiGraphicsConfig get_GraphicsConfig()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -391,10 +393,10 @@ class TreeFixtureDitherManager
 
     private HashSet<TreeFixtureView> get_TreeFixtureViewHashSet()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

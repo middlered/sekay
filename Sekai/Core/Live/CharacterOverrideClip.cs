@@ -5,10 +5,10 @@ class CharacterOverrideClip
 {
     public CharacterOverrideClip()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.Playables.PlayableAsset..ctor);
     }
 
@@ -30,18 +30,18 @@ class CharacterOverrideClip
 
     public void SetTrack(TrackAsset track)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B4;
+    B8:
+        if (x19 == 0) goto B9;
         // cmp w11, w10
-        if (ArmCondition.HS) goto B5;
+        if (ArmCondition.HS) goto B10;
 
-    B4:
+    B9:
         TailCall(Unresolved);
 
-    B5:
+    B10:
         // cmp x9, x8
         TailCall(Unresolved);
     }

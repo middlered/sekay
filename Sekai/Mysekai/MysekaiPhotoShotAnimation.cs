@@ -61,7 +61,7 @@ class MysekaiPhotoShotAnimation
 
     public UniTask PlayAnimationAsync(Texture2D photoTexture, int frameId, CancellationToken ct)
     {
-        // Async MoveNext: 1304 bytes, 84 blocks, 34 conditional branches.
+        // Async MoveNext: 1268 bytes, 81 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayFromStartAsync x1
         // Async call: Sekai.Mysekai.MysekaiPhotoShotAnimation.HidePhotoFrame x1
@@ -69,11 +69,11 @@ class MysekaiPhotoShotAnimation
         // Async call: Sekai.SoundManager.StopSE x1
         // Async call: Sekai.UIPartsPhotoFramePreview.Setup x1
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 2, 1316 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1280 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -125,11 +125,11 @@ class MysekaiPhotoShotAnimation
         // Async call: UnityEngine.Object.Instantiate<object> x1
         // Async call: UnityEngine.Object.op_Equality x5
         // Async call: UnityEngine.UI.RawImage.set_texture x3
-        // Generated implementations: 7, 3036 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 3032 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -10,7 +10,7 @@ class VirtualLiveInfoScheduleData
 
     public List<VirtualLiveInfoScheduleData.Setting> Create(MasterVirtualLive master)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -38,18 +38,18 @@ class VirtualLiveInfoScheduleData
         UnresolvedCall();
         if (x20 == 0) goto B106;
         // cmp w9, #2
-        if (ArmCondition.LO) goto B6;
+        if (ArmCondition.LO) goto B129;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B22;
         if (w8 != 0) goto B101;
 
-    B6:
-        if (x24 == 0) goto B106;
+    B129:
+        if (x23 == 0) goto B106;
         // cmp w8, #1
         if (ArmCondition.LT) goto B101;
 
-    B9:
-        if (x22 == 0) goto B106;
+    B131:
+        if (x21 == 0) goto B106;
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
@@ -63,7 +63,7 @@ class VirtualLiveInfoScheduleData
 
     B15:
         VirtualLiveUtility.GetStreamingLiveScheduleStatus(/* … */);
-        goto B19;
+        goto B133;
 
     B16:
         if (w8 != 0) goto B18;
@@ -72,12 +72,12 @@ class VirtualLiveInfoScheduleData
     B18:
         VirtualLiveUtility.GetLiveScheduleStatus(/* … */);
 
-    B19:
+    B133:
         UnresolvedCall();
         if (x0 == 0) goto B106;
         UnresolvedCall();
-        // cmp w25, w8
-        if (ArmCondition.LT) goto B9;
+        // cmp w24, w8
+        if (ArmCondition.LT) goto B131;
         goto B101;
 
     B22:
@@ -101,26 +101,28 @@ class VirtualLiveInfoScheduleData
     B29:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B106;
-        if (x9 == 0) goto B34;
+        if (x9 == 0) goto B136;
 
     B32:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.EQ) goto B138;
         if (ArmCondition.NE) goto B32;
 
-    B34:
+    B136:
         UnresolvedCall();
-        goto B36;
+        CallIndirect(x9);
+        if (x0 != 0) goto B37;
+        goto B107;
 
-    B35:
-
-    B36:
-        CallIndirect(x8);
+    B138:
+        CallIndirect(x9);
         if (x0 == 0) goto B107;
+
+    B37:
         goto B39;
 
-    B38:
-        if (x21 == 0) goto B107;
+    B139:
+        if (x20 == 0) goto B107;
 
     B39:
         if (x9 == 0) goto B43;
@@ -139,7 +141,7 @@ class VirtualLiveInfoScheduleData
     B45:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B90;
-        if (x21 == 0) goto B109;
+        if (x20 == 0) goto B109;
         if (x9 == 0) goto B51;
 
     B49:
@@ -166,21 +168,21 @@ class VirtualLiveInfoScheduleData
     B57:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B70;
-        if ((w9 & (1UL << 0)) != 0) goto B61;
+        if ((w9 & (1UL << 0)) != 0) goto B142;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B62;
-        goto B63;
+        goto B143;
 
-    B61:
-        if ((w9 & (1UL << 0)) != 0) goto B63;
+    B142:
+        if ((w9 & (1UL << 0)) != 0) goto B143;
 
     B62:
         UnresolvedCall();
 
-    B63:
+    B143:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B75;
+        if (x22 == 0) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -191,10 +193,10 @@ class VirtualLiveInfoScheduleData
     B66:
         TimeUtility.TimestampToDateString(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B68;
+        if (w8 != 0) goto B145;
         UnresolvedCall();
 
-    B68:
+    B145:
         VirtualLiveUtility.GetLiveScheduleStatus(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B76;
@@ -203,12 +205,12 @@ class VirtualLiveInfoScheduleData
 
     B70:
 
-    B71:
+    B146:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 != 0) goto B110;
-        // cmp w22, #0xa
-        if (ArmCondition.EQ) goto B38;
-        if (w22 == 0) goto B38;
+        if (x20 != 0) goto B110;
+        // cmp w21, #0xa
+        if (ArmCondition.EQ) goto B139;
+        if (w21 == 0) goto B139;
         goto B91;
 
     B75:
@@ -218,24 +220,24 @@ class VirtualLiveInfoScheduleData
     B76:
         UnresolvedCall();
         goto B111;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
+        goto B149;
+        goto B149;
+        goto B149;
+        goto B149;
+        goto B149;
+        goto B149;
+        goto B149;
+        goto B149;
+        goto B149;
+        goto B149;
+        goto B149;
 
-    B88:
+    B149:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B104;
+        if (ArmCondition.NE) goto B152;
         UnresolvedCall();
         UnresolvedCall();
-        goto B71;
+        goto B146;
 
     B90:
 
@@ -260,7 +262,7 @@ class VirtualLiveInfoScheduleData
         CallIndirect(x8);
 
     B99:
-        if (x0 != 0) goto B112;
+        if (x0 != 0) goto B151;
         // cmp w8, #8
         if (ArmCondition.NE) goto B103;
 
@@ -271,12 +273,6 @@ class VirtualLiveInfoScheduleData
 
     B103:
         goto B102;
-
-    B104:
-
-    B105:
-        UnresolvedCall();
-        goto B123;
 
     B106:
         UnresolvedCall();
@@ -298,9 +294,12 @@ class VirtualLiveInfoScheduleData
 
     B111:
 
-    B112:
+    B151:
         UnresolvedCall();
-        goto B105;
+
+    B152:
+        UnresolvedCall();
+        goto B123;
         goto B122;
         goto B122;
         goto B122;

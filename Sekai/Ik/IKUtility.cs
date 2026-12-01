@@ -30,12 +30,12 @@ class IKUtility
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -84,19 +84,19 @@ class IKUtility
 
     B25:
         UnresolvedCall();
-        goto B27;
-        goto B27;
+        goto B32;
+        goto B32;
 
-    B27:
+    B32:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B30;
+        if (ArmCondition.NE) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 == 0) goto B15;
         UnresolvedCall();
 
-    B30:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -154,58 +154,58 @@ class IKUtility
     B13:
         if (x21 == 0) goto B43;
         _ = UnityEngine.SkinnedMeshRenderer.bones;
-        if (w8 == 0) goto B17;
-        if (x23 != 0) goto B21;
-        goto B18;
+        if (w9 == 0) goto B46;
+        if (x1 != 0) goto B50;
+        goto B47;
 
-    B17:
+    B46:
         UnresolvedCall();
-        if (x23 != 0) goto B21;
+        if (x1 != 0) goto B50;
 
-    B18:
-        if (w9 != 0) goto B20;
+    B47:
+        if (w10 != 0) goto B49;
         UnresolvedCall();
 
-    B20:
+    B49:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B50:
         System.Array.Find<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B24;
+        if (w9 == 0) goto B52;
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 != 0) goto B25;
+        if (w0 != 0) goto B53;
         goto B42;
 
-    B24:
+    B52:
         UnresolvedCall();
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B42;
 
-    B25:
+    B53:
         _ = UnityEngine.SkinnedMeshRenderer.bones;
-        if (w8 != 0) goto B27;
+        if (w9 != 0) goto B55;
         UnresolvedCall();
 
-    B27:
-        if (x22 != 0) goto B31;
-        if (w9 != 0) goto B30;
+    B55:
+        if (x1 != 0) goto B59;
+        if (w10 != 0) goto B58;
         UnresolvedCall();
 
-    B30:
+    B58:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B31:
+    B59:
         System.Array.Find<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B34;
+        if (w9 == 0) goto B61;
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 != 0) goto B35;
         goto B42;
 
-    B34:
+    B61:
         UnresolvedCall();
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B42;
@@ -272,7 +272,7 @@ class IKUtility
         UnityEngine.Transform.Find(/* … */);
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B57;
         goto B55;
 
     B7:
@@ -280,7 +280,7 @@ class IKUtility
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B55;
 
-    B8:
+    B57:
         if (x25 == 0) goto B56;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B12;
@@ -296,28 +296,28 @@ class IKUtility
     B13:
         if (x27 == 0) goto B56;
         _ = UnityEngine.SkinnedMeshRenderer.bones;
-        if (w8 == 0) goto B17;
-        if (x28 != 0) goto B21;
-        goto B18;
+        if (w9 == 0) goto B60;
+        if (x1 != 0) goto B31;
+        goto B61;
 
-    B17:
+    B60:
         UnresolvedCall();
-        if (x28 != 0) goto B21;
+        if (x1 != 0) goto B31;
 
-    B18:
-        if (w9 != 0) goto B20;
+    B61:
+        if (w10 != 0) goto B63;
         UnresolvedCall();
 
-    B20:
+    B63:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B31:
         System.Array.Find<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B24;
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 != 0) goto B25;
+        if (w0 != 0) goto B64;
         goto B55;
 
     B24:
@@ -325,39 +325,39 @@ class IKUtility
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B55;
 
-    B25:
+    B64:
         _ = UnityEngine.SkinnedMeshRenderer.bones;
-        if (w8 != 0) goto B27;
+        if (w9 != 0) goto B66;
         UnresolvedCall();
 
-    B27:
-        if (x28 != 0) goto B31;
-        if (w9 != 0) goto B30;
+    B66:
+        if (x1 != 0) goto B70;
+        if (w10 != 0) goto B69;
         UnresolvedCall();
 
-    B30:
+    B69:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B31:
+    B70:
         System.Array.Find<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B34;
+        if (w8 == 0) goto B72;
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 != 0) goto B35;
+        if (w0 != 0) goto B73;
         goto B55;
 
-    B34:
+    B72:
         UnresolvedCall();
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B55;
 
-    B35:
-        if (x8 == 0) goto B56;
+    B73:
+        if (x24 == 0) goto B56;
         _ = UnityEngine.Animations.Rigging.RigBuilder.layers;
         UnresolvedCall();
         CallConstructor<UnityEngine.Animations.Rigging.RigLayer>(/* … */);
-        if (x28 == 0) goto B56;
+        if (x27 == 0) goto B56;
         UnresolvedCall();
         if (x21 == 0) goto B56;
         UnityEngine.Animations.Rigging.RigConstraint<__Il2CppFullySharedGenericStructType, __Il2CppFullySharedGenericStructType, object>.set_weight(/* … */);
@@ -365,31 +365,32 @@ class IKUtility
         _ = UnityEngine.Animations.Rigging.RigConstraint<__Il2CppFullySharedGenericStructType, __Il2CppFullySharedGenericStructType, object>.data;
         _ = UnityEngine.Animations.Rigging.RigConstraint<__Il2CppFullySharedGenericStructType, __Il2CppFullySharedGenericStructType, object>.data;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
 
-    B40:
+    B77:
         UnresolvedCall();
-        if (w8 == 0) goto B45;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B79;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if ((w8 & (1UL << 0)) != 0) goto B43;
+        goto B80;
 
-    B42:
+    B79:
+
+    B80:
+        if ((w8 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
 
-    B43:
+    B81:
         UnresolvedCall();
-        if (w8 == 0) goto B47;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B47;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        goto B48;
-
-    B45:
-        if ((w8 & (1UL << 0)) == 0) goto B42;
-        goto B43;
+        goto B82;
 
     B47:
 
-    B48:
+    B82:
         _ = UnityEngine.Animations.Rigging.RigConstraint<__Il2CppFullySharedGenericStructType, __Il2CppFullySharedGenericStructType, object>.data;
         UnityEngine.Animations.Rigging.MultiAimConstraintData.set_limits(/* … */);
         _ = UnityEngine.Animations.Rigging.RigConstraint<__Il2CppFullySharedGenericStructType, __Il2CppFullySharedGenericStructType, object>.data;
@@ -398,24 +399,24 @@ class IKUtility
         UnityEngine.Animations.Rigging.MultiAimConstraintData.set_constrainedYAxis(/* … */);
         _ = UnityEngine.Animations.Rigging.RigConstraint<__Il2CppFullySharedGenericStructType, __Il2CppFullySharedGenericStructType, object>.data;
         UnityEngine.Animations.Rigging.MultiAimConstraintData.set_constrainedZAxis(/* … */);
-        if (x23 == 0) goto B56;
+        if (x25 == 0) goto B56;
         _ = UnityEngine.GameObject.transform;
         UnresolvedCall();
-        if (w8 != 0) goto B51;
+        if (w8 != 0) goto B84;
         UnresolvedCall();
 
-    B51:
+    B84:
         UnityEngine.Animations.Rigging.WeightedTransformArray.Add(/* … */);
         _ = UnityEngine.Animations.Rigging.RigConstraint<__Il2CppFullySharedGenericStructType, __Il2CppFullySharedGenericStructType, object>.data;
         UnresolvedCall();
         UnityEngine.Animations.Rigging.RigBuilder.Build(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (x25 == 0) goto B56;
+        if (x27 == 0) goto B56;
         _ = UnityEngine.Component.gameObject;
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B56;
+        if (x22 == 0) goto B56;
         _ = UnityEngine.Component.gameObject;
         UnresolvedCall();
         if (x19 == 0) goto B56;

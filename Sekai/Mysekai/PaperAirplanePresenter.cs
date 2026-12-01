@@ -95,16 +95,16 @@ class PaperAirplanePresenter
         if (x0 == 0) goto B14;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B14;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B16;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B16:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B14;
 
     B12:
@@ -112,8 +112,8 @@ class PaperAirplanePresenter
         // cmp w0, #2
         return Result();
 
-    B13:
-        CallIndirect(x8);
+    B17:
+        CallIndirect(x9);
         if (x0 != 0) goto B12;
 
     B14:
@@ -127,7 +127,7 @@ class PaperAirplanePresenter
 
     public UniTask Setup(MysekaiUniqueID uniqueID, UserMysekaiTreasureBox userMysekaiTreasureBox, Transform siteTransform, int siteId)
     {
-        // Async MoveNext: 5828 bytes, 352 blocks, 119 conditional branches.
+        // Async MoveNext: 5804 bytes, 354 blocks, 122 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x2
@@ -154,11 +154,11 @@ class PaperAirplanePresenter
         // Async call: UnityEngine.Physics.Raycast x1
         // Async call: UnityEngine.RaycastHit.get_point x1
         // Async call: UnityEngine.Transform.get_position x6
-        // Generated implementations: 6, 6048 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 6016 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -171,7 +171,7 @@ class PaperAirplanePresenter
 
     private UniTask WaitUpdatePaperComeTime(int siteId, float transportSeconds, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1304 bytes, 87 blocks, 38 conditional branches.
+        // Async MoveNext: 1272 bytes, 84 blocks, 35 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x1
         // Async call: Sekai.Mysekai.PaperAirplanePresenter.IsPlayerOnHarvestSite x1
@@ -179,11 +179,11 @@ class PaperAirplanePresenter
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1316 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1284 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

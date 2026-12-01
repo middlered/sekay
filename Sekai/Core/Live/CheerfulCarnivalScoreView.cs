@@ -28,7 +28,7 @@ class CheerfulCarnivalScoreView
     private static int CalcTotalLiveScore(ref LiveScore[] multiScores)
     {
         if (x8 == 0) goto B11;
-        // cmp w9, #1
+        // cmp w10, #1
         if (ArmCondition.LT) goto B4;
         // cmp x9, #2
         if (ArmCondition.HS) goto B5;
@@ -90,7 +90,7 @@ class CheerfulCarnivalScoreView
         NumberView.Setup(/* … */);
         if (x0 == 0) goto B16;
         NumberView.Setup(/* … */);
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
     B14:
@@ -103,7 +103,7 @@ class CheerfulCarnivalScoreView
 
     private void SafePlayScoreGaugeAnimation(SpriteRenderer selfTeamGauge, Vector2 selfTeamTo, SpriteRenderer oppoentTeamGauge, Vector2 opponentTeamTo)
     {
-        // Generated implementations: 5, 164 bytes total.
+        // Generated implementations: 5, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -127,7 +127,8 @@ class CheerfulCarnivalScoreView
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         UnresolvedCall();
 
@@ -208,7 +209,7 @@ class CheerfulCarnivalScoreView
         if (w8 == 0) goto B5;
 
     B2:
-        if (x8 != 0) goto B6;
+        if (x8 != 0) goto B63;
         goto B45;
 
     B4:
@@ -224,8 +225,8 @@ class CheerfulCarnivalScoreView
         UnresolvedCall();
         if (x8 == 0) goto B45;
 
-    B6:
-        // cmp w9, #1
+    B63:
+        // cmp w10, #1
         if (ArmCondition.LT) goto B9;
         // cmp x9, #2
         if (ArmCondition.HS) goto B10;
@@ -247,7 +248,7 @@ class CheerfulCarnivalScoreView
 
     B15:
         if (x8 == 0) goto B45;
-        // cmp w9, #1
+        // cmp w10, #1
         if (ArmCondition.LT) goto B19;
         // cmp x9, #2
         if (ArmCondition.HS) goto B20;
@@ -303,40 +304,33 @@ class CheerfulCarnivalScoreView
         UnityEngine.SpriteRenderer.set_sprite(/* … */);
         // cmp w20, #1
         if (ArmCondition.LT) goto B61;
-        if (x21 == 0) goto B45;
+        if (x0 == 0) goto B45;
 
-    B43:
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B46;
+    B66:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B68;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         DG.Tweening.TweenExtensions.Kill(/* … */);
-        if (x21 != 0) goto B43;
+        if (x0 != 0) goto B66;
 
     B45:
         UnresolvedCall();
 
-    B46:
+    B68:
         UnresolvedCall();
-        if (w0 == 0) goto B52;
+        if (w0 == 0) goto B72;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B49;
+        if (ArmCondition.LT) goto B69;
         System.Array.Clear(/* … */);
 
-    B49:
-        if (w8 == 0) goto B53;
+    B69:
+        if ((w8 & (1UL << 0)) != 0) goto B71;
 
-    B50:
-        if (x21 != 0) goto B54;
-        goto B45;
-
-    B52:
-        if (w8 != 0) goto B50;
-
-    B53:
+    B70:
         UnresolvedCall();
-        if (x21 == 0) goto B45;
 
-    B54:
+    B71:
+        if (x21 == 0) goto B45;
         UnityEngine.Transform.set_localScale(/* … */);
         DG.Tweening.ShortcutExtensions.DOLocalMoveX(/* … */);
         if (x21 == 0) goto B45;
@@ -359,6 +353,10 @@ class CheerfulCarnivalScoreView
 
     B61:
         return;
+
+    B72:
+        if ((w8 & (1UL << 0)) == 0) goto B70;
+        goto B71;
 
     B62:
         UnresolvedCall();

@@ -11,12 +11,16 @@ class UIPartsLeftTabList
     protected override bool AllowsPublishSelectEvent(UIPartsLeftTabListCellBase.ViewData beforeSelectedData, UIPartsLeftTabListCellBase.ViewData viewData)
     {
         if (x2 == 0) goto B6;
-        _ = UI.UIPartsLeftTabListCellBase.ViewData.HasSubData;
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B16;
+        CallIndirect(x9);
         return Result();
 
-    B10:
-        CallIndirect(x9);
+    B16:
         return Result();
 
     B6:

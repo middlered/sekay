@@ -10,25 +10,23 @@ class LivePlayerController.ItemThrowCalculator
 
     private static Nullable<Vector2> CalcLineIntersection(Vector2 startA, Vector2 endA, Vector2 startB, Vector2 endB)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         // fcmp s3, #0.0
-        if (ArmCondition.NE) goto B5;
-
-    B3:
-
-    B4:
-        return Result();
-
-    B5:
+        if (ArmCondition.EQ) goto B3;
         // fcmp s3, #0.0
         if (ArmCondition.GT) goto B3;
         // fcmp s2, #0.0
         if (ArmCondition.MI) goto B3;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         goto B4;
+
+    B3:
+
+    B4:
+        return Result();
     }
 
     public static Nullable<Vector3> GetSpawnPoint(Vector3 throwPos, Vector3 forward, VirtualLiveStageSettings settings)
@@ -41,12 +39,12 @@ class LivePlayerController.ItemThrowCalculator
     B2:
         if (x19 == 0) goto B9;
         SuperVirtualLive.LivePlayerController.ItemThrowCalculator.CalcLineIntersection(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B5:
+    B13:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         // fcmp s0, s2
         // fcmp s0, s1

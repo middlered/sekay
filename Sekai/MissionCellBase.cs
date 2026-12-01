@@ -19,10 +19,10 @@ class MissionCellBase
 
     protected void SetCompleteLabel(bool isComplete)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MissionCellView.SetCompleteLabel);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -39,10 +39,10 @@ class MissionCellBase
 
     protected void SetProgress(int current, int max)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MissionCellView.SetProgress);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -53,10 +53,10 @@ class MissionCellBase
 
     protected RectTransform get_RewardThumbnailRoot()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -27,10 +27,10 @@ class MysekaiGateSendInvitationSubWindowDialog
         if (x1 == 0) goto B6;
         _ = PointerGestureData.IsFlickTop;
         if (w0 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -46,7 +46,7 @@ class MysekaiGateSendInvitationSubWindowDialog
 
     private UniTask PlaySendAsync()
     {
-        // Async MoveNext: 1920 bytes, 108 blocks, 40 conditional branches.
+        // Async MoveNext: 1884 bytes, 105 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x2
@@ -54,11 +54,11 @@ class MysekaiGateSendInvitationSubWindowDialog
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.Mysekai.MysekaiGateUtility.ShowSendInvitationCompletedDialog x1
         // Async call: Sekai.SoundManager.PlaySE x1
-        // Generated implementations: 2, 1932 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1896 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -124,7 +124,7 @@ class MysekaiGateSendInvitationSubWindowDialog
 
     B8:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B19;
 
     B9:
         return;
@@ -137,12 +137,12 @@ class MysekaiGateSendInvitationSubWindowDialog
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
 
-    B12:
+    B19:
         CharacterUtility.GetCharacterUnitType(/* … */);
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B14:
+    B21:
         UnitUtility.GetImageRuleName(/* … */);
         System.String.Format(/* … */);
         if (w8 != 0) goto B16;

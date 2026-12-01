@@ -51,17 +51,17 @@ class ScreenLayerColorfulWishList
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B18;
-        if (x22 == 0) goto B19;
+        if (w8 == 0) goto B29;
+        if (x1 == 0) goto B19;
 
-    B16:
+    B28:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 != 0) goto B22;
         goto B26;
 
-    B18:
+    B29:
         UnresolvedCall();
-        if (x22 != 0) goto B16;
+        if (x1 != 0) goto B28;
 
     B19:
         if (w9 != 0) goto B21;
@@ -124,7 +124,7 @@ class ScreenLayerColorfulWishList
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x22 == 0) goto B14;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -213,7 +213,7 @@ class ScreenLayerColorfulWishList
 
     public void OnClickConfirmButton()
     {
-        // Generated implementations: 5, 700 bytes total.
+        // Generated implementations: 5, 688 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -275,14 +275,14 @@ class ScreenLayerColorfulWishList
         if (x0 == 0) goto B37;
         // cmp w8, #1
         if (ArmCondition.LT) goto B24;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B21:
+    B38:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B37;
+        if (x22 == 0) goto B37;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B37;
         ColorfulSelectNormalMemberConfirmDialog.Setup(/* … */);
@@ -291,24 +291,24 @@ class ScreenLayerColorfulWishList
     B24:
         if (x0 == 0) goto B37;
         GachaColorfulWishListSelect.GetNoFixedDetailList(/* … */);
-        if (w8 == 0) goto B28;
-        if (x21 != 0) goto B32;
-        goto B29;
+        if (w8 == 0) goto B40;
+        if (x1 != 0) goto B43;
+        goto B41;
 
-    B28:
+    B40:
         UnresolvedCall();
-        if (x21 != 0) goto B32;
+        if (x1 != 0) goto B43;
 
-    B29:
-        if (w9 != 0) goto B31;
+    B41:
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B31:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B32:
+    B43:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B37;
@@ -353,7 +353,7 @@ class ScreenLayerColorfulWishList
         if (x8 == 0) goto B7;
         _ = GachaColorfulWishListCell.IsLocked;
         if ((w0 & (1UL << 0)) != 0) goto B7;
-        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         if (x0 == 0) goto B28;
         GachaColorfulWishListSelect.GetSelectedCardCellType(/* … */);
         // cmp w0, #8
@@ -385,7 +385,6 @@ class ScreenLayerColorfulWishList
     B25:
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
-        // cmp w9, #0
         GachaColorfulWishList.SetSelectedSymbol(/* … */);
         TailCall(Sekai.ScreenLayerColorfulWishList.ChangeCanSelectStatus);
 
@@ -434,7 +433,7 @@ class ScreenLayerColorfulWishList
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 3, 524 bytes total.
+        // Generated implementations: 3, 520 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -497,11 +496,11 @@ class ScreenLayerColorfulWishList
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B11;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        goto B12;
+        goto B74;
 
     B11:
 
-    B12:
+    B74:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -511,19 +510,19 @@ class ScreenLayerColorfulWishList
         if (x0 == 0) goto B48;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
-    B15:
+    B77:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B35;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x25 == 0) goto B43;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B78:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -534,10 +533,10 @@ class ScreenLayerColorfulWishList
         UnresolvedCall();
         UnresolvedCall();
         if (x1 == 0) goto B44;
-        if (w8 == 0) goto B15;
-        if (x20 == 0) goto B46;
+        if ((w8 & (1UL << 0)) == 0) goto B77;
+        if (x20 == 0) goto B45;
         UnresolvedCall();
-        if (x23 == 0) goto B45;
+        if (x28 == 0) goto B46;
         // cmp w8, #1
         if (ArmCondition.LT) goto B28;
         UnresolvedCall();
@@ -547,17 +546,17 @@ class ScreenLayerColorfulWishList
     B28:
         if (x8 == 0) goto B47;
         // cmp w8, #4
-        if (ArmCondition.NE) goto B15;
+        if (ArmCondition.NE) goto B77;
         if (x8 == 0) goto B49;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B15;
-        if (x8 == 0) goto B50;
+        if ((w0 & (1UL << 0)) != 0) goto B77;
+        if (x8 == 0) goto B51;
         CallConstructor<System.Collections.Generic.KeyValuePair<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B51;
+        if (x24 == 0) goto B50;
         UnresolvedCall();
-        goto B15;
+        goto B77;
 
     B35:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -626,37 +625,37 @@ class ScreenLayerColorfulWishList
         UnresolvedCall();
 
     B52:
-        goto B60;
-        goto B60;
-        goto B68;
-        goto B60;
-        goto B60;
-        goto B68;
-        goto B68;
-        goto B68;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B83;
+        goto B84;
+        goto B84;
+        goto B84;
+        goto B84;
+        goto B84;
 
-    B60:
+    B83:
         goto B69;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
+        goto B84;
+        goto B84;
+        goto B84;
+        goto B84;
+        goto B84;
+        goto B84;
 
-    B68:
+    B84:
 
     B69:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B72;
+        if (ArmCondition.NE) goto B87;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B36;
         UnresolvedCall();
 
-    B72:
+    B87:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -760,7 +759,7 @@ class ScreenLayerColorfulWishList
 
     private void RandomSelect(GachaDetailWishType wishType)
     {
-        // Generated implementations: 7, 312 bytes total.
+        // Generated implementations: 7, 304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -798,19 +797,19 @@ class ScreenLayerColorfulWishList
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B7;
-        if (x22 != 0) goto B11;
-        goto B8;
+        if (w8 == 0) goto B134;
+        if (x21 != 0) goto B11;
+        goto B135;
 
-    B7:
+    B134:
         UnresolvedCall();
-        if (x22 != 0) goto B11;
+        if (x21 != 0) goto B11;
 
-    B8:
-        if (w9 != 0) goto B10;
+    B135:
+        if (w9 != 0) goto B136;
         UnresolvedCall();
 
-    B10:
+    B136:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -916,12 +915,12 @@ class ScreenLayerColorfulWishList
         if ((w0 & (1UL << 0)) == 0) goto B63;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B53;
+        if ((w9 & (1UL << 0)) != 0) goto B137;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B54;
         goto B55;
 
-    B53:
+    B137:
         if ((w9 & (1UL << 0)) != 0) goto B55;
 
     B54:
@@ -957,12 +956,12 @@ class ScreenLayerColorfulWishList
         if ((w0 & (1UL << 0)) == 0) goto B42;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B70;
+        if ((w9 & (1UL << 0)) != 0) goto B138;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B71;
         goto B72;
 
-    B70:
+    B138:
         if ((w9 & (1UL << 0)) != 0) goto B72;
 
     B71:

@@ -151,9 +151,9 @@ class OutGameBackgroundPlayer
         // cmp w0, #0x34
         if (ArmCondition.LE) goto B13;
         // cmp w0, #0x4b
-        if (ArmCondition.EQ) goto B22;
-        // cmp w0, #0x7a
         if (ArmCondition.EQ) goto B25;
+        // cmp w0, #0x7a
+        if (ArmCondition.EQ) goto B22;
         // cmp w0, #0xfb
         if (ArmCondition.NE) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -195,12 +195,13 @@ class OutGameBackgroundPlayer
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B28:
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B30:
+    B39:
         UnresolvedCall();
-        if (w8 == 0) goto B37;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B37;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (w8 != 0) goto B33;
         UnresolvedCall();

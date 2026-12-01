@@ -37,27 +37,27 @@ class GestureLayer
 
     private void BeginGesture(GestureType gesture)
     {
-        if (w1 == 0) goto B2;
+        if (w1 == 0) goto B8;
         // cmp w8, w1
         if (ArmCondition.NE) goto B3;
 
-    B2:
+    B8:
         return;
 
     B3:
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B10;
         Mysekai.GestureLayer.OnGestureCancel(/* … */);
 
-    B5:
+    B10:
         TailCall(Sekai.Mysekai.GestureLayer.OnGestureBegan);
     }
 
     private void CanselGesture()
     {
-        if (w8 == 0) goto B2;
+        if (w8 == 0) goto B5;
         Mysekai.GestureLayer.OnGestureCancel(/* … */);
 
-    B2:
+    B5:
         return;
     }
 
@@ -114,32 +114,22 @@ class GestureLayer
         if (x8 == 0) goto B35;
         if (x21 == 0) goto B35;
         // cmp w8, #0x20
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B40;
         // cmp w8, #0x40
         if (ArmCondition.NE) goto B21;
-        if (w8 == 0) goto B15;
-        if (w8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B49;
+        if (w9 == 0) goto B50;
 
-    B13:
-        goto B18;
+    B38:
+        if ((w8 & (1UL << 0)) == 0) goto B51;
 
-    B14:
+    B11:
+        if (w8 == 0) goto B52;
+
+    B39:
         goto B21;
 
-    B15:
-        UnresolvedCall();
-        if (w8 != 0) goto B13;
-
-    B16:
-        UnresolvedCall();
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        if (w8 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
+    B40:
 
     B21:
         if (x0 == 0) goto B35;
@@ -149,26 +139,51 @@ class GestureLayer
         if (ArmCondition.NE) goto B34;
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B35;
-        if (w8 != 0) goto B27;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B45;
+        if (w9 == 0) goto B46;
 
-    B27:
-        if (w8 == 0) goto B29;
-        goto B31;
+    B43:
+        if ((w8 & (1UL << 0)) == 0) goto B47;
 
-    B29:
-        UnresolvedCall();
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        if (w8 != 0) goto B33;
-        UnresolvedCall();
+    B44:
+        if (w8 == 0) goto B48;
 
     B33:
 
     B34:
         return Result();
+
+    B45:
+        UnresolvedCall();
+        if (w9 != 0) goto B43;
+
+    B46:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+
+    B47:
+        UnresolvedCall();
+        if (w8 != 0) goto B33;
+
+    B48:
+        UnresolvedCall();
+        goto B33;
+
+    B49:
+        UnresolvedCall();
+        if (w9 != 0) goto B38;
+
+    B50:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+
+    B51:
+        UnresolvedCall();
+        if (w8 != 0) goto B39;
+
+    B52:
+        UnresolvedCall();
+        goto B39;
 
     B35:
         UnresolvedCall();
@@ -191,6 +206,11 @@ class GestureLayer
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B6;
 
+    B37:
+
+    B38:
+        if (w8 == 0) goto B17;
+
     B5:
         // fcmp s0, s1
         if (ArmCondition.GT) goto B22;
@@ -198,12 +218,12 @@ class GestureLayer
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -213,13 +233,9 @@ class GestureLayer
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B29;
-        if (w8 == 0) goto B16;
-        if (w8 != 0) goto B5;
-        goto B17;
-
-    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        goto B37;
 
     B17:
         UnresolvedCall();
@@ -295,21 +311,25 @@ class GestureLayer
         System.Linq.Enumerable.ElementAtOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x22 == 0) goto B53;
         if (x20 == 0) goto B53;
-        if (w8 == 0) goto B30;
-        if (w8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
 
     B8:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B11;
-        if (w8 != 0) goto B15;
-        goto B14;
+        if (ArmCondition.LE) goto B58;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        goto B15;
 
-    B11:
-        if (w8 != 0) goto B13;
+    B58:
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
 
-    B13:
-        if (w8 != 0) goto B15;
+    B59:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
 
     B14:
         UnresolvedCall();
@@ -320,47 +340,40 @@ class GestureLayer
 
     B17:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B19;
+        if (ArmCondition.LE) goto B60;
         goto B22;
 
-    B19:
-        if (w8 != 0) goto B21;
+    B60:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
 
     B22:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B27;
-        if (w8 == 0) goto B51;
-        if (w8 == 0) goto B52;
+        if (ArmCondition.LE) goto B65;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
+        UnresolvedCall();
+
+    B63:
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
 
     B25:
         // fcmp s0, s1
         if (ArmCondition.GT) goto B50;
 
-    B27:
-        if (w8 == 0) goto B32;
-        if (w8 == 0) goto B33;
+    B65:
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+        UnresolvedCall();
 
-    B29:
+    B28:
+        if (w8 == 0) goto B67;
         goto B35;
 
-    B30:
+    B67:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B31:
-        UnresolvedCall();
-        goto B8;
-
-    B32:
-        UnresolvedCall();
-        if (w8 != 0) goto B29;
-
-    B33:
-        UnresolvedCall();
-        if (w8 != 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
     B35:
@@ -380,10 +393,14 @@ class GestureLayer
         if (ArmCondition.NE) goto B46;
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B53;
-        if (w8 == 0) goto B48;
-        if (w8 == 0) goto B49;
+        if ((w8 & (1UL << 0)) != 0) goto B70;
+        UnresolvedCall();
 
-    B44:
+    B70:
+        if (w8 != 0) goto B72;
+        UnresolvedCall();
+
+    B72:
         // fcmp s0, s1
         if (ArmCondition.LE) goto B46;
         goto B47;
@@ -393,24 +410,8 @@ class GestureLayer
     B47:
         return Result();
 
-    B48:
-        UnresolvedCall();
-        if (w8 != 0) goto B44;
-
-    B49:
-        UnresolvedCall();
-        goto B44;
-
     B50:
         goto B47;
-
-    B51:
-        UnresolvedCall();
-        if (w8 != 0) goto B25;
-
-    B52:
-        UnresolvedCall();
-        goto B25;
 
     B53:
         UnresolvedCall();
@@ -430,6 +431,11 @@ class GestureLayer
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B5;
 
+    B41:
+
+    B42:
+        if (w8 == 0) goto B16;
+
     B4:
         // fcmp s0, s1
         if (ArmCondition.GT) goto B29;
@@ -437,12 +443,12 @@ class GestureLayer
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -452,13 +458,9 @@ class GestureLayer
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B32;
-        if (w8 == 0) goto B15;
-        if (w8 != 0) goto B4;
-        goto B16;
-
-    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        goto B41;
 
     B16:
         UnresolvedCall();
@@ -469,9 +471,9 @@ class GestureLayer
 
     B18:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B31;
+        if (ArmCondition.EQ) goto B48;
         // cmp w8, #0x80
-        if (ArmCondition.EQ) goto B31;
+        if (ArmCondition.EQ) goto B48;
         if (x8 == 0) goto B33;
         // cmp w9, #0
         // ccmp w9, #1, #0, ne
@@ -482,19 +484,19 @@ class GestureLayer
         if (x9 == 0) goto B33;
         // cmp w10, w11
         if (ArmCondition.HS) goto B34;
-        // cmp w8, w20
-        if (ArmCondition.NE) goto B31;
+        // cmp w8, w0
+        if (ArmCondition.NE) goto B48;
         _ = UnityEngine.Time.realtimeSinceStartup;
         // fcmp s0, s2
-        if (ArmCondition.PL) goto B31;
-        goto B31;
+        if (ArmCondition.PL) goto B48;
+        goto B48;
 
     B29:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B30:
 
-    B31:
+    B48:
         return Result();
 
     B32:
@@ -531,17 +533,17 @@ class GestureLayer
 
     private void EndGesture()
     {
-        if (w8 == 0) goto B2;
+        if (w8 == 0) goto B5;
         Mysekai.GestureLayer.OnGestureEnd(/* … */);
         _ = UnityEngine.Time.realtimeSinceStartup;
 
-    B2:
+    B5:
         return;
     }
 
     private TouchData GetTrackingTouchData(int id)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -588,16 +590,16 @@ class GestureLayer
         return;
 
     B6:
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B13;
         Mysekai.GestureLayer.OnGestureCancel(/* … */);
 
-    B8:
+    B13:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B10:
+    B14:
         if (x0 == 0) goto B12;
         TailCall(Unresolved);
 
@@ -664,12 +666,12 @@ class GestureLayer
 
     private void OnGestureBegan()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         Mysekai.GestureLayer.CreateGestureData(/* … */);
         if (x0 == 0) goto B20;
         // cmp w8, #0x10
@@ -720,12 +722,12 @@ class GestureLayer
 
     private void OnGestureCancel()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         Mysekai.GestureLayer.CreateGestureData(/* … */);
         if (x0 == 0) goto B13;
         // cmp w8, #0x20
@@ -756,16 +758,16 @@ class GestureLayer
 
     private void OnGestureEnd()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         Mysekai.GestureLayer.CreateGestureData(/* … */);
         if (x0 == 0) goto B19;
         // cmp w8, #0x10
-        if (ArmCondition.LE) goto B8;
+        if (ArmCondition.LE) goto B23;
         // cmp w8, #0x20
         if (ArmCondition.EQ) goto B14;
         // cmp w8, #0x40
@@ -776,20 +778,29 @@ class GestureLayer
     B7:
         return;
 
-    B8:
-        // cmp w8, #0xf
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
-
-    B10:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B19;
-        goto B17;
+    B23:
+        // cmp w8, #3
+        if (ArmCondition.GT) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B10;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B7;
 
     B12:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+
+    B26:
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B10;
+        // cmp w8, #0x10
+        if (ArmCondition.NE) goto B7;
+
+    B10:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B19;
+        goto B17;
 
     B14:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
@@ -809,11 +820,11 @@ class GestureLayer
 
     private void OnGestureMoved()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         Mysekai.GestureLayer.CreateGestureData(/* … */);
         if (x0 == 0) goto B12;
         // cmp w8, #0x40
@@ -851,7 +862,7 @@ class GestureLayer
         if (w0 == 0) goto B22;
         if (x20 == 0) goto B23;
         Mysekai.GestureLayer.GetTrackingTouchData(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B24;
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
@@ -860,19 +871,19 @@ class GestureLayer
         UnresolvedCall();
         if (w0 == 0) goto B11;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B12;
+        if (ArmCondition.LT) goto B24;
         System.Array.Clear(/* … */);
-        goto B12;
+        goto B24;
 
     B11:
 
-    B12:
+    B24:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B14:
+    B25:
         if (x0 == 0) goto B23;
         UnresolvedCall();
         Mysekai.GestureLayer.DetectTapGesture(/* … */);
@@ -898,10 +909,10 @@ class GestureLayer
 
     public void OnPointerUp(PointerEventData eventData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.Mysekai.GestureLayer.OnPointerUpInternal);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

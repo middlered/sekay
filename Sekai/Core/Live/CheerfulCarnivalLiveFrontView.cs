@@ -10,7 +10,7 @@ class CheerfulCarnivalLiveFrontView
 
     private static Vector2 CalcSafeAreaOffset(float screenWidth, float screenHeight, Rect safeArea, float cameraSize)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -25,10 +25,10 @@ class CheerfulCarnivalLiveFrontView
 
     public override void CreateNotePool(Dictionary<ValueTuple<NoteCategory, NoteType>, int> notePoolCount)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Live.NotesViewManager.CreateNotePool);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -52,16 +52,16 @@ class CheerfulCarnivalLiveFrontView
 
     public override void EndMultiLiveFeverMode()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Core.Live.MultiFeverView.EndFeverMode);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
     private void FadeIn()
     {
-        // Generated implementations: 10, 548 bytes total.
+        // Generated implementations: 10, 448 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -90,10 +90,10 @@ class CheerfulCarnivalLiveFrontView
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOSetter<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B4:
+    B15:
         DG.Tweening.DOTween.To(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
@@ -111,37 +111,37 @@ class CheerfulCarnivalLiveFrontView
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B6:
-        if (x20 == 0) goto B14;
+    B17:
+        if (x0 == 0) goto B5;
         SoundManager.PlayIngameSE(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B5;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
         DG.Tweening.ShortcutExtensions.DOLocalMove(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B5;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B13:
+    B24:
         DG.Tweening.ShortcutExtensions.DOLocalMove(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         TailCall(DG.Tweening.DOVirtual.DelayedCall);
 
-    B14:
+    B5:
         UnresolvedCall();
     }
 
     private void FadeOut()
     {
-        // Generated implementations: 1, 76 bytes total.
+        // Generated implementations: 1, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -214,7 +214,8 @@ class CheerfulCarnivalLiveFrontView
 
     private void LateUpdate()
     {
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         _ = Scripts.Live.CutIn.CutInTransition.Instance;
         if (x0 == 0) goto B4;
         TailCall(Sekai.Scripts.Live.CutIn.CutInTransition.ApplyMaterialProperty);
@@ -228,7 +229,7 @@ class CheerfulCarnivalLiveFrontView
 
     public override void MusicStart(float time)
     {
-        // Generated implementations: 12, 2168 bytes total.
+        // Generated implementations: 12, 2012 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -258,11 +259,11 @@ class CheerfulCarnivalLiveFrontView
         // cmp w8, #1
         if (ArmCondition.NE) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
-        if (x19 == 0) goto B8;
+    B11:
+        if (x0 == 0) goto B8;
         TailCall(Sekai.SoundManager.PlayIngameVoiceOneShot);
 
     B7:
@@ -324,10 +325,10 @@ class CheerfulCarnivalLiveFrontView
 
     public override void Result(LiveResultAnimationType animationType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Live.LiveResultView.Execute);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -360,7 +361,7 @@ class CheerfulCarnivalLiveFrontView
         Core.Live.LiveViewBase.Setup(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B138;
-        if (x28 == 0) goto B138;
+        if (x26 == 0) goto B138;
         // cmp w11, w10
         if (ArmCondition.LO) goto B138;
         // cmp x9, x8
@@ -377,7 +378,7 @@ class CheerfulCarnivalLiveFrontView
         Core.Live.MultiScoreView.Setup(/* … */);
         if (x0 == 0) goto B138;
         Live.SkillView.Setup(/* … */);
-        if (x27 == 0) goto B138;
+        if (x25 == 0) goto B138;
         if (x8 == 0) goto B138;
         if (x0 == 0) goto B138;
         ComboView.Setup(/* … */);
@@ -397,7 +398,7 @@ class CheerfulCarnivalLiveFrontView
         _ = UnityEngine.Component.transform;
         _ = UnityEngine.Screen.width;
         _ = UnityEngine.Screen.height;
-        if (x24 == 0) goto B138;
+        if (x23 == 0) goto B138;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B138;
         _ = UnityEngine.Renderer.material;
@@ -413,11 +414,11 @@ class CheerfulCarnivalLiveFrontView
         if (x0 == 0) goto B138;
         _ = CameraSizeUpdater.OrthographicSize;
         if (x21 == 0) goto B138;
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B169;
         UnresolvedCall();
 
-    B30:
-        if (x24 == 0) goto B138;
+    B169:
+        if (x22 == 0) goto B138;
         UnityEngine.SpriteRenderer.set_size(/* … */);
         if (x0 == 0) goto B138;
         UnityEngine.Renderer.set_enabled(/* … */);
@@ -426,26 +427,6 @@ class CheerfulCarnivalLiveFrontView
         UnresolvedCall();
         if (x0 == 0) goto B138;
         Live.NotesViewManager.Setup(/* … */);
-        if (x0 == 0) goto B138;
-        _ = Multiplay.MultiLivePartyInfo.MemberCount;
-        UnresolvedCall();
-        if (x0 == 0) goto B138;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B41;
-
-    B37:
-        if (x8 == 0) goto B138;
-        if (x8 == 0) goto B138;
-        // cmp x25, x9
-        if (ArmCondition.HS) goto B139;
-        UnresolvedCall();
-        UnresolvedCall();
-        // cmp x25, x8
-        if (ArmCondition.LT) goto B37;
-
-    B41:
-        if (x0 == 0) goto B138;
-        Core.Live.MultiThumbnailViewGroup.Setup(/* … */);
         if (x0 == 0) goto B138;
         _ = Multiplay.MultiLivePartyInfo.MemberCount;
         UnresolvedCall();
@@ -466,6 +447,26 @@ class CheerfulCarnivalLiveFrontView
     B50:
         if (x0 == 0) goto B138;
         Core.Live.MultiThumbnailViewGroup.Setup(/* … */);
+        if (x0 == 0) goto B138;
+        _ = Multiplay.MultiLivePartyInfo.MemberCount;
+        UnresolvedCall();
+        if (x0 == 0) goto B138;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B179;
+
+    B175:
+        if (x8 == 0) goto B138;
+        if (x8 == 0) goto B138;
+        // cmp x20, x9
+        if (ArmCondition.HS) goto B139;
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x20, x8
+        if (ArmCondition.LT) goto B175;
+
+    B179:
+        if (x0 == 0) goto B138;
+        Core.Live.MultiThumbnailViewGroup.Setup(/* … */);
         EventUtility.TryGetCheerfulCarnivalOwnTeamInSession(/* … */);
         if (w0 == 0) goto B55;
         if (x8 == 0) goto B138;
@@ -478,14 +479,14 @@ class CheerfulCarnivalLiveFrontView
         if (x0 == 0) goto B138;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x20 == 0) goto B138;
-        if (w8 != 0) goto B60;
+        if ((w8 & (1UL << 0)) != 0) goto B182;
         UnresolvedCall();
 
-    B60:
+    B182:
         if (x0 == 0) goto B138;
         CallIndirect(x9);
         if (w0 == 0) goto B67;
-        if (w8 != 0) goto B64;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
 
     B64:
@@ -506,33 +507,30 @@ class CheerfulCarnivalLiveFrontView
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.LT) goto B95;
+        if (ArmCondition.LT) goto B197;
         goto B76;
 
-    B74:
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-
-    B149:
-        // cmp w26, w8
-        if (ArmCondition.GE) goto B95;
+    B186:
+        // cmp w25, w8
+        if (ArmCondition.GE) goto B197;
 
     B76:
         if (x0 == 0) goto B138;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B138;
         _ = UnityEngine.Transform.parent;
-        if (w8 == 0) goto B81;
+        if (w9 == 0) goto B189;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B150;
-        goto B152;
+        if (w0 != 0) goto B190;
+        goto B193;
 
-    B81:
+    B189:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B152;
+        if (w0 == 0) goto B193;
 
-    B150:
-        // cmp w26, w8
+    B190:
+        // cmp w25, w8
         if (ArmCondition.HS) goto B139;
         if (x0 == 0) goto B138;
         _ = UnityEngine.Component.transform;
@@ -541,50 +539,31 @@ class CheerfulCarnivalLiveFrontView
         if (x0 == 0) goto B138;
         _ = UnityEngine.Object.name;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B149;
-        // cmp w26, w8
+        if ((w0 & (1UL << 0)) != 0) goto B186;
+        // cmp w25, w8
         if (ArmCondition.HS) goto B139;
         if (x0 == 0) goto B138;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B138;
         _ = UnityEngine.Object.name;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B149;
+        if ((w0 & (1UL << 0)) != 0) goto B186;
 
-    B152:
-        // cmp w26, w8
+    B193:
+        // cmp w25, w8
         if (ArmCondition.HS) goto B139;
-        if (x24 == 0) goto B138;
+        if (x23 == 0) goto B138;
         _ = UnityEngine.SpriteRenderer.color;
-        if (x25 != 0) goto B74;
-        goto B138;
+        if (x24 == 0) goto B138;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B186;
 
-    B95:
+    B197:
         Core.Live.CheerfulCarnivalLiveFrontView.UpdateSpriteAlpha(/* … */);
-        if (x20 == 0) goto B138;
-        if (x8 == 0) goto B138;
-
-    B155:
-        // cmp x21, x9
-        if (ArmCondition.GE) goto B102;
         if (x0 == 0) goto B138;
-        Core.Live.MultiThumbnailView.SetAlphaToAllView(/* … */);
-        if (x8 != 0) goto B155;
-        goto B138;
-
-    B102:
-        if (x20 == 0) goto B138;
-        if (x8 == 0) goto B138;
-
-    B156:
-        // cmp x21, x9
-        if (ArmCondition.GE) goto B109;
+        Core.Live.MultiThumbnailViewGroup.set_ThumbnailGroupColor(/* … */);
         if (x0 == 0) goto B138;
-        Core.Live.MultiThumbnailView.SetAlphaToAllView(/* … */);
-        if (x8 != 0) goto B156;
-        goto B138;
-
-    B109:
+        Core.Live.MultiThumbnailViewGroup.set_ThumbnailGroupColor(/* … */);
         if (x0 == 0) goto B138;
         _ = UnityEngine.Component.transform;
         DG.Tweening.ShortcutExtensions.DOLocalMoveX(/* … */);
@@ -595,43 +574,12 @@ class CheerfulCarnivalLiveFrontView
         TeamInfoView.set_Alpha(/* … */);
         if (x0 == 0) goto B138;
         TeamInfoView.set_Alpha(/* … */);
-        if (x20 == 0) goto B138;
-        if (x8 == 0) goto B138;
-
-    B157:
-        // cmp x21, x9
-        if (ArmCondition.GE) goto B120;
         if (x0 == 0) goto B138;
-        Core.Live.MultiThumbnailView.SetAlphaToAllView(/* … */);
-        if (x8 != 0) goto B157;
-        goto B138;
-
-    B120:
-        if (x20 == 0) goto B138;
-        if (x8 == 0) goto B138;
-
-    B158:
-        // cmp x21, x9
-        if (ArmCondition.GE) goto B127;
+        Core.Live.MultiThumbnailViewGroup.set_ThumbnailGroupColor(/* … */);
         if (x0 == 0) goto B138;
-        Core.Live.MultiThumbnailView.SetAlphaToAllView(/* … */);
-        if (x8 != 0) goto B158;
-        goto B138;
-
-    B127:
-        if (x20 == 0) goto B138;
-        if (x8 == 0) goto B138;
-
-    B159:
-        // cmp x21, x9
-        if (ArmCondition.GE) goto B135;
-        if (x8 == 0) goto B138;
+        Core.Live.MultiThumbnailViewGroup.set_ThumbnailGroupColor(/* … */);
         if (x0 == 0) goto B138;
-        UnityEngine.SpriteRenderer.set_color(/* … */);
-        if (x8 != 0) goto B159;
-        goto B138;
-
-    B135:
+        Core.Live.MultiThumbnailViewGroup.SetYouIconColor(/* … */);
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -672,10 +620,10 @@ class CheerfulCarnivalLiveFrontView
         if (x0 == 0) goto B27;
         TapEffectView.Setup(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B7:
+    B32:
         System.Type.GetTypeFromHandle(/* … */);
         if (x20 == 0) goto B27;
         if (x0 == 0) goto B10;
@@ -705,10 +653,10 @@ class CheerfulCarnivalLiveFrontView
         UnityEngine.Transform.set_position(/* … */);
         if (x20 == 0) goto B27;
         _ = UnityEngine.Camera.fieldOfView;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B21:
+    B35:
         Core.SekaiCameraAspect.CalculateVerticalFov(/* … */);
         UnityEngine.Camera.set_fieldOfView(/* … */);
         if (w8 != 0) goto B23;
@@ -764,10 +712,10 @@ class CheerfulCarnivalLiveFrontView
 
     public override void StartMultiLiveFeverCharge()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B6;
         TailCall(Sekai.Core.Live.MultiFeverView.StartProgress);
 
-    B2:
+    B6:
         UnresolvedCall();
     }
 
@@ -775,41 +723,21 @@ class CheerfulCarnivalLiveFrontView
     {
         if (x0 == 0) goto B14;
         Core.Live.MultiFeverView.StartFeverMode(/* … */);
-        if (x20 == 0) goto B14;
-        if (x8 == 0) goto B14;
-
-    B4:
-        // cmp x21, x9
-        if (ArmCondition.GE) goto B8;
         if (x0 == 0) goto B14;
-        Core.Live.MultiThumbnailView.StartMultiLiveFeverTime(/* … */);
-        if (x8 != 0) goto B4;
-        goto B14;
-
-    B8:
-        if (x19 == 0) goto B14;
-        if (x8 == 0) goto B14;
-
-    B11:
-        // cmp x20, x9
-        if (ArmCondition.GE) goto B15;
+        Core.Live.MultiThumbnailViewGroup.StartFeverTime(/* … */);
         if (x0 == 0) goto B14;
-        Core.Live.MultiThumbnailView.StartMultiLiveFeverTime(/* … */);
-        if (x8 != 0) goto B11;
+        TailCall(Sekai.Core.Live.MultiThumbnailViewGroup.StartFeverTime);
 
     B14:
         UnresolvedCall();
-
-    B15:
-        return;
     }
 
     public override void Unpicked(int lane, ref LiveTouch touch)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.TapEffectView.Unpicked);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -874,10 +802,10 @@ class CheerfulCarnivalLiveFrontView
 
     public override void UpdateMultiLiveFeverCharge(float progress, FeverMode mode)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B7;
         TailCall(Sekai.Core.Live.MultiFeverView.UpdateProgress);
 
-    B2:
+    B7:
         UnresolvedCall();
     }
 
@@ -902,35 +830,21 @@ class CheerfulCarnivalLiveFrontView
         if (ArmCondition.LS) goto B22;
         if (x0 == 0) goto B21;
         Core.Live.MultiCutinManager.PlayOutstanding(/* … */);
-        if (x8 == 0) goto B21;
-        if (x8 == 0) goto B21;
-        // cmp w20, w9
-        if (ArmCondition.GE) goto B31;
-        if (ArmCondition.HS) goto B22;
         if (x0 == 0) goto B21;
-        Core.Live.MultiThumbnailView.PlayPraiseAction(/* … */);
-        goto B31;
+        Core.Live.MultiThumbnailViewGroup.PlayPraiseAction(/* … */);
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B33;
+        return;
 
     B10:
         if (x8 == 0) goto B21;
         if (x8 == 0) goto B21;
         // cmp w9, w1
         if (ArmCondition.LS) goto B22;
-        if (x9 == 0) goto B21;
-        if (x9 == 0) goto B21;
-        // cmp w8, w10
-        if (ArmCondition.GE) goto B31;
-        // cmp w8, w10
-        if (ArmCondition.HS) goto B22;
         if (x0 == 0) goto B21;
         // cmp x9, x8
         if (ArmCondition.NE) goto B33;
-        TailCall(Sekai.Core.Live.MultiThumbnailView.PlayPraiseAction);
-
-    B31:
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B33;
-        return;
+        TailCall(Sekai.Core.Live.MultiThumbnailViewGroup.PlayPraiseAction);
 
     B21:
         UnresolvedCall();
@@ -944,54 +858,10 @@ class CheerfulCarnivalLiveFrontView
 
     public override void UpdateMultiTeamLiveScore(LiveScore[] ownScores, LiveScore[] opponentScores, ScoreRank rank, int addScore)
     {
-        if (x25 == 0) goto B24;
-        if (x8 == 0) goto B24;
-        if (x1 == 0) goto B10;
-        goto B6;
-
-    B4:
-        Core.Live.MultiThumbnailView.UpdateScore(/* … */);
-
-    B5:
-        if (x8 == 0) goto B24;
-
-    B6:
-        // cmp x26, x9
-        if (ArmCondition.GE) goto B11;
-        // cmp x26, x9
-        if (ArmCondition.GE) goto B5;
-        if (x0 != 0) goto B4;
-        goto B24;
-
-    B10:
-        // cmp w8, #0
-        if (ArmCondition.GT) goto B24;
-
-    B11:
-        if (x24 == 0) goto B24;
-        if (x8 == 0) goto B24;
-        if (x22 == 0) goto B21;
-        goto B17;
-
-    B15:
-        Core.Live.MultiThumbnailView.UpdateScore(/* … */);
-
-    B16:
-        if (x8 == 0) goto B24;
-
-    B17:
-        // cmp x25, x9
-        if (ArmCondition.GE) goto B22;
-        // cmp x25, x9
-        if (ArmCondition.GE) goto B16;
-        if (x0 != 0) goto B15;
-        goto B24;
-
-    B21:
-        // cmp w8, #0
-        if (ArmCondition.GT) goto B24;
-
-    B22:
+        if (x0 == 0) goto B24;
+        Core.Live.MultiThumbnailViewGroup.UpdateScore(/* … */);
+        if (x0 == 0) goto B24;
+        Core.Live.MultiThumbnailViewGroup.UpdateScore(/* … */);
         if (x0 == 0) goto B24;
         Core.Live.MultiScoreView.UpdateScore(/* … */);
         return;
@@ -1023,12 +893,12 @@ class CheerfulCarnivalLiveFrontView
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1037,12 +907,12 @@ class CheerfulCarnivalLiveFrontView
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -1053,12 +923,12 @@ class CheerfulCarnivalLiveFrontView
         UnresolvedCall();
         if (x0 == 0) goto B30;
         _ = UnityEngine.SpriteRenderer.color;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -1067,12 +937,12 @@ class CheerfulCarnivalLiveFrontView
     B21:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:

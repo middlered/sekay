@@ -90,10 +90,10 @@ class GraphicExtensions
         if (w22 == 0) goto B31;
         if (x23 == 0) goto B49;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B30;
+        if (w9 != 0) goto B52;
         UnresolvedCall();
 
-    B30:
+    B52:
         UnityEngine.Object.Destroy(/* … */);
 
     B31:
@@ -118,10 +118,10 @@ class GraphicExtensions
         if (x21 == 0) goto B49;
         UnityEngine.Transform.SetParent(/* … */);
         Extensions.RectTransformExtensions.Stretch(/* … */);
-        if (w8 != 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
 
-    B40:
+    B54:
         UnityEngine.Transform.set_localScale(/* … */);
         goto B43;
 

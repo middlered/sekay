@@ -58,7 +58,7 @@ class SelectOmikujiRarityDialog
         if (x23 == 0) goto B8;
 
     B5:
-        if (x22 != 0) goto B11;
+        if (x22 != 0) goto B95;
         goto B53;
 
     B7:
@@ -75,7 +75,7 @@ class SelectOmikujiRarityDialog
         UnresolvedCall();
         if (x22 == 0) goto B53;
 
-    B11:
+    B95:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
         if (x0 == 0) goto B53;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -85,18 +85,18 @@ class SelectOmikujiRarityDialog
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B42;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B97;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
-        goto B20;
+        goto B98;
 
-    B18:
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+    B97:
+        if ((w9 & (1UL << 0)) != 0) goto B98;
 
     B19:
         UnresolvedCall();
 
-    B20:
+    B98:
         UnresolvedCall();
         UnresolvedCall();
         if (w8 != 0) goto B22;
@@ -111,24 +111,18 @@ class SelectOmikujiRarityDialog
         if (x8 == 0) goto B47;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B34;
+        if (x23 == 0) goto B34;
 
     B26:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B45;
-        // cmp w25, w8
-        if (ArmCondition.GE) goto B36;
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B103;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B52;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B55;
-        if ((w8 & (1UL << 0)) != 0) goto B32;
-        UnresolvedCall();
-
-    B32:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B61;
-        MasterDataManager.GetMasterOmikuji(/* … */);
+        LotteryGame.LotteryGameUtility.GetMasterOmikujOf(/* … */);
         UnresolvedCall();
         goto B26;
 
@@ -138,18 +132,18 @@ class SelectOmikujiRarityDialog
         // cmp w8, #1
         if (ArmCondition.GE) goto B51;
 
-    B36:
-        if (x23 == 0) goto B49;
-        if (x0 == 0) goto B48;
+    B103:
+        if (x22 == 0) goto B48;
+        if (x0 == 0) goto B49;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x25 == 0) goto B50;
+        if (x24 == 0) goto B50;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
-        if (w8 != 0) goto B41;
+        if (w8 != 0) goto B105;
         UnresolvedCall();
 
-    B41:
+    B105:
         UnitUtility.GetName(/* … */);
         LotteryGame.SelectOmikujiUnitGroup.Refresh(/* … */);
         goto B14;
@@ -187,7 +181,7 @@ class SelectOmikujiRarityDialog
 
     B51:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 != 0) goto B54;
+        if (x0 != 0) goto B106;
 
     B52:
         UnresolvedCall();
@@ -196,9 +190,9 @@ class SelectOmikujiRarityDialog
     B53:
         UnresolvedCall();
 
-    B54:
+    B106:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 != 0) goto B57;
+        if (x8 != 0) goto B107;
 
     B55:
         UnresolvedCall();
@@ -207,57 +201,49 @@ class SelectOmikujiRarityDialog
     B56:
         UnresolvedCall();
 
-    B57:
-        if ((w8 & (1UL << 0)) != 0) goto B59;
-        UnresolvedCall();
-
-    B59:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B61;
-        MasterDataManager.GetMasterOmikuji(/* … */);
-
-    B61:
+    B107:
+        LotteryGame.LotteryGameUtility.GetMasterOmikujOf(/* … */);
         UnresolvedCall();
 
     B62:
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
-        goto B91;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
 
-    B91:
+    B108:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B94;
+        if (ArmCondition.NE) goto B110;
         UnresolvedCall();
         UnresolvedCall();
         goto B43;
 
-    B94:
+    B110:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

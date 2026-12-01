@@ -10,10 +10,10 @@ class EntryPoint
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         Core.EntryPoint.CreateController(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget<__Il2CppFullySharedGenericType>(/* … */);
         return;
@@ -21,7 +21,7 @@ class EntryPoint
 
     private UniTask<BaseController> CreateController()
     {
-        // Async MoveNext: 2324 bytes, 158 blocks, 55 conditional branches.
+        // Async MoveNext: 2308 bytes, 166 blocks, 63 conditional branches.
         // Async call: CP.GameObjectUtility.Destroy x1
         // Async call: CP.LogUtility.LogError x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -30,17 +30,17 @@ class EntryPoint
         // Async call: UnityEngine.GameObject.AddComponent<object> x9
         // Async call: UnityEngine.Object.FindObjectOfType<object> x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 2504 bytes total.
+        // Generated implementations: 3, 2552 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

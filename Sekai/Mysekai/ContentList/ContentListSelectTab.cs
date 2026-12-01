@@ -10,17 +10,32 @@ class ContentListSelectTab
 
     private string GetBannerName(ContentListSelectTab.TabGroupType tabGroupType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
+        // cmp w19, #1
+        if (ArmCondition.GT) goto B20;
+        if (w19 == 0) goto B17;
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B7;
+
+    B17:
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        TailCall(Sekai.WordingManager.Get);
+
+    B20:
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B8;
         // cmp w19, #3
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B7;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -31,15 +46,12 @@ class ContentListSelectTab
         UnresolvedCall();
         <PrivateImplementationDetails>.ThrowSwitchExpressionException(/* … */);
         return Result();
+
+    B8:
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
     B10:
-        TailCall(Sekai.WordingManager.Get);
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
         TailCall(Sekai.WordingManager.Get);
     }
 

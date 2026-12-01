@@ -10,30 +10,26 @@ class CardSkillInfo
 
     public void Setup(CardViewDataBase cardViewData)
     {
-        if (x1 == 0) goto B2;
-        // cmp w8, #0
+        if (x1 == 0) goto B5;
         TailCall(Sekai.CardSkillInfo.SetupInternal);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(MasterCard masterCard, bool isShowSkillMax = false, bool isTrained = false)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w19 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
 
-    B2:
+    B1:
+        if (w19 == 0) goto B6;
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
     B4:
         CardUtility.GetSkillLvMax(/* … */);
         goto B9;
-
-    B5:
-        UnresolvedCall();
-        if (w19 != 0) goto B2;
 
     B6:
         if (w8 != 0) goto B8;
@@ -72,10 +68,10 @@ class CardSkillInfo
         if (x0 == 0) goto B15;
         MasterDataManager.GetMasterSkill(/* … */);
         if (x0 == 0) goto B15;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
         CardUtility.GetDisplaySkillDescription(/* … */);
         if (x0 == 0) goto B15;
         CallIndirect(x9);

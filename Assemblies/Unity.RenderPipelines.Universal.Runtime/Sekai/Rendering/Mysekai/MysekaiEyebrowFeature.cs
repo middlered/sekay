@@ -18,33 +18,35 @@ class MysekaiEyebrowFeature
     public override void AddRenderPasses(ScriptableRenderer renderer, ref RenderingData renderingData)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B17;
+
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B2:
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B18;
 
-    B3:
-        if (w8 == 0) goto B9;
-
-    B4:
-        if (w8 != 0) goto B10;
+    B16:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B10;
         goto B11;
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B7:
+    B17:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B8:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B16;
 
-    B9:
+    B18:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
 
     B10:
         // cmp w8, #1
@@ -80,16 +82,17 @@ class MysekaiEyebrowFeature
     public override void SetupRenderPasses(ScriptableRenderer renderer, in RenderingData renderingData)
     {
         if ((w8 & (1UL << 0)) == 0) goto B9;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B17;
+
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
 
     B2:
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B18;
 
-    B3:
-        if (w8 == 0) goto B12;
-
-    B4:
-        if (w8 == 0) goto B13;
+    B16:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
 
     B5:
         UnityEngine.Rendering.Universal.ScriptableRendererFeature.SetupRenderPasses(/* … */);
@@ -102,19 +105,20 @@ class MysekaiEyebrowFeature
 
     B9:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B10:
+    B17:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B11:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B16;
 
-    B12:
+    B18:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B5;
 
     B13:
         return;
@@ -126,10 +130,10 @@ class MysekaiEyebrowFeature
     private bool get_IsActive()
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B10;
 
-    B2:
-        if (w8 == 0) goto B7;
+    B9:
+        if ((w8 & (1UL << 0)) == 0) goto B7;
 
     B3:
         if (w8 == 0) goto B8;
@@ -139,11 +143,11 @@ class MysekaiEyebrowFeature
 
     B5:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B9;
 
-    B6:
+    B10:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B7:
         UnresolvedCall();

@@ -15,7 +15,7 @@ class AssetBundleDownloader
 
     private UniTask<bool> DownloadAssetBundleAsync()
     {
-        // Async MoveNext: 1320 bytes, 69 blocks, 26 conditional branches.
+        // Async MoveNext: 1276 bytes, 66 blocks, 23 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AssetBundleManager.DownloadResourceList x1
@@ -23,17 +23,17 @@ class AssetBundleDownloader
         // Async call: Sekai.AssetBundleManager.DownloadResourceResultHandler..ctor x1
         // Async call: Sekai.Sandbox.Scenario.AssetBundleDownloader.OverwriteEnvironmentSettings x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1420 bytes total.
+        // Generated implementations: 3, 1376 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -44,23 +44,23 @@ class AssetBundleDownloader
 
     public UniTask<bool> DownloadAsync()
     {
-        // Async MoveNext: 1272 bytes, 65 blocks, 22 conditional branches.
+        // Async MoveNext: 1268 bytes, 65 blocks, 22 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Sandbox.Scenario.AssetBundleDownloader.DownloadAssetBundleAsync x1
         // Async call: Sekai.Sandbox.Scenario.AssetBundleDownloader.LoginAsync x1
         // Async call: Sekai.ScreenManager.ShowLoadingScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 1364 bytes total.
+        // Generated implementations: 2, 1360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -71,20 +71,20 @@ class AssetBundleDownloader
 
     private UniTask<bool> LoginAsync()
     {
-        // Async MoveNext: 1136 bytes, 60 blocks, 24 conditional branches.
+        // Async MoveNext: 1092 bytes, 57 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1236 bytes total.
+        // Generated implementations: 3, 1192 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -210,52 +210,60 @@ class AssetBundleDownloader
 
     B4:
         EnvironmentConfig.LoadPlayerSettingConfig(/* … */);
-        if (x0 == 0) goto B43;
+        if (x0 == 0) goto B33;
         System.String.Split(/* … */);
-        if (w8 == 0) goto B31;
-        if (w8 == 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
+        UnresolvedCall();
+
+    B76:
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
 
     B7:
-        if (x20 == 0) goto B33;
-
-    B8:
-        if (w8 == 0) goto B44;
-        if (x0 == 0) goto B45;
+        if (x20 == 0) goto B36;
+        if (w8 == 0) goto B39;
+        if (x0 == 0) goto B42;
         UnresolvedCall();
-        if (w8 == 0) goto B34;
-        if (w8 == 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B80;
+        UnresolvedCall();
+
+    B80:
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
 
     B12:
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B36;
-
-    B13:
-        if (x0 == 0) goto B46;
+        if (ArmCondition.EQ) goto B43;
+        if (x0 == 0) goto B44;
         UnresolvedCall();
-        if (w8 == 0) goto B37;
-        if (w8 == 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B84;
+        UnresolvedCall();
+
+    B84:
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
 
     B16:
         // cmp w8, #2
-        if (ArmCondition.LS) goto B39;
-
-    B17:
-        if (x0 == 0) goto B47;
+        if (ArmCondition.LS) goto B45;
+        if (x0 == 0) goto B46;
         UnresolvedCall();
         // cmp w8, #4
         if (ArmCondition.LT) goto B26;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B86;
         UnresolvedCall();
 
-    B21:
-        if (w8 == 0) goto B40;
-        if (w8 == 0) goto B41;
+    B86:
+        if ((w8 & (1UL << 0)) != 0) goto B88;
+        UnresolvedCall();
+
+    B88:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
 
     B23:
         // tst w8, #0xfffffffc
-        if (ArmCondition.EQ) goto B42;
-
-    B24:
+        if (ArmCondition.EQ) goto B49;
         if (x0 == 0) goto B50;
         UnresolvedCall();
 
@@ -265,59 +273,24 @@ class AssetBundleDownloader
 
     B28:
         _ = EnvironmentConfig.VersionData;
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B47;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B49;
+        if (x0 == 0) goto B48;
         AssetBundleManager.OverwriteDataVersion(/* … */);
         return;
-
-    B31:
-        UnresolvedCall();
-        if (w8 != 0) goto B7;
-
-    B32:
-        UnresolvedCall();
-        if (x20 != 0) goto B8;
 
     B33:
         UnresolvedCall();
         goto B72;
 
-    B34:
-        UnresolvedCall();
-        if (w8 != 0) goto B12;
-
-    B35:
-        UnresolvedCall();
-        // tst w8, #0xfffffffe
-        if (ArmCondition.NE) goto B13;
-
     B36:
         UnresolvedCall();
         goto B72;
 
-    B37:
-        UnresolvedCall();
-        if (w8 != 0) goto B16;
-
-    B38:
-        UnresolvedCall();
-        // cmp w8, #2
-        if (ArmCondition.HI) goto B17;
-
     B39:
         UnresolvedCall();
         goto B72;
-
-    B40:
-        UnresolvedCall();
-        if (w8 != 0) goto B23;
-
-    B41:
-        UnresolvedCall();
-        // tst w8, #0xfffffffc
-        if (ArmCondition.NE) goto B24;
 
     B42:
         UnresolvedCall();

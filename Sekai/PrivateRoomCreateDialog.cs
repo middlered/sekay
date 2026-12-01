@@ -56,7 +56,7 @@ class PrivateRoomCreateDialog
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
-    B3:
+    B9:
         if (x0 == 0) goto B8;
         CallIndirect(x9);
         TailCall(Unresolved);
@@ -68,7 +68,7 @@ class PrivateRoomCreateDialog
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B9;
 
     B7:
         return;
@@ -99,24 +99,24 @@ class PrivateRoomCreateDialog
 
     B9:
         CallIndirect(x8);
-        if ((w8 & (1UL << 0)) == 0) goto B13;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        if (w9 == 0) goto B22;
 
-    B11:
+    B20:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B15;
+        if (w0 != 0) goto B23;
         goto B17;
 
-    B13:
+    B21:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B20;
 
-    B14:
+    B22:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
 
-    B15:
+    B23:
         if (x0 == 0) goto B18;
         CallIndirect(x9);
         UnresolvedCall();
@@ -130,11 +130,11 @@ class PrivateRoomCreateDialog
 
     protected override void OnClickCancel()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B10;
+    B12:
+        if (x20 == 0) goto B14;
         if (x9 == 0) goto B7;
 
     B5:
@@ -152,30 +152,31 @@ class PrivateRoomCreateDialog
         CallIndirect(x8);
         UnresolvedCall();
 
-    B10:
+    B14:
         TailCall(Sekai.Common2ButtonDialog.OnClickCancel);
     }
 
     public void OnClickCopy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         RoomIDCopyCompleteSubWindowDialog.Create(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B4;
         CallIndirect(x9);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         UnityEngine.GUIUtility.set_systemCopyBuffer(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B4;
         CallIndirect(x9);
-        if (x20 == 0) goto B8;
-        TailCall(Sekai.RoomIDCopyCompleteSubWindowDialog.Setup);
+        if (x20 == 0) goto B4;
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B8:
+    B4:
         UnresolvedCall();
     }
 
@@ -283,14 +284,14 @@ class PrivateRoomCreateDialog
         CallIndirect(x9);
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B10:
+    B13:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B12;
+        if (x21 == 0) goto B12;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         return;
 
@@ -305,7 +306,7 @@ class PrivateRoomCreateDialog
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B7;
+        if (w0 != 0) goto B11;
 
     B3:
         Common2ButtonDialog.OnClickOK(/* … */);
@@ -323,7 +324,7 @@ class PrivateRoomCreateDialog
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
 
-    B7:
+    B11:
         if (x0 == 0) goto B10;
         CallIndirect(x9);
         UnresolvedCall();
@@ -354,7 +355,7 @@ class PrivateRoomCreateDialog
 
     B6:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B14;
         goto B12;
 
     B8:
@@ -366,7 +367,7 @@ class PrivateRoomCreateDialog
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
 
-    B10:
+    B14:
         if (x0 == 0) goto B13;
         CallIndirect(x9);
         UnresolvedCall();
@@ -476,7 +477,7 @@ class PrivateRoomCreateDialog
         goto B33;
 
     B9:
-        if (w22 == 0) goto B22;
+        if (w22 == 0) goto B73;
         UnresolvedCall();
         CallConstructor<CheerfulCarnival.PartyMatchingOrganizer>(/* … */);
         UnresolvedCall();
@@ -512,7 +513,7 @@ class PrivateRoomCreateDialog
         UnresolvedCall();
         goto B33;
 
-    B22:
+    B73:
         UnresolvedCall();
         CallConstructor<MultiLive.MultiRoomMatchingOrganizer>(/* … */);
         UnresolvedCall();
@@ -651,14 +652,14 @@ class PrivateRoomCreateDialog
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         TailCall(Unresolved);
 

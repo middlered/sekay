@@ -44,10 +44,10 @@ class LiveBoostPresentCell
     B6:
         if (x0 == 0) goto B59;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B62;
         UnresolvedCall();
 
-    B9:
+    B62:
         UnityEngine.Object.Destroy(/* … */);
 
     B10:

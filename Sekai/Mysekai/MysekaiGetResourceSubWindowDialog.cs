@@ -30,26 +30,26 @@ class MysekaiGetResourceSubWindowDialog
         if (w0 == 0) goto B3;
 
     B6:
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
         TailCall(Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose);
 
-    B10:
+    B8:
         UnresolvedCall();
     }
 
     public override void Open()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -60,17 +60,17 @@ class MysekaiGetResourceSubWindowDialog
 
     private UniTask OpenAsync()
     {
-        // Async MoveNext: 1264 bytes, 73 blocks, 31 conditional branches.
+        // Async MoveNext: 1208 bytes, 70 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.DialogBase.Open x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1284 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1228 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -85,7 +85,7 @@ class MysekaiGetResourceSubWindowDialog
 
     public UniTask Setup(UserResource resource, string messageBodyKey = "MSG_RECEIVED_REWARD")
     {
-        // Async MoveNext: 1612 bytes, 99 blocks, 42 conditional branches.
+        // Async MoveNext: 1580 bytes, 97 blocks, 40 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Mysekai.MysekaiGetResourceSubWindowDialog.SetupMysekaiItem x1
         // Async call: Sekai.Mysekai.MysekaiGetResourceSubWindowDialog.SetupRecord x1
@@ -93,11 +93,11 @@ class MysekaiGetResourceSubWindowDialog
         // Async call: Sekai.SubWindowDialog.SetMessageBodyText x1
         // Async call: Sekai.UserResource.get_ResourceType x1
         // Async call: Sekai.WordingManager.Get x1
-        // Generated implementations: 2, 1624 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1592 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -109,16 +109,16 @@ class MysekaiGetResourceSubWindowDialog
 
     private UniTask SetupBlueprint(UserResource resource)
     {
-        // Async MoveNext: 1276 bytes, 70 blocks, 30 conditional branches.
+        // Async MoveNext: 1228 bytes, 67 blocks, 27 conditional branches.
         // Async call: Sekai.SubWindowDialog.SetMessageBodyText x1
         // Async call: Sekai.Utility.ResourceBoxUtility.GetResourceName x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.String.Format x1
-        // Generated implementations: 2, 1288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1240 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -129,10 +129,10 @@ class MysekaiGetResourceSubWindowDialog
 
     private void SetupDefault(UserResource resource, string messageBodyKey)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         Mysekai.MysekaiGetResourceSubWindowDialog.SetupThumbnailWithBalloon(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -156,10 +156,10 @@ class MysekaiGetResourceSubWindowDialog
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiItemModel>(/* … */);
         if (x22 == 0) goto B17;
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B9;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B12;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B21;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B22;
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -169,14 +169,14 @@ class MysekaiGetResourceSubWindowDialog
         System.String.Format(/* … */);
         goto B16;
 
-    B9:
+    B21:
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
     B11:
         goto B15;
 
-    B12:
+    B22:
         if (w8 != 0) goto B14;
         UnresolvedCall();
 
@@ -194,11 +194,11 @@ class MysekaiGetResourceSubWindowDialog
 
     private void SetupRecord(UserResource resource)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         Mysekai.MysekaiGetResourceSubWindowDialog.SetupThumbnailWithBalloon(/* … */);
         if (x0 == 0) goto B6;
         UI.UIPartsThumbnailWithBalloon.SetSizeDelta(/* … */);

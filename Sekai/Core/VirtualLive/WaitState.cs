@@ -48,39 +48,39 @@ class WaitState
         if (x0 == 0) goto B29;
         CallIndirect(x9);
         if (x0 == 0) goto B29;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B31;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B31:
         UnresolvedCall();
-        goto B10;
+        goto B32;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B32:
+        CallIndirect(x9);
         if (x0 == 0) goto B29;
         CallIndirect(x9);
         if (x0 == 0) goto B29;
-        if (x9 == 0) goto B16;
+        if (x9 == 0) goto B34;
 
     B14:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B17;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B34:
         UnresolvedCall();
-        goto B18;
+        goto B35;
 
     B17:
 
-    B18:
-        CallIndirect(x8);
+    B35:
+        CallIndirect(x9);
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         Core.VirtualLive.AvatarManager.UpdateVirtualLiveGayaNormal(/* … */);
@@ -110,22 +110,24 @@ class WaitState
         if (x0 == 0) goto B19;
         CallIndirect(x9);
         if (x0 == 0) goto B19;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B21;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B21:
         UnresolvedCall();
-        goto B10;
+        CallIndirect(x9);
+        if (x8 != 0) goto B11;
+        goto B19;
 
-    B9:
-
-    B10:
-        CallIndirect(x8);
+    B23:
+        CallIndirect(x9);
         if (x8 == 0) goto B19;
+
+    B11:
         if (x0 == 0) goto B19;
         Core.VirtualLive.AvatarManager.UpdateVirtualLiveGayaNormal(/* … */);
         if (x8 == 0) goto B19;

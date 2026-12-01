@@ -31,26 +31,34 @@ class ThumbnailTextureLoader
 
     private string BuildThumbnailAccessUrl()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if (w8 == 0) goto B12;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B9:
         _ = EnvironmentConfig.SekaiGameAPIDomain;
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
+        if (w9 == 0) goto B13;
 
-    B6:
+    B10:
         TailCall(System.IO.Path.Combine);
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B12:
+        UnresolvedCall();
+        _ = EnvironmentConfig.SekaiGameAPIDomain;
+        if (w9 != 0) goto B10;
+
+    B13:
+        UnresolvedCall();
+        goto B10;
     }
 
     private UniTask<Texture2D> DownloadThumbnailTextureAsync(CancellationToken token)
     {
-        // Async MoveNext: 2164 bytes, 127 blocks, 51 conditional branches.
+        // Async MoveNext: 2136 bytes, 125 blocks, 49 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: CP.UnityWebRequestClient..ctor x1
@@ -65,17 +73,17 @@ class ThumbnailTextureLoader
         // Async call: System.String.Format x1
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: UnityEngine.Networking.DownloadHandlerTexture..ctor x1
-        // Generated implementations: 2, 2256 bytes total.
+        // Generated implementations: 2, 2228 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -96,10 +104,10 @@ class ThumbnailTextureLoader
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

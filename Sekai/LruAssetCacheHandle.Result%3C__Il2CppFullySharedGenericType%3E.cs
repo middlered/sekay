@@ -26,10 +26,10 @@ class LruAssetCacheHandle.Result<__Il2CppFullySharedGenericType>
 
     B8:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B10:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -41,7 +41,7 @@ class LruAssetCacheHandle.Result<__Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
-    bool Sekai_LruAssetCacheHandle_Result___Il2CppFullySharedGenericType___Equals (Sekai_LruAssetCacheHandle_Result_TAsset__o __this, Il2CppObject* obj, const MethodInfo_1F54CB8* method) // Native signature
+    bool Sekai_LruAssetCacheHandle_Result___Il2CppFullySharedGenericType___Equals (Sekai_LruAssetCacheHandle_Result_TAsset__o __this, Il2CppObject* obj, const MethodInfo_4668494* method) // Native signature
     {
         if ((w9 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -111,7 +111,7 @@ class LruAssetCacheHandle.Result<__Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
-    bool Sekai_LruAssetCacheHandle_Result___Il2CppFullySharedGenericType___Equals (Sekai_LruAssetCacheHandle_Result_TAsset__o __this, Sekai_LruAssetCacheHandle_Result_TAsset__o other, const MethodInfo_1F549F0* method) // Native signature
+    bool Sekai_LruAssetCacheHandle_Result___Il2CppFullySharedGenericType___Equals (Sekai_LruAssetCacheHandle_Result_TAsset__o __this, Sekai_LruAssetCacheHandle_Result_TAsset__o other, const MethodInfo_46681E0* method) // Native signature
     {
         if ((w9 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
@@ -161,7 +161,8 @@ class LruAssetCacheHandle.Result<__Il2CppFullySharedGenericType>
 
     B20:
         CallIndirect(x8);
-        if (w8 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
         if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
@@ -174,20 +175,19 @@ class LruAssetCacheHandle.Result<__Il2CppFullySharedGenericType>
     B25:
         UnresolvedCall();
         // cmp w21, w8
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B28;
+        goto B27;
 
     B26:
-        return Result();
 
     B27:
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B26;
-
-    B28:
-        UnresolvedCall();
+        if (ArmCondition.NE) goto B30;
+        return Result();
 
     B29:
+        UnresolvedCall();
+
+    B30:
         UnresolvedCall();
     }
 

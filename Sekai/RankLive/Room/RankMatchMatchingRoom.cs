@@ -62,12 +62,12 @@ class RankMatchMatchingRoom
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -147,12 +147,12 @@ class RankMatchMatchingRoom
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -323,10 +323,10 @@ class RankMatchMatchingRoom
 
     B2:
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B21;
-        if (x0 == 0) goto B21;
+        if ((w0 & (1UL << 0)) != 0) goto B22;
+        if (x0 == 0) goto B22;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        if (w0 == 0) goto B21;
+        if (w0 == 0) goto B22;
         if (x0 == 0) goto B26;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B26;
@@ -335,12 +335,12 @@ class RankMatchMatchingRoom
     B8:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -359,21 +359,19 @@ class RankMatchMatchingRoom
 
     B19:
         WordingManager.Get(/* … */);
-        goto B24;
+        goto B37;
 
     B20:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-
-    B21:
 
     B22:
         return Result();
 
     B23:
 
-    B24:
+    B37:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        goto B22;
+        return Result();
 
     B25:
         UnresolvedCall();
@@ -393,7 +391,7 @@ class RankMatchMatchingRoom
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B21;
+        if (x19 == 0) goto B22;
         UnresolvedCall();
 
     B35:
@@ -413,11 +411,16 @@ class RankMatchMatchingRoom
     B2:
         if (x8 == 0) goto B17;
         CallIndirect(x9);
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B50;
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.MatchingJoinResponse>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B57;
+        UnresolvedCall();
+
+    B57:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x22 == 0) goto B50;
         if (x9 == 0) goto B12;
 
@@ -453,14 +456,14 @@ class RankMatchMatchingRoom
         RankLive.Room.RankMatchMatchingRoom.SetupRoomSyncData(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
         // cmp w21, #0x9c4
-        CallIndirect(x10);
+        CallIndirect(x9);
         RankLive.Room.RankMatchMatchingRoom.OnJoinComplete(/* … */);
         return;
 
     B20:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B31;
-        goto B52;
+        goto B59;
 
     B22:
         RankLive.Room.RankMatchMatchingRoom.LogError(/* … */);
@@ -478,16 +481,15 @@ class RankMatchMatchingRoom
         if (x0 != 0) goto B44;
         goto B16;
 
-    B29:
-        CallIndirect(x8);
-        if (x0 != 0) goto B13;
-        goto B14;
-
     B31:
 
-    B52:
+    B59:
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.MatchingJoinResponse>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B61;
+        UnresolvedCall();
+
+    B61:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x19 == 0) goto B50;
         if (x9 == 0) goto B39;
 
@@ -510,6 +512,11 @@ class RankMatchMatchingRoom
         CallIndirect(x9);
         return;
 
+    B29:
+        CallIndirect(x8);
+        if (x0 != 0) goto B13;
+        goto B14;
+
     B43:
         CallIndirect(x8);
         if (x0 == 0) goto B16;
@@ -517,13 +524,17 @@ class RankMatchMatchingRoom
     B44:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B46;
-        goto B53;
+        goto B63;
 
     B46:
 
-    B53:
+    B63:
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.MatchingJoinResponse>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B65;
+        UnresolvedCall();
+
+    B65:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallIndirect(x8);
         return;
 
@@ -570,7 +581,7 @@ class RankMatchMatchingRoom
 
     private void HandlePushedRoomSyncData(byte[] packet)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -578,22 +589,18 @@ class RankMatchMatchingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
         CP.Realtime.Room.ExtractReceivedBuffers(/* … */);
         // cmp w0, #1
-        if (ArmCondition.LT) goto B27;
+        if (ArmCondition.LT) goto B38;
         goto B6;
-
-    B4:
-        CP.Realtime.Player.ImportSyncData(/* … */);
-        CallIndirect(x9);
 
     B5:
         // cmp w21, w20
-        if (ArmCondition.EQ) goto B27;
+        if (ArmCondition.EQ) goto B38;
 
     B6:
-        if (x22 == 0) goto B18;
+        if (x22 == 0) goto B39;
         if (x9 == 0) goto B11;
 
     B9:
@@ -605,25 +612,25 @@ class RankMatchMatchingRoom
         UnresolvedCall();
         CallIndirect(x8);
         if (x0 != 0) goto B14;
-        goto B18;
+        goto B39;
 
     B13:
         CallIndirect(x8);
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B39;
 
     B14:
         CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if (w0 != 0) goto B19;
         _ = CP.Realtime.Room.MyPlayer;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B39;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
         CP.Realtime.Room.GetPushedPlayer(/* … */);
-        if (x0 != 0) goto B4;
-
-    B18:
-        UnresolvedCall();
+        if (x0 == 0) goto B39;
+        CP.Realtime.Player.ImportSyncData(/* … */);
+        CallIndirect(x9);
+        goto B5;
 
     B19:
         if (x8 == 0) goto B28;
@@ -645,7 +652,7 @@ class RankMatchMatchingRoom
     B26:
         CP.LogUtility.LogError(/* … */);
 
-    B27:
+    B38:
         return;
 
     B28:
@@ -660,6 +667,9 @@ class RankMatchMatchingRoom
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B23;
         goto B24;
+
+    B39:
+        UnresolvedCall();
     }
 
     public override void Initialize()
@@ -745,7 +755,8 @@ class RankMatchMatchingRoom
         if (x0 == 0) goto B4;
         if (x0 == 0) goto B4;
         CP.Realtime.SyncProperty.PackToObject(/* … */);
-        RankLive.Realtime.Utility.RankMatchRoomMatchmakerUtility.CreateJoinRankMatchRoomPayload(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         RankLive.Room.RankMatchMatchingRoom.JoinRankMatchRoom(/* … */);
         return;
 
@@ -797,12 +808,12 @@ class RankMatchMatchingRoom
 
     private void LogError(string message)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         System.String.Concat(/* … */);
         if (x8 == 0) goto B10;
         if ((w8 & (1UL << 0)) == 0) goto B11;
@@ -836,23 +847,20 @@ class RankMatchMatchingRoom
 
     private UniTaskVoid MoveOrScaleUpLoopAsync(CancellationToken ctx)
     {
-        // Async MoveNext: 1840 bytes, 107 blocks, 48 conditional branches.
-        // Async call: CP.Realtime.Room.SendPlayerProperty x1
-        // Async call: CP.Realtime.Room.get_MyPlayer x2
-        // Async call: CP.Realtime.SyncProperty.AddSendData x1
-        // Async call: CP.Realtime.SyncProperty.ClearSendData x1
+        // Async MoveNext: 1668 bytes, 98 blocks, 40 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Diarkis.Udp.CatchOnReconnect x1
         // Async call: Sekai.ClientConfig.RankMatch.get_MoveOrScaleUpDurationInSec x1
+        // Async call: Sekai.RankLive.Room.RankMatchMatchingRoom.UpdateMyMatchingState x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1852 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1680 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -878,19 +886,23 @@ class RankMatchMatchingRoom
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B28;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B31;
+        if ((w0 & (1UL << 0)) != 0) goto B36;
         CP.Realtime.Room.OnEnterPlayer(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B6;
-        goto B30;
+        goto B33;
 
     B6:
         if (x19 == 0) goto B28;
 
-    B30:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.EnterNewPlayerResponse>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x20 == 0) goto B28;
         if (x9 == 0) goto B14;
 
@@ -929,7 +941,7 @@ class RankMatchMatchingRoom
         UnresolvedCall();
         System.String.Format(/* … */);
 
-    B31:
+    B36:
         return;
 
     B26:
@@ -971,7 +983,11 @@ class RankMatchMatchingRoom
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B27;
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.MatchingJoinResponse>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallIndirect(x8);
 
     B14:
@@ -1000,10 +1016,10 @@ class RankMatchMatchingRoom
         UnresolvedCall();
         if (x0 == 0) goto B27;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B25:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1026,31 +1042,35 @@ class RankMatchMatchingRoom
     B2:
         CP.Realtime.Room.OnLeavePlayer(/* … */);
         if (x21 == 0) goto B14;
-        if (x9 == 0) goto B16;
+        if (x9 == 0) goto B21;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B5;
 
-    B16:
+    B21:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 == 0) goto B18;
+        if (x0 != 0) goto B23;
+        goto B26;
 
-    B17:
+    B22:
+        CallIndirect(x8);
+        if (x0 == 0) goto B26;
+
+    B23:
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.DiarkisCoreResponse>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallIndirect(x8);
 
-    B18:
+    B26:
         RankLive.Room.RankMatchMatchingRoom.CheckAllPlayerStep(/* … */);
         return;
-
-    B19:
-        CallIndirect(x8);
-        if (x0 != 0) goto B17;
-        goto B18;
 
     B14:
         UnresolvedCall();
@@ -1076,20 +1096,24 @@ class RankMatchMatchingRoom
         UnresolvedCall();
         CallIndirect(x8);
         if (x0 != 0) goto B10;
-        goto B18;
+        goto B23;
 
     B9:
         CallIndirect(x8);
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B23;
 
     B10:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B15;
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.DiarkisCoreResponse>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallIndirect(x8);
 
-    B18:
+    B23:
         RankLive.Room.RankMatchMatchingRoom.CancelMoveOrScaleLoop(/* … */);
         return;
 
@@ -1118,18 +1142,22 @@ class RankMatchMatchingRoom
         CallIndirect(x8);
         if (x0 != 0) goto B10;
 
-    B16:
+    B19:
         return;
 
     B9:
         CallIndirect(x8);
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B19;
 
     B10:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B14;
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.DiarkisCoreResponse>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallIndirect(x8);
         return;
 
@@ -1160,13 +1188,17 @@ class RankMatchMatchingRoom
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B16;
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.UpdateMyPlayerStatusResponse>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x8 == 0) goto B11;
         CallIndirect(x9);
 
     B11:
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w0 == 0) goto B19;
+        if (w0 == 0) goto B24;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B16;
         if (x0 == 0) goto B16;
@@ -1174,7 +1206,7 @@ class RankMatchMatchingRoom
         UnresolvedCall();
         System.String.Format(/* … */);
 
-    B19:
+    B24:
         return;
 
     B16:
@@ -1213,8 +1245,12 @@ class RankMatchMatchingRoom
         if (x0 == 0) goto B53;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.UpdateOpponentPlayerStepResponse>(/* … */);
-        if (x24 == 0) goto B53;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
+        UnresolvedCall();
+
+    B59:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
+        if (x23 == 0) goto B53;
         if (x9 == 0) goto B13;
 
     B11:
@@ -1251,7 +1287,12 @@ class RankMatchMatchingRoom
         if (x0 == 0) goto B53;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.OpponentScoreResponse>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B62;
+        UnresolvedCall();
+
+    B62:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
+        UnresolvedCall();
         if (x24 == 0) goto B53;
         if (x9 == 0) goto B30;
 
@@ -1278,7 +1319,11 @@ class RankMatchMatchingRoom
         if (x0 == 0) goto B53;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.AssetDownloadProgressResponse>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B65;
+        UnresolvedCall();
+
+    B65:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x19 == 0) goto B53;
         if (x9 == 0) goto B43;
 
@@ -1482,12 +1527,12 @@ class RankMatchMatchingRoom
     B8:
 
     B9:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B62:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -1499,8 +1544,13 @@ class RankMatchMatchingRoom
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B56;
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.UpdateRoomStepResponse>(/* … */);
-        if (x23 == 0) goto B56;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
+        UnresolvedCall();
+
+    B65:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
+        UnresolvedCall();
+        if (x22 == 0) goto B56;
         if (x9 == 0) goto B22;
 
     B20:
@@ -1511,13 +1561,13 @@ class RankMatchMatchingRoom
     B22:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B66;
 
     B23:
         CallIndirect(x9);
 
-    B58:
-        // cmp w21, #2
+    B66:
+        // cmp w24, #2
         if (ArmCondition.NE) goto B26;
         RankLive.Room.RankMatchMatchingRoom.CancelMoveOrScaleLoop(/* … */);
 
@@ -1531,7 +1581,12 @@ class RankMatchMatchingRoom
         if (x0 == 0) goto B56;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.DecideMusicDifficultyResponse>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B69;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B69:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x22 == 0) goto B56;
         if (x9 == 0) goto B36;
 
@@ -1554,7 +1609,13 @@ class RankMatchMatchingRoom
         if (x0 == 0) goto B56;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.LiveIdResponse>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B72;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B72:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
+        UnresolvedCall();
         if (x19 == 0) goto B49;
         if (x9 == 0) goto B47;
 
@@ -1577,7 +1638,7 @@ class RankMatchMatchingRoom
     B50:
         CallIndirect(x8);
         if (x0 != 0) goto B23;
-        goto B58;
+        goto B66;
 
     B52:
         CallIndirect(x8);
@@ -1622,7 +1683,8 @@ class RankMatchMatchingRoom
     B2:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B8;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B8;
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
         if (x0 == 0) goto B8;
@@ -1645,7 +1707,7 @@ class RankMatchMatchingRoom
     B2:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B8;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         if (x0 == 0) goto B8;
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
         if (x0 == 0) goto B8;
@@ -1753,7 +1815,7 @@ class RankMatchMatchingRoom
 
     private void SetupPlayerProperties(RankLivePlayerInfoPayload playerInfo)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1764,14 +1826,14 @@ class RankMatchMatchingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B15;
         if (x0 == 0) goto B15;
         CP.Realtime.SyncProperty.ClearAll(/* … */);
         if (x0 == 0) goto B15;
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
-        RankLive.Realtime.Utility.RankMatchRoomMatchmakerUtility.CreateBasicInfo(/* … */);
+        Multiplay.MultiLiveUtility.CreateMyBasicInfo(/* … */);
         if (x21 == 0) goto B15;
         CP.Realtime.SyncProperty.AddSendData<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1847,10 +1909,10 @@ class RankMatchMatchingRoom
 
     public override void TakeOver(Room source, MonoBehaviour coroutineExecutor)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         CP.Realtime.Room.TakeOver(/* … */);
         if (x20 == 0) goto B5;
         // cmp w11, w10
@@ -1916,7 +1978,8 @@ class RankMatchMatchingRoom
     B2:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B11;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B11;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, w20

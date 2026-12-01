@@ -80,7 +80,7 @@ class CharacterArchiveAchieveCell
 
     public void Setup(CharacterArchiveAchieveCell.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -90,28 +90,28 @@ class CharacterArchiveAchieveCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B19;
         AssetManager.AbortDownload(/* … */);
 
     B6:
         if (x19 == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         // cmp w8, #0
-        if (x8 == 0) goto B21;
-        if (x0 == 0) goto B21;
+        if (x8 == 0) goto B19;
+        if (x0 == 0) goto B19;
         MasterDataManager.GetCharacterMissionV2ParameterGroup(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B13;
         // cmp w8, #0
-        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B19;
         UnresolvedCall();
-        goto B18;
+        goto B23;
 
     B12:
         return;
@@ -128,16 +128,16 @@ class CharacterArchiveAchieveCell
     B17:
         UnresolvedCall();
 
-    B18:
+    B23:
         System.String.Format(/* … */);
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B20:
+    B25:
         UnityEngine.Debug.LogError(/* … */);
         return;
 
-    B21:
+    B19:
         UnresolvedCall();
     }
 
@@ -163,7 +163,7 @@ class CharacterArchiveAchieveCell
 
     private void SetupExMission(CharacterArchiveAchieveCell.ViewData viewData, List<MasterCharacterMissionV2ParameterGroup> paramGroups)
     {
-        // Generated implementations: 4, 172 bytes total.
+        // Generated implementations: 4, 160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -202,42 +202,42 @@ class CharacterArchiveAchieveCell
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B10:
-        if (x25 != 0) goto B14;
-        if (w9 != 0) goto B13;
+    B49:
+        if (x1 != 0) goto B52;
+        if (w9 != 0) goto B51;
         UnresolvedCall();
 
-    B13:
+    B51:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B52:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x23 == 0) goto B45;
         UnresolvedCall();
         if (x8 == 0) goto B45;
         if (x8 == 0) goto B26;
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B53;
 
     B18:
         UnresolvedCall();
 
-    B19:
-        if (x23 != 0) goto B23;
-        if (w9 != 0) goto B22;
+    B53:
+        if (x1 != 0) goto B55;
+        if (w9 != 0) goto B54;
         UnresolvedCall();
 
-    B22:
+    B54:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B23:
+    B55:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -247,7 +247,7 @@ class CharacterArchiveAchieveCell
         goto B45;
 
     B26:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B53;
         goto B18;
 
     B28:
@@ -260,15 +260,15 @@ class CharacterArchiveAchieveCell
 
     B31:
         // cmp w9, #0
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
 
-    B33:
+    B56:
         CharacterArchiveMissionUtility.GetMissionTitle(/* … */);
-        if (w8 != 0) goto B35;
+        if (w9 != 0) goto B58;
         UnresolvedCall();
 
-    B35:
+    B58:
         WordingManager.Get(/* … */);
         if (x24 == 0) goto B45;
         CallIndirect(x9);
@@ -453,28 +453,27 @@ class CharacterArchiveAchieveCell
     B10:
         // cmp w8, #0
         if (x8 == 0) goto B13;
-        if (x24 != 0) goto B14;
+        if (x24 != 0) goto B23;
         goto B22;
 
     B13:
         if (x24 == 0) goto B22;
 
-    B14:
+    B23:
         // cmp w22, w8
         CharacterArchive.CharacterArchiveAchieveCell.GetUserCharacterMissionV2Status(/* … */);
         UnresolvedCall();
+        // cmp w23, w21
         // cmp w8, #0
-        // ccmp w23, w21, #8, ne
-        // cmp w8, #0
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B16:
+    B24:
         CharacterArchiveMissionUtility.GetMissionTitle(/* … */);
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B18:
+    B26:
         WordingManager.Get(/* … */);
         if (x25 == 0) goto B22;
         CallIndirect(x9);
@@ -530,7 +529,7 @@ class CharacterArchiveAchieveCell
         if (x22 == 0) goto B19;
         CallIndirect(x9);
         if (x0 == 0) goto B19;
-        goto B13;
+        goto B21;
 
     B8:
         if (w8 != 0) goto B10;
@@ -541,7 +540,7 @@ class CharacterArchiveAchieveCell
         CallIndirect(x9);
         if (x0 == 0) goto B19;
 
-    B13:
+    B21:
         CallIndirect(x9);
         PaletteUtility.GetColor(/* … */);
         if (x22 == 0) goto B19;
@@ -591,15 +590,15 @@ class CharacterArchiveAchieveCell
 
     private void SetupTitleText(CharacterMissionType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         CharacterArchiveMissionUtility.GetMissionTitle(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         WordingManager.Get(/* … */);
         if (x19 == 0) goto B6;
         TailJumpIndirect(x3);

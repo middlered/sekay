@@ -10,10 +10,10 @@ class UIPartsCardSmallStill
 
     public void SetActiveAttribute(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveAttribute);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -49,10 +49,10 @@ class UIPartsCardSmallStill
 
     public void SetActiveMasterLv(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardInfoView.SetActiveMasterLv);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -85,10 +85,10 @@ class UIPartsCardSmallStill
         if (x0 == 0) goto B10;
         MasterDataManager.GetMasterCard(/* … */);
         if (x0 == 0) goto B10;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B7:
+    B13:
         AssetBundleNames.GetMemberSmallName(/* … */);
         if (x23 == 0) goto B10;
         // cmp w21, #0
@@ -151,10 +151,10 @@ class UIPartsCardSmallStill
         if (x0 == 0) goto B10;
         MasterDataManager.GetMasterCard(/* … */);
         if (x0 == 0) goto B10;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B7:
+    B13:
         AssetBundleNames.GetMemberSmallName(/* … */);
         if (x23 == 0) goto B10;
         // cmp w21, #0
@@ -169,19 +169,19 @@ class UIPartsCardSmallStill
 
     public void Unload()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsThumbnail.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UpdateMasterLevel(CardViewDataBase viewData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.UIPartsCardSmallStill.UpdateMasterLevel);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

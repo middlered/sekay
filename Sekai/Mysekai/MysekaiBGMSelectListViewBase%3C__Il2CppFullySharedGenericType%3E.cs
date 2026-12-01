@@ -174,19 +174,19 @@ class MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>
 
     public void JumpTo(int index)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(FancyScrollView.Scroller.JumpTo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected virtual void SetupScroll(int itemCount)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -204,10 +204,10 @@ class MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>
 
     protected void SetupScrollUnrestricted()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -273,14 +273,13 @@ class MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>
         CallIndirect(x8);
         if (x0 == 0) goto B11;
 
-    B9:
-        // fcmp s0, s2
+    B12:
         _ = FancyScrollView.Scroller.ViewportSize;
         return Result();
 
     B10:
         CallIndirect(x8);
-        if (x0 != 0) goto B9;
+        if (x0 != 0) goto B12;
 
     B11:
         UnresolvedCall();
@@ -298,7 +297,6 @@ class MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>
 
     private float get_ScrollLength()
     {
-        // fcmp s0, s2
         return Result();
     }
 

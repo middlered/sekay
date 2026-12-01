@@ -15,10 +15,10 @@ class LobbyMultiplayControllerBase
 
     public override void Destroy(bool deleteStorageCache = true)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         TailCall(Sekai.SuperVirtualLive.MultiplayControllerBase.Destroy);
     }
@@ -26,14 +26,14 @@ class LobbyMultiplayControllerBase
     protected override void OnConnected()
     {
         // cmp w8, #2
-        if (ArmCondition.NE) goto B3;
-        if (x0 == 0) goto B4;
+        if (ArmCondition.NE) goto B7;
+        if (x0 == 0) goto B8;
         TailJumpIndirect(x2);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -58,20 +58,20 @@ class LobbyMultiplayControllerBase
 
     public virtual UniTask<bool> StartVirtualLiveLobby()
     {
-        // Async MoveNext: 732 bytes, 35 blocks, 11 conditional branches.
+        // Async MoveNext: 728 bytes, 35 blocks, 11 conditional branches.
         // Async call: Sekai.SuperVirtualLive.LobbyRoomBase.StartVirtualLiveLobby x1
         // Async call: UnityEngine.Application.get_internetReachability x1
-        // Generated implementations: 2, 824 bytes total.
+        // Generated implementations: 2, 820 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -117,10 +117,10 @@ class LobbyMultiplayControllerBase
 
     protected static void set_InstanceBase(LobbyMultiplayControllerBase value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 

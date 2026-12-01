@@ -10,33 +10,33 @@ class TransformMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B33;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B26;
+        goto B42;
 
-    B5:
+    B33:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B26;
+        if ((w0 & (1UL << 0)) != 0) goto B42;
 
     B6:
-        if (x8 == 0) goto B26;
+        if (x8 == 0) goto B42;
         // cmp w23, #1
-        if (ArmCondition.LT) goto B26;
-        if (w8 != 0) goto B10;
+        if (ArmCondition.LT) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B10:
+    B35:
         goto B12;
 
-    B11:
+    B36:
         // cmp x25, x22
         if (ArmCondition.EQ) goto B22;
 
@@ -46,20 +46,21 @@ class TransformMixerBehaviour
         if (ArmCondition.HS) goto B28;
         if (w8 == 0) goto B17;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B36;
         goto B18;
 
     B17:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B36;
 
     B18:
         UnityEngine.Playables.PlayableExtensions.GetInputWeight<__Il2CppFullySharedGenericStructType>(/* … */);
         if (x23 == 0) goto B27;
         if (x8 == 0) goto B27;
         if (x8 == 0) goto B27;
-        goto B11;
+        // cmp x25, x22
+        if (ArmCondition.NE) goto B12;
 
     B22:
         if (x0 == 0) goto B27;
@@ -69,7 +70,7 @@ class TransformMixerBehaviour
         if (x0 == 0) goto B27;
         UnityEngine.Transform.set_localScale(/* … */);
 
-    B26:
+    B42:
         return;
 
     B27:
@@ -81,12 +82,12 @@ class TransformMixerBehaviour
 
     public void Setup(Transform transform, PlayableDirector director, TimelineClip[] clips)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

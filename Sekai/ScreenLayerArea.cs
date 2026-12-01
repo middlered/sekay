@@ -96,7 +96,7 @@ class ScreenLayerArea
 
     private IEnumerator OnBootProcess()
     {
-        // Generated implementations: 6, 1016 bytes total.
+        // Generated implementations: 6, 1020 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -109,19 +109,19 @@ class ScreenLayerArea
 
     protected override void OnExitScene()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.AreaController.UnloadAll);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected override void OnExitStart()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.AreaController.RefreshMemoryEffect);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -158,10 +158,10 @@ class ScreenLayerArea
         AreaController.InitComponent(/* … */);
         AreaUtility.GetCurrentAreaTimeType(/* … */);
         if (x21 == 0) goto B18;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B9:
+    B20:
         AreaController.InstantiateArea(/* … */);
         if (x0 == 0) goto B18;
         AreaController.InitComponentPostProcess(/* … */);
@@ -245,10 +245,10 @@ class ScreenLayerArea
 
     public void Pause()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.AreaController.PauseWorld);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -278,19 +278,19 @@ class ScreenLayerArea
 
     public void Resume()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.AreaController.ResumeWorld);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SleepCharacters(float duration, float delay)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.AreaController.SleepCharacters);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -308,10 +308,10 @@ class ScreenLayerArea
 
     public void WakeUpCharacters(float duration, float delay)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.AreaController.WakeUpCharacters);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

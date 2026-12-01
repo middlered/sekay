@@ -20,17 +20,17 @@ class AreaIconBase
 
     public void AddTapEvent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         CallIndirect(x9);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B4:
+    B15:
         AreaIconBase.AttachCollider2D(/* … */);
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Equality(/* … */);
@@ -60,12 +60,12 @@ class AreaIconBase
 
     public void AddTapEvent(Vector2 size, Vector2 offset)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         AreaIconBase.AttachCollider2D(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
@@ -96,10 +96,10 @@ class AreaIconBase
     protected void AttachCollider2D()
     {
         CallIndirect(x9);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.AreaIconBase.AttachCollider2D);
     }
 
@@ -258,7 +258,7 @@ class AreaIconBase
     B4:
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B43;
 
     B6:
         System.String.Concat(/* … */);
@@ -275,28 +275,28 @@ class AreaIconBase
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B13:
+    B42:
         CP.LogUtility.LogError(/* … */);
-        goto B35;
+        return Result();
 
     B14:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B6;
 
-    B15:
+    B43:
         _ = UnityEngine.Component.transform;
-        if (x21 == 0) goto B40;
+        if (x20 == 0) goto B40;
         _ = UnityEngine.Object.name;
         CP.GameObjectUtility.Instantiate(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B40;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B31;
+        if (w9 == 0) goto B46;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B32;
 
@@ -336,7 +336,7 @@ class AreaIconBase
         if ((w8 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B31:
+    B46:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B19;

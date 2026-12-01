@@ -48,10 +48,10 @@ class ScreenshotCaptureSiteModel<__Il2CppFullySharedGenericType>
 
     public virtual void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         if (x0 == 0) goto B4;
         TailCall(System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Clear);
@@ -194,24 +194,24 @@ class ScreenshotCaptureSiteModel<__Il2CppFullySharedGenericType>
 
     B47:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
 
-    B55:
+    B60:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B33;
         goto B40;
 
-    B59:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -385,24 +385,24 @@ class ScreenshotCaptureSiteModel<__Il2CppFullySharedGenericType>
 
     B47:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
 
-    B55:
+    B60:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B33;
         goto B40;
 
-    B59:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -413,7 +413,6 @@ class ScreenshotCaptureSiteModel<__Il2CppFullySharedGenericType>
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B3;
-        // cmp w21, #0
         Mysekai.PlayerAvatarPresenter.SetVisible(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -544,24 +543,24 @@ class ScreenshotCaptureSiteModel<__Il2CppFullySharedGenericType>
 
     B47:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
+        goto B60;
 
-    B55:
+    B60:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B33;
         goto B40;
 
-    B59:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -618,10 +617,10 @@ class ScreenshotCaptureSiteModel<__Il2CppFullySharedGenericType>
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -632,13 +631,13 @@ class ScreenshotCaptureSiteModel<__Il2CppFullySharedGenericType>
 
     public int get_SiteId()
     {
-        if ((w9 & (1UL << 0)) != 0) goto B2;
+        if ((w10 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
-        goto B3;
+        goto B12;
 
     B2:
 
-    B3:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         if ((w9 & (1UL << 0)) != 0) goto B5;

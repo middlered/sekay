@@ -10,17 +10,17 @@ class GachaHeaderExtension
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         UserDataManager.add_OnUpdateGachaCeilItem(/* … */);
         UnresolvedCall();
         CallConstructor<Service.GachaItemExchangeDataService>(/* … */);
@@ -32,7 +32,7 @@ class GachaHeaderExtension
 
     private void ExecuteExchange()
     {
-        // Async MoveNext: 1552 bytes, 96 blocks, 35 conditional branches.
+        // Async MoveNext: 1500 bytes, 93 blocks, 32 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.GachaHeaderExtension.UpdateCeilItem x1
         // Async call: Sekai.GachaHeaderExtension.UpdateCeilItemCurrencyButton x1
@@ -41,11 +41,11 @@ class GachaHeaderExtension
         // Async call: Sekai.UserGachaCeilExchangeRequest..ctor x1
         // Async call: Sekai.UserGachaCeilItemExchangeRequest..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1564 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1512 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -95,7 +95,7 @@ class GachaHeaderExtension
 
     private void HideCurrency()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -121,16 +121,16 @@ class GachaHeaderExtension
 
     public void HideGachaBonus()
     {
-        // Async MoveNext: 1056 bytes, 67 blocks, 27 conditional branches.
+        // Async MoveNext: 1044 bytes, 66 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.Triggers.AsyncTriggerExtensions.AwakeAsync x1
         // Async call: Sekai.TweenBase.ClearCallback x1
         // Async call: Sekai.TweenBase.SetCallback x1
         // Async call: UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1088 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -140,16 +140,16 @@ class GachaHeaderExtension
 
     public UniTask HideGachaBonusItemDoubleGaugeAsync()
     {
-        // Async MoveNext: 1184 bytes, 76 blocks, 32 conditional branches.
+        // Async MoveNext: 1172 bytes, 75 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.Triggers.AsyncTriggerExtensions.AwakeAsync x1
         // Async call: Sekai.TweenBase.ClearCallback x1
         // Async call: Sekai.TweenBase.SetCallback x1
         // Async call: UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1216 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -159,16 +159,16 @@ class GachaHeaderExtension
 
     public UniTask HideGachaBonusItemSingleGaugeAsync()
     {
-        // Async MoveNext: 1184 bytes, 76 blocks, 32 conditional branches.
+        // Async MoveNext: 1172 bytes, 75 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.Triggers.AsyncTriggerExtensions.AwakeAsync x1
         // Async call: Sekai.TweenBase.ClearCallback x1
         // Async call: Sekai.TweenBase.SetCallback x1
         // Async call: UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1216 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -178,16 +178,16 @@ class GachaHeaderExtension
 
     public UniTask HideGachaBonusItemSingleShortGaugeAsync()
     {
-        // Async MoveNext: 1184 bytes, 76 blocks, 32 conditional branches.
+        // Async MoveNext: 1172 bytes, 75 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.Triggers.AsyncTriggerExtensions.AwakeAsync x1
         // Async call: Sekai.TweenBase.ClearCallback x1
         // Async call: Sekai.TweenBase.SetCallback x1
         // Async call: UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1216 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -197,16 +197,16 @@ class GachaHeaderExtension
 
     private void HideGachaCeilItem()
     {
-        // Async MoveNext: 1056 bytes, 67 blocks, 27 conditional branches.
+        // Async MoveNext: 1044 bytes, 66 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.Triggers.AsyncTriggerExtensions.AwakeAsync x1
         // Async call: Sekai.TweenBase.ClearCallback x1
         // Async call: Sekai.TweenBase.SetCallback x1
         // Async call: UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1088 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -216,7 +216,7 @@ class GachaHeaderExtension
 
     private void HideTicket()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -249,14 +249,14 @@ class GachaHeaderExtension
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B7;
@@ -293,10 +293,10 @@ class GachaHeaderExtension
 
     private void OnClickDialogOK()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -351,7 +351,7 @@ class GachaHeaderExtension
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         UserDataManager.remove_OnUpdateGachaCeilItem(/* … */);
 
     B5:
@@ -403,15 +403,15 @@ class GachaHeaderExtension
         if (x0 == 0) goto B10;
         // cmp x9, x8
         if (x0 != 0) goto B11;
-        goto B16;
+        goto B23;
 
     B10:
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B23;
 
     B11:
         MasterGachaCeilItem.IsEnableHeaderExchangeButton(/* … */);
-        if (w0 == 0) goto B16;
-        if (x21 == 0) goto B20;
+        if (w0 == 0) goto B23;
+        if (x20 == 0) goto B20;
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x0 == 0) goto B20;
@@ -419,8 +419,8 @@ class GachaHeaderExtension
         if (x0 == 0) goto B20;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B16:
-        if (x21 == 0) goto B20;
+    B23:
+        if (x20 == 0) goto B20;
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x0 == 0) goto B20;
@@ -442,15 +442,15 @@ class GachaHeaderExtension
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         GachaBonusGauge.Setup(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
-        goto B9;
+        goto B12;
 
     B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B9:
+    B12:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -466,7 +466,8 @@ class GachaHeaderExtension
         if (x0 == 0) goto B10;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B10;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         MasterGachaModel.GetGachaBonusLastPoint(/* … */);
         // fcmp s0, s1
         if (ArmCondition.LE) goto B7;
@@ -475,10 +476,10 @@ class GachaHeaderExtension
         GachaBonusItemReceivableDoubleGauge.Setup(/* … */);
 
     B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -495,7 +496,8 @@ class GachaHeaderExtension
         if (x0 == 0) goto B17;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B17;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         MasterGachaModel.GetGachaBonusLastPoint(/* … */);
         // fcmp s0, s1
         if (ArmCondition.HI) goto B7;
@@ -505,10 +507,10 @@ class GachaHeaderExtension
         if (ArmCondition.GE) goto B10;
 
     B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B9:
+    B20:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -526,9 +528,9 @@ class GachaHeaderExtension
         TweenBase.ClearCallback(/* … */);
         if (x0 == 0) goto B17;
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
-        goto B9;
+        goto B20;
 
     B17:
         UnresolvedCall();
@@ -539,7 +541,8 @@ class GachaHeaderExtension
         if (x0 == 0) goto B17;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B17;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         MasterGachaModel.GetGachaBonusLastPoint(/* … */);
         // fcmp s0, s1
         if (ArmCondition.HI) goto B7;
@@ -549,10 +552,10 @@ class GachaHeaderExtension
         if (ArmCondition.LE) goto B10;
 
     B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B9:
+    B20:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -570,9 +573,9 @@ class GachaHeaderExtension
         TweenBase.ClearCallback(/* … */);
         if (x0 == 0) goto B17;
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
-        goto B9;
+        goto B20;
 
     B17:
         UnresolvedCall();
@@ -602,10 +605,10 @@ class GachaHeaderExtension
         GachaUtility.GetMasterGachaCeilExchangeByCeilItemId(/* … */);
         UnresolvedCall();
         GachaHeaderExtension.UpdateCeilItemCurrencyButton(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -613,10 +616,10 @@ class GachaHeaderExtension
         return;
 
     B14:
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B16:
+    B19:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -631,7 +634,8 @@ class GachaHeaderExtension
     {
         if (x0 == 0) goto B23;
         _ = MasterGacha.IsTicketOnlyGacha;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (w0 == 0) goto B12;
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -695,15 +699,15 @@ class GachaHeaderExtension
 
     public void ShowGachaBonus()
     {
-        // Async MoveNext: 992 bytes, 68 blocks, 28 conditional branches.
+        // Async MoveNext: 964 bytes, 66 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.Triggers.AsyncTriggerExtensions.AwakeAsync x1
         // Async call: Sekai.TweenBase.ClearCallback x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1004 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 976 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -713,15 +717,15 @@ class GachaHeaderExtension
 
     public UniTask ShowGachaBonusItemDoubleGaugeAsync()
     {
-        // Async MoveNext: 1120 bytes, 77 blocks, 33 conditional branches.
+        // Async MoveNext: 1092 bytes, 75 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.Triggers.AsyncTriggerExtensions.AwakeAsync x1
         // Async call: Sekai.TweenBase.ClearCallback x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -731,15 +735,15 @@ class GachaHeaderExtension
 
     public UniTask ShowGachaBonusItemSingleGaugeAsync()
     {
-        // Async MoveNext: 1120 bytes, 77 blocks, 33 conditional branches.
+        // Async MoveNext: 1092 bytes, 75 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.Triggers.AsyncTriggerExtensions.AwakeAsync x1
         // Async call: Sekai.TweenBase.ClearCallback x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -749,15 +753,15 @@ class GachaHeaderExtension
 
     public UniTask ShowGachaBonusItemSingleShortGaugeAsync()
     {
-        // Async MoveNext: 1120 bytes, 77 blocks, 33 conditional branches.
+        // Async MoveNext: 1092 bytes, 75 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.Triggers.AsyncTriggerExtensions.AwakeAsync x1
         // Async call: Sekai.TweenBase.ClearCallback x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -767,15 +771,15 @@ class GachaHeaderExtension
 
     private UniTask ShowGachaCeilItem()
     {
-        // Async MoveNext: 1120 bytes, 77 blocks, 33 conditional branches.
+        // Async MoveNext: 1092 bytes, 75 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.Triggers.AsyncTriggerExtensions.AwakeAsync x1
         // Async call: Sekai.TweenBase.ClearCallback x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -802,37 +806,37 @@ class GachaHeaderExtension
 
     public void StopGachaBonusAnimation()
     {
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B10;
         TailCall(Sekai.GachaBonusGauge.StopAnimation);
 
-    B5:
+    B10:
         UnresolvedCall();
     }
 
     public void StopGachaBonusItemDoubleGaugeAnimation()
     {
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B10;
         TailCall(Sekai.GachaBonusItemReceivableDoubleGauge.StopAnimation);
 
-    B5:
+    B10:
         UnresolvedCall();
     }
 
     public void StopGachaBonusItemSingleGaugeAnimation()
     {
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B10;
         TailCall(Sekai.GachaBonusItemReceivableSingleGauge.StopAnimation);
 
-    B5:
+    B10:
         UnresolvedCall();
     }
 
     public void StopGachaBonusItemSingleShortGaugeAnimation()
     {
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B10;
         TailCall(Sekai.GachaBonusItemReceivableSingleGauge.StopAnimation);
 
-    B5:
+    B10:
         UnresolvedCall();
     }
 

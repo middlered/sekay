@@ -38,35 +38,42 @@ class ScreenLayerAddStoryFavorite
 
     B7:
         if (x19 == 0) goto B59;
-        if (x9 != 0) goto B10;
+        if (x9 != 0) goto B60;
         if (x11 == 0) goto B37;
 
-    B10:
-        if (w11 == 0) goto B15;
-        if (w11 == 0) goto B15;
+    B60:
+        // cmp w11, #1
+        if (ArmCondition.NE) goto B15;
+        // cmp w11, #1
+        if (ArmCondition.NE) goto B15;
         if (x10 == 0) goto B39;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x9 == 0) goto B40;
+        if (x9 == 0) goto B70;
 
-    B14:
+    B62:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B71;
+
+    B63:
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B45;
+        goto B46;
 
     B15:
         if (x8 == 0) goto B17;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B17:
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B65;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
-    B19:
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+    B65:
+        if ((w9 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B66:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -75,18 +82,18 @@ class ScreenLayerAddStoryFavorite
     B24:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
-        goto B29;
+        goto B68;
 
-    B27:
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+    B67:
+        if ((w9 & (1UL << 0)) != 0) goto B68;
 
     B28:
         UnresolvedCall();
 
-    B29:
+    B68:
         UnresolvedCall();
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B31;
@@ -94,12 +101,11 @@ class ScreenLayerAddStoryFavorite
 
     B31:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
 
-    B33:
-        // cmp w22, #0
-        goto B56;
+    B69:
+        goto B75;
 
     B34:
         if (x19 == 0) goto B59;
@@ -111,17 +117,12 @@ class ScreenLayerAddStoryFavorite
         goto B58;
 
     B39:
-        if (x9 != 0) goto B14;
+        if (x9 != 0) goto B62;
 
-    B40:
+    B70:
+        if ((w9 & (1UL << 0)) == 0) goto B63;
 
-    B41:
-        if ((w9 & (1UL << 0)) != 0) goto B44;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B45;
-        goto B46;
-
-    B44:
+    B71:
         if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B45:
@@ -130,18 +131,18 @@ class ScreenLayerAddStoryFavorite
     B46:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B49;
+        if ((w9 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B50;
-        goto B51;
+        goto B73;
 
-    B49:
-        if ((w9 & (1UL << 0)) != 0) goto B51;
+    B72:
+        if ((w9 & (1UL << 0)) != 0) goto B73;
 
     B50:
         UnresolvedCall();
 
-    B51:
+    B73:
         UnresolvedCall();
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B53;
@@ -149,16 +150,15 @@ class ScreenLayerAddStoryFavorite
 
     B53:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
 
-    B55:
-        // cmp w22, #0
+    B74:
 
-    B56:
+    B75:
         UnresolvedCall();
-        // cmp w8, #0
-        // cmp w20, w19
+        // cmp w22, w19
+        // ccmp w21, w8, #0, eq
         return Result();
 
     B57:
@@ -174,7 +174,7 @@ class ScreenLayerAddStoryFavorite
 
     private void CreateEventStoryListData()
     {
-        // Generated implementations: 4, 792 bytes total.
+        // Generated implementations: 4, 788 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -311,8 +311,9 @@ class ScreenLayerAddStoryFavorite
 
     private StoryFavoriteSelectListView.ViewData[] GetFilteredEvents()
     {
-        // Generated implementations: 9, 2036 bytes total.
+        // Generated implementations: 10, 2432 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -343,62 +344,97 @@ class ScreenLayerAddStoryFavorite
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B112;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B9;
-        if (x8 == 0) goto B69;
-        if ((w8 & (1UL << 0)) != 0) goto B70;
+        if (w0 == 0) goto B112;
+        if (x8 == 0) goto B160;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
 
-    B6:
+    B70:
+        if (w8 == 0) goto B7;
+
+    B71:
+        if ((w8 & (1UL << 0)) != 0) goto B73;
+
+    B109:
         UnresolvedCall();
-        if (w8 != 0) goto B71;
 
-    B7:
+    B73:
+        if (w8 != 0) goto B111;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B72;
-        goto B73;
 
-    B9:
+    B111:
+        CP.LogUtility.LogError(/* … */);
+        goto B119;
+
+    B112:
         if (x0 == 0) goto B79;
         _ = UI.UIPartsTabGroup.CurrentCell;
-        if (x0 == 0) goto B12;
-        // cmp w11, w10
-        if (ArmCondition.HS) goto B16;
+        if (x21 == 0) goto B79;
+        if (x0 == 0) goto B118;
+        // cmp w11, w9
+        if (ArmCondition.HS) goto B121;
+        // cmp w11, w9
+        if (ArmCondition.LO) goto B122;
 
-    B12:
+    B117:
+        // cmp x9, x8
+        UnresolvedCall();
+        if (w8 != 0) goto B13;
+        goto B17;
+
+    B118:
+        UnresolvedCall();
         if (w8 == 0) goto B17;
 
     B13:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B18;
+        if (w0 == 0) goto B123;
 
-    B14:
-        if (x8 != 0) goto B76;
-        goto B79;
+    B119:
+        if (x8 == 0) goto B79;
+        // cmp w8, #0
+        TailCall(Sekai.StoryFavorite.ScreenLayerAddStoryFavorite.<GetFilteredEvents>g__InternalSort|30_1);
 
-    B16:
-        // cmp x9, x8
+    B121:
+        // cmp x10, x8
+        // cmp w11, w9
+        if (ArmCondition.HS) goto B117;
+
+    B122:
+        UnresolvedCall();
         if (w8 != 0) goto B13;
 
     B17:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B14;
+        if (w0 != 0) goto B119;
 
-    B18:
+    B123:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x0 == 0) goto B79;
+        _ = UIPartsUnitSelectorCell.UnitType;
+        // cmp w0, #7
+        if (ArmCondition.EQ) goto B129;
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B79;
+        if (x0 == 0) goto B79;
         _ = UIPartsUnitSelectorCell.UnitType;
         System.Enum.ToString(/* … */);
-        if (x23 == 0) goto B79;
+        if (x24 == 0) goto B79;
         MasterDataManager.GetMasterUnitStoryIdsByUnit(/* … */);
-        if (x21 == 0) goto B79;
+        if (x23 == 0) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+
+    B129:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B79;
         _ = UIPartsUnitSelectorCell.UnitType;
         if (x24 == 0) goto B79;
         MasterDataManager.GetMasterEventStoryIdsByUnit(/* … */);
@@ -408,116 +444,100 @@ class ScreenLayerAddStoryFavorite
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B132;
         if (x20 == 0) goto B79;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         goto B67;
 
-    B25:
+    B132:
         if (x23 == 0) goto B79;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        if (x20 == 0) goto B44;
 
     B28:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B45;
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w0 & (1UL << 0)) == 0) goto B145;
+        if ((w9 & (1UL << 0)) != 0) goto B134;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
-        goto B34;
+        goto B135;
 
-    B32:
-        if ((w9 & (1UL << 0)) != 0) goto B34;
+    B134:
+        if ((w9 & (1UL << 0)) != 0) goto B135;
 
     B33:
+        UnresolvedCall();
+
+    B135:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x23 == 0) goto B77;
+        if ((w8 & (1UL << 0)) != 0) goto B138;
+        UnresolvedCall();
+
+    B138:
+        StoryFavorite.StoryFavoriteSelectListView.ViewData.SetupCharaList(/* … */);
+        if (x22 == 0) goto B162;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B143;
+
+    B140:
+        if (x0 == 0) goto B162;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B28;
+        // cmp x27, x8
+        if (ArmCondition.LT) goto B140;
+
+    B143:
+        if (x20 == 0) goto B80;
+        UnresolvedCall();
+        goto B28;
+
+    B145:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B146:
+        if (x0 == 0) goto B79;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B49:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B66;
+        if ((w9 & (1UL << 0)) != 0) goto B148;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B54;
+        goto B34;
+
+    B148:
+        if ((w9 & (1UL << 0)) != 0) goto B34;
+
+    B54:
         UnresolvedCall();
 
     B34:
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B77;
-        StoryFavorite.StoryFavoriteSelectListView.ViewData.IsAppearCharacters(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B28;
-        UnresolvedCall();
-        goto B28;
-
-    B37:
-        if ((w9 & (1UL << 0)) != 0) goto B40;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B41;
-        goto B42;
-
-    B40:
-        if ((w9 & (1UL << 0)) != 0) goto B42;
-
-    B41:
+        if (x22 == 0) goto B78;
+        if ((w8 & (1UL << 0)) != 0) goto B151;
         UnresolvedCall();
 
-    B42:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x0 == 0) goto B77;
-        StoryFavorite.StoryFavoriteSelectListView.ViewData.IsAppearCharacters(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B80;
+    B151:
+        StoryFavorite.StoryFavoriteSelectListView.ViewData.SetupCharaList(/* … */);
+        if (x28 == 0) goto B163;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B157;
 
-    B44:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if (w0 != 0) goto B37;
-
-    B45:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-
-    B46:
-        if (x21 == 0) goto B79;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        if (x20 == 0) goto B65;
-
-    B49:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B66;
-        if ((w9 & (1UL << 0)) != 0) goto B53;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B54;
-        goto B55;
-
-    B53:
-        if ((w9 & (1UL << 0)) != 0) goto B55;
-
-    B54:
-        UnresolvedCall();
-
-    B55:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x21 == 0) goto B78;
-        StoryFavorite.StoryFavoriteSelectListView.ViewData.IsAppearCharacters(/* … */);
+    B154:
+        if (x0 == 0) goto B163;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B49;
+        // cmp x27, x8
+        if (ArmCondition.LT) goto B154;
+
+    B157:
+        if (x20 == 0) goto B81;
         UnresolvedCall();
         goto B49;
-
-    B58:
-        if ((w9 & (1UL << 0)) != 0) goto B61;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B62;
-        goto B63;
-
-    B61:
-        if ((w9 & (1UL << 0)) != 0) goto B63;
-
-    B62:
-        UnresolvedCall();
-
-    B63:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x0 == 0) goto B78;
-        StoryFavorite.StoryFavoriteSelectListView.ViewData.IsAppearCharacters(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B81;
-
-    B65:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if (w0 != 0) goto B58;
 
     B66:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -525,33 +545,29 @@ class ScreenLayerAddStoryFavorite
     B67:
         if (x8 == 0) goto B79;
         // cmp w8, #0
-        StoryFavorite.ScreenLayerAddStoryFavorite.<GetFilteredEvents>g__InternalSort|30_2(/* … */);
+        StoryFavorite.ScreenLayerAddStoryFavorite.<GetFilteredEvents>g__InternalSort|30_1(/* … */);
         return Result();
 
-    B69:
+    B160:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B70;
 
-    B70:
-        if (w8 == 0) goto B7;
-
-    B71:
-        if ((w8 & (1UL << 0)) != 0) goto B73;
-
-    B72:
+    B6:
         UnresolvedCall();
+        if (w8 != 0) goto B71;
 
-    B73:
-        if (w8 != 0) goto B75;
+    B7:
         UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B109;
+        goto B73;
 
-    B75:
-        CP.LogUtility.LogError(/* … */);
-        if (x8 == 0) goto B79;
+    B162:
+        UnresolvedCall();
+        goto B82;
 
-    B76:
-        // cmp w8, #0
-        TailCall(Sekai.StoryFavorite.ScreenLayerAddStoryFavorite.<GetFilteredEvents>g__InternalSort|30_2);
+    B163:
+        UnresolvedCall();
+        goto B82;
 
     B77:
         UnresolvedCall();
@@ -572,46 +588,44 @@ class ScreenLayerAddStoryFavorite
         UnresolvedCall();
 
     B82:
+        goto B164;
+        goto B164;
         goto B98;
-        goto B102;
         goto B98;
+        goto B164;
         goto B98;
-        goto B102;
-        goto B102;
+        goto B164;
         goto B98;
-        goto B102;
+        goto B164;
         goto B98;
-        goto B102;
+        goto B164;
         goto B98;
-        goto B102;
+        goto B164;
         goto B98;
-        goto B102;
-        goto B98;
-        goto B102;
 
-    B98:
+    B164:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B101;
+        if (ArmCondition.NE) goto B167;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B67;
         UnresolvedCall();
 
-    B101:
+    B167:
         UnresolvedCall();
         goto B106;
 
-    B102:
+    B98:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B105;
+        if (ArmCondition.NE) goto B100;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 == 0) goto B46;
+        if (x23 == 0) goto B146;
         UnresolvedCall();
 
-    B105:
+    B100:
         UnresolvedCall();
 
     B106:
@@ -621,7 +635,7 @@ class ScreenLayerAddStoryFavorite
 
     private bool HasComment(string storyType, int storyId)
     {
-        // Generated implementations: 2, 108 bytes total.
+        // Generated implementations: 2, 104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -648,7 +662,7 @@ class ScreenLayerAddStoryFavorite
 
     private UniTask InitData()
     {
-        // Async MoveNext: 1600 bytes, 84 blocks, 31 conditional branches.
+        // Async MoveNext: 1596 bytes, 84 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.StoryFavorite.ScreenLayerAddStoryFavorite.SetupFilterSettings x1
         // Async call: Sekai.StoryFavorite.ScreenLayerAddStoryFavorite.UpdateButtons x1
@@ -661,11 +675,11 @@ class ScreenLayerAddStoryFavorite
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.GameObject.SetActive x4
-        // Generated implementations: 4, 1672 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1668 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -675,24 +689,24 @@ class ScreenLayerAddStoryFavorite
 
     private bool IsAppliedFilter()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w8, #0
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArgBase)
     {
-        // Async MoveNext: 1180 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1120 bytes, 66 blocks, 27 conditional branches.
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 1192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1132 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -728,14 +742,14 @@ class ScreenLayerAddStoryFavorite
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B10;
+        if (x21 == 0) goto B10;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B10;
@@ -804,15 +818,15 @@ class ScreenLayerAddStoryFavorite
 
     private void OnClickSetButton()
     {
-        // Async MoveNext: 1936 bytes, 124 blocks, 53 conditional branches.
+        // Async MoveNext: 1868 bytes, 120 blocks, 49 conditional branches.
         // Async call: Sekai.ScreenManager.BackUIScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Enum.ToString x1
-        // Generated implementations: 2, 1948 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1880 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -822,7 +836,7 @@ class ScreenLayerAddStoryFavorite
 
     private void OnClickSetCommentButton()
     {
-        // Generated implementations: 3, 648 bytes total.
+        // Generated implementations: 3, 640 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -859,15 +873,14 @@ class ScreenLayerAddStoryFavorite
         UnresolvedCall();
         if (x21 == 0) goto B10;
         UnresolvedCall();
-        // cmp w8, #0
         if (x0 == 0) goto B11;
 
     B7:
         StoryFavoriteCommentSettingDialog.Setup(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1035,13 +1048,13 @@ class ScreenLayerAddStoryFavorite
         if (w1 != 0) goto B13;
         if (x20 == 0) goto B16;
         UnresolvedCall();
-        goto B15;
+        goto B17;
 
     B13:
         if (x20 == 0) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
 
-    B15:
+    B17:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
         return;
@@ -1127,7 +1140,7 @@ class ScreenLayerAddStoryFavorite
 
     private void SetStoryFavoriteComment(StoryFavoriteCommentSettingDialog dialog)
     {
-        // Async MoveNext: 1848 bytes, 104 blocks, 38 conditional branches.
+        // Async MoveNext: 1812 bytes, 101 blocks, 35 conditional branches.
         // Async call: CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: Sekai.NGWordChecker.CheckNGWords x1
         // Async call: Sekai.NGWordChecker.ShowNGWordSubWindow x1
@@ -1140,11 +1153,11 @@ class ScreenLayerAddStoryFavorite
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>.get_Value x2
         // Async call: System.Object..ctor x2
         // Async call: System.String.IsNullOrEmpty x1
-        // Generated implementations: 4, 2416 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2364 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1221,16 +1234,16 @@ class ScreenLayerAddStoryFavorite
 
     private void WaitResetVerticalNormalizedPositionAsync(StoryFavoriteCommentSettingDialog dialog)
     {
-        // Async MoveNext: 992 bytes, 60 blocks, 25 conditional branches.
+        // Async MoveNext: 948 bytes, 57 blocks, 22 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.StoryFavoriteCommentSettingDialog.ResetVerticalNormalizedPosition x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate x1
-        // Generated implementations: 2, 1004 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 960 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

@@ -5,17 +5,17 @@ class IncidentLightMixerBehaviour
 {
     public IncidentLightMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.PostEffectMixerBehaviourBase<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericStructType>..ctor);
     }
 
     protected override void DisablePostEffect(IPostEffect target, IncidentLightOrder paramType)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B2:
         if (x20 == 0) goto B10;
@@ -32,9 +32,9 @@ class IncidentLightMixerBehaviour
         UnresolvedCall();
         goto B12;
 
-    B8:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B9:
         UnresolvedCall();
@@ -51,7 +51,7 @@ class IncidentLightMixerBehaviour
 
     protected override void OnSetupClip(TimelineClip[] clips)
     {
-        // Generated implementations: 4, 112 bytes total.
+        // Generated implementations: 4, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -76,7 +76,7 @@ class IncidentLightMixerBehaviour
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B24;
+        if (x19 == 0) goto B38;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -116,7 +116,7 @@ class IncidentLightMixerBehaviour
         UnresolvedCall();
 
     B18:
-        if (x23 != 0) goto B22;
+        if (x23 != 0) goto B33;
         if (w9 != 0) goto B21;
         UnresolvedCall();
 
@@ -125,34 +125,31 @@ class IncidentLightMixerBehaviour
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B22:
+    B33:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B25;
-        goto B26;
-
-    B24:
-        return;
-
-    B25:
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
     B26:
-        if (x23 != 0) goto B30;
-        if (w9 != 0) goto B29;
+        if (x23 != 0) goto B37;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B29:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B30:
+    B37:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.Setup(/* … */);
         Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.Setup(/* … */);
         TailCall(Sekai.Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.Setup);
+
+    B38:
+        return;
 
     B31:
         UnresolvedCall();

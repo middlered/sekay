@@ -10,7 +10,7 @@ class ScreenLayerMasterLesson
 
     private void CreateCellData()
     {
-        // Generated implementations: 9, 564 bytes total.
+        // Generated implementations: 9, 548 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -172,12 +172,12 @@ class ScreenLayerMasterLesson
     B41:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B60;
-        if ((w9 & (1UL << 0)) != 0) goto B45;
+        if ((w9 & (1UL << 0)) != 0) goto B132;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B46;
         goto B47;
 
-    B45:
+    B132:
         if ((w9 & (1UL << 0)) != 0) goto B47;
 
     B46:
@@ -186,12 +186,12 @@ class ScreenLayerMasterLesson
     B47:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B50;
+        if ((w9 & (1UL << 0)) != 0) goto B133;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B51;
         goto B52;
 
-    B50:
+    B133:
         if ((w9 & (1UL << 0)) != 0) goto B52;
 
     B51:
@@ -200,12 +200,12 @@ class ScreenLayerMasterLesson
     B52:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B55;
+        if ((w9 & (1UL << 0)) != 0) goto B134;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B56;
         goto B57;
 
-    B55:
+    B134:
         if ((w9 & (1UL << 0)) != 0) goto B57;
 
     B56:
@@ -384,17 +384,17 @@ class ScreenLayerMasterLesson
 
     B2:
         ScreenLayerPracticeItemSelectBase.CreateData(/* … */);
-        if (x8 == 0) goto B7;
-        if (x0 == 0) goto B7;
+        if (x8 == 0) goto B5;
+        if (x0 == 0) goto B5;
         _ = MasterCardRarity.Type;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         CardUtility.GetMasterRankLvMax(/* … */);
         TailCall(Sekai.ScreenLayerMasterLesson.CreateCellData);
 
-    B7:
+    B5:
         UnresolvedCall();
     }
 
@@ -443,10 +443,10 @@ class ScreenLayerMasterLesson
 
     protected override int GetMaxExpValue()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -474,12 +474,12 @@ class ScreenLayerMasterLesson
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -521,26 +521,24 @@ class ScreenLayerMasterLesson
 
     B23:
         UnresolvedCall();
-        goto B30;
-        goto B30;
         goto B31;
-        goto B30;
         goto B31;
-        goto B30;
-        goto B30;
-
-    B30:
+        goto B31;
+        goto B31;
+        goto B31;
+        goto B31;
+        goto B31;
 
     B31:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B34;
+        if (ArmCondition.NE) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
 
-    B34:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -645,14 +643,14 @@ class ScreenLayerMasterLesson
 
     B2:
         ScreenLayerPracticeItemSelectBase.OnClickDecide(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x22 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         ScreenLayerMasterLesson.GetSelectedMasterLessonCostIds(/* … */);
         Utility.MasterLessonUtility.GetConfirmationText(/* … */);
@@ -686,7 +684,7 @@ class ScreenLayerMasterLesson
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B15;
+        if (x22 == 0) goto B15;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -745,7 +743,7 @@ class ScreenLayerMasterLesson
 
     private UniTaskVoid OnExitedPracticeResultCallBack(int masterRankBefore, int masterRankAfter)
     {
-        // Async MoveNext: 2224 bytes, 121 blocks, 46 conditional branches.
+        // Async MoveNext: 2188 bytes, 118 blocks, 43 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: ImprovedLinq.Count<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.DialogUtility.ShowGetCostumeDialog x1
@@ -761,11 +759,11 @@ class ScreenLayerMasterLesson
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 9, 3580 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 9, 3528 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -803,7 +801,7 @@ class ScreenLayerMasterLesson
 
     B5:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B68;
         goto B53;
 
     B7:
@@ -821,23 +819,20 @@ class ScreenLayerMasterLesson
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B53;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B68:
+        if (x9 == 0) goto B69;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B70;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B69:
         UnresolvedCall();
-        goto B17;
-
-    B16:
-
-    B17:
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B57;
+
+    B18:
 
     B19:
         if (x9 == 0) goto B23;
@@ -895,6 +890,13 @@ class ScreenLayerMasterLesson
         UnresolvedCall();
         goto B43;
 
+    B70:
+        CallIndirect(x9);
+        if (x0 != 0) goto B18;
+
+    B57:
+        goto B35;
+
     B42:
 
     B43:
@@ -941,26 +943,23 @@ class ScreenLayerMasterLesson
 
     B56:
 
-    B57:
-        goto B35;
-
     B58:
         UnresolvedCall();
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
+        goto B71;
 
-    B63:
+    B71:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B67;
+        if (ArmCondition.NE) goto B73;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B37;
         goto B44;
 
-    B67:
+    B73:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1014,12 +1013,8 @@ class ScreenLayerMasterLesson
     B11:
 
     B12:
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B16;
-        goto B17;
-
-    B15:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -1036,8 +1031,6 @@ class ScreenLayerMasterLesson
         UnresolvedCall();
         if (x19 == 0) goto B26;
         UnresolvedCall();
-        if (x0 == 0) goto B27;
-        if (w8 == 0) goto B28;
         UnresolvedCall();
         if (w8 != 0) goto B24;
         UnresolvedCall();
@@ -1048,20 +1041,17 @@ class ScreenLayerMasterLesson
     B25:
         return;
 
+    B31:
+        if ((w9 & (1UL << 0)) == 0) goto B16;
+        goto B17;
+
     B26:
-        UnresolvedCall();
-
-    B27:
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B28:
         UnresolvedCall();
     }
 
     private void ShowResultDialog()
     {
-        // Generated implementations: 1, 212 bytes total.
+        // Generated implementations: 1, 204 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1087,14 +1077,14 @@ class ScreenLayerMasterLesson
         UnresolvedCall();
         CallConstructor<MasterLessonResultSubWindowDialog.DataShip>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B10:
+    B14:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x22 == 0) goto B13;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (x0 == 0) goto B13;
         TailCall(Sekai.PracticeResultDialogBase<object>.Setup);
@@ -1128,18 +1118,18 @@ class ScreenLayerMasterLesson
         if (x0 == 0) goto B35;
         UIPartsMasterLevel.Setup(/* … */);
         if (x8 == 0) goto B35;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B40;
         UnresolvedCall();
 
-    B11:
+    B40:
         CardUtility.GetTotalPower(/* … */);
         if (x8 == 0) goto B35;
-        // cmp w24, w20
+        // cmp w23, w20
         if (ArmCondition.EQ) goto B16;
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B15:
+    B44:
         CardUtility.GetMasterRankBonus(/* … */);
 
     B16:

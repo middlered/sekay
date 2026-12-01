@@ -114,19 +114,19 @@ class SpecificTypeStateMachine<__Il2CppFullySharedGenericType, object>
 
     public void Enter()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.Enter);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Exit()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.Exit);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -159,10 +159,10 @@ class SpecificTypeStateMachine<__Il2CppFullySharedGenericType, object>
 
     public void Update()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.Update);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

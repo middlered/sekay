@@ -52,7 +52,7 @@ class ResourceBoxUtility
 
     public static string GetResourceDescription(int resourceId, ResourceType resourceType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -61,18 +61,70 @@ class ResourceBoxUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B81:
+        // cmp w21, #0xa
+        if (ArmCondition.LE) goto B88;
+        // cmp w21, #0x28
+        if (ArmCondition.LE) goto B96;
+        // cmp w21, #0x29
+        if (ArmCondition.EQ) goto B13;
+        // cmp w21, #0x2a
+        if (ArmCondition.EQ) goto B31;
         // cmp w21, #0x2b
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        WordingManager.Get(/* … */);
+        if (ArmCondition.NE) goto B7;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B38;
+        MasterDataManager.GetMysekaiTool(/* … */);
+        if (x0 == 0) goto B42;
 
     B7:
         return Result();
+
+    B88:
+        // cmp w21, #1
+        if (ArmCondition.GT) goto B92;
+        if (w21 == 0) goto B100;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B7;
+        if (w8 != 0) goto B91;
+        UnresolvedCall();
+
+    B91:
+        WordingManager.Get(/* … */);
+        return Result();
+
+    B92:
+        // cmp w21, #2
+        if (ArmCondition.EQ) goto B8;
+        // cmp w21, #0xa
+        if (ArmCondition.NE) goto B7;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B35;
+        MasterDataManager.GetMasterPracticeTicket(/* … */);
+        if (x0 != 0) goto B30;
+        UnresolvedCall();
+        goto B79;
+
+    B96:
+        // cmp w21, #0xb
+        if (ArmCondition.EQ) goto B28;
+        // cmp w21, #0xd
+        if (ArmCondition.NE) goto B7;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B36;
+        MasterDataManager.GetMasterBoostItem(/* … */);
+        if (x0 == 0) goto B41;
+        return Result();
+
+    B100:
+        if (w8 != 0) goto B102;
+        UnresolvedCall();
+
+    B102:
+        WordingManager.Get(/* … */);
+        return Result();
+
+    B8:
         UnresolvedCall();
         CallConstructor<MasterMaterialModel>(/* … */);
         if (w8 != 0) goto B10;
@@ -85,33 +137,15 @@ class ResourceBoxUtility
         if ((w0 & (1UL << 0)) == 0) goto B34;
         _ = MasterMaterialModel.FlavorText2;
         return Result();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B35;
-        MasterDataManager.GetMasterBoostItem(/* … */);
-        if (x0 == 0) goto B41;
-        return Result();
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
 
-    B18:
-        WordingManager.Get(/* … */);
-        return Result();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B36;
-        MasterDataManager.GetMasterMysekaiMaterial(/* … */);
-        if (x0 == 0) goto B42;
-        return Result();
+    B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
-        MasterDataManager.GetMysekaiItem(/* … */);
+        MasterDataManager.GetMasterMysekaiMaterial(/* … */);
         if (x0 == 0) goto B43;
         return Result();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B38;
-        MasterDataManager.GetMasterPracticeTicket(/* … */);
-        if (x0 != 0) goto B30;
-        UnresolvedCall();
-        goto B79;
+
+    B28:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B39;
         MasterDataManager.GetMasterSkillPracticeTicket(/* … */);
@@ -119,9 +153,11 @@ class ResourceBoxUtility
 
     B30:
         return Result();
+
+    B31:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B40;
-        MasterDataManager.GetMysekaiTool(/* … */);
+        MasterDataManager.GetMysekaiItem(/* … */);
         if (x0 == 0) goto B45;
         return Result();
 
@@ -270,7 +306,7 @@ class ResourceBoxUtility
 
     public static string GetResourceName(int resourceId, ResourceType resourceType, bool useFreeJewelText = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B359;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -301,9 +337,9 @@ class ResourceBoxUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B359:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Utility.ResourceBoxUtility.<>c__DisplayClass9_0>(/* … */);
         if (x20 == 0) goto B153;
         // cmp w23, #0x3e4
         if (ArmCondition.GT) goto B9;
@@ -1016,17 +1052,17 @@ class ResourceBoxUtility
         if (x21 == 0) goto B11;
         MasterResourceBox.IsExistDetails(/* … */);
         if (w0 == 0) goto B11;
-        if (x23 == 0) goto B12;
+        if (x24 == 0) goto B12;
         // cmp w8, #1
         if (x20 == 0) goto B10;
         if (ArmCondition.LT) goto B11;
 
-    B8:
+    B17:
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         UnresolvedCall();
-        // cmp x24, x8
-        if (ArmCondition.LT) goto B8;
+        // cmp x25, x8
+        if (ArmCondition.LT) goto B17;
         goto B11;
 
     B10:
@@ -1062,17 +1098,17 @@ class ResourceBoxUtility
         if (x0 == 0) goto B12;
         MasterResourceBox.IsExistDetails(/* … */);
         if (w0 == 0) goto B12;
-        if (x22 == 0) goto B13;
+        if (x23 == 0) goto B13;
         // cmp w8, #1
         if (x19 == 0) goto B11;
         if (ArmCondition.LT) goto B12;
 
-    B9:
+    B18:
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         UnresolvedCall();
-        // cmp x23, x8
-        if (ArmCondition.LT) goto B9;
+        // cmp x24, x8
+        if (ArmCondition.LT) goto B18;
         goto B12;
 
     B11:

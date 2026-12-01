@@ -5,64 +5,60 @@ class LiveMultiplayController
 {
     public LiveMultiplayController()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.CheerfulCarnival.MultiplayControllerBase<object>..ctor);
     }
 
     protected override void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.CheerfulCarnival.MultiplayControllerBase<object>.Awake);
     }
 
     public static void DestroyInstance()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B11;
-        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B13;
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B0;
+        UnresolvedCall();
 
-    B3:
+    B0:
+        if ((w8 & (1UL << 0)) == 0) goto B25;
         if (w8 == 0) goto B14;
+
+    B4:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B15;
 
-    B5:
-        if (w8 != 0) goto B7;
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
         if (x0 == 0) goto B16;
         CheerfulCarnival.MultiplayControllerBase<object>.Destroy(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B10:
+    B24:
         TailCall(Unresolved);
 
-    B11:
+    B25:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-
-    B12:
-        UnresolvedCall();
-        if (w8 != 0) goto B3;
-
-    B13:
-        UnresolvedCall();
-        goto B3;
+        if (w8 != 0) goto B4;
 
     B14:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B22;
 
     B15:
         return;
@@ -83,31 +79,37 @@ class LiveMultiplayController
 
     public static LiveMultiplayController GetOrCreateInstance()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B22;
         if (w8 == 0) goto B8;
+
+    B5:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B9;
 
-    B6:
-        if (w8 == 0) goto B15;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+
+    B3:
+        UnresolvedCall();
 
     B7:
         return Result();
 
+    B22:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
+
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B21;
 
     B9:
         UnresolvedCall();
@@ -118,24 +120,21 @@ class LiveMultiplayController
         UnityEngine.Transform.SetParent(/* … */);
         UnityEngine.Object.set_name(/* … */);
         UnityEngine.GameObject.AddComponent<object>(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B13:
+    B24:
         UnresolvedCall();
-        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B27;
         UnityEngine.Object.DontDestroyOnLoad(/* … */);
-        if (w8 != 0) goto B7;
-
-    B15:
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B3;
         goto B7;
 
-    B16:
+    B27:
         UnresolvedCall();
         UnityEngine.Object.DontDestroyOnLoad(/* … */);
-        if (w8 != 0) goto B7;
-        goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        goto B7;
 
     B18:
         UnresolvedCall();
@@ -143,10 +142,10 @@ class LiveMultiplayController
 
     protected override MultiplayControllerBase<LiveRoom> GetStaticInstance()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return Result();
     }
 
@@ -163,31 +162,31 @@ class LiveMultiplayController
     B4:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B8;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
-        goto B15;
+        goto B22;
 
     B8:
-        if (x20 == 0) goto B11;
+        if (x20 == 0) goto B18;
         // cmp w11, w10
-        if (ArmCondition.HS) goto B13;
+        if (ArmCondition.HS) goto B20;
 
-    B11:
-        if (w9 != 0) goto B16;
-        goto B14;
+    B18:
+        if ((w9 & (1UL << 0)) == 0) goto B21;
 
-    B13:
+    B19:
+        TailCall(Unresolved);
+
+    B20:
         // cmp x9, x8
-        if (w9 != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B19;
 
-    B14:
+    B21:
         UnresolvedCall();
 
-    B15:
-
-    B16:
+    B22:
         TailCall(Unresolved);
     }
 
@@ -246,37 +245,35 @@ class LiveMultiplayController
 
     public override bool get_ExistInstance()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B6;
-        TailCall(UnityEngine.Object.op_Inequality);
-
-    B6:
+    B9:
+        if (w8 != 0) goto B11;
         UnresolvedCall();
+
+    B11:
         TailCall(UnityEngine.Object.op_Inequality);
     }
 
     public static bool get_Exsits()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B6;
-        TailCall(UnityEngine.Object.op_Inequality);
-
-    B6:
+    B9:
+        if (w8 != 0) goto B11;
         UnresolvedCall();
+
+    B11:
         TailCall(UnityEngine.Object.op_Inequality);
     }
 
@@ -291,10 +288,10 @@ class LiveMultiplayController
 
     protected static void set_Instance(LiveMultiplayController value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 

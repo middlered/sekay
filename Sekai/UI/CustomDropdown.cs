@@ -78,10 +78,10 @@ class CustomDropdown
 
     public bool Contains(int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = TMPro.TMP_Dropdown.options;
         if (x0 == 0) goto B4;
         // cmp w8, w19
@@ -100,12 +100,12 @@ class CustomDropdown
 
     protected override GameObject CreateDropdownList(GameObject template)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         TMPro.TMP_Dropdown.CreateDropdownList(/* … */);
         if (x0 == 0) goto B4;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -132,22 +132,17 @@ class CustomDropdown
 
     public override void OnPointerClick(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        _ = TMPro.TMP_Dropdown.IsExpanded;
-        if ((w0 & (1UL << 0)) == 0) goto B4;
-        goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B3:
-        UnresolvedCall();
-        UnresolvedCall();
+    B12:
         _ = TMPro.TMP_Dropdown.IsExpanded;
         if ((w0 & (1UL << 0)) != 0) goto B8;
-
-    B4:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         UI.CustomSelectableDefine.PlaySE(/* … */);
         TMPro.TMP_Dropdown.OnPointerClick(/* … */);
         UI.CustomDropdown.SetLayout(/* … */);
@@ -238,7 +233,8 @@ class CustomDropdown
     B6:
         if (x0 == 0) goto B34;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x8 == 0) goto B34;
         if (w8 != 0) goto B11;
         UnresolvedCall();
@@ -248,17 +244,15 @@ class CustomDropdown
         if (x8 == 0) goto B34;
         if (x0 == 0) goto B34;
         _ = UnityEngine.RectTransform.rect;
-        _ = UnityEngine.Component.transform;
-        if (x0 != 0) goto B17;
-        goto B34;
+        goto B38;
 
     B15:
         if (x20 == 0) goto B34;
         _ = UnityEngine.RectTransform.sizeDelta;
+
+    B38:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B34;
-
-    B17:
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B34;
         _ = UnityEngine.RectTransform.sizeDelta;
@@ -272,12 +266,12 @@ class CustomDropdown
         UnityEngine.RectTransform.set_offsetMax(/* … */);
         if (x0 == 0) goto B34;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B25;
+        if (w9 == 0) goto B41;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B26;
         goto B33;
 
-    B25:
+    B41:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B33;

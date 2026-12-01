@@ -10,17 +10,17 @@ class AnotherVocalShopCellViewData
 
     public bool ExistsCharacterByUnitType(UnitType unitType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MasterMusicVocalModel.ExistsCharacterByUnitType);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override void Setup(int shopId, UserShopItem userData)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -29,7 +29,7 @@ class AnotherVocalShopCellViewData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UI.MusicShopCellDataBase.Setup(/* … */);
         if (x8 == 0) goto B14;
         if (x8 == 0) goto B14;
@@ -79,10 +79,10 @@ class AnotherVocalShopCellViewData
 
     public override long get_PublishedAt()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MasterShopItemModel.get_StartAt);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

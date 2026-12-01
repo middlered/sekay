@@ -28,7 +28,7 @@ class GameCharacterSmallIconConfiguration
 
     public GameCharacterSmallIconConfiguration(Character2DModel character2D)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -36,66 +36,25 @@ class GameCharacterSmallIconConfiguration
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B10;
+        if (x20 == 0) goto B38;
         _ = Character2DModel.CharacterId;
-        if (x20 == 0) goto B10;
+        if (x21 == 0) goto B38;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x0 == 0) goto B17;
         _ = MasterGameCharacter.SupportUnitType;
         // cmp w0, #1
-        if (ArmCondition.NE) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B8:
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B11;
-        if (x19 != 0) goto B12;
-
-    B10:
-        UnresolvedCall();
-
-    B11:
-        if (x19 == 0) goto B10;
-
-    B12:
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        GameCharacterSmallIconConfiguration.GetSmallCharacterIconSpriteName(/* … */);
-        TailCall(Unresolved);
+        if (ArmCondition.NE) goto B33;
+        GameCharacterSmallIconConfiguration.GetAppendText(/* … */);
+        goto B34;
 
     B17:
         _ = Character2DModel.CharacterId;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B22;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
-
-    B19:
-        UnresolvedCall();
-        if (w8 != 0) goto B24;
-
-    B20:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B25;
-        goto B26;
-
-    B22:
-        UnresolvedCall();
+        if (x8 == 0) goto B37;
         if ((w8 & (1UL << 0)) == 0) goto B19;
 
     B23:
@@ -114,6 +73,37 @@ class GameCharacterSmallIconConfiguration
     B28:
         CP.LogUtility.LogError(/* … */);
         return Result();
+
+    B33:
+
+    B34:
+        if (x19 == 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        GameCharacterSmallIconConfiguration.GetSmallCharacterIconSpriteName(/* … */);
+        TailCall(Unresolved);
+
+    B37:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+
+    B19:
+        UnresolvedCall();
+        if (w8 != 0) goto B24;
+
+    B20:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B25;
+        goto B26;
+
+    B38:
+        UnresolvedCall();
     }
 
     public GameCharacterSmallIconConfiguration(int gameCharacterId)

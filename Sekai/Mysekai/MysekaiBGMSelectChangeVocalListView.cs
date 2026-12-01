@@ -5,10 +5,10 @@ class MysekaiBGMSelectChangeVocalListView
 {
     public MysekaiBGMSelectChangeVocalListView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(FancyScrollView.FancyScrollRect<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -47,10 +47,10 @@ class MysekaiBGMSelectChangeVocalListView
 
     protected override GameObject get_CellPrefab()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Component.get_gameObject);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

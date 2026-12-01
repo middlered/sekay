@@ -10,14 +10,14 @@ class NPCAvatarTutorialWaitingObjective
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 1060 bytes, 61 blocks, 27 conditional branches.
+        // Async MoveNext: 1016 bytes, 58 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1080 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1036 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

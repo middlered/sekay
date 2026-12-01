@@ -10,7 +10,7 @@ class MasterVirtualLiveSetlist
 
     public int[] get_Character3dIds()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -18,77 +18,83 @@ class MasterVirtualLiveSetlist
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B4:
+    B36:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B39;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x19 == 0) goto B34;
+        if (x20 == 0) goto B34;
         UnresolvedCall();
 
-    B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+    B39:
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B9:
+    B40:
         UnresolvedCall();
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B43;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x19 == 0) goto B34;
+        if (x20 == 0) goto B34;
         UnresolvedCall();
 
-    B12:
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+    B43:
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
-    B14:
+    B44:
         UnresolvedCall();
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B47;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x19 == 0) goto B34;
+        if (x20 == 0) goto B34;
         UnresolvedCall();
 
-    B17:
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+    B47:
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
 
-    B19:
+    B48:
         UnresolvedCall();
-        if (w8 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B51;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x19 == 0) goto B34;
+        if (x20 == 0) goto B34;
         UnresolvedCall();
 
-    B22:
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+    B51:
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B24:
+    B52:
         UnresolvedCall();
-        if (w8 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B55;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x19 == 0) goto B34;
+        if (x20 == 0) goto B34;
         UnresolvedCall();
 
-    B27:
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+    B55:
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
 
-    B29:
+    B56:
         UnresolvedCall();
-        if (w8 == 0) goto B32;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B59;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x19 == 0) goto B34;
+        if (x20 == 0) goto B34;
         UnresolvedCall();
         goto B33;
 
-    B32:
-        if (x19 == 0) goto B34;
+    B59:
+        if (x20 == 0) goto B34;
 
     B33:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);

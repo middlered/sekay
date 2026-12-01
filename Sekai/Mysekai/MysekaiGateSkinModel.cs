@@ -104,7 +104,7 @@ class MysekaiGateSkinModel
 
     public void SetupUserData()
     {
-        // Generated implementations: 2, 132 bytes total.
+        // Generated implementations: 2, 128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -152,24 +152,24 @@ class MysekaiGateSkinModel
         goto B24;
 
     B16:
-        if (w8 == 0) goto B19;
-        if (x21 != 0) goto B23;
+        if (w8 == 0) goto B28;
+        if (x1 != 0) goto B30;
         goto B20;
 
-    B19:
+    B28:
         UnresolvedCall();
-        if (x21 != 0) goto B23;
+        if (x1 != 0) goto B30;
 
     B20:
-        if (w9 != 0) goto B22;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B22:
+    B29:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B23:
+    B30:
         ImprovedLinq.All<__Il2CppFullySharedGenericType>(/* … */);
 
     B24:

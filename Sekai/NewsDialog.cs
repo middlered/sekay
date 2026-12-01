@@ -45,7 +45,7 @@ class NewsDialog
 
     private void CreateListData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B94;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -65,25 +65,25 @@ class NewsDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B94:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B48;
 
-    B4:
-        // cmp w25, w9
+    B96:
+        // cmp w24, w9
         if (ArmCondition.GE) goto B48;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x26 == 0) goto B49;
-        if (x21 == 0) goto B50;
+        if (x20 == 0) goto B50;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         <PrivateImplementationDetails>.ComputeStringHash(/* … */);
-        // cmp w0, w8
+        // cmp w0, w28
         if (ArmCondition.HS) goto B13;
         // cmp w0, w8
         if (ArmCondition.EQ) goto B24;
@@ -187,60 +187,60 @@ class NewsDialog
     B46:
         if (x0 == 0) goto B51;
         UnresolvedCall();
-        if (x8 != 0) goto B4;
+        if (x8 != 0) goto B96;
 
     B48:
         return;
 
     B49:
         UnresolvedCall();
-        goto B92;
+        goto B102;
 
     B50:
         UnresolvedCall();
-        goto B92;
+        goto B102;
 
     B51:
         UnresolvedCall();
-        goto B92;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
+        goto B102;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
+        goto B99;
 
-    B86:
+    B99:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B93;
+        if (ArmCondition.NE) goto B101;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -254,21 +254,22 @@ class NewsDialog
         CP.LogUtility.LogException(/* … */);
         goto B48;
 
+    B101:
+        UnresolvedCall();
+
     B91:
         UnresolvedCall();
         UnresolvedCall();
 
-    B92:
+    B102:
         UnresolvedCall();
-
-    B93:
         UnresolvedCall();
         UnresolvedCall();
     }
 
     private void Initialize()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -355,12 +356,12 @@ class NewsDialog
     B27:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B32;
         goto B33;
 
-    B31:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B33;
 
     B32:
@@ -435,7 +436,7 @@ class NewsDialog
 
     private void InitializeScreenView(NewsDialog.Page type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -450,33 +451,33 @@ class NewsDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B71:
         NewsDialog.CreateListData(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        // cmp w21, #3
+        // cmp w20, #3
         if (x0 == 0) goto B48;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B74;
 
-    B8:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+    B73:
+        if ((w9 & (1UL << 0)) != 0) goto B74;
 
     B9:
         UnresolvedCall();
 
-    B10:
+    B74:
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B42;
+        if (x21 == 0) goto B42;
         System.String.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
         if (x0 == 0) goto B46;
@@ -497,12 +498,12 @@ class NewsDialog
     B19:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B75:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -536,7 +537,7 @@ class NewsDialog
         if (x8 == 0) goto B48;
         if (x0 == 0) goto B48;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
     B40:
@@ -567,45 +568,45 @@ class NewsDialog
 
     B48:
         UnresolvedCall();
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B66;
-        goto B66;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B66;
-        goto B66;
-        goto B61;
-        goto B66;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B81;
+        goto B81;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B81;
+        goto B81;
+        goto B78;
+        goto B81;
 
-    B61:
+    B78:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B65;
+        if (ArmCondition.NE) goto B80;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B33;
-        goto B68;
+        goto B69;
 
-    B65:
+    B80:
         UnresolvedCall();
         goto B70;
 
-    B66:
+    B81:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B69;
+        if (ArmCondition.NE) goto B68;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B15;
 
-    B68:
+    B69:
         UnresolvedCall();
 
-    B69:
+    B68:
         UnresolvedCall();
 
     B70:
@@ -645,10 +646,10 @@ class NewsDialog
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B22;
         CallIndirect(x9);
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B15:
+    B25:
         TimeUtility.TimestampToDateTime(/* … */);
         Extensions.DateTimeExtenstions.ToDisplayString(/* … */);
         if (x21 == 0) goto B22;
@@ -686,10 +687,10 @@ class NewsDialog
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B13;
         CallIndirect(x9);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         TimeUtility.TimestampToDateTime(/* … */);
         Extensions.DateTimeExtenstions.ToDisplayString(/* … */);
         if (x21 == 0) goto B13;
@@ -821,8 +822,14 @@ class NewsDialog
         // cmp w8, #2
         if (ArmCondition.EQ) goto B12;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B31;
         if (w8 != 0) goto B17;
+        if (x21 == 0) goto B26;
+        // cmp w11, w10
+        if (ArmCondition.HS) goto B25;
+        goto B26;
+
+    B31:
         if (x21 == 0) goto B22;
         // cmp w11, w10
         if (ArmCondition.HS) goto B21;
@@ -841,12 +848,6 @@ class NewsDialog
     B17:
         return;
 
-    B18:
-        if (x21 == 0) goto B26;
-        // cmp w11, w10
-        if (ArmCondition.HS) goto B25;
-        goto B26;
-
     B21:
         // cmp x9, x8
 
@@ -854,7 +855,7 @@ class NewsDialog
         if (x0 == 0) goto B30;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x21 == 0) goto B30;
-        NewsCell.Setup(/* … */);
+        NewsBugCell.Setup(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         goto B29;
@@ -866,7 +867,7 @@ class NewsDialog
         if (x0 == 0) goto B30;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x21 == 0) goto B30;
-        NewsBugCell.Setup(/* … */);
+        NewsCell.Setup(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
 
@@ -881,25 +882,19 @@ class NewsDialog
     public void OnTabSelectedIndexChanged(int index)
     {
         // cmp w8, w1
-        if (ArmCondition.EQ) goto B2;
+        if (ArmCondition.EQ) goto B17;
         NewsDialog.UpdateReadedNewsIds(/* … */);
 
-    B2:
+    B17:
         // cmp w1, #2
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B20;
         // cmp w1, #1
-        if (ArmCondition.EQ) goto B10;
-        if (w1 != 0) goto B14;
+        if (ArmCondition.EQ) goto B19;
+        if (w1 != 0) goto B22;
         if (x0 == 0) goto B16;
         goto B12;
 
-    B7:
-        if (x0 == 0) goto B16;
-        UnresolvedCall();
-        if (x0 == 0) goto B16;
-        goto B15;
-
-    B10:
+    B19:
         if (x0 == 0) goto B16;
 
     B12:
@@ -907,7 +902,13 @@ class NewsDialog
         if (x0 == 0) goto B16;
         goto B15;
 
-    B14:
+    B20:
+        if (x0 == 0) goto B16;
+        UnresolvedCall();
+        if (x0 == 0) goto B16;
+        goto B15;
+
+    B22:
         if (x0 == 0) goto B16;
 
     B15:
@@ -958,10 +959,10 @@ class NewsDialog
         if (w0 == 0) goto B9;
         if (x0 == 0) goto B29;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B16:
+    B32:
         UnityEngine.Application.OpenURL(/* … */);
         return;
 
@@ -1071,13 +1072,13 @@ class NewsDialog
     private void SetupCommon(NewsDialog.WindowType windowType)
     {
         // cmp w1, #1
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B4;
         UnityEngine.GameObject.SetActive(/* … */);
         NewsDialog.Initialize(/* … */);
         TailCall(Sekai.NewsDialog.OnTabSelectedIndexChanged);
 
-    B3:
+    B7:
         TailCall(Sekai.NewsDialog.Initialize);
 
     B4:
@@ -1101,12 +1102,12 @@ class NewsDialog
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1151,25 +1152,25 @@ class NewsDialog
         UnresolvedCall();
 
     B24:
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
+        goto B37;
 
-    B32:
+    B37:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B18;
         UnresolvedCall();
 
-    B35:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

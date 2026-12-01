@@ -13,7 +13,6 @@ class DisplayUtility
     {
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B2;
-        // cmp w8, #0
         UnityEngine.Screen.set_autorotateToLandscapeLeft(/* … */);
         TailCall(UnityEngine.Screen.set_autorotateToLandscapeRight);
 

@@ -43,7 +43,7 @@ class RankLiveRewardData
         if (x0 == 0) goto B37;
         MasterDataManager.GetMasterRankMatchTier(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x25 == 0) goto B37;
+        if (x23 == 0) goto B37;
         if (x0 == 0) goto B37;
         MasterDataManager.GetMasterRankMatchGrade(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -51,35 +51,35 @@ class RankLiveRewardData
         MasterDataManager.GetMasterRankMatchClass(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B37;
+        if (x20 == 0) goto B37;
         UnresolvedCall();
         RankLive.Data.RankLiveRewardData.CreateResource(/* … */);
-        if (w8 == 0) goto B15;
-        if (x27 != 0) goto B19;
+        if (w8 == 0) goto B42;
+        if (x1 != 0) goto B45;
         goto B16;
 
-    B15:
+    B42:
         UnresolvedCall();
-        if (x27 != 0) goto B19;
+        if (x1 != 0) goto B45;
 
     B16:
-        if (w9 != 0) goto B18;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B18:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
+    B45:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -88,35 +88,34 @@ class RankLiveRewardData
     B24:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
 
-    B26:
+    B47:
         UnresolvedCall();
-        // cmp w28, w19
-        // ccmp w8, #0, #4, eq
+        // cmp w27, w19
         RankMatchUtility.IsBestGrade(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B29;
-        if (x23 == 0) goto B37;
-        goto B34;
+        if ((w0 & (1UL << 0)) == 0) goto B49;
+        if (x21 == 0) goto B37;
+        goto B52;
 
-    B29:
-        if (w8 != 0) goto B31;
+    B49:
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B31:
+    B50:
         WordingManager.Get(/* … */);
-        if (x23 == 0) goto B37;
-        if (x26 == 0) goto B37;
+        if (x21 == 0) goto B37;
+        if (x24 == 0) goto B37;
         System.String.Format(/* … */);
 
-    B34:
+    B52:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B37;
+        if (x21 == 0) goto B37;
         UnresolvedCall();
-        // cmp w21, w8
+        // cmp w28, w8
         if (ArmCondition.LT) goto B6;
 
     B36:
@@ -153,12 +152,12 @@ class RankLiveRewardData
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -173,7 +172,7 @@ class RankLiveRewardData
         if (x0 == 0) goto B5;
         MasterResourceBox.IsExistDetails(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
-        if (x28 == 0) goto B25;
+        if (x26 == 0) goto B25;
         // cmp w8, #1
         if (x19 == 0) goto B4;
         if (ArmCondition.LT) goto B5;
@@ -182,7 +181,7 @@ class RankLiveRewardData
         if (x8 == 0) goto B27;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x21 == 0) goto B29;
+        if (x20 == 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -205,16 +204,16 @@ class RankLiveRewardData
         goto B32;
 
     B26:
-        if (x8 != 0) goto B28;
+        if (x8 != 0) goto B56;
 
     B27:
         UnresolvedCall();
         goto B32;
 
-    B28:
+    B56:
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x21 != 0) goto B31;
+        if (x20 != 0) goto B57;
 
     B29:
         UnresolvedCall();
@@ -223,37 +222,37 @@ class RankLiveRewardData
     B30:
         UnresolvedCall();
 
-    B31:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B32:
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
 
-    B46:
+    B58:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B49;
+        if (ArmCondition.NE) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
 
-    B49:
+    B61:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

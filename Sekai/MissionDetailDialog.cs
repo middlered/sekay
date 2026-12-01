@@ -10,17 +10,17 @@ class MissionDetailDialog
 
     protected override void OnClickOK()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 
     public void SetTransition(EventMissionType missionType)
     {
         // Generated implementations: 3, 480 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -30,18 +30,18 @@ class MissionDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
-        // cmp w21, #9
+        // cmp w20, #9
         if (ArmCondition.HI) goto B19;
         // tst w9, w10
-        if (ArmCondition.EQ) goto B9;
-        if (w8 != 0) goto B6;
+        if (ArmCondition.EQ) goto B23;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B6:
+    B22:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B20;
+        if (x20 == 0) goto B20;
         CallIndirect(x9);
 
     B8:
@@ -49,27 +49,27 @@ class MissionDetailDialog
         CallConstructor<System.Action>(/* … */);
         TailCall(Unresolved);
 
-    B9:
-        // cmp w21, #5
+    B23:
+        // cmp w20, #5
         if (ArmCondition.EQ) goto B15;
-        // cmp w21, #6
+        // cmp w20, #6
         if (ArmCondition.NE) goto B19;
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B13:
+    B25:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B20;
+        if (x20 == 0) goto B20;
         CallIndirect(x9);
         goto B8;
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B17:
+    B26:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B20;
+        if (x20 == 0) goto B20;
         CallIndirect(x9);
         goto B8;
 
@@ -125,21 +125,22 @@ class MissionDetailDialog
         CallIndirect(x9);
         if (x0 == 0) goto B39;
         CallIndirect(x9);
-        if (x22 == 0) goto B39;
+        if (x28 == 0) goto B39;
         // cmp w8, #1
         if (ArmCondition.LT) goto B25;
-        goto B10;
+        goto B44;
 
-    B8:
-        CallIndirect(x9);
+    B42:
+
+    B43:
 
     B9:
         // cmp w26, w8
         if (ArmCondition.GE) goto B25;
 
-    B10:
+    B44:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x20 == 0) goto B39;
+        if (x22 == 0) goto B39;
         if (x0 == 0) goto B39;
         MasterDataManager.GetMasterResourceBox(/* … */);
         if (x0 == 0) goto B9;
@@ -147,9 +148,9 @@ class MissionDetailDialog
         if (w0 == 0) goto B9;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B22;
-        if (x20 == 0) goto B39;
+        if (x27 == 0) goto B39;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B9;
+        if (ArmCondition.LT) goto B43;
 
     B18:
         UnresolvedCall();
@@ -160,16 +161,17 @@ class MissionDetailDialog
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
         if (x25 == 0) goto B39;
         CallIndirect(x9);
-        // cmp x27, x8
+        // cmp x28, x8
         if (ArmCondition.LT) goto B18;
-        goto B9;
+        goto B42;
 
     B22:
         if (x0 == 0) goto B39;
         _ = UnityEngine.GameObject.transform;
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
-        if (x0 != 0) goto B8;
-        goto B39;
+        if (x0 == 0) goto B39;
+        CallIndirect(x9);
+        goto B9;
 
     B25:
         if (w8 == 0) goto B27;

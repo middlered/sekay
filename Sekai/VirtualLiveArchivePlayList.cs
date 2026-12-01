@@ -10,16 +10,16 @@ class VirtualLiveArchivePlayList
 
     public void EnabledPlayButton(bool enabled)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnTapVirtualLivePlayListItem(MasterPaidVirtualLive master)
     {
-        // Generated implementations: 2, 152 bytes total.
+        // Generated implementations: 2, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -61,7 +61,7 @@ class VirtualLiveArchivePlayList
 
     public void Setup(MasterPaidVirtualLive[] paidVirtualLives, Action<MasterVirtualLive> onPlayButton, Action<PaidVirtualLiveType> onGotoShopButton)
     {
-        // Generated implementations: 4, 544 bytes total.
+        // Generated implementations: 4, 536 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -165,15 +165,15 @@ class VirtualLiveArchivePlayList
         if (x0 == 0) goto B26;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B26;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B8:
+    B29:
         AssetBundleNames.GetPaidVirtualLiveBackground(/* … */);
         if (x8 == 0) goto B26;
         if (x20 == 0) goto B26;
         UI.UITextureLoader.LoadSync(/* … */);
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:

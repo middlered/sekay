@@ -95,21 +95,21 @@ class MysekaiMultiplayController
         if (x0 == 0) goto B18;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B18;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B20;
 
     B9:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B12;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B20:
         UnresolvedCall();
-        goto B13;
+        goto B21;
 
     B12:
 
-    B13:
-        CallIndirect(x8);
+    B21:
+        CallIndirect(x9);
         UnresolvedCall();
         Mysekai.MysekaiMultiplayController.GetKickoutTargetUserIds(/* … */);
         UnresolvedCall();
@@ -142,10 +142,10 @@ class MysekaiMultiplayController
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -183,13 +183,13 @@ class MysekaiMultiplayController
 
     public UniTask ExecuteEntryMysekaiRoomApi()
     {
-        // Async MoveNext: 1776 bytes, 105 blocks, 48 conditional branches.
+        // Async MoveNext: 1712 bytes, 101 blocks, 44 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiMultiplayController.IsExhibitionMode x1
-        // Generated implementations: 2, 1788 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1724 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -199,16 +199,16 @@ class MysekaiMultiplayController
 
     private UniTask ExecutePostHousingExhibitionVisitApi()
     {
-        // Async MoveNext: 1844 bytes, 108 blocks, 47 conditional branches.
+        // Async MoveNext: 1820 bytes, 106 blocks, 45 conditional branches.
         // Async call: Sekai.Mysekai.PostHousingExhibitionService.SendIdSearchVisitApi x1
         // Async call: Sekai.Mysekai.PostHousingExhibitionService.SendRandomVisitApi x1
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 2, 1856 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1832 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -234,11 +234,11 @@ class MysekaiMultiplayController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Int64.Parse x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 2624 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2616 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -298,7 +298,7 @@ class MysekaiMultiplayController
         UnresolvedCall();
 
     B13:
-        if (x22 != 0) goto B17;
+        if (x22 != 0) goto B20;
         if (w9 != 0) goto B16;
         UnresolvedCall();
 
@@ -307,12 +307,12 @@ class MysekaiMultiplayController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B20:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B19;
+        if (x22 == 0) goto B19;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
         return Result();
 
@@ -331,11 +331,11 @@ class MysekaiMultiplayController
 
     public static bool IsExhibitionMode()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B6;
+        if (w9 == 0) goto B18;
 
-    B2:
+    B16:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
 
@@ -344,14 +344,14 @@ class MysekaiMultiplayController
     B4:
         return Result();
 
-    B5:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B16;
 
-    B6:
+    B18:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
@@ -366,7 +366,10 @@ class MysekaiMultiplayController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         UserDataManager.HasUserMysekaiReleaseElement(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w0 & (1UL << 0)) == 0) goto B12;
+        return Result();
+
+    B12:
         if (x8 == 0) goto B14;
         // cmp w8, #0
         return Result();
@@ -506,12 +509,12 @@ class MysekaiMultiplayController
 
     private void OnInterruptionHousingExhibitionEntryApi()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         if (x0 == 0) goto B7;
         LoginStatusKeeper.Stop(/* … */);
@@ -562,10 +565,10 @@ class MysekaiMultiplayController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B12:
+    B31:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -603,10 +606,10 @@ class MysekaiMultiplayController
         UnresolvedCall();
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B25:
+    B33:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -629,7 +632,7 @@ class MysekaiMultiplayController
 
     private void OnUpdatedMysekaiSiteLayout(int mysekaiSiteId)
     {
-        // Generated implementations: 1, 212 bytes total.
+        // Generated implementations: 1, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -645,18 +648,17 @@ class MysekaiMultiplayController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B9;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
-        if (w8 == 0) goto B6;
-        return;
-
-    B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B8:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
+
+    B5:
         return;
 
     B9:
@@ -713,22 +715,22 @@ class MysekaiMultiplayController
     B20:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B23;
+        if (x0 != 0) goto B31;
         goto B30;
 
     B22:
         CallIndirect(x8);
         if (x0 == 0) goto B30;
 
-    B23:
-        if ((w19 & (1UL << 0)) != 0) goto B26;
+    B31:
+        if ((w19 & (1UL << 0)) == 0) goto B26;
         if (x0 == 0) goto B30;
-        Mysekai.RoomController.CloseDoorAsync(/* … */);
+        Mysekai.RoomController.OpenDoorAsync(/* … */);
         goto B28;
 
     B26:
         if (x0 == 0) goto B30;
-        Mysekai.RoomController.OpenDoorAsync(/* … */);
+        Mysekai.RoomController.CloseDoorAsync(/* … */);
 
     B28:
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
@@ -742,7 +744,7 @@ class MysekaiMultiplayController
 
     private IEnumerator PostChatLogEveryTenSeconds()
     {
-        // Generated implementations: 6, 568 bytes total.
+        // Generated implementations: 6, 548 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -755,7 +757,7 @@ class MysekaiMultiplayController
 
     private IEnumerator PostUserMysekaiRoomChatApi(List<UserReportChat> chatLog)
     {
-        // Generated implementations: 8, 1520 bytes total.
+        // Generated implementations: 8, 1512 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -768,17 +770,17 @@ class MysekaiMultiplayController
 
     private UniTaskVoid ProcessLayoutUpdateTasksSequentially()
     {
-        // Async MoveNext: 1496 bytes, 86 blocks, 33 conditional branches.
+        // Async MoveNext: 1464 bytes, 83 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1516 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1484 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -807,21 +809,21 @@ class MysekaiMultiplayController
         if (x0 == 0) goto B20;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B20;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B22;
 
     B10:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B13;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B22:
         UnresolvedCall();
-        goto B14;
+        goto B23;
 
     B13:
 
-    B14:
-        CallIndirect(x8);
+    B23:
+        CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         MasterDataManager.GetMasterAvatarMotion(/* … */);
@@ -934,7 +936,7 @@ class MysekaiMultiplayController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B10;
+        if (x21 == 0) goto B10;
         UnresolvedCall();
         Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
         if (x0 == 0) goto B10;
@@ -1266,11 +1268,11 @@ class MysekaiMultiplayController
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 6, 2896 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 2888 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1281,7 +1283,7 @@ class MysekaiMultiplayController
 
     private UniTask UpdatedMysekaiSiteLayoutInternal(int mysekaiSiteId, Action onFinish)
     {
-        // Async MoveNext: 4440 bytes, 306 blocks, 135 conditional branches.
+        // Async MoveNext: 4340 bytes, 299 blocks, 128 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.ClearAllTileData x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.RemoveFixtureAll x1
@@ -1289,11 +1291,11 @@ class MysekaiMultiplayController
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 4452 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4352 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1309,10 +1311,10 @@ class MysekaiMultiplayController
 
     public int get_MysekaiHousingExhibitionId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

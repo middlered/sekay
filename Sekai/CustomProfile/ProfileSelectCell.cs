@@ -29,10 +29,10 @@ class ProfileSelectCell
 
     public void SetActiveLoadIndicator(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -61,10 +61,10 @@ class ProfileSelectCell
 
     private void SetCopySelect(bool isSelected)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -119,10 +119,10 @@ class ProfileSelectCell
 
     private void SetNonCopyableFilter(bool isFilter)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -198,25 +198,25 @@ class ProfileSelectCell
         if (x0 == 0) goto B20;
         _ = UnityEngine.GameObject.activeSelf;
         if (w0 == 0) goto B13;
-        if (x20 == 0) goto B10;
+        if (x20 == 0) goto B21;
         // cmp x9, x8
 
-    B10:
-        if (w8 != 0) goto B12;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
     B12:
         goto B18;
 
     B13:
-        if (x20 == 0) goto B15;
+        if (x20 == 0) goto B22;
         // cmp x9, x8
 
-    B15:
-        if (w8 != 0) goto B17;
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B17:
+    B23:
 
     B18:
         if (x20 == 0) goto B20;
@@ -234,19 +234,19 @@ class ProfileSelectCell
 
     public bool get_IsSelect()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Texture get_Texture()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

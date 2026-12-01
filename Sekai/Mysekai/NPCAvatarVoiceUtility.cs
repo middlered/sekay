@@ -5,12 +5,12 @@ class NPCAvatarVoiceUtility
 {
     static NPCAvatarVoiceUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -57,10 +57,10 @@ class NPCAvatarVoiceUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         SoundManager.LoadSoundBundle(/* … */);
-        if (w8 == 0) goto B10;
+        if (w9 == 0) goto B14;
         TailCall(Sekai.Mysekai.NPCAvatarVoiceUtility.OnLoadAssetBundle);
 
-    B10:
+    B14:
         UnresolvedCall();
         TailCall(Sekai.Mysekai.NPCAvatarVoiceUtility.OnLoadAssetBundle);
 
@@ -76,8 +76,8 @@ class NPCAvatarVoiceUtility
 
     B2:
         if (w20 == 0) goto B8;
-        if (w8 == 0) goto B9;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
     B5:
         if (w8 == 0) goto B11;
@@ -91,9 +91,9 @@ class NPCAvatarVoiceUtility
     B8:
         return;
 
-    B9:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
 
     B10:
         UnresolvedCall();
@@ -110,10 +110,10 @@ class NPCAvatarVoiceUtility
     public static void UnLoadVoices()
     {
         if ((w8 & (1UL << 0)) == 0) goto B16;
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B31;
 
-    B2:
-        if (w8 == 0) goto B18;
+    B29:
+        if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B3:
         if (w8 == 0) goto B19;
@@ -127,12 +127,12 @@ class NPCAvatarVoiceUtility
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -159,11 +159,11 @@ class NPCAvatarVoiceUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B29;
 
-    B17:
+    B31:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B18:
         UnresolvedCall();

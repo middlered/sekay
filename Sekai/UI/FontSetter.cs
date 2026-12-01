@@ -18,25 +18,27 @@ class FontSetter
     B2:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B6;
-        if (w8 != 0) goto B8;
-        if (x0 == 0) goto B11;
+        if (w8 != 0) goto B12;
+        if (x0 == 0) goto B9;
         TailCall(Sekai.UI.CustomTextMesh.SetDefaultFontDB);
 
     B6:
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         TailCall(Sekai.UI.CustomTextMesh.SetDefaultFontEB);
 
-    B8:
+    B12:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
+        if (w9 == 0) goto B14;
         UnityEngine.Debug.LogError(/* … */);
         return;
 
-    B11:
+    B14:
+        UnresolvedCall();
+        UnityEngine.Debug.LogError(/* … */);
+        return;
+
+    B9:
         UnresolvedCall();
     }
 

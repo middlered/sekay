@@ -54,9 +54,9 @@ class CollaborationComboVoiceModel
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B29;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B29;
         if (x0 == 0) goto B19;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Keys;
         if (x0 == 0) goto B19;
@@ -65,12 +65,12 @@ class CollaborationComboVoiceModel
     B7:
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -84,14 +84,12 @@ class CollaborationComboVoiceModel
         if (x0 == 0) goto B20;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        goto B18;
+        return Result();
 
     B16:
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B17:
-
-    B18:
+    B29:
         return Result();
 
     B19:
@@ -109,7 +107,7 @@ class CollaborationComboVoiceModel
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B17;
+        if (x19 == 0) goto B29;
         UnresolvedCall();
 
     B26:

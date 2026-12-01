@@ -13,14 +13,14 @@ class NPCAvatarRestState
 
     protected override void OnEnd()
     {
-        if (x0 == 0) goto B3;
-        if (x8 == 0) goto B4;
+        if (x0 == 0) goto B7;
+        if (x8 == 0) goto B8;
         TailCall(Sekai.Mysekai.NPCAloneAction.NPCAloneActionController.Dispose);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -42,21 +42,21 @@ class NPCAvatarRestState
         if (x0 == 0) goto B18;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B18;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B20;
 
     B9:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B12;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B20:
         UnresolvedCall();
-        goto B13;
+        goto B21;
 
     B12:
 
-    B13:
-        CallIndirect(x8);
+    B21:
+        CallIndirect(x9);
         System.Int64.ToString(/* … */);
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B17;

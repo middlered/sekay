@@ -23,18 +23,19 @@ class ColorfulPassCellView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B13:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -59,7 +60,7 @@ class ColorfulPassCellView
 
     public override void Initialize()
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -111,12 +112,12 @@ class ColorfulPassCellView
     B13:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -148,19 +149,19 @@ class ColorfulPassCellView
 
     B29:
         UnresolvedCall();
-        goto B31;
-        goto B31;
+        goto B36;
+        goto B36;
 
-    B31:
+    B36:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B34;
+        if (ArmCondition.NE) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B27;
         UnresolvedCall();
 
-    B34:
+    B39:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -200,14 +201,14 @@ class ColorfulPassCellView
         if (x8 == 0) goto B16;
         if (x19 == 0) goto B16;
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B11:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B16;
+        if (x23 == 0) goto B16;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B16;
@@ -257,7 +258,7 @@ class ColorfulPassCellView
 
     private void OnClickEventListDialogOK(UserOfflineEvent selectedUserOfflineEvent, Action onDialogClose)
     {
-        // Generated implementations: 2, 220 bytes total.
+        // Generated implementations: 2, 216 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -298,14 +299,14 @@ class ColorfulPassCellView
         if ((w0 & (1UL << 0)) != 0) goto B6;
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B13:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         return;
 
@@ -315,19 +316,18 @@ class ColorfulPassCellView
 
     private void OnClickOfflineEventEntryDetailButton()
     {
-        if (w8 == 0) goto B2;
-        return;
-
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B8:
         return;
     }
 
@@ -358,12 +358,12 @@ class ColorfulPassCellView
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -416,19 +416,19 @@ class ColorfulPassCellView
 
     B33:
         UnresolvedCall();
-        goto B35;
-        goto B35;
+        goto B40;
+        goto B40;
 
-    B35:
+    B40:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B21;
         UnresolvedCall();
 
-    B38:
+    B43:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -451,11 +451,11 @@ class ColorfulPassCellView
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 2072 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2064 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -520,25 +520,26 @@ class ColorfulPassCellView
 
     public void Setup(ShopBaseItemData.Setting[] dataList, Action<ShopBaseItemData.Setting> onClickBuy, Action onClickDetail)
     {
-        // Async MoveNext: 2792 bytes, 141 blocks, 46 conditional branches.
+        // Async MoveNext: 2456 bytes, 134 blocks, 41 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.ColorfulPassCellContentBase.SetProductImage x2
+        // Async call: Sekai.CrystalShop.ColorfulPass.ColorfulPassCellProductContentView.SetOnClickBuyButton x1
+        // Async call: Sekai.CrystalShop.ColorfulPass.ColorfulPassCellProductContentView.SetOnClickDetailButton x1
         // Async call: Sekai.CrystalShop.ColorfulPass.ColorfulPassCellProductContentView.SetOnClickOfflineEventEntryDetailButton x1
         // Async call: Sekai.CrystalShop.ColorfulPass.ColorfulPassCellProductViewModel..ctor x1
         // Async call: Sekai.CrystalShop.ColorfulPass.ColorfulPassCellView.GetTabTypeByColorfulPassTier x1
         // Async call: Sekai.CrystalShop.ColorfulPass.ColorfulPassCellView.SetLastBuyTab x1
         // Async call: Sekai.CrystalShop.ShopBaseCell.LoadAsset x2
-        // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x2
         // Async call: Sekai.MasterDataManager.GetMasterBillingShopItem x1
-        // Async call: System.Action..ctor x3
+        // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
-        // Async call: System.Object..ctor x4
-        // Generated implementations: 3, 2864 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: System.Object..ctor x2
+        // Generated implementations: 3, 2520 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -596,10 +597,10 @@ class ColorfulPassCellView
 
     public int get_SelectIndex()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

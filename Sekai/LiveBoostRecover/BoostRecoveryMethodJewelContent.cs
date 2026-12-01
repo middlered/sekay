@@ -16,10 +16,7 @@ class BoostRecoveryMethodJewelContent
 
     B2:
         if (x8 == 0) goto B10;
-        if (w8 == 0) goto B5;
-        return;
-
-    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -29,6 +26,8 @@ class BoostRecoveryMethodJewelContent
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B10;
+
+    B4:
         return;
 
     B10:
@@ -240,10 +239,10 @@ class BoostRecoveryMethodJewelContent
 
     public int get_UseCrystalCount()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsSelectCost.get_SliderValue);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

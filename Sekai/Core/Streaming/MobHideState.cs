@@ -10,14 +10,15 @@ class MobHideState
 
     public void Execute(MobAvatar mobAvatar)
     {
-        if (x1 == 0) goto B4;
-        if (w8 == 0) goto B3;
+        if (x1 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         TailCall(Sekai.Core.Streaming.MobAvatar.ChangeState);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

@@ -19,8 +19,8 @@ class SiteTreasureShadowViewModel
         if (x9 == 0) goto B12;
         // cmp x8, #1
         if (ArmCondition.EQ) goto B12;
-        // cmp x9, #2
-        if (ArmCondition.LO) goto B12;
+        // cmp x9, #1
+        if (ArmCondition.EQ) goto B12;
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
@@ -94,20 +94,20 @@ class SiteTreasureShadowViewModel
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B29;
-        if (x10 == 0) goto B28;
-        if (x13 == 0) goto B29;
-        if (x9 == 0) goto B29;
-        if (x12 == 0) goto B28;
-        if (x11 == 0) goto B29;
-        if (x14 == 0) goto B28;
+        if (x8 == 0) goto B28;
+        if (x10 == 0) goto B29;
+        if (x13 == 0) goto B28;
+        if (x9 == 0) goto B28;
+        if (x12 == 0) goto B29;
+        if (x11 == 0) goto B28;
+        if (x14 == 0) goto B29;
         // cmp x10, #1
-        if (ArmCondition.EQ) goto B28;
-        if (x8 == 0) goto B29;
-        // cmp x12, #2
-        if (ArmCondition.LO) goto B28;
-        // cmp x14, #2
-        if (ArmCondition.LO) goto B28;
+        if (ArmCondition.EQ) goto B29;
+        if (x8 == 0) goto B28;
+        // cmp x12, #1
+        if (ArmCondition.EQ) goto B29;
+        // cmp x14, #1
+        if (ArmCondition.EQ) goto B29;
         if (w8 == 0) goto B25;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B26;
@@ -122,8 +122,8 @@ class SiteTreasureShadowViewModel
         UnresolvedCall();
 
     B19:
-        if (x8 == 0) goto B29;
-        if (x8 == 0) goto B29;
+        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B28;
         Mysekai.Rendering.MysekaiShaderUtility.SetGlobalFloatSafe(/* … */);
 
     B22:

@@ -148,7 +148,7 @@ class ThumbnailOnMemoryCache
     B2:
         if (x0 == 0) goto B6;
 
-    B3:
+    B7:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
         TailCall(Unresolved);
 
@@ -158,7 +158,7 @@ class ThumbnailOnMemoryCache
 
     B5:
         UnresolvedCall();
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B7;
 
     B6:
         UnresolvedCall();
@@ -166,16 +166,16 @@ class ThumbnailOnMemoryCache
 
     public Texture2D Get(int mysekaiHousingCompetitionId, string thumbnailPath)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B42:
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B17;
         if (x0 == 0) goto B38;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B17;
@@ -190,8 +190,6 @@ class ThumbnailOnMemoryCache
         if ((w0 & (1UL << 0)) == 0) goto B13;
         if (x20 == 0) goto B19;
         UnityEngine.Texture2D.Apply(/* … */);
-
-    B12:
         return Result();
 
     B13:
@@ -293,11 +291,11 @@ class ThumbnailOnMemoryCache
 
     B4:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();

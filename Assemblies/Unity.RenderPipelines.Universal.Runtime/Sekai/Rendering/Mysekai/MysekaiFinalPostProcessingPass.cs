@@ -48,8 +48,8 @@ class MysekaiFinalPostProcessingPass
     B7:
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if (w0 == 0) goto B24;
-        if (w8 == 0) goto B17;
-        if (w8 == 0) goto B18;
+        if (w8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B10:
         if (w8 == 0) goto B19;
@@ -74,9 +74,9 @@ class MysekaiFinalPostProcessingPass
     B16:
         UnresolvedCall();
 
-    B17:
+    B29:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
 
     B18:
         UnresolvedCall();
@@ -88,8 +88,8 @@ class MysekaiFinalPostProcessingPass
 
     B20:
         _ = UnityEngine.Rendering.Universal.ScriptableRenderer.cameraColorTargetHandle;
-        if (w8 == 0) goto B25;
-        if (w8 == 0) goto B26;
+        if (w8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
 
     B22:
         if (w8 == 0) goto B27;
@@ -100,9 +100,9 @@ class MysekaiFinalPostProcessingPass
     B24:
         TailJumpIndirect(x3);
 
-    B25:
+    B31:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
 
     B26:
         UnresolvedCall();

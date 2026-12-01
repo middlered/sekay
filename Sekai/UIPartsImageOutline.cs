@@ -22,8 +22,8 @@ class UIPartsImageOutline
         if (x0 == 0) goto B8;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B6;
-        // cmp x10, x9
-        // cmp x10, x9
+        // cmp x9, x8
+        // cmp x9, x8
         UnresolvedCall();
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B7;

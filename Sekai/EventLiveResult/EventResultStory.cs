@@ -10,7 +10,7 @@ class EventResultStory
 
     public IEnumerator Play(bool skip)
     {
-        // Generated implementations: 6, 1444 bytes total.
+        // Generated implementations: 6, 1448 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -23,8 +23,8 @@ class EventResultStory
 
     public void Setup(EventResultStory.ViewData data)
     {
-        // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 24 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B142;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -45,7 +45,7 @@ class EventResultStory
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B142:
         UnresolvedCall();
         if (x8 == 0) goto B132;
         if (x0 == 0) goto B132;
@@ -56,12 +56,12 @@ class EventResultStory
         if (x8 == 0) goto B66;
         if (x8 == 0) goto B67;
         if (w8 == 0) goto B9;
-        if (x23 != 0) goto B13;
+        if (x23 != 0) goto B143;
         goto B10;
 
     B9:
         UnresolvedCall();
-        if (x23 != 0) goto B13;
+        if (x23 != 0) goto B143;
 
     B10:
         if (w9 != 0) goto B12;
@@ -72,24 +72,24 @@ class EventResultStory
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B143:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B68;
-        if (x9 == 0) goto B18;
+        if (x9 == 0) goto B144;
 
     B16:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B16;
 
-    B18:
+    B144:
         UnresolvedCall();
-        goto B20;
+        goto B145;
 
     B19:
 
-    B20:
-        CallIndirect(x8);
+    B145:
+        CallIndirect(x9);
         if (x0 == 0) goto B62;
 
     B22:
@@ -267,40 +267,11 @@ class EventResultStory
         CallIndirect(x8);
 
     B105:
-        if (x0 != 0) goto B110;
+        if (x0 != 0) goto B147;
+        // cmp w8, #0
         // cmp w9, #0
-        // cmp w10, #0
-        // cmp w9, w10
-        if (w8 == 0) goto B117;
-
-    B107:
-        if (x0 == 0) goto B132;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B132;
-        goto B131;
-
-    B110:
-        UnresolvedCall();
-        goto B136;
-
-    B112:
-        UnresolvedCall();
-        // cmp w21, #1
-        if (ArmCondition.NE) goto B137;
-
-    B113:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w0 == 0) goto B135;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B116;
-        UnresolvedCall();
-
-    B116:
-        CP.LogUtility.LogException(/* … */);
-        if (w8 != 0) goto B107;
+        // cmp w8, w9
+        if (w8 == 0) goto B152;
 
     B117:
         if (x0 == 0) goto B132;
@@ -317,13 +288,49 @@ class EventResultStory
         if (x21 == 0) goto B132;
         if (x0 == 0) goto B126;
         UnresolvedCall();
-        if (x0 == 0) goto B134;
+        if (x0 == 0) goto B149;
 
     B126:
-        if (w8 == 0) goto B133;
+        if (w8 == 0) goto B148;
         UnresolvedCall();
         if (x20 == 0) goto B132;
         UI.CustomText.SetWordingText(/* … */);
+        if (x0 == 0) goto B132;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B132;
+        goto B131;
+
+    B147:
+        UnresolvedCall();
+        goto B136;
+
+    B148:
+        UnresolvedCall();
+
+    B149:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B112:
+        UnresolvedCall();
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B137;
+
+    B113:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B135;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B151;
+        UnresolvedCall();
+
+    B151:
+        CP.LogUtility.LogException(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B117;
+
+    B152:
         if (x0 == 0) goto B132;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B132;
@@ -333,13 +340,6 @@ class EventResultStory
         return;
 
     B132:
-        UnresolvedCall();
-
-    B133:
-        UnresolvedCall();
-
-    B134:
-        UnresolvedCall();
         UnresolvedCall();
 
     B135:

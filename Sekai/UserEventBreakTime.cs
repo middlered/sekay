@@ -17,17 +17,17 @@ class UserEventBreakTime
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B4:
+    B19:
         TimeUtility.TimestampToDateTime(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B6:
+    B20:
         UnresolvedCall();
-        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (w8 != 0) goto B9;
         UnresolvedCall();
@@ -35,17 +35,17 @@ class UserEventBreakTime
     B9:
         TimeUtility.TimestampToDateTime(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        goto B11;
+        goto B21;
 
     B10:
 
-    B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B13:
+    B22:
         UnresolvedCall();
-        if (w8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (w8 != 0) goto B16;
         UnresolvedCall();

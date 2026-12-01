@@ -110,21 +110,21 @@ class UIPartsTutorialCursor
         // cmp w8, #1
         if (ArmCondition.EQ) goto B11;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B108;
-        if (x0 == 0) goto B110;
+        if (ArmCondition.NE) goto B297;
+        if (x0 == 0) goto B112;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B113;
+        if (x0 == 0) goto B115;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B116;
+        if (x0 == 0) goto B117;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B120;
         UnityEngine.GameObject.SetActive(/* … */);
-        goto B108;
+        goto B297;
 
     B11:
-        if (x0 == 0) goto B111;
+        if (x0 == 0) goto B110;
         UnityEngine.Transform.Find(/* … */);
-        if (x0 == 0) goto B114;
+        if (x0 == 0) goto B113;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B118;
@@ -137,7 +137,7 @@ class UIPartsTutorialCursor
         UnityEngine.GameObject.SetActive(/* … */);
         if (w8 == 0) goto B48;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B108;
+        if (ArmCondition.NE) goto B297;
         if (x0 == 0) goto B128;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B132;
@@ -152,27 +152,35 @@ class UIPartsTutorialCursor
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp w8, #6
         if (ArmCondition.HS) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B76;
-
-    B27:
+        if ((w9 & (1UL << 0)) == 0) goto B27;
         UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B158;
+        UI.UITextureLoader.Load(/* … */);
+        if (x8 == 0) goto B159;
+        UnityEngine.ParticleSystem.MainModule.set_duration(/* … */);
+        UnityEngine.ParticleSystem.MinMaxCurve.op_Implicit(/* … */);
+        UnityEngine.ParticleSystem.MainModule.set_startDelay(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B290;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B294;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B295;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B298;
+        if (x0 == 0) goto B164;
         UnresolvedCall();
-        if (x20 == 0) goto B153;
+        if (x0 != 0) goto B105;
         UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B30;
-        UnresolvedCall();
-
-    B30:
-        CP.LogUtility.LogError(/* … */);
-        goto B108;
+        goto B267;
 
     B31:
-        if (x0 == 0) goto B112;
+        if (x0 == 0) goto B111;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B115;
+        if (x0 == 0) goto B114;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B117;
+        if (x0 == 0) goto B116;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B119;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -186,7 +194,7 @@ class UIPartsTutorialCursor
         _ = UnityEngine.UI.Graphic.rectTransform;
         if (x0 == 0) goto B129;
         UnityEngine.Transform.set_localScale(/* … */);
-        if (x0 == 0) goto B133;
+        if (x0 == 0) goto B134;
         UnresolvedCall();
         UnityEngine.ParticleSystem.MainModule.set_duration(/* … */);
         UnityEngine.ParticleSystem.MinMaxCurve.op_Implicit(/* … */);
@@ -196,9 +204,9 @@ class UIPartsTutorialCursor
     B42:
         if (x0 == 0) goto B127;
         _ = UnityEngine.UI.Graphic.rectTransform;
-        if (x0 == 0) goto B131;
+        if (x0 == 0) goto B130;
         UnityEngine.Transform.set_localScale(/* … */);
-        if (x0 == 0) goto B134;
+        if (x0 == 0) goto B135;
         UnresolvedCall();
         UnityEngine.ParticleSystem.MainModule.set_duration(/* … */);
         UnityEngine.ParticleSystem.MinMaxCurve.op_Implicit(/* … */);
@@ -207,12 +215,12 @@ class UIPartsTutorialCursor
     B46:
         if (x0 == 0) goto B125;
         TweenBase.Refresh(/* … */);
-        goto B108;
+        goto B297;
 
     B48:
-        if (x0 == 0) goto B130;
+        if (x0 == 0) goto B131;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B135;
+        if (x0 == 0) goto B133;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B137;
         _ = UnityEngine.Component.gameObject;
@@ -234,14 +242,14 @@ class UIPartsTutorialCursor
         _ = UnityEngine.RectTransform.sizeDelta;
         if (x21 == 0) goto B149;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (w8 != 0) goto B62;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
 
     B62:
         // cmp w8, #2
         if (ArmCondition.LS) goto B70;
         // cmp w10, #2
-        if (ArmCondition.HI) goto B83;
+        if (ArmCondition.HI) goto B287;
         if (x0 == 0) goto B160;
         _ = UnityEngine.UI.Graphic.rectTransform;
         if (x0 == 0) goto B161;
@@ -252,9 +260,22 @@ class UIPartsTutorialCursor
         UnityEngine.ParticleSystem.MainModule.set_duration(/* … */);
         UnityEngine.ParticleSystem.MinMaxCurve.op_Implicit(/* … */);
         UnityEngine.ParticleSystem.MainModule.set_startDelay(/* … */);
-        // cmp w8, #5
-        if (ArmCondition.LS) goto B84;
-        goto B88;
+        // cmp w8, #2
+        if (ArmCondition.LE) goto B285;
+        goto B288;
+
+    B27:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B153;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B30;
+        UnresolvedCall();
+
+    B30:
+        CP.LogUtility.LogError(/* … */);
+        goto B297;
 
     B70:
         if (x0 == 0) goto B154;
@@ -267,35 +288,29 @@ class UIPartsTutorialCursor
         UnityEngine.ParticleSystem.MainModule.set_duration(/* … */);
         UnityEngine.ParticleSystem.MinMaxCurve.op_Implicit(/* … */);
         UnityEngine.ParticleSystem.MainModule.set_startDelay(/* … */);
-        // cmp w8, #5
-        if (ArmCondition.LS) goto B84;
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B288;
+
+    B285:
+        if (w8 == 0) goto B86;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B85;
         goto B88;
 
-    B76:
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B158;
-        UI.UITextureLoader.Load(/* … */);
-        if (x8 == 0) goto B159;
-        UnityEngine.ParticleSystem.MainModule.set_duration(/* … */);
-        UnityEngine.ParticleSystem.MinMaxCurve.op_Implicit(/* … */);
-        UnityEngine.ParticleSystem.MainModule.set_startDelay(/* … */);
-        // cmp w8, #5
-        if (ArmCondition.HI) goto B92;
-        TailJumpIndirect(x10);
-        if (x0 == 0) goto B164;
-        UnresolvedCall();
-        if (x0 != 0) goto B105;
-        UnresolvedCall();
-        goto B267;
+    B287:
+        // cmp w8, #2
+        if (ArmCondition.LE) goto B285;
 
-    B83:
+    B288:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B86;
         // cmp w8, #5
-        if (ArmCondition.HI) goto B88;
+        if (ArmCondition.NE) goto B88;
 
-    B84:
-        TailJumpIndirect(x10);
+    B85:
         goto B87;
+
+    B86:
 
     B87:
 
@@ -306,26 +321,32 @@ class UIPartsTutorialCursor
         _ = UnityEngine.UI.Graphic.rectTransform;
         if (x0 == 0) goto B152;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        goto B108;
+        goto B297;
 
-    B92:
-        if (x0 != 0) goto B107;
-        UnresolvedCall();
-        goto B267;
+    B290:
+        if (w8 == 0) goto B296;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B298;
         if (x0 == 0) goto B165;
+        UnresolvedCall();
+        if (x0 == 0) goto B169;
+        goto B106;
+
+    B294:
+        if (x0 == 0) goto B166;
         UnresolvedCall();
         if (x0 != 0) goto B105;
         UnresolvedCall();
         goto B267;
-        if (x0 == 0) goto B166;
-        UnresolvedCall();
-        if (x0 == 0) goto B169;
-        goto B106;
+
+    B295:
         if (x0 == 0) goto B167;
         UnresolvedCall();
         if (x0 != 0) goto B105;
         UnresolvedCall();
         goto B267;
+
+    B296:
         if (x0 == 0) goto B168;
         UnresolvedCall();
         if (x0 == 0) goto B170;
@@ -337,8 +358,13 @@ class UIPartsTutorialCursor
     B107:
         TweenBase.Refresh(/* … */);
 
-    B108:
+    B297:
         return;
+
+    B298:
+        if (x0 != 0) goto B107;
+        UnresolvedCall();
+        goto B267;
 
     B109:
         UnresolvedCall();
@@ -692,7 +718,7 @@ class UIPartsTutorialCursor
 
     B265:
         CP.LogUtility.LogException(/* … */);
-        goto B108;
+        goto B297;
 
     B266:
         UnresolvedCall();

@@ -34,31 +34,31 @@ class UIPartsUseResourceAmount
         if (x0 == 0) goto B40;
         // cmp w20, #7
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B46;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
 
-    B10:
-        if (w8 == 0) goto B17;
+    B44:
+        if (w9 == 0) goto B48;
 
-    B11:
+    B45:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B18;
         goto B21;
 
-    B13:
+    B46:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B44;
 
     B14:
         if (x8 == 0) goto B40;
         if (x0 == 0) goto B40;
         // cmp w20, #7
         UnityEngine.RectOffset.set_left(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B45;
 
-    B17:
+    B48:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B21;
@@ -73,35 +73,24 @@ class UIPartsUseResourceAmount
         if (x0 == 0) goto B40;
         // cmp w20, #6
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
 
-    B24:
+    B49:
         UnresolvedCall();
-        if (w8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B51;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         System.Int32.ToString(/* … */);
-        if (x20 != 0) goto B28;
-        goto B40;
+        goto B52;
 
-    B27:
+    B51:
+
+    B52:
         if (x20 == 0) goto B40;
-
-    B28:
         CallIndirect(x9);
-        // cmp w9, w10
-        if (ArmCondition.GE) goto B32;
-        if (w8 != 0) goto B31;
+        // cmp w8, w9
+        if (w9 != 0) goto B35;
         UnresolvedCall();
-
-    B31:
-        goto B35;
-
-    B32:
-        if (w8 != 0) goto B34;
-        UnresolvedCall();
-
-    B34:
 
     B35:
         if (x20 == 0) goto B40;

@@ -46,10 +46,10 @@ class SkillData
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x27 == 0) goto B33;
+        if (x28 == 0) goto B33;
         if (x24 == 0) goto B33;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B22;
+        if (ArmCondition.LT) goto B38;
         goto B14;
 
     B13:
@@ -58,10 +58,8 @@ class SkillData
 
     B14:
         if (x25 == 0) goto B33;
-        if (x0 == 0) goto B33;
-        _ = MasterCard.HasSpecialTrainingSkill;
+        _ = LiveDeckMember.UseDoubleSkill;
         if (w0 == 0) goto B13;
-        if (w8 != 0) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B33;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
@@ -72,11 +70,11 @@ class SkillData
 
     B21:
 
-    B22:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B33;
+        if (x21 == 0) goto B33;
         if (x8 == 0) goto B33;
         if (x22 == 0) goto B33;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -91,7 +89,7 @@ class SkillData
         MasterDataManager.GetMasterSkill(/* … */);
         if (x0 == 0) goto B33;
         _ = MasterSkill.SkillSpriteType;
-        if (x28 == 0) goto B33;
+        if (x8 == 0) goto B33;
         SkillData.Create(/* … */);
         if (x0 == 0) goto B33;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
@@ -128,7 +126,7 @@ class SkillData
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B50;
+        if (x21 == 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
@@ -138,60 +136,60 @@ class SkillData
         CallConstructor<LiveDeckData>(/* … */);
         UnresolvedCall();
         CallConstructor<MultiLivePartyMemberModel>(/* … */);
-        if (x20 == 0) goto B50;
-        if (w8 != 0) goto B6;
+        if (x20 == 0) goto B59;
+        if (w8 != 0) goto B53;
         UnresolvedCall();
 
-    B6:
-        if (x23 != 0) goto B10;
-        if (w9 != 0) goto B9;
+    B53:
+        if (x1 != 0) goto B55;
+        if (w9 != 0) goto B54;
         UnresolvedCall();
 
-    B9:
+    B54:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B55:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B50;
+        if (x0 == 0) goto B59;
         MasterDataManager.GetMasterCard(/* … */);
-        if (x24 == 0) goto B50;
+        if (x24 == 0) goto B59;
         // cmp w8, #1
         if (ArmCondition.LT) goto B22;
         goto B15;
+
+    B56:
+        MasterDataManager.GetMasterSkill(/* … */);
+        UnresolvedCall();
 
     B14:
         // cmp w25, w8
         if (ArmCondition.GE) goto B22;
 
     B15:
-        if (x22 == 0) goto B50;
-        if (x0 == 0) goto B50;
-        _ = MasterCard.HasSpecialTrainingSkill;
+        if (x22 == 0) goto B59;
+        _ = LiveDeckMember.UseDoubleSkill;
         if (w0 == 0) goto B14;
-        if (w8 != 0) goto B14;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B50;
+        if (x8 == 0) goto B59;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x23 == 0) goto B50;
-        MasterDataManager.GetMasterSkill(/* … */);
-        UnresolvedCall();
-        goto B14;
+        if (x23 != 0) goto B56;
+        goto B59;
 
     B22:
-        if (x19 == 0) goto B50;
-        if (x23 == 0) goto B50;
+        if (x19 == 0) goto B59;
+        if (x23 == 0) goto B59;
         _ = MasterSkill.SkillSpriteType;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B50;
-        if (x8 == 0) goto B50;
-        if (x8 == 0) goto B50;
+        if (x0 == 0) goto B59;
+        if (x8 == 0) goto B59;
+        if (x8 == 0) goto B59;
         System.Int64.ToString(/* … */);
         System.String.op_Inequality(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B50;
+        if (x0 == 0) goto B59;
         MasterDataManager.GetMasterCard(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -200,12 +198,12 @@ class SkillData
         SkillData.Create(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x24 == 0) goto B50;
+        if (x24 == 0) goto B59;
         UnresolvedCall();
-        if (x9 == 0) goto B50;
+        if (x9 == 0) goto B59;
 
     B31:
-        if (x9 == 0) goto B50;
+        if (x9 == 0) goto B59;
         // cmp w8, w9
         if (ArmCondition.GE) goto B48;
         UnresolvedCall();
@@ -213,50 +211,49 @@ class SkillData
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B50;
+        if (x8 == 0) goto B59;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B50;
-        if (x8 == 0) goto B50;
+        if (x8 == 0) goto B59;
+        if (x8 == 0) goto B59;
         // cmp w9, w10
-        if (ArmCondition.HS) goto B51;
-        if (x0 == 0) goto B50;
+        if (ArmCondition.HS) goto B50;
+        if (x0 == 0) goto B59;
         MasterDataManager.GetMasterCard(/* … */);
-        if (x26 == 0) goto B50;
+        if (x26 == 0) goto B59;
         UnresolvedCall();
-        if (x8 == 0) goto B50;
+        if (x8 == 0) goto B59;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
-        if (x10 == 0) goto B50;
-        if (x8 == 0) goto B50;
+        if (x10 == 0) goto B59;
+        if (x8 == 0) goto B59;
         // cmp w9, w11
-        if (ArmCondition.HS) goto B51;
-        if (x10 == 0) goto B50;
+        if (ArmCondition.HS) goto B50;
+        if (x10 == 0) goto B59;
         // cmp w9, w11
-        if (ArmCondition.HS) goto B51;
+        if (ArmCondition.HS) goto B50;
         SkillData.Create(/* … */);
-        if (x23 == 0) goto B50;
+        if (x23 == 0) goto B59;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         if (x9 != 0) goto B31;
-        goto B50;
+
+    B59:
+        UnresolvedCall();
 
     B48:
-        if (x23 == 0) goto B50;
+        if (x23 == 0) goto B59;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
         return Result();
 
     B50:
         UnresolvedCall();
-
-    B51:
-        UnresolvedCall();
     }
 
     private List<BaseSkillEffect> Create(MasterSkill skill, int cardId, int level, LiveDeckData deck, int characterRank, bool isOthers, bool isAuto, bool isSubCard = false)
     {
-        // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -289,10 +286,10 @@ class SkillData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B73:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x25 == 0) goto B72;
+        if (x27 == 0) goto B72;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B72;
@@ -305,6 +302,8 @@ class SkillData
         // cmp w8, #1
         if (ArmCondition.LT) goto B50;
         goto B11;
+
+    B8:
         if (x0 == 0) goto B45;
 
     B9:
@@ -312,36 +311,23 @@ class SkillData
 
     B10:
         // cmp w23, w8
-        if (ArmCondition.GE) goto B51;
+        if (ArmCondition.GE) goto B55;
 
     B11:
         if (x19 == 0) goto B72;
         UnresolvedCall();
         CallConstructor<Core.Live.SkillEnhance>(/* … */);
         _ = MasterSkillEffect.SkillEffectType;
-        // cmp w0, #9
-        if (ArmCondition.HI) goto B10;
-        TailJumpIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-        CallConstructor<Live.JudgmentSkillEffect>(/* … */);
-        goto B18;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-        CallConstructor<Live.LifeSkillEffect>(/* … */);
-
-    B18:
-        if (x0 == 0) goto B72;
-        UnresolvedCall();
-        goto B10;
-        if (x0 != 0) goto B22;
-        UnresolvedCall();
-        CallConstructor<Live.KeepScoreSkillEffect>(/* … */);
-        if (x24 == 0) goto B72;
-
-    B22:
-        Live.KeepScoreSkillEffect.AddCondition(/* … */);
-        goto B10;
+        // cmp w0, #4
+        if (ArmCondition.GT) goto B81;
+        // cmp w0, #1
+        if (ArmCondition.LE) goto B86;
+        // cmp w0, #2
+        if (ArmCondition.EQ) goto B16;
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B92;
+        // cmp w0, #4
+        if (ArmCondition.NE) goto B10;
         if (x0 != 0) goto B25;
         UnresolvedCall();
         CallConstructor<Live.LifeConditionScoreSkillEffect>(/* … */);
@@ -350,8 +336,51 @@ class SkillData
     B25:
         Live.LifeConditionScoreSkillEffect.AddCondition(/* … */);
         goto B10;
+
+    B81:
+        // cmp w0, #6
+        if (ArmCondition.LE) goto B88;
+        // cmp w0, #7
+        if (ArmCondition.EQ) goto B28;
+        // cmp w0, #8
+        if (ArmCondition.EQ) goto B32;
+        // cmp w0, #9
+        if (ArmCondition.NE) goto B10;
+        SkillData.IsMatchUnitCountSkillCondition(/* … */);
+        if (w0 == 0) goto B10;
+        UnresolvedCall();
+        CallConstructor<Live.ScoreSkillEffect>(/* … */);
+        if (x0 == 0) goto B72;
+        goto B31;
+
+    B86:
+        if (w0 == 0) goto B29;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        CallConstructor<Live.JudgmentSkillEffect>(/* … */);
+        goto B18;
+
+    B88:
+        // cmp w0, #5
+        if (ArmCondition.EQ) goto B8;
+        // cmp w0, #6
+        if (ArmCondition.NE) goto B10;
         if (w8 == 0) goto B10;
         goto B29;
+
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        CallConstructor<Live.LifeSkillEffect>(/* … */);
+
+    B18:
+        if (x0 == 0) goto B72;
+        UnresolvedCall();
+        goto B10;
+
+    B28:
         if (w8 == 0) goto B10;
 
     B29:
@@ -362,6 +391,18 @@ class SkillData
     B31:
         UnresolvedCall();
         goto B10;
+
+    B92:
+        if (x0 != 0) goto B22;
+        UnresolvedCall();
+        CallConstructor<Live.KeepScoreSkillEffect>(/* … */);
+        if (x24 == 0) goto B72;
+
+    B22:
+        Live.KeepScoreSkillEffect.AddCondition(/* … */);
+        goto B10;
+
+    B32:
         if (x26 != 0) goto B34;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -391,12 +432,6 @@ class SkillData
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B47;
         goto B10;
-        SkillData.IsMatchUnitCountSkillCondition(/* … */);
-        if (w0 == 0) goto B10;
-        UnresolvedCall();
-        CallConstructor<Live.ScoreSkillEffect>(/* … */);
-        if (x0 == 0) goto B72;
-        goto B31;
 
     B45:
         UnresolvedCall();
@@ -413,22 +448,22 @@ class SkillData
 
     B50:
 
-    B51:
-        if (x8 == 0) goto B55;
+    B55:
+        if (x1 == 0) goto B98;
         if (x0 == 0) goto B72;
         UnresolvedCall();
-        if (x1 != 0) goto B57;
-        goto B58;
+        if (x20 != 0) goto B99;
+        goto B100;
 
-    B55:
-        if (x1 == 0) goto B58;
+    B98:
+        if (x20 == 0) goto B100;
         if (x8 == 0) goto B72;
 
-    B57:
+    B99:
         UnresolvedCall();
 
-    B58:
-        if (x8 == 0) goto B61;
+    B100:
+        if (x19 == 0) goto B61;
         if (x0 == 0) goto B72;
         UnresolvedCall();
 
@@ -467,7 +502,7 @@ class SkillData
 
     private int GetExcludeSpecifiedTypeUnitCount(int cardId, LiveDeckMember[] members)
     {
-        // Generated implementations: 5, 204 bytes total.
+        // Generated implementations: 5, 196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -515,7 +550,7 @@ class SkillData
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+        goto B53;
 
     B9:
         UnresolvedCall();
@@ -533,29 +568,31 @@ class SkillData
         if (x0 != 0) goto B7;
 
     B13:
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
 
     B14:
         UnresolvedCall();
 
-    B15:
+    B53:
         UnresolvedCall();
-        if (w8 == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
-        goto B21;
+        goto B55;
 
-    B19:
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+    B54:
+        if ((w9 & (1UL << 0)) != 0) goto B55;
 
     B20:
         UnresolvedCall();
 
-    B21:
+    B55:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B35;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B35;
 
     B22:
         UnresolvedCall();
@@ -607,12 +644,12 @@ class SkillData
     B38:
 
     B39:
-        if ((w9 & (1UL << 0)) != 0) goto B42;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B43;
         goto B44;
 
-    B42:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B44;
 
     B43:
@@ -659,13 +696,33 @@ class SkillData
     B2:
         if (x20 == 0) goto B22;
         _ = MasterSkillEffect.ConditionType;
+        // cmp w0, #1
+        if (ArmCondition.LE) goto B28;
+        // cmp w0, #2
+        if (ArmCondition.EQ) goto B5;
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B6;
         // cmp w0, #4
-        if (ArmCondition.HI) goto B8;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B8;
         // cmp w8, w19
         return Result();
+
+    B28:
+        if (w0 == 0) goto B7;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B8;
         // cmp w8, w19
         return Result();
+
+    B5:
+        // cmp w8, w19
+        return Result();
+
+    B6:
+        // cmp w8, w19
+        return Result();
+
+    B7:
         // cmp w8, w19
         return Result();
 
@@ -691,10 +748,6 @@ class SkillData
 
     B15:
         CP.LogUtility.LogError(/* … */);
-        return Result();
-        // cmp w8, w19
-        return Result();
-        // cmp w8, w19
         return Result();
 
     B18:

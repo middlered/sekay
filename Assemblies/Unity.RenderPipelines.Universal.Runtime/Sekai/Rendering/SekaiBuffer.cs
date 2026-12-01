@@ -46,29 +46,29 @@ class SekaiBuffer
     B2:
         if (x8 == 0) goto B16;
 
-    B4:
-        // cmp w23, w8
+    B19:
+        // cmp w24, w8
         if (ArmCondition.GE) goto B17;
         UnityEngine.RenderTextureDescriptor.set_depthBufferBits(/* … */);
         if (x8 == 0) goto B16;
-        // cmp w23, w9
+        // cmp w24, w9
         if (ArmCondition.HS) goto B18;
         UnityEngine.RenderTextureDescriptor.set_graphicsFormat(/* … */);
         if (x9 == 0) goto B16;
-        // cmp w23, w8
+        // cmp w24, w8
         if (ArmCondition.HS) goto B18;
         if (x26 == 0) goto B16;
-        // cmp w23, w8
+        // cmp w24, w8
         if (ArmCondition.HS) goto B18;
         if (x10 == 0) goto B16;
-        if (w9 != 0) goto B14;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B14:
-        // cmp w23, w8
+    B23:
+        // cmp w24, w8
         if (ArmCondition.HS) goto B18;
         UnityEngine.Rendering.Universal.RenderingUtils.ReAllocateIfNeeded(/* … */);
-        if (x8 != 0) goto B4;
+        if (x8 != 0) goto B19;
 
     B16:
         UnresolvedCall();
@@ -168,7 +168,7 @@ class SekaiBuffer
         UnityEngine.Shader.PropertyToID(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.RenderTargetIdentifier>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x22 == 0) goto B21;
         if (w8 == 0) goto B23;
         CallConstructor<UnityEngine.Rendering.RenderTargetIdentifier>(/* … */);
         // tst w8, #0xfffffffe
@@ -176,29 +176,29 @@ class SekaiBuffer
         CallConstructor<UnityEngine.Rendering.RenderTargetIdentifier>(/* … */);
         // cmp w8, #2
         if (ArmCondition.LS) goto B23;
-        if (x25 == 0) goto B21;
+        if (x26 == 0) goto B21;
 
-    B12:
-        // cmp x28, x8
+    B27:
+        // cmp x24, x8
         if (ArmCondition.GE) goto B22;
-        // cmp x28, x8
+        // cmp x24, x8
         if (ArmCondition.HS) goto B23;
-        // cmp x28, x8
+        // cmp x24, x8
         if (ArmCondition.HS) goto B23;
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
         UnityEngine.Rendering.RTHandles.Alloc(/* … */);
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B30;
         UnresolvedCall();
         if (x0 == 0) goto B24;
 
-    B19:
-        // cmp x28, x8
+    B30:
+        // cmp x24, x8
         if (ArmCondition.HS) goto B23;
         UnresolvedCall();
-        if (x25 != 0) goto B12;
+        if (x26 != 0) goto B27;
 
     B21:
         UnresolvedCall();

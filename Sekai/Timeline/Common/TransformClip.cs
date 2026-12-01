@@ -5,12 +5,19 @@ class TransformClip
 {
     public TransformClip()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<Timeline.Common.TransformBehaviour>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        UnresolvedCall();
+        CallConstructor<Timeline.Common.TransformBehaviour.Data>(/* … */);
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Playables.PlayableBehaviour>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.Playables.PlayableAsset..ctor);
     }

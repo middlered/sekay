@@ -44,25 +44,37 @@ class MysekaiHousingCompetitionSubmitConfirmSiteCell.ViewData
 
     private string GetSiteName(MysekaiSiteType siteType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w19, #3
-        if (ArmCondition.HI) goto B12;
-        TailJumpIndirect(x10);
+    B13:
+        // cmp w19, #1
+        if (ArmCondition.GT) goto B18;
+        if (w19 == 0) goto B6;
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B12;
         if (w8 != 0) goto B7;
         goto B11;
+
+    B18:
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B8;
+        // cmp w19, #3
+        if (ArmCondition.NE) goto B12;
+        if (w8 != 0) goto B7;
+        goto B11;
+
+    B6:
         if (w8 == 0) goto B11;
 
     B7:
         TailCall(Sekai.WordingManager.Get);
-        if (w8 != 0) goto B7;
-        goto B11;
+
+    B8:
         if (w8 != 0) goto B7;
 
     B11:

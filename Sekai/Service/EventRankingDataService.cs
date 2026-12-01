@@ -5,11 +5,11 @@ class EventRankingDataService
 {
     public EventRankingDataService(int eventId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
-        CallConstructor<System.Object>(/* … */);
+    B3:
+        CallConstructor<Service.ServiceBase>(/* … */);
         UnresolvedCall();
         CallConstructor<GetUserEventRankingBorderAPI>(/* … */);
         TailCall(Unresolved);
@@ -17,7 +17,7 @@ class EventRankingDataService
 
     public UniTask<UserEventRankingResponse> Connect(int eventId, EventRankingAPIType type, CancellationToken ct)
     {
-        // Async MoveNext: 1296 bytes, 62 blocks, 24 conditional branches.
+        // Async MoveNext: 1244 bytes, 59 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -26,17 +26,17 @@ class EventRankingDataService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 1420 bytes total.
+        // Generated implementations: 4, 1368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -48,7 +48,7 @@ class EventRankingDataService
 
     public UniTask<UserEventRankingBorderResponse> GetEventRankingBorder(CancellationToken ct)
     {
-        // Async MoveNext: 1244 bytes, 61 blocks, 24 conditional branches.
+        // Async MoveNext: 1192 bytes, 58 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -56,17 +56,17 @@ class EventRankingDataService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 1368 bytes total.
+        // Generated implementations: 4, 1316 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

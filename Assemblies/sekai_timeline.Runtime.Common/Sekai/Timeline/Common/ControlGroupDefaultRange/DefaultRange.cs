@@ -78,7 +78,7 @@ class DefaultRange
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B20;
+        if (x19 == 0) goto B33;
         UnresolvedCall();
         if (w0 == 0) goto B8;
         // cmp w2, #1
@@ -88,71 +88,59 @@ class DefaultRange
     B6:
         // cmp w20, #1
         if (ArmCondition.GE) goto B9;
-        goto B20;
+        goto B33;
 
     B8:
         // cmp w20, #1
-        if (ArmCondition.LT) goto B20;
+        if (ArmCondition.LT) goto B33;
 
     B9:
         // fcmp d8, #0.0
-        if (ArmCondition.MI) goto B20;
+        if (ArmCondition.MI) goto B33;
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B30;
+        if (w8 == 0) goto B34;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B33;
+        TailCall(Sekai.Timeline.Common.ControlGroupDefaultRange.DefaultRange.GetTargetIndexesSerialOffset);
+
+    B30:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B35;
         // cmp w8, #3
-        if (ArmCondition.HI) goto B20;
-        TailJumpIndirect(x10);
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        Timeline.Common.ControlGroupDefaultRange.DefaultRangeMoveOffsetImpl.CalcOffset(/* … */);
-        goto B17;
-
-    B15:
-
-    B16:
-        UnresolvedCall();
-        // cmp w20, w23
-        if (ArmCondition.EQ) goto B20;
-
-    B17:
-        if (ArmCondition.MI) goto B15;
-        // cmp w8, w20
-        if (ArmCondition.LT) goto B16;
-        goto B15;
-
-    B20:
-        return;
-        goto B24;
+        if (ArmCondition.NE) goto B33;
         TailCall(Sekai.Timeline.Common.ControlGroupDefaultRange.DefaultRange.GetTargetIndexesCustomGroup);
 
-    B24:
+    B33:
+        return;
+
+    B34:
+        TailCall(Sekai.Timeline.Common.ControlGroupDefaultRange.DefaultRange.GetTargetIndexesAll);
+
+    B35:
         TailCall(Sekai.Timeline.Common.ControlGroupDefaultRange.DefaultRange.GetTargetIndexesSerialOffset);
     }
 
     private void GetTargetIndexesAll(int groupCount, float loopedTime, List<int> indexes)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
+    B14:
         Timeline.Common.ControlGroupDefaultRange.DefaultRangeMoveOffsetImpl.CalcOffset(/* … */);
         // cmp w20, #1
         if (ArmCondition.LT) goto B10;
         if (x19 == 0) goto B11;
-        goto B7;
+        goto B16;
 
-    B5:
-
-    B6:
+    B15:
         UnresolvedCall();
-        // cmp w20, w22
         if (ArmCondition.EQ) goto B10;
 
-    B7:
-        if (ArmCondition.MI) goto B5;
-        // cmp w8, w20
-        if (ArmCondition.LT) goto B6;
-        goto B5;
+    B16:
+        // cmp w21, w20
+        if (ArmCondition.LO) goto B15;
+        goto B15;
 
     B10:
         return;
@@ -193,7 +181,7 @@ class DefaultRange
         Timeline.Common.ControlGroupDefaultRange.DefaultRangeMoveOffsetImpl.CalcOffset(/* … */);
         // cmp w19, #1
         if (ArmCondition.LT) goto B27;
-        if (x21 == 0) goto B20;
+        if (x21 == 0) goto B30;
         goto B15;
 
     B13:
@@ -206,30 +194,24 @@ class DefaultRange
     B15:
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B14;
-        if (ArmCondition.MI) goto B18;
         // cmp w8, w19
-        if (ArmCondition.LT) goto B13;
-
-    B18:
-        if (w9 == 0) goto B14;
+        if (ArmCondition.LO) goto B13;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B14;
         goto B13;
 
-    B20:
+    B30:
         goto B23;
 
-    B21:
-        if (w8 != 0) goto B26;
-
-    B22:
-        // cmp w19, w21
+    B31:
         if (ArmCondition.EQ) goto B27;
 
     B23:
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B22;
-        if (ArmCondition.MI) goto B21;
-        // cmp w8, w19
-        if (ArmCondition.GE) goto B21;
+        if (w0 == 0) goto B31;
+        // cmp w22, w19
+        if (ArmCondition.LO) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
 
     B26:
         UnresolvedCall();
@@ -249,7 +231,7 @@ class DefaultRange
         Timeline.Common.ControlGroupDefaultRange.DefaultRangeMoveOffsetImpl.CalcOffset(/* … */);
         // cmp w19, #1
         if (ArmCondition.LT) goto B36;
-        if (x21 == 0) goto B14;
+        if (x21 == 0) goto B42;
         if ((w22 & (1UL << 0)) == 0) goto B28;
         goto B9;
 
@@ -263,46 +245,36 @@ class DefaultRange
     B9:
         // cmp w8, w9
         if (ArmCondition.GE) goto B8;
-        if (ArmCondition.MI) goto B12;
         // cmp w8, w19
-        if (ArmCondition.LT) goto B7;
-
-    B12:
-        if (w9 == 0) goto B8;
+        if (ArmCondition.LO) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B8;
         goto B7;
 
-    B14:
-        if ((w22 & (1UL << 0)) != 0) goto B18;
+    B42:
+        if ((w22 & (1UL << 0)) != 0) goto B44;
         goto B24;
 
-    B16:
-        if (w10 != 0) goto B27;
-
-    B17:
-        // cmp w19, w9
+    B43:
         if (ArmCondition.EQ) goto B36;
 
-    B18:
-        // cmp w10, w8
-        if (ArmCondition.GE) goto B17;
-        if (ArmCondition.MI) goto B16;
-        // cmp w10, w19
-        if (ArmCondition.GE) goto B16;
+    B44:
+        // cmp w11, w8
+        if (ArmCondition.GE) goto B43;
+        // cmp w23, w19
+        if (ArmCondition.LO) goto B27;
+        if ((w11 & (1UL << 0)) == 0) goto B43;
         goto B27;
 
-    B22:
-        if (w10 != 0) goto B27;
-
-    B23:
-        // cmp w19, w9
+    B47:
         if (ArmCondition.EQ) goto B36;
 
     B24:
         // cmp w9, w8
-        if (ArmCondition.GE) goto B23;
-        if (ArmCondition.MI) goto B22;
-        // cmp w10, w19
-        if (ArmCondition.GE) goto B22;
+        if (ArmCondition.GE) goto B47;
+        // cmp w23, w19
+        if (ArmCondition.LO) goto B27;
+        if ((w11 & (1UL << 0)) == 0) goto B47;
 
     B27:
         UnresolvedCall();
@@ -320,12 +292,10 @@ class DefaultRange
     B31:
         // cmp w22, w8
         if (ArmCondition.GE) goto B30;
-        if (ArmCondition.MI) goto B34;
         // cmp w8, w19
-        if (ArmCondition.LT) goto B29;
-
-    B34:
-        if (w9 == 0) goto B30;
+        if (ArmCondition.LO) goto B29;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B30;
         goto B29;
 
     B36:

@@ -10,19 +10,19 @@ class WorldMapAreaContainer
 
     public void DisableCollider()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void EnableCollider()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -99,10 +99,10 @@ class WorldMapAreaContainer
 
     public Vector2 get_ColliderSize()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.BoxCollider2D.get_size);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

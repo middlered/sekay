@@ -24,10 +24,10 @@ class BirthdayPartyReadInformationCacheData
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         PersistentDataUtility.Delete<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }
@@ -52,7 +52,7 @@ class BirthdayPartyReadInformationCacheData
 
     B6:
         PersistentDataUtility.Load<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B10;
+        if (x19 != 0) goto B11;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
@@ -64,7 +64,7 @@ class BirthdayPartyReadInformationCacheData
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
 
-    B10:
+    B11:
         UnresolvedCall();
         return Result();
     }
@@ -77,10 +77,10 @@ class BirthdayPartyReadInformationCacheData
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }

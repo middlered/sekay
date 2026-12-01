@@ -5,10 +5,10 @@ class FrameViewController
 {
     public FrameViewController()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -24,43 +24,43 @@ class FrameViewController
     B2:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B5;
-        // cmp x10, x9
-        // cmp x10, x9
+        // cmp x9, x8
+        // cmp x9, x8
         UnresolvedCall();
-        if (x8 != 0) goto B6;
+        if (x8 != 0) goto B50;
         goto B45;
 
     B5:
         UnresolvedCall();
         if (x8 == 0) goto B45;
 
-    B6:
-        goto B12;
+    B50:
+        goto B53;
 
     B7:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B40;
         // cmp x9, x8
 
-    B9:
+    B51:
 
-    B10:
+    B52:
         UnresolvedCall();
 
     B11:
         if (x8 == 0) goto B45;
 
-    B12:
-        // cmp w20, w8
-        if (ArmCondition.GE) goto B44;
+    B53:
+        // cmp w25, w8
+        if (ArmCondition.GE) goto B71;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x26 == 0) goto B45;
+        if (x22 == 0) goto B45;
         UnresolvedCall();
         if (x8 == 0) goto B45;
-        // cmp w20, w9
+        // cmp w25, w9
         if (ArmCondition.HS) goto B46;
-        if (x25 == 0) goto B45;
+        if (x21 == 0) goto B45;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Delegate.Combine(/* … */);
@@ -68,61 +68,80 @@ class FrameViewController
         UnresolvedCall();
         if (x0 == 0) goto B47;
         UnresolvedCall();
-        if (x8 != 0) goto B22;
+        if (x8 != 0) goto B57;
         goto B45;
 
     B21:
         UnresolvedCall();
         if (x8 == 0) goto B45;
 
-    B22:
-        // cmp w20, w9
+    B57:
+        // cmp w25, w9
         if (ArmCondition.HS) goto B46;
-        if (x25 == 0) goto B45;
+        if (x21 == 0) goto B45;
         // cmp w8, #9
-        if (ArmCondition.HI) goto B11;
-        TailJumpIndirect(x9);
+        if (ArmCondition.GT) goto B63;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B30;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B11;
         if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
     B28:
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B68;
         // cmp x9, x8
-        goto B10;
+        goto B41;
+
+    B63:
+        // cmp w8, #0xa
+        if (ArmCondition.EQ) goto B34;
+        // cmp w8, #0xb
+        if (ArmCondition.NE) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+        goto B7;
+
+    B30:
         if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
     B32:
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B42;
+        if (x0 == 0) goto B69;
         // cmp x9, x8
-        goto B10;
+        goto B42;
+
+    B34:
         if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
     B36:
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B43;
+        if (x0 == 0) goto B70;
         // cmp x9, x8
-        goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-        goto B7;
+        goto B43;
 
     B40:
-        goto B9;
+        goto B51;
+
+    B68:
 
     B41:
-        goto B10;
+        goto B52;
+
+    B69:
 
     B42:
-        goto B10;
+        goto B52;
+
+    B70:
 
     B43:
-        goto B10;
+        goto B52;
 
-    B44:
+    B71:
         return;
 
     B45:
@@ -141,27 +160,27 @@ class FrameViewController
         if (x19 == 0) goto B13;
         _ = UnityEngine.Transform.localScale;
         // fcmp s0, s1
-        if (ArmCondition.PL) goto B12;
-        if (w8 != 0) goto B5;
+        if (ArmCondition.PL) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
-        goto B11;
+        goto B18;
 
     B6:
         if (x19 == 0) goto B13;
         _ = UnityEngine.Transform.localScale;
         // fcmp s0, #0.0
-        if (ArmCondition.LE) goto B12;
-        if (w8 != 0) goto B10;
+        if (ArmCondition.LE) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B10:
+    B17:
 
-    B11:
+    B18:
         TailCall(DG.Tweening.ShortcutExtensions.DOScale);
 
-    B12:
+    B19:
         return;
 
     B13:
@@ -192,13 +211,13 @@ class FrameViewController
         _ = CustomProfile.ProfileContentViewBase.IsSelectable;
         CallIndirect(x9);
         if (x8 == 0) goto B42;
-        goto B17;
+        goto B49;
 
     B16:
         if (x8 == 0) goto B42;
 
-    B17:
-        // cmp x22, x9
+    B49:
+        // cmp x23, x9
         if (ArmCondition.GE) goto B46;
         if (x0 == 0) goto B42;
         // cmp w9, #3
@@ -211,14 +230,14 @@ class FrameViewController
         _ = CustomProfile.ProfileContentViewBase.IsSelectable;
         CallIndirect(x9);
         if (x8 == 0) goto B42;
-        goto B27;
+        goto B50;
 
     B26:
         if (x8 == 0) goto B42;
 
-    B27:
-        // cmp x22, x9
-        if (ArmCondition.GE) goto B47;
+    B50:
+        // cmp x23, x9
+        if (ArmCondition.GE) goto B51;
         if (x0 == 0) goto B42;
         // cmp w9, #2
         if (ArmCondition.NE) goto B26;
@@ -226,17 +245,17 @@ class FrameViewController
         CustomProfile.FrameViewController.ChangeActiveOf(/* … */);
         goto B26;
 
-    B47:
+    B51:
         _ = CustomProfile.ProfileContentViewBase.IsSelectable;
         CallIndirect(x9);
-        if (x20 == 0) goto B42;
+        if (x19 == 0) goto B42;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B41;
+        if (ArmCondition.LT) goto B52;
         goto B38;
 
     B37:
         // cmp x22, w8, sxtw
-        if (ArmCondition.GE) goto B41;
+        if (ArmCondition.GE) goto B52;
 
     B38:
         if (x0 == 0) goto B42;
@@ -246,7 +265,7 @@ class FrameViewController
         CustomProfile.FrameViewController.ChangeActiveOf(/* … */);
         goto B37;
 
-    B41:
+    B52:
         return;
 
     B42:
@@ -257,19 +276,19 @@ class FrameViewController
     {
         if (x9 == 0) goto B8;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B9;
 
     B3:
         if (x10 == 0) goto B8;
         // cmp w11, #0xa
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B10;
         if (ArmCondition.NE) goto B3;
-
-    B6:
         return Result();
 
-    B7:
-        // cmp w8, #0
+    B9:
+        return Result();
+
+    B10:
         return Result();
 
     B8:
@@ -280,19 +299,19 @@ class FrameViewController
     {
         if (x9 == 0) goto B8;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B9;
 
     B3:
         if (x10 == 0) goto B8;
         // cmp w11, #0xb
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B10;
         if (ArmCondition.NE) goto B3;
-
-    B6:
         return Result();
 
-    B7:
-        // cmp w8, #0
+    B9:
+        return Result();
+
+    B10:
         return Result();
 
     B8:
@@ -418,17 +437,17 @@ class FrameViewController
 
     B5:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B40;
         if (x20 == 0) goto B39;
         CallIndirect(x9);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B40;
         if (x0 == 0) goto B39;
         UnityEngine.Transform.set_localScale(/* … */);
         if (w8 != 0) goto B15;
         goto B17;
 
-    B11:
-        if (w8 != 0) goto B13;
+    B40:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
@@ -439,24 +458,24 @@ class FrameViewController
     B15:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B18;
-        goto B23;
+        goto B41;
 
     B17:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B41;
 
     B18:
         if (x20 == 0) goto B39;
         CallIndirect(x9);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B41;
         if (x0 == 0) goto B39;
         UnityEngine.Transform.set_localScale(/* … */);
         if (w8 != 0) goto B27;
         goto B29;
 
-    B23:
-        if (w8 != 0) goto B25;
+    B41:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
     B25:
@@ -467,22 +486,22 @@ class FrameViewController
     B27:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B30;
-        goto B34;
+        goto B42;
 
     B29:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B34;
+        if (w0 == 0) goto B42;
 
     B30:
         if (x20 == 0) goto B39;
         CallIndirect(x9);
-        if (w0 == 0) goto B34;
+        if (w0 == 0) goto B42;
         if (x0 == 0) goto B39;
         goto B38;
 
-    B34:
-        if (w8 != 0) goto B36;
+    B42:
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
     B36:
@@ -527,27 +546,29 @@ class FrameViewController
 
     private void UnityEngine.EventSystems.IPointerClickHandler.OnPointerClick(PointerEventData eventData)
     {
-        if (x1 == 0) goto B6;
+        if (x1 == 0) goto B12;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B5;
-        if (w8 == 0) goto B5;
-        if (w8 == 0) goto B5;
+        if (ArmCondition.NE) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         TailCall(CP.SystemUtility.SafeCallback);
 
-    B5:
+    B11:
         return;
 
-    B6:
+    B12:
         UnresolvedCall();
     }
 
     private void UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown(PointerEventData eventData)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         // cmp w8, #2
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

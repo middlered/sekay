@@ -65,12 +65,12 @@ class ScreenLayerInsertNoti
         if ((w0 & (1UL << 0)) == 0) goto B15;
         UnresolvedCall();
         CallConstructor<ScreenLayerInsertNoti.<>c__DisplayClass68_0>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -110,25 +110,25 @@ class ScreenLayerInsertNoti
         UnresolvedCall();
 
     B20:
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
 
-    B28:
+    B34:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B16;
         UnresolvedCall();
 
-    B31:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -732,16 +732,16 @@ class ScreenLayerInsertNoti
 
     public UniTask RegisterWaitTimeSecAsync(CancellationToken cancelToken, ScreenLayerInsertNoti.StateType type, float maxWaitTime, bool ignorePause)
     {
-        // Async MoveNext: 820 bytes, 51 blocks, 19 conditional branches.
+        // Async MoveNext: 824 bytes, 51 blocks, 19 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 832 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 836 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -805,55 +805,55 @@ class ScreenLayerInsertNoti
 
     B21:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B22:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B23:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B24:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B25:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B26:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B27:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B28:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B29:
         UnresolvedCall();
-        goto B48;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
+        goto B54;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
 
-    B42:
+    B51:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B49;
+        if (ArmCondition.NE) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -866,14 +866,15 @@ class ScreenLayerInsertNoti
     B46:
         TailCall(CP.LogUtility.LogException);
 
+    B53:
+        UnresolvedCall();
+
     B47:
         UnresolvedCall();
         UnresolvedCall();
 
-    B48:
+    B54:
         UnresolvedCall();
-
-    B49:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -898,26 +899,24 @@ class ScreenLayerInsertNoti
         if (ArmCondition.LT) goto B18;
         goto B11;
 
-    B9:
-
     B10:
         // cmp w24, w8
         if (ArmCondition.GE) goto B18;
 
     B11:
         if (x20 == 0) goto B19;
-        if (w9 == 0) goto B10;
+        if ((w9 & (1UL << 0)) == 0) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B20;
         MasterDataManager.GetMasterBeginnerMissionV2(/* … */);
         UnresolvedCall();
         CallConstructor<MissionNoticeViewData>(/* … */);
-        if (x21 == 0) goto B23;
-        if (x22 == 0) goto B20;
+        if (x21 == 0) goto B22;
+        if (x22 == 0) goto B21;
         UnresolvedCall();
-        if (x20 == 0) goto B21;
+        if (x20 == 0) goto B23;
         UnresolvedCall();
-        goto B9;
+        goto B10;
 
     B18:
         return;
@@ -1085,86 +1084,86 @@ class ScreenLayerInsertNoti
 
     B28:
         UnresolvedCall();
-        goto B78;
+        goto B85;
 
     B29:
         UnresolvedCall();
-        goto B78;
+        goto B85;
 
     B30:
         UnresolvedCall();
-        goto B78;
+        goto B85;
 
     B31:
         UnresolvedCall();
-        goto B78;
+        goto B85;
 
     B32:
         UnresolvedCall();
-        goto B78;
+        goto B85;
 
     B33:
         UnresolvedCall();
-        goto B78;
+        goto B85;
 
     B34:
         UnresolvedCall();
-        goto B78;
+        goto B85;
 
     B35:
         UnresolvedCall();
-        goto B78;
+        goto B85;
 
     B36:
         UnresolvedCall();
-        goto B78;
+        goto B85;
 
     B37:
         UnresolvedCall();
-        goto B78;
+        goto B85;
 
     B38:
         UnresolvedCall();
-        goto B78;
+        goto B85;
 
     B39:
         UnresolvedCall();
-        goto B78;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
+        goto B85;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
 
-    B71:
+    B82:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B79;
+        if (ArmCondition.NE) goto B84;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1180,14 +1179,15 @@ class ScreenLayerInsertNoti
     B76:
         return;
 
+    B84:
+        UnresolvedCall();
+
     B77:
         UnresolvedCall();
         UnresolvedCall();
 
-    B78:
+    B85:
         UnresolvedCall();
-
-    B79:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -1217,12 +1217,12 @@ class ScreenLayerInsertNoti
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B59:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1232,16 +1232,16 @@ class ScreenLayerInsertNoti
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B22;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B25;
+        if (x0 == 0) goto B24;
         MasterDataManager.GetMasterEventMission(/* … */);
         UnresolvedCall();
         CallConstructor<MissionNoticeViewData>(/* … */);
-        if (x21 == 0) goto B23;
-        if (x22 == 0) goto B26;
+        if (x21 == 0) goto B25;
+        if (x22 == 0) goto B23;
         UnresolvedCall();
-        if (x20 == 0) goto B24;
+        if (x20 == 0) goto B26;
         UnresolvedCall();
         goto B6;
 
@@ -1256,35 +1256,35 @@ class ScreenLayerInsertNoti
 
     B22:
         UnresolvedCall();
-        goto B56;
+        goto B65;
 
     B23:
         UnresolvedCall();
-        goto B56;
+        goto B65;
 
     B24:
         UnresolvedCall();
-        goto B56;
+        goto B65;
 
     B25:
         UnresolvedCall();
-        goto B56;
+        goto B65;
 
     B26:
         UnresolvedCall();
-        goto B56;
+        goto B65;
 
     B27:
         UnresolvedCall();
-        goto B56;
+        goto B65;
 
     B28:
         UnresolvedCall();
-        goto B56;
+        goto B65;
 
     B29:
         UnresolvedCall();
-        goto B56;
+        goto B65;
         goto B35;
         goto B35;
         goto B35;
@@ -1292,32 +1292,30 @@ class ScreenLayerInsertNoti
         goto B35;
 
     B35:
-        goto B50;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
+        goto B64;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B46:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B48;
+    B61:
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         goto B20;
 
-    B48:
-
-    B49:
+    B63:
         UnresolvedCall();
 
-    B50:
-        // cmp w8, #1
+    B64:
+        // cmp w19, #1
         if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
@@ -1336,8 +1334,7 @@ class ScreenLayerInsertNoti
         UnresolvedCall();
         UnresolvedCall();
 
-    B56:
-        goto B49;
+    B65:
         UnresolvedCall();
 
     B58:
@@ -1396,12 +1393,12 @@ class ScreenLayerInsertNoti
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B61:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1532,11 +1529,11 @@ class ScreenLayerInsertNoti
 
     public void UpdateLiveBonusData(List<ValueTuple<string, int>> data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B5;
+    B9:
+        if (x1 == 0) goto B5;
         if (x0 == 0) goto B6;
         TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange);
 
@@ -1597,55 +1594,55 @@ class ScreenLayerInsertNoti
 
     B21:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B22:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B23:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B24:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B25:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B26:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B27:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B28:
         UnresolvedCall();
-        goto B48;
+        goto B54;
 
     B29:
         UnresolvedCall();
-        goto B48;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
-        goto B42;
+        goto B54;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
 
-    B42:
+    B51:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B49;
+        if (ArmCondition.NE) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1658,14 +1655,15 @@ class ScreenLayerInsertNoti
     B46:
         TailCall(CP.LogUtility.LogException);
 
+    B53:
+        UnresolvedCall();
+
     B47:
         UnresolvedCall();
         UnresolvedCall();
 
-    B48:
+    B54:
         UnresolvedCall();
-
-    B49:
         UnresolvedCall();
         UnresolvedCall();
     }

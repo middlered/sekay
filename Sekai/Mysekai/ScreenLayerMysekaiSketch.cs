@@ -65,10 +65,10 @@ class ScreenLayerMysekaiSketch
 
     protected override void OnExitScene()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiSketchPresenter.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -251,14 +251,14 @@ class ScreenLayerMysekaiSketch
 
     private void Update()
     {
-        if (x8 == 0) goto B3;
-        if (x0 == 0) goto B4;
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.Mysekai.ActionButton.SelectFixtureHeadUpDisplayPresenter.Update);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

@@ -19,31 +19,31 @@ class PenlightParameter
 
     public PenlightParameter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
-        if (w8 != 0) goto B6;
+    B10:
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B8:
+    B12:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -70,7 +70,7 @@ class PenlightParameter
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B16;
+        if (x19 == 0) goto B15;
         // cmp w8, #1
         if (ArmCondition.LT) goto B13;
         goto B6;
@@ -92,8 +92,8 @@ class PenlightParameter
 
     B10:
         // cmp x21, x8
-        if (ArmCondition.HS) goto B15;
-        if (x9 == 0) goto B16;
+        if (ArmCondition.HS) goto B16;
+        if (x9 == 0) goto B15;
         goto B5;
 
     B13:
@@ -144,7 +144,7 @@ class PenlightParameter
         if (ArmCondition.LT) goto B14;
         goto B7;
 
-    B5:
+    B44:
         UnityEngine.Object.DestroyImmediate(/* … */);
 
     B6:
@@ -166,9 +166,9 @@ class PenlightParameter
     B11:
         if (x21 == 0) goto B41;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
-        goto B5;
+        goto B44;
 
     B14:
         if (w8 != 0) goto B16;
@@ -267,20 +267,20 @@ class PenlightParameter
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B6:
+    B8:
         return;
     }
 
@@ -346,11 +346,10 @@ class PenlightParameter
         UnityEngine.Material.SetFloat(/* … */);
         if (x0 == 0) goto B30;
         UnityEngine.Material.SetFloat(/* … */);
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B25:
-        // cmp w23, #0
+    B31:
         System.Convert.ToInt32(/* … */);
         if (x20 == 0) goto B30;
         UnityEngine.Material.SetInt(/* … */);
@@ -401,12 +400,12 @@ class PenlightParameter
 
     private void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B70:
         goto B5;
 
     B3:
@@ -414,15 +413,15 @@ class PenlightParameter
     B4:
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B71;
         UnresolvedCall();
 
-    B7:
-        // cmp x27, x8
+    B71:
+        // cmp x26, x8
         if (ArmCondition.GE) goto B19;
         if (x8 == 0) goto B67;
-        // cmp x27, x9
-        if (ArmCondition.HS) goto B68;
+        // cmp x26, x9
+        if (ArmCondition.HS) goto B75;
         if (w8 == 0) goto B13;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B4;
@@ -435,23 +434,25 @@ class PenlightParameter
 
     B14:
         if (x8 == 0) goto B67;
-        // cmp x27, x9
-        if (ArmCondition.HS) goto B68;
+        // cmp x26, x9
+        if (ArmCondition.HS) goto B75;
         Live.PenlightParameter.AnimKeyToMatrix(/* … */);
         if (x8 == 0) goto B67;
-        // cmp x27, x9
+        // cmp x26, x9
         if (ArmCondition.LO) goto B3;
-        goto B68;
+
+    B75:
+        UnresolvedCall();
 
     B19:
         Live.PenlightParameter.GetWeightSum(/* … */);
         if (x8 == 0) goto B67;
-        if (w9 == 0) goto B68;
+        if (w9 == 0) goto B75;
         if (x8 == 0) goto B67;
         // fcmp s0, #0.0
         Live.PenlightParameter.GetWeightSum(/* … */);
         if (x8 == 0) goto B67;
-        if (w9 == 0) goto B68;
+        if (w9 == 0) goto B75;
         if (x8 == 0) goto B67;
         // fcmp s0, #0.0
         if (w8 != 0) goto B27;
@@ -478,7 +479,7 @@ class PenlightParameter
         if (ArmCondition.GE) goto B40;
         if (x8 == 0) goto B67;
         // cmp w9, w10
-        if (ArmCondition.HS) goto B68;
+        if (ArmCondition.HS) goto B75;
         if (x8 == 0) goto B67;
         if (w8 != 0) goto B30;
         goto B29;
@@ -487,8 +488,8 @@ class PenlightParameter
 
     B40:
         if (x8 == 0) goto B67;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B68;
+        // cmp w24, w9
+        if (ArmCondition.HS) goto B75;
         if (x8 == 0) goto B67;
         if (w8 != 0) goto B45;
 
@@ -506,7 +507,7 @@ class PenlightParameter
         if (ArmCondition.GE) goto B54;
         if (x9 == 0) goto B67;
         // cmp w8, w10
-        if (ArmCondition.HS) goto B68;
+        if (ArmCondition.HS) goto B75;
         if (x9 == 0) goto B67;
         if (w8 != 0) goto B45;
         goto B44;
@@ -514,7 +515,7 @@ class PenlightParameter
     B54:
         if (x8 == 0) goto B67;
         // cmp x20, x9
-        if (ArmCondition.HS) goto B68;
+        if (ArmCondition.HS) goto B75;
         if (w8 != 0) goto B27;
         goto B26;
 
@@ -538,9 +539,6 @@ class PenlightParameter
         TailCall(Sekai.Live.PenlightParameter.SetPenlightPatternParameters);
 
     B67:
-        UnresolvedCall();
-
-    B68:
         UnresolvedCall();
     }
 

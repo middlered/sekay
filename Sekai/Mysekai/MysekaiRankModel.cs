@@ -33,7 +33,7 @@ class MysekaiRankModel
 
     private void Setup(int totalExp)
     {
-        // Generated implementations: 3, 84 bytes total.
+        // Generated implementations: 3, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -119,10 +119,10 @@ class MysekaiRankModel
         if (x0 == 0) goto B32;
         MasterDataManager.GetMasterMysekaiRank(/* … */);
         if (x0 == 0) goto B32;
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B29:
+    B34:
         System.Math.Min(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B32;

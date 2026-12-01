@@ -33,7 +33,8 @@ class LiveSpriteButton
     private void KillPressTween()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         TailCall(DG.Tweening.TweenExtensions.Kill);
 
     B3:
@@ -57,7 +58,8 @@ class LiveSpriteButton
     private void ScaleDown()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B3:
@@ -69,7 +71,8 @@ class LiveSpriteButton
     private void ScaleUp()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B3:
@@ -80,10 +83,10 @@ class LiveSpriteButton
 
     public void Setup(Action onClick)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -100,11 +103,12 @@ class LiveSpriteButton
 
     private void UpdateMouse()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B14;
+    B25:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         UnityEngine.Input.GetMouseButtonDown(/* … */);
         if (w0 == 0) goto B12;
         if (w8 != 0) goto B6;
@@ -160,14 +164,14 @@ class LiveSpriteButton
 
     private void UpdateTouches()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B2:
+    B36:
         _ = UnityEngine.Input.touches;
-        if (w8 == 0) goto B34;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
         if (x0 == 0) goto B35;
-        if (x8 == 0) goto B34;
         // cmp w8, #1
         if (ArmCondition.LT) goto B34;
         goto B10;
@@ -221,25 +225,25 @@ class LiveSpriteButton
         if (ArmCondition.GT) goto B9;
         // fcmp s0, s8
         if (ArmCondition.MI) goto B9;
-        goto B32;
+        goto B38;
 
     B27:
         UnresolvedCall();
         goto B8;
 
+    B38:
+        LiveSpriteButton.ScaleDown(/* … */);
+        _ = UnityEngine.Touch.fingerId;
+        goto B33;
+
     B28:
         if (x8 == 0) goto B35;
         CallIndirect(x9);
         LiveSpriteButton.ScaleUp(/* … */);
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B31:
-        goto B33;
-
-    B32:
-        LiveSpriteButton.ScaleDown(/* … */);
-        _ = UnityEngine.Touch.fingerId;
+    B39:
 
     B33:
 

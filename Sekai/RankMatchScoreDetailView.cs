@@ -29,12 +29,14 @@ class RankMatchScoreDetailView
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B30;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B33;
         if (x0 != 0) goto B16;
         goto B30;
 
-    B14:
-        if (w8 == 0) goto B17;
+    B33:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (x0 == 0) goto B30;
 
     B16:
@@ -57,14 +59,16 @@ class RankMatchScoreDetailView
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B30;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B35;
         if (x0 == 0) goto B30;
 
     B27:
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B28:
-        if (w8 == 0) goto B31;
+    B35:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B31;
         if (x0 != 0) goto B27;
 
     B30:
@@ -77,11 +81,11 @@ class RankMatchScoreDetailView
     public void SetupProfileButton(Action<long> onClick)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;

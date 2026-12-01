@@ -59,13 +59,13 @@ class SekaiMeshFlareParaPass
     B6:
         if (x19 == 0) goto B21;
         UnityEngine.Rendering.CommandBuffer.SetGlobalVector(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B9:
+    B36:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
         UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
     B11:

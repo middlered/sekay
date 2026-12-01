@@ -33,6 +33,10 @@ class ListView
         if (ArmCondition.LT) goto B21;
         goto B6;
 
+    B23:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        CallIndirect(x9);
+
     B5:
         // cmp w20, w8
         if (ArmCondition.GE) goto B21;
@@ -64,18 +68,15 @@ class ListView
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B22;
         UnresolvedCall();
-        if (x0 == 0) goto B22;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        CallIndirect(x9);
-        goto B5;
+        if (x0 != 0) goto B23;
+
+    B22:
+        UnresolvedCall();
 
     B21:
         UI.ListView.RefreshListViewItemAll(/* … */);
         UI.ListView.StartSnap(/* … */);
         return;
-
-    B22:
-        UnresolvedCall();
     }
 
     protected virtual void CheckData()
@@ -104,12 +105,12 @@ class ListView
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -187,9 +188,6 @@ class ListView
         if (ArmCondition.LT) goto B71;
         goto B10;
 
-    B8:
-        UnityEngine.GameObject.SetActive(/* … */);
-
     B9:
         // cmp w22, w8
         if (ArmCondition.GE) goto B71;
@@ -206,8 +204,9 @@ class ListView
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B70;
         _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B8;
-        goto B70;
+        if (x0 == 0) goto B70;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B9;
 
     B18:
         // cmp w22, #1
@@ -271,15 +270,14 @@ class ListView
         if (x23 == 0) goto B70;
         UnresolvedCall();
         if (x0 != 0) goto B30;
-        goto B70;
+
+    B70:
+        UnresolvedCall();
 
     B47:
         // cmp w22, #1
         if (ArmCondition.LT) goto B59;
         goto B51;
-
-    B49:
-        UnityEngine.GameObject.SetActive(/* … */);
 
     B50:
         // cmp w23, w22
@@ -297,16 +295,14 @@ class ListView
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B70;
         _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B49;
-        goto B70;
+        if (x0 == 0) goto B70;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B50;
 
     B59:
         // cmp w22, w24
         if (ArmCondition.GE) goto B71;
         goto B63;
-
-    B61:
-        UnityEngine.GameObject.SetActive(/* … */);
 
     B62:
         // cmp w24, w22
@@ -324,10 +320,9 @@ class ListView
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B70;
         _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B61;
-
-    B70:
-        UnresolvedCall();
+        if (x0 == 0) goto B70;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B62;
 
     B71:
         UI.ListView.RefreshListViewItemAll(/* … */);
@@ -340,7 +335,7 @@ class ListView
 
     public UniTask CreateViewItemAsync(int dataCount, int frameCount, CancellationToken ctx, bool isSnap = false)
     {
-        // Async MoveNext: 1812 bytes, 129 blocks, 48 conditional branches.
+        // Async MoveNext: 1780 bytes, 126 blocks, 45 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.UI.ListView.SetContentSize x1
@@ -349,11 +344,11 @@ class ListView
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x4
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 2, 1824 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1792 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -364,10 +359,10 @@ class ListView
 
     public bool EnableScroll()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.get_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -388,8 +383,9 @@ class ListView
 
     B2:
         if (x8 == 0) goto B22;
-        if (w10 == 0) goto B12;
-        if (w9 != 0) goto B21;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         if (x0 == 0) goto B22;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B22;
@@ -402,7 +398,7 @@ class ListView
         _ = UnityEngine.RectTransform.rect;
         if (x0 == 0) goto B22;
         _ = UnityEngine.RectOffset.left;
-        goto B20;
+        goto B27;
 
     B12:
         if (w9 == 0) goto B21;
@@ -419,8 +415,8 @@ class ListView
         if (x0 == 0) goto B22;
         _ = UnityEngine.RectOffset.top;
 
-    B20:
-        // fcmp s9, s2
+    B27:
+        // fcmp s8, s2
         // fcmp s1, s2
         // cmp w10, w9
         // cmp w10, w8
@@ -436,18 +432,19 @@ class ListView
     public virtual int GetContentFirstIndex()
     {
         if (x8 == 0) goto B14;
-        if (w10 == 0) goto B7;
-        if (w9 != 0) goto B13;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         if (x0 == 0) goto B14;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B14;
         _ = UnityEngine.RectOffset.left;
         if (x0 == 0) goto B14;
         _ = UnityEngine.RectOffset.left;
-        goto B12;
+        goto B20;
 
     B7:
-        if (w9 == 0) goto B13;
+        if (w9 == 0) goto B21;
         if (x0 == 0) goto B14;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B14;
@@ -455,14 +452,14 @@ class ListView
         if (x0 == 0) goto B14;
         _ = UnityEngine.RectOffset.top;
 
-    B12:
-        // fcmp s9, s2
+    B20:
+        // fcmp s8, s2
         // fcmp s1, s2
         // cmp w10, w9
         // cmp w10, w8
         return Result();
 
-    B13:
+    B21:
         return Result();
 
     B14:
@@ -512,8 +509,9 @@ class ListView
     public virtual Vector2 GetContentPosition(int firstIndex, float offsetPos = 0)
     {
         if (x8 == 0) goto B21;
-        if (w10 == 0) goto B10;
-        if (w9 != 0) goto B18;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         if (w20 != 0) goto B6;
         if (x0 == 0) goto B21;
         _ = UnityEngine.RectOffset.left;
@@ -530,7 +528,7 @@ class ListView
         return Result();
 
     B10:
-        if (w9 == 0) goto B18;
+        if (w9 == 0) goto B24;
         if (w20 != 0) goto B15;
         if (x0 == 0) goto B21;
         _ = UnityEngine.RectOffset.top;
@@ -546,11 +544,11 @@ class ListView
         // fcmp s1, #0.0
         return Result();
 
-    B18:
-        if (w8 != 0) goto B20;
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B20:
+    B25:
         return Result();
 
     B21:
@@ -570,11 +568,14 @@ class ListView
     protected virtual int GetFirstIndex()
     {
         if (x8 == 0) goto B12;
-        if (w10 == 0) goto B4;
-        if (w9 == 0) goto B8;
-
-    B3:
-        return Result();
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B4;
+        if ((w9 & (1UL << 0)) != 0) goto B3;
+        if (x0 == 0) goto B12;
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        if (x0 == 0) goto B12;
+        _ = UnityEngine.RectOffset.left;
+        goto B19;
 
     B4:
         if (w9 == 0) goto B3;
@@ -582,18 +583,13 @@ class ListView
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B12;
         _ = UnityEngine.RectOffset.top;
-        goto B11;
 
-    B8:
-        if (x0 == 0) goto B12;
-        _ = UnityEngine.RectTransform.anchoredPosition;
-        if (x0 == 0) goto B12;
-        _ = UnityEngine.RectOffset.left;
-
-    B11:
+    B19:
         // fcmp s0, s1
         // cmp w8, w9
         // cmp w8, #0
+
+    B3:
         return Result();
 
     B12:
@@ -703,19 +699,19 @@ class ListView
 
     private float GetOneViewItemSizeX()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private float GetOneViewItemSizeY()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -752,29 +748,28 @@ class ListView
 
     protected bool IsHorizontal()
     {
-        if (x8 == 0) goto B4;
-        if (w9 == 0) goto B3;
-        // cmp w8, #0
+        if (x8 == 0) goto B9;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B8;
         return Result();
 
-    B3:
+    B8:
         return Result();
 
-    B4:
+    B9:
         UnresolvedCall();
     }
 
     protected bool IsVertical()
     {
-        if (x8 == 0) goto B4;
-        if (w9 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if ((w9 & (1UL << 0)) == 0) goto B2;
         return Result();
 
-    B3:
-        // cmp w8, #0
+    B2:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -797,12 +792,13 @@ class ListView
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
         InputManager.CancelLongPressCheck(/* … */);
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (x20 == 0) goto B18;
-        if ((w8 & (1UL << 0)) == 0) goto B15;
-        if (w8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if (w9 == 0) goto B23;
 
-    B11:
+    B21:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B13;
 
@@ -815,11 +811,11 @@ class ListView
     B14:
         return;
 
-    B15:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B21;
 
-    B16:
+    B23:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B12;
@@ -831,10 +827,10 @@ class ListView
 
     protected virtual void OnCreateCellCallback(ListViewItem listViewItem, int dataIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
     }
@@ -848,11 +844,12 @@ class ListView
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         InputManager.EnableTouchControl(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B27;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         InputManager.ReleaseTouchControl(/* … */);
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
         if (x20 == 0) goto B19;
         if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
@@ -862,34 +859,34 @@ class ListView
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B16;
-        if (w8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+        if (w9 == 0) goto B29;
 
-    B12:
+    B25:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B18;
 
     B13:
         if (x0 == 0) goto B19;
 
-    B14:
+    B26:
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
-    B15:
+    B27:
         return;
 
-    B16:
+    B28:
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B25;
 
-    B17:
+    B29:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B13;
 
     B18:
         UnresolvedCall();
-        if (x0 != 0) goto B14;
+        if (x0 != 0) goto B26;
 
     B19:
         UnresolvedCall();
@@ -917,14 +914,14 @@ class ListView
         if (ArmCondition.LT) goto B11;
 
     B6:
-        goto B8;
+        goto B13;
 
     B7:
         // cmp w22, w8
         if (ArmCondition.GE) goto B11;
 
-    B8:
-        CallIndirect(x9);
+    B13:
+        CallIndirect(x10);
         if (x0 == 0) goto B12;
         // cmp w21, w8
         if (ArmCondition.GE) goto B7;
@@ -941,12 +938,12 @@ class ListView
 
     public void OnExcutePickCell(int index, Action<ListViewItem, int> onExcutePickCell)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         CallIndirect(x9);
         if (x0 == 0) goto B6;
         // cmp w21, w8
@@ -963,10 +960,10 @@ class ListView
 
     protected virtual void OnInstantiateCallback(ListViewItem listViewItem)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>);
     }
 
@@ -996,14 +993,14 @@ class ListView
 
     B6:
 
-    B7:
+    B12:
         CallIndirect(x9);
         if (x0 == 0) goto B11;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x23 == 0) goto B11;
         CallIndirect(x8);
-        // cmp w21, w8
-        if (ArmCondition.LT) goto B7;
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B12;
 
     B10:
         return;
@@ -1014,7 +1011,7 @@ class ListView
 
     protected void ResetScrollRectVelocity()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -1028,8 +1025,9 @@ class ListView
     public void SetClampPosition(bool snapSkip = false)
     {
         if (x8 == 0) goto B17;
-        if (w10 == 0) goto B7;
-        if (w9 != 0) goto B13;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         if (x21 == 0) goto B17;
         _ = UnityEngine.RectTransform.anchoredPosition;
         UI.ListView.GetContentPosMinHorizontal(/* … */);
@@ -1041,7 +1039,7 @@ class ListView
         goto B12;
 
     B7:
-        if (w9 == 0) goto B13;
+        if (w9 == 0) goto B20;
         if (x21 == 0) goto B17;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x8 == 0) goto B17;
@@ -1054,8 +1052,8 @@ class ListView
     B12:
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
 
-    B13:
-        if (w8 != 0) goto B15;
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
     B15:
@@ -1070,7 +1068,7 @@ class ListView
     public void SetContentFirstIndex(int firstIndex, bool snapSkip = false)
     {
         UI.ListView.SetContentPosition(/* … */);
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -1084,23 +1082,41 @@ class ListView
 
     private void SetContentPosition(int firstIndex)
     {
+        if (x21 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
+        if (w8 == 0) goto B31;
+
+    B27:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B32;
+
+    B28:
+        if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
-        _ = UI.CustomScrollRect.HasMask;
-        if ((w0 & (1UL << 0)) == 0) goto B9;
-        if (x0 == 0) goto B19;
-        _ = UI.CustomScrollRect.MaskSoftness;
+        _ = UI.ScrollMask.MaskSoftness;
         goto B12;
 
-    B9:
-        if (w8 != 0) goto B11;
+    B30:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B31:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B28;
+
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B11:
+    B33:
 
     B12:
         if (x8 == 0) goto B19;
-        if (w9 == 0) goto B15;
-        if (w8 == 0) goto B16;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
 
     B15:
 
@@ -1120,7 +1136,7 @@ class ListView
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
@@ -1134,49 +1150,50 @@ class ListView
 
     private void SetContentSize()
     {
-        if (x8 == 0) goto B24;
-        if (w9 == 0) goto B10;
-        if (w8 != 0) goto B19;
-        if (x0 == 0) goto B24;
+        if (x8 == 0) goto B22;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if (x0 == 0) goto B22;
         _ = UnityEngine.RectOffset.left;
-        if (x0 == 0) goto B24;
+        if (x0 == 0) goto B22;
         _ = UnityEngine.RectOffset.right;
         // fcmp s9, #0.0
         if (ArmCondition.LE) goto B7;
 
     B7:
-        if (x8 == 0) goto B24;
-        if (x0 == 0) goto B24;
+        if (x8 == 0) goto B22;
+        if (x0 == 0) goto B22;
         goto B18;
 
     B10:
         if (w8 == 0) goto B19;
-        if (x0 == 0) goto B24;
+        if (x0 == 0) goto B22;
         _ = UnityEngine.RectOffset.top;
-        if (x0 == 0) goto B24;
+        if (x0 == 0) goto B22;
         _ = UnityEngine.RectOffset.bottom;
         // fcmp s9, #0.0
         if (ArmCondition.LE) goto B15;
 
     B15:
-        if (x8 == 0) goto B24;
-        if (x0 == 0) goto B24;
+        if (x8 == 0) goto B22;
+        if (x0 == 0) goto B22;
 
     B18:
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
 
     B19:
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B21:
-        if (w8 != 0) goto B23;
+    B27:
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B23:
+    B29:
         TailCall(Sekai.UIUtility.UpdateEnalbeScroll);
 
-    B24:
+    B22:
         UnresolvedCall();
     }
 
@@ -1187,8 +1204,15 @@ class ListView
 
     B2:
         if (x8 == 0) goto B11;
-        if (w9 == 0) goto B6;
-        if (w8 == 0) goto B13;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        CallIndirect(x9);
+        UnresolvedCall();
+        CallConstructor<UI.ListView.SetListViewItem>(/* … */);
+        UnresolvedCall();
+        // cmp w8, #0
+        if (ArmCondition.LE) goto B10;
 
     B5:
         return;
@@ -1203,13 +1227,7 @@ class ListView
         if (ArmCondition.GT) goto B5;
         return;
 
-    B13:
-        CallIndirect(x9);
-        UnresolvedCall();
-        CallConstructor<UI.ListView.SetListViewItem>(/* … */);
-        UnresolvedCall();
-        // cmp w8, #0
-        if (ArmCondition.GT) goto B5;
+    B10:
         return;
 
     B11:
@@ -1291,38 +1309,35 @@ class ListView
         if (ArmCondition.EQ) goto B22;
         // cmp w21, w20
         if (ArmCondition.GE) goto B13;
-        goto B9;
-
-    B7:
-        CallIndirect(x8);
+        goto B23;
 
     B8:
         // cmp w20, w21
         if (ArmCondition.EQ) goto B21;
 
-    B9:
-        // cmp w9, #0
-        // ccmp w21, w10, #0, ne
+    B23:
+        // cmp w8, #1
+        // ccmp w21, w9, #0, eq
         if (ArmCondition.LT) goto B8;
         CallIndirect(x9);
         if (x0 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x24 != 0) goto B7;
-
-    B12:
-        UnresolvedCall();
+        if (x24 == 0) goto B12;
+        CallIndirect(x8);
+        goto B8;
 
     B13:
         // cmp w20, w21
         if (ArmCondition.GE) goto B21;
-        goto B16;
+        goto B27;
 
     B15:
         // cmp w20, w21
         if (ArmCondition.GE) goto B21;
 
-    B16:
-        if (w8 == 0) goto B18;
+    B27:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         // cmp w8, w21
         if (ArmCondition.LT) goto B15;
 
@@ -1333,12 +1348,15 @@ class ListView
         if (x23 == 0) goto B12;
         CallIndirect(x8);
         // cmp w20, w21
-        if (ArmCondition.LT) goto B16;
+        if (ArmCondition.LT) goto B27;
 
     B21:
 
     B22:
         return;
+
+    B12:
+        UnresolvedCall();
     }
 
     public void SetPaddingTargetFittingHeight(RectTransform targetRect)
@@ -1387,7 +1405,7 @@ class ListView
 
     private IEnumerator SnapListView(Vector2 dragDelta, bool skip = false)
     {
-        // Generated implementations: 6, 2276 bytes total.
+        // Generated implementations: 6, 2256 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -1400,7 +1418,8 @@ class ListView
 
     public void StartSnap(bool skip = false)
     {
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if ((w8 & (1UL << 0)) == 0) goto B18;
         if (w8 == 0) goto B19;
 
@@ -1417,10 +1436,10 @@ class ListView
         if (x0 == 0) goto B24;
         _ = UnityEngine.GameObject.activeInHierarchy;
         if (w0 == 0) goto B17;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B9:
+    B28:
         if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 

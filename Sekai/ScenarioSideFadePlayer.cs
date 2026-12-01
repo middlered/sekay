@@ -61,47 +61,79 @@ class ScenarioSideFadePlayer
     B5:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B43;
+        // cmp w22, #3
+        if (ArmCondition.GT) goto B76;
+        // cmp w22, #1
+        if (ArmCondition.GT) goto B82;
+        if (w22 == 0) goto B92;
+        // cmp w22, #1
+        if (ArmCondition.NE) goto B96;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
+        UnresolvedCall();
+
+    B75:
+        goto B37;
+
+    B76:
+        // cmp w22, #5
+        if (ArmCondition.GT) goto B87;
+        // cmp w22, #4
+        if (ArmCondition.EQ) goto B93;
+        // cmp w22, #5
+        if (ArmCondition.NE) goto B96;
+        if ((w8 & (1UL << 0)) != 0) goto B81;
+        UnresolvedCall();
+
+    B81:
+        goto B37;
+
+    B82:
+        // cmp w22, #2
+        if (ArmCondition.EQ) goto B94;
+        // cmp w22, #3
+        if (ArmCondition.NE) goto B96;
+        if ((w8 & (1UL << 0)) != 0) goto B86;
+        UnresolvedCall();
+
+    B86:
+        goto B37;
+
+    B87:
+        // cmp w22, #6
+        if (ArmCondition.EQ) goto B95;
         // cmp w22, #7
-        if (ArmCondition.HI) goto B34;
-        TailJumpIndirect(x10);
-        if (w8 != 0) goto B10;
+        if (ArmCondition.NE) goto B96;
+        if ((w8 & (1UL << 0)) != 0) goto B91;
+        UnresolvedCall();
+
+    B91:
+        goto B37;
+
+    B92:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
         goto B17;
-        if (w8 != 0) goto B13;
+
+    B93:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
         goto B33;
-        if (w8 != 0) goto B16;
+
+    B94:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
     B16:
 
     B17:
         goto B37;
-        if (w8 != 0) goto B20;
-        UnresolvedCall();
 
-    B20:
-        goto B37;
-        if (w8 != 0) goto B23;
-        UnresolvedCall();
-
-    B23:
-        goto B37;
-        if (w8 != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-        goto B37;
-        if (w8 != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
-        goto B37;
-        if (w8 != 0) goto B32;
+    B95:
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
     B32:
@@ -109,8 +141,8 @@ class ScenarioSideFadePlayer
     B33:
         goto B37;
 
-    B34:
-        if (w8 != 0) goto B36;
+    B96:
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
     B36:

@@ -107,27 +107,29 @@ class ProFlare
 
     B12:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B16;
+        if (ArmCondition.GE) goto B28;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B27;
         UnresolvedCall();
         if (x0 != 0) goto B12;
-        goto B27;
 
-    B16:
-        if (w8 == 0) goto B20;
-        if (w8 == 0) goto B21;
+    B27:
+        UnresolvedCall();
 
-    B18:
+    B28:
+        if (w8 == 0) goto B31;
+        if (w9 == 0) goto B32;
+
+    B30:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B22;
         goto B26;
 
-    B20:
+    B31:
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B30;
 
-    B21:
+    B32:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B26;
@@ -142,9 +144,6 @@ class ProFlare
 
     B26:
         return;
-
-    B27:
-        UnresolvedCall();
     }
 
     private void OnDestroy()
@@ -157,7 +156,7 @@ class ProFlare
 
     B3:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B50;
 
     B4:
         if (w8 != 0) goto B6;
@@ -167,7 +166,8 @@ class ProFlare
         if (x0 == 0) goto B48;
         Rendering.ProFlareBatch.RemoveFlare(/* … */);
         if (x8 == 0) goto B48;
-        if (w8 != 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B14;
         goto B45;
 
     B10:
@@ -185,8 +185,9 @@ class ProFlare
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B4;
 
-    B13:
-        if (w8 == 0) goto B45;
+    B50:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B45;
 
     B14:
         if (w8 != 0) goto B16;
@@ -228,10 +229,10 @@ class ProFlare
     B28:
         if (x0 == 0) goto B48;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B31;
+        if (w9 != 0) goto B53;
         UnresolvedCall();
 
-    B31:
+    B53:
         UnityEngine.Object.Destroy(/* … */);
         if (w8 != 0) goto B20;
 
@@ -243,7 +244,7 @@ class ProFlare
     B33:
         if (x0 == 0) goto B48;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B46;
+        if (w9 == 0) goto B61;
         TailCall(UnityEngine.Object.Destroy);
 
     B36:
@@ -254,10 +255,10 @@ class ProFlare
     B37:
         if (x0 == 0) goto B48;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B40;
+        if (w9 != 0) goto B58;
         UnresolvedCall();
 
-    B40:
+    B58:
         UnityEngine.Object.DestroyImmediate(/* … */);
         if (w8 != 0) goto B25;
 
@@ -269,17 +270,17 @@ class ProFlare
     B42:
         if (x0 == 0) goto B48;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B47;
+        if (w9 == 0) goto B62;
         TailCall(UnityEngine.Object.DestroyImmediate);
 
     B45:
         return;
 
-    B46:
+    B61:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
-    B47:
+    B62:
         UnresolvedCall();
         TailCall(UnityEngine.Object.DestroyImmediate);
 
@@ -403,28 +404,28 @@ class ProFlare
 
     private void Start()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B25;
         goto B12;
 
-    B4:
+    B24:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B5:
         Rendering.ProFlare.Init(/* … */);
         if (x0 == 0) goto B12;
 
-    B6:
+    B25:
 
     B7:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B13;
+        if (ArmCondition.GE) goto B26;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B12;
         UnresolvedCall();
@@ -437,8 +438,9 @@ class ProFlare
     B12:
         UnresolvedCall();
 
-    B13:
-        if (w8 == 0) goto B22;
+    B26:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B22;
         if (w8 == 0) goto B17;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
@@ -466,7 +468,7 @@ class ProFlare
 
     private void Update()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -475,19 +477,12 @@ class ProFlare
 
     public void setupSunMode()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        _ = UnityEngine.Object.name;
-        System.String.Concat(/* … */);
-        UnresolvedCall();
-        CallConstructor<UnityEngine.GameObject>(/* … */);
-        if (x20 == 0) goto B9;
-        _ = UnityEngine.GameObject.transform;
-        UnresolvedCall();
+    B11:
         _ = UnityEngine.Object.name;
         System.String.Concat(/* … */);
         UnresolvedCall();
@@ -495,9 +490,16 @@ class ProFlare
         if (x21 == 0) goto B9;
         _ = UnityEngine.GameObject.transform;
         UnresolvedCall();
+        _ = UnityEngine.Object.name;
+        System.String.Concat(/* … */);
+        UnresolvedCall();
+        CallConstructor<UnityEngine.GameObject>(/* … */);
+        if (x22 == 0) goto B9;
+        _ = UnityEngine.GameObject.transform;
+        UnresolvedCall();
         if (x0 == 0) goto B9;
         UnityEngine.Transform.set_parent(/* … */);
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:

@@ -27,16 +27,16 @@ class FrictionLongNoteView
         UnresolvedCall();
         CallIndirect(x8);
         // fcmp s0, #0.0
-        if (ArmCondition.LS) goto B20;
+        if (ArmCondition.LS) goto B97;
 
-    B8:
+    B93:
         LongNoteView.CalcProgress(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B95;
         UnresolvedCall();
 
-    B10:
-        if (x20 == 0) goto B92;
+    B95:
+        if (x0 == 0) goto B92;
         UnityEngine.Transform.set_localScale(/* … */);
         _ = UnityEngine.Component.transform;
         CallIndirect(x9);
@@ -59,15 +59,15 @@ class FrictionLongNoteView
     B19:
         CallIndirect(x8);
         // fcmp s0, #0.0
-        if (ArmCondition.HI) goto B8;
+        if (ArmCondition.HI) goto B93;
 
-    B20:
+    B97:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B99;
         UnresolvedCall();
 
-    B22:
-        if (x19 == 0) goto B92;
+    B99:
+        if (x0 == 0) goto B92;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B24:
@@ -226,11 +226,11 @@ class FrictionLongNoteView
 
     B85:
         UnresolvedCall();
-        goto B87;
+        goto B102;
 
     B86:
 
-    B87:
+    B102:
         CallIndirect(x8);
         if (w8 != 0) goto B89;
         UnresolvedCall();

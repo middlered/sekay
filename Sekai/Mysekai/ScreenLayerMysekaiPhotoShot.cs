@@ -10,10 +10,10 @@ class ScreenLayerMysekaiPhotoShot
 
     public void ChangeView(ScreenLayerMysekaiPhotoShotPresenter.ViewType viewType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.ChangeView);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -27,10 +27,10 @@ class ScreenLayerMysekaiPhotoShot
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 920 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -41,20 +41,20 @@ class ScreenLayerMysekaiPhotoShot
 
     private void OnAdjustDof(float value)
     {
-        if (x8 == 0) goto B3;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B6;
         CallIndirect(x9);
 
-    B3:
+    B6:
         return;
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArgBase)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -66,7 +66,7 @@ class ScreenLayerMysekaiPhotoShot
 
     private UniTask OnBootAsync(ScreenLayer.BootArgBase bootArgBase)
     {
-        // Async MoveNext: 1644 bytes, 90 blocks, 37 conditional branches.
+        // Async MoveNext: 1616 bytes, 88 blocks, 35 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.InitializeAsync x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
@@ -75,11 +75,11 @@ class ScreenLayerMysekaiPhotoShot
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 2, 1656 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1628 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -161,10 +161,10 @@ class ScreenLayerMysekaiPhotoShot
 
     protected override void OnFinishStartAnimation()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.ShowCallCharacterTutorialGuideIfNeeded);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -174,20 +174,20 @@ class ScreenLayerMysekaiPhotoShot
         return;
 
     B2:
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.Setup);
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     private void OnSavePhoto(int photoFilmId, string encodePhotoTexture)
     {
-        if (x8 == 0) goto B3;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B6;
         CallIndirect(x9);
 
-    B3:
+    B6:
         return;
     }
 
@@ -212,11 +212,11 @@ class ScreenLayerMysekaiPhotoShot
 
     private void OnSelectAvatarMotion(int motionId)
     {
-        if (x8 == 0) goto B3;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B6;
         CallIndirect(x9);
 
-    B3:
+    B6:
         return;
     }
 
@@ -237,7 +237,7 @@ class ScreenLayerMysekaiPhotoShot
 
     public UniTask PlayPhotoSaveAnimationAsync(CancellationToken ct)
     {
-        // Async MoveNext: 5024 bytes, 328 blocks, 167 conditional branches.
+        // Async MoveNext: 4844 bytes, 315 blocks, 158 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.HidePhotoSaveAnimationAsync x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.PlayPhotoSaveAnimationAsync x1
@@ -245,11 +245,11 @@ class ScreenLayerMysekaiPhotoShot
         // Async call: Sekai.ScreenManager.DisableTapScreen x2
         // Async call: Sekai.ScreenManager.EnableTapScreen x2
         // Async call: Sekai.ScreenManager.get_Instance x4
-        // Generated implementations: 2, 5036 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4856 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -268,10 +268,10 @@ class ScreenLayerMysekaiPhotoShot
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
         // Generated implementations: 2, 936 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

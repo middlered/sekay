@@ -55,7 +55,7 @@ class FindOpponentView
 
     private UniTask CountDownCoreAsync(CancellationToken ctx)
     {
-        // Async MoveNext: 1944 bytes, 109 blocks, 40 conditional branches.
+        // Async MoveNext: 2116 bytes, 123 blocks, 55 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: DG.Tweening.Core.DOSetter<__Il2CppFullySharedGenericType>..ctor x1
@@ -73,11 +73,11 @@ class FindOpponentView
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 4, 2004 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -196,10 +196,10 @@ class FindOpponentView
         UnresolvedCall();
         if (x0 == 0) goto B11;
         _ = System.Threading.CancellationTokenSource.Token;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B10:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -243,30 +243,21 @@ class FindOpponentView
         System.Int32.ToString(/* … */);
         if (x21 == 0) goto B16;
         UI.CustomTextMesh.SetText(/* … */);
-        if ((w20 & (1UL << 0)) == 0) goto B7;
-        if (w8 != 0) goto B6;
+        // cmp w20, #0
+        if (w9 != 0) goto B10;
         UnresolvedCall();
-
-    B6:
-        goto B10;
-
-    B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
 
     B10:
         if (x21 == 0) goto B16;
         CallIndirect(x9);
-        if (w20 == 0) goto B15;
+        if (w20 == 0) goto B20;
         if (x0 == 0) goto B16;
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         SoundManager.PlaySEOneShot(/* … */);
 
-    B15:
+    B20:
         return;
 
     B16:

@@ -112,11 +112,11 @@ class ArchiveEventSelectListView
         // cmp w8, #1
         if (ArmCondition.LT) goto B7;
 
-    B5:
+    B11:
         // fcmp s5, s1
         if (ArmCondition.MI) goto B8;
         // cmp w8, w0
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B11;
 
     B7:
 
@@ -204,10 +204,10 @@ class ArchiveEventSelectListView
         if (x0 == 0) goto B18;
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B18;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B13:
+    B11:
         if (w8 != 0) goto B15;
         UnresolvedCall();
 
@@ -269,11 +269,11 @@ class ArchiveEventSelectListView
         // cmp w9, #1
         if (ArmCondition.LT) goto B7;
 
-    B5:
+    B13:
         // fcmp s5, s1
         if (ArmCondition.MI) goto B8;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B13;
 
     B7:
 
@@ -331,8 +331,8 @@ class ArchiveEventSelectListView
         if (x0 == 0) goto B8;
         InputManager.EnableControledTouchCount(/* … */);
         if (w0 == 0) goto B6;
-        if (w8 != 0) goto B6;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
 
     B6:
         return;
@@ -352,39 +352,37 @@ class ArchiveEventSelectListView
 
     private void OnCreateAction(ListViewItem item, int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B4;
+    B26:
+        if (x1 == 0) goto B4;
         // cmp w12, w11
         if (ArmCondition.HS) goto B5;
 
     B4:
-        goto B6;
+        goto B27;
 
     B5:
         // cmp x10, x9
 
-    B6:
+    B27:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B30;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B10;
-
-    B8:
+        if (w0 == 0) goto B31;
         goto B18;
 
-    B9:
+    B30:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B18;
 
-    B10:
-        if (x22 == 0) goto B20;
+    B31:
+        if (x21 == 0) goto B20;
         if (x20 == 0) goto B23;
         if (x9 == 0) goto B16;
 
@@ -398,7 +396,7 @@ class ArchiveEventSelectListView
         CallIndirect(x8);
         if (w0 == 0) goto B20;
 
-    B17:
+    B32:
         ArchiveEventSelectListView.ResetCurrentCell(/* … */);
 
     B18:
@@ -407,7 +405,7 @@ class ArchiveEventSelectListView
 
     B19:
         CallIndirect(x8);
-        if (w0 != 0) goto B17;
+        if (w0 != 0) goto B32;
 
     B20:
         if (x20 == 0) goto B23;
@@ -433,9 +431,8 @@ class ArchiveEventSelectListView
         if (x19 == 0) goto B6;
         // cmp w11, w10
         if (ArmCondition.LO) goto B6;
-        // cmp x11, x8
-        if (ArmCondition.NE) goto B6;
         // cmp x9, x8
+        if (ArmCondition.NE) goto B6;
         TailCall(Unresolved);
 
     B6:
@@ -511,7 +508,7 @@ class ArchiveEventSelectListView
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B11;
 
     B3:
         return;
@@ -525,7 +522,7 @@ class ArchiveEventSelectListView
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
+    B11:
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         UnityEngine.UI.Selectable.set_interactable(/* … */);
@@ -539,7 +536,7 @@ class ArchiveEventSelectListView
 
     public void RestartListViewByLastSelectedCell(List<IStorySelectCellData> viewDatas, List<int> hasCheckedList)
     {
-        // Generated implementations: 1, 556 bytes total.
+        // Generated implementations: 1, 560 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -564,7 +561,7 @@ class ArchiveEventSelectListView
 
     public void SetScrollEnable(bool enable)
     {
-        if (w1 == 0) goto B4;
+        if (w1 == 0) goto B7;
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
@@ -574,13 +571,13 @@ class ArchiveEventSelectListView
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Sekai.UI.ListView.OnExcuteAllCell);
 
-    B4:
+    B7:
         TailCall(Sekai.ArchiveEventSelectListView.LockAllCellsButton);
     }
 
     private void UnLockCellsButton()
     {
-        // Generated implementations: 1, 240 bytes total.
+        // Generated implementations: 1, 272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -601,11 +598,11 @@ class ArchiveEventSelectListView
         // cmp w9, #1
         if (ArmCondition.LT) goto B7;
 
-    B5:
+    B11:
         // fcmp s5, s1
         if (ArmCondition.MI) goto B8;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B11;
 
     B7:
 
@@ -618,7 +615,7 @@ class ArchiveEventSelectListView
 
     public Sequence UpdateNonHighLightedCells()
     {
-        // Generated implementations: 2, 112 bytes total.
+        // Generated implementations: 2, 108 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -737,11 +734,10 @@ class ArchiveEventSelectListView
 
     public bool get_IsBusy()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
         return Result();
 
-    B2:
-        // cmp w8, #0
+    B5:
         return Result();
     }
 

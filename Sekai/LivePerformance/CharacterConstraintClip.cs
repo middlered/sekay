@@ -23,16 +23,16 @@ class CharacterConstraintClip
 
     public Transform GetConstraintTargetTransformFromExposedReference()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         UnityEngine.Playables.PlayableGraph.IsValid(/* … */);
-        if (w0 == 0) goto B4;
+        if (w0 == 0) goto B8;
         UnityEngine.Playables.PlayableGraph.GetResolver(/* … */);
         TailCall(UnityEngine.ExposedReference<object>.Resolve);
 
-    B4:
+    B8:
         return Result();
     }
 
@@ -42,12 +42,12 @@ class CharacterConstraintClip
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         UnityEngine.Playables.PlayableGraph.IsValid(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B14;
         if (w8 == 0) goto B9;
 
     B6:
@@ -57,7 +57,7 @@ class CharacterConstraintClip
     B7:
         return;
 
-    B8:
+    B14:
         UnityEngine.Playables.PlayableGraph.GetResolver(/* … */);
         UnityEngine.ExposedReference<object>.Resolve(/* … */);
         if (w8 != 0) goto B6;

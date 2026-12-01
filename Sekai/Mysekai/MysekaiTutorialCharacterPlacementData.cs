@@ -10,7 +10,7 @@ class MysekaiTutorialCharacterPlacementData
 
     public MysekaiTutorialCharacterPlacement Get(int unitCharacterId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -29,14 +29,14 @@ class MysekaiTutorialCharacterPlacementData
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B11;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B7:
-        if (w8 != 0) goto B9;
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
 
     B10:
         return Result();

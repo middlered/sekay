@@ -22,22 +22,24 @@ class RenderTextureRenderer
         _ = UnityEngine.Component.transform;
         SRF.SRFTransformExtensions.GetChildren(/* … */);
         if (x0 == 0) goto B57;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B78;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B80;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B78:
         UnresolvedCall();
-        goto B9;
+        CallIndirect(x9);
+        if (x0 != 0) goto B10;
+        goto B49;
 
-    B8:
-
-    B9:
-        CallIndirect(x8);
+    B80:
+        CallIndirect(x9);
         if (x0 == 0) goto B49;
+
+    B10:
         goto B13;
 
     B11:
@@ -164,30 +166,30 @@ class RenderTextureRenderer
 
     B58:
         UnresolvedCall();
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
+        goto B81;
 
-    B72:
+    B81:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B76;
+        if (ArmCondition.NE) goto B83;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B40;
         goto B47;
 
-    B76:
+    B83:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -266,18 +268,18 @@ class RenderTextureRenderer
         if (x0 == 0) goto B25;
         // cmp x9, x8
         // cmp x9, x8
-        goto B26;
+        goto B40;
 
     B25:
 
-    B26:
+    B40:
         UnresolvedCall();
         SRF.SRFTransformExtensions.ResetLocal(/* … */);
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
-    B28:
-        if (w8 != 0) goto B30;
+    B41:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
     B30:
@@ -333,10 +335,10 @@ class RenderTextureRenderer
         // cmp x9, x8
         if (ArmCondition.NE) goto B42;
         _ = UnityEngine.RectTransform.rect;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B10:
+    B45:
         // fcmp s0, s1
         if (ArmCondition.MI) goto B34;
         if (x0 == 0) goto B13;
@@ -347,24 +349,26 @@ class RenderTextureRenderer
     B13:
 
     B14:
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
 
-    B16:
+    B46:
         UnresolvedCall();
-        if (w8 == 0) goto B26;
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
 
-    B19:
+    B47:
         UnresolvedCall();
-        if (w8 == 0) goto B34;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -486,7 +490,23 @@ class RenderTextureRenderer
 
     public void SetCanvasEnable(bool flag)
     {
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        // cmp w8, #0
+        // ccmp w19, #0, #4, eq
+        if (ArmCondition.EQ) goto B1;
+
+    B8:
+        goto B1;
+
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w19 & (1UL << 0)) == 0) goto B16;
+        // cmp w8, #0
+        // ccmp w19, #0, #4, eq
+        if (ArmCondition.NE) goto B8;
+        goto B1;
+
+    B16:
 
     B1:
         _ = UnityEngine.Component.gameObject;
@@ -498,18 +518,8 @@ class RenderTextureRenderer
         if (x0 == 0) goto B10;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B5:
-        if (w8 == 0) goto B7;
-
     B6:
         return;
-
-    B7:
-        if ((w19 & (1UL << 0)) == 0) goto B9;
-        goto B1;
-
-    B9:
-        goto B1;
 
     B10:
         UnresolvedCall();
@@ -526,7 +536,7 @@ class RenderTextureRenderer
         if (x0 == 0) goto B6;
         _ = UnityEngine.GameObject.activeSelf;
         if (w0 == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
 
     B3:
         return;
@@ -555,14 +565,12 @@ class RenderTextureRenderer
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B6;
         _ = UnityEngine.GameObject.activeSelf;
-        if (w0 == 0) goto B4;
-        if (w8 == 0) goto B5;
-        // cmp w8, #0
-
-    B4:
+        if (w0 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         return Result();
 
-    B5:
+    B9:
         return Result();
 
     B6:

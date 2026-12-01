@@ -85,39 +85,39 @@ class PlayerActionController
         if (x0 == 0) goto B20;
         CallIndirect(x9);
         if (x0 == 0) goto B20;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B22;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B22:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B11;
+        CallIndirect(x9);
+        if (x0 != 0) goto B24;
         goto B20;
 
-    B10:
-        CallIndirect(x8);
+    B23:
+        CallIndirect(x9);
         if (x0 == 0) goto B20;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B24:
+        if (x9 == 0) goto B25;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B26;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B25:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x8 != 0) goto B18;
         goto B20;
 
-    B17:
-        CallIndirect(x8);
+    B26:
+        CallIndirect(x9);
         if (x8 == 0) goto B20;
 
     B18:
@@ -147,7 +147,8 @@ class PlayerActionController
         MasterDataManager.GetMasterVirtualItem(/* … */);
         if (x0 == 0) goto B58;
         if (x8 == 0) goto B58;
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x22 == 0) goto B58;
         if (x8 == 0) goto B58;
@@ -160,59 +161,59 @@ class PlayerActionController
     B11:
         CallIndirect(x9);
         if (x0 == 0) goto B58;
-        if (x9 == 0) goto B16;
+        if (x9 == 0) goto B61;
 
     B14:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B62;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B61:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B19;
+        CallIndirect(x9);
+        if (x0 != 0) goto B63;
         goto B58;
 
-    B18:
-        CallIndirect(x8);
+    B62:
+        CallIndirect(x9);
         if (x0 == 0) goto B58;
 
-    B19:
-        if (x9 == 0) goto B23;
+    B63:
+        if (x9 == 0) goto B64;
 
     B21:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.EQ) goto B65;
         if (ArmCondition.NE) goto B21;
 
-    B23:
+    B64:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B26;
+        CallIndirect(x9);
+        if (x0 != 0) goto B66;
         goto B58;
 
-    B25:
-        CallIndirect(x8);
+    B65:
+        CallIndirect(x9);
         if (x0 == 0) goto B58;
 
-    B26:
+    B66:
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
 
-    B28:
+    B67:
         _ = UnityEngine.Transform.forward;
         if (x0 == 0) goto B58;
         _ = Core.Streaming.StreamingLiveController.StageCenterPosition;
         _ = UnityEngine.Transform.forward;
-        if (x24 == 0) goto B58;
+        if (x23 == 0) goto B58;
         Core.Streaming.ResourceAdapter.CalcItemTargetPosition(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
 
-    B32:
+    B69:
         UnresolvedCall();
-        if (w8 == 0) goto B54;
+        if ((w8 & (1UL << 0)) == 0) goto B54;
         if (w8 != 0) goto B35;
         UnresolvedCall();
 
@@ -276,40 +277,38 @@ class PlayerActionController
         if (x0 == 0) goto B15;
         CallIndirect(x9);
         if (x0 == 0) goto B15;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B19;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B19:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B15;
 
-    B9:
-        if (x9 == 0) goto B13;
+    B20:
+        if (x9 == 0) goto B21;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B21:
         UnresolvedCall();
-        goto B17;
+        TailJumpIndirect(x2);
 
-    B14:
-        CallIndirect(x8);
-        if (x0 != 0) goto B9;
+    B22:
+        CallIndirect(x9);
+        if (x0 != 0) goto B20;
 
     B15:
         UnresolvedCall();
 
-    B16:
-
-    B17:
+    B23:
         TailJumpIndirect(x2);
     }
 
@@ -322,15 +321,12 @@ class PlayerActionController
     B2:
         if (x8 == 0) goto B26;
         if (x9 == 0) goto B26;
-        // cmp w9, #0
-        // ccmp w19, #0, #0, ne
+        // cmp w19, #0
+        // tst w10, w9
         if (x0 == 0) goto B26;
         Core.Streaming.PlayerActionController.CheckCurrencyCache(/* … */);
         if (w0 == 0) goto B25;
-        if ((w21 & (1UL << 0)) == 0) goto B8;
-        goto B12;
-
-    B8:
+        if ((w21 & (1UL << 0)) != 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B26;
         if (x8 == 0) goto B26;
@@ -344,21 +340,21 @@ class PlayerActionController
         if (x0 == 0) goto B26;
         CallIndirect(x9);
         if (x0 == 0) goto B22;
-        if (x9 == 0) goto B19;
+        if (x9 == 0) goto B30;
 
     B17:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B20;
         if (ArmCondition.NE) goto B17;
 
-    B19:
+    B30:
         UnresolvedCall();
-        goto B21;
+        goto B31;
 
     B20:
 
-    B21:
-        CallIndirect(x8);
+    B31:
+        CallIndirect(x9);
 
     B22:
         if (x8 == 0) goto B26;
@@ -383,39 +379,39 @@ class PlayerActionController
         if (x0 == 0) goto B29;
         CallIndirect(x9);
         if (x0 == 0) goto B29;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B31;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B31:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B11;
+        CallIndirect(x9);
+        if (x0 != 0) goto B33;
         goto B29;
 
-    B10:
-        CallIndirect(x8);
+    B32:
+        CallIndirect(x9);
         if (x0 == 0) goto B29;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B33:
+        if (x9 == 0) goto B34;
 
     B13:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B34:
         UnresolvedCall();
-        goto B17;
+        goto B35;
 
     B16:
 
-    B17:
-        CallIndirect(x8);
+    B35:
+        CallIndirect(x9);
         if (x0 == 0) goto B29;
         _ = Core.Streaming.StreamingLiveController.IsPenlightTalking;
         if ((w0 & (1UL << 0)) != 0) goto B24;
@@ -454,39 +450,39 @@ class PlayerActionController
         if (x0 == 0) goto B29;
         CallIndirect(x9);
         if (x0 == 0) goto B29;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B31;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B31:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B11;
+        CallIndirect(x9);
+        if (x0 != 0) goto B33;
         goto B29;
 
-    B10:
-        CallIndirect(x8);
+    B32:
+        CallIndirect(x9);
         if (x0 == 0) goto B29;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B33:
+        if (x9 == 0) goto B34;
 
     B13:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B34:
         UnresolvedCall();
-        goto B17;
+        goto B35;
 
     B16:
 
-    B17:
-        CallIndirect(x8);
+    B35:
+        CallIndirect(x9);
         if (x0 == 0) goto B29;
         _ = Core.Streaming.StreamingLiveController.IsPenlightTalking;
         if ((w0 & (1UL << 0)) != 0) goto B24;
@@ -524,39 +520,39 @@ class PlayerActionController
         if (x0 == 0) goto B20;
         CallIndirect(x9);
         if (x0 == 0) goto B20;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B22;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B22:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B11;
+        CallIndirect(x9);
+        if (x0 != 0) goto B24;
         goto B20;
 
-    B10:
-        CallIndirect(x8);
+    B23:
+        CallIndirect(x9);
         if (x0 == 0) goto B20;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B24:
+        if (x9 == 0) goto B25;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B26;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B25:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x8 != 0) goto B18;
         goto B20;
 
-    B17:
-        CallIndirect(x8);
+    B26:
+        CallIndirect(x9);
         if (x8 == 0) goto B20;
 
     B18:
@@ -577,50 +573,50 @@ class PlayerActionController
         if (x0 == 0) goto B15;
         CallIndirect(x9);
         if (x0 == 0) goto B15;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B19;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B22;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B19:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B15;
 
-    B9:
-        if (x9 == 0) goto B13;
+    B20:
+        if (x9 == 0) goto B21;
 
     B11:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B21:
         UnresolvedCall();
-        goto B17;
+        goto B23;
 
-    B14:
-        CallIndirect(x8);
-        if (x0 != 0) goto B9;
+    B22:
+        CallIndirect(x9);
+        if (x0 != 0) goto B20;
 
     B15:
         UnresolvedCall();
 
     B16:
 
-    B17:
+    B23:
         TailJumpIndirect(x4);
     }
 
     public void Setup(StreamingLiveController controller)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -697,8 +693,8 @@ class PlayerActionController
 
     private void UpdateItemHistory(int itemId)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -709,9 +705,9 @@ class PlayerActionController
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B22:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.PlayerActionController.<>c__DisplayClass7_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B20;
         if (x8 == 0) goto B20;
         if (x21 == 0) goto B20;

@@ -63,7 +63,7 @@ class CheerfulCarnivalPrivateRoomJoiner
 
     public void Join(int roomNumber, Action OnJoin, Action<ErrorReason> OnFailed, Action<IRoomIdJoinable.ProgressReason> OnProgress, MonoBehaviour parentObject)
     {
-        // Generated implementations: 4, 752 bytes total.
+        // Generated implementations: 4, 748 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

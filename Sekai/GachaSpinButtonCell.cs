@@ -42,12 +42,12 @@ class GachaSpinButtonCell
 
     B2:
         if (x19 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         UnresolvedCall();
         System.String.Format(/* … */);
         return Result();
@@ -176,33 +176,31 @@ class GachaSpinButtonCell
         GachaSpinButtonCell.GetCostValueText(/* … */);
         if (x24 == 0) goto B196;
         CallIndirect(x9);
-        if (x8 == 0) goto B196;
-        if ((w8 & (1UL << 0)) != 0) goto B38;
+        if (x24 == 0) goto B196;
+        if ((w8 & (1UL << 0)) != 0) goto B201;
         UnresolvedCall();
 
-    B38:
+    B201:
         UnresolvedCall();
-        // cmp w28, #0
         if (x0 == 0) goto B196;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B196;
         _ = MasterGachaBehavior.CostResourceType;
-        if (x25 == 0) goto B196;
-        // cmp w28, #0
-        // ccmp w0, #7, #4, ne
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B196;
-        _ = UnityEngine.GameObject.gameObject;
-        if (x0 == 0) goto B196;
-        _ = MasterGachaBehavior.CostResourceType;
-        if (x25 == 0) goto B196;
+        if (x24 == 0) goto B196;
         // cmp w0, #7
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B196;
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B196;
         _ = MasterGachaBehavior.CostResourceType;
-        if (x25 == 0) goto B196;
+        if (x24 == 0) goto B196;
+        // cmp w0, #7
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B196;
+        _ = UnityEngine.GameObject.gameObject;
+        if (x0 == 0) goto B196;
+        _ = MasterGachaBehavior.CostResourceType;
+        if (x24 == 0) goto B196;
         // cmp w0, #7
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B196;
@@ -223,19 +221,12 @@ class GachaSpinButtonCell
         if (x0 == 0) goto B196;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x8 == 0) goto B196;
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B80;
-        TailJumpIndirect(x10);
-        if (w8 != 0) goto B60;
-        UnresolvedCall();
-
-    B60:
-        WordingManager.Get(/* … */);
-        if (x22 == 0) goto B196;
-        UIPartsBalloon.set_MessageText(/* … */);
-        if (x0 == 0) goto B196;
-        UIPartsBalloon.set_Enable(/* … */);
-        goto B121;
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B210;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B213;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B80;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B196;
         if (x0 == 0) goto B196;
@@ -249,6 +240,12 @@ class GachaSpinButtonCell
 
     B69:
         goto B119;
+
+    B210:
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B82;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B80;
         GachaUtility.IsDailyFreeSpinGacha(/* … */);
         if (w0 == 0) goto B96;
         GachaUtility.CanExecuteColorfulPassDailyFreeSpinGacha(/* … */);
@@ -275,6 +272,20 @@ class GachaSpinButtonCell
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B196;
         goto B124;
+
+    B213:
+        if (w8 != 0) goto B215;
+        UnresolvedCall();
+
+    B215:
+        WordingManager.Get(/* … */);
+        if (x22 == 0) goto B196;
+        UIPartsBalloon.set_MessageText(/* … */);
+        if (x0 == 0) goto B196;
+        UIPartsBalloon.set_Enable(/* … */);
+        goto B121;
+
+    B82:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B196;
         _ = UserDataManager.UserColorfulPassV2;
@@ -445,10 +456,10 @@ class GachaSpinButtonCell
     B156:
         GachaUtility.ExistExecuteLimit(/* … */);
         if (w0 == 0) goto B161;
-        if (w8 != 0) goto B159;
+        if (w8 != 0) goto B221;
         UnresolvedCall();
 
-    B159:
+    B221:
         WordingManager.Get(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
@@ -470,12 +481,13 @@ class GachaSpinButtonCell
     B166:
         _ = MasterGachaBehavior.CostResourceType;
         // cmp w0, #7
-        if ((w8 & (1UL << 0)) != 0) goto B168;
+        if ((w8 & (1UL << 0)) != 0) goto B223;
         UnresolvedCall();
 
-    B168:
+    B223:
         UnresolvedCall();
-        if (w8 == 0) goto B176;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B176;
         UnresolvedCall();
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         goto B177;

@@ -94,7 +94,8 @@ class RecollectionSelectCardFilterDialog.SettingData
         if (x0 == 0) goto B23;
         // cmp w8, w9
         if (ArmCondition.NE) goto B22;
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (x21 == 0) goto B23;
         if (w8 != 0) goto B14;
         UnresolvedCall();

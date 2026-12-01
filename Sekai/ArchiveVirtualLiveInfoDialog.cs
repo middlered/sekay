@@ -78,22 +78,22 @@ class ArchiveVirtualLiveInfoDialog
         UnresolvedCall();
         if (x0 == 0) goto B33;
 
-    B26:
-        if (x9 == 0) goto B30;
+    B97:
+        if (x9 == 0) goto B98;
 
     B28:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B31;
         if (ArmCondition.NE) goto B28;
 
-    B30:
+    B98:
         UnresolvedCall();
-        goto B32;
+        goto B99;
 
     B31:
 
-    B32:
-        CallIndirect(x8);
+    B99:
+        CallIndirect(x9);
 
     B33:
         if (x20 != 0) goto B77;
@@ -152,22 +152,22 @@ class ArchiveVirtualLiveInfoDialog
         UnresolvedCall();
         if (x0 == 0) goto B65;
 
-    B58:
-        if (x9 == 0) goto B62;
+    B100:
+        if (x9 == 0) goto B101;
 
     B60:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B63;
         if (ArmCondition.NE) goto B60;
 
-    B62:
+    B101:
         UnresolvedCall();
-        goto B64;
+        goto B102;
 
     B63:
 
-    B64:
-        CallIndirect(x8);
+    B102:
+        CallIndirect(x9);
 
     B65:
         if (x19 != 0) goto B78;
@@ -231,7 +231,7 @@ class ArchiveVirtualLiveInfoDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B58;
+        if (x0 != 0) goto B100;
         goto B65;
 
     B91:
@@ -244,7 +244,7 @@ class ArchiveVirtualLiveInfoDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B26;
+        if (x0 != 0) goto B97;
         goto B33;
 
     B95:
@@ -297,10 +297,10 @@ class ArchiveVirtualLiveInfoDialog
     private void SetReward()
     {
         // Generated implementations: 1, 44 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
+        if (w9 == 0) goto B33;
 
-    B2:
+    B31:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B9;
 
@@ -311,7 +311,7 @@ class ArchiveVirtualLiveInfoDialog
         if (x0 == 0) goto B29;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B7:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -321,9 +321,9 @@ class ArchiveVirtualLiveInfoDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B31;
 
-    B8:
+    B33:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B3;

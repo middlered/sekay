@@ -132,7 +132,7 @@ class MysekaiSelectFrameView
 
     public UniTask PlayPhotoShotAnimation()
     {
-        // Async MoveNext: 1368 bytes, 92 blocks, 38 conditional branches.
+        // Async MoveNext: 1324 bytes, 89 blocks, 35 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiPhotoShotAnimation.PlayAnimationAsync x1
         // Async call: Sekai.ScreenManager.FadeInLayer x1
         // Async call: Sekai.ScreenManager.FadeOutLayer x1
@@ -140,11 +140,11 @@ class MysekaiSelectFrameView
         // Async call: Sekai.ScreenManager.get_Instance x4
         // Async call: Sekai.UI.CustomButton.SetActive x2
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1380 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1336 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -292,16 +292,16 @@ class MysekaiSelectFrameView
 
     public UniTask SetupAsync(AssetBundleLoader assetBundleLoader, Action<int, string> onSavePhoto)
     {
-        // Async MoveNext: 1216 bytes, 69 blocks, 29 conditional branches.
+        // Async MoveNext: 1160 bytes, 66 blocks, 26 conditional branches.
         // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x2
         // Async call: Sekai.Mysekai.MysekaiPhotoShotAnimation.SetupAsync x1
         // Async call: Sekai.Mysekai.MysekaiSelectFrameView.InitToken x1
         // Async call: System.Action..ctor x2
-        // Generated implementations: 2, 1228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

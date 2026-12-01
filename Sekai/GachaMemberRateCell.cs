@@ -10,16 +10,16 @@ class GachaMemberRateCell
 
     public void SetLineActive(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Setup(List<string> extraIconNames, string prefix, string characterName, CardAttributeType attributeType, int weight, int weightSum, float rarityRate, SpriteAtlas atlas, bool isObtained)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -29,10 +29,10 @@ class GachaMemberRateCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x25 == 0) goto B17;
+        if (x26 == 0) goto B17;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -49,7 +49,7 @@ class GachaMemberRateCell
         UnityEngine.Behaviour.set_enabled(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x26 == 0) goto B17;
+        if (x25 == 0) goto B17;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
         if (x8 == 0) goto B17;
         if (x24 == 0) goto B17;
@@ -99,12 +99,12 @@ class GachaMemberRateCell
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -194,12 +194,12 @@ class GachaMemberRateCell
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -281,12 +281,12 @@ class GachaMemberRateCell
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -306,11 +306,9 @@ class GachaMemberRateCell
 
     B14:
         if (x19 == 0) goto B46;
-        // cmp w8, #3
-        // cmp w8, #1
+        // cmp w22, #1
         if (ArmCondition.LT) goto B38;
-        if (x21 == 0) goto B42;
-        // cmp w25, #1
+        if (x21 == 0) goto B61;
         if (x0 == 0) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B46;
@@ -321,11 +319,11 @@ class GachaMemberRateCell
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnityEngine.U2D.SpriteAtlas.GetSprite(/* … */);
-        if (x26 == 0) goto B46;
+        if (x25 == 0) goto B46;
         if (x0 == 0) goto B46;
         UnityEngine.UI.Image.set_sprite(/* … */);
-        // cmp w25, #2
-        if (ArmCondition.LT) goto B38;
+        // cmp w22, #1
+        if (ArmCondition.EQ) goto B38;
         if (x0 == 0) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B46;
@@ -367,7 +365,7 @@ class GachaMemberRateCell
 
     B41:
 
-    B42:
+    B61:
         if (x0 == 0) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B46;
@@ -399,6 +397,70 @@ class GachaMemberRateCell
 
     B54:
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public void SetupWithDashRate(List<string> extraIconNames, string prefix, string characterName, CardAttributeType attributeType, SpriteAtlas atlas)
+    {
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x25 == 0) goto B19;
+        if (x0 == 0) goto B19;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x26 == 0) goto B19;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
+        if (x8 == 0) goto B19;
+        if (x24 == 0) goto B19;
+        UnityEngine.UI.Image.set_sprite(/* … */);
+        GachaMemberRateCell.SetupOmakeIcon(/* … */);
+        if (x0 == 0) goto B19;
+        CallIndirect(x9);
+        if (x0 == 0) goto B19;
+        CallIndirect(x9);
+        UnresolvedCall();
+        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B12;
+        UnresolvedCall();
+        if (x0 == 0) goto B21;
+
+    B12:
+        if (w8 == 0) goto B20;
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        WordingManager.GetFormat(/* … */);
+        if (x20 == 0) goto B19;
+        CallIndirect(x9);
+        if (x0 == 0) goto B19;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B19;
+        UI.CustomTextMesh.SetActive(/* … */);
+        return;
+
+    B19:
+        UnresolvedCall();
+
+    B20:
+        UnresolvedCall();
+
+    B21:
         UnresolvedCall();
         UnresolvedCall();
     }

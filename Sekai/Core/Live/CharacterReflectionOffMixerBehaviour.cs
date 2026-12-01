@@ -5,37 +5,37 @@ class CharacterReflectionOffMixerBehaviour
 {
     public CharacterReflectionOffMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.CharacterMixerBehaviour<__Il2CppFullySharedGenericType>..ctor);
     }
 
     public override void DisableProcess()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.CharacterModel.SetReflectionOff);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override void EnableProcess()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Core.CharacterModel.SetReflectionOff);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Initialize(CharacterTrackAsset<TClip>.State state, CharacterModel characterModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

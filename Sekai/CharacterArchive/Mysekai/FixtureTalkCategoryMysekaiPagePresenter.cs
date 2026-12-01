@@ -53,17 +53,17 @@ class FixtureTalkCategoryMysekaiPagePresenter
     B2:
         if (x0 == 0) goto B24;
         CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.GetCellData(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B29;
         if (x8 == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
         SoundManager.PlaySE(/* … */);
         _ = CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageCellData.IsAlreadyRead;
-        if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B9:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -71,7 +71,7 @@ class FixtureTalkCategoryMysekaiPagePresenter
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B10:
+    B29:
         return;
 
     B11:
@@ -88,13 +88,13 @@ class FixtureTalkCategoryMysekaiPagePresenter
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B18:
+    B30:
         TailCall(CP.LogUtility.LogError);
 
-    B19:
+    B31:
         UnresolvedCall();
         CallConstructor<CharacterArchiveMysekaiFixtureTalkReleaseConditionDialog.ViewData>(/* … */);
         TailCall(Sekai.CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPagePresenter.ShowReleaseConditionDialog);
@@ -152,12 +152,12 @@ class FixtureTalkCategoryMysekaiPagePresenter
         if (w9 == 0) goto B16;
         if (x8 == 0) goto B15;
         // cmp w8, #5
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B21;
 
     B8:
         return;
 
-    B9:
+    B21:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         SoundManager.PlaySE(/* … */);
@@ -236,7 +236,7 @@ class FixtureTalkCategoryMysekaiPagePresenter
 
     public void OpenFilerDialog(Action onDecideFilter)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -278,13 +278,13 @@ class FixtureTalkCategoryMysekaiPagePresenter
 
     private UniTask PlayTalk(FixtureTalkCategoryMysekaiPageCellData cellData)
     {
-        // Async MoveNext: 1068 bytes, 70 blocks, 31 conditional branches.
+        // Async MoveNext: 1012 bytes, 67 blocks, 28 conditional branches.
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiTalk.PlayAsyncInOutGame x1
-        // Generated implementations: 2, 1080 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1024 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -447,7 +447,7 @@ class FixtureTalkCategoryMysekaiPagePresenter
 
     public IEnumerator UpdateCells(CharacterArchivePageBase page, int pageIndex)
     {
-        // Generated implementations: 6, 1028 bytes total.
+        // Generated implementations: 6, 1032 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -628,10 +628,10 @@ class FixtureTalkCategoryMysekaiPagePresenter
 
     public int get_PageCount()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -642,10 +642,10 @@ class FixtureTalkCategoryMysekaiPagePresenter
 
     public SortFilterDisplayStatus get_SortFilterDisplayStatus()
     {
-        if (x9 == 0) goto B2;
+        if (x9 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

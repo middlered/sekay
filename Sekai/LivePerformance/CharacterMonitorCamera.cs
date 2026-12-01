@@ -23,17 +23,17 @@ class CharacterMonitorCamera
         // fcmp s0, #0.0
         // fcmp s15, s0
         if (ArmCondition.LT) goto B11;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
         if (w8 == 0) goto B6;
 
     B3:
         // fcmp s1, s0
-        if (ArmCondition.LE) goto B7;
+        if (ArmCondition.LE) goto B27;
 
     B4:
-        goto B10;
+        goto B30;
 
-    B5:
+    B26:
         UnresolvedCall();
         if (w8 != 0) goto B3;
 
@@ -42,50 +42,46 @@ class CharacterMonitorCamera
         // fcmp s1, s0
         if (ArmCondition.GT) goto B4;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B27:
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+
+    B30:
+
+    B11:
+        // fcmp s15, s0
+        if (ArmCondition.LT) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        // fcmp s1, s0
+        if (ArmCondition.LE) goto B36;
+        goto B37;
+
+    B36:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
 
-    B10:
-
-    B11:
-        // fcmp s15, s0
-        if (ArmCondition.LT) goto B20;
-        if (w8 == 0) goto B21;
-        if (w8 == 0) goto B22;
-
-    B14:
-        // fcmp s1, s0
-        if (ArmCondition.LE) goto B16;
-        goto B19;
-
-    B16:
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-
-    B19:
+    B37:
         // fcmp s10, s2
         // fcmp s10, #0.0
 
-    B20:
+    B38:
         return Result();
-
-    B21:
-        UnresolvedCall();
-        if (w8 != 0) goto B14;
-
-    B22:
-        UnresolvedCall();
-        goto B14;
     }
 
     private float CalculateZoomRate(float fov)
     {
-        // fcmp s0, s2
+        // fcmp s0, s1
         // fcmp s0, s2
         return Result();
     }
@@ -198,17 +194,21 @@ class CharacterMonitorCamera
 
     private Vector3 GetCharacterPosition(int characterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B31;
         LivePerformance.CharacterMonitorCamera.FindCharacter(/* … */);
         if (w8 == 0) goto B5;
+
+    B3:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B9;
+
+    B31:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        LivePerformance.CharacterMonitorCamera.FindCharacter(/* … */);
+        if (w8 != 0) goto B3;
 
     B5:
         UnresolvedCall();
@@ -220,7 +220,7 @@ class CharacterMonitorCamera
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B32;
 
     B9:
 
@@ -232,8 +232,9 @@ class CharacterMonitorCamera
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
 
-    B12:
-        if (w8 == 0) goto B21;
+    B32:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         if (x20 == 0) goto B28;
         if (w8 != 0) goto B16;
         UnresolvedCall();
@@ -306,7 +307,7 @@ class CharacterMonitorCamera
         if (x0 == 0) goto B16;
         UnityEngine.Transform.set_position(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
         if (w8 == 0) goto B15;
 
     B11:
@@ -318,7 +319,7 @@ class CharacterMonitorCamera
     B13:
         return;
 
-    B14:
+    B19:
         UnresolvedCall();
         if (w8 != 0) goto B11;
 
@@ -362,8 +363,9 @@ class CharacterMonitorCamera
     B9:
         // cmp w9, w8
         if (ArmCondition.NE) goto B12;
-        if (w9 != 0) goto B12;
-        if (w9 == 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B12;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B42;
 
     B12:
         _ = UnityEngine.Component.transform;
@@ -373,23 +375,23 @@ class CharacterMonitorCamera
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B35;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B16:
+    B39:
         if (w8 != 0) goto B18;
         UnresolvedCall();
 
     B18:
         // fcmp s2, s0
-        if (ArmCondition.LE) goto B20;
+        if (ArmCondition.LE) goto B40;
         goto B23;
 
-    B20:
-        if (w8 != 0) goto B22;
+    B40:
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
-    B22:
+    B41:
 
     B23:
         if (x20 == 0) goto B35;
@@ -405,8 +407,8 @@ class CharacterMonitorCamera
         if (x0 == 0) goto B35;
         TailCall(UnityEngine.Camera.set_aspect);
 
-    B29:
-        // fcmp s0, s2
+    B42:
+        // fcmp s0, s1
         // fcmp s0, s2
         LivePerformance.CharacterMonitorCamera.CalcTargetPosition(/* … */);
         _ = UnityEngine.Time.time;
@@ -418,21 +420,21 @@ class CharacterMonitorCamera
         if (x0 == 0) goto B35;
         UnresolvedCall();
         _ = UnityEngine.Transform.position;
-        // fcmp s11, s15
+        // fcmp s11, s12
         // fcmp s11, #0.0
         _ = UnityEngine.Time.deltaTime;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B35;
         UnresolvedCall();
         _ = UnityEngine.Transform.position;
-        // fcmp s11, s13
+        // fcmp s11, s12
         // fcmp s11, #0.0
         _ = UnityEngine.Time.deltaTime;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B35;
         UnresolvedCall();
         _ = UnityEngine.Transform.position;
-        // fcmp s14, s13
+        // fcmp s14, s12
         // fcmp s14, #0.0
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B35;
@@ -452,30 +454,30 @@ class CharacterMonitorCamera
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B16;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B3:
+    B19:
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
     B5:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B7;
+        if (ArmCondition.LE) goto B20;
         goto B10;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B9:
+    B21:
 
     B10:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B16;
         _ = UnityEngine.Transform.position;
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B15;
+        if (ArmCondition.LE) goto B23;
         UnityEngine.Quaternion.LookRotation(/* … */);
         _ = UnityEngine.Component.transform;
         _ = UnityEngine.Component.transform;
@@ -486,7 +488,7 @@ class CharacterMonitorCamera
         if (x20 == 0) goto B16;
         TailCall(UnityEngine.Transform.set_rotation);
 
-    B15:
+    B23:
         return;
 
     B16:

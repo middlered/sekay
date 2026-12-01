@@ -68,11 +68,11 @@ class VerticalText
 
     B7:
         Extensions.CharExtensions.IsKanji(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B13;
         return Result();
 
-    B9:
-        if (w8 == 0) goto B11;
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         return Result();
 
     B11:
@@ -129,12 +129,12 @@ class VerticalText
     B2:
         if (x19 == 0) goto B32;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B31;
+        if (ArmCondition.LT) goto B49;
         goto B6;
 
-    B5:
-        // cmp w9, w8
-        if (ArmCondition.GE) goto B31;
+    B34:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B49;
 
     B6:
         UnresolvedCall();
@@ -143,39 +143,40 @@ class VerticalText
         UnresolvedCall();
         if (x9 == 0) goto B32;
         // cmp w9, w8
-        if (ArmCondition.LE) goto B5;
+        if (ArmCondition.LE) goto B34;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         goto B12;
 
-    B10:
-
-    B11:
+    B37:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
-        // cmp w23, #6
-        if (ArmCondition.EQ) goto B5;
+        // cmp w26, #6
+        if (ArmCondition.EQ) goto B34;
 
     B12:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B32;
         _ = System.String.Chars;
         UI.VerticalText.IgnoreRotate(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
-        if (x26 != 0) goto B18;
-        goto B17;
+        if ((w0 & (1UL << 0)) == 0) goto B41;
+        if (x24 == 0) goto B42;
 
-    B16:
-        if (x26 != 0) goto B18;
+    B40:
+        if (x23 != 0) goto B19;
+        goto B32;
 
-    B17:
+    B41:
+        if (x24 != 0) goto B40;
+
+    B42:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+        if (x23 == 0) goto B32;
 
-    B18:
-        if (x25 == 0) goto B32;
+    B19:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
-        if ((w0 & (1UL << 31)) != 0) goto B10;
+        if ((w0 & (1UL << 31)) != 0) goto B37;
         if (x0 == 0) goto B32;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B32;
@@ -195,9 +196,9 @@ class VerticalText
         if (x0 == 0) goto B32;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B32;
-        goto B11;
+        goto B37;
 
-    B31:
+    B49:
         return;
 
     B32:
@@ -252,10 +253,10 @@ class VerticalText
 
     public string get_Text()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

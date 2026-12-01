@@ -48,22 +48,24 @@ class FixtureIdleAnimationController
         if (x0 == 0) goto B59;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (x0 == 0) goto B59;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B79;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B81;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B79:
         UnresolvedCall();
-        goto B15;
+        CallIndirect(x9);
+        if (x0 != 0) goto B16;
+        goto B56;
 
-    B14:
-
-    B15:
-        CallIndirect(x8);
+    B81:
+        CallIndirect(x9);
         if (x0 == 0) goto B56;
+
+    B16:
         goto B18;
 
     B17:
@@ -227,7 +229,7 @@ class FixtureIdleAnimationController
     B2:
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B97;
         goto B62;
 
     B5:
@@ -235,28 +237,30 @@ class FixtureIdleAnimationController
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B62;
 
-    B6:
-        if (x23 == 0) goto B68;
+    B97:
+        if (x22 == 0) goto B68;
         UnityEngine.Component.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B68;
         CallIndirect(x9);
         if (x0 == 0) goto B68;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B99;
 
     B11:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B101;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B99:
         UnresolvedCall();
-        goto B15;
+        CallIndirect(x9);
+        if (x0 != 0) goto B16;
+        goto B63;
 
-    B14:
-
-    B15:
-        CallIndirect(x8);
+    B101:
+        CallIndirect(x9);
         if (x0 == 0) goto B63;
+
+    B16:
         goto B18;
 
     B17:
@@ -391,39 +395,39 @@ class FixtureIdleAnimationController
 
     B69:
         UnresolvedCall();
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
-        goto B92;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
 
-    B92:
+    B102:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B96;
+        if (ArmCondition.NE) goto B104;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B54;
         goto B61;
 
-    B96:
+    B104:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -461,12 +465,11 @@ class FixtureIdleAnimationController
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B145;
 
-    B7:
+    B141:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B20;
-        goto B21;
+        goto B145;
 
     B9:
         UnresolvedCall();
@@ -477,43 +480,43 @@ class FixtureIdleAnimationController
         if (x0 == 0) goto B114;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (x0 == 0) goto B114;
-        if (x9 == 0) goto B16;
+        if (x9 == 0) goto B143;
 
     B14:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B147;
         if (ArmCondition.NE) goto B14;
 
-    B16:
+    B143:
         UnresolvedCall();
-        goto B25;
+        CallIndirect(x9);
+        if (x0 != 0) goto B26;
+        goto B108;
 
     B17:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B6;
 
     B18:
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B141;
 
-    B19:
+    B145:
         if ((w8 & (1UL << 0)) != 0) goto B21;
-
-    B20:
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B146;
         UnresolvedCall();
 
-    B23:
+    B146:
         CP.LogUtility.LogError(/* … */);
         goto B138;
 
-    B24:
-
-    B25:
-        CallIndirect(x8);
+    B147:
+        CallIndirect(x9);
         if (x0 == 0) goto B108;
+
+    B26:
         goto B28;
 
     B27:
@@ -555,21 +558,21 @@ class FixtureIdleAnimationController
         if (x0 == 0) goto B110;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B111;
-        if (x9 == 0) goto B48;
+        if (x9 == 0) goto B149;
 
     B46:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B49;
         if (ArmCondition.NE) goto B46;
 
-    B48:
+    B149:
         UnresolvedCall();
-        goto B50;
+        goto B150;
 
     B49:
 
-    B50:
-        CallIndirect(x8);
+    B150:
+        CallIndirect(x9);
         if (x0 != 0) goto B53;
 
     B51:
@@ -596,7 +599,7 @@ class FixtureIdleAnimationController
     B59:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B79;
-        if (x20 == 0) goto B91;
+        if (x20 == 0) goto B92;
         if (x9 == 0) goto B65;
 
     B63:
@@ -612,7 +615,7 @@ class FixtureIdleAnimationController
 
     B67:
         CallIndirect(x8);
-        if (x0 == 0) goto B92;
+        if (x0 == 0) goto B91;
         if (x8 == 0) goto B70;
         // cmp w12, w11
         if (ArmCondition.HS) goto B72;
@@ -820,12 +823,12 @@ class FixtureIdleAnimationController
     B5:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -905,12 +908,12 @@ class FixtureIdleAnimationController
     B6:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B25:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:

@@ -22,10 +22,10 @@ class PlayerAvatarRefreshState
 
     B2:
         if (x20 == 0) goto B7;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -48,12 +48,11 @@ class PlayerAvatarRefreshState
     B2:
         if (x8 == 0) goto B8;
         if (x8 == 0) goto B8;
-        if (w8 == 0) goto B6;
-        return;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         if (x0 == 0) goto B8;
         Mysekai.PlayerStateActionData.SetInterceptFlag(/* … */);
+
+    B5:
         return;
 
     B8:

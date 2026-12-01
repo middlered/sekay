@@ -94,7 +94,7 @@ class SekaiTransitionController
         CallConstructor<System.Action>(/* … */);
         if (x21 == 0) goto B21;
         ColorFader.Play(/* … */);
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B24;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B12;
 
@@ -102,7 +102,7 @@ class SekaiTransitionController
         if (x0 != 0) goto B13;
         goto B21;
 
-    B11:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;

@@ -11,7 +11,7 @@ class SiteObjectDitherCalculation
 
     private void ExecuteDitherCalculation(Camera camera, PlayerAvatarPresenter avatar, int numObjects, HashSet<SiteObjectView> siteObjects)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -25,7 +25,7 @@ class SiteObjectDitherCalculation
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B72:
         CallConstructor<Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<Unity.Collections.NativeArray<__Il2CppFullySharedGenericStructType>>(/* … */);
@@ -36,12 +36,12 @@ class SiteObjectDitherCalculation
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B73:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -51,7 +51,7 @@ class SiteObjectDitherCalculation
         UnresolvedCall();
         UnresolvedCall();
         if (x23 == 0) goto B29;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         Unity.Mathematics.float3.op_Implicit(/* … */);
         Unity.Mathematics.float3.op_Implicit(/* … */);
         Unity.Mathematics.quaternion.op_Implicit(/* … */);
@@ -80,12 +80,12 @@ class SiteObjectDitherCalculation
     B20:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B54;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B78:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -95,7 +95,7 @@ class SiteObjectDitherCalculation
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B30;
-        if (w9 == 0) goto B20;
+        if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B20;
 
     B29:
@@ -137,12 +137,12 @@ class SiteObjectDitherCalculation
     B45:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B54;
-        if ((w9 & (1UL << 0)) != 0) goto B49;
+        if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B50;
         goto B51;
 
-    B49:
+    B81:
         if ((w9 & (1UL << 0)) != 0) goto B51;
 
     B50:
@@ -152,7 +152,7 @@ class SiteObjectDitherCalculation
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B56;
-        if (w9 == 0) goto B45;
+        if ((w9 & (1UL << 0)) == 0) goto B45;
         goto B45;
 
     B54:
@@ -308,12 +308,12 @@ class SiteObjectDitherCalculation
     B20:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -411,10 +411,10 @@ class SiteObjectDitherCalculation
 
     private FieldCamera get_FieldCamera()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -431,10 +431,10 @@ class SiteObjectDitherCalculation
 
     private HashSet<SiteObjectView> get_SiteObjectViewList()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

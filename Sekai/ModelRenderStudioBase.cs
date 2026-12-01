@@ -5,11 +5,11 @@ class ModelRenderStudioBase
 {
     static ModelRenderStudioBase()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
@@ -67,24 +67,20 @@ class ModelRenderStudioBase
 
     public virtual IEnumerator Destroy()
     {
-        // Generated implementations: 6, 472 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 500 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<ModelRenderStudioBase.<Destroy>d__36>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public void Initialize(ModelRenderStudioConfig.CameraSettingData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -94,7 +90,7 @@ class ModelRenderStudioBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnresolvedCall();
         CallConstructor<UnityEngine.RenderTextureDescriptor>(/* … */);
         UnresolvedCall();
@@ -102,27 +98,27 @@ class ModelRenderStudioBase
         UnresolvedCall();
         if (x0 == 0) goto B29;
         UnityEngine.Camera.set_targetTexture(/* … */);
-        if (x21 == 0) goto B11;
+        if (x21 == 0) goto B33;
         // cmp x8, x9
         if (ArmCondition.EQ) goto B9;
         // cmp x8, x9
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B33;
         if (x0 == 0) goto B29;
         UnityEngine.Camera.set_orthographic(/* … */);
         if (x0 == 0) goto B29;
         UnityEngine.Camera.set_fieldOfView(/* … */);
-        goto B11;
+        goto B33;
 
     B9:
         if (x0 == 0) goto B29;
         UnityEngine.Camera.set_orthographic(/* … */);
 
-    B11:
+    B33:
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B13:
+    B35:
         Core.GraphicsUtility.CreateGlobalSettings(/* … */);
         if (x0 == 0) goto B29;
         Core.GraphicsUtility.CreateDirectionalLight(/* … */);
@@ -188,11 +184,11 @@ class ModelRenderStudioBase
     B3:
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B6:
-        if (x19 == 0) goto B11;
+    B14:
+        if (x0 == 0) goto B11;
         TailCall(UnityEngine.Transform.Rotate);
 
     B8:
@@ -259,18 +255,14 @@ class ModelRenderStudioBase
     protected virtual IEnumerator UnloadModel()
     {
         // Generated implementations: 6, 408 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<ModelRenderStudioBase.<UnloadModel>d__29>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public void Zoom(float zoomValue, float moveValue, bool isSetUp = false)

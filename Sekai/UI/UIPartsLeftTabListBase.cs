@@ -26,23 +26,24 @@ class UIPartsLeftTabListBase
     private UIPartsLeftTabListCellBase.ViewData GetSelectTabViewData(UIPartsLeftTabListCellBase.ViewData viewData)
     {
         // Generated implementations: 2, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B30:
         UnresolvedCall();
-        CallConstructor<UI.UIPartsLeftTabListBase.<>c__DisplayClass24_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B29;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B38;
         if (x26 == 0) goto B18;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B29;
+        if (ArmCondition.LT) goto B38;
         goto B25;
 
     B23:
@@ -51,19 +52,23 @@ class UIPartsLeftTabListBase
 
     B24:
         // cmp w27, w8
-        if (ArmCondition.GE) goto B29;
+        if (ArmCondition.GE) goto B38;
 
     B25:
         if (x22 == 0) goto B18;
-        _ = UI.UIPartsLeftTabListCellBase.ViewData.HasSubData;
-        if (w0 == 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B24;
         if (x23 != 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         goto B23;
 
-    B29:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
@@ -77,15 +82,15 @@ class UIPartsLeftTabListBase
 
     public virtual void Initialize(UIPartsLeftTabListCellBase.ViewData[] dataList, int selectedId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<UI.UIPartsLeftTabListBase.<>c__DisplayClass16_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -126,7 +131,15 @@ class UIPartsLeftTabListBase
         // cmp w9, w19
         if (ArmCondition.LS) goto B13;
         if (x21 == 0) goto B12;
-        UI.UIPartsLeftTabListCellBase.Setup(/* … */);
+        UnresolvedCall();
+        CallIndirect(x9);
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -139,7 +152,7 @@ class UIPartsLeftTabListBase
 
     private void OnSelect(UIPartsLeftTabListCellBase.ViewData viewData)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -194,20 +207,20 @@ class UIPartsLeftTabListBase
 
     public void Refresh(bool resetContentPosition = false)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.FixedSizeReuseScroller.Refresh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetCellData(UIPartsLeftTabListCellBase.ViewData[] datas, UIPartsLeftTabListCellBase.ViewData selectedViewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         UI.UIPartsLeftTabListBase.SetSelected(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
@@ -290,7 +303,7 @@ class UIPartsLeftTabListBase
 
     public void SetSelected(UIPartsLeftTabListCellBase.ViewData viewData)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 

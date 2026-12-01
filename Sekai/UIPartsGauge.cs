@@ -17,11 +17,11 @@ class UIPartsGauge
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B8;
 
-    B3:
-        if (w8 != 0) goto B5;
+    B11:
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         TailCall(UnityEngine.Debug.LogError);
 
     B6:
@@ -33,7 +33,7 @@ class UIPartsGauge
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B11;
 
     B8:
         if (x0 == 0) goto B10;
@@ -50,21 +50,21 @@ class UIPartsGauge
         return;
 
     B2:
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         TailCall(UnityEngine.UI.Image.set_fillAmount);
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     public virtual void Setup(float progress)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // fcmp s0, s1
         // fcmp s0, #0.0
         TailCall(UnityEngine.UI.Image.set_fillAmount);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -75,10 +75,10 @@ class UIPartsGauge
 
     public float get_Progress()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

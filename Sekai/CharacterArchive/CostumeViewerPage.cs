@@ -20,9 +20,9 @@ class CostumeViewerPage
     {
         if (x1 == 0) goto B11;
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B12;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B6;
         // cmp w8, #1
         if (ArmCondition.NE) goto B10;
         if (x0 == 0) goto B11;
@@ -32,12 +32,12 @@ class CostumeViewerPage
     B6:
         if (x0 == 0) goto B11;
         _ = MasterCostume3DDataModel.Id;
-        TailCall(Sekai.CharacterArchive.CostumeViewerPage.SetCostumeHair);
+        TailCall(Sekai.CharacterArchive.CostumeViewerPage.SetCostumeBody);
 
-    B8:
+    B12:
         if (x0 == 0) goto B11;
         _ = MasterCostume3DDataModel.Id;
-        TailCall(Sekai.CharacterArchive.CostumeViewerPage.SetCostumeBody);
+        TailCall(Sekai.CharacterArchive.CostumeViewerPage.SetCostumeHair);
 
     B10:
         return;
@@ -123,9 +123,9 @@ class CostumeViewerPage
         if (x20 == 0) goto B12;
         if (w21 == 0) goto B7;
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B13;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B8;
         // cmp w8, #1
         if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B12;
@@ -138,12 +138,12 @@ class CostumeViewerPage
     B8:
         if (x0 == 0) goto B12;
         _ = MasterCostume3DDataModel.Id;
-        TailCall(Sekai.CharacterArchive.CostumeViewerPage.SetCostumeHair);
+        TailCall(Sekai.CharacterArchive.CostumeViewerPage.SetCostumeBody);
 
-    B10:
+    B13:
         if (x0 == 0) goto B12;
         _ = MasterCostume3DDataModel.Id;
-        TailCall(Sekai.CharacterArchive.CostumeViewerPage.SetCostumeBody);
+        TailCall(Sekai.CharacterArchive.CostumeViewerPage.SetCostumeHair);
 
     B12:
         UnresolvedCall();
@@ -151,13 +151,13 @@ class CostumeViewerPage
 
     public UniTask ReleaseCostumeViewer()
     {
-        // Async MoveNext: 988 bytes, 59 blocks, 28 conditional branches.
+        // Async MoveNext: 940 bytes, 56 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1000 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 952 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -167,10 +167,10 @@ class CostumeViewerPage
 
     public void SetCostume(int hairId, int headId, int bodyId)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIParts3DCharacterViewer.SetupCurrentEquipCostume);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -203,7 +203,7 @@ class CostumeViewerPage
 
     public void SetCostumeHair(int hairId)
     {
-        // Generated implementations: 3, 312 bytes total.
+        // Generated implementations: 3, 308 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -231,15 +231,15 @@ class CostumeViewerPage
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B41;
         MasterDataManager.GetMasterGameCharacter(/* … */);
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B44;
         CostumeUtility.IsChangeableUnit(/* … */);
         if (w0 != 0) goto B10;
-        goto B30;
+        goto B47;
 
-    B9:
+    B44:
         UnresolvedCall();
         CostumeUtility.IsChangeableUnit(/* … */);
-        if (w0 == 0) goto B30;
+        if (w0 == 0) goto B47;
 
     B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -251,59 +251,27 @@ class CostumeViewerPage
         if (x8 == 0) goto B13;
 
     B13:
-        if (w8 == 0) goto B16;
-        if (x22 != 0) goto B20;
-        goto B17;
+        if (w8 == 0) goto B52;
+        if (x1 == 0) goto B53;
 
-    B16:
-        UnresolvedCall();
-        if (x22 != 0) goto B20;
-
-    B17:
-        if (w9 != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B20:
+    B46:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B30;
-        if (w8 == 0) goto B24;
-        if (x22 != 0) goto B28;
-        goto B25;
+        if (w0 != 0) goto B21;
 
-    B24:
-        UnresolvedCall();
-        if (x22 != 0) goto B28;
+    B47:
+        if (w9 != 0) goto B49;
 
-    B25:
-        if (w9 != 0) goto B27;
+    B48:
         UnresolvedCall();
 
-    B27:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B28:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B41;
-
-    B30:
-        if (w8 != 0) goto B32;
-        UnresolvedCall();
-
-    B32:
+    B49:
         CostumeUtility.GetDefaultCostumeId(/* … */);
         CostumeUtility.GetDefaultCostumeId(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B41;
         MasterDataManager.AnyMasterCostume3dModelAvailablePatterns(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B37;
-        if (w8 == 0) goto B39;
+        if (w9 == 0) goto B58;
         CostumeUtility.GetAvailableHeadCostume3D(/* … */);
         if (x0 == 0) goto B40;
 
@@ -316,13 +284,53 @@ class CostumeViewerPage
         UIParts3DCharacterViewer.SetupCurrentEquipCostume(/* … */);
         return;
 
-    B39:
+    B52:
+        UnresolvedCall();
+        if (x1 != 0) goto B46;
+
+    B53:
+        if (w9 != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B47;
+
+    B21:
+        if (w8 == 0) goto B60;
+        if (x1 != 0) goto B64;
+        goto B61;
+
+    B58:
         UnresolvedCall();
         CostumeUtility.GetAvailableHeadCostume3D(/* … */);
         if (x0 != 0) goto B36;
 
     B40:
         if (x0 != 0) goto B38;
+        goto B41;
+
+    B60:
+        UnresolvedCall();
+        if (x1 != 0) goto B64;
+
+    B61:
+        if (w9 != 0) goto B63;
+        UnresolvedCall();
+
+    B63:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B64:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B41;
+        if (w9 != 0) goto B49;
+        goto B48;
 
     B41:
         UnresolvedCall();
@@ -330,7 +338,7 @@ class CostumeViewerPage
 
     public void SetCostumeHead(int headId)
     {
-        // Generated implementations: 3, 312 bytes total.
+        // Generated implementations: 3, 308 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -349,28 +357,28 @@ class CostumeViewerPage
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B34;
+        if (x20 == 0) goto B31;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B31;
         MasterDataManager.GetMasterCostume3DModels(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B34;
+        if (x8 == 0) goto B31;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B31;
         MasterDataManager.GetMasterGameCharacter(/* … */);
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B37;
         CostumeUtility.IsChangeableUnit(/* … */);
         if (w0 != 0) goto B10;
-        goto B30;
+        goto B40;
 
-    B9:
+    B37:
         UnresolvedCall();
         CostumeUtility.IsChangeableUnit(/* … */);
-        if (w0 == 0) goto B30;
+        if (w0 == 0) goto B40;
 
     B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B31;
         MasterDataManager.GetMasterCostume3dModelDefaultHairs(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -378,59 +386,66 @@ class CostumeViewerPage
         if (x8 == 0) goto B13;
 
     B13:
-        if (w8 == 0) goto B16;
-        if (x22 != 0) goto B20;
-        goto B17;
+        if (w8 == 0) goto B43;
+        if (x1 == 0) goto B17;
 
-    B16:
-        UnresolvedCall();
-        if (x22 != 0) goto B20;
-
-    B17:
-        if (w9 != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B20:
+    B39:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B30;
-        if (w8 == 0) goto B24;
-        if (x22 != 0) goto B28;
-        goto B25;
+        if (w0 != 0) goto B21;
 
-    B24:
-        UnresolvedCall();
-        if (x22 != 0) goto B28;
+    B40:
+        if (w9 != 0) goto B42;
 
-    B25:
-        if (w9 != 0) goto B27;
+    B41:
         UnresolvedCall();
 
-    B27:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B28:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B34;
-
-    B30:
-        if (w8 != 0) goto B32;
-        UnresolvedCall();
-
-    B32:
+    B42:
         CostumeUtility.GetDefaultCostumeId(/* … */);
         CostumeUtility.GetDefaultCostumeId(/* … */);
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B31;
         UIParts3DCharacterViewer.SetupCurrentEquipCostume(/* … */);
         return;
 
-    B34:
+    B43:
+        UnresolvedCall();
+        if (x1 != 0) goto B39;
+
+    B17:
+        if (w9 != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B40;
+
+    B21:
+        if (w8 == 0) goto B46;
+        if (x1 != 0) goto B48;
+        goto B25;
+
+    B46:
+        UnresolvedCall();
+        if (x1 != 0) goto B48;
+
+    B25:
+        if (w9 != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B48:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B31;
+        if (w9 != 0) goto B42;
+        goto B41;
+
+    B31:
         UnresolvedCall();
     }
 
@@ -479,19 +494,19 @@ class CostumeViewerPage
 
     public bool get_IsError()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIParts3DViewerBase.get_IsError);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsShow()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIParts3DViewerBase.get_IsShow);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

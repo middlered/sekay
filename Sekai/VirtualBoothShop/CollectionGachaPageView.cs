@@ -247,20 +247,20 @@ class CollectionGachaPageView
 
     B47:
         UnresolvedCall();
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
 
-    B51:
+    B56:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B55;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B33;
         goto B40;
 
-    B55:
+    B58:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -268,10 +268,10 @@ class CollectionGachaPageView
 
     public void Setup(CollectionGachaPageView.ViewModel viewModel, CollectionGachaPageView.ICollectionGachaPageViewHandler handler)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         VirtualBoothShop.CollectionGachaPageView.RegisterViewHandler(/* … */);
         if (x19 == 0) goto B5;
         VirtualBoothShop.CollectionGachaPageView.ShowEndTime(/* … */);
@@ -293,19 +293,20 @@ class CollectionGachaPageView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B4:
+    B32:
         UnresolvedCall();
-        if (w8 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
         if (x20 == 0) goto B30;
         UnresolvedCall();
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B8:
+    B34:
         _ = System.DateTime.Year;
         UnresolvedCall();
         if (x21 == 0) goto B30;
@@ -389,10 +390,10 @@ class CollectionGachaPageView
 
     private IReadOnlyList<CollectionGachaSpinButton> get_SpinButtons()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

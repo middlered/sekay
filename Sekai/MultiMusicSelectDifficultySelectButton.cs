@@ -99,14 +99,14 @@ class MultiMusicSelectDifficultySelectButton
         if (x0 == 0) goto B17;
         // cmp w21, #0
         UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (w21 == 0) goto B8;
-        if (w8 != 0) goto B7;
+        if (w21 == 0) goto B20;
+        if (w9 != 0) goto B7;
         UnresolvedCall();
 
     B7:
 
-    B8:
-        if (x22 == 0) goto B17;
+    B20:
+        if (x0 == 0) goto B17;
         CallIndirect(x9);
         if (x0 == 0) goto B17;
         UnityEngine.UI.Selectable.set_interactable(/* … */);
@@ -130,11 +130,11 @@ class MultiMusicSelectDifficultySelectButton
 
     private void ShowsSelectedView(bool shows)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

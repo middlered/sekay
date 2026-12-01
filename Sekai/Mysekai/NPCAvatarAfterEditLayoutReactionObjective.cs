@@ -19,7 +19,7 @@ class NPCAvatarAfterEditLayoutReactionObjective
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 3176 bytes, 216 blocks, 81 conditional branches.
+        // Async MoveNext: 3120 bytes, 212 blocks, 77 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Extensions.CollectionExtensions.RandomPick<__Il2CppFullySharedGenericType> x1
@@ -38,11 +38,11 @@ class NPCAvatarAfterEditLayoutReactionObjective
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x2
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Transform.get_position x2
-        // Generated implementations: 5, 3376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 3316 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

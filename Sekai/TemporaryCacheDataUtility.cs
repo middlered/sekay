@@ -5,7 +5,7 @@ class TemporaryCacheDataUtility
 {
     static TemporaryCacheDataUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -14,7 +14,7 @@ class TemporaryCacheDataUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         UnresolvedCall();
@@ -277,12 +277,12 @@ class TemporaryCacheDataUtility
 
     private static string GetFilePathName(Type type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B6;
+    B9:
+        if (x0 == 0) goto B6;
         CallIndirect(x9);
         _ = System.Text.Encoding.UTF8;
         CP.TextUtility.StringToByteArray(/* … */);

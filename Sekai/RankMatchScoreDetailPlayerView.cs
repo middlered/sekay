@@ -46,7 +46,7 @@ class RankMatchScoreDetailPlayerView
 
     public void Initialize(RankLivePlayerInfoPayload playerInfo, UserProfileHonor[] userProfileHonors, UserHonorMission[] userHonorMissions, bool showDisconnectView = false)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -61,7 +61,7 @@ class RankMatchScoreDetailPlayerView
         if (x25 == 0) goto B15;
         if (x24 == 0) goto B15;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B19;
 
     B6:
         UnresolvedCall();
@@ -70,18 +70,18 @@ class RankMatchScoreDetailPlayerView
         if (x1 == 0) goto B9;
         RankMatchScoreDetailPlayerView.GetHonorMissionProgress(/* … */);
         // cmp w26, w8
-        if (ArmCondition.LO) goto B10;
+        if (ArmCondition.LO) goto B18;
         goto B14;
 
     B9:
         // cmp w26, w8
         if (ArmCondition.HS) goto B14;
 
-    B10:
+    B18:
         // cmp w9, w8
         if (ArmCondition.LT) goto B6;
 
-    B11:
+    B19:
         if (x0 == 0) goto B15;
         MultiLivePlayerCellCommonInfo.SetupDefaultBaseColor(/* … */);
         if (x0 == 0) goto B15;

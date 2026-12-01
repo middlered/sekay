@@ -32,22 +32,24 @@ class MCTimelineCharacterMoveTrack
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B45;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B59;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B61;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B59:
         UnresolvedCall();
-        goto B9;
+        CallIndirect(x9);
+        if (x0 != 0) goto B10;
+        goto B30;
 
-    B8:
-
-    B9:
-        CallIndirect(x8);
+    B61:
+        CallIndirect(x9);
         if (x0 == 0) goto B30;
+
+    B10:
 
     B11:
         if (x9 == 0) goto B15;
@@ -139,23 +141,23 @@ class MCTimelineCharacterMoveTrack
 
     B46:
         UnresolvedCall();
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
 
-    B53:
+    B62:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         if (x25 != 0) goto B32;
         goto B39;
 
-    B57:
+    B64:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

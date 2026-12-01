@@ -48,10 +48,10 @@ class TweenTargetUnityUI
 
     public Vector3 get_LocalPosition()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.get_anchoredPosition3D);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -68,10 +68,10 @@ class TweenTargetUnityUI
 
     public Vector3 get_LocalScale()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.get_localScale);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -87,10 +87,10 @@ class TweenTargetUnityUI
 
     public void set_LocalPosition(Vector3 value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.set_anchoredPosition3D);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -106,10 +106,10 @@ class TweenTargetUnityUI
 
     public void set_LocalScale(Vector3 value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_localScale);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -5,13 +5,13 @@ class DirectionalBlur
 {
     public DirectionalBlur()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.IntParameter>(/* … */);
         UnresolvedCall();
@@ -21,10 +21,10 @@ class DirectionalBlur
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.ClampedFloatParameter>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         CallConstructor<UnityEngine.Rendering.Vector2Parameter>(/* … */);
         UnresolvedCall();
@@ -33,10 +33,10 @@ class DirectionalBlur
 
     public DirectionalBlur.BlurType GetBlurType()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

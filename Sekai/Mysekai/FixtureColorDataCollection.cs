@@ -21,8 +21,7 @@ class FixtureColorDataCollection
         MysekaiFixtureColorId.AsArrayIndex(/* … */);
         if ((w0 & (1UL << 31)) != 0) goto B10;
         if (x20 == 0) goto B24;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
+        // cmp w8, #1
         if (ArmCondition.LT) goto B18;
 
     B6:

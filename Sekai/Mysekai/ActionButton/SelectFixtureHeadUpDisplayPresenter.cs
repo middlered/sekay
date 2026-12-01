@@ -11,19 +11,19 @@ class SelectFixtureHeadUpDisplayPresenter
 
     private void ChangeSelectCharacter(MysekaiUniqueID uid, MysekaiUniqueID prevUID, bool isSwitch, Action onClickHUD)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.SelectFixtureHeadUpDisplayView.ChangeSelectNPC);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void ChangeSelectFixture(MysekaiUniqueID uid, bool isSwitch, Action onClickHUD)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.SelectFixtureHeadUpDisplayView.ChangeSelectFixture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -58,46 +58,46 @@ class SelectFixtureHeadUpDisplayPresenter
 
     public void ChangeSelectSketchFixture(FixtureController target, bool isSwitch, Action onClickHUD)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.SelectFixtureHeadUpDisplayView.ChangeSelectSketchFixture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Dispose()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.SelectFixtureHeadUpDisplayView.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void ResetFollowTarget()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.SelectFixtureHeadUpDisplayView.ResetFollowTarget);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetupSelectFixtureHeadUpDisplay()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.SelectFixtureHeadUpDisplayView.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Update()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.SelectFixtureHeadUpDisplayView.UpdateFollowTargetPos);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

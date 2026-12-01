@@ -19,10 +19,10 @@ class UIPartsOfflineEventListCell
 
     public void SetIsOnWithoutNotify(bool isOn)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Toggle.SetIsOnWithoutNotify);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -42,8 +42,8 @@ class UIPartsOfflineEventListCell
     B2:
         UnresolvedCall();
         if (x20 == 0) goto B15;
-        if (x8 == 0) goto B15;
-        if (x0 == 0) goto B15;
+        UIPartsOfflineEventListCellViewModel.GetEventName(/* … */);
+        if (x21 == 0) goto B15;
         UI.CustomTextMesh.SetText(/* … */);
         UIPartsOfflineEventListCellViewModel.GetEntryEvaluationPeriodMessage(/* … */);
         if (x21 == 0) goto B15;

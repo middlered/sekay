@@ -103,23 +103,25 @@ class SkillPracticeResultEffect
         if (x22 == 0) goto B22;
         if (x0 == 0) goto B22;
         _ = MasterCard.HasSpecialTrainingSkill;
-        if (w0 == 0) goto B7;
-        if (w8 == 0) goto B19;
+        if (w0 == 0) goto B24;
+        // cmp w8, #0
+        goto B25;
 
-    B7:
+    B24:
+
+    B25:
         if (x9 == 0) goto B22;
-
-    B8:
         if (x23 == 0) goto B22;
         if (x0 == 0) goto B22;
         _ = MasterCard.HasSpecialTrainingSkill;
-        if (w0 == 0) goto B12;
-        if (w8 == 0) goto B21;
+        if (w0 == 0) goto B27;
+        // cmp w8, #0
+        goto B28;
 
-    B12:
+    B27:
+
+    B28:
         if (x8 == 0) goto B22;
-
-    B13:
         if (x0 == 0) goto B22;
         _ = DataShipBase.MasterCard;
         if (x0 == 0) goto B22;
@@ -131,13 +133,6 @@ class SkillPracticeResultEffect
         CP.Extensions.StringExtensions.ChangeNonBreakingSpace(/* … */);
         if (x20 == 0) goto B22;
         TailJumpIndirect(x3);
-
-    B19:
-        if (x9 != 0) goto B8;
-        goto B22;
-
-    B21:
-        if (x8 != 0) goto B13;
 
     B22:
         UnresolvedCall();

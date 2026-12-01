@@ -80,13 +80,13 @@ class MysekaiRenderObjectsFeature
 
     public override void SetupRenderPasses(ScriptableRenderer renderer, in RenderingData renderingData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B2:
+    B30:
         UnityEngine.Rendering.Universal.ScriptableRendererFeature.SetupRenderPasses(/* … */);
         // cmp w8, #4
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B31;
         if (x0 == 0) goto B25;
         _ = UnityEngine.Rendering.Universal.ScriptableRenderer.cameraColorTargetHandle;
         if (x0 == 0) goto B25;
@@ -95,7 +95,7 @@ class MysekaiRenderObjectsFeature
         UnityEngine.Rendering.Universal.ScriptableRenderPass.ConfigureTarget(/* … */);
         goto B22;
 
-    B7:
+    B31:
         if (w8 != 0) goto B9;
         UnresolvedCall();
 

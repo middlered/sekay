@@ -106,10 +106,10 @@ class MasterSerialCodeCampaignModel
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B41;
-        if (w8 != 0) goto B36;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B36:
+    B44:
         AssetBundleNames.GetSerialCodeCampaignAssetBundleName(/* … */);
         UnresolvedCall();
         return Result();
@@ -143,37 +143,37 @@ class MasterSerialCodeCampaignModel
 
     public long get_ClosedAt()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public long get_DistributionEndAt()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_ExternalId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_Id()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -184,19 +184,19 @@ class MasterSerialCodeCampaignModel
 
     public long get_StartAt()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_UseCountLimit()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

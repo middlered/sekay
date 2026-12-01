@@ -17,7 +17,7 @@ class StorySelectableChapterEventStory
 
     public List<string> GetAssetBundleNames()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -34,28 +34,28 @@ class StorySelectableChapterEventStory
     B2:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 == 0) goto B10;
-        if (x21 == 0) goto B11;
+        if (w8 == 0) goto B70;
+        if (x1 == 0) goto B11;
 
-    B4:
+    B67:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B14;
 
-    B5:
-        if (x9 == 0) goto B9;
+    B68:
+        if (x9 == 0) goto B69;
 
     B7:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B69:
         UnresolvedCall();
-        goto B16;
+        goto B71;
 
-    B10:
+    B70:
         UnresolvedCall();
-        if (x21 != 0) goto B4;
+        if (x1 != 0) goto B67;
 
     B11:
         if (w9 != 0) goto B13;
@@ -66,15 +66,15 @@ class StorySelectableChapterEventStory
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B5;
+        if (x0 != 0) goto B68;
 
     B14:
         UnresolvedCall();
 
     B15:
 
-    B16:
-        CallIndirect(x8);
+    B71:
+        CallIndirect(x9);
 
     B17:
         if (x20 == 0) goto B46;
@@ -165,25 +165,25 @@ class StorySelectableChapterEventStory
 
     B52:
         UnresolvedCall();
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
-        goto B61;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
 
-    B61:
+    B72:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B65;
+        if (ArmCondition.NE) goto B74;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B37;
         goto B44;
 
-    B65:
+    B74:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -191,14 +191,14 @@ class StorySelectableChapterEventStory
 
     public void Unload()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         StorySelectableChapterEventStory.GetAssetBundleNames(/* … */);
         if (x0 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -206,12 +206,12 @@ class StorySelectableChapterEventStory
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

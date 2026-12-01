@@ -63,15 +63,15 @@ class GachaBonusItemReceivableSingleGauge
     B4:
         UnityEngine.Object.Instantiate<object>(/* … */);
         // fcmp s8, #0.0
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B14;
         if (x19 != 0) goto B10;
         goto B13;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B9:
+    B15:
         // fcmp s0, s1
         // fcmp s0, s1
         // fcmp s1, s0
@@ -136,7 +136,7 @@ class GachaBonusItemReceivableSingleGauge
 
     public void Setup(int gachaId)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -185,16 +185,17 @@ class GachaBonusItemReceivableSingleGauge
         UserDataManager.GetGachaBonusPoint(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B22;
-        if (x0 == 0) goto B18;
-        if (w8 == 0) goto B18;
+        if (x8 == 0) goto B29;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B29;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B18:
+    B29:
         UnresolvedCall();
         if (x8 == 0) goto B25;
         GachaBonusItemReceivableSingleGauge.UpdateGauge(/* … */);
         GachaBonusItemReceivableSingleGauge.SetupBorderAndBonusItem(/* … */);
-        if (w8 == 0) goto B23;
+        if (w9 == 0) goto B32;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B24;
 
@@ -206,7 +207,7 @@ class GachaBonusItemReceivableSingleGauge
     B22:
         TailCall(Sekai.GachaBonusItemReceivableSingleGauge.Empty);
 
-    B23:
+    B32:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B21;
@@ -220,7 +221,7 @@ class GachaBonusItemReceivableSingleGauge
 
     public void SetupAnimation(int gachaId, int spinCount, float delay, bool isOnce)
     {
-        // Generated implementations: 4, 420 bytes total.
+        // Generated implementations: 4, 428 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -248,7 +249,8 @@ class GachaBonusItemReceivableSingleGauge
         if (x19 == 0) goto B22;
         UnresolvedCall();
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B6:
@@ -259,11 +261,11 @@ class GachaBonusItemReceivableSingleGauge
         UnresolvedCall();
         if (x8 == 0) goto B19;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B10:
-        if (x24 == 0) goto B22;
+    B26:
+        if (x0 == 0) goto B22;
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B20;
         UnresolvedCall();
@@ -338,12 +340,12 @@ class GachaBonusItemReceivableSingleGauge
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B66:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -383,12 +385,12 @@ class GachaBonusItemReceivableSingleGauge
     B23:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B27:
+    B67:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -415,14 +417,13 @@ class GachaBonusItemReceivableSingleGauge
         System.Array.Clear(/* … */);
 
     B37:
-        if (x19 != 0) goto B40;
+        if (x19 != 0) goto B68;
         goto B47;
 
     B39:
         if (x19 == 0) goto B47;
 
-    B40:
-        if (x8 == 0) goto B47;
+    B68:
         // cmp w8, #1
         if (ArmCondition.LT) goto B47;
 
@@ -492,11 +493,12 @@ class GachaBonusItemReceivableSingleGauge
 
     public void StopAnimation()
     {
-        if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        if (x8 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B3:
+    B7:
         TailCall(Unresolved);
     }
 

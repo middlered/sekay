@@ -20,15 +20,15 @@ class SystemFixtureIcon
 
     public UniTask Setup(MasterMysekaiFixture masterMysekaiFixture)
     {
-        // Async MoveNext: 1236 bytes, 75 blocks, 32 conditional branches.
+        // Async MoveNext: 1196 bytes, 72 blocks, 29 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterSystemFixture x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -49,10 +49,10 @@ class SystemFixtureIcon
         // Async call: UnityEngine.Component.get_gameObject x5
         // Async call: UnityEngine.GameObject.SetActive x5
         // Async call: UnityEngine.Object.op_Equality x2
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

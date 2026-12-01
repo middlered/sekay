@@ -274,7 +274,7 @@ class MysekaiConvertFurnitureItemSelectDetailViewModel
 
     B34:
         UnresolvedCall();
-        goto B38;
+        goto B43;
 
     B35:
         CallIndirect(x8);
@@ -285,19 +285,24 @@ class MysekaiConvertFurnitureItemSelectDetailViewModel
 
     B37:
 
-    B38:
+    B43:
         CallIndirect(x8);
-        if (w8 != 0) goto B40;
-        UnresolvedCall();
-
-    B40:
+        if (w8 == 0) goto B46;
         System.TimeSpan.FromMinutes(/* … */);
-        if (w8 != 0) goto B42;
-        UnresolvedCall();
+        if (w9 == 0) goto B47;
 
-    B42:
+    B45:
         Extensions.TimeSpanExtensions.ToTimeString(/* … */);
         TailCall(Unresolved);
+
+    B46:
+        UnresolvedCall();
+        System.TimeSpan.FromMinutes(/* … */);
+        if (w9 != 0) goto B45;
+
+    B47:
+        UnresolvedCall();
+        goto B45;
     }
 
     private void SetupEmpty()

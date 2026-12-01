@@ -24,11 +24,11 @@ class GachaItemExchangeCell.ViewData
 
     public ViewData(MasterGachaCeilExchangeSummary masterGachaCeilExchangeSummary, MasterGachaCeilExchange masterGachaCeilExchange, int remainingNum, ResourceBoxDetail itemData, MasterCard masterCard, bool hasAnotherCutIn, bool availableAnotherCutIn, bool hasAvatarAccessory, bool availableAvatarAccessory, bool hasStamp, bool availableStamp, bool hasCustomProfileResource, bool hasMysekaiFixture)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -54,11 +54,12 @@ class GachaItemExchangeCell.ViewData
 
     public bool get_AvailableCostume()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B6:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         _ = GachaItemExchangeCell.ViewData.Costume3DList;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
@@ -136,35 +137,36 @@ class GachaItemExchangeCell.ViewData
 
     public bool get_HasBonus()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         _ = GachaItemExchangeCell.ViewData.Costume3DList;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B13;
 
-    B4:
-        if (w8 != 0) goto B7;
-        if (w8 != 0) goto B7;
-        if (w8 == 0) goto B8;
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
 
-    B7:
+    B13:
         return Result();
 
-    B8:
-        // cmp w8, #0
+    B14:
         return Result();
     }
 
     public bool get_HasCard()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
+    B8:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
@@ -183,10 +185,11 @@ class GachaItemExchangeCell.ViewData
     {
         // Generated implementations: 1, 128 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
 
-    B2:
-        if (w8 == 0) goto B7;
+    B16:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
 
     B3:
         _ = GachaItemExchangeCell.ViewData.Costume3DList;
@@ -199,11 +202,12 @@ class GachaItemExchangeCell.ViewData
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
 
-    B6:
+    B17:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B3;
 
     B7:
         return Result();
@@ -234,11 +238,12 @@ class GachaItemExchangeCell.ViewData
 
     public bool get_HasCostumeMasterCard()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         _ = GachaItemExchangeCell.ViewData.Costume3DList;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
@@ -279,11 +284,11 @@ class GachaItemExchangeCell.ViewData
         return Result();
 
     B2:
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B8;
         // cmp w8, #0
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 

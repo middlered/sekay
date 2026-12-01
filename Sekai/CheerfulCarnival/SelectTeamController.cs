@@ -35,23 +35,23 @@ class SelectTeamController
 
     public void Finalzie()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B17;
+    B19:
+        if (x0 == 0) goto B17;
         goto B5;
 
-    B4:
+    B20:
         UnityEngine.Object.Destroy(/* … */);
-        if (x21 == 0) goto B18;
+        if (x0 == 0) goto B18;
 
     B5:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B13;
+        if (ArmCondition.GE) goto B24;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
@@ -61,11 +61,11 @@ class SelectTeamController
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
-        goto B4;
+        goto B20;
 
-    B13:
+    B24:
         UnresolvedCall();
         if (w0 == 0) goto B16;
         // cmp w2, #1
@@ -228,10 +228,10 @@ class SelectTeamController
 
     public bool get_Interactable()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -249,10 +249,10 @@ class SelectTeamController
 
     public void set_Interactable(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_interactable);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

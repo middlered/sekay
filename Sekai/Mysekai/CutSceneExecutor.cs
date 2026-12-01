@@ -14,10 +14,10 @@ class CutSceneExecutor
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35,15 +35,15 @@ class CutSceneExecutor
 
     public static UniTask DebugPlayAsync(CutScenePresenter presenter)
     {
-        // Async MoveNext: 1064 bytes, 65 blocks, 28 conditional branches.
+        // Async MoveNext: 1020 bytes, 62 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.CutScenePresenter.PlayAsync x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1076 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1032 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -56,16 +56,16 @@ class CutSceneExecutor
         // Async MoveNext: 656 bytes, 21 blocks, 7 conditional branches.
         // Async call: Sekai.Mysekai.CutSceneFactory.FadeAndSetUpAsync x1
         // Generated implementations: 2, 748 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -86,16 +86,16 @@ class CutSceneExecutor
         // Async MoveNext: 656 bytes, 21 blocks, 7 conditional branches.
         // Async call: Sekai.Mysekai.CutSceneFactory.FadeAndSetUpTutorialCutSceneAsync x1
         // Generated implementations: 2, 748 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -126,22 +126,24 @@ class CutSceneExecutor
         if (x0 == 0) goto B49;
         Mysekai.FixtureManager.GetAllFixture(/* … */);
         if (x0 == 0) goto B49;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B65;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B67;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B65:
         UnresolvedCall();
-        goto B10;
+        CallIndirect(x9);
+        if (x0 != 0) goto B11;
+        goto B45;
 
-    B9:
-
-    B10:
-        CallIndirect(x8);
+    B67:
+        CallIndirect(x9);
         if (x0 == 0) goto B45;
+
+    B11:
         goto B13;
 
     B12:
@@ -240,25 +242,25 @@ class CutSceneExecutor
 
     B50:
         UnresolvedCall();
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
 
-    B59:
+    B68:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B63;
+        if (ArmCondition.NE) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B36;
         goto B43;
 
-    B63:
+    B70:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -266,7 +268,7 @@ class CutSceneExecutor
 
     public static UniTask PlayAsync(int[] characterUnitIds, int cutSceneId, Transform startTransform, bool useAlreadyExistCharacter, Camera camera, bool hidePlayer, bool showUI = true, Func<UniTask> onStartFadeInCallBack, Func<UniTask> onEndFadeOutCallback, Action onSkip, bool restoreBGM = true)
     {
-        // Async MoveNext: 2808 bytes, 159 blocks, 63 conditional branches.
+        // Async MoveNext: 2720 bytes, 153 blocks, 57 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.CutSceneExecutor.FadeAndSetUpAsync x1
         // Async call: Sekai.Mysekai.CutScenePresenter.Dispose x1
@@ -278,11 +280,11 @@ class CutSceneExecutor
         // Async call: UnityEngine.GameObject.Find x1
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 2820 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2732 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -297,7 +299,7 @@ class CutSceneExecutor
 
     public static UniTask PlayTutorialCutSceneAsync(int[] characterUnitIds, int tutorialcutSceneId, Transform startTransform, bool useAlreadyExistCharacter, Camera camera, bool showUI = true, Func<UniTask> onEndFadeOutCallback, Func<UniTask> onStartFadeInCallBack, bool hidePlayer = true, float fadeDuration = 0.5, bool restoreBgm = true)
     {
-        // Async MoveNext: 3140 bytes, 183 blocks, 73 conditional branches.
+        // Async MoveNext: 3052 bytes, 177 blocks, 67 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.CutSceneExecutor.FadeAndSetUpTutorialCutSceneAsync x1
@@ -311,11 +313,11 @@ class CutSceneExecutor
         // Async call: UnityEngine.GameObject.Find x1
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Object.op_Equality x2
-        // Generated implementations: 2, 3152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3064 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -342,22 +344,24 @@ class CutSceneExecutor
         if (x0 == 0) goto B49;
         Mysekai.FixtureManager.GetAllFixture(/* … */);
         if (x0 == 0) goto B49;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B65;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B67;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B65:
         UnresolvedCall();
-        goto B10;
+        CallIndirect(x9);
+        if (x0 != 0) goto B11;
+        goto B45;
 
-    B9:
-
-    B10:
-        CallIndirect(x8);
+    B67:
+        CallIndirect(x9);
         if (x0 == 0) goto B45;
+
+    B11:
         goto B13;
 
     B12:
@@ -456,25 +460,25 @@ class CutSceneExecutor
 
     B50:
         UnresolvedCall();
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
 
-    B59:
+    B68:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B63;
+        if (ArmCondition.NE) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B36;
         goto B43;
 
-    B63:
+    B70:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

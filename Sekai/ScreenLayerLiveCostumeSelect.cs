@@ -134,12 +134,12 @@ class ScreenLayerLiveCostumeSelect
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B85;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B114;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B114:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -160,7 +160,7 @@ class ScreenLayerLiveCostumeSelect
         if (w8 == 0) goto B20;
 
     B17:
-        if (x20 != 0) goto B24;
+        if (x20 != 0) goto B115;
         goto B21;
 
     B19:
@@ -168,7 +168,7 @@ class ScreenLayerLiveCostumeSelect
 
     B20:
         UnresolvedCall();
-        if (x20 != 0) goto B24;
+        if (x20 != 0) goto B115;
 
     B21:
         if (w9 != 0) goto B23;
@@ -179,24 +179,24 @@ class ScreenLayerLiveCostumeSelect
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B24:
+    B115:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B90;
-        if (x9 == 0) goto B29;
+        if (x9 == 0) goto B116;
 
     B27:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B30;
         if (ArmCondition.NE) goto B27;
 
-    B29:
+    B116:
         UnresolvedCall();
-        goto B31;
+        goto B117;
 
     B30:
 
-    B31:
-        CallIndirect(x8);
+    B117:
+        CallIndirect(x9);
         if (x0 == 0) goto B51;
 
     B32:
@@ -216,7 +216,7 @@ class ScreenLayerLiveCostumeSelect
     B38:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B52;
-        if (x19 == 0) goto B64;
+        if (x19 == 0) goto B67;
         if (x9 == 0) goto B44;
 
     B42:
@@ -239,7 +239,7 @@ class ScreenLayerLiveCostumeSelect
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B66;
         _ = MasterCostume3DDataModel.Id;
-        if (x21 == 0) goto B67;
+        if (x21 == 0) goto B64;
         UserDataManager.GetCostume3DStatus(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B68;
@@ -413,12 +413,12 @@ class ScreenLayerLiveCostumeSelect
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B85;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B114;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B114:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -439,7 +439,7 @@ class ScreenLayerLiveCostumeSelect
         if (w8 == 0) goto B20;
 
     B17:
-        if (x20 != 0) goto B24;
+        if (x20 != 0) goto B115;
         goto B21;
 
     B19:
@@ -447,7 +447,7 @@ class ScreenLayerLiveCostumeSelect
 
     B20:
         UnresolvedCall();
-        if (x20 != 0) goto B24;
+        if (x20 != 0) goto B115;
 
     B21:
         if (w9 != 0) goto B23;
@@ -458,24 +458,24 @@ class ScreenLayerLiveCostumeSelect
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B24:
+    B115:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B90;
-        if (x9 == 0) goto B29;
+        if (x9 == 0) goto B116;
 
     B27:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B30;
         if (ArmCondition.NE) goto B27;
 
-    B29:
+    B116:
         UnresolvedCall();
-        goto B31;
+        goto B117;
 
     B30:
 
-    B31:
-        CallIndirect(x8);
+    B117:
+        CallIndirect(x9);
         if (x0 == 0) goto B51;
 
     B32:
@@ -495,7 +495,7 @@ class ScreenLayerLiveCostumeSelect
     B38:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B52;
-        if (x19 == 0) goto B64;
+        if (x19 == 0) goto B67;
         if (x9 == 0) goto B44;
 
     B42:
@@ -518,7 +518,7 @@ class ScreenLayerLiveCostumeSelect
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B66;
         _ = MasterCostume3DDataModel.Id;
-        if (x21 == 0) goto B67;
+        if (x21 == 0) goto B64;
         UserDataManager.GetCostume3DStatus(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B68;
@@ -739,40 +739,28 @@ class ScreenLayerLiveCostumeSelect
 
     B2:
         // cmp w8, #2
-        if (ArmCondition.HI) goto B7;
+        if (ArmCondition.HI) goto B9;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B8;
-
-    B4:
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B9;
-        if (w8 != 0) goto B13;
-        goto B10;
-
-    B7:
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B4;
-
-    B8:
-        goto B10;
+        goto B15;
 
     B9:
 
-    B10:
+    B15:
+        // cmp w8, #3
+        if (ArmCondition.HS) goto B13;
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B12;
         TailCall(Sekai.UI.CostumeSelectView.CreateListView);
-
-    B12:
-        UnresolvedCall();
 
     B13:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
         UnresolvedCall();
+        UnresolvedCall();
+
+    B12:
         UnresolvedCall();
     }
 
@@ -813,7 +801,7 @@ class ScreenLayerLiveCostumeSelect
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B15;
+        if (x22 == 0) goto B15;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B14:
@@ -838,13 +826,13 @@ class ScreenLayerLiveCostumeSelect
         if (w20 == 0) goto B12;
         if (x8 == 0) goto B37;
         // cmp w9, #0
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B8:
+    B40:
         UnresolvedCall();
-        if (w8 == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
@@ -854,10 +842,12 @@ class ScreenLayerLiveCostumeSelect
         if (x0 == 0) goto B37;
         _ = CostumeSelectCell.ViewData.SelectedColorIndex;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        if (w9 == 0) goto B45;
         // cmp w9, #1
-        if (ArmCondition.EQ) goto B29;
-        if (w9 == 0) goto B30;
-        goto B25;
+        if (ArmCondition.NE) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
+        goto B31;
 
     B17:
         if (x8 == 0) goto B37;
@@ -865,7 +855,7 @@ class ScreenLayerLiveCostumeSelect
         _ = CostumeSelectCell.ViewData.SelectedColorIndex;
         goto B23;
 
-    B20:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -889,9 +879,7 @@ class ScreenLayerLiveCostumeSelect
         UI.CostumeSelectViewUseCase.SetSelectedBodyColor(/* … */);
         goto B33;
 
-    B29:
-
-    B30:
+    B45:
         // cmp w8, #1
         if (ArmCondition.NE) goto B26;
 
@@ -912,26 +900,15 @@ class ScreenLayerLiveCostumeSelect
 
     private CostumeSelectCell.ViewData GetCostumeSelectCell(ScreenLayerLiveCostumeSelect.CostumePage page, int id)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w21, #2
-        if (ArmCondition.EQ) goto B7;
-        // cmp w21, #1
-        if (ArmCondition.EQ) goto B6;
-        if (w21 != 0) goto B53;
-        goto B8;
-
-    B6:
-        goto B8;
-
-    B7:
-
-    B8:
+    B64:
+        // cmp w21, #3
+        if (ArmCondition.HS) goto B66;
         if (x20 == 0) goto B51;
         if (x9 == 0) goto B13;
 
@@ -967,7 +944,7 @@ class ScreenLayerLiveCostumeSelect
     B23:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B36;
-        if (x20 == 0) goto B48;
+        if (x20 == 0) goto B47;
         if (x9 == 0) goto B29;
 
     B27:
@@ -984,7 +961,7 @@ class ScreenLayerLiveCostumeSelect
     B31:
         CallIndirect(x8);
         if (x0 == 0) goto B49;
-        if (x0 == 0) goto B47;
+        if (x0 == 0) goto B48;
         _ = MasterCostume3DDataModel.Id;
         // cmp w0, w19
         if (ArmCondition.NE) goto B16;
@@ -1012,7 +989,7 @@ class ScreenLayerLiveCostumeSelect
         CallIndirect(x8);
 
     B44:
-        if (x19 != 0) goto B52;
+        if (x19 != 0) goto B67;
         return Result();
 
     B46:
@@ -1032,34 +1009,34 @@ class ScreenLayerLiveCostumeSelect
 
     B50:
 
-    B51:
-        UnresolvedCall();
-
-    B52:
-        UnresolvedCall();
-
-    B53:
+    B66:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
-        goto B59;
 
-    B59:
+    B51:
+        UnresolvedCall();
+
+    B67:
+        UnresolvedCall();
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+
+    B68:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B63;
+        if (ArmCondition.NE) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B37;
         goto B44;
 
-    B63:
+    B70:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1067,10 +1044,10 @@ class ScreenLayerLiveCostumeSelect
 
     public bool GetIgnoreFixCostumeAPI()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1125,20 +1102,11 @@ class ScreenLayerLiveCostumeSelect
 
     private IEnumerable<CostumeSelectCell.ViewData> GetViewDataList(ScreenLayerLiveCostumeSelect.CostumePage page)
     {
-        // cmp w1, #2
-        if (ArmCondition.EQ) goto B4;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B5;
-        if (w1 != 0) goto B6;
+        // cmp w1, #3
+        if (ArmCondition.HS) goto B8;
         return Result();
 
-    B4:
-        return Result();
-
-    B5:
-        return Result();
-
-    B6:
+    B8:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
@@ -1178,33 +1146,33 @@ class ScreenLayerLiveCostumeSelect
 
     B2:
         if (x8 == 0) goto B28;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
         ScreenLayerLiveCostumeSelect.GetMVOnlyCharacterCostume3D(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B9;
-        if (w9 == 0) goto B9;
-        if (w8 == 0) goto B9;
+        if (x8 == 0) goto B31;
+        if (w9 == 0) goto B31;
+        if (w8 != 0) goto B7;
+
+    B31:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B28;
+        if (x0 == 0) goto B28;
+        UserDataManager.GetCharacterCostume3D(/* … */);
+        goto B37;
+
+    B34:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B28;
+        if (x0 == 0) goto B28;
+        UserDataManager.GetCharacterCostume3D(/* … */);
+
+    B37:
+        UnresolvedCall();
+
+    B7:
         if (x8 == 0) goto B16;
-
-    B8:
         TailCall(Sekai.ScreenLayerLiveCostumeSelect.SetSelectingCostume);
-
-    B9:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B28;
-        if (x0 == 0) goto B28;
-        UserDataManager.GetCharacterCostume3D(/* … */);
-        UnresolvedCall();
-        if (x8 != 0) goto B8;
-        goto B16;
-
-    B13:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B28;
-        if (x0 == 0) goto B28;
-        UserDataManager.GetCharacterCostume3D(/* … */);
-        UnresolvedCall();
-        if (x8 != 0) goto B8;
 
     B16:
         if (x8 == 0) goto B24;
@@ -1267,12 +1235,12 @@ class ScreenLayerLiveCostumeSelect
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B115;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B115:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1332,12 +1300,12 @@ class ScreenLayerLiveCostumeSelect
     B36:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B61;
-        if ((w9 & (1UL << 0)) != 0) goto B40;
+        if ((w9 & (1UL << 0)) != 0) goto B116;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B41;
         goto B42;
 
-    B40:
+    B116:
         if ((w9 & (1UL << 0)) != 0) goto B42;
 
     B41:
@@ -1524,23 +1492,23 @@ class ScreenLayerLiveCostumeSelect
     B5:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B44;
-        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B45;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
     B9:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B44;
-        if (x9 == 0) goto B13;
+        if (x9 == 0) goto B45;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B13;
+        if (ArmCondition.LO) goto B45;
         // cmp x9, x8
         if (ArmCondition.EQ) goto B20;
 
-    B13:
-        if (w8 == 0) goto B36;
+    B45:
+        if (w9 == 0) goto B48;
 
-    B14:
+    B46:
         CostumeUtility.IsChangeableUnit(/* … */);
         if (w8 == 0) goto B37;
 
@@ -1595,9 +1563,9 @@ class ScreenLayerLiveCostumeSelect
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B44;
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B46;
 
-    B36:
+    B48:
         UnresolvedCall();
         CostumeUtility.IsChangeableUnit(/* … */);
         if (w8 != 0) goto B15;
@@ -1651,17 +1619,18 @@ class ScreenLayerLiveCostumeSelect
         _ = CostumeSelectCell.ViewData.IsSelectable;
         if ((w0 & (1UL << 0)) == 0) goto B8;
         if (x1 == 0) goto B51;
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         TailCall(Sekai.ScreenLayerLiveCostumeSelect.ShowColorSelectBalloon);
 
     B8:
         TailCall(Sekai.ScreenLayerLiveCostumeSelect.ShowReleaseConditions);
 
-    B9:
-        // cmp w9, #1
-        if (ArmCondition.EQ) goto B12;
-        if (w9 == 0) goto B13;
-        goto B14;
+    B6:
+        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
+        goto B13;
 
     B12:
 
@@ -1706,7 +1675,7 @@ class ScreenLayerLiveCostumeSelect
 
     B30:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B34;
+        if (x0 != 0) goto B55;
         goto B51;
 
     B32:
@@ -1719,21 +1688,14 @@ class ScreenLayerLiveCostumeSelect
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B51;
 
-    B34:
+    B55:
         ScreenManager.Show2ButtonDialog<object>(/* … */);
-        if (w8 != 0) goto B36;
+        if (w8 == 0) goto B58;
 
-    B35:
-        UnresolvedCall();
-
-    B36:
+    B56:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B48;
-        if (x8 == 0) goto B51;
-        if (x0 == 0) goto B51;
-        _ = MasterCostume3DDataModel.Id;
-        if (x21 == 0) goto B51;
-        TailCall(Sekai.CostumeHairConfirmDialog.Setup);
+        if (w0 != 0) goto B59;
+        goto B48;
 
     B41:
         // cmp w8, #1
@@ -1752,15 +1714,26 @@ class ScreenLayerLiveCostumeSelect
         if (x0 == 0) goto B51;
         TailCall(Sekai.UI.CostumeSelectInfoView.Setup);
 
-    B48:
-        return;
-
     B49:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         ScreenLayerLiveCostumeSelect.ShowConfirmDialog(/* … */);
-        if (w8 != 0) goto B36;
-        goto B35;
+        if (w8 != 0) goto B56;
+
+    B58:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B48;
+
+    B59:
+        if (x8 == 0) goto B51;
+        if (x0 == 0) goto B51;
+        _ = MasterCostume3DDataModel.Id;
+        if (x21 == 0) goto B51;
+        TailCall(Sekai.CostumeHairConfirmDialog.Setup);
+
+    B48:
+        return;
 
     B51:
         UnresolvedCall();
@@ -1768,11 +1741,11 @@ class ScreenLayerLiveCostumeSelect
 
     private void OnClickBackButtonForColorSelect(bool isWaitExitAnimation)
     {
-        if (w8 == 0) goto B2;
+        if (w8 == 0) goto B7;
         TailCall(Sekai.ScreenLayerLiveCostumeSelect.RefreshList);
 
-    B2:
-        if (x0 == 0) goto B4;
+    B7:
+        if (x8 == 0) goto B4;
         UI.CostumeSelectViewUseCase.ResetSelectedColor(/* … */);
         TailCall(Sekai.ScreenLayerLiveCostumeSelect.RefreshList);
 
@@ -1785,17 +1758,15 @@ class ScreenLayerLiveCostumeSelect
         if (x1 == 0) goto B15;
         _ = CostumeSelectCell.ViewData.IsSelectable;
         if ((w0 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
-        TailCall(Sekai.ScreenLayerLiveCostumeSelect.ShowColorSelectBalloon);
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B3;
+        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        goto B9;
 
     B4:
         TailCall(Sekai.ScreenLayerLiveCostumeSelect.ShowReleaseConditions);
-
-    B5:
-        // cmp w9, #1
-        if (ArmCondition.EQ) goto B8;
-        if (w9 == 0) goto B9;
-        goto B10;
 
     B8:
 
@@ -1813,6 +1784,8 @@ class ScreenLayerLiveCostumeSelect
         UIParts3DCharacterViewer.ChangeCostumeParts(/* … */);
         if (x0 == 0) goto B15;
         UI.CostumeSelectView.RefreshScroller(/* … */);
+
+    B3:
         TailCall(Sekai.ScreenLayerLiveCostumeSelect.ShowColorSelectBalloon);
 
     B15:
@@ -1822,12 +1795,7 @@ class ScreenLayerLiveCostumeSelect
     private void OnClickColorItem(CostumeSelectColorCell.ViewData viewData)
     {
         if (x1 == 0) goto B14;
-        if (w8 == 0) goto B3;
-
-    B2:
-        return;
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         if (x8 == 0) goto B14;
         CallIndirect(x9);
         if ((w0 & (1UL << 0)) == 0) goto B9;
@@ -1837,8 +1805,10 @@ class ScreenLayerLiveCostumeSelect
         if (x0 == 0) goto B14;
         UI.CostumeSelectViewUseCase.SetSelectedAccessoryColor(/* … */);
         ScreenLayerLiveCostumeSelect.UpdateSelectedCostumeInfo(/* … */);
-        if (w21 != 0) goto B13;
-        goto B2;
+        if ((w21 & (1UL << 0)) == 0) goto B13;
+
+    B2:
+        return;
 
     B9:
         if (x8 == 0) goto B14;
@@ -1849,7 +1819,7 @@ class ScreenLayerLiveCostumeSelect
         if (x0 == 0) goto B14;
         UI.CostumeSelectViewUseCase.SetSelectedBodyColor(/* … */);
         ScreenLayerLiveCostumeSelect.UpdateSelectedCostumeInfo(/* … */);
-        if (w21 == 0) goto B2;
+        if ((w21 & (1UL << 0)) != 0) goto B2;
 
     B13:
         TailCall(Sekai.ScreenLayerLiveCostumeSelect.RefreshModel);
@@ -1874,7 +1844,8 @@ class ScreenLayerLiveCostumeSelect
         // cmp w10, #2
         if (x8 == 0) goto B24;
         if (x8 == 0) goto B23;
-        if (w8 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         MVOnlyDeckCacheData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B25;
         if (x9 == 0) goto B25;
@@ -1946,7 +1917,7 @@ class ScreenLayerLiveCostumeSelect
         _ = CostumeSelectCell.ViewData.IsSelectable;
         if ((w0 & (1UL << 0)) == 0) goto B8;
         if (x1 == 0) goto B27;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B7:
         return;
@@ -2050,13 +2021,13 @@ class ScreenLayerLiveCostumeSelect
 
     protected override void OnExited()
     {
-        // Async MoveNext: 876 bytes, 50 blocks, 22 conditional branches.
+        // Async MoveNext: 840 bytes, 47 blocks, 19 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 888 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 852 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -2209,76 +2180,76 @@ class ScreenLayerLiveCostumeSelect
     B2:
         if (x0 == 0) goto B33;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B5:
+    B35:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B33;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B37;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B38;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B37:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B13;
+        CallIndirect(x9);
+        if (x0 != 0) goto B39;
         goto B33;
 
-    B12:
-        CallIndirect(x8);
+    B38:
+        CallIndirect(x9);
         if (x0 == 0) goto B33;
 
-    B13:
+    B39:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
     B15:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B33;
-        if (x9 == 0) goto B20;
+        if (x9 == 0) goto B41;
 
     B18:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.EQ) goto B42;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B41:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B23;
+        CallIndirect(x9);
+        if (x0 != 0) goto B43;
         goto B33;
 
-    B22:
-        CallIndirect(x8);
+    B42:
+        CallIndirect(x9);
         if (x0 == 0) goto B33;
 
-    B23:
+    B43:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
     B25:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B33;
-        if (x9 == 0) goto B30;
+        if (x9 == 0) goto B45;
 
     B28:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B31;
         if (ArmCondition.NE) goto B28;
 
-    B30:
+    B45:
         UnresolvedCall();
-        goto B32;
+        goto B46;
 
     B31:
 
-    B32:
+    B46:
         TailJumpIndirect(x3);
 
     B33:
@@ -2429,9 +2400,9 @@ class ScreenLayerLiveCostumeSelect
     {
         ScreenLayerLiveCostumeSelect.SetSelectingCostume(/* … */);
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B10;
-        // cmp w20, #1
         if (ArmCondition.EQ) goto B17;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B10;
         if (w20 != 0) goto B26;
         if (x8 == 0) goto B29;
         if (x8 == 0) goto B28;
@@ -2452,6 +2423,7 @@ class ScreenLayerLiveCostumeSelect
         if (x0 == 0) goto B29;
         CostumeSelectSortOrder.SortCostumes(/* … */);
         UnresolvedCall();
+        ScreenLayerLiveCostumeSelect.CreateAccessoryCostumeColorData(/* … */);
         if (x8 == 0) goto B29;
         goto B24;
 
@@ -2463,7 +2435,6 @@ class ScreenLayerLiveCostumeSelect
         if (x0 == 0) goto B29;
         CostumeSelectSortOrder.SortCostumes(/* … */);
         UnresolvedCall();
-        ScreenLayerLiveCostumeSelect.CreateAccessoryCostumeColorData(/* … */);
         if (x8 == 0) goto B29;
 
     B24:
@@ -2498,9 +2469,9 @@ class ScreenLayerLiveCostumeSelect
 
     B2:
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B9;
-        // cmp w20, #1
         if (ArmCondition.EQ) goto B13;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B9;
         if (w20 != 0) goto B17;
         if (x9 == 0) goto B29;
         if (x8 == 0) goto B29;
@@ -2514,15 +2485,15 @@ class ScreenLayerLiveCostumeSelect
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         CostumeSelectSortOrder.SortCostumes(/* … */);
-        TailCall(Unresolved);
+        UnresolvedCall();
+        TailCall(Sekai.ScreenLayerLiveCostumeSelect.CreateAccessoryCostumeColorData);
 
     B13:
         if (x9 == 0) goto B29;
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         CostumeSelectSortOrder.SortCostumes(/* … */);
-        UnresolvedCall();
-        TailCall(Sekai.ScreenLayerLiveCostumeSelect.CreateAccessoryCostumeColorData);
+        TailCall(Unresolved);
 
     B17:
         UnresolvedCall();
@@ -2652,26 +2623,15 @@ class ScreenLayerLiveCostumeSelect
 
     private void SelectingDownAll(ScreenLayerLiveCostumeSelect.CostumePage page, bool isRefresh = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w21, #2
-        if (ArmCondition.EQ) goto B7;
-        // cmp w21, #1
-        if (ArmCondition.EQ) goto B6;
-        if (w21 != 0) goto B54;
-        goto B8;
-
-    B6:
-        goto B8;
-
-    B7:
-
-    B8:
+    B63:
+        // cmp w21, #3
+        if (ArmCondition.HS) goto B66;
         if (x21 == 0) goto B52;
         if (x9 == 0) goto B13;
 
@@ -2728,7 +2688,7 @@ class ScreenLayerLiveCostumeSelect
     B32:
         CallIndirect(x8);
         if (x0 == 0) goto B49;
-        if (w8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         goto B17;
 
     B35:
@@ -2752,7 +2712,7 @@ class ScreenLayerLiveCostumeSelect
         CallIndirect(x8);
 
     B43:
-        if (x21 != 0) goto B53;
+        if (x21 != 0) goto B67;
         if ((w20 & (1UL << 0)) == 0) goto B47;
         if (x0 == 0) goto B52;
         UI.CostumeSelectView.RefreshScroller(/* … */);
@@ -2776,29 +2736,29 @@ class ScreenLayerLiveCostumeSelect
     B52:
         UnresolvedCall();
 
-    B53:
-        UnresolvedCall();
-
-    B54:
+    B66:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
 
-    B58:
+    B67:
+        UnresolvedCall();
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+
+    B68:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B62;
+        if (ArmCondition.NE) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B36;
         goto B43;
 
-    B62:
+    B70:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2806,14 +2766,16 @@ class ScreenLayerLiveCostumeSelect
 
     private void SetCachedTryOnColorIndex(Nullable<int> nullableIndex)
     {
-        // cmp w9, #1
-        if (ArmCondition.EQ) goto B3;
-        if (w9 == 0) goto B4;
-        return;
+        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
+        goto B9;
 
-    B3:
+    B8:
 
-    B4:
+    B9:
+
+    B2:
         return;
     }
 
@@ -2884,12 +2846,12 @@ class ScreenLayerLiveCostumeSelect
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B199;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B199:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -2906,21 +2868,19 @@ class ScreenLayerLiveCostumeSelect
 
     B17:
         if (x8 == 0) goto B162;
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         ScreenLayerLiveCostumeSelect.GetMVOnlyCharacterCostume3D(/* … */);
-        UnresolvedCall();
-        if (x27 != 0) goto B24;
-        goto B162;
+        goto B203;
 
     B21:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B162;
         if (x0 == 0) goto B162;
         UserDataManager.GetCharacterCostume3D(/* … */);
+
+    B203:
         UnresolvedCall();
         if (x27 == 0) goto B162;
-
-    B24:
         UnresolvedCall();
         CallConstructor<MasterCostume3DDataModel>(/* … */);
         UnresolvedCall();
@@ -2942,12 +2902,12 @@ class ScreenLayerLiveCostumeSelect
     B31:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B97;
-        if ((w9 & (1UL << 0)) != 0) goto B35;
+        if ((w9 & (1UL << 0)) != 0) goto B204;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B36;
         goto B37;
 
-    B35:
+    B204:
         if ((w9 & (1UL << 0)) != 0) goto B37;
 
     B36:
@@ -2979,12 +2939,12 @@ class ScreenLayerLiveCostumeSelect
     B47:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B97;
-        if ((w9 & (1UL << 0)) != 0) goto B51;
+        if ((w9 & (1UL << 0)) != 0) goto B205;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B52;
         goto B53;
 
-    B51:
+    B205:
         if ((w9 & (1UL << 0)) != 0) goto B53;
 
     B52:
@@ -3064,12 +3024,12 @@ class ScreenLayerLiveCostumeSelect
     B84:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B97;
-        if ((w9 & (1UL << 0)) != 0) goto B88;
+        if ((w9 & (1UL << 0)) != 0) goto B206;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B89;
         goto B90;
 
-    B88:
+    B206:
         if ((w9 & (1UL << 0)) != 0) goto B90;
 
     B89:
@@ -3172,12 +3132,12 @@ class ScreenLayerLiveCostumeSelect
     B130:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B97;
-        if ((w9 & (1UL << 0)) != 0) goto B134;
+        if ((w9 & (1UL << 0)) != 0) goto B207;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B135;
         goto B136;
 
-    B134:
+    B207:
         if ((w9 & (1UL << 0)) != 0) goto B136;
 
     B135:
@@ -3186,11 +3146,11 @@ class ScreenLayerLiveCostumeSelect
     B136:
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 == 0) goto B153;
-        if (x0 == 0) goto B154;
+        if (x24 == 0) goto B154;
+        if (x0 == 0) goto B155;
         _ = MasterCostume3DDataModel.Costume3dGroupId;
         if (x8 == 0) goto B152;
-        if (x0 == 0) goto B155;
+        if (x0 == 0) goto B153;
         _ = CostumeSelectCell.ViewData.SelectedColor;
         if (x0 == 0) goto B151;
         if (x0 == 0) goto B156;
@@ -3199,11 +3159,11 @@ class ScreenLayerLiveCostumeSelect
         if (ArmCondition.NE) goto B129;
         if (x0 == 0) goto B159;
         _ = MasterCostume3DDataModel.ColorId;
-        if (x8 == 0) goto B160;
-        if (x0 == 0) goto B157;
-        _ = CostumeSelectCell.ViewData.SelectedColor;
-        if (x0 == 0) goto B161;
+        if (x8 == 0) goto B161;
         if (x0 == 0) goto B158;
+        _ = CostumeSelectCell.ViewData.SelectedColor;
+        if (x0 == 0) goto B160;
+        if (x0 == 0) goto B157;
         _ = MasterCostume3DDataModel.ColorId;
         // cmp w21, w0
         if (ArmCondition.NE) goto B130;
@@ -3325,7 +3285,7 @@ class ScreenLayerLiveCostumeSelect
 
     private void SetCompatibleIds()
     {
-        // Generated implementations: 4, 312 bytes total.
+        // Generated implementations: 4, 304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -3363,12 +3323,12 @@ class ScreenLayerLiveCostumeSelect
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B45;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B86;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B86:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -3421,12 +3381,12 @@ class ScreenLayerLiveCostumeSelect
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B47;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B87;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
         goto B34;
 
-    B32:
+    B87:
         if ((w9 & (1UL << 0)) != 0) goto B34;
 
     B33:
@@ -3577,12 +3537,12 @@ class ScreenLayerLiveCostumeSelect
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -3662,12 +3622,12 @@ class ScreenLayerLiveCostumeSelect
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -3742,12 +3702,12 @@ class ScreenLayerLiveCostumeSelect
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -3851,26 +3811,15 @@ class ScreenLayerLiveCostumeSelect
 
     private void SettingDownAll(ScreenLayerLiveCostumeSelect.CostumePage page, bool isRefresh = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w21, #2
-        if (ArmCondition.EQ) goto B7;
-        // cmp w21, #1
-        if (ArmCondition.EQ) goto B6;
-        if (w21 != 0) goto B54;
-        goto B8;
-
-    B6:
-        goto B8;
-
-    B7:
-
-    B8:
+    B63:
+        // cmp w21, #3
+        if (ArmCondition.HS) goto B66;
         if (x21 == 0) goto B52;
         if (x9 == 0) goto B13;
 
@@ -3927,7 +3876,7 @@ class ScreenLayerLiveCostumeSelect
     B32:
         CallIndirect(x8);
         if (x0 == 0) goto B49;
-        if (w8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         goto B17;
 
     B35:
@@ -3951,7 +3900,7 @@ class ScreenLayerLiveCostumeSelect
         CallIndirect(x8);
 
     B43:
-        if (x21 != 0) goto B53;
+        if (x21 != 0) goto B67;
         if ((w20 & (1UL << 0)) == 0) goto B47;
         if (x0 == 0) goto B52;
         UI.CostumeSelectView.RefreshScroller(/* … */);
@@ -3975,29 +3924,29 @@ class ScreenLayerLiveCostumeSelect
     B52:
         UnresolvedCall();
 
-    B53:
-        UnresolvedCall();
-
-    B54:
+    B66:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        goto B58;
-        goto B58;
-        goto B58;
-        goto B58;
 
-    B58:
+    B67:
+        UnresolvedCall();
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+
+    B68:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B62;
+        if (ArmCondition.NE) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B36;
         goto B43;
 
-    B62:
+    B70:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4005,7 +3954,7 @@ class ScreenLayerLiveCostumeSelect
 
     private void Setup(MasterGameCharacter master, UnitType unitType)
     {
-        // Generated implementations: 1, 52 bytes total.
+        // Generated implementations: 1, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -4131,8 +4080,8 @@ class ScreenLayerLiveCostumeSelect
 
     private void SortBodyCostume(CostumeSelectSortDropdown.CostumeSortKey sortKey, SortOrderBy sortOrder)
     {
+        if (x9 == 0) goto B3;
         if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
         CostumeSelectSortOrder.SortCostumes(/* … */);
         UnresolvedCall();
         TailCall(Sekai.ScreenLayerLiveCostumeSelect.CreateBodyCostumeColorData);
@@ -4154,8 +4103,8 @@ class ScreenLayerLiveCostumeSelect
 
     private void SortHeadCostume(CostumeSelectSortDropdown.CostumeSortKey sortKey, SortOrderBy sortOrder)
     {
+        if (x9 == 0) goto B3;
         if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
         CostumeSelectSortOrder.SortCostumes(/* … */);
         UnresolvedCall();
         TailCall(Sekai.ScreenLayerLiveCostumeSelect.CreateAccessoryCostumeColorData);
@@ -4168,10 +4117,10 @@ class ScreenLayerLiveCostumeSelect
     {
         ScreenLayerLiveCostumeSelect.SetSelectingCostume(/* … */);
         ScreenLayerLiveCostumeSelect.RefreshItemCostumeList(/* … */);
+        if (w8 == 0) goto B3;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B3;
-        if (w8 == 0) goto B4;
-        goto B5;
+        if (ArmCondition.NE) goto B5;
+        goto B4;
 
     B3:
 
@@ -4285,12 +4234,12 @@ class ScreenLayerLiveCostumeSelect
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B77:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -4299,12 +4248,12 @@ class ScreenLayerLiveCostumeSelect
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B78:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -4327,12 +4276,12 @@ class ScreenLayerLiveCostumeSelect
     B20:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B33;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B79;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B79:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -4341,12 +4290,12 @@ class ScreenLayerLiveCostumeSelect
     B26:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B80:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -4369,12 +4318,12 @@ class ScreenLayerLiveCostumeSelect
     B36:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B49;
-        if ((w9 & (1UL << 0)) != 0) goto B40;
+        if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B41;
         goto B42;
 
-    B40:
+    B81:
         if ((w9 & (1UL << 0)) != 0) goto B42;
 
     B41:
@@ -4383,12 +4332,12 @@ class ScreenLayerLiveCostumeSelect
     B42:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B45;
+        if ((w9 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B46;
         goto B47;
 
-    B45:
+    B82:
         if ((w9 & (1UL << 0)) != 0) goto B47;
 
     B46:
@@ -4520,11 +4469,11 @@ class ScreenLayerLiveCostumeSelect
 
     private void UpdateTryOnBackGround()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #1
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

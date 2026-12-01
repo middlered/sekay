@@ -29,12 +29,12 @@ class UIPartsCommonEventBonusValue
         UnresolvedCall();
 
     B2:
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B6;
         goto B7;
 
-    B5:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B7;
 
     B6:
@@ -43,8 +43,8 @@ class UIPartsCommonEventBonusValue
     B7:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B19;
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
 
     B9:
         if (w8 == 0) goto B21;
@@ -72,9 +72,9 @@ class UIPartsCommonEventBonusValue
         if (ArmCondition.NE) goto B24;
         return;
 
-    B19:
+    B28:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
 
     B20:
         UnresolvedCall();

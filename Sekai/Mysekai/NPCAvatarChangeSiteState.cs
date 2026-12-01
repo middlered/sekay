@@ -37,7 +37,7 @@ class NPCAvatarChangeSiteState
 
     private UniTask ChangeSiteSetupAsync()
     {
-        // Async MoveNext: 4584 bytes, 283 blocks, 117 conditional branches.
+        // Async MoveNext: 4484 bytes, 285 blocks, 119 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.AvatarDataStore.FindPlayer x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
@@ -48,11 +48,11 @@ class NPCAvatarChangeSiteState
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TargetMoveSiteType x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x5
-        // Generated implementations: 2, 4596 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4496 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -62,13 +62,13 @@ class NPCAvatarChangeSiteState
 
     private UniTask DelayOpenDoorAsync(HouseView homeObjView, CancellationToken ct)
     {
-        // Async MoveNext: 1008 bytes, 60 blocks, 27 conditional branches.
+        // Async MoveNext: 964 bytes, 57 blocks, 24 conditional branches.
         // Async call: Sekai.Mysekai.HouseView.PlayAnimationAsync x1
-        // Generated implementations: 2, 1020 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 976 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -79,7 +79,7 @@ class NPCAvatarChangeSiteState
 
     private UniTask FloorEnter(CancellationToken ct)
     {
-        // Async MoveNext: 8280 bytes, 534 blocks, 224 conditional branches.
+        // Async MoveNext: 7976 bytes, 519 blocks, 210 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
@@ -101,11 +101,11 @@ class NPCAvatarChangeSiteState
         // Async call: Sekai.SoundManager.PlaySE x1
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 8292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 7988 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -116,7 +116,7 @@ class NPCAvatarChangeSiteState
 
     private UniTask FloorExit(CancellationToken ct)
     {
-        // Async MoveNext: 2504 bytes, 176 blocks, 68 conditional branches.
+        // Async MoveNext: 2436 bytes, 171 blocks, 63 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
@@ -133,11 +133,11 @@ class NPCAvatarChangeSiteState
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x2
         // Async call: Sekai.SoundManager.PlaySE x1
         // Async call: UnityEngine.Transform.get_forward x1
-        // Generated implementations: 2, 2516 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2448 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -171,7 +171,7 @@ class NPCAvatarChangeSiteState
 
     private UniTask HomeSiteEnter(CancellationToken ct)
     {
-        // Async MoveNext: 5444 bytes, 334 blocks, 140 conditional branches.
+        // Async MoveNext: 5232 bytes, 323 blocks, 130 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
@@ -188,11 +188,11 @@ class NPCAvatarChangeSiteState
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TargetMoveSiteType x2
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 5456 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 5244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -203,7 +203,7 @@ class NPCAvatarChangeSiteState
 
     private UniTask HomeSiteExit(CancellationToken ct)
     {
-        // Async MoveNext: 2364 bytes, 146 blocks, 59 conditional branches.
+        // Async MoveNext: 2300 bytes, 142 blocks, 55 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
@@ -215,11 +215,11 @@ class NPCAvatarChangeSiteState
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_CurrentSiteType x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_Position x1
         // Async call: UnityEngine.Transform.get_forward x1
-        // Generated implementations: 2, 2376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2312 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -247,10 +247,10 @@ class NPCAvatarChangeSiteState
     protected override void OnEnter()
     {
         Extensions.CancellationTokenSourceExtensions.SafeCreate(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -282,15 +282,15 @@ class NPCAvatarChangeSiteState
 
     private UniTask OnEntrySite()
     {
-        // Async MoveNext: 1216 bytes, 77 blocks, 33 conditional branches.
+        // Async MoveNext: 1156 bytes, 74 blocks, 30 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ResetFacial x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_CurrentStateType x1
-        // Generated implementations: 2, 1228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -305,18 +305,18 @@ class NPCAvatarChangeSiteState
 
     private UniTask PlayKnockDoorSE(CancellationToken ct)
     {
-        // Async MoveNext: 1244 bytes, 71 blocks, 29 conditional branches.
+        // Async MoveNext: 1200 bytes, 68 blocks, 26 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.SoundManager.GetPlayback x1
         // Async call: Sekai.SoundManager.PlaySE x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1380 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1336 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -326,14 +326,14 @@ class NPCAvatarChangeSiteState
 
     private UniTask ShowAfterOneFrame()
     {
-        // Async MoveNext: 1036 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 980 bytes, 63 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetTransparencyEnabled x1
-        // Generated implementations: 2, 1048 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 992 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -343,7 +343,7 @@ class NPCAvatarChangeSiteState
 
     private UniTask ShowTweet()
     {
-        // Async MoveNext: 3824 bytes, 246 blocks, 95 conditional branches.
+        // Async MoveNext: 3760 bytes, 241 blocks, 90 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
@@ -372,11 +372,11 @@ class NPCAvatarChangeSiteState
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Transform.get_position x2
-        // Generated implementations: 4, 3984 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3916 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -386,14 +386,14 @@ class NPCAvatarChangeSiteState
 
     private UniTask WaitForNotMoveModeEnd(CancellationToken ct)
     {
-        // Async MoveNext: 1044 bytes, 57 blocks, 26 conditional branches.
+        // Async MoveNext: 1000 bytes, 54 blocks, 23 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1056 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1012 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -404,18 +404,18 @@ class NPCAvatarChangeSiteState
 
     private UniTask WaitForOtherNPCLeaveDoor(CancellationToken ct)
     {
-        // Async MoveNext: 1292 bytes, 67 blocks, 28 conditional branches.
+        // Async MoveNext: 1248 bytes, 64 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 1792 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 1724 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -426,18 +426,18 @@ class NPCAvatarChangeSiteState
 
     private UniTask WaitForPlayerLeaveDoor(CancellationToken ct)
     {
-        // Async MoveNext: 1388 bytes, 79 blocks, 33 conditional branches.
+        // Async MoveNext: 1344 bytes, 76 blocks, 30 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindPlayer x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1636 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1568 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

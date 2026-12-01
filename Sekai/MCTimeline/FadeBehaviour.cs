@@ -10,10 +10,10 @@ class FadeBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -28,7 +28,7 @@ class FadeBehaviour
         UnityEngine.Playables.PlayableExtensions.GetDuration<__Il2CppFullySharedGenericStructType>(/* … */);
         // fcmp d3, d5
         if (ArmCondition.HI) goto B6;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         if (x0 == 0) goto B7;
         CallIndirect(x9);
 

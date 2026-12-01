@@ -74,14 +74,14 @@ class FixtureIdleAnimationItem
 
     B19:
         CallIndirect(x8);
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B55;
         // cmp w10, w9
         if (ArmCondition.LO) goto B36;
         // cmp x8, x1
         if (ArmCondition.NE) goto B36;
 
-    B22:
-        if (w8 != 0) goto B24;
+    B55:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
     B24:
@@ -94,22 +94,22 @@ class FixtureIdleAnimationItem
         UnresolvedCall();
         if (x0 == 0) goto B34;
 
-    B27:
-        if (x9 == 0) goto B31;
+    B56:
+        if (x9 == 0) goto B57;
 
     B29:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B32;
         if (ArmCondition.NE) goto B29;
 
-    B31:
+    B57:
         UnresolvedCall();
-        goto B33;
+        goto B58;
 
     B32:
 
-    B33:
-        CallIndirect(x8);
+    B58:
+        CallIndirect(x9);
 
     B34:
         if (x19 != 0) goto B42;
@@ -137,25 +137,25 @@ class FixtureIdleAnimationItem
 
     B42:
         UnresolvedCall();
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
-        goto B50;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
 
-    B50:
+    B59:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B54;
+        if (ArmCondition.NE) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B27;
+        if (x0 != 0) goto B56;
         goto B34;
 
-    B54:
+    B61:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

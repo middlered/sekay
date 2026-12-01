@@ -10,7 +10,7 @@ class CollectionGachaResaleShopFilterDialog
 
     public void Setup(CollectionGachaResaleShopSortFilterConfig setting, Action<CollectionGachaResaleShopSortFilterConfig> onClickOK)
     {
-        // Generated implementations: 3, 504 bytes total.
+        // Generated implementations: 3, 500 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -41,15 +41,15 @@ class CollectionGachaResaleShopFilterDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         MasterDataManager.GetMasterGameCharacterMap(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B9:
-        if (x22 != 0) goto B13;
-        if (w9 != 0) goto B12;
+    B17:
+        if (x21 != 0) goto B13;
+        if (w9 != 0) goto B19;
         UnresolvedCall();
 
-    B12:
+    B19:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();

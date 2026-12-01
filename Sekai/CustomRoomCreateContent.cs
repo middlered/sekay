@@ -18,52 +18,53 @@ class CustomRoomCreateContent
     B2:
         LiveSettingData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B25;
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B31;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B31;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
-        if (x0 == 0) goto B13;
-        // cmp w8, #0
+        if (x0 == 0) goto B31;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
         if (x8 == 0) goto B25;
         if (x8 == 0) goto B25;
-        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B31;
 
     B10:
         // cmp w21, w9
         if (ArmCondition.GE) goto B14;
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B31;
         UIPartsCheckBox.set_Check(/* … */);
         if (x8 != 0) goto B10;
-
-    B13:
-        UnresolvedCall();
+        goto B31;
 
     B14:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B31;
         if (x20 == 0) goto B24;
         goto B18;
 
+    B29:
+        UIPartsCheckBox.set_Check(/* … */);
+
     B17:
-        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B31;
 
     B18:
         // cmp x21, x8
         if (ArmCondition.GE) goto B25;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B31;
         // cmp x21, x9
         if (ArmCondition.HS) goto B26;
-        if (x0 == 0) goto B13;
-        UIPartsCheckBox.set_Check(/* … */);
-        goto B17;
+        if (x0 != 0) goto B29;
+
+    B31:
+        UnresolvedCall();
 
     B24:
         // cmp w8, #0
-        if (ArmCondition.GT) goto B13;
+        if (ArmCondition.GT) goto B31;
 
     B25:
         return;
@@ -133,7 +134,8 @@ class CustomRoomCreateContent
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
         if (x9 == 0) goto B17;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B5;
         UnresolvedCall();
         goto B5;
 
@@ -143,7 +145,7 @@ class CustomRoomCreateContent
 
     B12:
         if (x11 == 0) goto B17;
-        if (w11 != 0) goto B17;
+        if ((w11 & (1UL << 0)) != 0) goto B17;
         // cmp w10, w9
         if (ArmCondition.LT) goto B12;
 
@@ -178,10 +180,10 @@ class CustomRoomCreateContent
 
     B9:
         CallIndirect(x8);
-        if ((w8 & (1UL << 0)) == 0) goto B14;
-        if (w8 == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if (w9 == 0) goto B23;
 
-    B11:
+    B21:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B16;
 
@@ -191,11 +193,11 @@ class CustomRoomCreateContent
     B13:
         TailJumpIndirect(x2);
 
-    B14:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B21;
 
-    B15:
+    B23:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
@@ -271,10 +273,10 @@ class CustomRoomCreateContent
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (x0 == 0) goto B12;
         CallIndirect(x9);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B9:
+    B15:
         UnityEngine.GUIUtility.set_systemCopyBuffer(/* … */);
         if (x0 == 0) goto B12;
         CallIndirect(x9);
@@ -287,8 +289,8 @@ class CustomRoomCreateContent
 
     protected void OnClickCreate()
     {
-        // Generated implementations: 3, 128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -314,30 +316,32 @@ class CustomRoomCreateContent
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B94;
         UnresolvedCall();
 
-    B4:
+    B94:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B97;
         UnresolvedCall();
 
-    B7:
+    B97:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B99;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
     B11:
         CustomRoomCreateContent.GetSelectedDifficulties(/* … */);
-        if (x0 != 0) goto B25;
+        if (x0 != 0) goto B102;
         goto B92;
 
-    B13:
+    B99:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -346,12 +350,12 @@ class CustomRoomCreateContent
     B15:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B100;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B100:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -365,19 +369,17 @@ class CustomRoomCreateContent
 
     B22:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B101;
         UnresolvedCall();
 
-    B24:
+    B101:
         UnresolvedCall();
-        // cmp w23, #0
-        // ccmp w8, #0, #4, ne
-        // ccmp w22, w21, #4, ne
+        // cmp w21, w20
         CustomRoomCreateContent.GetSelectedDifficulties(/* … */);
         if (x0 == 0) goto B92;
 
-    B25:
-        // cmp x21, #0
+    B102:
+        // cmp x20, #0
         if ((w8 & (1UL << 0)) != 0) goto B37;
         if (w8 != 0) goto B28;
         UnresolvedCall();
@@ -386,7 +388,7 @@ class CustomRoomCreateContent
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B92;
         ScreenManager.CreateChainDialogPlayer(/* … */);
-        if (w22 == 0) goto B34;
+        if (w21 == 0) goto B104;
         if (w8 != 0) goto B32;
         UnresolvedCall();
 
@@ -395,8 +397,8 @@ class CustomRoomCreateContent
         if (x19 == 0) goto B92;
         ChainDialogPlayer.ChainSubWindowDialog<object>(/* … */);
 
-    B34:
-        if (x21 == 0) goto B42;
+    B104:
+        if (x20 == 0) goto B42;
         if (x19 != 0) goto B46;
         goto B92;
 
@@ -409,8 +411,8 @@ class CustomRoomCreateContent
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B47;
-        if (x22 != 0) goto B51;
+        if (w8 == 0) goto B106;
+        if (x21 != 0) goto B51;
         goto B48;
 
     B42:
@@ -426,9 +428,9 @@ class CustomRoomCreateContent
         ChainDialogPlayer.Play(/* … */);
         goto B91;
 
-    B47:
+    B106:
         UnresolvedCall();
-        if (x22 != 0) goto B51;
+        if (x21 != 0) goto B51;
 
     B48:
         if (w9 != 0) goto B50;
@@ -441,13 +443,13 @@ class CustomRoomCreateContent
 
     B51:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B54;
-        if (x22 != 0) goto B58;
+        if (w8 == 0) goto B108;
+        if (x21 != 0) goto B58;
         goto B55;
 
-    B54:
+    B108:
         UnresolvedCall();
-        if (x22 != 0) goto B58;
+        if (x21 != 0) goto B58;
 
     B55:
         if (w9 != 0) goto B57;
@@ -460,14 +462,15 @@ class CustomRoomCreateContent
 
     B58:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B60;
+        if ((w8 & (1UL << 0)) != 0) goto B109;
         UnresolvedCall();
 
-    B60:
+    B109:
         UnresolvedCall();
-        if (w8 == 0) goto B63;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B63;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x21 == 0) goto B92;
+        if (x20 == 0) goto B92;
         // cmp w8, w9
         if (ArmCondition.GE) goto B64;
 
@@ -512,33 +515,31 @@ class CustomRoomCreateContent
         LiveSettingData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B91;
         CustomRoomCreateContent.GetSelectedDifficulties(/* … */);
-        if (x0 == 0) goto B89;
-        if (x1 == 0) goto B89;
+        if (x0 == 0) goto B115;
+        if (x1 == 0) goto B116;
         UnresolvedCall();
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B88;
+        // cmp w10, #1
+        if (ArmCondition.LT) goto B116;
         if (x1 == 0) goto B92;
         // cmp x11, x8
         // cmp x11, #8
-        if (ArmCondition.LO) goto B85;
+        if (ArmCondition.LO) goto B112;
         // cmp x12, #0x20
-        if (ArmCondition.LO) goto B85;
+        if (ArmCondition.LO) goto B112;
 
     B84:
         if (ArmCondition.NE) goto B84;
 
-    B85:
+    B112:
 
     B86:
         if (x8 == 0) goto B93;
         if (x10 != 0) goto B86;
+        goto B116;
 
-    B88:
-        goto B90;
+    B115:
 
-    B89:
-
-    B90:
+    B116:
         UnresolvedCall();
         LiveSettingData.SaveToStorage(/* … */);
 
@@ -564,44 +565,44 @@ class CustomRoomCreateContent
 
     B2:
         System.Int32.TryParse(/* … */);
-        if (w0 == 0) goto B5;
-        // cmp w8, w10
-        // cmp w8, w9
+        if (w0 == 0) goto B18;
+        // cmp w9, w11
+        // cmp w9, w10
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         System.Int32.ToString(/* … */);
-        if (x19 == 0) goto B16;
+        if (x19 == 0) goto B14;
         goto B12;
 
-    B5:
+    B18:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B19;
 
-    B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B9:
+    B20:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         System.Int32.ToString(/* … */);
-        if (x20 == 0) goto B16;
+        goto B24;
 
-    B11:
+    B13:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        WordingManager.Get(/* … */);
+
+    B24:
+        if (x20 == 0) goto B14;
 
     B12:
         TMPro.TMP_InputField.set_text(/* … */);
         return;
 
-    B13:
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        WordingManager.Get(/* … */);
-        if (x20 != 0) goto B11;
-
-    B16:
+    B14:
         UnresolvedCall();
     }
 
@@ -617,44 +618,44 @@ class CustomRoomCreateContent
 
     B2:
         System.Int32.TryParse(/* … */);
-        if (w0 == 0) goto B5;
-        // cmp w8, w10
-        // cmp w8, w9
+        if (w0 == 0) goto B18;
+        // cmp w9, w11
+        // cmp w9, w10
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         System.Int32.ToString(/* … */);
-        if (x19 == 0) goto B16;
+        if (x19 == 0) goto B14;
         goto B12;
 
-    B5:
+    B18:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B19;
 
-    B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B9:
+    B20:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         System.Int32.ToString(/* … */);
-        if (x20 == 0) goto B16;
+        goto B24;
 
-    B11:
+    B13:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        WordingManager.Get(/* … */);
+
+    B24:
+        if (x20 == 0) goto B14;
 
     B12:
         TMPro.TMP_InputField.set_text(/* … */);
         return;
 
-    B13:
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        WordingManager.Get(/* … */);
-        if (x20 != 0) goto B11;
-
-    B16:
+    B14:
         UnresolvedCall();
     }
 
@@ -689,14 +690,14 @@ class CustomRoomCreateContent
         CallIndirect(x9);
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B10:
+    B13:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B12;
+        if (x21 == 0) goto B12;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         return;
 
@@ -1130,24 +1131,24 @@ class CustomRoomCreateContent
     private void SetupDifficultyCheckBox()
     {
         // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return;
 
     B4:
-        if (w8 == 0) goto B7;
-        if (x20 != 0) goto B11;
+        if (w8 == 0) goto B16;
+        if (x20 != 0) goto B17;
         goto B8;
 
-    B7:
+    B16:
         UnresolvedCall();
-        if (x20 != 0) goto B11;
+        if (x20 != 0) goto B17;
 
     B8:
         if (w9 != 0) goto B10;
@@ -1158,7 +1159,7 @@ class CustomRoomCreateContent
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B17:
         TailCall(Sekai.Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>);
     }
 
@@ -1179,12 +1180,13 @@ class CustomRoomCreateContent
     B2:
         LiveSettingData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B5:
+    B36:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         // cmp w8, w10
         // cmp w8, w9
@@ -1204,12 +1206,13 @@ class CustomRoomCreateContent
 
     B11:
         TMPro.TMP_InputField.set_text(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B13:
+    B37:
         UnresolvedCall();
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         // cmp w8, w10
         // cmp w8, w9

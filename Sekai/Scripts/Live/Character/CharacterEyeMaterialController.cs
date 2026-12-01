@@ -5,12 +5,12 @@ class CharacterEyeMaterialController
 {
     static CharacterEyeMaterialController()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -520,13 +520,13 @@ class CharacterEyeMaterialController
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
 
-    B5:
+    B26:
         return;
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B26;
 
     B7:
         if (x21 == 0) goto B24;
@@ -553,10 +553,10 @@ class CharacterEyeMaterialController
     B16:
         if (x0 == 0) goto B24;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B19:
+    B29:
         UnityEngine.Object.op_Equality(/* … */);
 
     B20:
@@ -590,6 +590,8 @@ class CharacterEyeMaterialController
         if (ArmCondition.LT) goto B15;
         goto B7;
 
+    B17:
+
     B6:
         // cmp w22, w8
         if (ArmCondition.GE) goto B15;
@@ -605,14 +607,13 @@ class CharacterEyeMaterialController
     B12:
         System.String.Contains(/* … */);
         if (w0 == 0) goto B6;
-        if (x8 == 0) goto B16;
-        goto B6;
-
-    B15:
-        return;
+        if (x8 != 0) goto B17;
 
     B16:
         UnresolvedCall();
+
+    B15:
+        return;
     }
 
     public void Disable()
@@ -802,11 +803,11 @@ class CharacterEyeMaterialController
         if ((w19 & (1UL << 31)) != 0) goto B24;
         if (x22 == 0) goto B25;
         // cmp w8, w19
-        if (ArmCondition.GT) goto B10;
+        if (ArmCondition.GT) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.LT) goto B10;
+        if (ArmCondition.LT) goto B29;
 
     B7:
         if (x8 == 0) goto B25;
@@ -816,8 +817,8 @@ class CharacterEyeMaterialController
         // cmp x23, x8
         if (ArmCondition.LT) goto B7;
 
-    B10:
-        if (x24 == 0) goto B25;
+    B29:
+        if (x25 == 0) goto B25;
         // cmp w8, w19
         if (ArmCondition.LS) goto B26;
         if (x8 != 0) goto B15;

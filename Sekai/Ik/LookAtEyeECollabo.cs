@@ -12,7 +12,7 @@ class LookAtEyeECollabo
     {
         CallIndirect(x9);
         if (x8 == 0) goto B5;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
     B3:
@@ -37,7 +37,7 @@ class LookAtEyeECollabo
         if (x0 == 0) goto B8;
         FUnit.EyeLookNew.Initialize(/* … */);
         if (x8 == 0) goto B8;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:

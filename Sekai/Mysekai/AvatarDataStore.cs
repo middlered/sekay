@@ -57,12 +57,12 @@ class AvatarDataStore
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -151,12 +151,12 @@ class AvatarDataStore
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -234,12 +234,12 @@ class AvatarDataStore
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B26:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -385,12 +385,12 @@ class AvatarDataStore
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -460,12 +460,12 @@ class AvatarDataStore
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B24:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -515,7 +515,7 @@ class AvatarDataStore
 
     public IEnumerable<NPCAvatarPresenter> FindNPCs(ICollection<int> characterUnitIds)
     {
-        // Generated implementations: 9, 1404 bytes total.
+        // Generated implementations: 9, 1392 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -572,12 +572,12 @@ class AvatarDataStore
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -594,12 +594,12 @@ class AvatarDataStore
         goto B5;
 
     B14:
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -634,25 +634,25 @@ class AvatarDataStore
 
     B27:
         UnresolvedCall();
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
 
-    B35:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
 
-    B38:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -682,7 +682,7 @@ class AvatarDataStore
 
     public bool IsExistNPC(int characterUnitId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -704,7 +704,7 @@ class AvatarDataStore
 
     public bool IsExistNPCAll(int[] characterUnitIds)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -712,7 +712,7 @@ class AvatarDataStore
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B13;
+        if (x19 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.LT) goto B10;
 
@@ -720,8 +720,8 @@ class AvatarDataStore
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         // cmp x24, x8
-        if (ArmCondition.HS) goto B12;
-        if (x21 == 0) goto B13;
+        if (ArmCondition.HS) goto B13;
+        if (x21 == 0) goto B12;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
@@ -790,23 +790,23 @@ class AvatarDataStore
 
     private void Update()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         _ = Mysekai.Site.SiteManager.Instance;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B12;
 
-    B2:
+    B10:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B3:
         return;
 
-    B4:
+    B11:
         UnresolvedCall();
         _ = Mysekai.Site.SiteManager.Instance;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B10;
 
-    B5:
+    B12:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
@@ -834,12 +834,12 @@ class AvatarDataStore
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -905,21 +905,21 @@ class AvatarDataStore
         if (x0 == 0) goto B38;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B38;
-        if (x9 == 0) goto B14;
+        if (x9 == 0) goto B45;
 
     B12:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B45:
         UnresolvedCall();
-        goto B16;
+        goto B46;
 
     B15:
 
-    B16:
-        CallIndirect(x8);
+    B46:
+        CallIndirect(x9);
         System.String.op_Inequality(/* … */);
         if (w0 == 0) goto B18;
         TailCall(Sekai.Mysekai.AvatarDataStore.UpdateMultiPlayNPC);
@@ -948,12 +948,12 @@ class AvatarDataStore
     B28:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B36;
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B33;
         goto B34;
 
-    B32:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B34;
 
     B33:

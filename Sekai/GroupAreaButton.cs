@@ -10,7 +10,7 @@ class GroupAreaButton
 
     private UniTask ExecuteOneTimeBehaviourAPIAsync()
     {
-        // Async MoveNext: 1480 bytes, 77 blocks, 31 conditional branches.
+        // Async MoveNext: 1444 bytes, 74 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -20,11 +20,11 @@ class GroupAreaButton
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>.get_Value x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1556 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1520 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,23 +34,39 @@ class GroupAreaButton
 
     private Nullable<OneTimeBehaviorType> GetUserOneTimeBehaviorAreaRelease()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B5;
-        TailJumpIndirect(x10);
-        goto B10;
+    B11:
+        // cmp w8, #0x12
+        if (ArmCondition.LE) goto B16;
+        // cmp w8, #0x13
+        if (ArmCondition.EQ) goto B19;
+        // cmp w8, #0x14
+        if (ArmCondition.EQ) goto B20;
+        // cmp w8, #0x15
+        if (ArmCondition.NE) goto B23;
+        goto B22;
 
-    B5:
-        return Result();
-        goto B10;
-        goto B10;
-        goto B10;
+    B16:
+        // cmp w8, #0x11
+        if (ArmCondition.EQ) goto B21;
+        // cmp w8, #0x12
+        if (ArmCondition.NE) goto B23;
+        goto B22;
 
-    B10:
+    B19:
+        goto B22;
+
+    B20:
+        goto B22;
+
+    B21:
+
+    B22:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B23:
         return Result();
     }
 
@@ -132,15 +148,13 @@ class GroupAreaButton
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
-        if (w8 == 0) goto B5;
-
-    B4:
-        return;
-
-    B5:
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x8 == 0) goto B4;
         CallIndirect(x9);
+
+    B4:
         return;
 
     B8:
@@ -184,7 +198,7 @@ class GroupAreaButton
 
     private UniTask PlayReleaseAnimation()
     {
-        // Async MoveNext: 2520 bytes, 161 blocks, 70 conditional branches.
+        // Async MoveNext: 2400 bytes, 154 blocks, 63 conditional branches.
         // Async call: CP.SystemUtility.WaitForSeconds x1
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
@@ -194,11 +208,11 @@ class GroupAreaButton
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 2, 2532 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2412 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -208,18 +222,18 @@ class GroupAreaButton
 
     public UniTask PlayReleaseAnimationIfNeeded()
     {
-        // Async MoveNext: 1420 bytes, 85 blocks, 34 conditional branches.
+        // Async MoveNext: 1404 bytes, 84 blocks, 33 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.GroupAreaButton.GetUserOneTimeBehaviorAreaRelease x1
         // Async call: Sekai.MasterDataManager.GetMasterArea x1
         // Async call: Sekai.UserDataManager.GetReleaseCondition x1
         // Async call: Sekai.UserDataManager.GetUserOneTimeBehavior x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>.get_Value x1
-        // Generated implementations: 2, 1432 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1416 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -265,12 +279,12 @@ class GroupAreaButton
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B62:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -305,12 +319,12 @@ class GroupAreaButton
     B23:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 == 0) goto B32;
-        if ((w9 & (1UL << 0)) != 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
         goto B29;
 
-    B27:
+    B63:
         if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B28:
@@ -440,7 +454,7 @@ class GroupAreaButton
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         AreaUtility.CanExistArea(/* … */);
-        if (x0 == 0) goto B19;
+        if (x8 == 0) goto B19;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B19;
         TailCall(Sekai.UI.UIPartsCommonBalloon.Initialize);
@@ -541,15 +555,7 @@ class GroupAreaButton
         if (x22 == 0) goto B44;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x20 == 0) goto B44;
-        if ((w8 & (1UL << 0)) != 0) goto B35;
-        UnresolvedCall();
-
-    B35:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        WorldMapBalloon.Setup(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         goto B43;
 
@@ -595,8 +601,7 @@ class GroupAreaButton
         if (x8 == 0) goto B11;
         if (x22 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B11;
-        // cmp w8, #0
+        if (x19 == 0) goto B11;
         WorldMapBalloon.ChangeTo(/* … */);
 
     B10:

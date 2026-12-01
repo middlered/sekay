@@ -59,32 +59,32 @@ class HonorSettingCell
 
     private void OnLongPress()
     {
-        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B11;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B9;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B10;
         TailCall(Sekai.HonorSettingCell.SetupHonorInfoDialog);
 
-    B4:
+    B9:
         TailCall(Sekai.HonorSettingCell.SetupBondsHonorInfoDialog);
 
-    B5:
+    B10:
         return;
 
-    B6:
+    B11:
         UnresolvedCall();
     }
 
     public void Setup(HonorUtility.HonorGroupData groupData, HonorUtility.ViewData viewData, HonorSlot equipSlot, bool fullSize = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B32;
@@ -115,7 +115,7 @@ class HonorSettingCell
 
     B14:
         if (x8 == 0) goto B32;
-        if (w9 == 0) goto B21;
+        if ((w9 & (1UL << 0)) == 0) goto B21;
         if (w8 != 0) goto B18;
         UnresolvedCall();
 
@@ -124,10 +124,7 @@ class HonorSettingCell
         UnresolvedCall();
         if (x0 == 0) goto B32;
         UnityEngine.GameObject.SetActive(/* … */);
-        HonorSettingCell.UpdateLockView(/* … */);
-        HonorSettingCell.SetupLongPress(/* … */);
-        if (x0 != 0) goto B27;
-        goto B32;
+        goto B41;
 
     B21:
         if (x9 == 0) goto B28;
@@ -146,11 +143,11 @@ class HonorSettingCell
         if (x20 == 0) goto B32;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         HonorSettingCell.UpdateEquipSlotView(/* … */);
+
+    B41:
         HonorSettingCell.UpdateLockView(/* … */);
         HonorSettingCell.SetupLongPress(/* … */);
         if (x0 == 0) goto B32;
-
-    B27:
         TailCall(UnityEngine.GameObject.SetActive);
 
     B28:
@@ -168,7 +165,7 @@ class HonorSettingCell
     public void SetupBondsHonor(HonorUtility.HonorGroupData groupData, HonorUtility.ViewData viewData, HonorSlot equipSlot, bool fullSize = true)
     {
         // Generated implementations: 3, 324 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -185,7 +182,7 @@ class HonorSettingCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B60:
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B57;
@@ -216,7 +213,7 @@ class HonorSettingCell
 
     B14:
         if (x8 == 0) goto B57;
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         if (w8 != 0) goto B18;
         UnresolvedCall();
 
@@ -225,10 +222,7 @@ class HonorSettingCell
         UnresolvedCall();
         if (x0 == 0) goto B57;
         UnityEngine.GameObject.SetActive(/* … */);
-        HonorSettingCell.UpdateLockView(/* … */);
-        HonorSettingCell.SetupLongPress(/* … */);
-        if (x0 != 0) goto B54;
-        goto B57;
+        goto B68;
 
     B21:
         UnresolvedCall();
@@ -262,7 +256,7 @@ class HonorSettingCell
         UnresolvedCall();
 
     B34:
-        goto B50;
+        goto B66;
 
     B35:
         if (w8 == 0) goto B39;
@@ -292,7 +286,7 @@ class HonorSettingCell
         if (x21 == 0) goto B57;
         // cmp w8, #0
         // cmp w8, #1
-        if (ArmCondition.LT) goto B55;
+        if (ArmCondition.LT) goto B69;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B57;
         if (w8 != 0) goto B49;
@@ -302,7 +296,7 @@ class HonorSettingCell
 
     B49:
 
-    B50:
+    B66:
         HonorUtility.Instantiate(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B52;
@@ -313,15 +307,15 @@ class HonorSettingCell
         if (x20 == 0) goto B57;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         HonorSettingCell.UpdateEquipSlotView(/* … */);
+
+    B68:
         HonorSettingCell.UpdateLockView(/* … */);
         HonorSettingCell.SetupLongPress(/* … */);
         if (x0 == 0) goto B57;
-
-    B54:
         UnityEngine.GameObject.SetActive(/* … */);
         return;
 
-    B55:
+    B69:
         if (w8 != 0) goto B49;
         goto B48;
 
@@ -450,7 +444,7 @@ class HonorSettingCell
         _ = UnityEngine.GameObject.activeSelf;
         if ((w0 & (1UL << 0)) != 0) goto B6;
         if (x8 == 0) goto B10;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B6:
         if (x8 == 0) goto B10;
@@ -468,28 +462,40 @@ class HonorSettingCell
 
     private void UpdateEquipSlotView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x10);
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B20;
+        if (w8 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B16;
-        TailCall(UnityEngine.GameObject.SetActive);
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B16;
+        TailCall(Sekai.UI.CustomTextMesh.SetWordingText);
+
+    B20:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B13;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B6;
+        if (x0 == 0) goto B16;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B16;
+        TailCall(Sekai.UI.CustomTextMesh.SetWordingText);
 
     B6:
         return;
+
+    B22:
         if (x0 == 0) goto B16;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B16;
-        TailCall(Sekai.UI.CustomTextMesh.SetWordingText);
-        if (x0 == 0) goto B16;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B16;
-        TailCall(Sekai.UI.CustomTextMesh.SetWordingText);
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B13:
         if (x0 == 0) goto B16;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B16;
@@ -506,7 +512,7 @@ class HonorSettingCell
 
     B2:
         if (x8 == 0) goto B24;
-        if (w9 == 0) goto B6;
+        if ((w9 & (1UL << 0)) == 0) goto B6;
         if (x0 == 0) goto B24;
         TailCall(UnityEngine.GameObject.SetActive);
 
@@ -566,19 +572,19 @@ class HonorSettingCell
 
     public bool get_IsLock()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsSelected()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -594,19 +600,19 @@ class HonorSettingCell
 
     public void set_IsLock(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsSelected(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

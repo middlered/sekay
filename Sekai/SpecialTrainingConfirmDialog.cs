@@ -10,7 +10,7 @@ class SpecialTrainingConfirmDialog
 
     private IEnumerator LoadAssets(CardThumbnailViewDataBase data)
     {
-        // Generated implementations: 6, 876 bytes total.
+        // Generated implementations: 6, 880 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -38,7 +38,7 @@ class SpecialTrainingConfirmDialog
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B6;
+        if (x22 == 0) goto B6;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -70,8 +70,8 @@ class SpecialTrainingConfirmDialog
 
     public void Setup(int cardId)
     {
-        // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B102;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -94,10 +94,10 @@ class SpecialTrainingConfirmDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B102:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B84;
+        if (x22 == 0) goto B84;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B84;
         if (x8 == 0) goto B84;
@@ -117,56 +117,56 @@ class SpecialTrainingConfirmDialog
         UnresolvedCall();
         if (x0 == 0) goto B84;
         UIPartsBalloon.set_Enable(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B104;
         UnresolvedCall();
 
-    B11:
+    B104:
         WordingManager.Get(/* … */);
-        if (x23 == 0) goto B84;
+        if (x22 == 0) goto B84;
         UIPartsBalloon.set_Message(/* … */);
         if (x8 == 0) goto B84;
         System.Int32.ToString(/* … */);
-        if (x23 == 0) goto B84;
+        if (x22 == 0) goto B84;
         CallIndirect(x9);
         if (x8 == 0) goto B84;
         System.Int32.ToString(/* … */);
-        if (x23 == 0) goto B84;
-        CallIndirect(x9);
         if (x22 == 0) goto B84;
-        if (w8 != 0) goto B19;
+        CallIndirect(x9);
+        if (x21 == 0) goto B84;
+        if (w9 != 0) goto B110;
         UnresolvedCall();
 
-    B19:
+    B110:
         CardUtility.GetTotalPower(/* … */);
         CardUtility.GetSpecialTrainingAllBonus(/* … */);
         System.Int32.ToString(/* … */);
-        if (x22 == 0) goto B84;
+        if (x21 == 0) goto B84;
         CallIndirect(x9);
         System.Int32.ToString(/* … */);
-        if (x22 == 0) goto B84;
+        if (x21 == 0) goto B84;
         CallIndirect(x9);
         if (x9 == 0) goto B84;
         if (x8 == 0) goto B84;
         if (x0 == 0) goto B84;
         _ = MasterCard.HasSpecialTrainingSkill;
-        if (x22 == 0) goto B84;
+        if (x21 == 0) goto B84;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B84;
-        if (x22 == 0) goto B31;
-        if (w8 == 0) goto B32;
-        if (x23 == 0) goto B33;
+        if (x21 == 0) goto B31;
+        if (w8 == 0) goto B115;
+        if (x22 == 0) goto B33;
 
     B29:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B36;
+        if (x0 != 0) goto B116;
         goto B84;
 
     B31:
         goto B72;
 
-    B32:
+    B115:
         UnresolvedCall();
-        if (x23 != 0) goto B29;
+        if (x22 != 0) goto B29;
 
     B33:
         if (w9 != 0) goto B35;
@@ -179,23 +179,20 @@ class SpecialTrainingConfirmDialog
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B84;
 
-    B36:
-        if (x9 == 0) goto B40;
+    B116:
+        if (x9 == 0) goto B117;
 
     B38:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B41;
+        if (ArmCondition.EQ) goto B122;
         if (ArmCondition.NE) goto B38;
 
-    B40:
+    B117:
         UnresolvedCall();
-        goto B42;
+        CallIndirect(x9);
+        if (x0 == 0) goto B123;
 
-    B41:
-
-    B42:
-        CallIndirect(x8);
-        if (x0 == 0) goto B89;
+    B43:
 
     B44:
         if (x9 == 0) goto B48;
@@ -213,8 +210,8 @@ class SpecialTrainingConfirmDialog
 
     B50:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B62;
-        if (x22 == 0) goto B87;
+        if ((w0 & (1UL << 0)) == 0) goto B121;
+        if (x21 == 0) goto B87;
         if (x9 == 0) goto B56;
 
     B54:
@@ -224,25 +221,24 @@ class SpecialTrainingConfirmDialog
 
     B56:
         UnresolvedCall();
-        goto B58;
+        goto B119;
 
     B57:
 
-    B58:
+    B119:
         CallIndirect(x8);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x22 == 0) goto B85;
+        if (x21 == 0) goto B85;
         if (x0 == 0) goto B86;
         UserResourcePriceCell.Setup(/* … */);
-        // cmp w8, #0
-        if (x22 != 0) goto B44;
+        if (x21 != 0) goto B44;
 
     B61:
         UnresolvedCall();
         goto B88;
 
-    B62:
-        if (x23 == 0) goto B70;
+    B121:
+        if (x22 == 0) goto B124;
 
     B63:
         if (x9 == 0) goto B67;
@@ -256,14 +252,20 @@ class SpecialTrainingConfirmDialog
         UnresolvedCall();
         goto B69;
 
+    B122:
+        CallIndirect(x9);
+        if (x0 != 0) goto B43;
+
+    B123:
+        goto B61;
+
     B68:
 
     B69:
         CallIndirect(x8);
 
-    B70:
-        if (x22 != 0) goto B90;
-        // tst w24, #0xff
+    B124:
+        if (x21 != 0) goto B90;
 
     B72:
         if (x8 == 0) goto B84;
@@ -307,28 +309,25 @@ class SpecialTrainingConfirmDialog
 
     B88:
 
-    B89:
-        goto B61;
-
     B90:
         UnresolvedCall();
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
-        goto B97;
+        goto B126;
+        goto B126;
+        goto B126;
+        goto B126;
+        goto B126;
+        goto B126;
+        goto B126;
 
-    B97:
+    B126:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B101;
+        if (ArmCondition.NE) goto B128;
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 != 0) goto B63;
-        goto B70;
+        if (x22 != 0) goto B63;
+        goto B124;
 
-    B101:
+    B128:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

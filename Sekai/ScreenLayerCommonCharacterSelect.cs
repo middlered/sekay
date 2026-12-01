@@ -58,14 +58,14 @@ class ScreenLayerCommonCharacterSelect
 
     B2:
         ScreenLayerCharacterSelectBase.OnInitComponent(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         TailCall(Unresolved);
 
     B6:

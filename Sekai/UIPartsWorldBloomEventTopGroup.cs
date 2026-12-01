@@ -56,12 +56,12 @@ class UIPartsWorldBloomEventTopGroup
         UnresolvedCall();
 
     B2:
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B6;
         goto B7;
 
-    B5:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B7;
 
     B6:
@@ -77,7 +77,7 @@ class UIPartsWorldBloomEventTopGroup
         UnresolvedCall();
         // cmp w21, w19
         if (ArmCondition.NE) goto B12;
-        if (w8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B11:
         return;
@@ -141,7 +141,7 @@ class UIPartsWorldBloomEventTopGroup
 
     public void Setup(UIPartsWorldBloomEventTopGroupViewModel viewModel, Action onRankingButton, Action<int> onSupportButton, Action<int> onChangeChapterNo)
     {
-        // Generated implementations: 2, 412 bytes total.
+        // Generated implementations: 2, 416 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -199,11 +199,12 @@ class UIPartsWorldBloomEventTopGroup
 
     B17:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B29;
+        if (x0 == 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (w8 == 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B30;
 
     B19:
         if (x0 == 0) goto B50;
@@ -225,8 +226,9 @@ class UIPartsWorldBloomEventTopGroup
         if (x8 != 0) goto B37;
         goto B50;
 
-    B29:
-        if (w8 != 0) goto B19;
+    B52:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B19;
 
     B30:
         if (x0 == 0) goto B50;
@@ -237,10 +239,23 @@ class UIPartsWorldBloomEventTopGroup
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x24 == 0) goto B50;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B42;
+        if ((w9 & (1UL << 0)) == 0) goto B54;
         goto B43;
+
+    B53:
+        if ((w9 & (1UL << 0)) != 0) goto B43;
+
+    B54:
+        UnresolvedCall();
+
+    B43:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x24 == 0) goto B50;
+        UI.WorldBloom.UIPartsWorldBloomChapterCellGroup.Setup(/* … */);
+        goto B45;
 
     B36:
         CallIndirect(x8);
@@ -253,19 +268,6 @@ class UIPartsWorldBloomEventTopGroup
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B50;
         UnityEngine.GameObject.SetActive(/* … */);
-        goto B45;
-
-    B41:
-        if ((w9 & (1UL << 0)) != 0) goto B43;
-
-    B42:
-        UnresolvedCall();
-
-    B43:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x24 == 0) goto B50;
-        UI.WorldBloom.UIPartsWorldBloomChapterCellGroup.Setup(/* … */);
 
     B45:
         _ = EventUtility.CheckExistInSession;

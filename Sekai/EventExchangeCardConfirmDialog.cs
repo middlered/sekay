@@ -12,7 +12,7 @@ class EventExchangeCardConfirmDialog
     {
         if (x0 == 0) goto B2;
         UIPartsCardHorizontal.Unload(/* … */);
-        TailJumpIndirect(x2);
+        TailCall(Sekai.DialogBase.Close);
 
     B2:
         UnresolvedCall();
@@ -20,13 +20,13 @@ class EventExchangeCardConfirmDialog
 
     private void CreateViewData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B11;
@@ -56,7 +56,7 @@ class EventExchangeCardConfirmDialog
 
     private bool InitializeDisplay()
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -483,16 +483,16 @@ class EventExchangeCardConfirmDialog
 
     public void OnClickIllustChange()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardHorizontal.UpdateCard);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask Setup(EventExchange master)
     {
-        // Async MoveNext: 1488 bytes, 100 blocks, 41 conditional branches.
+        // Async MoveNext: 1452 bytes, 97 blocks, 38 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.CardViewDataBase.get_CardTrainingType x1
@@ -502,11 +502,11 @@ class EventExchangeCardConfirmDialog
         // Async call: Sekai.UserDataManager.GetCard x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1500 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1464 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -517,10 +517,10 @@ class EventExchangeCardConfirmDialog
 
     private void Unload()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardHorizontal.Unload);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

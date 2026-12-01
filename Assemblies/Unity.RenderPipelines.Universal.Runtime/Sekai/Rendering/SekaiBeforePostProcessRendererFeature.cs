@@ -57,7 +57,8 @@ class SekaiBeforePostProcessRendererFeature
         if (x20 == 0) goto B33;
         _ = UnityEngine.Object.name;
         if (x8 == 0) goto B33;
-        if (w9 == 0) goto B12;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B12;
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -71,7 +72,7 @@ class SekaiBeforePostProcessRendererFeature
         System.Object.GetType(/* … */);
         if (x0 == 0) goto B33;
         CallIndirect(x9);
-        goto B25;
+        goto B36;
 
     B12:
         if (w25 == 0) goto B21;
@@ -86,7 +87,7 @@ class SekaiBeforePostProcessRendererFeature
     B17:
         if (w25 == 0) goto B28;
         if (x8 == 0) goto B33;
-        if (x8 != 0) goto B30;
+        if (x9 != 0) goto B30;
         goto B33;
 
     B21:
@@ -99,18 +100,18 @@ class SekaiBeforePostProcessRendererFeature
 
     B24:
 
-    B25:
+    B36:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B27;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B27:
+    B38:
         UnityEngine.Debug.LogWarning(/* … */);
         goto B32;
 
     B28:
         if (x8 == 0) goto B33;
-        if (x8 == 0) goto B33;
+        if (x9 == 0) goto B33;
 
     B30:
         if (x0 == 0) goto B33;
@@ -126,10 +127,10 @@ class SekaiBeforePostProcessRendererFeature
 
     public override void SetupRenderPasses(ScriptableRenderer renderer, in RenderingData renderingData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Rendering.SekaiBeforePostProcessRendererFeature.SetupRenderPass<object>);
     }
 

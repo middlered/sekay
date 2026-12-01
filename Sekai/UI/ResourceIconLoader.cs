@@ -73,10 +73,10 @@ class ResourceIconLoader
         UnresolvedCall();
 
     B26:
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B28:
+    B39:
         CP.LogUtility.LogError(/* … */);
         return;
 

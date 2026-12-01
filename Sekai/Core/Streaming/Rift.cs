@@ -26,21 +26,19 @@ class Rift
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B61;
+        if (x0 == 0) goto B99;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (x0 == 0) goto B61;
+        if (x0 == 0) goto B99;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
+        if (w8 == 0) goto B97;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
+        if (w9 == 0) goto B98;
 
-    B8:
+    B93:
         System.Enum.GetValues(/* … */);
-        if (x0 == 0) goto B61;
+        if (x0 == 0) goto B99;
+
+    B9:
         System.Array.GetEnumerator(/* … */);
 
     B10:
@@ -61,7 +59,7 @@ class Rift
     B17:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        if (x21 == 0) goto B49;
+        if (x21 == 0) goto B51;
         if (x9 == 0) goto B23;
 
     B21:
@@ -77,30 +75,30 @@ class Rift
 
     B25:
         CallIndirect(x8);
-        if (x0 == 0) goto B51;
+        if (x0 == 0) goto B53;
         // cmp x8, x9
-        if (ArmCondition.NE) goto B55;
+        if (ArmCondition.NE) goto B49;
         UnresolvedCall();
         if (x0 == 0) goto B50;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         DG.Tweening.ShortcutExtensions.DOPause(/* … */);
-        if (x0 == 0) goto B54;
+        if (x0 == 0) goto B55;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B52;
         _ = UnityEngine.Transform.position;
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B54;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B59;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B56;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         // fcmp s0, s1
         // cmp w27, #1
-        if (x0 == 0) goto B56;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B57;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B37;
+        if (x0 == 0) goto B58;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
     B37:
@@ -112,22 +110,35 @@ class Rift
         UnresolvedCall();
         if (x0 == 0) goto B46;
 
-    B39:
-        if (x9 == 0) goto B43;
+    B95:
+        if (x9 == 0) goto B96;
 
     B41:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B44;
         if (ArmCondition.NE) goto B41;
 
-    B43:
+    B96:
         UnresolvedCall();
-        goto B45;
+        goto B100;
+
+    B97:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B93;
+
+    B98:
+        UnresolvedCall();
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B9;
+
+    B99:
+        UnresolvedCall();
 
     B44:
 
-    B45:
-        CallIndirect(x8);
+    B100:
+        CallIndirect(x9);
 
     B46:
         if (x19 != 0) goto B62;
@@ -182,46 +193,43 @@ class Rift
 
     B60:
 
-    B61:
-        UnresolvedCall();
-
     B62:
         UnresolvedCall();
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
+        goto B101;
 
-    B86:
+    B101:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B90;
+        if (ArmCondition.NE) goto B103;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B39;
+        if (x0 != 0) goto B95;
         goto B46;
 
-    B90:
+    B103:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

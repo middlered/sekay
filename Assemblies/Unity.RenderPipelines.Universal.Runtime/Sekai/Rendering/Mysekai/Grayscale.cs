@@ -19,31 +19,28 @@ class Grayscale
 
     public void Render(CommandBuffer cmd)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B64:
         CallConstructor<UnityEngine.Rendering.ProfilingScope>(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B65;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B9;
-        if (w8 == 0) goto B10;
+    B65:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
 
-    B6:
+    B5:
+        if (w8 == 0) goto B10;
         if (w8 != 0) goto B11;
 
     B7:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B67;
         goto B13;
-
-    B9:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
 
     B10:
         UnresolvedCall();
@@ -52,21 +49,17 @@ class Grayscale
     B11:
         if (x0 == 0) goto B40;
         UnityEngine.Material.EnableKeyword(/* … */);
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B67;
 
     B13:
         UnresolvedCall();
 
-    B14:
-        if (w8 == 0) goto B17;
-        if (w8 != 0) goto B19;
-        goto B18;
-
-    B17:
+    B67:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
-        if (w8 != 0) goto B19;
 
-    B18:
+    B15:
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
     B19:
@@ -75,28 +68,27 @@ class Grayscale
 
     B21:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B28;
+        if ((w0 & (1UL << 0)) == 0) goto B75;
         if (x20 == 0) goto B41;
-        if (x0 == 0) goto B42;
-        Rendering.Mysekai.MysekaCameraCaptureFilterData.ColorBalanceData.ToVector(/* … */);
-        if (w8 != 0) goto B26;
+        if (x20 == 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
 
-    B26:
-        if (x19 == 0) goto B44;
-        UnityEngine.Material.SetVector(/* … */);
-        goto B37;
-
-    B28:
-        if (w8 == 0) goto B31;
-        if (w8 != 0) goto B33;
-        goto B32;
-
-    B31:
+    B72:
+        if (w8 != 0) goto B73;
         UnresolvedCall();
-        if (w8 != 0) goto B33;
 
-    B32:
+    B73:
+        // fcmp s0, s1
+        if (ArmCondition.LE) goto B78;
+        goto B81;
+
+    B75:
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
     B33:
@@ -105,6 +97,21 @@ class Grayscale
 
     B35:
         if (x19 == 0) goto B43;
+        UnityEngine.Material.SetVector(/* … */);
+        goto B37;
+
+    B78:
+        if ((w8 & (1UL << 0)) != 0) goto B80;
+        UnresolvedCall();
+
+    B80:
+
+    B81:
+        if (w8 != 0) goto B83;
+        UnresolvedCall();
+
+    B83:
+        if (x19 == 0) goto B44;
         UnityEngine.Material.SetVector(/* … */);
 
     B37:

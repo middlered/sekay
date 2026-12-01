@@ -69,15 +69,12 @@ class VirtualLiveInfoDialog
         if (ArmCondition.EQ) goto B5;
         VirtualLiveInfoDialog.SelectedViews(/* … */);
         if (x0 == 0) goto B8;
-        if (w8 == 0) goto B6;
-
-    B5:
-        return;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         CallIndirect(x9);
         if (x0 == 0) goto B8;
         CallIndirect(x9);
+
+    B5:
         return;
 
     B8:
@@ -87,7 +84,7 @@ class VirtualLiveInfoDialog
     private void Select()
     {
         if (x0 == 0) goto B5;
-        if (w8 == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
         return;
 
     B3:
@@ -120,12 +117,12 @@ class VirtualLiveInfoDialog
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -134,12 +131,12 @@ class VirtualLiveInfoDialog
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -148,12 +145,12 @@ class VirtualLiveInfoDialog
     B16:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B42:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -186,24 +183,24 @@ class VirtualLiveInfoDialog
 
     B29:
         UnresolvedCall();
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
 
-    B36:
+    B43:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B25;
         UnresolvedCall();
 
-    B39:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -216,13 +213,12 @@ class VirtualLiveInfoDialog
         VirtualLive.Info.VirtualLiveInfoLiveDetailContent.SetPerformerIonConfigurations(/* … */);
         VirtualLiveInfoDialog.SelectedViews(/* … */);
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B4;
-        TailCall(Sekai.Common1ButtonDialog.Open);
-
-    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         CallIndirect(x9);
         if (x0 == 0) goto B6;
         CallIndirect(x9);
+
+    B3:
         TailCall(Sekai.Common1ButtonDialog.Open);
 
     B6:

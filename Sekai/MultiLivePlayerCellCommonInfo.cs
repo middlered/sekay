@@ -152,10 +152,10 @@ class MultiLivePlayerCellCommonInfo
         // Async call: Sekai.CardUtility.GetMasterCard x1
         // Async call: Sekai.UI.UITextureLoader.LoadAsync x1
         // Async call: UnityEngine.Object.op_Equality x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -172,10 +172,10 @@ class MultiLivePlayerCellCommonInfo
         // Async call: Sekai.RankMatchUtility.GetAssetFileName x1
         // Async call: Sekai.UI.UITextureLoader.LoadAsync x1
         // Async call: UnityEngine.Object.op_Equality x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -226,10 +226,10 @@ class MultiLivePlayerCellCommonInfo
         if (x8 == 0) goto B39;
         if (w9 == 0) goto B40;
         if (x8 == 0) goto B39;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B21:
+    B42:
         HonorUtility.Instantiate(/* … */);
         goto B25;
 
@@ -262,10 +262,10 @@ class MultiLivePlayerCellCommonInfo
         goto B38;
 
     B35:
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B37:
+    B44:
         HonorUtility.InstantiateEmpty(/* … */);
 
     B38:
@@ -291,10 +291,10 @@ class MultiLivePlayerCellCommonInfo
         CallConstructor<UserProfileHonor>(/* … */);
         if (x8 == 0) goto B44;
         if (x8 == 0) goto B44;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B47;
         UnresolvedCall();
 
-    B8:
+    B47:
         HonorUtility.Instantiate(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B13;
@@ -352,10 +352,10 @@ class MultiLivePlayerCellCommonInfo
         // tst w9, #0xfffffffe
         if (ArmCondition.EQ) goto B45;
         if (x8 == 0) goto B44;
-        if (w8 != 0) goto B39;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B39:
+    B49:
         HonorUtility.Instantiate(/* … */);
         goto B43;
 
@@ -385,13 +385,13 @@ class MultiLivePlayerCellCommonInfo
         if (x21 == 0) goto B35;
         if (x8 == 0) goto B11;
         if (w8 == 0) goto B36;
-        if (x22 == 0) goto B11;
+        if (x0 == 0) goto B11;
         if (x20 == 0) goto B35;
         if (w8 == 0) goto B36;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B40;
         UnresolvedCall();
 
-    B10:
+    B40:
         HonorUtility.Instantiate(/* … */);
         goto B14;
 
@@ -406,22 +406,22 @@ class MultiLivePlayerCellCommonInfo
         UnresolvedCall();
         // cmp w8, #2
         if (ArmCondition.LT) goto B21;
-        if (x22 == 0) goto B21;
+        if (x0 == 0) goto B21;
         if (x20 == 0) goto B35;
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B36;
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B20:
+    B44:
         HonorUtility.Instantiate(/* … */);
         goto B24;
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B23:
+    B46:
         HonorUtility.InstantiateEmpty(/* … */);
 
     B24:
@@ -728,7 +728,7 @@ class MultiLivePlayerCellCommonInfo
         // cmp w8, w9
         if (ArmCondition.HS) goto B23;
         UnresolvedCall();
-        // cmp w25, w8
+        // cmp w26, w8
         if (ArmCondition.LT) goto B11;
         goto B17;
 

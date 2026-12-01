@@ -5,14 +5,14 @@ class FieldCameraModel
 {
     public FieldCameraModel(CameraSetting setting, CameraParam cameraParam)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
@@ -26,10 +26,10 @@ class FieldCameraModel
 
     public FieldCameraModel(FieldCameraModel other)
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B4;
         TailCall(Unresolved);

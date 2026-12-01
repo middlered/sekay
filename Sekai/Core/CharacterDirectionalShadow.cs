@@ -38,10 +38,10 @@ class CharacterDirectionalShadow
         if (w0 != 0) goto B5;
 
     B7:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B9:
+    B10:
         // fcmp s0, s1
         // fcmp s0, #0.0
         return Result();
@@ -154,7 +154,7 @@ class CharacterDirectionalShadow
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B14;
+        goto B40;
 
     B4:
         UnresolvedCall();
@@ -165,25 +165,25 @@ class CharacterDirectionalShadow
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B14;
+        if ((w0 & (1UL << 0)) != 0) goto B40;
 
     B6:
         if (x0 == 0) goto B36;
         _ = UnityEngine.Renderer.enabled;
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B40;
         if (x0 == 0) goto B36;
         _ = UnityEngine.Transform.position;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B11:
+    B39:
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B16;
         goto B26;
 
-    B14:
+    B40:
         return;
 
     B15:
@@ -194,50 +194,50 @@ class CharacterDirectionalShadow
     B16:
         if (x0 == 0) goto B36;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
-    B19:
+    B42:
         if (w8 != 0) goto B21;
         UnresolvedCall();
 
     B21:
         // fcmp s0, s1
-        if (ArmCondition.LE) goto B23;
+        if (ArmCondition.LE) goto B45;
         goto B26;
 
-    B23:
-        if (w8 != 0) goto B25;
+    B45:
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
 
-    B25:
+    B46:
 
     B26:
         if (x20 == 0) goto B36;
         UnityEngine.Transform.set_forward(/* … */);
         UnityEngine.Transform.set_localScale(/* … */);
-        if (w8 == 0) goto B32;
+        if (w9 == 0) goto B50;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B33;
 
     B29:
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B49;
 
     B30:
         UnresolvedCall();
 
-    B31:
+    B49:
         // cmp w8, #0
         TailCall(UnityEngine.Transform.set_position);
 
-    B32:
+    B50:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B29;
 
     B33:
         if (x8 == 0) goto B36;
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B49;
         goto B30;
 
     B36:

@@ -66,7 +66,7 @@ class MysekaiTalkDataStore
         UnresolvedCall();
 
     B5:
-        if (x20 != 0) goto B9;
+        if (x20 != 0) goto B12;
         if (w9 != 0) goto B8;
         UnresolvedCall();
 
@@ -75,12 +75,12 @@ class MysekaiTalkDataStore
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B9:
+    B12:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         ApiData.StaticUserMysekaiCharacterTalkWithReadHistory.ToMysekaiTalkData(/* … */);
-        if (x19 == 0) goto B11;
+        if (x20 == 0) goto B11;
         TailCall(Sekai.Mysekai.MysekaiTalkDataStore.UpdateTalkList);
 
     B11:
@@ -89,7 +89,7 @@ class MysekaiTalkDataStore
 
     public void UpdateReadData(int talkId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -142,7 +142,7 @@ class MysekaiTalkDataStore
     B7:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B37;
 
     B8:
         return;
@@ -151,16 +151,12 @@ class MysekaiTalkDataStore
         CallIndirect(x8);
         if (w0 == 0) goto B8;
 
-    B10:
-        if (w8 == 0) goto B13;
-        if (w8 != 0) goto B8;
-        goto B14;
-
-    B13:
+    B37:
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
-        if (w8 != 0) goto B8;
 
-    B14:
+    B39:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
         if (x8 == 0) goto B36;
@@ -246,20 +242,20 @@ class MysekaiTalkDataStore
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B128;
         UnresolvedCall();
 
-    B5:
-        if (x21 != 0) goto B9;
-        if (w9 != 0) goto B8;
+    B128:
+        if (x1 != 0) goto B130;
+        if (w9 != 0) goto B129;
         UnresolvedCall();
 
-    B8:
+    B129:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B9:
+    B130:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -495,17 +491,17 @@ class MysekaiTalkDataStore
     B103:
         UnresolvedCall();
         goto B116;
-        goto B122;
+        goto B131;
         goto B116;
         goto B116;
         goto B116;
         goto B116;
         goto B116;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
-        goto B122;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
+        goto B131;
         goto B116;
 
     B116:
@@ -519,17 +515,17 @@ class MysekaiTalkDataStore
     B120:
         UnresolvedCall();
         goto B127;
-        goto B122;
+        goto B131;
 
-    B122:
+    B131:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B126;
+        if (ArmCondition.NE) goto B133;
         UnresolvedCall();
         UnresolvedCall();
         if (x23 != 0) goto B39;
         goto B46;
 
-    B126:
+    B133:
         UnresolvedCall();
 
     B127:

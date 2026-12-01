@@ -65,16 +65,16 @@ class CustomFixtureEditorPreview
         // Async call: Sekai.Mysekai.FixtureFactory.CreateCustomBondsHonorFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiUniqueID..ctor x1
         // Generated implementations: 2, 1052 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -102,17 +102,17 @@ class CustomFixtureEditorPreview
         // Async call: System.Int32.ToString x1
         // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x2
-        // Generated implementations: 3, 2388 bytes total.
+        // Generated implementations: 3, 2384 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -137,10 +137,10 @@ class CustomFixtureEditorPreview
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -165,10 +165,10 @@ class CustomFixtureEditorPreview
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -194,10 +194,10 @@ class CustomFixtureEditorPreview
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -210,10 +210,10 @@ class CustomFixtureEditorPreview
 
     private void OnChangedConvertCount(int count)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.FixtureController.RotateCustomFixtureAttach);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -264,10 +264,10 @@ class CustomFixtureEditorPreview
 
     private void RotateAttachedFixture(int angle)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.FixtureController.RotateCustomFixtureAttach);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -298,7 +298,6 @@ class CustomFixtureEditorPreview
         if (ArmCondition.EQ) goto B19;
         // cmp w8, #0x20
         if (ArmCondition.NE) goto B12;
-        // cmp w8, #0
         if (x0 != 0) goto B28;
         goto B36;
 
@@ -327,10 +326,10 @@ class CustomFixtureEditorPreview
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B36;
-        if (w8 != 0) goto B27;
+        if (w9 != 0) goto B40;
         UnresolvedCall();
 
-    B27:
+    B40:
         HonorUtility.TryFindUserHonorMissionProgress(/* … */);
         if (x0 == 0) goto B36;
 
@@ -345,7 +344,7 @@ class CustomFixtureEditorPreview
         _ = Mysekai.FixtureController.CustomData;
         if (x0 == 0) goto B36;
         UnresolvedCall();
-        // cmp w23, #0x20
+        // cmp w28, #0x20
         CallConstructor<Mysekai.FixtureSelectorEventData>(/* … */);
         if (x19 == 0) goto B36;
         return Result();
@@ -359,7 +358,7 @@ class CustomFixtureEditorPreview
 
     private UniTask SetModel(ResourceType resourceType, CancellationToken ct)
     {
-        // Async MoveNext: 3568 bytes, 207 blocks, 63 conditional branches.
+        // Async MoveNext: 3584 bytes, 212 blocks, 69 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.HonorUtility.TryFindUserHonorMissionProgress x1
@@ -375,11 +374,11 @@ class CustomFixtureEditorPreview
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 3580 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3596 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -390,7 +389,7 @@ class CustomFixtureEditorPreview
 
     public UniTask Setup(object obj, MasterMysekaiCustomFixture masterCustomFixture, ResourceType resourceType, Action<FixtureSelectorEventData> callBack, bool isAllowedToSetup, CancellationToken ct)
     {
-        // Async MoveNext: 1692 bytes, 108 blocks, 45 conditional branches.
+        // Async MoveNext: 1652 bytes, 105 blocks, 42 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.MasterDataManager.GetMasterFixture x2
         // Async call: Sekai.Mysekai.Inventory.CustomFixtureEditorPreview.SetupApplyButton x1
@@ -401,11 +400,11 @@ class CustomFixtureEditorPreview
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.Destroy x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1704 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1664 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -500,7 +499,8 @@ class CustomFixtureEditorPreview
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B8;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();

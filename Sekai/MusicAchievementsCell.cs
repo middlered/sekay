@@ -72,16 +72,16 @@ class MusicAchievementsCell
 
     public UniTask PlayAnimation(CancellationToken ct)
     {
-        // Async MoveNext: 1156 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1100 bytes, 66 blocks, 27 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 2, 1168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -92,7 +92,7 @@ class MusicAchievementsCell
 
     public void Setup(bool isOpen, int rId)
     {
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (x0 == 0) goto B6;
         UnityEngine.Behaviour.set_enabled(/* … */);
 
@@ -108,11 +108,11 @@ class MusicAchievementsCell
 
     public void Setup(string text, bool isOpen, int rId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B5;
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         if (x0 == 0) goto B19;
         UnityEngine.Behaviour.set_enabled(/* … */);
 
@@ -125,18 +125,18 @@ class MusicAchievementsCell
         CallIndirect(x9);
         if (x0 == 0) goto B19;
         CallIndirect(x9);
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B23;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B12;
+        if (w0 != 0) goto B24;
         goto B18;
 
-    B11:
+    B23:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B18;
 
-    B12:
-        if (w8 == 0) goto B17;
+    B24:
+        if (w9 == 0) goto B26;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B18;
 
@@ -146,7 +146,7 @@ class MusicAchievementsCell
         if (x0 == 0) goto B19;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B17:
+    B26:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;

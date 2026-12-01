@@ -103,7 +103,7 @@ class MysekaiTopicsManager
 
     private void AddSiteExpansionTopicIfNeeded(int prevMysekaiRank, int currentMysekaiRank)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -198,14 +198,14 @@ class MysekaiTopicsManager
 
     public void AddTopicIfNeeded(UserMysekaiGamedata prev, UserMysekaiGamedata current)
     {
-        if (x1 == 0) goto B4;
-        if (x2 == 0) goto B4;
-        // cmp w1, w2
-        if (ArmCondition.GE) goto B4;
+        if (x1 == 0) goto B9;
+        if (x2 == 0) goto B9;
+        // cmp w8, w9
+        if (ArmCondition.GE) goto B9;
         Mysekai.MysekaiTopicsManager.AddSiteExpansionTopicIfNeeded(/* … */);
         TailCall(Sekai.Mysekai.MysekaiTopicsManager.AddHarvestSiteReleasedTopicIfNeeded);
 
-    B4:
+    B9:
         return;
     }
 
@@ -218,7 +218,8 @@ class MysekaiTopicsManager
 
     B2:
         if (x20 == 0) goto B9;
-        if (w8 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B10;
         System.Enum.ToString(/* … */);
@@ -265,7 +266,7 @@ class MysekaiTopicsManager
 
     public int GetSiteUnlockedLevel(int siteId)
     {
-        // Generated implementations: 3, 256 bytes total.
+        // Generated implementations: 3, 252 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -317,35 +318,44 @@ class MysekaiTopicsManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B24;
-        if (w8 != 0) goto B17;
+        if (w9 == 0) goto B39;
+        if (x19 == 0) goto B40;
+
+    B37:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B22;
+        goto B24;
+
+    B39:
+        UnresolvedCall();
+        if (x19 != 0) goto B37;
+
+    B40:
+        if (w10 != 0) goto B42;
         UnresolvedCall();
 
-    B17:
-        if (x20 != 0) goto B21;
-        if (w9 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B21:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B24;
+
+    B22:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         System.Linq.Enumerable.DefaultIfEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B24;
         System.Linq.Enumerable.Max(/* … */);
 
     B24:
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
 
-    B26:
+    B43:
         UnresolvedCall();
-        if (w8 == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B30;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B32;
         goto B33;
@@ -353,7 +363,7 @@ class MysekaiTopicsManager
     B30:
         return Result();
 
-    B31:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B33;
 
     B32:
@@ -438,12 +448,12 @@ class MysekaiTopicsManager
     B6:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -452,12 +462,12 @@ class MysekaiTopicsManager
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -466,12 +476,12 @@ class MysekaiTopicsManager
     B17:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
-    B20:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B22;
 
     B21:
@@ -495,21 +505,21 @@ class MysekaiTopicsManager
 
     B27:
         UnresolvedCall();
-        goto B31;
-        goto B31;
-        goto B31;
-        goto B31;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
 
-    B31:
+    B38:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B34;
+        if (ArmCondition.NE) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B25;
         UnresolvedCall();
 
-    B34:
+    B41:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -640,12 +650,12 @@ class MysekaiTopicsManager
     B7:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B25;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -654,12 +664,12 @@ class MysekaiTopicsManager
     B13:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -668,12 +678,12 @@ class MysekaiTopicsManager
     B18:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B38:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:

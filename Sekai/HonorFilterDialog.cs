@@ -10,14 +10,12 @@ class HonorFilterDialog
 
     private void OnChangeBonusOFF(bool check)
     {
-        // cmp w8, #0
         // cmp w1, #0
         return;
     }
 
     private void OnChangeBonusON(bool check)
     {
-        // cmp w8, #0xff
         return;
     }
 
@@ -30,14 +28,12 @@ class HonorFilterDialog
 
     B2:
         if (x0 == 0) goto B7;
-        // tst x20, #0xff
         UIPartsCheckBox.set_Check(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         if (x0 == 0) goto B7;
-        // tst x20, #0xff00
         UIPartsCheckBox.set_Check(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);

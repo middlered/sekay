@@ -10,17 +10,17 @@ class NpcAvatarRestObjective
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 1904 bytes, 132 blocks, 56 conditional branches.
+        // Async MoveNext: 1824 bytes, 126 blocks, 50 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.Mysekai.NPCAvatarModel.CompleteRest x1
         // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1964 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1884 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -11,48 +11,52 @@ class ResultState
 
     public TextureFromUIFactory CreateImageFactory(Vector2 generateImageSize)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B4:
+    B18:
         UnityEngine.Object.Instantiate<object>(/* … */);
-        if (w8 == 0) goto B7;
-        if (w8 != 0) goto B9;
-        goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if (w9 == 0) goto B23;
 
-    B7:
-        UnresolvedCall();
-        if (w8 != 0) goto B9;
+    B20:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
-    B8:
-        UnresolvedCall();
-        if (w8 == 0) goto B13;
-
-    B9:
-        if (w8 != 0) goto B11;
-
-    B10:
-        UnresolvedCall();
+    B21:
+        if (w8 == 0) goto B24;
 
     B11:
         if (x19 == 0) goto B15;
+
+    B12:
         // fcmp s0, s2
         // fcmp s1, s2
         UI.TextureFromUIFactory.Setup(/* … */);
         return Result();
 
+    B22:
+        UnresolvedCall();
+        if (w9 != 0) goto B20;
+
+    B23:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+
     B13:
         UnresolvedCall();
         if (w8 != 0) goto B11;
-        goto B10;
+
+    B24:
+        UnresolvedCall();
+        if (x19 != 0) goto B12;
 
     B15:
         UnresolvedCall();
@@ -107,8 +111,8 @@ class ResultState
         TailCall(Sekai.ScreenShotUtility.ShowPermissionDeniedDialog);
 
     B12:
-        if (w8 == 0) goto B23;
-        if (x19 != 0) goto B27;
+        if (w8 == 0) goto B36;
+        if (x1 != 0) goto B38;
         goto B24;
 
     B15:
@@ -125,26 +129,26 @@ class ResultState
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B22:
+    B35:
         TailCall(CP.LogUtility.LogError);
 
-    B23:
+    B36:
         UnresolvedCall();
-        if (x19 != 0) goto B27;
+        if (x1 != 0) goto B38;
 
     B24:
-        if (w9 != 0) goto B26;
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B26:
+    B37:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
 
-    B27:
+    B38:
         TailCall(Sekai.ScreenShotUtility.ShowPermissionAskDialog);
 
     B28:
@@ -210,36 +214,36 @@ class ResultState
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B12:
-        if (x20 == 0) goto B33;
+    B36:
+        if (x0 == 0) goto B33;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B17:
-        if (x20 == 0) goto B33;
+    B40:
+        if (x0 == 0) goto B33;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
-    B22:
+    B44:
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
 
-    B26:
+    B47:
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
         if (x8 == 0) goto B33;
         if (x8 == 0) goto B33;
@@ -311,7 +315,7 @@ class ResultState
 
     public UniTask ScreenShotAsync(TextureFromUIFactory factory, Action<Texture2D> finishCreatedTextureTask)
     {
-        // Async MoveNext: 2048 bytes, 123 blocks, 47 conditional branches.
+        // Async MoveNext: 1972 bytes, 120 blocks, 44 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ScreenLayerLotteryGame.DuplicatePerformanceRoot x1
@@ -324,11 +328,11 @@ class ResultState
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.Destroy x1
         // Async call: UnityEngine.Transform.set_localPosition x1
-        // Generated implementations: 4, 2176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2100 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

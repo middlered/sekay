@@ -22,16 +22,13 @@ class ScenarioPlaceInfo
         if (x20 == 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B5;
-
-    B4:
-        return;
-
-    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B8;
         // cmp w8, #1
         if (ArmCondition.NE) goto B4;
+
+    B4:
         return;
 
     B8:
@@ -63,7 +60,8 @@ class ScenarioPlaceInfo
     private void OnFinishedSlideIn(Action onFinished)
     {
         CP.SystemUtility.SafeCallback(/* … */);
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.ScenarioPlaceInfo.Hide);
 
     B2:
@@ -122,16 +120,16 @@ class ScenarioPlaceInfo
 
     private void SetPlaceName(string text)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void Show(string placeName, Action onFinished)
     {
-        // Generated implementations: 1, 92 bytes total.
+        // Generated implementations: 1, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

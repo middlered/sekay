@@ -46,29 +46,27 @@ class AuthoringToolMessageBase
     B2:
         if (x19 == 0) goto B14;
         System.String.IndexOf(/* … */);
-        if ((w0 & (1UL << 31)) != 0) goto B9;
+        if ((w0 & (1UL << 31)) != 0) goto B10;
         System.String.Substring(/* … */);
         System.Int32.TryParse(/* … */);
         if (w0 == 0) goto B10;
         System.String.Substring(/* … */);
-        // cmp w9, #2
-        if (ArmCondition.EQ) goto B11;
-        // cmp w9, #1
+        // cmp w8, #2
         if (ArmCondition.EQ) goto B12;
-        if (w9 != 0) goto B10;
-        goto B13;
-
-    B9:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B11;
+        if (w8 != 0) goto B10;
+        goto B19;
 
     B10:
         return Result();
 
     B11:
-        goto B13;
+        goto B19;
 
     B12:
 
-    B13:
+    B19:
         UnityEngine.JsonUtility.FromJson<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
 

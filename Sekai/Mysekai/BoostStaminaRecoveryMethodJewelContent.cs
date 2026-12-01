@@ -91,7 +91,7 @@ class BoostStaminaRecoveryMethodJewelContent
 
     public void Setup(MasterJewelBehavior master)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -113,38 +113,41 @@ class BoostStaminaRecoveryMethodJewelContent
         if (w0 == 0) goto B7;
         if (x20 == 0) goto B29;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B8;
+        if (x0 != 0) goto B30;
         goto B29;
 
     B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
 
-    B8:
+    B30:
         MasterDataManager.GetMasterMysekaiStaminas(/* … */);
-        if (w8 == 0) goto B11;
-        if (x21 != 0) goto B15;
-        goto B12;
+        if (w9 == 0) goto B33;
+        if (x1 == 0) goto B34;
 
-    B11:
-        UnresolvedCall();
-        if (x21 != 0) goto B15;
-
-    B12:
-        if (w9 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B15:
+    B32:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B18;
+
+    B16:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 != 0) goto B19;
         goto B29;
+
+    B33:
+        UnresolvedCall();
+        if (x1 != 0) goto B32;
+
+    B34:
+        if (w10 != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B16;
 
     B18:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -156,16 +159,16 @@ class BoostStaminaRecoveryMethodJewelContent
         if (x0 == 0) goto B29;
         MasterDataManager.GetMasterMysekaiStaminaRecovery(/* … */);
         if (x0 == 0) goto B29;
-        if (w8 != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B24:
-        if (w8 != 0) goto B26;
+    B38:
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B26:
+    B39:
         // fcmp s0, s1
-        // cmp w24, w8
+        // cmp w23, w8
         // cmp w8, #1
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -215,7 +218,7 @@ class BoostStaminaRecoveryMethodJewelContent
 
     private void UpdateView(int slideValue)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -300,8 +303,6 @@ class BoostStaminaRecoveryMethodJewelContent
         if (x23 == 0) goto B50;
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B50;
-        UI.CustomTextMesh.SetActive(/* … */);
-        if (x0 == 0) goto B50;
         // cmp w22, w25
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B50;
@@ -321,8 +322,12 @@ class BoostStaminaRecoveryMethodJewelContent
         if (x0 == 0) goto B50;
         MasterDataManager.GetMasterMysekaiStaminaRecovery(/* … */);
         if (x0 == 0) goto B50;
-        if (w8 == 0) goto B48;
-        if (w8 == 0) goto B49;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
+        UnresolvedCall();
+
+    B53:
+        if (w8 != 0) goto B44;
+        UnresolvedCall();
 
     B44:
         // fcmp s0, s1
@@ -337,24 +342,16 @@ class BoostStaminaRecoveryMethodJewelContent
         Mysekai.BoostStaminaRecoveryMethodJewelContent.UpdateBoostStaminaViewAfterConversion(/* … */);
         return;
 
-    B48:
-        UnresolvedCall();
-        if (w8 != 0) goto B44;
-
-    B49:
-        UnresolvedCall();
-        goto B44;
-
     B50:
         UnresolvedCall();
     }
 
     public int get_UseCrystalCount()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsSelectCost.get_SliderValue);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

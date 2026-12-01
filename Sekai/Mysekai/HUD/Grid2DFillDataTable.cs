@@ -247,20 +247,20 @@ class Grid2DFillDataTable
 
     B40:
         UnresolvedCall();
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
 
-    B44:
+    B49:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B48;
+        if (ArmCondition.NE) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B27;
         goto B34;
 
-    B48:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

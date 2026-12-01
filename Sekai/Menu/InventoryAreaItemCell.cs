@@ -15,10 +15,10 @@ class InventoryAreaItemCell
 
     public void OnClickButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -69,10 +69,10 @@ class InventoryAreaItemCell
         UI.CustomTextMesh.set_FontSize(/* … */);
         if (x0 == 0) goto B48;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B51;
         UnresolvedCall();
 
-    B10:
+    B51:
         if (x22 == 0) goto B48;
         UIPartsIcon.Setup(/* … */);
         UnresolvedCall();

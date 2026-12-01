@@ -235,28 +235,28 @@ class CardDetailViewDataBase
 
     B58:
         if (x8 == 0) goto B99;
-        if (w8 != 0) goto B61;
+        if (w9 != 0) goto B104;
         UnresolvedCall();
 
-    B61:
-        // cmp w21, #0
+    B104:
         CardUtility.GetCardLvMax(/* … */);
-        // cmp w8, w0
-        if (w8 != 0) goto B63;
+        // cmp w9, w8
+        if (w9 != 0) goto B106;
         UnresolvedCall();
 
-    B63:
+    B106:
         CardUtility.GetNeedsCardLvUpExp(/* … */);
         CardUtility.GetNeedsCardLvUpExp(/* … */);
         CardUtility.GetSkillLvMax(/* … */);
         // cmp w8, w0
-        if (w8 != 0) goto B65;
+        if (w9 != 0) goto B108;
         UnresolvedCall();
 
-    B65:
+    B108:
         CardUtility.GetNeedsSkillLvUpExp(/* … */);
         CardUtility.GetNeedsSkillLvUpExp(/* … */);
-        if (w8 == 0) goto B72;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B72;
         if (x0 == 0) goto B69;
         _ = MasterCardEpisodeModel.Title;
         UnresolvedCall();

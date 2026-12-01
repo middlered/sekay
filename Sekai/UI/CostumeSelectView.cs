@@ -62,18 +62,18 @@ class CostumeSelectView
         if (x20 == 0) goto B15;
         if (x3 == 0) goto B15;
         if (x0 == 0) goto B15;
-        CallIndirect(x9);
+        CallIndirect(x10);
         if (x0 == 0) goto B15;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B15;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
         if (x20 == 0) goto B15;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
@@ -86,16 +86,16 @@ class CostumeSelectView
 
     public void OnStart()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         DG.Tweening.ShortcutExtensions46.DOAnchorPos(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         if (x0 == 0) goto B7;
@@ -109,10 +109,10 @@ class CostumeSelectView
 
     public void RefreshScroller(bool resetContentPosition = true)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.FixedSizeReuseScroller.Refresh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

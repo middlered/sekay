@@ -5,14 +5,14 @@ class CardListFilterDialog
 {
     public CardListFilterDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<UI.CardListFilterSortSettingData>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     protected override void Awake()
@@ -76,12 +76,12 @@ class CardListFilterDialog
     B10:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -90,12 +90,12 @@ class CardListFilterDialog
     B16:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
         goto B21;
 
-    B19:
+    B35:
         if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B20:
@@ -119,21 +119,21 @@ class CardListFilterDialog
 
     B26:
         UnresolvedCall();
-        goto B30;
-        goto B30;
-        goto B30;
-        goto B30;
+        goto B36;
+        goto B36;
+        goto B36;
+        goto B36;
 
-    B30:
+    B36:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B33;
+        if (ArmCondition.NE) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
 
-    B33:
+    B39:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -141,7 +141,7 @@ class CardListFilterDialog
 
     private void ChangeCheckSelectedCharacter(CardList.FilterUnit filterUnit)
     {
-        // Generated implementations: 3, 916 bytes total.
+        // Generated implementations: 3, 904 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -166,29 +166,29 @@ class CardListFilterDialog
         ImprovedLinq.Any<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B20;
         UIPartsCheckBox.set_Check(/* … */);
-        if (w8 == 0) goto B8;
-        if (x21 != 0) goto B12;
+        if (w8 == 0) goto B22;
+        if (x1 != 0) goto B24;
         goto B9;
 
-    B8:
+    B22:
         UnresolvedCall();
-        if (x21 != 0) goto B12;
+        if (x1 != 0) goto B24;
 
     B9:
-        if (w9 != 0) goto B11;
+        if (w9 != 0) goto B23;
         UnresolvedCall();
 
-    B11:
+    B23:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B24:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B16;
-        if (x21 == 0) goto B17;
+        if (w8 == 0) goto B27;
+        if (x1 == 0) goto B28;
 
-    B14:
+    B26:
         System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B20;
 
@@ -196,15 +196,15 @@ class CardListFilterDialog
         UIPartsCheckBox.set_Check(/* … */);
         return;
 
-    B16:
+    B27:
         UnresolvedCall();
-        if (x21 != 0) goto B14;
+        if (x1 != 0) goto B26;
 
-    B17:
-        if (w9 != 0) goto B19;
+    B28:
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B19:
+    B29:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -217,7 +217,7 @@ class CardListFilterDialog
 
     private void ChangeCheckSelectedUnit(bool check, UnitType unit)
     {
-        // Generated implementations: 2, 448 bytes total.
+        // Generated implementations: 2, 440 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -241,12 +241,12 @@ class CardListFilterDialog
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -288,19 +288,19 @@ class CardListFilterDialog
 
     B24:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B27;
-        if (x21 != 0) goto B31;
-        goto B28;
+        if (w8 == 0) goto B50;
+        if (x19 != 0) goto B31;
+        goto B51;
 
-    B27:
+    B50:
         UnresolvedCall();
-        if (x21 != 0) goto B31;
+        if (x19 != 0) goto B31;
 
-    B28:
-        if (w9 != 0) goto B30;
+    B51:
+        if (w9 != 0) goto B52;
         UnresolvedCall();
 
-    B30:
+    B52:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -326,24 +326,24 @@ class CardListFilterDialog
 
     B37:
         UnresolvedCall();
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
-        goto B44;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
 
-    B44:
+    B53:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B47;
+        if (ArmCondition.NE) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B17;
         UnresolvedCall();
 
-    B47:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -371,7 +371,8 @@ class CardListFilterDialog
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
         if (x9 == 0) goto B17;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B5;
         UnresolvedCall();
         goto B5;
 
@@ -381,7 +382,7 @@ class CardListFilterDialog
 
     B12:
         if (x11 == 0) goto B17;
-        if (w11 != 0) goto B17;
+        if ((w11 & (1UL << 0)) != 0) goto B17;
         // cmp w10, w9
         if (ArmCondition.LT) goto B12;
 
@@ -419,12 +420,12 @@ class CardListFilterDialog
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -434,17 +435,17 @@ class CardListFilterDialog
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B26;
-        if (w9 != 0) goto B6;
+        if ((w9 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         goto B6;
 
     B15:
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -454,7 +455,7 @@ class CardListFilterDialog
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B26;
-        if (w8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
 
     B22:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -479,23 +480,23 @@ class CardListFilterDialog
 
     B29:
         UnresolvedCall();
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
 
-    B35:
+    B43:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B24;
         UnresolvedCall();
 
-    B38:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -523,7 +524,7 @@ class CardListFilterDialog
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
         if (x9 == 0) goto B17;
-        if (w9 != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         goto B5;
 
@@ -533,7 +534,7 @@ class CardListFilterDialog
 
     B12:
         if (x11 == 0) goto B17;
-        if (w11 == 0) goto B17;
+        if ((w11 & (1UL << 0)) == 0) goto B17;
         // cmp w10, w9
         if (ArmCondition.LT) goto B12;
 
@@ -568,7 +569,7 @@ class CardListFilterDialog
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
         if (x9 == 0) goto B17;
-        if (w9 != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         goto B5;
 
@@ -578,7 +579,7 @@ class CardListFilterDialog
 
     B12:
         if (x11 == 0) goto B17;
-        if (w11 == 0) goto B17;
+        if ((w11 & (1UL << 0)) == 0) goto B17;
         // cmp w10, w9
         if (ArmCondition.LT) goto B12;
 
@@ -615,7 +616,7 @@ class CardListFilterDialog
         if (x0 == 0) goto B17;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
         if (x8 == 0) goto B17;
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
@@ -644,8 +645,7 @@ class CardListFilterDialog
         CardListFilterDialog.GetUnCheckedCharacterIds(/* … */);
         if (x20 == 0) goto B5;
         UnresolvedCall();
-        CP.SystemUtility.SafeCallback(/* … */);
-        TailJumpIndirect(x2);
+        TailCall(Sekai.Common2ButtonDialog.OnClickOK);
 
     B5:
         UnresolvedCall();
@@ -653,10 +653,10 @@ class CardListFilterDialog
 
     private void OnFilterAnotherCutInSelectedIndexChanged(int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -827,7 +827,7 @@ class CardListFilterDialog
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
         if (x9 == 0) goto B17;
-        if (w9 != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         goto B5;
 
@@ -837,7 +837,7 @@ class CardListFilterDialog
 
     B12:
         if (x11 == 0) goto B17;
-        if (w11 == 0) goto B17;
+        if ((w11 & (1UL << 0)) == 0) goto B17;
         // cmp w10, w9
         if (ArmCondition.LT) goto B12;
 
@@ -863,7 +863,7 @@ class CardListFilterDialog
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         _ = UnityEngine.Object.name;
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B23;
         System.Enum.TryParse<__Il2CppFullySharedGenericStructType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
 
@@ -872,7 +872,7 @@ class CardListFilterDialog
         CardListFilterDialog.SetupUnits(/* … */);
         return;
 
-    B8:
+    B23:
         UnresolvedCall();
         System.Enum.TryParse<__Il2CppFullySharedGenericStructType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
@@ -1022,7 +1022,7 @@ class CardListFilterDialog
 
     private void SelectEventBonus()
     {
-        // Generated implementations: 3, 340 bytes total.
+        // Generated implementations: 3, 336 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1059,20 +1059,20 @@ class CardListFilterDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B38;
         MasterDataManager.GetMasterEventDeckBonuses(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B8:
-        if (x22 != 0) goto B12;
-        if (w9 != 0) goto B11;
+    B40:
+        if (x1 != 0) goto B43;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B11:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B43:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
@@ -1200,10 +1200,10 @@ class CardListFilterDialog
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x2
         // Async call: UnityEngine.GameObject.SetActive x1
         // Generated implementations: 2, 1148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1218,8 +1218,8 @@ class CardListFilterDialog
 
     private void SetupCharacterList()
     {
-        // Generated implementations: 7, 776 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 760 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1247,158 +1247,161 @@ class CardListFilterDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B64:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B72;
         UIPartsCheckBox.set_OnPointerClickAction(/* … */);
-        if (x8 == 0) goto B62;
+        if (x8 == 0) goto B72;
 
-    B5:
-        // cmp x20, x8
+    B65:
+        // cmp x26, x8
         if (ArmCondition.GE) goto B21;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B62;
+        if (x20 == 0) goto B72;
         UnresolvedCall();
         CharacterUtility.FilterTypeToUnitType(/* … */);
-        if (x8 == 0) goto B62;
-        // cmp x20, x9
-        if (ArmCondition.HS) goto B63;
-        if (x0 == 0) goto B62;
+        if (x8 == 0) goto B72;
+        // cmp x26, x9
+        if (ArmCondition.HS) goto B62;
+        if (x0 == 0) goto B72;
         UIPartsCheckBox.set_OnPointerClickAction(/* … */);
         CharacterUtility.GetUnitCharacters(/* … */);
-        if (x8 == 0) goto B62;
-        // cmp x20, x9
-        if (ArmCondition.HS) goto B63;
+        if (x8 == 0) goto B72;
+        // cmp x26, x9
+        if (ArmCondition.HS) goto B62;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B62;
+        if (x22 == 0) goto B72;
         UIPartsCheckBox.set_Check(/* … */);
-        if (x8 == 0) goto B62;
-        // cmp x20, x9
-        if (ArmCondition.HS) goto B63;
-        if (x0 == 0) goto B62;
+        if (x8 == 0) goto B72;
+        // cmp x26, x9
+        if (ArmCondition.HS) goto B62;
+        if (x0 == 0) goto B72;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (x8 == 0) goto B62;
+        if (x8 == 0) goto B72;
         // cmp x10, x9
-        if (ArmCondition.HS) goto B63;
+        if (ArmCondition.HS) goto B62;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B62;
+        if (x21 == 0) goto B72;
         UIPartsCheckBox.set_OnPointerClickAction(/* … */);
-        if (x8 != 0) goto B5;
-        goto B62;
+        if (x8 != 0) goto B65;
+
+    B72:
+        UnresolvedCall();
 
     B21:
-        if (x8 == 0) goto B62;
-        goto B24;
+        if (x8 == 0) goto B72;
+        goto B73;
 
     B23:
-        if (x8 == 0) goto B62;
+        if (x8 == 0) goto B72;
 
-    B24:
-        // cmp w27, w9
+    B73:
+        // cmp w28, w9
         if (ArmCondition.GE) goto B44;
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B72;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B72;
         // cmp w8, #1
         if (ArmCondition.LT) goto B23;
 
-    B29:
+    B74:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B62;
+        if (x22 == 0) goto B72;
         UnresolvedCall();
-        // cmp x28, x8
-        if (ArmCondition.HS) goto B63;
+        // cmp x26, x8
+        if (ArmCondition.HS) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B62;
+        if (x21 == 0) goto B72;
         UnresolvedCall();
-        if (x8 == 0) goto B62;
-        if (x0 == 0) goto B62;
+        if (x8 == 0) goto B72;
+        if (x0 == 0) goto B72;
         UIPartsCharacterIconAndCheckBox.set_OnPointerClickAction(/* … */);
-        if (x8 == 0) goto B62;
-        if (x2 == 0) goto B62;
-        if (x0 == 0) goto B62;
+        if (x8 == 0) goto B72;
+        if (x2 == 0) goto B72;
+        if (x0 == 0) goto B72;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (x24 == 0) goto B62;
-        if (x8 == 0) goto B62;
+        if (x23 == 0) goto B72;
+        if (x8 == 0) goto B72;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.All<__Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B62;
+        if (x22 == 0) goto B72;
         UIPartsCharacterIconAndCheckBox.set_Check(/* … */);
-        if (x8 == 0) goto B62;
+        if (x8 == 0) goto B72;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B62;
+        if (x22 == 0) goto B72;
         UIPartsCharacterIconAndCheckBox.set_OnPointerClickAction(/* … */);
-        // cmp x28, x8
-        if (ArmCondition.LT) goto B29;
+        // cmp x26, x8
+        if (ArmCondition.LT) goto B74;
         goto B23;
 
     B44:
-        if (x0 == 0) goto B62;
+        if (x0 == 0) goto B72;
         UIPartsCheckBox.set_OnPointerClickAction(/* … */);
-        if (w8 == 0) goto B48;
-        if (x22 != 0) goto B52;
+        if (w8 == 0) goto B83;
+        if (x1 != 0) goto B85;
         goto B49;
 
-    B48:
+    B83:
         UnresolvedCall();
-        if (x22 != 0) goto B52;
+        if (x1 != 0) goto B85;
 
     B49:
-        if (w9 != 0) goto B51;
+        if (w9 != 0) goto B84;
         UnresolvedCall();
 
-    B51:
+    B84:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B52:
+    B85:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B55;
-        if (x22 != 0) goto B59;
-        goto B56;
+        if (w8 == 0) goto B88;
+        if (x1 == 0) goto B89;
 
-    B55:
+    B87:
+        System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
+        if (x20 != 0) goto B60;
+        goto B72;
+
+    B88:
         UnresolvedCall();
-        if (x22 != 0) goto B59;
+        if (x1 != 0) goto B87;
 
-    B56:
-        if (w9 != 0) goto B58;
+    B89:
+        if (w9 != 0) goto B90;
         UnresolvedCall();
 
-    B58:
+    B90:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B59:
         System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B62;
+        if (x20 == 0) goto B72;
+
+    B60:
         UIPartsCheckBox.set_Check(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B62;
+        if (x20 == 0) goto B72;
         UIPartsCheckBox.set_OnPointerClickAction(/* … */);
         return;
 
     B62:
-        UnresolvedCall();
-
-    B63:
         UnresolvedCall();
     }
 
@@ -1413,7 +1416,8 @@ class CardListFilterDialog
 
     B2:
         if (x8 == 0) goto B12;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B12;
@@ -1480,7 +1484,7 @@ class CardListFilterDialog
 
     private void SetupUnits()
     {
-        // Generated implementations: 2, 448 bytes total.
+        // Generated implementations: 2, 440 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1505,21 +1509,21 @@ class CardListFilterDialog
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B145;
+        if (x8 == 0) goto B215;
         // cmp w8, #4
         // cmp w8, #1
-        if (x0 == 0) goto B145;
+        if (x0 == 0) goto B215;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B105;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B188;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B188:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1528,12 +1532,12 @@ class CardListFilterDialog
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B189;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B189:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -1546,18 +1550,18 @@ class CardListFilterDialog
         if (ArmCondition.NE) goto B20;
 
     B17:
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B190;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
     B20:
-        if ((w9 & (1UL << 0)) != 0) goto B33;
+        if ((w9 & (1UL << 0)) != 0) goto B191;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B34;
         goto B35;
 
-    B23:
+    B190:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -1566,21 +1570,21 @@ class CardListFilterDialog
     B25:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B129;
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B130;
-        _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B131;
-        _ = UnityEngine.Component.gameObject;
+        _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B132;
+        _ = UnityEngine.Transform.parent;
+        if (x0 == 0) goto B129;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B130;
         _ = UnityEngine.GameObject.activeSelf;
         if ((w0 & (1UL << 0)) != 0) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B40;
+        if ((w9 & (1UL << 0)) != 0) goto B192;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B41;
         goto B42;
 
-    B33:
+    B191:
         if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B34:
@@ -1592,12 +1596,12 @@ class CardListFilterDialog
         // cmp w8, #6
         if (ArmCondition.EQ) goto B17;
         if (w24 == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B85;
+        if ((w9 & (1UL << 0)) != 0) goto B198;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B86;
         goto B87;
 
-    B40:
+    B192:
         if ((w9 & (1UL << 0)) != 0) goto B42;
 
     B41:
@@ -1606,20 +1610,20 @@ class CardListFilterDialog
     B42:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B133;
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B134;
-        _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B135;
-        _ = UnityEngine.Component.gameObject;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B133;
+        _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B136;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B134;
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B49;
+        if ((w9 & (1UL << 0)) != 0) goto B193;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B50;
         goto B51;
 
-    B49:
+    B193:
         if ((w9 & (1UL << 0)) != 0) goto B51;
 
     B50:
@@ -1635,12 +1639,12 @@ class CardListFilterDialog
     B53:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B74;
-        if ((w9 & (1UL << 0)) != 0) goto B57;
+        if ((w9 & (1UL << 0)) != 0) goto B194;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B58;
         goto B59;
 
-    B57:
+    B194:
         if ((w9 & (1UL << 0)) != 0) goto B59;
 
     B58:
@@ -1650,12 +1654,12 @@ class CardListFilterDialog
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if ((w9 & (1UL << 0)) != 0) goto B62;
+        if ((w9 & (1UL << 0)) != 0) goto B195;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B63;
         goto B64;
 
-    B62:
+    B195:
         if ((w9 & (1UL << 0)) != 0) goto B64;
 
     B63:
@@ -1669,12 +1673,12 @@ class CardListFilterDialog
         if (x0 == 0) goto B93;
         // cmp w8, w20
         if (ArmCondition.NE) goto B53;
-        if ((w9 & (1UL << 0)) != 0) goto B70;
+        if ((w9 & (1UL << 0)) != 0) goto B196;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B71;
         goto B72;
 
-    B70:
+    B196:
         if ((w9 & (1UL << 0)) != 0) goto B72;
 
     B71:
@@ -1697,12 +1701,12 @@ class CardListFilterDialog
         if (w21 != 0) goto B106;
 
     B78:
-        if ((w9 & (1UL << 0)) != 0) goto B81;
+        if ((w9 & (1UL << 0)) != 0) goto B197;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B82;
         goto B83;
 
-    B81:
+    B197:
         if ((w9 & (1UL << 0)) != 0) goto B83;
 
     B82:
@@ -1715,7 +1719,7 @@ class CardListFilterDialog
         UIPartsCheckBox.set_Check(/* … */);
         goto B5;
 
-    B85:
+    B198:
         if ((w9 & (1UL << 0)) != 0) goto B87;
 
     B86:
@@ -1745,18 +1749,18 @@ class CardListFilterDialog
     B94:
         UnresolvedCall();
         goto B144;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
-        goto B103;
+        goto B199;
+        goto B199;
+        goto B199;
+        goto B199;
+        goto B199;
+        goto B199;
+        goto B199;
+        goto B199;
 
-    B103:
-        // cmp w20, #1
-        if (ArmCondition.NE) goto B146;
+    B199:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B183;
         UnresolvedCall();
         UnresolvedCall();
         goto B75;
@@ -1765,7 +1769,7 @@ class CardListFilterDialog
 
     B106:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B186;
+        if (x20 != 0) goto B235;
 
     B107:
         // cmp w21, #0xb
@@ -1773,56 +1777,68 @@ class CardListFilterDialog
         if (w21 != 0) goto B128;
 
     B109:
-        if (w8 == 0) goto B112;
-        if (x22 != 0) goto B116;
+        if (w8 == 0) goto B202;
+        if (x1 != 0) goto B204;
         goto B113;
 
-    B112:
+    B202:
         UnresolvedCall();
-        if (x22 != 0) goto B116;
+        if (x1 != 0) goto B204;
 
     B113:
-        if (w9 != 0) goto B115;
+        if (w9 != 0) goto B203;
         UnresolvedCall();
 
-    B115:
+    B203:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B116:
+    B204:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B119;
-        if (x22 != 0) goto B123;
-        goto B120;
+        if (w8 == 0) goto B207;
+        if (x1 == 0) goto B208;
 
-    B119:
+    B206:
+        System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
+        if (x20 != 0) goto B124;
+        goto B215;
+
+    B207:
         UnresolvedCall();
-        if (x22 != 0) goto B123;
+        if (x1 != 0) goto B206;
 
-    B120:
-        if (w9 != 0) goto B122;
+    B208:
+        if (w9 != 0) goto B209;
         UnresolvedCall();
 
-    B122:
+    B209:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B123:
         System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B145;
+        if (x20 == 0) goto B215;
+
+    B124:
         UIPartsCheckBox.set_Check(/* … */);
-        if (x0 == 0) goto B145;
+        if (x0 == 0) goto B215;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B127;
+        if (w9 != 0) goto B212;
         UnresolvedCall();
 
-    B127:
+    B212:
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
 
     B128:
         return;
+
+    B183:
+
+    B213:
+        UnresolvedCall();
+
+    B214:
+        goto B233;
 
     B129:
         UnresolvedCall();
@@ -1885,63 +1901,60 @@ class CardListFilterDialog
 
     B144:
 
-    B145:
+    B215:
         UnresolvedCall();
+        goto B213;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B232;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
 
-    B146:
-        UnresolvedCall();
-        goto B184;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
-        goto B183;
+    B232:
+        goto B214;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
+        goto B233;
 
-    B183:
-
-    B184:
-        // cmp w20, #1
-        if (ArmCondition.NE) goto B187;
+    B233:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B236;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B107;
 
-    B186:
+    B235:
         UnresolvedCall();
 
-    B187:
+    B236:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1960,7 +1973,7 @@ class CardListFilterDialog
 
     private void UpdateList()
     {
-        // Generated implementations: 7, 776 bytes total.
+        // Generated implementations: 7, 760 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1991,184 +2004,183 @@ class CardListFilterDialog
 
     B2:
         CardListFilterDialog.SetupUnits(/* … */);
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B76;
         UnresolvedCall();
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B76;
         UnresolvedCall();
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B76;
         UnresolvedCall();
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B76;
         UnresolvedCall();
-        if (x8 == 0) goto B74;
-        if (x0 == 0) goto B74;
+        if (x8 == 0) goto B76;
+        if (x0 == 0) goto B76;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
-        if (x8 == 0) goto B74;
-        if (x0 == 0) goto B74;
+        if (x8 == 0) goto B76;
+        if (x0 == 0) goto B76;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
-        if (x8 == 0) goto B74;
+        if (x8 == 0) goto B76;
         Extensions.CardListExtensions.GetDisplayIndex(/* … */);
-        if (x20 == 0) goto B74;
+        if (x20 == 0) goto B76;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
-        if (x8 == 0) goto B74;
-        if (x0 == 0) goto B74;
+        if (x8 == 0) goto B76;
+        if (x0 == 0) goto B76;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B76;
         UIPartsCheckBox.set_OnPointerClickAction(/* … */);
-        if (x8 == 0) goto B74;
+        if (x8 == 0) goto B76;
 
     B17:
         // cmp x25, x8
         if (ArmCondition.GE) goto B30;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B74;
+        if (x20 == 0) goto B76;
         UnresolvedCall();
         CharacterUtility.FilterTypeToUnitType(/* … */);
-        if (x8 == 0) goto B74;
+        if (x8 == 0) goto B76;
         // cmp x25, x9
-        if (ArmCondition.HS) goto B75;
-        if (x0 == 0) goto B74;
+        if (ArmCondition.HS) goto B74;
+        if (x0 == 0) goto B76;
         UIPartsCheckBox.set_OnPointerClickAction(/* … */);
         CharacterUtility.GetUnitCharacters(/* … */);
-        if (x8 == 0) goto B74;
+        if (x8 == 0) goto B76;
         // cmp x25, x9
-        if (ArmCondition.HS) goto B75;
+        if (ArmCondition.HS) goto B74;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (x22 == 0) goto B74;
+        if (x22 == 0) goto B76;
         UIPartsCheckBox.set_Check(/* … */);
-        if (x8 == 0) goto B74;
+        if (x8 == 0) goto B76;
         // cmp x25, x9
-        if (ArmCondition.HS) goto B75;
+        if (ArmCondition.HS) goto B74;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B74;
+        if (x21 == 0) goto B76;
         UIPartsCheckBox.set_OnPointerClickAction(/* … */);
         if (x8 != 0) goto B17;
-        goto B74;
+
+    B76:
+        UnresolvedCall();
 
     B30:
-        if (x8 == 0) goto B74;
+        if (x8 == 0) goto B76;
         goto B33;
 
     B32:
-        if (x8 == 0) goto B74;
+        if (x8 == 0) goto B76;
 
     B33:
         // cmp w26, w9
-        if (ArmCondition.GE) goto B53;
-        if (x0 == 0) goto B74;
+        if (ArmCondition.GE) goto B77;
+        if (x0 == 0) goto B76;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B76;
         // cmp w8, #1
         if (ArmCondition.LT) goto B32;
 
     B38:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B74;
+        if (x22 == 0) goto B76;
         UnresolvedCall();
         // cmp x27, x8
-        if (ArmCondition.HS) goto B75;
+        if (ArmCondition.HS) goto B74;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B74;
+        if (x21 == 0) goto B76;
         UnresolvedCall();
-        if (x8 == 0) goto B74;
-        if (x0 == 0) goto B74;
+        if (x8 == 0) goto B76;
+        if (x0 == 0) goto B76;
         UIPartsCharacterIconAndCheckBox.set_OnPointerClickAction(/* … */);
-        if (x8 == 0) goto B74;
-        if (x2 == 0) goto B74;
-        if (x0 == 0) goto B74;
+        if (x8 == 0) goto B76;
+        if (x2 == 0) goto B76;
+        if (x0 == 0) goto B76;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (x23 == 0) goto B74;
-        if (x8 == 0) goto B74;
+        if (x23 == 0) goto B76;
+        if (x8 == 0) goto B76;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.All<__Il2CppFullySharedGenericType>(/* … */);
-        if (x22 == 0) goto B74;
+        if (x22 == 0) goto B76;
         UIPartsCharacterIconAndCheckBox.set_Check(/* … */);
-        if (x8 == 0) goto B74;
+        if (x8 == 0) goto B76;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B74;
+        if (x22 == 0) goto B76;
         UIPartsCharacterIconAndCheckBox.set_OnPointerClickAction(/* … */);
         // cmp x27, x8
         if (ArmCondition.LT) goto B38;
         goto B32;
 
-    B53:
+    B77:
         CardListFilterDialog.SetRarityFilterType(/* … */);
         CardListFilterDialog.SetupSkillFilterType(/* … */);
         CardListFilterDialog.SetupFilterCostume(/* … */);
-        if (w8 == 0) goto B56;
-        if (x22 != 0) goto B60;
-        goto B57;
-
-    B56:
-        UnresolvedCall();
-        if (x22 != 0) goto B60;
-
-    B57:
-        if (w9 != 0) goto B59;
+        if (w8 != 0) goto B79;
         UnresolvedCall();
 
-    B59:
+    B79:
+        if (x1 != 0) goto B81;
+        if (w9 != 0) goto B80;
+        UnresolvedCall();
+
+    B80:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B60:
+    B81:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B63;
-        if (x22 != 0) goto B67;
-        goto B64;
+        if (w8 == 0) goto B84;
+        if (x1 == 0) goto B85;
 
-    B63:
+    B83:
+        System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
+        if (x20 != 0) goto B68;
+        goto B76;
+
+    B84:
         UnresolvedCall();
-        if (x22 != 0) goto B67;
+        if (x1 != 0) goto B83;
 
-    B64:
-        if (w9 != 0) goto B66;
+    B85:
+        if (w9 != 0) goto B86;
         UnresolvedCall();
 
-    B66:
+    B86:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B67:
         System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B74;
+        if (x20 == 0) goto B76;
+
+    B68:
         UIPartsCheckBox.set_Check(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B74;
+        if (x20 == 0) goto B76;
         UIPartsCheckBox.set_OnPointerClickAction(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B74;
+        if (x20 == 0) goto B76;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B74;
+        if (x20 == 0) goto B76;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B74;
+        if (x20 == 0) goto B76;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B74;
+        if (x20 == 0) goto B76;
         UnresolvedCall();
         return;
 
     B74:
-        UnresolvedCall();
-
-    B75:
         UnresolvedCall();
     }
 

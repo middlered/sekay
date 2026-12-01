@@ -5,10 +5,10 @@ class TextureWipeController
 {
     public TextureWipeController()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -19,7 +19,7 @@ class TextureWipeController
 
     public void FadeIn(float duration, Vector2 position, Action onFinished)
     {
-        // Generated implementations: 3, 204 bytes total.
+        // Generated implementations: 3, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -77,7 +77,7 @@ class TextureWipeController
 
     public void FadeOut(float duration, Vector2 position, Action onFinished)
     {
-        // Generated implementations: 3, 204 bytes total.
+        // Generated implementations: 3, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -175,8 +175,8 @@ class TextureWipeController
         if (x0 == 0) goto B24;
         UnityEngine.Material.GetTexture(/* … */);
         if (x0 == 0) goto B12;
-        // cmp x10, x9
-        // cmp x10, x9
+        // cmp x9, x8
+        // cmp x9, x8
         goto B13;
 
     B12:
@@ -294,8 +294,8 @@ class TextureWipeController
 
     public void SetPosition(Vector2 position)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B6;
 
     B2:
         if (w8 == 0) goto B7;
@@ -304,9 +304,9 @@ class TextureWipeController
         if (x20 != 0) goto B8;
         goto B10;
 
-    B5:
+    B12:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B6:
         UnresolvedCall();

@@ -101,19 +101,17 @@ class ChangeFixtureCharacterMouthTextureTrack
         if ((w8 & (1UL << 0)) == 0) goto B19;
 
     B5:
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B26;
 
-    B6:
+    B24:
         if ((w8 & (1UL << 0)) != 0) goto B8;
-
-    B7:
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B10:
+    B25:
         CP.LogUtility.LogError(/* … */);
 
     B11:
@@ -146,12 +144,11 @@ class ChangeFixtureCharacterMouthTextureTrack
 
     B19:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B24;
 
-    B20:
+    B26:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
+        goto B24;
 
     B22:
         // cmp x9, x8

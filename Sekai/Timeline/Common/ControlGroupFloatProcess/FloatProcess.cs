@@ -85,11 +85,11 @@ class FloatProcess
 
     B2:
         // cmp w22, #1
-        if (ArmCondition.LT) goto B28;
+        if (ArmCondition.LT) goto B36;
         // fcmp d8, #0.0
-        if (ArmCondition.MI) goto B28;
+        if (ArmCondition.MI) goto B36;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B28;
+        if ((w0 & (1UL << 0)) != 0) goto B36;
         if (w8 == 0) goto B10;
         if (x23 == 0) goto B31;
         UnresolvedCall();
@@ -103,13 +103,13 @@ class FloatProcess
         if (x21 == 0) goto B31;
         if (x20 == 0) goto B27;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B28;
+        if (ArmCondition.LT) goto B36;
 
     B14:
         UnresolvedCall();
         // cmp w22, w8
         if (ArmCondition.LT) goto B14;
-        goto B28;
+        goto B36;
 
     B16:
 
@@ -118,42 +118,40 @@ class FloatProcess
         if (x8 == 0) goto B31;
         if (x21 == 0) goto B31;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B36;
         Timeline.Common.MoveOffset.MoveOffsetImpl.CalcOffset(/* … */);
         // cmp w8, #1
-        if (ArmCondition.LT) goto B28;
+        if (ArmCondition.LT) goto B36;
         if (x20 == 0) goto B29;
 
     B23:
         if (x0 == 0) goto B31;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B31;
-        UnresolvedCall();
-        // cmp w26, #0
+        if (x0 == 0) goto B31;
+        // cmp w8, #0
         UnityEngine.AnimationCurve.Evaluate(/* … */);
         UnresolvedCall();
         // cmp w22, w8
         if (ArmCondition.LT) goto B23;
-        goto B28;
+        goto B36;
 
     B27:
         // cmp w8, #0
         if (ArmCondition.GT) goto B31;
 
-    B28:
+    B36:
         return;
 
     B29:
         if (x0 == 0) goto B31;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 != 0) goto B32;
+        if (x0 != 0) goto B38;
 
     B31:
         UnresolvedCall();
 
-    B32:
-        UnresolvedCall();
-        // cmp w21, #0
+    B38:
+        // cmp w8, #0
         UnityEngine.AnimationCurve.Evaluate(/* … */);
         UnresolvedCall();
     }

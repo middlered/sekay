@@ -54,7 +54,7 @@ class InventoryItemDetailDialog
 
     private UniTask OpenInventoryPamphletDetail(string assetBundleName)
     {
-        // Async MoveNext: 2236 bytes, 123 blocks, 52 conditional branches.
+        // Async MoveNext: 2156 bytes, 117 blocks, 46 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -68,11 +68,11 @@ class InventoryItemDetailDialog
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 2408 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2328 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -92,15 +92,14 @@ class InventoryItemDetailDialog
 
     B2:
         if (x19 == 0) goto B26;
-        if (w8 == 0) goto B6;
-        // cmp w8, #0
-        if (x20 != 0) goto B7;
-        goto B26;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B29;
+        goto B30;
 
-    B6:
+    B29:
+
+    B30:
         if (x20 == 0) goto B26;
-
-    B7:
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -121,16 +120,15 @@ class InventoryItemDetailDialog
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B26;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
         if (x0 == 0) goto B26;
         _ = MasterMaterialModel.FlavorText2;
-        if (x21 != 0) goto B22;
-        goto B26;
+        goto B34;
 
-    B21:
+    B33:
+
+    B34:
         if (x21 == 0) goto B26;
-
-    B22:
         UI.CustomTextMesh.SetText(/* … */);
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
@@ -149,7 +147,7 @@ class InventoryItemDetailDialog
 
     public void SetupAreaItem(int id)
     {
-        // Generated implementations: 2, 80 bytes total.
+        // Generated implementations: 2, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -181,11 +179,11 @@ class InventoryItemDetailDialog
         if (x23 == 0) goto B25;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
         if (x8 == 0) goto B25;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B10:
-        if (x8 == 0) goto B25;
+    B30:
+        if (x0 == 0) goto B25;
         UIPartsIcon.Setup(/* … */);
         if (x0 == 0) goto B25;
         UI.CustomTextMesh.SetText(/* … */);
@@ -232,7 +230,7 @@ class InventoryItemDetailDialog
 
     private void SetupPositiveButton(InventoryItemDataBase.Setting data)
     {
-        // Generated implementations: 2, 756 bytes total.
+        // Generated implementations: 2, 748 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -253,7 +251,7 @@ class InventoryItemDetailDialog
         // cmp w8, #0x24
         if (ArmCondition.EQ) goto B14;
         // cmp w8, #0x1e
-        if (ArmCondition.NE) goto B19;
+        if (ArmCondition.NE) goto B27;
         if (x0 == 0) goto B26;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B26;
@@ -266,9 +264,6 @@ class InventoryItemDetailDialog
     B11:
         if (x0 == 0) goto B26;
         TailCall(Sekai.UI.CustomButton.SetActive);
-
-    B13:
-        TailCall(Sekai.InventoryItemDetailDialog.SetupVirtualLiveTransitionItem);
 
     B14:
         if (x0 == 0) goto B26;
@@ -283,8 +278,12 @@ class InventoryItemDetailDialog
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
 
-    B19:
-        if (w8 == 0) goto B23;
+    B13:
+        TailCall(Sekai.InventoryItemDetailDialog.SetupVirtualLiveTransitionItem);
+
+    B27:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
         if (x0 == 0) goto B26;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B26;
@@ -337,7 +336,7 @@ class InventoryItemDetailDialog
 
     private void SetupVirtualLiveTransitionItem(InventoryItemDataBase.Setting setting)
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -377,44 +376,45 @@ class InventoryItemDetailDialog
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B12;
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
+        if (x19 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
         MasterDataManager.GetMasterVirtualLiveTransitionItem(/* … */);
         if (x0 == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B9;
         MasterDataManager.GetMasterVirtualLive(/* … */);
         if (x0 == 0) goto B11;
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
+        if (w9 == 0) goto B15;
         TailCall(Sekai.VirtualLiveUtility.GoToVirtualLiveScene);
 
     B11:
         return;
 
-    B12:
+    B15:
+        UnresolvedCall();
+        TailCall(Sekai.VirtualLiveUtility.GoToVirtualLiveScene);
+
+    B9:
         UnresolvedCall();
     }
 
     private void UpdateView(int slideValue)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int get_SelectedCost()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsSelectCost.get_SliderValue);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -31,28 +31,28 @@ class MusicSelectSortFilterData
 
     public void Save()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetFilterType(MusicSelectClearFilterType clearFilterType, MusicSelectMusicFilterType musicFilterType, MusicSelectMVFilterType[] unCheckedFilterMVTypes)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MusicSelectSortFilterConfigBase.SetFilterType);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetFilterType(MusicSelectFilterSortDialogBase.SettingData settingData)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MusicSelectSortFilterConfigBase.SetFilterType);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -63,10 +63,10 @@ class MusicSelectSortFilterData
 
     public void SetSortType(MusicSelectSortType sortType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.MusicSelectSortFilterConfigBase.SetSortType);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

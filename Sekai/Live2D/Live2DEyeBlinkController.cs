@@ -120,7 +120,7 @@ class Live2DEyeBlinkController
 
     public void PlayCommand(float closingTime, float closedTime, float openingTime)
     {
-        // Generated implementations: 2, 48 bytes total.
+        // Generated implementations: 2, 44 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -215,10 +215,10 @@ class Live2DEyeBlinkController
         if (ArmCondition.NE) goto B2;
 
     B2:
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
         return;
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 

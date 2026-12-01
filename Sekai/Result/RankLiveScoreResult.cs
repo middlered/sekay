@@ -10,16 +10,16 @@ class RankLiveScoreResult
 
     public UniTask PlayCountUp(CancellationToken token)
     {
-        // Async MoveNext: 1288 bytes, 55 blocks, 19 conditional branches.
+        // Async MoveNext: 1280 bytes, 55 blocks, 19 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.RankLive.Result.RankLiveScoreResultSoundController.PlayResultCountUpLoopSe x1
         // Async call: Sekai.RankLive.Result.RankLiveScoreResultSoundController.PlayResultCountUpStopSe x1
-        // Generated implementations: 2, 1300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1292 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -36,10 +36,10 @@ class RankLiveScoreResult
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Generated implementations: 3, 792 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -56,10 +56,10 @@ class RankLiveScoreResult
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Generated implementations: 3, 792 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -70,17 +70,17 @@ class RankLiveScoreResult
 
     public UniTask PlayEndAnimation()
     {
-        // Async MoveNext: 1168 bytes, 73 blocks, 33 conditional branches.
+        // Async MoveNext: 1112 bytes, 70 blocks, 30 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.UI.UITextureLoader.Unload x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -90,15 +90,15 @@ class RankLiveScoreResult
 
     public UniTask PlayStartAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1044 bytes, 61 blocks, 28 conditional branches.
+        // Async MoveNext: 1000 bytes, 58 blocks, 25 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1056 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1012 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -109,13 +109,13 @@ class RankLiveScoreResult
 
     public UniTask PlayUpAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1016 bytes, 60 blocks, 27 conditional branches.
+        // Async MoveNext: 972 bytes, 57 blocks, 24 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Generated implementations: 2, 1028 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 984 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -155,13 +155,13 @@ class RankLiveScoreResult
 
     B6:
         if (x8 == 0) goto B19;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B9:
+    B22:
         MusicUtility.GetJacketResourceInfo(/* … */);
-        if (w8 == 0) goto B16;
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
 
     B11:
         if (w8 == 0) goto B18;
@@ -180,9 +180,9 @@ class RankLiveScoreResult
     B15:
         return;
 
-    B16:
+    B24:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
 
     B17:
         UnresolvedCall();
@@ -210,9 +210,9 @@ class RankLiveScoreResult
     B2:
         if (x20 == 0) goto B29;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B9;
-        // cmp w8, #1
         if (ArmCondition.EQ) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B9;
         if (w8 != 0) goto B17;
         if (x0 == 0) goto B29;
         AtlasImage.set_SpriteName(/* … */);
@@ -222,8 +222,8 @@ class RankLiveScoreResult
     B9:
         if (x0 == 0) goto B29;
         AtlasImage.set_SpriteName(/* … */);
-        if (x0 == 0) goto B29;
-        goto B14;
+        if (x0 != 0) goto B14;
+        goto B29;
 
     B12:
         if (x0 == 0) goto B29;

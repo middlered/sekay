@@ -5,7 +5,7 @@ class CharacterArchiveAreaTalkCell.ViewData
 {
     public ViewData(int AreaTalkId)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -38,8 +38,6 @@ class CharacterArchiveAreaTalkCell.ViewData
         if (ArmCondition.LT) goto B18;
         goto B11;
 
-    B9:
-
     B10:
         // cmp w22, w8
         if (ArmCondition.GE) goto B18;
@@ -51,8 +49,8 @@ class CharacterArchiveAreaTalkCell.ViewData
         if (ArmCondition.NE) goto B10;
         System.String.op_Equality(/* … */);
         if (w0 != 0) goto B17;
-        if (w8 == 0) goto B9;
-        goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        goto B10;
 
     B17:
 
@@ -70,7 +68,7 @@ class CharacterArchiveAreaTalkCell.ViewData
         if (x0 == 0) goto B46;
         MasterDataManager.GetMasterCharacter2D(/* … */);
         UnresolvedCall();
-        // cmp x25, x8
+        // cmp x26, x8
         if (ArmCondition.LT) goto B23;
 
     B25:
@@ -80,7 +78,7 @@ class CharacterArchiveAreaTalkCell.ViewData
         UnresolvedCall();
 
     B27:
-        if (x22 != 0) goto B31;
+        if (x22 != 0) goto B53;
         if (w9 != 0) goto B30;
         UnresolvedCall();
 
@@ -89,16 +87,16 @@ class CharacterArchiveAreaTalkCell.ViewData
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B31:
+    B53:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
         goto B40;
 
     B33:
         if (x8 == 0) goto B46;
-        if (w8 == 0) goto B38;
+        if (w9 == 0) goto B56;
         TimeUtility.IsPassedCurrentTime(/* … */);
         if (w0 == 0) goto B39;
 
@@ -108,7 +106,7 @@ class CharacterArchiveAreaTalkCell.ViewData
         // cmp w0, #1
         goto B40;
 
-    B38:
+    B56:
         UnresolvedCall();
         TimeUtility.IsPassedCurrentTime(/* … */);
         if (w0 != 0) goto B36;

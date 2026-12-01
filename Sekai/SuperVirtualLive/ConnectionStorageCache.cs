@@ -22,10 +22,10 @@ class ConnectionStorageCache
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         TemporaryCacheDataUtility.Delete<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }
@@ -50,7 +50,7 @@ class ConnectionStorageCache
 
     B6:
         TemporaryCacheDataUtility.Load<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B10;
+        if (x19 != 0) goto B11;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
@@ -59,7 +59,7 @@ class ConnectionStorageCache
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
         return Result();
     }
@@ -72,10 +72,10 @@ class ConnectionStorageCache
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         TemporaryCacheDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }

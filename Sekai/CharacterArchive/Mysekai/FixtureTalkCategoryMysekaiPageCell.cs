@@ -136,7 +136,8 @@ class FixtureTalkCategoryMysekaiPageCell
         if (x8 == 0) goto B11;
         // cmp w9, #1
         if (ArmCondition.LT) goto B11;
-        if (x9 == 0) goto B40;
+        // tst x9, #0x7fffffff
+        if (ArmCondition.EQ) goto B40;
         if (x8 == 0) goto B39;
         UnresolvedCall();
         CallConstructor<Mysekai.UIPartsFixtureThumbnail.FixtureThumbnailData>(/* … */);
@@ -171,16 +172,16 @@ class FixtureTalkCategoryMysekaiPageCell
         if (x8 == 0) goto B39;
         if (x0 == 0) goto B39;
         CharacterArchive.Mysekai.CharacterArchiveMysekaiCellCharacterIconView.Setup(/* … */);
-        if (x22 == 0) goto B39;
-        if (x8 == 0) goto B30;
+        if (x20 == 0) goto B39;
+        if (x8 == 0) goto B46;
         if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
-        if (x8 == 0) goto B26;
+        if (x8 == 0) goto B44;
 
     B25:
 
-    B26:
-        if (x20 == 0) goto B39;
+    B44:
+        if (x0 == 0) goto B39;
         // cmp x8, #0
         CharacterArchive.CharacterArchivePageCellTag.SetTag(/* … */);
         if (x0 == 0) goto B39;
@@ -188,8 +189,8 @@ class FixtureTalkCategoryMysekaiPageCell
         if (x0 != 0) goto B32;
         goto B39;
 
-    B30:
-        if (x20 == 0) goto B39;
+    B46:
+        if (x0 == 0) goto B39;
         CharacterArchive.CharacterArchivePageCellTag.Hide(/* … */);
         if (x0 == 0) goto B39;
 

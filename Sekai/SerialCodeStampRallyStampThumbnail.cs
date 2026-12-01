@@ -46,15 +46,15 @@ class SerialCodeStampRallyStampThumbnail
 
     public UniTask PlayPressAnimation()
     {
-        // Async MoveNext: 1072 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 1028 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1084 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1040 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -64,15 +64,15 @@ class SerialCodeStampRallyStampThumbnail
 
     public UniTask PlayReceivedAnimation()
     {
-        // Async MoveNext: 1072 bytes, 66 blocks, 29 conditional branches.
+        // Async MoveNext: 1028 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1084 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1040 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -126,7 +126,7 @@ class SerialCodeStampRallyStampThumbnail
     B13:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B32;
+        if (x0 != 0) goto B116;
         goto B93;
 
     B15:
@@ -151,19 +151,19 @@ class SerialCodeStampRallyStampThumbnail
 
     B23:
         CallIndirect(x8);
-        if (w8 == 0) goto B26;
-        if (x20 != 0) goto B30;
-        goto B27;
+        if (w8 == 0) goto B113;
+        if (x19 != 0) goto B30;
+        goto B114;
 
-    B26:
+    B113:
         UnresolvedCall();
-        if (x20 != 0) goto B30;
+        if (x19 != 0) goto B30;
 
-    B27:
-        if (w9 != 0) goto B29;
+    B114:
+        if (w9 != 0) goto B115;
         UnresolvedCall();
 
-    B29:
+    B115:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -175,23 +175,25 @@ class SerialCodeStampRallyStampThumbnail
         CallIndirect(x8);
         if (x0 == 0) goto B93;
 
-    B32:
-        if (x9 == 0) goto B36;
+    B116:
+        if (x9 == 0) goto B117;
 
     B34:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B37;
+        if (ArmCondition.EQ) goto B119;
         if (ArmCondition.NE) goto B34;
 
-    B36:
+    B117:
         UnresolvedCall();
-        goto B38;
+        CallIndirect(x9);
+        if (x0 != 0) goto B39;
+        goto B85;
 
-    B37:
-
-    B38:
-        CallIndirect(x8);
+    B119:
+        CallIndirect(x9);
         if (x0 == 0) goto B85;
+
+    B39:
         goto B41;
 
     B40:
@@ -336,29 +338,29 @@ class SerialCodeStampRallyStampThumbnail
 
     B94:
         UnresolvedCall();
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
+        goto B120;
+        goto B120;
+        goto B120;
+        goto B120;
+        goto B120;
+        goto B120;
+        goto B120;
+        goto B120;
+        goto B120;
+        goto B120;
+        goto B120;
+        goto B120;
+        goto B120;
 
-    B107:
+    B120:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B111;
+        if (ArmCondition.NE) goto B122;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B76;
         goto B83;
 
-    B111:
+    B122:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

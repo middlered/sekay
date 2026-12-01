@@ -31,25 +31,25 @@ class MCTimelineAudienceTrack
 
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (x0 == 0) goto B35;
-        if (x9 == 0) goto B7;
+        if (x0 == 0) goto B68;
+        if (x9 == 0) goto B56;
 
     B5:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B8;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B56:
         UnresolvedCall();
-        goto B9;
+        goto B57;
 
     B8:
 
-    B9:
-        CallIndirect(x8);
+    B57:
+        CallIndirect(x9);
 
     B10:
-        if (x24 == 0) goto B31;
+        if (x24 == 0) goto B65;
         if (x9 == 0) goto B15;
 
     B13:
@@ -65,8 +65,8 @@ class MCTimelineAudienceTrack
 
     B17:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B43;
-        if (x24 == 0) goto B32;
+        if ((w0 & (1UL << 0)) == 0) goto B62;
+        if (x24 == 0) goto B66;
         if (x9 == 0) goto B23;
 
     B21:
@@ -82,50 +82,19 @@ class MCTimelineAudienceTrack
 
     B25:
         CallIndirect(x8);
-        if (x0 == 0) goto B33;
-        if (x8 == 0) goto B30;
-        // cmp w12, w11
-        if (ArmCondition.LO) goto B30;
-        // cmp x12, x9
-        if (ArmCondition.NE) goto B30;
-        // cmp x10, x9
+        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B64;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B64;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B64;
         UnresolvedCall();
         goto B10;
 
-    B30:
-        UnresolvedCall();
-        goto B34;
+    B62:
+        if (x25 == 0) goto B63;
 
-    B31:
-        UnresolvedCall();
-        goto B34;
-
-    B32:
-        UnresolvedCall();
-        goto B34;
-
-    B33:
-        UnresolvedCall();
-
-    B34:
-
-    B35:
-        UnresolvedCall();
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-
-    B41:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B54;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B43:
-        if (x24 == 0) goto B51;
+    B44:
         if (x9 == 0) goto B48;
 
     B46:
@@ -142,15 +111,49 @@ class MCTimelineAudienceTrack
     B50:
         CallIndirect(x8);
 
-    B51:
-        if (x0 != 0) goto B53;
+    B63:
+        if (x24 != 0) goto B69;
         UnityEngine.Timeline.TrackAsset.CreateTrackMixer(/* … */);
         return Result();
 
-    B53:
+    B64:
+        UnresolvedCall();
+        goto B34;
+
+    B65:
+        UnresolvedCall();
+        goto B34;
+
+    B66:
+        UnresolvedCall();
+        goto B34;
+
+    B67:
         UnresolvedCall();
 
-    B54:
+    B34:
+
+    B68:
+        UnresolvedCall();
+
+    B69:
+        UnresolvedCall();
+        goto B75;
+        goto B75;
+        goto B75;
+        goto B75;
+        goto B75;
+        goto B75;
+
+    B75:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B78;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x25 != 0) goto B44;
+        goto B63;
+
+    B78:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

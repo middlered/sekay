@@ -22,10 +22,10 @@ class MysekaiConvertLotterySubWindowDialogBase
     protected override void OnFinishOpenAnimation()
     {
         DialogBase.OnFinishOpenAnimation(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -36,15 +36,15 @@ class MysekaiConvertLotterySubWindowDialogBase
 
     private UniTask PlayAnimationAsync()
     {
-        // Async MoveNext: 1104 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1048 bytes, 66 blocks, 27 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1060 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -187,14 +187,14 @@ class MysekaiConvertLotterySubWindowDialogBase
     protected void SetupBottom(CustomRawImage image)
     {
         // cmp w8, #0
-        CallIndirect(x10);
+        CallIndirect(x8);
         TailCall(Sekai.Mysekai.MysekaiConvertLotterySubWindowDialogBase.SetupRawImage);
     }
 
     protected void SetupBox(CustomRawImage image)
     {
         // cmp w8, #0
-        CallIndirect(x10);
+        CallIndirect(x8);
         TailCall(Sekai.Mysekai.MysekaiConvertLotterySubWindowDialogBase.SetupRawImage);
     }
 
@@ -221,7 +221,7 @@ class MysekaiConvertLotterySubWindowDialogBase
     protected void SetupTop(CustomRawImage image)
     {
         // cmp w8, #0
-        CallIndirect(x10);
+        CallIndirect(x8);
         TailCall(Sekai.Mysekai.MysekaiConvertLotterySubWindowDialogBase.SetupRawImage);
     }
 

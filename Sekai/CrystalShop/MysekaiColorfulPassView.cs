@@ -14,10 +14,10 @@ class MysekaiColorfulPassView
         // Async call: Sekai.Service.UserDataService..ctor x1
         // Async call: Sekai.Service.UserDataService.LoadMysekaiColorfulPass x1
         // Generated implementations: 2, 920 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -27,10 +27,10 @@ class MysekaiColorfulPassView
 
     private void CreateData(UserShopItemResponse response, UserMysekaiColorfulPass userMysekaiColorfulPass)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<CrystalShop.Data.MysekaiColorfulPassItemData>(/* … */);
         UnresolvedCall();
@@ -190,17 +190,17 @@ class MysekaiColorfulPassView
 
     public override UniTask PreLoad(UserShopItemResponse response)
     {
-        // Async MoveNext: 1696 bytes, 97 blocks, 42 conditional branches.
+        // Async MoveNext: 1656 bytes, 94 blocks, 39 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MasterDataManager.GetMasterBillingShopItem x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1744 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1700 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -231,7 +231,7 @@ class MysekaiColorfulPassView
         UnresolvedCall();
         if (x0 == 0) goto B11;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -254,10 +254,10 @@ class MysekaiColorfulPassView
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Generated implementations: 2, 508 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

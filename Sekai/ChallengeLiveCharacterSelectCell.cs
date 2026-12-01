@@ -113,7 +113,7 @@ class ChallengeLiveCharacterSelectCell
 
     private IEnumerator PlayUnlockCore(Action onFinished)
     {
-        // Generated implementations: 6, 1024 bytes total.
+        // Generated implementations: 6, 1040 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -145,11 +145,11 @@ class ChallengeLiveCharacterSelectCell
     B7:
         if (x0 == 0) goto B13;
         _ = UI.UITextureLoader.RawImage;
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
-        if (x21 == 0) goto B13;
+    B16:
+        if (x0 == 0) goto B13;
         CallIndirect(x9);
         if (x0 == 0) goto B13;
         TailCall(UnityEngine.Behaviour.set_enabled);
@@ -191,7 +191,8 @@ class ChallengeLiveCharacterSelectCell
         // cmp x8, #0
         if (x0 == 0) goto B16;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         TailCall(Sekai.ChallengeLiveCharacterSelectCell.InitializeTween);
 
     B15:
@@ -203,10 +204,10 @@ class ChallengeLiveCharacterSelectCell
 
     public void SetupTween(TweenAlpha refenceTween)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

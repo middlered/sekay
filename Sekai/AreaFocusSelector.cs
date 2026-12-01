@@ -34,12 +34,12 @@ class AreaFocusSelector
     B6:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B44:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -55,12 +55,12 @@ class AreaFocusSelector
         goto B6;
 
     B15:
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -106,25 +106,25 @@ class AreaFocusSelector
 
     B32:
         UnresolvedCall();
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
-        goto B40;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
 
-    B40:
+    B46:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
 
-    B43:
+    B49:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -190,7 +190,7 @@ class AreaFocusSelector
 
     public UniTask<int> GetBootArea(Dictionary<int, UserArea> userAreaMap, AreaTimeType areaTimeType)
     {
-        // Async MoveNext: 5360 bytes, 364 blocks, 112 conditional branches.
+        // Async MoveNext: 5240 bytes, 363 blocks, 112 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x13
         // Async call: Sekai.AdRewardManager.IsExistsAdReward x1
@@ -228,17 +228,17 @@ class AreaFocusSelector
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: System.String.op_Equality x3
         // Async call: UnityEngine.Random.Range x7
-        // Generated implementations: 2, 5452 bytes total.
+        // Generated implementations: 2, 5332 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -273,10 +273,10 @@ class AreaFocusSelector
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B211;
         UnresolvedCall();
 
-    B4:
+    B211:
         DeckUtility.GetMainDeckCharacterIds(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -298,13 +298,13 @@ class AreaFocusSelector
 
     B9:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B124;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B216;
+        if ((w9 & (1UL << 0)) != 0) goto B213;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B213:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -314,11 +314,11 @@ class AreaFocusSelector
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B140;
-        if (x8 == 0) goto B141;
-        if (x0 == 0) goto B142;
-        MasterDataManager.GetMasterActionSet(/* … */);
+        if (x19 == 0) goto B142;
+        if (x8 == 0) goto B140;
         if (x0 == 0) goto B143;
+        MasterDataManager.GetMasterActionSet(/* … */);
+        if (x0 == 0) goto B141;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
         AreaUtility.IsMatchAreaTimeType(/* … */);
@@ -333,12 +333,12 @@ class AreaFocusSelector
     B25:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B214;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
 
-    B29:
+    B214:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -357,9 +357,9 @@ class AreaFocusSelector
         UnresolvedCall();
 
     B37:
-        if (x0 == 0) goto B68;
+        if (x0 == 0) goto B69;
         _ = UnityEngine.Component.transform;
-        if (x21 == 0) goto B69;
+        if (x21 == 0) goto B68;
         UnresolvedCall();
         goto B25;
 
@@ -383,19 +383,19 @@ class AreaFocusSelector
         if (w25 == 0) goto B9;
 
     B46:
-        if (x0 == 0) goto B147;
+        if (x0 == 0) goto B148;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         if (x24 == 0) goto B63;
 
     B48:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B64;
-        if ((w9 & (1UL << 0)) != 0) goto B52;
+        if ((w9 & (1UL << 0)) != 0) goto B215;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B53;
         goto B54;
 
-    B52:
+    B215:
         if ((w9 & (1UL << 0)) != 0) goto B54;
 
     B53:
@@ -427,7 +427,7 @@ class AreaFocusSelector
     B64:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 == 0) goto B9;
-        goto B148;
+        goto B147;
 
     B66:
         UnresolvedCall();
@@ -563,17 +563,17 @@ class AreaFocusSelector
         UnresolvedCall();
         goto B64;
 
-    B124:
+    B216:
 
     B125:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 != 0) goto B154;
         // cmp w19, #0xc
-        if (ArmCondition.EQ) goto B128;
+        if (ArmCondition.EQ) goto B217;
         if (w19 != 0) goto B137;
 
-    B128:
-        if (x8 == 0) goto B155;
+    B217:
+        if (x23 == 0) goto B155;
         // cmp w8, #1
         if (ArmCondition.GE) goto B137;
         if (x21 == 0) goto B156;
@@ -595,7 +595,7 @@ class AreaFocusSelector
 
     B139:
         UnresolvedCall();
-        goto B199;
+        goto B218;
 
     B140:
         UnresolvedCall();
@@ -617,7 +617,7 @@ class AreaFocusSelector
 
     B145:
         UnresolvedCall();
-        goto B199;
+        goto B218;
 
     B146:
         UnresolvedCall();
@@ -714,7 +714,7 @@ class AreaFocusSelector
 
     B198:
 
-    B199:
+    B218:
         // cmp w19, #1
         if (ArmCondition.NE) goto B202;
         UnresolvedCall();
@@ -777,12 +777,12 @@ class AreaFocusSelector
     B8:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B130;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B130:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -791,11 +791,11 @@ class AreaFocusSelector
     B14:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B58;
-        if (x8 == 0) goto B59;
+        if (x21 == 0) goto B59;
+        if (x8 == 0) goto B60;
         if (x0 == 0) goto B57;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B60;
+        if (x8 == 0) goto B58;
         // cmp w8, #2
         if (ArmCondition.NE) goto B8;
         if (x8 == 0) goto B62;
@@ -829,12 +829,12 @@ class AreaFocusSelector
     B35:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B50;
-        if ((w9 & (1UL << 0)) != 0) goto B39;
+        if ((w9 & (1UL << 0)) != 0) goto B131;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B40;
         goto B41;
 
-    B39:
+    B131:
         if ((w9 & (1UL << 0)) != 0) goto B41;
 
     B40:

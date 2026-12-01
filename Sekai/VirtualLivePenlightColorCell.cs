@@ -37,29 +37,28 @@ class VirtualLivePenlightColorCell
     B2:
         if (x0 == 0) goto B25;
         _ = UnityEngine.Component.transform;
-        if (w8 == 0) goto B9;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
 
-    B5:
-        if (w8 != 0) goto B7;
+    B27:
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B7:
-        if (x21 != 0) goto B13;
-        goto B25;
+    B28:
+        goto B32;
 
-    B9:
+    B29:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
 
-    B10:
-        if (w8 != 0) goto B12;
+    B30:
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B12:
+    B31:
+
+    B32:
         if (x21 == 0) goto B25;
-
-    B13:
         UnityEngine.Transform.set_localScale(/* … */);
         if (w8 != 0) goto B15;
         UnresolvedCall();

@@ -10,7 +10,7 @@ class CustomLayoutElement
 
     public override int get_layoutPriority()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return Result();
 
     B2:
@@ -19,11 +19,12 @@ class CustomLayoutElement
 
     public override float get_preferredHeight()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B5;
         // cmp x9, x8
@@ -39,11 +40,12 @@ class CustomLayoutElement
 
     public override float get_preferredWidth()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B8;
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B5;
         // cmp x9, x8

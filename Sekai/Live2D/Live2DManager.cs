@@ -23,21 +23,21 @@ class Live2DManager
     B2:
         if (x8 == 0) goto B43;
         // cmp w8, w9
-        if (ArmCondition.LE) goto B34;
+        if (ArmCondition.LE) goto B79;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B35;
         if (x20 == 0) goto B17;
         goto B8;
 
     B7:
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B35;
 
     B8:
         // cmp w21, w8
         if (ArmCondition.GE) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B37;
+        if (x8 == 0) goto B36;
         if (w8 != 0) goto B7;
         if (x0 == 0) goto B40;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -48,9 +48,9 @@ class Live2DManager
 
     B14:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B37;
+        if (x8 == 0) goto B36;
         if (w8 == 0) goto B39;
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B35;
 
     B17:
         // cmp w21, w8
@@ -59,67 +59,55 @@ class Live2DManager
     B18:
         if (x20 == 0) goto B45;
 
-    B20:
-        if ((w21 & (1UL << 31)) != 0) goto B23;
+    B73:
+        if ((w22 & (1UL << 31)) != 0) goto B75;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B38;
+        if (x21 == 0) goto B37;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
-        goto B20;
+        goto B73;
 
-    B23:
-        if (x23 == 0) goto B32;
+    B75:
+        if (x21 == 0) goto B32;
 
     B25:
         // cmp w20, w8
         if (ArmCondition.GE) goto B33;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B35;
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B29:
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B35;
-        UnityEngine.Transform.set_position(/* … */);
-        _ = UnityEngine.Component.gameObject;
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x23 == 0) goto B35;
-        UnityEngine.Object.set_name(/* … */);
-        if (x23 != 0) goto B25;
+        if (x0 == 0) goto B38;
+        Live2D.Live2DRenderStudio.UpdateIndex(/* … */);
+        if (x21 != 0) goto B25;
 
     B32:
         UnresolvedCall();
-        goto B70;
+        goto B84;
 
     B33:
 
-    B34:
+    B79:
         return;
 
     B35:
         UnresolvedCall();
-        goto B70;
+        goto B84;
 
     B36:
         UnresolvedCall();
-        goto B70;
+        goto B84;
 
     B37:
         UnresolvedCall();
-        goto B70;
+        goto B84;
 
     B38:
         UnresolvedCall();
-        goto B70;
+        goto B84;
 
     B39:
         if (x0 != 0) goto B41;
 
     B40:
         UnresolvedCall();
-        goto B70;
+        goto B84;
 
     B41:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -127,73 +115,74 @@ class Live2DManager
 
     B42:
         UnresolvedCall();
-        goto B70;
+        goto B84;
 
     B43:
         UnresolvedCall();
-        goto B70;
+        goto B84;
 
     B44:
         Live2D.Live2DRenderStudio.Destroy(/* … */);
         UnresolvedCall();
-        goto B70;
+        goto B84;
 
     B45:
         UnresolvedCall();
-        goto B70;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
-        goto B64;
+        goto B84;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
 
-    B64:
+    B80:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B71;
+        if (ArmCondition.NE) goto B83;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         if (w0 == 0) goto B69;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B68;
+        if (w8 != 0) goto B82;
         UnresolvedCall();
 
-    B68:
+    B82:
         CP.LogUtility.LogException(/* … */);
-        goto B34;
+        return;
+
+    B83:
+        UnresolvedCall();
 
     B69:
         UnresolvedCall();
         UnresolvedCall();
 
-    B70:
+    B84:
         UnresolvedCall();
-
-    B71:
         UnresolvedCall();
         UnresolvedCall();
     }
 
     public void Destroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         Live2D.Live2DManager.DestroyLoaderAll(/* … */);
         Live2D.Live2DManager.DestroyRenderStudios(/* … */);
         UnresolvedCall();
@@ -292,12 +281,12 @@ class Live2DManager
     B5:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -324,12 +313,12 @@ class Live2DManager
     B18:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -447,30 +436,30 @@ class Live2DManager
 
     private void DestroyRenderStudios()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B8;
+    B29:
+        if (x0 == 0) goto B8;
 
     B4:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B9;
+        if (ArmCondition.GE) goto B32;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B15;
         Live2D.Live2DRenderStudio.Destroy(/* … */);
         if (x0 == 0) goto B14;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (x21 != 0) goto B4;
+        if (x0 != 0) goto B4;
 
     B8:
         UnresolvedCall();
-        goto B27;
+        goto B36;
 
-    B9:
+    B32:
         UnresolvedCall();
         if (w0 == 0) goto B13;
         // cmp w2, #1
@@ -485,20 +474,20 @@ class Live2DManager
 
     B14:
         UnresolvedCall();
-        goto B27;
+        goto B36;
 
     B15:
         UnresolvedCall();
-        goto B27;
-        goto B21;
-        goto B21;
-        goto B21;
-        goto B21;
-        goto B21;
+        goto B36;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
 
-    B21:
+    B33:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -512,14 +501,15 @@ class Live2DManager
         CP.LogUtility.LogException(/* … */);
         return;
 
+    B35:
+        UnresolvedCall();
+
     B26:
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B36:
         UnresolvedCall();
-
-    B28:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -700,7 +690,9 @@ class Live2DManager
         if (x20 == 0) goto B23;
         if (w8 == 0) goto B20;
         if (x0 != 0) goto B7;
-        goto B23;
+
+    B23:
+        UnresolvedCall();
 
     B12:
         if (x0 == 0) goto B23;
@@ -724,9 +716,6 @@ class Live2DManager
 
     B22:
         return Result();
-
-    B23:
-        UnresolvedCall();
     }
 
     public void Initialize()
@@ -752,18 +741,18 @@ class Live2DManager
 
     B4:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B56;
         if (x20 == 0) goto B29;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
 
-    B8:
+    B55:
         Live2D.Live2DManager.DestroyLoaderAll(/* … */);
         Live2D.Live2DManager.DestroyRenderStudios(/* … */);
         UnresolvedCall();
         Live2D.Live2DManager.EnableMaskCommandBuffer(/* … */);
 
-    B9:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -777,84 +766,62 @@ class Live2DManager
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.LT) goto B24;
+        if (ArmCondition.LT) goto B60;
 
     B11:
         CP.GameObjectUtility.Instantiate(/* … */);
         if (x0 == 0) goto B27;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x24 == 0) goto B26;
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B18;
-        if (w8 != 0) goto B20;
-        goto B19;
-
-    B18:
-
-    B19:
-        goto B21;
-
-    B20:
-
-    B21:
-        UnresolvedCall();
-        CallConstructor<UnityEngine.RenderTexture>(/* … */);
-        UnresolvedCall();
+        if (x23 == 0) goto B28;
+        Live2D.Live2DRenderStudio.Initialize(/* … */);
         if (x0 == 0) goto B26;
-        UnityEngine.Camera.set_targetTexture(/* … */);
-        Live2D.Live2DRenderStudio.UpdateIndex(/* … */);
-        if (x0 == 0) goto B28;
         UnresolvedCall();
         // cmp w22, w8
         if (ArmCondition.LT) goto B11;
 
-    B24:
+    B60:
         UnityEngine.Resources.Load<object>(/* … */);
         CP.GameObjectUtility.Instantiate(/* … */);
         Live2D.Live2DManager.EnableMaskCommandBuffer(/* … */);
 
-    B25:
+    B61:
         return;
 
     B26:
         UnresolvedCall();
-        goto B52;
+        goto B65;
 
     B27:
         UnresolvedCall();
-        goto B52;
+        goto B65;
 
     B28:
         UnresolvedCall();
-        goto B52;
+        goto B65;
 
     B29:
         UnresolvedCall();
-        goto B52;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
-        goto B46;
+        goto B65;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
+        goto B62;
 
-    B46:
+    B62:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B53;
+        if (ArmCondition.NE) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -866,16 +833,17 @@ class Live2DManager
 
     B50:
         CP.LogUtility.LogException(/* … */);
-        goto B25;
+        goto B61;
+
+    B64:
+        UnresolvedCall();
 
     B51:
         UnresolvedCall();
         UnresolvedCall();
 
-    B52:
+    B65:
         UnresolvedCall();
-
-    B53:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -1088,10 +1056,10 @@ class Live2DManager
 
     B8:
         if (x8 == 0) goto B29;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B11:
+    B32:
         UnityEngine.Object.Destroy(/* … */);
 
     B12:
@@ -1154,7 +1122,7 @@ class Live2DManager
 
     B2:
         if (x19 == 0) goto B17;
-        if (w9 == 0) goto B7;
+        if ((w9 & (1UL << 0)) == 0) goto B7;
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B11;
@@ -1205,49 +1173,49 @@ class Live2DManager
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B81;
+        if (x19 == 0) goto B79;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B81;
+        if (x0 == 0) goto B79;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
-        if (x0 == 0) goto B81;
+        if (x0 == 0) goto B79;
         _ = Live2D.Cubism.Rendering.CubismRenderController.Renderers;
         _ = Live2D.Cubism.Core.CubismModel.Drawables;
-        if (x22 == 0) goto B81;
-        if (x0 == 0) goto B81;
+        if (x22 == 0) goto B79;
+        if (x0 == 0) goto B79;
         // cmp w8, #1
         if (x21 == 0) goto B20;
         if (ArmCondition.LT) goto B21;
 
-    B10:
-        // cmp w24, w8
-        if (ArmCondition.HS) goto B79;
+    B85:
+        // cmp w26, w8
+        if (ArmCondition.HS) goto B103;
         Live2D.Live2DManager.MaterialPicker(/* … */);
-        if (x23 == 0) goto B81;
+        if (x23 == 0) goto B79;
         Live2D.Cubism.Rendering.CubismRenderer.set_Material(/* … */);
-        // cmp w24, w8
-        if (ArmCondition.HS) goto B79;
-        // cmp w24, w8
-        if (ArmCondition.HS) goto B79;
-        if (x0 == 0) goto B81;
+        // cmp w26, w8
+        if (ArmCondition.HS) goto B103;
+        // cmp w26, w8
+        if (ArmCondition.HS) goto B103;
+        if (x0 == 0) goto B79;
         _ = Live2D.Cubism.Core.CubismDrawable.TextureIndex;
-        if (x27 == 0) goto B81;
+        if (x27 == 0) goto B79;
         // cmp w0, w8
-        if (ArmCondition.HS) goto B79;
-        if (x23 == 0) goto B81;
+        if (ArmCondition.HS) goto B103;
+        if (x23 == 0) goto B79;
         Live2D.Cubism.Rendering.CubismRenderer.set_MainTexture(/* … */);
-        // cmp w24, w8
-        if (ArmCondition.LT) goto B10;
+        // cmp w26, w8
+        if (ArmCondition.LT) goto B85;
         goto B21;
 
     B20:
-        if (ArmCondition.GE) goto B76;
+        if (ArmCondition.GE) goto B102;
 
     B21:
         // cmp w8, #1
         if (ArmCondition.LT) goto B29;
 
     B23:
-        if (x0 == 0) goto B81;
+        if (x0 == 0) goto B79;
         _ = Live2D.Cubism.Core.CubismDrawable.IsMasked;
         if (w0 != 0) goto B27;
         // cmp w22, w8
@@ -1256,34 +1224,34 @@ class Live2DManager
 
     B27:
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B81;
+        if (x0 == 0) goto B79;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
 
     B29:
-        if (x21 == 0) goto B81;
-        if (w8 == 0) goto B35;
+        if (x21 == 0) goto B79;
+        if (w9 == 0) goto B94;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B36;
 
-    B32:
-        if (w8 == 0) goto B47;
+    B92:
+        if (w9 == 0) goto B97;
 
-    B33:
+    B93:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B48;
         goto B75;
 
-    B35:
+    B94:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B32;
+        if (w0 == 0) goto B92;
 
     B36:
-        if (x0 == 0) goto B81;
+        if (x0 == 0) goto B79;
         _ = UnityEngine.TextAsset.text;
         Live2D.Cubism.Framework.Json.CubismPhysics3Json.LoadFrom(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B81;
+        if (x0 == 0) goto B79;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B41;
         UnityEngine.Object.op_Equality(/* … */);
@@ -1297,79 +1265,78 @@ class Live2DManager
 
     B42:
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B81;
+        if (x0 == 0) goto B79;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
 
     B44:
-        if (x22 == 0) goto B81;
+        if (x22 == 0) goto B79;
         Live2D.Cubism.Framework.Json.CubismPhysics3Json.ToRig(/* … */);
-        if (x23 == 0) goto B81;
+        if (x23 == 0) goto B79;
         Live2D.Cubism.Framework.Physics.CubismPhysicsController.Initialize(/* … */);
-        if (w8 != 0) goto B33;
+        if (w9 != 0) goto B93;
 
-    B47:
+    B97:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B75;
 
     B48:
-        if (x0 == 0) goto B81;
+        if (x0 == 0) goto B79;
         _ = UnityEngine.TextAsset.text;
         Live2D.Cubism.Framework.Json.CubismUserData3Json.LoadFrom(/* … */);
-        if (x0 == 0) goto B81;
+        if (x0 == 0) goto B79;
         Live2D.Cubism.Framework.Json.CubismUserData3Json.ToBodyArray(/* … */);
         // cmp w8, #1
         if (ArmCondition.LT) goto B75;
-        if (x0 == 0) goto B80;
-        goto B54;
+        if (x0 == 0) goto B104;
+        goto B99;
 
     B53:
         // cmp w23, w8
         if (ArmCondition.GE) goto B75;
 
-    B54:
-        if (x0 == 0) goto B81;
+    B99:
+        if (x0 == 0) goto B79;
         _ = Live2D.Cubism.Core.CubismDrawable.Id;
         // cmp w8, #1
         if (ArmCondition.LT) goto B53;
 
     B57:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B60;
-        // cmp x27, x8
+        if ((w0 & (1UL << 0)) != 0) goto B61;
+        // cmp x25, x8
         if (ArmCondition.LT) goto B57;
         goto B53;
 
-    B60:
-        if ((w27 & (1UL << 31)) != 0) goto B53;
+    B61:
         // cmp x23, x8
-        if (ArmCondition.HS) goto B79;
-        if (x0 == 0) goto B81;
+        if (ArmCondition.HS) goto B103;
+        if (x0 == 0) goto B79;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B81;
+        if (x0 == 0) goto B79;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B67;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B68;
-        goto B72;
+        goto B101;
 
     B67:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B72;
+        if (w0 == 0) goto B101;
 
     B68:
         // cmp x23, x8
-        if (ArmCondition.HS) goto B79;
-        if (x0 == 0) goto B81;
+        if (ArmCondition.HS) goto B103;
+        if (x0 == 0) goto B79;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B81;
+        if (x0 == 0) goto B79;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
 
-    B72:
-        // cmp w27, w8
-        if (ArmCondition.HS) goto B79;
-        if (x22 == 0) goto B81;
+    B101:
+        // cmp w25, w8
+        if (ArmCondition.HS) goto B103;
+        if (x22 == 0) goto B79;
         Live2D.Cubism.Framework.UserData.CubismUserDataTag.Initialize(/* … */);
         goto B53;
 
@@ -1379,24 +1346,24 @@ class Live2DManager
         CP.GameObjectUtility.ChangeLayer(/* … */);
         return;
 
-    B76:
-        if (w8 == 0) goto B79;
+    B102:
+        if (w8 != 0) goto B77;
+
+    B103:
+        UnresolvedCall();
+
+    B104:
+        if (x0 == 0) goto B79;
+        _ = Live2D.Cubism.Core.CubismDrawable.Id;
+        UnresolvedCall();
+
+    B77:
         Live2D.Live2DManager.MaterialPicker(/* … */);
-        if (x19 == 0) goto B81;
+        if (x19 == 0) goto B79;
         Live2D.Cubism.Rendering.CubismRenderer.set_Material(/* … */);
-        if (w8 != 0) goto B81;
+        if (w8 == 0) goto B103;
 
     B79:
-        UnresolvedCall();
-
-    B80:
-        if (x0 != 0) goto B82;
-
-    B81:
-        UnresolvedCall();
-
-    B82:
-        _ = Live2D.Cubism.Core.CubismDrawable.Id;
         UnresolvedCall();
     }
 

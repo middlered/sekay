@@ -15,45 +15,50 @@ class LobbyLiveStatusView
 
     private LiveScheduleStatus GetStatus()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B23:
+        if ((w8 & (1UL << 0)) == 0) goto B25;
         if (w8 == 0) goto B7;
+
+    B5:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
-        goto B17;
+
+    B18:
+        return Result();
+
+    B25:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
+        if ((w0 & (1UL << 0)) != 0) goto B18;
 
     B8:
         if (x20 == 0) goto B22;
         if (x0 == 0) goto B22;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B27;
         if (x0 == 0) goto B22;
         SuperVirtualLive.RoomBase.CheckRoomFlag(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+
+    B27:
+        return Result();
+
+    B13:
         if (x20 == 0) goto B19;
         if (w8 != 0) goto B16;
         UnresolvedCall();
 
     B16:
         TailCall(Sekai.VirtualLiveUtility.GetLiveScheduleStatus);
-
-    B17:
-
-    B18:
-        return Result();
 
     B19:
         if (w8 != 0) goto B21;

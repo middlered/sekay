@@ -12,10 +12,10 @@ class GameCharacterId.GameCharacterIdTypeConverter
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         System.Type.GetTypeFromHandle(/* … */);
         UnresolvedCall();
         System.Type.GetTypeFromHandle(/* … */);
@@ -179,21 +179,23 @@ class GameCharacterId.GameCharacterIdTypeConverter
 
     public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B4;
+    B21:
+        if (x3 == 0) goto B22;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B23;
 
-    B4:
+    B22:
         TailCall(System.ComponentModel.TypeConverter.ConvertTo);
 
-    B5:
+    B23:
+        // cmp x9, x10
+        if (ArmCondition.NE) goto B30;
         UnresolvedCall();
         if (w8 != 0) goto B7;
         UnresolvedCall();
@@ -201,7 +203,7 @@ class GameCharacterId.GameCharacterIdTypeConverter
     B7:
         if (w8 == 0) goto B10;
         System.Type.op_Equality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B25;
 
     B9:
         goto B18;
@@ -211,29 +213,24 @@ class GameCharacterId.GameCharacterIdTypeConverter
         System.Type.op_Equality(/* … */);
         if (w0 != 0) goto B9;
 
-    B11:
-        if (w8 == 0) goto B15;
-        if (w8 == 0) goto B16;
-
-    B13:
-        System.Type.op_Equality(/* … */);
-        if (w0 == 0) goto B4;
-        goto B17;
-
-    B15:
+    B25:
+        if (w8 != 0) goto B27;
         UnresolvedCall();
-        if (w8 != 0) goto B13;
 
-    B16:
+    B27:
+        if (w8 != 0) goto B29;
         UnresolvedCall();
-        System.Type.op_Equality(/* … */);
-        if (w0 == 0) goto B4;
 
-    B17:
+    B29:
+        System.Type.op_Equality(/* … */);
+        if (w8 == 0) goto B22;
 
     B18:
         UnresolvedCall();
         return Result();
+
+    B30:
+        UnresolvedCall();
     }
 
 }

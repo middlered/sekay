@@ -39,7 +39,7 @@ class VirtualLiveAvatarMotionSelector
 
     protected override void CreateCellList()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -91,12 +91,12 @@ class VirtualLiveAvatarMotionSelector
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B61:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -245,9 +245,8 @@ class VirtualLiveAvatarMotionSelector
         if (x19 == 0) goto B6;
         // cmp w11, w10
         if (ArmCondition.LO) goto B6;
-        // cmp x11, x8
-        if (ArmCondition.NE) goto B6;
         // cmp x9, x8
+        if (ArmCondition.NE) goto B6;
         TailCall(Unresolved);
 
     B6:

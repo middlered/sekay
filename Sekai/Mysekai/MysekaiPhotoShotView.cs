@@ -74,7 +74,7 @@ class MysekaiPhotoShotView
         if (x0 == 0) goto B47;
         _ = UnityEngine.Renderer.bounds;
         UnresolvedCall();
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B8;
 
     B10:
@@ -85,12 +85,12 @@ class MysekaiPhotoShotView
     B13:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B69:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -100,14 +100,14 @@ class MysekaiPhotoShotView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B40;
-        if (w8 == 0) goto B41;
+        if (x0 == 0) goto B41;
+        if (w8 == 0) goto B42;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B39;
         // cmp w8, #2
         if (ArmCondition.LS) goto B35;
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B42;
+        if (ArmCondition.EQ) goto B40;
         // cmp w8, #4
         if (ArmCondition.LS) goto B36;
         // cmp w8, #5
@@ -275,12 +275,12 @@ class MysekaiPhotoShotView
     B9:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -310,22 +310,22 @@ class MysekaiPhotoShotView
 
     B23:
         UnresolvedCall();
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
 
-    B28:
+    B33:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B21;
         UnresolvedCall();
 
-    B31:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -346,19 +346,19 @@ class MysekaiPhotoShotView
 
     private void OnAdjustDof(float value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     private void OnCallCharacter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -369,13 +369,13 @@ class MysekaiPhotoShotView
 
     private UniTask OnCallCharacterAsync()
     {
-        // Async MoveNext: 1104 bytes, 62 blocks, 28 conditional branches.
+        // Async MoveNext: 1056 bytes, 59 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiPhotoShotView.SetNpcPhotoMode x1
-        // Generated implementations: 2, 1116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1068 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -415,7 +415,8 @@ class MysekaiPhotoShotView
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if ((w0 & (1UL << 0)) == 0) goto B20;
         if (x0 == 0) goto B19;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         CallIndirect(x9);
 
     B6:
@@ -444,12 +445,12 @@ class MysekaiPhotoShotView
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.ChangeGameStateEventData>(/* … */);
-        if (x21 == 0) goto B19;
+        if (x22 == 0) goto B19;
         Mysekai.EventDispatcher.Publish(/* … */);
-        if (x8 == 0) goto B18;
+        if (x8 == 0) goto B24;
         CallIndirect(x9);
 
-    B18:
+    B24:
         return;
 
     B19:
@@ -466,10 +467,10 @@ class MysekaiPhotoShotView
 
     private void OnSelectedAvatarMotion(int motionId)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -484,25 +485,25 @@ class MysekaiPhotoShotView
 
     private void OnSwitchEditMode(bool isEditAvatarMode)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     private void OpenAvatarMotionSelector()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private UniTask PlayCallCharacterEffectAsync()
     {
-        // Async MoveNext: 2288 bytes, 153 blocks, 56 conditional branches.
+        // Async MoveNext: 2244 bytes, 150 blocks, 53 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x4
         // Async call: Coffee.UIExtensions.UIParticle.Play x1
         // Async call: Coffee.UIExtensions.UIParticle.Stop x2
@@ -518,11 +519,11 @@ class MysekaiPhotoShotView
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.Component.get_gameObject x4
         // Async call: UnityEngine.GameObject.SetActive x4
-        // Generated implementations: 4, 2656 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2612 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -557,17 +558,17 @@ class MysekaiPhotoShotView
 
     public void RefreshSwitchEditModeToggle(bool isEditAvatarMode)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void SetNpcPhotoMode()
     {
-        // Generated implementations: 1, 312 bytes total.
+        // Generated implementations: 1, 288 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -584,20 +585,20 @@ class MysekaiPhotoShotView
 
     B2:
         Mysekai.MysekaiPhotoShotView.GetVisibleNPC(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B4:
-        if (x20 != 0) goto B8;
-        if (w9 != 0) goto B7;
+    B37:
+        if (x1 != 0) goto B39;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B7:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B8:
+    B39:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B26;
@@ -609,12 +610,12 @@ class MysekaiPhotoShotView
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -650,24 +651,24 @@ class MysekaiPhotoShotView
 
     B26:
         UnresolvedCall();
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
+        goto B41;
 
-    B33:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B36;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B22;
         UnresolvedCall();
 
-    B36:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -675,7 +676,7 @@ class MysekaiPhotoShotView
 
     public void Setup(AssetBundleLoader assetBundleLoader, bool isEditAvatarMode, Action<bool> onSwitchEditMode, Action<int> onSelectAvatarMotion, Action onShowsSelectPhotoEffectDialog, Action onShowPhotoAlbum, Action<float> onAdjustDof, Action<Texture2D> onPhotoShot, bool enableCallCharacterTutorialGuide)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -683,7 +684,7 @@ class MysekaiPhotoShotView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         Mysekai.MysekaiPhotoShotView.SetupImages(/* … */);
         Mysekai.MysekaiPhotoShotView.SetupSwitchEditModeToggle(/* … */);
         if (x0 == 0) goto B7;
@@ -825,10 +826,10 @@ class MysekaiPhotoShotView
         UnresolvedCall();
 
     B27:
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B29:
+    B46:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -934,10 +935,10 @@ class MysekaiPhotoShotView
         CallIndirect(x8);
         if (x0 == 0) goto B56;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B57;
         UnresolvedCall();
 
-    B10:
+    B57:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B56;
@@ -949,11 +950,11 @@ class MysekaiPhotoShotView
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B56;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
 
-    B16:
-        if (x21 == 0) goto B56;
+    B60:
+        if (x0 == 0) goto B56;
         UnityEngine.Transform.set_localPosition(/* … */);
         UnresolvedCall();
         CallIndirect(x8);
@@ -1144,11 +1145,11 @@ class MysekaiPhotoShotView
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B12:
-        goto B27;
+    B44:
+        goto B47;
 
     B13:
         if (w8 != 0) goto B15;
@@ -1165,7 +1166,7 @@ class MysekaiPhotoShotView
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x20 == 0) goto B43;
         UnresolvedCall();
-        if (w8 == 0) goto B32;
+        if (w9 == 0) goto B48;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B33;
 
@@ -1180,11 +1181,11 @@ class MysekaiPhotoShotView
         if ((w8 & (1UL << 0)) == 0) goto B41;
 
     B25:
-        if (w8 == 0) goto B42;
+        if (w8 == 0) goto B49;
 
     B26:
 
-    B27:
+    B47:
         TailCall(CP.LogUtility.LogError);
 
     B28:
@@ -1200,7 +1201,7 @@ class MysekaiPhotoShotView
         if ((w8 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B32:
+    B48:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B21;
@@ -1234,7 +1235,7 @@ class MysekaiPhotoShotView
         UnresolvedCall();
         if (w8 != 0) goto B26;
 
-    B42:
+    B49:
         UnresolvedCall();
         goto B26;
 
@@ -1244,19 +1245,19 @@ class MysekaiPhotoShotView
 
     private void SwitchAvatarMotionSelector(bool isAvatarMode)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SwitchEditMode(bool isEditAvatarMode)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

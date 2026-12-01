@@ -55,12 +55,16 @@ class WindVolumeOneSelfTrack
         UnresolvedCall();
         if (x22 == 0) goto B34;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B30;
+        if (ArmCondition.LT) goto B39;
         goto B17;
+
+    B36:
+        UnresolvedCall();
+        UnresolvedCall();
 
     B16:
         // cmp w25, w8
-        if (ArmCondition.GE) goto B30;
+        if (ArmCondition.GE) goto B39;
 
     B17:
         if (x20 == 0) goto B34;
@@ -77,10 +81,8 @@ class WindVolumeOneSelfTrack
     B22:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
-        if (x21 == 0) goto B34;
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B16;
+        if (x21 != 0) goto B36;
+        goto B34;
 
     B25:
         // cmp x10, x9
@@ -94,11 +96,11 @@ class WindVolumeOneSelfTrack
     B29:
         goto B33;
 
-    B30:
-        if (w8 != 0) goto B32;
+    B39:
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
-    B32:
+    B41:
 
     B33:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);

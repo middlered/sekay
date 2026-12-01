@@ -123,10 +123,10 @@ class HarvestToneCameraState
 
     private void OnFinishToneCameraAnimation()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -137,15 +137,16 @@ class HarvestToneCameraState
 
     public void OnUpdate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B17;
+    B30:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         Mysekai.HarvestToneCameraState.GetFollowTarget(/* … */);
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B9;
+        if ((w0 & (1UL << 0)) != 0) goto B32;
         if (x8 == 0) goto B29;
         if (x21 == 0) goto B29;
         if (x20 == 0) goto B29;
@@ -156,32 +157,34 @@ class HarvestToneCameraState
         // fcmp s0, s1
         // fcmp s0, #0.0
 
-    B9:
+    B32:
         _ = UnityEngine.Time.deltaTime;
         // cmp w8, #0
-        // fcmp s8, s0
-        if (ArmCondition.GE) goto B14;
+        // fcmp s0, s1
+        if (ArmCondition.GE) goto B34;
         if (w8 != 0) goto B19;
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B37;
 
-    B12:
+    B33:
         CP.Easing.Quint.EaseInOutQuad(/* … */);
         if (x0 != 0) goto B21;
         goto B29;
 
-    B14:
-        if (w8 == 0) goto B18;
+    B34:
+        if ((w8 & (1UL << 0)) == 0) goto B36;
         if (x8 == 0) goto B29;
 
     B17:
         return;
 
-    B18:
-
     B19:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B33;
+        goto B37;
 
-    B20:
+    B36:
+        if (w8 != 0) goto B33;
+
+    B37:
         UnresolvedCall();
         CP.Easing.Quint.EaseInOutQuad(/* … */);
         if (x0 == 0) goto B29;

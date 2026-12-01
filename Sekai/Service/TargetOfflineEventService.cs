@@ -10,7 +10,7 @@ class TargetOfflineEventService
 
     public UniTask<UserOfflineEventResponse> ExecuteReceiveAPI(int[] offlineEventIds, CancellationToken ct)
     {
-        // Async MoveNext: 1488 bytes, 76 blocks, 29 conditional branches.
+        // Async MoveNext: 1412 bytes, 74 blocks, 26 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -18,17 +18,17 @@ class TargetOfflineEventService
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: Sekai.Api.GetUserTargetOfflineEventApi..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1600 bytes total.
+        // Generated implementations: 3, 1524 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -55,10 +55,10 @@ class TargetOfflineEventService
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

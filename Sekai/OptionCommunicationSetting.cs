@@ -10,14 +10,15 @@ class OptionCommunicationSetting
 
     public FriendRequestStatus GetFriendRequestStatus()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B14;
         TailCall(Sekai.UI.CustomIndexToggleGroup.get_SelectedIndex);
 
@@ -32,12 +33,13 @@ class OptionCommunicationSetting
     B8:
 
     B9:
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         return Result();
 
@@ -80,7 +82,7 @@ class OptionCommunicationSetting
 
     public void Setup(ApplicationLocalSettings settings, bool enabledBlockListButton)
     {
-        // Generated implementations: 3, 104 bytes total.
+        // Generated implementations: 3, 100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -102,7 +104,7 @@ class OptionCommunicationSetting
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B46;
         if (x8 == 0) goto B46;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -120,47 +122,48 @@ class OptionCommunicationSetting
         if (x8 == 0) goto B46;
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B14:
-        if (x23 != 0) goto B18;
-        if (w9 != 0) goto B17;
+    B48:
+        if (x1 != 0) goto B50;
+        if (w9 != 0) goto B49;
         UnresolvedCall();
 
-    B17:
+    B49:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B18:
+    B50:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B46;
-        if (w8 == 0) goto B22;
-        if (x23 != 0) goto B26;
+        if (w8 == 0) goto B52;
+        if (x1 != 0) goto B54;
         goto B23;
 
-    B22:
+    B52:
         UnresolvedCall();
-        if (x23 != 0) goto B26;
+        if (x1 != 0) goto B54;
 
     B23:
-        if (w9 != 0) goto B25;
+        if (w9 != 0) goto B53;
         UnresolvedCall();
 
-    B25:
+    B53:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B26:
+    B54:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
 
-    B28:
+    B55:
         UnresolvedCall();
-        if (w8 == 0) goto B33;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B33;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x21 == 0) goto B46;
@@ -218,7 +221,8 @@ class OptionCommunicationSetting
 
     public void UpdateLocalData(ApplicationLocalSettings settings)
     {
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x0 == 0) goto B5;
         _ = UI.CustomIndexToggleGroup.SelectedIndex;
         if (x19 == 0) goto B5;

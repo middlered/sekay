@@ -27,24 +27,24 @@ class TechnicScoreLogic
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (w8 == 0) goto B9;
-        if (x20 != 0) goto B13;
+        if (w8 == 0) goto B17;
+        if (x1 != 0) goto B19;
         goto B10;
 
-    B9:
+    B17:
         UnresolvedCall();
-        if (x20 != 0) goto B13;
+        if (x1 != 0) goto B19;
 
     B10:
-        if (w9 != 0) goto B12;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B19:
         UnresolvedCall();
         return Result();
 
@@ -190,63 +190,48 @@ class TechnicScoreLogic
 
     public void SetupScore(int totalScore)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
-
-    B2:
-        if (w8 == 0) goto B7;
-
-    B3:
-        if (w8 == 0) goto B8;
-
-    B4:
-        goto B9;
-
-    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
-        if (w8 != 0) goto B2;
 
-    B6:
+    B26:
+        if (w8 != 0) goto B28;
         UnresolvedCall();
-        if (w8 != 0) goto B3;
 
-    B7:
+    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
-        if (w8 != 0) goto B4;
 
-    B8:
+    B30:
+        if (w9 != 0) goto B32;
         UnresolvedCall();
-        // cmp w8, #0
 
-    B9:
+    B32:
         // fcmp s0, s1
-        if (w8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
-        if (w8 == 0) goto B13;
-        goto B14;
+        if (w8 == 0) goto B33;
+        goto B34;
 
-    B13:
+    B33:
         UnresolvedCall();
-        // cmp w8, #0
 
-    B14:
+    B34:
         // fcmp s0, s1
-        if (w8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
     B16:
-        if (w8 == 0) goto B18;
-        goto B19;
+        if (w8 == 0) goto B35;
+        goto B36;
 
-    B18:
+    B35:
         UnresolvedCall();
-        // cmp w8, #0
 
-    B19:
+    B36:
         // fcmp s0, s1
-        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
@@ -285,20 +270,16 @@ class TechnicScoreLogic
 
     public int get_DefaultScoreWithoutSkill()
     {
-        if (w8 == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        if (w8 != 0) goto B2;
+        UnresolvedCall();
 
     B2:
         // fcmp s0, s1
         return Result();
-
-    B3:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B4:
-        UnresolvedCall();
-        goto B2;
     }
 
     // Generated implementations without a unique parent method: 1.

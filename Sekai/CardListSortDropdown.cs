@@ -17,7 +17,7 @@ class CardListSortDropdown
 
     public void Setup(CardList.FilterUnit filterUnit, CardList.FilterAttribute filterAttribute, CardList.FilterEpisode filterEpisode, CardRarityFilterType[] filterRarity, SkillFilterType[] filterSkill, CardList.SortKey sortKey, int[] unCheckedCharacterIds, Action<CardList.SortKey> onCallback, bool shouldShowEventSupportBonus = false, CardList.FilterCostumeType[] costumes)
     {
-        // Generated implementations: 6, 1496 bytes total.
+        // Generated implementations: 6, 1504 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -78,10 +78,10 @@ class CardListSortDropdown
         if (x22 == 0) goto B19;
 
     B15:
-        if (w8 == 0) goto B22;
+        if (w8 == 0) goto B43;
 
-    B16:
-        if (x23 != 0) goto B26;
+    B42:
+        if (x2 != 0) goto B45;
         goto B23;
 
     B18:
@@ -96,39 +96,39 @@ class CardListSortDropdown
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B42;
 
-    B22:
+    B43:
         UnresolvedCall();
-        if (x23 != 0) goto B26;
+        if (x2 != 0) goto B45;
 
     B23:
-        if (w9 != 0) goto B25;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B25:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B26:
+    B45:
         System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B40;
         TMPro.TMP_Dropdown.ClearOptions(/* … */);
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B29:
-        if (x22 != 0) goto B33;
-        if (w9 != 0) goto B32;
+    B46:
+        if (x1 != 0) goto B48;
+        if (w9 != 0) goto B47;
         UnresolvedCall();
 
-    B32:
+    B47:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B33:
+    B48:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B40;
@@ -136,7 +136,7 @@ class CardListSortDropdown
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B40;
+        if (x24 == 0) goto B40;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         if (x22 == 0) goto B40;
         TMPro.TMP_Dropdown.set_value(/* … */);

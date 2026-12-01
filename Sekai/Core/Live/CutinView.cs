@@ -39,7 +39,7 @@ class CutinView
 
     public void Execute(CutinData cutin)
     {
-        // Async MoveNext: 2900 bytes, 233 blocks, 84 conditional branches.
+        // Async MoveNext: 2876 bytes, 231 blocks, 82 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x8
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Sekai.Core.Live.CutinView.CutinEffect.Execute x4
@@ -49,11 +49,11 @@ class CutinView
         // Async call: Sekai.SoundManager.PlayIngameVoiceOneShot x4
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x4
         // Async call: System.String.Concat x4
-        // Generated implementations: 2, 2912 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2888 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -120,24 +120,24 @@ class CutinView
         if (x0 == 0) goto B20;
         if (x0 == 0) goto B20;
         UnityEngine.AssetBundle.LoadAllAssets<object>(/* … */);
-        if (w8 == 0) goto B13;
-        if (x24 != 0) goto B17;
-        goto B14;
+        if (w9 == 0) goto B23;
+        if (x1 != 0) goto B27;
+        goto B24;
 
-    B13:
+    B23:
         UnresolvedCall();
-        if (x24 != 0) goto B17;
+        if (x1 != 0) goto B27;
 
-    B14:
-        if (w9 != 0) goto B16;
+    B24:
+        if (w10 != 0) goto B26;
         UnresolvedCall();
 
-    B16:
+    B26:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B27:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -219,7 +219,7 @@ class CutinView
         if (x8 == 0) goto B20;
         if (x19 == 0) goto B20;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B16;
+        if (ArmCondition.LT) goto B22;
 
     B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -239,13 +239,13 @@ class CutinView
         // cmp w21, w8
         if (ArmCondition.LT) goto B7;
 
-    B16:
+    B22:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B18:
-        if (x19 == 0) goto B20;
+    B24:
+        if (x0 == 0) goto B20;
         TailCall(Sekai.AssetManager.Dispose);
 
     B20:
@@ -258,8 +258,9 @@ class CutinView
     private void Update()
     {
         if (x20 == 0) goto B6;
-        if (w8 == 0) goto B6;
-        if (w8 != 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         if (x0 == 0) goto B25;
         _ = ParticleSystemController.IsPlaying;
         if ((w0 & (1UL << 0)) != 0) goto B6;
@@ -267,8 +268,9 @@ class CutinView
 
     B6:
         if (x20 == 0) goto B12;
-        if (w8 == 0) goto B12;
-        if (w8 != 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         if (x0 == 0) goto B25;
         _ = ParticleSystemController.IsPlaying;
         if ((w0 & (1UL << 0)) != 0) goto B12;
@@ -276,8 +278,9 @@ class CutinView
 
     B12:
         if (x20 == 0) goto B18;
-        if (w8 == 0) goto B18;
-        if (w8 != 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         if (x0 == 0) goto B25;
         _ = ParticleSystemController.IsPlaying;
         if ((w0 & (1UL << 0)) != 0) goto B18;
@@ -285,8 +288,9 @@ class CutinView
 
     B18:
         if (x19 == 0) goto B23;
-        if (w8 == 0) goto B23;
-        if (w8 != 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         if (x0 == 0) goto B25;
         _ = ParticleSystemController.IsPlaying;
         if ((w0 & (1UL << 0)) == 0) goto B24;
@@ -303,26 +307,24 @@ class CutinView
 
     public bool get_IsAlreadyPlaying()
     {
-        if (x8 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        if (x8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         return Result();
 
-    B3:
-        if (x8 == 0) goto B6;
-        if (w8 == 0) goto B6;
+    B14:
+        if (x8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         return Result();
 
-    B6:
-        if (x8 == 0) goto B9;
-        if (w8 == 0) goto B9;
+    B17:
+        if (x8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         return Result();
 
-    B9:
-        if (x8 == 0) goto B11;
-        // cmp w8, #0
-        return Result();
+    B20:
+        if (x8 == 0) goto B2;
 
-    B11:
+    B2:
         return Result();
     }
 

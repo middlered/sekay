@@ -24,24 +24,24 @@ class LightClip
     B4:
         UnityEngine.Playables.ScriptPlayable<object>.Create(/* … */);
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B10;
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.NE) goto B9;
-        if (x0 == 0) goto B12;
+        if (ArmCondition.NE) goto B14;
+        if (x0 == 0) goto B10;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B10;
         UnresolvedCall();
 
-    B9:
-        if (w8 != 0) goto B11;
+    B14:
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
 
-    B12:
+    B10:
         UnresolvedCall();
     }
 

@@ -20,11 +20,11 @@ class AssetBundleStream
 
     protected override void Dispose(bool disposing)
     {
-        if (w1 == 0) goto B3;
+        if (w1 == 0) goto B8;
         if (x0 == 0) goto B4;
         System.IO.Stream.Dispose(/* … */);
 
-    B3:
+    B8:
         TailCall(System.IO.Stream.Dispose);
 
     B4:
@@ -33,10 +33,10 @@ class AssetBundleStream
 
     public override void Flush()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -45,10 +45,11 @@ class AssetBundleStream
         CallIndirect(x9);
         if (x0 == 0) goto B15;
         CallIndirect(x9);
-        if (w8 == 0) goto B12;
-        // cmp x21, #0x7f
-        if (ArmCondition.GT) goto B12;
-        // cmp w8, w22
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
+        // cmp x20, #0x7f
+        if (ArmCondition.GT) goto B21;
+        // cmp w8, w21
         if (w8 == 0) goto B13;
         // cmp w8, #4
         if (ArmCondition.GT) goto B10;
@@ -62,24 +63,24 @@ class AssetBundleStream
     B7:
         // cmp x13, #0x80
         if (ArmCondition.GT) goto B10;
-        if (x20 != 0) goto B6;
+        if (x19 != 0) goto B6;
         // cmp x10, x9
         if (ArmCondition.NE) goto B7;
 
     B10:
         // cmp w8, w1
-        if (ArmCondition.GT) goto B12;
+        if (ArmCondition.GT) goto B21;
 
-    B11:
+    B20:
         CP.SystemUtility.InvertedBytesAB(/* … */);
 
-    B12:
+    B21:
         return Result();
 
     B13:
         // cmp w8, w1
-        if (ArmCondition.LE) goto B11;
-        goto B12;
+        if (ArmCondition.LE) goto B20;
+        goto B21;
 
     B15:
         UnresolvedCall();
@@ -136,46 +137,46 @@ class AssetBundleStream
 
     public override void SetLength(long value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override void Write(byte[] buffer, int offset, int count)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x5);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override bool get_CanRead()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override bool get_CanSeek()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override bool get_CanWrite()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -201,10 +202,10 @@ class AssetBundleStream
 
     public override void set_Position(long value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x3);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

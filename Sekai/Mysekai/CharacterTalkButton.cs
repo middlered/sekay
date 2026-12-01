@@ -71,11 +71,11 @@ class CharacterTalkButton
     public override void ShowObject(bool flag)
     {
         // Generated implementations: 1, 292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         Mysekai.ActionButton.MysekaiActionButtonBase.ShowObject(/* … */);
         Mysekai.CharacterTalkButton.ChangeStateCantTalkBalloon(/* … */);
         UnresolvedCall();

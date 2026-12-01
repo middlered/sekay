@@ -20,12 +20,13 @@ class ScreenSlideInOut
 
     public override void Destory()
     {
-        if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        if (x8 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         TailCall(Unresolved);
 
-    B3:
+    B7:
         return;
     }
 
@@ -37,10 +38,10 @@ class ScreenSlideInOut
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -51,14 +52,14 @@ class ScreenSlideInOut
 
     public override void Play(Action callback)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         if (x0 == 0) goto B6;
         _ = UnityEngine.GameObject.transform;
@@ -79,21 +80,21 @@ class ScreenSlideInOut
 
     public override void SetVector(Vector3 start, Vector3 target)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.RectTransform.set_anchoredPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override void Setup(GameObject obj)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         if (x0 == 0) goto B10;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);

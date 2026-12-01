@@ -52,7 +52,7 @@ class FixtureListDialog
     public void Setup(MasterMysekaiFixture[] resources)
     {
         UnresolvedCall();
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:

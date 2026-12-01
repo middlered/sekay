@@ -56,22 +56,22 @@ class HarvestObjectModel
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B39;
 
-    B8:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+    B38:
+        if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B9:
         UnresolvedCall();
 
-    B10:
+    B39:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B15;
-        if (x1 == 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if (x1 == 0) goto B23;
         // cmp w8, w9
         if (ArmCondition.GT) goto B4;
         if (x19 == 0) goto B24;
@@ -79,7 +79,7 @@ class HarvestObjectModel
         goto B4;
 
     B15:
-        if (x1 == 0) goto B23;
+        if (x1 == 0) goto B22;
         // cmp w9, w8
         if (ArmCondition.GE) goto B4;
         // cmp w8, w9
@@ -113,24 +113,24 @@ class HarvestObjectModel
 
     B27:
         UnresolvedCall();
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
+        goto B40;
 
-    B34:
+    B40:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.NE) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B21;
         UnresolvedCall();
 
-    B37:
+    B43:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -167,8 +167,10 @@ class HarvestObjectModel
 
     public void SetDestroyedByLastAttack()
     {
-        if (w8 == 0) goto B2;
         // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
+        // cmp w8, #1
+        return;
 
     B2:
         return;
@@ -176,7 +178,7 @@ class HarvestObjectModel
 
     public void SynchronizedTargetBeforeDropItems()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

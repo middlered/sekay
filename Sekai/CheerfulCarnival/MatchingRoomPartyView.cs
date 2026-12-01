@@ -25,7 +25,7 @@ class MatchingRoomPartyView
 
     private void ContentSizeTo(MatchingRoomPartyView.CellViewMode mode, float duration, Action onFinished)
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -36,20 +36,27 @@ class MatchingRoomPartyView
     B2:
         if (x8 == 0) goto B21;
         // cmp w21, #2
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B27;
         // cmp w21, #1
-        if (ArmCondition.EQ) goto B19;
-        if (w21 != 0) goto B9;
-        if (x0 != 0) goto B10;
+        if (ArmCondition.EQ) goto B25;
+        if (w21 != 0) goto B29;
+        if (x0 != 0) goto B30;
         goto B12;
 
-    B8:
+    B25:
+        if (x0 != 0) goto B30;
+        goto B12;
 
-    B9:
+    B27:
+        if (x0 != 0) goto B30;
+        goto B12;
+
+    B29:
         if (x0 == 0) goto B12;
 
-    B10:
-        if (w8 == 0) goto B12;
+    B30:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B12:
@@ -61,10 +68,10 @@ class MatchingRoomPartyView
         CallIndirect(x8);
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B18:
+    B31:
         DG.Tweening.DOTween.Sequence(/* … */);
         UnresolvedCall();
         DG.Tweening.ShortcutExtensions46.DOSizeDelta(/* … */);
@@ -77,10 +84,6 @@ class MatchingRoomPartyView
         DG.Tweening.DOVirtual.Float(/* … */);
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
         TailCall(DG.Tweening.TweenExtensions.Play<object>);
-
-    B19:
-        if (x0 != 0) goto B10;
-        goto B12;
 
     B21:
         UnresolvedCall();
@@ -147,10 +150,10 @@ class MatchingRoomPartyView
         TailCall(DG.Tweening.ShortcutExtensions46.DOFade);
 
     B2:
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -171,12 +174,8 @@ class MatchingRoomPartyView
         if (ArmCondition.LO) goto B11;
         // cmp x9, x8
         if (ArmCondition.NE) goto B11;
-        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.SetActive(/* … */);
-        if (x0 == 0) goto B11;
-        UnityEngine.GameObject.SetActive(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.Hide(/* … */);
+        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.DeleteMasterCache(/* … */);
         // cmp w21, w8
         if (ArmCondition.LT) goto B5;
 
@@ -193,10 +192,10 @@ class MatchingRoomPartyView
         TailCall(DG.Tweening.ShortcutExtensions46.DOFade);
 
     B2:
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -263,7 +262,8 @@ class MatchingRoomPartyView
     private void KillSizeTween()
     {
         if (x0 == 0) goto B3;
-        if (w8 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
         TailCall(DG.Tweening.TweenExtensions.Kill);
 
     B3:
@@ -288,7 +288,8 @@ class MatchingRoomPartyView
         if (x19 == 0) goto B13;
         UnresolvedCall();
         if (x0 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B6:
@@ -360,7 +361,7 @@ class MatchingRoomPartyView
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x24 == 0) goto B34;
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
     B17:
@@ -414,7 +415,7 @@ class MatchingRoomPartyView
 
     public void SetupDifficulty(string userId, bool isSelected, string difficulty)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -453,7 +454,7 @@ class MatchingRoomPartyView
 
     public void SetupReady(string userId, bool isReady)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -526,34 +527,31 @@ class MatchingRoomPartyView
 
     public void ShowLiveBonus()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B14:
-        if (x20 == 0) goto B12;
+    B21:
+        if (x19 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.LT) goto B13;
-        goto B17;
+        goto B24;
 
-    B15:
-        UnityEngine.GameObject.SetActive(/* … */);
-        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.UpdateView(/* … */);
+    B22:
+        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.Show(/* … */);
 
-    B16:
-        // cmp w21, w8
+    B23:
+        // cmp w20, w8
         if (ArmCondition.GE) goto B13;
 
-    B17:
-        if (x19 == 0) goto B12;
+    B24:
+        if (x23 == 0) goto B12;
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B16;
-        if (x19 == 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B23;
+        if (x0 == 0) goto B12;
         // cmp w11, w10
         if (ArmCondition.LO) goto B12;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B12;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B15;
+        if (ArmCondition.EQ) goto B22;
 
     B12:
         UnresolvedCall();
@@ -564,30 +562,29 @@ class MatchingRoomPartyView
 
     public void ShowLiveBonus(Dictionary<string, Player> players)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
-        if (x21 == 0) goto B16;
+    B2:
+        if (x20 == 0) goto B16;
         // cmp w8, #1
         if (x19 == 0) goto B17;
         if (ArmCondition.LT) goto B22;
-        goto B2;
+        goto B34;
 
-    B25:
-        UnityEngine.GameObject.SetActive(/* … */);
-        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.UpdateView(/* … */);
+    B33:
+        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.Show(/* … */);
 
     B26:
         // cmp w22, w8
         if (ArmCondition.GE) goto B22;
 
-    B2:
-        if (x20 == 0) goto B16;
+    B34:
+        if (x28 == 0) goto B16;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B26;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
@@ -596,13 +593,11 @@ class MatchingRoomPartyView
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B16;
+        if (x0 == 0) goto B16;
         // cmp w11, w10
         if (ArmCondition.LO) goto B16;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B16;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B25;
+        if (ArmCondition.EQ) goto B33;
 
     B16:
         UnresolvedCall();
@@ -632,7 +627,7 @@ class MatchingRoomPartyView
         if (ArmCondition.LT) goto B13;
         goto B7;
 
-    B14:
+    B15:
         CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.ShowPresentButton(/* … */);
 
     B6:
@@ -647,7 +642,7 @@ class MatchingRoomPartyView
         // cmp w11, w10
         if (ArmCondition.LO) goto B12;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B15;
 
     B12:
         UnresolvedCall();
@@ -692,7 +687,7 @@ class MatchingRoomPartyView
 
     public void UpdateLiveBonus(string userId, LiveBonusInfo lbInfo)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -737,7 +732,7 @@ class MatchingRoomPartyView
 
     public void UpdatePlayerStatus(string userId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -811,12 +806,12 @@ class MatchingRoomPartyView
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -956,10 +951,10 @@ class MatchingRoomPartyView
 
     public RectTransform get_Transform()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B4;
         // cmp x9, x8

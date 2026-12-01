@@ -38,7 +38,7 @@ class CustomTextNumberView
         // fcmp s0, #0.0
         if (ArmCondition.LS) goto B9;
 
-    B6:
+    B37:
         // cmp w8, w10
         // cmp w10, w8
         if (ArmCondition.LE) goto B10;
@@ -46,11 +46,11 @@ class CustomTextNumberView
         System.String.Concat(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
-        goto B11;
+        goto B38;
 
     B8:
         // fcmp s0, #0.0
-        if (ArmCondition.HI) goto B6;
+        if (ArmCondition.HI) goto B37;
 
     B9:
         System.Int32.ToString(/* … */);
@@ -58,7 +58,7 @@ class CustomTextNumberView
 
     B10:
 
-    B11:
+    B38:
         UnresolvedCall();
         if (w8 != 0) goto B13;
         UnresolvedCall();
@@ -104,14 +104,14 @@ class CustomTextNumberView
     B27:
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B30;
-        if (x21 != 0) goto B32;
+        if (x21 != 0) goto B39;
         goto B34;
 
     B30:
         System.String.Format(/* … */);
         if (x21 == 0) goto B34;
 
-    B32:
+    B39:
         CallIndirect(x9);
         return;
 

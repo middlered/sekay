@@ -95,12 +95,12 @@ class MysekaiMissionUtility
     B36:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B57;
-        if ((w9 & (1UL << 0)) != 0) goto B40;
+        if ((w9 & (1UL << 0)) != 0) goto B155;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B41;
         goto B42;
 
-    B40:
+    B155:
         if ((w9 & (1UL << 0)) != 0) goto B42;
 
     B41:
@@ -161,12 +161,12 @@ class MysekaiMissionUtility
     B67:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B88;
-        if ((w9 & (1UL << 0)) != 0) goto B71;
+        if ((w9 & (1UL << 0)) != 0) goto B156;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B72;
         goto B73;
 
-    B71:
+    B156:
         if ((w9 & (1UL << 0)) != 0) goto B73;
 
     B72:
@@ -176,19 +176,19 @@ class MysekaiMissionUtility
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B103;
+        if (x0 == 0) goto B104;
         MasterDataManager.GetMasterFixture(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B104;
-        if (x8 == 0) goto B101;
-        if (x21 == 0) goto B105;
-        if (x0 == 0) goto B102;
+        if (x0 == 0) goto B105;
+        if (x8 == 0) goto B102;
+        if (x21 == 0) goto B103;
+        if (x0 == 0) goto B101;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B84;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B107;
-        if (x8 == 0) goto B106;
         if (x0 == 0) goto B108;
+        if (x8 == 0) goto B106;
+        if (x0 == 0) goto B107;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         // cmp w8, w19
         if (ArmCondition.NE) goto B67;
@@ -387,12 +387,12 @@ class MysekaiMissionUtility
     B9:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B79;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B79:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -435,12 +435,12 @@ class MysekaiMissionUtility
     B31:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B45;
-        if ((w9 & (1UL << 0)) != 0) goto B35;
+        if ((w9 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B36;
         goto B37;
 
-    B35:
+    B80:
         if ((w9 & (1UL << 0)) != 0) goto B37;
 
     B36:
@@ -561,7 +561,7 @@ class MysekaiMissionUtility
 
     public static List<MysekaiMissionRewardDetailData> ConvertRewardDataToDetailData(List<MysekaiMissionRewardData> rewards)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -595,12 +595,12 @@ class MysekaiMissionUtility
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B80;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B127;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B127:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -627,12 +627,12 @@ class MysekaiMissionUtility
         if ((w0 & (1UL << 0)) == 0) goto B5;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if (x8 == 0) goto B88;
-        if (w9 == 0) goto B89;
+        if (x8 == 0) goto B90;
+        if (w9 == 0) goto B88;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         CallConstructor<Mysekai.MysekaiMissionRewardDetailData>(/* … */);
-        if (x19 == 0) goto B90;
+        if (x19 == 0) goto B89;
         UnresolvedCall();
         goto B5;
 
@@ -640,12 +640,12 @@ class MysekaiMissionUtility
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B67;
         if (w8 == 0) goto B28;
-        if (x22 != 0) goto B32;
+        if (x22 != 0) goto B128;
         goto B29;
 
     B28:
         UnresolvedCall();
-        if (x22 != 0) goto B32;
+        if (x22 != 0) goto B128;
 
     B29:
         if (w9 != 0) goto B31;
@@ -656,24 +656,24 @@ class MysekaiMissionUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B32:
+    B128:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B93;
-        if (x9 == 0) goto B37;
+        if (x9 == 0) goto B129;
 
     B35:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B38;
         if (ArmCondition.NE) goto B35;
 
-    B37:
+    B129:
         UnresolvedCall();
-        goto B39;
+        goto B130;
 
     B38:
 
-    B39:
-        CallIndirect(x8);
+    B130:
+        CallIndirect(x9);
         if (x0 == 0) goto B56;
 
     B40:
@@ -693,7 +693,7 @@ class MysekaiMissionUtility
     B46:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B57;
-        if (x21 == 0) goto B69;
+        if (x21 == 0) goto B70;
         if (x9 == 0) goto B52;
 
     B50:
@@ -712,7 +712,7 @@ class MysekaiMissionUtility
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         CallConstructor<Mysekai.MysekaiMissionRewardDetailData>(/* … */);
-        if (x19 == 0) goto B70;
+        if (x19 == 0) goto B69;
         UnresolvedCall();
         if (x21 != 0) goto B40;
 
@@ -871,16 +871,16 @@ class MysekaiMissionUtility
 
     public static UIPartsThumbnail CreateMissionRewardTopThumbnail(MysekaiMissionRewardData reward, Transform parent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B27;
-        if (w20 == 0) goto B12;
+    B28:
+        if (x20 == 0) goto B27;
+        if (w21 == 0) goto B12;
         if (x19 == 0) goto B27;
         _ = UnityEngine.Component.transform;
         Mysekai.MysekaiResourceUtility.CreatePlayerStatusThumbnail(/* … */);
@@ -890,18 +890,11 @@ class MysekaiMissionUtility
         if (x0 == 0) goto B27;
         MasterDataManager.GetMasterMysekaiNormalMissionRewardMysekaiRankObtainedExp(/* … */);
         if (x0 == 0) goto B23;
-        if (x20 == 0) goto B27;
+        if (x19 == 0) goto B27;
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
         UIPartsThumbnail.SetQuantity(/* … */);
         if (w8 != 0) goto B24;
-
-    B10:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B25;
-
-    B11:
-        return Result();
+        goto B10;
 
     B12:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -909,7 +902,7 @@ class MysekaiMissionUtility
         MasterDataManager.GetMasterResourceBox(/* … */);
         if (x0 == 0) goto B20;
         MasterResourceBox.IsExistDetails(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B20;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B22;
         if (x8 == 0) goto B27;
@@ -923,7 +916,14 @@ class MysekaiMissionUtility
 
     B20:
         if (w8 != 0) goto B24;
-        goto B10;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B33;
+
+    B11:
+        return Result();
 
     B22:
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
@@ -935,8 +935,8 @@ class MysekaiMissionUtility
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B11;
 
-    B25:
-        if (x20 == 0) goto B27;
+    B33:
+        if (x19 == 0) goto B27;
         UIPartsThumbnail.Stretch(/* … */);
         return Result();
 
@@ -1001,36 +1001,36 @@ class MysekaiMissionUtility
 
     public static bool ExpansionToMissionScreen()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B19;
 
-    B2:
-        if (x19 != 0) goto B6;
+    B17:
+        if (x0 != 0) goto B20;
         goto B15;
 
-    B4:
+    B18:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B17;
 
-    B5:
+    B19:
+        UnresolvedCall();
+        if (x21 == 0) goto B15;
+
+    B20:
+        UserDataManager.ContainsTemporaryCache(/* … */);
+        if (w0 == 0) goto B24;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
         UnresolvedCall();
         if (x19 == 0) goto B15;
-
-    B6:
-        UserDataManager.ContainsTemporaryCache(/* … */);
-        if (w0 == 0) goto B14;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        UnresolvedCall();
-        if (x20 == 0) goto B15;
         UserDataManager.AddTemporaryCache(/* … */);
         if (w8 != 0) goto B12;
         UnresolvedCall();
@@ -1040,7 +1040,7 @@ class MysekaiMissionUtility
         if (x0 == 0) goto B15;
         ScreenManager.PushUIScreen(/* … */);
 
-    B14:
+    B24:
         return Result();
 
     B15:
@@ -1068,12 +1068,12 @@ class MysekaiMissionUtility
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1136,13 +1136,13 @@ class MysekaiMissionUtility
 
     public static int GetChildMissionProgressCount(int missionSheetId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         Mysekai.MysekaiMissionUtility.GetChildMissions(/* … */);
         if (x0 == 0) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -1150,12 +1150,12 @@ class MysekaiMissionUtility
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1209,7 +1209,7 @@ class MysekaiMissionUtility
 
     public static List<MasterMysekaiNormalMission> GetChildMissions(int missionSheetId)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1227,14 +1227,16 @@ class MysekaiMissionUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         MasterDataManager.GetMasterMysekaiNormalMissions(/* … */);
-        if (x0 == 0) goto B7;
+        if (x0 == 0) goto B41;
         if (w8 == 0) goto B8;
         if (x20 != 0) goto B12;
         goto B9;
 
-    B7:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+
+    B42:
         return Result();
 
     B8:
@@ -1253,12 +1255,12 @@ class MysekaiMissionUtility
     B12:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B15;
-        if (x20 != 0) goto B19;
+        if (x20 != 0) goto B43;
         goto B16;
 
     B15:
         UnresolvedCall();
-        if (x20 != 0) goto B19;
+        if (x20 != 0) goto B43;
 
     B16:
         if (w9 != 0) goto B18;
@@ -1269,10 +1271,10 @@ class MysekaiMissionUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
+    B43:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        return Result();
+        goto B42;
 
     B20:
         UnresolvedCall();
@@ -1359,7 +1361,7 @@ class MysekaiMissionUtility
 
     public static MasterMysekaiNormalMissionSheet GetLastMissionSheet()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1373,20 +1375,20 @@ class MysekaiMissionUtility
         if (x0 == 0) goto B12;
         MasterDataManager.GetMasterMysekaiNormalMissionSheets(/* … */);
         if (x0 == 0) goto B11;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B6:
-        if (x20 != 0) goto B10;
-        if (w9 != 0) goto B9;
+    B15:
+        if (x19 != 0) goto B19;
+        if (w10 != 0) goto B18;
         UnresolvedCall();
 
-    B9:
+    B18:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B19:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
 
@@ -1399,7 +1401,7 @@ class MysekaiMissionUtility
 
     public static List<MysekaiMissionRewardData> GetMissionRewards(int normalMissionId)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1421,31 +1423,33 @@ class MysekaiMissionUtility
         if (x0 == 0) goto B16;
         MasterDataManager.GetMasterMysekaiNormalMissionRewards(/* … */);
         if (x0 == 0) goto B46;
-        if (w8 == 0) goto B12;
-        if (x21 == 0) goto B13;
+        if (w9 == 0) goto B66;
+        if (x20 == 0) goto B67;
 
-    B6:
+    B62:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B16;
 
-    B7:
-        if (x9 == 0) goto B11;
+    B63:
+        if (x9 == 0) goto B64;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B69;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B64:
         UnresolvedCall();
-        goto B18;
+        CallIndirect(x9);
+        if (x0 != 0) goto B19;
+        goto B36;
 
-    B12:
+    B66:
         UnresolvedCall();
-        if (x21 != 0) goto B6;
+        if (x20 != 0) goto B62;
 
-    B13:
-        if (w9 != 0) goto B15;
+    B67:
+        if (w10 != 0) goto B15;
         UnresolvedCall();
 
     B15:
@@ -1453,16 +1457,16 @@ class MysekaiMissionUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B7;
+        if (x0 != 0) goto B63;
 
     B16:
         UnresolvedCall();
 
-    B17:
-
-    B18:
-        CallIndirect(x8);
+    B69:
+        CallIndirect(x9);
         if (x0 == 0) goto B36;
+
+    B19:
 
     B20:
         if (x9 == 0) goto B24;
@@ -1543,21 +1547,21 @@ class MysekaiMissionUtility
 
     B50:
         UnresolvedCall();
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
-        goto B55;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
+        goto B70;
 
-    B55:
+    B70:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B72;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B38;
         goto B45;
 
-    B59:
+    B72:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1565,7 +1569,7 @@ class MysekaiMissionUtility
 
     public static UserMysekaiNormalMission GetMissionUserData(int missionSheetId, int normalMissionId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1628,7 +1632,7 @@ class MysekaiMissionUtility
 
     public static MasterMysekaiNormalMission GetParentMission(int missionSheetId)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1641,24 +1645,24 @@ class MysekaiMissionUtility
         if (x0 == 0) goto B13;
         MasterDataManager.GetMasterMysekaiNormalMissions(/* … */);
         if (x0 == 0) goto B12;
-        if (w8 == 0) goto B7;
-        if (x20 != 0) goto B11;
-        goto B8;
+        if (w9 == 0) goto B16;
+        if (x19 != 0) goto B20;
+        goto B17;
 
-    B7:
+    B16:
         UnresolvedCall();
-        if (x20 != 0) goto B11;
+        if (x19 != 0) goto B20;
 
-    B8:
-        if (w9 != 0) goto B10;
+    B17:
+        if (w10 != 0) goto B19;
         UnresolvedCall();
 
-    B10:
+    B19:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B20:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
 
     B12:
@@ -1752,12 +1756,12 @@ class MysekaiMissionUtility
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1880,12 +1884,12 @@ class MysekaiMissionUtility
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1982,15 +1986,15 @@ class MysekaiMissionUtility
 
     public static UniTask ShowMissionComoplete(int missionSheetId, CancellationToken ct)
     {
-        // Async MoveNext: 1452 bytes, 80 blocks, 35 conditional branches.
+        // Async MoveNext: 1412 bytes, 77 blocks, 32 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiNormalMissionSheet x1
         // Async call: System.String.Format x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2008,10 +2012,10 @@ class MysekaiMissionUtility
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2022,15 +2026,15 @@ class MysekaiMissionUtility
 
     public static UniTask ShowMissionStart(int missionSheetId, CancellationToken ct)
     {
-        // Async MoveNext: 1452 bytes, 80 blocks, 35 conditional branches.
+        // Async MoveNext: 1412 bytes, 77 blocks, 32 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiNormalMissionSheet x1
         // Async call: System.String.Format x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2049,10 +2053,10 @@ class MysekaiMissionUtility
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

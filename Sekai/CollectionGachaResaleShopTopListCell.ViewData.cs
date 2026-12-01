@@ -73,10 +73,10 @@ class CollectionGachaResaleShopTopListCell.ViewData
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B22:
+    B30:
         CP.LogUtility.LogError(/* … */);
 
     B23:
@@ -101,19 +101,19 @@ class CollectionGachaResaleShopTopListCell.ViewData
 
     public int get_Id()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public string get_Name()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

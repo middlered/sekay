@@ -3,10 +3,15 @@ namespace Sekai;
 
 class TotalPowerDetailDialog.ViewData
 {
-    public ViewData(int totalPower, int basicCardTotalPower, int areItemBonus, int divaRankBonus, int awardBonus, int gateBonus, int fixtureBonus)
+    public ViewData(int basicCardTotalPower, int areItemBonus, int divaRankBonus, int awardBonus, int gateBonus, int fixtureBonus, TotalPowerDataModel totalPowerData)
     {
         CallConstructor<System.Object>(/* … */);
-        return Result();
+        TailCall(Unresolved);
+    }
+
+    public void UpdateTotalPowerData(TotalPowerDataModel totalPowerData)
+    {
+        TailCall(Unresolved);
     }
 
     public int get_AreaItemBonus()
@@ -39,9 +44,14 @@ class TotalPowerDetailDialog.ViewData
         return Result();
     }
 
-    public int get_TotalPower()
+    public TotalPowerDataModel get_TotalPowerData()
     {
         return Result();
+    }
+
+    private void set_TotalPowerData(TotalPowerDataModel value)
+    {
+        TailCall(Unresolved);
     }
 
 }

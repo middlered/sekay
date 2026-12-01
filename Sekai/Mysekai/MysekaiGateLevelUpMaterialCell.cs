@@ -28,23 +28,14 @@ class MysekaiGateLevelUpMaterialCell
         System.Int32.ToString(/* … */);
         if (x21 == 0) goto B17;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w9 == 0) goto B14;
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B12:
+    B19:
         if (x20 == 0) goto B17;
-
-    B13:
+        // cmp w19, #0
         CallIndirect(x9);
         return;
-
-    B14:
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        if (x20 != 0) goto B13;
 
     B17:
         UnresolvedCall();

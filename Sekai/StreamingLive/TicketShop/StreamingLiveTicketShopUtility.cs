@@ -5,7 +5,7 @@ class StreamingLiveTicketShopUtility
 {
     private static bool AlreadyGetFirstPurchaseBonus(MasterVirtualShopItem item)
     {
-        // Generated implementations: 3, 204 bytes total.
+        // Generated implementations: 3, 200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -33,34 +33,34 @@ class StreamingLiveTicketShopUtility
         if (x0 == 0) goto B21;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B21;
-        if (w8 == 0) goto B10;
-        if (x21 != 0) goto B14;
+        if (w8 == 0) goto B23;
+        if (x1 != 0) goto B25;
         goto B11;
 
-    B10:
+    B23:
         UnresolvedCall();
-        if (x21 != 0) goto B14;
+        if (x1 != 0) goto B25;
 
     B11:
-        if (w9 != 0) goto B13;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B13:
+    B24:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B25:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B16:
-        if (x21 != 0) goto B20;
-        if (w9 != 0) goto B19;
+    B27:
+        if (x20 != 0) goto B20;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B19:
+    B29:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -80,9 +80,10 @@ class StreamingLiveTicketShopUtility
     private static bool CanExchange(MasterVirtualShopItem item)
     {
         StreamingLive.TicketShop.StreamingLiveTicketShopUtility.GetRequiredCost(/* … */);
-        // cmp w0, #7
-        // ccmp w8, #0, #4, ls
-        if (ArmCondition.EQ) goto B2;
+        // cmp w0, #1
+        // ccmp w0, #6, #4, ne
+        // ccmp x0, #7, #4, ne
+        if (ArmCondition.NE) goto B2;
         StreamingLive.TicketShop.StreamingLiveTicketShopUtility.GetUserOwnResourceCount(/* … */);
         // cmp w0, w19
         return Result();
@@ -115,7 +116,7 @@ class StreamingLiveTicketShopUtility
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B28;
+        if (x19 == 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -125,66 +126,70 @@ class StreamingLiveTicketShopUtility
 
     B5:
         WordingManager.Get(/* … */);
-        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B24;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B28;
-        if (x0 == 0) goto B28;
+        if (x8 == 0) goto B24;
+        if (x0 == 0) goto B24;
         UserDataManager.GetVirtualLiveShop(/* … */);
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B24;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if (x27 == 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+        goto B33;
 
-    B13:
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+    B32:
+        if ((w9 & (1UL << 0)) != 0) goto B33;
 
     B14:
         UnresolvedCall();
 
-    B15:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
-        if (x27 == 0) goto B28;
-        if (w8 != 0) goto B18;
+        if (x24 == 0) goto B24;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B18:
+    B34:
         WordingManager.Get(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
         StreamingLive.TicketShop.StreamingLiveTicketShopUtility.IsSoldOut(/* … */);
-        if (x8 == 0) goto B28;
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if (x26 == 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B21:
+    B36:
         UnresolvedCall();
-        if (w8 == 0) goto B26;
-        if (x8 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
+        if (x8 == 0) goto B24;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B25:
+    B38:
         TimeUtility.IsWithinCurrentTime(/* … */);
-        goto B29;
+        goto B39;
 
     B26:
 
-    B29:
-        // cmp w26, #7
+    B39:
+        // cmp w25, #7
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        CallConstructor<StreamingLive.ExchangeButtonView.ViewModel>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         return Result();
 
-    B28:
+    B24:
         UnresolvedCall();
     }
 
@@ -233,12 +238,12 @@ class StreamingLiveTicketShopUtility
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B159;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B16:
+    B159:
         if ((w9 & (1UL << 0)) != 0) goto B18;
 
     B17:
@@ -274,12 +279,12 @@ class StreamingLiveTicketShopUtility
     B27:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B35;
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+        if ((w9 & (1UL << 0)) != 0) goto B160;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B32;
         goto B33;
 
-    B31:
+    B160:
         if ((w9 & (1UL << 0)) != 0) goto B33;
 
     B32:
@@ -408,12 +413,12 @@ class StreamingLiveTicketShopUtility
     B81:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B89;
-        if ((w9 & (1UL << 0)) != 0) goto B85;
+        if ((w9 & (1UL << 0)) != 0) goto B161;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B86;
         goto B87;
 
-    B85:
+    B161:
         if ((w9 & (1UL << 0)) != 0) goto B87;
 
     B86:
@@ -640,12 +645,12 @@ class StreamingLiveTicketShopUtility
 
     B2:
         if (x19 == 0) goto B36;
-        if ((w9 & (1UL << 0)) != 0) goto B6;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B7;
         goto B8;
 
-    B6:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B8;
 
     B7:
@@ -654,18 +659,19 @@ class StreamingLiveTicketShopUtility
     B8:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B10:
+    B38:
         UnresolvedCall();
-        if (w8 == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -676,18 +682,19 @@ class StreamingLiveTicketShopUtility
         UnresolvedCall();
 
     B17:
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B19:
+    B40:
         UnresolvedCall();
-        if (w8 == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
         goto B25;
 
-    B23:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B25;
 
     B24:
@@ -698,21 +705,23 @@ class StreamingLiveTicketShopUtility
         UnresolvedCall();
 
     B26:
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
-    B28:
+    B42:
         UnresolvedCall();
-        if (w8 == 0) goto B30;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B30;
         goto B35;
 
     B30:
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
-    B32:
+    B44:
         UnresolvedCall();
-        if (w8 == 0) goto B34;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
         goto B35;
 
     B34:
@@ -727,7 +736,7 @@ class StreamingLiveTicketShopUtility
 
     private static int GetTotalScheduleCount(int virtualLiveId)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -790,9 +799,9 @@ class StreamingLiveTicketShopUtility
 
     B2:
         // cmp w19, #7
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B26;
         // cmp w19, #6
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B9;
         // cmp w19, #1
         if (ArmCondition.NE) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -804,12 +813,12 @@ class StreamingLiveTicketShopUtility
     B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
-        return Result();
+        TailCall(Sekai.UserDataManager.get_CurrentTotalJewel);
 
-    B11:
+    B26:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
-        TailCall(Sekai.UserDataManager.get_CurrentTotalJewel);
+        return Result();
 
     B13:
         UnresolvedCall();
@@ -874,16 +883,16 @@ class StreamingLiveTicketShopUtility
 
     private static UniTask GoToTitleScene()
     {
-        // Async MoveNext: 1268 bytes, 81 blocks, 35 conditional branches.
+        // Async MoveNext: 1212 bytes, 77 blocks, 31 conditional branches.
         // Async call: Sekai.StreamingLive.LobbyMultiplayController.get_Instance x1
         // Async call: Sekai.SuperVirtualLive.LobbyControllerBase.TitleExit x1
         // Async call: Sekai.SuperVirtualLive.MultiplayControllerBase.ExitRoom x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1280 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1224 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -892,7 +901,7 @@ class StreamingLiveTicketShopUtility
 
     private static bool IsHavingAndNotDuplication(ResourceType resourceType, int resourceId)
     {
-        // Generated implementations: 5, 384 bytes total.
+        // Generated implementations: 5, 364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -916,32 +925,39 @@ class StreamingLiveTicketShopUtility
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B17;
-        // cmp w8, #8
-        if (ArmCondition.HI) goto B7;
-        TailJumpIndirect(x10);
+        // cmp w20, #0x12
+        if (ArmCondition.LE) goto B22;
+        // cmp w20, #0x13
+        if (ArmCondition.EQ) goto B12;
+        // cmp w20, #0x17
+        if (ArmCondition.EQ) goto B14;
+        // cmp w20, #0x18
+        if (ArmCondition.NE) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>);
+        goto B16;
 
-    B7:
-        return Result();
+    B22:
+        // cmp w20, #0x10
+        if (ArmCondition.EQ) goto B24;
+        // cmp w20, #0x12
+        if (ArmCondition.NE) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         goto B16;
+
+    B12:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         goto B16;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B17;
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B16;
+
+    B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         UnresolvedCall();
@@ -950,17 +966,27 @@ class StreamingLiveTicketShopUtility
     B16:
         TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
 
+    B24:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B17;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>);
+
+    B7:
+        return Result();
+
     B17:
         UnresolvedCall();
     }
 
     private static bool IsPremiumSet(MasterVirtualShopItem shopItem)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #7
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1027,8 +1053,8 @@ class StreamingLiveTicketShopUtility
         if (ArmCondition.LT) goto B20;
         goto B7;
 
-    B6:
-        // cmp w22, w8
+    B24:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B19;
 
     B7:
@@ -1037,9 +1063,9 @@ class StreamingLiveTicketShopUtility
         _ = UserResource.ResourceType;
         if (x8 == 0) goto B21;
         StreamingLive.TicketShop.StreamingLiveTicketShopUtility.IsHavingAndNotDuplication(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B24;
         UnresolvedCall();
-        goto B6;
+        goto B24;
 
     B12:
         if (ArmCondition.LT) goto B21;
@@ -1083,14 +1109,14 @@ class StreamingLiveTicketShopUtility
         if (x22 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x21 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.StreamingLiveShopConfirmDuplicationDialog.Setup);
@@ -1101,7 +1127,7 @@ class StreamingLiveTicketShopUtility
 
     private static void ShowExchangeConfirmDialog(LiveTicketExchangeService service, MasterDataReference dataReference, MasterVirtualShopItem item, StreamingLiveTicketExchangeConfirmDialog.ViewData[] viewDatas)
     {
-        // Generated implementations: 1, 588 bytes total.
+        // Generated implementations: 1, 580 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1122,22 +1148,23 @@ class StreamingLiveTicketShopUtility
         UnresolvedCall();
         UnresolvedCall();
         StreamingLive.TicketShop.StreamingLiveTicketShopUtility.GetRequiredCost(/* … */);
-        // cmp w0, #7
-        // ccmp w8, #0, #4, ls
-        if (ArmCondition.EQ) goto B5;
+        // cmp w0, #1
+        // ccmp w0, #6, #4, ne
+        if (ArmCondition.NE) goto B26;
+
+    B22:
         StreamingLive.TicketShop.StreamingLiveTicketShopUtility.GetUserOwnResourceCount(/* … */);
         // cmp w0, w22
-        // tst w8, #1
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B7:
+    B23:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B20;
+        if (x24 == 0) goto B20;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         StreamingLive.TicketShop.StreamingLiveTicketShopUtility.GetRequiredCost(/* … */);
         StreamingLive.TicketShop.StreamingLiveTicketShopUtility.GetUserOwnResourceCount(/* … */);
@@ -1151,21 +1178,19 @@ class StreamingLiveTicketShopUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        goto B14;
+        goto B24;
 
     B13:
 
-    B14:
+    B24:
         StreamingLive.TicketShop.StreamingLiveTicketShopUtility.GetRequiredCost(/* … */);
-        // cmp w0, #7
-        // ccmp w8, #0, #4, ls
-        if (ArmCondition.EQ) goto B17;
+        // cmp w0, #1
+        // ccmp w0, #6, #4, ne
+        if (ArmCondition.NE) goto B28;
+
+    B25:
         StreamingLive.TicketShop.StreamingLiveTicketShopUtility.GetUserOwnResourceCount(/* … */);
         // cmp w0, w26
-        if (x8 != 0) goto B18;
-        goto B20;
-
-    B17:
         if (x8 == 0) goto B20;
 
     B18:
@@ -1174,13 +1199,23 @@ class StreamingLiveTicketShopUtility
         Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
         return;
 
+    B26:
+        // cmp x0, #7
+        if (ArmCondition.EQ) goto B22;
+        goto B5;
+
+    B28:
+        // cmp x0, #7
+        if (ArmCondition.EQ) goto B25;
+        if (x8 != 0) goto B18;
+
     B20:
         UnresolvedCall();
     }
 
     private static void ShowPurchaseErrorDialog()
     {
-        // Generated implementations: 1, 148 bytes total.
+        // Generated implementations: 1, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1245,14 +1280,14 @@ class StreamingLiveTicketShopUtility
         if (x21 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B7;
+        if (x20 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -1262,7 +1297,7 @@ class StreamingLiveTicketShopUtility
 
     private static bool TryGetOverflowTicket(MasterVirtualShopItem virtualShopItem, MasterDataReference dataReference, out MasterStreamingLiveTicket ticketMaster)
     {
-        // Generated implementations: 3, 132 bytes total.
+        // Generated implementations: 3, 128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1459,12 +1494,12 @@ class StreamingLiveTicketShopUtility
     B66:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B79;
-        if ((w9 & (1UL << 0)) != 0) goto B70;
+        if ((w9 & (1UL << 0)) != 0) goto B122;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B71;
         goto B72;
 
-    B70:
+    B122:
         if ((w9 & (1UL << 0)) != 0) goto B72;
 
     B71:
@@ -1538,11 +1573,11 @@ class StreamingLiveTicketShopUtility
         goto B102;
         goto B102;
         goto B102;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
+        goto B123;
+        goto B123;
+        goto B123;
+        goto B123;
+        goto B123;
         goto B102;
 
     B102:
@@ -1560,25 +1595,25 @@ class StreamingLiveTicketShopUtility
     B106:
         UnresolvedCall();
         goto B121;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
-        goto B116;
+        goto B123;
+        goto B123;
+        goto B123;
+        goto B123;
+        goto B123;
+        goto B123;
+        goto B123;
+        goto B123;
+        goto B123;
 
-    B116:
+    B123:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B120;
+        if (ArmCondition.NE) goto B125;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B53;
         goto B60;
 
-    B120:
+    B125:
         UnresolvedCall();
 
     B121:

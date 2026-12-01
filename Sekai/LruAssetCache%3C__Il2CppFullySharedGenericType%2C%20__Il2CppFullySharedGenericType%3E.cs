@@ -26,12 +26,12 @@ class LruAssetCache<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericTy
     B3:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B21:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -46,7 +46,7 @@ class LruAssetCache<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericTy
 
     B11:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B19;
+        if (x20 != 0) goto B24;
 
     B12:
         if (x0 == 0) goto B15;
@@ -58,21 +58,21 @@ class LruAssetCache<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericTy
 
     B15:
         UnresolvedCall();
-        goto B17;
-        goto B17;
+        goto B22;
+        goto B22;
 
-    B17:
+    B22:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B20;
+        if (ArmCondition.NE) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B12;
 
-    B19:
+    B24:
         UnresolvedCall();
 
-    B20:
+    B25:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -215,20 +215,22 @@ class LruAssetCache<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericTy
     public void set_MaxCachedAssetCount(int value)
     {
         // cmp w8, w1
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B9;
         // cmp w8, w9
         // cmp w8, #0
         // cmp w20, #1
         // ccmp x0, #0, #4, ge
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B8;
 
     B3:
         LruAssetCache.Element<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Unload(/* … */);
         // cmp w22, w20
-        if (ArmCondition.GE) goto B5;
+        if (ArmCondition.GE) goto B8;
         if (x0 != 0) goto B3;
 
-    B5:
+    B8:
+
+    B9:
         return;
     }
 

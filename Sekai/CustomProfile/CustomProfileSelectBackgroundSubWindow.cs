@@ -215,12 +215,12 @@ class CustomProfileSelectBackgroundSubWindow
     B8:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B128;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B128:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -229,12 +229,12 @@ class CustomProfileSelectBackgroundSubWindow
     B14:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B129;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
         goto B19;
 
-    B17:
+    B129:
         if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B18:
@@ -302,12 +302,12 @@ class CustomProfileSelectBackgroundSubWindow
     B38:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B58;
-        if ((w9 & (1UL << 0)) != 0) goto B42;
+        if ((w9 & (1UL << 0)) != 0) goto B130;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B43;
         goto B44;
 
-    B42:
+    B130:
         if ((w9 & (1UL << 0)) != 0) goto B44;
 
     B43:
@@ -324,9 +324,9 @@ class CustomProfileSelectBackgroundSubWindow
         if (ArmCondition.EQ) goto B52;
         // cmp w0, #3
         if (ArmCondition.NE) goto B38;
-        if (x0 == 0) goto B96;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B97;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B96;
         // cmp w11, w10
         if (ArmCondition.HS) goto B36;
         goto B37;
@@ -459,52 +459,50 @@ class CustomProfileSelectBackgroundSubWindow
         UnresolvedCall();
 
     B100:
-        goto B113;
-        goto B118;
-        goto B113;
-        goto B113;
-        goto B118;
-        goto B113;
-        goto B118;
-        goto B118;
-        goto B123;
-        goto B118;
-        goto B123;
-        goto B123;
-        goto B118;
-
-    B113:
+        goto B131;
         goto B119;
-        goto B123;
-        goto B118;
-        goto B123;
-        goto B123;
+        goto B131;
+        goto B119;
+        goto B131;
+        goto B131;
+        goto B119;
+        goto B119;
+        goto B135;
+        goto B119;
+        goto B135;
+        goto B135;
+        goto B119;
 
-    B118:
+    B131:
+        goto B119;
+        goto B135;
+        goto B119;
+        goto B135;
+        goto B135;
 
     B119:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B122;
+        if (ArmCondition.NE) goto B134;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 == 0) goto B59;
         UnresolvedCall();
 
-    B122:
+    B134:
         UnresolvedCall();
         goto B127;
 
-    B123:
+    B135:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B126;
+        if (ArmCondition.NE) goto B121;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B29;
         UnresolvedCall();
 
-    B126:
+    B121:
         UnresolvedCall();
 
     B127:

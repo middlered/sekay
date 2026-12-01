@@ -26,10 +26,10 @@ class JacketContent
 
     public void HideShuffleView()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -97,10 +97,10 @@ class JacketContent
 
     public void SetMusicData(MasterMusicAllModel musicAll)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -111,7 +111,7 @@ class JacketContent
 
     private UniTaskVoid SetMusicDataAsync(MasterMusicAllModel musicAll)
     {
-        // Async MoveNext: 1748 bytes, 122 blocks, 42 conditional branches.
+        // Async MoveNext: 1752 bytes, 121 blocks, 40 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.JacketContent.SetupLinkOriginButton x1
         // Async call: Sekai.LruAssetCache<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetHandle x1
@@ -129,11 +129,11 @@ class JacketContent
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate x1
         // Async call: UnityEngine.UI.RawImage.set_texture x1
-        // Generated implementations: 2, 1760 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1764 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -254,10 +254,10 @@ class JacketContent
 
     public void ShowShuffleView()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

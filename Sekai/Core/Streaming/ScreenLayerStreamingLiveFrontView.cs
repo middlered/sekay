@@ -279,9 +279,6 @@ class ScreenLayerStreamingLiveFrontView
     B7:
         goto B10;
 
-    B8:
-        UI.PenlightTalkButton.CloseButton(/* … */);
-
     B9:
         if (x8 == 0) goto B30;
 
@@ -290,8 +287,9 @@ class ScreenLayerStreamingLiveFrontView
         if (ArmCondition.GE) goto B14;
         // cmp x22, x21
         if (ArmCondition.GE) goto B9;
-        if (x0 != 0) goto B8;
-        goto B30;
+        if (x0 == 0) goto B30;
+        UI.PenlightTalkButton.CloseButton(/* … */);
+        goto B9;
 
     B14:
         if (x0 == 0) goto B30;
@@ -383,13 +381,13 @@ class ScreenLayerStreamingLiveFrontView
     public override void SetupGestureManager(GestureManager gestureManager, Action resetParentGestureMgr)
     {
         // Generated implementations: 1, 4 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         ScreenLayerVirtualLiveFrontView.SetupGestureManager(/* … */);
         if (x19 == 0) goto B10;
         UnresolvedCall();
@@ -507,97 +505,80 @@ class ScreenLayerStreamingLiveFrontView
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B54;
-        // cmp w21, #4
-        if (ArmCondition.EQ) goto B50;
-        // cmp w21, #3
-        if (ArmCondition.EQ) goto B52;
-        // cmp w21, #2
-        if (ArmCondition.NE) goto B53;
+        if (x8 == 0) goto B71;
+        // cmp w8, #2
+        if (ArmCondition.HI) goto B53;
         if (x24 == 0) goto B53;
-
-    B21:
         Core.Streaming.ScreenLayerStreamingLiveFrontView.ClearPenlightTalkButtonEvents(/* … */);
         ScreenLayerVirtualLiveFrontView.GetJoystick(/* … */);
-        if (x9 == 0) goto B54;
-        if (x10 == 0) goto B54;
-        if (x8 == 0) goto B54;
+        if (x9 == 0) goto B71;
+        if (x10 == 0) goto B71;
+        if (x8 == 0) goto B71;
 
-    B25:
-        // cmp x25, x9
+    B58:
+        // cmp x9, x10
         if (ArmCondition.GE) goto B46;
-        // cmp x25, x28
+        // cmp x9, x28
         if (ArmCondition.GE) goto B43;
-        if (x8 == 0) goto B54;
-        // cmp x25, x9
-        if (ArmCondition.HS) goto B55;
-        // cmp x25, x9
-        if (ArmCondition.HS) goto B55;
-        if ((w27 & (1UL << 31)) != 0) goto B43;
-        // cmp w27, w26
+        if (x8 == 0) goto B71;
+        // cmp x9, x10
+        if (ArmCondition.HS) goto B54;
+        // cmp x9, x10
+        if (ArmCondition.HS) goto B54;
+        if ((w26 & (1UL << 31)) != 0) goto B43;
+        // cmp w26, w25
         if (ArmCondition.GE) goto B43;
-        // cmp w27, w9
+        // cmp w26, w9
         if (ArmCondition.GE) goto B43;
-        if (x9 == 0) goto B54;
-        // cmp w27, w10
-        if (ArmCondition.HS) goto B55;
-        if (x0 == 0) goto B54;
+        if (x9 == 0) goto B71;
+        // cmp w26, w10
+        if (ArmCondition.HS) goto B54;
+        if (x0 == 0) goto B71;
         _ = UnityEngine.RectTransform.anchoredPosition;
         // fcmp s0, #0.0
         Core.Streaming.ScreenLayerStreamingLiveFrontView.SetupPenlightTalkButtonEvent(/* … */);
-        if (x8 == 0) goto B54;
-        // cmp w27, w9
-        if (ArmCondition.HS) goto B55;
-        if (x9 == 0) goto B54;
-        // cmp w27, w10
-        if (ArmCondition.HS) goto B55;
-        if (x22 == 0) goto B54;
+        if (x8 == 0) goto B71;
+        // cmp w26, w9
+        if (ArmCondition.HS) goto B54;
+        if (x9 == 0) goto B71;
+        // cmp w26, w10
+        if (ArmCondition.HS) goto B54;
+        if (x22 == 0) goto B71;
         UI.PenlightTalkButton.OpenButton(/* … */);
-        if (x8 != 0) goto B25;
-        goto B54;
+        if (x8 != 0) goto B58;
+        goto B71;
 
     B43:
-        if (x22 == 0) goto B54;
+        if (x22 == 0) goto B71;
         UI.PenlightTalkButton.HideButton(/* … */);
-        if (x8 != 0) goto B25;
-        goto B54;
+        if (x8 != 0) goto B58;
 
-    B46:
-        if (x0 == 0) goto B54;
-        UI.PenlightTalkImageView.Play(/* … */);
+    B71:
         UnresolvedCall();
-        if (x0 == 0) goto B54;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B54;
-        TailCall(UnityEngine.GameObject.SetActive);
-
-    B50:
-        if (x24 != 0) goto B21;
-        goto B53;
-
-    B52:
-        if (x24 != 0) goto B21;
 
     B53:
         return;
 
-    B54:
+    B46:
+        if (x0 == 0) goto B71;
+        UI.PenlightTalkImageView.Play(/* … */);
         UnresolvedCall();
+        if (x0 == 0) goto B71;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B71;
+        TailCall(UnityEngine.GameObject.SetActive);
 
-    B55:
+    B54:
         UnresolvedCall();
     }
 
     public void StartAutoPenlightControl()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-        return;
-
-    B4:
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (x0 == 0) goto B15;
         VirtualLivePenlightSelector.Close(/* … */);
         if (x0 == 0) goto B15;
@@ -622,6 +603,8 @@ class ScreenLayerStreamingLiveFrontView
         if (x0 == 0) goto B15;
         _ = VirtualLivePenlightSelector.CurrentCharacterColorData;
         UnresolvedCall();
+
+    B3:
         return;
 
     B15:
@@ -630,7 +613,8 @@ class ScreenLayerStreamingLiveFrontView
 
     public void StopAutoPenlightControl()
     {
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B9;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B9;
@@ -653,10 +637,10 @@ class ScreenLayerStreamingLiveFrontView
 
     public void add_OnPenlightTalkSelected(Action<int> value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         goto B5;
 
     B3:
@@ -684,10 +668,10 @@ class ScreenLayerStreamingLiveFrontView
 
     public void remove_OnPenlightTalkSelected(Action<int> value)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         goto B5;
 
     B3:

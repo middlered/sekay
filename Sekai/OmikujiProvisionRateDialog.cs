@@ -65,12 +65,12 @@ class OmikujiProvisionRateDialog
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -79,12 +79,12 @@ class OmikujiProvisionRateDialog
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B13:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B14:
@@ -93,12 +93,12 @@ class OmikujiProvisionRateDialog
     B15:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -131,24 +131,24 @@ class OmikujiProvisionRateDialog
 
     B28:
         UnresolvedCall();
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
-        goto B35;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
 
-    B35:
+    B42:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
 
-    B38:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -187,12 +187,12 @@ class OmikujiProvisionRateDialog
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -230,10 +230,10 @@ class OmikujiProvisionRateDialog
         if (x0 == 0) goto B49;
         System.String.ToUpper(/* … */);
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B28;
+        if (w9 != 0) goto B59;
         UnresolvedCall();
 
-    B28:
+    B59:
         WordingManager.Get(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
@@ -258,10 +258,10 @@ class OmikujiProvisionRateDialog
         UnresolvedCall();
 
     B36:
-        if (w8 != 0) goto B38;
+        if (w8 != 0) goto B61;
         UnresolvedCall();
 
-    B38:
+    B61:
         CP.LogUtility.LogError(/* … */);
 
     B39:

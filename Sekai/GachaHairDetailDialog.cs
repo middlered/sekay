@@ -10,7 +10,7 @@ class GachaHairDetailDialog
 
     public void Setup(int cardId, MasterCostume3D hairCostume3D)
     {
-        // Async MoveNext: 2932 bytes, 187 blocks, 57 conditional branches.
+        // Async MoveNext: 2928 bytes, 187 blocks, 57 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.CardUtility.GetUnitTypeOf x1
@@ -38,11 +38,11 @@ class GachaHairDetailDialog
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x4
         // Async call: UnityEngine.GameObject.get_gameObject x2
-        // Generated implementations: 3, 3052 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3048 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

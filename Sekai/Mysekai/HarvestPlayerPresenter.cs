@@ -31,7 +31,7 @@ class HarvestPlayerPresenter
 
     private UniTask AutoMoveForTargetPosition(PlayerAvatarPresenter player, Vector3 position, float destinationThreshold, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1680 bytes, 120 blocks, 46 conditional branches.
+        // Async MoveNext: 1636 bytes, 117 blocks, 43 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeState x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeStateAutoMove x1
@@ -40,11 +40,11 @@ class HarvestPlayerPresenter
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
-        // Generated implementations: 3, 1736 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1692 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -117,10 +117,10 @@ class HarvestPlayerPresenter
 
     public StaminaData GetActiveStamina()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -178,19 +178,19 @@ class HarvestPlayerPresenter
 
     public Dictionary<MysekaiToolType, int> GetUsedTool()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.HarvestPlayerModel.GetUsedTools);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void HidePlayerToolModel()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlayerAvatarHarvestView.HideToolModel);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -221,16 +221,16 @@ class HarvestPlayerPresenter
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B14;
-        if (x21 == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+        if (x0 == 0) goto B15;
 
     B12:
-        if (x20 != 0) goto B16;
+        if (x20 != 0) goto B29;
         goto B26;
 
-    B14:
+    B28:
         UnresolvedCall();
-        if (x21 != 0) goto B12;
+        if (x0 != 0) goto B12;
 
     B15:
         UnresolvedCall();
@@ -238,8 +238,8 @@ class HarvestPlayerPresenter
         UnresolvedCall();
         if (x20 == 0) goto B26;
 
-    B16:
-        if (x21 == 0) goto B26;
+    B29:
+        if (x0 == 0) goto B26;
         Mysekai.HarvestObjectDataManager.GetHarvestObjectPresenter(/* … */);
         if (x0 == 0) goto B25;
         if (x8 == 0) goto B26;
@@ -311,19 +311,19 @@ class HarvestPlayerPresenter
         if (x8 == 0) goto B32;
         if (x8 == 0) goto B32;
         if (x8 == 0) goto B25;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
 
     B6:
         UnresolvedCall();
 
-    B7:
-        if (x23 != 0) goto B9;
+    B33:
+        if (x0 != 0) goto B34;
         UnresolvedCall();
         CallConstructor<Mysekai.HarvestObjectDataManager>(/* … */);
         UnresolvedCall();
         if (x23 == 0) goto B32;
 
-    B9:
+    B34:
         Mysekai.HarvestObjectDataManager.GetHarvestObjectPresenter(/* … */);
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
@@ -353,27 +353,22 @@ class HarvestPlayerPresenter
         if (x0 == 0) goto B32;
         Mysekai.UserStaminaLocalData.GetStamina(/* … */);
         Mysekai.StaminaData.op_Subtraction(/* … */);
-        if (x21 == 0) goto B27;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 != 0) goto B28;
-        goto B32;
+        if (x21 == 0) goto B36;
 
-    B25:
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-        goto B7;
-
-    B27:
+    B36:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x22 == 0) goto B32;
-
-    B28:
         if (x8 == 0) goto B32;
         UnresolvedCall();
         CallConstructor<Mysekai.CreateHarvestLogEventData>(/* … */);
-        if (x21 == 0) goto B32;
+        if (x24 == 0) goto B32;
         Mysekai.EventDispatcher.Publish(/* … */);
         if (x0 == 0) goto B32;
         TailCall(Sekai.Mysekai.HarvestPlayerModel.DecreaseCountAndResetDurability);
+
+    B25:
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+        goto B33;
 
     B32:
         UnresolvedCall();
@@ -400,10 +395,10 @@ class HarvestPlayerPresenter
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Generated implementations: 3, 1468 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -416,7 +411,7 @@ class HarvestPlayerPresenter
 
     public UniTask PlayHarvestMotion(ToolDataModel selectTool, HarvestToolState harvestToolState = (HarvestToolState)3, CancellationTokenSource cts)
     {
-        // Async MoveNext: 2112 bytes, 136 blocks, 56 conditional branches.
+        // Async MoveNext: 2068 bytes, 133 blocks, 53 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
@@ -429,11 +424,11 @@ class HarvestPlayerPresenter
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeState x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 4, 2328 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 2284 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -445,7 +440,7 @@ class HarvestPlayerPresenter
 
     public UniTask PrePlayerHarvestMotion(HarvestObjectPresenter harvestObjectPresenter, MysekaiSiteHarvestFixtureType mysekaiSiteHarvestFixtureType, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 2020 bytes, 120 blocks, 48 conditional branches.
+        // Async MoveNext: 1996 bytes, 119 blocks, 47 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.HarvestObjectDataManager..ctor x1
@@ -454,11 +449,11 @@ class HarvestPlayerPresenter
         // Async call: Sekai.Mysekai.PlayerAvatarHarvestView.RotateTargetObject x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.get_Position x1
         // Async call: System.ArgumentOutOfRangeException..ctor x1
-        // Generated implementations: 2, 2032 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2008 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -470,10 +465,10 @@ class HarvestPlayerPresenter
 
     public void RefreshUsedTool(Dictionary<MysekaiToolType, int> usedTools, UserMysekaiTool[] userMysekaiTools, MasterMysekaiTool[] masterMysekaiTools)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.HarvestPlayerModel.RefreshUsedTool);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -511,28 +506,28 @@ class HarvestPlayerPresenter
 
     public void SetAnimationSpeed(float animationSpeed)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlayerAvatarHarvestView.SetAnimationSpeed);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetSelectToolDataModel(ToolDataModel selectToolDataModel)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.HarvestPlayerModel.SetSelectTool);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void ShowPlayerToolModel(ToolDataModel currentTool, MysekaiSiteHarvestFixtureType mysekaiSiteHarvestFixtureType)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.PlayerAvatarHarvestView.ShowToolModel);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -627,20 +622,20 @@ class HarvestPlayerPresenter
         if (x22 == 0) goto B26;
         // cmp w8, #1
         if (ArmCondition.LE) goto B21;
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B12:
-        if (x23 != 0) goto B16;
-        if (w9 != 0) goto B15;
+    B27:
+        if (x1 != 0) goto B29;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B15:
+    B28:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B29:
         CP.IEnumerableExtensions.Distinct<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -707,10 +702,10 @@ class HarvestPlayerPresenter
 
     public bool get_IsAutoChangedTool()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -742,10 +737,10 @@ class HarvestPlayerPresenter
 
     public void set_IsAutoChangedTool(bool value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

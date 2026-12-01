@@ -30,32 +30,32 @@ class SekaiOpaqueReflectionRendererFeature
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
     B6:
-        if (w8 == 0) goto B11;
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
-    B8:
-        if (w8 == 0) goto B13;
+    B7:
+        if (w8 == 0) goto B22;
 
-    B9:
-        if (w8 != 0) goto B3;
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         goto B14;
 
-    B11:
+    B21:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
 
     B12:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B20;
 
-    B13:
+    B22:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B14:
         _ = Rendering.PlanarReflectionPass.Instance;
         if (x0 == 0) goto B18;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (x20 == 0) goto B18;
         Rendering.SekaiDrawObjectsRendererFeature.EnqueuePasses(/* … */);
         return;
@@ -66,10 +66,10 @@ class SekaiOpaqueReflectionRendererFeature
 
     public override void AddRenderPasses(ScriptableRenderer renderer, ref RenderingData renderingData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Rendering.SekaiOpaqueReflectionRendererFeature.AddCharacterReflectionPasses<object>);
     }
 

@@ -5,7 +5,7 @@ class ApplicationLocalSettings
 {
     public ApplicationLocalSettings()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -32,7 +32,7 @@ class ApplicationLocalSettings
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -43,10 +43,10 @@ class ApplicationLocalSettings
         if (w8 == 0) goto B35;
 
     B5:
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
-    B7:
+    B42:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -76,29 +76,29 @@ class ApplicationLocalSettings
         UnresolvedCall();
         ApplicationLocalSettings.SetupMysekaiFixtureShopFilterSettingData(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
 
-    B13:
+    B43:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B39;
+        if (x20 == 0) goto B39;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
-    B16:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B39;
+        if (x20 == 0) goto B39;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B19:
+    B45:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B39;
+        if (x20 == 0) goto B39;
         UnresolvedCall();
         ApplicationLocalSettings.SetupMusicSelectSortFilterSettingData(/* … */);
         UnresolvedCall();
@@ -106,13 +106,13 @@ class ApplicationLocalSettings
         UnresolvedCall();
         ApplicationLocalSettings.SetupMusicSelectSortFilterSettingData(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
 
-    B22:
+    B46:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B39;
+        if (x20 == 0) goto B39;
         UnresolvedCall();
         ApplicationLocalSettings.SetupMusicSelectSortFilterSettingData(/* … */);
         UnresolvedCall();
@@ -123,16 +123,16 @@ class ApplicationLocalSettings
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B36;
-        if ((w8 & (1UL << 0)) == 0) goto B37;
+        if ((w8 & (1UL << 0)) == 0) goto B52;
 
-    B25:
+    B47:
         if (w8 == 0) goto B38;
 
     B26:
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
 
-    B28:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
@@ -140,12 +140,12 @@ class ApplicationLocalSettings
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B30;
+        if (x8 != 0) goto B50;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B30:
+    B50:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -158,11 +158,11 @@ class ApplicationLocalSettings
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         UnresolvedCall();
 
-    B32:
+    B51:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -178,7 +178,7 @@ class ApplicationLocalSettings
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MysekaiOptionSettingData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -214,9 +214,9 @@ class ApplicationLocalSettings
 
     B36:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
 
-    B37:
+    B52:
         UnresolvedCall();
         if (w8 != 0) goto B26;
 
@@ -331,19 +331,19 @@ class ApplicationLocalSettings
 
     public static void DeleteCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Unresolved);
     }
 
     public static void DeleteSettings()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -351,10 +351,10 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B6:
+    B8:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }
@@ -371,10 +371,10 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B3:
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B5:
+    B7:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
 
@@ -432,12 +432,12 @@ class ApplicationLocalSettings
 
     B6:
         PersistentDataUtility.Load<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B8;
+        if (x19 != 0) goto B10;
         UnresolvedCall();
         CallConstructor<ApplicationLocalSettings>(/* … */);
         if (x19 == 0) goto B9;
 
-    B8:
+    B10:
         ApplicationLocalSettings.SetDefaultValueIfNeeded(/* … */);
         UnresolvedCall();
         return Result();
@@ -454,10 +454,10 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
     }
@@ -489,10 +489,10 @@ class ApplicationLocalSettings
         if (x8 == 0) goto B41;
 
     B111:
-        if (x8 == 0) goto B112;
+        if (x8 == 0) goto B114;
 
     B9:
-        if (x8 == 0) goto B113;
+        if (x8 == 0) goto B115;
 
     B10:
         if (x8 == 0) goto B43;
@@ -516,31 +516,31 @@ class ApplicationLocalSettings
         if (x8 == 0) goto B58;
 
     B17:
-        if (x8 == 0) goto B62;
+        if (x8 == 0) goto B116;
 
     B18:
         if (x8 == 0) goto B63;
 
     B19:
-        if (x8 == 0) goto B69;
+        if (x8 == 0) goto B118;
 
     B20:
-        if (x8 == 0) goto B70;
+        if (x8 == 0) goto B119;
 
     B21:
-        if (x8 == 0) goto B71;
+        if (x8 == 0) goto B120;
 
     B22:
-        if (x8 == 0) goto B72;
+        if (x8 == 0) goto B121;
 
     B23:
-        if (x8 == 0) goto B73;
+        if (x8 == 0) goto B122;
 
     B24:
-        if (x8 == 0) goto B74;
+        if (x8 == 0) goto B123;
 
     B25:
-        if (x8 == 0) goto B75;
+        if (x8 == 0) goto B124;
 
     B26:
         if ((w8 & (1UL << 0)) == 0) goto B76;
@@ -621,12 +621,12 @@ class ApplicationLocalSettings
         UnresolvedCall();
         if (x8 != 0) goto B9;
 
-    B112:
+    B114:
         ApplicationLocalSettings.SetupCharacterCostumeFilterSettingData(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B10;
 
-    B113:
+    B115:
         ApplicationLocalSettings.SetupMysekaiFixtureShopFilterSettingData(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B11;
@@ -690,7 +690,7 @@ class ApplicationLocalSettings
         UnresolvedCall();
         if (x8 != 0) goto B18;
 
-    B62:
+    B116:
         ApplicationLocalSettings.SetupMusicSelectSortFilterSettingData(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B19;
@@ -700,9 +700,9 @@ class ApplicationLocalSettings
         if ((w8 & (1UL << 0)) == 0) goto B92;
 
     B65:
-        if (w8 == 0) goto B93;
+        if (w8 == 0) goto B125;
 
-    B66:
+    B117:
         if ((w8 & (1UL << 0)) != 0) goto B68;
 
     B67:
@@ -712,43 +712,43 @@ class ApplicationLocalSettings
         UnresolvedCall();
         if (x8 != 0) goto B20;
 
-    B69:
+    B118:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B21;
 
-    B70:
+    B119:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B22;
 
-    B71:
+    B120:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B23;
 
-    B72:
+    B121:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B24;
 
-    B73:
+    B122:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B25;
 
-    B74:
+    B123:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B26;
 
-    B75:
+    B124:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -762,31 +762,31 @@ class ApplicationLocalSettings
     B77:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B95;
+        if (x20 == 0) goto B126;
 
     B78:
-        if (x8 == 0) goto B96;
+        if (x8 == 0) goto B127;
 
     B79:
-        if (x8 == 0) goto B99;
+        if (x8 == 0) goto B128;
 
     B80:
-        if (x8 == 0) goto B100;
+        if (x8 == 0) goto B129;
 
     B81:
-        if (x8 == 0) goto B101;
+        if (x8 == 0) goto B130;
 
     B82:
-        if (x8 == 0) goto B102;
+        if (x8 == 0) goto B131;
 
     B83:
-        if (x8 == 0) goto B103;
+        if (x8 == 0) goto B132;
 
     B84:
         if (x8 == 0) goto B104;
 
     B85:
-        if (x8 == 0) goto B105;
+        if (x8 == 0) goto B133;
 
     B86:
         if (x8 == 0) goto B106;
@@ -809,20 +809,20 @@ class ApplicationLocalSettings
 
     B92:
         UnresolvedCall();
-        if (w8 != 0) goto B66;
+        if (w8 != 0) goto B117;
 
-    B93:
+    B125:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B67;
         goto B68;
 
-    B95:
+    B126:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B79;
 
-    B96:
+    B127:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B98;
         UnresolvedCall();
@@ -836,31 +836,31 @@ class ApplicationLocalSettings
         UnresolvedCall();
         if (x8 != 0) goto B80;
 
-    B99:
+    B128:
         UnresolvedCall();
         CallConstructor<MusicShop.MusicShopSortFilterData>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B81;
 
-    B100:
+    B129:
         UnresolvedCall();
         CallConstructor<MusicShop.MusicShopSortFilterData>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B82;
 
-    B101:
+    B130:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B83;
 
-    B102:
+    B131:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MysekaiOptionSettingData>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B84;
 
-    B103:
+    B132:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -872,7 +872,7 @@ class ApplicationLocalSettings
         UnresolvedCall();
         if (x8 != 0) goto B86;
 
-    B105:
+    B133:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -921,14 +921,14 @@ class ApplicationLocalSettings
 
     public void SetPriorityPaidJewelGacha(int gachaId, bool enabled)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         if (x0 != 0) goto B4;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
@@ -938,7 +938,7 @@ class ApplicationLocalSettings
     B4:
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if (w8 == 0) goto B9;
-        if ((w20 & (1UL << 0)) != 0) goto B9;
+        if ((w21 & (1UL << 0)) != 0) goto B9;
         if (x0 == 0) goto B13;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Remove(/* … */);
 
@@ -949,7 +949,7 @@ class ApplicationLocalSettings
         if (x0 == 0) goto B13;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         // cmp w0, #0
-        // ccmp w20, #0, #4, eq
+        // ccmp w21, #0, #4, eq
         if (ArmCondition.EQ) goto B8;
         if (x0 == 0) goto B13;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
@@ -1132,13 +1132,13 @@ class ApplicationLocalSettings
 
     private MysekaiFixtureShopFilterSettingData SetupMysekaiFixtureShopFilterSettingData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MysekaiFixtureShopFilterSettingData>(/* … */);
         if (x19 == 0) goto B13;
         if (x8 == 0) goto B9;
         if ((w8 & (1UL << 0)) == 0) goto B10;
@@ -1473,16 +1473,16 @@ class ApplicationLocalSettings
 
     public Dictionary<long, long> get_JustReportedUserIdTimesDictionary()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (x19 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if (x0 == 0) goto B4;
 
-    B2:
+    B6:
         return Result();
 
-    B3:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
-        if (x19 != 0) goto B2;
+        if (x0 != 0) goto B6;
 
     B4:
         UnresolvedCall();
@@ -1677,30 +1677,30 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B15;
 
-    B8:
+    B13:
         return Result();
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B14:
+        if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 
@@ -1711,30 +1711,30 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B15;
 
-    B8:
+    B13:
         return Result();
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B14:
+        if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 
@@ -1775,30 +1775,30 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B15;
 
-    B8:
+    B13:
         return Result();
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B14:
+        if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 
@@ -1809,30 +1809,30 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B15;
 
-    B8:
+    B13:
         return Result();
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B14:
+        if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 
@@ -1843,30 +1843,30 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B15;
 
-    B8:
+    B13:
         return Result();
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B14:
+        if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 
@@ -1877,30 +1877,30 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B15;
 
-    B8:
+    B13:
         return Result();
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B14:
+        if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 
@@ -1911,13 +1911,14 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
@@ -1925,7 +1926,7 @@ class ApplicationLocalSettings
     B8:
         return Result();
 
-    B9:
+    B13:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -1944,30 +1945,30 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B15;
 
-    B8:
+    B13:
         return Result();
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B14:
+        if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 
@@ -1978,30 +1979,30 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B15;
 
-    B8:
+    B13:
         return Result();
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B14:
+        if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 
@@ -2012,30 +2013,30 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B15;
 
-    B8:
+    B13:
         return Result();
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B14:
+        if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 
@@ -2046,30 +2047,30 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B15;
 
-    B8:
+    B13:
         return Result();
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B14:
+        if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 
@@ -2080,30 +2081,30 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B15;
 
-    B8:
+    B13:
         return Result();
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B14:
+        if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 
@@ -2114,30 +2115,30 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B15;
 
-    B8:
+    B13:
         return Result();
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B14:
+        if ((w9 & (1UL << 0)) != 0) goto B15;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 
@@ -2148,13 +2149,14 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
@@ -2162,7 +2164,7 @@ class ApplicationLocalSettings
     B8:
         return Result();
 
-    B9:
+    B13:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -2181,13 +2183,14 @@ class ApplicationLocalSettings
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
@@ -2195,7 +2198,7 @@ class ApplicationLocalSettings
     B8:
         return Result();
 
-    B9:
+    B13:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:

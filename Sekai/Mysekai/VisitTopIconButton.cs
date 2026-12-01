@@ -74,11 +74,15 @@ class VisitTopIconButton
 
     private ValueTuple<bool, string> GetLockedInfo()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         // cmp w8, #3
         if (ArmCondition.NE) goto B6;
-
-    B2:
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.IsAnyCompetitionCurrentlyActive(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -86,14 +90,6 @@ class VisitTopIconButton
     B4:
         WordingManager.Get(/* … */);
         goto B7;
-
-    B5:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        // cmp w8, #3
-        if (ArmCondition.EQ) goto B2;
 
     B6:
 
@@ -142,10 +138,10 @@ class VisitTopIconButton
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
         // Async call: UnityEngine.Component.get_transform x1
         // Generated implementations: 2, 660 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -156,18 +152,19 @@ class VisitTopIconButton
 
     private void OnClickButton(Action moveSiteMap)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B7;
+    B28:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (w8 == 0) goto B24;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B35;
 
     B5:
         if (x0 == 0) goto B26;
@@ -197,16 +194,16 @@ class VisitTopIconButton
         DG.Tweening.DOTween.Sequence(/* … */);
         if (x0 == 0) goto B26;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B20:
+    B32:
         DG.Tweening.ShortcutExtensions.DOLocalMove(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
         DG.Tweening.TweenSettingsExtensions.Append(/* … */);
         if (x0 == 0) goto B26;
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
     B23:
@@ -223,7 +220,7 @@ class VisitTopIconButton
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B5;
 
-    B25:
+    B35:
         return;
 
     B26:
@@ -356,14 +353,15 @@ class VisitTopIconButton
 
     private void SetupLocked()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         Mysekai.VisitTopIconButton.GetLockedInfo(/* … */);
         Extensions.GraphicExtensions.ShowDisable<object>(/* … */);
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
@@ -390,18 +388,18 @@ class VisitTopIconButton
 
     public UniTask ShowIcon(float intervalTime)
     {
-        // Async MoveNext: 1232 bytes, 76 blocks, 31 conditional branches.
+        // Async MoveNext: 1196 bytes, 73 blocks, 28 conditional branches.
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x2
         // Async call: Sekai.Mysekai.VisitTopIconButton.IconAnimation x1
         // Async call: Sekai.Mysekai.VisitTopIconButton.IconMoveIn x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1208 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -27,7 +27,7 @@ class DeliverySiteController
 
     private UniTask<UserBirthdayPartyDeliveryResponse> DeliveryExecuteApiAsync(BirthdayPartySiteData birthdayPartySiteData, CancellationToken ct)
     {
-        // Async MoveNext: 3260 bytes, 196 blocks, 78 conditional branches.
+        // Async MoveNext: 3224 bytes, 194 blocks, 76 conditional branches.
         // Async call: CP.LogUtility.LogError x3
         // Async call: Sekai.Mysekai.BirthdayPartySiteData.UpdateSynchronizedData x1
         // Async call: Sekai.Mysekai.BirthdayPartySiteData.get_BirthdayDeliveryId x1
@@ -37,17 +37,17 @@ class DeliverySiteController
         // Async call: Sekai.Service.MysekaiBirthdayPartyDeliveryService..ctor x1
         // Async call: Sekai.Service.MysekaiBirthdayPartyDeliveryService.ExecuteAPI x1
         // Async call: System.String.Format x3
-        // Generated implementations: 2, 3352 bytes total.
+        // Generated implementations: 2, 3316 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -60,22 +60,26 @@ class DeliverySiteController
 
     public void DestroyObject()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B9;
+
+    B7:
         TailCall(UnityEngine.Object.Destroy);
 
-    B4:
+    B8:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B7;
+
+    B9:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
 
     private UniTask ExecuteDelivery(BirthdayPartySiteData birthdayPartySiteData, CancellationToken ct)
     {
-        // Async MoveNext: 4824 bytes, 335 blocks, 135 conditional branches.
+        // Async MoveNext: 4648 bytes, 324 blocks, 125 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
@@ -98,11 +102,11 @@ class DeliverySiteController
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Object.op_Inequality x2
         // Async call: UnityEngine.Time.get_deltaTime x2
-        // Generated implementations: 2, 4836 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4660 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -114,7 +118,7 @@ class DeliverySiteController
 
     private UniTask ExecuteDeliveryEndAction(BirthdayPartySiteData birthdayPartySiteData, CancellationToken ct)
     {
-        // Async MoveNext: 3732 bytes, 242 blocks, 94 conditional branches.
+        // Async MoveNext: 3636 bytes, 238 blocks, 91 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.Mysekai.BirthdayPartySiteData.get_CurrentDeliveryPoint x1
         // Async call: Sekai.Mysekai.DeliverySiteController.DeliveryExecuteApiAsync x1
@@ -127,11 +131,11 @@ class DeliverySiteController
         // Async call: Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag x1
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 2, 3744 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 3648 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -164,7 +168,7 @@ class DeliverySiteController
         if (ArmCondition.LT) goto B11;
         goto B9;
 
-    B8:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -172,13 +176,13 @@ class DeliverySiteController
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         _ = Mysekai.BirthdayPartySiteData.TotalDropMysekaiMaterialCount;
-        // cmp w26, w8
+        // cmp w23, w8
         if (ArmCondition.GE) goto B11;
 
     B9:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
-        goto B8;
+        goto B14;
 
     B11:
         return;
@@ -189,7 +193,7 @@ class DeliverySiteController
 
     private UniTask ExecuteDeliveryPreAction(BirthdayPartySiteData birthdayPartySiteData, CancellationToken ct)
     {
-        // Async MoveNext: 1988 bytes, 120 blocks, 48 conditional branches.
+        // Async MoveNext: 1924 bytes, 116 blocks, 44 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.Mysekai.BirthdayPartySiteData.ChangeDropItemRangeData x1
         // Async call: Sekai.Mysekai.DeliveryCollisionObjectView.get_Position x1
@@ -200,11 +204,11 @@ class DeliverySiteController
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeState x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.get_Position x1
         // Async call: Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag x1
-        // Generated implementations: 2, 2000 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1936 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -216,7 +220,7 @@ class DeliverySiteController
 
     private UniTask ExecuteHarvestSiteRefresh(MasterBirthdayParty birthdayParty)
     {
-        // Async MoveNext: 1544 bytes, 90 blocks, 35 conditional branches.
+        // Async MoveNext: 1500 bytes, 87 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Mysekai.HarvestUtility.DestroySiteAllHarvestFixtures x1
@@ -227,11 +231,11 @@ class DeliverySiteController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 4, 1576 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1532 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -242,14 +246,14 @@ class DeliverySiteController
 
     private UniTask GenerateUnclaimedDropItemsIfNeededAsync()
     {
-        // Async MoveNext: 2100 bytes, 140 blocks, 62 conditional branches.
+        // Async MoveNext: 2080 bytes, 138 blocks, 60 conditional branches.
         // Async call: Sekai.Mysekai.BirthdayPartySiteData.get_DropCount x1
         // Async call: Sekai.Mysekai.DeliverySiteController.RemoveSynchronizedDropItems x1
-        // Generated implementations: 2, 2112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2092 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -270,10 +274,10 @@ class DeliverySiteController
 
     public int GetCurrentTotalPutCost()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiSiteModel.GetTotalLayoutedCost);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -294,40 +298,31 @@ class DeliverySiteController
         UnityEngine.Random.Range(/* … */);
         UnityEngine.Random.Range(/* … */);
         UnresolvedCall();
-        // cmp w8, w9
-        // ccmp w8, w9, #4, ne
-        if (ArmCondition.NE) goto B17;
+        // fcmp s1, s2
+        // fcmp s0, s2
+        // ccmp w8, #0, #0, ne
+        if (ArmCondition.EQ) goto B17;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B14;
         if ((w8 & (1UL << 0)) == 0) goto B15;
 
     B8:
-        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B27;
 
-    B9:
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+
+    B10:
         UnresolvedCall();
 
-    B11:
-        if (w8 != 0) goto B13;
+    B24:
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B13:
+    B26:
         CP.LogUtility.LogError(/* … */);
         goto B20;
-
-    B14:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-
-    B15:
-        UnresolvedCall();
-        if (w8 != 0) goto B9;
-
-    B16:
-        UnresolvedCall();
-        goto B9;
 
     B17:
         if (x0 == 0) goto B21;
@@ -338,16 +333,29 @@ class DeliverySiteController
     B20:
         return Result();
 
+    B14:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+
+    B15:
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
+
+    B27:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+        goto B24;
+
     B21:
         UnresolvedCall();
     }
 
     public GridData[] GetGridDataAll()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiSiteModel.GetGridDataAll);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -362,16 +370,16 @@ class DeliverySiteController
 
     private UniTask Initialize(MasterMysekaiSite master)
     {
-        // Async MoveNext: 1360 bytes, 72 blocks, 31 conditional branches.
+        // Async MoveNext: 1312 bytes, 69 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.DeliverySiteModel..ctor x1
         // Async call: Sekai.Mysekai.EventDispatcher.Register x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.Initialize x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -382,13 +390,13 @@ class DeliverySiteController
 
     public UniTask Initialize(MysekaiSiteType mysekaiSiteType)
     {
-        // Async MoveNext: 1188 bytes, 67 blocks, 29 conditional branches.
+        // Async MoveNext: 1140 bytes, 64 blocks, 26 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -398,13 +406,13 @@ class DeliverySiteController
 
     public UniTask Initialize(int siteId)
     {
-        // Async MoveNext: 1192 bytes, 68 blocks, 30 conditional branches.
+        // Async MoveNext: 1152 bytes, 65 blocks, 27 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -564,16 +572,16 @@ class DeliverySiteController
 
     private void OnDestroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B4:
@@ -582,7 +590,7 @@ class DeliverySiteController
 
     private UniTask OnDropItem(BirthdayPartySiteData birthdayPartySiteData, bool withAnimation, bool isSynchronized)
     {
-        // Async MoveNext: 2968 bytes, 210 blocks, 78 conditional branches.
+        // Async MoveNext: 2924 bytes, 207 blocks, 75 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: Sekai.Mysekai.BirthdayPartySiteData.get_IsWithinDropItemLimit x1
@@ -606,11 +614,11 @@ class DeliverySiteController
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_position x1
-        // Generated implementations: 3, 3176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3132 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -621,15 +629,16 @@ class DeliverySiteController
 
     private UniTask OnDropItems(int birthdayPartyId, bool withAnimation, bool isSynchronized, int count)
     {
-        // Async MoveNext: 1584 bytes, 89 blocks, 39 conditional branches.
+        // Async MoveNext: 1396 bytes, 84 blocks, 35 conditional branches.
         // Async call: CP.LogUtility.LogError x1
+        // Async call: Sekai.Mysekai.DeliverySiteController.OnDropItem x1
         // Async call: Sekai.Mysekai.DeliverySiteModel.GetBirthdayPartySiteData x1
         // Async call: System.String.Format x1
-        // Generated implementations: 2, 1596 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1408 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -639,10 +648,10 @@ class DeliverySiteController
 
     private void OnEndDelivery()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.DeliverySiteModel.EndDeliveryExecute);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -708,28 +717,28 @@ class DeliverySiteController
 
     public UniTask OnEnterSite()
     {
-        // Async MoveNext: 2320 bytes, 141 blocks, 56 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
+        // Async MoveNext: 2068 bytes, 133 blocks, 50 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Mysekai.DeliveryInformationObjectView.OnEnter x1
+        // Async call: Sekai.Mysekai.DeliverySiteController.SetupCollisionAction x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteType x2
         // Async call: Sekai.Mysekai.ObjectCollisionManager.RegisterTarget x1
-        // Async call: Sekai.Mysekai.PlayerAvatarPresenter.SetupCollisionEvent x1
         // Async call: Sekai.Mysekai.Site.SiteManager.HideOtherSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: Sekai.ScreenManager.ChangeUIScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x3
+        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Delegate.Combine x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 2332 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -894,18 +903,18 @@ class DeliverySiteController
 
     private UniTask OnGatherDropItemAsync(MysekaiDropItemModel itemModel)
     {
-        // Async MoveNext: 1520 bytes, 92 blocks, 36 conditional branches.
+        // Async MoveNext: 1480 bytes, 89 blocks, 33 conditional branches.
         // Async call: Sekai.Mysekai.DeliverySiteView.GetDropItemView x1
         // Async call: Sekai.Mysekai.MysekaiAreaDropItemView.MoveItemTowardsPlayerAsync x1
         // Async call: System.Action..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 3, 1748 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1708 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -938,18 +947,13 @@ class DeliverySiteController
 
     B2:
         if (x0 == 0) goto B17;
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B19;
         TailCall(Sekai.Mysekai.DeliverySiteModel.StartDeliveryExecute);
 
-    B6:
-        if (w8 == 0) goto B8;
-
-    B7:
-        return;
-
-    B8:
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         if (x0 == 0) goto B17;
         _ = System.Threading.CancellationTokenSource.Token;
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
@@ -969,6 +973,9 @@ class DeliverySiteController
         Mysekai.DeliverySiteModel.StartDeliveryExecute(/* … */);
         Mysekai.DeliverySiteController.ExecuteDelivery(/* … */);
         TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+
+    B7:
+        return;
 
     B17:
         UnresolvedCall();
@@ -999,12 +1006,12 @@ class DeliverySiteController
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B46:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -1061,26 +1068,26 @@ class DeliverySiteController
 
     B32:
         UnresolvedCall();
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
-        goto B41;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
 
-    B41:
+    B47:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B50;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B22;
         UnresolvedCall();
 
-    B44:
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1113,7 +1120,7 @@ class DeliverySiteController
 
     private void PlayAvatarDeliveryAnimation()
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
@@ -1133,7 +1140,7 @@ class DeliverySiteController
         if (x0 == 0) goto B19;
         _ = Mysekai.MysekaiSiteModel.AssetBundleName;
         System.String.Concat(/* … */);
-        if (x22 == 0) goto B19;
+        if (x21 == 0) goto B19;
         Mysekai.PlayerAvatarView.UpdateStepItemObject(/* … */);
         if (x0 == 0) goto B19;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -1144,12 +1151,12 @@ class DeliverySiteController
         if (x23 == 0) goto B19;
         Mysekai.PlayerAvatarItemTimelineView.Setup(/* … */);
         if (x8 == 0) goto B19;
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B24;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
         goto B17;
 
-    B13:
+    B24:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
@@ -1205,7 +1212,7 @@ class DeliverySiteController
 
     private UniTask PlayTotalRewardAnimation(List<UserResource> totalRewards)
     {
-        // Async MoveNext: 5088 bytes, 332 blocks, 127 conditional branches.
+        // Async MoveNext: 4944 bytes, 325 blocks, 121 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -1230,11 +1237,11 @@ class DeliverySiteController
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x2
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
-        // Generated implementations: 6, 5208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 5064 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1245,7 +1252,7 @@ class DeliverySiteController
 
     private UniTask PrePlayerHarvestMotion(CancellationToken ct)
     {
-        // Async MoveNext: 2280 bytes, 159 blocks, 58 conditional branches.
+        // Async MoveNext: 2212 bytes, 155 blocks, 54 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: DG.Tweening.ShortcutExtensions.DOLookAt x1
@@ -1257,11 +1264,11 @@ class DeliverySiteController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Component.get_transform x1
-        // Generated implementations: 3, 2336 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2268 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1272,7 +1279,7 @@ class DeliverySiteController
 
     public UniTask PrepareForNextSite(CancellationToken token)
     {
-        // Async MoveNext: 2104 bytes, 126 blocks, 55 conditional branches.
+        // Async MoveNext: 2016 bytes, 120 blocks, 49 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.Mysekai.DeliverySiteController.RefreshBirthdayParty x1
         // Async call: Sekai.ScreenManager.RemoveScreen x1
@@ -1282,11 +1289,11 @@ class DeliverySiteController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 3, 2132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2044 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1306,20 +1313,20 @@ class DeliverySiteController
         _ = Mysekai.BirthdayPartySiteData.CurrentDeliveryPoint;
         // cmp w20, #1
         // ccmp w21, #0, #4, eq
-        // cmp w8, #1
-        // ccmp w22, #0, #4, eq
-        if (ArmCondition.EQ) goto B7;
+        // cmp w22, #1
+        // ccmp w8, #1, #0, eq
+        if (ArmCondition.NE) goto B11;
         if (x0 == 0) goto B9;
         Mysekai.DeliverySiteModel.GetFirstAnimationTime(/* … */);
-        goto B7;
+        goto B11;
 
     B6:
 
-    B7:
+    B11:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateBirthdayPartyProgressViewEventData>(/* … */);
-        if (x23 == 0) goto B9;
+        if (x24 == 0) goto B9;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B9:
@@ -1333,7 +1340,7 @@ class DeliverySiteController
 
     private void RefreshBirthdayParty()
     {
-        // Generated implementations: 3, 332 bytes total.
+        // Generated implementations: 3, 328 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
@@ -1464,12 +1471,12 @@ class DeliverySiteController
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B37:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -1502,21 +1509,21 @@ class DeliverySiteController
 
     B29:
         UnresolvedCall();
-        goto B33;
-        goto B33;
-        goto B33;
-        goto B33;
+        goto B38;
+        goto B38;
+        goto B38;
+        goto B38;
 
-    B33:
+    B38:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B36;
+        if (ArmCondition.NE) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B25;
         UnresolvedCall();
 
-    B36:
+    B41:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1524,7 +1531,7 @@ class DeliverySiteController
 
     private UniTask ScheduleExecuteSendGatherData()
     {
-        // Async MoveNext: 4040 bytes, 250 blocks, 99 conditional branches.
+        // Async MoveNext: 3928 bytes, 243 blocks, 92 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ClientConfig.Mysekai.get_DeliveryGatherAPIInterval x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x2
@@ -1545,11 +1552,11 @@ class DeliverySiteController
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 3, 4080 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 3964 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1567,10 +1574,10 @@ class DeliverySiteController
         // Async call: Sekai.Mysekai.MysekaiBGMManager.PlayBGMAsync x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x1
         // Generated implementations: 2, 956 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1626,10 +1633,10 @@ class DeliverySiteController
         // Async call: UnityEngine.Transform.SetParent x1
         // Async call: UnityEngine.Transform.set_localPosition x2
         // Generated implementations: 2, 1988 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1659,8 +1666,6 @@ class DeliverySiteController
         if (x0 == 0) goto B16;
         if (x8 == 0) goto B16;
         if (x8 == 0) goto B16;
-        // fcmp s0, #0.0
-        // fcmp s1, #0.0
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         if (x8 == 0) goto B16;
@@ -1674,7 +1679,7 @@ class DeliverySiteController
 
     private void SetupNavMeshField(int siteId)
     {
-        // Generated implementations: 2, 76 bytes total.
+        // Generated implementations: 2, 68 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
@@ -1779,10 +1784,10 @@ class DeliverySiteController
         UnresolvedCall();
 
     B32:
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B34:
+    B43:
         CP.LogUtility.LogError(/* … */);
 
     B35:

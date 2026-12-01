@@ -5,7 +5,11 @@ class SiteMoveActionCameraState
 {
     public SiteMoveActionCameraState(FieldCamera camera)
     {
-        TailCall(Sekai.Mysekai.FieldCameraStateBase..ctor);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        _ = ClientConfig.Mysekai.FieldCameraConfigAddDistanceRatio;
+        _ = ClientConfig.Mysekai.FieldCameraConfigMoveLookAtRatio;
+        return Result();
     }
 
     private GameObject GetFollowTarget(SiteMoveActionCameraState.PlayerRoot root)
@@ -147,7 +151,8 @@ class SiteMoveActionCameraState
         System.String.op_Equality(/* … */);
         if (w25 == 0) goto B8;
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if (x8 != 0) goto B15;
+        if (x8 == 0) goto B84;
+        if (x20 != 0) goto B16;
         goto B84;
 
     B8:
@@ -161,9 +166,9 @@ class SiteMoveActionCameraState
         if (x0 == 0) goto B84;
         Mysekai.FieldCamera.UpdatePosition(/* … */);
         if (x8 == 0) goto B84;
-
-    B15:
         if (x20 == 0) goto B84;
+
+    B16:
         if (x22 == 0) goto B84;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B84;
@@ -188,7 +193,9 @@ class SiteMoveActionCameraState
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B84;
         if (x8 == 0) goto B84;
-        goto B83;
+        Mysekai.FieldCamera.UpdatePosition(/* … */);
+        if (x8 != 0) goto B67;
+        goto B84;
 
     B31:
         System.String.op_Equality(/* … */);
@@ -223,7 +230,9 @@ class SiteMoveActionCameraState
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B84;
         if (x8 == 0) goto B84;
-        goto B83;
+        Mysekai.FieldCamera.UpdatePosition(/* … */);
+        if (x8 != 0) goto B67;
+        goto B84;
 
     B50:
         System.String.op_Equality(/* … */);
@@ -289,13 +298,13 @@ class SiteMoveActionCameraState
         // fcmp s2, s1
         if (x9 == 0) goto B84;
         // fcmp s0, s1
-        if (ArmCondition.PL) goto B83;
-        goto B83;
+        if (ArmCondition.PL) goto B95;
+        goto B95;
 
     B82:
         if (x0 == 0) goto B84;
 
-    B83:
+    B95:
         Mysekai.FieldCamera.UpdatePosition(/* … */);
         if (x8 != 0) goto B67;
 

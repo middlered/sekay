@@ -27,89 +27,96 @@ class VirtualLivePrivateRoomJoiner
 
     private void DestroySVLControllers()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B52:
+        if ((w8 & (1UL << 0)) == 0) goto B66;
         if (w8 == 0) goto B23;
+
+    B5:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B24;
+        if (w0 != 0) goto B67;
 
-    B6:
+    B54:
         _ = SuperVirtualLive.LobbyMultiplayController.Instance;
-        if (w8 == 0) goto B31;
+        if (w9 == 0) goto B70;
 
-    B7:
+    B55:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B32;
 
-    B8:
-        if (w8 == 0) goto B35;
+    B56:
+        if ((w8 & (1UL << 0)) == 0) goto B72;
 
-    B9:
-        if (w8 == 0) goto B36;
+    B57:
+        if (w9 == 0) goto B73;
+
+    B58:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B37;
+        if (w0 != 0) goto B74;
 
-    B11:
+    B59:
         _ = StreamingLive.LobbyMultiplayController.Instance;
-        if (w8 == 0) goto B44;
+        if (w9 == 0) goto B77;
 
-    B12:
+    B60:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B45;
 
-    B13:
-        if (w8 == 0) goto B48;
+    B61:
+        if ((w8 & (1UL << 0)) == 0) goto B79;
 
-    B14:
-        if (w8 == 0) goto B49;
+    B62:
+        if (w9 == 0) goto B80;
+
+    B63:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B50;
 
-    B16:
-        if (w8 != 0) goto B18;
+    B64:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
     B18:
         if (x0 == 0) goto B51;
         CallIndirect(x9);
-        if (w8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
     B21:
         if (x0 == 0) goto B51;
         TailJumpIndirect(x3);
 
+    B66:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
+
     B23:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B54;
 
-    B24:
-        if (w8 != 0) goto B26;
+    B67:
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
     B26:
         if (x0 == 0) goto B51;
         SuperVirtualLive.MatchingController.Disconnect(/* … */);
-        if (w8 != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
     B29:
         if (x0 == 0) goto B51;
         SuperVirtualLive.MatchingController.Destroy(/* … */);
         _ = SuperVirtualLive.LobbyMultiplayController.Instance;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B55;
 
-    B31:
+    B70:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B56;
 
     B32:
         _ = SuperVirtualLive.LobbyMultiplayController.Instance;
@@ -118,37 +125,37 @@ class VirtualLivePrivateRoomJoiner
         _ = SuperVirtualLive.LobbyMultiplayController.Instance;
         if (x0 == 0) goto B51;
         CallIndirect(x9);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
 
-    B35:
+    B72:
         UnresolvedCall();
-        goto B9;
+        if (w9 != 0) goto B58;
 
-    B36:
+    B73:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B59;
 
-    B37:
-        if (w8 != 0) goto B39;
+    B74:
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
     B39:
         if (x0 == 0) goto B51;
         CallIndirect(x9);
-        if (w8 != 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
     B42:
         if (x0 == 0) goto B51;
         CallIndirect(x9);
         _ = StreamingLive.LobbyMultiplayController.Instance;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B60;
 
-    B44:
+    B77:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B61;
 
     B45:
         _ = StreamingLive.LobbyMultiplayController.Instance;
@@ -157,16 +164,16 @@ class VirtualLivePrivateRoomJoiner
         _ = StreamingLive.LobbyMultiplayController.Instance;
         if (x0 == 0) goto B51;
         CallIndirect(x9);
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
 
-    B48:
+    B79:
         UnresolvedCall();
-        goto B14;
+        if (w9 != 0) goto B63;
 
-    B49:
+    B80:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B16;
+        if (w0 != 0) goto B64;
 
     B50:
         return;
@@ -187,16 +194,16 @@ class VirtualLivePrivateRoomJoiner
 
     public void Join(int roomNumber, Action OnJoin, Action<ErrorReason> OnFailed, Action<IRoomIdJoinable.ProgressReason> OnProgress, MonoBehaviour parentObject)
     {
-        // Generated implementations: 2, 400 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 2, 524 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.VirtualLivePrivateRoomJoiner.<>c__DisplayClass1_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
@@ -229,7 +236,7 @@ class VirtualLivePrivateRoomJoiner
 
     private UniTaskVoid JoinSuccess(Nullable<int> virtualLiveId)
     {
-        // Async MoveNext: 1932 bytes, 101 blocks, 39 conditional branches.
+        // Async MoveNext: 1892 bytes, 98 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -240,11 +247,11 @@ class VirtualLivePrivateRoomJoiner
         // Async call: Sekai.VirtualLiveUtility.TransitionLobby x1
         // Async call: System.Action..ctor x4
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>.get_Value x1
-        // Generated implementations: 5, 2540 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2500 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);

@@ -5,11 +5,11 @@ class CommonPhaseRewardDetailDialog
 {
     public CommonPhaseRewardDetailDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -37,12 +37,12 @@ class CommonPhaseRewardDetailDialog
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -108,23 +108,23 @@ class CommonPhaseRewardDetailDialog
 
     protected void SetFocusCell()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
+        if (w9 == 0) goto B38;
 
-    B2:
+    B36:
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         if (x0 != 0) goto B6;
         goto B26;
 
-    B4:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B36;
 
-    B5:
+    B38:
         UnresolvedCall();
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         if (x0 == 0) goto B26;
@@ -135,12 +135,12 @@ class CommonPhaseRewardDetailDialog
     B7:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -204,7 +204,7 @@ class CommonPhaseRewardDetailDialog
 
     public void Setup(CardViewDataBase viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B103;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -229,9 +229,9 @@ class CommonPhaseRewardDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B103:
         UnresolvedCall();
-        CallConstructor<CommonPhaseRewardDetailDialog.<>c__DisplayClass7_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B20;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -257,17 +257,17 @@ class CommonPhaseRewardDetailDialog
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B20;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B104:
+        if (x9 == 0) goto B105;
 
     B13:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B21;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B105:
         UnresolvedCall();
-        goto B22;
+        goto B106;
 
     B16:
         UnresolvedCall();
@@ -282,15 +282,15 @@ class CommonPhaseRewardDetailDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B104;
 
     B20:
         UnresolvedCall();
 
     B21:
 
-    B22:
-        CallIndirect(x8);
+    B106:
+        CallIndirect(x9);
 
     B23:
         if (x23 == 0) goto B61;
@@ -311,7 +311,7 @@ class CommonPhaseRewardDetailDialog
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B48;
         UnresolvedCall();
-        CallConstructor<CommonPhaseRewardDetailDialog.<>c__DisplayClass7_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x24 == 0) goto B63;
         if (x9 == 0) goto B36;
 
@@ -436,41 +436,41 @@ class CommonPhaseRewardDetailDialog
 
     B73:
         UnresolvedCall();
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
-        goto B98;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
 
-    B98:
+    B108:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B102;
+        if (ArmCondition.NE) goto B110;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B49;
         goto B56;
 
-    B102:
+    B110:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -478,7 +478,7 @@ class CommonPhaseRewardDetailDialog
 
     public void Setup(int charaId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -498,9 +498,9 @@ class CommonPhaseRewardDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B59:
         UnresolvedCall();
-        CallConstructor<CommonPhaseRewardDetailDialog.<>c__DisplayClass5_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x25 == 0) goto B58;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -526,10 +526,10 @@ class CommonPhaseRewardDetailDialog
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B61;
         UnresolvedCall();
 
-    B12:
+    B61:
         if (x20 != 0) goto B16;
         if (w9 != 0) goto B15;
         UnresolvedCall();
@@ -547,7 +547,7 @@ class CommonPhaseRewardDetailDialog
         if (x9 == 0) goto B47;
         // cmp w8, #1
         if (ArmCondition.LT) goto B52;
-        goto B25;
+        goto B66;
 
     B21:
         // cmp w8, #0
@@ -557,14 +557,14 @@ class CommonPhaseRewardDetailDialog
         if (x0 == 0) goto B58;
         UnresolvedCall();
 
-    B24:
-        // cmp w27, w8
+    B65:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B52;
 
-    B25:
-        if (x26 == 0) goto B58;
+    B66:
+        if (x24 == 0) goto B58;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B65;
         if (x0 == 0) goto B58;
         _ = UnityEngine.Component.gameObject;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
@@ -576,50 +576,50 @@ class CommonPhaseRewardDetailDialog
 
     B30:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B33;
+        if ((w0 & (1UL << 0)) == 0) goto B68;
         if (x21 == 0) goto B58;
-        // cmp w20, w23
+        // cmp w20, w26
         UIPartsRewardListCell.CreateCell(/* … */);
 
-    B33:
-        // cmp w20, w23
+    B68:
+        // cmp w20, w26
         CommonPhaseRewardDetailDialog.SetupCharacterRankAchieveResource(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
 
-    B35:
-        if (x26 == 0) goto B58;
+    B69:
+        if (x24 == 0) goto B58;
         if (x21 == 0) goto B21;
         // cmp w8, #1
         if (ArmCondition.LT) goto B22;
 
-    B39:
-        // cmp w20, w23
+    B70:
+        // cmp w20, w26
         UIPartsRewardListCell.CreateCell(/* … */);
-        // cmp x24, x8
-        if (ArmCondition.LT) goto B39;
+        // cmp x19, x8
+        if (ArmCondition.LT) goto B70;
         goto B22;
 
     B41:
         // cmp w8, #1
         if (ArmCondition.LT) goto B52;
 
-    B43:
-        if (x10 == 0) goto B58;
-        // cmp w11, #1
+    B71:
+        if (x20 == 0) goto B58;
+        // cmp w9, #1
         if (ArmCondition.NE) goto B53;
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B71;
         goto B52;
 
     B47:
         // cmp w8, #1
         if (ArmCondition.LT) goto B52;
 
-    B49:
-        if (x10 == 0) goto B58;
-        // cmp w11, #1
+    B73:
+        if (x20 == 0) goto B58;
+        // cmp w9, #1
         if (ArmCondition.NE) goto B55;
-        if (ArmCondition.NE) goto B49;
+        if (ArmCondition.NE) goto B73;
 
     B52:
         CommonPhaseRewardDetailDialog.SetFocusCell(/* … */);
@@ -675,7 +675,7 @@ class CommonPhaseRewardDetailDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
         UserDataManager.GetGachaBonusPoint(/* … */);
-        if (x20 == 0) goto B29;
+        if (x25 == 0) goto B29;
         // cmp w8, #1
         if (ArmCondition.LT) goto B28;
 
@@ -693,12 +693,12 @@ class CommonPhaseRewardDetailDialog
     B14:
 
     B15:
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -707,13 +707,12 @@ class CommonPhaseRewardDetailDialog
     B20:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B22:
+    B33:
         UnresolvedCall();
         // fcmp s9, s8
-        // ccmp w8, #0, #4, ge
         _ = ApiData.MasterGachaBonusItemReceivableRewardGroup.GachaBonusRewardType;
         if (w0 == 0) goto B25;
         if (x24 == 0) goto B29;
@@ -798,17 +797,17 @@ class CommonPhaseRewardDetailDialog
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B25;
 
-    B16:
-        if (x9 == 0) goto B20;
+    B82:
+        if (x9 == 0) goto B83;
 
     B18:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B26;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B83:
         UnresolvedCall();
-        goto B27;
+        goto B84;
 
     B21:
         UnresolvedCall();
@@ -823,15 +822,15 @@ class CommonPhaseRewardDetailDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B16;
+        if (x0 != 0) goto B82;
 
     B25:
         UnresolvedCall();
 
     B26:
 
-    B27:
-        CallIndirect(x8);
+    B84:
+        CallIndirect(x9);
 
     B28:
         if (x25 == 0) goto B60;
@@ -931,28 +930,28 @@ class CommonPhaseRewardDetailDialog
 
     B65:
         UnresolvedCall();
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
 
-    B77:
+    B85:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B81;
+        if (ArmCondition.NE) goto B87;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B51;
         goto B58;
 
-    B81:
+    B87:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -981,12 +980,12 @@ class CommonPhaseRewardDetailDialog
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -1024,24 +1023,24 @@ class CommonPhaseRewardDetailDialog
 
     B22:
         UnresolvedCall();
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
+        goto B34;
 
-    B29:
+    B34:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B17;
         UnresolvedCall();
 
-    B32:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1072,36 +1071,38 @@ class CommonPhaseRewardDetailDialog
         if (x2 == 0) goto B18;
         // cmp w8, #1
         if (x1 == 0) goto B11;
-        if (ArmCondition.LT) goto B17;
-        goto B5;
+        if (ArmCondition.LT) goto B29;
+        goto B22;
 
-    B4:
-        // cmp w23, w8
-        if (ArmCondition.GE) goto B17;
+    B12:
 
-    B5:
+    B21:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B29;
+
+    B22:
         if (x9 == 0) goto B18;
-        if (x24 == 0) goto B18;
+        if (x25 == 0) goto B18;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B4;
+        if (ArmCondition.LT) goto B21;
 
-    B9:
+    B24:
         UIPartsRewardListCell.CreateCell(/* … */);
-        // cmp x25, x8
-        if (ArmCondition.LT) goto B9;
-        goto B4;
+        // cmp x26, x8
+        if (ArmCondition.LT) goto B24;
+        goto B12;
 
     B11:
-        if (ArmCondition.LT) goto B17;
+        if (ArmCondition.LT) goto B29;
 
-    B13:
-        if (x10 == 0) goto B18;
-        if (x10 == 0) goto B18;
-        // cmp w10, #0
+    B26:
+        if (x9 == 0) goto B18;
+        if (x9 == 0) goto B18;
+        // cmp w9, #0
         if (ArmCondition.GT) goto B18;
-        if (ArmCondition.NE) goto B13;
+        if (ArmCondition.NE) goto B26;
 
-    B17:
+    B29:
         return;
 
     B18:
@@ -1134,12 +1135,12 @@ class CommonPhaseRewardDetailDialog
     B8:
 
     B9:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B20:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -1168,36 +1169,38 @@ class CommonPhaseRewardDetailDialog
         if (x2 == 0) goto B18;
         // cmp w8, #1
         if (x1 == 0) goto B11;
-        if (ArmCondition.LT) goto B17;
-        goto B5;
+        if (ArmCondition.LT) goto B29;
+        goto B22;
 
-    B4:
-        // cmp w23, w8
-        if (ArmCondition.GE) goto B17;
+    B12:
 
-    B5:
+    B21:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B29;
+
+    B22:
         if (x9 == 0) goto B18;
-        if (x24 == 0) goto B18;
+        if (x25 == 0) goto B18;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B4;
+        if (ArmCondition.LT) goto B21;
 
-    B9:
+    B24:
         UIPartsRewardListCell.CreateCell(/* … */);
-        // cmp x25, x8
-        if (ArmCondition.LT) goto B9;
-        goto B4;
+        // cmp x26, x8
+        if (ArmCondition.LT) goto B24;
+        goto B12;
 
     B11:
-        if (ArmCondition.LT) goto B17;
+        if (ArmCondition.LT) goto B29;
 
-    B13:
-        if (x10 == 0) goto B18;
-        if (x10 == 0) goto B18;
-        // cmp w10, #0
+    B26:
+        if (x9 == 0) goto B18;
+        if (x9 == 0) goto B18;
+        // cmp w9, #0
         if (ArmCondition.GT) goto B18;
-        if (ArmCondition.NE) goto B13;
+        if (ArmCondition.NE) goto B26;
 
-    B17:
+    B29:
         return;
 
     B18:
@@ -1207,7 +1210,7 @@ class CommonPhaseRewardDetailDialog
     private void SetupMasterTrainingRankUpRewards(UIPartsRewardListCell rankObj, MasterMasterLesson master, List<MasterMasterLessonReward> masterRewards, string title, bool isShowGetIcon)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1218,9 +1221,9 @@ class CommonPhaseRewardDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B57:
         UnresolvedCall();
-        CallConstructor<CommonPhaseRewardDetailDialog.<>c__DisplayClass14_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x24 == 0) goto B45;
         UnresolvedCall();
         if (x22 == 0) goto B39;
@@ -1228,21 +1231,21 @@ class CommonPhaseRewardDetailDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B45;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B59;
 
     B7:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B10;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B59:
         UnresolvedCall();
-        goto B11;
+        goto B60;
 
     B10:
 
-    B11:
-        CallIndirect(x8);
+    B60:
+        CallIndirect(x9);
 
     B12:
         if (x22 == 0) goto B40;
@@ -1331,22 +1334,22 @@ class CommonPhaseRewardDetailDialog
 
     B46:
         UnresolvedCall();
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
+        goto B61;
 
-    B52:
+    B61:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B56;
+        if (ArmCondition.NE) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B31;
         goto B38;
 
-    B56:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

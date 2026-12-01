@@ -295,7 +295,8 @@ class MysekaiConvertFurnitureItemSelectListCell
 
     B14:
         if (x20 == 0) goto B19;
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         goto B18;
@@ -343,10 +344,10 @@ class MysekaiConvertFurnitureItemSelectListCell
 
     private void ShowLockedBalloon()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsCommonBalloon.Show);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -54,46 +54,46 @@ class MusicSelectDifficultyButton
 
     public void OnClickDifficultyEasy()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerMusicSelectBase.UpdateDifficulty);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void OnClickDifficultyExpert()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerMusicSelectBase.UpdateDifficulty);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void OnClickDifficultyHard()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerMusicSelectBase.UpdateDifficulty);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void OnClickDifficultyMaster()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerMusicSelectBase.UpdateDifficulty);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void OnClickDifficultyNormal()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerMusicSelectBase.UpdateDifficulty);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -105,56 +105,27 @@ class MusicSelectDifficultyButton
 
     public void UpdateDifficulty(MusicDifficulty difficulty)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerMusicSelectBase.UpdateDifficulty);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void UpdateDifficultyButton(MusicDifficulty difficultyType, MusicViewDataBase selectMusicCellData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B68:
         UnresolvedCall();
-        // cmp w9, #4
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x11);
+        // cmp w8, #5
+        if (ArmCondition.HS) goto B6;
         if (w8 != 0) goto B21;
-        goto B20;
-
-    B6:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x19 == 0) goto B65;
-        if (x0 == 0) goto B9;
-        UnresolvedCall();
-        if (x0 == 0) goto B67;
-
-    B9:
-        if (w8 == 0) goto B66;
-        UnresolvedCall();
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        CP.LogUtility.LogError(/* … */);
-        return;
-        if (w8 != 0) goto B21;
-        goto B20;
-        if (w8 != 0) goto B21;
-        goto B20;
-        if (w8 != 0) goto B21;
-        goto B20;
-        if (w8 != 0) goto B21;
-
-    B20:
         UnresolvedCall();
 
     B21:
@@ -219,6 +190,24 @@ class MusicSelectDifficultyButton
         if (x0 == 0) goto B65;
         UI.CustomButton.HideCover(/* … */);
         goto B61;
+
+    B6:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B65;
+        if (x0 == 0) goto B9;
+        UnresolvedCall();
+        if (x0 == 0) goto B67;
+
+    B9:
+        if (w8 == 0) goto B66;
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        CP.LogUtility.LogError(/* … */);
+        return;
 
     B45:
         if (x0 == 0) goto B65;

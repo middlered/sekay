@@ -34,12 +34,12 @@ class FixedSizeReuseScroller
 
     B10:
         // cmp w8, w9
-        if (ArmCondition.GE) goto B19;
+        if (ArmCondition.GE) goto B26;
         if (x8 == 0) goto B18;
-        if (w8 != 0) goto B14;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B14:
+    B25:
         UnityEngine.Object.Instantiate<object>(/* … */);
         System.Int32.ToString(/* … */);
         if (x21 == 0) goto B18;
@@ -55,8 +55,8 @@ class FixedSizeReuseScroller
     B18:
         UnresolvedCall();
 
-    B19:
-        if (x21 == 0) goto B18;
+    B26:
+        if (x0 == 0) goto B18;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B18;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -126,26 +126,26 @@ class FixedSizeReuseScroller
         _ = UnityEngine.RectTransform.rect;
         if (x0 == 0) goto B9;
         _ = UnityEngine.RectTransform.rect;
-        if (w8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         if (w8 == 0) goto B8;
 
     B5:
         if (x8 == 0) goto B9;
 
-    B6:
+    B13:
         // cmp w20, #1
         // cmp w21, #1
         // fcmp s1, s0
         // cmp w10, #0
         return Result();
 
-    B7:
+    B14:
         UnresolvedCall();
         if (w8 != 0) goto B5;
 
     B8:
         UnresolvedCall();
-        if (x8 != 0) goto B6;
+        if (x8 != 0) goto B13;
 
     B9:
         UnresolvedCall();
@@ -184,7 +184,8 @@ class FixedSizeReuseScroller
     private void LateUpdate()
     {
         if (x8 == 0) goto B16;
-        if (w9 == 0) goto B8;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B18;
         if (x0 == 0) goto B16;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B16;
@@ -196,8 +197,9 @@ class FixedSizeReuseScroller
         FixedSizeReuseScroller.UpdateInternal(/* … */);
         if (x8 == 0) goto B16;
 
-    B8:
-        if (w8 == 0) goto B15;
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B16;
         _ = UnityEngine.RectTransform.anchoredPosition;
         if (x0 == 0) goto B16;
@@ -234,50 +236,53 @@ class FixedSizeReuseScroller
 
     private void OnEnable()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         // cmp w9, #1
         // cmp w9, #0
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void OnUpdatePoolItemImpl(int nextIndexinAllItems)
     {
-        if (x8 == 0) goto B35;
-        goto B3;
+        if (x8 == 0) goto B52;
+        goto B38;
+
+    B37:
+        UnityEngine.GameObject.SetActive(/* … */);
 
     B2:
-        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B52;
 
-    B3:
-        // cmp w27, w8
+    B38:
+        // cmp w25, w8
         if (ArmCondition.GE) goto B34;
-        // cmp w10, w26
+        // cmp w10, w24
         if (ArmCondition.LE) goto B22;
-        if (x8 == 0) goto B35;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B36;
-        if (x0 == 0) goto B35;
+        if (x8 == 0) goto B52;
+        // cmp w23, w9
+        if (ArmCondition.HS) goto B35;
+        if (x0 == 0) goto B52;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B52;
         _ = UnityEngine.GameObject.activeSelf;
         if ((w0 & (1UL << 0)) != 0) goto B15;
-        if (x8 == 0) goto B35;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B36;
-        if (x0 == 0) goto B35;
+        if (x8 == 0) goto B52;
+        // cmp w23, w9
+        if (ArmCondition.HS) goto B35;
+        if (x0 == 0) goto B52;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B52;
         UnityEngine.GameObject.SetActive(/* … */);
 
     B15:
         FixedSizeReuseScroller.UpdateItemPositionOf(/* … */);
-        if (x8 == 0) goto B35;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B36;
-        if (x0 == 0) goto B35;
+        if (x8 == 0) goto B52;
+        // cmp w23, w9
+        if (ArmCondition.HS) goto B35;
+        if (x0 == 0) goto B52;
         _ = UnityEngine.Component.gameObject;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B20;
@@ -289,10 +294,10 @@ class FixedSizeReuseScroller
         goto B2;
 
     B22:
-        if (x8 == 0) goto B35;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B36;
-        if (x0 == 0) goto B35;
+        if (x8 == 0) goto B52;
+        // cmp w23, w9
+        if (ArmCondition.HS) goto B35;
+        if (x0 == 0) goto B52;
         _ = UnityEngine.Component.gameObject;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B27;
@@ -303,22 +308,20 @@ class FixedSizeReuseScroller
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Invoke(/* … */);
 
     B29:
-        if (x8 == 0) goto B35;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B36;
-        if (x0 == 0) goto B35;
+        if (x8 == 0) goto B52;
+        // cmp w23, w9
+        if (ArmCondition.HS) goto B35;
+        if (x0 == 0) goto B52;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B35;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B2;
+        if (x0 != 0) goto B37;
+
+    B52:
+        UnresolvedCall();
 
     B34:
         return;
 
     B35:
-        UnresolvedCall();
-
-    B36:
         UnresolvedCall();
     }
 
@@ -334,35 +337,32 @@ class FixedSizeReuseScroller
         if (ArmCondition.LE) goto B6;
         if (w2 != 0) goto B7;
 
-    B3:
-        if (w8 == 0) goto B12;
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
 
-    B4:
-        if (x21 != 0) goto B13;
-        goto B22;
-
-    B6:
-        if (w2 == 0) goto B3;
-
-    B7:
-        if (x8 == 0) goto B22;
-        if (w8 != 0) goto B10;
+    B9:
         UnresolvedCall();
 
     B10:
         if (x21 == 0) goto B22;
-        UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        if (w8 != 0) goto B4;
-
-    B12:
-        UnresolvedCall();
-        if (x21 == 0) goto B22;
-
-    B13:
         if (w8 == 0) goto B16;
         if (x0 == 0) goto B22;
         _ = UnityEngine.UI.ScrollRect.normalizedPosition;
         goto B18;
+
+    B6:
+        if (w2 == 0) goto B23;
+
+    B7:
+        if (x8 == 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        if (x21 == 0) goto B22;
+        UnityEngine.RectTransform.set_anchoredPosition(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        goto B10;
 
     B16:
         if (x0 == 0) goto B22;
@@ -388,14 +388,14 @@ class FixedSizeReuseScroller
     private void ResetupAllItem()
     {
         // cmp w8, #1
-        if (ArmCondition.LT) goto B3;
+        if (ArmCondition.LT) goto B6;
 
     B2:
         FixedSizeReuseScroller.SetupItemIndexOf(/* … */);
         // cmp w20, w8
         if (ArmCondition.LT) goto B2;
 
-    B3:
+    B6:
         return;
     }
 
@@ -422,10 +422,10 @@ class FixedSizeReuseScroller
 
     public void SetScrollRectMovementType(ScrollRect.MovementType movementType)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -508,19 +508,19 @@ class FixedSizeReuseScroller
 
     public void SetupPoolItems()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         FixedSizeReuseScroller.CalcShouldCreatePoolObjectCount(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (x9 == 0) goto B12;
+        if (x8 == 0) goto B12;
 
-    B4:
-        // cmp w8, w9
+    B16:
+        // cmp w9, w8
         if (ArmCondition.GE) goto B13;
         if (x8 == 0) goto B12;
         if (w8 != 0) goto B8;
@@ -537,7 +537,7 @@ class FixedSizeReuseScroller
         UnresolvedCall();
         FixedSizeReuseScroller.UpdateItemPositionOf(/* … */);
         FixedSizeReuseScroller.SetupItemIndexOf(/* … */);
-        if (x9 != 0) goto B4;
+        if (x8 != 0) goto B16;
 
     B12:
         UnresolvedCall();
@@ -551,17 +551,23 @@ class FixedSizeReuseScroller
 
     private void SetupScrollRange(int allItemCount)
     {
-        if (w8 != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+        if ((w8 & (1UL << 0)) == 0) goto B35;
 
     B4:
         if (w9 == 0) goto B7;
+
+    B5:
         if (x8 == 0) goto B31;
         goto B9;
+
+    B34:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+
+    B35:
+        UnresolvedCall();
+        if (w9 != 0) goto B5;
 
     B7:
         if (x8 == 0) goto B31;
@@ -569,17 +575,10 @@ class FixedSizeReuseScroller
     B9:
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B31;
-        // cmp w10, #0
-        // ccmp w22, #0, #4, ne
-        if (w9 == 0) goto B13;
-        // cmp w21, #1
-        if (ArmCondition.LT) goto B13;
-        goto B14;
-
-    B13:
-        if (w9 == 0) goto B21;
-
-    B14:
+        // cmp w9, #0
+        // cmp w21, #0
+        // cmp w11, #1
+        if (ArmCondition.NE) goto B38;
         // cmp w22, #1
         if (x0 == 0) goto B31;
         _ = UnityEngine.RectTransform.rect;
@@ -592,8 +591,9 @@ class FixedSizeReuseScroller
         _ = UnityEngine.RectOffset.bottom;
         if (x8 == 0) goto B31;
 
-    B21:
-        if (w9 == 0) goto B29;
+    B38:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B29;
         // cmp w21, #1
         if (x0 == 0) goto B31;
         _ = UnityEngine.RectTransform.rect;
@@ -649,15 +649,15 @@ class FixedSizeReuseScroller
     public void UpdateAllItem()
     {
         if (x8 == 0) goto B11;
-        goto B3;
+        goto B14;
 
-    B2:
+    B13:
         if (x8 == 0) goto B11;
 
-    B3:
-        // cmp w23, w9
+    B14:
+        // cmp w22, w9
         if (ArmCondition.GE) goto B10;
-        // cmp w26, w9
+        // cmp w21, w9
         if (ArmCondition.GE) goto B10;
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.gameObject;
@@ -666,9 +666,9 @@ class FixedSizeReuseScroller
         UnresolvedCall();
 
     B8:
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B13;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Invoke(/* … */);
-        goto B2;
+        goto B13;
 
     B10:
         return;
@@ -826,19 +826,19 @@ class FixedSizeReuseScroller
 
     public bool get_Horizontal()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Vector2 get_NormalzeScrollPosition()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.ScrollRect.get_normalizedPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -849,55 +849,55 @@ class FixedSizeReuseScroller
 
     public Vector2 get_Velocity()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_Vertical()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_Horizontal(bool value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_NormalzeScrollPosition(Vector2 value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.ScrollRect.set_normalizedPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_Velocity(Vector2 value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_Vertical(bool value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

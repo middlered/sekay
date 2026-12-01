@@ -94,17 +94,17 @@ class BackNumberListView
 
     public override UniTask PlayListInAnimationAsync()
     {
-        // Async MoveNext: 1248 bytes, 68 blocks, 29 conditional branches.
+        // Async MoveNext: 1204 bytes, 65 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.UI.ListView.OnExcuteAllCell x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1476 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1432 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -114,17 +114,17 @@ class BackNumberListView
 
     public override UniTask PlayListOutAnimationAsync()
     {
-        // Async MoveNext: 1248 bytes, 68 blocks, 29 conditional branches.
+        // Async MoveNext: 1204 bytes, 65 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.UI.ListView.OnExcuteAllCell x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1476 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1432 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -291,7 +291,7 @@ class BackNumberListView
 
     private void SetupPageChange()
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -345,19 +345,19 @@ class BackNumberListView
 
     private bool TryNextPage()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListView.TryChangePage);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private bool TryPrevPage()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListView.TryChangePage);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -18,7 +18,7 @@ class LoginBonusCell
 
     public void Initialize(bool isLavish = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -27,8 +27,8 @@ class LoginBonusCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w21 == 0) goto B5;
+    B39:
+        if (w20 == 0) goto B5;
         UnresolvedCall();
         if (x0 != 0) goto B6;
         goto B32;
@@ -53,12 +53,12 @@ class LoginBonusCell
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B40:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -76,8 +76,8 @@ class LoginBonusCell
     B20:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B21:
-        if (x21 == 0) goto B32;
+    B41:
+        if (x20 == 0) goto B32;
         UnresolvedCall();
         if (w0 == 0) goto B25;
         // cmp w2, #1
@@ -113,7 +113,7 @@ class LoginBonusCell
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B21;
+        if (x20 == 0) goto B41;
         UnresolvedCall();
 
     B38:
@@ -124,28 +124,28 @@ class LoginBonusCell
 
     public void SetActiveDayView(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetFrameVisible(bool isVisible)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetNext()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -287,10 +287,10 @@ class LoginBonusCell
 
     public void SkipReceiveAnimation()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.UIPartsGetStamp.Skip);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

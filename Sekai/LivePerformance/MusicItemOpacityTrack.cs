@@ -67,23 +67,30 @@ class MusicItemOpacityTrack
 
     protected override void OnBeforeTrackSerialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         UnityEngine.Timeline.TrackAsset.OnBeforeTrackSerialize(/* … */);
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B3;
+
+    B7:
+        return;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Timeline.TrackAsset.OnBeforeTrackSerialize(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+
+    B3:
         Timeline.Common.TrackAssetExtensions.FindIndex(/* … */);
         if ((x0 & (1UL << 63)) != 0) goto B5;
         Core.Setup3DUtility.TimelineTrackNames.GetMusicItemOpacityTrackName(/* … */);
-        goto B6;
+        goto B11;
 
     B5:
 
-    B6:
+    B11:
         UnityEngine.Object.set_name(/* … */);
-
-    B7:
         return;
     }
 

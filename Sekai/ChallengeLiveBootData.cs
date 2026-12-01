@@ -5,13 +5,13 @@ class ChallengeLiveBootData
 {
     public ChallengeLiveBootData(int musicId, string difficulty, int vocalId, int characterId, int[] deckCardIds, LiveMusicData.CollaborationModeState collaboModeState)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B13:
         CallConstructor<LiveBootDataBase>(/* … */);
         UnresolvedCall();
         CallConstructor<LiveDeckData>(/* … */);

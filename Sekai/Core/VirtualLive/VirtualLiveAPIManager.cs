@@ -71,7 +71,7 @@ class VirtualLiveAPIManager
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B13;
+        if (x22 == 0) goto B13;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -91,7 +91,7 @@ class VirtualLiveAPIManager
 
     public void ExecuteArchiveCheerPointAPI(bool isForce = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -103,14 +103,15 @@ class VirtualLiveAPIManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B4:
+    B29:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
@@ -119,7 +120,7 @@ class VirtualLiveAPIManager
         if (w8 != 0) goto B15;
         goto B24;
 
-    B10:
+    B30:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -128,13 +129,12 @@ class VirtualLiveAPIManager
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B14:
+    B31:
         UnresolvedCall();
         // cmp w21, #0x12
-        // ccmp w8, #0, #4, eq
         if (w8 == 0) goto B24;
 
     B15:
@@ -162,7 +162,7 @@ class VirtualLiveAPIManager
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B27;
+        if (x22 == 0) goto B27;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -175,7 +175,7 @@ class VirtualLiveAPIManager
 
     public void ExecuteArchiveFinishAPI(Action onFinished)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -244,7 +244,7 @@ class VirtualLiveAPIManager
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B27;
+        if (x23 == 0) goto B27;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -284,7 +284,7 @@ class VirtualLiveAPIManager
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B5;
+        if (x23 == 0) goto B5;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -345,40 +345,40 @@ class VirtualLiveAPIManager
         if (x0 == 0) goto B44;
         CallIndirect(x9);
         if (x0 == 0) goto B44;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B48;
 
     B15:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B18;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B48:
         UnresolvedCall();
-        goto B19;
+        goto B49;
 
     B18:
 
-    B19:
-        CallIndirect(x8);
+    B49:
+        CallIndirect(x9);
         UnresolvedCall();
         if (x0 == 0) goto B44;
         CallIndirect(x9);
         if (x0 == 0) goto B44;
-        if (x9 == 0) goto B25;
+        if (x9 == 0) goto B51;
 
     B23:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B26;
         if (ArmCondition.NE) goto B23;
 
-    B25:
+    B51:
         UnresolvedCall();
-        goto B27;
+        goto B52;
 
     B26:
 
-    B27:
-        CallIndirect(x8);
+    B52:
+        CallIndirect(x9);
         UnresolvedCall();
         System.String.Format(/* … */);
         UnresolvedCall();
@@ -400,19 +400,19 @@ class VirtualLiveAPIManager
         if (ArmCondition.LT) goto B37;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
-        if (x0 != 0) goto B38;
+        if (x0 != 0) goto B53;
         goto B44;
 
     B37:
         UnresolvedCall();
         if (x0 == 0) goto B44;
 
-    B38:
+    B53:
         PutUserVirtualLiveScheduleAPI.Setup(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B44;
+        if (x23 == 0) goto B44;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -439,7 +439,7 @@ class VirtualLiveAPIManager
 
     public void ExecuteCheerPointAPI(int privateCount, bool isForce = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -453,14 +453,15 @@ class VirtualLiveAPIManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B76:
+        if ((w8 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
 
-    B4:
+    B77:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
@@ -469,7 +470,7 @@ class VirtualLiveAPIManager
         if (w8 != 0) goto B15;
         goto B67;
 
-    B10:
+    B78:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -478,13 +479,12 @@ class VirtualLiveAPIManager
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B79;
         UnresolvedCall();
 
-    B14:
+    B79:
         UnresolvedCall();
         // cmp w22, #0x12
-        // ccmp w8, #0, #4, eq
         if (w8 == 0) goto B67;
 
     B15:
@@ -510,21 +510,21 @@ class VirtualLiveAPIManager
         if (x0 == 0) goto B75;
         CallIndirect(x9);
         if (x0 == 0) goto B75;
-        if (x9 == 0) goto B31;
+        if (x9 == 0) goto B81;
 
     B29:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B33;
+        if (ArmCondition.EQ) goto B82;
         if (ArmCondition.NE) goto B29;
 
-    B31:
+    B81:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x21 != 0) goto B34;
         goto B75;
 
-    B33:
-        CallIndirect(x8);
+    B82:
+        CallIndirect(x9);
         if (x21 == 0) goto B75;
 
     B34:
@@ -532,21 +532,21 @@ class VirtualLiveAPIManager
         if (x0 == 0) goto B75;
         CallIndirect(x9);
         if (x0 == 0) goto B75;
-        if (x9 == 0) goto B40;
+        if (x9 == 0) goto B84;
 
     B38:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B41;
         if (ArmCondition.NE) goto B38;
 
-    B40:
+    B84:
         UnresolvedCall();
-        goto B42;
+        goto B85;
 
     B41:
 
-    B42:
-        CallIndirect(x8);
+    B85:
+        CallIndirect(x9);
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x21 == 0) goto B75;
@@ -605,7 +605,7 @@ class VirtualLiveAPIManager
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B75;
+        if (x22 == 0) goto B75;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -727,7 +727,7 @@ class VirtualLiveAPIManager
 
     public void ExecuteFinishAPI(int privateCount, Action onFinished)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -803,7 +803,7 @@ class VirtualLiveAPIManager
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B34;
+        if (x23 == 0) goto B34;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -865,16 +865,17 @@ class VirtualLiveAPIManager
     B6:
         if (x21 == 0) goto B19;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B9:
+    B23:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
-        if (w8 != 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B12:
+    B25:
         StreamingLive.Utility.StreamingLiveUtility.GetStreamingLiveArchivePlaySeconds(/* … */);
         StreamingLive.Utility.StreamingLiveUtility.GetStreamingLiveChapterFromSeconds(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
@@ -892,7 +893,7 @@ class VirtualLiveAPIManager
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B19;
+        if (x22 == 0) goto B19;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -912,7 +913,7 @@ class VirtualLiveAPIManager
 
     public void ExecutePaidCheerPointAPI(bool isForce = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -927,14 +928,15 @@ class VirtualLiveAPIManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B34:
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B4:
+    B35:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
@@ -943,7 +945,7 @@ class VirtualLiveAPIManager
         if (w8 != 0) goto B15;
         goto B30;
 
-    B10:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -952,13 +954,12 @@ class VirtualLiveAPIManager
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B14:
+    B37:
         UnresolvedCall();
         // cmp w21, #0x12
-        // ccmp w8, #0, #4, eq
         if (w8 == 0) goto B30;
 
     B15:
@@ -975,12 +976,13 @@ class VirtualLiveAPIManager
         if (x0 == 0) goto B33;
         UnresolvedCall();
         if (x8 == 0) goto B33;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B23:
+    B39:
         UnresolvedCall();
-        if (w8 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
         if (w8 != 0) goto B26;
         UnresolvedCall();
 
@@ -1000,7 +1002,7 @@ class VirtualLiveAPIManager
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B33;
+        if (x22 == 0) goto B33;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -1013,7 +1015,7 @@ class VirtualLiveAPIManager
 
     public void ExecutePaidFinishAPI(Action onFinished)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1074,22 +1076,23 @@ class VirtualLiveAPIManager
         // cmp w8, #1
         if (ArmCondition.LT) goto B19;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        goto B20;
+        goto B35;
 
     B19:
 
-    B20:
+    B35:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
-        UnresolvedCall();
-        if (w8 == 0) goto B26;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B25:
+    B36:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B26;
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
         StreamingLive.Utility.StreamingLiveUtility.GetStreamingLiveArchivePlaySeconds(/* … */);
         StreamingLive.Utility.StreamingLiveUtility.GetStreamingLiveChapterFromSeconds(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
@@ -1100,7 +1103,7 @@ class VirtualLiveAPIManager
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B33;
+        if (x23 == 0) goto B33;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -1137,30 +1140,31 @@ class VirtualLiveAPIManager
         if (x20 == 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B5:
+    B14:
         UnresolvedCall();
-        if (w8 == 0) goto B9;
-        if (w8 != 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B8:
+    B16:
         StreamingLive.Utility.StreamingLiveUtility.GetStreamingLiveArchivePlaySeconds(/* … */);
         StreamingLive.Utility.StreamingLiveUtility.GetStreamingLiveChapterFromSeconds(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        goto B10;
+        goto B17;
 
     B9:
 
-    B10:
+    B17:
         UnresolvedCall();
         CallConstructor<PostUserPaidVirtualLiveScheduleAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B12;
+        if (x23 == 0) goto B12;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -1194,7 +1198,7 @@ class VirtualLiveAPIManager
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x23 == 0) goto B6;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -1204,14 +1208,14 @@ class VirtualLiveAPIManager
 
     private bool IsRequestModified()
     {
-        if (x8 == 0) goto B35;
-        if (x12 == 0) goto B12;
         if (x9 == 0) goto B35;
-        if (x11 == 0) goto B34;
-        // cmp w10, w13
+        if (x11 == 0) goto B42;
+        if (x10 == 0) goto B35;
+        if (x12 == 0) goto B34;
+        // cmp w8, w13
         if (ArmCondition.NE) goto B34;
-        // cmp w10, #1
-        if (ArmCondition.LT) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B44;
 
     B7:
         if (x13 == 0) goto B35;
@@ -1219,38 +1223,38 @@ class VirtualLiveAPIManager
         // cmp w13, w14
         if (ArmCondition.NE) goto B34;
         if (ArmCondition.NE) goto B7;
-        goto B14;
+        goto B44;
 
-    B12:
-        if (x9 == 0) goto B35;
-        if (x10 != 0) goto B34;
+    B42:
+        if (x10 == 0) goto B35;
+        if (x8 != 0) goto B34;
 
-    B14:
-        if (x0 == 0) goto B19;
+    B44:
+        if (x8 == 0) goto B19;
         if (x1 == 0) goto B34;
-        CallIndirect(x9);
+        CallIndirect(x10);
         if (w0 == 0) goto B34;
-        if (x8 != 0) goto B20;
+        if (x9 != 0) goto B47;
         goto B35;
 
     B19:
         if (x1 != 0) goto B34;
 
-    B20:
-        if (x0 == 0) goto B26;
-        if (x9 == 0) goto B35;
+    B47:
+        if (x8 == 0) goto B52;
+        if (x10 == 0) goto B35;
         if (x1 == 0) goto B34;
-        CallIndirect(x9);
+        CallIndirect(x10);
         if (w0 == 0) goto B34;
-        if (x8 != 0) goto B28;
+        if (x9 != 0) goto B54;
         goto B35;
 
-    B26:
-        if (x9 == 0) goto B35;
-        if (x9 != 0) goto B34;
+    B52:
+        if (x10 == 0) goto B35;
+        if (x8 != 0) goto B34;
 
-    B28:
-        if (x9 == 0) goto B35;
+    B54:
+        if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
         UserVirtualLiveAction.Equals(/* … */);
         if (w0 == 0) goto B34;
@@ -1292,18 +1296,18 @@ class VirtualLiveAPIManager
 
     private void OnFinishCheerMessageAPI(APICore<UserVirtualLiveUpdateRequest, UserVirtualLiveUpdateResponse> core, VirtualLiveCurrencyType currencyType, int messageId, int quantity, Action onSuccess, Action onFailed, string requestId)
     {
-        // Async MoveNext: 1504 bytes, 90 blocks, 36 conditional branches.
+        // Async MoveNext: 1476 bytes, 88 blocks, 34 conditional branches.
         // Async call: CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Purchase.PurchaseManager.Refund x1
         // Async call: Sekai.VirtualLiveUtility.ShowAPIRetryDialog<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Action..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1564 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1532 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1317,16 +1321,16 @@ class VirtualLiveAPIManager
 
     private void OnFinishCheerPointAPI(APICore<UserVirtualLiveUpdateRequest, UserVirtualLiveUpdateResponse> core)
     {
-        // Async MoveNext: 1256 bytes, 76 blocks, 32 conditional branches.
+        // Async MoveNext: 1228 bytes, 74 blocks, 30 conditional branches.
         // Async call: CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Purchase.PurchaseManager.Refund x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
-        // Generated implementations: 2, 1268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1240 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1337,7 +1341,7 @@ class VirtualLiveAPIManager
 
     private void OnFinishLiveAPI(APICore<UserVirtualLiveUpdateRequest, UserVirtualLiveUpdateResponse> core, Action onFinished)
     {
-        // Async MoveNext: 2092 bytes, 142 blocks, 54 conditional branches.
+        // Async MoveNext: 2060 bytes, 140 blocks, 52 conditional branches.
         // Async call: CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.Core.VirtualLive.VirtualLiveLogManager.Setting..ctor x1
@@ -1345,11 +1349,11 @@ class VirtualLiveAPIManager
         // Async call: Sekai.Purchase.PurchaseManager.Refund x1
         // Async call: Sekai.VirtualLiveRewardData..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 2104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1361,31 +1365,31 @@ class VirtualLiveAPIManager
 
     private void OnFinishPaidStartAPI(APICore<PostUserPaidVirtualLiveScheduleRequest, SuiteUserCommonResponse> core, Action onFinished)
     {
-        if (x1 == 0) goto B5;
-        if (x2 == 0) goto B4;
+        if (x1 == 0) goto B9;
+        if (x2 == 0) goto B8;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B8;
         TailJumpIndirect(x3);
 
-    B4:
+    B8:
         return;
 
-    B5:
+    B9:
         UnresolvedCall();
     }
 
     private void OnFinishStartAPI(APICore<PostUserVirtualLiveScheduleRequest, SuiteUserCommonResponse> core, Action onFinished)
     {
-        if (x1 == 0) goto B5;
-        if (x2 == 0) goto B4;
+        if (x1 == 0) goto B9;
+        if (x2 == 0) goto B8;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B8;
         TailJumpIndirect(x3);
 
-    B4:
+    B8:
         return;
 
-    B5:
+    B9:
         UnresolvedCall();
     }
 

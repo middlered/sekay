@@ -47,28 +47,25 @@ class CharacterNode
     {
         if (x0 == 0) goto B12;
         if (x8 == 0) goto B12;
-        // cmp w9, #1
+        // cmp w10, #1
         if (ArmCondition.LT) goto B5;
         // cmp x9, #2
-        if (ArmCondition.HS) goto B6;
-        goto B9;
+        if (ArmCondition.HS) goto B14;
+        goto B16;
 
     B5:
         return Result();
 
-    B6:
+    B14:
 
-    B7:
-        // cmp w16, #0
-        // cmp w17, #0
-        if (ArmCondition.NE) goto B7;
+    B15:
+        if (ArmCondition.NE) goto B15;
         if (x11 == 0) goto B11;
 
-    B9:
+    B16:
 
-    B10:
-        // cmp w10, #0
-        if (ArmCondition.NE) goto B10;
+    B17:
+        if (ArmCondition.NE) goto B17;
 
     B11:
         return Result();
@@ -156,7 +153,7 @@ class CharacterNode
     B8:
         if (x0 == 0) goto B21;
         Core.CharacterModel.UpdateMeshViewCutIn(/* … */);
-        // cmp w23, w8
+        // cmp w24, w8
         if (ArmCondition.LT) goto B8;
 
     B10:
@@ -226,34 +223,31 @@ class CharacterNode
     B2:
         if (x19 == 0) goto B125;
         if (x19 == 0) goto B125;
-        // cmp w8, #1
+        // cmp w9, #1
         if (ArmCondition.LT) goto B7;
         // cmp x8, #2
-        if (ArmCondition.HS) goto B8;
-        goto B11;
+        if (ArmCondition.HS) goto B163;
+        goto B165;
 
     B7:
-        goto B13;
+        goto B167;
 
-    B8:
+    B163:
 
-    B9:
-        // cmp w15, #0
-        // cmp w16, #0
-        if (ArmCondition.NE) goto B9;
-        if (x10 == 0) goto B13;
+    B164:
+        if (ArmCondition.NE) goto B164;
+        if (x10 == 0) goto B167;
 
-    B11:
+    B165:
 
-    B12:
-        // cmp w10, #0
-        if (ArmCondition.NE) goto B12;
+    B166:
+        if (ArmCondition.NE) goto B166;
 
-    B13:
-        if (w8 != 0) goto B15;
+    B167:
+        if ((w8 & (1UL << 0)) != 0) goto B168;
         UnresolvedCall();
 
-    B15:
+    B168:
         if (x8 == 0) goto B125;
         if (x23 == 0) goto B125;
         UnresolvedCall();
@@ -272,76 +266,68 @@ class CharacterNode
 
     B132:
         if (x8 == 0) goto B87;
-        goto B28;
+        goto B171;
 
-    B134:
-        // cmp w28, #0
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        CallIndirect(x9);
-        Core.Setup3DUtility.SetupLightUtility.BindCharacterPartsAmbientLight(/* … */);
-        // cmp w8, #0
-        Core.CharacterModel.UpdateMeshView(/* … */);
-
-    B135:
+    B170:
+        CP.LogUtility.LogError(/* … */);
 
     B26:
 
     B27:
         if (x8 == 0) goto B87;
 
-    B28:
-        // cmp x24, x9
+    B171:
+        // cmp x25, x9
         if (ArmCondition.GE) goto B87;
-        // cmp x24, x9
+        // cmp x25, x9
         if (ArmCondition.GE) goto B87;
         if (x19 == 0) goto B27;
-        if (w8 != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
     B33:
-        if (w8 != 0) goto B137;
+        if (w8 != 0) goto B174;
         UnresolvedCall();
 
-    B137:
+    B174:
         Live.ModelUtility.CreateCharacterModel(/* … */);
         if (x0 == 0) goto B125;
         _ = UnityEngine.Component.gameObject;
         Core.CharacterModel.SetupFormation(/* … */);
-        // cmp x24, x8
+        // cmp x25, x8
         if (ArmCondition.HS) goto B126;
         Core.CharacterModel.SetupHairShadow(/* … */);
         Core.CharacterModel.SetupShadowController(/* … */);
         Core.CharacterModel.CalmDownSpringBone(/* … */);
-        // cmp x24, x8
+        // cmp x25, x8
         if (ArmCondition.HS) goto B126;
         Core.CharacterModel.SetupOriginalSpringParams(/* … */);
         if (w8 == 0) goto B40;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B41;
-        goto B142;
+        goto B178;
 
     B40:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B142;
+        if (w0 == 0) goto B178;
 
     B41:
         if (x0 == 0) goto B125;
         _ = UnityEngine.Component.transform;
-        if (x23 == 0) goto B125;
+        if (x21 == 0) goto B125;
         Core.CharacterShadowController.SetTargetLight(/* … */);
 
-    B142:
-        if (x22 == 0) goto B125;
+    B178:
+        if (x23 == 0) goto B125;
         UnresolvedCall();
         if (x0 == 0) goto B127;
-        // cmp x24, x8
+        // cmp x25, x8
         if (ArmCondition.HS) goto B126;
         UnresolvedCall();
-        // cmp w28, #0
-        // cmp x24, x9
+        // tst w26, #1
+        // cmp x25, x9
         if (ArmCondition.HS) goto B126;
-        // cmp w28, #0
         Live.CharacterNode.GetCharacterKey(/* … */);
         CallIndirect(x9);
         if (x0 == 0) goto B125;
@@ -349,83 +335,82 @@ class CharacterNode
         if ((w0 & (1UL << 0)) != 0) goto B52;
         CallIndirect(x9);
         System.String.Concat(/* … */);
-        if (x22 == 0) goto B125;
+        if (x23 == 0) goto B125;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B157;
+        if ((w0 & (1UL << 0)) == 0) goto B201;
 
     B52:
         CallIndirect(x9);
         if (x0 == 0) goto B125;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B56;
+        if (w0 == 0) goto B185;
         CallIndirect(x9);
         if (x0 == 0) goto B125;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
-    B56:
+    B185:
         CallIndirect(x9);
         System.String.Concat(/* … */);
-        if (x22 == 0) goto B125;
+        if (x23 == 0) goto B125;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B146;
+        if (w0 == 0) goto B188;
         CallIndirect(x9);
         System.String.Concat(/* … */);
-        if (x22 == 0) goto B125;
+        if (x23 == 0) goto B125;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
-    B146:
-        // cmp w28, #0
+    B188:
         CallIndirect(x9);
         Core.Setup3DUtility.TimelineTrackNames.GetMeshOffTrackName(/* … */);
         if (x19 == 0) goto B125;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (w23 == 0) goto B150;
+        if (w21 == 0) goto B192;
         CallIndirect(x9);
-        if (x22 == 0) goto B125;
+        if (x21 == 0) goto B125;
         _ = UnityEngine.Object.name;
         if (x19 == 0) goto B125;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
-    B150:
-        // cmp w28, #0
+    B192:
         CallIndirect(x9);
         Core.Setup3DUtility.TimelineTrackNames.GetReflectionOffTrackName(/* … */);
         if (x19 == 0) goto B125;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallIndirect(x9);
         if (x0 == 0) goto B125;
-        // cmp w28, #0
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallIndirect(x9);
         Core.Setup3DUtility.TimelineTrackNames.GetHeelOffsetOffTrackName(/* … */);
         if (x19 == 0) goto B125;
-        // cmp w28, #0
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallIndirect(x9);
         Core.Setup3DUtility.TimelineTrackNames.GetWaterEyeTrackName(/* … */);
         if (x19 == 0) goto B125;
-        // cmp w28, #0
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallIndirect(x9);
         Core.Setup3DUtility.TimelineTrackNames.GetDrawCameraSelectTrackName(/* … */);
         if (x19 == 0) goto B125;
-        // cmp w28, #0
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallIndirect(x9);
         Core.Setup3DUtility.TimelineTrackNames.GetSpringBoneSlowTrackName(/* … */);
         if (x19 == 0) goto B125;
-        // cmp w28, #0
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallIndirect(x9);
         Core.Setup3DUtility.TimelineTrackNames.GetSpringBoneControlTrackName(/* … */);
-        if (x19 != 0) goto B134;
-        goto B125;
-
-    B157:
-        if (w28 == 0) goto B75;
-        if (w8 == 0) goto B75;
+        if (x19 == 0) goto B125;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        CallIndirect(x9);
+        Core.Setup3DUtility.SetupLightUtility.BindCharacterPartsAmbientLight(/* … */);
         Core.CharacterModel.UpdateMeshView(/* … */);
-        goto B135;
+
+    B200:
+        goto B26;
+
+    B201:
+        if ((w26 & (1UL << 0)) == 0) goto B75;
+        if ((w8 & (1UL << 0)) == 0) goto B75;
+        Core.CharacterModel.UpdateMeshView(/* … */);
+        goto B200;
 
     B75:
         System.String.Concat(/* … */);
@@ -442,12 +427,9 @@ class CharacterNode
         UnresolvedCall();
 
     B80:
-        if (w8 != 0) goto B82;
+        if (w8 != 0) goto B170;
         UnresolvedCall();
-
-    B82:
-        CP.LogUtility.LogError(/* … */);
-        goto B26;
+        goto B170;
 
     B83:
         UnresolvedCall();
@@ -466,64 +448,56 @@ class CharacterNode
         WaterEyePresetLoader.LoadPresetTable(/* … */);
         if (x19 == 0) goto B125;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B95;
+        if (ArmCondition.LT) goto B209;
         goto B91;
 
-    B90:
+    B205:
         CP.GameObjectUtility.ChangeLayer(/* … */);
         // cmp w20, w8
-        if (ArmCondition.GE) goto B161;
+        if (ArmCondition.GE) goto B208;
 
     B91:
         if (x0 == 0) goto B125;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B90;
+        if (w9 != 0) goto B205;
         UnresolvedCall();
-        goto B90;
+        goto B205;
 
-    B161:
+    B208:
 
-    B95:
+    B209:
         UnresolvedCall();
         CallConstructor<Live.Model.MusicVideoCharacterModel>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B101;
-        if (w8 != 0) goto B98;
+        if ((w9 & (1UL << 0)) == 0) goto B212;
+        if ((w8 & (1UL << 0)) != 0) goto B98;
         UnresolvedCall();
 
     B98:
         if (x0 == 0) goto B125;
-        Live.Model.MusicVideoModel.RegisterMainCharacterModel(/* … */);
-        if (w8 != 0) goto B106;
+        Live.Model.MusicVideoModel.RegisterCutInCharacterModel(/* … */);
+        if (w8 != 0) goto B214;
         goto B105;
 
-    B101:
-        if (w8 != 0) goto B103;
+    B212:
+        if ((w8 & (1UL << 0)) != 0) goto B103;
         UnresolvedCall();
 
     B103:
         if (x0 == 0) goto B125;
-        Live.Model.MusicVideoModel.RegisterCutInCharacterModel(/* … */);
-        if (w8 != 0) goto B106;
+        Live.Model.MusicVideoModel.RegisterMainCharacterModel(/* … */);
+        if (w8 != 0) goto B214;
 
     B105:
         UnresolvedCall();
 
-    B106:
-        if (w8 == 0) goto B123;
-        if (w8 == 0) goto B124;
+    B214:
+        if ((w8 & (1UL << 0)) == 0) goto B123;
+        if (w8 == 0) goto B218;
 
-    B108:
+    B215:
         SekaiCharacterReflectionOffSettings.ClearCharacterReflection(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B113;
-        if (w8 != 0) goto B111;
-        UnresolvedCall();
-
-    B111:
-        if (x8 == 0) goto B125;
-        goto B121;
-
-    B113:
-        if (w8 != 0) goto B115;
+        if ((w9 & (1UL << 0)) == 0) goto B219;
+        if ((w8 & (1UL << 0)) != 0) goto B115;
         UnresolvedCall();
 
     B115:
@@ -534,20 +508,28 @@ class CharacterNode
         if (x10 == 0) goto B125;
         // cmp w9, w11
         if (ArmCondition.HS) goto B126;
+        goto B121;
+
+    B123:
+        UnresolvedCall();
+        if (w8 != 0) goto B215;
+
+    B218:
+        UnresolvedCall();
+        goto B215;
+
+    B219:
+        if (w8 != 0) goto B221;
+        UnresolvedCall();
+
+    B221:
+        if (x8 == 0) goto B125;
 
     B121:
         Core.Setup3DUtility.SetupCameraUtility.SetupCameraOffset(/* … */);
         // cmp x9, x8
         if (ArmCondition.NE) goto B128;
         return;
-
-    B123:
-        UnresolvedCall();
-        if (w8 != 0) goto B108;
-
-    B124:
-        UnresolvedCall();
-        goto B108;
 
     B125:
         UnresolvedCall();
@@ -584,7 +566,7 @@ class CharacterNode
         UnresolvedCall();
 
     B2:
-        if (x21 == 0) goto B69;
+        if (x21 == 0) goto B90;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x9 == 0) goto B56;
@@ -602,18 +584,21 @@ class CharacterNode
         // cmp w8, w10
         if (ArmCondition.GE) goto B56;
         // cmp w8, w11
-        if (ArmCondition.HS) goto B70;
+        if (ArmCondition.HS) goto B69;
         if (x11 == 0) goto B7;
         // cmp w8, w10
-        if (ArmCondition.HS) goto B70;
+        if (ArmCondition.HS) goto B69;
         goto B15;
 
-    B14:
+    B72:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+
+    B73:
         // cmp w8, w10
-        if (ArmCondition.HS) goto B70;
+        if (ArmCondition.HS) goto B69;
 
     B15:
-        if (x10 == 0) goto B69;
+        if (x10 == 0) goto B90;
         // cmp w9, w10
         if (ArmCondition.GE) goto B6;
         System.Int32.ToString(/* … */);
@@ -623,97 +608,99 @@ class CharacterNode
         System.String.Concat(/* … */);
         System.String.Concat(/* … */);
         // cmp w8, w9
-        if (ArmCondition.HS) goto B70;
-        if (x8 == 0) goto B69;
+        if (ArmCondition.HS) goto B69;
+        if (x8 == 0) goto B90;
         // cmp w9, w10
-        if (ArmCondition.HS) goto B70;
+        if (ArmCondition.HS) goto B69;
         CallIndirect(x9);
-        if (x0 == 0) goto B69;
+        if (x0 == 0) goto B90;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B24;
+        if ((w0 & (1UL << 0)) != 0) goto B76;
         CallIndirect(x9);
-        if (x0 == 0) goto B69;
+        if (x0 == 0) goto B90;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B73;
 
-    B24:
-        if ((w9 & (1UL << 0)) != 0) goto B30;
-        if (w8 != 0) goto B27;
-        UnresolvedCall();
-
-    B27:
-        if (x8 == 0) goto B69;
-        if (x8 != 0) goto B36;
-        goto B69;
-
-    B30:
-        if (w8 != 0) goto B32;
+    B76:
+        if ((w9 & (1UL << 0)) == 0) goto B80;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
     B32:
-        if (x8 == 0) goto B69;
-        if (x8 == 0) goto B69;
+        if (x8 == 0) goto B90;
+        if (x8 == 0) goto B90;
         // cmp w9, w10
-        if (ArmCondition.HS) goto B70;
-        if (x8 == 0) goto B69;
+        if (ArmCondition.HS) goto B69;
+        if (x8 != 0) goto B36;
+        goto B90;
+
+    B80:
+        if ((w8 & (1UL << 0)) != 0) goto B82;
+        UnresolvedCall();
+
+    B82:
+        if (x8 == 0) goto B90;
+        if (x8 == 0) goto B90;
 
     B36:
-        if (x8 == 0) goto B69;
+        if (x8 == 0) goto B90;
         // cmp w9, w10
-        if (ArmCondition.HS) goto B70;
+        if (ArmCondition.HS) goto B69;
         if (w8 != 0) goto B40;
         UnresolvedCall();
 
     B40:
         Live.ModelUtility.CreateMusicItemModel(/* … */);
-        if (x8 == 0) goto B69;
-        if (x21 == 0) goto B69;
-        if (x0 == 0) goto B69;
+        if (x8 == 0) goto B90;
+        if (x21 == 0) goto B90;
+        if (x0 == 0) goto B90;
         Core.MusicItemModel.Setup(/* … */);
+        Core.MusicItemModel.SetUseNonDefaultShader(/* … */);
         Core.MusicItemModel.set_FormationId(/* … */);
-        if (x21 == 0) goto B69;
+        if (x21 == 0) goto B90;
         UnresolvedCall();
         CallIndirect(x9);
-        if (x0 == 0) goto B69;
+        if (x0 == 0) goto B90;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B50;
         _ = UnityEngine.Component.gameObject;
         CallIndirect(x9);
-        if (x0 == 0) goto B69;
+        if (x0 == 0) goto B90;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallIndirect(x9);
-        if (x0 == 0) goto B69;
+        if (x0 == 0) goto B90;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallIndirect(x9);
-        if (x0 == 0) goto B69;
+        if (x0 == 0) goto B90;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
     B50:
         CallIndirect(x9);
-        if (x0 == 0) goto B69;
+        if (x0 == 0) goto B90;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B73;
         _ = UnityEngine.Component.gameObject;
         CallIndirect(x9);
-        if (x0 == 0) goto B69;
+        if (x0 == 0) goto B90;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallIndirect(x9);
-        if (x0 == 0) goto B69;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        goto B14;
+        if (x0 != 0) goto B72;
+
+    B90:
+        UnresolvedCall();
 
     B55:
         // cmp w8, #0
-        if (ArmCondition.GT) goto B69;
+        if (ArmCondition.GT) goto B90;
 
     B56:
-        if (x21 == 0) goto B69;
+        if (x21 == 0) goto B90;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B60;
         Rendering.SekaiMusicItemSettings.ClearTransparentMusicItem(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B61;
+        if ((w0 & (1UL << 0)) == 0) goto B91;
         goto B68;
 
     B60:
@@ -722,31 +709,28 @@ class CharacterNode
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B68;
 
-    B61:
-        if (x20 == 0) goto B69;
+    B91:
+        if (x19 == 0) goto B90;
         // cmp w8, #1
         if (ArmCondition.LT) goto B68;
         goto B65;
 
-    B64:
+    B92:
         CP.GameObjectUtility.ChangeLayer(/* … */);
-        // cmp w21, w8
+        // cmp w20, w8
         if (ArmCondition.GE) goto B68;
 
     B65:
-        if (x0 == 0) goto B69;
+        if (x0 == 0) goto B90;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B64;
+        if (w9 != 0) goto B92;
         UnresolvedCall();
-        goto B64;
+        goto B92;
 
     B68:
         return;
 
     B69:
-        UnresolvedCall();
-
-    B70:
         UnresolvedCall();
     }
 

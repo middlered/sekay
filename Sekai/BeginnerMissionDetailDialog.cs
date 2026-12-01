@@ -10,10 +10,10 @@ class BeginnerMissionDetailDialog
 
     protected override void OnClickOK()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailJumpIndirect(x2);
     }
 
@@ -71,8 +71,8 @@ class BeginnerMissionDetailDialog
 
     public void SetTransitionV1(BeginnerMissionV1Type type)
     {
-        // Generated implementations: 13, 1756 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 13, 576 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B87;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -105,15 +105,66 @@ class BeginnerMissionDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B87:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BeginnerMissionDetailDialog.<>c__DisplayClass18_0>(/* … */);
         if (x20 == 0) goto B86;
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w22, #0xb
-        if (ArmCondition.HI) goto B81;
-        TailJumpIndirect(x10);
+        // cmp w22, #4
+        if (ArmCondition.LE) goto B105;
+        // cmp w22, #7
+        if (ArmCondition.GT) goto B109;
+        // cmp w22, #5
+        if (ArmCondition.EQ) goto B50;
+        // cmp w22, #6
+        if (ArmCondition.EQ) goto B29;
+        // cmp w22, #7
+        if (ArmCondition.NE) goto B81;
+        if (w8 != 0) goto B95;
+        UnresolvedCall();
+
+    B95:
+        WordingManager.Get(/* … */);
+        if (x22 == 0) goto B86;
+        UI.CustomTextMesh.SetText(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B86;
+        MasterDataManager.GetMasterShopMap(/* … */);
+        if (x0 == 0) goto B126;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        if (w8 != 0) goto B100;
+        UnresolvedCall();
+
+    B100:
+        if (x23 != 0) goto B104;
+        if (w9 != 0) goto B103;
+        UnresolvedCall();
+
+    B103:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B104:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B73;
+
+    B69:
+        UnresolvedCall();
+        goto B72;
+
+    B105:
+        // cmp w22, #1
+        if (ArmCondition.LE) goto B112;
+        // cmp w22, #2
+        if (ArmCondition.EQ) goto B46;
+        // cmp w22, #3
+        if (ArmCondition.EQ) goto B25;
+        // cmp w22, #4
+        if (ArmCondition.NE) goto B81;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -123,6 +174,14 @@ class BeginnerMissionDetailDialog
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
         goto B67;
+
+    B109:
+        // cmp w22, #8
+        if (ArmCondition.EQ) goto B63;
+        // cmp w22, #9
+        if (ArmCondition.EQ) goto B33;
+        // cmp w22, #0xb
+        if (ArmCondition.NE) goto B81;
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
@@ -132,15 +191,11 @@ class BeginnerMissionDetailDialog
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
         goto B67;
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
 
-    B15:
-        WordingManager.Get(/* … */);
-        if (x21 == 0) goto B86;
-        UI.CustomTextMesh.SetText(/* … */);
-        UnresolvedCall();
-        goto B67;
+    B112:
+        if (w22 == 0) goto B21;
+        // cmp w22, #1
+        if (ArmCondition.NE) goto B81;
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
@@ -150,6 +205,8 @@ class BeginnerMissionDetailDialog
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
         goto B67;
+
+    B21:
         if (w8 != 0) goto B23;
         UnresolvedCall();
 
@@ -159,6 +216,8 @@ class BeginnerMissionDetailDialog
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
         goto B67;
+
+    B25:
         if (w8 != 0) goto B27;
         UnresolvedCall();
 
@@ -168,6 +227,8 @@ class BeginnerMissionDetailDialog
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
         goto B67;
+
+    B29:
         if (w8 != 0) goto B31;
         UnresolvedCall();
 
@@ -177,6 +238,8 @@ class BeginnerMissionDetailDialog
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
         goto B67;
+
+    B33:
         if (w8 != 0) goto B35;
         UnresolvedCall();
 
@@ -187,13 +250,13 @@ class BeginnerMissionDetailDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B86;
         MasterDataManager.GetMasterShopMap(/* … */);
-        if (x0 == 0) goto B68;
+        if (x0 == 0) goto B117;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (w8 != 0) goto B40;
         UnresolvedCall();
 
     B40:
-        if (x23 != 0) goto B44;
+        if (x23 != 0) goto B114;
         if (w9 != 0) goto B43;
         UnresolvedCall();
 
@@ -202,12 +265,21 @@ class BeginnerMissionDetailDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B44:
+    B114:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B69;
-        goto B73;
+        if (x8 == 0) goto B118;
+
+    B71:
+        UnresolvedCall();
+
+    B72:
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        goto B81;
+
+    B46:
         if (w8 != 0) goto B48;
         UnresolvedCall();
 
@@ -217,37 +289,19 @@ class BeginnerMissionDetailDialog
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
         goto B67;
-        if (w8 != 0) goto B52;
+
+    B50:
+        if (w8 != 0) goto B115;
         UnresolvedCall();
 
-    B52:
+    B115:
         WordingManager.Get(/* … */);
-        if (x22 == 0) goto B86;
+        if (x21 == 0) goto B86;
         UI.CustomTextMesh.SetText(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B86;
-        MasterDataManager.GetMasterShopMap(/* … */);
-        if (x0 == 0) goto B70;
-        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 != 0) goto B57;
         UnresolvedCall();
+        goto B67;
 
-    B57:
-        if (x23 != 0) goto B61;
-        if (w9 != 0) goto B60;
-        UnresolvedCall();
-
-    B60:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B61:
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        if (x8 != 0) goto B71;
-        goto B73;
+    B63:
         if (w8 != 0) goto B65;
         UnresolvedCall();
 
@@ -261,32 +315,40 @@ class BeginnerMissionDetailDialog
         CallConstructor<System.Action>(/* … */);
         TailCall(Unresolved);
 
-    B68:
+    B117:
         UnresolvedCall();
-        if (x8 == 0) goto B73;
+        if (x8 != 0) goto B71;
 
-    B69:
-        UnresolvedCall();
-        goto B72;
-
-    B70:
-        UnresolvedCall();
-        if (x8 == 0) goto B73;
-
-    B71:
-        UnresolvedCall();
-
-    B72:
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        goto B81;
-
-    B73:
+    B118:
         if (x8 == 0) goto B82;
         if ((w8 & (1UL << 0)) == 0) goto B83;
 
-    B75:
+    B120:
         if (w8 == 0) goto B84;
+
+    B121:
+        if ((w8 & (1UL << 0)) != 0) goto B123;
+
+    B122:
+        UnresolvedCall();
+
+    B123:
+        if (w8 != 0) goto B125;
+        UnresolvedCall();
+
+    B125:
+        goto B128;
+
+    B126:
+        UnresolvedCall();
+        if (x8 != 0) goto B69;
+
+    B73:
+        if (x8 == 0) goto B129;
+        if ((w8 & (1UL << 0)) == 0) goto B130;
+
+    B75:
+        if (w8 == 0) goto B131;
 
     B76:
         if ((w8 & (1UL << 0)) != 0) goto B78;
@@ -295,10 +357,12 @@ class BeginnerMissionDetailDialog
         UnresolvedCall();
 
     B78:
-        if (w8 != 0) goto B80;
+        if (w8 != 0) goto B127;
         UnresolvedCall();
 
-    B80:
+    B127:
+
+    B128:
         CP.LogUtility.LogError(/* … */);
 
     B81:
@@ -306,13 +370,26 @@ class BeginnerMissionDetailDialog
 
     B82:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B75;
+        if ((w8 & (1UL << 0)) != 0) goto B120;
 
     B83:
         UnresolvedCall();
-        if (w8 != 0) goto B76;
+        if (w8 != 0) goto B121;
 
     B84:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B122;
+        goto B123;
+
+    B129:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B75;
+
+    B130:
+        UnresolvedCall();
+        if (w8 != 0) goto B76;
+
+    B131:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B77;
         goto B78;
@@ -323,8 +400,8 @@ class BeginnerMissionDetailDialog
 
     public void SetTransitionV2(BeginnerMissionV2Type type)
     {
-        // Generated implementations: 17, 2540 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 17, 864 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B106;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -365,9 +442,9 @@ class BeginnerMissionDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B106:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BeginnerMissionDetailDialog.<>c__DisplayClass19_0>(/* … */);
         if (x20 == 0) goto B105;
         UnresolvedCall();
         UnresolvedCall();
@@ -392,37 +469,33 @@ class BeginnerMissionDetailDialog
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
         goto B86;
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B107;
         UnresolvedCall();
 
-    B15:
+    B107:
         WordingManager.Get(/* … */);
-        if (x22 == 0) goto B105;
+        if (x21 == 0) goto B105;
         UI.CustomTextMesh.SetText(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B105;
-        MasterDataManager.GetMasterShopMap(/* … */);
-        if (x0 == 0) goto B87;
-        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B68;
         UnresolvedCall();
 
-    B20:
-        if (x23 != 0) goto B24;
-        if (w9 != 0) goto B23;
+    B68:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<ScreenLayerPlayerProfile.BootArgs>(/* … */);
+        if (x21 == 0) goto B105;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B86;
+        if (w8 != 0) goto B111;
         UnresolvedCall();
 
-    B23:
+    B111:
+        WordingManager.Get(/* … */);
+        if (x21 == 0) goto B105;
+        UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B24:
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        if (x8 != 0) goto B88;
-        goto B92;
+        goto B86;
         if (w8 != 0) goto B28;
         UnresolvedCall();
 
@@ -433,26 +506,26 @@ class BeginnerMissionDetailDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B105;
         MasterDataManager.GetMasterShopMap(/* … */);
-        if (x0 == 0) goto B89;
+        if (x0 == 0) goto B87;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 != 0) goto B33;
+        if (w9 != 0) goto B115;
         UnresolvedCall();
 
-    B33:
-        if (x23 != 0) goto B37;
-        if (w9 != 0) goto B36;
+    B115:
+        if (x1 != 0) goto B119;
+        if (w10 != 0) goto B118;
         UnresolvedCall();
 
-    B36:
+    B118:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B37:
+    B119:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B90;
+        if (x8 != 0) goto B88;
         goto B92;
         if (w8 != 0) goto B41;
         UnresolvedCall();
@@ -508,33 +581,37 @@ class BeginnerMissionDetailDialog
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
         goto B86;
-        if (w8 != 0) goto B65;
+        if (w8 != 0) goto B120;
         UnresolvedCall();
 
-    B65:
+    B120:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B105;
+        if (x22 == 0) goto B105;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 != 0) goto B68;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B105;
+        MasterDataManager.GetMasterShopMap(/* … */);
+        if (x0 == 0) goto B89;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        if (w8 != 0) goto B125;
         UnresolvedCall();
 
-    B68:
-        _ = ScreenManager.Instance;
-        UnresolvedCall();
-        CallConstructor<ScreenLayerPlayerProfile.BootArgs>(/* … */);
-        if (x21 == 0) goto B105;
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B86;
-        if (w8 != 0) goto B72;
+    B125:
+        if (x23 != 0) goto B129;
+        if (w9 != 0) goto B128;
         UnresolvedCall();
 
-    B72:
-        WordingManager.Get(/* … */);
-        if (x21 == 0) goto B105;
-        UI.CustomTextMesh.SetText(/* … */);
+    B128:
         UnresolvedCall();
-        goto B86;
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B129:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        if (x8 != 0) goto B90;
+        goto B92;
         if (w8 != 0) goto B76;
         UnresolvedCall();
 
@@ -628,7 +705,7 @@ class BeginnerMissionDetailDialog
 
     public void Setup(BeginnerMissionCell.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -636,9 +713,9 @@ class BeginnerMissionDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
         UnresolvedCall();
-        if (x26 == 0) goto B33;
+        if (x27 == 0) goto B33;
         if (x0 == 0) goto B33;
         // cmp w8, w23
         // cmp w8, #0
@@ -652,19 +729,20 @@ class BeginnerMissionDetailDialog
         UI.CustomTextMesh.SetText(/* … */);
         if (x24 == 0) goto B33;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B26;
-        goto B11;
+        if (ArmCondition.LT) goto B44;
+        goto B39;
 
-    B9:
-        UI.CustomTextMesh.SetText(/* … */);
+    B37:
+
+    B38:
 
     B10:
         // cmp w25, w8
-        if (ArmCondition.GE) goto B26;
+        if (ArmCondition.GE) goto B44;
 
-    B11:
+    B39:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x20 == 0) goto B33;
+        if (x22 == 0) goto B33;
         if (x0 == 0) goto B33;
         MasterDataManager.GetMasterResourceBox(/* … */);
         if (x0 == 0) goto B10;
@@ -672,9 +750,9 @@ class BeginnerMissionDetailDialog
         if (w0 == 0) goto B10;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B23;
-        if (x20 == 0) goto B33;
+        if (x26 == 0) goto B33;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B10;
+        if (ArmCondition.LT) goto B38;
 
     B19:
         UnresolvedCall();
@@ -685,18 +763,19 @@ class BeginnerMissionDetailDialog
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
         if (x23 == 0) goto B33;
         UI.CustomTextMesh.SetText(/* … */);
-        // cmp x26, x8
+        // cmp x27, x8
         if (ArmCondition.LT) goto B19;
-        goto B10;
+        goto B37;
 
     B23:
         if (x0 == 0) goto B33;
         _ = UnityEngine.GameObject.transform;
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
-        if (x0 != 0) goto B9;
-        goto B33;
+        if (x0 == 0) goto B33;
+        UI.CustomTextMesh.SetText(/* … */);
+        goto B10;
 
-    B26:
+    B44:
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.EQ) goto B29;

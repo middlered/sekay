@@ -10,7 +10,7 @@ class ChallengeLiveStageGauge
 
     public IEnumerator AddCountUp(int getPoint, float duration, CancellationToken token)
     {
-        // Generated implementations: 6, 616 bytes total.
+        // Generated implementations: 6, 600 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -32,10 +32,10 @@ class ChallengeLiveStageGauge
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_deltaTime x1
         // Generated implementations: 2, 1016 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -79,33 +79,33 @@ class ChallengeLiveStageGauge
         if (x0 == 0) goto B27;
         MasterDataManager.GetMasterChallengeLiveStageEx(/* … */);
         if (x0 == 0) goto B27;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B30;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B31;
         if (ArmCondition.NE) goto B8;
-        goto B17;
+        goto B30;
 
     B11:
         if (x0 == 0) goto B27;
         MasterDataManager.GetMasterChallengeLiveStage(/* … */);
         if (x0 == 0) goto B27;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B30;
 
     B15:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B31;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B30:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B20;
         goto B27;
 
-    B19:
-        CallIndirect(x8);
+    B31:
+        CallIndirect(x9);
         if (x0 == 0) goto B27;
 
     B20:
@@ -134,19 +134,19 @@ class ChallengeLiveStageGauge
 
     public bool get_VisibleRestTextMesh()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsGaugeExp.get_VisibleRestTextMesh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_VisibleRestTextMesh(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsGaugeExp.set_VisibleRestTextMesh);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

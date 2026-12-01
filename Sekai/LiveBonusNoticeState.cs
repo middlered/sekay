@@ -66,14 +66,11 @@ class LiveBonusNoticeState
 
     private UniTask AnimationAsync(CancellationToken cancelToken, string message)
     {
-        // Async MoveNext: 3980 bytes, 290 blocks, 125 conditional branches.
+        // Async MoveNext: 4040 bytes, 283 blocks, 116 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
-        // Async call: Sekai.InsertNoticeRoot.PlayInAnime x1
-        // Async call: Sekai.InsertNoticeRoot.PlayOutAnime x1
         // Async call: Sekai.InsertNoticeRoot.Refresh x1
-        // Async call: Sekai.LiveBonusNoticeCell.Refresh x1
         // Async call: Sekai.ScreenLayerInsertNoti.GotoNextState x1
         // Async call: Sekai.ScreenLayerInsertNoti.RegisterWaitTimeSecAsync x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
@@ -83,11 +80,11 @@ class LiveBonusNoticeState
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 3992 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4052 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -127,7 +124,9 @@ class LiveBonusNoticeState
         if (x22 == 0) goto B20;
         UnresolvedCall();
         if (x8 != 0) goto B6;
-        goto B20;
+
+    B20:
+        UnresolvedCall();
 
     B11:
         if (x22 == 0) goto B20;
@@ -147,9 +146,6 @@ class LiveBonusNoticeState
 
     B19:
         return;
-
-    B20:
-        UnresolvedCall();
     }
 
     public override void OnExit()

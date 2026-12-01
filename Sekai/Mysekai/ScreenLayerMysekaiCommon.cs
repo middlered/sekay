@@ -10,10 +10,10 @@ class ScreenLayerMysekaiCommon
 
     public void EnableGestureLayer(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.GestureLayer.EnableGesture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -79,16 +79,16 @@ class ScreenLayerMysekaiCommon
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         Mysekai.EventDispatcher.Register(/* … */);
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
@@ -108,16 +108,16 @@ class ScreenLayerMysekaiCommon
 
     protected override void OnExited()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B4:
@@ -156,10 +156,8 @@ class ScreenLayerMysekaiCommon
 
     B6:
         if (x0 == 0) goto B9;
-        // cmp w8, #0
         UnityEngine.CanvasGroup.set_ignoreParentGroups(/* … */);
         if (x0 == 0) goto B9;
-        // cmp w8, #0
         TailCall(UnityEngine.CanvasGroup.set_ignoreParentGroups);
 
     B9:
@@ -173,10 +171,10 @@ class ScreenLayerMysekaiCommon
 
     public void SetClickDetectorActive(bool isActive)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -192,10 +190,10 @@ class ScreenLayerMysekaiCommon
 
     public float get_LongTouchThreshold()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

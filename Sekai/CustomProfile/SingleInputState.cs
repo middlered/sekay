@@ -11,25 +11,42 @@ class SingleInputState
 
     private void ExecuteCommandByCurrentControlType(EditCommandType commandType)
     {
-        // cmp w8, #0xa
-        if (ArmCondition.HI) goto B8;
-        TailJumpIndirect(x10);
-        if (x0 == 0) goto B15;
-        TailCall(Sekai.CustomProfile.EditContentState.ExecuteEditCommandBy);
-        if (x0 == 0) goto B15;
-        TailCall(Sekai.CustomProfile.EditContentState.ExecuteEditCommandBy);
+        // cmp w1, #2
+        if (ArmCondition.LE) goto B22;
+        // cmp w1, #3
+        if (ArmCondition.EQ) goto B4;
+        // cmp w1, #0xa
+        if (ArmCondition.EQ) goto B24;
+        // cmp w1, #0xb
+        if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B15;
         TailCall(Sekai.CustomProfile.EditContentState.ExecuteEditCommandBy);
 
-    B8:
-        return;
+    B22:
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B13;
+        // cmp w1, #2
+        if (ArmCondition.NE) goto B8;
+        if (x0 == 0) goto B15;
+        TailCall(Sekai.CustomProfile.EditContentState.ExecuteEditCommandBy);
+
+    B4:
+        if (x0 == 0) goto B15;
+        TailCall(Sekai.CustomProfile.EditContentState.ExecuteEditCommandBy);
+
+    B24:
         if (x0 == 0) goto B15;
         CustomProfile.EditContentState.ExecuteEditCommandBy(/* … */);
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         TailCall(Sekai.CustomProfile.ScreenLayerCustomProfileCardEditor.ChangeStateTo);
+
+    B13:
         if (x0 == 0) goto B15;
         TailCall(Sekai.CustomProfile.EditContentState.ExecuteEditCommandBy);
+
+    B8:
+        return;
 
     B15:
         UnresolvedCall();
@@ -185,9 +202,11 @@ class SingleInputState
     B25:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B59;
-        if (w8 == 0) goto B59;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B59;
         if (x0 == 0) goto B111;
-        if (w8 == 0) goto B59;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B59;
         CustomProfile.EditContentState.GetPressMenuTagFingerSet(/* … */);
         if (x0 == 0) goto B111;
         // cmp w8, #0
@@ -266,7 +285,8 @@ class SingleInputState
     B68:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B93;
-        if (w8 == 0) goto B93;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B93;
         if (x0 == 0) goto B111;
         CustomProfile.EditContentState.GetPressMenuTagFingerSet(/* … */);
         if (x0 == 0) goto B111;
@@ -319,12 +339,12 @@ class SingleInputState
     B99:
         if (x8 == 0) goto B111;
         if (x8 == 0) goto B111;
-        if (w8 == 0) goto B104;
+        if (w9 == 0) goto B119;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B105;
         goto B110;
 
-    B104:
+    B119:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B110;
@@ -349,30 +369,47 @@ class SingleInputState
 
     private void OnUpdateByControlUI(ref Touch touch)
     {
+        // cmp w8, #2
+        if (ArmCondition.LE) goto B26;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B29;
         // cmp w8, #0xa
-        if (ArmCondition.HI) goto B16;
-        TailJumpIndirect(x10);
-        CustomProfile.SingleInputState.UpdateMove(/* … */);
-        if (x8 == 0) goto B17;
-        TailCall(Sekai.CustomProfile.EditContentState.UpdateScreenEditParametersIfActive);
-        TailCall(Sekai.CustomProfile.SingleInputState.UpdateScale);
-        TailCall(Sekai.CustomProfile.SingleInputState.UpdateRotation);
-        if (x8 == 0) goto B17;
-        if (x8 == 0) goto B17;
-        if (x0 == 0) goto B17;
-        CustomProfile.FrameViewController.IsDownDestory(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B15;
-        goto B16;
+        if (ArmCondition.EQ) goto B30;
+        // cmp w8, #0xb
+        if (ArmCondition.NE) goto B16;
         if (x8 == 0) goto B17;
         if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
         CustomProfile.FrameViewController.IsDownDuplicate(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B16;
-
-    B15:
+        if ((w0 & (1UL << 0)) == 0) goto B34;
 
     B16:
         return;
+
+    B26:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B2;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B16;
+        TailCall(Sekai.CustomProfile.SingleInputState.UpdateScale);
+
+    B29:
+        TailCall(Sekai.CustomProfile.SingleInputState.UpdateRotation);
+
+    B30:
+        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B17;
+        if (x0 == 0) goto B17;
+        CustomProfile.FrameViewController.IsDownDestory(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B16;
+
+    B34:
+        return;
+
+    B2:
+        CustomProfile.SingleInputState.UpdateMove(/* … */);
+        if (x8 == 0) goto B17;
+        TailCall(Sekai.CustomProfile.EditContentState.UpdateScreenEditParametersIfActive);
 
     B17:
         UnresolvedCall();
@@ -566,13 +603,13 @@ class SingleInputState
         if (ArmCondition.LT) goto B17;
 
     B19:
-        goto B22;
+        goto B32;
 
     B20:
         // cmp w22, w8
         if (ArmCondition.HS) goto B27;
 
-    B22:
+    B32:
         _ = UnityEngine.Touch.position;
         if (x20 == 0) goto B26;
         CustomProfile.EditContentState.ScreenPointToLocalPointInContent(/* … */);

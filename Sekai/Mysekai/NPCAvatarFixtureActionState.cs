@@ -30,10 +30,10 @@ class NPCAvatarFixtureActionState
 
     private void DisposeCancellationToken()
     {
-        if (x0 == 0) goto B2;
+        if (x8 == 0) goto B5;
         System.Threading.CancellationTokenSource.Dispose(/* … */);
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 
@@ -58,10 +58,10 @@ class NPCAvatarFixtureActionState
         UnresolvedCall();
         Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B5:
+    B15:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -101,7 +101,7 @@ class NPCAvatarFixtureActionState
 
     private UniTask ShowTimelineAsync()
     {
-        // Async MoveNext: 3988 bytes, 292 blocks, 100 conditional branches.
+        // Async MoveNext: 3948 bytes, 290 blocks, 98 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -123,11 +123,11 @@ class NPCAvatarFixtureActionState
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>.get_Value x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
-        // Generated implementations: 5, 4208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 4160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -146,10 +146,10 @@ class NPCAvatarFixtureActionState
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: UnityEngine.Time.get_deltaTime x1
         // Generated implementations: 2, 712 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

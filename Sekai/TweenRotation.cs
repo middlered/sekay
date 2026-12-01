@@ -28,35 +28,35 @@ class TweenRotation
         CallIndirect(x8);
         if (x19 == 0) goto B15;
 
-    B9:
-        if (x9 == 0) goto B13;
+    B18:
+        if (x9 == 0) goto B19;
 
     B11:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B11;
 
-    B13:
+    B19:
         UnresolvedCall();
-        goto B17;
+        goto B20;
 
     B14:
         CallIndirect(x8);
-        if (x19 != 0) goto B9;
+        if (x19 != 0) goto B18;
 
     B15:
         UnresolvedCall();
 
     B16:
 
-    B17:
+    B20:
         TailJumpIndirect(x2);
     }
 
     public override void PlayCore(TweenBase.PlayDirection playDirection)
     {
         // Generated implementations: 2, 392 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -64,10 +64,9 @@ class TweenRotation
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         // cmp w20, #0
-        // cmp w20, #0
-        if (x20 == 0) goto B12;
+        if (x20 == 0) goto B10;
         if (x9 == 0) goto B7;
 
     B5:
@@ -87,15 +86,15 @@ class TweenRotation
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOSetter<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B11:
+    B15:
         DG.Tweening.DOTween.To(/* … */);
         UnresolvedCall();
         TailCall(Sekai.TweenBase.SetTweenOptionCommon);
 
-    B12:
+    B10:
         UnresolvedCall();
     }
 

@@ -91,10 +91,10 @@ class CustomFixtureBuilderBase
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -122,15 +122,13 @@ class CustomFixtureBuilderBase
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         System.Array.FindIndex<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 31)) != 0) goto B8;
+        if ((w0 & (1UL << 31)) != 0) goto B9;
         if (x20 == 0) goto B10;
         // cmp w0, w8
         if (ArmCondition.HS) goto B11;
         if (x0 == 0) goto B10;
         UnityEngine.Material.set_mainTexture(/* … */);
-        goto B9;
-
-    B8:
+        return Result();
 
     B9:
         return Result();

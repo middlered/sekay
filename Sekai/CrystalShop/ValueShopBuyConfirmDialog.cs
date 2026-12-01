@@ -27,7 +27,6 @@ class ValueShopBuyConfirmDialog
     B7:
         // cmp w23, w28
         if (ArmCondition.GT) goto B11;
-        // cmp w8, #0
         System.String.Substring(/* … */);
         if (x24 == 0) goto B14;
         TMPro.TMP_Text.GetPreferredValues(/* … */);
@@ -138,21 +137,21 @@ class ValueShopBuyConfirmDialog
         if (ArmCondition.EQ) goto B8;
         // cmp w8, #1
         if (ArmCondition.NE) goto B22;
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B26;
 
     B8:
         if (x0 == 0) goto B24;
-
-    B9:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B24;
+
+    B10:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B24;
         TailCall(Sekai.UIPartsBalloon.set_Enable);
 
-    B12:
-        if (x8 == 0) goto B23;
-        if (x0 == 0) goto B24;
+    B26:
+        if (x9 == 0) goto B30;
+        if (x8 == 0) goto B24;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B24;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -161,13 +160,13 @@ class ValueShopBuyConfirmDialog
 
     B17:
         WordingManager.Get(/* … */);
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B19:
+    B29:
         System.DateTime.ToString(/* … */);
         System.String.Format(/* … */);
-        if (x21 == 0) goto B24;
+        if (x20 == 0) goto B24;
         UIPartsBalloon.set_Message(/* … */);
         if (x0 == 0) goto B24;
         UIPartsBalloon.set_Enable(/* … */);
@@ -175,8 +174,10 @@ class ValueShopBuyConfirmDialog
     B22:
         return;
 
-    B23:
-        if (x0 != 0) goto B9;
+    B30:
+        if (x8 == 0) goto B24;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 != 0) goto B10;
 
     B24:
         UnresolvedCall();
@@ -245,22 +246,22 @@ class ValueShopBuyConfirmDialog
         UI.CustomTextMesh.SetActive(/* … */);
         if (x0 == 0) goto B61;
         _ = UnityEngine.RectTransform.sizeDelta;
-        if (w21 == 0) goto B11;
+        if (w21 == 0) goto B80;
         if (x0 == 0) goto B61;
         TMPro.TMP_Text.set_fontSizeMax(/* … */);
         CrystalShop.ValueShopBuyConfirmDialog.FormatAnnotationText(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         if (x0 == 0) goto B61;
         TMPro.TMP_Text.set_fontSizeMax(/* … */);
 
     B9:
         if (x0 == 0) goto B61;
         UI.CustomTextMesh.SetText(/* … */);
-        goto B12;
+        goto B81;
 
-    B11:
+    B80:
 
-    B12:
+    B81:
         if (x0 == 0) goto B61;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x0 == 0) goto B61;

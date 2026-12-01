@@ -37,12 +37,12 @@ class HarvestUtility
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -162,12 +162,12 @@ class HarvestUtility
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B45:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -302,10 +302,10 @@ class HarvestUtility
         // Async call: UnityEngine.Random.Range x2
         // Async call: UnityEngine.Transform.get_position x1
         // Generated implementations: 2, 2268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -316,7 +316,7 @@ class HarvestUtility
 
     private static UniTask<MysekaiAreaDropItemView> CreateDropItemObject(MysekaiUniqueID uid, GameObject createObject, Vector3 searchPosition, MysekaiMaterialRarityType rarityType, bool isScatter, Vector3 targetObjectPosition, Transform siteTransform, int siteId)
     {
-        // Async MoveNext: 1952 bytes, 117 blocks, 47 conditional branches.
+        // Async MoveNext: 1904 bytes, 114 blocks, 44 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.LogUtility.LogError x2
         // Async call: Sekai.Mysekai.HarvestUtility.GetNavMeshPosition x1
@@ -328,17 +328,17 @@ class HarvestUtility
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Object.get_name x1
         // Async call: UnityEngine.Transform.set_localPosition x1
-        // Generated implementations: 2, 2044 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1996 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -351,25 +351,25 @@ class HarvestUtility
 
     public static void CreateUnclaimedDropItems(List<UserMysekaiSiteHarvestResourceDrop> targetResourceDrops, int objectHp, Vector3 objectPosition, Transform siteTransform, int siteId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B17;
+    B27:
+        if (x0 == 0) goto B17;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -398,21 +398,21 @@ class HarvestUtility
 
     B17:
         UnresolvedCall();
-        goto B21;
-        goto B21;
-        goto B21;
-        goto B21;
+        goto B30;
+        goto B30;
+        goto B30;
+        goto B30;
 
-    B21:
+    B30:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();
 
-    B24:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -420,7 +420,7 @@ class HarvestUtility
 
     public static UniTask DestroySiteAllHarvestFixtures()
     {
-        // Async MoveNext: 1352 bytes, 84 blocks, 35 conditional branches.
+        // Async MoveNext: 1320 bytes, 81 blocks, 32 conditional branches.
         // Async call: Sekai.Mysekai.HarvestObjectDataManager.RemoveAllDropItem x1
         // Async call: Sekai.Mysekai.HarvestObjectDataManager.RemoveAllHarvestObjectPresenter x1
         // Async call: Sekai.Mysekai.HarvestObjectDataManager.get_Instance x2
@@ -429,11 +429,11 @@ class HarvestUtility
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1364 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1332 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -499,15 +499,13 @@ class HarvestUtility
         if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B8:
-        if (w8 == 0) goto B19;
+        if (w8 == 0) goto B24;
 
-    B9:
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-
-    B10:
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B11:
+    B23:
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -530,12 +528,11 @@ class HarvestUtility
 
     B18:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B22;
 
-    B19:
+    B24:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B22;
 
     B21:
         UnresolvedCall();
@@ -543,7 +540,7 @@ class HarvestUtility
 
     public static int GetBoostStaminaStockCount(int boostStamina)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -583,7 +580,7 @@ class HarvestUtility
 
     public static UserEvent GetCurrentEventPoint()
     {
-        // Generated implementations: 1, 236 bytes total.
+        // Generated implementations: 1, 232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -614,7 +611,7 @@ class HarvestUtility
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
@@ -622,7 +619,7 @@ class HarvestUtility
     B14:
         return Result();
 
-    B15:
+    B19:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -652,7 +649,10 @@ class HarvestUtility
         // cmp w20, #0x2c
         if (ArmCondition.HI) goto B9;
         // tst x9, x10
-        if (ArmCondition.NE) goto B18;
+        if (ArmCondition.EQ) goto B4;
+        return Result();
+
+    B4:
         // cmp x8, #0x29
         if (ArmCondition.NE) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -660,8 +660,8 @@ class HarvestUtility
         MasterDataManager.GetMasterMysekaiMaterial(/* … */);
         if (x0 == 0) goto B22;
         // cmp w8, #2
-        if (ArmCondition.HS) goto B24;
-        goto B18;
+        if (ArmCondition.HS) goto B31;
+        return Result();
 
     B9:
         UnresolvedCall();
@@ -682,13 +682,11 @@ class HarvestUtility
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B17:
+    B30:
         CP.LogUtility.LogError(/* … */);
-
-    B18:
         return Result();
 
     B19:
@@ -707,9 +705,9 @@ class HarvestUtility
         if (x8 != 0) goto B11;
         goto B10;
 
-    B24:
+    B31:
         // cmp w8, #6
-        goto B18;
+        return Result();
 
     B25:
         UnresolvedCall();
@@ -717,7 +715,7 @@ class HarvestUtility
 
     public static GameObject GetDropItemPrefab(ResourceType resourceType, int resourceId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -747,13 +745,45 @@ class HarvestUtility
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B79;
-        // cmp w8, #0x2a
-        if (ArmCondition.HI) goto B24;
-        TailJumpIndirect(x10);
+        // cmp w20, #0x28
+        if (ArmCondition.GT) goto B92;
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B5;
+        // cmp w20, #0x27
+        if (ArmCondition.EQ) goto B34;
+        // cmp w20, #0x28
+        if (ArmCondition.NE) goto B24;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B79;
+        MasterDataManager.GetMysekaiBlueprint(/* … */);
+        if (x0 != 0) goto B47;
+        goto B105;
+
+    B92:
+        // cmp w20, #0x2c
+        if (ArmCondition.EQ) goto B19;
+        // cmp w20, #0x2a
+        if (ArmCondition.EQ) goto B39;
+        // cmp w20, #0x29
+        if (ArmCondition.NE) goto B24;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B79;
+        MasterDataManager.GetMasterMysekaiMaterial(/* … */);
+        if (x0 == 0) goto B104;
+        if (w9 != 0) goto B98;
+        UnresolvedCall();
+
+    B98:
+        AssetBundleNames.GetHatrvestObjectBundleName(/* … */);
+        CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B114;
+        goto B115;
+
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B79;
         MasterDataManager.GetMasterMaterial(/* … */);
-        if (x0 == 0) goto B57;
+        if (x0 == 0) goto B56;
         _ = MasterMaterial.MaterialType;
         // cmp w0, #0xb
         if (ArmCondition.NE) goto B36;
@@ -769,28 +799,25 @@ class HarvestUtility
 
     B12:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B100;
         UnresolvedCall();
 
-    B14:
+    B100:
         AssetBundleNames.GetHatrvestObjectBundleName(/* … */);
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B33;
-        goto B70;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B79;
-        MasterDataManager.GetMysekaiBlueprint(/* … */);
-        if (x0 != 0) goto B47;
-        goto B61;
+        if ((w0 & (1UL << 0)) == 0) goto B114;
+        goto B115;
+
+    B19:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B79;
         MasterDataManager.GetMasterMysekaiMusicRecord(/* … */);
-        if (x0 == 0) goto B56;
+        if (x0 == 0) goto B57;
         if (w8 != 0) goto B23;
         UnresolvedCall();
 
     B23:
-        goto B50;
+        goto B103;
 
     B24:
         UnresolvedCall();
@@ -808,39 +835,27 @@ class HarvestUtility
         UnresolvedCall();
 
     B29:
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B102;
         UnresolvedCall();
 
-    B31:
+    B102:
         CP.LogUtility.LogError(/* … */);
-
-    B32:
-
-    B33:
         return Result();
+
+    B34:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B79;
         MasterDataManager.GetMasterFixture(/* … */);
-        if (x0 == 0) goto B58;
+        if (x0 == 0) goto B59;
 
     B36:
         if (w8 != 0) goto B38;
         UnresolvedCall();
 
     B38:
-        goto B50;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B79;
-        MasterDataManager.GetMasterMysekaiMaterial(/* … */);
-        if (x0 == 0) goto B59;
-        if (w8 != 0) goto B43;
-        UnresolvedCall();
+        goto B103;
 
-    B43:
-        AssetBundleNames.GetHatrvestObjectBundleName(/* … */);
-        CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B33;
-        goto B70;
+    B39:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B79;
         MasterDataManager.GetMysekaiItem(/* … */);
@@ -852,11 +867,11 @@ class HarvestUtility
 
     B49:
 
-    B50:
+    B103:
         AssetBundleNames.GetHatrvestObjectBundleName(/* … */);
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B33;
-        goto B70;
+        if ((w0 & (1UL << 0)) == 0) goto B114;
+        goto B115;
 
     B52:
         UnresolvedCall();
@@ -877,8 +892,30 @@ class HarvestUtility
     B57:
         goto B61;
 
+    B104:
+
+    B105:
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B119;
+        if ((w8 & (1UL << 0)) == 0) goto B74;
+
+    B107:
+        if (w8 == 0) goto B75;
+
+    B108:
+        if ((w8 & (1UL << 0)) != 0) goto B110;
+
+    B109:
+        UnresolvedCall();
+
+    B110:
+        if (w8 != 0) goto B58;
+        UnresolvedCall();
+
     B58:
-        goto B61;
+        goto B113;
 
     B59:
         goto B61;
@@ -895,8 +932,8 @@ class HarvestUtility
         UnresolvedCall();
 
     B63:
-        if ((w8 & (1UL << 0)) == 0) goto B74;
-        if (w8 == 0) goto B75;
+        if ((w8 & (1UL << 0)) == 0) goto B116;
+        if (w8 == 0) goto B117;
 
     B65:
         if ((w8 & (1UL << 0)) != 0) goto B67;
@@ -905,17 +942,24 @@ class HarvestUtility
         UnresolvedCall();
 
     B67:
-        if (w8 != 0) goto B69;
+        if (w8 != 0) goto B112;
         UnresolvedCall();
 
-    B69:
+    B112:
+
+    B113:
         CP.LogUtility.LogError(/* … */);
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w0 & (1UL << 0)) != 0) goto B115;
 
-    B70:
+    B114:
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w0 & (1UL << 0)) == 0) goto B71;
+
+    B115:
+        return Result();
+
+    B71:
         System.String.Concat(/* … */);
         if (w8 != 0) goto B73;
         UnresolvedCall();
@@ -926,14 +970,27 @@ class HarvestUtility
         // cmp w0, #0
         return Result();
 
-    B74:
+    B116:
         UnresolvedCall();
         if (w8 != 0) goto B65;
 
-    B75:
+    B117:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B66;
         goto B67;
+
+    B119:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B107;
+
+    B74:
+        UnresolvedCall();
+        if (w8 != 0) goto B108;
+
+    B75:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B109;
+        goto B110;
 
     B77:
         UnresolvedCall();
@@ -954,7 +1011,7 @@ class HarvestUtility
         UnresolvedCall();
         if (w0 == 0) goto B84;
         UnresolvedCall();
-        goto B32;
+        return Result();
 
     B84:
         UnresolvedCall();
@@ -981,7 +1038,10 @@ class HarvestUtility
         // cmp w20, #0x2c
         if (ArmCondition.HI) goto B9;
         // tst x9, x10
-        if (ArmCondition.NE) goto B18;
+        if (ArmCondition.EQ) goto B4;
+        return Result();
+
+    B4:
         // cmp x8, #0x29
         if (ArmCondition.NE) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -989,8 +1049,8 @@ class HarvestUtility
         MasterDataManager.GetMasterMysekaiMaterial(/* … */);
         if (x0 == 0) goto B22;
         // cmp w8, #2
-        if (ArmCondition.HS) goto B24;
-        goto B18;
+        if (ArmCondition.HS) goto B31;
+        return Result();
 
     B9:
         UnresolvedCall();
@@ -1011,13 +1071,11 @@ class HarvestUtility
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B17:
+    B30:
         CP.LogUtility.LogError(/* … */);
-
-    B18:
         return Result();
 
     B19:
@@ -1036,9 +1094,9 @@ class HarvestUtility
         if (x8 != 0) goto B11;
         goto B10;
 
-    B24:
+    B31:
         // cmp w8, #6
-        goto B18;
+        return Result();
 
     B25:
         UnresolvedCall();
@@ -1124,7 +1182,7 @@ class HarvestUtility
 
     public static MysekaiMaterialRarityType GetDropRarityType(ResourceType resourceType, int resourceId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1133,13 +1191,13 @@ class HarvestUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #0x2c
+    B28:
+        // cmp w0, #0x2c
         if (ArmCondition.HI) goto B10;
         // tst x9, x10
-        if (ArmCondition.NE) goto B19;
+        if (ArmCondition.NE) goto B9;
         // cmp x8, #2
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B29;
         // cmp x8, #0x29
         if (ArmCondition.NE) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1147,7 +1205,7 @@ class HarvestUtility
         MasterDataManager.GetMasterMysekaiMaterial(/* … */);
         if (x0 == 0) goto B23;
 
-    B9:
+    B29:
         return Result();
 
     B10:
@@ -1175,7 +1233,7 @@ class HarvestUtility
     B18:
         CP.LogUtility.LogError(/* … */);
 
-    B19:
+    B9:
         return Result();
 
     B20:
@@ -1200,22 +1258,22 @@ class HarvestUtility
 
     public static float GetHarvestActionTime(ToolDataModel toolDataModel, MysekaiSiteHarvestFixtureType fixtureType, HarvestToolState harvestToolState = (HarvestToolState)3)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B7;
-        // cmp w19, #1
-        if (ArmCondition.NE) goto B7;
+    B23:
+        if (x19 == 0) goto B25;
+        // cmp w2, #1
+        if (ArmCondition.NE) goto B25;
         if (x8 == 0) goto B20;
         // fcmp s0, #0.0
         if (ArmCondition.LS) goto B8;
         return Result();
 
-    B7:
+    B25:
         Mysekai.HarvestUtility.GetHarvestAnimationName(/* … */);
         TailCall(Sekai.Mysekai.HarvestUtility.GetAnimationClipLength);
 
@@ -1261,7 +1319,7 @@ class HarvestUtility
 
     public static string GetHarvestAnimationName(MysekaiSiteHarvestFixtureType mysekaiSiteHarvestFixtureType, ToolDataModel toolDataModel, HarvestToolState harvestToolState = (HarvestToolState)3)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1278,36 +1336,89 @@ class HarvestUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
+        // cmp w21, #1
+        if (ArmCondition.GT) goto B27;
+        if (w21 == 0) goto B6;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B9;
+        goto B8;
+
+    B27:
+        // cmp w21, #2
+        if (ArmCondition.EQ) goto B7;
         // cmp w21, #3
-        if (ArmCondition.HI) goto B9;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B9;
         goto B8;
+
+    B6:
         goto B8;
-        goto B8;
+
+    B7:
 
     B8:
 
     B9:
-        if (x20 == 0) goto B12;
+        if (x20 == 0) goto B29;
         if (x8 == 0) goto B23;
         // cmp w12, #1
         System.Int32.ToString(/* … */);
 
-    B12:
-        // cmp w19, #9
-        if (ArmCondition.HI) goto B16;
-        TailJumpIndirect(x10);
-        TailCall(System.String.Concat);
-        return Result();
+    B29:
+        // cmp w19, #4
+        if (ArmCondition.GT) goto B35;
+        // cmp w19, #1
+        if (ArmCondition.LE) goto B40;
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B46;
+        // cmp w19, #3
+        if (ArmCondition.EQ) goto B34;
+        // cmp w19, #4
+        if (ArmCondition.NE) goto B50;
 
-    B16:
-        return Result();
-        return Result();
-        return Result();
-        return Result();
-        return Result();
-        return Result();
+    B34:
+        goto B49;
+
+    B35:
+        // cmp w19, #6
+        if (ArmCondition.LE) goto B42;
+        // cmp w19, #7
+        if (ArmCondition.EQ) goto B47;
+        // cmp w19, #8
+        if (ArmCondition.EQ) goto B48;
+        // cmp w19, #9
+        if (ArmCondition.NE) goto B50;
+        goto B49;
+
+    B40:
+        if (w19 == 0) goto B14;
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B50;
+
+    B14:
+        TailCall(System.String.Concat);
+
+    B42:
+        // cmp w19, #5
+        if (ArmCondition.EQ) goto B45;
+        // cmp w19, #6
+        if (ArmCondition.NE) goto B50;
+        goto B49;
+
+    B45:
+        goto B49;
+
+    B46:
+        goto B49;
+
+    B47:
+        goto B49;
+
+    B48:
+
+    B49:
+
+    B50:
         return Result();
 
     B23:
@@ -1436,7 +1547,7 @@ class HarvestUtility
 
     public static int GetLatestReleaseSiteId(int mysekaiRank)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1450,54 +1561,33 @@ class HarvestUtility
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B77;
         MasterDataManager.GetMasterMysekaiRankReleases(/* … */);
-        if (w8 == 0) goto B11;
-        if (x20 == 0) goto B12;
+        if (w8 == 0) goto B74;
+        if (x19 == 0) goto B75;
 
     B5:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B77;
 
-    B6:
-        if (x9 == 0) goto B10;
+    B72:
+        if (x9 == 0) goto B73;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B78;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B73:
         UnresolvedCall();
-        goto B17;
-
-    B11:
-        UnresolvedCall();
-        if (x20 != 0) goto B5;
-
-    B12:
-        if (w9 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B6;
-
-    B15:
-        UnresolvedCall();
-
-    B16:
-
-    B17:
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B45;
+
+    B18:
         goto B20;
 
     B19:
-        if (x20 == 0) goto B46;
+        if (x20 == 0) goto B41;
 
     B20:
         if (x9 == 0) goto B24;
@@ -1516,7 +1606,7 @@ class HarvestUtility
     B26:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B59;
-        if (x20 == 0) goto B42;
+        if (x20 == 0) goto B43;
         if (x9 == 0) goto B32;
 
     B30:
@@ -1533,17 +1623,41 @@ class HarvestUtility
     B34:
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x20 == 0) goto B43;
-        if (x0 == 0) goto B41;
+        if (x20 == 0) goto B44;
+        if (x0 == 0) goto B42;
         MasterDataManager.GetMasterMysekaiSiteLevel(/* … */);
         if (x0 == 0) goto B19;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B46;
         MasterDataManager.GetMasterMysekaiSite(/* … */);
         if (x0 == 0) goto B19;
         // cmp w8, #2
         if (ArmCondition.NE) goto B19;
         goto B19;
+
+    B74:
+        UnresolvedCall();
+        if (x19 != 0) goto B5;
+
+    B75:
+        if (w9 != 0) goto B76;
+        UnresolvedCall();
+
+    B76:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B72;
+
+    B77:
+        UnresolvedCall();
+
+    B78:
+        CallIndirect(x9);
+        if (x0 != 0) goto B18;
+
+    B45:
 
     B41:
         UnresolvedCall();
@@ -1560,8 +1674,6 @@ class HarvestUtility
     B44:
         UnresolvedCall();
         goto B47;
-
-    B45:
 
     B46:
         UnresolvedCall();
@@ -1651,7 +1763,7 @@ class HarvestUtility
 
     public static ValueTuple<float, float, float> GetStaminaGageRate(StaminaData staminaData)
     {
-        // Generated implementations: 3, 108 bytes total.
+        // Generated implementations: 3, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1719,33 +1831,33 @@ class HarvestUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
 
-    B23:
+    B36:
         MasterDataManager.GetMasterMysekaiStaminas(/* … */);
-        if (w8 == 0) goto B28;
-        if (x22 != 0) goto B32;
-        goto B29;
+        if (w9 == 0) goto B38;
+        if (x1 != 0) goto B42;
+        goto B39;
 
     B26:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B23;
+        if (x0 != 0) goto B36;
 
     B27:
         UnresolvedCall();
 
-    B28:
+    B38:
         UnresolvedCall();
-        if (x22 != 0) goto B32;
+        if (x1 != 0) goto B42;
 
-    B29:
-        if (w9 != 0) goto B31;
+    B39:
+        if (w10 != 0) goto B41;
         UnresolvedCall();
 
-    B31:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B32:
+    B42:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B34;
         goto B35;
@@ -1759,7 +1871,7 @@ class HarvestUtility
 
     public static IEnumerable<UserMysekaiSiteHarvestResourceDrop> GetTargetBeforeDrops(int siteId, int positionX, int positionZ)
     {
-        // Generated implementations: 3, 188 bytes total.
+        // Generated implementations: 3, 168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1848,27 +1960,27 @@ class HarvestUtility
         // cmp w1, #0xa
         if (ArmCondition.HS) goto B10;
         // cmp w1, #1
-        if (ArmCondition.HI) goto B7;
-        if (x0 == 0) goto B9;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B8;
-        if (w1 != 0) goto B9;
+        if (ArmCondition.HI) goto B16;
+        if (x0 == 0) goto B15;
         _ = Mysekai.ToolDataModel.ToolType;
+        if (w20 == 0) goto B17;
+        if (w0 == 0) goto B6;
+
+    B15:
+        return Result();
+
+    B16:
+        return Result();
+
+    B17:
         // cmp w0, #1
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B7;
 
     B6:
         // cmp w8, #0
         return Result();
 
     B7:
-        return Result();
-
-    B8:
-        _ = Mysekai.ToolDataModel.ToolType;
-        if (w0 == 0) goto B6;
-
-    B9:
         return Result();
 
     B10:
@@ -1881,18 +1993,19 @@ class HarvestUtility
 
     private static void IfNeedShowBreakTimeNotification(bool wasInBreakTime, int eventPoint)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B9;
+    B33:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -1900,7 +2013,7 @@ class HarvestUtility
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B30;
         ScreenManager.IsActiveScreen(/* … */);
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B39;
 
     B9:
         if (w19 == 0) goto B20;
@@ -1911,7 +2024,7 @@ class HarvestUtility
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B30;
         ScreenManager.IsActiveScreen(/* … */);
-        if (w0 == 0) goto B26;
+        if (w0 == 0) goto B40;
         if (w8 != 0) goto B16;
         UnresolvedCall();
 
@@ -1927,22 +2040,22 @@ class HarvestUtility
 
     B20:
         EventBreakTimeUtility.IsBreakTimeOverMaxWithLocal(/* … */);
-        if (w0 == 0) goto B25;
-        if (w8 != 0) goto B23;
+        if (w0 == 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B23:
+    B37:
         if (x0 == 0) goto B30;
         TailCall(Sekai.Mysekai.EventBreakTimeNotificationManager.ShowBreakTimeNotification);
 
-    B25:
+    B39:
         return;
 
-    B26:
-        if (w8 != 0) goto B28;
+    B40:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B28:
+    B23:
         if (x0 == 0) goto B30;
         TailCall(Sekai.Mysekai.EventBreakTimeNotificationManager.ShowNoPointNotificationIfNeeded);
 
@@ -1991,10 +2104,10 @@ class HarvestUtility
     public static MysekaiToolType MaterialTypeToToolType(MysekaiSiteHarvestFixtureType materialType)
     {
         // cmp w0, #0xa
-        if (ArmCondition.HS) goto B2;
+        if (ArmCondition.HS) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2007,19 +2120,19 @@ class HarvestUtility
 
     public static void NoticeCollectItem(MysekaiDropItemModel dropItemModel)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiResourceUtility.NoticeCollectItem);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public static void NoticeCollectItem(UserMysekaiSiteHarvestResourceDrop dropItemModel)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.MysekaiResourceUtility.NoticeCollectItem);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2239,16 +2352,16 @@ class HarvestUtility
 
     public static UniTask ShowLearnPhenomenaDialog(MasterMysekaiPhenomena masterPhenomena, CancellationToken token)
     {
-        // Async MoveNext: 1192 bytes, 63 blocks, 27 conditional branches.
+        // Async MoveNext: 1148 bytes, 60 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.HarvestUtility.ShowLearnPhenomenaDialog x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2291,14 +2404,14 @@ class HarvestUtility
         CallIndirect(x8);
 
     B9:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B11:
+    B19:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B18;
+        if (x24 == 0) goto B18;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (w8 == 0) goto B16;
         UnityEngine.Object.op_Inequality(/* … */);

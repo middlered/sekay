@@ -10,7 +10,7 @@ class MatchingScreenPartyMatching
 
     private IEnumerator AnnounceDecidedMember()
     {
-        // Generated implementations: 6, 852 bytes total.
+        // Generated implementations: 6, 860 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -88,10 +88,10 @@ class MatchingScreenPartyMatching
 
     protected override void ExitProcess()
     {
-        if (x8 == 0) goto B2;
-        CallIndirect(x9);
+        if (x9 == 0) goto B5;
+        CallIndirect(x10);
 
-    B2:
+    B5:
         TailCall(Unresolved);
     }
 
@@ -118,46 +118,48 @@ class MatchingScreenPartyMatching
 
     B4:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B28;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B28;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B27;
+        if (x22 == 0) goto B28;
         UnresolvedCall();
-        if (x8 == 0) goto B27;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B27;
-        UnresolvedCall();
-        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B28;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B27;
+        if (x23 == 0) goto B28;
         UnresolvedCall();
-        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B28;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x23 == 0) goto B28;
+        UnresolvedCall();
+        if (x8 == 0) goto B28;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B27;
+        if (x23 == 0) goto B28;
         UnresolvedCall();
-        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B28;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B27;
+        if (x23 == 0) goto B28;
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B28;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x20 == 0) goto B27;
-        if (x8 == 0) goto B27;
+        if (x20 == 0) goto B28;
+        if (x8 == 0) goto B28;
 
     B19:
         // cmp x21, x9
         if (ArmCondition.GE) goto B23;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B28;
         MultiLiveMatchingRoomPlayerCell.PlayScreenInTween(/* … */);
         if (x8 != 0) goto B19;
-        goto B27;
+
+    B28:
+        UnresolvedCall();
 
     B23:
         CP.SystemUtility.StopCoroutine(/* … */);
@@ -170,16 +172,13 @@ class MatchingScreenPartyMatching
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B28;
         TailCall(Sekai.CheerfulCarnival.MatchingRoomPartyView.ContentSizeTo);
-
-    B27:
-        UnresolvedCall();
     }
 
     public override void InitComponent(MatchingController controller, MatchingRoomPartyView partyView, RectTransform animationRoot, Action onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -187,7 +186,7 @@ class MatchingScreenPartyMatching
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -264,14 +263,14 @@ class MatchingScreenPartyMatching
         if (x0 == 0) goto B15;
         _ = CheerfulCarnival.MultiplayControllerBase<object>.InRoom;
         if (w0 == 0) goto B14;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B6:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -337,7 +336,7 @@ class MatchingScreenPartyMatching
 
     private void OnClickPublishRoom()
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -356,16 +355,16 @@ class MatchingScreenPartyMatching
         UnresolvedCall();
         if (x8 == 0) goto B8;
         Multiplay.MultiLiveUtility.DeterminePublishLobbyForCheerful(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B8;
+        if (x24 == 0) goto B8;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         TailCall(Unresolved);
 
@@ -430,10 +429,10 @@ class MatchingScreenPartyMatching
 
     private void OnPlayerPartyMatchingStart(string userId)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.CheerfulCarnival.MatchingRoomPartyView.UpdatePlayerStatus);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -594,7 +593,7 @@ class MatchingScreenPartyMatching
 
     private IEnumerator StatusCheck()
     {
-        // Generated implementations: 6, 660 bytes total.
+        // Generated implementations: 6, 628 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -631,9 +630,8 @@ class MatchingScreenPartyMatching
         if (w0 == 0) goto B17;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
-        MultiLive.MultiLiveRoomBase.GetPartyMemberCount(/* … */);
+        _ = CheerfulCarnival.MatchingRoom.IsPartyRoomFull;
         if (x19 == 0) goto B18;
-        // cmp w0, #5
         TailCall(UnityEngine.Behaviour.set_enabled);
 
     B17:

@@ -45,7 +45,7 @@ class BondsUtility
 
     public static MasterBondsHonorWord[] FindMasterBondsHonorWords(int bondsGroupId)
     {
-        // Generated implementations: 3, 472 bytes total.
+        // Generated implementations: 3, 460 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -113,58 +113,60 @@ class BondsUtility
 
     public static List<MasterBondsHonorWord> FindMasterBondsHonorWordsHasUser(int bondsGroupId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         BondsUtility.FindMasterBondsHonorWords(/* … */);
         if (x0 == 0) goto B22;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         // cmp w8, #1
         if (ArmCondition.LT) goto B20;
-        if (x20 == 0) goto B14;
-        goto B7;
-
-    B6:
-        // cmp w21, w8
-        if (ArmCondition.GE) goto B20;
+        if (x20 == 0) goto B7;
+        goto B33;
 
     B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B22;
-        // cmp w21, w8
+        // cmp w22, w8
         if (ArmCondition.HS) goto B23;
         if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B6;
-        // cmp w21, w8
-        if (ArmCondition.HS) goto B23;
-        UnresolvedCall();
-        goto B6;
-
-    B14:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B22;
-        // cmp w21, w8
-        if (ArmCondition.HS) goto B23;
-        if (x8 == 0) goto B22;
-        if (x0 == 0) goto B22;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 != 0) goto B21;
-        // cmp w21, w8
-        if (ArmCondition.LT) goto B14;
+        if (w0 != 0) goto B37;
+        // cmp w22, w8
+        if (ArmCondition.LT) goto B7;
 
     B20:
         return Result();
 
-    B21:
-        // cmp w21, w8
+    B31:
+        UnresolvedCall();
+
+    B32:
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B20;
+
+    B33:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B22;
+        // cmp w22, w8
+        if (ArmCondition.HS) goto B23;
+        if (x8 == 0) goto B22;
+        if (x0 == 0) goto B22;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B32;
+        // cmp w22, w8
+        if (ArmCondition.LO) goto B31;
+        goto B23;
+
+    B37:
+        // cmp w22, w8
         if (ArmCondition.HS) goto B23;
 
     B22:
@@ -176,7 +178,7 @@ class BondsUtility
 
     public static MasterBondsHonor[] FindMasterBondsHonors(int bondsGroupId)
     {
-        // Generated implementations: 2, 444 bytes total.
+        // Generated implementations: 2, 436 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -330,7 +332,7 @@ class BondsUtility
 
     public static MasterLevel GetBondsRankMax()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -350,20 +352,20 @@ class BondsUtility
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B12;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B7:
-        if (x20 != 0) goto B11;
-        if (w9 != 0) goto B10;
+    B14:
+        if (x1 != 0) goto B17;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B17:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
@@ -386,12 +388,12 @@ class BondsUtility
 
     public static int GetLvFromExp(int lvMax, int exp)
     {
-    B1:
-        // cmp w22, w21
+    B6:
+        // cmp w8, #1
         if (ArmCondition.EQ) goto B4;
         BondsUtility.GetNeedsLvUpExp(/* … */);
         // cmp w0, w20
-        if (ArmCondition.LE) goto B1;
+        if (ArmCondition.LE) goto B6;
 
     B4:
         return Result();
@@ -419,9 +421,9 @@ class BondsUtility
         if (w9 == 0) goto B21;
         if (x19 == 0) goto B20;
         // cmp w9, #1
-        if (ArmCondition.LS) goto B21;
-        // cmp w9, #2
         if (ArmCondition.EQ) goto B21;
+        // cmp w9, #2
+        if (ArmCondition.LS) goto B21;
         if (ArmCondition.LT) goto B19;
         // cmp x11, #8
         if (ArmCondition.HS) goto B14;
@@ -477,12 +479,12 @@ class BondsUtility
     B6:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -491,12 +493,12 @@ class BondsUtility
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -508,7 +510,7 @@ class BondsUtility
         if (x8 == 0) goto B39;
         // cmp w8, w19
         if (ArmCondition.NE) goto B6;
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B32;
         goto B33;
@@ -540,7 +542,7 @@ class BondsUtility
         CP.LogUtility.LogError(/* … */);
         goto B34;
 
-    B31:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B33;
 
     B32:
@@ -612,12 +614,12 @@ class BondsUtility
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B47:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -626,12 +628,12 @@ class BondsUtility
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B48:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -643,12 +645,12 @@ class BondsUtility
         if (x8 == 0) goto B34;
         // cmp w8, w20
         if (ArmCondition.NE) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B49:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -660,7 +662,7 @@ class BondsUtility
         if (x8 == 0) goto B35;
         // cmp w8, w19
         if (ArmCondition.NE) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
         goto B31;
@@ -668,7 +670,7 @@ class BondsUtility
     B28:
         goto B32;
 
-    B29:
+    B50:
         if ((w9 & (1UL << 0)) != 0) goto B31;
 
     B30:
@@ -695,23 +697,23 @@ class BondsUtility
 
     B37:
         UnresolvedCall();
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
-        goto B43;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
 
-    B43:
+    B51:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B46;
+        if (ArmCondition.NE) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B33;
         UnresolvedCall();
 
-    B46:
+    B54:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -805,7 +807,7 @@ class BondsUtility
 
     public static MasterBondsHonor[] GetMasterHonors(int bondGroupId)
     {
-        // Generated implementations: 2, 444 bytes total.
+        // Generated implementations: 2, 436 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -963,12 +965,12 @@ class BondsUtility
     B5:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B55:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -978,12 +980,12 @@ class BondsUtility
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
         goto B16;
 
-    B14:
+    B56:
         if ((w9 & (1UL << 0)) != 0) goto B16;
 
     B15:
@@ -1004,12 +1006,12 @@ class BondsUtility
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
     B22:
-        if ((w9 & (1UL << 0)) != 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
         goto B27;
 
-    B25:
+    B57:
         if ((w9 & (1UL << 0)) != 0) goto B27;
 
     B26:
@@ -1052,31 +1054,31 @@ class BondsUtility
 
     B37:
         UnresolvedCall();
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
 
-    B51:
+    B58:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B54;
+        if (ArmCondition.NE) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B30;
         UnresolvedCall();
 
-    B54:
+    B61:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

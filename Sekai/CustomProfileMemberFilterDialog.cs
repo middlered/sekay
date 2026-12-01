@@ -30,7 +30,8 @@ class CustomProfileMemberFilterDialog
         // cmp w21, w9
         if (ArmCondition.GE) goto B15;
         if (x9 == 0) goto B17;
-        if (w9 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B5;
         UnresolvedCall();
         goto B5;
 
@@ -40,7 +41,7 @@ class CustomProfileMemberFilterDialog
 
     B12:
         if (x11 == 0) goto B17;
-        if (w11 != 0) goto B17;
+        if ((w11 & (1UL << 0)) != 0) goto B17;
         // cmp w10, w9
         if (ArmCondition.LT) goto B12;
 
@@ -55,10 +56,10 @@ class CustomProfileMemberFilterDialog
 
     public void SetActiveRarityFilter(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

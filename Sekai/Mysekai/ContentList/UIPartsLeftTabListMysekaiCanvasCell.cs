@@ -27,20 +27,20 @@ class UIPartsLeftTabListMysekaiCanvasCell
         if (x0 == 0) goto B18;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x19 == 0) goto B18;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B7:
-        if (x22 != 0) goto B11;
-        if (w9 != 0) goto B10;
+    B19:
+        if (x1 != 0) goto B21;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B10:
+    B20:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B21:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w0, #0
         if (w8 != 0) goto B13;
@@ -79,7 +79,8 @@ class UIPartsLeftTabListMysekaiCanvasCell
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
         if (x21 == 0) goto B11;
         UnityEngine.Transform.set_localRotation(/* … */);
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (w19 == 0) goto B8;
         PaletteUtility.GetColor(/* … */);
         goto B9;

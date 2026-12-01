@@ -18,7 +18,7 @@ class ShopBaseItemData
 
     protected void AppendCostumeDataToCheckList(MasterResourceBox box)
     {
-        // Generated implementations: 4, 392 bytes total.
+        // Generated implementations: 4, 384 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -50,65 +50,69 @@ class ShopBaseItemData
         System.Array.Clear(/* … */);
 
     B8:
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B151;
 
-    B9:
-        if (x22 != 0) goto B16;
+    B150:
+        if (x1 != 0) goto B153;
         goto B13;
 
     B11:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B150;
 
-    B12:
+    B151:
         UnresolvedCall();
-        if (x22 != 0) goto B16;
+        if (x1 != 0) goto B153;
 
     B13:
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B152;
         UnresolvedCall();
 
-    B15:
+    B152:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B153:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B19;
-        if (x22 != 0) goto B23;
-        goto B20;
+        if (w8 == 0) goto B156;
+        if (x1 == 0) goto B157;
 
-    B19:
+    B155:
+        System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B159;
+        goto B121;
+
+    B156:
         UnresolvedCall();
-        if (x22 != 0) goto B23;
+        if (x1 != 0) goto B155;
 
-    B20:
-        if (w9 != 0) goto B22;
+    B157:
+        if (w9 != 0) goto B158;
         UnresolvedCall();
 
-    B22:
+    B158:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B23:
         System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B121;
-        if (x9 == 0) goto B28;
+
+    B159:
+        if (x9 == 0) goto B160;
 
     B26:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B29;
         if (ArmCondition.NE) goto B26;
 
-    B28:
+    B160:
         UnresolvedCall();
-        goto B30;
+        goto B161;
 
     B29:
 
-    B30:
-        CallIndirect(x8);
+    B161:
+        CallIndirect(x9);
 
     B31:
         if (x21 == 0) goto B113;
@@ -216,22 +220,24 @@ class ShopBaseItemData
     B74:
         System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B121;
-        if (x9 == 0) goto B79;
+        if (x9 == 0) goto B163;
 
     B77:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B80;
+        if (ArmCondition.EQ) goto B165;
         if (ArmCondition.NE) goto B77;
 
-    B79:
+    B163:
         UnresolvedCall();
-        goto B81;
+        CallIndirect(x9);
+        if (x0 != 0) goto B82;
+        goto B102;
 
-    B80:
-
-    B81:
-        CallIndirect(x8);
+    B165:
+        CallIndirect(x9);
         if (x0 == 0) goto B102;
+
+    B82:
 
     B83:
         if (x9 == 0) goto B87;
@@ -412,7 +418,7 @@ class ShopBaseItemData
         MasterDataManager.GetMasterBillingShopItemExchangeCost(/* … */);
         if (x0 == 0) goto B20;
         if (x0 == 0) goto B28;
-        // cmp w8, #1
+        // cmp w9, #1
         if (ArmCondition.NE) goto B20;
         UnresolvedCall();
         if (x19 == 0) goto B28;
@@ -471,7 +477,7 @@ class ShopBaseItemData
     protected bool ExistFigureSetting(ref ShopBaseItemData.Setting.PackDetailSetting packDetailSetting, ResourceBoxDetail detail)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -479,9 +485,9 @@ class ShopBaseItemData
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<CrystalShop.Data.ShopBaseItemData.<>c__DisplayClass17_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B16;
         UnresolvedCall();
         if (x8 == 0) goto B16;
@@ -515,112 +521,137 @@ class ShopBaseItemData
 
     private static ShopBaseItemData.Setting.TermProductWebPaymentStateType GeTermProductWebPaymentState(UserShopItemData item)
     {
-        if (x0 == 0) goto B15;
-        // cmp w9, #5
-        if (ArmCondition.HI) goto B13;
-        TailJumpIndirect(x11);
+        if (x0 == 0) goto B26;
+        // cmp w9, #6
+        if (ArmCondition.LE) goto B22;
+        // cmp w9, #7
+        if (ArmCondition.EQ) goto B5;
+        // cmp w9, #8
+        if (ArmCondition.EQ) goto B24;
+        // cmp w9, #9
+        if (ArmCondition.NE) goto B25;
         // cmp w8, #6
-        if (ArmCondition.HS) goto B14;
+        if (ArmCondition.HS) goto B13;
         goto B12;
-        // cmp w8, #6
-        if (ArmCondition.HS) goto B14;
-        goto B12;
+
+    B22:
+        // cmp w9, #4
+        if (ArmCondition.EQ) goto B10;
+        // cmp w9, #6
+        if (ArmCondition.NE) goto B25;
         // cmp w8, #5
-        if (ArmCondition.HS) goto B14;
+        if (ArmCondition.HS) goto B13;
         goto B12;
+
+    B5:
+        // cmp w8, #6
+        if (ArmCondition.HS) goto B13;
+        goto B12;
+
+    B24:
         // cmp w8, #0x11
         // cmp w8, #0x10
         return Result();
+
+    B10:
         // cmp w8, #6
-        if (ArmCondition.HS) goto B14;
+        if (ArmCondition.HS) goto B13;
 
     B12:
+
+    B25:
+        return Result();
 
     B13:
         return Result();
 
-    B14:
-        return Result();
-
-    B15:
+    B26:
         UnresolvedCall();
     }
 
     private static ShopBaseItemData.Setting.TermProductWebPaymentStateType GetColorfulPassWebPaymentState(UserShopItemData item)
     {
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B3;
+        if (ArmCondition.HI) goto B7;
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     private static ShopBaseItemData.Setting.TermProductWebPaymentStateType GetMissionPassSetWebPaymentState(UserShopItemData item)
     {
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         // cmp w8, #5
-        if (ArmCondition.HI) goto B3;
+        if (ArmCondition.HI) goto B7;
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     private static ShopBaseItemData.Setting.TermProductWebPaymentStateType GetMysekaiColorfulPassWebPaymentState(UserShopItemData item)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #0x11
         // cmp w8, #0x10
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private static ShopBaseItemData.Setting.TermProductWebPaymentStateType GetMysekaiMissionPassWebPaymentState(UserShopItemData item)
     {
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         // cmp w8, #5
-        if (ArmCondition.HI) goto B3;
+        if (ArmCondition.HI) goto B7;
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     private static ShopBaseItemData.Setting.TermProductWebPaymentStateType GetPremiumMissionPassWebPaymentState(UserShopItemData item)
     {
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         // cmp w8, #5
-        if (ArmCondition.HI) goto B3;
+        if (ArmCondition.HI) goto B7;
         return Result();
 
-    B3:
+    B7:
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     public virtual ShopBaseItemData.Setting ReReflectDataCreate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B6:
+    B8:
         UnresolvedCall();
-        CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         return Result();
     }
 

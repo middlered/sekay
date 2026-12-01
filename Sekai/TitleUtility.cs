@@ -5,7 +5,7 @@ class TitleUtility
 {
     public static MasterLimitedTitleScreen GetDisplayLimitedTitle(long timestamp)
     {
-        // Generated implementations: 3, 492 bytes total.
+        // Generated implementations: 3, 488 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -35,13 +35,15 @@ class TitleUtility
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B22;
-        if (w8 == 0) goto B10;
-        if (x20 != 0) goto B14;
-        goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B9:
         goto B22;
+
+    B6:
+        if (w8 == 0) goto B10;
+        if (x20 != 0) goto B14;
+        goto B11;
 
     B10:
         UnresolvedCall();
@@ -106,14 +108,14 @@ class TitleUtility
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         // cmp w8, #1
         if (ArmCondition.LT) goto B31;
-        if (x21 == 0) goto B19;
+        if (x21 == 0) goto B38;
         goto B9;
 
     B7:
         UnresolvedCall();
 
-    B8:
-        // cmp w23, w8
+    B37:
+        // cmp w24, w8
         if (ArmCondition.GE) goto B31;
 
     B9:
@@ -124,10 +126,10 @@ class TitleUtility
 
     B12:
         System.Int64.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
+        if ((w0 & (1UL << 0)) != 0) goto B37;
         // cmp x8, x19
         if (ArmCondition.LE) goto B7;
-        goto B8;
+        goto B37;
 
     B15:
         UnresolvedCall();
@@ -136,12 +138,12 @@ class TitleUtility
 
     B16:
         // cmp x27, x19
-        if (ArmCondition.GT) goto B8;
+        if (ArmCondition.GT) goto B37;
         // cmp x8, x19
         if (ArmCondition.GT) goto B7;
-        goto B8;
+        goto B37;
 
-    B19:
+    B38:
         goto B21;
 
     B20:

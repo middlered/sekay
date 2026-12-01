@@ -25,24 +25,24 @@ class SecretShopSiteView
         UnityEngine.UI.Image.set_sprite(/* … */);
         if (x0 == 0) goto B13;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (w8 == 0) goto B8;
-        if (x20 != 0) goto B12;
+        if (w8 == 0) goto B15;
+        if (x1 != 0) goto B17;
         goto B9;
 
-    B8:
+    B15:
         UnresolvedCall();
-        if (x20 != 0) goto B12;
+        if (x1 != 0) goto B17;
 
     B9:
-        if (w9 != 0) goto B11;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B11:
+    B16:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B17:
         TailCall(Sekai.Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>);
 
     B13:
@@ -76,10 +76,10 @@ class SecretShopSiteView
         if (x20 == 0) goto B22;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B7:
+    B25:
         UnityEngine.Object.Instantiate<object>(/* … */);
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x20 == 0) goto B22;
@@ -89,7 +89,7 @@ class SecretShopSiteView
         AssetBundleUtility.LoadAsset<object>(/* … */);
         if (x20 == 0) goto B22;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x21 == 0) goto B22;
+        if (x25 == 0) goto B22;
         // cmp w8, #1
         if (ArmCondition.LT) goto B17;
 

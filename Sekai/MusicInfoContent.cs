@@ -64,7 +64,7 @@ class MusicInfoContent
 
     public void SetMusicData(MasterMusicAll musicAll, int vocalId)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -128,10 +128,10 @@ class MusicInfoContent
 
     public void SetupEmpty()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.MusicInfoContent.SetupMusicInfo);
     }
 
@@ -149,24 +149,16 @@ class MusicInfoContent
         if (x0 == 0) goto B14;
         UI.CustomTextMesh.SetText(/* … */);
         _ = UnityEngine.Component.transform;
-        if (w8 == 0) goto B9;
-        if (x20 == 0) goto B10;
-
-    B7:
-        // cmp x9, x8
-        UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
-        if (x0 != 0) goto B11;
-        goto B14;
-
-    B9:
+        if (w9 != 0) goto B20;
         UnresolvedCall();
-        if (x20 != 0) goto B7;
 
-    B10:
+    B20:
+        if (x0 == 0) goto B22;
+        // cmp x9, x8
+
+    B22:
         UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         if (x0 == 0) goto B14;
-
-    B11:
         UI.UIPartsMarquee.Init(/* … */);
         if (x0 == 0) goto B14;
         UI.UIPartsMarquee.Init(/* … */);

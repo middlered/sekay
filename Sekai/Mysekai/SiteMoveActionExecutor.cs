@@ -48,10 +48,10 @@ class SiteMoveActionExecutor
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B13:
+    B21:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -107,10 +107,10 @@ class SiteMoveActionExecutor
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B13:
+    B21:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -174,9 +174,10 @@ class SiteMoveActionExecutor
 
     B2:
         if (x19 == 0) goto B34;
-        // cmp w8, #8
-        if (ArmCondition.HI) goto B14;
-        TailJumpIndirect(x10);
+        // cmp w8, #3
+        if (ArmCondition.LE) goto B41;
+        // cmp w9, #4
+        if (ArmCondition.HS) goto B43;
         if (x8 == 0) goto B16;
         if ((w8 & (1UL << 0)) == 0) goto B17;
 
@@ -198,8 +199,12 @@ class SiteMoveActionExecutor
     B13:
         CP.LogUtility.LogError(/* … */);
 
-    B14:
+    B40:
         return Result();
+
+    B41:
+        // cmp w9, #3
+        if (ArmCondition.HS) goto B42;
         UnresolvedCall();
         CallConstructor<Mysekai.MyRoomToMyRoomActionState>(/* … */);
         return Result();
@@ -216,9 +221,16 @@ class SiteMoveActionExecutor
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B9;
         goto B10;
+
+    B42:
+        if (w8 != 0) goto B40;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         return Result();
+
+    B43:
+        // cmp w8, #8
+        if (ArmCondition.NE) goto B40;
         if (x8 == 0) goto B30;
         if ((w8 & (1UL << 0)) == 0) goto B31;
 
@@ -257,21 +269,21 @@ class SiteMoveActionExecutor
 
     private UniTask<ISiteController> ChangeSiteCore(ISiteMoveActionState actionState, ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 3308 bytes, 212 blocks, 93 conditional branches.
+        // Async MoveNext: 3132 bytes, 203 blocks, 85 conditional branches.
         // Async call: Sekai.Mysekai.Site.SiteManager.GetCurrentSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x3
-        // Generated implementations: 2, 3400 bytes total.
+        // Generated implementations: 2, 3224 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -285,18 +297,18 @@ class SiteMoveActionExecutor
 
     private UniTask ChangeSiteProcessAsync(ISiteMoveActionState actionState, ChangeSiteEventData data, CancellationToken token)
     {
-        // Async MoveNext: 2184 bytes, 111 blocks, 45 conditional branches.
+        // Async MoveNext: 2148 bytes, 108 blocks, 42 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.GameStateManager.ChangeState x1
         // Async call: Sekai.Mysekai.SiteMoveActionExecutor.ChangeSiteCore x1
         // Async call: System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture x1
         // Async call: System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw x1
-        // Generated implementations: 2, 2196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -311,11 +323,19 @@ class SiteMoveActionExecutor
     {
         _ = Mysekai.Site.SiteManager.Instance;
         if (x0 == 0) goto B15;
-        // cmp w8, #8
-        if (ArmCondition.HI) goto B11;
-        TailJumpIndirect(x10);
+        // cmp w8, #3
+        if (ArmCondition.LE) goto B18;
+        // cmp w9, #4
+        if (ArmCondition.HS) goto B20;
         TailCall(Sekai.Mysekai.SiteMoveActionExecutor.CaseHarvestSite);
+
+    B18:
+        // cmp w9, #3
+        if (ArmCondition.HS) goto B19;
         TailCall(Sekai.Mysekai.SiteMoveActionExecutor.CaseMyRoomSite);
+
+    B19:
+        if (w8 != 0) goto B22;
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -325,18 +345,24 @@ class SiteMoveActionExecutor
         // cmn w8, #4
         if (ArmCondition.HI) goto B13;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B11;
-        goto B14;
+        if (ArmCondition.HI) goto B23;
+        goto B21;
 
-    B11:
-        return Result();
+    B20:
+        // cmp w8, #8
+        if (ArmCondition.NE) goto B22;
         TailCall(Sekai.Mysekai.SiteMoveActionExecutor.CaseDeliverySite);
 
     B13:
 
-    B14:
+    B21:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
+
+    B22:
+        return Result();
+
+    B23:
         return Result();
 
     B15:
@@ -345,7 +371,7 @@ class SiteMoveActionExecutor
 
     private UniTask OnChangeSite(MysekaiEventDataBase eventData)
     {
-        // Async MoveNext: 1240 bytes, 80 blocks, 34 conditional branches.
+        // Async MoveNext: 1224 bytes, 79 blocks, 33 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
@@ -354,11 +380,11 @@ class SiteMoveActionExecutor
         // Async call: Sekai.Mysekai.SiteMoveActionExecutor.ChangeSiteProcessAsync x1
         // Async call: Sekai.Mysekai.SiteMoveActionExecutor.GetActionState x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1252 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -379,17 +405,17 @@ class SiteMoveActionExecutor
 
     public override void OnFinalize()
     {
-        // Generated implementations: 1, 212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 196 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B4:
@@ -398,19 +424,19 @@ class SiteMoveActionExecutor
 
     protected override void OnInitialize()
     {
-        // Generated implementations: 1, 212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 196 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         Mysekai.MysekaiSingletonMonoBehaviour<object>.OnInitialize(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         TailCall(Sekai.Mysekai.EventDispatcher.Register);
 
     B4:
@@ -433,10 +459,10 @@ class SiteMoveActionExecutor
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: Sekai.Mysekai.SiteMoveActionExecutor.WaitForPlayerIdleOrTimeout x1
         // Generated implementations: 2, 1376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -447,23 +473,23 @@ class SiteMoveActionExecutor
 
     private UniTask<bool> WaitForPlayerIdleOrTimeout(CancellationToken token, PlayerAvatarPresenter player)
     {
-        // Async MoveNext: 2120 bytes, 144 blocks, 60 conditional branches.
+        // Async MoveNext: 2016 bytes, 137 blocks, 53 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.get_CurrentState x1
         // Async call: System.TimeSpan.FromSeconds x2
         // Async call: UnityEngine.Component.get_transform x3
         // Async call: UnityEngine.Transform.get_position x3
-        // Generated implementations: 2, 2212 bytes total.
+        // Generated implementations: 2, 2108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

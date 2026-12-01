@@ -46,43 +46,44 @@ class EventExchangeCell
 
     B2:
         UnresolvedCall();
-        if (x20 == 0) goto B124;
-        if (w8 == 0) goto B7;
+        if (x20 == 0) goto B172;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (w8 == 0) goto B25;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B26;
         goto B30;
 
     B7:
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         _ = UnityEngine.GameObject.activeSelf;
-        if (w0 == 0) goto B16;
-        if (x0 == 0) goto B124;
+        if (w0 == 0) goto B150;
+        if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
         CallConstructor<UI.UIPartsIconInfoView.ViewData>(/* … */);
-        if (x21 == 0) goto B124;
+        if (x21 == 0) goto B172;
         UnresolvedCall();
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UI.UIPartsIconInfoView.Setup(/* … */);
 
-    B16:
+    B150:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B124;
-        if (x0 == 0) goto B124;
+        if (x8 == 0) goto B172;
+        if (x0 == 0) goto B172;
         MasterDataManager.GetMasterResourceBox(/* … */);
         if (x0 == 0) goto B114;
         MasterResourceBox.IsExistDetails(/* … */);
         if (w0 == 0) goto B114;
-        if (x8 == 0) goto B124;
+        if (x8 == 0) goto B172;
         if (w9 == 0) goto B131;
-        if (w8 == 0) goto B64;
+        if (w9 == 0) goto B162;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B65;
         goto B69;
@@ -93,42 +94,42 @@ class EventExchangeCell
         if (w0 == 0) goto B30;
 
     B26:
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B29;
+        if (w9 != 0) goto B155;
         UnresolvedCall();
 
-    B29:
+    B155:
         UnityEngine.Object.Destroy(/* … */);
 
     B30:
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B124;
-        if (x0 == 0) goto B124;
+        if (x8 == 0) goto B172;
+        if (x0 == 0) goto B172;
         MasterDataManager.GetMasterEvent(/* … */);
-        if (x8 == 0) goto B124;
+        if (x8 == 0) goto B172;
         EventUtility.GetEventIconAssetPath(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         _ = UnityEngine.Component.transform;
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UIPartsThumbnail.Stretch(/* … */);
-        if (w8 != 0) goto B38;
+        if (w8 != 0) goto B157;
         UnresolvedCall();
 
-    B38:
+    B157:
         WordingManager.Get(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         CallIndirect(x9);
         if (w8 == 0) goto B49;
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UI.UIPartsIconInfoView.Hide(/* … */);
         // cmn w8, #1
         if (ArmCondition.EQ) goto B61;
@@ -140,86 +141,86 @@ class EventExchangeCell
         UnresolvedCall();
         System.String.Format(/* … */);
         System.String.Concat(/* … */);
-        if (x21 == 0) goto B124;
+        if (x21 == 0) goto B172;
         CallIndirect(x9);
-        if (w8 != 0) goto B56;
+        if (w8 != 0) goto B160;
         goto B55;
 
     B49:
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UI.UIPartsIconInfoView.Show(/* … */);
         UnresolvedCall();
         CallConstructor<UI.UIPartsIconInfoView.ViewData>(/* … */);
-        if (x20 == 0) goto B124;
+        if (x20 == 0) goto B172;
         UnresolvedCall();
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UI.UIPartsIconInfoView.Setup(/* … */);
-        if (w8 != 0) goto B56;
+        if (w8 != 0) goto B160;
 
     B55:
         UnresolvedCall();
 
-    B56:
+    B160:
         WordingManager.Get(/* … */);
-        if (x20 == 0) goto B124;
+        if (x20 == 0) goto B172;
         CallIndirect(x9);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
-        goto B122;
+        goto B171;
 
     B61:
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B56;
+        if (w8 != 0) goto B160;
         goto B55;
 
-    B64:
+    B162:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B69;
 
     B65:
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B68;
+        if (w9 != 0) goto B165;
         UnresolvedCall();
 
-    B68:
+    B165:
         UnityEngine.Object.Destroy(/* … */);
 
     B69:
-        if (x27 == 0) goto B124;
+        if (x27 == 0) goto B172;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         _ = UnityEngine.Component.transform;
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UIPartsThumbnail.Stretch(/* … */);
-        if (x21 == 0) goto B124;
+        if (x21 == 0) goto B172;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B82;
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B124;
+        if (ArmCondition.LO) goto B172;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B124;
+        if (ArmCondition.NE) goto B172;
         UIPartsCardThumbnail.set_Interactable(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         MasterDataManager.GetMasterCard(/* … */);
-        if (x0 == 0) goto B123;
+        if (x0 == 0) goto B92;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x0 == 0) goto B92;
         _ = MasterGameCharacter.FullName;
@@ -227,76 +228,73 @@ class EventExchangeCell
 
     B82:
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B87;
+        if (w0 == 0) goto B169;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         MasterDataManager.GetMasterMaterial(/* … */);
-        if (x0 == 0) goto B124;
-        if (x0 != 0) goto B93;
-        goto B124;
+        if (x0 == 0) goto B172;
+        goto B92;
 
-    B87:
-        if (x0 == 0) goto B124;
+    B169:
+        if (x0 == 0) goto B172;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B124;
+        if (ArmCondition.LO) goto B172;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B124;
+        if (ArmCondition.NE) goto B172;
         UIPartsItemThumbnail.set_Interactable(/* … */);
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
 
     B91:
 
     B92:
-        if (x0 == 0) goto B124;
-
-    B93:
+        if (x0 == 0) goto B172;
         CallIndirect(x9);
-        if (x8 == 0) goto B124;
+        if (x8 == 0) goto B172;
         if (w8 == 0) goto B104;
         if (w8 == 0) goto B109;
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UI.UIPartsIconInfoView.Hide(/* … */);
         if (w8 != 0) goto B101;
         UnresolvedCall();
 
     B101:
         WordingManager.Get(/* … */);
-        if (x8 == 0) goto B124;
+        if (x8 == 0) goto B172;
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x22 == 0) goto B124;
+        if (x22 == 0) goto B172;
         CallIndirect(x9);
         goto B113;
 
     B104:
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UI.UIPartsIconInfoView.Hide(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
         goto B113;
 
     B109:
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B124;
+        if (x0 == 0) goto B172;
         UI.UIPartsIconInfoView.Show(/* … */);
 
     B113:
         UnresolvedCall();
 
     B114:
-        if (x8 == 0) goto B122;
+        if (x8 == 0) goto B171;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B125;
         if (x0 == 0) goto B126;
@@ -309,17 +307,11 @@ class EventExchangeCell
         if (x20 == 0) goto B130;
         CallIndirect(x9);
 
-    B122:
+    B171:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         return;
-
-    B123:
-        if (x0 != 0) goto B93;
-
-    B124:
-        UnresolvedCall();
 
     B125:
         UnresolvedCall();
@@ -371,9 +363,12 @@ class EventExchangeCell
     B143:
         CP.LogUtility.LogException(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B124;
+        if (x20 == 0) goto B172;
         CallIndirect(x9);
-        goto B122;
+        goto B171;
+
+    B172:
+        UnresolvedCall();
 
     B145:
         UnresolvedCall();

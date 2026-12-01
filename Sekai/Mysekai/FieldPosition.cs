@@ -20,8 +20,10 @@ class FieldPosition
 
     B2:
         if (x20 == 0) goto B16;
-        // cmp x9, x8
+        // cmp x8, x1
         if (ArmCondition.NE) goto B16;
+        // cmp x8, x9
+        if (ArmCondition.NE) goto B21;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B8;
         if (w8 == 0) goto B9;
@@ -62,6 +64,9 @@ class FieldPosition
 
     B17:
         return Result();
+
+    B21:
+        UnresolvedCall();
     }
 
     public static FieldPosition FromRaycastHit(RaycastHit hit, Vector3 ownerPosition)
@@ -84,50 +89,45 @@ class FieldPosition
 
     public GridPosition ToGridPosition()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
-
-    B2:
-        if (w8 == 0) goto B8;
-
-    B3:
-        if (w8 == 0) goto B9;
-
-    B4:
-        if (w8 != 0) goto B11;
-        goto B14;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
-        if (w8 != 0) goto B2;
 
-    B7:
+    B22:
+        if (w8 != 0) goto B24;
         UnresolvedCall();
-        if (w8 != 0) goto B3;
 
-    B8:
+    B24:
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+        if (w9 == 0) goto B29;
+
+    B26:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+
+    B10:
+        if (w8 == 0) goto B30;
+
+    B27:
+        goto B15;
+
+    B28:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w9 != 0) goto B26;
 
-    B9:
+    B29:
         UnresolvedCall();
-        if (w8 == 0) goto B13;
-        if (w8 == 0) goto B14;
-
-    B11:
-        if (w8 != 0) goto B17;
-        goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
 
     B13:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B27;
 
-    B14:
+    B30:
         UnresolvedCall();
-        if (w8 == 0) goto B18;
-        if (w8 != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
 
-    B16:
+    B15:
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
@@ -136,11 +136,6 @@ class FieldPosition
         // fcmp s1, s2
         CallConstructor<Mysekai.GridPosition>(/* … */);
         return Result();
-
-    B18:
-        UnresolvedCall();
-        if (w8 != 0) goto B17;
-        goto B16;
     }
 
     public Vector3 ToVector3()

@@ -112,7 +112,7 @@ class PhotoShotGameState
     public void OnEnter()
     {
         // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -145,11 +145,11 @@ class PhotoShotGameState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B40:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
-        if (x20 == 0) goto B39;
+        if (x21 == 0) goto B39;
         Mysekai.EventDispatcher.Publish(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B16;
@@ -245,20 +245,20 @@ class PhotoShotGameState
 
     B34:
         Mysekai.MysekaiPhotoShotUtility.ResetCameraCapture(/* … */);
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B36:
+    B41:
         Rendering.Mysekai.MysekaiCameraCaptureBridge.SetDofActive(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B39;
+        if (x21 == 0) goto B39;
         Mysekai.EventDispatcher.Register(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B39;
+        if (x21 == 0) goto B39;
         Mysekai.EventDispatcher.Register(/* … */);
         return;
 
@@ -350,20 +350,20 @@ class PhotoShotGameState
 
     B27:
         Mysekai.MysekaiPhotoShotUtility.ResetCameraCapture(/* … */);
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B29:
+    B33:
         Rendering.Mysekai.MysekaiCameraCaptureBridge.SetDofActive(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B32;
+        if (x21 == 0) goto B32;
         Mysekai.EventDispatcher.Remove(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B32;
+        if (x21 == 0) goto B32;
         TailCall(Sekai.Mysekai.EventDispatcher.Remove);
 
     B32:
@@ -460,10 +460,10 @@ class PhotoShotGameState
 
     private void OnSavePhoto(int photoFilmId, string encodePhotoTexture)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -516,7 +516,7 @@ class PhotoShotGameState
 
     private UniTask SavePhotoProcessAsync(int photoFilmId, string encodePhotoTexture)
     {
-        // Async MoveNext: 1604 bytes, 91 blocks, 37 conditional branches.
+        // Async MoveNext: 1576 bytes, 89 blocks, 35 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiPhotoShotUtility.ExecuteMysekaiPhotoAPIAsync x1
         // Async call: Sekai.Mysekai.MysekaiPhotoShotUtility.ResetGameStateIfNeeded x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiPhotoShot.ChangeView x1
@@ -524,11 +524,11 @@ class PhotoShotGameState
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1616 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1588 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -589,7 +589,7 @@ class PhotoShotGameState
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B9;
         goto B8;
 
     B4:
@@ -604,11 +604,11 @@ class PhotoShotGameState
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
 
-    B6:
+    B9:
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x22 == 0) goto B8;
         TailCall(Sekai.Mysekai.MysekaiPhotoEffectSelectSubWindowDialog.Setup);
 
     B8:

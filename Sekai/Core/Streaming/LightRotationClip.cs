@@ -47,11 +47,11 @@ class LightRotationClip
 
     public override double get_duration()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         Core.Streaming.LightRotationBehaviour.GetLoopDuration(/* … */);
         return Result();
 
-    B2:
+    B5:
         TailCall(UnityEngine.Playables.PlayableAsset.get_duration);
     }
 

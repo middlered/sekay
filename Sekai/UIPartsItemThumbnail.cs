@@ -20,7 +20,8 @@ class UIPartsItemThumbnail
         if (x22 == 0) goto B7;
         UnresolvedCall();
         if (x8 == 0) goto B7;
-        if (w9 == 0) goto B6;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B6;
 
     B6:
         return;
@@ -168,36 +169,36 @@ class UIPartsItemThumbnail
         if (ArmCondition.EQ) goto B12;
 
     B9:
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
 
     B10:
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+        goto B51;
 
     B12:
         _ = Mysekai.UIPartsFixtureThumbnail.CardId;
         if ((w9 & (1UL << 0)) == 0) goto B10;
 
-    B13:
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+    B50:
+        if ((w9 & (1UL << 0)) != 0) goto B51;
 
     B14:
         UnresolvedCall();
 
-    B15:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w27 & (1UL << 0)) == 0) goto B19;
+        if ((w28 & (1UL << 0)) == 0) goto B19;
         if ((w9 & (1UL << 0)) == 0) goto B20;
 
-    B17:
+    B52:
         if ((w9 & (1UL << 0)) == 0) goto B21;
         goto B22;
 
     B19:
         _ = Mysekai.UIPartsFixtureThumbnail.IsSpecialTraining;
-        if ((w9 & (1UL << 0)) != 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
 
     B20:
         UnresolvedCall();
@@ -216,17 +217,17 @@ class UIPartsItemThumbnail
         if (x0 == 0) goto B35;
         UnresolvedCall();
         CallConstructor<MasterMysekaiFixtureGameCharacterGroupPerformanceBonusModel>(/* … */);
-        if (w22 == 0) goto B36;
+        if (w22 == 0) goto B56;
 
     B26:
         // cmp w8, #7
         if (ArmCondition.NE) goto B38;
         UnresolvedCall();
-        CallConstructor<UIPartsItemThumbnail.<>c__DisplayClass44_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B49;
         MasterDataManager.GetMasterCard(/* … */);
-        if (x24 == 0) goto B49;
+        if (x25 == 0) goto B49;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B49;
@@ -235,23 +236,22 @@ class UIPartsItemThumbnail
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B49;
         MasterDataManager.GetMasterCardMysekaiCanvasBonus(/* … */);
-        if (x0 == 0) goto B43;
+        if (x0 == 0) goto B58;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x25 != 0) goto B44;
+        if (x26 != 0) goto B59;
         goto B49;
 
     B35:
         if (w22 != 0) goto B26;
 
-    B36:
-        if ((w27 & (1UL << 0)) == 0) goto B40;
+    B56:
+        if ((w28 & (1UL << 0)) == 0) goto B40;
         goto B41;
 
     B38:
         if (x20 == 0) goto B49;
-        // cmp w28, #0
         Mysekai.FixtureDescriptionDialog.Setup(/* … */);
         goto B48;
 
@@ -263,15 +263,14 @@ class UIPartsItemThumbnail
         Mysekai.FixtureDescriptionDialog.Setup(/* … */);
         goto B48;
 
-    B43:
-        if (x25 == 0) goto B49;
+    B58:
+        if (x26 == 0) goto B49;
 
-    B44:
+    B59:
         _ = MasterGameCharacter.FullName;
-        if (x24 == 0) goto B49;
+        if (x25 == 0) goto B49;
         if (x8 == 0) goto B49;
         if (x20 == 0) goto B49;
-        // cmp w28, #0
         Mysekai.FixtureDescriptionDialog.SetupCanvas(/* … */);
 
     B48:
@@ -338,8 +337,8 @@ class UIPartsItemThumbnail
 
     private void OpenResourceBoxDetailDialog()
     {
-        // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -347,9 +346,9 @@ class UIPartsItemThumbnail
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<UIPartsItemThumbnail.<>c__DisplayClass46_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -379,19 +378,19 @@ class UIPartsItemThumbnail
 
     public void SetButtonSE(SeType seType)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetClickDetectorRaycastPaddng(Vector4 raycastPadding)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -417,19 +416,19 @@ class UIPartsItemThumbnail
 
     public void SetInnerColor(Color color)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailJumpIndirect(x2);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetSeName(string seName)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.ChangeOtherSE);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -503,7 +502,7 @@ class UIPartsItemThumbnail
 
     public void Setup(UserResource userResource, Action<AssetManager.BundleElement> onSuccess, Action<AssetManager.BundleElement> onError)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B854;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -535,9 +534,9 @@ class UIPartsItemThumbnail
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B854:
         UnresolvedCall();
-        CallConstructor<UIPartsItemThumbnail.<>c__DisplayClass24_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x24 == 0) goto B380;
         UnresolvedCall();
         UnresolvedCall();
@@ -547,8 +546,10 @@ class UIPartsItemThumbnail
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B381;
         _ = UserResource.ResourceType;
+        // cmp w0, #0x3e2
+        if (ArmCondition.GT) goto B857;
         // cmp w0, #0x2d
-        if (ArmCondition.HI) goto B15;
+        if (ArmCondition.HI) goto B526;
         TailJumpIndirect(x10);
         if (x8 == 0) goto B418;
         UIPartsThumbnail.SetQuantity(/* … */);
@@ -567,16 +568,46 @@ class UIPartsItemThumbnail
         UnityEngine.Behaviour.set_enabled(/* … */);
         goto B379;
 
-    B15:
-        // cmp w8, #6
-        if (ArmCondition.HI) goto B526;
-        TailJumpIndirect(x10);
-        if (w8 != 0) goto B19;
+    B857:
+        // cmp w0, #0x3e5
+        if (ArmCondition.GT) goto B867;
+        // cmp w0, #0x3e3
+        if (ArmCondition.EQ) goto B871;
+        // cmp w0, #0x3e4
+        if (ArmCondition.EQ) goto B882;
+        // cmp w0, #0x3e5
+        if (ArmCondition.NE) goto B526;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B433;
+        if (x0 == 0) goto B456;
+        MasterDataManager.GetMasterMaterial(/* … */);
+        if (w8 != 0) goto B865;
         UnresolvedCall();
 
-    B19:
-        AssetBundleNames.GetCommonMaterialThumbnailName(/* … */);
-        AssetBundleNames.GetInGameVoiceFileName(/* … */);
+    B865:
+        AssetBundleNames.GetMaterialThumbnailName(/* … */);
+        if (x24 == 0) goto B493;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        CallIndirect(x9);
+        if (x8 == 0) goto B517;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        UIPartsItemThumbnail.set_VisibleFrame(/* … */);
+        goto B379;
+
+    B867:
+        // cmp w0, #0x3e6
+        if (ArmCondition.EQ) goto B335;
+        // cmp w0, #0x3e7
+        if (ArmCondition.EQ) goto B885;
+        // cmp w0, #0x3e9
+        if (ArmCondition.NE) goto B526;
+        if (w8 != 0) goto B338;
+        UnresolvedCall();
+
+    B338:
+        AssetBundleNames.GetAnother3DMVCutInThumbnailBundleName(/* … */);
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
         UIPartsItemThumbnail.set_VisibleFrame(/* … */);
@@ -594,13 +625,61 @@ class UIPartsItemThumbnail
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B431;
         if (x0 == 0) goto B454;
-        MasterDataManager.GetMasterVirtualLivePamphlet(/* … */);
-        if (w8 != 0) goto B28;
+        MasterDataManager.GetSerialCodeItem(/* … */);
+        if (w8 != 0) goto B272;
         UnresolvedCall();
 
-    B28:
-        AssetBundleNames.GetVirtualLivePamphletThumbnailName(/* … */);
-        if (x23 == 0) goto B492;
+    B272:
+        AssetBundleNames.GetSerialCodeItemThumbnailName(/* … */);
+        if (x22 == 0) goto B492;
+        CallIndirect(x9);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B393;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B393;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B393;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        if (w8 != 0) goto B264;
+        UnresolvedCall();
+
+    B264:
+        AssetBundleNames.GetCharacterRankExpThumbnailName(/* … */);
+        CallIndirect(x9);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B384;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B384;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B384;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        if (x8 == 0) goto B419;
+        UnresolvedCall();
+        CallConstructor<PlayerFrameModel>(/* … */);
+        if (x22 == 0) goto B474;
+        PlayerFrameModel.GetThumbnailAssetBundleName(/* … */);
+        PlayerFrameModel.GetThumbnailAssetName(/* … */);
+        CallIndirect(x9);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B392;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B392;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B392;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B432;
+        if (x0 == 0) goto B455;
+        MasterDataManager.GetMasterEventItem(/* … */);
+        if (x0 == 0) goto B482;
+        if (w8 != 0) goto B126;
+        UnresolvedCall();
+
+    B126:
+        AssetBundleNames.GetCommonEventThumbnailName(/* … */);
         CallIndirect(x9);
         if (x8 == 0) goto B509;
         UIPartsThumbnail.SetQuantity(/* … */);
@@ -612,231 +691,46 @@ class UIPartsItemThumbnail
         if (x0 == 0) goto B403;
         UnityEngine.Behaviour.set_enabled(/* … */);
         goto B379;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B432;
-        _ = UserDataManager.UserColorfulPassV2;
-        if (x0 == 0) goto B474;
-        _ = UserColorfulPassV2.HasColorfulPass;
-        if ((w0 & (1UL << 0)) == 0) goto B339;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B533;
-        _ = UserDataManager.UserColorfulPassV2;
-        if (x0 == 0) goto B534;
-        if (x23 == 0) goto B535;
-        MasterDataManager.GetMasterColorfulPassV2(/* … */);
-        if (x0 == 0) goto B536;
-        goto B340;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B433;
-        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x23 == 0) goto B475;
-        MasterDataManager.GetMasterMusicAssetVariant(/* … */);
-        if (w8 != 0) goto B46;
+
+    B871:
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B46:
-        AssetBundleNames.GetMusicJacketThumbnailName(/* … */);
-        if (x22 == 0) goto B507;
+    B19:
+        AssetBundleNames.GetCommonMaterialThumbnailName(/* … */);
+        AssetBundleNames.GetInGameVoiceFileName(/* … */);
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B401;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B401;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B401;
-        UnityEngine.Behaviour.set_enabled(/* … */);
+        UIPartsItemThumbnail.set_VisibleFrame(/* … */);
+        goto B379;
+
+    B335:
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        UIPartsItemThumbnail.set_VisibleFrame(/* … */);
         goto B379;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B434;
-        _ = MasterDataManager.CustomProfileResourcesTable;
-        if (x0 == 0) goto B476;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B55;
+        if (x8 == 0) goto B434;
+        if (x0 == 0) goto B457;
+        MasterDataManager.GetMasterBondsHonor(/* … */);
+        if (x0 == 0) goto B483;
+        _ = MasterBondsHonor.Rarity;
+        if (w8 != 0) goto B875;
         UnresolvedCall();
 
-    B55:
-        AssetBundleNames.GetCustomProfileCollectionThumbnailName(/* … */);
-        if (x22 == 0) goto B372;
-        goto B373;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B435;
-        if (x0 == 0) goto B455;
-        MasterDataManager.GetMasterHonor(/* … */);
-        if (x0 == 0) goto B482;
-        _ = MasterHonor.Rarity;
-        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 != 0) goto B62;
-        UnresolvedCall();
-
-    B62:
+    B875:
         AssetBundleNames.GetCommonMaterialThumbnailName(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B414;
+        if (x0 == 0) goto B408;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B414;
+        if (x0 == 0) goto B408;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B414;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B436;
-        if (x0 == 0) goto B456;
-        MasterDataManager.GetMasterPenlight(/* … */);
-        if (w8 != 0) goto B70;
-        UnresolvedCall();
-
-    B70:
-        AssetBundleNames.GetPenglitThumbnailName(/* … */);
-        if (x22 == 0) goto B493;
-        CallIndirect(x9);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B393;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B393;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B393;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B437;
-        if (x0 == 0) goto B457;
-        MasterDataManager.GetGachaTicket(/* … */);
-        if (x8 == 0) goto B483;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        if (w8 != 0) goto B80;
-        UnresolvedCall();
-
-    B80:
-        AssetBundleNames.GetGachaTicketThumbnailName(/* … */);
-        if (x23 == 0) goto B510;
-        CallIndirect(x9);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B404;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B404;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B404;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B438;
-        if (x0 == 0) goto B458;
-        MasterDataManager.GetMasterGachaCeilItem(/* … */);
-        if (w8 != 0) goto B89;
-        UnresolvedCall();
-
-    B89:
-        AssetBundleNames.GetGachaItemThumbnailName(/* … */);
-        if (x23 == 0) goto B494;
-        System.String.Concat(/* … */);
-        CallIndirect(x9);
-        if (x8 == 0) goto B515;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B409;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B409;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B409;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        if (x8 == 0) goto B419;
-        // cmp w8, #0
-        if (ArmCondition.LE) goto B348;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B527;
-        if (x0 == 0) goto B530;
-        MasterDataManager.GetMasterAvatarCostume(/* … */);
-        goto B349;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B439;
-        if (x0 == 0) goto B459;
-        MasterDataManager.GetMasterMusicAll(/* … */);
-        if (w8 != 0) goto B104;
-        UnresolvedCall();
-
-    B104:
-        AssetBundleNames.GetMusicJacketThumbnailName(/* … */);
-        if (x22 == 0) goto B495;
-        if (x8 == 0) goto B508;
-        CallIndirect(x9);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B402;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B402;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B402;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B440;
-        if (x0 == 0) goto B460;
-        MasterDataManager.GetMasterMysekaiMaterial(/* … */);
-        if (x8 == 0) goto B484;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        if (x23 == 0) goto B503;
-        if (w8 != 0) goto B116;
-        UnresolvedCall();
-
-    B116:
-        AssetBundleNames.GetMysekaiMaterialThumbnail(/* … */);
-        // cmp x8, #0
-        CallIndirect(x9);
-        if (x8 == 0) goto B517;
-        // cmp w8, #0
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B410;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B410;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B410;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B441;
-        if (x0 == 0) goto B461;
-        MasterDataManager.GetMasterEventItem(/* … */);
-        if (x0 == 0) goto B485;
-        if (w8 != 0) goto B126;
-        UnresolvedCall();
-
-    B126:
-        AssetBundleNames.GetCommonEventThumbnailName(/* … */);
-        CallIndirect(x9);
-        if (x8 == 0) goto B511;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B405;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B405;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B405;
+        if (x0 == 0) goto B408;
         UnityEngine.Behaviour.set_enabled(/* … */);
         goto B379;
         if (x8 == 0) goto B420;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        if (w8 != 0) goto B134;
-        UnresolvedCall();
-
-    B134:
-        AssetBundleNames.GetCommonMaterialThumbnailName(/* … */);
-        CallIndirect(x9);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B386;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B386;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B386;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        if (x8 == 0) goto B421;
         UIPartsThumbnail.SetQuantity(/* … */);
         if (w8 != 0) goto B141;
         UnresolvedCall();
@@ -855,96 +749,94 @@ class UIPartsItemThumbnail
         if (x0 == 0) goto B394;
         UnityEngine.Behaviour.set_enabled(/* … */);
         goto B379;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B442;
-        if (x0 == 0) goto B462;
-        MasterDataManager.GetMasterAreaItem(/* … */);
-        if (w8 != 0) goto B150;
+        if (w8 != 0) goto B878;
         UnresolvedCall();
 
-    B150:
-        AssetBundleNames.GetAreaitemThumbnailName(/* … */);
-        if (x23 == 0) goto B496;
-        CallIndirect(x9);
-        if (x8 == 0) goto B512;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B406;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B406;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B406;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B443;
-        if (x0 == 0) goto B463;
-        MasterDataManager.GetMasterMaterial(/* … */);
-        if (w8 != 0) goto B160;
-        UnresolvedCall();
-
-    B160:
-        AssetBundleNames.GetMaterialThumbnailName(/* … */);
-        if (x24 == 0) goto B497;
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        CallIndirect(x9);
-        if (x8 == 0) goto B518;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B415;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B415;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B415;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        if (x8 == 0) goto B422;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        if (w8 != 0) goto B169;
-        UnresolvedCall();
-
-    B169:
+    B878:
         AssetBundleNames.GetCommonMaterialThumbnailName(/* … */);
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B387;
+        if (x0 == 0) goto B385;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B387;
+        if (x0 == 0) goto B385;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B387;
+        if (x0 == 0) goto B385;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+
+    B882:
+        if (x8 == 0) goto B421;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B475;
+        if (x0 == 0) goto B484;
+        MasterDataManager.GetMasterBoostPresent(/* … */);
+        if (w8 != 0) goto B323;
+        UnresolvedCall();
+
+    B323:
+        AssetBundleNames.GetBoostPresentBundleName(/* … */);
+        if (x22 == 0) goto B510;
+        CallIndirect(x9);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        UIPartsItemThumbnail.set_VisibleFrame(/* … */);
+        goto B379;
+
+    B885:
+        if (w8 != 0) goto B334;
+        UnresolvedCall();
+
+    B334:
+        AssetBundleNames.GetTotalPowerThumbnailName(/* … */);
+        CallIndirect(x9);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        UIPartsItemThumbnail.set_VisibleFrame(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B435;
+        if (x0 == 0) goto B458;
+        MasterDataManager.GetStreamingLiveTicket(/* … */);
+        if (w8 != 0) goto B286;
+        UnresolvedCall();
+
+    B286:
+        AssetBundleNames.GetStreamingLiveItemThumbnailName(/* … */);
+        if (x23 == 0) goto B494;
+        CallIndirect(x9);
+        if (x8 == 0) goto B511;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B404;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B404;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B404;
         UnityEngine.Behaviour.set_enabled(/* … */);
         goto B379;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B444;
-        if (x0 == 0) goto B464;
-        MasterDataManager.GetMasterStamp(/* … */);
-        if (x0 == 0) goto B486;
-        if (w8 != 0) goto B178;
+        if (x8 == 0) goto B436;
+        if (x0 == 0) goto B459;
+        MasterDataManager.GetMasterHonor(/* … */);
+        if (x0 == 0) goto B485;
+        _ = MasterHonor.Rarity;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (w8 != 0) goto B893;
         UnresolvedCall();
 
-    B178:
-        AssetBundleNames.GetStampBundleName(/* … */);
+    B893:
+        AssetBundleNames.GetCommonMaterialThumbnailName(/* … */);
+        System.Int32.ToString(/* … */);
+        System.String.Concat(/* … */);
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B395;
+        if (x0 == 0) goto B414;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B395;
+        if (x0 == 0) goto B414;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B395;
+        if (x0 == 0) goto B414;
         UnityEngine.Behaviour.set_enabled(/* … */);
         goto B379;
-        if (x8 == 0) goto B423;
-        UIPartsItemThumbnail.SetupMysekaiBlueprintThumbnail(/* … */);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B383;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B383;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B383;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        if (x8 == 0) goto B424;
+        if (x8 == 0) goto B422;
         UIPartsThumbnail.SetQuantity(/* … */);
         if (w8 != 0) goto B190;
         UnresolvedCall();
@@ -956,143 +848,14 @@ class UIPartsItemThumbnail
         System.String.Format(/* … */);
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B396;
+        if (x0 == 0) goto B395;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B396;
+        if (x0 == 0) goto B395;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B396;
+        if (x0 == 0) goto B395;
         UnityEngine.Behaviour.set_enabled(/* … */);
         goto B379;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B445;
-        if (x0 == 0) goto B465;
-        MasterDataManager.GetMysekaiItem(/* … */);
-        if (x8 == 0) goto B487;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        if (x23 == 0) goto B504;
-        if (w8 != 0) goto B201;
-        UnresolvedCall();
-
-    B201:
-        AssetBundleNames.GetMysekaiItemThumbnail(/* … */);
-        // cmp x8, #0
-        CallIndirect(x9);
-        if (x8 == 0) goto B519;
-        // cmp w8, #0
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B411;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B411;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B411;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        if (x8 == 0) goto B425;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        if (w8 != 0) goto B209;
-        UnresolvedCall();
-
-    B209:
-        AssetBundleNames.GetSkillPracticeTicketThumbnailName(/* … */);
-        if (x8 == 0) goto B481;
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        CallIndirect(x9);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B397;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B397;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B397;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B446;
-        if (x0 == 0) goto B466;
-        MasterDataManager.GetMysekaiTool(/* … */);
-        if (x8 == 0) goto B488;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        if (x23 == 0) goto B505;
-        if (w8 != 0) goto B220;
-        UnresolvedCall();
-
-    B220:
-        AssetBundleNames.GetMysekaiToolThumbnail(/* … */);
-        // cmp x8, #0
-        CallIndirect(x9);
-        if (x8 == 0) goto B520;
-        // cmp w8, #0
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B412;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B412;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B412;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B447;
-        if (x0 == 0) goto B467;
-        MasterDataManager.GetMasterMusicVocal(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B491;
-        if (x0 == 0) goto B506;
-        MasterDataManager.GetMasterMusicAll(/* … */);
-        if (w8 != 0) goto B231;
-        UnresolvedCall();
-
-    B231:
-        AssetBundleNames.GetMusicJacketThumbnailName(/* … */);
-        if (x22 == 0) goto B521;
-        if (x8 == 0) goto B523;
-        CallIndirect(x9);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B416;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B416;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B416;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B448;
-        if (x0 == 0) goto B468;
-        MasterDataManager.GetMasterVirtualLiveTransitionItem(/* … */);
-        if (w8 != 0) goto B241;
-        UnresolvedCall();
-
-    B241:
-        AssetBundleNames.GetVirtualLiveTransitionItemAssetBundleName(/* … */);
-        if (x22 == 0) goto B498;
-        CallIndirect(x9);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B398;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B398;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B398;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B449;
-        if (x0 == 0) goto B469;
-        MasterDataManager.GetMasterAvatarMotion(/* … */);
-        if (w8 != 0) goto B250;
-        UnresolvedCall();
-
-    B250:
-        AssetBundleNames.GetAvatarMotionThumbnailName(/* … */);
-        if (x22 == 0) goto B499;
-        CallIndirect(x9);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B399;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B399;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B399;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        if (x8 == 0) goto B426;
+        if (x8 == 0) goto B423;
         UnresolvedCall();
         CallConstructor<MasterCostume3DDataModel>(/* … */);
         if (w8 != 0) goto B258;
@@ -1110,181 +873,440 @@ class UIPartsItemThumbnail
         if (x0 == 0) goto B391;
         UnityEngine.Behaviour.set_enabled(/* … */);
         goto B379;
-        if (w8 != 0) goto B264;
+        if (x8 == 0) goto B424;
+        // cmp w8, #0
+        if (ArmCondition.LE) goto B348;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B527;
+        if (x0 == 0) goto B530;
+        MasterDataManager.GetMasterAvatarCostume(/* … */);
+        goto B349;
+        if (x8 == 0) goto B425;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (w8 != 0) goto B916;
         UnresolvedCall();
 
-    B264:
-        AssetBundleNames.GetCharacterRankExpThumbnailName(/* … */);
+    B916:
+        AssetBundleNames.GetCommonMaterialThumbnailName(/* … */);
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B384;
+        if (x0 == 0) goto B386;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B384;
+        if (x0 == 0) goto B386;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B384;
+        if (x0 == 0) goto B386;
         UnityEngine.Behaviour.set_enabled(/* … */);
         goto B379;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B450;
-        if (x0 == 0) goto B470;
-        MasterDataManager.GetSerialCodeItem(/* … */);
-        if (w8 != 0) goto B272;
+        if (x8 == 0) goto B437;
+        if (x0 == 0) goto B460;
+        MasterDataManager.GetMasterStamp(/* … */);
+        if (x0 == 0) goto B486;
+        if (w8 != 0) goto B178;
         UnresolvedCall();
 
-    B272:
-        AssetBundleNames.GetSerialCodeItemThumbnailName(/* … */);
-        if (x22 == 0) goto B500;
+    B178:
+        AssetBundleNames.GetStampBundleName(/* … */);
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B400;
+        if (x0 == 0) goto B396;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B400;
+        if (x0 == 0) goto B396;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B400;
+        if (x0 == 0) goto B396;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B438;
+        if (x0 == 0) goto B461;
+        MasterDataManager.GetMasterMaterial(/* … */);
+        if (w8 != 0) goto B160;
+        UnresolvedCall();
+
+    B160:
+        AssetBundleNames.GetMaterialThumbnailName(/* … */);
+        if (x24 == 0) goto B495;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        CallIndirect(x9);
+        if (x8 == 0) goto B518;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B415;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B415;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B415;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        if (x8 == 0) goto B426;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (w8 != 0) goto B169;
+        UnresolvedCall();
+
+    B169:
+        AssetBundleNames.GetCommonMaterialThumbnailName(/* … */);
+        CallIndirect(x9);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B387;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B387;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B387;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B439;
+        if (x0 == 0) goto B462;
+        MasterDataManager.GetMasterAreaItem(/* … */);
+        if (w8 != 0) goto B150;
+        UnresolvedCall();
+
+    B150:
+        AssetBundleNames.GetAreaitemThumbnailName(/* … */);
+        if (x23 == 0) goto B496;
+        CallIndirect(x9);
+        if (x8 == 0) goto B512;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B405;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B405;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B405;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B440;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        if (x23 == 0) goto B476;
+        MasterDataManager.GetMasterMusicAssetVariant(/* … */);
+        if (w8 != 0) goto B928;
+        UnresolvedCall();
+
+    B928:
+        AssetBundleNames.GetMusicJacketThumbnailName(/* … */);
+        if (x22 == 0) goto B507;
+        CallIndirect(x9);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B401;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B401;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B401;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B441;
+        if (x0 == 0) goto B463;
+        MasterDataManager.GetGachaTicket(/* … */);
+        if (x8 == 0) goto B487;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (w8 != 0) goto B80;
+        UnresolvedCall();
+
+    B80:
+        AssetBundleNames.GetGachaTicketThumbnailName(/* … */);
+        if (x23 == 0) goto B513;
+        CallIndirect(x9);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B406;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B406;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B406;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B442;
+        if (x0 == 0) goto B464;
+        MasterDataManager.GetMasterVirtualLivePamphlet(/* … */);
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        AssetBundleNames.GetVirtualLivePamphletThumbnailName(/* … */);
+        if (x23 == 0) goto B497;
+        CallIndirect(x9);
+        if (x8 == 0) goto B514;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B407;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B407;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B407;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B443;
+        if (x0 == 0) goto B465;
+        MasterDataManager.GetMasterMusicAll(/* … */);
+        if (w8 != 0) goto B953;
+        UnresolvedCall();
+
+    B953:
+        AssetBundleNames.GetMusicJacketThumbnailName(/* … */);
+        if (x22 == 0) goto B498;
+        if (x8 == 0) goto B508;
+        CallIndirect(x9);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B402;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B402;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B402;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B444;
+        if (x0 == 0) goto B466;
+        MasterDataManager.GetMasterAvatarMotion(/* … */);
+        if (w8 != 0) goto B250;
+        UnresolvedCall();
+
+    B250:
+        AssetBundleNames.GetAvatarMotionThumbnailName(/* … */);
+        if (x22 == 0) goto B499;
+        CallIndirect(x9);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B397;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B397;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B397;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B445;
+        if (x0 == 0) goto B467;
+        MasterDataManager.GetMasterMusicVocal(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x22 == 0) goto B491;
+        if (x0 == 0) goto B503;
+        MasterDataManager.GetMasterMusicAll(/* … */);
+        if (w8 != 0) goto B970;
+        UnresolvedCall();
+
+    B970:
+        AssetBundleNames.GetMusicJacketThumbnailName(/* … */);
+        if (x22 == 0) goto B519;
+        if (x8 == 0) goto B523;
+        CallIndirect(x9);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B416;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B416;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B416;
         UnityEngine.Behaviour.set_enabled(/* … */);
         goto B379;
         if (x8 == 0) goto B427;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (w8 != 0) goto B209;
+        UnresolvedCall();
+
+    B209:
+        AssetBundleNames.GetSkillPracticeTicketThumbnailName(/* … */);
+        if (x8 == 0) goto B481;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        CallIndirect(x9);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B398;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B398;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B398;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        if (x8 == 0) goto B428;
         // cmp w8, #0
         if (ArmCondition.LE) goto B353;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B528;
         if (x0 == 0) goto B531;
-        MasterDataManager.GetMasterAvatarAccessory(/* … */);
+        MasterDataManager.GetMasterAvatarCoordinate(/* … */);
         goto B354;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B451;
-        if (x0 == 0) goto B471;
-        MasterDataManager.GetStreamingLiveTicket(/* … */);
-        if (w8 != 0) goto B286;
+        if (x8 == 0) goto B446;
+        if (x0 == 0) goto B468;
+        MasterDataManager.GetMasterGachaCeilItem(/* … */);
+        if (w8 != 0) goto B89;
         UnresolvedCall();
 
-    B286:
-        AssetBundleNames.GetStreamingLiveItemThumbnailName(/* … */);
-        if (x23 == 0) goto B501;
+    B89:
+        AssetBundleNames.GetGachaItemThumbnailName(/* … */);
+        if (x23 == 0) goto B500;
+        System.String.Concat(/* … */);
         CallIndirect(x9);
-        if (x8 == 0) goto B513;
+        if (x8 == 0) goto B515;
         UIPartsThumbnail.SetQuantity(/* … */);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B407;
+        if (x0 == 0) goto B409;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B407;
+        if (x0 == 0) goto B409;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B407;
+        if (x0 == 0) goto B409;
         UnityEngine.Behaviour.set_enabled(/* … */);
         goto B379;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B452;
-        if (x0 == 0) goto B472;
-        MasterDataManager.GetMasterBondsHonor(/* … */);
-        if (x0 == 0) goto B489;
-        _ = MasterBondsHonor.Rarity;
-        if (w8 != 0) goto B297;
-        UnresolvedCall();
-
-    B297:
-        AssetBundleNames.GetCommonMaterialThumbnailName(/* … */);
-        System.Int32.ToString(/* … */);
-        System.String.Concat(/* … */);
-        CallIndirect(x9);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B413;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B413;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B413;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        if (x8 == 0) goto B428;
+        if (x0 == 0) goto B447;
+        _ = UserDataManager.UserColorfulPassV2;
+        if (x0 == 0) goto B477;
+        _ = UserColorfulPassV2.HasColorfulPass;
+        if ((w0 & (1UL << 0)) == 0) goto B339;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B533;
+        _ = UserDataManager.UserColorfulPassV2;
+        if (x0 == 0) goto B534;
+        if (x23 == 0) goto B535;
+        MasterDataManager.GetMasterColorfulPassV2(/* … */);
+        if (x0 == 0) goto B536;
+        goto B340;
+        if (x8 == 0) goto B429;
         // cmp w8, #0
         if (ArmCondition.LE) goto B360;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B529;
         if (x0 == 0) goto B532;
-        MasterDataManager.GetMasterAvatarCoordinate(/* … */);
+        MasterDataManager.GetMasterAvatarAccessory(/* … */);
         goto B361;
-        if (w8 != 0) goto B308;
-        UnresolvedCall();
-
-    B308:
-        AssetBundleNames.GetCommonMaterialThumbnailName(/* … */);
-        CallIndirect(x9);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B385;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B385;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B385;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        if (x8 == 0) goto B429;
-        UnresolvedCall();
-        CallConstructor<PlayerFrameModel>(/* … */);
-        if (x22 == 0) goto B477;
-        PlayerFrameModel.GetThumbnailAssetBundleName(/* … */);
-        PlayerFrameModel.GetThumbnailAssetName(/* … */);
-        CallIndirect(x9);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B392;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B392;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B392;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B379;
-        if (x8 == 0) goto B430;
-        UIPartsThumbnail.SetQuantity(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B478;
-        if (x0 == 0) goto B490;
-        MasterDataManager.GetMasterBoostPresent(/* … */);
-        if (w8 != 0) goto B323;
+        if (x8 == 0) goto B448;
+        if (x0 == 0) goto B469;
+        MasterDataManager.GetMasterMysekaiMaterial(/* … */);
+        if (x8 == 0) goto B488;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (x23 == 0) goto B504;
+        if (w8 != 0) goto B116;
         UnresolvedCall();
 
-    B323:
-        AssetBundleNames.GetBoostPresentBundleName(/* … */);
-        if (x22 == 0) goto B514;
+    B116:
+        AssetBundleNames.GetMysekaiMaterialThumbnail(/* … */);
+        // cmp x8, #0
+        CallIndirect(x9);
+        if (x8 == 0) goto B520;
+        // cmp w8, #0
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B410;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B410;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B410;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B449;
+        _ = MasterDataManager.CustomProfileResourcesTable;
+        if (x0 == 0) goto B478;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+        AssetBundleNames.GetCustomProfileCollectionThumbnailName(/* … */);
+        if (x22 == 0) goto B372;
+        goto B373;
+        if (x8 == 0) goto B430;
+        UIPartsItemThumbnail.SetupMysekaiBlueprintThumbnail(/* … */);
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B383;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B383;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B383;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B450;
+        if (x0 == 0) goto B470;
+        MasterDataManager.GetMysekaiItem(/* … */);
+        if (x8 == 0) goto B489;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (x23 == 0) goto B505;
+        if (w8 != 0) goto B201;
+        UnresolvedCall();
+
+    B201:
+        AssetBundleNames.GetMysekaiItemThumbnail(/* … */);
+        // cmp x8, #0
+        CallIndirect(x9);
+        if (x8 == 0) goto B521;
+        // cmp w8, #0
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B412;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B412;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B412;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B451;
+        if (x0 == 0) goto B471;
+        MasterDataManager.GetMasterPenlight(/* … */);
+        if (w8 != 0) goto B70;
+        UnresolvedCall();
+
+    B70:
+        AssetBundleNames.GetPenglitThumbnailName(/* … */);
+        if (x22 == 0) goto B501;
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        UIPartsItemThumbnail.set_VisibleFrame(/* … */);
+        if (x0 == 0) goto B399;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B399;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B399;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        goto B379;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B452;
+        if (x0 == 0) goto B472;
+        MasterDataManager.GetMysekaiTool(/* … */);
+        if (x8 == 0) goto B490;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (x23 == 0) goto B506;
+        if (w8 != 0) goto B220;
+        UnresolvedCall();
+
+    B220:
+        AssetBundleNames.GetMysekaiToolThumbnail(/* … */);
+        // cmp x8, #0
+        CallIndirect(x9);
+        if (x8 == 0) goto B522;
+        // cmp w8, #0
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        if (x0 == 0) goto B413;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B413;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B413;
+        UnityEngine.Behaviour.set_enabled(/* … */);
         goto B379;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B453;
         if (x0 == 0) goto B473;
-        MasterDataManager.GetMasterMaterial(/* … */);
-        if (w8 != 0) goto B329;
+        MasterDataManager.GetMasterVirtualLiveTransitionItem(/* … */);
+        if (w8 != 0) goto B241;
         UnresolvedCall();
 
-    B329:
-        AssetBundleNames.GetMaterialThumbnailName(/* … */);
-        if (x24 == 0) goto B502;
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        CallIndirect(x9);
-        if (x8 == 0) goto B522;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        UIPartsItemThumbnail.set_VisibleFrame(/* … */);
-        goto B379;
-        if (w8 != 0) goto B334;
-        UnresolvedCall();
-
-    B334:
-        AssetBundleNames.GetTotalPowerThumbnailName(/* … */);
+    B241:
+        AssetBundleNames.GetVirtualLiveTransitionItemAssetBundleName(/* … */);
+        if (x22 == 0) goto B502;
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        UIPartsItemThumbnail.set_VisibleFrame(/* … */);
-        goto B379;
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        UIPartsItemThumbnail.set_VisibleFrame(/* … */);
-        goto B379;
-        if (w8 != 0) goto B338;
-        UnresolvedCall();
-
-    B338:
-        AssetBundleNames.GetAnother3DMVCutInThumbnailBundleName(/* … */);
-        CallIndirect(x9);
-        UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        UIPartsItemThumbnail.set_VisibleFrame(/* … */);
+        if (x0 == 0) goto B400;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B400;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B400;
+        UnityEngine.Behaviour.set_enabled(/* … */);
         goto B379;
 
     B339:
@@ -1325,11 +1347,11 @@ class UIPartsItemThumbnail
     B353:
 
     B354:
-        if (w8 != 0) goto B356;
+        if (w8 != 0) goto B363;
         UnresolvedCall();
 
-    B356:
-        AssetBundleNames.GetAvatarAccessoryThumbnailName(/* … */);
+    B363:
+        AssetBundleNames.GetAvatarCoordinateThumbnailName(/* … */);
         // cmp x22, #0
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
@@ -1344,11 +1366,11 @@ class UIPartsItemThumbnail
     B360:
 
     B361:
-        if (w8 != 0) goto B363;
+        if (w8 != 0) goto B356;
         UnresolvedCall();
 
-    B363:
-        AssetBundleNames.GetAvatarCoordinateThumbnailName(/* … */);
+    B356:
+        AssetBundleNames.GetAvatarAccessoryThumbnailName(/* … */);
         // cmp x22, #0
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
@@ -1379,11 +1401,11 @@ class UIPartsItemThumbnail
     B373:
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
-        if (x0 == 0) goto B408;
+        if (x0 == 0) goto B411;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B408;
+        if (x0 == 0) goto B411;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B408;
+        if (x0 == 0) goto B411;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B524;
         _ = UnityEngine.Component.gameObject;
@@ -2363,14 +2385,14 @@ class UIPartsItemThumbnail
 
     public void Setup(UserResource userResource, Action<AssetManager.BundleElement> onSuccess, Action<AssetManager.BundleElement> onError, Action<UserResource> onClick)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<UIPartsItemThumbnail.<>c__DisplayClass25_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -2406,16 +2428,16 @@ class UIPartsItemThumbnail
         _ = UserResource.ResourceType;
         // cmp w0, #0x25
         if ((w8 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B19;
 
     B8:
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
 
     B9:
         UnresolvedCall();
 
-    B10:
-        if (w8 == 0) goto B14;
+    B19:
+        if (w9 == 0) goto B21;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
 
@@ -2427,7 +2449,7 @@ class UIPartsItemThumbnail
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
 
-    B14:
+    B21:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
@@ -2461,11 +2483,11 @@ class UIPartsItemThumbnail
 
     public void Setup(string assetBundleName, string fileName, bool isTapToDetail)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         CallIndirect(x9);
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
         if (x0 == 0) goto B10;
@@ -2531,6 +2553,15 @@ class UIPartsItemThumbnail
         UnresolvedCall();
     }
 
+    public void SetupInnerTextFontAsset()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.UI.CustomTextMesh.SetDefaultFontDB);
+
+    B2:
+        UnresolvedCall();
+    }
+
     protected void SetupMysekaiBlueprintThumbnail(int blueprintId, Action<AssetManager.BundleElement> onSuccess, Action<AssetManager.BundleElement> onError)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -2593,10 +2624,10 @@ class UIPartsItemThumbnail
         if (x0 == 0) goto B38;
         MasterDataManager.GetMysekaiTool(/* … */);
         if (x0 == 0) goto B38;
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B57;
         UnresolvedCall();
 
-    B21:
+    B57:
         AssetBundleNames.GetMysekaiToolThumbnail(/* … */);
         if (x21 == 0) goto B38;
         // cmp x8, #0
@@ -2666,10 +2697,10 @@ class UIPartsItemThumbnail
         UnresolvedCall();
 
     B43:
-        if (w8 != 0) goto B45;
+        if (w8 != 0) goto B59;
         UnresolvedCall();
 
-    B45:
+    B59:
         CP.LogUtility.LogError(/* … */);
 
     B46:
@@ -2726,34 +2757,34 @@ class UIPartsItemThumbnail
         if (x0 == 0) goto B31;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B37;
         Mysekai.MysekaiFixtureUtility.IsFloorAppearance(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B38;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B34:
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B10:
+    B36:
         AssetBundleNames.GetMysekaiSurfaceAppearanceThumbnail(/* … */);
         UnresolvedCall();
         goto B17;
 
-    B11:
+    B37:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsFloorAppearance(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B34;
 
-    B12:
-        if (w8 == 0) goto B23;
+    B38:
+        if (w9 == 0) goto B43;
         Mysekai.MysekaiFixtureUtility.IsWallAppearance(/* … */);
         if (w0 == 0) goto B24;
 
-    B14:
-        if (w8 != 0) goto B16;
+    B40:
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B16:
+    B42:
         AssetBundleNames.GetMysekaiSurfaceAppearanceThumbnail(/* … */);
         UnresolvedCall();
 
@@ -2773,18 +2804,18 @@ class UIPartsItemThumbnail
         UnityEngine.Behaviour.set_enabled(/* … */);
         return;
 
-    B23:
+    B43:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsWallAppearance(/* … */);
-        if (w0 != 0) goto B14;
+        if (w0 != 0) goto B40;
 
     B24:
         // cmp w8, #2
         if (ArmCondition.NE) goto B28;
-        if (w8 != 0) goto B27;
+        if (w9 != 0) goto B46;
         UnresolvedCall();
 
-    B27:
+    B46:
         AssetBundleNames.GetMysekaiFixturePlantThumbnail(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -2841,10 +2872,10 @@ class UIPartsItemThumbnail
 
     public void ShowInnerText(bool isShow)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2855,10 +2886,10 @@ class UIPartsItemThumbnail
 
     public bool get_Interactable()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -2928,10 +2959,10 @@ class UIPartsItemThumbnail
 
     public void set_VisibleMask(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

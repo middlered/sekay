@@ -91,38 +91,38 @@ class UIPartsLiveMasterHonorLevel
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B22;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B10;
-        if (x21 != 0) goto B14;
+        if (w8 == 0) goto B24;
+        if (x1 != 0) goto B26;
         goto B11;
 
-    B10:
+    B24:
         UnresolvedCall();
-        if (x21 != 0) goto B14;
+        if (x1 != 0) goto B26;
 
     B11:
-        if (w9 != 0) goto B13;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B13:
+    B25:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B26:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B18;
-        if (x21 == 0) goto B19;
+        if (w8 == 0) goto B29;
+        if (x1 == 0) goto B19;
 
-    B16:
+    B28:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B22;
 
     B17:
         TailCall(Sekai.RankLive.NumberView.Setup);
 
-    B18:
+    B29:
         UnresolvedCall();
-        if (x21 != 0) goto B16;
+        if (x1 != 0) goto B28;
 
     B19:
         if (w9 != 0) goto B21;
@@ -193,7 +193,7 @@ class UIPartsLiveMasterHonorLevel
 
     public void SetColor(Color color)
     {
-        // Generated implementations: 2, 104 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -222,10 +222,10 @@ class UIPartsLiveMasterHonorLevel
 
     public void SetScrollTexture(Texture texture)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.RawImage.set_texture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -246,8 +246,8 @@ class UIPartsLiveMasterHonorLevel
 
     private void UpdateStarImages(uint honorLevel, HonorSlot slotType)
     {
-        // Generated implementations: 5, 1280 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 1272 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -256,21 +256,21 @@ class UIPartsLiveMasterHonorLevel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
         // cmp w22, #1
         if (ArmCondition.NE) goto B6;
-        if (w8 == 0) goto B9;
-        if (x22 != 0) goto B13;
+        if (w8 == 0) goto B33;
+        if (x22 != 0) goto B34;
         goto B10;
 
     B6:
         if (w8 == 0) goto B17;
-        if (x21 != 0) goto B21;
+        if (x21 != 0) goto B36;
         goto B18;
 
-    B9:
+    B33:
         UnresolvedCall();
-        if (x22 != 0) goto B13;
+        if (x22 != 0) goto B34;
 
     B10:
         if (w9 != 0) goto B12;
@@ -281,20 +281,20 @@ class UIPartsLiveMasterHonorLevel
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B34:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B15;
         UnresolvedCall();
 
     B15:
         // cmp w8, w9
-        if (ArmCondition.LS) goto B24;
+        if (ArmCondition.LS) goto B37;
         // fcmp s0, s1
         TailCall(Sekai.Honor.UIPartsLiveMasterHonorLevel.<UpdateStarImages>g__UpdateStarImagesInternal|11_0);
 
     B17:
         UnresolvedCall();
-        if (x21 != 0) goto B21;
+        if (x21 != 0) goto B36;
 
     B18:
         if (w9 != 0) goto B20;
@@ -305,18 +305,18 @@ class UIPartsLiveMasterHonorLevel
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B36:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B25;
-        if (x20 != 0) goto B29;
+        if (x20 != 0) goto B38;
         goto B26;
 
-    B24:
+    B37:
         TailCall(Sekai.Honor.UIPartsLiveMasterHonorLevel.<UpdateStarImages>g__UpdateStarImagesInternal|11_0);
 
     B25:
         UnresolvedCall();
-        if (x20 != 0) goto B29;
+        if (x20 != 0) goto B38;
 
     B26:
         if (w9 != 0) goto B28;
@@ -327,7 +327,7 @@ class UIPartsLiveMasterHonorLevel
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B29:
+    B38:
         TailCall(Sekai.Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>);
     }
 

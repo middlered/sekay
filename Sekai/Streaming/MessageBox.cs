@@ -35,34 +35,41 @@ class MessageBox
         if (ArmCondition.NE) goto B33;
 
     B4:
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B35;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
-        goto B28;
+        goto B37;
 
-    B7:
+    B35:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B28;
+        if ((w0 & (1UL << 0)) != 0) goto B37;
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B10:
+    B36:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B28;
-        if (w8 != 0) goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B11;
+
+    B37:
+
+    B28:
+        return Result();
+
+    B11:
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B13:
+    B38:
         UnityEngine.Object.DontDestroyOnLoad(/* … */);
-        if (x20 == 0) goto B32;
+        if (x19 == 0) goto B32;
         UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
-        if (x19 == 0) goto B32;
+        if (x20 == 0) goto B32;
         UnityEngine.Canvas.set_sortingOrder(/* … */);
 
     B17:
@@ -81,8 +88,8 @@ class MessageBox
         if (x19 == 0) goto B32;
         if (x0 == 0) goto B32;
         CallIndirect(x9);
-        if (w8 == 0) goto B29;
-        if (w8 == 0) goto B30;
+        if (w8 == 0) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
 
     B25:
         if (w8 == 0) goto B31;
@@ -90,15 +97,13 @@ class MessageBox
     B26:
         if (x0 == 0) goto B32;
 
-    B27:
+    B41:
         UnityEngine.GameObject.SetActive(/* … */);
+        goto B28;
 
-    B28:
-        return Result();
-
-    B29:
+    B42:
         UnresolvedCall();
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
 
     B30:
         UnresolvedCall();
@@ -106,7 +111,7 @@ class MessageBox
 
     B31:
         UnresolvedCall();
-        if (x0 != 0) goto B27;
+        if (x0 != 0) goto B41;
 
     B32:
         UnresolvedCall();
@@ -169,10 +174,10 @@ class MessageBox
     public MessageBox SetDefaultColor()
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B14;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 == 0) goto B9;
@@ -183,11 +188,11 @@ class MessageBox
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B13;
 
-    B7:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -210,13 +215,13 @@ class MessageBox
     public static void ShowError(string message, string buttonText = "OK", Action action)
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B13;
 
-    B2:
+    B11:
         _ = Streaming.MessageBox.Instance;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B14;
 
-    B3:
+    B12:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
 
@@ -227,14 +232,14 @@ class MessageBox
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B11;
 
-    B6:
+    B13:
         UnresolvedCall();
         _ = Streaming.MessageBox.Instance;
-        if (w8 != 0) goto B3;
+        if (w9 != 0) goto B12;
 
-    B7:
+    B14:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
@@ -250,13 +255,13 @@ class MessageBox
     public static void ShowInformation(string message, string buttonText = "OK", Action action)
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B17;
 
-    B2:
+    B15:
         _ = Streaming.MessageBox.Instance;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B18;
 
-    B3:
+    B16:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
 
@@ -267,21 +272,21 @@ class MessageBox
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B6:
+    B17:
         UnresolvedCall();
         _ = Streaming.MessageBox.Instance;
-        if (w8 != 0) goto B3;
+        if (w9 != 0) goto B16;
 
-    B7:
+    B18:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
 
     B8:
-        if (w8 == 0) goto B12;
-        if (w8 == 0) goto B13;
+        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
     B10:
         if (w8 == 0) goto B14;
@@ -289,9 +294,9 @@ class MessageBox
     B11:
         TailCall(Sekai.Streaming.MessageBox.ShowMessage);
 
-    B12:
+    B20:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
 
     B13:
         UnresolvedCall();
@@ -349,13 +354,13 @@ class MessageBox
     public static void ShowQuery(string message, string buttonText1 = "\u306F\u3044", string buttonText2 = "\u3044\u3044\u3048", Action action1, Action action2)
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B17;
 
-    B2:
+    B15:
         _ = Streaming.MessageBox.Instance;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B18;
 
-    B3:
+    B16:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
 
@@ -366,21 +371,21 @@ class MessageBox
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B6:
+    B17:
         UnresolvedCall();
         _ = Streaming.MessageBox.Instance;
-        if (w8 != 0) goto B3;
+        if (w9 != 0) goto B16;
 
-    B7:
+    B18:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
 
     B8:
-        if (w8 == 0) goto B12;
-        if (w8 == 0) goto B13;
+        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
     B10:
         if (w8 == 0) goto B14;
@@ -388,9 +393,9 @@ class MessageBox
     B11:
         TailCall(Sekai.Streaming.MessageBox.ShowMessage);
 
-    B12:
+    B20:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
 
     B13:
         UnresolvedCall();
@@ -410,50 +415,54 @@ class MessageBox
         if (x0 == 0) goto B34;
         CallIndirect(x9);
         System.String.IsNullOrEmpty(/* … */);
-        if (w8 == 0) goto B7;
+        if (w0 == 0) goto B45;
         UnresolvedCall();
         if (x0 == 0) goto B34;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B34;
-        goto B11;
-
-    B7:
-        UnresolvedCall();
-        if (x0 == 0) goto B34;
-        CallIndirect(x9);
-        if (x0 == 0) goto B34;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B34;
-
-    B11:
         UnityEngine.GameObject.SetActive(/* … */);
         System.String.IsNullOrEmpty(/* … */);
-        if (w8 == 0) goto B15;
+        if (w0 == 0) goto B47;
+
+    B41:
         UnresolvedCall();
         if (x0 == 0) goto B34;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B34;
-        goto B19;
-
-    B15:
-        UnresolvedCall();
-        if (x0 == 0) goto B34;
-        CallIndirect(x9);
-        if (x0 == 0) goto B34;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B34;
-
-    B19:
         UnityEngine.GameObject.SetActive(/* … */);
         System.String.IsNullOrEmpty(/* … */);
-        if (w8 == 0) goto B23;
+        if (w0 == 0) goto B49;
+
+    B44:
         UnresolvedCall();
         if (x0 == 0) goto B34;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B34;
         goto B27;
 
-    B23:
+    B45:
+        UnresolvedCall();
+        if (x0 == 0) goto B34;
+        CallIndirect(x9);
+        if (x0 == 0) goto B34;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B34;
+        UnityEngine.GameObject.SetActive(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if (w0 != 0) goto B41;
+
+    B47:
+        UnresolvedCall();
+        if (x0 == 0) goto B34;
+        CallIndirect(x9);
+        if (x0 == 0) goto B34;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B34;
+        UnityEngine.GameObject.SetActive(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if (w0 != 0) goto B44;
+
+    B49:
         UnresolvedCall();
         if (x0 == 0) goto B34;
         CallIndirect(x9);
@@ -528,10 +537,10 @@ class MessageBox
     B3:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w8 == 0) goto B10;
-        if (w9 != 0) goto B6;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B6:
+    B13:
         return Result();
 
     B7:
@@ -559,10 +568,10 @@ class MessageBox
 
     public bool get_Visible()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -596,10 +605,10 @@ class MessageBox
 
     public void set_Visible(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

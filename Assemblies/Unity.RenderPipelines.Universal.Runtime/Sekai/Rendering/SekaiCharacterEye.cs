@@ -153,30 +153,30 @@ class SekaiCharacterEye
 
     private void ApplyTiling(SekaiEyeTiling tiling, Material material)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        if (w8 == 0) goto B17;
 
-    B2:
-        if (w21 != 0) goto B6;
-        goto B8;
+    B15:
+        if (x22 != 0) goto B18;
+        goto B19;
 
-    B4:
+    B16:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B15;
 
-    B5:
+    B17:
         UnresolvedCall();
-        if (w21 == 0) goto B8;
+        if (x22 == 0) goto B19;
 
-    B6:
-        if (w8 == 0) goto B8;
+    B18:
+        if (w20 == 0) goto B19;
         goto B11;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B10:
+    B21:
 
     B11:
         if (x19 == 0) goto B13;
@@ -296,14 +296,14 @@ class SekaiCharacterEye
 
     private void GetMaterials(SkinnedMeshRenderer renderer)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B25;
+    B26:
+        if (x20 == 0) goto B25;
         _ = UnityEngine.Renderer.sharedMaterials;
         if (x0 == 0) goto B25;
         // cmp w8, #1
@@ -369,7 +369,7 @@ class SekaiCharacterEye
 
     public void Setup(IBlendShapeIndexTable blendShapeIndexTable, SetupType.Setup3DType setup3DType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -379,31 +379,27 @@ class SekaiCharacterEye
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnresolvedCall();
         Rendering.SekaiCharacterEye.TryGetRenderer(/* … */);
-        if (w8 == 0) goto B7;
+        if (w8 != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B8;
-
-    B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B6:
+    B30:
         TailCall(UnityEngine.Debug.LogError);
-
-    B7:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B4;
 
     B8:
         Rendering.SekaiCharacterEye.GetMaterials(/* … */);
         // cmp w8, #6
         if (ArmCondition.HI) goto B18;
         // tst w9, w10
-        if (ArmCondition.NE) goto B15;
+        if (ArmCondition.NE) goto B31;
         // tst w9, w10
         if (ArmCondition.EQ) goto B19;
         UnresolvedCall();
@@ -418,13 +414,13 @@ class SekaiCharacterEye
     B14:
         UnresolvedCall();
 
-    B15:
+    B31:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B17:
+    B33:
         UnityEngine.Debug.LogWarning(/* … */);
 
     B18:

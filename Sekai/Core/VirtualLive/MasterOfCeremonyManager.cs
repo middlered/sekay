@@ -55,12 +55,13 @@ class MasterOfCeremonyManager
     B5:
         // cmp x23, x8
         if (ArmCondition.GE) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
 
-    B8:
+    B34:
         UnresolvedCall();
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B19;
         // cmp x23, x9
         if (ArmCondition.HS) goto B33;
@@ -74,12 +75,13 @@ class MasterOfCeremonyManager
     B14:
         // cmp x20, x8
         if (ArmCondition.GE) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B17:
+    B35:
         UnresolvedCall();
-        if (w8 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
         if (x22 != 0) goto B14;
 
     B19:
@@ -99,10 +101,10 @@ class MasterOfCeremonyManager
         UnresolvedCall();
 
     B25:
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B27:
+    B37:
         CP.LogUtility.LogError(/* … */);
 
     B28:
@@ -231,13 +233,13 @@ class MasterOfCeremonyManager
 
     public void Setup(VirtualLiveController controller, Transform parent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
@@ -257,7 +259,7 @@ class MasterOfCeremonyManager
 
     public void SpawnCharacter(CharacterSpawnEvent spawnEvent, List<string> motionKeyList, List<string> facialKeyList, List<string> footMotionKeyList, float offset = 0)
     {
-        // Generated implementations: 1, 96 bytes total.
+        // Generated implementations: 1, 100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -290,21 +292,21 @@ class MasterOfCeremonyManager
         if (x0 == 0) goto B85;
         CallIndirect(x9);
         if (x0 == 0) goto B85;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B112;
 
     B10:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B13;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B112:
         UnresolvedCall();
-        goto B14;
+        goto B113;
 
     B13:
 
-    B14:
-        CallIndirect(x8);
+    B113:
+        CallIndirect(x9);
         UnityEngine.Resources.Load<object>(/* … */);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         UnresolvedCall();
@@ -313,10 +315,10 @@ class MasterOfCeremonyManager
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B114;
         UnresolvedCall();
 
-    B18:
+    B114:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B85;
@@ -339,13 +341,13 @@ class MasterOfCeremonyManager
 
     B27:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B35;
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+        if ((w0 & (1UL << 0)) == 0) goto B116;
+        if ((w9 & (1UL << 0)) != 0) goto B115;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B32;
         goto B33;
 
-    B31:
+    B115:
         if ((w9 & (1UL << 0)) != 0) goto B33;
 
     B32:
@@ -358,7 +360,7 @@ class MasterOfCeremonyManager
         Core.VirtualLive.PerformerModel.SetupMotion(/* … */);
         goto B27;
 
-    B35:
+    B116:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B36:
@@ -367,13 +369,13 @@ class MasterOfCeremonyManager
 
     B38:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B46;
-        if ((w9 & (1UL << 0)) != 0) goto B42;
+        if ((w0 & (1UL << 0)) == 0) goto B118;
+        if ((w9 & (1UL << 0)) != 0) goto B117;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B43;
         goto B44;
 
-    B42:
+    B117:
         if ((w9 & (1UL << 0)) != 0) goto B44;
 
     B43:
@@ -386,7 +388,7 @@ class MasterOfCeremonyManager
         Core.VirtualLive.PerformerModel.SetupFacial(/* … */);
         goto B38;
 
-    B46:
+    B118:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B47:
@@ -396,12 +398,12 @@ class MasterOfCeremonyManager
     B49:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B57;
-        if ((w9 & (1UL << 0)) != 0) goto B53;
+        if ((w9 & (1UL << 0)) != 0) goto B119;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B54;
         goto B55;
 
-    B53:
+    B119:
         if ((w9 & (1UL << 0)) != 0) goto B55;
 
     B54:
@@ -410,7 +412,7 @@ class MasterOfCeremonyManager
     B55:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B83;
+        if (x0 == 0) goto B127;
         Core.VirtualLive.PerformerModel.SetupFootMotion(/* … */);
         goto B49;
 
@@ -426,30 +428,31 @@ class MasterOfCeremonyManager
         Core.VirtualLive.PerformerModel.ResetSpringBone(/* … */);
         if (x0 == 0) goto B85;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B64;
+        if (w9 != 0) goto B122;
         UnresolvedCall();
 
-    B64:
+    B122:
         CP.GameObjectUtility.ChangeLayer(/* … */);
         if (x0 == 0) goto B85;
         CallIndirect(x9);
         if (x0 == 0) goto B85;
-        if (x9 == 0) goto B70;
+        if (x9 == 0) goto B124;
 
     B68:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B71;
         if (ArmCondition.NE) goto B68;
 
-    B70:
+    B124:
         UnresolvedCall();
-        goto B72;
+        goto B125;
 
     B71:
 
-    B72:
-        CallIndirect(x8);
-        if (w8 == 0) goto B76;
+    B125:
+        CallIndirect(x9);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B76;
         // fcmp s8, #0.0
         if (ArmCondition.LE) goto B76;
         UnresolvedCall();
@@ -476,7 +479,7 @@ class MasterOfCeremonyManager
         UnresolvedCall();
         goto B84;
 
-    B83:
+    B127:
         UnresolvedCall();
 
     B84:
@@ -490,52 +493,54 @@ class MasterOfCeremonyManager
     B87:
         UnresolvedCall();
         UnresolvedCall();
-        goto B96;
-        goto B96;
-        goto B100;
-        goto B100;
-        goto B104;
-        goto B104;
-        goto B96;
-        goto B100;
-        goto B104;
+        goto B129;
+        goto B128;
+        goto B133;
+        goto B133;
+        goto B137;
+        goto B137;
+        goto B128;
+        goto B133;
+        goto B137;
 
-    B96:
+    B128:
+
+    B129:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B99;
+        if (ArmCondition.NE) goto B132;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x23 == 0) goto B58;
         UnresolvedCall();
 
-    B99:
+    B132:
         UnresolvedCall();
         goto B108;
 
-    B100:
+    B133:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B103;
+        if (ArmCondition.NE) goto B136;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x24 == 0) goto B47;
         UnresolvedCall();
 
-    B103:
+    B136:
         UnresolvedCall();
         goto B108;
 
-    B104:
+    B137:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B107;
+        if (ArmCondition.NE) goto B98;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x25 == 0) goto B36;
         UnresolvedCall();
 
-    B107:
+    B98:
         UnresolvedCall();
 
     B108:
@@ -551,22 +556,22 @@ class MasterOfCeremonyManager
     B2:
         if (x0 == 0) goto B12;
         CallIndirect(x9);
-        if (x21 == 0) goto B12;
+        if (x20 == 0) goto B12;
         if (x0 == 0) goto B12;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B15;
 
     B7:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B10;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B15:
         UnresolvedCall();
-        goto B11;
+        goto B16;
 
     B10:
 
-    B11:
+    B16:
         TailJumpIndirect(x3);
 
     B12:
@@ -584,21 +589,21 @@ class MasterOfCeremonyManager
         CallIndirect(x9);
         if (x19 == 0) goto B31;
         if (x0 == 0) goto B31;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B34;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B35;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B34:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B12;
         goto B31;
 
-    B11:
-        CallIndirect(x8);
+    B35:
+        CallIndirect(x9);
         if (x0 == 0) goto B31;
 
     B12:
@@ -606,46 +611,41 @@ class MasterOfCeremonyManager
         if (x0 == 0) goto B31;
         UnityEngine.Transform.set_localPosition(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B15:
-        if (x21 == 0) goto B31;
+    B38:
+        if (x0 == 0) goto B31;
         UnityEngine.Transform.set_localEulerAngles(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B31;
         MasterDataManager.GetCharacter3D(/* … */);
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B43;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B31;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 == 0) goto B27;
-        if (x21 == 0) goto B28;
-
-    B21:
-        if (x19 != 0) goto B29;
-        goto B31;
-
-    B23:
-        _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
     B25:
-        if (x19 == 0) goto B31;
-        goto B30;
+        if (x19 == 0) goto B47;
+        if (x0 != 0) goto B48;
+        goto B31;
 
-    B27:
+    B43:
+        _ = UnityEngine.GameObject.transform;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
-        if (x21 != 0) goto B21;
 
-    B28:
-        if (x19 == 0) goto B31;
+    B45:
+        if (x0 == 0) goto B31;
+        TailCall(UnityEngine.Transform.set_localScale);
 
-    B29:
+    B47:
+        if (x0 == 0) goto B31;
 
-    B30:
+    B48:
         TailCall(UnityEngine.Transform.set_localScale);
 
     B31:
@@ -689,19 +689,19 @@ class MasterOfCeremonyManager
         // cmp w0, w9
         if (ArmCondition.HS) goto B27;
         if (x20 == 0) goto B26;
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B31;
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B14;
 
-    B10:
-        if (x22 == 0) goto B26;
+    B30:
+        if (x21 == 0) goto B26;
         if (x0 == 0) goto B26;
         TailCall(Sekai.Core.VirtualLive.PerformerLookAt.StartLookAtByPerformer);
 
-    B13:
+    B31:
         UnresolvedCall();
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B30;
 
     B14:
         if (x8 == 0) goto B22;
@@ -717,10 +717,10 @@ class MasterOfCeremonyManager
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B21:
+    B33:
         TailCall(CP.LogUtility.LogError);
 
     B22:
@@ -770,39 +770,39 @@ class MasterOfCeremonyManager
         if (x8 == 0) goto B51;
         CallIndirect(x10);
         if (x0 == 0) goto B51;
-        if (x9 == 0) goto B11;
+        if (x9 == 0) goto B54;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B55;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B54:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B14;
+        CallIndirect(x9);
+        if (x0 != 0) goto B56;
         goto B51;
 
-    B13:
-        CallIndirect(x8);
+    B55:
+        CallIndirect(x9);
         if (x0 == 0) goto B51;
 
-    B14:
-        if (x9 == 0) goto B18;
+    B56:
+        if (x9 == 0) goto B57;
 
     B16:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B58;
         if (ArmCondition.NE) goto B16;
 
-    B18:
+    B57:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B21;
         goto B51;
 
-    B20:
-        CallIndirect(x8);
+    B58:
+        CallIndirect(x9);
         if (x0 == 0) goto B51;
 
     B21:
@@ -1007,21 +1007,21 @@ class MasterOfCeremonyManager
         if (x0 == 0) goto B64;
         CallIndirect(x9);
         if (x0 == 0) goto B64;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B76;
 
     B6:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B9;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B76:
         UnresolvedCall();
-        goto B10;
+        goto B77;
 
     B9:
 
-    B10:
-        CallIndirect(x8);
+    B77:
+        CallIndirect(x9);
         if (w8 != 0) goto B12;
 
     B11:
@@ -1049,10 +1049,10 @@ class MasterOfCeremonyManager
         if (ArmCondition.HS) goto B65;
         if (x0 == 0) goto B64;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B24;
+        if (w9 != 0) goto B80;
         UnresolvedCall();
 
-    B24:
+    B80:
         UnityEngine.Object.Destroy(/* … */);
 
     B25:
@@ -1077,12 +1077,12 @@ class MasterOfCeremonyManager
     B34:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B46;
-        if ((w9 & (1UL << 0)) != 0) goto B38;
+        if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B39;
         goto B40;
 
-    B38:
+    B81:
         if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B39:
@@ -1110,41 +1110,41 @@ class MasterOfCeremonyManager
         if (x0 == 0) goto B64;
         CallIndirect(x9);
         if (x0 == 0) goto B64;
-        if (x9 == 0) goto B53;
+        if (x9 == 0) goto B83;
 
     B51:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B55;
+        if (ArmCondition.EQ) goto B84;
         if (ArmCondition.NE) goto B51;
 
-    B53:
+    B83:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B56;
         goto B64;
 
-    B55:
-        CallIndirect(x8);
+    B84:
+        CallIndirect(x9);
         if (x0 == 0) goto B64;
 
     B56:
         CallIndirect(x9);
         if (x0 == 0) goto B64;
-        if (x9 == 0) goto B61;
+        if (x9 == 0) goto B86;
 
     B59:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B62;
         if (ArmCondition.NE) goto B59;
 
-    B61:
+    B86:
         UnresolvedCall();
-        goto B63;
+        goto B87;
 
     B62:
 
-    B63:
-        CallIndirect(x8);
+    B87:
+        CallIndirect(x9);
         return;
 
     B64:
@@ -1155,22 +1155,22 @@ class MasterOfCeremonyManager
 
     B66:
         UnresolvedCall();
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
 
-    B71:
+    B88:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B74;
+        if (ArmCondition.NE) goto B91;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B47;
         UnresolvedCall();
 
-    B74:
+    B91:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1178,7 +1178,7 @@ class MasterOfCeremonyManager
 
     public void UnspawnCharacter(CharacterUnspawnEvent unspawnEvent, float offset = 0)
     {
-        // Generated implementations: 2, 636 bytes total.
+        // Generated implementations: 2, 632 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1208,7 +1208,8 @@ class MasterOfCeremonyManager
         if (x0 == 0) goto B19;
         Core.VirtualLive.PerformerModel.OnUnspawn(/* … */);
         if (x8 == 0) goto B19;
-        if (w8 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         // fcmp s8, #0.0
         if (ArmCondition.LE) goto B18;
         if (x0 == 0) goto B19;
@@ -1239,38 +1240,38 @@ class MasterOfCeremonyManager
         if (x0 == 0) goto B20;
         CallIndirect(x9);
         if (x0 == 0) goto B20;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B22;
 
     B7:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B10;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B22:
         UnresolvedCall();
-        goto B11;
+        goto B23;
 
     B10:
 
-    B11:
-        CallIndirect(x8);
+    B23:
+        CallIndirect(x9);
         if (x0 == 0) goto B20;
         CallIndirect(x9);
         if (x0 == 0) goto B20;
-        if (x9 == 0) goto B17;
+        if (x9 == 0) goto B25;
 
     B15:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B18;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B25:
         UnresolvedCall();
-        goto B19;
+        goto B26;
 
     B18:
 
-    B19:
+    B26:
         TailJumpIndirect(x3);
 
     B20:
@@ -1288,21 +1289,21 @@ class MasterOfCeremonyManager
         if (x0 == 0) goto B21;
         CallIndirect(x9);
         if (x0 == 0) goto B21;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B23;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B24;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B23:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B12;
         goto B21;
 
-    B11:
-        CallIndirect(x8);
+    B24:
+        CallIndirect(x9);
         if (x0 == 0) goto B21;
 
     B12:
@@ -1337,22 +1338,22 @@ class MasterOfCeremonyManager
     B2:
         if (x0 == 0) goto B12;
         CallIndirect(x9);
-        if (x20 == 0) goto B12;
+        if (x19 == 0) goto B12;
         if (x0 == 0) goto B12;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B15;
 
     B7:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B10;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B15:
         UnresolvedCall();
-        goto B11;
+        goto B16;
 
     B10:
 
-    B11:
+    B16:
         TailJumpIndirect(x2);
 
     B12:

@@ -5,10 +5,10 @@ class MysekaiBGMSelectGridFancyCell
 {
     public MysekaiBGMSelectGridFancyCell()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(FancyScrollView.FancyCell<__Il2CppFullySharedGenericType, object>..ctor);
     }
 
@@ -16,26 +16,25 @@ class MysekaiBGMSelectGridFancyCell
     {
         if (x8 == 0) goto B14;
         if (x1 == 0) goto B12;
-        goto B10;
+        goto B16;
 
-    B3:
-        if (x0 == 0) goto B14;
-        CallIndirect(x9);
-        if (x8 != 0) goto B10;
-        goto B14;
-
-    B6:
-        if (x9 == 0) goto B14;
-        // cmp x10, x11
-        if (ArmCondition.GE) goto B3;
-        if (x0 == 0) goto B14;
-        CallIndirect(x9);
+    B15:
         if (x8 == 0) goto B14;
 
-    B10:
+    B16:
         // cmp x10, x9
-        if (ArmCondition.LT) goto B6;
-        goto B13;
+        if (ArmCondition.GE) goto B13;
+        if (x9 == 0) goto B14;
+        // cmp x10, x11
+        if (ArmCondition.GE) goto B18;
+        if (x0 == 0) goto B14;
+        CallIndirect(x9);
+        goto B15;
+
+    B18:
+        if (x0 == 0) goto B14;
+        CallIndirect(x9);
+        goto B15;
 
     B12:
         // cmp w8, #0

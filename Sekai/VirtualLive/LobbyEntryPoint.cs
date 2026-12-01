@@ -57,14 +57,14 @@ class LobbyEntryPoint
         if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
         SoundManager.SetupVolume(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B13:
+    B19:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<OutGameBackgroundPlayer>(/* … */);
-        if (x19 == 0) goto B17;
+        if (x20 == 0) goto B17;
         UnresolvedCall();
         _ = VirtualLive.LobbyEntryPoint.BootMode;
         // cmp w0, #0

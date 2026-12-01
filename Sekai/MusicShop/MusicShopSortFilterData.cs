@@ -5,16 +5,16 @@ class MusicShopSortFilterData
 {
     public MusicShopSortFilterData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<MusicShop.FilteredData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicShop.SortData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(System.Object..ctor);
     }

@@ -35,13 +35,13 @@ class FloorEditState
         if (x0 == 0) goto B27;
         Mysekai.MysekaiSiteModel.GetGridData(/* … */);
         if (x0 == 0) goto B27;
-        if (w8 == 0) goto B20;
-        // cmp w25, #1
+        if (w8 == 0) goto B37;
+        // cmp w24, #1
         if (ArmCondition.LT) goto B21;
 
-    B7:
+    B29:
 
-    B8:
+    B30:
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
@@ -55,24 +55,24 @@ class FloorEditState
     B14:
         _ = Mysekai.TileData.IsNull;
         if (w0 != 0) goto B23;
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B34;
         UnresolvedCall();
 
-    B17:
+    B34:
         Mysekai.SiteLayoutUtility.IsExistsObj(/* … */);
         if (w0 == 0) goto B26;
-        // cmp w25, w8, sxtb
-        if (ArmCondition.GT) goto B8;
-        goto B22;
+        // cmp w24, w27, sxtb
+        if (ArmCondition.GT) goto B30;
+        goto B38;
 
-    B20:
+    B37:
         UnresolvedCall();
-        // cmp w25, #1
-        if (ArmCondition.GE) goto B7;
+        // cmp w24, #1
+        if (ArmCondition.GE) goto B29;
 
     B21:
 
-    B22:
+    B38:
         goto B26;
 
     B23:
@@ -113,29 +113,29 @@ class FloorEditState
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         _ = UnityEngine.Transform.position;
-        if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B9;
         _ = UnityEngine.Transform.position;
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         TailCall(Sekai.Mysekai.MysekaiUtility.PositionToGridPosition);
 
-    B11:
+    B9:
         UnresolvedCall();
     }
 
     private bool CanMoveFixture(Ray ray)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -193,7 +193,7 @@ class FloorEditState
         if (x22 == 0) goto B10;
         _ = Mysekai.FixtureController.Center;
         if (x21 == 0) goto B10;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -216,7 +216,7 @@ class FloorEditState
 
     private UniTask<FixtureController> CreateFixtureController(FixtureSelectorEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 3836 bytes, 255 blocks, 71 conditional branches.
+        // Async MoveNext: 3864 bytes, 262 blocks, 79 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MasterDataManager.GetMasterCustomFixtures x1
@@ -232,17 +232,17 @@ class FloorEditState
         // Async call: Sekai.Mysekai.MysekaiSiteView.CreateFixture x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 3988 bytes total.
+        // Generated implementations: 3, 4016 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -274,21 +274,21 @@ class FloorEditState
         if (x0 == 0) goto B30;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B30;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B39;
 
     B10:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B40;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B39:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 != 0) goto B15;
         goto B30;
 
-    B14:
-        CallIndirect(x8);
+    B40:
+        CallIndirect(x9);
         if (x0 == 0) goto B30;
 
     B15:
@@ -303,12 +303,12 @@ class FloorEditState
     B18:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B41:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -335,21 +335,21 @@ class FloorEditState
 
     B30:
         UnresolvedCall();
-        goto B34;
-        goto B34;
-        goto B34;
-        goto B34;
+        goto B42;
+        goto B42;
+        goto B42;
+        goto B42;
 
-    B34:
+    B42:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.NE) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B29;
         UnresolvedCall();
 
-    B37:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -367,40 +367,41 @@ class FloorEditState
         if (x0 == 0) goto B43;
         Mysekai.MysekaiSiteModel.GetGridData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B43;
+        if (x19 == 0) goto B43;
         _ = Mysekai.FixtureController.FixtureId;
         if (x23 == 0) goto B43;
         MasterDataManager.GetMasterFixture(/* … */);
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B46;
         // cmn w8, #2
-        if (x8 != 0) goto B10;
+        if (x21 != 0) goto B10;
         goto B43;
 
-    B9:
-        if (x8 == 0) goto B43;
+    B46:
+        if (x21 == 0) goto B43;
 
     B10:
         if (x0 == 0) goto B43;
         Mysekai.TileDataDictionary.ContainsKey(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B52;
         Mysekai.FixtureController.SetGridPosition(/* … */);
-        if (x23 == 0) goto B43;
-        if (w8 == 0) goto B16;
+        if (x2 == 0) goto B43;
+        if (w9 == 0) goto B51;
         Mysekai.SiteLayoutUtility.CanPutFloor(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B17;
+        if ((w0 & (1UL << 0)) == 0) goto B52;
         goto B42;
 
-    B16:
+    B51:
         UnresolvedCall();
         Mysekai.SiteLayoutUtility.CanPutFloor(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B42;
 
-    B17:
+    B52:
         // cmp w8, w9
-        // cmp w8, #0x1e
-        // cmp w28, #1
-        if ((w25 & (1UL << 0)) == 0) goto B25;
+        // cmp w9, #0x1e
+        // cmp w9, #1
+        if ((w20 & (1UL << 0)) == 0) goto B25;
         if (ArmCondition.LT) goto B37;
+        // cmp w8, #1
 
     B20:
         Mysekai.FloorEditState.SearchSpiralOnPlane(/* … */);
@@ -410,47 +411,44 @@ class FloorEditState
     B22:
         Mysekai.GridPosition.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B41;
-        // cmp w28, w20
         if (ArmCondition.NE) goto B20;
         goto B37;
 
     B25:
         if (ArmCondition.LT) goto B37;
-        goto B28;
+        // cmp w8, #1
+        goto B57;
 
-    B27:
-        // cmp w23, w28
+    B56:
+        // cmp w23, w9
         if (ArmCondition.EQ) goto B37;
 
-    B28:
-        if (w8 != 0) goto B30;
+    B57:
+        if (w8 != 0) goto B58;
         UnresolvedCall();
 
-    B30:
+    B58:
         // cmp w9, w10
         // cmp w8, w20
-        if (ArmCondition.GT) goto B27;
+        if (ArmCondition.GT) goto B56;
 
-    B32:
+    B59:
         Mysekai.FloorEditState.SearchSpiralOnPlane(/* … */);
         if (w8 != 0) goto B34;
         UnresolvedCall();
 
     B34:
         Mysekai.GridPosition.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B40;
+        if ((w0 & (1UL << 0)) != 0) goto B41;
         // cmp w28, w20
-        if (ArmCondition.LT) goto B32;
-        goto B27;
+        if (ArmCondition.LT) goto B59;
+        goto B56;
 
     B37:
         if (w8 != 0) goto B39;
         UnresolvedCall();
 
     B39:
-        goto B42;
-
-    B40:
         goto B42;
 
     B41:
@@ -464,7 +462,7 @@ class FloorEditState
 
     private GridPosition GetSelectTile(Ray ray)
     {
-        // Generated implementations: 2, 500 bytes total.
+        // Generated implementations: 2, 504 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -499,10 +497,10 @@ class FloorEditState
 
     B7:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAll(/* … */);
-        if (w8 == 0) goto B29;
-        if (x22 == 0) goto B30;
+        if (w8 == 0) goto B59;
+        if (x1 == 0) goto B30;
 
-    B9:
+    B57:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
         if (w8 == 0) goto B33;
 
@@ -512,12 +510,12 @@ class FloorEditState
     B11:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
         goto B17;
 
-    B15:
+    B58:
         if ((w9 & (1UL << 0)) != 0) goto B17;
 
     B16:
@@ -559,9 +557,9 @@ class FloorEditState
     B28:
         UnresolvedCall();
 
-    B29:
+    B59:
         UnresolvedCall();
-        if (x22 != 0) goto B9;
+        if (x1 != 0) goto B57;
 
     B30:
         if (w9 != 0) goto B32;
@@ -667,12 +665,12 @@ class FloorEditState
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B75:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -713,7 +711,7 @@ class FloorEditState
         Mysekai.FieldPosition.FromRaycastHit(/* … */);
         Mysekai.FieldPosition.ToGridPosition(/* … */);
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        goto B34;
+        goto B77;
 
     B30:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -724,7 +722,7 @@ class FloorEditState
 
     B33:
 
-    B34:
+    B77:
         return Result();
 
     B35:
@@ -780,39 +778,39 @@ class FloorEditState
         UnresolvedCall();
 
     B49:
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
+        goto B78;
 
-    B71:
+    B78:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B74;
+        if (ArmCondition.NE) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B31;
         UnresolvedCall();
 
-    B74:
+    B81:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -858,12 +856,12 @@ class FloorEditState
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B47;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B94;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B94:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:
@@ -898,15 +896,11 @@ class FloorEditState
         if (x0 == 0) goto B60;
         Mysekai.FixtureManager.GetFixture(/* … */);
         if (x0 == 0) goto B8;
-        if (w8 == 0) goto B30;
-        if (w8 != 0) goto B31;
-        goto B37;
-
-    B30:
+        if ((w8 & (1UL << 0)) != 0) goto B97;
         UnresolvedCall();
-        if (w8 == 0) goto B37;
 
-    B31:
+    B97:
+        if ((w8 & (1UL << 0)) == 0) goto B37;
         _ = Mysekai.FixtureController.FixtureId;
         if (w8 != 0) goto B33;
         UnresolvedCall();
@@ -995,48 +989,48 @@ class FloorEditState
         UnresolvedCall();
 
     B61:
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
-        goto B89;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
 
-    B89:
+    B98:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B93;
+        if (ArmCondition.NE) goto B101;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B92;
+        if (x19 != 0) goto B100;
         goto B49;
 
-    B92:
+    B100:
         UnresolvedCall();
 
-    B93:
+    B101:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1044,15 +1038,15 @@ class FloorEditState
 
     private void HideActionSelector(UpdateEditActionSelectorEventData.ContentListSetType setType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1087,23 +1081,24 @@ class FloorEditState
         if (x8 == 0) goto B13;
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
-        if (x9 == 0) goto B14;
-        if (x8 == 0) goto B14;
-        if (x0 == 0) goto B14;
+        if (x9 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
         Mysekai.TutorialGuideController.CanFinishTutorialGuide(/* … */);
         if (w0 == 0) goto B13;
-        if (x20 == 0) goto B14;
-        if (x8 == 0) goto B14;
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
+        if (x2 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if (w9 == 0) goto B18;
         TailCall(Sekai.Mysekai.SiteLayoutUtility.CanPutFloor);
 
     B13:
         return Result();
 
-    B14:
+    B18:
+        UnresolvedCall();
+        TailCall(Sekai.Mysekai.SiteLayoutUtility.CanPutFloor);
+
+    B11:
         UnresolvedCall();
     }
 
@@ -1119,26 +1114,26 @@ class FloorEditState
         Mysekai.FixtureManager.GetFixture(/* … */);
         if (x0 == 0) goto B10;
         _ = Mysekai.FixtureController.FixtureId;
-        if (w8 == 0) goto B7;
+        if (w9 == 0) goto B16;
         Mysekai.MysekaiFixtureUtility.IsFence(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B17;
         goto B10;
 
-    B7:
+    B16:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsFence(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
 
-    B8:
+    B17:
         _ = Mysekai.FixtureController.FixtureId;
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B19;
         Mysekai.MysekaiFixtureUtility.IsRoad(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
 
     B10:
         return Result();
 
-    B11:
+    B19:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsRoad(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
@@ -1166,22 +1161,24 @@ class FloorEditState
 
     private void OnClickCancelButtonCaseTutorial()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B38;
+        if ((w8 & (1UL << 0)) == 0) goto B39;
 
-    B2:
-        if (w8 != 0) goto B6;
+    B37:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B6;
         goto B34;
 
-    B4:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
 
-    B5:
+    B39:
         UnresolvedCall();
-        if (w8 == 0) goto B34;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B34;
 
     B6:
         if (w8 != 0) goto B8;
@@ -1262,7 +1259,7 @@ class FloorEditState
         UnresolvedCall();
 
     B2:
-        if (x1 == 0) goto B14;
+        if (x1 == 0) goto B19;
         Mysekai.FloorEditState.RemovePutData(/* … */);
         Mysekai.FloorEditState.UpdateTileData(/* … */);
         Mysekai.LayoutEditorStateBase.RegisterLayoutCheckCallback(/* … */);
@@ -1286,12 +1283,12 @@ class FloorEditState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.LayoutEditEventData>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x22 == 0) goto B15;
         Mysekai.EventDispatcher.Publish(/* … */);
         Mysekai.FloorEditState.HideActionSelector(/* … */);
         TailCall(Sekai.Mysekai.FloorEditState.OnClickCancelButtonCaseTutorial);
 
-    B14:
+    B19:
         return;
 
     B15:
@@ -1300,7 +1297,7 @@ class FloorEditState
 
     public override UniTask OnClickFixtureSelectCell(FixtureSelectorEventData eventData, CancellationToken ct)
     {
-        // Async MoveNext: 1708 bytes, 115 blocks, 49 conditional branches.
+        // Async MoveNext: 1684 bytes, 113 blocks, 47 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterSystemFixture x1
         // Async call: Sekai.Mysekai.FixtureSelectorEventData.get_FixtureId x1
@@ -1310,11 +1307,11 @@ class FloorEditState
         // Async call: Sekai.Mysekai.FloorEditState.PutFixture x1
         // Async call: Sekai.Mysekai.FloorEditState.Reset x1
         // Async call: Sekai.Mysekai.LayoutEditorStateBase.UnSelectFixture x1
-        // Generated implementations: 2, 1720 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1696 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1364,19 +1361,19 @@ class FloorEditState
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
         Mysekai.FixtureController.GetGridPosition(/* … */);
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B17:
+    B29:
         Mysekai.GridPosition.op_Subtraction(/* … */);
         Mysekai.FloorEditState.PlayDragSE(/* … */);
         Mysekai.FloorEditState.UpdateEditTargetStackFixture(/* … */);
-        if (x20 == 0) goto B26;
+        if (x2 == 0) goto B26;
         if (x8 == 0) goto B26;
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B21:
+    B32:
         Mysekai.SiteLayoutUtility.CanPutFloor(/* … */);
         if (x1 == 0) goto B26;
         if (x8 == 0) goto B26;
@@ -1402,21 +1399,20 @@ class FloorEditState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         if (x8 == 0) goto B11;
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
 
-    B7:
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         TailCall(Sekai.Mysekai.FloorEditState.OnDragEndCaseTutorial);
 
     B8:
         return;
 
-    B9:
-        UnresolvedCall();
-        if (w8 != 0) goto B7;
-
-    B10:
+    B17:
         TailCall(Sekai.Mysekai.FloorEditState.OnDragEndCaseNormal);
 
     B11:
@@ -1686,7 +1682,7 @@ class FloorEditState
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
         Mysekai.FixtureController.GetGridPosition(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
     B11:
@@ -1697,12 +1693,12 @@ class FloorEditState
     B13:
         if (x8 == 0) goto B25;
         Mysekai.FloorEditState.RotationToRightStackedFixture(/* … */);
-        if (x21 == 0) goto B25;
+        if (x2 == 0) goto B25;
         if (x8 == 0) goto B25;
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B31;
         UnresolvedCall();
 
-    B18:
+    B31:
         Mysekai.SiteLayoutUtility.CanPutFloor(/* … */);
         if (x1 == 0) goto B25;
         if (x0 == 0) goto B25;
@@ -1724,11 +1720,11 @@ class FloorEditState
 
     protected override void OnReceiveDuoDragEventData(GestureEventData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B8;
+    B11:
+        if (x19 == 0) goto B8;
         // cmp w8, #2
         if (ArmCondition.NE) goto B5;
         TailCall(Sekai.Mysekai.FloorEditState.UpdateActionSelector);
@@ -1769,7 +1765,7 @@ class FloorEditState
 
     private UniTask OnReceiveHouseSelectorEvent(FixtureSelectorEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 3608 bytes, 208 blocks, 87 conditional branches.
+        // Async MoveNext: 3536 bytes, 203 blocks, 82 conditional branches.
         // Async call: CP.LogUtility.LogException x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -1785,11 +1781,11 @@ class FloorEditState
         // Async call: System.Object..ctor x1
         // Async call: System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture x1
         // Async call: System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw x1
-        // Generated implementations: 4, 3644 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3572 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1801,11 +1797,11 @@ class FloorEditState
 
     protected override void OnReceivePinchInOutEventData(GestureEventData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B8;
+    B11:
+        if (x19 == 0) goto B8;
         // cmp w8, #2
         if (ArmCondition.NE) goto B5;
         TailCall(Sekai.Mysekai.FloorEditState.UpdateActionSelector);
@@ -1880,7 +1876,7 @@ class FloorEditState
         Mysekai.GridPosition.op_Subtraction(/* … */);
         // tst w0, #0xff00
         if (ArmCondition.NE) goto B10;
-        goto B6;
+        goto B18;
 
     B4:
         UnresolvedCall();
@@ -1895,14 +1891,14 @@ class FloorEditState
         // tst w0, #0xff00
         if (ArmCondition.NE) goto B10;
 
-    B6:
-        if (w8 == 0) goto B9;
+    B18:
+        if (w9 == 0) goto B19;
         if (w8 != 0) goto B10;
 
     B8:
         return;
 
-    B9:
+    B19:
         UnresolvedCall();
         if (w8 == 0) goto B8;
 
@@ -1927,7 +1923,7 @@ class FloorEditState
 
     private UniTask PutFixture(FixtureSelectorEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 4348 bytes, 322 blocks, 110 conditional branches.
+        // Async MoveNext: 4288 bytes, 320 blocks, 107 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x3
@@ -1975,11 +1971,11 @@ class FloorEditState
         // Async call: Sekai.Mysekai.UpdateEditActionSelectorEventData..ctor x1
         // Async call: UnityEngine.Component.get_transform x3
         // Async call: UnityEngine.Transform.get_position x3
-        // Generated implementations: 2, 4360 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 4300 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2030,12 +2026,12 @@ class FloorEditState
     B6:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -2139,12 +2135,12 @@ class FloorEditState
     B6:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B63:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -2169,12 +2165,12 @@ class FloorEditState
     B18:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B64:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -2306,12 +2302,12 @@ class FloorEditState
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
         goto B20;
 
-    B18:
+    B29:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B19:
@@ -2361,7 +2357,8 @@ class FloorEditState
 
     B2:
         if (x20 == 0) goto B28;
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
         Mysekai.FixtureSiteLayoutedManager.RemoveSiteLayoutedData(/* … */);
@@ -2383,10 +2380,10 @@ class FloorEditState
         if (x0 == 0) goto B29;
         _ = Mysekai.MysekaiSiteModel.SiteType;
         if (x8 == 0) goto B29;
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B18:
+    B38:
         Mysekai.MysekaiFixtureUtility.AdjustStackPosition(/* … */);
         if (x0 == 0) goto B29;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -2394,12 +2391,12 @@ class FloorEditState
     B20:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B25;
         goto B26;
 
-    B24:
+    B39:
         if ((w9 & (1UL << 0)) != 0) goto B26;
 
     B25:
@@ -2600,38 +2597,38 @@ class FloorEditState
 
     B56:
         UnresolvedCall();
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
 
-    B78:
+    B85:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B82;
+        if (ArmCondition.NE) goto B87;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B41;
         goto B48;
 
-    B82:
+    B87:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2748,20 +2745,20 @@ class FloorEditState
         if (x8 == 0) goto B36;
         if (x0 == 0) goto B36;
         _ = Mysekai.FixtureController.FixtureId;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B39;
         UnresolvedCall();
 
-    B12:
+    B39:
         Mysekai.MysekaiFixtureUtility.GetPutLayoutType(/* … */);
         if (x8 == 0) goto B36;
         if (x0 == 0) goto B36;
         Mysekai.TutorialGuideController.IsTutorialNavigation(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B24;
         _ = Mysekai.FixtureController.FixtureId;
-        if (w8 != 0) goto B17;
+        if (w9 != 0) goto B42;
         UnresolvedCall();
 
-    B17:
+    B42:
         Mysekai.MysekaiFixtureUtility.IsBlock(/* … */);
         _ = Mysekai.FixtureController.LayoutData;
         if (x0 == 0) goto B36;
@@ -2807,10 +2804,10 @@ class FloorEditState
         if (x0 == 0) goto B36;
         Mysekai.LayoutEditData.SetStackedFixtures(/* … */);
         _ = Mysekai.FixtureController.FixtureId;
-        if ((w8 & (1UL << 0)) != 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
-    B34:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2866,14 +2863,14 @@ class FloorEditState
         if (x8 == 0) goto B47;
         if (x0 == 0) goto B47;
         Mysekai.FixtureController.GetGridPosition(/* … */);
-        if (w8 == 0) goto B21;
+        if (w9 == 0) goto B49;
         // cmp w8, #1
         if (ArmCondition.GE) goto B22;
 
     B20:
         return;
 
-    B21:
+    B49:
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.LT) goto B20;
@@ -2882,7 +2879,7 @@ class FloorEditState
         if (x8 == 0) goto B47;
         if (x0 == 0) goto B47;
         Mysekai.FixtureController.GetGridPosition(/* … */);
-        if (w8 != 0) goto B26;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
     B26:
@@ -2917,10 +2914,10 @@ class FloorEditState
         Mysekai.FixtureManager.GetFixture(/* … */);
         if (x0 == 0) goto B20;
         _ = Mysekai.FixtureController.FixtureId;
-        if (w8 != 0) goto B41;
+        if (w9 != 0) goto B54;
         UnresolvedCall();
 
-    B41:
+    B54:
         Mysekai.MysekaiFixtureUtility.IsPutBase(/* … */);
         if (w0 == 0) goto B20;
         if (x8 == 0) goto B47;
@@ -3034,7 +3031,7 @@ class FloorEditState
 
     private UniTask ShowTutorialGuide(int fixtureId)
     {
-        // Async MoveNext: 1372 bytes, 101 blocks, 41 conditional branches.
+        // Async MoveNext: 1316 bytes, 98 blocks, 38 conditional branches.
         // Async call: Sekai.Mysekai.ScreenLayerSiteEditMode.get_SaveButton x1
         // Async call: Sekai.Mysekai.TutorialGuideController.IsTutorialGuid x1
         // Async call: Sekai.Mysekai.TutorialGuideController.ShowTutorialGuideFixture x1
@@ -3042,11 +3039,11 @@ class FloorEditState
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 2, 1384 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1328 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3081,10 +3078,10 @@ class FloorEditState
         // Async call: Sekai.Mysekai.UpdateEditActionSelectorEventData..ctor x1
         // Async call: Sekai.Mysekai.UpdateFixtureEventData..ctor x2
         // Generated implementations: 2, 2876 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3106,11 +3103,11 @@ class FloorEditState
         if (w0 == 0) goto B10;
         if (x19 == 0) goto B11;
         Mysekai.FixtureController.SetGridPosition(/* … */);
-        if (x20 == 0) goto B11;
-        if (w8 != 0) goto B9;
+        if (x2 == 0) goto B11;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B9:
+    B15:
         TailCall(Sekai.Mysekai.SiteLayoutUtility.CanPutFloor);
 
     B10:
@@ -3134,9 +3131,9 @@ class FloorEditState
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
         Mysekai.FixtureController.CanRotation(/* … */);
-        if (x23 == 0) goto B26;
+        if (x2 == 0) goto B26;
         if (x8 == 0) goto B26;
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B30;
         Mysekai.SiteLayoutUtility.CanPutFloor(/* … */);
         if (w0 == 0) goto B16;
 
@@ -3150,7 +3147,7 @@ class FloorEditState
     B14:
         return;
 
-    B15:
+    B30:
         UnresolvedCall();
         Mysekai.SiteLayoutUtility.CanPutFloor(/* … */);
         if (w0 != 0) goto B10;
@@ -3167,7 +3164,6 @@ class FloorEditState
 
     B22:
         if (x8 == 0) goto B26;
-        // cmp w9, #0
 
     B24:
         UnresolvedCall();
@@ -3187,33 +3183,33 @@ class FloorEditState
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B13;
-        if (x20 == 0) goto B13;
+        if (x8 == 0) goto B11;
+        if (x20 == 0) goto B11;
         _ = Mysekai.FixtureController.LayoutData;
         Mysekai.FloorEditState.ClampPosition(/* … */);
         Mysekai.FixtureController.SetGridPosition(/* … */);
-        if (x23 == 0) goto B13;
+        if (x23 == 0) goto B11;
         Mysekai.FloorEditState.AdjustSelectTileHeight(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B7;
         UnresolvedCall();
 
     B7:
         CallConstructor<Mysekai.GridPosition>(/* … */);
         Mysekai.FixtureController.SetGridPosition(/* … */);
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
         _ = Mysekai.MysekaiSiteModel.SiteType;
-        if (x8 == 0) goto B13;
-        if (w8 != 0) goto B12;
+        if (x8 == 0) goto B11;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
         Mysekai.MysekaiFixtureUtility.AdjustStackPosition(/* … */);
         Mysekai.GridPosition.op_Subtraction(/* … */);
         Mysekai.FloorEditState.UpdateStackedFixturesPositions(/* … */);
         return;
 
-    B13:
+    B11:
         UnresolvedCall();
     }
 
@@ -3224,31 +3220,31 @@ class FloorEditState
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B13;
-        if (x19 == 0) goto B13;
+        if (x8 == 0) goto B11;
+        if (x19 == 0) goto B11;
         _ = Mysekai.FixtureController.LayoutData;
         Mysekai.FloorEditState.ClampPosition(/* … */);
         Mysekai.FixtureController.SetGridPosition(/* … */);
-        if (x22 == 0) goto B13;
+        if (x22 == 0) goto B11;
         Mysekai.FloorEditState.AdjustSelectTileHeight(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B7;
         UnresolvedCall();
 
     B7:
         CallConstructor<Mysekai.GridPosition>(/* … */);
         Mysekai.FixtureController.SetGridPosition(/* … */);
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
         _ = Mysekai.MysekaiSiteModel.SiteType;
-        if (x8 == 0) goto B13;
-        if (w8 != 0) goto B12;
+        if (x8 == 0) goto B11;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
         Mysekai.MysekaiFixtureUtility.AdjustStackPosition(/* … */);
         return;
 
-    B13:
+    B11:
         UnresolvedCall();
     }
 
@@ -3274,12 +3270,12 @@ class FloorEditState
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -3318,24 +3314,24 @@ class FloorEditState
 
     B23:
         UnresolvedCall();
-        goto B30;
-        goto B30;
-        goto B30;
-        goto B30;
-        goto B30;
-        goto B30;
-        goto B30;
+        goto B35;
+        goto B35;
+        goto B35;
+        goto B35;
+        goto B35;
+        goto B35;
+        goto B35;
 
-    B30:
+    B35:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B33;
+        if (ArmCondition.NE) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
 
-    B33:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3358,12 +3354,12 @@ class FloorEditState
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B32:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -3400,24 +3396,24 @@ class FloorEditState
 
     B21:
         UnresolvedCall();
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
-        goto B28;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
 
-    B28:
+    B33:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B17;
         UnresolvedCall();
 
-    B31:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3446,12 +3442,12 @@ class FloorEditState
     B8:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
         goto B14;
 
-    B12:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B13:

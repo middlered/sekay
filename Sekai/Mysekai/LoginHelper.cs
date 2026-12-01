@@ -10,7 +10,7 @@ class LoginHelper
 
     public UniTask<UserMysekaiResponse> Execute()
     {
-        // Async MoveNext: 2564 bytes, 144 blocks, 55 conditional branches.
+        // Async MoveNext: 2504 bytes, 140 blocks, 51 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
@@ -23,17 +23,17 @@ class LoginHelper
         // Async call: Sekai.Mysekai.MysekaiTutorialUtility.get_RequireTutorial x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 3340 bytes total.
+        // Generated implementations: 5, 3272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

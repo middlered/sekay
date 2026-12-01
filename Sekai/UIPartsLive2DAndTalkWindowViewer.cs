@@ -121,7 +121,7 @@ class UIPartsLive2DAndTalkWindowViewer
 
     private IEnumerator ClickLive2DAsync(Func<List<string>> ignoreMotionFunc)
     {
-        // Generated implementations: 6, 372 bytes total.
+        // Generated implementations: 6, 376 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -153,26 +153,25 @@ class UIPartsLive2DAndTalkWindowViewer
     private bool EnablePlaySerif()
     {
         // cmp w8, #0
-        if (ArmCondition.LE) goto B2;
+        if (ArmCondition.LE) goto B3;
         return Result();
 
-    B2:
-        // cmp w8, #0
+    B3:
         return Result();
     }
 
     public int GetCharacterId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private string GetDefaultMotion()
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -272,10 +271,10 @@ class UIPartsLive2DAndTalkWindowViewer
 
     public UnitType GetUnitType()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -328,12 +327,16 @@ class UIPartsLive2DAndTalkWindowViewer
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B20;
         _ = UnityEngine.Component.transform;
-        if (w22 == 0) goto B6;
-        if (x21 == 0) goto B11;
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B25;
+        if (x0 == 0) goto B24;
         // cmp x9, x8
-        goto B12;
 
-    B6:
+    B24:
+        DG.Tweening.ShortcutExtensions46.DOAnchorPosX(/* … */);
+        goto B13;
+
+    B25:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B20;
         // cmp x9, x8
@@ -343,12 +346,6 @@ class UIPartsLive2DAndTalkWindowViewer
         // cmp x9, x8
         if (ArmCondition.NE) goto B20;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        goto B13;
-
-    B11:
-
-    B12:
-        DG.Tweening.ShortcutExtensions46.DOAnchorPosX(/* … */);
 
     B13:
         if (w8 != 0) goto B15;
@@ -360,14 +357,15 @@ class UIPartsLive2DAndTalkWindowViewer
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         UIPartsLive2DAndTalkWindowViewer.set_VisibleTalkWindow(/* … */);
         // cmp w8, #0
-        if (ArmCondition.LE) goto B17;
+        if (ArmCondition.LE) goto B28;
 
     B16:
         return;
 
-    B17:
-        if (w23 != 0) goto B16;
-        if (w8 == 0) goto B16;
+    B28:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
+        if ((w23 & (1UL << 0)) != 0) goto B16;
         TailCall(Sekai.UIPartsLive2DAndTalkWindowViewer.PlaySerif);
 
     B20:
@@ -414,8 +412,10 @@ class UIPartsLive2DAndTalkWindowViewer
         if (w1 == 0) goto B5;
         // cmp w8, #0
         if (ArmCondition.GT) goto B5;
-        if (w8 == 0) goto B5;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         TailCall(Sekai.UIPartsLive2DAndTalkWindowViewer.PlaySerif);
 
     B5:
@@ -435,18 +435,16 @@ class UIPartsLive2DAndTalkWindowViewer
     {
         UIPartsLive2DAndTalkWindowViewer.SetupChracterPosition(/* … */);
         // cmp w8, #0
-        if (ArmCondition.LE) goto B3;
+        if (ArmCondition.GT) goto B1;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B1;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B1;
+        UIPartsLive2DAndTalkWindowViewer.PlaySerif(/* … */);
 
     B1:
         if (x8 == 0) goto B6;
         TailJumpIndirect(x2);
-
-    B3:
-        if (w8 == 0) goto B1;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B1;
-        UIPartsLive2DAndTalkWindowViewer.PlaySerif(/* … */);
-        goto B1;
 
     B6:
         return;
@@ -454,24 +452,24 @@ class UIPartsLive2DAndTalkWindowViewer
 
     private void OnTalkWindowOnHalfLetter(int characterId, bool isLastLetter)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
 
-    B2:
+    B23:
         if (x8 != 0) goto B6;
         goto B21;
 
-    B4:
+    B24:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
 
-    B5:
+    B25:
         UnresolvedCall();
         if (x8 == 0) goto B21;
 
     B6:
         if (x8 == 0) goto B21;
-        if (w8 != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
@@ -499,7 +497,7 @@ class UIPartsLive2DAndTalkWindowViewer
 
     private void PlaySerif(Func<List<string>> ignoreMotionFunc)
     {
-        // Generated implementations: 3, 176 bytes total.
+        // Generated implementations: 3, 168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -562,7 +560,7 @@ class UIPartsLive2DAndTalkWindowViewer
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B97;
+        if (x0 == 0) goto B91;
         if (x8 == 0) goto B20;
         // cmp w8, #1
         if (ArmCondition.NE) goto B22;
@@ -577,12 +575,12 @@ class UIPartsLive2DAndTalkWindowViewer
 
     B22:
         if (w8 == 0) goto B25;
-        if (x21 != 0) goto B29;
+        if (x21 != 0) goto B147;
         goto B26;
 
     B25:
         UnresolvedCall();
-        if (x21 != 0) goto B29;
+        if (x21 != 0) goto B147;
 
     B26:
         if (w9 != 0) goto B28;
@@ -593,75 +591,54 @@ class UIPartsLive2DAndTalkWindowViewer
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B29:
+    B147:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
 
     B30:
         CP.MathUtility.GetRandomIndex(/* … */);
         // cmp w0, w8
-        if (ArmCondition.HS) goto B81;
+        if (ArmCondition.HS) goto B82;
         // cmp x1, x8
         if (ArmCondition.EQ) goto B30;
 
     B32:
         UnresolvedCall();
         if (x8 == 0) goto B86;
-        if (x22 == 0) goto B82;
+        if (x22 == 0) goto B83;
         if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
     B36:
-        if (x8 == 0) goto B82;
-        if (x0 == 0) goto B82;
+        if (x8 == 0) goto B83;
+        if (x0 == 0) goto B83;
         CallIndirect(x9);
         if (x8 == 0) goto B87;
-        if (x22 == 0) goto B83;
+        if (x22 == 0) goto B84;
         if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
     B42:
-        if (x8 == 0) goto B83;
-        if (x0 == 0) goto B83;
+        if (x8 == 0) goto B84;
+        if (x0 == 0) goto B84;
         CallIndirect(x9);
-        if (w8 != 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
 
     B46:
         if (x8 == 0) goto B88;
         if (x8 == 0) goto B89;
-        if (w8 == 0) goto B51;
-        if (x8 == 0) goto B91;
+        if ((w8 & (1UL << 0)) == 0) goto B151;
+        if (x8 == 0) goto B92;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B63;
+        if ((w0 & (1UL << 0)) == 0) goto B154;
 
-    B51:
-        // cmp w22, #1
+    B151:
+        // cmp w1, #1
         if (ArmCondition.LT) goto B66;
-        if (x21 == 0) goto B84;
-        if ((w8 & (1UL << 0)) != 0) goto B55;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B55:
-        if (x8 == 0) goto B84;
-        if (x8 == 0) goto B84;
-        if (x21 == 0) goto B84;
-        if (w8 != 0) goto B60;
-        UnresolvedCall();
-
-    B60:
-        if (x8 == 0) goto B84;
-        // cmp w22, w9
-        if (ArmCondition.HS) goto B98;
-        Live2D.Live2DVoice.SetValue(/* … */);
-        goto B73;
-
-    B63:
-        if (x8 == 0) goto B99;
-        if (x0 == 0) goto B100;
-        UIPartsLive2DCharacterViewer.PlayVoice(/* … */);
-        goto B73;
+        if (x21 == 0) goto B98;
+        UIPartsLive2DCharacterViewer.LipPlay(/* … */);
+        goto B157;
 
     B66:
         if (x21 == 0) goto B85;
@@ -673,26 +650,28 @@ class UIPartsLive2DAndTalkWindowViewer
         if (x8 == 0) goto B85;
         if (x0 == 0) goto B85;
         Live2D.Live2DVoice.SetValue(/* … */);
+        goto B157;
 
-    B73:
-        if (w8 == 0) goto B80;
-        if (x9 == 0) goto B92;
-        if (x8 == 0) goto B93;
+    B154:
+        if (x8 == 0) goto B99;
+        if (x0 == 0) goto B100;
+        UIPartsLive2DCharacterViewer.PlayVoice(/* … */);
+
+    B157:
+        if ((w8 & (1UL << 0)) == 0) goto B80;
+        if (x9 == 0) goto B93;
+        if (x8 == 0) goto B94;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B94;
+        if (x20 == 0) goto B95;
         TalkWindow.SetWordsInfo(/* … */);
-        if (x0 == 0) goto B95;
-        TalkWindow.Play(/* … */);
         if (x0 == 0) goto B96;
+        TalkWindow.Play(/* … */);
+        if (x0 == 0) goto B97;
         CallIndirect(x9);
 
     B80:
         return;
-
-    B81:
-        UnresolvedCall();
-        goto B145;
 
     B82:
         UnresolvedCall();
@@ -838,7 +817,7 @@ class UIPartsLive2DAndTalkWindowViewer
 
     public void SetAnimationNormalizeTime(int layerIndex, float time)
     {
-        if (x20 == 0) goto B6;
+        if (x19 == 0) goto B6;
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -967,32 +946,8 @@ class UIPartsLive2DAndTalkWindowViewer
         if (x24 == 0) goto B23;
         if (x0 == 0) goto B23;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B11:
-        if (x0 == 0) goto B23;
-        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B16;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B17;
-
-    B14:
+        UIPartsLive2DCharacterViewer.SetEnableTap(/* … */);
         if (w8 != 0) goto B20;
-        goto B19;
-
-    B16:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B14;
-
-    B17:
-        if (x24 == 0) goto B23;
-        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
-        if (w8 != 0) goto B20;
-
-    B19:
         UnresolvedCall();
 
     B20:
@@ -1007,8 +962,6 @@ class UIPartsLive2DAndTalkWindowViewer
         UnresolvedCall();
         UIPartsLive2DCharacterViewer.StartDownload(/* … */);
         UIPartsLive2DAndTalkWindowViewer.SetupSerif(/* … */);
-
-    B22:
         return;
 
     B23:
@@ -1029,12 +982,11 @@ class UIPartsLive2DAndTalkWindowViewer
         if (w0 == 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B31:
-        CP.LogUtility.LogException(/* … */);
-        goto B22;
+    B38:
+        TailCall(CP.LogUtility.LogException);
 
     B32:
         UnresolvedCall();
@@ -1050,7 +1002,7 @@ class UIPartsLive2DAndTalkWindowViewer
 
     private void SetupChracterPosition()
     {
-        // Generated implementations: 3, 268 bytes total.
+        // Generated implementations: 3, 256 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1139,7 +1091,7 @@ class UIPartsLive2DAndTalkWindowViewer
         if (x0 == 0) goto B41;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x0 == 0) goto B42;
-        // cmp w8, w9
+        // cmp w9, w10
         // cmp w8, w9
         if (x0 == 0) goto B43;
         _ = UnityEngine.Component.transform;
@@ -1255,7 +1207,7 @@ class UIPartsLive2DAndTalkWindowViewer
 
     private void SetupSerif()
     {
-        // Generated implementations: 2, 164 bytes total.
+        // Generated implementations: 2, 160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1293,10 +1245,10 @@ class UIPartsLive2DAndTalkWindowViewer
         UIPartsLive2DAndTalkWindowViewer.UnloadSerifAssetBundle(/* … */);
         if (x8 != 0) goto B7;
         if (x8 == 0) goto B70;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B92;
         UnresolvedCall();
 
-    B6:
+    B92:
         Live2dViewerUtility.GenerateLive2DViewData(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B17;
@@ -1320,8 +1272,8 @@ class UIPartsLive2DAndTalkWindowViewer
         if (w8 == 0) goto B20;
 
     B14:
-        if (w8 == 0) goto B23;
-        if (x22 != 0) goto B27;
+        if (w8 == 0) goto B102;
+        if (x1 != 0) goto B104;
         goto B24;
 
     B17:
@@ -1338,31 +1290,49 @@ class UIPartsLive2DAndTalkWindowViewer
         UnresolvedCall();
         if (x8 == 0) goto B70;
         UnresolvedCall();
-        goto B36;
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B109;
+        if ((w8 & (1UL << 0)) == 0) goto B110;
 
-    B23:
+    B96:
+        if (w8 == 0) goto B111;
+
+    B97:
+        if ((w8 & (1UL << 0)) != 0) goto B99;
+
+    B98:
         UnresolvedCall();
-        if (x22 != 0) goto B27;
+
+    B99:
+        if (w8 != 0) goto B101;
+        UnresolvedCall();
+
+    B101:
+        goto B108;
+
+    B102:
+        UnresolvedCall();
+        if (x1 != 0) goto B104;
 
     B24:
-        if (w9 != 0) goto B26;
+        if (w9 != 0) goto B103;
         UnresolvedCall();
 
-    B26:
+    B103:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B27:
+    B104:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B33;
         if (w8 == 0) goto B33;
-        if (x8 == 0) goto B49;
-        if (w8 == 0) goto B50;
+        if (x8 == 0) goto B113;
+        if ((w8 & (1UL << 0)) == 0) goto B114;
 
-    B31:
+    B106:
         if (x8 != 0) goto B51;
         goto B70;
 
@@ -1388,10 +1358,12 @@ class UIPartsLive2DAndTalkWindowViewer
         UnresolvedCall();
 
     B41:
-        if (w8 != 0) goto B43;
+        if (w8 != 0) goto B107;
         UnresolvedCall();
 
-    B43:
+    B107:
+
+    B108:
         CP.LogUtility.LogError(/* … */);
         UIPartsLive2DAndTalkWindowViewer.InitTalkWindowScale(/* … */);
 
@@ -1411,31 +1383,45 @@ class UIPartsLive2DAndTalkWindowViewer
         if ((w8 & (1UL << 0)) == 0) goto B40;
         goto B41;
 
-    B49:
+    B109:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B96;
+
+    B110:
+        UnresolvedCall();
+        if (w8 != 0) goto B97;
+
+    B111:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B98;
+        goto B99;
+
+    B113:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B106;
 
-    B50:
+    B114:
         UnresolvedCall();
         if (x8 == 0) goto B70;
 
     B51:
         if (x8 == 0) goto B70;
-        if (w8 == 0) goto B44;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B44;
         if (x0 == 0) goto B70;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B55:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B69;
-        if ((w9 & (1UL << 0)) != 0) goto B59;
+        if ((w9 & (1UL << 0)) != 0) goto B116;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B60;
         goto B61;
 
-    B59:
+    B116:
         if ((w9 & (1UL << 0)) != 0) goto B61;
 
     B60:
@@ -1514,7 +1500,7 @@ class UIPartsLive2DAndTalkWindowViewer
 
     private string SetupTypeToMasterName()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1524,10 +1510,19 @@ class UIPartsLive2DAndTalkWindowViewer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B24;
+        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
+        return Result();
+
+    B24:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B14;
         // cmp w8, #3
-        if (ArmCondition.HI) goto B5;
-        TailJumpIndirect(x10);
+        if (ArmCondition.NE) goto B5;
         return Result();
 
     B5:
@@ -1552,8 +1547,11 @@ class UIPartsLive2DAndTalkWindowViewer
     B12:
         CP.LogUtility.LogError(/* … */);
         return Result();
+
+    B13:
         return Result();
-        return Result();
+
+    B14:
         return Result();
 
     B16:
@@ -1572,10 +1570,10 @@ class UIPartsLive2DAndTalkWindowViewer
 
     public void ShowCharacter()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsLive2DCharacterViewer.ShowCharacter);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1596,12 +1594,12 @@ class UIPartsLive2DAndTalkWindowViewer
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -1659,10 +1657,10 @@ class UIPartsLive2DAndTalkWindowViewer
 
     public bool get_IsShowWait()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1687,10 +1685,10 @@ class UIPartsLive2DAndTalkWindowViewer
 
     public UIPartsLive2DCharacterViewer.Status get_States()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1701,10 +1699,10 @@ class UIPartsLive2DAndTalkWindowViewer
 
     public void set_IsShowWait(bool value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

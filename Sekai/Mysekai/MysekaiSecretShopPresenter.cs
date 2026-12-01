@@ -38,14 +38,14 @@ class MysekaiSecretShopPresenter
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         Mysekai.SecretShopItemDetailView.Refresh(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B9:
+    B26:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         UnresolvedCall();
         if (x0 == 0) goto B13;
         Mysekai.MysekaiSecretShopView.HideListView(/* … */);
@@ -245,13 +245,13 @@ class MysekaiSecretShopPresenter
 
     B2:
         Mysekai.MysekaiUtility.HasMysekaiColorfulPass(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B11;
 
     B3:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -271,7 +271,7 @@ class MysekaiSecretShopPresenter
         Mysekai.MysekaiUtility.HasMysekaiColorfulPass(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B8:
+    B11:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Mysekai.MysekaiSecretShopUtility.ShowNotPurchaseExpiredPassDialog);
@@ -284,12 +284,12 @@ class MysekaiSecretShopPresenter
 
     public UniTask PlayCloseAnimationAsync(Action callBack)
     {
-        // Async MoveNext: 1160 bytes, 67 blocks, 30 conditional branches.
-        // Generated implementations: 2, 1172 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1112 bytes, 64 blocks, 27 conditional branches.
+        // Generated implementations: 2, 1124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -300,12 +300,12 @@ class MysekaiSecretShopPresenter
 
     private UniTask PlayConnectingAnimationAsync()
     {
-        // Async MoveNext: 1136 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1088 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1100 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -315,13 +315,13 @@ class MysekaiSecretShopPresenter
 
     private UniTask PlayResultAnimationAsync()
     {
-        // Async MoveNext: 1176 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1128 bytes, 66 blocks, 27 conditional branches.
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1140 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -331,12 +331,12 @@ class MysekaiSecretShopPresenter
 
     private UniTask PlayStartUpAnimationAsync()
     {
-        // Async MoveNext: 1136 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 1088 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1100 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -384,7 +384,7 @@ class MysekaiSecretShopPresenter
 
     private UniTask PurchaseProcessAsync(MysekaiBlueprintShopItemModel shopItemModel)
     {
-        // Async MoveNext: 3072 bytes, 179 blocks, 73 conditional branches.
+        // Async MoveNext: 2932 bytes, 173 blocks, 67 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
@@ -399,11 +399,11 @@ class MysekaiSecretShopPresenter
         // Async call: System.Action..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 3084 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2944 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -447,7 +447,7 @@ class MysekaiSecretShopPresenter
 
     private void ShowHasBlueprintConfirmDialog(MysekaiBlueprintShopItemModel shopItemModel)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -471,14 +471,14 @@ class MysekaiSecretShopPresenter
         CallConstructor<System.Object>(/* … */);
         Mysekai.MysekaiResourceUtility.GetMysekaiBlueprintName(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B12;
         TailCall(Sekai.Mysekai.MysekaiSecretShopHasBlueprintConfirmDialog.Setup);
@@ -497,16 +497,16 @@ class MysekaiSecretShopPresenter
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B4:
+    B18:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x22 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B7;
         Mysekai.MysekaiSecretShopNotHavePermissionToLogInDialog.Setup(/* … */);
@@ -663,16 +663,16 @@ class MysekaiSecretShopPresenter
 
     public UniTask StartupProcessAsync()
     {
-        // Async MoveNext: 1924 bytes, 114 blocks, 51 conditional branches.
+        // Async MoveNext: 1836 bytes, 108 blocks, 45 conditional branches.
         // Async call: Sekai.HeaderUtility.HideHeader x1
         // Async call: Sekai.HeaderUtility.ShowHeader x1
         // Async call: Sekai.Mysekai.MysekaiSecretShopPresenter.ShowNotHavePermissionToLogInDialog x1
         // Async call: Sekai.Mysekai.MysekaiUtility.HasMysekaiColorfulPass x1
-        // Generated implementations: 2, 1936 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1848 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

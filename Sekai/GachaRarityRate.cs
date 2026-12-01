@@ -20,6 +20,9 @@ class GachaRarityRate
         if (x8 == 0) goto B18;
         goto B5;
 
+    B19:
+        UnityEngine.GameObject.SetActive(/* … */);
+
     B4:
         if (x8 == 0) goto B18;
 
@@ -46,15 +49,13 @@ class GachaRarityRate
         // cmp w22, w0
         if (ArmCondition.EQ) goto B4;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B18;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B4;
-
-    B17:
-        return;
+        if (x0 != 0) goto B19;
 
     B18:
         UnresolvedCall();
+
+    B17:
+        return;
     }
 
 }

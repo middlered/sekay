@@ -19,15 +19,15 @@ class MasterMysekaiPhenomenaTimePeriodTypeIntValue
     B2:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B5:
+    B13:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B7:
+    B15:
         System.Enum.Parse(/* … */);
         if (x0 == 0) goto B11;
         // cmp x8, x9

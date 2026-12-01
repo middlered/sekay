@@ -5,7 +5,7 @@ class SketchUtility
 {
     public static UniTask ExecutePostUserMysekaiSketchApi(int fixtureID, Action<int> onSuccess, Action onCancel)
     {
-        // Async MoveNext: 3468 bytes, 194 blocks, 76 conditional branches.
+        // Async MoveNext: 3424 bytes, 192 blocks, 74 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
@@ -25,11 +25,11 @@ class SketchUtility
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
-        // Generated implementations: 4, 3520 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 3476 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -40,7 +40,7 @@ class SketchUtility
 
     public static List<FixtureController> GetCollideFixtureControllers()
     {
-        // Generated implementations: 3, 708 bytes total.
+        // Generated implementations: 3, 684 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -80,7 +80,7 @@ class SketchUtility
 
     B5:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B98;
         goto B76;
 
     B7:
@@ -98,23 +98,25 @@ class SketchUtility
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B76;
 
-    B11:
-        if (x9 == 0) goto B15;
+    B98:
+        if (x9 == 0) goto B99;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B101;
         if (ArmCondition.NE) goto B13;
 
-    B15:
+    B99:
         UnresolvedCall();
-        goto B17;
+        CallIndirect(x9);
+        if (x0 != 0) goto B18;
+        goto B68;
 
-    B16:
-
-    B17:
-        CallIndirect(x8);
+    B101:
+        CallIndirect(x9);
         if (x0 == 0) goto B68;
+
+    B18:
         goto B20;
 
     B19:
@@ -270,32 +272,32 @@ class SketchUtility
 
     B77:
         UnresolvedCall();
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
-        goto B93;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
 
-    B93:
+    B102:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B97;
+        if (ArmCondition.NE) goto B104;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B49;
         goto B56;
 
-    B97:
+    B104:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -303,7 +305,7 @@ class SketchUtility
 
     private static bool HasSketchAbleFixture(UserMysekaiSiteHousingLayout housingLayout)
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -322,12 +324,12 @@ class SketchUtility
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B34:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -403,26 +405,26 @@ class SketchUtility
         if (x0 == 0) goto B17;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B17;
-        if (x9 == 0) goto B8;
+        if (x9 == 0) goto B19;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B6;
 
-    B8:
+    B19:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x0 == 0) goto B17;
 
-    B9:
+    B20:
         _ = Mysekai.MysekaiSiteModel.SiteId;
-        if (w8 == 0) goto B12;
+        if (w9 == 0) goto B22;
         Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
         if (x0 != 0) goto B13;
         goto B15;
 
-    B12:
+    B22:
         UnresolvedCall();
         Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
         if (x0 == 0) goto B15;
@@ -435,9 +437,9 @@ class SketchUtility
     B15:
         return Result();
 
-    B16:
-        CallIndirect(x8);
-        if (x0 != 0) goto B9;
+    B23:
+        CallIndirect(x9);
+        if (x0 != 0) goto B20;
 
     B17:
         UnresolvedCall();
@@ -445,7 +447,7 @@ class SketchUtility
 
     public static bool HasTargetBluePrint(int bluePrintID)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -484,7 +486,8 @@ class SketchUtility
         MasterDataManager.GetMysekaiBlueprintByFixtureId(/* … */);
         UnresolvedCall();
         if (x19 == 0) goto B7;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x8 == 0) goto B8;
         goto B9;
 
@@ -511,11 +514,10 @@ class SketchUtility
         if (x0 == 0) goto B6;
         MasterDataManager.GetMysekaiBlueprintByFixtureId(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B5;
-        // cmp w8, #0
+        if (x20 == 0) goto B8;
         return Result();
 
-    B5:
+    B8:
         return Result();
 
     B6:
@@ -540,7 +542,7 @@ class SketchUtility
 
     public static bool IsSketchAvailable()
     {
-        // Generated implementations: 2, 416 bytes total.
+        // Generated implementations: 2, 408 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -568,21 +570,21 @@ class SketchUtility
         if (x0 == 0) goto B32;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B32;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B34;
 
     B8:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B11;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B34:
         UnresolvedCall();
-        goto B12;
+        goto B35;
 
     B11:
 
-    B12:
-        CallIndirect(x8);
+    B35:
+        CallIndirect(x9);
         System.String.op_Inequality(/* … */);
         if (w0 == 0) goto B30;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -593,27 +595,27 @@ class SketchUtility
         if (x0 == 0) goto B32;
         MasterDataManager.GetMysekaiItems(/* … */);
         if (x0 == 0) goto B20;
-        if (w8 == 0) goto B21;
-        if (x21 != 0) goto B25;
-        goto B22;
+        if (w9 == 0) goto B38;
+        if (x20 != 0) goto B42;
+        goto B39;
 
     B20:
         goto B26;
 
-    B21:
+    B38:
         UnresolvedCall();
-        if (x21 != 0) goto B25;
+        if (x20 != 0) goto B42;
 
-    B22:
-        if (w9 != 0) goto B24;
+    B39:
+        if (w10 != 0) goto B41;
         UnresolvedCall();
 
-    B24:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B25:
+    B42:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
 
     B26:
@@ -639,23 +641,19 @@ class SketchUtility
 
     private static void SendResult(APIState currentState, int mysekaiBlueprintId, Action<int> onSucsessApi)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         // cmp w21, #0x12
         if (ArmCondition.NE) goto B6;
-
-    B2:
         if (x19 == 0) goto B4;
         CallIndirect(x8);
 
     B4:
         return;
-
-    B5:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        // cmp w21, #0x12
-        if (ArmCondition.EQ) goto B2;
 
     B6:
         if (x8 == 0) goto B14;
@@ -708,16 +706,16 @@ class SketchUtility
         return;
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B7:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x19 == 0) goto B15;
+        if (x21 == 0) goto B15;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B15;
         if ((w8 & (1UL << 0)) == 0) goto B13;
@@ -745,18 +743,18 @@ class SketchUtility
 
     public static UniTask ShowSketchResultDialog(int mysekaiBlueprintId, Action onClose)
     {
-        // Async MoveNext: 1348 bytes, 75 blocks, 32 conditional branches.
+        // Async MoveNext: 1292 bytes, 72 blocks, 29 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiGetResourceSubWindowDialog.Setup x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.UserResource..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Delegate.Combine x1
-        // Generated implementations: 2, 1360 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1304 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -5,10 +5,10 @@ class DirectionalBlurMixerBehaviour
 {
     public DirectionalBlurMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.PostEffectMixerBehaviourBase<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericStructType>..ctor);
     }
 
@@ -39,12 +39,12 @@ class DirectionalBlurMixerBehaviour
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.EQ) goto B48;
         if (ArmCondition.NE) goto B13;
 
     B15:
         UnresolvedCall();
-        goto B24;
+        goto B30;
 
     B16:
         return;
@@ -57,12 +57,12 @@ class DirectionalBlurMixerBehaviour
 
     B20:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B29;
+        if (ArmCondition.EQ) goto B23;
         if (ArmCondition.NE) goto B20;
 
     B22:
         UnresolvedCall();
-        goto B30;
+        goto B24;
 
     B23:
 
@@ -72,14 +72,19 @@ class DirectionalBlurMixerBehaviour
 
     B26:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.EQ) goto B29;
         if (ArmCondition.NE) goto B26;
 
     B28:
         UnresolvedCall();
-        goto B36;
+        goto B44;
 
     B29:
+
+    B44:
+        TailJumpIndirect(x2);
+
+    B48:
 
     B30:
         CallIndirect(x8);
@@ -87,26 +92,26 @@ class DirectionalBlurMixerBehaviour
 
     B32:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B43;
+        if (ArmCondition.EQ) goto B35;
         if (ArmCondition.NE) goto B32;
 
     B34:
         UnresolvedCall();
-        goto B44;
+        goto B49;
 
     B35:
 
-    B36:
+    B49:
         CallIndirect(x8);
-        if (w8 != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
 
-    B38:
+    B50:
         if (x9 == 0) goto B42;
 
     B40:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B45;
+        if (ArmCondition.EQ) goto B43;
         if (ArmCondition.NE) goto B40;
 
     B42:
@@ -114,11 +119,6 @@ class DirectionalBlurMixerBehaviour
         goto B46;
 
     B43:
-
-    B44:
-        TailJumpIndirect(x2);
-
-    B45:
 
     B46:
         TailJumpIndirect(x2);
@@ -129,7 +129,7 @@ class DirectionalBlurMixerBehaviour
 
     protected override void OnSetupClip(TimelineClip[] clips)
     {
-        // Generated implementations: 5, 140 bytes total.
+        // Generated implementations: 5, 120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -65,7 +65,7 @@ class ScreenLayerRankLiveResult
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x22 == 0) goto B7;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
@@ -79,7 +79,7 @@ class ScreenLayerRankLiveResult
     private void ExecuteResultAPI(long userId, int seasonId, string liveId, IngameResultJson myScore, IngameResultJson rivalScore, MusicCategory musicCategory, bool isMirrored)
     {
         // Generated implementations: 1, 208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -88,7 +88,7 @@ class ScreenLayerRankLiveResult
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         RankMatchUtility.GetJwtEncodedScore(/* … */);
         RankMatchUtility.GetJwtEncodedScore(/* … */);
         Extensions.MusicCategoryExtensions.GetCategoryName(/* … */);
@@ -99,7 +99,7 @@ class ScreenLayerRankLiveResult
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B5;
+        if (x22 == 0) goto B5;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x19 == 0) goto B5;
@@ -118,10 +118,10 @@ class ScreenLayerRankLiveResult
 
     public override bool IsPlayingResultVoice()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -154,7 +154,7 @@ class ScreenLayerRankLiveResult
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B24;
+        if ((w0 & (1UL << 0)) == 0) goto B35;
 
     B9:
         TailJumpIndirect(x3);
@@ -194,12 +194,12 @@ class ScreenLayerRankLiveResult
 
     B22:
 
-    B23:
+    B34:
         return Result();
 
-    B24:
+    B35:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B23;
+        if ((w0 & (1UL << 0)) == 0) goto B22;
         UnresolvedCall();
         CallConstructor<GetSuiteUserAPI>(/* … */);
         _ = APIExecutor.Instance;
@@ -223,7 +223,7 @@ class ScreenLayerRankLiveResult
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APIErrorHandleActionAssign>(/* … */);
-        goto B23;
+        goto B34;
 
     B33:
         UnresolvedCall();
@@ -302,7 +302,7 @@ class ScreenLayerRankLiveResult
 
     protected override APIErrorHandleActionAssign LiveResultInvalidLiveErrorHandler(string errorCode)
     {
-        // Generated implementations: 2, 432 bytes total.
+        // Generated implementations: 2, 428 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -319,7 +319,7 @@ class ScreenLayerRankLiveResult
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 4260 bytes, 274 blocks, 105 conditional branches.
+        // Async MoveNext: 4212 bytes, 271 blocks, 102 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.EventBreakTimeController.Initialize x1
         // Async call: Sekai.RankLive.Realtime.LiveRankMatchController.DestroySelf x1
@@ -348,11 +348,11 @@ class ScreenLayerRankLiveResult
         // Async call: UnityEngine.Events.UnityEvent.AddListener x2
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 4, 4704 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 4656 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -364,15 +364,15 @@ class ScreenLayerRankLiveResult
     private void OnCatchDisconnected(MatchMakeDefine.DisconnectReason reason)
     {
         // Generated implementations: 2, 460 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B9;
+        if (x20 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B8;
         _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
@@ -395,14 +395,15 @@ class ScreenLayerRankLiveResult
     private void OnClickGoToEventButton()
     {
         // Generated implementations: 1, 172 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B11;
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -487,7 +488,8 @@ class ScreenLayerRankLiveResult
     protected override void OnFinishStartAnimation()
     {
         ScreenLayerLiveResultBase.OnFinishStartAnimation(/* … */);
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailCall(Sekai.RankLive.Result.ScreenLayerRankLiveResult.TransitionToHome);
 
     B2:
@@ -498,7 +500,8 @@ class ScreenLayerRankLiveResult
     {
         ScreenLayerLiveResultBase.OnInitComponent(/* … */);
         if (x8 == 0) goto B5;
-        if (w8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
         if (x8 == 0) goto B4;
         CallIndirect(x9);
         TailCall(Sekai.RankLive.Result.ScreenLayerRankLiveResult.OnStartResult);
@@ -582,38 +585,38 @@ class ScreenLayerRankLiveResult
 
     private void OnResponseHealthCheck(ResponseStatus status, Response<MatchMakeDefine.MessageId> response)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B22;
+    B23:
+        if (x20 == 0) goto B22;
         // cmp w8, #5
         if (ArmCondition.NE) goto B5;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B24;
 
     B5:
         return;
 
-    B6:
+    B24:
         UnresolvedCall();
         if (x8 == 0) goto B22;
-        if (w9 == 0) goto B17;
-        if (w8 != 0) goto B5;
+        if ((w9 & (1UL << 0)) == 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         CallConstructor<RankLive.IngameResultJson>(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B22;
-        if (x8 == 0) goto B22;
         if (x9 == 0) goto B22;
-        if (x8 == 0) goto B18;
+        if (x8 == 0) goto B22;
+        if (x9 == 0) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B22;
         if (x8 == 0) goto B22;
-        if (x20 == 0) goto B22;
+        if (x19 == 0) goto B22;
         return;
 
     B17:
@@ -700,7 +703,8 @@ class ScreenLayerRankLiveResult
 
     B2:
         if (x8 == 0) goto B9;
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         RankMatchUtility.UpdateLocalCachePenaltyReport(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -757,12 +761,12 @@ class ScreenLayerRankLiveResult
     {
         if (x0 == 0) goto B2;
         _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
-        if ((w0 & (1UL << 0)) == 0) goto B3;
+        if ((w0 & (1UL << 0)) == 0) goto B7;
 
     B2:
         return;
 
-    B3:
+    B7:
         if (x0 == 0) goto B6;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
         if (x0 == 0) goto B6;
@@ -885,7 +889,7 @@ class ScreenLayerRankLiveResult
 
     public void SetActiveGoToEventButton(bool isActive)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -913,7 +917,7 @@ class ScreenLayerRankLiveResult
 
     public void SetActiveToRankTopButton(bool isActive)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1048,13 +1052,13 @@ class ScreenLayerRankLiveResult
         if (x0 == 0) goto B64;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         if (x9 == 0) goto B64;
-        if (w9 == 0) goto B44;
-        // cmp w9, #0
-        goto B45;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B44;
+        goto B70;
 
     B44:
 
-    B45:
+    B70:
         UnresolvedCall();
         CallConstructor<Result.RankLiveScorePanel.Data>(/* … */);
         UnresolvedCall();
@@ -1083,23 +1087,21 @@ class ScreenLayerRankLiveResult
         if (x0 == 0) goto B66;
         MasterEvent.IsPlayableEvent(/* … */);
         if (w0 == 0) goto B66;
-        if ((w8 & (1UL << 0)) != 0) goto B56;
+        if ((w8 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
 
-    B56:
+    B72:
         UnresolvedCall();
-        if (w8 == 0) goto B58;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B74;
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
-        if (w0 == 0) goto B60;
+        // cmp w0, #0
+        goto B75;
 
-    B58:
-        if (x10 != 0) goto B65;
-        goto B64;
+    B74:
 
-    B60:
+    B75:
         if (x10 == 0) goto B64;
-
-    B65:
         UnresolvedCall();
         CallConstructor<Result.EventResult.Data>(/* … */);
         if (x0 == 0) goto B64;
@@ -1117,10 +1119,10 @@ class ScreenLayerRankLiveResult
 
     public void SetupEventBreakTimeGauge()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.EventBreakTimeController.Initialize);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1135,24 +1137,26 @@ class ScreenLayerRankLiveResult
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         if (x8 == 0) goto B16;
-        if (w8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         _ = EventUtility.CheckExistInSession;
-        if (w8 == 0) goto B8;
+        if (w0 == 0) goto B21;
         EventUtility.GetMasterEventInSession(/* … */);
-        goto B8;
+        if (x19 != 0) goto B9;
+        goto B16;
 
-    B7:
-
-    B8:
+    B21:
         if (x19 == 0) goto B16;
+
+    B9:
         if (x8 == 0) goto B15;
-        if (w8 == 0) goto B15;
-        if (x0 == 0) goto B15;
+        // cmp w8, #1
+        // ccmp x0, #0, #4, eq
+        if (ArmCondition.EQ) goto B15;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x8 == 0) goto B16;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x8 == 0) goto B16;
-        // cmp w22, #0
         InheritLimitData.Add(/* … */);
 
     B15:
@@ -1198,12 +1202,12 @@ class ScreenLayerRankLiveResult
         if (x8 == 0) goto B34;
 
     B19:
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
         goto B24;
 
-    B22:
+    B36:
         if ((w9 & (1UL << 0)) != 0) goto B24;
 
     B23:
@@ -1306,10 +1310,10 @@ class ScreenLayerRankLiveResult
 
     public void ShowDialogIfEventBreakPointMaxed()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.ScreenLayerLiveResultBase.ShowDialogIfEventBreakPointMaxed);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -1317,7 +1321,6 @@ class ScreenLayerRankLiveResult
     {
         if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        // cmp w8, #0
         TailCall(Sekai.EventBreakTimeController.ShowGaugeWithRefresh);
 
     B3:
@@ -1326,7 +1329,7 @@ class ScreenLayerRankLiveResult
 
     private UniTask StartPreProcess(CancellationToken ctx)
     {
-        // Async MoveNext: 5348 bytes, 356 blocks, 181 conditional branches.
+        // Async MoveNext: 5168 bytes, 347 blocks, 173 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
@@ -1340,11 +1343,11 @@ class ScreenLayerRankLiveResult
         // Async call: Sekai.ScreenLayerLiveResultBase.SetHasActiveEvent x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x4
         // Async call: System.Int64.ToString x2
-        // Generated implementations: 6, 5424 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 5244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1597,10 +1600,10 @@ class ScreenLayerRankLiveResult
 
     public bool get_IsOpponentConnected()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

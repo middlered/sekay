@@ -63,33 +63,33 @@ class InventoryContentListSelector
 
     public object GetCellDataList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x8 == 0) goto B16;
-        if (x9 == 0) goto B6;
-        // cmp w11, w10
+    B20:
+        if (x10 == 0) goto B16;
+        if (x8 == 0) goto B22;
+        // cmp w11, w9
         if (ArmCondition.LO) goto B7;
         goto B19;
 
-    B6:
-        // cmp w11, w10
+    B22:
+        // cmp w11, w9
         if (ArmCondition.HS) goto B19;
 
     B7:
-        if (x11 == 0) goto B10;
+        if (x11 == 0) goto B23;
         // cmp w15, w14
-        if (ArmCondition.LO) goto B10;
+        if (ArmCondition.LO) goto B23;
         // cmp x13, x12
         if (ArmCondition.EQ) goto B17;
 
-    B10:
-        if (x9 == 0) goto B12;
+    B23:
+        if (x8 == 0) goto B24;
 
-    B12:
-        // cmp w9, w10
+    B24:
+        // cmp w8, w9
         if (ArmCondition.HS) goto B19;
         if (x8 == 0) goto B16;
         // cmp w12, w11
@@ -131,23 +131,23 @@ class InventoryContentListSelector
         UnresolvedCall();
         if (x0 == 0) goto B14;
 
-    B7:
-        if (x9 == 0) goto B11;
+    B54:
+        if (x9 == 0) goto B55;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.EQ) goto B58;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B55:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B26;
+        CallIndirect(x9);
+        if (x0 != 0) goto B59;
         goto B52;
 
     B13:
         UnresolvedCall();
-        if (x0 != 0) goto B7;
+        if (x0 != 0) goto B54;
 
     B14:
         if (x8 == 0) goto B31;
@@ -159,36 +159,36 @@ class InventoryContentListSelector
         UnresolvedCall();
         if (x0 == 0) goto B32;
 
-    B19:
-        if (x9 == 0) goto B23;
+    B56:
+        if (x9 == 0) goto B57;
 
     B21:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.EQ) goto B61;
         if (ArmCondition.NE) goto B21;
 
-    B23:
+    B57:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B41;
+        CallIndirect(x9);
+        if (x0 != 0) goto B62;
         goto B52;
 
-    B25:
-        CallIndirect(x8);
+    B58:
+        CallIndirect(x9);
         if (x0 == 0) goto B52;
 
-    B26:
+    B59:
         if (x9 == 0) goto B45;
 
     B28:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B46;
+        if (ArmCondition.EQ) goto B63;
         if (ArmCondition.NE) goto B28;
         goto B45;
 
     B31:
         UnresolvedCall();
-        if (x0 != 0) goto B19;
+        if (x0 != 0) goto B56;
 
     B32:
         if (x8 == 0) goto B47;
@@ -204,30 +204,30 @@ class InventoryContentListSelector
         UnresolvedCall();
 
     B37:
-        if (w8 != 0) goto B39;
+        if (w8 != 0) goto B60;
         UnresolvedCall();
 
-    B39:
+    B60:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B40:
-        CallIndirect(x8);
+    B61:
+        CallIndirect(x9);
         if (x0 == 0) goto B52;
 
-    B41:
+    B62:
         if (x9 == 0) goto B45;
 
     B43:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B46;
+        if (ArmCondition.EQ) goto B63;
         if (ArmCondition.NE) goto B43;
 
     B45:
         UnresolvedCall();
         TailJumpIndirect(x2);
 
-    B46:
+    B63:
         TailJumpIndirect(x2);
 
     B47:
@@ -287,7 +287,7 @@ class InventoryContentListSelector
 
     protected override void PreInitializeContentList(ContentListBase contentList)
     {
-        // Generated implementations: 3, 260 bytes total.
+        // Generated implementations: 3, 252 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -362,12 +362,12 @@ class InventoryContentListSelector
 
     public void SelectFixtureFirstItem()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         Mysekai.ContentList.ContentListSelector.GetContentList<object>(/* … */);
         if (x0 == 0) goto B19;
         if (x20 == 0) goto B19;
@@ -416,12 +416,12 @@ class InventoryContentListSelector
 
     public void SelectUserResourceFirstItem(ContentListType contentListType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         Mysekai.ContentList.ContentListSelector.GetContentList<object>(/* … */);
         if (x0 == 0) goto B19;
         if (x20 == 0) goto B19;
@@ -531,7 +531,7 @@ class InventoryContentListSelector
 
     private void SetupFixtureFilterToggle()
     {
-        // Generated implementations: 3, 244 bytes total.
+        // Generated implementations: 3, 240 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -558,12 +558,12 @@ class InventoryContentListSelector
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B14:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -583,33 +583,33 @@ class InventoryContentListSelector
 
     public void UpdateView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x8 == 0) goto B16;
-        if (x9 == 0) goto B6;
-        // cmp w11, w10
+    B20:
+        if (x10 == 0) goto B16;
+        if (x8 == 0) goto B22;
+        // cmp w11, w9
         if (ArmCondition.LO) goto B7;
         goto B19;
 
-    B6:
-        // cmp w11, w10
+    B22:
+        // cmp w11, w9
         if (ArmCondition.HS) goto B19;
 
     B7:
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B23;
         // cmp w14, w13
-        if (ArmCondition.LO) goto B10;
+        if (ArmCondition.LO) goto B23;
         // cmp x13, x12
         if (ArmCondition.EQ) goto B17;
 
-    B10:
-        if (x9 == 0) goto B12;
+    B23:
+        if (x8 == 0) goto B24;
 
-    B12:
-        // cmp w9, w10
+    B24:
+        // cmp w8, w9
         if (ArmCondition.HS) goto B19;
         if (x0 == 0) goto B16;
         // cmp w10, w9

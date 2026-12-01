@@ -88,17 +88,11 @@ class ProfileCardData
         if (ArmCondition.GE) goto B5;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        // cmp w8, #2
-        if (ArmCondition.LE) goto B6;
-        goto B7;
 
     B5:
         UnresolvedCall();
         // cmp w8, #2
         if (ArmCondition.GT) goto B7;
-
-    B6:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
 
@@ -164,38 +158,38 @@ class ProfileCardData
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.GT) goto B6;
-        if (x21 == 0) goto B7;
+        if (ArmCondition.GT) goto B17;
+        if (x22 == 0) goto B18;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B18;
 
-    B6:
+    B17:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        goto B8;
+        goto B19;
 
-    B7:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-
-    B8:
-        UnresolvedCall();
-        // cmp w9, #2
-        if (ArmCondition.GT) goto B11;
-        if (x20 == 0) goto B12;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B12;
-
-    B11:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        goto B13;
-
-    B12:
+    B18:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
 
-    B13:
+    B19:
+        UnresolvedCall();
+        // cmp w8, #2
+        if (ArmCondition.GT) goto B20;
+        if (x21 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B21;
+
+    B20:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        goto B22;
+
+    B21:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+
+    B22:
         TailCall(Unresolved);
 
     B14:

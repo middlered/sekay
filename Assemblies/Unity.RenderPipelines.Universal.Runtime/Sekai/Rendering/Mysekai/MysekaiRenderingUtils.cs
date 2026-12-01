@@ -12,7 +12,7 @@ class MysekaiRenderingUtils
         if (x20 == 0) goto B45;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B48;
         goto B45;
 
     B6:
@@ -20,9 +20,9 @@ class MysekaiRenderingUtils
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B45;
 
-    B7:
-        // cmp w8, #0
-        if ((w8 & (1UL << 0)) != 0) goto B45;
+    B48:
+        // cmp w8, w26
+        if (ArmCondition.NE) goto B45;
         if ((w26 & (1UL << 0)) == 0) goto B41;
 
     B9:
@@ -127,11 +127,11 @@ class MysekaiRenderingUtils
 
     public static void ReAllocateIfNeeded(ref RTHandle handle, RenderTextureDescriptor desc, FilterMode bilinear, TextureWrapMode clamp, string name)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         Rendering.Mysekai.MysekaiRenderingUtils.RTHandleNeedsReAlloc(/* … */);
         if (w0 == 0) goto B6;
         if (w8 != 0) goto B5;

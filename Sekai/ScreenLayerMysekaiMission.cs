@@ -106,15 +106,15 @@ class ScreenLayerMysekaiMission
 
     private UniTask ContinueNextMission(CancellationToken ct)
     {
-        // Async MoveNext: 1064 bytes, 70 blocks, 30 conditional branches.
+        // Async MoveNext: 1008 bytes, 67 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiMissionUtility.ShowMissionStart x1
         // Async call: Sekai.ScreenLayerMysekaiMission.CheckAndShowRuleSlide x1
         // Async call: Sekai.ScreenLayerMysekaiMission.UpdateCurrentPageStatus x1
-        // Generated implementations: 2, 1076 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1020 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -125,7 +125,7 @@ class ScreenLayerMysekaiMission
 
     private List<MysekaiMissionListViewData> CreateMissionAllList()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -154,28 +154,28 @@ class ScreenLayerMysekaiMission
         MasterDataManager.GetMasterMysekaiNormalMissionSheets(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 == 0) goto B11;
-        if (x21 == 0) goto B12;
+        if (w8 == 0) goto B105;
+        if (x1 == 0) goto B12;
 
-    B5:
+    B102:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B15;
 
-    B6:
-        if (x9 == 0) goto B10;
+    B103:
+        if (x9 == 0) goto B104;
 
     B8:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B16;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B104:
         UnresolvedCall();
-        goto B17;
+        goto B106;
 
-    B11:
+    B105:
         UnresolvedCall();
-        if (x21 != 0) goto B5;
+        if (x1 != 0) goto B102;
 
     B12:
         if (w9 != 0) goto B14;
@@ -186,15 +186,15 @@ class ScreenLayerMysekaiMission
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B103;
 
     B15:
         UnresolvedCall();
 
     B16:
 
-    B17:
-        CallIndirect(x8);
+    B106:
+        CallIndirect(x9);
 
     B18:
         if (x20 == 0) goto B64;
@@ -243,12 +243,12 @@ class ScreenLayerMysekaiMission
     B36:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B44;
-        if ((w9 & (1UL << 0)) != 0) goto B40;
+        if ((w9 & (1UL << 0)) != 0) goto B107;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B41;
         goto B42;
 
-    B40:
+    B107:
         if ((w9 & (1UL << 0)) != 0) goto B42;
 
     B41:
@@ -297,16 +297,16 @@ class ScreenLayerMysekaiMission
         UnresolvedCall();
         Mysekai.MysekaiMissionUtility.CreateViewData(/* … */);
         UnresolvedCall();
-        goto B70;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
-        goto B62;
+        goto B109;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
+        goto B108;
 
-    B62:
-        // cmp w23, #1
+    B108:
+        // cmp w1, #1
         if (ArmCondition.NE) goto B71;
         UnresolvedCall();
         UnresolvedCall();
@@ -314,53 +314,53 @@ class ScreenLayerMysekaiMission
 
     B64:
         UnresolvedCall();
-        goto B70;
+        goto B109;
 
     B65:
         UnresolvedCall();
-        goto B70;
+        goto B109;
 
     B66:
         UnresolvedCall();
-        goto B70;
+        goto B109;
 
     B67:
         UnresolvedCall();
-        goto B70;
+        goto B109;
 
     B68:
         UnresolvedCall();
-        goto B70;
+        goto B109;
 
     B69:
         UnresolvedCall();
 
-    B70:
+    B109:
 
     B71:
         UnresolvedCall();
-        goto B87;
-        goto B86;
         goto B76;
-        goto B86;
-        goto B86;
+        goto B111;
+        goto B110;
+        goto B111;
+        goto B111;
+
+    B110:
 
     B76:
-        goto B87;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
-        goto B86;
+        goto B111;
+        goto B111;
+        goto B111;
+        goto B111;
+        goto B111;
+        goto B111;
+        goto B111;
+        goto B111;
+        goto B111;
+        goto B111;
 
-    B86:
-
-    B87:
-        // cmp w23, #1
+    B111:
+        // cmp w1, #1
         if (ArmCondition.NE) goto B100;
         UnresolvedCall();
         UnresolvedCall();
@@ -419,12 +419,12 @@ class ScreenLayerMysekaiMission
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B33:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -474,19 +474,19 @@ class ScreenLayerMysekaiMission
 
     B27:
         UnresolvedCall();
-        goto B29;
-        goto B29;
+        goto B34;
+        goto B34;
 
-    B29:
+    B34:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
 
-    B32:
+    B37:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -575,8 +575,12 @@ class ScreenLayerMysekaiMission
         if (x8 == 0) goto B18;
         // cmp w8, #0x29
         if (ArmCondition.NE) goto B13;
-        if (w8 == 0) goto B16;
-        if (w8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
 
     B8:
         if (w8 != 0) goto B10;
@@ -596,10 +600,6 @@ class ScreenLayerMysekaiMission
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B18;
         TailCall(Sekai.Mysekai.MysekaiMissionService.Receive);
-
-    B16:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
 
     B17:
         TailCall(Sekai.ScreenLayerMysekaiMission.OnClickBulkReceiveButton);
@@ -635,12 +635,12 @@ class ScreenLayerMysekaiMission
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B22:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -667,19 +667,19 @@ class ScreenLayerMysekaiMission
 
     B16:
         UnresolvedCall();
-        goto B18;
-        goto B18;
+        goto B23;
+        goto B23;
 
-    B18:
+    B23:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
 
-    B21:
+    B26:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -704,27 +704,27 @@ class ScreenLayerMysekaiMission
 
     private void OnFinishReceiveDialog(bool isComplete)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w20 == 0) goto B12;
+    B44:
+        if (w20 == 0) goto B50;
         Mysekai.MysekaiMissionUtility.IsAllCompleted(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B49;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B47;
         UnresolvedCall();
 
-    B6:
-        if (x20 == 0) goto B43;
+    B47:
+        if (x0 == 0) goto B43;
         UserDataManager.ContainsTemporaryCache(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B40;
 
-    B8:
+    B49:
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
@@ -733,7 +733,7 @@ class ScreenLayerMysekaiMission
         if (x0 == 0) goto B43;
         TailCall(Sekai.ScreenManager.BackUIScreen);
 
-    B12:
+    B50:
         if (w8 != 0) goto B14;
         UnresolvedCall();
 
@@ -755,17 +755,11 @@ class ScreenLayerMysekaiMission
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B43;
         ScreenManager.EnableTapScreen(/* … */);
-        if (w8 == 0) goto B26;
-        if (w8 == 0) goto B27;
-
-    B25:
-        return;
-
-    B26:
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
-        if (w8 != 0) goto B25;
 
-    B27:
+    B53:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         if (x8 == 0) goto B43;
         if (x8 == 0) goto B43;
         if (x8 == 0) goto B25;
@@ -773,10 +767,10 @@ class ScreenLayerMysekaiMission
         // cmp w8, #1
         if (ArmCondition.NE) goto B25;
         Mysekai.MysekaiMissionUtility.GetCurrentMissionSheetId(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
 
-    B34:
+    B54:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -790,13 +784,15 @@ class ScreenLayerMysekaiMission
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B43;
         Mysekai.MysekaiMissionService.Receive(/* … */);
+
+    B25:
         return;
 
     B40:
-        if ((w8 & (1UL << 0)) != 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
 
-    B42:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -832,32 +828,32 @@ class ScreenLayerMysekaiMission
         ScreenLayerMysekaiMission.UpdateCurrentPageStatus(/* … */);
         ScreenLayerMysekaiMission.SetupTutorial(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B7:
-        if (x20 == 0) goto B18;
+    B22:
+        if (x0 == 0) goto B18;
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B27;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B14;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B17;
+        if (w9 == 0) goto B29;
 
-    B11:
-        if (x19 == 0) goto B18;
+    B25:
+        if (x0 == 0) goto B18;
 
-    B12:
+    B26:
         UserDataManager.RemoveTemporaryCache(/* … */);
 
-    B13:
+    B27:
         return;
 
     B14:
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B16:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -865,11 +861,11 @@ class ScreenLayerMysekaiMission
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B25;
 
-    B17:
+    B29:
         UnresolvedCall();
-        if (x19 != 0) goto B12;
+        if (x19 != 0) goto B26;
 
     B18:
         UnresolvedCall();
@@ -954,21 +950,21 @@ class ScreenLayerMysekaiMission
         if (x0 == 0) goto B27;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
         if (x0 == 0) goto B28;
-        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B53;
 
     B10:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B13;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B53:
         UnresolvedCall();
-        goto B14;
+        goto B54;
 
     B13:
 
-    B14:
-        CallIndirect(x8);
+    B54:
+        CallIndirect(x9);
         if (x19 == 0) goto B29;
         // cmp w8, #2
         if (ArmCondition.HS) goto B22;
@@ -1078,15 +1074,12 @@ class ScreenLayerMysekaiMission
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B19;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B7;
-        if (w8 != 0) goto B8;
-        goto B18;
-
-    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
-        if (w8 == 0) goto B18;
 
-    B8:
+    B22:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         // cmp w8, #2
@@ -1117,15 +1110,15 @@ class ScreenLayerMysekaiMission
 
     private UniTask ShowMissionComplete(int missionSheetId)
     {
-        // Async MoveNext: 1064 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1008 bytes, 66 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiMissionUtility.ShowMissionComoplete x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1076 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1020 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1135,7 +1128,7 @@ class ScreenLayerMysekaiMission
 
     private UniTask ShowRewards(UserMysekaiNormalMissionRewardResponse response, MysekaiMissionService service, Action<bool> onFinished, CancellationToken ct)
     {
-        // Async MoveNext: 5056 bytes, 373 blocks, 131 conditional branches.
+        // Async MoveNext: 4940 bytes, 367 blocks, 126 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -1167,11 +1160,11 @@ class ScreenLayerMysekaiMission
         // Async call: System.String.Concat x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 6, 5256 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 5140 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1185,15 +1178,15 @@ class ScreenLayerMysekaiMission
 
     private UniTask StartNextMission(CancellationToken ct)
     {
-        // Async MoveNext: 1776 bytes, 113 blocks, 50 conditional branches.
+        // Async MoveNext: 1704 bytes, 107 blocks, 44 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiMissionUtility.ShowMissionStart x1
         // Async call: Sekai.ScreenLayerMysekaiMission.CheckAndShowRuleSlide x1
         // Async call: Sekai.ScreenLayerMysekaiMission.UpdateCurrentPageStatus x1
-        // Generated implementations: 2, 1788 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1716 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1204,7 +1197,7 @@ class ScreenLayerMysekaiMission
 
     private UniTask TurnPage(CancellationToken ct)
     {
-        // Async MoveNext: 2968 bytes, 202 blocks, 76 conditional branches.
+        // Async MoveNext: 2888 bytes, 196 blocks, 70 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: DG.Tweening.ShortcutExtensions.DOScale x2
         // Async call: DG.Tweening.ShortcutExtensions46.DOAnchorPosX x2
@@ -1225,11 +1218,11 @@ class ScreenLayerMysekaiMission
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Transform.set_localScale x2
-        // Generated implementations: 2, 2980 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2900 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

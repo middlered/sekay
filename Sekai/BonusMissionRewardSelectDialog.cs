@@ -10,7 +10,7 @@ class BonusMissionRewardSelectDialog
 
     protected override void OnHardwareBackKeyProcess()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -20,23 +20,24 @@ class BonusMissionRewardSelectDialog
     private void OnSelectItem(MasterResourceBox box, MasterEventMissionSelectableRewardModel reward)
     {
         // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B8;
-        if (w8 != 0) goto B5;
+    B10:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B9;
+        if (x23 == 0) goto B9;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B9;
         RewardSelectConfirmDialog.Setup(/* … */);
@@ -51,7 +52,7 @@ class BonusMissionRewardSelectDialog
 
     public void Setup(bool isNotReceived, MasterEventMissionSelectableRewardModel[] rewards, Action<MasterEventMissionSelectableRewardModel> onItemSelect)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -118,7 +119,7 @@ class BonusMissionRewardSelectDialog
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B24;
+        if (x24 == 0) goto B24;
         UIPartsRewardSelectDialogCell.Setup(/* … */);
         // cmp x25, x8
         if (ArmCondition.LT) goto B17;

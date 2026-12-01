@@ -26,27 +26,28 @@ class PostPrivateLiveRoomNumberAPI
         System.Enum.ToString(/* … */);
         if (x23 == 0) goto B17;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B7:
+    B18:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
-        goto B14;
+        goto B21;
 
     B11:
         goto B15;
 
-    B12:
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+    B20:
+        if ((w9 & (1UL << 0)) != 0) goto B21;
 
     B13:
         UnresolvedCall();
 
-    B14:
+    B21:
         UnresolvedCall();
         UnresolvedCall();
         System.Enum.ToString(/* … */);
@@ -63,7 +64,7 @@ class PostPrivateLiveRoomNumberAPI
 
     public override string Execute(APICore<A, B>.OnAPIEventHandler onCallBackResponse)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -71,8 +72,8 @@ class PostPrivateLiveRoomNumberAPI
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
+    B16:
+        if (x1 == 0) goto B9;
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();

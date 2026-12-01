@@ -26,15 +26,15 @@ class ScreenLayerCostumeShop
     B7:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x1 != 0) goto B10;
+        if (x1 != 0) goto B34;
         goto B33;
 
     B9:
         CallIndirect(x8);
         if (x1 == 0) goto B33;
 
-    B10:
-        if (x22 == 0) goto B17;
+    B34:
+        if (x21 == 0) goto B17;
         // cmp w20, #1
         if (ArmCondition.EQ) goto B26;
         if (w20 != 0) goto B18;
@@ -76,7 +76,7 @@ class ScreenLayerCostumeShop
         CostumeShopCell.ViewData.SelectColors(/* … */);
         if (x0 == 0) goto B33;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B33;
+        if (x22 == 0) goto B33;
         UI.CostumeShopColorSelectView.SetSelectedCellData(/* … */);
         ScreenLayerCostumeShop.UpdateSelectedColorInfo(/* … */);
         if (x0 == 0) goto B33;
@@ -243,14 +243,14 @@ class ScreenLayerCostumeShop
     B2:
         if (x8 == 0) goto B14;
         if (x8 == 0) goto B13;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B6:
+    B15:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x21 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -289,14 +289,14 @@ class ScreenLayerCostumeShop
 
     private void OnClickNextButton()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B7;
         TailCall(Sekai.ScreenLayerCostumeShop.ChangePurchaseStep);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -414,76 +414,76 @@ class ScreenLayerCostumeShop
         UnresolvedCall();
         if (x0 == 0) goto B37;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B9:
+    B39:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B37;
-        if (x9 == 0) goto B14;
+        if (x9 == 0) goto B41;
 
     B12:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B42;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B41:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B17;
+        CallIndirect(x9);
+        if (x0 != 0) goto B43;
         goto B37;
 
-    B16:
-        CallIndirect(x8);
+    B42:
+        CallIndirect(x9);
         if (x0 == 0) goto B37;
 
-    B17:
+    B43:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
     B19:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B37;
-        if (x9 == 0) goto B24;
+        if (x9 == 0) goto B45;
 
     B22:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B46;
         if (ArmCondition.NE) goto B22;
 
-    B24:
+    B45:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B27;
+        CallIndirect(x9);
+        if (x0 != 0) goto B47;
         goto B37;
 
-    B26:
-        CallIndirect(x8);
+    B46:
+        CallIndirect(x9);
         if (x0 == 0) goto B37;
 
-    B27:
+    B47:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
     B29:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B37;
-        if (x9 == 0) goto B34;
+        if (x9 == 0) goto B49;
 
     B32:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B35;
         if (ArmCondition.NE) goto B32;
 
-    B34:
+    B49:
         UnresolvedCall();
-        goto B36;
+        goto B50;
 
     B35:
 
-    B36:
+    B50:
         TailJumpIndirect(x3);
 
     B37:
@@ -492,13 +492,13 @@ class ScreenLayerCostumeShop
 
     protected override void OnExited()
     {
-        // Async MoveNext: 860 bytes, 50 blocks, 22 conditional branches.
+        // Async MoveNext: 824 bytes, 47 blocks, 19 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 872 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 836 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -535,11 +535,11 @@ class ScreenLayerCostumeShop
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B40;
+        if (x22 == 0) goto B40;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B11;
+        if (w0 != 0) goto B44;
         goto B13;
 
     B10:
@@ -547,8 +547,8 @@ class ScreenLayerCostumeShop
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
 
-    B11:
-        if (x21 == 0) goto B40;
+    B44:
+        if (x20 == 0) goto B40;
         CostumeShopWearDialog.Setup(/* … */);
 
     B13:
@@ -560,7 +560,7 @@ class ScreenLayerCostumeShop
         UI.CostumeShopColorSelectView.CancelCheckTapSource(/* … */);
         if (x0 == 0) goto B40;
         UI.ListView.GetContentPosition(/* … */);
-        if (x21 == 0) goto B40;
+        if (x20 == 0) goto B40;
         if (x8 == 0) goto B40;
         if (x0 == 0) goto B40;
         UI.CostumeShopSelectView.SetSelectedCellData(/* … */);
@@ -572,7 +572,7 @@ class ScreenLayerCostumeShop
         if (x8 == 0) goto B40;
         if (x0 == 0) goto B40;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B40;
+        if (x21 == 0) goto B40;
         UI.CostumeShopColorSelectView.SetSelectedCellData(/* … */);
         if (x0 == 0) goto B40;
         if (x8 == 0) goto B40;
@@ -600,7 +600,7 @@ class ScreenLayerCostumeShop
     B37:
         if (x8 == 0) goto B40;
         System.Int32.ToString(/* … */);
-        if (x19 == 0) goto B40;
+        if (x20 == 0) goto B40;
         AdjustManager.TrackEvent(/* … */);
         return;
 
@@ -655,18 +655,18 @@ class ScreenLayerCostumeShop
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B11;
+        if (x21 == 0) goto B11;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B15;
 
     B7:
         if (x20 == 0) goto B11;
@@ -677,7 +677,7 @@ class ScreenLayerCostumeShop
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
 
-    B10:
+    B15:
         return;
 
     B11:
@@ -716,7 +716,7 @@ class ScreenLayerCostumeShop
 
     private void OnInitView()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -738,7 +738,7 @@ class ScreenLayerCostumeShop
         CallIndirect(x9);
         if (x0 == 0) goto B12;
         UI.CostumeShopSelectView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -769,76 +769,76 @@ class ScreenLayerCostumeShop
         ScreenLayerAreaShopBase.OnScreenStart(/* … */);
         if (x0 == 0) goto B33;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B5:
+    B35:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B33;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B37;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B38;
         if (ArmCondition.NE) goto B8;
 
-    B10:
+    B37:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B13;
+        CallIndirect(x9);
+        if (x0 != 0) goto B39;
         goto B33;
 
-    B12:
-        CallIndirect(x8);
+    B38:
+        CallIndirect(x9);
         if (x0 == 0) goto B33;
 
-    B13:
+    B39:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
     B15:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B33;
-        if (x9 == 0) goto B20;
+        if (x9 == 0) goto B41;
 
     B18:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.EQ) goto B42;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B41:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B23;
+        CallIndirect(x9);
+        if (x0 != 0) goto B43;
         goto B33;
 
-    B22:
-        CallIndirect(x8);
+    B42:
+        CallIndirect(x9);
         if (x0 == 0) goto B33;
 
-    B23:
+    B43:
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
     B25:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B33;
-        if (x9 == 0) goto B30;
+        if (x9 == 0) goto B45;
 
     B28:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B31;
         if (ArmCondition.NE) goto B28;
 
-    B30:
+    B45:
         UnresolvedCall();
-        goto B32;
+        goto B46;
 
     B31:
 
-    B32:
+    B46:
         TailJumpIndirect(x3);
 
     B33:
@@ -857,7 +857,7 @@ class ScreenLayerCostumeShop
 
     private void Refresh()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -869,7 +869,7 @@ class ScreenLayerCostumeShop
         UI.CostumeShopSelectView.CreateViewList(/* … */);
         if (x0 == 0) goto B8;
         UI.CostumeShopSelectView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
@@ -898,7 +898,7 @@ class ScreenLayerCostumeShop
         if (x0 == 0) goto B23;
         _ = MasterCostume3DDataModel.Id;
         if (x8 == 0) goto B34;
-        if (x8 != 0) goto B25;
+        if (x8 != 0) goto B35;
         goto B34;
 
     B12:
@@ -907,7 +907,7 @@ class ScreenLayerCostumeShop
         if (x0 == 0) goto B29;
         _ = MasterCostume3DDataModel.Id;
         if (x8 == 0) goto B34;
-        if (x8 != 0) goto B31;
+        if (x8 != 0) goto B25;
         goto B34;
 
     B18:
@@ -923,11 +923,11 @@ class ScreenLayerCostumeShop
         if (x9 == 0) goto B34;
         if (x8 == 0) goto B34;
 
-    B25:
-        if (x0 != 0) goto B32;
+    B35:
+        if (x0 == 0) goto B37;
 
-    B26:
-        if (x8 == 0) goto B34;
+    B36:
+        _ = MasterCostume3DDataModel.Id;
         if (x21 != 0) goto B33;
         goto B34;
 
@@ -935,11 +935,11 @@ class ScreenLayerCostumeShop
         if (x9 == 0) goto B34;
         if (x8 == 0) goto B34;
 
-    B31:
-        if (x0 == 0) goto B26;
+    B25:
+        if (x0 != 0) goto B36;
 
-    B32:
-        _ = MasterCostume3DDataModel.Id;
+    B37:
+        if (x8 == 0) goto B34;
         if (x21 == 0) goto B34;
 
     B33:
@@ -1060,7 +1060,7 @@ class ScreenLayerCostumeShop
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B9;
         goto B8;
 
     B4:
@@ -1075,11 +1075,11 @@ class ScreenLayerCostumeShop
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
 
-    B6:
+    B9:
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x22 == 0) goto B8;
         TailCall(Sekai.CostumeShopFilterDialog.Initialize);
 
     B8:
@@ -1164,20 +1164,20 @@ class ScreenLayerCostumeShop
 
     private void UpdateSelectedCostumeInfo()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CostumeShopSelectView.UpdateSelectedCostumeInfo);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private void UpdateTryOnBackGround()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w8, #1
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -103,20 +103,20 @@ class AreaUtility
         // cmp w0, #2
         if (ArmCondition.EQ) goto B5;
         _ = MasterAreaModel.IsLimitedArea;
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B13;
 
     B5:
         if (x19 == 0) goto B10;
         System.String.Concat(/* … */);
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B14;
 
-    B7:
+    B12:
         TailCall(Sekai.AssetBundleNames.GetWorldMapContentName);
 
-    B8:
-        if (w8 != 0) goto B7;
+    B13:
+        if (w9 != 0) goto B12;
 
-    B9:
+    B14:
         UnresolvedCall();
         TailCall(Sekai.AssetBundleNames.GetWorldMapContentName);
 
@@ -170,7 +170,8 @@ class AreaUtility
 
     B9:
         if (x21 == 0) goto B32;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         // cmp x22, #1
         if (ArmCondition.LT) goto B22;
         // cmp x23, #1
@@ -266,7 +267,7 @@ class AreaUtility
 
     public static List<MasterArea> GetGroupAreas(int areaId)
     {
-        // Generated implementations: 1, 68 bytes total.
+        // Generated implementations: 1, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -297,7 +298,7 @@ class AreaUtility
 
     public static bool IsExistAvailableGroupArea(int areaGroupId, AreaTimeType areaTimeType)
     {
-        // Generated implementations: 2, 192 bytes total.
+        // Generated implementations: 2, 188 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -329,7 +330,7 @@ class AreaUtility
 
     public static bool IsExistGroupArea(int areaGroupId)
     {
-        // Generated implementations: 3, 168 bytes total.
+        // Generated implementations: 3, 164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -397,7 +398,7 @@ class AreaUtility
 
     public static UniTask<bool> IsExistsUnreadHistory(int shopId, bool async)
     {
-        // Async MoveNext: 3088 bytes, 219 blocks, 84 conditional branches.
+        // Async MoveNext: 3016 bytes, 215 blocks, 80 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x2
         // Async call: Sekai.MasterDataManager.GetMasterResourceBox x1
@@ -413,17 +414,17 @@ class AreaUtility
         // Async call: Sekai.UserDataManager.GetStamp x1
         // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains x2
         // Async call: System.String.op_Equality x5
-        // Generated implementations: 2, 3180 bytes total.
+        // Generated implementations: 2, 3108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -484,9 +485,8 @@ class AreaUtility
     B2:
         // cmp w20, #1
         if (ArmCondition.EQ) goto B6;
-        if (w20 != 0) goto B8;
+        if (w20 != 0) goto B14;
         if (x19 == 0) goto B11;
-        // cmp w8, #0
         return Result();
 
     B6:
@@ -494,10 +494,10 @@ class AreaUtility
         // cmp w8, #0
         return Result();
 
-    B8:
+    B14:
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
     B10:

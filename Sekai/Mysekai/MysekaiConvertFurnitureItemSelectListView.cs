@@ -58,10 +58,10 @@ class MysekaiConvertFurnitureItemSelectListView
 
     public void Setup(IList<MysekaiConvertFurnitureItemSelectListCellData> cellDataList, bool resetContentPosition)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         Mysekai.MysekaiConvertFurnitureItemSelectListView.SetupScroller(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);

@@ -19,15 +19,16 @@ class DisassembleRewardPreview
         Mysekai.Inventory.DisassembleUtility.CalcDisassembleReward(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B40;
-        goto B20;
+        goto B43;
 
-    B4:
+    B42:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 != 0) goto B20;
-        goto B40;
+        if (x8 == 0) goto B40;
 
-    B6:
+    B43:
+        // cmp x27, x9
+        if (ArmCondition.GE) goto B39;
         if (x9 == 0) goto B40;
         // cmp x27, x9
         if (ArmCondition.GE) goto B17;
@@ -41,47 +42,43 @@ class DisassembleRewardPreview
         if (x24 == 0) goto B40;
         // cmp x27, x9
         if (ArmCondition.HS) goto B41;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B23;
-        goto B24;
+        goto B46;
 
     B17:
         if (x0 == 0) goto B40;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B40;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B40;
+        if (x8 != 0) goto B43;
+        goto B40;
 
-    B20:
-        // cmp x27, x9
-        if (ArmCondition.LT) goto B6;
-        goto B39;
-
-    B22:
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+    B45:
+        if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B23:
         UnresolvedCall();
 
-    B24:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         if (x25 == 0) goto B40;
         // cmp x27, x8
         if (ArmCondition.HS) goto B41;
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
-        goto B31;
+        goto B48;
 
-    B29:
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+    B47:
+        if ((w9 & (1UL << 0)) != 0) goto B48;
 
     B30:
         UnresolvedCall();
 
-    B31:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -91,17 +88,17 @@ class DisassembleRewardPreview
         if (x23 == 0) goto B40;
         // cmp x27, x8
         if (ArmCondition.HS) goto B41;
-        if ((w9 & (1UL << 0)) != 0) goto B37;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B4;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
         goto B38;
 
-    B37:
-        if ((w9 & (1UL << 0)) != 0) goto B4;
+    B49:
+        if ((w9 & (1UL << 0)) != 0) goto B42;
 
     B38:
         UnresolvedCall();
-        goto B4;
+        goto B42;
 
     B39:
         return Result();

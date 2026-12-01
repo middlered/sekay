@@ -85,14 +85,14 @@ class FadePanelMixerBehaviour
     public void Initialize(FadePanelTrack fadePanelTrack)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
         if (x0 == 0) goto B10;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
@@ -120,12 +120,12 @@ class FadePanelMixerBehaviour
 
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
         if (x8 != 0) goto B4;
         Mysekai.Timeline.FadePanelMixerBehaviour.TryCacheScreenLayer(/* … */);

@@ -48,7 +48,7 @@ class HonorUtility.HonorGroupData
 
     public HonorUtility.ViewData get_MainViewData()
     {
-        // Generated implementations: 3, 116 bytes total.
+        // Generated implementations: 3, 108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -70,26 +70,31 @@ class HonorUtility.HonorGroupData
         if (x0 == 0) goto B53;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B53;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B63;
         if (x21 == 0) goto B53;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         goto B51;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B63:
+        if (w8 == 0) goto B66;
+        if (x1 != 0) goto B68;
+        goto B11;
+
+    B66:
+        UnresolvedCall();
+        if (x1 != 0) goto B68;
+
+    B11:
+        if (w9 != 0) goto B67;
         UnresolvedCall();
 
-    B10:
-        if (x22 != 0) goto B14;
-        if (w9 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
+    B67:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B68:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B28;
         if (x0 == 0) goto B53;
@@ -98,12 +103,12 @@ class HonorUtility.HonorGroupData
     B17:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B31;
-        if ((w9 & (1UL << 0)) != 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
         goto B23;
 
-    B21:
+    B69:
         if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B22:
@@ -145,36 +150,39 @@ class HonorUtility.HonorGroupData
         if (ArmCondition.EQ) goto B43;
         // cmp w8, #1
         if (ArmCondition.NE) goto B52;
-        if (w8 != 0) goto B39;
+        if (w8 != 0) goto B70;
         UnresolvedCall();
 
-    B39:
-        if (x22 != 0) goto B50;
-        if (w9 != 0) goto B42;
+    B70:
+        if (x1 != 0) goto B72;
+        if (w9 != 0) goto B71;
         UnresolvedCall();
 
-    B42:
+    B71:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B49;
+        UnresolvedCall();
+
+    B72:
+        goto B74;
 
     B43:
         if (w8 != 0) goto B45;
         UnresolvedCall();
 
     B45:
-        if (x22 != 0) goto B50;
-        if (w9 != 0) goto B48;
+        if (x22 != 0) goto B73;
+        if (w9 != 0) goto B13;
         UnresolvedCall();
 
-    B48:
+    B13:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-
-    B49:
         UnresolvedCall();
 
-    B50:
+    B73:
+
+    B74:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
 

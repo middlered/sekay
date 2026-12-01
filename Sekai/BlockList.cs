@@ -40,11 +40,11 @@ class BlockList
 
     private void OnOpenProfile(int dataIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B5;
+    B9:
+        if (x20 == 0) goto B5;
         if (x0 == 0) goto B6;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         CallIndirect(x8);

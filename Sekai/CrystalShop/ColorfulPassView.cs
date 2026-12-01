@@ -16,10 +16,10 @@ class ColorfulPassView
         // Async call: Sekai.Service.UserDataService..ctor x1
         // Async call: Sekai.Service.UserDataService.LoadColorfulPass x1
         // Generated implementations: 2, 1440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -29,20 +29,13 @@ class ColorfulPassView
 
     private void CreateData(UserShopItemResponse response, UserColorfulPassReceiveResponse colorfulPassResponse, IReadOnlyList<UserOfflineEvent> userOfflineEvents)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.ColorfulPassItemData>(/* … */);
+        if (x23 == 0) goto B6;
         CallIndirect(x9);
         UnresolvedCall();
         UnresolvedCall();
@@ -64,12 +57,30 @@ class ColorfulPassView
 
     B2:
         if (x20 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.LE) goto B27;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B6;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B17;
         // cmp w8, #4
-        if (ArmCondition.HI) goto B8;
-        TailJumpIndirect(x10);
-        TailCall(Sekai.CrystalShop.ColorfulPassView.ShowPurchaseConfirmDialog);
-        TailCall(Sekai.CrystalShop.ColorfulPassView.ShowAnotherColorfulPassPaymentPurchaseLockDialog);
+        if (ArmCondition.NE) goto B8;
         TailCall(Sekai.CrystalShop.ColorfulPassView.ShowAnotherColorfulPassPaymentReflectionAwaitingDialog);
+
+    B27:
+        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        TailCall(Sekai.CrystalShop.ShopBaseView.ShowWebPaymentPurchaseLockDialog);
+
+    B6:
+        TailCall(Sekai.CrystalShop.ColorfulPassView.ShowAnotherColorfulPassPaymentPurchaseLockDialog);
+
+    B17:
+        TailCall(Sekai.CrystalShop.ShopBaseView.ShowWebPaymentReflectionAwaitingDialog);
+
+    B5:
+        TailCall(Sekai.CrystalShop.ColorfulPassView.ShowPurchaseConfirmDialog);
 
     B8:
         UnresolvedCall();
@@ -93,8 +104,6 @@ class ColorfulPassView
     B15:
         CP.LogUtility.LogError(/* … */);
         return;
-        TailCall(Sekai.CrystalShop.ShopBaseView.ShowWebPaymentPurchaseLockDialog);
-        TailCall(Sekai.CrystalShop.ShopBaseView.ShowWebPaymentReflectionAwaitingDialog);
 
     B18:
         UnresolvedCall();
@@ -144,7 +153,7 @@ class ColorfulPassView
 
     private void OnCreateCell(ListViewItem item, int listIndex)
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -206,10 +215,10 @@ class ColorfulPassView
 
     public void OnExited()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.Clear);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -225,7 +234,7 @@ class ColorfulPassView
 
     B2:
         if (x19 == 0) goto B4;
-        // cmp x9, x8
+        // cmp x8, x9
         if (ArmCondition.EQ) goto B5;
 
     B4:
@@ -237,7 +246,7 @@ class ColorfulPassView
 
     public override UniTask PreLoad(UserShopItemResponse response)
     {
-        // Async MoveNext: 2120 bytes, 118 blocks, 49 conditional branches.
+        // Async MoveNext: 2076 bytes, 115 blocks, 46 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterBillingShopItem x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
@@ -246,11 +255,11 @@ class ColorfulPassView
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 3, 2168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 2120 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -281,7 +290,7 @@ class ColorfulPassView
         UnresolvedCall();
         if (x0 == 0) goto B11;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -294,7 +303,7 @@ class ColorfulPassView
 
     public override void Show(UserShopItemResponse response, bool isForce = false)
     {
-        // Async MoveNext: 2180 bytes, 117 blocks, 34 conditional branches.
+        // Async MoveNext: 2192 bytes, 120 blocks, 38 conditional branches.
         // Async call: Sekai.CrystalShop.ColorfulPassView.CreateData x1
         // Async call: Sekai.CrystalShop.ColorfulPassView.SetCellData x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
@@ -304,11 +313,11 @@ class ColorfulPassView
         // Async call: System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 2192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2204 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

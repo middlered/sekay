@@ -29,7 +29,7 @@ class TopView
 
     public UniTask HideAsync(float animationTimeSec, CancellationToken ctx)
     {
-        // Async MoveNext: 2184 bytes, 125 blocks, 43 conditional branches.
+        // Async MoveNext: 2136 bytes, 122 blocks, 40 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: DG.Tweening.DOTween.Sequence x1
         // Async call: DG.Tweening.ShortcutExtensions.DOKill x1
@@ -47,11 +47,11 @@ class TopView
         // Async call: UnityEngine.Component.get_transform x4
         // Async call: UnityEngine.RectTransform.get_rect x2
         // Async call: UnityEngine.Transform.get_parent x2
-        // Generated implementations: 5, 2400 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2352 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -62,16 +62,16 @@ class TopView
 
     public void SetNextPeriodText(string text)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UniTask ShowAsync(float animationTimeSec, CancellationToken ctx, TopView.ViewType viewType, MasterRankMatchSeason masterSeason)
     {
-        // Async MoveNext: 4104 bytes, 280 blocks, 95 conditional branches.
+        // Async MoveNext: 4064 bytes, 277 blocks, 92 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: DG.Tweening.DOTween.Sequence x1
@@ -112,11 +112,11 @@ class TopView
         // Async call: UnityEngine.Transform.get_parent x3
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
         // Async call: UnityEngine.UI.Image.set_overrideSprite x1
-        // Generated implementations: 4, 4468 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 4432 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -133,19 +133,19 @@ class TopView
 
     public bool get_BlockRaycasts()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.get_blocksRaycasts);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_OnClickkInfo()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -161,10 +161,10 @@ class TopView
 
     public void set_BlockRaycasts(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

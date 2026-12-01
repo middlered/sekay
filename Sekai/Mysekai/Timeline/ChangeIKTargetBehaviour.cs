@@ -111,9 +111,13 @@ class ChangeIKTargetBehaviour
 
     B18:
         if (x21 == 0) goto B27;
-        // cmp w8, #3
-        if (ArmCondition.HI) goto B23;
-        TailJumpIndirect(x10);
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B31;
+        if (w8 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
+        Mysekai.Timeline.ChangeIKTargetBehaviour.SetIKTargetIfCharacter(/* … */);
+        goto B23;
 
     B21:
         if (x0 == 0) goto B27;
@@ -121,11 +125,17 @@ class ChangeIKTargetBehaviour
 
     B23:
         return;
-        Mysekai.Timeline.ChangeIKTargetBehaviour.SetIKTargetIfCharacter(/* … */);
-        goto B23;
-        Mysekai.Timeline.ChangeIKTargetBehaviour.SetIKTargetIfPlayer(/* … */);
-        goto B23;
+
+    B31:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B25;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B23;
         Mysekai.Timeline.ChangeIKTargetBehaviour.SetIKTargetIfGameObject(/* … */);
+        goto B23;
+
+    B25:
+        Mysekai.Timeline.ChangeIKTargetBehaviour.SetIKTargetIfPlayer(/* … */);
         goto B23;
 
     B27:
@@ -195,10 +205,10 @@ class ChangeIKTargetBehaviour
 
     private void SetIKTargetIfNone(ChangeIKTargetClip clip)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.NPCAvatarView.SetCharaIKTarget);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

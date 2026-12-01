@@ -32,10 +32,10 @@ class ScreenLayerMysekaiDeliveryInformationPresenter
 
     public void Dispose()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.ScreenLayerMysekaiDeliveryInformationView.Dispose);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -53,10 +53,10 @@ class ScreenLayerMysekaiDeliveryInformationPresenter
     {
         if (x20 == 0) goto B12;
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B14;
 
-    B3:
-        if (w8 == 0) goto B8;
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B4:
         ScreenLayerMysekaiDeliveryInformationPresenter.ChangeView(/* … */);
@@ -65,11 +65,11 @@ class ScreenLayerMysekaiDeliveryInformationPresenter
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if (w8 != 0) goto B13;
 
-    B7:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
 
     B8:
         UnresolvedCall();
@@ -123,10 +123,10 @@ class ScreenLayerMysekaiDeliveryInformationPresenter
     {
         if (x20 == 0) goto B12;
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B14;
 
-    B3:
-        if (w8 == 0) goto B8;
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B4:
         ScreenLayerMysekaiDeliveryInformationPresenter.ChangeView(/* … */);
@@ -135,11 +135,11 @@ class ScreenLayerMysekaiDeliveryInformationPresenter
 
     B6:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if (w8 != 0) goto B13;
 
-    B7:
+    B14:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
 
     B8:
         UnresolvedCall();
@@ -174,13 +174,13 @@ class ScreenLayerMysekaiDeliveryInformationPresenter
 
     public void Setup(ScreenLayerMysekaiDeliveryInformationView view, int[] birthdayPartyIds)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<ScreenLayerMysekaiDeliveryInformationModel>(/* … */);

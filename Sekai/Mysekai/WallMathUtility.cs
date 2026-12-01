@@ -5,10 +5,10 @@ class WallMathUtility
 {
     public static ValueTuple<Vector3, Vector3, Vector3> GetWallAxisXYZ(GridType gridType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         Mysekai.WallMathUtility.GetWallNormal(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         return Result();
@@ -16,20 +16,16 @@ class WallMathUtility
 
     public static Vector3 GetWallNormal(GridType gridType)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B1:
         // cmp w8, #4
         if (ArmCondition.HS) goto B4;
-
-    B2:
         return Result();
-
-    B3:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        // cmp w8, #4
-        if (ArmCondition.LO) goto B2;
 
     B4:
         UnresolvedCall();

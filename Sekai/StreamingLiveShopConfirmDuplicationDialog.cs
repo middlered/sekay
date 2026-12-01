@@ -11,11 +11,9 @@ class StreamingLiveShopConfirmDuplicationDialog
     private void AdjustSize(int itemCount)
     {
         // cmp w1, #2
-        if (ArmCondition.GE) goto B7;
-        if (x8 == 0) goto B11;
+        if (ArmCondition.GE) goto B14;
         if (x0 == 0) goto B11;
-        // cmp w8, #0
-        DialogSizeFitter.Setup(/* … */);
+        DialogSetting.SetSize(/* … */);
         if (x20 == 0) goto B11;
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
@@ -23,11 +21,9 @@ class StreamingLiveShopConfirmDuplicationDialog
         if (x0 == 0) goto B11;
         TailCall(UnityEngine.RectOffset.set_top);
 
-    B7:
-        if (x8 == 0) goto B11;
+    B14:
         if (x0 == 0) goto B11;
-        // cmp w8, #0
-        DialogSizeFitter.Setup(/* … */);
+        DialogSetting.SetSize(/* … */);
         if (x19 == 0) goto B11;
         _ = UnityEngine.RectTransform.sizeDelta;
         TailCall(UnityEngine.RectTransform.set_sizeDelta);
@@ -38,23 +34,23 @@ class StreamingLiveShopConfirmDuplicationDialog
 
     private void InitializeDialogState(bool hasEnoughCost)
     {
-        if (w1 == 0) goto B3;
-        if (x0 == 0) goto B4;
+        if (w1 == 0) goto B7;
+        if (x0 == 0) goto B8;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B3:
+    B7:
         return;
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     private void OnClickHasReadTermsOfServiceCheckBox(bool hasReadTos)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -147,7 +143,8 @@ class StreamingLiveShopConfirmDuplicationDialog
         if (ArmCondition.LS) goto B19;
         if (x21 == 0) goto B18;
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
@@ -155,8 +152,9 @@ class StreamingLiveShopConfirmDuplicationDialog
         WordingManager.Get(/* … */);
         System.String.Concat(/* … */);
 
-    B13:
-        if (w8 == 0) goto B17;
+    B21:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         if (w8 != 0) goto B16;
         UnresolvedCall();
 
@@ -184,18 +182,18 @@ class StreamingLiveShopConfirmDuplicationDialog
 
     public UniTaskVoid Setup(StreamingLiveTicketExchangeConfirmDialog.ViewData[] showResouecese)
     {
-        // Async MoveNext: 988 bytes, 56 blocks, 23 conditional branches.
+        // Async MoveNext: 932 bytes, 53 blocks, 20 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: ImprovedLinq.Count<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.StreamingLiveShopConfirmDuplicationDialog.AdjustSize x1
         // Async call: Sekai.StreamingLiveShopConfirmDuplicationDialog.SetupListView x1
         // Async call: Sekai.StreamingLiveShopConfirmDuplicationDialog.UpdateListViewScrollable x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1000 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 944 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

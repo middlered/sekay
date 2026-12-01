@@ -41,7 +41,9 @@ class PanoramaAreaWalkPathData
         if (x0 == 0) goto B24;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 != 0) goto B8;
-        goto B24;
+
+    B24:
+        UnresolvedCall();
 
     B13:
         goto B23;
@@ -73,9 +75,6 @@ class PanoramaAreaWalkPathData
 
     B23:
         return Result();
-
-    B24:
-        UnresolvedCall();
     }
 
     public int GetEmitMobId()
@@ -111,7 +110,9 @@ class PanoramaAreaWalkPathData
         if (x0 == 0) goto B23;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 != 0) goto B8;
-        goto B23;
+
+    B23:
+        UnresolvedCall();
 
     B13:
         return Result();
@@ -141,9 +142,6 @@ class PanoramaAreaWalkPathData
     B22:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         return Result();
-
-    B23:
-        UnresolvedCall();
     }
 
     public List<PanoramaAreaWalkPathData.ApperMobInfo> get_ApperMobs()

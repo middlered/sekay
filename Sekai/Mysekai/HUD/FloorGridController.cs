@@ -24,11 +24,12 @@ class FloorGridController
 
     public void RefreshLineView(GridBound bound)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B10:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
@@ -52,11 +53,12 @@ class FloorGridController
 
     public void RefreshTileView(Grid2DModel gridModel, float fixtureStackHeight = 0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B8;
+    B10:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B8;
@@ -79,11 +81,12 @@ class FloorGridController
 
     public void SetHide()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B15;
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B11;
@@ -127,11 +130,12 @@ class FloorGridController
 
     public void SetShow()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B15;
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B11;
@@ -234,10 +238,10 @@ class FloorGridController
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B26;
 
-    B19:
-        if (w8 == 0) goto B30;
+    B33:
+        if (w9 == 0) goto B36;
 
-    B20:
+    B34:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B31;
 
@@ -251,7 +255,7 @@ class FloorGridController
     B25:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B19;
+        if (w0 == 0) goto B33;
 
     B26:
         if (x0 == 0) goto B32;
@@ -259,9 +263,9 @@ class FloorGridController
         if (x21 == 0) goto B32;
         if (x0 == 0) goto B32;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w8 != 0) goto B20;
+        if (w9 != 0) goto B34;
 
-    B30:
+    B36:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B21;

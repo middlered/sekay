@@ -10,10 +10,10 @@ class SiteEnvironmentSelectCell
 
     public void SetSelected(bool isSelected)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -30,7 +30,7 @@ class SiteEnvironmentSelectCell
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         if ((w9 & (1UL << 0)) == 0) goto B10;
 
-    B5:
+    B13:
         if ((w9 & (1UL << 0)) != 0) goto B7;
 
     B6:
@@ -45,7 +45,7 @@ class SiteEnvironmentSelectCell
         return;
 
     B9:
-        if ((w9 & (1UL << 0)) != 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B10:
         UnresolvedCall();
@@ -58,10 +58,10 @@ class SiteEnvironmentSelectCell
 
     public void Setup(UIPartsSiteEnvironmentThumbnail.ThumbnailData thumbnailData, Action onClick, Action<AssetManager.BundleElement> onSuccess, Action<AssetManager.BundleElement> onError)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.UIPartsSiteEnvironmentThumbnail.Setup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

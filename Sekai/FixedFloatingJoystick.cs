@@ -5,10 +5,10 @@ class FixedFloatingJoystick
 {
     public FixedFloatingJoystick()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Joystick..ctor);
     }
 
@@ -47,7 +47,7 @@ class FixedFloatingJoystick
         if (x1 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.HI) goto B11;
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         _ = UnityEngine.Screen.width;
         if (x0 == 0) goto B12;
         // fcmp s9, s8

@@ -27,7 +27,7 @@ class VirtualLivePrivateRoomCreateDialog
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
-    B3:
+    B9:
         if (x0 == 0) goto B8;
         CallIndirect(x9);
         TailCall(Unresolved);
@@ -39,7 +39,7 @@ class VirtualLivePrivateRoomCreateDialog
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B9;
 
     B7:
         return;
@@ -80,19 +80,23 @@ class VirtualLivePrivateRoomCreateDialog
 
     private void OnCancelConnectDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B11;
+
+    B9:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B6;
 
     B4:
         TailJumpIndirect(x2);
 
-    B5:
+    B10:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B9;
+
+    B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B4;
@@ -124,10 +128,10 @@ class VirtualLivePrivateRoomCreateDialog
         RoomIDCopyCompleteSubWindowDialog.Create(/* … */);
         if (x0 == 0) goto B8;
         CallIndirect(x9);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         UnityEngine.GUIUtility.set_systemCopyBuffer(/* … */);
         if (x0 == 0) goto B8;
         CallIndirect(x9);
@@ -140,7 +144,7 @@ class VirtualLivePrivateRoomCreateDialog
 
     protected override void OnClickOK()
     {
-        // Generated implementations: 1, 296 bytes total.
+        // Generated implementations: 1, 288 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -232,7 +236,7 @@ class VirtualLivePrivateRoomCreateDialog
 
     B3:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B25;
 
     B4:
         if (w8 == 0) goto B12;
@@ -257,7 +261,7 @@ class VirtualLivePrivateRoomCreateDialog
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B4;
 
-    B10:
+    B25:
         if (x0 == 0) goto B24;
         CallIndirect(x9);
         UnresolvedCall();
@@ -275,7 +279,7 @@ class VirtualLivePrivateRoomCreateDialog
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x21 == 0) goto B24;
+        if (x20 == 0) goto B24;
         CallIndirect(x9);
         if (x0 == 0) goto B19;
         VirtualLive.MatchingOrganizer.Disconnect(/* … */);
@@ -311,7 +315,7 @@ class VirtualLivePrivateRoomCreateDialog
 
     B3:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B18;
         goto B10;
 
     B5:
@@ -333,20 +337,20 @@ class VirtualLivePrivateRoomCreateDialog
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
 
-    B8:
+    B18:
         if (x0 == 0) goto B17;
         CallIndirect(x9);
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B12:
+    B19:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B17;
+        if (x21 == 0) goto B17;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B16;
         VirtualLive.MatchingOrganizer.Disconnect(/* … */);
@@ -462,7 +466,7 @@ class VirtualLivePrivateRoomCreateDialog
 
     B19:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B40;
+        if (x0 == 0) goto B41;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         CallIndirect(x9);
         goto B33;
@@ -486,18 +490,13 @@ class VirtualLivePrivateRoomCreateDialog
         CallConstructor<VirtualLive.MatchingOrganizer>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B38;
-        if (x22 == 0) goto B29;
-        goto B31;
-
-    B29:
-        if (x21 == 0) goto B41;
-
-    B31:
+        if (x9 == 0) goto B39;
+        // cmp x22, #0
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B39;
+        if (x20 == 0) goto B40;
         VirtualLive.MatchingOrganizer.GenerateReserveRoom(/* … */);
 
     B33:

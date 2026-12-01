@@ -36,12 +36,12 @@ class DynamicAtlasStudio
 
     public int AddTarget(GameObject obj, Vector3 minWorldPoint, Vector3 maxWorldPoint, Vector3 centerWorldPosition)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         DynamicAtlasStudio.CreateRendererInfo(/* … */);
         if (x0 == 0) goto B8;
         if (x20 == 0) goto B8;
@@ -178,7 +178,7 @@ class DynamicAtlasStudio
 
     B2:
         if (x0 == 0) goto B6;
-        // cmp w8, w19
+        // cmp w8, w1
         if (ArmCondition.LE) goto B5;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         return Result();
@@ -275,199 +275,182 @@ class DynamicAtlasStudio
 
     public static bool TryGetEmptySpaceUV(ref List<DynamicAtlasStudio.RendererInfo> referenceInfo, Vector2 objUVSize, out Vector2 uv)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
+        UnresolvedCall();
+
+    B76:
+        if ((w8 & (1UL << 0)) != 0) goto B78;
+        UnresolvedCall();
+
+    B78:
+        if ((w8 & (1UL << 0)) != 0) goto B80;
+        UnresolvedCall();
+
+    B80:
+        if (w9 != 0) goto B82;
+        UnresolvedCall();
+
+    B82:
+        // fcmp s0, s1
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B85;
         UnresolvedCall();
 
-    B4:
-        if (w8 == 0) goto B7;
-        if (w8 == 0) goto B8;
-
-    B6:
-        goto B9;
-
-    B7:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B8:
-        UnresolvedCall();
-        // cmp w8, #0
-
-    B9:
+    B85:
         // fcmp s0, s1
-        if (w8 == 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        // fcmp s0, s1
-        if (x0 == 0) goto B75;
+        if (x8 == 0) goto B75;
         // cmp w8, #1
-        // cmp w9, #0
-        // cmp w10, #0
 
-    B15:
+    B87:
 
     B16:
-        if ((w8 & (1UL << 0)) != 0) goto B70;
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B119;
+        if ((w8 & (1UL << 0)) != 0) goto B89;
         UnresolvedCall();
+
+    B89:
+        if (x0 == 0) goto B75;
+        goto B91;
+
+    B90:
         if (x0 == 0) goto B75;
 
-    B19:
-        goto B22;
-
-    B20:
-        // cmp w10, #0
-        // cmp w27, w8
-        // ccmp w10, w9, #0, lt
-
-    B21:
-        if (x0 == 0) goto B75;
-
-    B22:
-        if ((w22 & (1UL << 0)) == 0) goto B57;
+    B91:
+        if ((w19 & (1UL << 0)) == 0) goto B114;
         // cmp w23, w8
-        if (ArmCondition.GE) goto B57;
+        if (ArmCondition.GE) goto B114;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B90;
         if (x0 == 0) goto B75;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B75;
-        if (w8 == 0) goto B30;
-        if (w8 == 0) goto B31;
-
-    B29:
-        goto B32;
-
-    B30:
-        UnresolvedCall();
-        if (w8 != 0) goto B29;
-
-    B31:
+        if ((w8 & (1UL << 0)) != 0) goto B94;
         UnresolvedCall();
 
-    B32:
-        // fcmp s1, s0
-        if (w8 == 0) goto B35;
-        if (w8 == 0) goto B36;
-
-    B34:
-        goto B37;
-
-    B35:
-        UnresolvedCall();
-        if (w8 != 0) goto B34;
-
-    B36:
+    B94:
+        if (w9 != 0) goto B96;
         UnresolvedCall();
 
-    B37:
-        // fcmp s1, s0
-        // cmp w10, #0
-        // cmp w9, #0
-        if (w8 != 0) goto B39;
+    B96:
+        // fcmp s0, s1
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        if (w8 == 0) goto B100;
+        // fcmp s0, s1
+        if ((w8 & (1UL << 0)) != 0) goto B39;
+
+    B38:
         UnresolvedCall();
 
     B39:
-        if (w8 == 0) goto B42;
-        if (w8 != 0) goto B45;
-        goto B44;
+        if (w8 == 0) goto B101;
+        goto B43;
 
-    B42:
+    B100:
         UnresolvedCall();
-        if (w8 == 0) goto B53;
-        if (w8 != 0) goto B45;
+        // fcmp s0, s1
+        if ((w8 & (1UL << 0)) == 0) goto B38;
+        goto B39;
 
-    B44:
+    B101:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
 
-    B45:
+    B43:
+        if (w8 != 0) goto B103;
+        UnresolvedCall();
+
+    B103:
         // fcmp s1, s0
         // fcmp s11, s0
-        if (w8 == 0) goto B49;
-        if (w8 == 0) goto B50;
+        if ((w8 & (1UL << 0)) == 0) goto B109;
+        if (w9 == 0) goto B110;
 
-    B47:
-        // cmp w27, #0
-        if (w8 != 0) goto B20;
-        goto B52;
+    B105:
+        // cmp w28, #0
+        if ((w8 & (1UL << 0)) == 0) goto B53;
 
-    B49:
+    B106:
+        if (w8 == 0) goto B111;
+
+    B107:
+        // cmp w28, w8
+        if (ArmCondition.GE) goto B112;
+
+    B108:
+        // cmp w9, #0
+        // cmp w9, w8
+        goto B113;
+
+    B109:
         UnresolvedCall();
-        if (w8 != 0) goto B47;
+        if (w9 != 0) goto B105;
 
-    B50:
+    B110:
         UnresolvedCall();
-        // cmp w27, #0
-        if (w8 == 0) goto B55;
-        if (w8 != 0) goto B20;
-
-    B52:
-        UnresolvedCall();
-        goto B20;
+        // cmp w28, #0
+        if ((w8 & (1UL << 0)) != 0) goto B106;
 
     B53:
         UnresolvedCall();
-        if (w8 != 0) goto B45;
-        goto B44;
+        if (w8 != 0) goto B107;
 
-    B55:
+    B111:
         UnresolvedCall();
-        if (w8 != 0) goto B20;
-        goto B52;
+        // cmp w28, w8
+        if (ArmCondition.LT) goto B108;
 
-    B57:
-        if ((w22 & (1UL << 0)) != 0) goto B61;
+    B112:
+
+    B113:
+        if (x0 != 0) goto B91;
+        goto B75;
+
+    B114:
+        if ((w19 & (1UL << 0)) != 0) goto B61;
         // cmp w23, #0xfa
         if (ArmCondition.LT) goto B16;
         // cmp w26, #0xf9
-        if (ArmCondition.LE) goto B15;
-        goto B73;
+        if (ArmCondition.LE) goto B87;
+        goto B120;
 
     B61:
         // cmp w23, #0xfa
         if (ArmCondition.GE) goto B63;
         // cmp w8, #0xfa
-        if (ArmCondition.LT) goto B73;
+        if (ArmCondition.LT) goto B120;
 
     B63:
         // cmp w8, #0xfa
-        if (ArmCondition.LE) goto B65;
+        if (ArmCondition.LE) goto B116;
         // cmp w8, #0xfa
-        if (ArmCondition.GT) goto B73;
+        if (ArmCondition.GT) goto B120;
 
-    B65:
+    B116:
         // cmp w23, #0xfb
         // cmp w9, #0xfb
-        if (ArmCondition.LT) goto B15;
-        if (w8 != 0) goto B68;
+        if (ArmCondition.LT) goto B87;
+        if ((w8 & (1UL << 0)) != 0) goto B118;
         UnresolvedCall();
 
-    B68:
-        if (w8 != 0) goto B72;
-        goto B71;
+    B118:
+        goto B120;
 
-    B70:
-        if (w8 != 0) goto B72;
+    B119:
 
-    B71:
+    B120:
+        if ((w8 & (1UL << 0)) != 0) goto B121;
         UnresolvedCall();
 
-    B72:
+    B121:
         return Result();
-
-    B73:
-        if (w8 != 0) goto B72;
-        goto B71;
 
     B75:
         UnresolvedCall();
@@ -496,10 +479,10 @@ class DynamicAtlasStudio
 
     public RenderTexture get_TargetTexture()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Camera.get_targetTexture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

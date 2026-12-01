@@ -97,19 +97,19 @@ class CollectionGachaResaleShopSortFilterConfig
 
     public SortOrderBy get_SortOrderBy()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public int[] get_UnCheckedCharacterIds()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -120,19 +120,19 @@ class CollectionGachaResaleShopSortFilterConfig
 
     public void set_SortOrderBy(SortOrderBy value)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_UnCheckedCharacterIds(int[] value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Unresolved);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

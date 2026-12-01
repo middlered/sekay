@@ -5,16 +5,16 @@ class SceneManager
 {
     public SceneManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(CP.SingletonMonoBehaviour<object>..ctor);
     }
 
     public void AddScene(SceneManager.Scene scene)
     {
-        // Async MoveNext: 1120 bytes, 67 blocks, 22 conditional branches.
+        // Async MoveNext: 1116 bytes, 67 blocks, 22 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.UserDataManager.ResetUpdateHandler x1
         // Async call: System.Array.Clear x1
@@ -27,11 +27,11 @@ class SceneManager
         // Async call: UnityEngine.SceneManagement.SceneManager.GetSceneByName x1
         // Async call: UnityEngine.SceneManagement.SceneManager.LoadSceneAsync x1
         // Async call: UnityEngine.SceneManagement.SceneManager.SetActiveScene x1
-        // Generated implementations: 2, 1132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1128 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -99,23 +99,21 @@ class SceneManager
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B57;
         UnresolvedCall();
 
-    B4:
+    B57:
         UnityEngine.SceneManagement.SceneManager.GetActiveScene(/* … */);
         _ = UnityEngine.SceneManagement.Scene.name;
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
+        if (w9 == 0) goto B62;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
+        if (w9 == 0) goto B63;
 
-    B8:
+    B59:
         System.Enum.GetValues(/* … */);
-        if (x0 == 0) goto B45;
+        if (x0 == 0) goto B64;
+
+    B9:
         System.Array.GetEnumerator(/* … */);
 
     B10:
@@ -167,22 +165,35 @@ class SceneManager
         UnresolvedCall();
         if (x0 == 0) goto B38;
 
-    B31:
-        if (x9 == 0) goto B35;
+    B60:
+        if (x9 == 0) goto B61;
 
     B33:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B36;
         if (ArmCondition.NE) goto B33;
 
-    B35:
+    B61:
         UnresolvedCall();
-        goto B37;
+        goto B65;
+
+    B62:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B59;
+
+    B63:
+        UnresolvedCall();
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B9;
+
+    B64:
+        UnresolvedCall();
 
     B36:
 
-    B37:
-        CallIndirect(x8);
+    B65:
+        CallIndirect(x9);
 
     B38:
         if (x20 != 0) goto B46;
@@ -208,28 +219,25 @@ class SceneManager
 
     B44:
 
-    B45:
-        UnresolvedCall();
-
     B46:
         UnresolvedCall();
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
-        goto B52;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
+        goto B66;
 
-    B52:
+    B66:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B56;
+        if (ArmCondition.NE) goto B68;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B31;
+        if (x0 != 0) goto B60;
         goto B38;
 
-    B56:
+    B68:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -248,10 +256,10 @@ class SceneManager
         // Async call: UnityEngine.SceneManagement.SceneManager.SetActiveScene x1
         // Async call: UnityEngine.SceneManagement.SceneManager.UnloadSceneAsync x1
         // Generated implementations: 2, 1024 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -269,14 +277,33 @@ class SceneManager
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B37;
         UserDataManager.ResetUpdateHandler(/* … */);
-        // cmp w9, #7
-        if (ArmCondition.HI) goto B11;
-        TailJumpIndirect(x11);
+        // cmp w8, #3
+        if (ArmCondition.LE) goto B45;
+        // cmp w9, #2
+        if (ArmCondition.LO) goto B5;
+        // cmp w8, #8
+        if (ArmCondition.NE) goto B11;
+        // cmp w20, #8
+        if (ArmCondition.EQ) goto B26;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B26;
+        if (w20 == 0) goto B19;
+        goto B26;
+
+    B45:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B7;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B11;
+
+    B5:
         // cmp w20, #1
         if (ArmCondition.EQ) goto B23;
         goto B24;
+
+    B7:
         // cmp w20, #8
         if (ArmCondition.HI) goto B29;
         // tst w8, w9
@@ -290,12 +317,6 @@ class SceneManager
         // cmp w8, #7
         if (ArmCondition.EQ) goto B23;
         goto B24;
-        // cmp w20, #8
-        if (ArmCondition.EQ) goto B26;
-        // cmp w20, #1
-        if (ArmCondition.EQ) goto B26;
-        if (w20 == 0) goto B19;
-        goto B26;
 
     B18:
         // tst w8, #3
@@ -307,7 +328,7 @@ class SceneManager
 
     B21:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B37;
         ScreenManager.FadeOut(/* … */);
 
     B23:
@@ -323,7 +344,7 @@ class SceneManager
     B27:
         _ = ScreenManager.ExistsInstance;
         if (w0 != 0) goto B32;
-        goto B36;
+        goto B47;
 
     B29:
         if (w20 != 0) goto B26;
@@ -335,7 +356,7 @@ class SceneManager
     B31:
         UnresolvedCall();
         _ = ScreenManager.ExistsInstance;
-        if (w0 == 0) goto B36;
+        if (w0 == 0) goto B47;
 
     B32:
         if (w8 != 0) goto B34;
@@ -343,20 +364,20 @@ class SceneManager
 
     B34:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B37;
         ScreenManager.ExitScene(/* … */);
 
-    B36:
+    B47:
         CP.SystemUtility.SafeCallback(/* … */);
         System.Enum.ToString(/* … */);
-        if (w8 != 0) goto B38;
+        if (w9 != 0) goto B49;
         UnresolvedCall();
 
-    B38:
+    B49:
         UnityEngine.SceneManagement.SceneManager.LoadScene(/* … */);
         return;
 
-    B39:
+    B37:
         UnresolvedCall();
     }
 

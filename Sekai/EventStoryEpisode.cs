@@ -44,10 +44,10 @@ class EventStoryEpisode
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         return Result();
     }
@@ -85,38 +85,38 @@ class EventStoryEpisode
         if (ArmCondition.LT) goto B21;
         goto B7;
 
-    B6:
-        // cmp w23, w8
+    B25:
+        // cmp w24, w8
         if (ArmCondition.GE) goto B20;
 
     B7:
         if (x27 == 0) goto B22;
         if (w8 == 0) goto B11;
         TimeUtility.IsWithinCurrentTime(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B25;
         goto B12;
 
     B11:
         UnresolvedCall();
         TimeUtility.IsWithinCurrentTime(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B25;
 
     B12:
         UnresolvedCall();
-        goto B6;
+        goto B25;
 
     B13:
         if (ArmCondition.LT) goto B22;
 
     B15:
         if (x8 == 0) goto B22;
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B18:
+    B29:
         TimeUtility.IsWithinCurrentTime(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B22;
-        // cmp w23, w8
+        // cmp w20, w8
         if (ArmCondition.LT) goto B15;
 
     B20:

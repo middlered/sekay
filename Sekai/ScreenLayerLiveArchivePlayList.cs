@@ -10,25 +10,37 @@ class ScreenLayerLiveArchivePlayList
 
     private string GetLiveCategoryTitleTextByPaidVirtualLiveType(PaidVirtualLiveType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w19, #3
-        if (ArmCondition.HI) goto B12;
-        TailJumpIndirect(x10);
+    B13:
+        // cmp w19, #1
+        if (ArmCondition.GT) goto B18;
+        if (w19 == 0) goto B6;
+        // cmp w19, #1
+        if (ArmCondition.NE) goto B12;
         if (w8 != 0) goto B7;
         goto B11;
+
+    B18:
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B8;
+        // cmp w19, #3
+        if (ArmCondition.NE) goto B12;
+        if (w8 != 0) goto B7;
+        goto B11;
+
+    B6:
         if (w8 == 0) goto B11;
 
     B7:
         TailCall(Sekai.WordingManager.Get);
-        if (w8 != 0) goto B7;
-        goto B11;
+
+    B8:
         if (w8 != 0) goto B7;
 
     B11:
@@ -49,7 +61,7 @@ class ScreenLayerLiveArchivePlayList
 
     private MasterPaidVirtualLive[] GetSortedPaidVirtualLiveList(MasterPaidVirtualLive[] list)
     {
-        // Generated implementations: 4, 264 bytes total.
+        // Generated implementations: 4, 256 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -154,7 +166,7 @@ class ScreenLayerLiveArchivePlayList
 
     private UniTask GoToVirtualLiveScene(MasterVirtualLive virtualLiveMaster)
     {
-        // Async MoveNext: 2924 bytes, 171 blocks, 64 conditional branches.
+        // Async MoveNext: 2880 bytes, 170 blocks, 61 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Sekai.AdditionalDownloadConfirmDialog.Setup x1
         // Async call: Sekai.AssetBundleManager.InitBundleListDownloadInfo x1
@@ -173,11 +185,11 @@ class ScreenLayerLiveArchivePlayList
         // Async call: System.Double.ToString x1
         // Async call: System.Math.Round x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 11, 6812 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 11, 6768 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -512,10 +524,10 @@ class ScreenLayerLiveArchivePlayList
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -605,56 +617,56 @@ class ScreenLayerLiveArchivePlayList
 
     B2:
         if (w8 == 0) goto B13;
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B20;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B20;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B20;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B20;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B20;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B20;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B11:
+    B27:
         PaidVirtualLiveUtility.FilteredArchivePlayList(/* … */);
         ScreenLayerLiveArchivePlayList.GetSortedPaidVirtualLiveList(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B23;
+        if (x20 == 0) goto B20;
         TailCall(Sekai.VirtualLiveArchivePlayList.Setup);
 
     B13:
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B20;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B20;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B20;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B20;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B20;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B20;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B31;
         UnresolvedCall();
 
-    B21:
+    B31:
         PaidVirtualLiveUtility.FilteredArchivePlayList(/* … */);
         ScreenLayerLiveArchivePlayList.GetSortedPaidVirtualLiveList(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B23;
+        if (x20 == 0) goto B20;
         TailCall(Sekai.StreamingLiveArchivePlayList.Setup);
 
-    B23:
+    B20:
         UnresolvedCall();
     }
 

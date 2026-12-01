@@ -233,14 +233,14 @@ class VirtualLiveMessageAccepter
         _ = Streaming.VirtualLiveMessageData.Data;
         CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B11;
-        goto B10;
+        goto B15;
 
     B8:
         _ = Streaming.VirtualLiveMessageData.Data;
         CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B11;
 
-    B10:
+    B15:
         CallIndirect(x9);
 
     B11:

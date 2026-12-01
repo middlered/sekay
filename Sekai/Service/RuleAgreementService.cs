@@ -53,11 +53,10 @@ class RuleAgreementService
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B12;
+        if (x25 == 0) goto B12;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B12;
-        _ = Cysharp.Threading.Tasks.UniTaskCompletionSource<__Il2CppFullySharedGenericType>.Task;
-        return Result();
+        TailCall(Cysharp.Threading.Tasks.UniTaskCompletionSource<__Il2CppFullySharedGenericType>.get_Task);
 
     B12:
         UnresolvedCall();
@@ -113,22 +112,22 @@ class RuleAgreementService
         if (x23 == 0) goto B20;
         UnresolvedCall();
         if (w8 == 0) goto B12;
-        goto B13;
+        goto B21;
 
     B12:
         UnresolvedCall();
 
-    B13:
-        if (x24 != 0) goto B17;
-        if (w9 != 0) goto B16;
+    B21:
+        if (x1 != 0) goto B23;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B16:
+    B22:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B23:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -139,11 +138,10 @@ class RuleAgreementService
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B20;
+        if (x25 == 0) goto B20;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B20;
-        _ = Cysharp.Threading.Tasks.UniTaskCompletionSource<__Il2CppFullySharedGenericType>.Task;
-        return Result();
+        TailCall(Cysharp.Threading.Tasks.UniTaskCompletionSource<__Il2CppFullySharedGenericType>.get_Task);
 
     B20:
         UnresolvedCall();

@@ -21,15 +21,15 @@ class CharacterMonitorMixerBehaviour
         if (x20 == 0) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
-    B4:
+    B30:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -38,22 +38,21 @@ class CharacterMonitorMixerBehaviour
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 31)) != 0) goto B4;
+        if ((w8 & (1UL << 31)) != 0) goto B30;
         if (x9 == 0) goto B21;
         // cmp w8, w10
-        if (ArmCondition.GE) goto B4;
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B4;
+        if (ArmCondition.GE) goto B30;
+        if (x8 == 0) goto B30;
+        if (x8 == 0) goto B30;
         // cmp w12, w11
-        if (ArmCondition.LO) goto B4;
+        if (ArmCondition.LO) goto B30;
         // cmp x10, x9
-        if (ArmCondition.NE) goto B4;
-        // cmp w8, #0
-        goto B19;
+        if (ArmCondition.NE) goto B30;
+        goto B32;
 
     B18:
 
-    B19:
+    B32:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B20:
@@ -73,10 +72,7 @@ class CharacterMonitorMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B27;
-        goto B20;
-
-    B27:
+        if (x19 == 0) goto B20;
         UnresolvedCall();
 
     B28:
@@ -98,15 +94,15 @@ class CharacterMonitorMixerBehaviour
         if (x20 == 0) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
-    B4:
+    B30:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B31:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -115,22 +111,21 @@ class CharacterMonitorMixerBehaviour
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 31)) != 0) goto B4;
+        if ((w8 & (1UL << 31)) != 0) goto B30;
         if (x9 == 0) goto B21;
         // cmp w8, w10
-        if (ArmCondition.GE) goto B4;
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B4;
+        if (ArmCondition.GE) goto B30;
+        if (x8 == 0) goto B30;
+        if (x8 == 0) goto B30;
         // cmp w12, w11
-        if (ArmCondition.LO) goto B4;
+        if (ArmCondition.LO) goto B30;
         // cmp x10, x9
-        if (ArmCondition.NE) goto B4;
-        // cmp w8, #0
-        goto B19;
+        if (ArmCondition.NE) goto B30;
+        goto B32;
 
     B18:
 
-    B19:
+    B32:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B20:
@@ -150,10 +145,7 @@ class CharacterMonitorMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B27;
-        goto B20;
-
-    B27:
+        if (x19 == 0) goto B20;
         UnresolvedCall();
 
     B28:

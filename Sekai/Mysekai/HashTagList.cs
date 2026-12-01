@@ -72,7 +72,7 @@ class HashTagList
     B16:
         if (x22 == 0) goto B37;
         UnresolvedCall();
-        // cmp w26, w8
+        // cmp w27, w8
         if (ArmCondition.LT) goto B12;
         goto B26;
 
@@ -89,7 +89,7 @@ class HashTagList
         // fcmp s9, s0
         if (ArmCondition.GT) goto B37;
         UnresolvedCall();
-        // cmp w24, w8
+        // cmp w25, w8
         if (ArmCondition.LT) goto B22;
 
     B26:
@@ -115,7 +115,7 @@ class HashTagList
         Mysekai.HashTagList.CalculateHashTagWidth(/* … */);
         if (x0 == 0) goto B37;
         UI.UIPartsHashTagGroup.GetWidth(/* … */);
-        // fcmp s1, s0
+        // fcmp s8, s0
 
     B37:
         UnresolvedCall();

@@ -5,29 +5,45 @@ class MysekaiBGMSelectListCell
 {
     public MysekaiBGMSelectListCell()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiBGMSelectListCellBase<__Il2CppFullySharedGenericType>..ctor);
     }
 
     public override void Setup(MysekaiBGMSelectListCellData cellData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         Mysekai.MysekaiBGMSelectListCellBase<__Il2CppFullySharedGenericType>.Setup(/* … */);
-        TailCall(Sekai.Mysekai.MysekaiBGMSelectListCell.SetupSpectrumAnalyzer);
+        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B13;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        if (x0 == 0) goto B13;
+        TailCall(Sekai.UIPartsSpectrumAnalyzer.Show);
+
+    B11:
+        if (x0 == 0) goto B13;
+        TailCall(Sekai.UIPartsSpectrumAnalyzer.Hide);
+
+    B13:
+        UnresolvedCall();
     }
 
     private void SetupSpectrumAnalyzer()
     {
         if (x8 == 0) goto B8;
         if (x8 == 0) goto B8;
-        if (w9 == 0) goto B6;
-        if (w8 == 0) goto B6;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B8;
         TailCall(Sekai.UIPartsSpectrumAnalyzer.Show);
 
@@ -51,7 +67,8 @@ class MysekaiBGMSelectListCell
         UI.CustomTextMesh.SetText(/* … */);
         if (x8 == 0) goto B21;
         if (x8 == 0) goto B21;
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B14;
         if (x0 == 0) goto B21;
         UI.CustomTextMesh.SetDefaultFontEB(/* … */);
         if (x0 == 0) goto B21;
@@ -61,7 +78,7 @@ class MysekaiBGMSelectListCell
 
     B12:
         if (x19 == 0) goto B21;
-        goto B20;
+        goto B23;
 
     B14:
         if (x0 == 0) goto B21;
@@ -74,7 +91,7 @@ class MysekaiBGMSelectListCell
     B18:
         if (x19 == 0) goto B21;
 
-    B20:
+    B23:
         TailJumpIndirect(x2);
 
     B21:

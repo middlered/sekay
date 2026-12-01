@@ -102,7 +102,7 @@ class RankMatchRoomMatchingController
         CallIndirect(x8);
 
     B18:
-        if (x23 == 0) goto B26;
+        if (x23 == 0) goto B29;
         if (x9 == 0) goto B23;
 
     B21:
@@ -119,16 +119,16 @@ class RankMatchRoomMatchingController
     B25:
         CallIndirect(x8);
 
-    B26:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B28;
+        if (w9 != 0) goto B31;
         UnresolvedCall();
 
-    B28:
+    B31:
         TailCall(UnityEngine.Object.Destroy);
     }
 
@@ -345,11 +345,14 @@ class RankMatchRoomMatchingController
     B2:
         if (x8 == 0) goto B5;
         // cmp w12, w11
-        if (ArmCondition.LO) goto B5;
-        // cmp x10, x9
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.HS) goto B4;
 
     B5:
+        return Result();
+
+    B4:
+        // cmp x10, x9
+        if (ArmCondition.EQ) goto B6;
         return Result();
 
     B6:
@@ -362,21 +365,20 @@ class RankMatchRoomMatchingController
     B9:
 
     B10:
-        if ((w9 & (1UL << 0)) != 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+        goto B20;
 
-    B13:
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+    B19:
+        if ((w9 & (1UL << 0)) != 0) goto B20;
 
     B14:
         UnresolvedCall();
 
-    B15:
+    B20:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #0
         return Result();
     }
 

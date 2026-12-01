@@ -10,10 +10,10 @@ class SoundTest
 
     protected override void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         SceneEntryPoint.Awake(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B4;
@@ -381,7 +381,7 @@ class SoundTest
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<AssetBundleManager.DownloadResourceResultHandler>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         TailCall(Sekai.AssetBundleManager.DownloadResourceList);
 
     B9:

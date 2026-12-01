@@ -10,13 +10,13 @@ class ScreenLayerLoading
 
     protected override void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         ScreenLayer.Awake(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
@@ -43,7 +43,7 @@ class ScreenLayerLoading
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
-    B3:
+    B9:
         if (x0 == 0) goto B8;
         CallIndirect(x9);
         TailCall(Unresolved);
@@ -55,7 +55,7 @@ class ScreenLayerLoading
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B9;
 
     B7:
         return;
@@ -95,7 +95,7 @@ class ScreenLayerLoading
 
     private IEnumerator ExitScreenCoroutine()
     {
-        // Generated implementations: 6, 736 bytes total.
+        // Generated implementations: 6, 732 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -161,10 +161,10 @@ class ScreenLayerLoading
 
     public void HideBlack()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -202,10 +202,10 @@ class ScreenLayerLoading
 
     public void OnClickNews()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -220,13 +220,13 @@ class ScreenLayerLoading
         UnresolvedCall();
 
     B2:
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B13;
         // cmp w8, #1
         if (ArmCondition.NE) goto B8;
         ScreenLayerLoading.SetupTips(/* … */);
         goto B6;
 
-    B5:
+    B13:
         ScreenLayerLoading.SetupComic(/* … */);
 
     B6:
@@ -283,7 +283,7 @@ class ScreenLayerLoading
     B7:
         _ = TutorialManager.IsTutorial;
         if (w0 == 0) goto B13;
-        if (w8 == 0) goto B16;
+        if (w9 == 0) goto B23;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
 
@@ -307,7 +307,7 @@ class ScreenLayerLoading
         CP.FramerateUtility.SetFrameRate(/* … */);
         TailCall(CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>);
 
-    B16:
+    B23:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;
@@ -377,7 +377,7 @@ class ScreenLayerLoading
 
     private IEnumerator OnDownloadRetry(AssetBundleManager.DownloadInfo info)
     {
-        // Generated implementations: 6, 308 bytes total.
+        // Generated implementations: 6, 312 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -428,7 +428,7 @@ class ScreenLayerLoading
         CharacterIntroduction.Unload(/* … */);
         if (x0 == 0) goto B8;
         LoadingView.Unload(/* … */);
-        if (w8 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return;
 
     B4:
@@ -470,18 +470,18 @@ class ScreenLayerLoading
 
     private void OpenNewsDialog()
     {
-        // Async MoveNext: 888 bytes, 37 blocks, 12 conditional branches.
+        // Async MoveNext: 884 bytes, 37 blocks, 12 conditional branches.
         // Async call: Sekai.NewsDialog.Setup x1
         // Async call: Sekai.NewsUtility.UpdateAsync x1
         // Async call: Sekai.NewsUtility.get_ValidateData x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 904 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 900 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -618,9 +618,9 @@ class ScreenLayerLoading
         if (x0 == 0) goto B17;
         LoadingBackgroundViewBase.Hide(/* … */);
         // cmp w20, #3
-        if (ArmCondition.EQ) goto B11;
-        // cmp w20, #2
         if (ArmCondition.EQ) goto B14;
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B11;
         // cmp w20, #1
         if (ArmCondition.NE) goto B1;
         if (x0 == 0) goto B17;
@@ -683,11 +683,11 @@ class ScreenLayerLoading
         UnityEngine.Random.Range(/* … */);
         // cmp w0, w8
         if (ArmCondition.HS) goto B15;
-        if (x9 == 0) goto B10;
+        if (x10 == 0) goto B10;
         if (x1 == 0) goto B14;
-        // cmp w10, w9
+        // cmp w11, w10
         if (ArmCondition.NE) goto B10;
-        // cmp w9, w8
+        // cmp w10, w8
         if (ArmCondition.HS) goto B15;
 
     B10:
@@ -808,10 +808,18 @@ class ScreenLayerLoading
         ScreenLayerLoading.HideAllLoadingView(/* … */);
         _ = TutorialManager.IsTutorial;
         // cmp w0, #0
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B15;
+        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        TailCall(Sekai.ScreenLayerLoading.SetupTips);
+
+    B15:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B3;
         // cmp w8, #3
-        if (ArmCondition.HI) goto B6;
-        TailJumpIndirect(x10);
-        TailCall(Sekai.ScreenLayerLoading.SetupComic);
+        if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B11;
@@ -820,7 +828,11 @@ class ScreenLayerLoading
 
     B6:
         return;
-        TailCall(Sekai.ScreenLayerLoading.SetupTips);
+
+    B2:
+        TailCall(Sekai.ScreenLayerLoading.SetupComic);
+
+    B3:
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B11;
@@ -857,7 +869,7 @@ class ScreenLayerLoading
 
     private void SetupTips()
     {
-        // Generated implementations: 2, 108 bytes total.
+        // Generated implementations: 2, 100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -884,24 +896,24 @@ class ScreenLayerLoading
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B38;
         MasterDataManager.GetMaterTips(/* … */);
-        if (w8 == 0) goto B10;
-        if (x22 != 0) goto B14;
-        goto B11;
+        if (w9 == 0) goto B42;
+        if (x1 != 0) goto B46;
+        goto B43;
 
-    B10:
+    B42:
         UnresolvedCall();
-        if (x22 != 0) goto B14;
+        if (x1 != 0) goto B46;
 
-    B11:
-        if (w9 != 0) goto B13;
+    B43:
+        if (w10 != 0) goto B45;
         UnresolvedCall();
 
-    B13:
+    B45:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B46:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B38;
@@ -924,16 +936,16 @@ class ScreenLayerLoading
         UnityEngine.Random.Range(/* … */);
         // cmp w0, w8
         if (ArmCondition.HS) goto B39;
-        if (x9 == 0) goto B29;
-        if (x21 == 0) goto B38;
-        // cmp w10, w9
+        if (x10 == 0) goto B52;
+        if (x20 == 0) goto B38;
+        // cmp w11, w10
         if (ArmCondition.NE) goto B32;
-        // cmp w9, w8
+        // cmp w10, w8
         if (ArmCondition.HS) goto B39;
 
-    B29:
+    B52:
         UnresolvedCall();
-        if (x21 == 0) goto B38;
+        if (x20 == 0) goto B38;
         MasterTip.GetViewType(/* … */);
         // cmp w0, #1
         if (ArmCondition.EQ) goto B33;
@@ -965,10 +977,10 @@ class ScreenLayerLoading
 
     public void ShowBlack()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -982,14 +994,14 @@ class ScreenLayerLoading
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
+        if (x21 == 0) goto B6;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         TailCall(Unresolved);
 
@@ -1017,7 +1029,7 @@ class ScreenLayerLoading
         UnityEngine.Screen.set_sleepTimeout(/* … */);
         CP.FramerateUtility.SetFrameRate(/* … */);
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B28;
         if (w8 != 0) goto B9;
         ScreenLayerLoading.HideAllLoadingView(/* … */);
         if (x0 == 0) goto B23;
@@ -1033,28 +1045,28 @@ class ScreenLayerLoading
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
         UnresolvedCall();
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
-        if (x20 == 0) goto B23;
+        if (x25 == 0) goto B23;
         AssetBundleManager.StartCategoryDownload(/* … */);
 
     B9:
         _ = TutorialManager.IsTutorial;
         if (w0 == 0) goto B22;
 
-    B10:
-        if (w8 != 0) goto B12;
+    B25:
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B12:
+    B26:
         // cmp w8, #0xa
         if (ArmCondition.NE) goto B17;
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B15:
+    B27:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B23;
+        if (x21 == 0) goto B23;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         UnresolvedCall();
 
@@ -1063,7 +1075,7 @@ class ScreenLayerLoading
         if (x0 == 0) goto B23;
         TailCall(AdjustManager.TrackEvent);
 
-    B19:
+    B28:
         ScreenLayerLoading.SetupLoadingView(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
@@ -1072,12 +1084,12 @@ class ScreenLayerLoading
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
         UnresolvedCall();
         CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
-        if (x20 == 0) goto B23;
+        if (x24 == 0) goto B23;
         AssetBundleManager.StartBundleListDownload(/* … */);
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
         _ = TutorialManager.IsTutorial;
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B25;
 
     B22:
         return;
@@ -1099,7 +1111,7 @@ class ScreenLayerLoading
 
     public void UnloadBackgroundView()
     {
-        if (w8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B2;
         return;
 
     B2:
@@ -1130,7 +1142,7 @@ class ScreenLayerLoading
 
     public IEnumerator WaitForFinished()
     {
-        // Generated implementations: 6, 240 bytes total.
+        // Generated implementations: 6, 236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

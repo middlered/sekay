@@ -36,24 +36,24 @@ class MasterGachaBehavior
         if (w0 == 0) goto B19;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B12:
-        if (x20 != 0) goto B16;
-        if (w9 != 0) goto B15;
+    B37:
+        if (x1 != 0) goto B39;
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B15:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B39:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B28;
         _ = UserGachaFreeResource.LastSpinAt;
-        goto B31;
+        goto B41;
 
     B18:
 
@@ -88,11 +88,11 @@ class MasterGachaBehavior
 
     B30:
 
-    B31:
-        if (w8 != 0) goto B33;
+    B41:
+        if (w9 != 0) goto B43;
         UnresolvedCall();
 
-    B33:
+    B43:
         TimeUtility.GetNextChangeWeekDateTime(/* … */);
         TimeUtility.GetCurrentTime(/* … */);
         if (w8 != 0) goto B35;
@@ -110,7 +110,7 @@ class MasterGachaBehavior
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
         MasterGachaBehavior.IsAvailable(/* … */);
-        if (w0 != 0) goto B4;
+        if (w0 != 0) goto B15;
 
     B2:
         return Result();
@@ -120,13 +120,13 @@ class MasterGachaBehavior
         MasterGachaBehavior.IsAvailable(/* … */);
         if (w0 == 0) goto B2;
 
-    B4:
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+    B15:
+        if ((w9 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
-    B7:
+    B16:
         if ((w9 & (1UL << 0)) != 0) goto B9;
 
     B8:

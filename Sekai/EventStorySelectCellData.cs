@@ -32,7 +32,7 @@ class EventStorySelectCellData
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B13;
         _ = MasterEventStoryUnit.IsMainRelation;
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B11;
         UnresolvedCall();
 
     B11:
@@ -58,10 +58,10 @@ class EventStorySelectCellData
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -90,23 +90,54 @@ class EventStorySelectCellData
 
     public override bool IsFiltered(UnitType unitType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 68 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w20 == 0) goto B7;
+    B3:
         // cmp w20, #7
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B15;
+        if (w20 != 0) goto B16;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        CallIndirect(x9);
+        if (x20 == 0) goto B8;
+        MasterDataManager.GetMasterEventStoryUnitByStoryId(/* … */);
+        if (w8 == 0) goto B18;
+        if (x20 != 0) goto B22;
+        goto B19;
+
+    B15:
+        return Result();
+
+    B16:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         MasterDataManager.GetMasterEventStoryIdsByUnit(/* … */);
         CallIndirect(x9);
         if (x20 == 0) goto B8;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-
-    B7:
         return Result();
+
+    B18:
+        UnresolvedCall();
+        if (x20 != 0) goto B22;
+
+    B19:
+        if (w9 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B22:
+        TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
 
     B8:
         UnresolvedCall();
@@ -147,25 +178,26 @@ class EventStorySelectCellData
 
     B2:
         if (x19 == 0) goto B12;
-        if (x9 == 0) goto B7;
+        if (x9 == 0) goto B13;
 
     B5:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B15;
         if (ArmCondition.NE) goto B5;
 
-    B7:
+    B13:
         UnresolvedCall();
-        goto B9;
-
-    B8:
-
-    B9:
         CallIndirect(x8);
-        if (w8 == 0) goto B11;
+        if (w9 == 0) goto B16;
+
+    B14:
         TailCall(Sekai.AssetBundleNames.GetEventStoryScreenImageName);
 
-    B11:
+    B15:
+        CallIndirect(x8);
+        if (w9 != 0) goto B14;
+
+    B16:
         UnresolvedCall();
         TailCall(Sekai.AssetBundleNames.GetEventStoryScreenImageName);
 
@@ -184,19 +216,19 @@ class EventStorySelectCellData
 
     public override string get_BgmBundleName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.EventUtility.ConvertEventSoundBundleName);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public override string get_BgmName()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.EventUtility.ConvertEventSoundName);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -23,10 +23,10 @@ class FastDofPass
 
     public void Cleanup()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Rendering.Mysekai.FastDof.Cleanup);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

@@ -28,7 +28,7 @@ class ColorfulPassCellContinuousBonusViewModel
 
     public bool EnabledContinuousBonusView()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -59,12 +59,12 @@ class ColorfulPassCellContinuousBonusViewModel
 
     public string GetApplyEventButtonText()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         ColorfulPassCellContinuousBonusViewModel.HasAvailableToApplyEvent(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();

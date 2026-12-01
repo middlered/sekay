@@ -32,10 +32,10 @@ class MysekaiTextureSetupPass
 
     public override void OnCameraSetup(CommandBuffer cmd, ref RenderingData renderingData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         UnityEngine.Rendering.Universal.ScriptableRenderPass.OnCameraSetup(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();

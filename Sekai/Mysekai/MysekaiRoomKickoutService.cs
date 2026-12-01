@@ -10,7 +10,7 @@ class MysekaiRoomKickoutService
 
     public void ExecuteKickout(string otherUserId)
     {
-        // Generated implementations: 2, 88 bytes total.
+        // Generated implementations: 2, 80 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -79,21 +79,21 @@ class MysekaiRoomKickoutService
         if (x0 == 0) goto B24;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B24;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B27;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B28;
         if (ArmCondition.NE) goto B7;
 
-    B9:
+    B27:
         UnresolvedCall();
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x20 != 0) goto B12;
         goto B24;
 
-    B11:
-        CallIndirect(x8);
+    B28:
+        CallIndirect(x9);
         if (x20 == 0) goto B24;
 
     B12:
@@ -103,21 +103,21 @@ class MysekaiRoomKickoutService
         if (x0 == 0) goto B24;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
         if (x0 == 0) goto B24;
-        if (x9 == 0) goto B18;
+        if (x9 == 0) goto B30;
 
     B16:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B16;
 
-    B18:
+    B30:
         UnresolvedCall();
-        goto B20;
+        goto B31;
 
     B19:
 
-    B20:
-        CallIndirect(x8);
+    B31:
+        CallIndirect(x9);
         CP.TextUtility.StringToLong(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
@@ -127,7 +127,7 @@ class MysekaiRoomKickoutService
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B24;
+        if (x22 == 0) goto B24;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 

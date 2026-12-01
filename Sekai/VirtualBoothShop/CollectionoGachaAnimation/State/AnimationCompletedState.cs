@@ -12,7 +12,7 @@ class AnimationCompletedState
 
     private void FindAllResultItemView()
     {
-        // Async MoveNext: 2276 bytes, 151 blocks, 61 conditional branches.
+        // Async MoveNext: 2232 bytes, 148 blocks, 58 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
@@ -22,11 +22,11 @@ class AnimationCompletedState
         // Async call: UnityEngine.GameObject.get_activeInHierarchy x1
         // Async call: UnityEngine.Object.get_name x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 2288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -56,10 +56,10 @@ class AnimationCompletedState
 
     B9:
         CallIndirect(x8);
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B11:
+    B13:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -171,19 +171,19 @@ class AnimationCompletedState
 
     B40:
         UnresolvedCall();
-        goto B43;
-        goto B43;
-        goto B43;
+        goto B48;
+        goto B48;
+        goto B48;
 
-    B43:
+    B48:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B47;
+        if (ArmCondition.NE) goto B50;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B27;
         goto B34;
 
-    B47:
+    B50:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -204,12 +204,12 @@ class AnimationCompletedState
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:

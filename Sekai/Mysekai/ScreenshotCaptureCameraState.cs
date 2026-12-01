@@ -5,11 +5,14 @@ class ScreenshotCaptureCameraState
 {
     public ScreenshotCaptureCameraState(FieldCamera camera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        CallConstructor<Mysekai.FieldCameraStateBase>(/* … */);
+    B8:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        _ = ClientConfig.Mysekai.FieldCameraConfigAddDistanceRatio;
+        _ = ClientConfig.Mysekai.FieldCameraConfigMoveLookAtRatio;
         if (x20 == 0) goto B7;
         UnresolvedCall();
         CallConstructor<Mysekai.FieldCameraModel>(/* … */);
@@ -27,8 +30,7 @@ class ScreenshotCaptureCameraState
     {
         if (x8 == 0) goto B3;
         if (x8 == 0) goto B3;
-        // fcmp s0, #0.0
-        // fcmp s1, s0
+        // fcmp s1, s2
         return Result();
 
     B3:
@@ -57,23 +59,25 @@ class ScreenshotCaptureCameraState
 
     public override void OnDrag(Vector2 pos, Vector2 delta)
     {
-        if (x0 == 0) goto B7;
-        Mysekai.FieldCamera.UpdateAngle(/* … */);
         if (x8 == 0) goto B7;
-        if (x8 == 0) goto B7;
-        // fcmp s0, s1
-        if (ArmCondition.EQ) goto B6;
+        if (x20 == 0) goto B7;
+        UnresolvedCall();
+        // fcmp s12, s10
+        // fcmp s0, s3
+        // fcmp s0, s2
+        // fcmp s1, s2
+        if (ArmCondition.EQ) goto B13;
         // fcmp s0, s1
         // fcmp s0, #0.0
-        if (x9 == 0) goto B7;
+        if (x8 == 0) goto B7;
 
-    B5:
+    B12:
         // fcmp s0, #0.0
         // fcmp s0, s1
         return;
 
-    B6:
-        if (x9 != 0) goto B5;
+    B13:
+        if (x8 != 0) goto B12;
 
     B7:
         UnresolvedCall();
@@ -119,14 +123,11 @@ class ScreenshotCaptureCameraState
         if (w8 == 0) goto B23;
 
     B16:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B18:
-        if (w8 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
+    B25:
+        if (w8 == 0) goto B27;
         TailCall(CP.LogUtility.LogError);
 
     B21:
@@ -140,6 +141,10 @@ class ScreenshotCaptureCameraState
     B23:
         UnresolvedCall();
         goto B16;
+
+    B27:
+        UnresolvedCall();
+        TailCall(CP.LogUtility.LogError);
 
     B24:
         UnresolvedCall();
@@ -165,7 +170,7 @@ class ScreenshotCaptureCameraState
         if (x0 == 0) goto B21;
         if (x8 == 0) goto B21;
         // fcmp s2, #0.0
-        if (ArmCondition.MI) goto B8;
+        if (ArmCondition.MI) goto B23;
         // fcmp s2, s0
         // fcmp s2, s1
         if (x9 == 0) goto B21;
@@ -175,7 +180,7 @@ class ScreenshotCaptureCameraState
         // fcmp s0, #0.0
         goto B10;
 
-    B8:
+    B23:
         TailCall(Sekai.Mysekai.FieldCamera.ChangeState);
 
     B9:
@@ -234,11 +239,11 @@ class ScreenshotCaptureCameraState
         if (x0 == 0) goto B18;
         if (x8 == 0) goto B18;
         // fcmp s2, s3
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B19;
         // fcmp s1, s2
         // fcmp s1, #0.0
 
-    B13:
+    B19:
         // fcmp s1, #0.0
         // fcmp s3, s2
         // fcmp s3, s1

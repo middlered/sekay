@@ -17,7 +17,8 @@ class LiveRoom
     B2:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B16;
-        if (w8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -237,10 +238,10 @@ class LiveRoom
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.MultiLive.MultiLiveRoomBase.SendPlayerProperty x1
         // Generated implementations: 2, 808 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -273,7 +274,8 @@ class LiveRoom
     B6:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B14;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
         if (x0 == 0) goto B14;
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
         if (x0 == 0) goto B14;
@@ -327,43 +329,49 @@ class LiveRoom
         if (w0 == 0) goto B65;
 
     B6:
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B101;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 == 0) goto B10;
-        if (x21 != 0) goto B14;
-        goto B11;
+        if (w9 == 0) goto B97;
+        if (x1 == 0) goto B98;
 
-    B10:
-        UnresolvedCall();
-        if (x21 != 0) goto B14;
-
-    B11:
-        if (w9 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B14:
+    B94:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B76;
-        if (x9 == 0) goto B19;
+        if (x0 == 0) goto B101;
+
+    B95:
+        if (x9 == 0) goto B96;
 
     B17:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B20;
         if (ArmCondition.NE) goto B17;
 
-    B19:
+    B96:
         UnresolvedCall();
-        goto B21;
+        goto B102;
+
+    B97:
+        UnresolvedCall();
+        if (x1 != 0) goto B94;
+
+    B98:
+        if (w10 != 0) goto B100;
+        UnresolvedCall();
+
+    B100:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B95;
+
+    B101:
+        UnresolvedCall();
 
     B20:
 
-    B21:
-        CallIndirect(x8);
+    B102:
+        CallIndirect(x9);
 
     B22:
         if (x22 == 0) goto B71;
@@ -447,19 +455,19 @@ class LiveRoom
         if ((w8 & (1UL << 0)) == 0) goto B67;
 
     B59:
-        if (w8 == 0) goto B68;
+        if (w8 == 0) goto B105;
 
-    B60:
+    B103:
         if ((w8 & (1UL << 0)) != 0) goto B62;
 
     B61:
         UnresolvedCall();
 
     B62:
-        if (w8 != 0) goto B64;
+        if (w8 != 0) goto B104;
         UnresolvedCall();
 
-    B64:
+    B104:
         CP.LogUtility.LogError(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
         UnresolvedCall();
@@ -473,9 +481,9 @@ class LiveRoom
 
     B67:
         UnresolvedCall();
-        if (w8 != 0) goto B60;
+        if (w8 != 0) goto B103;
 
-    B68:
+    B105:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B61;
         goto B62;
@@ -500,9 +508,6 @@ class LiveRoom
         UnresolvedCall();
 
     B75:
-
-    B76:
-        UnresolvedCall();
 
     B77:
         UnresolvedCall();

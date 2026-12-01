@@ -51,7 +51,7 @@ class StoryFavoriteIntroductionDialog
 
     private void OnCommunityReportButton(Action onReported)
     {
-        // Generated implementations: 2, 476 bytes total.
+        // Generated implementations: 2, 460 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -198,7 +198,7 @@ class StoryFavoriteIntroductionDialog
 
     private void SetupFavoriteCommentCellView(StoryFavoriteIntroductionDialog.ViewData viewData)
     {
-        // Generated implementations: 3, 836 bytes total.
+        // Generated implementations: 3, 828 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

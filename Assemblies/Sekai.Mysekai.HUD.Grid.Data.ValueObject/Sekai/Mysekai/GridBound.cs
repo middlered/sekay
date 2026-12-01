@@ -10,24 +10,24 @@ class GridBound
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
-        if (w8 != 0) goto B6;
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B6:
+    B8:
         CallConstructor<Mysekai.GridBound>(/* … */);
         return Result();
     }
 
     public GridBound(GridPosition min, GridPosition max)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -285,7 +285,7 @@ class GridBound
 
     public static GridBound Merge(IEnumerable<GridBound> highlightBounds)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -293,7 +293,7 @@ class GridBound
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B69:
         if (x20 == 0) goto B50;
         if (x9 == 0) goto B7;
 

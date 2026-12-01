@@ -58,13 +58,13 @@ class DialogBase
 
     private void AttachCloseExternalListener()
     {
-        // Generated implementations: 1, 160 bytes total.
+        // Generated implementations: 1, 164 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B13;
         goto B11;
 
     B4:
@@ -78,8 +78,9 @@ class DialogBase
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
 
-    B6:
-        if (w8 == 0) goto B11;
+    B13:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
         if (x8 == 0) goto B12;
         if (x8 == 0) goto B12;
         UnresolvedCall();
@@ -217,10 +218,10 @@ class DialogBase
         if (x0 == 0) goto B15;
         _ = UnityEngine.Object.name;
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B18;
         UnresolvedCall();
 
-    B5:
+    B18:
         UnityEngine.Debug.Log(/* … */);
         if (x0 == 0) goto B15;
         _ = UnityEngine.GameObject.transform;
@@ -266,13 +267,13 @@ class DialogBase
         // cmp w8, #1
         if (ArmCondition.EQ) goto B6;
         if (w8 != 0) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         DialogBase.ExitProcess(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B15;
         TailCall(UnityEngine.Object.Destroy);
 
     B6:
@@ -284,7 +285,7 @@ class DialogBase
     B8:
         return;
 
-    B9:
+    B15:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -326,16 +327,16 @@ class DialogBase
 
     protected void DestroyMyself()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         DialogBase.ExitProcess(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B7;
         TailCall(UnityEngine.Object.Destroy);
 
-    B4:
+    B7:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
@@ -464,7 +465,7 @@ class DialogBase
         if ((w0 & (1UL << 0)) != 0) goto B10;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B7;
+        if (w0 != 0) goto B8;
         goto B10;
 
     B6:
@@ -472,10 +473,9 @@ class DialogBase
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
 
-    B7:
-        if (x8 == 0) goto B11;
+    B8:
         if (x0 == 0) goto B11;
-        UI.CustomText.SetWordingText(/* … */);
+        DialogHeader.set_TitleKey(/* … */);
 
     B10:
         DialogBase.SetupDialogSize(/* … */);
@@ -490,11 +490,11 @@ class DialogBase
     {
         if (x0 == 0) goto B5;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B3:
-        if (x19 == 0) goto B5;
+    B8:
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_localScale);
 
     B5:
@@ -780,10 +780,10 @@ class DialogBase
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
 
-    B5:
-        if (w8 == 0) goto B18;
+    B28:
+        if (w9 == 0) goto B31;
 
-    B6:
+    B29:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B19;
         goto B26;
@@ -797,7 +797,7 @@ class DialogBase
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B28;
 
     B12:
         if (x0 == 0) goto B27;
@@ -810,9 +810,9 @@ class DialogBase
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         if (x20 == 0) goto B27;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (w8 != 0) goto B6;
+        if (w9 != 0) goto B29;
 
-    B18:
+    B31:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B26;
@@ -841,7 +841,7 @@ class DialogBase
 
     protected void SetupBackgroundGrayoutCover()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -849,8 +849,9 @@ class DialogBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B16;
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B7;
@@ -1014,11 +1015,11 @@ class DialogBase
 
     private void SetupTab()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnityEngine.Component.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);

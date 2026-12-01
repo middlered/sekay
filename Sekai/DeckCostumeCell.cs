@@ -20,7 +20,7 @@ class DeckCostumeCell
 
     B2:
         if (x8 == 0) goto B52;
-        if (x9 == 0) goto B26;
+        if (x9 == 0) goto B27;
         if (x8 == 0) goto B17;
         if (w9 == 0) goto B17;
         if (w8 == 0) goto B17;
@@ -63,8 +63,6 @@ class DeckCostumeCell
         if (x0 == 0) goto B52;
         ScreenLayerLiveCostumeSelect.GetIgnoreFixCostumeAPI(/* … */);
         goto B29;
-
-    B26:
 
     B27:
         return Result();
@@ -112,7 +110,7 @@ class DeckCostumeCell
         if (x8 == 0) goto B52;
         UnresolvedCall();
         CallConstructor<UserCharacterCostume3D>(/* … */);
-        goto B27;
+        return Result();
 
     B52:
         UnresolvedCall();
@@ -192,28 +190,13 @@ class DeckCostumeCell
     B2:
         if (x8 == 0) goto B23;
         if (x8 == 0) goto B5;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
 
     B5:
         if (w8 == 0) goto B8;
         if (x20 != 0) goto B12;
         goto B9;
-
-    B8:
-        UnresolvedCall();
-        if (x20 != 0) goto B12;
-
-    B9:
-        if (w9 != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B12:
-        TailCall(Sekai.Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>);
 
     B13:
         if (x23 == 0) goto B23;
@@ -240,6 +223,22 @@ class DeckCostumeCell
 
     B22:
         return;
+
+    B8:
+        UnresolvedCall();
+        if (x20 != 0) goto B12;
+
+    B9:
+        if (w9 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B12:
+        TailCall(Sekai.Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>);
 
     B23:
         UnresolvedCall();
@@ -338,15 +337,16 @@ class DeckCostumeCell
 
     private void SetupThumbnail(UserCharacterCostume3D userCharacterLiveCostume)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B5;
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -357,8 +357,8 @@ class DeckCostumeCell
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Sekai.Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>);
 
-    B5:
-        if (x22 == 0) goto B22;
+    B24:
+        if (x23 == 0) goto B22;
         // cmp w8, #1
         if (x19 == 0) goto B16;
         if (ArmCondition.LT) goto B17;
@@ -366,35 +366,31 @@ class DeckCostumeCell
 
     B9:
 
-    B10:
+    B27:
+
+    B28:
         _ = UserCharacterCostume3D.UnitType;
         DeckCostumeCell.SetupThumbnail(/* … */);
-        // cmp w23, w8
+        // cmp w24, w8
         if (ArmCondition.GE) goto B17;
 
     B11:
         if (x8 == 0) goto B22;
         // cmp w9, #1
-        if (ArmCondition.EQ) goto B9;
-        // cmp w9, #2
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B27;
         // cmp w9, #3
         if (ArmCondition.EQ) goto B9;
-        goto B10;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B27;
+        goto B28;
 
     B16:
-        if (ArmCondition.GE) goto B18;
+        if (ArmCondition.GE) goto B30;
 
     B17:
         return;
 
-    B18:
-        if (x8 == 0) goto B22;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B22;
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B22;
-        // cmp w8, #3
+    B30:
 
     B22:
         UnresolvedCall();

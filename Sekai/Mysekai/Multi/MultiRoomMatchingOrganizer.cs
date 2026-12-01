@@ -52,9 +52,7 @@ class MultiRoomMatchingOrganizer
         if (w8 == 0) goto B8;
         _ = System.Threading.CancellationToken.IsCancellationRequested;
         if ((w0 & (1UL << 0)) == 0) goto B9;
-
-    B5:
-        return Result();
+        goto B32;
 
     B6:
         // cmp w8, #3
@@ -64,7 +62,7 @@ class MultiRoomMatchingOrganizer
     B8:
         UnresolvedCall();
         _ = System.Threading.CancellationToken.IsCancellationRequested;
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B32;
 
     B9:
         if (x0 == 0) goto B28;
@@ -72,27 +70,29 @@ class MultiRoomMatchingOrganizer
         if (x0 == 0) goto B28;
         System.Threading.CancellationTokenSource.Dispose(/* … */);
         UnresolvedCall();
+
+    B32:
         return Result();
 
     B12:
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        goto B20;
+        goto B34;
 
     B15:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B20;
+        if ((w0 & (1UL << 0)) != 0) goto B34;
 
     B16:
         if (x8 == 0) goto B28;
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B34;
         // cmp w8, #5
         if (ArmCondition.NE) goto B21;
         return Result();
 
-    B20:
+    B34:
         Mysekai.Multi.MultiRoomMatchingOrganizer.Destroy(/* … */);
         return Result();
 
@@ -124,7 +124,7 @@ class MultiRoomMatchingOrganizer
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B17;
         goto B15;
 
     B4:
@@ -136,16 +136,14 @@ class MultiRoomMatchingOrganizer
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B15;
 
-    B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
+    B17:
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
-    B8:
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
+    B19:
         if (w8 == 0) goto B14;
+
+    B11:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B15;
 
@@ -153,6 +151,14 @@ class MultiRoomMatchingOrganizer
         if (x0 == 0) goto B16;
         Mysekai.Multi.MatchingController.Destroy(/* … */);
         TailCall(Unresolved);
+
+    B20:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+
+    B21:
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
 
     B14:
         UnresolvedCall();
@@ -352,14 +358,14 @@ class MultiRoomMatchingOrganizer
         TailJumpIndirect(x2);
 
     B33:
-        if (w8 != 0) goto B35;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B35:
+    B39:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B38;
+        if (x21 == 0) goto B38;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
 
     B37:
@@ -383,7 +389,7 @@ class MultiRoomMatchingOrganizer
 
     public void StartRandomRoomMatching(Action onJoinComplete, Action onMatchingFailed, MultiRoomMatchingOrganizer.Mode mode = (MultiRoomMatchingOrganizer.Mode)1)
     {
-        // Generated implementations: 1, 632 bytes total.
+        // Generated implementations: 1, 624 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -436,7 +442,7 @@ class MultiRoomMatchingOrganizer
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B14;
+        if (x22 == 0) goto B14;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
@@ -446,7 +452,7 @@ class MultiRoomMatchingOrganizer
 
     public void StartSelectRoomMatching(long mysekaiOwnerUserId, Action onJoinComplete, Action onMatchingFailed, MultiRoomMatchingOrganizer.Mode mode = (MultiRoomMatchingOrganizer.Mode)1)
     {
-        // Generated implementations: 1, 736 bytes total.
+        // Generated implementations: 1, 760 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -499,7 +505,7 @@ class MultiRoomMatchingOrganizer
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x22 == 0) goto B14;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 

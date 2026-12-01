@@ -18,10 +18,10 @@ class ComplementInfoData
 
     B10:
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B12:
+    B14:
         Streaming.Signature.AddSignature(/* … */);
         TailCall(Unresolved);
 

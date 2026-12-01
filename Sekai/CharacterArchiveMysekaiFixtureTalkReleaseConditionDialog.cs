@@ -16,7 +16,7 @@ class CharacterArchiveMysekaiFixtureTalkReleaseConditionDialog
 
     private void SetupFixtureThumbnail()
     {
-        // Generated implementations: 2, 104 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -51,7 +51,8 @@ class CharacterArchiveMysekaiFixtureTalkReleaseConditionDialog
 
     B2:
         if (x8 == 0) goto B15;
-        if (w9 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B15;
         UIPartsItemThumbnail.DisableTap(/* … */);
         UnresolvedCall();
@@ -97,10 +98,10 @@ class CharacterArchiveMysekaiFixtureTalkReleaseConditionDialog
 
     private void ShowsFixtureList()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         TailCall(Sekai.FixtureListDialog.ShowFixtureListDialog);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

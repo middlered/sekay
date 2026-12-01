@@ -15,15 +15,15 @@ class TileData
 
     public void Clear()
     {
-        if (w8 == 0) goto B5;
-        if (w8 != 0) goto B3;
+        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B3:
+    B9:
         if (x0 == 0) goto B6;
         Mysekai.TileDataPool.Delete(/* … */);
 
-    B5:
+    B10:
         return;
 
     B6:
@@ -32,14 +32,14 @@ class TileData
 
     private static bool FindEmptyKey(int startKey, out int resultKey)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B30:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
 
     B3:
         UnresolvedCall();
@@ -48,21 +48,26 @@ class TileData
         if (x0 == 0) goto B29;
         _ = Mysekai.TileDataPool.Capacity;
         // cmp w24, w0
-        if (ArmCondition.GE) goto B12;
-        if (w8 != 0) goto B8;
+        if (ArmCondition.GE) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
         if (x0 == 0) goto B29;
-        // cmp w23, w8
+        // cmp w23, w9
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+        if (x0 == 0) goto B29;
+
+    B35:
         Mysekai.TileDataPool.IsKeyExist(/* … */);
         if (w0 == 0) goto B23;
-        if (w8 != 0) goto B4;
-        goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        goto B4;
 
-    B12:
+    B37:
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
     B14:
@@ -83,10 +88,10 @@ class TileData
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B22:
+    B39:
         CP.LogUtility.LogError(/* … */);
         goto B24;
 
@@ -120,13 +125,13 @@ class TileData
 
     B2:
         if (w8 == 0) goto B13;
-        if (w8 != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B5:
+    B17:
         if (x0 == 0) goto B14;
         Mysekai.TileDataPool.RemoveJointData(/* … */);
-        if (w8 != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
@@ -153,8 +158,8 @@ class TileData
         UnresolvedCall();
 
     B2:
-        if (w9 == 0) goto B7;
-        if (w8 != 0) goto B5;
+        if (w9 == 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -162,8 +167,8 @@ class TileData
         Mysekai.TileDataPool.SetValue(/* … */);
         goto B17;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B29:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -172,8 +177,8 @@ class TileData
         Mysekai.TileData.FindEmptyKey(/* … */);
         if (w0 == 0) goto B17;
 
-    B12:
-        if (w8 != 0) goto B14;
+    B30:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
     B14:
@@ -183,7 +188,7 @@ class TileData
     B16:
         UnresolvedCall();
         Mysekai.TileData.FindEmptyKey(/* … */);
-        if (w0 != 0) goto B12;
+        if (w0 != 0) goto B30;
 
     B17:
         return;
@@ -233,8 +238,8 @@ class TileData
         UnresolvedCall();
 
     B2:
-        if (w9 == 0) goto B7;
-        if (w8 != 0) goto B5;
+        if (w9 == 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -242,8 +247,8 @@ class TileData
         Mysekai.TileDataPool.SetJointData(/* … */);
         goto B17;
 
-    B7:
-        if (w8 != 0) goto B9;
+    B29:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -252,8 +257,8 @@ class TileData
         Mysekai.TileData.FindEmptyKey(/* … */);
         if (w0 == 0) goto B17;
 
-    B12:
-        if (w8 != 0) goto B14;
+    B30:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
     B14:
@@ -263,7 +268,7 @@ class TileData
     B16:
         UnresolvedCall();
         Mysekai.TileData.FindEmptyKey(/* … */);
-        if (w0 != 0) goto B12;
+        if (w0 != 0) goto B30;
 
     B17:
         return;
@@ -313,7 +318,7 @@ class TileData
         if (w8 == 0) goto B5;
 
     B2:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B18;
         goto B13;
 
     B4:
@@ -325,11 +330,11 @@ class TileData
         UnresolvedCall();
         if (w8 == 0) goto B13;
 
-    B6:
-        if (w8 != 0) goto B8;
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B8:
+    B19:
         if (x8 == 0) goto B16;
         if (x8 == 0) goto B16;
         // cmp w9, w10
@@ -354,18 +359,18 @@ class TileData
 
     public int get_FixtureId()
     {
-        if (w8 == 0) goto B7;
-        if (w8 != 0) goto B3;
+        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B3:
+    B13:
         if (x8 == 0) goto B8;
         if (x8 == 0) goto B8;
         // cmp w9, w10
         if (ArmCondition.HS) goto B9;
         return Result();
 
-    B7:
+    B6:
         return Result();
 
     B8:
@@ -378,14 +383,14 @@ class TileData
     public bool get_IsExists()
     {
         if (w8 == 0) goto B9;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B3:
+    B12:
         if (x0 == 0) goto B10;
         Mysekai.TileDataPool.IsKeyExist(/* … */);
         if (w0 == 0) goto B9;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -402,14 +407,14 @@ class TileData
     public bool get_IsJointExists()
     {
         if (w8 == 0) goto B9;
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B3:
+    B12:
         if (x0 == 0) goto B10;
         Mysekai.TileDataPool.IsKeyExist(/* … */);
         if (w0 == 0) goto B9;
-        if (w8 != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
     B7:
@@ -436,11 +441,12 @@ class TileData
 
     public bool get_IsNullOrEmpty()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -454,11 +460,12 @@ class TileData
 
     public bool get_IsNullOrJointEmpty()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B6;
+    B7:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -472,18 +479,18 @@ class TileData
 
     public List<MysekaiUniqueID> get_JointFixtureUIDs()
     {
-        if (w8 == 0) goto B7;
-        if (w8 != 0) goto B3;
+        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B3:
+    B13:
         if (x8 == 0) goto B8;
         if (x8 == 0) goto B8;
         // cmp w9, w10
         if (ArmCondition.HS) goto B9;
         return Result();
 
-    B7:
+    B6:
         return Result();
 
     B8:
@@ -495,18 +502,18 @@ class TileData
 
     public FixtureLayoutData get_LayoutData()
     {
-        if (w8 == 0) goto B7;
-        if (w8 != 0) goto B3;
+        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B3:
+    B13:
         if (x8 == 0) goto B8;
         if (x8 == 0) goto B8;
         // cmp w9, w10
         if (ArmCondition.HS) goto B9;
         return Result();
 
-    B7:
+    B6:
         return Result();
 
     B8:
@@ -518,18 +525,18 @@ class TileData
 
     public MysekaiUniqueID get_UId()
     {
-        if (w8 == 0) goto B7;
-        if (w8 != 0) goto B3;
+        if (w8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B3:
+    B13:
         if (x8 == 0) goto B8;
         if (x8 == 0) goto B8;
         // cmp w9, w10
         if (ArmCondition.HS) goto B9;
         return Result();
 
-    B7:
+    B6:
         return Result();
 
     B8:

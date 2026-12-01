@@ -113,9 +113,6 @@ class DeliveryInformationObjectView
         if (ArmCondition.LT) goto B15;
         goto B9;
 
-    B7:
-        UnresolvedCall();
-
     B8:
         // cmp w22, w8
         if (ArmCondition.GE) goto B15;
@@ -125,8 +122,9 @@ class DeliveryInformationObjectView
         if (x0 == 0) goto B25;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
-        if (x0 != 0) goto B7;
-        goto B25;
+        if (x0 == 0) goto B25;
+        UnresolvedCall();
+        goto B8;
 
     B14:
         if (ArmCondition.GE) goto B25;

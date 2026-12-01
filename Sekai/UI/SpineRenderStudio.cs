@@ -18,24 +18,27 @@ class SpineRenderStudio
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
-        goto B8;
+
+    B12:
+        _ = UnityEngine.Component.gameObject;
+        if (w9 == 0) goto B15;
+
+    B13:
+        TailCall(UnityEngine.Object.Destroy);
 
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B12;
 
     B6:
         if (x0 == 0) goto B11;
         UnityEngine.RenderTexture.Release(/* … */);
         UnresolvedCall();
-
-    B8:
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B10;
-        TailCall(UnityEngine.Object.Destroy);
+        if (w9 != 0) goto B13;
 
-    B10:
+    B15:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
 
@@ -55,10 +58,10 @@ class SpineRenderStudio
     B2:
         if (x20 == 0) goto B17;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B20;
         UnresolvedCall();
 
-    B5:
+    B20:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x0 == 0) goto B17;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -67,18 +70,18 @@ class SpineRenderStudio
         if (x0 == 0) goto B17;
         UnityEngine.Transform.set_parent(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B9:
-        if (x21 == 0) goto B17;
+    B23:
+        if (x0 == 0) goto B17;
         UnityEngine.Transform.set_position(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B12:
-        if (x21 == 0) goto B17;
+    B26:
+        if (x0 == 0) goto B17;
         UnityEngine.Transform.set_localPosition(/* … */);
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B17;
@@ -201,7 +204,7 @@ class SpineRenderStudio
 
     private IEnumerator LoadModelCore(Action<bool> onFinished)
     {
-        // Generated implementations: 9, 2024 bytes total.
+        // Generated implementations: 9, 2060 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -221,15 +224,9 @@ class SpineRenderStudio
 
     B2:
         if (x8 == 0) goto B11;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
-        if (x0 == 0) goto B18;
-        CharacterCacheData.UnloadTexture(/* … */);
-        if (x0 == 0) goto B18;
-        CharacterCacheData.UnloadBundle(/* … */);
-
-    B8:
+        if ((w0 & (1UL << 0)) == 0) goto B20;
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B13;
@@ -238,25 +235,48 @@ class SpineRenderStudio
     B11:
         return;
 
+    B20:
+        if (x0 == 0) goto B15;
+        CharacterCacheData.UnloadTexture(/* … */);
+        if (x0 == 0) goto B15;
+        CharacterCacheData.UnloadBundle(/* … */);
+        if (w9 == 0) goto B27;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B17;
+        goto B28;
+
     B12:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
 
     B13:
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B15;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B26;
+
+    B25:
         UnresolvedCall();
 
-    B16:
+    B26:
         UnityEngine.Object.Destroy(/* … */);
 
     B17:
         UnresolvedCall();
         TailCall(Unresolved);
 
-    B18:
+    B27:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B17;
+
+    B28:
+        if (x0 == 0) goto B15;
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B26;
+        goto B25;
+
+    B15:
         UnresolvedCall();
     }
 

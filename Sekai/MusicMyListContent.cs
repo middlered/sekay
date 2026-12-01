@@ -16,21 +16,21 @@ class MusicMyListContent
 
     protected override Dictionary<int, MusicViewDataBase> CreateAllMusicViewDataBases()
     {
-        if (w8 != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
-        MusicViewDataCache.WaitForCacheComplete(/* … */);
-        if (w8 != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
+        MusicViewDataCache.WaitForCacheComplete(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        if (x8 == 0) goto B13;
+        if (x0 == 0) goto B13;
         MusicViewDataCache.UpdateTypes(/* … */);
-        if (w8 != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
     B10:
@@ -58,19 +58,19 @@ class MusicMyListContent
         if (x0 == 0) goto B9;
         MasterDataManager.GetMasterMusicAllMap(/* … */);
         _ = BaseMusicSelectContent._allMusicViewDataBases;
-        if (w8 != 0) goto B18;
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B18:
+    B22:
         MusicUtility.CreateMyListCellDataList(/* … */);
         UnresolvedCall();
         _ = BaseMusicSelectContent._allMusicViewDataBases;
         MusicUtility.GetMusicIds(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B19:
+    B23:
         // cmp w19, #0
         WordingManager.Get(/* … */);
         if (x21 == 0) goto B9;
@@ -100,13 +100,13 @@ class MusicMyListContent
         UnresolvedCall();
 
     B2:
-        if (x8 != 0) goto B5;
+        if (x8 != 0) goto B7;
         UnresolvedCall();
         CallConstructor<MyListLastSelectConfig>(/* … */);
         if (x20 == 0) goto B6;
         if (x8 == 0) goto B6;
 
-    B5:
+    B7:
         return;
 
     B6:

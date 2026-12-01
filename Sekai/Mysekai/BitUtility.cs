@@ -8,7 +8,7 @@ class BitUtility
         TailCall(System.Object..ctor);
     }
 
-    bool Sekai_Mysekai_BitUtility__HasAnyFlag___Il2CppFullySharedGenericStructType_ (Unity_IL2CPP_Metadata___Il2CppFullySharedGenericStructType_o value, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericStructType_o flag, const MethodInfo_1C48C30* method) // Native signature
+    bool Sekai_Mysekai_BitUtility__HasAnyFlag___Il2CppFullySharedGenericStructType_ (Unity_IL2CPP_Metadata___Il2CppFullySharedGenericStructType_o value, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericStructType_o flag, const MethodInfo_434E00C* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -18,7 +18,7 @@ class BitUtility
     B3:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -35,7 +35,7 @@ class BitUtility
         UnresolvedCall();
     }
 
-    bool Sekai_Mysekai_BitUtility__HasAnyFlag___Il2CppFullySharedGenericStructType_ (Unity_IL2CPP_Metadata___Il2CppFullySharedGenericStructType_o value, const MethodInfo_1C48B48* method) // Native signature
+    bool Sekai_Mysekai_BitUtility__HasAnyFlag___Il2CppFullySharedGenericStructType_ (Unity_IL2CPP_Metadata___Il2CppFullySharedGenericStructType_o value, const MethodInfo_434DF20* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -45,7 +45,7 @@ class BitUtility
     B3:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w9 != 0) goto B5;
         UnresolvedCall();
 
     B5:
@@ -61,18 +61,18 @@ class BitUtility
 
     public static bool HasFlag<T>(T value, T flag)
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B8;
         UnresolvedCall();
-        if (x8 != 0) goto B3;
-        UnresolvedCall();
-
-    B3:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (x8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w9 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
         System.Convert.ToInt32(/* … */);
         UnresolvedCall();
         UnresolvedCall();

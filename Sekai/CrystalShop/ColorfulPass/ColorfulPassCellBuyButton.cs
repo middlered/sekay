@@ -10,10 +10,10 @@ class ColorfulPassCellBuyButton
 
     public void HideCover()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.HideCover);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -32,28 +32,28 @@ class ColorfulPassCellBuyButton
 
     public void SetActivePurchasedLabel(bool active)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetBalloonText(string balloonText)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsBalloon.set_MessageText);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void SetEnableBuyButton(bool enable)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -88,10 +88,10 @@ class ColorfulPassCellBuyButton
 
     public void ShowCover()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.CustomButton.ShowCover);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

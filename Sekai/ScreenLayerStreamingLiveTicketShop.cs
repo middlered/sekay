@@ -41,10 +41,10 @@ class ScreenLayerStreamingLiveTicketShop
         // cmp w0, #2
         if (ArmCondition.NE) goto B13;
         System.Int32.ToString(/* … */);
-        if (w8 != 0) goto B11;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B11:
+    B29:
         AssetBundleNames.GetStreamingLiveTicketName(/* … */);
         System.String.Concat(/* … */);
         if (x19 == 0) goto B26;
@@ -69,10 +69,10 @@ class ScreenLayerStreamingLiveTicketShop
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B21:
+    B31:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -231,7 +231,7 @@ class ScreenLayerStreamingLiveTicketShop
         _ = MasterVirtualShop.DisplayType;
         // cmp w0, #2
         if (ArmCondition.NE) goto B17;
-        goto B31;
+        goto B42;
 
     B8:
         if (x8 == 0) goto B25;
@@ -269,7 +269,7 @@ class ScreenLayerStreamingLiveTicketShop
     B23:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x19 != 0) goto B30;
+        if (x19 != 0) goto B41;
         goto B40;
 
     B25:
@@ -289,10 +289,10 @@ class ScreenLayerStreamingLiveTicketShop
         CallIndirect(x8);
         if (x19 == 0) goto B40;
 
-    B30:
+    B41:
         // cmp w0, #2
 
-    B31:
+    B42:
         UnresolvedCall();
         if (x0 == 0) goto B40;
         _ = UnityEngine.Component.gameObject;
@@ -623,7 +623,7 @@ class ScreenLayerStreamingLiveTicketShop
 
     private void OnSuccessTicketExchange(int virtualShopItemId, UserVirtualShopResponse response)
     {
-        // Generated implementations: 3, 264 bytes total.
+        // Generated implementations: 3, 260 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

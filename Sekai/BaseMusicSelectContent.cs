@@ -39,10 +39,10 @@ class BaseMusicSelectContent
 
     public void ExitStart()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.StopSnap);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -210,7 +210,7 @@ class BaseMusicSelectContent
 
     protected void SetCellData()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

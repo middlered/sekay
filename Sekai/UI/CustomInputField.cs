@@ -29,10 +29,10 @@ class CustomInputField
 
     B2:
         UnityEngine.UI.Selectable.Awake(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B8:
+    B9:
         UI.CustomSelectableDefine.SetDefalutValue(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.UI.InputField.OnValidateInput>(/* … */);
@@ -110,7 +110,7 @@ class CustomInputField
     B6:
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B8:
         TailCall(CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>);
@@ -155,10 +155,10 @@ class CustomInputField
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         InputManager.ReleaseTouchControl(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B12:
+    B13:
         UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
         if (w0 == 0) goto B10;
         TailCall(UnityEngine.UI.InputField.OnPointerClick);
@@ -201,7 +201,7 @@ class CustomInputField
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         InputManager.StartControlSelectable(/* … */);
         TailCall(UnityEngine.UI.InputField.OnPointerDown);
 
@@ -273,21 +273,17 @@ class CustomInputField
         _ = System.Environment.NewLine;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
-        if (w8 == 0) goto B9;
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
         System.Char.IsSurrogate(/* … */);
         if (w0 == 0) goto B9;
 
-    B8:
-
     B9:
         return Result();
-
-    B10:
-        UnresolvedCall();
-        System.Char.IsSurrogate(/* … */);
-        if (w0 != 0) goto B8;
-        goto B9;
     }
 
 }

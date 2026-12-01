@@ -18,14 +18,14 @@ class GachaMemberDetailContent
 
     public UniTask OnSelect(MasterGachaDetail detail)
     {
-        // Async MoveNext: 1332 bytes, 79 blocks, 33 conditional branches.
+        // Async MoveNext: 1268 bytes, 76 blocks, 30 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 2, 1344 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1280 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -36,7 +36,7 @@ class GachaMemberDetailContent
 
     public override UniTask Setup(MasterGacha master)
     {
-        // Async MoveNext: 2080 bytes, 129 blocks, 50 conditional branches.
+        // Async MoveNext: 2004 bytes, 126 blocks, 48 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
@@ -44,11 +44,11 @@ class GachaMemberDetailContent
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 2, 2092 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2016 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -112,19 +112,19 @@ class GachaMemberDetailContent
 
     public void set_ScrollRectVerticalNormalizedPosition(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.ScrollRect.set_verticalNormalizedPosition);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_ScrollbarValue(float value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Scrollbar.set_value);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

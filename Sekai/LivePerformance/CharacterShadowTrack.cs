@@ -67,12 +67,13 @@ class CharacterShadowTrack
 
     protected override void OnBeforeTrackSerialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         UnityEngine.Timeline.TrackAsset.OnBeforeTrackSerialize(/* … */);
-        if (w8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
         Timeline.Common.TrackAssetExtensions.FindIndex(/* … */);
         if ((x0 & (1UL << 63)) != 0) goto B5;
         System.Int32.ToString(/* … */);

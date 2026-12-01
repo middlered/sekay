@@ -10,17 +10,17 @@ class HarvestService
 
     public UniTask Execute(PostUserMysekaiHarvestApi postUserMysekaiHarvestApi, CancellationToken cancellationToken, Action onSuccess, Nullable<long> apiStartTimestamp)
     {
-        // Async MoveNext: 1372 bytes, 75 blocks, 30 conditional branches.
+        // Async MoveNext: 1316 bytes, 72 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33,17 +33,17 @@ class HarvestService
 
     public UniTask Execute(PostUserMysekaiTutorialHarvestApi postUserMysekaiHarvestApi, CancellationToken cancellationToken, Action onSuccess, Nullable<long> apiStartTimestamp)
     {
-        // Async MoveNext: 1372 bytes, 75 blocks, 30 conditional branches.
+        // Async MoveNext: 1316 bytes, 72 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -150,12 +150,13 @@ class HarvestService
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B4:
+    B12:
         UnresolvedCall();
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         if (x8 == 0) goto B10;
@@ -215,16 +216,16 @@ class HarvestService
         UserDataManager.UpdateAll(/* … */);
         Mysekai.HarvestService.UpdateBreakTimeStacksAfterHarvest(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B17;
         if (x20 == 0) goto B9;
         if (x8 == 0) goto B9;
         Mysekai.MysekaiPlayerRankUpData.UpdateData(/* … */);
 
-    B7:
+    B17:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateHarvestUserEventData>(/* … */);
-        if (x19 == 0) goto B9;
+        if (x20 == 0) goto B9;
         TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B9:

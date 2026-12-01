@@ -108,7 +108,7 @@ class MysekaiSketchService
 
     public UniTask SendExhibitionSketchApi(int fixtureID, int mysekaiHousingExhibitionId, Action<APIState, int> onFinish, Action onInterruption)
     {
-        // Async MoveNext: 2160 bytes, 122 blocks, 46 conditional branches.
+        // Async MoveNext: 2124 bytes, 119 blocks, 43 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -128,11 +128,11 @@ class MysekaiSketchService
         // Async call: System.Int32.ToString x1
         // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 5, 2292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -144,7 +144,7 @@ class MysekaiSketchService
 
     public UniTask SendSketchApi(int fixtureID, Action<APIState, int> onFinish, Action onInterruption)
     {
-        // Async MoveNext: 2368 bytes, 136 blocks, 51 conditional branches.
+        // Async MoveNext: 2332 bytes, 133 blocks, 48 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -166,11 +166,11 @@ class MysekaiSketchService
         // Async call: System.Int64.Parse x1
         // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 5, 2500 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 2452 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

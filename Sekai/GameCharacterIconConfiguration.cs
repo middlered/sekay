@@ -174,21 +174,19 @@ class GameCharacterIconConfiguration
         if (w8 == 0) goto B9;
 
     B2:
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B21;
 
-    B3:
+    B16:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // cmp w8, #5
-        if (ArmCondition.HI) goto B5;
-        TailJumpIndirect(x10);
-
-    B5:
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        GameCharacterIconConfiguration.GetGameCharacterIconName(/* … */);
-        return Result();
+        // cmp w21, #3
+        if (ArmCondition.GT) goto B22;
+        // cmp w21, #1
+        if (ArmCondition.EQ) goto B5;
+        // cmp w21, #2
+        if (ArmCondition.EQ) goto B13;
+        // cmp w21, #3
+        if (ArmCondition.NE) goto B5;
+        goto B15;
 
     B8:
         UnresolvedCall();
@@ -202,14 +200,35 @@ class GameCharacterIconConfiguration
 
     B9:
         UnresolvedCall();
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B16;
 
-    B10:
+    B21:
         UnresolvedCall();
+
+    B22:
+        // cmp w21, #4
+        if (ArmCondition.EQ) goto B12;
+        // cmp w21, #5
+        if (ArmCondition.EQ) goto B14;
+        // cmp w21, #6
+        if (ArmCondition.NE) goto B5;
         goto B15;
+
+    B5:
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        GameCharacterIconConfiguration.GetGameCharacterIconName(/* … */);
+        return Result();
+
+    B12:
         goto B15;
+
+    B13:
         goto B15;
-        goto B15;
+
+    B14:
 
     B15:
         System.String.Concat(/* … */);
@@ -218,10 +237,10 @@ class GameCharacterIconConfiguration
 
     private int Sekai.IUIPartsCharacterIconConfiguration.get_Character2DId()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

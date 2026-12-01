@@ -20,12 +20,12 @@ class MysekaiPhotoShotTouchPad
 
     public void OnDrag(PointerEventData eventData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         _ = UnityEngine.Behaviour.isActiveAndEnabled;
         if (w0 == 0) goto B8;
         if (x19 == 0) goto B9;

@@ -22,8 +22,12 @@ class EventBreakTimeUtility
         EventBreakTimeUtility.CalculateRestTimeMillis(/* … */);
         // cmp x0, #0
         if (ArmCondition.LE) goto B7;
-        if (w8 == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
 
     B5:
         // fcmp s0, s1
@@ -33,44 +37,40 @@ class EventBreakTimeUtility
 
     B7:
         return Result();
-
-    B8:
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
-
-    B9:
-        UnresolvedCall();
-        goto B5;
     }
 
     public static long CalculateRestTimeMillis(UserEventBreakTime userBreakTime, MasterEventBreakTime masterBreakTime, long currentTimeMillis)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B10;
-        if (x19 == 0) goto B11;
+    B12:
+        if (x21 == 0) goto B11;
+        if (x19 == 0) goto B17;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B17;
         EventBreakTimeUtility.GetLatestUpdateTime(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B7:
+    B14:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         // cmp x8, x9
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B17;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         // cmp x8, x9
-        goto B11;
 
-    B10:
+    B17:
+        return Result();
 
     B11:
+        return Result();
+
+    B18:
         return Result();
     }
 
@@ -115,33 +115,36 @@ class EventBreakTimeUtility
 
     B2:
         EventBreakTimeUtility.IsSetEventBreakTimeMaster(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
-        if (x19 == 0) goto B14;
+        if (x19 == 0) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         MasterDataManager.GetMasterEvent(/* … */);
-        if (x0 == 0) goto B14;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if (x0 == 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B9:
+    B16:
         UnresolvedCall();
-        if (w8 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x21 == 0) goto B15;
         MasterDataManager.GetMasterEventBreakTime(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B19;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
+
+    B19:
         return Result();
 
-    B14:
+    B20:
         return Result();
 
     B15:
@@ -157,37 +160,40 @@ class EventBreakTimeUtility
 
     B2:
         if (x19 == 0) goto B18;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B5:
+    B20:
         UnresolvedCall();
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         // cmp x8, x9
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B21;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
-    B8:
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B10:
+    B22:
         UnresolvedCall();
-        if (w8 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         // cmp x8, x9
         if (ArmCondition.LT) goto B17;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B14:
+    B23:
         UnresolvedCall();
-        if (w8 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        // cmp x19, x8
+        // cmp x20, x8
         if (ArmCondition.LE) goto B17;
 
     B16:
@@ -211,12 +217,13 @@ class EventBreakTimeUtility
         if (x21 == 0) goto B10;
         if (x20 == 0) goto B10;
         EventBreakTimeUtility.GetLatestUpdateTime(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         UnresolvedCall();
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         // cmp x8, x9
         if (ArmCondition.LT) goto B10;
@@ -273,7 +280,7 @@ class EventBreakTimeUtility
 
     B2:
         EventBreakTimeUtility.GetEventBreakTimeData(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B23;
         if (x8 == 0) goto B17;
         if (w8 != 0) goto B6;
         UnresolvedCall();
@@ -285,8 +292,12 @@ class EventBreakTimeUtility
         EventBreakTimeUtility.CalculateRestTimeMillis(/* … */);
         // cmp x0, #0
         if (ArmCondition.LE) goto B12;
-        if (w8 == 0) goto B15;
-        if (w8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
 
     B11:
         // fcmp s0, s1
@@ -297,16 +308,8 @@ class EventBreakTimeUtility
     B13:
         // cmp w8, w21
 
-    B14:
+    B23:
         return Result();
-
-    B15:
-        UnresolvedCall();
-        if (w8 != 0) goto B11;
-
-    B16:
-        UnresolvedCall();
-        goto B11;
 
     B17:
         UnresolvedCall();
@@ -321,12 +324,13 @@ class EventBreakTimeUtility
     B2:
         EventUtility.GetMasterEventInSession(/* … */);
         if (x0 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B5:
+    B14:
         UnresolvedCall();
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (w8 == 0) goto B11;
         TimeUtility.GetCurrentTimestamp(/* … */);
         // cmp x8, x0

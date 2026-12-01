@@ -39,10 +39,10 @@ class CardFrameView
 
     public void Refresh(MasterCard card)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         TailCall(Sekai.CardFrameView.RefreshFrame);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -118,14 +118,14 @@ class CardFrameView
 
     B21:
         System.Text.StringBuilder.Append(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
+    B33:
         // cmp w22, #4
         System.Text.StringBuilder.Append(/* … */);
         CardFrameView.GetFrameSuffixName(/* … */);
@@ -188,7 +188,7 @@ class CardFrameView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B17;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B15;
+        if (w9 == 0) goto B20;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B16;
 
@@ -196,7 +196,7 @@ class CardFrameView
         if (x0 == 0) goto B17;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
-    B15:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B13;

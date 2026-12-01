@@ -5,10 +5,10 @@ class MysekaiMagicaClothManager
 {
     public MysekaiMagicaClothManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Mysekai.MysekaiSingletonMonoBehaviour<object>..ctor);
     }
 
@@ -29,11 +29,12 @@ class MysekaiMagicaClothManager
 
     private void UpdateSuspend()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B9;
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
         _ = MagicaCloth.CreateSingleton<object>.Instance;
         // cmp w20, #0
         if (ArmCondition.LE) goto B6;

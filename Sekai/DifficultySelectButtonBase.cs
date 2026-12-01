@@ -33,10 +33,10 @@ class DifficultySelectButtonBase
 
     public void OnClickDifficulty()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -112,20 +112,20 @@ class DifficultySelectButtonBase
         if (x0 == 0) goto B18;
         CallIndirect(x9);
         UnresolvedCall();
-        if (w19 == 0) goto B9;
-        if (w8 != 0) goto B8;
+        if (w19 == 0) goto B21;
+        if (w9 != 0) goto B8;
         UnresolvedCall();
 
     B8:
 
-    B9:
-        if (x21 == 0) goto B18;
+    B21:
+        if (x0 == 0) goto B18;
         CallIndirect(x9);
         if (w19 == 0) goto B14;
-        if (w8 != 0) goto B13;
+        if (w9 != 0) goto B25;
         UnresolvedCall();
 
-    B13:
+    B25:
         ColorUtility.GetDifficultyColor(/* … */);
         goto B15;
 
@@ -161,20 +161,20 @@ class DifficultySelectButtonBase
 
     B7:
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (w19 == 0) goto B11;
-        if (w8 != 0) goto B10;
+        if (w19 == 0) goto B23;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
     B10:
 
-    B11:
-        if (x21 == 0) goto B20;
+    B23:
+        if (x0 == 0) goto B20;
         CallIndirect(x9);
         if (w19 == 0) goto B16;
-        if (w8 != 0) goto B15;
+        if (w9 != 0) goto B27;
         UnresolvedCall();
 
-    B15:
+    B27:
         ColorUtility.GetDifficultyColor(/* … */);
         goto B17;
 
@@ -193,11 +193,11 @@ class DifficultySelectButtonBase
 
     private void ShowsSelectedView(bool shows)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         // cmp w1, #0
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

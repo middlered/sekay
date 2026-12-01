@@ -5,13 +5,31 @@ class Grid2DBound
 {
     public Grid2DBound(Grid2DPosition center, Grid2DTileCount tileCount)
     {
-        // tst x2, #1
         return Result();
     }
 
     public Grid2DBound(Grid2DPosition min, Grid2DPosition max)
     {
-        CallConstructor<Mysekai.HUD.Grid2DTileCount>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        if (w8 == 0) goto B5;
+        // cmp w24, #0
+        goto B7;
+
+    B5:
+        UnresolvedCall();
+        // cmp w24, #0
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        // cmp w9, #0
         return Result();
     }
 

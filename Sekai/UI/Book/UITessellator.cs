@@ -36,7 +36,7 @@ class UITessellator
         // cmp w8, #1
         if (ArmCondition.LT) goto B8;
 
-    B6:
+    B10:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -44,7 +44,7 @@ class UITessellator
         if (x22 == 0) goto B9;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         // cmp w23, w8
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B10;
 
     B8:
         UnityEngine.UI.VertexHelper.Clear(/* … */);
@@ -57,12 +57,12 @@ class UITessellator
 
     private List<UIVertex> TessellateTriangle(UIVertex a, UIVertex b, UIVertex c)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UI.Book.UITessellator.Lerp(/* … */);
         UI.Book.UITessellator.Lerp(/* … */);
         UI.Book.UITessellator.Lerp(/* … */);
@@ -89,7 +89,7 @@ class UITessellator
 
     private List<UIVertex> TessellateTriangleStream(UIVertex a, UIVertex b, UIVertex c, int depth)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -97,8 +97,8 @@ class UITessellator
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w22, #0
+    B13:
+        // cmp w23, #0
         if (ArmCondition.LE) goto B9;
         UI.Book.UITessellator.TessellateTriangle(/* … */);
         UnresolvedCall();
@@ -107,15 +107,15 @@ class UITessellator
         // cmp w8, #1
         if (ArmCondition.LT) goto B11;
 
-    B6:
+    B16:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UI.Book.UITessellator.TessellateTriangleStream(/* … */);
         if (x20 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-        // cmp w23, w8
-        if (ArmCondition.LT) goto B6;
+        // cmp w24, w8
+        if (ArmCondition.LT) goto B16;
         goto B11;
 
     B9:

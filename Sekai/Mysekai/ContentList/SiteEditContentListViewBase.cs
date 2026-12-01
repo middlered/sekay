@@ -5,10 +5,10 @@ class SiteEditContentListViewBase
 {
     protected SiteEditContentListViewBase()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -24,10 +24,10 @@ class SiteEditContentListViewBase
 
     public float GetHorizontalSpacing()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -53,7 +53,7 @@ class SiteEditContentListViewBase
 
     protected virtual void InitializeListView()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -68,7 +68,7 @@ class SiteEditContentListViewBase
     B6:
         if (x0 == 0) goto B10;
         UI.ListView.SetContentPosition(/* … */);
-        if (w8 != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
     B9:
@@ -80,57 +80,57 @@ class SiteEditContentListViewBase
 
     public virtual void OnCreateCell(ListViewItem item, int listIndex)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
     public void OnExecuteAllCell(Action<ListViewItem, int> onExecuteAllCell, bool isSetFirstIndex)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.OnExcuteAllCell);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void OnExecutePickCell(int index, Action<ListViewItem, int> onExecutePickCell)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.UI.ListView.OnExcutePickCell);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void ReCreateViewItem(int columCount)
     {
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         // cmp w8, w1
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         return;
 
-    B3:
+    B7:
         TailCall(Sekai.UI.ListView.CreateViewItem);
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
     protected void ResetBackupScrollPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         return;
     }
 
     public void ResetListViewContentPosition()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -143,14 +143,14 @@ class SiteEditContentListViewBase
 
     public void SetColumnCount(int columCount)
     {
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B7;
         // cmp w9, w1
-        if (ArmCondition.EQ) goto B3;
+        if (ArmCondition.EQ) goto B6;
 
-    B3:
+    B6:
         return;
 
-    B4:
+    B7:
         UnresolvedCall();
     }
 

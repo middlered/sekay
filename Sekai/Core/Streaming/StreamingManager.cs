@@ -70,7 +70,7 @@ class StreamingManager
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B6:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B23;
 
     B7:
         UnresolvedCall();
@@ -80,7 +80,7 @@ class StreamingManager
     B9:
         if ((w9 & (1UL << 0)) == 0) goto B7;
 
-    B10:
+    B23:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -125,7 +125,7 @@ class StreamingManager
 
     private IEnumerator MonitorSubscribeManagerInitialized()
     {
-        // Generated implementations: 6, 360 bytes total.
+        // Generated implementations: 6, 364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -142,7 +142,7 @@ class StreamingManager
         UnresolvedCall();
 
     B2:
-        if (x21 == 0) goto B19;
+        if (x21 == 0) goto B14;
         if (x9 == 0) goto B7;
 
     B5:
@@ -158,27 +158,35 @@ class StreamingManager
 
     B9:
         CallIndirect(x8);
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B20;
         CallIndirect(x9);
 
-    B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
-        UnresolvedCall();
+    B20:
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        if (w9 == 0) goto B24;
 
-    B13:
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
+    B22:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B18;
-        if (x0 == 0) goto B19;
-        _ = Core.Streaming.StreamingLiveController.MusicManipulator;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B18:
         return Result();
 
-    B19:
+    B23:
+        UnresolvedCall();
+        if (w9 != 0) goto B22;
+
+    B24:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+
+    B16:
+        if (x0 == 0) goto B14;
+        _ = Core.Streaming.StreamingLiveController.MusicManipulator;
+        return Result();
+
+    B14:
         UnresolvedCall();
     }
 
@@ -540,16 +548,11 @@ class StreamingManager
 
     private void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -558,21 +561,18 @@ class StreamingManager
         if (x8 == 0) goto B3;
         // fcmp s0, s1
         CallIndirect(x9);
+
+    B3:
         return;
     }
 
     private void UpdateBufferTime()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -581,6 +581,8 @@ class StreamingManager
         if (x8 == 0) goto B3;
         // fcmp s0, s1
         CallIndirect(x9);
+
+    B3:
         return;
     }
 

@@ -10,10 +10,10 @@ class LightOverridePreset
 
     public void DeepCopy(LightOverridePreset preset)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return;
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

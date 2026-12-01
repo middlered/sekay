@@ -11,13 +11,14 @@ class SubscribeReplayPlayer.RealTimeLiveReplayTimer
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         _ = System.DateTime.Now;
         _ = System.DateTime.Ticks;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
     B6:
         Streaming.SubscribeReplayPlayer.RealTimeLiveReplayTimer.UpdateOffsetTicks(/* … */);
@@ -35,11 +36,11 @@ class SubscribeReplayPlayer.RealTimeLiveReplayTimer
 
     B4:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B6:
-        if (w8 == 0) goto B8;
+    B12:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         goto B11;
 
     B8:
@@ -62,28 +63,22 @@ class SubscribeReplayPlayer.RealTimeLiveReplayTimer
     public float get_ElapsedSeconds()
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
 
-    B2:
-        if (w8 == 0) goto B8;
+    B12:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
         if (w8 != 0) goto B5;
-
-    B4:
-        UnresolvedCall();
-
-    B5:
-        TimeUtil.TicksToSec(/* … */);
-        return Result();
+        goto B14;
 
     B6:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
 
-    B7:
+    B13:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B8:
         if (w8 != 0) goto B10;
@@ -93,16 +88,22 @@ class SubscribeReplayPlayer.RealTimeLiveReplayTimer
         _ = System.DateTime.Now;
         _ = System.DateTime.Ticks;
         if (w8 != 0) goto B5;
-        goto B4;
+
+    B14:
+        UnresolvedCall();
+
+    B5:
+        TimeUtil.TicksToSec(/* … */);
+        return Result();
     }
 
     public long get_ElapsedTime()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return Result();
 
     B4:
@@ -132,11 +133,11 @@ class SubscribeReplayPlayer.RealTimeLiveReplayTimer
 
     public long get_Ticks()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return Result();
 
     B4:
@@ -160,13 +161,14 @@ class SubscribeReplayPlayer.RealTimeLiveReplayTimer
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         _ = System.DateTime.Now;
         _ = System.DateTime.Ticks;
-        if (w8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
     B6:
         Streaming.SubscribeReplayPlayer.RealTimeLiveReplayTimer.UpdateOffsetTicks(/* … */);
@@ -175,10 +177,11 @@ class SubscribeReplayPlayer.RealTimeLiveReplayTimer
 
     public void set_IsPause(bool value)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w20 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
 
-    B2:
+    B1:
+        if (w20 == 0) goto B6;
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -187,22 +190,19 @@ class SubscribeReplayPlayer.RealTimeLiveReplayTimer
         _ = System.DateTime.Ticks;
         goto B13;
 
-    B5:
-        UnresolvedCall();
-        if (w20 != 0) goto B2;
-
     B6:
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B10:
+    B16:
         _ = System.DateTime.Now;
         _ = System.DateTime.Ticks;
-        if (w8 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
 
     B12:
         Streaming.SubscribeReplayPlayer.RealTimeLiveReplayTimer.UpdateOffsetTicks(/* … */);

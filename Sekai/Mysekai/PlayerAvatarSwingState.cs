@@ -44,8 +44,11 @@ class PlayerAvatarSwingState
 
     B14:
         if (x19 == 0) goto B17;
-        if (x8 == 0) goto B17;
-        TailCall(Sekai.Mysekai.PlayerAvatarView.PlayAnimation);
+        if (x20 == 0) goto B17;
+        if (x0 == 0) goto B17;
+        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
+        if (x0 == 0) goto B17;
+        TailCall(Sekai.Avatar.AvatarBase.ChangeMotion);
 
     B17:
         UnresolvedCall();

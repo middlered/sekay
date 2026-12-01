@@ -55,12 +55,12 @@ class VirtualLiveShopCell
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
         goto B12;
 
-    B10:
+    B68:
         if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
@@ -87,13 +87,13 @@ class VirtualLiveShopCell
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B62;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B62;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if (x21 == 0) goto B62;
+        if ((w8 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
 
-    B23:
+    B71:
         UnresolvedCall();
-        if (w8 == 0) goto B47;
+        if ((w8 & (1UL << 0)) == 0) goto B47;
         if (x8 == 0) goto B62;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (w8 != 0) goto B27;
@@ -102,10 +102,10 @@ class VirtualLiveShopCell
     B27:
         TimeUtility.TimestampToDateTime(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B73;
         UnresolvedCall();
 
-    B29:
+    B73:
         _ = System.DateTime.Month;
         System.Int32.ToString(/* … */);
         if (x21 == 0) goto B62;
@@ -148,22 +148,10 @@ class VirtualLiveShopCell
         UI.CustomTextMesh.SetActive(/* … */);
         if (x0 == 0) goto B62;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 == 0) goto B49;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B49;
 
     B43:
-        if (x0 == 0) goto B62;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B62;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B62;
-        goto B55;
-
-    B47:
-        if (x0 == 0) goto B62;
-        UI.CustomTextMesh.SetActive(/* … */);
-        if (w8 != 0) goto B43;
-
-    B49:
         if (x0 == 0) goto B62;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B62;
@@ -174,8 +162,22 @@ class VirtualLiveShopCell
         if (x21 == 0) goto B62;
         CallIndirect(x9);
         if (x8 == 0) goto B62;
+        goto B81;
 
-    B55:
+    B47:
+        if (x0 == 0) goto B62;
+        UI.CustomTextMesh.SetActive(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B43;
+
+    B49:
+        if (x0 == 0) goto B62;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B62;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 == 0) goto B62;
+
+    B81:
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         System.Int32.ToString(/* … */);
         if (x20 == 0) goto B62;
@@ -196,18 +198,18 @@ class VirtualLiveShopCell
 
     B63:
         UnresolvedCall();
-        goto B64;
+        goto B83;
 
-    B64:
+    B83:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B67;
+        if (ArmCondition.NE) goto B86;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B15;
         UnresolvedCall();
 
-    B67:
+    B86:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -220,19 +222,19 @@ class VirtualLiveShopCell
 
     public bool get_IsSelected()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public bool get_IsSoldOut()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.get_activeSelf);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -243,19 +245,19 @@ class VirtualLiveShopCell
 
     public void set_IsSelected(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public void set_IsSoldOut(bool value)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

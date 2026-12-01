@@ -5,10 +5,10 @@ class Live2DHologramController
 {
     public Live2DHologramController()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
@@ -24,7 +24,7 @@ class Live2DHologramController
 
     B2:
         if (x0 == 0) goto B8;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B5:

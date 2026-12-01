@@ -5,10 +5,10 @@ class SekaiDofMixerBehaviour
 {
     public SekaiDofMixerBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.Core.Live.PostEffectMixerBehaviourBase<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericStructType>..ctor);
     }
 
@@ -19,21 +19,21 @@ class SekaiDofMixerBehaviour
 
     B2:
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B11;
-        // cmp w20, #1
         if (ArmCondition.EQ) goto B17;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B11;
         if (w20 != 0) goto B23;
         if (x19 == 0) goto B30;
         if (x9 == 0) goto B10;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B28;
         if (ArmCondition.NE) goto B8;
 
     B10:
         UnresolvedCall();
-        goto B25;
+        goto B29;
 
     B11:
         if (x19 == 0) goto B30;
@@ -41,12 +41,12 @@ class SekaiDofMixerBehaviour
 
     B14:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B24;
         if (ArmCondition.NE) goto B14;
 
     B16:
         UnresolvedCall();
-        goto B27;
+        goto B25;
 
     B17:
         if (x19 == 0) goto B30;
@@ -54,12 +54,12 @@ class SekaiDofMixerBehaviour
 
     B20:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B28;
+        if (ArmCondition.EQ) goto B26;
         if (ArmCondition.NE) goto B20;
 
     B22:
         UnresolvedCall();
-        goto B29;
+        goto B27;
 
     B23:
         return;
@@ -85,7 +85,7 @@ class SekaiDofMixerBehaviour
 
     protected override void OnSetupClip(TimelineClip[] clips)
     {
-        // Generated implementations: 4, 112 bytes total.
+        // Generated implementations: 4, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -200,7 +200,7 @@ class SekaiDofMixerBehaviour
         // cmp w20, #2
         if (ArmCondition.EQ) goto B15;
         // cmp w20, #1
-        if (ArmCondition.EQ) goto B21;
+        if (ArmCondition.EQ) goto B42;
         if (w20 != 0) goto B36;
         if (x8 == 0) goto B37;
         if (x0 == 0) goto B37;
@@ -216,6 +216,24 @@ class SekaiDofMixerBehaviour
     B14:
         goto B29;
 
+    B42:
+        if (x8 == 0) goto B37;
+        if (x0 == 0) goto B37;
+        Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
+        if (x19 == 0) goto B37;
+        if (x9 == 0) goto B49;
+
+    B47:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.NE) goto B47;
+
+    B49:
+
+    B29:
+        UnresolvedCall();
+        goto B35;
+
     B15:
         if (x19 == 0) goto B37;
         if (x9 == 0) goto B20;
@@ -228,24 +246,6 @@ class SekaiDofMixerBehaviour
     B20:
         UnresolvedCall();
         goto B31;
-
-    B21:
-        if (x8 == 0) goto B37;
-        if (x0 == 0) goto B37;
-        Timeline.Common.BlendBase<__Il2CppFullySharedGenericType>.CalcBlend(/* … */);
-        if (x19 == 0) goto B37;
-        if (x9 == 0) goto B28;
-
-    B26:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B32;
-        if (ArmCondition.NE) goto B26;
-
-    B28:
-
-    B29:
-        UnresolvedCall();
-        goto B35;
 
     B30:
 

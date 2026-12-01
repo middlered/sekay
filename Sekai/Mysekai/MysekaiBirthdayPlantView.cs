@@ -65,16 +65,16 @@ class MysekaiBirthdayPlantView
 
     public override UniTask OnPlayerActionStart(float animationSpeed)
     {
-        // Async MoveNext: 588 bytes, 32 blocks, 14 conditional branches.
+        // Async MoveNext: 580 bytes, 32 blocks, 13 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.ParticleSystem.Stop x1
-        // Generated implementations: 2, 600 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 592 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -111,10 +111,10 @@ class MysekaiBirthdayPlantView
 
     public override void Setup(MysekaiUniqueID uid, bool isRareFixture, Action<ICollisionObject> onPlayerCollisionEnterFunction, Action<ICollisionObject> onPlayerCollisionExitFunction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         Mysekai.HarvestBaseView.Setup(/* … */);
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);

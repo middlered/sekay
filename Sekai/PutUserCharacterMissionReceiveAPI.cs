@@ -63,7 +63,7 @@ class PutUserCharacterMissionReceiveAPI
 
     public override string Execute(APICore<A, B>.OnAPIEventHandler onCallBackResponse)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,8 +72,8 @@ class PutUserCharacterMissionReceiveAPI
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
+    B24:
+        if (x1 == 0) goto B9;
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();
@@ -147,7 +147,7 @@ class PutUserCharacterMissionReceiveAPI
         if (ArmCondition.NE) goto B11;
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B37;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         UnresolvedCall();
@@ -155,19 +155,19 @@ class PutUserCharacterMissionReceiveAPI
         if (x21 == 0) goto B18;
         UserDataManager.UpdateAll(/* … */);
 
-    B9:
+    B37:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Int32.ToString(/* … */);
-        if (x22 == 0) goto B16;
+        if (x21 == 0) goto B16;
         AdjustManager.TrackEvent(/* … */);
         System.Int32.ToString(/* … */);
         FirebaseAnalyticsUtility.TrackEvent(/* … */);
 
     B11:
-        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B38;
         CallIndirect(x9);
 
-    B13:
+    B38:
         return;
 
     B14:
@@ -208,10 +208,10 @@ class PutUserCharacterMissionReceiveAPI
         if (w0 == 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B32:
+    B39:
         TailCall(CP.LogUtility.LogException);
 
     B33:

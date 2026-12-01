@@ -12,7 +12,7 @@ class CustomFixtureRecordJacketBuilder
 
     public override UniTask Build(CancellationToken token)
     {
-        // Async MoveNext: 1588 bytes, 89 blocks, 28 conditional branches.
+        // Async MoveNext: 1584 bytes, 89 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.AssetBundleNames.GetMusicJacketThumbnailName x1
         // Async call: Sekai.AssetBundleNames.GetMysekaiCustomFixtureAttachName x1
@@ -28,11 +28,11 @@ class CustomFixtureRecordJacketBuilder
         // Async call: UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Renderer.get_materials x1
         // Async call: UnityEngine.Renderer.set_materials x1
-        // Generated implementations: 2, 1600 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1596 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

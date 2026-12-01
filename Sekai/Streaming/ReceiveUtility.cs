@@ -5,11 +5,11 @@ class ReceiveUtility
 {
     static ReceiveUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
@@ -26,11 +26,12 @@ class ReceiveUtility
 
     B4:
         System.Threading.Monitor.Enter(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B6:
-        if (w8 == 0) goto B8;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
 
     B7:
         System.Threading.Monitor.Exit(/* … */);
@@ -45,7 +46,8 @@ class ReceiveUtility
         if (ArmCondition.NE) goto B14;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B7;
         goto B8;
 
     B14:
@@ -65,12 +67,13 @@ class ReceiveUtility
 
     B4:
         System.Threading.Monitor.Enter(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B6:
+    B16:
         _ = UnityEngine.Time.realtimeSinceStartup;
-        if (w8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
 
     B7:
         System.Threading.Monitor.Exit(/* … */);
@@ -88,7 +91,8 @@ class ReceiveUtility
         if (ArmCondition.NE) goto B15;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B7;
         goto B8;
 
     B15:
@@ -113,22 +117,24 @@ class ReceiveUtility
         // fcmp s8, s0
         if (ArmCondition.GE) goto B9;
 
-    B6:
-        if (w8 != 0) goto B12;
+    B23:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B12;
         goto B13;
 
     B8:
         UnresolvedCall();
         // fcmp s8, s0
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B23;
 
     B9:
-        if (w9 != 0) goto B11;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B11:
+    B24:
         _ = UnityEngine.Time.realtimeSinceStartup;
-        if (w8 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
 
     B12:
         System.Threading.Monitor.Exit(/* … */);
@@ -148,7 +154,8 @@ class ReceiveUtility
         if (ArmCondition.NE) goto B22;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B12;
         goto B13;
 
     B22:
@@ -170,14 +177,15 @@ class ReceiveUtility
         System.Threading.Monitor.Enter(/* … */);
         if (w8 == 0) goto B10;
         // cmp x9, x19
-        if (ArmCondition.GE) goto B11;
+        if (ArmCondition.GE) goto B22;
 
     B6:
-        if (w9 != 0) goto B8;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B8:
-        if (w8 != 0) goto B12;
+    B21:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B12;
         goto B13;
 
     B10:
@@ -185,8 +193,9 @@ class ReceiveUtility
         // cmp x9, x19
         if (ArmCondition.LT) goto B6;
 
-    B11:
-        if (w8 == 0) goto B13;
+    B22:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
 
     B12:
         System.Threading.Monitor.Exit(/* … */);
@@ -204,7 +213,8 @@ class ReceiveUtility
         if (ArmCondition.NE) goto B20;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B12;
         goto B13;
 
     B20:
@@ -229,13 +239,14 @@ class ReceiveUtility
         UnresolvedCall();
 
     B6:
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B8:
+    B20:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         Streaming.RealTimeLiveTimeManager.TicksToSecond(/* … */);
-        if (w8 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
 
     B9:
         System.Threading.Monitor.Exit(/* … */);
@@ -255,7 +266,8 @@ class ReceiveUtility
         if (ArmCondition.NE) goto B19;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B9;
         goto B10;
 
     B19:
@@ -276,11 +288,12 @@ class ReceiveUtility
     B4:
         Streaming.ReceiveUtility.UpdateAverage(/* … */);
         System.Threading.Monitor.Enter(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B6:
-        if (w8 == 0) goto B8;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
 
     B7:
         System.Threading.Monitor.Exit(/* … */);
@@ -295,7 +308,8 @@ class ReceiveUtility
         if (ArmCondition.NE) goto B14;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B7;
         goto B8;
 
     B14:
@@ -315,11 +329,12 @@ class ReceiveUtility
 
     B4:
         System.Threading.Monitor.Enter(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B6:
-        if (w8 == 0) goto B8;
+    B15:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
 
     B7:
         System.Threading.Monitor.Exit(/* … */);
@@ -334,7 +349,8 @@ class ReceiveUtility
         if (ArmCondition.NE) goto B14;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B7;
         goto B8;
 
     B14:

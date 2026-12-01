@@ -43,36 +43,28 @@ class CommandAnimator
 
     private IEnumerator AutoStop(float time)
     {
-        // Generated implementations: 6, 424 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 428 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<CommandAnimator.<AutoStop>d__30>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     private IEnumerator AutoStopCurrent()
     {
-        // Generated implementations: 6, 600 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 604 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<CommandAnimator.<AutoStopCurrent>d__29>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     protected virtual void Awake()
@@ -122,15 +114,19 @@ class CommandAnimator
 
     protected virtual void DestroyMySelf()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
-        if (w8 == 0) goto B4;
+        if (w9 == 0) goto B9;
+
+    B7:
         TailCall(UnityEngine.Object.Destroy);
 
-    B4:
+    B8:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B7;
+
+    B9:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
     }
@@ -160,12 +156,12 @@ class CommandAnimator
     B7:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
         goto B13;
 
-    B11:
+    B28:
         if ((w9 & (1UL << 0)) != 0) goto B13;
 
     B12:
@@ -389,7 +385,8 @@ class CommandAnimator
 
     public virtual void OnEnable()
     {
-        if (w8 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
         TailJumpIndirect(x2);
 
     B2:
@@ -497,11 +494,11 @@ class CommandAnimator
 
     public void OnPlayColorFader(string objectPath)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B13;
         UnityEngine.Transform.Find(/* … */);
@@ -651,11 +648,11 @@ class CommandAnimator
 
     public void OnPlayParticle(string objectPath)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B13;
         UnityEngine.Transform.Find(/* … */);
@@ -782,11 +779,11 @@ class CommandAnimator
 
     public void OnPlayTweener(string objectPath)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B14;
         UnityEngine.Transform.Find(/* … */);
@@ -799,8 +796,7 @@ class CommandAnimator
         if (x19 == 0) goto B15;
         UnityEngine.Component.GetComponents<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B12;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
+        // cmp w8, #1
         if (ArmCondition.LT) goto B12;
 
     B10:
@@ -864,11 +860,11 @@ class CommandAnimator
 
     public void OnPlayTweenerReverse(string objectPath)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B14;
         UnityEngine.Transform.Find(/* … */);
@@ -881,8 +877,7 @@ class CommandAnimator
         if (x19 == 0) goto B15;
         UnityEngine.Component.GetComponents<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B12;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
+        // cmp w8, #1
         if (ArmCondition.LT) goto B12;
 
     B10:
@@ -954,11 +949,11 @@ class CommandAnimator
 
     public void OnStopAndResetColorFader(string objectPath)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B37:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B13;
         UnityEngine.Transform.Find(/* … */);
@@ -1036,11 +1031,11 @@ class CommandAnimator
 
     public void OnStopAnimator(string objectPath)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B13;
         UnityEngine.Transform.Find(/* … */);
@@ -1115,11 +1110,11 @@ class CommandAnimator
 
     public void OnStopColorFader(string objectPath)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B13;
         UnityEngine.Transform.Find(/* … */);
@@ -1268,11 +1263,11 @@ class CommandAnimator
 
     public void OnStopParticle(string objectPath)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B13;
         UnityEngine.Transform.Find(/* … */);
@@ -1347,11 +1342,11 @@ class CommandAnimator
 
     public void OnStopUITweener(string objectPath)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B14;
         UnityEngine.Transform.Find(/* … */);
@@ -1364,8 +1359,7 @@ class CommandAnimator
         if (x19 == 0) goto B15;
         UnityEngine.Component.GetComponents<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B12;
-        // cmp x8, #0
-        // ccmp w8, #1, #8, ne
+        // cmp w8, #1
         if (ArmCondition.LT) goto B12;
 
     B10:
@@ -1516,40 +1510,32 @@ class CommandAnimator
 
     protected void SetupAutoStop()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B4;
-
-    B3:
-        return;
-
-    B4:
+    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B3;
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B13;
         UnityEngine.Animator.GetCurrentAnimatorStateInfo(/* … */);
         _ = UnityEngine.AnimatorStateInfo.length;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B10:
+    B29:
         UnresolvedCall();
-        CallConstructor<CommandAnimator.<AutoStopCurrent>d__29>(/* … */);
-        if (x20 == 0) goto B13;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
-        goto B3;
 
-    B12:
-        UnresolvedCall();
-        goto B26;
+    B3:
+        return;
 
     B13:
         UnresolvedCall();
@@ -1682,15 +1668,14 @@ class CommandAnimator
         _ = UnityEngine.AnimationClip.length;
 
     B35:
-        if ((w8 & (1UL << 0)) != 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B81;
 
     B36:
         UnresolvedCall();
 
-    B37:
+    B81:
         UnresolvedCall();
-        CallConstructor<CommandAnimator.<WaitAllStop>d__34>(/* … */);
-        if (x20 == 0) goto B41;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         return;
@@ -1702,9 +1687,6 @@ class CommandAnimator
     B40:
         UnresolvedCall();
         goto B79;
-
-    B41:
-        UnresolvedCall();
 
     B42:
         UnresolvedCall();
@@ -1772,7 +1754,7 @@ class CommandAnimator
     B76:
         CP.LogUtility.LogException(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B36;
-        goto B37;
+        goto B81;
 
     B78:
         UnresolvedCall();
@@ -1788,19 +1770,15 @@ class CommandAnimator
 
     private IEnumerator WaitAllStop()
     {
-        // Generated implementations: 6, 524 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 520 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<CommandAnimator.<WaitAllStop>d__34>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public CommandAnimator.State get_CurrentState()

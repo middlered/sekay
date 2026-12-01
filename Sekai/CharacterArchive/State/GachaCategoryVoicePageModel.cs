@@ -96,31 +96,29 @@ class GachaCategoryVoicePageModel
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B65;
+        if (x20 == 0) goto B85;
         UnresolvedCall();
-        if (x19 == 0) goto B65;
+        if (x19 == 0) goto B85;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B65;
+        if (x20 == 0) goto B85;
         UnresolvedCall();
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B65;
+        if (x20 == 0) goto B85;
         UnresolvedCall();
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
+        if (w9 == 0) goto B83;
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
+        if (w9 == 0) goto B84;
 
-    B10:
+    B80:
         System.Enum.GetValues(/* … */);
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B85;
+
+    B11:
         System.Array.GetEnumerator(/* … */);
         if (x0 == 0) goto B60;
         goto B16;
@@ -218,21 +216,34 @@ class GachaCategoryVoicePageModel
     B50:
         UnresolvedCall();
         if (x0 == 0) goto B58;
-        if (x9 == 0) goto B55;
+        if (x9 == 0) goto B82;
 
     B53:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B56;
         if (ArmCondition.NE) goto B53;
 
-    B55:
+    B82:
         UnresolvedCall();
-        goto B57;
+        goto B86;
+
+    B83:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B80;
+
+    B84:
+        UnresolvedCall();
+        System.Enum.GetValues(/* … */);
+        if (x0 != 0) goto B11;
+
+    B85:
+        UnresolvedCall();
 
     B56:
 
-    B57:
-        CallIndirect(x8);
+    B86:
+        CallIndirect(x9);
 
     B58:
         if (x20 != 0) goto B66;
@@ -255,28 +266,25 @@ class GachaCategoryVoicePageModel
 
     B64:
 
-    B65:
-        UnresolvedCall();
-
     B66:
         UnresolvedCall();
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
+        goto B87;
+        goto B87;
+        goto B87;
+        goto B87;
+        goto B87;
+        goto B87;
+        goto B87;
+        goto B87;
 
-    B74:
+    B87:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B77;
+        if (ArmCondition.NE) goto B89;
         UnresolvedCall();
         UnresolvedCall();
         goto B50;
 
-    B77:
+    B89:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -395,34 +403,36 @@ class GachaCategoryVoicePageModel
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         WordingManager.Get(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B75;
         UnresolvedCall();
 
-    B7:
+    B75:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B77;
         UnresolvedCall();
 
-    B9:
+    B77:
         System.Enum.GetValues(/* … */);
         System.Linq.Enumerable.Cast<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B59;
-        if (x9 == 0) goto B14;
+        if (x9 == 0) goto B79;
 
     B12:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B81;
         if (ArmCondition.NE) goto B12;
 
-    B14:
+    B79:
         UnresolvedCall();
-        goto B16;
+        CallIndirect(x9);
+        if (x0 != 0) goto B17;
+        goto B56;
 
-    B15:
-
-    B16:
-        CallIndirect(x8);
+    B81:
+        CallIndirect(x9);
         if (x0 == 0) goto B56;
+
+    B17:
         goto B21;
 
     B18:
@@ -536,24 +546,24 @@ class GachaCategoryVoicePageModel
 
     B60:
         UnresolvedCall();
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
-        goto B68;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
 
-    B68:
+    B82:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B72;
+        if (ArmCondition.NE) goto B84;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B47;
         goto B54;
 
-    B72:
+    B84:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -615,14 +625,14 @@ class GachaCategoryVoicePageModel
 
     private VoicePageGachaCellViewData CreateViewData(MasterCharacterArchiveVoiceModel voiceModel, MasterCard masterCard, VoicePageGachaCellViewData.DisplayStatusType displayStatus)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B17;
+    B20:
+        if (x1 == 0) goto B17;
         // cmp w8, #7
         if (ArmCondition.NE) goto B5;
         TailCall(Sekai.CharacterArchive.State.GachaCategoryVoicePageModel.CreateCollectCardViewData);
@@ -669,7 +679,7 @@ class GachaCategoryVoicePageModel
 
     private IReadOnlyList<VoicePageGachaCellViewData> CreateViewDataList(IReadOnlyList<MasterCharacterArchiveVoiceModel> voiceModels)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -701,17 +711,19 @@ class GachaCategoryVoicePageModel
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B16;
 
-    B7:
-        if (x9 == 0) goto B11;
+    B93:
+        if (x9 == 0) goto B94;
 
     B9:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B96;
         if (ArmCondition.NE) goto B9;
 
-    B11:
+    B94:
         UnresolvedCall();
-        goto B18;
+        CallIndirect(x9);
+        if (x0 != 0) goto B19;
+        goto B59;
 
     B12:
         UnresolvedCall();
@@ -726,16 +738,16 @@ class GachaCategoryVoicePageModel
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B7;
+        if (x0 != 0) goto B93;
 
     B16:
         UnresolvedCall();
 
-    B17:
-
-    B18:
-        CallIndirect(x8);
+    B96:
+        CallIndirect(x9);
         if (x0 == 0) goto B59;
+
+    B19:
         goto B21;
 
     B20:
@@ -866,36 +878,36 @@ class GachaCategoryVoicePageModel
 
     B68:
         UnresolvedCall();
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
-        goto B88;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
+        goto B97;
 
-    B88:
+    B97:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B92;
+        if (ArmCondition.NE) goto B99;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B50;
         goto B57;
 
-    B92:
+    B99:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -918,27 +930,23 @@ class GachaCategoryVoicePageModel
 
     B7:
         UnresolvedCall();
-        goto B9;
+        goto B17;
 
     B8:
 
-    B9:
+    B17:
         CallIndirect(x8);
-        if (w8 == 0) goto B12;
-        if (w8 != 0) goto B15;
-        goto B13;
-
-    B12:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
-
-    B13:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B15:
-        // fcmp s1, s0
+    B10:
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        // fcmp s0, s1
         // cmp w8, #0
         TailCall(System.Math.Max);
 
@@ -1429,7 +1437,7 @@ class GachaCategoryVoicePageModel
 
     private IReadOnlyList<VoicePageGachaCellViewData> SortRarity(IReadOnlyList<VoicePageGachaCellViewData> viewDataList, GachaCategorySortFilterData.OrderBy orderBy)
     {
-        // Generated implementations: 4, 128 bytes total.
+        // Generated implementations: 4, 120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1530,27 +1538,23 @@ class GachaCategoryVoicePageModel
     public void SwitchVoicePlayType()
     {
         // cmp w8, #0
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Extensions.ApplicationLocalSettingsExtensions.SaveToStorage);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private bool TryConvertSortTypeIndexToEnum(int selectedIndex, out GachaCategorySortFilterData.SortType convertedSortType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
+    B13:
         System.Type.GetTypeFromHandle(/* … */);
-        if (w8 == 0) goto B8;
+        if (w9 == 0) goto B17;
+
+    B14:
         System.Enum.GetValues(/* … */);
         if ((w20 & (1UL << 31)) != 0) goto B9;
 
@@ -1560,7 +1564,18 @@ class GachaCategoryVoicePageModel
         // cmp w0, w20
         return Result();
 
-    B8:
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B13;
+
+    B16:
+        UnresolvedCall();
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B14;
+
+    B17:
         UnresolvedCall();
         System.Enum.GetValues(/* … */);
         if ((w20 & (1UL << 31)) == 0) goto B6;

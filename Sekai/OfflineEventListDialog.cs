@@ -113,18 +113,18 @@ class OfflineEventListDialog
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B59;
         _ = UIPartsOfflineEventListCell.DataIndex;
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
 
-    B32:
+    B80:
         UnresolvedCall();
-        if (w8 == 0) goto B11;
-        if ((w9 & (1UL << 0)) != 0) goto B36;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B37;
         goto B38;
 
-    B36:
+    B81:
         if ((w9 & (1UL << 0)) != 0) goto B38;
 
     B37:
@@ -203,26 +203,26 @@ class OfflineEventListDialog
 
     B65:
         UnresolvedCall();
-        goto B75;
-        goto B75;
-        goto B75;
-        goto B75;
-        goto B75;
-        goto B75;
-        goto B75;
-        goto B75;
-        goto B75;
-        goto B75;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
 
-    B75:
+    B82:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B79;
+        if (ArmCondition.NE) goto B84;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B40;
         goto B47;
 
-    B79:
+    B84:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

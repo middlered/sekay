@@ -5,34 +5,34 @@ class SiteEditCustomFixtureOrnamentPhotoList
 {
     public SiteEditCustomFixtureOrnamentPhotoList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public override void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         Mysekai.EventDispatcher.Remove(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -54,10 +54,10 @@ class SiteEditCustomFixtureOrnamentPhotoList
 
     private long GetSortTypeGetOrderValue(UserMysekaiPhoto sort)
     {
-        if (x1 == 0) goto B2;
+        if (x1 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -73,18 +73,18 @@ class SiteEditCustomFixtureOrnamentPhotoList
 
     public void Initialize(Action<UserMysekaiPhoto, int> onSelectCell)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B5;
+        if (x22 == 0) goto B5;
         Mysekai.EventDispatcher.Register(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -129,7 +129,12 @@ class SiteEditCustomFixtureOrnamentPhotoList
     B2:
         if (x21 == 0) goto B10;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B10;
+        if (ArmCondition.HS) goto B4;
+
+    B10:
+        return;
+
+    B4:
         if ((w19 & (1UL << 31)) != 0) goto B10;
         // cmp x9, x8
         if (ArmCondition.NE) goto B10;
@@ -140,8 +145,6 @@ class SiteEditCustomFixtureOrnamentPhotoList
         Mysekai.ContentList.SiteEditCustomFixtureOrnamentPhotoList.SetupCell(/* … */);
         if (x8 == 0) goto B10;
         CallIndirect(x9);
-
-    B10:
         return;
 
     B11:
@@ -155,10 +158,10 @@ class SiteEditCustomFixtureOrnamentPhotoList
 
     private void OnSelectPhoto(UserMysekaiPhoto userMysekaiPhoto, int index)
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
 
-    B2:
+    B5:
         return;
     }
 
@@ -275,7 +278,7 @@ class SiteEditCustomFixtureOrnamentPhotoList
         if (x20 == 0) goto B21;
         if (x0 == 0) goto B21;
         UI.ListView.CreateViewItem(/* … */);
-        if (w8 != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
     B19:
@@ -316,12 +319,12 @@ class SiteEditCustomFixtureOrnamentPhotoList
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
-    B9:
+    B43:
         if ((w9 & (1UL << 0)) != 0) goto B11;
 
     B10:
@@ -347,14 +350,8 @@ class SiteEditCustomFixtureOrnamentPhotoList
         if (x20 == 0) goto B25;
         if (x0 == 0) goto B25;
         Mysekai.FixtureSiteLayoutedManager.IsPlaceableCustomPhoto(/* … */);
-        if ((w21 & (1UL << 0)) == 0) goto B22;
-        if ((w0 & (1UL << 0)) == 0) goto B23;
-        goto B24;
-
-    B22:
-        if (w0 == 0) goto B24;
-
-    B23:
+        // cmp w21, w0
+        if (ArmCondition.EQ) goto B24;
         CallIndirect(x9);
 
     B24:

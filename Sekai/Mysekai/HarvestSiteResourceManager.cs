@@ -59,7 +59,7 @@ class HarvestSiteResourceManager
 
     public UniTask Preload(CancellationToken ct)
     {
-        // Async MoveNext: 1624 bytes, 109 blocks, 45 conditional branches.
+        // Async MoveNext: 1568 bytes, 106 blocks, 42 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x2
@@ -67,11 +67,11 @@ class HarvestSiteResourceManager
         // Async call: Sekai.Mysekai.HarvestSiteResource.Load x2
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
-        // Generated implementations: 2, 1636 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1580 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -82,16 +82,16 @@ class HarvestSiteResourceManager
 
     public UniTask TryLoad(int siteId, CancellationToken ct)
     {
-        // Async MoveNext: 1144 bytes, 69 blocks, 30 conditional branches.
+        // Async MoveNext: 1108 bytes, 66 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.HarvestSiteResource..ctor x1
         // Async call: Sekai.Mysekai.HarvestSiteResource.Load x1
         // Async call: Sekai.Mysekai.HarvestSiteResourceManager.IsLoad x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add x1
-        // Generated implementations: 2, 1156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1120 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

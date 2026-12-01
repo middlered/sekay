@@ -23,7 +23,7 @@ class GachaRateContent
 
     private void CreateCells()
     {
-        // Generated implementations: 2, 236 bytes total.
+        // Generated implementations: 2, 232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -52,43 +52,43 @@ class GachaRateContent
         _ = MasterGachaModel.GachaFreebieGroupId;
         if (x20 == 0) goto B26;
         MasterDataManager.GetMasterGachaFreebieGroups(/* … */);
-        if (w8 == 0) goto B10;
-        if (x21 != 0) goto B14;
-        goto B11;
+        if (w9 == 0) goto B29;
+        if (x1 != 0) goto B33;
+        goto B30;
 
-    B10:
+    B29:
         UnresolvedCall();
-        if (x21 != 0) goto B14;
+        if (x1 != 0) goto B33;
 
-    B11:
-        if (w9 != 0) goto B13;
+    B30:
+        if (w10 != 0) goto B32;
         UnresolvedCall();
 
-    B13:
+    B32:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B33:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B17;
-        if (x21 != 0) goto B21;
-        goto B18;
+        if (w8 == 0) goto B36;
+        if (x1 != 0) goto B39;
+        goto B37;
 
-    B17:
+    B36:
         UnresolvedCall();
-        if (x21 != 0) goto B21;
+        if (x1 != 0) goto B39;
 
-    B18:
-        if (w9 != 0) goto B20;
+    B37:
+        if (w9 != 0) goto B38;
         UnresolvedCall();
 
-    B20:
+    B38:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B39:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B26;

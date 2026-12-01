@@ -5,11 +5,11 @@ class SpecialSeasonUtility
 {
     static SpecialSeasonUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<AprilFoolCache>(/* … */);
         TailCall(Unresolved);
@@ -83,7 +83,7 @@ class SpecialSeasonUtility
 
     public static MasterSpecialSeason GetCurrentSpecialSeason()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -101,7 +101,7 @@ class SpecialSeasonUtility
         if (x0 == 0) goto B18;
         MasterDataManager.GetMasterSpecialSeasons(/* … */);
         if (x0 == 0) goto B51;
-        if (w8 == 0) goto B13;
+        if (w8 == 0) goto B71;
         TimeUtility.GetCurrentTimestamp(/* … */);
         if (w8 == 0) goto B14;
 
@@ -112,19 +112,21 @@ class SpecialSeasonUtility
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B18;
 
-    B8:
-        if (x9 == 0) goto B12;
+    B68:
+        if (x9 == 0) goto B69;
 
     B10:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B72;
         if (ArmCondition.NE) goto B10;
 
-    B12:
+    B69:
         UnresolvedCall();
-        goto B20;
+        CallIndirect(x9);
+        if (x0 != 0) goto B73;
+        goto B52;
 
-    B13:
+    B71:
         UnresolvedCall();
         TimeUtility.GetCurrentTimestamp(/* … */);
         if (w8 != 0) goto B6;
@@ -142,18 +144,22 @@ class SpecialSeasonUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B8;
+        if (x0 != 0) goto B68;
 
     B18:
         UnresolvedCall();
 
-    B19:
+    B72:
+        CallIndirect(x9);
+        if (x0 == 0) goto B52;
 
-    B20:
-        CallIndirect(x8);
+    B73:
+        goto B22;
 
     B21:
         if (x20 == 0) goto B52;
+
+    B22:
         if (x9 == 0) goto B26;
 
     B24:
@@ -170,7 +176,7 @@ class SpecialSeasonUtility
     B28:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B42;
-        if (x20 == 0) goto B53;
+        if (x20 == 0) goto B54;
         if (x9 == 0) goto B34;
 
     B32:
@@ -186,13 +192,26 @@ class SpecialSeasonUtility
 
     B36:
         CallIndirect(x8);
-        if (x0 == 0) goto B54;
-        if (w8 != 0) goto B39;
+        if (x0 == 0) goto B53;
+        if (w8 != 0) goto B74;
         UnresolvedCall();
 
-    B39:
-        TimeUtility.IsWithinTime(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B21;
+    B74:
+        System.Int64.Equals(/* … */);
+        if (w0 == 0) goto B78;
+        System.Int64.Equals(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B21;
+        // cmp x8, x19
+        if (ArmCondition.GT) goto B21;
+        goto B40;
+
+    B78:
+        // cmp x24, x19
+        if (ArmCondition.GT) goto B21;
+        // cmp x8, x19
+        if (ArmCondition.LE) goto B21;
+
+    B40:
         if (x21 != 0) goto B43;
         goto B50;
 
@@ -301,10 +320,10 @@ class SpecialSeasonUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
         MasterDataManager.GetMasterMusicAll(/* … */);
-        if (w8 == 0) goto B5;
+        if (w9 == 0) goto B9;
         TailCall(Sekai.SpecialSeasonUtility.GetCurrentSpecialSeasonMusicVocal);
 
-    B5:
+    B9:
         UnresolvedCall();
         TailCall(Sekai.SpecialSeasonUtility.GetCurrentSpecialSeasonMusicVocal);
 
@@ -351,7 +370,7 @@ class SpecialSeasonUtility
         if (x0 == 0) goto B16;
         MasterDataManager.GetMasterSpecialSeasons(/* … */);
         if (x0 == 0) goto B18;
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B29;
         TimeUtility.GetCurrentTimestamp(/* … */);
         // cmp w8, #1
         if (ArmCondition.LT) goto B18;
@@ -362,21 +381,33 @@ class SpecialSeasonUtility
     B7:
         UnresolvedCall();
 
-    B8:
-        // cmp w26, w8
-        if (ArmCondition.GE) goto B19;
+    B22:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B30;
 
     B9:
         if (x22 == 0) goto B16;
-        if (w8 == 0) goto B13;
-        TimeUtility.IsWithinTime(/* … */);
-        if (w0 == 0) goto B8;
+        if (w8 == 0) goto B26;
+        System.Int64.Equals(/* … */);
+        if (w0 == 0) goto B27;
+
+    B24:
+        System.Int64.Equals(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B22;
+        // cmp x8, x20
+        if (ArmCondition.GT) goto B22;
         goto B14;
 
-    B13:
+    B26:
         UnresolvedCall();
-        TimeUtility.IsWithinTime(/* … */);
-        if (w0 == 0) goto B8;
+        System.Int64.Equals(/* … */);
+        if (w0 != 0) goto B24;
+
+    B27:
+        // cmp x26, x20
+        if (ArmCondition.GT) goto B22;
+        // cmp x8, x20
+        if (ArmCondition.LE) goto B22;
 
     B14:
         if (x21 != 0) goto B7;
@@ -387,7 +418,7 @@ class SpecialSeasonUtility
     B16:
         UnresolvedCall();
 
-    B17:
+    B29:
         UnresolvedCall();
         TimeUtility.GetCurrentTimestamp(/* … */);
         // cmp w8, #1
@@ -395,7 +426,7 @@ class SpecialSeasonUtility
 
     B18:
 
-    B19:
+    B30:
         return Result();
     }
 
@@ -498,7 +529,6 @@ class SpecialSeasonUtility
     B6:
         if (x0 == 0) goto B8;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        // cmp w8, #0
         return Result();
 
     B8:

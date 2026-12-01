@@ -206,7 +206,7 @@ class TeamResultController
 
     public void PlayAnimation()
     {
-        // Generated implementations: 8, 1416 bytes total.
+        // Generated implementations: 8, 1412 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -251,16 +251,6 @@ class TeamResultController
         if (x0 != 0) goto B15;
         goto B50;
 
-    B9:
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-        DG.Tweening.DOTween.Sequence(/* … */);
-        if (w8 == 0) goto B21;
-        if (x23 != 0) goto B25;
-        goto B22;
-
     B14:
         if (x0 == 0) goto B50;
 
@@ -282,6 +272,16 @@ class TeamResultController
         if (x0 == 0) goto B50;
         SoundManager.PlaySE(/* … */);
         goto B49;
+
+    B9:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        DG.Tweening.DOTween.Sequence(/* … */);
+        if (w8 == 0) goto B21;
+        if (x23 != 0) goto B25;
+        goto B22;
 
     B21:
         UnresolvedCall();
@@ -392,7 +392,7 @@ class TeamResultController
 
     public void Setup(MasterEvent eventData)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -465,7 +465,7 @@ class TeamResultController
         if (x0 == 0) goto B37;
         _ = CheerfulCarnival.MasterCheerfulCarnivalResultReward.TermType;
         // cmp w0, #1
-        if (ArmCondition.EQ) goto B31;
+        if (ArmCondition.EQ) goto B39;
         if (w0 != 0) goto B37;
         if (w8 != 0) goto B29;
         UnresolvedCall();
@@ -475,11 +475,11 @@ class TeamResultController
         if (x8 == 0) goto B38;
         goto B35;
 
-    B31:
-        if (w8 != 0) goto B33;
+    B39:
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
-    B33:
+    B41:
         TimeUtility.TimestampToDateString(/* … */);
         if (x8 == 0) goto B38;
 
@@ -509,15 +509,16 @@ class TeamResultController
     public MasterCheerfulCarnivalResultReward get_NewestResultRewardData()
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 == 0) goto B10;
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -542,19 +543,19 @@ class TeamResultController
 
     public Button.ButtonClickedEvent get_OnSelectedScreenButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public Button.ButtonClickedEvent get_OnSelectedSkipButton()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B5;
         return Result();
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

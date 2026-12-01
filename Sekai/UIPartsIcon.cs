@@ -16,20 +16,19 @@ class UIPartsIcon
     B2:
         if (x0 == 0) goto B7;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B10;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B10;
         Extensions.RectTransformExtensions.InitializeAnchor(/* … */);
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x0 == 0) goto B7;
         _ = TMPro.TMP_Text.rectTransform;
         TailCall(Sekai.Extensions.RectTransformExtensions.InitializeAnchor);
 
-    B7:
-        UnresolvedCall();
-
-    B8:
+    B10:
         Extensions.RectTransformExtensions.InitializeAnchor(/* … */);
+
+    B7:
         UnresolvedCall();
     }
 
@@ -122,10 +121,10 @@ class UIPartsIcon
     B6:
         if (x0 == 0) goto B11;
         _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B9;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
         UnityEngine.Object.Destroy(/* … */);
 
     B10:
@@ -139,11 +138,11 @@ class UIPartsIcon
 
     public void Setup(UserResource userResource, UIPartsIcon.IconSetting.Setting setting)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UIPartsIcon.Setup(/* … */);
         if (x0 == 0) goto B9;
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
@@ -168,12 +167,12 @@ class UIPartsIcon
 
     public void Setup(UserResource userResource, string param)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UIPartsIcon.Setup(/* … */);
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B4;
@@ -193,10 +192,10 @@ class UIPartsIcon
 
     public void Setup(UserResource userResource, string param, UIPartsIcon.IconSetting.Setting setting)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         UIPartsIcon.Setup(/* … */);
         if (x0 == 0) goto B10;
         UIPartsThumbnail.set_VisibleInnerText(/* … */);

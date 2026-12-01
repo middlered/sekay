@@ -176,7 +176,7 @@ class DifficultySelect
         // cmp w23, w20
         CallIndirect(x9);
         DifficultySelectButtonBase.SetupView(/* … */);
-        // cmp w26, w8
+        // cmp w27, w8
         if (ArmCondition.LT) goto B7;
         goto B13;
 

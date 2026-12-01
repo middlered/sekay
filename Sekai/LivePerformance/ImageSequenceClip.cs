@@ -53,19 +53,19 @@ class ImageSequenceClip
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
 
-    B5:
+    B15:
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B7;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B7:
+    B17:
         UnityEngine.Debug.LogWarning(/* … */);
         return Result();
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B15;
 
     B9:
         if (x20 == 0) goto B14;
@@ -116,18 +116,18 @@ class ImageSequenceClip
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B8;
 
-    B4:
-        if (w8 != 0) goto B6;
+    B11:
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B6:
+    B12:
         UnityEngine.Debug.LogError(/* … */);
         return Result();
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B4;
+        if (w0 != 0) goto B11;
 
     B8:
         if (x19 == 0) goto B10;
@@ -147,18 +147,18 @@ class ImageSequenceClip
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B28;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B8:
+    B27:
         if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
@@ -177,24 +177,24 @@ class ImageSequenceClip
     B13:
         UnresolvedCall();
 
-    B14:
-        if (w8 == 0) goto B17;
+    B28:
+        if (w9 == 0) goto B30;
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
+        if ((w0 & (1UL << 0)) != 0) goto B31;
 
     B16:
         return;
 
-    B17:
+    B30:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
 
-    B18:
-        if (w8 != 0) goto B20;
+    B31:
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B20:
+    B33:
         UnityEngine.Object.DestroyImmediate(/* … */);
         return;
 
@@ -220,10 +220,10 @@ class ImageSequenceClip
 
     public void SetTexture(Texture2D texture)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.Material.set_mainTexture);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -250,7 +250,7 @@ class ImageSequenceClip
         if (ArmCondition.LT) goto B23;
         goto B6;
 
-    B5:
+    B26:
         // cmp w10, w8
         if (ArmCondition.GE) goto B23;
 
@@ -258,7 +258,7 @@ class ImageSequenceClip
         if (x22 == 0) goto B24;
         if (x23 == 0) goto B24;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B5;
+        if (ArmCondition.LT) goto B26;
 
     B10:
         if ((w8 & (1UL << 0)) != 0) goto B12;
@@ -294,7 +294,7 @@ class ImageSequenceClip
         UnresolvedCall();
         // cmp x24, x8
         if (ArmCondition.LT) goto B10;
-        goto B5;
+        goto B26;
 
     B23:
         return;

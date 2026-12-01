@@ -5,11 +5,11 @@ class RealTimeLiveTimeManager
 {
     static RealTimeLiveTimeManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
@@ -29,10 +29,10 @@ class RealTimeLiveTimeManager
     public static float get_ElapsedSeconds()
     {
         if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B17;
 
-    B2:
-        if (w8 == 0) goto B12;
+    B16:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B3:
         if (w8 == 0) goto B13;
@@ -55,11 +55,11 @@ class RealTimeLiveTimeManager
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B16;
 
-    B11:
+    B17:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B12:
         UnresolvedCall();
@@ -79,10 +79,10 @@ class RealTimeLiveTimeManager
     public static long get_ElapsedTicks()
     {
         if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B18;
 
-    B2:
-        if (w8 == 0) goto B12;
+    B17:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B3:
         if (w8 == 0) goto B13;
@@ -105,11 +105,11 @@ class RealTimeLiveTimeManager
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B17;
 
-    B11:
+    B18:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B12:
         UnresolvedCall();
@@ -133,10 +133,10 @@ class RealTimeLiveTimeManager
     public static bool get_IsPause()
     {
         if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B17;
 
-    B2:
-        if (w8 == 0) goto B12;
+    B16:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B3:
         if (w8 == 0) goto B13;
@@ -159,11 +159,11 @@ class RealTimeLiveTimeManager
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B16;
 
-    B11:
+    B17:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B12:
         UnresolvedCall();
@@ -197,10 +197,10 @@ class RealTimeLiveTimeManager
     public static long get_Ticks()
     {
         if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B17;
 
-    B2:
-        if (w8 == 0) goto B12;
+    B16:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B3:
         if (w8 == 0) goto B13;
@@ -223,11 +223,11 @@ class RealTimeLiveTimeManager
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B16;
 
-    B11:
+    B17:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
 
     B12:
         UnresolvedCall();
@@ -267,10 +267,10 @@ class RealTimeLiveTimeManager
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         TailCall(Unresolved);
     }
 

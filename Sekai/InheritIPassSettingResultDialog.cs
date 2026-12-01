@@ -56,10 +56,10 @@ class InheritIPassSettingResultDialog
         if (ArmCondition.LS) goto B20;
         UnresolvedCall();
         System.String.Concat(/* … */);
-        if (w8 != 0) goto B16;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B16:
+    B24:
         UnityEngine.GUIUtility.set_systemCopyBuffer(/* … */);
         WordingManager.Get(/* … */);
         if (w8 != 0) goto B18;

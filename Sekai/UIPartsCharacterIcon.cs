@@ -5,10 +5,10 @@ class UIPartsCharacterIcon
 {
     public UIPartsCharacterIcon()
     {
-        if (w8 != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         TailCall(Sekai.UI.ListViewItem..ctor);
     }
 
@@ -125,22 +125,22 @@ class UIPartsCharacterIcon
 
     private void SetAssetBundleIcon()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
+        if (w9 == 0) goto B26;
 
-    B2:
+    B24:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
     B3:
         return;
 
-    B4:
+    B25:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w9 != 0) goto B24;
 
-    B5:
+    B26:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
@@ -192,10 +192,10 @@ class UIPartsCharacterIcon
 
     public void SetGrayMask(bool flag)
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -222,10 +222,10 @@ class UIPartsCharacterIcon
 
     public void Setup(IUIPartsCharacterIconConfiguration configuration)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
         if (x0 == 0) goto B18;
         UnityEngine.Behaviour.set_enabled(/* … */);
@@ -526,38 +526,70 @@ class UIPartsCharacterIcon
 
     private void UpdateSize()
     {
-        // cmp w8, #7
-        if (ArmCondition.HI) goto B10;
-        TailJumpIndirect(x10);
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B20;
-        goto B19;
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B20;
-        goto B19;
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B20;
-        goto B19;
+        // cmp w8, #3
+        if (ArmCondition.GT) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.GT) goto B28;
+        if (w8 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B20;
         goto B19;
 
-    B10:
-        return;
+    B25:
+        // cmp w8, #5
+        if (ArmCondition.GT) goto B30;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B13;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B10;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B20;
         goto B19;
+
+    B28:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B15;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B10;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B20;
         goto B19;
+
+    B30:
+        // cmp w8, #6
+        if (ArmCondition.EQ) goto B17;
+        // cmp w8, #7
+        if (ArmCondition.NE) goto B10;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B20;
         goto B19;
+
+    B11:
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B20;
+        goto B19;
+
+    B13:
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B20;
+        goto B19;
+
+    B15:
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B20;
+        goto B19;
+
+    B17:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B20;
 
     B19:
         TailCall(UnityEngine.Transform.set_localScale);
+
+    B10:
+        return;
 
     B20:
         UnresolvedCall();

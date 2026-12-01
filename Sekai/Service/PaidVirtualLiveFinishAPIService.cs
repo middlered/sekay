@@ -10,7 +10,7 @@ class PaidVirtualLiveFinishAPIService
 
     public UniTask<UserVirtualLiveUpdateResponse> ExecuteFinishAPI(int paidVirtualLiveId, Nullable<int> streamingLiveChapterId)
     {
-        // Async MoveNext: 1540 bytes, 77 blocks, 30 conditional branches.
+        // Async MoveNext: 1484 bytes, 74 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -21,17 +21,17 @@ class PaidVirtualLiveFinishAPIService
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Guid.NewGuid x1
         // Async call: System.String.Format x1
-        // Generated implementations: 3, 1652 bytes total.
+        // Generated implementations: 3, 1596 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

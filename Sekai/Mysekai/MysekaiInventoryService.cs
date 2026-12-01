@@ -31,7 +31,7 @@ class MysekaiInventoryService
 
     public UniTask SendDisassembleApi(object selectedObj, ContentListType contentListType, Action onCallback)
     {
-        // Async MoveNext: 2508 bytes, 139 blocks, 49 conditional branches.
+        // Async MoveNext: 2448 bytes, 136 blocks, 46 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x3
@@ -47,11 +47,11 @@ class MysekaiInventoryService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 6, 2888 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 2824 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
